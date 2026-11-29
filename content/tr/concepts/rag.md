@@ -1,7 +1,7 @@
 ---
 title: RAG (Alım Artırımlı Üretim)
 created: "2026-10-14T21:38:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,10 +9,14 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -39,12 +43,14 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 ## Giriş
 
-Bu örüntünün yerel bir çeşidi fizik öğretimi için belgelenmiştir. [[beznosko-local-ai-rag-physics-oer-2026|Beznosko ve ark. (2026)]], bir modeli Ollama aracılığıyla öğretmenin kendi makinesinde çalıştırır, ders notlarından, ders kitaplarından ve problem setlerinden alım yapar ve bu bağlamdan sınavlar, özetler ile çalışma kılavuzları üretir. Argüman önce gizlilik — hiçbir şey cihazdan ayrılmaz — sonra da disiplin uygunluğudur, çünkü alım külliyatı kursun kendisidir. Kabul edilen maliyet model büyüklüğüdür: yaklaşık 8 GB video belleğine sığan, mevcut en yetenekli model değildir.
+Bu örüntünün yerel bir çeşidi [[physics-education|fizik öğretimi]] için belgelenmiştir. [[beznosko-local-ai-rag-physics-oer-2026|Beznosko ve ark. (2026)]], bir modeli Ollama aracılığıyla öğretmenin kendi makinesinde çalıştırır, ders notlarından, ders kitaplarından ve problem setlerinden alım yapar ve bu bağlamdan sınavlar, özetler ile çalışma kılavuzları üretir. Argüman önce gizlilik — hiçbir şey cihazdan ayrılmaz — sonra da disiplin uygunluğudur, çünkü alım külliyatı kursun kendisidir. Kabul edilen maliyet model büyüklüğüdür: yaklaşık 8 GB video belleğine sığan, mevcut en yetenekli model değildir.
 
 ## RAG eğitimde nasıl kullanılır
 
 - **Notasyon farkındalıklı alana özgü alım:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]], kuramsal [[cs-education|bilgisayar bilimi]] kursları için ders kitaplarını, 847 ders slaydını, 312 çözümlü alıştırma problemini, 156 işlenmiş kanıt şablonunu ve 89 karmaşıklık çalışma kağıdını indeksler; matematiksel varlık tanıma ve notasyon farkında yeniden sıralama ekler; 179 öğretmen yazımı sınav sorusunun tamamını 240 saniyelik bir zaman aşımı içinde (ortalama 38,0 saniye) yanıtladı, ancak BLEU-4 = 0,0000 ve 0,7620 rubrik puanı üretti; bu, hem mimarinin değerini hem onu değerlendirmek için kullanılan metriklerin sınırlarını gösterir.
 - **Sanrı azaltma:** [[eduguard-safe-rag-llm-tutor|EduGuard]] ve [[eduzone-llm-safety-k12|EduZone]], YZ özel ders asistanı yanıtlarını doğrulanmış eğitim içeriğine dayandırarak [[hallucination-risk|halüsinasyon riski]] riskini azaltmak için RAG kullanır.
+
+- **Dayanaklılık, [[usability-research|kullanılabilirlikle]] değil alanın kendi terimleriyle yargılanır.** 186 Tayvanlı üniversite öğrencisi, küratörlü Huwei miras veritabanına dayandırılmış bir GPT-4o sohbet robotunu 24 eşleştirilmiş madde üzerinde ChatGPT mobil uygulamasıyla karşılaştırdı. Dayanaklı sistem kültürel dayanak ve güvenilirlikte (ΔM = 0,65, Cohen dz = 0,78), bağlılık ve yerel yorumlamada (ΔM = 0,56, dz = 0,77) ve algılanan [[learning-gains|miras öğrenmesinde]] (ΔM = 0,51, dz = 0,66) kazandı. Kullanılabilirlik anlamlı biçimde farklılaşmadı (p = 0,089): algılanan avantaj, sistemin ne kadar kolay kullanıldığında değil alana özgü güvenilirlikteydi ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). Sistemler arayüz, model yapılandırması ve sabit bir maruziyet sırası bakımından da farklılaşıyordu; dolayısıyla bu, dayanağı yalıtmak yerine dağıtılmış uygulamaları karşılaştırır.
 
 - **Yönlendirme bir kadran gibidir ve dayanaklılık tercihi kazanmaz.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian ve ark. (2025)]], dokuz eğitimci ve tasarımcıya RAG ile yanıtlanan matematik sorularını üç istek yönlendirme düzeyinde sıralattı: düşük yönlendirmeli yanıtlar, yüksek yönlendirme en dayanaklı olarak algılansa da (0-2 ölçeğinde ortalama 0,90) ikili karşılaştırmalarda yüksek yönlendirmeye %63,8 oranında tercih edildi. Alınan belge alaka düzeyi algılanan dayanaklılıkla ilişkiliydi (r = 0,56, p < 0,001), ancak tercihle anlamlı bir ilişki göstermedi — dayanak, öğretmenin ne söylediğini şekillendirir, öğrencilerin onu tercih edip etmediğini değil.
 - **Dayanak, kaynak incelemesi kadar iyidir:** 12 katılımcıdan yalnızca 1'i kasten uyuşmayan bir kaynak kartını fark etti; dolayısıyla bir köken (provenance) etiketi, alınan materyali doğrulamaya bir davet yerine bir otorite mührü gibi davranabilir ([[veriforge-narrative-drafting-scaffolding-2026|Sun ve ark. (2026)]]).
@@ -59,6 +65,10 @@ Bu örüntünün yerel bir çeşidi fizik öğretimi için belgelenmiştir. [[be
 
 - **Müfredata dayalı alım süre açısından kendini ayrıştırmadı.** Aila, Oak National Academy’nin kalite güvencesinden geçmiş müfredat planlarından alım yapar ve denemesindeki öğretmenler karşılaştırma grubunun ders hazırlama süresinin 0,76’sını harcamıştır ([[roy-aila-lesson-planning-teacher-choices-2026|Roy ve ark., 2026]]). Rapor bunu genel [[generative-ai|ChatGPT]] denemesindeki 0,69’a benzer okur; dolayısıyla onları ayrıştıran şey, doğrulanmış müfredat içeriğine dayanmak değildi.
 - **Öğrencinin sözleri yerine bir özet üzerinden alım (LC-RAG).** İşbirlikçi konuşmanın bilgi tabanıyla anlamsal bağı çoğu zaman yoktur: öğrenciler "şu konum bloğunu oraya koy" der; bu yüzden yalnızca söyleme dayanan bir eriştirici ilgisiz parçalar döndürür ve yazarların örneği bir fizik ve bilişim ders kitabından çekilmiş 1990’lar çizgi filmiyle ilgili bir pasajdır. Günlük bağlamlı RAG, her çalışma kesitini söylem artı ortam günlüğünden (hangi model bileşeninin düzenlendiğinden) bir LLM’ye özetletir ve ardından bu özet üzerinden alım yapar. GPT-4o tarafından değerlendirilen 216 işbirlikçi modelleme kesiti ve beş gömme modeli genelinde, dört modelde söylem temelli temel çizgiyi geçmiş, kazanma oranları 0,403’ten 0,620’ye çıkmış ve daha sıkı bir parça kümesi getirmiştir (7.386’nın 267’sine karşı 167 benzersiz). Bir modelde kaybetmiştir çünkü özetler görev açısından genel ders kitabı külliyatından daha özgül hâle gelmiştir: sorgu kapsamı ile külliyat kapsamı bilinçli biçimde eşleştirilmelidir ([[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn ve ark., 2025]]).
+
+[[henriksen-rucai-local-first-teaching-assistant-2026|Henriksen (2026)]], [[teacher-role|öğretmenin]] seçtiği bir külliyatı ve istek metnini öğrenci örneklerine donduran yerel öncelikli (local-first) bir ders RAG'i tanımlar; böylece yayımlanmış bağlamlar sabit kalırken öğretmen canlı ders üzerinde çalışmayı sürdürür.
+
+Alım, yanıtın alıntılandığı değil adım adım gerekçelendirildiği alanlara da hizmet eder: [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]], küratörlü kuramsal bilgisayar bilimi soruları üzerinden alım yapar ve kilit bir cümlenin eşleşip eşleşmediğine değil, akıl yürütme adımlarının görünüp görünmediğine göre puanlanır.
 
 ## RAG’ın ince ayardan farkı
 

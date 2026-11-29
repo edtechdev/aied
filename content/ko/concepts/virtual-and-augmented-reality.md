@@ -1,7 +1,7 @@
 ---
 title: 가상현실과 증강현실
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -9,10 +9,14 @@ ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -20,6 +24,7 @@ ai_assist:
 connected_concepts: [simulation, embodied-learning, multimodal, situated-learning, experiential-learning, game-based-learning, professional-training, generative-ai, prompt-engineering, agentic-ai, pedagogical-agent, rag, intelligent-tutoring, visualization, medical-education, accessibility, inclusive-learning, trust-calibration, cognitive-offloading, edtech-platform, arts-and-media-education, ai-avatars-and-synthetic-instructors]
 connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026]
 ---
+
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
 > **가상현실과 증강현실(VR/AR)** — 학습 환경이 경험되는 표시와 상호작용 계층입니다. VR에서는 완전히 합성된 공간이고, AR과 혼합 현실에서는 물리적 세계에 겹쳐진 디지털 콘텐츠입니다. AI는 이 계층에 두 방향으로 들어섭니다. 그것을 저작하는 것입니다. [[generative-ai|generative AI]]는 이제 자연어 기술을 작동하는 브라우저 기반 AR 또는 VR 학습 도구로 바꾸어, 더 이상 전문 개발자를 필요로 하지 않게 만들었습니다. 그리고 그것에 거주하는 것입니다. [[agentic-ai|agents]], [[pedagogical-agent|pedagogical agents]], [[rag|retrieved knowledge]]이 몰입형 환경 안에서 학습자의 손을 자유롭게 한 채 안내합니다. 이 양태가 화면 위에 더하는 것은 현장감과 [[embodied-learning|embodiment]]이며, 그것이 대가로 요구하는 것은 충실도, 하드웨어, 그리고 거기에 있는 것에 대한 신체의 인내력입니다.
@@ -58,7 +63,7 @@ VR/AR에 대한 논거는 정보 전달이 아니라 현장감과 [[embodied-lea
 
 그 빠진 측정에 대한 현재까지 가장 분명한 시도는 임상 환경이 아니라 직업 [[arts-and-media-education|설계 스튜디오]]에서 나왔습니다. 12-week 실내 설계 수업에서, 디지털 인간으로 렌더링된 LLM 기반 조수를 갖춘 VR 환경(헤드셋과 3D 모형화 도구)이 전통적인 [[project-based-learning|project-based]] 수업과 비교되었으며, 조수는 단계별로 구별되는 역할을 부여받았습니다. 자원 추천과 과제 분해, 지식 지도를 동반한 층위화된 질문, 모의 설계 효과와 결함 탐지, 그런 다음 교사를 위한 담론 기록([[ai-ive-pbl-vocational-design-creativity-2026|Jin et al., 2026]]). 유효 응답 63건에 걸쳐 몰입형+에이전트 조건은 유의하게 더 높은 설계 능력(η²p = .138)과 창의적 능력(η²p = .111), 인지적(d = 0.90) 및 행동적(d = 0.75) [[student-engagement|engagement]], 동기(d = 0.74)와 만족도(d = 0.69)를 산출했으며, 보고된 [[cognitive-offloading|cognitive load]]는 *낮았고* 높지 않았습니다(d = −0.52). 저자들은 이것을 조수가 검색과 학제 간 통합 노력을 줄여 준 덕으로 돌립니다. 두 가지 한계가 이것을 질문을 해결하지 못하도록 붙잡습니다. 관념적 새로움과 [[affective-computing|affective]] 참여는 움직이지 않았고, 모든 결과는 [[self-report-measures|self-report]]이며 산출물 평정이나 헤드셋 로그가 없습니다.
 
-비교 가능한 [[design-education|설계 교육]] 배치와의 대조는 교훈적입니다. [[generative-ai|GenAI]]와 다중 사용자 XR 파이프라인을 사용한 건축 스튜디오는 그것을 사용한 팀들의 설계 [[self-efficacy|자기효능감]] 자신감이 *하락*하고 맹점 패널 평정에서는 이점이 없음을 발견했습니다. 둘의 차이는 하드웨어보다 오케스트레이션에 있습니다. 직업 연구는 개입 전에 단계 구조, 각 단계에서 조수의 역할, 평가 루브릭을 고정하고, 생산적 능력을 관념적 새로움과 별도로 측정했습니다.
+비교 가능한 [[design-education|설계 교육]] 배치와의 대조는 교훈적입니다. [[generative-ai|GenAI]]와 다중 사용자 XR 파이프라인을 사용한 건축 스튜디오는 그것을 사용한 팀들의 설계 [[self-efficacy|자기효능감]] 자신감이 *하락*하고 맹점 패널 평정에서는 이점이 없음을 발견했습니다. 둘의 차이는 하드웨어보다 오케스트레이션에 있습니다. 직업 연구는 개입 전에 단계 구조, 각 단계에서 조수의 역할, 평가 [[rubrics|루브릭]]을 고정하고, 생산적 능력을 관념적 새로움과 별도로 측정했습니다.
 
 같은 패턴의 교사 대면 버전은 더 젊고 더 연약합니다. [[luminote-llm-vr-stage-lighting-education-2026|Liang et al. (2026)]]은 무대 조명 교사가 공간적 닻으로 레이저 포인터를 사용해 VR 장면에 자신의 의도를 말하게 하고, [[llm|대규모 언어 모델]]이 그것을 교사가 검토 가능한 공간 주석, 실행 가능한 조명 시연, 온디맨드 용어 설명으로 바꾸게 했습니다. 프롬프트 55건과 생성된 행위 531건에 걸쳐, 조력은 표현적이고 미명시된 목표에서 가장 강했고(245건의 시각 효과 행위 중 212건이 적용, 86.5%), 조명 기구 수준의 요청에서는 가장 약했으며, 거기서 거부된 행위 28건 중 26건이 모형이 잘못된 기구로 해석한 "왼쪽 조명"과 같은 방향 참조로 거슬러 올라갔습니다. 장면의 공간적 참조 틀에 대한 그라운딩이 아니라 실행 가능성이 구속적 제약이었습니다. 교사들은 제안을 답이 아니라 [[human-in-the-loop-ai|controllable refinement process]]으로 사용했습니다. 거부되거나 수정된 행위 147건 중 127건(86.4%)이 새 프롬프트로 이어졌고, 단 한 건만 수동 조정으로 이어졌습니다. 이 연구의 가장 경계가 되는 결과는 표상적입니다. 전문가의 추론을 외현화한 주석이 초심자가 이해한 것과 신뢰할 만하게 일치하지 않아, 몰입형 AI 수업이 위의 조력 사례들의 그라운딩 문제와 두 번째 문제 — 교사의 역량과 학습자의 이해는 같은 대상이 아니다 — 를 모두 지닙니다.
 

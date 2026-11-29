@@ -1,6 +1,6 @@
 ---
 connected_resources: [mglearn]
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 title: Багатомовне навчання
 created: "2026-10-13T21:30:00-04:00"
 type: concept
@@ -9,10 +9,14 @@ ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, g
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 ## Справедливість та педагогіка
 
 Багатомовний ШІ має виходити за межі перекладу, щоб відображати [[culturally-relevant-pedagogy|культурно релевантну педагогіку]] — генеруючи контент, який є лінгвістично та контекстуально доречним. Дослідження [[llm-cultural-relevance-k12|культурної релевантності LLM в K-12]] та [[scaffolding-critical-engagement-genai-minority-students|критичної залученості в GenAI серед студентів меншин]] показують, що лінгвістична та культурна узгодженість формує, чи дійсно студенти отримують користь. Якщо не звертати на це уваги, монолінгвальна упередженість у ШІ поглиблює [[digital-divide|цифровий розрив]] і підриває [[equity-in-ai-education|справедливість]] у [[global-south|країнах Глобального Півдня]].
+
+Аудит освітніх принципів щодо ШІ у 28 австралійських університетах виявив, що жоден із 28 не охоплює студентів із неангломовним походженням. Єдиними згадками мови були дозволене використання в Edith Cowan і заборона на переклад за допомогою ШІ в Bond, що залишає питання на розсуд окремих курсів, а не інституційного принципу ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
 Трансмовлення (транслінгвізм) — це можливість, яку генеративні [[conversational-ai|чатботи]] додають, а попередні мовні інструменти не мали. У [[meta-analysis-systematic-review|систематичному огляді]] 24 досліджень здобувачі просили контекстуалізовані фрази та пояснення власною мовою як місток до цільової мови — використання, яке оглядачі класифікують як нову субможливість, а не перепаковану ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 

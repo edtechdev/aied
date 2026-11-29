@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: 语言学习
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -12,10 +12,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [ai-support-reading-comprehension]
 translation_of: concepts/language-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T12:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -67,7 +71,7 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai
 
 设计质量而非使用频率承载了动机效应：在一个由教师构建的辅导者中，74 名本科生使用课程限定的日语 GPT，课外使用频率与自主性、胜任感或归属感均无显著相关，而学习者给该辅导者的[[self-directed-learning|自主学习]]评价很高（M = 4.39），并提及情感安全（60.8%）（[[instructor-designed-ai-tutors-foreign-language-sdt-2026|Lee & Kwon, 2026]]）。
 
-**小学阶段的生成式 AI 支持写作。** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] 在中国东部用 301 名五、六年级学习者开展了为期九周的观点写作项目，八个完整班级被随机分入项目组或常规教学组。该项目提高了学习者理想的 L2 写作自我（调整后均值差 0.20）与学业韧性（0.17），并提升了行为与情感参与，但没有改变成长型思维、认知或元认知参与，以及按评分标准衡量的组织——在写作维度中只有语言运用有改善。该设计有两个特点对语言教师重要：提示被显式教授，通过与具体写作目标挂钩的分类提示库；生成式 AI 反馈与教师反馈的比较以及反复修改并用。学习者报告的作者身份增益依赖于这一教学结构，而非工具本身，作者将 [[metacognition|自我监控]]的减弱与面向捷径的策略列为长期风险。
+**小学阶段的生成式 AI 支持写作。** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] 在中国东部用 301 名五、六年级学习者开展了为期九周的观点写作项目，八个完整班级被随机分入项目组或常规教学组。该项目提高了学习者理想的 L2 写作自我（调整后均值差 0.20）与学业韧性（0.17），并提升了行为与情感参与，但没有改变成长型思维、认知或元认知参与，以及按[[rubrics|评分标准]]衡量的组织——在写作维度中只有语言运用有改善。该设计有两个特点对语言教师重要：提示被显式教授，通过与具体写作目标挂钩的分类提示库；生成式 AI 反馈与教师反馈的比较以及反复修改并用。学习者报告的作者身份增益依赖于这一教学结构，而非工具本身，作者将 [[metacognition|自我监控]]的减弱与面向捷径的策略列为长期风险。
 
 **GenAI 语法教学经由修改而非评语起作用。** 在一项为期十周、88 名埃塞俄比亚 EFL 学生的准实验中，草稿—提示—反思—修改的循环提升了语法（η² = 0.499）与整体写作，内容分数也上升，尽管提示禁止了内容反馈（[[wordofa-genai-grammar-instruction-efl-2026|Wordofa 与 Abo，2026]]）。
 
@@ -97,6 +101,10 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai
 **翻译学生可以被带离表层纠正。** 在一门新闻翻译课程中，[[xian-process-visualization-feedback-news-translation-2026|Xian 等（2026）]]发现搜索引擎咨询从会话时间中位数的 15.6% 升至 27.7%（p = 0.020，Holm 校正），基于知识的搜索从 7.2% 升至 28.8%（p = 0.010）。机器翻译使用从 28.5% 降至 5.1%，但未达显著（p = 0.338），而交互式 AI 使用的中位数保持为零。杠杆是向学生展示他们自己的过程，而不是禁用某个工具。
 
 Zhang、Aubrey、Wu 与 Chiu 对 48 项对照研究（N = 5196）的综合发现，生成式 AI 的收益取决于配置而非在场与否。反馈与评价用途产生的效应最大（g = 1.15），而教学整合为 g = 0.28；学习者主导的模式（g = 0.92）优于自主运行的模式（g = 0.34）。阅读未见显著效应，口语的名义 g = 1.48 在剔除三个极端离群值后降至 g = 0.65（[[zhang-genai-l2-learning-meta-analysis-2026|Zhang 等，2026]]）。
+
+- **就书面准确性而言，没有可检出的优势。** [[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues 与 Contreras-Falcones（2026）]]在六周、41 名 A2 写作者中发现，ChatGPT 加教师反馈相对于仅教师反馈没有可检出的优势。两组都接受了教师中介，且区间很宽，因此该结果既不能确立等价，也不能确立不存在收益。
+
+- **聊天机器人的教学价值是被整体评判的。** 一项针对 533 名泰国职前教师、在职教师与大学讲师的心理测量学评价，为游戏化的、专门用途的 L2 读写聊天机器人开发了一个 47 题的设计特征池，随后筛减为暂定的 39 题（[[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin 等人，2026]]）。一个可解释的三成分结构——自适应且融入课堂的支持、游戏化的动机与进度追踪，以及教学上丰富且文化相关的内容——与极高的因子相关（0.883–0.926）并存，且未通过区分效度检验。双因子模型拟合最佳：教育者评判的是对教学设计质量的宽泛总体感知，加上较小的领域特定成分，因此三个领域组织的是设计优先级，而不是已验证的子量表。该工具是暂定的，在用于评价之前需要独立验证。
 
 ## 常见误解
 

@@ -1,7 +1,7 @@
 ---
 title: Maendeleo ya Kielimu
 created: "2026-10-13T05:32:00-04:00"
-updated: "2026-11-29T03:20:35-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/educational-development
-source_updated: "2026-11-28T18:30:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -154,6 +158,8 @@ Ushiriki na maudhui yanaweza kwenda pande tofauti, na sababu ni ya kimuundo bada
 **Kutokuwepo kwa maendeleo ni uamuzi wa sera wenye matokeo yanayoonekana.** [[rameskumar-shadow-ai-legitimized-higher-education-2027|Rameskumar na wenzake]] walihoji waelimishaji 20 waliojenga kanuni zao wenyewe kwa sababu hakuna mwongozo uliofika, na [[bodek-prompted-to-explore-microlearning-2026|Bodek]] anaeleza mfano wa kujifunza kwa vipande vidogo uliojengwa ili kutoshea muda ambao wataalam wanayo kweli. Programu zinazochukulia maendeleo kama tabaka moja linalorudiwa la msaada wa kitaasisi badala ya tukio moja huripoti tofauti ([[aalhe-capacity-disposition-genai-assessment-2026|AALHE]]).
 
 **Muktadha hubadilisha umbo la maendeleo, si hitaji lake.** Katika elimu ya matibabu, makazi ya AI huchukulia maendeleo ya wataalam na kujifunza kwa pamoja kama mbinu badala ya nyongeza ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). Mapitio ya vyanzo 86 vya elimu ya awali yanatambua maendeleo ya waelimishaji kama moja ya mada zake nne ([[early-childhood-ai-holistic-competencies-review-2026|mapitio]]). Usasishaji wa CTE unafikia maendeleo ya wataalam mara tu mabadiliko ya mtaala yanapofichua pengo la uwezo ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). Na kati ya walimu 146, ushiriki katika maendeleo ya kitaaluma ulipatanisha uhusiano kati ya motisha na matumizi ya GenAI yaliyokusudiwa ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
+
+Waelimishaji huzunguka maendeleo ya kitaalamu wanayoyafasiri kama sasisho la zana. Katika mahojiano hayo hayo na waelimishaji, wanafunzi na wasanidi wa kielimu, mafunzo ya AI yaliyokutana na upinzani yalikuwa yale ya uonyeshaji wa kiufundi. Kile washiriki walielezea kama kinachoweza kutumika kilikuwa msaada uliofungamana na somo lao wenyewe na maamuzi wanayokwisha kufanya, na matumizi yalipunguzwa na mzigo wa kazi na utamaduni wa malipo ya utafiti unaochukulia maendeleo ya ufundishaji kama ya hiari ([[krebs-educator-roles-higher-education-interviews-2026|Krebs na wenzake, 2026]]). Hilo huhamisha tatizo la matumizi kutoka upungufu wa ujuzi hadi tatizo la motisha, ambalo hakuna kiasi cha maudhui ya warsha linaloweza kulirekebisha.
 
 Mfano halisi wa mfano wa kundi unatoka kwa maktaba ya chuo kikuu. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] walilipa marupurupu ya wataalam saba kwa programu ya wiki nane iliyounganisha wiki nne za mafunzo, uendelezaji wa mradi wa kujitegemea na maoni ya marika, ikitegemea kanuni za Knowles za kujifunza kwa watu wazima na mfumo wa ilani wa CLEAR. Mafanikio yalikuwa ya kiasi katika ujuzi wa AI na makubwa zaidi katika ujuzi wa OER, na waandishi wanachukulia marupurupu na makubaliano ya chama yaliyowawezesha wafanyakazi wa muda kulipwa kama sehemu ya uingiliaji badala ya utawala.
 

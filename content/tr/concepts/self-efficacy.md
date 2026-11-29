@@ -1,7 +1,7 @@
 ---
 title: Öz Yeterlilik
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-efficacy
-source_updated: "2026-11-16T22:50:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -25,6 +29,7 @@ ai_assist:
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
 connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
 ---
+
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
 > **Öz yeterlilik (self-efficacy)** — bir öğrenenin bir görevi başarıyla yerine getirme veya bir hedefe ulaşma kapasitesine dair inancı. Sosyal bilişsel kuramdan (Bandura) beslenen öz yeterlilik; motivasyonu, çabayı, direnci ve öğrenme [[student-engagement|engagement]] şekillendirir. [[ai-education|AI in education]] bağlamında öz yeterlilik iki yönden önemlidir: YZ araçları öğrenenlerin güvenini ve özerkliğini inşa edebilir (örneğin [[feedback|geri bildirim]] ve [[scaffolding|i̇skeleleme]] sağlayarak); öğrenenlerin YZ öz yeterliliği — YZ [[ai-technologies|technologies]] kullanım konusundaki güvenleri — ise YZ ile nasıl etkili biçimde angaje olduklarını, YZ ile ilgili bilginin kariyere dönük hazır bulunuşluğa nasıl dönüştüğü de dahil, etkiler.
@@ -65,6 +70,8 @@ YZ destekli alıştırmanın isteklilikle ilişkilendirildiği kaygı yolu, güv
 
 Öz yeterlilik [[motivation|motivasyon]], [[self-regulated-learning|öz düzenlemeli öğrenme]], [[student-experience|öğrenci deneyimi]], [[ai-literacy|YZ okuryazarlığı]], [[agency|öğrenen etkenliği]] ve [[educational-robotics|eğitimde robotlar]] ile bağlantılıdır. Öz yeterliliği inşa etmek, YZ’nin katılımı ve öğrenmeyi desteklediği temel bir mekanizmadır. Öz yeterlilik neredeyse tümüyle [[self-report-measures|self-report]] yoluyla ölçülür; dolayısıyla gözlenen davranışla ilişkileri olağan özeni hak eder.
 
+- **Öğretmenlerin YZ'ye duyduğu güven dinamik ve kalibre edilmiş bir inançtır.** 59 çalışmalık bir sistematik derleme ([[chen-teacher-self-efficacy-ai-collaboration-review-2026|Chen ve Liu, 2026]]), öğretmenlerin YZ öz yeterliliği için doğrulanmış bir standart ölçü bulamadı ve aşırı güvenli yeterliliğin daha iyi işbirliği yerine [[cognitive-offloading|YZ'ye aşırı dayanmayı]] öngördüğü uyarısında bulundu.
+
 - **Araç ile öğrenme arasında eksen olarak AIGC öz yeterliliği.** [[aigc-affordance-student-self-regulation-2026|Liang et al. (2026)]], YZ üretimi içeriğin algılanan olanaklarının AIGC öz yeterliliğini yükselttiğini (beta = 0,583), bunun da öğrenme motivasyonuna (dolaylı etki 0,329) ve öz düzenlemeli öğrenmeye (0,145) giden yolları aracılık ettiğini; olanak–öz yeterlilik–motivasyon–öz [[regulation|eğitimde YZ regülasyonu]] seri yolunun da anlamlı olduğunu (0,173) bulmaktadır. Bulguyu yararlı kılan karşıtlık şudur: YZ [[assessment|değerlendirme]] geri bildiriminin kalitesi öz yeterliliği öngörmemiştir (*beta* = 0,131, n.s.), oysa doyumu güçlü biçimde öngörmüştür — araçla güven, ondan iyi çıktı almakla değil, onu yönlendirmekle inşa edilir.
 - **Bir dönemlik [[rct|RKT’de]] işlem etkisi yok — güven kurs süresiyle yükseldi:** [[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni and Fryer's (2026)]] Pazarlama İlkeleri dersindeki 454 lisans öğrencisiyle yürüttüğü rastgele alan deneyinde öz yeterlilik dönem boyunca tüm öğrencilerde yükseldi (zaman etkisi β = 0,099, p = 0,0009, Cohen ƒ2 = 0,025); buna karşın grup etkisi (p = 0,1162) ve grup × zaman etkileşimi (p = 0,5306, d = 0,023) anlamlı değildi, yani [[rag|RAG]] sohbet robotu hiçbir katkı sağlamamıştır. YZ destekli derslerdeki güven kazanımları, aracın değil kursun ilerleyişini izleyebilir — alanın neredeyse tümüyle [[self-report-measures|self-report]] yoluyla ölçtüğü bir yapı için bir atıf riski.
 - **Güven davranışın tersi yönde hareket edebilir.** Rekabetçi programlamada yarışmayı bırakan öğrenenler, aktif akranlarından daha *yüksek* teorik güven bildirmiş olmasına rağmen çözümleme ve akran çevresi alışkanlıklarında belirgin biçimde daha zayıftı (p < .001); dolayısıyla yalnızca bir öz yeterlilik sinyali bir erken uyarı sistemini yanıltır ([[predicting-attrition-competitive-programming|Ruhan et al. (2026)]]).
@@ -88,6 +95,8 @@ YZ destekli alıştırmanın isteklilikle ilişkilendirildiği kaygı yolu, güv
 - **Yararlılık için gerekli, yalnızca onunla ilişkili değil.** [[chu-design-students-ai-agent-tam-ttf-2026|Chu ve Liu (2026)]], 405 tasarım yüksek lisans öğrencisi için YZ öz yeterliliğini iki kabul inancının önüne yerleştirdi ve her ikisinin de en güçlü öncülü olduğunu buldu: algılanan yararlılık üzerinde β = 0,458 ve [[technology-acceptance-model|algılanan kullanım kolaylığı]] üzerinde β = 0,394. Gerekli koşul analizi, yukarıdaki yol iddiasından daha güçlü bir iddia biçimi ekler. Yeterlik, algılanan yararlılık için gerekli olarak tanımlanan tek koşuldu (d = 0,125, p = 0,015). Ölçeğinin %80, %90 ve %100’ünde yararlılık, yeterliliğin %10,0, %30,0 ve %50,0’ını gerektiriyordu. Dolayısıyla güven, araçsal yargının altında bir taban olarak durur, birkaç katkıdan biri olarak değil. Tasarım enine kesitlidir ve model niyetin R² = 0,150’sini açıklar, bu yüzden eşikleri örneklem içi olarak ele alın.
 
 - **Davranışsal izler sinyali taşıyabilir, ama sınırı etiketler belirler.** İki üniversiteli bir işlem hattı, etkileşim izlerinden düşük öz yeterliliği tespit etmiştir; anketteki ölçüm anına ait etiketler dönem ortası bölünmesini geçmiş ve tek başına MSLQ alt ölçeği, tam ölçek kadar iyi etiketleme yapmıştır ([[somny-ml-self-efficacy-interaction-traces-2026|Somny, Chouati & Lefevre, 2026]]).
+
+- **Destek, düşürmeyi amaçladığı kaygıyı yükseltebilir.** 1.012 Çinli öğrenci arasında [[cao-writing-self-efficacy-ai-dependency-2026|Cao ve Park (2026)]], öğretmenin duygusal desteğinin düşük yazma öz yeterliliğinde daha düşük akademik kaygıyla, yüksek öz yeterlilikte ise daha yüksek kaygıyla ilişkili olduğunu buldu; YZ bağımlılığına giden koruyucu dolaylı yol, desteğin yüksek olduğu yerde daha zayıftı.
 
 - **YZ’nin kariyer boyutları iki rota üzerinden ayrışır.** 415 Çinli üniversite öğrencisi arasında [[zhang-ai-career-selfefficacy-2026|Zhang (2026)]], olumlu algıların kariyer planlama üzerinden, olumsuz algıların ise yalnızca kariyer kaygısı üzerinden kariyer kararı öz yeteriliğine ulaştığını bulmuştur (dolaylı β = −0,184).
 

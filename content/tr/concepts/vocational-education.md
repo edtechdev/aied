@@ -1,7 +1,7 @@
 ---
 title: "Mesleki ve Teknik Eğitim"
 created: "2026-10-14T21:36:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 technology: [human-in-the-loop-ai, intelligent-tutoring, simulation]
 assessment: [authentic-assessment]
@@ -11,10 +11,14 @@ audience: [instructors, curriculum designers, institutions]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/vocational-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -49,13 +53,15 @@ Komşu kavramlar başlıca kapsamda farklılaşır. [[professional-training|İş
 
 MTY'de YZ'yi ayırt eden şey, sektörün istediğini söyleyişi ile kurduğu arasındaki boşluktur: [[constructivist|yapılandırmacı teori]] yaygın biçimde benimsenirken davranışçı alıştırma-uygulama sistemleri baskındır ve öğrenen failliği tasarımları nadirdir. Yinelenen tasarım sorusu YZ'nin öğretimi sunup sunamayacağı değil, personel açısından pahalı olan mesleki öğrenme bölümlerini — gerçekçi senaryoları, zamanında geri bildirimi, canlandırılan karşı tarafları, sözlü kanıtı — yetkinliği üreten uygulamayı ortadan kaldırmadan yutup yutamayacağıdır.
 
+Aracın artık yapabildiği her şeye göre biçimlenen bir müfredat, modernize etmeyi amaçladığı zanaatı [[deskilling|beceri körelmesi]] riskine sokar.
+
 ## YZ mesleki ve teknik eğitimde nasıl görünür
 
 - **Genç, parçalı ve coğrafi olarak yoğunlaşmış bir kanıt tabanı.** MTY'de YZ'nin ilk [[meta-analysis-systematic-review|sistematik derlemesi]] ([[ai-vocational-education-training-review|Deutscher, 2026]]), PRISMA kılavuzu altında ERIC, Web of Science ve Elicit üzerinden 2015–2026 yıllarında yayımlanmış 26 deneysel çalışma tanımladı: dokuzu teknik alan, dokuzu alan-genel, beşi işletme yönetimi ve üçü sağlık alanında. Ortamlar altı sınıf, sekiz çevrim içi, dört harmanlanmış ve sekiz simülasyon temelliydi — ve MTY'nin iş temelli karakterine rağmen hiçbiri işyerinde değildi. 26'nın 17'si Asya kökenliydi; yalnızca dokuz çalışma en az bir kaynağı paylaştı ve hiçbiri birbirine atıfta bulunmadı. Beşi rastgele atanmış deneydi ve 21'i müdahalenin hemen sonrasında sonuçları ölçen, çoğunlukla ön-deneysel veya yarı deneysel tasarımlar kullandı; yalnızca üçü öğrenenlere YZ destekli bir tasarımda etkin rol verdi. Yazarlar eğitimsel bir "Turing Tuzağı" konusunda uyarıyor — YZ'yi [[human-in-the-loop-ai|insan yargısını]] yükseltmek yerine insan öğretimini kopyalamak için kullanmak — ve baskın başarı anlatısı yerine başarısızlık durumları ve sınır koşulları çağrısında bulunuyor.
 
 - **Simülasyon, kıt rol oynayanı yutar.** [[astra-atco-training-simulator|Chew et al. (2026)]], hava trafik kontrolörü eğitimindeki bir kapasite kısıtını hedefler: simüle edilmiş bir hava sahasında hem pilot hem de kontrolör rolünü üstlenen uzmanlaşmış insan eğitmenler olan *simpilotlar*. ASTRA, senaryo karmaşıklığını korurken otonom [[llm|LLM]] tabanlı sim-pilotları yerine koyarak personel darlığını ortadan kaldırır ve ölçekte [[adaptive-learning|uyarlanabilir]] uygulamayı olanaklı kılar. Bu bir etki deneyi değil sistem betimlemesidir; ancak MTY'de YZ boyunca yinelenen bir mekanizmayı adlandırır: kıt girdi, karşı tarafı oynayan becerili bir insan olduğunda, bir aracı rolü üstlenebilir ve uygulamanın genişlemesine izin verebilir.
 
-- **Sürükleyici, aracı destekli proje işi tasarım yeteneğini yükseltebilir — seçici biçimde.** [[ai-ive-pbl-vocational-design-creativity-2026|Jin (2027)]], dört boyutlu, beş aşamalı (keşif, öngörü, modelleme, iletişim, iyileştirme) bir model olarak AI-IVE-PBL'yi tanımlar; bu model Çinli bir meslek lisesindeki birinci yılı iç mimarlık kursunda, LLM destekli dijital insan yardımcıyla VR'de yürütülür. 12 haftalık iki gruplu bir yarı deneysel tasarımda (63 geçerli yanıt; 31'e 32), ANCOVA altında sürükleyici-aracı koşulu tasarım yeteneğinde (η²p = .138) ve yaratıcılık yeteneğinde (η²p = .111) daha yüksek puan aldı; bilişsel katılım d = 0,90, [[student-engagement|davranışsal katılım]] d = 0,75, motivasyon d = 0,74, memnuniyet d = 0,69 ve bilişsel yük daha düşük (d = −0,52). Yenilikçi düşünme ve duygusal katılım anlamlılığa ulaşmadı; yazarlar bunu kökleşmiş bilişsel örüntülerde kısa vadeli tavanlara bağlıyor. Her sonuç [[self-report-measures|öz bildirime]] dayalı; ne tasarım eserleri ne de uzman değerlendirmeleri var. [[generative-ai|Üretici YZ]] artı XR hattının düşen tasarım [[self-efficacy|öz yeterlilik]] öz yeterliliği ve gizli panelde avantaj üretmediği [[genai-xr-architectural-design-education-2026|Xiao et al. (2026)]] karşısında okunduğunda, fark donanımdan çok aşama yapısını ve rubriği kimin elinde tuttuğuna benziyor.
+- **Sürükleyici, aracı destekli proje işi tasarım yeteneğini yükseltebilir — seçici biçimde.** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2027)]], dört boyutlu, beş aşamalı (keşif, öngörü, modelleme, iletişim, iyileştirme) bir model olarak AI-IVE-PBL'yi tanımlar; bu model Çin'deki bir meslek yüksekokulunun birinci sınıf iç mimarlık dersinde, LLM destekli dijital insan yardımcıyla VR'de yürütülür. 12 haftalık iki gruplu bir yarı deneysel tasarımda (63 geçerli yanıt; 31'e 32), ANCOVA altında sürükleyici-aracı koşulu tasarım yeteneğinde (η²p = .138) ve yaratıcılık yeteneğinde (η²p = .111) daha yüksek puan aldı; bilişsel katılım d = 0,90, [[student-engagement|davranışsal katılım]] d = 0,75, motivasyon d = 0,74, memnuniyet d = 0,69 ve bilişsel yük daha düşük (d = −0,52). Yenilikçi düşünme ve duygusal katılım anlamlılığa ulaşmadı; yazarlar bunu kökleşmiş bilişsel örüntülerde kısa vadeli tavanlara bağlıyor. Her sonuç [[self-report-measures|öz bildirime]] dayalı; ne tasarım eserleri ne de uzman değerlendirmeleri var. [[generative-ai|Üretici YZ]] artı XR hattının düşen tasarım [[self-efficacy|öz yeterliliği]] ve kör panelde avantaj üretmediği [[genai-xr-architectural-design-education-2026|Xiao et al. (2026)]] karşısında okunduğunda, fark donanımdan çok aşama yapısını ve [[rubrics|rubriği]] kimin elinde tuttuğuna bağlı görünüyor.
 
 - **Değerlendirme, özgünlük sorununun en keskin olduğu yerdir.** [[ai-supported-oral-assessment-tvet-2026|Adams (2026)]], dört Seviye 3 Otomotiv ve bir Seviye 3 Mühendislik sınıfında denenmiş olan AkoVoice'u belgeler; sistem, YZ'nin rubrik kanıtı ortaya çıkarırken insan değerlendiricinin yargılaması üzerine tasarlanmıştır. Ankete katılan 33 öğrenenin 21'i (%64), ses görevinin gerçekçi olduğunu kabul etti ve aynı oran, görevin bildiklerini iletmenin açık bir yolunu sunduğunu söyledi; hiçbiri, gerçek zamanlı konuşmanın bu [[authentic-assessment|özgün değerlendirme]] için yazılı bir portfolyodan daha uygun olduğunu kabul etmedi. Özdeş sorular için sözcük sayıları öğrenenler arasında beş ila sekiz kat değişirken olgu temelli sorularda doğruluğu artırmadı ve 2 ila 13 sözcükle yanıt veren dokuz öğrenenin tamamı doğru işaretlendi; en kısa olan iki sözcüklü "3500 kgs" değer üzerinden eşleştirildi. Yakalama, depolama, YZ yargı taslağı ve öğretmen raporlamasından oluşan tam bir döngü, 8 GB ekran belleğine sahip tek bir Windows dizüstü bilgisayarında çevrim dışı olarak çalıştı (Mistral 7B via Ollama, faster-whisper, Chatterbox) ve wifi'nin çekilmediği çelik iskeletli bir atölyede aynı anda 12 öğreneye kadar değerlendirme yaptı; kayıtlar şifrelendi ve 90 gün sonra silindi. Makale, AB YZ Yasası'nın mesleki eğitimde öğrenme çıktılarını değerlendiren YZ'yi yüksek riskli saydığını, Yeni Zelanda'da ise sektöre özgü bir TVET çerçevesi olmadığını not eder.
 

@@ -1,7 +1,7 @@
 ---
 title: "Açık Eğitim"
 created: "2026-10-28T20:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -13,10 +13,14 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/open-education
-source_updated: "2026-11-17T18:50:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
@@ -53,7 +57,7 @@ Bu bilgi tabanındaki YZ dönemi literatürü bu nedenle aynı anda üç şeyle 
 
 Açık eğitim kaynağı, yeniden kullanıma, revizyona, yeniden harmanlamaya ve yeniden dağıtıma izin veren bir lisans altında yayımlanmış içeriktir. Alandaki her şey bu iznin ve atıf yükümlülüğünün türevidir. [[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy (2026)]] bu yükümlülüğün küçük bir projede nasıl göründüğünü gösterir: iki hafta çevrim içi çalışan on bir katılımcı altı sayfalık bir site, bir [[conversational-ai|sohbet botu]], bir kılavuz ve beş video eğitim üretmiş ve bunları CC BY-NC-SA altında yayımlamıştır; ortaya çıkan paket şeffaflıkta yüksek puan alırken lisanslama, yinelenebilirlik, uyarlanabilirlik ve erişilebilirlikte yalnızca orta düzeyde kalmıştır. Addan açık, kullanımda kısmen açık.
 
-Lisanslama literatürü ayrıntılıdır, çünkü başarısızlıklar ayrıntılıdır. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] on altı çekirdek makale, on yedi makalelik bir genişletme ve otuz altı hedefli referanstan oluşan amaçlı bir derlemden açık lisanslı YZ okuryazarlığı materyalini incelemek üzere yedi ilkeli bir rubrik kurar. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello ve Havemann (2026)]] yönetişim biriminin kaynaktan onu barındıran altyapıya kayması gerektiğini savunur; çünkü bakımı yapılan bir platform olmadan tek tek dosyalardan oluşan bir müşterek, müşterek değil bir parçalanma sorunudur.
+Lisanslama literatürü ayrıntılıdır, çünkü başarısızlıklar ayrıntılıdır. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] on altı çekirdek makale, on yedi makalelik bir genişletme ve otuz altı hedefli referanstan oluşan amaçlı bir derlemden açık lisanslı YZ okuryazarlığı materyalini incelemek üzere yedi ilkeli bir [[rubrics|rubrik]] kurar. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello ve Havemann (2026)]] yönetişim biriminin kaynaktan onu barındıran altyapıya kayması gerektiğini savunur; çünkü bakımı yapılan bir platform olmadan tek tek dosyalardan oluşan bir müşterek, müşterek değil bir parçalanma sorunudur.
 
 ## Üretim çöküşü ve dijital kamusal mallara dönüş
 

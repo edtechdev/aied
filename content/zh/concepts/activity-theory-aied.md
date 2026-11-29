@@ -1,7 +1,7 @@
 ---
 title: 活动理论
 created: "2026-08-26T08:20:00-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,10 +10,14 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -73,6 +77,8 @@ AI 把新的**工具/中介制品**引入既有的教育活动系统，这同时
 ## 活动理论与相关框架
 
 活动理论属于[[sociocultural-learning|社会文化]]家族，常与其他框架配对或被用来对比：**[[distributed-cognition|分布式认知]]**与**[[situated-learning|情境学习]]**共享其对情境与中介的强调；**[[community-of-inquiry|探究共同体]]**与实践共同体共享其集体取向；而**技术接受**模型（如[[technology-acceptance-model|TAM]]）提供了一种对比性的、更个体信念式的采纳解释，活动理论批评它抹平了集体与结构维度。在 AIED 研究中，活动理论常与其他理论结合 —— 例如在教师专业发展干预设计中与[[self-determination-theory|自我决定理论]]配对，或在情境化 AI 伦理框架中与生态系统理论结合[[raffaghelli-situated-ai-ethics-2026|（Raffaghelli 等，2026）]]。
+
+活动理论是[[learning-environments-as-systems|作为系统的学习环境]]所依托的系统传统之一。它的活动系统——主体、客体、工具、共同体、规则与劳动分工——是规定得最完整的部件与互动模型，而它坚持矛盾推动发展，这使它成为一种诊断工具，而不只是一种描述。
 
 ## 关键研究主题
 

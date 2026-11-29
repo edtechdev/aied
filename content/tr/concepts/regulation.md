@@ -1,7 +1,7 @@
 ---
 title: Eğitimde YZ Regülasyonu
 created: "2026-10-14T21:18:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/regulation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -51,6 +55,7 @@ Regülasyon, YZ [[governance|YZ yönetişimi]]’inin hukuki ve politika katman�
 - **Regülasyon olarak etik:** [[ethics|etik]] çerçeveleri giderek regülasyon işlevleri görür — [[ai-ethics-education-public-discourse|YZ etiğine ilişkin kamusal söylem]] politika beklentilerini şekillendirir ve [[league-ethical-governance-student-data-2026|öğrenci verilerinin etik yönetişimi]] etik ilkelerinin bağlayıcı kurallara nasıl dönüştüğünü gösterir.
 - **Eşitlik ve makul düzenleme hukuku:** Aşırı kapsamlı YZ kuralları yasal yükümlülüklerle çatışabilir. [[wright-transcription-not-generation-2026|Wright (2026)]], "[[generative-ai|üretken YZ]]"yi yasaklayan, içerik üretimini biçim dönüşümünden ayırt etmeyen yasakların YZ yazıya dökme araçlarını kapsayabildiğini ve Birleşik Krallık Eşitlik Yasası 2010, ABD Engelliler Yasası ve Avustralya Engellilik Ayrımcılığı Yasası 1992 kapsamındaki makul düzenleme yükümlülüğünü devreye sokabileceğini savunur — bu da bir yasağın hüküm metnini yalnızca akademik dürüstlük değil, bir regülasyon sorusu haline getirir (bkz. [[legal-issues-and-risks|hukuki konular ve riskler]]). [[li-genai-assessment-language-equity-2026|Li (2026)]] aynı çatışmayı dil geçmişine genişletir: meşru dil desteğini esaslı yer değiştirmeden ayırmayan değerlendirme kuralları, İngilizce’yi ek dil olarak kullanan öğrenciler üzerinde kohorta göre çarpık uyum yükleri getirir ve bunu düzeltmek için tasarlanan çerçeve, dolaylı ayrımcılık gerekçelendirmesi artı bir karar vericinin uygulanan kuralı, dayandığı kanıtı ve sonucun neden orantılı olduğunu ifade edebilmesine ilişkin idari hukuk beklentisi yoluyla savunulur — inceleme başvurusunda bir idari karara uygulanan standart.
 - **Uyum ve hesap verebilirlik:** [[student-regulatory-awareness-genai|öğrencilerin regülasyon farkındalığı]], öğrenenlerin YZ kurallarını gerçekten bilip bilmediklerini ve uygulayıp uygulamadıklarını incelerken, [[dot-framework-survey-2026|teknoloji benimseme çerçeveleri]] regülasyon ve etik kaygıların benimseme kararlarını nasıl etkilediğini araştırır.
+- **Değerlendirme regülasyonu:** Ofqual (2024), öğrenci çalışmasının tek puanlayıcısı olarak hareket eden bir YZ sisteminin kendi düzenlemelerine uymadığını kabul eder ve AB YZ Yasası, öğrenme çıktılarını değerlendiren sistemleri yüksek riskli olarak sınıflandırır ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Kainth bu ikisini de, soru başına sınıflandırıcıların geçtiği istem yönlendirmeli üretken puanlayıcıların kaldığı bir sınav olarak okur: konu uzmanlarına şeffaflık, yapıyla ilgili özellikler, yinelenebilirlik ve belirtilebilir eğitim verisi.
 
 ## Yönetişim açığı
 

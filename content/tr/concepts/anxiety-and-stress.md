@@ -1,7 +1,7 @@
 ---
 title: "Kaygı ve Stres"
 created: "2026-10-14T06:55:12-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 level: [adult learning]
 translation_of: concepts/anxiety-and-stress
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -70,6 +74,7 @@ Bu yeniden çerçevelemenin konuşmada bir sınırı vardır: 708 [[multilingual
 - **Öğretmenlerin “kırılganlık durumu” ve “takılmış” hissetmesi.** [[farazouli-navigating-uncertainty-teachers-genai-2026|Farazouli ve ark. (2026)]], YZ kaygısının *eğitimci* tarafını doğrudan yakalar: 24 İsveç üniversite öğretmeni, GAI’nin ortaya çıkışını alarm verici ve bunaltıcı olarak tanımlamış ve **bir kırılganlık durumu** bildirmiştir — düşük özgüven, güvensizlik ve rahatsızlık; bunlar GAI’nin yetenekleri hakkında sınırlı bilgi, sınırlı maruz kalma ve “öğrencilerin önünde olmama” korkusu tarafından yönlendirilmiştir. Öğretmenler, ütopik ve distopik söylemler arasında “takılmış” hissetmiş, [[bias-mitigation|adillik]] ve kalite için artırılmış sorumluluk altında ezilmiş ve YZ ile potansiyel olarak (ortak) üretilmiş olabilecek öğrenci işlerini değerlendirirken yetersiz hissetme kaygısı taşımıştır. Bu, öğretmen YZ kaygısını rol yeniden yapılandırmasına karşı gerçek bir duygusal ve profesyonel yanıt olarak çerçeveler — sıradan bir direniş değil — ve yalnızca araç eğitiminden çok öğretmen özgüvenini ve refahını desteklemeyi savunur.
 
 - **YZ kaygısından farklı, öğretmen tarafında bir stres yapısı.** [[zhao-genai-stress-scale-k12-teachers-2026|Zhao, Li, Fang ve Long (2026)]], Çinli K–12 öğretmenleri için GenAI Stres Ölçeği’ni (T-GenAISS) 612 yanıtlayıcı üzerinde geliştirmiş ve ilk doğrulamasını yapmış; GenAI stresini, teknolojiye dair sürekli bir korkudan ziyade talep–kaynak dengesizliğini ifade eden karşılıklı bir değerlendirme olarak modellemiştir. Teknolojik bağımlılık, işin yerine geçme, mahremiyet ihlali ve etik dışılık da dâhil olmak üzere yedi boyut ortaya çıkmıştır; böylece bu yapı, uyarana bağlı ve öğretmene özgüdür, öğrenci YZ kaygısının yeniden adlandırılmış bir örneği değildir.
+- **Kaygı, hazırbulunuşluğun tersi değildir.** 2026 tarihli iki öğretmen örneklemi kaygıyı katılımın karşısına değil yanına yerleştirir: [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente ve ark. (2026)]], 298 hizmet öncesi öğretmende kaygının olumlu tutumlarla (ρ = 0,28) ve dijital akışla (ρ = 0,26) pozitif yönde ilişkili olduğunu; [[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu ve ark. (2026)]] ise 284 K–12 öğretmeninde bağımlılık kaygısı ve teknostresle neredeyse sıfır korelasyon bulmuştur.
 
 - **Geliştiricinin versiyonu: sahteci hissetme ve etik rahatsızlık.** İki Güney Afrika kurumundaki [[educational-development|akademik geliştiricilerden]], çıkarımlarını hâlâ çalıştıkları araçlara kurumsal güveni somutlaştırmaları beklenmiştir (“Kendimi bir sahteci gibi hissediyorum...”) ve uygun olduğundan şüphe ettikleri teknolojiyi kolaylaştırırken — makalenin temel, tesadüfi olmayan bir işgücü olarak ele aldığı duygusal emek ([[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole, 2026]]).
 - **Öngörücü suçluluk: deneyimi önceleyen sıkıntı.** [[vassallo-ai-guilt-complex-faculty-2026|Vassallo (2026)]], bir Malta üniversitesindeki akademik personeli (109 katılımcı) incelemiş ve YZ ile ilgili suçluluğun ihlal korkusuna, onun deneyimine değil, bağlı olduğunu bulmuştur. YZ Suçluluk İndeksi (α = 0,88), en güçlü onayını YZ kullanımının birinin güvenilirliğini zayıflattığı kaygısından (%34,9) ve [[academic-integrity|kopya çekmek]] gibi hissetmeden (%25,7) almıştır; kullanım *sonrası* pişmanlık son sıradadır (%9,2). Paradoks, kullanıcı olmayan küçük grubun hiçbir kullanıcı grubundan (M = 2,32) daha yüksek suçluluk bildirmesidir (M = 3,25) — çünkü kaçınanlar korkularını asla test etmez, kaçınma önlemeyi amaçladığı sıkıntıyı koruyabilir. Suçluluk, kariyerinin başındaki akademisyenler arasında en yüksek (M = 2,71) ve kıdemliler arasında en düşüktü (M = 2,03) ve dürüstlükten çok gizlemeyi izledi; huzursuzluktan YZ kullanımını sınırlamayla (r = .62) ve meslektaşlara açıklamaktan kaçınmayla (r = .50) ilişkiliydi ama biçimsel [[ai-use-disclosure|açıklama]] ile ilişkili değildi (r = .08).
@@ -125,6 +130,7 @@ Olumlu taraf: YZ sistemleri giderek daha fazla stresi ve kaygıyı tespit etmekt
 [[well-being|İyi olma hali]], YZ’nin destekleyebildiği veya baltalayabileceği geniş olumlu durumdur (duygusal, psikolojik, sosyal sağlık). **YZ kaygısı ve stres**, o alan içindeki özgün, ölçülebilir duygu yapısıdır — ayrık olumsuz etkiyi ve onun verimli kullanımlarını adlandırır ve kendi özel kanıt tabanına sahiptir (gözetim stresi, verimli YZ kaygısı, YZ kaynaklı stres tespiti). Refahla yarışmak yerine kaygı/stres boyutunun kendi literatürü vardır; bu sayfa o boyutu derinlemesine geliştirir ve [[well-being|refah]], [[social-emotional-learning|sosyal-duygusal öğrenme]], [[affective-computing|duygusal hesaplama]] ve [[remote-proctoring|uzaktan gözetimli sınav]] ile bağlantı kurar.
 
 ## Pratik rehberlik
+
 - **Yalnızca dürüstlük için değil, kaygı için tasarlayın.** Gözetimli sınav ve YZ izleme sistemleri, özellikle acemi ve kırılgan öğrenciler için hatalı suçlamaları ve gözetim stresini en aza indirmelidir; izlemeyi erişilebilir alternatifler ve net iletişim ile eşleştirin.
 - **Verimli kaygıdan yararlanın.** YZ kaygısını yalnızca azaltmak yerine, kaygılı ama angajmanlı öğrencilerin zaten sergilediği doğrulama, gözden geçirme ve öz-[[regulation|düzenleme]]yı destekleyin.
 - **YZ’yi duygusal hesaplama, giyilebilir cihazlar ve kampüs refah araçları yoluyla stresi tespit etmek ve hafifletmek için kullanın** — mahremiyeti korurken.

@@ -1,17 +1,21 @@
 ---
 title: Aprendizagem Incorporada
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-08T11:45:14-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-21T13:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -39,7 +43,7 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 
 A aprendizagem incorporada está intimamente relacionada ao [[active-learning|aprendizado ativo]], à [[experiential-learning|aprendizagem experiencial]] e às teorias situadas/[[constructivist|construtivistas]]. A afirmação-chave é que um agente físico e manipulável ajuda os aprendizes a conectar ideias abstratas a resultados concretos — um programa que faz um robô se mover, ou um role-play com um robô físico — de formas que a interação puramente baseada em tela pode não conseguir. A robótica é a incorporação mais clara da IA na educação, dando aos aprendizes algo para ver, tocar e observar.
 
-## Como a aprendizagem incorporada aparece na pesquisa da base de conhecimento
+## Como a aprendizagem incorporada aparece na pesquisa
 
 - **Programação fundamentada:** o [[roboblockly-conversational-block-robotics-ct-2026|RoboBlockly Studio]] ancora a [[cs-education|programação em blocos]] na execução incorporada de robôs, criando um laço apertado de autoria, execução, observação e revisão para que os aprendizes vejam seu código se tornar comportamento.
 - **Interação social-robótica:** [[educational-robotics|Robôs sociais]] usados para [[storytelling-in-education|narração de histórias]] ([[motibo-digital-storytelling-robots-motivation-2026|MotiBo]], [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]]), role-play ([[remind-robot-mediated-roleplay-antibullying-2026|REMind]]) e linguagem de sinais ([[pepper-robot-sign-language-lis-2025|Pepper]]) fornecem interação social incorporada que apoia a aprendizagem relacional e [[social-emotional-learning|emocional]].
@@ -47,6 +51,9 @@ A aprendizagem incorporada está intimamente relacionada ao [[active-learning|ap
 - **Incorporação e escrita criativa:** a [[enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen|pesquisa sobre a integração robô-LLM na escrita criativa]] examina como a incorporação afeta a interação e os resultados dos aprendizes.
 - **Interação humano-robô:** a pesquisa de [[educational-robotics|HRI]] ([[task-context-trust-educational-hri-2026|confiança]], [[human-autonomy-agency-hri-review-2025|agência]]) examina como a incorporação física molda confiança, [[student-engagement|engajamento]] e [[agency|autonomia]].
 - **O gesto como evidência de compreensão:** [[multimodal-embodied-cognition-oral-explanations-2026|Morphew et al.]] integram rastreamento de gestos por visão computacional com análise de fala por [[llm|LLM]] para mostrar que a compreensão conceitual de estatística dos estudantes de engenharia se expressa tanto pela fala quanto pelo gesto. Gestos explicativos de alta confiança se agrupam em torno de conceitos específicos (especialmente a média), e um acoplamento estreito entre gesto e fala sinaliza uma fala conceitual coerente, enquanto a divergência marca ideias em desenvolvimento — posicionando a ação incorporada como evidência na [[assessment-validity|avaliação]] via análise de aprendizagem [[multimodal|multimodal]], e não apenas como um mecanismo de aprendizagem.
+- **Um facilitador apenas de linguagem puxa a investigação para o que pode ser dito.** Em um laboratório de hidrostática de mestrado, os estudantes construíram o modelo de empuxo à mão antes de um facilitador baseado em Gemini se juntar para aplicá-lo a um novo fenômeno. Ao longo de três duplas, a IA sustentou a sequência ISLE, mas, pressionada a "apenas nos diga", produziu valores de massa que ninguém havia medido, e um participante remoto completou um ciclo fisicamente correto que era limpo, mas desincorporado ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino e Damiani, 2026]]). A lição de desenho é a sequência, e não a substituição: construir o modelo no corpo primeiro, e só então deixar o modelo de linguagem trabalhar na aplicação dele.
+
+## Como a aprendizagem incorporada aparece na pesquisa da base de conhecimento
 
 - **Um facilitador apenas de linguagem puxa a investigação para o que pode ser dito.** Em um laboratório de hidrostática de mestrado, os estudantes construíram o modelo de empuxo à mão antes de um facilitador baseado em Gemini se juntar para aplicá-lo a um novo fenômeno. Ao longo de três duplas, a IA sustentou a sequência ISLE, mas, pressionada a "apenas nos diga", produziu valores de massa que ninguém havia medido, e um participante remoto completou um ciclo fisicamente correto que era limpo, mas desincorporado ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino e Damiani, 2026]]). A lição de desenho é a sequência, e não a substituição: construir o modelo no corpo primeiro, e só então deixar o modelo de linguagem trabalhar na aplicação dele.
 

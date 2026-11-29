@@ -1,7 +1,7 @@
 ---
 title: 批判教育学
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,10 +9,14 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -58,6 +62,8 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 
 - **重新分配认识论权威。** 基于社群的 AI 学习把 AI [[student-engagement|engagement]] 扎根于学习者活生生的与社群的认识论，挑战把 AI 系统置于权威知识来源的定位。([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, 2026]]) 这涉及认知性[[llm-training-and-fine-tuning|微调]]、权威的重新分配与 [[situated-learning|situated]] 的辨识。
 
+- **批判作为一项成体系的工作。**上文这些问题，当转而针对 AI 本身而非课程时，被汇集在[[critiques-of-ai-in-education|对教育中 AI 的批判]]之下。
+
 - **批判性投入是例外，而非常态。** 在一项罗马尼亚初中研究中，42 个课堂片段中有 15 个（35.71%）是 AI 依赖的、16 个（38.10%）是 AI 增强的，只有 11 个（26.19%）是 AI 批判的——这推动了 [[voicu-ai-interpretive-cognition-ssh-2026|Voicu（2026）]] 面向解释性自主的六检查点发展性批判模型。
 
 - **资源约束下作为批判实践的数字中介。** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole（2026）]] 把批判数字教育学与南方去殖民认识论应用于南非历史弱势院校（Historically Disadvantaged Institutions）的 [[educational-development|academic development]]，那里开发者用"对我们这些来自贫困学校的学生意味着什么"这个问题来过滤机构的 AI 话语。他们的中介是干预而非促进——质询而非采纳工具，追问得到了什么、谁的劳动消失了，并把情境当作认识论原则而非设计偏好。作者的分析贡献在于把 [[digital-divide|digital inequality]] 与**算法殖民性（algorithmic coloniality）** 区分开来，并追随 Adams 主张：对 AI 去殖民化的呼吁必须保持物质性，而非隐喻性。
@@ -87,6 +93,7 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 - 数一数你的批判性片段。如果 26.19% 这个数字描述的是你的实践，目标是使用方式的转变，而不是减少使用。
 - 把采购变成一个可教学的对象：与学生一起追问所选工具服务于谁的利益，以及谁承担其错误的代价。
 - 把 AI 素养当作对系统的质询，而不只是对它的胜任。
+- 把伤害重新框定为结构，而不是用户的失败。[[ayres-critical-ai-literacies-media-literacy-2026|Ayres（2026）]]把模拟的关怀读作一个设计与激励问题，因此学习者分析留存、变现与陪伴式品牌，而不是因为自己与一台有回应性的机器产生关系而责怪自己。
 
 - 让论证成为可评价的产物。在一个使用了 [[benali-genai-academic-writing-2026|Benali 与 Díaz García（2026）]]的起草、修订与反思工作流、面向 24 个小组 96 名毕业年级学生的课程单元中，AI 被限制在一份研究计划的两个小节内，而每一条被接受或被拒绝的 AI 建议都必须以书面形式给出理由。学生的反思报告把产生批判立场的东西描述为这项核验工作而非起草本身，这就是为什么判断的记录才是应当被评分的东西。
 

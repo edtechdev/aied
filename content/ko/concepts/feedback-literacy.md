@@ -1,7 +1,7 @@
 ---
 title: 피드백 리터러시
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -10,10 +10,14 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -68,8 +72,10 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 - **동료 피드백과 피드백 리터러시:** [[irwin-muller-efl-peer-feedback-literacy|Irwin & Muller (2025)]]는 말하기 수업에서 피드백 리터러시를 훈련하고 수용을 가능하게 하기 위해 생성형 AI를 EFL 동료 피드백 안에 배치하고, [[scaffolding-srl-feedback-genai-human-peers|스캐폴딩 연구]]는 자기조절적 피드백을 기르는 데 생성형 AI와 인간 동료를 비교합니다.
 - **지속적이고 참조 가능한 데이터로 저장되는 피드백.** ChatGPT를 [[eportfolio|e-포트폴리오]]와 결합하자 말하기 수행과 피드백 리터러시가 함께 향상되었고(후자는 부분 η² = 0.218), 학생들이 강사, 동료, AI로부터의 보관된 피드백을 일회성 교정이 아니라 조화시켜야 할 데이터로 다루게 되었습니다([[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]]).
 - **학습 분석과 생성형 AI [[visualization|대시보드]]에서의 피드백 리터러시:** [[jin-genai-learning-analytics-feedback-literacy|Jin et al. (2025)]]는 학생들이 생성형 AI 기반 [[learning-analytics|학습 분석]] 피드백을 피드백 리터러시 관점에서 어떻게 지각하는지 살핍니다.
-- **AI 리터러시와 [[assessment|평가 설계]]의 목표로서의 피드백 리터러시:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls (2025)]]는 학생이 ChatGPT 산출물을 루브릭에 비추어 비평하게 하는 산출물보다 과정 중심의 평가를 활용하여 피드백, 심리, AI 리터러시를 함께 기릅니다. [[learner-centered-feedback-ai|학습자 중심의 AI 피드백]]과 [[care-full-feedback-genai|케어풀 피드백 설계]]는 피드백 품질을 학습자의 관여 역량과 연결합니다.
+- **AI 리터러시와 [[assessment|평가 설계]]의 목표로서의 피드백 리터러시:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls (2025)]]는 학생이 ChatGPT 산출물을 [[rubrics|루브릭]]에 비추어 비평하게 하는 산출물보다 과정 중심의 평가를 활용하여 피드백, 심리, AI 리터러시를 함께 기릅니다. [[learner-centered-feedback-ai|학습자 중심의 AI 피드백]]과 [[care-full-feedback-genai|케어풀 피드백 설계]]는 피드백 품질을 학습자의 관여 역량과 연결합니다.
 - **피드백 리터러시는 가르칠 수 있고, AI가 연습 자료를 공급할 수 있습니다.** 한 개념적 안내서는 교수자가 기준을 모두 충족하는 표본, 일부만 충족하는 표본, 전혀 충족하지 못하는 표본으로 이루어진 등급 스펙트럼을 AI 작업물로 생성하게 한 뒤, 모델링된 비평, 안내된 학급 분석, 독립적 평가로 학생들을 이끌도록 합니다([[ai-feedback-literacy-assessment-as-learning-2026|Pennington and Hock (2026)]]).
+
+- **피드백 리터러시는 AI 피드백에서 자기조절로 가는 경로입니다.** 중국 학부생 520명을 대상으로 한 두 차례 조사에서 [[yuan-genai-feedback-writing-self-regulation-2026|Yuan(2026)]]는 피드백 리터러시가 생성형 AI 피드백 사용과 이후 쓰기 자기조절 사이의 연관 가운데 32.4%를 담당한 반면, 쓰기 불안 감소를 경유하는 경로는 9.1%였음을 발견했습니다.
 
 ## 피드백 리터러시가 교육에서의 AI에 중요한 이유
 

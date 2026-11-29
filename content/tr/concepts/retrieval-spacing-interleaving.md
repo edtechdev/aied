@@ -1,6 +1,6 @@
 ---
 title: "Hatırlatma (Retrieval), Aralıklı Tekrar (Spacing) ve Karıştırma (Interleaving)"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 created: "2026-10-14T21:30:00-04:00"
 type: concept
 pedagogy: [desirable-difficulties, metacognition, self-regulated-learning, mastery-learning, prior-knowledge, transfer-of-learning]
@@ -12,10 +12,14 @@ audience: [instructors, learners, instructional designers]
 page_kind: [synthesis]
 confidence: high
 translation_of: concepts/retrieval-spacing-interleaving
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -93,7 +97,7 @@ Karıştırma’nın buradaki yerinin dayanağı bu nedenle, diğer iki teknikle
 
 - **Küçük örneklemler ve tek bağlamlar.** Ön test çalışmasının analitik örneklemi, tek bir uygulamalî istatistik dersinde 89 lisans öğrencisinden oluşur, kollar başına 27–34 öğrenci vardır; LLM etkileşim çalışması n = 22 ile tek gruplu bir tasarıma sahiptir ve nedensel bir iddiayı desteklemez; öğreterek öğrenme çalışması 22 katılımcıya sahiptir. Ön test yazarları, genellenebilirlik için alanlar ve görev türleri boyunca tekrarlanma gerektiğini belirtir.
 - **Kısa veya hiç olmayan kalıcılık aralıkları.** Etkileşim derinliği çalışması yalnızca anında hatırlamayı test etti, gecikmeli bir ölçüm yoktur, böylece sıfır bulgusu özellikle kısa dönem kalıcılık için bir sıfır bulgusudur. Memdora’nın kalıcılık avantajı ve [[llm-interaction-depth-task-quality-recall-2026|LLM derinliği ayrışması]] da, aralıklılık literatürünün gerektireceği haftalar boyunca izlenmez; ön test çalışmasının yedi haftalık penceresi derlemin en uzunudur.
-- **[[self-report-measures|Öz bildirim]] ve vekil ölçümleri.** Ön test çalışmasındaki çalışma çabası, konuşma kayıtlarına karşı bir derecelendirme anahtarına göre iki puanlayıcı tarafından puanlanan davranışsal bir göstergedir; yazarların açıkça belirttiği gibi bu, içsel [[motivation|motivasyonel]] durumun bir ölçüsü değildir. LLM derinliği ölçüsü, açıklama aramanın yüzeysel biçimini yakalayan, kalite yerine anahtar kelime temelli bir vekildir.
+- **[[self-report-measures|Öz bildirim]] ve vekil ölçümleri.** Ön test çalışmasındaki çalışma çabası, konuşma kayıtlarına karşı bir [[rubrics|derecelendirme anahtarına]] göre iki puanlayıcı tarafından puanlanan davranışsal bir göstergedir; yazarların açıkça belirttiği gibi bu, içsel [[motivation|motivasyonel]] durumun bir ölçüsü değildir. LLM derinliği ölçüsü, açıklama aramanın yüzeysel biçimini yakalayan, kalite yerine anahtar kelime temelli bir vekildir.
 - **Ölçümleme ve modelleme sınırları.** Derlemdeki [[knowledge-tracing|bilgi i̇zleme]] modelleri, tam olarak aralıklılık kararlarının gerektiği yerde başarısız olur ve yazarlar geçmiş başarıları, dağıtım gerçekçisi doğrulama yerine geriye dönük tüm veri kümesi uydurmasına bağlar. İki dilli yardımcının kart kalitesi, temel gerçekliğe karşı doğrulanmamıştır, otomatik olgu kontrolü katmanı yoktur ve hiç sonuç çalışması yürütmemiştir.
 - **Karıştırma burada neredeyse hiç doğrudan kanıt içermez.** Yukarıda belirtildiği gibi, derlem bloklamalı-karıştırmalı hiçbir karşılaştırma içermez, yalnızca Karıştırma’nın birkaç strateji arasından biri olduğu bir benzetim vardır.
 - **Konu olunan kitleler ve içerik.** Kanıt tabanı, [[higher-ed|yükseköğretimde]], STEM ve istatistik materyalinde ve geometri ile çoklu regresyon içeriğinden gerçek-beceri ayrımlarında yoğunlaşır; [[k-12|K-12]] ortamlarına, [[humanities-education|beşeri bilimlere]] ve yazmaya ve Batı dışı sınıflara genelleme, bu çalışmalarla kurulmamıştır.

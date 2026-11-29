@@ -9,12 +9,16 @@ audience: [learners, instructors, faculty developers, administrators]
 level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
 confidence: high
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_of: "concepts/higher-ed"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -63,6 +67,8 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 [[ai-in-the-wild-college|طلبہ کے اصل AI استعمال]] اور [[genai-availability-grades-satisfaction|GenAI کی دستیابی اور اطمینان]] کے بڑے پیمانے کے مطالعات دستاویز کرتے ہیں کہ طلبہ واقعی AI کیسے استعمال کرتے ہیں — جو اداراتی پالیسی اور روزمرہ مشق کے درمیان خلا بے نقاب کرتا ہے۔ [[genai-student-experiences-uk-he-survey-2026|سروے تحقیق]] گرفت کرتی ہے کہ طلبہ AI کے منظرنامے میں کیسے چلتے ہیں، اور [[generative-ai-reduced-study-time-math|مطالعے کے وقت]]، [[ithaka-sr-ai-skills-college-graduates-2026|گریجویٹس کے لیے AI مہارتوں]] اور [[student-perceptions-ai-study-productivity-2026|AI آلات کے بارے میں طلبہ کے ادراک]] کے مطالعات دکھاتے ہیں کہ AI کا طلبہ کے تجربے میں ہونا مخلوط ہے — کارآمد مگر اکثر اتھلا۔ اس جامعہ سیکھنے کا بڑا حصہ اب آن لائن ہوتا ہے، جہاں [[online-teaching-and-learning|آن لائن تدریس و سیکھنا]] کالج طلبہ کے لیے AI کے فوائد (قابلِ پیمانہ شخصی بنانا، ہر وقت دستیاب سہارا) اور اس کے خطرات ([[academic-integrity|علمی دیانت داری]]، [[cognitive-offloading|علمی منتقلی]]) دونوں کو شکل دیتا ہے۔ SHAP تجزیہ استعمال کرنے والا ایک تفتیشی ML طریقہ جانچتا ہے کہ طلبہ کے ادراک اور آبادیاتی خصوصیات تعلیمی ChatGPT کے ارادہ شدہ استعمال سے کیسے جڑتے ہیں، اور [[explainable-ai|وضاحت پذیری]] کو ترجیح دیتا ہے ([[determinants-chatgpt-use-higher-education-2026|Verma and Kumar, 2026]])۔ فن اور [[design-education|ڈیزائن تعلیم]] میں، جہاں جنریٹو AI انسانی [[creativity|تخلیقیت]] کی قدر کو چیلنج کرتا ہے، [[project-based-learning|منصوبہ پر مبنی سیکھنے]] کا ایک ماڈل جس کے مرکز میں [[storytelling-in-education|ڈیجیٹل اسٹوری ٹیلنگ]] تھی، ان جذباتی، ثقافتی اور بیانیہ صلاحیتوں کی پرورش کرتا ہے جو AI میں نہیں — جس کا جائزہ 15 ہفتوں کے سرایت شدہ کیس اسٹڈی سے لیا گیا جس میں 426 چینی انڈرگریجویٹس نے مقامی ثقافتی ورثے کو [[multimodal|کثیرالوسیط AI]] بیانیوں میں ڈھالا ([[project-based-digital-storytelling-art-design-2026|Tian, 2026]])۔ GenAI کے معاون اور شامل کرنے والے استعمال [[inclusive-learning|معذور سیکھنے والوں]] کے طلبہ تجربے کو بھی بدل رہے ہیں: [[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al. (2026)]] — تین فلسطینی جامعات کے 21 بینائی سے محروم انڈرگریجویٹس کا [[qualitative-research|معیاری]] کیس اسٹڈی — پایا کہ GenAI رفتار، مواد اور فراہمی کو انفرادی پروفائلز کے مطابق ڈھالتا ہے، پیچیدہ متن آسان بناتا ہے، اور مواد کو مختلف طریقوں میں بدلتا ہے، جس سے سیکھنے والوں کو [[agency|خودمختاری]] اور کلاس میں شرکت کا اعتماد ملتا ہے، جبکہ اسے اساتذہ کی تکمیل سمجھا جاتا ہے، ان کی جگہ لینے والا نہیں۔
 
 303 انڈرگریجویٹس پر ایک درجہ وار ریگریشن نے پایا کہ ادراک شدہ وسائل اور استاد کا سہارا AI خواندگی کے تغیر کا 29% بیان کرتے ہیں، پیشگی ڈیجیٹل قابلیت 3%، نفسیاتی رکاوٹ 6% (کل R² = 0.39)؛ مکمل ماڈل میں ٹیکنالوجی کی [[anxiety-and-stress|بے چینی]] کا تعلق مثبت ہو گیا، صرف تنقیدی جانچ اور اخلاقی قابلیت کے لیے ([[ai-literacy-determinants-university-students-2026|Chow et al. (2026)]])۔
+
+چار آسٹریلوی جامعات میں 8,021 مکمل شدہ سروے کے 2,802 کھلے جوابات میں، 87% نے مثبت اثر اور 38.2% نے منفی اثر بیان کیا، چنانچہ فائدہ اور لاگت عموماً ایک ہی جواب میں آئے ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]])۔ وزن ٹیکنالوجی کے بجائے فریق کے لحاظ سے بٹتا ہے: مثبتیں طلبہ کے اپنے مطالعے کے اقدامات سے جڑیں، جبکہ اداراتی تدریس اور جانچ کے بارے میں 120 جوابات 85.8% منفی تھے۔
 
 کلاس روم سے آگے، AI طلبہ تک خود ادارے کے ذریعے پہنچتا ہے — مشورہ، رابطہ، ریفرل، اور قلیل سہارے کی تقسیم — جسے [[student-support-and-success|طلبہ کا سہارا اور کامیابی]] اپنے الگ ثبوت کے طور پر جمع کرتا ہے۔ پیمانے کے بارے میں اس کی مرکزی احتیاط چار سالہ بے ترتیب جائزے (N = 8,708) سے آتی ہے جس میں رجسٹریشن کے ہلکے اشاروں نے ایک آخری تاریخ 34 فیصد پوائنٹس آگے بڑھائی جبکہ گریجویشن، کریڈٹس اور GPA بالکل نہیں ہلے۔
 

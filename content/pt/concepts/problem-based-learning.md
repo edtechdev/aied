@@ -1,7 +1,7 @@
 ---
 title: Aprendizagem baseada em problemas
 created: "2026-08-20T06:55:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, collaborative-learning, scaffolding]
@@ -10,10 +10,14 @@ discipline: [medical education, engineering education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/problem-based-learning
-source_updated: "2026-11-14T12:19:30-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -66,6 +70,8 @@ A meta-análise de três níveis que agrupa ABP apoiada por IA generativa com a 
 - **A retirada gradual transforma a escolha final em uma tarefa de julgamento.** Em [[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez et al. (2026)]], 105 estudantes de engenharia do segundo ano usaram IA generativa para explorar um problema e construir protótipos, depois selecionaram uma solução com as ferramentas deliberadamente restritas e critérios definidos de antemão. Os autores atribuem a avaliação crítica a essa restrição, e não à ferramenta.
 
 - **A IA pode carregar a entrega de conhecimento do tutor, mas não a regulação social da aprendizagem em grupo.** Em um quase-experimento de quatro semanas em farmacologia, [[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty e Rao (2026)]] constataram que a ABP mediada por IA igualou os ganhos acadêmicos da conduzida por facilitador (p entre grupos = 0,474), enquanto os grupos conduzidos por facilitador mantiveram vantagens na dinâmica de grupo (26,51 vs 24,74, p = 0,035) e no pensamento crítico (14,75 vs 13,09, p < 0,001).
+
+As evidências de notas de exame agora se assentam ao lado desses argumentos de desenho, em um desenho que não consegue isolar a IA. Em um estudo autocontrolado com 121 estudantes do quarto ano de medicina de emergência, as notas do exame final em duas fases de ensino foram 68,97 com ABP assistida por ChatGPT contra 60,23 antes dela, uma diferença média de 8,74 (IC 95% 7,16–10,31), e a taxa de aprovação subiu de 55,4% para 78,5% ([[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng et al., 2026]]). Os autores são explícitos de que a ABP e o ChatGPT entraram juntos, em uma ordem fixa, sobre tópicos diferentes, de modo que o ganho se liga à condição inteira, e não ao modelo.
 
 ## ABP versus pedagogias afins
 

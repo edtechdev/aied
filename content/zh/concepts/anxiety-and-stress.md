@@ -1,7 +1,7 @@
 ---
 title: 焦虑与压力
 created: "2026-08-25T09:40:00-04:00"
-updated: "2026-11-18T03:29:10-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 level: [adult learning]
 translation_of: concepts/anxiety-and-stress
-source_updated: "2026-11-16T09:58:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -62,15 +66,20 @@ AI 引发的压力中证据最充分、研究最透彻的来源是[[remote-proct
 - [[ai-anxiety-strategic-regulation-writing-2026|Kim（2026）]]发现**AI 焦虑可以具有生产性**：更高的 AI 焦虑与核查和修改行为正相关（β=.24, p<.01），而评价能力能预测积极的[[student-engagement|投入]]（β=.46, p<.001）。Kim 划分的四种调节类型（不加批判的依赖 18.7%、选择性整合 34.6%、评价性转化 31.8%、策略性拒绝 14.9%）表明，由焦虑驱动的审视可以把学生转化为更审慎、更自我调节的[[generative-ai|生成式 AI]]使用者，而不是被动的采用者。这把 AI 焦虑从障碍重新框定为一种潜在有用的信号，它鼓励更仔细的审视。
 
 这一重新框定在口语层面有一个边界：在 708 名[[multilingual-learning|英语学习者]]中，口语焦虑与开口意愿的关系在口语自我效能感低时为 −0.371，在高时为 +0.137，只有 55 名被试（7.8%）高于上方的 Johnson–Neyman 阈值（[[ai-speaking-practice-communicative-readiness-2026|Wang & Li（2026）]]）。
+
+- **第二种交互作用，方向相反。** 在 898 名中国与马来西亚大学生中，自我效能感到开口意愿的斜率在口语焦虑低时为 0.24，在高时为 0.52，因此随着焦虑上升，效能感更容易转化为开口意愿（[[chen-human-ai-conversation-l2-willingness-to-communicate-2026|Chen & Wang（2026）]]）。
 - [[acceptance-ai-english-tools-2026|接纳研究]]表明焦虑塑造学习者是否采用 AI 工具，而[[teacher-education-ai-literacy-sdt-2026|教师教育研究]]把 AI 焦虑与动机和[[self-regulated-learning|自我调节]]联系起来。
 - **披露困境。** 在一项 409 名本科生的调查中，对教师的舒适感与被感知到的同伴披露——而不是道德脱离——是披露 GenAI 使用的最强预测因子，而不披露被读作对同伴规范和低解读信任的策略性适应，而非疏忽（[[qu-wang-disclose-or-not-genai-2026|Qu & Wang（2026）]]）。
 - [[aivaluate-anxiety-assessment-2026|AIvaluate]]研究学生在 AI 中介的[[assessment|表现性评价]]期间的焦虑，显示评价焦虑持续存在，必须为此设计。
 - **道德恐慌与教育者焦虑：**[[moral-panic-genai-classroom|道德恐慌框架]]表明教师对 GenAI 的焦虑与此前的恐慌（计算器、搜索引擎）如出一辙——一种塑造课堂政策的[[teacher-role|教师]]侧压力反应。
 - **教师的"脆弱状态"与"卡住"感。**[[farazouli-navigating-uncertainty-teachers-genai-2026|Farazouli 等人（2026）]]直接捕捉到了 AI 焦虑的*教育者*一面：24 位瑞典大学教师把 GAI 的出现描述为令人震惊和难以承受，并报告了一种**脆弱状态**——由对 GAI 能力了解有限、接触有限、以及害怕"落在学生后面"所驱动的低信心、不安全感与不适。教师们感到"卡"在乌托邦与反乌托邦两种叙事之间，背负着被放大的对[[bias-mitigation|公平]]与质量的责任，并担心在评估可能由 AI（协同）产出的学生作业时显得无能。这把教师的 AI 焦虑框定为对角色重构的真实情绪与专业反应——而不只是抗拒——并主张支持教师的信心与幸福感，而不只是工具培训。
+- **焦虑不是就绪度的反面。** 两个 2026 年的教师样本把焦虑与投入放在一起，而不是对立起来：[[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente 等人（2026）]]发现它在 298 名职前教师中与积极态度（ρ = 0.28）和数字心流（ρ = 0.26）正相关，而[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu 等人（2026）]]在 284 名 K-12 教师中发现它与依赖焦虑与技术压力近乎零相关。
 
 - **开发者版本：冒名顶替感与伦理不适。** 两所南非高校的[[educational-development|教学开发者]]被期待体现机构对工具的十足信心，而这些工具的含义他们自己都还在摸索之中（"I feel like an impostor..."），同时还要在推广自己怀疑是否恰当的技术——论文把这种情感劳动视为构成性的，而非偶然的（[[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole, 2026]]）。
 - **预期性内疚：先于经历而来的痛苦。**[[vassallo-ai-guilt-complex-faculty-2026|Vassallo（2026）]]调查了马耳他一所高校的教职员工（109 名受访者），发现对 AI 的内疚附着在对越界的恐惧之上，而非附着于其实际经历：AI 内疚指数（α = 0.88）最强的赞同来自担心 AI 使用会损害自己的可信度（34.9%）以及感觉自己像在[[academic-integrity|作弊]]（25.7%），而使用*之后*的悔恨排在最末（9.2%）。悖论在于，少数未使用者的内疚（M = 3.25）高于任何一组使用者（M = 2.32）——因为回避者从未检验自己的恐惧，回避可以保存它本想阻止的痛苦。早期职业学者的内疚最高（M = 2.71），资深者最低（M = 2.03），且它与隐瞒而非诚实相关，与因不安而限制 AI 使用相关（r = .62）、与回避向同事披露相关（r = .50），但与正式的[[ai-use-disclosure|披露]]不相关（r = .08）。
 - **对专业价值丧失的恐惧，以及穿越它的一条路。**[[chick-faculty-development-ethical-ai-2026|Chick, Morello & Staffey（2026）]]记录了一种存在论层面而非技术层面的教育者焦虑。十位教师与职员进入一个为期六周的研修项目，把学术诚信列为首要关切（80%）、[[cognitive-offloading|过度依赖]]次之（70%），并在早期把生成式 AI 描述为"作弊机器"、"威胁"或"去人性化的力量"；一位数学教授把身份威胁说得直截了当——"I spent years developing expertise in my field. Now a machine can solve problems faster and explain solutions better than I can. What's my value anymore?"结构化、安全的实验把用词推向"好奇的助手"和"有创造力的伙伴"，并留下 90% 的人报告正面看法；作者明确指出，他们所观察到的抗拒"并非源于技术恐惧症或顽固的传统主义，而是源于对教育质量、公平和人类能动性的正当关切"——这是对把教育者焦虑读作单纯道德恐慌的直接反驳。
+
+- **一种有别于 AI 焦虑的教师侧压力构念。** [[zhao-genai-stress-scale-k12-teachers-2026|Zhao、Li、Fang 与 Long（2026）]]在 612 名受访者身上开发并初步验证了面向中国 K-12 教师的 GenAI 压力量表（T-GenAISS），把 GenAI 压力建模为一种交易性评价——要求超出资源——而非对这项技术的一种漂浮不定的恐惧。研究浮现出七个维度，包括技术依赖、岗位替代、隐私侵犯与违背伦理，因此这一构念是刺激绑定且教师特有的，而不是学习者 AI 焦虑的改名版本。
 
 - **评价定向的[[conversational-ai|聊天机器人]]支持改变的是享受与无聊，而非无望感或自我效能感。** 在一项 144 名学生的实验中，比较了普通 ChatGPT、一个 SRL [[scaffolding|支架]]智能体与一个情感支持型智能体：享受感上升（SRL 支架 d = 0.53，情感支持 d = 0.75），无聊感下降（d = -0.35、-0.67），且只在两个带支架的条件下发生。普通 ChatGPT 在两种情绪上都没有显著变化。无望感在包括普通 ChatGPT 在内的每个条件下都下降（d = -0.73 到 -1.02）。自我效能感（η2 = 0.001）与对聊天机器人的信任（η2 = 0.020）都不随条件而异，因此情绪设计移动了两种情绪，却让理论所预测的那项动机信念未被触及（[[diordiev-emotional-scaffolding-genai-srl-2026|Diordiev, Stenberdt & Makransky, 2026]]）。
 
@@ -122,6 +131,7 @@ AI 也可以通过推进学习目标——而非通过安慰——来缓解学�
 [[well-being|幸福感（Well-Being）]]是 AI 可以支持或损害的那种宽泛的正面状态（情绪、心理、社会健康）。**AI 焦虑与压力**是这一空间内具体的、可测量的情绪构念——它指认离散的负面情绪及其生产性用途，并拥有自己专属的证据基础（监考压力、生产性 AI 焦虑、AI 驱动的压力识别）。本页并不与幸福感争锋，而是把焦虑/压力维度展开深化，并与[[well-being|幸福感（Well-Being）]]、[[social-emotional-learning|社会情感学习]]、[[affective-computing|情感计算]]和[[remote-proctoring|远程监考]]大量交叉链接。
 
 ## 实践指引
+
 - **为焦虑而设计，而不只为诚信设计。** 监考与 AI 监控系统应把错误指控和监控压力降到最低，尤其对新手和脆弱的学生；监控应与可及的替代方案和清晰的沟通配套。
 - **利用生产性焦虑。** 除了降低 AI 焦虑，还应支持那些焦虑但投入的学生已经展现出的核查、修改与自我[[regulation|教育中的人工智能监管]]行为。
 - **用 AI 识别和缓解压力**——经由情感计算、可穿戴设备和校园幸福工具——同时守住隐私。

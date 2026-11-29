@@ -1,7 +1,7 @@
 ---
 title: Дизайн обучения
 created: "2026-10-13T15:00:30-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,6 +12,10 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -33,7 +37,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 connected_concepts: [interpreting-and-applying-aied-research, pedagogical-partnerships, online-teaching-and-learning, curriculum-design, scaffolding, educational-development, teacher-role, ai-literacy, generative-ai, intelligent-tutoring, personalized-learning, adaptive-learning, formative-assessment, higher-ed, k-12, agentic-ai, inclusive-learning, universal-design-for-learning, learning-theories, learning-sciences, learning-gains, behaviorism, educational-technology-developers, pedagogy, stakeholders]
@@ -101,6 +105,8 @@ connected_podcasts: [friction-is-your-friend]
 Дизайн обучения — рычаг, который решает, даёт ли ИИ [[learning-gains|прирост в обучении]] или лишь раздутую ИИ производительность. Свидетельства базы знаний согласованны: **один и тот же инструмент ИИ даёт большие приросты или чистый вред в зависимости от того, как вокруг него спроектирован учебный опыт.** [[instructional-guidance-genai-learning|Ху и др.]] показали, что пятишаговая структура промптирования, основанная на теории обучения, существенно улучшила когнитивные результаты высшего порядка, тогда как один только доступ к ИИ — нет; фреймворки [[genai-mindtool-generative-learning|mindtool]] и [[airis-cognitively-activated-ai-physics-2026|AIRIS]] сохраняют когнитивную работу учащегося, так что результатом становятся устойчивые приросты (а не эффективность выполнения задания). Выборы проектирования, защищающие [[learning-gains|прирост в обучении]] — скаффолдинг, требующий попытки студента, [[formative-assessment|формативное оценивание]] с мерами результата без помощи ИИ, и педагогическая структура, сохраняющая учащегося агентом, — отражают находку области (см. [[learning-gains|Прирост в обучении]]), что ИИ — сильный прирост, когда он коучирует, и вред, когда он отвечает. Наоборот, плохо спроектированные уроки с интеграцией ИИ становятся жертвами [[cognitive-offloading|разрыва между производительностью и обучением]], где кажущийся успех маскирует отсутствие обучения.
 
 То, где пример стоит по отношению к попытке студента, — один из таких выборов: [[worked-examples|разобранные примеры]], предложенные до попытки, дают структуру, тогда как те же примеры в роли постоянно доступного ключа с ответами убирают ту практику, к которой они должны были подготовить.
+
+То, как часто дизайнерский рычаг действительно используется, измеримо: систематический обзор 71 эмпирического исследования образовательных чат-ботов с 2019 по 2023 год обнаружил, что 82% были развёрнуты без привязки их дизайна к формальной образовательной теории или теории обучения. Это делает необоснованный дизайн свойством развёрнутого поля, а не отдельных продуктов, и служит доводом за то, чтобы закодировать педагогику в рабочем процессе, а не оставлять её на усмотрение модели ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Практические рекомендации для дизайнеров и разработчиков
 

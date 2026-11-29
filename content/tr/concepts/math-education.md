@@ -9,10 +9,14 @@ audience: [learners, instructors]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/math-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -24,7 +28,7 @@ ai_assist:
 connected_concepts: [stem-education, intelligent-tutoring, scaffolding, affective-computing, affective-tutoring, k-12, higher-ed, ai-literacy, metacognition, self-regulated-learning, personalized-learning, adaptive-learning, help-seeking, learning-analytics, knowledge-tracing, assessment-validity, multimodal, hallucination-risk, cognitive-offloading, teacher-role, educational-development, generative-ai, discipline-specific-aied, teacher-education]
 connected_articles: [ledezma-geometry-task-design-genai-preservice-2026, llm-math-homework-offloading-traces-2026, ai-proof-learning-cognitive-offloading-2026, preservice-math-teachers-genai-communication-2026, ai-scaffolding-symbolic-obstacles-calculus-2026, manto-ai-integration-mathematics-education-systematic-review-2026, ai-mathematics-education-prisma-review-2026, automated-scoring-economics-math-items-nigeria-2026, mindful-llm-math-tutoring-2026, making-ai-tutoring-productive-mastery-math-2026, chudziak-ai-math-tutoring-platform, kar-mathbuddy-affective-math-tutoring-2025, zhang-tutormoments-2026, lak2026-hint-button-unproductive-use, llm-cognitive-diagnosis-handwritten-math, representation-robustness-llm-math-problem-solving, epistemic-proactivity-math, ai-powered-personalized-learning-elementary-fractions-2026, teacher-control-ai-generation-math-visuals, genai-runaway-object-math-higher-ed, generative-ai-reduced-study-time-math, puech-pedagogical-steering-llm-productive-failure-2025, instructional-design-proficiency-masters-math-2026, rule-integrated-llm-tutoring-primary-math-2026, razavi-powers-item-difficulty-llm-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, genai-practice-platform-maths-feedback-2026, ai-generated-responses-achievement-self-efficacy-2026, teachers-instrumental-orchestration-ai-math-2026, decision-making-agent-student-decision-acceptance-2026, genai-learning-motivation-meta-analysis-2026, jita-ai-mathematics-classrooms-inclusion-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026, ma-ai-cal-rct-rural-china-2026]
 connected_resources: [teacher-dev]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -47,11 +51,13 @@ Matematik eğitimi, net doğru yanıtlara sahip problemlerin zengin akıl yürü
 
 **YZ matematik öğretmenliği ve iskeleleme**, YZ öğretmenlerinin matematik öğrenmesini nasıl desteklediğini veya baltaladığını inceleyen dört makaleyle en büyük kümedir. **[[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]**, duygusal farkındalık eklemenin — metin ve yüz ifadelerinden öğrenci duygularını tespit etmek — matematik öğretmenliğinde +23 puanlık galibiyet oranı avantajı ürettiğini göstererek [[affective-computing|duygusal hesaplama]] ve [[affective-tutoring|duygusal öğretmenlik]] ile bağlantı kurar. **[[zhang-tutormoments-2026|TutorMoments]]**, 2-7. sınıflar matematik öğretmenliğinden 462 öğretmen açıklamalı dökümü değerlendirir ve sınır modellerin öntanımlı olarak aşırı yardımcılığa yöneldiğini, öğrenciler hazır olduğunda bile nadiren titizlik istediğini bulur — YZ yardımseverliği ile [[scaffolding|i̇skeleleme]] ilkeleri arasındaki hizalamayı doğrudan sorgular. **[[lak2026-hint-button-unproductive-use|An ve ark.]]**, *Decimal Point* ITS’inde üç dönem boyunca 999 öğrenciyi inceleyerek, erken ipucu isteklerinin ve yüzeysel ipucu okumanın [[prior-knowledge|önceki bilgi]] kontrol edildikten sonra bile tutarlı biçimde azalmış [[learning-gains|öğrenme kazanımlarını]] öngördüğünü buldu — [[help-seeking|yardım arama]] ve [[learning-analytics|öğrenme analitiği]] ile bağlantılı bir bulgu.
 
+Sichuan, Çin’deki 105 kırsal ilkokulda 4-6. sınıflardaki 8.647 öğrenciyle yürütülen kayıtlı bir [[rct|RCT]]’de, YZ güdümlü [[adaptive-learning|uyarlanabilir]] bilgisayar destekli öğrenme (BDÖ) ne eşleştirilmiş uyarlanabilir olmayan bir programa ne de hiç BDÖ’ye karşı matematik başarısı kazanımı üretti ([[ma-ai-cal-rct-rural-china-2026|Ma ve ark., 2026]]). Matematik başarısı kontrol grubuna göre z-puanına dönüştürüldü ve sıfır sonuç madde güçlüğü ile hane halkı serveti boyunca korundu.
+
 **Yalnızca öğretmenlik değil, görev tasarımı.** 13 ilköğretim öğretmeni adayından alınan 158 kodlanmış metin birimini inceleyen Ledezma ve ark. (2026), GenAI ile tasarlanan geometri görevlerinin yüksek bilişsel talep hedeflediğini ancak kapalı yönergeler yazdığını ve birinin yanlış bir ölçek içerdiğini (4 m’lik uzunluk 8 cm olarak çizilmiş, 1 m = 4 cm diye belirtilmiş) bulmuştur ([[ledezma-geometry-task-design-genai-preservice-2026|Ledezma ve ark., 2026]]).
 
 **Algısal gösterim kendi başına bir görev tasarımı değişkenidir:** [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|Zhang ve ark. (2026)]], işlem sırası problemlerindeki görsel ipucu tasarımlarının iskeleler ve verimli güçlükler olarak ayrıldığını buldu. 688 altıncı sınıf öğrencisinden 19.952 veri noktasına ipucu koşuluna özgü BKT modelleri uydurarak, nötr renkle uyumlu aralığın (CSNC) tutarlı bir iskele olduğunu buldular — son testte ipucusuz referansın önüne geçen tek koşul (B = 0,33, p = ,011). Uyumsuz renkle nötr aralık (NSIC) en düşük tahmin oranını (0,190), en yüksek öğrenme oranını (0,0379) ve en düşük unutma oranını (0,0054) üretti.
 
-**Problem kurma kazanımları yüzeyde kalır.** 57 matematik öğretmeni adayı kesir bölmesi problemlerini Gemini öncesinde ve Gemini ile kurduğunda, rubrik puanları 8 üzerinden 5,95’ten 6,65’e yükseldi. Kazanım bağlam ve dildeydi; problem türü ve çözülebilirliğin hareket edecek yeri yoktu ve kesir bölmesinin bir anlamına başvurma 1,00 tabanından 1,37’ye çıktı ([[incikabi-fraction-division-problem-posing-genai-2026|Incikabi, 2026]]).
+**Problem kurma kazanımları yüzeyde kalır.** 57 matematik öğretmeni adayı kesir bölmesi problemlerini Gemini öncesinde ve Gemini ile kurduğunda, [[rubrics|rubrik]] puanları 8 üzerinden 5,95’ten 6,65’e yükseldi. Kazanım bağlam ve dildeydi; problem türü ve çözülebilirliğin hareket edecek yeri yoktu ve kesir bölmesinin bir anlamına başvurma 1,00 tabanından 1,37’ye çıktı ([[incikabi-fraction-division-problem-posing-genai-2026|Incikabi, 2026]]).
 
 **Bir memnuniyet cezası.** Bir LLM öğretmenini yanıt vermeye bırakmak yerine bir [[productive-failure|verimli başarısızlık]] planı üzerinden yönlendirmek, 17 öğrencili bir lise çalışmasında strateji sadakatini yükseltmiş ve oturum başına 2,6 çözüm denemesi üretmiş, ancak öğrenciler verimli başarısızlık öğretmenini bir temel koşuldan daha az yardımcı bulmuştur ([[puech-pedagogical-steering-llm-productive-failure-2025|Puech ve ark. (2025)]]).
 
@@ -111,6 +117,7 @@ Matematik eğitimi, matematiğin güçlü bilişsel öğretmen ve ITS araştırm
 - **YZ puanlamada yüzey-biyçim kırılganlığına dikkat edin.** [[representation-robustness-llm-math-problem-solving|Temsil duyarlılığı]], eşdeğer problemlerin YZ yanıtlarını değiştirebileceği anlamına gelir — YZ tabanlı matematik değerlendirmesi için bir geçerlilik riski; yüksek riskli puanlamada [[human-in-the-loop-ai|insan incelemesini]] tercih edin.
 - **YZ’yi kişiselleştirilmiş alıştırma eşiğini düşürmek için kullanın.** [[ai-powered-personalized-learning-elementary-fractions-2026|Uyarlamalı platformlar]], matematik öğrenme güçlüğü yaşayan öğrencilerin kesir kavrayışını iyileştirdi; farklılaştırılmış desteğe ihtiyacı olan öğrenenler için YZ-uyarlamalı araçları seçici biçimde konuşlandırın.
 - **Öğretmeni YZ tarafından üretilen öğretim materyallerinin kontrolünde tutun.** [[teacher-control-ai-generation-math-visuals|Öğretmenin YZ görselleri üzerindeki kontrolü]], YZ verimliliğini pedagojik doğrulukla dengeleyen bir çerçeveyi destekler.
+- **Modelleme görevlerini düzenlemeye ve ihtiyaca göre seçin.** [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya ve Yildiz Durak (2026)]]’ın üç turlu Delphi paneli, ChatGPT-4o aracılığıyla yürütülen 18 matematiksel modelleme etkinliğini sınıflandırdı; her birini modelleme yeterliliğine, dört sosyal olarak paylaşılan düzenleme özelliğine ve hizmet ettiği kolektif psikolojik ihtiyaca göre etiketledi. Bunları çıktının ne kadar etkileyici göründüğüne göre değil, besledikleri düzenleme özelliğine ve ihtiyaca göre seçin; etkinlikler bağlama erişim, model inşası ve değerlendirme boyunca işleve göre kümelenir.
 
 ## Yaygın yanlış anlamalar
 

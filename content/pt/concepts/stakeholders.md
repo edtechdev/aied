@@ -1,17 +1,21 @@
 ---
 title: Partes interessadas
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-11-08T12:38:41-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -30,18 +34,18 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## Perguntas para refletir
 
-- A página argumenta que o mesmo sistema de IA parece diferente de cada ponto de vantagem — uma ferramenta que um estudante vivencia como apoio pode parecer, para um professor, um risco de integridade e, para um administrador, uma decisão de governança. Com qual papel você mais se identifica, e o que você acha que tende a perder de vista dos outros?
+- O mesmo sistema de IA parece diferente de cada ponto de vantagem: uma ferramenta que um estudante vivencia como apoio pode parecer, para um professor, um risco de integridade e, para um administrador, uma decisão de governança. Com qual papel você mais se identifica, e o que você acha que tende a perder de vista dos outros?
 - Antes de continuar a leitura, tente listar todos, na sua instituição, que são tocados por uma decisão sobre IA na educação — além de apenas estudantes e professores. Quem você esqueceu, e o que cada um deles mais se importaria?
 - Se quem aprende, professores, administradores, desenhistas instrucionais e formuladores de política têm necessidades e competências distintas, quem deveria ter a palavra final sobre como uma ferramenta de IA é implantada — e por quê?
 - O \"apoio personalizado\" de um estudante pode ser simultaneamente o \"risco de integridade\" de um professor. Como você desenharia uma conversa ou um processo que desse peso genuíno à preocupação de cada parte interessada, em vez de deixar a voz mais alta vencer?
 
 ## Introdução
 
-A [[ai-education|IA na educação]] é fundamentalmente sobre pessoas — quem aprende e os educadores cujo trabalho ela transforma, e os líderes e desenhistas que decidem como ela é usada. Compreender as partes interessadas distintas é essencial porque o mesmo sistema de IA parece muito diferente de pontos de vantagem diferentes: uma ferramenta que um estudante vivencia como apoio personalizado pode parecer, para um professor, um risco de integridade; para um administrador, uma decisão de aquisição e governança; e para um desenhista, uma escolha pedagógica. A base de conhecimento organiza a cobertura desses públicos em várias páginas de conceito.
+A [[ai-education|IA na educação]] é fundamentalmente sobre pessoas — quem aprende e os educadores cujo trabalho ela transforma, e os líderes e desenhistas que decidem como ela é usada. Compreender as partes interessadas distintas é essencial porque o mesmo sistema de IA parece muito diferente de pontos de vantagem diferentes: uma ferramenta que um estudante vivencia como apoio personalizado pode parecer, para um professor, um risco de integridade; para um administrador, uma decisão de aquisição e governança; e para um desenhista, uma escolha pedagógica. Cada um desses públicos é estudado como um papel distinto, com suas próprias necessidades e base de evidências.
 
 ## O cenário das partes interessadas
 
-- **Quem aprene (estudantes).** O público primário — estudantes do [[k-12|K-12]], do [[higher-ed|ensino superior]] e da [[adult-learning|aprendizagem adulta]]. A base de conhecimento cobre quem aprende por meio de [[student-experience|experiência do estudante]], [[student-engagement|engajamento do estudante]], [[misconceptions|equívocos]], [[student-modeling|modelagem do estudante]], [[well-being|bem-estar]] e [[agency|agência]]. O [[ai-literacy|letramento em IA]] de quem aprende, a autorregulação ([[self-regulated-learning|aprendizagem autorregulada]]) e o risco de [[cognitive-offloading|dependência excessiva]] são preocupações centrais.
+- **Quem aprende (estudantes).** O público primário — estudantes do [[k-12|K-12]], do [[higher-ed|ensino superior]] e da [[adult-learning|aprendizagem adulta]]. O lado de quem aprende está documentado por meio de [[student-experience|experiência do estudante]], [[student-engagement|engajamento do estudante]], [[misconceptions|equívocos]], [[student-modeling|modelagem do estudante]], [[well-being|bem-estar]] e [[agency|agência]]. O [[ai-literacy|letramento em IA]] de quem aprende, a autorregulação ([[self-regulated-learning|aprendizagem autorregulada]]) e o risco de [[cognitive-offloading|dependência excessiva]] são preocupações centrais.
 - **Professores e corpo docente.** Educadores que integram a IA à instrução. Cobertos por [[teacher-role|papel do professor]], [[teacher-ai-competency|competência docente em IA]], [[teacher-education|formação de professores]], [[educational-development|desenvolvimento educacional]] e [[tpack|TPACK]]. Os professores enfrentam o duplo desafio de usar a IA no próprio ensino e de ensinar os estudantes a usá-la de forma responsável (veja [[pedagogy|pedagogias e estratégias de ensino]]).
 - **Desenhistas instrucionais e tecnólogos da aprendizagem.** Os profissionais que desenham cursos, currículos e experiências de aprendizagem em torno da IA. Relacionados ao [[learning-design|desenho da aprendizagem]] (a disciplina) e ao [[curriculum-design|desenho curricular]], embora as *pessoas/o papel* de desenhista instrucional ainda não seja uma página dedicada — está agrupado aqui.
 - **Administradores e líderes institucionais.** Reitores, diretores, CIOs e líderes que definem política, alocam recursos e governam a adoção. Cobertos por [[administrator|administrador]] e conectados a [[educational-policy-ai|política de IA na educação]], [[governance|governança]] e [[regulation|regulação]].
@@ -59,11 +63,11 @@ A [[ai-education|IA na educação]] é fundamentalmente sobre pessoas — quem a
 
 ## Identidade entre públicos
 
-Um fio comum entre essas partes interessadas é a **identidade** — o senso de quem se é e de quem se está se tornando em relação à IA e ao domínio. A base de conhecimento trata a identidade como distribuída entre públicos, e não como pertencente a um único grupo.
+Um fio comum entre essas partes interessadas é a **identidade** — o senso de quem se é e de quem se está se tornando em relação à IA e ao domínio. A identidade é distribuída entre os públicos, em vez de pertencer a um único grupo.
 
 - **Identidade de quem aprende** — a identidade disciplinar, profissional, criativa e acadêmica em evolução dos estudantes ([[learner-identity|identidade de quem aprende]]). Ela é distinta, mas causalmente conectada, da [[agency|agência]]: a agência é a capacidade [[situated-learning|situada]] de agir, enquanto a identidade é o senso durável de si que se acumula a partir de atos agênticos e é ameaçado pela perda de autoria e pela dúvida sobre a competência sob a IA.
 - **Identidade do professor** — a autocompreensão profissional dos educadores ([[teacher-role|papel do professor]]), ressignificada pela IA como uma questão de propósito e de papel, e não apenas de habilidades (veja [[laidlaw-genai-identity-crisis-faculty-2026|a GenAI como crise de identidade]]).
-- **Desenhistas e líderes** — a identidade profissional também molda como desenhistas instrucionais, [[administrator|administradores]] e formuladores de política se orientam em relação à IA, embora a cobertura explícita de identidade da base de conhecimento se concentre em quem aprende e nos professores.
+- **Desenhistas e líderes** — a identidade profissional também molda como desenhistas instrucionais, [[administrator|administradores]] e formuladores de política se orientam em relação à IA, embora a evidência explícita sobre identidade se concentre em quem aprende e nos professores.
 
 A identidade é a âncora humana do cenário das partes interessadas: é o que a IA precisa apoiar (e não corroer) para cada público, e é o construto que conecta páginas de papel de outro modo separadas — a [[learner-identity|identidade de quem aprende]], a [[agency|agência]] e o [[teacher-role|papel do professor]] em particular. Onde a agência diz respeito ao *controle* e a identidade diz respeito ao *si*, o desenho da IA precisa preservar ambos: o controle sobre a própria aprendizagem e um senso robusto e autoral de quem se é no domínio.
 
@@ -78,7 +82,7 @@ A identidade é a âncora humana do cenário das partes interessadas: é o que a
 
 **"As partes interessadas na IA na educação compartilham interesse no mesmo resultado."** Seus interesses estão frequentemente em tensão direta, e o mesmo recurso é lido de forma diferente por papel: o "apoio personalizado" de um estudante pode ser simultaneamente o "risco de integridade" de um professor. Processos de desenho que presumem um objetivo comum resolverão essa tensão por acidente, em favor de quem fala mais alto.
 
-**"Dar voz a cada grupo de partes interessadas resolve o conflito."** Consulta não é ponderação. O próprio enquadramento da página coloca a questão de desenho em como dar a cada preocupação **peso genuíno em vez de deixar a voz mais alta vencer**, o que é um problema de procedimento — quem decide, com que evidência e com que possibilidade de recurso —, e não um problema de comunicação.
+**"Dar voz a cada grupo de partes interessadas resolve o conflito."** Consulta não é ponderação. A questão de desenho é como dar a cada preocupação **peso genuíno em vez de deixar a voz mais alta vencer**, o que é um problema de procedimento — quem decide, com que evidência e com que possibilidade de recurso —, e não um problema de comunicação.
 
 **"A análise de partes interessadas é um exercício de fase inicial."** As tensões persistem na operação, porque os papéis continuam a interpretar o mesmo sistema de formas diferentes. Uma camada de [[personalized-learning|personalização]] voltada ao estudante e um painel de integridade voltado ao corpo docente são os mesmos dados vistos de duas posições, e o conflito reaparece sempre que um deles é ajustado.
 

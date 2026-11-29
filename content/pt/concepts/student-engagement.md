@@ -1,7 +1,7 @@
 ---
 title: Engajamento do estudante
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -11,10 +11,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/student-engagement
-source_updated: "2026-11-16T05:34:40-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -81,6 +85,8 @@ Quando postar é avaliado com nota, uma contagem de postagens não consegue sepa
 - **A percepção fisiológica acrescenta uma modalidade — e um problema de linha de base.** O [[e3sense-multimodal-learner-engagement-sensing-2026|E3Sense]] colocaliza EEG de eletrodos secos, óculos de rastreamento ocular e eletrodos eletrodérmicos frontais na cabeça e prevê 450 avaliações de engajamento no nível do segmento a partir de 30 participantes universitários em uma escala ordinal de cinco níveis: o AdaBoost sobre a representação [[multimodal|multimodal]] fundida alcançou 75,0% de precisão balanceada dentro de um nível, contra 63,0% de prever sempre a avaliação mais comum. A estreiteza dessa lacuna é o ponto — o crédito dentro de um nível entrega à linha de base sem sensores a maior parte de sua pontuação em avaliações enviesadas —, e perguntar a quem aprende o que engajamento significa para eles moveu a mesma medida de 64,6% para 71,5%, evidência de que o rótulo de [[self-report-measures|autorrelato]], e não apenas o sensor, decide o que tal analítica pode alegar.
 - **As restrições de equidade precisam de sujeitos retidos para se sustentar.** O regularizador direcionado a gênero de um estimador de atenção multimodal reduziu a lacuna de MAE de validação de 0,02 para 0,005, mas aumentou tanto a lacuna quanto o erro do pior grupo em sujeitos retidos, de modo que a validação repetida e consciente de subgrupos no nível do sujeito pertence a qualquer afirmação de percepção de engajamento ([[student-attention-estimation-fairness-2026|Fragkiadakis et al. (2026)]]).
 - **O engajamento como sinal de modelagem de quem aprende:** a [[engagement-intensity-learner-modeling|intensidade do engajamento como sinal de modelagem de quem aprende]] usa a força do engajamento para informar sistemas de IA adaptativos, posicionando as métricas de engajamento como insumos para a [[student-modeling|modelagem de estudante]] e a [[adaptive-learning|aprendizagem adaptativa]], e não meramente como saídas de avaliação.
+
+**A conclusão pode ser a medida de engajamento — se a tarefa couber no tempo.** Em um [[rct|ensaio randomizado]] pré-registrado flamengo com 2.440 estudantes do ensino médio, a desistência foi tratada como desfecho, e não como incômodo: o módulo cabia em três períodos supervisionados de 50 minutos, de modo que um estudante que parava havia escolhido se desengajar. A alocação a um chatbot ajustado ao currículo elevou a conclusão em 13,2 pontos percentuais contra uma linha de base de 23,8% no controle, enquanto um chatbot genérico não produziu mudança significativa. As duas ferramentas também selecionaram concluintes diferentes. O braço genérico reteve estudantes com maior desempenho prévio (0,079 DP, p < 0,001) e maior autoconfiança de base (p = 0,007), ao passo que o braço ajustado praticamente neutralizou a seleção por habilidade (uma diferença de 0,032 DP, p = 0,082) ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez e De Witte, 2025]]). O atrito diferencial é, portanto, tanto um resultado de engajamento que se pode relatar quanto uma ameaça a qualquer estimativa de aprendizagem calculada apenas sobre quem concluiu.
 
 ## Engajamento versus aprendizagem
 

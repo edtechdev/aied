@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -85,6 +85,7 @@ Uhandisi wa ilani ni kiini cha matumizi yenye ufanisi ya [[generative-ai|akili b
 
 - **Utambulisho wa mfano, si maneno ya ilani, huendesha makubaliano ya LLM–binadamu katika kuweka kodi.** Katika mtengano uliodhibitiwa wa [[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith et al. (2026)]], aina ya ilani haikuwa na umuhimu (F = 1.77, p = 0.136, partial η² = .03) wakati kigezo cha mfano kilibeba partial η² = .19. Kuongeza fasili au maelekezo ya kina kulidhoofisha ugunduzi wa orodha hata kilipopunguza makosa kwenye hukumu za fasili sahihi, na bei haikufuatilia ubora: Gemini 2.5 Pro iligharimu \$178.13 lakini ilifanya vibaya kuliko GPT-4.1 Full kwa \$56.77.
 - **Ingiza jina la nadharia, si maandishi yake yote.** [[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] wanaonyesha kuwa ilani ya nadharia iliyotajwa kwa jina ilishinda makala zilizotolewa kwa manufaa (4.40 dhidi ya 3.20) na uthabiti (3.80 dhidi ya 2.40), wakati maandishi kamili yalishinda tu kwenye upatanisho wa nadharia (4.60 dhidi ya 3.60).
+- Vielelezo vinne vilivyothibitishwa vilipandisha uwezekano wa kukusanywa (compilability) wa vizuizi vya kupotosha (distractors) vya Parsons vilivyozalishwa kutoka 0.5787 hadi 0.6417, ongezeko la jamaa la 10.91%, huku utofauti (divergence) ukiongezeka kwa vizuizi vya msingi wa mantiki (30.4% hadi 34.2%) lakini si kwa vya msingi wa mbinu (22.1% hadi 21.3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 - **Ilani zisizo wazi huacha alama katika mazungumzo.** Alama ya kikundi cha ubora wa chini ilikuwa mzunguko wa ufafanuzi unaojirudia (IC→IC, Z = 3.25), uliofuatiliwa hadi ilani zisizo wazi na uelewa mbaya wa AI, na ukibeba pengo kubwa zaidi la kuchanganyikiwa (2.12 dhidi ya 3.82); utatuzi wa ilani kwenye kumbukumbu halisi huulenga unapotokea ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 

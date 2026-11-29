@@ -1,7 +1,7 @@
 ---
 title: "Öğrenci Desteği ve Başarısı"
 created: "2026-10-14T22:05:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -16,6 +16,10 @@ confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-10-01"
@@ -29,7 +33,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
 connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026]
@@ -103,15 +107,19 @@ Destek sistemleri öğrenciler üzerinde hareket eder, bu da hata kiplerini bir 
 
 Bu literatürde kalıcılık teknik değil örgütsel bir özelliktir. CSUN programı dört yıl ayakta kaldı; çünkü kanal merkezi olarak sahiplenildi, Lisans Öncesi Çalışmalar Ofisi ve Kayıt İşleri Ofisi'nin ortak gözetiminde yürütüldü ve tutarlı bir ses için tek bir iletişim uzmanı tarafından yazıldı. Hedeflemesi eşit biçimde örgütsel bir nedenden dolayı zayıfladı: öğrenci verisi merkezileştirilmediğinden, bir mali yardım hatırlatması bir ofisin başvurmamışları belirlemesini, diğerinin alt kümeyi aktarmasını gerektirdi; bu sürtünme, hedefli kampanyaların AY2018-19'da tüm kampanyaların %36'sından AY2022-23'e kadar %6'sına düşmesi için yeterince yükümlüydü. İşin nerede durduğu, verinin kimin sahibi olduğu ve birimler arası koordinasyonun sürdürülebilir olup olmadığı, bir destek sisteminin gerçekte neler yapabileceğine karar verir — bu nedenle iş, yalnızca dağıtıma değil, [[change-management|değişim yönetimi]], [[governance|YZ yönetişimi]] ve [[educational-policy-ai|eğitimde YZ politikası]] unsurlarına bağlıdır.
 
+Otomatik erişilebilirlik bakım demek değildir: sıkıntı, engellilik ve geçim zorluğu yorum, eskalasyon ve yanıttan sorumlu birini gerektirir (Zagami, 2026). Bu da adı konmuş bir eskalasyon yolunu ve bu yoldan hesap vermesi istenebilecek bir kişiyi, sistem başarısız olduğunda devreye giren bir yedek değil kurumsal koşulların parçası yapar ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
+
 ## İlgili kavramlarla bağlantılar
 
-Öğrenci desteği, öğrenciye dönük karşılık olarak [[student-experience|öğrenci deneyimi]] ile bağlantılıdır — kurumun tarafından değil öğrencinin tarafından görülen aynı teknolojiler — ve desteğe ihtiyaç duyan öğrencilerin onu gerçekten elde ettiği mekanizma için [[help-seeking|yardım arama]] ile; ulaşım çalışmaları ve derse özgü asistanların ikisi de sorma maliyetini düşürme girişimidir. [[learning-analytics|Öğrenme analitiği]], dağılımı besleyen tahmini, [[student-modeling|öğrenen modellemesi]] ile [[knowledge-tracing|bilgi i̇zleme]] altındaki modelleri ve [[recommender-systems-and-learning-paths|öneri sistemleri]] tavsiye katmanını sahiplenir. Kampüs ruh sağlığı ve önleme sistemleri aracılığıyla [[well-being|i̇yi olma hali]] ile, tamamlamayı izleyen sonuç olarak [[career-development-and-readiness|kariyer gelişimi]] ile, puana dayanarak hareket etmenin riskleri aracılığıyla [[equity-in-ai-education|eşitlik]] ve [[privacy|gizlilik]] ile ve bunların hiçbirinin sürdürülüp sürdürülmeyeceğine karar veren roller ve süreçler olarak [[administrator|yöneticiler]], [[stakeholders|paydaşlar]] ve [[change-management|değişim yönetimi]] ile bağlantılıdır. [[learning-gains|Öğrenme kazanımları]] komşu ölçüm düğümüdür: sonuçları öğretimsel değil idaridir ve ikisi birlikte harekete geçmez.
+Öğrenci desteği, öğrenciye dönük karşılık olarak [[student-experience|öğrenci deneyimi]] ile bağlantılıdır — kurumun tarafından değil öğrencinin tarafından görülen aynı teknolojiler — ve desteğe ihtiyaç duyan öğrencilerin onu gerçekten elde ettiği mekanizma için [[help-seeking|yardım arama]] ile; ulaşım çalışmaları ve derse özgü asistanların ikisi de sorma maliyetini düşürme girişimidir. [[learning-analytics|Öğrenme analitiği]], dağılımı besleyen tahmini, [[student-modeling|öğrenen modellemesi]] ile [[knowledge-tracing|bilgi izleme]] altındaki modelleri ve [[recommender-systems-and-learning-paths|öneri sistemleri]] tavsiye katmanını sahiplenir. Kampüs ruh sağlığı ve önleme sistemleri aracılığıyla [[well-being|iyi olma hali]] ile, tamamlamayı izleyen sonuç olarak [[career-development-and-readiness|kariyer gelişimi]] ile, puana dayanarak hareket etmenin riskleri aracılığıyla [[equity-in-ai-education|eşitlik]] ve [[privacy|gizlilik]] ile ve bunların hiçbirinin sürdürülüp sürdürülmeyeceğine karar veren roller ve süreçler olarak [[administrator|yöneticiler]], [[stakeholders|paydaşlar]] ve [[change-management|değişim yönetimi]] ile bağlantılıdır. Ayrıca destek çalışmalarının üretmeye çalıştığı sonuç olan [[belonging|aidiyet]] ile ve öğrencilerin yardıma ihtiyaç duyduklarını ilk etapta kabul etmelerinin koşulu olarak [[pedagogical-safety|psikolojik güvenlik]] ile de bağlantılıdır.
+
+[[learning-gains|Öğrenme kazanımları]] komşu ölçüm düğümüdür: sonuçları öğretimsel değil idaridir ve ikisi birlikte harekete geçmez.
 
 ## Yaygın yanlış anlamalar
 
 **“Hangi öğrencilerin zorlanacağını öngörmek, müdahalenin kendisidir.”** Öngörü, desteğin girdisidir; destek değildir. Kanıt bunları bilerek ayırır. Bir puanla sonlanan erken uyarı panosu, yardım eklemeden ölçüm eklemiş olur.
 
-**“Kalıcılığı artıran bir elde tutma programı, YZ’nin işe yaradığını kanıtlar.”** Programın işe yaradığını kanıtlar ve YZ katmanı, tetiklediği erişimden ayrı olarak değerlendirilmelidir. California State University, Northridge’de üretken olmayan bir metin mesajı sohbet robotu olan CSUNny’nin dört yıllık rastgele bir çalışması, **iki lisans kohortu (N = 8.708)** üzerinden **sekiz dönem** boyunca ve **yıllık çıkma oranları hiç %4’ü aşmadan** izlemiştir; bu, *mesajlaşmaya* ilişkin güçlü bir alıcılık sonucudur ve üretken ya da öngörücü bir sistemin aynı sonucu vereceğinin kanıtı değildir.
+**“Kalıcılığı artıran bir elde tutma programı, YZ’nin işe yaradığını kanıtlar.”** Programın işe yaradığını kanıtlar ve YZ katmanı, tetiklediği erişimden ayrı olarak değerlendirilmelidir. CSUNny denemesi sınırı doğrudan gösterir: sekiz dönem boyunca %4’ün altında kalan bir vazgeçme oranı *mesajlaşmaya* ilişkin bir sonuçtur; üretken ya da öngörücü bir sistemin aynı sonucu vereceğinin kanıtı değildir.
 
 **“Sonuç merdiveni çöker: etkileşim, elde tutmadır.”** Her basamak farklı bir şeyi ölçer (kaydolma, yanıt verme, devam etme, tamamlama) ve bir program alt basamakları hareket ettirirken üst basamakları düz bırakabilir. Yanıt veren payı başarı olarak raporlamak, tam olarak bu yerine koymayı işler.
 

@@ -10,10 +10,14 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 translation_of: concepts/speech-and-voice-technologies
-source_updated: "2026-11-21T05:22:19-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -24,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [language-learning, conversational-ai, accessibility, assistive-technology, assessment, authentic-assessment, human-in-the-loop-ai, multimodal, inclusive-learning, equity-in-ai-education]
 connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, tts-dialogue-lessons-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -80,7 +84,7 @@ Aynı ses yığını artık ters yön için de önerilmektedir: [[voice-based-ai
 
 ## Sözlü ve Sözlü-Tabanlı Değerlendirmede YZ
 
-Sözlü değerlendirme her zaman pedagojik olarak güçlü ve lojistik olarak pahalı olmuştur; konuşma teknolojisi şimdi maliyet tarafına saldırmaktadır. [[asynchronous-oral-assessment-2026|Pentland, Lowenthal ve Krier (2026)]], eşzamanlı olmayan [[oral-assessment|sözlü değerlendirmeleri]] (AOA) betimler: tam ihtiyaç anında sunulan istek metinleri, geri dönülemeyen kısa süreli web kamerası yanıtları ve otomatik üretilmiş metinler eşliğinde gömülü rubriklere göre puanlama. Programlama kısıtı olmaksızın tek bir öğretim elemanının verdiği iki ders boyunca öğrenciler AOA’larda yüz yüze çoktan seçmeli sınavlara göre daha yüksek puan aldı — Çalışma 2’de belirgin biçimde (ara sınav ortanca 92,5’e karşı 70, p < 0,001; final 94,2’ye karşı 86,4, p = 0,002) ve Çalışma 1’de yönsel olarak; biçimler arası korelasyonlar orta düzeydeydi (τ = 0,44; τ = 0,25, anlamlı değil). Öğrenciler daha etkin hazırlanmaya yöneldi; %90,91’i biçimi yazılı sınavlardan daha çok iş yeri iletişimine yakın buldu ve %81,82’si içerikle daha etkin biçimde etkileşim kurduğunu bildirdi. Yazarlar bunların biçim puanı farklılıkları olduğu — [[learning-gains|öğrenme kazanımlarının]] kanıtı olmadığı — ve dürüstlük avantajının çıkarım yoluyla elde edildiği, ölçülmediği konusunda dikkatli davranır; bir LLM ile yeniden puanlama denetimi, öğretim elemanı puanlarının sistematik biçimde daha yüksek olduğunu ve orta-iyi düzeyde bir uyum bulunduğunu göstermiştir (ICC 0,73 ve 0,60), bu [[automated-assessment|otomatik puanlamanın]] bir onayından çok bir güvenilirlik denetimi olarak sunulmaktadır.
+Sözlü değerlendirme her zaman pedagojik olarak güçlü ve lojistik olarak pahalı olmuştur; konuşma teknolojisi şimdi maliyet tarafına saldırmaktadır. [[asynchronous-oral-assessment-2026|Pentland, Lowenthal ve Krier (2026)]], eşzamanlı olmayan [[oral-assessment|sözlü değerlendirmeleri]] (AOA) betimler: tam ihtiyaç anında sunulan istek metinleri, geri dönülemeyen kısa süreli web kamerası yanıtları ve otomatik üretilmiş metinler eşliğinde gömülü [[rubrics|rubriklere]] göre puanlama. Programlama kısıtı olmaksızın tek bir öğretim elemanının verdiği iki ders boyunca öğrenciler AOA’larda yüz yüze çoktan seçmeli sınavlara göre daha yüksek puan aldı — Çalışma 2’de belirgin biçimde (ara sınav ortanca 92,5’e karşı 70, p < 0,001; final 94,2’ye karşı 86,4, p = 0,002) ve Çalışma 1’de yönsel olarak; biçimler arası korelasyonlar orta düzeydeydi (τ = 0,44; τ = 0,25, anlamlı değil). Öğrenciler daha etkin hazırlanmaya yöneldi; %90,91’i biçimi yazılı sınavlardan daha çok iş yeri iletişimine yakın buldu ve %81,82’si içerikle daha etkin biçimde etkileşim kurduğunu bildirdi. Yazarlar bunların biçim puanı farklılıkları olduğu — [[learning-gains|öğrenme kazanımlarının]] kanıtı olmadığı — ve dürüstlük avantajının çıkarım yoluyla elde edildiği, ölçülmediği konusunda dikkatli davranır; bir LLM ile yeniden puanlama denetimi, öğretim elemanı puanlarının sistematik biçimde daha yüksek olduğunu ve orta-iyi düzeyde bir uyum bulunduğunu göstermiştir (ICC 0,73 ve 0,60), bu [[automated-assessment|otomatik puanlamanın]] bir onayından çok bir güvenilirlik denetimi olarak sunulmaktadır.
 
 [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton (2025)]], gerekçeyi inceleme biçiminde sunar: sözlü sınavlar gerçek zamanlı ve etkileşimli olduğundan öğrenciler yanıtları önceden üretip ezberleyemez ve biçim, [[bloom-taxonomy|Bloom taksonomisinin]] daha üst düzeylerinde akıl yürütmeyi değil hatırlamayı sorgular. [[personalized-learning|Kişiselleştirme]], özgünlük, işe hazırlık ve daha derin bilgi gibi faydaları, adlandırılmış maliyetlerle gelir: programlama ve lojistik, [[anxiety-and-stress|öğrenen kaygısı]] ve cinsiyet, etnik köken, dil, yanıt hızı ve anonim olmayan puanlama çevresindeki yanlılık riski — ancak kanıtlar, sözlü sınavların dizleksisi olanlar dâhil bazı öğrenenler için yazılı sınavlar kadar kapsayıcı olabileceğini düşündürür.
 

@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, teacherserver]
 title: Yükseköğretim
 created: "2026-10-14T21:28:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, educational-development]
 technology: [generative-ai]
@@ -11,10 +11,14 @@ level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
 confidence: high
 translation_of: concepts/higher-ed
-source_updated: "2026-11-18T05:55:00-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -64,6 +68,8 @@ Sınıf dışındaki YZ konuşlandırması bir tüketici koruma sorusu haline ge
 
 303 lisans öğrencisi üzerinde yürütülen hiyerarşik bir regresyon, algılanan kaynakların ve öğretmen desteğinin YZ okuryazarlığı varyansının %29’unu, önceki dijital yeterliğin %3’ünü, psikolojik engelin %6’sını açıkladığını gösterdi (toplam R² = 0,39); teknoloji [[anxiety-and-stress|kaygısı]]nın ilişkisi tam modelde yalnızca eleştirel değerlendirme ve etik yeterlik için pozitife döndü ([[ai-literacy-determinants-university-students-2026|Chow ve ark. (2026)]]).
 
+Dört Avustralya üniversitesinde 8.021 tamamlanmış anketten gelen 2.802 açık uçlu yanıtın %87’si olumlu bir etki, %38,2’si ise olumsuz bir etki tanımladı; yani kazanç ve maliyet çoğu zaman aynı yanıtta bir arada geldi ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]). Ağırlık teknolojiye göre değil, aktöre göre bölünüyor: olumlu ifadeler öğrencilerin kendi çalışma hamlelerine bağlanırken, kurumsal öğretim ve değerlendirmeyle ilgili 120 yanıtın %85,8’i olumsuzdu.
+
 Sınıfın ötesinde, yapay zeka öğrencilere kurumun kendisi aracılığıyla ulaşıyor — danışmanlık, erişimi genişletme, yönlendirme ve kıt desteğin tahsisi — ve bunu [[student-support-and-success|öğrenci desteği ve başarısı]] kendi kanıt gövdesi olarak bir araya getiriyor. Ölçekle ilgili temel ikazı, kayıt için yapılan hatırlatmaların bir son tarihi 34 puan kaydırdığı, mezuniyeti, kredileri ve not ortalamasını ise hiç değiştirmediği dört yıllık bir randomize değerlendirmeden geliyor (N = 8.708).
 
 ### Lisansüstü ve mesleki eğitim
@@ -94,7 +100,7 @@ Bir saatlik YZ ile özel ders, 2.383 yetişkinle yürütülen 2.469 oturum boyun
 
 ### Değerlendirme ve dürüstlük
 
-[[academic-integrity|Akademik dürüstlük]] ile [[ai-assessment-scale-reform|YZ değerlendirme reformu]] araştırması, üniversitelerin YZ yetisine sahip bir öğrenci kitlesi için değerlendirmeyi nasıl yeniden tasarlaması gerektiğiyle boğuşuyor. [[ai-detection|Tespit merkezli]] yaklaşımlar yerini [[authentic-assessment|özgün değerlendirme]] ve süreç temelli değerlendirmeye bırakıyor; bunlar arasında [[fenton-oral-exams-ai-authentic-assessment-2025|sözlü sınavlar]], [[roe-assessment-twins-2026|değerlendirme ikizleri]] ve [[beyond-detection-authentic-assessment-ai-2025|özgün değerlendirme yeniden tasarımı]] yer alıyor. Bu dönüşüm daha derin bir kaygıyı yansıtıyor: yapay zeka ile [[ai-tools-academic-work-cheating-2026|öğrencilerin ve kurumların kopya çekmeyi nasıl tanımladığı]] ve [[assessing-quality-ai-generated-exams-field-2025|YZ tarafından üretilen değerlendirme materyallerinin kalitesi]]. Notlandırmanın kendisinin otomasyonu, üniversitedeki açık uçlu işler olgunlaşıyor: [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko ve Drlik (2025)]], 24 yazılım mühendisliği sınav sorusuna verilen 1.885 yanıt üzerinde on bir GenAI ve cümle gömme modelini kıyasladı ve yalnızca GPTo1’in iki uzman insan notlandırıcıyla (Fleiss’in Kappa değeri 0,82) neredeyse mükemmel bir uyuma ulaştığını buldu; bağlama duyarlı modeller referans tabanlı olanları geride bırakıyor — ancak modelin sahipli API maliyetleri, yazarları kaynak kısıtlı kurumlar için hibrit, insan-denetiminde konuşlandırma önermeye yöneltti. Mesleki program düzeyinde, [[olvet-genai-scoring-open-ended-medical-2026|Olvet ve ark. (2026)]], [[llm|büyük dil modelleri]] (GPT-4)’ün klinik dönem öncesi [[medical-education|tıp]] açık uçlu sınav sorularını puanlamasının, yinelenen insan rubriği iyileştirmesinin ardından fakülte notlandırıcılarla önemli düzeyden neredeyse mükemmel düzeye kadar bir uyuma (ağırlıklı kappa en fazla 0,94) ulaşabildiğini gösteriyor; oysa yazarlar kalan tutarsızlıklara karar vermek için insanların süreçte tutulmasını hâlâ öneriyor. Bu model düzeyindeki kanıtı tamamlayan biçimde, [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat, Das, Bhaumik ve Thambi (2026)]], 21 maddelik bir üniversite eczacılık sınavını ChatGPT-5 ile notlandırdı ve nesnel maddelerde fakülteyle neredeyse mükemmel uyum (CCC 0,935–1,000) buldu; ancak kısa yanıtlı ve kompozisyon maddelerinde güvenilmez uyum buldu ve rubriğin sağlanmasının performansı tutarlı biçimde iyileştirmediğini gördü — bu durum üniversite değerlendirmesinde [[human-in-the-loop-ai|hibrit, insan-denetiminde]] notlandırma görüşünü güçlendiriyor.
+[[academic-integrity|Akademik dürüstlük]] ile [[ai-assessment-scale-reform|YZ değerlendirme reformu]] araştırması, üniversitelerin YZ yetisine sahip bir öğrenci kitlesi için değerlendirmeyi nasıl yeniden tasarlaması gerektiğiyle boğuşuyor. [[ai-detection|Tespit merkezli]] yaklaşımlar yerini [[authentic-assessment|özgün değerlendirme]] ve süreç temelli değerlendirmeye bırakıyor; bunlar arasında [[fenton-oral-exams-ai-authentic-assessment-2025|sözlü sınavlar]], [[roe-assessment-twins-2026|değerlendirme ikizleri]] ve [[beyond-detection-authentic-assessment-ai-2025|özgün değerlendirme yeniden tasarımı]] yer alıyor. Bu dönüşüm daha derin bir kaygıyı yansıtıyor: yapay zeka ile [[ai-tools-academic-work-cheating-2026|öğrencilerin ve kurumların kopya çekmeyi nasıl tanımladığı]] ve [[assessing-quality-ai-generated-exams-field-2025|YZ tarafından üretilen değerlendirme materyallerinin kalitesi]]. Notlandırmanın kendisinin otomasyonu, üniversitedeki açık uçlu işler için olgunlaşıyor: [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko ve Drlik (2025)]], 24 yazılım mühendisliği sınav sorusuna verilen 1.885 yanıt üzerinde on bir GenAI ve cümle gömme modelini kıyasladı ve yalnızca GPTo1’in iki uzman insan notlandırıcıyla (Fleiss’in Kappa değeri 0,82) neredeyse mükemmel bir uyuma ulaştığını buldu; bağlama duyarlı modeller referans tabanlı olanları geride bırakıyor — ancak modelin sahipli API maliyetleri, yazarları kaynak kısıtlı kurumlar için hibrit, insan-denetiminde konuşlandırma önermeye yöneltti. Mesleki program düzeyinde, [[olvet-genai-scoring-open-ended-medical-2026|Olvet ve ark. (2026)]], [[llm|büyük dil modelleri]] (GPT-4)’ün klinik dönem öncesi [[medical-education|tıp]] açık uçlu sınav sorularını puanlamasının, yinelenen insan [[rubrics|rubriği]] iyileştirmesinin ardından fakülte notlandırıcılarla önemli düzeyden neredeyse mükemmel düzeye kadar bir uyuma (ağırlıklı kappa en fazla 0,94) ulaşabildiğini gösteriyor; oysa yazarlar kalan tutarsızlıklara karar vermek için insanların süreçte tutulmasını hâlâ öneriyor. Bu model düzeyindeki kanıtı tamamlayan biçimde, [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat, Das, Bhaumik ve Thambi (2026)]], 21 maddelik bir üniversite eczacılık sınavını ChatGPT-5 ile notlandırdı ve nesnel maddelerde fakülteyle neredeyse mükemmel uyum (CCC 0,935–1,000) buldu; ancak kısa yanıtlı ve kompozisyon maddelerinde güvenilmez uyum buldu ve rubriğin sağlanmasının performansı tutarlı biçimde iyileştirmediğini gördü — bu durum üniversite değerlendirmesinde [[human-in-the-loop-ai|hibrit, insan-denetiminde]] notlandırma görüşünü güçlendiriyor.
 
 Üçüncü bir yol ödevin kendisini sağlamlaştırır: istemleri bozulmuş görüntüler olarak sunmak, LLM’lerin ödev tamamlama başarısızlığını %7,4’ten %55,6’ya çıkarmış ve Tesseract çıkarım hatasını %100,0’a taşımıştır; bu, dürüstlüğü tespiti tamamlayan, onun yerine geçmeyen bir içerik tasarımı olarak yeniden çerçeveler ([[airri-machine-resistant-reading-interface-2026|Salaun ve ark., 2026]]).
 

@@ -1,17 +1,21 @@
 ---
 title: Kariyer Gelişimi ve Hazırbulunuşluk
 created: "2026-10-14T22:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, professional-training]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/career-development-and-readiness
-source_updated: "2026-11-15T09:05:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -41,12 +45,15 @@ connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-em
 
 YZ meslekleri dönüştürdükçe, eğitimin kariyer gelişimindeki rolü belge sahibi olmaktan **uyum yeteneği** inşa etmeye doğru genişledi — değişen roller arasında yol bulma, ayarlama ve gelişme kapasitesi. Bu kavram eğitimi istihdam edilebilirliğe bağlar ve [[anxiety-and-stress|kaygı]] ile ilişkilidir: daha güçlü kariyer uyum becerilerine sahip öğrenciler daha az YZ kaygısı yaşar.
 
+[[deskilling|beceri körelmesini]] görmezden gelen hazırbulunuşluk iddiaları, betimledikleri becerilerden daha uzun yaşayabilir.
+
 ## Araştırmada kariyer gelişimi ve hazırbulunuşluğun görünümü
 
 - **Kariyer uyum yeteneği YZ kaygısını azaltır.** [[wang-career-adapt-abilities-ai-anxiety-english-2026|Wang (2026)]], kariyer uyum becerilerinin İngilizce öğrencileri arasında YZ kaygısını belirgin ve olumsuz biçimde yordadığını, ilişkinin çekirdek öz değerlendirmelerce kısmi olarak aracılık edildiğini gösterir; düşük uyum yeteneğine sahip grup en yüksek YZ kaygısını sergiledi. [[duan-ai-anxiety-career-decisions-college-2026|Duan vd.]], mekanizmayı SEM ile doğrular: YZ kaygısı, aşınmış kariyer uyum yeteneği yoluyla büyük ölçüde kariyer kararlarını bozar (toplam etkinin yüzde 63,35’i) ve öz yeterlilik sınırlı bir tamponluk sundu. [[ustun-ai-anxiety-job-finding-anxiety-2026|Üstün & Danacıoğlu]], 1.057 öğrenci arasında YZ kaygısı ve olumsuz YZ tutumlarının mezuniyet sonrası iş bulma kaygısını yordadığını ekler; kadınlar, sosyal bilimler alanında okuyanlar ve ikinci yıl öğrencileri en çok etkilenenlerdi. [[dag-ai-perceptions-career-anxiety-health-2026|Dağ vd.]], bunu sağlık bilimleri öğrencilerine geniletir (821, r = 0,233). Kariyer hazırbulunuşluğu böylece [[anxiety-and-stress|kariyer bağlantılı YZ kaygısı]]na karşı ampirik olarak doğrulanmış bir tampondur.
 
 - **Hazırbulunuşluk, tehdit düzeyi değil katılımı izledi.** [[ai-attitude-latent-profiles-career-development-2026|Song vd. (2026)]] çalışmasında, en YZ kaygılı profil bile en yüksek kariyer tasarımı (4,222) ve algılanan istihdam edilebilirlik (3,964) bildirdi; yanındaki olumlu profil anlamlı biçimde farklılaşmadı — böylece kaygı düzeyi kariyer hazırbulunuşluğunu göstermiyordu.
 - **YZ okuryazarlığı gerekli ama yeterli değildir.** [[ai-literacy-career-adaptability-business-2026|Testa vd.]], YZ okuryazarlığının tek başına kariyer hazırbulunuşluğu için yeterli olmadığını savunur — öğrenciler aynı zamanda uyum yeteneğine ve olumlu öz değerlendirmelere ihtiyaç duyar; bu, [[ai-literacy|YZ okuryazarlığı]]’yi doğrudan kariyer sonuçlarına bağlar. [[ai-literacy-graduate-employability-2026|Hendrawan ve Lestari (2026)]], Jakarta’da 455 son sınıf öğrencisiyle bunu niceliksel olarak test eder: kariyer uyum yeteneği belirgin bir dolaylı etki taşır (β = 0,173) ve büyüme zihniyeti yolu hiç yumuşatmadı; böylece işi zihniyet değil uyum yeteneği yapar.
+- **Hazırbulunuşun bir kısmı satın alınabilen bir performanstır:** sözlü teknik mülakat bir işe alım kapısıdır ve bunun için insan koçluğu saat başına 150–300 dolar tutar; bu da provayı çoğu öğrenci için fiyat dışı bırakırken kodlama platformları algoritmaları sessizce eğitir. Bu nedenle çok etmenli bir prova platformu bir eşitlik önlemi olarak çerçevelenir; ancak kanıt, işe alım sonuçlarına değil kullanılabilirlik ve strese ilişkin 30 dakikalık bir laboratuvar çalışmasına dayanır ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 - **Aracı inanç somut bir gelecekteki bendir.** 1.945 Çinli üniversite öğrencisiyle yapılan bir ankette, YZ okuryazarlığının algılanan istihdam edilebilirlikle ilişkisi, sınırsız kariyer zihniyetine (0,034) kıyasla üç katından fazla güçle gelecekteki iş benliği belirginliği (0,503’ten 0,201’e, dolaylı 0,117) üzerinden işledi ([[qiu-ai-literacy-employability-career-boundaries-2026|Qiu vd., 2026]]).
 - **Ölçülmüş bir yol değil, bir yapı haritası.** [[kong-ai-employability-cognitive-engagement-2026|Kong ve Zhang (2026)]], 46 yayını eleştirel bir anlatı derlemesi olarak okur ve YZ destekli öğrenme ile istihdam edilebilirlik arasına üç öğrenme süreci yerleştirir: öz düzenlemeyle bilişsel angajman, motivasyonel düzenlemeyle öz yeterlik ve kariyer keşfine köprü olarak kariyer uyum yeteneği. Kariyer uyum yeteneğini bir istihdam sonucu değil, kariyer gelişimi kaynağı olarak sınıflandırırlar. Derleme kendi verisini toplamadığı için bir etki büyüklüğü değil sınanabilir önermeler sunar ve bildirdiği her rakam dahil edilen bir çalışmaya aittir. Örneğin 120 STEM dışı öğrenciyle yürütülen on iki haftalık bir Birleşik Krallık modülü, YZ sermayesini mezuniyetten altı ay sonraki istihdam durumuyla ilişkilendirdi; rastgeleleştirilmemiş tek derslik bir tasarım bunu derse atfedemez.

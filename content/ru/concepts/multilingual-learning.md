@@ -1,6 +1,6 @@
 ---
 title: Многоязычное обучение
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 created: "2026-10-13T20:20:00-04:00"
 connected_resources: [mglearn]
 type: concept
@@ -9,10 +9,14 @@ ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, g
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 ## Справедливость и педагогика
 
 Многоязычный ИИ должен выходить за рамки перевода, чтобы отражать [[culturally-relevant-pedagogy|культурно релевантную педагогику]], — создавая контент, который является лингвистически и контекстуально уместным. Исследования [[llm-cultural-relevance-k12|культурной релевантности LLM в K-12]] и [[scaffolding-critical-engagement-genai-minority-students|критического вовлечения в GenAI среди учащихся из меньшинств]] показывают, что лингвистическое и культурное соответствие определяет, получают ли учащиеся реальную пользу. Будучи неустранённой, одноязычная предвзятость в ИИ углубляет [[digital-divide|цифровой разрыв]] и подрывает [[equity-in-ai-education|справедливость]] на [[global-south|Глобальном Юге]].
+
+Аудит образовательных принципов в отношении ИИ в 28 австралийских университетах показал, что ни один из 28 не рассматривает учащихся из неанглоязычных семей. Единственными упоминаниями языка были разрешённое использование в Университете Эдит Коуэн и запрет на перевод с помощью ИИ в Университете Бонда, что оставляет вопрос на усмотрение отдельных курсов, а не институционального принципа ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
 Трансязычие — это возможность, которую генеративные [[conversational-ai|чат-боты]] добавляют и которой у более ранних языковых инструментов не было. В [[meta-analysis-systematic-review|систематическом обзоре]] 24 исследований учащиеся просили контекстуализированные фразы и объяснения на своём языке как мост в целевой язык — использование, которое рецензенты классифицируют как новую суб-возможность, а не переупакованную ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 

@@ -1,7 +1,7 @@
 ---
 title: "AI gramotnosť"
 created: "2026-10-15T14:22:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-15"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
 > **AI gramotnosť** — znalosti, zručnosti a kritické dispozície potrebné na porozumenie, hodnotenie a efektívne používanie [[ai-technologies|technológií AI]] vo vzdelávacích kontextoch. AI gramotnosť zahŕňa základné porozumenie tomu, ako AI funguje, praktickú kompetenciu v používaní nástrojov AI, kritické [[ai-ed-evaluation|hodnotenie výstupov AI]] a etické povedomie o spoločenských dôsledkoch AI.
@@ -99,6 +104,8 @@ Disciplinárne overovanie stavia latku ešte vyššie. [[vega-baudrit-genai-univ
 **Sada dimenzií závisí od toho, koho učíme.** [[feng-ai-literacy-psychological-dimensions-2026|Feng a Carolus (2026)]] preosiali 2642 záznamov na 58 štúdií o školskom vzdelávaní a našli pod jedným názvom tri konštrukty: šesť dimenzií pre učiteľov, osem pre študentov a súbor orientovaný na rozhodovanie pre administrátorov. AI vedomosti a zručnosti, etika a spoločenské dôsledky, kompetencia v generatívnej AI a psychologická dimenzia sú spoločné pre všetky tri. Psychologická dimenzia sa delí na kognitívne prvky — uvažovanie v 20 štúdiách, [[metacognition|metakognícia]] v 8, kognitívna pripravenosť v 7 — a nonkognitívne, s postojmi v 16, [[self-efficacy|sebaúčinnosťou]] v 9, motiváciou v 9 a emocionálnou pripravenosťou v 6.
 
 Nedávna moderovaná mediácia dáva tomuto vývojovému tvrdeniu mechanizmus. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang a Zou]] prieskumovali 421 bakalárov a zistili, že gramotnosť v [[feedback|spätnej väzbe]] niesla 71,98 % asociácie medzi používaním GenAI a samovyhláseným kritickým myslením, pričom priama cesta sa po vstupe mediátora stala nevýznamnou. Reflektívne myslenie moderovalo štruktúru: pri vysokej reflexii efekt prechádzal takmer úplne cez [[feedback-literacy|gramotnosť v spätnej väzbe]], zatiaľ čo pri nízkej reflexii bolo používanie priamo asociované s kritickým myslením — vzorec, ktorý by výklad zamerený len na zručnosti nesprávne čítal ako prínos.
+
+Kalibrácia má druhý predmet: nielen to, do akej miery dôverovať výstupu, ale aj to, čo oprávňuje absencia dôkazov. Verdikt o novosti — „nenašiel som žiadnu predchádzajúcu prácu, ktorá by vzniesla tento argument; zdá sa nový" — spája vyhľadávanie, porovnanie a inferenciu z neprítomnosti nálezu a tieto tri môžu zlyhať nezávisle, takže tá istá veta môže byť dobre kalibrovaná vzhľadom na vyhľadávanie a zle kalibrovaná vzhľadom na tvrdenie ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). Disciplína, ktorú z toho odvodzujú, je kalibrácia tvrdenia — hľadaj viac, alebo tvrd menej —, čo premieňa zručnosť promptovania na úsudok o tom, čo vyšetrovanie za odpoveďou dokáže podoprieť.
 
 ## Ako sa AI gramotnosť rozvíja
 
@@ -195,6 +202,7 @@ Gramotnosť pre verejný život je iný cieľ než gramotnosť pre kurz. [[civic
 Najrozvinutejšia disciplinárna dôkazová základňa pre AI gramotnosť pochádza z [[stem-education|STEM vzdelávania]] a [[hallstrom-ai-literacy-stem-education-frontiers-2026|Hallström, Chiu, Ding, Koretsky a Li (2026)]] syntetizujú jeho desať najcitovanejších štúdií (2022–2026), aby ukázali východiskovú líniu aj jej limity. V štúdiách, ktoré tu prehľad pokrýva, je AI gramotnosť definovaná cez šesť prekrývajúcich sa konštruktov — vedomosti/zručnosti/postoje (Su & Yang 2024), konceptuálno-procedurálno-kontextuálne vedomosti (Stolpe & Hallström 2024), vedieť-rozumieť/používať-aplikovať/hodnotiť-tvoriť/etika (Ng a spol. 2022) a rámcovanie používanie–komunikácia–hodnotenie od Longa a Magerka (Hornberger a spol. 2023) — takže „konceptuálna nejednoznačnosť" odboru je problémom merania: dve štúdie môžu obe hodnotiť „AI gramotnosť" bez toho, aby hodnotili ten istý konštrukt. Len dve z desiatich ponúkajú úplné rámce. Najostrejším zistením prehľadu je asymetria: prehľadávané štúdie takmer výlučne merajú gramotnosť *študentov*, zatiaľ čo takmer nič nerozvíja gramotnosť *učiteľov*. Táto medzera zanecháva intervencie AI gramotnosti zamerané na učiteľov na predpokladoch, a nie na dôkazoch, a autori ju spájajú s praktickou požiadavkou, aby učitelia boli sami AI gramotní, keď takéto intervencie vedú.([[hallstrom-ai-literacy-stem-education-frontiers-2026|Hallström a spol., 2026]])
 
 Dôkazy o chatbotoch v týchto štúdiách hovoria proti tréningu založenému na plynulosti. Ding a spol. (2023) zistili, že doučovanie ChatGPT vo univerzitnej fyzike zvýšilo dôveru a vedomosti, ale posilnilo [[misconceptions|mylnú predstavu]] o AI ako „nadľudskej a neomylnej", a dospeli k záveru, že vzdelávanie v AI gramotnosti je „v prvom rade zlepšovaním schopností študentov kriticky myslieť pri hodnotení informácií". Xu a spol. (2026) zistili, že programovanie v STEM podporované ChatGPT zlepšilo dôveru a vedomosti, ale počítačové myslenie a samostatné myslenie zostali nezmenené — prírastky v plynulosti koexistovali s nulovým prírastkom v myslení. Obe zistenia zrkadlia obavy o [[trust-calibration|kalibrovanie dôvery]] a [[cognitive-offloading|nadmernú závislosť]] uvádzané inde v tejto literatúre: tutor, ktorý študentovi nikdy neodporuje, môže vytvoriť sebavedomých študentov, ktorí nedokážu hodnotiť. Postoj, a nie pripravenosť alebo sebaúčinnosť, sa ukázal ako najsilnejší determinant skutočného používania nástrojov AI u bakalárskych študentov STEM (Falebita & Kok 2025) a prehľad poznamenáva, že disciplinárne pokrytie v STEM je vychýlené k [[biology-education|biológii]] a fyzike, pričom technológia ako predmet takmer chýba. Pre dizajn [[discipline-specific-aied|špecifický pre disciplínu]] je praktickým varovaním prehľadu, že komplexné rámce kompetencií (UNESCO, EÚ/OECD) „často nemajú spojenie s empirickým výskumom alebo dostatočné teoretické zakotvenie" a málo z nich je použiteľných v triede.
+
 ## Čie AI zručnosti sa počítajú? Rozdelenie medzi pedagógmi a zamestnávateľmi
 
 Ústrednou otvorenou otázkou AI gramotnosti je, *ktoré* zručnosti záležia a pre koho. Štúdia Ithaka S+R, ktorá porovnávala, ako americkí pedagógovia a zamestnávatelia prioritizujú 26 zručností Rámca AI zručností HiBob, zistila, že sa zhodujú na dôležitosti len jednej (stanovenie realistických očakávaní pre prácu augmentovanú AI). Pedagógovia akcentujú **kritickú orientáciu na zodpovedné používanie** — rozpoznávanie limitov AI, [[explainable-ai|transparentnosť]] a atribúciu, ľudskú zodpovednosť, proaktívne kontrolovanie výstupu — čo zodpovedá akademickým hodnotám atribúcie, kontroly a informačnej gramotnosti. Zamestnávatelia akcentujú **zručnosti orientované na produktivitu** — hodnotenie a prepracovanie pracovného postupu, automatizáciu a [[human-ai-collaboration|tímovú spoluprácu človeka a AI]] — ktoré odrážajú efektivitu tímovo založeného pracoviska. Pretože len tri z 26 zručností vyučuje polovica alebo viac pedagógov a tie vyučované sa klonia ku kategóriám kritického používania, správa identifikuje konkrétnu **medzeru v AI zručnostiach**: celé kategórie, ktoré zamestnávatelia cenia, nie sú vo vysokoškolských kurikulách ani prioritizované, ani vyučované.([[ithaka-sr-ai-skills-college-graduates-2026|Fried, 2026]]) Toto rozdelenie vymedzuje AI gramotnosť ako sporný konštrukt — gramotnosť kritického používania pre akademické prostredie vs. gramotnosť integrácie do pracovného postupu pre zamestnanie — napätie relevantné pre [[framing-ai-use-for-students|rámcovanie používania AI pre študentov]], [[curriculum-design|návrh kurikula]] a [[professional-training|profesijnú prípravu]].
@@ -300,6 +308,7 @@ Konkrétne pre kritickú AI gramotnosť [[solyst-youth-systematic-evaluation-gen
 Overovanie je vyučovateľná protiváha a [[automation-bias|automatizačná zaujatosť]] pomenúva, proti čomu sa učí. Posteditovanie, prepočítavanie a kontrola zdrojov sú hodnotené zručnosti práve preto, že plynulý výstup zvádza k prijatiu namiesto preskúmania.
 
 Súdy o vierohodnosti reagujú na pracovný postup, nielen na výučbu. Medzi 42 bakalármi študenti, ktorí museli odpovedať pred konzultáciou s AI, hodnotili AI ako menej vierohodnú (5.65) než tí s neobmedzeným prístupom (6.60), zatiaľ čo podmienka vyžadujúca overovanie ležala medzi nimi na 6.22 a udržala dôveru bez jej nafúknutia ([[islam-credibility-weaker-llms-2026|Islam a spol., 2026]]). Posudzovanie dôveryhodnosti modelu je čiastočne dizajnovým rozhodnutím o tom, kedy sa s ním študent stretne.
+
 ## Dôsledky pre prax
 
 Inštruktori môžu učiť AI gramotnosť cez úlohy, ktoré vyžadujú úsudok, a nie cez vysvetľovanie. Navrhovanie promptov, porovnávanie výstupov, argumentácia o eticky zaťaženom prípade a revízia slabej odpovede stavajú študentov do konštruktívneho a interaktívneho režimu, ktorý výskum ICAP spája s trvalým učením. Prednáška o tom, ako jazykové modely fungujú, je pasívny režim a je to práve ten, ktorý študenti už dostávajú od samotného nástroja.

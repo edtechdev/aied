@@ -1,7 +1,7 @@
 ---
 title: "Çevre Eğitimi"
 created: "2026-10-14T07:18:39-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,10 +11,14 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -51,7 +55,7 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 
 ## YZ ile çevre ve iklim konularını öğretmek
 
-En güçlü kanıt, iklim değişikliğini sosyo-bilimsel bir konu olarak kullanan üç gruplu yarı-deneysel bir çalışmadır. Yapılandırılmış bir [[inquiry-based-learning|sorgulama]] görevinde bir YZ ortağıyla çalışan öğrenciler, karar verme rubriğinde yalnızca sorgulama yapan akranlarından (d = 0.69) ve geleneksel öğretimden (d = 1.88) daha iyi performans gösterdi; en büyük kazanımlar öğrencilerin en zayıf girdiği adımlarda — izleme ve uyarlanabilir yönetim ile alternatifler üretme — oldu. YZ koşulu sorgulamanın yerine değil, ona *ek olarak* uygulandı ve veri toplama ile analiz grupları hiç ayırt etmedi; bu, YZ’nin kanıt toplamaktan çok ödünleşimler hakkında akıl yürütmeyi desteklediğini düşündürüyor.([[ai-assisted-inquiry-ssi-climate|Gousopoulos, 2026]])
+En güçlü kanıt, iklim değişikliğini sosyo-bilimsel bir konu olarak kullanan üç gruplu yarı-deneysel bir çalışmadır. Yapılandırılmış bir [[inquiry-based-learning|sorgulama]] görevinde bir YZ ortağıyla çalışan öğrenciler, karar verme [[rubrics|rubriğinde]] yalnızca sorgulama yapan akranlarından (d = 0.69) ve geleneksel öğretimden (d = 1.88) daha iyi performans gösterdi; en büyük kazanımlar öğrencilerin en zayıf girdiği adımlarda — izleme ve uyarlanabilir yönetim ile alternatifler üretme — oldu. YZ koşulu sorgulamanın yerine değil, ona *ek olarak* uygulandı ve veri toplama ile analiz grupları hiç ayırt etmedi; bu, YZ’nin kanıt toplamaktan çok ödünleşimler hakkında akıl yürütmeyi desteklediğini düşündürüyor.([[ai-assisted-inquiry-ssi-climate|Gousopoulos, 2026]])
 
 [[curriculum-design|Müfredat]] düzeyinde, AI-SEE çerçevesi YZ’yi ek bir sürdürülebilirlik modülü olarak değil, dört sütun üzerinde (zeka odaklı, yeşil güçlendirmeli, sorumluluk öncülüğünde, uygulamayla bütünleşik) bir [[engineering-education|mühendislik müfredatına]] entegre eder; 144 öğrencili bir pilot, sürdürülebilirlik bilincinde ve davranışsal [[student-engagement|katılımda]] kişisel, akademik, mesleki ve sosyal düzeylerde kazanımlar bildirdi. Yazarlar bunun tek kurumdan, kendi bildirimine dayalı, tek zaman noktasında yapılmış, Çin’deki bir ulaştırma programına ait görüşme kanıtı olduğunu belirtmektedir.([[liu-ai-sustainable-engineering-education-2026|Liu, 2026]])
 

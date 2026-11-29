@@ -1,17 +1,21 @@
 ---
 title: Colaboração humano-IA
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -109,6 +113,8 @@ Isso faz da colaboração humano-IA um construto *pedagógico* tanto quanto téc
 - **A parceria se estende ao próprio processo de pesquisa, e não apenas à aprendizagem dos estudantes** — [[potter-participatory-design-writing-analytics-2026|Potter et al. (2026)]] fizeram o GPT-4o rascunhar códigos e temas preliminares em uma plataforma segura de RAG enquanto três pesquisadores centrais e dois validadores externos mantinham a autoridade interpretativa, consolidando quatro temas finais. O fluxo de trabalho híbrido redistribuiu o trabalho dos pesquisadores em vez de removê-lo.
 
 - **A rotação de papéis é uma alavanca de colaboração independente da IA.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] descobriram que rotacionar os papéis de motorista–navegador na programação em pares reduziu a carga cognitiva e a ansiedade de programação, com ou sem apoio de IA, de modo que parte do benefício pertence ao pareamento humano, e não à ferramenta.
+
+A unidade da colaboração também é descrita como uma tríade, e não como uma díade. Nessa leitura, o sistema contribui com conteúdo dialogicamente responsivo, enquanto a responsabilidade epistêmica permanece com o humano, e a competência que a sustenta é o raciocínio generativo–avaliativo sobre um terceiro elemento cuja contribuição precisa ela própria ser avaliada ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). O modo de falha nomeado ali é a delegação recíproca, em que a tarefa é ao mesmo tempo desenhada pelo sistema e concluída por ele, deixando a pessoa lendo o resultado.
 
 - **A competência como delegação responsabilizada.** [[li-human-ai-professional-competence-2026|Li e Torrisi-Steele (2026)]] introduzem a Competência Profissional Humano–IA e, ao longo de 560 aprendizes e 240 docentes, constatam que a delegação cognitiva por si só não a prevê (β = −0,041, p = 0,242), enquanto a propriedade cognitiva e o julgamento experiencial a preveem; os docentes também separam a execução delegável da verificação e do julgamento não delegáveis.
 

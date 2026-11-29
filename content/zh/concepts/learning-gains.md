@@ -1,7 +1,7 @@
 ---
 title: 学习收益
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-11-18T03:12:40-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -11,10 +11,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -62,6 +66,8 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 学习收益研究的一个中心主题是，**生成式 AI 能不产生学习收益而抬高表面表现**——而结果测量的选择决定了这种差距是否显现。[[generative-ai-reduced-study-time-math|研究]]与[[stromberg-generative-ai-learning-penalty-secondary-2026|大规模田野数据]]显示一个鲜明分歧：AI 使用改进 AI 辅助作业上的分数，同时*拉低*监考、闭卷、无辅助测量上的分数。[[genai-performance-vs-learning|表现对学习研究]]与[[young-people-learning-generative-ai-rapid-review-2026|快速综述]]因此区分 AI 支持的即时表现与持久学习，并把无辅助的总结性测量（见[[summative-assessment|终结性评价]]）当作真实学习收益的可靠信号。
 
+基线也可能被抬高。在 39 道物理前测题中，正确作答自 2024 年秋季起上升最多达 36%——平均约 15%——而在该工具答错的题目上则出现下降，因此前后测比较可能记录下教学从未产生的增益（[[smith-online-pretests-generative-ai-physics-2026|Smith 等人（2026）]]）。用来固定起点的前测，需要与后测相同的无辅助条件。
+
 ## 效力研究显示了什么
 
 在[[rct|RCT]]、[[meta-analysis-systematic-review|元分析]]与田野研究中，浮现出一幅一致的**学习效力**图景（哪些 AI 干预真正产生学习收益，以及有多大）：
@@ -103,6 +109,8 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 - **AI 可能损害某些人的[[teacher-role|教学]]与成就。**[[genai-can-harm-teaching-rct-2026|一项面向教师的生成式 AI RCT]]发现，中位数以下教师的学生失去阵地（−0.129 SD）。
 - **提示滥用与更少学习相关。**[[lak2026-hint-button-unproductive-use|提示按钮研究]]表明，越多地被无成效地使用的提示，与更少学习相关。
 - **元分析的编程收益是虚幻的。**[[genai-meta-analysis-programming-learning|生成式 AI 与编程的元分析]]发现大的生产力收益但没有显著学习收益（g ≈ 0），把任务效率与持久学习分开。
+
+- **一项大型[[adaptive-learning|自适应]] CAL 试验中的精确零结果。**在 105 所中国农村小学的 8,647 名学生中，AI 驱动的自适应程序相对匹配的非自适应版本为 -0.037 SD，其区间排除了任何高于约 +0.01 SD 的效应。相对完全不用 CAL，估计值为 -0.036 SD，且没有任何基线成就三分位呈现正效应；常规 CAL 确实为中间三分位的学生带来了适度增益（[[ma-ai-cal-rct-rural-china-2026|Ma 等人（2026）]]）。
 
 **有条件与混合效应（语境决定方向）：**
 - **设计是决定性的。**同一类工具依配置之不同可能是强的收益或净损害（[[generative-ai-guardrails-harm-learning|Bastani (2025)]]、[[stanford-evidence-base-ai-k12-2026|Walker (2026)]]）。

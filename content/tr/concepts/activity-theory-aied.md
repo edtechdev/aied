@@ -1,7 +1,7 @@
 ---
 title: Etkinlik Kuramı
 created: "2026-10-14T22:38:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,10 +10,14 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -73,6 +77,8 @@ YZ, mevcut eğitim etkinlik sistemlerine yeni **araçlar/aracı yapıtlar** soka
 ## Etkinlik kuramı ve ilgili çerçeveler
 
 Etkinlik kuramı [[sociocultural-learning|sosyokültürel]] ailenin içinde yer alır ve sıklıkla başka çerçevelerle eşlenir veya onlara karşıt olarak konumlanır: **[[distributed-cognition|dağıtık biliş]]** ve **[[situated-learning|yerleşik öğrenme]]** bağlam ve aracılığa verdiği önemi paylaşır; **[[community-of-inquiry|sorgulama topluluğu]]** ve uygulama toplulukları kolektif yönelimini paylaşır; **technology-acceptance** modelleri (ör. [[technology-acceptance-model|TAM]]) ise benimsemenin karşıt, daha bireysel inanç temelli bir açıklamasını sunar ve etkinlik kuramı bunu kolektif ve yapısal boyutları düzleştirdiği için eleştirir. AIED araştırmasında etkinlik kuramı sıklıkla başka kuramlarla birleştirilir — ör. öğretmen-HG müdahale tasarımında [[self-determination-theory|Özbelirleme Kuramı]] ile eşlenir veya yerleşik YZ etiği çerçevelerinde ekolojik sistem kuramıyla [[raffaghelli-situated-ai-ethics-2026|(Raffaghelli ve ark., 2026)]].
+
+Etkinlik kuramı, [[learning-environments-as-systems|öğrenme ortamları olarak sistemler]] yaklaşımının dayandığı sistem geleneklerinden biridir. Etkinlik sistemi — özne, nesne, araçlar, topluluk, kurallar, iş bölümü — en eksiksiz biçimde tanımlanmış parçalar-ve-etkileşimler modelidir ve çelişkilerin gelişmeyi sürüklediği yönündeki ısrarı onu yalnızca bir betimleme değil, tanısal bir araç yapar.
 
 ## Temel araştırma temaları
 

@@ -11,11 +11,15 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T02:20:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -93,6 +97,8 @@ Projektowanie uczenia się to dźwignia, która decyduje, czy SI daje [[learning
 
 To, gdzie przykład znajduje się względem próby studenta, jest jedną z tych decyzji: [[worked-examples|rozwiązane przykłady]] umieszczone przed próbą dają strukturę, natomiast te same przykłady podane jako stale dostępny klucz odpowiedzi odbierają ćwiczenie, które miały przygotować.
 
+Jak często ta dźwignia projektowa jest faktycznie używana, da się zmierzyć: przegląd systematyczny 71 badań empirycznych nad chatbotami edukacyjnymi z lat 2019–2023 wykazał, że 82% wdrożeń nie zakotwiczyło swojego projektu w formalnej teorii edukacji lub uczenia się. To czyni projektowanie bez ugruntowania właściwością wdrożonego obszaru, a nie pojedynczych produktów, i jest argumentem za zakodowaniem pedagogiki w przepływie pracy, zamiast pozostawiania jej uznaniu modelu ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
+
 ## Praktyczne wskazówki dla projektantów i developerów
 
 Dla projektantów nauczania, developerów kursów i inżynierów budujących doświadczenia uczenia się wspierane przez SI ustalenia bazy wiedzy przekładają się na wykonalną praktykę. Jedną granicę warto zaznaczyć przed samymi praktykami: projektowanie uczenia się w ujęciu tej strony to projekt kursu dla znanej kohorty, podczas gdy te same zasady wbudowane w produkt, którego użyje wiele kursów - prowadzonych przez osoby, których projektant nigdy nie spotka - są pracą [[educational-technology-developers|twórców technologii edukacyjnych]], gdzie wartości domyślne, konfigurowalność i dokumentacja niosą wagę pedagogiczną:
@@ -132,6 +138,7 @@ Projektowanie moderuje efekty silniej niż technologia w syntezie Zhanga i wsp.:
 **Pętla projektowania i audytu uczenia refleksyjnego.** [[bubnys-sustainable-ai-reflective-learning-2026|Bubnys i wsp. (2026)]] proponują SAREL — określ refleksyjną zdolność i komparator bez SI; przydziel uczącemu [[agency|kontrolę]] i równoważną dostępną ścieżkę; wymagaj refleksji i weryfikacji; ewaluuj uczenie się obok równości, obciążenia pracą i wykorzystania zasobów; zamknij dowód w przeprojektowanie — jako sposób, by utrzymać refleksję wspieraną SI jako porównawcze pytanie projektowe, a nie jako zakładaną korzyść wdrożenia. Pięć etapów to niezwalidowana propozycja autorska, zaproponowana by ramować właściwe pytania, a nie jako przetestowana metoda.
 
 **Projektuj poziomy powyżej i poniżej kursu.** Kurs jest jednym poziomem większego systemu: uczniowie w nim mają [[prior-knowledge|wiedzę uprzednią]] i zobowiązania pozaklasowe, a otaczająca go instytucja ustala obciążenie pracą, zamówienia i zasady oceniania. [[learning-environments-as-systems|Środowiska uczenia się jako systemy]] nazywają postawę, która traktuje te poziomy jako wchodzące w interakcję, tak że narzędzie wybrane na poziomie kursu jest sprawdzane wobec ograniczeń instytucji i rzeczywistej sytuacji uczącego, a nie oceniane, jakby kurs był zamknięty.
+
 ## Częste błędne wyobrażenia
 
 - **„Planowanie lekcji z SI oddaje nauczycielom czas."** Czas planowania faktycznie spadł, z 3,32 godziny tygodniowo do 2,51 z narzędziem, ale **mediana nauczyciela planowała tylko 21% do 40% lekcji od zera**. Czas został zaoszczędzony, a planowanie nie stało się istotnie staranniejsze - oszczędność narastała, zamiast zostać reinwestowana.

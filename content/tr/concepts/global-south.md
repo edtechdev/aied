@@ -1,7 +1,7 @@
 ---
 title: Küresel Güney
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -59,6 +63,8 @@ Ana akım YZ ve eğitim teknolojisi araştırması tarihsel olarak Batılı, İn
 - **Kaynak kısıtları altında yerel stresörler için tasarım:** Bashir ve Afzal (2026), belgelenmiş bir uyumsuzluğa Küresel Güney tasarım yanıtı olarak [[culturally-aware-student-stress-chatbot-2026|Sukoon]]’u inşa eder — ruh sağlığı [[conversational-ai|chatbots]] çoğunlukla Batı veri kümeleriyle ve ağırlıklı olarak İngilizceyle eğitilmişken, Pakistanlı öğrenciler akademik, mali, ailesel ve ilişkisel stresörlerle aynı anda yüzleşir ve damgalanma nedeniyle duygusal güçlükleri sık sık [[parents-and-families|parents]], [[teacher-role|teachers]] veya akranlarla paylaşamaz. Yazarların pratik kısıtları da modelleri kadar öğreticidir: düşük kaynak gereksinimi için barındırılan bir API üzerinden ücretsiz erişimli bir [[open-source|açık kaynak]] [[llm|büyük dil modelleri]], bölgesel üniversiteler için hafif bir Flask konuşlandırması, engel olarak listelenen “araçlar mevcut ama genellikle pahalı” ve genel bir bağımlılık riski olarak işaretlenen ücretli modellere eşitsiz erişim. Ayrıca sınıflandırıcının Pakistanlı öğrencileri temsil etmeyen, kamuya açık bir veri kümesiyle eğitildiğini not eder ve nüfus düzeyinde çıkarım çekmeden önce yerel olarak toplanan DASS-21 verisine bağlı kalmayı taahhüt eder.
 - **Afrika yükseköğretiminden ince ve araca özgü değerlendirme kanıtı:** 2023–2025 arasında yayımlanan ampirik araştırmaların [[genai-assessment-african-higher-education-review-2026|A PRISMA 2020 systematic review]] incelemesi yalnızca on çalışmaya ulaşmış; bunlar çoğunlukla Nijerya ve Güney Afrika’da yoğunlaşmış ve neredeyse tamamen ChatGPT üzerinde yürütülmüştür; dolayısıyla Afrika yükseköğretiminde üretici YZ için değerlendirmeyi yeniden tasarlama konusunda bilinenler, ölçülmüş [[learning-gains|öğrenme kazanımlarından]] ziyade küçük örneklemli, tek kurumlu, [[self-report-measures|öz bildirimli]] çalışmalara dayanmaktadır — incelemenin yazarları önerilerini kesinleşmiş etkilerden ziyade yönler olarak çerçeveler.
 - **Bölge genelinde eşitlik en az çalışılan boyuttur.** 75 Küresel Güney çalışmasının (2022–2025) bir PRISMA-ScR [[meta-analysis-systematic-review|kapsam taraması]], kapsayıcı eğitim için merkezi öneme rağmen beş alanından en az incelenenin eşitlik olduğunu bulmuş ve öğrencilerin belirttikleri etik tutumları ile davranışları arasında bir uyumsuzluk bildirmiştir ([[nguyen-genai-global-south-review-2026|Nguyen & Perkins, 2026]]).
+
+- **Tıp eğitimi kanıt tabanı iki ülkede yoğunlaşmaktadır.** Düşük ve orta gelirli ülkelerde tıp eğitiminde YZ üzerine bir kapsam derlemesi, 8.136 kaydı eleyerek 33 çalışmaya indirmiş; bunlardan yalnızca dördü düşük gelirli ülkelerden gelmiş, en çok çalışmayı ise Çin ve Hindistan sağlamıştır ([[ma-ai-medical-education-lmic-2026|Ma ve ark. (2026)]]). Yazarlar, yalnızca İngilizce olan [[research-methods-aied|arama tasarımını]] bu dengesizliğin olası bir nedeni olarak işaretlemekte ve politika ortamları ile kamu yatırımı tutarlı biçimde değerlendirilmediği için ülkeleri ulusal YZ benimsemesine göre sıralamaktan kaçınmaktadır.
 
 ## Çıkarımlar
 

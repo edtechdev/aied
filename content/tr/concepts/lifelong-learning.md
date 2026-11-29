@@ -7,10 +7,14 @@ technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, person
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/lifelong-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -21,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [self-directed-learning, adult-learning, professional-training, personalized-learning, adaptive-learning, self-regulated-learning, metacognition, equity-in-ai-education, higher-ed, educational-development, scaffolding, intelligent-tutoring, cognitive-offloading]
 connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-audiovideo-2026, learnity-graphs-lifelong-learning-framework-2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, community-centered-ai-education-adults, cognitive-commons-ai-expertise-regeneration, kim-ai-andragogy-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 
 ---
 
@@ -40,6 +44,8 @@ updated: "2026-11-21T17:00:00-05:00"
 ## Giriş
 
 Yaşam boyu öğrenme, yaşam boyu süregelen eğitimi — beceri yükseltme, beceri dönüştürme, [[educational-development|mesleki gelişim]] ve resmî derecelerin ötesinde bilgi dışı öğrenme — ifade eder. YZ bunun giderek daha merkezî hale gelmektedir; hem yetişkin öğrenenleri destekleyen bir araç hem de yetişkinlerin sürekli güncellemek zorunda olduğu becerileri değiştiren bir güç olarak.
+
+Yetişkinlerin öğrendiklerini koruyup korumadıkları, bir kariyer boyunca sorulan [[deskilling|beceri körelmesi]] sorusudur.
 
 ## Araştırmalarda yaşam boyu öğrenmenin görünümü
 

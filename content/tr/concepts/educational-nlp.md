@@ -6,10 +6,14 @@ confidence: medium
 technology: [educational-nlp, intelligent-tutoring, student-modeling, knowledge-tracing, adaptive-learning]
 pedagogy: [scaffolding, socratic-method]
 translation_of: concepts/educational-nlp
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -20,8 +24,9 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [intelligent-tutoring, student-modeling, knowledge-tracing, socratic-method, scaffolding, adaptive-learning, llm-training-and-fine-tuning, metacognition, rct, learning-analytics, educational-policy-ai, ai-technologies]
 connected_articles: [embedding-similarity-clustering-handwritten-physics-2026, lee-learner-question-types-ai-education-2026, bert-discourse-english-teaching-2026, studychat-student-dialogues-chatgpt-ai-course-2026, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-generated-interactive-fiction-education-2026, zerkouk-comprehensive-review-its-2025, shap-llm-rationales-teaching-quality-assessment, distilling-self-explaining-lm-learning-analytics-2026, auto-marking-short-answer-science-2026, pecuchova-automated-grading-open-ended-genai-2026, llm-automated-coding-teacher-pck-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, bloom-classifier-ai-assisted-questions-2026, srjudge-knowledge-concept-tagging-2026, nlp-reading-lists-dental-education-2026, hans-handwritten-answer-sheet-parsing-2026, cassano-llm-mcq-video-transcripts-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 ---
+
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
 > **Eğitimde NLP** (Doğal Dil İşleme), dil [[ai-technologies|teknolojilerini]] öğrenmeye uygular: [[llm-item-difficulty-prediction|Wang et al. (2026)]], [[teaching-feedback-classification-benchmark]], [[llm-sentiment-analysis-education-research|Gonzalez et al. (2026)]] ve [[vocabulary-difficulty-prediction|Nohejl (2026)]], LLM’lerin öğrenci dilinin ölçekte çözümlemesini nasıl ilerlettiğini göstermektedir ([[educational-measurement|eğitimde ölçme]], educational-nlp).
@@ -36,6 +41,7 @@ updated: "2026-11-21T17:00:00-05:00"
 ## Giriş
 
 ## Eğitimde NLP’nin işlevi
+
 Eğitimde doğal dil işleme, hesaplama yöntemlerini öğretme ve öğrenme diline — öğrenci denemelerine, yanıtlara, tartışma gönderilerine, geri bildirime ve öğretim metnine — uygular. [[llm|LLM’ler]], otomatik olarak çözümlenebilecekleri belirgin biçimde genişletmiştir; önceden ölçekte pratik olmayan öğrenci dilinin ayrıntılı anlaşılmasını mümkün kılmıştır.
 
 ## Araştırmada belgelenen uygulamalar
@@ -45,6 +51,8 @@ Eğitimde doğal dil işleme, hesaplama yöntemlerini öğretme ve öğrenme dil
 - **Öngörü ve ölçüm.** [[llm-item-difficulty-prediction|Wang et al. (2026)]] ve [[vocabulary-difficulty-prediction|Nohejl (2026)]], madde ve metin zorluğunu tahmin etmek için dil modellerini kullanır — [[educational-measurement|eğitimde ölçme]], [[adaptive-learning|uyarlanabilir öğrenme]] ve [[item-response-theory|madde tepki kuramı]] modellerinin temel girdileri.
 
 - **Anlamsal benzerlik, müfredat hizalaması için zayıf bir sinyaldir.** 3.837 diş hekimliği amaç–özet çiftini tarayarak, yerleştirme (embedding) erişimi artı bir doğal dil çıkarımı denetimi, yüksek benzerlikli eşleşmelerin (kosinüs 0,90–1,00) %22,9’unu nötr veya çelişkili bulmuş ve uzman etiketli doğruluğu 0,69’dan 0,73’e yükseltmiştir ([[nlp-reading-lists-dental-education-2026|Yasmin ve ark. (2026)]]).
+
+- **Segmentasyon ve kavram sınıflandırması, madde üretimini besler.** [[cassano-llm-mcq-video-transcripts-2026|Cassano ve ark. (2026)]], MOOC video deşifre metinlerini konuya göre bölümlere ayırır, ardından kavramları Temel, Destekleyici veya Düzenleyici olarak çıkarıp sınıflandırır; her biri bir başlık, alıntı, bağımsız açıklama, zaman damgaları ve kategori taşır. [[automated-question-generation|Soru üretimi]] daha sonra temel küme üzerinde çalışır ve doğrudan madde hatalarının on beşinin tamamı çıkarma adımına kadar izlenmiştir.
 
 - **Okunabilirlik ve [[curriculum-design|müfredat]] uyumu.** Bird (2026), dönüştürücü metin sınıflandırmasını hesaplamalı dilbilim özellikleriyle birleştirerek İngiliz edebiyatını İngiltere Ana Aşamalarına (UK Key Stage) göre sınıflandırır ve 0,996 F1 değerine ulaşır — [[educational-measurement|eğitimde ölçme]] ve okuma düzeyi uyumu için [[vocabulary-difficulty-prediction|Nohejl (2026)]] ve [[llm-item-difficulty-prediction|Wang et al. (2026)]]’e veri güdümlü bir tamamlayıcı.
 

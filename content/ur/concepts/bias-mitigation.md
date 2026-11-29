@@ -9,12 +9,16 @@ ethics: [bias-mitigation, equity-in-ai-education, ethics]
 audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_of: "concepts/bias-mitigation"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T01:40:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -84,6 +88,8 @@ connected_faqs: [ai-bias-fairness-education]
 - **پوری پائپ لائن کا آڈٹ:** [[antiskillbench-persona-skills-privacy-2026|پرسونا اسکلز کا آڈٹ]] اور پدرانہ فلٹر کے مطالعے جیسے منظم آڈٹس تعیناتی سے پہلے ماڈلز کو شناختی حالات میں آڈٹ کرنے کی قدر دکھاتے ہیں۔
 - **جہاں تجزیہ بڑھتا ہے وہاں انصاف کی پیمائش بڑی حد تک غائب ہے۔** تدریس کے طلبہ جائزے پر NLP لاگو کرنے والے 421 مطالعات کا PRISMA-ScR اسکوپنگ جائزہ صرف 8 مطالعات (1.9%) میں رسمی انصاف کا میٹرک پایا اور 18 میں اداراتی استعمال کا خطرہ، جبکہ مطالعات کی حدود 70.5% اور رازداری کے تحفظات 42.3% میں ظاہر ہوئے؛ مصنفین اس ہم آہنگی کو یوں پڑھتے ہیں کہ [[llm|LLM]] کا اپنانا تکنیکی ذخیرہ وسیع کر رہا ہے مگر توثیق یا ذمہ دارانہ استعمال کی رپورٹنگ میں متناسب فائدہ نہیں دے رہا ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]])۔
 - **گروہ کا حجم نقصان کا متبادل نہیں:** چھ post-hoc انصاف کے طریقوں میں سے دو نے اصلاحات پہلے ہی فائدہ مند گروہوں کی طرف کیں کیونکہ انہوں نے نقصان کی تعریف گروہ کے حجم سے کی؛ مشاہدہ شدہ تفاوت کے مطابق نقصان کو دوبارہ مقرر کرنے سے ایک طریقہ کا رخ بدلا مگر دوسرے نے صفر پیش گوئیاں الٹتی رہیں — یہ اس بات کی حد ہے کہ post-hoc ازالہ کیا دعویٰ کر سکتا ہے ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]])۔
+
+[[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch وغیرہ (2026)]] نے دو پیش گوئی کے ڈیٹا سیٹوں میں reweighting کا مقابلہ adversarial debiasing سے کیا اور پایا کہ کوئی ایک بھی حاوی نہیں ہوا: adversarial تربیت نے ASSISTments میں درستگی بڑھائی مگر دو تفاوت کے پیمانوں کو وسیع کیا، اور OULAD میں یہ نمونہ اُلٹ گیا۔
 
 ## AI پائپ لائن کے ساتھ ساتھ ازالہ
 

@@ -1,17 +1,21 @@
 ---
 title: 终身学习
 created: "2026-09-22T12:00:00-04:00"
-updated: "2026-11-18T03:41:00-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
 level: [higher ed, k 12]
 confidence: medium
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_of: concepts/lifelong-learning
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-22"
@@ -43,6 +47,8 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 ## 引言
 
 终身学习指贯穿一生的持续教育：技能提升、技能再造、[[educational-development|专业发展]]，以及正规学位之外的非正式学习。人工智能在其中日益居于核心位置，它既是支持成人学习者的工具，也是改变成人必须不断更新之技能的力量。
+
+成年人在整个职业生涯中是否留住了所学，正是[[deskilling|去技能化]]所追问的问题。
 
 ## 终身学习在研究中的呈现方式
 

@@ -1,7 +1,7 @@
 ---
 title: 学生支持与成功
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-11-18T03:16:30-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -15,10 +15,14 @@ level: [higher ed, undergraduate]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-16T05:34:40-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -99,15 +103,19 @@ AI 支持渠道所取代的东西，值得同样的核算。在四项研究中�
 
 在本文献中，可持续性是一种组织属性，而非技术属性。CSUN 项目之所以存续四年，是因为渠道由机构集中拥有，由本科生研究办公室与注册主任办公室共同监督，并由一位专职沟通专家撰写以保持一致的语态。它的定向能力退化同样出于组织原因：由于学生数据未集中化，一条助学金提醒需要由一个办公室识别未申报者、再由另一个办公室传递子集，这种摩擦的负担大到使定向活动从 AY2018-19 占全部活动的 36% 下降到 AY2022-23 的 6%。工作放在哪里、数据归谁所有、跨单位协调能否持续，决定了一个支持系统实际能做什么——这正是本页把 [[change-management|变革管理]]、[[governance|AI 治理]] 与 [[educational-policy-ai|教育人工智能政策]] 作为维度，而非把部署当作 IT 决策的原因。
 
+自动化可得性不等于照护：痛苦、残障与困窘需要被解读、被升级处理，并需要一个对回应负责的人（Zagami, 2026）。这使一条具名的升级路径、以及一个可以为其被问责的人，成为制度条件的一部分，而不是系统失灵时的备选方案（[[zagami-connection-requires-refusal-2026|Zagami, 2026]]）。
+
 ## 关联概念之间的连接
 
-学生支持与 [[student-experience|学生体验]] 相连，后者是面向学生的那一面——同样的技术，从学生视角而非机构视角看到；并与 [[help-seeking|求助行为（Help-Seeking）]] 相连，即真正需要支持的学生实际获得支持的机制；外展与课程专属助手都是在降低开口求助的成本。[[learning-analytics|学习分析]] 拥有支撑分配工作的预测，[[student-modeling|学习者建模与自适应教学]] 与 [[knowledge-tracing|知识追踪]] 是其下的模型，[[recommender-systems-and-learning-paths|推荐系统与学习路径]] 是推荐层。它通过校园心理健康与预防系统与 [[well-being|幸福感（Well-Being）]] 相连，通过完成之后的结果与 [[career-development-and-readiness|职业发展与就绪度]] 相连，通过依据评分行动的风险与 [[equity-in-ai-education|公平性]] 和 [[privacy|隐私]] 相连，并通过决定这一切能否持续的角色与流程与 [[administrator|管理者]]、[[stakeholders|利益相关者]] 和 [[change-management|变革管理]] 相连。[[learning-gains|学习收益]] 是相邻的度量节点：本页的结果是行政性的而非教学性的，二者并不同步移动。
+学生支持与 [[student-experience|学生体验]] 相连，后者是面向学生的那一面——同样的技术，从学生视角而非机构视角看到；并与 [[help-seeking|求助行为（Help-Seeking）]] 相连，即真正需要支持的学生实际获得支持的机制；外展与课程专属助手都是在降低开口求助的成本。[[learning-analytics|学习分析]] 拥有支撑分配工作的预测，[[student-modeling|学习者建模与自适应教学]] 与 [[knowledge-tracing|知识追踪]] 是其下的模型，[[recommender-systems-and-learning-paths|推荐系统与学习路径]] 是推荐层。它通过校园心理健康与预防系统与 [[well-being|幸福感（Well-Being）]] 相连，通过完成之后的结果与 [[career-development-and-readiness|职业发展与就绪度]] 相连，通过依据评分行动的风险与 [[equity-in-ai-education|公平性]] 和 [[privacy|隐私]] 相连，并通过决定这一切能否持续的角色与流程与 [[administrator|管理者]]、[[stakeholders|利益相关者]] 和 [[change-management|变革管理]] 相连。它还与 [[belonging|归属感]] 相连——那是多数支持工作试图产生的结果——并与 [[pedagogical-safety|教学安全性与心理安全感]] 相连：这是学生在一开始就承认自己需要帮助的条件。
+
+[[learning-gains|学习收益]] 是相邻的度量节点：它的结果是行政性的而非教学性的，二者并不同步移动。
 
 ## 常见误解
 
 **"预测哪些学生会挣扎就是干预。"** 预测是支持的输入，而不是支持。语料刻意把二者分开：一条注册提醒与一个留存项目是两种不同的干预，有不同的证据，而研究表明一个买不来另一个。一个止于分数的早期预警仪表盘，增加的是测量而不是帮助。
 
-**"一个提高了坚持率的留存项目证明了 AI 起了作用。"** 它证明的是项目起了作用，而 AI 层必须与它所触发的外展分开评价。一项对 CSUNny 的四年随机研究（加州州立大学北岭分校的一个非生成式短信聊天机器人）追踪了**两个本科生队列（N = 8,708）**跨**八个学期**，**年度退出率从未超过 4%**，这是一项关于*短信沟通*的强接受度结果，而不是一个生成式或预测性系统会取得同样效果的证据。
+**"一个提高了坚持率的留存项目证明了 AI 起了作用。"** 它证明的是项目起了作用，而 AI 层必须与它所触发的外展分开评价。对 CSUNny 的试验直接显示了这一限度：八个学期里退订率始终低于 4%，这是一项关于*短信沟通*的结果，而不是一个生成式或预测性系统会取得同样效果的证据。
 
 **"结果阶梯会坍缩：参与就是留存。"** 每一级测量的是不同的东西：选择加入、回应、坚持、完成，而一个项目可以推动较低层级而让较高层级保持不变。把回应比例当作成功来报告，恰恰犯了这个替换错误。
 

@@ -1,7 +1,7 @@
 ---
 title: "机构 AI 基础设施"
 created: "2026-11-18T03:23:01-05:00"
-updated: "2026-11-18T03:23:01-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -14,10 +14,14 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-16T20:30:23-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
 connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
@@ -38,7 +42,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 
 ## 引言
 
-机构在[[generative-ai|生成式 AI]]的最初几年是在购买访问权：这里一份[[conversational-ai|聊天机器人]]授权，那里一个写作助手，各自带着自己的条款与自己的数据路径。结果是一份没人能用一句话描述的资产组合，以及一组没有任何单一办公室能回答的问题（那条提示去了哪里、谁批准了这个模型、我们花了多少钱）。
+机构在[[generative-ai|生成式 AI]]的最初几年是在购买访问权：这里一份[[conversational-ai|聊天机器人]]授权，那里一个写作助手，各自带着自己的条款与自己的数据路径。结果是一份没人能用一句话描述的资产组合，以及一组没有任何单一办公室能回答的问题（那条提示去了哪里、谁批准了这个模型、我们花了多少钱）。把这一层视为中介意义、而非仅仅交付工具的主张，在 [[critiques-of-ai-in-education|对教育中 AI 的批判]] 下展开。
 
 把 AI 当作基础设施来对待就是回应。它意味着一个共享的服务层、一个对每个请求施加机构规则的网关，以及足以看见成本、负载与故障的遥测。文献中的主张并不是这样更便宜，而是它使机构成为那个做决定的一方——这是一种不同性质的主张，也更难检验。
 
@@ -104,7 +108,7 @@ SPIN 的负载测试给出图景的另一半。针对模拟引擎、每秒 1000 
 
 [[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] 论证，解释学习所需的证据已经存在，只是分散在彼此无法读取的系统之中。其框架有六个功能层、三条限制快照所能支持之推断的推断边界，以及七项治理要求，包括可审计性、不确定性估计与人工覆写。这是一个框架而非一次部署，作者也如此说明。
 
-[[lata-ferpa-compliant-local-llm-autograder|LaTA]] 提供了更窄的案例：一个本地推理模型，把向供应商发送学生作业所带来的 [[privacy|FERPA]] 问题取消掉，而不是去管理它。两者合起来暗示，评估基础设施不是学习平台的一个功能，而是一个有自身数据模型与自身失效模式的独立问题。
+[[lata-ferpa-compliant-local-llm-autograder|LaTA]] 提供了更窄的案例：一个本地推理模型，把向供应商发送学生作业所带来的 [[privacy|FERPA]] 问题取消掉，而不是去管理它。两者合起来暗示，评估基础设施不是学习平台的一个功能，而是一个有自身数据模型与自身失效模式的独立问题。这是 [[learning-environments-as-systems|作为系统的学习环境]] 的基础设施层面：决定一个课程级工具究竟能否被维持的那一层。
 
 ## 成本、延迟与可见性问题
 
@@ -115,6 +119,8 @@ SPIN 的负载测试给出图景的另一半。针对模拟引擎、每秒 1000 
 ## 主权具有公平维度
 
 网关可以把请求路由到一个对机构语言处理很差的本地模型，由此产生的沉默并不中立。基础设施论证与[[digital-divide|数字鸿沟]]论证在此相遇：拥有集群与人员的机构获得能力，没有的则接受供应商以任何价格提供的任何东西。免费档确实有用，也确实脆弱，因此把它们当作长期策略，就是一项关于哪些机构获得服务的决定。
+
+**基础设施也中介意义。** [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson、Morgner 与 Brezovec（2026）]]把生成式 AI 当作中介意义的基础设施，它把提示、[[rubrics|量规]]、反馈与体裁重新格式化为在沟通上可信的形式，因此采购与审计必须追问：一个系统承认谁的沟通风格、它把什么样的帮助正常化，以及关于节奏与打磨的期待是否比支持漂移得更快。
 
 ## 实践启示
 

@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 translation_of: concepts/well-being
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -24,6 +28,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
 connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026]
+updated: "2026-11-29T13:58:54-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -79,6 +84,8 @@ A model wa mlinganyo wa muundo wa wataalam 502 wa chuo kikuu uligundua ujuzi wa 
 **Kwa walimu, umahiri hufikia ustawi tu kupitia ridhaa ya kazi.** [[kayali-ai-literacy-tpack-wellbeing-2026|Kayalı et al. (2026)]] waliunda mfano wa walimu 350 walio kazini na wakagundua [[ai-literacy|ujuzi wa AI]] ulilisha kila kipengele cha AI-[[tpack|maarifa ya teknolojia, ufundishaji]] kwa nguvu (β = 0.65 hadi 0.73), lakini vipengele viligawanyika kuhusu ridhaa: ujuzi wa maudhui ya kiteknolojia wa AI uliipandisha (β = 0.41) wakati ujuzi wa kiufundi peke yake uliishusha (β = −0.30). Ridhaa kisha ilibeba athari hadi ustawi wa kihisia, wa kisaikolojia na wa kijamii (β = 0.42, 0.68 na 0.57) bila njia za moja kwa moja kubaki — ingawa mfano unaeleza asilimia 11 tu ya ridhaa.
 
 Takwimu safi zaidi ya kuenea katika taasisi moja inatoka kwenye utafiti katika chuo kikuu kimoja kikubwa cha Uingereza, ambapo robo ya washiriki 2,020 waliripoti kutumia AI ya kizalishaji kwa msaada wa afya ya akili katika miezi sita iliyopita. [[lambert-genai-mental-health-support-students-2026|Lambert na wenzake (2026)]] waligundua matumizi yalikusanyika miongoni mwa wanafunzi wenye ustawi mdogo kwenye kipimo kilichothibitishwa cha ustawi chanya, wanafunzi wenye ulemavu uliotangazwa, wanafunzi wenye umri wa miaka 26 hadi 29, na wanafunzi wanaojitambulisha kama Waasia — na 2.7% walisema waligeukia chombo hicho wakiwa na mawazo ya kujidhuru. Hiyo ni njia ya msaada inayofanya kazi nje ya huduma za ushauri, ndiyo sababu waandishi wanadai vyuo vikuu vipate kuitarajia badala ya kuitendea kama kigeni. Mipaka ni mikubwa: taasisi moja, kiwango cha majibu cha 9.1%, na matumizi yaliyojitangaza.
+
+Mapitio ya upeo ya masudio 28 ya AI ya mazungumzo katika elimu ya juu yaligundua kuwa ustawi wa kidijitali mara chache ulizingatiwa kama lengo la wazi la ubuni, huku masudio mengi yakipima utendaji wa kujifunza, urahisi wa matumizi, kuridhika, au upokeaji wa teknolojia badala yake. Hilo ndilo pengo la tathmini ambalo ushahidi unaacha wazi, na kanuni ya nne ya mapitio, matumizi yenye uwajibikaji ya AI na ustawi wa kidijitali, ipo tu kwa sababu miundo iliyopitiwa haikuleta hiyo ([[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]]).
 
 ## Ustawi kama kizingiti cha kubuni
 

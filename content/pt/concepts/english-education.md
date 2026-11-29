@@ -1,7 +1,7 @@
 ---
 title: "Ensino de inglês (EAP / EFL / ESL)"
 created: "2026-08-21T12:30:00-04:00"
-updated: "2026-11-08T11:51:50-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 foundations: [academic-integrity]
 technology: [generative-ai]
@@ -11,10 +11,14 @@ discipline: [english education, language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/english-education
-source_updated: "2026-11-06T03:00:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -42,7 +46,7 @@ connected_faqs: [ai-support-reading-comprehension]
 
 ## Introdução
 
-O inglês é uma das vertentes disciplinares mais afetadas pela IA porque os [[llm|LLMs]] são dominantes em inglês: eles são mais fortes em gerar, revisar e avaliar texto em inglês, que é exatamente o foco da instrução em EAP e EFL/ESL. Essa vantagem do inglês cria uma dupla face distintiva — andaimes [[scaffolding|andaimes]] poderosos para o inglês acadêmico, de um lado, e um viés entrincheirado em favor do inglês acadêmico padrão que pode marginalizar quem aprende em contexto multilíngue, do outro.
+O inglês é uma das vertentes disciplinares mais afetadas pela IA porque os [[llm|LLMs]] são dominantes em inglês: eles são mais fortes em gerar, revisar e avaliar texto em inglês, que é exatamente o foco da instrução em EAP e EFL/ESL. Essa vantagem do inglês cria uma dupla face distintiva — [[scaffolding|andaimes]] poderosos para o inglês acadêmico, de um lado, e um viés entrincheirado em favor do inglês acadêmico padrão que pode marginalizar quem aprende em contexto multilíngue, do outro.
 
 ## Escopo e foco
 

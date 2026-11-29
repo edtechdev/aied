@@ -1,16 +1,20 @@
 ---
 title: Aprendizagem adaptativa
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/adaptive-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -46,6 +50,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 - **Integração com STI:** os [[intelligent-tutoring|sistemas de tutoria inteligente]] são a [[edtech-platform|plataforma canônica de aprendizagem adaptativa]], combinando diagnóstico com adaptação.
 - **Perfilagem e diagnóstico orientados por AutoML:** os modelos educacionais tradicionais têm dificuldade em processar dados de comportamento de aprendizagem multissource e heterogêneos, o que limita a perfilagem do estudante e o desenvolvimento de modelos de diagnóstico. Um framework de busca arquitetural neural cognitiva personalizada, orientado por [[machine-learning|aprendizagem de máquina]] automatizada, integra dados educacionais [[multimodal|multimodais]] com métodos heterogêneos, gerando modelos de diagnóstico sob medida para perfis heterogêneos de estudantes e apoiando uma análise dinâmica, e não estática, dos processos de aprendizagem.
 
+- **A cobertura é uma restrição de desenho, não um efeito colateral.** [[ayasrah-adaptive-assessment-conceptual-mastery-2026|Um protocolo randomizado por cluster com verificações de desenho baseadas em simulação]] constatou que o sequenciamento adaptativo com bloqueio por pré-requisitos alcançou 6,3 de 8 conceitos, contra 8,0 de uma sequência fixa, de modo que o protocolo fixa a cobertura curricular como piso explícito, em vez de deixá-la ao critério do bloqueio por pré-requisitos.
+
 ## Evidências de eficácia
 
 A base de conhecimento documenta evidências mistas: os sistemas adaptativos melhoram os resultados quando a adaptação se apoia em [[student-modeling|modelos de estudante]] confiáveis, mas uma adaptação mal calibrada pode prejudicar a aprendizagem. A [[personalized-learning|pesquisa sobre personalização]] distingue a adaptação eficaz da customização superficial. As [[khalifeh-redefining-personalized-learning-ai-2026|revisões sistemáticas]] constatam que "adaptativa", "personalizada", "individualizada" e "customizada" são usadas de forma inconsistente — de modo que os tamanhos de efeito dependem fortemente de como a adaptação é operacionalizada, e o campo pede um framework unificado.
@@ -55,6 +61,8 @@ Uma revisão PRISMA 2020 que triou 959 registros até chegar a 22 intervenções
 **É o fundamento pedagógico, e não a capacidade técnica, que dirige a adaptação.** Uma revisão de 15 anos de 127 estudos de tutoria inteligente constata que a maioria dos sistemas foi construída em torno do que a tecnologia consegue fazer, e não de um princípio pedagógico declarado, e situa o ganho médio de um STI em cerca de 20%, contra até 98% para a tutoria humana ([[zerkouk-comprehensive-review-its-2025|Zerkouk et al. (2025)]]).
 
 A adesão, e não o mecanismo de adaptação, foi a restrição determinante em um RCT distrital de dois anos: reduzir a inscrição a um único passo elevou a adesão à primeira sessão de cerca de 45% para 83% apenas com mudanças de desenho, e os ganhos na análise por intenção de tratar cresceram conforme a adesão aumentava ([[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos et al. (2026)]]).
+
+- **Iguale o contrafactual antes de creditar a adaptatividade.** Em um [[rct|RCT]] registrado com 8.647 estudantes em 105 escolas primárias rurais chinesas, um programa de CAL [[adaptive-learning|adaptativo]] conduzido por IA foi comparado a uma versão não adaptativa em conteúdo, hardware, cronograma, gamificação e feedback. Só a adaptatividade rendeu −0,037 dp contra o CAL regular, com o intervalo descartando um efeito positivo significativo ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
 
 Uma revisão alinhada à PRISMA de 44 estudos constata que a literatura sobre engajamento é enviesada para o [[student-engagement|engajamento comportamental]] e mais escassa no engajamento agêntico, e relata um efeito de novidade — o engajamento declinando ao longo do tempo em estudos longitudinais do ALEKS e do W-Pal depois que a novidade da ferramenta se dissipou ([[simon-student-engagement-adaptive-learning-2026|Simon, Zeng & Fryer (2026)]]).
 
@@ -89,6 +97,8 @@ A aprendizagem adaptativa é frequentemente confundida com a [[personalized-lear
 - **O ganho veio do sequenciamento, não de um tutor mais inteligente.** [[chung-personalized-ai-tutors-llm-reinforcement-learning-2026|Chung et al. (2026)]] treinaram um tutor personalizado com [[reinforcement-learning|aprendizado por reforço]] guiado por LLM e o implantaram em um curso de Python de cinco meses em dez escolas de ensino médio de Taipei, randomizando 770 estudantes entre sequências de problemas adaptativas e fixas do fácil ao difícil. O sequenciamento adaptativo elevou a nota do [[summative-assessment|exame final]] [[k-12|presencial]] e sem apoio em 0,156 DP (0,150 DP com controles) — enquanto a análise de mediação atribuiu o efeito quase inteiramente ao engajamento (0,185 DP via tempo de tarefa, 0,149 DP via tentativas) e não a material mais fácil ou mais difícil, e os ganhos foram maiores para iniciantes e para escolas de nível mais baixo. A alavanca adaptativa foi a ordem da prática, não a qualidade do chat.
 
 - **Mantenha as decisões de domínio baseadas em regras e restrinja o aprendizado de máquina ao monitoramento.** Um programa adaptativo de STEM de oito semanas para 30 estudantes do 6º ano governou as trajetórias por domínio baseado em regras, enquanto o aprendizado de máquina rastreava o desempenho, mantendo a adaptação auditável, mas, sem pré-teste e com uma sala de aula por condição, seus ganhos são um modelo piloto a ser validado localmente ([[bin-bakheet-adaptive-ai-stem-deep-learning-2026|Bin Bakheet et al., 2026]]).
+
+- **A memória em circuito fechado acopla a tutoria à prática.** O [[zhao-deeptutor-agentic-personalized-tutoring-2026|DeepTutor]] armazena uma floresta de traços de três níveis de como o estudante erra, permitindo que fragilidades expostas durante a tutoria modelem a próxima questão gerada, para +10,8% em métricas personalizadas e +29,4% em raciocínio agêntico geral.
 
 - **Adapte o atributo gargalo, não a média fraca.** A modelagem de transição dos estados de conhecimento classificou o [[critical-thinking|pensamento analítico]] como o mais difícil de adquirir e o mais fácil de perder — menor probabilidade de transição para frente 0,31 e maior para trás 0,22–0,23 — tornando a repetição do atributo sinalizado um alvo de adaptação mais preciso do que o domínio geral ([[bayesian-cognitive-diagnosis-personalized-learning-paths|Feng & Huang, 2026]]).
 

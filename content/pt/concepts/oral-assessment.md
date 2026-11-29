@@ -1,7 +1,7 @@
 ---
 title: Avaliação Oral
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 foundations: [academic-integrity, critical-thinking]
@@ -13,10 +13,14 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -67,11 +71,15 @@ Os formatos no corpus abrangem uma ampla faixa de automação e sincronicidade, 
 
 **A IA como andaime logístico para orais ao vivo monitorados por humanos.** Um terceiro arranjo mantém o instrutor como examinador e usa a IA para tornar viável o ensaio em pares. Nos [[onodipe-enhance-not-replace-ai-classroom-2026|cursos de estatística para negócios de Onodipe et al. (2025)]], orais ao vivo um a um pelo Zoom não conseguiam alcançar todos os estudantes dentro do limite de tempo, de modo que os estudantes trabalharam em pares em salas de breakout com um prompt estruturado de ChatGPT cobrindo os tipos de pergunta que o exame faria, enquanto o instrutor circulava pelas salas para sondar o raciocínio. O artigo relata a logística e a redução da carga do instrutor, mas nenhuma comparação de desfechos, de modo que é um design a testar, e não evidência de que o ensaio mediado por IA preserva o que um oral certifica. Seu interesse é que ele mira a restrição de agendamento e de horas de contato que Fenton nomeia sem automatizar nem a entrega nem a pontuação.
 
+Um formato de ensaio pertence a este inventário: no AIView, 31 estudantes de computação tentaram uma sessão de entrevista técnica de 30 minutos com um examinador multiagente que falava suas perguntas e transcrevia suas respostas, e então pontuaram a tentativa com uma rubrica. Entre os 14 com experiência prévia em entrevistas, a ansiedade durante a prática foi menor que a ansiedade recordada da entrevista (M = 2,26 vs M = 4,10, d = 1,98), enquanto o esforço mental permaneceu em 2,90, de modo que o formato removeu a ameaça, e não o trabalho ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
 **Evidência oral como defesa em vez de exame.** [[tool-invariant-framework-agentic-ai|Um framework de avaliação invariante a ferramenta]] emparelha quizzes em sala sem IA com defesas orais de dez minutos de trabalho assistido por IA com comentários removidos, pontuadas em compreensão de código, compreensão de método, terminologia, interpretação e verificação, com a verificação exigida para passar independentemente do total. O design é argumentado, e não validado; a própria aritmética do artigo para quinze estudantes é duas horas e meia de contato por tarefa e cerca de vinte e oito horas de contato por semestre ao longo de onze tarefas defendidas.
 
 **Sondagem amostrada, não cobertura total.** Deng (2026) propõe examinar presencialmente uma amostra aleatória do próprio trabalho submetido pelo estudante, sob quatro condições de credibilidade: mais de um sondador, sessões gravadas e auditáveis, uma via de recurso e um consultor que não é o certificador ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). O design é argumentado, e não testado, mas ele enfrenta a parede das horas de contato por amostragem, em vez de examinar tudo.
 
 O formato de interação decide o que uma tarefa de fala mediada por IA consegue certificar. As tarefas de diálogo do Duolingo English Test, 713 delas no piloto, exigiam seleção de resposta em vez de fala reativa, o que os revisores argumentam desalinhar as demandas cognitivas da tarefa com o construto que o teste afirma medir ([[ai-second-language-listening-speaking-assessment-2025|Goh e Aryadoust (2025)]]).
+
+O custo de preparação que torna os viva voce raros não é fixo. Um estudo de design science gerou dez perguntas por estudante a partir da própria submissão desse estudante, sequenciadas pelo nível de Bloom e revisadas pelo professor antes da entrega, sobre uma base de 83 registros e um piloto de 15 estudantes ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). A viabilidade é o que o piloto mostra: as perguntas foram editadas pelo professor antes do uso e o estudo não relata nenhuma avaliação independente de sua qualidade, de modo que o custo de redação cai enquanto a qualidade da avaliação permanece não testada.
 
 ## Ansiedade, viés e a quem o formato desfavorece
 
@@ -92,7 +100,7 @@ Nenhum formato ocupa uma posição fixa nesse trade-off: a observabilidade da av
 A justificativa de integridade do oral também tem prazo: [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al. (2026)]] argumentam que óculos e fones de IA podem entregar prompts encobertos em tempo real dentro de uma viva ao vivo, porque a IA vestível não produz desvio de olhar nem sinal detectável, de modo que os orais interativos já não estão imunes.
 
 - **O teto da escala é a restrição de design.** Em um workshop com 73 educadores de [[cs-education|computação]], a avaliação oral e interativa foi relatada como a evidência mais forte disponível de compreensão individual e o remédio menos escalável. As mitigações que os participantes descreveram foram distribuição e amostragem: pools compartilhados de assistentes de ensino, [[peer-assessment|avaliação por pares]] ponderada abaixo de um [[summative-assessment|exame final]], e chamar um subconjunto rotativo de estudantes ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
-- **A conversa pontuada por máquina fica leniente onde o entrevistador dá andaimes.** [[challen-conversational-assessment-chat-exams-2026|Challen e Zilles (2026)]] separaram um entrevistador cego à rubrica de um avaliador oculto; uma recorregação cega de 40 tentativas concordou em 35% e concedeu a nota máxima duas vezes onde o avaliador implantado a deu 20 vezes.
+- **A conversa pontuada por máquina fica leniente onde o entrevistador dá andaimes.** [[challen-conversational-assessment-chat-exams-2026|Challen e Zilles (2026)]] separaram um entrevistador cego à [[rubrics|rubrica]] de um avaliador oculto; uma recorregação cega de 40 tentativas concordou em 35% e concedeu a nota máxima duas vezes onde o avaliador implantado a deu 20 vezes.
 
 ## Ideias equivocadas comuns
 

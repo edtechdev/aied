@@ -4,12 +4,16 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 translation_of: concepts/machine-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -47,7 +51,7 @@ connected_articles: [at-risk-students-ml-prediction, trace-course-grade-predicti
 
 在 [[knowledge-tracing|知识追踪]] 一侧，[[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh 等人（2026）]] 表明循环模型可以被调适到一门 [[curriculum-design|课程]] 自身的结构：他们的 OKT 模型把成果导向教育（Outcome-Based-Education）的课程成果当作知识概念，把经专家验证的 OBE 亲缘映射（课程成果与专业成果之间的关系）与一个 Memory Augmented Neural Network 耦合以处理跨成果影响，并把一个 GRU 骨干与领域自适应 BERT 嵌入配对——在真实的工程项目数据上达到 89.81% AUC，击败 DKT、DKVMN、EKT 与 SimpleKT。
 
-**从表格化数值答案做诊断。** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin 等人（2026）]] 展示梯度提升树在一个长期对 AI 封闭的领域里解决辅导的*诊断*一面：对工程经济学计算题（Engineering Economics Calculated Formula Questions），学生的手写解答缺乏结构化数字数据，他们为每道题训练一个专用的 [[intelligent-tutoring|XGBoost]] 多标签骨干，把提交的中间与最终数值答案映射到教师评分标准上的错误标签（average precision 0.81，recall 0.79，accuracy 0.65）。随机掩码式数据增强——以不同概率把输入特征掩成「NaN」——比 SMOTE 之类的插值方法更好地保留了表格解答的逻辑依赖，并显著改善诊断，而纳入中间答案帮助最大。这是证据表明基于树的模型加结构感知的增强，可以在生成式方法缺乏训练数据之处搭起辅导反馈的脚手架。
+**从表格化数值答案做诊断。** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin 等人（2026）]] 展示梯度提升树在一个长期对 AI 封闭的领域里解决辅导的*诊断*一面：对工程经济学计算题（Engineering Economics Calculated Formula Questions），学生的手写解答缺乏结构化数字数据，他们为每道题训练一个专用的 [[intelligent-tutoring|XGBoost]] 多标签骨干，把提交的中间与最终数值答案映射到教师[[rubrics|评分标准]]上的错误标签（average precision 0.81，recall 0.79，accuracy 0.65）。随机掩码式数据增强——以不同概率把输入特征掩成「NaN」——比 SMOTE 之类的插值方法更好地保留了表格解答的逻辑依赖，并显著改善诊断，而纳入中间答案帮助最大。这是证据表明基于树的模型加结构感知的增强，可以在生成式方法缺乏训练数据之处搭起辅导反馈的脚手架。
 
 对 [[reinforcement-learning|RL]] 子集的领域级视角由 [[riedmann-reinforcement-learning-education-review-2026|Riedmann, Schaper 与 Lugrin（2025）的系统综述]] 提供，涵盖 89 项教育中 RL 的研究：它确认 RL 是归纳自适应辅导与脚手架策略的一条主要 ML 谱系，但发现经典方法（Q-learning）比 Deep RL 更稳定地有效（61% 对 36% 的显著优越性），并指出过半研究不做统计检验——这是一个 [[research-methods-aied|方法学]] 告诫，与下述的验证关切相呼应。
 

@@ -1,7 +1,7 @@
 ---
 title: Sensör ve Bakış Analitiği
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,10 +12,14 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -55,7 +59,7 @@ YZ’yi [[embodied-learning|vücut bulmuş öğrenmeyle]] eşleştiren 23 çalı
 
 **Elektroensefalografi.** EEG, kafa derisi boyunca gerilim dalgalanmalarını yüksek zamansal çözünürlükte kaydeder. Bu ailede kortikal etkinliğe doğrudan ulaşan tek sinyaldir; değerlendirme araştırmasını çekmesinin nedeni budur. Pratik eğitim sistemleri kuru elektrotlar ve az sayıda kanal kullanır: E3Sense 125 Hz’de dört kuru EEG kanalı almış ve iki ön kanalı analiz etmiştir ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan vd., 2026]]). Araştırma düzeyindeki düzenekler tersini yapar: Kosmyna vd. (2025), öğrencilerin bir [[llm|LLM]] ile, bir arama motoruyla ya da hiçbir araç olmadan yazmasını karşılaştırmak için 32 kanallı EEG kullanmış ve en zayıf sinirsel bağlantılılığı LLM grubunda bulmuştur ([[your-brain-on-chatgpt-cognitive-debt-essay-writing|Kosmyna vd., 2025]]). Bu çalışma aynı zamanda tek kanallı kanıt konusundaki en açık uyarıdır; çünkü merkezi iddiası, 54 katılımcıdan yalnızca 18’inin katıldığı isteğe bağlı bir çapraz geçiş oturumuna dayanır.
 
-**fNIRS hiperskanlama.** İki öğrenciyi aynı anda kaydetmek tek bir beyni değil, beyinler arası eşzamanlılığı ölçer: [[ai-exemplar-attribution-creativity-education-2026|Xiaoyong vd. (2026)]] insan atfı örneklerin premotor eşzamanlılığı ile fikir özgünlüğünü artırdığını, YZ atfının bunu düşürdüğünü ve örnekler geri çekildiğinde hiçbir davranışsal kazanımın sürdürülmediğini bulmuştur.
+**fNIRS hiperskanlama.** İki öğrenciyi aynı anda kaydetmek tek bir beyni değil, beyinler arası eşzamanlılığı ölçer: [[ai-exemplar-attribution-creativity-education-2026|Xiaoyong vd. (2026)]] insan atfı [[rubrics|örneklerin]] premotor eşzamanlılığı ile fikir özgünlüğünü artırdığını, YZ atfının bunu düşürdüğünü ve örnekler geri çekildiğinde hiçbir davranışsal kazanımın sürdürülmediğini bulmuştur.
 
 **Elektrodermal aktivite.** EDA, sempatik uyarılmanın bir göstergesi olan ter bezi iletkenliğini ölçer. Strese, çabaya ve duygusal yoğunluğa yanıt verir ve bunlar arasında ayrım yapamaz. Aynı yapı bilekliklerde ve bir göz izleyici çerçevesiyle birkaç santimetre aralıkla sabitlenmiş alın elektrotlarında görünür ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan vd., 2026]]).
 

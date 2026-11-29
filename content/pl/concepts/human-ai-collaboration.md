@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -99,6 +103,8 @@ To czyni współpracę człowiek–SI konstruktem *pedagogicznym* w nie mniejszy
 - **Partnerstwo rozciąga się na sam proces badawczy, nie tylko na uczenie się studentów** — [[potter-participatory-design-writing-analytics-2026|Potter i wsp. (2026)]] zlecili GPT-4o szkicowanie kodów i wstępnych tematów w bezpiecznej platformie RAG, podczas gdy trzech głównych badaczy i dwóch zewnętrznych walidatorów zachowało autorytet interpretacyjny, konsolidując cztery finalne tematy. Hybrydowy przepływ pracy redystrybuował pracę badaczy, a nie ją usunął.
 - **Rotacja ról to dźwignia współpracy niezależna od SI.** [[zhu-ai-pair-programming-secondary-2026|Zhu i wsp. (2026)]] stwierdzili, że rotowanie rolami kierowcy i nawigatora w programowaniu w parach obniżało obciążenie poznawcze i lęk przed programowaniem niezależnie od tego, czy wsparcie SI było obecne, więc część korzyści należy do ludzkiego sparowania, a nie do narzędzia.
 - **Kompetencja jako rozliczalne delegowanie.** [[li-human-ai-professional-competence-2026|Li i Torrisi-Steele (2026)]] wprowadzają kompetencję zawodową człowiek–SI i na próbie 560 uczących się oraz 240 pracowników wykładów stwierdzają, że samo delegowanie poznawcze nie przewiduje jej (β = −0,041, p = 0,242), podczas gdy własność poznawcza i osąd doświadczalny tak; pracownicy wykładów podobnie rozdzielają wykonywalną egzekucję od niedelegowalnej weryfikacji i osądu.
+
+Jednostka współpracy bywa też opisywana jako triada, a nie diada. W tym ujęciu system wnosi treść dialogowo responsywną, podczas gdy odpowiedzialność epistemiczna pozostaje po stronie człowieka, a kompetencją, która ją niesie, jest rozumowanie generatywno-ewaluacyjne wobec trzeciego elementu, którego wkład sam musi podlegać ocenie ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Nazywanym tam trybem porażki jest wzajemne delegowanie, w którym zadanie jest zarówno projektowane przez system, jak i przez niego wykonywane, a osoba pozostaje przy odczytywaniu wyniku.
 
 ## Powiązania
 

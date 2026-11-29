@@ -1,7 +1,7 @@
 ---
 title: Edtech Platformu
 created: "2026-10-14T07:28:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [online-teaching-and-learning]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [designing-educational-ai-software]
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -77,6 +81,8 @@ Dokuz ülkeden 211 eğitimciyle kurulmuş 2026 tarihli bir tipolojiden gelen nad
 - **Şeffaflık ön yüklüdür.** 48 platform politikasının aynı denetiminde veri toplama ve üçüncü taraflarla paylaşım nispeten iyi açıklanırken YZ’ye özgü açıklama ve hesap verebilirlik geride kalmış; 48 platformun 16’sı (%33), görünür YZ özelliklerine rağmen anlamlı bir YZ açıklaması yapmamıştır ([[edtech-privacy-deferral-2026|Nair ve Greenstadt, 2026]]).
 
 - **LMS API’si, oyunla bütünleşen bir platformun neyi değerlendirebileceğini sınırlar.** Blackboard içeriğinden oynanabilir bir dünya üreten bir hiper oyunlaştırma piloti, çoktan seçmeli veya açık uçlu soruları görüntüleyememiştir; çünkü öğrenci kapsamlı belirteçler hiçbir soru içeriği döndürmemiş ve çalışma zamanı yanıtlarını göndermek üzere hiçbir uç nokta bulunmamıştır ([[hypergamification-game-engine-lms|Yusubov ve ark., 2026]]).
+
+Bir platform yalnızca neyi puanladığını değil, değerlendirilen çalışmanın ne zaman ve nerede yapıldığını da yönetebilir: saval.app tasarımı gereği yalnızca sınıfta çalışır ve öğretim görevlisi planlanmış bir uygulama dersinde oturuma özgü bir sınav kodu başlatır. Kopyalama-yapıştırma engellemesi ve her oturumdan sonra sorgulanabilen denetim izleriyle dürüstlük sorunu, bir dedektörle yanıtlanmak yerine teslimatın kendi çerçevesiyle ortadan kaldırılır ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
 
 - **Yalıtım ve maliyet, platform tasarımı değişkenleridir.** VISMATIC, JupyterHub’ın aksine yanal hareketi ve ana makine ele geçirmesini engelleyen köksüz kapları (rootless containers), API düzeyinde süreç telemetrisiyle eşleştirir; 10–20 öğrenci için kapasiteli tek bir Raspberry Pi 5 düğümünde 19 öğrenci ve 1.880 kayıtlı olayı çalıştırır ([[vismatic-secure-sandbox-cs-education|Arroyo ve ark. (2026)]]).
 

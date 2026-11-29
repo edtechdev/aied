@@ -10,10 +10,14 @@ confidence: high
 institutions: [change-management, educational-policy-ai, regulation]
 connected_resources: [institutional-ai-readiness-pack, campus-ai-framework, campus-ai-development]
 translation_of: concepts/governance
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -25,6 +29,7 @@ ai_assist:
 connected_concepts: [pedagogical-partnerships, ai-use-disclosure, remote-proctoring, ethics, higher-ed, privacy, bias-mitigation, academic-integrity, ai-literacy, learning-analytics, student-experience, educational-policy-ai, regulation, summative-assessment, ai-misuse-learning-harm, trust-calibration, generative-ai, stakeholders, student-support-and-success]
 connected_articles: [jabeen-trust-but-verify-ai-governance-libraries-2026, chew-ai-content-governance-medical-education-2026, kaze-ai-management-higher-ed-2026, jones-care-ethics-ai-governance-higher-education-2026, generative-ai-governance-education-scoping-review-2026, ai-literacy-sdg-governance-framework-2026, tan-aigem-ai-educational-management-2026, institutional-ai-policy-health-informatics-2026, guided-inquiry-genai-course-policy-2026, learning-analytics-to-educational-interventions-2026, gonsalves-student-non-compliance-ai-declarations-2025, vetter-hidden-cost-disclosure-genai-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, weidlich-inference-at-risk-assessment-validity-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, ai-refusal-higher-education-diagnostic-non-use-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, leveraging-complex-systems-leading-for-transformative-change, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, beyond-detection-authentic-assessment-ai-2025, genai-policies-higher-ed-computing, genai-declaration-frameworks-higher-education, genai-assessment-governance, ai-uk-higher-education-policy-2026, raza-farooq-aied-review-2020-2025, cognitive-commons-ai-expertise-regeneration, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, genai-higher-ed-agency-responsibility-discourse-2026, instructional-governance-design-computing-education-2026, genai-governance-australian-higher-ed-2026, wong-sun-agentic-ai-assessment-governance-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, li-su-teacher-genai-decision-making-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, kaziya-learner-data-privacy-governance-2026, tian-transnational-faculty-development-governance-2027, rodafinos-llm-curriculum-audit-2026, isaifan-ai-governance-quality-assurance-accreditation-2026, sigalapalli-childai-gov-edtech-policy-2026, yarwood-assessment-policy-power-cda-2026, wu-governance-course-policy-2026]
 
+updated: "2026-11-29T13:58:37-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -143,6 +148,8 @@ connected_articles: [jabeen-trust-but-verify-ai-governance-libraries-2026, chew-
 Аккредитация — другой операционный путь: [[isaifan-ai-governance-quality-assurance-accreditation-2026|Isaifan и Hasna (2026)]] отображают десятиэтапный цикл проверки на четыре уровня разрешений для ИИ, оставляя выводы о соответствии, рейтинги и само решение людям.
 
 [[wu-governance-course-policy-2026|Wu (2026)]] проследил институциональное руководство в 35 учебных программах курсов и обнаружил, что молчание и категорический запрет встречаются одинаково часто (по 11 случаев), причём ни одна программа не противоречила конкретному правилу, — пробел состоял в неравномерной артикуляции, а не в открытом конфликте.
+
+Опрос UNESCO IESALC 200 учреждений высшего образования в 19 странах Латинской Америки и Карибского бассейна показал, что 87% сообщали об использовании ИИ против 26% с формальной стратегией в области ИИ, 8% с выделенным бюджетом и 9% с каким-либо механизмом оценки ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
 
 Самая полная карта одного типа учреждений приходит из [[libraries|академических библиотек]]. [[jabeen-trust-but-verify-ai-governance-libraries-2026|Jabeen, Lux и Encheva (2026)]] рассматривают 43 исследования из Web of Science и Scopus и распределяют литературу по шести кластерам управления на концептуальном, институциональном, операционном и структурном уровнях. То, что область умеет называть, она называет хорошо: доминируют приватность, предвзятость и прозрачность. То, что она с трудом специфицирует, — операционная подотчётность: кто отвечает, когда система причиняет вред, и по какой процедуре. Институциональная способность появляется в 33 из 43 исследований против зависимости от поставщика в 8, а это и есть разница между внедрением инструмента и управлением им.
 

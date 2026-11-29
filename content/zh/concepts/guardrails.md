@@ -1,7 +1,7 @@
 ---
 title: 护栏
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 ### 1. 提示层护栏（"给提示不给答案"模式）
 
 [[generative-ai-guardrails-harm-learning|Bastani]]的 GPT Tutor 设计展示了基础模式：提示指示模型**给提示而非答案**，并植入**[[teacher-role|教师]]编写的问题专属信息**（正确解法、常见错误、反馈指导），使其提示准确且可核查。相关：[[socratic-method|苏格拉底式]]对话与逐步[[scaffolding|脚手架]]要求，迫使学生在输出揭示之前先行表述。这是一种保全[[desirable-difficulties|生产性挣扎]]的[[prompt-engineering|提示工程]]策略。
+
+这一层的限制是架构性的，而非提示层面的：一个被提示的导师始终是被动的，不持有关于学习者知识与目标的状态，并且被绑定在单个任务而非一门课程上。护栏软化了无结构使用带来的损害，但该文认为它们对学习的实测效应接近于零，并把收益定位在一个被设计的环境之中（[[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi，2026]]）。
 
 ### 2. 知识锚定（RAG）
 

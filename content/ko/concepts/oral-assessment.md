@@ -1,7 +1,7 @@
 ---
 title: 구두 평가
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 foundations: [academic-integrity, critical-thinking]
@@ -13,10 +13,14 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-23"
@@ -67,11 +71,15 @@ connected_resources: [code-viva]
 
 **실시간·인간 감독 구두 평가를 위한 운영 비계로서의 AI.** 세 번째 배열은 교수자를 시험관으로 유지하고, 짝 연습을 실현 가능하게 만드는 데 AI를 사용합니다. [[onodipe-enhance-not-replace-ai-classroom-2026|Onodipe 등(2025)의 비즈니스 통계 강좌]]에서 실시간 일대일 Zoom 구두 평가는 시간 제한 안에 모든 학생에게 닿을 수 없었고, 그래서 학생들은 시험이 물을 질문 유형을 다루는 구조화된 ChatGPT 프롬프트를 가지고 소회의실에서 짝을 이뤄 작업했으며, 교수자는 방들을 돌며 추론을 추궁했습니다. 논문은 운영 방식과 교수자 부담 감소를 보고하지만 결과 비교는 없으므로, 이것은 AI 매개 연습이 구두 평가가 인증하는 바를 보존한다는 증거가 아니라 시험해 볼 설계입니다. 그 흥미로운 점은 전달도 채점도 자동화하지 않으면서 Fenton이 지목한 일정과 접촉 시간 제약을 겨냥한다는 것입니다.
 
+예행연습 형식도 이 목록에 들어갑니다: AIView에서 컴퓨팅 전공 학생 31명이 질문을 소리 내어 말하고 답변을 전사하는 다중 에이전트 면접관과 30분짜리 기술 면접 세션을 시도한 뒤, 그 시도를 루브릭으로 채점했습니다. 면접 경험이 있었던 14명 가운데 연습 중 불안은 회상된 면접 불안보다 낮았고(M = 2.26 대 4.10, d = 1.98), 정신적 노력은 2.90에 머물렀으므로, 이 형식은 작업이 아니라 위협을 제거했습니다([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
 **시험이 아니라 변론으로서의 구두 증거.** [[tool-invariant-framework-agentic-ai|도구 불변 평가 프레임워크]]는 AI를 쓰지 않은 수업 중 퀴즈와 주석이 제거된 AI 지원 작업에 대한 10분짜리 구두 변론을 짝짓습니다. 코드 이해, 방법 이해, 용어, 해석, 검증으로 채점하며, 총점과 무관하게 검증을 통과 요건으로 삼습니다. 이 설계는 주장되었을 뿐 검증되지 않았고, 논문 자체의 산술로는 학생 15명에게 과제당 접촉 시간 2시간 30분, 변론되는 과제 열한 개에 걸쳐 학기당 약 28시간입니다.
 
 **전수 점검이 아닌 표집 추궁.** Deng(2026)은 학생이 제출한 자신의 작업에서 무작위로 뽑은 것을 대면으로 시험할 것을 제안합니다. 네 가지 신뢰성 조건 아래에서입니다. 둘 이상의 추궁자, 녹화되고 감사 가능한 세션, 이의 제기 경로, 그리고 인증자가 아닌 자문가입니다([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). 이 설계는 시험되었다기보다 주장된 것이지만, 모든 것을 시험하는 대신 표집으로 접촉 시간의 벽에 대응합니다.
 
 상호작용 형식은 AI가 매개하는 말하기 과제가 무엇을 인증할 수 있는지를 결정합니다. 시범에서 713개였던 Duolingo English Test의 대화 과제는 반응적 발화가 아니라 답 선택을 요구했으며, 검토자들은 이것이 과제의 인지적 요구와 시험이 측정한다고 주장하는 구인을 어긋나게 한다고 논증합니다([[ai-second-language-listening-speaking-assessment-2025|Goh & Aryadoust (2025)]]).
+
+비바가 드물게 되는 준비 비용은 고정되어 있지 않습니다. 한 설계과학 연구는 학생마다 자신의 제출물에서 질문 10개를 생성했고, 블룸 수준에 따라 배열했으며, 전달 전에 교수자가 검토했습니다. 기준선은 레코드 83건과 학생 15명 파일럿이었습니다([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). 파일럿이 보여 주는 것은 실현 가능성입니다: 질문은 사용 전에 교수자가 편집했고 그 품질에 대한 독립적 평가는 보고되지 않았으므로, 초안 작성 비용은 줄지만 평가 품질은 검증되지 않은 채 남습니다.
 
 ## 불안, 편향, 그리고 형식이 불리하게 만드는 사람
 
@@ -92,7 +100,7 @@ connected_resources: [code-viva]
 구두 평가의 정직성 근거 역시 시간 제한적입니다. [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin 등(2026)]]은 AI 안경과 이어버드가 생생한 비바 보체 안에서 은밀한 실시간 프롬프트를 전달할 수 있다고 논증합니다. 웨어러블 AI는 시선 이동이나 탐지 가능한 신호를 만들어 내지 않기 때문에, 상호작용적 구두 평가는 더 이상 면역이 아닙니다.
 
 - **규모의 상한이 설계 제약입니다.** [[cs-education|컴퓨팅]] 교수자 73명이 참여한 워크숍에서, 구두 및 상호작용 평가는 개별 이해를 보여 주는 사용 가능한 증거 중 가장 강한 것이자 가장 확장되지 않는 대책으로 보고되었습니다. 참여자들이 묘사한 완화책은 분배와 표집이었습니다. 조교 풀 공유, [[summative-assessment|기말고사]]보다 낮게 가중된 [[peer-assessment|동료 평가]], 학생의 순환 부분집합을 불러 답하게 하기([[computing-assessment-genai-workshop-report-2026|Akbar 외, 2026]]).
-- **면접관이 비계를 세우는 곳에서 기계 채점 대화는 관대해집니다.** [[challen-conversational-assessment-chat-exams-2026|Challen과 Zilles(2026)]]는 루브릭을 보지 못하는 면접관을 숨은 평가자와 분리했습니다. 시도 40건에 대한 맹검 재채점은 35%에서 일치했고, 배치된 평가자가 최고 등급을 20번 준 곳에서 최고 등급을 두 번 주었습니다.
+- **면접관이 비계를 세우는 곳에서 기계 채점 대화는 관대해집니다.** [[challen-conversational-assessment-chat-exams-2026|Challen과 Zilles(2026)]]는 [[rubrics|루브릭]]을 보지 못하는 면접관을 숨은 평가자와 분리했습니다. 시도 40건에 대한 맹검 재채점은 35%에서 일치했고, 배치된 평가자가 최고 등급을 20번 준 곳에서 최고 등급을 두 번 주었습니다.
 
 ## 흔한 오해
 

@@ -1,7 +1,7 @@
 ---
 title: Sürece Yönelik Değerlendirme
 created: "2026-10-14T21:10:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -13,6 +13,10 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-26"
@@ -26,7 +30,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-11-21T09:43:50-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
 connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
@@ -63,7 +67,7 @@ Francis, Rutherford ve Smith aynı bağlılığı puanlanabilir bir yapıya dön
 
 Seçilen süreç kanıtı kanalı, nelerin kanıtlanabileceğini değiştirir: aynı 79 öğrencili üretken yapay zeka çalışmasında, yüksek derinlikli izleme ve planlama sesli düşünme birimlerinde daha yaygınken yüksek derinlikli düzenleme etkileşim günlüklerinde daha yaygındı; dolayısıyla tek bir kayıt sürecin tamamını yakalamaz ([[metacognitive-processes-genai-interaction-logs-2026|Li ve Liu (2026)]]). İzler puanlardan da açıkça ayrışabilir: 150 öğrenci–YZ konuşması boyunca %41’i tam olarak 1,00 ödev puanı taşırken gözlemlenebilir bilişsel katılım değişkenlik gösterir, dolayısıyla eşleşen puanlar farklı süreçleri gizleyebilir ([[epistemic-ownership-ai-mediated-education-2026|Fábrega, 2026]]). DraftTrace, YZ bütünleşik yazmada aynı soruna, tuş vuruşu düzeyindeki süreç ölçülerini son ürünle ve YZ etkileşim izleriyle hizalayarak yanıt verir; kopyalayarak yazmanın yalnızca ürün ve süreç birlikte okunduğunda tanımlanabilir olduğunu gösterir ([[drafttrace-ai-writing-analytics-2026|Chandarana ve ark. (2026)]]), bu da alanın hâlâ yoksun olduğu davranışsal iz ölçümünün somut bir örneğidir.
 
-Uygulayıcı ve çerçeve anlatıları yapıtları tamamlar. [[problem-based-learning|Probleme dayalı öğrenme]] [[assessment|değerlendirme]] hedefleyen Uden ve Hwang’in (2026) LEARN çerçevesi; sürece odaklı rubrikler, sözlü gerekçelendirmeler, aşamalı teslimler ve [[ai-use-disclosure|YZ kullanım beyanı]] ile birlikte akıl yürütme izleri ister; öğrenme günlükleri ve sesli düşünme protokolleri aracılığıyla yansıtmayı dizinin [[metacognition|üstbilişsel]] motoru olarak ele alır. Moganadas ve arkadaşları (2026), YZ şeffaf, sürece yönelik değerlendirmeyi araştırılabilir beş öneriden biri yapar; yasak veya tespit aracı kullanımı yerine belgeleme, doğrulama ve yansıtıcı gerekçelendirme ister. Padhy (2026), düzeltme geçmişini, etkileşim örüntülerini ve görev üzerinde geçen süreyi kaydetmeyi, şeffaf beyanla eşleştirerek önerir. Goldstein, Marae-Haj ve Zidan (2026), bir [[trust|güven]] krizinden sonra uygulamadan doğan aynı yapıtları raporlar: isteme kayıtları, belge sürüm geçmişi, izlenen grup katkıları ve fiziksel defterlerde tutulan yansıtıcı "yolculuk günlükleri" — yanında ev yazılı işinin artık öğrenmeyi kanıtlayamadığına dair sade bulgu.
+Uygulayıcı ve çerçeve anlatıları yapıtları tamamlar. [[problem-based-learning|Probleme dayalı öğrenme]] [[assessment|değerlendirme]] hedefleyen Uden ve Hwang’in (2026) LEARN çerçevesi; sürece odaklı [[rubrics|rubrikler]], sözlü gerekçelendirmeler, aşamalı teslimler ve [[ai-use-disclosure|YZ kullanım beyanı]] ile birlikte akıl yürütme izleri ister; öğrenme günlükleri ve sesli düşünme protokolleri aracılığıyla yansıtmayı dizinin [[metacognition|üstbilişsel]] motoru olarak ele alır. Moganadas ve arkadaşları (2026), YZ şeffaf, sürece yönelik değerlendirmeyi araştırılabilir beş öneriden biri yapar; yasak veya tespit aracı kullanımı yerine belgeleme, doğrulama ve yansıtıcı gerekçelendirme ister. Padhy (2026), düzeltme geçmişini, etkileşim örüntülerini ve görev üzerinde geçen süreyi kaydetmeyi, şeffaf beyanla eşleştirerek önerir. Goldstein, Marae-Haj ve Zidan (2026), bir [[trust|güven]] krizinden sonra uygulamadan doğan aynı yapıtları raporlar: isteme kayıtları, belge sürüm geçmişi, izlenen grup katkıları ve fiziksel defterlerde tutulan yansıtıcı "yolculuk günlükleri" — yanında ev yazılı işinin artık öğrenmeyi kanıtlayamadığına dair sade bulgu.
 
 Somut araçlar da ortaya çıkmaktadır: [[stepwise-teacher-diagnosis-math-2026|Kim ve ark. (2026)]], [[problem-solving|problem çözmeyi]] dört aşama ve sekiz tanı alt becerisine ayırarak bir [[llm|büyük dil modelleri]]nin aşamaya özgü sorular ve rubrikler yazmasını sağlar; beş öğretmen ve 64 öğrenci sistemi 90 problem ve 720 alt soru üzerinde denemiş ve ortalama Sistem [[usability-research|Kullanılabilirlik]] Ölçeği puanı 83,5 olmuştur.
 

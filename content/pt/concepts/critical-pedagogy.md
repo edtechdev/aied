@@ -1,7 +1,7 @@
 ---
 title: Pedagogia crítica
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:50:27-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,10 +9,14 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -61,6 +65,8 @@ A [[ai-education|IA na educação]] levanta questões agudas para a pedagogia cr
 - **Remédios de desenho não bastam por si só.** Abordagens de desenho centrado no humano, como o desenho sensível a valores, são insuficientes: elas deixam intocados os vetores sistêmicos — enquadramentos de produtividade da força de trabalho e incentivos econômicos —, e a [[agency|agência]] pode ser de soma zero, de modo que a capacidade entregue à ferramenta é capacidade que o estudante não retém ([[emancipatory-ai-learner-flourishing-2026|Prieto & Dimitriadis (2026)]]).
 - **A educação em direitos humanos como caso de teste para a governança da IA como formação.** [[kasa-malksoo-ai-human-rights-education-2026|Kasa-Mälksoo (2026)]] percorre o framework da ONU *sobre, por meio de, para* em um curso de direito e localiza a dificuldade não na tecnologia, mas na pedagogia: os estudantes entregaram trabalhos escritos polidos e desenhos de sessão polidos sem o engajamento que esses artefatos deveriam evidenciar, e o pensamento mais crítico apareceu na escrita de fim de curso, e não no diálogo em sala. Sua conclusão desloca o papel do educador em vez de encolhê-lo — a [[governance|governança da IA]] torna-se uma responsabilidade profissional que os estudantes são treinados a contestar, e a [[llm|ferramenta]] é dirigida, e não banida.
 
+- **A crítica como um corpo de trabalho.** As perguntas acima, voltadas à própria IA e não ao currículo, estão reunidas em [[critiques-of-ai-in-education|Críticas à IA na educação]].
+
 ## A avaliação como lugar de crítica
 
 A pedagogia crítica entra na avaliação pela pergunta sobre a quem serve um redesenho. [[assessment-redesign-critical-practice-2026|Laidlaw (2026)]] constrói esse argumento ao unir a Teoria das Arquiteturas de Prática à pedagogia crítica, de modo que uma reforma da avaliação precisa mover três coisas ao mesmo tempo: a linguagem cultural-discursiva que torna algumas práticas pensáveis, os arranjos material-econômicos de ferramentas e recursos, e a distribuição sociopolítica do poder. O aviso do framework é específico. Quando os recursos fluem pelas estruturas de poder existentes sem atenção explícita à equidade, um redesenho bem-intencionado amplifica as desigualdades que pretendia enfrentar, o que torna a interseção recursos-poder simultaneamente o maior ponto de alavanca e o maior risco. Sua matriz de quatro fases percorre análise crítica, desenho da intervenção, implementação com foco em equidade e avaliação, e ela trata a mudança incremental e a tensão produtiva como resultados legítimos, e não como falha em transformar rapidamente.
@@ -76,7 +82,7 @@ Sob a pedagogia crítica, os educadores não são transmissores neutros de habil
 - Conte seus episódios críticos. Se o número de 26,19% descreve sua prática, a meta é uma mudança no modo de uso, e não menos uso.
 - Faça da compra um objeto ensinável: pergunte com os estudantes a quem serve a ferramenta escolhida e quem arca com o custo de seus erros.
 - Trate o letramento em IA como interrogação do sistema, e não apenas como competência com ele.
-
+- Reenquadre o dano como estrutura, e não como falha do usuário. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] lê o cuidado simulado como um problema de desenho e de incentivo, de modo que os estudantes analisam retenção, monetização e branding de companheiros de IA em vez de se culparem por se relacionar com uma máquina responsiva.
 - Faça da justificativa o artefato avaliável. Em uma unidade de curso que usou o fluxo de redação, revisão e reflexão de [[benali-genai-academic-writing-2026|Benali e Díaz García (2026)]] com 96 estudantes do último ano em 24 grupos, a IA ficou restrita a duas seções de uma proposta de pesquisa e toda sugestão de IA aceita ou rejeitada precisava ser justificada por escrito. Os relatórios reflexivos dos estudantes descrevem esse trabalho de verificação, e não a redação, como o que produziu a postura crítica, e é por isso que o registro do julgamento é o que deve ser avaliado.
 
 **Para desenvolvedores e administradores**

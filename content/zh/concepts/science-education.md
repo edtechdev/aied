@@ -6,13 +6,17 @@ technology: [generative-ai]
 discipline: [science education, stem education]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 connected_resources: [teacher-dev]
 translation_of: concepts/science-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -66,7 +70,7 @@ AI 正大幅降低创建定制化、具身的科学仪器的门槛。[[genai-ar-
 
 ## AI 评分与评价
 
-AI 评分正在高风险作业上迅速推进。[[ai-grading-handwritten-physics-2026|Pathak 等]]评阅了 10,364 页扫描的手写物理评价（包括一场全国奥林匹克竞赛与队伍选拔营），取得很高的分数相关（0.91–0.97），并复原出与人类评分相同的五人队伍 —— 主张在评分者控制之下、辅以详细的物理专用评分细则时，AI 作为有效的[[assessment-validity|第二读者]]与审计工具运作。简答题自动标记有一条更长、更基础的 transformer 谱系：[[auto-marking-short-answer-science-2026|Morley 等的范围综述]]覆盖 21 项研究（2017–2024 年初），发现 BERT 系列模型在 2021 年之前主导了科学简答题的自动标记，之后自约 2022 年起通过提示采用基于 GPT 的方法；用领域数据（教科书、评分细则、进一步预训练）增强的模型一贯优于基线；而对[[educational-measurement|信度]]、[[explainable-ai|可解释性]]与[[bias-mitigation|公平]]的未解威胁，主张此类自动标记器应作为[[teacher-role|人类考官]]的辅助而非替代。然而[[omniphys-multimodal-physics-benchmark-2026|Chen 等]]的 OmniPhys [[benchmark|基准]]揭示，多模态 LLM 在复杂推理与图示*生成*上仍存在显著差距，警示不要在定义深度学科能力的真实、表征密集任务上过度信任[[automated-assessment|自动化]]的物理评价。化学的对应工作 sharpen 了格式依赖性：[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros 与 Kortemeyer]]用一个多模态[[llm|大语言模型（LLM）]]评阅了 296 名学生的普通化学期末手写答卷，发现对文本与化学反应作答与助教高度一致，但在绘图与作图上表现*差于随机*（背景网格干扰 AI 视觉）—— 证据表明科学中可靠的 AI 评分按作答格式具有选择性，并要求对图示类题目采用基于置信度的降级交由[[human-in-the-loop-ai|人类考官]]，而非一种统一的"全评"方法。
+AI 评分正在高风险作业上迅速推进。[[ai-grading-handwritten-physics-2026|Pathak 等]]评阅了 10,364 页扫描的手写物理评价（包括一场全国奥林匹克竞赛与队伍选拔营），取得很高的分数相关（0.91–0.97），并复原出与人类评分相同的五人队伍 —— 主张在评分者控制之下、辅以详细的物理专用[[rubrics|rubrics]]时，AI 作为有效的[[assessment-validity|第二读者]]与审计工具运作。简答题自动标记有一条更长、更基础的 transformer 谱系：[[auto-marking-short-answer-science-2026|Morley 等的范围综述]]覆盖 21 项研究（2017–2024 年初），发现 BERT 系列模型在 2021 年之前主导了科学简答题的自动标记，之后自约 2022 年起通过提示采用基于 GPT 的方法；用领域数据（教科书、评分细则、进一步预训练）增强的模型一贯优于基线。这些对[[educational-measurement|信度]]、[[explainable-ai|可解释性]]与[[bias-mitigation|公平]]的未解威胁，主张此类自动标记器应作为[[teacher-role|人类考官]]的辅助而非替代。然而[[omniphys-multimodal-physics-benchmark-2026|Chen 等]]的 OmniPhys [[benchmark|基准]]揭示，多模态 LLM 在复杂推理与图示*生成*上仍存在显著差距，警示不要在定义深度学科能力的真实、表征密集任务上过度信任[[automated-assessment|自动化]]的物理评价。化学的对应工作 sharpen 了格式依赖性：[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros 与 Kortemeyer]]用一个多模态[[llm|大语言模型（LLM）]]评阅了 296 名学生的普通化学期末手写答卷，发现对文本与化学反应作答与助教高度一致，但在绘图与作图上表现*差于随机*（背景网格干扰 AI 视觉）。科学中可靠的 AI 评分按作答格式具有选择性，并要求对图示类题目采用基于置信度的降级交由[[human-in-the-loop-ai|人类考官]]，而非一种统一的"全评"方法。
 
 ## 教师认知与批判视角
 

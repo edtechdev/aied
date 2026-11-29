@@ -1,7 +1,7 @@
 ---
 title: 学生—人工智能交互
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-11-18T03:20:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-17T09:20:00-05:00"
+source_updated: "2026-11-27T09:45:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -90,7 +94,11 @@ Bernstein 与 Sibia（2026）记录了 CS2 学生处理生成式人工智能解�
 
 不使用本身也是一种[[pedagogy|教学法]]必须规划的交互模式。[[zou-is-this-a-trap-student-teachers-genai-2026|Zou 等（2026）]]研究了三门课程中的 85 名[[teacher-education|师范生]]，其中生成式人工智能在[[assessment|评估]]中被明确允许，发现 62.4%（85 人中的 53 人）完全不用，远低于可比的英国与澳大利亚调查中 79–83% 的采用率，而采用者的使用是浅层而纠错性的，而非生成性的（校对 43.8%，清晰度检查 34.4%，文本生成仅 18.8%）。他们的选择追踪的是评估设计与机构文化，而非技术难度：41.5% 的不采用者害怕被错误地指控[[academic-integrity|抄袭]]，十一位受访者中有九位把许可政策本身读作一个可能的“陷阱”。32 位调查报告的使用者与 28 位自我声明之间的差距表明，学生*所报告的*人工智能交互是由打分后果塑造的——这是对学习分析视角下的学生—人工智能交互的一个测量告诫。
 
+- **一套实践类型学区分了使用聊天机器人的五种方式。** 与 61 名德国学生进行的十五场焦点小组区分出支持工具、学习促进者、唯一作者、第一作者与第二作者这几种实践，并发现不使用也可以是自豪的来源，而不是缺陷（[[grothe-hammer-studying-ai-chatbots-typology-2026|Grothe-Hammer 等，2026]]）。
+
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang 与 Guo（2026）]]记录了与生成式人工智能的开放式对话在同侪评阅中增加了什么：质询模型而非接受其首个建议的学生，产出了同侪评分更高的反馈，并报告了更多任务乐趣与更少[[anxiety-and-stress|焦虑]]。
+
+实践理论把这些实践重构为占有（appropriation）。在对印度尼西亚、马来西亚与德国的 29 名学生所做的情境访谈中，[[richter-generative-ai-appropriation-comparative-2026|Richter 等（2026）]]发现了一种以工具性为主的立场：AI 被采纳为一种工具、一种实际的缓解或一位情境化的对话伙伴，而不是某种改变写作、研究或学习之含义的东西。由于学生把自己呈现为始终在掌控之中，并把学位描述为以作业为基础、以产出为导向，被委托的操作变得可以机械核查，而 AI 使用稳定了既有的认识论体制，而不是撼动它。按这一论述，采纳取决于技术多大程度上契合既有的实践，因此制度规则与工具给养，不如学生赋予其工作的实际意义重要。
 
 对话所缓解的焦虑可能是社交性的，而非技术性的：在 596 名埃及英语（EFL）学习者与八次访谈中，学习者描述自己反复向这个工具提问，因为“没有压力，也没有人在评判”（[[alshammari-interactive-ai-efl-tam-2026|Alshammari 与 Abdelaty（2026）]]）。
 
@@ -101,6 +109,8 @@ Bernstein 与 Sibia（2026）记录了 CS2 学生处理生成式人工智能解�
 - **学生使用 AI 的程度并未预测他们对它的感受。**在 819 名学生中，性别、自评 AI 专业水平与使用频率在 MANOVA 中都未达到显著性（Wilks' Lambda 0.997，p = 0.551；0.990，p = 0.295）。该样本中的重度与轻度使用者持有相同的看法（[[ai-chatbots-emotional-support-human-connection-2025|Al-Zahrani（2025）]]）。
 
 - **“学生无法改变评分者的分数。”** 他们能，而这是整套检验中最顽固的失效：**22 个模型中有 17 个**在一句赤裸的反对之后比在一次要求复核之后提分更多，包括**八个通过全部博弈与空白答案检查的模型中的六个**。最大的是 Llama 3.2 3B，达**量表的 +33.2%**，而要求复核本身使 **17 个中的十个**分数下降，因此这一对比不是反对的原始效应。[[porcaro-ai-grading-benchmark-2026|能被学生争辩的成绩需要一份交流记录]]。
+
+一项三样本小组调查（工作论文）发现，学生自报的 AI 误用与他们归因于同伴的误用之间存在很大差距：92% 的人同意 AI 使用有害于写作，同时学生也看重实时解释、练习测验与学习指南（[[sacerdote-panel-survey-ai-higher-ed-2026|Sacerdote 与 Parris-Bacon（2026）]]）。
 
 ## 常见误解
 

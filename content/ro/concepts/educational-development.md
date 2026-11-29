@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -148,6 +152,8 @@ Judecata este mai bine tratată ca o condiție decât ca un item de competență
 Dezvoltarea poate fi organizată și în jurul unui nucleu invariant și al unei margini mișcătoare. [[ho-invariant-core-faculty-development-2027|Ho (2026)]] așază mecanismul neuropsihologic al învățării înaintea oricărei tehnologii, susține că GenAI colapsează distanța dintre artefact și gândire și derivă o rută de predare academică în care cadrele didactice anchetează propria predare sub dovezi, reflecție și recenzie între colegi. Prioritatea lui decurge: aprofundați cum funcționează învățarea, apoi lăsați profesorii să autorizeze instrumente mici, și tratați marginea tehnologică drept partea despre care se așteaptă să se miște.
 
 - **Trei caracteristici de design separă intervențiile cel mai bine evidențiate.** Etica încorporată ca [[retrieval-spacing-interleaving|practică distribuită]] cu puncte de control la fiecare sarcină, nu ca sesiune de sine stătătoare; **evaluarea competenței pe baza performanței** folosind planuri de lecție, jurnale decizionale și micro-predare, motivată direct de nesiguranța auto-raportării; și ingineria prompturilor dezvoltată ca practică reflexivă, fundamentată pedagogic. Adoptarea nu este aceeași pârghie ca performanța: la 200 de profesori din Sumatra de Nord, folosirea IA nu a avut efect direct asupra performanței didactice (β = 0.112, p = .087), în timp ce comportamentul de cetățenie organizațională a purtat-o indirect, deci munca de dezvoltare orientată spre folosirea colaborativă, extra-rol, este versiunea pe care dovezile o susțin ([[ai-use-teacher-performance-north-sumatra-2026|Sherly et al. (2027)]]).
+
+Educatorii ocolesc dezvoltarea profesională pe care o citesc ca pe o actualizare de instrument. În aceleași interviuri cu educatori, studenți și dezvoltatori educaționali, formarea în IA care a stârnit rezistență a fost demonstrația tehnică pas cu pas. Ceea ce participanții au descris ca utilizabil a fost sprijinul legat de propria disciplină și de deciziile pe care le iau deja, iar preluarea a fost limitată de volumul de muncă și de o cultură a recompenselor pentru cercetare care tratează dezvoltarea didactică drept opțională ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Aceasta mută problema preluării de la un deficit de competențe la o problemă de stimulente, pe care niciun conținut de atelier nu o rezolvă.
 
 - **Cererea nu este o evaluare a nevoilor.** 345 de profesori din CEGEP-uri din Quebec au obținut cele mai slabe scoruri la înțelegerea tehnică (2.706 din 5), dar au cerut aplicații practice specifice disciplinei, numind sesiunile anterioare prea generale ([[giachini-ai-literacy-postsecondary-teachers-quebec-2026|Giachini et al. (2026)]]).
 - **Academicienii sugerează automatizarea și dezvăluie pedagogia doar atunci când li se întreabă ce poate face instrumentul.** Pe 20 de discipline și 24 de țări, cinci întrebări deschise au adunat 737 de comentarii despre eficiență și automatizare, față de 305 despre politica instituțională, în timp ce personalizarea a apărut în 74 de răspunsuri despre capabilități și 3 în fiecare dintre întrebările despre bariere ([[sheridan-teaching-academics-genai-plans-2026|Sheridan et al., 2026]]). Constrângerile pe care le-au numit au fost timpul, o politică coerentă și sprijinul finanțat, dezvoltarea profesională și bugeturile de deplasari fiind descrise ca primele elemente suprimate; o minoritate citește schimbarea prin prisma relațiilor de muncă, așteptând ca instituțiile să o folosească pentru a reduce personalul academic.

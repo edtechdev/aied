@@ -1,7 +1,7 @@
 ---
 title: Upendeleo wa Kiotomatiki
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T03:40:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,10 +10,14 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -77,6 +81,8 @@ Maelezo ya wazi zaidi ya utaratibu huo yako katika kazi inayomkabili mwalimu. [[
 Pengo kali zaidi liko kwenye hatua ya uamuzi. [[human-in-the-loop-ai-scoring-national-assessment-2026|Utafiti wa upangaji alama wa tathmini ya kitaifa (2026)]] unawaweka wakadiriaji kukagua alama za mashine, na waandishi wake wanataja mbinu isiyojaribiwa moja kwa moja: kama wakadiriaji wanaoonyeshwa alama za AI kabla ya kuhukumu wanawekwa nanga nazo au wanazitegemea hakupimwa, na wanapendekeza majaribio ya wakadiriaji wasiofahamu dhidi ya wanaofahamu kama hatua inayofuata. Dai la mtu-ndani-ya-mzunguko katika ubuni huo kwa hivyo ni dhana, sio ugunduzi — na ni toleo zuri la ubuni huo.
 
 Jaribio la ufuatiliaji wa usalama sasa linatoa kipimo katika muktadha unaokaribiana. Kati ya wakadiriaji 416 na vipengele 3,957, kuwasilisha majibu ya modeli kabla ya jibu la kibinadamu kulipunguza usahihi wa wakadiriaji kwenye vipengele ambavyo modeli ilikosea kutoka 36.7% hadi 20.6%, wakati usahihi uliongezeka kwa pointi 7.3 kwenye vipengele ambavyo modeli ilifanya sawa ([[shi-human-ai-complementarity-safety-2026|Shi na wenzake (2026)]]). Wakadiriaji walifanya kazi kwa usahihi zaidi kwa ujumla lakini wakiwa na uwezo mdogo zaidi wa kutambua makosa ambayo walikuwapo kuyakamata, jambo ambalo ni upendeleo huo ukifanya kazi kama waandishi wa tathmini ya kitaifa walivyodhani: jibu la mashine huweka fremu, na mtu hurekebisha ndani yake.
+
+Toleo linalowaelekea walimu sasa limeendeshwa kwenye maudhui badala ya alama. [[liu-teachers-detect-ai-factual-errors-2026|Liu na wenzake (2026)]] waliwapa walimu 303 wa msingi kukagua majibu kumi na mawili ya AI yenye makosa yaliyopandikizwa; 49.2% hawakupandisha bendera hata moja, na d′ = 0.287 dhidi ya c = 1.105 kunaelezea kuachwa zaidi kuliko upofu.
 
 ### Dashibodi za uchanganuzi na dai la mtu-ndani-ya-mzunguko
 

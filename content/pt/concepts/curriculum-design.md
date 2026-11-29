@@ -1,7 +1,7 @@
 ---
 title: Desenho curricular
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:50:27-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -111,6 +115,8 @@ Uma consequência curricular da capacidade dos modelos é que o desenho resisten
 Estrutura, e não formulação de prompt, é o que torna o rascunho por IA confiável em produção: o pipeline Curriculum-as-Code de [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] podou o contexto agressivamente e gerou materiais seção por seção ao longo de 28 contextos de projeto, o que cortou o tempo de preparação do instrutor de cerca de oito para duas horas por instrução e não deixou [[hallucination-risk|alucinações]] conceituais ou matemáticas para a [[human-in-the-loop-ai|revisão humana]] capturar.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha e Lee (2026)]] recensearam um currículo inteiro em vez de amostrar cursos, e separaram os cursos explicitamente articulados com IA (1,5%) dos candidatos latentes que já pressupunham IA (11,7%), uma quantificação da lacuna de articulação que os argumentos de redesenho em nível de programa costumam afirmar sem medir.
+
+Uma alternativa codesenhada voltada ao meio de um curso de graduação produziu quatro categorias de capacidade, construídas por 16 estudantes de graduação e de pós-graduação de programas com componente curricular, 11 docentes acadêmicos e sete representantes da indústria de tecnologia educacional ao longo de três workshops. Os pesquisadores escolheram a palavra capacidades em vez de habilidades ou competências, não tornaram nada obrigatório e ofereceram a lista como fundamento para uma conversa posterior, e não como resultados a incorporar ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Conexões com conceitos relacionados
 

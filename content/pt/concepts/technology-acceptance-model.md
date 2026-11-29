@@ -1,7 +1,7 @@
 ---
 title: Modelos de adoção de tecnologia
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -47,7 +51,7 @@ Os **modelos de adoção de tecnologia** são os frameworks teóricos usados par
 ## A família de modelos
 
 ### Modelo de Aceitação de Tecnologia (TAM)
-Proposto por Davis (1989), o TAM explica a adoção por duas crenças centrais — **Utilidade Percebida (PU)** e **Facilidade de Uso Percebida (PEOU)** —, que moldam a **Atitude (ATT)** dos usuários, depois a **Intenção Comportamental (BI)** e depois o uso real. Fundamentado na teoria de sistemas de informação (adaptada da Teoria da Ação Racional), o TAM tornou-se o framework dominante para a adoção de [[generative-ai|GenAI]] na educação. Na pesquisa educacional sobre GenAI, ele é frequentemente estendido com [[ai-literacy|letramento em IA]], [[trust|confiança]], influência social, [[self-determination-theory|autodeterminação]] e **uso crítico** para capturar a complexidade da adoção além da simples adoção.
+Proposto por Davis (1989), o TAM explica a adoção por duas crenças centrais — **Utilidade Percebida (PU)** e **Facilidade de Uso Percebida (PEOU)** —, que moldam a **Atitude (ATT)** dos usuários, depois a **Intenção Comportamental (BI)** e depois o uso real. Fundamentado na [[learning-environments-as-systems|teoria de sistemas]] de informação (adaptada da Teoria da Ação Racional), o TAM tornou-se o framework dominante para a adoção de [[generative-ai|GenAI]] na educação. Na pesquisa educacional sobre GenAI, ele é frequentemente estendido com [[ai-literacy|letramento em IA]], [[trust|confiança]], influência social, [[self-determination-theory|autodeterminação]] e **uso crítico** para capturar a complexidade da adoção além da simples adoção.
 
 ### UTAUT / UTAUT2 / UTAUT3
 A **Teoria Unificada da Aceitação e Uso de Tecnologia** consolida o TAM com oito modelos anteriores em quatro determinantes centrais — expectativa de desempenho, expectativa de esforço, influência social e condições facilitadoras (com a UTAUT2 acrescentando motivação hedônica, valor de preço e hábito; a UTAUT3 acrescentando inovatividade pessoal). A base de conhecimento aplica a UTAUT a populações de professores e estudantes: [[mathematics-teachers-chatbot-motivation-2026|professores austríacos de matemática do ensino médio]] (UTAUT com 448 professores), [[pre-service-science-teachers-ai-perceptions-2026|futuros professores de ciências em Gana]] (UTAUT + TPB) e [[tian-genai-learning-adoption-pathways-2026|estudantes no Lesoto]] (UTAUT3 + ARCS, usando PLS-SEM e fsQCA). [[jacome-vasconez-chatgpt-adoption-xai-2026|Jácome-Vásconez et al.]] estendem a UTAUT2 com IA explicável (Random Forest, SHAP, NCA, IPMA, K-Means) para 522 estudantes universitários, descobrindo o **hábito** como preditor mais forte da intenção com o ChatGPT e mostrando que a **expectativa de esforço é uma condição necessária, e não um determinante linear** — um resultado visível apenas quando a XAI complementa a regressão.
@@ -89,7 +93,7 @@ Acrescentar uma capacidade da família [[tpack|TPACK]] ao lado de frameworks de 
 
 Em um estudo de entrevistas em duas ondas com 22 docentes, aprender mais sobre IA tornou alguns mais cautelosos em vez de mais receptivos, invertendo a direção assumida pelo modelo, de experiência para facilidade de uso ([[stalboerger-faculty-perceptions-2026|Stalboerger et al., 2026]]).
 
-Mesmo uma vitória limpa de interface não precisa mover a intenção: quando adultos de 18 a 25 anos buscaram informações sobre programas universitários por um chatbot fundamentado ou pelo site do programa, toda medida perceptual favoreceu o chatbot, enquanto a intenção comportamental de usá-lo novamente não diferiu, e a prontidão tecnológica moderou o tamanho da vantagem, com os usuários menos confortáveis ganhando menos ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]]).
+Mesmo uma vitória limpa de interface não precisa mover a intenção: quando adultos de 18 a 25 anos buscaram informações sobre programas universitários por um [[conversational-ai|chatbot]] fundamentado ou pelo site do programa, toda medida perceptual favoreceu o chatbot, enquanto a intenção comportamental de usá-lo novamente não diferiu, e a prontidão tecnológica moderou o tamanho da vantagem, com os usuários menos confortáveis ganhando menos ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]]).
 
 ## Limites e extensões
 
@@ -103,13 +107,13 @@ Uma extensão recente inverte a direção usual, colocando crenças motivacionai
 
 **A utilidade pode pertencer ao conjunto de tarefas, e não à ferramenta.** Em quatro grupos focais com 26 graduandos de STEM, o mesmo fórum de discussão valia o tempo deles quando o prompt pedia aplicação ou mostrava como os colegas raciocinavam, e era trabalho inútil quando pedia reformulação ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner e Nugent, 2026]]). Os autores enunciam a conclusão como uma afirmação do TAM: a utilidade percebida se liga a como o prompt é construído, e não à presença do fórum.
 
-**O ajuste tarefa–tecnologia como caminho paralelo, e a necessidade como questão separada.** A maioria das extensões acima acrescenta construtos *dentro* do modelo de crenças. Um framework irmão que os estudos de TAM raramente carregam é o Ajuste Tarefa–Tecnologia, que pergunta se as capacidades de uma ferramenta correspondem às demandas da tarefa específica. [[chu-design-students-ai-agent-tam-ttf-2026|Chu e Liu (2026)]] uniram os dois em 405 estudantes de pós-graduação em design de universidades chinesas, e o ajuste atuou como uma segunda rota para a atitude, e não como determinante da utilidade.
+**O ajuste tarefa–tecnologia como caminho paralelo, e a necessidade como questão separada.** A maioria das extensões acima acrescenta construtos *dentro* do modelo de crenças. Um framework irmão que os estudos de TAM raramente carregam é o Ajuste Tarefa–Tecnologia, que pergunta se as capacidades de uma ferramenta correspondem às demandas da tarefa específica. [[chu-design-students-ai-agent-tam-ttf-2026|Chu e Liu (2026)]] uniram os dois em 405 estudantes de [[graduate-education|pós-graduação]] em design de universidades chinesas, e o ajuste atuou como uma segunda rota para a atitude, e não como determinante da utilidade.
 
 As características da tarefa alimentaram o ajuste em β = 0,322 e as características da tecnologia em β = 0,266. O ajuste então alimentou a atitude em β = 0,224, ao lado da utilidade percebida (0,376) e da facilidade de uso percebida (0,185), e a atitude alimentou a intenção em β = 0,388. A autoeficácia carregou os maiores coeficientes a montante, 0,458 sobre a utilidade e 0,394 sobre a facilidade de uso. O prazer percebido elevou a facilidade de uso (0,220) e deixou a utilidade intocada (−0,033, p = 0,483) — uma separação instrumental/afetiva que o modelo clássico não traça.
 
 O acréscimo metodológico é a parte mais transferível. Uma rede perceptron multicamadas reproduziu o ranking de importância do PLS-SEM nos quatro modelos. A análise de condições necessárias encontrou então apenas dois pisos: autoeficácia para utilidade (d = 0,125, p = 0,015) e atitude para intenção (d = 0,132, p < 0,001). A atitude em 22,1%, 34,3% e 46,4% de sua escala foi exigida para intenção em 80%, 90% e 100%, de modo que a atitude se comporta como um portão, e não como um peso, o que é uma afirmação diferente de um coeficiente de caminho de 0,388. A cautela está no desfecho: R² = 0,150 e Q² = 0,011 para a intenção dizem que os dez caminhos hipotetizados deixam a maior parte da variância em outro lugar.
 
-**Características de desenho a montante das crenças, e importância que não é necessidade.** [[zhang-ai-enhanced-systems-adoption-ann-nca-2026|Zhang, Xin e Qing (2026)]] colocaram seis características de sistema à frente das duas crenças do TAM para 301 estudantes universitários chineses, tomando emprestado um enquadramento estímulo–organismo–resposta. Personalização e interatividade moveram apenas a utilidade percebida, enquanto inteligência e completude de conteúdo moveram apenas a facilidade de uso. Responsividade moveu ambas; antropomorfismo não moveu nenhuma. O modelo explicou R² = 0,244 da intenção (SRMR = 0,033), com a facilidade de uso à frente da utilidade na intenção (β = 0,340 contra 0,265). A importância de rede validada por validação cruzada de dez dobras concordou, classificando a facilidade de uso em 100% contra 84,70% da utilidade.
+**Características de desenho a montante das crenças, e importância que não é necessidade.** [[zhang-ai-enhanced-systems-adoption-ann-nca-2026|Zhang, Xin e Qing (2026)]] colocaram seis características de sistema à frente das duas crenças do TAM para 301 estudantes universitários chineses, tomando emprestado um enquadramento estímulo–organismo–resposta. [[personalized-learning|Personalização]] e interatividade moveram apenas a utilidade percebida, enquanto inteligência e completude de conteúdo moveram apenas a facilidade de uso. Responsividade moveu ambas; antropomorfismo não moveu nenhuma. O modelo explicou R² = 0,244 da intenção (SRMR = 0,033), com a facilidade de uso à frente da utilidade na intenção (β = 0,340 contra 0,265). A importância de rede validada por validação cruzada de dez dobras concordou, classificando a facilidade de uso em 100% contra 84,70% da utilidade.
 
 A análise de condições necessárias então separou influência de requisito. A facilidade de uso, o preditor mais bem classificado, falhou de forma inequívoca (d = 0, p = 0,592). A utilidade era necessária, mas pequena (d = 0,027, p = 0,011). Os autores leem a separação como uma cautela contra tratar um coeficiente de caminho como piso. Um coeficiente forte diz que uma unidade de facilidade compra intenção em média; só a necessidade diz se a outra crença pode estar ausente.
 
@@ -119,7 +123,11 @@ A ligação do risco ao uso também depende do sistema: ao longo dos 49 sistemas
 
 **A expectativa de desempenho pode carregar uma relação que a pesquisa de aceitação lê como intenção de uso.** Em [[kim-overtrust-ai-literacy-2026|Kim, Kim e Zhang (2026)]] a expectativa de desempenho previu a confiança excessiva na IA em B = 0,6107 e foi o primeiro mediador pelo qual autoeficácia, motivação intrínseca e [[motivation|motivação extrínseca]] chegaram à confiança excessiva. O caminho indireto apenas pela expectativa foi positivo para os três preditores, 0,1355 (IC 95% [0,0542, 0,2330]) para autoeficácia, de modo que a expectativa não estava apenas prevendo se os estudantes usariam a ferramenta.
 
+Em um levantamento com 521 graduandos de administração no Egito, [[emadeldeen-ai-intention-business-tam-2026|EmadEldeen et al. (2026)]] constataram a atitude como o caminho mais forte para a intenção e a ansiedade positivamente associada à facilidade de uso percebida — o que os autores leem como contextual, e não como uma inversão geral.
+
 ## Ideias equivocadas comuns
+
+**A família da intenção tem um segundo membro.** A [[theory-of-planned-behavior|Teoria do Comportamento Planejado]] mantém o que o TAM descarta: a expectativa das pessoas que importam e o controle sentido pela própria pessoa sobre agir ou não. Os estudos aqui muitas vezes fundem as duas, e a fusão merece ser nomeada, porque as alavancas diferem — uma ferramenta que parece útil pode continuar sem uso se os estudantes esperarem desaprovação dos colegas ou duvidarem de que conseguem cumpri-la sem penalidade.
 
 - **"Os construtos do TAM explicam a adoção."** [[socio-cognitive-genai-adoption-engineering-2026|Asag e Al Mamun]] integraram TAM com UTAUT para estudantes de engenharia em Bangladesh e explicaram **64% da** variância. Substancial e incompleto ao mesmo tempo: cerca de um terço do que impulsiona a adoção está fora dos construtos clássicos de aceitação.
 - **"Os modelos de aceitação não precisam de modificação de domínio."** Acrescentar **autonomia artificial percebida** — quão independentemente os professores acreditam que a GenAI consegue realizar uma tarefa instrucional atribuída — e **aversão ao risco** aos construtos clássicos mudou o modelo materialmente. Os construtos originais foram construídos para ferramentas sem agência, e a GenAI tem agência percebida.

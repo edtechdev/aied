@@ -1,7 +1,7 @@
 ---
 title: Tasarım Eğitimi
 created: "2026-10-14T22:15:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,10 +12,14 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-18T10:20:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -65,7 +69,7 @@ Aynı zamanda işletme, eğitim ve hukukta aktarılabilir bir beceri olarak öğ
 - **GenAI bir iş akışına yardımcı olurken yaratıcı öz inancı zayıflatabilir.** 36 öğrencilik bir mimari tasarım deneyinde DALL-E 3 akışı, derecelendirilen performans ve bilişsel yük bakımından örnek araştırmasıyla eşleşti, ancak genel yaratıcı [[self-efficacy|öz yeterlilik]] düştü (DiD = −0,543) ve göreve özgü güven korundu ([[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao ve ark., 2026]]).
 - **YZ eleştirisi, istek metnine değil yapıta bağlanabilir.** [[critsly-design-education-ai-critique-2026|Kadir (2026)]], atölye geri bildirimini tasarımlar, notlar ve iğnelerden oluşan paylaşılan bir pano üzerinden ve beş sınırlandırılmış etkinlikle yönlendirir; çalışma, [[learning-gains|öğrenme kazanımlarını]] değil, taklit edilmiş hazır bulunuşluğu (109 etiketin Analiz veya üzeri düzeyde %78’i) bildirir.
 
-- **Bir süreç rubriği, YZ doğrulamasını notlandırılan nesne yapabilir.** [[human-ai-collaboration-design-education-rubric-2026|Orhon ve ark. (2026)]], dört ölçütlü bir rubrik olan Merit Report'u önermektedir (belgelenmiş küratöryel irade %20, tektonik çeviri %20, kural temelli teknik doğrulama %40, akran denetimi %20); rubrik, yapıtın cilasını değil öğrencinin belgelediği YZ doğrulama sürecini notlandırmakta ve AI-Validation Knowledge adını verdikleri bir [[tpack|TPACK]] uzantısına dayanmaktadır.
+- **Bir süreç rubriği, YZ doğrulamasını notlandırılan nesne yapabilir.** [[human-ai-collaboration-design-education-rubric-2026|Orhon ve ark. (2026)]], dört ölçütlü bir [[rubrics|rubrik]] olan Merit Report'u önermektedir (belgelenmiş küratöryel irade %20, tektonik çeviri %20, kural temelli teknik doğrulama %40, akran denetimi %20); rubrik, yapıtın cilasını değil öğrencinin belgelediği YZ doğrulama sürecini notlandırmakta ve AI-Validation Knowledge adını verdikleri bir [[tpack|TPACK]] uzantısına dayanmaktadır.
 
 ## Üretken YZ’de atölye ve eleştiri
 

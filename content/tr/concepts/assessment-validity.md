@@ -1,7 +1,7 @@
 ---
 title: Değerlendirme Geçerliliği
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 connected_resources: [vfwa]
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
@@ -11,10 +11,14 @@ ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
 translation_of: concepts/assessment-validity
-source_updated: "2026-11-21T02:34:45-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -49,6 +53,10 @@ connected_articles: [le-cognitive-offloading-competence-assessment-2026, ai-agen
 - **Mevcut olan ancak puanlayana hiç ulaşmayan kanıt:** [[ai-assisted-physics-lab-report-assessment-2026|Abreu, Stari ve Martí (2026)]], herhangi bir muhakemeden önce gelen bir yapıyla ilgisiz tehdidi adlandırır: deneysel [[physics-education|fizik]] laboratuvar raporlarının YZ incelemesinde, bir denklem, grafik, tablo veya birim bir raporda doğru biçimde yer almış olmasına rağmen modelin çalıştığı işlenmiş içerikten alınamayabilir; değişen bir işaret, değer veya birim fiziksel yorumu değiştirdiğinden, öğretim görevlisiyle bir anlaşmazlık mutlaka bir muhakeme hatasını göstermez. Onların çözümü prosedüreldir — fotoğraflanan taramalar yerine yüksek çözünürlüklü PDF’ler, bir denklem düzenleyicide yazılmış denklemler, figürler içinde okunabilir eksenler ve birimler ve her puan için somut bir atıf gerektiren talimatlar — çünkü belge kalitesi, ortaya çıkan puanın desteklediği her türlü geçerlilik iddiasının tavanını belirler.
 - **İnsanlar ve LLM’ler arasında gizli yapı geçerliliği:** [[assessment-latent-structure-human-llm-2026|Strugatski vd. (2026)]], daha derin bir geçerlilik koşulu ekler: bir LLM iyi puan aldığında bile, insan puan yorumlarının aktarılması yanıtların *gizli yapısında* benzerlik gerektirir. Altı [[multimodal|çok kipli YZ]] LLM’yi insan kohortlarıyla [[chemistry-education|kimya]] ve [[quantitative-research|nicel]] muhakeme enstrümanları üzerinde karşılaştırdıklarında, LLM–insan faktör yapılarının tutarlı biçimde saptığını (LLM–insan uygunluğu insan–insan taban çizgisinin altında) bulurlar; böylece insan normlarına dayalı bir sınavdaki performans, maddelerin ölçülmek üzere tasarlandığı yapılar üzerindeki LLM yetenekleri hakkında zayıf kanıttır.
 - **Sonuçsal geçerlilik:** YZ aracılı değerlendirmelerin adil sonuçları var mı? [[ai-scoring-language-bias-physics|Dil yanlılığı çalışmaları]], YZ puanlamanın ana dili olmayan konuşmacıları dezavantajlı duruma düşürebileceğini göstermektedir.
+
+- **Süreç verisi göstergeleri kendi geçerlilik kanıtlarını gerektirir.** 26 öğrencinin [[sensor-and-gaze-analytics|göz izlemesinde]], sonuç sayfasında geçirilen süre ve kaydırma kaç arama parçasının incelendiğini izlerken, göz titremesi ve belirli bilgi göstergeleri bakış ölçümleriyle yakınsamadı ([[illmann-log-data-critical-online-reasoning-validation-2026|Illmann vd., 2026]]).
+- **Algısal kalite bir geçerlilik argümanı değildir.** [[cassano-llm-mcq-video-transcripts-2026|Cassano vd. (2026)]], yedi eğitmene 257 üretilmiş maddeyi açıklık, çeldirici akla yatkınlığı, alaka ve zorluk açısından derecelendirdi; maddeler öğrencilere hiç uygulanmadığından bu, soruların neyi ölçtüğünden ziyade eğitmen algısını ölçer.
+- **Tek en iyi cevap biçimleri durumsal bilgiyle gerilir.** Aynı çerçeve bildirimsel, açıkça belirtilmiş bilgiyi temiz biçimde üretti; ancak bağlamsal, prosedürel veya çıkarımsal bilgiyi hedefleyen maddeler belirsizlik ve örtüşen seçenekler üretti ([[cassano-llm-mcq-video-transcripts-2026|Cassano vd., 2026]]).
 
 - **Dil sınavlarında hareket eden hedef.** TOEFL iBT, IELTS, PTE Academic ve Duolingo English Test gibi yüksek riskli sınavlar, öğrenciler akademik yaşamdaki bu görevler için artık GenAI kullanırken hâlâ yardımsız, süreli okuma ve yazma talep etmektedir; dolayısıyla yardımsız puanlardan gerçek akademik performansa uzanan dışlama çıkarımı en çok etkilenen adımdır ([[genai-english-proficiency-validity-2026|Gonulal (2026)]]).
 - **Kural kapsamının kendisi bir geçerlilik niteliğidir:** [[wright-transcription-not-generation-2026|Wright (2026)]], 2023’ten bu yana [[higher-ed|yükseköğretim]] çevresinde yazılmış yasakların, değerlendirilen içeriğin üretimini bir biçim dönüştürmesinden ayıracak teknik kesinliğe sahip olmadan "üretken YZ"yi yasakladığını savunur; çünkü optik karakter tanıma, el yazısı metin tanıma ve konuşmadan metne dönüştürme, yeni içerik üretmekten ziyade halihazırda mevcut olanı çıkaran tanıma [[ai-technologies|teknolojileri]]dir. Bir kural platform kimliğine değil işleve bağlandığında, tanımsal bir kaza yüzünden aşırı kapsamlıdır: çok işlevli bir aracın yalnızca döküm yapan kullanımını yakalar ve kuralın önlenmesi tasarlandığı şeyi yapmamış bir öğrenciyi yaptırıma bağlar; bu da, erişilebilirlik için bu araçlara bel bağlayan [[learners|öğrenenler]] üzerinde en ağır biçimde düşer — değerlendirmenin, ölçtüğünü iddia ettiği yapı hakkında destekleyemediği bir çıkarımdır. Wright, sınır durumlar için işlev temelli taslaklar artı dört operasyonel ölçüt (doğruluk, artırma yapmama, izlenebilirlik, tasdik) önermekte; dedektör çıktısına ve stil sezgilerine duyulan güveni, kuralın kendi kanıt dayanağının ne kadar zayıf olduğunun kanıtı olarak ele almaktadır.
@@ -163,7 +171,7 @@ Ancak çalıştırma çalıştırma istikrarı garanti değildir: özdeş gönde
 
 - **“Anlaşma yanlı bir not vericiyi tespit eder.”** Madde içi bir ablasyonda etmedi. İstek metnine yalnızca gerçek veya takas edilmiş bir başarı etiketi eklemek, test edilen her modelde on puanlık bir ölçekte notları **0,28 ila 0,75 puan** kaydırdı; gerçek bir etiket QWK’yı yalnızca **0,029 ila 0,046** yükseltti. Etiketsiz uydurulan bir yeniden ölçekleme bu kazancı eşledi. [[porcaro-ai-grader-reliability-2026|Değişmezlik anlaşmanın yanında raporlanmalıdır]], çünkü bir not verici öğrenciyi okurken esere göre daha yakın puanlayabilir.
 
-- **Geçerlilik sorusu, eserin saflığı değil kanıt yeterliliğidir.** [[bayraktar-beyond-ai-proofing-assessment-validity-2026|Bayraktar (2026)]], YZ inandırıcı bir eser üretebildiğinde cilalı ürünün artık öğrenme hakkında bir iddiayı haklı çıkarmaz olduğunu savunur; çerçevesi kanıt tabanına yargı odaklı görevleri, süreç kanıtını, üstbilişsel açıklamayı ve geri bildirim yanıtını ekler. Bu sınanmış bir müdahale değil, bir tasarım sezgisidir.
+- **Geçerlilik sorusu, eserin saflığı değil kanıt yeterliliğidir.** [[bayraktar-beyond-ai-proofing-assessment-validity-2026|Bayraktar (2026)]], YZ inandırıcı bir eser üretebildiğinde cilalı ürünün artık öğrenme hakkında bir iddiayı haklı çıkarmaz olduğunu savunur; çerçevesi kanıt tabanına yargı odaklı görevleri, süreç kanıtını, [[metacognition|üstbilişsel]] açıklamayı ve geri bildirim yanıtını ekler. Bu sınanmış bir müdahale değil, bir tasarım sezgisidir.
 
 Webb-Davies, Ratner ve Bassett aynı hamleyi yazılı görevler için yapar. Onların hesabında, nihai bir deneme iddiaların nasıl üretildiğini gösteremediği ölçüde yapıyı eksik temsil eder ve tasarım yanıtı prosedürel değil yapısal davranır: muhakemeyi gözlem altında bir kez, öğrenci hangi dili ya da modaliteyi seçerse seçsin kaydedin, daha sonraki gönderimi bu tabana göre notlandırın. Dawson’ın kimlik doğrulama ile koşulların kontrolü arasındaki ayrımını ödünç alarak, güvence altına alınmış tek bir kontrol noktasının geçerlilik için izin verilen kullanıma dair herhangi bir kuraldan daha çok şey yaptığını savunurlar ([[webb-davies-voice-first-written-assessment-2026|Webb-Davies vd., 2026]]).
 
@@ -184,3 +192,5 @@ Bir tehdit esere değil, enstrümana da gelebilir. Washington Üniversitesi’ni
 2026’daki kavramsal bir çerçeve, [[generative-ai|üretken YZ]]’nin geçerlilik üzerinde tek biçimli bir etkisi olmadığını savunur; çünkü aynı araç, değerlendirmenin nasıl yapılandırıldığına bağlı olarak ya bir katılım yükselticisi ya da bilişsel bir ikame haline gelir. İki boyutu kesiştirir: öğrencinin ne kadar **bilişsel sorumluluğu** üstlendiğini ve değerlendiricinin ne kadar **süreci** görebildiğini. Bu kesişimden dört koşul ortaya çıkar ve bunlardan ikisi tuzaktır: *bilişsel ikame* (düşük sorumluluk, düşük görünürlük) yetkinlik olmadan performans üretir; *sınırlandırılmış katılım* (düşük sorumluluk, yüksek görünürlük), model çıktısının eleştirel olmayan kabulünü belgeleyen görünür bir muhakeme izinin yine de ikamenin kanıtı olduğunu gösterir. Kanıtsal yakalama olmadan sorumluluk, aynadaki hatadır: eğitsel olarak sağlam, kanıtsal olarak işe yaramaz.([[performance-without-capability-genai-assessment-validity-2026|Kearney, 2026]])
 
 Pratik iddia dar ve sınanabilirdir: geçerlilik, YZ’ye başvurulup başvurulmadığına değil, kanıtın iddia edilen çıkarımı haklı çıkarıp çıkarmadığına bağlıdır. YZ destekli uygulama, sertifikalanacak yetkinliğin kendisi olduğunda, aracı dışlamak onu korumaktan ziyade özgünlüğü azaltır.
+
+Bu boşluk, YZ aracılı değerlendirme üzerine 2026 tarihli kavramsal bir makalenin tüm argümanıdır. [[le-cognitive-offloading-competence-assessment-2026|Le]], ürünün kabulünü, öğrenme fırsatını ve yetkinliğin tanınmasını birbirinden ayırır; güvenilir bir denetleyicinin bir sonucu kabul etmeyi gerekçelendirebildiği hâlde anlayışa ilişkin hiçbir çıkarımı desteklemeyebileceğini ve iyi kurulmuş bir hata analizi görevinin, öğrenmenin gerçekleştiğine dair kanıt olmadan gerçek bir öğrenme fırsatı yaratabileceğini gösterir. Makale hiçbir veri sunmaz; değeri, gönderilen bir üründen sıklıkla aynı anda taşıması istenen üç çıkarımı adlandırmasıdır.

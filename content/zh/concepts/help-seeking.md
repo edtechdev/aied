@@ -1,7 +1,7 @@
 ---
 title: 求助行为（Help-Seeking）
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-11-18T03:50:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/help-seeking
-source_updated: "2026-11-16T05:34:55-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -67,6 +71,8 @@ connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interacti
 
 两个简单、可解释的指标——过早请求提示和浅层阅读提示——可以从标准的导学日志中计算出来，并且跨学期一致地与[[learning-gains|学习增益]]的下降相关，即使在控制[[prior-knowledge|先验知识]]之后。这使得它们适用于[[learning-analytics|学习分析]][[visualization|仪表盘]]和实时干预，而不像复杂的机器学习"游戏系统"检测器。([[lak2026-hint-button-unproductive-use|An, 2026]])
 
+求助路径也可能完全开在课程之外。在[[lambert-genai-mental-health-support-students-2026|一项针对英国某大学学生的调查]]中，学生使用生成式 AI 最常见的理由是情绪困扰时寻求建议，排在获取[[well-being|心理健康]]洞见之前，也排在把它当作私人治疗师或教练之前——这是一种教师永远看不到、也无法搭建脚手架的求助。[[lambert-genai-mental-health-support-students-2026|Lambert 及其同事（2026）]]把这一模式解读为非正式求助，集中在幸福感较低与有申报残障的学生之中。这把一个设计问题变成了照护义务问题：如果学生第一次倾诉痛苦的地方是一件通用工具，那么通往人类支持的转介路径必须在那次互动内部可见。
+
 ## 设计 AI 系统以促进建设性求助
 
 ### 为学生提问的方式搭脚手架
@@ -109,7 +115,7 @@ connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interacti
 
 大规模证据使替代叙事变得复杂：在中国四个地区的 12,191 名 PISA 2025 学生中，为课业更频繁地使用 GenAI 伴随着更多的学业求助（β = 0.169），而不是更少（[[wu-genai-scientific-literacy-china-2026|Wu 等（2026）]]）。
 
-日志把需求放在时钟上和题目上。在一门 215 名学生的静力学课程中，向教材 ChatGPT 助手发出的提示在周日与周一达到高峰，另一个高峰在凌晨 1 点到 3 点之间，正是答疑时间关闭的时段（[[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski、Barry 与 Dosse，2026]]）。学生索要什么随难度变化：在一门研究生汇编语言课程中，带提示的尝试更不可能正确（OR = 0.35），而元认知提示集中在中等难度的题目上，在这些题目上带提示的尝试成功几率是 3.79 倍（[[huang-multi-agent-self-regulated-learning-cs-2026|Huang 等，2026]]）。决定帮助是否变得反思性的，是题目难度而非提示设计。
+日志把需求放在时钟上和题目上。在一门 215 名学生的静力学课程中，向教材 ChatGPT 助手发出的提示在周日与周一达到高峰，另一个高峰在凌晨 1 点到 3 点之间，正是答疑时间关闭的时段（[[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski、Barry 与 Dosse，2026]]）。学生索要什么随难度变化：在一门[[graduate-education|研究生]]汇编语言课程中，带提示的尝试更不可能正确（OR = 0.35），而元认知提示集中在中等难度的题目上，在这些题目上带提示的尝试成功几率是 3.79 倍（[[huang-multi-agent-self-regulated-learning-cs-2026|Huang 等，2026]]）。决定帮助是否变得反思性的，是[[item-response-theory|题目难度]]而非提示设计。
 
 ### LLM 中介的求助作为四阶段过程
 

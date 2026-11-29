@@ -1,7 +1,7 @@
 ---
 title: Kurumsal YZ Altyapısı
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-21"
@@ -104,7 +108,7 @@ Yaygınlaşma bulgusu, altyapı planlayıcılarının akılda tutması gereken b
 
 [[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]], öğrenmeyi yorumlamak için gerekli kanıtın zaten var olduğunu ancak birbirini okuyamayan sistemler arasında parçalanmış olduğunu savunur. Çerçevesinin altı işlevsel katmanı, bir anlık görüntünün destekleyebileceğini sınırlayan üç çıkarımsal sınırı ve denetlenebilirlik, belirsizlik tahmini ve insan üzerine yazma dahil yedi yönetişim gereksinimi vardır. Bu bir çerçevedir, bir kurulum değil ve yazarlar bunu söyler.
 
-[[lata-ferpa-compliant-local-llm-autograder|LaTA]] daha dar örneği sağlar: öğrenci çalışmalarının bir satıcıya gönderilmesi yerine kurumda yürütülmesi yönündeki [[privacy|FERPA]] sorununu ortadan kaldıran yerel bir akıl yürütme modeli. Birlikte, değerlendirme altyapısının bir öğrenme platformunun özelliği değil, kendi veri modeli ve kendi arıza biçimleriyle ayrı bir sorun olduğunu öne sürerler.
+[[lata-ferpa-compliant-local-llm-autograder|LaTA]] daha dar örneği sağlar: öğrenci çalışmalarının bir satıcıya gönderilmesi yerine kurumda yürütülmesi yönündeki [[privacy|FERPA]] sorununu ortadan kaldıran yerel bir akıl yürütme modeli. Birlikte, değerlendirme altyapısının bir öğrenme platformunun özelliği değil, kendi veri modeli ve kendi arıza biçimleriyle ayrı bir sorun olduğunu öne sürerler. Bu, [[learning-environments-as-systems|öğrenme ortamları olarak sistemlerin]] altyapı düzeyidir: bir ders düzeyindeki aracın sürdürülebilir olup olmadığına karar veren katman.
 
 ## Maliyet, gecikme ve görünürlük sorunu
 
@@ -116,7 +120,7 @@ Uygulamalar arasında yinelenen tema, maliyetin ve gecikmenin yalnızca birinin 
 
 Bir ağ geçidi kurumun dilini kötü işleyen yerel bir modele yönlendirebilir ve ortaya çıkan sessizlik tarafsız değildir. Altyapı savıyla [[digital-divide|dijital uçurum]] savı burada buluşur: kümeleri ve personeli olan kurumlar yetenek kazanır; olmayanlar ise satıcının sunduğunu, satıcının koyduğu herhangi bir fiyatla karşılamak zorunda kalır. Ücretsiz katmanlar gerçekten yararlı ve gerçekten kırılganıdır; bu da onları kalıcı bir strateji olarak ele almayı hangi kurumların hizmet gördüğüne dair bir karar haline getirir.
 
-**Altyapı aynı zamanda anlamı aracılık eder.** [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner ve Brezovec (2026)]], üretken YZ'yi istemleri, rubrikleri, geri bildirimleri ve türleri iletişimsel olarak akla yatkın biçimlere yeniden biçimlendiren anlam-aracılık eden altyapı olarak ele alır; bu yüzden tedarik ve denetim, bir sistemin hangi iletişimsel üslupları tanıdığını, hangi yardımı normalleştirdiğini ve tempo ile çıktının rötuşuna ilişkin beklentilerin desteğinden daha hızlı sürüklenip sürüklenmediğini sormalıdır.
+**Altyapı aynı zamanda anlamı aracılık eder.** [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner ve Brezovec (2026)]], üretken YZ'yi istemleri, [[rubrics|rubrikleri]], geri bildirimleri ve türleri iletişimsel olarak akla yatkın biçimlere yeniden biçimlendiren anlam-aracılık eden altyapı olarak ele alır; bu yüzden tedarik ve denetim, bir sistemin hangi iletişimsel üslupları tanıdığını, hangi yardımı normalleştirdiğini ve tempo ile çıktının rötuşuna ilişkin beklentilerin desteğinden daha hızlı sürüklenip sürüklenmediğini sormalıdır.
 
 ## Uygulama için çıkarımlar
 

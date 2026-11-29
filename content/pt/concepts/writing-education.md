@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: Escrita
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -12,10 +12,14 @@ level: [higher ed]
 connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]
 confidence: high
 translation_of: concepts/writing-education
-source_updated: "2026-11-17T18:50:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -48,7 +52,7 @@ A escrita não é meramente uma saída, mas um processo cognitivo, social e ret�
 
 ### Como a IA na educação em escrita aparece na pesquisa
 
-- **Correção automatizada de redações:** sistemas de [[automated-essay-scoring|correção automatizada de redações]] como o [[choi-anchor-aes-prompting-2025|AES baseado em âncoras]] e o [[aiawe-automated-writing-evaluation|AIAWE]] avaliam a escrita dos estudantes em escala, levantando questões sobre [[assessment-validity|validade de construto]] e a redução da escrita a atributos mensuráveis. Para escrita argumentativa curta (cerca de 150–200 palavras) em espanhol, a concordância da correção por IA varia acentuadamente por dimensão da rubrica ([[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al., 2026]]): itens orientados à estrutura e ao registro — introdução, conclusão, registro, concordância nominal, concordância sujeito–verbo — alcançaram concordância corrigida pelo acaso moderada com corretores humanos na edição de 2025, enquanto itens linguísticos de micro nível (vocabulário, sintaxe, pontuação, conectores, argumentação) permaneceram na faixa de razoável a leve. Isso sugere que a assistência de LLM é mais defensável para atributos de discurso de macro nível, e que as convenções linguísticas de baixo nível deveriam manter ferramental determinístico ou revisão [[human-in-the-loop-ai|humana]].
+- **Correção automatizada de redações:** sistemas de [[automated-essay-scoring|correção automatizada de redações]] como o [[choi-anchor-aes-prompting-2025|AES baseado em âncoras]] e o [[aiawe-automated-writing-evaluation|AIAWE]] avaliam a escrita dos estudantes em escala, levantando questões sobre [[assessment-validity|validade de construto]] e a redução da escrita a atributos mensuráveis. Para escrita argumentativa curta (cerca de 150–200 palavras) em espanhol, a concordância da correção por IA varia acentuadamente por dimensão da [[rubrics|rubrica]] ([[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al., 2026]]): itens orientados à estrutura e ao registro — introdução, conclusão, registro, concordância nominal, concordância sujeito–verbo — alcançaram concordância corrigida pelo acaso moderada com corretores humanos na edição de 2025, enquanto itens linguísticos de micro nível (vocabulário, sintaxe, pontuação, conectores, argumentação) permaneceram na faixa de razoável a leve. Isso sugere que a assistência de LLM é mais defensável para atributos de discurso de macro nível, e que as convenções linguísticas de baixo nível deveriam manter ferramental determinístico ou revisão [[human-in-the-loop-ai|humana]].
 - **Uma inclinação dependente da qualidade.** Corretores GPT e Llama prontos de fábrica concordaram fracamente com avaliadores humanos (QWK 0,17–0,28 contra 0,72 entre dois humanos), dando notas excessivas a redações curtas e pouco desenvolvidas e notas baixas a redações mais longas e mais fortes por erros superficiais menores ([[llms-do-not-grade-essays-like-humans-2026|Mathew et al. (2026)]]).
 - **Corrija mais amostras, não modelos maiores.** Em um estudo de triagem universal do 3º ao 6º ano, as notas de julgamento comparativo por LLM convergiram com as rubricas dos pesquisadores (r = .59–.73) e a média das três ondas de triagem elevou a validade de critério (β = .68–.74 para a escala de ELA, AUC = .82–.86 para proficiência), enquanto maior capacidade ou custo do modelo acrescentou pouco ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed (2026)]]).
 
@@ -111,6 +115,10 @@ Essa postura de coaching-não-composição é a expressão, no domínio da escri
 ### Conexões
 
 A educação em escrita se conecta à [[automated-essay-scoring|correção automatizada de redações]], à [[ai-feedback-quality|qualidade do feedback de IA]], à [[academic-integrity|integridade acadêmica]], ao [[cognitive-offloading|descarregamento cognitivo]], ao [[ai-literacy|letramento em IA]], à [[language-learning|aprendizagem de línguas]], à [[formative-assessment|avaliação formativa]], à [[peer-assessment|avaliação entre pares]], à [[metacognition|metacognição]], à [[self-regulated-learning|aprendizagem autorregulada]] e ao [[higher-ed|ensino superior]]. É um domínio onde as capacidades e os riscos da IA são ambos altamente visíveis, o que faz dele um rico campo de estudo de como a IA transforma a pedagogia, a [[assessment|avaliação]] e a própria natureza da autoria e da [[agency|autonomia]].
+
+Um rascunho revisado não é evidência de escrita sem auxílio. [[almashour-algorithmic-fluency-illusion-l2-writing-2026|Almashour et al. (2026)]] melhoraram 108 rascunhos de segunda língua em 3,36 pontos em uma rubrica de 20 pontos com apoio de IA, mas a confiança pós-revisão correlacionou apenas 0,46 com a escrita produzida sem IA 7–14 dias depois.
+
+A fronteira que os estudantes de fato traçam é mais fina do que a de uma política. Em um curso de análise literária do primeiro ano que permitia uma redação assistida por GAIT e proibia as demais, [[lewin-appreciation-struggle-academic-writing-2026|Lewin e Farraj (2026)]] entrevistaram 18 estudantes de Letras antes e depois do semestre. Os estudantes enquadraram as ferramentas como mentora e como muleta ao mesmo tempo, aceitando apenas uso delimitado e inspecionável, confinado a microtarefas. Descreveram a formulação de afirmações interpretativas, a análise justificada e a voz autoral como "não delegáveis". O polimento superficial melhorou na redação permitida, mas o feedback do instrutor nos três trabalhos continuou retornando à especificidade da tese, à seleção de evidências e à justificação — o trabalho que os estudantes se recusaram a entregar. O esforço, em seus relatos, era constitutivo de se tornar escritor, e não um obstáculo a isso.
 
 ## O que a GenAI exige da tarefa
 

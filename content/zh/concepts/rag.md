@@ -1,7 +1,7 @@
 ---
 title: RAG（检索增强生成）
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-18T03:04:26-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,10 +9,14 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-17T18:50:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -39,12 +43,15 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 ## 引言
 
-对这一模式的本地变体在物理教学中有记录。[[beznosko-local-ai-rag-physics-oer-2026|Beznosko 等（2026）]]在教师自己的机器上通过 Ollama 运行模型，从讲义、教科书与习题集中检索，并基于该上下文生成测验、摘要与学习指南。其论证首先是隐私——任何数据都不离开设备——其次是学科适切性，因为检索语料就是课程本身。被承认的代价是模型规模：能在约 8 GB 显存中运行的，并不是可得的最强模型。
+对这一模式的本地变体在[[physics-education|物理教学]]中有记录。[[beznosko-local-ai-rag-physics-oer-2026|Beznosko 等（2026）]]在教师自己的机器上通过 Ollama 运行模型，从讲义、教科书与习题集中检索，并基于该上下文生成测验、摘要与学习指南。其论证首先是隐私——任何数据都不离开设备——其次是学科适切性，因为检索语料就是课程本身。被承认的代价是模型规模：能在约 8 GB 显存中运行的，并不是可得的最强模型。
 
 ## RAG 在教育中的使用方式
 
+- **扎根度要按领域的标准来评判，而不是按[[usability-research|可用性]]。** 186 名台湾大学生就 24 个配对题项，比较了一个扎根于精选的虎尾文化遗产数据库的 GPT-4o 聊天机器人与 ChatGPT 移动应用。扎根系统在文化扎根度与可信度（ΔM = 0.65，Cohen's dz = 0.78）、参与度与本地解读（ΔM = 0.56，dz = 0.77）以及被感知的[[learning-gains|遗产学习]]（ΔM = 0.51，dz = 0.66）上都占优。可用性没有显著差异（p = 0.089）：被感知的优势在于领域特定的可信度，而不在于系统是否易用（[[yan-domain-grounded-heritage-chatbot-2026|Yan，2026）]]）。这两个系统在界面、模型配置与固定的呈现顺序上也不同，因此这是对已部署应用的比较，而不是对扎根的隔离检验。
 - **带记号感知的领域专用检索：** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] 为理论 [[cs-education|计算机科学]] 课程索引了教科书、847 张讲课幻灯片、312 道已解练习题、156 个可用的证明模板与 89 份复杂度工作表，并加入数学实体识别与记号感知的重排序；它在 240 秒超时内（平均 38.0 秒）答出了全部 179 道教师出题的考题，但产出 BLEU-4 = 0.0000 与 0.7620 的量规分数，这同时展示了该架构的价值与用来评判它的指标的局限。
 - **减少幻觉：** [[eduguard-safe-rag-llm-tutor|EduGuard]] 与 [[eduzone-llm-safety-k12|EduZone]] 用 RAG 让 AI 导师的回应保持扎根于已验证的教育内容，减少 [[hallucination-risk|幻觉风险]]。
+
+- **课程知识图谱上的检索：** 除了[[retrieval-augmented-tutoring-algorithm-kite|KITE]]那样在文档索引上检索课程材料，检索也可以在一个课程的[[knowledge-graph|知识图谱]]上运行：在一个病毒学实验室模块中，助手只依据该图谱作答，而使用该助手、自适应路由与模拟授课的班级表现优于一个未改动的班级（[[ai-multifactorial-virology-lab-teaching-2026|Liu 等，2026）]]）。
 
 - **引导是一个旋钮，扎根并不赢得偏好。** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian 等（2025）]]让九名教育者与设计者对 RAG 回答的数学问题按三档提示引导程度排序：低引导回应在 63.8% 的成对比较中比高引导回应更受偏好，尽管高引导被认为最扎根（0–2 量表上均值 0.90）。检索文档的相关性与被感知的扎根度相关（r = 0.56，p < 0.001），却与偏好没有显著关系——扎根塑造的是辅导系统说什么，而不是学生是否更喜欢它。
 
@@ -59,7 +66,11 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 - **部署劳动就是索引策展与范围设定。** Gupta 及其同事（2026）通过上传带有清晰元数据的材料、并设定一个把回答保持在课程知识库范围内的角色提示，配置了一个课程助手；而在回答开放式问题的 294 名用户中，不准确是 54% 的人最关心的问题（[[gupta-ai-virtual-assistant-adoption-engineering-2026|Gupta 等（2026）]]）。
 - **摄入时的结构 对 查询时的检索：** [[wiki-llm-indexing-ml-classes-2026|Wright（2026）]] 把同一份 DS3001 [[machine-learning|机器学习]]课程语料编成七页带来源引用的交叉引用 wiki 概念页，并把它与一个调好的向量 RAG 基线（分块—嵌入检索）对比。在 59 个人工撰写的问题上，编好的 wiki 答得比调好的索引更好，9.95 对 9.05（满分 10），差异的 bootstrap 置信区间不含零，且更常扎根于答题者实际看到的材料（98% 对 81%），而在需要来自不止一页材料的问题上，两个差距都约增至三倍（跨页得分 9.93 对 8.14，RAG 的扎根率从 87% 落到 64%）。扎根差距并非检索失败：向量 RAG 的 11 个未扎根答案中只有 2 个是检索未命中，另外 9 个把相关摘录放在了上下文中却仍添加了无依据的细节 —— 证据表明摄入时的结构约束了展开，而不只是访问。
 
+[[henriksen-rucai-local-first-teaching-assistant-2026|Henriksen（2026）]]描述了一种本地优先的课程 RAG：它把[[teacher-role|教师]]选定的语料与提示冻结进学生实例，于是已发布的上下文保持固定，而教师继续在实时课程上工作。
+
 - **在摘要而非学生原话上检索（LC-RAG）。** 协作话语常常与知识库没有语义关联：学生说"把那个位置块放在那里"，于是只基于话语的检索器返回不相关的块，作者所举的例子是从一本物理与计算教材中抽出的一段关于 1990 年代卡通的文字。日志语境化的 RAG 让大语言模型依据话语加上环境日志（正在编辑哪个模型组件）为每个工作片段生成摘要，然后在摘要上检索。在 216 个协作建模片段上、由 GPT-4o 评判、跨五个嵌入模型，它在四个模型中胜过话语基线，胜率从 0.403 到 0.620，且检索出更紧的一组块（167 个唯一，而 7,386 中有 267 个）。它在一个模型中落败，因为摘要变得比通用教材语料更贴合任务：查询范围与语料范围必须被有意地匹配（[[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn 等（2025）]]）。
+
+检索也服务于那些答案靠步骤论证、而非靠引述给出的领域：[[algorag-rag-theoretical-cs-education-2026|AlgoRAG]]在精选的理论计算机科学问题集上检索，评分看的是推理步骤是否出现，而不是某一关键句是否吻合。
 
 ## RAG 对微调
 

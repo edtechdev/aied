@@ -1,7 +1,7 @@
 ---
 title: 协作学习
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T03:42:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 connected_resources: [nowcomment]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T08:15:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -99,6 +103,7 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborati
 
 协作学习占据[[icap-framework|ICAP 框架]]（互动式–建构式–主动式–被动式）的顶端：*互动式*模式 —— 通过对话共建意义、捍卫一个立场，或协同解决 —— 在 Chi 的分类中产生最深层的知识改变。这使 ICAP 既是协作教学法的理据，也是对 AI 的设计约束。一个中介讨论的 AI（如[[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]]或[[golrang-propact-pair-programming-2026|ProPACT]]所做）恰恰在维持*互动式*参与时才有价值；一个替小组作答或抹平认知冲突的 AI，可以把协作降格为仅仅*主动式*或*被动式*。基于 ICAP 的标注（参见[[icap-cognitive-engagement-llm-agents|协作对话的扩展 ICAP 测量]]）与促进时机研究，都把互动话语的质量视为关心的结果，把协作学习奠基于[[student-engagement|学生参与]]与 ICAP 层级之上。([[icap-cognitive-engagement-llm-agents|Do, 2026]])([[llm-facilitation-timing-online-discussions|Tsirmpas, 2026]])
 - **GenAI 可以坐主持人位，而不是辅导位。** Chen 等（2026）对 64 名本科生做了为期 16 周的准实验，两个条件都配有一个 AI 智能体与一个结构化平台，唯一不同的是调节脚手架：一个自适应 SSRL 智能体对静态的数字工作表（[[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen 等，2026]]）。自适应组的参与平等性更高，但参与强度没有更高，这是重新分配而不是更多发言的特征。
+- **调节的启动跑赢策略性适应。** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts 等人（2026）]]用一个模拟的元认知智能体，在一场 60 分钟的能量主题探究中提示 14 个职前教师小组；在 58 次提示中，小组在 55% 的情况下启动了调节，却只有 16% 做了策略性适应，而关于"缺乏共同视角"的提示最不被接受，引发了公开的防御。
 
 - **互动式并不自动更深。** 在一项为期八周、有 87 名本科生参与的准实验中，使用 GenAI 多智能体系统的二人组产出了最好的设计项目（M = 89.64，而在同一系统上独自工作为 86.45）。批判性思维意识的增益却方向相反：独自工作最大（M = 0.41），同伴协作为近乎持平（M = 0.06），配对的 AI 条件则略为负值（M = -0.04）（[[bjet-many-hands-make-light-work-2026|Chu、Dai 与 Zhai（2026）]]）。配置改变的是哪种思维被激活，而不是被激活了多少。
 
@@ -115,6 +120,8 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborati
 - **让智能体的功能与你想要的结果相匹配。**一项对计算机支持协作学习中 46 项 AI 智能体研究的综述发现，认知增益被一贯地报告，而行为、社会与情感结果仍随情境而异，且在智能体功能与结果之间，同一领域内的对齐最强（[[ba-ai-agents-cscl-review-2026|Ba 等（2026）]]）。
 
 - **一个独立的促进者角色减少的是支配，而非响应。**在**[[astra-multi-agent-tutoring-benchmark-2026|Oyelere（2026）]]**的模拟基准中，在导学者之外增加一个促进者智能体，降低了二人组的轮次与词语不平衡（M = 0.103 与 0.105，对 0.183 与 0.182），却没有改变互惠性参与 —— 尽管学习者是人造的 persona，而非真实的二人组。
+
+- **给 LLM 指派什么角色，改变的是协作，而不只是产出。** 在 210 名职前教师中，[[xu-llm-role-configurations-preservice-teachers-2026|Xu、Lu 与 Yang（2026）]]发现支持性角色提高了 AI 素养、降低了心理负荷，而挑战性角色在更高的心理努力下把整合密度大约提高了一倍。
 
 - **平衡效率与自我调节。**把任务效率最大化的协作 AI（委派式推理）会削弱学习者的调节性参与；设计应有意识地为协同性阐释保留空间。
 

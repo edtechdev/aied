@@ -1,7 +1,7 @@
 ---
 title: 自动化偏见
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -11,6 +11,10 @@ confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -20,7 +24,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/automation-bias
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
 connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026]
@@ -78,6 +82,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 
 一项安全监督实验如今在一个邻近情境中提供了这种测量。横跨 416 名评分者与 3,957 个条目，在人类作答之前先呈现模型候选答案，使评分者在模型答错的条目上的准确率从 36.7% 降到 20.6%，而在模型答对的条目上准确率上升 7.3 个百分点（[[shi-human-ai-complementarity-safety-2026|Shi 等，2026]]）。评分者总体上变得更准确，却更无力捕捉他们本应捕捉的错误——这正是评分研究者所怀疑的那种偏见在运作：机器答案设定了框架，人则在框架之内调整。
 
+一个面向教师的版本如今已在内容而非分数上运行过。[[liu-teachers-detect-ai-factual-errors-2026|Liu 等人（2026）]]让 303 名小学教师审阅十二个含植入错误的 AI 回答；49.2% 完全未举旗，而 d′ = 0.287、c = 1.105 所描述的是遗漏多于失明。
+
 ### 分析仪表板与人在回路的宣称
 
 [[in-the-loop-educational-ai-learning-sciences-2026|那篇关于回路中教育 AI 的学习科学综述（2026）]]给出了这一模式的一般形式：仪表板从点击推断参与，自动化[[writing-education|写作反馈]]偏重表层特征而非论证，早期预警的红绿灯预先解释轨迹。自动化偏见会加剧其中每一项，而该综述把[[trust|信任]]视为由透明性、被感知的能力与有意义的否决权所塑造的社会技术结果，而非一种稳定的态度。
@@ -94,13 +100,15 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 
 对学生而言，这一机制关乎思考被归功于谁。[[polished-artifacts-fragile-engagement-2026|那篇关于精致成品的 CSCL 分析（2026）]]把其社会认知一侧奠基于自动化偏见 —— 赋予 AI 超出情境所需的认识论能力 —— 并与另一侧配对：精致的外部产品诱发闭合。[[page-cognitive-partnership-cycle-human-ai-2026|认知伙伴关系循环（2026）]]把自动化偏见列为让迭代取代思考的四种失效模式之一，与[[cognitive-offloading|卸载]]、理解错觉和递归误差放大并列。[[eight-mode-ai-engagement-typology-2026|参与类型学（2026）]]把它当作八种模式之一：问模型文献怎么说是一种“神谕”式动作，其特征性风险就是接受答案。
 
-有两篇论文主张，对应的解药是一种倾向而非一条规则。[[assessing-student-drive-framework-2025|Drive 框架（2025）]]提出能动的[[agency|人类能动性]]，作为抵御自动化偏见及其随卸载而来的技能萎缩的认知保障。[[sun-llm-nursing-education-professional-identity-2026|那篇护理综述（2026）]]通过 Benner 的技能习得、认知负荷理论、自动化偏见与 Wenger 的身份形成，阅读了 47 个国家的 489 项研究，结论是同一工具带来帮助还是伤害，取决于它置换的是与胜任力无关的外在负担，还是构成胜任力本身的工作。
+有两篇论文主张，对应的解药是一种倾向而非一条规则。[[assessing-student-drive-framework-2025|Drive 框架（2025）]]提出能动的[[agency|人类能动性]]，作为抵御自动化偏见及其随卸载而来的[[deskilling|去技能化]]的认知保障。[[sun-llm-nursing-education-professional-identity-2026|那篇护理综述（2026）]]通过 Benner 的技能习得、认知负荷理论、自动化偏见与 Wenger 的身份形成，阅读了 47 个国家的 489 项研究，结论是同一工具带来帮助还是伤害，取决于它置换的是与胜任力无关的外在负担，还是构成胜任力本身的工作。
 
 ### 当偏见被点名为风险而非被测量
 
 文献中有很大一部分把自动化偏见列在威胁模型中而不加检验，这一区别关系到这一概念能承载多少分量。[[ahmadfard-interactive-oer-review-2026|那篇互动式 OER 综述（2026）]]把它列入侵蚀学习者与教师能动性的反复出现的风险之中，只是列出而未测量。[[alshahrani-health-sciences-ai-use-2026|那项健康科学调查（2026）]]把 310 名学生的[[ethics|伦理]]关切读作对[[professional-training|专业培训]]的呼吁，认为培训应明确涵盖自动化偏见。[[ai-literacy-legal-translation-2026|那项法律翻译研究（2026）]]要求把译后编辑与核验作为计分技能来教，并点出使误译容易被忽略的自动化偏见与质量错觉压力。[[morales-cevallos-ai-forensic-science-education-2026|那篇法医学综述（2026）]]发现自动化偏见在其纳入的研究中有记录，并提出用已报告的失败案例构建案例练习。[[rana-genai-design-thinking-2025|那项设计思维研究（2025）]]把它变成一项设计要求：让人类判断居于中心的[[scaffolding|脚手架]]，同时抵御卸载与自动化偏见。
 
 另一种偏见落在输出里，而不是落在用户身上。在厄瓜多尔的埃斯梅拉达斯，90 名教育与社群行动者描述了图像工具改变非裔厄瓜多尔参与者的肤色、发质与面部特征，其中一人称之为“一种种族主义，即便是数字形式的”——这是一种没有任何准确率指标会记录的表征性伤害（[[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales 与 García Iturralde，2026]]）。
+
+一项牙科教育实验只操纵了同一批推荐上的来源标签，发现在 AI 与教师两种归因下的遵从率与纠正率彼此接近，而估计值过于不精确，无法确立等价（[[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic 等人（2026）]]）。
 
 ## 证据薄弱、混杂或反向之处
 

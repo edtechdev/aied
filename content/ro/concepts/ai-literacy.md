@@ -1,7 +1,7 @@
 ---
 title: Alfabetizare în IA
 created: "2026-10-15T14:22:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-15"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
 > **Alfabetizarea în IA** — cunoștințele, competențele și dispozițiile critice necesare pentru a înțelege, evalua și utiliza eficient [[ai-technologies|tehnologiile IA]] în contexte educaționale. Alfabetizarea în IA cuprinde înțelegerea fundamentală a modului în care funcționează IA, competența practică în utilizarea instrumentelor de IA, [[ai-ed-evaluation|evaluarea critică]] a rezultatelor IA și conștientizarea etică a implicațiilor sociale ale IA.
@@ -99,6 +104,8 @@ Verificarea disciplinară ridică aceeași barieră și mai sus. [[vega-baudrit-
 **Setul de dimensiuni depinde de cine este instruit.** [[feng-ai-literacy-psychological-dimensions-2026|Feng și Carolus (2026)]] au filtrat 2642 de înregistrări până la 58 de studii din educația școlară și au găsit trei constructe sub același nume: șase dimensiuni pentru profesori, opt pentru elevi și un set orientat spre decizie pentru administratori. Cunoștințele și competențele în IA, etica și implicațiile societale, competența în IA generativă și o dimensiune psihologică sunt comune tuturor celor trei. Dimensiunea psihologică se desparte în elemente cognitive — raționament în 20 de studii, [[metacognition|metacogniție]] în 8, pregătire cognitivă în 7 — și elemente non-cognitive, cu atitudini în 16 studii, [[self-efficacy|autoeficacitate]] în 9, motivație în 9 și pregătire emoțională în 6.
 
 O mediere moderată recentă dă acestei afirmații despre dezvoltare un mecanism. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang și Zou]] au sondat 421 de studenți de licență și au constatat că alfabetizarea în [[feedback|feedback]] purta 71.98% din asocierea dintre utilizarea GenAI și gândirea critică raportată de sine, calea directă devenind nesemnificativă odată ce mediatorul a intrat în model. Gândirea reflexivă a moderat structura: la reflexie ridicată, efectul trecea aproape în întregime prin [[feedback-literacy|alfabetizarea în feedback]], în timp ce la reflexie scăzută utilizarea era direct asociată cu gândirea critică — tiparul pe care o explicație bazată doar pe competențe l-ar interpreta greșit ca beneficiu.
+
+Calibrarea are un al doilea obiect: nu doar cât de mult să te încrezi într-un rezultat, ci ce autorizează absența dovezilor. Un verdict de noutate — „nu am găsit nicio lucrare anterioară care să facă această afirmație; pare nouă” — împachetează o căutare, o comparație și o inferență din nedetectare, iar cele trei pot eșua independent, astfel încât aceeași propoziție poate fi bine calibrată în privința căutării și prost calibrată în privința afirmației ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). Disciplina pe care o derivă este calibrarea afirmațiilor — caută mai mult sau afirmă mai puțin —, care transformă o competență de promptare într-o judecată despre ce poate susține ancheta din spatele unui răspuns.
 
 ## Cum se dezvoltă alfabetizarea în IA
 

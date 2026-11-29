@@ -11,10 +11,14 @@ confidence: high
 institutions: [governance, regulation]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-11-26T10:35:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -25,6 +29,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-partnerships, regulation, governance, educational-development, equity-in-ai-education, higher-ed, k-12, academic-integrity, ethics, teacher-ai-competency, framing-ai-use-for-students, summative-assessment, chemistry-education, biology-education, stakeholders, student-support-and-success]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, hashem-cheating-habitus-ai-governance-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, generative-ai-governance-education-scoping-review-2026, sessional-academics-contract-cheating-digital-misconduct-2026, tench-ai-policy-isnt-a-playbook-2026, gai-advocacy-practice-art-education-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, mccorkle-aligned-genai-course-policy-2025, chirikov-regulate-ai-syllabi-2026, chirikov-ai-grade-inflation-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, institutional-ai-policy-health-informatics-2026, credential-cognitive-stewardship-ai-assessment, adarkwah-genai-unesco-policy-2026, genai-policies-higher-ed-computing, institutional-change-framework-ai, ai-assessment-scale-reform, stanford-evidence-base-ai-k12-2026, ai-uk-higher-education-policy-2026, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, el-salvador-ai-tutoring-selection-claim-2026, watson-rainie-ai-challenge-faculty-survey-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, genai-use-changing-institutional-policy-physics-2026, genai-pisa-decline-countries-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, jiang-faculty-development-japan-2027, making-ai-work-for-students-ofs-2026, yarwood-assessment-policy-power-cda-2026]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -150,6 +155,8 @@ Upungufu ule ule una upande wa mahitaji. [[gillette-partnership-ethics-genai-hig
 Wafadhili huunda tabaka lao la sera: kati ya mashirika 46 yenye mwongozo wa AI, 12 yaliambatanisha kanuni kwa ufadhili mahususi, na hakuna moja ya vyombo hivyo vya ufadhili iliyobeba masharti ya utawala ambayo sera zao za jumla zilitaja ([[chan-ai-policy-gap-2026|Chan, 2026]]).
 
 - **Mikakati ya kitaifa hujitolea kwa utaratibu, si kwa ukuzaji.** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio na Rumayor (2026)]] waliweka namba mikakati 43 ya AI ya kitaifa na kugundua ufafanuzi-mwenyewe (reflexivity) ukiwa 25.2% ya kiwango cha juu kinachowezekana dhidi ya ukuzaji 9.6%, huku ubunifu ukionyesha alama ya 1 au chini ya 3 katika 95% ya nyaraka.
+- Katika utafiti huo huo, vichocheo vya sera za kitaifa vilishika nafasi ya mwisho kati ya vichocheo vya kupitishwa kwa 9%, nyuma ya mabingwa wa ndani (71%), mafunzo ya wafanyakazi (66%) na ahadi ya menejimenti (52%) ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
+
 ## Maana kwa Mazoezi
 
 Wakufunzi wanaweza kuandika kanuni katika ngazi ya kazi badala ya ngazi ya kozi. Somo la mitaala ya kozi 31,000 linaonyesha mabadiliko yanayotokea tayari: vikomo hujikita katika kuandika rasimu na ufikiri, na ruhusa katika kuhariri na msaada wa kujifunza. Kutaja ni kazi ipi kanuni inaifunika, na kuandikia wanafunzi sababu, hufanya zaidi ya marufuku ya jumla ambayo wanafunzi wasiojiona kuwa wadanganyifu wataisoma kama haiwahusu.

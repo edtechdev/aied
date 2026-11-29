@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -154,6 +158,9 @@ Trzecia droga leży między wykrywaniem a przeprojektowaniem. [[akcapinar-ai-che
 Oddanie studentom pióra tworzy ostrzejszą granicę niż narzucenie jej. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] poprowadził 72 studentów w trzech sekcjach obowiązkowego kursu pisania biznesowego, którzy współtworzyli politykę kursu wobec SI, a następnie napisali zakres pracy dla nazwanego asystenta. Każda lista wykluczała nieujawnione kopiowanie, zlecanie asystentowi wykonania zadań i źródła wymyślone przez SI, a 81% zatrudniło asystenta do pytań ćwiczeniowych i korekty. Granice brzmią jak autorstwo, a nie zgodność, i zamieniają „czy mogę użyć SI" w „czy to mieści się w zleceniu".
 
 Ramowanie uczciwości ma też dywidendę behawioralną: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao i wsp., 2026]] stwierdzili, że troska o uczciwość akademicką była jedynym konstruktem, który zmniejszał wypieranie ludzkiego poszukiwania pomocy przez generatywną SI u filipińskich studentów inżynierii, więc edukacyjne ramowanie uczciwości zachowuje wsparcie ludzkie, którego zakaz nie dotyka.
+
+Ta zmiana kosztuje czas edukatorów: przebudowanie jednego modułu ICT na studiach licencjackich wokół krótkich cotygodniowych quizów online, oddawania szkiców i prezentacji ustnej w 11. tygodniu przyniosło znaczny wzrost obciążenia pracą edukatorów. Autorzy traktują ten wzrost jako zamierzony, a nie przypadkowy, nazywają ulgę, którą przyniósł, zmęczeniem SI (AI fatigue), a samo zmęczenie czytają jako objaw projektowania oceniania o wysokiej stawce i zorientowanego na wynik, a nie jako skutek samych narzędzi ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
+
 ## Powiązania
 
 Uczciwość akademicka łączy się z [[assessment-validity|wiarygodnością oceny]], [[ai-literacy|kompetencjami w zakresie SI]], [[ai-detection|wykrywaniem SI]], [[authentic-assessment|ocenianiem autentycznym]], [[assessment|ocenianiem]], [[educational-policy-ai|polityką edukacyjną wobec SI]], [[regulation|regulacjami]], [[ethics|etyką]] i [[equity-in-ai-education|równością]]. Jest etycznym wymiarem [[ai-education|SI w edukacji]], nierozłącznym od [[cognitive-offloading|nadmiernego polegania]] i szerszego pytania o to, jak [[generative-ai|generatywna SI]] przekształca uczenie się w [[higher-ed|szkolnictwie wyższym]] i w [[k-12|szkołach K-12]].
@@ -200,7 +207,7 @@ Pierwsze badanie teorii zachowań planowanych nad intencją przewinienia oparteg
 
 **Język uczciwości w polityce międzynarodowej nie ustala znaczenia operacyjnego, i to jest ustaleniem, a nie luką.** [[hashem-cheating-habitus-ai-governance-discourse-2026|Hashem (2026)]] przeanalizował cztery publikacje UNESCO i OECD z lat 2023-2026 za pomocą krytycznej analizy dyskursu i znalazł osiem powracających terminów - odpowiedzialność, przejrzystość, zaufanie, ludzka sprawczość, oryginalność, autentyczność, odpowiedzialne korzystanie i augmentacja - które niosą ładunek normatywny, podczas gdy ich desygnat zmienia się między dokumentami. UNESCO czyni dostawców odpowiedzialnymi za wartości rdzeniowe, a edukatorów za pedagogicznie właściwe interakcje; OECD przenosi ten sam termin w osąd zawodowy nauczycieli.
 
- OECD (2023) odnotowuje, że na początku 2024 r. żadne z osiemnastu badanych państw nie miało szczegółowych regulacji generatywnej SI w edukacji, a dziewięć zdelegowało zarządzanie na poziom szkoły. Czytane przez nieperformatywność Ahmed, słownictwo wyraża etyczną wrażliwość bez mechanizmu jej wdrożenia, więc odpowiedzialność jest przywoływana przez wszystkich aktorów naraz i nie lokuje się u nikogo. Hashem nazywa wynik zmieniającym się **habitusem ściągania**: dyspozycje ku legitymowanemu uczestnictwu rekallibrowane w warunkach przewlekłej nieokreśloności, stratyfikowane według kapitału akademickiego, który studenci przynoszą, przy czym ściąganie i bycie oszukanym traktowane są jako warunki współistniejące, a nie alternatywy. Wszystko to zaproponowano z tekstu polityki, nie zaobserwowano u studentów.
+OECD (2023) odnotowuje, że na początku 2024 r. żadne z osiemnastu badanych państw nie miało szczegółowych regulacji generatywnej SI w edukacji, a dziewięć zdelegowało zarządzanie na poziom szkoły. Czytane przez nieperformatywność Ahmed, słownictwo wyraża etyczną wrażliwość bez mechanizmu jej wdrożenia, więc odpowiedzialność jest przywoływana przez wszystkich aktorów naraz i nie lokuje się u nikogo. Hashem nazywa wynik zmieniającym się **habitusem ściągania**: dyspozycje ku legitymowanemu uczestnictwu rekallibrowane w warunkach przewlekłej nieokreśloności, stratyfikowane według kapitału akademickiego, który studenci przynoszą, przy czym ściąganie i bycie oszukanym traktowane są jako warunki współistniejące, a nie alternatywy. Wszystko to zaproponowano z tekstu polityki, nie zaobserwowano u studentów.
 
 Wśród 546 studentów studiów licencjackich uczciwość zajęła pierwsze miejsce wśród pięciu wymiarów percepcji (3,79 z 5) i nie różniła się według kierunku studiów, co lokuje zróżnicowanie dyscyplinarne w korzystaniu z SI i zapotrzebowaniu na umiejętności, a nie w tym, jak ważna jest uczciwość ([[crisol-moya-integrity-assessment-2026|Crisol Moya et al., 2026]]).
 

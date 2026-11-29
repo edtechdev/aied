@@ -1,7 +1,7 @@
 ---
 title: ИИ-компетентность преподавателя
 created: "2026-10-13T21:08:00-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -161,6 +165,8 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 Психометрическое исследование разработало Шкалу ИИ-грамотности преподавателей (TAILS) для измерения ИИ-грамотности именно в рамках [[teacher-education|подготовки преподавателей языка]], операционализируя шесть измерений рамок ED-AI. Разработка инструмента заполняет пробел в оцениваниях, нацеленных на студентов или обычных пользователей, поддерживая измерение ИИ-компетентности преподавателя.
 
 Пейзаж самих инструментов с тех пор был рассмотрен. [[assessing-teachers-ai-literacy-measurement-tools-2026|Систематический обзор инструментов измерения ИИ-грамотности преподавателей Zainal, Mohd Matore и Maat 2026 года]] сравнивает, что на деле измеряют доступные шкалы и где они расходятся, — это первое, что стоит прочитать, прежде чем принять какую-либо из них.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi and Wang (2026)]] построили GAIRS-T, чтобы охватить то, что эти инструменты упускают: разделение задач между человеком и ИИ и критическую агентность — два измерения, описывающих, что преподаватель делегирует, а что проверяет. На 284 китайских преподавателях K-12 шестифакторная модель показала хорошее соответствие (CFI = 0,985, RMSEA = 0,044).
 
 Свидетельства того, что программа способна сдвинуть компетентность, тоньше, чем литература об инструментах. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] сообщает о квазиэксперименте в шести узбекских учреждениях, где доля будущих преподавателей на высоком уровне выросла с 13,9% до 47,9%, но результат остался в виде агрегированных частот, а каждого студента оценивал его собственный преподаватель.
 

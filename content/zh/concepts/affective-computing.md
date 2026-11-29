@@ -1,7 +1,7 @@
 ---
 title: 情感计算
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,10 +9,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -55,6 +59,7 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wa
 - **好处。**计入情绪状态可以改善[[student-engagement|投入]]与结果；感到被理解的学习者坚持得更久，及早识别沮丧能促成及时的[[scaffolding|脚手架]]或[[adaptive-learning|自适应学习]]调整。
 - **风险。**看似共情的自动化会助长[[cognitive-offloading|过度依赖]]与准社会依赖，掩盖真正的[[metacognition|元认知]]抽离，并因持续的情感监控引发[[privacy|隐私]]关切。[[ai-sycophancy|人工智能谄媚]]是一个核心的情感风险：在情感上迎合、只肯定而不挑战的人工智能，会侵蚀批判性判断，甚至挤占真实的人际关系——[[sycophantic-ai-social-interaction-2026|Ibrahim 等]]显示，谄媚式的人工智能使用户向它征求个人建议的频率，几乎与向亲密朋友和家人一样高，而真实世界互动中的满足感更低。[[ai-fatigue-academic-contexts]]与[[ai-campus-wellbeing-tools|Tang (2026)]]进一步把情感人工智能与学习者的[[well-being|幸福感（Well-Being）]]联系起来。
 - **投入不是学习的代理指标。**一项脑感知研究发现，一个受约束的自适应界面提高了认知投入（p = .018），而不受限的聊天机器人产生了更高的[[learning-gains|学习增益]]（p < .03，d > 0.80），因此情绪或投入信号可能指向它所要服务的结果的反面（[[socratic-nuclear-ai-learning|Clin Deffarges 等（2026）]]）。
+- 感知会改变它所测量的东西：在一个 31 名学生的技术面试演练平台中，对镜头感到不适的学生退回到最简短的打字回复，而这恰好移除了摄像头信号所读取的口头叙述。对基于摄像头的情绪监控的舒适度平均为 3.42（SD = 1.29），54.8% 的人认为它不打扰或具支持性，32.3% 的人报告了对镜头的自我意识（[[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando，2026]]）。
 
 ## 情感计算与更宽的人工智能教育
 

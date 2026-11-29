@@ -1,7 +1,7 @@
 ---
 title: 自动化评估
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-18T03:03:42-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 foundations: [teacher-role]
@@ -11,10 +11,14 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: concepts/automated-assessment
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: revision
     date: "2026-09-22"
@@ -57,7 +61,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **形成性评估：**[[automated-formative-assessments-a-level-sciences|A-level 理科自动化]]与[[cotal-formative-assessment-scoring-2026|CoTAL]]侧重于形成性用途，而非[[summative-assessment|终结性]]用途。
 - **规模化的人工智能生成评估：**[[assessing-quality-ai-generated-exams-field-2025|Assessing AI-Generated Exams]]表明，经过迭代精炼、为课程量身定制的人工智能生成考题，在[[item-response-theory|IRT]]所测得的质量上与专家编写的标准化考题相当（难度 β̄ = −0.45 对 0.35；区分度 ᾱ = 1.3 对 1.2），覆盖 91 个大学班级——这是自动化评估可以从评分走向完整[[automated-question-generation|题目生成]]的证据。
 - **表现性评估：**[[engagement-assessment-video|视频参与度评估]]与[[confidence-aware-student-drawing-assessment|绘图评估]]把自动化延伸到文本之外。
-- **多模态考试数据与评分量表：**[[multimodal-exam-obe-rubrics-2026|一套配有专家设计的成果导向教育（Outcome-Based Education）量表的多模态考试答卷数据集]]为跨多种作答模态的标准层面自动化评估提供了基准资源，支持对多模态学生作业开展[[benchmark|基准测试]]与[[educational-measurement|测量]]研究。
+- **多模态考试数据与[[rubrics|评分量表]]：**[[multimodal-exam-obe-rubrics-2026|一套配有专家设计的成果导向教育（Outcome-Based Education）量表的多模态考试答卷数据集]]为跨多种作答模态的标准层面自动化评估提供了基准资源，支持对多模态学生作业开展[[benchmark|基准测试]]与[[educational-measurement|测量]]研究。
 - **神经生理学评估：**[[eeg-familiarity-automated-assessment-2026|Nanayakkara 与 Halloluwa（2026）]]以脑电（EEG）预测熟悉度（面孔对数学方程式）为任务，对机器学习／深度学习模型进行基准测试，作为走向对知识获得直接、客观测量的第一步。关键在于，他们证明标准的分层交叉验证会因时间泄漏而抬高表现（最高 F1 达 0.9853），而独立于试次的 Group K-Fold 验证把峰值降到 0.6038 F1——这是对一切自动化评估基准测试的警示性[[research-methods-aied|方法论]]教训。
 
 ### 自动评分
@@ -153,6 +157,8 @@ LLM 能否替代人类评分者，是可以被检验的，而不是被假定的�
 - **手写[[chemistry-education|化学]]的选择性自动化（2026）：**[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros 与 Kortemeyer]]用一个多模态、具备推理能力的 LLM，逐页为 296 名学生的一般化学期末试卷对手写量表图像评分，总分上达到很高的重测信度（ICC(A,1) = 0.967），与助教评分在总分上高度一致（R² = 0.91）。由于题目层面的信度依题型剧烈变化——文字题和化学反应题评分可靠，而绘图与作图题比随机还差——原始一致性被判定不足以支撑高风险用途。他们通过置信过滤器（部分给分阈值、基于[[item-response-theory|IRT]]的风险阈值，以及按题型排除）把[[human-in-the-loop-ai|人工转交]]操作化，把原始人工智能分数转化为接受／转交策略，并显示假阳性（人工智能把确实错误的答案判为正确）往往无人察觉，因为学生很少对此提出异议——这是一条具体的[[psychometrically-aware-ai|心理测量学立足]]的选择性自动化路径（[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros and Kortemeyer (2026)]]）。
 
 - **大学考试中的半开放手写数学（2026）：**[[gpt4-handwritten-math-exam-grading-2026|Liu 等]]用 GPT-4 为一场德国本科数学考试评分，跨两条提取路径（预先裁切的答题框对整页）、两条光学字符识别路径和两种量表格式，报告与人类分数的 Krippendorff's alpha 为 0.22–0.44，最佳工作流下准确率为 0.59–0.62，逐题准确率从 0.27 到 0.91——不足以用于高风险的终结性评分。把多标准评分规则逐条列出总体上并未改善一致性（对部分给分那道题有帮助），不使用量表的自由评分差得多（准确率 0.50–0.51），而一个意在标记需人工复核的分数之概率性置信过滤器，并未显著改善准确率，反而错误地把 7–41% 的回答标记为可靠。该研究可迁移的经验是程序性的：用标记扫描并转录整份试卷，而不是裁切答题框，因为学生会写到框外；改写为助教编写的评分规则，因为模型会从一条本意给人看的规则出发去做未被要求的推导；并且注意到人工评分规则本身在五个变体之间的转述一致性为 alpha 0.88，所以提示的稳健性并不是瓶颈。
+
+- **标准层面的给分可能超出图像中的证据。** 在压力测试的运动学图上，一份扭曲的速度—时间提交获得了 10/10，而同一配置下的其他提交损失了大量分数，另有一份 6/10 的提交在“停止区间”上得 0/4，却仍通过了研究设定的 0.60 截断值（[[zammel-mllm-kinematics-graph-grading-2026|Zammel 等人（2026）]]）。在未提供单位或绘图约定的情况下给出的数值截断值，使精确的部分给分依据悬而未决——这是评分量规的操作规范问题，而不只是模型的问题。
 
 - **LLM 比较判断用于写作筛查（2026）：**Mercer 与 Reed 用七个 LLM 作为成对比较的评判器，在三次筛查场合为 1,208 名三至六年级学生的信息类写作评分。LLM-CJ 分数与分析型量表分数强相关（r = .67–.73，Gemini-3.1 Pro 最强），能力判定的 AUC 为 .82–.86；结论在不同模型间稳定，更贵、更强的模型带来的效度增益很小，而平均三个写作样例可改善准确性——样本广度比模型选择更重要。对[[multilingual-learning|多语学习者]]的预测偏差模式与人类量表评分一致，支持把 LLM-CJ 作为一种高效、低成本的筛查方法（[[llm-comparative-judgment-writing-screening-2026|Mercer and Reed (2026)]]）。
 

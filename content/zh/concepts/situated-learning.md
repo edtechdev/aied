@@ -1,16 +1,20 @@
 ---
 title: 情境学习
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -50,12 +54,14 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 - **AI 作为连接教育与现实的催化剂。** AI 可以充当情境学习的*催化剂*，通过把教育与现实和真实情境连接起来，使学习扎根于真实世界场景。（[[vargas-ai-catalyst-situated-learning-2026|Vargas and Chiappe (2026)]]）
 - **真实探究中的中介造物。** 在[[science-education|科学学习]]中，AI 工具（虚拟实验室、模拟、智能辅导）充当"中介造物"，通过促成数字实践社群以及学校、真实世界与跨学科情境之间的边界跨越来扩展情境学习——把学生从"知识学习者"转变为"科学从业者"。（[[li-ai-science-situated-learning-teachers-2025|Li (2025)]]）
 - **情境化的[[curriculum-design|课程]]装置。** [[ai-literacy|AI 素养]]可以通过*情境学习事件*来培养——一些主动的[[teacher-role|教学]]工具（预期、产出、反思），通过真实世界的[[problem-solving|问题解决]]而非抽象教学来建构 AI 能力。（[[panciroli-ai-literacy-episodes-situated-learning|Panciroli (2023)]]）
-- **[[design-based-research|设计本位]]学习中的情境化评估。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等（2026）]]把研究置于情境学习理论与迭代设计[[pedagogy|教学法与教学策略]]之上，在教师、同侪评审与基金评审三种角色下评估了 80 份学生设计海报。角色感知的[[prompt-engineering|提示]]产出了质性上不同的评估反馈——教师式的鼓励且重过程，同侪式的支持且对话式，基金评审式的正式且重结果——这些差异是认识论上的，而不只是风格上的，凸显了设计实践的不同侧面。这表明，情境化、角色特定的评估可以在以语义精确的量表搭起支架时由[[llm|LLM]]模拟，也表明设计本位学习中的评估从真实任务及其角色中浮现，而非与之分离。
+- **[[design-based-research|设计本位]]学习中的情境化评估。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等（2026）]]把研究置于情境学习理论与迭代设计[[pedagogy|教学法与教学策略]]之上，在教师、同侪评审与基金评审三种角色下评估了 80 份学生设计海报。角色感知的[[prompt-engineering|提示]]产出了质性上不同的评估反馈——教师式的鼓励且重过程，同侪式的支持且对话式，基金评审式的正式且重结果——这些差异是认识论上的，而不只是风格上的，凸显了设计实践的不同侧面。这表明，情境化、角色特定的评估可以在以语义精确的[[rubrics|量表]]搭起支架时由[[llm|LLM]]模拟，也表明设计本位学习中的评估从真实任务及其角色中浮现，而非与之分离。
 - **情境化的 AI 伦理。** 关于 AI 的伦理推理本身最好被当作*情境化的*——扎根于文化历史与生态情境，而非抽象原则。（[[raffaghelli-situated-ai-ethics-2026|Raffaghelli (2026)]]）
 
 情境学习与[[embodied-learning|具身学习]]（二者都强调认知在情境与行动中的扎根）、[[distributed-cognition|分布式认知]]（分布于人、工具与情境的学习）、[[experiential-learning|体验式学习]]与[[constructivist|建构主义]]理论紧密相连。在 AI 教育中，它支撑着对去情境化、去具身学习的批评：让学习者保持锚定于真实实践的 AI 设计，保全了持久学习所需的情境性。
 
 - **作为基础设施的情境与可复用资产。** [[ai-cosmos-agentic-infrastructure-situated-learning-2026|AI Cosmos（2026）]]把情境学习操作化为一个情境——目标、角色专门化的智能体、可查询的知识与一个有状态的工作台——外加一个资产记忆，它连同来源保留过程记录与经验痕迹，使后来的情境能够检索先前的实践。两项预注册的三臂随机试验发现，在法律推理上相对一个普通助手有 7.0 分的学习增益优势（d = 0.56），在竞技编程中达到标准掌握的比例更大（68% 对 45%），而提示同一模型扮演教师没有产生可检出的收益。这是对"情境与工作台比对话式讲解承载更多学习"这一主张的罕见检验。
+
+- **把地方知识作为对话式导览的情境层。** 一个以虎尾糖厂工业遗产的精选数据库——地标特征、历史摘要与访谈材料——为依据的 GPT-4o 聊天机器人，被 186 名大学生评为优于 ChatGPT 移动应用。它在文化依据与可信度（ΔM = 0.65，dz = 0.78）、地方诠释（ΔM = 0.56，dz = 0.77）与感知到的遗产学习（ΔM = 0.51，dz = 0.66）上胜过通用系统，而可用性没有显著差异（[[yan-domain-grounded-heritage-chatbot-2026|Yan，2026]]）。情境层所换来的，是一个意义栖居于工厂、其窄轨铁路与小镇居住区之间关系的地方的诠释连通性。不过，该研究测量的是感知而非学习，且比较的是两个已部署的应用，而不是把依据本身单独分离出来。
 
 ## 常见误解
 

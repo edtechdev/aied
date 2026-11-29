@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 自动题目生成
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-18T03:12:30-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-11-16T09:58:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -51,12 +55,14 @@ connected_articles: [genai-medical-education-transformation-review-2026, assessi
 - **先生成再验证的流水线：** [[generate-then-validate-question-gen|Generate-Then-Validate]]引入了一条"生成 → 验证 → 精炼"循环，与直接生成相比把 LLM 幻觉减少了 62%，在 [[stem-education|STEM]]数据集上达到 89% 准确率，相关性提升 23%。验证步骤过滤无效或低质量的题目，失败的题目会触发带纠正性提示的重新生成。
 - **基于知识追踪的生成：** [[kt4eqg-personalized-question-generation|KT4EQG]]在 [[knowledge-tracing|知识追踪]]的引导下生成个性化练习题目，为每个学习者的知识状态定制题目，而非生成通用题目。
 - **把误解绑定的干扰项作为诊断标签：** [[colearn-agentic-tutor-co-learning-loop-2026|CoLearn（He 等，2026）]]为每个干扰项绑定一个挖掘出的误解，并标出唯一正确选项，使题目在生成时就内建了诊断目标，随后可以确定性评分而无需调用 [[llm|大语言模型（LLM）]]——在作者的实时部署中约 7.6 秒、约 \$0.005 一轮，而 LLM 评分的简答题轮次约 32 秒、\$0.015。这种绑定只与它背后的误解标签一样好，因为挖掘出的 [[misconceptions|关于 AI 的误解]]与目标误解的匹配度为 F1 ≈ 0.56，其题目选择在 0.72 的情况下服务于一项真正薄弱的技能。
-- **认知深度感知的生成：** [[llm-educational-question-cognitive-depth|评估 LLM 生成题目的认知深度]]考察生成的题目是否触及 [[critical-thinking|高阶思维]]（创造、评价），还是只有记忆，连接到 Bloom 分类法与 [[educational-measurement|教育测量]]。
+- **认知深度感知的生成：** [[llm-educational-question-cognitive-depth|评估 LLM 生成题目的认知深度]]考察生成的题目是否触及 [[critical-thinking|高阶思维]]（创造、评价），还是只有记忆，连接到 [[bloom-taxonomy|Bloom 分类法]]与 [[educational-measurement|教育测量]]。
 - **用于重复评估的含错案例题：** [[automated-constructive-assessment-hdr-llm-2026|Takahashi 等（2026）]]生成了新的层级诊断推理（HDR）题目——带有刻意嵌入错误、学生必须找出并解释的短案例——发现 GPT-4o 撰写的题目在内部一致性（两者 Cronbach's α = 0.78）与难度上与人类撰写的题目相当，Fisher 精确检验在 100 名参与者中未发现分数分布显著差异。该格式把 [[critical-thinking|高阶思维]]要求与受约束的回答配对，使答案收敛、评分可复现。其生成动机是题目复用：复用一个案例会引来记忆与答案复用，而结构等价但情境不同的生成案例则抑制了重复测量中的题目偏差。
 - **[[pedagogy|教学法]]流水线：** [[slidesqaqa-pedagogical-question-generation|幻灯片问答生成]]使用一条多阶段流水线，从课程材料中生成教学上合理的题目。
 - **无障碍感知的生成：** [[llm-question-generation-deaf-hard-of-hearing-2026|Chen 等]]为 [[inclusive-learning|聋人与听力受损学习者]]设计了一个 LLM 驱动的题目生成系统，引入视觉与情绪两类问题策略，针对视频中视觉或情绪困难的时刻，并与目标社群迭代精炼题目以确保语言无障碍。
 - **基于 RAG、人在环中的系统：** [[code-gen|CODE-GEN]]把 [[rag|检索增强生成]]与 [[human-in-the-loop-ai|人在环中]]的审阅结合，用于生成 [[automated-assessment|选择题评估]]。
+- **从转录稿到题目的流水线：** [[cassano-llm-mcq-video-transcripts-2026|Cassano 等（2026）]]按主题切分视频转录稿，抽取概念并将其分类为本质性（Essential）、支撑性（Supporting）或组织性（Organizational），再就每个本质性概念用 GPT-4o 生成一道选择题。提示中嵌入了题目写作缺陷（Item-Writing Flaws）清单，使它成为生成时的约束，而不是事后施加的过滤器。
 - **[[benchmark|基准]]与评估：** [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]]提供了一个科学/数学谜语基准，用于评估题目生成与推理系统。
+- **以单个学生的提交为条件：** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam、Datta 与 Chowdhury（2026）]]从一名学生自己的一份作业而非某个主题、教科书或题库生成题目，以 Bloom 层级作为排序约束，并在提问之前设置讲师审阅关口。这种以学生为锚点，正是它与[[knowledge-tracing|知识追踪]]和误解绑定方法的区别：题目绑定在学生实际产出的作品上。题目质量是另一个主张，本研究并未检验它。
 
 ## 验证与质量
 
@@ -65,16 +71,19 @@ AQG 的核心挑战是**质量控制**：
 - **幻觉风险：** LLM 会生成事实上不正确的题目。[[generate-then-validate-question-gen|Generate-Then-Validate]]显示，专门的验证阶段能大幅降低这一点，而 [[hallucination-risk|幻觉风险]]在整体上是一个公认的关切。
 - **难度校准：** 生成的题目必须校准到合适的难度。[[llm-difficulty-calibration-programming-exams-2026|难度校准研究]]显示，AI 难度估计与学生表现强相关（如 rho ≈ −0.87），使更好的题目选择成为可能——同时告诫不要在高风险的 [[ai-misuse-learning-harm|误用]]中使用。[[razavi-powers-item-difficulty-llm-2026|Razavi 与 Powers（2026）]]将其扩展到 K-5 数学与阅读题目（N = 5170），在 Rasch IRT 模型下校准：GPT-4o 的零样本难度评分与真实难度呈中强相关（r = 0.83 数学，r = 0.81 阅读），但随年级变化，而基于特征的方法——把 LLM 抽取的认知与语言特征输入基于树的模型——达到最高 r = 0.87 的相关。该研究的结构化特征抽取（如句法复杂度、[[cognitive-offloading|认知负荷]]、干扰项的迷惑性）及其七步实操工作流，为校准生成题目提供了模板，而其低年级范围受限的发现与可推广性告诫则提示不要用于高风险场景。
 
+- **概念抽取才是真正的瓶颈：** 在[[cassano-llm-mcq-video-transcripts-2026|Cassano 等（2026）]]中，15 道生成的题目（5.84%）被评为完全错误，而每一道都源自更早的概念抽取步骤，而非题目撰写，因此在生成之前审阅概念清单就能拦住大部分损害。
 - **大规模的学生感知证据：**[[johnson-student-ratings-automatically-generated-questions-2025|Johnson 等人（2025）]]分析了 VitalSource Bookshelf 电子阅读器 CoachMe 练习功能中自动生成的填空题上的 5,214,211 次学生—题目会话。
 评分很少见——每 1,000 次会话 3.31 个赞与 2.00 个踩——而踩与生成器可控的特征相关，包括句子重要性（优势比 2.38）、答案重要性（1.64）与答案词性，而赞的模型几乎为空。对两个重要性变量设阈值，会把踩的比例降到约每 1,000 次会话 1.62 次，使学生终端用户的评分成为调优生成的一种实用质量信号。
+- **难度标签的解耦可能是元数据层面的：** 在一项为期 10 周的数据科学研究中，生成的难度标签几乎完美地追随模型自己的 [[bloom-taxonomy|Bloom]] 层级，却与学生的实际表现毫无关联（[[student-llm-use-ai-question-difficulty-data-science-2026|An 与 Wang，2026]]）。
 
 - 平均心理测量上的相当，可能掩盖题目层面的不足：一项对 153 篇医学教育报告的[[meta-analysis-systematic-review|范围综述]]发现，AI 生成题目有时在难度与区分度上与人类相当，然而在一项生理学比较中，只有 40 道 ChatGPT 题目中的 9 道满足全部理想标准，而教师题目为 40 道中的 19 道（[[genai-medical-education-transformation-review-2026|Zhao 等（2026）]]）。
 - **真实考试中的可辨识性，以及审阅究竟去掉了什么：** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt 等（2026）]]把 30 道 AI 生成的选择题与 30 道国家执业医师考试选择题放进一场由 119 名五年级 [[medical-education|医学生]]参加的评分平板考试中，AI 题目由 ChatGPT-4o 与 Gemini 1.5 Pro 依据课程自身材料起草，再经一个接受了其中 82%、剔除了 18.2% 为不可用的专家评审组审定。学生对两类题目的来源归因没有差异，题目难度、干扰项分布与感知到的课程对齐在统计上不可区分——这是一个*可辨识性*结果而非质量结果，也是作者把该工作流的益处描述为把教育者的精力从起草转移到审阅、而非消除它的原因。一项探索性差异得以保留：Gemini 题目难于执业考试题目（p = 0.028），而 ChatGPT 题目不然（p = 0.984）。
 - **任务依赖性：** 生成的可靠性因题型而异。[[cong-confidence-asag-2026|简答题评分]]与 [[self-referential-l2-writing-llm-assessment|分析性写作评估]]显示，开放回答与写作类题目比结构化题目更难可靠地生成与评分。
 - **认知质量：** [[llm-educational-question-cognitive-depth|认知深度评估]]显示，除非明确为高阶结果设计，生成的题目可能偏向低阶思维。
 
-- **题目写作评分量表先通过，对齐却未必。** 27 道由 GPT-4 生成的化学题目平均满足 22 项二元题目写作标准中的 87.71%，但只有 33.33% 减少了专门化用语、48.15% 平衡了选项长度，而与 Rasch 隐含难度相比，能力层级对齐的完全一致率只有 25.93%（[[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer 等（2026）]]）。真正重要的检查是实证难度，而不是那张清单。
+- **题目写作[[rubrics|评分量表]]先通过，对齐却未必。** 27 道由 GPT-4 生成的化学题目平均满足 22 项二元题目写作标准中的 87.71%，但只有 33.33% 减少了专门化用语、48.15% 平衡了选项长度，而与 Rasch 隐含难度相比，能力层级对齐的完全一致率只有 25.93%（[[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer 等（2026）]]）。真正重要的检查是实证难度，而不是那张清单。
 - **自动标注认知层级无法迁移到生成题目。** 一个在精选题库上训练的 Bloom 分类器，在 AI 生成的题目上崩溃——宏 F1 从分布内的 0.88 跌到分布外的 0.48 与 0.20——因为生成题目平均词数远多（18.2 对 9.3），且与精选语料共享的 Bloom 触发动词中位数只有 10.5%，而一组更接近的集合为 35.1%；在带标签的分布外数据上重训练是最大的单项增益，所需阈值约为 N > 1,000 个标注样本（[[bloom-classifier-ai-assisted-questions-2026|Castanares 等，2026]]）。
+- Gemini-2.5-flash 为 315 道 Python 数据科学 Parsons 题生成了 1,260 个语义干扰项，其中 750 个（59.52%）通过了每一项纳入检查：略多于一半能够编译，而在能够编译的干扰项中，90.78% 也改变了程序的输出（[[zou-semantic-distractors-parsons-problems-2026|Zou，2026]]）。
 
 ## 在自适应与个性化学习中的作用
 

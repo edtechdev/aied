@@ -1,16 +1,20 @@
 ---
 title: 教育NLP
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 confidence: medium
 technology: [educational-nlp, intelligent-tutoring, student-modeling, knowledge-tracing, adaptive-learning]
 pedagogy: [scaffolding, socratic-method]
 translation_of: concepts/educational-nlp
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -53,6 +57,7 @@ connected_articles: [embedding-similarity-clustering-handwritten-physics-2026, l
 - **生成的文本自带[[reading-education|可读性负担]]。** Clark 等（2026）发现，近期模型相对于其自身的保义改写以及体裁匹配的人类基线，过度使用了加工文献与理解成本相关联的构式——低频 n-gram、名词堆叠、名物化动词、长依存、缩减的宾语关系从句——并把这一模式追溯到奖励信息密度而非清晰度的后训练（[[clark-ai-generated-language-readability-2026|Clark (2026)]]）。因此，测量文本难度不仅适用于要求模型简化的学习者文本，也适用于模型自己写出的文本。
 
 - **语义相似性在课程对齐中是弱信号。** 对 3,837 对牙科目标—摘要配对进行筛查后，嵌入检索加自然语言推理检查判定 22.9% 的高相似匹配（余弦 0.90–1.00）为中性或矛盾，并将专家标注的准确率从 0.69 提升到 0.73（[[nlp-reading-lists-dental-education-2026|Yasmin et al. (2026)]]）。
+- **分段与概念分类为题目生成提供输入。** [[cassano-llm-mcq-video-transcripts-2026|Cassano 等（2026）]]按主题切分 MOOC 视频转录，再抽取概念并归类为必要、支撑性或组织性，每个概念携带标题、摘录、独立解释、时间戳与类别。随后[[automated-question-generation|题目生成]]只在必要集上运行，而全部十五处彻底的题目错误都可追溯到抽取这一步。
 
 - **话语层面的分类定位了表层特征遗漏的东西。** 一个仅在其最后四个Transformer层上微调的BERT模型把相邻句子对分类为因果、对比、递进或不连贯，并输出断点作为诊断，在 28,736 个句子对上达到至少 0.891 的平均F1（[[bert-discourse-english-teaching-2026|Wang et al., 2026]]）。
 - **整堂课建模优于话语层面的分类。** 对整个课堂转录评分而非孤立的语句，把推理链检测比最先进的判别式基线提高了 14.2 个百分点；加入方言不变对比目标则把非洲裔美国本土英语的假阴性降低了 18.4 个百分点（[[nspa-neuro-symbolic-pedagogical-alignment-2026|Fang and Liu, 2026]]）。

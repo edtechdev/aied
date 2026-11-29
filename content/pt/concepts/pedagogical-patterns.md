@@ -1,7 +1,7 @@
 ---
 title: Padrões pedagógicos
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [designing-ai-into-learning]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -103,7 +107,7 @@ Um terceiro relato da mesma implementação de 2024 pergunta como os estudantes 
 
 ### Crítica da IA e depois revisão
 
-**Evidência: testada — com um nulo importante.** Rascunhar, solicitar à IA feedback orientado por rubrica, avaliar criticamente esse feedback contra a rubrica e as fontes, escrever um plano de revisão, revisar e refletir.
+**Evidência: testada — com um nulo importante.** Rascunhar, solicitar à IA feedback orientado por [[rubrics|rubrica]], avaliar criticamente esse feedback contra a rubrica e as fontes, escrever um plano de revisão, revisar e refletir.
 
 Um experimento fatorial controlado 2 × 2 com 120 estudantes de inglês descobriu que o ganho de qualidade de escrita foi maior para o grupo treinado tanto em filtrar quanto em avaliar (M = 7,92), contra 6,10, 4,56 e 3,10 nas outras condições, com a revisão profunda subindo de 28% para 48% e a vantagem persistindo num novo tópico e depois que o apoio da IA foi removido ([[rethinking-ai-writing-feedback-literacy|Dai, 2026]]). O nulo é a parte instrutiva: num experimento randomizado de três grupos com 70 estudantes, o feedback de IA com prompting de cadeia de pensamento foi significativamente de *qualidade mais alta* que o feedback de IA zero-shot (p = ,01) e que o do professor (p = ,008), mas essa vantagem de qualidade **não se traduziu em maiores ganhos de revisão** — o feedback do professor produziu melhora comparável ([[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al., 2026]]).
 

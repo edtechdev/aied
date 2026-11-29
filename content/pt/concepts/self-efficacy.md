@@ -1,7 +1,7 @@
 ---
 title: Autoeficácia
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-efficacy
-source_updated: "2026-11-16T22:50:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -25,6 +29,7 @@ ai_assist:
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
 connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
 ---
+
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
 > **Autoeficácia** — a crença de quem aprende em sua capacidade de realizar com sucesso uma tarefa ou de alcançar uma meta. Recorrendo à teoria social cognitiva (Bandura), a autoeficácia molda a motivação, o esforço, a persistência e o [[student-engagement|engajamento]] na aprendizagem. Na [[ai-education|IA na educação]], a autoeficácia importa de duas formas: as ferramentas de IA podem construir a confiança e a autonomia de quem aprende (por exemplo, oferecendo [[feedback|feedback]] e [[scaffolding|andaimento]]), e a autoeficácia em IA de quem aprende — sua confiança no uso das [[ai-technologies|tecnologias]] de IA — influencia o quão eficazmente ele engaja com a IA, incluindo como o conhecimento relacionado à IA se traduz em prontidão relevante para a carreira.
@@ -64,6 +69,8 @@ A rota da ansiedade pela qual a prática assistida por IA se relaciona à dispos
 - **Feedback e confiança:** o [[ai-feedback-quality|feedback por IA]] e a [[intelligent-tutoring|tutoria]] podem construir a autoeficácia de quem aprende ao oferecer feedback acionável e de apoio.
 - **Empoderamento no uso da IA para [[problem-solving|resolução de problemas]]:** [[ai-literacy-course-satisfaction-pbl-scale-2026|Zhu e Kong (2026)]] concluem que o empoderamento dos estudantes no uso da IA para resolução de problemas medeia a relação entre a [[project-based-learning|aprendizagem baseada em projetos]] percebida e a satisfação com um curso de letramento em IA. Na análise SEM deles com 1.027 estudantes, a PBL fomentou condições que empoderaram os estudantes a usar a IA para resolução de problemas, o que, por sua vez, impulsionou a satisfação com o curso — evidência de que construir a confiança e a capacidade dos estudantes com a IA é um mecanismo-chave da educação eficaz em letramento em IA.
 
+- **A confiança do professor na IA é uma crença dinâmica e calibrada.** Uma revisão sistemática de 59 estudos ([[chen-teacher-self-efficacy-ai-collaboration-review-2026|Chen e Liu, 2026]]) não encontrou nenhuma medida padrão validada de autoeficácia docente em IA e advertiu que uma eficácia excessivamente autoconfiante prediz [[cognitive-offloading|dependência excessiva]] da IA, e não uma melhor colaboração.
+
 A autoeficácia se conecta à [[motivation|motivação]], à [[self-regulated-learning|aprendizagem autorregulada]], à [[student-experience|experiência do estudante]], ao [[ai-literacy|letramento em IA]], à [[agency|agência]] e à [[educational-robotics|robótica educacional]]. Construir autoeficácia é um mecanismo-chave pelo qual a IA apoia o engajamento e a aprendizagem. A autoeficácia é mensurada quase inteiramente por [[self-report-measures|autorrelato]], então suas associações com o comportamento observado merecem a cautela usual.
 
 - **A autoeficácia em AIGC como pivô entre ferramenta e aprendizagem.** [[aigc-affordance-student-self-regulation-2026|Liang et al. (2026)]] concluem que as affordances percebidas do conteúdo gerado por IA elevam a autoeficácia em AIGC (beta = 0,583), que então medeia as trajetórias para a motivação de aprendizagem (efeito indireto 0,329) e para a aprendizagem autorregulada (0,145), com a trajetória serial affordance → autoeficácia → motivação → auto[[regulation|regulação]] também significativa (0,173). O contraste que torna o achado útil é que a qualidade do feedback de [[assessment|avaliação]] da IA *não* previu a autoeficácia (beta = 0,131, n.s.), embora previsse fortemente a satisfação — a confiança com a ferramenta é construída ao dirigi-la, e não ao receber boa saída dela.
@@ -87,6 +94,8 @@ A autoeficácia se conecta à [[motivation|motivação]], à [[self-regulated-le
 - **A confiança chega à adoção em parte por meio do letramento.** [[isbulan-ai-self-efficacy-acceptance-literacy-2026|İşbulan et al. (2026)]] testou uma sequência com 622 estudantes de graduação na Turquia. A autoeficácia em IA previu a aceitação da IA (B = 0.43, R² = 0.29), e o [[ai-literacy|letramento em IA]] carregou parte dessa ligação (B indireto = 0.15, IC de 95% [0.12, 0.19]) sem absorvê-la por completo. A confiança também precisa ser contabilizada como preditora da adoção, e não apenas da capacidade. O desenho é transversal, sem controles demográficos, então direção e parcela mediada são associações, e não efeitos.
 
 - **Necessária para a utilidade, não apenas correlacionada com ela.** [[chu-design-students-ai-agent-tam-ttf-2026|Chu e Liu (2026)]] colocaram a autoeficácia em IA à frente das duas crenças de aceitação de 405 estudantes de pós-graduação em design e a encontraram como o antecedente mais forte de ambas: β = 0,458 sobre a utilidade percebida e β = 0,394 sobre a [[technology-acceptance-model|facilidade de uso percebida]]. Sua análise de condições necessárias acrescenta uma forma de afirmação mais forte que a trajetória acima. A eficácia foi a única condição identificada como necessária para a utilidade percebida (d = 0,125, p = 0,015). Utilidade em 80%, 90% e 100% de sua escala exigiu eficácia em 10,0%, 30,0% e 50,0%. A confiança, portanto, situa-se como um piso sob o julgamento instrumental, e não como um contribuinte entre vários. O desenho é transversal e o modelo explica R² = 0,150 da intenção, então trate os limiares como dentro da amostra.
+
+- **O apoio pode elevar a ansiedade que pretende reduzir.** Entre 1.012 estudantes chineses, [[cao-writing-self-efficacy-ai-dependency-2026|Cao e Park (2026)]] constataram que o apoio emocional do professor se associava a menor ansiedade acadêmica em autoeficácia de escrita baixa, mas a maior ansiedade em autoeficácia alta, com o caminho indireto protetor até a dependência da IA mais fraco onde o apoio era alto.
 
 - **Rastros comportamentais podem carregar o sinal, mas os rótulos definem o teto.** Um pipeline de duas universidades detectou autoeficácia baixa a partir de rastros de interação; os rótulos da ocasião da pesquisa superaram uma divisão em meio de período, e a subescala MSLQ sozinha rotulou tão bem quanto o instrumento completo ([[somny-ml-self-efficacy-interaction-traces-2026|Somny, Chouati & Lefevre, 2026]]).
 - **As implicações da IA para a carreira se dividem em duas rotas.** Entre 415 universitários chineses, [[zhang-ai-career-selfefficacy-2026|Zhang (2026)]] constatou que percepções positivas alcançavam a autoeficácia de decisão de carreira por meio do planejamento de carreira, enquanto percepções negativas a alcançavam apenas por meio da ansiedade de carreira (β indireto = −0,184).

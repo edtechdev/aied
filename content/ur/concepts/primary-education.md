@@ -6,12 +6,16 @@ pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emo
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
-updated: "2026-11-24T19:40:00-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 translation_of: concepts/primary-education
-source_updated: "2026-11-22T14:15:40-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -96,6 +100,7 @@ connected_articles: [ai-elementary-language-education-review-2026, guo-ai-litera
 - **ذاتی اور مشترک علم کی حد کو بچائیں۔** پیدا کردہ سبق کے منصوبے اجتماعی طور پر تصدیق شدہ عمل لگ سکتے ہیں جبکہ کوئی برادرانی ضمانت نہ رکھتے ہوں۔ یہ خطرہ نئے پیشہ ور لوگوں پر سب سے زیادہ ہوتا ہے، جن کا [[pedagogy|تدریسی]] موادی علم ابھی بن رہا ہے ([[webb-pck-genai-2026|Webb et al., 2026]])۔
 - **ماڈل چننے سے پہلے فیصلہ کریں کہ ڈیٹا کہاں رہے گا۔** اسکول کی میزبانی والا 1B سے 13B parameters کا چھوٹا [[llm|زبان ماڈل]]، صرف اسکول نیٹ ورک پر قابلِ رسائی، بیرونی ٹریفک پر پابندی کے ساتھ، استدلالی گہرائی کے بدلے معماری رازداری دیتا ہے۔ یہ امتحان یہ ہے کہ قیادت بچوں کے ڈیٹا کا کیا ہوتا ہے اسے وضاحت اور کنٹرول کر سکتی ہے ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar and Iqbal, 2026]])۔
 - **رسائی کے بجائے مہارت کو [[equity-in-ai-education|مساوات]] کا ہتھیار سمجھیں۔** نیدرلینڈز کے 4,497 چھٹی جماعت کے طلبہ میں AI استعمال کی شدت کے بجائے ڈیجیٹل لیٹریسی نے پس منظر اور [[learning-gains|کارکردگی]] کے درمیان تعلق کی وساطت کی ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]])۔
+- جنوبی کوریا کے آٹھ ابتدائی اساتذہ، جن کا کمپیوٹر سائنس کا پس منظر کم تھا، چھ ماہ تک ہر دو ہفتے بعد ملے اور اوزار چننے سے آگے بڑھ کر اپنے کوئز جنریٹر، ڈیٹا جمع کرنے والی ایپس اور مکالماتی ساتھی بنانے تک پہنچے ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]])۔ اُنہوں نے ایک بار کی ٹیکنالوجی تربیت کو ایسی چیز قرار دیا جس کی طرف وہ بعد میں واپس نہیں آئے، اور تبدیلی کا سہرا چھوٹے کامیاب تجربات اور نامکمل کام لانے کی مستقل جگہ کو دیا۔
 
 ## تعلقات
 

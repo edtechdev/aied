@@ -10,10 +10,14 @@ confidence: high
 institutions: [change-management, educational-policy-ai, regulation]
 connected_resources: [institutional-ai-readiness-pack, campus-ai-framework, campus-ai-development]
 translation_of: concepts/governance
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -24,6 +28,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-partnerships, ai-use-disclosure, remote-proctoring, ethics, higher-ed, privacy, bias-mitigation, academic-integrity, ai-literacy, learning-analytics, student-experience, educational-policy-ai, regulation, summative-assessment, ai-misuse-learning-harm, trust-calibration, generative-ai, stakeholders, student-support-and-success]
 connected_articles: [jabeen-trust-but-verify-ai-governance-libraries-2026, chew-ai-content-governance-medical-education-2026, kaze-ai-management-higher-ed-2026, jones-care-ethics-ai-governance-higher-education-2026, generative-ai-governance-education-scoping-review-2026, ai-literacy-sdg-governance-framework-2026, tan-aigem-ai-educational-management-2026, institutional-ai-policy-health-informatics-2026, guided-inquiry-genai-course-policy-2026, learning-analytics-to-educational-interventions-2026, gonsalves-student-non-compliance-ai-declarations-2025, vetter-hidden-cost-disclosure-genai-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, weidlich-inference-at-risk-assessment-validity-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, ai-refusal-higher-education-diagnostic-non-use-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, leveraging-complex-systems-leading-for-transformative-change, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, beyond-detection-authentic-assessment-ai-2025, genai-policies-higher-ed-computing, genai-declaration-frameworks-higher-education, genai-assessment-governance, ai-uk-higher-education-policy-2026, raza-farooq-aied-review-2020-2025, cognitive-commons-ai-expertise-regeneration, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, genai-higher-ed-agency-responsibility-discourse-2026, instructional-governance-design-computing-education-2026, genai-governance-australian-higher-ed-2026, wong-sun-agentic-ai-assessment-governance-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, li-su-teacher-genai-decision-making-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, kaziya-learner-data-privacy-governance-2026, tian-transnational-faculty-development-governance-2027, rodafinos-llm-curriculum-audit-2026, isaifan-ai-governance-quality-assurance-accreditation-2026, sigalapalli-childai-gov-edtech-policy-2026, yarwood-assessment-policy-power-cda-2026, wu-governance-course-policy-2026]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -137,6 +142,8 @@ Uthibitisho ni njia nyingine ya utendaji: [[isaifan-ai-governance-quality-assura
 [[wu-governance-course-policy-2026|Wu (2026)]] alifuatilia mwongozo wa kitaasisi hadi katika mitaala 35 ya kozi na kugundua ukimya na marufuku ya kategoria zote zikiwa za kawaida kwa usawa (11 kila moja), bila mtaala wowote unaopingana na kanuni mahususi — pengo lilikuwa ufafanuzi usio sawa, si mgongano wa wazi.
 
 Ramani kamili zaidi ya aina moja ya taasisi inatoka kwa [[libraries|maktaba za kitaaluma]]. [[jabeen-trust-but-verify-ai-governance-libraries-2026|Jabeen, Lux na Encheva (2026)]] wanapitia masudio 43 kutoka Web of Science na Scopus na kupanga fasihi katika vikundi sita vya utawala katika ngazi za dhana, kitaasisi, kiutendaji na kimuundo. Kile uwanja unaweza kukitaja, unaweza kukitaja vizuri: faragha, upendeleo na uwazi vinatawala. Kinachoshindwa kubainishwa ni uwajibikaji wa kiutendaji — nani anajibu mfumo unaposababisha madhara, na kwa utaratibu upi. Uwezo wa kitaasisi unaonekana katika masudio 33 kati ya 43 dhidi ya utegemezi wa wauzaji katika 8, ambayo ni tofauti kati ya kupitisha zana na kuitawala.
+
+Utafiti wa UNESCO IESALC wa taasisi 200 za elimu ya juu katika nchi 19 za Amerika ya Kilatini na Karibi uligundua 87% zikiripoti AI inatumika dhidi ya 26% zilizo na mkakati rasmi wa AI, 8% zenye bajeti maalum na 9% zenye utaratibu wowote wa tathmini ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
 
 ## Dhana Potofu za Kawaida
 

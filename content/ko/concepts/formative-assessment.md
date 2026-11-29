@@ -1,7 +1,7 @@
 ---
 title: 형성평가
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -11,10 +11,14 @@ connected_faqs: [ai-feedback-at-scale]
 connected_resources: [snorkl, ai-infused-assignment-playbook]
 confidence: high
 translation_of: concepts/formative-assessment
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -45,10 +49,13 @@ connected_articles: [llm-multi-agent-conversation-assessment-2025, causal-modeli
 AI 시스템은 여러 양식의 형성평가 문항을 생성하며, 유형에 따라 신뢰도가 달라집니다.
 
 - **객관식 문항:** [[code-gen|Duan (2026)]]은 일곱 가지 교수법 차원에서 검증될 때 [[agentic-ai|에이전트형 AI]]가 코딩 이해를 위한 객관식 문항을 신뢰성 있게 생성할 수 있음을 보여 줍니다. 개념 정렬에서 **98.6%**, 피드백 품질에서 **79.9%**의 성공률에 이르러, AI가 검증 가능한 차원에서는 가장 강하고 교수적 판단 차원에서는 가장 약함을 시사합니다. 이는 더 넓은 [[automated-question-generation|자동 문항 생성]]과 연결됩니다.
+- **각 선택지에 붙는 피드백.** [[cassano-llm-mcq-video-transcripts-2026|Cassano 외(2026)]]는 생성 프롬프트에 Item-Writing Flaws 체크리스트를 내장하고, 자기완결적인 발문, 정답 하나, 오답 셋, 각 선택지에 대한 짧은 피드백을 반환하는 객관식 문항을 만듭니다.
+- **작성보다 정교화.** 같은 연구에서 일곱 명의 강사가 자신의 MOOC 영상에서 뽑은 문항 257개를 평정하고 준비 시간이 최대 80% 줄었다고 추정했으며, 자신들의 역할을 처음부터 작성하는 것이 아니라 사용 가능한 초안을 정교화하는 것으로 묘사했습니다.
+
 - **쉽게 생성된 문항 은행은 형성 신호를 주지 않는다.** 10주 배포에서 AI 생성 연습 문항의 약 70%가 모든 학생에게 정답으로 풀렸고(p = 1.0), 15~20분마다 진행된 저부담 퀴즈는 잘 받아들여졌지만 교수를 적응시키는 데 거의 변별 정보를 담지 못했습니다([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang (2026)]]).
 - **자동 에세이 채점:** 다중 에이전트 프레임워크(예: MASS)는 [[automated-essay-scoring|에세이 채점]]에서 독립형 [[llm|LLM]]보다 일관성을 개선하지만, 다중 에이전트 채점 결정의 [[explainable-ai|해석 가능성]]은 여전히 해결되지 않은 과제입니다.
 - **형성 채점 파이프라인:** [[cotal-formative-assessment-scoring-2026|CoTAL]]은 사고의 연쇄(Chain-of-Thought) 프롬프팅을 [[active-learning|능동 학습]] 및 Evidence-Centered Design와 결합하여, 인간 참여형 [[prompt-engineering|프롬프트 엔지니어링]]으로 일반화 가능한 형성평가 채점을 만들어 냅니다.
-- **고빈도 [[automated-assessment|자동 채점 평가]]:** [[automated-formative-assessments-a-level-sciences|A레벨 과학의 자동 형성평가]]는 고빈도 자동 채점 형성평가가 [[learning-gains|학습 성과]]에 미치는 영향을 검토합니다. [[science-education|과학]] 분야 단답형 자동 채점에 대한 범위 검토(2017–2024년 초)는 이 형성 단답형 활용 사례가 실제로 탄력을 받는 분야임을 확인합니다. BERT 계열 모델이 2021년까지 자동 채점을 지배했으며, ~2022년부터 더 큰 [[llm|LLM]]에 프롬프팅하는 방식이 등장했고, 도메인 보강·루브릭 인식·사고의 연쇄 모델이 가장 나은 성과를 냈습니다. 그러나 이 검토가 요구하는 포괄적 평가의 부재와 해결되지 않은 [[bias-mitigation|공정성]]·설명 가능성 격차는 이러한 시스템을 중재 없는 [[summative-assessment|총괄]]·고부담 용도로 확대하는 것을 경계하게 합니다([[auto-marking-short-answer-science-2026|Morley and Walland, 2026]]).
+- **고빈도 [[automated-assessment|자동 채점 평가]]:** [[automated-formative-assessments-a-level-sciences|A레벨 과학의 자동 형성평가]]는 고빈도 자동 채점 형성평가가 [[learning-gains|학습 성과]]에 미치는 영향을 검토합니다. [[science-education|과학]] 분야 단답형 자동 채점에 대한 범위 검토(2017–2024년 초)는 이 형성 단답형 활용 사례가 실제로 탄력을 받는 분야임을 확인합니다. BERT 계열 모델이 2021년까지 자동 채점을 지배했으며, ~2022년부터 더 큰 [[llm|LLM]]에 프롬프팅하는 방식이 등장했고, 도메인 보강·[[rubrics|루브릭]] 인식·사고의 연쇄 모델이 가장 나은 성과를 냈습니다. 그러나 이 검토가 요구하는 포괄적 평가의 부재와 해결되지 않은 [[bias-mitigation|공정성]]·설명 가능성 격차는 이러한 시스템을 중재 없는 [[summative-assessment|총괄]]·고부담 용도로 확대하는 것을 경계하게 합니다([[auto-marking-short-answer-science-2026|Morley and Walland, 2026]]).
 
 - **게임화된 퀴즈는 가르치지 않아도 즐거울 수 있다.** 음악학 전공 학부생 34명은 전통적 튜토리얼 교수와 비교할 때 적응형 AI 퀴즈에 가장 낮은 평점을 주었고(5점 만점에 M = 2.74), 그것을 추천할 것인지를 두고 21대 13으로 갈렸으며, 추천은 주제 이해(3.81 대 3.62, p = 0.420)보다 앱이 사용하기에 어떤 느낌인지(향후 사용 3.52 대 1.54)를 따라갔습니다([[lee-ai-music-quiz-disciplinary-thinking-2026|Lee et al. (2026)]]).
 

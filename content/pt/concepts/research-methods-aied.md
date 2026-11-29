@@ -1,7 +1,7 @@
 ---
 title: Métodos de pesquisa em AIED
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T12:00:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -46,6 +50,8 @@ connected_articles: [ai-methodologies-science-education-research-2026, access-no
 A tensão central na pesquisa em AIED é que os desenhos mais fortes para inferência causal — os experimentos randomizados — são frequentemente os mais difíceis de conduzir com ferramentas de IA autênticas em salas de aula reais, enquanto os contextos mais autênticos (implantações em campo, estudos de caso, análises de dados de registro) oferecem controle causal mais fraco. Nenhum método único resolve isso; o campo avança triangulando entre métodos, e sendo explícito sobre que tipo de afirmação cada desenho consegue sustentar. Todo método também carrega limitações transversais — generalizabilidade, validade de mensuração, o ritmo acelerado da mudança em IA, reprodutibilidade e uso fraco de teoria — que os leitores precisam pesar; veja [[limitations-in-aied-research|limitações]].
 
 O assunto da página é o método, e não os achados. As [[learning-sciences|ciências da aprendizagem]] são o campo substantivo que esses métodos servem: onde esta página cobre como um estudo deveria ser desenhado, mensurado e relatado, aquela página cobre o que o campo estabeleceu sobre como as pessoas aprendem e como os ambientes de aprendizagem deveriam ser desenhados, e ela trata os métodos baseados em design e de métodos mistos como as abordagens características das ciências da aprendizagem, e não como duas opções entre muitas.
+
+Uma segunda questão de enquadramento é o nível de análise. [[learning-environments-as-systems|Ambientes de aprendizagem como sistemas]] argumenta que o nível que um estudo mede — estudante, curso, instituição, política — é uma decisão teórica com consequências, porque efeitos introduzidos em um nível se propagam para os outros; um desenho que mede apenas o nível de introdução pode perder o mecanismo por completo.
 
 Adjacente a esta página está a [[ai-assisted-educational-research|Investigação Educacional Assistida por IA]], que cobre a IA como instrumento do próprio trabalho do campo: busca de literatura, triagem, automação de revisão, codificação qualitativa, análise e escrita. Seu escopo inclui pesquisa de praticantes, como a scholarship do ensino e da aprendizagem, e ela permanece distinta dos desenhos que esta página descreve.
 
@@ -80,11 +86,13 @@ O próprio instrumento merece escrutínio separado. O que um questionário, uma 
 
 ### Métodos qualitativos
 
-Entrevistas, grupos focais e análise temática produzem relatos ricos e contextuais de como estudantes e professores vivenciam as ferramentas de IA, os significados que lhes atribuem, e as tensões e danos que as medidas padronizadas deixam passar. A [[hazra-safetutors-pedagogical-safety-2026|pesquisa sobre segurança de tutores de IA]] e [[ai-changing-teaching-workflows|como a IA muda os fluxos de trabalho docentes]] dependem fortemente de evidência qualitativa. Veja a página de conceito dedicada à [[qualitative-research|pesquisa qualitativa]] para o tratamento completo das abordagens qualitativas — análise temática, teoria fundamentada, fenomenologia/fenomenografia, análise de discurso, observações e etnografia, estudos de caso, e entrevistas/grupos focais —, cada uma com exemplares da base de conhecimento.
+Entrevistas, grupos focais e análise temática produzem relatos ricos e contextuais de como estudantes e professores vivenciam as ferramentas de IA, os significados que lhes atribuem, e as tensões e danos que as medidas padronizadas deixam passar. A [[hazra-safetutors-pedagogical-safety-2026|pesquisa sobre segurança de tutores de IA]] e [[ai-changing-teaching-workflows|como a IA muda os fluxos de trabalho docentes]] dependem fortemente de evidência qualitativa. Veja a página de conceito dedicada à [[qualitative-research|pesquisa qualitativa]] para o tratamento completo das abordagens qualitativas — análise temática, teoria fundamentada, fenomenologia/fenomenografia, análise de discurso, observações e etnografia, estudos de caso, e entrevistas/grupos focais —, cada uma com [[rubrics|exemplares]] da base de conhecimento.
 
 - **Forças:** profunda percepção ecológica e conceitual; traz à superfície fenômenos, riscos e mecanismos inesperados; essencial para construção de teoria e para estudar construtos contestados como confiança, [[agency|autonomia]] e autoria.
 - **Limitações:** generalizabilidade limitada; interpretativa e dependente do pesquisador; amostras pequenas; apoio mais fraco a afirmações causais; achados difíceis de sintetizar entre estudos.
 - **Exemplares:** [[hazra-safetutors-pedagogical-safety-2026|Hazra (2026)]], [[ai-changing-teaching-workflows|Ler (2026)]], [[scaffolding-critical-engagement-genai-minority-students|Wang and Bian (2026)]].
+
+A mesma tradição pode ser estendida por todo um curso. Em um estudo qualitativo experiencial, [[nouri-ai-research-methodology-students-2026|Nouri, Panahi e Ghalavand (2026)]] coletaram 138 Formulários de Registro de Experiência de 14 estudantes de Biblioteconomia e Ciência da Informação Médica ao longo de um curso de métodos de pesquisa de 17 semanas, e então aplicaram análise temática sobre os registros repetidos e vinculados aos participantes. Os estudantes descreveram a IA como uma companheira de pesquisa de apoio que reduzia a incerteza e ajudava a iniciar propostas, ao mesmo tempo que relatavam referências fabricadas, raciocínio independente reduzido e incerteza sobre se o uso permitido contava como apoio à aprendizagem ou como trapaça. Os autores leem isso como um mediador cognitivo que introduz tensão epistemológica e ética, e argumentam que a educação em metodologia de pesquisa precisa de orientação explícita de letramento crítico em IA, e não apenas de acesso a ferramentas.
 
 ### Desenhos de métodos mistos
 

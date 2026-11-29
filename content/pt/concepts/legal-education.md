@@ -1,7 +1,7 @@
 ---
 title: "Educação jurídica"
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-11-08T12:02:41-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,10 +15,14 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-07T13:45:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -62,7 +66,7 @@ A evidência experimental começa a chegar: [[xie-genai-mystery-game-legal-educa
 
 ## O que a evidência de política mostra
 
-Gutowski e Hurley avaliam políticas em cinco dimensões com rubricas de 0–5: **proibitividade**, **permissividade**, **integração educacional**, **transparência e responsabilização** e **profundidade**. Seu levantamento concluiu que a maioria das faculdades de direito adotou posturas geralmente proibitivas, frequentemente explicadas como comprar tempo para estudar a tecnologia, enquanto quase todas as políticas reservavam discricionariedade a instrutores individuais. As classificações de permissividade e proibitividade correlacionaram-se inversamente, como esperado, e os autores relatam que não há uma única abordagem aceita: as políticas vão de governança abrangente a nenhuma política declarada.
+Gutowski e Hurley avaliam políticas em cinco dimensões com [[rubrics|rubricas]] de 0–5: **proibitividade**, **permissividade**, **integração educacional**, **transparência e responsabilização** e **profundidade**. Seu levantamento concluiu que a maioria das faculdades de direito adotou posturas geralmente proibitivas, frequentemente explicadas como comprar tempo para estudar a tecnologia, enquanto quase todas as políticas reservavam discricionariedade a instrutores individuais. As classificações de permissividade e proibitividade correlacionaram-se inversamente, como esperado, e os autores relatam que não há uma única abordagem aceita: as políticas vão de governança abrangente a nenhuma política declarada.
 
 Eles também documentam quão fina é a evidência do setor. O levantamento da ABA de 2024 sobre IA e educação jurídica obteve respostas de apenas 29 escolas, cerca de 15% das faculdades de direito aprovadas pela ABA, de modo que dificilmente pode ser tratado como representativo; e um levantamento da LexisNexis com 800 estudantes de direito concluiu que apenas 9% relatavam uso atual de IA generativa em seus estudos, com 25% planejando adotá-la. Os autores leem o baixo uso relatado parcialmente como resposta a regras pouco claras, já que clareza reduz o medo de infringi-las.
 

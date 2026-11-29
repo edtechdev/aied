@@ -10,11 +10,15 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -32,6 +36,7 @@ connected_articles: [ai-changing-teaching-workflows, ai-emotional-alerts-teacher
 connected_videos: [redefining-educator-roles]
 connected_podcasts: [teacher-role-curator-of-learning]
 ---
+
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
 > **Giảng dạy** - cách AI định hình lại công việc, bản sắc và quyền chủ động của nhà giáo dục. Với hơn 50 bài viết xem xét chiều kích này, cơ sở kiến thức ghi nhận một sự chuyển đổi nền tảng: từ chỗ là nguồn tri thức duy nhất sang chỗ là người điều phối các môi trường học tập người-AI. Trang này vượt ra ngoài việc mô tả sự chuyển dịch đó - nó trình bày chi tiết điều giáo viên thực sự *làm* khác đi, cách họ có thể thích ứng thực hành của mình, và cách họ kết nối với [[learning-design|thiết kế học tập]], [[ai-literacy|năng lực AI]] và [[academic-integrity|liêm chính học thuật]].
@@ -114,6 +119,8 @@ Những vai trò này kết nối công việc của giáo viên với [[distrib
 - **Các quyết định có AI hỗ trợ tập trung ở nơi có dữ liệu hành vi.** [[ai-supported-lecturer-decision-making-2026|Köroğlu và cộng sự (2026)]] xem xét 27 nghiên cứu thực nghiệm (2016-2025) và xác định tám kiểu quyết định của giảng viên, phát hiện hỗ trợ AI tập trung vào các quyết định giảng dạy, [[feedback|phản hồi]] và [[assessment|đánh giá]] trong khi các quyết định về chương trình, môi trường học tập, cảm xúc, đạo đức và hành chính hiếm khi được hỗ trợ. Bảng điều khiển [[learning-analytics|phân tích dữ liệu học tập]] là hệ thống phổ biến nhất, xử lý văn bản và dữ liệu nhật ký thành các chỉ báo hành vi về hiệu suất và sự tham gia; dữ liệu [[multimodal|đa phương thức]] và dựa trên tương tác, các hệ thống tác tử, và các kết quả nhận thức, siêu nhận thức, [[motivation|động lực]] và cảm xúc đều tương đối hiếm trong tập tài liệu được xem xét. Cách đọc thực tiễn cho giảng viên là không gian quyết định mà một công cụ AI mở ra bị giới hạn bởi dữ liệu nó hiển thị, nên việc chọn công cụ cũng là một lựa chọn về việc những quyết định giảng dạy nào đang được cấp nguồn lực.
 
 - **Người chuyển dịch quản trị thành các điều kiện lớp học.** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez, Reyes Ortiz và Torrez Meruvia (2026)]] tổng hợp 137 nguồn thành một vai trò *lãnh đạo triết học* với ba giai đoạn: phán đoán đạo đức trước khi dùng, hướng dẫn sư phạm trong khi dùng, và chuyển dịch chính sách. Ở đây giáo viên chuyển hướng dẫn siêu quốc gia — quyền riêng tư, minh bạch, trách nhiệm giải trình — thành các điều kiện prompt, điều kiện đánh giá và những lần từ chối mà sinh viên có thể thấy được thực thi. Ví dụ minh họa của tổng quan giữ thông tin định danh cá nhân ra khỏi prompt và làm cho việc nêu gương trở nên tường minh thay vì chỉ tuyên bố. Vai trò này được lập luận chứ không được đo: tổng quan không báo cáo phép thử nào về việc lãnh đạo triết học có thay đổi thực hành hay không.
+
+Sự thay thế bị mọi nhóm được hỏi bác bỏ, và phần được coi là có thể ủy thác thì hẹp. Trên 20 người tham gia gồm nhà giáo dục, sinh viên và nhà phát triển giáo dục, công nghệ được định khung như sự hỗ trợ chứ không phải sự thay thế: phần duy nhất của vai trò mà người tham gia sẵn sàng trao đi là việc truyền đạt thông tin, trong khi phán đoán, chẩn đoán và trách nhiệm giải trình được mô tả là đang mở rộng chứ không thu hẹp ([[krebs-educator-roles-higher-education-interviews-2026|Krebs và cộng sự (2026)]]). Căng thẳng trong cách lý giải đó nằm ngay bên trong nó: chính những người tham gia ấy mô tả vai trò đang lớn lên và ngày càng khó giới hạn, điều không khớp với câu chuyện thay thế lẫn câu chuyện tăng cường đơn giản.
 
 ## Giảng viên nên thích ứng thực hành giảng dạy của mình với AI như thế nào
 

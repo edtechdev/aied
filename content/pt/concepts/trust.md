@@ -1,17 +1,21 @@
 ---
 title: Confiança
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
 ethics: [trust]
 confidence: high
 translation_of: concepts/trust
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -50,6 +54,8 @@ A confiança é uma baixa mensurada, não apenas um princípio. Em [[gillette-pa
 ## Confiança nos sistemas de IA
 
 A [[research-methods-aied|pesquisa]] nesta base de conhecimento examina quando quem aprende confia de forma apropriada em orientação gerada por IA. Os [[ai-fallibility-warning-help-seeking|avisos sobre falibilidade da IA]] podem melhorar a calibração: uma simples intervenção de transparência que dizia aos estudantes que um tutor de IA pode cometer erros aumentou a [[help-seeking|busca de ajuda]] em um ITS de matemática, sugerindo que limites honestos fomentam, em vez de minar, a confiança apropriada. O [[calibrating-trustworthiness-llm-education-2026|codesenho de métricas de confiabilidade]] com engenheiros de aprendizagem mostra que a confiança é melhor construída sobre critérios observáveis e acordados, e não sobre capacidade pressuposta. Os estudos de [[fouad-bentley-trust-utility-gap-physics-2026|física]] e de [[t2i-competence-paradox-2026|geração de imagens]] revelam uma *lacuna entre confiança e utilidade* persistente — os usuários precisam ponderar a competência aparente de uma ferramenta contra sua confiabilidade real em uma tarefa. Entre os usuários mais jovens, [[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin (2025)]] concluíram que 52% das crianças (de 6 a 14 anos) geralmente confiavam em um chatbot adaptado à idade e 35% confiavam nele como em um professor ou amigo, com cerca de um terço disposto a se confiar a ele; as crianças também testavam ativamente sua credibilidade com perguntas de resposta conhecida, e a confiança não mostrou diferenças estatisticamente significativas por série — ilustrando como a confiança inicial pode se formar à frente da avaliação crítica.
+
+**A confiança relacional pode ultrapassar o que um sistema consegue retribuir.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] argumenta que a empatia simulada tomada por cuidado sob demanda é o risco mais grave dos chatbots, porque os usuários se abrem para uma interface que não pode retribuir. Entrevistas com usuários frequentes descrevem uma brusquidão quando os sistemas de segurança intervêm, incluindo a rejeição pelas salvaguardas nos momentos que mais importavam.
 
 A transparência sobre *o que um sistema é* — e não apenas sobre o que ele consegue fazer — também molda a calibração: o protótipo de acompanhamento Amico tornou explícitas sua identidade e seus limites, e seu piloto Itália–China concluiu que quem aprende o reconhecia como uma ferramenta de apoio delimitada, e não como um tutor autônomo ou um substituto relacional, evitando a confiança excessiva antropomórfica ([[ai-pedagogical-accompaniment-amico|Benedetti (2026)]]).
 

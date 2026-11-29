@@ -5,10 +5,14 @@ technology: [ai-technologies, generative-ai, learning-analytics, machine-learnin
 confidence: medium
 created: "2026-10-14T22:15:00-04:00"
 translation_of: concepts/machine-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -19,7 +23,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, intelligent-tutoring, adaptive-learning, personalized-learning, reinforcement-learning, generative-ai, llm]
 connected_articles: [at-risk-students-ml-prediction, trace-course-grade-prediction-2026, precision-education-student-digital-twins-2026, sc2r-counterfactual-recourse-educational-2026, interactive-online-learning-ai-2025, adaptive-scaffolding-cognitive-engagement-its, pedagogical-safety-rl, automated-online-exam-proctoring-decade-review-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, bird-multimodal-educational-literature-2026, razavi-powers-item-difficulty-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, culturally-aware-student-stress-chatbot-2026, synthetic-educational-data-structural-fidelity-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 
 ---
 
@@ -48,7 +52,7 @@ Makine öğrenme, eğitimsel izleri eyleme dönüştürülebilir zekaya dönüş
 
 [[knowledge-tracing|Bilgi i̇zleme]] tarafında, [[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh ve ark. (2026)]], tekrarlayan bir modelin bir [[curriculum-design|müfredat]]ın kendi yapısına göre ayarlanabileceğini gösterir: OKT modeli, Sonuç-Tabanlı-Eğitim ders sonuçlarını bilgi kavramı olarak ele alır, uzman doğrulamalı OBE yakınlık eşlemelerini (ders ile program sonuçları arasındaki ilişkiler) çapraz sonuç etkisi için Bellek Artırılmış Bir Sinir Ağıyla çiftler ve GRU omurgasını alan-uyarlamalı BERT gömmeleriyle eşleştirerek canlı mühendislik programı verisinde yüzde 89,81 AUC’ye ulaşır ve DKT, DKVMN, EKT ile SimpleKT’yi geçer.
 
-**Tablosayısal sayısal yanıtlardan tanı koyma.** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin ve ark. (2026)]], YZ’nin uzun süre kapalı kaldığı bir alanda öğretmenliğin *tanı koyma* tarafını çözen gradyan artırılmış ağaçları gösterir: Mühendislik Ekonomisi Hesaplanmış Formül Soruları’nda, öğrencilerin elle yazılmış çözümlerinin yapılandırılmış dijital veriden yoksun olduğu durumda, gönderilen ara ve nihai sayısal yanıtları öğretmen rubriği hata etiketlerine eşlemek için soru başına özel bir [[intelligent-tutoring|XGBoost]] çok etiketli omurga eğitirler (ortalama kesinlik 0,81, duyarlılık 0,79, doğruluk 0,65). SMOTE gibi enterpolasyon yöntemlerinden daha iyi, tablosayısal çözümlerin mantıksal bağımlılıklarını koruyan rastgele maskelemeli veri çoğaltma — girdi özniteliklerini değişen olasılıklarla "NaN"a maskelemek — tanı koymayı önemli ölçüde iyileştirir ve ara yanıtları dâhil etmek en çok yardımcı olan şeydir. Bu, üretken yöntemlerin eğitim verisinden yoksun olduğu yerlerde ağaç tabanlı modeller artı yapı-duyarlı çoğaltmanın öğretmen geri bildirimini önyükleyebileceğinin kanıtıdır.
+**Tablosayısal sayısal yanıtlardan tanı koyma.** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin ve ark. (2026)]], YZ’nin uzun süre kapalı kaldığı bir alanda öğretmenliğin *tanı koyma* tarafını çözen gradyan artırılmış ağaçları gösterir: Mühendislik Ekonomisi Hesaplanmış Formül Soruları’nda, öğrencilerin elle yazılmış çözümlerinin yapılandırılmış dijital veriden yoksun olduğu durumda, gönderilen ara ve nihai sayısal yanıtları öğretmen [[rubrics|rubriği]] hata etiketlerine eşlemek için soru başına özel bir [[intelligent-tutoring|XGBoost]] çok etiketli omurga eğitirler (ortalama kesinlik 0,81, duyarlılık 0,79, doğruluk 0,65). SMOTE gibi enterpolasyon yöntemlerinden daha iyi, tablosayısal çözümlerin mantıksal bağımlılıklarını koruyan rastgele maskelemeli veri çoğaltma — girdi özniteliklerini değişen olasılıklarla "NaN"a maskelemek — tanı koymayı önemli ölçüde iyileştirir ve ara yanıtları dâhil etmek en çok yardımcı olan şeydir. Bu, üretken yöntemlerin eğitim verisinden yoksun olduğu yerlerde ağaç tabanlı modeller artı yapı-duyarlı çoğaltmanın öğretmen geri bildirimini önyükleyebileceğinin kanıtıdır.
 
 [[reinforcement-learning|PÖ]] alt kümesinin alan düzeyi görünümünü, 89 PÖ-eğitim çalışmasının [[riedmann-reinforcement-learning-education-review-2026|Riedmann, Schaper & Lugrin (2025) sistematik derlemesi]] sağlar: PÖ’nün uyarlamalı öğretim ve iskeleleme politikalarını indüklemek için başlıca bir MK kökeni olduğunu doğrular, ancak klasik (Q-öğrenme) yöntemlerin Derin PÖ’den daha tutarlı biçimde etkili olduğunu bulur (yüzde 61’e karşı yüzde 36 önemli üstünlük) ve çalışmaların yarısından fazlasının hiç istatistiksel test yapmadığını belirtir — aşağıdaki doğrulama kaygılarını yansıtan bir [[research-methods-aied|yöntemsel]] uyarı.
 

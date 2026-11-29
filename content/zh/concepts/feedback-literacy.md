@@ -1,7 +1,7 @@
 ---
 title: 反馈素养
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -10,10 +10,14 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -70,8 +74,10 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 - **同伴反馈与反馈素养：** [[irwin-muller-efl-peer-feedback-literacy|Irwin 与 Muller（2025）]] 把 GenAI 置于 EFL 同伴反馈之内以训练反馈素养，并实现口语课上的采纳，而 [[scaffolding-srl-feedback-genai-human-peers|脚手架研究]] 比较 GenAI 与人类同伴在培育自我调节式反馈上的效果。
 - **反馈被存为持久、可咨询的数据。** 把 ChatGPT 与 [[eportfolio|电子档案袋]] 配对，同时提升了口语表现与反馈素养（后者 partial η² = 0.218），因为学生把来自教师、同伴与 AI 的归档反馈当作需要调和的数据，而非一次性的纠正（[[sutama-chatgpt-eportfolio-speaking-2026|Laksana 等人（2026）]]）。
 - **学习分析与 GenAI [[visualization|仪表板]] 中的反馈素养：** [[jin-genai-learning-analytics-feedback-literacy|Jin 等人（2025）]] 从反馈素养的视角审视学生如何感知 GenAI 驱动的 [[learning-analytics|学习分析]] 反馈。
-- **反馈素养作为 AI 素养与 [[assessment|评估]] 设计的目标：** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond 与 Nicholls（2025）]] 采用一种重过程胜于产物的评估，让学生按评分标准批评 ChatGPT 的输出，同时建立反馈、心理与 AI 三种素养；[[learner-centered-feedback-ai|以学习者为中心的 AI 反馈]] 与 [[care-full-feedback-genai|关怀式反馈设计]] 把反馈质量与学习者投入的能力相连。
+- **反馈素养作为 AI 素养与 [[assessment|评估]] 设计的目标：** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond 与 Nicholls（2025）]] 采用一种重过程胜于产物的评估，让学生按[[rubrics|量规]]批评 ChatGPT 的输出，同时建立反馈、心理与 AI 三种素养；[[learner-centered-feedback-ai|以学习者为中心的 AI 反馈]] 与 [[care-full-feedback-genai|关怀式反馈设计]] 把反馈质量与学习者投入的能力相连。
 - **反馈素养可以被教授，而 AI 可以提供练习材料。** 一份概念指南让教师生成一个分级的 AI 作业样本谱系：满足全部、部分和零项标准，然后带领学生经历示范批评、有引导的课堂分析与独立评价（[[ai-feedback-literacy-assessment-as-learning-2026|Pennington 与 Hock（2026）]]）。
+
+- **反馈素养是 AI 反馈通往自我调节的路径。** 在一项对 520 名中国本科生的两波研究中，[[yuan-genai-feedback-writing-self-regulation-2026|Yuan（2026）]]发现，反馈素养承载了生成式 AI 反馈使用与后续写作自我调节之间关联的 32.4%，而经由降低写作焦虑的路径为 9.1%。
 
 ## 为什么反馈素养对教育中的 AI 重要
 

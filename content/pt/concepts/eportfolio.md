@@ -1,7 +1,7 @@
 ---
 title: E-portfólio
 created: "2026-08-20T09:00:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -10,10 +10,14 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -50,7 +54,7 @@ A pesquisa da base de conhecimento mostra que os e-portfólios estão cada vez m
 - **ChatGPT + e-portfólio para a [[language-learning|aprendizagem de línguas]].** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]] combinam o ChatGPT com a avaliação por e-portfólio (modelo CEA) para a oralidade em EFL: a MANOVA mostrou ganhos significativos no desempenho oral (F(1)=48,554, p<.001) e no [[feedback-literacy|letramento em feedback]] (F(1)=16,135, p<.001), com os e-portfólios apoiando tanto a habilidade oral quanto as [[metacognition|capacidades metacognitivas]] de usar o feedback com eficácia.
 - **Os portfólios como estratégia de avaliação da era da IA.** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment (2026)]] defende migrar do teste único para a **avaliação contínua incorporada usando portfólios** e abordagens baseadas em competências. [[pbl-structural-conditions-ai-2026|Rowe (2026)]] nomeia os portfólios (com orais e prática observada) como respostas parciais ao problema aberto da avaliação em escala quando o artefato como proxy se quebrou.
 - **Os portfólios como traços de aprendizagem avaliáveis.** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]] usam **portfólios de aprendizagem pessoais** como mecanismo do framework LEARN — traços de aprendizagem avaliáveis (portfólios, divulgação de uso de IA) que tornam transparente e auditável a dependência da IA.
-- **Portfólios simbióticos para estudantes híbridos.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] propõe um **Portfólio Simbiótico** para o estudante pós-humano/híbrido, avaliado por uma rubrica de cinco critérios (Diálogo Generativo, Auditoria Epistêmica, Reflexão Crítica, etc.) — um modelo explícito para avaliar o trabalho colaborativo humano+IA.
+- **Portfólios simbióticos para estudantes híbridos.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] propõe um **Portfólio Simbiótico** para o estudante pós-humano/híbrido, avaliado por uma [[rubrics|rubrica]] de cinco critérios (Diálogo Generativo, Auditoria Epistêmica, Reflexão Crítica, etc.) — um modelo explícito para avaliar o trabalho colaborativo humano+IA.
 
 ## Por que os e-portfólios importam para a integração da IA
 

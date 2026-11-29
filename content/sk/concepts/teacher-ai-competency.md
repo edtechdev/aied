@@ -12,11 +12,15 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: "concepts/teacher-ai-competency"
-source_updated: "2026-11-29T02:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -162,6 +166,8 @@ Tréning bez času v rozvrhu sa k študentom nedostane. Štvorštátny prehľad 
 Psychometrická štúdia vyvinula Škálu AI gramotnosti učiteľov (TAILS) na meranie AI gramotnosti v rámci [[teacher-education|vzdelávania učiteľov jazykov]], pričom operacionalizovala šesť dimenzií rámca ED-AI. Nástroj rieši medzeru v hodnoteniach písaných pre študentov alebo všeobecných používateľov, a nie pre učiteľov.
 
 Krajina nástrojov bola odvtedy preskúmaná. [[assessing-teachers-ai-literacy-measurement-tools-2026|Systematický prehľad nástrojov na meranie AI gramotnosti učiteľov Zainala, Mohd Matore a Maata z roku 2026]] porovnáva, čo dostupné škály skutočne merajú a kde sa rozchádzajú, čo je prvá vec na prečítanie pred prijatím niektorej z nich.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi a Wang (2026)]] vytvorili GAIRS-T, aby pokryli to, čo tieto nástroje vynechávajú: rozdelenie úloh medzi človekom a AI a kritickú agentúru, dve dimenzie, ktoré opisujú, čo učiteľ deleguje a čo kontroluje. Na 284 čínskych učiteľoch K-12 šesťfaktorový model dobre sedel (CFI = 0,985, RMSEA = 0,044).
 
 Dôkazy, že program dokáže pohnúť kompetenciou, sú redšie než literatúra o nástrojoch. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] referuje o kváziexperimente v šiestich uzbeckých inštitúciách, v ktorom podiel budúcich učiteľov na vysokej úrovni stúpol z 13,9% na 47,9%, ale výsledok zostal ako agregované početnosti a každého študenta hodnotil jeho vlastný inštruktor.
 

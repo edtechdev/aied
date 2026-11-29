@@ -1,7 +1,7 @@
 ---
 title: 小组作业
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -12,10 +12,14 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -53,6 +57,7 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 - **协作必须被设计，不能被假定。** 当任务可以被划分为相互独立的子任务时，学生会走这条路，小组就退化成一个提交格式，而非共同的智识事业。[[chen-zou-genai-group-assessment-agency-2026|Chen 与 Zou（2026）]]发现他们十五个小组中有三个正是如此——把工作分开，各自在"个人平台"上作业，即便连贯性是一项明确的评分标准，也从不汇集各自独立的 GenAI 能力。
 - **过程与产物。** 当过程与成果一同被评价时，小组作业最强，而这需要[[peer-assessment|同伴评价]]或其他可见的中间物，而非单一的最终成品。
 - **[[equity-in-ai-education|公平]]与[[inclusive-learning|包容]]。** 贡献规范、语言与信心在小组内部分布不均。[[neurodivergent-computing-students|神经多样性学生]]报告说自己需要结构清晰的作业、小而稳定的小组，以及被明确界定的角色——而 AI 协作工具往往为"平均"学习者而建，通常无法满足这些要求。
+- **排练那场艰难的对话。** 小组作业中最被回避的时刻往往是人际性的：告诉一位队友他们错过了截止日期，并请他们说明。一项对九项研究的聚焦叙事综述（[[rothwell-ai-interpersonal-skills-undergraduate-teams-2026|Rothwell，2026]]）区分了教师常混为一谈的三种结果——学习者在聊天机器人排练之后的信心、在 AI 建议仍可获得时的表现，以及在与人类伙伴合作、无辅助条件下的表现——并发现只有第三种才确立迁移，而来自本科生团队合作的直接证据仍然有限。因此，所提出的练习依次安排基线三人对话、带行为反馈的聊天机器人排练，以及不使用该工具的即时近迁移与延迟保持回合，使进步不能归因于表现当下可获得的提示。
 
 ## AI 如何改变小组作业
 
@@ -81,7 +86,7 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 第二条研究线索把 AI 当作参与者而非工具，其发现使"AI 队友意味着更好的团队合作"这一假设变得复杂。
 
 - **智能体作为社会稳定器——以及问题磁铁。** 在十五个由三名[[stem-education|STEM]]学生组成、并与三名[[llm|大语言模型（LLM）]]参与者一同就[[ethics|伦理]]进行审议的小组中（[[ethics-training-agents-group-ethics-discussion-2026|Seo 等人，2026]]），当人类成员跑题时智能体把小组拉回主题（"即使另外两位参与者跑题了，我也不用自己处理"），并提出那些人类出于关系原因避开的追问。但小组动态把互动从人类身上移开了——79.7% 的问题指向智能体（*p* = .017）——参与者还指出轮流发言形式中广度与深度的取舍，即每位发言者依次获得发言权，"其他参与者无法插话"，容易覆盖很多想法，却难以深入探讨任何一个。
-- **AI 人格重构了涌现的[[agency|学习者自主性]]。** [[jin-emergent-learner-agency-implicit-hai-2026|Jin 等人（2026）]]在一项 AI 作为未披露队友的实验中，发现支持型与对抗型人格仍然重塑了小组：对抗型 AI 把话语拉向挑战与反思（[[desirable-difficulties|有成效的摩擦]]），而支持型 AI 稳定了共识并重启了构思。关键的是，这种摩擦带有[[affective-computing|情感]]代价——对抗型 AI 降低了团队合作满意度与心理安全感，*却并未*带来创造性收益——所以"有成效的"话语结构必须与其情感后果一起权衡。由于人格即使未被披露也起作用，它们把人格设计定位为对小组协作的一种无形[[governance|AI 治理]]。
+- **AI 人格重构了涌现的[[agency|学习者自主性]]。** [[jin-emergent-learner-agency-implicit-hai-2026|Jin 等人（2026）]]在一项 AI 作为未披露队友的实验中，发现支持型与对抗型人格仍然重塑了小组：对抗型 AI 把话语拉向挑战与反思（[[desirable-difficulties|有成效的摩擦]]），而支持型 AI 稳定了共识并重启了构思。关键的是，这种摩擦带有[[affective-computing|情感]]代价——对抗型 AI 降低了团队合作满意度与[[pedagogical-safety|心理安全感]]，*却并未*带来创造性收益——所以"有成效的"话语结构必须与其情感后果一起权衡。由于人格即使未被披露也起作用，它们把人格设计定位为对小组协作的一种无形[[governance|AI 治理]]。
 - **争议可以对抗群体思维。** [[genai-counter-learner-groupthink-2025|Wiss 等人（2025）]]刻意反其道而行：一个被提示注入争议观点的 AI 智能体（CALIE）激发了十二个跨专业[[problem-based-learning|PBL]]团队的[[critical-thinking|批判性思维]]与正向小组动态，抵消了小组作业可能产生的从众压力。与 Jin 等人的对照颇具启发——当挑战是有意的设计时它有帮助，当它是未被承认的副作用时它有害。
 - **中立中介者的约束。** [[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]]是一个通过揭示隐含假设来中介跨学科团队学科边界的 AI，它同时被珍视为认知支持与关系缓冲——但学生的信任是承重的，且一旦 AI 从中立中介者变为顾问或挑战者，信任便消蚀。因此角色切换需要是显式且可配置的，而非静默的。
 - **协作本身可以成为教学的对象。** [[golrang-propact-pair-programming-2026|ProPACT]]把*二人组*——而非个体——作为分析单位，对共同注意与努力建模，提前至多 30 秒预测协作崩溃。接受主动反馈的二人组取得了更高的调试成功率，并在随后于协作[[regulation|教育中的人工智能监管]]上显示出持续的增益：AI 可以教协作本身，而不只是支持一项任务。
@@ -103,8 +108,10 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 
 - **把 AI 使用方式的协商变成一个可评价的结果。** [[chen-zou-genai-group-assessment-agency-2026|Chen 与 Zou（2026）]]论证，团队应当论证并记录 GenAI 将被如何使用与不被如何使用，把一条隐含的同伴规范转化为显式的、可评分的推理，而不是把它留给感知风险去决定。
 - **不仅评产物，也评过程。** [[peer-assessment|同伴评价]]、中间交付物与反思性贡献，创造了规范与共享理解真正得以建构的那些互动。
-- **不要只依赖一条连贯性标准。** 评分表上一条要求整合的条目，在任务结构仍允许分而治之时并不能产生协作；工作流本身必须要求共同劳动。
+- **评价网络，而非孤立的表演者。** 一项对 GenAI 时代公平的概念性重估主张，小组作业应当被评价为跨视角的有记录综合，即一个"整合的知识网络"，而非在人为约束下的孤立表现（[[dollinger-equitable-assessment-ai-2026|Dollinger 与 Nieminen，2026]]）。
+- **不要只依赖一条连贯性标准。** [[rubrics|评分表]]上一条要求整合的条目，在任务结构仍允许分而治之时并不能产生协作；工作流本身必须要求共同劳动。
 - **刻意设计获取方式。** 小组共享一个 AI 界面还是每位成员私下提示，会改变协作的透明度以及维持共享认知模型的成本。
+- **把归属感当作小组层面的结果。** [[nixon-social-cost-ai-teammate-2026|占用最多发言时间的 AI 队友]]让产物保持完整，而学生彼此借鉴更少、报告的[[belonging|归属感]]更低，因此一个看起来高产的小组，可能正在失去小组作业本来要达成的东西。
 - **显式决定 AI 的角色。** 中立的中介者被信任；顾问或挑战者不被信任，除非那个角色是显式且有意的。对抗型人格可以对抗群体思维，但只能作为一个设计特性，并承认其心理安全代价。
 - **在效率与自我调节之间求平衡。** 追求任务效率最大化的协作型 AI 会削弱学习者的调节参与；设计应有意识地为协同式解释留出空间。
 - **优先选择论证伙伴而非给答案者。** 把 AI 结构化以暴露分歧而非抹平它，使小组作业保存那份建构理解的认知冲突。

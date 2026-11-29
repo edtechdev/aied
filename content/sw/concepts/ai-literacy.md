@@ -1,7 +1,7 @@
 ---
 title: Ujuzi wa AI
 created: "2026-10-13T05:12:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
 > **Ujuzi wa AI** — maarifa, ujuzi, na mwelekeo mahususi wa kufikiri yanayohitajika ili kuelewa, kutathmini na kutumia kwa ufanisi teknolojia za [[ai-technologies|teknolojia]] katika miktadha ya elimu. Ujuzi wa AI unajumuisha ufahamu wa msingi wa jinsi AI inavyofanya kazi, uwezo wa vitendo wa kutumia zana za AI, [[ai-ed-evaluation|kutathmini kwa njia mahususi]] matokeo ya AI, na ufahamu wa maadili kuhusu athari za AI kwa jamii.
@@ -99,6 +104,8 @@ Uhakiki wa taaluma unapandisha kiwango hicho zaidi. [[vega-baudrit-genai-univers
 **Seti ya vipimo inategemea ni nani anafundishwa.** [[feng-ai-literacy-psychological-dimensions-2026|Feng na Carolus (2026)]] walichunguza rekodi 2,642 hadi kufikia masudio 58 ya elimu ya shule na kugundua dhana tatu chini ya jina moja: vipimo sita kwa walimu, vinane kwa wanafunzi, na seti inayoelekezwa kwenye maamuzi kwa wasimamizi. Maarifa na ujuzi wa AI, maadili na athari kwa jamii, uwezo wa AI inayozalisha na kipimo cha kisaikolojia vinashirikiwa na wote watatu. Kipimo cha kisaikolojia kinagawanyika katika vipengele vya kiakili — ufahamu wa hoja katika masudio 20, [[metacognition|metaji]] katika 8, utayari wa kiakili katika 7 — na vile visivyo vya kiakili, huku mitazamo ikiwa katika 16, [[self-efficacy|uwezo binafsi]] katika 9, motisha katika 9 na utayari wa kihisia katika 6.
 
 Upatanisho wa hivi karibuni wenye kipengele cha udhibiti unatoa dai hilo la maendeleo mbinu. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang na Zou]] walihoji wanafunzi 421 wa shahada ya kwanza na kugundua kuwa ujuzi wa [[feedback|maoni]] ulibeba 71.98% ya uhusiano kati ya matumizi ya GenAI na ufikiri mahususi unaojitangaza, huku njia ya moja kwa moja ikikosa umuhimu mara tu kipatanishi kilipoingia. Ufikiri wa kutafakari ulidhibiti muundo: katika tafakari ya juu athari ilipita karibu kabisa kupitia [[feedback-literacy|ujuzi wa maoni]], huku katika tafakari ya chini matumizi yalihusiana moja kwa moja na ufikiri mahususi — muundo ambao maelezo ya ujuzi pekee yangeutafsiri vibaya kama faida.
+
+Usawazishaji una lengo la pili: si tu kiwango cha kuamini matokeo, bali kile ambacho ukosefu wa ushahidi unaruhusu. Hukumu kwamba jambo ni jipya — "Sikupata kazi yoyote ya awali inayotoa hoja hii; inaonekana ni jipya" — inaunganisha utafutaji, ulinganisho, na uelekezaji kutokana na kutokugundua, na vitatu hivyo vinaweza kushindwa kwa kujitegemea, hivyo sentensi hiyo hiyo inaweza kuwa imesawazishwa vizuri kuhusu utafutaji na isiyosawazishwa vibaya kuhusu dai ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). Nidhamu wanayoitoa ni usawazishaji wa madai — tafuta zaidi au dai kidogo — jambo ambalo hubadilisha ujuzi wa kutoa ilani kuwa hukumu kuhusu kile ambacho uchunguzi nyuma ya jibu unaweza kuunga mkono.
 
 ## Jinsi ujuzi wa AI unavyozalishwa
 

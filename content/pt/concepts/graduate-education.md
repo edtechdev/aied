@@ -1,17 +1,21 @@
 ---
 title: Educação de pós-graduação
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-19T10:16:37-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: concepts/graduate-education
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-19"
@@ -72,7 +76,7 @@ Os diplomas profissionais concentram a maior parte da evidência de nível de p�
 
 - **Pacientes simulados escalam o acesso, não a habilidade comprovada.** O SOPHIE 2.0 oferece 24 cenários clínicos por meio de um avatar no navegador com um juiz LLM. O juiz alcançou Pearson de 0,759 e ICC de 0,746 contra o consenso humano, e 92% de 59 participantes o acharam envolvente; sem condição de controle, notas crescentes não podem ser atribuídas ao treinamento ([[sophie-clinical-communication-ai-assessment-2026|Hasan, 2026]]).
 
-- **Substituir um facilitador preserva as notas e custa o processo.** Em um curso de farmacologia de quatro semanas, 136 estudantes de medicina do segundo ano em [[problem-based-learning|aprendizagem baseada em problemas]] conduzida por facilitador e por IA melhoraram igualmente em testes de múltipla escolha (p = 0,474). Os grupos conduzidos por facilitador pontuaram mais alto em pensamento crítico, 14,75 contra 13,09 (p < 0,001), e na rubrica de grupo, 26,51 contra 24,74 (p = 0,035) ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao, 2026]]).
+- **Substituir um facilitador preserva as notas e custa o processo.** Em um curso de farmacologia de quatro semanas, 136 estudantes de medicina do segundo ano em [[problem-based-learning|aprendizagem baseada em problemas]] conduzida por facilitador e por IA melhoraram igualmente em testes de múltipla escolha (p = 0,474). Os grupos conduzidos por facilitador pontuaram mais alto em pensamento crítico, 14,75 contra 13,09 (p < 0,001), e na [[rubrics|rubrica]] de grupo, 26,51 contra 24,74 (p = 0,035) ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao, 2026]]).
 
 - **A pesquisa em formação clínica não alcançou a competência.** Uma [[meta-analysis-systematic-review|revisão de escopo]] sobre formação de conselheiros encontrou 14 fontes, todas posteriores a 2023 e dominadas por clientes simulados. Nenhuma mediu competência, nenhuma testou um cenário de crise, e a persona padrão era culturalmente neutra, a menos que o prompt especificasse cultura ([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Rath, 2026]]).
 

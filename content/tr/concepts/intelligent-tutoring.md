@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: Akıllı Özel Öğretim
 created: "2026-10-14T21:36:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -58,6 +62,8 @@ Kanonik planın eğitimciye hiçbir yeri yoktur. Sınıfta konuşlandırılmış
 ## AÖS ile LLM temelli özel öğretim karşılaştırması
 
 [[llm|LLM]]’lerin ortaya çıkışı, özel öğretim alanında verimli bir gerginlik yarattı. Geleneksel Akıllı Özel Öğretim Sistemleri (AÖS), isabet ve şeffaflık sunar — sistem neden belirli bir kararı verdiğini tam olarak bilirsiniz — ancak esneklikten yoksundur. LLM özel öğretmenleri doğal diyalog ve geniş bilgi sunar ancak halüsinasyon görebilir, aşırı iskeleyeleyebilir veya öğrenmeyi tümüyle atlayabilir. Modern [[research-methods-aied|araştırma]], giderek artan biçimde yapılandırılmış AÖS bileşenlerini LLM esnekliğiyle birleştiren **hibrit yaklaşımları** inceler. [[reddig-maclellan-personalized-feedback-llm-2026|Reddig, Arora & MacLellan (2025)]] bunu Apprentice Tutor College Algebra AÖS’inde somut olarak gösterir: GPT-4’e özel öğretmenin arayüz yapısını ve istek metni içindeki Bayesçi [[knowledge-tracing|bilgi i̇zleme]] beceri tahminlerini sağlamak, çarpanlara ayırmada mantık hatası tanısını %40’tan %81’e (ve hata kimliklendirmesini tümüyle %87,8’e) yükseltmiş ve ~%66 hata-hedefli ipucu üretmiştir — bir LLM’yi bir AÖS’nin yapılandırılmış çerçevesine gömmenin üretimi temellendirdiğine, halüsinasyonlu tanıları dizginlediğine ve bağlam-farkında düzeltici geri bildirim sağladığına dair doğrudan kanıt; ipuçlarının yaklaşık üçte biri çok genel, hatalı veya yanıtı ifşa eden kalmış olsa bile.
+
+Koruyucu sınırlar genellikle yanlış birime göre kalibre edilir. [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni ve ark. (2026)]], tur başına ve oturum başına yapılan denetimlerin hepsinin, yeniden numaralandırılmış bir pratik varyantına çözümlü çözümü sızdırdığını gösteriyor; çünkü atanan problemin değerlerinin hiçbiri o varyantta görünmüyor. Bunun yerine yanıtın yazılı çözüm yapısına, öğrenen başına ve oturumlar arası eşleştirme yapmak bu sızıntıyı %86 ve %82 azaltırken dürüst tamamlama %98’de kaldı.
 
 Pedagojiyi modele öğretmek, istek metniyle yönlendirmekten ayrı bir yoldur: LearnLM, pedagojik verileri Gemini’nin [[llm-training-and-fine-tuning|eğitim sonrası sürecine]] karıştırdı; eğitim uzmanları tarafından GPT-4o’ya (%31’le), Claude 3.5 Sonnet’e (%11’le) ve temel Gemini 1.5 Pro’ya (%13’le) göre tercih edildi; ve — sonradan ince ayarlanmak yerine ortak eğitildiği için — kazanımlar gelecekteki temel model sürümlerinde de sürer ([[learnlm-improving-gemini-learning|LearnLM Takımı (2025)]]).
 

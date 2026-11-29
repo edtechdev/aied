@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -103,6 +107,8 @@ To robí zo spolupráce človeka a AI *pedagogický* konštrukt rovnako ako tech
 - **Partnerstvo sa rozširuje na samotný výskumný proces, nielen na učenie študentov** — [[potter-participatory-design-writing-analytics-2026|Potter a spol. (2026)]] nechali GPT-4o navrhnúť kódy a predbežné témy v zabezpečenej platforme RAG, kým traja kľúčoví výskumníci a dvaja externí validátori si zachovali interpretačnú autoritu a konsolidovali štyri finálne témy. Hybridný pracovný postup prerozdelil prácu výskumníkov, namiesto toho aby ju odstránil.
 - **Striedanie rolí je nástrojom spolupráce nezávislým od AI.** [[zhu-ai-pair-programming-secondary-2026|Zhu a spol. (2026)]] zistili, že striedanie rolí odiča a navigátora v párovom programovaní znižovalo kognitívnu záťaž a programátorskú úzkosť bez ohľadu na to, či bola prítomná podpora AI, takže časť prínosu patrí ľudskému páru, a nie nástroju.
 - **Kompetencia ako zodpovedné delegovanie.** [[li-human-ai-professional-competence-2026|Li a Torrisi-Steele (2026)]] predstavujú Profesijnú kompetenciu človeka a AI a na vzorke 560 študentov a 240 fakultných pracovníkov zisťujú, že samotné kognitívne delegovanie ju nepredpovedá (β = −0,041, p = 0,242), zatiaľ čo kognitívne vlastníctvo a expertný úsudok áno; fakulty rovnako oddeľujú delegovateľné vykonávanie od neoddeľovateľného overovania a úsudku.
+
+Jednotka spolupráce sa opisuje aj ako triáda, a nie dyáda. V tomto podaní systém prispieva dialogicky responzívnym obsahom, kým epistemická zodpovednosť zostáva na človeku, a kompetenciou, ktorá ju nesie, je generatívno-evaluačné uvažovanie o treťom prvku, ktorého prínos treba samo vyhodnotiť ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Pomenovaný spôsob zlyhania je recipročné delegovanie, kde úlohu aj navrhuje, aj dokončuje systém a človeku zostáva čítať výsledok.
 
 ## Súvislosti
 

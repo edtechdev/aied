@@ -12,11 +12,15 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -160,6 +164,8 @@ Träning utan schemalagd tid når inte eleverna. iRAISE:s fyralandsgenomgång 20
 En psykometrisk studie utvecklade Teachers' AI Literacy Scale (TAILS) för att mäta AI-kompetens inom [[teacher-education|språklärarutbildning]], genom att operationalisera ED-AI-ramverkets sex dimensioner. Instrumentet bemöter ett gap i bedömningar som är skrivna för elever eller allmänna användare snarare än för lärare.
 
 Instrumentlandskapet har sedan dess granskats. [[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal, Mohd Matore och Maats systematiska översikt 2026 av instrument för att mäta lärares AI-kompetens]] jämför vad de tillgängliga skalorna faktiskt mäter och var de divergerar, vilket är det första man bör läsa innan man antar en.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi och Wang (2026)]] byggde GAIRS-T för att täcka det dessa instrument lämnar utanför: arbetsfördelning mellan människa och AI samt kritisk handlingskraft, de två dimensioner som beskriver vad en lärare delegerar och vad läraren kontrollerar. Med 284 kinesiska K-12-lärare passade sexfaktormodellen väl (CFI = 0,985, RMSEA = 0,044).
 
 Bevisen för att ett program kan flytta kompetens är tunnare än instrumentlitteraturen. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] rapporterar ett kvasi-experiment vid sex uzbekiska institutioner där andelen lärarstudenter på hög nivå steg från 13,9% till 47,9%, men utfallet behölls som aggregerade frekvenser och varje student bedömdes av sin egen lärare.
 

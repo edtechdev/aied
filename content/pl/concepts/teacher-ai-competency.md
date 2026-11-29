@@ -12,11 +12,15 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -155,6 +159,8 @@ Szkolenie bez czasu w planie zajęć nie dociera do uczniów. Przegląd iRAISE z
 Badanie psychometryczne opracowało Skalę Kompetencji w zakresie SI Nauczycieli (TAILS), aby mierzyć kompetencje w zakresie SI swoiście w [[teacher-education|kształceniu nauczycieli języków]], operacjonalizując sześć wymiarów ramy ED-AI. Instrument wypełnia lukę w ocenianiu pisanym dla uczniów lub ogólnych użytkowników, a nie dla nauczycieli.
 
 Krajobraz instrumentów został od tego czasu poddany przeglądowi. [[assessing-teachers-ai-literacy-measurement-tools-2026|Przegląd systematyczny narzędzi pomiaru kompetencji nauczycieli w zakresie SI Zainala, Mohd Matore i Maat z 2026 r.]] ocenił 33 instrumenty opublikowane w latach 2019-2025 i stwierdził metodologiczną monotonię dziedziny: 31 (93,9%) to skale samoopisu postrzeganej pewności siebie, tylko dwa (6,1%) testują wiedzę obiektywnie i żaden nie wykorzystuje zadań opartych na wykonaniu. Spójność wewnętrzna była najsilniejszą domeną jakości (28 z 33 na poziomie A), a sprawiedliwość najsłabszą, przy pięciu instrumentach (15,2%) raportujących niezmienniczość pomiaru lub dowody zróżnicowanego funkcjonowania pozycji. Treść pozostaje też w tyle za technologią, ponieważ 29 instrumentów (87,9%) dotyczy ogólnych koncepcji SI i tylko cztery (12,1%), wszystkie z 2025 r., dotyczą generatywnej SI.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi i Wang (2026)]] zbudowali GAIRS-T, by objąć to, czego te instrumenty nie obejmują: podział zadań człowiek–SI i sprawczość krytyczną, czyli dwa wymiary opisujące, co nauczyciel deleguje, a co sprawdza. Na próbie 284 chińskich nauczycieli [[k-12|K-12]] model sześcioczynnikowy wykazał dobre dopasowanie (CFI = 0,985, RMSEA = 0,044).
 
 Dowody, że program może przesunąć kompetencję, są cieńsze niż literatura o instrumentach. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] opisuje quasi-eksperyment w sześciu uzbeckich instytucjach, w którym udział przyszłych nauczycieli na wysokim poziomie wzrósł z 13,9% do 47,9%, ale wynik pozostał zagregowaną częstością, a każdego studenta oceniał jego własny wykładowca.
 

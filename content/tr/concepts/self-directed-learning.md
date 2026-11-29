@@ -1,7 +1,7 @@
 ---
 title: Öz Yönlendirilmiş Öğrenme
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [matt-pocock-skills]
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -55,6 +59,8 @@ Araştırma kayıtları, üretken YZ–SDL ilişkisinin her iki yönünü de bel
 
 - **Nüfus ölçeğinde yönlendirilmemiş kullanım.** 136 Alman ortaokulunda 4.062 öğrenci arasında, görev tamamlama ve öğrenme odaklı üretken YZ kullanımı bir okul yılı boyunca arttı (d = 0,35 ve 0,33); öğrencilerin yalnızca %5’i araçları hiç kullanmadı; daha düşük önceki başarı altı dersin tamamında daha fazla sonraki kullanımı yordadı, ancak kullanımın hiçbir biçimi sonraki başarıyı yordamadı ([[scherer-self-directed-genai-use-secondary-2026|Scherer ve ark. (2026)]]).
 - **Bilişsel yük devri ve yetki devri.** [[andragogy-cognitive-delegation-genai-2026|Andragogy and cognitive delegation]] ile [[learning-by-chatting-genai-impact|learning by chatting with GenAI]], öğrenenlerin bilişsel işi YZ’ye, SDL’nin gerektirdiği çaba gerektiren işlemeyi atlayarak devredebileceğini incelemektedir — aksi halde özerkliği destekleyen araçlarda bir başarısızlık biçimidir. [[critical-thinking-genai-scaffolding|Scaffolding critical thinking with GenAI]] ve [[test-driven-ai-assisted-learning|test-driven AI-assisted learning]] daha verimli tasarımları modellemektedir.
+
+- **Genel amaçlı araçlar öz yönlendirilmiş çalışma yardımcıları olarak iş görür.** Düşük ve orta gelirli ülkelerde [[medical-education|tıp eğitiminde]] YZ üzerine bir kapsam taramasında, alt ve üst-orta gelirli ortamlardaki öğrenenler ChatGPT, Google Bard ve Perplexity'yi öz yönlendirilmiş öğrenme, vaka senaryosu analizi, madde üretimi, dil görevleri ve eğitsel iletişim için kullandı ([[ma-ai-medical-education-lmic-2026|Ma ve ark. (2026)]]). Düşük gelirli öğrenenler ödevler, sınav hazırlığı ve akademik yazım için Snapchat AI gibi erişilebilir sohbet araçlarına yöneldi.
 
 ## Pratikte SDL–SRL ayrımı
 

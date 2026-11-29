@@ -1,17 +1,21 @@
 ---
 title: 生成式人工智能
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-18T03:15:00-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 technology: [intelligent-tutoring, llm, prompt-engineering, rag]
 ethics: [hallucination-risk]
 confidence: high
 translation_of: concepts/generative-ai
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -45,7 +49,7 @@ connected_articles: [genai-learning-motivation-meta-analysis-2026, typology-gene
 - **依赖平台与语言的教案草稿。**专家对 AI 生成科学教案的[[ai-ed-evaluation|评价]]表明，内容质量既不统一也不中立。[[karaismailoglu-ai-lesson-plans-science-experts-2026|Karaismailoglu、Surmeli 与 Yildirim（2026）]]让十一位[[science-education|科学教育]]专家对照六年级工程设计学习的阶段，对 ChatGPT-4 与一个面向教育的工具（Teacher's Buddy）评分：面向教育的平台在全部八项质量标准上都优于通用平台，但 11 位专家中仍有 7 位认为教案"需经修改才能适用"。两个平台在要求为土耳其梅尔辛本地化时，用英文提示产出的教学上更丰富的内容多于土耳其语提示——一个提示语塑造教学质量的[[digital-divide|数字公平]]问题。
 - **导学与对话：**[[intelligent-tutoring|AI 导学系统]]用生成式人工智能进行对话式教学。[[socratic-method|苏格拉底式对话]]与[[golrang-propact-pair-programming-2026|协作式导学]]把生成能力用于[[pedagogy|教学法]]层面的互动。
 - **模拟患者与病例一致性。**来自 MeduAI-SP 平台的 4.815 条学生—AI 消息的多专家标注语料（[[ai-standardized-patient-scaffolding-medical-2026|Yang 等，2026]]）发现，只有约 0.68% 的 LLM 生成标准化患者回答包含明显的保真度问题，渐进式披露在约 99.3% 的患者消息中被评为临床上适当。这支持了生成式 AI 模拟患者能在结构化 YAML 脚本（qwen-max）下维持病例一致性与依赖询问、不早熟披露的断言，使其成为结果研究的足够稳定环境，而不只是可信性演示——同时系统在学习期间有意扣留诊断与[[summative-assessment|终结性]]评分。
-- **评估：**[[automated-essay-scoring|作文评分]]、[[automated-assessment|自动评分]]与[[formative-assessment|形式性评估]]日益依赖生成式模型。[[benchmark|基准测试]]为开放式工作的这一转变提供了依据：[[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova、Benko 与 Drlik（2025）]]发现，上下文敏感的 GenAI 模型（GPTo1 与人工评分接近完美一致）在对开放式学生回答评分时显著优于早期的句子嵌入方法，后者依赖僵化的参考答案匹配，会误判措辞不同但有效的回答。[[olvet-genai-scoring-open-ended-medical-2026|Olvet 等（2026）]]把它延伸到预临床期的[[medical-education|医学]]教育，GPT-4 对开放式问题的评分与教职员达到实质性到接近完美的一致（加权 kappa 高达 0.94）——但只有在人类经三轮迭代精炼评分标准并留在环路中裁决分歧之后——而最综合、整体标准的问题停留在中等水平（κw = 0.54）。这说明生成式评估的可靠性既取决于人的评分标准工程与错误模式分析，也取决于原始模型。然而同样的流畅性并不能跨题型推广：[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat 等（2026）]]发现 ChatGPT-5 与人工教师在客观药学考题上一致（CCC 0.935–1.000），但在简答题（≈0）与作文题（0.341–0.854）上不一致，结构化评分标准并未可靠地缩小这一差距。
+- **评估：**[[automated-essay-scoring|作文评分]]、[[automated-assessment|自动评分]]与[[formative-assessment|形式性评估]]日益依赖生成式模型。[[benchmark|基准测试]]为开放式工作的这一转变提供了依据：[[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova、Benko 与 Drlik（2025）]]发现，上下文敏感的 GenAI 模型（GPTo1 与人工评分接近完美一致）在对开放式学生回答评分时显著优于早期的句子嵌入方法，后者依赖僵化的参考答案匹配，会误判措辞不同但有效的回答。[[olvet-genai-scoring-open-ended-medical-2026|Olvet 等（2026）]]把它延伸到预临床期的[[medical-education|医学]]教育，GPT-4 对开放式问题的评分与教职员达到实质性到接近完美的一致（加权 kappa 高达 0.94）——但只有在人类经三轮迭代精炼[[rubrics|评分标准]]并留在环路中裁决分歧之后——而最综合、整体标准的问题停留在中等水平（κw = 0.54）。这说明生成式评估的可靠性既取决于人的评分标准工程与错误模式分析，也取决于原始模型。然而同样的流畅性并不能跨题型推广：[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat 等（2026）]]发现 ChatGPT-5 与人工教师在客观药学考题上一致（CCC 0.935–1.000），但在简答题（≈0）与作文题（0.341–0.854）上不一致，结构化评分标准并未可靠地缩小这一差距。
 - **风险：**[[hallucination-risk|幻觉]]、[[cognitive-offloading|过度依赖]]、[[cognitive-offloading|认知外包]]与[[academic-integrity|学术诚信]]方面的担忧，尤其源自生成式人工智能的流畅性与[[accessibility|可及性]]。
 
 - **超出输出质量之外的学习安全问题。**[[ssail-safe-sound-ai-learning-2026|Rahimi（2026）]]主张，生成式人工智能能提升学习者工作的质量，同时代劳了他们需要亲历的认知工作，因此安全应按人的发展轨迹来判断——学习安全保护能力，学习健全支持其发展——而不是按准确性、偏见或隐私。
@@ -69,6 +73,8 @@ connected_articles: [genai-learning-motivation-meta-analysis-2026, typology-gene
 除这些核心脉络外，近期工作把证据基础延伸到[[governance|制度]]、交互与学科情境。Qin（2026）记录了岭南大学如何把 GenAI 素养制度化为全体本科生的数字博雅转型的一部分。Chang 与 Li（2026）表明学生—AI 对话编码了与学科相关的认知[[student-engagement|投入]]，约 62% 的提示反映高阶认知要求。Neto 及同事（2026）[[meta-analysis-systematic-review|系统综述]]了情境化医疗教育中的 GenAI，发现[[prompt-engineering|提示设计]]起教学规范的作用，但很少与教学框架对齐（34.8%）或以可复现的细节报告（34.8%）。GenAI 还为基于实践的[[teacher-education|教师培训]]驱动学习者角色扮演模拟：[[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang 与 Zhang（2025）]]构建了 *Student GPT*，一个模拟[[k-12|初中生]]、持有常见比例推理[[misconceptions|误解]]的定制 ChatGPT 聊天机器人，让职前数学教师获得负担得起、针对内容的诊断学生思维练习——证据表明提示设计（有文献依据的提示可靠地引出目标概念错误，0.98 对 0.40）可以把一个现成的生成模型引导成有用的教学角色。
 
 一项由 GenAI 引导的数学教师专业发展案例研究，以八名来自农村资源匮乏学区的在职教师为对象，让[[bicer-genai-pd-math-creativity-2026|Bicer 等（2026）]]把数学[[creativity|创造力]]、内容知识与教学内容知识作为跨十个模块相互关联的推理来投入，并把功劳归于渐进的支架撤除与模拟学生推理；他们报告的是投入模式，而不是可测量的增益。
+
+一项博士层面的变体把 GenAI 嵌入一段整合的研究与教学序列，而不是一场独立的工坊：在 34 名同时担任大学教师的古巴博士生中，四分之三把一份有记录的课程重设计维持了至少三周，尽管这一自报设计无法把能力增益归因于它（[[idea-model-doctoral-education-genai-2026|Padrón Alvarez 与 Estrada Molina（2026）]]）。
 
 对[[li-language-educators-genai-review-2026|语言教育者的系统综述]]（Li 等 2026）发现，教育者最看重 GenAI 的是备课内容工作——教案、材料制作与写作支持——而对课堂实时使用犹豫，担忧集中在[[academic-integrity|学术诚信]]（抄袭与[[assessment-validity|评估效度]]）、职业替代与技术压力；采用受专业认同、教学法、技术、制度与诚信因素塑造，能力缺口映射到 episteme、techne 与 phronesis。
 

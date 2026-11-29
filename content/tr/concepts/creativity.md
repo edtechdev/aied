@@ -1,7 +1,7 @@
 ---
 title: "Yaratıcılık"
 created: "2026-10-14T22:00:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -10,10 +10,14 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 translation_of: concepts/creativity
-source_updated: "2026-11-20T09:20:00-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -48,9 +52,15 @@ Yaratıcılık, bilişsel yelpazenin ayrışık düşünme ucunu — birden fazl
 
 - **Kip, yaratıcı aşamayla eşleşir.** 120 sanat ve tasarım öğrencisiyle yapılan 2 × 2 bir deneyde, ıraksama sırasında metin tabanlı YZ, görsel üretken YZ’yi ıraksak yaratıcı performansta geride bıraktı (ortalama fark 0,823, Holm düzeltmeli p < 0,001) ([[wei-genai-configurations-creative-phases-2026|Wei ve Li (2026)]]). Görsel üretimin yakınsama avantajı Holm düzeltmesinden sağ çıkmadı (düzeltilmiş p = 0,052) ve Metinden Görsele dahil hiçbir dizi nihai yaratıcı performansta alternatifleri geçmedi. Aşama düzeyindeki kazanımlar üstün bir ürüne toplanmadı.
 
+- **Literatürün birbirine karıştırdığı dört yapı.** 99 LLM yaratıcılık ve bilgi üretimi çalışmasının PRISMA-ScR [[meta-analysis-systematic-review|kapsam derlemesi]], alanın merkezî yöntemsel tehlikesini adlandırır. Genel YZ hazırbulunuşluğu, kendinden bildirilen yenilikçilik, destekli yazma kalitesi ve ham model performansı dört ayrı yapıdır ve hiçbiri LLM kullanımının öğrenci yaratıcılığı üzerindeki etkisini ölçmez ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala ve ark. (2026)]]). Tasarım karışımı bu uyarının neden gerektiğini açıklar: 38 derleme, 20 anket, 18 kavramsal makale, 16 deneysel çalışma ve 7 kuramsal makale; yani 99 kaydın 63’ü deneysel değildir.
+
 - **Homojenleşme riski:** tek model destekli çalışma, öğrenciler arasındaki fikir çeşitliliğini azaltabilir, böylece aynı model yakınsak çıktılar üretir. Bu, [[writing-education|yazma]] ve [[design-education|tasarım eğitimi]] alanında yaratıcılığa doğrudan bir tehdittir.
 
+- **Fikir üretme, değerlendirme ve doğrulama ayrı adımlardır.** Aynı derleme, bir aday fikri önermeyi onu yargılamaktan ayırır. Bir model aday bir hipotez önerebilir, ancak yenilik yine de önceki çalışmalara karşı, kullanışlılık araştırma problemine karşı ve geçerlilik sınama yoluyla yargılanmalıdır ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala ve ark. (2026)]]). Daha hızlı iş akışları ve alternatif bakış açıları sürecin betimlemeleridir, yenilik ya da geçerlilikte ölçülmüş kazanımlar değildir; yaratıcılık literatürünün sürekli geri döndüğü ölçüm disiplini budur.
+
 - **Homojenleşme YZ desteğinin değil konuşlandırmanın bir özelliğidir.** 247 katılımcılı bir yazma deneyinde tek model ve iki model destekli çalışma kompozisyon kalitesini yükseltti (kontrole karşı Δ = 0,332 ve 0,234), ancak katılımcılar arası fikir çeşitliliğini başlangıç düzeyine yalnızca iki model koşulu geri getirdi ([[multi-agent-llm-social-learning|Kumar vd. (2026)]]). Bu sayfanın uyardığı yakınsak çıktılar herkesin kullandığı *tek* bir model tarafından üretilir; bu nedenle tasarım kaldıracı YZ’nin varlığı değil, asistanların sayısı ve birbirinden farklılığıdır.
+
+- **Tema sayıları kanıt gücünü değil yayın hacmini betimler.** Derlemenin beş teması bilimsel yaratıcılık ve araştırma desteği (39), eğitimde yaratıcılık (23), pedagojik ve teknolojik yenilik (23), etik ve epistemolojik zorluklar (12) ve insan–YZ işbirliği (2) biçimindedir. Eleştirel bir değerlendirme yapılmadığı için bu sıklıklar yöntemsel niteliğe göre ağırlıklandırılamaz ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala ve ark. (2026)]]).
 
 - **Yaratıcı etkenliği korumak:** öğrenenin üretken sürecini döngüde tutmak — önce taslak hazırlama rutinleri, özgün sentez talep etmek ve yapay zekanın yerini almak yerine meydan okumasını sağlamak — kalıcı öğrenme üreten yaratıcı çalışmayı korur.
 - **Sürtünme yaratıcı kazanım değildir.** Karşıt görüşlü YZ personaları grupların %38,2’sinde meydan okuyup yansıtan bir söylem yaratmış, yine de ölçülebilir bir yaratıcı performans iyileşmesi üretmemiştir; bu nedenle daha zengin etkileşim örüntüleri yaratıcılığa dair kanıt değildir ([[jin-emergent-learner-agency-implicit-hai-2026|Jin ve ark. (2026)]]).
@@ -58,8 +68,12 @@ Yaratıcılık, bilişsel yelpazenin ayrışık düşünme ucunu — birden fazl
 - **Birlikte yaratıcılık bir ağ etkisidir, bireysel bir özellik değil:** [[trikonet-trivalence-co-creativity-2026|Ruhland (2026)]], Eylem–Ağ Kuramı’ndan yararlanarak yaratıcılığı sosyoteknik ağların ortaya çıkan bir özelliği olarak modeller — insan ve insan olmayan eylemciler arasında dengeleme, dengeyi bozma ve yeniden dengelemenin üçlü bir oyunu; [[generative-ai|üretken yapay zeka]] ajanları eşit, yapılandırıcı ağ katılımcıları olarak ele alınır. [[pedagogy|Pedagojik]] [[ai-avatars-and-synthetic-instructors|avatarların]] yaratıcı bir ağda birlikte tasarlandığı bir çalışmada, avatar tasarımları bireysel yaratıcı eylemler değil, öğrenciler, [[research-methods-aied|araştırmacılar]] ve tasarım araçları arasındaki çeviri süreçlerinden doğmuştur. TriKoNet, hazır YZ avatarlarının yaratıcı [[agency|öğrenen etkenliği]] etkenliği makine kaynaklı kolaylığa doğru kaydırma riskini (“Kolaylık Tuzağı”) çerçeveler ve [[learners|öğrenenler]] ile YZ’nin eylem yapısını birlikte oluşturmanın birlikte yaratıcılığı koruduğunu savunur.
 - **Önce düşünme işbirliği bağımsız yaratıcılığı sürdürür:** Wong ve Qiu (2026), kendi fikirlerini ChatGPT’yi kullanmadan *önce* üreten öğrencilerin (“önce düşün, ChatGPT sonra” protokolü) desteklenen görevde yakın dönemde bir yükselme göstermediğini, yine de sonradan yardımsız bir yaratıcılık görevinde hem serbest-YZ grubunu hem de yalnızca insan grubunu geride bıraktıklarını bulmuştur. ChatGPT’yi serbestçe kullanmak yalnızca geçici bir performans üretmiş ve destek kaldırıldığında bu performans çökmüştür — öğrenme olmayan, [[cognitive-offloading|Aşırı Bağımlılık]] biçiminde bir sonuç — buna karşılık kendi *fikirlerini* iyileştirmeyi hedefleyen işbirlikçi [[human-ai-collaboration|birlikte yaratıcılık]], bağımsız yaratıcılıkta kalıcı kazanımlar sağlamıştır. Bu, yaratıcı etkenliği korumanın yalnızca istenen bir şey değil, YZ destekli çalışmayı öğrenmeye dönüştüren şey olduğuna dair doğrudan deneysel kanıt sunar.
 
+- **Bireysel kazanım, kolektif çeşitlilikle takas edilebilir.** Derlemenin tartıştığı tek ampirik örnekte, LLM tarafından sağlanan fikirler değerlendiricilerin bireysel kısa öykü çıktılarına ilişkin puanlarını yükseltti, özellikle başlangıç düzeyi düşük katılımcılarda. Aynı zamanda katılımcılar arasında çıktılar birbirine daha çok benzedi ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala ve ark. (2026)]]). Bireysel performans yükselirken kolektif çeşitlilik düştü; bu da konuşlandırma düzeyinde homojenleşmeyi bir hüküm değil bir tasarım kaygısı yapar.
+
 - **Grup fikir üretimini, içerikten çok algılanan örnek kaynağı şekillendirir.** 113 ikili üzerinde yapılan bir fNIRS hiperskanlama çalışmasında, insan ya da YZ üretimi olarak etiketlenen özdeş ChatGPT örnekleri grup yaratıcılığını değiştirmiştir: insan atfı, uyaran sırasında fikir özgünlüğünü ve premotor ile ek motor bölgelerde beyinler arası senkronizasyonu artırmış; YZ atfı yalnızca fikir üretim yolları arasındaki geçişi çoğaltmış ve örnekler geri çekildiğinde hiçbir etki sürdürülememiştir ([[ai-exemplar-attribution-creativity-education-2026|Xiaoyong ve ark. (2026)]]).
 - **Çocukların YZ destekli yaratıcılığını ayıran kapasite değil, gelişimsel uygulamadır.** Çocukların ve yetişkinlerin ChatGPT ile birlikte yaratıcılık yapmasına ilişkin ilk nörogörüntüleme karşılaştırmasında, 6–7 yaşındaki çocuklar ve yetişkinler bir MR tarayıcı içinde aynı beş dakikalık sözlü konuşmayı sürdürmüştür. Tarayıcı dışında ölçülen yaratıcılık gruplar arasında farklılık göstermemiştir. Yine de yetişkinler ön parietal kontrol, belirginlik ve dorsal dikkat ağlarında belirgin biçimde daha güçlü ağ içi bağlantı göstermiş ve yüksek yaratıcılık yetişkinlerde ön parietal–belirginlik eşlenmesini, çocuklarda ise bunu yordamamıştır. Yazarlar bunu, temel kapasitede değil, YZ diyaloğu sırasında yaratıcı bilişin *nasıl uygulandığındaki* bir farklılık olarak okurlar. Bu durum aynı zamanda, bu sayfadaki iskeleleme önerilerinin şimdiye kadar yanıtlamak zorunda kalmadığı bir soruyu da gündeme getirir: YZ destekli yaratıcı çalışmanın devreye aldığı kontrol mekanizması tam olarak ne zaman olgunlaşır? ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus ve ark. (2026)]])
+
+- **Yaratıcı kazanımlar öğretimsel olarak aracılıdır; başarısızlık asimetriktir.** İskeleli sorgulama görevleri eşzamanlı yaratıcı ve eleştirel kazanımlar üretti, en yaygın başarısızlık örüntüsü ise eleştirel angajman düşerken yaratıcı akıcılığın yükselmesiydi ([[chatgpt-critical-creative-thinking-review|Li ve ark. (2026)]]).
 
 Lisansüstü araştırmalardan bir karşı ağırlık: 1.157 Çinli lisansüstü öğrenci arasında [[generative-ai|üretken YZ]] bağımlılığı, [[self-report-measures|kendinden bildirilen]] araştırma yaratıcılığıyla pozitif biçimde ilişkili olmuş; bu ilişki işlevsel, göreve yönelik bağımlılıkta (β = 0,457) varoluşsal bağımlılıktan (β = 0,147) çok daha güçlü çıkmış ve [[critical-thinking|eleştirel düşünme]] işlevsel yolun yaklaşık %85,0’ini taşımıştır ([[genai-dependence-research-creativity-2026|Yin ve ark. (2026)]]).
 

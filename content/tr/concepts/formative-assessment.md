@@ -1,7 +1,7 @@
 ---
 title: Biçimlendirici Değerlendirme
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -11,10 +11,14 @@ connected_faqs: [ai-feedback-at-scale]
 connected_resources: [snorkl, ai-infused-assignment-playbook]
 confidence: high
 translation_of: concepts/formative-assessment
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -49,6 +53,8 @@ Biçimlendirici değerlendirme, [[ai-education|Eğitimde yapay zeka]] açısınd
 YZ sistemleri, güvenilirliği türe göre değişen biçimlendirici değerlendirme maddelerini çeşitli biçimlerde üretir:
 
 - **Çoktan seçmeli sorular:** [[code-gen|Duan (2026)]], kod anlama için çoktan seçmeli soruların yedi pedagojik boyutta doğrulandığında [[agentic-ai|aracı YZ]] tarafından güvenilir biçimde üretilebileceğini gösterir — başarı oranları kavram uyumu için **%98,6’ya**, geri bildirim niteliği için **%79,9’a** ulaşır — bu da YZ’nin doğrulanabilir boyutlarda en güçlü, öğretimsel yargı boyutlarında en zayıf olduğunu düşündürür. Bu, daha geniş anlamda [[automated-question-generation|otomatik soru üretimi]] ile bağlantılıdır.
+- **Her seçeneğe eklenen geri bildirim.** [[cassano-llm-mcq-video-transcripts-2026|Cassano ve ark. (2026)]], üretim istek metnine Madde Yazma Kusurları kontrol listesini gömen ve kendi kendine yeten bir kök, tek doğru yanıt, üç çeldirici ile her seçenek için kısa geri bildirim döndüren çoktan seçmeli maddeler üretmektedir.
+- **Derleme değil, iyileştirme.** Aynı çalışmada yedi eğitmen, kendi MOOC videolarından alınan 257 maddeyi değerlendirmiş ve hazırlık süresinde %80’e varan azalma öngörmüş; rollerini sıfırdan yazmak yerine kullanılabilir bir taslağı iyileştirmek olarak tanımlamışlardır.
 
 - **Kolay üretilmiş bir madde havuzu biçimlendirici sinyal vermez.** On haftalık bir uygulamada, YZ tarafından üretilen alıştırma maddelerinin yaklaşık %70’ini her öğrenci doğru yanıtladı (p = 1.0); dolayısıyla her 15–20 dakikada bir yapılan düşük riskli sınavlar iyi karşılanıyordu ama öğretimi uyarlamak için neredeyse hiç ayırt edici bilgi taşımıyordu ([[student-llm-use-ai-question-difficulty-data-science-2026|An ve Wang (2026)]]).
 

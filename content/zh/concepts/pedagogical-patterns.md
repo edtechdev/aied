@@ -1,7 +1,7 @@
 ---
 title: 教学法模式
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-11-18T03:15:00-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [designing-ai-into-learning]
 connected_resources: [learning-design-wiki]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -103,7 +107,7 @@ connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2
 
 ### AI 批评然后修改
 
-**证据：已检验——伴随一个重要的零结果。** 起草，向 AI 征求按评分标准驱动的反馈，对照标准和来源批判性地评估该反馈，撰写修改计划，修改，并反思。
+**证据：已检验——伴随一个重要的零结果。** 起草，向 AI 征求按[[rubrics|量规]]驱动的反馈，对照标准和来源批判性地评估该反馈，撰写修改计划，修改，并反思。
 
 一项针对 120 名英语专业学生的 2 × 2 因子对照实验发现，同时接受过滤与评估训练的组写作质量增益最高（M = 7.92），其他条件分别为 6.10、4.56 和 3.10，深度修改从 28% 升到 48%，且优势在新题目上、在移除 AI 支持后依然保持（[[rethinking-ai-writing-feedback-literacy|Dai, 2026]]）。零结果才是最有教益的部分：在一项针对 70 名学生的随机三组实验中，思维链提示的 AI 反馈在质量上显著*高于*零样本 AI 反馈（p = .01）和教师反馈（p = .008），但这一质量优势**并未转化为更大的修改增益**——教师反馈带来了相当的改善（[[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al., 2026]]）。
 

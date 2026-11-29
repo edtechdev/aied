@@ -1,7 +1,7 @@
 ---
 title: "Pedagojik İşbirliği"
 created: "2026-10-14T08:06:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,10 +10,14 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -66,7 +70,7 @@ Pedagojik işbirliği ile yapay zekanın kesişimi, alandaki en hızlı büyüye
 - **YZ araçlarının eş yaratıcıları olarak öğrenciler.** Öğrenciler-ortak-olarak çerçevelerinde öğrenciler, pedagojik hedeflerle uyumlu özel YZ [[conversational-ai|chatbots]] tasarlamış ve bunları iyileştirmiştir; bu yaklaşım SaP paradigmasını YZ araçlarını da içerecek biçimde genişletir ve öğrenci sesini sorumlu YZ yeniliğinin merkezine yerleştirir ([[lo-co-creating-custom-gpts-sap-2026|Lo, 2026]]).
 - **Ölçekte eş yaratım, temkinli ölçüm.** 710 öğrencili bir yazılım tasarımı kursunda öğrenciler, bir YZ özel ders öğretmenini kullanmak yerine akranları için bir [[intelligent-tutoring|YZ özel ders öğretmeni]] inşa etmiştir. Tasarım özgürlüğü en çok anılan olumlu tema (\%22,3), belirsiz yönergeler ise en çok anılan şikâyet (\%23,7) olmuştur; ancak algılanan öğrenme, test puanlarıyla yalnızca r = 0,161 ile 0,315 arasında ilişkiliydi ve tasarımın denetim grubu yoktu ([[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari ve ark. (2026)]]). Aracı inşa etmek makul bir pedagojidir ve bu kanıtla sınanmamış bir pedagojidir; bu yüzden gerekçesi sonuç kazanımlarına değil tasarım etkinliğine dayanır.
 
-- **[[self-assessment|Öz değerlendirme]]yle değerlendirilen bütün sınıf eş tasarımı.** Bir bilgi çalışmaları birinci sınıf programında, öğrenciler ve personel ilk hafta kurs hedeflerini ve politikalarını eş tasarlamış ve dönem boyunca bunları yeniden ele almışlardır; öğrenciler nihai ürünler yerine kişisel hedeflere, takım hedeflerine ve paylaşılan bir değerlendirme anahtarına karşı kendilerini ve gruplarını notlamıştır ([[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand & Fundator (2025)]]).
+- **[[self-assessment|Öz değerlendirme]]yle değerlendirilen bütün sınıf eş tasarımı.** Bir bilgi çalışmaları birinci sınıf programında, öğrenciler ve personel ilk hafta kurs hedeflerini ve politikalarını eş tasarlamış ve dönem boyunca bunları yeniden ele almışlardır; öğrenciler nihai ürünler yerine kişisel hedeflere, takım hedeflerine ve paylaşılan bir [[rubrics|değerlendirme anahtarına]] karşı kendilerini ve gruplarını notlamıştır ([[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand & Fundator (2025)]]).
 - **Değerlendirme ve yapay zekada eş yaratım.** Öğrenci-personel işbirliği, ders değerlendirmelerinde YZ tarafından üretilen çıktıları birlikte değerlendirmiş ve değerlendirme ölçütlerini birlikte tasarlamıştır; bu, YZ’nin fayda ve sınırlarının anlaşılmasını geliştirmiş ve [[self-regulated-learning|öz düzenlemeli öğrenme]] desteklemiştir ([[williams-ingle-assessment-co-creation-ai-2025|Williams and Ingle, 2025]]).
 - **Pedagojik güveni korumaya yönelik işbirliği.** YZ kaynaklı belirsizlik ve "YZ utancı" karşısında, belirsizliğe açık ve diyalog yoluyla birlikte gezilen güvenli, karşılıklı bir öğrenme ilişkisi olan *pedagojik güveni* besileyen işbirliği uygulamaları, eğitimin ilişkisel çekirdeğini sürdürmenin bir yolunu sunar ([[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews, 2025]]).
 - **YZ sistemlerinin eş tasarımcıları olarak gençlik.** Katılımcı tasarım yaklaşımları, tarihsel olarak azınlıkta kalmış öğrencileri sınıflarına etki edecek YZ sistemlerinin tasarımında ortaklar olarak sürece çeker ve öğrencilerin değerlerini ve [[ethics|ethical]] bağlılıklarını ortaya çıkarır ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang, 2025]]).

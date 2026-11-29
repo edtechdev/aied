@@ -6,10 +6,14 @@ research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: concepts/design-based-research
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -20,6 +24,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [research-methods-aied, rct, quantitative-research, qualitative-research, mixed-methods-research, usability-research, learning-design, educational-measurement, learning-gains, limitations-in-aied-research, theory-development-aied, learning-sciences]
 connected_articles: [ai-assisted-collaborative-learning-model-dbr, genai-literacy-training-teacher-education-dbr-2026, crompton-faculty-technology-integration-standards-2026, human-centered-ai-teacher-educators-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, critical-thinking-genai-scaffolding, science-integrated-ai-literacy-curriculum-dbr-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, yasar-llms-iterative-pedagogical-design-2026]
+updated: "2026-11-29T13:55:17-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -50,7 +55,7 @@ DBR — это не единичный дизайн, а итеративный �
 
 Канонический пример в AIEd — исследование [[ai-assisted-collaborative-learning-model-dbr|AI-Assisted Collaborative Learning (AACL) Model study]], которое провело четырёхфазный цикл DBR — анализ потребностей, проектирование модели, восьминедельное внедрение в аудитории с индонезийскими студентами старших курсов и совершенствование модели, — итерируя по четырёхстадийному циклу обучения (идентификация проблемы → ассистированное ИИ [[collaborative-learning|collaborative]] исследование → коллаборативное [[problem-solving|решение задач]] → рефлексия и презентация).
 
-## Как DBR появляется в базе знаний
+## Как DBR появляется в исследованиях
 
 - **Разработка обучающих моделей.** Исследование [[ai-assisted-collaborative-learning-model-dbr|The AACL Model study]] использует DBR для разработки и оценки модели ассистированного ИИ коллаборативного обучения, нацеленной на [[critical-thinking|critical thinking]] и решение проблем в [[higher-ed|higher education]].
 - **Создание подготовки преподавателей по ИИ-грамотности.** [[genai-literacy-training-teacher-education-dbr-2026|Le et al.]] разрабатывают и оценивают вмешательство в виде обучения грамотности в [[generative-ai|GenAI]] на основе DBR для студентов [[teacher-education|педагогическое образование]] программ; [[human-centered-ai-teacher-educators-2026|Baran et al.]] используют DBR в 2023–2025 для проектирования профессионального обучения критической [[ai-literacy|AI literacy]], опирающейся на принципы Human-Centered AI.
@@ -82,4 +87,4 @@ DBR — подписной метод [[learning-sciences|learning sciences]] �
 
 **«Раз DBR даёт работающий артефакт, значит эффективность доказана.»** Дизайн, который работает на площадке, со-произведшей его, доказал локальную жизнеспособность, а это другое утверждение, чем эффективность. Артефакт несёт в себе адаптации, сделанные для того контекста, и перенос его переносит допущения, которые никогда не были заявлены как допущения.
 
-**«Отношение к инструменту как к ревизуемому артефакту дизайна — отход от DBR.»** Это итеративный характер DBR, применённый к измерению, а не к вмешательству: одно исследование в этом корпусе трактовало саму рубрику как артефакт, проходя через со-совершенствование с [[llm|LLM]]. Это расширение стоит отметить, потому что оно делает собственное развитие инструмента частью свидетельств.
+**«Отношение к инструменту как к ревизуемому артефакту дизайна — отход от DBR.»** Это итеративный характер DBR, применённый к измерению, а не к вмешательству: одно исследование трактовало саму рубрику как артефакт, проходя через со-совершенствование с [[llm|LLM]]. Это расширение стоит отметить, потому что оно делает собственное развитие инструмента частью свидетельств.

@@ -1,7 +1,7 @@
 ---
 title: 环境教育
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,10 +11,14 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -51,7 +55,7 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 
 ## 用 AI 教环境与气候议题
 
-最强的证据是一项把气候变化用作社会性科学议题的三组准实验。在结构化的 [[inquiry-based-learning|探究]]任务中与 AI 伙伴合作的学生，在决策量规上胜过纯探究同伴（d = 0.69）与传统教学（d = 1.88），增益最大的步骤是学生进入时最弱的步骤——监测与适应性管理，以及生成替代方案。AI 条件是探究的*附加*而非替代，而数据收集与分析完全没有把各组分开，这表明 AI 支持的是关于权衡的推理，而非证据收集。（[[ai-assisted-inquiry-ssi-climate|Gousopoulos (2026)]]）
+最强的证据是一项把气候变化用作社会性科学议题的三组准实验。在结构化的 [[inquiry-based-learning|探究]]任务中与 AI 伙伴合作的学生，在决策[[rubrics|量规]]上胜过纯探究同伴（d = 0.69）与传统教学（d = 1.88），增益最大的步骤是学生进入时最弱的步骤——监测与适应性管理，以及生成替代方案。AI 条件是探究的*附加*而非替代，而数据收集与分析完全没有把各组分开，这表明 AI 支持的是关于权衡的推理，而非证据收集。（[[ai-assisted-inquiry-ssi-climate|Gousopoulos (2026)]]）
 
 在 [[curriculum-design|课程]]层面，AI-SEE 框架把 AI 整合进整个 [[engineering-education|工程课程]]，基于四个支柱（智能驱动、绿色赋能、责任引领、实践融合），而不是把它当作一个附加的可持续性模块；一项 144 名学生的试点报告了在个人、学术、职业与社会层面上的可持续性意识与行为 [[student-engagement|参与]]增益。作者提醒，这是来自一个中国交通运输项目的单机构、自报、单时间点的访谈证据。（[[liu-ai-sustainable-engineering-education-2026|Liu (2026)]]）
 

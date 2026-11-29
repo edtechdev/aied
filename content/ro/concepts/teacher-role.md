@@ -10,11 +10,15 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -112,6 +116,8 @@ Lucrări recente extind metafora orchestrării în conceptualizări mai bogate a
 - **Traducător al guvernanței în condiții de clasă.** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez, Reyes Ortiz și Torrez Meruvia (2026)]] sintetizează 137 de surse într-un rol de *leadership filosofic* cu trei faze: judecată etică înainte de folosire, îndrumare pedagogică în timpul ei și traducere a politicii. Aici profesorul convertește îndrumarea supranațională — confidențialitate, transparență, responsabilitate — în condiții de prompt, condiții de evaluare și refuzuri pe care studenții le pot vedea aplicate. Exemplul lucrat al recenziei ține informațiile de identificare personală în afara prompturilor și face modelarea explicită, nu anunțată. Rolul este argumentat, nu măsurat: recenzia nu raportează niciun test al faptului dacă leadershipul filosofic schimbă practica.
 
 Aceste roluri leagă munca didactică de [[distributed-cognition|cogniția distribuită]], [[situated-learning|învățarea situată]], [[embodied-learning|învățarea încorporată]] și [[critical-pedagogy|pedagogia critică]], și recadrează profesorul ca designer și ghid etic al [[sociocultural-learning|învățării mediate]] de IA, nu doar ca utilizator.
+
+Înlocuirea este respinsă de fiecare grup întrebat, iar ceea ce este văzut ca delegabil este îngust. În rândul a 20 de participanți proveniți din educatori, studenți și dezvoltatori educaționali, tehnologia a fost încadrată ca asistență, nu ca substituire: singura parte a rolului pe care participanții ar preda-o este transmiterea informației, în timp ce judecata, diagnoza și responsabilizarea au fost descrise ca extinzându-se, nu ca micșorându-se ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Tensiunea din acel cont este internă lui: aceiași participanți au descris rolul ca în creștere și ca mai greu de delimitat, ceea ce nu se potrivește nici cu povestea înlocuirii, nici cu una simplă a augmentării.
 
 - **Deciziile sprijinite de IA se grupează unde există date comportamentale.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] au revizuit 27 de studii empirice (2016-2025) și au identificat opt tipuri de decizii ale lectorilor, constatând că sprijinul IA se concentrează pe decizii instrucționale, de [[feedback|feedback]] și de [[assessment|evaluare]], în timp ce deciziile curriculare, de mediu de învățare, emoționale, etice și administrative erau rar sprijinite. Tablourile de bord de [[learning-analytics|analitică a învățării]] erau cel mai frecvent sistem, transformând date text și jurnal în indicatori comportamentali de performanță și implicare; datele [[multimodal|multimodale]] și bazate pe interacțiune, sistemele agentice și rezultatele cognitive, metacognitive, [[motivation|motivaționale]] și afective erau toate comparativ rare în corpusul revizuit. Citirea practică pentru instructori este că spațiul decizional pe care îl deschide un instrument de IA este delimitat de datele pe care le afișează, deci alegerea instrumentului este și o alegere privind deciziile didactice care primesc resurse.
 

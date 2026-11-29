@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: "concepts/academic-integrity"
-source_updated: "2026-11-24T18:30:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -155,6 +159,8 @@ O a treia rută se situează între detecție și reproiectare. [[akcapinar-ai-c
 A le da studenților condeiul produce o graniță mai strictă decât a le impune una. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] a pus 72 de studenți din trei secțiuni ale unui curs obligatoriu de scriere de afaceri să scrie împreună politica de IA a cursului și apoi să redacteze un scop de lucru pentru un asistent numit. Fiecare listă excludea copierea-lipirea nedeclarată, punerea asistentului să facă temele și sursele inventate de IA, în timp ce 81% au angajat asistentul pentru întrebări de exersare și corectură. Liniile se citesc ca autorie, nu ca conformare, și transformă „pot să folosesc IA?” în „este aceasta în interiorul postului?”.
 
 Încadrarea integrității are și un dividend comportamental: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]] au constatat că preocuparea pentru integritatea academică este singurul construct care a redus înlocuirea căutării ajutorului uman cu GenAI în rândul studenților filipinezi de inginerie, astfel încât un cadru integritate educativ păstrează sprijinul uman pe care interzicerea îl laște neatinser.
+
+Schimbarea costă timp de educator: reconstruirea unei unități de TIC de la nivel de licență în jurul unor chestionare online scurte, săptămânale, al predărilor în ciornă și al unei prezentări orale în săptămâna 11 a produs o creștere considerabilă a volumului de muncă al educatorilor. Autorii ei tratează această creștere ca intenționată, nu ca accidentală, numesc presiunea pe care a alinat-o drept oboseală de IA și citesc oboseala ca simptom al unui design de evaluare cu miză mare și orientat spre rezultat, nu al instrumentelor ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Conexiuni
 

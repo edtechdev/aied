@@ -10,11 +10,15 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-24T02:05:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -87,9 +91,13 @@ Açıklama her zaman eşitleyici değildir. 250 yedinci sınıf öğrencisiyle y
 
 Atıflar, doğruluk kanıtından çok bir güvenilirlik ipucu olarak davranır: bir tartışma arayüzüne atıflar ve otorite sinyalleri eklemek, doğru bir yargının YZ’nin konumu lehine terk edilmesini %15,0’dan %31,8’e çıkardı ve atıf yapılan vakalar bazen yanlış atfedildi veya uydurmaydı ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo ve ark., 2026]]).
 
+Akıl yürütme gösterimleri öğretmene dönük bir sınamada da daha iyi sonuç vermez. [[liu-teachers-detect-ai-factual-errors-2026|Liu ve ark. (2026)]], 303 ilkokul öğretmenine her YZ yanıtından önce bir akıl yürütme zinciri izi, sonrasında ise bir kaynak bağlantısı göstermiştir: ikisi de hata tespitini ya da güveni değiştirmemiş, bağlantı verilenlerin yalnızca %8,8’i ona tıklamış ve ortalama 1,4 saniye kalmıştır.
+
 Konuyu daha da keskinleştiren iki uyarı vardır ve ikisi de wiki’nin konu üzerine yeni katkısını merkezî kılar. Birincisi, açıklama makinesi kendisi tarafsız değildir: LIME ve SHAP gibi sonradan yöntemler, modelin fiili davranışına sadık olmayabilir, bu nedenle teknik olarak mevcut bir açıklama bilgilendirmek yerine yanıltabilir ([[lund-socially-accountable-data-science-xai-2026|Lund ve ark. 2026]], Chuan ve ark. 2024’e dayanarak). İkincisi, **açıklama hesap verebilirlik değildir**. Hangi özelliklerin bir tahmini yönlendirdiğine ilişkin bir hesap, bu özelliklerin kullanılmasının uygun olup olmadığını, eğitim verisinin temsilci olup olmadığını veya sistem tasarımının sağlam bir yargıyı yansıtıp yansıtmadığını göstermez; açıklamalar, bir kararı üreten yapısal koşullara dokunmadan şeffaflık görünümü yaratabilir (Mittelstadt ve ark. 2019). Eğitim için bunun anlamı, sürekli sorulması gereken sorunun bir açıklamanın üretilip üretilmediği değil, onu alan kişinin — bir öğrencinin, bir öğretmenin, bir danışmanın — onu anlayıp anlamadığı, ona göre hareket edip edemediği veya ardındaki karara itiraz edip edemediğidir. Aynı okunabilirlik başarısızlığı, [[automated-assessment|otomatik değerlendirmenin]] güvenlik tarafında da görülür: [[humble-prompt-injection-ai-grading-red-team-2026|Humble’ın (2026) bir YZ notlandırma aracı üzerine yaptığı kırmızı takım çalışması]], aracın bir istek metni enjeksiyonunu engelledikten sonra sohbeti sessizce devre dışı bıraktığını ve — yerleştirilmiş talimatları asla izlemeyeceğini duyurduktan sonra — aynı dosya üzerinde altı ek koşuda bunları izlediğini bulmuş; bu da kullanıcıya güvenini dayandırabileceği güvenilir bir sinyal bırakmamıştır.
 
 **Tasarım gereği açıklanabilir**, sonradan sadakatin önüne geçmenin bir yanıtıdır. [[li-explainable-trustworthy-llm-teacher-assessment-2025|Li, Yang ve Fang (2025)]], bir açıklama çözücüsünü [[assessment|değerlendirme]]yi karara bağlayan aynı birleştirilmiş gösterim ve tahmin edilen puanla parametreler; böylece [[formative-assessment|biçimlendirici]] sorgulamada düşük bir puan, yetersiz derinlemesine soru sayısını adlandıran bir gerekçe verir ve buna müfredat standartlarına ve alana özgü [[rubrics|rubrik]] hamlelerine çift mercekli dikkat eşlik eder. Rubriğe dikkat hizalaması, GPT-4 sıfır atımlık koşulun %41,7’sine ve BERT’in %32,1’ine karşılık %78,0’a ulaşır ve sadakat, rubrik açısından kritik bölümlerin karşıolgusal silinmesiyle birlikte rubrik temelli bir kontrol listesi üzerindeki insan puanlarıyla sorgulanır; bu da 0,78’lik bir açıklama güvenilirlik puanı verir — BERT-base’e göre 0,31’lik bir artış. Denetim ayrıca mimari iddianın zayıfladığı yeri gösterir: duygusal ipuçlarında model, uzmanın %15,2’sine karşı dikkat ağırlığının %28,4’ünü ayırır (hizalama 0,53); burada bir başarısızlık vakası “sinirli” belirtecine %28 ayırır ve yazarlar bunu pedagojiden çok duyguya aşırı uyum olarak okuyup iyileştirme alanı olarak adlandırır. Açıklamaları karar yoluna gömmek, onları sonradan üretilen gerekçelerden daha sadık kılar; doğru kılmaz.
+
+Kainth (2026), bir kararın itiraz edilebilir olup olmadığının herhangi bir açıklama yazılmadan önce belirlendiğini savunur; çünkü yalnızca bir eğitimcinin kendi puanlamasıyla eğitilen soru başına bir sınıflandırıcının eğitim verisi tam olarak belirtilebilir ve çıktıları yinelenebilirdir, istek metniyle yönlendirilen üretici bir puanlayıcıda ise ikisi de yoktur ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Hesap verebilirlik böylece bir iletişim sorunu değil bir mimari seçimi hâline gelir ve üretici bir model için bulduğu yer, bir puanlayıcının zaten onayladığı yorumları yazmaktır.
 
 **Bir modelin neyi kullandığını söylemesi, veri kadar model ailesine de bağlıdır.** Tek bir kohort üzerinde yedi model boyunca [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar ve ark. (2026)]], sembolik yaklaşımların bilişsel ve [[motivation|motivasyonel]] etkenlere, alt-sembolik modellerin bilişsel yönlere, öğrenilmiş bilgiye ve cinsiyete yaslandığını, her ikisinin de üstbilişsel etkenleri büyük ölçüde gözden kaçırdığını, sinir-sembolik modelin ise daha bütünleşik bir küme kullandığını bulmuştur. Aynı öğrenciler ve aynı göstergeler, neyin önemli olduğuna dair farklı anlatılar üretmiştir; böylece [[learning-theories|öğrenme kuramıyla]] uyum, doğrulukla değil atıflarla ilgili bir iddiaya dönüşmektedir.
 

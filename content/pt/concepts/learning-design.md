@@ -1,7 +1,7 @@
 ---
 title: Desenho da aprendizagem
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-17"
@@ -93,6 +97,8 @@ Uma série de três MOOCs faz do fluxo de trabalho do próprio designer o objeto
 O desenho da aprendizagem é a alavanca que decide se a IA produz [[learning-gains|ganhos de aprendizagem]] ou apenas desempenho inflado por IA. A evidência é consistente nisso: **a mesma ferramenta de IA rende grandes ganhos ou dano líquido, dependendo de como a experiência de aprendizagem é desenhada em torno dela.** [[instructional-guidance-genai-learning|Hou et al.]] mostraram que um referencial de prompting em cinco passos fundamentado em teoria da aprendizagem melhorou significativamente desfechos cognitivos de ordem superior, enquanto o acesso à IA sozinho não o fez; os referenciais de [[genai-mindtool-generative-learning|ferramenta mental]] e [[airis-cognitively-activated-ai-physics-2026|AIRIS]] preservam o trabalho cognitivo de quem aprende, para que resultem ganhos duráveis (e não eficiência de tarefa). Escolhas de desenho que protegem os [[learning-gains|ganhos de aprendizagem]] — andaimes que exigem uma tentativa do estudante, [[formative-assessment|avaliação formativa]] com medidas de desfecho sem auxílio e estrutura pedagógica que mantém quem aprende como agente — espelham o achado do campo (ver [[learning-gains|ganhos de aprendizagem]]) de que a IA é um ganho forte quando orienta e um dano quando responde. Inversamente, aulas integradas com IA mal desenhadas caem na [[cognitive-offloading|lacuna desempenho–aprendizagem]], em que o sucesso aparente mascara ausência de aprendizagem.
 
 Onde um exemplo se situa em relação à tentativa do estudante é uma dessas escolhas: [[worked-examples|exemplos trabalhados]] colocados antes de uma tentativa fornecem estrutura, ao passo que esses mesmos exemplos oferecidos como um gabarito sempre disponível retiram a prática que deveriam preparar.
+
+Com que frequência a alavanca de design é de fato usada é mensurável: uma revisão sistemática de 71 estudos empíricos sobre chatbots educacionais de 2019 a 2023 constatou que 82% foram implantados sem ancorar seu design em uma teoria educacional ou de aprendizagem formal. Isso faz do design não fundamentado uma propriedade do campo implantado, e não de produtos isolados, e é o argumento para codificar a pedagogia no fluxo de trabalho em vez de deixá-la à discrição do modelo ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Orientação prática para designers e desenvolvedores
 

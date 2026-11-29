@@ -7,12 +7,16 @@ technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 translation_of: "concepts/multilingual-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -54,6 +58,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 ## مساوات اور تدریس
 
 کثیر لسانی AI کو ترجمے سے آگے بڑھ کر [[culturally-relevant-pedagogy|ثقافتی طور پر متعلقہ تدریس]] کی عکاسی کرنی چاہیے — ایسا مواد پیدا کرنا جو لسانی اور سیاق و سباق کے لحاظ سے موزوں ہو۔ [[llm-cultural-relevance-k12|K-12 میں LLM کی ثقافتی مطابقت]] اور [[scaffolding-critical-engagement-genai-minority-students|اقلیتی طلبہ میں GenAI کے ساتھ تنقیدی شمولیت]] کے مطالعے دکھاتے ہیں کہ لسانی اور ثقافتی ہم آہنگی یہ طے کرتی ہے کہ طلبہ کو واقعی فائدہ ہوتا ہے یا نہیں۔ اگر اِسے حل نہ کیا جائے تو AI میں یک لسانی تعصب [[digital-divide|ڈیجیٹل تقسیم]] کو گہرا کرتا ہے اور [[equity-in-ai-education|مساوات]] کو [[global-south|عالمی جنوب]] میں کمزور کرتا ہے۔
+
+آسٹریلیا کی 28 یونیورسٹیوں کے تعلیم سے متعلق AI اصولوں کے آڈٹ نے پایا کہ اِن 28 میں سے کسی نے بھی غیر انگریزی بولنے والے پس منظر کے طلبہ کا ذکر نہیں کیا۔ زبان کا ذکر صرف ایڈتھ کاؤن میں ایک اجازت شدہ استعمال اور بانڈ میں AI ترجمے پر پابندی تک محدود تھا، جو سوال کو اداراتی اصول کے بجائے انفرادی کورسوں کے حوالے کر دیتا ہے ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]])۔
 
 زبانوں کے باہمی استعمال (ٹرانس لینگویجنگ) وہ سہولت ہے جو جنریٹو [[conversational-ai|چیٹ بوٹس]] شامل کرتے ہیں اور پہلے کے زبان کے اوزاروں میں نہیں تھی۔ 24 مطالعات کے [[meta-analysis-systematic-review|منظم جائزے]] میں سیکھنے والوں نے اپنی زبان میں سیاق و سباق والے فقرے اور وضاحتیں مانگیں تاکہ ہدف زبان میں اُترنے کا پل بن سکیں — جائزہ لینے والے اِس استعمال کو نئی ذیلی سہولت قرار دیتے ہیں، پرانی سہولت کا نیا روپ نہیں ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]])۔
 

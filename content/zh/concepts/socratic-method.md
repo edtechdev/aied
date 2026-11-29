@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: 苏格拉底方法
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T03:14:54-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,10 +12,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-16T05:34:25-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -98,6 +102,8 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 在[[medical-education|临床]]问诊训练中，[[ai-standardized-patient-scaffolding-medical-2026|MeduAI-SP试验（Yang等人，2026）]]让[[pedagogical-agent|导师智能体]]仅在标记出的需求上给出苏格拉底式提示——遗漏关键病史、过早下结论、对话僵局或沟通破裂——并将其表述为反思性问题，例如所收集的信息是否足以支持首要诊断。在该苏格拉底式支架下受训的学生，在"表达共情"这一可观察清单条目上高出31个百分点（Holm校正 P = 8.30e-4），在1–5分量表的OSCE沟通域上高出0.90分（P = 4.50e-4），将"不给答案的提问"与可测量的以患者为中心的沟通增益联系起来，而非与诊断准确率（84% 对 86%；P = 1.000）。
 
 保真度并不因配置而得到保证：一个按目的配置的ISLE促进者恢复了学生曾颠倒的"先预测后测验"顺序，但当被要求"直接告诉我们"哪个罐更重时，它给出了无人测量过的质量数值，从提问越界到了编造数据（[[embodied-inquiry-ai-facilitator-physics-2026|Tufino 与 Damiani（2026）]]）。
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan 等（2026）]]在一门本科课程中梳理出一套八步 GenAI 苏格拉底工作流，发现 45 份反思中有 22 份含有明确的元认知语言，且各步骤的评分很高；但没有测量任何学习结果。
 
 ## 研究证据
 

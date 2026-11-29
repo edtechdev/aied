@@ -1,7 +1,7 @@
 ---
 title: Ansiedade e estresse
 created: "2026-08-25T09:40:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 level: [adult learning]
 translation_of: concepts/anxiety-and-stress
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -64,6 +68,9 @@ Além do proctoring, o próprio uso da IA gera ansiedade — sobre ser substitu�
 - [[ai-anxiety-strategic-regulation-writing-2026|Kim (2026)]] conclui que **a ansiedade em relação à IA pode ser produtiva**: maior ansiedade associou-se positivamente a comportamentos de verificação e revisão (β = 0,24, p < 0,01), e a capacidade avaliativa previu o [[student-engagement|engajamento]] ativo (β = 0,46, p < 0,001). Os quatro tipos regulatórios de Kim (Dependência Acrítica 18,7%, Integração Seletiva 34,6%, Transformação Avaliativa 31,8%, Rejeição Estratégica 14,9%) mostram que o escrutínio movido pela ansiedade pode transformar estudantes em usuários mais deliberados e autorregulados da [[generative-ai|IA generativa]], em vez de adotantes passivos. Isso reenquadra a ansiedade em relação à IA, de barreira para um sinal potencialmente útil que estimula um escrutínio mais atento.
 
 Esse reenquadramento tem um limite na fala: entre 708 [[multilingual-learning|aprendizes de inglês]], o vínculo ansiedade de fala–disposição foi de −0,371 em baixa autoeficácia de fala, mas +0,137 em alta, com apenas 55 participantes (7,8%) acima do limiar superior de Johnson–Neyman ([[ai-speaking-practice-communicative-readiness-2026|Wang & Li (2026)]]).
+- **A ansiedade não é o inverso da prontidão.** Duas amostras de professores de 2026 colocam a ansiedade junto do engajamento, e não contra ele: [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente et al. (2026)]] constataram correlação positiva com atitudes favoráveis (ρ = 0,28) e com fluxo digital (ρ = 0,26) em 298 professores em formação inicial, e [[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu et al. (2026)]] encontraram correlações próximas de zero com ansiedade de dependência e tecnostresse em 284 professores chineses de K-12.
+
+- **Um construto de estresse do lado do professor, distinto da ansiedade em relação à IA.** [[zhao-genai-stress-scale-k12-teachers-2026|Zhao, Li, Fang e Long (2026)]] desenvolveram e validaram inicialmente a Escala de Estresse com GenAI para professores chineses de K-12 (T-GenAISS) com 612 respondentes, modelando o estresse com GenAI como uma avaliação transacional — exigências que excedem os recursos —, e não como um medo flutuante da tecnologia. Emergiram sete dimensões, entre elas dependência tecnológica, substituição no emprego, violação de privacidade e contrariedade à ética, de modo que o construto é ligado ao estímulo e específico de professores, e não uma instância renomeada da ansiedade de quem aprende em relação à IA.
 
 - **Uma segunda interação, na direção oposta.** Entre 898 estudantes universitários chineses e malaios, a inclinação da autoeficácia para a disposição foi de 0,24 em baixa ansiedade de fala e 0,52 em alta, de modo que a eficácia se convertia em disposição mais facilmente à medida que a ansiedade subia ([[chen-human-ai-conversation-l2-willingness-to-communicate-2026|Chen & Wang, 2026]]).
 - Os [[acceptance-ai-english-tools-2026|estudos de aceitação]] mostram que a ansiedade molda se os estudantes adotam ferramentas de IA, e a [[teacher-education-ai-literacy-sdt-2026|pesquisa em formação de professores]] liga a ansiedade em relação à IA à motivação e à [[self-regulated-learning|autorregulação]].

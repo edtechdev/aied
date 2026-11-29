@@ -1,7 +1,7 @@
 ---
 title: Kişiselleştirilmiş Öğrenme
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T09:46:14-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -105,11 +109,13 @@ Bernstein ve Sibia (2026), ilgi kişiselleştirmesi ile uzmanlık kişiselleşti
 
 Kişiselleştirmenin üçüncü ekseni *hedeftir* ve YZ planlayıcılarının en kötü başa çıktığı girdi budur. [[personapath-personalized-learning-paths-2026|Liu ve ark. (2026)]] 2.000 sentetik öğrenen kimliğini, 347 ders kitabından ve 4.092 kavramdan oluşan bir ön koşul grafiğiyle eşleştirdi ve on YZ modelinden, bir öğrenenin belirtilen hedef birime ulaşması için adım adım hangi bilgiyi çalışması gerektiğini planlamalarını istedi. Modeller yapısal olarak sağlam müfredatlar üretti — DeepSeek-V3.1, ön koşul ve halüsinasyon geçerliliğinde %90,9’a ulaştı — ancak bunları öğrenene uyarlamada başarısız oldu: uyarlanabilirlik en fazla %44,7’de zirve yaparken, DeepSeek-V3.1’in Temel Eğitim’deki nihai geçiş oranı %29,5, Yükseköğretim’de %14,6 oldu; kimlikten ustalık alanını çıkarmak, geçerliliği neredeyse değiştirmeden uyarlanabilirliği 26,1 yüzde puana kadar düşürdü. Tüm yolu tek geçişte üretmek, etkileşimli üretmek yerine, geçerliliği 30,8 puana kadar artırırken uyarlanabilirliği 28,8 düşürdü. “Kişiselleştirilmiş” iddiası, bir öğrenenin durumuna yanıt verme iddiasıdır ve durum değişkeni, bu planlayıcıların en kolay vazgeçebileceği parçadır — yukarıdaki ölçüm kaygısının bir hesaplama karşılığı.
 
-Dördüncü eksen, bireysel öğrenen yerine *hedef kitle*dir: [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]], mevcut bir dersi adı belirtilmiş bir meslek grubu için (sağlık, finans veya enerji) yeniden üretir; uzman değerlendiricileri sektörel çerçevelenmiş sürümleri kişiselleştirme derinliğinde 0,32 puan daha yüksek puanlarken (3,97’ye karşı 3,65), kitle ayarı geride kaldı (3,52). Birey yerine bir kohorta uyarlamak, kişiselleştirmenin daha ucuz ve daha ele alınabilir bir biçimidir; ancak onu ölçen rubrik, değerlendirilen uyumu değerlendirdi, öğrenen çıktılarını değil.
+Dördüncü eksen, bireysel öğrenen yerine *hedef kitle*dir: [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]], mevcut bir dersi adı belirtilmiş bir meslek grubu için (sağlık, finans veya enerji) yeniden üretir; uzman değerlendiricileri sektörel çerçevelenmiş sürümleri kişiselleştirme derinliğinde 0,32 puan daha yüksek puanlarken (3,97’ye karşı 3,65), kitle ayarı geride kaldı (3,52). Birey yerine bir kohorta uyarlamak, kişiselleştirmenin daha ucuz ve daha ele alınabilir bir biçimidir; ancak onu ölçen [[rubrics|rubrik]], değerlendirilen uyumu ölçtü, öğrenen çıktılarını değil.
 
 Kişiselleştirme, bir insan sunucunun önüne geçebilir: geniş çapta bir çevrimiçi kursa katılan öğrenciler (493 katılımcı) YZ tarafından üretilmiş kişiselleştirilmiş videoları, kişiselleştirilmemiş insan kayıtlı videoların üzerinde sıraladı (ortalama sıra 2,26’ya karşı 2,69) ve %88,4’ü bir kişiselleştirilmiş videoyu birinci sıraya yerleştirdi; insan kayıtlı videolar için bu oran %73,8 idi ([[personalized-ai-generated-videos-preference-2026|Tomlinson ve ark. (2026)]]).
 
 Kişiselleştirme ayrıca üç öğrenen değişkenini gerçek bir ikinci dil platformunda tek bir hatta birleştirebilir: [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi ve ark. (2026)]], 7.346 öğrenenin NedBox günlükleri üzerinde tercih, yeterlik ve etkileşim modellerini birleştirir. Materyalleri hafif EASE önericiyle sıralar (AUROC 0,955), ilk 10’u DeepIRT yeterlik tahminleriyle yeniden sıralar (en iyi MCC 0,34) ve bir sağkalım ormanının yüksek bırakma riski işaretlediği öğeleri filtreler (C-index 0,662). Her öğrenenin giriş zorluğu, doğru yanıtın tahmini olasılığının 0,75’e en yakın olduğu düzeye ayarlanır.
+
+**Üretici YZ, öğrenme stilleri sorusunu yeniden açıyor ama onu çözmüyor.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela ve Kodagoda (2026)]], Üretici YZ'yi VARK, Kolb, Felder-Silverman ve Honey & Mumford modelleriyle eşleştiren 41 çalışmayı gözden geçirdi ve değerin, sabit bir stil tercihini eşleştirmekte değil, çok kipli esneklikte — aynı içeriğin birden çok biçimde aynı anda sunulmasında — olduğunu buldu. Derleme ayrıca öğrenme stili kuramlarının sağlam ampirik kanıttan yoksun olduğuna dair uzun süredir dile getirilen eleştiriyi de kaydeder.
 
 ## Kanıt ne kadar güçlü
 
@@ -126,6 +132,7 @@ GRADE kesinliği çok düşük olarak derecelendirilmiştir. Dürüst okuma, nok
 ## Terminolojik belirsizlik
 
 “Kişiselleştirilmiş öğrenme”nin geniş, gevşek tanımlı bir şemsiye terim olması yinelenen bir sorundur. Sistematik derlemeler ([[khalifeh-redefining-personalized-learning-ai-2026|Khalifeh ve ark., 2026]]), [[adaptive-learning|uyarlamalı öğrenme]], bireyselleştirilmiş öğretim, özelleştirilmiş öğrenme ve kişiselleştirilmiş öğrenmenin birbirinin yerine kullanıldığını, evrensel olarak kabul görmüş bir tanım bulunmadığını ortaya koyar — bu, araştırma sentezini ve kanıta dayalı uygulamayı karmaşıklaştıran kavramsal bir belirsizlik kaynağıdır. Alan, giderek daha fazla, “kişiselleştirilmiş” sözcüğünün muğlak bir etiket yerine kesin ve kanıta dayalı bir iddiayı belirtmesi için bütünleşik bir çerçeve ve tanım çağrısında bulunmaktadır (bu nokta, bir [[limitations-in-aied-research|zayıf kavram kullanımı eleştirisi]] ile bir kez daha pekişmektedir).
+
 ## Uygulama için çıkarımlar
 
 **Eğitmenler için**

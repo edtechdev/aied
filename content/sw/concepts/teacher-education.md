@@ -1,7 +1,7 @@
 ---
 title: "Elimu ya walimu"
 created: "2026-10-13T07:35:15-04:00"
-updated: "2026-11-24T17:30:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,10 +10,14 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -108,6 +112,7 @@ Zaidi ya maudhui na imani, maandalizi ya walimu yanatumia zaidi **madarasa yaliy
 - **Funga pengo la kudai-dhidi-ya-kutekeleza.** Walimu mara nyingi wanadai ujuzi wa kiutendaji wa AI lakini wanapata shida kuzitumia kwa njia ya kididaktiki; buni maendeleo ya kitaaluma yanayohama kutoka maarifa hadi mazoezi yanayotekelezwa ([[teachers-ai-knowledge-genai-lesson-planning-2026|upangaji wa somo]]).
 - **Pima uwezo badala ya kujiamini.** [[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]] anadai kwamba TPACK inayojitangaza na udhibiti unaohisiwa wa kitabia vinaweza vyote kuonyesha kujiamini kwa jumla, na anapendekeza kupima utayari kwa kazi za kubuni somo na kazi za kutathmini ilani badala ya kujitangaza peke yake, akiweka uwezo wa AI-TPACK kabla ya mtazamo na nia.
 - **Tumia mazoezi yaliyosimuliwa ili kupandisha maandalizi.** Madarasa yaliyosimuliwa ya mtindo wa [[educasim-cs1-instructional-practice|EducaSim]] yanawapa walimu-wanafunzi mazoezi ya gharama ndogo, ya mara kwa mara yenye maoni — nyongeza ya mafunzo ya moja kwa moja yaliyopunguzwa.
+- **Jenga matumizi yenye uwajibikaji kupitia mazoezi ya ubunifu, si kufichuliwa.** Miongoni mwa walimu 298 wa awali, [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente, Martín-Sánchez na Del Moral-Marcos (2026)]] waligundua ubunifu (β = 0.42) na mtiririko wa kidijitali (β = 0.37) vilitabiri mwelekeo wa matumizi yenye uwajibikaji wakati marudio ya matumizi ya GenAI hayakufanya hivyo.
 
 - **Shughulikia imani na uaminifu.** [[self-efficacy|uwezo binafsi]] inatabiri AI-TPACK huku imani thabiti za kufundisha za kawaida zikiweza kuwa kizuizi, na [[trust|uaminifu]] inaundwa na uwazi/usawa — shughulikia sababu hizi za kisaikolojia, si tu ujuzi.
 - **Kurudi nyuma kutoka mielezo ya darasa.** [[preservice-teachers-responsible-genai-2026|Kohnke na wenzake (2026)]] waliwauliza **walimu 17 wa awali** katika chuo kikuu cha Hong Kong na walifanya kazi kurudi nyuma kutoka mielezo inayotarajiwa ya darasa hadi mahitaji ya kubuni elimu ya walimu. Walimu wa awali walizitisha wasiwasi kuhusu **[[academic-integrity|uadilifu wa kitaaluma]], faragha, na kuhifadhi ujuzi muhimu wa binadamu** katika mazingira yanayoendeshwa na GenAI, yakionyesha athari za [[curriculum-design|mtaala]] ambazo hurekebisha **maadili, [[privacy|faragha]], na ujuzi wa AI** (pamoja na ujuzi wa ufikiri mahususi) katika maandalizi yote ya walimu badala ya kuchukulia matumizi yenye uwajibikisho kuwa nyongeza.

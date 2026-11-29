@@ -1,7 +1,7 @@
 ---
 title: Aprendizagem baseada em investigação
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-11-08T12:02:41-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -9,10 +9,14 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -32,21 +36,21 @@ connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-probl
 ## Perguntas para refletir
 
 - A aprendizagem baseada em investigação se centra nas questões colocadas pelo estudante e no próprio processo de investigação. Como é diferente uma aprendizagem movida pela sua própria questão de uma movida pela questão de outra pessoa?
-- A página pergunta se a IA serve como "co-investigador" que apoia sua investigação ou como substituta que contorna o trabalho cognitivo. Quando você usa a IA para explorar uma questão, quem está investigando?
+- A questão é se a IA serve como "co-investigador" que apoia sua investigação ou como substituta que contorna o trabalho cognitivo. Quando você usa a IA para explorar uma questão, quem está investigando?
 - A evidência sobre a investigação apoiada por IA é mista: ela melhorou o desempenho criativo e as atitudes, mas não a [[problem-solving|resolução crítica de problemas]] em um estudo, e aprofundou a compreensão conceitual sem aumentar o [[ai-literacy|letramento em IA]] em outro. O que isso sugere sobre o que a IA sozinha pode e não pode desenvolver?
 - Se tratar o produto da IA como autoritativo arrisca excesso de confiança e conclusões superficiais, como você ensinaria os estudantes a avaliar respostas geradas por IA como parte do ciclo de investigação?
-- A página conecta a investigação à falha produtiva — estudantes explorando antes da instrução, de modo que a própria dificuldade prepara a aprendizagem. Como uma IA que retém respostas e elicia múltiplas tentativas poderia apoiar essa dificuldade em vez de removê-la?
+- A investigação se conecta à falha produtiva: os estudantes exploram antes da instrução, de modo que a própria dificuldade prepara a aprendizagem. Como uma IA que retém respostas e elicia múltiplas tentativas poderia apoiar essa dificuldade em vez de removê-la?
 - Qual é o papel do facilitador quando a IA reduz o atrito de fazer perguntas? Se os estudantes conseguem respostas instantâneas, o que o instrutor precisa agora andaimentar que não precisava antes?
 
 ## Introdução
 
 A aprendizagem baseada em investigação se centra nas questões colocadas pelo estudante e no próprio processo de investigação, tipicamente avançando por fases (orientação → conceituação → investigação → discussão → conclusão). Ela é a família mais ampla dentro da qual a [[problem-based-learning|aprendizagem baseada em problemas]] e a [[project-based-learning|aprendizagem baseada em projetos]] frequentemente se aninham: a IBL enfatiza o *processo de questionamento e descoberta*, a PBL o *problema* mal-estruturado e a aprendizagem baseada em projetos o *artefato* tangível.
 
-## Como a aprendizagem baseada em investigação aparece na base de conhecimento
+## Como a aprendizagem baseada em investigação aparece na pesquisa
 
-**A IA como co-investigador.** Uma [[meta-analysis-systematic-review|revisão sistemática]] do ChatGPT para a aprendizagem baseada em investigação em STEAM ([[jiang-chatgpt-inquiry-steam-review-2026|Jiang, 2026]], 24 estudos) constatou que o ChatGPT foi usado principalmente nas fases de conceituação, investigação e discussão — como ferramenta de aprendizagem, tutor, par de aprendizagem, especialista de domínio e assistente de [[teacher-role|ensino]]. Esse uso melhorou o desempenho, o [[critical-thinking|pensamento crítico]], o [[student-engagement|engajamento]] e a motivação, ao mesmo tempo que colocava riscos de excesso de confiança, [[hallucination-risk|alucinação]] e conclusões superficiais quando o produto era tratado como autoritativo.
+**A IA como co-investigador.** Uma [[meta-analysis-systematic-review|revisão sistemática]] do ChatGPT para a aprendizagem baseada em investigação em STEAM ([[jiang-chatgpt-inquiry-steam-review-2026|Jiang et al. (2026)]], 24 estudos) constatou que o ChatGPT foi usado principalmente nas fases de conceituação, investigação e discussão — como ferramenta de aprendizagem, tutor, par de aprendizagem, especialista de domínio e assistente de [[teacher-role|ensino]]. Esse uso melhorou o desempenho, o [[critical-thinking|pensamento crítico]], o [[student-engagement|engajamento]] e a motivação, ao mesmo tempo que colocava riscos de excesso de confiança, [[hallucination-risk|alucinação]] e conclusões superficiais quando o produto era tratado como autoritativo.
 
-**A colocação de problemas como ponto de partida.** Um quase-experimento com 97 alunos do terceiro ano ([[dai-chatbots-problem-posing-primary-2026|Dai, 2026]]) mostrou que os [[conversational-ai|chatbots]] de GenAI superaram significativamente os motores de busca na colocação de problemas de ciências, melhorando a qualidade das questões e produzindo [[network-analysis|redes]] epistêmicas mais integradas, ao mesmo tempo que reduziram a carga cognitiva.
+**A colocação de problemas como ponto de partida.** Um quase-experimento com 97 alunos do terceiro ano ([[dai-chatbots-problem-posing-primary-2026|Dai et al., 2026]]) mostrou que os [[conversational-ai|chatbots]] de GenAI superaram significativamente os motores de busca na colocação de problemas de ciências, melhorando a qualidade das questões e produzindo [[network-analysis|redes]] epistêmicas mais integradas, ao mesmo tempo que reduziram a carga cognitiva.
 
 **Padrões de nível cognitivo na IBL movida por LLM.** Um estudo exploratório de 117 transcrições de entrevista e registros de interação ([[luo-ibl-patterns-llm-bloom-2026|Luo et al.]]) identificou 14 padrões de interação ao longo dos níveis cognitivos de Bloom, mostrando como o conhecimento prévio dos estudantes molda o uso de LLM e destacando a necessidade de andaimento que mire os estágios de pensamento de ordem superior e mitigue o excesso de confiança.
 
@@ -60,9 +64,9 @@ A aprendizagem baseada em investigação se centra nas questões colocadas pelo 
 
 ## Por que a aprendizagem baseada em investigação importa para a integração da IA
 
-A estrutura da IBL, movida por questões e focada no processo, é a casa natural para o uso produtivo da IA: os estudantes aprendem *com* a IA como parceira, e não *dela* como substituta. A evidência da base de conhecimento converge em uma tensão central — a IA pode reduzir o atrito da recuperação de informação e da formulação de questões (reduzindo a [[cognitive-offloading|carga cognitiva]] e possibilitando [[reflection|reflexão]] mais profunda), mas, sem andaimento de desenho, arrisca o excesso de confiança e o contorno da cognição de ordem superior. O papel do facilitador, o desenho dos andaimentos e o ensino explícito de habilidades de avaliação são as alavancas que decidem se a IA aprofunda ou desloca a investigação.
+A estrutura da IBL, movida por questões e focada no processo, é a casa natural para o uso produtivo da IA: os estudantes aprendem *com* a IA como parceira, e não *dela* como substituta. A evidência converge em uma tensão central — a IA pode reduzir o atrito da recuperação de informação e da formulação de questões (reduzindo a [[cognitive-offloading|carga cognitiva]] e possibilitando [[reflection|reflexão]] mais profunda), mas, sem andaimento de desenho, arrisca o excesso de confiança e o contorno da cognição de ordem superior. O papel do facilitador, o desenho dos andaimentos e o ensino explícito de habilidades de avaliação são as alavancas que decidem se a IA aprofunda ou desloca a investigação.
 
-Um estudo substitui o facilitador, em vez de acrescentar uma ferramenta ao lado dele. Em um curso de farmacologia de quatro semanas, 136 estudantes do segundo ano de medicina foram divididos entre aprendizagem baseada em problemas conduzida por facilitador e conduzida por IA. Ambos os braços ganharam significativamente nos testes de múltipla escolha pré/pós e a diferença entre grupos não foi significativa (p = 0,474), mas os grupos conduzidos por facilitador pontuaram mais alto em pensamento crítico (14,75 contra 13,09, p < 0,001) e na rubrica de [[group-work|avaliação em grupo]] (26,51 contra 24,74, p = 0,035) ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty e Rao, 2026]]). Os resultados de investigação se dividiram por tipo: o conhecimento de conteúdo sobreviveu à substituição e o processo de raciocínio não, que é o que significa dizer que o facilitador é a alavanca.
+Um estudo substitui o facilitador, em vez de acrescentar uma ferramenta ao lado dele. Em um curso de farmacologia de quatro semanas, 136 estudantes do segundo ano de medicina foram divididos entre aprendizagem baseada em problemas conduzida por facilitador e conduzida por IA. Ambos os braços ganharam significativamente nos testes de múltipla escolha pré/pós e a diferença entre grupos não foi significativa (p = 0,474), mas os grupos conduzidos por facilitador pontuaram mais alto em pensamento crítico (14,75 contra 13,09, p < 0,001) e na [[rubrics|rubrica]] de [[group-work|avaliação em grupo]] (26,51 contra 24,74, p = 0,035) ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty e Rao, 2026]]). Os resultados de investigação se dividiram por tipo: o conhecimento de conteúdo sobreviveu à substituição e o processo de raciocínio não, que é o que significa dizer que o facilitador é a alavanca.
 
 ### Falha produtiva e investigação
 

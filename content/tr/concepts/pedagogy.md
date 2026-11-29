@@ -8,11 +8,15 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+source_updated: "2026-11-22T12:23:33-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -61,6 +65,7 @@ Tekil öğretim stratejileri ve pedagojiler, ailelere gruplandırılmış zengin
 [[research-methods-aied|Araştırma]], pedagojiyi yapay zeka ve öğretimin kesişiminde birkaç biçimde inceler:
 
 - **Pedagojik ajan olarak yapay zeka.** YZ araçları pedagojileri gömer — [[socratic-method|Sokratik sorgulama]] üzerine kurulmuş bir [[intelligent-tutoring|özel ders öğretmeni]] öğrencileri akıl yürütmeye yönlendirir, oysa yanıt üreten bir sohbet botu doğrudan sunuma yönelebilir (pedagojik duruşun neden önemli olduğu konusunda bkz. [[reducing-ai-misuse|YZ kötüye kullanımını azaltma]]). [[agentic-ai|Ajani YZ]] literatürü, ajanları öğretim tasarımı kuramında temellendirmenin sıradan [[prompt-engineering|istek metni yazımından]] üstün performans gösterdiğini ortaya koyar. [[genai-didactic-pedagogical-mediator-2026|Moganadas ve ark. (2026)]] bu rolü biçimsel olarak yeniden çerçeveler: GenAI’yı dışsal bir tamamlayıcı ya da tehdit olarak gören diyalog kurallı bir öğretmen–[[student-modeling|öğrenci modeli]] yerine, GenAI’nin kurumlar ve paydaşlar tarafından yönetilen paylaşılan bir didaktik aracılık alanında sınırlı bir *didaktik-pedagojik aracı* olarak işlediği iç içe geçmiş bir **öğretmen–öğrenci–GenAI üçlü modeli** önerir — bu da öğrenme aracılığı, öğretmen rolünün dönüşümü, YZ okuryazarlığı ve öğrenen etkenliği, YZ şeffaf [[process-oriented-assessment|süreç odaklı değerlendirme]] ve kurumsal [[governance|YZ yönetişimi]] üzerine araştırılabilir beş önerme üretir.
+- **Temellendirme yapısaldır, üslup değil.** [[jeon-isd-agent-bench-2026|ISD-Agent-Bench]]'te üretilen 25.795 öğretim tasarımı senaryosu üzerinden, klasik öğretim sistemleri tasarımı (ISD) çerçevelerini akıl yürütmeyle birleştiren ajanlar hem yalnızca kurama hem de yalnızca tekniğe dayanan yapılandırmalardan daha iyi performans gösterdi; bu da pedagojik temellendirmenin bir istek metni üslubu değil, mimari bir avantaj olduğunu gösteriyor.
 - **Pedagoji yapay zekanın etkisini belirler.** Yinelenen bir bulgu, YZ’nin *nasıl* kullanıldığının *kullanılıp kullanılmadığı* kadar önemli olduğudur. [[instructional-guidance-genai-learning|Öğretimsel rehberlik araştırması]] ve [[generative-ai-guardrails-harm-learning|koruyucu tedbirli özel ders RCT’leri]], aynı YZ’nin pedagojik sarmalayıcıya bağlı olarak zarar verebileceğini ya da yardım edebileceğini gösterir (yanıtlara karşı ipuçları, yapılandırılmışa karşı açık kullanım).
 - **Pedagojik bilgi teknik bilginin önündedir.** 46 öğretmen ve 2.832 öğrenci üzerinden, öğretmenin pedagojik YZ bilgisi, öğrencilerin YZ’yi sosyal iyilik için algılamalarını ve YZ öğrenme niyetlerini öngörürken, teknik bilgi tek başına yetersizdi — ve ikisi de öğrencilerin YZ bilgisini öngörmedi ([[pedagogy-first-technology-second-teacher-knowledge-2026|Shen ve ark. (2026)]]).
 - **İdari işi boşaltmak, YZ’nin en net katkıda bulunduğu yerdir.** 28 çalışmanın bir PRISMA derlemesi, YZ’nin en sık öğretim planlamasını ve [[assessment|değerlendirme tasarımını]] güçlendirdiğini, en sık bildirilen faydasının notlandırma, geri bildirim ve ilerleme izlemenin otomasyonu olduğunu bulmuştur (18 çalışma, \%64,2) — oysa pedagojik hizalama en çok anılan zorluktur (14) ([[kibar-ilgaz-ai-instructional-design-review-2026|Kibar ve Ilgaz (2026)]]).

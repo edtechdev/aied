@@ -1,7 +1,7 @@
 ---
 title: Uwezo wa Mwalimu katika AI
 created: "2026-10-13T06:05:00-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -158,6 +162,8 @@ Mafunzo bila muda katika ratiba hayawafikii wanafunzi. Mapitio ya nchi nne ya iR
 Utafiti wa kisaikolojia uliunda Kipimo cha Ujuzi wa AI cha Walimu (TAILS) kupima ujuzi wa AI ndani ya [[teacher-education|elimu ya walimu wa lugha]], kikitekeleza vipimo sita vya mfumo wa ED-AI. Kifaa hicho kinashughulikia pengo la tathmini zilizoandikwa kwa wanafunzi au watumiaji wa jumla badala ya walimu.
 
 Mazingira ya vyombo yenyewe yamekaguliwa tangu hapo. [[assessing-teachers-ai-literacy-measurement-tools-2026|Mapitio ya kimfumo ya 2026 ya Zainal, Mohd Matore na Maat ya zana za kupimia ujuzi wa AI wa walimu]] yanalinganisha kile vipimo vinavyopatikana hupima kwa kweli na mahali vinapotofautiana, jambo la kwanza kusoma kabla ya kuchukua kimoja.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi na Wang (2026)]] walijenga GAIRS-T ili kufunika kile vyombo hivyo vinaacha nje: mgawanyo wa kazi kati ya binadamu na AI na uwakala mahususi, vipimo viwili vinavyoeleza kile mwalimu anachokabidhi na kile anachokagua. Kwa walimu 284 wa K-12 wa China, mfano wa vipengele sita ulilingana vizuri na data (CFI = 0.985, RMSEA = 0.044).
 
 Ushahidi kwamba programu inaweza kusukuma uwezo ni mwembamba kuliko fasihi ya vyombo. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] anaripoti majaribio ya nusu katika taasisi sita za Uzbekistan ambapo sehemu ya walimu tarajali katika ngazi ya juu ilipanda kutoka 13.9% hadi 47.9%, lakini matokeo yalibaki kama marudio yaliyojumlishwa na kila mwanafunzi alipimwa na mwalimu wake mwenyewe.
 

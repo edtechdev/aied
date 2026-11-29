@@ -2,17 +2,21 @@
 connected_resources: [mglearn]
 title: "Aprendizagem multilíngue"
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ A aprendizagem multilíngue é uma dimensão central de equidade da [[ai-educati
 ## Equidade e pedagogia
 
 A IA multilíngue precisa ir além da tradução para refletir [[culturally-relevant-pedagogy|pedagogia culturalmente relevante]] — gerando conteúdo que é linguística e contextualmente adequado. Estudos sobre [[llm-cultural-relevance-k12|relevância cultural de LLMs no K-12]] e [[scaffolding-critical-engagement-genai-minority-students|engajamento crítico com IA generativa entre estudantes minoritários]] mostram que o alinhamento linguístico e cultural molda se os estudantes de fato se beneficiam. Não enfrentado, o viés monolíngue na IA aprofunda a [[digital-divide|divisão digital]] e solapa a [[equity-in-ai-education|equidade]] ao longo do [[global-south|Sul Global]].
+
+Uma auditoria dos princípios de IA relacionados à educação de 28 universidades australianas constatou que nenhuma das 28 aborda estudantes de origens não anglófonas. As únicas menções à língua foram um uso permitido na Edith Cowan e uma proibição da tradução por IA na Bond, o que deixa a questão para disciplinas individuais, e não para o princípio institucional ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
 A translinguagem é um affordance que os [[conversational-ai|chatbots]] generativos acrescentam e que as ferramentas linguísticas anteriores não tinham. Em uma [[meta-analysis-systematic-review|revisão sistemática]] de 24 estudos, os aprendizes pediram frases e explicações contextualizadas na própria língua como ponte para a língua-alvo — um uso que os revisores classificam como um novo subaffordance, e não como algo reembalado ([[genai-chatbots-language-learning-affordances-review-2026|Lopez e Arabadzhy (2026)]]).
 

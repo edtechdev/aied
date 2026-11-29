@@ -1,7 +1,7 @@
 ---
 title: Değerlendirici Yargı
 created: "2026-10-14T22:05:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-11-21T02:02:25-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -33,11 +37,11 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 ## Dikkate Alınması Gereken Sorular
 
 - İyi yargılayabildiğiniz bir şeyi düşünün. O yargıyı nasıl öğrendiniz — açıkça öğretilerek mi, yaparak ve karşılaştırarak mı — ve bu durum onun nasıl değerlendirilmesi gerektiği konusunda ne ima eder?
-- Bir rubrik mekanik biçimde uygulanabilir de anlaşılabilir de. Bir öğrenci ölçütleri doğru biçimde izliyor ama bir çalışmanın neden diğerini geçtiğini söyleyemiyorsa, değerlendirme fiilen hangi yetkinliği ölçmüştür?
+- Bir [[rubrics|rubrik]] mekanik biçimde uygulanabilir de anlaşılabilir de. Bir öğrenci ölçütleri doğru biçimde izliyor ama bir çalışmanın neden diğerini geçtiğini söyleyemiyorsa, değerlendirme fiilen hangi yetkinliği ölçmüştür?
 - Bir [[llm|language model]] inandırıcı bir çözüm taslağı hazırladığında, öğrenenin geride kalan işi büyük ölçüde yargıdır: neyin korunacağı, neyin düzeltileceği, neyin atılacağı. Bu görev küçültülmüş bir görev midir, yoksa taslağı üretmekten daha mı zordur?
 - Bir öğrenci, bir YZ önerisini iyi okunduğu için kabul edebileceği gibi kendi incelemesinden geçtiği için de kabul edebilir. Dışarıdan bakıldığında teslim edilen iş aynı görünebilir — farkı bir değerlendiricinin görmesini sağlayacak şey ne olurdu?
 - Çok merkezli bir deney, doğrudan [[ai-feedback-quality|AI feedback]]nin en büyük revizyon kazanımlarını ürettiğini, ancak yargının pasif biçimde dışarıdan karşılanması riskini taşıdığını bulmuştur. Bu ödünleşim, geri bildirimi yargıyı atlamak değil inşa edecek biçimde nasıl tasarlayacağınız konusunda ne öneriyor?
-- Akran ve YZ incelemesi kalibrasyonu eğitebilir, ancak her ikisi de gösterişe dönüşebilir. Yargıyı kullanmak yerine sergilemek yerine kullanmak zorunlu olsun diye değerlendirmeyi nasıl tasarlardınız?
+- Akran ve YZ incelemesi kalibrasyonu eğitebilir, ancak her ikisi de gösterişe dönüşebilir. Yargıyı gerçekten kullanmak zorunlu, sergilemek ise yeterli olmasın diye değerlendirmeyi nasıl tasarlardınız?
 
 ## Giriş
 

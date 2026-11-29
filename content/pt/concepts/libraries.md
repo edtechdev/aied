@@ -1,7 +1,7 @@
 ---
 title: "Bibliotecas"
 created: "2026-11-08T16:20:00-05:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -14,10 +14,14 @@ page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
 translation_of: concepts/libraries
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -49,6 +53,8 @@ Uma [[meta-analysis-systematic-review|revisão sistemática]] de 29 estudos publ
 
 A distribuição importa porque descreve uma biblioteca automatizando as partes do seu trabalho que já eram transacionais — a pergunta direcional, o registro de catálogo, a transcrição de chat — enquanto o trabalho que exige julgamento permanece humano. Isso é consistente com a evidência instrucional em outras partes da base de conhecimento: uma bibliotecária embarcada consultada quando um recomendador estava menos confiante tratou sobretudo de questões de avaliação de fontes, não de questões de busca ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
 
+Uma revisão integrativa de uma década de publicações de acesso aberto traça esse movimento como uma mudança da automação específica de tarefas para a assistência conversacional e os serviços responsabilizáveis. [[ogungbo-ai-library-services-integrative-review-2026|Ogungbo (2026)]] relata cinco tendências: um conjunto crescente de aplicações, expectativas mais altas de ajuda conversacional, maior demanda por letramento em IA entre equipe e usuários, acesso desigual entre regiões e instituições, e escrutínio crescente da confiabilidade. A evidência de resultado por trás dessas tendências é fina — a maior parte se apoia em um punhado de pequenas avaliações de serviço —, e a revisão é integrativa, sem reivindicar nenhuma nova exportação de banco de dados ou rede de citações.
+
 ## A camada de busca se desloca
 
 O sistema de descoberta da biblioteca já não é a única rota até o registro. Em uma pesquisa com 236 estudantes universitários dos Estados Unidos, os mecanismos de busca permaneceram dominantes para a recuperação acadêmica, mas a IA generativa havia se tornado uma fonte significativa, com estudantes mais jovens e internacionais mais propensos a usá-la e usuários intensivos mais satisfeitos com as respostas ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Os dados comportamentais complicam o [[self-report-measures|autorrelato]]: em uma universidade chinesa, nove anos de registros de empréstimo cobrindo 3,2 milhões de transações não mostraram mudança de nível ou de tendência no ponto de ruptura da IA generativa em janeiro de 2023, ainda que uma pesquisa paralela com 368 estudantes tenha encontrado uso substitutivo de IA fracamente associado a uma menor intenção de continuar usando o impresso ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). A leitura honesta é que o deslocamento é real na preferência declarada e desigual no comportamento, que é exatamente o tipo de lacuna que uma biblioteca está posicionada para medir e um curso não está.
@@ -58,6 +64,8 @@ O sistema de descoberta da biblioteca já não é a única rota até o registro.
 As bibliotecas oferecem instrução sobre IA antes de terem um [[curriculum-design|currículo]] para isso. Uma revisão sistemática de 32 estudos encontrou a integração passando por LibGuides, tutoriais, oficinas e módulos revisados, com 30 dos 32 estudos publicados em 2024 ou 2025 e 11 dos Estados Unidos ([[mirza-arif-ai-literacy-information-literacy-review-2026|Mirza e Arif, 2026]]). Um mapa cientométrico de 1.669 publicações no mesmo período mostra o centro de gravidade do campo em um pequeno conjunto de periódicos de biblioteconomia, com o *Journal of Academic Librarianship* sendo tanto o veículo mais produtivo quanto o nó central da rede de cocitação de periódicos ([[jabeen-lux-ai-information-literacy-scientometric-2026|Jabeen e Lux, 2026]]). Nenhum dos mapas mostra a prática mudando; ambos mostram uma literatura crescendo mais rápido que a evidência de efeito.
 
 A capacidade da equipe é a restrição recorrente no trabalho de pesquisa: 412 bibliotecários acadêmicos de 38 instituições nigerianas foram estudados quanto às suas estratégias de [[student-engagement|engajamento de estudantes]] no letramento informacional e na instrução sobre IA, e o desenvolvimento de pessoal reaparece nas revisões como a intervenção que as bibliotecas pedem ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). A questão operacional não é se treinar a equipe, mas se o treinamento está vinculado a um serviço que a biblioteca decidiu oferecer.
+
+O quadro de pessoal é onde as revisões discordam da narrativa de substituição. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole e Osuagwu (2026)]] fizeram uma busca PRISMA que reduziu 1.684 registros a 42 estudos e encontraram transformação de papéis, e não substituição: postos dedicados de bibliotecário de IA, funções de IA absorvidas no trabalho de referência, instrução, metadados e gestão, e cinco agrupamentos recorrentes de competências liderados por IA e por [[statistics-and-data-science-education|letramento em dados]] e [[critical-thinking|avaliação crítica]] da saída da máquina. Seu achado sobre treinamento é o prático — a literatura espera [[professional-training|requalificação]] enquanto relata pouco apoio estruturado para ela.
 
 ## Acesso público como questão de IA
 

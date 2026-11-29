@@ -1,7 +1,7 @@
 ---
 title: Kubuni Mtaala
 created: "2026-10-13T05:36:00-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -107,6 +111,8 @@ Matokeo ya ngazi ya mtaala ya uwezo wa mfano ni kwamba ubuni unaopinga AI huisha
 Muundo, si mwelekeo wa ilani, ndicho unafanya uandishi wa AI kuwa wa kuaminika katika uzalishaji: [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] katika mfumo wa Curriculum-as-Code ulipunguza muktadha kwa ukali na kuzalisha nyenzo kwa kisekta katika miktadha 28 ya miradi, ambayo ilipunguza muda wa maandalizi ya mwalimu kutoka kama saa nane hadi saa mbili kwa kila maelekezo na haikuachia [[hallucination-risk|maono yasiyo ya dhana au ya kihesabu]] kwa [[human-in-the-loop-ai|ukaguzi wa binadamu]] kugundua.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha na Lee (2026)]] walifanya sensa ya mtaala mzima badala ya kuchagua kozi, wakawatenganisha kozi zilizotaja AI kwa wazi (1.5%) kutoka kwa washindi wa siri ambao tayari walikuwa wakidhania AI (11.7%), uwekaji kwa takwimu wa pengo la kutaja ambalo hoja za kubuni upya kwa ngazi ya programu mara nyingi hudai bila kupima.
+
+Mbadala uliobuniwa pamoja unaolenga katikati ya shahada ulizalisha aina nne za uwezo, uliojengwa na wanafunzi 16 wa shahada ya kwanza na ya uzamili wa masomo, wataalam 11 wa ufundishaji na wawakilishi saba wa sekta ya teknolojia ya elimu katika warsha tatu. Watafiti walichagua neno uwezo badala ya ujuzi au umahiri, hawakufanya kitu chochote kuwa cha lazima, na walitoa orodha hiyo kama msingi wa mazungumzo zaidi badala ya matokeo ya kujumuishwa ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Viunganisho na dhana zinazohusiana
 

@@ -1,7 +1,7 @@
 ---
 title: 教育人工智能的研究方法
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-11-18T03:13:30-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T12:00:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -46,6 +50,8 @@ connected_articles: [ai-methodologies-science-education-research-2026, access-no
 教育人工智能研究的核心张力在于：对因果推断最强的设计——随机实验——往往是最难在真实课堂中用真实人工智能工具开展的，而最真实的情境（现场部署、案例研究、日志数据分析）提供的因果控制最弱。没有任何单一方法能解决这一点；该领域通过跨方法三角互证、并通过明确每种设计能支撑何种主张而前进。每种方法还带有横切性的局限——可推广性、测量效度、人工智能变化的快速程度、可复现性以及薄弱的理论运用——读者必须加以权衡；见[[limitations-in-aied-research|教育人工智能研究的局限]]。
 
 本页的主题是方法而非发现。[[learning-sciences|学习科学]]是这些方法所服务的实质领域：本页覆盖一项研究应当如何设计、测量与报告，而那一页覆盖该领域已确立的关于人如何学习、学习环境应如何设计的知识，并把基于设计与混合方法视为学习科学的标志性方法，而非众多选项中的两个。
+
+第二个框架问题是分析层级。[[learning-environments-as-systems|作为系统的学习环境]]主张，一项研究测量的究竟是哪一层级——学习者、课程、机构、政策——是一个有后果的理论决定，因为在一个层级上引入的效应会传导到其他层级；只在引入效应的那个层级上做测量的设计，可能完全错过机制。
 
 与本页相邻的是[[ai-assisted-educational-research|人工智能辅助的教育研究]]，它覆盖人工智能作为该领域自身工作的工具：文献检索、筛选、综述自动化、质性编码、分析与写作。其范围包括教学学术之类的实践者研究，并与本页所描述的设计保持区分。
 
@@ -80,6 +86,8 @@ connected_articles: [ai-methodologies-science-education-research-2026, access-no
 工具本身值得单独审视。一份问卷、访谈或日记能确立什么、不能确立什么——以及人们所说与他们所做之间已有记录的差距——汇集在[[self-report-measures|自我报告测量]]页上。
 
 - **范例：**[[acceptance-ai-english-tools-2026|Wu (2026)]]、[[genai-motivation-engagement-2026|Ahmed and Sultan (2026)]]、[[ai-autonomous-learning-accomplishment-2026|Wang and Zhang (2026)]]、[[genai-over-reliance-learning-2026|Gao (2026)]]、[[ai-use-critical-thinking-medical-students-2026|Arshad (2026)]]。
+
+同一传统也可以被拉伸到整门课程上。在一项体验性质性研究中，[[nouri-ai-research-methodology-students-2026|Nouri、Panahi 与 Ghalavand（2026）]]在一门为期 17 周的研究方法课上，从 14 名医学图书馆与信息科学学生那里收集了 138 份体验登记表，然后对这批复现的、与参与者相联的记录做了主题分析。学生把人工智能描述为一个支持性的研究伴侣，它减少了不确定性并帮助他们启动开题，同时也报告了伪造的参考文献、独立推理的削弱，以及对于被允许的使用究竟算学习支持还是作弊的不确定。作者把这读作一个引入认识论与伦理张力的认知中介，并主张研究方法教育需要明确的批判性人工智能素养指引，而不只是工具使用权。
 
 ### 质性方法
 

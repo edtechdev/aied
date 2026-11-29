@@ -1,7 +1,7 @@
 ---
 title: Ensino e aprendizagem online
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,10 +11,14 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -106,7 +110,7 @@ Se a fiscalização é inviável e um agente consegue completar o trabalho, a re
 
 **Mire a propriedade, não a autoria.** [[coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene|Ebrahimzadeh, Shibani e Buckingham Shum]] argumentam que a autoria mista humano–IA mina várias formas de evidência de validade, e propõem a **integridade de coautoria** como evidência de validade em si: violada quando um estudante submete conteúdo gerado por IA que não compreende. Para verificar a compreensão em escala, eles reportam uma **Viva por IA**, um agente conversacional que conduz uma viva voce híbrida com questões de compreensão de tipo e complexidade controláveis, validada por educadores e especialistas em avaliação. Para cursos online, essa é uma forma genuinamente escalável de verificação, e ela produz evidência sobre a compreensão, e não sobre quem estava na sala.
 
-**Leve o exame oral para o online.** [[asynchronous-oral-assessment-2026|Pentland, Lowenthal e Krier (2026)]] entregam os prompts no momento oportuno e pedem aos estudantes que gravem respostas breves e com tempo limitado pela webcam, que eles não podem revisitar, corrigidas contra rubricas embutidas com transcrições geradas automaticamente. Ao longo de dois estudos — um piloto de contabilidade intermediária e um curso de análise de dados — os estudantes pontuaram mais nessas avaliações do que em exames presenciais de múltipla escolha (significativo no segundo estudo, tendência positiva no primeiro), com correlações moderadas entre formatos sustentando a validade convergente; os estudantes reportaram que se preparavam de forma diferente e usavam estratégias de estudo mais ativas. O formato aborda diretamente o problema do assíncrono: o pensamento é executado ao vivo num momento escolhido pelo estudante, a um custo administrativo que não escala com o tamanho da coorte.
+**Leve o exame oral para o online.** [[asynchronous-oral-assessment-2026|Pentland, Lowenthal e Krier (2026)]] entregam os prompts no momento oportuno e pedem aos estudantes que gravem respostas breves e com tempo limitado pela webcam, que eles não podem revisitar, corrigidas contra [[rubrics|rubricas]] embutidas com transcrições geradas automaticamente. Ao longo de dois estudos — um piloto de contabilidade intermediária e um curso de análise de dados — os estudantes pontuaram mais nessas avaliações do que em exames presenciais de múltipla escolha (significativo no segundo estudo, tendência positiva no primeiro), com correlações moderadas entre formatos sustentando a validade convergente; os estudantes reportaram que se preparavam de forma diferente e usavam estratégias de estudo mais ativas. O formato aborda diretamente o problema do assíncrono: o pensamento é executado ao vivo num momento escolhido pelo estudante, a um custo administrativo que não escala com o tamanho da coorte.
 
 **Sequencie o trabalho para que o raciocínio seja comprometido primeiro.** [[brcic-effortless-trap-productive-struggle-2026|Brcic e Frljic (2026)]] enquadram a questão de desenho como **posicionamento**, e não como permissão, e a evidência causal que eles reúnem mostra o resultado virando apenas pelo posicionamento — o mesmo auxiliar sem proteções que deixou estudantes do ensino médio cerca de **17% piores** num exame sem ajuda não fez dano algum depois de ser reconstruído para reter respostas, enquanto um [[intelligent-tutoring|tutor]] bem projetado aproximadamente **dobrou** a aprendizagem. Seu diagnóstico é o que vale guardar: *se deixar a IA entrar fizer a tarefa parecer sem esforço, ela está no lugar errado.* Operacionalmente, isso produz uma sequência que um curso online pode escrever dentro da tarefa — pensar, comprometer-se, usar a IA, criticar, revisar, explicar — em que o passo do comprometimento é o que torna o resto avaliável, porque um artefato produzido do zero não tem histórico de revisão a ser interrogado. Por baixo disso está um estado que esta base de conhecimento nomeia [[metacognitively-discordant-completion-genai-2026|conclusão metacognitivamente discordante]]: trabalho correto e completo submetido por um estudante que sabe que a compreensão nunca chegou, o que num curso assíncrono é indistinguível do sucesso, a menos que o desenho peça algo mais.
 
@@ -132,6 +136,7 @@ Seja qual for a combinação que um instrutor escolha, uma restrição deveria m
 - **Desenhe avaliações resistentes à IA e supervisionadas/sem assistência.** Como a correção online frequentemente não consegue distinguir trabalho assistido de independente, inclua avaliações de livro fechado, supervisionadas ou reveladoras de processo para trazer à tona e desencorajar o uso indevido ([[ai-misuse-learning-harm|dano à aprendizagem por uso indevido de IA]]).
 - **Ensine letramento em IA explicitamente.** Ajude os estudantes a reconhecer padrões de dependência e a calibrar a confiança ([[ai-literacy|letramento em IA]]); construa [[self-regulated-learning|autorregulação]] e [[metacognition|metacognição]] para contra-atacar o offloading.
 - **Embutir a IA no ambiente de aprendizagem, não como acréscimo externo.** Assistentes construídos para o propósito e sintonizados com o contexto, embutidos no curso (como o [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|AIDA]]), superam chatbots externos genéricos e aumentam a aceitação.
+- **Preserve a presença relacional ao automatizar.** Um quadro de letramento em presença social no ensino mediado por IA nomeia três riscos que se acumulam — a automação de tarefas deslocando o engajamento, a diminuição da empatia e uma deriva rumo a decisões guiadas pela eficiência — e os converte em um ciclo de avaliar–identificar–ajustar–testar–refinar para decidir quais tarefas uma ferramenta pode assumir ([[dyer-social-presence-literacy-ai-2026|Dyer et al., 2026]]).
 - **Calibre a facilitação da IA rumo à cautela humana.** Ao usar a IA para moderar discussões, prefira configurações que intervêm com parcimônia ([[llm-facilitation-timing-online-discussions|Tsirmpas et al.]]).
 - **Desenhe para as restrições da vida adulta.** Para estudantes adultos e a distância, priorize acesso móvel, capacidade offline e disponibilidade assíncrona ([[ai-adult-learning-guidelines-dis2026|diretrizes AI-ALOE]]).
 - **Formatos comprimidos precisam de redesenho, não de compressão.** Cursos de pós-graduação assíncronos de seis semanas para professores em atividade são uma restrição institucional que exige redesenho proposital, e não um curso de quinze semanas comprimido, e o diálogo com IA leva a presença instrucional para as horas tardias que um instrutor não consegue cobrir [[packard-thinking-partner-framework-adult-learners-2026|Packard et al. (2026)]].

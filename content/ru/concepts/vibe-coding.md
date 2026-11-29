@@ -12,12 +12,16 @@ discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
 
-updated: "2026-11-28T20:20:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -65,6 +69,8 @@ ai_assist:
 Эта разница отражает тот багаж знаний, который каждая группа привнесла, а не дефицит навыка. Именно поэтому авторы утверждают, что подготовка учителей должна интегрировать педагогическую, контекстную и техническую экспертизу, а не сводиться к тренировке одного лишь навыка промптинга.
 
 **Авторство — это ход в оценивании, а не только история доступа.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] делает следующий вывод: если артефакты больше не свидетельствуют о мышлении, которое они должны были выявить, оценивание должно фиксировать процесс, а свидетельства процесса требуют длительного наблюдения, которого ограниченный штат обеспечить не может. Созданный учителем инструмент может нести педагогические решения, поддержку и ободрение, которых не будет у купленного продукта, что возвращает проектное суждение преподавателю, который оценивает обучение.
+
+Вмешательством для восьми учителей начальной школы было шестимесячное сообщество практики, а не инструмент: пять членов-основателей присоединились первыми, а трое дополнительных — по приглашению коллег. Описываемое авторами изменение относится к идентичности, а не к технике, — от куратора к создателю, — и видимый прогресс скрывал тяжёлую переработку: одна учительница исправляла своё приложение более 100 раз, хотя оно выглядело неизменным ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## Гомогенизация дизайна: доступ без разнообразия
 

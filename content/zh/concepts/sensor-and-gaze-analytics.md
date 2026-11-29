@@ -1,7 +1,7 @@
 ---
 title: 传感器与注视分析
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -15,6 +15,10 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
     date: "2026-11-04"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,7 +26,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
 connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
@@ -55,7 +59,7 @@ connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-
 
 **脑电图。** EEG 以高时间分辨率记录头皮上的电压波动。它是这一族信号中唯一直接触及皮层活动的信号，这也是它吸引评估研究的原因。实用的教育系统使用干电极与少量通道：E3Sense 采用四个 125 Hz 的干式 EEG 通道，并分析其中两个额部通道（[[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan 等人，2026]]）。研究级设备走相反的路：Kosmyna 等人（2025）使用 32 通道 EEG，比较学生用[[llm|大语言模型]]、搜索引擎或不使用工具写作的情形，发现 LLM 组的神经连接最弱（[[your-brain-on-chatgpt-cognitive-debt-essay-writing|Kosmyna 等人，2025]]）。该研究也是对单通道证据最清晰的警告，因为其核心主张依赖于一次可选的分组交叉环节，而 54 名参与者中只有 18 人参加。
 
-**fNIRS 超扫描。** 同时记录两名学习者，测量的是脑间同步，而不是单个大脑：[[ai-exemplar-attribution-creativity-education-2026|Xiaoyong 等人（2026）]]发现，归于人类的范例提升了运动前区同步与想法独特性，归于 AI 的范例则使其下降，且两种行为上的增益在撤除后都未能保持。
+**fNIRS 超扫描。** 同时记录两名学习者，测量的是脑间同步，而不是单个大脑：[[ai-exemplar-attribution-creativity-education-2026|Xiaoyong 等人（2026）]]发现，归于人类的[[rubrics|范例]]提升了运动前区同步与想法独特性，归于 AI 的范例则使其下降，且两种行为上的增益在撤除后都未能保持。
 
 **皮肤电活动。** EDA 测量汗腺导电率，是交感唤起的指标。它对压力、努力与情绪强度都有反应，却无法在它们之间区分。同一构念出现在腕带中，也出现在由眼动仪框架固定、相距几厘米的额部电极中（[[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan 等人，2026]]）。
 

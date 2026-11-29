@@ -1,7 +1,7 @@
 ---
 title: "设计教育"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-11-18T03:03:42-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,9 +12,13 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -52,6 +56,7 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 - **一门[[discipline-specific-aied|学科专用]]的本地工具拓宽了搜索空间并均衡了参与。** [[genai-architecture-education|Kapsalis（2026）]] 让两组各八名建筑学生（Derby 焦点小组）经历一次 90 分钟、运行本地 ComfyUI 工作流的环节：创意分数在想法生成（4.5）与实验（4.2）处最高，在精炼决策（3.7）处较低，而包容性项目介于 3.8–4.1，且与保持跟进相关（ρ = .81）。该环节中获得的自信心并未迁移——在职业中使用这些技能的信心为 2.6，这一缺口被作者称为课程层面的问题。
 
 - **无支持的新手不会修订；一个对抗性智能体改变了这一点。** [[ai-agents-constructive-conflict-design-education-2026|Han 与 Martelaro（2026）]] 以 45 名新手交互设计师就一个市民举报网站进行被试间实验。其自我反思组从未修订或删除任何一个想法；与智能体互动的学生做出约 3.6 倍的编辑，触及其他组遗漏的利益相关者关切（[[accessibility|可及性]]、[[privacy|隐私]]、对自动化的抵触），并产出更强的提案。该智能体被评为有贡献（M = 5.33），但有一名参与者感到"每个方面"都被批评，而作者坚称模拟的反驳不能替代与真实公众的接触。
+- **顺序决定一个合成利益相关者是在设定框架还是在做确认。**在人类利益相关者之前先访谈一个 AI 模拟利益相关者的团队，把它当作一个暂定的框架；而先访谈人类的团队只用它来做验证（[[mokryn-ai-anchor-synthetic-stakeholders-2026|Mokryn 等人，2026]]）。
 
 - **一个有结构的过程在规模上把作者身份留给学生。** [[project-based-digital-storytelling-art-design-2026|Tian 等（2026）]] 研究了一个 15 周的叙事毕业项目，其中 426 名本科生与 48 位导师（约 1:9）把地方遗产转化为 [[multimodal|多模态]]叙事。对 92 件作品的专家评分在新颖性上最强（M = 4.21）、在完整性上最弱（M = 3.68）——想法比整合来得容易。一个 31 人子组的创造性思维分数从 77.23 升至 94.68（d = 0.82）。AI 组织信息并编辑；学生保留选题、解读与最终决策，且有 31 件作品被一个地区文化和旅游局采用。
 

@@ -1,7 +1,7 @@
 ---
 title: AI-kompetens
 created: "2026-10-15T14:22:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-15"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 > **AI-kompetens** — de kunskaper, färdigheter och kritiska förhållningssätt som krävs för att förstå, utvärdera och effektivt använda [[ai-technologies|AI-teknik]] i utbildningssammanhang. AI-kompetens omfattar grundläggande förståelse för hur AI fungerar, praktisk kompetens i att använda AI-verktyg, kritisk [[ai-ed-evaluation|utvärdering av AI]]-resultat samt etisk medvetenhet om AI:s samhälleliga konsekvenser.
@@ -99,6 +104,8 @@ Disciplinär verifiering höjer ribban ytterligare. [[vega-baudrit-genai-univers
 **Dimensionsuppsättningen beror på vem som undervisas.** [[feng-ai-literacy-psychological-dimensions-2026|Feng och Carolus (2026)]] sållade 2642 poster ner till 58 studier om skolutbildning och fann tre konstrukt under ett namn: sex dimensioner för lärare, åtta för elever och en beslutsorienterad uppsättning för skolledare. AI-kunskap och färdigheter, etik och samhälleliga konsekvenser, generativ-AI-kompetens och en psykologisk dimension är gemensamma för alla tre. Den psykologiska dimensionen delas i kognitiva element — resonemang i 20 studier, [[metacognition|metakognition]] i 8, kognitiv beredskap i 7 — och icke-kognitiva, med attityder i 16, [[self-efficacy|självtillit]] i 9, motivation i 9 och emotionell beredskap i 6.
 
 En färsk modererad mediering ger utvecklingspåståendet en mekanism. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang och Zou]] enkätade 421 grundstuderande och fann att [[feedback|återkopplingskompetens]] bar 71,98% av sambandet mellan GenAI-användning och självskattat kritiskt tänkande, medan den direkta vägen blev icke-signifikant när medieraren fördes in. Reflekterande tänkande modererade strukturen: vid hög reflektion gick effekten nästan helt genom [[feedback-literacy|återkopplingskompetens]], medan användning vid låg reflektion var direkt associerad med kritiskt tänkande — det mönster som en ren färdighetsförklaring skulle misstolka som en vinst.
+
+Kalibrering har ett andra objekt: inte bara hur långt man ska lita på ett resultat, utan vad frånvaron av evidens berättigar. En nyhetsdom — "jag hittade inget tidigare arbete som gör detta argument; det framstår som nytt" — buntar samman en sökning, en jämförelse och en slutledning från utebliven träff, och de tre kan fallera oberoende av varandra, så samma mening kan vara välkalibrerad om sökningen och illa kalibrerad om påståendet ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham och Alrofiai, 2026]]). Den disciplin de härleder är påståendekalibrering, sök mer eller påstå mindre, vilket förvandlar en promptfärdighet till ett omdöme om vad utredningen bakom ett svar kan bära.
 
 ## Hur AI-kompetens utvecklas
 

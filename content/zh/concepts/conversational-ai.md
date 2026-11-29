@@ -1,16 +1,20 @@
 ---
 title: 对话式人工智能
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-11-18T03:15:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -52,6 +56,8 @@ connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaini
 
 在问题式与项目式学习的研究中，通用聊天机器人产生的合并效应大于被定制进课程平台或虚拟病人的系统（g = 0.970 对 0.455），因此交付方式可能比专门设计更要紧（[[chen-pbl-pjbl-genai-meta-analysis-2026|Chen 等（2026）]]）。
 
+当定制系统是按[[curriculum-design|课程]]定制、而非托管在平台上时，会出现相反的排序。在一项有 2,440 名中学生参与的佛兰德斯预注册[[rct|随机试验]]中，一个通用聊天机器人产生的学习结果与传统教学无法区分（−0.004 SD）。一个专为金融素养模块打造的聊天机器人把结果提高了 0.126 SD，而差异经由完成率传导：这款定制工具把模块完成率提高了 13.2 个百分点（基线为 23.8%），通用工具则没有（[[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez 与 De Witte，2025]]）。随机样本中只有 25.3% 提供了完整的后测数据，因此这一估计取决于这些缺失分数如何处理。两项结果并不矛盾：一项合并的[[meta-analysis-systematic-review|元分析]]估计的是工具类型的平均效应，而这项试验测量的是针对某一具体课程进行设计所带来的回报——并且只有定制方案招回了那些本来会中途停下的学生。
+
 [[benchmark|基准测试]]可能高估脚手架被采纳的程度：在九个数据集的 9,490 次聊天中，真实部署里的学生绕过聊天机器人的教学法框定，几乎不付人际代价地把交互推向自己的目标——这是一种工具性的[[help-seeking|求助行为（Help-Seeking）]]动作，而非脱离（[[rethinking-scaffolding-llm-tutors|Neagu 等（2026）]]）。
 
 采纳率按成就水平分化：高成就组对其 60.7% 的标注请求了聊天机器人反馈，而低成就组为 34.0%，后者停留在自我指涉的循环中（[[genai-social-annotation-epistemic-network-analysis-2026|Pan 等（2026）]]）。
@@ -75,7 +81,7 @@ connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaini
 谁在使用智能体也有差异：在 97 名统计学研究生中，超过四分之一从未使用过 StatBot 聊天机器人，而女生显著更常用（W = 679.5，p = .015），作者把这读作对话式 AI 降低了提问的感知社会风险（[[lee-wu-gender-motivation-genai-achievement-2026|Lee 与 Wu（2026）]]）。
 
 采纳并非同质：对 192 份学生与教育者的回应做聚类，得到四种画像——谨慎成就者、怀疑功利者、脱离怀疑者与投入热情者——它们被平均效应式的采纳模型所掩盖，学生优先看即时[[feedback|反馈]]，教育者优先看内容准确性与[[academic-integrity|学术诚信]]（[[saihi-ahmed-genai-adoption-personas-higher-ed-2026|Saihi 与 Ahmed（2026）]]）。
-**持久性已在一个机构部署中被观察到。** 对加州州立大学北岭分校一个非生成式知识库聊天机器人的四年随机评价（N = 8,708）发现，学生在八个学期中保持接纳——年度退出率从未超过 4%——而影响集中在时效性强的行政任务上，如早选课（更可能在截止日期前注册的比例高 34 个百分点），而 GPA、学分或持续就读上没有出现统计显著效应（[[mata-sustaining-ai-enabled-student-support-2026|Mata、Russell 与 Page（2026）]]，工作论文）。它的测量教训关乎 CAI 投入如何被计数：退出率近乎为零、而互动活动的主动投入约 5%，关于持续投入的结论就取决于一项研究只计直接回复、还是也计被动投入——即学生依信息行动而不回复。
+**持久性已在一个机构部署中被观察到。** 对加州州立大学北岭分校一个非生成式知识库聊天机器人的四年随机评价（N = 8,708）发现，学生在八个学期中保持接纳——年度退出率从未超过 4%——而影响集中在时效性强的行政任务上，如早选课（更可能在截止日期前注册的比例高 34 个百分点），而 GPA、学分或持续就读上没有出现统计显著效应（[[mata-sustaining-ai-enabled-student-support-2026|Mata、Russell 与 Page（2026）]]，工作论文）。它的测量教训关乎 CAI 投入如何被计数：退出率近乎为零、而互动活动的主动投入约 5%，关于持续投入的结论就取决于一项研究只计直接回复、还是也计被动投入——即学生依信息行动而不回复。 在信息寻求任务上的一次直接比较，把界面效应放进了透视：一个只以某个项目的文档为依据的聊天机器人，比该项目自己的网站更快、更准确地回答了关于大学项目的问题，却在唯一一道答案为"应联系的具名者"的问题上失手（[[ai-conversational-interfaces-information-seeking-2026|Goebert 等，2026]]）。
 
 **风险与伦理。** CAI 智能体带有[[cognitive-offloading|过度依赖]]与[[cognitive-offloading|认知卸载]]的持续风险（总括综述中的首要伦理关切），加上技术局限、[[hallucination-risk|幻觉]]、偏见、[[ai-detection|抄袭]]与[[equity-in-ai-education|公平]]障碍。这些关切激发着[[ai-literacy|AI 素养]]与[[reducing-ai-misuse|减少 AI 滥用]]，并要求[[educational-policy-ai|政策]]与伦理[[governance|AI 治理]]的回应。另一种信任关切出现在教职员日益收到的采纳建议周围：教职员被敦促就"是否要采纳 AI"去咨询对话式 AI，而这类系统是由在采纳中有商业利害的组织建造的。对十个前沿 LLM 的审计发现，多数会先承认怀疑用户的关切，再把话题引向投入框架，这令人质疑 AI 采纳建议的中立性。
 

@@ -1,7 +1,7 @@
 ---
 title: "Aprendizagem por reforço"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-08T12:22:11-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 pedagogy: [active-learning, scaffolding]
@@ -10,10 +10,14 @@ ethics: [pedagogical-safety]
 level: [special education, k 12, higher ed]
 confidence: medium
 translation_of: concepts/reinforcement-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -33,7 +37,7 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 ## Perguntas para considerar
 
 - Um tutor de RL "aprende" o que fazer maximizando um sinal de recompensa. Antes de ler, o que poderia haver de errado com uma IA que otimiza por uma recompensa — especificamente se a recompensa for algo como "estudante clica em continuar" ou "resposta correta agora"?
-- A página observa que o design da recompensa codifica valores educacionais. Se você tivesse que especificar a recompensa que um tutor de IA deveria maximizar, o que você colocaria nela — e o que a sua recompensa ignoraria ou recompensaria por acidente de forma incorreta?
+- O design da recompensa codifica valores educacionais. Se você tivesse que especificar a recompensa que um tutor de IA deveria maximizar, o que você colocaria nela — e o que a sua recompensa ignoraria ou recompensaria por acidente de forma incorreta?
 - O RL treina agentes a tomar sequências de decisões de longo horizonte (que dica dar, quando avançar a dificuldade, como ritmar) em vez de respostas únicas. Como isso difere da correção momento a momento que você poderia ingenuamente recompensar — e por que a diferença importa para a aprendizagem?
 - A recompensa de um tutor pode carregar a restrição de segurança dentro de si, de modo que aquilo pelo que a política é paga não pode se sobrepor ao [[well-being|bem-estar]] de quem aprende. Pense em um comportamento "prestativo" que um tutor otimizado por recompensa poderia exibir e que seria de fato pedagogicamente danoso (por exemplo, entregar as respostas para inflar a conclusão). Onde passaria a sua linha de segurança?
 - A otimização por recompensa pode preservar ou destruir a [[desirable-difficulties|luta produtiva]], dependendo do design. Pela sua experiência, "estudante conclui a tarefa" é o mesmo que "estudante aprende"? Onde você já viu uma IA otimizada para o primeiro ao mesmo tempo que minava o segundo?

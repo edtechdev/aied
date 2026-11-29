@@ -1,7 +1,7 @@
 ---
 title: Öğrenci Kavraması
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -11,10 +11,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/student-engagement
-source_updated: "2026-11-16T05:34:40-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -96,6 +100,8 @@ Gönderiler notlandırıldığında, bir gönderi sayısı kavramayı uyumdan ay
 - **Adalet kısıtları, geçerli olsun diye ayrılmış deneklere ihtiyaç duyar.** Çok yöntemli bir dikkat kestiricinin cinsiyete yönelik düzenleyicisi, doğrulama MAE boşluğunu 0,02’den 0,005’e düşürmüş ancak ayrılmış deneklerde hem boşluğu hem de en kötü grup hatasını artırmıştır; dolayısıyla alt grup duyarlı, tekrarlanan denek düzeyinde doğrulama, kavrama algılama iddialarının her birinde yer almalıdır ([[student-attention-estimation-fairness-2026|Fragkiadakis ve arkadaşları (2026)]]).
 
 - **Öğrenci modellemesinde bir sinyal olarak kavrama:** [[engagement-intensity-learner-modeling|Öğrenci modellemesinde bir sinyal olarak kavrama yoğunluğu]], uyarlanabilir YZ sistemlerini bilgilendirmek için kavrama gücünü kullanmakta olup kavrama ölçütlerini yalnızca değerlendirme çıktıları değil [[student-modeling|öğrenen modellemesi]] ve [[adaptive-learning|uyarlanabilir öğrenme]] girdileri olarak konumlandırır.
+
+**Görev süreye uyduğunda tamamlama, kavrama ölçütünün kendisi olabilir.** 2.440 ortaokul öğrencisinin katıldığı ön kayıtlı bir Flaman [[rct|denemesinde]] okuldan ayrılma, baş edilmesi gereken bir sıkıntı değil sonucun kendisi olarak ele alınmıştır: modül üç denetimli 50 dakikalık derse sığdığından, duran öğrenci kavramayı bırakmayı seçmiş demekti. Müfredata göre uyarlanmış bir sohbet robotuna atama, %23,8’lik bir kontrol tabanına karşı tamamlamayı 13,2 yüzde puan artırırken genel amaçlı bir sohbet robotu anlamlı bir değişim üretmemiştir. İki araç farklı tamamlayıcılar da seçmiştir. Genel amaçlı kol, önceki başarısı (0,079 SS, p < 0,001) ve başlangıçtaki öz güveni (p = 0,007) daha yüksek öğrencileri tutarken uyarlanmış kol yetenek seçimini büyük ölçüde etkisizleştirmiştir (0,032 SS’lik bir fark, p = 0,082) ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Dolayısıyla farklılaşan ayrılma hem raporlanabilir bir kavrama sonucu hem de yalnızca tamamlayanlar üzerinden hesaplanan her öğrenme tahmini için bir tehdittir.
 
 ## Kavrama ve öğrenme karşılaştırması
 

@@ -11,10 +11,14 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-27T01:50:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -25,6 +29,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -72,6 +77,8 @@ Takwimu za kihisi na za mtazamo ni familia ya pili ya vyombo inayolisha mifano i
 
 Takwimu za kujifunza kwa kawaida zinaelezewa kama mzunguko unaoanza na shughuli ya mwanafunzi inayozalisha data, ambayo inachakatwa kuwa vipimo na viashiria vinavyotafsiriwa kuwa **miingiliajo** — na muingiliajo hurudisha shughuli ya mwanafunzi ili kufunga mzunguko. Hatua ya muingiliajo ndiyo inayotofautisha takwimu za kujifunza na ufuatiliaji au utabiri tu: bila yake, takwimu za kujifunza zinaelezea na kuripoti lakini hazibadili kujifunza kamwe. Mzunguko huu ni fremu ya kupanga kwa kuelewa mahali zana za AI (dashibodi, vizalishaji vya maoni, wapendekezaji wa maagizo) zinakaa kwenye mstari wa mchakato na hatua gani wanazoendesha.
 
+Mawakala wawili wa uwekaji kodi waliopewa data moja ya kozi na vipimo vitatu kila mmoja walijenga dashibodi inayofanya kazi, na wote wawili waliongeza safu ya hatari — On Track, Monitor na At Risk — ambayo hakuna kipimo kilichoiomba. Safu hiyo iliundwa katika kodi iliyounganisha faili sita za CSV, kwa hivyo inatangulia kila chati, na mapitio ya kiolesura hayakutana kamwe na kanuni iliyoweka vizingiti vyake ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
+
 Dashibodi inayoelekezwa kwa mwanafunzi ni nzuri kama ufikikaji wake tu: katika utafiti wa uandishi wa Daraja la 9 huko Hong Kong, kigawanyaji cha ilani kilifika macro F1 ya 0.757, kama theluthi ya wanafunzi 46 ilifungua dashibodi tatu za matumizi ya GenAI na tofauti za kikundi katika kunakili na [[prompt-engineering|kuuliza kwa mwelekeo wa kujifunza]] hazikuwa na uaminifu ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
 Takwimu za kujifunza zinaweza kukagua zoezi kabla mwanafunzi hajakutana nalo. Katika vikundi vinne vya majadiliano na wanafunzi 26 wa shahada ya kwanza wa STEM, uhalali wa matumizi unaohisiwa wa ubao wa majadiliano ulifuata mahitaji ya kiakili ya ilani badala ya jukwaa, ndiyo sababu jibu la ubuni ni dashibodi ya mwalimu inayochambua ilani ya rasimu na kupendekeza marekebisho ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner na Nugent, 2026]]). Ugunduzi una upofu wa kioo: kulinganisha ilani zaidi ya 5,000 na benki ya maswali 572 kulifiki kiwango cha 75 cha ufanano kwa 121, na ukaguzi wa mkono ulithibitisha 74 kama kutafuta suluhisho, hivyo kunakili neno kwa neno kulikuwa kunaonekana na kufasiri kwa maneno mengine hakukuonekana ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry na Dosse, 2026]]).
@@ -79,6 +86,7 @@ Takwimu za kujifunza zinaweza kukagua zoezi kabla mwanafunzi hajakutana nalo. Ka
 Usimbaji wa marudio wa data ya kina ([[qualitative-research|utafiti wa kina]]) ni mlango wa kuingia, si hukumu: katika utafiti wa washiriki kumi, waelimishaji wengine walisoma usimbaji wa marudio kama njia yenye tija ya kuingia huku wengine wakionya kuwa huficha majibu nadra lakini muhimu, hivyo ubunifu unahifadhi kila mwonekano wa jumla umeunganishwa kurudi kwenye maandishi ya mwanafunzi kama yalivyo ([[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]).
 
 ## Kutoka kuelezea hadi muingiliajo
+
 - **Msingi wa ushahidi bado si ushahidi wa muingiliaji.** [[learning-analytics-genai-learning-design|Rienties, Divjak na Law (2026)]] wanachanganua tafiti nne katika ngazi za mwanafunzi, taaluma, mwalimu na taasisi na kugundua kuwa uwanja umetawaliwa na miundo ya vipimo vya msalaba, [[self-report-measures|taarifa za kibinafsi]], uchanganuzi wa mazungumzo na hukumu za wataalamu, na wanatoa wito wa utafiti wa muingiliaji unaojaribu mifumo ya sababu na matokeo ya muda mrefu, ya usambazaji.
 
 - **Aina za muingiliaji hazibadilishani.** Mapitio ya PRISMA ya masomo 39 ya majaribio na karibu-majaribio yaligundua vidokezo vinavyohusiana na [[self-regulated-learning|kujidhibiti]] na matokeo ya maarifa, ishara zinazohusiana na michakato ya umakini, na misukumo inayohusiana na ushiriki wa kitabia, hivyo muingiliaji unapaswa kuchaguliwa kwa matokeo inayolenga ([[rako-prompts-cues-nudges-systematic-review-2026|Rako, Šimić na Rienties, 2026]]).

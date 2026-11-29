@@ -1,16 +1,20 @@
 ---
 title: 体验式学习
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-18T03:09:30-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -40,7 +44,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 ## 体验式学习在研究中的呈现
 
-- **应急替代，以及一个说明它能走多远的评分标准。** [[ai-personas-fieldwork-experiential-learning-2026|Elhajj 等（2026）]]记录了由 2024 年黎巴嫩冲突所强制的替代：贝鲁特美国大学一门研究生体验式学习课程中的学生，因无法抵达社区做需求评估，改为访谈由 ChatGPT 生成的利益相关者角色。两名评分者给全部十个小组的提示打分，发现其分化很有启发性——与教育目标的一致性（均值 5.00）和视角多样性（4.90）强，而真实性与现实感（4.38）、尤其小组动力与连贯性（3.80，其中一个 30 人角色的焦点小组退化为连续的个别访谈）以及局限与缺口（3.20）弱，最后一项之所以弱，是因为情感平淡、缺乏矛盾、文化具体性单薄在每一个情境中反复出现。作者的结论是一个边界而非裁决：角色扮演可以作为排练，也可以在无法进入或不安全时作为权宜之计，但不在情感复杂性、文化具体性与人际动力*就是*学习目标的地方。他们的缓解手段是结构性的——把模拟角色扮演与真实访谈配对，使学生能比较，并训练学生质询角色输出中的偏见与泛化，而非把它当作田野证据对待。
+- **应急替代，以及一套说明它能走多远的[[rubrics|量规]]。** [[ai-personas-fieldwork-experiential-learning-2026|Elhajj 等（2026）]]记录了由 2024 年黎巴嫩冲突所强制的替代：贝鲁特美国大学一门研究生体验式学习课程中的学生，因无法抵达社区做需求评估，改为访谈由 ChatGPT 生成的利益相关者角色。两名评分者给全部十个小组的提示打分，发现其分化很有启发性——与教育目标的一致性（均值 5.00）和视角多样性（4.90）强，而真实性与现实感（4.38）、尤其小组动力与连贯性（3.80，其中一个 30 人角色的焦点小组退化为连续的个别访谈）以及局限与缺口（3.20）弱，最后一项之所以弱，是因为情感平淡、缺乏矛盾、文化具体性单薄在每一个情境中反复出现。作者的结论是一个边界而非裁决：角色扮演可以作为排练，也可以在无法进入或不安全时作为权宜之计，但不在情感复杂性、文化具体性与人际动力*就是*学习目标的地方。他们的缓解手段是结构性的——把模拟角色扮演与真实访谈配对，使学生能比较，并训练学生质询角色输出中的偏见与泛化，而非把它当作田野证据对待。
 - **网络安全实验室：**[[genai-cybersecurity-ocr-multimodal-instruction-2025|大语言模型辅助的网络安全教学]]把一个[[generative-ai|生成式 AI]]教学助手整合进一个虚拟实验平台，支持动手的体验式技能建设。
 - **机器人学项目：**[[bots-blocks-project-based-robotics-education-2026|Bots and Blocks]]用一个基于项目的、动手的方法教授机器人学，应对经典课程缺乏实践经验的问题。
 - **模拟与具身学习：**[[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]]让初学者用模拟机器人做实验，而[[embodied-learning|具身]]机器人交互把学习锚定在直接经验中。

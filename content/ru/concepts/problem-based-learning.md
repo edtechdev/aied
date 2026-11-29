@@ -9,10 +9,14 @@ discipline: [medical education, engineering education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/problem-based-learning
-source_updated: "2026-11-24T08:15:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -25,6 +29,7 @@ connected_concepts: [project-based-learning, case-based-learning, active-learnin
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, educators-engagement-ai-pbl-review-2026, genai-simulate-patient-history-pbl-2026, learn-framework-responsible-genai-pbl-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, pbl-biomedical-engineering-genai-2026, ai-pbl-computational-thinking-2026, genai-counter-learner-groupthink-2025, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, genai-scenario-based-healthcare-education-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026]
 
 connected_faqs: [ai-help-hurt-collaborative-learning]
+updated: "2026-11-29T14:00:44-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -66,6 +71,8 @@ PBL возник в медицинском образовании (Универ�
 - **Поэтапное отступление превращает окончательный выбор в задачу суждения.** В [[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez et al. (2026)]] 105 студентов второго курса инженерных специальностей использовали генеративный ИИ, чтобы исследовать проблему и построить прототипы, а затем выбирали решение при намеренно ограниченных инструментах и заранее заданных критериях. Авторы приписывают критическое оценивание именно этому ограничению, а не инструменту.
 
 - **ИИ может нести передачу знаний тьютором, но не социальную регуляцию группового обучения.** В четырёхнедельном квазиэксперименте по фармакологии [[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty & Rao (2026)]] обнаружили, что PBL с опосредованием ИИ соответствовало академическим результатам группы с фасилитатором (межгрупповое p = 0,474), тогда как группы с фасилитатором сохранили преимущества в динамике группы (26,51 против 24,74, p = 0,035) и критическом мышлении (14,75 против 13,09, p < 0,001).
+
+Данные по экзаменационным баллам теперь стоят рядом с этими доводами о проектировании — в дизайне, который не позволяет изолировать ИИ. В исследовании с самоконтролем, охватившем 121 студента четвёртого курса по неотложной медицине, итоговые баллы экзамена в двух учебных фазах составили 68,97 при PBL с поддержкой ChatGPT против 60,23 до него — средняя разница 8,74 (95% ДИ 7,16–10,31), — а доля сдавших выросла с 55,4% до 78,5% ([[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng et al., 2026]]). Авторы прямо указывают, что PBL и ChatGPT вводились вместе, в фиксированном порядке и на разных темах, поэтому прирост относится ко всему условию, а не к модели.
 
 ## PBL и родственные педагогики
 

@@ -1,7 +1,7 @@
 ---
 title: Uadilifu wa Kitaaluma
 created: "2026-10-13T06:05:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -154,6 +158,8 @@ Njia ya tatu inakaa kati ya ugunduzi na kubuni upya. [[akcapinar-ai-cheating-ris
 Kuwapa wanafunzi kalamu huzaa mpaka mkali zaidi kuliko kuweka mmoja. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] alikuwa na wanafunzi 72 katika sehemu tatu za kozi ya lazima ya uandishi wa biashara ya shahada ya kwanza wakati wa kuandika kwa pamoja sera ya AI ya kozi kisha kuandika wigo wa kazi kwa msaidizi aliyetajwa. Kila orodha iliondoa kunakili na kubandika bila kufichua, kumruhusu msaidizi kukamilisha kazi, na vyanzo vilivyotungwa na AI, huku 81% wakimwajiri msaidizi kwa maswali ya mazoezi na kuhariri. Mistari hiyo inasomwa kama uandishi badala ya utiifu, na inageuza "je, naweza kutumia AI" kuwa "je, hii ni ndani ya kazi."
 
 Mpangilio wa uadilifu una pia faida ya tabia: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]] waligundua wasiwasi wa uadilifu wa kitaaluma kuwa ndio kiungo pekee kilichopunguza wanafunzi wa uhandisi wa Ufilipino kugeuza ombi la msaada wa kibinadamu kwa AI ya kizalishaji, kwa hiyo fremu ya uadilifu ya kielimu huhifadhi msaada wa kibinadamu ambao marufuku huacha bila kuguswa.
+
+Mabadiliko hayo yanagharimu muda wa mwalimu: kujenga upya kitengo kimoja cha shahada ya kwanza cha ICT kuzunguka maswali mafupi ya mtandaoni ya kila wiki, mawasilisho ya rasimu na uwasilishaji wa mdomo wa Wiki 11 kulizalisha ongezeko kubwa la mzigo wa kazi wa mwalimu. Waandishi wake wanachukulia ongezeko hilo kama la makusudi badala ya la bahati mbaya, wanataja shinikizo lililotuliwa nalo kama uchovu wa AI, na wanasoma uchovu huo kama dalili ya ubunifu wa tathmini wenye matokeo makubwa na unaoelekezwa kwa matokeo badala ya zana ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Mahusiano
 

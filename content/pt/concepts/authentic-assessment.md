@@ -1,7 +1,7 @@
 ---
 title: Avaliação autêntica
 created: "2026-08-13T19:55:03-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -11,10 +11,14 @@ assessment: [assessment, assessment-validity, authentic-assessment, formative-as
 level: [higher ed]
 confidence: high
 translation_of: concepts/authentic-assessment
-source_updated: "2026-11-15T09:05:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -33,12 +37,12 @@ connected_articles: [ai-ethics-tensions-online-pedagogy-2026, assessing-student-
 
 ## Perguntas para refletir
 
-- A avaliação autêntica examina o desempenho em tarefas intelectuais dignas e realistas, em vez de itens isolados de teste. Antes de ler, você assumia que uma tarefa "autêntica" simplesmente replicava um cenário do mundo real ou do local de trabalho? Esta página argumenta que a autenticidade evoluiu muito além da mera replicação — que outras formas ela pode assumir?
+- A avaliação autêntica examina o desempenho em tarefas intelectuais dignas e realistas, em vez de itens isolados de teste. Antes de ler, você assumia que uma tarefa "autêntica" simplesmente replicava um cenário do mundo real ou do local de trabalho? A autenticidade evoluiu muito além da mera replicação: que outras formas ela pode assumir?
 - Uma afirmação central é que qualquer tarefa que um modelo de linguagem consiga simular com credibilidade em um contexto fora da sala de aula perde sua validade como evidência da competência original do estudante. Qual avaliação no seu próprio ensino ou estudo você consideraria agora "contrafacionável" — e o que o leva a dizer isso?
-- A página destaca uma lacuna marcante: apenas 3 de 37 estudos trataram da autenticidade social — se a avaliação ajuda os estudantes a contribuir para a mudança societal. Por que você acha que a dimensão social da autenticidade é tão negligenciada, e como seria avaliá-la de fato?
-- A base de conhecimento argumenta que a autenticidade precisa ser "redesenhada, não policiada". Quando os estudantes coescrevem as rubricas, escolhem o que e como entregar, e se engajam em interação em tempo real, o uso da IA passa a ser esperado e declarado, em vez de escondido. Como isso mudaria a relação entre estudante e avaliador?
+- Uma lacuna marcante salta aos olhos: apenas 3 de 37 estudos trataram da autenticidade social — se a avaliação ajuda os estudantes a contribuir para a mudança societal. Por que você acha que a dimensão social da autenticidade é tão negligenciada, e como seria avaliá-la de fato?
+- Policiar não pode produzir autenticidade; o redesenho pode. Quando os estudantes coescrevem as [[rubrics|rubricas]], escolhem o que e como entregar, e se engajam em interação em tempo real, o uso da IA passa a ser esperado e declarado, em vez de escondido. Como isso mudaria a relação entre estudante e avaliador?
 - As provas orais e os portfólios baseados em processo são oferecidos como formas autênticas resistentes à IA. Mas a reflexão avaliada e a [[self-assessment|autoavaliação]] correm o risco de se tornarem performáticas — estudantes performando a reflexão que acham que se quer. Como você poderia desenhar para uma reflexão genuína, e não para a performance?
-- Quando a IA fornece a rubrica, o feedback e o monitoramento, a página adverte que a prática metacognitiva do estudante pode ser deslocada. Se a ferramenta faz a avaliação, o que resta ao estudante para realmente praticar ou aprender?
+- Para onde vai o julgamento do próprio estudante quando a IA fornece a rubrica, o feedback e o monitoramento? Se a ferramenta faz a avaliação, o que resta ao estudante para realmente praticar ou aprender?
 
 ## Introdução
 
@@ -78,6 +82,8 @@ A literatura de redesenho da avaliação da base de conhecimento argumenta que a
 
 A mesma questão é reenquadrada por [[thapa-lewis-process-oriented-assessment-2026|Thapa e Lewis (2026)]], que nomeiam o que uma tarefa deve *autenticar*, em vez de se ela parece real: a autenticidade epistêmica, a medida em que a avaliação captura o engajamento genuíno com a interpretação, o juízo avaliativo, o raciocínio e a construção de conhecimento. O argumento deles é que a autenticidade por si só não sobrevive à IA generativa, porque uma tarefa autêntica cuja evidência é um único produto não supervisionado fica exposta ao mesmo problema de substituição que a redação que ela substituiu. Tornar o raciocínio visível exige, em vez disso, entregas em etapas, justificativa reflexiva, engajamento dialógico e transparência avaliativa. Eles levam a cautela acima para o desenho: as tarefas reflexivas e dialógicas podem privilegiar os estudantes confiantes na autoarticulação acadêmica, a menos que sejam inclusivamente desenhadas e andaimentadas, e o trabalho relacional intensifica o trabalho emocional do educador em contextos grandes ou com recursos escassos.
 
+- **Recursão em vez de sequência.** Austin, Gulya e Kassorla (2026) argumentam que a IA generativa rompe a suposição por trás da avaliação ordenada por taxonomia — a de que um produto acabado evidencia o pensamento que o produziu — e propõem trabalhar a partir de um artefato assistido por IA de trás para frente, passando por avaliação, análise e revisão, ou substituir a escada por um laço recursivo centrado no problema. A evidência avaliável desloca-se do produto para a interrogação, a adaptação e a direção ética que o estudante aplica a ele ([[austin-bloom-taxonomy-generative-ai-2026|Austin et al., 2026]]).
+
 ## Quando os praticantes recuam para os formatos policiados
 
 A base de conhecimento argumenta que a autenticidade precisa ser desenhada, e não policiada, e [[teacher-educators-ai-integration-preservice-2026|Goldstein, Marae-Haj e Zidan (2026)]] fornecem a contra-evidência da prática: depois de uma crise de confiança em que professores em formação entregaram trabalho bruto gerado por IA como se fosse seu, formadores de professores em sete faculdades israelenses redesenharam a avaliação em torno da evidência de processo (prompts, histórico de versões dos documentos, contribuições monitoradas em grupo) e do desempenho em sala — mas vários também descreveram ter recuado, como último recurso, para provas supervisionadas e defesas orais antecipadas de teses, com um participante chamando o retorno às provas de pessoalmente doloroso, mas inevitável. Lido contra a posição do desenho primeiro, o achado marca um modo de falha, e não uma solução: onde a autenticidade não é redesenhada com antecedência, a resposta prática ao trabalho entregue inavaliável é o controle reinstaurado — vigilância por outro nome —, o que reintroduz os próprios formatos que a literatura de avaliação autêntica tenta superar. Isso mostra também o custo sentido da alternativa: os participantes relataram que suas avaliações escritas para casa já não conseguiam evidenciar aprendizagem alguma, e que estabelecer a documentação de processo exigia trabalho real.
@@ -85,6 +91,8 @@ A base de conhecimento argumenta que a autenticidade precisa ser desenhada, e n�
 Um segundo modo de falha vive dentro do próprio redesenho: ao longo de cinco métodos de [[pedagogy|ensino]] de línguas on-line, as tensões relacionadas à autenticidade dominaram os relatos dos professores (11 de 20), incluindo a corrosão do realismo da tarefa — atividades redesenhadas para serem resistentes à IA em vez de autênticas ([[ai-ethics-tensions-online-pedagogy-2026|Baoyi e Khan (2026)]]).
 
 O recuo carrega um custo probatório que a evidência dos arquivos de caso torna visível. [[munoz-misconduct-allegation-evidence-2026|Munoz et al. (2026)]] codificaram 1.162 alegações de má conduta com IA generativa e concluíram que os tipos de evidência mais fortes são gerados pela investigação ou pela supervisão, e não pela alegação, e que a evidência de processo, como rascunhos, reuniões de supervisão e apresentações, aparece apenas onde essas práticas já existem — de modo que, em uma avaliação não redesenhada, a evidência de processo que esta literatura recomenda simplesmente não está disponível, e os casos repousam sobre categorias mais fracas. O que a substitui é o material mais fraco de seu corpus: o resultado de [[ai-detection|detectores]] recebeu as avaliações probatórias mais baixas de todas as categorias, e [[hadra-ai-detector-accuracy-efl-2026|Hadra et al. (2026)]] mostram por quê, com precisão macro de 0,69 (Originality) e 0,61 (Turnitin) ao longo de 192 textos, falha quase total na escrita híbrida humano–IA, e uma tendência limítrofe de ler mal o trabalho de estudantes de EFL como sendo de IA. [[wright-transcription-not-generation-2026|Wright (2026)]] acrescenta a dimensão do desenho de regras: proibições escritas pela identidade da plataforma, e não pela função, são sobreinclusivas por acidente definicional, de modo que um formato policiado pode sancionar um estudante que não fez a coisa que a regra foi desenhada para impedir, caindo com mais força sobre os estudantes que dependiam de ferramentas de transcrição para [[accessibility|acessibilidade]]. Lidos em conjunto, o recuo substitui a evidência menos probatória disponível pela evidência de processo que o desenho autêntico teria gerado em primeiro lugar.
+
+**A padronização estreita o que conta como aprendizagem.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] lê a política de [[assessment|avaliação]] de cinco universidades do Reino Unido e conclui que limites de nota uniformes, moderação centralizada e resultados quantificados privilegiam o que pode ser medido. O julgamento interpretativo e a demonstração criativa da aprendizagem ficam fora desse quadro, de modo que as tarefas [[authentic-assessment|autênticas]] perdem espaço antes mesmo de alguém recorrer a um detector. A flexibilidade sobrevive sobretudo como concessão condicional: extensões e consideração especial exigem evidência formal e aprovação de painel, em vez de operarem como direito pedagógico.
 
 - **Aprendizagem autorregulada:** a autonomia do estudante na avaliação autêntica (escolha, autorreflexão, codesenho) espelha o ciclo [[self-regulated-learning|antecipação → desempenho → autorreflexão]], embora a reflexão avaliada corra o risco de se tornar performática.
 - **Metacognição:** a [[metacognition|metacognição]] é necessária para que os estudantes avaliem seu trabalho contra rubricas codesenhadas; quando a IA fornece a rubrica, o feedback e o monitoramento, a prática metacognitiva do estudante pode ser deslocada.

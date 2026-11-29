@@ -1,7 +1,7 @@
 ---
 title: 教育人工智能政策
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-18T03:06:12-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -12,10 +12,14 @@ confidence: high
 institutions: [governance, regulation]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-11-16T20:30:23-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -54,7 +58,7 @@ Hashem 的实践结论是：从政策实施转向政策制定（policy enactment
 
 ## 政策层级
 
-政策同时在多个层级上被制定，而这些层级并不同步移动。以下各条点名层级与记录它的研究。
+政策同时在多个层级上被制定，而这些层级并不同步移动。以下各条点名层级与记录它的研究。这种纵向结构正是[[learning-environments-as-systems|作为系统的学习环境]]的主题：它把政策、机构、课程与学习者视为同一环境的互动层级，而不是彼此分离的场域——因此一项国家层面的许可会改变一所大学能资助什么，进而改变一个院系能要求什么，再改变一位教师能设定什么。
 
 - **机构政策：** [[genai-policies-higher-ed-computing|机构政策分析]]比较各大学如何制定 AI 政策。[[institutional-change-framework-ai|机构变革框架]]为政策制定提供模型。**[[qian-governing-genai-higher-ed-policy-2026|Qian（2026）]]**编码了 2025 年排名最具创新性的 50 所美国大学的主要 AI 页面，发现只有 6 所将其框定为“政策”，44 所发布的是指引、指南、原则或资源中心，且 50 所中有 33 所把教师定位为把机构期望转化为课程规则的首要翻译者 —— 机构政策正被有意写成为课程层面解读而设的可调适指引，而非固定规则。
 
@@ -91,6 +95,8 @@ Hashem 的实践结论是：从政策实施转向政策制定（policy enactment
 **任务层面的监管是正在出现的模式。**对一所大型公立研究型大学 31,000 多门课程大纲（2021–2025）的大规模纵向研究（[[chirikov-regulate-ai-syllabi-2026|Chirikov，2026]]）显示了教师在实践中如何监管 AI：明确的 AI 监管从近乎为零增长到 2025 年秋季 55% 的课程，但方向从限制性转向宽容性，教师日益**按任务类型区分** —— 在起草/推理（有替代风险的任务）上限制 AI，而在编辑/校对与学习支持（增强类任务）上允许使用。框定也从学术诚信（63%→49% 的大纲）转向学习影响（1%→29%）。这一基于任务的模式 —— 建立在任务替代、增强与复任的劳动经济学机制之上 —— 为“全面采纳或全面禁止”式的政策提供了一个更细粒度的替代方案，也是上述“政策对治理”区分的一个直接经验锚点。
 
 任务层面监管的学生侧同样由政策塑造。在两项评价同属完全开放使用层级的条件下，评价形式仍然决定了学生用 GenAI 做什么：反馈类使用从有脚手架的演讲中的 0% 上升到课后测验中的 66.7%（**[[genai-use-changing-institutional-policy-physics-2026|Quince 与 Faulconer（2026）]]**）。
+
+**AI 位于评价政策的边缘。**[[yarwood-assessment-policy-power-cda-2026|Yarwood（2026）]]解读了五所英国大学的[[assessment|评价]]政策，发现核心文件中基本看不到 AI 专属的表述。它出现之处位于补充性指引之中，且围绕不端行为的检测而非形成性使用来框定——作者把这一边缘位置本身当作一项发现。对[[educational-policy-ai|政策]]的意涵是：要把 AI 重新定位为[[formative-assessment|形成性]]工具，权威与问责必须一同移动。把 AI 决策下放给个别学者而不配套框架，只会让他们凭着找得到的本地指引自我治理。
 
 **教师层面的政策设计作为一项对齐工作。**任务层面监管在大纲之下有一个设计对应物。**[[mccorkle-aligned-genai-course-policy-2025|McCorkle（2025）]]**的设计案例，从“我究竟在评价什么？”出发推导一门课程允许与不允许的 GenAI 使用 —— 清点一个项目中的每一项任务，把每项任务映射到学习目标，为其配上一项新兴的 GenAI 劳动力胜任力（[[career-development-and-readiness|职业发展与准备]]），然后决定哪个关切优先：评价学生表现的需要，还是培养该胜任力的价值。由此产生的政策在单个项目内逐任务而异 —— 允许头脑风暴选题与策划图片，不允许撰写学习目标与设计幻灯片 —— 并把[[framing-ai-use-for-students|理由直接写给学生看]]。该案例还记录了全面禁止在实践中为何失败：不认为自己在作弊的学生会把禁止读作对自己不适用，而当期望被留在暗处时，政策就变得不公平（[[equity-in-ai-education|公平]]）。它通过展示一项政策的*内容*如何能在课程与作业层面从[[assessment|评价]]对齐中生成，来补充上述自上而下的政策层级。
 
@@ -144,6 +150,9 @@ Hashem 的实践结论是：从政策实施转向政策制定（policy enactment
 这一差距在 K-12 也被测量到，不只是大学。一项对 1,018 名美国公立学校教师与校长的全国代表性调查发现，只有 18% 的教师与 24% 的校长报告学校有生成式 AI 政策 —— 与本页在高等教育中所记录的同一“机构以下”模式（[[tench-ai-policy-isnt-a-playbook-2026|Tench、Weinstein 与 James，2026]]）。
 
 协调是治理能力中最常缺失的一项。iRAISE 2026 年对法国、加拿大、埃及与卡塔尔的比较发现，没有任何单一部委能够跨教育、卫生、儿童保护、司法与文化治理生成式 AI。能够维持运转的体系都指定了一个协调权威 —— 通常是教育部，在联邦制中则是区域层级 —— 并配以常设机制，使课程、基础设施、安全与数据保护政策被一并设计（[[cerioli-human-centered-ai-literacy-schools-2026|Cerioli，2026]]）。该比较也限定了“设计优先”的解读：四种模式在结构上差异显著，而在四者之中，教师信心、家长中介与社区信任都与政策架构同样重要。
+
+- **国家战略承诺的是程序，而非培育。**[[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio 与 Rumayor（2026）]]编码了 43 份国家 AI 战略，发现反身性达到其可能最大值的 25.2%，而培育为 9.6%，且有 95% 的文件在创造力上得分等于或低于 3 分中的 1 分。
+- 在同一次调查中，国家政策激励在采用驱动因素中排名最后，为 9%，落后于内部倡导者（71%）、教职员培训（66%）与管理层承诺（52%）（[[unesco-ai-higher-education-latin-america-caribbean-2026|联合国教科文组织，2026]]）。
 
 ### AI × SEL 研究中的政策赤字
 

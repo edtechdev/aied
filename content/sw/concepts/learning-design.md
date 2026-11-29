@@ -1,7 +1,7 @@
 ---
 title: Muundo wa Kujifunza
 created: "2026-10-13T06:15:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: revision
     date: "2026-09-22"
@@ -97,6 +101,8 @@ Mfululizo wa kozi tatu za MOOC hufanya mtiririko wa kazi wa mbunifu mwenyewe kuw
 Muundo wa kujifunza ni mkongoji unaoamua iwapo AI inazalisha [[learning-gains|mabadiliko ya kujifunza]] au utendaji uliopigwa na AI tu. Ushahidi wa hifadhi hii ya maarifa ni thabiti juu ya hili: **zana moja ya AI inazalisha mabadiliko makubwa au madhara wazi kulingana na jinsi uzoefu wa kujifunza umeundwa kuizunguka.** [[instructional-guidance-genai-learning|Hou na wenzake]] walionesha kuwa mfumo wa hatua tano wa ilani uliotegemea nadharia ya kujifunza liliboresha sana matokeo ya kiakili ya kiwango cha juu, huku ufikiaji wa AI peke yake hakufanya hivyo; miundo ya [[genai-mindtool-generative-learning|zana ya akili]] na [[airis-cognitively-activated-ai-physics-2026|AIRIS]] inahifadhi kazi ya kiakili ya mwanafunzi ili mabadiliko ya kudumu (badala ya ufanisi wa kazi) yapatikane. Chaguo za muundo zinazolinda [[learning-gains|matokeo ya kujifunza]] — ngazi za msaada zinazohitaji jaribio la mwanafunzi, [[formative-assessment|tathmini ya kuunda]] na vipimo vya matokeo bila msaada, na muundo wa kielimu unaoweka mwanafunzi kama mwakilishi — zinaakisi ugunduzi wa uwanja (tazama [[learning-gains|matokeo ya kujifunza]]) kwamba AI ni faida kubwa inapofundisha na madhara inapojibu. Kinyume chake, masomo yenye ujumuishaji mbaya wa AI huelea kwenye [[cognitive-offloading|pengo la utendaji-kujifunza]], ambapo mafanikio ya kuonekana yanaficha kukosa kujifunza.
 
 Mahali mfano unapowekwa kuhusiana na jaribio la mwanafunzi ni moja ya chaguo hizo: [[worked-examples|mifano iliyofanywa kazi]] inayowekwa kabla ya jaribio hutoa muundo, ilhali mifano hiyo hiyo ikitolewa kama ufunguo wa majibu unaopatikana kila wakati huondoa mazoezi ambayo ilipaswa kuyatayarisha.
+
+Mara ngapi kianzio cha ubuni hutumika kwa hakika kunaweza kupimwa: mapitio ya kimfumo ya masudio 71 ya kimajaribio ya chatbots za kielimu kuanzia 2019 hadi 2023 yaligundua kuwa 82% ziliwekwa bila kuunganisha ubuni wake na nadharia rasmi ya kielimu au ya kujifunza. Hilo hufanya ubuni usio na msingi kuwa sifa ya uwanja uliotumika badala ya bidhaa zilizotengwa, na ndiyo hoja ya kuweka mbinu za kufundisha ndani ya mtiririko wa kazi badala ya kuziachia uamuzi wa mfano ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Mwongozo wa kivitendo kwa wabunifu na watengenezaji
 

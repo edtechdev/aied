@@ -1,7 +1,7 @@
 ---
 title: 글로벌 사우스
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -60,6 +64,8 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 - **아프리카 고등 교육으로부터의 얇고 도구 특정적인 평가 증거:** [[genai-assessment-african-higher-education-review-2026|PRISMA 2020 체계적 검토]]는 2023년과 2025년 사이에 발표된 실증 연구를 찾아 겨우 열 편을 확인했고, 나이지리아와 남아프리카에 집중되어 있었으며 거의 전적으로 ChatGPT에서 수행되었으므로, 생성형 AI를 위한 평가 재설계에 관해 알려진 것은 [[learning-gains|측정된 학습 이득]]이 아니라 소규모 표본, 단일 기관, [[self-report-measures|자기보고]] 연구에 기대는 것입니다 — 검토의 저자들은 자신들의 권고를 확정된 효과가 아니라 방향으로 틀짓습니다.
 
 - **형평성은 이 지역 전반에 걸쳐 가장 덜 연구된 차원입니다.** 75개 글로벌 사우스 연구(2022–2025년)에 관한 PRISMA-ScR [[meta-analysis-systematic-review|범위 검토]]는 다섯 영역 중 형평성이 포용적 교육에서의 중심성에도 불구하고 가장 덜 검토된 것임을 발견하고, 학생들이 밝힌 윤리적 입장과 그들의 행동 사이의 간극을 보고했습니다([[nguyen-genai-global-south-review-2026|Nguyen & Perkins, 2026]]).
+
+- **의학 교육 증거 기반은 두 나라에 집중되어 있습니다.** 저소득 및 중간소득 국가의 의학 교육에서 AI를 다룬 범위 검토는 기록 8,136건을 선별하여 33편의 연구로 좁혔고, 저소득 국가에서 나온 연구는 네 편뿐이었으며 중국과 인도가 가장 많은 수를 기여했습니다([[ma-ai-medical-education-lmic-2026|Ma 외(2026)]]). 저자들은 영어 전용 [[research-methods-aied|검색 설계]]를 이 불균형의 유력한 원인으로 지목하고, 정책 환경과 공공 투자가 일관되게 평가되지 않았으므로 국가별 AI 도입 수준으로 국가를 서열화하는 일은 삼갑니다.
 
 ## 함의
 

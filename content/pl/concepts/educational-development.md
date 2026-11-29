@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -149,6 +153,9 @@ Uczestnictwo i substancja mogą poruszać się w przeciwnych kierunkach, a przyc
 **Kontekst zmienia kształt rozwoju, a nie potrzebę jego istnienia.** W edukacji medycznej rezydentura SI traktuje rozwój kadry i wspólne uczenie się jako mechanizm, a nie dodatek ([[bursic-ai-residency-education-curriculum-2026|Bursic i wsp.]]). Przegląd 86 zasobów wczesnodziecięcych wskazuje rozwój edukatorów jako jeden z czterech wątków ([[early-childhood-ai-holistic-competencies-review-2026|ten przegląd]]). Odnowa CTE sięga po rozwój kadry, gdy zmiana programu ujawnia lukę kompetencyjną ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). A wśród 146 nauczycieli zaangażowanie w rozwój zawodowy pośredniczyło w związku między motywacją a zamierzonym korzystaniem z GenAI ([[yuan-teacher-need-satisfaction-genai-2026|Yuan i wsp.]]).
 
 Przykład modelu kohortowego pochodzi z biblioteki uniwersyteckiej. [[jordan-faculty-ai-oer-creation-2025|Jordan i wsp. (2025)]] wypłacili siedmiu wykładowcom stypendia za ośmiotygodniowy program łączący cztery tygodnie nauczania, samodzielne opracowanie projektu i informację zwrotną od rówieśników, ugruntowany w zasadach uczenia się dorosłych Knowlesa i ramie promptowania CLEAR. Przyrosty były umiarkowane w znajomości SI i większe w znajomości OER, a autorzy traktują stypendium i porozumienie związkowe, które pozwoliło opłacić adiunktów, jako część interwencji, a nie administrację.
+
+Edukatorzy obchodzą rozwój zawodowy, który odczytują jako aktualizację narzędzia. W tych samych wywiadach z edukatorami, studentami i developerami edukacyjnymi opór budziło szkolenie z SI prowadzone jako techniczny przegląd funkcji. Za użyteczne uczestnicy uznawali wsparcie powiązane z ich własnym przedmiotem i z decyzjami, które już podejmują, a przyjmowanie ograniczało obciążenie pracą oraz kultura nagradzania badań, która traktuje rozwój dydaktyczny jako opcjonalny ([[krebs-educator-roles-higher-education-interviews-2026|Krebs i wsp., 2026]]). To przenosi problem przyjmowania z deficytu umiejętności na problem zachęt, którego nie naprawi żadna ilość treści warsztatowych.
+
 ## Częste błędne wyobrażenia
 
 **„Warsztat kompetencyjny to interwencja, której potrzebuje rozwój edukacyjny."** Gotowość jest problemem dopasowania socjotechnicznego, a nie indywidualnego deficytu, dlatego samodzielny „warsztat o SI" nie zaspokaja potrzeby, którą adresuje. Programem, który pracował bezpośrednio z tym pytaniem, był **sześciotygodniowy instytut letni**, który przeprowadził dziesięciu wykładowców z edukacji, nauk zdrowotnych, biznesu i innych programów przez pracę na poziomie tożsamości. Czas trwania i kohorta nie są w tym projekcie sprawą drugorzędną; to one odróżniają go od objazdu funkcji.

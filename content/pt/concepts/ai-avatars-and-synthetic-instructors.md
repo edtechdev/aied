@@ -1,7 +1,7 @@
 ---
 title: Avatares de IA e instrutores sintéticos
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,10 +13,14 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -55,7 +59,7 @@ Esta página está organizada por papel: qual papel o humano sintético ocupa, q
 
 **Parceiro de role-play.** O [[remind-robot-mediated-roleplay-antibullying-2026|REMind]] faz crianças manipularem um avatar robótico para ensaiar a intervenção de espectadores. O ACLIME chama isso de segundo modo de interação: um agente que sustenta um papel definido para o diálogo [[situated-learning|situado]].
 
-**Interlocutor de avaliação.** O juiz do SOPHIE pontua transcrições contra uma rubrica de comunicação. [[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme et al. (2026)]] propõem um agente de voz que entrevista estudantes sobre um curso em vez de aplicar um [[self-report-measures|questionário escrito]].
+**Interlocutor de avaliação.** O juiz do SOPHIE pontua transcrições contra uma [[rubrics|rubrica]] de comunicação. [[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme et al. (2026)]] propõem um agente de voz que entrevista estudantes sobre um curso em vez de aplicar um [[self-report-measures|questionário escrito]].
 
 ## O que a evidência sustenta, papel por papel
 

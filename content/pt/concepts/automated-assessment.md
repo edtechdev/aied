@@ -1,7 +1,7 @@
 ---
 title: Avaliação automatizada
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 foundations: [teacher-role]
@@ -11,10 +11,14 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: concepts/automated-assessment
-source_updated: "2026-11-18T04:45:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -49,7 +53,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **Avaliação formativa:** [[automated-formative-assessments-a-level-sciences|automação em ciências de A-level]] e [[cotal-formative-assessment-scoring-2026|CoTAL]] focam no uso formativo em vez do [[summative-assessment|somativo]].
 - **Avaliações geradas por IA em escala:** [[assessing-quality-ai-generated-exams-field-2025|Assessing AI-Generated Exams]] mostra que exames gerados por IA, refinados iterativamente e adaptados ao curso, alcançam qualidade medida por [[item-response-theory|TRI]] comparável à de questões padronizadas escritas por especialistas (dificuldade β̄ = −0,45 vs. 0,35; discriminação ᾱ = 1,3 vs. 1,2) em 91 turmas universitárias — evidência de que a avaliação automatizada pode ir da correção para a geração completa de [[automated-question-generation|itens]].
 - **Avaliação de desempenho:** [[engagement-assessment-video|avaliação de engajamento em vídeo]] e [[confidence-aware-student-drawing-assessment|avaliação de desenhos]] estendem a automação além do texto.
-- **Dados multimodais de exame e rubricas:** [[multimodal-exam-obe-rubrics-2026|um conjunto de dados de respostas de exame multimodal com rubricas de Educação Baseada em Resultados desenhadas por especialistas]] fornece um recurso de referência para avaliação automatizada ao nível de critério em modalidades de resposta diversas, sustentando pesquisa de [[benchmark|benchmarking]] e de [[educational-measurement|mensuração]] sobre trabalho estudantil multimodal.
+- **Dados multimodais de exame e [[rubrics|rubricas]]:** [[multimodal-exam-obe-rubrics-2026|um conjunto de dados de respostas de exame multimodal com rubricas de Educação Baseada em Resultados desenhadas por especialistas]] fornece um recurso de referência para avaliação automatizada ao nível de critério em modalidades de resposta diversas, sustentando pesquisa de [[benchmark|benchmarking]] e de [[educational-measurement|mensuração]] sobre trabalho estudantil multimodal.
 - **Avaliação neurofisiológica:** [[eeg-familiarity-automated-assessment-2026|Nanayakkara & Halloluwa (2026)]] avaliam modelos de ML/DL para predição de familiaridade baseada em EEG (rostos vs. equações matemáticas) como um passo em direção a medidas diretas e objetivas de aquisição de conhecimento. Crucialmente, eles mostram que a validação cruzada estratificada padrão infla o desempenho (até 0,9853 de F1) por vazamento temporal, enquanto a validação Group K-Fold independente de tentativa derruba o pico para 0,6038 de F1 — uma lição [[research-methods-aied|metodológica]] cautelosa para todo benchmarking de avaliação automatizada.
 
 ### Correção automatizada

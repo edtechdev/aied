@@ -6,12 +6,16 @@ foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 translation_of: "concepts/problem-solving"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -57,7 +61,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-as
 
 ### دیگر تصورات سے روابط
 
-مسئلہ حل کرنا [[critical-thinking|تنقیدی سوچ]] اور [[computational-thinking|کمپیوٹیشنل سوچ]] کا عملی نتیجہ ہے، اور [[problem-based-learning|مسئلہ پر مبنی سیکھنے]] اور [[inquiry-based-learning|تفتیش پر مبنی سیکھنے]] کے فریم ورکس کے ذریعے پروان چڑھتا ہے۔ یہ ایسے [[scaffolding|سکافولڈنگ]] پر منحصر ہے جو علمی مطالبہ برقرار رکھے، [[self-regulated-learning|خود ضابطگی]] اور [[metacognition|میٹا کوگنیشن]] نگرانی پر تاکہ [[cognitive-offloading|علمی منتقلی]] سے بچا جائے، اور ایسی [[collaborative-learning|باہمی]] ساختوں پر جن میں انسان اور AI مل کر کام کریں۔ [[cognitive-psychology|علمی نفسیات]] اور [[transfer-of-learning|سیکھنے کی منتقلی]] کا لٹریچر اس بات کی نظریاتی بنیاد فراہم کرتا ہے کہ طالب علم کے پیدا کردہ مسائل اور غور طلب فیڈبیک زیادہ پائیدار [[learning-gains|مسئلہ حل کرنے کے فائدے]] کیوں پیدا کرتے ہیں۔ ایسی مہارتیں حاصل کرنے کے لیے حل شدہ مثالوں اور مشق کے توازن کا انحصار خود مواد پر ہے: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] دکھاتے ہیں کہ عام قابلِ منتقلی مسئلہ حل کرنے کی مہارتیں مثال سے جڑی مشق (حل شدہ مثالوں اور مسائل کو باری باری) سے سب سے بہتر سیکھی جاتی ہیں، کیونکہ حل شدہ مثالیں وہ استقرائی معلومات دیتی ہیں جو درست قاعدہ حاصل کرنے اور عام کرنے کے لیے درکار ہیں، جبکہ خالص مشق عمومی طریقہ کار کے بجائے جھوٹے طور پر باہم جڑی خصوصیات کو مضبوط کرنے کا خطرہ رکھتی ہے۔
+مسئلہ حل کرنا [[critical-thinking|تنقیدی سوچ]] اور [[computational-thinking|کمپیوٹیشنل سوچ]] کا عملی نتیجہ ہے، اور [[problem-based-learning|مسئلہ پر مبنی سیکھنے]] اور [[inquiry-based-learning|تفتیش پر مبنی سیکھنے]] کے فریم ورکس کے ذریعے پروان چڑھتا ہے۔ یہ ایسے [[scaffolding|سکافولڈنگ]] پر منحصر ہے جو علمی مطالبہ برقرار رکھے، [[self-regulated-learning|خود ضابطگی]] اور [[metacognition|میٹا کوگنیشن]] نگرانی پر تاکہ [[cognitive-offloading|علمی منتقلی]] سے بچا جائے، اور ایسی [[collaborative-learning|باہمی]] ساختوں پر جن میں انسان اور AI مل کر کام کریں۔ [[cognitive-psychology|علمی نفسیات]] اور [[transfer-of-learning|سیکھنے کی منتقلی]] کا لٹریچر اس بات کی نظریاتی بنیاد فراہم کرتا ہے کہ طالب علم کے پیدا کردہ مسائل اور غور طلب فیڈبیک زیادہ پائیدار [[learning-gains|مسئلہ حل کرنے کے فائدے]] کیوں پیدا کرتے ہیں۔ ایسی مہارتیں حاصل کرنے کے لیے [[worked-examples|حل شدہ مثالوں]] اور مشق کے توازن کا انحصار خود مواد پر ہے: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] دکھاتے ہیں کہ عام قابلِ منتقلی مسئلہ حل کرنے کی مہارتیں مثال سے جڑی مشق (حل شدہ مثالوں اور مسائل کو باری باری) سے سب سے بہتر سیکھی جاتی ہیں، کیونکہ حل شدہ مثالیں وہ استقرائی معلومات دیتی ہیں جو درست قاعدہ حاصل کرنے اور عام کرنے کے لیے درکار ہیں، جبکہ خالص مشق عمومی طریقہ کار کے بجائے جھوٹے طور پر باہم جڑی خصوصیات کو مضبوط کرنے کا خطرہ رکھتی ہے۔
 
 ## LLM ایجنٹس کے ساتھ باہمی مسئلہ حل کرنے کی نقل
 

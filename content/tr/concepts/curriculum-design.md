@@ -1,7 +1,7 @@
 ---
 title: Müfredat Tasarımı
 created: "2026-10-14T22:30:00-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -107,6 +111,8 @@ Model yeteneğinin müfredat düzeyinde bir sonucu, YZ’ye dirençli tasarımı
 Yapı, istem metni ifadesi, üretimde YZ taslağını güvenilir kılan şeydir: [[curriculum-as-code-instructional-design-2026|Paiva (2026)]]’nin Müfredat-Olarak-Kod hattı bağlamı agresif biçimde budadı ve 28 proje bağlamında materyalleri bölüm bölüm üretti; bu, eğitmen hazırlık süresini ders başına yaklaşık sekiz saatten iki saate düşürdü ve [[human-in-the-loop-ai|insan incelemesinin]] yakalaması için kavramsal veya matematiksel hiçbir [[hallucination-risk|uydurma]] bırakmadı.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha ve Lee (2026)]], ders örneklemek yerine bütün bir müfredatı sayarak, açıkça YZ odaklı dersleri (%1,5) YZ’yi zaten varsayan gizil adaylarından (%11,7) ayırdı; program düzeyinde yeniden tasarım savları genellikle ölçmeden öne sürdüğü için bu, açıklama boşluğunun bir nicelleştirmesidir.
+
+Bir derecenin ortasına yönelik ortak tasarlanmış bir alternatif, üç atölye çalışmasında 16 lisans ve lisansüstü ders öğrencisi, 11 öğretim akademisyeni ve yedi eğitim teknolojisi sektör temsilcisi tarafından inşa edilen dört yetkinlik kategorisi üretti. Araştırmacılar beceri ya da yetkinlik yerine yetenek sözcüğünü seçti, hiçbir şeyi zorunlu kılmadı ve listeyi yerleştirilecek kazanımlar yerine daha ileri bir konuşma için temel olarak sundu ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## İlgili kavramlarla bağlantılar
 

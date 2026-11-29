@@ -1,7 +1,7 @@
 ---
 title: Avaliação entre pares
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-11-08T12:17:55-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-04T17:45:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -33,7 +37,7 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 ## Perguntas para refletir
 
 - Lembre de uma ocasião em que seu trabalho foi avaliado por um par — ou em que você avaliou o dele. Do que você aprendeu mais: dar feedback ou recebê-lo, e por quê?
-- Por que o feedback de um estudante poderia ser mais consciente do contexto e mais emocionalmente apoiador que o feedback de IA, ao mesmo tempo que o feedback de IA é mais consistente e conduzido pela rubrica? Como os dois poderiam se complementar?
+- Por que o feedback de um estudante poderia ser mais consciente do contexto e mais emocionalmente apoiador que o feedback de IA, ao mesmo tempo que o feedback de IA é mais consistente e conduzido pela [[rubrics|rubrica]]? Como os dois poderiam se complementar?
 - Os pares tendem a dar notas baixas a trabalhos fortes, e a IA tende a inflar trabalhos fracos. Se nenhum dos dois é confiavelmente preciso ao longo de toda a faixa de qualidade, para o que deveria ser usada uma nota de cada uma dessas fontes?
 - A avaliação entre pares depende fortemente de [[scaffolding|andaimento]] e de critérios claros, e o viés de amizade e a [[anxiety-and-stress|ansiedade]] social podem tornar a revisão entre pares não treinada pior que nenhuma revisão. Como é, de fato, um treinamento adequado no seu contexto?
 - Se a IA consegue redigir comentários sobre organização e estrutura, isso torna a avaliação entre pares redundante — ou libera os pares para dar o feedback específico e consciente do público que só eles conseguem dar?
@@ -73,6 +77,8 @@ O padrão de desenho dominante mantém o par no centro e acrescenta IA em torno 
 Uma segunda redação da mesma implementação de 2024 lê as reflexões para ver como os estudantes descreveram a ferramenta, e não como avaliaram o feedback. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] codificaram as reflexões de revisão das 13 seções e 10 cursos, e constataram que apenas cerca de metade dos estudantes adotou os papéis antropomórficos que o prompt oferecia: tutor (28,6%) e colaborador (23,1%). O restante recorreu a ferramenta ou recurso (9,9%), amigos ou pares (7,7%), robô ou computador (7,7%), ou esquemas próprios. Os autores leem esse posicionamento como o ponto: os estudantes colocaram o chatbot na periferia de uma ecologia de escrita cujo centro é o estudante, os pares e o instrutor.
 
 O padrão se generaliza para a escrita profissional. [[gift-ai-pairr-business-writing-2025|MacArthur et al. (2025)]] aplicaram o PAIRR a um curso de escrita em negócios de nível avançado em que cada uma das cinco tarefas principais exigia um rascunho, uma análise de público, uma revisão por 2–3 pares e uma revisão (34 dos 46 estudantes matriculados participaram; 69% multilíngues). Os estudantes valorizavam o feedback de IA, mas às vezes o achavam genérico demais, e valorizavam o conhecimento contextual dos pares — "meus pares olharam isso da perspectiva do empregador… o ChatGPT não fez isso tanto". Um quarto das reflexões codificadas no estudo PAIRR maior expressou ceticismo sobre o feedback de IA ou notou imprecisões, o que os autores leem como desenvolvimento de letramento em IA. O estudo é descritivo e específico do curso.
+
+**A adoção, e não a qualidade, foi a restrição vinculante.** Um assistente embutido numa plataforma de learnersourcing produziu feedback que atendeu à maioria dos seus próprios critérios de qualidade em 433 estudantes, mas os estudantes revisaram apenas 9% de 7.670 instâncias, e o feedback pontuado por conclusão não lhes dava razão alguma para agir sobre ele ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]]).
 
 ## A IA generativa como andaimento dentro do feedback entre pares e da avaliação em grupo
 

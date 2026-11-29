@@ -1,6 +1,6 @@
 ---
 title: YZ Destekli Eğitim Araştırması
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 created: "2026-10-14T21:50:00-04:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration, academic-integrity]
@@ -16,9 +16,13 @@ confidence: medium
 connected_resources: [learning-design-wiki]
 contributors: [editor]
 translation_of: concepts/ai-assisted-educational-research
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-10-05"
@@ -108,7 +112,7 @@ Otomasyonun insan kodlamasına yalnızca yardım etmekle kalmayıp onunla eşle�
 
 [[zambrano-llm-human-ai-codebook-development-2026|Zambrano ve ark. (2026)]], LLM kod kitabı inşası için dört kuram enjeksiyonu stratejisini — Kuramsız, Kuram Adlandırılmış, Tam Kaynaklar Verilmiş ve Makaleler Sağlanmış — 5 puanlayıcının 7 boyutta derecelendirdiği 12 kod kitabı üzerinde karşılaştırır. Kuramı makalelerini sağlamadan adlandırmak, tam metin vermeyi kullanışlılıkta (Tam Kaynaklar Verilmiş için 4,40’a karşı 3,20) ve somutlukta (Makaleler Sağlanmış için 3,80’e karşı 2,40) geçti; tam makaleler yalnızca kuramsal uyumda kazandı (3,60’a karşı 4,60) ve kaçınılması yönündeki talimatlara rağmen dört model aşamasını yeniden üretti. İnsan arıtması her iki çalışmada da vazgeçilmez kaldı: iki kodlayıcı örtüşen GPT önerilerini birleştirdi ve nihai kod kitapları 11 ve 15 yapıda karar kıldı, dolayısıyla iş akışı devretme değil işbirliğiydi.
 
-[[zhou-gaiva-human-ai-video-analysis-2026|Zhou ve ark. (2026)]], video modalitesi kodlamasına dair ilk kanıtı sunar: sınıf transkriptlerinin GPT-4o ile kodlanması Koordineli İşbirliği için kappa 0,91’e ulaşırken insan-insan kappası 0,83’tü. İnsan puanlayıcılar transkripsiyon rubriğini güvenilir biçimde uyguladı; çift kodlanmış bir alt kümede doğruluk, bütünlük ve özgüllük genelinde ICC 0,89–0,99’du. Aşamalı tasarım — MLLM transkripsiyonunu izleyen transkript temelli LLM kodlaması — sonucu taşıdı, çünkü doğrudan video kodlaması insanlarla en iyi durumda kappa 0,20’de anlaştı.
+[[zhou-gaiva-human-ai-video-analysis-2026|Zhou ve ark. (2026)]], video modalitesi kodlamasına dair ilk kanıtı sunar: sınıf transkriptlerinin GPT-4o ile kodlanması Koordineli İşbirliği için kappa 0,91’e ulaşırken insan-insan kappası 0,83’tü. İnsan puanlayıcılar transkripsiyon [[rubrics|rubriğini]] güvenilir biçimde uyguladı; çift kodlanmış bir alt kümede doğruluk, bütünlük ve özgüllük genelinde ICC 0,89–0,99’du. Aşamalı tasarım — MLLM transkripsiyonunu izleyen transkript temelli LLM kodlaması — sonucu taşıdı, çünkü doğrudan video kodlaması insanlarla en iyi durumda kappa 0,20’de anlaştı.
 
 [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone ve ark. (2026)]], bugüne kadarki en büyük çok paydaşlı kodlama vakasını bildirir: GPT-4o-mini’yi 14.100 öğrenci yansıması üzerinde ince ayarlayarak bir okul, bir üniversite ve bir eyalet eğitim departmanı genelinde 18.883 etiketli örnek elde ettiler. Doğruluk yapıya bağlıydı: Hedef Belirleme %91,28’e, Öğrenme Üzerine Yansıma %67,44’e ve Çaba Düzenleme %60,74’e ulaştı; nihai bölünmede genel doğruluk %81,94’tü. Dokuz aşamalı ortak tasarım iş akışı yaklaşık 744 saat tuttu; bunun yaklaşık 500’ü uzman algoritma geliştirme emeğiydi.
 

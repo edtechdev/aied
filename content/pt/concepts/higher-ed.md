@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, teacherserver]
 title: "Ensino superior"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, educational-development]
 technology: [generative-ai]
@@ -11,10 +11,14 @@ level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
 confidence: high
 translation_of: concepts/higher-ed
-source_updated: "2026-11-18T05:55:00-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -64,6 +68,8 @@ Grandes estudos sobre [[ai-in-the-wild-college|uso autêntico de IA por estudant
 
 Uma regressão hierárquica com 303 graduandos descobriu que os recursos percebidos e o apoio do professor explicaram 29% da variância do letramento em IA, a competência digital prévia 3% e o bloqueio psicológico 6% (R² total = 0,39); a associação da [[anxiety-and-stress|ansiedade]] com tecnologia se inverteu para positiva no modelo completo, apenas para a avaliação crítica e a competência ética ([[ai-literacy-determinants-university-students-2026|Chow et al. (2026)]]).
 
+Em 2.802 respostas abertas de 8.021 questionários concluídos em quatro universidades australianas, 87% descreveram um impacto positivo e 38,2% um negativo, de modo que ganho e custo normalmente chegaram na mesma resposta ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]). O peso se divide por ator, e não por tecnologia: os positivos se ligaram aos movimentos de estudo dos próprios estudantes, enquanto as 120 respostas sobre ensino e avaliação institucionais foram 85,8% negativas.
+
 Além da sala de aula, a IA alcança estudantes por meio da própria instituição — orientação, prospecção, encaminhamento e alocação de apoio escasso —, o que [[student-support-and-success|apoio e sucesso estudantil]] reúne como corpo de evidências próprio. Sua cautela central sobre escala vem de uma avaliação aleatória de quatro anos (N = 8.708) em que empurrões de inscrição moveram um prazo em 34 pontos percentuais, enquanto formatura, créditos e GPA não se moveram de forma alguma.
 
 ### Educação de pós-graduação e profissional
@@ -94,7 +100,7 @@ Uma hora de tutoria por IA foi estatisticamente equivalente à tutoria ao vivo d
 
 ### Avaliação e integridade
 
-A pesquisa em [[academic-integrity|integridade acadêmica]] e em [[ai-assessment-scale-reform|reforma da avaliação com IA]] luta com como universidades deveriam redesenhar a avaliação para um corpo discente capaz de usar IA. Abordagens [[ai-detection|centradas na detecção]] estão dando lugar à [[authentic-assessment|avaliação autêntica]] e à avaliação baseada em processo, incluindo [[fenton-oral-exams-ai-authentic-assessment-2025|provas orais]], [[roe-assessment-twins-2026|gêmeos de avaliação]] e [[beyond-detection-authentic-assessment-ai-2025|redesenho de avaliação autêntica]]. A mudança reflete uma preocupação mais profunda: [[ai-tools-academic-work-cheating-2026|como estudantes e instituições definem colar]] com IA, e a [[assessing-quality-ai-generated-exams-field-2025|qualidade dos materiais de avaliação gerados por IA]]. A automação da própria correção está amadurecendo para trabalho universitário aberto: [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko e Drlik (2025)]] colocaram como referência onze modelos de IA generativa e de *embeddings* de frases sobre 1.885 respostas a 24 questões de prova de engenharia de software e concluíram que apenas o GPTo1 alcançou concordância quase perfeita com dois corretores humanos especialistas (Kappa de Fleiss 0,82), com modelos sensíveis a contexto superando os baseados em referência — mas seus custos de API proprietária levaram os autores a recomendar a implantação híbrida com humano no circuito para instituições com restrição de recursos. No nível dos programas profissionais, [[olvet-genai-scoring-open-ended-medical-2026|Olvet et al. (2026)]] mostram que a pontuação por [[llm|LLM]] (GPT-4) de questões abertas de provas [[medical-education|médicas]] pré-internato pode alcançar concordância substancial a quase perfeita com corretores do corpo docente (kappa ponderado de até 0,94) após refinamento iterativo de rubrica por humanos, embora os autores ainda recomendem manter humanos no circuito para arbitrar discrepâncias residuais. Complementando essa evidência no nível do modelo, [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat, Das, Bhaumik e Thambi (2026)]] corrigiram uma prova universitária de farmácia de 21 itens com o ChatGPT-5 e encontraram concordância quase perfeita com o corpo docente nos itens objetivos (CCC 0,935–1,000), mas concordância não confiável nos itens de resposta curta e dissertativos, sem que o fornecimento de rubrica melhorasse o desempenho de forma consistente — reforçando o argumento pela correção [[human-in-the-loop-ai|híbrida com humano no circuito]] na avaliação universitária.
+A pesquisa em [[academic-integrity|integridade acadêmica]] e em [[ai-assessment-scale-reform|reforma da avaliação com IA]] luta com como universidades deveriam redesenhar a avaliação para um corpo discente capaz de usar IA. Abordagens [[ai-detection|centradas na detecção]] estão dando lugar à [[authentic-assessment|avaliação autêntica]] e à avaliação baseada em processo, incluindo [[fenton-oral-exams-ai-authentic-assessment-2025|provas orais]], [[roe-assessment-twins-2026|gêmeos de avaliação]] e [[beyond-detection-authentic-assessment-ai-2025|redesenho de avaliação autêntica]]. A mudança reflete uma preocupação mais profunda: [[ai-tools-academic-work-cheating-2026|como estudantes e instituições definem colar]] com IA, e a [[assessing-quality-ai-generated-exams-field-2025|qualidade dos materiais de avaliação gerados por IA]]. A automação da própria correção está amadurecendo para trabalho universitário aberto: [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko e Drlik (2025)]] colocaram como referência onze modelos de IA generativa e de *embeddings* de frases sobre 1.885 respostas a 24 questões de prova de engenharia de software e concluíram que apenas o GPTo1 alcançou concordância quase perfeita com dois corretores humanos especialistas (Kappa de Fleiss 0,82), com modelos sensíveis a contexto superando os baseados em referência — mas seus custos de API proprietária levaram os autores a recomendar a implantação híbrida com humano no circuito para instituições com restrição de recursos. No nível dos programas profissionais, [[olvet-genai-scoring-open-ended-medical-2026|Olvet et al. (2026)]] mostram que a pontuação por [[llm|LLM]] (GPT-4) de questões abertas de provas [[medical-education|médicas]] pré-internato pode alcançar concordância substancial a quase perfeita com corretores do corpo docente (kappa ponderado de até 0,94) após refinamento iterativo de [[rubrics|rubrica]] por humanos, embora os autores ainda recomendem manter humanos no circuito para arbitrar discrepâncias residuais. Complementando essa evidência no nível do modelo, [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat, Das, Bhaumik e Thambi (2026)]] corrigiram uma prova universitária de farmácia de 21 itens com o ChatGPT-5 e encontraram concordância quase perfeita com o corpo docente nos itens objetivos (CCC 0,935–1,000), mas concordância não confiável nos itens de resposta curta e dissertativos, sem que o fornecimento de rubrica melhorasse o desempenho de forma consistente — reforçando o argumento pela correção [[human-in-the-loop-ai|híbrida com humano no circuito]] na avaliação universitária.
 
 Uma terceira rota endurece a própria tarefa: renderizar os enunciados como imagens perturbadas elevou a taxa de falha dos LLMs em completar a tarefa de 7,4% para 55,6% e empurrou o erro de extração do Tesseract para 100,0%, reenquadrando a integridade como desenho de conteúdo que complementa a detecção em vez de substituí-la ([[airri-machine-resistant-reading-interface-2026|Salaun et al., 2026]]).
 

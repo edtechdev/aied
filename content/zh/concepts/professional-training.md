@@ -2,7 +2,7 @@
 connected_resources: [master-instructional-design]
 title: 职场学习
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-18T03:06:10-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 technology: [generative-ai, llm, simulation]
@@ -11,10 +11,14 @@ audience: [instructors, administrators, learners]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/professional-training
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -48,12 +52,27 @@ connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ism
 - **一次自愿的、纯文本的演练没有带来任何改变。** 在 201 名一年级医学生于首次标准化病人课程之前获得 GPT-4o 病人时，49 人使用了它，而紧张、准备度、[[self-efficacy|自我效能]]与自评胜任力与 84 名对照没有差异；19 名给出理由的未使用者中有 6 人提到技术或登录问题（[[jongkind-genai-patient-medical-communication-2026|Jongkind 等（2026）]]）。
 - **共情演练的迁移并不均衡。** 一次由角色提示的 GPT-4o 对话使 162 名医学生的自评沟通胜任力提高 d = 0.58，但没有对照组（[[muller-role-prompted-gpt-empathetic-communication-2026|Müller 等（2026）]]）；而一项对 17 项研究的综述发现，信心的增益远比共情本身的证据更常见（[[ismail-affective-domain-ai-healthcare-review-2026|Ismail 与 Zafira（2026）]]）。[[empathy|共情]]页汇集了这些证据以及其背后的测量难题。
 
-- **被设计来商议而非作答的智能体。** [[cowhitt-deliberative-instructional-agents-2026|Cowhitt 与 Gibson（2026）]]为教师专业学习设计教学智能体，它们扣住答案，逼教师为自己的决定给出理由，取材于 8 个聚类中的 33 个商议编码。
+[[ai-coaching-rl-skill-development|Wang 等人（2026）]]增加了一条教练策略教训：对照学习者估计的能力渐撤协助，使模拟器单圈时间减少 27.9%（p = 0.005）、每圈失败减少 3.52 次，而按固定时刻表进行规则式渐撤则没有产生可靠的单圈时间变化。
+- **一次自愿的、纯文本的演练没有带来任何改变。** 在 201 名一年级医学生于首次标准化病人课程之前获得 GPT-4o 病人时，49 人使用了它，而紧张、准备度、[[self-efficacy|自我效能]]与自评胜任力与 84 名对照没有差异；19 名给出理由的未使用者中有 6 人提到技术或登录问题（[[jongkind-genai-patient-medical-communication-2026|Jongkind 等（2026）]]）。
+- **共情演练的迁移并不均衡。** 一次由角色提示的 GPT-4o 对话使 162 名医学生的自评沟通胜任力提高 d = 0.58，但没有对照组（[[muller-role-prompted-gpt-empathetic-communication-2026|Müller 等（2026）]]）；而一项对 17 项研究的综述发现，信心的增益远比共情本身的证据更常见（[[ismail-affective-domain-ai-healthcare-review-2026|Ismail 与 Zafira（2026）]]）。[[empathy|共情]]页汇集了这些证据以及其背后的测量难题。
+- **一次受限的一次性工作坊显示了限制在哪里。** 伊朗的教师与研究生在一个为期两天的工作坊中构建语法练习、IELTS 提示词与角色扮演的人工智能对话，并把受制裁限制的平台、城乡连通差距与考试驱动的评估列为约束性条件（[[isaee-ai-efl-teacher-development-workshop-2026|Isaee 等，2026]]）。
 
 - **终身学习整合：** [[lifelong-learning|终身学习]]与[[adult-learning|成人学习者]][[research-methods-aied|研究]]把专业培训连接到持续教育。
+- **被设计来商议而非作答的智能体。** [[cowhitt-deliberative-instructional-agents-2026|Cowhitt 与 Gibson（2026）]]为教师专业学习设计教学智能体，它们扣住答案，逼教师为自己的决定给出理由，取材于 8 个聚类中的 33 个商议编码。
 - **公共部门：** [[ai-adoption-training-public-sector|公共部门人工智能采用]]考察政府情境中的培训。
 - **劳动力准备度框架：** [[workforce-readiness-smart-manufacturing-wrl-2026|Smith 等人]]提出一个劳动力准备度水平（WRL）框架，把技术准备度水平量表改编为九个能力阶段，在四个支柱（数字/[[ai-literacy|人工智能素养]]、赛博—物理流畅性、[[human-ai-collaboration|人机协同]]、数据驱动决策）上评分，并遵循“无弱支柱”规则。来自智能制造顶点项目的证据表明，最高的准备度阶段由行业嵌入的经验而非课程作业把关 — 指向工作整合学习对专业人工智能培训至关重要。
 - **教师与雇主优先事项分歧。** 一项对 500 名美国教师与一个雇主评审组的调查，在 26 项人工智能技能中只就一项的重要性达成一致 — 为人工智能增强的工作设定现实预期 — 而 26 项中只有三项由半数或以上教师讲授（[[ithaka-sr-ai-skills-college-graduates-2026|Fried（2026）]]）。
+一项面向 105 名化学教师的六周人工智能支持项目，瞄准的是专业专长的研究面向，而非工具熟练度。研究胜任力与社会情感监测相关（r = .664，p < .01），也与使用人工智能的准备度相关（r = .622，p < .01）。所有测量维度从前测到后测均有提升，Cohen's dz 介于 0.47 与 0.63 之间。教师的叙述从把人工智能视为信息检索工具，转向视为从属于自身判断的支架工具。该设计是单组两次测量，因此这些增益不能归因于项目本身，而非时间、新奇感或重复测验（[[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay 等，2026]]）。
+
+- **[[discipline-specific-aied|领域特定]]的专业发展证据稀薄。** 一项对语言教育者的[[li-language-educators-genai-review-2026|系统综述]]（Li 等人 2026）发现 23 项研究中只有三项报告了结构化的[[educational-development|专业发展]]，而那些报告了的则在知识、信心与身份上汇于增益 — 证据表明结构化的、领域特定的培训（把技术技能与实践智慧配对）既稀缺又有效，且专业发展应从提升觉察与伦理，经动手掌握工具，走向人工智能增强课程的协同设计。
+- **教师教育者专业发展作为模型建构：** [[adaptive-ai-model-teacher-educators-2025|Eyal（2025）]]开办了一个为期一年、180 小时的课程，22 名高等教育教师教育者在其中共同设计了适应性人工智能素养模型，以三个相互关联的轴（情境契合、专业需求、动态发展）取代固定的能力阶梯，并配一个 20 项的反思性[[self-assessment|自评]]问卷。设计前提是人工智能素养是情境化的：资源受限环境中的职前教师、学科教师与校长需要不同的能力，因此专业发展应瞄准特定角色的判断而非标准化的[[rubrics|量规]]。
+- **一个技术专业的 AI 实践可能跑在它的教学路径之前。** 在一项 560 条记录的综述中（Scopus 426、PubMed 1、IEEE 133），[[morales-cevallos-ai-forensic-science-education-2026|Morales-Cevallos 等（2026）]]找到 21 项实证研究，其中 18 项是技术性的，只有 3 项是教育性的。他们的[[curriculum-design|课程]]论证建立在学徒模型的局限、作为基础要求的[[ai-literacy|算法素养]]，以及交叉询问之下的[[explainable-ai|可解释性]]之上；然而他们的六支柱框架既未预先规定也未经验证，而唯一的学生样本——韩国的一个 K-12 项目——没有测试任何面向法医专业人员的培训干预。
+- **培训应瞄准什么：** 该领域的测量基础落后于它所描述的技术。在一项对 33 个教师人工智能素养工具的[[meta-analysis-systematic-review|系统综述]]中，[[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal、Mohd Matore 与 Maat（2026）]]发现 29 个（87.9%）瞄准一般人工智能概念，只有四个（12.1%，均发表于 2025 年）涉及生成式人工智能。如果工具追踪培训旨在建构的东西，那么这一分布就标志着教学中的生成式人工智能能力是最少被测量、最紧迫的专业发展目标。
+- **劳动力预测：** [[ai-engineering-computing-workforce-grey-literature-2026|Fletcher 等人]]综述了关于人工智能与工程/计算劳动力的美国灰色文献，框定了“双轨列车问题”（快速变化对迫切的政策），并建议[[higher-ed|高等教育]]优先培养持久的人工智能能力、[[ethics|伦理]]与[[governance|AI 治理]]，以及与新兴角色（例如[[prompt-engineering|提示工程]]、人工智能审计、[[educational-policy-ai|人工智能政策]]）对齐的基于技能的凭证，以在自动化经济中维持以人为本的工作。
+- **技能维持设计在吞吐量指标下失利。** [[skill-sustaining-reliance-reflective-ai-engagement-2026|de Jong（2026）]]论证，反思性互动与驱动专业工作中人工智能采用的更快决策、更高吞吐量的承诺相矛盾：受控研究可以吸收这种摩擦，而按速度或数量衡量绩效的环境不能，且在竞争对手提供无摩擦的同等支持之处，技能维持设计成为竞争劣势 — 该论文说这一问题可能属于组织政策或政府，而非互动设计。
+- **在职学习中的委派买到速度，代价是技能。** 这一吞吐量问题的职场版本如今有了随机化的测量。[[shen-ai-skill-formation-2026|Shen 与 Tamkin（2026）]]把 52 名在职开发者分配给使用或不使用 GPT-4o 助手学习一个陌生的 Python 库。受助组在无辅助测验上得分低 17%（d = 0.738），且没有显著的时间节省；而最快的模式 — 只索要生成的代码 — 19.5 分钟完成，测验正确率 39%，相比之下，要求解释或自行解决错误的模式为 65–86%。这一文献通篇描述的激励（先把任务交出去，之后再学）正是该研究发现[[deskilling|去技能化]]代价最大的条件，这使得在职使用人工智能成为一个培训设计问题，而不只是生产力问题。
+- **职场能力的[[oral-assessment|口头评估]]。** 一项 TVET 设计研究处理文本密集的评估与专业资格所认证的口头、情境化能力之间的长期错配，用一个[[llm|大语言模型（LLM）]]支持互动口头评估。在四个队列中，21/33 名学习者认为语音格式真实，且对其优于书面[[eportfolio|作品集]]的优势无异议回应，而该系统在一台笔记本电脑上完全离线运行，最多同时支持 12 名学习者，90 天后删除录音，评分留给评估者（[[ai-supported-oral-assessment-tvet-2026|Adams，2026]]）。这是人工智能在专业培训中拓宽可评估能力范围的一个具体例子，而非只是自动化现有书面格式。不过，其队列是三级汽车与工程班，因此证据位于[[vocational-education|初始职业供给]]而非本页所覆盖的职场技能提升之中。
+- **会面正是理解变得可评估之处。** 当一个生成式工具起草分析时，一份打磨过的研究进展汇报不再显示受训者是否理解这项工作，因此 [[prunuske-cognitive-windows-research-meetings-2026|Prunuske 与 Adams-Phillips（2026）]]提出研究会议的三个诊断窗口（[[metacognition|元认知]]校准、概念解释、协作意义建构），并配以能显现摘要遗漏之处的提问。
 
 一项面向 105 名化学教师的六周人工智能支持项目，瞄准的是专业专长的研究面向，而非工具熟练度。研究胜任力与社会情感监测相关（r = .664，p < .01），也与使用人工智能的准备度相关（r = .622，p < .01）。所有测量维度从前测到后测均有提升，Cohen's dz 介于 0.47 与 0.63 之间。教师的叙述从把人工智能视为信息检索工具，转向视为从属于自身判断的支架工具。该设计是单组两次测量，因此这些增益不能归因于项目本身，而非时间、新奇感或重复测验（[[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay 等，2026]]）。
 

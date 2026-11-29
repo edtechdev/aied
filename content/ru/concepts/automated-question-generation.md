@@ -9,10 +9,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -24,6 +28,7 @@ ai_assist:
 connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, automated-essay-scoring, assessment, formative-assessment, adaptive-learning, personalized-learning, knowledge-tracing, student-modeling, rag, human-in-the-loop-ai, educational-measurement, item-response-theory, hallucination-risk, ai-ed-evaluation, benchmark, scaffolding, intelligent-tutoring, ai-education]
 connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026]
 
+updated: "2026-11-29T13:58:54-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -58,6 +63,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, assessi
 - **Системы на основе RAG с человеком в контуре:** [[code-gen|CODE-GEN]] соединяет [[rag|генерацию с дополненным поиском]] с пересмотром [[human-in-the-loop-ai|«человек в контуре»]] для генерации [[automated-assessment|оцениваний с множественным выбором]].
 - **Конвейеры «расшифровка → задание»:** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] сегментируют расшифровки видео по темам, извлекают и классифицируют концепции как Essential, Supporting или Organizational и генерируют один вопрос с множественным выбором на каждую существенную концепцию с помощью GPT-4o. Промпт содержит контрольный список Item-Writing Flaws, что делает его ограничением генерации, а не фильтром, применяемым после неё.
 - **[[benchmark|Бенчмарки]] и оценивание:** [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]] предоставляет бенчмарк научно-математических загадок для оценивания систем генерации вопросов и рассуждения.
+- **Обусловлено индивидуальной работой студента:** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam, Datta и Chowdhury (2026)]] генерируют задания из собственной работы одного студента, а не из темы, учебника или банка заданий, с уровнем Блума как ограничением последовательности и контрольным этапом проверки преподавателем до того, как вопросы будут заданы. Именно привязка к конкретному студенту отличает этот подход от [[knowledge-tracing|трассировки знаний]] и подходов, привязанных к заблуждениям: задание привязано к работе, которую студент действительно произвёл. Качество заданий — отдельное утверждение, и это исследование его не проверяет.
 
 ## Валидация и качество
 
@@ -79,6 +85,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, assessi
 - **[[rubrics|Рубрики]] написания заданий проходят раньше согласования.** Двадцать семь заданий по химии, сгенерированных GPT-4, в среднем отвечали 87,71% из 22 бинарных критериев написания заданий, но только 33,33% сокращали специализированный язык и 48,15% уравновешивали длину вариантов, а согласование с уровнем компетентности достигло 25,93% точного совпадения с трудностью, выведенной по Рашу ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). Проверка, которая имеет значение, — эмпирическая трудность, а не контрольный список.
 
 - **Автоматическая разметка когнитивного уровня не переносится на сгенерированные задания.** Классификатор таксономии Блума, обученный на курируемом банке заданий, развалился на сгенерированных ИИ вопросах — macro F1 с 0.88 в распределении до 0.48 и 0.20 вне его, — поскольку сгенерированные задания в среднем содержат намного больше слов (18.2 против 9.3) и делят лишь медианные 10.5% своих глаголов-триггеров Блума с курируемым корпусом против 35.1% для более близкого набора; переобучение на размеченных данных вне распределения было крупнейшим единичным выигрышем при пороге примерно N > 1 000 размеченных образцов ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
+- Gemini-2.5-flash сгенерировал 1 260 семантических дистракторов для 315 задач Parsons по наукам о данных на Python, и 750 (59,52%) прошли все проверки включения: чуть больше половины скомпилировались, причём 90,78% из скомпилировавшихся также изменили вывод программы ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 ## Роль в адаптивном и персонализированном обучении
 

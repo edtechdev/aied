@@ -1,7 +1,7 @@
 ---
 title: "Formação de professores"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-11-24T17:30:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,10 +10,14 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -112,6 +116,7 @@ Além de conteúdo e crenças, a preparação de professores usa cada vez mais *
 - **Feche a lacuna articular-vs-exercer.** Os professores frequentemente reivindicam competências operacionais de IA, mas lutam para aplicá-las pedagogicamente; desenhe DP que vá do conhecimento à prática exercida ([[teachers-ai-knowledge-genai-lesson-planning-2026|planejamento de aulas]]).
 - **Use prática simulada para escalar a preparação.** Salas de aula simuladas estilo [[educasim-cs1-instructional-practice|EducaSim]] dão a professores em formação prática de baixo custo e alta frequência com feedback — um complemento ao coaching ao vivo limitado.
 - **Aborde crenças e confiança.** A [[self-efficacy|autoeficácia]] prevê o AI-TPACK, enquanto crenças tradicionais de ensino fortes podem ser uma barreira, e a [[trust|confiança]] é modelada por transparência/justiça — atenda a esses fatores psicológicos, e não apenas às competências.
+- **Construa o uso responsável pela prática criativa, e não pela exposição.** Entre 298 professores em formação, [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente, Martín-Sánchez e Del Moral-Marcos (2026)]] constataram que a criatividade (β = 0,42) e o fluxo digital (β = 0,37) prediziam uma orientação de uso responsável, enquanto a frequência de uso de IA generativa não predizia.
 
 - **Voltando atrás a partir de dilemas de sala de aula.** [[preservice-teachers-responsible-genai-2026|Kohnke et al. (2026)]] entrevistaram **17 futuros professores** em uma universidade de Hong Kong e trabalharam de trás para frente a partir de dilemas antecipados de sala de aula até as necessidades de desenho da formação de professores. Os futuros professores levantaram preocupações sobre **[[academic-integrity|integridade acadêmica]], privacidade e preservação de competências humanas essenciais** em um ambiente movido a IA generativa, apontando implicações de [[curriculum-design|currículo]] que entranham **ética, [[privacy|privacidade]] e letramento em IA** (com competências de pensamento crítico) ao longo de toda a preparação docente, em vez de tratar o uso responsável como um complemento.
 - **A IA como mediadora cognitiva na reflexão docente (2026):** Um Modelo Reflexivo Triangular baseado na prática usa a IA para mediar entre a reflexão individual do professor e o conhecimento profissional compartilhado em comunidades de aprendizagem, abordando a falha comum da reflexão de não se transformar em aprendizagem profissional coletiva ([[reflective-triangle-model-teacher-ai-2026|Nguyen, 2026]]).

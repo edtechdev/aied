@@ -1,7 +1,7 @@
 ---
 title: 提示工程
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T13:40:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,10 +12,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-28T13:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -72,19 +76,20 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - **任务分解有一个最优值：**把辅导培训课的生成分三段进行，产出了评分最高的课（均值 14.67），一次通过得分最低（10.67），而五段又回落到三段之下——适度的分解胜过两个极端（[[lin-llm-interactive-lesson-generation|Lin 等（2025）]]）。
 - **提示特权与公平：**[[prompt-privilege-equitable-ai-access-2026|Jin 等]]显示，提示专长的分布并不均匀——表达请求更有技巧的用户，系统地获得比以同样意图但表达欠佳的用户更好的输出。他们的提示公平转换器（Prompt Equity Transformer）把提示优化从用户移到人工智能系统，论证[[equity-in-ai-education|公平的]]输出应当被工程化进模型，而不是向新手索取。
 - **提示精炼会到达平台期；此后由微调接手。**在二语听力[[assessment|评估]]中，迭代式提示设计带来的题目质量增益递减，但用优化后的提示对 GPT-4.1 做微调——提示保持不变——产出了更贴合语境、更均衡的题目，从而把"[[llm-training-and-fine-tuning|模型适配]]"而非"提示手艺"分离为下一个杠杆（[[gpt-item-generation-l2-listening-2026|Aryadoust 与 Wong，2026）]]）。
-- **当提示历史成为记录时，精炼几乎普遍发生。**在收集到提示历史的 70 名职前教师中，有 67 人在每节课上用了两到四轮迭代，在一个宽泛的开场请求之上补入 5E 模型、小组角色与差异化（[[gold-genai-curriculum-design-preservice-2026|Gold、Winn 与 Marshall Arnold（2026）]]）。
+- **当提示历史成为记录时，精炼几乎普遍发生。**在收集到提示历史的 70 名[[teacher-education|职前教师]]中，有 67 人在每节课上用了两到四轮迭代，在一个宽泛的开场请求之上补入 5E 模型、小组角色与差异化（[[gold-genai-curriculum-design-preservice-2026|Gold、Winn 与 Marshall Arnold（2026）]]）。
 - **提示作为[[situated-learning|情境化的]]专业判断。**在素养与系统设计之外，提示还可以被框定为一种*学科实践*。[[dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026|Dierickx 等分类法]]在新闻学中把任务定义与提示当作在某领域的认识论与伦理规范之内行使的专业判断——把新闻工作翻译成显式的任务（信息采集 → 意义建构 → 编辑 → 发表/分发）使假设、优先级与[[ethics|伦理考量]]变得可见，并把提示变成批判性人工智能素养的教学工具。其逻辑可迁移到其他知识密集的专业（法学、医学、公共政策）。
 - **提示设计作为教学规格。**Neto 及同事（2026）在其对医疗教育中生成式人工智能的[[meta-analysis-systematic-review|系统综述]]中发现，提示设计充当一种教学规格，编码了专家创作中隐含的认知目标与质量标准——然而只有 34.8% 的研究把生成内容与教学框架对齐，只有 34.8% 以足够详细的程度报告了提示以便复现。Looi、Liu 与 Sun（2026）进一步展示了提示架构如何嵌入教学规则（正确性关卡、防剧透边界、告别关卡）来约束程序性领域中[[llm|大语言模型（LLM）]]辅导的行为。
 - **量规引导与角色感知的提示。**[[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等（2026）]]显示，量规引导的提示——把量规当作人类教学意图与机器推理之间的语义界面——把大语言模型与学生设计工作之间的一致性从 54.75% 提到 81.25%（Cronbach's Alpha 0.393 → 0.798）。为大语言模型而工程的量规必须在精确与灵活之间取得平衡：太模糊会招致自由解释，太僵硬则把模型降格为模式匹配。角色感知的提示——以讲师、同行评审与基金评审三种提示评价同一件产物——产出了质性上截然不同、认识论上不同的反馈，表明提示设计塑造的不只是准确性，还有输出的评价姿态。
 - 角色提示有一个边界：让模型扮演一个能力较弱的学生，会泄露它自己的胜任力；而让它预测该学习者的下一步，则能好得多地复现真实的错误（[[hachimi-ii-learner-behavior-modeling-student-simulation-2026|Jiang 等，2026]]）。
-- **提示支架可能把模型推得离教师更远。**[[llm-feedback-focus-adaptivity-student-writing-2026|Almousa 等（2026）]]让七个模型在三种提示策略下产出段落级的写作反馈，发现对其中多数模型而言，加入类别名称或范例反而增大了与教师分布的偏离，只改善了 Mistral-7B（0.2695 到 0.2398）。零样本基线保持得最近，因此"焦点类型指令"是应当被检验而非被假定有效的东西。
+- **提示支架可能把模型推得离教师更远。**[[llm-feedback-focus-adaptivity-student-writing-2026|Almousa 等（2026）]]让七个模型在三种提示策略下产出段落级的写作反馈，发现对其中多数模型而言，加入类别名称或[[worked-examples|解题示例]]反而增大了与教师分布的偏离，只改善了 Mistral-7B（0.2695 到 0.2398）。零样本基线保持得最近，因此"焦点类型指令"是应当被检验而非被假定有效的东西。
 - **面向评估的语境感知提示。**对预训练语言模型做语境感知的提示，可以从过程数据中自动编码[[collaborative-learning|协作问题解决]]技能的标注，建模行为编码之间的依赖关系，并融合认知与社会能力。这使结构化的 CPS 分析得以规模化、实时地进行，克服了手工编码方案的劳动密集性。
 - **教师规划中基于角色的模板与质量量规。**[[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo 与 Tahir（2025）]]为儿童 STEAM 艺术[[curriculum-design|课程规划]]经验性地开发了一个提示框架，把"角色（R）–指令（I）–终点目标（E）"模板（改编自 RISEN）与一份"四点一线"优化量规——标准化、实用、吸引人且完整，外加一个拓展维度——配对。把该量规应用于批判与精炼提示，使生成的方案保持在执业美术教师可接受的范围内（均分高于 4/5），同时暴露了纯一次性提示未加处理的重现性缺口（[[personalized-learning|个性化]]、[[pedagogical-safety|儿童安全]]约束、文化偏见）——表明提示模板加显式评价标准，充当了课堂生成的质量控制支架。
 - **一个五部分的脚手架，在四个模型家族上检验过。** 角色—目标—输入—过程—输出式提示把评定输出质量从 3.318 提到 4.603（Δ = +1.285），覆盖 400 对匹配样本，每个模型家族都有改善，基线最弱者增益最大（[[li-who-benefits-llms-prompt-engineering-equity-2026|Li 等（2026）]]）。
-- **角色与约束设计作为自变量。**[[wang-teacher-student-centered-agents-physics-2026|Wang 等（2026）]]比较了构建于同一模型与平台、温度同为 0.3 的两个代理，其唯一差别在于提示如何规定角色、技能与约束：一个从有边界的教科书知识来源作答的专家教师代理，对一个被脚本设定为诊断[[misconceptions|关于 AI 的误解]]并检查理解的共情型学生中心代理。仅角色差异就改变了学习表现、认知负荷、心流体验与被感知到的共情，表明角色规定是一个有可测效应的教学设计决策，而非风格上的点缀（[[pedagogical-agent|教学智能体]]）。
+- **角色与约束设计作为自变量。**[[wang-teacher-student-centered-agents-physics-2026|Wang 等（2026）]]比较了构建于同一模型与平台、温度同为 0.3 的两个代理，其唯一差别在于提示如何规定角色、技能与约束：一个从有边界的教科书知识来源作答的专家教师代理，对一个被脚本设定为诊断[[misconceptions|关于 AI 的误解]]并检查理解的共情型学生中心代理。仅角色差异就改变了学习表现、认知负荷、心流体验与被感知到的[[empathy|共情]]，表明角色规定是一个有可测效应的教学设计决策，而非风格上的点缀（[[pedagogical-agent|教学智能体]]）。
 - **提示作为评估设计。**[[ecd-prompts-automated-essay-scoring-2026|Xiong 等（2026）]]把以证据为中心的设计（Evidence-Centered Design）的学生模型、证据模型与任务模型映射到评分提示的各个部分，推导出五项原则——意图性、可追溯性、可问责性、迭代与公平性；他们用 ECD 构建的提示在叙事作文上的评分比零样本、少样本与思维链基线更准确。
 - **决定 LLM 与人类编码一致的是模型身份，而非提示措辞。** 在 [[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith 等（2026）]] 控制分解方式后，提示类型不显著（F = 1.77，p = 0.136，partial η² = .03），而模型因子的 partial η² = .19。加入定义或详细指令反而损害了清单式检测，尽管它降低了正确判断定义时的错误；价格也不追踪质量：Gemini 2.5 Pro 花费 \$178.13，表现却不如花费 \$56.77 的 GPT-4.1 Full。
 - **注入理论的名称，而不是它的全文。** [[zambrano-llm-human-ai-codebook-development-2026|Zambrano 等（2026）]] 显示，点名理论的提示在有用性（4.40 对 3.20）与具体性（3.80 对 2.40）上胜过提供论文原文的提示，而全文只在理论对齐上占优（4.60 对 3.60）。
+- 四项经过验证的示例把生成的 Parsons 干扰项的可编译率从 0.5787 提升到 0.6417，相对增益 10.91%，同时基于逻辑的干扰项的分歧度上升（30.4% 到 34.2%），而基于方法的干扰项没有（22.1% 到 21.3%）（[[zou-semantic-distractors-parsons-problems-2026|Zou（2026）]]）。
 
 ## 与更宽概念的关联
 

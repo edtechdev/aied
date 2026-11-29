@@ -1,7 +1,7 @@
 ---
 title: Teoria da autodeterminação
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-08T12:22:14-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,10 +9,14 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -53,6 +57,8 @@ O **desenvolvimento profissional de professores baseado na TAD** aplica os princ
 Um resultado contrastante em sala de aula mostra que as necessidades não se movem juntas: entre 2.464 estudantes do segundo ciclo do fundamental, a aprendizagem baseada em competências apoiada pelo ChatGPT elevou o apoio à autonomia e a satisfação de competência, mas produziu uma parcela maior de perfis motivacionais de baixa qualidade, e a satisfação de vínculo foi mais fraca que na aprendizagem baseada em competências sem IA ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder, Hagenauer & Raufelder (2026)]]).
 
 A autonomia, e não a facilidade, carregou o ganho motivacional aqui. Um [[rct|RCT]] de três braços constatou que um tutor que retém dicas, mantendo os aprendizes construindo a própria solução, foi o único braço a elevar a motivação intrínseca (2,82 vs 2,42), enquanto o ChatGPT irrestrito, que entrega a resposta, não o fez (2,64, p = ,076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
+
+No nível coletivo, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] classificaram 18 atividades de modelagem matemática mediadas pelo ChatGPT-4o em relação à autonomia, à competência e ao vínculo coletivos, ao lado de características de [[sociocultural-learning|regulação socialmente compartilhada]]. O ChatGPT-4o foi julgado eficaz para competência e autonomia, mas limitado quanto ao vínculo, e poucas atividades o visavam diretamente.
 
 Um teste configuracional afia o ponto: entre 498 estudantes de graduação em medicina, o uso de IAG se associou apenas fracamente à satisfação de necessidades (β = 0,155) e mostrou-se desnecessário para o alto engajamento, enquanto a satisfação da necessidade de competência foi a condição central na configuração mais forte ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 

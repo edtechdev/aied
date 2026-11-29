@@ -1,7 +1,7 @@
 ---
 title: "Öğretmen eğitimi"
 created: "2026-10-14T22:30:00-04:00"
-updated: "2026-11-24T17:30:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,10 +10,14 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -112,6 +116,7 @@ Matematik için çerçeve güdümlü üretici YZ mesleki gelişiminin en net ör
 - **İfade-uygulama boşluğunu kapatın.** Öğretmenler sıklıkla işlevsel YZ becerileri olduğunu söyler ama pedagojik olarak uygulamakta zorlanır; bilgiden uygulanan uygulamaya geçen mesleki gelişim tasarlayın ([[teachers-ai-knowledge-genai-lesson-planning-2026|ders planlama]]).
 - **Hazırlığı ölçeklemek için simüle edilmiş uygulamayı kullanın.** [[educasim-cs1-instructional-practice|EducaSim]] tarzı simüle edilmiş sınıflar, eğitim gören öğretmenlere geri bildirimle düşük maliyetli, yüksek sıklıklı pratik verir — sınırlı canlı koçluğa bir tamamlayıcı.
 - **İnançlara ve güvene eğilin.** [[self-efficacy|öz yeterlilik]] YZ-TPACK'ı öngörürken güçlü geleneksel öğretim inançları bir engel olabilir ve [[trust|güven]] şeffaflık/adillik tarafından şekillenir — yalnızca becerilere değil bu psikolojik etkenlere eğilin.
+- **Sorumlu kullanımı maruz bırakmayla değil yaratıcı pratikle inşa edin.** 298 öğretmen adayı arasında [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente, Martín-Sánchez ve Del Moral-Marcos (2026)]], yaratıcılığın (β = 0,42) ve dijital akışın (β = 0,37) sorumlu kullanım yönelimini öngördüğünü, üretici YZ kullanım sıklığının ise öngörmediğini bulmuştur.
 
 - **Sınıf ikilemlerinden geriye giderek.** [[preservice-teachers-responsible-genai-2026|Kohnke ve ark. (2026)]], bir Hong Kong üniversitesinde **17 öğretmen adayıyla** görüştü ve beklenen sınıf ikilemlerinden geriye giderek öğretmen eğitimi tasarım ihtiyaçlarına ulaştı. Öğretmen adayları, üretici YZ güdümlü bir ortamda **[[academic-integrity|akademik dürüstlük]], gizlilik ve temel insan becerilerini koruma** konusunda kaygılar dile getirdi; sorumlu kullanımı bir ilave olarak değil, **etiği, [[privacy|gizlilik]] ve YZ okuryazarlığını** (eleştirel düşünme becerileriyle) öğretmen hazırlığı boyunca dokuyan [[curriculum-design|müfredat]] çıkarımlarına işaret etti.
 - **Öğretmen yansıtmasında YZ bilişsel aracı olarak (2026):** Uygulama temelli bir Yansıtıcı Üçgen Model, YZ'yi bireysel öğretmen yansıtması ile öğrenme topluluklarında paylaşılan mesleki bilgi arasında aracı olarak kullanır; yansıtmanın kolektif mesleki öğrenmeye dönüşmemesinin yaygın başarısızlığını ele alır ([[reflective-triangle-model-teacher-ai-2026|Nguyen, 2026]]).

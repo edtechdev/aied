@@ -13,9 +13,13 @@ level: [higher ed]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-23"
@@ -31,6 +35,7 @@ ai_assist:
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
 connected_resources: [code-viva]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -70,11 +75,15 @@ Umbile katika mkusanyiko zinatandaza mfululizo mpana wa otomatiki na ulinganifu 
 
 **AI kama ngazi ya msaada ya vifaa kwa mdomo wa moja kwa moja unaosimamiwa na binadamu.** Mpangilio wa tatu humweka mkufunzi kama mthamini na kutumia AI kufanya mazoezi ya jozi yawezekane. Katika [[onodipe-enhance-not-replace-ai-classroom-2026|kozi za takwimu za biashara za Onodipe na wenzake (2025)]], mdomo wa moja kwa moja wa Zoom wa mtu mmoja kwa mmoja haukuweza kumfikia kila mwanafunzi ndani ya kikomo cha muda, kwa hivyo wanafunzi walifanya kazi katika jozi za vyumba vya kujitenga na ilani iliyopangwa ya ChatGPT inayoshughulikia aina za maswali ambayo mtihani ungeuliza, huku mkufunzi akizunguka vyumba kuchunguza kufikiri. Karatasi inaripoti vifaa na upungufu wa mzigo wa mkufunzi lakini hakuna kulinganisha kwa matokeo, kwa hivyo ni ubuni wa kujaribiwa badala ya ushahidi kuwa mazoezi yaliyopatanishwa na AI yanahifadhi kile mdomo unachothibitisha. Kivutio chake ni kwamba inalenga kizuizi cha upangaji na saa za mawasiliano ambacho Fenton anakitaja bila kuendesha kiotomatiki utoaji au upangaji.
 
+Muundo wa mazoezi unapaswa kuwa katika orodha hii: katika AIView, wanafunzi 31 wa kompyuta walijaribu kipindi cha mahojiano ya kiufundi cha dakika 30 na mthamini wa mawakala wengi aliyetamka maswali yake na kunakili majibu yao, kisha akapima jaribio hilo kwa rubriki. Kati ya 14 waliokuwa na uzoefu wa awali wa mahojiano, wasiwasi wakati wa mazoezi ulikuwa chini kuliko wasiwasi wao wa mahojiano walioukumbuka (M = 2.26 dhidi ya M = 4.10, d = 1.98) wakati juhudi za kiakili zilibaki 2.90, kwa hivyo muundo uliondoa tishio badala ya kazi ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
 **Ushahidi wa mdomo kama utetezi badala ya uchunguzi.** [[tool-invariant-framework-agentic-ai|Mfumo wa tathmini usio na mabadiliko ya zana]] hufunga dodoso za ndani ya darasa bila AI na utetezi wa mdomo wa dakika kumi ya kazi zilizosaidiwa na AI zenye maelezo yaliyoondolewa, zilizopangwa kwenye ufahamu wa msimbo, ufahamu wa mbinu, istilahi, tafsiri na uthibitishaji, ukitaka uthibitishaji kupitisha bila kujali jumla. Muundo unadaiwa badala ya kuthibitishwa; hesabu ya karatasi yenyewe kwa wanafunzi 15 ni saa mbili na nusu za mawasiliano kwa kila kazi na takribani saa 28 za mawasiliano kwa muhula katika kazi 11 zinazotetelewa.
 
 **Uchunguzi wa sampuli, si ufunikaji kamili.** Deng (2026) anapendekeza kuchunguza sampuli ya bahati nasibu kutoka kazi zilizowasilishwa na mwanafunzi mwenyewe ana kwa ana, chini ya masharti manne ya uaminifu: wachunguzi zaidi ya mmoja, vipindi vilivyorekodiwa na vinavyoweza kukaguliwa, njia ya rufaa, na mshauri ambaye si mthibitishaji ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). Ubuni unadaiwa badala ya kujaribiwa, lakini unakabiliana na ukuta wa saa za mawasiliano kwa kuchukua sampuli badala ya kuchunguza kila kitu.
 
 Muundo wa mwingiliano huamua kile kazi ya kuzungumza inayopatanishwa na AI inaweza kuthibitisha. Kazi za mazungumzo za Duolingo English Test, 713 kati yao katika jaribio la awali, zilihitaji uteuzi wa majibu badala ya mazungumzo yanayoitikia, jambo ambalo wakaguzi wanadai kutolinganisha mahitaji ya kiakili ya kazi na kigezo ambacho mtihani unadai kupima ([[ai-second-language-listening-speaking-assessment-2025|Goh na Aryadoust (2025)]]).
+
+Gharama ya maandalizi inayofanya viva kuwa nadra si isiyobadilika. Utafiti wa sayansi ya ubuni ulizalisha maswali kumi kwa kila mwanafunzi kutoka kwa kazi yake mwenyewe, yaliyopangwa kwa ngazi za Bloom na kukaguliwa na mhadhiri kabla ya kuwasilishwa, kwa msingi wa rekodi 83 na jaribio dogo la wanafunzi 15 ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Uwezekano ndio unaoonyeshwa na jaribio hilo: maswali yalihaririwa na mhadhiri kabla ya kutumika na utafiti hauripoti tathmini huru ya ubora wake, kwa hivyo gharama ya kuandaa inapungua wakati ubora wa tathmini unabaki bila kujaribiwa.
 
 ## Wasiwasi, upendeleo, na ni nani ambaye umbile inamdhalilisha
 
@@ -97,6 +106,7 @@ Hakuna muundo unaoshikilia nafasi isiyobadilika katika mabadilishano haya: uonek
 Sababu ya uadilifu ya mdomo pia ina kikomo cha muda: [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al. (2026)]] wanadai kwamba miwani na vipokea sauti vya AI vinaweza kuwasilisha vidokezo vya siri vya wakati halisi ndani ya viva ya moja kwa moja, kwa kuwa AI inayovaliwa haizalishi mabadiliko ya mtazamo au ishara inayotambulika, hivyo viva za mwingiliano haziko tena salama.
 
 - **Mazungumzo yanayopangwa na mashine huwa laini pale mhoji anapotoa ngazi za msaada.** [[challen-conversational-assessment-chat-exams-2026|Challen na Zilles (2026)]] walitenganisha mhoji asiyeona [[rubrics|rubriki]] na mthamini aliyefichwa; upangaji upya wa kipofu wa majaribio 40 ulikubaliana kwa asilimia 35 na ukatoa alama ya juu mara mbili pale mthamini aliyetumika alipoitoa mara 20.
+
 ## Dhana Potofu za Kawaida
 
 - **"Tathmini ya mdomo haiwezi kupanuka."** Katika [[code-review-genai-cs1|masudio ya ukaguzi wa msimbo wa mdomo wa CS1]], **mahojiano ya dakika kumi na tano kila wiki yalibeba asilimia sabini ya alama ya kila kazi**, na uwiano wa herufi zilizopachikwa kwa jumla bado ulibaki na maana. Gharama ni halisi na ubuni unatekelezwa katika kiwango cha kozi.

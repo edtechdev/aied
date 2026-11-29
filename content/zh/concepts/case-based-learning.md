@@ -8,12 +8,16 @@ technology: [generative-ai, simulation, intelligent-tutoring]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-updated: "2026-11-18T03:14:54-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 translation_of: "concepts/case-based-learning"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-19T13:45:26-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -61,7 +65,7 @@ connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashit
 
 机制并不只是“真实世界的例子”。一个案例可以很真实，却教得很少，如果讨论从不要求学生辨别、辩护或比较。更强的设计用案例在讲解之前创造一个问题空间，这就是通往 [[productive-failure|生产性失败]] 的连结：学生先尝试一个案例，撞上现有模型的极限，然后得到针对这一缺口的教学。对照案例进一步强化这一点。当两个案例在某个重要特征上不同，学习者能看见那个特征，而不是表层故事。现有的一项研究考察了一门为期三周、面向 78 名少数族裔预科学生的[[generative-ai|生成式 AI]] 课程，其中教师示范配以对照案例，把学生从高效复制推向批判性共创（[[scaffolding-critical-engagement-genai-minority-students|Wang and Bian (2026)]]）。那是一个案例比较设计，不是对法律或商业中案例式学习的检验，但它在一个真实课堂中显示了这一机制。
 
-案例还带有社会维度。案例讨论让推理公开：学生提出解释、听到替代解释、然后修订。教师的提问承担着教科书无法承担的工作。这就是为什么用摘要或讲授取代案例，可以保住内容却丢掉学习。这也是为什么一个替学生回答案例问题的 AI，即便答案准确，也会短路讨论。
+案例还带有社会维度。案例讨论让推理公开：学生提出解释、听到替代解释、然后修订。教师的提问承担着教科书无法承担的工作。这就是为什么用摘要或讲授取代案例，可以保住内容却丢掉学习。这也是为什么一个替学生回答案例问题的 AI，即便答案准确，也会短路讨论。 这种形式对比在案例之外也有支持：一项关于伦理教学的综合分析发现，当授课以讨论为基础时道德结果有所改善，而仅以讲授进行时则没有变化（[[ethics-education-meta-analysis-moral-outcomes-2026|Basarkod 等，2026]]）。
 
 ## AI 改变了什么
 

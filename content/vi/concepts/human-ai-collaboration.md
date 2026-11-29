@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -98,6 +102,8 @@ Bằng chứng của cơ sở kiến thức cho thấy hợp tác người–AI 
 - **Sự hợp tác mở rộng đến chính quá trình nghiên cứu, không chỉ việc học của sinh viên** — [[potter-participatory-design-writing-analytics-2026|Potter và cộng sự (2026)]] cho GPT-4o soạn mã và các chủ đề sơ bộ trong một nền tảng RAG bảo mật trong khi ba nhà nghiên cứu chính và hai người xác thực bên ngoài giữ quyền uy diễn giải, kết tinh thành bốn chủ đề cuối. Quy trình lai này phân phối lại lao động của nhà nghiên cứu thay vì loại bỏ nó.
 - **Đảo vai trò là một đòn bẩy hợp tác độc lập với AI.** [[zhu-ai-pair-programming-secondary-2026|Zhu và cộng sự (2026)]] phát hiện việc xoay vòng vai trò lái xe–người dẫn đường trong lập trình theo cặp làm giảm tải nhận thức và lo lắng khi lập trình, bất kể có hay không có hỗ trợ AI, nên một phần lợi ích thuộc về cặp người chứ không phải công cụ.
 - **Năng lực như sự ủy quyền có trách nhiệm.** [[li-human-ai-professional-competence-2026|Li và Torrisi-Steele (2026)]] giới thiệu Năng lực Chuyên nghiệp Người–AI và, trên 560 người học và 240 giảng viên, phát hiện chỉ ủy thác nhận thức không dự báo được nó (β = −.041, p = .242), trong khi quyền sở hữu nhận thức và phán xét trải nghiệm thì có; giảng viên cũng phân tách việc thực thi có thể ủy thác khỏi việc kiểm chứng và phán xét không thể ủy thác.
+
+Đơn vị của sự hợp tác cũng được mô tả như một bộ ba thay vì một cặp đôi. Trong cách lý giải đó, hệ thống đóng góp nội dung đáp ứng được về mặt đối thoại trong khi trách nhiệm nhận thức luận vẫn thuộc về con người, và năng lực mang điều đó là lập luận tạo sinh–đánh giá về một yếu tố thứ ba mà đóng góp của nó tự nó phải được đánh giá ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Kiểu thất bại được nêu tên ở đó là sự ủy thác tương hỗ, nơi nhiệm vụ vừa được hệ thống thiết kế vừa được nó hoàn thành và con người chỉ còn ngồi đọc kết quả.
 
 ## Các kết nối
 

@@ -6,12 +6,16 @@ pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
 level: [higher ed, k 12]
 confidence: medium
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_of: "concepts/lifelong-learning"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -35,6 +39,8 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 ## تعارف
 
 زندگی بھر سیکھنا سے مراد پوری زندگی میں مسلسل تعلیم ہے — نئی مہارت سیکھنا، مہارت بدلنا، [[educational-development|پیشہ ورانہ ترقی]]، اور رسمی ڈگریوں سے آگے غیر رسمی سیکھنا۔ AI اس میں تیزی سے مرکزی ہو رہا ہے، بیک وقت ایک ایسے ٹول کے طور پر جو بالغ سیکھنے والوں کی مدد کرتا ہے اور ایک ایسی قوت کے طور پر جو اُن مہارتوں کو بدلتی ہے جو بالغوں کو مسلسل تازہ کرنی پڑتی ہیں۔
+
+بالغ افراد جو کچھ سیکھتے ہیں اُسے برقرار رکھتے ہیں یا نہیں، یہ [[deskilling|مہارت کا زوال]] کا سوال ہے جو پورے کیریئر پر پوچھا جاتا ہے۔
 
 ## تحقیق میں زندگی بھر سیکھنا کیسے ظاہر ہوتا ہے
 

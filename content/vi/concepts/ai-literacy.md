@@ -1,7 +1,7 @@
 ---
 title: "Năng lực AI (AI Literacy)"
 created: "2026-10-15T14:22:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-15"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
 > **AI literacy (năng lực AI)** — những kiến thức, kỹ năng và khuynh hướng phản biện cần thiết để hiểu, đánh giá và sử dụng hiệu quả AI [[ai-technologies]] trong các bối cảnh giáo dục. Năng lực AI trải dài từ hiểu biết nền tảng về cách AI vận hành, năng lực thực hành trong việc sử dụng các công cụ AI, đánh giá phản biện [[ai-ed-evaluation|các đầu ra của AI]], và nhận thức đạo đức về các hàm ý xã hội của AI.
@@ -99,6 +104,8 @@ Kiểm chứng theo ngành học đặt yêu cầu cao hơn nữa. [[vega-baudri
 **Tập hợp các chiều kích phụ thuộc vào việc ai đang được dạy.** [[feng-ai-literacy-psychological-dimensions-2026|Feng và Carolus (2026)]] sàng lọc 2642 bản ghi xuống còn 58 nghiên cứu giáo dục phổ thông và tìm thấy ba cấu trúc dưới một cái tên: sáu chiều cho giáo viên, tám cho học sinh, và một tập định hướng quyết định cho nhà quản lý. Tri thức và kỹ năng AI, đạo đức và các hàm ý xã hội, năng lực AI sinh tạo và một chiều tâm lý được chia sẻ ở cả ba. Chiều tâm lý tách thành các yếu tố nhận thức — lập luận trong 20 nghiên cứu, [[metacognition|siêu nhận thức]] trong 8, sẵn sàng nhận thức trong 7 — và các yếu tố phi nhận thức, với thái độ trong 16, [[self-efficacy|tự hiệu quả]] trong 9, động lực trong 9 và sẵn sàng cảm xúc trong 6.
 
 Một phân tích trung gian có điều tiết gần đây cho tuyên bố về sự phát triển đó một cơ chế. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang và Zou]] khảo sát 421 sinh viên đại học và phát hiện năng lực [[feedback|phản hồi]] mang 71.98% mối liên hệ giữa việc dùng GenAI và tư duy phản biện tự báo cáo, với đường trực tiếp trở nên không có ý nghĩa một khi biến trung gian vào mô hình. Tư duy phản tư điều tiết cấu trúc: ở mức phản tư cao, hiệu ứng gần như hoàn toàn đi qua [[feedback-literacy|năng lực phản hồi]], trong khi ở mức phản tư thấp, việc sử dụng gắn trực tiếp với tư duy phản biện — mô thức mà một cách lý giải chỉ dựa trên kỹ năng sẽ đọc nhầm thành lợi ích.
+
+Việc hiệu chỉnh có một đối tượng thứ hai: không chỉ là nên tin một đầu ra đến đâu, mà còn là sự vắng mặt của bằng chứng cho phép kết luận điều gì. Một phán quyết về tính mới — "tôi không tìm thấy công trình nào trước đây đưa ra lập luận này; nó có vẻ mới" — gộp lại một lần tìm kiếm, một lần so sánh và một suy luận từ việc không phát hiện được, và cả ba có thể thất bại một cách độc lập, nên cùng một câu có thể được hiệu chỉnh tốt về mặt tìm kiếm và hiệu chỉnh tồi về mặt khẳng định ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). Kỷ luật mà họ rút ra là hiệu chỉnh khẳng định — tìm kiếm nhiều hơn hoặc khẳng định ít hơn — điều biến một kỹ năng viết prompt thành một phán đoán về điều mà cuộc điều tra phía sau một câu trả lời có thể chống đỡ.
 
 ## Cách năng lực AI được phát triển
 

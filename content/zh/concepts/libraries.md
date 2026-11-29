@@ -12,12 +12,16 @@ level: [higher ed, adult learning]
 page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 translation_of: "concepts/libraries"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -53,6 +57,8 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 
 这一分布之所以重要，是因为它描述的是一家图书馆在自动化其工作中本就属于事务性的部分 —— 方向性问题、目录记录、聊天转录 —— 而判断密集的工作仍由人承担。这与教学证据一致：当推荐器最不自信时被咨询的嵌入式图书馆员，处理的多数是来源评价问题，而不是查找问题（[[ai-assisted-seminar-learning-information-literacy-2026|Huang，2026]]）。
 
+一项覆盖十年的整合性综述梳理了开放获取的出版物，把这一运动描绘为从任务特定的自动化转向对话式协助与可问责的服务。[[ogungbo-ai-library-services-integrative-review-2026|Ogungbo（2026）]]报告了五种趋势：应用范围不断扩大、对对话式帮助的期望上升、馆员与用户对 AI 素养的需求更强、各地区与机构间的获取不均衡，以及对可靠性的审视日益增加。这些趋势背后的结果证据很薄——多数依赖于少数几项小规模的服务评估——而该综述是整合性的，并未提出新的数据库导出或引文网络。
+
 ## 搜索层在移动
 
 图书馆的发现系统不再是通往记录的唯一路径。在一项对 236 名美国大学生的调查中，搜索引擎在学术检索中仍占主导，但生成式 AI 已成为一个重要来源，年轻学生与国际学生更可能使用它，重度使用者对答案更满意（[[lund-ai-information-seeking-chatbots-libraries-2026|Lund 等，2026]]）。行为数据让[[self-report-measures|自陈]]变得复杂：在中国一所大学，覆盖 320 万次交易的九年借阅记录显示，在 2023 年 1 月的生成式 AI 断点处没有水平或趋势变化，尽管一项对 368 名学生的平行调查发现替代性 AI 使用与继续使用纸质书的意愿下降弱相关（[[huang-genai-academic-information-resources-2026|Huang 等，2026]]）。诚实的读法是：替代在陈述偏好中真实存在，在行为中却不均衡 —— 这正是图书馆有能力测量、而一门课程无法测量的那种差距。
@@ -62,6 +68,8 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 图书馆在还没有[[curriculum-design|课程]]的时候就已经承担 AI 教学。一项对 32 项研究的系统综述发现整合经由 LibGuides、教程、工作坊与修订的模块展开，32 项中有 30 项发表于 2024 或 2025 年，11 项来自美国（[[mirza-arif-ai-literacy-information-literacy-review-2026|Mirza 与 Arif，2026]]）。同一时期 1,669 篇出版物的科学计量图显示，该领域的重心集中在一小批图书馆学期刊上，《Journal of Academic Librarianship》既是最多产的出口，也是期刊共被引网络的中心节点（[[jabeen-lux-ai-information-literacy-scientometric-2026|Jabeen 与 Lux，2026]]）。两张图都没有显示实践在改变；两者都显示文献增长快于效果证据。
 
 员工能力是调查工作中反复出现的约束：一项研究考察了 38 所尼日利亚机构的 412 名学术图书馆员在信息素养与 AI 教学中的[[student-engagement|学生参与]]策略，而员工发展在各项综述中反复作为图书馆所请求的干预出现（[[dada-librarians-information-literacy-ai-nigeria-2026|Dada，2026]]）。运营层面的问题不是是否培训员工，而是培训是否系于一项图书馆已决定开展的服务。
+
+人员是各项综述与替代叙事分歧之处。[[kolawole-ai-library-employment-competencies-review-2026|Kolawole 与 Osuagwu（2026）]]开展了一次 PRISMA 检索，把 1,684 条记录收窄到 42 项研究，发现的是角色转型而非替代：专门的 AI 馆员岗位、被吸收进参考、教学、元数据与管理工作的 AI 职责，以及由 AI 与[[statistics-and-data-science-education|数据素养]]、对机器输出的[[critical-thinking|批判性评价]]所引领的五个反复出现的能力簇。他们的培训发现是最实用的那一个——文献期待[[professional-training|技能再造]]，却很少报告有结构化的支持。
 
 ## 公共获取作为一个 AI 问题
 

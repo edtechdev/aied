@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: BS Eğitimi
 created: "2026-10-14T22:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,10 +11,14 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -127,6 +131,8 @@ YZ desteğinin en güçlü olduğu yer programlama olduğundan, başarısızlık
 - **İşgücünün yeniden şekillenmesi:** [[ai-engineering-computing-workforce-grey-literature-2026|ABD gri literatürünün sistematik bir derlemesi]], [[governance|kurumsal]] uyumla yarışan hızlı YZ değişimini çerçeveleyen “İkili Tren Problemi”ni ortaya koyar ve yükselen rollere uyumlu dayanıklı YZ yetkinliklerini, etik/yönetişimi ve beceriye dayalı kimlik belgelerini savunur (örneğin [[prompt-engineering|i̇stek metni mühendisliği]], YZ denetimi, [[educational-policy-ai|YZ politikası]]).
 
 ### Bağlantılar
+
+- **Kod üzerine kurumsal rehberlik neredeyse boştur.** 27 Kanada kurumunda [[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho ve ark. (2026)]], 12’sinin koddan söz ettiğini, bunun neredeyse her zaman birçok çıktı türünden biri olarak geçtiğini ve hiçbirinin bir kodlama asistanı adlandırmadığını, kod atıf kuralları belirlemediğini ya da programa özgü değerlendirme rehberliği sunmadığını buldu.
 
 BS eğitimi; [[computational-thinking|Hesaplamalı düşünme]], [[stem-education|STEM eğitimi]], [[automated-assessment|Otomatik Notlandırma]], [[prompt-engineering|i̇stek metni mühendisliği]], [[ai-literacy|YZ okuryazarlığı]], [[agentic-ai|etkenik YZ]], [[curriculum-design|müfredat tasarımı]], [[human-ai-collaboration|i̇nsan–YZ i̇şbirliği]], [[higher-ed|yükseköğretim]], [[k-12]] ve [[professional-training|i̇ş yeri öğrenmesi]] ile bağlantılıdır. En yakın uygulamalı komşusu [[information-technology|bilgi teknolojileri eğitimi]]’dir: BS eğitimi programı ve algoritmayı nesnesi alırken, BT eğitimi dağıtılmış kurumsal sistemi ve onun hakkında uygulayıcının yargısını alır — bu yüzden iki alan farklı YZ zararlarını tartışır: kod üretiminin programlama becerisini aşındırıp aşındırmadığına karşı YZ sorun gidermenin teşhis becerisini aşındırıp aşındırmadığına; ve mezunlarına farklı sorular sorar: bir sistemi inşa edip edemeyeceklerine karşı yönettikleri sistemleri yönetip yönetemeyeceklerine. [[ai-education|AIEd]] araçlarının hem kullanıldığı hem inşa edildiği alan orasıdır; bu da onu [[intelligent-tutoring|akıllı özel öğretim]], [[educational-robotics|eğitimde robotlar]], [[collaborative-learning|i̇şbirlikçi öğrenme]], [[game-based-learning|oyun temelli öğrenme]] ve [[cognitive-offloading|Aşırı Bağımlılık]] riskleri için bir sınama ortamı haline getirir.
 

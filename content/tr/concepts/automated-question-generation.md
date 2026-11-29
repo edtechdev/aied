@@ -1,7 +1,7 @@
 ---
 title: Otomatik Soru Üretimi
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 connected_resources: [teacherserver]
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-11-21T05:22:19-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -56,13 +60,16 @@ Bilgi tabanının araştırmaları birkaç yaklaşımı örneklendirmektedir:
 - **[[pedagogy|Pedagojik]] işlem hatları:** [[slidesqaqa-pedagogical-question-generation|Slayt destesi soru-cevap üretimi]], kurs materyallerinden pedagojik olarak sağlam soru üretimi için çok aşamalı bir işlem hattı kullanır.
 - **Erişilebilirlik duyarlı üretim:** [[llm-question-generation-deaf-hard-of-hearing-2026|Chen vd.]], [[inclusive-learning|İşitme Engelli ve Ağır İşitme Engelli öğrenenler]] için LLM destekli bir soru üretim sistemi tasarlar; videoda görsel veya duygusal zorluk anlarını hedefleyen Görsel ve Duygusal soru stratejileri sunar ve dilsel erişilebilirliği güvence altına almak için soruları hedef toplulukla yinelemeli biçimde iyileştirir.
 - **RAG tabanlı, insan-devriginde sistemler:** [[code-gen|CODE-GEN]], [[automated-assessment|çoktan seçmeli değerlendirmeler]] üretmek için [[rag|geri getirme destekli üretim]]’i [[human-in-the-loop-ai|insan-devriginde]] incelemeyle birleştirir.
+- **Dökümden maddeye işlem hatları:** [[cassano-llm-mcq-video-transcripts-2026|Cassano vd. (2026)]], video dökümlerini konuya göre bölümlere ayırır, kavramları Temel, Destekleyici veya Düzenleyici olarak çıkarıp sınıflandırır ve her temel kavram için GPT-4o ile bir çoktan seçmeli soru üretir. İstek metni, Madde Yazma Kusurları kontrol listesini içerir; böylece liste sonradan uygulanan bir süzgeç değil, bir üretim kısıtı olur.
 - **[[benchmark|Kıyaslamalar]] ve değerlendirme:** [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]], soru üretimi ve muhakeme sistemlerini değerlendirmek için bilimsel/matematiksel bilmecelerden oluşan bir kıyaslama sunar.
+- **Bireysel gönderime koşullandırılmış:** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam, Datta ve Chowdhury (2026)]], maddeleri bir konudan, ders kitabından veya madde bankasından değil, bir öğrencinin kendi ödevinden üretir; Bloom düzeyi bir sıralama kısıtı, sorular sorulmadan önce de bir öğretim görevlisi inceleme kapısı olarak işler. Bu yaklaşımı [[knowledge-tracing|bilgi izleme]] ve yanlış kanı bağlı yaklaşımlardan ayıran şey, öğrenciye özgü çıpadır: madde, öğrencinin fiilen ürettiği işe bağlıdır. Madde kalitesi ayrı bir iddiadır ve bu çalışma onu sınamaz.
 
 ## Doğrulama ve kalite
 
 AQG’de merkezi zorluk **kalite kontrolüdür**:
 
 - **Çözüm sürecini değerlendirin, madde gövdesini değil:** [[proiqa-math-item-quality-assessment-2026|ProIQA]], madde kalitesi incelemesinin bir uzmanın yaptığını — çözümü simüle etmeyi — izlemesi gerektiğini savunur; her madde için LLM tarafından üretilen bir muhakeme ağacı oluşturur, bunu matematiksel doğruluk açısından %90,38–97,80 aralığında doğrular, ardından yalnızca madde gövdesine dayalı bir görünümün yanı sıra bağımlılık yapısını bir graf [[machine-learning|sinir ağı]] ile kodlar. İkinci en iyi yönteme kıyasla ortalama kazanımları, kavram değerlendirmesinde %7,5, zorluk tahmininde %6,3 ve yetkinlik değerlendirmesinde %19,5 olarak bildirir; hata analizi, izlenmeye değer bir başarısızlık kipini adlandırır: mantıksal olarak doğru ancak yapısal olarak yüzeysel bir muhakeme ağacı, zor bir madde kolay görünmesine yol açar.
+- **Kavram çıkarımı asıl darboğazdır:** [[cassano-llm-mcq-video-transcripts-2026|Cassano vd. (2026)]]’da üretilen 15 madde (%5,84) tamamen yanlış olarak derecelendirildi ve hepsi soru yazımından değil, önceki kavram çıkarımı adımından kaynaklandı; bu nedenle üretimden önce kavram listesini gözden geçirmek hasarın çoğunu yakalar.
 
 - **Uydurma riski:** LLM’ler gerçekte yanlış sorular üretebilir. [[generate-then-validate-question-gen|Generate-Then-Validate]], ayrı bir doğrulama aşamasının bunu keskin biçimde azalttığını göstermekte ve [[hallucination-risk|uydurma riski]] genel olarak tanınan bir kaygıdır.
 - **Zorluk kalibrasyonu:** üretilen sorular uygun zorlukta kalibre edilmelidir. [[llm-difficulty-calibration-programming-exams-2026|Zorluk kalibrasyonu araştırması]], YZ zorluk tahminlerinin öğrenci performansıyla güçlü biçimde ilişkili olduğunu (örneğin rho ≈ −0,87) ve daha iyi madde seçimini mümkün kıldığını göstermekte; yüksek riskli [[ai-misuse-learning-harm|yanlış kullanıma]] karşı uyarıda bulunmaktadır. [[razavi-powers-item-difficulty-llm-2026|Razavi ve Powers (2026)]], bunu K-5 matematik ve okuma maddelerine (N = 5170) Rasch IRT modeli altında kalibre edilmiş biçimde genişletir: GPT-4o’nun sıfır atımlı zorluk derecelendirmeleri gerçek zorluklarla orta-düzeyde ila güçlü biçimde ilişkiliydi (matematikte r = 0,83, okumada r = 0,81) ancak sınıf düzeyine göre değişti; LLM ile çıkarılan bilişsel ve dilsel özelliklerin ağaç tabanlı modellere beslendiği özellik tabanlı bir yaklaşım ise r = 0,87’ye varan korelasyonlara ulaştı. Çalışmanın yapılandırılmış özellik çıkarımı (örneğin sözdizimi karmaşıklığı, [[cognitive-offloading|bilişsel yük]], çeldirici kurnazlığı) ve pratik yedi adımlı iş akışı, üretilen maddelerin kalibrasyonu için bir şablon sunarken; erken sınıf aralığı kısıtlama bulgusu ve genellenebilirlik kaygıları yüksek riskli kullanıma karşı uyarı niteliğindedir. Ayrışma meta veriye özgü olabilir: 10 haftalık bir veri bilimi çalışmasında, üretilen zorluk etiketleri modelin kendi [[bloom-taxonomy|Bloom]] düzeylerini neredeyse kusursuz biçimde izlerken, öğrencilerin nasıl başarılı olduklarıyla ilgisiz kalmıştır ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]).
@@ -74,7 +81,8 @@ AQG’de merkezi zorluk **kalite kontrolüdür**:
 - **Göreve bağımlılık:** üretim güvenilirliği madde türüne göre değişir. [[cong-confidence-asag-2026|Kısa cevaplı notlandırma]] ve [[self-referential-l2-writing-llm-assessment|analitik yazma değerlendirmesi]], açık uçlu ve yazma maddelerinin yapılandırılmış maddelerden daha güçlü üretilip notlandırılmasının zor olduğunu göstermektedir.
 - **Bilişsel kalite:** [[llm-educational-question-cognitive-depth|bilişsel derinlik değerlendirmesi]], üretilen maddelerin açıkça üst düzey çıktılar için tasarlanmadığı sürece daha düşük düzeyli düşünmeye yönelebileceğini göstermektedir.
 
-- **Madde yazma rubrikleri, hizalanmadan önce geçer.** Yirmi yedi GPT-4 ile üretilmiş kimya maddesi, 22 ikili madde yazma ölçütünün ortalamada %87,71’ini karşıladı; ancak yalnızca %33,33’ü uzman dilini azalttı ve %48,15’i seçenek uzunluklarını dengelemişti; yetkinlik düzeyi hizalanması ise Rasch ile ima edilen zorluğa karşı %25,93 tam anlaşmadır ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer vd. (2026)]]). Önemli kontrol ampirik zorluktur, kontrol listesi değil.
+- **Madde yazma [[rubrics|rubrikleri]], hizalanmadan önce geçer.** Yirmi yedi GPT-4 ile üretilmiş kimya maddesi, 22 ikili madde yazma ölçütünün ortalamada %87,71’ini karşıladı; ancak yalnızca %33,33’ü uzman dilini azalttı ve %48,15’i seçenek uzunluklarını dengelemişti; yetkinlik düzeyi hizalanması ise Rasch ile ima edilen zorluğa karşı %25,93 tam anlaşmadır ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer vd. (2026)]]). Önemli kontrol ampirik zorluktur, kontrol listesi değil.
+- Gemini-2.5-flash, 315 Python veri bilimi Parsons problemi için 1.260 anlamsal çeldirici üretti ve 750’si (%59,52) her kapsama denetimini geçti: yarısından biraz fazlası derlendi, derlenenlerin %90,78’i de programın çıktısını değiştirdi ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 - **Bilişsel düzeyin otomatik etiketlenmesi üretilen maddelere aktarılmaz.** Küratörlüğü yapılmış bir madde bankası üzerinde eğitilmiş bir Bloom taksonomisi sınıflandırıcısı, YZ tarafından üretilen sorularda çöktü — dağılım içinde makro F1 0,88’den dağılım dışında 0,48 ve 0,20’ye düştü — çünkü üretilen maddeler ortalama çok daha fazla kelime içeriyordu (9,3’e karşı 18,2) ve küratörlüğü yapılmış korpusla yalnızca ortalama %10,5 Bloom tetikleyici fiili paylaşıyordu; daha yakın bir kümede bu oran %35,1’di; etiketlenmiş dağılım dışı veri üzerinde yeniden eğitim yaklaşık N > 1.000 etiketli örnek eşiğinde tek en büyük kazançtı ([[bloom-classifier-ai-assisted-questions-2026|Castanares vd., 2026]]).
 

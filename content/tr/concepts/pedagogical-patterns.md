@@ -11,6 +11,10 @@ confidence: high
 connected_faqs: [designing-ai-into-learning]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-30"
@@ -28,8 +32,8 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 connected_concepts: [pedagogy, learning-design, scaffolding, feedback, formative-assessment, peer-assessment, ai-feedback-quality, evaluative-judgment, feedback-literacy, human-in-the-loop-ai, oral-assessment, process-oriented-assessment, productive-failure, retrieval-spacing-interleaving, desirable-difficulties, misconceptions, refutation-text, learning-by-teaching, socratic-method, collaborative-learning, cognitive-offloading, metacognition, prompt-engineering, transfer-of-learning, assessment-validity, academic-integrity, ai-literacy, online-teaching-and-learning, higher-ed, k-12]
 connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2025, stillman-dear-gemini-pairr-critical-ai-literacies-2026, ai-peer-feedback-l2-writing-engagement-2026, chang-genai-peer-feedback-collaborative-argumentation-2026, rethinking-ai-writing-feedback-literacy, farrokhnia-genai-feedback-student-revisions-2026, guardrails-ai-teaching-assistants-programming-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, agent-type-feedback-style-self-directed-learning-2026, adaptive-pretesting-retention, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, ai-tutor-modality-randomized-field-experiment-2026, rachatasumrit-example-problem-ratio-2026, adaptive-scaffolding-cognitive-engagement-its, structured-reflection-ai-explanatory-feedback-2026, generative-ai-guardrails-harm-learning, guided-llm-scaffolding-independent-learning, preferred-scaffolding-ai-mathematical-modeling, puech-pedagogical-steering-llm-productive-failure-2025, pedagogy-ai-mistakes, kumar-genai-computing-education-systematic-review-2026, lukesova-clue-before-correction-2026, wang-genai-novice-learner-learning-by-teaching-2026, chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, socrates-students-instructors-llms-lbt-2025, code-review-genai-cs1, asynchronous-oral-assessment-2026, aivaluate-anxiety-assessment-2026, ai-supported-oral-assessment-tvet-2026, quantum-education-its, agentic-education-coding, pbl-biomedical-engineering-genai-2026, walkington-teachers-multi-agent-personalized-problem-generation-2026, zhao-learnlens-feedback-educators-loop, humble-prompt-injection-ai-grading-red-team-2026, golrang-propact-pair-programming-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, paratutor-parent-child-tutoring, ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, ai-supported-inquiry-photosynthesis-respiration-2026, ai-enhanced-flipped-classroom-three-year-2026, flipped-learning-genai-design-education-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, ai-tutor-statistical-programming-adoption-2026, beck-genai-literacy-economics-hands-on, ccct-cooperative-learning-technique, ai-assisted-seminar-learning-information-literacy-2026, alam-process-oriented-collaborative-essays-2026]
@@ -111,7 +115,7 @@ Aynı 2024 uygulamasının üçüncü bir yazımı, öğrencilerin geri bildirim
 
 ### YZ eleştirisi, sonra revizyon
 
-**Kanıt: sınanmış — önemli bir sıfır sonuçla.** Taslak, değerlendirme anahtarı odaklı geri bildirim için yapay zekaya istek metni gönderme, o geri bildirimi anahtara ve kaynaklara karşı eleştirel biçimde değerlendirme, bir revizyon planı yazma, revizyon ve yansıtma.
+**Kanıt: sınanmış — önemli bir sıfır sonuçla.** Taslak, [[rubrics|değerlendirme anahtarı]] odaklı geri bildirim için yapay zekaya istek metni gönderme, o geri bildirimi anahtara ve kaynaklara karşı eleştirel biçimde değerlendirme, bir revizyon planı yazma, revizyon ve yansıtma.
 
 120 İngilizce bölümü öğrencisiyle denetimli 2 × 2 faktöriyel bir deneyde yazma niteliği kazanımı, hem süzme hem değerlendirme konusunda eğitim almış grupta en yüksek çıkmıştır (M = 7,92), diğer koşullarda 6,10, 4,56 ve 3,10’a karşılık; derin revizyon \%28’den \%48’e yükselmiş ve avantaj yeni bir konuda ve YZ desteği kaldırıldıktan sonra da sürmüştür ([[rethinking-ai-writing-feedback-literacy|Dai, 2026]]). Öğretici olan sıfır sonuç şudur: 70 öğrencili rastgele atamalı üç gruplu bir denemde, düşünce zinciri istek metniyle üretilen YZ geri bildirimi hem sıfır atımlı YZ geri bildiriminden (p = ,01) hem de öğretmen geri bildiriminden (p = ,008) anlamlı biçimde *daha yüksek nitelikteydi*; ancak bu nitelik avantajı **daha büyük revizyon kazanımlarına dönüşmemiştir** — öğretmen geri bildirimi karşılaştırılabilir iyileşme üretmiştir ([[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al., 2026]]).
 

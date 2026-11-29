@@ -1,7 +1,7 @@
 ---
 title: Investigação educacional assistida por IA
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration, academic-integrity]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -14,10 +14,14 @@ page_kind: [synthesis]
 connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 confidence: medium
 translation_of: concepts/ai-assisted-educational-research
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -106,7 +110,7 @@ Promptar o ChatGPT-4o e o Copilot produziu rótulos idênticos para 33,3% (7 de 
 
 [[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] comparam quatro estratégias de injeção de teoria para a construção de livros de códigos por LLM — Ateórica, Teoria Nomeada, Referências Completas Fornecidas e Artigos Fornecidos — em 12 livros de códigos avaliados por 5 avaliadores em 7 dimensões. Nomear a teoria sem fornecer seus artigos superou o fornecimento de textos completos em utilidade (4,40 contra 3,20 para Referências Completas Fornecidas) e concretude (3,80 contra 2,40 para Artigos Fornecidos), enquanto os artigos completos venceram apenas no alinhamento teórico (4,60 contra 3,60) e reproduziram os quatro estágios do modelo apesar das instruções para evitá-los. O refinamento humano permaneceu essencial em ambos os estudos: dois codificadores fundiram propostas sobrepostas do GPT, e os livros de códigos finais se estabilizaram em 11 e 15 construtos, de modo que o fluxo de trabalho foi colaboração, e não delegação.
 
-[[zhou-gaiva-human-ai-video-analysis-2026|Zhou et al. (2026)]] fornecem a primeira evidência de codificação na modalidade de vídeo, com a codificação por GPT-4o de transcrições de sala de aula alcançando kappa 0,91 para Colaboração Coordenada, contra kappa humano-humano de 0,83. Avaliadores humanos aplicaram a rubrica de transcrição de forma confiável, com ICC de 0,89–0,99 em acurácia, completude e especificidade em um subconjunto codificado em dupla. O desenho em estágios — transcrição por MLLM seguida de codificação por LLM baseada na transcrição — carregou o resultado, já que a codificação direta de vídeo concordou com humanos a um kappa de no máximo 0,20.
+[[zhou-gaiva-human-ai-video-analysis-2026|Zhou et al. (2026)]] fornecem a primeira evidência de codificação na modalidade de vídeo, com a codificação por GPT-4o de transcrições de sala de aula alcançando kappa 0,91 para Colaboração Coordenada, contra kappa humano-humano de 0,83. Avaliadores humanos aplicaram a [[rubrics|rubrica]] de transcrição de forma confiável, com ICC de 0,89–0,99 em acurácia, completude e especificidade em um subconjunto codificado em dupla. O desenho em estágios — transcrição por MLLM seguida de codificação por LLM baseada na transcrição — carregou o resultado, já que a codificação direta de vídeo concordou com humanos a um kappa de no máximo 0,20.
 
 [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone et al. (2026)]] relatam o maior caso de codificação com múltiplas partes interessadas até hoje, ajustando o GPT-4o-mini em 14.100 reflexões de estudantes, o que rendeu 18.883 amostras rotuladas em uma escola, uma universidade e um departamento estadual de educação. A acurácia dependeu do construto: Definição de Metas alcançou 91,28%, Reflexão sobre a Aprendizagem 67,44% e Regulação do Esforço 60,74%, com 81,94% no geral na divisão final. O fluxo de trabalho de codesenho em nove estágios custou cerca de 744 horas, quase 500 delas de trabalho especializado de desenvolvimento de algoritmos.
 

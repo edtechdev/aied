@@ -1,7 +1,7 @@
 ---
 title: Empati
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -11,10 +11,14 @@ audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_of: concepts/empathy
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -51,6 +55,8 @@ YZ üç ayrı noktada devreye girer ve bunları birbirine karıştırmak literat
 3. **YZ, empatik bir aktör olarak.** Hasta, koç ya da arkadaş rolünü oynayan ve anlayışlı görünmek üzere tasarlanmış [[conversational-ai|sohbet robotları]]; bu da empatinin gerçek mi, sahnelenmiş mi yoksa insan temasının yerine geçen bir şey mi olduğu sorusunu doğurur.
 
 İlk ikisi öğrenenlerle, üçüncüsü sistemlerle ilgilidir. Bunları karıştıran bir sayfa, üç farklı anlama gelen “YZ empatiyi geliştirir” gibi iddialar üretir.
+
+[[deskilling|Beceri körelmesi]], empatinin kendisi bir makineye devredildiğinde duyuşsal alana da ulaşır.
 
 ## Empati öğretilebilir mi?
 

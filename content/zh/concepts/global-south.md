@@ -1,7 +1,7 @@
 ---
 title: 全球南方
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -65,6 +69,8 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 - **非洲高等教育中稀薄且工具特定的评估证据：** [[genai-assessment-african-higher-education-review-2026|一项 PRISMA 2020 系统综述]]检索了 2023 至 2025 年间发表的实证研究，只找到十项，集中在尼日利亚和南非，且几乎全部在 ChatGPT 上进行，因此关于在非洲高等教育中为生成式 AI 重新设计评估的已知，立足于小样本、单一机构、[[self-report-measures|自报]]的研究，而非测得的[[learning-gains|学习增益]]——综述作者把自己的建议框定为方向而非定论。
 
 - **公平是该地区研究最少的维度。** 一项对 75 项全球南方研究（2022–2025）的 PRISMA-ScR [[meta-analysis-systematic-review|范围综述]]发现，尽管公平对包容教育至关重要，它却是五个领域中考察最少的，并报告了学生所申明的伦理立场与其行为之间的差距（[[nguyen-genai-global-south-review-2026|Nguyen 与 Perkins（2026）]]）。
+
+- **医学教育的证据基础集中在两个国家。** 一项针对中低收入国家医学教育中 AI 的范围综述从 8,136 条记录筛到 33 项研究，其中只有四项来自低收入国家，中国与印度贡献了最多的数量（[[ma-ai-medical-education-lmic-2026|Ma 等人（2026）]]）。作者把以英语为限的[[research-methods-aied|检索设计]]列为这种失衡的可能原因，并拒绝按国家 AI 采用程度给国家排名，因为政策环境与公共投入未被一致评估。
 
 ## 启示
 

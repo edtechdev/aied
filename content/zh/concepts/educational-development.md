@@ -1,7 +1,7 @@
 ---
 title: 教育发展
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -150,6 +154,8 @@ connected_podcasts: [orchestrators-not-sages]
 缺乏发展是一项有可见结果的政策选择。[[rameskumar-shadow-ai-legitimized-higher-education-2027|Rameskumar 及其同事]] 访谈了 20 位因为没有指引到来而自建规则的教育者，[[bodek-prompted-to-explore-microlearning-2026|Bodek]] 描述了一个为契合教师实际拥有的时间而搭建的微学习模型。把发展当作机构支持的反复一层、而非一次性活动的项目，报告出了差异（[[aalhe-capacity-disposition-genai-assessment-2026|AALHE]]）。
 
 情境改变的是发展的形态，而不是对发展的需要。在医学教育中，一个 AI 住院医师项目把教师发展与共同学习当作机制，而非附加项（[[bursic-ai-residency-education-curriculum-2026|Bursic 等人]]）。一项对 86 项幼儿教育资源的综述把教育者发展列为其四个主题之一（[[early-childhood-ai-holistic-competencies-review-2026|该综述]]）。CTE 更新在课程变革暴露出能力缺口时才求诸教师发展（[[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]）。而在 146 名教师中，专业发展的参与中介了动机与预期生成式 AI 使用之间的联结（[[yuan-teacher-need-satisfaction-genai-2026|Yuan 等人]]）。
+
+教育者会绕开那些被他们读作"工具更新"的专业发展。在同样那些对教育者、学生与教育发展者的访谈中，引发抗拒的 AI 培训是技术操作演示。参与者认为可用的，是与自己的学科、与他们本已在做的决定相绑定的支持；而采用受限于工作量，也受限于一种把教学发展视为可选项的科研奖励文化（[[krebs-educator-roles-higher-education-interviews-2026|Krebs 等（2026）]]）。这把采用问题从技能赤字移到了激励问题——再多的工坊内容也修不好它。
 
 队列模型的一个实例来自一所大学图书馆。[[jordan-faculty-ai-oer-creation-2025|Jordan 等人（2025）]] 为七位教师支付津贴，开展一个八周项目，把四周教学、独立项目开发与同侪反馈结合起来，扎根于 Knowles 的成人学习原则与 CLEAR 提示框架。AI 熟悉度上的增益有限，OER 熟悉度上的增益更大，作者把津贴以及允许兼职教师获得报酬的工会协议视为干预的一部分，而非行政事务。
 

@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -64,6 +68,8 @@ ai_assist:
 Ця різниця відображає базу знань, яку принесла кожна група, а не дефіцит навичок. Саме тому автори стверджують, що підготовка вчителів має інтегрувати педагогічну, контекстуальну та технічну експертизу, а не лише тренувати навичку складання підказок.
 
 **Авторство — це хід у оцінюванні, а не лише історія про доступ.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] робить висновок: якщо артефакти більше не свідчать про мислення, яке мали викликати, оцінювання мусить охоплювати процес, а докази процесу потребують тривалого спостереження, якого обмежений штат не може забезпечити. Інструмент, створений викладачем, може нести педагогічні рішення, опори та заохочення, яких не дасть придбаний продукт, і це повертає проєктне судження викладачеві, який оцінює навчання.
+
+Втручанням для восьми вчителів початкової школи був не інструмент, а шестимісячна спільнота практики: п’ятеро засновників, які приєдналися першими, і троє додаткових учасників, які прийшли за запрошенням колег. Зміна, яку описують автори, — це ідентичність, а не техніка: від куратора до творця, — а видимий поступ приховував важку переробку: одна вчителька виправляла свій застосунок понад 100 разів, поки той виглядав незмінним ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## Гомогенізація проєктування: доступ без різноманітності
 

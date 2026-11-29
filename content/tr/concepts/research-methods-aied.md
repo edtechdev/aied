@@ -1,7 +1,7 @@
 ---
 title: AIED’de Araştırma Yöntemleri
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T12:00:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -46,6 +50,8 @@ connected_articles: [ai-methodologies-science-education-research-2026, access-no
 AIED araştırmasındaki merkezî gerilim, nedensel çıkarım için en güçlü tasarımlar olan rastgele deneylerin, özgün YZ araçlarıyla gerçek sınıflarda yürütülmesinin çoğu zaman en zor olması, buna karşılık en özgün ortamların (saha yayılımları, vaka çalışmaları, kayıt verisi analizleri) daha zayıf nedensel denetim sunmasıdır. Tek bir yöntem bunu çözmez; alan, yöntemler arasında üçgenleştirerek ve her tasarımın hangi türde iddiayı destekleyebileceğini açıkça belirterek ilerler. Her yöntem ayrıca okuyucuların tartmak zorunda olduğu yatay kesen sınırlılıklar taşır — genellenebilirlik, ölçüm geçerliliği, YZ değişiminin hızlı temposu, tekrarlanabilirlik ve zayıf kuram kullanımı; bkz. [[limitations-in-aied-research|AIEd araştırmalarındaki sınırlılıklar]].
 
 Sayfanın konusu bulgular değil yöntemdir. [[learning-sciences|Öğrenme bilimleri]], bu yöntemlerin hizmet ettiği esas alandır: bu sayfa bir çalışmanın nasıl tasarlanması, ölçülmesi ve raporlanması gerektiğini kapsarken, o sayfa alanın insanların nasıl öğrendiğine ve öğrenme ortamlarının nasıl tasarlanması gerektiğine ilişkin neler ortaya koyduğunu kapsar ve tasarıma dayalı ile karma yöntemleri birçok seçenek arasında iki seçenek değil, öğrenme bilimlerinin imza yaklaşımları olarak ele alır.
+
+İkinci bir çerçeveleme sorusu, analiz düzeyidir. [[learning-environments-as-systems|Öğrenme Ortamları olarak Sistemler]] sayfası, bir çalışmanın ölçtüğü düzeyin — öğrenen, ders, kurum, politika — sonuçları olan kuramsal bir karar olduğunu savunur; çünkü bir düzeyde yaratılan etkiler diğerlerine yayılır ve yalnızca müdahalenin yapıldığı düzeyi ölçen bir tasarım mekanizmayı tamamen kaçırabilir.
 
 Bu sayfaya komşu olan [[ai-assisted-educational-research|YZ Destekli Eğitim Araştırması]] sayfası, YZ’yi alanın kendi çalışmasının bir aracı olarak ele alır: literatür taraması, tarama, inceleme otomasyonu, nitel kodlama, analiz ve yazma. Kapsamı, öğretme ve öğrenmenin bursu gibi uygulayıcı araştırmalarını içerir ve bu sayfanın betimlediği tasarımlardan ayrı kalır.
 
@@ -82,6 +88,8 @@ Enstrümanın kendisi ayrı inceleme hak eder. Bir anketin, görüşmenin veya g
 ### Nitel yöntemler
 
 Görüşmeler, odak grupları ve tematik analiz; öğrencilerin ve öğretmenlerin YZ araçlarını nasıl deneyimlediğine, bunlara yükledikleri anlamlara ve standartlaştırılmış ölçümlerin gözden kaçırdığı gerilim ve zararlara ilişkin zengin, bağlamsal anlatılar üretir. [[hazra-safetutors-pedagogical-safety-2026|YZ öğretmeni güvenliğine ilişkin araştırma]] ve [[ai-changing-teaching-workflows|YZ’nin öğretme iş akışlarını nasıl değiştirdiği]] ağırlıklı olarak nitel kanıta dayanır. Nitel yaklaşımların tam ele alımı — tematik analiz, temel kuram, fenomenoloji/fenomenografi, söylem analizi, gözlem ve etnografi, vaka çalışmaları ve görüşmeler/odak grupları, her biri bilgi tabanı örnekleriyle — için ayrı [[qualitative-research|nitel araştırma]] kavram sayfasına bakınız.
+
+Aynı gelenek bütün bir derse yayılabilir. Deneyime dayalı nitel bir çalışmada [[nouri-ai-research-methodology-students-2026|Nouri, Panahi ve Ghalavand (2026)]], 17 haftalık bir araştırma yöntemleri dersi boyunca 14 Tıbbi Kütüphanecilik ve Bilgi Bilimi öğrencisinden 138 Deneyim Kayıt Formu topladı ve yinelenen, katılımcıya bağlı kayıtlar üzerinde tematik analiz yürüttü. Öğrenciler YZ'yi belirsizliği azaltan ve öneri taslaklarına başlamalarına yardımcı olan destekleyici bir araştırma yoldaşı olarak tanımlarken, aynı zamanda uydurma kaynaklar, azalan bağımsız akıl yürütme ve izin verilen kullanımın öğrenme desteği mi yoksa kopya mı sayıldığına dair belirsizlik bildirdi. Yazarlar bunu epistemolojik ve etik gerilim getiren bilişsel bir aracı olarak okur ve araştırma yöntemleri eğitiminin yalnızca araç erişimi değil, açık bir eleştirel YZ okuryazarlığı rehberliği gerektirdiğini savunur.
 
 - **Güçlü yanları:** derin ekolojik ve kavramsal içgörü; beklenmeyen olguları, riskleri ve mekanizmaları su yüzüne çıkarır; kuram inşası ve güven, [[agency|özerklik]] ve yazarlık gibi çelişkili kavramların incelenmesi için zorunludur.
 - **Sınırlılıkları:** sınırlı genellenebilirlik; yorumsal ve araştırmacıya bağlı; küçük örneklemler; nedensel iddialar için daha zayıf destek; bulguların çalışmalar arasında sentezlenmesi zor olabilir.

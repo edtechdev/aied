@@ -1,6 +1,6 @@
 ---
 title: Maadili
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 created: "2026-10-13T06:20:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
@@ -9,10 +9,14 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-24T08:38:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -67,6 +71,7 @@ Matumizi ya maadili ya AI si suala la kanuni tu bali la jinsi watu wanaohusika w
 - **Muundo wa pamoja wa vipimo vingi.** Mada sita katika [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]] — zikienea kuanzia maadili ya data, maadili ya algoriti, na maadili ya mbinu za kufundisha — zinaunda mlolongo wa sababu unaoungana kutoka kanuni za msingi (uwazi, uwajibikisho, haki, uhuru) hadi matokeo ya tabia, na kusisitiza kuwa matumizi ya AI yenye uwajibikisho yanategemea ramani za wazi za kitaasisi kiasi kile kama ufahamu binafsi.
 
 - **Umuhimu wa maadili unaongezeka kwa kiwango cha elimu.** [[licardo-students-ethical-challenges-genai-2026|Licardo & Šindić (2026)]] walichunguza wanafunzi 1,299 wa Slovenia katika elimu ya msingi, sekondari na elimu ya juu na wakagundua umuhimu unaohisiwa wa changamoto za maadili za GenAI uliongezeka kwa njia ya monotooni kadiri ya kiwango. Maarifa ya AI yaliyojitathmini na ufahamu hakukuongeza chochote kinachoweza kutambulika, hivyo mhimili wa kiwango, badala ya maarifa ya awali, ndio uliouunda wasiwasi wa maadili.
+- Maswali ya maadili yalikua pamoja na uaminifu badala ya kuuzuia, huku uandishi na uwajibikaji vikizidi kuwa muhimu zaidi kwa walimu wa kabla ya huduma waliokwisha kulitumaini mfano. Utafiti unasoma usumbufu huo kama maamuzi ya kimaadili yanayokua, hivyo kuongezeka kwa kutokuwa na uhakika kuhusu nani alibuni kile ni hatua katika ushirikiano badala ya upinzani dhidi ya kupitishwa ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
 
 ## Kutoka kanuni hadi utawala wa kitaasisi
 

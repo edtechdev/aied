@@ -1,7 +1,7 @@
 ---
 title: Політика щодо ШІ в освіті
 created: "2026-10-13T20:30:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -12,10 +12,14 @@ confidence: high
 institutions: [governance, regulation]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-11-26T10:35:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -150,6 +154,7 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, hashem-che
 
 Органи фінансування утворюють власний шар політики: з 46 органів із настановами щодо ШІ 12 прив’язали правила саме до фінансування, і жоден із цих фінансових інструментів не ніс положень врядування, заявлених у їхніх загальних політиках ([[chan-ai-policy-gap-2026|Chan, 2026]]).
 - **Національні стратегії зобов’язуються до процедури, а не до культивування.** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio and Rumayor (2026)]] закодували 43 національні стратегії ШІ й виявили рефлексивність на рівні 25,2% від її можливого максимуму проти культивування на 9,6%, причому творчість оцінювалася на рівні 1 із 3 або нижче в 95% документів.
+- У тому самому опитуванні національні політичні стимули посіли останнє місце серед чинників упровадження — 9 %, після внутрішніх лідерів (71 %), навчання персоналу (66 %) і відданості керівництва (52 %) ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
 
 ## Наслідки для практики
 

@@ -1,16 +1,20 @@
 ---
 title: 自适应学习
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-18T03:33:48-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/adaptive-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -46,6 +50,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 - **智能导学系统整合：**[[intelligent-tutoring|智能导学系统]]是典范的自适应[[edtech-platform|学习平台]]，把诊断与适应结合在一起。
 - **AutoML 驱动的画像与诊断：**传统的教育模型难以处理多来源、异质的学习行为数据，这限制了学习者画像与诊断模型的开发。一个由自动化[[machine-learning|机器学习]]驱动的个性化神经认知架构搜索框架，把[[multimodal|多模态]]教育数据与异质方法整合，生成针对异质学习者画像量身定制的诊断模型，并支持对学习过程的动态而非静态分析。
 
+- **覆盖是一项设计约束，而非副作用。** [[ayasrah-adaptive-assessment-conceptual-mastery-2026|一项带基于模拟的设计检验的整群随机试验方案]]发现，以先修条件为门控的自适应排序在 8 个概念中覆盖到 6.3 个，而固定序列为 8.0 个，因此该方案把课程覆盖设为一项显式下限，而不是让先修门控来决定它。
+
 ## 有效性证据
 
 本知识库记录的证据是混合的：当适应建立在可靠的[[student-modeling|学生模型]]上时，自适应系统改善结果，但校准不良的适应可能损害学习。[[personalized-learning|个性化研究]]区分有效的适应与表面的定制。[[khalifeh-redefining-personalized-learning-ai-2026|系统综述]]发现，“自适应”“个性化”“个体化”与“定制化”学习的使用并不一致——因此效应量在很大程度上取决于适应如何被操作化，而该领域呼吁一个统一的框架。
@@ -55,6 +61,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 **驱动适应的是教学法基础，而非技术能力。**一项对 127 项智能导学研究的 15 年综述发现，多数系统围绕技术能做什么而非一个明示的教学原则构建，并给出智能导学系统的平均增益约为 20%，而人类导学最高达 98%（[[zerkouk-comprehensive-review-its-2025|Zerkouk 等（2025）]]）。
 
 在一项为期两年的学区 RCT 中，约束性的瓶颈是采用率而非适应机制：把报名压缩为一步，仅凭设计变更就把首次会话的采用率从约 45% 提到 83%，而意向处理增益随采用率上升而增长（[[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos 等（2026）]]）。
+
+- **在把功劳归于适应性之前，先匹配反事实。** 在一项注册的 [[rct|随机对照试验]]中，覆盖中国农村 105 所小学的 8,647 名学生，一个由 AI 驱动的[[adaptive-learning|自适应]]计算机辅助学习（CAL）项目在内容、硬件、时间安排、游戏化与反馈上都与一个非自适应版本相匹配。单靠适应性相对于常规 CAL 得到 −0.037 个标准差，其区间排除了有意义的正向效应（[[ma-ai-cal-rct-rural-china-2026|Ma 等，2026]]）。
 
 一项遵循 PRISMA 的、覆盖 44 项研究的综述发现，参与度文献偏向[[student-engagement|行为参与]]、在智能体参与上最薄，并报告了一种新奇效应——在关于 ALEKS 与 W-Pal 的纵向研究中，一旦工具的新鲜感消退，参与度随时间下降（[[simon-student-engagement-adaptive-learning-2026|Simon、Zeng 与 Fryer（2026）]]）。
 
@@ -87,6 +95,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 - **参与画像作为适应的目标。**[[an-goel-self-directed-modeling-2026|An、Hammock 与 Goel（2025）]]追踪了 315 位在线学习者在 VERA 中构建 822 个模型的过程，把他们的参与分为观察、建构与探索画像，发现学习者倾向于从聚焦建构的行为走向更完整的、由假设驱动的探索，而观察贯穿各阶段持续存在。他们主张，自适应与个性化设计应当识别这些画像，并把反馈对准目标（例如推荐相似模型，或支持更深的概念理解），使表面层的观察者走向更具整合性的完整周期建模。
 
 - **一个被读而未被写的记忆不是适应。**CoLearn 的冻结记忆对照在读取学习者画像的同时提供固定题目，针对真正薄弱技能的题目份额从 0.72 降到 0.57，最终掌握误差高于自适应条件（[[colearn-agentic-tutor-co-learning-loop-2026|He 等（2026）]]）。
+
+- **闭环记忆把导学与练习耦合起来。** [[zhao-deeptutor-agentic-personalized-tutoring-2026|DeepTutor]]存储学生如何出错的三层轨迹森林，让辅导中暴露的薄弱点塑造下一道生成的题目，在个性化指标上带来 +10.8%、在通用智能体推理上带来 +29.4% 的提升。
 
 - **增益来自排序，而不是更聪明的导学系统。**[[chung-personalized-ai-tutors-llm-reinforcement-learning-2026|Chung 等（2026）]]用 LLM 引导的[[reinforcement-learning|强化学习]]训练了一个个性化导学系统，并在台北十所[[k-12|高中]]的一门为期五个月的 Python 课程中部署，把 770 名学生随机分配到自适应与固定“由易到难”的题目序列之间。自适应排序把面对面的、无辅助的[[summative-assessment|期末]]成绩提高了 0.156 个标准差（加入控制后 0.150 个标准差）——而中介分析把这一效应几乎完全归因于参与（经任务时长 0.185 个标准差，经尝试次数 0.149 个标准差），而非更易或更难的题目，且增益对初学者与较低层级学校最大。自适应的杠杆是练习的顺序，而不是对话的质量。
 

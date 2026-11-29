@@ -1,6 +1,6 @@
 ---
 title: Öğrenme Kazanımları
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 created: "2026-10-14T22:03:00-04:00"
 type: concept
 assessment: [assessment]
@@ -11,10 +11,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-21T02:34:45-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -102,6 +106,8 @@ Bilgi tabanının derlemi — meta analizleri, RCT’ler, yarı deneyler ve alan
 - **İpucu kötüye kullanımı daha az öğrenmeyle ilişkilidir.** [[lak2026-hint-button-unproductive-use|Hint button research]], verimsiz biçimde kullanılan daha fazla ipucunun daha az öğrenmeyle ilişkili olduğunu gösterir.
 - **Meta analitik programlama kazanımları aldatıcıdır.** [[genai-meta-analysis-programming-learning|The GenAI-and-programming meta-analysis]], büyük verimlilik kazanımları ama önemli bir öğrenme kazanımı bulmaz (g ≈ 0), görev verimliliğini kalıcı öğrenmeden ayırır.
 
+- **Büyük bir [[adaptive-learning|uyarlanabilir]] bilgisayar destekli öğrenme (BDÖ) denemesinde kesin bir sıfır sonuç.** 105 kırsal Çin ilkokulunda 8.647 öğrenci genelinde, YZ güdümlü bir uyarlanabilir program eşleştirilmiş uyarlanabilir olmayan sürüme karşı −0,037 SD aldı; güven aralığı kabaca +0,01 SD’nin üzerindeki her şeyi dışladı. Hiç BDÖ olmayan duruma karşı kestirim −0,036 SD’ydi ve hiçbir başlangıç başarı üçte birlik dilimi olumlu etki göstermedi; düzenli BDÖ orta üçte birlik dilimdeki öğrencilere mütevazı bir kazanım sağladı ([[ma-ai-cal-rct-rural-china-2026|Ma ve ark., 2026]]).
+
 **Koşullu ve karma etkiler (bağlam yönü belirler):**
 - **Tasarım belirleyicidir.** Aynı araç sınıfı, yapılandırmaya bağlı olarak güçlü bir kazanım ya da net bir zarar olabilir ([[generative-ai-guardrails-harm-learning|Bastani, 2025]], [[stanford-evidence-base-ai-k12-2026|Walker (2026)]]).
 - **YZ’nin kullanılış biçimi, kullanılıp kullanılmamasından daha önemlidir.** [[jost-llm-programming-education-learning-outcomes|Use for explanations was benign; use for code generation was harmful]]; [[genai-over-reliance-learning-2026|over-reliance]] kazanımları aşındırır.
@@ -150,6 +156,7 @@ En yeni deneyler, bu örüntünün bir çelişkisini değil bir sınırını iş
 - Sonuç ölçütünü önceden kaydedin ve YZ’ye izin verilen mi yoksa desteksiz mi olduğunu belirtin. Bulgunun yönü yalnızca bu seçimle tersine dönebilir.
 - Etki büyüklüklerini soyut bir "geleneksel yaklaşımlar"a değil, adlandırılmış bir karşılaştırmaya göre raporlayın. Dünya Bankası sonucu yalnızca karşılaştırma sınıfını adlandırdığı için yorumlanabilirdir.
 - Performans şişmesini öğrenme yer değiştirmesinden açıkça ayırın; çünkü ikisi farklı çözümler ima eder: görevin yeniden tasarımı ile yeniden öğretim.
+
 ## Yaygın yanlış anlamalar
 
 **“Puanlar yükseldi, öyleyse müdahale öğrenme üretti.”** Bu, sayfanın önlemek için var olduğu tanımsal hatadır ve alan verileri aynı anda iki yönü de gösterir: YZ kullanımı YZ destekli ev ödevlerinde puanları iyileştirirken gözetimli, kapalı kitap ve desteksiz ölçümlerde puanları *düşürür* ([[generative-ai-reduced-study-time-math|Rismanchian, 2026]]; [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]]). Şişmenin görünür olup olmayacağını ölçüm seçimi belirler; dolayısıyla YZ’ye izin verilen bir görevdeki kazanç, görev performansına ilişkin bir iddiadır, [[genai-performance-vs-learning|öğrenmeye]] ilişkin değil.

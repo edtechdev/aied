@@ -10,11 +10,15 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -113,6 +117,8 @@ Te role łączą pracę nauczyciela z [[distributed-cognition|poznaniem rozprosz
 - **Tłumacz zarządzania na warunki klasowe.** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez, Reyes Ortiz i Torrez Meruvia (2026)]] syntetyzują 137 źródeł w rolę *przywództwa filozoficznego* o trzech fazach: osąd etyczny przed użyciem, wskazówki pedagogiczne w jego trakcie i tłumaczenie polityki. Nauczyciel zamienia tu wskazówki ponadnarodowe — prywatność, przejrzystość, odpowiedzialność — na warunki promptu, warunki oceniania i odmowy, których uczniowie mogą być świadkami. Przykład z przeglądu utrzymuje dane umożliwiające identyfikację poza promptami i czyni modelowanie jawnym, a nie zapowiedzianym. Rola jest argumentowana, a nie zmierzona: przegląd nie raportuje testu, czy przywództwo filozoficzne zmienia praktykę.
 - **Wspierane przez SI decyzje skupiają się tam, gdzie dostępne są dane behawioralne.** [[ai-supported-lecturer-decision-making-2026|Köroğlu i wsp. (2026)]] przejrzeli 27 badań empirycznych (2016-2025) i wyróżnili osiem typów decyzji wykładowcy, stwierdzając, że wsparcie SI koncentrowało się na decyzjach dydaktycznych, decyzjach o [[feedback|informacjach zwrotnych]] i [[assessment|ocenianiu]], podczas gdy decyzje o programie, środowisku uczenia się, emocjach, etyce i administracji były rzadko wspierane. [[learning-analytics|Pulpity analityki uczenia się]] były najczęstszym systemem, przetwarzającym dane tekstowe i logi w behawioralne wskaźniki wyników i zaangażowania; dane [[multimodal|multimodalne]] i oparte na interakcji, systemy agentowe oraz wyniki poznawcze, metapoznawcze, [[motivation|motywacyjne]] i afektywne były w analizowanym korpusie stosunkowo rzadkie. Praktyczny odczyt dla wykładowców jest taki, że przestrzeń decyzji, którą otwiera narzędzie SI, jest ograniczona przez dane, które wyświetla, więc wybór narzędzia jest także wyborem tego, które decyzje dydaktyczne są zaopatrywane w zasoby.
 
+Zastąpienie odrzuca każda pytana grupa, a to, co uznaje się za możliwe do delegowania, jest wąskie. Wśród 20 uczestników wywodzących się z edukatorów, studentów i developerów edukacyjnych technologię ramowano jako pomoc, a nie substytucję: jedyną częścią roli, którą uczestnicy oddaliby, jest przekazywanie informacji, podczas gdy osąd, diagnozę i odpowiedzialność opisywano jako rosnące, a nie kurczące się ([[krebs-educator-roles-higher-education-interviews-2026|Krebs i wsp., 2026]]). Napięcie w tym ujęciu jest wewnętrzne: ci sami uczestnicy opisywali rolę jako rosnącą i trudniejszą do ograniczenia, co nie pasuje ani do opowieści o zastąpieniu, ani do prostej opowieści o augmentacji.
+
 ## Jak wykładowcy powinni dostosować swoje praktyki dydaktyczne do SI
 
 Dowody bazy wiedzy zbiegają się w zestaw konkretnych adaptacji:
@@ -132,6 +138,7 @@ Dowody bazy wiedzy zbiegają się w zestaw konkretnych adaptacji:
 **Odpowiadaj w wątku, a nie na każdy post.** Widoczna obecność była czynnikiem zewnętrznym, który studenci doceniali najbardziej w czterech grupach fokusowych z 26 studentami STEM, a wzorzec, który opisywali, to wykładowca, który popycha dyskusję, prosi studentów o odpowiadanie sobie nawzajem, a potem odpowiada później w tygodniu ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner i Nugent, 2026]]). Ograniczona obecność na poziomie wątku wystarczała; odpowiadanie na każdy post nie było tym, co przynosiło uznanie.
 
 **Zdecyduj, co zautomatyzować, a co zostawić człowiekowi.** Rama nauczania online wspomaganego SI traktuje obecność społeczną jako kryterium projektowe, a nie wynik: trzy ryzyka — automatyzacja zadań wypierająca zaangażowanie, zmniejszona empatia i dryf ku decyzjom dyktowanym przez efektywność — wzmacniają się nawzajem, a pięciokrokowa pętla oceń–zidentyfikuj–dostosuj–przetestuj–udoskonal zamienia to w rutynę. Dodatkową odpowiedzialnością wykładowcy jest osądzanie, którą relacyjną pracę może przejąć narzędzie, a która wymaga osoby ([[dyer-social-presence-literacy-ai-2026|Dyer i wsp., 2026]]).
+
 ## Włączanie kompetencji w zakresie SI do nauczania
 
 Kompetencje w zakresie SI nie są osobnym modułem - są wplecione w to, jak wykładowcy projektują każdy kurs. Skuteczne podejścia obejmują:
@@ -183,6 +190,7 @@ Rola nauczyciela i [[learner-identity|tożsamość ucznia]] to wzajemne strony t
 - **Regułą projektową wyprowadzoną z tego podziału są tryby rekomendacji dostosowane do doświadczenia.** Doświadczeni nauczyciele chcą analityki o poprawie uczenia się po udzieleniu uczniowi pomocy (40% wobec 26%, p = 0,019) i o swoich metodach nauczania (42% wobec 26%, p = 0,012); ich główną przeszkodą jest śledzenie wyników (28% wobec 15%, p = 0,009). Reguła projektowa: tryb nowicjusza = ustrukturyzowane prompty i analityka zaangażowania; tryb eksperta = elastyczna analiza podłużna - bezpośredni argument przeciw jednolitym pulpitom. ([[falhs-teacher-expertise-reflection-2025|Falhs, 2025]])
 
 Dwa niedawne badania eksperymentalne dodają liczby do argumentu o obciążeniu pracą i jego granic. Randomizowane badanie klastrowe w 68 angielskich szkołach średnich skróciło czas przygotowania lekcji z 81.5 do 56.2 minut tygodniowo, oszczędzając 25.3 minuty, bez wykrytej utraty jakości lekcji ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy i wsp., 2024]]). Na ASSISTments nauczyciele, którzy otrzymali streszczenia zadań generowane przez LLM, odnotowali więcej uczniów rozpoczynających i kończących zadania, podczas gdy wyniki na poziomie klasy się nie poprawiły ([[lim-llm-summaries-teachers-rct-2026|Lim i wsp., 2026]]). Czas zaoszczędzono i zachowanie zmieniono; zmierzone uczenie się nie.
+
 ## Implikacje dla praktyki
 
 Dowody wspierają konkretny porządek działań dla wykładowcy adoptującego SI, a nie listę funkcji do nauki.

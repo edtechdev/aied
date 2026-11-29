@@ -10,11 +10,15 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -151,6 +155,8 @@ Rozvoj sa dá organizovať aj okolo nemenného jadra a pohyblivého okraja. [[ho
 **Prostredie mení tvar rozvoja, nie potrebu po ňom.** V medicínskom vzdelávaní berie AI rezidencia rozvoj pedagógov a spoločné učenie ako mechanizmus, a nie ako doplnok ([[bursic-ai-residency-education-curriculum-2026|Bursic a spol.]]). Prehľad 86 zdrojov o ranom detstve označuje rozvoj vzdelávateľov za jednu zo svojich štyroch tém ([[early-childhood-ai-holistic-competencies-review-2026|prehľad]]). Obnova odborného vzdelávania siaha po rozvoji pedagógov, keď zmena kurikula odhalí medzeru v schopnostiach ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). A u 146 učiteľov sprostredkovala angažovanosť v profesijnom rozvoji vzťah medzi motiváciou a zamýšľaným používaním GenAI ([[yuan-teacher-need-satisfaction-genai-2026|Yuan a spol.]]).
 
 Spracovaný príklad kohortového modelu pochádza z univerzitnej knižnice. [[jordan-faculty-ai-oer-creation-2025|Jordan a spol. (2025)]] vyplatili sedem štipendií pedagógom za osemtýždňový program, ktorý kombinoval štyri týždne výučby, samostatný rozvoj projektu a rovesnícku spätnú väzbu, zakotvený v Knowlesových princípoch učenia dospelých a v promptovacom rámci CLEAR. Prínosy boli mierne v oboznámenosti s AI a väčšie v oboznámenosti s OER, a autori berú štipendium aj kolektívnu zmluvu, ktorá umožnila platiť externých učiteľov, ako súčasť intervencie, a nie ako administratívu.
+
+Pedagógovia obchádzajú profesijný rozvoj, ktorý čítajú ako aktualizáciu nástroja. V tých istých rozhovoroch s pedagógmi, študentmi a rozvojármi bol školením v AI, ktoré vyvolalo odpor, technický sprievod krok za krokom. Ako použiteľnú účastníci opisovali podporu spojenú s ich vlastným predmetom a s rozhodnutiami, ktoré už robia, a prijatie bolo ohraničené pracovnou záťažou a výskumnou odmenovou kultúrou, ktorá rozvoj vyučovania považuje za voliteľný ([[krebs-educator-roles-higher-education-interviews-2026|Krebs a spol., 2026]]). To presúva problém prijatia z deficitu zručností na problém incentívov, ktorý žiadne množstvo obsahu workshopu nevyrieši.
 
 ## Časté mylné predstavy
 

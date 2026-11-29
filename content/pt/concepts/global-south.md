@@ -1,7 +1,7 @@
 ---
 title: "Sul Global"
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -63,6 +67,8 @@ A pesquisa mainstream em IA e tecnologia educacional tem sido historicamente dom
 - **Projetando para estressores locais sob restrições de recursos:** Bashir e Afzal (2026) constroem o [[culturally-aware-student-stress-chatbot-2026|Sukoon]] como uma resposta de design do Sul Global a uma incompatibilidade documentada — [[conversational-ai|chatbots]] de saúde mental treinados majoritariamente em conjuntos de dados ocidentais e esmagadoramente de língua inglesa, enquanto estudantes paquistaneses enfrentam estressores acadêmicos, financeiros, familiares e relacionais simultaneamente e frequentemente não podem levantar dificuldades emocionais com [[parents-and-families|pais]], [[teacher-role|professores]] ou pares por causa do estigma. As restrições práticas dos autores são tão instrutivas quanto seu modelo: um [[llm|grandes modelos de linguagem]] [[open-source|de código aberto]] de acesso gratuito por meio de uma API hospedada para baixos requisitos de recurso, uma implantação Flask leve para universidades regionais, "ferramentas estão disponíveis, mas frequentemente são caras" listada como barreira, e acesso desigual a modelos pagos sinalizado como um risco de dependência geral. Eles também notam que o classificador foi treinado em um conjunto de dados publicamente disponível não representativo de estudantes paquistaneses, e se comprometem a dados DASS-21 coletados localmente antes de tirar conclusões populacionais.
 - **Evidência de avaliação escassa e específica de ferramenta do ensino superior africano:** [[genai-assessment-african-higher-education-review-2026|uma revisão sistemática PRISMA 2020]] da pesquisa empírica publicada entre 2023 e 2025 localizou apenas dez estudos, concentrados na Nigéria e na África do Sul e conduzidos quase exclusivamente com o ChatGPT, de modo que o que se sabe sobre redesenhar a avaliação para IA generativa no ensino superior africano repousa sobre estudos de amostra pequena, instituição única e [[self-report-measures|autorrelatados]], em vez de [[learning-gains|ganhos de aprendizagem]] medidos — os autores da revisão enquadram suas recomendações como direções, e não como efeitos assentados.
 - **A equidade é a dimensão menos estudada em toda a região.** Uma [[meta-analysis-systematic-review|revisão de escopo]] PRISMA-ScR de 75 estudos do Sul Global (2022–2025) descobriu que a equidade é a menos examinada de suas cinco áreas, apesar de sua centralidade para a educação inclusiva, e relatou uma lacuna entre as posições éticas declaradas dos estudantes e seu comportamento ([[nguyen-genai-global-south-review-2026|Nguyen & Perkins, 2026]]).
+
+- **A base de evidências da educação médica está concentrada em dois países.** Uma revisão de escopo da IA na educação médica em países de baixa e média renda partiu de 8.136 registros e chegou a 33 estudos, com apenas quatro de países de baixa renda e China e Índia contribuindo com o maior número ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Os autores apontam seu [[research-methods-aied|desenho de busca]] apenas em inglês como provável causa do desequilíbrio, e se recusam a classificar países por adoção nacional de IA porque ambientes de política e investimento público não foram avaliados de forma consistente.
 
 ## Implicações
 

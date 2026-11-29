@@ -1,7 +1,7 @@
 ---
 title: Integridade acadêmica
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -159,6 +163,8 @@ Uma terceira rota se situa entre a detecção e o redesenho. [[akcapinar-ai-chea
 Entregar a caneta aos estudantes produz uma fronteira mais estrita do que impor uma. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] fez 72 estudantes, em três turmas de um curso obrigatório de redação empresarial de graduação, escreverem coletivamente a política de IA do curso e depois um escopo de trabalho para um assistente nomeado. Todas as listas excluíam copiar e colar não declarado, deixar o assistente completar tarefas e fontes inventadas por IA, enquanto 81% contrataram o assistente para perguntas de prática e revisão de texto. As fronteiras soam como autoria e não como conformidade, e transformam "posso usar IA" em "isso está dentro do trabalho".
 
 O enquadramento de integridade também tem um dividendo comportamental: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]] constataram que a preocupação com a integridade acadêmica foi o único construto que reduziu a substituição da busca por ajuda humana pela IA generativa entre estudantes de engenharia filipinos, de modo que um enquadramento educativo de integridade preserva o apoio humano que a proibição deixa intocado.
+
+O deslocamento custa tempo aos educadores: reconstruir uma unidade curricular de graduação em TIC em torno de questionários on-line semanais curtos, entregas de rascunhos e uma apresentação oral na Semana 11 produziu um aumento considerável na carga de trabalho docente. Seus autores tratam esse aumento como intencional, e não incidental, nomeiam a pressão que ele aliviou como fadiga de IA e leem a fadiga como sintoma de um desenho de avaliação de alto risco e orientado a resultados, e não das ferramentas ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Conexões
 

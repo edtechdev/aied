@@ -1,7 +1,7 @@
 ---
 title: 自我效能
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-efficacy
-source_updated: "2026-11-16T22:50:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -29,6 +33,7 @@ ai_assist:
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
 connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
 ---
+
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
 > **自我效能（self-efficacy）** —— 学习者对自己成功执行一项任务或达成一个目标之能力的信念。依社会认知理论（Bandura），自我效能塑造动机、努力、坚持与学习[[student-engagement|投入度]]。在[[ai-education|教育中的 AI]]领域，自我效能以两种方式重要：AI 工具能建构学习者的信心与自主（例如通过提供[[feedback|反馈]]与[[scaffolding|脚手架]]），而学习者的 AI 自我效能——他们使用 AI [[ai-technologies|技术]]的信心——影响他们与 AI 互动的有效性，包括 AI 相关知识如何转化为职业相关的准备度。
@@ -65,6 +70,8 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 - **机器人与[[experiential-learning|动手学习]]：**[[remind-robot-mediated-roleplay-antibullying-2026|REMind]]的机器人中介角色扮演建立了儿童在反霸凌干预中的自我效能；机器人与[[embodied-learning|具身学习]]一般通过把任务扎根于可观察的结果来建立信心。
 - **儿童的创造性自我效能：**[[niu-genai-children-creative-thinking-cognitive-development-review-2026|Niu 等人（2026）]]在一项对 22 项 6 至 15 岁儿童生成式 AI 初级研究的系统[[meta-analysis-systematic-review|范围综述]]中报告，创造性自我效能的增益与[[creativity|发散思维]]及叙事创造力聚集，主要通过降低想法与工件之间门槛的文生图工具。他们未声称效力：设计异质，综述未做严格评估，且被综述的研究对残障、低连通与服务不足的学习者几乎沉默，因此创造信心是一个被报告为上升的结果，而非该领域已确认的。
 - **教师自我效能：**[[teacher-ai-competency|教师 AI 能力]]研究考察[[educational-development|专业发展]]如何建立教师使用 AI 的信心，这影响采纳与整合。[[ai-supported-ementoring-efl-preservice-2026|Ismael、Luo 与 Li（2026）]]补充了准实验证据：一个 AI 支持的电子辅导模型在实习期间提升 EFL 职前教师的自我效能与情商——实验组在两项测量上都比对照组获益大得多，效应大，且增益遍及自我效能的所有子域——作者把它们归因于在结构化反思循环内经 AI 中介的辅导，而非 AI 本身。
+
+- **教师对 AI 的信心是一种动态的、被校准的信念。** 一项涵盖 59 项研究的系统综述（[[chen-teacher-self-efficacy-ai-collaboration-review-2026|Chen 与 Liu，2026]]）没有找到经验证、标准化的教师 AI 自我效能测量工具，并警告说，过度自信的效能所预测的是对 AI 的[[cognitive-offloading|过度依赖]]，而非更好的协作。
 - **反馈与信心：**[[ai-feedback-quality|AI 反馈]]与[[intelligent-tutoring|辅导]]可通过提供可操作、支持性的反馈建立学习者自我效能。
 - **AI [[problem-solving|问题解决]]中的赋能：**[[ai-literacy-course-satisfaction-pbl-scale-2026|Zhu 与 Kong（2026）]]发现，学生在用 AI 解决问题上的赋能中介了所感知的[[project-based-learning|项目本位学习]]与 AI 素养课程满意度之间的关系。在他们对 1,027 名学生的 SEM 分析中，项目本位学习培养了使学生能用 AI 解决问题的条件，进而驱动课程满意度——证据表明，建立学生对 AI 的信心与能力是有效 AI 素养教育的一个关键机制。
 
@@ -91,6 +98,8 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 - **信心部分经由素养抵达采纳。** [[isbulan-ai-self-efficacy-acceptance-literacy-2026|Uysal and Ergene (2026)]] 在土耳其 622 名本科生上检验了一条序列。AI 自我效能预测 AI 接受度（B = 0.43，R² = 0.29），而 [[ai-literacy|AI 素养]]承载了该联系的一部分（间接 B = 0.15，95% CI [0.12, 0.19]），但未把其全部吸收。信心也必须作为使用意愿的预测因子来考量，而不只是能力的预测因子。该设计为横断面且无人口学控制，因此方向与中介份额是关联而非效应。
 
 - **对有用性是必要条件，而不只是相关。** [[chu-design-students-ai-agent-tam-ttf-2026|Chu 与 Liu（2026）]]在 405 名设计研究生的两项接受度信念之前放入 AI 自我效能，发现它是两者的最强前因：对感知有用性的 β = 0.458，对[[technology-acceptance-model|感知易用性]]的 β = 0.394。他们的必要条件分析给出了比上述路径更强的主张形式。效能是唯一被识别为感知有用性之必要条件的因素（d = 0.125，p = 0.015）。有用性达到其量表的 80%、90% 与 100%，分别要求效能达到 10.0%、30.0% 与 50.0%。因此信心处于工具性判断之下，像一层地板，而不是若干贡献因素之一。该设计为横断面，模型解释了意愿的 R² = 0.150，因此应把这些阈值视为样本内结果。
+
+- **支持可能反而提高它本想降低的焦虑。** 在 1,012 名中国学生中，[[cao-writing-self-efficacy-ai-dependency-2026|Cao 与 Park（2026）]]发现，教师情感支持在写作自我效能低时与更低的学业焦虑相关，而在自我效能高时与更高的焦虑相关，且支持水平高时，通往 AI 依赖的那条保护性间接路径更弱。
 
 - **行为痕迹可以承载信号，但标签设定了上限。** 一条两校管线从互动痕迹中检出低自我效能；按调查时点打的标签胜过按学期中点切分，而单用 MSLQ 分量表所打的标签与完整量表一样好（[[somny-ml-self-efficacy-interaction-traces-2026|Somny、Chouati 与 Lefevre，2026]]）。
 - **AI 的职业意涵分成两条路径。**在 415 名中国高校学生中，[[zhang-ai-career-selfefficacy-2026|Zhang（2026）]]发现正面感知经由职业规划抵达职业决策自我效能，而负面感知只经由职业焦虑抵达（间接 β = −0.184）。

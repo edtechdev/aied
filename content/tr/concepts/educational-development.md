@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 title: Eğitsel Gelişim
 created: "2026-10-14T07:50:00-04:00"
 type: concept
@@ -11,10 +11,14 @@ institutions: [educational-policy-ai]
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -151,6 +155,8 @@ Katılım ile içerik zıt yönlerde hareket edebilir ve nedeni motivasyonel de�
 **Ortam, gelişimin şeklini değiştirir, ona duyulan ihtiyacı değil.** Tıp eğitiminde bir YZ ikamet programı, akademik personel gelişimini ve birlikte öğrenmeyi ek bir unsur değil mekanizmanın kendisi olarak ele alır ([[bursic-ai-residency-education-curriculum-2026|Bursic ve ark.]]). 86 erken çocukluk kaynağının derlemesi, eğitimci gelişimini dört temasından biri olarak belirler ([[early-childhood-ai-holistic-competencies-review-2026|derleme]]). CTE yenilenmesi, müfredat değişikliği bir yetenek boşluğunu açığa çıkarınca akademik personel gelişimine uzanır ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). Ve 146 öğretmen arasında mesleki gelişime katılım, motivasyon ile amaçlanan GenAI kullanımı arasındaki bağı aracılık etmiştir ([[yuan-teacher-need-satisfaction-genai-2026|Yuan ve ark.]]).
 
 Kohort modelinin işlenmiş bir örneği bir üniversite kütüphanesinden gelir. [[jordan-faculty-ai-oer-creation-2025|Jordan ve ark. (2025)]], yedi akademik personele sekiz haftalık bir program için ödeme yapmıştır; program dört hafta öğretim, bağımsız proje geliştirme ve akran geri bildirimini birleştirmiş, Knowles'ın yetişkin öğrenmesi ilkelerine ve CLEAR istek metni çerçevesine dayanmıştır. Kazanımlar YZ aşinalığında mütevazı, OER aşinalığında daha büyük olmuştur; yazarlar ödemeyi ve yarı zamanlı öğretim elemanlarının ödeme almasını sağlayan sendika anlaşmasını yönetim işi değil müdahalenin parçası olarak ele alır.
+
+Eğitimciler, araç güncellemesi olarak okudukları mesleki gelişimin etrafından dolaşır. Eğitimciler, öğrenciler ve eğitsel geliştiricilerle yapılan aynı görüşmelerde direnç çeken YZ eğitimi teknik tanıtım turuydu. Katılımcıların kullanılabilir olarak tanımladığı şey, kendi konularına ve zaten verdikleri kararlara bağlı destekti; benimseme ise iş yükü ve öğretim gelişimini isteğe bağlı gören bir araştırma ödül kültürüyle sınırlıydı ([[krebs-educator-roles-higher-education-interviews-2026|Krebs ve ark., 2026]]). Bu, benimseme sorununu bir beceri eksikliğinden bir teşvik sorununa taşır; atölye içeriğinin miktarı bunu düzeltmez.
 
 ## Yaygın yanlış anlamalar
 

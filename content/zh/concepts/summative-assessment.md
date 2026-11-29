@@ -1,7 +1,7 @@
 ---
 title: 终结性评价
 created: "2026-08-19T17:30:00-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/summative-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -46,7 +50,7 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 
 本知识库的研究记录了生成式 AI 如何从根本上朝两个方向重塑了终结性评价的图景：AI 被用来大规模**给**考试**评分**，而 AI 也可能被学生用来**逃避**对其自身学习的考试式测量。
 
-- **AI 作为评分者。** 终结性评价越来越依赖对考试、论文和简答题的[[automated-assessment|自动评分]]。[[llms-do-not-grade-essays-like-humans-2026|关于 LLM 作文评分的研究]]发现[[llm|LLM]]评分作文的方式与人类不同，给高风险自动评分带来效度与公平问题。[[llm-automated-assessment-student-self-explanations|LLM 评价学生自我解释]]和[[cong-confidence-asag-2026|自动简答评分]]探讨 LLM 评分在终结性情境中的可靠性，而[[psyscore-essay-scoring-zpd-feedback|心理测量觉知框架]]力求让自动评分可信且自适应。一场 296 人的手写普通[[chemistry-education|化学]]考试说明了为什么需要选择性的人工把关：一个[[multimodal|多模态]] LLM 的总分与助教评分一致性很高（R² = 0.91），但题目级可靠性随题型剧烈变化，且误报（AI 给真正错误的答案加分）往往无人察觉，因为学生很少申诉——所以一刀切地"全都让 AI 评分"在高风险使用中站不住脚，必须有基于信心的暂缓人工复核机制（[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros and Kortemeyer (2026)]]）。
+- **AI 作为评分者。** 终结性评价越来越依赖对考试、论文和简答题的[[automated-assessment|自动评分]]。[[llms-do-not-grade-essays-like-humans-2026|关于 LLM 作文评分的研究]]发现[[llm|LLM]]评分作文的方式与人类不同，给高风险自动评分带来效度与公平问题。[[llm-automated-assessment-student-self-explanations|LLM 评价学生自我解释]]和[[cong-confidence-asag-2026|自动简答评分]]探讨 LLM 评分在终结性情境中的可靠性，而[[psyscore-essay-scoring-zpd-feedback|心理测量觉知框架]]力求让自动评分可信且自适应。一场 296 人的手写普通[[chemistry-education|化学]]考试说明了为什么需要选择性的人工把关：一个[[multimodal|多模态]] LLM 的总分与助教评分一致性很高（R² = 0.91），但题目级可靠性随题型剧烈变化，且误报（AI 给真正错误的答案加分）往往无人察觉，因为学生很少申诉——所以一刀切地"全都让 AI 评分"在高风险使用中站不住脚，必须有基于信心的暂缓人工复核机制（[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros 等（2026）]]）。
 - **结果一致性可以在题目评分不精确的情况下存活。** 对照经审校的官方分数，一个给 10,364 页手写物理奥林匹克和大学试卷打分的多模态 LLM，相关达 r = 0.93–0.96，并找回了同一支五人国际队，尽管题目分部的精确一致率只到 70%——评分者要由它所支持的那些决策来评判（[[ai-grading-handwritten-physics-2026|Pathak 等（2026）]]）。
 - **AI 作为逃避手段。** 因为生成式 AI 能给出书面问题的答案，未监考和居家的终结性任务失去效度：[[generative-ai-reduced-study-time-math|监考且无辅助的测量是必需的]]，因为未监考的表现被 AI 抬高，而[[generative-ai-guardrails-harm-learning|有护栏（给提示而非给答案）的工具]]可以消除不受约束的 AI 造成的考试惩罚。[[chirikov-ai-grade-inflation-2026|Chirikov（2026）]]对 500,000+ 个成绩的准实验让这一机制变得具体：ChatGPT 发布后，AI 暴露任务更多的课程中 A 级成绩占比上升 13 个百分点，且效应集中在**作业密集的课程**（三重差分估计中再加 16 pp）——这是直接证据：AI 抬高终结性结果的，是未监考的作业，而非真正的[[learning-gains|学习增益]]。
 

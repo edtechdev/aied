@@ -1,7 +1,7 @@
 ---
 title: Etik
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,10 +9,14 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-21T08:52:26-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -68,6 +72,7 @@ Etik YZ kullanımı yalnızca ilkelerin değil, ilgililerin onları nasıl yorum
 - **Normatif çerçeveler birbirinin yerine kullanılamaz.** 151 İspanyol üniversite öğrencisi arasında, ahlaki eşitlik sınav hazırlığında LLM kullanma niyeti için gerekli bir koşul olmuş (d = 0,338) ancak yeterli bir yordayıcı olmamıştır; bunun yerine sonuççul (β = 0,350) ve deontolojik (β = 0,329) yargılar öyle olmuştur — öğrenciler çeşitli normatif çerçeveler uygular ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella ve ark. (2026)]]).
 - **Paylaşılan çok boyutlu bir yapı.** Veri etiğinden algoritma etiğine ve pedagojik etiğe uzanan [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]]’in altı teması, temel ilkelerden (şeffaflık, hesap verebilirlik, adalet, özerklik) davranışsal sonuçlara uzanan birbirine bağlı nedensel bir zincir oluşturmakta ve sorumlu YZ kullanımının bireysel farkındalık kadar net kurumsal yol haritalarına da bağlı olduğunu vurgulamaktadır.
 - **Eğitim düzeyiyle etik önem yükselir.** [[licardo-students-ethical-challenges-genai-2026|Licardo & Šindić (2026)]], ilkokul, ortaokul ve yükseköğreti düzeylerinden 1.299 Sloven öğrenciye anket uygulayarak, GenAI etik zorluklarına algılanan öneminin düzeyle tekdüze biçimde yükseldiğini bulmuştur. Öz-bildirimli YZ bilgisi ve aşinalık algılanabilir bir şey eklememiştir; dolayısıyla etik kaygıyı düzey ekseni, önceki bilgi değil, organize etmiştir.
+- Etik sorular güvenle birlikte arttı, onu engellemedi; çünkü modele bel bağlamaya başlayan hizmet öncesi öğretmenler için yazarlık ve hesap verebilirlik daha acil hâle geldi. Çalışma bu rahatsızlığı gelişen etik yargı olarak okur; dolayısıyla neyin kim tarafından tasarlanmış olduğuna ilişkin artan belirsizlik, benimsemeye dirençten çok ortaklıkta bir aşamayı işaret eder ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
 
 ## İlkelerden kurumsal yönetişime
 

@@ -1,7 +1,7 @@
 ---
 title: Öğrenme Analitiği
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -57,6 +61,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 - **Tamamlama oranları bir angajman çöküşünü gizleyebilir.** Grup düzeyinde rastgele atamalı bir [[higher-ed|üniversite]] denemesinde kursa entegre bir [[intelligent-tutoring|YZ öğretmeni]], ödev gönderimini değiştirmeden bırakırken platform katılımı keskin biçimde düştü: sayfa görüntülemeleri 0,37 standart sapma, etkin günler 0,51 standart sapma. Bu nedenle önem taşıyan analitik sinyali, aracın yerinden ettiği etkinlikti, düz kalan tamamlama ölçütü değil ([[liu-course-integrated-ai-tutoring-rct-2026|Liu ve ark. (2026)]]).
 - **Geri bildirim analitiği:** [[teaching-feedback-classification-benchmark|Geri bildirim sınıflandırması]] ve [[ai-feedback-quality|kalite değerlendirmesi]], öğrencilerin aldığı geri bildirimi çözümler.
+- **Öğretim hakkında kanıt olarak geri bildirim.** Getirme ile güçlendirilmiş bir işlem hattı, dört kohorttan 6.072 parça notlandırma geri bildirimini müfredatla hizalanmış hata örüntülerine dönüştürdü; kayıtların %89,1’inde insan değerlendiriciyle anlaşırken uzman tasarımı bir taksonomide bu oran %74,7’ydi ve öğretim ekibi örüntüleri ders revizyonları önermek için kullandı ([[hua-curriculum-aligned-feedback-rag-2026|Hua ve ark., 2026]]).
 - **Ağ analizi:** [[misiejuk-cognitive-offloading-prompting-2026|Birlikte Görünüm Ağ Analizi]] ve [[epistemic-emotions-collaborative-problem-solving|epistemik ağ analizi]], etkileşim örüntülerini ortaya çıkarır.
 - **Gizlilik gerilimleri:** Analitik giderek daha ayrıntılı ve YZ kaynaklı hale geldikçe [[privacy|gizlilik]] kaygıları artar.
 - **Öğrenci verileri için bir yönetişim inceleme çerçevesi.** LEAGUE, FERPA ve GDPR uyumunu taban kabul eden ve modellerin kaymasıyla birlikte planlı yeniden değerlendirme öneren Lawfulness (Hukuka uygunluk), [[equity-in-ai-education|Equity]] (Eşitlik), Agency (Etkinlik/Alan), Governance (Yönetişim), Utility (Fayda) ve Ethics by Design (Tasarımla Etik) olmak üzere altı sütun öne sürer ([[league-ethical-governance-student-data-2026|Varadaraju & Vijayakumar (2026)]]).
@@ -70,6 +75,8 @@ Sensör ve göz izleme analitiği, aynı öğrenen modellerini besleyen ikinci b
 ## Öğrenme analitiği döngüsü
 
 Öğrenme analitiği, geleneksel olarak öğrenen etkinliğinin veri üretmesiyle başlayan, bu verinin ölçülere ve göstergelere dönüştürüldüğü ve bunların ardından **müdahalelere** çevrildiği — müdahalenin de öğrenen etkinliğine geri besleme sağlayarak döngüyü kapattığı bir döngü olarak çerçevelenir. Analitiği sıradan bir izleme ya da tahminden ayıran adım müdahale adımıdır: bu olmadan analitik betimler ve işaretler, ancak öğrenmeyi asla değiştirmez. Bu döngü, YZ araçlarının (panolar, geri bildirim üreticileri, yöneltici öneri sistemleri) hattın neresinde durduğunu ve hangi adımı otomatikleştirdiğini anlamanın yapılandırıcı çerçevesidir.
+
+Aynı ders verisi ve üç şartname verilen iki kodlama ajanı, her biri çalışan bir pano inşa etti ve ikisi de hiçbir şartnamede istenmeyen bir risk sütunu ekledi: On Track, Monitor ve At Risk. Sütun, altı CSV dosyasını birleştiren kodda oluşturuldu; bu nedenle her grafikten önce gelir ve bir arayüz incelemesi eşiklerini belirleyen kuralla hiç karşılaşmaz ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
 
 Öğrenene dönük bir pano yalnızca erişimi kadardır: Hong Kong’ta 9. sınıf yazma çalışmasında bir istek metni sınıflandırıcı 0,757 makro F1’e ulaştı, 46 öğrencinin yaklaşık üçte biri üç GenAI-kullanım panosunu açtı ve kopyalama ile öğrenme yönelimli [[prompt-engineering|istek metni]] kullanımındaki grup farkları güvenilir değildi ([[learning-analytics-genai-secondary-writing-2026|Fong ve ark. (2026)]]).
 
@@ -97,6 +104,8 @@ Analitiğin kendisinin *yorumlanması*nı hedef alan tamamlayıcı bir hat ise [
 
 - Geri bildirim için toplanan bir iz ile not için toplanan bir iz farklı davranışlardır: öğrenenler bir kaydın notlandırılabileceğini bildikçe, o kaydın gösterdiğini yönetir; dolayısıyla günlük, öğrenmenin kendisi kadar öğrenmenin sunumunu da ölçer ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
+[[lluch-learning-analytics-self-regulation-2026|Lluch Molins ve Lindín Soriano (2026)]], öğrencilerin risk altındaki analitiğe ilişkin personelden ve kurumlardan harekete geçmelerini beklemelerinin, aynı bilgiyi kendi kararları için kullanmayı beklemelerinden daha güçlü olduğunu buldu; bu da öz düzenleme desteği olarak sunulan analitikte bir beklenti boşluğuna işaret ediyor.
+
 ## Yöntemler ve ağ analizi
 
 Ağ yöntemleri öğrenme analitiğinin özünü oluşturur: [[network-analysis|geçiş ağı analizi (TNA)]], öğrenen eylemlerinin zamansal dizilerini modeller (örn. [[conversational-ai|sohbet robotu]] ile iskelelenen yazmadaki düzeltme ve sohbet döngüleri) ve [[network-analysis|epistemik ağ analizi (ENA)]], kodların/yapıların etkinlik boyunca birlikte nasıl göründüğünü eşler — birlikte öğrenmenin yalnızca ürünü değil *süreci*ni ve öğrenen-[[student-ai-interaction|YZ etkileşimi]]ni ortaya çıkarır.([[penny-transition-network-analysis-efl-writing-2026|Woollaston ve ark., 2026]])([[tracing-genai-literacy-interaction-patterns|Chen ve ark. (2026)]])
@@ -119,7 +128,7 @@ Ağ yöntemleri öğrenme analitiğinin özünü oluşturur: [[network-analysis|
 
 ## Bağlantılar
 
-Öğrenme analitiği [[knowledge-tracing|bilgi izleme]] (çekirdek analitik), [[formative-assessment|biçimlendirici değerlendirme]] (analitik kaynaklı değerlendirme), [[student-modeling|öğrenen modellemesi]] (analitiğin doldurduğu öğrenen temsili), [[privacy|gizlilik]] ([[ethics|etik]] kısıt) ve [[edtech-platform|eğitim teknolojisi platformu]] (analitiğin konuşlandırıldığı yer) ile bağlantılıdır. Yöneltici analitik giderek artan biçimde [[simulating-students|benzetilmiş öğrenenler]] üzerinde değerlendirildiğinden — kontrollü testlerde sentetik öğrenci kohortları gerçek kohortların yerini aldığından — öğrenme analitiği aynı zamanda öğrenci benzetimiyle de bağlantılıdır.
+Öğrenme analitiği [[knowledge-tracing|bilgi izleme]] (çekirdek analitik), [[formative-assessment|biçimlendirici değerlendirme]] (analitik kaynaklı değerlendirme), [[student-modeling|öğrenen modellemesi]] (analitiğin doldurduğu öğrenen temsili), [[privacy|gizlilik]] ([[ethics|etik]] kısıt) ve [[edtech-platform|eğitim teknolojisi platformu]] (analitiğin konuşlandırıldığı yer) ile bağlantılıdır. Yöneltici analitik giderek artan biçimde [[simulating-students|benzetilmiş öğrenenler]] üzerinde değerlendirildiğinden — kontrollü testlerde sentetik öğrenci kohortları gerçek kohortların yerini aldığından — öğrenme analitiği aynı zamanda öğrenci benzetimiyle de bağlantılıdır. Bu, [[learning-environments-as-systems|öğrenme ortamları olarak sistemlerin]] dayandığı geleneklerden biridir ve kapattığı döngü, o duruşun bir üst düzeyle hizalanmasını istediği döngüdür.
 
 - **Panoların neyi görünür kıldığı, öğretmenlerin ne yaptığına karar verir.** [[ai-supported-lecturer-decision-making-2026|Köroğlu ve ark. (2026)]], 27 ampirik çalışmayı (2016–2025) gözden geçirip YZ destekli öğretim elemanı karar vermesinin sekiz karar türü boyunca sosyoteknik bir taksonomisi oluşturdu: öğretimsel, öğretim programı, değerlendirme, geri bildirim, öğrenme ortamı, duygusal, idari ve etik. Öğrenme Analitiği Panoları en sık bildirilen sistemdi ve kodlama, davranışsal metin ve günlük kaydı verisinin bilgilendirebildiği öğretimsel, geri bildirim ve değerlendirme kararlarında desteğin yoğunlaştığını, duygusal, etik, öğretim programı ve öğrenme ortamı kararlarının ise nadiren desteklendiğini gösterdi. Yazarlar bunu bir yetenek sınırından çok bir dikkat etkisi olarak okurlar: sistemler davranışsal öğrenci verilerini görünür ve eyleme dönüştürülebilir kıldığı için motivasyon, [[metacognition|üstbiliş]], duygu ve ortam kaygıları, verinin öğretim elemanlarını değerlendirmeye davet ettiği şeyin dışında kaldı.
 

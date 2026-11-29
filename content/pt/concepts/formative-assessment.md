@@ -1,7 +1,7 @@
 ---
 title: Avaliação formativa
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -11,10 +11,14 @@ connected_faqs: [ai-feedback-at-scale]
 connected_resources: [snorkl, ai-infused-assignment-playbook]
 confidence: high
 translation_of: concepts/formative-assessment
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -49,11 +53,13 @@ A avaliação formativa é central na [[ai-education|IA na educação]] porque e
 Os sistemas de IA geram itens de avaliação formativa em múltiplas modalidades, com confiabilidade variando por tipo:
 
 - **Questões de múltipla escolha:** o [[code-gen|Duan (2026)]] mostra que a [[agentic-ai|IA agêntica]] pode gerar QMs de forma confiável para compreensão de código quando validadas ao longo de sete dimensões pedagógicas — as taxas de sucesso alcançam **98,6%** para alinhamento conceitual e **79,9%** para qualidade do feedback —, sugerindo que a IA é mais forte nas dimensões verificáveis e mais fraca nas dimensões de julgamento instrucional. Isso se conecta à [[automated-question-generation|geração automatizada de questões]] em sentido mais amplo.
+- **Feedback anexado a cada opção.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] constroem itens de múltipla escolha cujo prompt de geração embute a lista de verificação Item-Writing Flaws e devolve um enunciado autossuficiente, uma resposta correta, três distratores e feedback breve sobre cada opção.
+- **Refinamento, não composição.** No mesmo estudo, sete instrutores avaliaram 257 itens extraídos de seus próprios vídeos de MOOC e estimaram até 80% menos tempo de preparação, descrevendo seu papel como o de refinar um rascunho utilizável em vez de compor do zero.
 
 - **Um banco de itens gerados fácil não dá sinal formativo algum.** Em uma implantação de 10 semanas, cerca de 70% dos itens de prática gerados por IA foram respondidos corretamente por todos os estudantes (p = 1,0), de modo que os quizzes de baixo risco que rodavam a cada 15 a 20 minutos foram bem recebidos, mas carregavam quase nenhuma informação discriminante para adaptar a instrução ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang (2026)]]).
 - **Correção automatizada de redações:** frameworks multiagente (por exemplo, o MASS) melhoram a consistência em relação a [[llm|LLMs]] isolados na [[automated-essay-scoring|correção de redações]], embora a [[explainable-ai|interpretabilidade]] das decisões de correção multiagente continue um desafio em aberto.
 - **Pipelines de pontuação formativa:** o [[cotal-formative-assessment-scoring-2026|CoTAL]] acopla o prompting Cadeia-de-Pensamento à [[active-learning|aprendizagem ativa]] e ao Desenho Centrado em Evidências para produzir pontuação generalizável de avaliação formativa com [[prompt-engineering|engenharia de prompts]] com humano no circuito.
-- **[[automated-assessment|Avaliações de alta frequência com correção automática]]:** as [[automated-formative-assessments-a-level-sciences|avaliações formativas automatizadas em ciências de nível A]] examinam o efeito da avaliação formativa de alta frequência com correção automática sobre os [[learning-gains|resultados de aprendizagem]]. Uma revisão de escopo da correção automática de respostas curtas em [[science-education|ciências]] (2017–início de 2024) confirma que esse caso de uso formativo de resposta curta é um campo com tração real: os modelos da família BERT dominaram a correção automática até 2021, antes de os [[llm|LLMs]] maiores serem usados via prompting a partir de ~2022, e os modelos com aumento de domínio, conscientes de rubrica e de cadeia-de-pensamento tiveram o melhor desempenho —, mas os apelos da revisão por avaliação abrangente e as lacunas não resolvidas de [[bias-mitigation|justiça]] e explicabilidade alertam contra estender tais sistemas ao uso [[summative-assessment|somativo]] ou de alto risco sem mediação ([[auto-marking-short-answer-science-2026|Morley and Walland, 2026]]).
+- **[[automated-assessment|Avaliações de alta frequência com correção automática]]:** as [[automated-formative-assessments-a-level-sciences|avaliações formativas automatizadas em ciências de nível A]] examinam o efeito da avaliação formativa de alta frequência com correção automática sobre os [[learning-gains|resultados de aprendizagem]]. Uma revisão de escopo da correção automática de respostas curtas em [[science-education|ciências]] (2017–início de 2024) confirma que esse caso de uso formativo de resposta curta é um campo com tração real: os modelos da família BERT dominaram a correção automática até 2021, antes de os [[llm|LLMs]] maiores serem usados via prompting a partir de ~2022, e os modelos com aumento de domínio, conscientes de [[rubrics|rubrica]] e de cadeia-de-pensamento tiveram o melhor desempenho —, mas os apelos da revisão por avaliação abrangente e as lacunas não resolvidas de [[bias-mitigation|justiça]] e explicabilidade alertam contra estender tais sistemas ao uso [[summative-assessment|somativo]] ou de alto risco sem mediação ([[auto-marking-short-answer-science-2026|Morley and Walland, 2026]]).
 
 - **Um quiz gamificado pode ser apreciado sem ensinar.** Trinta e quatro estudantes de graduação em musicologia avaliaram um quiz adaptativo de IA com a nota mais baixa na comparação com a instrução tutorial tradicional (M = 2,74 de 5) e se dividiram em 21 a 13 sobre se o recomendariam, enquanto a recomendação acompanhou como o aplicativo era sentido ao usar (uso futuro 3,52 vs. 1,54), e não a compreensão do tópico (3,81 vs. 3,62, p = 0,420) ([[lee-ai-music-quiz-disciplinary-thinking-2026|Lee et al. (2026)]]).
 

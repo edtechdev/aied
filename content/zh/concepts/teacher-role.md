@@ -1,7 +1,7 @@
 ---
 title: 教师角色
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,10 +11,14 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -112,6 +116,8 @@ connected_podcasts: [teacher-role-curator-of-learning]
 这些角色把教师工作与[[distributed-cognition|分布式认知]]、[[situated-learning|情境学习]]、[[embodied-learning|具身学习]]和[[critical-pedagogy|批判教育学]]联系起来，并把教师重新框定为人工智能所[[sociocultural-learning|中介的学习]]的设计者与伦理引导者，而不只是一个使用者。
 
 - **把治理转译为课堂条件的转译者。** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez、Reyes Ortiz 与 Torrez Meruvia（2026）]] 把 137 个来源综合为一个 *哲学式领导* 角色，包含三个阶段：使用前的伦理判断、使用中的教学引导与政策转译。在这里，教师把超国家层面的指引 —— 隐私、透明度、问责 —— 转化为提示条件、评估条件以及学生可以看着被执行的拒绝。该综述的示范案例把个人可识别信息挡在提示之外，并让示范明确可见，而不是仅作宣告。这一角色是被论证的，而非被测量的：该综述没有报告哲学式领导是否改变实践的检验。
+
+被问到的每一组都拒绝替代，而可委派的部分被认为很窄。在来自教育者、学生与教育发展人员的 20 名参与者中，技术被框定为协助而非取代：参与者唯一愿意交出的角色部分是信息传递，而判断、诊断与问责被描述为在扩张而非收缩（[[krebs-educator-roles-higher-education-interviews-2026|Krebs 等（2026）]]）。这一说法内部的张力是自生的：同一批参与者既把角色描述为在扩张，又把它描述为更难划定边界——这既不符合替代叙事，也不符合简单的增强叙事。
 
 - **人工智能支持的决定集中在有行为数据可用的地方。**[[ai-supported-lecturer-decision-making-2026|Köroğlu 等（2026）]]综述了 27 项实证研究（2016–2025），识别出八种讲师决定类型，发现人工智能的支持集中在教学类、[[feedback|反馈]]和[[assessment|评估]]决定上，而课程、学习环境、情绪、伦理与行政类决定极少得到支持。[[learning-analytics|学习分析]]仪表盘是最常见的系统，把文本与日志数据处理为表现与投入的行为指标；[[multimodal|多模态人工智能]]与基于互动的数据、能动性系统（agentic systems），以及认知、元认知、[[motivation|动机]]与情感类结果，在受综述的语料中都相对罕见。对讲师的实践解读是：人工智能工具所能打开的决定空间，受限于它所呈现的数据，因此选择工具同时也是在决定支持哪些教学决定。
 

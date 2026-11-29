@@ -6,12 +6,16 @@ technology: [generative-ai]
 discipline: [science education, stem education]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-08T12:22:14-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 translation_of: concepts/science-education
-source_updated: "2026-11-04T17:10:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -31,7 +35,7 @@ connected_resources: [teacher-dev]
 
 ## Perguntas para considerar
 
-- A página abre com uma tensão: a IA apoia de forma demonstrável a investigação e a correção de mal-entendidos em escala, mas seu valor depende inteiramente do design instrucional. Antes de ler, quando uma ferramenta que você usou no ensino de ciências pareceu poderosa, mas pedagogicamente vazia — e o que fez a diferença?
+- Uma tensão central percorre a evidência: a IA apoia de forma demonstrável a investigação e a correção de mal-entendidos em escala, mas seu valor depende inteiramente do design instrucional. Antes de ler, quando uma ferramenta que você usou no ensino de ciências pareceu poderosa, mas pedagogicamente vazia — e o que fez a diferença?
 - Uma investigação de física facilitada por IA "inventou" valores de massa que ninguém havia medido quando os estudantes pressionaram. O que esse incidente revela sobre tratar as saídas da IA como autoritativas em ciências, e como os estudantes deveriam ser treinados a tratar uma resposta que soa confiante?
 - A pesquisa sugere que a IA pode atualmente agregar mais valor como geradora escalável de conteúdo do que como tutora interativa — em um estudo, textos bem elaborados de mudança conceitual (de especialistas ou feitos por IA) superaram um diálogo com IA instruído por prompt. Isso lhe surpreende, e o que sugere sobre onde está hoje o real retorno pedagógico da IA nas ciências?
 - A IA corrigiu 10.364 avaliações manuscritas de física com alta concordância com corretores humanos, mas modelos multimodais ainda mostram lacunas em raciocínio complexo e geração de diagramas. O que há no trabalho científico "autêntico e pesado em representação" que poderia resistir à avaliação automatizada?

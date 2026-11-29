@@ -1,7 +1,7 @@
 ---
 title: "Agente pedagógico"
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-27T10:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -43,6 +47,7 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 ## Introdução
 
 Um agente pedagógico é um componente interativo de IA dentro de um sistema de aprendizagem que envolve quem aprende por meio de diálogo, perguntas ou prompts para apoiar processos cognitivos e [[metacognition|metacognitivos]]. Diferentemente de [[visualization|dashboards]] passivos ou de feedback estático, agentes pedagógicos empregam estratégias de tutoria baseadas em evidência — como elicitar auto[[assessment|avaliações]] de quem aprende antes de fornecer [[feedback|feedback]], ou [[scaffolding|andaimes]] para a [[problem-solving|resolução de problemas]] por meio de diálogo socrático. O guarda-chuva cobre agora tudo, de um único [[intelligent-tutoring|tutor inteligente]] conversacional a frotas de [[agentic-ai|agentes]] especializados em papéis que dão aulas, mentoreiam, facilitam colaboração e até orquestram a geração de disciplinas, todos fundamentados em décadas de [[research-methods-aied|pesquisa]] sobre sistemas de tutoria inteligente.
+- **O prompting baseado em regras pode iniciar a regulação sem adaptação.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] testaram um agente metacognitivo de Wizard-of-Oz (MAI) cujas regras de palavras-chave davam prompts a 14 grupos de professores em formação. Os grupos iniciaram a regulação após 55% de seus 58 prompts, mas a adaptação estratégica compartilhada seguiu em apenas 9 casos. Os prompts de gatilho cognitivo foram julgados oportunos em 82% das vezes, enquanto os prompts sobre a falta de uma perspectiva compartilhada foram julgados relevantes em 52% das vezes e provocaram defensividade.
 
 - **Um agente cujo papel é a regulação, e não a explicação.** Chen et al. (2026) construíram o SSRLAgent para diagnosticar o estado regulatório compartilhado de um grupo e promptar de acordo, e mantiveram um agente de apoio ao conteúdo constante nas duas condições ([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]). Como ambos os braços tinham um agente e uma plataforma estruturada, os ganhos se ligam à [[adaptive-learning|adaptatividade]] nos prompts de regulação, e não à presença de um agente conversacional.
 
@@ -81,6 +86,10 @@ A superfície do agente é um eixo de desenho separado de sua pedagogia. [[ai-av
 - Lan e Chen (2026) propõem dividir um agente criado pelo professor em cinco camadas, desenho pedagógico, interação, capacidade, orquestração e governança, pareando cada decisão do professor com o mecanismo que a executa, e estipulam que a revisão retorna à camada afetada: o runtime não pode autorizar sua própria correção ([[lan-pedagogical-ai-agents-instructional-proxies-2026|Lan & Chen, 2026]]).
 
 - **Que papel um corpus de agentes realmente preenche:** em 25 estudos de agentes generativos na educação para o desenvolvimento sustentável, 44 atribuições de papel foram codificadas — tutor dialógico em 16, codesenhista instrucional em 12, gerador de cenários em 7 —, e o interlocutor de dilemas, em que o sistema sustenta a deliberação sobre um conflito de valores, apareceu em um ([[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez et al., 2026]]).
+
+- **O tema da inovação pedagógica e tecnológica é grande, mas fino em atribuição.** Uma revisão de escopo de 99 registros de criatividade e geração de conhecimento com LLM dedica **23** deles à inovação pedagógica e tecnológica. Ela cobre [[pedagogical-agent|agentes pedagógicos]], ambientes de [[virtual-and-augmented-reality|realidade aumentada e virtual]], [[simulation|plataformas de simulação]] e desenho instrucional guiado por IA ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Sua advertência incide diretamente sobre a prática de avaliação: um componente de simulação ou de RV não demonstra por si só uma contribuição do LLM, e esse tema precisa ser lido separadamente dos resultados no nível de quem aprende. A contagem também descreve o volume de publicação, e não a força da evidência, porque a revisão não fez avaliação crítica.
+
+[[he-metateacher-lite-efl-agents-2026|He et al. (2026)]] relatam um desenho de compressão ciente do domínio e de roteamento híbrido que reduziu um agente de EFL de 2150 MB para 420 MB e mediu 83,1% de precisão pedagógica, mas os resultados foram métricas de sistema, e não resultados de aprendizagem.
 
 ## Orientação prática
 

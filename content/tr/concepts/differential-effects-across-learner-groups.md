@@ -1,7 +1,7 @@
 ---
 title: Öğrenen Grupları Arasındaki Farklı Etkiler
 created: "2026-10-14T22:50:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,10 +13,14 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -53,6 +57,8 @@ Komşularının tekrarı olmak kasıtlı biçimde değildir. [[equity-in-ai-educ
 **Tek gruplu bir çalışma, farklı etki çalışması değildir.** Bu alandaki literatürün çoğu, karşılaştırma grubu olmaksızın bir grubu ölçer. [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang ve ark. (2024)]], engelli öğrenciler için YZ’ye ilişkin 29 (yarı-)deneysel çalışmayı birleştirmiş ve orta düzeyde olumlu bir etki bulmuştur (Hedges’in g = 0,588, %95 GA [0,349, 0,826]) — nörotipik bir karşılaştırma grubu olmadan. Bu size bir müdahalenin yardım ettiğini söyler, bu gruba farklı biçimde yardım ettiğini değil.
 
 **Alt grup analizleri genellikle soruyu yanıtlamak için fazla küçüktür.** [[ai-tutoring-micro-rct-gcse-science-2026|GCSE fen mikro-RCT’si]] olağanüstü biçimde açıktır: uygulama–durum etkileşimi 0,57 puan olmuştur (%95 GA −2,25 ila 3,39), tabakalandırılmış tahminler bir grup için g = 0,28 (%95 GA −0,04 ila 0,59), diğer grup için g = 0,35 (%95 GA 0,18 ila 0,52) olarak verilmiştir. Sıfırı kapsayan bir alt grup aralığı, sınıf genelinde bir kuralın değil, yerel bir pilotun sorusudur.
+
+**Ortalama iyileşirken dağılım yarılabilir.** [[li-visual-ai-equity-tension-2026|Li ve ark. (2026)]], yapılandırılmış bir görsel YZ ders yardımcısının kullanılabilirlik ve algılanan etkililik açısından bir metin sohbet robotundan daha yüksek puan aldığını, ancak aynı verilerin daha önce sohbet robotlarıyla rahatsız edici deneyim yaşamış öğrenenlerden ve dizüstü bilgisayar yerine tablet ya da telefonla çalışanlardan daha düşük değerlendirmeler gösterdiğini bulmuştur.
 
 **Demografik nitelikler genellikle benzetilir.** Gerçek öğrenen demografik verileri nadiren model girdilerine bağlanır, bu nedenle denetimler yerine kişilikler sağlar. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto ve Hovy (2026)]], model varsayılanı, açık kişilik ve örtük geçmiş koşulları altında üç eğitim görevi boyunca altı talimata göre ayarlanmış model çalıştırmış — 192.480 çıkarım çağrısı — ve hem açık kişiliklerin hem *örtük* konuşma geçmişlerinin model davranışını değiştirdiğini bulmuştur. Ayrımları saklanmaya değerdir: öğrenen farklılıklarının farkında olmak istenebilir (bir öğrenenin ana diline göre geri bildirimi ayarlamak), aynı duyarlılık ise özdeş çalışmanın yargısını kaydırdığında bir zarardır.
 

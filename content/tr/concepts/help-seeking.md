@@ -1,7 +1,7 @@
 ---
 title: Yardım Arama
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/help-seeking
-source_updated: "2026-11-19T09:58:08-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -67,6 +71,8 @@ Araştırmalar, özellikle [[intelligent-tutoring|intelligent tutoring systems]]
 
 İki basit, yorumlanabilir gösterge — erken ipucu talepleri ve yüzeysel ipucu okuma — standart özel ders kayıtlarından hesaplanabilir ve [[prior-knowledge|prior knowledge]] ön bilgi kontrol edildikten sonra bile dönemler arasında azaltılmış [[learning-gains|learning gains]] öğrenme kazanımlarıyla tutarlı biçimde ilişkilidir. Bu durum bunları karmaşık makine öğrenimli “sistemi oyun çevirme” dedektörlerinin aksine [[learning-analytics|öğrenme analitiği]] öğrenme analitiği [[visualization|dashboards]] gösterge panoları ve gerçek zamanlı müdahale için pratik kılar.([[lak2026-hint-button-unproductive-use|An, 2026]])
 
+Yardım arama rotası dersin tamamen dışında da açılabilir. [[lambert-genai-mental-health-support-students-2026|Bir Birleşik Krallık üniversitesindeki öğrenci anketinde]], öğrencilerin üretken YZ kullanmak için verdikleri en yaygın gerekçe duygusal olarak sıkıntıdayken tavsiye almaktı; bu, [[well-being|ruh sağlığı]] içgörülerinin ve aracı kişisel bir terapist ya da koç olarak kullanmanın önüne geçiyordu — eğitmenin hiç görmediği ve iskeleyemeyeceği bir yardım arama biçimi. [[lambert-genai-mental-health-support-students-2026|Lambert ve ark. (2026)]] bu örüntüyü, iyi olma hali daha düşük öğrenciler ile bildirilmiş bir engeli olanlar arasında yoğunlaşan gayri resmi yardım arama olarak okur. Bu, tasarım sorusunu bir özen yükümlülüğü sorusuna dönüştürür: eğer bir öğrencinin sıkıntısını ilk taşıdığı yer genel amaçlı bir araçsa, insan desteğine giden sevk yolu o etkileşimin içinden görünür olmalıdır.
+
 ## Verimli yardım aramayı teşvik etmek için YZ sistemleri tasarlamak
 
 ### Öğrencilerin nasıl sorduğunu iskelelemek
@@ -88,6 +94,11 @@ Sorma maliyeti üzerindeki üçüncü kaldıraç, yardımın *nereden* geldiğid
 Yardımı kaldırmak yerine, araştırmalar bunun nasıl sunulduğunu yeniden tasarlamayı önerir:
 
 - **Gecikmeli ipucu erişilebilirliği** — ipuçların (özellikle en kapsamlı ipuçların) erişilebilir olmasından önce asgari angajman süresi veya çözüm denemesi gerektirmek.([[lak2026-hint-button-unproductive-use|An, 2026]])
+- **Soluklaşan bir merdiven, yükseldikçe daha az tırmanılır.** Her yanıtsız kararda bir basamak yükselen ve öğrenen basamağı aldığında geri inen bir özel ders aracı olan CoMeT’te, kodlanan 515 soluklaşma episodunun yalnızca 282’si bir yanıtı izlemiştir: benimseme ilk sormadan sonra %37,0, üçüncüden sonra %21,8’dir ([[adaptive-scaffolding-contingency-comet-tutor-2026|Hou ve ark. (2026)]]). Dolayısıyla yardımı geciktirmek, istemi yanıtlamayı sürdüren bir öğrenene bağlıdır ve ölçülen düşüş, iskelemin sonraki basamaklarının hâlâ takılı kalan öğrencilerin çok azına ulaştığı anlamına gelir.
+- ***İstenip istenmediğinden nasıla* geçmek** — anahtar tasarım sorusu, ipuçların tam olarak sağlanıp sağlanmayacağı değil, ipucu sunumunun verimli mücadele ilkeleriyle uyumlu biçimde nasıl yapılandırılacağıdır.([[lak2026-hint-button-unproductive-use|An, 2026]])
+- **Öğrenci denetimli sunum için [[meta-analysis-systematic-review|meta-analitik]] destek.** 18 ABD [[k-12|K-12]] deneyini havuzlayan çalışmada çözümlü örnekler (g = 0,324) ve talep üzerine ipuçları (g = 0,316) anlamlıyken otomatik tetiklenen tam zamanında ipuçları anlamlı değildi — ancak yazarlar, öz-düzenlemesi daha zayıf öğrenenlerin talep üzerine özellikleri oyunlaştırabileceği konusunda uyarır ([[leite-its-k12-meta-analysis-2025|Leite ve ark., 2025]]).
+- **Mesaj uzunluğu, teslim araştırmasının gerçekten ölçtüğü kaldıraçtır.** Canlı bir programlama dersinde, daha uzun LLM ipuçları bir sonraki gönderimin doğruluğunun daha kötü olmasını, daha fazla kalan denemeyi ve daha yavaş yeniden göndermeyi öngörmüştür; 14.809 öğrenci-alıştırma çiftinde 204,9 karakterlik standart sapma başına ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova ve ark., 2026]]). [[reading-education|Okunabilirlik]] hiçbir çıktıyı neredeyse hiç hareket ettirmemiştir; dolayısıyla hacim, güçlükten daha önemliydi.
+- **Aynı ders bölümündeki önceki ipuçları, bütünleştirici adımda daha düşük başarıyla izlenmiştir.** Bir projenin önceki adımlarında geri bildirim alan öğrenciler son adımlarını %95,6 oranında çözmüş, almayanlarda bu oran %98,1 olmuştur; log-odds katsayısı −1,096 ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova ve ark., 2026]]). Yazarlar bunu zarar olarak okumaz, çünkü ipucu arayan öğrenciler büyük olasılıkla orada zaten zorlanacak olanlardır; bu da bir [[self-regulated-learning|izleme]] sorusudur.
 
 - **Soluklaşan bir merdiven, yükseldikçe daha az tırmanılır.** Her yanıtsız kararda bir basamak yükselen ve öğrenen basamağı aldığında geri inen bir özel ders aracı olan CoMeT’te, kodlanan 515 soluklaşma episodunun yalnızca 282’si bir yanıtı izlemiştir: benimseme ilk sormadan sonra %37,0, üçüncüden sonra %21,8’dir ([[adaptive-scaffolding-contingency-comet-tutor-2026|Hou ve ark. (2026)]]). Dolayısıyla yardımı geciktirmek, istemi yanıtlamayı sürdüren bir öğrenene bağlıdır ve ölçülen düşüş, iskelemin sonraki basamaklarının hâlâ takılı kalan öğrencilerin çok azına ulaştığı anlamına gelir.
 
@@ -110,7 +121,7 @@ Yardım arama, [[self-regulated-learning|öz düzenlemeli öğrenme]] öz-düzen
 
 Nüfus ölçeğindeki kanıtlar ikame senaryosunu karmaşıklaştırır: dört Çin bölgesinden 12.191 PISA 2025 öğrencisi arasında okul işleri için daha sık GenAI kullanımı, daha az değil daha fazla akademik yardım aramayla birlikte gitmiştir (β = 0,169) ([[wu-genai-scientific-literacy-china-2026|Wu ve ark. (2026)]]).
 
-Kayıtlar talebi hem saat hem madde üzerine oturtur. 215 öğrencilik bir Statik dersinde, ders kitabının ChatGPT destekli asistanına gönderilen istemler pazar ve pazartesi günlerinde, ofis saatlerinin kapalı olduğu 01–03 arasında zirve yapmıştır ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry ve Dosse, 2026]]). Öğrencilerin ne için sorduğu zorluğu izler: yüksek lisans seviyesinde montaj dili dersinde istemle başlatılan denemelerin doğru olma olasılığı daha düşüktü (OR = 0,35) ve üstbilişsel istemleme orta zorlukta maddelerde yoğunlaşmıştır; bu maddelerde istemle başlatılan denemeler başarı olasılığının 3,79 katını taşımaktadır ([[huang-multi-agent-self-regulated-learning-cs-2026|Huang ve ark., 2026]]). Yardımın yansıtıcılığa dönüp dönmemesine ipucu tasarımından çok madde zorluğu karar verir.
+Kayıtlar talebi hem saat hem madde üzerine oturtur. 215 öğrencilik bir Statik dersinde, ders kitabının ChatGPT destekli asistanına gönderilen istemler pazar ve pazartesi günlerinde, ofis saatlerinin kapalı olduğu 01–03 arasında zirve yapmıştır ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry ve Dosse, 2026]]). Öğrencilerin ne için sorduğu zorluğu izler: [[graduate-education|lisansüstü]] düzeyinde bir montaj dili dersinde istemle başlatılan denemelerin doğru olma olasılığı daha düşüktü (OR = 0,35) ve üstbilişsel istemleme orta zorlukta maddelerde yoğunlaşmıştır; bu maddelerde istemle başlatılan denemeler başarı olasılığının 3,79 katını taşımaktadır ([[huang-multi-agent-self-regulated-learning-cs-2026|Huang ve ark., 2026]]). Yardımın yansıtıcılığa dönüp dönmemesine ipucu tasarımından çok [[item-response-theory|madde zorluğu]] karar verir.
 
 ### LLM aracılı yardım arama dört aşamalı bir süreç olarak
 
@@ -147,4 +158,6 @@ Tamamen çevrimiçi [[english-education|composition]] yazım dersinde, aracın e
 
 Yardım arama genellikle bir karar olarak incelenir — sormanın maliyetine değip değmeyeceğine ilişkin bir yargı. Filipinler’deki 392 mühendislik öğrencisi ve eğitimci üzerine yapılan 2026 PLS-SEM çalışması, [[generative-ai|üretici YZ]] yerleştikten sonra kararın büyük ölçüde çoktan verildiğini düşündürmektedir: **alışkanlık, insan yardım aramasının ikamesini β = 0,711 ile öngörmüştür**, oysa [[technology-acceptance-model|davranışsal niyet]] bunu β = 0,039 ile öngörmüştür; sıfırdan istatistiki olarak ayırt edilemeyen bir yol. Örneklemdeki GenAI kullanıcılarının yarısı (%49,6) bir insandan daha az yardım istediğini bildirmiş ve takıldıklarında ilk kaynak olarak yalnızca %15,8’i insanı, %30,4’ü ise bir aracı göstermiştir.
 
-Yardım aramasının nasıl iskelelenmesi gerektiği konusunda iki çıkarım ortaya çıkar. Birincisi, tutumlara ya da sormayı daha çekici hale getirmeye yönelik müdahaleler, halihazırda kendiliğinden olan bir rutinle yarışır — önce inançları değil, rutini hedeflemeleri gerekir. İkincisi, ikameyi *azaltan* tek yapı [[academic-integrity|akademik dürüstlük]] endişesidir (β = −0,329); bu, insan danışmanlığını korumanın mesajlaşmadan çok zorunlu kişilerarası kontrol noktaları — akran değerlendirmesi, sözlü savunma, denetimli laboratuvar yardımı — yoluyla daha olası biçimde sağlanabileceğine işaret eder.([[habit-over-intention-genai-help-seeking-engineering-2026|Pao ve ark., 2026]])
+Yardım aramasının nasıl iskelelenmesi gerektiği konusunda iki çıkarım ortaya çıkar. Birincisi, tutumlara ya da sormayı daha çekici hale getirmeye yönelik müdahaleler, halihazırda kendiliğinden olan bir rutinle yarışır — önce inançları değil, rutini hedeflemeleri gerekir. İkincisi, ikameyi *azaltan* tek yapı [[academic-integrity|akademik dürüstlük]] endişesidir (β = −0,329); bu, insan danışmanlığını korumanın mesajlaşmadan çok zorunlu kişilerarası kontrol noktaları — akran değerlendirmesi, [[oral-assessment|sözlü savunma]], denetimli laboratuvar yardımı — yoluyla daha olası biçimde sağlanabileceğine işaret eder.([[habit-over-intention-genai-help-seeking-engineering-2026|Pao ve ark., 2026]])
+
+Bu anket alışkanlığı ölçer; görüşmeler bunun nasıl oluştuğunu söyleyebilir. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg ve ark. (2026)]], 15 Norveçli öğrenci boyunca bir döngü tanımlar: akademik sürtünme aracı çekici kılar, yinelenen yararlı yardım bir sonraki kullanımdan önceki muhakemeyi azaltır ve YZ destekli yinelenen pratik, tek başına çalışmanın nasıl hissettirdiğini değiştirir. Sınır çizme ve düşünen benliği koruma temaları, öğrencilerin döngüye kendilerinin direndiğini gösterir; bu da pratik kaldıracı niyete değil, zor iş sırasındaki erişilebilirliğe yerleştirir.

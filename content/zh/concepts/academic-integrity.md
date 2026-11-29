@@ -1,7 +1,7 @@
 ---
 title: 学术诚信
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -159,6 +163,8 @@ Benau（2026）从相反的方向抵达同一边界。关于 AI 在学术工作�
 把笔交给学生，所产生的边界比强加一条边界更严格。[[rodak-hire-ai-future-focused-literacy-2026|Rodak（2026）]] 让一门必修本科商务写作课程三个班的 72 名学生共同撰写课程 AI 政策，然后为一位具名助手写一份工作范围说明。每一份清单都排除了未披露的复制粘贴、让助手完成作业、以及 AI 编造的来源，而 81% 的人聘请该助手做练习题与校对。这些界线读起来是关于作者身份的，而不是关于合规的，它们把“我可以用 AI 吗”变成“这件事在不在工作范围之内”。
 
 诚信框定也有行为上的红利：[[habit-over-intention-genai-help-seeking-engineering-2026|Pao 等（2026）]] 发现，学术诚信关切是唯一能减少菲律宾工程学生以生成式 AI 取代人际求助的构念，因此教育性的诚信框定保住了禁令所触及不到的人际支持。
+
+这一转变要耗费教育者的时间：把一个本科 ICT 单元围绕每周简短的在线测验、草稿提交与第 11 周的口头报告重新设计，使教育者的工作量显著增加。其作者把这种增加视为有意为之，而非附带结果，把它所缓解的压力命名为 AI 疲劳，并把这种疲劳读作高利害、以产出为导向的考核设计的症状，而非工具本身的症状（[[galea-ai-fatigue-compassionate-practice-2026|Galea，2026]]）。
 
 ## 概念之间的联系
 

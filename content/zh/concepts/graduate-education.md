@@ -1,7 +1,7 @@
 ---
 title: "研究生教育"
 created: "2026-11-18T03:23:01-05:00"
-updated: "2026-11-18T03:23:01-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -11,10 +11,14 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/graduate-education
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
 connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026]
@@ -72,7 +76,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 - **模拟病人扩展的是可及性，而非已被证明的技能。** SOPHIE 2.0 通过浏览器中的虚拟形象与 LLM 评判者提供 24 个临床情景。该评判者相对人类共识的 Pearson 相关为 0.759、ICC 为 0.746，59 名参与者中 92% 觉得它有吸引力；由于没有对照条件，分数上升不能归因于训练（[[sophie-clinical-communication-ai-assessment-2026|Hasan (2026)]]）。
 
-- **取代引导者能保住分数，却以过程为代价。** 在一门为期四周的药理学课程中，136 名二年级医学生在引导者主导与 AI 主导的[[problem-based-learning|问题导向学习]]中，多项选择题成绩提升相同（p = 0.474）。引导者主导的小组在批判性思维上得分更高，14.75 对 13.09（p < 0.001），在小组评分量表上也更高，26.51 对 24.74（p = 0.035）（[[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao (2026)]]）。
+- **取代引导者能保住分数，却以过程为代价。** 在一门为期四周的药理学课程中，136 名二年级医学生在引导者主导与 AI 主导的[[problem-based-learning|问题导向学习]]中，多项选择题成绩提升相同（p = 0.474）。引导者主导的小组在批判性思维上得分更高，14.75 对 13.09（p < 0.001），在小组[[rubrics|评分量表]]上也更高，26.51 对 24.74（p = 0.035）（[[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao (2026)]]）。
 
 - **临床训练研究尚未触及胜任力。** 一项关于咨询师教育的[[meta-analysis-systematic-review|范围综述]]找到 14 份文献，全部在 2023 年之后，且以模拟来访者为主。没有一项测量胜任力，没有一项测试危机情景，且除非提示中指定文化，默认人格设定在文化上是中性的（[[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Rath (2026)]]）。
 

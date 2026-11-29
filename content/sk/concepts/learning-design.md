@@ -10,12 +10,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -93,6 +97,8 @@ Trojkurzová séria MOOC robí z vlastného pracovného postupu dizajnéra predm
 Návrh učenia je páka, ktorá rozhoduje, či AI prinesie [[learning-gains|prírastky v učení]], alebo iba výkon nafúknutý AI. Dôkazy vedomostnej bázy sú v tomto bode konzistentné: **ten istý nástroj AI prináša veľké prírastky alebo čistú škodu podľa toho, ako je okolo neho navrhnutá učebná skúsenosť.** [[instructional-guidance-genai-learning|Hou a spol.]] ukázali, že päťkrokový rámec promptovania ukotvený v teórii učenia výrazne zlepšil kognitívne výsledky vyššieho rádu, kým samotný prístup k AI nie; rámce [[genai-mindtool-generative-learning|myšlienkového nástroja]] a [[airis-cognitively-activated-ai-physics-2026|AIRIS]] zachovávajú kognitívnu prácu študenta, takže výsledkom sú trvácne prírastky a nie iba efektívnosť úlohy. Návrhové voľby, ktoré chránia [[learning-gains]], teda podporné lešenie vyžadujúce študentov pokus, [[formative-assessment|formatívne hodnotenie]] s mierami výsledkov bez pomoci a pedagogickú štruktúru, ktorá ponecháva študentovi rolu aktéra, zrkadlia zistenie odboru (pozri [[learning-gains]]), že AI je silným prínosom, keď koučuje, a škodou, keď odpovedá. Naopak, slabo navrhnuté hodiny s integrovanou AI podliehajú [[cognitive-offloading|medzere medzi výkonom a učením]], kde zjavný úspech zakrýva absenciu učenia.
 
 To, kde príklad stojí voči pokusu študenta, je jedno z týchto rozhodnutí: [[worked-examples|riešené príklady]] zaradené pred pokus poskytujú štruktúru, kým tie isté príklady ponúkané ako priebežne dostupný kľúč s odpoveďami odstraňujú precvičovanie, ktoré mali pripraviť.
+
+Ako často sa táto návrhová páka naozaj používa, je merateľné: systematický prehľad 71 empirických štúdií vzdelávacích chatbotov z rokov 2019 až 2023 zistil, že 82 % z nich bolo nasadených bez ukotvenia svojho dizajnu vo formálnej vzdelávacej alebo učebnej teórii. To robí z neukotveného dizajnu vlastnosť nasadeného odboru, a nie izolovaných produktov, a je to argument pre zakódovanie pedagogiky do pracovného postupu namiesto jej ponechania na uváženie modelu ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Praktické usmernenie pre návrhárov a vývojárov
 

@@ -1,7 +1,7 @@
 ---
 title: Motivação
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/motivation
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -92,6 +96,8 @@ A motivação também opera a montante da percepção da tecnologia, e não apen
 **A regulação motivacional é o construto mais escasso desta literatura.** Em 39 estudos, [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna e Jiang (2026)]] encontraram motivação autônoma medida em 2 estudos, com regulação identificada e motivação controlada em 1 cada, contra 17 estudos medindo necessidades psicológicas básicas e 10 medindo engajamento. Os autores chamam essa lacuna de problema central da revisão, porque a regulação pergunta por que um estudante está motivado, enquanto a satisfação de necessidades pergunta apenas se o ambiente o apoiou.
 
 ## Conexões com conceitos relacionados
+
+**Duas crenças que se situam entre a motivação e a ação.** A pesquisa sobre [[mindset|mentalidade]] pergunta se o estudante lê a dificuldade como informação sobre a estratégia ou sobre si mesmo; a evidência da era da IA aqui é mista, com um levantamento em que a mentalidade de crescimento amortecia a ameaça de carreira e outro que não encontrou moderação alguma. A [[theory-of-planned-behavior|teoria do comportamento planejado]] acrescenta o passo que a pesquisa sobre motivação costuma pular: um estudante pode querer o desfecho e ainda assim não agir, porque a intenção também depende do que os pares esperam e de a ação parecer possível.
 
 A motivação é o construto-pai da [[self-determination-theory|teoria da autodeterminação]], que especifica as necessidades psicológicas (autonomia, competência, vínculo) que sustentam a motivação intrínseca. Ela se conecta à [[student-experience|experiência do estudante]] como a camada experiencial do engajamento motivado, ao [[student-engagement|engajamento dos estudantes]] como sua dimensão mensurável, e à [[affective-computing|computação afetiva]] pelos mecanismos emocionais que moldam a motivação. A motivação também se conecta ao [[cognitive-offloading|Excesso de Dependência]] (a IA reduzindo a [[desirable-difficulties|luta produtiva]]), à [[self-regulated-learning|aprendizagem autorregulada]] (estudantes motivados se autorregulam) e ao [[teacher-role|papel do professor]] (a motivação se aplica também aos educadores).
 

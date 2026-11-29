@@ -1,7 +1,7 @@
 ---
 title: Öz Bildirim Ölçütleri
 created: "2026-10-14T22:15:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -14,10 +14,14 @@ connected_faqs: [evaluating-ai-interventions-methods, does-ai-help-students-lear
 confidence: high
 methods: [quantitative-research, research-methods-aied, qualitative-research]
 translation_of: concepts/self-report-measures
-source_updated: "2026-11-21T09:43:50-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -54,7 +58,7 @@ Bu, özür dilenmesi gereken bir zayıflık değildir. İlgi çeken birçok yap�
 
 ## Öz bildirim ne ortaya koyabilir ve ne koyamaz
 
-Öz bildirim, tutumlara, inançlara, niyetlere, bir araca ilişkin algılara, duygu durumlarına ve öz yargılı güven veya zorluğa iyi uygundur. 394 YZ yükseköğretim çalışmasının kapsam taraması, en sık bildirilen değerlendirme yönteminin anket ölçekleri olduğunu bulmuştur (269 çalışma, %68,3); bunu testler, sınavlar ve rubrikler (185, %47,0) ile ürün analizi (167, %42,4) izler ([[mapping-genai-higher-ed-scoping-review|Lin ve ark. (2026)]]). Davranışa zayıf uygundur ve öğrenmeyi hiç ölçemez: birisinin bir şey öğrendiğine dair inancı zaten bir algıdır ve algılanan öğrenme, [[learning-gains|öğrenme kazanımlarından]] ayrı bir büyüklüktür.
+Öz bildirim, tutumlara, inançlara, niyetlere, bir araca ilişkin algılara, duygu durumlarına ve öz yargılı güven veya zorluğa iyi uygundur. 394 YZ yükseköğretim çalışmasının kapsam taraması, en sık bildirilen değerlendirme yönteminin anket ölçekleri olduğunu bulmuştur (269 çalışma, %68,3); bunu testler, sınavlar ve [[rubrics|rubrikler]] (185, %47,0) ile ürün analizi (167, %42,4) izler ([[mapping-genai-higher-ed-scoping-review|Lin ve ark. (2026)]]). Davranışa zayıf uygundur ve öğrenmeyi hiç ölçemez: birisinin bir şey öğrendiğine dair inancı zaten bir algıdır ve algılanan öğrenme, [[learning-gains|öğrenme kazanımlarından]] ayrı bir büyüklüktür.
 
 Sonuç bölümünde benzer görünen ama güç yönünden farklı olan bir dizi iddia ortaya çıkar:
 

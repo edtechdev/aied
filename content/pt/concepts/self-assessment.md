@@ -1,7 +1,7 @@
 ---
 title: Autoavaliação
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-11-08T12:22:14-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -12,10 +12,14 @@ level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
 translation_of: concepts/self-assessment
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:23:33-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -73,6 +77,8 @@ Usada como medida, a autoavaliação geralmente chega disfarçada de outra coisa
 A acurácia é o problema principal, e a direção é consistente. A evidência mais limpa vem de um estudo que construiu medidas paralelas de autorrelato e objetivas do [[ai-literacy|letramento em IA]] de [[teacher-role|professores]] dentro de um único framework. Ao longo de 288 professores de K-12, as correlações entre os fatores objetivos e autorrelatados variaram de r = 0,07 a r = 0,24. [[latent-profile-analysis|A análise de perfil latente]] encontrou seis perfis: 43 professores se classificaram consistentemente alto enquanto pontuavam mais baixo na medida objetiva, 59 mostraram o padrão inverso, e os perfis restantes se agruparam perto da média ou se dividiram por experiência prévia em letramento em IA. Duas medidas de uma habilidade, construídas pela mesma equipe sobre o mesmo construto, quase não compartilham nada.
 
 O quadro de nível de campo corresponde a esse estudo isolado. A [[assessing-teachers-ai-literacy-measurement-tools-2026|revisão de 2026 de Zainal, Mohd Matore e Maat das ferramentas de medição do letramento em IA de professores]] avaliou 33 instrumentos publicados entre 2019 e 2025 e descobriu que 31 (93,9%) eram escalas de autorrelato de confiança percebida, apenas dois (6,1%) testavam conhecimento objetivamente, e nenhum usava tarefas baseadas em desempenho. A leitura dos autores é aquela sobre a qual a face de medição desta página gira: um escore de autorrelato registra confiança relatada em vez de capacidade, de modo que ele não pode substituir competência, e eles argumentam por tarefas de desempenho e análise de [[item-response-theory|teoria de resposta ao item]] junto com a autoavaliação para separar capacidade validada de confiança relatada.
+
+Uma revisão sistemática de 67 estudos sobre ChatGPT e cognição torna concreta a ressalva de medição: o pensamento criativo era geralmente medido com tarefas de desempenho diretas, enquanto o pensamento crítico se apoiava em [[self-report-measures|autorrelato]], de modo que as diferenças aparentes entre os dois refletem em parte a instrumentação, e não a cognição ([[chatgpt-critical-creative-thinking-review|Li et al. (2026)]]).
 
 A acurácia também depende do que está sendo estimado. Uma análise psicométrica de uma autoavaliação de letramento em GenAI baseada em taxonomia com 158 funcionários e estudantes universitários encontrou um perfil invertido, com respondentes reivindicando domínio da criação antes dos fundamentos conceituais subjacentes a ela, e apenas uma correlação fraca (r = 0,188) entre perfis de estudantes e acadêmicos. Uma survey de estudantes de [[teacher-education|formação de professores]] encontrou a mesma forma pelo outro lado: quase todos (97,8%) avaliaram a análise crítica de mídia como importante, enquanto apenas 13,8% disseram que seus cursos a abordavam, e menos da metade (44,9%) acreditava ter as habilidades para analisar informações de mídia criticamente. A competência de mídia autoavaliada ficou atrás da importância autoavaliada.
 

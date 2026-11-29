@@ -14,10 +14,14 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -28,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [academic-integrity, assessment-validity, authentic-assessment, ai-use-disclosure, governance, educational-policy-ai, critical-thinking, case-based-learning, socratic-method, experiential-learning, professional-training, career-development-and-readiness, ai-literacy, hallucination-risk, legal-issues-and-risks]
 connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -61,7 +65,7 @@ Deneysel kanıt akmaya başlıyor: [[xie-genai-mystery-game-legal-education-2026
 
 ## Politika kanıtının gösterdiği
 
-Gutowski ve Hurley politikaları 0–5 değerlendirme ölçeğiyle beş boyutta değerlendirir: **yasaklayıcılık**, **izinlilik**, **eğitimsel bütünleşme**, **şeffaflık ve hesap verebilirlik** ve **derinlik**. Tarama çalışmaları, çoğu hukuk fakültesinin genellikle teknolojiyi incelemek için zaman kazanma amacıyla açıklanan genelde yasakçı bir duruş benimsediğini, hemen hemen tüm politikaların ise kararı tek tek öğretim elemanlarına bıraktığını ortaya koydu. Beklendiği gibi izinlilik ve yasaklayıcılık puanları ters orantılıdır ve yazarlar tek bir kabul görmüş yaklaşım bulunmadığını bildirir: politikalar kapsamlı yönetişimden hiç politikası olmamaya kadar uzanır.
+Gutowski ve Hurley politikaları 0–5 [[rubrics|değerlendirme ölçeğiyle]] beş boyutta değerlendirir: **yasaklayıcılık**, **izinlilik**, **eğitimsel bütünleşme**, **şeffaflık ve hesap verebilirlik** ve **derinlik**. Tarama çalışmaları, çoğu hukuk fakültesinin genellikle teknolojiyi incelemek için zaman kazanma amacıyla açıklanan genelde yasakçı bir duruş benimsediğini, hemen hemen tüm politikaların ise kararı tek tek öğretim elemanlarına bıraktığını ortaya koydu. Beklendiği gibi izinlilik ve yasaklayıcılık puanları ters orantılıdır ve yazarlar tek bir kabul görmüş yaklaşım bulunmadığını bildirir: politikalar kapsamlı yönetişimden hiç politikası olmamaya kadar uzanır.
 
 Ayrıca sektörün kanıt tabanının ne kadar ince olduğunu belgeler. ABA’nın 2024 YZ ve hukuk eğitimi anketi yalnızca 29 okuldan — ABA onaylı hukuk fakültelerinin kabaca %15’inden — yanıt aldı, dolayısıyla temsîlî sayılması pek mümkün değildir; 800 hukuk öğrencisine yönelik bir LexisNexis anketi ise çalışmaları için üreten YZ’yi günümüzde kullandığını bildirenlerin oranını yalnızca %9, benimsemeyi planlayanları ise %25 olarak bulmuştur. Yazarlar, bildirilen düşük kullanımı kısmen kuralların belirsizliğine verilen bir yanıt olarak okur; çünkü netlik, onları çiğneme korkusunu azaltır.
 

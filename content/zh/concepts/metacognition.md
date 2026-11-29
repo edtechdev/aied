@@ -2,7 +2,7 @@
 connected_resources: [student-guide-to-ai]
 title: 元认知
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-18T03:08:40-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -13,10 +13,14 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/metacognition
-source_updated: "2026-11-16T05:34:55-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -56,6 +60,8 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 
 当协调的落点从教师转向学习者时，元认知扮演了一个更根本的角色。[[dang-human-ai-collaboration-competency-2026|Dang、Hong、Doyle 与 Nguyen（2026）]]在他们的[[human-ai-collaboration|人机协同能力（HACC）]]框架中论证，一旦行动者是学习者，[[tpack|TPACK]] 分配给教学法的整合工作就转移给学习者自身的元认知 — 即那种使学生能引导协同、[[trust-calibration|校准]]他们对[[generative-ai|人工智能]]的依赖、并始终是自己学习的主人的能力。他们把元认知能力当作[[agency|学习者自主性]]得以施行的机制，刻意不把自主性列为独立成分，而是把它读作协调领域、人工智能与元认知能力时涌现的品质。他们对 24 名[[higher-ed|高等教育]]教育者访谈的[[network-analysis|认知网络分析]]发现，元认知言谈随角色层级上升 — 资深教育者把它与领域、人工智能及与人工智能的学习联系起来 — 作者把这解读为：承担更广泛课程责任的教育者把学生持续的困难看作调节性的而非技术性的。
 
+在练习过程中，有直接证据表明能降低[[deskilling|去技能化]]风险的干预是元认知反馈。
+
 ## 人工智能工具如何影响元认知
 
 ### 压制风险（Stanford SCALE，2026）
@@ -72,6 +78,8 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 - **元认知懒惰。** 该领域命名了一种独特的失效模式，学习者把元认知责任拱手让给工具 — 用*元认知懒惰*一词指称由此产生的能力错觉，并警告其认知风险最沉重地落在新手与较弱的自我调节者身上（[[lodge-loble-cognitive-offloading-2026|Lodge & Loble（2026）]]）。
 
 流畅性是损失不被察觉的原因。学习者部分地依据材料加工的难易程度来判断自己的学习，而 Bjork 等人（2013）表明，流畅性线索会在内容感觉容易时使人高估自己的理解；流畅的人工智能生成文本无论理解是否随之而来都提供了那种感觉，从而为一种制造出来的能力错觉创造了条件。[[generativism-learning-theory|生成论]]把这当作适应性元认知不能被假定为当然的理由：学习者必须追问阅读的轻松是否反映了理解，而不是把轻松当作答案。
+
+这一机制有一项直接的 GenAI 检验。在内容保持不变、只操纵解释流畅性的条件下，Zhang（2026）发现学习判断为 70.79%，而传统文本为 61.00%，同时表现持平；一次三分钟的无辅助提取把流畅性—学习判断斜率从 9.13 降到 1.65（[[zhang-processing-fluency-genai-metacognitive-judgments-2026|Zhang，2026]]）。
 
 **觉察并不保证完成会停止。** [[metacognitively-discordant-completion-genai-2026|Jia（2026）]]命名了*元认知不一致的完成*：一个投入了真实努力、持有“理解尚未到来”这一已成形的第一人称裁决、却仍把作品交出去的学习者 — 这是流畅性错觉与撤回收努力两种解释都假定了不存在的案例。
 
@@ -90,7 +98,7 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 - Scheu 等人的[[conversational-ai|聊天机器人]]课程中的**示例**即使在[[llm|大语言模型（LLM）]]助手单独未产生效果时也提高了**感知能力**（一种元认知[[self-assessment|自我评价]]）
 - **一个新兴的框架把系统而不只是个体置于环中。** 一项对 135 项 STEM 课堂研究（24 项核心研究）的书目计量—[[meta-analysis-systematic-review|系统综述]]发现一个后人类主义框架正在浮现，它把人工智能定位为学习的共同调节者，把分析单位从个体反思转向系统层面的[[regulation|教育中的人工智能监管]]与[[distributed-cognition|分布式认知]]（[[ai-metacognition-stem-review|Tsakeni 等人（2025）]]）。
 
-难度为这一需求设定了上限。在一门研究生汇编语言课程的 109 次求助尝试中，元认知提示在低难度题目上很少出现，而集中在中等难度——在那里，有提示的尝试答对的几率是 3.79 倍（[[huang-multi-agent-self-regulated-learning-cs-2026|Huang 等（2026）]]）。总体上，有提示的尝试更不容易正确（OR = 0.35），作者把这解读为提示被用在知识耗尽之处，而非依赖。一个以回忆为目标的题库不会产生这套脚手架所为之设计的反思性对话。
+难度为这一需求设定了上限。在一门[[graduate-education|研究生]]汇编语言课程的 109 次[[help-seeking|求助]]尝试中，元认知提示在低难度题目上很少出现，而集中在中等难度——在那里，有提示的尝试答对的几率是 3.79 倍（[[huang-multi-agent-self-regulated-learning-cs-2026|Huang 等（2026）]]）。总体上，有提示的尝试更不容易正确（OR = 0.35），作者把这解读为提示被用在知识耗尽之处，而非依赖。一个以回忆为目标的题库不会产生这套脚手架所为之设计的反思性对话。
 
 [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone 等人（2026）]]微调 GPT-4o-mini，以句为单位在 14,100 条课堂反思中识别四个元认知子要素——目标设定、策略选择、对学习的反思与努力调节。人类信度设定了天花板：初始双编码的一致性为 κ = 0.32 至 0.51，校准把一致性提升到 κ = 0.52 至 1.00，模型准确率也遵循同一顺序——目标设定 91.28%、对学习的反思 67.44%、努力调节 60.74%——覆盖 18,883 个标注样本。
 
@@ -107,6 +115,7 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 - **反思实践可以从普通的学科使用中涌现。** 在八所丹麦高中，把[[generative-ai|生成式人工智能]]当作认知伙伴的学生发展出四种实践 — 解释、创作、灵感与改进 — 展开为十一个过程 — 其中反思同时出现在学科与过程两个语域，尽管每种实践同样可能服务于替代（[[ai-cognitive-partner-reflective-thought-2026|Dalsgaard & Prilop，2026]]）。
 - **一个反思支架可能习惯化并取代它所保护的自我监控。** [[skill-sustaining-reliance-reflective-ai-engagement-2026|de Jong（2026）]]警告，反复的反思提示可能因习惯化而失效 — 正如反复的警告被自动忽略 — 因此一个只在系统要求时才反思的专业者，最终可能既失去工具又失去自我监控习惯；该论文主张把反思提示当作一项逐步消退的技能建设干预，并检验用户在没有它时是否仍会反思。
 - **一种有选择的获得：有元认知知识而无规划与监控。** [[wang-genai-novice-learner-learning-by-teaching-2026|Wang 等人（2026）]]把 68 名[[teacher-education|职前教师]]分为一组（n=33，向一个生成式人工智能新手解释翻转课堂）与一组（n=35，向一个生成式人工智能教师提问）。新手组的元认知知识与学习策略得分更高（p < 0.001，Cohen's *d* = 0.41），但规划与监控没有更高（M = 4.01 对 3.78，p = 0.062），尽管同一组的解释与应用得分上升（r = 0.474 与 r = 0.642），而事实回忆没有区分两组（p = 0.416）。这一分裂遵循引言中的两个成分：向一个会反问的人解释，建立了关于自己知道什么的陈述性觉察，但设计中没有任何东西使学习者设定路线或检查进度，作者把这归于任务设计与认知负荷而非角色本身。因此[[learning-by-teaching|以教促学]]配合人工智能是元认知知识的杠杆，而不是自动地作用于[[self-regulated-learning|调节]]，作者建议增加明确的规划提示与进度反馈。
+- **反馈可以改变校准偏差的方向，而不缩小它。** [[liu-xin-cai-genai-self-explanation-2026|Liu、Xin 与 Cai（2026）]]让 119 名学生在对冲突性文本做自我解释之后获得 GenAI 反馈：绝对的监控准确率没有差异，但偏差指数从对照组的 +1.4、仅自我解释组的 +0.9 变为 −1.4，把高估转为低估。
 
 **监控改变的更多是路径，而不是阻断通路。** [[guo-overreliance-genai-feedback-2026|Guo 与 Dong（2026）]]按一个监控题项把 600 名本科生分组，分别估计：负荷预测认知外包在低监控组为 β = 0.844，高监控组为 β = 0.840，实际相同。外包预测过度依赖分别为 0.396 与 0.506，而负荷的直接路径为 0.560 与 0.419。因此监控较强者身上的依赖更多经过外包、更少走直接路径。这些是分开的模型，不是正式的多组检验。
 
@@ -115,6 +124,12 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 [[xiao-metacognitive-disengagement-knowledge-innovation-2026|Xiao 等人（2026）]]把压制风险变成了一个可测量的量：四项实验、728 名成年人。更高的人工智能协助把任务层面的脱离从 3.96 提高到 4.82（*d* = 0.67），而[[cognitive-offloading|外包]]承载了其中 58.0% 的效应（间接效应 0.51，95% CI [0.32, 0.72]）。随后专家评分者给被委托的提案打了更低的分：质量从 4.78 降到 3.95（*d* = 0.75），其中 57.8% 的下滑经由脱离（间接效应 -0.48，95% CI [-0.68, -0.30]）。
 
 代价是有条件的。任务复杂度强化了这条路径（指数 -0.39，95% CI [-0.62, -0.16]），而[[ai-literacy|AI 素养]]削弱了它（指数 0.30，95% CI [0.09, 0.52]）。因此监控不仅是一种预测更好使用的容量；跳过它是一个步骤，其缺席会经由外包路径在产出质量中显现。两条限制界定了这一主张。人工智能是一个由研究者脚本化的回答库，而非实时模型；职业与学生身份未报告，因此这既不是课堂研究，也不是职场研究。
+
+**外部提示启动了监控，却很少完成它。** 在 14 个由智能体提示的小组中，小组在 55% 的提示之后启动了调节，但随后出现共同策略改变的只有 58 次中的 9 次（16%），另有 7% 属部分改变（[[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts 等（2026）]]）。个体监控不会自动变成共同适应，除非小组承担起共同的所有权；而指出缺乏共享性的提示反而让学生变得防御。
+
+调查研究为这一跳过给出了数字。[[najib-scaffolding-metacognition-offloading-writing-2026|Najib（2026）]]对 248 名使用生成式 AI 进行学术写作的印尼大学生的问卷作答建模，发现元认知觉察是通向 AI 引发的认知外包的最强负向路径，强于教学脚手架。外包又预测了更低的独立写作能力自评，且两条间接路径都显著。所有构念都出自同一份自陈量表，因此应把这一排序读作学生自己对监控何处失效的陈述，而不是一项测量到的写作结果。
+
+在 65 项研究中，监控与评价的报告率各为 93.85%，规划为 78.46%，然而在报告了[[metacognition|元认知]]惰性的地方，规划与这一簇分离开来——作者把这种配置命名为*没有标准的核验*：一个从未完成的预先思考阶段，而不是表现的下降（[[yu-verification-without-criteria-2026|Yu 等（2026）]]）。
 
 ## 参与—动机的区分
 
@@ -170,7 +185,7 @@ Scheu 等人（2026）发现了一个关键的分裂：
 - **在一个元认知自报工具内部，觉察比其余成分更有预测力。** [[alatoai-ai-learning-environments-self-regulation-2026|Alatoai 与 Alshahri（2026）]]用 649 名沙特中学生验证了一个 45 项的人工智能支持 STEM 学习测量（CFI = 0.983，RMSEA = 0.019；分量表 ω = 0.888–0.905），并用它给各成分排序。四个维度解释了自我调节学习分数 68% 的方差，其中基于人工智能的元认知觉察最强（β = 0.38，p < 0.001），认知迁移与适应性次之（β = 0.29，p = 0.008），而创造性与批判性的人工智能 STEM 推理不显著（β = 0.14，p = 0.135）。觉察是承载适应性表现的成分，作者建议分别报告分量表而非一个总分，并把高阶推理留给推理质量任务；该测量终究是自报的，因此像上文工作坊研究一样，它捕捉的是感知能力而非观察到的策略使用。
 - **评价者自身的监控也是元认知工作。** [[hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026|Hoppe、Loibl 与 Leuders（2026）]]论证，一个人工智能生成的[[cognitive-diagnosis|诊断推断]]不是原始证据，而是已经作出的解释，因此教师必须把它与自己的观察整合进一个他们称之为*元诊断*的过程，刻意决定是接受、拒绝还是修改它。这在学习者的元认知循环之外安置了第二个循环：不仅是学生如何借助人工智能调节思维，还包括教师如何评价系统关于该思维的主张。
 
-执行功能是相邻的构念，而一项结果把两者干净地分开了。[[wilder-adhd-ai-interview-eye-tracking-2025|Wilder 与 Stratchan]]对 46 名患 ADHD 的大学生所做的研究发现，一项认知灵活性的任务测量预测了面试表现，而 MSLQ 的自我调节分量表没有（p = 0.312）。知道自己如何调节，并不等于能在负荷下转移，而[[executive-function|执行功能]]那一页承载了这一区分的容量一侧。[[sidorkin-extended-executive-cognition-2025|Sidorkin]] 的框架走向相反的方向，把人在人与机器工作之间的努力分配本身当作一项元认知结果。
+执行功能是相邻的构念，而一项结果把两者干净地分开了。[[wilder-adhd-ai-interview-eye-tracking-2025|Wilder 与 Stratchan]]对 46 名患 [[neurodiversity|ADHD]] 的大学生所做的研究发现，一项认知灵活性的任务测量预测了面试表现，而 MSLQ 的自我调节分量表没有（p = 0.312）。知道自己如何调节，并不等于能在负荷下转移，而[[executive-function|执行功能]]那一页承载了这一区分的容量一侧。[[sidorkin-extended-executive-cognition-2025|Sidorkin]] 的框架走向相反的方向，把人在人与机器工作之间的努力分配本身当作一项元认知结果。
 
 ## 常见误解
 

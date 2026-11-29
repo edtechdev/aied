@@ -1,7 +1,7 @@
 ---
 title: "Recuperação, espaçamento e entrelaçamento"
 created: "2026-09-18T12:20:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 pedagogy: [desirable-difficulties, metacognition, self-regulated-learning, mastery-learning, prior-knowledge, transfer-of-learning]
 foundations: [cognitive-offloading]
@@ -12,10 +12,14 @@ audience: [instructors, learners, instructional designers]
 page_kind: [synthesis]
 confidence: high
 translation_of: concepts/retrieval-spacing-interleaving
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -93,7 +97,7 @@ A inclusão do entrelaçamento aqui repousa, portanto, sobre a mesma família te
 
 - **Amostras pequenas e contextos únicos.** A amostra analítica do estudo de pré-teste é 89 graduandos de uma única disciplina de estatística aplicada, com 27–34 estudantes por braço; o estudo de interação com LLM tem n = 22 com desenho de grupo único que não sustenta afirmação causal alguma; o estudo de ensinar de volta tem 22 participantes. Os autores do pré-teste declaram que replicação entre domínios e tipos de tarefa é necessária para generalizabilidade.
 - **Intervalos de retenção curtos ou ausentes.** O estudo de profundidade de interação testou apenas recordação imediata, sem medida atrasada, portanto seu nulo é um nulo para a retenção de curto prazo especificamente. A vantagem de retenção do Memdora e a [[llm-interaction-depth-task-quality-recall-2026|dissociação de profundidade de LLM]] igualmente não são acompanhadas ao longo das semanas que a literatura de espaçamento exigiria; a janela de sete semanas do estudo de pré-teste é a mais longa do corpus.
-- **[[self-report-measures|Autorrelato]] e medidas proxy.** O esforço de prática no estudo de pré-teste é um indicador comportamental pontuado por dois avaliadores contra uma rubrica a partir de registros de conversa, o que os autores notam explicitamente não ser uma medida do estado [[motivation|motivacional]] interno; a medida de profundidade de LLM é um proxy baseado em palavras-chave que captura a forma superficial da busca de explicação, e não sua qualidade.
+- **[[self-report-measures|Autorrelato]] e medidas proxy.** O esforço de prática no estudo de pré-teste é um indicador comportamental pontuado por dois avaliadores contra uma [[rubrics|rubrica]] a partir de registros de conversa, o que os autores notam explicitamente não ser uma medida do estado [[motivation|motivacional]] interno; a medida de profundidade de LLM é um proxy baseado em palavras-chave que captura a forma superficial da busca de explicação, e não sua qualidade.
 - **Limites de instrumentação e modelagem.** Modelos de [[knowledge-tracing|rastreamento de conhecimento]] no corpus falham exatamente onde as decisões de espaçamento precisam deles, e os autores atribuem sucessos passados ao ajuste retrospectivo do conjunto de dados completo, e não à validação realista de implantação. A qualidade dos flashcards do companheiro bilíngue não é verificada contra verdade de campo, sem camada automatizada de verificação factual, e ele não realizou nenhum estudo de desfechos.
 - **O entrelaçamento não tem essencialmente nenhuma evidência direta aqui.** Como dito acima, o corpus não contém nenhuma comparação bloqueado versus entrelaçado, apenas uma simulação em que o Entrelaçamento é uma estratégia selecionável entre várias.
 - **Populações de sujeitos e conteúdo.** A base de evidência se concentra no [[higher-ed|ensino superior]], em material de STEM e estatística, e em distinções fato-versus-competência de geometria e de regressão múltipla; a generalização para contextos do [[k-12|K-12]], para [[humanities-education|humanas]] e escrita, e para salas de aula não ocidentais não é estabelecida por esses estudos.

@@ -5,12 +5,16 @@ type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 translation_of: concepts/visualization
-source_updated: "2026-11-16T05:34:55-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -60,7 +64,7 @@ A ética e a confiabilidade temperam o entusiasmo pelo conteúdo visual gerado p
 
 ## Ferramentas de slides, quadrinhos e múltiplas visualizações na prática
 
-Sistemas práticos aplicam esses princípios em escala. O AISSA combina correção por [[rubrics|rubrica]] baseada em LLM com dashboards de analítica de aprendizagem para entregar feedback automatizado e iterativo sobre slides de apresentação dos estudantes, processando 90 apresentações em 1–3 minutos cada a custo de centavos por avaliação, com alta [[usability-research|usabilidade]] percebida — embora os estudantes aplicassem o feedback seletivamente, às vezes desconsiderando recomendações que conflitavam com seu desenho visual. Na [[cs-education|educação em programação]], o Flowcode emparelha um fluxograma de estrutura de código com um chat orientado à aprendizagem para ajudar codificadores criativos novatos a compreender e estender exemplos encontrados, onde a visualização e o [[desirable-difficulties|atrito produtivo]] dirigem o uso da IA rumo à aprendizagem, em vez de contorná-la. Mas [[scaffolding|scaffolds]] visuais não são universalmente eficazes: o estudo [[code-anchor-multi-view-visualization|Sibia (2026)]] descobriu que os estudantes passavam ~47% do tempo de olhar no código, apesar dos scaffolds visuais, movidos por agência, encaixe de representação e a legitimidade percebida das visões metafóricas. Esses achados de [[student-experience|experiência do estudante]] alertam que o desenho de visualização precisa atender a fatores [[affective-computing|afetivos]] e sociais, e não apenas às affordances cognitivas.
+Sistemas práticos aplicam esses princípios em escala. O AISSA combina correção por [[rubrics|rubrica]] baseada em LLM com dashboards de analítica de aprendizagem para entregar feedback automatizado e iterativo sobre slides de apresentação dos estudantes, processando 90 apresentações em 1–3 minutos cada a custo de centavos por avaliação, com alta [[usability-research|usabilidade]] percebida — embora os estudantes aplicassem o feedback seletivamente, às vezes desconsiderando recomendações que conflitavam com seu desenho visual. Na [[cs-education|educação em programação]], o Flowcode emparelha um fluxograma de estrutura de código com um chat orientado à aprendizagem para ajudar codificadores criativos novatos a compreender e estender exemplos encontrados, onde a visualização e o [[desirable-difficulties|atrito produtivo]] dirigem o uso da IA rumo à aprendizagem, em vez de contorná-la. Mas [[scaffolding|scaffolds]] visuais não são universalmente eficazes: o estudo [[code-anchor-multi-view-visualization|Sibia et al. (2026)]] descobriu que os estudantes passavam ~47% do tempo de olhar no código, apesar dos scaffolds visuais, movidos por agência, encaixe de representação e a legitimidade percebida das visões metafóricas. Esses achados de [[student-experience|experiência do estudante]] alertam que o desenho de visualização precisa atender a fatores [[affective-computing|afetivos]] e sociais, e não apenas às affordances cognitivas.
 
 ## Implicações
 

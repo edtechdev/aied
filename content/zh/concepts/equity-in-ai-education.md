@@ -1,7 +1,7 @@
 ---
 title: 公平性
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring]
@@ -12,10 +12,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [research-gaps-aied, designing-educational-ai-software, equity-ethics-pedagogical-safety-research, how-ai-impacts-students, ai-guidance-children-under-13, ai-disabled-neurodivergent-learners, ai-bias-fairness-education]
 translation_of: concepts/equity-in-ai-education
-source_updated: "2026-11-24T01:20:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -41,7 +45,7 @@ connected_articles: [nakata-cultural-interface-ai-education-2026, abikhair-expla
 - 向一所学校或一个教室提供 AI 工具，并不自动缩小[[learning-gains|成绩差距]]——事实上，仅靠获取反而可能扩大它。如果"获取并不够"，那么要让 AI 真正公平地服务所有学习者，还需要什么？
 - 即使是用来*模拟*学习者的数据也带有偏见：当 LLM 生成学生情境时，不同模型产生了更多全球北方或全球南方的画像以及不同性别的代词。当模型本身编码了不均等的先验时，我们对 AI 生成的学习者表征应当信任多少？
 - 教育中的 AI 公平性常围绕三个关注点：谁得到工具（获取）、谁在其中被代表（代表性）、谁受益（结果）。你能想出某个群体获得了获取却没有受益的情形吗？什么解释了这一差距？
-- 关于"结构性沉默"的研究认为，代表性不足语言的使用者在 AI 基础设施——训练数据、分词、基准——上处于劣势，而且是在*任何模型被训练之前*。如果劣势被烘焙进基础设施，修复应当从哪里开始？
+- 关于"结构性沉默"的研究认为，代表性不足语言的使用者在[[institutional-ai-infrastructure|机构 AI 基础设施]]——训练数据、分词、基准——上处于劣势，而且是在*任何模型被训练之前*。如果劣势被烘焙进基础设施，修复应当从哪里开始？
 
 ## 引言
 
@@ -84,12 +88,15 @@ connected_articles: [nakata-cultural-interface-ai-education-2026, abikhair-expla
 - **良好表现的表模板成为文化资本。**[[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson、Morgner 与 Brezovec（2026）]]表明，生成式 AI 把提示、[[rubrics|评分量规]]与体裁重构为交际上貌似可信的形式，这能让一项贡献更容易被处理，却把学习者引向主流模板，因此包容变得以同化于可识别的体裁为条件。
 
 ## 结果公平
-- **证据基础覆盖的是已被服务的人群。** 一项对 170 篇智能体 AI 教育论文（Scopus，2022–2026）的系统综述发现，覆盖面与入学人数呈倒置：本科生场景以 37 篇（**21.8%**）占主导，K-12 为 15 篇（**8.8%**），而 102 篇（**60.0%**）完全未点名教育层级（[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 等（2026）]]）。面临最大学习挑战的群体出现得最少：残障学生见于 15 篇（**8.8%**）、英语学习者见于 3 篇（**1.8%**）、风险学生见于 1 篇（**0.6%**），而教师出现于 68 篇（**40.0%**）。只有 16 篇（**9.4%**）把应对[[equity-in-ai-education|公平]]或包容作为陈述的理由。
+
+- **证据基础覆盖的是已被服务的人群。** 一项对 170 篇[[agentic-ai|智能体 AI]]教育论文（Scopus，2022–2026）的系统综述发现，覆盖面与入学人数呈倒置：本科生场景以 37 篇（**21.8%**）占主导，[[k-12|K-12]] 为 15 篇（**8.8%**），而 102 篇（**60.0%**）完全未点名教育层级（[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 等（2026）]]）。面临最大学习挑战的群体出现得最少：残障学生见于 15 篇（**8.8%**）、英语学习者见于 3 篇（**1.8%**）、风险学生见于 1 篇（**0.6%**），而教师出现于 68 篇（**40.0%**）。只有 16 篇（**9.4%**）把应对[[equity-in-ai-education|公平]]或包容作为陈述的理由。
 - **差距是自我强化的。** 同一综述描述了一个循环：研究者研究可接触的群体、在熟悉的情境中做研究，于是产生的证据只适用于那里；别处的实践者无法自信地据其行动；资助者追随已被证明的有效性，而被考察不足的情境始终得不到资助。
 
 在一项对 394 项生成式 AI 高等教育研究的范围综述中，公平与获取是被针对得最少的结果之一，与[[metacognition|元认知]]、伦理和[[creativity|创造力]]并列（[[mapping-genai-higher-ed-scoping-review|Lin 等人（2026）]]）。
 
 一项针对 MATHia 的贝叶斯知识追踪的大规模[[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|公平审计]]，使用两个学年的 8,549 名学生日志，发现 2021–2022 年的总体统计均等为 −0.077，即便 50 项技能中有 36 项对初学阅读者不利，技能层面的偏差高达 −0.262（“apply exponent”，预测掌握度相差 26%）。近乎公平的总体图景掩盖了集中在阅读负担重的知识成分上的偏差，作者因此主张，仅做系统层面的审计是不够的。
+
+- **通过"不知情"实现的公平会放大既有差距。** 一个在不含性别与残障变量的条件下训练的梯度提升通过预测器，把 OULAD 上 14.5 个百分点的通过率差距扩大为 17.7 个百分点的选择差距，而后处理在无可检测的准确率损失的条件下把机会均等差距削减了 54%（[[wang-predictive-models-intersectional-fairness-2026|Wang 与 Chen，2026]]）。
 
 - **差异化影响：**若无公平透镜而设计，AI 工具可能扩大差距——[[genai-higher-education-systematic-review-2026|系统综述]]与[[ai-scoring-language-bias-physics|评分偏见研究]]显示了收益与危害在学习者群体间的不均分布。收益的合并证据带有同样的边界：[[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing 等人（2026）]]在 35 项研究上估计本科生的总体中到大的收益（g=0.53, 95% CI [0.48, 0.64]），同时指出高成本工具的不公平获取是这些效应量无法捕捉的风险之一，学业表现与专业技能上显著的 Egger 检验使漏斗图不对称与小研究效应悬而未决。
 - **跨越两个数量级成本的等效学习。**StudentBench 发现 AI 辅导与专家人类辅导在统计上等效，而导师之间的成本差从每百分点学习收益 \$0.005 到 \$1.40，且一个开放模型以 918× 更低的每点成本达到人类收益（\$0.0052 对 \$4.81），使单位学习的成本成为一个获取变量而不仅是质量变量（[[studentbench-ai-human-tutoring-gre-2026|Northcutt 等人（2026）]]）。
@@ -131,6 +138,8 @@ connected_articles: [nakata-cultural-interface-ai-education-2026, abikhair-expla
 - **文化：**[[culturally-relevant-pedagogy|文化相关教学法]]与[[culturally-aware-aied-community-learning|以社区为中心的 AIED]]呼吁 AI 反映学习者的文化语境，而非强加主导规范。
 - **残障与神经多样性：**[[accessibility|无障碍学习]]、[[universal-design-for-learning|通用设计]]、[[neurodiversity|神经多样性]]与[[special-education|特殊教育]]研究考察 AI 如何支持或排斥残障学习者——[[neurodivergent-computing-students|神经多样性的计算学生]]、[[dyslexlens-dyslexic-learners-ai|阅读障碍学习者]]与[[inclusive-learning|无障碍教育材料]]是例证。
 - **语言、文化与成本在一起：**Bashir 与 Afzal（2026）把[[well-being|福祉]] AI 中的公平设计框定为语言、文化与成本的单一问题——仅英语的工具让用乌尔都语或罗马乌尔都语表达困扰的学生失败，西方数据集无法捕捉当地显著的应激源，昂贵的商业系统让装备较差的大学失败（[[culturally-aware-student-stress-chatbot-2026|Sukoon]]）。他们的应对结合了通过托管 API 访问的[[open-source|开源]]多语言 LLM（资源要求低）、双语评估界面，以及在一个经核验的 20 项特征量表上训练的分类器——同时承认训练数据不代表目标人群，"有些领域……工具可用但往往昂贵"，且该适配停留在提示层而未与学生验证——这是公平意图与已证明公平之间差距的坦率记录。
+
+[[nakata-cultural-interface-ai-education-2026|Nakata 与 Biggs（2026）]]把排斥定位在架构，而不是内容。他们的论点是：近四十年澳大利亚原住民教育政策针对的是缺失的文化内容或意识，却留下了一套为标准化而建的教育架构，它无法识别在原住民与西方知识体系之间的文化界面处发展起来的专长。他们的提议用 AI 来绘制、认证并延展原住民巡护员（Indigenous Rangers）已经在土地与海洋管理中展示的能力——这是对"什么算作成就"的重构，而不是给课程做加法。这是一篇立场论文：作者提出的是一个设计论证，没有任何实施数据。
 
 ## 特殊群体与全球公平
 

@@ -1,7 +1,7 @@
 ---
 title: Yetişkin Öğrenenler
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
@@ -11,10 +11,14 @@ confidence: medium
 methods: [usability-research]
 technology: [edtech-platform]
 translation_of: concepts/adult-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -51,6 +55,7 @@ Knowles'in andragojik modeline dayanan yetişkin öğrenme, öğrenenlerin kendi
 - **YZ yetişkin öğrenme araçlarına ilişkin tasarım yönergeleri.** Yetişkin Öğrenme ve Çevrimiçi Eğitim Ulusal YZ Enstitüsü'nden (AI-ALOE) uzunlamasına dağıtım verilerinden yararlanan DIS 2026 makalesi [[ai-adult-learning-guidelines-dis2026|YZ destekli yetişkin öğrenme teknolojileri için ampirik olarak temellendirilmiş 19 tasarım yönergesini sentezler]]. Yedi dağıtılmış sistemden ~1.600 paydaş ifadesinden türetilen yönergeler, bilişsel, sosyal ve öğretim varlığını (bir [[community-of-inquiry|Araştırma Topluluğu]] çerçevesi) kapsar ve araçların yoğun yetişkin yaşamlarına uygun olmasını (mobil dostu, çevrimdışı çalışabilir), içeriği gerçek dünya sorunlarına bağlamasını, anlamlı biçimde kişiselleştirmesini, esaslı destek ve geri bildirim sağlamasını ve veriler konusunda şeffaf olmasını vurgular. Hiçbir sistem tüm yönergeleri karşılamadı; bunları karşılamak için AI-ALOE ekosisteminin tamamı gerekiyordu.
 
 - **Yetişkin, uzaktan ve yaşam boyu öğrenme bağlamları.** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties ve ark.]], Açık Üniversite'nin gömülü bir YZ asistanını (AIDA) altı [[design-based-research|tasarım temelli araştırma]] çalışması yoluyla nasıl tasarlayıp değerlendirdiğini gösterir; onu kullanan öğrenenler kursa iki kat daha uzun süre ayırdı, ancak çalışma teknik yeteneğin [[governance|YZ yönetişimi]] ve organizasyonel hazırbulunuşlukla eşleştirilmesi gerektiği konusunda uyarır. [[ai-lifelong-learning-policy|Theodora ve Tselios]], yetişkin ve [[lifelong-learning|yaşam boyu öğrenme]] öğrenmesinde YZ'nin çift rolünü hem kişiselleştirilmiş, ölçeklenebilir eğitimi hem de eşitlik ve yönetişim riskini getiren bir kaynak olarak çerçeveler ve kapsayıcı, insan merkezli politika çağrısında bulunur. [[community-centered-ai-education-adults|Orta Batı'daki bir vaka çalışması]], yetersiz hizmet alan bir topluluktaki 54 yetişkin için ortak tasarım yoluyla bir YZ-okuryazarlığı programı hazırladı ve eşitlik odaklı yetişkin [[ai-education|YZ eğitiminin]] temel [[ai-literacy|dijital okuryazarlık]] becerilerinde öğrenenleri bulundukları yerden karşılaması, [[privacy|veri gizliliği]] çevresinde [[trust|güven]] oluşturması ve yaşanmış deneyime bağlanması gerektiğini buldu. [[sovereign-hive-titl-further-education-2026|Herron'un "Sovereign Hive" / Tutor-in-the-Loop çerçevesi]], İleri Eğitimde üreten YZ eşitliğini sadece araç erişimi olmaktan çok atmosferik düzenleme olarak ele alır ve eğitimciyi marjinal ve [[neurodiversity|nöroçeşitli]] yetişkin öğrenenler için ilişkisel ve bilişsel ilginin merkezi olarak konumlandırır.
+- Crawford ve Cowling, üretken YZ'nin yükseköğretimdeki sonuçsal etkisinin kopya çekmek değil toplumsal yerinden edilme olduğunu savunur: sohbet robotu, öğrencinin bir sınıf arkadaşına, özel ders öğretmenine, kütüphaneciye veya danışmana soracağı soruyu emer ([[crawford-social-displacement-andragogy-2026|Crawford, 2026]]). İlişkisel andragoloji anlayışları buna beş koşulla yanıt verir — güven, şefkat, önem taşıma, psikolojik güvenlik ve karşılıklılık — ve öğrencilerin kendi yanıtlarını, bir YZ yanıtını ve akran geri bildirimini karşılaştırıp hangisinin yardımcı olduğunu gerekçelendirdiği bir öğretim hamlesi ekler.
 
 ## İlgili kavramlarla bağlantılar
 

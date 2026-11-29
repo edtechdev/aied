@@ -1,17 +1,21 @@
 ---
 title: 具身学习
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-21T13:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -55,6 +59,7 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 
 - **作为设计原则的具身 AI。****E3-HOT 框架**主张，要维持学习者的认知能动性和[[critical-thinking|高阶思维]]（而不是鼓励[[cognitive-offloading|认知外包]]），AI 应当在虚实融合的学习环境内围绕*具身智能*——情境嵌入、具身参与和认知创造——来设计。（[[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu (2026)]]）
 - **去具身[[generative-ai|生成式 AI]]的局限。** 后认知主义学术论证，当前的 GenAI 系统缺乏本体感觉、多模态能动性和具身实践，并倡导一种扎根于情境性、涌现性和感觉运动耦合的"具身 AI"，为人—[[student-ai-interaction|AI 交互]]提出一种知觉—[[affective-computing|情感]]编舞。（[[videla-embodied-ai-education-choreography|Videla (2026)]]）
+- **生成论（enactivism）把认知重新定位在结构耦合之中。** [[videla-why-education-cannot-be-automated-2026|Videla、Ross 与 Aros（2026）]]发展出激进与广延的生成论，其中认知在构成上是世界性的，而非表征性的，因此教育技术成为扩展知觉与联合行动的生态参与者，而不是传递内容的认知工具。
 - **具身、情境性与社会建构。** 在[[science-education|科学学习]]中，AI 工具作为"中介人工物"发挥作用，使数字实践共同体和跨界成为可能，把具身的、真实的探究连接到真实世界和跨学科语境。（[[li-ai-science-situated-learning-teachers-2025|Li (2025)]]）这把具身性连接到[[situated-learning|情境学习]]和[[distributed-cognition|分布式认知]]。
 - **身体追踪把调节变成可测量的信号。**在一个混合现实的光合作用模拟中，运动标签让学生智能体在一个投影模型上移动，一个 LLM 流水线在 40 分钟视频中标注了 470 段自我调节行为，其中 enacting 占 66.4%（[[fonteles-embodied-learning-human-in-the-loop-multimodal-2026|Fonteles 等人，2026]]）。
 

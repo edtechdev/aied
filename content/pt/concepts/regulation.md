@@ -1,7 +1,7 @@
 ---
 title: Regulação da IA na educação
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-08T12:22:14-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/regulation
-source_updated: "2026-11-08T09:30:45-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -33,15 +37,15 @@ connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed
 ## Perguntas para refletir
 
 - Ferramentas de IA são implantadas em salas de aula muito mais rápido do que regras podem ser escritas. Antes de ler, quem você acha que está de fato estabelecendo as regras efetivas agora — legisladores, instituições, desenvolvedores ou professores improvisando na hora?
-- A página distingue regulação (leis e regras vinculantes) de governança (as normas e estruturas mais amplas). Por que essa distinção importa? Como é uma instituição com governança forte, mas regulação fraca, e essa é uma situação estável?
+- Regulação significa leis e regras vinculantes; governança significa as normas e estruturas mais amplas. Por que essa distinção importa? Como é uma instituição com governança forte, mas regulação fraca, e essa é uma situação estável?
 - A regulação \"tanto restringe quanto habilita\" — ela estabelece limites ao mesmo tempo que cria condições para integração equitativa e segura. Você consegue pensar numa regra que simultaneamente limitaria o uso indevido e expandiria o uso responsável, ou a tensão é inevitável?
 - Frameworks de ética endurecem cada vez mais em regras vinculantes, e requisitos de segurança atuam como regulação de fato. Você vê os princípios éticos se tornando regras aplicáveis como progresso, ou como uma forma de parecer responsabilizável sem dentes de verdade — e como você contaria a diferença?
-- A base de conhecimento documenta uma persistente \"lacuna de governança\" entre a velocidade de implantação e a maturidade regulatória, desigual entre jurisdições e níveis educacionais. Como [[teacher-role|professor]] ou desenvolvedor, como um ambiente regulatório inconsistente afeta suas decisões do dia a dia sobre qual IA usar?
+- Uma persistente \"lacuna de governança\" separa a velocidade de implantação da maturidade regulatória, e ela se distribui de forma desigual entre jurisdições e níveis educacionais. Como [[teacher-role|professor]] ou desenvolvedor, como um ambiente regulatório inconsistente afeta suas decisões do dia a dia sobre qual IA usar?
 - A [[research-methods-aied|pesquisa]] sobre consciência regulatória dos estudantes pergunta se os [[learners|estudantes]] de fato conhecem e seguem as regras. Antes de ler, quão bem você acha que a maioria dos estudantes entende as regras de IA a que estão sujeitos — e de quem é a responsabilidade quando eles não entendem?
 
 ## Introdução
 
-A regulação é a camada legal e política da [[governance|governança]] da IA: ela estabelece as regras, os padrões e os mecanismos de aplicação vinculantes que a governança institucional traduz em prática. Onde a governança é o framework amplo de normas e estruturas, a regulação fornece as regras autorizadas — de leis nacionais de IA e estatutos de [[privacy|proteção de dados]] a políticas institucionais de uso aceitável e diretrizes profissionais. Um tema recorrente na pesquisa da base de conhecimento é que a regulação fica atrás da implantação da IA, deixando as instituições improvisando governança na lacuna.
+A regulação é a camada legal e política da [[governance|governança]] da IA: ela estabelece as regras, os padrões e os mecanismos de aplicação vinculantes que a governança institucional traduz em prática. Onde a governança é o framework amplo de normas e estruturas, a regulação fornece as regras autorizadas — de leis nacionais de IA e estatutos de [[privacy|proteção de dados]] a políticas institucionais de uso aceitável e diretrizes profissionais. Um tema recorrente na pesquisa é que a regulação fica atrás da implantação da IA, deixando as instituições improvisando governança na lacuna.
 
 ## Panorama regulatório
 

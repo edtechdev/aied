@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -107,6 +111,8 @@ O consecință la nivel de curriculum a capacității modelelor este că designu
 Structura, iar nu formularea promptului, este ceea ce face redactarea cu IA fiabilă în producție: pipeline-ul Curriculum-as-Code al lui [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] a redus agresiv contextul și a generat materiale secțiune cu secțiune în 28 de contexte de proiect, ceea ce a scurtat timpul de pregătire al instructorului de la aproximativ opt la două ore pe instruire și nu a lăsat [[hallucination-risk|halucinații]] conceptuale sau matematice pentru [[human-in-the-loop-ai|revizuirea umană]].
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha & Lee (2026)]] au recensământat un curriculum întreg, nu au eșantionat cursuri, și au separat cursurile explicit artculate în IA (1,5%) de candidatii latenți care presupun deja IA (11,7%), o cuantificare a decalajului de articulare pe care argumentele de reproiectare la nivel de program le afirmanționează de obicei fără a le măsura.
+
+O alternativă co-proiectată, orientată spre mijlocul unei diplome, a produs patru categorii de capacități, construite de 16 studenți de licență și postuniversitari cu parcurs de cursuri, 11 cadre didactice și șapte reprezentanți ai industriei tehnologiei educaționale, de-a lungul a trei ateliere. Cercetătorii au ales cuvântul capacități, nu deprinderi sau competențe, nu au făcut nimic obligatoriu și au oferit lista ca fundament pentru o conversație ulterioară, nu ca rezultate de încorporat ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Conexiuni cu concepte înrudite
 

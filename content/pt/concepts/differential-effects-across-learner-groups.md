@@ -1,7 +1,7 @@
 ---
 title: "Efeitos diferenciais entre grupos de estudantes"
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,10 +13,14 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -57,6 +61,8 @@ Ela deliberadamente não duplica suas vizinhas. [[equity-in-ai-education|Equidad
 **Um estudo de grupo único não é um estudo de efeito diferencial.** A maior parte da literatura nesta área mede um grupo na ausência de um grupo de comparação. [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al. (2024)]] agruparam 29 estudos (quase-)experimentais de IA para estudantes com deficiência e encontraram um efeito positivo médio (g de Hedges = 0,588, IC 95% [0,349, 0,826]) — sem nenhum comparador neurotípico. Isso lhe diz que uma intervenção ajudou, não que ela ajudou este grupo de forma diferente.
 
 **Análises de subgrupo costumam ser pequenas demais para responder à pergunta.** O [[ai-tutoring-micro-rct-gcse-science-2026|micro-RCT de ciências do GCSE]] é excepcionalmente explícito: sua interação tratamento-por-status foi de 0,57 pontos (IC 95% −2,25 a 3,39), com estimativas estratificadas de g = 0,28 (IC 95% −0,04 a 0,59) para um grupo e g = 0,35 (IC 95% 0,18 a 0,52) para o outro. Um intervalo de subgrupo que se sobrepõe ao zero é uma questão para um piloto local, não uma base para uma regra de turma inteira.
+
+**Uma média pode melhorar enquanto a distribuição se divide.** [[li-visual-ai-equity-tension-2026|Li et al. (2026)]] constataram que um tutor estruturado de IA visual recebeu avaliações de usabilidade e de eficácia percebida mais altas do que um chatbot de texto; os mesmos dados, no entanto, mostraram avaliações mais baixas de estudantes com experiência prévia desconfortável com chatbots e de estudantes que trabalhavam em tablet ou celular em vez de laptop.
 
 **Atributos demográficos costumam ser simulados.** Raramente dados demográficos reais dos estudantes são anexados às entradas do modelo, então as auditorias fornecem personas em seu lugar. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto e Hovy (2026)]] executaram seis modelos ajustados por instrução em três tarefas educacionais sob condições de padrão do modelo, persona explícita e histórico implícito — 192.480 chamadas de inferência — e concluíram que tanto as personas explícitas quanto os históricos de conversa *implícitos* movem o comportamento do modelo. Sua distinção vale a pena guardar: a consciência das diferenças entre quem aprende pode ser desejável (ajustar o feedback para a primeira língua de alguém), enquanto a mesma sensibilidade é um dano quando desloca o julgamento de trabalhos idênticos.
 

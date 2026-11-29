@@ -1,7 +1,7 @@
 ---
 title: YZ Okuryazarlığı
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
 > **YZ okuryazarlığı** — eğitim bağlamlarında YZ [[ai-technologies|teknolojiler]] anlamak, değerlendirmek ve etkin biçimde kullanmak için gereken bilgi, beceriler ve eleştirel eğilimler. YZ okuryazarlığı; YZ’nin nasıl çalıştığına ilişkin temel anlayışı, YZ araçlarını kullanmada pratik yetkinliği, YZ çıktılarının [[ai-ed-evaluation|eleştirel değerlendirmesini]] ve YZ’nin toplumsal etkilerine ilişkin etik farkındalığı kapsar.
@@ -99,6 +104,8 @@ Disiplinsel doğrulama bu çıtayı daha da yükseltir. [[vega-baudrit-genai-uni
 **Yüzler aynı sonucu öngörmez.** Avrupa, Asya ve Avustralya'dan 475 tasarım öğrencisiyle yapılan bir PLS-SEM anketinde, etik farkındalık akademik [[well-being|iyi oluşu]] öngördü (β = 0,324) ama algılanan öğrenme performansını öngörmedi; duygusal uyarlanabilirlik ise performansın en güçlü doğrudan yordayıcısıydı (β = 0,322) ([[liang-ai-literacy-facets-creative-higher-education-2026|Liang ve ark., 2026]]).
 
 Yakın tarihli bir düzenlenmiş aracılık, bu gelişim iddiasına bir mekanizma verir. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang ve Zou]], 421 lisans öğrencisiyle anket yapmış ve [[feedback|geri bildirim]] okuryazarlığının GenAI kullanımı ile öz bildirimli eleştirel düşünme arasındaki ilişkinin %71,98'ini taşıdığını, aracı modele girdiğinde doğrudan yolun anlamsızlaştığını bulmuştur. Yansıtıcı düşünme yapıyı düzenlemiştir: yüksek yansıtmada etki neredeyse tamamen [[feedback-literacy|geri bildirim okuryazarlığı]] üzerinden işlerken, düşük yansıtmada kullanım eleştirel düşünmeyle doğrudan ilişkiliydi — yalnızca beceri odaklı bir açıklamanın yarar sanacağı örüntü.
+
+Kalibrasyonun ikinci bir nesnesi vardır: yalnızca bir çıktıya ne kadar güvenileceği değil, kanıt yokluğunun neyi gerekçelendirdiği. Bir yenilik hükmü — “Bu argümanı yapan önceki bir çalışma bulamadım; yenilikçi görünüyor” — bir aramayı, bir karşılaştırmayı ve saptamama üzerinden bir çıkarımı bir arada taşır; bu üçü bağımsız olarak başarısız olabilir, dolayısıyla aynı cümle arama konusunda iyi kalibre edilmişken iddia konusunda kötü kalibre edilmiş olabilir ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham ve Alrofiai, 2026]]). Buradan çıkardıkları disiplin iddia kalibrasyonudur — ya daha çok ara ya daha az iddia et — ve bu, bir istem yazma becerisini bir yanıtın arkasındaki araştırmanın neyi destekleyebileceğine dair bir yargıya dönüştürür.
 
 ## YZ okuryazarlığı nasıl gelişir
 

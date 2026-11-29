@@ -1,7 +1,7 @@
 ---
 title: 教学法与教学策略
 created: "2026-08-19T17:45:00-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -9,10 +9,14 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:23:33-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -61,6 +65,7 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 本知识库的[[research-methods-aied|研究]]从若干途径考察 AI 与教学交汇处的教学法：
 
 - **AI 作为教学法智能体。** AI 工具承载着教学法——一个建立在[[socratic-method|苏格拉底式提问]]之上的[[intelligent-tutoring|导学系统]]促使学习者推理，而一个生成答案的聊天机器人可能默认直接供给（关于教学法立场为何重要，见[[reducing-ai-misuse|减少 AI 滥用]]）。[[agentic-ai|智能体式 AI]]文献表明，把智能体锚定在教学设计理论之上，胜过原始的[[prompt-engineering|提示工程]]。[[genai-didactic-pedagogical-mediator-2026|Moganadas 等（2026）]]把这一角色正式化：他们不采用把 GenAI 当作外部补充或威胁的二元"教师—[[student-modeling|学生]]模型"，而提出嵌套的**教师—学生—GenAI 三元模型**，其中 GenAI 作为有边界的*教学论—教学法中介*，运作于由机构与利益相关方治理的共享教学中介空间之内——产生五个可研究的命题，涵盖学习中介、教师角色转变、AI 素养与学习者能动性、AI 透明的[[process-oriented-assessment|过程取向评估]]以及机构[[governance|AI 治理]]。
+- **锚定是结构性的，而非风格性的。** 在 [[jeon-isd-agent-bench-2026|ISD-Agent-Bench]] 的 25,795 个生成式教学设计情境中，把经典 ISD 框架与推理结合的智能体胜过了仅有理论或仅有技巧的配置，表明教学法锚定是一种架构优势，而非一种提示风格。
 - **教学法决定 AI 的效应。** 一个反复出现的发现是，AI *如何*被使用，与它 *是否*被使用同样重要。[[instructional-guidance-genai-learning|教学引导研究]]与[[generative-ai-guardrails-harm-learning|带护栏导学系统的随机对照试验]]表明，同一个 AI 会因教学法外壳（提示 vs. 答案、结构化 vs. 开放使用）而有害或有益。
 - **教学知识重于技术知识。** 在 46 名教师与 2,832 名学生中，教师的教学性 AI 知识预测了学生对"AI 向善"的认知与学习 AI 的意愿，而单纯的技术知识并不充分——两者都未能预测学生的 AI 知识（[[pedagogy-first-technology-second-teacher-knowledge-2026|Shen 等（2026）]]）。
 - **AI 最明确的贡献是卸载行政工作。** 一项对 28 项研究的 PRISMA 综述发现，AI 最常增强的是教学规划与[[assessment|评估设计]]，其被报告得最多的收益是评分、反馈与进度监控的自动化（18 项研究，64.2%）——而教学法对齐是被引用最多的挑战（14 项）（[[kibar-ilgaz-ai-instructional-design-review-2026|Kibar 与 Ilgaz（2026）]]）。

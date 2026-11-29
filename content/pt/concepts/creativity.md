@@ -1,7 +1,7 @@
 ---
 title: Criatividade
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:50:27-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -10,10 +10,14 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 translation_of: concepts/creativity
-source_updated: "2026-11-16T21:05:00-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -54,15 +58,25 @@ A criatividade abrange a extremidade de pensamento divergente do espectro cognit
 - **A cocriatividade é um efeito de rede, não um traço individual:** [[trikonet-trivalence-co-creativity-2026|Ruhland (2026)]] recorre à Teoria Ator-Rede para modelar a criatividade como propriedade emergente de redes sociotécnicas — uma interação triádica de estabilização, desestabilização e reestabilização entre atores humanos e não humanos, com agentes de [[generative-ai|IA generativa]] tratados como participantes de rede iguais e constitutivos. Em um estudo em que [[ai-avatars-and-synthetic-instructors|avatares]] [[pedagogy|pedagógicos]] foram codesenhados em uma rede criativa, os desenhos dos avatares não foram atos criativos individuais, mas emergiram de processos de tradução entre estudantes, [[research-methods-aied|pesquisadores]] e ferramentas de desenho. A TriKoNet enquadra o risco de que avatares de IA prontos desloquem a [[agency|agência]] criativa para a conveniência induzida pela máquina (a "Armadilha da Conveniência") e argumenta que coconstituir a estrutura de ação da IA com os [[learners|estudantes]] preserva a cocriatividade.
 
 - **A colaboração "pense primeiro" sustenta a criatividade independente:** Wong e Qiu (2026) concluíram que estudantes que geraram suas próprias ideias *antes* de usar o ChatGPT (um protocolo do tipo "pense primeiro, ChatGPT depois") não mostraram ganho imediato na tarefa assistida, mas superaram tanto o grupo de IA livre quanto o grupo apenas humano em uma tarefa posterior de criatividade sem assistência. O uso livre do ChatGPT produziu apenas desempenho transitório, que colapsou quando a assistência foi removida — uma forma de [[cognitive-offloading|dependência excessiva]] em vez de aprendizagem —, enquanto a [[human-ai-collaboration|cocriação]] colaborativa voltada a melhorar as ideias *próprias* rendeu ganhos duráveis na criatividade independente. Isso dá evidência experimental direta de que proteger a agência criativa não é apenas desejável, mas é o que converte o trabalho assistido por IA em aprendizagem.
-- **A fonte percebida do exemplar, não o conteúdo, molda a ideação em grupo.** Exemplares idênticos gerados pelo ChatGPT, rotulados como produzidos por humanos versus por IA, mudaram a criatividade de grupo em um estudo de hiperescaneamento com fNIRS de 113 díades: a atribuição humana elevou a unicidade das ideias durante a estimulação e a sincronia intercererebral nas regiões pré-motora e motora suplementar, a atribuição de IA apenas aumentou a troca entre trilhas de ideação, e nenhum dos efeitos persistiu depois que os exemplares foram retirados ([[ai-exemplar-attribution-creativity-education-2026|Xiaoyong et al. (2026)]]).
+- **A fonte percebida do [[rubrics|exemplar]], não o conteúdo, molda a ideação em grupo.** Exemplares idênticos gerados pelo ChatGPT, rotulados como produzidos por humanos versus por IA, mudaram a criatividade de grupo em um estudo de hiperescaneamento com fNIRS de 113 díades: a atribuição humana elevou a unicidade das ideias durante a estimulação e a sincronia intercererebral nas regiões pré-motora e motora suplementar, a atribuição de IA apenas aumentou a troca entre trilhas de ideação, e nenhum dos efeitos persistiu depois que os exemplares foram retirados ([[ai-exemplar-attribution-creativity-education-2026|Xiaoyong et al. (2026)]]).
 - **A implementação desenvolvimental, não a capacidade, separa a criatividade infantil assistida por IA.** Na primeira comparação de neuroimagem entre crianças e adultos cocriando com o ChatGPT, crianças de 6–7 anos e adultos mantiveram a mesma conversa falada de cinco minutos dentro de um aparelho de ressonância magnética. A criatividade medida fora do aparelho não diferiu entre os grupos. Ainda assim, os adultos mostraram conectividade dentro da rede significativamente mais forte nas redes de controle frontoparietal, de saliência e de atenção dorsal, e uma criatividade maior previu um acoplamento frontoparietal–saliência mais forte nos adultos, mas não nas crianças. Os autores leem isso como uma diferença em como a cognição criativa é *implementada* durante o diálogo com a IA, e não na capacidade de base. Isso também levanta uma questão que os conselhos de andaimento ainda não tinham de responder: quando é que a maquinaria de controle que o trabalho criativo assistido por IA recruta de fato amadurece? ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]])
+
+- **Os quatro construtos que a literatura confunde.** Uma [[meta-analysis-systematic-review|revisão de escopo]] PRISMA-ScR de 99 estudos sobre criatividade e geração de conhecimento com LLMs nomeia o risco metodológico central do campo. Prontidão geral para IA, inovatividade autorrelatada, qualidade da escrita assistida e desempenho bruto do modelo são quatro construtos distintos, e nenhum deles mede um efeito do uso de LLM sobre a criatividade do estudante ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). A mistura de desenhos explica por que o aviso é necessário: 38 revisões, 20 surveys, 18 artigos conceituais, 16 estudos experimentais e 7 artigos teóricos, de modo que 63 dos 99 registros não são experimentais.
 
 Um contrapeso da pesquisa de pós-graduação: entre 1.157 estudantes de pós-graduação chineses, a dependência de [[generative-ai|IA generativa]] associou-se positivamente à criatividade em pesquisa [[self-report-measures|autorrelatada]], muito mais fortemente para a dependência funcional e orientada a tarefas (β = 0,457) do que para a dependência existencial (β = 0,147), com o [[critical-thinking|pensamento crítico]] respondendo por cerca de 85,0% do caminho funcional ([[genai-dependence-research-creativity-2026|Yin et al. (2026)]]).
 
+- **Ideação, avaliação e validação são etapas separadas.** A mesma revisão separa propor uma ideia candidata de julgá-la. Um modelo pode propor uma hipótese candidata, mas a novidade ainda precisa ser julgada contra o trabalho anterior, a utilidade contra o problema de pesquisa e a validade por meio de testes ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Fluxos de trabalho mais rápidos e perspectivas alternativas são descrições de processo, não ganhos medidos de novidade ou validade, que é a disciplina de mensuração à qual a literatura sobre criatividade sempre retorna.
+
 Uma pesquisa nacional complica esse padrão: entre 5.764 estudantes universitários chineses, a dependência de IA correlacionou-se negativamente com a criatividade autorrelatada (r = −0,17), com as motivações de fuga e sociais carregando caminhos indiretos negativos e as motivações instrumentais e de entretenimento, positivos ([[ai-dependence-creativity-motivation-literacy-2026|Hou et al. (2026)]]).
+
+- **As contagens de temas descrevem o volume de publicação, e não a força da evidência.** Os cinco temas da revisão são criatividade científica e apoio à pesquisa (39), criatividade na educação (23), inovação pedagógica e tecnológica (23), desafios éticos e epistemológicos (12) e colaboração humano–IA (2). Nenhuma avaliação crítica foi realizada, de modo que essas frequências não podem ser ponderadas pela qualidade metodológica ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]).
 
 - **A corporificação rende de forma desigual.** Um robô físico pareado com um modelo de alta criatividade elevou significativamente a originalidade em relação à colaboração humano–humano e à colaboração baseada em texto, enquanto as condições humana e baseada em texto mantiveram a vantagem em imagética e voz — um paradoxo da corporificação em que o robô amplificou o resultado da IA sem melhorar o estilo ([[enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen|Liu & Song (2026)]]).
 - **Reafirmando a criatividade humana na era da IA.** A ascensão da IA generativa desafia os campos educacionais a reafirmar o valor da criatividade humana. Um framework de [[storytelling-in-education|contagem de histórias]] digital [[project-based-learning|baseado em projetos]] para a educação em arte e design foi desenhado explicitamente para cultivar capacidades emocionais, culturais e narrativas que a IA não tem, com estudantes produzindo narrativas [[multimodal|multimodais]] a partir do patrimônio cultural local — posicionando a criatividade como a contribuição distintamente humana na aprendizagem integrada à IA.
+
+- **O ganho individual pode trocar contra a diversidade coletiva.** No único exemplo empírico que a revisão discute, ideias fornecidas por LLM elevaram as avaliações dos avaliadores sobre as saídas individuais de contos, sobretudo para os participantes com linha de base mais baixa. As saídas se tornaram mais semelhantes entre os participantes ao mesmo tempo ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). O desempenho individual subiu e a diversidade coletiva caiu juntos, o que faz da homogeneização no nível da implantação uma consideração de desenho, e não um veredito.
+
+- **Os ganhos criativos são mediados instrucionalmente; a falha é assimétrica.** Tarefas de investigação com andaimento produziram ganhos criativos e críticos simultâneos, enquanto o modo de falha mais comum foi a fluência criativa subir à medida que o engajamento crítico declinava ([[chatgpt-critical-creative-thinking-review|Li et al. (2026)]]).
 
 ## A criatividade nos domínios
 

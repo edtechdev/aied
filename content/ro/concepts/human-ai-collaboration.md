@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -102,8 +106,10 @@ Aceasta face din colaborarea om–IA un construct *pedagogic* tot atât cât unu
 - **A îndruma, nu a spune, are nevoie de propriul criteriu de judecare a unui agent.** Un caz de design care pornea să oglindească facilitarea profesorului a constatat că un agent de cunoaștere delimitat la o bază curată putea fi judecat după acuratețe, în timp ce un agent menit să îi conducă pe studenți spre propriile răspunsuri nu putea ([[humburg-scistory-ai-supported-inquiry-science-learning-games-2025|Humburg et al., 2025]]).
 - **Parteneriatul se extinde la procesul de cercetare însuși, nu doar la învățarea studenților** — [[potter-participatory-design-writing-analytics-2026|Potter et al. (2026)]] au pus GPT-4o să redacteze coduri și teme preliminare într-o platformă RAG securizată, în timp ce trei cercetători principali și doi validatori externi păstrau autoritatea interpretativă, consolidând patru teme finale. Fluxul de lucru hibrid a redistribuit munca cercetătorilor, în loc să o elimine.
 - **Rotirea rolurilor este o pârghie de colaborare independentă de IA.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] au găsit că rotirea rolurilor conductor–navigator în programarea în perechi a redus încărcarea cognitivă și anxietatea de programare, indiferent dacă era prezent sau nu sprijin IA, astfel încât o parte a beneficiului aparține perechii umane, nu instrumentului.
- 
+
 - **Competența ca delegare imputabilă.** [[li-human-ai-professional-competence-2026|Li și Torrisi-Steele (2026)]] introduc Competența Profesională Om–IA și, pe 560 de cursanți și 240 de cadre didactice, constată că delegarea cognitivă singură nu o prezice (β = −,041, p = ,242), în timp ce deținerea cognitivă și judecata experiențială o prezic; cadrele didactice separă, de asemenea, execuția delegabilă de verificarea și judecata nedelegabilă.
+
+Unitatea colaborării este descrisă și ca o triadă, nu ca o diadă. În acel cont, sistemul contribuie cu conținut care răspunde dialogic, în timp ce responsabilitatea epistemică rămâne la om, iar competența care o poartă este raționamentul generativ–evaluativ asupra unui al treilea element a cărui contribuție trebuie ea însăși evaluată ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Modul de eșec numit acolo este delegarea reciprocă, în care sarcina este și proiectată de sistem, și dusă la capăt de el, iar persoanei îi rămâne să citească rezultatul.
 
 ## Conexiuni
 

@@ -8,10 +8,14 @@ connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
 translation_of: concepts/tpack
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -24,11 +28,13 @@ pedagogy: [tpack]
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
 connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026]
 
+updated: "2026-11-29T13:55:17-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 > **Технологические [[pedagogy|педагогические]] знания о содержании (TPACK)** — рамка (Mishra & Koehler, 2006), описывающая интегрированные знания, необходимые преподавателям для эффективного использования технологий в преподавании: взаимосвязь технологических знаний (TK), педагогических знаний (PK) и знаний о содержании (CK), а также их пересечений. В эпоху ИИ TPACK был расширен до **AI-TPACK** / **GenAI-TPACK**, моделируя, как преподаватели интегрируют генеративный ИИ в преподавание содержания предметной области. Это доминирующая теоретическая оптика для понимания того, как устроена и формируется [[teacher-ai-competency|ИИ-компетентность преподавателя]] через [[educational-development|профессиональное развитие]].
+
 ## Вопросы для размышления
 
 - TPACK утверждает, что эффективное преподавание с технологиями — это не сумма отдельных навыков (знание своего предмета + знание преподавания + знание инструмента), а продукт их взаимосвязи. Вспомните урок, который по-настоящему удался с технологией. Какие комбинации знаний о содержании, педагогике и технологиях — а не какая-то одна из них — казалось, выполняли работу?
@@ -89,6 +95,8 @@ TPACK утверждает, что эффективная интеграция �
 - **Валидация как четвёртая компетентность.** [[human-ai-collaboration-design-education-rubric-2026|Orhon, Cekerol and Ugur (2026)]] расширяют модель за счёт **знаний об ИИ-валидации** — подвергания вероятностной выдачи ИИ дисциплинно-специфичной верификации прежде, чем считать её свидетельством легитимного решения, — и соединяют их с ориентированной на процесс [[rubrics|рубрикой]] для [[design-education|дизайн-образования]].
 
 Рамка также переходит в профессиональное обучение как проектное ограничение, а не как результат. [[riandi-chatbot-tpack-ecopedagogy-green-energy-2026|Рианди и коллеги (2026)]] построили [[conversational-ai|чат-бот]] для индонезийских преподавателей естественных наук [[secondary-education|средней школы]], который должен был удерживать адаптивный TPACK вместе с экопедагогической рефлексией о зелёной энергии, оставляя за преподавателем полномочия по точности, уместности и этике. Оценка предварительная — одна когорта, 53 преподавателя и 64 учащихся, без группы сравнения, — поэтому она показывает, что три линии можно спроектировать в один модуль, а не что дизайн улучшает преподавание.
+
+Противоположная позиция состоит в том, что генеративный ИИ меняет то, чем наполняются категории TPACK, а не сами категории, поэтому новая область не нужна (Mair, 2026). С этой точки зрения промпт, кодирующий педагогическое знание о содержании и доработанный против заблуждений, с которыми учащиеся действительно сталкиваются, накапливает знание о преподавании, а не требует новой рамки ([[mair-designed-not-delegated-prompt-engineering-2026|Mair, 2026]]).
 
 ## Почему это важно для ИИ в образовании
 

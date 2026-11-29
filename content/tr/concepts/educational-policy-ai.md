@@ -1,7 +1,7 @@
 ---
 title: Eğitimde YZ Politikası
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -12,10 +12,14 @@ confidence: high
 institutions: [governance, regulation]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-11-16T20:30:23-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -53,6 +57,8 @@ Hashem'in pratik sonucu, politika uygulamasından politika edimine (policy enact
 Bu sayfa politikayı [[governance|YZ yönetişimi]] alanından ayrı ele alır. Politika *kuralların ne olduğu* sorusuna yanıt verir; yönetişim ise *kimin karar verdiği ve kuralların fiilen nasıl yürürlüğe girdiği* sorusuna. İkisini ayrı tutmak önemlidir, çünkü araştırmalar politikaların içerik eksikliğinden değil, makine eksikliğinden (gözden geçirme döngüleri, mesleki gelişim, itiraz yolları ve izleme) başarısız olduğunu tekrar tekrar göstermektedir. Aşağıdaki bölümler politikanın yapıldığı düzeyleri, yazılı kuralları sınıf pratiğinden ayıran olgunluk açığını, YZ'nin zorunlu kıldığı değerlendirme politikası sorularını ve bunlardan herhangi birinin geçerli olup olmayacağını belirleyen yönetişim yapılarını ortaya koymaktadır.
 
 ## Politika düzeyleri
+
+Politika aynı anda birkaç düzeyde yapılır ve bu düzeyler birlikte hareket etmez. Aşağıdaki maddeler düzeyi ve onu belgeleyen araştırmayı adlandırır. Bu dikey yapı, [[learning-environments-as-systems|öğrenme ortamları olarak sistemler]] yaklaşımının konusudur; bu yaklaşım politikayı, kurumu, kursu ve öğreneni ayrı arenalar olarak değil, tek bir ortamın etkileşimli düzeyleri olarak ele alır — böylece ulusal bir izin, bir üniversitenin neyi finanse edebileceğini; o da bir bölümün neyi zorunlu kılabileceğini; o da bir öğretim görevlisinin neyi belirleyebileceğini değiştirir.
 
 - **Kurumsal politika:** [[genai-policies-higher-ed-computing|Kurumsal politika analizi]], üniversitelerin YZ politikalarını nasıl geliştirdiğini karşılaştırır. [[institutional-change-framework-ai|Kurumsal değişim çerçeveleri]], politika geliştirme için modeller sunmaktadır. [[qian-governing-genai-higher-ed-policy-2026|Qian (2026)]], 2025 yılında en yenilikçi üniversiteler sıralamasında yer alan 50 ABD üniversitesinin başlıca YZ sayfalarını kodlamış ve bunlardan yalnızca 6 tanesinin “politika” olarak çerçevelendiğini, 44 tanesinin ise yönergeler, ilkeler veya kaynak merkezleri yayımladığını; ayrıca 50 üniversiteden 33'ünün kurumsal beklentileri kurs kurallarına çeviren başlıca aktarıcı olarak öğretim görevlilerini konumlandırdığını bulmuştur — kurumsal politika, sabit bir kuraldan ziyade kurs düzeyinde yoruma açık uyarlanabilir bir yönge olarak kasıtlı biçimde yazılmaktadır.
 - **Devlet politikası:** [[ai-lifelong-learning-policy|Yaşam boyu öğrenme politikası]], ulusal ve bölgesel düzeylerdeki düzenleyici yaklaşımları incelemektedir. Kamu politikası oluşturmada YZ'ye ilişkin eleştirel, altyapı düzeyindeki bir görünüm, Birleşik Krallık'daki Redbox kamu görevlileri [[llm|büyük dil modelleri]] prototipinin analizini yapan [[perrotta-zero-shot-governance-2026|Perrotta (2026)]] çalışmasıdır; bu çalışma, “sıfır-atış yönetişimi” (zero-shot governance) yoluyla — alan agnostik temel modellerin kararlara müdahalesi biçiminde, ince [[discipline-specific-aied|alan-spesifik]] [[scaffolding|iskeleleme]] katmanlarıyla sarılmış olarak — genel amaçlı YZ'nin politikanın profesyonel araç setine nasıl girdiğini göstermektedir.
@@ -95,6 +101,8 @@ Görev düzeyinde düzenlemenin öğrenci tarafı da aynı ölçüde politika bi
 **Değerlendirme politikasında sınır–kanıt açığı.** Kamuya açık [[generative-ai|GenAI]] değerlendirme yönergelerinin 30 üniversitede incelendiği bir denetim ([[credential-cognitive-stewardship-ai-assessment|Yao 2026]]), kurumsal politikaların YZ kullanımını *sınıflandırmada* her sınıf altında hangi öğrenme kanıtının geçerli kalmaya devam ettiğini açıklamaktan daha başarılı olduğunu bulmaktadır: ortalama devir-sınırı puanı (2.47/4), ortalama kanıt standardı puanını (1.89/4) aşmakta, güvenceler seyrekti (8 üzerinden 2.75) ve yönergeler en çok nihai çıktının yerine geçme durumunda belirgindi. *Bilişsel vesayet* çerçevesi, politikaların YZ kullanımını yalnızca izlemek yerine sertifikalandırma mantığını görünür kılması gerektiğini — öğrenenlerin neyi devredebileceğini, neyi hâlâ göstermek zorunda olduklarını ve kurumların adil kanıtı nasıl koruduğunu — savunmaktadır.
 
 Avustralya’daki 36, Finlandiya’daki 11 ve Hong Kong’daki 8 üniversitede GenAI değerlendirme yönergeleri neredeyse evrenselken, notlandırma politikaları başarının nasıl temsil edildiği konusunda sessiz kalmıştır ([[nieminen-grading-assessment-reform-2026|Nieminen ve ark. (2026)]]).
+
+**YZ, değerlendirme politikasının kıyısında durur.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]], beş Birleşik Krallık üniversitesinin [[assessment|değerlendirme]] politikasını okuyor ve YZ’ye özgü dilin çekirdek belgelerde büyük ölçüde yok olduğunu buluyor. Göründüğü yerlerde ek yönergelerde yer alıyor ve biçimlendirici kullanım yerine suistimal tespiti etrafında çerçeveleniyor; yazarın kendi başına bir bulgu olarak ele aldığı bu marjinal konumun [[educational-policy-ai|politika]] açısından anlamı şudur: YZ’yi [[formative-assessment|biçimlendirici]] bir araç olarak yeniden konumlandırmak, yetki ile hesap verebilirliğin birlikte hareket etmesini gerektirir. YZ kararlarını, eşleşen çerçeveler olmadan tek tek akademisyenlere devretmek, onları bulabildikleri yerel yönergelerle kendi kendilerini yönetmeye bırakır.
 
 **Politika biçimi pratiği öngörmez.** [[villanueva-ai-vulnerability-assessment-audit-2026|Villanueva (2026)]], yüküm, çerçeve ve yönerge kurumlarının 53.915 Avustralya değerlendirme maddesinin maruziyet aralığı boyunca yayıldığını buldu; böylece kesin bir merkezî politika, daha az YZ-açık değerlendirmeye eşlik etmedi.
 
@@ -146,6 +154,9 @@ Koordinasyon, en sık eksik olan yönetişim kapasitesidir. iRAISE’un 2026 kar
 Aynı açığın bir talep tarafı vardır. [[gillette-partnership-ethics-genai-higher-education-2026|Gillette ve ark. (2026)]], İsveç'teki bir sosyal bilimler fakültesinden talep tarafı kanıtı eklemektedir: anket ve odak grubu katılımcılarının %31'i etiği kendiliğinden gündeme getirmiş, çoğu daha fazla kurumsal yönerge istemiş ve genAI'nin çevresel sonuçları politika belgelerinde tamamen yer almamıştır.
 
 Fon sağlayıcılar kendi politika katmanlarını oluşturur: YZ rehberliği olan 46 kurumdan 12’si kuralları özellikle finanse etmeye bağlamış ve bu finansman araçlarının hiçbiri genel politikalarında belirtilen yönetişim hükümlerini taşımamıştır ([[chan-ai-policy-gap-2026|Chan, 2026]]).
+
+- **Ulusal stratejiler, yetiştirmeye değil prosedüre bağlanır.** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio ve Rumayor (2026)]], 43 ulusal YZ stratejisini kodlamış ve refleksivitenin olası azamisinin yalnızca %25,2’sinde, yetiştirmenin ise %9,6’sında kaldığını bulmuştur; yaratıcılık belgelerin %95’inde 3 üzerinden 1 ya da altında puan almıştır.
+- Aynı ankette ulusal politika teşvikleri, benimseme iticileri arasında %9 ile son sırada yer almıştır; iç şampiyonlar (%71), personel eğitimi (%66) ve yönetim taahhüdü (%52) onun önünde gelmiştir ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
 
 ## Uygulamaya Yönelik Çıkarımlar
 

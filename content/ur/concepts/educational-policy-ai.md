@@ -10,12 +10,16 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [governance, regulation]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_of: "concepts/educational-policy-ai"
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -149,6 +153,9 @@ PISA 2022-2025 کا ملکی سطح کا تجزیہ پایا کہ جن ممال�
 اِس خسارے کا طلب کا رخ بھی ہے۔ [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] سویڈن کے ایک سماجی سائنس شعبے سے طلب کی طرف کا ثبوت شامل کرتے ہیں: سروے اور فوکس گروپ کے 31% شرکاء نے بغیر پوچھے اخلاقیات کا ذکر کیا، بیشتر نے مزید ادارہ جاتی رہنمائی چاہی، اور genAI کے ماحولیاتی نتائج پالیسی دستاویزات سے بالکل غائب تھے۔
 
 مالی فراہم کرنے والے اپنی ایک الگ پالیسی پرت بناتے ہیں: AI رہنمائی رکھنے والے 46 اداروں میں سے 12 نے فنڈنگ کے ساتھ خاص قواعد باندھے، اور اُن میں سے کسی بھی فنڈنگ آلے میں وہ گورننس دفعات موجود نہیں تھیں جو اُن کی عمومی پالیسیاں بیان کرتی تھیں ([[chan-ai-policy-gap-2026|Chan، 2026]])۔
+
+- **قومی حکمتِ عملیاں طریقہ کار کا عہد کرتی ہیں، پروان چڑھانے کا نہیں۔** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio اور Rumayor (2026)]] نے 43 قومی AI حکمتِ عملیوں کو کوڈ کیا اور پایا کہ reflexivity اپنی ممکنہ حد کے 25.2% پر ہے جبکہ cultivation 9.6% پر، اور تخلیقیت 95% دستاویزات میں 3 میں سے 1 یا اُس سے کم اسکور کرتی ہے۔
+- اُسی سروے میں قومی پالیسی کی ترغیبات اپنانے کے محرکات میں 9% کے ساتھ آخری درجے پر رہیں، اندرونی حامیوں (71%)، عملے کی تربیت (66%) اور انتظامی عزم (52%) کے بعد ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]])۔
 
 ## عمل کے لیے مضمرات
 

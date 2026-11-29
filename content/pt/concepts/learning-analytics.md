@@ -1,7 +1,7 @@
 ---
 title: Analítica de aprendizagem
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -63,11 +67,15 @@ A analítica de sensores e olhar é uma segunda família de instrumentos que ali
 
 **Modele a concorrência de cursos, e não apenas a sequência.** O TRACE dá a cada curso de um semestre a mesma codificação posicional, e prever conjuntamente cursos e notas cortou o erro de previsão de notas para 0,1339 MAE — uma redução de 46,4% sobre um transformer só de notas — em dez anos de dados institucionais ([[trace-course-grade-prediction-2026|Savala (2026)]]).
 
+- **O feedback como evidência sobre o ensino.** Um pipeline aumentado por recuperação transformou 6.072 peças de feedback de correção de quatro turmas em padrões de erro alinhados ao currículo, concordando com um revisor humano em 89,1% dos registros contra 74,7% de uma taxonomia desenhada por especialistas, e a equipe de ensino usou os padrões para propor revisões do curso ([[hua-curriculum-aligned-feedback-rag-2026|Hua et al., 2026]]).
+
 **Os dados de interação são um problema de representação antes de serem um problema de modelagem.** [[taufer-human-ai-interaction-haidl-2026|Taufer et al. (2026)]] tratam cada troca humano–IA como um registro estruturado único que carrega a computação que motivou a requisição, a própria requisição, a resposta, o feedback do usuário e a execução que se seguiu, em vez de um prompt isolado. Ao longo de 140 pares estudante–tarefa em uma implantação com 35 estudantes, a contagem de interações, isolada, correlacionou-se com células executadas com sucesso em r = 0,12, e a mesma chamada podia ser uma recuperação de erro, um próximo passo, uma verificação de conceito ou uma validação, dependendo do estado ao seu redor. Trinta e sete pares com acesso não produziram nenhuma interação, de modo que a ausência de uso de IA em um log não pode ser lida como ausência de necessidade.
 
 ## O ciclo da analítica de aprendizagem
 
 A analítica de aprendizagem é canonicamente enquadrada como um ciclo que começa com a atividade do estudante produzindo dados, que são processados em medidas e indicadores, que são então traduzidos em **intervenções** — e a intervenção alimenta de volta a atividade do estudante para fechar o laço. A etapa de intervenção é o que distingue a analítica do mero monitoramento ou previsão: sem ela, a analítica descreve e sinaliza, mas nunca muda a aprendizagem. Esse ciclo é o quadro organizador para compreender onde as ferramentas de IA (painéis, geradores de feedback, recomendadores prescritivos) ficam no pipeline e qual etapa elas automatizam.
+
+Dois agentes de codificação, recebendo os mesmos dados de curso e três especificações cada, construíram um painel funcional, e ambos acrescentaram uma coluna de risco — On Track, Monitor e At Risk — que nenhuma especificação pedia. A coluna foi criada no código que mesclava os seis arquivos CSV, de modo que ela precede todo gráfico e uma revisão de interface nunca encontra a regra que definiu seus limiares ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
 
 Um painel voltado ao estudante é tão bom quanto seu alcance: em um estudo de escrita do 9º ano em Hong Kong, um classificador de prompts alcançou macro F1 de 0,757, cerca de um terço dos 46 estudantes abriu os três painéis de uso de GenAI, e as diferenças de grupo na cópia e no [[prompt-engineering|prompting]] orientado à aprendizagem não foram confiáveis ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
@@ -76,6 +84,7 @@ A analítica pode auditar a tarefa antes de o estudante encontrá-la. Em quatro 
 Uma codificação de frequência de dados [[qualitative-research|qualitativos]] é um ponto de entrada, não um veredito: em um estudo com dez participantes, alguns instrutores leram as codificações de frequência como uma entrada produtiva, enquanto outros alertaram que elas obscurecem respostas raras mas críticas, então o desenho mantém toda visão agregada ligada de volta ao texto literal dos estudantes ([[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]).
 
 ## Da descrição à intervenção
+
 - **A base de evidências ainda não é evidência de intervenção.** Sintetizando quatro estudos nos níveis do estudante, da disciplina, do educador e da instituição, [[learning-analytics-genai-learning-design|Rienties, Divjak e Law (2026)]] constatam que o campo é dominado por desenhos transversais, de [[self-report-measures|autorrelato]], baseados em discurso e em julgamento de especialistas, e pedem pesquisa de intervenção que teste mecanismos causais e resultados de longo prazo e distribucionais.
 - **Os tipos de intervenção não são intercambiáveis.** Uma revisão PRISMA de 39 estudos experimentais e quase experimentais constatou que prompts se ligam à [[self-regulated-learning|autorregulação]] e a resultados de conhecimento, pistas a processos atencionais e nudges a engajamento comportamental, de modo que a intervenção deve ser escolhida pelo resultado que visa ([[rako-prompts-cues-nudges-systematic-review-2026|Rako, Šimić e Rienties, 2026]]).
 
@@ -95,6 +104,8 @@ Um resultado de integridade entra na mesma camada preditiva. [[akcapinar-ai-chea
 Uma linha complementar mira a *interpretação* da própria analítica. O framework FACTRIA de [[factria-responsible-institutional-analytics-2026|Marques et al. (2026)]] organiza os fatores de viés por trás de um indicador — de pipeline, institucional, de curso e demográfico —, e um chatbot de prompting reflexivo elevou os subfatores que as 11 partes interessadas pesavam por caso de 1,41 para 3,45 (d = 2,15), deslocando-as de leituras diretas para condicionais.
 
 - Um traço coletado para feedback e um coletado para nota são comportamentos diferentes: quando quem aprende sabe que um registro pode ser avaliado, passa a gerenciar o que ele mostra, de modo que o log mede a apresentação da aprendizagem tanto quanto a aprendizagem ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
+
+[[lluch-learning-analytics-self-regulation-2026|Lluch Molins e Lindín Soriano (2026)]] constataram que os estudantes esperavam que a equipe e as instituições agissem sobre a analítica de risco mais do que esperavam usar a mesma informação para suas próprias decisões, o que aponta para uma lacuna de expectativa na analítica apresentada como apoio à autorregulação.
 
 ## Métodos e análise de redes
 
@@ -126,7 +137,7 @@ Métodos de rede são centrais para a analítica de aprendizagem: a [[network-an
 
 ## Conexões
 
-A analítica de aprendizagem se conecta ao [[knowledge-tracing|rastreamento de conhecimento]] (a analítica central), à [[formative-assessment|avaliação formativa]] (avaliação movida pela analítica), à [[student-modeling|modelagem do estudante]] (a representação do estudante que a analítica preenche), à [[privacy|privacidade]] (a restrição [[ethics|ética]]) e à [[edtech-platform|plataforma de tecnologia educacional]] (onde a analítica é implantada). Como a analítica prescritiva é cada vez mais avaliada em [[simulating-students|estudantes simulados]] — onde turmas sintéticas de estudantes substituem turmas reais em testes controlados —, a analítica de aprendizagem também se conecta à simulação de estudantes.
+A analítica de aprendizagem se conecta ao [[knowledge-tracing|rastreamento de conhecimento]] (a analítica central), à [[formative-assessment|avaliação formativa]] (avaliação movida pela analítica), à [[student-modeling|modelagem do estudante]] (a representação do estudante que a analítica preenche), à [[privacy|privacidade]] (a restrição [[ethics|ética]]) e à [[edtech-platform|plataforma de tecnologia educacional]] (onde a analítica é implantada). Como a analítica prescritiva é cada vez mais avaliada em [[simulating-students|estudantes simulados]] — onde turmas sintéticas de estudantes substituem turmas reais em testes controlados —, a analítica de aprendizagem também se conecta à simulação de estudantes. É uma das tradições em que os [[learning-environments-as-systems|ambientes de aprendizagem como sistemas]] se apoiam, e o ciclo que ela fecha é aquele que essa postura pede que seja alinhado ao nível acima.
 
 - **O que os painéis tornam visível decide sobre o que os professores agem.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] revisaram 27 estudos empíricos (2016–2025) e construíram uma taxonomia sociotécnica da tomada de decisão de docentes apoiada por IA ao longo de oito tipos de decisão: instrucional, curricular, de avaliação, de feedback, de ambiente de aprendizagem, emocional, administrativa e ética. Os Painéis de Analítica de Aprendizagem foram o sistema mais frequentemente reportado, e a codificação mostra o apoio concentrado nas decisões instrucional, de feedback e de avaliação que dados textuais comportamentais e de log conseguem informar, enquanto decisões emocionais, éticas, curriculares e de ambiente de aprendizagem raramente eram apoiadas. Os autores leem isso como um efeito de atenção, e não como um limite de capacidade: como os sistemas tornavam visíveis e acionáveis os dados comportamentais dos estudantes, preocupações de motivação, [[metacognition|metacognição]], emoção e ambiente ficaram fora do que os dados convidavam os docentes a considerar.
 

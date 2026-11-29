@@ -10,12 +10,16 @@ assessment: [formative-assessment]
 audience: [learners]
 level: [higher ed]
 confidence: high
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_of: "concepts/socratic-method"
-source_updated: "2026-11-16T05:34:25-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -94,6 +98,8 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 [[medical-education|طبی]] انٹرویو کی تربیت میں، [[ai-standardized-patient-scaffolding-medical-2026|MeduAI-SP تجربے (Yang et al., 2026)]] نے [[pedagogical-agent|ٹیوٹر ایجنٹ]] کو سوکریٹک پرامپٹس صرف نشان زدہ ضرورت پر دینے دیے — اہم تاریخ کا چھوٹ جانا، قبل از وقت اختتام، گفتگو کا تعطل، یا رابطے کی خرابی — اور انہیں عکاسی والے سوالات کی صورت میں ڈھالا، مثلاً یہ کہ جمع کردہ معلومات کیا اہم تشخیص کی تائید کے لیے کافی تھیں۔ اس سوکریٹک سکافولڈنگ کے تحت تربیت پانے والے طلبہ نے قابلِ مشاہدہ "ہمدردی کا اظہار" چیک لسٹ آئٹم پر 31 فیصد پوائنٹس زیادہ اسکور کیا (Holm-corrected P = 8.30e-4) اور 1–5 OSCE رابطاتی شعبے پر 0.90 پوائنٹس زیادہ (P = 4.50e-4)، جو جواب نہ دینے والے سوال کو تشخیصی درستگی (84% بمقابلہ 86%؛ P = 1.000) کے بجائے قابلِ پیمائش مریض مرکز رابطے کے فائدے سے جوڑتا ہے۔
 
 وفاداری ترتیب سے یقینی نہیں ہوتی: مقصد کے لیے تشکیل دیے گئے ISLE سہولت کار نے طلبہ کی الٹی ہوئی "پیش گوئی سے پہلے تجربہ" ترتیب بحال کی، مگر جب "بس بتا دیں" کا دباؤ پڑا کہ کون سا وزن زیادہ ہے تو اس نے ایسی کمیت کی قدریں پیش کیں جو کسی نے نہیں ناپی تھیں، اور سوال پوچھنے سے ڈیٹا گھڑنے تک پہنچ گیا ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] نے ایک انڈرگریجویٹ کورس میں آٹھ مرحلوں والا GenAI سوکریٹک ورک فلو نقش کیا اور پایا کہ 45 عکاسیوں میں سے 22 میں واضح میٹا کوگنیٹو زبان تھی، جبکہ مرحلوں کی درجہ بندی بلند رہی؛ کوئی سیکھنے کا نتیجہ ناپا نہیں گیا۔
 
 ## علم بنیاد میں تحقیق
 

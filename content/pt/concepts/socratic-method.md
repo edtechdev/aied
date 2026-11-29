@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: Método Socrático
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,10 +12,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-16T05:34:25-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -94,6 +98,8 @@ O apoio causal mais forte para a restrição aponta no outro sentido: em uma rev
 No treinamento de entrevista [[medical-education|clínica]], o [[ai-standardized-patient-scaffolding-medical-2026|ensaio MeduAI-SP (Yang et al., 2026)]] fez o [[pedagogical-agent|agente tutor]] entregar prompts socráticos apenas em uma necessidade sinalizada — histórico-chave ausente, fechamento prematuro, impasse conversacional ou ruptura de comunicação —, formulando-os como perguntas reflexivas, por exemplo, se a informação reunida bastava para apoiar o diagnóstico principal. Os estudantes treinados sob esse suporte socrático pontuaram 31 pontos percentuais mais alto no item observável "expressar empatia" da lista de verificação (P corrigido por Holm = 8,30e-4) e 0,90 pontos mais alto no domínio de comunicação do OSCE em escala de 1 a 5 (P = 4,50e-4), vinculando o questionamento que não dá respostas a ganhos mensuráveis de comunicação centrada no paciente, e não à acurácia diagnóstica (84% vs. 86%; P = 1,000).
 
 A fidelidade não é garantida pela configuração: um facilitador ISLE configurado para o propósito restaurou a ordem testar-antes-de-prever que os estudantes haviam invertido, mas quando pressionado a "apenas nos dizer" qual lata pesava mais, produziu valores de massa que ninguém havia medido, atravessando do questionamento para a fabricação de dados ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] mapearam um fluxo de trabalho socrático com IA generativa em oito etapas em um curso de graduação e constataram que 22 de 45 reflexões continham linguagem metacognitiva explícita, enquanto as avaliações das etapas foram altas; nenhum resultado de aprendizagem foi medido.
 
 ## Pesquisa na base de conhecimento
 

@@ -1,7 +1,7 @@
 ---
 title: Bloom Taksonomisi
 created: "2026-11-21T04:00:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 research_method: [literature review]
 foundations: [theories-and-frameworks, learning-design, curriculum-design, critical-thinking]
@@ -13,10 +13,14 @@ connected_concepts: [learning-theories, critical-thinking, metacognition, icap-f
 connected_articles: [austin-bloom-taxonomy-generative-ai-2026, bloom-classifier-ai-assisted-questions-2026, bloom-taxonomy-llm-item-classification-2026, cross-dataset-bloom-question-classification, bloom-aligned-educational-control-llms, llm-educational-question-cognitive-depth, stewart-tag-question-categorization-competency-2026, luo-ibl-patterns-llm-bloom-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-cognitive-offloading-ai-higher-ed-2026]
 confidence: high
 translation_of: concepts/bloom-taxonomy
-source_updated: "2026-11-21T04:00:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-21"
@@ -45,7 +49,7 @@ Yapının bu alandaki yararlılığı, *ortak bir sözlük* olmasından gelir. R
 
 İlk iş araçsaldır. Araştırmacılar ve sistemler taksonomiyi, maddeleri ve çıktıları ölçekte kodlamak için kullanır: düzeyine göre etiketlenmiş bir değerlendirme bankası, bir modelin sorularının görünüşte talep ettiği düzeye göre sıralanması ve bir öğrencinin devrettiği işin devredilen bilişsel işleme göre sınıflandırılması. Sınan en sert iş budur ve sonuçlar ayıltıcıdır.
 
-İkinci iş mimariseldir. Taksonomi, öğrenenlerden istenen şeyi dizler ve dolayısıyla [[curriculum-design|müfredatı]], görev dizilerini ve rubrikleri biçimlendirir. Burada soru etiketlerin doğru olup olmadığı değil, sıralamanın doğru olup olmadığı — ve bir makine sıralamanın en üstündeki ürünü üretebiliyorken bunun hâlâ geçerli olup olmadığı. İki iş farklı biçimde başarısız olur: bir sınıflandırma aracı etiketleri gerçek maddelerle temas ettiklerinde ayakta kalmadığında başarısız olur; bir tasarım çerçevesi dizisi artık öğrenmenin nasıl gerçekleştiğini betimlemediğinde başarısız olur.
+İkinci iş mimariseldir. Taksonomi, öğrenenlerden istenen şeyi dizler ve dolayısıyla [[curriculum-design|müfredatı]], görev dizilerini ve [[rubrics|rubrikleri]] biçimlendirir. Burada soru etiketlerin doğru olup olmadığı değil, sıralamanın doğru olup olmadığı — ve bir makine sıralamanın en üstündeki ürünü üretebiliyorken bunun hâlâ geçerli olup olmadığı. İki iş farklı biçimde başarısız olur: bir sınıflandırma aracı etiketleri gerçek maddelerle temas ettiklerinde ayakta kalmadığında başarısız olur; bir tasarım çerçevesi dizisi artık öğrenmenin nasıl gerçekleştiğini betimlemediğinde başarısız olur.
 
 ## Eğitimde YZ'de Bloom bir sınıflandırma aracı olarak
 

@@ -2,7 +2,7 @@
 connected_resources: [master-instructional-design]
 title: "Aprendizagem no trabalho"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 technology: [generative-ai, llm, simulation]
@@ -11,10 +11,14 @@ audience: [instructors, administrators, learners]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/professional-training
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -58,7 +62,7 @@ connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ism
 - **As prioridades de instrutores e empregadores divergem.** Uma pesquisa com 500 instrutores dos EUA e um painel de empregadores concordou sobre a importância de apenas uma de 26 habilidades de IA — definir expectativas realistas para trabalho potencializado por IA —, e apenas três das 26 eram ensinadas por metade ou mais dos instrutores ([[ithaka-sr-ai-skills-college-graduates-2026|Fried (2026)]]).
 Um programa de seis semanas com apoio de IA com 105 professores de química mirou o lado da pesquisa da expertise profissional, e não a fluência em ferramentas. A competência de pesquisa correlacionou-se com o monitoramento socioemocional (r = 0,664, p < 0,01) e com a prontidão para usar IA (r = 0,622, p < 0,01). Todas as dimensões medidas melhoraram do pré-teste ao pós-teste, com dz de Cohen entre 0,47 e 0,63. Os relatos dos professores deslocaram-se de IA como ferramenta de recuperação de informação para IA como ferramenta de scaffolding subordinada ao próprio julgamento deles. O design é de grupo único medido duas vezes, de modo que os ganhos não podem ser atribuídos ao programa em vez de ao tempo, à novidade ou a testagens repetidas ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay et al., 2026]]).
 - **A evidência de DP [[discipline-specific-aied|específica de domínio]] é escassa.** Uma [[li-language-educators-genai-review-2026|revisão sistemática de educadores de línguas]] (Li et al. 2026) concluiu que apenas três de 23 estudos relataram [[educational-development|desenvolvimento profissional]] estruturado, mas os que relataram convergiram em ganhos de conhecimento, confiança e identidade — evidência de que a formação estruturada e específica de domínio (pareando habilidade técnica com sabedoria prática) é ao mesmo tempo escassa e eficaz, e de que a DP deveria ir da sensibilização e da ética ao domínio prático de ferramentas e ao codesign de aulas potencializadas por IA.
-- **O desenvolvimento profissional de formadores de professores como construção de modelo:** [[adaptive-ai-model-teacher-educators-2025|Eyal (2025)]] conduziu um curso de um ano com 180 horas em que 22 formadores de professores do ensino superior codesenharam o Modelo de Letramento em Inteligência Artificial Adaptativa, substituindo escadas fixas de competência por três eixos inter-relacionados (adequação ao contexto, necessidades profissionais, desenvolvimento dinâmico) e um questionário reflexivo de [[self-assessment|autoavaliação]] de 20 itens. A premissa do design é que o letramento em IA é situacional: um professor em formação em um contexto com recursos limitados, um professor de disciplina e um diretor precisam de competências diferentes, de modo que o desenvolvimento profissional deveria mirar o julgamento específico de papel em vez de uma rubrica padronizada.
+- **O desenvolvimento profissional de formadores de professores como construção de modelo:** [[adaptive-ai-model-teacher-educators-2025|Eyal (2025)]] conduziu um curso de um ano com 180 horas em que 22 formadores de professores do ensino superior codesenharam o Modelo de Letramento em Inteligência Artificial Adaptativa, substituindo escadas fixas de competência por três eixos inter-relacionados (adequação ao contexto, necessidades profissionais, desenvolvimento dinâmico) e um questionário reflexivo de [[self-assessment|autoavaliação]] de 20 itens. A premissa do design é que o letramento em IA é situacional: um professor em formação em um contexto com recursos limitados, um professor de disciplina e um diretor precisam de competências diferentes, de modo que o desenvolvimento profissional deveria mirar o julgamento específico de papel em vez de uma [[rubrics|rubrica]] padronizada.
 
 - **A prática de IA de uma profissão técnica pode correr à frente de sua via de ensino.** Numa revisão de 560 registros (Scopus 426, PubMed 1, IEEE 133), [[morales-cevallos-ai-forensic-science-education-2026|Morales-Cevallos et al. (2026)]] encontraram 21 estudos empíricos, 18 técnicos e apenas 3 educacionais. Seu argumento de [[curriculum-design|currículo]] repousa sobre os limites do modelo de aprendiz, o [[ai-literacy|letramento algorítmico]] como exigência fundacional e a [[explainable-ai|explicabilidade]] sob contra-interrogatório; no entanto, seu framework de seis pilares não foi pré-especificado nem validado, e a única amostra de estudantes, um programa K-12 na Coreia, não testou nenhuma intervenção de treinamento com profissionais forenses.
 

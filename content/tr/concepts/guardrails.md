@@ -1,7 +1,7 @@
 ---
 title: Güvenlik Rayları
 created: "2026-10-14T21:45:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -54,6 +58,8 @@ En çok atıf alan ampirik gösterim, [[generative-ai-guardrails-harm-learning|B
 ### 1. İstek metni düzeyinde güvenlik rayları (“ipucu-ver-cevap-değil” örüntüsü)
 
 [[generative-ai-guardrails-harm-learning|Bastani]] GPT Tutor tasarımı temel örüntüyü gösterir: istem metni modele **cevap değil ipucu ver** talimatını verir ve ipuçlarının doğru ve denetlenebilir olması için **[[teacher-role|teacher]] öğretmen tarafından yazılmış problemeye özgü bilgilerle** (doğru çözüm, yaygın hatalar, geri bildirim kılavuzu) beslenir. İlgili: [[socratic-method|Socratic]] Sokratik diyalog ve çıktıyı ortaya çıkarmadan önce öğrenci ifadesini zorunlu kılan adım adım [[scaffolding|i̇skeleleme]] iskeleleme gereklilikleri. Bu, [[desirable-difficulties|productive struggle]] verimli mücadeleyi koruyan bir [[prompt-engineering|i̇stek metni mühendisliği]] stratejisidir.
+
+Bu katmanın sınırları istem düzeyinde değil, mimaridir: istemlenmiş bir özel ders aracı tepkisel kalır, öğrenenin bilgisi ve hedefleri hakkında durum tutmaz ve bir müfredat yerine tek bir göreve bağlıdır. Güvenlik rayları yapılandırılmamış kullanımın zararlarını yumuşatır, ancak makale bunların öğrenme üzerindeki ölçülmüş etkilerini sıfıra yakın bulur ve kazanımı bunun yerine tasarlanmış bir ortama yerleştirir ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]).
 
 ### 2. Bilgi temellendirmesi (RAG)
 

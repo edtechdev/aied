@@ -1,7 +1,7 @@
 ---
 title: "Початкова освіта"
 created: "2026-11-28T11:00:00-05:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -11,9 +11,13 @@ contributors: [editor]
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [ai-elementary-language-education-review-2026, guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, age-tiered-ai-literacy-guidebooks-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, human-ai-complementarity-social-emotional-learning-2026]
 translation_of: concepts/primary-education
-source_updated: "2026-11-22T14:15:40-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
@@ -114,6 +118,7 @@ ai_assist:
 - **Вирішіть, де живуть дані, перш ніж обирати модель.** Розміщена в школі мала [[llm|мовна модель]] із 1 до 13 млрд параметрів, доступна лише в шкільній мережі із забороною вихідного трафіку, обмінює глибину міркування на архітектурну приватність. Перевірка — чи можуть керівники пояснити й контролювати, що відбувається з даними дітей ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar and Iqbal, 2026]]).
 
 - **Розглядайте навички, а не доступ, як важіль [[equity-in-ai-education|справедливості]].** Серед 4 497 учнів 6 класу в Нідерландах саме цифрова грамотність, а не інтенсивність використання ШІ, опосередковувала зв’язок між походженням і [[learning-gains|успішністю]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
+- Вісім учителів початкової школи в Південній Кореї з невеликим досвідом у комп’ютерних науках зустрічалися раз на два тижні протягом шести місяців і перейшли від вибору інструментів до створення власних генераторів вікторин, застосунків для збору даних і співрозмовників для учнів ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Вони описували разовий технологічний тренінг як те, до чого потім не поверталися, і пояснювали зміну невеликими успішними досвідами та постійним місцем, куди можна принести незавершену роботу.
 
 ## Зв’язки
 

@@ -9,10 +9,14 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -23,6 +27,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
 connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -72,6 +77,8 @@ Mtindo wa kubuni unaotawala huweka marika katika kituo na kuongeza AI karibu nao
 Utekelezaji ule ule wa 2024 una andiko la pili linalosoma tafakari kwa jinsi wanafunzi walivyoeleza zana badala ya jinsi walivyopima maoni. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] waliweka kodi katika tafakari za marekebisho za sehemu 13 na kozi 10, na waligundua kuwa karibu nusu tu ya wanafunzi walichukua majukumu ya kibinadamu ambayo ilani ilitoa: kocha (28.6%) na mshirika (23.1%). Wengine walikimbilia zana au rasilimali (9.9%), marafiki au rika (7.7%), roboti au kompyuta (7.7%), au mifumo yao wenyewe. Waandishi wanasoma mpangilio huo kama hoja yenyewe: wanafunzi wanaweka chatbot pembezoni mwa ikolojia ya uandishi ambayo kituo chake ni mwanafunzi, rika na mkufunzi.
 
 Mtindo huo unajitangaza kwa uandishi wa kitaaluma. [[gift-ai-pairr-business-writing-2025|MacArthur et al. (2025)]] walitumia PAIRR katika kozi ya uandishi wa biashara ya ngazi ya juu ambapo kazi tano kubwa kila moja zilihitaji rasimu, uchanganuzi wa hadhira, ukaguzi wa marika na wanafunzi 2–3, na marekebisho (wanafunzi 34 kati ya 46 waliojisajili walishiriki; 69% wenye lugha nyingi). Wanafunzi walithamini maoni ya AI lakini wakati mwingine walihisi kuwa ya jumla kupita kiasi, na walithamini maarifa ya muktadha ya wanafunzi — "wanafunzi wangu waliiangalia kwa mtazamo wa mwajiri… ChatGPT haukufanya hivyo kwa kiwango kile." Robo moja ya tafakari zilizowekwa kodi katika utafiti mkubwa wa PAIRR zilieleza shaka kuhusu maoni ya AI au zilibainisha makosa, ambayo waandishi wanayasoma kama maendeleo ya ujuzi wa AI. Utafiti ni wa kuelezea na wa kozi mahususi.
+
+Upokeaji, si ubora, ndio uliokuwa kikwazo kikuu. Msaidizi aliyepachikwa ndani ya jukwaa la uchangiaji wa wanafunzi ulizalisha maoni yaliyotimiza zaidi ya vigezo vyake vya ubora kwa wanafunzi 433, lakini wanafunzi walirekebisha 9% tu ya matukio 7670, na maoni yaliyopewa alama kwa ukamilishaji hayakuwapa sababu ya kuyafanyia kazi ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]]).
 
 ## GenAI kama ngazi za msaada ndani ya maoni ya marika na tathmini ya kikundi
 

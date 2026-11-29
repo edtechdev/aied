@@ -1,7 +1,7 @@
 ---
 title: Yansıtma
 created: "2026-11-08T12:00:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy, academic-integrity]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -14,10 +14,14 @@ page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
 translation_of: concepts/reflection
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T12:00:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -51,7 +55,7 @@ Literatürü iki ayrım daha düzenler. Birincisi *derinlik*tir: yansıtma, alt 
 
 ## Yansıtma, öz değerlendirme, metabiliş ve e-portfolyolarla nasıl ilişkilidir
 
-Sınır çalışması burada çoğu kavram sayfasından daha çok önem taşır, çünkü komşu dört sayfa bölgenin birer parçasına sahiptir ve uygulayıcılar rubriklerde bu sözcükleri rutin olarak birbirinin yerine kullanır.
+Sınır çalışması burada çoğu kavram sayfasından daha çok önem taşır, çünkü komşu dört sayfa bölgenin birer parçasına sahiptir ve uygulayıcılar [[rubrics|rubriklerde]] bu sözcükleri rutin olarak birbirinin yerine kullanır.
 
 **Paylaştıkları** şey gerçektir. Hepsi öğrenenin dikkatini kendi çalışmasına geri çevirir, hepsi [[agency|öğrenen etkinliği]] ve öz farkındalıkla ilişkilidir, hepsi iskelelenebilir ve hepsi not için icra edilebilir. Her biri aynı dönemde üretken YZ tarafından yeniden yazılmaktadır; aynı çalışmaların bu sayfalarda yinelenmesinin nedeni budur. Grubun içinde ürünü bir *metin* olan tek üye yansıtmadır ve aile benzerliğinin yararlı olmaktan çıktığı yer burasıdır.
 
@@ -119,6 +123,8 @@ Yapı genellikle üç araçla teslim edilir ve her birinin kendi başarısızlı
 [[teachers-reflective-regulators-cognition-offloading|Ho ve Chen (2026)]], anakara Çin ve Hong Kong'dan 18 öğretmenle süreç görüşünü ekler; bu öğretmenlerin anlatıları GenAI kullanma ihtiyacını tanıma, bilişi yeniden dağıtma ve kullanımdan sonra yansıtıcı biçimde yeniden angaje olma olarak çözülür. [[reflective-triangle-model-teacher-ai-2026|Yansıtıcı Üçgen Modeli (2026)]], altı öğretmenle dört haftalık bir vakada bir mesleki öğrenme topluluğu boyunca öz yansıtmayı, işbirlikli yansıtmayı ve topluluk yansıtmasını birbirine bağlar; YZ burada değerlendirici değil bilişsel bir aracıdır.
 
 Hazırlık da araçtan bağımsız olarak önemlidir. [[metacognitive-training-ai-socratic-scaffolding-preservice-2026|Zhang ve ark. (2026)]], 60 öğretmen adayıyla 2 × 2 tasarımda metabilişsel strateji eğitimini bir plasebo modülle, [[socratic-method|Sokratik]] yansıtma ortağı olarak yapılandırılmış bir LLM ile geleneksel dijital araçlar üzerinden çaprazladı. Son testte yazılı yansıtma kalitesi için her iki ana etki de anlamlıydı.
+
+Yansıtma, aracın kendi sınırları tarafından da tetiklenebilir. Üç haftalık tek vakalı bir çalışmada [[nuzzo-ai-reflective-partner-tpack-2026|Nuzzo ve De Marco (2026)]], Sanguineti'nin *Laborintus*'u üzerine bir ders tasarlayan bir ortaokul beşeri bilimler öğretmenini izledi: GenAI okuması akıcıydı ama şiiri genel kategorilere indirgiyordu ve retorik inandırıcılık ile yorumbilimsel kesinlik arasındaki boşluk, yazarların pedagojik uyumsuzluk ve yansıtıcı yeniden çerçeveleme dediği şeyi üretti. Öğretmen çıktıyı kabul etmek ya da atmak yerine çalışma kağıdını "YZ neyi kaçırdı?" sorusu etrafında yeniden kurdu ve üretilen yorumu öğrencilerin inceleme nesnesine dönüştürdü. İnsan–YZ ortak failliği baştan sona asimetrik kaldı — sistem alternatifler sundu, epistemik ve pedagojik sorumluluk ise öğretmende kaldı.
 
 Hizmet öğreniminde YZ üzerine 26 çalışmanın haritalanmasında yansıtma en az hizmet verilen evreydi — üç çalışma ona ulaştı ve biri dört evrenin hepsini kapsadı — yani hizmeti öğrenmeye dönüştüren evre, YZ desteğinin en ince olduğu yerdir ([[yusuf-service-learning-mapping-2026|Yusuf ve ark., 2026]]).
 

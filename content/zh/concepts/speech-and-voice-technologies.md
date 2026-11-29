@@ -1,7 +1,7 @@
 ---
 title: 语音与语音技术
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -11,10 +11,14 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 translation_of: concepts/speech-and-voice-technologies
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -80,9 +84,9 @@ ASR 在课堂中还有第二种角色 —— 把口语输入转化为学习者�
 
 ## AI 在口语与口头评价中的应用
 
-口头评价历来在教学上很强，在后勤上昂贵，而语音技术如今攻的正是成本这一侧。[[asynchronous-oral-assessment-2026|Pentland、Lowenthal 与 Krier（2026）]]描述了异步[[oral-assessment|口头评价]]（AOA）：及时交付的题目、限时的、无法回看的网络摄像头作答，以及依据内嵌评分细则的打分与自动生成的转写。在两门由同一位教师讲授、没有排课限制的课程中，学生在 AOA 上的得分高于现场多选题考试 —— 研究 2 中显著（期中中位数 92.5 对 70，p < .001；期末 94.2 对 86.4，p = .002），研究 1 中方向一致，且跨格式相关性为中等（τ = .44；τ = .25，不显著）。学生转向了更主动的备考，90.91% 认为该形式比书面考试更接近职场沟通，81.82% 报告更主动地与内容互动。作者谨慎地指出：这些是格式分数差异，而非[[learning-gains|学习增益]]的证据，其诚信优势是推断而非测量所得；一次用 LLM 重新打分的核查发现教师给分系统性偏高且一致性为中等偏优（ICC 0.73 与 0.60），这被用作信度核查，而非对[[automated-assessment|自动评分]]的认可。
+口头评价历来在教学上很强，在后勤上昂贵，而语音技术如今攻的正是成本这一侧。[[asynchronous-oral-assessment-2026|Pentland、Lowenthal 与 Krier（2026）]]描述了异步[[oral-assessment|口头评价]]（AOA）：及时交付的题目、限时的、无法回看的网络摄像头作答，以及依据内嵌[[rubrics|评分细则]]的打分与自动生成的转写。在两门由同一位教师讲授、没有排课限制的课程中，学生在 AOA 上的得分高于现场多选题考试 —— 研究 2 中显著（期中中位数 92.5 对 70，p < .001；期末 94.2 对 86.4，p = .002），研究 1 中方向一致，且跨格式相关性为中等（τ = .44；τ = .25，不显著）。学生转向了更主动的备考，90.91% 认为该形式比书面考试更接近职场沟通，81.82% 报告更主动地与内容互动。作者谨慎地指出：这些是格式分数差异，而非[[learning-gains|学习增益]]的证据，其诚信优势是推断而非测量所得；一次用 LLM 重新打分的核查发现教师给分系统性偏高且一致性为中等偏优（ICC 0.73 与 0.60），这被用作信度核查，而非对[[automated-assessment|自动评分]]的认可。
 
-[[fenton-oral-exams-ai-authentic-assessment-2025|Fenton（2025）]]以综述形式提供了理由：由于口试实时且互动，学生无法提前生成并背诵答案，且该形式探测的是布鲁姆分类法更高层级的推理而非回忆。其益处 —— [[personalized-learning|个性化]]、真实性、工作准备度、更深的知识 —— 伴随着有名字的代价：排课与后勤、[[anxiety-and-stress|学习者焦虑]]，以及围绕性别、族裔、语言、应答速度和非匿名评分的偏见风险，尽管证据表明口试对某些学习者（包括阅读障碍者）可以与书面考试同样包容。
+[[fenton-oral-exams-ai-authentic-assessment-2025|Fenton（2025）]]以综述形式提供了理由：由于口试实时且互动，学生无法提前生成并背诵答案，且该形式探测的是[[bloom-taxonomy|布鲁姆分类法]]更高层级的推理而非回忆。其益处 —— [[personalized-learning|个性化]]、真实性、工作准备度、更深的知识 —— 伴随着有名字的代价：排课与后勤、[[anxiety-and-stress|学习者焦虑]]，以及围绕性别、族裔、语言、应答速度和非匿名评分的偏见风险，尽管证据表明口试对某些学习者（包括阅读障碍者）可以与书面考试同样包容。
 
 两处部署展示了这项技术所增添的东西。[[ai-supported-oral-assessment-tvet-2026|AkoVoice（Adams 2026）]]在新西兰的四门 3 级汽车班和一门 3 级工程班评价了 33 名学习者，使用学习者自有的手机，对一台运行开源权重模型的中端笔记本电脑 —— Mistral 7B（经 Ollama）、faster-whisper（语音转文本）、Chatterbox（TTS） —— 最多同时评价 12 名学习者，且全程无网络连接。AI 被定位为证据浮现者而非裁判，使评价者的判断保持完整。学习者反应积极：33 人中有 21 人（64%）认为任务真实，且无人不同意"实时开口说话"与书面[[eportfolio|作品集]]相比感觉是对的。表现数据更有意思。同一问题的词数在每个班内不同学习者之间相差五到八倍（93–523、92–796、309–811），然而冗长并不能预测封闭式问题的准确度；有九名学习者用 2 到 13 个词作答且全部判对，最短的是"3500 kgs"，而更完整的"the safe working load is three tons"却在一份 3.5 吨的评分指南下被标记。邻近的园艺（14 名学习者）与奶牛养殖（11 名学习者）试验发现，智能体的初评与人类导师评分的一致率为 95%。在题目一侧，[[gpt-item-generation-l2-listening-2026|Aryadoust 与 Wong（2026）]]比较了迭代式[[prompt-engineering|提示工程]]与[[llm-training-and-fine-tuning|微调]]在 L2 听力题目上的表现，共产出 40 套试卷与 240 道多选题：提示精进提升了质量但很快见顶，而在提示设计保持不变的前提下用优化后的提示微调 GPT-4.1 则进一步改善了生成。口头评价也有测量错东西的风险 —— [[multimodal-embodied-cognition-oral-explanations-2026|Morphew 等（2026）]]在转写语音之外同时追踪手势，并主张只评价语音会漏掉[[embodied-learning|具身]]的理解证据，从而使流利度被误认作概念知识。
 

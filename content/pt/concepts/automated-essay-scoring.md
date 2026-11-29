@@ -1,7 +1,7 @@
 ---
 title: "Correção automatizada de redações"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, llm, prompt-engineering]
@@ -10,10 +10,14 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -57,7 +61,7 @@ Na escrita de resposta a texto nos anos finais do ensino fundamental, [[correnti
 
 - **Traços de raciocínio como explicação.** [[xu-explainable-ai-essay-scoring-cot-2026|Xu et al. (2026)]] fazem ajuste fino de modelos Qwen para raciocinar sobre os quatro traços do IELTS antes de pontuar, e então aplicam PPO sobre as preferências dos examinadores. O QWK médio subiu de 0.5253 (7B, apenas CoT) para 0.5410 (72B), enquanto o BLEU do feedback subiu de 0.2371 para 0.2873 com PPO e CoT; a escala sozinha acrescentou pouco, 2.5% de BLEU de 7B para 72B.
 
-- **Auditabilidade como alvo de pontuação.** [[xin-auditable-automated-essay-scoring-2026|Xin (2026)]] constrói um pipeline ASAP cuja camada de feedback anexa evidências da redação a cada traço fraco e expõe um sinalizador de revisão pelo professor. O QWK macro foi 0.738 contra 0.739 do seu melhor pontuador puro, enquanto o feedback fundamentado na rubrica alcançou Trait Recall@2 de 0.829 e uma taxa de evidência válida de 0.912, onde o feedback apenas com rubrica não citava nada.
+- **Auditabilidade como alvo de pontuação.** [[xin-auditable-automated-essay-scoring-2026|Xin (2026)]] constrói um pipeline ASAP cuja camada de feedback anexa evidências da redação a cada traço fraco e expõe um sinalizador de revisão pelo professor. O QWK macro foi 0.738 contra 0.739 do seu melhor pontuador puro, enquanto o feedback fundamentado na [[rubrics|rubrica]] alcançou Trait Recall@2 de 0.829 e uma taxa de evidência válida de 0.912, onde o feedback apenas com rubrica não citava nada.
 
 - **A pontuação de traços no nível da dimensão é limitada pelos dados por trás de cada dimensão.** [[automated-essay-scoring-critical-thinking-physics-2026|Firdausi et al. (2026)]] treinaram um classificador por dimensão do framework de [[critical-thinking|pensamento crítico]] FRISCO de Ennis sobre 106 redações de física de alunos do décimo primeiro ano na Indonésia (83 para treino, 23 para teste, com três professores avaliadores concordando entre kappa 0,78–0,84 em todas as dimensões). A concordância se concentrou na expressão e não no raciocínio: o kappa quadrático ponderado chegou a 0,763 para Clareza e 0,728 para Situação, mas apenas 0,374 para Foco, 0,332 para Razão e 0,227 para Inferência. O sinal ordinal foi fabricado em vez de observado. Redações sintéticas de nível 1 (construídas a partir de templates, cortadas para 20–40% do comprimento original, com palavras-chave removidas) mais paráfrase por LLM elevaram o Foco em +0,346 kappa a partir de uma linha de base de 0,028 — e uma configuração alcançou 0,652 de acurácia com kappa próxima de zero ou negativa —, de modo que a acurácia não é um critério de seleção utilizável na AES ordinal.
 

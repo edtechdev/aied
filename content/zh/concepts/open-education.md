@@ -1,7 +1,7 @@
 ---
 title: "开放教育"
 created: "2026-10-28T20:30:00-04:00"
-updated: "2026-11-18T03:10:30-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -13,10 +13,14 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/open-education
-source_updated: "2026-11-17T18:50:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
@@ -53,7 +57,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enha
 
 开放教育资源是在允许再利用、修订、改写与再分发的许可下发布的内容。这一领域其余的一切都处于这项许可、以及为其署名之义务的下游。[[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy（2026）]]展示了一个小项目里这项义务的样子：11 名参与者在线上工作两周，产出一个 6 页的网站、一个[[conversational-ai|聊天机器人]]、一本手册与 5 个视频教程，以 CC BY-NC-SA 发布；成品的资源包在透明性上得分很高，而在许可、可复现性、可适配性与可访问性上只得中等。名义上开放，使用上部分开放。
 
-许可文献之所以细密，是因为失败也细密。[[ryu-developing-ai-literacy-oer-2026|Ryu（2026）]]依据一个目的抽样的语料——16 篇核心论文、17 篇扩展论文与 36 条定向参考文献——为评审开放许可的 AI 素养材料构建了一套 7 原则评分标准。[[atenas-oer-digital-public-goods-2026|Atenas、Farrow、Caldwell、Costello 与 Havemann（2026）]]主张，治理的单位应当从资源移到承载资源的基建设施，因为一堆没有受维护平台支撑的单个文件构成的公地，是碎片化问题而不是公地。
+许可文献之所以细密，是因为失败也细密。[[ryu-developing-ai-literacy-oer-2026|Ryu（2026）]]依据一个目的抽样的语料——16 篇核心论文、17 篇扩展论文与 36 条定向参考文献——为评审开放许可的 AI 素养材料构建了一套 7 原则[[rubrics|评分标准]]。[[atenas-oer-digital-public-goods-2026|Atenas、Farrow、Caldwell、Costello 与 Havemann（2026）]]主张，治理的单位应当从资源移到承载资源的基建设施，因为一堆没有受维护平台支撑的单个文件构成的公地，是碎片化问题而不是公地。
 
 ## 生成成本崩塌与数字公共产品的转向
 

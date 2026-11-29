@@ -1,7 +1,7 @@
 ---
 title: 教学智能体
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T10:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -44,6 +48,7 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 
 教学智能体是学习系统内的一个互动式AI组件，通过对话、提问或提示让学习者参与，以支持其认知与[[metacognition|元认知]]过程。与被动的[[visualization|仪表盘]]或静态反馈不同，教学智能体采用有证据依据的辅导策略——例如在给出[[feedback|反馈]]之前先引出学习者的自我[[assessment|评估]]，或通过苏格拉底式对话来[[scaffolding|支架化]][[problem-solving|问题解决]]。这一总括概念如今涵盖从单个对话式[[intelligent-tutoring|智能导学系统]]，到一群角色专门化的[[agentic-ai|智能体]]——它们讲授、辅导、促进协作，甚至编排课程生成——全部扎根于数十年的智能导学系统[[research-methods-aied|研究]]。
 - **一个角色是调节而非解释的智能体。** Chen 等人（2026）构建了 SSRLAgent，用来诊断一个小组的共享调节状态并据此提示，并在两个条件中保持一个内容支持智能体不变（[[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen 等人，2026]]）。由于两组都有一个智能体与一个结构化平台，增益归属于调节提示中的[[adaptive-learning|适应性]]，而不是一个对话式智能体的在场。
+- **基于规则的提示可以在没有适应的情况下启动调节。** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts 等人（2026）]]测试了一个“绿野仙踪”式元认知智能体（MAI），其关键词规则对 14 组职前教师作提示。各组在其 58 次提示中的 55% 之后启动了调节，但共享的策略性适应仅在 9 例中出现。认知触发类提示有 82% 被判定为及时，而关于缺乏共享视角的提示有 52% 被判定为相关，并引发了防御性反应。
 
 ## 如何研究教学智能体
 
@@ -51,6 +56,8 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 **对话式智能体的设计与架构。** 一条反复出现的线索是智能体如何被组织，而不仅仅是驱动它们的是什么模型。[[conversational-ai-tutors-framework|对话式AI导学框架]]主张，久经验证的ITS [[ai-technologies|技术]]——[[knowledge-tracing|知识追踪]]、情感检测、[[student-modeling|学生建模]]——应当锚定生成式导学系统，保留诊断骨架，同时由[[generative-ai|生成式人工智能]]提供灵活的对话。多智能体设计把这一点推得更远：[[mooc-to-maic|MAIC]]用[[llm|大语言模型（LLM）]]驱动的、由教师、助教、同学与分析者智能体组成的课堂，取代[[online-teaching-and-learning|MOOC]]的"一段视频对N个学生"，从而大规模提供[[personalized-learning|个性化学习]]；而[[lecturaagents-multi-agent-teaching|LecturaAgents]]增加了一个[[embodied-learning|具身]]的ProfessorAgent，其TASA算法把可见的[[teacher-role|教学]]动作（书写、高亮）与学习者画像对齐。连亲子辅导也在[[paratutor-parent-child-tutoring|ParaTutor]]中成为一个双智能体问题，其中角色分离的支架让家长保持核心参与，而不被一个通用聊天机器人取代。同样的基于角色的逻辑出现在[[instructional-agents-multi-agent-course-gen|Instructional Agents]]中，由教学 faculty、设计者、助教与项目主席智能体跨ADDIE协作生成课程材料。
 
 角色型智能体的一种互补用法针对[[teacher-education|教师]]实践而非学生学习：[[educasim-cs1-instructional-practice|Mohne等人（2026）]]组合了教学性学生画像、以真实课程材料为基础的记忆，以及一个作为评委说话者的LLM，让新手教师演练一个小班教学环节——共254次可选场次，平均每次约16分钟，每场约 \$0.05–\$0.10。
+
+**一个编排者与专门化的子智能体，而非单个通用智能体。** [[kozachek-orchestrating-scaffolding-agents-2026|Kozachek 与 Janson（2026）]]把每一轮路由给负责某一种支架机制（概念性、程序性、策略性、元认知）的子智能体，跨会话保存学习者画像，并把回复锚定在经验证的课程材料上；在他们的演示中，预测学习者向概念图增添了多少内容的是交付顺序，而不仅是机制本身。这使角色分离与排序成为架构的一部分，而不只是提示措辞。
 
 **教学行为与解题行为。** 一项核心实证发现是：产出答案不等于学习支持。[[measuring-llm-tutors-teach-vs-solve|测量LLM导学系统是教学还是解题]]表明，辅导基准上的解题分数与教学分数仅弱相关（跨八个模型 r = 0.421），据此主张基准必须单独报告面向教学的判据——引导性问题、经过校准的提示、不泄露答案的支架。这与[[stanford-evidence-base-ai-k12-2026|辅导专用与通用AI]]的证据一致：经过教学设计的导学系统配以[[guardrails|护栏]]，能够缓解原始通用聊天机器人造成的考试成绩下滑与推理受抑，保留[[desirable-difficulties|合意困难]]与有效挣扎，而不是将其短路。然而，基准仍可能高估即便是带支架的导学系统在真实环境中的表现。[[rethinking-scaffolding-llm-tutors|重思LLM导学系统中的支架]]发现，真实的学生频繁绕开聊天机器人的教学框架——这是对智能体目标与学习者自身目标之间错配的理性回应——因此采纳度必须被评估，而不能被假定。
 
@@ -76,6 +83,12 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 - **一个部署中的探究循环陪伴体，它主动发起而不是等待。**在一项 710 名学生的中学 STEM 部署中，一个 AI 学习陪伴体把学习结构化为五个阶段——投入、假设、实验、分析与反思——按自己的节奏提供指导，并把每一项 LLM 生成的条目都留在教师批准之后（[[anagnostopoulou-ai-companion-stem-self-efficacy-2026|Anagnostopoulou 等，2026]]）。所有结果都是单一时点的自陈，因此这里记录的是设计，而非被证实的有效性。
 
 - Lan 与 Chen（2026）提出把教师撰写的智能体拆分为五个层——教学设计、互动、能力、编排与治理——让每一项教师决策与执行它的机制配对，并规定修订必须回到受影响的层：运行时不能授权对自己的纠正（[[lan-pedagogical-ai-agents-instructional-proxies-2026|Lan 与 Chen，2026]]）。
+
+[[he-metateacher-lite-efl-agents-2026|He 等人（2026）]]报告了一种领域感知的压缩与混合路由设计，把一个 EFL 智能体从 2150 MB 压缩到 420 MB，并测得 83.1% 的教学准确率，但其结果是系统指标，而非学习者结果。
+
+- **一个智能体语料库实际填补的是什么角色：** 在 25 项关于可持续发展教育中生成式智能体的研究中，共编码了 44 项角色分配——对话式辅导者 16 项、教学共同设计者 12 项、情境生成者 7 项——而“困境对话者”（系统就某一价值冲突维持审议）仅出现一次（[[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez 等人（2026）]]）。
+
+- **教学与技术创新的主题体量大，但归因薄弱。** 一项对 99 条 LLM 创造力与知识生成记录的概览性综述，把其中 **23** 条归于教学与技术创新。它涵盖[[pedagogical-agent|教学智能体]]、[[virtual-and-augmented-reality|虚拟现实与增强现实]]环境、[[simulation|模拟平台]]与 AI 驱动的教学设计（[[koirala-llm-creativity-knowledge-scoping-2026|Koirala 等人（2026）]]）。其告诫直接关系到评估实践：一个模拟或 VR 组件本身并不证明 LLM 的贡献，这一主题必须与学习者层面的结果分开解读。该计数描述的也是发表体量而非证据强度，因为该综述未做批判性评估。
 
 ## 实践指引
 

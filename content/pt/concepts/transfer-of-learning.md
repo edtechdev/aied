@@ -1,7 +1,7 @@
 ---
 title: "Transferência da aprendizagem"
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-11-08T12:38:41-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,10 +9,14 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -31,12 +35,12 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 
 ## Questões para considerar
 
-- Aqui está um padrão impressionante que a página documenta: os estudantes frequentemente mostram ganhos imediatos em tarefas assistidas por IA, mas esses ganhos podem desaparecer — ou até se inverter — quando a IA é removida. Antes de ler as explicações, por que você acha que uma ferramenta que claramente ajuda no momento poderia acabar deixando os estudantes em situação pior sem ela?
+- Aqui está um padrão impressionante: os estudantes frequentemente mostram ganhos imediatos em tarefas assistidas por IA, mas esses ganhos podem desaparecer — ou até se inverter — quando a IA é removida. Antes de ler as explicações, por que você acha que uma ferramenta que claramente ajuda no momento poderia acabar deixando os estudantes em situação pior sem ela?
 - Lembre de algo que você aprendeu a fazer com um tutor, uma calculadora ou um assistente e depois teve de fazer sozinho. A competência se transferiu, ou você se sentiu dependente do auxílio? O que era diferente nas experiências que se transferiram bem em comparação com as que não se transferiram?
 - Uma intuição comum é que "prática é prática" — que fazer uma tarefa com ajuda constrói a mesma competência que fazê-la sozinho. Onde essa intuição pode enganar, especialmente quando a ajuda é uma IA que completa o raciocínio por você, em vez de guiá-lo por ele?
-- A página traça uma distinção entre "efeitos com" uma tecnologia e "efeitos de" ela — performar melhor enquanto se usa a ferramenta versus se tornar mais capaz sem ela. Se você é instrutor, desenhista ou estudante, qual desses é seu objetivo real, e como você saberia que o alcançou?
+- A distinção é entre "efeitos com" uma tecnologia e "efeitos de" ela: performar melhor enquanto se usa a ferramenta versus se tornar mais capaz sem ela. Se você é instrutor, desenhista ou estudante, qual desses é seu objetivo real, e como você saberia que o alcançou?
 - A evidência sugere que quanto trabalho cognitivo você delega importa: descarregar tarefas de superfície como gramática prejudicou menos a transferência do que descarregar raciocínio e estrutura profundos. Pense na última vez que você usou IA em uma tarefa. Qual "camada" você delegou, e o que sua escolha prevê sobre o que você reteria?
-- A página propõe condições que poderiam apoiar a transferência positiva — [[guardrails|salvaguardas]] [[pedagogy|pedagógicas]], desvanecimento do apoio, calibração à prontidão de quem aprende. Se você estivesse desenhando (ou fosse o usuário de) uma ferramenta de aprendizagem com IA, o que você exigiria para que os ganhos enquanto a usa se tornassem capacidade durável sem ela?
+- Várias condições poderiam apoiar a transferência positiva: [[guardrails|salvaguardas]] [[pedagogy|pedagógicas]], desvanecimento do apoio, calibração à prontidão de quem aprende. Se você estivesse desenhando (ou fosse o usuário de) uma ferramenta de aprendizagem com IA, o que você exigiria para que os ganhos enquanto a usa se tornassem capacidade durável sem ela?
 
 ## Introdução
 
@@ -79,6 +83,8 @@ Uma sala de aula protegida também pode ensinar o hábito errado: [[shi-genai-ex
 
 Uma instância complementar, ainda que confundida, vem da [[physics-education|física]]: o redesenho da Universidade Ruhr Bochum de uma disciplina introdutória de física nuclear e de partículas ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al., 2026]]) fez estudantes completarem com sucesso problemas de pesquisa colaborativos e ricos em recursos com assistência de IA, mas esses mesmos estudantes tiveram média 20,6/80 em uma prova escrita convencional sem ajuda, com várias tentativas sérias incapazes de completar cálculos-padrão. Os autores leem isso como evidência de que o desempenho assistido não se transfere automaticamente ao desempenho não solicitado, e seu remédio é o desenho deliberado: tornar a prova escrita o único determinante da nota, liberar os problemas de tutoria com antecedência para que o tempo de aula se torne discussão preparada, e acrescentar preparação de pré-requisitos, exemplos resolvidos e consolidação em torno do trabalho exploratório em que a IA é permitida.
 
+Sua imagem espelhada é a [[deskilling|perda de habilidades]], em que uma capacidade nunca se forma ou desaparece por falta de uso.
+
 ## Condições que apoiam a transferência positiva
 
 A evidência limitada sugere que a transferência é possível quando:
@@ -94,8 +100,6 @@ A evidência limitada sugere que a transferência é possível quando:
 
 Isso se alinha à pesquisa sobre [[intelligent-tutoring|tutoria por IA]] que mostra que ferramentas específicas de tutoria com salvaguardas pedagógicas superam [[conversational-ai|chatbots]] de uso geral, e aos princípios de [[scaffolding|andaimes]] sobre desvanecer o apoio à medida que a competência cresce.
 
-### Perguntas sem resposta
-
 1. **Escala de tempo:** A transferência melhora ao longo de semanas/meses de uso, ou a dependência se aprofunda?
 2. **Diferenças de domínio:** A transferência é melhor em domínios bem estruturados (matemática) vs. domínios mal estruturados (escrita)?
 3. **Diferenças individuais:** Estudantes com muito [[prior-knowledge|conhecimento prévio]] sofrem menos perda de transferência que novatos?
@@ -103,13 +107,11 @@ Isso se alinha à pesquisa sobre [[intelligent-tutoring|tutoria por IA]] que mos
 
 A questão da escala temporal agora tem uma formalização. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nomeia de *washout* cognitivo o intervalo posterior à retirada do apoio e lhe dá quatro desfechos candidatos: rebote elástico, platô parcial, andaime latente e sobre-recuperação. A reversibilidade, argumenta o artigo, é o que determina a gravidade, e ele propõe um protocolo pré-registrável de três braços e vinte e duas semanas para medi-la. Os estudos acima testaram a transferência horas depois de a assistência terminar, de modo que as semanas seguintes são a parte da primeira pergunta em aberto desta página que permanece genuinamente sem medição.
 
-### Conexões com conceitos relacionados
-
-A transferência da aprendizagem se conecta à [[metacognition|metacognição]] (automonitoramento da compreensão), à Teoria da Carga Cognitiva (carga germânica vs. externa), às [[desirable-difficulties|dificuldades desejáveis]] (luta produtiva), aos [[scaffolding|andaimes]] (apoio que desvanece), à [[cognitive-offloading|dependência excessiva]] (dependência da ferramenta) e à [[sociocultural-learning|aprendizagem sociocultural]] (a IA de uso geral opera fora da ZPD ao completar o trabalho pelos estudantes). Ela é a ponte entre o desempenho assistido e a aprendizagem genuína — a distinção entre [[stanford-evidence-base-ai-k12-2026|base de evidência da Stanford]] e a questão central para a eficácia da [[intelligent-tutoring|tutoria por IA]].
+A transferência da aprendizagem se conecta à [[metacognition|metacognição]] (automonitoramento da compreensão), à Teoria da Carga Cognitiva (carga germânica vs. externa), às [[desirable-difficulties|dificuldades desejáveis]] (luta produtiva), aos [[scaffolding|andaimes]] (apoio que desvanece), à [[cognitive-offloading|dependência excessiva]] (dependência da ferramenta) e à [[sociocultural-learning|aprendizagem sociocultural]] (a IA de uso geral opera fora da ZPD ao completar o trabalho pelos estudantes). Ela é a ponte entre o desempenho assistido e a aprendizagem genuína — a distinção entre [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] e a questão central para a eficácia da [[intelligent-tutoring|tutoria por IA]].
 
 ## Ideias equivocadas comuns
 
-**"Ganhos em tarefas assistidas por IA demonstram aprendizagem transferível."** O padrão oposto é o que o corpus encontra: **todos os cinco estudos** da síntese apresentada aqui mostram **transferência negativa ou nula** quando a IA de uso geral é a intervenção — estudantes do ensino médio com notas de prática mais altas pontuando **cerca de 17% pior** em provas finais sem consulta, e um estudo de escrita de redações em que **83% não conseguiram recordar as próprias citações**. O desempenho assistido imediato é a medida menos transferível disponível.
+**"Ganhos em tarefas assistidas por IA demonstram aprendizagem transferível."** O padrão oposto é o que a evidência encontra: **todos os cinco estudos** da síntese apresentada aqui mostram **transferência negativa ou nula** quando a IA de uso geral é a intervenção — estudantes do ensino médio com notas de prática mais altas pontuando **cerca de 17% pior** em provas finais sem consulta, e um estudo de escrita de redações em que **83% não conseguiram recordar as próprias citações**. O desempenho assistido imediato é a medida menos transferível disponível.
 
 **"Se um estudante consegue fazer com a IA, ele consegue fazer."** Essa é a definição da falha, e não da sua ausência. A transferência exige que a capacidade sobreviva à remoção do apoio, e os estudos que testam a remoção encontram que a capacidade estava na ferramenta. Um aprendiz que consegue produzir um artefato enquanto o raciocínio é executado em outro lugar foi treinado em uma habilidade diferente: operar a ferramenta.
 

@@ -1,7 +1,7 @@
 ---
 title: 数学教育
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [generative-ai, intelligent-tutoring]
@@ -11,10 +11,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [teacher-dev]
 translation_of: concepts/math-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -47,11 +51,13 @@ connected_articles: [ledezma-geometry-task-design-genai-preservice-2026, llm-mat
 
 **人工智能数学辅导与支架** 是最大的聚类，有四篇文章考察人工智能导师如何支持或破坏数学学习。**[[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]** 表明，加入情感觉察 —— 从文本与面部表情检测学生情绪 —— 在数学辅导中产生 +23 点胜率优势，连接到 [[affective-computing|情感计算]] 与 [[affective-tutoring|情感辅导]]。**[[zhang-tutormoments-2026|TutorMoments]]** 评估了来自 2–7 年级数学辅导的 462 份教师标注记录，发现前沿模型默认倾向于过度有帮助，很少在即使学生已准备好时仍推动严谨性 —— 直接挑战了人工智能的有帮助与 [[scaffolding|脚手架]] 原则之间的对齐。**[[lak2026-hint-button-unproductive-use|An et al.]]** 分析了 *Decimal Point* ITS 三个学期中的 999 名学生，发现过早的提示请求与浮光掠影的提示阅读一贯预测 [[learning-gains|学习增益]] 的减少，即便在控制 [[prior-knowledge|先备知识]] 之后 —— 这一发现连接到 [[help-seeking|求助行为（Help-Seeking）]] 与 [[learning-analytics|学习分析]]。
 
+在一项已注册的[[rct|RCT]]中，来自中国四川 105 所农村小学四至六年级的 8,647 名学生里，AI 驱动的[[adaptive-learning|自适应]] CAL 相对匹配的非自适应程序或不使用 CAL 的情形，都未产生数学成就增益（[[ma-ai-cal-rct-rural-china-2026|Ma 等人（2026）]]）。数学成就以对照组为基准做了 z 标准化，而这个零结果在题目难度与家庭财富上都成立。
+
 **任务设计，而不只是辅导。** Ledezma 等（2026）分析了来自 13 名职前小学教师的 158 个编码文本单元，发现由 GenAI 设计的几何任务追求高认知需求，却写出了封闭的指令，其中一条还嵌入了错误的比例尺（4 m 画成 8 cm，却标为 1 m = 4 cm）（[[ledezma-geometry-task-design-genai-preservice-2026|Ledezma 等，2026]]）。
 
 **知觉记法本身就是任务设计的一个变量：**[[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|Zhang 等（2026）]]发现，运算顺序题目上的视觉提示设计会分成支架与生产性困难两类。他们为 688 名六年级学生的 19,952 个数据点拟合随提示条件而变的 BKT 模型，发现间距一致配中性颜色（CSNC）是一个稳定的支架——也是后测中唯一超过无提示参照条件的条件（B = 0.33，p = .011）。间距中性配不一致颜色（NSIC）则产生最低的猜测率（0.190）、最高的学习率（0.0379）和最低的遗忘率（0.0054）。
 
-**问题提出的增益是表层上的。** 57 名职前数学教师在接触 Gemini 之前与之后分别提出分数除法问题，量表得分从 5.95 升至 6.65（满分 8）。增益落在情境与语言上，而题目类型与可解性已无提升空间，引用分数除法某一含义的比例从 1.00 的下限升至 1.37（[[incikabi-fraction-division-problem-posing-genai-2026|Incikabi，2026]]）。
+**问题提出的增益是表层上的。** 57 名职前数学教师在接触 Gemini 之前与之后分别提出分数除法问题，[[rubrics|量表]]得分从 5.95 升至 6.65（满分 8）。增益落在情境与语言上，而题目类型与可解性已无提升空间，引用分数除法某一含义的比例从 1.00 的下限升至 1.37（[[incikabi-fraction-division-problem-posing-genai-2026|Incikabi，2026]]）。
 
 **满意度的代价。** 把一位大模型导师沿着 [[productive-failure|生产性失败]] 计划引导、而不是让它直接作答，提高了策略保真度，并在一项 17 名学生的高中研究里产生了每次会话 2.6 次解答尝试，然而学生把这位生产性失败的导师评为比基线更没帮助（[[puech-pedagogical-steering-llm-productive-failure-2025|Puech 等人（2025）]]）。
 
@@ -106,6 +112,7 @@ connected_articles: [ledezma-geometry-task-design-genai-preservice-2026, llm-mat
 - **警惕人工智能评分中表层格式的脆弱性。** [[representation-robustness-llm-math-problem-solving|表示敏感性]] 意味着等价的问题可以翻转人工智能的答案 —— 这是对基于人工智能的数学评估的效度风险；对高利害评分偏好 [[human-in-the-loop-ai|人工复核]]。
 - **用人工智能降低个性化练习的门槛。** [[ai-powered-personalized-learning-elementary-fractions-2026|自适应平台]] 改善了有数学学习困难学生的分数理解；有选择地为需要差异化支持的学习者部署人工智能自适应工具。
 - **让教师掌控人工智能生成的教学材料。** [[teacher-control-ai-generation-math-visuals|教师对人工智能视觉的控制]] 支持一个平衡人工智能效率与教学正确性的框架。
+- **按调节与需要来选择建模任务。**[[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya 与 Yildiz Durak（2026）]]的三轮 Delphi 专家小组对 18 项由 ChatGPT-4o 中介的数学建模活动作了分类，按建模能力、四项社会共享调节特征与它所服务的集体心理需要为每一项标注。要按它们所喂养的调节特征与需要来挑选，而不是按输出看起来多亮眼；这些活动按功能聚在情境通达、模型建构与评估上。
 
 ## 常见误解
 

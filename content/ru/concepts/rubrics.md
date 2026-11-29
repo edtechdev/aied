@@ -11,12 +11,16 @@ confidence: high
 connected_concepts: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, summative-assessment, peer-assessment, self-assessment, evaluative-judgment, feedback, feedback-literacy, process-oriented-assessment, educational-measurement, human-in-the-loop-ai, prompt-engineering, scaffolding, academic-integrity, equity-in-ai-education, cognitive-offloading, curriculum-design, metacognition, teacher-ai-competency, ai-literacy]
 connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026]
 created: "2026-11-28T19:35:00-05:00"
-updated: "2026-11-28T19:35:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 translation_of: concepts/rubrics
-source_updated: "2026-11-27T06:12:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
@@ -47,6 +51,8 @@ ai_assist:
 
 Посылка, которую рубрика, оценивающая продукт, тихо предполагает, состоит в том, что артефакт несёт свидетельство о создавшем его человеке. [[rubrics-genai-process-based-assessment-2026|Овьедо и Диас (2026)]] утверждают, что [[generative-ai|генеративный ИИ]] ломает именно эту посылку: поскольку модель может без посторонней помощи произвести гладкий, хорошо структурированный результат, оценка, привязанная к результату, больше не отличает компетентность студента от вклада модели. Их ответ — сместить объект оценивания с продукта на процесс, прочитав модель 3P Биггса так, чтобы фаза процесса — прежде наименее измеряемая — стала главным, что рубрика должна улавливать. Отсюда следуют три измерения: человеческая агентность и критический надзор, диалогический [[scaffolding|скаффолдинг]], связанный с [[prompt-engineering|инженерией запросов]], и когнитивный суверенитет, основанный на [[academic-integrity|честности]] и прозрачности.
 
+[[guo-sophistication-without-clarity-genai-delegation-2026|Гуо и коллеги (2026)]] локализуют потерю в одном критерии: за два семестра, без всякого участия ИИ, письменная речь их студентов прибавила 14,9 балла удобочитаемости по шкале Флеша, тогда как ответы модели в режиме zero-shot на те же задания, уравненные по длине, набрали на 22,9 балла меньше студенческих текстов. Ячейка рубрики, поощряющая изощрённую лексику, тем самым оплачивает то, что неотредактированное делегирование даёт бесплатно, и наказывает ясность, которую выстраивал курс, — из-за чего этот критерий становится переключателем делегирования, а не сигналом качества.
+
 Этот довод повторялся с вариациями по всей исследовательской литературе. [[human-ai-collaboration-design-education-rubric-2026|The Merit Report]] расширяет [[tpack|TPACK]] четвёртой компетенцией — знанием о валидации ИИ, — на том основании, что процессно-ориентированная рубрика хороша ровно настолько, насколько преподаватель способен судить вероятностный результат. [[lasekan-making-learning-visible-genai-assessment-2026|Ласекан (2026)]] и [[sharma-judgment-visible-genai-assessment-2026|Шарма (2026)]] оба делают видимость суждения проектной проблемой: рубрика должна делать след рассуждения читаемым, а не только итоговое утверждение. Общая нить в том, что рубрика больше не только подсобный инструмент оценивания, но спецификация того, что считается собственной работой студента.
 
 ## Проектирование рубрик для работы, видимой ИИ
@@ -64,6 +70,8 @@ ai_assist:
 Цифры надёжности в этой литературе условны, и условие — рубрика. [[olvet-genai-scoring-open-ended-medical-2026|Олвет и коллеги (2026)]] провели три итерации инженерии рубрики в двух медицинских школах и достигли взвешенной каппы до 0,94 по трём из четырёх вопросов, тогда как единственный холистический пункт остался на умеренном согласии — результат, точно ложащийся на различение аналитического и холистического. [[pecuchova-automated-grading-open-ended-genai-2026|Печухова, Бенко и Дрлик (2025)]] прогнали одиннадцать моделей на 1 885 открытых ответах по программной инженерии и обнаружили почти идеальное согласие только у сильнейшей модели, причём модели, опирающиеся на эталон, штрафовали верные, но отклоняющиеся ответы. [[auto-marking-short-answer-science-2026|Морли и коллеги (2026)]] обнаружили, что модели с учётом рубрики, цепочкой рассуждений и доменным расширением показали лучшие результаты в автоматической проверке коротких ответов, предостерегая при этом против неопосредованного применения в ситуациях с высокими ставками. Во всех этих исследованиях картина согласована: калибрует рубрика, а не модель, поэтому [[human-in-the-loop-ai|человеческий надзор]] снова и снова появляется как проектное требование, а не как временная гарантия. [[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Юкевич и коллеги (2026)]] приходят к тому же выводу со стороны оценивания: модели совпадают с людьми-оценщиками на закрытых и коротких ответах, но не на сложных, открытых, субъективных задачах. [[ai-generated-feedback-higher-ed|Грион и коллеги (2026)]] обнаружили, что LLM, получившая совместно построенную рубрику и образец, не уступала экспертной обратной связи, причём калибровку выполняла рубрика.
 
 [[yasar-llms-iterative-pedagogical-design-2026|Итеративное совместное уточнение рубрики]] с GPT-4 подняло согласие LLM и человека на 80 проектных постерах с 54,75% до 81,25%, трактуя рубрику как пересматриваемый интерфейс между педагогическим замыслом и машинным выводом, а не как фиксированный инструмент.
+
+Потолок задаёт сама дробность рубрики: на 39 500 эссе и 144 рубриках точное согласование составляло 89% для двухдиапазонных рубрик, падало до 46% для пятидиапазонных и возвращалось к 83% там, где модель была уверена ([[kainth-classification-vs-generative-ai-grading-2026|Кайнт (2026)]]). Мелкозернистые рубрики, таким образом, — это граница того, что модель способна оценить точно, поэтому дополнительные уровни покупают различение, которым может пользоваться человек-оценщик, а не согласие, которое способна воспроизвести машина.
 
 ## Образцы работ, якорные работы и нормирование
 

@@ -8,10 +8,14 @@ technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, feedback, formative-assessment]
 confidence: high
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-11-26T04:52:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -23,6 +27,7 @@ ai_assist:
 connected_concepts: [pedagogical-patterns, formative-assessment, automated-assessment, feedback, ai-literacy, cognitive-offloading, bias-mitigation, automated-essay-scoring, assessment-validity, writing-education, higher-ed, teacher-role, feedback-literacy, ai-sycophancy, trust-calibration]
 connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026]
 connected_resources: [my-essay-feedback]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -120,6 +125,12 @@ Ubora wa maoni ya AI unajumuisha vipimo vingi vilivyonaswa katika hifadhi ya maa
 - **Muundo ulibeba faida, si mfano.** Awamu nne — uchochezi, uchunguzi, uundaji upya, ujumuishaji — zilizalisha faida ya pointi 5.64 za fikra makini juu ya maoni ya mkufunzi katika kozi ya sayansi ya data ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
 
 Usanifu unaweza kuwa muhimu zaidi kuliko uandishi. [[yap-liu-ai-hybrid-feedback-performance-2026|Yap na Liu (2026)]] waliwaacha waelimishaji waandike maoni ya msingi wa kanuni kutoka vigezo, ramani za vipengele na bendi za utendaji, kisha wakatumia mfano tu kuipanua kwa maoni ya mbele. Wanafunzi walipima mseto huo bila tofauti na maoni yaliyozalishwa kikamilifu na AI kwa ujumla, lakini waotendaji wa kati walipendelea toleo la AI pekee na waotendaji hodari walipima mseto kuwa juu zaidi.
+
+Uwajibikaji ni kipimo tofauti: maoni ambayo hakuna mwalimu anayeweza kuyaeleza au kuyatetea yanaonyesha upungufu wa kielimu, bila kujali usahihi wake (Zagami, 2026). Mchakato wa maoni unaoweza kutetewa kwa hivyo unahitaji mtu aliyeitwa kwa jina anayeweza kuthibitisha hukumu hiyo, si mfano uliouzalisha tu ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
+
+Kiasi cha marekebisho si kigezo cha ubora. Katika jaribio la wiki kumi na mbili na wanafunzi 329, maoni mseto ya AI yalizalisha marekebisho mengi zaidi kwa 27.5%, dhidi ya 21.1% kwa maoni ya maelekezo na 12.1% kwa maoni ya metakognishoni, huku muda wa kufanya kazi, ujasiri na ubora wa kazi iliyorekebishwa havikutofautiana kwa kiasi kikubwa kati ya masharti ([[alsaiari-directive-metacognitive-feedback-types-2026|Alsaiari et al., 2026]]).
+
+Matumizi ya maoni yanaweza kwenda kinyume na ubora badala ya kwenda nao. Katika jukwaa la learnersourcing, msaidizi wa GPT-4o mini alizalisha maoni ya wenzao yaliyo sahihi zaidi na yenye muundo mzuri katika matukio 7670, lakini 9% tu (690) yalirekebishwa, na matukio yaliyopuuzwa yalipata alama za juu zaidi katika usahihi huku umahususi hafifu na sauti isiyo chanya sana zikivuta marekebisho ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]]).
 
 ## Muunganisho na dhana pana
 

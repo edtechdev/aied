@@ -1,7 +1,7 @@
 ---
 title: Realidade virtual e aumentada
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -9,10 +9,14 @@ ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -63,7 +67,7 @@ Suas lacunas definem a fronteira atual do padrão. A avaliação foi métricas o
 
 A tentativa mais clara até hoje dessa mensuração que falta vem de um [[arts-and-media-education|estúdio de desenho]] vocacional, e não de um contexto clínico. Em um curso de desenho de interiores de 12 semanas, um ambiente de RV (headsets mais uma ferramenta de modelagem 3D) com um assistente apoiado por LLM renderizado como um humano digital foi comparado à instrução [[project-based-learning|baseada em projetos]] convencional, com o assistente recebendo um papel distinto por fase — recomendação de recursos e decomposição de tarefas, questionamento em camadas com mapas de conhecimento, efeitos de desenho simulados e detecção de falhas, e depois registro do discurso para o professor ([[ai-ive-pbl-vocational-design-creativity-2026|Jin et al., 2026]]). Ao longo de 63 respostas válidas, a condição imersiva-mais-agente produziu capacidade de desenho significativamente mais alta (η²p = .138) e capacidade criativa (η²p = .111), [[student-engagement|engajamento]] cognitivo (d = 0,90) e comportamental (d = 0,75), e motivação (d = 0,74) e satisfação (d = 0,69) — com a [[cognitive-offloading|carga cognitiva]] relatada *mais baixa*, e não mais alta (d = −0,52), o que os autores creditam ao assistente cortar o esforço de busca e de integração transdisciplinar. Dois limites impedem que isso resolva a questão: a novidade ideativa e o engajamento [[affective-computing|afetivo]] não se moveram, e todo resultado é [[self-report-measures|autorrelato]], sem avaliações de artefato nem registros de headset.
 
-O contraste com uma implantação comparável em [[design-education|educação em desenho]] é instrutivo. Um estúdio de arquitetura que usava um pipeline de [[generative-ai|GenAI]] mais XR multiusuário encontrou confiança de [[self-efficacy|autoeficácia]] em desenho *em declínio* para as equipes que o usaram, e nenhuma vantagem nas avaliações de painel cegas. A diferença entre as duas é menos o hardware do que a orquestração: o estudo vocacional fixou a estrutura de fases, o papel do assistente em cada fase e a rubrica de avaliação antes da intervenção, e mensurou a capacidade produtiva separadamente da novidade ideativa.
+O contraste com uma implantação comparável em [[design-education|educação em desenho]] é instrutivo. Um estúdio de arquitetura que usava um pipeline de [[generative-ai|GenAI]] mais XR multiusuário encontrou confiança de [[self-efficacy|autoeficácia]] em desenho *em declínio* para as equipes que o usaram, e nenhuma vantagem nas avaliações de painel cegas. A diferença entre as duas é menos o hardware do que a orquestração: o estudo vocacional fixou a estrutura de fases, o papel do assistente em cada fase e a [[rubrics|rubrica]] de avaliação antes da intervenção, e mensurou a capacidade produtiva separadamente da novidade ideativa.
 
 A versão voltada ao instrutor do mesmo padrão é mais jovem e mais frágil. [[luminote-llm-vr-stage-lighting-education-2026|Liang et al. (2026)]] permitiram que um instrutor de iluminação de palco expressasse sua intenção em uma cena de RV com um ponteiro laser como âncora espacial, e fizeram uma [[llm|LLM]] transformá-la em anotações espaciais revisáveis pelo instrutor, demonstrações de iluminação executáveis e explicações de jargão sob demanda. Ao longo de 55 prompts e 531 ações geradas, a assistência foi mais forte em metas expressivas e subespecificadas (212 de 245 ações de efeito visual aplicadas, 86,5%) e mais fraca em solicitações no nível dos equipamentos, onde 26 das 28 ações rejeitadas remontavam a referências direcionais como \"luz da esquerda\" que o modelo resolvia para o equipamento errado — a fundamentação no quadro de referência espacial da cena, e não a executabilidade, era a restrição vinculante. Os instrutores usavam as sugestões como um [[human-in-the-loop-ai|processo de refinamento controlável]], e não como uma resposta: 127 das 147 ações rejeitadas ou modificadas (86,4%) foram seguidas por um novo prompt, e apenas uma por ajuste manual. O resultado mais cauteloso do estudo é representacional — anotações que externalizavam o raciocínio especializado não se alinhavam de forma confiável com o que os novatos entendiam, então a instrução imersiva com IA carrega tanto o problema de fundamentação dos casos de tutoria acima quanto um segundo, o de que a competência do instrutor e a compreensão de quem aprende não são o mesmo alvo.
 

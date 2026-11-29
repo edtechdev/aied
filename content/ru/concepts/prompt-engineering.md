@@ -11,10 +11,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-28T13:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -25,6 +29,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, vibe-coding, guardrails, scaffolding, ai-literacy, agentic-ai, metacognition, curriculum-design, cognitive-offloading, writing-education, k-12, generative-ai, learning-design, cs-education, higher-ed, ai-technologies]
 connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026]
+updated: "2026-11-29T14:00:44-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -83,6 +88,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - **Промптинг как проектирование оценивания.** [[ecd-prompts-automated-essay-scoring-2026|Xiong et al. (2026)]] отображают модели ученика, свидетельств и задания из Evidence-Centered Design на части промпта для оценивания, выводя пять принципов — интенциональность, трассируемость, подотчётность, итеративность и справедливость; их промпты, построенные на ECD, оценивали повествовательные сочинения точнее, чем базовые варианты zero-shot, few-shot и chain-of-thought.
 - **Идентичность модели, а не формулировка промпта, определяет согласие кодирования LLM и человека.** В контролируемой декомпозиции [[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith et al. (2026)]] тип промпта был незначим (F = 1.77, p = 0.136, частная η² = .03), тогда как фактор модели нёс частную η² = .19. Добавление определений или подробных инструкций ухудшало обнаружение перечисления, даже снижая ошибки в суждениях о верном определении, а цена не отслеживала качество: Gemini 2.5 Pro стоил \$178,13, но уступал GPT-4.1 Full за \$56,77.
 - **Вставляйте название теории, а не её полные тексты.** [[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] показывают, что промптинг с названной теорией превзошёл подачу статей по полезности (4.40 против 3.20) и конкретности (3.80 против 2.40), тогда как полные тексты выиграли только теоретическое соответствие (4.60 против 3.60).
+- Четыре валидированных образца подняли компилируемость сгенерированных дистракторов для задач Parsons с 0,5787 до 0,6417 — относительный прирост 10,91%, — тогда как расхождение выросло для дистракторов на основе логики (с 30,4% до 34,2%), но не для дистракторов на основе методов (с 22,1% до 21,3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 ## Связи с более широкими концепциями
 

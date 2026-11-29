@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: "concepts/educational-development"
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_note: "*انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -159,6 +163,8 @@ connected_podcasts: [orchestrators-not-sages]
 **ماحول ترقی کی شکل بدلتا ہے، اُس کی ضرورت نہیں۔** طبی تعلیم میں ایک AI ریزیڈنسی فیکلٹی کی ترقی اور مشترکہ سیکھائی کو اضافی چیز کے بجائے میکانزم سمجھتی ہے ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]])۔ 86 ابتدائی بچپن کے ذرائع کا جائزہ معلم کی ترقی کو اپنے چار موضوعات میں سے ایک بتاتا ہے ([[early-childhood-ai-holistic-competencies-review-2026|وہ جائزہ]])۔ CTE کی تجدید فیکلٹی کی ترقی کی طرف اُس وقت بڑھتی ہے جب نصاب کی تبدیلی قابلیت کا خلا کھول دے ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]])۔ اور 146 اساتذہ میں، پیشہ ورانہ ترقی میں مشغولیت نے محرک اور ارادہ شدہ GenAI استعمال کے تعلق میں ثالثی کی ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]])۔
 
 کوہورٹ ماڈل کی ایک عملی مثال ایک جامعہ کی لائبریری سے آتی ہے۔ [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] نے سات فیکلٹی کو آٹھ ہفتوں کے پروگرام کے لیے وظیفے ادا کیے، جس میں چار ہفتے کی ہدایت، خودمختار منصوبے کی ترقی اور ہم مرتبہ فیڈبیک شامل تھے، Knowles کے بالغ سیکھائی کے اصولوں اور CLEAR پرامپٹ فریم ورک پر استوار۔ اضافے AI سے واقفیت میں معمولی اور OER واقفیت میں بڑے تھے، اور مصنفین وظیفے اور اُس یونین معاہدے کو، جس نے adjuncts کو ادائیگی ممکن بنائی، انتظام کے بجائے مداخلت کا حصہ سمجھتے ہیں۔
+
+معلم اُس پیشہ ورانہ ترقی کے گرد راستہ نکال لیتے ہیں جسے وہ اوزار کی تازہ کاری سمجھتے ہیں۔ معلمین، طلبہ اور تعلیمی ترقی کے ماہرین کے اُنہی انٹرویوز میں، جو AI تربیت مزاحمت کا باعث بنی وہ تکنیکی واک تھرو تھی۔ شرکاء نے جو قابلِ استعمال بتایا وہ اپنے مضمون اور اُن فیصلوں سے جڑی معاونت تھی جو وہ پہلے ہی کرتے ہیں، اور قبولیت کام کے بوجھ اور اُس تحقیقی انعامی ثقافت سے محدود تھی جو تدریس کی ترقی کو اختیاری سمجھتی ہے ([[krebs-educator-roles-higher-education-interviews-2026|Krebs وغیرہ, 2026]])۔ یہ قبولیت کے مسئلے کو مہارت کے خسارے سے ترغیب کے مسئلے میں بدل دیتا ہے، جسے ورکشاپ کا کوئی مواد ٹھیک نہیں کر سکتا۔
 
 ## عام غلط فہمیاں
 

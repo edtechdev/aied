@@ -1,7 +1,7 @@
 ---
 title: AIEd Değerlendirmesi
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [benchmark]
 translation_of: concepts/ai-ed-evaluation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -61,7 +65,7 @@ Alanın on yıllık kavisi kendi başına bir çerçevedir: [[xiong-ai-education
 
 - **Bir açıklamayı, iddia ettiği atıfa karşı denetleyin, akıcılığa karşı değil.** [[distilling-self-explaining-lm-learning-analytics-2026|Pan et al. (2026)]], bir modelin anlatımlarını aritmetik kapama, alıntılanan kovaryatlar, karar bağlılığı ve güvensiz tedavi oranına bağlar, zira akıcı metin, sinyali kesin olsun ya da gürültülü olsun eşit biçimde iyi biçimlenmiştir — anlatımların %98,8’i geçerken olumsuz kuyruk kırpılmıştır.
 - **İstek metni duyarlılığı, bir LLM not vericinin birinci dereceden bir özelliğidir.** [[llm-graders-computer-science-exams-2026|Habibullah et al. (2026)]], 570 öğrencinin [[cs-education|computer-vision]] sınavını 171 yapılandırma üzerinden ve 1.038 öğrencinin [[machine-learning|makine öğrenimi]] sınavını 162 yapılandırma üzerinden notlamıştır: kısa bir “katı not verici” ön açıklaması, 17 açık ağırlıklı modelden 14’ünü notlandırma bandının dışına itmiş, tekrar deney ise güvenliği yeniden üretmiş ama yönünü değil, nötr istek metinleriyle aşırı not veren yedi modeli iyileştirmiştir. Tek bir istek metninin doğruluğu, kullanılabilir bir not vericinin kanıtı değildir ve işaretli önyargı ortalama mutlak hata değerinin yanında yer almalıdır; havuzlanmış çift notlu örnekler üzerinde LoRA ince ayarı beş küçük modeli insan düzeyine getirmiş ve kişilik duyarlılığını neredeyse silmiştir.
-- **Derecelendirilebilir kanıt bir tasarım değişkenidir, görevin bir özelliği değildir.** [[durable-skills-measurement-ai-teammates-2026|Globerson et al. (2026)]], bir Yönetici LLM’nin rubriği elinde tutmasına ve konuşmayı değerlendirilen beceriye doğru yönlendirmesine izin vermiş; bu, proje yönetimi için derecelendirilebilir kanıtı %92,4’e, çatışma çözümü için %85’e yükseltmiş, katılımcılara beceriye dikkat etmelerini söylemek ise hiçbir şeyi değiştirmemiştir.
+- **Derecelendirilebilir kanıt bir tasarım değişkenidir, görevin bir özelliği değildir.** [[durable-skills-measurement-ai-teammates-2026|Globerson et al. (2026)]], bir Yönetici LLM’nin [[rubrics|rubriği]] elinde tutmasına ve konuşmayı değerlendirilen beceriye doğru yönlendirmesine izin vermiş; bu, proje yönetimi için derecelendirilebilir kanıtı %92,4’e, çatışma çözümü için %85’e yükseltmiş, katılımcılara beceriye dikkat etmelerini söylemek ise hiçbir şeyi değiştirmemiştir.
 
 ## AIEd değerlendirmesi neden zordur
 
@@ -93,7 +97,7 @@ Değerlendirilen sistemlerin hızı, ek bir kısıttır. [[ai-tutoring-micro-rct
 
 ## İlgili kavramlarla bağlantılar
 
-AIEd değerlendirmesi, yöntemlerin ve risklerin merkezinde yer alır. [[assessment-validity|Değerlendirme geçerliliği]], [[educational-measurement|eğitimde ölçme]] ve [[benchmark|karşılaştırma testi]] kavramlarını [[assessment|değerlendirme]] ve [[automated-assessment|otomatik değerlendirme]] içinde işlevsel kılar. İnsan gözetimi çağrısı [[human-in-the-loop-ai|i̇nsan-Denetiminde yapay zeka]] ve [[teacher-role|öğretmenlik]] ile bağlanır; güvenilirlik odaklanması ise [[hallucination-risk|halüsinasyon riski]], [[automated-assessment|Confidence Aware AI Assessment]] ve [[trust-calibration|güven kalibrasyonu]] ile bağlanır. Performansı değerlendirmek ile öğrenmeyi değerlendirmek arasındaki ayrım [[genai-performance-vs-learning|performance vs. learning]] ve [[student-modeling|öğrenen modellemesi]] ile bağlantılıdır; ve pedagojik ajanların değerlendirmesi [[intelligent-tutoring|akıllı özel öğretim]], [[llm-training-and-fine-tuning|LLM eğitimi]] ve [[pedagogical-safety|pedagojik]] ile bağlanır.
+AIEd değerlendirmesi, yöntemlerin ve risklerin merkezinde yer alır. [[assessment-validity|Değerlendirme geçerliliği]], [[educational-measurement|eğitimde ölçme]] ve [[benchmark|karşılaştırma testi]] kavramlarını [[assessment|değerlendirme]] ve [[automated-assessment|otomatik değerlendirme]] içinde işlevsel kılar. İnsan gözetimi çağrısı [[human-in-the-loop-ai|i̇nsan-Denetiminde yapay zeka]] ve [[teacher-role|öğretmenlik]] ile bağlanır; güvenilirlik odaklanması ise [[hallucination-risk|halüsinasyon riski]], [[automated-assessment|Confidence Aware AI Assessment]] ve [[trust-calibration|güven kalibrasyonu]] ile bağlanır. Performansı değerlendirmek ile öğrenmeyi değerlendirmek arasındaki ayrım [[genai-performance-vs-learning|performance vs. learning]] ve [[student-modeling|öğrenen modellemesi]] ile bağlantılıdır; ve pedagojik ajanların değerlendirmesi [[intelligent-tutoring|akıllı özel öğretim]], [[llm-training-and-fine-tuning|LLM eğitimi]] ve [[pedagogical-safety|pedagojik güvenlik]] ile bağlanır. Bu değerlendirmenin hangi düzeyde yürütüldüğü — öğrenen, kurs, kurum ya da politika — kendi başına bir karardır ve [[learning-environments-as-systems|öğrenme ortamları olarak sistemler]] konusunun kendisidir.
 
 ## Öğrenme kazanımlarının değerlendirilmesi
 

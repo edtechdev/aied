@@ -1,15 +1,19 @@
 ---
 title: "Análise de Perfil Latente"
 created: "2026-09-20T12:39:59-04:00"
-updated: "2026-11-08T12:02:41-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
 translation_of: concepts/latent-profile-analysis
-source_updated: "2026-11-04T16:51:25-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -47,7 +51,7 @@ A LPA assume que a amostra é extraída de uma mistura de subgrupos, cada um com
 
 O clustering ordinário ([[machine-learning|k-means]] e hierárquico) persegue a mesma intenção centrada na pessoa, mas particiona os casos por distância geométrica em vez de estimar um modelo de probabilidade. Recorra à LPA ou à LCA quando a questão diz respeito a subgrupos — se "o aprendiz" é uma ficção no nível de agregação da sua amostra, e se subgrupos diferem em forma, e não apenas em nível. Não recorra a ela quando você precisa de um efeito médio de tratamento: uma solução de cinco perfis dentro de um [[rct|ensaio randomizado]] de um tutor [[intelligent-tutoring|adaptativo]] previu diferenças de pós-teste (η² parcial = ,27), mas não encontrou interação condição × perfil (ps ≥ ,198).
 
-## Como o corpus a usa
+## Como a pesquisa a usa
 
 Três usos recorrem.
 
@@ -56,11 +60,11 @@ Três usos recorrem.
 - **Recuperar subgrupos que uma média esconde.** Acquah e colegas retiveram cinco perfis de consciência ética de Muito Alta Abrangente (26,1 por cento) a Baixa Consciência Ética (4,5 por cento, beneficência 2,06), uma dispersão que vai de pouco mais de um quarto da amostra a menos de um vigésimo. Chen e colegas descobriram que Céticos Resistentes relataram alta facilidade de uso percebida, mas intenção comportamental muito baixa — a demonstração mais clara do corpus de que o paradoxo facilidade-de-uso/intenção é invisível a um modelo de nível médio.
 - **Perfilar a calibração em vez do nível.** O estudo de letramento em IA de professores aplicou a LPA à concordância entre [[self-report-measures|autorrelato]] e medidas objetivas, produzindo seis perfis: superestimação, subestimação, alinhamento e um grupo baixo/baixo concentrado entre professores sem experiência prévia em [[ai-literacy|letramento em IA]]. Aqui, perfis descrevem um padrão entre instrumentos, não uma faixa de escore.
 
-Os perfis então servem como variável independente: a disciplina moldou o pertencimento entre professores pré-serviço (V de Cramér = 0,532, estudantes de STEM concentrados em Pioneiros da Tecnologia), e o pertencimento previu [[self-efficacy|autoeficácia]] posterior, burnout e [[anxiety-and-stress|ansiedade em IA]] em outras partes do corpus.
+Os perfis então servem como variável independente: a disciplina moldou o pertencimento entre professores pré-serviço (V de Cramér = 0,532, estudantes de STEM concentrados em Pioneiros da Tecnologia), e o pertencimento previu [[self-efficacy|autoeficácia]] posterior, burnout e [[anxiety-and-stress|ansiedade em IA]] em outras partes da literatura.
 
 ## Escolher o número de perfis
 
-Nenhuma estatística única seleciona a solução; o corpus trata a retenção como um juízo feito a partir de vários critérios juntos.
+Nenhuma estatística única seleciona a solução; a retenção é um juízo feito a partir de vários critérios juntos.
 
 - **Critérios de informação (BIC, AIC).** Menor costuma ser melhor, mas um declínio monotônico sinaliza um problema em vez de um vencedor. No estudo ucraniano de gestores, o BIC caiu monotonicamente ao longo da faixa de duas a seis classes sem um mínimo claro, e os autores chamam sua solução de seis classes de exploratória com base nessa evidência.
 - **Entropia.** Um resumo da certeza da classificação, mais próximo de 1 significando atribuição mais limpa. Chen e colegas relatam 0,985 para quatro perfis; Acquah e colegas relatam 0,816 para cinco perfis contra 0,929 para quatro, e eles próprios sugerem consolidar para um agrupamento mais estável.
@@ -85,7 +89,7 @@ Quatro precauções, cada uma afirmada nas páginas-fonte:
 
 ## Implicações para a IA na educação
 
-1. **Meça a heterogeneidade antes de recomendar uma intervenção.** Perfis neste corpus colocam repetidamente um quarto ou mais de uma amostra abaixo da média principal; projete para os perfis que existem, e não para a média.
+1. **Meça a heterogeneidade antes de recomendar uma intervenção.** Perfis colocam repetidamente um quarto ou mais de uma amostra abaixo da média principal; projete para os perfis que existem, e não para a média.
 2. **Prefira métodos centrados na pessoa quando o entregável é diferenciação.** Os estudos de professores pré-serviço e de gestores apresentam ambos essa mudança como sua contribuição metodológica, porque preditores médios não podem revelar as configurações que justificam apoio diferenciado.
 3. **Relate a evidência de retenção por completo.** Publique comparações de BIC/AIC, entropia, tamanhos de perfil e uma verificação de estabilidade, e diga com clareza quando uma contagem de classes é exploratória.
 4. **Trate perfis como diagnósticos, não rótulos.** Um perfil é um construto de pesquisa com uma fronteira estimada, de modo que uma ferramenta que atribui indivíduos a categorias nomeadas carrega a precaução de qualquer instrumento de [[educational-measurement|medição]] — e os [[differential-effects-across-learner-groups|efeitos diferenciais entre grupos de aprendizes]] merecem o escrutínio de qualquer análise de subgrupo.

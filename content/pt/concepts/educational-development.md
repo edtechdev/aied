@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Desenvolvimento educacional
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -155,7 +159,10 @@ Participação e substância podem se mover em direções opostas, e a razão é
 
 **O contexto muda a forma do desenvolvimento, não a necessidade dele.** Na educação médica, uma residência com IA trata o desenvolvimento docente e a coaprendizagem como mecanismo, e não como acréscimo ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). Uma revisão de 86 recursos de primeira infância identifica o desenvolvimento de educadores como um de seus quatro temas ([[early-childhood-ai-holistic-competencies-review-2026|a revisão]]). A renovação da educação profissional e tecnológica recorre ao desenvolvimento docente quando a mudança curricular expõe uma lacuna de capacidade ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). E entre 146 professores, o engajamento no desenvolvimento profissional mediou o vínculo entre motivação e intenção de uso de IA generativa ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
 
+Os educadores contornam o desenvolvimento profissional que leem como uma atualização de ferramenta. Nas mesmas entrevistas com educadores, estudantes e desenvolvedores docentes, a formação em IA que gerou resistência foi o tutorial técnico. O que os participantes descreveram como utilizável foi o apoio atrelado à própria disciplina e às decisões que eles já tomam, e a adoção ficou limitada pela carga de trabalho e por uma cultura de recompensa à pesquisa que trata o desenvolvimento do ensino como opcional ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Isso desloca o problema da adoção de um déficit de competências para um problema de incentivos, que nenhuma quantidade de conteúdo de oficina resolve.
+
 Um exemplo trabalhado do modelo de coorte vem de uma biblioteca universitária. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] pagaram bolsas a sete docentes por um programa de oito semanas que combinou quatro semanas de instrução, desenvolvimento de projeto independente e feedback entre pares, fundamentado nos princípios de aprendizagem de adultos de Knowles e no referencial de prompts CLEAR. Os ganhos foram modestos em familiaridade com IA e maiores em familiaridade com REA, e os autores tratam a bolsa e o acordo sindical que permitiu pagar os professores substitutos como parte da intervenção, e não como administração.
+
 ## Ideias equivocadas comuns
 
 **"Uma oficina de habilidades é a intervenção de que o desenvolvimento educacional precisa."** A prontidão é um problema de alinhamento sociotécnico, e não um déficit individual, razão pela qual uma "oficina de IA" isolada fica aquém da necessidade que ela endereça. Um programa que trabalhou a questão diretamente foi um **instituto de verão de seis semanas** que levou dez docentes de Educação, Ciências da Saúde, Negócios e outros programas por um trabalho de nível de identidade. Duração e coorte não são incidentais a esse desenho; são o que o distingue de um passeio por recursos.

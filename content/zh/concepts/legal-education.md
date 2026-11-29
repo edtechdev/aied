@@ -1,7 +1,7 @@
 ---
 title: "法律教育"
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,10 +15,14 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -62,7 +66,7 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 
 ## 政策证据显示了什么
 
-Gutowski 与 Hurley 用 0–5 分制量规从五个维度评估政策：**禁止性**、**许可性**、**教育整合**、**透明与问责**与**深度**。他们的普查发现，多数法学院采取了总体禁止的立场，常被解释为争取时间以研究这项技术，而几乎所有政策都保留了对个体教师的酌处空间。许可性与禁止性评分如预期呈负相关，而作者报告不存在单一公认的做法：政策从全面的治理到完全没有明文政策都有。
+Gutowski 与 Hurley 用 0–5 分制[[rubrics|量规]]从五个维度评估政策：**禁止性**、**许可性**、**教育整合**、**透明与问责**与**深度**。他们的普查发现，多数法学院采取了总体禁止的立场，常被解释为争取时间以研究这项技术，而几乎所有政策都保留了对个体教师的酌处空间。许可性与禁止性评分如预期呈负相关，而作者报告不存在单一公认的做法：政策从全面的治理到完全没有明文政策都有。
 
 他们还记录了该行业证据之单薄。ABA 2024 年 AI 与法律教育调查只收到 29 所法学院的回覆，约占 ABA 认可法学院总数的 15%，因此很难被视为有代表性；而 LexisNexis 对 800 名法学生的调查发现，仅 9% 报告当前在学业中使用生成式 AI，25% 计划采用。作者把报告使用率低部分解读为对规则不清晰的一种反应，因为清晰会降低违规的恐惧。
 

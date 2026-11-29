@@ -11,10 +11,14 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -25,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, automation-bias, guardrails, formative-assessment, automated-assessment, scaffolding, teacher-role, ai-literacy, intelligent-tutoring, feedback, student-experience, self-regulated-learning, metacognition, educational-development, generative-ai, agency, pedagogical-safety, trust-calibration, agentic-ai, cognitive-offloading, cognitive-surrender, student-support-and-success]
 connected_articles: [shi-human-ai-complementarity-safety-2026, zhai-science-literacy-generative-ai-coherence-2026, fonteles-embodied-learning-human-in-the-loop-multimodal-2026, lee-learner-question-types-ai-education-2026, ilieva-agentic-genai-higher-education-2026, ko-hughes-vsd-student-centered-its-2026, human-in-the-loop-ai-scoring-national-assessment-2026, ai-teammate-task-distribution-medical-training-2026, agentic-ai-education-scoping-review, becerra-aicofe-feedback-2026, calibrating-trustworthiness-llm-education-2026, code-gen, cong-confidence-asag-2026, chen-teacharena-language-agents-realistic-teaching-2026, llm-difficulty-calibration-programming-exams-2026, llms-do-not-grade-essays-like-humans-2026, kim-ai-andragogy-2026, scaffolding-systematic-reviews-2026, ai-assisted-instructor-supervised-grading-feedback, lopez-pernas-llm-appropriate-student-support-2026, breideband-community-builder-cobi-2026, cvengros-grading-handwritten-chemistry-ai-2026, falahat-chatgpt-grading-pharmacy-exams-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, ai-standardized-patient-scaffolding-medical-2026, tripartite-feedback-framework-ai-assessment-2026, adapted-stories-social-story-intervention-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, llm-grading-assistants-public-health-2026, when-students-prefer-ai-scoring-feedback-2026, student-query-demand-hybrid-ai-support-2026, in-the-loop-educational-ai-learning-sciences-2026, tuo-armada-multi-agent-debate-overreliance-2026, capodieci-humanities-hil-2026, teeni-control-ai-by-design-human-learning-2026]
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -103,6 +107,7 @@ Kim, Baek та Kwak (2026) розширюють HITL на [[video-education|зг
 - Розгорнутий людський нагляд може означати маршрутизацію погодження, а не судження якості: в гібридній системі запитів поле прийняття кодувало лише те, чи відрізнявся вирішувач від запитувача, і жодна міра не оцінювала якість відповіді [[student-query-demand-hybrid-ai-support-2026|Gupta та співавт. (2026)]].
 
 ## Де HITL проявляється в дослідженнях бази знань
+
 - **Автоматизоване оцінювання та оцінювання:** системи HITL поєднують генерацію/оцінювання за допомогою ШІ з людською валідацією в оцінюванні коротких відповідей ([[cong-confidence-asag-2026|Cong, 2026]]), оцінюванні самооб’яснень ([[llm-automated-assessment-student-self-explanations|Lekshmi-Narayanan, 2026]]) та [[automated-essay-scoring|оцінюванні есе]] ([[psyscore-essay-scoring-zpd-feedback|Xia, 2026]]). [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros та Kortemeyer]] втілюють це в оцінюванні високих ставок із рукописною загальною [[chemistry-education|хімією]]: оскільки надійність [[multimodal|мультимодальний ШІ]] LLM варіюється за форматом відповіді (текстуальні відповіді та відповіді з хімічними реакціями є надійними, тоді як малювання та графіки оцінюються гірше за випадкові), і хибні позитиви залишаються невиявленими студентами, вони перетворюють сирі бали ШІ на селективну політику прийняття/відкладення, використовуючи фільтри впевненості — пороги часткової залікової оцінки, поріг ризику на основі [[item-response-theory|IRT]] і виключення за типом задачі, — відкладаючи невизначені та графічні пункти людям, підхід, який автори пов’язують із [[regulation|регуляторними]] рамками, що визначають ШІ в [[assessment|освітньому оцінюванні]] як високоризикованого та мандатують документований людський нагляд.
 - **Системи зворотного зв’язку:** мандатують документований людський нагляд.
 - **Операційне оцінювання HITL у національному атестуванні (2026):** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi та співавт. (2026)]] втілюють HITL в інституційному масштабі на іспиті Acredita EB в Уругваї. Оскільки помилки оцінювача LLM систематично консервативні (заниження), робочий процес використовує логіку точки рішення, яка маршрутизує людське рецензування саме до тих кандидатів, чий результат здавання/нездавання залежить від розділу письма — позначені ШІ як такі, що здали, відповіді приймаються з впевненістю, тоді як позначені ШІ як такі, що не здали (15,3–16,5% випадків), перевіряються експертними оцінювачами, зменшуючи навантаження повного оцінювання на ≥50% із залишковим ризиком здачі через помилку ШІ лише 0,2–0,6%. Це HITL як стратегія розподілу ресурсів: люди вирішують точно там, де консервативне упередження ШІ інакше змінило б результати високих ставок.
@@ -135,6 +140,8 @@ Kim, Baek та Kwak (2026) розширюють HITL на [[video-education|зг
 - **Нагляд за порадами щодо впровадження ШІ.** Оскільки системи [[conversational-ai|розмовного ШІ]], якими консультуються скептичні користувачі, можуть бути схильні заохочувати впровадження, людський нагляд та незалежне оцінювання є необхідними. Аудит, що показує, що більшість фронтирних моделей перенаправляють скептичний персонал [[k-12]] до [[student-engagement|залученості]], підкреслює потребу в прозорих, аудітовних порадах ШІ, а не в некритичній опорі.
 
 Наскільки сильним є цей запобіжник, залежить від [[automation-bias|упередження автоматизації]]. Сама лише формальна можливість прийняти чи відхилити не ставить людину всередину виробництва судження, якщо вона покладається на вихід, а корпус не провів засліпленого порівняння, яке показало б, як часто це відбувається.
+
+[[liu-teachers-detect-ai-factual-errors-2026|Liu та співавт. (2026)]] виміряли цю перевірку в 303 учителів початкової школи, які переглядали дванадцять відповідей ШІ із вкладеними помилками: 49,2 % не позначили жодної, а розклад чутливості виявлення (d′ = 0,287, c = 1,105) локалізує збій у небажанні позначати, а не в нездатності розрізняти.
 
 ## Поширені хибні уявлення
 

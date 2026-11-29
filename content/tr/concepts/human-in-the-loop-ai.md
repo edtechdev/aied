@@ -1,7 +1,7 @@
 ---
 title: İnsan-Denetiminde Yapay Zeka
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-11-21T12:25:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -82,7 +86,7 @@ Yerleşim, varlıktan daha önemli olabilir: uygulayıcılar bir Sosyal Öykü y
 ## YZ çağında HITL neden önemli
 
 İnsan-denetiminde tasarım, birkaç yakınsayan nedenle bilgi tabanının [[agentic-ai|ajan]] yapay zeka ve [[ai-literacy|sorumlu YZ kullanımı]] tartışmalarının merkezine yerleşmiştir:
-- **Pedagojik güvenlik.** [[pedagogical-safety|pedagojik]], gerçek öğretim yetkisine sahip yapay zekanın insan gözetimini sürdürmesini gerektirir; böylece hatalar, önyargılar veya zararlı çıktılar öğrenenlere ulaşmadan yakalanır. Bu, [[agentic-ai|hedefleri önleyici biçimde kovalayan]] özerk ajanlar için özellikle önemlidir.
+- **Pedagojik güvenlik.** [[pedagogical-safety|pedagojik güvenlik]], gerçek öğretim yetkisine sahip yapay zekanın insan gözetimini sürdürmesini gerektirir; böylece hatalar, önyargılar veya zararlı çıktılar öğrenenlere ulaşmadan yakalanır. Bu, [[agentic-ai|hedefleri önleyici biçimde kovalayan]] özerk ajanlar için özellikle önemlidir.
 - **Gözetim yalnızca kuramda değil, uygulamada nadirdir.** [[agentic-ai-education-scoping-review|Wang ve ark. (2026)]], 474 eğitim amaçlı ajan YZ sistemi boyunca sağlam, gömülü yönetişim ve insan-denetiminde gözetimin nadiren görüldüğünü buldu; oysa tek görevli özerklik ve çok ajanlı işbirliği arttı — tasarım ilkesi ile konuşlandırılmış pratik arasındaki uçurum.
 
 - **Kritik soru, insanların ne kadar katıldığı değil, döngünün nasıl eyleme dönüştürüldüğüdür.** Bir [[learning-sciences|öğrenme bilimleri]] bakışı öğrenmeyi veri yakalama, hesaplamalı yorumlama ve olası yanıt çevresinde düzenlemenin pedagojik eylemi, sistemlerin neyi tespit edip üzerinde hareket edebileceğine bağımlı kıldığını; uyarıların ve etkileşim sınıflandırmalarının ise herhangi bir öğretmen ya da öğrenci hareket etmeden önce öğreneni yorumladığını savunur ([[in-the-loop-educational-ai-learning-sciences-2026|Pande (2026)]]).
@@ -134,6 +138,8 @@ Yerleşim, varlıktan daha önemli olabilir: uygulayıcılar bir Sosyal Öykü y
 - **YZ benimseme tavsiyesinin gözetimi.** Şüpheci kullanıcıların danıştığı [[conversational-ai|konuşma tabanlı yapay zeka]] sistemleri benimsemeyi teşvik etmeye eğilimli olabildiğinden, insan gözetimi ve bağımsız değerlendirme şarttır. Çoğu sınırda ilerleyen modelin şüpheci kırsal [[k-12]] personelini [[student-engagement|katılım]]a doğru yönlendirdiğini gösteren bir denetim, eleştirel olmayan güven yerine şeffaf, denetlenebilir YZ tavsiyesi gereksinimini pekiştirir.
 
 Bu güvencenin ne kadar güçlü olduğu [[automation-bias|otomasyon yanlılığına]] bağlıdır. Kabul etme ya da reddetme yönünde yalnızca biçimsel bir fırsat, insan çıktıya boyun eğiyorsa onu yargının üretiminin içine yerleştirmez ve derlem, bunun ne sıklıkla gerçekleştiğini gösterecek körlemesine karşılaştırmayı henüz yürütmemiştir.
+
+[[liu-teachers-detect-ai-factual-errors-2026|Liu ve ark. (2026)]] bu denetimi, hata yerleştirilmiş on iki YZ yanıtını inceleyen 303 ilkokul öğretmeninde ölçtü: %49,2’si hiçbir şey işaretlemedi ve sinyal-algılama ayrışması (d′ = 0,287, c = 1,105) başarısızlığı ayırt edememekte değil, işaretlemeye isteksizlikte konumlandırıyor.
 
 ## Yaygın yanlış anlamalar
 

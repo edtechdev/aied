@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Educação especial
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-08T12:38:41-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,10 +10,14 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -34,7 +38,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 
 ## Perguntas para refletir
 
-- A página enfatiza que "educação especial" é primariamente um termo do K-12, baseado em direitos e enraizado na IDEA e nos IEPs, enquanto o ensino superior fala mais frequentemente de Desenho Universal para a Aprendizagem e de acessibilidade. Por que você acha que esses contextos diferem, e o que essa diferença revela?
+- "Educação especial" é primariamente um termo do K-12, baseado em direitos e enraizado na IDEA e nos IEPs, enquanto o ensino superior fala mais frequentemente de Desenho Universal para a Aprendizagem e de acessibilidade. Por que você acha que esses contextos diferem, e o que essa diferença revela?
 - A promessa de personalização da IA parece feita sob medida para quem aprende com necessidades diversas. Mas se um sistema consegue se adaptar a "perfis cognitivos individuais", o que pode dar errado quando o modelo de uma deficiência é grosseiro demais ou está inteiramente ausente?
 - A pesquisa inclui ferramentas de IA desenhadas para perfis específicos de deficiência (por exemplo, quem tem dislexia ou é surdo ou com perda auditiva). Que riscos você vê em desenhar para perfis estreitos, em oposição a desenhar universalmente para todas as pessoas desde o início?
 - Como sistemas de IA construídos para quem aprende "médio" podem acabar ignorando ou marginalizando pessoas com deficiência, mesmo sem intenção — e de quem é a responsabilidade de evitar isso?
@@ -52,6 +56,8 @@ A educação especial é um domínio no qual a capacidade da IA de personalizaç
 
 **IA para dislexia ao longo de detecção, apoio e aprendizagem personalizada.** Uma [[meta-analysis-systematic-review|revisão sistemática]] interdisciplinar de 2026 (Dabaghi, D'Urso & Sciarrone, guiada pela PRISMA, 2018–2024, n=72) mapeia como a IA apoia estudantes com dislexia na educação, constatando que a IA é usada para detecção, apoio assistivo e aprendizagem personalizada —, mas com essas vertentes evoluindo em paralelo, e não em integração, impulsionadas mais pela oportunidade tecnológica do que por uma teoria educacional consolidada. As ferramentas de apoio à educação baseadas em ML se dividem em cinco áreas (aplicações específicas, engajamento, personalização, recomendação, apoio genérico), mas enfatizam desempenho técnico e precisão de classificação, ao mesmo tempo que negligenciam a validade ecológica e a implantação prática em sala de aula. A pesquisa de detecção (EEG, rastreamento ocular, modelos de ML) prioriza a intervenção precoce e mostra promessa diagnóstica, mas frequentemente exige equipamento especializado e ambientes controlados, limitando a escalabilidade e a acessibilidade em contextos escolares típicos. Os desafios abertos incluem validação experimental limitada, escalabilidade, preocupações de [[ethics|ética]]/privacidade com dados sensíveis de estudantes, apoio e treinamento limitados para professores, e barreiras linguísticas/culturais (a maioria da pesquisa mira populações falantes de inglês).
 
+**Um mapa de seis décadas do campo.** Uma análise bibliométrica de 977 publicações indexadas na Scopus entre 1964 e 2024 constatou uma aceleração acentuada da produção depois de 2010, concentrada nos Estados Unidos (12,4%) e na China (9,0%), com clusters orientados à tecnologia mais densos que os voltados à pedagogia ([[nzeyimana-ai-special-education-bibliometric-2026|Nzeyimana e Hussein, 2026]]).
+
 **Descarregamento cognitivo para estudantes com deficiências de aprendizagem (EDAs).** [[seung-basham-cognitive-offloading-swld-2026|Seung & Basham (2026)]], uma revisão conceitual em uma série especial de *Learning Disability Quarterly* sobre IA para estudantes com DA, reenquadram o uso de [[generative-ai|IA generativa]] por EDAs pela lente do [[cognitive-offloading|descarregamento cognitivo]]. Eles argumentam que a IA generativa pode ser uma **ajuda compensatória ou um atalho**, dependendo de como as decisões de descarregamento interagem com os perfis cognitivos e [[motivation|motivacionais]] das EDAs (desafios de função executiva e de memória de trabalho, carga cognitiva elevada, metas de desempenho evitadoras de esforço, autoeficácia acadêmica mais baixa, e expectativas infladas em relação à IA generativa) e com o desenho instrucional. Para leitura e escrita, a IA generativa pode dar andaimento ao acesso (nivelamento de texto, resumo, saídas [[multimodal|multimodais]], planejamento, rascunho, feedback de revisão) preservando o [[student-engagement|engajamento]] de ordem superior —, mas o descarregamento excessivo arrisca contornar os processos de compreensão, planejamento e monitoramento que já são frágeis para essas pessoas, fomentando a "preguiça [[metacognition|metacognitiva]]" e agravando as dificuldades de literacia entre domínios. O artigo posiciona as [[guardrails|salvaguardas instrucionais]] como o fator moderador-chave e recomenda [[teacher-role|ensinar]] o descarregamento estratégico, construir [[ai-literacy|letramento em IA]] para calibrar a confiança na ferramenta, sequenciar experiências de domínio para construir [[self-efficacy|autoeficácia]], e alinhar tarefas e avaliação às metas do IEP que priorizam o desenvolvimento de habilidades acima da substituição. Isso estende a cobertura de educação especial da base de conhecimento à dimensão de equidade do descarregamento: a mesma ferramenta que reduz as barreiras de acesso pode, se desprotegida, substituir a prática de que as EDAs mais precisam.
 **O conteúdo de intervenção gerado por IA precisa de controles pré-geração, e não apenas de revisão.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] constataram que praticantes avaliaram a ferramenta de História Social codesenhada como altamente usável (SUS 86,8), mas chamaram suas imagens de genericamente ocidentais e seu rastreador de comportamento de descompassado com o julgamento clínico ligado a metas — restrições que eles teriam estabelecido antes da geração.
 
@@ -66,6 +72,8 @@ A educação especial é um domínio no qual a capacidade da IA de personalizaç
 - **Use a IA para fechar (e não ampliar) lacunas de desempenho.** Os [[adhd-video-segmentation-computing-education|vídeos segmentados por IA]] eliminaram a lacuna de desempenho do TDAH — implante IA adaptativa onde a evidência mostra que ela equaliza resultados, e não onde ela meramente automatiza.
 - **Centre o desenho corporificado conduzido pela deficiência.** A [[embodied-string-learning-blindness-low-vision-musicians|pesquisa com músicos cegos e com baixa visão]] mostra que estratégias não visuais, conduzidas pela deficiência, superam as interfaces visuais padrão — construa e adapte a IA com a expertise de pessoas com deficiência.
 - **Proteja-se contra a marginalização epistêmica.** As [[genai-minoritized-knowledges-disability|perspectivas críticas]] alertam que dados de treinamento ocidentocêntricos podem marginalizar o conhecimento centrado na deficiência — audite o conteúdo e as ferramentas de IA quanto a justiça epistêmica junto com a [[equity-in-ai-education|equidade]].
+
+[[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] repetiram o estudo sobre IA e metas de IEP e constataram que a vantagem média não sobreviveu a um modelo intra-participante, com baixa concordância entre o ChatGPT e as avaliações humanas, o que adverte contra tratar metas redigidas por IA como equivalentes às redigidas por humanos.
 
 ## Ideias equivocadas comuns
 

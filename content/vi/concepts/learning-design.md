@@ -11,11 +11,15 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T02:20:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -33,6 +37,7 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-lea
 connected_videos: [ai-adapted-learning-designer]
 connected_podcasts: [friction-is-your-friend]
 ---
+
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
 > **Thiết kế học tập** (còn được gọi là *thiết kế giảng dạy*): quá trình có hệ thống nhằm tạo ra những trải nghiệm học tập hiệu quả thông qua việc phân tích nhu cầu học tập và việc thiết kế, phát triển, triển khai và đánh giá tài liệu cùng các hoạt động giảng dạy. AI đang biến đổi thiết kế học tập bằng cách tự động hóa việc tạo nội dung, cho phép các lộ trình [[adaptive-learning|học tập thích ứng]], hỗ trợ việc lặp lại dựa trên dữ liệu, và tăng cường chứ không thay thế vai trò của nhà thiết kế giảng dạy.
@@ -92,6 +97,8 @@ Một chuỗi MOOC ba khóa đặt chính quy trình làm việc của nhà thi�
 Thiết kế học tập là đòn bẩy quyết định liệu AI có tạo ra [[learning-gains|kết quả học tập]] hay chỉ là hiệu năng được AI thổi phồng. Bằng chứng của cơ sở kiến thức nhất quán về điểm này: **cùng một công cụ AI tạo ra những tiến bộ lớn hay tổn hại ròng tùy vào cách trải nghiệm học tập được thiết kế quanh nó.** [[instructional-guidance-genai-learning|Hou và cộng sự]] cho thấy một khuôn khổ nhắc năm bước có nền tảng lý thuyết học tập cải thiện đáng kể các kết quả nhận thức bậc cao, trong khi chỉ tiếp cận AI thì không; các khuôn khổ [[genai-mindtool-generative-learning|công cụ tư duy]] và [[airis-cognitively-activated-ai-physics-2026|AIRIS]] bảo toàn công việc nhận thức của người học để tạo ra những tiến bộ bền vững (chứ không phải hiệu quả nhiệm vụ). Những lựa chọn thiết kế bảo vệ [[learning-gains|kết quả học tập]] - giàn giáo đòi hỏi một lần thử của sinh viên, [[formative-assessment|đánh giá định hình]] với các thước đo kết quả không có hỗ trợ, và cấu trúc sư phạm giữ cho người học là chủ thể hành động - phản chiếu phát hiện của lĩnh vực (xem [[learning-gains]]) rằng AI là một lợi ích mạnh khi nó huấn luyện và là một tổn hại khi nó trả lời thay. Ngược lại, những bài học tích hợp AI được thiết kế kém sẽ rơi vào [[cognitive-offloading|khoảng cách hiệu năng-học tập]], nơi thành công bề ngoài che giấu việc không có học tập.
 
 Vị trí của một ví dụ so với lần thử của sinh viên là một trong những lựa chọn đó: [[worked-examples|ví dụ mẫu]] đặt trước một lần thử cung cấp cấu trúc, trong khi chính những ví dụ ấy nếu được đưa ra như một đáp án luôn sẵn có sẽ lấy đi chính phần luyện tập mà chúng lẽ ra phải chuẩn bị.
+
+Tần suất đòn bẩy thiết kế thực sự được sử dụng có thể đo được: một tổng quan hệ thống trên 71 nghiên cứu thực nghiệm về chatbot giáo dục từ 2019 đến 2023 phát hiện 82% được triển khai mà không neo thiết kế của chúng vào một lý thuyết giáo dục hay lý thuyết học tập chính thức. Điều đó khiến thiết kế thiếu nền tảng trở thành một thuộc tính của lĩnh vực đã triển khai chứ không phải của những sản phẩm riêng lẻ, và nó là lý lẽ cho việc mã hóa sư phạm vào quy trình thay vì để mặc cho mô hình tự quyết ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Hướng dẫn thực tiễn cho nhà thiết kế và nhà phát triển
 

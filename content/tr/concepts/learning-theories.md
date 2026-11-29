@@ -9,11 +9,15 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -55,7 +59,10 @@ YZ eğitim araştırmasında birkaç öğrenme kuramı ailesi yinelenir ve her b
 
 2026'da 163 GenAI çalışmasının bir sistematik derlemesi, literatürü beş kuram geleneğine haritalar ve yapılandırmacı ile bağlantıcı tasarımların baskın olduğunu, davranışçı pekiştirme tasarımlarının ise büyük ölçüde ilkokul düzeyindeki uyarlanabilir platformlara sınırlı kaldığını bulmuştur ([[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya & Saravanan, 2026]]). Derlemenin hakemleri, birincil çalışmalar nadiren bir kuram adlandırdığından, her çalışmanın kuramını betimlenen uygulamadan çıkarmışlardır; bunun kendisi de alanın kuramı nasıl raporladığına ilişkin bir bulgudur.
 
+Kuram boşluğu, ajanlar istenmeden harekete geçmeye başladığında daha da genişler. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman ve ark. (2026)]] eğitimde YZ ajanları üzerine 170 makaleyi kodlar ve 153’ünün (%90,0) hiçbir öğrenme kuramına bağlanmadığını, 6’sının (%3,5) bir kuram adlandırdığını ve 164’ünün (%96,5) yüzeysel bir anmanın ötesinde bütünleşme göstermediğini bulur. Temel çerçeveler neredeyse yoktur: [[cognitive-offloading|bilişsel yük]] bir makalede görünürken şema kuramı ve [[sociocultural-learning|sosyokültürel kuram]] hiçbirinde görünmez; oysa üçü de bir ajanın öğretimi nasıl temposuna yerleştirmesi, yapılandırması ve arabuluculuk etmesi gerektiğine doğrudan dokunur. Derleme, mevcut çerçeveleri kendiliğinden harekete geçen ajanlara genişletmek için iskeleleme öngörüsü, özerklik yükü ve dağıtılmış özerklik kavramlarını önerir.
+
 ## Öğrenme kuramları ve öğrenme kazanımları
+
 Öğrenme kuramları nihai olarak sonuçlarıyla değerlendirilir ve [[learning-gains|öğrenme kazanımları]] kuramın kanıtla buluştuğu yerdir. Her kuram, neyin *sayıldığına* ve bunun nasıl ölçüleceğine ilişkin farklı bir tahminde bulunur: davranışçılık, tekrarlama-ve-geri bildirim görevlerinde gözlemlenebilir performans kazanımlarını öngörür; yapılandırmacılık, yeni problemlere aktarılan daha derin bir anlayışı öngörür; sosyokültürel kuram, katılım ve aracılanmış [[problem-solving|problem çözmedeki]] kazanımları öngörür; ve bilişsel yük kuramı, yalnızca öğretim çalışma belleği sınırlarına saygı duyduğunda kazanımları öngörür. Bu nedenle ölçüm YZ çağında, YZ destekli performans ile yardımsız [[learning-gains|öğrenme kazanımları]] arasındaki keskin ayrışma (bkz. [[generative-ai-reduced-study-time-math|Rismanchian ve ark. (2026)]], [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg ve ark. (2026)]]) bu mercek yoluyla okunabilir: davranışçı bir okuma şişirilmiş ödev puanlarını başarı olarak görürken, kalıcı anlayışa odaklanan yapılandırmacı bir okuma aynı kanıtı öğrenememe olarak görür.
 
 **Toplanmış kanıt olumludur ve kuramların ölçtüğünden daha dar bir yapıyı ölçer.** 53 çalışmanın PRISMA [[meta-analysis-systematic-review|meta-analizi]], GenAI desteğini akademik başarıda g = 0,40, [[critical-thinking|üst düzey düşünmede]] 0,72, yazmada 0,76 ve motivasyonda 0,81 olarak buluyor; en büyük mekanizma g = 1,27 ile GenAI geri bildirimidir ([[genai-educational-outcomes-meta-analysis|Dong (2026)]]). Bunlar dahil edilen çalışmaların seçtiği araçlar üzerindeki kazanımlardır; dolayısıyla “işe yarıyor”un davranışçı ya da bilişselci okumasını kesinleştirirler ve kalıcı, aktarılabilir anlayışa ilişkin yapılandırmacı tahmini sınanmamış bırakırlar.
@@ -82,7 +89,7 @@ Son kuramsal çalışma, klasik çizgiyi birçok yönde genişletir ve her biri 
 
 ## Kuramlar nasıl bağlantılıdır
 
-Öğrenme kuramlarını soyut felsefe olarak ele almak yerine bilgi tabanı, her birini onu kullanan Eğitimde YZ araştırmasında temellendirir. [[constructivist|yapılandırmacılık]] ve [[behaviorism|davranışçılık]] sayfaları, YZ tasarımlarının her kuramı nasıl somutlaştırdığını (ya da ihanet ettiğini) belgeler; Bilişsel Yük Kuramı, [[self-regulated-learning|öz düzenlemeli öğrenme]], [[metacognition|metabiliş]] ve [[transfer-of-learning|öğrenmenin transferi]] kuramı belirli YZ mekanizmalarına ve sonuçlarına bağlar. Bu, [[feedback|geri bildirim]] ve [[assessment|değerlendirme]] gibi diğer şemsiye alanlarının ele alındığı biçimi yansıtır — yalıtılmış sayfalar değil, etkileşen kavramlardan oluşan tutarlı bir sistem.
+Öğrenme kuramlarını soyut felsefe olarak ele almak yerine bilgi tabanı, her birini onu kullanan Eğitimde YZ araştırmasında temellendirir. [[constructivist|yapılandırmacılık]] ve [[behaviorism|davranışçılık]] sayfaları, YZ tasarımlarının her kuramı nasıl somutlaştırdığını (ya da ihanet ettiğini) belgeler; Bilişsel Yük Kuramı, [[self-regulated-learning|öz düzenlemeli öğrenme]], [[metacognition|metabiliş]] ve [[transfer-of-learning|öğrenmenin transferi]] kuramı belirli YZ mekanizmalarına ve sonuçlarına bağlar. Bu, [[feedback|geri bildirim]] ve [[assessment|değerlendirme]] gibi diğer şemsiye alanlarının ele alındığı biçimi yansıtır — yalıtılmış sayfalar değil, etkileşen kavramlardan oluşan tutarlı bir sistem. Sınırı belirtmekte yarar var: [[learning-environments-as-systems|öğrenme ortamları olarak sistemler]] bir öğrenme kuramı değildir. Öğrenenin içinde ne olduğuna ilişkin hiçbir iddiada bulunmaz; çevreyi çok düzeyli bir sistem olarak ele alır ve müdahalelerin ve ölçümün bu sistem içinde nasıl konumlandırılması gerektiğini sorar.
 
 ## Öğrenme kuramları ve “YZ hakkında eğitim”
 
@@ -94,7 +101,7 @@ Son kuramsal çalışma, klasik çizgiyi birçok yönde genişletir ve her biri 
 
 Klasik ailelerin yanında, YZ sistemleriyle öğrenmeye özgü olarak ele alan bir kuram birliğinden söz edilir ve bu çerçeveler eski kuramların açık bıraktığı tasarım çıkarımlarını taşır. [[yan-agentivism-learning-theory-ai-2026|Etkencilik (Yan ve Gašević 2026)]] orta erimli bir örnektir. Öğrenmeyi başarılı görev tamamlamadan çok insan yeteneğinde kalıcı büyüme olarak tanımlar ve dört mekanizmayı adlandırır: devredilmiş etkenlik, epistemik izleme ve doğrulama, yeniden yapılandırıcı içselleştirme ve azalan destek altında transfer. Ayrıca altı sınanabilir önerme belirtir; bunlardan biri, problem çerçeveleme, ölçüt belirleme ve gerekçelendirme konusunda öğrenen sorumluluğunu koruyan YZ desteğinin, cevap sunan destekten daha güçlü öğrenme ürettiğidir.
 
-[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]’nin **Pedagojik Simbiyoz**u daha güçlü bir ontolojik iddiada bulunur: öğrenen, bilişi araç destekli değil hibrit olan bir *İnsan Sonrası* varlıktır; dört ilkeyle düzenlenir: bilişsel yük boşaltma ve güçlendirme, epistemik ortak inşa, üst bilişsel simbiyoz ve dinamik kimlik oluşumu; bir Simbiyotik Portföy rubriği ve bir “Bilişsel Koreograf” [[teacher-role|öğretmen rolü]] olarak işlevsel kılınır; açıkça sınanmamıştır.
+[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]’nin **Pedagojik Simbiyoz**u daha güçlü bir ontolojik iddiada bulunur: öğrenen, bilişi araç destekli değil hibrit olan bir *İnsan Sonrası* varlıktır; dört ilkeyle düzenlenir: bilişsel yük boşaltma ve güçlendirme, epistemik ortak inşa, üst bilişsel simbiyoz ve dinamik kimlik oluşumu; bir Simbiyotik Portföy [[rubrics|rubriği]] ve bir “Bilişsel Koreograf” [[teacher-role|öğretmen rolü]] olarak işlevsel kılınır; açıkça sınanmamıştır.
 
 ## Uygulama için çıkarımlar
 

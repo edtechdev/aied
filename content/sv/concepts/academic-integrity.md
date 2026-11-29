@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: "concepts/academic-integrity"
-source_updated: "2026-11-24T18:30:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -32,6 +36,7 @@ connected_articles: [benau-effort-legitimate-academic-work-genai-2026, mcclanaha
 connected_videos: [rethinking-academic-integrity]
 connected_podcasts: [integrity-designed-not-enforced]
 ---
+
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 > **Akademisk integritet** — det etiska ramverk som styr hederligt akademiskt arbete i AI-eran. Begreppet har omformulerats av [[generative-ai|generativ AI]]: från ett problem med att [[ai-detection|upptäcka ohederligt resultat]] till ett designproblem som handlar om att göra hederligt arbete synligt, verifierbart och värt att producera. [[research-methods-aied|Forskning]] om akademisk integritet på detta område har utvecklats från detekteringsfokuserade angreppssätt mot grundläggande omformning av bedömningen, pedagogikledd styrning och [[ai-literacy|att lära elever att använda AI väl]] snarare än att bara övervaka om de gör det.
@@ -154,6 +159,8 @@ Att ge eleverna pennan ger en strängare gräns än att påtvinga en. [[rodak-hi
 
 Integritetsinramning har även en beteendemässig utdelning: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao m.fl. (2026)]] fann att oro för akademisk integritet var den enda variabel som minskade filippinska ingenjörsstudenters förträngning av mänsklig hjälpsökning till förmån för generativ AI, så en utbildande integritetsram bevarar det mänskliga stöd som ett förbud lämnar orört.
 
+Förskjutningen kostar lärarna tid: att bygga om en kursenhet på grundnivå i IKT kring korta veckovisa quiz på nätet, utkastinlämningar och en muntlig presentation i vecka 11 gav en betydande ökning av lärarnas arbetsbelastning. Författarna behandlar ökningen som avsiktlig snarare än tillfällig, namnger det tryck som förskjutningen lättade som AI-utmattning och läser utmattningen som ett symptom på en bedömningsdesign med höga insatser och produktorientering snarare än på verktygen ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
+
 ## Kopplingar
 
 Akademisk integritet hänger samman med [[assessment-validity|bedömningsvaliditet]], [[ai-literacy|AI-kompetens]], [[ai-detection|AI-detektering]], [[authentic-assessment|autentisk bedömning]], [[assessment|bedömning]], [[educational-policy-ai|utbildningspolitik för AI]], [[regulation|reglering]], [[ethics|etik]] och [[equity-in-ai-education|rättvisa]]. Det är den etiska dimensionen av [[ai-education|AI]], oskiljaktig från [[cognitive-offloading|överberoende]] och den bredare frågan om hur [[generative-ai|generativ AI]] omformar lärande inom [[higher-ed|högre utbildning]] och [[k-12]].
@@ -200,7 +207,7 @@ Den första studien av Theory of Planned Behavior om avsikt till GAIT-baserat ot
 
 **Integritetsspråk i internationell policy fäster ingen operativ mening, och det är fyndet snarare än gapet.** [[hashem-cheating-habitus-ai-governance-discourse-2026|Hashem (2026)]] analyserade fyra UNESCO- och OECD-publikationer från 2023 till 2026 genom kritisk diskursanalys och fann åtta återkommande termer — ansvar, transparens, tillit, mänsklig handlingskraft, originalitet, autenticitet, ansvarsfull användning och förstärkning — som bär normativ tyngd samtidigt som referenten skiftar mellan dokumenten. UNESCO lägger ansvaret för kärnvärden på leverantörerna och ansvaret för pedagogiskt lämplig interaktion på utbildarna; OECD flyttar samma term till lärarnas professionella omdöme.
 
- OECD (2023) noterar att ingen av arton undersökta länder hade specifik generativ AI-reglering för utbildning i början av 2024 och att nio hade delegerat styrningen till skolnivå. Läst genom Ahmeds icke-performativitet uttrycker vokabulären etisk lyhördhet utan någon mekanism att förverkliga den, så ansvar åberopas av alla aktörer samtidigt och lokaliseras hos ingen. Hashem kallar resultatet en föränderlig **fuskhabitus**: dispositioner för legitimt deltagande omkalibrerade under kronisk obestämdhet, stratifierade efter det akademiska kapital eleverna bär med sig, där fusk och att bli lurad behandlas som samtidiga tillstånd snarare än alternativ. Allt föreslås utifrån policytext, inte observerat hos elever.
+OECD (2023) noterar att ingen av arton undersökta länder hade specifik generativ AI-reglering för utbildning i början av 2024 och att nio hade delegerat styrningen till skolnivå. Läst genom Ahmeds icke-performativitet uttrycker vokabulären etisk lyhördhet utan någon mekanism att förverkliga den, så ansvar åberopas av alla aktörer samtidigt och lokaliseras hos ingen. Hashem kallar resultatet en föränderlig **fuskhabitus**: dispositioner för legitimt deltagande omkalibrerade under kronisk obestämdhet, stratifierade efter det akademiska kapital eleverna bär med sig, där fusk och att bli lurad behandlas som samtidiga tillstånd snarare än alternativ. Allt föreslås utifrån policytext, inte observerat hos elever.
 
 Bland 546 grundstudenter rankades integritet först bland fem perceptionsdimensioner (3,79 av 5) och skilde sig inte mellan program, vilket placerar den disciplinära variationen i AI-användning och färdighetsbehov snarare än i hur mycket integritet betyder ([[crisol-moya-integrity-assessment-2026|Crisol Moya m.fl., 2026]]).
 

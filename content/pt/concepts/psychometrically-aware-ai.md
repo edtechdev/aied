@@ -1,16 +1,20 @@
 ---
 title: "IA psicometricamente consciente"
 created: "2026-07-28T16:52:03-04:00"
-updated: "2026-11-08T12:17:55-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 technology: [llm]
 assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
 confidence: medium
 translation_of: concepts/psychometrically-aware-ai
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -30,7 +34,7 @@ connected_articles: [genai-reliance-scale-problem-solving-2026, human-in-the-loo
 ## Questões para considerar
 
 - Uma IA corrige a resposta de um estudante e relata uma nota de som confiante. Com base em que você confiaria nesse número — e sua resposta muda quando você descobre que o modelo não foi calibrado contra nenhum padrão de medição?
-- A página adverte contra substituir a confiança bruta do modelo por evidência psicométrica. Pense em uma ocasião em que você acreditou em uma saída confiante de IA que se mostrou errada. O que tornava sua confiança imerecida, e como se pareceria, em vez disso, uma saída "ciente de incerteza"?
+- A confiança bruta do modelo não substitui a evidência psicométrica. Pense em uma ocasião em que você acreditou em uma saída confiante de IA que se mostrou errada. O que tornava sua confiança imerecida, e como se pareceria, em vez disso, uma saída "ciente de incerteza"?
 - A [[research-methods-aied|pesquisa]] concluiu que, no mesmo instrumento de avaliação, as estruturas de resposta humanas e de LLM divergem — o que significa que um modelo pode pontuar bem e, ainda assim, medir algo diferente do que a prova pretende. Se você fosse um [[teacher-role|professor]] usando um corretor por IA, como detectaria que a prova "significa" algo diferente para a máquina do que para seus estudantes?
 - A previsão de dificuldade de itens usa LLMs para estimar quão difícil é uma questão. Antes da leitura, considere: "quão difícil é esta questão?" é um fato sobre a questão, ou sobre as pessoas (ou modelos) que a respondem — e o que essa ambiguidade implica para usar IA na calibração de provas?
 - Calibração, confiabilidade e validade são conceitos de medição com significados precisos. Quais deles você realmente pensou na sua própria prática de avaliação, e onde você pode estar confiando na saída de uma IA que nunca foi verificada contra eles?

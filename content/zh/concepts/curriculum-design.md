@@ -1,7 +1,7 @@
 ---
 title: 课程设计
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -111,6 +115,8 @@ K-12 机器学习活动的设计停留在表层：一项 ICE-T 框架背后的�
 在生产中让 AI 起草变得可靠的是结构，而非提示措辞：[[curriculum-as-code-instructional-design-2026|Paiva（2026）]] 的 Curriculum-as-Code 管线激进地剪除上下文，并逐节地生成材料，横跨 28 个项目情境，把教师的备课时间从每份教案约八小时降到两小时，且没有留下概念或数学上的[[hallucination-risk|幻觉]]需要[[human-in-the-loop-ai|人工]]来捕捉。
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee、Ha 与 Lee（2026）]] 普查了整个课程而非抽样课程，把明确表达 AI 的课程（1.5%）与已经隐含假设 AI 的潜在候选课程（11.7%）区分开来，量化了项目层面的重设计论证通常断言却未加测量的表达缺口。
+
+一项面向学位中段的协同设计替代方案产出了四类能力（capability），由 16 名本科与授课型研究生、11 名教学学术人员与 7 名教育技术行业代表在三场工作坊中建构。研究者选择了 capability 一词，而不是 skills 或 competencies，没有把任何一项设为必需，并把这份清单作为进一步对话的基础提出，而不是当作要嵌入的成果（[[bearman-capabilities-studying-with-ai-2026|Bearman，2026]]）。
 
 ## 与相关概念的联系
 

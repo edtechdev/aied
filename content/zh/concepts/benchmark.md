@@ -1,7 +1,7 @@
 ---
 title: 基准
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-11-18T03:07:30-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-11-17T08:35:00-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -56,7 +60,8 @@ connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-l
 
 基准与 [[ai-ed-evaluation|人工智能教育评价]] 和 [[assessment-validity|评估效度]] 相连——没有严谨的基准，关于 [[intelligent-tutoring|AI 辅导]]有效性的主张就不可验证。它们还与 [[bias-mitigation|偏见缓解]] 相交，因为基准设计可以编码或放大偏见。基准表现与真实世界效用之间的张力在多篇文章中被探讨，连接到 [[generative-ai|生成式人工智能]] 应用中的 [[transfer-of-learning|学习迁移]] 关切。
 
-- **当失效的是指标而非系统：** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] 在全部 179 道理论 [[cs-education|计算机科学]]考题上得 BLEU-4 = 0.0000，而一个六判据的教学量表给出 0.7620，因为逻辑上等价的证明在记法、变量名与证明策略上惯常不同。零分更多说明 n-gram 重叠，而非答案质量，这是反对把表层指标当作形式化领域 AIED 系统头条数字的一般性论证。
+- **诊断类基准暴露证据上的过度自信。** 在 [[llm-cognitive-diagnosis-handwritten-math|MathCog]] 中，全部 18 个受评 LLM 在 3,036 条教师标注的手写数学判定上的宏 F1 均低于 0.5，过度归因证据强度并编造证据引文，作者用 OverAttr 与 FalseAttr 指标量化了这些失败。
+- **当失效的是指标而非系统：** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] 在全部 179 道理论 [[cs-education|计算机科学]]考题上得 BLEU-4 = 0.0000，而一个六判据的教学[[rubrics|量表]]给出 0.7620，因为逻辑上等价的证明在记法、变量名与证明策略上惯常不同。零分更多说明 n-gram 重叠，而非答案质量，这是反对把表层指标当作形式化领域 AIED 系统头条数字的一般性论证。
 - **构念层面的反事实基准。** CFES-P24 把多媒体学习原则表达为确定性的、可逆的幻灯片变换，以审计 MLLM 是否响应特定的教学设计构念，而非产出看似可信的整体评分。一次冻结试点显示，构念识别（操作、原则、修复、证据定位）为 8/8，而比较性判断（方向 6/8）与严重度校准（0/8）失败——主张分层记分卡胜过综合分数。([[cfes-p24-multimodal-slide-auditing-2026|Ma, 2026]])
 - **把[[hallucination-risk|幻觉]]与能耗放进评估，而非只有准确率。** [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al.（2026）]]把幻觉按检索到的开源许可片段做蕴含式评分（与专家判断 κ = 0.76），并记录每次查询 1.8 mWh，其消融把检索排在第一：一个不带检索的本地 LLM 得 52.3%，低于 55.4% 的 TF-IDF 基线。
 - **在生成内容上，验证可以胜过判断。** [[diagramir-educational-math-diagram-evaluation|Kumar et al.（2025）]]把生成的数学图表回译为一个受模式约束的中间表示，并运行确定性规则检查，与人工评分者的一致率（Cohen's κ 0.48–0.56）高于 LLM-as-a-Judge（0.39–0.47），并让一个小模型以 10 倍低的成本达到最佳评判者的水平。
@@ -93,6 +98,10 @@ connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-l
 有些基准的存在是为了比较可及性而非能力。[Fab AI](/resources/fab-ai-benchmark-leaderboard/) 从教学法、基础读写、SEND 与视觉推理四个方面评估面向中低收入国家教育的模型，并在分数旁列出价格、参数量与开放权重栏目。这一分布——前沿模型在九十几的低段，低于 20 亿参数的开放模型在 21% 到 43% 之间——把部署上的取舍摆得明明白白。
 
 这一区分值得保留。排行榜分数是关于一个固定题目集合的主张，而从来不是关于一间教室的主张，而这三种工具对教育测量究竟为了什么并不一致。
+
+任务构成正是排行榜可以隐藏的那部分。[[yu-cc-eval-tcsol-benchmark-2026|Yu 的 CC-Eval]]在六项等权重的教学任务上给十一个免费或轻量级模型打分，发现模型内部的跨任务差异大于模型之间的差异：文化与语用一项从 70.5 到 94.9，而最佳模型在"定位一段文字所违反的课程标准"上只达到 8.9%。
+
+[[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury 等人（2026）]]发布了 GeoDial，包含 1,341 段师生几何对话，其中约 45% 的回合带有图示高亮；微调后的模型改善了措辞，却没有改善视觉高亮。
 
 ## 常见误解
 

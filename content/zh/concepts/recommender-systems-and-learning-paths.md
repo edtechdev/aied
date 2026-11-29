@@ -1,7 +1,7 @@
 ---
 title: 推荐系统与学习路径
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -12,10 +12,14 @@ audience: [instructors, learners, researchers, instructional designers, software
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -89,9 +93,11 @@ PersonaPath 通过质疑决策的*单位*，把排序问题推得更远。[[pers
 
 ## 风险与开放问题
 
-证据基础有一个一致形态：离线排序指标很强，关于学习的证据很弱。上文两项推荐研究都是在历史交互日志上评测的，并且都说明了这一点；CF–KG 的作者更明确呼吁教师评估、学习者研究与基于结果的实验。流行度偏置在某系统中挺过了公平感知的训练目标，因此该领域还无法指出一种能可靠改变暴露的重排序或正则化修复手段，公平性审计也仍受 LMS 日志所载内容的限制。冷启动是通过架构方式（语义结构）应对的，但尚未在真实部署中对全新用户做过检验。路径效率的证据较好，然而效率数字仍只基于一项研究和一个算法族；更短的路径若去掉了学习者所需的[[desirable-difficulties|有益的挣扎]]，并不自动更好。形式化的路径优化工作把这一点在两个方面都 sharpen 了：保证一个问题是难题，对某个特定语料几乎说明不了什么，因为一个爬山算法在每个真实画像上都登上了[[retrieval-spacing-interleaving|交错]]量表的顶端，尽管已有 NP 完全性证明；而一条在理论推导量表上得 3.54 分的路径，仍是一条没有人在学习者上检验过的路径，因此量表质量是面向设计者的结果证据代理，而非其替代。术语也不稳定：[[ikram-ai-personalized-learning-review-2026|Ikram 及其同事（2026）]]在对 31 篇 Scopus 收录文章（2013–2025）的[[meta-analysis-systematic-review|PRISMA]]综述中报告，AI 支持的自适应系统有中等至较大的认知效应（g = 0.50–0.70），并受实施质量与[[research-methods-aied|研究设计]]强烈调节。
+证据基础有一个一致形态：离线排序指标很强，关于学习的证据很弱。上文两项推荐研究都是在历史交互日志上评测的，并且都说明了这一点；CF–KG 的作者更明确呼吁教师评估、学习者研究与基于结果的实验。流行度偏置在某系统中挺过了公平感知的训练目标，因此该领域还无法指出一种能可靠改变暴露的重排序或正则化修复手段，公平性审计也仍受 LMS 日志所载内容的限制。冷启动是通过架构方式（语义结构）应对的，但尚未在真实部署中对全新用户做过检验。路径效率的证据较好，然而效率数字仍只基于一项研究和一个算法族；更短的路径若去掉了学习者所需的[[desirable-difficulties|有益的挣扎]]，并不自动更好。形式化的路径优化工作把这一点在两个方面都 sharpen 了：保证一个问题是难题，对某个特定语料几乎说明不了什么，因为一个爬山算法在每个真实画像上都登上了[[retrieval-spacing-interleaving|交错]][[rubrics|量规]]的顶端，尽管已有 NP 完全性证明；而一条在理论推导量表上得 3.54 分的路径，仍是一条没有人在学习者上检验过的路径，因此量表质量是面向设计者的结果证据代理，而非其替代。术语也不稳定：[[ikram-ai-personalized-learning-review-2026|Ikram 及其同事（2026）]]在对 31 篇 Scopus 收录文章（2013–2025）的[[meta-analysis-systematic-review|PRISMA]]综述中报告，AI 支持的自适应系统有中等至较大的认知效应（g = 0.50–0.70），并受实施质量与[[research-methods-aied|研究设计]]强烈调节。
 
 同一批文献已开始提出缓解收窄的方案，尽管尚未加以检验。[[najem-behavioral-clustering-adaptive-learning-recommendation-2026|Najem、Zaoui Seghroucheni 与 Ziti（2026）]]用 K-Means++ 把 14,003 条学生记录按 12 项自报的行为、心理与环境输入聚为六个画像，分离度良好（轮廓系数 0.62；期末成绩上 η² = 0.770，最高与最低画像间平均考分差 40.17 分），再用亲和度分数结合 Felder-Silverman 映射矩阵，把画像映射到学习对象，并加入一个多样性正则项（λ = 0.30），其明确目的就是阻止推荐系统塌缩成画像本身已有的偏好。设计是贡献，证据则不是：推荐层仍停留在概念层面，未报告任何部署或结果度量，作者也声明聚类输入是自报代理而非 LMS 交互轨迹。它是对本页所指出的正则化空白的一个候选答案，仍在等待本页说该领域所缺的那种验证。
+
+- **多数离线准确率可能只是平台的排序策略。** 在八个公开数据集上，[[jdidou-learning-platform-not-learner-recommender-2026|Jdidou（2026）]]发现，只读取最近一次活动的预测器就达到了最佳方法准确率的 0.81–1.00（中位数 0.95），只留下 0.007–0.102 NDCG@10 的显著个性化提升。
 
 ## 常见误解
 

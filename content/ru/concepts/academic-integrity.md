@@ -1,7 +1,7 @@
 ---
 title: Академическая добросовестность
 created: "2026-10-13T21:10:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -35,6 +39,7 @@ connected_articles: [benau-effort-legitimate-academic-work-genai-2026, mcclanaha
 connected_videos: [rethinking-academic-integrity]
 connected_podcasts: [integrity-designed-not-enforced]
 ---
+
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 > **Академическая добросовестность** — этическая рамка, регулирующая честную академическую работу в эпоху ИИ. База знаний документирует, как это понятие было переосмыслено под влиянием [[generative-ai|generative AI]]: от задачи [[ai-detection|detecting dishonest output]] к задаче проектирования — сделать честную работу видимой, проверяемой и стоящей того, чтобы её выполнять. [[research-methods-aied|research]] академической добросовестности в этой области эволюционировало от подходов, ориентированных на обнаружение, к фундаментальному перепроектированию оценивания, управлению, определяемому педагогикой, и [[ai-literacy|teaching students how to use AI well]], а не просто к надзору за тем, делают ли они это.
@@ -158,6 +163,8 @@ Benau (2026) подходит к той же границе с другой ст
 Передавая студентам перо, получаешь более строгую границу, чем навязывая её. [[rodak-hire-ai-future-focused-literacy-2026|Rodak et al. (2026)]] показывают, что студенты, которых просили раскрыть и обосновать использование ИИ в собственной работе, проводили более ясную границу допустимого, чем те, кому предъявляли правило.
 
 Рамка добросовестности имеет и поведенческий дивиденд: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]] обнаружили, что озабоченность академической добросовестностью — единственный конструкт, который снижал у филиппинских студентов-инженеров вытеснение обращения за помощью к человеку генеративным ИИ, так что воспитательная рамка добросовестности сохраняет человеческую поддержку, которую запрет оставляет нетронутой.
+
+Сдвиг требует времени преподавателя: перестройка одного вузовского модуля по ИКТ вокруг коротких еженедельных онлайн-тестов, черновых сдач и устной презентации на 11-й неделе привела к существенному росту нагрузки на преподавателя. Авторы считают этот рост намеренным, а не побочным, называют давление, которое он снял, усталостью от ИИ, и трактуют эту усталость как симптом проектирования оценивания с высокими ставками и ориентацией на результат, а не как следствие самих инструментов ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Связи
 

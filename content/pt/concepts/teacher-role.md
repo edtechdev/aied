@@ -1,7 +1,7 @@
 ---
 title: Docência
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,10 +11,14 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-17"
@@ -108,6 +112,8 @@ Trabalho recente expande a metáfora da orquestração em conceituações de pap
 
 - **Tradutor da governança em condições de sala de aula.** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez, Reyes Ortiz e Torrez Meruvia (2026)]] sintetizam 137 fontes em um papel de *liderança filosófica* com três fases: julgamento ético antes do uso, orientação pedagógica durante ele e tradução de política. Aqui o professor converte orientações supranacionais — privacidade, transparência, responsabilização — em condições de prompt, condições de avaliação e recusas que os estudantes podem ver sendo aplicadas. O exemplo trabalhado da revisão mantém informação pessoalmente identificável fora dos prompts e torna a modelagem explícita em vez de anunciada. O papel é argumentado, e não medido: a revisão não relata teste de se a liderança filosófica muda a prática.
 
+A substituição é rejeitada por todos os grupos consultados, e o que é visto como delegável é estreito. Entre 20 participantes oriundos de educadores, estudantes e desenvolvedores educacionais, a tecnologia foi enquadrada como assistência, e não como substituição: a única parte do papel que os participantes entregariam é a transmissão de informação, enquanto julgamento, diagnóstico e responsabilização foram descritos como em expansão, e não em retração ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). A tensão desse relato é interna a ele: os mesmos participantes descreveram o papel como crescente e como mais difícil de delimitar, o que não se encaixa nem na história da substituição nem numa história simples de ampliação.
+
 Esses papéis conectam o trabalho docente à [[distributed-cognition|cognição distribuída]], à [[situated-learning|aprendizagem situada]], à [[embodied-learning|aprendizagem corporificada]] e à [[critical-pedagogy|pedagogia crítica]], e reenquadram o professor como designer e guia ético da [[sociocultural-learning|aprendizagem mediada]] por IA, e não apenas como usuário.
 
 - **As decisões apoiadas por IA se aglomeram onde há dados comportamentais disponíveis.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] revisaram 27 estudos empíricos (2016–2025) e identificaram oito tipos de decisão docente, encontrando o apoio de IA concentrado em decisões instrucionais, de [[feedback|feedback]] e de [[assessment|avaliação]], enquanto decisões curriculares, de ambiente de aprendizagem, emocionais, éticas e administrativas raramente eram apoiadas. Painéis de [[learning-analytics|analítica da aprendizagem]] foram o sistema mais comum, processando texto e dados de log em indicadores comportamentais de desempenho e engajamento; dados [[multimodal|multimodais]] e baseados em interação, sistemas agênticos e desfechos cognitivos, metacognitivos, [[motivation|motivacionais]] e afetivos foram todos comparativamente raros nos estudos revisados. A leitura prática para instrutores é que o espaço de decisão que uma ferramenta de IA abre é delimitado pelos dados que ela exibe, de modo que a seleção de ferramentas é também uma escolha sobre quais decisões de ensino estão sendo instrumentalizadas.
@@ -184,6 +190,7 @@ O papel docente e a [[learner-identity|identidade de quem aprende]] são faces r
 Dois ensaios recentes dão números ao argumento da carga de trabalho e aos seus limites. Um ensaio randomizado por conglomerados em 68 escolas secundárias inglesas reduziu o tempo de preparação de aulas de 81.5 para 56.2 minutos por semana, uma economia de 25.3 minutos, sem perda detectada de qualidade das aulas ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy et al., 2024]]). No ASSISTments, professores que receberam resumos de tarefas por LLM viram mais estudantes iniciarem e concluírem tarefas, enquanto as notas no nível da turma não melhoraram ([[lim-llm-summaries-teachers-rct-2026|Lim et al., 2026]]). Tempo economizado e comportamento alterado; aprendizagem medida, não.
 
 ## Implicações para a prática
+
 A evidência sustenta uma ordem específica de operações para um instrutor que adota IA, em vez de uma lista de recursos a aprender.
 
 1. **Escreva a atividade antes de escolher a ferramenta.** Especifique o objetivo, a tentativa do estudante que vem primeiro e o que conta como evidência de compreensão. Ferramentas escolhidas primeiro tendem a reescrever a atividade em torno de si mesmas.

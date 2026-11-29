@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: "Aprendizagem autodirigida"
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -54,6 +58,8 @@ A pesquisa desta base de conhecimento documenta os dois lados da relação IA ge
 - **O uso irrefletido mina a SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao e Gu (2026)]] mostram que o **uso irrefletido de IA generativa** — adotar saídas de IA sem avaliação crítica — prejudica significativamente a SDL de graduandos tanto diretamente quanto pela erosão da [[self-efficacy|autoeficácia]] e da [[motivation|motivação]] (o modelo explicou 75,3% da variância da SDL; TUGA β = −0,42). O efeito negativo sobre a motivação foi mais forte em estudantes homens, e sobre a autoeficácia, mais forte em estudantes mulheres. Isso se conecta ao risco mais amplo de [[cognitive-offloading|dependência excessiva]] documentado nesta base de conhecimento.
 
 - **Uso sem orientação em escala populacional.** Em 4.062 estudantes de 136 escolas secundárias alemãs, o uso de IA generativa orientado à conclusão de tarefas e o orientado à aprendizagem cresceram ao longo de um ano letivo (d = 0,35 e 0,33), com apenas 5% dos estudantes nunca usando as ferramentas; o desempenho prévio mais baixo predisse mais uso subsequente em todas as seis disciplinas, mas nenhuma das formas de uso predisse o desempenho posterior ([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]]).
+
+- **Ferramentas de uso geral servem como auxílios de estudo autodirigido.** Em uma revisão de escopo da IA na [[medical-education|educação médica]] em países de baixa e média renda, estudantes de contextos de renda média-baixa e média-alta usaram ChatGPT, Google Bard e Perplexity para aprendizagem autodirigida, análise de cenários de caso, geração de itens, tarefas de linguagem e comunicação educacional ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Estudantes de países de baixa renda recorreram a ferramentas conversacionais acessíveis, como o Snapchat AI, para trabalhos, preparação para exames e escrita acadêmica.
 
 - **Descarregamento cognitivo e delegação.** A [[andragogy-cognitive-delegation-genai-2026|andragogia e a delegação cognitiva]] e o [[learning-by-chatting-genai-impact|aprender conversando com IA generativa]] examinam como quem aprende pode delegar trabalho cognitivo à IA de formas que contornam o processamento esforçado que a SDL exige — um modo de falha de ferramentas de outra forma apoiadoras de autonomia. [[critical-thinking-genai-scaffolding|Andaimes para o pensamento crítico com IA generativa]] e o [[test-driven-ai-assisted-learning|aprendizado assistido por IA orientado a testes]] modelam desenhos mais produtivos.
 

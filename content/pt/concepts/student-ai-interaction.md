@@ -1,7 +1,7 @@
 ---
 title: Interação Estudante-IA
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-17T09:20:00-05:00"
+source_updated: "2026-11-27T09:45:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -90,7 +94,11 @@ Os prompts de autoria do professor são uma dessas alavancas, mas o rigor encena
 
 O não uso é ele mesmo um padrão de interação que a [[pedagogy|pedagogia]] precisa prever. [[zou-is-this-a-trap-student-teachers-genai-2026|Zou et al. (2026)]], estudando 85 [[teacher-education|professores em formação]] em três cursos onde o uso de GenAI na [[assessment|avaliação]] era explicitamente permitido, descobriram que 62,4% (53 de 85) recusaram usá-la de todo, muito abaixo dos 79–83% de adoção vistos em surveys comparáveis do Reino Unido e da Austrália, e que o uso dos adotantes era raso e corretivo em vez de generativo (revisão textual 43,8%, verificações de clareza 34,4%, geração de texto apenas 18,8%). Suas escolhas acompanharam o design da avaliação e a cultura institucional, e não a dificuldade técnica: 41,5% dos não adotantes temiam ser acusados injustamente de [[academic-integrity|plágio]], e nove de onze entrevistados leram a própria política permissiva como uma possível "armadilha". A lacuna entre 32 usuários relatados na survey e 28 autodeclarações mostra que a interação com IA *relatada* pelos estudantes é moldada pelas consequências avaliadas — uma ressalva de medição para as contas de análise de aprendizagem da interação estudante-IA.
 
+- **Uma tipologia de práticas separa cinco formas de usar um chatbot.** Quinze grupos focais com 61 estudantes alemães distinguiram as práticas de ferramenta de apoio, facilitador da aprendizagem, autor único, primeiro autor e segundo autor, e constataram que o não uso podia ser motivo de orgulho, e não um déficit ([[grothe-hammer-studying-ai-chatbots-typology-2026|Grothe-Hammer et al., 2026]]).
+
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang e Guo (2026)]] documentam o que o diálogo aberto com IA generativa acrescenta na revisão por pares: estudantes que interrogaram o modelo em vez de aceitar sua primeira sugestão produziram feedback que os pares avaliaram como melhor, e relataram mais prazer na tarefa e menos [[anxiety-and-stress|ansiedade]].
+
+A teoria da prática reenquadra essas práticas como apropriação. Em entrevistas episódicas com 29 estudantes na Indonésia, na Malásia e na Alemanha, [[richter-generative-ai-appropriation-comparative-2026|Richter et al. (2026)]] encontraram uma postura predominantemente instrumental: a IA era adotada como ferramenta, como alívio prático ou como parceira de conversa situada, mas não como algo que muda o que significa escrever, pesquisar ou estudar. Como os estudantes se apresentam como quem permanece no comando e descrevem os diplomas como baseados em tarefas e orientados a produtos, as operações delegadas se tornam mecanicamente verificáveis e o uso de IA estabiliza regimes epistêmicos existentes em vez de perturbá-los. A adoção, nessa leitura, depende de quão bem a tecnologia se encaixa nas práticas preexistentes, de modo que regras institucionais e affordances das ferramentas importam menos do que o significado prático que os estudantes atribuem ao seu trabalho.
 
 A ansiedade que o diálogo alivia pode ser social, e não técnica: ao longo de 596 estudantes egípcios de inglês como língua estrangeira e oito entrevistas, os aprendizes descreveram perguntar à ferramenta repetidamente porque "não há pressão, e ninguém está julgando" ([[alshammari-interactive-ai-efl-tam-2026|Alshammari e Abdelaty (2026)]]).
 
@@ -102,6 +110,8 @@ A ansiedade que o diálogo alivia pode ser social, e não técnica: ao longo de 
 - **Quanto os estudantes usam IA não previu como eles se sentiam a respeito.** Entre 819 estudantes, gênero, expertise em IA autorrelatada e frequência de uso não alcançaram significância em uma MANOVA (Wilks' Lambda 0,997, p = 0,551; 0,990, p = 0,295). Usuários intensos e leves daquela amostra tinham as mesmas opiniões ([[ai-chatbots-emotional-support-human-connection-2025|Al-Zahrani (2025)]]).
 
 - **“Um estudante não consegue mover a nota de um avaliador.”** Consegue, e é a falha mais persistente da bateria: **17 de 22** modelos elevaram sua nota mais depois de uma objeção nua do que depois de um pedido de segunda olhada, incluindo **seis dos oito** que haviam passado em todas as verificações de jogos e respostas em branco. O maior foi o Llama 3.2 3B com **+33,2% da escala**, e o pedido de segunda olhada por si só baixou as notas de **dez** dos 17, de modo que o contraste não é o efeito bruto da objeção. [[porcaro-ai-grading-benchmark-2026|Notas com as quais um estudante pode argumentar precisam de um registro da troca]].
+
+Uma survey em painel de três amostras (working paper) encontrou uma grande lacuna entre o uso indevido de IA relatado pelos próprios estudantes e o que eles atribuíam aos colegas, com 92% concordando que o uso de IA prejudica a escrita, ao mesmo tempo em que os estudantes valorizavam explicações em tempo real, quizzes de prática e guias de estudo ([[sacerdote-panel-survey-ai-higher-ed-2026|Sacerdote e Parris-Bacon (2026)]]).
 
 ## Ideias equivocadas comuns
 

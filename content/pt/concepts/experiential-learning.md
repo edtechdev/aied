@@ -1,16 +1,20 @@
 ---
 title: Aprendizagem Experiencial
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -40,7 +44,7 @@ A aprendizagem experiencial está intimamente relacionada ao [[active-learning|a
 
 ## Como a aprendizagem experiencial aparece na pesquisa da base de conhecimento
 
-- **Substituição emergencial, com uma rubrica para saber até onde ela leva.** [[ai-personas-fieldwork-experiential-learning-2026|Elhajj et al. (2026)]] documentam uma substituição forçada pelo conflito de 2024 no Líbano: estudantes de um curso de graduação em Aprendizagem Experiencial na Universidade Americana de Beirute, impossibilitados de alcançar comunidades para avaliações de necessidades, entrevistaram personas de partes interessadas geradas pelo ChatGPT em seu lugar. Dois avaliadores pontuaram todos os dez prompts de grupo e acharam a divisão instrutiva — alinhamento com os objetivos educacionais (média 5,00) e diversidade de perspectivas (4,90) foram fortes, enquanto autenticidade e realismo (4,38) e especialmente dinâmica e coerência de grupo (3,80, com um grupo focal de 30 personas colapsando em entrevistas sequenciais) e limitações e lacunas (3,20) foram fracos, o último porque achatamento emocional, ausência de contradição e especificidade cultural rasa recorreram em todo contexto. A conclusão dos autores é uma fronteira, não um veredicto: personas funcionam como ensaio e como paliativo onde o acesso é impossível ou inseguro, mas não onde a complexidade emocional, a especificidade cultural e a dinâmica interpersonal *são* o objetivo de aprendizagem. Sua mitigação é estrutural — emparelhar role-play simulado com entrevistas reais para que os estudantes possam comparar, e treinar os estudantes a interrogar a saída da persona quanto a viés e generalização, em vez de tratá-la como evidência de campo.
+- **Substituição emergencial, com uma [[rubrics|rubrica]] para saber até onde ela leva.** [[ai-personas-fieldwork-experiential-learning-2026|Elhajj et al. (2026)]] documentam uma substituição forçada pelo conflito de 2024 no Líbano: estudantes de um curso de graduação em Aprendizagem Experiencial na Universidade Americana de Beirute, impossibilitados de alcançar comunidades para avaliações de necessidades, entrevistaram personas de partes interessadas geradas pelo ChatGPT em seu lugar. Dois avaliadores pontuaram todos os dez prompts de grupo e acharam a divisão instrutiva — alinhamento com os objetivos educacionais (média 5,00) e diversidade de perspectivas (4,90) foram fortes, enquanto autenticidade e realismo (4,38) e especialmente dinâmica e coerência de grupo (3,80, com um grupo focal de 30 personas colapsando em entrevistas sequenciais) e limitações e lacunas (3,20) foram fracos, o último porque achatamento emocional, ausência de contradição e especificidade cultural rasa recorreram em todo contexto. A conclusão dos autores é uma fronteira, não um veredicto: personas funcionam como ensaio e como paliativo onde o acesso é impossível ou inseguro, mas não onde a complexidade emocional, a especificidade cultural e a dinâmica interpersonal *são* o objetivo de aprendizagem. Sua mitigação é estrutural — emparelhar role-play simulado com entrevistas reais para que os estudantes possam comparar, e treinar os estudantes a interrogar a saída da persona quanto a viés e generalização, em vez de tratá-la como evidência de campo.
 - **Laboratórios de cibersegurança:** a [[genai-cybersecurity-ocr-multimodal-instruction-2025|instrução de cibersegurança assistida por LLM]] integra um assistente instrucional de [[generative-ai|IA generativa]] a uma plataforma de laboratório virtual, apoiando a construção experiencial de habilidades práticas.
 - **Projetos de robótica:** [[bots-blocks-project-based-robotics-education-2026|Bots and Blocks]] usa uma abordagem baseada em projetos e prática para ensinar robótica, abordando a falta de experiência prática em programas clássicos.
 - **Simulação e aprendizagem incorporada:** o [[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]] permite que iniciantes experimentem com robôs simulados, e a interação com robôs [[embodied-learning|incorporada]] ancora a aprendizagem na experiência direta.

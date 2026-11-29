@@ -1,7 +1,7 @@
 ---
 title: Viés de automação
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,10 +10,14 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -78,6 +82,8 @@ A lacuna mais aguda está no ponto do julgamento. [[human-in-the-loop-ai-scoring
 
 Um experimento de supervisão de segurança agora fornece a medição em um contexto adjacente. Entre 416 avaliadores e 3.957 itens, apresentar os candidatos do modelo antes da resposta humana derrubou a acurácia dos avaliadores nos itens em que o modelo errava de 36.7% para 20.6%, enquanto a acurácia subiu 7.3 pontos nos itens em que o modelo acertava ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). Os avaliadores se tornaram mais acurados no geral e menos capazes de capturar os erros que estavam ali para capturar, que é o viés operando como os autores da avaliação nacional suspeitavam: a resposta da máquina define o enquadramento, e o humano se ajusta dentro dele.
 
+Uma versão voltada a professores agora foi executada sobre conteúdo, e não sobre notas. [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] pediram que 303 professores do ensino fundamental revisassem doze respostas de IA contendo erros plantados; 49,2% não sinalizaram nada, e d′ = 0,287 contra c = 1,105 descreve mais omissão do que cegueira.
+
 ### Painéis de analítica e a alegação de humano no circuito
 
 [[in-the-loop-educational-ai-learning-sciences-2026|A revisão das ciências da aprendizagem sobre IA educacional no circuito (2026)]] dá ao padrão sua forma geral: painéis inferem participação a partir de cliques, o [[writing-education|feedback automatizado de escrita]] privilegia características superficiais em detrimento do argumento, e semáforos de alerta precoce pré-interpretam trajetórias. O viés de automação agrava cada um deles, e a revisão trata a [[trust|confiança]] como um resultado sociotécnico moldado pela transparência, pela competência percebida e por um direito significativo de anular, e não como uma atitude estável.
@@ -94,13 +100,15 @@ O conceito chega ao pipeline de pesquisa pela anotação. [[ground-truth-reliabi
 
 Para os estudantes, o mecanismo diz respeito a quem recebe o crédito pelo pensamento. [[polished-artifacts-fragile-engagement-2026|A análise CSCL de artefatos polidos (2026)]] fundamenta sua vertente sociocognitiva no viés de automação — atribuir à IA maior competência epistêmica do que a situação justifica — e a emparelha com uma segunda vertente em que produtos externos polidos induzem fechamento. [[page-cognitive-partnership-cycle-human-ai-2026|O ciclo de parceria cognitiva (2026)]] lista o viés de automação entre quatro modos de falha que deixam a iteração substituir o pensamento, ao lado do [[cognitive-offloading|descarregamento]], da ilusão de compreensão e da amplificação recursiva de erros. [[eight-mode-ai-engagement-typology-2026|A tipologia de engajamento (2026)]] o trata como um modo entre oito: perguntar ao modelo o que diz a literatura é um movimento de Oráculo cujo risco característico é aceitar a resposta.
 
-Dois artigos argumentam que o contrapeso é uma disposição, não uma regra. [[assessing-student-drive-framework-2025|O framework Drive (2025)]] propõe a [[agency|agência humana]] ativa como salvaguarda cognitiva contra o viés de automação e a atrofia de habilidades que segue o descarregamento. [[sun-llm-nursing-education-professional-identity-2026|A revisão de enfermagem (2026)]], lendo 489 estudos em 47 países através da aquisição de habilidades de Benner, da teoria da carga cognitiva, do viés de automação e da formação de identidade de Wenger, conclui que a mesma ferramenta ajuda ou prejudica dependendo de ela deslocar trabalho extrínseco à competência ou trabalho constitutivo dela.
+Dois artigos argumentam que o contrapeso é uma disposição, não uma regra. [[assessing-student-drive-framework-2025|O framework Drive (2025)]] propõe a [[agency|agência humana]] ativa como salvaguarda cognitiva contra o viés de automação e a [[deskilling|perda de habilidades]] que segue o descarregamento. [[sun-llm-nursing-education-professional-identity-2026|A revisão de enfermagem (2026)]], lendo 489 estudos em 47 países através da aquisição de habilidades de Benner, da teoria da carga cognitiva, do viés de automação e da formação de identidade de Wenger, conclui que a mesma ferramenta ajuda ou prejudica dependendo de ela deslocar trabalho extrínseco à competência ou trabalho constitutivo dela.
 
 ### Quando o viés é nomeado como risco em vez de medido
 
 Uma grande parte do corpus lista o viés de automação em um modelo de ameaças sem testá-lo, e a distinção importa para o peso que o conceito pode carregar. [[ahmadfard-interactive-oer-review-2026|A revisão de REA interativos (2026)]] o inclui entre riscos recorrentes que erosionam a agência de estudantes e professores, listado em vez de medido. [[alshahrani-health-sciences-ai-use-2026|O levantamento em ciências da saúde (2026)]] lê as preocupações [[ethics|éticas]] de 310 estudantes como um argumento para [[professional-training|formação profissional]] que cubra explicitamente o viés de automação. [[ai-literacy-legal-translation-2026|O estudo de tradução jurídica (2026)]] pede que pós-edição e verificação sejam ensinadas como habilidades avaliadas, nomeando as pressões de viés de automação e de ilusão de qualidade que tornam erros de tradução fáceis de passar despercebidos. [[morales-cevallos-ai-forensic-science-education-2026|A revisão em ciências forenses (2026)]] encontra o viés de automação documentado nos estudos incluídos e propõe exercícios baseados em casos construídos a partir de falhas relatadas. [[rana-genai-design-thinking-2025|O estudo de design thinking (2025)]] o converte em requisito de desenho: [[scaffolding|andaimes]] que mantêm o julgamento humano no centro, contrariando tanto o descarregamento quanto o viés de automação.
 
 Um viés diferente se situa na saída, e não no usuário. Em Esmeraldas, Equador, 90 atores educacionais e comunitários descreveram ferramentas de imagem alterando o tom de pele, a textura do cabelo e os traços faciais de participantes afro-equatorianos, um deles chamando isso de "uma forma de racismo, mesmo que digital" — um dano representacional que nenhuma métrica de acurácia registra ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
+
+Um experimento na educação odontológica manipulou apenas o rótulo de fonte em recomendações idênticas e encontrou taxas próximas de deferência e de correção sob atribuições de IA e de docentes, com estimativas imprecisas demais para estabelecer equivalência ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]]).
 
 ## Onde a evidência é escassa, mista ou invertida
 

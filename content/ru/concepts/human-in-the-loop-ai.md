@@ -10,10 +10,14 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -26,6 +30,7 @@ connected_concepts: [pedagogical-patterns, automation-bias, guardrails, formativ
 connected_articles: [shi-human-ai-complementarity-safety-2026, zhai-science-literacy-generative-ai-coherence-2026, fonteles-embodied-learning-human-in-the-loop-multimodal-2026, lee-learner-question-types-ai-education-2026, ilieva-agentic-genai-higher-education-2026, ko-hughes-vsd-student-centered-its-2026, human-in-the-loop-ai-scoring-national-assessment-2026, ai-teammate-task-distribution-medical-training-2026, agentic-ai-education-scoping-review, becerra-aicofe-feedback-2026, calibrating-trustworthiness-llm-education-2026, code-gen, cong-confidence-asag-2026, chen-teacharena-language-agents-realistic-teaching-2026, llm-difficulty-calibration-programming-exams-2026, llms-do-not-grade-essays-like-humans-2026, kim-ai-andragogy-2026, scaffolding-systematic-reviews-2026, ai-assisted-instructor-supervised-grading-feedback, lopez-pernas-llm-appropriate-student-support-2026, breideband-community-builder-cobi-2026, cvengros-grading-handwritten-chemistry-ai-2026, falahat-chatgpt-grading-pharmacy-exams-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, ai-standardized-patient-scaffolding-medical-2026, tripartite-feedback-framework-ai-assessment-2026, adapted-stories-social-story-intervention-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, llm-grading-assistants-public-health-2026, when-students-prefer-ai-scoring-feedback-2026, student-query-demand-hybrid-ai-support-2026, in-the-loop-educational-ai-learning-sciences-2026, tuo-armada-multi-agent-debate-overreliance-2026, capodieci-humanities-hil-2026, teeni-control-ai-by-design-human-learning-2026]
 
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
+updated: "2026-11-29T13:58:37-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -100,6 +105,7 @@ Kim, Baek, and Kwak (2026) распространяют HITL на [[video-educat
 - Развёрнутый человеческий надзор может означать маршрутизацию утверждения, а не суждение о качестве: в гибридной системе запросов поле принятия кодировало только то, отличался ли разрешающий от спрашивающего, и никакая мера не оценивала качество ответа [[student-query-demand-hybrid-ai-support-2026|Gupta et al. (2026)]].
 
 ## Где HITL появляется в исследованиях
+
 - **Автоматическое оценивание и проверка работ:** системы HITL сочетают генерацию и оценивание с помощью ИИ с валидизацией человеком в оценивании коротких ответов ([[cong-confidence-asag-2026|Cong et al., 2026]]), оценивании самообъяснений ([[llm-automated-assessment-student-self-explanations|Lekshmi-Narayanan et al., 2026]]) и [[automated-essay-scoring|оценивании эссе]] ([[psyscore-essay-scoring-zpd-feedback|Xia et al., 2026]]). [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]] инстанцируют это в высокозначимом оценивании рукописных работ по общей [[chemistry-education|химии]]: поскольку надёжность [[multimodal|мультимодального]] LLM варьируется по формату ответа (текстовые ответы и ответы с химическими реакциями надёжны, тогда как рисунки и графики оцениваются хуже случайного) и ложные срабатывания не выявляются студентами, они преобразуют исходные оценки ИИ в политику выборочного принятия или отсрочки, используя фильтры уверенности — пороги частичного кредита, порог риска на основе [[item-response-theory|IRT]] и исключение по типу задачи, — откладывая неопределённые и графические пункты людям, подход, который авторы связывают с [[regulation|регуляторными]] рамками, обозначающими ИИ в [[assessment|образовательном оценивании]] как высокорисковый и предписывающими документированный человеческий надзор.
 - **Системы обратной связи:** требуют документированного человеческого надзора.
 - **Операциональное оценивание HITL в национальном оценивании (2026):** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] инстанцируют HITL в институциональном масштабе на экзамене Acredita EB в Уругвае. Поскольку ошибки оценщика на базе LLM систематически консервативны (занижение оценки), рабочий процесс использует логику точки решения, которая маршрутизирует проверку человеком точно тем кандидатам, чей исход сдачи или несдачи зависит от секции письма, — отмеченные ИИ как сданные ответы принимаются с уверенностью, тогда как отмеченные ИИ как несданные (15,3–16,5% случаев) проверяются экспертными оценщиками, сокращая нагрузку полного оценивания не менее чем на 50% при остаточном риске сдачи при ошибке ИИ всего 0,2–0,6%. Это HITL как стратегия распределения ресурсов: люди разрешают спорные случаи именно там, где консервативная предвзятость ИИ иначе изменила бы высокозначимые исходы.
@@ -130,6 +136,8 @@ Kim, Baek, and Kwak (2026) распространяют HITL на [[video-educat
 - **Надзор за советами по внедрению ИИ.** Поскольку [[conversational-ai|конверсационные ИИ]]-системы, к которым обращаются скептичные пользователи, могут быть предрасположены поощрять внедрение, человеческий надзор и независимая оценка существенно необходимы. Аудит, показывающий, что большинство передовых моделей перенаправляют скептичный [[k-12|K–12]] персонал в сельских районах к [[student-engagement|вовлечению]], подчёркивает необходимость прозрачных, аудируемых советов об ИИ, а не некритического упования.
 
 Насколько сильна эта гарантия, зависит от [[automation-bias|автоматизационной предвзятости]]. Просто формальная возможность принять или отклонить не помещает человека внутрь производства суждения, если он уступает выводу, а слепого сравнения, которое показало бы, как часто это происходит, никто не проводил.
+
+[[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] измерили эту проверку на 303 преподавателях начальных классов, которые просматривали двенадцать ответов ИИ со встроенными ошибками: 49.2% не отметили ничего, а разложение по теории обнаружения сигналов (d′ = 0.287, c = 1.105) локализует сбой в нежелании отмечать, а не в неспособности различать.
 
 ## Распространённые заблуждения
 

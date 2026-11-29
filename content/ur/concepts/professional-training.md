@@ -9,12 +9,16 @@ pedagogy: [lifelong-learning]
 audience: [instructors, administrators, learners]
 level: [adult learning, higher ed]
 confidence: high
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 translation_of: "concepts/professional-training"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"

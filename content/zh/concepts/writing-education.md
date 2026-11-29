@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: 写作
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-18T03:04:04-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -12,10 +12,14 @@ level: [higher ed]
 connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]
 confidence: high
 translation_of: concepts/writing-education
-source_updated: "2026-11-17T18:50:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -48,9 +52,8 @@ connected_videos: [does-ai-make-you-a-better-writer]
 
 ### 人工智能在写作教育研究中的体现
 
-- **自动作文评分：** [[automated-essay-scoring|自动作文评分]] 系统，如 [[choi-anchor-aes-prompting-2025|基于锚点的人工智能辅助评分]] 与 [[aiawe-automated-writing-evaluation|AIAWE]]，大规模评估学生写作，提出关于 [[assessment-validity|构念效度]] 与把写作还原为可测量特征的问题。对于西班牙语的简短议论文写作（约 150–200 词），人工智能评分的一致性随量规维度急剧变化（[[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al., 2026]]）：结构与语域取向的条目 —— 引言、结论、语域、名词一致性、主谓一致 —— 在 2025 版中达到了与人类评分者的中等机会校正一致性，而微观语言条目（词汇、句法、标点、连接词、论证）停留在轻微到一般的区间。这提示大模型协助对宏观话语特征最有辩护力，而低层语言规范应保留确定性工具或 [[human-in-the-loop-ai|人工复核]]。
+- **自动作文评分：** [[automated-essay-scoring|自动作文评分]] 系统，如 [[choi-anchor-aes-prompting-2025|基于锚点的人工智能辅助评分]] 与 [[aiawe-automated-writing-evaluation|AIAWE]]，大规模评估学生写作，提出关于 [[assessment-validity|构念效度]] 与把写作还原为可测量特征的问题。对于西班牙语的简短议论文写作（约 150–200 词），人工智能评分的一致性随[[rubrics|量规]]维度急剧变化（[[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al., 2026]]）：结构与语域取向的条目 —— 引言、结论、语域、名词一致性、主谓一致 —— 在 2025 版中达到了与人类评分者的中等机会校正一致性，而微观语言条目（词汇、句法、标点、连接词、论证）停留在轻微到一般的区间。这提示大模型协助对宏观话语特征最有辩护力，而低层语言规范应保留确定性工具或 [[human-in-the-loop-ai|人工复核]]。
 - **一种取决于质量的倾斜。**开箱即用的 GPT 与 Llama 评分者与人类评分者的一致性较弱（QWK 0.17–0.28，而两个人类之间为 0.72），给短而不成熟的作文过高评分，又因微小的表层错误给更长、更强的作文过低评分（[[llms-do-not-grade-essays-like-humans-2026|Mathew 等（2026）]]）。
-- **评更多样本，而非更大的模型。** 在一项 3–6 年级的普遍筛查研究中，大模型比较判断分数与研究者量规收敛（r = .59–.73），把三轮筛查波平均提高了效标效度（ELA 量表 β = .68–.74，熟练度 AUC = .82–.86），而更强的模型能力或更高的成本增益甚微（[[llm-comparative-judgment-writing-screening-2026|Mercer & Reed (2026)]]）。
 
 一致性是语料的属性，而非评分者的属性：[[automated-scoring-marketing-posts-agreement-2026|Li (2026)]] 用确定性规则、[[llm|大模型]] 与等权混合方法给 60 篇学生营销帖子评分 —— 大模型以 ICC(2,1) = .435 领先，而混合方法的 .266 保留了规则的负向偏误 —— 加入 15 个低质量锚定点把大模型抬到 .846。
 
@@ -112,6 +115,10 @@ connected_videos: [does-ai-make-you-a-better-writer]
 ### 关联
 
 写作教育连接到 [[automated-essay-scoring|自动作文评分]]、[[ai-feedback-quality|AI 反馈质量]]、[[academic-integrity|学术诚信]]、[[cognitive-offloading|认知外包]]、[[ai-literacy|AI 素养]]、[[language-learning|语言学习]]、[[formative-assessment|形式性评估]]、[[peer-assessment|同伴互评]]、[[metacognition|元认知]]、[[self-regulated-learning|自我调节学习]] 与 [[higher-ed|高等教育]]。这是一个人工智能的能力与风险都高度可见的领域，使它成为研究人工智能如何转变教学法、[[assessment|评估]] 以及作者身份与 [[agency|学习者自主性]] 之本质的富饶场域。
+
+修改后的草稿并不证明无辅助的写作。[[almashour-algorithmic-fluency-illusion-l2-writing-2026|Almashour 等（2026）]]在 AI 支持下把 108 篇二语草稿在 20 分量规上提高了 3.36 分，但修改后的信心与 7–14 天后在无 AI 条件下写出的文本仅相关 .46。
+
+学生实际划出的边界比政策更精细。在一门允许一篇 GAIT 辅助作文、禁止其余作文的一年级文学分析课程中，[[lewin-appreciation-struggle-academic-writing-2026|Lewin 与 Farraj（2026）]]在学期前后访谈了 18 名英语专业学生。学生把这些工具同时框定为导师与拐杖，只接受限于微任务、有边界且可检视的使用。他们把解释性主张的提出、有理据的分析与作者声音描述为“不可委托”。被允许的那篇作文在表层打磨上有所改善，但教师对三篇论文的反馈始终回到论点具体性、证据选择与论证支撑——正是学生拒绝交出的那部分工作。在他们的叙述中，挣扎是成为写作者本身的一部分，而不是它的障碍。
 
 ## 生成式 AI 对任务提出了什么要求
 

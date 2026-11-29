@@ -1,17 +1,21 @@
 ---
 title: Güven
 created: "2026-10-14T22:05:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
 ethics: [trust]
 confidence: high
 translation_of: concepts/trust
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -46,6 +50,8 @@ Güven yalnızca bir ilke değil, ölçülmüş bir kayıptır. [[gillette-partn
 ## YZ sistemlerine güven
 
 Bu bilgi tabanındaki [[research-methods-aied|araştırma]], öğrenenlerin YZ tarafından üretilen yönlendirmeye ne zaman yerinde biçimde güvendiğini inceler. [[ai-fallibility-warning-help-seeking|YZ’nin hataya açık olduğuna dair uyarılar]] kalibrasyonu iyileştirebilir: öğrencilere bir YZ öğretmeninin hata yapabileceğini söyleyen basit bir şeffaflık müdahalesi, bir matematik ITS’sinde [[help-seeking|yardım arama]] (yardım arama) davranışını artırmıştır; bu, dürüst sınırların yerinde bel bağlamayı zayıflatmak yerine güçlendirdiğini düşündürür. Öğrenme mühendisleriyle birlikte [[calibrating-trustworthiness-llm-education-2026|güvenilirlik ölçütlerinin birlikte tasarlanması]], güvenin farz edilen yetenekten çok gözlemlenebilir, üzerinde uzlaşılan ölçütler üzerine kurulduğunu göstermektedir. [[fouad-bentley-trust-utility-gap-physics-2026|Fizik]] ve [[t2i-competence-paradox-2026|görüntü üretimi]] çalışmaları, kalıcı bir *güven-fayda uçurumunu* ortaya koyar — kullanıcılar bir aracın görünür yetkinliğini bir görevdeki gerçek güvenilirliğiyle tartmak zorundadır. En küçük yaştaki kullanıcılar arasında [[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin (2025)]], çocukların %52’sinin (6–14 yaş) yaşa uyarlanmış bir sohbet robotuna genel olarak güvendiğini, %35’inin ona bir öğretmen ya da arkadaş gibi güvendiğini ve yaklaşık üçte birinin ona sırlarını paylaşmaya istekli olduğunu bulmuştur; çocuklar ayrıca cevabını bildikleri sorularla etkin biçimde inandırıcılığını sınamış ve güvende istatistiksel olarak anlamlı sınıf düzeyi farklılıkları görülmemiştir — bu, erken dönemde güvenin eleştirel değerlendirmeden önce nasıl oluşabildiğini gösterir.
+
+**İlişkisel güven, bir sistemin karşılık verebileceğinin önüne geçebilir.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]], talep üzerine sunulan bir özenle karıştırılan simüle edilmiş empatinin sohbet robotlarının en ağır riski olduğunu savunur; çünkü kullanıcılar karşılık veremeyen bir arayüze içini döker. Sık kullananlarla yapılan görüşmeler, güvenlik sistemleri devreye girdiğinde yaşanan keskinliği — en çok önem verilen anlarda güvenlik raylarınca geri çevrilmeyi de kapsayacak biçimde — betimler.
 
 Bir sistem *ne olduğu* hakkında — sadece ne yapabildiği hakkında değil — şeffaflık da kalibrasyonu etkiler: Amico eşlik prototipi kimliğini ve sınırlarını açıkça belirtmiş olup İtalya–Çin pilotunda öğrenenler onu özerk bir öğretmen ya da ilişkisel bir yedek değil, sınırları belli bir destek aracı olarak tanımıştır; bu da insan biçiminde aşırı güveni önlemiştir ([[ai-pedagogical-accompaniment-amico|Benedetti (2026)]]).
 

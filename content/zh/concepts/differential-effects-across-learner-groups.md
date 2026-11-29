@@ -1,7 +1,7 @@
 ---
 title: 不同学习者群体间的差异效应
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,10 +13,14 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -57,6 +61,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 **单一群体研究不是差异效应研究。** 该领域的大部分文献在没有对照组的情况下测量一个群体。[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang 等（2024）]]汇总了 29 项针对 AI 用于残障学生的（准）实验研究，发现中等强度的正效应（Hedges' g = 0.588，95% CI [0.349, 0.826]）——但没有神经典型对照组。这告诉你的是干预有帮助，而不是它以不同方式帮助了这个群体。
 
 **亚组分析通常规模过小，无法回答问题。** [[ai-tutoring-micro-rct-gcse-science-2026|GCSE 科学微随机对照试验]]异常明确：其"处理 × 身份"交互效应为 0.57 分（95% CI −2.25 至 3.39），分层估计一组为 g = 0.28（95% CI −0.04 至 0.59），另一组为 g = 0.35（95% CI 0.18 至 0.52）。与零重叠的亚组区间是留给本地试点的问题，而非全班规则的基础。
+
+**平均可以改善，而分布同时分裂。**[[li-visual-ai-equity-tension-2026|Li 等人（2026）]]发现，一个结构化视觉 AI 辅导系统在可用性与被感知有效性上的评分高于文本聊天机器人，然而同一批数据也显示，先前聊天机器人使用体验不佳的学习者、以及在平板或手机上而非笔记本电脑上工作的学习者给出了更低的评分。
 
 **人口统计属性通常是模拟的。** 真实学习者的人口统计信息很少被附加到模型输入上，因此审计改用人设。[[demographic-signals-llm-student-assessment-2026|Rooein、Benedetto 与 Hovy（2026）]]在三个教育任务上、在模型默认、显式人设与隐式历史三种条件下运行了六个指令微调模型——共 192,480 次推理调用——发现显式人设与*隐式*对话历史都会改变模型行为。他们的区分值得保留：意识到学习者差异可能是可取的（为学习者的第一语言调整反馈），而当同样的敏感性改变了对相同作业的判断时，它就是一种伤害。
 

@@ -1,7 +1,7 @@
 ---
 title: 교육학적 동반자 관계
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,10 +10,14 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -80,7 +84,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 - **[[collaborative-learning|협력 학습]]:** 둘 다 함께 일하는 것을 포함하지만, 협력 학습은 전형적으로 설계된 활동 안에서 학생들이 *서로 함께* 배우는 것을 가리키는 반면, 교육학적 동반자 관계는 학생과 교직원이 교육 자체의 *설계*에 협력하는 것을 중심에 둡니다.
 - **[[student-engagement|학생 참여]]:** 동반자 관계는 깊은 형태의 참여이지만, 참여는 학습에 대한 학생의 관여를 묘사하는 반면, 동반자 관계는 학생들이 그 학습을 형성하는 책임을 공유하는 변화된 권력 관계를 묘사합니다.
 - **[[teacher-role|교수]]:** 동반자 관계는 교사의 역할을 지식의 유일한 권위자이자 관리자에서 공동 설계자이자 지적 안내자로 재정의하되, 교수진의 전문성을 훼손하지 않습니다.
-- **[[assessment|평가]]와 [[authentic-assessment|실제적 평가]]:** 평가 공동 설계 — 평가 기준에서 루브릭, 평가 형식 전체에 이르기까지 — 은 동반자 관계의 중심 영역이며, AI는 평가에서 진정한 공동 설계의 필요성과 난이도를 모두 증폭시켰습니다.
+- **[[assessment|평가]]와 [[authentic-assessment|실제적 평가]]:** 평가 공동 설계 — 평가 기준에서 [[rubrics|루브릭]], 평가 형식 전체에 이르기까지 — 은 동반자 관계의 중심 영역이며, AI는 평가에서 진정한 공동 설계의 필요성과 난이도를 모두 증폭시켰습니다.
 - **[[educational-policy-ai|교육 AI 정책]]와 [[governance|AI 거버넌스]]:** 동반자 관계는 정책과 거버넌스로 확장되어, 학생을 AI 정책의 수동적 대상이 아닌 공동 창작자로 자리매김합니다.
 - **[[equity-in-ai-education|형평성]]와 [[inclusive-learning|포용적 학습]]:** 동반자 관계는 더 공평한 형태의 교육 참여로 주장되며, 교육 의사결정에서 흔히 배제되는 목소리들 — 특히 역사적으로 소외되거나 주변화된 학생들의 목소리 — 을 중심에 둡니다.
 

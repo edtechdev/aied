@@ -9,11 +9,15 @@ confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 translation_of: concepts/change-management
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -73,6 +77,8 @@ Stratejinin altyapının önüne geçtiği kurumlarda iş yığılır: Güney Af
 **[[administrator|Yöneticiler]] ve [[educational-policy-ai|politika yapıcıları]] için** kanıt, ulusal politikanın yukarıdan aşağıya emirler yayımlamak yerine somut öğretim üyesi desteğine dönüştürülmesini; yani aspirasyonel strateji belgeleri yerine katılımcı yönetişim, altyapı yatırımı ve kapasite oluşturmayı savunur. **Öğretim üyeleri için** değişim yönetimi, benimseyenden sorgulamaya dayalı deneyciye geçmek, [[pedagogical-partnerships|öğrencileri ortak olarak katılıma davet etmek]] ve reformu aylar içinde bayatlayabilecek araçlardan ziyade kalıcı pedagojik ilkelerde çırağlamak anlamına gelir — mesleki gelişimin tek başına araç kullanımı yerine tam bir tasarım döngüsünü (gereksinim değerlendirmesi, geri bildirim) hedeflemesi gerektiği koşuluyla; bunu [[dot-framework-survey-2026|DOT çerçevesi anketi]] göstermektedir.
 
 Lisans matematikte on yıllık bir yayılım yayını çizen kurumsal bir örnek olay, bireysel girişimden ve akran atölyelerinden ortak fakültelik lisanslamaya ve merkezî finansmana uzanan bir geçişi izler ([[flipped-classroom-ai-assessment-math-2026|Law, 2026]]).
+
+[[learning-environments-as-systems|Öğrenme ortamları olarak sistemler]] bunun için analitiği sağlar: tek bir düzeye yönelen bir değişim çabası diğer düzeylerde etkiler üretir; dolayısıyla iş yüküne, satın almaya ya da politikaya hiç ulaşmayan bir öğretim üyesi gelişim programı, yeni uygulamanın ayakta kalıp kalmayacağını belirleyen koşulları değiştirir.
 
 Ders yeniden tasarımı, kurumların varsaymak yerine bütçelemesi gereken bir maliyet taşır: YZ ile bütünleşik bir dersin benimsenmesi, süregelen herhangi bir uyarlamadan önce ders başına yaklaşık 15 ila 20 saatlik yeniden tasarım işi gerektirmiştir [[packard-thinking-partner-framework-adult-learners-2026|Packard ve ark. (2026)]].
 - **Katılım coşkuyla değil kapasite ve eğilimle açıklanır.** Değerlendirme pratiğine yönelik bir çerçeve, dengesiz GenAI benimsemesinin dirençten çok dört koşulu yansıttığını savunur: kapasite, eğilim ve bunların çevresindeki destekler ile kısıtlar. Aynı çerçeve, tek bir atölyenin sözcük dağarcığı kurduğunu ama yargı kurmadığını belirtir ([[aalhe-capacity-disposition-genai-assessment-2026|Miller, 2026]]). Eksik koşulu adlandırmak, bir kurumun eğitmesi, kaynak ayırması ya da teşviki değiştirmesi gerektiğini söyler.

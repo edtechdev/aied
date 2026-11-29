@@ -1,7 +1,7 @@
 ---
 title: Sanal ve Artırılmış Gerçeklik
 created: "2026-10-14T21:32:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -9,10 +9,14 @@ ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -63,7 +67,7 @@ Onun boşlukları, bu kalıbın güncel sınırını tanımlar. Değerlendirme, 
 
 Eksik kalan bu ölçüme ilişkin bugüne kadarki en net girişim klinik bir ortam yerine mesleki bir [[arts-and-media-education|tasarım stüdyosundan]] geliyor. 12 haftalık bir iç mimarlık kursunda, dijital insan olarak işlenen bir LLM destekli yardımcıyla donatılmış bir VR ortamı (kulaklıklar ve bir 3B modelleme aracı), geleneksel [[project-based-learning|proje temelli]] öğretimle karşılaştırıldı; yardımcıya her aşama için ayrı bir rol verildi — kaynak önerisi ve görev ayrıştırma, bilgi haritalarıyla kademeli sorgulama, simüle edilmiş tasarım etkileri ve kusur tespiti, ardından öğretmen için söylem günlüğü tutma ([[ai-ive-pbl-vocational-design-creativity-2026|Jin ve ark., 2026]]). 63 geçerli yanıt üzerinde sürükleyici-artı-aracı koşulu, belirgin şekilde daha yüksek tasarım yeteneği (η²p = .138) ve yaratıcılık yeteneği (η²p = .111), bilişsel (d = 0,90) ve davranışsal (d = 0,75) [[student-engagement|katılım]], motivasyon (d = 0,74) ve memnuniyet (d = 0,69) üretti — bildirilen [[cognitive-offloading|bilişsel yük]] daha yüksek değil, daha *düşük* oldu (d = −0,52); yazarlar bunu yardımcının arama ve disiplinler arası bütünleştirme çabasını azaltmasına bağlıyor. Soruyu çözümlemeden önce iki sınır bu sonucu silikleştiriyor: fikir özgünlüğü ve [[affective-computing|duygusal]] katılım değişmedi ve her sonuç [[self-report-measures|öz bildirime]] dayalı; ne eser değerlendirmesi ne de kulaklık günlükleri var.
 
-Karşılaştırılabilir bir [[design-education|tasarım eğitimi]] uygulamasıyla yapılan tezat öğreticidir. Bir [[generative-ai|üretici YZ]] artı çok kullanıcılı XR hattı kullanan mimarlık stüdyosu, bunu kullanan ekiplerde tasarım [[self-efficacy|öz yeterlilik]] öz yeterlilik güveninde *düşüş* ve gizli panel değerlendirmelerinde hiçbir avantaj bulamadı. İkisi arasındaki fark donanımdan çok orkestrasyondadır: mesleki çalışma, aşama yapısını, yardımcının her aşamadaki rolünü ve değerlendirme rubriğini müdahaleden önce sabitledi ve üretken yeteneği fikir özgünlüğünden ayrı ölçtü.
+Karşılaştırılabilir bir [[design-education|tasarım eğitimi]] uygulamasıyla yapılan tezat öğreticidir. Bir [[generative-ai|üretici YZ]] artı çok kullanıcılı XR hattı kullanan mimarlık stüdyosu, bunu kullanan ekiplerde tasarım [[self-efficacy|öz yeterlilik]] güveninde *düşüş* ve gizli panel değerlendirmelerinde hiçbir avantaj bulamadı. İkisi arasındaki fark donanımdan çok orkestrasyondadır: mesleki çalışma, aşama yapısını, yardımcının her aşamadaki rolünü ve değerlendirme [[rubrics|rubriğini]] müdahaleden önce sabitledi ve üretken yeteneği fikir özgünlüğünden ayrı ölçtü.
 
 Aynı kalıbın eğitmen odaklı versiyonu daha genç ve daha kırılgandır. [[luminote-llm-vr-stage-lighting-education-2026|Liang ve ark. (2026)]], bir sahne ışıklandırma eğitmeninin, uzamsal çıpada bir lazer işaretçiyle niyetini bir VR sahnesine söylemesine izin verdi ve bir [[llm|büyük dil modelleri]]'nin bunu, eğitmen tarafından gözden geçirilebilir uzamsal ek açıklamalara, çalıştırılabilir ışıklandırma gösterilerine ve talep üzerine jargon açıklamalarına dönüştürmesini sağladı. 55 istek metni ve 531 üretilmiş eylem üzerinde, yardım en güçlü olduğu yer etkileyici, belirtilmemiş hedeflerdi (245 görsel efekt eyleminin 212'si uygulandı, %86,5) ve en zayıf olduğu yer ise fikstür düzeyindeki taleplerdi; burada reddedilen 28 eylemin 26'sı, modelin yanlış fikstüre çözdüğü "sol ışık" gibi yön bildiren referanslara dayandı — bağlayıcı kısıt, çalıştırılabilirlik değil, sahnenin uzamsal referans çerçevesinde dayanak bulmaktı. Eğitmenler önerileri bir cevap olarak değil, bir [[human-in-the-loop-ai|kontrollü iyileştirme süreci]] olarak kullandı: reddedilen veya değiştirilen 147 eylemin 127'si (86,4%) yeni bir istek metniyle izlendi ve yalnızca biri elle ayarlamayla. Çalışmanın en uyarıcı sonucu temsildir — uzman akıl yürütmesini dışa vuran ek açıklamaların, acemilerin anladığıyla güvenilir biçimde örtüşmediği görüldü; dolayısıyla sürükleyici YZ öğretimi, yukarıdaki öğretim durumlarının dayanak sorununu ve ikinci bir sorunu da taşır: eğitmen yetkinliği ile öğrenen kavrayışı aynı hedef değildir.
 

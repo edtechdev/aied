@@ -8,12 +8,16 @@ assessment: [assessment]
 connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 translation_of: "concepts/self-efficacy"
-source_updated: "2026-11-16T22:50:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -25,6 +29,7 @@ ai_assist:
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
 connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
 ---
+
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
 
 > **خود اعتمادی** — سیکھنے والے کا اپنی اِس صلاحیت پر یقین کہ وہ کوئی کام کامیابی سے کر سکتا ہے یا کوئی ہدف حاصل کر سکتا ہے۔ سماجی علمی نظریہ (Bandura) سے اخذ ہو کر خود اعتمادی محرک، کوشش، استقامت اور سیکھنے میں [[student-engagement|شمولیت]] کو شکل دیتی ہے۔ [[ai-education|تعلیم میں AI]] میں خود اعتمادی دو طرح سے اہم ہے: AI اوزار سیکھنے والوں کا اعتماد اور خودمختاری بنا سکتے ہیں (مثلاً [[feedback|فیڈبیک]] اور [[scaffolding|سہارا]] فراہم کر کے)، اور سیکھنے والوں کی AI خود اعتمادی — یعنی AI [[ai-technologies|ٹیکنالوجیز]] استعمال کرنے میں اُن کا اعتماد — اِس بات پر اثر ڈالتی ہے کہ وہ AI کے ساتھ کتنی مؤثر طریقے سے مشغول ہوتے ہیں، بشمول اِس کے کہ AI سے متعلق علم کس طرح کیریئر سے متعلق تیاری میں ڈھلتا ہے۔
@@ -64,6 +69,8 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 - **فیڈبیک اور اعتماد:** [[ai-feedback-quality|AI فیڈبیک]] اور [[intelligent-tutoring|ٹیوٹرنگ]] قابلِ عمل، معاون فیڈبیک فراہم کر کے سیکھنے والے کی خود اعتمادی بنا سکتے ہیں۔
 - **AI [[problem-solving|مسئلہ حل کرنے]] میں بااختیاری:** [[ai-literacy-course-satisfaction-pbl-scale-2026|Zhu اور Kong (2026)]] پاتے ہیں کہ مسئلہ حل کرنے کے لیے AI استعمال کرنے میں طلبہ کی بااختیاری ادراک شدہ [[project-based-learning|پروجیکٹ پر مبنی سیکھنے]] اور AI خواندگی کے کورس سے اطمینان کے تعلق میں ثالثی کرتی ہے۔ 1,027 طلبہ کے اُن کے SEM تجزیے میں PBL نے ایسے حالات پیدا کیے جنہوں نے طلبہ کو مسئلہ حل کرنے کے لیے AI استعمال کرنے کا اختیار دیا، جس نے بدلے میں کورس کے اطمینان کو چلایا — یہ ثبوت کہ طلبہ کا AI کے ساتھ اعتماد اور قابلیت بڑھانا مؤثر AI خواندگی تعلیم کا ایک کلیدی طریقہ کار ہے۔
 
+- **اساتذہ کا AI میں اعتماد ایک متحرک اور کیلیبریٹ شدہ یقین ہے۔** 59 مطالعوں کے منظم جائزے ([[chen-teacher-self-efficacy-ai-collaboration-review-2026|Chen اور Liu (2026)]]) نے اساتذہ کی AI خود اعتمادی کا کوئی تصدیق شدہ معیاری پیمانہ نہیں پایا اور خبردار کیا کہ حد سے زیادہ پراعتماد کارآمدی AI کے ساتھ بہتر تعاون کی بجائے اُس پر [[cognitive-offloading|حد سے زیادہ انحصار]] کی پیش گوئی کرتی ہے۔
+
 خود اعتمادی [[motivation|محرک]]، [[self-regulated-learning|خود ضابطگی والی سیکھنا]]، [[student-experience|طالب علم کے تجربے]]، [[ai-literacy|AI خواندگی]]، [[agency|ایجنسی]] اور [[educational-robotics|تعلیمی روبوٹکس]] سے جڑی ہے۔ خود اعتمادی بڑھانا ایک کلیدی طریقہ کار ہے جس سے AI شمولیت اور سیکھنے کی حمایت کرتا ہے۔ خود اعتمادی تقریباً مکمل طور پر [[self-report-measures|خود رپورٹ]] سے ناپی جاتی ہے، اس لیے مشاہدہ شدہ رویے کے ساتھ اُس کی ہم بستگیاں معمول کی احتیاط کی متقاضی ہیں۔
 
 - **AIGC خود اعتمادی بطورِ اوزار اور سیکھنے کے درمیان محور۔** [[aigc-affordance-student-self-regulation-2026|Liang وغیرہ (2026)]] پاتے ہیں کہ AI سے پیدا شدہ مواد کی ادراک شدہ دستیابی (affordances) AIGC خود اعتمادی بڑھاتی ہے (beta = 0.583)، جو پھر سیکھنے کے محرک (بالواسطہ اثر 0.329) اور خود ضابطگی والی سیکھنے (0.145) کے راستوں میں ثالثی کرتی ہے، اور دستیابی سے خود اعتمادی، پھر محرک، پھر خود [[regulation|ضابطگی]] کا سلسلہ وار راستہ بھی نمایاں ہے (0.173)۔ اِس دریافت کو کارآمد بنانے والا تضاد یہ ہے کہ AI [[assessment|جانچ]] کے فیڈبیک کے معیار نے خود اعتمادی کی پیش گوئی *نہیں* کی (beta = 0.131، غیر نمایاں) حالانکہ اُس نے اطمینان کی مضبوط پیش گوئی کی — اوزار کے ساتھ اعتماد اُسے ہدایت دینے سے بنتا ہے، اُس سے اچھا آؤٹ پٹ وصول کرنے سے نہیں۔
@@ -89,6 +96,8 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 
 - **رویے کے نشانات اشارہ اٹھا سکتے ہیں، مگر لیبل حد مقرر کرتے ہیں۔** دو یونیورسٹیوں کی ایک پائپ لائن نے تعامل کے نشانات سے کم خود اعتمادی کا پتہ لگایا؛ سروے کے موقع کے لیبل درمیانی مدت کی تقسیم سے بہتر رہے، اور اکیلے MSLQ ذیلی پیمانہ نے پورے آلے کی طرح اچھا لیبل لگایا ([[somny-ml-self-efficacy-interaction-traces-2026|Somny, Chouati اور Lefevre، 2026]])۔
 - **AI کے کیریئری اثرات دو راستوں میں بٹ جاتے ہیں۔** 415 چینی کالج طلبہ میں، [[zhang-ai-career-selfefficacy-2026|Zhang (2026)]] نے پایا کہ مثبت ادراک کیریئر کی منصوبہ بندی کے ذریعے کیریئر فیصلہ کی خود اعتمادی تک پہنچا، جبکہ منفی ادراک صرف کیریئر کی بے چینی کے ذریعے اُس تک پہنچا (بالواسطہ β = −0.184)۔
+
+- **معاونت وہ بے چینی بڑھا سکتی ہے جسے کم کرنا مقصود ہو۔** 1,012 چینی طلبہ میں [[cao-writing-self-efficacy-ai-dependency-2026|Cao اور Park (2026)]] نے پایا کہ استاد کی جذباتی معاونت کم تحریری خود اعتمادی پر کم تعلیمی بے چینی کے ساتھ منسلک تھی مگر زیادہ خود اعتمادی پر زیادہ بے چینی کے ساتھ، اور جہاں معاونت زیادہ تھی وہاں AI انحصار تک حفاظتی بالواسطہ راستہ کمزور تھا۔
 
 ## عام غلط فہمیاں
 

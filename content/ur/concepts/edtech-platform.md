@@ -10,12 +10,16 @@ technology: [adaptive-learning, generative-ai, llm, personalized-learning, edtec
 ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_of: "concepts/edtech-platform"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -77,6 +81,8 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 - **شفافیت پہلے سے آتی ہے۔** 48 پلیٹ فارم پالیسیوں کے اسی آڈٹ میں ڈیٹا جمع کرنا اور تیسرے فریق کے ساتھ اشتراک نسبتاً بہتر طور پر ظاہر کیا گیا جبکہ AI سے متعلق افشا اور جواب دہی پیچھے رہی، اور 48 میں سے 16 پلیٹ فارمز (33%) نے نمایاں AI خصوصیات کے باوجود کوئی بامعنی AI افشا نہیں کیا ([[edtech-privacy-deferral-2026|Nair اور Greenstadt، 2026]])۔
 
 - **LMS کا API طے کرتا ہے کہ کھیل سے مربوط پلیٹ فارم کیا جانچ سکتا ہے۔** Blackboard کے مواد سے کھیلنے کے قابل دنیا بنانے والے ایک ہائپر گیمیفکیشن پائلٹ نے کثیر الانتخابی یا کھلے سوالات پیش نہ کر سکا، کیونکہ طالب علم کے دائرے والے ٹوکن کوئی سوالیہ مواد واپس نہیں کرتے تھے اور رن ٹائم جوابات بھیجنے کے لیے کوئی اینڈ پوائنٹ موجود نہیں تھا ([[hypergamification-game-engine-lms|Yusubov وغیرہ، 2026]])۔
+
+ایک پلیٹ فارم یہ بھی طے کر سکتا ہے کہ جانچا جانے والا کام کب اور کہاں ہو، صرف یہ نہیں کہ وہ کس چیز کو درجہ دیتا ہے: saval.app ڈیزائن ہی سے صرف کلاس روم کے لیے ہے، اور استاد مقررہ ٹیوٹوریل کے دوران سیشن کے مخصوص کوئز کوڈ کا آغاز کرتا ہے۔ کاپی اور پیسٹ کی روک تھام اور ہر سیشن کے بعد قابلِ استفسار آڈٹ ٹریل کے ساتھ، دیانتداری کا سوال ڈیلیوری کے لفافے سے ہٹ جاتا ہے، کسی detector سے جواب نہیں پاتا ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]])۔
 
 - **الگ تھلگ پن اور لاگت پلیٹ فارم ڈیزائن کے متغیرات ہیں۔** VISMATIC بے جڑ کنٹینرز — جو JupyterHub کے برعکس، پس منظر کی حرکت اور میزبان کے نقصان کو روکتے ہیں — کو API سطح کے عمل کی ٹیلی میٹری کے ساتھ جوڑتا ہے، اور ایک Raspberry Pi 5 نوڈ پر، جو 10 سے 20 کے لیے درجہ بند ہے، 19 طلبہ اور 1,880 لاگ شدہ واقعات چلاتا ہے ([[vismatic-secure-sandbox-cs-education|Arroyo وغیرہ (2026)]])۔
 

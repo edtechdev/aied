@@ -1,7 +1,7 @@
 ---
 title: Sözlü Değerlendirme
 created: "2026-10-14T22:05:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -15,6 +15,10 @@ level: [higher ed]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-23"
@@ -28,7 +32,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
@@ -71,11 +75,15 @@ Etkileşim biçimi, YZ aracılı bir konuşma görevinin neyi belgelendirebilece
 
 **Kayıtlı ve eşzamansız.** [[asynchronous-oral-assessment-2026|Eşzamansız sözlü değerlendirmeler]], odanın yerine süre sınırlı, üzerinde düzeltme yapılamayan bir web kamerası yanıtı koyar; kabuca otuz saniye hazırlık ve iki ile üç dakika konuşma. Bildirilen pilotta puanlar, yüz yüze çoktan seçmeli testlerinkileri aşmıştır: ara sınav ortancası 70’e karşı 92,5 (p < .001) ve final ortancası 86,4’e karşı 94,2 (p = .002), yalnızca orta düzeyde çapraz biçim korelasyonlarıyla birlikte. Yazarlar farkı biçime değil, öğrenmeye değil açıkça atfederler ve tasarım kurs notunun yüzde 7,5’ini taşımıştır.
 
+Bu envantere bir prova biçimi de girer: AIView’de 31 bilgisayar bilimi öğrencisi, sorularını sesli soran ve yanıtlarını yazıya döken çok ajanlı bir sınav görevlisiyle 30 dakikalık bir teknik mülakat oturumuna girişti; oturumun sonunda görevli denemeyi bir rubrikle notladı. Daha önce mülakat deneyimi olan 14 öğrencide uygulama sırasındaki kaygı, hatırladıkları mülakat kaygısından düşüktü (M = 2,26’ya karşı 4,10, d = 1,98) ve zihinsel çaba 2,90’da kaldı; yani biçim işi değil tehdidi ortadan kaldırdı ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
 **Otomatik sunum ve notlama.** [[ai-supported-oral-assessment-tvet-2026|Mesleki otomotiv ve mühendislik sınıflarında denenmiş bir sese dayalı sistem]] otuz üç öğreneni değerlendirmiştir; bunlardan yirmi biri canlı ses görevinin gerçekçi hissettirdiğini kabul etmiş ve hiçbiri gerçek zamanlı konuşmanın görev için yazılı bir [[eportfolio|portföyden]] daha uygun olduğunu reddetmemiştir. Aynı sorular için sözcük sayıları öğrenenler arasında beş ila sekiz kat değişmiştir, akıcılık kapalı maddelerde hiçbir doğruluk avantajı sağlamamıştır ve öncül bir ajan notu, komşu bahçecilik ve süt ürünleri denemelerinde insan öğretmeninkine yüzde doksan beşte eşleşmiştir. [[socratic-tests-conversational-assessment|Konuşmaya dayalı bir Sokratik test]] ters tasarım yolunu izleyerek kavramsal sorgulamayı hedefler; onun kanıtı doksan sekiz öğrenciyle bir öz bildirim anketidir; burada yüzde 80,6’sı YZ’nin etkili biçimde iskele sağladığını kabul etmiş ve yüzde elli ikisi geleneksel sınavlara kıyasla daha düşük stres bildirmiştir. Her iki makale de öğrenme yerine benimsemeyi ölçer.
 
 **Canlı, insan gözetimindeki sözlü sınavlar için lojistik iskele olarak YZ.** Üçüncü düzenek, öğretmeni sınavı yapan kişi olarak tutar ve eşli provayı uygulanabilir kılmak için YZ kullanır. [[onodipe-enhance-not-replace-ai-classroom-2026|Onodipe ve ark.'nın (2025) iş istatistiği derslerinde]], canlı bire bir Zoom sözlü sınavları zaman sınırı içinde her öğrenciye ulaşamadı; bu nedenle öğrenciler, sınavda sorulacak soru türlerini kapsayan yapılandırılmış bir ChatGPT istemiyle grup odalarında eşli çalıştı, öğretmen ise akıl yürütmeyi sorgulamak için odalar arasında dolaştı. Makale lojistiği ve öğretmen yükündeki azalmayı bildirir ancak bir çıktı karşılaştırması sunmaz; dolayısıyla bu, YZ aracılı provanın bir sözlü sınavın belgelediği şeyi koruduğuna dair kanıt değil, denenmesi gereken bir tasarımdır. Önemi, Fenton'un adını koyduğu programlama ve temas-saati kısıtını hedeflemesindedir; ne sunumu ne de notlamayı otomatikleştirmez.
 
 **İnceleme yerine savunma olarak sözlü kanıt.** [[tool-invariant-framework-agentic-ai|Araca bağımsız bir değerlendirme çerçevesi]], sınıf içinde YZ’siz sınavları, yorumları ayıklanmış YZ destekli işin on dakikalık sözlü savunmalarıyla eşleştirir; kod kavrayışı, yöntem anlayışı, terminoloji, yorumlama ve doğrulama üzerinden notlanır ve toplamdan bağımsız olarak geçmek için doğrulama gerekir. Tasarım savunulur, doğrulanmaz; makalenin on beş öğrenci için kendi aritmetiği, ödev başına iki buçuk temas saati ve on bir savunulan ödev boyunca dönem başına kabaca yirmi sekiz temas saatidir.
+
+Viva’ları nadir kılan hazırlık maliyeti sabit değildir. Bir tasarım bilimi çalışması, her öğrenci için o öğrencinin kendi tesliminden on soru üretti; sorular Bloom düzeyine göre sıralandı ve sunulmadan önce öğretmen tarafından gözden geçirildi (83 kayıtlık bir taban ve 15 öğrencilik bir pilot üzerinde; [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam ve ark., 2026]]). Pilotun gösterdiği şey uygulanabilirliktir: sorular kullanılmadan önce öğretmen tarafından düzenlendi ve çalışma niteliklerine dair bağımsız bir değerlendirme bildirmiyor; yani taslak maliyeti düşerken değerlendirme niteliği sınanmamış kalıyor.
 
 ## Kaygı, yanlılık ve biçimin kimi dezavantajlı duruma düşürdüğü
 
@@ -96,7 +104,7 @@ Hiçbir biçim bu ödünleşimde sabit bir konum tutmaz: sözlü değerlendirmen
 Sözlünün bütünlük gerekçesi de zamanla sınırlıdır: [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin ve ark. (2026)]], YZ gözlüklerinin ve kulaklıklarının canlı bir viva içinde gizli gerçek zamanlı istemler iletebileceğini savunur; çünkü giyilebilir YZ bakış kayması veya algılanabilir bir sinyal üretmez, dolayısıyla etkileşimli sözlü sınavlar artık bağışık değildir.
 
 - **Ölçek tavanı tasarım kısıtıdır.** 73 [[cs-education|bilgisayar bilimi]] eğitimcisiyle yapılan bir atölyede, sözlü ve etkileşimli değerlendirme bireysel anlayışın en güçlü mevcut kanıtı ve en ölçeklenemez çaresi olarak bildirilmiştir; katılımcıların tanımladığı hafifletmeler dağıtım ve örneklemedir: paylaşılan öğretim asistanı havuzları, bir [[summative-assessment|final sınavının]] altında ağırlıklandırılan [[peer-assessment|akran değerlendirmesi]] ve dönen bir öğrenci alt kümesini çağırma ([[computing-assessment-genai-workshop-report-2026|Akbar ve diğerleri, 2026]]).
-- **Görüşmeci iskele sağladığında makine notlamalı konuşma hoşgörülüdür.** [[challen-conversational-assessment-chat-exams-2026|Challen ve Zilles (2026)]], rubrikten habersiz bir görüşmeciyi gizli bir değerlendiriciden ayırır; 40 girişimin habersiz yeniden notlanması yüzde 35 oranında hemfikir olmuş ve üst notu, dağıtımdaki değerlendiricinin yirmi kez verdiği yerde iki kez vermiştir.
+- **Görüşmeci iskele sağladığında makine notlamalı konuşma hoşgörülüdür.** [[challen-conversational-assessment-chat-exams-2026|Challen ve Zilles (2026)]], [[rubrics|rubrikten]] habersiz bir görüşmeciyi gizli bir değerlendiriciden ayırır; 40 girişimin habersiz yeniden notlanması yüzde 35 oranında hemfikir olmuş ve üst notu, dağıtımdaki değerlendiricinin yirmi kez verdiği yerde iki kez vermiştir.
 
 ## Yaygın yanlış anlamalar
 

@@ -8,10 +8,14 @@ connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
 translation_of: concepts/tpack
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -23,6 +27,7 @@ ai_assist:
 pedagogy: [tpack]
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
 connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026]
+updated: "2026-11-29T13:58:54-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -87,6 +92,8 @@ Mlolongo kamili wa mfululizo (ujuzi wa AI → AI-TPACK → uwezo binafsi → nia
 - **Uthibitisho kama uwezo wa nne.** [[human-ai-collaboration-design-education-rubric-2026|Orhon, Cekerol na Ugur (2026)]] wanapanua mfano na **Maarifa ya Uthibitisho wa AI** — kuwatia matokeo ya uwezekano ya AI kwenye uthibitisho mahususi wa taaluma kabla ya kuyatendea kama ushahidi wa uamuzi halali — na kuunganisha na [[rubrics|rubriki]] inayoelekezwa na mchakato kwa [[design-education|elimu ya ubunifu]].
 
 Mfumo pia unasafiri katika mafunzo ya kitaalamu kama kikwazo cha ubuni badala ya matokeo. [[riandi-chatbot-tpack-ecopedagogy-green-energy-2026|Riandi na wenzake (2026)]] walijenga [[conversational-ai|chatbot]] kwa walimu wa sayansi wa shule ya [[secondary-education|sekondari ya chini]] wa Indonesia ambayo ilipaswa kushikilia TPACK inayobadilika pamoja na tafakari ya ikolojia kuhusu nishati ya kijani, huku ikiacha mamlaka juu ya usahihi, ufaafu na maadili kwa mwalimu. Tathmini ni ya awali — kundi moja, walimu 53 na wanafunzi 64, hakuna kikundi cha kulinganisha — hivyo inaonyesha kuwa nyuzi tatu zinaweza kubuniwa ndani ya moduli moja, si kwamba ubuni unaboresha ufundishaji.
+
+Msimamo pinzani unadai kwamba AI inayozalisha inabadilisha kile kinachojaza kategoria za TPACK badala ya kategoria zenyewe, kwa hivyo hakuna uwanja mpya unaohitajika (Mair, 2026). Kwa maelezo hayo, ilani inayobeba maarifa ya yaliyomo ya kipadia, ikirekebishwa dhidi ya dhana potofu ambazo wanafunzi wanazipata kweli, hukusanya maarifa ya kufundisha badala ya kuhitaji mfumo mpya ([[mair-designed-not-delegated-prompt-engineering-2026|Mair, 2026]]).
 
 ## Kwa Nini Inaumaanisha Katika Elimu ya AI
 

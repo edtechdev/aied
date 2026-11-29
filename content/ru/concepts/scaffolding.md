@@ -10,10 +10,14 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: concepts/scaffolding
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -25,6 +29,7 @@ ai_assist:
 connected_concepts: [pedagogical-patterns, problem-based-learning, learning-by-teaching, sociocultural-learning, cognitive-offloading, feedback, ai-literacy, intelligent-tutoring, socratic-method, metacognition, adaptive-learning, learning-design, help-seeking, teacher-role, pedagogy, agentic-ai, productive-failure]
 connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-instructional-design-collaboratory-2026, ai-literacy-tool-design-programming-education-2026, ai-standardized-patient-scaffolding-medical-2026, ai-supported-experimental-design-chemistry-2026, assistance-dilemma-rl-tutoring-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, brcic-effortless-trap-productive-struggle-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, concept-catalyst-engineering-scaffolds, correct-answer-trap-ai-tutor, critical-thinking-genai-scaffolding, cruz-structured-ai-tutoring-computer-architecture-2026, englmeier-ai-scaffolding-self-paced-learning-2025, etq-ai-conversational-teacher-training-2026, genai-cognitive-scaffold-geometric-reasoning-2026, guided-ai-tutor-impasse-resolution-2026, guided-llm-scaffolding-independent-learning, kim-ai-productive-failure-adult-2026, kozachek-orchestrating-scaffolding-agents-2026, kumar-genai-computing-education-systematic-review-2026, making-ai-tutoring-productive-mastery-math-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, preferred-scaffolding-ai-mathematical-modeling, preservice-teacher-agency-genai-design-learning-2026, puech-pedagogical-steering-llm-productive-failure-2025, rethinking-scaffolding-llm-tutors, scaffolding-critical-engagement-genai-minority-students, scaffolding-systematic-reviews-2026, scan-framework-task-assignment-generative-ai-2025, stone-gpt5-kinematics-sensemaking-2026, structured-genai-training-physics-problem-solving-rct-2026, substitution-to-scaffolding-ai-harm-cycle-2026, vega-baudrit-genai-university-chemistry-education-review-2026, veriforge-narrative-drafting-scaffolding-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, yu-verification-without-criteria-2026, zhang-tutormoments-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, fan-human-first-scaffolding-diagnostic-2026]
 
+updated: "2026-11-29T13:58:54-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -109,10 +114,13 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-i
 - **Порядок — это переменная проектирования, а не только выбор скаффолда.** [[kozachek-orchestrating-scaffolding-agents-2026|Kozachek and Janson (2026)]] дали четырём специализированным агентам по одному типу скаффолда в задаче построения концептуальной карты и обнаружили, что метакогнитивный агент давал наибольший рост карты, когда шёл первым, тогда как концептуальный агент, шедший последним, не дал почти ничего.
 
 - **Размещение важнее количества.** [[network-analysis|Анализ эпистемических сетей]] по 65 исследованиям разделяет скаффолды по тому, когда они входят в задачу: посредничество преподавателя, установленное до первого запроса, закрепляло делегирование внутри сети, ориентированной на планирование; рефлексивные промпты во время генерации оставляли делегирование изолированным от планирования; а их сочетание чаще всего давало продуктивную вовлечённость — в малой группе из восьми исследований ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]). Трение, помещённое после того, как задача уже обрамлена, не может задать стандарт, потому что момент его установления прошёл.
+- **Структурированный промпт лучше общего и улучшает процесс, а не балл.** [[liu-xin-cai-genai-self-explanation-2026|Liu, Xin and Cai (2026)]] дали 113 студентам задание самостоятельно объяснить ошибки: двухшаговый промпт (найти ошибку, затем исправить понятие) поднял качество объяснений до 1.87 против 1.40 для общего промпта и 1.10 при его отсутствии, без прироста в понимании.
 
 [[longitudinal-research|Лонгитюдное]] рандомизированное испытание (препринт) распределило студентов в условия «сначала скаффолд» или «сначала ответ» и обнаружило, что только группы «сначала скаффолд» сохраняли преимущество после снятия ИИ, что авторы называют обусловленным формированием навыка (contingent skilling) [[fan-human-first-scaffolding-diagnostic-2026|Fan et al. (2026)]].
 
 Самый переносимый скаффолд также легче всего применять чрезмерно: [[worked-examples|разобранные примеры]] несут структуру, которую новичок ещё не может построить, и добавляют лишь материал для обработки, когда учащийся уже способен её построить.
+
+Поэтапный скаффолдинг с GenAI в клинической области пока даёт результат о дизайне и восприятии, а не об эффекте. Четырёхэтапная рамка региональной анатомии вела поддержку GenAI от подготовки к занятию через препарирование донора, разбор случаев под руководством хирурга и симуляцию, определяя схему надзора на каждом этапе, для 124 студентов, и сообщила средние по модулям от 70.37% до 75.37% при оценках восприятия от 3.43 до 3.99 по пятибалльной шкале ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). Контрольной группы и исходного замера до курса не было, и авторы это признают: исследование документирует дизайн и то, как студенты его прочли, тогда как объяснение через когнитивную нагрузку остаётся их интерпретацией.
 
 ## Распространённые заблуждения
 

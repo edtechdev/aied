@@ -1,7 +1,7 @@
 ---
 title: 在线教学与学习
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,10 +11,14 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -105,7 +109,7 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 
 **针对所有权而非作者身份。** [[coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene|Ebrahimzadeh, Shibani and Buckingham Shum]] 论证，人机混合的作者身份损害了若干形式的效度证据，并提出**共同作者诚信**本身就是效度证据：当学生提交自己并不理解的 AI 生成内容时，它即被违反。为在规模上核查理解，他们报告了一种 **AI 口试**，一个运行混合口头答辩的对话智能体，其理解问题的类型与复杂度可控，并由教育专家和评估专家验证。对在线课程而言，这是一种真正可规模化的验证形式，它产出的证据关于理解，而非关于谁曾在场。
 
-**将口试搬到线上。** [[asynchronous-oral-assessment-2026|Pentland, Lowenthal and Krier (2026)]] 恰逢其时地提供提示，让学生录制简短、限时的摄像头回答且不可回看，依据嵌入式评分标准评分并自动生成转录。跨两项研究——一门中级会计试点课和一门数据分析课程——学生在这些评估上的得分高于面对面选择题考试（第二项研究显著，第一项呈正向趋势），中等程度的跨形式相关支持聚合效度；学生报告准备方式不同，并使用了更多主动学习策略。该形式直接解决了异步问题：思考在学生选择的时间实时进行，其管理成本不随班级规模增长。
+**将口试搬到线上。** [[asynchronous-oral-assessment-2026|Pentland, Lowenthal and Krier (2026)]] 恰逢其时地提供提示，让学生录制简短、限时的摄像头回答且不可回看，依据嵌入式[[rubrics|评分标准]]评分并自动生成转录。跨两项研究——一门中级会计试点课和一门数据分析课程——学生在这些评估上的得分高于面对面选择题考试（第二项研究显著，第一项呈正向趋势），中等程度的跨形式相关支持聚合效度；学生报告准备方式不同，并使用了更多主动学习策略。该形式直接解决了异步问题：思考在学生选择的时间实时进行，其管理成本不随班级规模增长。
 
 **对作业排序，使推理先被提交。** [[brcic-effortless-trap-productive-struggle-2026|Brcic and Frljic (2026)]] 把设计问题框定为**位置**而非许可，他们汇总的因果证据显示，结果仅随位置而翻转：那个使高中学生在无辅助考试上差约 **17%** 的不受约束帮手，一旦重建为不给出答案，便不再造成伤害；而一个工程精良的 [[intelligent-tutoring|辅导者]]使学习大致**翻倍**。他们的诊断值得记住：*如果让 AI 进来使任务变得轻松，那它就放错了位置。* 操作上，这给出了一门在线课程可以写进作业的序列——思考、提交、使用 AI、批判、修改、解释——其中提交步骤使其余部分变得可评估，因为从零产出的作业没有可供追问的修改历史。其下坐落着文献中称为 [[metacognitively-discordant-completion-genai-2026|元认知不一致的完成]]的状态：理解从未到达，学生却提交了正确、完整的作业，这在异步课程中与成功无从区分，除非设计提出了更高的要求。
 
@@ -131,6 +135,7 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 - **设计抗 AI 的与监考/无辅助的评估。** 由于在线评分往往无法区分辅助作业与独立作业，应纳入闭卷、监考或过程揭示性评估，以暴露并抑制滥用（[[ai-misuse-learning-harm|AI 误用与学习损害]]）。
 - **显式教授 AI 素养。** 帮助学生识别依赖模式并校准信任（[[ai-literacy|AI 素养]]）；构建 [[self-regulated-learning|自我调节]]与 [[metacognition|元认知]] 以对抗卸载。
 - **把 AI 嵌入学习环境，而非作为外部附加。** 嵌入课程的、情境调优的专用助手（如 [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|AIDA]]）优于通用外部聊天机器人，并提高接受度。
+- **在自动化时保留关系性在场。** 一项关于 AI 中介教学中社会临场感素养的框架指出三种叠加的风险——任务自动化取代投入、共情减弱，以及偏向效率优先的决策——并把它们转化为一个“评估—识别—调整—测试—精炼”的循环，用于决定一项工具可以接管哪些任务（[[dyer-social-presence-literacy-ai-2026|Dyer 等（2026）]]）。
 - **将 AI 促进校准到人类的谨慎。** 用 AI 主持讨论时，偏好少介入的设置（[[llm-facilitation-timing-online-discussions|Tsirmpas et al.]]）。
 - **为成人的生活约束而设计。** 对成人与远程学习者，优先移动接入、离线能力与异步可用性（[[ai-adult-learning-guidelines-dis2026|AI-ALOE 指南]]）。
 - **压缩的形式需要的是重新设计，而不是压缩。** 面向在职教师的六周异步研究生课程是一种机构约束，要求有目的地重新设计，而不是把十五周的课程压缩起来；而 AI 对话把教学临场感带进教师无法值守的深夜时段（[[packard-thinking-partner-framework-adult-learners-2026|Packard 等（2026）]]）。

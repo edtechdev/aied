@@ -1,17 +1,21 @@
 ---
 title: Önceki Bilgi
 created: "2026-10-14T21:36:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
 technology: [personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/prior-knowledge
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -48,20 +52,21 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-g
 - **Sahip olmak değil, etkinleştirmek önemlidir.** Önceki bilgiye sahip olmak yeterli değildir — bilgi etkin biçimde geri çağrılmalı ve yeni materyale bağlanmalıdır. “Önceki bilgiyi etkinleştirmek”in standart bir [[pedagogy|öğretim]] hamlesi olmasının nedeni budur; geri çağırma pratiğinin (bilgi eklemeden önce bildiğinizi hatırlamak) basit yeniden maruz bırakmanın ötesinde öğrenmeyi iyileştirmesinin nedeni de.
 - **Öğrenmeyi yürüten işi kimin yaptığını her zaman tahmin etmez.** 23 ortaokul öğretmeniyle yapılan beş günlük bir [[learning-by-teaching|öğreterek öğrenme]] çalışmasında, önceki test puanları bir öğretmenin ürettiği bilgi kurma yanıtlarının payını tahmin etmedi ve bilgi kuran düşük önceki bilgili öğretmenler istatistiksel olarak yüksek önceki bilgili akranlarıyla aynı düzeyde tamamladı ([[knowledge-building-tutor-learning-2026|Ameen ve ark., 2026]]).
 - **Yorumu şekillendirir.** Öğrenenler yeni bilgiyi zaten inandıkları şey üzerinden yorumlar. Bu inançlar yanlış olduğunda ([[misconceptions|YZ hakkında yanlış kanılar]]), önceki bilgi öğrenmeyle *çatışabilir*; öğretimin nötr bir başlangıç noktası varsaymak yerine yanlış kanıları ortaya çıkarıp ele almasının nedeni budur.
-- **Öğrenen modellemesini yönlendirir.** Kişiselleştirmek için bir YZ sistemi, öğrencinin önceki bilgi durumunu tahmin etmek zorundadır — [[knowledge-tracing|bilgi i̇zleme]], öğrenen modellemenin ve uyarlamalı [[scaffolding|i̇skeleleme]] temeli budur. Bu tahminlerin kalitesi, uyarlamanın gerçekten yararlı mı yoksa yanıltıcı mı olacağını belirler.
-- **Bilgi içeriği, hangi süreç pratiğinin devreye girdiğini belirler.** Öğrenmenin belleğe mi yoksa tümevarıma mı dayandığı, hedefin önceki bilgi yapısıyla belirlenir: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]], KLI çerçevesini izleyerek sabit koşullu ve yanıtlı bilgi bileşenlerini (bellek ve geri çağırma pratiği yoluyla kazanılan olgular) değişken koşullu ve yanıtlı olanlardan (tümevarım ve yeni girdilere genelleme yoluyla kazanılan beceriler) ayırır — bu, çözümlenmiş örnekler ile pratiğin en uygun karışımının neden olgu içeriği ile beceri içeriği için farklılaştığının gerekçesidir.
+- **Öğrenen modellemesini yönlendirir.** Kişiselleştirmek için bir YZ sistemi, öğrencinin önceki bilgi durumunu tahmin etmek zorundadır — [[knowledge-tracing|bilgi izleme]], öğrenen modellemesi ve uyarlamalı [[scaffolding|iskelelemenin]] temeli budur. Bu tahminlerin kalitesi, uyarlamanın gerçekten yararlı mı yoksa yanıltıcı mı olacağını belirler.
+- **Bilgi içeriği, hangi süreç pratiğinin devreye girdiğini belirler.** Öğrenmenin belleğe mi yoksa tümevarıma mı dayandığı, hedefin önceki bilgi yapısıyla belirlenir: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]], KLI çerçevesini izleyerek sabit koşullu ve yanıtlı bilgi bileşenlerini (bellek ve geri çağırma pratiği yoluyla kazanılan olgular) değişken koşullu ve yanıtlı olanlardan (tümevarım ve yeni girdilere genelleme yoluyla kazanılan beceriler) ayırır — bu, [[worked-examples|çözümlü örnekler]] ile pratiğin en uygun karışımının neden olgu içeriği ile beceri içeriği için farklılaştığının gerekçesidir.
 
 ## YZ çağında önceki bilgi
 
 Üretici YZ, önceki bilgiyi arka plan değişkeni değil, merkezi bir tasarım ölçütü haline getirmiştir:
 
-- **Atlatma riski.** [[agentic-ai-pedagogical-best-practice-2026|Öngörülü etmenci YZ]] içeriği önceden getirip sunarak, önceki bilgiyi etkinleştiren geri çağırma pratiğini atlatabilir — öğrenci bir yanıt almadan önce bildiklerini hatırlamak veya bütünleştirmek zorunda kalmaz. Bu, [[agentic-ai|etmenci]]-eğitim en iyi uygulama çerçevesinde belirlenen alt pedagojik riskten biridir ve doğrudan [[cognitive-offloading|Aşırı Bağımlılık]] ile [[desirable-difficulties|i̇stenen zorluklar]] ilkesine bağlanır: çaba gerektiren işleme, kalıcı öğrenmeyi destekler.
+- **Atlatma riski.** [[agentic-ai-pedagogical-best-practice-2026|Öngörülü etmenci YZ]] içeriği önceden getirip sunarak, önceki bilgiyi etkinleştiren geri çağırma pratiğini atlatabilir — öğrenci bir yanıt almadan önce bildiklerini hatırlamak veya bütünleştirmek zorunda kalmaz. Bu, [[agentic-ai|etmenci]]-eğitim en iyi uygulama çerçevesinde belirlenen altı pedagojik riskten biridir ve doğrudan [[cognitive-offloading|Aşırı Bağımlılık]] ile [[desirable-difficulties|i̇stenen zorluklar]] ilkesine bağlanır: çaba gerektiren işleme, kalıcı öğrenmeyi destekler.
 - **Önceki bilgi, yalnızca sonuçları değil, dışa aktarma örüntüsünü şekillendirir.** Bir sentez yazma çalışmasında, yüksek bilgi-düşük dışa aktarma kümesi kompozisyonunun %80’ini yazdı, en ağır dışa aktarma kümesi (ortalama 25,1 istek metni) ise %2’sini; böylece istek metni hacmi önceki bilgiyi izledi, çabayı değil ([[cognitive-offloading-llm-synthesis-writing|Poquet ve ark. (2026)]]).
 - **Fayda boşluğu katlanır.** Üretken YZ kullanımı öğrenenin zaten bildiğine bağlı olduğundan, önceki bilgisi daha güçlü öğrenciler ondan daha iyi yararlanırken, acemiler onu bir ikame olarak görmeye en yatkın olanlardır — erişim eşit olsa bile başarı boşluklarını genişletebilen bir dağılımsal risk ([[lodge-loble-cognitive-offloading-2026|Lodge & Loble (2026)]]).
-- **Tasarım olarak hazırlama ve etkinleştirme.** [[genai-mindtool-generative-learning|Üretici YZ zihin-aracı yaklaşımları]], yeni içeriğe geçilmeden önce soru sorma, YZ tarafından üretilen görseller ve benzetmeler yoluyla önceki bilgiyi ve merakı etkinleştirerek “öğrenme görevini kasten hazırlar” (örneğin, “Ekosistemler hakkında zaten ne biliyorsunuz?”) — yanıt sunma yolu yerine geri çağırma-ve-bütünleştirme yolunu modelleyerek.
-- **Öğrenen modelleme ve bellek.** YZ sistemleri giderek daha fazla, öğrencilerin önceki bilgi durumunu ve boyuna belleğini modellemektedir (örneğin, özel ders belleğine önceki bilgi durumu ve unutma eğrilerini dahil ederek), her öğrenenin zaten bildiğinin üzerine inşa eden aralıklı tekrar ve uyarlamalı gözden geçirmeyi mümkün kılarak.([[nie-personavlm-long-term-personalization-2026|Nie, 2026]])
+- **Tasarım olarak hazırlama ve etkinleştirme.** [[genai-mindtool-generative-learning|Üretici YZ zihin-aracı yaklaşımları]], yeni içeriğe geçilmeden önce soru sorma, YZ tarafından üretilen görseller ve [[metaphors-and-analogies|benzetmeler]] yoluyla önceki bilgiyi ve merakı etkinleştirerek “öğrenme görevini kasten hazırlar” (örneğin, “Ekosistemler hakkında zaten ne biliyorsunuz?”) — yanıt sunma yolu yerine geri çağırma-ve-bütünleştirme yolunu modelleyerek.
+- **Öğrenen modelleme ve bellek.** YZ sistemleri giderek daha fazla, öğrencilerin önceki bilgi durumunu ve [[longitudinal-research|boyuna]] belleğini modellemektedir (örneğin, özel ders belleğine önceki bilgi durumu ve unutma eğrilerini dahil ederek), her öğrenenin zaten bildiğinin üzerine inşa eden aralıklı tekrar ve uyarlamalı gözden geçirmeyi mümkün kılarak.([[nie-personavlm-long-term-personalization-2026|Nie, 2026]])
 - **Kişiselleştirilmiş uyarlama kaldıracı.** Öğrenenler önceki bilgide geniş ölçüde farklılaştığından, uyarlama bireye göre ayarlanmalıdır — öğrencileri bir sınıf ortalaması varsayımı yerine gerçek mevcut durumlarıyla karşılayan [[personalized-learning|kişiselleştirilmiş öğrenme]] ve uyarlamalı [[scaffolding|i̇skeleleme]] için temel bir argüman.
-- **Önceki bilgi, uyarlamalı desteği dengeleyen tek öğrenen özelliğiydi.** İçeriği zaten bilen öğrenenler daha fazla kazanç elde etti (g = ,74, %95 GA [,42, 1,05]); bilmeyenler ise (g = ,63 [,46, ,80]) — ikisi de yararlandı; bu, uyarlamanın bir ustalık tersineği sergilemek yerine gereksiz yardımı geri çekmesine uyar ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao ve ark., 2026]]).
+- **Önceki bilgi, uyarlamalı desteği dengeleyen tek öğrenen özelliğiydi.** İçeriği zaten bilen öğrenenler daha fazla kazanç elde etti (g = ,74, %95 GA [,42, 1,05]); bilmeyenler ise (g = ,63 [,46, ,80]) — ikisi de yararlandı; bu, [[adaptive-learning|uyarlamanın]] bir ustalık tersineği sergilemek yerine gereksiz yardımı geri çekmesine uyar ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao ve ark., 2026]]).
+- **Boşluktan başlayan bir çerçeve.** Matematik için [[bridging-instructional-design-framework-math|köprü kuran bir öğretim tasarımı çerçevesi]], sorunu eksik araçlar değil eksik pedagojik ölçütler olarak ele alır ve dijital kaynakları, her birinin üzerine inşa edilmesi amaçlanan önceki bilgiye göre sıralar.
 
 ## Eğitimde YZ tasarlamak için çıkarımlar
 

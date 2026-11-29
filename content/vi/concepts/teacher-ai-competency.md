@@ -12,11 +12,15 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -32,6 +36,7 @@ ai_assist:
 connected_concepts: [ai-literacy, educational-development, teacher-role, prompt-engineering, learning-design, scaffolding, metacognition, assessment-validity, equity-in-ai-education, ethics, self-efficacy, human-in-the-loop-ai, agency, cognitive-offloading, educational-policy-ai, ai-education, tpack, teacher-education, pedagogy]
 connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-ai-literacy-psychological-dimensions-2026, ding-genai-colleague-teacher-depletion-2026, cerioli-human-centered-ai-literacy-schools-2026, wilcoxen-steiner-bell-ai-lesson-planning-2026, ussenbay-chemistry-teachers-ai-professional-development-2026, walkington-teacher-in-loop-personalized-tasks-2026, roy-aila-lesson-planning-teacher-choices-2026, ai-misconceptions-indonesian-k12-teachers-2026, manto-ai-integration-mathematics-education-systematic-review-2026, multimodal-assessment-literacy-l2-teachers-genai-2026, teacher-ai-literacy-professional-development-meta-2026, intelligent-tpack-pd-intervention-hongkong-2025, ailithub-ai-literacy-case-infrastructure-2026, typology-generative-ai-tools-education-2026, generative-ai-k12-teaching-learning-systematic-review-2026, pedagogy-first-technology-second-teacher-knowledge-2026, choi-teacher-ai-interaction-lesson-design-2026, preservice-teachers-responsible-genai-2026, melo-llm-classroom-observation-teach-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, genai-pd-ai-pck-learning-gain-2026, ai-tpack-teacher-multi-agent-workflow, teacher-ai-teaming-five-levels, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, teacher-ai-adoption-confidence, ai-pedagogical-orientation, ai-literacy-assessment-misalignment, quest-ai-inquiry-preservice-teachers, sangwa-epiq-ai-faculty-readiness-2026, llm-cultural-relevance-k12, institutional-change-framework-ai, teachingcoach-chatbot-instructor-guidance, laidlaw-genai-identity-crisis-faculty-2026, raffaghelli-situated-ai-ethics-2026, guillen-curriculum-genai-teacher-competence-2026, stenalt-good-education-teacher-ai-conceptions-2026, ukraine-ai-literacy-secondary-framework-2026, wang-teacher-ai-co-design-review-2026, talebzadeh-ai-group-activity-roles-2026, xai-teachers-trust-edtech-recommendations-2026, teacher-ai-literacy-prompt-feedback-quality-2026, vassallo-ai-guilt-complex-faculty-2026, mesenhoeller-teachers-ai-differentiation-acceptance-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, watson-rainie-ai-challenge-faculty-survey-2026, ai-integration-instructional-design-collaboratory-2026, assessing-teachers-ai-literacy-measurement-tools-2026, adaptive-ai-model-teacher-educators-2025, physics-faculty-learning-community-ai-2026, authentic-assessments-generative-ai-pilot-2026, teachers-configure-educational-chatbots-2026, capability-decision-model-teacher-readiness-2026, k12-teachers-genai-beliefs-five-countries-2026, teachers-ai-belief-profiles-talis-2024-2026, microlearning-ai-modules-vocational-teacher-education-2026, eduwild-teacher-configured-chatbots-failures-2026, chen-ai-visualization-teaching-competency-scale-2026, bursic-ai-residency-education-curriculum-2026, yuan-teacher-need-satisfaction-genai-2026, white-scandinavian-teachers-genai-attitudes-2026, moreira-choez-explainable-ml-faculty-digital-competence-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, chen-future-faculty-development-ai-2027, ji-judgement-space-dialogic-inquiry-2027, zhou-school-support-teacher-ai-competence-2026, khayitov-preservice-teacher-ai-competence-quasi-experiment-2026]
 ---
+
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
 > **Năng lực AI của giáo viên** - kiến thức, kỹ năng và khuynh hướng mà giáo viên cần để tích hợp AI vào việc dạy và học một cách hiệu quả, có đạo đức và công bằng. Nó vượt ra ngoài việc sử dụng công cụ kỹ thuật để bao gồm tích hợp [[pedagogy|sư phạm]], [[assessment|năng lực đánh giá]], phán đoán đạo đức, và sự tự tin để [[ai-literacy|sử dụng AI tốt]]. Năng lực AI của giáo viên là đối tác phía giáo viên của [[ai-literacy|năng lực AI]], và được phát triển qua [[educational-development|phát triển chuyên môn]]. Nó là trung tâm của cách [[teacher-role|vai trò của giáo viên]] đang biến đổi trong các lớp học được AI tăng cường.
@@ -159,6 +164,8 @@ Một phản ví dụ dựa trên thiết kế coi năng lực là tình huống
 Một nghiên cứu trắc nghiệm tâm lý đã phát triển Thang Năng lực AI của Giáo viên (TAILS) để đo năng lực AI riêng trong [[teacher-education|đào tạo giáo viên ngôn ngữ]], cụ thể hóa sáu chiều kích của khung ED-AI. Công cụ này lấp một khoảng trống trong các đánh giá vốn được viết cho sinh viên hoặc người dùng phổ thông thay vì cho giáo viên.
 
 Bản thân bối cảnh công cụ đo từ đó đã được tổng quan. [[assessing-teachers-ai-literacy-measurement-tools-2026|Tổng quan hệ thống năm 2026 của Zainal, Mohd Matore và Maat về các công cụ đo năng lực AI của giáo viên]] so sánh điều các thang đo hiện có thực sự đo và nơi chúng phân kỳ, đó là thứ đầu tiên cần đọc trước khi áp dụng một thang đo.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi và Wang (2026)]] xây dựng GAIRS-T để bao quát điều mà các công cụ đó bỏ sót: phân chia nhiệm vụ người–AI và quyền chủ động phản biện, hai chiều mô tả điều một giáo viên ủy thác và điều họ kiểm tra. Với 284 giáo viên K-12 Trung Quốc, mô hình sáu nhân tố có độ khớp tốt (CFI = 0.985, RMSEA = 0.044).
 
 Bằng chứng rằng một chương trình có thể dịch chuyển năng lực mỏng hơn tài liệu về công cụ đo. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] báo cáo một thử nghiệm gần đúng tại sáu cơ sở của Uzbekistan, trong đó tỷ lệ giáo viên dự bị ở mức cao tăng từ 13,9% lên 47,9%, nhưng kết quả được giữ dưới dạng tần suất tổng hợp và mỗi sinh viên do giảng viên của chính mình đánh giá.
 

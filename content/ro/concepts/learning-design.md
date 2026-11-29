@@ -11,11 +11,15 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T02:20:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -93,6 +97,8 @@ O serie de trei cursuri MOOC face din fluxul de lucru al designerului însuși o
 Designul învățării este pârghia care decide dacă IA produce [[learning-gains|câștiguri de învățare]] sau doar performanță umflată de IA. Dovezile din baza de cunoștințe sunt consecvente în această privință: **același instrument de IA produce câștiguri mari sau prejudicii nete, în funcție de modul în care experiența de învățare este proiectată în jurul lui.** [[instructional-guidance-genai-learning|Hou et al.]] au arătat că un cadru de formulare a prompturilor în cinci pași, fundamentat în teoria învățării, a îmbunătățit semnificativ rezultatele cognitive de ordin superior, în timp ce accesul la IA singur nu a făcut-o; cadrele de tip [[genai-mindtool-generative-learning|mindtool]] și [[airis-cognitively-activated-ai-physics-2026|AIRIS]] păstrează munca cognitivă a învățăcelului, astfel încât să rezulte câștiguri durabile, iar nu doar eficiență în sarcină. Alegerile de design care protejează [[learning-gains]] (sprijin de tip schelă care cere o încercare a studentului, [[formative-assessment|evaluare formativă]] cu măsuri ale rezultatelor neasistate și structură pedagogică ce păstrează învățăcelul ca agent) oglindesc constatarea domeniului (vezi [[learning-gains]]) că IA este un câștig puternic atunci când antrenează și un prejudiciu atunci când răspunde. Invers, lecțiile integrate cu IA prost proiectate cad pradă [[cognitive-offloading|decalajului dintre performanță și învățare]], unde succesul aparent maschează absența învățării.
 
 Unde se situează un exemplu față de încercarea studentului este una dintre aceste alegeri: [[worked-examples|exemplele lucrate]] plasate înaintea unei încercări oferă structură, în timp ce aceleași exemple oferite ca un barem disponibil permanent înlătură exersarea pe care trebuiau să o pregătească.
+
+Cât de des este folosită efectiv pârghia de design se poate măsura: o recenzie sistematică a 71 de studii empirice despre chatboturi educaționale din 2019 până în 2023 a constatat că 82% au fost implementate fără a-și ancora designul într-o teorie educațională sau de învățare formală. Aceasta face din designul nefundamentat o proprietate a domeniului implementat, nu a unor produse izolate, și este argumentul pentru a codifica pedagogia în fluxul de lucru, în loc să o lăsăm la discreția modelului ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Îndrumări practice pentru designeri și dezvoltatori
 

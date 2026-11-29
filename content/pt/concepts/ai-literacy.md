@@ -1,7 +1,7 @@
 ---
 title: Letramento em IA
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*
 
 > O **letramento em IA** — os conhecimentos, as habilidades e as disposições críticas necessárias para compreender, avaliar e usar de forma eficaz as [[ai-technologies|tecnologias de IA]] em contextos educacionais. O letramento em IA abrange a compreensão fundamental de como a IA funciona, a competência prática no uso de ferramentas de IA, a [[ai-ed-evaluation|avaliação crítica]] dos resultados da IA e a consciência ética das implicações sociais da IA.
@@ -99,6 +104,8 @@ A verificação disciplinar eleva ainda mais essa exigência. [[vega-baudrit-gen
 **O conjunto de dimensões depende de quem é ensinado.** [[feng-ai-literacy-psychological-dimensions-2026|Feng e Carolus (2026)]] filtraram 2642 registros até 58 estudos de educação escolar e encontraram três construtos sob um mesmo nome: seis dimensões para professores, oito para estudantes e um conjunto orientado a decisões para administradores. Conhecimento e habilidades em IA, ética e implicações sociais, competência em IA generativa e uma dimensão psicológica são compartilhados pelos três. A dimensão psicológica se divide em elementos cognitivos — raciocínio em 20 estudos, [[metacognition|metacognição]] em 8, prontidão cognitiva em 7 — e não cognitivos, com atitudes em 16, [[self-efficacy|autoeficácia]] em 9, motivação em 9 e prontidão emocional em 6.
 
 Uma mediação moderada recente dá a essa alegação de desenvolvimento um mecanismo. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang e Zou]] pesquisaram 421 graduandos e encontraram que o letramento em [[feedback|feedback]] carregou 71.98% da associação entre uso de IA generativa e pensamento crítico autorrelatado, com o caminho direto tornando-se não significativo quando o mediador entrou no modelo. O pensamento reflexivo moderou a estrutura: com reflexão alta, o efeito corria quase inteiramente pelo [[feedback-literacy|letramento em feedback]], enquanto com reflexão baixa o uso se associava diretamente ao pensamento crítico — o padrão que uma explicação apenas baseada em habilidades interpretaria erroneamente como benefício.
+
+A calibração tem um segundo objeto: não apenas até onde confiar em um produto, mas o que a ausência de evidência autoriza. Um veredito de novidade — "não encontrei trabalho anterior que faça esse argumento; ele parece novo" — reúne uma busca, uma comparação e uma inferência a partir da não detecção, e as três podem falhar independentemente, de modo que a mesma frase pode estar bem calibrada sobre a busca e mal calibrada sobre a alegação ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham e Alrofiai, 2026]]). A disciplina que eles derivam é a calibração da alegação — busque mais ou afirme menos —, que transforma uma habilidade de prompting em um juízo sobre o que a investigação por trás de uma resposta consegue sustentar.
 
 ## Como o letramento em IA se desenvolve
 

@@ -1,7 +1,7 @@
 ---
 title: Otomatik Kompozisyon Puanlama
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 connected_resources: [moodle-qtype-aitext]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -57,7 +61,7 @@ Otomatik Kompozisyon Puanlama, eğitim teknolojisinde ilk istatistiksel modeller
 
 - **Açıklama olarak muhakeme izleri.** [[xu-explainable-ai-essay-scoring-cot-2026|Xu vd. (2026)]], Qwen modellerini puanlamadan önce dört IELTS niteliği boyunca muhakeme etmek üzere ince ayarlar, ardından incelemeci tercihlerine PPO uygular. Ortalama QWK, 0,5253’ten (7B, yalnızca CoT) 0,5410’a (72B) yükselirken geri bildirim BLEU, PPO ve CoT ile 0,2371’den 0,2873’e çıktı; yalnızca ölçek 7B’den 72B’ye %2,5 BLEU ekledi.
 
-- **Denetlenebilirlik bir puanlama hedefi olarak.** [[xin-auditable-automated-essay-scoring-2026|Xin (2026)]], geri bildirim katmanı her zayıf niteliğe kompozisyon kanıtı ekleyen ve bir öğretmen inceleme bayrağı ortaya çıkaran bir ASAP işlem hattı kurar. Makro QWK, en iyi saf puanlayıcısının 0,739’una karşı 0,738’di; rubrik temelli geri bildirim, rubrik tek başına geri bildirimin hiç kanıt göstermediği yerde 0,829 Trait Recall@2 ve 0,912 geçerli kanıt oranına ulaştı.
+- **Denetlenebilirlik bir puanlama hedefi olarak.** [[xin-auditable-automated-essay-scoring-2026|Xin (2026)]], geri bildirim katmanı her zayıf niteliğe kompozisyon kanıtı ekleyen ve bir öğretmen inceleme bayrağı ortaya çıkaran bir ASAP işlem hattı kurar. Makro QWK, en iyi saf puanlayıcısının 0,739’una karşı 0,738’di; [[rubrics|rubrik temelli]] geri bildirim, rubrik tek başına geri bildirimin hiç kanıt göstermediği yerde 0,829 Trait Recall@2 ve 0,912 geçerli kanıt oranına ulaştı.
 
 - **Boyut düzeyli nitelik puanlaması, her boyutun arkasındaki veriyle sınırlıdır.** [[automated-essay-scoring-critical-thinking-physics-2026|Firdausi vd. (2026)]], Ennis’in FRISCO [[critical-thinking|eleştirel düşünme]] çerçevesinin her boyutu için ayrı bir sınıflandırıcıyı 106 Endonezyalı on birinci sınıf fizik kompozisyonu üzerinde eğitti (83’ü eğitim, 23’ü test için; üç öğretmen değerlendiricisi her boyutta kappa 0,78–0,84 oranında anlaşmıştır). Uyum, muhakemeden ziyade ifade üzerinde yoğunlaştı: karesel ağırlıklı kappa, Berraklık için 0,763 ve Durum için 0,728’e ulaştı, ancak Odak için yalnızca 0,374, Gerekçe için 0,332 ve Çıkarım için 0,227 oldu. Sıralı sinyal gözlenmek yerine üretildi. Sentetik düzey-1 kompozisyonlar (şablonlardan kurulmuş, özgün uzunluğun %20–40’ına kısaltılmış ve anahtar kelimeleri çıkarılmış) artı LLM parafrazı, Odak’ı 0,028 taban çizgisinin üzerine +0,346 kappa ile yükseltti — ve bir yapılandırma, sıfıra yakın veya negatif kappa ile 0,652 doğruluğa ulaştı; böylece doğruluk, sıralı AES’de kullanılabilir bir seçim ölçütü değildir.
 

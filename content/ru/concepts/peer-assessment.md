@@ -9,10 +9,14 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -24,6 +28,7 @@ ai_assist:
 connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
 connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
 
+updated: "2026-11-29T14:00:44-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -73,6 +78,8 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 Та же реализация 2024 года имеет вторую публикацию, которая читает рефлексии на предмет того, как студенты описывали инструмент, а не на предмет того, как они оценивали обратную связь. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] закодировали рефлексии о доработке из 13 секций и 10 курсов и обнаружили, что лишь около половины студентов приняли антропоморфные роли, предложенные промптом: тьютор (28,6%) и коллаборатор (23,1%). Остальные обращались к инструменту или ресурсу (9,9%), друзьям или сверстникам (7,7%), роботу или компьютеру (7,7%) либо к собственным схемам. Авторы читают это размещение как сам результат: студенты помещают чат-бота на периферию письменной экологии, центр которой — студент, однокурсники и преподаватель.
 
 Паттерн обобщается на профессиональное письмо. [[gift-ai-pairr-business-writing-2025|MacArthur et al. (2025)]] применили PAIRR к курсу делового письма для старших курсов, где каждое из пяти крупных заданий требовало черновика, анализа аудитории, взаимного рецензирования 2–3 однокурсниками и доработки (участвовали 34 из 46 записанных студентов; 69% многоязычных). Студенты ценили обратную связь ИИ, но иногда находили её чересчур общей, и ценили контекстное знание однокурсников — «мои однокурсники смотрели на это с точки зрения работодателя… ChatGPT делал это не так». Четверть кодированных рефлексий в более крупном исследовании PAIRR выражала скептицизм по поводу обратной связи ИИ или отмечала неточности, что авторы читают как развитие ИИ-грамотности. Исследование описательное и специфичное для курса.
+
+Ограничивающим фактором было принятие, а не качество. Встроенный ассистент на платформе learnersourcing (обучения с опорой на вклад учащихся) выдавал у 433 студентов обратную связь, отвечавшую большинству его собственных критериев качества, однако студенты переработали лишь 9% из 7670 случаев, а обратная связь, оцениваемая по факту выполнения, не давала им повода ею воспользоваться ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov и др., 2026]]).
 
 ## GenAI как скаффолдинг внутри взаимной обратной связи и группового оценивания
 

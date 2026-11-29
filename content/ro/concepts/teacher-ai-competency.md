@@ -12,11 +12,15 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -162,6 +166,8 @@ Formarea fără timp în orar nu ajunge la elevi. Recenzia iRAISE din 2026 în p
 Un studiu psihometric a dezvoltat Scala de alfabetizare în IA a profesorilor (TAILS) pentru a măsura alfabetizarea în IA în [[teacher-education|formarea profesorilor de limbi]], operaționalizând cele șase dimensiuni ale cadrului ED-AI. Instrumentul abordează o lacună în evaluările scrise pentru studenți sau utilizatori generali, nu pentru profesori.
 
 Peisajul instrumentelor a fost între timp revizuit. [[assessing-teachers-ai-literacy-measurement-tools-2026|Recenzia sistematică din 2026 a lui Zainal, Mohd Matore și Maat asupra instrumentelor de măsurare a alfabetizării în IA a profesorilor]] compară ce măsoară efectiv scalele disponibile și unde diverg, ceea ce este primul lucru de citit înainte de a adopta una.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi și Wang (2026)]] au construit GAIRS-T pentru a acoperi ce lasă afară acele instrumente: împărțirea sarcinilor între om și IA și agentivitatea critică, cele două dimensiuni care descriu ce deleagă un profesor și ce verifică. Cu 284 de profesori chinezi din învățământul K-12, modelul cu șase factori s-a potrivit bine (CFI = 0,985, RMSEA = 0,044).
 
 Dovezile că un program poate mișca competența sunt mai subțiri decât literatura despre instrumente. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] raportează un cvasiexperiment în șase instituții din Uzbekistan, în care ponderea viitorilor profesori la nivel înalt a crescut de la 13,9% la 47,9%, dar rezultatul a fost păstrat ca frecvențe agregate, iar fiecare student a fost evaluat de propriul instructor.
 

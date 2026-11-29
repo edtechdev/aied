@@ -10,10 +10,14 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -24,6 +28,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
 connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -52,6 +57,8 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 ## Njia AI inavyoathiri wanafunzi
 
 AI inaathiri wanafunzi katika vipimo vya kiakili, vya motisha, [[affective-computing|vya kihisia]], vya utambulisho, vya kijamii, na vya usawa. Utafiti unaonyesha **athari chanya na hasi katika kila kipimo**, mara nyingi wakati mmoja — mwelekeo unategemea muundo na matumizi.
+
+Majibu ya maswali ya wazi kutoka kwa wanafunzi 2,802 yanapanga fremu hiyo upya kwa mhusika badala ya kwa ubuni: 87% ya majibu yalibeba uwekaji kodi chanya na 38.2% hasi kati ya uwekaji kodi 4,271, huku yale chanya yakihusiana na hatua za masomo za wanafunzi wenyewe. Usahihi peke yake ulivuta majibu 794 yakiwa 98.5% hasi, na majibu 120 kuhusu ufundishaji na tathmini ya taasisi yalikuwa 85.8% hasi, jambo linaloweka athari za kukatisha tamaa katika mazoezi ya taasisi badala ya katika zana ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]).
 
 ### Athari za kiakili
 
@@ -95,8 +102,12 @@ Uthibitishaji unaweza kubadilisha jinsi wanafunzi wanavyoona swali: ombi la kuel
 
 ### Athari za muda mrefu / uwezo
 
+Wanafunzi 96 wa shahada ya kwanza walipima jukwaa la majadiliano la AI lililohitajika kwa njia chanya katika ueleweka (1.52), kutegemewa (1.22) na ufanisi (1.06) lakini bila mwelekeo katika mvuto (0.54) na vipimo vya hedoniki vya uchochezi (0.31) na ubunifu mpya (0.48), huku mikengeuko ya kawaida ikikaribia au kuzidi pointi moja ya kipimo kwenye kila kipimo ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]). Mgawanyo huo unabeba zaidi ya wastani: jukwaa linaweza kuwa la kufaa kutumika na bado lisipendwe, na takwimu moja ya kuridhika haiwezi kutofautisha hivyo viwili.
+
 - **Chanya:** AI inaweza kusaidia wanafunzi kujenga ujuzi unaoweza kuhamishwa kwa ajili ya mahali pa kazi yaliyounganishwa na AI — [[lodge-adaptive-capabilities-genai-future-2026|uwezo unaobadilika]] kama [[ai-literacy|ujuzi wa AI]], [[distributed-cognition|utambuzi uliosambaa]], na [[metacognition|metaji]] — na kupandisha matarajio kuhusu utayari wa ujuzi wa AI ([[ithaka-sr-ai-skills-college-graduates-2026|matarajio ya ujuzi wa AI kwa wahitimu]]).
 - **Hasi:** Uzoefu wa AI unaotegemea kupita kiasi au usio na tafakari unaweza kuwaacha wanafunzi wenye uwezo mdogo wa kutenda bila AI, wanaojifunza kidogo hoja za kiakili huru, na wasio na uhakika wa uwezo wao wenyewe (tazama [[ai-misuse-learning-harm|matumizi mabaya ya AI na madhara ya kujifunza]]).
+
+Wastani ndani ya wasifu chanya unaweza kuficha kile wanafunzi wanacholalamikia. Katika wasifu wa vipimo vitano wa mfumo wa anatomia, uhuru ulipata alama za chini zaidi kati ya vipimo vya faida kwa 3.57 kati ya 5 wakati mzigo wa taarifa na shinikizo la kiakili vilikuwa vikomo vinavyotajwa mara nyingi zaidi na wanafunzi, kwa hivyo kundi lililopima ujumuishaji wa kliniki kwa juu zaidi pia lilitaja muundo huo kuwa mzito ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). Takwimu moja ya kuridhika ingeripoti hilo kama idhini.
 
 **Kwa ujumla:** zana ile ile ya AI inaweza kuunga au kudhoofisha wanafunzi kulingana na muundo na matumizi. Kinga katika ukurasa wote ni kumweka mwanafunzi akifanya kazi muhimu ya kiakili wakati wa kutumia AI kwa msaada ([[scaffolding|weka ngazi za msaada, usibadilishe]]), na kuzingatia wigo wote wa athari — si utendaji tu. Usanidi mmoja hubadilisha mahali uzoefu unapoanza: AI inapozalisha nyenzo za kozi zenyewe badala ya kusaidia kazi za nyumbani, wanafunzi huwa wakaguzi wa [[curriculum-design|mtaala]] wao wenyewe. Katika [[sidorkin-ai-generated-course-readings-2026|kozi ya Sidorkin (2026)]] ya shahada ya juu, wanafunzi walithamini umahususi wa muktadha na uwezo wa kurekebisha maandishi yaliyotengenezwa na asilimia 75 walikubaliana walijifunza zaidi ya katika kozi inayolinganishwa bila mshirika wa AI, lakini walihitaji kutoa ubora wa chanzo kutoka muktadha kwa sababu viungo vya Wikipedia na marejeo yaliyokaguliwa na marika vilionekana katika orodha zile zile bila lebo, na wanaojibu 4 kati ya 24 walitumia lugha ya utegemezi, mmoja akiweka mwenyewe kama "mwenye utegemezi kiasi na AI kwa uhakika na muundo."
 
@@ -122,6 +133,7 @@ Uzoefu wa mwanafunzi unaungana na [[cognitive-offloading|Kutegemea Kupita Kiasi]
 **Kwa watafiti**
 
 - Ripoti ukubwa na sababu za kikundi cha wasiotumia kwa uwazi; 32% ya sampuli ya wanafunzi 7,087 ni idadi, si mabaki.
+
 ## Dhana Potofu za Kawaida
 
 **"Wanafunzi wanaokwepa AI wamebaki nyuma."** Kutotumia mara nyingi ni msimamo wenye hoja badala ya pengo: dodoso la kitaasisi mbalimbali nchini Uingereza la **wanafunzi 7,087** liligundua **32% hawakutumia GenAI kwa masomo kabisa**, huku wasiotumia wakitaja kutaka kufanya kazi wenyewe. Kuchukulia hilo kama upungufu wa upitishaji hubadilisha ugunduzi na kuwashinikiza wanafunzi kutoka kwenye chaguo linaloweza kutetewa.
@@ -131,4 +143,3 @@ Uzoefu wa mwanafunzi unaungana na [[cognitive-offloading|Kutegemea Kupita Kiasi]
 **"Kama wanafunzi wanahisi AI inasaidia, basi inasaidia."** Kuhisi kusaidiwa ni data halisi kuhusu uzoefu na uamuzi usioaminika kuhusu matokeo. Pengo limeandikwa na wanafunzi katika kikundi kilichoathirika hawautambui kwa uhakika, hivyo mtazamo na matokeo yanapaswa kukusanywa kama vipimo tofauti badala ya kimoja kusimama kwa kingine.
 
 **"Uzoefu wa mwanafunzi ni jambo laini kuhusiana na matokeo."** Ni kiashiria cha mbele cha upitishaji na ufichuzi: wanafunzi wanaohisi matumizi yao yanahukumiwa huficha, na matumizi yaliyofichwa ndiyo hali ambayo [[reducing-ai-misuse|matumizi mabaya]] na madhara hayanaonekana zaidi kwa taasisi.
-

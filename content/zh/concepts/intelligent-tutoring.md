@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: 智能辅导
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T03:03:42-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -63,6 +67,8 @@ AI 辅导涵盖使用人工智能——特别是 [[llm|大语言模型]]与结�
 
 [[llm|LLM]] 的出现为辅导领域带来了一种富有成效的张力。传统智能辅导系统（ITS）提供精确性与透明性——你确切知道系统为何做出某个决定——但缺乏灵活性。LLM 辅导提供自然对话与广博知识，却可能产生幻觉、过度支架化，或完全绕过学习。现代的 [[research-methods-aied|研究]]日益探索**混合方法**，把结构化的 ITS 组件与 LLM 的灵活性结合起来。[[reddig-maclellan-personalized-feedback-llm-2026|Reddig、Arora 与 MacLellan（2025）]] 在 Apprentice Tutor 大学代数 ITS 中具体展示了这一点：在提示中提供 GPT-4 辅导器的界面结构与贝叶斯 [[knowledge-tracing|知识追踪]] 技能估计，把因式分解上的逻辑错误诊断从 40% 提升到 81%（整体错误识别提升到 87.8%），并产出约 66% 针对错误的提示——这直接证明把 LLM 嵌入 ITS 的结构化框架能够约束生成、抑制幻觉式诊断，并产出具备上下文感知的纠正性反馈，尽管仍有约三分之一的提示过于笼统、不正确或直接泄露答案。
 
+- **护栏通常校准到了错误的单位上。** [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni 等人（2026）]]表明，逐轮与逐会话的检查都会把一个完整解答放给一个改换数字的练习变体，因为作业题的任何数值都不出现在其中；改为按每位学习者、跨会话匹配回复中键入的解答结构，把这种泄露削减了 86% 与 82%，而诚实完成率保持在 98%。
+
 把教学法训练进模型是与提示模型不同的另一条路径：LearnLM 将教学法数据混入 Gemini 的 [[llm-training-and-fine-tuning|后训练]]阶段，在教育专家偏好评测中胜过 GPT-4o（+31%）、Claude 3.5 Sonnet（+11%）与基础版 Gemini 1.5 Pro（+13%）；并且由于是共同训练而非事后微调，这些优势在未来的基础模型发布中依然保留（[[learnlm-improving-gemini-learning|LearnLM Team（2025）]]）。
 
 TeachLM 认为稀缺的成分是真实的学习者—辅导者互动：在 100,000 小时的一对一辅导数据上微调后，它大约使学生发言时间翻倍，对话轮次增加 50%，而此前一个基于提示工程的辅导工具未能缩小与人类辅导者的差距（[[teachlm-post-training-llms-education|Perczel、Chow 与 Demszky（2025）]]）。
@@ -85,7 +91,7 @@ TeachLM 认为稀缺的成分是真实的学习者—辅导者互动：在 100,0
 - **一个辅导外挂能帮助弱骨干模型，却可能伤害强骨干模型。** [[regulatutor-long-term-personalized-tutoring-2026|RegulaTutor（Li 等人 2026）]] 用证据关联、[[self-regulated-learning|自我调节学习（SRL）]]基础的阶段包装模型，在四个本地检查点上把历史证据准确率平均提高了 25.7 个百分点。被评判的教学质量几乎未变（+0.016），且在测试的最强骨干模型（GPT-5.6-sol）上证据增益发生逆转（−4.87 个百分点）。
 - **面向 OBE 辅导的结果导向知识追踪。** [[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh et al.（2026）]] 用循环模型追踪学生对成果导向教育（OBE）课程成果的掌握情况，该模型用 [[curriculum-design|课程]]验证过的 OBE"亲和映射"（课程成果与项目成果之间）取代学习得到的概念关系，并加入记忆增强神经网络以刻画跨成果的影响。在真实的工程项目数据上达到 89.81% AUC，超过 DKT、DKVMN、EKT 与 SimpleKT 基线——这是一种与项目自身成果对齐的掌握信号，可用于成果导向辅导中的自适应选题。
 - **在未来的会话上验证掌握模型，而非回溯拟合。** ITS 用于选题的掌握估计可能无法跨时间泛化：[[schuetze-knowledge-tracing-forgetting-2026|Schuetze、Yan 与 Carvalho（2025）]] 发现 BKT、BKT-with-Forgetting 与 AFM 只有在回溯拟合于连续重学数据集的所有会话时才能复现学习趋势；而在**基于时间的交叉验证**（训练一个会话以预测下一个会话，即真实的辅导场景）下，它们把表现高估了 47–58%，无法捕捉 [[retrieval-spacing-interleaving|间隔效应]]，还可能对练习条件给出错误的排序。依赖此类追踪器的辅导工具应当以前向滚动的方式评估，并考虑保持间隔与会话间的遗忘，而非假定掌握会一直持续。
-- **在非结构化手写解答题上诊断错误。** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Arthur（Yin et al. 2026）]] 把 ITS 式反馈扩展到工程经济学课程中的计算类公式题——这是一个纸笔解答缺乏以往 AI 辅导工作所依赖的结构化数字数据的领域。它没有使用通用 LLM，而是为每道题配备专门的 [[machine-learning|XGBoost]]"解答诊断骨干"——在经过策划的、随机掩码增强的已批改提交数据上训练，仅从学生提交的数字预测教师评分标准中的错误标签（精确率 0.81，召回率 0.79）——并配合基于对话的交互，仅当诊断置信度低于 0.8 阈值时才迭代地请求中间答案。这是知识库原则的一个具体案例：即便无法获得完整的手写解答，知识 grounded 的分类器也能处理解答诊断。
+- **在非结构化手写解答题上诊断错误。** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Arthur（Yin et al. 2026）]] 把 ITS 式反馈扩展到工程经济学课程中的计算类公式题——这是一个纸笔解答缺乏以往 AI 辅导工作所依赖的结构化数字数据的领域。它没有使用通用 LLM，而是为每道题配备专门的 [[machine-learning|XGBoost]]"解答诊断骨干"——在经过策划的、随机掩码增强的已批改提交数据上训练，仅从学生提交的数字预测教师[[rubrics|评分标准]]中的错误标签（精确率 0.81，召回率 0.79）——并配合基于对话的交互，仅当诊断置信度低于 0.8 阈值时才迭代地请求中间答案。这是知识库原则的一个具体案例：即便无法获得完整的手写解答，知识 grounded 的分类器也能处理解答诊断。
 - **带后台评估器的轮次级自适应辅导。** MeduAI-SP [[pedagogical-agent|辅导智能体]]（[[ai-standardized-patient-scaffolding-medical-2026|Yang et al.，2026]]）示范了轮次级的自适应辅导：后台评估器将每位学生的发言对照一份 30 项与 OLDCARTS 关联的病史采集清单及沟通标准进行监测，仅在需要时才触发提示（4,815 条消息中的 24.1%）。语料分析揭示了这类支持最需要出现在哪里——学生发言中 62.2% 是现病史，但只有 4.3% 是共情／支持性沟通，2.6% 是 [[summative-assessment|体格检查]]——这表明 ITS 式的 [[medical-education|临床]]辅导应当针对使用不足的问诊环节与后期遭遇中的推理阶段，而不仅是症状采集；同时模拟病人的保真度已高到足以支撑结果研究（仅约 0.68% 的病人发言显示出明显的保真度问题）。
 - **由课程自身教学法构建的 AI 辅导工具战胜了该课程：一项与 [[active-learning|主动学习]]对比的 RCT。** 在哈佛最大的入门物理课程中开展的一项交叉 [[rct|随机对照试验]]（194 名符合条件的学生）中，一个用与课堂授课相同的七项研究型实践定制构建的辅导工具，产生了中位数 4.5 的后测成绩，而课堂内主动学习为 3.5（基线中位数 2.75），线性回归的效应量为 0.63；在任务上花费的时间中位数为 49 分钟，课堂内为 60 分钟，报告的学习投入度（4.1 对 3.6）与动机（3.4 对 3.1）更高（[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin et al.，2025]]）。作者把优势定位在课堂无法持续维持的两项实践上——按需提供的个性化反馈与自定进度——并警告说该辅导工具应当补充而非取代课堂内教学。
 - **教师中介大致使实施保真度翻倍（全学区实地证据）：** [[alam-goblins-math-platform-2026|Goblins（Alam 等人 2026）]] —— 一个向某大型亚利桑那学区全体 6—8 年级数学教师推广的教师中介 [[multimodal|多模态 AI]] 数学平台 —— 以每周仅 2 题的适度参与门槛触达了 6,065 名学生中的约 51%，而此前评估中 Khan Academy 与 IXL 的门槛分别为 5% 与 12%。

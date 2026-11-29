@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 translation_of: concepts/well-being
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -25,6 +29,7 @@ ai_assist:
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
 connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026]
 
+updated: "2026-11-29T13:55:17-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -73,6 +78,8 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 **У преподавателей компетентность достигает благополучия только через удовлетворённость работой.** [[kayali-ai-literacy-tpack-wellbeing-2026|Kayalı et al. (2026)]] смоделировали 350 работающих преподавателей и обнаружили, что [[ai-literacy|ИИ-грамотность]] сильно питала каждый компонент ИИ-[[tpack|TPACK]] (β = 0,65–0,73), но компоненты разделились по удовлетворённости: технологическое содержание знаний ИИ повышало её (β = 0,41), тогда как техническое знание само по себе снижало (β = −0,30). Затем удовлетворённость несла эффект на эмоциональное, психологическое и социальное благополучие (β = 0,42, 0,68 и 0,57), причём прямых путей не осталось — хотя модель объясняет лишь 11 процентов удовлетворённости.
 
 Самая ясная цифра распространённости в одном учреждении происходит из опроса в одном крупном университете Великобритании, где четверть из 2 020 респондентов сообщили об использовании генеративного ИИ для поддержки психического здоровья за предыдущие шесть месяцев. [[lambert-genai-mental-health-support-students-2026|Lambert и коллеги (2026)]] обнаружили, что использование концентрировалось среди студентов с более низким благополучием по валидированной шкале позитивного благополучия, студентов с заявленной инвалидностью, студентов в возрасте от 26 до 29 лет и студентов, идентифицирующих себя как азиаты, — и 2,7% сказали, что обращались к инструменту, испытывая мысли о самоповреждении. Это маршрут поддержки, работающий вне служб консультирования, поэтому авторы утверждают, что университеты должны его предвидеть, а не считать новинкой. Ограничения серьёзны: одно учреждение, доля ответов 9,1% и самоотчётное использование.
+
+Обзорное исследование (scoping review) 28 исследований диалогового ИИ в высшем образовании показало, что цифровое благополучие редко рассматривалось как явная цель проектирования: большинство исследований вместо этого оценивали результативность обучения, юзабилити, удовлетворённость или принятие технологии. Это тот пробел в оценивании, который доказательная база оставляет открытым, а четвёртый принцип обзора — ответственное использование ИИ и цифровое благополучие — существует лишь потому, что рассмотренные проекты его не обеспечивали ([[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]]).
 
 ## Благополучие как соображение проектирования
 

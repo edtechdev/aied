@@ -1,7 +1,7 @@
 ---
 title: 评价性判断力
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -33,7 +37,7 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 ## 值得思考的问题
 
 - 想想某件你判断得很好的事情。这种判断力是怎么学来的——明确教过，还是在反复制作和比较中慢慢吸收的？这对它应当如何被评估意味着什么？
-- 评分量规可以被机械地套用，也可以被真正理解。如果一个学生正确地照标准做了，却说不出为什么一件作品优于另一件，那么这项评估实际测到的究竟是哪一种能力？
+- [[rubrics|评分量规]]可以被机械地套用，也可以被真正理解。如果一个学生正确地照标准做了，却说不出为什么一件作品优于另一件，那么这项评估实际测到的究竟是哪一种能力？
 - 当[[llm|语言模型]]起草出一个看似合理的解答时，学习者剩下的工作很大程度上就是判断：保留什么、修改什么、丢弃什么。这是一项被削弱的任务，还是一项比起草本身更艰巨的任务？
 - 一个学生接受 AI 建议，可能因为它读起来漂亮，也可能因为它经得起自己的审视。从外面看，提交的作业可能一模一样——什么才能让评估者看出差别？
 - 一项多站点的实验发现，直接的[[ai-feedback-quality|AI 反馈]]带来最大的修改收益，却冒着判断力被被动外包的风险。这个权衡对于你如何设计反馈以建立而非绕开判断力，有什么启示？
@@ -69,6 +73,8 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 
 [[sharma-judgment-visible-genai-assessment-2026|Sharma（2026）]]给了这一构念在诚信文献中最有力的定位。他把 Eaton（2023）的后抄袭框架从[[ethics|伦理]]取向延伸进评价设计，论证以检测和核验为模型的[[academic-integrity|诚信]]模式与人类判断和机器生成纠缠在一起的工作不相匹配，并把诚信重构为一种通过评价性判断力来实施的教学实践——学习者在认识论不确定性下权衡选项、为学术选择辩护并承担责任的能力。他的四项实践（注释化的决策轨迹、核验与问责、[[oral-assessment|口头答辩]]与对话式问责、带版本历史的草稿差异）使这种判断成为可见的证据，而不是从成品中推断；他并把判断与常被混为一谈的构念分开：[[reflection|反思性实践]]是事后回看自己的思考，[[metacognition|元认知]]元认知是对认知过程的觉察与调节，而判断则是在不确定性下依据标准评价选项并承担后果。他也命名了本页追踪的失效模式——要求记录推理有"用一套合规体制替换另一套"的风险，因为作为证据的判断"始终是关系性的和情境化的，而非机械可核验的"。
 
+- **可问责的判断为这一构念加入了文化中介。** Yan（2026）把评价性判断力延伸到 AI 中介的语言与翻译评估：学习者必须为语言、交际、文化中介与伦理层面的决定说明理由，因为一个流畅的译文可能掩盖尚未解决的语域与文化问题（[[yan-accountable-judgement-language-assessment-2026|Yan（2026）]]）。
+
 ## 证据：判断力如何发展，AI 对它做了什么
 
 本知识库的[[collaborative-learning|协作]]与评价文献给出一致的证据：评价性判断力是*可学的*、*可被取代的*、*可设计的*——而 AI 是双刃的。
@@ -101,6 +107,8 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 
 取代还有一个教师侧的版本，而正是它使若干写作教授彻底反对把评分外包出去。二十四人中有五人说，评分是教师得以理解学习者的方式，因此把评分交出去所损失的正是那份理解，而不只是工时（[[wu-lam-genai-writing-assessment-professors-2026|Wu 与 Lam（2026）]]）。二十四人中有十八人把人的判断视为能抓住工具错误并为之承担责任的东西。
 
+这一处方在迄今的实证记录中也尚未落实。一项对 65 项研究（2022–2026）的系统综述与认知网络分析发现，没有任何一项教过学习者评价 AI 输出所需的标准；干预措施只是提示暂停、解释与信心陈述，反馈素养支架则一项也没有出现（[[yu-verification-without-criteria-2026|Yu 等人（2026）]]）。这些设计预设了一个评价标准，而不是提供它。
+
 ## 对实践的启示
 
 - **把它写成一个结果。** 如果评价工作质量（包括 AI 输出）才是要紧的，就把它写进[[learning-gains|学习结果]]并加以评估，而不是任其成为任务的副产品。
@@ -111,6 +119,8 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 - **着眼于可持续的判断，而非一时的修补。** 无法迁移到下一个任务的反馈，训练不出任何持久的东西。
 - **与过程材料和口试配合。** 过程制品和简短的口头解释在最终成品无法展示的地方呈现判断的实际运作，这也是 AI 时代评价重设计依赖它们的一个核心原因。
 - **用"理解债探针"使保留下来的判断可见。** [[judgment-centred-software-engineering-education-2026|Mahmoud（2026）]]定义了四项横贯性义务——解释、核验、修改和担责——它们使保留下来的能力在每一层 AI 整合上都可见，并提出延迟变更请求、代码走查、独立设计的测试、缺陷定位和实时调试等探针，用以对照"当时产出了什么"与"后来能演示出什么"。在[[agentic-ai|智能体]]能力之下，评价目标转向监督——任务契约、权限边界、沙箱、评估装置、差异审查、回滚和人的问责——把评价从可见的作者身份转向可见的判断。
+
+**判断一件作品不等于判断一名学生。** [[zhang-teachers-judge-creativity-genai-2026|Zhang 等人（2026）]]把这一区分对 GenAI 辅助的工作讲得更明确：教师对新颖性、问题解决、审美与情感的产品层面判断——中国与美国的 654 名教师共享的一个核心——描述的是作品，而不是学生对其的贡献；当作品是借助 AI 完成时，两者会出现分歧。他们建议把产品标准与过程证据配对——提示、修改决策、反思性理由——即同样从产出转向[[process-oriented-assessment|过程导向]]判断的那一转变。
 
 ## 常见误解
 

@@ -11,16 +11,21 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
 connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -74,6 +79,8 @@ Hesabu adimu ya chaguo la jukwaa lililoripotiwa na waelimishaji inatoka kwa taks
 - **Kutengwa na gharama ni vigeugeu vya ubini wa jukwaa.** VISMATIC hupambanishha vyombo visivyo na mizizi — ambavyo, tofauti na JupyterHub, huzuia mwendoo wa kando na kuumizwa kwa mwenyeji — na telemetri ya mchakato wa kiwango cha API, ikitekeleza wanafunzi 19 na matukio 1,880 yaliyorekodiwa kwenye nodi moja ya Raspberry Pi 5 iliyokadiriwa kwa 10 hadi 20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).
 
 ### Majukwaa ya asili ya AI yanaundaa upya elimu mtandaoni
+
+Jukwaa linaweza kutawala ni lini na wapi kazi inayotathminiwa inafanyika, si kile kinachopimwa tu: saval.app ni ya darasani pekee kwa muundo wake, na mwalimu huzindua msimbo wa jaribio maalum wa kikao wakati wa mafunzo yaliyopangwa. Pamoja na kuzuia kunakili na kubandika na kumbukumbu za ukaguzi zinazoweza kuulizwa baada ya kila kikao, swali la uadilifu linaondolewa na mfumo wa uwasilishaji badala ya kujibiwa na kigunduzi ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
 
 Mfano wa jukwaa wenyewe unaendelea kubadilika. **MAIC** (Massive AI-empowered Course) hubadilisha mfano wa MOOC wa "video moja kwa wanafunzi N" na darasa la mawakala wengi linaloendeshwa na [[llm|LLM]] — "mawakala N kwa mwanafunzi 1" — ikitumia mawakala mahususi wa [[teacher-role|Mwalimu]], Msaidizi, Mwenzangu, na Mchanganuzi kufikisha kujifunza mahususi, kunabadilika kwa kiwango kikubwa, na kupunguza uzalishaji wa kozi kutoka takribani \$25K/masaa 60 hadi chini ya \$2/dakika 30.([[mooc-to-maic|Yu, 2024]]) Vilevile, miundo ya LMS iliyounganishwa na AI inapendekeza kuondoka zaidi ya majukwaa ya mtiririko wa kazi pekee kuelekea msaada wa mafunzo wa wakati halisi na AI yenye vikomo vya sera (vikomo), vidokezo vya kuunda, mapitio ya nafasi, na [[visualization|dashibodi]] za walimu.([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]]) Katika upande mwingine wa wigo la utumaji, AI iliyowekwa darasani lazima ionyeshe uwezekano katika mazingira halisi ya ana kwa ana. Community Builder ([[breideband-community-builder-cobi-2026|CoBi]]) — jukwaa la darasa lote linalotumia [[speech-and-voice-technologies|utambuzi wa sauti]] na ufahamu wa lugha kuwazia majadiliano ya kikundi kidogo ya ushirikiano — lilitumwa kikamilifu katika madarasa ya shule ya kati yenye kelele kwa kutumia maikrofoni za kawaida na mtiririko wa wingu unaoweza kupanuliwa, yakionyesha kuwa miundombinu ya AI ya sauti ya wakati halisi inaweza kufanya kazi katika mipangilio halisi ya [[k-12|K-12]] hata kama kutokulingana kwa kiolesura (mionekano ya mwalimu dhidi ya mwanafunzi kama maoni yalikuwa ya kikundi au ya darasa) yalizaa msuguano wa utumaji.
 

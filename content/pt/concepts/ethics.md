@@ -1,7 +1,7 @@
 ---
 title: Ética
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,10 +9,14 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-21T08:52:26-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -73,6 +77,7 @@ O uso ético da IA não é apenas uma questão de princípios, mas de como as pe
 - **Enquadramentos normativos não são intercambiáveis.** Entre 151 graduandos espanhóis, a equidade moral foi condição necessária para a intenção de usar LLMs na preparação para exames (d = 0,338), mas não um preditor suficiente, enquanto julgamentos consequencialistas (β = 0,350) e deontológicos (β = 0,329) foram — os estudantes aplicam vários enquadramentos normativos ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al. (2026)]]).
 - **Uma estrutura multidimensional compartilhada.** Os seis temas de [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]] — abrangendo ética de dados, ética de algoritmos e ética pedagógica — formam uma cadeia causal interconectada que vai dos princípios fundamentais (transparência, responsabilização, justiça, autonomia) aos resultados comportamentais, sublinhando que o uso responsável de IA depende tanto de roteiros institucionais claros quanto da consciência individual.
 - **A saliência ética sobe com o nível educacional.** [[licardo-students-ethical-challenges-genai-2026|Licardo & Šindić (2026)]] levantaram dados com 1.299 estudantes eslovenos do ensino primário, secundário e superior e concluíram que a importância percebida dos desafios éticos da GenAI subia monotonicamente com o nível. O conhecimento de IA autoavaliado e a familiaridade não acrescentaram nada detectável, de modo que foi o eixo do nível, e não o conhecimento prévio, que organizou a preocupação ética.
+- As questões éticas cresceram com a confiança, em vez de bloqueá-la, à medida que autoria e responsabilização se tornavam mais prementes para professores pré-serviço que passaram a depender do modelo. O estudo lê esse desconforto como desenvolvimento do julgamento ético, de modo que a incerteza crescente sobre quem desenhou o quê marca uma etapa da parceria, e não resistência à adoção ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
 
 ## Dos princípios à governança institucional
 

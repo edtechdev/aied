@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: IA Multimodal
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-08T12:06:36-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,10 +11,14 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-11-05T21:30:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -92,7 +96,7 @@ A multimodalidade tem um segundo sentido: fundir sinais do corpo de quem aprende
 
 ## IA multimodal para aprendizagem de línguas e acessível
 
-Os sistemas multimodais também ampliam o acesso e a [[personalized-learning|personalização]]. Ferramentas de aprendizagem de [[video-education|vídeo]]-vídeo guiadas por IA adaptam a velocidade de reprodução, produzem resumos de vídeo multimodais e apoiam a prática de pronúncia. ([[ai-guided-learning-audiovideo-2026|Kawamura, 2026]]) Grafos de conhecimento multimodais raciocinam sobre imagens e texto para tarefas educacionais, ([[multimodal-knowledge-graph-educational-reasoning|Meem, 2026]]) e representações multimodais melhoram o [[inclusive-learning|aprendizado inclusivo]] traduzindo informação entre modos (p. ex., texto para áudio ou visual). As aplicações de domínio incluem correção e diagnóstico de matemática manuscrita, ([[llm-cognitive-diagnosis-handwritten-math|Kim, 2025]]) tutoria [[affective-tutoring|afetiva]] com sinais multimodais, ([[multimodal-affective-its-presentation|Suen and Hung, 2026]]) ([[kar-mathbuddy-affective-math-tutoring-2025|Kar, 2025]]) aprendizagem de texto para imagem em campos especializados, ([[nuclear-diffusion-text-to-image-learning-2026]]) e sensoriamento de sala de aula multimodal ciente de privacidade. ([[privacy-aware-classroom-incident-recognition-2026|Parmar et al., 2026]]) Bird (2026) demonstra uma forma interna ao texto de multimodalidade: fundindo um transformer ELECTRA ajustado com análise de features de linguística computacional para classificar literatura inglesa por Key Stage do Reino Unido, onde o modelo fundido (F1 0,996) superou de longe toda baseline unimodal — evidência de que combinar formas de representação, mesmo dentro do texto, pode superar abordagens de modelo único.
+Os sistemas multimodais também ampliam o acesso e a [[personalized-learning|personalização]]. Ferramentas de aprendizagem de [[video-education|vídeo]]-vídeo guiadas por IA adaptam a velocidade de reprodução, produzem resumos de vídeo multimodais e apoiam a prática de pronúncia. ([[ai-guided-learning-audiovideo-2026|Kawamura, 2026]]) Grafos de conhecimento multimodais raciocinam sobre imagens e texto para tarefas educacionais, ([[multimodal-knowledge-graph-educational-reasoning|Meem, 2026]]) e representações multimodais melhoram o [[inclusive-learning|aprendizado inclusivo]] traduzindo informação entre modos (p. ex., texto para áudio ou visual). As aplicações de domínio incluem correção e diagnóstico de matemática manuscrita, ([[llm-cognitive-diagnosis-handwritten-math|Kim, 2025]]) tutoria [[affective-tutoring|afetiva]] com sinais multimodais, ([[multimodal-affective-its-presentation|Suen and Hung, 2026]]) ([[kar-mathbuddy-affective-math-tutoring-2025|Kar, 2025]]) aprendizagem de texto para imagem em campos especializados, ([[nuclear-diffusion-text-to-image-learning-2026|Radaideh et al., 2026]]) e sensoriamento de sala de aula multimodal ciente de privacidade. ([[privacy-aware-classroom-incident-recognition-2026|Parmar et al., 2026]]) Bird (2026) demonstra uma forma interna ao texto de multimodalidade: fundindo um transformer ELECTRA ajustado com análise de features de linguística computacional para classificar literatura inglesa por Key Stage do Reino Unido, onde o modelo fundido (F1 0,996) superou de longe toda baseline unimodal — evidência de que combinar formas de representação, mesmo dentro do texto, pode superar abordagens de modelo único.
 
 ## Desafios e implicações de design
 

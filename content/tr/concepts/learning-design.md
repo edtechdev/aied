@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 title: Öğrenme Tasarımı
 created: "2026-10-14T21:52:00-04:00"
 type: concept
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: revision
     date: "2026-09-22"
@@ -97,6 +101,8 @@ Ortak tasarım, tasarım pratiğinin ilişkisel işinin en az ikame edilebilir o
 Öğrenme tasarımı, YZ’nin [[learning-gains|öğrenme kazanımları]] mı yoksa yalnızca YZ ile şişirilmiş bir performans mı ürettiğine karar veren kaldıraçtır. Bilgi tabanının kanıtı bu konuda tutarlıdır: **aynı YZ aracı, öğrenme deneyiminin çevresinde nasıl tasarlandığına bağlı olarak büyük kazanımlar ya da net zarar verir.** [[instructional-guidance-genai-learning|Hou ve ark.]], öğrenme kuramına dayalı beş adımlı bir istek metni çerçevesinin üst düzey bilişsel sonuçları belirgin biçimde iyileştirdiğini, yalnızca YZ erişiminin ise iyileştirmediğini gösterdi; [[genai-mindtool-generative-learning|zihin aracı]] ve [[airis-cognitively-activated-ai-physics-2026|AIRIS]] çerçeveleri, öğrencinin bilişsel çabasını (görev verimliliği yerine) kalıcı kazanımlar sağlayacak biçimde korur. [[learning-gains|Öğrenme kazanımları]]’i koruyan tasarım seçimleri — öğrenci denemesi gerektiren iskeleleme, yardımsız sonuç ölçüleriyle [[formative-assessment|biçimlendirici değerlendirme]] ve öğrenenin etken olarak kalmasını sağlayan pedagojik yapı — alanın (bkz. [[learning-gains|Öğrenme kazanımları]]) YZ’nin koçluk ettiğinde güçlü bir kazanım, yanıt verdiğinde bir zarar olduğu bulgusunu yansıtır. Tersine, kötü tasarlanmış YZ bütünleşmeli dersler, görünürdeki başarının hiçbir öğrenmeyi maskelemediği [[cognitive-offloading|performans-öğrenme boşluğuna]] düşer.
 
 Bir örneğin öğrenci denemesine göre nerede durduğu da bu seçimlerden biridir: denemeden önce yerleştirilen [[worked-examples|çözümlü örnekler]] yapı sağlar; aynı örnekler sürekli erişilebilir bir cevap anahtarı olarak sunulduğunda ise hazırlaması gereken alıştırmayı ortadan kaldırır.
+
+Tasarım kaldıracının gerçekte ne sıklıkla kullanıldığı ölçülebilir: 2019-2023 arasında eğitim sohbet robotları üzerine 71 ampirik çalışmanın sistematik derlemesi, %82’sinin tasarımını biçimsel bir eğitim ya da öğrenme kuramına dayandırmadan konuşlandırıldığını buldu. Bu, temelsiz tasarımı tek tek ürünlerin değil, konuşlandırılmış alanın bir özelliği haline getirir ve pedagojiyi modelin takdirine bırakmak yerine iş akışına kodlamak için bir gerekçedir ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Tasarımcılar ve geliştiriciler için pratik yönlendirme
 

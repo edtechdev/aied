@@ -1,7 +1,7 @@
 ---
 title: "Salvaguardas"
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ A demonstração empírica mais citada é o [[generative-ai-guardrails-harm-lear
 ### 1. Salvaguardas no nível do prompt (o padrão "dica, não resposta")
 
 O desenho do GPT Tutor de [[generative-ai-guardrails-harm-learning|Bastani]] mostra o padrão fundacional: o prompt instrui o modelo a **dar dicas, não respostas**, e é semeado com **informação específica do problema redigida por [[teacher-role|professores]]** (solução correta, erros comuns, orientação de feedback) para que suas dicas sejam precisas e verificáveis. Relacionado: diálogo [[socratic-method|socrático]] e exigências de [[scaffolding|andaime]] passo a passo que forçam a articulação do estudante antes de revelar a saída. Essa é uma estratégia de [[prompt-engineering|prompt engineering]] que preserva as [[desirable-difficulties|dificuldades desejáveis]].
+
+Os limites dessa camada são arquiteturais, e não de prompt: um tutor guiado por prompt permanece reativo, não retém estado sobre o conhecimento e os objetivos de quem aprende, e está preso a uma tarefa, e não a um currículo. As salvaguardas suavizam os danos do uso não estruturado, mas o artigo situa seus efeitos medidos sobre a aprendizagem perto de zero e localiza o ganho em um ambiente desenhado ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]).
 
 ### 2. Ancoragem em conhecimento (RAG)
 

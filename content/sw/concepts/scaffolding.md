@@ -10,16 +10,21 @@ assessment: [feedback]
 confidence: high
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 translation_of: concepts/scaffolding
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, problem-based-learning, learning-by-teaching, sociocultural-learning, cognitive-offloading, feedback, ai-literacy, intelligent-tutoring, socratic-method, metacognition, adaptive-learning, learning-design, help-seeking, teacher-role, pedagogy, agentic-ai, productive-failure]
 connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-instructional-design-collaboratory-2026, ai-literacy-tool-design-programming-education-2026, ai-standardized-patient-scaffolding-medical-2026, ai-supported-experimental-design-chemistry-2026, assistance-dilemma-rl-tutoring-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, brcic-effortless-trap-productive-struggle-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, concept-catalyst-engineering-scaffolds, correct-answer-trap-ai-tutor, critical-thinking-genai-scaffolding, cruz-structured-ai-tutoring-computer-architecture-2026, englmeier-ai-scaffolding-self-paced-learning-2025, etq-ai-conversational-teacher-training-2026, genai-cognitive-scaffold-geometric-reasoning-2026, guided-ai-tutor-impasse-resolution-2026, guided-llm-scaffolding-independent-learning, kim-ai-productive-failure-adult-2026, kozachek-orchestrating-scaffolding-agents-2026, kumar-genai-computing-education-systematic-review-2026, making-ai-tutoring-productive-mastery-math-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, preferred-scaffolding-ai-mathematical-modeling, preservice-teacher-agency-genai-design-learning-2026, puech-pedagogical-steering-llm-productive-failure-2025, rethinking-scaffolding-llm-tutors, scaffolding-critical-engagement-genai-minority-students, scaffolding-systematic-reviews-2026, scan-framework-task-assignment-generative-ai-2025, stone-gpt5-kinematics-sensemaking-2026, structured-genai-training-physics-problem-solving-rct-2026, substitution-to-scaffolding-ai-harm-cycle-2026, vega-baudrit-genai-university-chemistry-education-review-2026, veriforge-narrative-drafting-scaffolding-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, yu-verification-without-criteria-2026, zhang-tutormoments-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, fan-human-first-scaffolding-diagnostic-2026]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -110,9 +115,14 @@ Ngazi ya msaada inaweza kuwa ndani ya kazi badala ya ndani ya chombo. Katika seh
 - **Mpangilio ni kigezo cha ubuni, si tu uchaguzi wa ngazi ya msaada.** [[kozachek-orchestrating-scaffolding-agents-2026|Kozachek na Janson (2026)]] waliwapa mawakala wanne wataalamu aina moja ya ngazi ya msaada kila mmoja katika kazi ya kuchora ramani ya dhana na waligundua wakala wa kimetaakili alizalisha ukuaji mkubwa zaidi wa ramani ya dhana alipoanza kwanza, wakati wakala wa kidhana aliyefanya mwisho hakuzalisha karibu chochote.
 - **Mahali panaushinda wingi.** [[network-analysis|Uchanganuzi wa mtandao wa kielimu]] wa masudio 65 hutenganisha ngazi za msaada kwa wakati zinapoingia kwenye kazi: upatanishi wa mkufunzi ulioanzishwa kabla ya swali la kwanza uliweka ugawaji kazi ndani ya mtandao unaoelekezwa kwa upangaji, ilani za kutafakari wakati wa kuzalisha ziliacha ugawaji kazi ukitengwa na upangaji, na yote mawili pamoja yaliripoti ushirikiano wenye tija mara nyingi zaidi, ndani ya kikundi kidogo cha masudio manane ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]). Msuguano unaowekwa baada ya kazi kuwa imeundwa hauwezi kutoa kiwango, kwa sababu wakati wa kukiweka umepita.
 
+- **Mahali panapozidi kiasi.** [[network-analysis|Uchanganuzi wa mtandao wa kimaarifa]] wa masomo 65 hutenganisha ngazi za msaada kwa wakati zinapoingia kwenye kazi: upatanishi wa mkufunzi ulioimarishwa kabla ya swali la kwanza uliweka ukabidhishaji ndani ya mtandao unaoelekezwa na kupanga, ilani za kutafakari wakati wa kuzalisha ziliacha ukabidhishaji ukiwa kando na kupanga, na zote mbili pamoja ziliripoti ushiriki wenye tija mara nyingi zaidi, ndani ya kundi dogo la masomo manane ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]). Msuguano unaowekwa baada ya kazi kuwekwa katika mfumo hauwezi kutoa kiwango, kwa sababu wakati wa kukiweka umepita.
+- **Ilani iliyoundwa hushinda ilani ya jumla, na huboresha mchakato badala ya alama.** [[liu-xin-cai-genai-self-explanation-2026|Liu, Xin na Cai (2026)]] waliwafanya wanafunzi 113 kujieleza makosa: ilani ya hatua mbili (tambua kosa, kisha rekebisha dhana) ilipandisha ubora wa maelezo hadi 1.87 dhidi ya 1.40 kwa ilani ya jumla na 1.10 kwa kutokuwa na ilani, bila faida ya ufahamu.
+
 Jaribio la nasibu la [[longitudinal-research|muda mrefu]] (preprint) liliwapa wanafunzi hali ya ngazi-za-msaada-kwanza au jibu-kwanza na kugundua kuwa ni makundi ya ngazi-za-msaada-kwanza pekee yaliyobaki na faida baada ya kuondoa AI, ambayo waandishi wanaiita *contingent skilling* [[fan-human-first-scaffolding-diagnostic-2026|Fan et al. (2026)]].
 
 Ngazi ya msaada inayoweza kuhamishwa kwa urahisi zaidi pia ni ile rahisi kutumia kupita kiasi: [[worked-examples|mifano iliyofanyiwa kazi]] hubeba muundo ambao mwanzo hawezi kuujenga bado, na huongeza nyenzo za kuchakata tu pale mwanafunzi anapoweza kuujenga.
+
+Ngazi za msaada za GenAI zilizowekwa kwa hatua katika taaluma ya kliniki kwa sasa zina matokeo ya ubuni na mtazamo, si athari. Mfumo wa anatomia ya kanda wa hatua nne uliendesha msaada wa GenAI kuanzia maandalizi ya kabla ya darasa, kupitia uchunguzi wa mwili wa mtoaji na uchambuzi wa kesi unaoongozwa na daktari wa upasuaji, hadi uigaji, ukibainisha mpangilio wa usimamizi katika kila hatua kwa wanafunzi 124, na uliripoti wastani wa vitengo kati ya 70.37% na 75.37% huku mitazamo ikiwa kati ya 3.43 na 3.99 kwenye kipimo cha pointi tano ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). Hakukuwa na kundi la kulinganisha wala kipimo cha msingi cha kabla ya kozi, na waandishi wanasema hivyo: utafiti unaandika ubuni na jinsi wanafunzi wanavyousoma, wakati maelezo ya mzigo wa kiakili unabaki kuwa tafsiri yao.
 
 ## Dhana Potofu za Kawaida
 

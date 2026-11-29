@@ -1,17 +1,21 @@
 ---
 title: Educação primária
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-15T06:45:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
 translation_of: concepts/primary-education
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-19"
@@ -67,6 +71,8 @@ O sistema nunca é o tratamento inteiro. Um professor decide quem o usa, por qua
 
 - **Um programa de escrita com [[generative-ai|GenAI]] de nove semanas moveu o afeto, não a profundidade.** Com 301 estudantes do 5º e 6º anos do leste da China designados por turma, o programa elevou o self ideal de escrita em segunda língua e a buoyancy acadêmica e melhorou o uso da língua. Não moveu a mentalidade de crescimento, o engajamento cognitivo ou metacognitivo, nem a organização, e os efeitos foram pequenos: η² parcial de 0,030 para [[motivation|motivação]] e 0,014 para o uso da língua ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
 
+- **A triagem de escrita por comparação entre modelos superou a pontuação por rubrica em escala.** Sete LLMs julgaram redações informativas do 3º ao 6º ano em pares, em vez de contra notas absolutas de rubrica; as notas convergiram com as avaliações dos pesquisadores (r = 0,59–0,73), as médias das três ondas classificaram a proficiência em língua inglesa (ELA) com AUC = 0,82–0,86, e modelos mais caros acrescentaram pouca validade ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed, 2026]]).
+
 O feedback contingente sobre a tentativa da própria criança faz um trabalho que a orientação genérica não consegue, e o ganho cresce quando um adulto retoma o que o feedback levantou.
 
 ## Letramento em IA e o uso de chatbots pelas próprias crianças
@@ -81,6 +87,8 @@ O feedback contingente sobre a tentativa da própria criança faz um trabalho qu
 
 O letramento em IA aqui não é um [[curriculum-design|currículo]] único simplificado. Um framework para uma criança de nove anos e outro para um adolescente de dezessete diferem em natureza: o mais novo precisa de histórias, [[metaphors-and-analogies|analogia]] e construção, enquanto o mais velho pode criticar um sistema e prestar contas de uma decisão.
 
+Os anos iniciais carregam a menor evidência de qualquer faixa: cinco dos 118 estudos revisados cobrem da educação infantil ao início do ensino fundamental, contra vinte e sete nos anos finais do ensino fundamental, e nenhum dos nove instrumentos validados registra o processo de trabalhar com IA ([[guo-ai-literacy-developmental-paces-2026|Guo et al., 2026]]).
+
 ## O que o letramento em IA contém e o que os estudos medem
 
 Uma revisão de 2025 de 25 estudos empíricos na educação primária preenche o conteúdo dessa afirmação: o construto que ela mapeia tem quatro vertentes, e elas são ensinadas em proporções muito desiguais. [[yim-ai-literacy-primary-schools-review-2025|Yim e Su (2025)]] encontraram letramento digital para interagir com IA em 19 dos 25 estudos, pensamento computacional em 10, ética da IA em 10 e letramento crítico em dados em apenas 5.
@@ -89,7 +97,7 @@ Uma unidade de programação, portanto, alcança uma vertente de quatro. A verte
 
 O ensino segue a lógica construcionista, mas com agentes em vez de papel. Agentes apareceram em 15 de 25 estudos, dispositivos focados em software em 8 e atividades desplugadas em 3; Teachable Machine, Jibo, Cozmo e Alexa permitem que as crianças treinem um modelo sem escrever código. Dos 16 estudos que nomeiam um framework, 8 usaram construcionismo ou construtivismo e 6 usaram o modelo ARCS. Os revisores questionam a sequência comum que ensina programação baseada em regras antes da aprendizagem orientada por dados, já que o aprendizado de máquina pede à criança que faça a curadoria de exemplos em vez de escrever regras.
 
-O que conta como evidência é mais fino do que o que é ensinado. Surveys apareceram em 19 de 25 estudos, muitas vezes como itens únicos sobre prontidão ou intenção, e apenas 15 de 25 relataram algum resultado de aprendizagem. Entrevistas (11) e rubricas de artefatos (8) foram onde a compreensão conceitual apareceu. Essa é a base sob a escala de [[self-assessment|autoavaliação]] validada acima: um instrumento sólido para competência percebida, em uma literatura que raramente testa a competência demonstrada.
+O que conta como evidência é mais fino do que o que é ensinado. Surveys apareceram em 19 de 25 estudos, muitas vezes como itens únicos sobre prontidão ou intenção, e apenas 15 de 25 relataram algum resultado de aprendizagem. Entrevistas (11) e [[rubrics|rubricas]] de artefatos (8) foram onde a compreensão conceitual apareceu. Essa é a base sob a escala de [[self-assessment|autoavaliação]] validada acima: um instrumento sólido para competência percebida, em uma literatura que raramente testa a competência demonstrada.
 
 Um mapa sistemático da pesquisa em ciências nos anos iniciais chega ao mesmo problema a partir de um corpus diferente. Entre 103 publicações indexadas no Scopus de 2023 ao início de 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita e Putra (2026)]] encontraram resultados se ampliando para o território afetivo e regulatório enquanto os resultados epistêmicos permaneciam finos. Poucos estudos perguntaram se as crianças conseguiam separar observação de inferência ou julgar os limites de uma afirmação gerada por IA. Seu alerta sobre avaliação é específico dessa faixa: tarefas de desempenho nos anos finais do ensino fundamental produzem explicações parciais, desenhos e gestos, e um corretor que marca como errada uma resposta desenvolvimentalmente produtiva remove o valor formativo. Os contribuidores de ambas as literaturas se concentram na China, nos Estados Unidos e em Hong Kong, e a revisão da educação primária acrescenta uma lacuna de gênero, com meninos relatando mais confiança e prontidão (Dai et al., 2020, conforme relatado em Yim e Su).
 
@@ -99,13 +107,19 @@ Um mapa sistemático da pesquisa em ciências nos anos iniciais chega ao mesmo p
 
 - **Conte o trabalho de verificação.** Os professores do ensaio de numeracia valorizaram listas de exercícios prontas, mas apontaram fotografar, esperar e corrigir erros de reconhecimento como o custo. A carga de trabalho esteve negativamente associada aos ganhos, mais claramente na demanda mental, −2,569.
 
+- **Mantenha o momento comportamental sob responsabilidade adulta.** Em 923 diálogos fundamentados em casos extraídos da literatura de educação especial, o mais forte de 11 tutores atendeu a uma intervenção documentada em apenas 43,3% dos planos de longo prazo, recorrendo ao reconforto onde o caso prescrevia verificar o trabalho primeiro ([[tutor-case-bench-challenging-behaviors-2026|Park et al., 2026]]).
+
 - **Forme antes de escalar.** Apenas 19,2% de 302 professores turcos da educação primária pesquisados tinham qualquer formação em IA, e a formação e a frequência de uso foram as variáveis mais consistentemente associadas a percepções favoráveis. A disposição (M = 3,98) correu bem à frente da experiência (M = 3,00) ([[cigerci-primary-teachers-perceptions-ai-mathematics-2026|Ciğerci e Uygun, 2026]]).
 
 - **Proteja a fronteira entre o conhecimento pessoal e o compartilhado.** Planos de aula gerados podem parecer prática coletivamente validada sem carregar nenhuma garantia da comunidade. O risco recai mais forte sobre os novatos, cujo conhecimento [[pedagogy|pedagógico]] do conteúdo ainda está em formação ([[webb-pck-genai-2026|Webb et al., 2026]]).
 
+- **Um observador de IA é insumo para o julgamento profissional, não uma avaliação.** Em 12 vídeos de salas de aula do ensino fundamental pontuados pelo framework TEACH Primary, oito endpoints de LLM discordaram de especialistas certificados além de 55% de concordância exata, execuções repetidas variaram amplamente, e os modelos confiáveis eram frequentemente os menos precisos — porque creditavam pistas verbais explícitas em vez da [[self-regulated-learning|autorregulação]] sustentada dos estudantes ([[melo-llm-classroom-observation-teach-2026|Melo et al., 2026]]).
+
 - **Decida onde os dados ficam antes de escolher o modelo.** Um [[llm|modelo de linguagem]] pequeno hospedado na escola, de 1B a 13B de parâmetros, acessível apenas na rede escolar com tráfego de saída proibido, troca profundidade de raciocínio por privacidade arquitetural. O teste é se os líderes conseguem explicar e controlar o que acontece com os dados das crianças ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar e Iqbal, 2026]]).
 
 - **Trate as habilidades, não o acesso, como a alavanca de [[equity-in-ai-education|equidade]].** Entre 4.497 estudantes do 6º ano nos Países Baixos, o letramento digital, e não a intensidade de uso de IA, mediou a ligação entre origem socioeconômica e [[learning-gains|desempenho]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
+
+- Oito professores do ensino fundamental na Coreia do Sul, com pouca formação em ciência da computação, se encontraram quinzenalmente por seis meses e passaram de selecionar ferramentas a construir seus próprios geradores de quiz, aplicativos de coleta de dados e parceiros de conversa ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Descreveram a formação tecnológica pontual como algo a que não retornaram depois, e atribuíram a mudança a pequenas experiências bem-sucedidas e a um espaço permanente para trazer trabalho inacabado.
 
 ## Conexões
 

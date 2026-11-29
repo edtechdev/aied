@@ -10,16 +10,21 @@ confidence: medium
 methods: [usability-research]
 technology: [edtech-platform]
 translation_of: concepts/adult-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [self-directed-learning, online-teaching-and-learning, higher-ed, professional-training, vocational-education, lifelong-learning, inclusive-learning, agency, self-regulated-learning, generative-ai, human-in-the-loop-ai, cognitive-offloading, scaffolding, trust, ai-literacy, equity-in-ai-education, neurodiversity, governance, formative-assessment, rct, active-learning, discipline-specific-aied]
 connected_articles: [ai-adult-learning-guidelines-dis2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, sovereign-hive-titl-further-education-2026, community-centered-ai-education-adults, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, institutional-governance-ai-universities, generative-ai-enhanced-learning-experiences-for-computational-thinking-a-systema, ai-assisted-se-curriculum-syllabus-analysis-2026, learner-ai-interaction-patterns-oop, dot-framework-survey-2026, kim-ai-productive-failure-adult-2026, kim-ai-andragogy-2026, packard-thinking-partner-framework-adult-learners-2026]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -46,6 +51,7 @@ Imejikita katika mfano wa andragogia wa Knowles, kujifunza kwa watu wazima kunad
 - **Miongozo ya ubunifu kwa zana za AI za kujifunza kwa watu wazima.** Kwa kutegemea data ya kupelelelewa ya muda mrefu kutoka Taasisi ya Kitaifa ya AI kwa Kujifunza kwa Watu Wazima na Elimu ya Mtandaoni (AI-ALOE), karatasi ya DIS 2026 [[ai-adult-learning-guidelines-dis2026|inaunganisha miongozo 19 ya ubunifu yenye msingi wa kimaandishi]] kwa teknolojia za kujifunza kwa watu wazima zinazotumia AI. Iliyotolewa kutoka kauli ~1,600 za washiriki katika mifumo saba iliyopelekwa, miongozo inazunguka uwepo wa kiakili, kijamii, na wa kufundisha (mfumo wa [[community-of-inquiry|Jumuiya ya Uchunguzi]]) na inasisitiza kuwa zana zinapaswa kuingia katika maisha yenye shughuli ya watu wazima (zinayofaa kwa simu, zinazoweza kufanya kazi bila mtandao), kuunganisha maudhui na matatizo ya dunia halisi, kubinafsisha kwa maana, kutoa msaada na maoni yenye maudhui, na kuwa wazi kuhusu data. Hakuna mfumo mmoja uliotimiza miongozo yote; mfumo kamili wa AI-ALOE ulihitajika kuzifunika.
 
 - **Miktadha ya watu wazima, ya mbali, na ya kujifunza maisha yote.** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties et al.]] wanaonyesha jinsi Chuo Kikuu cha Wazi kilibuni na kutathmini msaidizi wa AI wa ndani (AIDA) kupitia masudio sita ya [[design-based-research|utafiti unaoelekezwa na ubunifu]]; wanafunzi waliotumia walitumia muda mara mbili ya kozi, ingawa somo linaonya kuwa uwezo wa kiufundi lazima uendane na [[governance|utawala wa AI]] na utayari wa shirika. [[ai-lifelong-learning-policy|Theodora na Tselios]] wanaweka jukumu mbili za AI katika kujifunza kwa watu wazima na [[lifelong-learning|kujifunza maisha yote]] kama mwezeshaji wa elimu ya kibinafsi, inayoenea na chanzo cha hatari ya usawa na ya utawala, wakiomba sera ya kujumuishwa, inayozingatia binadamu. [[community-centered-ai-education-adults|Uchunguzi wa Kati-Magharibi]] wamebuni pamoja programu ya ujuzi wa AI kwa watu wazima 54 katika jamii isiyofanyiwa huduma, wakigundua kuwa elimu ya [[ai-education|AI]] ya watu wazima inayoelekezwa na usawa lazima ianzie wanafunzi walipo kwenye [[ai-literacy|ujuzi wa kidijitali]] wa msingi, kujenga [[trust|uaminifu]] kuhusu [[privacy|faragha ya data]], na kuunganisha na uzoefu wa maisha. [[sovereign-hive-titl-further-education-2026|Mfumo wa "Sovereign Hive" / Tutor-in-the-Loop wa Herron]] unachukulia usawa wa GenAI katika Elimu ya Mbele kama udhibiti wa anga badala ya utoaji wa zana tu, ukiweka mwalimishaji katikati ya msaada wa mahusiano na wa kiakili ambao wanafunzi wazima waliohiniwa na wenye [[neurodiversity|ubunifu tofauti wa neva]] wanauhitaji.
+- Crawford na Cowling wanadai kwamba athari yenye uzito ya AI ya kizazi katika elimu ya juu si udanganyifu bali uhamishaji wa kijamii, ambapo chatbot hunyonya swali ambalo mwanafunzi angeliuliza kwa mwenzake, mwalimu wa kibinafsi, mfanyakazi wa maktaba au mshauri ([[crawford-social-displacement-andragogy-2026|Crawford, 2026]]). Andragogia yao ya mahusiano inajibu hilo kwa masharti matano — uaminifu, huruma, umuhimu wa mtu, usalama wa kisaikolojia na kuridhiana — pamoja na hatua ya kufundisha inayowafanya wanafunzi kulinganisha jibu lao wenyewe, jibu la AI na maoni ya wenzao, kisha kuhalalisha lipi lililosaidia.
 
 ## Uhusiano na dhana zinazohusiana
 

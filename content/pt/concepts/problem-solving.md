@@ -1,17 +1,21 @@
 ---
 title: "Resolução de problemas"
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -57,11 +61,11 @@ O caráter dual da IA para a resolução de problemas é consistente entre estud
 
 ### Implicações
 
-Para educadores, o balanço da evidência aponta para uma integração estruturada e orientada ao processo: o treinamento em [[prompt-engineering|prompt engineering]] desloca os estudantes da [[student-ai-interaction|interação com IA]] desfocada para a produtiva, embutir a IA dentro de tarefas de investigação colaborativa gera [[learning-gains|ganhos]] duráveis, e usar deliberadamente os erros da IA como provocações converte uma limitação em oportunidade de aprendizagem. Para desenhistas, o achado consistente de que eficiência não é igual a aprendizagem profunda argumenta por uma IA que questiona, desafia e dá andaimes em vez de responder. Para instituições, a integração responsável exige parear a [[generative-ai|IA generativa]] com treinamento explícito em [[ai-literacy|letramento em IA]] e rubricas de avaliação que recompensem raciocínio e justificativa acima de produtos corretos. O tema recorrente ao longo do trabalho fundamentado na [[cognitive-psychology|psicologia cognitiva]] é que a resolução de problemas é aprendida por meio do engajamento esforçado — e o papel da IA deveria ser preservar esse esforço, não apagá-lo.
+Para educadores, o balanço da evidência aponta para uma integração estruturada e orientada ao processo: o treinamento em [[prompt-engineering|prompt engineering]] desloca os estudantes da [[student-ai-interaction|interação com IA]] desfocada para a produtiva, embutir a IA dentro de tarefas de investigação colaborativa gera [[learning-gains|ganhos]] duráveis, e usar deliberadamente os erros da IA como provocações converte uma limitação em oportunidade de aprendizagem. Para designers, o achado consistente de que eficiência não é igual a aprendizagem profunda argumenta por uma IA que questiona, desafia e dá andaimes em vez de responder. Para instituições, a integração responsável exige parear a [[generative-ai|IA generativa]] com treinamento explícito em [[ai-literacy|letramento em IA]] e [[rubrics|rubricas]] de avaliação que recompensem raciocínio e justificativa acima de produtos corretos. O tema recorrente ao longo do trabalho fundamentado na [[cognitive-psychology|psicologia cognitiva]] é que a resolução de problemas é aprendida por meio do engajamento esforçado — e o papel da IA deveria ser preservar esse esforço, não apagá-lo.
 
 ### Conexões com outros conceitos
 
-A resolução de problemas é o desfecho aplicado do [[critical-thinking|pensamento crítico]] e do [[computational-thinking|pensamento computacional]], e é cultivada por meio dos frameworks de [[problem-based-learning|aprendizagem baseada em problemas]] e de [[inquiry-based-learning|aprendizagem baseada em investigação]]. Ela depende de [[scaffolding|andaimes]] que mantêm a demanda cognitiva, de supervisão de [[self-regulated-learning|autorregulação]] e [[metacognition|metacognição]] para evitar o [[cognitive-offloading|descarregamento cognitivo]], e de estruturas [[collaborative-learning|colaborativas]] em que humanos e IA trabalham juntos. A [[cognitive-psychology|psicologia cognitiva]] e a literatura sobre [[transfer-of-learning|transferência da aprendizagem]] fornecem a fundamentação teórica de por que problemas gerados por quem aprende e feedback reflexivo produzem [[learning-gains|ganhos de resolução de problemas]] mais duráveis. O balanço entre exemplos resolvidos e prática para adquirir tais competências é ele próprio dependente de conteúdo: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] mostram que competências generalizáveis de resolução de problemas são melhor aprendidas por meio de prática integrada a exemplos (alternando exemplos resolvidos com problemas), porque exemplos resolvidos fornecem a informação indutiva necessária para adquirir e generalizar uma regra correta, enquanto a prática pura arrisca fortalecer atributos esuriamente correlacionados em vez do procedimento geral.
+A resolução de problemas é o desfecho aplicado do [[critical-thinking|pensamento crítico]] e do [[computational-thinking|pensamento computacional]], e é cultivada por meio dos frameworks de [[problem-based-learning|aprendizagem baseada em problemas]] e de [[inquiry-based-learning|aprendizagem baseada em investigação]]. Ela depende de [[scaffolding|andaimes]] que mantêm a demanda cognitiva, de supervisão de [[self-regulated-learning|autorregulação]] e [[metacognition|metacognição]] para evitar o [[cognitive-offloading|descarregamento cognitivo]], e de estruturas [[collaborative-learning|colaborativas]] em que humanos e IA trabalham juntos. A [[cognitive-psychology|psicologia cognitiva]] e a literatura sobre [[transfer-of-learning|transferência da aprendizagem]] fornecem a fundamentação teórica de por que problemas gerados por quem aprende e feedback reflexivo produzem [[learning-gains|ganhos de resolução de problemas]] mais duráveis. Quantos [[worked-examples|exemplos resolvidos]] misturar à prática é ele próprio dependente de conteúdo. [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] mostram que competências generalizáveis de resolução de problemas são melhor aprendidas por meio de prática integrada a exemplos, porque os exemplos fornecem a informação indutiva necessária para generalizar uma regra correta. A prática pura, em vez disso, arrisca fortalecer características espuriamente correlacionadas em vez do procedimento geral.
 
 ## Simulando a resolução colaborativa de problemas com agentes de LLM
 

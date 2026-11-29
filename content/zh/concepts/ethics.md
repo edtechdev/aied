@@ -1,7 +1,7 @@
 ---
 title: 伦理
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,10 +9,14 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-21T08:52:26-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -49,6 +53,7 @@ connected_notebooks:
 [[gillette-partnership-ethics-genai-higher-education-2026|Gillette 等（2026）]]依据瑞典的调查与焦点小组数据论证，机构应通过伙伴伦理而非作弊框架来决定生成式 AI 问题，其依据是 Carolyn Merchant 的相互依存、尊重多样性、包容性、问责与对长期[[sustainability|可持续性]]的承诺：31% 的参与者主动提出伦理议题，而多数人希望得到比现有更清晰的机构指引。
 
 ## 核心伦理维度
+
 - **伦理是生产性的，而不只是限制性的。**[[learning-analytics-genai-learning-design|Rienties、Divjak 与 Law（2026）]]得出结论，伦理适切性与可信性是教育质量的构成部分：伦理适切性预测创造性作品中的技术与艺术平衡，因此伦理是一个设计变量，而非最终的合规阶段。
 
 - **公平与偏差：** [[bias-mitigation|偏见缓解]]与[[equity-in-ai-education|公平性]]研究探讨人工智能系统是否公平对待所有学习者。[[ai-scoring-language-bias-physics|语言偏差]]与[[bias-mitigation|偏见缓解]]研究记录了现实世界的不平等，而[[marked-pedagogies-linguistic-bias-writing-feedback|写作反馈研究]]表明，用学生属性个性化[[ai-feedback-quality|人工智能反馈]]本身可能成为偏差的载体。
@@ -71,6 +76,7 @@ connected_notebooks:
 - **一个共享的多维结构。** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç 与 Sever]]的六个主题 — 横跨数据伦理、算法伦理与教学伦理 — 形成一个从基本原则（透明、问责、公平、自主）到行为结果的互联因果链，强调负责任的人工智能使用既取决于清晰的机构路线图，也取决于个人觉察。
 
 - **伦理显著性随教育层级上升。** [[licardo-students-ethical-challenges-genai-2026|Licardo 与 Šindić（2026）]]调查了 1,299 名横跨小学、中学与高等教育的斯洛文尼亚学生，发现对 GenAI 伦理挑战的感知重要性随层级单调上升。自评的 AI 知识与熟悉度没有增加任何可检测之物，因此组织伦理关切的是层级轴，而不是既有知识。
+伦理问题随信任的增长而增多，而不是阻碍信任：对已经依赖该模型的职前教师而言，作者身份与问责变得更加紧迫。该研究把这种不适读作伦理判断的发展，因此关于"谁设计了什么"的不确定性上升，标志着伙伴关系中的一个阶段，而不是对采用的抗拒（[[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange，2026]]）。
 
 ## 从原则到机构治理
 

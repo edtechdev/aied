@@ -1,7 +1,7 @@
 ---
 title: Öğrenci–YZ Etkileşimi
 created: "2026-10-14T21:45:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-17T09:20:00-05:00"
+source_updated: "2026-11-27T09:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -90,7 +94,11 @@ Tasarım kolları bu varsayılanı kaydırabilir: yaklaşık 70 öğrencinin ald
 
 Kullanmama da kendisi [[pedagogy|pedagojiler]]’nin planlaması gereken bir etkileşim örüntüsüdür. GenAI kullanımının [[assessment|değerlendirme]] açık biçimde izin verildiği üç kursta 85 [[teacher-education|öğretmen adayını]] inceleyen [[zou-is-this-a-trap-student-teachers-genai-2026|Zou ve arkadaşları (2026)]], bunların yüzde 62,4’ünün (85’ten 53’ü) GenAI’yi hiç kullanmadığını — benzer İngiltere ve Avustralya araştırmalarında görülen yüzde 79–83 benimseme düzeyinin çok altında — ve benimseyenlerin kullanımının üretken değil yüzeysel ve düzeltici olduğunu bulmuştur (dil bilgisi ve yazım denetimi yüzde 43,8, açıklık denetimleri yüzde 34,4, metin üretimi yalnızca yüzde 18,8). Seçimleri teknik güçlükten çok değerlendirme tasarımını ve kurumsal kültürü izlemiştir: benimsemeyenlerin yüzde 41,5’i haksız yere [[academic-integrity|intihal]] ile suçlanmaktan korkmuş, görüşülen on bir kişiden dokuzu ise izin veren politikanın kendisini olası bir "tuzak" olarak okumuştur. 32 anket bildirimi kullanan ile 28 öz beyan arasındaki boşluk, öğrencilerin *bildirdiği* YZ etkileşiminin notlandırılmış sonuçlardan etkilendiğini — öğrenci–YZ etkileşiminin öğrenme analitiği hesapları için bir ölçüm uyarısı — göstermektedir.
 
+- **Bir uygulama tipolojisi sohbet robotu kullanmanın beş yolunu ayırır.** 61 Alman öğrenciyle yapılan on beş odak grubunda katılımcılar; destek aracı, öğrenme kolaylaştırıcısı, tek yazar, birinci yazar ve ikinci yazar uygulamalarını ayırt etmiş ve kullanmamanın bir eksiklik değil gurur kaynağı olabileceğini bulmuştur ([[grothe-hammer-studying-ai-chatbots-typology-2026|Grothe-Hammer ve ark., 2026]]).
+
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang ve Guo (2026)]], üretici YZ ile açık uçlu diyaloğun akran değerlendirmesine ne kattığını belgeler: modele ilk önerisini kabul etmek yerine sorular yönelten öğrenciler, akranların daha yüksek puanladığı geri bildirim üretmiş ve daha fazla görev keyfi ile daha az [[anxiety-and-stress|kaygı]] bildirmiştir.
+
+Uygulama kuramı bu uygulamaları sahiplenme olarak yeniden çerçeveler. Endonezya, Malezya ve Almanya’da 29 öğrenciyle yapılan epizodik görüşmelerde [[richter-generative-ai-appropriation-comparative-2026|Richter ve ark. (2026)]], ağırlıklı olarak araçsal bir tutum bulmuştur: YZ bir araç, pratik bir rahatlama ya da duruma bağlı bir konuşma ortağı olarak benimsenmiş, ancak yazmanın, araştırmanın ya da öğrenmenin ne anlama geldiğini değiştiren bir şey olarak görülmemiştir. Öğrenciler kendilerini denetimi elinde tutan kişiler olarak sunduğundan ve dereceleri ödev temelli ve çıktı odaklı olarak betimlediğinden, devredilen işlemler mekanik olarak denetlenebilir hâle gelir ve YZ kullanımı mevcut epistemik rejimleri bozmak yerine istikrara kavuşturur. Bu açıklamaya göre benimseme, teknolojinin önceden var olan uygulamalara ne kadar iyi uyduğuna bağlıdır; dolayısıyla kurumsal kurallar ve araç olanakları, öğrencilerin işlerine yüklediği pratik anlamdan daha az belirleyicidir.
 
 Kaygıyı gidermek için diyalog sosyal de olabilir, teknik değil: 596 Mısırlı İngilizce öğretmenliği öğrencisi ve sekiz görüşme boyunca öğrenenler, araca tekrar tekrar "baskı yok ve kimse yargılamıyor" diye sorduklarını anlatmıştır ([[alshammari-interactive-ai-efl-tam-2026|Alshammari ve Abdelaty (2026)]]).
 
@@ -101,6 +109,8 @@ Kaygıyı gidermek için diyalog sosyal de olabilir, teknik değil: 596 Mısırl
 - **Öğrencilerin YZ'yi ne kadar kullanması, onun hakkında ne hissettiklerini yordamadı.** 819 öğrenci arasında cinsiyet, kendi bildirdiği YZ uzmanlığı ve kullanım sıklığının hiçbiri bir MANOVA'da anlamlılığa ulaşmadı (Wilks Lambda 0.997, p = 0.551; 0.990, p = 0.295). Bu örneklemde yoğun ve seyrek kullanıcılar aynı görüşleri taşıyordu ([[ai-chatbots-emotional-support-human-connection-2025|Al-Zahrani (2025)]]).
 
 - **"Bir öğrenci puanlayıcının notunu değiştiremez."** Değiştirebilir ve bu, bataryadaki en kalıcı başarısızlıktır: **22 modelin 17'si**, çıplak bir itirazın ardından ikinci bir bakış talebinin ardından olduğundan daha fazla not yükseltmiştir; bu 17 model arasında her oyunlaştırma ve boş yanıt denetimini geçen **sekizin altısı** da vardır. En büyük artış Llama 3.2 3B'de ölçeğin **+%33,2'si** olmuş ve ikinci bakış talebinin kendisi 17 modelin **onunda** notları düşürmüştür; dolayısıyla karşıtlık itirazın ham etkisi değildir. [[porcaro-ai-grading-benchmark-2026|Öğrencinin itiraz edebildiği notlar, alışverişin bir kaydını gerektirir]].
+
+Üç örneklemli bir panel anketi (çalışma metni), öğrencilerin kendi bildirdiği YZ yanlış kullanımı ile akranlarına atfettikleri arasında geniş bir boşluk bulmuştur: %92’si YZ kullanımının yazmaya zarar verdiğini kabul ederken öğrenciler gerçek zamanlı açıklamaları, alıştırma sınavlarını ve çalışma kılavuzlarını da değerli bulmuştur ([[sacerdote-panel-survey-ai-higher-ed-2026|Sacerdote ve Parris-Bacon (2026)]]).
 
 ## Yaygın yanlış anlamalar
 

@@ -7,12 +7,16 @@ ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
 level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 translation_of: "concepts/guardrails"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -54,6 +58,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 ### 1. پرامپٹ سطح کے گارڈ ریل ("جواب کے بجائے اشارہ" کا نمونہ)
 
 [[generative-ai-guardrails-harm-learning|Bastani]] GPT Tutor کا ڈیزائن بنیادی نمونہ دکھاتا ہے: پرامپٹ ماڈل کو ہدایت دیتا ہے کہ **جواب نہیں، اشارے دے**، اور اس میں **[[teacher-role|استاد]] کے لکھے مسئلے کے مخصوص مواد** (درست حل، عام غلطیاں، فیڈبیک کی رہنمائی) ڈالا جاتا ہے تاکہ اشارے درست اور قابلِ جانچ ہوں۔ اس سے جڑے: [[socratic-method|سقراطی]] مکالمہ اور مرحلہ وار [[scaffolding|سہارے]] کی شرطیں جو نتیجہ ظاہر کرنے سے پہلے طالب علم سے زبانی وضاحت طلب کرتی ہیں۔ یہ ایک [[prompt-engineering|پرامپٹ انجینئرنگ]] حکمت عملی ہے جو [[desirable-difficulties|پیداواری کشمکش]] کو بچاتی ہے۔
+
+اِس تہہ کی حدیں پرامپٹ کی سطح کی نہیں بلکہ معماری کی ہیں: پرامپٹ شدہ ٹیوٹر ردِعمل پر رہتا ہے، سیکھنے والے کے علم اور اہداف کے بارے میں کوئی حالت نہیں رکھتا، اور نصاب کے بجائے ایک ہی کام سے بندھا ہوتا ہے۔ گارڈ ریل غیر ساختہ استعمال کے نقصانات کو نرم کرتے ہیں، مگر مقالہ سیکھنے پر اُن کے ناپے گئے اثرات کو تقریباً صفر بتاتا ہے اور فائدہ اِس کے بجائے ایک ڈیزائن شدہ ماحول میں تلاش کرتا ہے ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]])۔
 
 ### 2. علم کی بنیاد (RAG)
 

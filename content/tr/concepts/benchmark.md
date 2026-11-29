@@ -1,7 +1,7 @@
 ---
 title: Karşılaştırma testi (Benchmark)
 created: "2026-10-14T22:05:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-11-17T08:35:00-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -57,7 +61,8 @@ Karşılaştırma testleri, [[ai-education|eğitimde yapay zeka araştırması]]
 
 Karşılaştırma testleri [[ai-ed-evaluation|AI ed değerlendirmesi]] ve [[assessment-validity|değerlendirme geçerliliği]] ile bağlantılıdır — titiz testler olmadan [[intelligent-tutoring|YZ öğretmenliği]] etkililiğine ilişkin iddialar doğrulanamaz. Ayrıca test tasarımı önyargıları kodlayabileceği için [[bias-mitigation|yanlılıkların azaltılması]] ile kesişirler. Test performansı ile gerçek dünya faydası arasındaki gerginlik, [[generative-ai|üretken YZ]] uygulamalarındaki [[transfer-of-learning|öğrenmenin aktarımı]] kaygılarına bağlanan birden fazla makalede incelenir.
 
-- **Ölçütün, sistemin değil, başarısızlık olduğu durum:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]], 179 kuramsal [[cs-education|bilgisayar bilimi]] sınav sorusunun tamamında BLEU-4 = 0.0000 aldı, oysa altı ölçütlü bir pedagojik rubrik 0.7620 verdi; çünkü mantıksal olarak eşdeğer ispatlar düzenek, değişken adları ve ispat stratejisi açısından düzenli olarak farklılaşır. Sıfır puan, yanıt kalitesinden çok n-gram örtüşmesi hakkında bir şey söyler; bu, resmi alanlardaki AIED sistemlerinde yüzeysel ölçütleri başlıca sayı olarak ele almanın genel karşıt argümanıdır.
+- **Teşhis kıyaslamaları kanıtsal aşırı güveni açığa çıkarır.** [[llm-cognitive-diagnosis-handwritten-math|MathCog]]’da değerlendirilen 18 LLM’in tamamı, öğretmenlerce etiketlenmiş 3.036 el yazısı matematik kararında makro F1 0,5’in altında kaldı; kanıtsal gücü aşırı atfettiler ve kanıt alıntıları uydurdular — yazarların OverAttr ve FalseAttr ölçütleriyle nicelendirdiği başarısızlıklar.
+- **Ölçütün, sistemin değil, başarısızlık olduğu durum:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]], 179 kuramsal [[cs-education|bilgisayar bilimi]] sınav sorusunun tamamında BLEU-4 = 0.0000 aldı, oysa altı ölçütlü bir pedagojik [[rubrics|rubrik]] 0.7620 verdi; çünkü mantıksal olarak eşdeğer ispatlar düzenek, değişken adları ve ispat stratejisi açısından düzenli olarak farklılaşır. Sıfır puan, yanıt kalitesinden çok n-gram örtüşmesi hakkında bir şey söyler; bu, resmi alanlardaki AIED sistemlerinde yüzeysel ölçütleri başlıca sayı olarak ele almanın genel karşıt argümanıdır.
 - **Yapı düzeyinde karşı-olgusal testler.** CFES-P24, multimedya öğrenmesi ilkelerini deterministik ve geri dönüştürülebilir slayt dönüşümleri olarak ifade ederek MLLM’lerin inandırıcı bütüncül puanlamalar üretmek yerine belirli öğretim tasarımı yapılarına yanıt verip vermediğini denetler. Dondurulmuş bir pilot çalışmada yapı tanıma (işlem, ilke, onarım, kanıt yerelleştirme) 8/8 iken karşılaştırmalı yargı (yön 6/8) ve önem kalibrasyonu (0/8) başarısız oldu — bu durum birleşik puanlar yerine katmanlı puan kartları lehine bir argümandır.([[cfes-p24-multimodal-slide-auditing-2026|Ma vd., 2026]]))
 - **[[hallucination-risk|Sanrıyı]] ve enerjiyi yalnızca doğruluğa değil değerlendirmeye yerleştirmek.** [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen vd. (2026)]], sanrıyı getirilen açık lisanslı parçalara karşı çıkarım (κ = 0.76, uzman yargısıyla) olarak puanladı ve sorgu başına 1,8 mWh kaydetti; ayıklama deneylerinde getirim ilk sırada çıktı: getirimi olmayan yerel bir LLM yüzde 52,3 aldı ve bu, yüzde 55,4 olan TF-IDF taban çizgisinin altındaydı.
 - **Üretilen içerikte doğrulama, yargıdan üstün olabilir.** [[diagramir-educational-math-diagram-evaluation|Kumar vd. (2025)]], üretilen matematik diyagramlarını şema kısıtlı bir ara gösterime geri çevirip deterministik kural denetimleri uygular; insan puanlayıcılarla LLM-as-a-Judge (0,39–0,47) yerine daha yüksek uyum (Cohen’ın κ 0,48–0,56) elde eder ve küçük bir modelin en iyi hakem düzeyine 10 kat daha düşük maliyetle ulaşmasını sağlar.
@@ -114,6 +119,10 @@ açık kılar.
 Bu ayrımı korumaya değerdir. Bir liderlik tablosu puanı, sabit bir madde kümesiyle ilgilidir ve asla bir
 sınıfla ilgili değildir; bu üç araç, eğitim ölçümünün ne için olduğu konusunda birbirleriyle aynı fikirde
 değildir.
+
+Görev bileşimi, bir liderlik tablosunun saklayabileceği kısımdır. [[yu-cc-eval-tcsol-benchmark-2026|Yu’nun CC-Eval’i]], on bir ücretsiz veya hafif katman modelini eşit ağırlıklı altı öğretim görevi üzerinde puanlar ve model içindeki görevler arası yayılımın modeller arası yayılımdan daha büyük olduğunu bulur: kültür ve edimbilim 70,5 ile 94,9 arasında değişirken, en iyi model bir pasajın ihlal ettiği ders kitabı standardını bulmada %8,9’a ulaştı.
+
+[[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury vd. (2026)]], dönüşlerin yaklaşık %45’inin diyagram vurgusu taşıdığı 1.341 öğretmen-öğrenci geometri diyaloğundan oluşan GeoDial’ı yayımladı; ince ayarlı modeller sözcükleri iyileştirdi ama görsel vurguları iyileştirmedi.
 
 ## Yaygın yanlış anlamalar
 

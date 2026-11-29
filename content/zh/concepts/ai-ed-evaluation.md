@@ -1,7 +1,7 @@
 ---
 title: 人工智能教育评价
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [benchmark]
 translation_of: concepts/ai-ed-evaluation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -55,7 +59,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 - **识别不等于生成。** 在 TutorCaseBench 上，11 个模型中最好的一个在四选项题目上有 63.0% 选出了有文献记录的策略，却只在 55.8% 的自由作答案例中满足有文献记录的干预，因此策略选择分数高估了导师的就绪度（[[tutor-case-bench-challenging-behaviors-2026|Park 等（2026）]]）。
 - **对照心理测量基准验证生成的题目。** [[assessing-quality-ai-generated-exams-field-2025|Isley 等人（2025）]]为 71 个班级生成了按课程定制的考试，并把另外 20 个对照人类编写的 AP 统计题目做基准测试，用预测试锚定跨 1,686 名学生拟合贝叶斯分层 2PL [[item-response-theory|IRT]] 模型；人工智能题目更容易但区分度更高（ᾱ = 1.3 对 1.2）。
 - **教学质量与对齐：** [[machines-misread-pedagogical-quality|机器为何误读教学质量]]记录了判断什么使教学良好时的人—机失配，而[[tutoring-effectiveness-index|辅导有效性指数]]从教学行为预测导师质量。[[responsible-assessment-ai-era-stanford-2026|人工智能时代的负责任评估]]与[[authentic-products-authenticated-processes-2026|认证过程]]论证，评价必须超越正确答案，触及当人工智能能产出学习的“产物”时评估是否仍真实、有效、可辩护。
-- **生产监控与评判者校准：** [[llm-judge-evaluation-educational-ai-2026|Rohlfs 等人（2026）]]报告了当“以大语言模型为评判者”的评价在产品规模上运行时会发生什么，依托一个每月服务数百万师生消息的[[k-12|K-12]] 套件。随着项目成熟，假阳性开始主导评价者的标记，并使分析师注意力偏离值得产品变更的失效。三项改变 — 重复评判运行的“一致失败”评审组、按评价者选择评判模型、以及软化的评分规则 — 把确认的假阳性削减 99%，并把每条标记的精确率从 0.6% 提高到 49%（覆盖 21 个已部署评价者），而一个严重失效集保持了 100% 的捕获。对评价实践的教训是：决定一条标记是否可行动的是评价者的工作点，而非其头条准确率。
+- **生产监控与评判者校准：** [[llm-judge-evaluation-educational-ai-2026|Rohlfs 等人（2026）]]报告了当“以大语言模型为评判者”的评价在产品规模上运行时会发生什么，依托一个每月服务数百万师生消息的[[k-12|K-12]] 套件。随着项目成熟，假阳性开始主导评价者的标记，并使分析师注意力偏离值得产品变更的失效。三项改变 — 重复评判运行的“一致失败”评审组、按评价者选择评判模型、以及软化的[[rubrics|评分规则]] — 把确认的假阳性削减 99%，并把每条标记的精确率从 0.6% 提高到 49%（覆盖 21 个已部署评价者），而一个严重失效集保持了 100% 的捕获。对评价实践的教训是：决定一条标记是否可行动的是评价者的工作点，而非其头条准确率。
 - **评判者多样性作为一项效度协议。** 一个教学设计代理的基准从不同模型供应商而非同一家抽取评判者，报告了在 1,017 个评分情境上的高评判者间可靠性（[[jeon-isd-agent-bench-2026|Jeon 等人（2026）]]）。
 - **对照它所声称的归因来审计一个解释，而不是对照流畅性。** [[distilling-self-explaining-lm-learning-analytics-2026|Pan 等人（2026）]]把模型的叙述把关于算术闭合、引用的协变量、决策保真度与不安全治疗率的条件上，因为无论其信号是精确还是嘈杂，流畅的文本都同样成形 — 98.8% 的叙述通过，而负尾被截断。
 - **提示敏感性是大语言模型评分者的一阶属性。** [[llm-graders-computer-science-exams-2026|Habibullah 等人（2026）]]为 570 名[[cs-education|计算机视觉]]考生（跨 171 种配置）和 1,038 名[[machine-learning|机器学习]]考生（跨 162 种配置）的一场考试评分：一段简短的“严格评分者”前言把 17 个开放权重模型中的 14 个推出了评分段，而复现再现了脆弱性却没有再现其方向，改善了其中性提示过度给高分的七个模型。一个提示的准确性不足以构成可用评分者的证据，而有符号偏差应与平均绝对误差并列呈现；在汇合的双评分样本上做 LoRA 微调使五个小模型达到人类水平，并几乎抹去了角色敏感性。
@@ -90,7 +94,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 
 ## 与相关概念的关联
 
-人工智能教育评价位于知识库的方法与风险之中心。它在[[assessment|评估]]与[[automated-assessment|自动化评估]]之内把[[assessment-validity|评估效度]]、[[educational-measurement|教育测量]]与[[benchmark|基准]]操作化。它对人类监督的呼吁连接到[[human-in-the-loop-ai|人在回路]]与[[teacher-role|教师角色]]，而它对可靠性的关注连接到[[hallucination-risk|幻觉风险]]、[[automated-assessment|置信度感知的人工智能评估]]与[[trust-calibration|信任校准]]。评价表现与评价学习之间的区分连接到[[genai-performance-vs-learning|表现与学习]]以及[[student-modeling|学习者建模与自适应教学]]；而对教学代理的评价连接到[[intelligent-tutoring|智能辅导]]、[[llm-training-and-fine-tuning|LLM 训练与微调]]与[[pedagogical-safety|教学安全性与心理安全感]]。
+人工智能教育评价位于知识库的方法与风险之中心。它在[[assessment|评估]]与[[automated-assessment|自动化评估]]之内把[[assessment-validity|评估效度]]、[[educational-measurement|教育测量]]与[[benchmark|基准]]操作化。它对人类监督的呼吁连接到[[human-in-the-loop-ai|人在回路]]与[[teacher-role|教师角色]]，而它对可靠性的关注连接到[[hallucination-risk|幻觉风险]]、[[automated-assessment|置信度感知的人工智能评估]]与[[trust-calibration|信任校准]]。评价表现与评价学习之间的区分连接到[[genai-performance-vs-learning|表现与学习]]以及[[student-modeling|学习者建模与自适应教学]]；而对教学代理的评价连接到[[intelligent-tutoring|智能辅导]]、[[llm-training-and-fine-tuning|LLM 训练与微调]]与[[pedagogical-safety|教学安全性与心理安全感]]。评价在什么层面进行——学习者、课程、机构还是政策——本身就是一个决定，而这正是[[learning-environments-as-systems|作为系统的学习环境]]所讨论的主题。
 
 ## 评价学习增益
 

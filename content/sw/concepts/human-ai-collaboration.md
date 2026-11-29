@@ -1,17 +1,21 @@
 ---
 title: Ushirikiano wa Binadamu–AI
 created: "2026-10-13T06:05:00-04:00"
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -107,6 +111,8 @@ Hii inafanya ushirikiano wa binadamu–AI kuwa dhana ya mbinu za kufundisha kias
 - **Kuongoza, si kueleza, kunahitaji kigezo chake cha kuhukumu wakala.** Kesi ya kubuni iliyokusudia kuakisi uwezeshaji wa mwalimu iligundua kuwa wakala wa maarifa aliyezungukwa na msingi uliochaguliwa angeweza kuhukumiwa kwa usahihi, wakati wakala aliyekusudiwa kuwaongoza wanafunzi kuelekea majibu yao wenyewe hakuweza ([[humburg-scistory-ai-supported-inquiry-science-learning-games-2025|Humburg na wenzake, 2025]]).
 - **Kugeuza majukumu ni kipengele cha ushirikiano kilicho huru kutoka kwa AI.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] waligundua kuwa kugeuza majukumu ya dereva–muangizi katika upangaji programu kwa jozi kunapunguza mzigo wa kiakili na hofu ya upangaji programu iwe au kutokuwepo kwa msaada wa AI, kwa hiyo sehemu ya faida inatokana na upangilio wa binadamu badala ya zana.
 - **Uwezo kama ukabidhi unaowajibishwa.** [[li-human-ai-professional-competence-2026|Li na Torrisi-Steele (2026)]] wanavitambulisha Uwezo wa Kitaalamu wa Binadamu–AI na, kwa wanafunzi 560 na wafanyakazi 240, wanapata kwamba ukabidhi wa kiakili peke yake hautautabiri (β = −.041, p = .242) wakati umiliki wa kiakili na hukumu ya uzoefu unautabiri; wafanyakazi pia hutenganisha utekelezaji unaoweza kuhamishwa kutoka kwa uthibitisho na hukumu ambazo haviwezi kuhamishwa.
+
+Kitengo cha ushirikiano pia kinaelezewa kama utatu badala ya jozi. Katika akaunti hiyo, mfumo huchangia maudhui yanayojibu kwa mazungumzo wakati jukumu la kimaarifa linabaki kwa binadamu, na uwezo unaoubeba ni ufikiri wa kuzalisha–kutathmini kuhusu kipengele cha tatu ambacho mchango wake wenyewe ni sharti utathminiwe ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Hali ya kushindwa inayotajwa hapo ni ukabidhishaji wa pande mbili, ambapo kazi inabuniwa na mfumo na pia inakamilishwa nayo, na mtu anabaki akisoma matokeo.
 
 ## Mahusiano
 

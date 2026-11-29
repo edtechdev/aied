@@ -1,16 +1,20 @@
 ---
 title: Bağlamsal Öğrenme
 created: "2026-10-14T21:58:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -51,12 +55,14 @@ Araştırma, bağlamsal öğrenmeyi yalnızca soyut bir kuram olarak değil, eğ
 - **YZ, eğitimi gerçekliğe bağlayan bir katalizör olarak.** YZ, eğitimi gerçeklikle ve özgün bağlamlarla bağlayarak, gerçek dünya senaryolarına temellendirilmiş öğrenmeyi mümkün kılarak bağlamsal öğrenme için bir *katalizör* görevi görebilir. ([[vargas-ai-catalyst-situated-learning-2026|Vargas and Chiappe, 2026]])
 - **Özgün araştırmada aracı yapıtlar.** [[science-education|Fen öğrenimi]]’nde YZ araçları (sanal laboratuvarlar, benzetimler, YZ mentorluğu), okul, gerçek dünya ve disiplinler arası bağlamlar arasında dijital uygulama topluluklarını ve sınır geçişini mümkün kılarak bağlamsal öğrenmeyi genişleten “aracı yapıtlar” işlevi görür — öğrencileri “bilgi öğrenenlerinden” “bilim uygulayıcılarına” dönüştürür. ([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
 - **Bağlamsal [[curriculum-design|öğretim programı]] araçları.** [[ai-literacy|YZ okuryazarlığı]], *Episodes of Situated Learning* (Bağlamsal Öğrenme Bölümleri) aracılığıyla geliştirilebilir — soyut öğretim yerine gerçek dünya [[problem-solving|problem çözme]] üzerinden YZ yetkinlikleri kuran etkin [[teacher-role|öğretim]] araçları (önceden kestirme, üretme, yansıtma). ([[panciroli-ai-literacy-episodes-situated-learning|Panciroli, 2023]])
-- **[[design-based-research|Tasarım temelli]] öğrenmede bağlamsal değerlendirme.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar ve ark. (2026)]], çalışmalarını bağlamsal öğrenme kuramına ve yinelemeli tasarım [[pedagogy|pedagojiler]]’sine dayandırdı ve öğretmen, akran değerlendiricisi ve hibe değerlendiricisi rolleri üzerinden 80 öğrenci tasarım afişini değerlendirdi. Role duyarlı [[prompt-engineering|istek metniyle yönlendirme]], nitelikçe farklı değerlendirici geri bildirimler üretti — öğretmenler cesaretlendirici ve sürece yönelik, akranlar destekleyici ve konuşma dilinde, hibe değerlendiricileri resmî ve sonuç odaklı — bu farklılıklar yalnızca biçemsel değil epistemikti ve tasarım uygulamasının farklı yönlerini öne çıkardı. Bu durum, bağlamsal ve role özgü değerlendirmenin, anlamsal olarak kesin bir rubrikle iskelelenmiş olduğunda bir [[llm|LLM]] tarafından nasıl taklit edilebileceğini ve tasarım temelli öğrenmede değerlendirmenin, özgün görevten ve onun rollerinden onlardan ayrılmadan nasıl doğduğunu göstermektedir.
+- **[[design-based-research|Tasarım temelli]] öğrenmede bağlamsal değerlendirme.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar ve ark. (2026)]], çalışmalarını bağlamsal öğrenme kuramına ve yinelemeli tasarım [[pedagogy|pedagojiler]]’sine dayandırdı ve öğretmen, akran değerlendiricisi ve hibe değerlendiricisi rolleri üzerinden 80 öğrenci tasarım afişini değerlendirdi. Role duyarlı [[prompt-engineering|istek metniyle yönlendirme]], nitelikçe farklı değerlendirici geri bildirimler üretti — öğretmenler cesaretlendirici ve sürece yönelik, akranlar destekleyici ve konuşma dilinde, hibe değerlendiricileri resmî ve sonuç odaklı — bu farklılıklar yalnızca biçemsel değil epistemikti ve tasarım uygulamasının farklı yönlerini öne çıkardı. Bu durum, bağlamsal ve role özgü değerlendirmenin, anlamsal olarak kesin bir [[rubrics|rubrikle]] iskelelenmiş olduğunda bir [[llm|LLM]] tarafından nasıl taklit edilebileceğini ve tasarım temelli öğrenmede değerlendirmenin, özgün görevten ve onun rollerinden onlardan ayrılmadan nasıl doğduğunu göstermektedir.
 - **Bağlamsal YZ etiği.** YZ hakkında etik muhakemenin kendisi de, soyut ilkelerden çok kültürel-tarihsel ve ekolojik bağlama temellendirilmiş olarak *bağlamsal* biçimde ele alınması en iyisidir. ([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])
 
 Bağlamsal öğrenme, [[embodied-learning|vüut bulmuş öğrenme]] (ikisi de bilişin bağlam ve eyleme temellendirilmesini vurgular), [[distributed-cognition|dağıtık biliş]] (insanlar, araçlar ve bağlamlar arasında dağıtılmış öğrenme), [[experiential-learning|deneyimsel öğrenme]] ve [[constructivist|yapılandırmacılık]] kuramıyla yakından bağlantılıdır. Eğitimde YZ’de bağlamdan soyutlanmış, bedenden uzaklaştırılmış öğrenme eleştirisini topraklar: öğrencileri özgün uygulamada tutan YZ tasarımı, kalıcı öğrenmenin gerektirdiği bağlamsallığı korur.
 
 - **Senaryolar ve yeniden kullanılabilir varlıklar altyapı olarak.** [[ai-cosmos-agentic-infrastructure-situated-learning-2026|AI Cosmos (2026)]], bağlamsal öğrenmeyi bir senaryo olarak işlevselleştirir: hedef, role özelleşmiş etmenler, sorgulanabilir bilgi ve durum tutan bir çalışma tezgâhı; ayrıca süreç kayıtlarını ve deneyim izlerini kökenleriyle birlikte saklayan, böylece sonraki senaryoların önceki uygulamayı getirebildiği bir varlık belleği. Önceden kaydedilmiş iki üç kollu randomize deneme, hukuki akıl yürütmede sade bir asistana karşı 7,0 puanlık bir öğrenme kazanımı avantajı (d = 0,56) ve rekabetçi programlamada ölçüt ustalığına ulaşan daha büyük bir pay (%45'e karşı %68) buldu; aynı modeli öğretmen gibi davranmaya yönlendirmek ise saptanabilir bir yarar üretmedi. Bu, durumun ve çalışma alanının öğrenmenin konuşmaya dayalı açıklamadan daha fazlasını taşıdığı iddiasının ender bir sınamasıdır.
+
+- **Yer bilgisi, konuşmaya dayalı bir rehberin bağlamsal katmanı olarak.** Huwei Sugar Town’ın endüstriyel mirasına — simge yapı özellikleri, tarihsel özetler ve görüşme malzemesi — dayanan küratörlü bir veri tabanına temellendirilmiş bir GPT-4o sohbet robotu, 186 üniversite öğrencisi tarafından ChatGPT mobil uygulamasının üstünde derecelendirilmiştir. Kültürel temellendirme ve inandırıcılıkta (ΔM = 0,65, dz = 0,78), yerel yorumlamada (ΔM = 0,56, dz = 0,77) ve algılanan miras öğrenmesinde (ΔM = 0,51, dz = 0,66) genel amaçlı sistemi geçmiş, kullanılabilirlikte ise anlamlı bir fark görülmemiştir ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). Bağlamsal katmanın satın aldığı şey, anlamı bir fabrika, dar hatlı demiryolu ve kasabanın yerleşim mahalleleri arasındaki ilişkilerde yaşayan bir yerde yorumlayıcı bağlantılılıktı. Ancak çalışma öğrenmeyi değil algıyı ölçmüş ve temellendirmenin kendisini yalıtmak yerine iki konuşlandırılmış uygulamayı karşılaştırmıştır.
 
 ## Yaygın yanlış anlamalar
 

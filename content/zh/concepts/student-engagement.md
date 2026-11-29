@@ -1,7 +1,7 @@
 ---
 title: 学生参与
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-11-18T03:34:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -11,10 +11,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/student-engagement
-source_updated: "2026-11-16T05:34:40-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -81,6 +85,8 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-dis
 - **生理感知增加了一个模态 —— 以及一个基线问题。** [[e3sense-multimodal-learner-engagement-sensing-2026|E3Sense]] 把干电极 EEG、眼动眼镜与前额皮肤电电极并置于头部，从 30 名大学生身上预测五级序数量表上的 450 个片段级参与评级：在融合的 [[multimodal|多模态人工智能]] 表示上，AdaBoost 达到 75.0% 的“差一级以内”平衡准确率，对比始终预测最常见评级的 63.0%。那个差距之窄正是要点 —— “差一级以内”的宽大判给把一个无传感器基线的大部分分数送给了偏态的评级 —— 而问学习者参与对他们意味着什么，使同一测量从 64.6% 移到 71.5%，证据表明 [[self-report-measures|自陈]] 标签，而不只是传感器，决定了此类分析能主张什么。
 - **公平性约束需要留出被试才能成立。** 一个多模态注意估计器的性别目标正则化器把验证 MAE 差距从 0.02 降到 0.005，却在留出被试上增大了差距与最差组误差，因此分组感知、重复的被试级验证属于任何参与感知论断的一部分（[[student-attention-estimation-fairness-2026|Fragkiadakis et al. (2026)]]）。
 - **参与作为一种学习者建模信号：** [[engagement-intensity-learner-modeling|参与强度作为学习者建模信号]] 用参与强度为自适应人工智能系统提供信息，把参与指标定位为 [[student-modeling|学习者建模与自适应教学]] 与 [[adaptive-learning|自适应学习]] 的输入，而非仅仅是评估输出。
+
+**如果任务与时间相配，完成度本身就可以是参与度的度量。** 在一项有 2,440 名中学学生的预注册佛兰德斯[[rct|随机试验]]中，流失被当作结果而不是麻烦：该模块被安排在三段有监督的 50 分钟时段内，因此停下的学生是选择了脱离。被分配到一门契合课程的聊天机器人使完成率相对 23.8% 的对照基线提高了 13.2 个百分点，而一个通用聊天机器人没有产生显著变化。两种工具还筛选出了不同的完成者。通用组保留的是先前成绩更高（0.079 SD，p < 0.001）与基线自信更高（p = 0.007）的学生，而定制组基本中和了能力筛选（差异 0.032 SD，p = 0.082）（[[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez 与 De Witte，2025]]）。因此，差异性流失既是一项可报告的参与结果，也是对任何仅在完成者身上计算的学习估计的威胁。
 
 ## 参与对学习
 

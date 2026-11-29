@@ -1,7 +1,7 @@
 ---
 title: 自动作文评分
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T03:06:30-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 connected_resources: [moodle-qtype-aitext]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -57,7 +61,7 @@ connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-aut
 
 - **推理轨迹作为解释。** [[xu-explainable-ai-essay-scoring-cot-2026|Xu 等（2026）]]微调 Qwen 模型，让它在打分之前先就 IELTS 的四项特质逐步推理，再对考官偏好施加 PPO。平均 QWK 从 0.5253（7B，仅用 CoT）升至 0.5410（72B），而反馈 BLEU 在 PPO 加 CoT 之下从 0.2371 升至 0.2873；仅靠规模带来的增益很小，从 7B 到 72B 只有 2.5% 的 BLEU。
 
-- **可审计性作为一种评分目标。** [[xin-auditable-automated-essay-scoring-2026|Xin（2026）]]构建了一条 ASAP 流水线，其反馈层为每个薄弱特质附上作文中的证据，并提供一个教师复核标记。宏观 QWK 为 0.738，而其最佳纯评分器为 0.739；而在仅凭评分量表的反馈什么都未引用之处，以量表为依据的反馈达到了 0.829 的 Trait Recall@2 与 0.912 的有效证据率。
+- **可审计性作为一种评分目标。** [[xin-auditable-automated-essay-scoring-2026|Xin（2026）]]构建了一条 ASAP 流水线，其反馈层为每个薄弱特质附上作文中的证据，并提供一个教师复核标记。宏观 QWK 为 0.738，而其最佳纯评分器为 0.739；而在仅凭评分量表的反馈什么都未引用之处，[[rubrics|以量表为依据的]]反馈达到了 0.829 的 Trait Recall@2 与 0.912 的有效证据率。
 
 - **维度层面的特质评分受每个维度背后数据的限制。** [[automated-essay-scoring-critical-thinking-physics-2026|Firdausi 等（2026）]]在 106 篇印度尼西亚十一年级物理作文（83 篇训练、23 篇测试，三位教师评分者在每个维度上以 kappa 0.78–0.84 达成一致）上，为 Ennis 的 FRISCO [[critical-thinking|批判性思维]]框架的每个维度训练了一个分类器。一致性集中在表达而非推理上：Clarity 的二次加权 kappa 达到 0.763，Situation 为 0.728，而 Focus 只有 0.374、Reason 0.332、Inference 0.227。等级信号是被制造出来的而非观察到的——合成的一级作文（模板生成、压缩至原长度的 20–40%、关键词移除）加上 LLM 改写把 Focus 从 0.028 的基线拉高了 +0.346 kappa——而一种配置达到了 0.652 的准确率，kappa 却接近零甚至为负，因此准确率在序数 AES 中不是可用的选择标准。
 

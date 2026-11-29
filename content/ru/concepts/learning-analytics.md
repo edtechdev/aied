@@ -11,10 +11,14 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-27T01:50:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -26,6 +30,7 @@ ai_assist:
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026]
 
+updated: "2026-11-29T14:00:44-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -69,6 +74,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 ## Цикл аналитики обучения
 
 Аналитика обучения канонически описывается как цикл, который начинается с того, что деятельность учащегося производит данные, которые обрабатываются в меры и индикаторы, а затем транслируются в **вмешательства**, — и вмешательство подаёт сигнал обратно в деятельность учащегося, замыкая цикл. Именно шаг вмешательства отличает аналитику от простого мониторинга или предсказания: без него аналитика описывает и помечает, но никогда не меняет обучение. Этот цикл служит организующей рамкой для понимания того, где в конвейере находятся инструменты ИИ (панели мониторинга, генераторы обратной связи, прескриптивные рекомендательные системы) и какой шаг они автоматизируют.
+
+Два агента-кодера, получив одни и те же данные курса и три спецификации, каждый построил работающую панель мониторинга, и оба добавили колонку риска — On Track, Monitor и At Risk, — которую не запрашивала ни одна спецификация. Колонка создавалась в коде, который объединял шесть CSV-файлов, поэтому она предшествует любому графику, и проверка интерфейса никогда не встречает правило, задавшее её пороги ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
 
 Обращённая к учащемуся панель мониторинга не лучше, чем её охват: в исследовании письма в Гонконге среди учащихся 9-го класса классификатор промптов достиг макро-F1 0,757, около трети из 46 студентов открывали три панели мониторинга использования генеративного ИИ, а различия между группами в копировании и ориентированном на обучение [[prompt-engineering|промптинге]] не были надёжными ([[learning-analytics-genai-secondary-writing-2026|Fong и др. (2026)]]).
 

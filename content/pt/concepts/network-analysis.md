@@ -1,16 +1,20 @@
 ---
 title: Análise de redes
 created: "2026-08-22T01:40:00-04:00"
-updated: "2026-11-08T12:06:36-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
 translation_of: concepts/network-analysis
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -31,7 +35,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 
 - Quando você ouve "análise de redes" na educação, que imagens vêm à mente — mapas de amizade dos estudantes, ligações entre ideias, ou outra coisa? Como elas diferem de simplesmente contar quantas vezes as coisas ocorrem?
 - Suponha que você quisesse saber se os estudantes de fato se engajam com o feedback de uma ferramenta de escrita com IA, ou se apenas recebem respostas. Por que uma métrica de "quantas vezes eles clicaram" poderia deixar passar a história que uma sequência de ações (por exemplo, um laço de revisão versus um laço de chat) revelaria?
-- A página distingue análise de redes epistêmicas, sociais e de transição. Sem conhecer os detalhes, você consegue adivinhar qual variante usaria para estudar (a) como as pessoas colaboram, (b) quais ideias coocorrem no raciocínio dos estudantes, e (c) como quem aprende se move entre estados ao longo do tempo?
+- Três variantes importam: a análise de redes epistêmicas, a social e a de transição. Sem conhecer os detalhes, você consegue adivinhar qual variante usaria para estudar (a) como as pessoas colaboram, (b) quais ideias coocorrem no raciocínio dos estudantes, e (c) como quem aprende se move entre estados ao longo do tempo?
 - Um pesquisador constata que estudantes de letramento alto e baixo usam a mesma ferramenta de IA, mas produzem estruturas de rede de raciocínio muito diferentes. O que isso lhe diz sobre avaliar ferramentas de IA com uma única nota média?
 - Métricas de rede como "densidade" e "centralidade" descrevem se a interação é aleatória ou organizada em torno de hubs. Quando uma rede organizada, centrada em um único estudante, seria sinal de boa colaboração — e quando sinal de problema?
 
@@ -39,24 +43,24 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 
 Os métodos de análise de redes compartilham uma premissa central: a estrutura das conexões — e não apenas sua presença ou frequência — carrega significado. Em vez de perguntar "quanto de X ocorreu", eles perguntam "como os elementos estão conectados, e o que essa conectividade revela sobre [[metacognition|cognição]], [[collaborative-learning|colaboração]] ou processos de aprendizagem?". Isso os torna especialmente valiosos na IA na educação, onde os pesquisadores querem crescentemente compreender o *processo* da interação entre quem aprende e a [[student-ai-interaction|IA]] (como quem aprende navega [[feedback|feedback]], diálogo e revisão), e não apenas o produto (notas finais, taxas de erro).
 
-## Variantes usadas no corpus da base de conhecimento
+## Variantes usadas na pesquisa
 
-- **Análise de Redes Epistêmicas (ENA)** — a variante mais comum na base de conhecimento (discutida em ~24 artigos). A ENA modela a coocorrência de códigos ou construtos dentro de segmentos de discurso ou atividade, produzindo redes que mostram quais ideias, habilidades ou ações epistêmicas tendem a estar conectadas em um determinado contexto. Ela é usada para comparar como diferentes grupos (por exemplo, estudantes de letramento alto versus baixo, colaboradores humanos versus IA) estruturam sua cognição. ([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]]) ([[hao-human-ai-collaborative-problem-solving-cognition|Hao, 2026]])
+- **Análise de Redes Epistêmicas (ENA)** — a variante mais comum na literatura (discutida em ~24 artigos). A ENA modela a coocorrência de códigos ou construtos dentro de segmentos de discurso ou atividade, produzindo redes que mostram quais ideias, habilidades ou ações epistêmicas tendem a estar conectadas em um determinado contexto. Ela é usada para comparar como diferentes grupos (por exemplo, estudantes de letramento alto versus baixo, colaboradores humanos versus IA) estruturam sua cognição. ([[tracing-genai-literacy-interaction-patterns|Chen et al. (2026)]]) ([[hao-human-ai-collaborative-problem-solving-cognition|Hao et al., 2026]])
 - **A ENA também mapeia a fala sobre competência de [[teacher-role|educadores]].** Aplicar a Análise de Redes Epistêmicas a entrevistas com 24 educadores do ensino superior na Aotearoa Nova Zelândia modelou os vínculos entre sete dimensões do HACC e encontrou redes de educadores principais diferindo significativamente das de educadores sênior (U = 10,00, p = .04) e das de educadores em início de carreira (U = 7,00, p = .01) no primeiro eixo ([[dang-human-ai-collaboration-competency-2026|Dang et al. (2026)]]).
-- **Análise de Redes Sociais (SNA)** — modela relações entre pessoas (quem aprende, professores, agentas) para revelar estruturas de colaboração, influência, centralidade e comunidade. Útil para estudar a aprendizagem [[collaborative-learning|colaborativa]] e entre pares. ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk, 2026]])
-- **Análise de Redes de Transição (TNA)** — modela sequências temporais de estados discretos (por exemplo, ações de quem aprende em uma sessão de tutoria) como uma rede dirigida, quantificando a probabilidade de mover-se entre estados. A TNA é usada para revelar laços comportamentais, trajetórias e dinâmicas de incorporação na interação entre quem aprende e a IA. ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]])
+- **Análise de Redes Sociais (SNA)** — modela relações entre pessoas (quem aprende, professores, agentes) para revelar estruturas de colaboração, influência, centralidade e comunidade. Útil para estudar a aprendizagem [[collaborative-learning|colaborativa]] e entre pares. ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk et al., 2026]])
+- **Análise de Redes de Transição (TNA)** — modela sequências temporais de estados discretos (por exemplo, ações de quem aprende em uma sessão de tutoria) como uma rede dirigida, quantificando a probabilidade de mover-se entre estados. A TNA é usada para revelar laços comportamentais, trajetórias e dinâmicas de incorporação na interação entre quem aprende e a IA. ([[penny-transition-network-analysis-efl-writing-2026|Woollaston et al., 2026]])
 
 Elas diferem de um **[[knowledge-graph|grafo de conhecimento]]**, que é uma estrutura de dados para representar e raciocinar sobre fatos (uma ontologia/armazém de triplas), e não um método analítico para estudar processo ou estrutura de relação.
 
 ## A análise de redes na pesquisa em IA na educação
 
-Os métodos de rede são usados ao longo da base de evidências da base de conhecimento para responder a perguntas que métricas agregadas não conseguem:
+Os métodos de rede são usados ao longo da base de evidências para responder a perguntas que métricas agregadas não conseguem:
 
-- **Abrir a "caixa-preta" da interação entre quem aprende e a IA.** A TNA revela o *processo* — os laços e trajetórias comportamentais que quem aprende percorre ao usar ferramentas de IA (por exemplo, um "laço de revisão" versus um "laço de chat" na [[writing-education|escrita]] com andaimento de [[conversational-ai|chatbot]]), e não apenas a saída final. ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]])
-- **Comparar a estruturação cognitiva entre grupos.** A ENA mostra como diferentes grupos conectam construtos de formas diferentes — por exemplo, como a [[metacognition|metacognição]] coocorre com a delegação versus o raciocínio humano na colaboração humano–IA, revelando diferentes modos de colaboração. ([[hao-human-ai-collaborative-problem-solving-cognition|Hao, 2026]])
-- **Rastrear assinaturas de letramento em IA e de interação.** A ENA sobre registros de interação identifica padrões distintos de uso de [[llm|LLM]] (refinamento estratégico iterativo versus comandos lineares), distinguindo a [[ai-literacy|proficiência]] e o desenvolvimento de quem aprende. ([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]])
-- **Analisar discurso e enquadramento.** A ENA é aplicada a dados [[qualitative-research|qualitativos]] e [[multimodal|multimodais]] (por exemplo, enquadramentos do [[generative-ai|ChatGPT]] em educação no YouTube) para revelar a estrutura do discurso público ou disciplinar. ([[youtube-frames-chatgpt-education|Chen, 2026]])
-- **Complementar o [[self-report-measures|autorrelato]] e as métricas de produto.** Como os métodos de rede usam dados comportamentais observados, eles podem expor discrepâncias entre o que quem aprende alega e o que de fato faz — um achado recorrente na literatura da base de conhecimento sobre incorporação de feedback.
+- **Abrir a "caixa-preta" da interação entre quem aprende e a IA.** A TNA revela o *processo* — os laços e trajetórias comportamentais que quem aprende percorre ao usar ferramentas de IA (por exemplo, um "laço de revisão" versus um "laço de chat" na [[writing-education|escrita]] com andaimento de [[conversational-ai|chatbot]]), e não apenas a saída final. ([[penny-transition-network-analysis-efl-writing-2026|Woollaston et al., 2026]])
+- **Comparar a estruturação cognitiva entre grupos.** A ENA mostra como diferentes grupos conectam construtos de formas diferentes — por exemplo, como a [[metacognition|metacognição]] coocorre com a delegação versus o raciocínio humano na colaboração humano–IA, revelando diferentes modos de colaboração. ([[hao-human-ai-collaborative-problem-solving-cognition|Hao et al., 2026]])
+- **Rastrear assinaturas de letramento em IA e de interação.** A ENA sobre registros de interação identifica padrões distintos de uso de [[llm|LLM]] (refinamento estratégico iterativo versus comandos lineares), distinguindo a [[ai-literacy|proficiência]] e o desenvolvimento de quem aprende. ([[tracing-genai-literacy-interaction-patterns|Chen et al. (2026)]])
+- **Analisar discurso e enquadramento.** A ENA é aplicada a dados [[qualitative-research|qualitativos]] e [[multimodal|multimodais]] (por exemplo, enquadramentos do [[generative-ai|ChatGPT]] em educação no YouTube) para revelar a estrutura do discurso público ou disciplinar. ([[youtube-frames-chatgpt-education]])
+- **Complementar o [[self-report-measures|autorrelato]] e as métricas de produto.** Como os métodos de rede usam dados comportamentais observados, eles podem expor discrepâncias entre o que quem aprende alega e o que de fato faz — um achado recorrente na literatura sobre incorporação de feedback.
 - **A estrutura do grafo como quantidade de validação, não como resumo descritivo.** [[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake (2026)]] rastreiam β0 — o número de componentes conectados de um grafo semanal de proximidade sobre quem aprende a um limiar euclidiano fixo — para testar se turmas sintéticas reproduzem as reais, preferindo-o porque é fixado pelo grafo sozinho, não precisa de otimização nem de semente aleatória, ao contrário da maximização de modularidade, e permanece definido quando de um sétimo a um terço de quem aprende fica isolado em um componente.
 
 ## Considerações metodológicas
@@ -76,7 +80,8 @@ Os métodos de rede são usados ao longo da base de evidências da base de conhe
 1. **Prefira métodos de processo a métricas apenas de produto.** Para avaliar se as ferramentas de IA apoiam a aprendizagem, modele como quem aprende de fato se engaja (incorporação, diálogo, revisão) com métodos de sequência/rede, em vez de confiar apenas nas notas finais.
 2. **Use a ENA para comparar a estruturação cognitiva.** Ao perguntar como diferentes estudantes ou modos (humano versus IA) estruturam seu raciocínio, a ENA oferece uma comparação direta e visual das redes de coocorrência — uma técnica bem adequada à [[student-modeling|modelagem de estudante]] de como quem aprende conecta ideias.
 3. **Valide a codificação automatizada.** Com grandes conjuntos de dados de registros, a classificação baseada em [[llm|LLM]] é poderosa, mas precisa ser verificada contra a codificação humana (relate a concordância entre corretores) antes de interpretar a estrutura da rede.
-4. **Desenhe para a diferenciação.** A análise de redes frequentemente revela que a *mesma* ferramenta de IA produz padrões de interação diferentes entre subgrupos de estudantes — informando um desenho adaptativo, e não uma avaliação única para todos.
+4. **Trate o ambiente como um sistema.** [[learning-environments-as-systems|Ambientes de aprendizagem como sistemas]] usa métodos de rede para operacionalizar o quadro de partes e interações entre níveis.
+5. **Desenhe para a diferenciação.** A análise de redes frequentemente revela que a *mesma* ferramenta de IA produz padrões de interação diferentes entre subgrupos de estudantes — informando um desenho adaptativo, e não uma avaliação única para todos.
 
 ## Validação por ENA de diálogo colaborativo simulado
 

@@ -1,7 +1,7 @@
 ---
 title: "Eleştirel Pedagoji"
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,10 +9,14 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -77,6 +81,7 @@ Eleştirel pedagoji altında eğitimciler, YZ becerilerinin tarafsız aktarıcı
 - Eleştirel bölümlerinizi sayın. %26,19 rakamı sizin uygulamanızı betimliyorsa hedef, daha az kullanım değil kullanım kipinde bir kaymadır.
 - Satın almayı öğretilebilir bir nesne haline getirin: seçilen bir aracın kimin çıkarlarına hizmet ettiğini ve hatalarının bedelini kimin taşıdığını öğrencilerle birlikte sorun.
 - YZ okuryazarlığını yalnızca araçta yetkinlik değil, sistemin sorgulanması olarak ele alın.
+- Zararı kullanıcı hatası değil yapı olarak yeniden çerçeveleyin. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]], benzetilmiş özeni bir tasarım ve teşvik sorunu olarak okur; dolayısıyla öğrenenler duyarlı bir makineyle ilişki kurdukları için kendilerini suçlamak yerine elde tutma, para kazanma ve arkadaş uygulaması markalamasını analiz eder.
 
 - Gerekçelendirmeyi değerlendirilebilir ürün hâline getirin. [[benali-genai-academic-writing-2026|Benali ve Díaz García’nın (2026)]] 24 grupta 96 son sınıf öğrencisiyle yürüttüğü taslak, revizyon ve yansıtma iş akışını kullanan bir ders ünitesinde YZ, bir araştırma önerisinin iki bölümüyle sınırlandırılmış ve kabul ya da reddedilen her YZ önerisinin yazılı olarak gerekçelendirilmesi gerekmiştir. Öğrencilerin yansıtıcı raporları, eleştirel duruşu üreten şeyin taslak yazımı değil bu doğrulama çalışması olduğunu betimler; bu nedenle notlandırılması gereken şey, yargının kaydıdır.
 

@@ -1,7 +1,7 @@
 ---
 title: Avaliação orientada ao processo
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -13,6 +13,10 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-26"
@@ -26,7 +30,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
 connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
@@ -63,7 +67,7 @@ Uma segunda resposta estrutural vem de Webb-Davies, Ratner e Bassett, cuja Voice
 
 O canal escolhido para a evidência de processo muda o que pode ser evidenciado: no mesmo estudo de 79 estudantes com IA generativa, o monitoramento e o planejamento de maior profundidade eram mais comuns nas unidades de pensamento em voz alta, enquanto a regulação de maior profundidade era mais comum nos registros de interação, então nenhum registro único captura todo o processo ([[metacognitive-processes-genai-interaction-logs-2026|Li e Liu (2026)]]). Os rastros também podem divergir das notas abertamente: ao longo de 150 conversas estudante–IA, 41% carregavam uma nota de tarefa de exatamente 1,00, enquanto a participação cognitiva observável variava, então notas iguais podem esconder processos diferentes ([[epistemic-ownership-ai-mediated-education-2026|Fábrega, 2026)]]). O DraftTrace responde ao mesmo problema para a escrita integrada à IA ao alinhar medidas de processo no nível do toque do teclado com o produto final e com os rastros de interação com a IA, mostrando que a digitação por cópia só é identificável quando produto e processo são lidos juntos ([[drafttrace-ai-writing-analytics-2026|Chandarana et al. (2026)]]), uma instância concreta da mensuração de rastros comportamentais que o campo ainda não tem.
 
-Relatos de praticantes e de frameworks preenchem os artefatos. O framework LEARN de Uden e Hwang (2026), voltado à [[assessment|avaliação]] na [[problem-based-learning|aprendizagem baseada em problemas]], pede rubricas focadas no processo, justificativas orais, entregas em etapas e rastros de raciocínio com [[ai-use-disclosure|divulgação do uso de IA]], e trata a reflexão por diários de aprendizagem e protocolos de pensamento em voz alta como o motor [[metacognition|metacognitivo]] da sequência. Moganadas e colegas (2026) tornam a avaliação transparente e orientada ao processo uma de cinco proposições pesquisáveis, exigindo documentação, verificação e justificativa reflexiva, em vez de proibição ou uso de detectores. Padhy (2026) recomenda capturar histórico de revisões, padrões de interação e tempo na tarefa, pareados com divulgação transparente. Goldstein, Marae-Haj e Zidan (2026) relatam os mesmos artefatos emergindo da prática depois de uma crise de [[trust|confiança]]: registros de prompting, histórico de versão de documentos, contribuições de grupo monitoradas e \"diários de jornada\" reflexivos mantidos em cadernos físicos — junto à constatação simples de que o trabalho escrito para casa já não conseguia evidenciar aprendizagem.
+Relatos de praticantes e de frameworks preenchem os artefatos. O framework LEARN de Uden e Hwang (2026), voltado à [[assessment|avaliação]] na [[problem-based-learning|aprendizagem baseada em problemas]], pede [[rubrics|rubricas]] focadas no processo, justificativas orais, entregas em etapas e rastros de raciocínio com [[ai-use-disclosure|divulgação do uso de IA]], e trata a reflexão por diários de aprendizagem e protocolos de pensamento em voz alta como o motor [[metacognition|metacognitivo]] da sequência. Moganadas e colegas (2026) tornam a avaliação transparente e orientada ao processo uma de cinco proposições pesquisáveis, exigindo documentação, verificação e justificativa reflexiva, em vez de proibição ou uso de detectores. Padhy (2026) recomenda capturar histórico de revisões, padrões de interação e tempo na tarefa, pareados com divulgação transparente. Goldstein, Marae-Haj e Zidan (2026) relatam os mesmos artefatos emergindo da prática depois de uma crise de [[trust|confiança]]: registros de prompting, histórico de versão de documentos, contribuições de grupo monitoradas e "diários de jornada" reflexivos mantidos em cadernos físicos — junto à constatação simples de que o trabalho escrito para casa já não conseguia evidenciar aprendizagem.
 
 Ferramentaria concreta está emergindo: [[stepwise-teacher-diagnosis-math-2026|Kim et al. (2026)]] dividem a [[problem-solving|resolução de problemas]] em quatro etapas e oito sub-habilidades diagnósticas, o que permite a um [[llm|LLM]] escrever perguntas e rubricas específicas por etapa; cinco professores e 64 estudantes usaram o sistema em 90 problemas e 720 subperguntas, com média de 83,5 na Escala de [[usability-research|Usabilidade]] do Sistema.
 
@@ -74,6 +78,8 @@ As entregas de pontos de verificação foram rotina na prática: ao longo de sei
 **Um rastro de processo só é feedback se quem aprende o lê contra a tarefa.** [[xian-process-visualization-feedback-news-translation-2026|Xian et al. (2026)]] deram a onze estudantes de tradução [[visualization|visualizações]] do Inputlog e de gravação de tela mais uma única sessão de reflexão de 30 minutos. A parcela de revisões de nível de significado subiu de 18,1% para 28,4% (t(10) = 4,259, p = 0,002), enquanto o total de revisões não mudou significativamente, caindo de 1.292,91 para 1.052,36 (p = 0,248). O rastro não fez os estudantes editar mais, apenas de forma diferente, o que é o argumento para a evidência de processo em um único resultado.
 
 A declaração mais clara desse risco vem de Winstone, Gravett e Elkington, que argumentam que a avaliação de processo sem o erro valorizado ao lado dela \"arrisca se tornar performática, encorajando os estudantes a apresentar um produto polido acompanhado de um relato retrospectivamente curado de seu desenvolvimento\". A resposta deles é tornar erros e mudanças de direção creditáveis por si mesmos, de modo que a evidência de processo seja um rastro de decisões que carregaram custo, e não uma história contada depois ([[black-box-assessment-winstone-2026|Winstone et al., 2026]]).
+
+[[pinto-student-ownership-ai-agents-code-2026|Pinto et al. (2026)]] chegaram ao mesmo desenho pela direção oposta: especificações escritas por agentes e código gerado fizeram com que o artefato entregue deixasse de indexar o trabalho do estudante. Eles argumentam por avaliar o que os estudantes especificam, revisam e conseguem explicar, em vez do que entregam, e por impor o processo de engenharia com ferramentas, em vez de confiá-lo aos estudantes ou aos agentes.
 
 ## Um eixo diferente do da autenticidade, e do da correção
 
@@ -88,6 +94,8 @@ O construto também é distinguível da questão de como a evidência é pontuad
 A avaliação orientada ao processo é geralmente proposta como a alternativa à detecção, e a evidência sobre a detecção explica por quê. A literatura de [[ai-detection|detecção]] conclui que há taxas de erro, dependência da tarefa e [[bias-mitigation|viés]] padronizado contra escritores não nativos e com deficiência, e o trabalho mais recente chega a uma conclusão processual: a pontuação de um detector pode motivar uma revisão mais atenta, mas não é uma conclusão. Munoz e colegas (2026) mostram o que isso custa na prática. Ao codificar 1.162 alegações de má conduta com IA generativa, eles concluíram que os tipos de evidência mais fortes são gerados pela investigação ou pela supervisão, que a evidência de processo, como rascunhos, reuniões de supervisão e apresentações, aparece apenas onde essas práticas já existem — então, em uma avaliação não redesenhada, ela está simplesmente ausente — e que a saída do detector recebeu as classificações probatórias mais baixas de qualquer categoria. A consequência de desenho é a ordenação: a evidência de processo precisa existir antes que um caso precise dela, e o raciocínio de Weidlich (2026) sobre qual inferência está em risco faz o mesmo ponto pelo lado da validade, já que as tentativas de restaurar a segurança da avaliação por meio da detecção introduzem variância irrelevante ao construto, e não evidência sobre quem aprende.
 
 Os próprios critérios da rubrica podem ser reconstruídos em torno da trajetória. [[rubrics-genai-process-based-assessment-2026|Oviedo e Díaz (2026)]] leem o modelo 3P de Biggs como três dimensões de pontuação — agência e supervisão crítica, andaimento dialógico e soberania cognitiva —, de modo que a trajetória é pontuada, e não o resultado estático.
+
+A prática relatada fica atrás do argumento de desenho: em 5.091 postagens de praticantes codificadas por [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla e Mathew (2026)]], detecção e sanção apareceram em 43,2% dos registros, enquanto planejamento, monitoramento e reflexão apareceram juntos em apenas 2,2%.
 
 ## Os custos de desenho e de carga de trabalho
 

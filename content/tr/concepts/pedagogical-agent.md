@@ -1,7 +1,7 @@
 ---
 title: Pedagojik Ajan
 created: "2026-10-14T08:02:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-27T10:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -42,7 +46,8 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 
 ## Giriş
 
-Pedagojik ajan, bilişsel ve [[metacognition|üstdüşünümsel]] süreçleri desteklemek için öğrenenleri diyalog, sorular ya da istek metinleri yoluyla sürece çeken bir öğrenme sistemi içindeki etkileşimli yapay zeka bileşenidir. Pasif [[visualization|gösterge panolarından]] ya da durağan geri bildirimden farklı olarak pedagojik ajanlar, kanıta dayalı özel ders stratejileri kullanır — örneğin [[feedback|geri bildirim]] vermeden önce öğrenenin kendi [[assessment|değerlendirmelerini]] çıkarma ya da Sokratik diyalog yoluyla [[scaffolding|i̇skeleleme]] ile [[problem-solving|problem çözme]] destekleme. Çatı kavram artık tek bir konuşmaya dayalı [[intelligent-tutoring|zeki özel ders öğretmeninden]], ders veren, akıl hocası olan, işbirliğini kolaylaştıran ve hatta kurs üretimini orkestre eden, hepsi on yıllara dayanan zeki özel ders sistemleri [[research-methods-aied|araştırmasına]] dayanan rol uzmanlığına sahip [[agentic-ai|ajan]] filolarına kadar her şeyi kapsar.
+Pedagojik ajan, bilişsel ve [[metacognition|üstdüşünümsel]] süreçleri desteklemek için öğrenenleri diyalog, sorular ya da istek metinleri yoluyla sürece çeken bir öğrenme sistemi içindeki etkileşimli yapay zeka bileşenidir. Pasif [[visualization|gösterge panolarından]] ya da durağan geri bildirimden farklı olarak pedagojik ajanlar, kanıta dayalı özel ders stratejileri kullanır — örneğin [[feedback|geri bildirim]] vermeden önce öğrenenin kendi [[assessment|değerlendirmelerini]] çıkarma ya da Sokratik diyalog yoluyla [[scaffolding|iskeleleme]] ile [[problem-solving|problem çözme]] destekleme. Çatı kavram artık tek bir konuşmaya dayalı [[intelligent-tutoring|zeki özel ders öğretmeninden]], ders veren, akıl hocası olan, işbirliğini kolaylaştıran ve hatta kurs üretimini orkestre eden, hepsi on yıllara dayanan zeki özel ders sistemleri [[research-methods-aied|araştırmasına]] dayanan rol uzmanlığına sahip [[agentic-ai|ajan]] filolarına kadar her şeyi kapsar.
+- **Kurala dayalı yönlendirme, uyarlama olmadan düzenlemeyi başlatabilir.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts ve ark. (2026)]], anahtar sözcük kuralları 14 öğretmen adayı grubunu yönlendiren bir Wizard-of-Oz metabilişsel ajanı (MAI) sınadı. Gruplar 58 isteminin %55’inden sonra düzenlemeyi başlattı, ama paylaşılan stratejik uyarlama yalnızca 9 vakada izledi. Bilişsel tetikleyici istemler %82 oranında zamanında bulundu; paylaşılan bir bakış açısının eksikliğine ilişkin istemler ise %52 oranında ilgili bulundu ve savunmaya yol açtı.
 
 - **Açıklama yerine düzenleme rolü üstlenen bir ajan.** Chen ve ark. (2026), bir grubun paylaşılan düzenleme durumunu teşhis edip buna göre yönlendirme yapmak üzere SSRLAgent’ı geliştirmiş ve içerik desteği sağlayan bir ajanı her iki koşulda da sabit tutmuştur ([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen ve ark., 2026]]). İki kolda da bir ajan ve yapılandırılmış bir platform bulunduğundan kazanımlar, konuşmaya dayalı bir ajanın varlığına değil, düzenleme yönlendirmelerindeki [[adaptive-learning|uyarlanabilirlik]]e bağlanır.
 
@@ -81,6 +86,10 @@ Ajanın yüzeyi, pedagojisinden ayrı bir tasarım eksenidir. [[ai-avatars-and-s
 - Lan ve Chen (2026), öğretmen yazımı bir ajanı beş katmana ayırmayı önerir — pedagojik tasarım, etkileşim, yetenek, orkestrasyon ve yönetişim — her öğretmen kararını onu icra eden mekanizmayla eşleştirir ve revizyonun etkilenen katmana geri dönmeleri gerektiğini öne sürer: çalışma zamanı kendi düzeltmesine yetki veremez ([[lan-pedagogical-ai-agents-instructional-proxies-2026|Lan & Chen, 2026]]).
 
 - **Bir ajan derleminin gerçekte doldurduğu rol:** sürdürülebilir kalkınmada eğitim için üretken ajanlara ilişkin 25 çalışmada 44 rol ataması kodlanmıştır — 16’da diyalojik özel dersçi, 12’de öğretimsel ortak tasarımcı, 7’de senaryo üreticisi — ve sistemin bir değer çatışması üzerinde müzakereyi sürdürdüğü ikilem muhatabı bir çalışmada görülmüştür ([[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez ve ark., 2026]]).
+
+- **Pedagojik ve teknolojik yenilik teması büyük ama atfı zayıftır.** 99 LLM yaratıcılık ve bilgi üretimi kaydını kapsayan bir kapsam derlemesi, bunların **23**’ünü pedagojik ve teknolojik yeniliğe ayırıyor. Tema [[pedagogical-agent|pedagojik ajanları]], [[virtual-and-augmented-reality|artırılmış ve sanal gerçeklik]] ortamlarını, [[simulation|simülasyon platformlarını]] ve YZ güdümlü öğretim tasarımını kapsıyor ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala ve ark. (2026)]]). Uyarısı doğrudan değerlendirme pratiğine dokunuyor: bir simülasyon ya da VR bileşeni tek başına bir LLM katkısı göstermez ve bu tema öğrenen düzeyindeki sonuçlardan ayrı okunmalıdır. Sayı aynı zamanda kanıt gücünü değil yayın hacmini betimler, çünkü derleme hiçbir eleştirel değerlendirme yapmamıştır.
+
+[[he-metateacher-lite-efl-agents-2026|He ve ark. (2026)]], alan duyarlı bir sıkıştırma ve hibrit yönlendirme tasarımı bildiriyor: bir EFL ajanını 2150 MB’dan 420 MB’a indirmiş ve %83,1 pedagojik doğruluk ölçmüş, ama sonuçlar öğrenen çıktıları değil sistem ölçütleriydi.
 
 ## Pratik öneriler
 

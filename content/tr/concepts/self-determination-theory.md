@@ -8,10 +8,14 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -22,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
 connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -53,6 +57,8 @@ Buradaki motivasyonel kazancı kolaylık değil özerklik taşımıştır. Üç 
 Zıt bir sınıf sonucu, ihtiyaçların birlikte hareket etmediğini gösterir: 2.464 ortaokul öğrencisi arasında, ChatGPT destekli yetkinlik temelli öğrenme, özerklik desteğini ve yetkinlik doyumunu yükseltti, öte yandan düşük kaliteli motivasyon profillerinin daha büyük bir payını üretti ve bağlılık doyumu, YZ olmayan yetkinlik temelli öğrenmedekinden daha zayıftı ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder, Hagenauer & Raufelder (2026)]]).
 
 - **Erişilebilirlik kullanım demek değildir.** 5–8. sınıflarda 406 öğrenci iki kez yazdı, bir kez dijital araçlar olmadan ve bir kez üretken YZ isteğe bağlıyken; özerklik doyumu düştü (Δ = −0,28), ortalama düzenleme sabit kaldı ve YZ kullanım derecesi hiçbir profil üyeliğini yordamadı ([[schweder-motivational-organization-ai-writing-sdt-2026|Schweder ve Grahl (2026)]]).
+
+Kolektif düzeyde, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya ve Yildiz Durak (2026)]], ChatGPT-4o aracılı 18 matematiksel modelleme etkinliğini kolektif özerklik, yetkinlik ve bağlılık ölçütlerine göre, [[sociocultural-learning|sosyal olarak paylaşılan düzenleme]] özellikleriyle birlikte sınıflandırdı. ChatGPT-4o yetkinlik ve özerklik için etkili bulundu, ancak bağlılık konusunda sınırlıydı ve çok az etkinlik doğrudan bunu hedefliyordu.
 
 Yapılandırmasal bir test noktayı keskinleştirir: 498 tıp lisans öğrencisi arasında, üretici YZ kullanımı yalnızca zayıf biçimde ihtiyaç doyumuyla ilişkiliydi (β = 0,155) ve yüksek katılım için gereksiz olduğu kanıtlandı, oysa yetkinlik ihtiyacı doyumu, en güçlü yapılandırmada çekirdek koşuldu ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 

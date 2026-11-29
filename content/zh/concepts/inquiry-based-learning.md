@@ -1,7 +1,7 @@
 ---
 title: 探究式学习
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -9,10 +9,14 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -62,7 +66,7 @@ connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-probl
 
 IBL 由问题驱动、聚焦过程的结构，是富有成效的 AI 使用的天然归宿：学生*与* AI 一同学习，把它当作伙伴，而非*从*它学习，把它当作替代品。本知识库的证据汇聚到一个核心张力上——AI 能降低信息检索与问题形成的摩擦（减少[[cognitive-offloading|认知负荷]]并促成更深的[[reflection|反思]]），但没有设计脚手架，它就有过度依赖与绕过高阶认知的风险。促进者的角色、脚手架的设计、以及评价技能的显性教学，是决定 AI 深化还是排挤探究的杠杆。
 
-有一项研究用 AI 取代了促进者，而不是在促进者旁边加一个工具。在一门为期四周的药理学课程中，136 名二年级医学生被分为促进者主导与 AI 主导的问题式学习两组。两组在前测/后测选择题上都有显著提升，组间差异不显著（p = 0.474），但促进者主导组在批判性思维上得分更高（14.75 对 13.09，p < 0.001），在[[group-work|小组评估]]量规上也更高（26.51 对 24.74，p = 0.035）（[[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty 与 Rao，2026]]）。探究的结果按类型分化：内容知识经受住了这一替换，而推理过程没有——这正是“促进者是杠杆”的含义。
+有一项研究用 AI 取代了促进者，而不是在促进者旁边加一个工具。在一门为期四周的药理学课程中，136 名二年级医学生被分为促进者主导与 AI 主导的问题式学习两组。两组在前测/后测选择题上都有显著提升，组间差异不显著（p = 0.474），但促进者主导组在批判性思维上得分更高（14.75 对 13.09，p < 0.001），在[[group-work|小组评估]][[rubrics|量规]]上也更高（26.51 对 24.74，p = 0.035）（[[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty 与 Rao，2026]]）。探究的结果按类型分化：内容知识经受住了这一替换，而推理过程没有——这正是“促进者是杠杆”的含义。
 
 ### 生产性失败与探究
 

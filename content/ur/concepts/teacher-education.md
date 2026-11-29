@@ -8,12 +8,16 @@ audience: [instructors]
 discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
-updated: "2026-11-24T17:30:00-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 translation_of: "concepts/teacher-education"
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -108,6 +112,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 - **بیان اور عمل کا خلا بند کریں۔** اساتذہ اکثر AI کی عملی مہارتیں ہونے کا دعویٰ کرتے ہیں مگر اُنہیں پیدگوجیکل طور پر لاگو کرنے میں دشواری ہوتی ہے؛ ایسی PD ڈیزائن کریں جو علم سے عملی شکل اختیار کرنے تک لے جائے ([[teachers-ai-knowledge-genai-lesson-planning-2026|سبق کی منصوبہ بندی]])۔
 - **تیاری کو بڑھانے کے لیے نقل شدہ مشق استعمال کریں۔** [[educasim-cs1-instructional-practice|EducaSim]] طرز کے نقل شدہ کلاس رومز تربیت پانے والے اساتذہ کو کم لاگت، کثرت سے ہونے والی مشق فیڈبیک کے ساتھ دیتے ہیں — محدود زندہ کوچنگ کی تکمیل کے طور پر۔
 - **عقائد اور بھروسے کو مخاطب کریں۔** [[self-efficacy|خود اعتمادی]] AI-TPACK کی پیش گوئی کرتی ہے جبکہ مضبوط روایتی تدریس کے عقائد رکاوٹ بن سکتے ہیں، اور [[trust|بھروسہ]] شفافیت/انصاف سے شکل پاتا ہے — اِن نفسیاتی عوامل کو بھی دھیان میں رکھیں، صرف مہارتوں کو نہیں۔
+- **ذمہ دار استعمال تخلیقی مشق سے بنائیں، نمائش سے نہیں۔** 298 پیش از خدمت اساتذہ میں، [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente، Martín-Sánchez اور Del Moral-Marcos (2026)]] نے پایا کہ تخلیقیت (β = 0.42) اور ڈیجیٹل بہاؤ (β = 0.37) ذمہ دار استعمال کے رجحان کی پیش گوئی کرتے ہیں جبکہ GenAI استعمال کی تعدد نہیں کرتی۔
 
 - **کلاس روم کے مخمصوں سے پیچھے ہٹ کر۔** [[preservice-teachers-responsible-genai-2026|Kohnke et al. (2026)]] نے ہانگ کانگ کی ایک یونیورسٹی میں **17 پیش از خدمت اساتذہ** کے انٹرویو کیے اور متوقع کلاس روم مخمصوں سے پیچھے ہٹ کر اساتذہ کی تربیت کی ڈیزائن ضرورتوں تک پہنچے۔ پیش از خدمت اساتذہ نے GenAI سے چلنے والے ماحول میں **[[academic-integrity|تعلیمی دیانت]]، رازداری اور بنیادی انسانی مہارتوں کے تحفظ** پر تشویش ظاہر کی، اور [[curriculum-design|نصاب]] کے اُن مضمرات کی طرف اشارہ کیا جو **اخلاقیات، [[privacy|رازداری]] اور AI خواندگی** (تنقیدی سوچ کی مہارتوں کے ساتھ) کو پوری استاد کی تیاری میں بُنتے ہیں، بجائے اس کے کہ ذمہ دار استعمال کو ایک اضافی چیز سمجھا جائے۔
 

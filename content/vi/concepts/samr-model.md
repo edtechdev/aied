@@ -8,12 +8,16 @@ page_kind: [framework]
 audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-08T07:52:57-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_of: "concepts/samr-model"
-source_updated: "2026-11-02T09:55:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -46,7 +50,7 @@ SAMR mô tả độ sâu của sự biến đổi công nghệ đối với các
 
 SAMR thường được ghép với [[icap-framework|khuôn khổ ICAP]] vì hai bên ăn khớp với nhau: bốn kịch bản từ nấu ăn đến học tập trong [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall & Panadero (2026)]] ánh xạ các chế độ [[student-engagement|tham gia]] của ICAP lên các cấp SAMR — ICAP *Thụ động* với SAMR *Thay thế*, *Chủ động* với *Tăng cường*, *Kiến tạo* với *Sửa đổi*, và *Tương tác* với *Tái định nghĩa* — minh họa một tiến trình từ việc ủy thác thụ động đến cùng kiến tạo tương tác.
 
-## Bằng chứng từ cơ sở kiến thức
+## Bằng chứng từ nghiên cứu
 
 - **Tích hợp AI trong giáo dục đại học phần lớn mang tính tăng dần, không mang tính biến đổi.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh và cộng sự (2026)]], trong một tổng quan hệ thống PRISMA trên 22 nghiên cứu can thiệp được sàng lọc từ 959 bản ghi, đã chấm mức tích hợp AI bằng mô hình SAMR và phát hiện phần lớn nghiên cứu tập trung ở cấp **Thay thế hoặc Tăng cường**, ít hơn ở Sửa đổi và chỉ một nghiên cứu tiến gần Tái định nghĩa. AI thường được đưa vào để cải thiện thực hành hiện có — chủ yếu là [[automated-assessment|tự động hóa đánh giá]] và [[personalized-learning|hỗ trợ học tập cá nhân hóa]] — chứ không phải để tái khái niệm hóa chương trình hay [[learning-gains|kết quả học tập]].
 - **SAMR là một lăng kính phân tích phổ biến cho thay đổi [[curriculum-design|chương trình]] do GenAI thúc đẩy.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani và cộng sự (2026)]] ánh xạ năm chuyển dịch chương trình (tĩnh sang động, truyền thụ sang năng lực, cục bộ sang [[governance|thể chế]]) lên các lăng kính đã được thiết lập gồm SAMR và căn chỉnh kiến tạo, dùng mô hình để làm rõ các cơ chế [[pedagogy|sư phạm]] mà qua đó GenAI định hình lại chương trình.
@@ -64,7 +68,7 @@ Ba khuôn khổ thường bị hòa lẫn nhưng trả lời những câu hỏi 
 - **[[tpack|TPACK]]** mô tả *kiến thức* mà giáo viên cần để tích hợp công nghệ hiệu quả — sự tương tác giữa kiến thức công nghệ, sư phạm và nội dung, được mở rộng trong kỷ nguyên AI thành AI-TPACK/GenAI-TPACK.
 - **SAMR** phân loại *công nghệ biến đổi một nhiệm vụ học tập sâu đến đâu*, từ tăng cường đến tái định nghĩa.
 
-SAMR được hiểu đúng nhất như một lăng kính độ sâu tích hợp dùng trong lập kế hoạch và đánh giá, bổ sung cho lý thuyết chấp nhận (giải thích việc tiếp nhận) và TPACK (giải thích năng lực của giáo viên). Trong kỷ nguyên AI, nó được dùng hiệu quả nhất để hỏi liệu AI sinh tạo đang được áp dụng để tăng cường các nhiệm vụ sẵn có hay để tạo ra những nhiệm vụ thực sự mới — một phân biệt xuyên suốt nghiên cứu về đánh giá và chương trình trong cơ sở kiến thức này.
+SAMR được hiểu đúng nhất như một lăng kính độ sâu tích hợp dùng trong lập kế hoạch và đánh giá, bổ sung cho lý thuyết chấp nhận (giải thích việc tiếp nhận) và TPACK (giải thích năng lực của giáo viên). Trong kỷ nguyên AI, nó được dùng hiệu quả nhất để hỏi liệu AI sinh tạo đang được áp dụng để tăng cường các nhiệm vụ sẵn có hay để tạo ra những nhiệm vụ thực sự mới — một phân biệt xuyên suốt nghiên cứu về đánh giá và chương trình.
 
 ## Hàm ý cho thực tiễn
 

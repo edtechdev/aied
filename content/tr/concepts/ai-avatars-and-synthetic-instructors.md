@@ -1,7 +1,7 @@
 ---
 title: YZ Avatarları ve Sentetik Eğitmenler
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,10 +13,14 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -59,7 +63,7 @@ Bu sayfa role göre düzenlenmiştir: sentetik insan hangi rolü üstleniyor, bu
 
 **Rol yapma ortağı.** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]], çocukların seyirci müdahalesini prova etmek için robotik bir avatarı kukla gibi yönetmesini sağlar. ACLIME buna ikinci etkileşim kipi der: [[situated-learning|durumsal]] diyalog için tanımlı bir rolü elinde tutan ajan.
 
-**Değerlendirme muhatabı.** SOPHIE yargıcı, tutanakları bir iletişim değerlendirme ölçütüne göre puanlar. [[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme vd. (2026)]], [[self-report-measures|yazılı anket]] uygulamak yerine öğrencilerle ders hakkında görüşen bir ses ajanı önerir.
+**Değerlendirme muhatabı.** SOPHIE yargıcı, tutanakları bir iletişim [[rubrics|değerlendirme ölçütüne]] göre puanlar. [[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme vd. (2026)]], [[self-report-measures|yazılı anket]] uygulamak yerine öğrencilerle ders hakkında görüşen bir ses ajanı önerir.
 
 ## Kanıtın rol rol destekledikleri
 

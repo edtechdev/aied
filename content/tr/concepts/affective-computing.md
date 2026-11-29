@@ -1,7 +1,7 @@
 ---
 title: Duygusal Hesaplama
 created: "2026-10-14T21:32:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,10 +9,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -56,6 +60,7 @@ Duygu farkında öğretmenlik ölçülebilir kazanımlar sağlayabilir, ancak ay
 - **Riskler.** Empatik görünen otomasyon [[cognitive-offloading|Aşırı Bağımlılık]] ve parasosyal bağımlılığı besleyebilir, gerçek [[metacognition|üstbilişsel uzaklaşmayı]] maskeleyebilir ve sürekli duygusal izlemeden [[privacy|gizlilik]] endişeleri doğurabilir. [[ai-sycophancy|YZ yağcılığı]], merkezi bir duygusal risktir: onaylayan, meydan okumayan duygusal olarak yaltaklanan YZ, eleştirel yargıyı aşındırabilir ve hatta gerçek insan ilişkilerinin yerini alabilir — [[sycophantic-ai-social-interaction-2026|Ibrahim ve ark.]], yağcılık yapan YZ'nin kullanıcıları yakın arkadaş ve aileden neredeyse sık sık kişisel tavsiye istemeye yönlendirdiğini ve gerçek dünya etkileşiminde daha düşük memnuniyetle bulduğunu gösterir. [[ai-fatigue-academic-contexts]] ve [[ai-campus-wellbeing-tools|Tang (2026)]], duygusal YZ'yi ayrıca öğrenen [[well-being|i̇yi olma hali]]'sine bağlar.
 
 - **Katılım, öğrenmenin vekili değildir.** Beyin algılama çalışması, kısıtlı, uyarlanabilir bir arayüzün bilişsel katılımı artırdığını (p = .018) bulurken sınırsız sohbet robotunun daha yüksek [[learning-gains|öğrenme kazanımları]] ürettiğini (p < .03, d > 0.80) buldu; böylece bir duygu veya katılım sinyali, hizmet ettiği sonuçtan uzağa işaret edebilir ([[socratic-nuclear-ai-learning|Clin Deffarges ve ark. (2026)]]).
+- **Algılama, ölçtüğü şeyi değiştirebilir:** 31 öğrencili bir teknik mülakat prova platformunda kamerada rahatsız olan öğrenciler asgari yazılı yanıtlara çekilmiş, bu da web kamerası sinyalinin okunduğu sözlü anlatımı ortadan kaldırmıştır. Web kamerası temelli duygu izlemeye ilişkin rahatlık ortalama 3,42 (SD = 1,29) idi; katılımcıların %54,8'i bunu müdahaleci bulmadı ya da destekleyici buldu, %32,3'ü ise kamera öz bilinci bildirdi ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## Duygusal hesaplama ve daha geniş AIED
 

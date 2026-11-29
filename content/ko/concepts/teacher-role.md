@@ -1,7 +1,7 @@
 ---
 title: 교수(Teaching)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -108,6 +112,8 @@ connected_podcasts: [teacher-role-curator-of-learning]
 이러한 역할들은 교사의 일을 [[distributed-cognition|분산 인지]], [[situated-learning|상황적]], [[embodied-learning|체화 학습]], [[critical-pedagogy|비판적 교수법]]에 연결하고, 교사를 단순한 사용자가 아니라 AI가 [[sociocultural-learning|매개하는 학습]]의 설계자이자 윤리적 안내자로 재구성합니다.
 
 - **AI 지원 결정은 행동 데이터가 있는 곳에 모인다.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]]는 27편의 실증 연구(2016–2025)를 검토하여 여덟 가지 강사 결정 유형을 규명하고, AI 지원이 교수, [[feedback|피드백]], [[assessment|평가]] 결정에 집중된 반면 커리큘럼, 학습 환경, 정서적, 윤리적, 행정적 결정은 거의 지원받지 못함을 발견했습니다. [[learning-analytics|학습 분석]] 대시보드가 가장 흔한 시스템이었으며, 텍스트와 로그 데이터를 수행과 참여의 행동 지표로 처리했습니다. [[multimodal|다중 양식]] 및 상호작용 기반 데이터, 에이전틱 시스템, 인지적·초인지적·[[motivation|동기]]적·정의적 성과는 모두 검토된 문헌에서 비교적 드물었습니다. 강사들에 대한 실천적 해석은, AI 도구가 여는 결정의 공간이 그것이 표시하는 데이터에 의해 한정된다는 것이므로, 도구 선택은 또한 어떤 교수 결정들에 자원이 배분되는지에 대한 선택입니다.
+
+대체는 물어본 모든 집단에서 거부되었고, 위임 가능하다고 여겨지는 범위도 좁습니다. 교육자, 학생, 교육 개발자로 구성된 참가자 20명에게서 기술은 대체가 아니라 보조로 규정되었습니다. 참가자들이 기꺼이 넘기려 한 역할의 일부는 정보 전달뿐이었고, 판단, 진단, 책무성은 줄어드는 것이 아니라 오히려 확장되는 것으로 묘사되었습니다([[krebs-educator-roles-higher-education-interviews-2026|Krebs 등(2026)]]). 이 설명의 긴장은 그 안에 있습니다. 같은 참가자들이 역할이 커지고 있다고, 그리고 경계를 긋기가 더 어려워졌다고 말했는데, 이는 대체 이야기에도 단순한 증강 이야기에도 맞지 않습니다.
 
 ## AI에 적응하도록 교수 실천을 바꾸는 방법
 

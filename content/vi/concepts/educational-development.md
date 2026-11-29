@@ -10,11 +10,15 @@ institutions: [educational-policy-ai]
 confidence: high
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -32,6 +36,7 @@ connected_articles: [jordan-faculty-ai-oer-creation-2025, crompton-faculty-techn
 connected_videos: [educators-ai-evolution]
 connected_podcasts: [orchestrators-not-sages]
 ---
+
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
 > **Phát triển giáo dục** (còn được gọi là *phát triển đội ngũ giảng viên*): các quá trình, chương trình và hình thức hỗ trợ thể chế giúp nhà giáo dục phát triển kỹ năng, sự tự tin và [[learner-identity|bản sắc nghề nghiệp]] để dạy hiệu quả với AI. Phát triển giáo dục trải rộng từ đào tạo cá nhân, thiết kế lại [[curriculum-design|chương trình]], thay đổi [[educational-policy-ai|chính sách thể chế]], đến công việc văn hóa nhằm hiểu GenAI có ý nghĩa gì với nghề học thuật.
@@ -149,6 +154,8 @@ Sự tham gia và nội dung có thể đi ngược chiều nhau, và lý do là
 **Bối cảnh thay đổi hình dạng của việc phát triển, không thay đổi nhu cầu về nó.** Trong giáo dục y khoa, một nội trú AI coi phát triển giảng viên và đồng học là cơ chế chứ không phải phần thêm vào ([[bursic-ai-residency-education-curriculum-2026|Bursic và cộng sự]]). Một tổng quan 86 nguồn về tuổi mầm non xác định phát triển nhà giáo dục là một trong bốn chủ đề của nó ([[early-childhood-ai-holistic-competencies-review-2026|tổng quan]]). Việc đổi mới CTE vươn tới phát triển giảng viên một khi thay đổi chương trình làm lộ ra một khoảng trống năng lực ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). Và trong 146 giáo viên, việc tham gia phát triển chuyên môn làm trung gian cho mối liên hệ giữa động lực và ý định sử dụng GenAI ([[yuan-teacher-need-satisfaction-genai-2026|Yuan và cộng sự]]).
 
 Một ví dụ được triển khai của mô hình theo nhóm đến từ một thư viện đại học. [[jordan-faculty-ai-oer-creation-2025|Jordan và cộng sự (2025)]] trả trợ cấp cho bảy giảng viên trong một chương trình tám tuần kết hợp bốn tuần giảng dạy, phát triển dự án độc lập và phản hồi đồng nghiệp, dựa trên các nguyên lý học tập người lớn của Knowles và khuôn khổ prompt CLEAR. Mức tăng khiêm tốn ở sự quen thuộc với AI và lớn hơn ở sự quen thuộc với OER, và các tác giả coi khoản trợ cấp cùng thỏa thuận công đoàn cho phép trả lương cho giảng viên thỉnh giảng là một phần của can thiệp chứ không phải thủ tục hành chính.
+
+Nhà giáo dục né tránh những chương trình phát triển chuyên môn mà họ đọc như một bản cập nhật công cụ. Trong chính các cuộc phỏng vấn với nhà giáo dục, sinh viên và nhà phát triển giáo dục đó, phần đào tạo AI gặp sức đề kháng là phần hướng dẫn kỹ thuật từng bước. Điều mà người tham gia mô tả là dùng được lại là sự hỗ trợ gắn với chính môn học của họ và với những quyết định họ vốn đã đưa ra, và mức độ tiếp nhận bị giới hạn bởi khối lượng công việc và bởi một văn hóa thưởng cho nghiên cứu vốn coi việc phát triển giảng dạy là tùy chọn ([[krebs-educator-roles-higher-education-interviews-2026|Krebs và cộng sự (2026)]]). Điều đó chuyển vấn đề tiếp nhận từ một sự thiếu hụt kỹ năng sang một vấn đề động cơ khuyến khích, thứ mà không lượng nội dung hội thảo nào khắc phục được.
 
 ## Những hiểu lầm phổ biến
 

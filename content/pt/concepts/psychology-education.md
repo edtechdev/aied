@@ -1,7 +1,7 @@
 ---
 title: Educação em psicologia
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -11,10 +11,14 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-24T18:20:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-19"
@@ -56,7 +60,7 @@ A geração de avaliação é a segunda vertente. [[baudin-ai-generated-mcq-psyc
 
 A estatística é a terceira, e a intervenção com melhor evidência. [[ai-tutor-statistical-programming-adoption-2026|Préau e colegas]] implantaram um "R-Tutor" construído sob medida dentro de um curso semestral de programação em R para graduandos de psicologia em Tübingen, em um [[longitudinal-research|desenho longitudinal]] pré-registrado, com o tutor instruído a guiar em vez de responder.
 
-Um volume editado aborda a mesma questão curso a curso, e não estudo a estudo. [[integrating-generative-ai-in-psychology-courses|Integrar a IA generativa nos cursos de psicologia]] reúne vinte e um relatos da Society for the Teaching of Psychology, organizados pelo curso que um docente está prestes a lecionar: fundamentais e transversais, clínicos e de aconselhamento, e métodos de pesquisa com estatística. Seus capítulos são relatos de profissionais, não estudos, e a evidência é desigual. Mesmo assim, fornecem o que a literatura experimental daqui não consegue, a saber, desenhos que rodaram em turmas específicas. Três compromissos recorrem neles: escalonar o acesso para que os estudantes tenham com o que julgar a ferramenta, exigir verificação e torná-la visível, e tratar o julgamento do docente sobre quando não usar a ferramenta como o resultado pretendido.
+Um volume editado aborda a mesma questão curso a curso, e não estudo a estudo. [[integrating-generative-ai-in-psychology-courses|Integrar a IA generativa nos cursos de psicologia]] reúne vinte e um relatos da Society for the Teaching of Psychology, organizados pelo curso que um docente está prestes a lecionar: fundamentais e transversais, clínicos e de aconselhamento, e [[research-methods-aied|métodos de pesquisa]] com estatística. Seus capítulos são relatos de profissionais, não estudos, e a evidência é desigual. Mesmo assim, fornecem o que a literatura experimental daqui não consegue, a saber, desenhos que rodaram em turmas específicas. Três compromissos recorrem neles: escalonar o acesso para que os estudantes tenham com o que julgar a ferramenta, exigir verificação e torná-la visível, e tratar o julgamento do docente sobre quando não usar a ferramenta como o resultado pretendido.
 
 ## Formação clínica e em aconselhamento
 
@@ -83,6 +87,8 @@ Cada um desses estudos é sobre estudantes que por acaso são estudantes de psic
 A pesquisa em IA na educação roda sobre um pequeno conjunto de teorias psicológicas que foram construídas muito antes dela. Nomeá-las importa, porque cada uma prediz algo diferente sobre se uma ferramenta ajuda.
 
 A [[cognitive-offloading|dependência excessiva]] diz que uma ferramenta que remove o esforço remove a aprendizagem junto. O [[productive-failure|fracasso produtivo]] diz que a luta antes da resposta é onde a instrução acontece. Os [[scaffolding|andaimes]] dizem que a ajuda precisa ser programada e retirada, não simplesmente fornecida. Um estudo pode citar as três e ainda assim desenhar uma ferramenta que não satisfaz nenhuma delas, e é por isso que a teoria pertence à seção de métodos, e não à introdução.
+
+Mais três trazem a pessoa e o grupo para o campo de visão. A [[mindset|mentalidade]] pergunta se a habilidade é tratada como fixa, o [[belonging|pertencimento]] pergunta se o estudante conta como membro, e a [[theory-of-planned-behavior|teoria do comportamento planejado]] pergunta se uma intenção declarada vira ação. Cada uma explica uma falha diferente — um estudante que desiste, um que se retira, um que diz a coisa certa e age de outro modo — e nenhuma delas é uma propriedade da ferramenta.
 
 Os enquadramentos que mais recorrem aqui são os de cognição individual: [[self-regulated-learning|aprendizagem autorregulada]] e [[metacognition|metacognição]], autoeficácia, [[self-determination-theory|teoria da autodeterminação]] para a motivação, e [[feedback|feedback]] por sua variante de [[feedback-literacy|letramento]]. Os estudos na seção acima são típicos do padrão: cada um toma um construto desta família, mede-o como o mecanismo e relata para que lado o caminho corre. Akkurt é a exceção, e a mais interessante: um desenho [[situated-learning|situado]] em que um formando ensaia uma prática em vez de adquirir uma proposição.
 

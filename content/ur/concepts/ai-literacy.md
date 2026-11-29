@@ -1,7 +1,7 @@
 ---
 title: "مصنوعی ذہانت کی لیٹریسی"
 created: "2026-10-15T15:10:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-15"
@@ -32,6 +36,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
 
 > **AI لیٹریسی** — وہ علم، مہارتیں، اور تنقیدی رجحانات جو تعلیمی سیاق و سباق میں [[ai-technologies|AI ٹیکنالوجیز]] کو سمجھنے، جانچنے، اور مؤثر طریقے سے استعمال کرنے کے لیے درکار ہیں۔ AI لیٹریسی میں یہ سب شامل ہے: AI کے کام کرنے کے طریقے کی بنیادی سمجھ، AI ٹولز استعمال کرنے کی عملی مہارت، AI کے نتائج کے [[ai-ed-evaluation|تنقیدی جائزے]]، اور AI کے معاشرتی اثرات کے بارے میں اخلاقی آگاہی۔
@@ -95,6 +100,8 @@ AI لیٹریسی تیزی سے سیکھنے والوں، معلمین، اور 
 **جہتوں کا مجموعہ اس بات پر منحصر ہے کہ کسے پڑھایا جا رہا ہے۔** [[feng-ai-literacy-psychological-dimensions-2026|Feng اور Carolus (2026)]] نے 2642 ریکارڈ چھان کر 58 اسکولی تعلیم کے مطالعات تک محدود کیے اور ایک ہی نام کے نیچے تین constructs پائے: اساتذہ کے لیے چھ جہتیں، طلبہ کے لیے آٹھ، اور منتظمین کے لیے ایک فیصلہ پر مبنی مجموعہ۔ AI علم اور مہارتیں، اخلاقیات اور معاشرتی مضمرات، generative-AI قابلیت اور ایک نفسیاتی جہت تینوں میں مشترک ہیں۔ نفسیاتی جہت علمی عناصر میں بٹتی ہے — 20 مطالعات میں استدلال، 8 میں [[metacognition|میٹا کوگنیشن]]، 7 میں علمی تیاری — اور غیر علمی عناصر میں، جن میں رویّے 16 میں، [[self-efficacy|خود اثر آفرینی]] 9 میں، حوصلہ افزائی 9 میں اور جذباتی تیاری 6 میں۔
 
 حالیہ ایک moderated mediation اُس ترقی کے دعوے کو ایک میکانزم دیتا ہے۔ [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan، Fang اور Zou]] نے 421 undergraduate طلبہ کا سروے کیا اور پایا کہ [[feedback|فیڈبیک]] لیٹریسی GenAI استعمال اور خود بتائی گئی تنقیدی سوچ کے تعلق کا 71.98% اٹھاتی ہے، اور ثالث کے شامل ہونے کے بعد براہِ راست راستہ غیر معنی خیز ہو گیا۔ عکاسی کرنے والی سوچ نے ڈھانچے کو معتدل کیا: زیادہ عکاسی پر اثر تقریباً مکمل طور پر [[feedback-literacy|فیڈبیک لیٹریسی]] کے ذریعے چلا، جبکہ کم عکاسی پر استعمال براہِ راست تنقیدی سوچ سے جڑا — یہ وہ نمونہ ہے جسے صرف مہارتوں کا بیان فائدہ سمجھ کر غلط پڑھے گا۔
+
+کیلیبریشن کا دوسرا ہدف بھی ہے: صرف یہ نہیں کہ کسی آؤٹ پٹ پر کتنا بھروسا کیا جائے، بلکہ یہ بھی کہ ثبوت کی عدم موجودگی کس چیز کا جواز دیتی ہے۔ نیا پن کا فیصلہ — ”مجھے اِس دلیل کو پیش کرنے والا کوئی سابقہ کام نہیں ملا؛ یہ نیا لگتا ہے“ — ایک تلاش، ایک موازنہ اور عدمِ دریافت سے نکالا گیا استنباط ایک ساتھ باندھتا ہے، اور یہ تینوں الگ الگ ناکام ہو سکتے ہیں، اس لیے وہی جملہ تلاش کے بارے میں اچھی طرح کیلیبریٹ ہو سکتا ہے اور دعوے کے بارے میں بری طرح ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]])۔ وہ جس ضابطے کو اخذ کرتے ہیں وہ دعوے کی کیلیبریشن ہے — زیادہ تلاش کرو یا کم دعویٰ کرو — جو پرامپٹنگ کی مہارت کو اِس فیصلے میں بدل دیتی ہے کہ جواب کے پیچھے کی تفتیش کس چیز کو سہارا دے سکتی ہے۔
 
 ## AI لیٹریسی کیسے فروغ پاتی ہے
 

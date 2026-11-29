@@ -2,16 +2,20 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: 反馈
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-18T03:03:18-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
 confidence: high
 translation_of: concepts/feedback
-source_updated: "2026-11-15T09:05:00-05:00"
+source_updated: "2026-11-22T14:15:40-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -82,6 +86,9 @@ LearnLens 把这种介导变成了一种机制：它把教师的编辑视为不�
 AI 在三个有影响的方向上改变反馈，每一个都提高了其他侧面的风险：
 
 - **体量与即时性。**AI 可以即时、大规模地生成反馈，大幅增加学生收到的反馈量。[[genai-feedback-design-multisite-experiment|多站点生成式 AI 反馈研究]]与[[ai-generated-feedback-higher-ed|高等教育中的 AI 反馈]]记录了 AI 反馈在可接受性与支持性上被体验为与教师反馈相当。一项遵循 PRISMA 的[[meta-analysis-systematic-review|系统综述]]（2023–2025 年 42 项实证研究）印证了这一规模效益——LLM 能加速评分并大规模递送快速、个性化的反馈，尤其在大型或[[higher-ed|高等教育]]班级中——同时提醒这类反馈有时过于泛泛或与所给分数不一致，且在较长、[[multilingual-learning|多语言]]或细微的任务上可靠性下降（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa (2026)]]）。
+- **解释必须被检验，不能被信任。** 对基于量规的教学质量评分，模型无关的 SHAP 归因被证明比 LLM 生成的理由更忠实：删除排名最靠前的句子使预测的移动更为连贯，且 SHAP 可跨架构迁移，而 LLM 的自我解释则不能（[[shap-llm-rationales-teaching-quality-assessment|Bueno 等，2026]]）。
+- **有用性与权威是两个分开的裁决。** 13 名被告知 ChatGPT 已为自己的写作打过分的本科生觉得反馈清晰有用，却几乎都把这一判断与接受系统作为评分者分开——一种双裁决的信任分裂，使透明度成为一项教学干预（[[student-perspectives-ai-writing-grading-2026|AlGhamdi，2026]]）。
+- **对机器草稿做量规批评造就了评判者。** 在一次二年级心理学评估中，学生先对照评分[[rubrics|量规]]给一份由 ChatGPT 起草的媒体稿打分，然后再修改它：94% 的人把其对目标与方法的覆盖评为及格档或更低，而 92% 认为其文风通过，且越早投入量规，剧本修改越好（d = 0.36）（[[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond 与 Nicholls，2025]]）。
 
 - **[[personalized-learning|个性化]]是偏见的载体。**在八年级作文保持不变的情况下，四个 LLM 对被种族、语言或残疾标记的学生过度赞扬并保留批评——因此向反馈系统输入哪些学生属性是一个公平性决策，而非中立决策（[[marked-pedagogies-linguistic-bias-writing-feedback|Tan、Phalen 与 Demszky（2026）]]）。
 
@@ -106,6 +113,8 @@ AI 在三个有影响的方向上改变反馈，每一个都提高了其他侧�
 - **反馈素养与校准是可分的杠杆。**在 120 名本科生中，一份反馈素养脚本（Filter–Reason–Act–Check）提升了[[writing-education|写作]]质量、有效接收与深度修改，一项评估—表现校准活动改善了[[self-assessment|自评]]准确性并降低了过度自信，两者结合产生了最大的写作收益，且在 AI 支持撤除后保持最强（[[rethinking-ai-writing-feedback-literacy|Dai（2026）]]）。
 
 - **清晰不等于有效。**经 LLM 改写的 Python 错误信息被评为显著更易读、认知负担更低，但在修复率、尝试次数或修复时间上没有产生显著提升（[[llm-adaptive-programming-error-explanations-2026|Moraru、Biswas 与 Gadiraju（2026）]]）。
+
+- **比较修改路径让立场可见。** 一项对 168 篇议论文的评价分析发现，同伴反馈带来的修改变得更收缩（contractive），而 AI 修改保持了收缩与扩展的均衡混合，因此把两者依次运行，能让学生看到各自如何处理对立观点（[[zhao-ji-appraisal-human-ai-revisions-2026|Zhao 与 Ji，2026]]）。
 
 ### 什么让反馈有效：校准证据
 
@@ -153,6 +162,8 @@ AI 在三个有影响的方向上改变反馈，每一个都提高了其他侧�
 ### 为什么反馈对教育中的 AI 重要
 
 反馈是教育中最具影响力、证据最充分的机制之一，而 AI 既放大又复杂化它。架构良好的 AI 反馈可以比肩或超越人类反馈，并规模化到整个班级，但它要求学习者具备新能力（[[feedback-literacy|反馈素养]]、[[ai-literacy|AI 素养]]），并带来风险（不加批判的接受、[[cognitive-offloading|过度依赖]]）。随着 AI 生成的反馈变得无处不在，知识库把反馈框定为一个整体系统——质量、回路、素养与评估情境协同工作——而非任何单一组件。
+
+**差异是维度上的，而非总体上的。** 在一项有 36 名职前教师参与的交叉实验中，教师反馈在撰写教学目标上带来更大的增益，而 AI 反馈在设计教学过程上带来更大的增益，且教师反馈在每一个心流维度上都领先（[[wang-human-ai-vs-teacher-collaboration-instructional-design-2026|Wang 等人，2026]]）。
 
 - **反馈可以瞄准反馈的提供者。** 导学培训是一个未被充分探索的反馈情境：自动化系统可以对导学者的开放式回答作序列标注，以标出表扬的类型（基于努力的表扬——可取的过程聚焦之一种——对基于结果的，对基于个人的，最不可取的特质归因之一种），从而提供能改变导学行为的解释性反馈。其约束条件是专家标注的数据。一种数据增强方法——GPT-4o 生成合成标注回答，把 13 个实例的低资源集扩展到 520 个，然后微调 GPT-3.5——追回了大部分差距：在基于努力的表扬上 F2 +20.5%，基于结果的 +17.3%，而在*未见过的*基于人类别上 +16.5%。对未见过表扬类型的泛化测试，是把这与过拟合作区分的效度检验，而其机制更接近教师模型蒸馏，而非经典数据增强。（[[xu-automated-feedback-tutor-training-2025|Xu (2025)]]）
 - **看不见修改的反馈会被重复。**在一个由智能体批评草稿论证的[[science-education|科学学习]]游戏中，学生跨多轮修改，但一个量化的 8B 模型对一份改进后的草稿返回了实质上相同的批评，因此驱动修改的回路也产生了终结它的挫败（[[humburg-scistory-ai-supported-inquiry-science-learning-games-2025|Humburg 等人，2025]]）。

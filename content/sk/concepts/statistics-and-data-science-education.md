@@ -1,7 +1,7 @@
 ---
 title: "Vzdelávanie v štatistike a dátovej vede"
 created: "2026-10-27T03:59:47-04:00"
-updated: "2026-11-08T10:14:50-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
@@ -10,10 +10,14 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-04T16:51:25-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-26"
@@ -35,11 +39,11 @@ connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-t
 
 ## Úvod
 
-Vzdelávanie v štatistike a dátovej vede pokrýva vyšetrovací cyklus ako vyučovateľný objekt — odporúčania Guidelines for Assessment and Instruction in Statistics Education (GAISE) a rámec Problem, Plan, Data, Analysis, Conclusion (PPDAC) sú dve štandardné mapy odboru. Jeho pedagogiky sa od [[math-education|matematického vzdelávania]] líšia spôsobom, ktorý je dôležitý pre návrh AI: matematická výučba hodnotí uvažovanie smerujúce k určenej odpovedi, zatiaľ čo štatistická výučba hodnotí uvažovanie prostredníctvom **vyšetrovania**, kde samotné dáta, dizajn a hranice inferencie sú obsahom. Vedomostná báza preto túto stránku vedie oddelene. Štatistika sedí v [[curriculum-design|kurikule]] vedľa matematiky a čerpá z nej, ale nástroj postavený na overenie odvodenia odpovedá na inú otázku než nástroj postavený na generovanie datasetu, ktorého vzťahy musí študent objaviť.
+Vzdelávanie v štatistike a dátovej vede pokrýva vyšetrovací cyklus ako vyučovateľný objekt — odporúčania Guidelines for Assessment and Instruction in Statistics Education (GAISE) a rámec Problem, Plan, Data, Analysis, Conclusion (PPDAC) sú dve štandardné mapy odboru. Jeho pedagogiky sa od [[math-education|matematického vzdelávania]] líšia spôsobom, ktorý je dôležitý pre návrh AI: matematická výučba hodnotí uvažovanie smerujúce k určenej odpovedi, zatiaľ čo štatistická výučba hodnotí uvažovanie prostredníctvom **vyšetrovania**, kde samotné dáta, dizajn a hranice inferencie sú obsahom. Z tohto dôvodu sa štatistika považuje za samostatný odbor, a nie za vetvu matematiky. Štatistika sedí v [[curriculum-design|kurikule]] vedľa matematiky a čerpá z nej, ale nástroj postavený na overenie odvodenia odpovedá na inú otázku než nástroj postavený na generovanie datasetu, ktorého vzťahy musí študent objaviť.
 
 Články tu zdieľajú vzor, ktorý vyplýva z artefaktovej orientácie odboru. AI sa objavuje ako producent alebo podporník materiálu lekcie, a nie ako vysvetľovač jej konceptov: účelovo postavený tutor pre R, pipeline, ktorá generuje hmatateľné grafy, generátor syntetických datasetov, audit automaticky generovaných cvičných otázok. Tento tvar robí otázku dôkazov ostrejšou než vo väčšine odborov, pretože keď je artefakt generovaný, každé tvrdenie v ňom vložené — úroveň obtiažnosti, znamienko koeficientu, rozdelenie — rozhodlo niečo iné než vyučujúci.
 
-## Prečo samostatná stránka od matematického vzdelávania
+## Prečo je štatistika oddelená od matematického vzdelávania
 
 [[math-education]] nesie najväčšiu disciplinárnu vetvu vedomostnej bázy a pokrýva uvažovanie, [[problem-solving|riešenie problémov]], [[affective-tutoring|afektívne tutorstvo]] a [[cognitive-diagnosis|kognitívnu diagnózu]]. Vzdelávanie v štatistike a dátovej vede sa s ním prekrýva v predpokladových zručnostiach a zdieľa zastrešujúci rámec [[stem-education]], ale jeho charakteristická pedagogika je **vyšetrovanie** a jeho typický spôsob zlyhania je zlyhanie platnosti, nie zlyhanie správnosti. Študent, ktorý vypočíta správny priemer z nesprávnej vzorky, urobil aritmetiku dobre a štatistiku zle, a hodnotiace rámce, ktoré tento odbor vyučuje — platnosť, výber vzorky, rozsah záveru — sú postavené presne na to, aby to zachytili.
 
@@ -51,15 +55,19 @@ Hranica nie je na okrajoch čistá. Štatistické programovanie sedí na väčš
 
 ## Generované artefakty a otázka platnosti
 
-Najostrejším dôkazom v tejto vetve je audit konštruktovej platnosti LLM-generovaného [[retrieval-spacing-interleaving|vybavovacieho cvičenia]] v troch kurzoch dátovej vedy. Počas 10-týždňovej štúdie označenia Ľahké, Stredné a Ťažké takmer dokonale sledovali úrovne Bloomovej taxonómie, ktoré model vygeneroval spolu s otázkami, a boli v podstate nesúvisiace s tým, ako si študenti na otázkach naozaj poradili. Označenia opisovali formátovanie otázok, nie obtiažnosť, čo robí z [[assessment-validity|platnosti]] operatívnu starosť: generované metadáta položiek sa musia kalibrovať proti dátam o odpovediach študentov, kým sa na ne vyučujúci spoľahne, a korelačnú štruktúru, ktorá ich necháva *vyzerať* koherentne, generuje ten istý model v tom istom kroku. Tá istá štúdia zistila, že študenti intenzívne používali [[llm|LLM]] na ladenie a koncepčné otázky a hlásili vysokú spokojnosť, zatiaľ čo ich vnímaný prínos pre hlboké učenie počas semestra klesal — spokojnosť a učenie sa v tej istej triede rozchádzali.
+Najostrejším dôkazom v tejto vetve je audit konštruktovej platnosti LLM-generovaného [[retrieval-spacing-interleaving|vybavovacieho cvičenia]] v troch kurzoch dátovej vedy ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]). Počas 10-týždňovej štúdie označenia Ľahké, Stredné a Ťažké takmer dokonale sledovali úrovne Bloomovej taxonómie, ktoré model vygeneroval spolu s otázkami, a boli v podstate nesúvisiace s tým, ako si študenti na otázkach naozaj poradili. Označenia opisovali formátovanie otázok, nie obtiažnosť, čo robí z [[assessment-validity|platnosti]] operatívnu starosť: generované metadáta položiek sa musia kalibrovať proti dátam o odpovediach študentov, kým sa na ne vyučujúci spoľahne, a korelačnú štruktúru, ktorá ich necháva *vyzerať* koherentne, generuje ten istý model v tom istom kroku. Tá istá štúdia zistila, že študenti intenzívne používali [[llm|LLM]] na ladenie a koncepčné otázky a hlásili vysokú spokojnosť, zatiaľ čo ich vnímaný prínos pre hlboké učenie počas semestra klesal — spokojnosť a učenie sa v tej istej triede rozchádzali.
+
+Zou, Oliveira a Chee pridávajú automatizovaný filter namiesto označenia: z 1 260 LLM napísaných distraktorov pre 315 Parsonsových úloh z dátovej vedy prešlo všetkými kontrolami 750 (59,52 %) a 90,78 % z tých, ktoré sa skompilovali, zároveň zmenilo výstup programu ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]). Štyri overené exempláre zvýšili kompilovateľnosť o 10,91 % relatívne, ale zisk dosiahol sémantické cielenie len pri distraktoroch založených na logike; substitúcie založené na metódach sa zhoršili, takže kontrola potrebuje typ chyby ako parameter.
 
 Druhá vetva sa pýta, čo sa deje so samotnými dátami. Generovanie syntetických dát sa predstavuje ako cesta k [[personalized-learning|personalizácii]]: zladenie datasetu so záujmami študenta, s cieľom učenia a s jeho úrovňou zručností je trojité obmedzenie, ktoré reálne datasety len zriedka spĺňajú. Dizajn, ktorý z toho vyplýva, je nechať jazykovo-modelových agentov špecifikovať explicitný mechanizmus generovania dát — premenné, orientovaný acyklický graf, rozdelenia, vzorce s koeficientmi — ktorý potom vykoná program, takže proces je preskúmateľný a reprodukovateľný, a nie neprehľadný generátor. Hranicu uvádzajú sami autori: syntetické dáta nemôžu podporiť závery o svete ani naučiť zber dát, meranie a [[research-methods-aied|dizajn štúdie]], takže prístup dopĺňa reálne dáta, a nie nahrádza ich. Táto hranica nie je pre štatistické vzdelávanie vedľajšia. Je to časť cyklu, ktorú PPDAC kladie na prvé a druhé miesto.
 
 ## Podpora nástrojov odboru
 
-Najjasnejšie pozitívne výsledky sa týkajú nástrojov postavených pre konkrétny kurz a konkrétny jazyk. Účelovo postavený [[intelligent-tutoring|AI tutor]] obalený okolo hostovaného API, so systémovým promptom viesť a nie odpovedať, bol nasadený v semestrálnom kurze programovania v R pre bakalárov psychológie: 76 % až 84 % študentov ho používalo v týždňoch relevantných pre skúšku, sami [[self-report-measures|uviedli]], že s ním trávia 53 % času venovaného študijným nástrojom oproti 8 % pre neoverené nástroje [[generative-ai|generatívnej AI]], používanie kleslo na 50 % až 58 %, keď týždenný obsah prestal počítať do skúšky, a vrátilo sa na 64 % v týždni pred [[oral-assessment|ústnou skúškou]]. Prijatie, ktoré tak tesne sleduje kalendár hodnotenia, je pripomienkou, že osvojenie nástroja je jav študijného správania, a nie len signál kvality.
+Najjasnejšie pozitívne výsledky sa týkajú nástrojov postavených pre konkrétny kurz a konkrétny jazyk. Účelovo postavený [[intelligent-tutoring|AI tutor]] obalený okolo hostovaného API, so systémovým promptom viesť a nie odpovedať, bol nasadený v semestrálnom kurze programovania v R pre bakalárov psychológie ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76 % až 84 % študentov ho používalo v týždňoch relevantných pre skúšku, sami [[self-report-measures|uviedli]], že s ním trávia 53 % času venovaného študijným nástrojom oproti 8 % pre neoverené nástroje [[generative-ai|generatívnej AI]], používanie kleslo na 50 % až 58 %, keď týždenný obsah prestal počítať do skúšky, a vrátilo sa na 64 % v týždni pred [[oral-assessment|ústnou skúškou]]. Prijatie, ktoré tak tesne sleduje kalendár hodnotenia, je pripomienkou, že osvojenie nástroja je jav študijného správania, a nie len signál kvality.
 
-Kvalita podpory záleží nezávisle od prístupu. Experimentálne porovnanie vedeného a neobmedzeného prístupu k [[llm]] zistilo, že explicitný tréning v podpore zameranej na uvažovanie — postupné nápovedy, overovanie — priniesol lepší samostatný výkon a lepšiu kalibráciu [[self-assessment|sebahodnotenia]] než nekritické spoliehanie, čo lokalizuje vzdelávaciu prácu do štruktúrovanej interakcie, a nie do modelu. Vetva prístupnosti robí podobný pohyb s artefaktom: približne 1 500-riadková JavaScriptová pipeline odvodzuje parametre hmatateľného dizajnu z rozmerov dosky, ponúka päť modulárnych tvorcov grafov a produkuje STL pripravené na tlač za menej ako 250 milisekúnd s [[assistive-technology|Braillovým]] a anglickým označením v jednom priechode, Voliteľne použije [[multimodal|multimodálny]] model na extrakciu špecifikácie grafu z nahraného obrázka, s povinným [[teacher-role|prehľadom učiteľa]] pred tlačou. Generovanie je v oboch dizajnoch spárované s ľudskou kontrolou.
+Kvalita podpory záleží nezávisle od prístupu. Experimentálne porovnanie vedeného a neobmedzeného prístupu k [[llm]] zistilo, že explicitný tréning v podpore zameranej na uvažovanie — postupné nápovedy, overovanie — priniesol lepší samostatný výkon a lepšiu kalibráciu [[self-assessment|sebahodnotenia]] než nekritické spoliehanie, čo lokalizuje vzdelávaciu prácu do štruktúrovanej interakcie, a nie do modelu. Vetva prístupnosti robí podobný pohyb s artefaktom: približne 1 500-riadková JavaScriptová pipeline odvodzuje parametre hmatateľného dizajnu z rozmerov dosky, ponúka päť modulárnych tvorcov grafov a produkuje STL pripravené na tlač za menej ako 250 milisekúnd s [[assistive-technology|Braillovým]] a anglickým označením v jednom priechode. Voliteľne použije [[multimodal|multimodálny]] model na extrakciu špecifikácie grafu z nahraného obrázka, s povinným [[teacher-role|prehľadom učiteľa]] pred tlačou. Generovanie je v oboch dizajnoch spárované s ľudskou kontrolou.
+
+- **Štvorfázová spätná väzba AI pohla kritickým myslením.** V bakalárskom kurze analytiky štruktúrovaný cyklus vyvolania, skúmania, prerámovania a konsolidácie priniesol adjustovanú výhodu 5,64 bodu oproti komentárom vyučujúceho, pričom formálna dedukcia zostala nezmenená ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin a spol. (2026)]]).
 
 ## Čo dôkazy zatiaľ nepreukazujú
 

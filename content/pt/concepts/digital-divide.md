@@ -1,17 +1,21 @@
 ---
 title: Divisão digital
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-21T10:00:49-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -62,6 +66,8 @@ A virada da inferência na borda acrescenta uma dimensão de hardware à divisã
 - **Os serviços digitais públicos reproduzem a divisão.** A plataforma de governo eletrônico eCitizen, do Quênia, é principalmente em inglês, com swahili limitado e uma interface apenas textual, o que exclui jovens de baixa literacia, com deficiência visual e rurais; entrevistas mais uma mesa-redonda de onze pessoas em quatro plataformas de subsistência (Ajira Digital, KRA iTax, HELB, YEDF) apontam as tecnologias de linguagem e o desenho informado pela WCAG 2.1 como as alavancas de inclusão ([[amol-ai-egovernance-digital-inclusion-2026|Amol & Wanzare (2026)]]).
 - **Desagregue o uso, e não apenas o acesso.** A [[raut-ai-rural-education-india-2026|revisão integrativa de Raut]] relata que, entre adolescentes rurais da Índia com 14–16 anos, 85,5% dos meninos e 79,4% das meninas disseram conseguir usar um smartphone, de modo que a disponibilidade domiciliar subestima uma lacuna de gênero no uso prático.
 
+- **O nível de recursos molda qual IA chega a uma sala de aula.** Uma revisão de escopo de IA na educação médica constatou que contextos de baixa renda relatavam ferramentas conversacionais acessíveis, como o Snapchat AI, para tarefas e preparação para exames, enquanto contextos com mais recursos implantavam sistemas especializados, incluindo ferramentas de triagem pré-natal, plataformas virtuais de ensino de casos e sistemas de apoio clínico ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). As barreiras relatadas, entre elas a disponibilidade de infraestrutura, o acesso à rede, a privacidade dos dados e a adaptação linguística, situam-se no primeiro e no segundo níveis da divisão, e não apenas na capacidade do modelo, o que faz desta uma questão de [[equity-in-ai-education|equidade]] tanto quanto técnica.
+
 ## A IA aprofunda (e pode fechar) as divisões
 
 A IA acrescenta novas camadas às implicações de equidade da tecnologia. O viés algorítmico pode impactar desproporcionalmente estudantes de comunidades marginalizadas, e o [[ai-literacy|letramento em IA]] — a capacidade de compreender, avaliar criticamente e mitigar os vieses e riscos da IA — é ele próprio um fator-chave para que a IA amplie ou estreite as lacunas. A [[research-methods-aied|pesquisa]] mostra que educadores com maior letramento em IA são mais eficazes em identificar e mitigar resultados enviesados. A divisão digital na era da IA não é, portanto, simplesmente um problema técnico de provisão, mas uma questão de justiça e participação: quem pode acessar a IA, quem pode usá-la criticamente e quem se beneficia.
@@ -87,6 +93,8 @@ A instrução escolar estruturada em IA é um catalisador psicológico, mas não
 - **A provisão virtual não escapa automaticamente à conta de equipamentos.** Uma [[meta-analysis-systematic-review|revisão sistemática]] de 11 estudos de gêmeos digitais no ensino superior de STEM encontrou custos de hardware de \$2.000-\$15.000 por nó funcional de estação de trabalho em quatro estudos, com entidades físicas limitando o acesso a 1–3 estudantes simultâneos em cinco, e nenhum estudo incluído produziu uma análise de retorno sobre o investimento ([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-Gonzalez et al. (2026)]]). A revisão [[benchmark|compara]] esse custo de entrada contra equipamentos físicos de caracterização que custam de \$30.000 a mais de \$150.000.
 - **Esta divisão pode ser mais rasa do que a da internet foi.** Pareando o uso de IA generativa de 2025 de cada país com o ano da internet de uso geral comparável, a lacuna educacional foi menor em 13 dos 16 países que puderam ser pareados, de 35 ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **Um patamar de capacidade existe dentro do acesso.** Docentes que pagavam por conta própria uma assinatura mensal de \$20 relataram mais erros e funcionalidades restritas em comparação com colegas em contas institucionais pagas — uma divisão no que a ferramenta consegue fazer, e não em se ela é alcançável ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] reenquadra o terceiro nível como uma propriedade da estrutura de repertório: a lacuna de IA é a oportunidade desigual de construir um repertório midiático relacionado à aprendizagem no qual a IA generativa é combinada com livros didáticos, fontes especializadas e apoio social para verificação, e não apenas acesso ou competência.
 
 ## Conexões com conceitos relacionados
 

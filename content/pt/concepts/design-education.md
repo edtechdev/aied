@@ -1,7 +1,7 @@
 ---
 title: "Educação em design"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:00-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,10 +12,14 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-18T10:20:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -62,7 +66,7 @@ Ela também é distinta do [[design-thinking|pensamento de design]], um método 
 - **O efeito líquido é divergência, não elevação.** [[ai-mediated-cognitive-divergence-2026|Crolla, Xia & Jiang (2026)]] recorreram a 24 entrevistas e a uma pesquisa com 32 instrutores em uma faculdade do ambiente construído para descrever a *divergência cognitiva*: a IA amplifica diferenças prévias, deixando os estudantes mais fortes estenderem o raciocínio enquanto os mais fracos delegam o trabalho formativo e produzem saídas coerentes sem compreensão — uma "falsa sensação de capacidade" que desmorona sob questionamento. A perda de visibilidade do processo, em um campo que dependia do processo visível como sua principal evidência de aprendizagem, e a erosão das etapas de atrito que atuam como [[desirable-difficulties|dificuldades desejáveis]] agravam isso. O positivismo do corpo docente acompanhou a [[pedagogy|relevância pedagógica]] (β = 0,534, p = .004), e não a senioridade, e as mitigações propostas pelos professores não escalam além de turmas de tamanho de ateliê —, o que argumenta por exigências institucionalizadas de evidência de processo. Limites: instituição única, n = 32, percepção do corpo docente.
 - **A consciência da disrupção não é simplesmente desmoralizante.** Entre 568 estudantes de design chineses, a consciência de que a IA pode substituir partes do trabalho de design associou-se positivamente à competência inovadora autorrelatada (β = 0,375), por um caminho de focalização na promoção de 0,0929 e um caminho de focalização na prevenção de −0,0884 que quase se anulavam ([[wang-ai-disruption-design-innovation-competence-2026|Wang et al. (2026)]]). Todas as medidas vieram de uma única onda de [[self-report-measures|autorrelato]].
 - **As disciplinas diferem em quais comportamentos compensam.** [[same-ai-different-pathways|Shen (2026)]] comparou 221 estudantes de design com 222 estudantes de administração e constatou que o [[ai-literacy|letramento em IA]] previa tanto a [[prompt-engineering|proficiência em fazer prompts]] quanto o comportamento de verificação (p < .001). A verificação previu diretamente a qualidade da tarefa na coorte de design, e a precisão da calibração em administração — ideação aberta contra padrões analíticos de auditoria —, e funcionou como uma [[metacognition|salvaguarda metacognitiva]] contra o [[cognitive-offloading|descarregamento cognitivo]].
-- **O julgamento de ateliê pode ser aproximado quando uma rubrica medeia.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] elevaram a concordância entre LLM e humanos em 80 pôsteres de design de 54,75% para 81,25% refinando iterativamente os descritores da rubrica; prompts de instrutor, de avaliador de pares e de avaliador de projetos produziram feedback epistemicamente diferente sobre a mesma obra. Os autores tratam a rubrica como uma interface revisável entre a intenção pedagógica e a inferência da máquina, preservando a [[human-in-the-loop-ai|supervisão humana]] contra justificativas alucinadas.
+- **O julgamento de ateliê pode ser aproximado quando uma [[rubrics|rubrica]] medeia.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] elevaram a concordância entre LLM e humanos em 80 pôsteres de design de 54,75% para 81,25% refinando iterativamente os descritores da rubrica; prompts de instrutor, de avaliador de pares e de avaliador de projetos produziram feedback epistemicamente diferente sobre a mesma obra. Os autores tratam a rubrica como uma interface revisável entre a intenção pedagógica e a inferência da máquina, preservando a [[human-in-the-loop-ai|supervisão humana]] contra justificativas alucinadas.
 - **Os estudantes negociam com as ferramentas em vez de simplesmente aceitá-las.** [[t2i-competence-paradox-2026|Liu, Meng & Zhang (2026)]] pesquisaram 417 estudantes de arte e design: expectativa de desempenho, influência social, valor de novidade e competência criativa previram a intenção de usar ferramentas de texto para imagem, enquanto a expectativa de esforço previu negativamente, leitura feita como uso de trabalho orientado a atalho. O paradoxo da competência deles é que a competência criativa sustenta a intenção, mas prevê um uso mais seletivo à medida que os estudantes ponderam autoria e preservação de habilidades — um problema de [[assessment-validity|validade da avaliação]] em um ateliê onde o processo é o objeto avaliado. [[rana-genai-design-thinking-2025|Rana et al. (2025)]] chegaram a uma conclusão compatível a partir de 112 reflexões em um curso de [[design-thinking|design thinking]] de 12 semanas: os benefícios dominaram (86% de sentimento positivo), as preocupações éticas impulsionaram 62% do sentimento negativo, e a integração com andaimento levou os estudantes do ceticismo para uma orientação 72% positiva.
 - **A GenAI pode auxiliar um fluxo de trabalho e enfraquecer a autoconfiança criativa.** Em um experimento de design arquitetônico com 36 estudantes, um fluxo com DALL-E 3 igualou a busca de precedentes em desempenho avaliado e carga cognitiva, mas a [[self-efficacy|autoeficácia]] criativa geral caiu (DiD = −0,543) enquanto a confiança específica da tarefa se manteve ([[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao et al., 2026]]).
 - **A crítica de IA pode ser vinculada ao artefato, e não ao prompt.** [[critsly-design-education-ai-critique-2026|Kadir (2026)]] encaminha o feedback de ateliê por um quadro compartilhado de desenhos, notas e alfinetes e cinco atividades delimitadas; o estudo relata prontidão simulada (78% das 109 marcações em Analisar ou acima), e não [[learning-gains|ganhos de aprendizagem]].

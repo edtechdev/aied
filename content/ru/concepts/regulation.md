@@ -9,10 +9,14 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/regulation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -23,6 +27,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [educational-policy-ai, governance, ethics, privacy, pedagogical-safety, academic-integrity, equity-in-ai-education, higher-ed, k-12, ai-literacy, trust-calibration, legal-issues-and-risks]
 connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed-computing, ai-lifelong-learning-policy, ai-ethics-education-public-discourse, ai-uk-higher-education-policy-2026, oecd-digital-education-outlook-2026, genai-declaration-frameworks-higher-education, genai-assessment-governance, league-ethical-governance-student-data-2026, student-regulatory-awareness-genai, dot-framework-survey-2026, raza-farooq-aied-review-2020-2025, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, watson-rainie-ai-challenge-faculty-survey-2026, edtech-privacy-deferral-2026, wong-sun-agentic-ai-assessment-governance-2026, chan-ai-policy-gap-2026]
+updated: "2026-11-29T13:55:17-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -50,6 +55,7 @@ connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed
 - **Этика как регулирование:** рамки [[ethics|этика]] всё чаще выполняют регуляторные функции — [[ai-ethics-education-public-discourse|публичный дискурс об этике ИИ]] формирует ожидания политики, а [[league-ethical-governance-student-data-2026|этичное управление данными студентов]] показывает, как принципы этики затвердевают в обязательные правила.
 - **Закон о равенстве и разумных приспособлениях:** чрезмерно широкие правила ИИ могут вступать в конфликт с установленными законом обязанностями. [[wright-transcription-not-generation-2026|Wright (2026)]] утверждает, что запреты, не допускающие «[[generative-ai|генеративный ИИ]]» без различения генерации содержания и преобразования формата, захватывают инструменты транскрипции ИИ и могут затрагивать обязанность разумных приспособлений по Закону Великобритании о равенстве 2010 года, Закону США «Об американцах с инвалидностью» и Закону Австралии о борьбе с дискриминацией инвалидов 1992 года, — что делает составление запрета регуляторным вопросом, а не только вопросом академической добросовестности (см. [[legal-issues-and-risks|правовые вопросы и риски]]). [[li-genai-assessment-language-equity-2026|Li (2026)]] распространяет тот же конфликт на языковую принадлежность: правила оценивания, не разделяющие законную языковую поддержку и содержательную подмену, налагают перекошенные по когорте издержки соблюдения на студентов, для которых английский — дополнительный язык, а рамочная система, предназначенная для исправления этого, защищается через рассуждение о косвенной дискриминации плюс ожидание административного права о том, что лицо, принимающее решение, должно уметь изложить применённое правило, использованные доказательства и то, почему исход был пропорционален, — стандарт, который оспаривание по пересмотру применяет к административному решению.
 - **Соблюдение и подотчётность:** исследования [[student-regulatory-awareness-genai|регуляторной осведомлённости студентов]] рассматривают, знают ли и соблюдают ли учащиеся на самом деле правила ИИ, а [[dot-framework-survey-2026|рамки принятия технологий]] исследуют, как регуляторные и этические соображения влияют на решения о внедрении.
+- **Регулирование оценивания:** Ofqual (2024) считает, что система ИИ, единолично проверяющая студенческие работы, не соответствует его нормативным требованиям, а Закон ЕС об ИИ относит системы, оценивающие результаты обучения, к высокорисковым ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Kainth читает оба случая как задание теста на прозрачность — прозрачность для экспертов-предметников, конструктно релевантные признаки, воспроизводимость и специфицируемые данные обучения, — который проходят классификаторы, работающие по отдельным вопросам, и не проходят генеративные оценивающие модели с промптами.
 
 ## Пробел в управлении
 

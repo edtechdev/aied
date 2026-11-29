@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: Yazma
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -12,10 +12,14 @@ level: [higher ed]
 connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]
 confidence: high
 translation_of: concepts/writing-education
-source_updated: "2026-11-17T18:50:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -48,7 +52,8 @@ Yazma yalnızca bir çıktı değil, bilişsel, sosyal ve retorik bir süreçtir
 
 ### YZ, yazma eğitiminde araştırmada nasıl görünür
 
-- **Otomatik deneme puanlaması:** [[automated-essay-scoring|otomatik kompozisyon puanlama]] sistemleri, [[choi-anchor-aes-prompting-2025|çıpa temelli AES]] ve [[aiawe-automated-writing-evaluation|AIAWE]] gibi, öğrenci yazılarını ölçekte değerlendirir ve [[assessment-validity|yapı geçerliliği]] ile yazmanın ölçülebilir özelliklere indirgenmesi sorularını gündeme getirir. İspanyolca kısa argümantif yazmalarda (yaklaşık 150–200 sözcük), YZ puanlama uyumu rubrik boyutuna göre keskin biçimde değişir ([[human-in-the-loop-ai-scoring-national-assessment-2026|Curi ve ark., 2026]]): yapı ve kayıt odaklı maddeler — giriş, sonuç, kayıt, isimsel uyum, özne–yüklem uyumu — 2025 baskısında insan değerlendiricileriyle orta düzeyde şans düzeltmeli uyuma ulaşırken, mikro düzeydeki dilbilgisel maddeler (söz dağarcığı, sözdizimi, noktalama, bağlaçlar, argümantasyon) adil ile zayıf aralığında kaldı. Bu durum, LLM desteğinin en savunulabilir olduğu yerin makro düzeydeki söylem özellikleri olduğunu ve düşük düzeydeki dil kurallarının deterministik araçları veya [[human-in-the-loop-ai|insan gözden geçirmesini]] koruması gerektiğini öne sürüyor.
+- **Otomatik deneme puanlaması:** [[automated-essay-scoring|otomatik kompozisyon puanlama]] sistemleri, [[choi-anchor-aes-prompting-2025|çıpa temelli AES]] ve [[aiawe-automated-writing-evaluation|AIAWE]] gibi, öğrenci yazılarını ölçekte değerlendirir ve [[assessment-validity|yapı geçerliliği]] ile yazmanın ölçülebilir özelliklere indirgenmesi sorularını gündeme getirir. İspanyolca kısa argümantif yazmalarda (yaklaşık 150–200 sözcük), YZ puanlama uyumu [[rubrics|rubrik]] boyutuna göre keskin biçimde değişir ([[human-in-the-loop-ai-scoring-national-assessment-2026|Curi ve ark., 2026]]): yapı ve kayıt odaklı maddeler — giriş, sonuç, kayıt, isimsel uyum, özne–yüklem uyumu — 2025 baskısında insan değerlendiricileriyle orta düzeyde şans düzeltmeli uyuma ulaşırken, mikro düzeydeki dilbilgisel maddeler (söz dağarcığı, sözdizimi, noktalama, bağlaçlar, argümantasyon) adil ile zayıf aralığında kaldı. Bu durum, LLM desteğinin en savunulabilir olduğu yerin makro düzeydeki söylem özellikleri olduğunu ve düşük düzeydeki dil kurallarının deterministik araçları veya [[human-in-the-loop-ai|insan gözden geçirmesini]] koruması gerektiğini öne sürüyor.
+- **Nitelik bağımlı bir eğilim.** Hazır GPT ve Llama puanlayıcıları insan değerlendiricilerle zayıf uyum gösterdi (QWK 0,17–0,28; iki insan arasında 0,72), kısa ve az gelişmiş denemeleri fazla puanlayıp daha uzun ve güçlü olanları küçük yüzeysel hatalar için eksik puanladı ([[llms-do-not-grade-essays-like-humans-2026|Mathew ve ark. (2026)]]).
 
 - **Nitelik bağımlı bir eğilim.** Hazır GPT ve Llama puanlayıcıları insan değerlendiricilerle zayıf uyum gösterdi (QWK 0,17–0,28; iki insan arasında 0,72), kısa ve az gelişmiş denemeleri fazla puanlayıp daha uzun ve güçlü olanları küçük yüzeysel hatalar için eksik puanladı ([[llms-do-not-grade-essays-like-humans-2026|Mathew ve ark. (2026)]]).
 
@@ -108,11 +113,15 @@ Yazmanın tek bir doğru cevabı olmadığı için, YZ yazma araçları cevabı 
 
 - **Taslağın yarattığı düzenleme aşamasına bütçe ayırın.** 28 öğrencilik bir birinci yıl kompozisyonu projesinde ikinci öğrenci grubunun temel keşfi, model metnin yazarın sesini soyup yardığıydı — bir öğrenci bunu "tatsız bir blok ya da metin listesi" olarak adlandırdı — ve birkaçı YZ kullanımının ödevin alacağı süreyi azaltmaktan çok artırabileceğini belirtti ([[dumin-ai-research-projects-first-year-writing-2026|Dumin, 2026]]). Bu uzlaştırma aşamasını adlandırmak ve puanlamak, öğrencilerin gerçekte güçlük çektiği kısmı öğretir.
 
+Öğrencilerin gerçekte çizdiği sınır, bir politikanınkinden daha incedir. Bir GAIT destekli denemeye izin verip diğerlerini yasaklayan birinci yıl edebiyat çözümlemesi dersinde [[lewin-appreciation-struggle-academic-writing-2026|Lewin ve Farraj (2026)]], 18 İngilizce bölümü öğrencisiyle dönemin öncesinde ve sonrasında görüşmüştür. Öğrenciler araçları hem mentor hem koltuk değneği olarak çerçevelemiş ve yalnızca mikro görevlerle sınırlı, gözden geçirilebilir kullanımı kabul etmiştir. Yorumlayıcı iddia kurmayı, gerekçelendirilmiş çözümlemeyi ve yazar sesini "devredilemez" olarak tanımlamışlardır. İzin verilen denemede yüzeysel cila iyileşmiş, ancak üç makalenin tamamında öğretim elemanı geri bildirimi tez özgüllüğüne, kanıt seçimine ve gerekçelendirmeye dönmeye devam etmiştir — öğrencilerin devretmeyi reddettiği iş. Onların anlatılarında zorlanma, yazar olmanın önünde bir engel değil, kurucu bir parçasıydı.
+
 - **Yalnızca aracı değil süreci öğretin.** YZ destekli çok kipli yazma etrafında planlama, tür çözümlemesi ve revizyonu kuran beş haftalık bir süreç–tür ünitesi, 32 öğrencili yedinci sınıf yarı deneyinde üç sonucun tamamını yükseltti (bilgilendirici metin r = 0,66; çok kipli r = 0,84; YZ destekli yazma r = 0,86) ([[gunay-ozden-process-genre-ai-writing-2026|Günay ve Özden, 2026]]).
 
 Uygulamada bu tasarım rehberliğine ne ölçüde uyulduğunu iki yeni sentez nitelemiştir. 23 deneysel özelleştirme çalışmasının bir derlemesi ([[customizing-ai-writing-pedagogy-systematic-review-2026|Luo, 2026)]]) hedeflerin yazma süreçlerine ve yüksek mertebeli becerilere doğru kaydığını bulsa da, baskın teknik yolun çıktı kalitesini iyileştirmeyi hedefleyen [[prompt-engineering|istek metni mühendisliği]] (23 çalışmanın 13'ü) olarak kaldığını görür; [[learning-theories|öğrenme kuramı]] arayüzle sınırlı kaldığı için sistem "büyük ölçüde kuram agnostik" biçimde davranır — aynı çalışmaların bildirdiği [[cognitive-offloading|aşırı bel bağlamayı]] ve yüzeysel revizyonu açıklamaya yardımcı olan bir uyumsuzluk. Onun yeniden çerçevelemesi, özelleştirmeyi bir ifade tarzı değil, mimari olarak ele almaktır: aşamaları sıraya koymak, cevapları esirgemek ve revizyon döngüleri inşa etmek. 53 Suudi EFL lisans öğrencisiyle 11 hafta boyunca test edilen yapılandırılmış beş parçalı bir iş akışı ([[human-ai-collaboration-academic-writing-2026|Alshehri ve ark., 2026)]]), alternatifi uygulamada gösterir — öğrenciler sorunları çerçeveler ve istek metinleri tasarlar, taslak çıkarır, revize eder, iddia ve atıfları akademik veri tabanlarına karşı doğrular ve neyi neden kabul veya reddettiklerini günlüğe kaydederek kendi bel bağlamalarını düzenler. Yazma yeterliliği ve dijital [[critical-thinking|eleştirel düşünme]] o koşulda birlikte yükseldi (sınama sonrası 15,23'e karşı 11,91 ve 89,84'e karşı 56,18), oysa YZ'siz denetim neredeyse hiç kımıldamadı; ancak tek merkezli ve kısmen [[self-report-measures|öz bildirimli]] sonuç, yerleşik bir etki değil, ön nitelikte bir üst sınırdır.
 
 İkinci dilde üretici YZ geri bildirimi üzerine 51 çalışmanın taranması, yazma kalitesi ölçümlerinin modelden istenen geri bildirimle çoğu zaman ilişkisiz olduğunu ve YZ'yi öğretmen geri bildirimiyle eşleştirmenin tek başına her bir kaynaktan daha iyi sonuç verdiğini buldu ([[genai-l2-written-feedback-scoping-review-2026|Crosthwaite ve Sun (2026)]]). Bu çalışmalar ezici biçimde İngilizcedir; 51 çalışmanın 46'sı İngilizcedir ve öğrenenlerin ana dillerinde Çince ile Arapça baskındır.
+
+Revize edilmiş bir taslak, desteksiz yazmanın kanıtı değildir. [[almashour-algorithmic-fluency-illusion-l2-writing-2026|Almashour ve ark. (2026)]], YZ desteğiyle 108 ikinci dil taslağını 20 puanlık bir rubrikte 3,36 puan artırmış, ancak revizyon sonrası güven, 7–14 gün sonra YZ olmadan üretilen yazıyla yalnızca ,46 düzeyinde ilişkiliydi.
 
 Bu "besteler değil, koçluk eder" duruşu, "[[coach-not-crutch-ai-writing|koltuk değneği yerine koç]]" sınırının yazma alanındaki ifadesidir: öğrenmeyi üreten bilişsel etkinliği (planlama, taslak çıkarma, değerlendirme, revizyon) tanımlayın ve onu öğrenenden almadan YZ'yi onu destekleyecek biçimde tasarlayın.
 

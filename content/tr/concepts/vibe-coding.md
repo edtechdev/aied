@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-24T16:52:31-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -59,9 +63,13 @@ Karşılaştırmalı bir sesli düşünme çalışması, 15 aday öğretmenle, 1
 - **Aday öğretmenler, pedagojik ilkeler üzerinden çerçeveleme yaptı.** Projeleri daha sık yeni bir şey inşa etmekteydi; 15 vakanın 9’unda güçlendirme, 1’inde dönüşüm görüldü.
 - **Uzmanlar, istek metinlerini daha karmaşık yazmak yerine yapısal olarak çalıştı.** Dar yetenek sondajları yürüttüler, modele açıklayıcı sorular sordular, yapıtı sınanabilir modüllere ayırdılar ve denetimleri otomatikleştirdiler.
 
+- **Öğretmenin ürettiği yapıtlar, onun için bir araç olmanın ötesinde müfredatın kendisi olabilir.** Bir konum yazısı, felsefe, hukuk, fizik ve matematik için YZ ile inşa edilmiş beş [[open-source|açık kaynak]] tarayıcı yapıtını belgeler ve anlamayı kanıtlayan şeyin tek başına manipülasyon değil, öngörü ile açıklamanın birlikteliği olduğunu savunur ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]]).
+
 Bu iş akışları, bir grubun beceri eksikliğinden değil, her grubun farklı bir bilgi tabanı getirmesinden dolayı ayrıştı. Bu nedenle öğretmen yetiştirme, yalnızca istem becerisini eğitmek yerine pedagojik, bağlamsal ve teknik uzmanlığı bütünleştirmelidir.
 
 **Yazarlık yalnızca bir erişim hikâyesi değil, bir değerlendirme hamlesidir.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] bunun sonucunu çizer: yapıtlar artık ortaya çıkarmak istendiği düşüncünün kanıtı değilse, değerlendirme süreci yakalamalıdır ve süreç kanıtı, sınırlı personelin sağlayamayacağı uzun bir gözlem gerektirir. Bir öğretmenin geliştirdiği araç, satın alınmış bir ürünün taşımayacağı pedagojik kararları, iskelelemeyi ve teşviki taşıyabilir; bu da tasarım yargısını, öğrenmeyi yargılayan öğretmene geri verir.
+
+Sekiz ilkokul öğretmeni için müdahale araç değil, altı aylık bir uygulama topluluğuydu: önce katılan beş kurucu üye ve akran davetiyle katılan üç ek üye. Yazarların betimlediği değişim teknik değil kimlikseldir — küratörden yaratıcıya — ve görünür ilerleme ağır yeniden çalışmayı gizlemiştir; bir öğretmen uygulamasını hiç değişmemiş görünürken 100’den fazla kez düzeltmiştir ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## Tasarım homojenleşmesi: çeşitlilik olmadan erişim
 

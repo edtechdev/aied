@@ -8,12 +8,16 @@ confidence: medium
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [ai-elementary-language-education-review-2026, guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, age-tiered-ai-literacy-guidebooks-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, human-ai-complementarity-social-emotional-learning-2026]
 created: "2026-11-28T19:35:00-05:00"
-updated: "2026-11-28T19:35:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 translation_of: concepts/primary-education
-source_updated: "2026-11-22T14:15:40-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
@@ -114,6 +118,7 @@ ai_assist:
 - **Решайте, где живут данные, прежде чем выбирать модель.** Размещённая в школе малая [[llm|языковая модель]] на 1–13 млрд параметров, доступная только в школьной сети с запретом исходящего трафика, обменивает глубину рассуждения на архитектурную приватность. Проверка в том, могут ли руководители объяснить и контролировать, что происходит с данными детей ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar и Iqbal, 2026]]).
 
 - **Считайте навыки, а не доступ, рычагом [[equity-in-ai-education|справедливости]].** Среди 4 497 шестиклассников в Нидерландах именно цифровая грамотность, а не интенсивность использования ИИ, опосредовала связь между происхождением и [[learning-gains|успеваемостью]] ([[ai-divide-ses-personality-primary-education-2026|Wang и др., 2026]]).
+- Восемь учителей начальной школы в Южной Корее с незначительным опытом в информатике встречались раз в две недели в течение шести месяцев и перешли от выбора инструментов к созданию собственных генераторов тестов, приложений для сбора данных и собеседников для разговорной практики ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Разовое обучение технологиям они описывали как то, к чему потом не возвращались, и приписывали перемены небольшим успешным пробам и постоянному месту, куда можно принести незавершённую работу.
 
 ## Связи
 

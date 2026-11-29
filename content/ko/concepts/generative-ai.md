@@ -1,17 +1,21 @@
 ---
 title: 생성형 AI
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 technology: [intelligent-tutoring, llm, prompt-engineering, rag]
 ethics: [hallucination-risk]
 confidence: high
 translation_of: concepts/generative-ai
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -41,8 +45,8 @@ connected_articles: [genai-learning-motivation-meta-analysis-2026, typology-gene
 - **수업 설계 초안은 플랫폼과 언어에 의존한다.** AI 생성 과학 수업 계획에 대한 전문가 [[ai-ed-evaluation|AI 평가]]는 콘텐츠 품질이 균일하지도 중립적이지도 않음을 보여줍니다. [[karaismailoglu-ai-lesson-plans-science-experts-2026|Karaismailoglu, Surmeli와 Yildirim (2026)]]은 열한 명의 [[science-education|과학 교육]] 전문가가 6학년 공학 설계 기반 학습(EBDL) 국면에 대해 ChatGPT-4와 교육 중심 도구(Teacher's Buddy)를 여덟 가지 품질 기준으로 채점하게 했습니다. 교육 중심 플랫폼이 모든 기준에서 범용 도구를 앞섰으나, 11명 중 7명의 전문가는 여전히 계획을 "수정하여 적용 가능" 정도로만 평가했습니다. 두 플랫폼은 터키 메르신 현지화를 요청받았을 때도 영어 프롬프트에서 교수법적으로 더 풍부한 출력을 냈습니다. 이는 프롬프트 언어가 교수의 질을 형성하는 [[digital-divide|디지털 형평성]] 문제입니다.
 - **튜터링과 대화:** [[intelligent-tutoring|AI 튜터링 시스템]]은 대화형 교수에 생성형 AI를 사용합니다. [[socratic-method|소크라테스식 대화]]와 [[golrang-propact-pair-programming-2026|협력적 튜터링]]은 [[pedagogy|교수법적]] 상호작용을 위해 생성 역량을 활용합니다.
 - **모의 환자와 사례 일관성.** MeduAI-SP 플랫폼의 학생-AI 메시지 4,815건에 대한 다중 전문가 주석 코퍼스([[ai-standardized-patient-scaffolding-medical-2026|Yang et al., 2026]])는 LLM 생성 표준화 환자 응답의 약 0.68%에만 명확한 충실도 문제가 있었고, 점진적 공개는 환자 메시지의 약 99.3%에서 임상적으로 적절하다고 평가되었음을 발견했습니다. 이는 생성형 AI 모의 환자가 구조화된 YAML 스크립팅(qwen-max) 아래 사례 일관성과 조사 의존적·조기 비공개 회피를 유지할 수 있어, 개연성 시연만이 아니라 결과 연구를 위한 충분히 안정된 환경이 될 수 있다는 주장을 뒷받침합니다. 이 시스템은 학습 중 진단과 [[summative-assessment|총괄]] 점수를 의도적으로 제공하지 않았습니다.
-- **평가:** [[automated-essay-scoring|에세이 채점]], [[automated-assessment|자동 채점]], [[formative-assessment|형성평가]]이 점점 더 생성 모델에 의존합니다. [[benchmark|벤치마크]]는 개방형 작업에 대한 이 전환을 뒷받침합니다. [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko와 Drlik (2025)]]는 맥락 민감 GenAI 모델(GPTo1은 인간 채점자와 거의 완벽한 일치에 이름)이 학생의 개방형 응답 채점에서 이전의 문장 임베딩 접근을 크게 앞질렀음을 발견했습니다. 문장 임베딩은 경직된 참조 정합에 의존해 타당하지만 다르게 서술된 답을 오분류했습니다. [[olvet-genai-scoring-open-ended-medical-2026|Olvet et al. (2026)]]은 이를 임상 전 단계 [[medical-education|의학]] 교육으로 확장하여, GPT-4가 개방형 문항의 채점에서 교수와 상당~거의 완벽한 평가자 간 일치(가중 카파 최대 0.94)에 이른 것은 인간이 세 차례에 걸쳐 루브릭을 반복 정제하고 불일치를 조정하기 위해 계속 참여한 이후뿐이었으며, 가장 합성적이고 전체적 루브릭 문항은 중간 수준(κw = 0.54)에 머물렀음을 보였습니다. 이는 생성형 평가의 신뢰도가 원시 모델만큼이나 인간의 루브릭 공학과 오류 양상 분석에 의해 형성된다는 증거입니다. 그러나 같은 유창함이 모든 문항 유형에 일반화되지는 않습니다. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]]은 ChatGPT-5가 약학 시험의 객관식 문항에서는 인간 교수와 일치했으나(CCC 0.935~1.000) 단답형(≈0)이나 에세이(0.341~0.854) 문항에서는 그렇지 않았고, 구조화된 루브릭이 격차를 믿을 만하게 좁히지 못했음을 발견했습니다.
-- **위험:** [[hallucination-risk|환각]], [[cognitive-offloading|과잁 의존]], [[cognitive-offloading|인지 부하 외주화]], 그리고 [[academic-integrity|학문적 진실성]] 문제가 생성형 AI의 유창함과 [[accessibility|접근성]]에서 특유하게 발생합니다.
+- **평가:** [[automated-essay-scoring|에세이 채점]], [[automated-assessment|자동 채점]], [[formative-assessment|형성평가]]이 점점 더 생성 모델에 의존합니다. [[benchmark|벤치마크]]는 개방형 작업에 대한 이 전환을 뒷받침합니다. [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko와 Drlik (2025)]]는 맥락 민감 GenAI 모델(GPTo1은 인간 채점자와 거의 완벽한 일치에 이름)이 학생의 개방형 응답 채점에서 이전의 문장 임베딩 접근을 크게 앞질렀음을 발견했습니다. 문장 임베딩은 경직된 참조 정합에 의존해 타당하지만 다르게 서술된 답을 오분류했습니다. [[olvet-genai-scoring-open-ended-medical-2026|Olvet et al. (2026)]]은 이를 임상 전 단계 [[medical-education|의학]] 교육으로 확장하여, GPT-4가 개방형 문항의 채점에서 교수와 상당~거의 완벽한 평가자 간 일치(가중 카파 최대 0.94)에 이른 것은 인간이 세 차례에 걸쳐 [[rubrics|루브릭]]을 반복 정제하고 불일치를 조정하기 위해 계속 참여한 이후뿐이었으며, 가장 합성적이고 전체적 루브릭 문항은 중간 수준(κw = 0.54)에 머물렀음을 보였습니다. 이는 생성형 평가의 신뢰도가 원시 모델만큼이나 인간의 루브릭 공학과 오류 양상 분석에 의해 형성된다는 증거입니다. 그러나 같은 유창함이 모든 문항 유형에 일반화되지는 않습니다. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]]은 ChatGPT-5가 약학 시험의 객관식 문항에서는 인간 교수와 일치했으나(CCC 0.935~1.000) 단답형(≈0)이나 에세이(0.341~0.854) 문항에서는 그렇지 않았고, 구조화된 루브릭이 격차를 믿을 만하게 좁히지 못했음을 발견했습니다.
+- **위험:** [[hallucination-risk|환각]], [[cognitive-offloading|과잉 의존]], [[cognitive-offloading|인지 부하 외주화]], 그리고 [[academic-integrity|학문적 진실성]] 문제가 생성형 AI의 유창함과 [[accessibility|접근성]]에서 특유하게 발생합니다.
 
 - **출력 품질을 넘어서는 학습 안전 문제.** [[ssail-safe-sound-ai-learning-2026|Rahimi (2026)]]는 생성형 AI가 학습자가 해야 할 인지 작업을 수행하면서도 그 작업의 질을 높일 수 있으므로, 안전은 정확성·편향·프라이버시가 아니라 인간 발달 궤적(역량을 보호하는 Learning Safety와 그 발달을 뒷받침하는 Learning Soundness)에 비추어 판단해야 한다고 주장합니다.
 - **효과성 주장은 수행을 측정할 뿐 학습을 측정하지 않는다.** 이 분야의 가장 큰 추정치 — ChatGPT와 유사 도구에 대해 *g* = 0.7을 보고한 69개 연구의 [[meta-analysis-systematic-review|메타분석]] — 은 지연된 무보조 유지가 아니라 즉각적 과제 성공을 합산하므로, 생성형 AI가 [[learning-gains|학습]]을 만들어낸다는 증거가 아닙니다([[genai-performance-vs-learning|Yan et al., 2025]]).

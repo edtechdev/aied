@@ -1,7 +1,7 @@
 ---
 title: 动机
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-18T03:15:00-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/motivation
-source_updated: "2026-11-16T09:20:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -78,6 +82,8 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 一个效用价值干预并非一致有益：一个有脚手架的版本在职前教师的知识整合上未产生总体增益，且*损害了*入门时感知效用价值高的学习者，这是一种主张把动机支持与学习者起点相匹配的能力–处理交互（[[utility-value-intervention-teach-responsibly-genai-2026|Boos、Eder 与 Lachner（2026）]]）。
 **一条反馈信息经由其[[technology-acceptance-model|被感知的有用性]]（而非学习者的性情）改变兴趣。****[[jansen-argumentative-writing-feedback-receptivity-2026|Jansen 等（2026）]]**在 1,507 名中学生完成一篇论辩文本初稿后，给他们一条标准化的[[ai-feedback-quality|自动反馈]]信息：总体接受度是唯一与情境兴趣变化相关的接受度维度（观测量表上约 0.11 分，大致为第 54 对第 46 百分位），而该效应被感知到的有用性完全中介（间接 β = 0.09，95% CI [0.06, 0.13]），且未留下显著的直接路径（β = 0.06，95% CI [−0.07, 0.16]），因此改变兴趣的是信息被感到的价值，而非学习者对反馈的总体立场。
 
+[[motivational-gain-trumping-cognitive-offloading-2026|Wang、Guo 与 Gong，2026]]把这一循环的两侧放在一起权衡，发现两者近乎相当：当 AI 使用提升了学生的学习动机时，[[critical-thinking|批判性思维]]随之改善；当它成为思考的替代品时，批判性思维下降的幅度也大致相当。这使动机增益成为一项真实的好处——依赖可以将其抵消——而不是一个对过度依赖可以宽心的理由。
+
 **教师动机与坚持性**考察教育者中的动机。**[[framing-5-percent-problem-teachers-persistence|框定百分之五问题]]**研究教师对 AI 工具的坚持性，而**[[teacher-education-ai-literacy-sdt-2026|Chiu 等]]**发现，支持需要的[[educational-development|专业发展]]培养专业学习共同体中持续的行为参与。
 
 - **未来教师的跨文化动机：** **[[motivation-shape-future-education-ai-switzerland-china|Martínez-Moreno 等（2026）]]**以瑞士与中国的 416 名师范生检验了 (D)FIT-Choice 量表，发现瑞士教师报告更强的社会效用与内在动机，而中国教师表现出更高的被感知数字胜任力与整合 AI 的热情 —— 凸显文化与系统因素如何塑造用 AI 塑造教育未来的动机。
@@ -93,6 +99,8 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 **动机调节是这一文献中最薄的构念。** 在 39 项研究中，[[pan-generative-ai-student-motivation-sdt-review-2026|Pan、Abuhassna 与 Jiang（2026）]]发现自主性动机只在 2 项研究中被测量，认同调节与控制性动机各 1 项，而测量基本心理需要的有 17 项、测量投入的有 10 项。作者把这一缺口称为该综述的核心问题，因为调节问的是学生为何有动机，而需要满足只问环境是否支持了他们。
 
 ## 与相关概念的关联
+
+**位于动机与行动之间的两个信念。** [[mindset|思维模式]]研究追问的是，学生把困难读作关于策略的信息，还是关于自己的信息；AI 时代的证据在这里是混杂的，一项调查发现成长型思维缓冲了职业威胁，另一项则完全没有发现调节作用。[[theory-of-planned-behavior|计划行为理论]]补上了动机研究常跳过的一步：学生可以想要那个结果却仍不行动，因为意图还取决于同伴的期望，以及行动是否显得可行。
 
 动机是[[self-determination-theory|自我决定理论]]的母构念，后者规定了维持内在动机的心理需要（自主、胜任、关联）。它连接到[[student-experience|学生体验]]作为受激励参与的体验层，连接到[[student-engagement|学生参与]]作为其可测维度，并连接到[[affective-computing|情感计算]]作为塑造动机的情绪机制。动机也连接到[[cognitive-offloading|过度依赖]]（AI 减少[[desirable-difficulties|生产性奋斗]]）、[[self-regulated-learning|自我调节学习]]（受激励的学习者自我调节），以及[[teacher-role|教师角色]]（动机既适用于教育者，也适用于学生）。
 

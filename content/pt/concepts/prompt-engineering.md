@@ -1,7 +1,7 @@
 ---
 title: Engenharia de prompts
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T13:40:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,10 +12,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-28T13:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -84,8 +88,8 @@ A engenharia de prompts é central para o uso eficaz de [[generative-ai|IA gener
 - **O prompting como desenho de avaliação.** [[ecd-prompts-automated-essay-scoring-2026|Xiong et al. (2026)]] mapeiam os modelos de estudante, de evidência e de tarefa do Desenho Centrado em Evidências sobre as partes de um prompt de pontuação, derivando cinco princípios — intencionalidade, rastreabilidade, responsabilização, iteração e equidade; seus prompts construídos por ECD pontuaram redações narrativas com mais precisão que as linhas de base zero-shot, few-shot e cadeia de pensamento.
 
 - **A identidade do modelo, e não a redação do prompt, dirige a concordância de codificação LLM–humano.** Na decomposição controlada de [[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith et al. (2026)]], o tipo de prompt foi não significativo (F = 1,77, p = 0,136, η² parcial = ,03), enquanto o fator modelo carregou η² parcial = ,19. Acrescentar definições ou instruções detalhadas prejudicou a detecção de listagem mesmo enquanto reduzia erros em julgamentos de definição correta, e o preço não acompanhou a qualidade: o Gemini 2.5 Pro custou \$178,13 e ainda assim ficou abaixo do GPT-4.1 Full, a \$56,77.
-
 - **Injete o nome da teoria, não seus textos completos.** [[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] mostram que o prompting com teoria nomeada superou os artigos fornecidos em utilidade (4,40 vs. 3,20) e concretude (3,80 vs. 2,40), enquanto os textos completos venceram apenas no alinhamento teórico (4,60 vs. 3,60).
+- Quatro exemplares validados elevaram a compilabilidade dos distratores de Parsons gerados de 0,5787 para 0,6417, um ganho relativo de 10,91%, enquanto a divergência cresceu para distratores baseados em lógica (de 30,4% para 34,2%), mas não para os baseados em método (de 22,1% para 21,3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 ## Conexões com conceitos mais amplos
 

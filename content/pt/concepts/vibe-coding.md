@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy, vibe-coding-center, agentic-builds, vibe-coded-classroom-examples]
 title: "Vibe coding"
 created: "2026-09-08T01:30:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [agentic-ai, ai-literacy, computational-thinking, human-ai-collaboration, teacher-role]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 discipline: [cs education, writing education]
 translation_of: concepts/vibe-coding
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -26,6 +30,7 @@ ai_assist:
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
 ---
+
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
 > **Vibe coding** — construir software fazendo prompts iterativamente a um [[llm|grande modelo de linguagem]] e julgando o comportamento resultante, sem ler ou editar diretamente o código-fonte subjacente. Popularizado por Andrej Karpathy em 2025 como o fluxo de trabalho em que se "esquece que o código sequer existe", o vibe coding é a realização nativa de LLM da programação em linguagem natural e do desenvolvimento por usuário final — enquadramentos agora tratados como sinônimos nesta base de conhecimento —, na qual a prosa se torna a interface primária de programação.
@@ -62,9 +67,13 @@ Um estudo comparativo de verbalização em voz alta (think-aloud) pediu a 15 pro
 - **Professores em formação enquadraram o problema por princípios pedagógicos.** Seus projetos construíram algo novo com mais frequência, com ampliação em 9 de 15 casos e transformação em 1.
 - **Os especialistas trabalharam estruturalmente, e não com prompting mais intenso.** Executaram sondagens estreitas de capacidade, fizeram perguntas de esclarecimento ao modelo, decomporam o artefato em módulos testáveis e automatizaram verificações.
 
+- **Artefatos criados por professores podem ser o currículo, não apenas uma ferramenta para ele.** Um artigo de posição documenta cinco artefatos de navegador de [[open-source|código aberto]] construídos com IA para filosofia, direito, física e matemática, e argumenta que predição mais explicação — e não a manipulação isolada — é o que prova a compreensão ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]]).
+
 Esses fluxos de trabalho divergiram porque cada grupo trazia uma base de conhecimento diferente, e não porque um grupo carecia de habilidade. A formação de professores deve, portanto, integrar as especialidades pedagógica, contextual e técnica, em vez de treinar apenas a habilidade de fazer prompts.
 
 **Autoria é um movimento de avaliação, não apenas uma história de acesso.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] extrai a consequência: se os artefatos já não evidenciam o pensamento que deveriam eliciar, a avaliação precisa capturar o processo, e a evidência de processo exige observação prolongada que um quadro de pessoal limitado não consegue fornecer. Uma ferramenta construída pelo professor pode carregar as decisões pedagógicas, o andaimento e o encorajamento que um produto comprado não carregará, o que devolve o julgamento de desenho ao instrutor que está julgando a aprendizagem.
+
+Uma comunidade de prática de seis meses, e não a ferramenta, foi a intervenção para oito professores do ensino fundamental, cinco membros fundadores que entraram primeiro e três membros adicionais que entraram por convite dos pares. A mudança que os autores descrevem é de identidade, e não de técnica — de curador para criador —, e o progresso visível escondia muito retrabalho, com uma professora corrigindo seu aplicativo mais de 100 vezes enquanto ele parecia inalterado ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## Homogeneização do desenho: acesso sem diversidade
 

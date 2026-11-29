@@ -1,7 +1,7 @@
 ---
 title: Motivasyon
 created: "2026-10-14T21:45:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/motivation
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -53,7 +57,7 @@ Motivasyon, eğitim araştırmasında temel bir yapıdır ve eğitimde YZ’nin 
 - **Yansıtmasız kullanım motivasyonu aşındırır — erkeklerde daha fazla.** Düşüncesiz Üretken YZ kullanımı (yanıtları incelenmeden kabul etmek), 487 lisans öğrencisi arasında daha düşük motivasyonu (β = −0,54) ve daha düşük [[self-efficacy|öz yeterlilik]] (β = −0,37) öngördü ve motivasyon etkisi erkek öğrencilerde anlamlı ölçüde daha güçlüyken özyeterlilik etkisi kadın öğrencilerde daha güçlüydü ([[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu, 2026]]).
 - **Hayal kırıklığını azaltmak, motivasyonu sürdürmekle aynı şey değildir.** Üç kollu bir [[rct|RCT]], iskelenmiş bir öğretmen ile sınırsız ChatGPT’nin hayal kırıklığını eşit ölçüde azalttığını (4,09’a karşı 3,21 ve 3,13), ancak yalnızca iskelenmiş öğretmenin içsel motivasyonu yükselttiğini (2,42’ye karşı 2,82, p < ,001); ChatGPT’nin yükseltmediğini bulmuştur (2,64, p = ,076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner ve ark. (2026)]]).
 - **Eşit geri bildirim kalitesi, eşit motivasyonel etki anlamına gelmez.** 312 birinci sınıf yazarıyla üç kollu bir RKÇ, YZ üretimi ve eğitmen geri bildiriminin düzeltilmiş kompozisyonları aynı marjla iyileştirdiğini buldu: d = 0,60 ve 0,59, önceden belirlenmiş ±0,35 SS bandı içinde eşdeğer. Yine de eğitmen geri bildirimi içsel motivasyonu YZ geri bildiriminden daha fazla yükseltti (5,16’ya karşı 4,90, d = 0,31) ve kaynağa algılanan ilişkililik bu farkı aracıladı (dolaylı 0,25, %95 GA [0,12, 0,40]) neredeyse hiç doğrudan etki kalmadan ([[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026|Liu ve ark. (2026)]]). Performans, öz yeterlilikten çok geri bildirim etkileşimi üzerinden işledi; öz yeterliliğin dolaylı yolu anlamlı değildi. Bassner denemesi özerkliği yanıt arzından ayırırken, bu çalışma çıktı kalitesini sabit tutar ve motivasyonel farkı öğrenenin kime yanıt verdiğinde konumlandırır.
-- **Motivasyonu yordayan önceki yeterlilik değil, etkileşim sıklığıdır.** 310 öğrencilik 12 haftalık bir İngilizce öğretimi çalışmasında, kullanım sıklığı motivasyonun tek anlamlı yordayıcısıydı (β = ,46, varyansın %20,4’ü) ve önceki yeterlilik ile kaygı anlamsız çıkarıldı ([[mekheimer-motivation-ethics-trust-efl-2026|Mekheimer ve Fageeh (2026)]]). Yazarlar bunu demokratikleştirici bir etki olarak okur: kazançlar, en güçlü başlayana değil, aracı kullanan herkese gitmiştir.
+- **Motivasyonu yordayan önceki yeterlilik değil, etkileşim sıklığıdır.** 310 öğrencilik 12 haftalık bir İngilizce öğretimi çalışmasında, kullanım sıklığı motivasyonun tek anlamlı yordayıcısıydı (β = ,46, varyansın %20,4’ü) ve önceki yeterlilik ile [[anxiety-and-stress|kaygı]] anlamsız çıkarıldı ([[mekheimer-motivation-ethics-trust-efl-2026|Mekheimer ve Fageeh (2026)]]). Yazarlar bunu demokratikleştirici bir etki olarak okur: kazançlar, en güçlü başlayana değil, aracı kullanan herkese gitmiştir.
 
 Bir okurun neden YZ’ye uzandığı kendisi ölçülebilir bir değişkendir: AIR ölçeği Üretken YZ destekli okuma için dört güdüyü ayırır — Göreve yönelik, Kendini iyi hissetme, Çeviri ve Düşük çaba — ve yalnızca Düşük çaba, yani yorgun ya da ilgisizken YZ kullanmak, biliş ihtiyacıyla negatif ilişkiliydi (r = −,18) ([[air-scale-motivations-ai-reading-2026|Brann, Etgar ve Sidi (2026)]]).
 
@@ -82,7 +86,7 @@ Bir fayda-değeri müdahalesi tek biçimli olarak yararlı değildir: iskelenmi�
 
 **Çaba paradoksu ve yardımın kısır döngüsü.** [[zohar-bloom-inzlicht-against-frictionless-ai-2026|Zohar, Bloom ve Inzlicht (2026)]], motivasyonun YZ tarafından basitçe yardım edilmediğini ya da engellenmediğini, yeniden dağıtıldığını savunuyor: insanlar genellikle en az dirençli yolu seçer, ama aynı zamanda çaba ararlar — çaba paradoksu — çünkü çaba eylemlerin önemli olduğunu işaret eder ve ürüne değil sürece bağlı ödül, çabalamaya ve ısrarcı olmaya eğilimi artırır. İki iddia izler. Birincisi, çaba–anlam ilişkisi ters bir U’dur, öyleyse motivasyonel hedef ılımlı sürtünmedir ve sürtünmesiz YZ’nin riski çok azına aşırı gitmektir. İkincisi, kısır bir döngü: YZ bir alanda çabanın yerini aldıkça, orada çabanın motivasyonel faydaları aşınır, bu kullanıcıları YZ’ye daha bağımlı kılar, bu da motivasyonu daha fazla aşındırır. Ayrıca takviyeyi ikameden gelişim aşamasına göre ayırırlar — önceki aşamalardaki öğrenenler, ısrarcılığı inşa eden deneyimleri baypas etme riski altındayken, yerleşik becerilere sahip olanlar YZ’yi zaman kazanmak için kullanabilir ([[desirable-difficulties|i̇stenen zorluklar]], [[self-efficacy|öz yeterlilik]]).
 
-[[motivational-gain-trumping-cognitive-offloading-2026|Wang, Guo ve Gong, 2026]] o döngünün iki yanını birlikte tartar ve neredeyse dengeli bulur: YZ kullanımı öğrencilerin öğrenme motivasyonunu yükselttiğinde eleştirel düşünme iyileşir; YZ düşüncenin yerine geçtiğinde ise eleştirel düşünme yaklaşık aynı ölçüde düşer. Bu, motivasyonel kazancı, bağımlılığın iptal edebileceği gerçek bir yarar yapar; aşırı bağımlılık konusunda rahat olmak için bir neden değildir.
+[[motivational-gain-trumping-cognitive-offloading-2026|Wang, Guo ve Gong, 2026]] o döngünün iki yanını birlikte tartar ve neredeyse dengeli bulur: YZ kullanımı öğrencilerin öğrenme motivasyonunu yükselttiğinde [[critical-thinking|eleştirel düşünme]] iyileşir; YZ düşüncenin yerine geçtiğinde ise eleştirel düşünme yaklaşık aynı ölçüde düşer. Bu, motivasyonel kazancı, bağımlılığın iptal edebileceği gerçek bir yarar yapar; aşırı bağımlılık konusunda rahat olmak için bir neden değildir.
 
 **Literatür motivasyonu, onun bir teorisi olmadan ölçer.** 2003’ten 2025’e 156 çalışmanın [[meta-analysis-systematic-review|kapsam incelemesi]], 133’ünün (%85,3) hiçbir özgül motivasyonel teori tarafından yönlendirilmediğini, en yaygın değişkenin genelleştirilmiş akademik motivasyon olduğunu (n = 89) ve 88 çalışmanın (%56,4) tek bir ulusal bağlamdan geldiğini buldu ([[ai-student-motivation-scoping-review-2026|Li ve ark., 2026)]]).
 
@@ -91,6 +95,8 @@ Motivasyon ayrıca teknoloji algısının yukarı akışında işler, yalnızca 
 **Motivasyonel düzenleme bu literatürdeki en ince yapıttır.** 39 çalışma boyunca [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna ve Jiang (2026)]], özerk motivasyonun 2 çalışmada, özdeşleşmiş düzenleme ve kontrollü motivasyonun birer çalışmada ölçüldüğünü, buna karşılık temel psikolojik ihtiyaçların 17 ve etkileşimin 10 çalışmada ölçüldüğünü buldu. Yazarlar bu boşluğu derlemenin merkezi problemi olarak adlandırıyor, çünkü düzenleme bir öğrencinin neden motive olduğunu sorarken ihtiyaç doyumu yalnızca ortamın onları destekleyip desteklemediğini sorar.
 
 ## İlgili kavramlarla bağlantılar
+
+**Motivasyon ile eylem arasında duran iki inanç.** [[mindset|Zihniyet]] araştırması, bir öğrencinin güçlüğü strateji hakkında bir bilgi olarak mı yoksa kendisi hakkında bir bilgi olarak mı okuduğunu sorar; buradaki YZ dönemi kanıtı karışıktır: bir anket gelişim zihniyetinin kariyer tehdidini tamponladığını bulurken bir diğeri hiçbir düzenleyici etki bulmamıştır. [[theory-of-planned-behavior|Planlı davranış teorisi]] ise motivasyon araştırmasının sıkça atladığı adımı ekler: bir öğrenci sonucu isteyip yine de eyleme geçmeyebilir, çünkü niyet aynı zamanda akranların ne beklediğine ve eylemin mümkün hissedilip hissedilmediğine bağlıdır.
 
 Motivasyon, [[self-determination-theory|öz belirleme kuramı]]nin ana yapısıdır; bu teori, içsel motivasyonu sürdüren psikolojik ihtiyaçları (özerklik, yetkinlik, ilişkililik) belirtir. Motive olmuş etkileşimin deneyimsel katmanı olarak [[student-experience|öğrenci deneyimi]], ölçülebilir boyutu olarak [[student-engagement|öğrenci kavraması]] ve motivasyonu şekillendiren duygusal mekanizmalar için [[affective-computing|duygusal hesaplama]] bağlanır. Motivasyon ayrıca [[cognitive-offloading|Aşırı Bağımlılığa]] (YZ’nin [[desirable-difficulties|üretken mücadeleyi]] azaltması), [[self-regulated-learning|öz düzenlemeli öğrenme]] (motive olmuş öğrenenler kendilerini düzenler) ve [[teacher-role|öğretmenlik]] (motivasyon öğrenciler kadar eğitimcilere de uygulanır) bağlanır.
 

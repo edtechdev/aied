@@ -9,12 +9,16 @@ technology: [intelligent-tutoring]
 audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -113,6 +117,8 @@ Nedávna práca rozširuje metaforu orchestrácie na bohatšie konceptualizácie
 Tieto roly spájajú prácu učiteľa s [[distributed-cognition|rozloženým poznávaním]], [[situated-learning|situovaným učením]], [[embodied-learning|stelesneným učením]] a [[critical-pedagogy|kritickou pedagogikou]] a preformulúvajú učiteľa ako dizajnéra a etického sprievodcu AI-[[sociocultural-learning|sprostredkovaného učenia]] a nie iba používateľa.
 
 - **Rozhodnutia podporované AI sa zhlukujú tam, kde sú dostupné behaviorálne dáta.** [[ai-supported-lecturer-decision-making-2026|Köroğlu a spol. (2026)]] preskúmali 27 empirických štúdií (2016 - 2025) a identifikovali osem typov rozhodnutí prednášajúcich, pričom zistili, že podpora AI sa sústreďuje na inštrukčné rozhodnutia a rozhodnutia o [[feedback|spätnej väzbe]] a [[assessment|hodnotení]], kým rozhodnutia o kurikule, učebnom prostredí, emóciách, etike a administratíve boli podporované zriedka. Najčastejším systémom boli dashboardy [[learning-analytics|analytiky učenia]], ktoré spracúvajú textové a logové dáta na behaviorálne ukazovatele výkonu a zapojenia; [[multimodal|multimodálne]] a na interakcii založené dáta, agentické systémy a kognitívne, metakognitívne, [[motivation|motivačné]] a afektívne výsledky boli v preskúmanom korpuse porovnateľne zriedkavé. Praktické čítanie pre inštruktorov je, že rozhodovací priestor, ktorý nástroj AI otvára, je ohraničený dátami, ktoré zobrazuje, takže výber nástroja je aj voľbou toho, ktoré vyučovacie rozhodnutia sú zabezpečené zdrojmi.
+
+Nahradenie odmieta každá oslovená skupina a to, čo sa považuje za delegovateľné, je úzke. Naprieč 20 účastníkmi z radov pedagógov, študentov a rozvojárov bola technológia rámovaná ako pomoc, a nie substitúcia: jediná časť roly, ktorú by účastníci odovzdali, je odovzdávanie informácií, kým úsudok, diagnostika a zodpovednosť boli opísané ako rastúce, a nie zmenšujúce sa ([[krebs-educator-roles-higher-education-interviews-2026|Krebs a spol., 2026]]). Napätie v tomto podaní je vnútorné: tí istí účastníci opísali rolu ako rastúcu a ako ťažšie ohraničiteľnú, čo nesedí ani k príbehu nahradenia, ani k jednoduchému príbehu rozšírenia.
 
 ## Ako by mali inštruktori prispôsobiť svoju vyučovaciu prax AI
 

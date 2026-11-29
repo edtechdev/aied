@@ -1,7 +1,7 @@
 ---
 title: İşbirlikçi Öğrenme
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-11-20T09:14:00-05:00"
+source_updated: "2026-11-24T08:15:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -99,6 +103,7 @@ Süreç madenciliği, YZ sorgusu müzakereyi çeşitli gruplarda üçü gelen ve
 
 İşbirlikçi öğrenme, [[icap-framework|ICAP çerçevesinin]] (Etkileşimli–Yapıcı–Etkin–Pasif) tepesini işgal eder: *etkileşimli* kip — diyalog yoluyla anlamı birlikte inşa etmek, bir pozisyonu savunmak veya ortaklaşa çözmek — Chi’nin taksonomisinde en derin bilgi değişimini üretir. Bu, ICAP’i hem işbirlikçi pedagojiler için bir gerekçe hem de YZ üzerinde bir tasarım kısıtı yapar. Tartışmayı aracılık eden bir YZ ([[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]] veya [[golrang-propact-pair-programming-2026|ProPACT]] gibi), tam olarak *etkileşimli* angajmanı sürdürdüğünde değerlidir; grup adına cevap veren veya bilişsel çatışmanın üzerini kapatan bir YZ, işbirliğini salt *etkin* veya *pasif* bir kipe düşürebilir. ICAP temelli açıklama (bkz. [[icap-cognitive-engagement-llm-agents|işbirlikçi diyalogda etkileşimin genişletilmiş ICAP ölçümü]]) ve kolaylaştırma zamanlaması araştırmaları, etkileşimli söylemin niteliğini ilgi sonucu olarak ele alır ve işbirlikçi öğrenmeyi [[student-engagement|öğrenci kavraması]] ve ICAP hiyerarşisinde temellendirir.([[icap-cognitive-engagement-llm-agents|Do, 2026]])([[llm-facilitation-timing-online-discussions|Tsirmpas, 2026]])
 - **GenAI öğretmen koltuğu yerine moderatör koltuğuna geçebilir.** Chen ve ark. (2026), 64 lisans öğrencisiyle her iki koşulda da bir YZ ajanı ve yapılandırılmış bir platform bulunan, yalnızca düzenleme iskelelemesinin farklılaştığı 16 haftalık bir yarı deney yürüttü: uyarlanabilir bir SSRL ajanı ile statik dijital çalışma sayfaları ([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen ve ark., 2026]]). Uyarlanabilir grup daha yüksek katılım eşitliği ama daha yüksek yoğunluk göstermedi; bu, daha fazla konuşma değil yeniden dağıtımın imzasıdır.
+- **Düzenleme başlatma, stratejik uyarlamayı geride bırakır.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts ve ark. (2026)]], 60 dakikalık bir enerji sorgulaması sırasında 14 öğretmen adayı grubuna istem vermek için benzetilmiş bir üstbilişsel ajan kullandı; 58 istemin ardından gruplar %55’inde düzenlemeyi başlattı, ancak yalnızca %16’sında stratejik olarak uyum sağladı ve ortak bir bakış açısının eksikliğine ilişkin istemler en az kabul gördü, açık bir savunmacılık çekti.
 - **Etkileşimli olmak otomatik olarak daha derin değildir.** 87 lisans öğrencisiyle yürütülen sekiz haftalık yarı deneysel bir çalışmada, GenAI çok etmenli bir sistemle çalışan ikililer en iyi tasarım projelerini üretti (aynı sistemde solo çalışmanın 86,45’ine karşı M = 89,64). Eleştirel düşünme farkındalığı kazanımları ters yönde gitti: en büyük solo (M = 0,41), akran işbirliğinde neredeyse düz (M = 0,06) ve eşli YZ koşulunda hafif negatif (M = -0,04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai ve Zhai (2026)]]). Yapılanma, ne kadar düşünmenin harekete geçtiğini değil hangi türünün harekete geçtiğini değiştirdi.
 
 ## Pratik rehberlik

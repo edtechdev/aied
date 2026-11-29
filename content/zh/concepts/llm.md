@@ -1,7 +1,7 @@
 ---
 title: 大语言模型（LLM）
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 foundations: [ai-literacy]
@@ -10,10 +10,14 @@ assessment: [automated-assessment]
 ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 translation_of: concepts/llm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -49,7 +53,7 @@ connected_articles: [assessing-quality-ai-generated-exams-field-2025, educationa
 LLM 是本知识库中被引用最多的概念（60 多篇文章），因为它们支撑着几乎每一个 AI 教育应用：
 
 - **导学：**[[intelligent-tutoring|AI 导学系统]]把 LLM 用于对话、解释与[[problem-solving|问题解决]]引导。[[llm-training-and-fine-tuning|训练与微调]]把通用 LLM 适配为教育用途。
-- **评估：**[[automated-assessment|评分系统]]、[[automated-essay-scoring|作文评分]]与[[llm-item-difficulty-prediction|题目难度预测]]利用了 LLM 的能力。[[razavi-powers-item-difficulty-llm-2026|Razavi 与 Powers（2026）]]表明 GPT-4o 可以在 Rasch IRT 模型校准下估计 K-5 数学与阅读题目的难度（N = 5170）：零样本评分与真实难度呈中到强的相关（数学 r = 0.83，阅读 r = 0.81），但随年级变化；而一种让 LLM 为树模型抽取认知与语言特征的基于特征的策略，相关可达 r = 0.87——证据表明结构化特征抽取可以胜过单一的整全式 LLM 判断。在汇总评分文献中，一项 PRISMA 引导的[[meta-analysis-systematic-review|系统综述]]（42 项实证研究，2023–2025）得出结论：LLM 在有详细评分标准的简短、结构化任务上与人工评分者相当，但在复杂、开放式或主观的工作上无法完全取代人的判断，且模型版本是评分质量的主导决定因素（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa (2026)]]）。可靠性也随题型剧烈变化：[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat 等（2026）]]发现 ChatGPT-5 在客观药学考题上与教师高度一致（CCC 0.935–1.000），但在简答题（CCC ≈0）与作文题（0.341–0.854）上不可靠，且提供评分标准并未一致地改善一致性。
+- **评估：**[[automated-assessment|评分系统]]、[[automated-essay-scoring|作文评分]]与[[llm-item-difficulty-prediction|题目难度预测]]利用了 LLM 的能力。[[razavi-powers-item-difficulty-llm-2026|Razavi 与 Powers（2026）]]表明 GPT-4o 可以在 Rasch IRT 模型校准下估计 K-5 数学与阅读题目的难度（N = 5170）：零样本评分与真实难度呈中到强的相关（数学 r = 0.83，阅读 r = 0.81），但随年级变化；而一种让 LLM 为树模型抽取认知与语言特征的基于特征的策略，相关可达 r = 0.87——证据表明结构化特征抽取可以胜过单一的整全式 LLM 判断。在汇总评分文献中，一项 PRISMA 引导的[[meta-analysis-systematic-review|系统综述]]（42 项实证研究，2023–2025）得出结论：LLM 在有详细[[rubrics|评分标准]]的简短、结构化任务上与人工评分者相当，但在复杂、开放式或主观的工作上无法完全取代人的判断，且模型版本是评分质量的主导决定因素（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa (2026)]]）。可靠性也随题型剧烈变化：[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat 等（2026）]]发现 ChatGPT-5 在客观药学考题上与教师高度一致（CCC 0.935–1.000），但在简答题（CCC ≈0）与作文题（0.341–0.854）上不可靠，且提供评分标准并未一致地改善一致性。
 - **生成的题目标签追踪的是表层形式，而非难度。**一项 378 题审计发现，LLM 的易/中/难标签与其自生成的布鲁姆层级（ρ=0.90）及题干长度（15.9 到 30.2 词）同步上升，但与 7.888 条学生回答的经验题目难度相关仅 ρ=0.06——证据表明生成时的难度元数据描述的是格式，而非对[[prior-knowledge|先备知识]]的要求（[[student-llm-use-ai-question-difficulty-data-science-2026|An 与 Wang（2026）]]）。
 - **生成的题目仍可匹敌专家题目。**o3-mini 在"生成→判定→修订"环路中为 71 个班级构建考试；在贝叶斯分层 2PL[[item-response-theory|IRT]]模型下，AI 题目更容易但区分度更高（ᾱ = 1.3 对 1.2），信息量更大（I_max = 3.85 对 2.61），优于专家 AP 统计学题目（[[assessing-quality-ai-generated-exams-field-2025|Isley 等（2025）]]）。
 - **标注质量是设计结果，而非单一提示的属性。**[[edubehaviors-auditable-coding-educational-dialogues-2026|Bernado 等（2026）]]提示一个五模型小组判断关于每个话语的人类可读断言，而不是直接输出标签；一个基于这些二元判断的透明分类器（宏 F1 0.673，Cohen's κ 0.688）优于对前沿模型最佳的直接提示（宏 F1 0.61），但落后于微调的 RoBERTa-base 编码器（0.76）；跨模型一致起到了筛查装置的作用，而非效度证据。

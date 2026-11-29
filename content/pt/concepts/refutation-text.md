@@ -1,7 +1,7 @@
 ---
 title: Texto de refutação
 created: "2026-08-26T10:20:00-04:00"
-updated: "2026-11-08T12:22:11-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition, scaffolding]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ discipline: [science education]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/refutation-text
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -32,7 +36,7 @@ connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, ak
 
 ## Perguntas para refletir
 
-- Você já \"corrigiu\" a ideia errada de um estudante simplesmente apresentando a resposta certa, só para ver o equívoco ressurgir mais tarde? A página argumenta que os equívocos não são lacunas, mas crenças ativamente sustentadas que resistem ao ensino ordinário. O que isso reenquadra sobre por que sua correção falhou?
+- Você já \"corrigiu\" a ideia errada de um estudante simplesmente apresentando a resposta certa, só para ver o equívoco ressurgir mais tarde? A crença sobrevive porque é ativamente sustentada, e não porque faltava informação. O que isso reenquadra sobre por que sua correção falhou?
 - Um texto de refutação declara o equívoco explicitamente, o refuta e oferece a concepção correta — diferentemente de um texto expositivo padrão, que apenas apresenta a verdade. Por que nomear a ideia errada em voz alta ajudaria a mudá-la, quando ensinar apenas a ideia certa aparentemente não ajuda?
 - A pesquisa é mista sobre se o diálogo personalizado por IA supera o texto de refutação estático: em um estudo, o diálogo interativo produziu mudança de crença maior e mais rápida; em outro, textos bem elaborados superaram um chat de IA com prompting. O que poderia explicar esses resultados contraditórios, e o que isso lhe diz sobre \"a interatividade é sempre melhor\"?
 - A IA agora consegue gerar textos de refutação eficazes que igualam a qualidade dos escritos por especialistas, e até gerar equívocos para semear discussão estruturada entre pares. A ideia de ensinar deliberadamente a partir de ideias erradas geradas por IA parece arriscada ou produtiva para você — e sob que condições você a experimentaria?

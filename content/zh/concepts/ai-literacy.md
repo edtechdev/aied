@@ -1,7 +1,7 @@
 ---
 title: AI 素养
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
 > **AI 素养**（AI literacy）—— 在教育情境中理解、评估并有效使用 AI [[ai-technologies|技术]] 所需的知识、技能与批判性心智倾向。AI 素养涵盖对 AI 工作原理的基础理解、使用 AI 工具的实践能力、对 AI 输出的批判性 [[ai-ed-evaluation|评估]]，以及对 AI 社会意涵的伦理意识。
@@ -99,6 +104,8 @@ connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 **维度的集合取决于教谁。** [[feng-ai-literacy-psychological-dimensions-2026|Feng 与 Carolus（2026）]] 从 2,642 条记录筛出 58 项学校教育研究，发现在同一个名目下其实存在三个构念：教师有六个维度，学生有八个维度，管理者有一套面向决策的维度。AI 知识与技能、伦理与社会意涵、生成式 AI 能力以及一个心理维度为三者共有。心理维度又分为认知成分 —— 推理见于 20 项研究、[[metacognition|元认知]] 见于 8 项、认知准备见于 7 项 —— 与非认知成分，其中态度见于 16 项、[[self-efficacy|自我效能感]] 见于 9 项、动机见于 9 项、情绪准备见于 6 项。
 
 一项近期的有调节中介分析为上述发展主张给出了机制。[[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan、Fang 与 Zou]] 调查了 421 名本科生，发现 [[feedback|反馈]] 素养承载了生成式 AI 使用与自陈批判性思维之间关联的 71.98%，中介变量进入后直接路径转为不显著。反思性思维调节了这一结构：在高反思水平下，效应几乎完全经由[[feedback-literacy|反馈素养]]运行，而在低反思水平下，使用与批判性思维直接相关 —— 这正是只讲技能的解释会误读为收益的模式。
+
+校准还有第二个对象：不只是该在多大程度上信任某个输出，还有证据的缺席能支持什么结论。一个新颖性判断——“我找不到有先前工作提出这一论证；它看起来是新的”——把一次检索、一次比较与一次由未检出所作的推断捆绑在一起，而这三者可以各自独立地失败，于是同一句话可以在检索上校准良好，却在主张上校准糟糕（[[bellingham-novelty-assessment-ai-literacy-2026|Bellingham 与 Alrofiai，2026]]）。他们由此得出的纪律是主张校准：多检索，或少主张，这使一项提示技能变成一种关于答案背后的探究能支持什么的判断。
 
 ## AI 素养如何发展
 

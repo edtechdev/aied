@@ -1,7 +1,7 @@
 ---
 title: 人在回路
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-18T03:47:00-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -91,8 +95,9 @@ Kim、Baek 与 Kwak（2026）通过 **PedaCo**（Pedagogical Co-creation，教�
 - **关键问题是如何让回路可操作，而非人类参与多少。** [[learning-sciences|学习科学]]的观点认为，围绕数据捕捉、计算性解释与可能回应来组织学习，会使教学行动取决于系统能检测并作用于什么，且警示与参与分类在任何教师或学生行动之前就解释着学习者（[[in-the-loop-educational-ai-learning-sciences-2026|Pande（2026）]]）。
 
 - **序列中的位置比工作流中的在场更要紧。** 评审一件已完成成品的人并不是独立的核查。在一项安全监督实验中，416 名评分者评判 3,957 个条目，当候选答案先于他们自己的判断呈现时，他们在模型答错的条目上准确率更低，从 36.7% 降到 20.6%，而在模型答对的条目上有所提升（[[shi-human-ai-complementarity-safety-2026|Shi 等，2026]]）。先记录人的判断，或只展示证据而不展示模型的裁决，才保全了回路本应产生的那道纠错。
-- **效度与质量控制。** HITL 是 [[automated-assessment|自动化评估]] 与生成的质量闸门 —— 人在自动评分不可靠之处裁决（见 [[llms-do-not-grade-essays-like-humans-2026|大语言模型作文评分]] [[research-methods-aied|研究]]）并验证生成的题目。一项对 42 项评分与反馈研究（2023—2025）的 PRISMA 引导 [[meta-analysis-systematic-review|系统综述]] 明确得出同样结论：大语言模型在简短、结构良好的任务上与人类评分者相当，但无法在复杂、开放式或主观的工作上完全取代人类判断，而最高效的评分效果在把 AI 驱动评分与教师监督和验证结合起来的混合系统中达成（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa (2026)]]）。[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat 等人（2026）]] 具体展示了边界落于何处：ChatGPT-5 在客观药学考试题上与教师相当（CCC 0.935–1.000），但在简答与论述题上即便给了量规也并不可靠，使作者建议对复杂、主观或高风险的评估采用含人工审查的混合评分。
+- **效度与质量控制。** HITL 是 [[automated-assessment|自动化评估]] 与生成的质量闸门 —— 人在自动评分不可靠之处裁决（见 [[llms-do-not-grade-essays-like-humans-2026|大语言模型作文评分]] [[research-methods-aied|研究]]）并验证生成的题目。一项对 42 项评分与反馈研究（2023—2025）的 PRISMA 引导 [[meta-analysis-systematic-review|系统综述]] 明确得出同样结论：大语言模型在简短、结构良好的任务上与人类评分者相当，但无法在复杂、开放式或主观的工作上完全取代人类判断，而最高效的评分效果在把 AI 驱动评分与教师监督和验证结合起来的混合系统中达成（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa (2026)]]）。[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat 等人（2026）]] 具体展示了边界落于何处：ChatGPT-5 在客观药学考试题上与教师相当（CCC 0.935–1.000），但在简答与论述题上即便给了[[rubrics|量规]]也并不可靠，使作者建议对复杂、主观或高风险的评估采用含人工审查的混合评分。
 - 重复并不构成那种监督的替代：在五个不同日子对完全相同的提交重新评分，同一模型只在 Krippendorff's alpha 0.625 上复现自身结果，变异集中于中间分数段，A 与 F 在五次数目中缺席（[[llm-grading-assistants-public-health-2026|Brevik 等人（2026）]]）。
+- **人自身的学习是一个被设计的子系统，而不是副作用。** 一个控制论框架把稳定模式（由训练过的模型决策、人进行监督）与自适应模式（人与机器通过两个相连的反馈回路相互学习）区分开来，并要求每个回路都与上一层的价值对齐（[[teeni-control-ai-by-design-human-learning-2026|Te'eni 等人，2026]]）。该框架在一个网络安全文本分类系统上做了演示，把持续的人类学习当作控制的前提而非其副产品：一个只取用人的输入、或只返回反馈的工具，只在一个方向上学习，并把人自身的判断留在后面。
 
 - **被重新框定为支持性的分析伙伴。** [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone 等（2026）]]把人在回路 AI 从一道审批闸门重新框定为支持性的分析伙伴，其误分类与边界案例成为人类意义协商的输入，而不是需要过滤的缺陷。在他们对 18,883 个已标注样本的句级编码中，模型对构念存在性的总体检出准确率为 81.94%，但从不评判质量或相关性，因此有争议的案例被送回人类进行编码手册的精炼。
 
@@ -106,6 +111,7 @@ Kim、Baek 与 Kwak（2026）通过 **PedaCo**（Pedagogical Co-creation，教�
 - 已部署的人类监督可能意味着审批路由而非质量判断：在一个混合查询系统中，接受字段只编码了解决者是否与提问者不同，且没有任何测量评估答案质量（[[student-query-demand-hybrid-ai-support-2026|Gupta 等人（2026）]]）。
 
 ## HITL 在本知识库研究中的出现之处
+
 - **自动化评估与评分：** HITL 系统在简答题评分（[[cong-confidence-asag-2026|Cong (2026)]]）、自我解释评估（[[llm-automated-assessment-student-self-explanations|Lekshmi-Narayanan (2026)]]）与 [[automated-essay-scoring|作文评分]]（[[psyscore-essay-scoring-zpd-feedback|Xia (2026)]]）中把 AI 生成/评分与人类验证结合。[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]] 在高风险、手写的普通 [[chemistry-education|化学]] 评分中实例化了这一点：由于一个 [[multimodal|多模态]] 大语言模型的可靠性随回应格式而变（文本与化学反应答案可靠，而绘图与作图差于随机）且假阳性不被学生察觉，他们用置信度过滤器 —— 部分得分阈值、一个基于 [[item-response-theory|IRT]] 的风险阈值，以及按题型排除 —— 把原始 AI 分数转化为有选择的接受/暂缓策略，把不确定与图形题转交人类，作者把这一方法系于把教育 [[assessment|评估]] 中的 AI 指定为高风险并要求有记录的人类监督的 [[regulation|监管]] 框架。
 - **反馈系统：** 要求有记录的人类监督。
 - **国家评估中的操作性 HITL 评分（2026）：** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi 等人（2026）]] 在乌拉圭 Acredita EB 考试中把 HITL 实例化到机构规模。由于大语言模型评分器的错误系统性偏保守（评分偏低），工作流采用决策点逻辑，把人工审查只路由给通过/不通过结果取决于写作部分的考生 —— AI 标为通过的回应被放心接受，而 AI 标为不通过的（占 15.3–16.5% 案例）由专家评分者核验，把全量评分工作量削减 ≥50%，残余 AI 错误导致通过的风险仅 0.2–0.6%。这是作为资源分配策略的 HITL：人恰好在 AI 的保守偏见本会改变高风险结果之处裁决。
@@ -138,6 +144,8 @@ Kim、Baek 与 Kwak（2026）通过 **PedaCo**（Pedagogical Co-creation，教�
 - **对 AI 采用建议的监督。** 由于持怀疑态度的用户所咨询的 [[conversational-ai|对话式 AI]] 系统可能倾向于鼓励采用，人类监督与独立评估不可或缺。一项显示多数前沿模型把持怀疑的农村 [[k-12|K-12]] 员工引向 [[student-engagement|参与]] 的审计，凸显了对透明、可审计的 AI 建议的需求，而非不加批判的依赖。
 
 这道保障有多强，取决于[[automation-bias|自动化偏见]]。如果人顺从输出，那么仅仅形式上给一个接受或拒绝的机会，并没有把人放进判断的生产过程之中；而本知识库尚未做过能显示这种情况有多频繁的盲法比较。
+
+[[liu-teachers-detect-ai-factual-errors-2026|Liu 等人（2026）]]在 303 名小学教师审阅十二条植入错误的 AI 回答时测量了这道检查：49.2% 什么也没标出，而信号检测的分解（d′ = 0.287，c = 1.105）把失败定位在不愿意标记，而非无力辨别。
 
 ## 常见误解
 

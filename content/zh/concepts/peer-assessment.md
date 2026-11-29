@@ -1,7 +1,7 @@
 ---
 title: 同伴互评
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -33,7 +37,7 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 ## 值得思考的问题
 
 - 回想一次你的作品被同伴评价、或你评价同伴作品的经历。你从哪一边学到更多：给出反馈还是接受反馈？为什么？
-- 为什么同伴的反馈可能比 AI 反馈更贴合情境、更具情感支持，即便 AI 反馈更一致、更由评分标准驱动？两者如何互补？
+- 为什么同伴的反馈可能比 AI 反馈更贴合情境、更具情感支持，即便 AI 反馈更一致、更由[[rubrics|量规]]驱动？两者如何互补？
 - 同伴倾向于给高质量作品打偏低的分数，而 AI 倾向于抬高低质量作品的分数。如果两者在整个质量区间上都不够可靠，那么来自任一来源的分数应当被用来做什么？
 - 同伴互评严重依赖[[scaffolding|脚手架]]和清晰的标准，而友谊偏见与社交[[anxiety-and-stress|焦虑]]可能使未经训练的同侪评阅比没有评阅更糟。在你的情境中，充分的训练实际上是什么样子？
 - 如果 AI 能够就组织与结构起草评语，这是否让同伴互评变得多余——还是它反而把同伴解放出来，去给出只有他们能给出的、针对具体受众的反馈？
@@ -73,6 +77,8 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 同一次 2024 年的实施还有第二份写作，它读的是反思，看学生如何描述这个工具，而不是他们如何评价反馈。[[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman 等（2026）]]编码了 13 个班级、10 门课程的修改反思，发现只有约一半学生采用了提示所提供的拟人化角色：导师（28.6%）与合作者（23.1%）。其余学生选择了工具或资源（9.9%）、朋友或同伴（7.7%）、机器人或计算机（7.7%），或自己的图式。作者把这种位置本身读作要点：学生把聊天机器人放在一个写作生态的边缘，而这个生态的中心是学生、同伴与教师。
 
 这一模式推广到了专业写作。[[gift-ai-pairr-business-writing-2025|MacArthur 等（2025）]]把 PAIRR 应用于一门高年级商务写作课程，其中五项主要作业每项都要求草稿、受众分析、由 2–3 位同伴进行的评阅和修改（46 名注册学生中有 34 人参与；69% 为多语背景）。学生珍视 AI 反馈，但有时觉得它过于笼统，也珍视同伴的情境性知识——"我的同伴是从雇主的角度看它的……ChatGPT 没那么做。"在更大规模的 PAIRR 研究中，有四分之一的编码反思表达了对 AI 反馈的怀疑或指出其不准确之处，作者将其解读为 AI 素养的发展。该研究是描述性的，且局限于特定课程。
+
+约束真正所在的是采纳，而非质量。一个学习者众包平台中的内联助手在 433 名学生中产出的反馈满足了其自身的大部分质量标准，但学生只修订了 7670 个实例中的 9%，而以完成度评分让他们没有理由据此行动（[[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov 等人（2026）]]）。
 
 ## 生成式 AI 作为同伴反馈与小组评估内部的脚手架
 

@@ -10,10 +10,14 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -24,6 +28,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
 connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
+updated: "2026-11-29T14:02:24-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -52,6 +57,8 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 ## Каким образом ИИ влияет на студентов
 
 ИИ влияет на студентов в когнитивном, мотивационном, [[affective-computing|аффективном]] измерениях, а также в измерениях идентичности, социальном и справедливости. Исследования указывают на **положительное и отрицательное влияние в каждом измерении**, часто одновременно, — направление зависит от проектирования и использования.
+
+Открытые ответы 2 802 студентов перестраивают эту рамку по действующему лицу, а не по замыслу проектирования: 87% ответов получили положительное кодирование и 38,2% — отрицательное в рамках 4 271 кодирования, причём положительные оценки относились к собственным учебным действиям студентов. Одна только точность собрала 794 ответа с 98,5% отрицательных, а 120 ответов об институциональном преподавании и оценивании были на 85,8% отрицательными, что относит обескураживающие эффекты к институциональной практике, а не к самому инструменту ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]).
 
 ### Когнитивное влияние
 
@@ -97,6 +104,10 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 **В целом:** один и тот же инструмент ИИ может поддерживать или подрывать студентов в зависимости от проектирования и использования. Предохранителем на протяжении всего материала является сохранение когнитивно важной работы за учащимся при использовании ИИ для поддержки ([[scaffolding|опора, а не замена]]), а также внимание ко всему спектру влияний, — а не только к результативности. Одна конфигурация смещает то, где начинается опыт: когда ИИ генерирует сами учебные материалы курса, а не помогает с домашними заданиями, студенты становятся аудиторами собственного [[curriculum-design|учебного плана]]. В [[sidorkin-ai-generated-course-readings-2026|магистерском курсе Сидоркина (2026)]] студенты высоко оценили контекстуальную специфичность и настраиваемость сгенерированных текстов, и 75 процентов согласились, что они узнали больше, чем на сопоставимом курсе без ИИ-компаньона, однако им приходилось выводить качество источников из контекста, потому что ссылки на Wikipedia и рецензируемые цитаты появлялись в одних и тех же списках без меток, и четыре из 24 респондентов опроса использовали язык зависимости, включая одного, описавшего себя как «в некоторой степени созависимого с ИИ для успокоения и структуры».
 
 Самые долгосрочные результаты, которые переживает студент, — возвращаются ли они в следующем семестре, накапливают ли кредиты и оканчивают ли они обучение, — являются институциональными, а не учебными, и [[student-support-and-success|поддержка и успех студентов]] отслеживает, как поддержка с помощью ИИ влияет на них: выполнение задач меняется легко, настойчивость и окончание обучения — далеко не так.
+
+Средние внутри положительного профиля могут скрывать то, на что жалуются студенты. В пятимерном профиле анатомической рамки автономия получила самую низкую оценку среди измерений пользы — 3,57 из 5, — тогда как информационная перегрузка и когнитивное давление были наиболее частыми ограничениями, которые называли студенты, поэтому когорта, оценившая клиническую интеграцию выше всего, также описывала формат как тяжёлый ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). Одна цифра удовлетворённости сообщила бы об этом как об одобрении.
+
+Девяносто шесть студентов бакалавриата оценили обязательную платформу обсуждений с ИИ положительно по понятности (1,52), надёжности (1,22) и эффективности (1,06), но нейтрально по привлекательности (0,54) и гедонистическим шкалам стимуляции (0,31) и новизны (0,48), причём стандартные отклонения на каждой шкале были близки к одному пункту шкалы или превышали его ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]). Это расщепление говорит больше, чем средние: платформа может быть полезной в использовании и при этом не нравиться, и одна цифра удовлетворённости не позволяет различить эти две вещи.
 
 ## Связи
 

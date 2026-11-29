@@ -1,7 +1,7 @@
 ---
 title: Letramento em feedback
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -10,10 +10,14 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -77,11 +81,11 @@ O letramento em feedback é amplamente enquadrado como um conjunto de capacidade
 
 - **Feedback de pares e letramento em feedback:** [[irwin-muller-efl-peer-feedback-literacy|Irwin & Muller (2025)]] posicionam a GenAI dentro do feedback de pares em EFL para treinar o letramento em feedback e viabilizar a incorporação em aulas de fala, e os [[scaffolding-srl-feedback-genai-human-peers|estudos de andaimento]] comparam GenAI versus pares humanos no fomento do feedback autorregulado.
 
-- **Feedback armazenado como dado durável e consultável.** Parear o ChatGPT com um [[eportfolio|portfólio eletrônico]] elevou o desempenho em fala e o letramento em feedback juntos (η² parcial = 0,218 para este último), à medida que os estudantes tratavam o feedback arquivado do docente, dos pares e da IA como dados a conciliar, e não como uma correção pontual ([[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]]).
+- **O letramento em feedback como meta do letramento em IA e do [[assessment|desenho da avaliação]]:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls (2025)]] usam uma avaliação de processo sobre artefato em que os estudantes criticam a saída do ChatGPT contra uma [[rubrics|rubrica]] para construir letramentos em feedback, psicológico e em IA juntos; o [[learner-centered-feedback-ai|feedback de IA centrado em quem aprende]] e o [[care-full-feedback-genai|desenho de feedback cuidadoso]] ligam a qualidade do feedback à capacidade de quem aprende de se engajar.
 
 - **O letramento em feedback nos learning analytics e nos [[visualization|painéis]] de GenAI:** [[jin-genai-learning-analytics-feedback-literacy|Jin et al. (2025)]] examinam como os estudantes percebem o feedback dos [[learning-analytics|learning analytics]] movidos por GenAI a partir de uma perspectiva de letramento em feedback.
 
-- **O letramento em feedback como meta do letramento em IA e do [[assessment|desenho da avaliação]]:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls (2025)]] usam uma avaliação de processo sobre artefato em que os estudantes criticam a saída do ChatGPT contra uma rubrica para construir letramentos em feedback, psicológico e em IA juntos; o [[learner-centered-feedback-ai|feedback de IA centrado em quem aprende]] e o [[care-full-feedback-genai|desenho de feedback cuidadoso]] ligam a qualidade do feedback à capacidade de quem aprende de se engajar.
+- **O letramento em feedback é a rota do feedback de IA para a autorregulação.** Em um estudo de duas ondas com 520 estudantes chineses de graduação, [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]] constatou que o letramento em feedback carregou 32,4% da associação entre o uso de feedback de IA generativa e a autorregulação da escrita posterior, contra 9,1% por meio de menor ansiedade de escrita.
 
 - **O letramento em feedback pode ser ensinado, e a IA pode fornecer o material de prática.** Um guia conceitual orienta os instrutores a gerar um espectro graduado de amostras de trabalho de IA — que atendem a todos, a alguns e a nenhum dos critérios — e então conduzir os estudantes por crítica modelada, análise guiada em classe e avaliação independente ([[ai-feedback-literacy-assessment-as-learning-2026|Pennington e Hock (2026)]]).
 

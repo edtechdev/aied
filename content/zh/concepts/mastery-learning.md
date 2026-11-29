@@ -6,12 +6,16 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -40,6 +44,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 
 掌握学习主张成就应恒定、时间与支持可变：学习者学习小而有良好序列的单元，并接受纠正性反馈，直到达到掌握标准，而不是不管学到了什么都被推着往前走。Bloom 的重新框定使频繁的 [[formative-assessment|形式性评估]] 和对胜任力的显式定义成为教学的中心，而正是这一组合——诊断、反馈、适应性进度——被 [[adaptive-learning|自适应学习]] 和 [[intelligent-tutoring|智能辅导]] 自动化。因此 AI 拓宽了掌握式取向的可行性，也使"生成的反馈是否校准得足以对它加以认证"这个问题变得更加尖锐。
 
+达到标准时的无辅助表现，也是[[deskilling|去技能化]]的实际检验。
+
 ## 起源与核心思想
 
 Bloom 的掌握学习把教学的目标从"按天资给学生分类"重新框定为"在推进之前确保胜任力"。传统教学把时间当作固定、把成就当作可变，掌握学习把这一点颠倒过来：成就被恒定，而时间、反馈和练习被允许变动。学习者学习小而有良好序列的单元，并且关键地，当他们达不到掌握标准时接受纠正性反馈，而不是不管不顾地被推着往前走。这使 [[formative-assessment|形式性评估]] 成为模型的核心——频繁的、低利害的检查，用来诊断学习者是否准备好前进——并预设了一种与可观察表现（而非坐学时长相绑定）的清晰 [[assessment|评估]] 概念。
@@ -63,7 +69,7 @@ Bloom 的掌握学习把教学的目标从"按天资给学生分类"重新框定
 
 - **共享控制的掌握学习，其效率取决于学习者的任务选择策略。** 一项模拟研究（每次运行 1,000 名[[simulating-students|模拟学习者]]，AFM 与 BKT 参数拟合真实的 MathTutor 与 DataShop 日志）比较了九种任务选择策略。效率相差一个数量级：风险规避的"最小化最差情况损失"策略——挑选最差情况掌握损失最小的技能——在解方程上产生了 30.28 倍的过度练习（在图形解读上为 28.93 倍），而其他策略平均为 1.73 ± 0.38。针对性的系统约束以外科手术式的方式挽回了局面：任务选择约束把过度练习削减到 12.88/14.46 倍，而问题选择上的"偏向更难"偏向把它削减到 1.98 倍（Cohen's d = 1.86）——而本来高效的策略不受影响。设计启示：约束应当是策略感知的，保护病态的自我调节者而不向好的自我调节者征税，并且先做模拟再重新设计，可避免让学生承受 30 倍过度练习才来发现修法。（[[simulating-learner-task-selection|Noh (2026)]]）
 
-标准参照评分是掌握学习的评估对应物，而 [[mesny-innovative-assessment-grading-management-2026|Mesny、Roberge-Maltais 与 Galy（2026）]]把它列为与"为学习而评估"相一致的五项创新实践之一，高等教育教育者本可采用——但他们发现它几乎缺席于管理教育的话语中。他们把这归因于规范性障碍：常模参照的"按曲线评分"、外部信号（排名、实习、认证）以及学生的工具性心态，都在抵制面向掌握的、无等级的做法。他们的建议是渐进式实验——例如，在推广之前先对单一任务引入标准参照评分标准——并以项目层面的协调和记录在案的教学 [[teacher-role|学术]]（Scholarship of Teaching and Learning）证据为支持。
+标准参照评分是掌握学习的评估对应物，而 [[mesny-innovative-assessment-grading-management-2026|Mesny、Roberge-Maltais 与 Galy（2026）]]把它列为与"为学习而评估"相一致的五项创新实践之一，高等教育教育者本可采用——但他们发现它几乎缺席于管理教育的话语中。他们把这归因于规范性障碍：常模参照的"按曲线评分"、外部信号（排名、实习、认证）以及学生的工具性心态，都在抵制面向掌握的、无等级的做法。他们的建议是渐进式实验——例如，在推广之前先对单一任务引入标准参照[[rubrics|评分标准]]——并以项目层面的协调和记录在案的教学 [[teacher-role|学术]]（Scholarship of Teaching and Learning）证据为支持。
 
 ## 常见误解
 

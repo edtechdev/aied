@@ -1,7 +1,7 @@
 ---
 title: Компетентність викладача в галузі ШІ
 created: "2026-10-13T22:05:00-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -161,6 +165,8 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 Психометричне дослідження розробило Шкалу ШІ-грамотності викладачів (TAILS) для вимірювання ШІ-грамотності в межах [[teacher-education|підготовки викладачів мов]], операціоналізуючи шість вимірів фреймворку ED-AI. Інструмент закриває прогалину в оцінюваннях, написаних для студентів або загальних користувачів, а не для викладачів.
 
 Сам ландшафт інструментів відтоді було оглянуто. [[assessing-teachers-ai-literacy-measurement-tools-2026|Систематичний огляд інструментів вимірювання ШІ-грамотності викладачів Zainal, Mohd Matore і Maat 2026 року]] порівнює, що наявні шкали насправді вимірюють і де вони розходяться, — це перше, що варто прочитати перед тим, як ухвалювати одну з них.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi and Wang (2026)]] побудували GAIRS-T, щоб охопити те, що ці інструменти лишають поза увагою: розподіл завдань між людиною і ШІ та критичну суб’єктність — два виміри, що описують, що викладач делегує і що перевіряє. На 284 китайських учителях K-12 шестифакторна модель мала добру відповідність (CFI = 0,985, RMSEA = 0,044).
 
 Свідчення того, що програма здатна зрушити компетентність, тонші за літературу про інструменти. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] повідомляє про квазіексперимент у шести узбецьких закладах, у якому частка майбутніх викладачів на високому рівні зросла з 13,9% до 47,9%, але результат зберігся як агреговані частоти, і кожного студента оцінював його власний викладач.
 

@@ -1,7 +1,7 @@
 ---
 title: Competência em IA do professor
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-17"
@@ -153,6 +157,8 @@ Treinamento sem tempo na grade não chega aos estudantes. A revisão de quatro p
 Um estudo psicométrico desenvolveu a Escala de Letramento em IA para Professores (TAILS) para medir o letramento em IA na [[teacher-education|formação de professores de línguas]], operacionalizando as seis dimensões do referencial ED-AI. O instrumento enfrenta uma lacuna em avaliações escritas para estudantes ou usuários gerais, e não para professores.
 
 O próprio panorama de instrumentos foi desde então revisado. [[assessing-teachers-ai-literacy-measurement-tools-2026|A revisão sistemática de 2026, por Zainal, Mohd Matore e Maat, das ferramentas de medida do letramento em IA de professores]] compara o que as escalas disponíveis de fato medem e onde divergem, o que é a primeira coisa a ler antes de adotar uma delas.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi e Wang (2026)]] construíram o GAIRS-T para cobrir o que esses instrumentos deixam de fora: a divisão de tarefas entre humanos e IA e a agência crítica, as duas dimensões que descrevem o que um professor delega e o que ele confere. Com 284 professores chineses da educação básica, o modelo de seis fatores se ajustou bem (CFI = 0,985, RMSEA = 0,044).
 
 A evidência de que um programa pode mover a competência é mais escassa do que a literatura de instrumentos. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] relata um quase-experimento em seis instituições uzbeques no qual a parcela de professores em formação no nível alto subiu de 13,9% para 47,9%, mas o desfecho foi mantido como frequências agregadas e cada estudante foi avaliado pelo próprio instrutor.
 

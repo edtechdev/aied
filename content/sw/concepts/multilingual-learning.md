@@ -1,6 +1,6 @@
 ---
 connected_resources: [mglearn]
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 title: Kujifunza kwa Lugha Nyingi
 created: "2026-10-13T04:41:00-04:00"
 type: concept
@@ -9,10 +9,14 @@ ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, g
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -54,6 +58,8 @@ Kujifunza kwa lugha nyingi ni kipengele kikuu cha usawa cha [[ai-education|AI ka
 ## Usawa na kielimu
 
 AI ya lugha nyingi lazima izidi tafsiri ili kuonyesha [[culturally-relevant-pedagogy|mafunzo yanayohusiana na tamaduni]] — kuzalisha maudhui yanayofaa kwa lugha na miktadha. Masomo ya [[llm-cultural-relevance-k12|uhusiano wa tamaduni wa LLM katika K-12]] na [[scaffolding-critical-engagement-genai-minority-students|ushiriki mahususi na GenAI kati ya wanafunzi wa makundi madogo]] yanaonyesha kwamba upatanisho wa lugha na tamaduni huba jinsi wanafunzi wanavyonufaika kweli. Bila kushughulikiwa, upendeleo wa lugha moja katika AI unazamisha [[digital-divide|mgawanyo wa kidijitali]] na kudhoofisha [[equity-in-ai-education|Usawa]] katika [[global-south|Global South]].
+
+Ukaguzi wa kanuni za AI zinazohusiana na elimu katika vyuo vikuu 28 vya Australia uligundua kwamba hakuna hata kimoja kati ya vyuo hivyo 28 kinachoshughulikia wanafunzi wenye asili ya lugha isiyo ya Kiingereza. Marejeo pekee ya lugha yalikuwa matumizi yaliyoruhusiwa katika Edith Cowan na kikatazi cha tafsiri ya AI katika Bond, jambo ambalo linaacha swali kwa kozi binafsi badala ya kanuni ya taasisi ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
 Ubadilishaji wa lugha (translanguaging) ni fursa ambayo [[conversational-ai|chatbots]] za kizalishaji huongeza ambayo zana za zamani za lugha hazikuwa nazo. Katika [[meta-analysis-systematic-review|mapitio ya kimfumo]] ya masomo 24, wanafunzi waliomba misemo na maelezo yenye muktadha katika lugha yao wenyewe kama daraja la kuingia lugha lengwa, matumizi ambayo wapitiaji wanayaainisha kama fursa ndogo mpya badala ya ile iliyofungwa upya ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 

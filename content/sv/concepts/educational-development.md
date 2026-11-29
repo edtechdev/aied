@@ -10,11 +10,15 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: "concepts/educational-development"
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -150,6 +154,9 @@ Deltagande och substans kan röra sig i motsatta riktningar, och skälet är str
 **Miljön förändrar utvecklingens form, inte behovet av den.** Inom medicinsk utbildning behandlar en AI-residens lärarutveckling och samlärande som mekanismen snarare än som ett tillägg ([[bursic-ai-residency-education-curriculum-2026|Bursic m.fl.]]). En genomgång av 86 resurser för tidig barndom identifierar utbildarutveckling som ett av sina fyra teman ([[early-childhood-ai-holistic-competencies-review-2026|genomgången]]). Förnyelse av yrkesutbildning sträcker sig efter lärarutveckling när läroplansförändringen blottar ett kapacitetsgap ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). Och bland 146 lärare medierade engagemang i fortbildning kopplingen mellan motivation och avsedd GenAI-användning ([[yuan-teacher-need-satisfaction-genai-2026|Yuan m.fl.]]).
 
 Ett genomarbetat exempel på kohortmodellen kommer från ett universitetsbibliotek. [[jordan-faculty-ai-oer-creation-2025|Jordan m.fl. (2025)]] betalade sju stipendier för ett åtta veckor långt program som kombinerade fyra veckors undervisning, självständigt projektarbete och kamratåterkoppling, förankrat i Knowles principer för vuxnas lärande och CLEAR-promptramverket. Vinsterna var måttliga i AI-bekantskap och större i OER-bekantskap, och författarna behandlar stipendiet och det fackliga avtal som gjorde att adjunkter kunde betalas som en del av insatsen snarare än som administration.
+
+Lärare går runt fortbildning som de läser som en verktygsuppdatering. I samma intervjuer med lärare, elever och utvecklare av undervisningen var det den tekniska genomgången som väckte motstånd. Det deltagarna beskrev som användbart var stöd knutet till det egna ämnet och till beslut de redan fattar, och upptaget begränsades av arbetsbelastning och av en forskningsbelönande kultur som behandlar utveckling av undervisningen som frivillig ([[krebs-educator-roles-higher-education-interviews-2026|Krebs m.fl., 2026]]). Det flyttar upptagsproblemet från ett kompetensunderskott till ett incitamentsproblem, som ingen mängd workshopinnehåll åtgärdar.
+
 ## Vanliga missuppfattningar
 
 **"En kompetensworkshop är den intervention utvecklingen av undervisningen behöver."** Beredskap är ett sociotekniskt samstämmighetsproblem, inte en individuell brist, vilket är varför en fristående "AI-workshop" inte når upp till det behov den adresserar. Ett program som arbetade direkt med frågan var ett **sex veckor långt sommarinstitut** som tog tio lärare från utbildnings-, hälso-, ekonomi- och andra program genom identitetsarbete. Varaktighet och kohort är inte tillfälligheter i den designen; de är det som skiljer den från en funktionsgenomgång.

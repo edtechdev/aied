@@ -10,10 +10,14 @@ discipline: [english education, language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/english-education
-source_updated: "2026-11-06T03:00:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -27,6 +31,7 @@ connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-e
 
 connected_faqs: [ai-support-reading-comprehension]
 connected_resources: [teacher-dev]
+updated: "2026-11-29T13:55:17-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*

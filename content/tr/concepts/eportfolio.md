@@ -1,7 +1,7 @@
 ---
 title: E-Portfolyo
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -10,10 +10,14 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -53,7 +57,7 @@ Araştırmalar, e-portfolyoların YZ ile verimli bütünleştirmenin ve değerle
 - **[[language-learning|Dil öğreniminde]] ChatGPT + e-portfolyo.** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana ve ark. (2026)]], EFL konuşma için ChatGPT’yi e-portfolyo değerlendirmesiyle (CEA modeli) birleştirmiştir: MANOVA, konuşma performansında (F(1)=48.554, p<.001) ve [[feedback-literacy|geri bildirim okuryazarlığı]]nda (F(1)=16.135, p<.001) anlamlı kazanımlar olduğunu göstermiş; e-portfolyolar hem konuşma becerisini hem de geri bildirimi etkin kullanma yönündeki [[metacognition|üstbilişsel]] becerileri desteklemiştir.
 - **YZ çağı değerlendirme stratejisi olarak portfolyolar.** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment (2026)]], tek seferlik sınavdan **portfolyolarla sürekli yerleşik değerlendirmeye** ve yetkinlik temelli yaklaşımlara geçilmesini savunmaktadır. [[pbl-structural-conditions-ai-2026|Rowe (2026)]], ürünün gösterge olarak çökmesi durumunda ölçekli değerlendirmenin açık sorununa kısmi bir yanıt olarak portfolyoları (sözlü sınavlar ve gözlemlenen uygulamalarla birlikte) adlandırmaktadır.
 - **Değerlendirilebilir öğrenme izleri olarak portfolyolar.** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]], LEARN çerçevesinin bir mekanizması olarak **kişisel öğrenme portfolyolarını** kullanır; bunlar, YZ bağımlılığını şeffaf ve denetlenebilir kılan değerlendirilebilir öğrenme izleridir (portfolyolar, YZ kullanımı açıklamaları).
-- **Hibrit öğrenenler için sembiyotik portfolyolar.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]], post-insan/hibrit öğrenen için beş ölçütlü bir rubrikle (Üretici Diyalog, Epistemik Denetim, Eleştirel Yansıtma vb.) değerlendirilen bir **Sembiyotik Portfolyo** önermektedir — insan+YZ işbirliğini değerlendirmeye yönelik açık bir modeldir.
+- **Hibrit öğrenenler için sembiyotik portfolyolar.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]], post-insan/hibrit öğrenen için beş ölçütlü bir [[rubrics|rubrikle]] (Üretici Diyalog, Epistemik Denetim, Eleştirel Yansıtma vb.) değerlendirilen bir **Sembiyotik Portfolyo** önermektedir — insan+YZ işbirliğini değerlendirmeye yönelik açık bir modeldir.
 
 ## E-portfolyolar neden YZ bütünleştirmesi için önemlidir
 
@@ -75,6 +79,7 @@ E-portfolyolar, tek bir nihai ürünün önüne **süreci, yansıtmayı ve göst
 **Araştırmacılar için**
 
 - YZ artı portfolyo paketlerini incelerken bileşen yalıtımı için tasarlayın; aksi halde alan ayrıştıramadığı kombinasyon etkileri biriktirir.
+
 ## Yaygın yanlış anlamalar
 
 **“Bir e-portfolyo bitmiş işlerden oluşan dijital bir klasördür.”** Değerlendirme değeri, nihai üründen çok *süreci* (akıl yürütme, taslak, revizyon, yansıtma) yakalamaktan gelir. E-portfolyoların görece YZ’ye dayanıklı olmasının nedeni tam budur: ürün üretilebildiğinde, süreç üzerine kurulu bir değerlendirme, ürün üzerine kurulu bir değerlendirmenin kaybettiği kanıtı korur.

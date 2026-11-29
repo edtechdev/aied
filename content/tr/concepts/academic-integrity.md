@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 title: Akademik Dürüstlük
 created: "2026-10-14T22:05:00-04:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -108,6 +112,7 @@ Usuller politikalar kadar önemlidir ve onların kanıtsal dayanağı YZ için �
 - **Bir dürüstlük politikasının ne kadar buyurucu olduğu, değerlendirmenin ne kadar açıkta olduğunu göstermez.** 15.587 birim kaydını denetleyen [[villanueva-ai-vulnerability-assessment-audit-2026|Villanueva (2026)]], kurum çapında reform yükümlülüğü olan üniversitelerle geniş çerçeveleri dağıtılmış olanların aynı değerlendirme açığa düşürülme aralığında yer aldığını bulmuştur — politika beyanlarının neden nadiren davranışı değiştirdiğine dair koordinasyon oyunu açıklamasının ampirik karşılığı.
 
 Kuralı bilmek ve ona uymak ayrı sonuçlardır. [[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry ve Dosse'nin (2026)]] 215 öğrencilik Statik dersinde etik modülünü tamamlayan öğrenciler bilgi kontrolünü %100 doğrulukla geçmiş, ancak ki-kare testi bu şube ile etkili kullanım dersi alan şube ve hiçbir müdahale almayan kontrol arasında çözüm aramada anlamlı bir fark bulmamıştır. Kaydedilen 5.000'den fazla istek metninin %1,5'inden azı açıkça çözüm arayışlıydı; dolayısıyla sıfır sonucu, değişmemiş bir oran kadar düşük bir taban oranını da betimler.
+
 ## Sosyo-duygusal boyut
 
 Dürüstlük yaptırımının ihmal edilmiş bir duygusal maliyeti vardır. Öğrencilerle yapılan [[shame-guilt-ai-regulation-computing-education|utanç ve suçluluk araştırmaları]], bu duyguların YZ kullanımının ne zaman ve nasıl görünür olduğunu düzenlediğini, **gizlenme davranışları ve seçici beyan** ürettiğini — ve bunların kullanımla birlikte var olarak davranış değişikliği yerine azalmış etkenlik ve ahlaki gerilim döngüleri yarattığını gösterir. YZ kullanımı çevresindeki [[social-norms-ai-use|normlar]] kullanımı düzenlediğinden daha etkili biçimde görünürlüğü düzenlediği içindir bu. Öğrenciler YZ kullanımlarını bağımlılık diliyle betimler bile. Çıkarım: tespit ağırlıklı, gözetim odaklı politika riski, [[ai-misuse-learning-harm|kötüye kullanımı]] yeraltına itmek, üretken kullanımın gerektirdiği dürüst müzakereyi baltalamaktır.
@@ -155,6 +160,9 @@ Tespit ile yeniden tasarım arasında üçüncü bir yol durur. [[akcapinar-ai-c
 Öğrencilere kalemi vermek, dayatmaktan daha sıkı bir sınır üretir. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]], zorunlu bir lisans işletme yazımı dersinin üç şubesindeki 72 öğrenciye dersin YZ politikasını birlikte yazdırmış ve ardından adı belirli bir asistan için bir iş tanımı yazdırmıştır. Her liste, açıklanmamış kopyala-yapıştırmayı, asistanın ödevleri tamamlamasını ve YZ uydurması kaynakları dışarıda bırakmış; öğrencilerin %81'i asistanı alıştırma soruları ve düzelti için tutmuştur. Sınırlar uyum değil yazarlık olarak okunur ve "YZ kullanabilir miyim" sorusunu "bu işin kapsamında mı" sorusuna çevirir.
 
 Dürüstlük çerçevesinin davranışsal bir temettüsü de vardır: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao ve ark., 2026]], akademik dürüstlük kaygısının, Filipinli mühendislik öğrencilerinde üretken YZ tarafından insan desteği arayışının yerini alma düzeyini azaltan tek yapı olduğunu bulmuştur; dolayısıyla eğitici bir dürüstlük çerçevesi, yasağın dokunmadığı insani desteği korur.
+
+Bu geçiş eğitimcinin zamanından çalar: bir lisans BİT modülünün kısa haftalık çevrim içi sınavlar, taslak teslimler ve 11. hafta sözlü sunumu etrafında yeniden kurulması, eğitimcinin iş yükünde kayda değer bir artış üretmiştir. Yazarları bu artışı istemsiz değil kasıtlı sayar, hafiflettiği baskıyı YZ yorgunluğu olarak adlandırır ve bu yorgunluğu araçların değil, yüksek riskli ve çıktı odaklı değerlendirme tasarımının bir belirtisi olarak okur ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
+
 ## Bağlantılar
 
 Akademik dürüstlük [[assessment-validity|değerlendirme geçerliliği]], [[ai-literacy|YZ okuryazarlığı]], [[ai-detection|YZ tespiti]], [[authentic-assessment|özgün değerlendirme]], [[assessment|değerlendirme]], [[educational-policy-ai|eğitimde YZ politikası]], [[regulation|eğitimde YZ regülasyonu]], [[ethics|etik]] ve [[equity-in-ai-education|eşitlik]] ile bağlantılıdır. [[ai-education|Eğitimde YZ]]’nin etik boyutudur; [[cognitive-offloading|Aşırı Güven]] ile ayrılmaz bir bütündür ve [[generative-ai|üretici YZ]]’nin [[higher-ed|yükseköğretim]] ile [[k-12]] öğrenmesini nasıl yeniden şekillendirdiğine dair daha geniş sorunun parçasıdır.
@@ -211,6 +219,7 @@ OECD (2023), 2024 başları itibarıyla ankete katılan on sekiz ülkenin hiçbi
 Winstone, Gravett ve Elkington olağan mantığı tersine çevirir: dürüstlük ürünleri denetlemekle değil süreci görünür kılmakla üretilir. Kara Kutu Değerlendirmeleri işin nasıl geliştiğine açılan pencereler ister, hatayı ve revizyonu krediye değer kanıt sayar ve tasarımın değerlendirmeyi YZ'ye dayanıklı kılamayacağını — yalnızca gerçek angajmanı en az çaba gerektiren ve en çok ödüllendirilen yol yapabileceğini — kabul eder ([[black-box-assessment-winstone-2026|Winstone ve ark., 2026]]).
 
 Yetkin bir modele direnen şey, YZ'ye dayanıklılaştırma literatürünün ima ettiğinden dardır. Öğretim üyelerince zorlaştırılmış 61 soruyu kıyaslayan [[mingole-ai-proofing-higher-education-assessments-2026|Mingole ve ark. (2026)]], puanları tutarlı biçimde yalnızca eklenen stratejik karmaşıklığın düşürdüğünü, belirli bir çıktı biçimi talep etmenin ise puanları zorlaştırılmamış kontrolün üzerine çıkardığını bulmuştur.
+
 ## Yaygın yanlış anlamalar
 
 - **“Tespit araçları YZ yazımını tanımlar.”** YZ ile üretilmiş metin **olguların %80’ine kadar insan yazımı olarak geçmiştir**, tespit kanıtı ise **makine tespitini insan puanlayıcıların %78,4’üne karşı yaklaşık %80** olarak koyar. İnsan ve makine yargısı neredeyse eşit derecede güvenilmezdir, dolayısıyla bir tespit hükmü yazarlığın kanıtı değildir.

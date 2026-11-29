@@ -1,7 +1,7 @@
 ---
 title: 教师教育
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-11-24T17:30:00-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,10 +10,14 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -122,6 +126,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 ## 对教师教育者的意涵
 
 - **同时建构 AI 素养与批判性的 AI-TPACK。**职前与在职教师都需要整合 AI 的准备度 —— 工具把 TPACK 扩展出 AI/伦理维度（[[ai-tpack-mathematics-teacher-education-2026|AI-TPACK]]、[[designing-ai-professional-development-itpack-2026|i-TPACK 专业发展]]）；把伦理推理、透明度与公平与工具使用一并教授。
+- **通过创造性实践、而非仅仅接触，来建构负责任的使用。** 在 298 名职前教师中，[[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente、Martín-Sánchez 与 Del Moral-Marcos（2026）]]发现创造性（β = 0.42）与数字心流（β = 0.37）预测负责任使用的取向，而 GenAI 使用频率则不预测。
 
 - **测量能力，而非信心。**[[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]论证，自陈的TPACK与感知行为控制可能都指向一般性的信心，并提出用教案设计任务与提示评估任务来评定准备度，而非仅靠自评，把AI-TPACK能力置于态度与意愿的上游。
 - **弥合“所言对所行”的差距。**教师常声称具备操作性的 AI 技能，却难以加以教学法运用；设计从知识走向被实施之实践的专业发展（[[teachers-ai-knowledge-genai-lesson-planning-2026|教案设计]]）。

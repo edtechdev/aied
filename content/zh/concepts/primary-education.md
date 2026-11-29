@@ -1,7 +1,7 @@
 ---
 title: "小学教育"
 created: "2026-11-18T03:22:52-05:00"
-updated: "2026-11-18T03:22:52-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -11,10 +11,14 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/primary-education
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [ai-elementary-language-education-review-2026, guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, age-tiered-ai-literacy-guidebooks-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, human-ai-complementarity-social-emotional-learning-2026]
@@ -67,6 +71,8 @@ connected_articles: [ai-elementary-language-education-review-2026, guo-ai-litera
 
 - **为期九周的 [[generative-ai|生成式 AI]] 写作项目改变的是情感，而非深度。** 在中国东部，301 名五、六年级学生按班级分配，项目提升了理想的二语写作自我与学业韧性，并改善了语言运用。它没有改变成长型思维、认知或元认知投入，也没有改变组织性；效应都很小：[[motivation|动机]] 的偏 η² 为 .030，语言运用为 .014（[[genai-writing-program-primary-l2-motivation-engagement|Lu 等，2026]]）。
 
+- **在规模化筛选中，用模型两两比较来评判写作胜过按量规打分。** 七个 LLM 以两两比较、而非对照绝对量规分数的方式评判 3 至 6 年级的信息类写作；分数与研究者的评分趋于一致（r = .59–.73），三次测量平均后的分数把英语语言艺术（ELA）熟练度分类到 AUC = .82–.86，而更昂贵的模型几乎未增加效度（[[llm-comparative-judgment-writing-screening-2026|Mercer 与 Reed，2026]]）。
+
 针对儿童本人尝试的权变性反馈能起到通用指导起不到的作用，而当成人接过反馈所提出的问题时，增益还会扩大。
 
 ## AI 素养与儿童自己对聊天机器人的使用
@@ -81,6 +87,8 @@ connected_articles: [ai-elementary-language-education-review-2026, guo-ai-litera
 
 这里的 AI 素养不是把某一套 [[curriculum-design|课程]] 简化。面向九岁儿童的框架与面向十七岁儿童的框架在种类上不同：年幼学习者需要故事、[[metaphors-and-analogies|类比]] 与动手制作，年长者则能批判一个系统并为一项决定作出说明。
 
+小学段是各学段中证据最少的：118 项被综述的研究中有五项覆盖幼儿期至小学低年级，而小学高年级有二十七项；九件经验证的测量工具中，没有一件记录了与 AI 协作的过程（[[guo-ai-literacy-developmental-paces-2026|Guo 等，2026]]）。
+
 ## AI 素养包含什么，研究又测量了什么
 
 一项 2025 年对 25 项小学实证研究的综述充实了这一主张的内容：它所勾勒的构念有四股，而它们的教学比例极不均衡。[[yim-ai-literacy-primary-schools-review-2025|Yim 与 Su（2025）]]发现，与 AI 互动的数字素养出现在 25 项研究中的 19 项，计算思维 10 项，AI 伦理 10 项，而批判性数据素养仅 5 项。
@@ -89,7 +97,7 @@ connected_articles: [ai-elementary-language-education-review-2026, guo-ai-litera
 
 教学遵循建构主义逻辑，但对象是智能体而非纸张。智能体出现在 25 项研究中的 15 项，以软件为核心的设备 8 项，非插电活动 3 项；Teachable Machine、Jibo、Cozmo 与 Alexa 让儿童无需写代码就能训练模型。在 16 项指明框架的研究中，8 项使用建构主义或建构论，6 项使用 ARCS 模型。综述者质疑那种先教基于规则的编程、再教数据驱动学习的常见顺序，因为机器学习要求儿童筛选示例，而不是编写规则。
 
-什么算证据，比教了什么更薄弱。问卷出现在 25 项研究中的 19 项，常常只是关于准备度或意愿的一次性题项，而 25 项中只有 15 项报告了任何学习结果。访谈（11 项）与作品量规（8 项）才是概念理解显现的地方。这正是上文那份经验证的 [[self-assessment|自评]] 量表所立足的基础：一件测量感知能力的可靠工具，置身于一个很少检验表现能力的文献之中。
+什么算证据，比教了什么更薄弱。问卷出现在 25 项研究中的 19 项，常常只是关于准备度或意愿的一次性题项，而 25 项中只有 15 项报告了任何学习结果。访谈（11 项）与作品[[rubrics|量规]]（8 项）才是概念理解显现的地方。这正是上文那份经验证的 [[self-assessment|自评]] 量表所立足的基础：一件测量感知能力的可靠工具，置身于一个很少检验表现能力的文献之中。
 
 一项关于小学科学研究的系统图谱从另一个语料库抵达了同一问题。在 2023 年至 2026 年初 103 篇 Scopus 收录文献中，[[barokah-ai-elementary-science-review-2026|Barokah、Hermita 与 Putra（2026）]]发现结果指标正向情感与调控领域扩展，而认识论结果依旧单薄。很少有研究追问儿童能否把观察与推断分开，或判断 AI 生成主张的限度。他们的评估警告针对这一学段：小学高年级的表现性任务产出的是不完整的解释、图画与手势，而把发展上合理的答案判为错误的评分者，会抹掉形成性价值。两个文献的作者都集中于中国、美国与香港，小学综述还补充指出性别差距，男生报告的自信与准备度更高（Dai 等，2020，转引自 Yim 与 Su）。
 
@@ -99,13 +107,18 @@ connected_articles: [ai-elementary-language-education-review-2026, guo-ai-litera
 
 - **把核验劳动计入成本。** 算术试验中的教师看重现成的练习清单，但把拍摄、等待与修正识别错误列为代价。工作量与增益负相关，其中心理需求最为明显，为 −2.569。
 
+- **让行为层面的关键时刻由成人掌握。** 在取自特殊教育文献的 923 段有案例依据的对话中，11 个辅导系统里表现最强的一个也只在 43.3% 的长期计划中回应了有记录的干预，在案例要求先核验作业时却默认给出安慰（[[tutor-case-bench-challenging-behaviors-2026|Park 等，2026]]）。
+
 - **先培训，再规模化。** 受调查的 302 名土耳其小学教师中，仅 19.2% 接受过任何 AI 培训，而培训与使用频率是与积极看法关联最一致的变量。意愿（M = 3.98）远高于经验（M = 3.00）（[[cigerci-primary-teachers-perceptions-ai-mathematics-2026|Ciğerci 与 Uygun，2026]]）。
 
 - **守住个人知识与共享知识的边界。** 生成的教案看上去像是经过集体验证的实践，却不带任何共同体认可。风险最重地落在新手身上，他们的 [[pedagogy|教学法]] 内容知识仍在形成（[[webb-pck-genai-2026|Webb 等，2026]]）。
 
+- **AI 观察者是专业判断的输入，而非一次评价。** 在按 TEACH Primary 框架评分的 12 段小学课堂视频中，八个 LLM 接口与持证专家的完全一致率都低于 55%，重复运行的结果波动很大，而可靠的模型往往恰恰最不准确 —— 因为它们更看重显性的言语线索，而非学生持续的 [[self-regulated-learning|自我调节]]（[[melo-llm-classroom-observation-teach-2026|Melo 等，2026]]）。
+
 - **先决定数据存放在哪里，再选择模型。** 一台由学校托管、参数量 1B 至 13B 的小型 [[llm|语言模型]]，仅可在校园网内访问、禁止对外流量，用推理深度换取架构层面的隐私。检验标准是领导者能否解释并控制儿童数据发生了什么（[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar 与 Iqbal，2026]]）。
 
 - **把技能而非接触机会当作 [[equity-in-ai-education|公平]] 的杠杆。** 在荷兰 4,497 名六年级学生中，起中介作用的是数字素养，而非 AI 使用强度，它连接了背景与 [[learning-gains|成绩]]（[[ai-divide-ses-personality-primary-education-2026|Wang 等，2026]]）。
+韩国的八名计算机科学背景薄弱的小学教师每两周会面一次，持续六个月，从挑选工具转向自建测验生成器、数据收集应用与对话伙伴（[[noh-curators-creators-vibe-coding-cop-2026|Noh，2026]]）。他们把一次性的技术培训描述为此后再未回去使用的东西，并把这一转变归功于一些小的成功体验，以及一个可以持续带来未完成工作的固定场所。
 
 ## 关联
 

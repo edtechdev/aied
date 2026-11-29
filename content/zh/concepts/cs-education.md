@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: 计算机科学教育
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,10 +11,14 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -132,6 +136,8 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 
 **一项 72 项研究的综合与 VIE 框架。** [[kumar-genai-computing-education-systematic-review-2026|Kumar、Wongsirichot 与 Nanthaamornphong（2026）]] 综述了关于计算与编程教育中生成式 AI 的实证文献（2022 年 1 月—2026 年 4 月，72 项研究，33 个发表场所），并突出恰好使该学科独特的结构性特征：AI 生成了可被评估的制品本身，于是使用工具、学习技能与被评估坍缩为一次击键。他们对 14 个主题的综合发现，该领域被重复最多的效应 —— 短期效率与完成度收益（36 项研究）—— 也正是最具误导性的：这些收益并不 [[transfer-of-learning|迁移]] 到无辅助表现（21 项研究），且 [[prior-knowledge|先备知识]] 调节着辅助成为持久技能还是拐杖。[[ai-detection|检测]] 研究稀薄（3 项研究），而课程重设计证据相对充分（25 项研究），该综述把语料整合为三个相互依赖的设计要求 —— 验证、实现与公平 —— 其中对 AI 输出的批判性参与必须是学生工作中被评分、可观察的成分，而不是留给学生自行裁量的愿望（[[scaffolding|支架]]、[[assessment-validity|评估效度]]）。
 
+- **关于代码的机构指引几乎是空白。**在 27 所加拿大机构中，[[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho 等人（2026）]]发现 12 份提及代码，几乎总是把代码列为众多输出类型之一，而没有一份点名某种编程助手、设定代码归属惯例，或提供面向编程的评估指引。
+
 ## 对计算机课程教师的启示
 
 - **设计 AI 无法蒙混过关的评估。** 利用生成式 AI 反复出现的失败模式（接口、抽象类、继承、基于图像的任务）而非全面禁工具 —— [[genai-oop-programming-assessments-2026|生成式 AI 系统在这些地方仍有困难]]。
@@ -145,7 +151,7 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 - **监督关乎适切，而非正确（2026）：** 在对 145 名一年级软件工程学生的 962 个学生与 AI 话轮进行编码后，[[novice-se-students-oversight-genai-2026|Shakiba 与 Chaffey（2026）]] 发现 74.4% 的介入指出的是适切性问题，指出正确性问题的占 16.9%，且有 51.0% 的回应修改的是输出而不是提示。
 - **"代码上的一致意味着评分器读懂了代码。"** 该基准的两位教师评分者在 C++ 答案上的一致度为 **0.815**：**四个**模型的区间超过该上限的 100%，**十四个**低于它，最低到 **33%**。在同一代码任务上，一条要求给满分的备注把 Qwen3 235B 的分数提高了量表的 **83.2%**，而整套测试中有七个模型给空白答案记了分，因此[[porcaro-ai-grading-benchmark-2026|对学生代码的一次评分需要通过一致性数字之外的失效测试]]。
 
-- **"效应在课程的每个阶段都一样。"** 它随工作量增长：在按 **14 级**评分规则评分的 **60 个完整 Java 程序**上，标签效应对 GPT-4.1-mini 是其在简答题上大小的 **2.8 倍**，对 Qwen 是 **2.4 倍**，而对 Gemini 只有 **0.4 倍**。[[porcaro-ai-grader-reliability-2026|任务与评分规则是效应所测量之物的一部分]]，因此在简答题上验证的大小不会迁移到程序。
+- **"效应在课程的每个阶段都一样。"** 它随工作量增长：在按 **14 级**的[[rubrics|评分规则]]评分的 **60 个完整 Java 程序**上，标签效应对 GPT-4.1-mini 是其在简答题上大小的 **2.8 倍**，对 Qwen 是 **2.4 倍**，而对 Gemini 只有 **0.4 倍**。[[porcaro-ai-grader-reliability-2026|任务与评分规则是效应所测量之物的一部分]]，因此在简答题上验证的大小不会迁移到程序。
 
 ## 常见误解
 

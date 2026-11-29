@@ -1,7 +1,7 @@
 ---
 title: "Educação e formação profissional"
 created: "2026-09-17T14:04:23-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 technology: [human-in-the-loop-ai, intelligent-tutoring, simulation]
 assessment: [authentic-assessment]
@@ -11,10 +11,14 @@ audience: [instructors, curriculum designers, institutions]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/vocational-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -48,13 +52,15 @@ Seus vizinhos nesta base de conhecimento diferem principalmente em escopo. A [[p
 
 O que é distintivo na IA na EFP é uma lacuna entre o que o setor diz que quer e o que constrói: a [[constructivist|teoria construtivista]] é amplamente professada, enquanto sistemas behavioristas de treino e prática dominam e designs de agência de quem aprende permanecem raros. A questão recorrente de design não é se a IA consegue entregar instrução, mas se ela consegue absorver as partes da aprendizagem vocacional que são caras de prover com pessoal — cenários realistas, feedback oportuno, contrapartes encenadas, evidência oral — sem deslocar a prática que produz competência.
 
+Um currículo que segue o que quer que a ferramenta agora executa corre o risco de [[deskilling|perda de habilidades]] no ofício que pretende modernizar.
+
 ## Como a IA aparece na educação e formação profissional
 
 - **Uma base de evidências jovem, fragmentada e geograficamente concentrada.** A primeira [[meta-analysis-systematic-review|revisão sistemática]] de IA na EFP ([[ai-vocational-education-training-review|Deutscher, 2026]]) identificou 26 estudos empíricos publicados entre 2015 e 2026 por meio de ERIC, Web of Science e Elicit sob as diretrizes PRISMA: nove de domínio técnico, nove de domínio geral, cinco em administração de empresas e três em saúde. Os cenários eram seis em sala de aula, oito on-line, quatro híbridos e oito baseados em simulação — e nenhum em um local de trabalho, apesar do caráter baseado no trabalho da EFP. Dezessete dos 26 tiveram origem na Ásia; apenas nove estudos compartilhavam pelo menos uma referência e nenhum citava os outros. Cinco eram experimentos aleatorizados e 21 usavam designs pré-experimentais ou quase experimentais, medindo em grande parte desfechos imediatamente após a intervenção, e apenas três deram a quem aprende um papel ativo em um design potencializado por IA. Os autores alertam sobre uma "Armadilha de Turing" educacional — usar IA para replicar a instrução humana em vez de aumentar o [[human-in-the-loop-ai|julgamento humano]] — e pedem casos de falha e condições de fronteira em lugar da narrativa de sucesso prevalecente.
 
 - **A simulação absorve o papel escasso.** O [[astra-atco-training-simulator|Chew et al. (2026)]] mira uma restrição de capacidade no treinamento de controle de tráfego aéreo: os *simpilots*, instrutores humanos especializados que encenam tanto pilotos quanto controladores em um espaço aéreo simulado. O ASTRA substitui simpilotos autônomos movidos por [[llm|LLM]], mantendo a complexidade do cenário ao mesmo tempo que remove o gargalo de pessoal e habilita prática [[adaptive-learning|adaptativa]] em escala. É uma descrição de sistema, e não um ensaio de eficácia, mas nomeia um mecanismo que recorre ao longo da IA na EFP: onde o insumo escasso é um humano qualificado encenando uma contraparte, um agente pode assumir o papel e deixar a prática se expandir.
 
-- **Trabalho de projeto imersivo e com apoio de agentes pode elevar a capacidade de design — seletivamente.** O [[ai-ive-pbl-vocational-design-creativity-2026|Jin (2027)]] especifica o AI-IVE-PBL, um modelo de quatro dimensões e cinco fases (descoberta, envisionamento, modelagem, comunicação, refinamento) conduzido em RV com um assistente humano digital sustentado por LLM em um curso de design de interiores do primeiro ano em uma faculdade profissional chinesa. Em um quase experimento de dois grupos de 12 semanas (63 respostas válidas; 31 contra 32), a condição imersiva-agente pontuou mais alto em capacidade de design (η²p = 0,138) e capacidade criativa (η²p = 0,111) sob ANCOVA, com engajamento cognitivo d = 0,90, [[student-engagement|engajamento comportamental]] d = 0,75, motivação d = 0,74, satisfação d = 0,69, e carga cognitiva menor (d = −0,52). Pensamento inovador e engajamento afetivo não alcançaram significância, atribuído pelos autores a tetos de curto prazo sobre padrões cognitivos entrincheirados. Todo desfecho é [[self-report-measures|autorrelato]], sem artefatos de design nem avaliações de especialistas. Lido contra o [[genai-xr-architectural-design-education-2026|Xiao et al. (2026)]], onde um pipeline de [[generative-ai|IA generativa]] mais RV produziu [[self-efficacy|autoeficácia]] de design em declínio e nenhuma vantagem em painel cego, a diferença parece menos estar no hardware do que em quem detém a estrutura de fases e a rubrica.
+- **Trabalho de projeto imersivo e com apoio de agentes pode elevar a capacidade de design — seletivamente.** O [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2027)]] especifica o AI-IVE-PBL, um modelo de quatro dimensões e cinco fases (descoberta, envisionamento, modelagem, comunicação, refinamento) conduzido em RV com um assistente humano digital sustentado por LLM em um curso de design de interiores do primeiro ano em uma faculdade profissional chinesa. Em um quase experimento de dois grupos de 12 semanas (63 respostas válidas; 31 contra 32), a condição imersiva-agente pontuou mais alto em capacidade de design (η²p = 0,138) e capacidade criativa (η²p = 0,111) sob ANCOVA, com engajamento cognitivo d = 0,90, [[student-engagement|engajamento comportamental]] d = 0,75, motivação d = 0,74, satisfação d = 0,69, e carga cognitiva menor (d = −0,52). Pensamento inovador e engajamento afetivo não alcançaram significância, atribuído pelos autores a tetos de curto prazo sobre padrões cognitivos entrincheirados. Todo desfecho é [[self-report-measures|autorrelato]], sem artefatos de design nem avaliações de especialistas. Lido contra o [[genai-xr-architectural-design-education-2026|Xiao et al. (2026)]], onde um pipeline de [[generative-ai|IA generativa]] mais XR produziu [[self-efficacy|autoeficácia]] de design em declínio e nenhuma vantagem em painel cego, a diferença parece menos estar no hardware do que em quem detém a estrutura de fases e a [[rubrics|rubrica]].
 
 - **A avaliação é onde o problema da autenticidade é mais agudo.** O [[ai-supported-oral-assessment-tvet-2026|Adams (2026)]] documenta o AkoVoice, testado em quatro turmas de Nível 3 de Automotiva e uma de Nível 3 de Engenharia, projetado de modo que a IA traz à tona a evidência da rubrica enquanto o avaliador humano julga. Dos 33 aprendizes pesquisados, 21 (64%) concordaram que a tarefa de voz era realista e a mesma proporção disse que ela dava uma forma clara de comunicar o que sabiam; ninguém discordou que falar em tempo real se ajustava melhor a esta [[authentic-assessment|avaliação autêntica]] que um portfólio escrito. As contagens de palavras para perguntas idênticas variaram de cinco a oito vezes entre aprendizes sem melhorar a acurácia em perguntas factuais, e nove aprendizes respondendo em 2 a 13 palavras foram todos marcados corretamente, o mais curto sendo duas palavras, "3500 kgs", correspondidas por valor. Um ciclo completo de captura, armazenamento, elaboração de julgamento por IA e relato pelo professor rodou off-line em um único laptop Windows com 8 GB de memória gráfica (Mistral 7B via Ollama, faster-whisper, Chatterbox), avaliando até 12 aprendizes ao mesmo tempo em uma oficina onde a estrutura de aço derrota o wifi, com gravações criptografadas e apagadas após 90 dias. O artigo observa que a Lei de IA da UE trata a IA que avalia resultados de aprendizagem em formação profissional como de alto risco, enquanto a Nova Zelândia não tem framework de TVET específico do setor.
 

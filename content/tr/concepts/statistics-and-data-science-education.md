@@ -1,7 +1,7 @@
 ---
 title: İstatistik ve Veri Bilimi Eğitimi
 created: "2026-10-27T03:55:12-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
@@ -10,10 +10,14 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-21T05:39:02-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-26"
@@ -56,6 +60,8 @@ Sınır kenarlarda temiz değildir. İstatistiksel programlama çoğu kurumda [[
 ## Üretilmiş yapıtlar ve geçerlilik sorunu
 
 Bu koldaki en keskin kanıt, üç veri bilimi dersinde LLM tarafından üretilmiş [[retrieval-spacing-interleaving|hatırlama alıştırmalarının]] yapı geçerliliği denetimidir ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]). 10 haftalık bir çalışma boyunca modelin Kolay, Orta ve Zor etiketleri, soruların yanında ürettiği Bloom düzeyleriyle neredeyse kusursuz biçimde örtüşmüş ve öğrencilerin gerçekte nasıl performans gösterdiğiyle esasen ilişkisiz kalmıştır. Etiketler güçlüğü değil soru biçimlendirmesini betimlemiştir; bu da [[assessment-validity|geçerliliği]] asıl kaygı haline getirir: üretilmiş madde üst verisi, bir öğretim elemanı ona güvenmeden önce öğrenci yanıt verisine göre kalibre edilmelidir ve onu *tutarlı* gösteren korelasyonel yapı, aynı adımda aynı model tarafından üretilir. Aynı çalışma, öğrencilerin hata ayıklama ve kavram soruları için [[llm|LLM’leri]] yoğun biçimde kullandığını ve yüksek memnuniyet bildirdiğini, buna karşılık algıladıkları derin öğrenme faydasının dönem boyunca azaldığını bulmuştur — memnuniyet ile öğrenme aynı sınıfta birbirinden ayrılmaktadır.
+
+Zou, Oliveira ve Chee bir etiket değil otomatik bir filtre ekler: 315 veri bilimi Parsons problemi için LLM tarafından yazılmış 1.260 çeldiriciden 750’si (%59,52) her denetimi geçmiş ve derlenenlerin %90,78’i ayrıca programın çıktısını değiştirmiştir ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]). Dört doğrulanmış örnek, derlenebilirliği göreli olarak %10,91 artırmış; ancak kazanç anlamsal hedeflemeye yalnızca mantık temelli çeldiricilerde ulaşmış, yöntem temelli ikameler geride kalmıştır; dolayısıyla denetimin hata türünü bir parametre olarak alması gerekir.
 
 İkinci kol verinin kendisine ne olduğunu sorar. Sentetik veri üretimi [[personalized-learning|kişiselleştirmeye]] bir yol olarak sunulur: bir veri kümesini öğrencinin ilgi alanlarına, öğrenme hedefine ve beceri düzeyine uydurmak, gerçek veri kümelerinin nadiren karşıladığı üç yönlü bir kısıttır. Bundan doğan tasarım, dil modeli ajanlarının açık bir veri üretme mekanizması belirlemesini — değişkenler, yönlü döngüsüz bir grafik (DAG), dağılımlar, katsayılı formüller — ve bir programın bunu yürütmesini öngörür; böylece süreç opak bir üreteç yerine incelenebilir ve yeniden üretilebilir olur. Sınırı yazarların kendisi belirtir: sentetik veri dünya hakkında sonuçları destekleyemez ve veri toplama, ölçme ile [[research-methods-aied|çalışma tasarımını]] öğretemez; dolayısıyla yaklaşım gerçek veriyi tamamlar, onun yerini almaz. Bu sınır istatistik eğitimi için rastlantısal değildir. PPDAC’nin birinci ve ikinci sıraya koyduğu döngü parçasıdır.
 

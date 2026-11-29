@@ -1,7 +1,7 @@
 ---
 title: ہمدردی
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -11,10 +11,14 @@ audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/empathy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -47,6 +51,8 @@ AI تین الگ مقامات پر داخل ہوتا ہے، اور انہیں م
 3. **ہمدرد اداکار کے طور پر AI۔** [[conversational-ai|وہ چیٹ بوٹس]] جو مریض، کوچ یا ساتھی کا کردار ادا کرتے ہیں اور سمجھدار لگنے کے لیے ڈیزائن کیے جاتے ہیں، جس سے یہ سوال اٹھتا ہے کہ ہمدردی حقیقی ہے، مظاہرہ ہے، یا انسانی رابطے کا متبادل۔
 
 پہلے دو سیکھنے والوں کے بارے میں ہیں؛ تیسرا نظاموں کے بارے میں۔ جو صفحہ انہیں ملا دے گا وہ ایسے دعوے پیدا کرے گا جیسے ”AI ہمدردی بہتر بناتا ہے“ جن کے تین مختلف مطلب ہوں گے۔
+
+[[deskilling|مہارت کا زوال]] جذباتی میدان تک بھی پہنچتا ہے، جب ہمدردی ہی کسی مشین کے حوالے کر دی جائے۔
 
 ## کیا ہمدردی سکھائی جا سکتی ہے؟
 

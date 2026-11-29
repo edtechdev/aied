@@ -1,7 +1,7 @@
 ---
 title: Psikoloji Eğitimi
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -14,10 +14,14 @@ connected_concepts: [social-sciences-education, humanities-education, ai-literac
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-24T18:20:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-21"
@@ -56,7 +60,7 @@ Değerlendirme üretimi ikinci bir iptir. [[baudin-ai-generated-mcq-psychology-e
 
 İstatistik üçüncüsü ve en iyi kanıtlanmış müdahaledir. [[ai-tutor-statistical-programming-adoption-2026|Préau ve arkadaşları]], Tübingen'deki psikoloji lisans öğrencileri için bir dönem boyunca süren bir R programlama dersinde, önceden kaydedilmiş bir [[longitudinal-research|boylamsal tasarım]] ile, öğretmenden yanıt vermeye değil yönlendirmeye yönlendirilmiş bir modelle, özel olarak geliştirilmiş bir "R-Tutor" dağıtmıştır.
 
-Derlenmiş bir cilt aynı soruyu çalışma çalışma değil, ders ders ele alır. [[integrating-generative-ai-in-psychology-courses|Psikoloji Derslerine Üretken Yapay Zeka Entegrasyonu]] Society for the Teaching of Psychology'ten yirmi bir raporu, öğretim üyesinin öğreteceği derslere göre düzenler: temel ve kesişimli dersler, klinik ve danışmanlık ile istatistik içeren araştırma yöntemleri. Kitabın bölümleri çalışma değil, uygulayıcı raporlarıdır ve kanıtları düzensizdir. Ancak buradaki deneysel literatürün veremediği şeyi, yani belirli sınıflarda işletilen tasarımları sunar. İçlerinde üç taahhüt yinelenir: öğrencilerin aracı değerlendirecekleri bir şeye sahip olmaları için erişimi aşamalı kılmak, doğrulamayı zorunlu tutmak ve görünür kılmak, ve öğretim üyesinin aracı ne zaman kullanmaması gerektiğine dair kararını hedeflenen sonuç saymak.
+Derlenmiş bir cilt aynı soruyu çalışma çalışma değil, ders ders ele alır. [[integrating-generative-ai-in-psychology-courses|Psikoloji Derslerine Üretken Yapay Zeka Entegrasyonu]] Society for the Teaching of Psychology'ten yirmi bir raporu, öğretim üyesinin öğreteceği derslere göre düzenler: temel ve kesişimli dersler, klinik ve danışmanlık ile istatistik içeren [[research-methods-aied|araştırma yöntemleri]]. Kitabın bölümleri çalışma değil, uygulayıcı raporlarıdır ve kanıtları düzensizdir. Ancak buradaki deneysel literatürün veremediği şeyi, yani belirli sınıflarda işletilen tasarımları sunar. İçlerinde üç taahhüt yinelenir: öğrencilerin aracı değerlendirecekleri bir şeye sahip olmaları için erişimi aşamalı kılmak, doğrulamayı zorunlu tutmak ve görünür kılmak, ve öğretim üyesinin aracı ne zaman kullanmaması gerektiğine dair kararını hedeflenen sonuç saymak.
 
 ## Klinik ve danışmanlık eğitimi
 
@@ -83,6 +87,8 @@ Bu çalışmaların her biri, psikoloji öğrencisi olan öğrenciler hakkındad
 Eğitimde YZ araştırması, bundan çok önce inşa edilmiş küçük bir psikoloji kuramları kümesi üzerinde yürür. Bunları adlandırmak önemlidir, çünkü her biri bir aracın yardımcı olup olmadığı konusunda farklı bir şey öngörür.
 
 [[cognitive-offloading|Bilişsel boşaltma]], çabayı ortadan kaldıran bir aracın beraberindeki öğrenmeyi de ortadan kaldırdığını söyler. [[productive-failure|Üretken başarısızlık]], yanıttan önceki mücadelenin öğretimin gerçekleştiği yer olduğunu söyler. [[scaffolding|İskeleme]], yardımın basitçe sağlanmakla kalmayıp zamanlanması ve geri çekilmesi gerektiğini söyler. Bir çalışma üçüne de atıfta bulunabilir ve yine de hiçbirini karşılamayan bir araç tasarlayabilir, bu yüzden kuram giriş bölümünden çok yöntem bölümüne aittir.
+
+Üç yenisi daha kişiyi ve grubu görüş alanına getirir. [[mindset|Zihniyet]], yeteneğe sabit bir şey olarak davranılıp davranılmadığını; [[belonging|aidiyet]], öğrencinin bir üye sayılıp sayılmadığını; [[theory-of-planned-behavior|planlı davranış teorisi]] ise belirtilen bir niyetin eyleme dönüşüp dönüşmediğini sorar. Her biri farklı bir başarısızlığı açıklar — vazgeçen bir öğrenciyi, geri çekilen bir öğrenciyi, doğru şeyi söyleyip başka türlü davranan bir öğrenciyi — ve hiçbiri aracın bir özelliği değildir.
 
 Burada en sık tekrarlanan çerçeveler bilişsel bireysel olanlardır: [[self-regulated-learning|öz-düzenleyen öğrenme]] ve [[metacognition|üstbiliş]], öz-yeterlik, motivasyon için [[self-determination-theory|öz-belirlenme kuramı]] ve [[feedback|geri bildirimin]] [[feedback-literacy|okuryazarlık]] varyantı. Yukarıdaki bölümdeki çalışmalar bu örüntünün tipik örnekleridir: her biri bu aileden bir kurgu alır, onu mekanizma olarak ölçer ve yolun hangi yöne gittiğini bildirir. Akkurt istisna ve daha ilginç olanıdır: bir adayın bir önerme edinmek yerine bir uygulamayı prova ettiği [[situated-learning|yerleşik]] bir tasarım.
 

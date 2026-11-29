@@ -1,16 +1,20 @@
 ---
 title: "Konuşma Tabanlı Yapay Zeka"
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -51,6 +55,8 @@ Konuşma tabanlı yapay zeka (CAI), sözlü ya da yazılı diyalog sürdüren ya
 **Sohbet botlarından öğretmenlik ajanlarına.** CAI, kural tabanlı SSS sohbet botlarından [[intelligent-tutoring|öğretmenlik odaklı]] [[pedagogical-agent|ajanlara]] doğru evrimleşmiştir. [[conversational-ai-tutors-framework|Konuşma tabanlı YZ öğretmenleri çerçevesi]], kanıtlanmış ITS [[ai-technologies|teknolojileri]]nin ([[knowledge-tracing|bilgi i̇zleme]], duygu tespiti, [[student-modeling|öğrenci modelleme]]) üretken öğretmenleri çapalaması gerektiğini, esnek diyalogu ise [[generative-ai|üretici YZ]] tarafından sağlanması gerektiğini savunur. [[measuring-llm-tutors-teach-vs-solve|LLM öğretmenlerin öğretip öğretmediği]] ve [[stanford-evidence-base-ai-k12-2026|öğretmenliğe özgü ile genel yapay zeka]] üzerine yapılan araştırmalar, pedagojik açıdan tasarlanmış [[guardrails|güvenlik rayları]] önlemlerinin önemli olduğunu göstermektedir: sıradan genel sohbet botlar akıl yürütmeyi kısa devre yaptırabilirken yapılandırılmış öğretmenler [[desirable-difficulties|verimli çabayı]] korur.
 
 Problem ve proje tabanlı öğrenme çalışmalarında, genel sohbet botları, ders platformlarına ya da sanal hastalara özgüleştirilmiş sistemlere göre daha büyük bir bileşik etki üretmiştir (g = 0,970 karşı 0,455); bu durum, dağıtım biçiminin özel tasarımdan daha önemli olabileceğini düşündürür ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen ve ark. (2026)]]).
+
+Ters sıralama, ısmarlama sistem platformda barındırılmak yerine [[curriculum-design|müfredata]] göre uyarlandığında ortaya çıkar. 2.440 ortaöğretim öğrencisiyle ön kayıtlı bir Flaman [[rct|rastgele denemede]], genel amaçlı bir sohbet botu geleneksel öğretimden ayırt edilemeyen öğrenme sonuçları üretti (−0,004 SD). Belirli finansal okuryazarlık modülü için inşa edilmiş bir sohbet botu ise bunları 0,126 SD yükseltti ve aradaki fark tamamlamadan geçti: uyarlanmış araç, %23,8’lik bir tabana karşı modül tamamlamayı 13,2 puan artırdı; genel araç artırmadı ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Rastgele örneklemin yalnızca %25,3’ü tam bir son test verisi sağladı, dolayısıyla tahmin bu eksik puanların nasıl ele alındığına dayanır. İki sonuç birbiriyle uyumludur: havuzlanmış bir [[meta-analysis-systematic-review|meta-analiz]] araç türünün ortalama etkisini tahmin ederken, bu deneme belirli bir müfredata göre tasarlamanın getirisini ölçer — ve yalnızca uyarlanmış teklif, aksi hâlde bırakacak öğrencileri kazandı.
 
 [[benchmark|Kıyaslamalar]], iskelelemenin ne ölçüde benimsendiğini abartıyor olabilir: dokuz veri kümesindeki 9.490 sohbet üzerinde yapılan çalışmada, gerçek dağıtımlardaki öğrenciler sohbet botunun pedagojik çerçevelemesini önemsiz düzeyde bir kişilerarası maliyetle atlayarak etkileşimi kendi hedeflerine doğru yönlendirmiştir — bu, kopma yerine araca yönelik bir [[help-seeking|yardım arama]] hamlesidir ([[rethinking-scaffolding-llm-tutors|Neagu ve ark. (2026)]]).
 

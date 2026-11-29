@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -32,6 +36,7 @@ connected_articles: [benau-effort-legitimate-academic-work-genai-2026, mcclanaha
 connected_videos: [rethinking-academic-integrity]
 connected_podcasts: [integrity-designed-not-enforced]
 ---
+
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
 > **Liêm chính học thuật** - khung đạo đức chi phối công việc học thuật trung thực trong thời đại AI. Cơ sở kiến thức ghi lại cách khái niệm này đã được định khung lại bởi [[generative-ai|AI sinh tạo]]: từ một vấn đề [[ai-detection|phát hiện đầu ra không trung thực]] sang một vấn đề thiết kế, nhằm làm cho công việc trung thực trở nên hữu hình, có thể kiểm chứng và đáng để thực hiện. [[research-methods-aied|Nghiên cứu]] về liêm chính học thuật trong lĩnh vực này đã tiến hóa từ các cách tiếp cận lấy phát hiện làm trung tâm sang việc thiết kế lại đánh giá một cách nền tảng, quản trị do sư phạm dẫn dắt, và [[ai-literacy|dạy học sinh cách sử dụng AI tốt]] thay vì chỉ giám sát xem các em có dùng nó hay không.
@@ -154,6 +159,8 @@ Con đường thứ ba nằm giữa phát hiện và thiết kế lại. [[akcap
 Trao bút cho sinh viên tạo ra một ranh giới chặt hơn là áp đặt một ranh giới. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] cho 72 sinh viên ở ba lớp của một khóa viết kinh doanh đại học bắt buộc cùng viết chính sách AI của khóa rồi viết bản mô tả phạm vi công việc cho một trợ lý có tên. Mọi danh sách đều loại trừ việc sao chép-dán không khai báo, để trợ lý làm hết bài tập, và nguồn do AI bịa ra, trong khi 81% thuê trợ lý cho các câu hỏi luyện tập và hiệu đính. Các ranh giới đọc lên như quyền tác giả chứ không phải sự tuân thủ, và chúng biến "tôi có được dùng AI không" thành "việc này có nằm trong phạm vi công việc không".
 
 Cách định khung liêm chính còn có một hoa lợi hành vi: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao và cộng sự, 2026]] phát hiện mối quan tâm về liêm chính học thuật là cấu trúc duy nhất làm giảm việc sinh viên ngành kỹ thuật Philippines chuyển sang GenAI thay cho việc tìm kiếm sự giúp đỡ từ con người, nên một cách định khung liêm chính mang tính giáo dục bảo toàn nguồn hỗ trợ từ con người mà lệnh cấm để nguyên.
+
+Sự chuyển dịch này tiêu tốn thời gian của giảng viên: việc xây dựng lại một học phần ICT đại học quanh các bài kiểm tra trực tuyến ngắn hằng tuần, các bài nộp bản nháp và một bài thuyết trình vấn đáp ở Tuần 11 đã tạo ra một sự gia tăng đáng kể trong khối lượng công việc của giảng viên. Chính các tác giả coi sự gia tăng đó là có chủ ý chứ không phải ngẫu nhiên, gọi áp lực mà nó làm dịu đi là sự mệt mỏi vì AI, và đọc sự mệt mỏi ấy như một triệu chứng của thiết kế đánh giá theo hướng đầu ra, có tính quyết định cao, chứ không phải của các công cụ ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Các kết nối
 

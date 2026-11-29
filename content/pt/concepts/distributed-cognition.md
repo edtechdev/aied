@@ -1,16 +1,20 @@
 ---
 title: Cognição distribuída
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-08T11:45:14-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-07T13:45:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -37,7 +41,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 
 ## Introdução
 
-Este é um conceito de teoria da aprendizagem dentro da vertente de [[learning-theories|teorias da aprendizagem]] da base de conhecimento, intimamente relacionado a [[embodied-learning|aprendizagem incorporada]], [[situated-learning|aprendizagem situada]] e [[cognitive-offloading|offloading cognitivo]]. A cognição distribuída (DCog), originária do trabalho de Edwin Hutchins e colegas, descreve como processos cognitivos como memória, raciocínio e [[problem-solving|resolução de problemas]] se espalham por múltiplos agentes e sistemas materiais, em vez de residirem numa única cabeça. Na [[ai-education|educação em IA]], isso importa porque os sistemas de IA funcionam cada vez mais como parceiros cognitivos genuínos que carregam parte da carga de pensamento, levantando a questão de *onde* a aprendizagem de fato acontece e *quem* é responsável.
+Este é um conceito de teoria da aprendizagem dentro da vertente de [[learning-theories|teorias da aprendizagem]], intimamente relacionado a [[embodied-learning|aprendizagem incorporada]], [[situated-learning|aprendizagem situada]] e [[cognitive-offloading|offloading cognitivo]]. A cognição distribuída (DCog), originária do trabalho de Edwin Hutchins e colegas, descreve como processos cognitivos como memória, raciocínio e [[problem-solving|resolução de problemas]] se espalham por múltiplos agentes e sistemas materiais, em vez de residirem numa única cabeça. Na [[ai-education|educação em IA]], isso importa porque os sistemas de IA funcionam cada vez mais como parceiros cognitivos genuínos que carregam parte da carga de pensamento, levantando a questão de *onde* a aprendizagem de fato acontece e *quem* é responsável.
 
 ## Como a IA desloca a distribuição da cognição
 

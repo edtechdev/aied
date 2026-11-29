@@ -1,7 +1,7 @@
 ---
 title: "Aprendizagem personalizada"
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T09:46:14-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -104,11 +108,13 @@ Bernstein e Sibia (2026) aguçam uma distinção entre personalização de inter
 
 Um terceiro eixo de personalização é o *objetivo*, e é o insumo que planejadores de IA lidam pior. [[personapath-personalized-learning-paths-2026|Liu et al. (2026)]] parearam 2.000 personas sintéticas de quem aprende com um grafo de pré-requisitos de 347 livros-texto e 4.092 conceitos, e pediram a dez LLMs que planejassem, passo a passo, qual conhecimento alguém deveria estudar para alcançar uma unidade-alvo declarada. Os modelos produziram currículos estruturalmente sólidos — o DeepSeek-V3.1 alcançou 90,9% em validade de pré-requisito e [[hallucination-risk|alucinação]] —, mas falharam em adaptá-los a quem aprende: a adaptatividade chegou a no máximo 44,7%, a taxa final de aprovação do DeepSeek-V3.1 foi 29,5% em Educação Básica e 14,6% no Ensino Superior, e remover o campo de domínio da persona custou até 26,1 pontos percentuais de adaptatividade, deixando a validade quase inalterada. Gerar o caminho inteiro em uma única passada em vez de interativamente elevou a validade em até 30,8 pontos, ao mesmo tempo em que cortou a adaptatividade em 28,8. A afirmação "personalizado" é uma afirmação sobre responder ao estado de alguém, e a variável de estado é a parte que esses planejadores podem mais facilmente dispensar — uma contrapartida computacional da preocupação de medição acima.
 
-Um quarto eixo é o *público*, e não o indivíduo: o [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]] regenera uma aula existente para um grupo profissional nomeado (saúde, finanças ou energia), e seus avaliadores especialistas pontuaram as versões enquadradas por indústria 0,32 pontos mais alto em profundidade de personalização (3,97 contra 3,65), enquanto a calibração de público ficou atrás (3,52). Adequar a uma coorte em vez de a um indivíduo é uma forma de personalização mais barata e mais tratável, mas a rubrica que a mediu avaliou adequação julgada, e não desfechos de quem aprende.
+Um quarto eixo é o *público*, e não o indivíduo: o [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]] regenera uma aula existente para um grupo profissional nomeado (saúde, finanças ou energia), e seus avaliadores especialistas pontuaram as versões enquadradas por indústria 0,32 pontos mais alto em profundidade de personalização (3,97 contra 3,65), enquanto a calibração de público ficou atrás (3,52). Adequar a uma coorte em vez de a um indivíduo é uma forma de personalização mais barata e mais tratável, mas a [[rubrics|rubrica]] que a mediu avaliou adequação julgada, e não desfechos de quem aprende.
 
 A personalização pode superar um apresentador humano: em um curso online grande (493 respondentes), os estudantes classificaram vídeos personalizados gerados por IA acima dos gravados por humanos e não personalizados (classificação média 2,26 contra 2,69) e 88,4% classificaram algum vídeo personalizado em primeiro lugar, contra 73,8% para os gravados por humanos ([[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]]).
 
 A personalização também pode reunir as três variáveis de quem aprende num único pipeline numa plataforma real de segunda língua: [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi et al. (2026)]] combinam modelos de preferência, proficiência e engajamento sobre registros do NedBox de 7.346 aprendizes. Eles ranqueiam materiais com o recomendador leve EASE (AUROC 0,955), rerranqueiam os dez primeiros por estimativas de proficiência do DeepIRT (melhor MCC 0,34) e filtram itens que uma floresta de sobrevivência sinaliza como de alto risco de abandono (índice C 0,662). A dificuldade de entrada de cada aprendiz é definida no nível cuja probabilidade prevista de resposta correta fica mais próxima de 0,75.
+
+**A IA generativa reabre a questão dos estilos de aprendizagem sem resolvê-la.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela e Kodagoda (2026)]] revisaram 41 estudos que mapeiam a IA generativa sobre VARK, Kolb, Felder-Silverman e Honey & Mumford, e constataram que o valor está na flexibilidade multimodal — o mesmo conteúdo em vários formatos ao mesmo tempo —, e não em casar uma preferência fixa de estilo. A revisão também registra a crítica de longa data de que as teorias de estilos de aprendizagem carecem de evidência empírica robusta.
 
 ## Quão forte é a evidência
 

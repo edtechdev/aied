@@ -6,10 +6,14 @@ technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
 translation_of: concepts/network-analysis
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -20,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learning-analytics, knowledge-graph, meta-analysis-systematic-review, student-modeling, student-engagement, collaborative-learning, metacognition, ai-literacy, scaffolding, feedback]
 connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-transition-network-analysis-efl-writing-2026, tracing-genai-literacy-interaction-patterns, hao-human-ai-collaborative-problem-solving-cognition, misiejuk-cognitive-offloading-prompting-2026, youtube-frames-chatgpt-education, agency-gap-ai-writing, synthetic-educational-data-structural-fidelity-2026, dang-human-ai-collaboration-competency-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -78,7 +82,8 @@ Ağ yöntemleri, toplulaştırma ölçütlerinin yanıtlayamadığı soruları y
 1. **Ürün temelli ölçütler yerine süreç yöntemlerini tercih edin.** YZ araçlarının öğrenmeyi destekleyip desteklemediğini değerlendirmek için, yalnızca nihai puanlara güvenmek yerine öğrenenlerin gerçekte nasıl katıldığını (benimseme, diyalog, düzeltme) dizi/ağ yöntemleriyle modelleyin.
 2. **Bilişsel yapılandırmayı karşılaştırmak için ENA kullanın.** Farklı öğrenenlerin ya da kiplerin (insan ile YZ) akıl yürütmelerini nasıl yapılandırdığını sorarken, ENA birlikte ortaya çıkış ağlarının doğrudan ve görsel bir karşılaştırmasını sunar — öğrenenlerin fikirleri nasıl bağladığına ilişkin [[student-modeling|öğrenen modellemesi]] için iyi uyum sağlayan bir teknik.
 3. **Otomatik kodlamayı doğrulayın.** Büyük kayıt veri kümeleriyle, [[llm|LLM]] tabanlı sınıflandırma güçlüdür; ancak ağ yapısını yorumlamadan önce insan kodlamasına karşı sınanmalıdır (değerlendiriciler arası uzlaşımı raporlayın).
-4. **Farklılaşmaya göre tasarlayın.** Ağ analizi sıklıkla, *aynı* YZ aracının öğrenen alt gruplarında farklı etkileşim örüntüleri ürettiğini ortaya çıkarır — herkese uyan tek bir değerlendirme yerine uyarlanabilir tasarıma yönelik bilgi sağlar.
+4. **Ortamı bir sistem olarak ele alın.** [[learning-environments-as-systems|Öğrenme ortamları bir sistem olarak]], parçalar ve etkileşimler tablosunu düzeyler arasında işler hâle getirmek için ağ yöntemlerini kullanır.
+5. **Farklılaşmaya göre tasarlayın.** Ağ analizi sıklıkla, *aynı* YZ aracının öğrenen alt gruplarında farklı etkileşim örüntüleri ürettiğini ortaya çıkarır — herkese uyan tek bir değerlendirme yerine uyarlanabilir tasarıma yönelik bilgi sağlar.
 
 ## Simüle Edilmiş İşbirlikçi Diyaloğun ENA ile Doğrulanması
 

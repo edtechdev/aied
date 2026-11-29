@@ -1,7 +1,7 @@
 ---
 title: 윤리
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,10 +9,14 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-21T08:52:26-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -70,6 +74,7 @@ connected_notebooks:
 - **공유된 다차원 구조.** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]]의 여섯 주제 — 자료 윤리, 알고리즘 윤리, 교수법적 윤리에 걸침 — 는 기본 원리(투명성, 책임성, 공정성, 자율성)에서 행동 결과에 이르는 상호 연결된 인과 사슬을 이루며, 책임 있는 AI 사용이 개인의 인식만큼이나 명확한 기관적 로드맵에 의존한다는 것을 강조합니다.
 
 - **윤리적 현저성은 교육 수준과 함께 올라간다.** [[licardo-students-ethical-challenges-genai-2026|Licardo & Šindić(2026)]]는 초등, 중등, 고등 교육에 걸쳐 슬로베니아 학생 1,299명을 설문하고, 생성형 AI 윤리적 난제에 대한 지각된 중요성이 수준에 따라 단조롭게 올라갔다는 것을 발견했습니다. 자기 평정 AI 지식과 친숙도는 탐지 가능한 것을 더하지 않았으므로, 사전 지식이 아니라 수준 축이 윤리적 우려를 조직했습니다.
+- 윤리적 질문은 신뢰를 막기보다 신뢰와 함께 늘어났습니다. 모형에 의존하게 된 예비 교사들에게 저자성과 책임성이 더 절박해졌기 때문입니다. 이 연구는 그 불편함을 윤리적 판단이 발달하는 것으로 읽으므로, 누가 무엇을 설계했는지에 대한 불확실성이 커지는 것은 도입에 대한 저항이 아니라 파트너십의 한 단계를 표시합니다([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
 
 ## 원리에서 기관 거버넌스로
 

@@ -8,12 +8,16 @@ page_kind: [framework]
 audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-08T07:31:21-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 translation_of: "concepts/samr-model"
-source_updated: "2026-11-02T09:55:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -46,9 +50,9 @@ SAMR descrie profunzimea transformării tehnologice a sarcinilor de învățare.
 
 SAMR este adesea împerecheat cu [[icap-framework|cadrul ICAP]], pentru că cele două se aliniază: cele patru scenarii de la gătit la învățare din [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall & Panadero (2026)]] cartografiază modurile de [[student-engagement|implicare]] ICAP pe nivelurile SAMR — ICAP *Pasiv* cu SAMR *Substituire*, *Activ* cu *Augmentare*, *Constructiv* cu *Modificare* și *Interactiv* cu *Redefinire* — ilustrând o progresie de la delegarea pasivă la co-construcția interactivă.
 
-## Dovezi din baza de cunoștințe
+## Dovezi din cercetare
 
-- **Integrarea IA în învățământul superior este în mare parte incrementală, nu transformatoare.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al. (2026)]], într-o recenzie sistematică PRISMA a 22 de studii de intervenție selectate din 959 de înregistrări, au notat integrarea IA cu modelul SAMR și au constatat că cele mai multe studii se grupau la nivelul **Substituire sau Augmentare**, mai puține la Modificare și doar unul apropiindu-se de Redefinire. IA era de obicei introdusă pentru a îmbunătăți practica existentă — dominată de [[automated-assessment|automatizarea evaluării]] și de [[personalized-learning|sprijinul pentru învățarea personalizată]] — nu pentru a reconceptualiza curriculumurile sau [[learning-gains|rezultatele învățării]].
+- **Integrarea IA în învățământul superior este în mare parte incrementală, nu transformatoare.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al. (2026)]], într-o recenzie sistematică PRISMA a 22 de studii de intervenție selectate din 959 de înregistrări, au clasificat integrarea IA cu modelul SAMR și au constatat că cele mai multe studii se grupau la nivelul **Substituire sau Augmentare**, mai puține la Modificare și doar unul apropiindu-se de Redefinire. IA era de obicei introdusă pentru a îmbunătăți practica existentă — dominată de [[automated-assessment|automatizarea evaluării]] și de [[personalized-learning|sprijinul pentru învățarea personalizată]] — nu pentru a reconceptualiza curriculumurile sau [[learning-gains|rezultatele învățării]].
 - **SAMR este o lentilă analitică comună pentru schimbarea [[curriculum-design|curriculumului]] condusă de GenAI.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani et al. (2026)]] cartografiază cinci deplasări curriculare (de la static la dinamic, de la transmitere la capacitate, de la local la [[governance|instituțional]]) pe lentile consacrate, inclusiv SAMR și alinierea constructivă, folosind modelul pentru a clarifica mecanismele [[pedagogy|pedagogice]] prin care GenAI remodelează curriculumul.
 - **SAMR și TPACK ancorează standardele de integrare a tehnologiei de către profesori.** [[crompton-faculty-technology-integration-standards-2026|Crompton et al. (2026)]] își situează cele șase standarde de tehnologie pentru cadrele didactice față de cadrele existente — [[tpack|cunoașterea tehnologic-pedagogică de conținut]], RAT, SAMR, SETI — și față de standarde (ISTE, UNESCO, DigCompEdu), dintre care cele mai multe vizează educatorii [[k-12]] sau doar partea de [[teacher-role|predare]] a rolurilor academice, lăsând un decalaj în dezvoltarea cadrelor didactice din învățământul superior.
 - **SAMR este o țintă a criticii postumaniste.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] critică TPACK, SAMR și modelele de [[ai-literacy|alfabetizare în IA]] pentru că împărtășesc o ontologie umanistă care presupune un învățăcel delimitat, a cărui cogniție este fundamental neschimbată de medierea tehnologică, susținând că aceste cadre instrumentaliste nu pot aborda rolul constitutiv al IA în cogniție.
@@ -64,7 +68,7 @@ Trei cadre sunt frecvent confundate, dar răspund la întrebări distincte:
 - **[[tpack|TPACK]]** descrie *cunoașterea* de care are nevoie un profesor pentru a integra eficient tehnologia — interacțiunea dintre cunoașterea tehnologică, pedagogică și de conținut, extinsă în era IA la AI-TPACK/GenAI-TPACK.
 - **SAMR** clasifică *cât de profund* transformă o tehnologie o sarcină de învățare, de la îmbunătățire la redefinire.
 
-SAMR este cel mai bine înțeles ca o lentilă a profunzimii integrării, folosită în planificare și evaluare, completând teoria adoptării (care explică preluarea) și TPACK (care explică capacitatea profesorului). În era IA, este cel mai productiv folosit pentru a întreba dacă IA generativă este aplicată pentru a îmbunătăți sarcini existente sau pentru a permite sarcini cu adevărat noi — o distincție care traversează cercetarea bazei de cunoștințe despre evaluare și curriculum.
+SAMR este cel mai bine înțeles ca o lentilă a profunzimii integrării, folosită în planificare și evaluare, completând teoria adoptării (care explică preluarea) și TPACK (care explică capacitatea profesorului). În era IA, este cel mai productiv folosit pentru a întreba dacă IA generativă este aplicată pentru a îmbunătăți sarcini existente sau pentru a permite sarcini cu adevărat noi — o distincție care traversează cercetarea privind evaluarea și curriculumul.
 
 ## Implicații pentru practică
 

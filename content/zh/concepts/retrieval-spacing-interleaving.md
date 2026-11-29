@@ -1,7 +1,7 @@
 ---
 title: 提取练习、间隔练习与交错练习
 created: "2026-09-18T12:20:00-04:00"
-updated: "2026-11-18T03:05:31-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 pedagogy: [desirable-difficulties, metacognition, self-regulated-learning, mastery-learning, prior-knowledge, transfer-of-learning]
 foundations: [cognitive-offloading]
@@ -12,10 +12,14 @@ audience: [instructors, learners, instructional designers]
 page_kind: [synthesis]
 confidence: high
 translation_of: concepts/retrieval-spacing-interleaving
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -93,7 +97,7 @@ connected_articles: [adaptive-pretesting-retention, memdora-ai-spaced-repetition
 
 - **小样本与单一情境。** 前测研究的分析样本是一门应用统计课程中的 89 名本科生，每臂 27–34 人；LLM 交互研究 n = 22，采用单组设计，不支持任何因果主张；回授研究有 22 名参与者。前测作者指出，需要跨领域和任务类型复制才能推广。
 - **短或缺失的保持间隔。** 交互深度研究只测试了即时回忆，没有延迟测量，所以它的零结果是专门针对短期保持的零结果。Memdora 的保持优势与 [[llm-interaction-depth-task-quality-recall-2026|LLM 深度分离]] 同样没有在间隔文献所要求的数周跨度上追踪；前测研究的七周窗口是语料库中最长的。
-- **[[self-report-measures|自我报告]]与代理测量。** 前测研究中的练习努力度是一个行为指标，由两名评分者依据量规从对话记录中评分，作者明确指出它不是内部 [[motivation|动机]]状态的测量；LLM 深度测量是一个基于关键词的代理，捕捉的是寻求解释的表面形式而非其质量。
+- **[[self-report-measures|自我报告]]与代理测量。** 前测研究中的练习努力度是一个行为指标，由两名评分者依据[[rubrics|量规]]从对话记录中评分，作者明确指出它不是内部 [[motivation|动机]]状态的测量；LLM 深度测量是一个基于关键词的代理，捕捉的是寻求解释的表面形式而非其质量。
 - **工具与建模局限。** 语料库中的 [[knowledge-tracing|知识追踪]] 模型恰好在间隔决策需要它们的地方失效，作者把过去的成功归因于对全数据集的回顾式拟合，而非贴近部署的验证。双语伴侣的抽认卡质量未经与真实答案核对验证，没有自动事实核查层，而且它根本没有运行过结果研究。
 - **交错练习在此几乎没有直接证据。** 如上所述，语料库不包含分组与交错的对比，只有一项把 Interleaving 作为若干可选策略之一的模拟。
 - **被试群体与内容。** 证据基础集中于 [[higher-ed|高等教育]]、STEM 与统计材料，以及来自几何与多元回归内容的事实—技能区分；这些研究并未确立向 [[k-12|K-12]] 场景、[[humanities-education|人文与写作]]，以及非西方课堂的推广。

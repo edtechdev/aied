@@ -1,6 +1,6 @@
 ---
 title: Ґардрейли (обмежувачі)
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 created: "2026-10-13T21:30:00-04:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 ### 1. Ґардрейли на рівні підказок (патерн «підказка, а не відповідь»)
 
 Проєкт [[generative-ai-guardrails-harm-learning|Bastani]] GPT Tutor показує базовий патерн: підказка вказує моделі **давати підказки, а не відповіді**, і вона наповнена **інформацією, створеною [[teacher-role|викладачем]] для конкретної задачі** (правильне розв’язання, поширені помилки, вказівки щодо зворотного зв’язку), щоб її підказки були точними та перевірними. Пов’язане: [[socratic-method|сократичний]] діалог і покрокові вимоги [[scaffolding|скаффолдинг]], що змушують студента висловлювати думку, перш ніж буде розкрито результат. Це стратегія [[prompt-engineering|інженерія підказок]], що зберігає [[desirable-difficulties|продуктивну боротьбу]].
+
+Межі цього шару архітектурні, а не задані підказкою: репетитор, керований підказками, лишається реактивним, не утримує стану про знання й цілі здобувача та прив’язаний до одного завдання, а не до курикулуму. Ґардрейли пом’якшують шкоду неструктурованого використання, але виміряний вплив на навчання в цій праці близький до нульового, і приріст вона вбачає в проєктованому середовищі ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]).
 
 ### 2. Заземлення знань (RAG)
 

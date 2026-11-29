@@ -1,7 +1,7 @@
 ---
 title: 过程导向评估
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-11-18T03:06:40-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -13,9 +13,13 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -62,7 +66,7 @@ Francis、Rutherford 与 Smith 把同一承诺变成一个可评分的结构：P
 
 过程证据所选的渠道改变可被证明的东西：在同一项 79 名学生的生成式 AI 研究中，较深度的监控与规划在出声思维单元中更常见，而较深度的调节在交互日志中更常见，因此单一记录无法捕捉整个过程（[[metacognitive-processes-genai-interaction-logs-2026|Li 与 Liu（2026）]]）。轨迹也可能与分数直接背离：在 150 段学生-AI 对话中，41% 的作业分数恰为 1.00，而可观察的认知参与各异，因此匹配的分数可能掩盖不同的过程（[[epistemic-ownership-ai-mediated-education-2026|Fábrega（2026）]]）。DraftTrace 通过把按键级过程测量与最终产品及 AI 交互轨迹对齐，为 AI 整合的写作回答同一问题，显示复制粘贴式打字只有在产品与过程被一起阅读时才可辨识（[[drafttrace-ai-writing-analytics-2026|Chandarana 等（2026）]]），这是该领域仍缺乏的行为痕迹测量的一个具体实例。
 
-实践者与框架记述填补了成果物的细节。Uden 与 Hwang（2026）的 LEARN 框架面向 [[problem-based-learning|问题式学习]] [[assessment|评估]]，要求过程导向的评分规则、口头论证、分阶段提交与带 [[ai-use-disclosure|AI 使用披露]]的推理轨迹，并把经由学习日志与出声思维协议的反思视为该序列的 [[metacognition|元认知]]引擎。Moganadas 等（2026）把 AI 透明的过程导向评估列为五个可研究命题之一，要求文档、核验与反思性论证，而非禁止或检测器使用。Padhy（2026）建议捕捉修订历史、交互模式与任务用时，并配以透明披露。Goldstein、Marae-Haj 与 Zidan（2026）报告了同样的成果物在 [[trust|信任]]危机后从实践中浮现：提示记录、文档版本历史、受监控的小组贡献，以及记在纸质笔记本中的反思性"旅程日志"——连同那个平实的发现：课后书面作业已无法再证明学习。
+实践者与框架记述填补了成果物的细节。Uden 与 Hwang（2026）的 LEARN 框架面向 [[problem-based-learning|问题式学习]] [[assessment|评估]]，要求过程导向的[[rubrics|量规]]、口头论证、分阶段提交与带 [[ai-use-disclosure|AI 使用披露]]的推理轨迹，并把经由学习日志与出声思维协议的反思视为该序列的 [[metacognition|元认知]]引擎。Moganadas 等（2026）把 AI 透明的过程导向评估列为五个可研究命题之一，要求文档、核验与反思性论证，而非禁止或检测器使用。Padhy（2026）建议捕捉修订历史、交互模式与任务用时，并配以透明披露。Goldstein、Marae-Haj 与 Zidan（2026）报告了同样的成果物在 [[trust|信任]]危机后从实践中浮现：提示记录、文档版本历史、受监控的小组贡献，以及记在纸质笔记本中的反思性"旅程日志"——连同那个平实的发现：课后书面作业已无法再证明学习。
 
 具体的工具正在浮现：[[stepwise-teacher-diagnosis-math-2026|Kim 等（2026）]]把[[problem-solving|问题求解]]拆分为四个阶段与八个诊断性子技能，使一个[[llm|大语言模型]]能写出针对特定阶段的问题与评分规则；五位教师与 64 名学生用该系统在 90 道题目与 720 个子问题上做了试验，平均系统[[usability-research|可用性]]量表得分为 83.5。
 
@@ -74,19 +78,23 @@ Francis、Rutherford 与 Smith 把同一承诺变成一个可评分的结构：P
 
 对这一风险最清晰的表述来自 Winstone、Gravett 与 Elkington，他们论证，若不把错误连同过程一起视为有价值，过程评估"就有变成表演性的风险，鼓励学生呈现一件精饰的成品，并附上一份事后整理的、关于其形成过程的说明"。他们的回应是让错误与方向的改变本身就可记入成绩，使过程证据成为带有代价的决策的痕迹，而不是事后讲述的故事（[[black-box-assessment-winstone-2026|Winstone 等，2026]]）。
 
+[[pinto-student-ownership-ai-agents-code-2026|Pinto 等（2026）]]从相反的方向抵达了同一设计：由智能体撰写的规格说明与生成的代码，意味着他们交付的成果物不再标示学生的工作。他们主张评的是学生能说明、审阅并解释的东西，而非他们交付的东西，并主张用工具来强制执行工程流程，而不是把它托付给学生或智能体。
+
 ## 一条不同于真实性、也不同于批改的轴
 
 把这些轴分开是重要的，因为混淆它们会使重新设计看起来已完成，而暴露仍在。Sharma（2026）提出了真实性与诚信导向设计之间的互补区分：真实性问的是任务是否映射有价值的实践，而诚信导向设计问的是学习者能否为其决策辩护并承担与学科标准相关的责任——这正是他提供的实践（带注释的决策轨迹、对 GenAI 贡献主张的核验、口头答辩、带版本历史的草稿差异）被选中的原因，它们以所 [[evaluative-judgment|判断]]的可辨识性被选择，而非以其真实性。Espino 与 Espino（2026）对 [[business-education|商业教育]]的十年综述从文献侧得出同样的设计结论，发现该领域正汇聚于真实的、过程可见的任务，它们要求解释、情境应用与迭代精炼，并把在不变的评估结构内部孤立地采用工具视为其最持久的失败。
 
 Salameh（2026）的 Fade-Visibility 矩阵把同一个设计问题与第二个变量相交，即 [[scaffolding|AI 支持是持续还是淡出]]，并点出多数课程的默认组合：从不淡出、且仅以其产品被评估的支持，即沉默依赖（[[salameh-critical-thinking-crisis-higher-ed-review-2026|Salameh，2026]]）。
 
-这一构念也可与证据如何被评分的问题区分开来。[[assessment-validity|效度]]推理是两者相遇之处：Brunnström 与 Palmqvist（2026）论证，当一个 [[conversational-ai|聊天机器人]]能产出看似合理的考试答案时，提交的产品成为学生学习情况的较弱指标——这是一个评估效度问题，而非仅是 [[academic-integrity|诚信]]问题。这与 Yan、Greiff、Lodge 与 Gašević 的 [[genai-performance-vs-learning|表现-对-学习]]论证中处于风险的推断是同一个：一旦援助撤除便缩水的 [[learning-gains|表现增益]]，显示增益存在于工具而非学习者中，而其提议的补救是过程测量，如 [[transfer-of-learning|保持与迁移测验]]，而非即时任务成功。
+这一构念也可与证据如何被评分的问题区分开来。[[assessment-validity|效度]]推理是两者相遇之处：Brunnström 与 Palmqvist（2026）论证，当一个 [[conversational-ai|聊天机器人]]能产出看似合理的考试答案时，提交的产品成为学生学习情况的较弱指标——这是一个评估效度问题，而非仅是 [[academic-integrity|诚信]]问题。这与 Yan、Greiff、Lodge 与 Gašević 的 [[genai-performance-vs-learning|表现-对-学习]]论证中处于风险的推断是同一个：一旦援助撤除便缩水的 [[learning-gains|表现增益]]，显示增益存在于工具而非学习者中，而其提议的补救是过程测量，如 [[transfer-of-learning|保持与迁移测验]]，而非即时任务成功。[[performance-without-capability-genai-assessment-validity-2026|Kearney（2026）]]把同一推理推进为一个二维框架：认知责任与过程可见性各自独立变化，而此处要紧的那种组合，是低责任配上一个完全可见的过程。一份记录了无批判地接受模型输出的完整推理轨迹，仍是替代的证据，这使过程证据成为必要但不充分的条件。
 
 ## 为何检测无法承担这一负载
 
 过程导向评估通常被提议为检测的替代方案，而关于检测的证据解释了原因。[[ai-detection|检测]]文献发现错误率、任务依赖性，以及针对非母语与残障写作者的模式化 [[bias-mitigation|偏差]]；最新的工作得出一个程序性结论：检测器分数可以促使更仔细的审查，但它本身不是一项发现。Munoz 等（2026）展示了这在实践中的代价。对 1,162 项生成式 AI 不当行为指控进行编码后，他们发现最强的证据类型由调查或督导产生，诸如草稿、督导会议与演示等过程证据只出现在那些实践已存在之处——因此在未重新设计的评估中，它干脆是缺失的——而检测器产出在所有类别中获得了最低的证据力评级。设计后果是排序：过程证据必须在案件需要它之前就存在，Weidlich（2026）关于何种推断处于风险的推理从效度侧得出同一点，因为试图通过检测恢复评估安全性的做法引入了与构念无关的变异，而非关于学习者的证据。
 
 评分规则的标准本身可以围绕轨迹重建。[[rubrics-genai-process-based-assessment-2026|Oviedo 与 Díaz（2026）]]把 Biggs 的 3P 模型读作三个评分维度：能动性与批判性监督、对话性脚手架与认知主权，因此被评分的是轨迹，而不是静态成果。
+
+报告中的实践落后于设计论证：在 [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan、Ubilla 与 Mathew（2026）]]编码的 5,091 条实践者帖子中，检测与制裁出现在 43.2% 的记录里，而规划、监控与反思同时出现仅占 2.2%。
 
 ## 设计与工作量成本
 

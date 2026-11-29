@@ -8,12 +8,16 @@ page_kind: [framework]
 audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-08T07:31:21-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 translation_of: "concepts/samr-model"
-source_updated: "2026-11-02T09:55:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -46,7 +50,7 @@ SAMR opisuje głębokość technologicznego przekształcenia zadań uczenia się
 
 SAMR jest często łączony z [[icap-framework|ramą ICAP]], ponieważ oba porządki się pokrywają: cztery scenariusze od gotowania do uczenia się w [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall i Panadero (2026)]] mapują tryby [[student-engagement|zaangażowania]] ICAP na poziomy SAMR — ICAP *Pasywne* z SAMR *Podstawienie*, *Aktywne* z *Rozszerzenie*, *Konstruktywne* z *Modyfikacja* i *Interaktywne* z *Redefinicja* — ilustrując progresję od pasywnego delegowania do interaktywnej ko-konstrukcji.
 
-## Dowody z bazy wiedzy
+## Dowody z badań
 
 - **Integracja SI w szkolnictwie wyższym jest w dużej mierze przyrostowa, a nie transformacyjna.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh i wsp. (2026)]], w przeglądzie systematycznym PRISMA obejmującym 22 badania interwencyjne wybrane z 959 rekordów, ocenili integrację SI modelem SAMR i stwierdzili, że większość badań skupiała się na poziomie **Podstawienia lub Rozszerzenia**, mniej na Modyfikacji, a tylko jedno zbliżało się do Redefinicji. SI wprowadzano zazwyczaj, by ulepszyć istniejącą praktykę — z dominacją [[automated-assessment|automatyzacji oceniania]] i [[personalized-learning|wsparcia uczenia się spersonalizowanego]] — a nie by rekonceptualizować programy nauczania czy [[learning-gains|efekty uczenia się]].
 - **SAMR jest częstą soczewką analityczną w zmianach [[curriculum-design|programu nauczania]] napędzanych przez GenAI.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani i wsp. (2026)]] mapują pięć przesunięć programowych (od statycznego do dynamicznego, od transmisji do zdolności, od lokalnego do [[governance|instytucjonalnego]]) na ugruntowane soczewki, w tym SAMR i konstruktywne dostosowanie, używając modelu do wyjaśnienia [[pedagogy|pedagogicznych]] mechanizmów, przez które GenAI przekształca program nauczania.
@@ -64,7 +68,7 @@ Trzy ramy są często mylone, ale odpowiadają na odrębne pytania:
 - **[[tpack|TPACK]]** opisuje *wiedzę*, której nauczyciel potrzebuje do skutecznej integracji technologii — współgranie wiedzy technologicznej, pedagogicznej i przedmiotowej, rozszerzone w erze SI do AI-TPACK/GenAI-TPACK.
 - **SAMR** klasyfikuje, *jak głęboko* technologia przekształca zadanie uczenia się, od wzmocnienia do redefinicji.
 
-SAMR najlepiej rozumieć jako soczewkę głębokości integracji używaną w planowaniu i ewaluacji, uzupełniającą teorię adopcji (która wyjaśnia przyjęcie) i TPACK (który wyjaśnia kompetencję nauczyciela). W erze SI najowocniej używać go do pytania, czy generatywna SI służy wzmocnieniu istniejących zadań, czy umożliwieniu zadań prawdziwie nowych — rozróżnienie, które przewija się przez badania bazy wiedzy nad ocenianiem i programem nauczania.
+SAMR najlepiej rozumieć jako soczewkę głębokości integracji używaną w planowaniu i ewaluacji, uzupełniającą teorię adopcji (która wyjaśnia przyjęcie) i TPACK (który wyjaśnia kompetencję nauczyciela). W erze SI najowocniej używać go do pytania, czy generatywna SI służy wzmocnieniu istniejących zadań, czy umożliwieniu zadań prawdziwie nowych — rozróżnienie, które przewija się przez badania nad ocenianiem i programem nauczania.
 
 ## Implikacje dla praktyki
 

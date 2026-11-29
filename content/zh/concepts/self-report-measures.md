@@ -1,7 +1,7 @@
 ---
 title: 自我报告测量
 created: "2026-09-12T11:05:00-04:00"
-updated: "2026-11-18T03:04:10-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -14,10 +14,14 @@ connected_faqs: [evaluating-ai-interventions-methods, does-ai-help-students-lear
 confidence: high
 methods: [quantitative-research, research-methods-aied, qualitative-research]
 translation_of: concepts/self-report-measures
-source_updated: "2026-11-16T09:58:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -54,7 +58,7 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 
 ## 自我报告能确立什么、不能确立什么
 
-自我报告很适合态度、信念、意图、对工具的感受、情感状态，以及自我判断的信心或难度。一项对 394 项 GenAI 高等教育研究的范围综述发现，调查量表是最常被报告的评估方法（269 项研究，68.3%），多于测验/小测/评分细则（185，47.0%）与制品分析（167，42.4%）（[[mapping-genai-higher-ed-scoping-review|Lin 等（2026）]]）。它不适合行为，而且它完全无法测量学习：一个人相信自己学到了什么，这本身是一种感受，而本知识库把知觉到的学习当作与[[learning-gains|学习增益]]不同的量来处理。
+自我报告很适合态度、信念、意图、对工具的感受、情感状态，以及自我判断的信心或难度。一项对 394 项 GenAI 高等教育研究的范围综述发现，调查量表是最常被报告的评估方法（269 项研究，68.3%），多于测验/小测/[[rubrics|评分细则]]（185，47.0%）与制品分析（167，42.4%）（[[mapping-genai-higher-ed-scoping-review|Lin 等（2026）]]）。它不适合行为，而且它完全无法测量学习：一个人相信自己学到了什么，这本身是一种感受，而本知识库把知觉到的学习当作与[[learning-gains|学习增益]]不同的量来处理。
 
 其后果是一组在结果部分看起来相似、强度却不同的主张：
 
@@ -79,7 +83,8 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 
 行为轨迹能区分自我报告量表无法区分的学习者：[[cognitive-offloading-llm-synthesis-writing|Poquet 等（2026）]]发现，在论文写作授权比例从 80% 到 2% 的卸载画像之间，自我报告的认知负荷并无显著差异，而卸载最重的学习者仍报告了最高的心理需求。
 
-[[ai-literacy-assessment-misalignment|一项为教师人工智能素养建立平行的自我报告与客观测量的研究]]在 288 名教师的样本中发现了**自我报告因子与客观因子之间的弱一致性（r = 0.07 到 r = 0.24）**，验证性因子分析支持两种测量的构念效度，同时显示出**自我报告因子与客观因子之间的低相关**。两件工具都可信；它们只是测量了不同的东西。在 288 名教师的完整样本中，客观因子与自我报告因子之间的相关性从 r = 0.07 到 r = 0.24，而[[latent-profile-analysis|潜在剖面分析]]发现 43 名教师自评高而在客观测量上得分较低，另有 59 名呈现出相反的模式。
+[[ai-literacy-assessment-misalignment|一项为教师人工智能素养建立平行的自我报告与客观测量的研究]]发现，在 288 名教师的样本中，**自我报告因子与客观因子之间只有弱一致性（r = 0.07 到 r = 0.24）**，验证性因子分析支持两种测量的构念效度，同时显示出**自我报告因子与客观因子之间的低相关**。两件工具都可信；它们只是测量了不同的东西。在 288 名教师的完整样本中，客观因子与自我报告因子之间的相关性从 r = 0.07 到 r = 0.24，而[[latent-profile-analysis|潜在剖面分析]]发现 43 名教师自评高而在客观测量上得分较低，另有 59 名呈现出相反的模式。
+两项题目就足以制造出这一差距。在一项对[[martinez-genai-accessibility-minnesota-educators-2026|明尼苏达州教育者的调查]]中，83.1% 认可“生成式人工智能有益于可及性”这一说法，而 31.9% 报告为此目的使用它。第二道题是“全选”题，因此未勾选把“不使用”与“没有看到该选项”混为一谈——这是题目措辞的产物，而非关于教育者的发现。
 
 [[jin-glat-genai-literacy-assessment|GLAT]]从另一方向得出同一结论：其 20 项基于表现的测验，在一项 83 名学生的被试内研究中预测了在[[generative-ai|生成式人工智能]]支持的学习任务上的表现，**而自我报告的 ChatGPT 素养则没有**。作者的表述直白——这一领域的工具绝大多数依赖自我报告的调查，“它们捕捉到的是知觉到的而非实际的能力，并易于偏差与高估”。
 
@@ -159,6 +164,8 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 - **对照量表给行为打分，而不是询问它。**[[adaptive-pretesting-retention|保持性工作]]把练习投入当作从交互日志导出的行为指标，明确不把它当作内部[[motivation|动机性]]状态的测量。
 - **三角互证。**[[genai-over-reliance-learning-2026|混合方法设计]]与[[mixed-methods-research|混合方法研究]]一般而言用样本量换取把一个数据源与另一个核对的能力；[[ai-vocational-education-training-review|一项职业教育系统综述]]就其失衡有教益，指出在它所考察的量化研究中，2 项完全依赖自我报告，5 项只用客观测量。
 - **测量你关心的结果。**如果主张是关于学习的，[[learning-gains|学习增益]]必须被测量，而不是从满意度推断。
+
+- **把自我报告与记录对照。**[[pinto-student-ownership-ai-agents-code-2026|Pinto 等（2026）]]询问了 33 名软件工程专业学生他们写了什么，并把回答与他们自己的提交历史相比较：所报告的著作归属与提交记录所声明的内容并不相关，因此学生对自己贡献的叙述无法替代记录。
 
 ## 如何阅读一个自我报告的主张
 

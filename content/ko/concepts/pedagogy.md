@@ -1,7 +1,7 @@
 ---
 title: 교수법과 교수 전략
 created: "2026-08-19T17:45:00-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -9,10 +9,14 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:23:33-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -57,6 +61,7 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 지식베이스의 [[research-methods-aied|연구]]는 AI와 교수가 만나는 지점에서 교수법을 여러 방식으로 살핍니다.
 
 - **교수법적 주체로서의 AI.** AI 도구는 교수법을 구현합니다. [[intelligent-tutoring|튜터]]를 [[socratic-method|소크라테스식 문답]]에 기반지우면 학습자가 추론하도록 촉구하는 반면, 답안을 생성하는 챗봇은 직접 제공으로 기본 설정되는 경향이 있습니다(교수법적 태도가 왜 중요한지는 [[reducing-ai-misuse|AI 오용의 감소]] 참고). [[agentic-ai|에이전트형 AI]] 문헌은 에이전트를 교수설계 이론에 근거지우는 것이 날것의 [[prompt-engineering|프롬프팅]]보다 성과가 높다는 것을 보여 줍니다. [[genai-didactic-pedagogical-mediator-2026|Moganadas 외(2026)]]는 이 역할을 형식적으로 재규정합니다. GenAI를 외부 보충물이나 위협으로 두는 교수자-[[student-modeling|학습자 모델]]의 이원적 관계 대신, GenAI가 기관과 이해관계자가 관장하는 공유된 교수적 매개 공간 안에서 경계 지어진 *교수법적-교수적 매개자*로 작동하는 **교수자–학습자–GenAI 삼원 모델**을 제안하며, 이를 통해 학습 매개, 교수자 역할의 전환, AI 리터러시와 학습자 주체성, AI 투명한 [[process-oriented-assessment|과정 중심 평가]], 제도적 [[governance|AI 거버넌스]]에 관한 다섯 가지 연구 가능한 명제를 도출합니다.
+- **근거지음은 양식이 아니라 구조입니다.** [[jeon-isd-agent-bench-2026|ISD-Agent-Bench]]의 생성된 교수설계 시나리오 25,795건에서, 고전적 ISD 프레임워크와 추론을 결합한 에이전트는 이론만 쓰거나 기법만 쓴 구성보다 더 나은 성과를 냈으며, 이는 교수법적 근거지음이 프롬프팅 양식이 아니라 아키텍처적 이점임을 보여 줍니다.
 - **교수법이 AI의 효과를 결정한다.** 되풀이되는 발견은 AI를 *사용하는가*만큼 *어떻게* 사용하는가가 중요하다는 것입니다. [[instructional-guidance-genai-learning|교수적 안내 연구]]와 [[generative-ai-guardrails-harm-learning|가드레일을 둔 튜터 RCT]]는 같은 AI가 교수법적 포장(답 대신 힌트, 구조화된 사용 대신 개방된 사용)에 따라 해가 되기도 하고 도움이 되기도 한다는 것을 보여 줍니다.
 - **교수법적 지식이 기술적 지식을 앞선다.** 교사 46명과 학생 2,832명을 대상으로 한 연구에서, 교사의 교수법적 AI 지식이 학생들이 AI를 사회적 선에 관해 어떻게 인식하는지와 AI를 배우려는 의도를 예측한 반면, 기술적 지식만으로는 불충분했습니다. 그리고 어느 쪽도 학생의 AI 지식을 예측하지 못했습니다([[pedagogy-first-technology-second-teacher-knowledge-2026|Shen 외(2026)]]).
 - **AI의 가장 분명한 기여는 행정 업무의 오프로딩이다.** 연구 28편에 대한 PRISMA 고찰은 AI가 가장 빈번히 수업 설계와 [[assessment|평가]] 설계를 향상시켰으며, 가장 많이 보고된 이점은 채점, 피드백, 진도 모니터링의 자동화(18편, 64.2%)였다고 밝혔습니다. 반면 교수법적 정합성이 가장 많이 지적된 난제였습니다(14편)([[kibar-ilgaz-ai-instructional-design-review-2026|Kibar & Ilgaz(2026)]]).

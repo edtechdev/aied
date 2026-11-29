@@ -1,7 +1,7 @@
 ---
 title: 교수 에이전트
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-11-08T00:06:30-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-27T10:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -40,6 +44,7 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 
 교수 에이전트는 대화, 질문, 또는 프롬프트를 통해 학습자와 교류하여 인지적 및 [[metacognition|메타인지적 과정]]을 지원하는 학습 시스템 안의 상호작용적 AI 구성요소입니다. 수동적인 [[visualization|대시보드]]나 정적 되먹임과 달리, 교수 에이전트는 증거에 기반한 교습 전략을 사용합니다 — 예컨대 [[feedback|피드백]]을 주기 전에 학습자의 자기 [[assessment|평가]]를 끌어내거나, 소크라테스식 대화를 통해 [[problem-solving|문제 해결]]에 [[scaffolding|스캐폴딩]]을 다는 것. 이 우산 개념은 이제 단일 대화형 [[intelligent-tutoring|지능형 교사]]로부터 수십 년간의 지능형 교습 시스템 [[research-methods-aied|연구]]에 뿌리를 둔, 강의하고 멘토링하고 협력을 촉진하며 심지어 강좌 생성을 조율하는 역할 전문화 [[agentic-ai|에이전트]] 무리에 이르기까지 모든 것을 포괄합니다.
 - **설명이 아니라 규제가 역할인 에이전트.** Chen 등(2026)은 집단의 공유된 규제 상태를 진단하고 그에 맞춰 프롬프트하는 SSRLAgent를 만들고, 내용 지원 에이전트를 두 조건 모두에서 일정하게 유지했습니다([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]). 두 조건 모두 에이전트와 구조화된 플랫폼을 갖추었으므로, 이득은 대화형 에이전트의 존재가 아니라 규제 프롬프트의 [[adaptive-learning|적응성]]에 붙습니다.
+- **규칙 기반 프롬프팅은 적응 없이도 규제를 시작할 수 있습니다.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al., 2026]]는 키워드 규칙이 예비 교사 14개 집단에 프롬프트를 보낸 위저드 오브 오즈(Wizard-of-Oz) 메타인지 에이전트(MAI)를 시험했습니다. 집단은 58개 프롬프트 중 55%가 지난 뒤에 규제를 시작했지만, 공유된 전략적 적응은 9개 사례에서만 뒤따랐습니다. 인지적 촉발 프롬프트는 82%에서 시의적절하다고 판정된 반면, 공유된 관점의 부재에 관한 프롬프트는 52%에서 관련 있다고 판정되었고 방어성을 불러일으켰습니다.
 
 ## 지식베이스에서 교수 에이전트가 연구되는 방식
 
@@ -76,6 +81,10 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 - Lan과 Chen(2026)은 교사가 저작한 에이전트를 다섯 층위 — 교수 설계, 상호작용, 역량, 오케스트레이션, 거버넌스 — 로 나누고, 각 교사 결정을 그것을 실행하는 기제와 짝지을 것을 제안하며, 수정은 영향받은 층위로 돌아가야 한다고 규정합니다. 런타임은 자신의 수정을 스스로 승인할 수 없습니다([[lan-pedagogical-ai-agents-instructional-proxies-2026|Lan & Chen, 2026]]).
 
 - **에이전트 코퍼스가 실제로 채우는 역할:** 지속가능발전 교육을 위한 생성형 에이전트 연구 25편에 걸쳐 44건의 역할 배정이 코딩되었습니다 — 대화적 교사가 16건, 교수 공동 설계자가 12건, 시나리오 생성기가 7건 — 그리고 시스템이 가치 갈등에 대한 숙의를 지속시키는 딜레마 대화자는 1건에 나타났습니다([[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez 등(2026)]]).
+
+- **교수법적·기술적 혁신 주제는 규모가 크지만 귀속이 빈약합니다.** LLM 창의성과 지식 생성에 관한 레코드 99건을 다룬 범위 고찰은 그중 **23**건을 교수법적·기술적 혁신에 할애합니다. 이 주제는 [[pedagogical-agent|교수 에이전트]], [[virtual-and-augmented-reality|증강 및 가상현실]] 환경, [[simulation|모의 플랫폼]], AI 기반 교수설계를 포괄합니다([[koirala-llm-creativity-knowledge-scoping-2026|Koirala 외(2026)]]). 그 경고는 평가 실천에 직접 관련됩니다: 모의나 VR 구성요소가 그 자체로 LLM의 기여를 입증하지는 않으며, 이 주제는 학습자 수준의 결과와 분리해서 읽어야 합니다. 이 수치는 또한 이 검토가 비판적 평가를 수행하지 않았기 때문에 증거의 강도가 아니라 출판량을 보여 줍니다.
+
+[[he-metateacher-lite-efl-agents-2026|He 외(2026)]]는 도메인 인식 압축과 하이브리드 라우팅 설계를 보고하여 EFL 에이전트를 2150 MB에서 420 MB로 줄이고 교수법적 정확도 83.1%를 측정했지만, 그 결과는 학습자 결과가 아니라 시스템 지표였습니다.
 
 ## 실천적 지침
 

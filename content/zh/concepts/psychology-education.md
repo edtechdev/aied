@@ -1,7 +1,7 @@
 ---
 title: "心理学教育"
 created: "2026-11-18T03:22:45-05:00"
-updated: "2026-11-18T03:22:45-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -14,10 +14,14 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/psychology-education
-source_updated: "2026-11-24T18:20:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
@@ -56,7 +60,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 统计学是第三条，也是证据最扎实的干预。[[ai-tutor-statistical-programming-adoption-2026|Préau 及同事]]在蒂宾根一门为期一学期、面向心理学本科生的 R 编程课程内部署了专门构建的"R-Tutor"，采用预注册的[[longitudinal-research|纵向设计]]，并提示导师去引导而非作答。
 
-一本编辑文集按课程而非按研究来探讨同一个问题。[[integrating-generative-ai-in-psychology-courses|在心理学课程中整合生成式 AI]]汇集了心理教学学会（Society for the Teaching of Psychology）的二十一篇报告，按教师即将执教的课程编排：基础与跨领域、临床与咨询，以及含统计学的研究方法。其各章是从业者的报告，不是研究，证据质量参差不齐。但它们提供了这里的实验文献无法提供的东西，即在具体课堂中运行过的教学设计。三条主张反复出现：分阶段开放使用权限，让学生有东西可以据此评判工具；要求验证并让验证可见；并把教师关于何时不应使用工具的判断当作预期成果。
+一本编辑文集按课程而非按研究来探讨同一个问题。[[integrating-generative-ai-in-psychology-courses|在心理学课程中整合生成式 AI]]汇集了心理教学学会（Society for the Teaching of Psychology）的二十一篇报告，按教师即将执教的课程编排：基础与跨领域、临床与咨询，以及含统计学的[[research-methods-aied|研究方法]]。其各章是从业者的报告，不是研究，证据质量参差不齐。但它们提供了这里的实验文献无法提供的东西，即在具体课堂中运行过的教学设计。三条主张反复出现：分阶段开放使用权限，让学生有东西可以据此评判工具；要求验证并让验证可见；并把教师关于何时不应使用工具的判断当作预期成果。
 
 ## 临床与咨询训练
 
@@ -83,6 +87,8 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 关于人工智能的教育研究，运行在一小组远早于它就已建立起来的心理学理论之上。为它们命名很重要，因为每一个理论对工具是否有帮助都有不同的预测。
 
 [[cognitive-offloading|认知卸载]]认为，移除努力的工具也把学习一并移除。[[productive-failure|有效失败]]认为，答案之前的挣扎才是教学发生之处。[[scaffolding|支架]]认为，帮助必须被安排并被撤除，而不只是被提供。一项研究可以引用这全部三者，却仍然设计出一个不满足其中任何一个的工具，这就是理论应当放在方法部分而非引言部分的原因。
+
+还有三项把个人与群体纳入视野。[[mindset|思维模式]]追问能力是否被当作固定的，[[belonging|归属感]]追问学生是否被算作其中一员，而[[theory-of-planned-behavior|计划行为理论]]追问一项陈述出的意图是否会变成行动。三者各自解释一种不同的失败——一个放弃的学生、一个退缩的学生、一个说对了却做错了的学生——而它们没有一个是工具本身的属性。
 
 此处反复出现的框架是个体认知类的：[[self-regulated-learning|自我调节学习]]与[[metacognition|元认知]]、自我效能、用于动机的[[self-determination-theory|自我决定理论]]，以及经由其[[feedback-literacy|素养]]变体出现的[[feedback|反馈]]。上一节的研究是这一模式的典型：每一项都从这个家族取一个构念，把它作为机制来测量，并报告路径朝哪个方向走。Akkurt 是例外，也是更有意思的那一项：一个[[situated-learning|情境化]]设计，受训者在其中排练一项实践，而非习得一个命题。
 

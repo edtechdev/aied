@@ -12,12 +12,16 @@ level: [higher ed, k 12]
 page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
-updated: "2026-11-18T03:50:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 translation_of: "concepts/reflection"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T12:00:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -51,7 +55,7 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 
 ## 反思与自我评价、元认知和电子作品集的关系
 
-这里的边界工作比多数概念页面更重要，因为相邻的四个页面各自拥有这片领域的一部分，而实践者在评分量规里常常把这些词当作可以互换的。
+这里的边界工作比多数概念页面更重要，因为相邻的四个页面各自拥有这片领域的一部分，而实践者在[[rubrics|评分量规]]里常常把这些词当作可以互换的。
 
 它们**共享**的东西是真实的。它们都把学习者的注意力转回其自身的工作，都与 [[agency|能动性]] 和自我觉察相关，都可以获得支架支持，也都可以为了分数而表演。它们中的每一个都在同一时期被生成式 AI 重写，这也是同样的研究会在这些页面之间反复出现的原因。反思是这一组里唯一以*文本*为产物的一员，而家族相似性正是在这里不再有用。
 
@@ -119,6 +123,8 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 [[teachers-reflective-regulators-cognition-offloading|Ho 与 Chen（2026）]] 补充了来自中国大陆与香港的 18 名教师的过程视角，其叙述可归结为：认识到使用生成式 AI 的必要、重新分配认知，以及使用之后反思性地重新投入。[[reflective-triangle-model-teacher-ai-2026|反思三角模型（2026）]] 在一个为期四周、涉及六名教师的案例中，把一个专业学习共同体中的自我反思、协作反思与共同体反思连接起来，AI 在此是认知中介者，而不是评价者。
 
 准备本身也独立于工具起作用。[[metacognitive-training-ai-socratic-scaffolding-preservice-2026|Zhang 等（2026）]] 在 60 名职前教师的 2 × 2 设计中，把元认知策略训练与安慰剂模块交叉，并把配置为 [[socratic-method|苏格拉底式]] 反思伙伴的大语言模型与传统数字工具相对照。在后测的书面反思质量上，两个主效应都显著。
+
+反思也可以由工具自身的局限触发。在一项为期三周的单案例研究中，[[nuzzo-ai-reflective-partner-tpack-2026|Nuzzo 与 De Marco（2026）]]跟踪了一位中学人文学科教师设计桑圭内蒂（Sanguineti）《Laborintus》一课的过程：生成式人工智能给出的解读流畅，却把这首诗压平成泛化的类别，而修辞上的可信与诠释上的精确之间的落差，产生了作者所称的教学失调与反思性重构。她没有接受或丢弃输出，而是围绕“人工智能漏掉了什么？”重建了学习单，把生成的解读变成学生审视的对象。人机共同能动性自始至终是不对称的——系统提供备选，而认识论与教学上的责任仍留在教师身上。
 
 在一项对 26 项服务学习中 AI 研究的映射中，反思是得到支持最少的阶段——三项研究触及它，只有一项覆盖全部四个阶段；因此，把服务转化为学习的那个阶段，正是 AI 支持最稀薄之处（[[yusuf-service-learning-mapping-2026|Yusuf 等，2026]]）。
 

@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: "Aprendizagem de línguas"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,10 +11,14 @@ discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/language-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T12:50:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -67,7 +71,7 @@ Um sistema no nível do discurso vai além ao nomear o defeito em vez de pontuar
 
 A qualidade do design, e não a frequência de uso, carregou o efeito motivacional em um tutor construído pelo instrutor: entre 74 estudantes de graduação usando um GPT de japonês escopado ao curso, a frequência de uso fora da aula não mostrou correlação significativa com autonomia, competência ou relacionamento, enquanto quem aprende classificou o tutor como alto para [[self-directed-learning|aprendizagem autodirigida]] (M = 4,39) e citou segurança afetiva (60,8%) ([[instructor-designed-ai-tutors-foreign-language-sdt-2026|Lee e Kwon, 2026]]).
 
-**Escrita apoiada por IA generativa no nível primário.** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] conduziram um programa de escrita de opinião de nove semanas com 301 aprendizes do 5º e 6º anos no leste da China, com oito turmas intactas aleatoriamente designadas ao programa ou à instrução convencional. O programa elevou o eu ideal de escrita em L2 de quem aprende (diferença média ajustada 0,20) e a flutuabilidade acadêmica (0,17), e aumentou o engajamento comportamental e emocional, mas não moveu mentalidade de crescimento, engajamento cognitivo ou metacognitivo, nem organização pontuada por rubrica — entre as dimensões de escrita, apenas o uso da língua melhorou. Duas características do design importam para professores de línguas: o prompting foi ensinado explicitamente, por meio de um banco categorizado de prompts ligado a metas específicas de escrita, e o feedback da IA generativa foi usado junto com comparação ao feedback do professor e revisão repetida. Os ganhos de autoria que quem aprende relatou repousaram sobre essa estrutura instrucional, e não sobre a ferramenta por si só, e os autores nomeiam o [[metacognition|automonitoramento]] reduzido e as estratégias orientadas a atalhos como os riscos permanentes.
+**Escrita apoiada por IA generativa no nível primário.** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] conduziram um programa de escrita de opinião de nove semanas com 301 aprendizes do 5º e 6º anos no leste da China, com oito turmas intactas aleatoriamente designadas ao programa ou à instrução convencional. O programa elevou o eu ideal de escrita em L2 de quem aprende (diferença média ajustada 0,20) e a flutuabilidade acadêmica (0,17), e aumentou o engajamento comportamental e emocional, mas não moveu mentalidade de crescimento, engajamento cognitivo ou metacognitivo, nem organização pontuada por [[rubrics|rubrica]] — entre as dimensões de escrita, apenas o uso da língua melhorou. Duas características do design importam para professores de línguas: o prompting foi ensinado explicitamente, por meio de um banco categorizado de prompts ligado a metas específicas de escrita, e o feedback da IA generativa foi usado junto com comparação ao feedback do professor e revisão repetida. Os ganhos de autoria que quem aprende relatou repousaram sobre essa estrutura instrucional, e não sobre a ferramenta por si só, e os autores nomeiam o [[metacognition|automonitoramento]] reduzido e as estratégias orientadas a atalhos como os riscos permanentes.
 
 **A instrução gramatical com GenAI funciona por revisão, não por comentário.** Em um quase-experimento de dez semanas com 88 estudantes etíopes de EFL, ciclos de rascunho–prompt–reflexão–revisão elevaram a gramática (η² = 0,499) e a escrita geral, e as notas de conteúdo subiram embora o prompt proibisse feedback de conteúdo ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa e Abo, 2026]]).
 
@@ -100,7 +104,11 @@ A qualidade do design, e não a frequência de uso, carregou o efeito motivacion
 
 **Estudantes de tradução podem ser deslocados da correção de superfície.** Em um curso de tradução de notícias, [[xian-process-visualization-feedback-news-translation-2026|Xian et al. (2026)]] constataram a consulta a mecanismos de busca subindo de uma mediana de 15,6% para 27,7% do tempo de sessão (p = 0,020, corrigido por Holm) e a busca baseada em conhecimento de 7,2% para 28,8% (p = 0,010). O uso de tradução automática caiu de 28,5% para 5,1% sem alcançar significância (p = 0,338), e o uso interativo de IA permaneceu em uma mediana de zero. A alavanca foi mostrar aos estudantes seu próprio processo, em vez de proibir uma ferramenta.
 
+O que torna um chatbot pedagogicamente valioso é julgado holisticamente. Uma avaliação psicométrica com 533 professores pré-serviço, professores em exercício e docentes universitários tailandeses desenvolveu um banco de 47 itens de características de design para chatbots de leitura e escrita em L2 gamificados e de propósito específico, e depois o reduziu a 39 itens provisórios ([[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin et al., 2026]]). Uma estrutura interpretável de três componentes — apoio adaptativo e integrado à sala de aula, motivação gamificada e acompanhamento de progresso, e conteúdo pedagogicamente rico e culturalmente relevante — coexistiu com correlações fatoriais muito altas (0,883–0,926) e falhou nos testes de validade discriminante. Um modelo bifatorial ajustou-se melhor: educadores avaliam uma percepção geral ampla da qualidade do desenho pedagógico, com componentes específicos de domínio menores, de modo que os três domínios organizam prioridades de design, mas não são subescalas validadas. O instrumento é provisório e precisa de validação independente antes de uso avaliativo.
+
 A síntese de Zhang, Aubrey, Wu e Chiu de 48 estudos controlados (N = 5.196) constata que o benefício da GenAI depende da configuração, e não da presença. O uso para feedback e avaliação produziu o maior efeito (g = 1,15) contra g = 0,28 para a integração instrucional, e os modos direcionados pelo aprendiz (g = 0,92) superaram os autônomos (g = 0,34). A leitura não mostrou efeito significativo, e o g = 1,48 anunciado para a fala caiu para g = 0,65 uma vez removidos três outliers extremos ([[zhang-genai-l2-learning-meta-analysis-2026|Zhang et al., 2026]]).
+
+Para a precisão na escrita, [[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues e Contreras-Falcones (2026)]] não encontraram vantagem detectável do feedback ChatGPT-mais-professor sobre o feedback apenas do professor ao longo de seis semanas com 41 escritores de nível A2. Ambos os grupos receberam mediação do professor e os intervalos eram amplos, de modo que o resultado não estabelece nem equivalência nem ausência de benefício.
 
 ## Ideias equivocadas comuns
 

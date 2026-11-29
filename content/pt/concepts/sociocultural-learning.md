@@ -1,17 +1,21 @@
 ---
 title: "Aprendizagem sociocultural"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-08T12:38:41-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [agency, human-ai-collaboration]
 pedagogy: [constructivist, learning-theories, scaffolding, sociocultural-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/sociocultural-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -31,7 +35,7 @@ connected_articles: [youth-enter-chat-llm-student-talk-2026, generative-ai-media
 ## Perguntas para considerar
 
 - A Zona de Desenvolvimento Proximal de Vygotsky é a lacuna entre o que você consegue fazer sozinho e o que consegue fazer com ajuda. Lembre de uma vez em que uma dica bem cronometrada permitiu você realizar algo que não conseguiria sozinho — o que tornou aquela ajuda eficaz, e quando ela poderia ter entregado a resposta cedo demais?
-- A página afirma que o pensamento humano é "mediado" por ferramentas culturais como linguagem e escrita, que reorganizam como raciocinamos. Se isso é verdade, como deveríamos pensar um [[conversational-ai|chatbot]] de IA como um novo tipo de ferramenta de pensamento — e como ele poderia mudar o que "conhecer" significa?
+- O pensamento humano é "mediado" por ferramentas culturais como linguagem e escrita, que reorganizam como raciocinamos. Se isso é verdade, como deveríamos pensar um [[conversational-ai|chatbot]] de IA como um novo tipo de ferramenta de pensamento — e como ele poderia mudar o que "conhecer" significa?
 - A teoria sociocultural diz que a cognição é distribuída entre pessoas, artefatos e ambientes, e não dentro de cabeças individuais. Isso corresponde à sua experiência de como você de fato realiza as coisas, e o que significaria para o design da aprendizagem se for verdade?
 - Se a aprendizagem acontece primeiro entre pessoas e só depois dentro do indivíduo, quais são os riscos de um tutor de IA que permite a um estudante interagir principalmente com uma máquina em vez de com pares ou um humano mais conhecedor?
 - Como você decidiria quanto apoio um tutor de IA deve dar para que quem aprende avance sem que a resposta simplesmente lhe seja entregue?

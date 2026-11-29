@@ -1,7 +1,7 @@
 ---
 title: "ECA (ensaio controlado aleatorizado)"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-08T12:22:11-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/rct
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -34,7 +38,7 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-a
 
 - Se uma escola lhe diz "os estudantes que usaram a ferramenta de IA pontuaram mais alto", por que isso ainda pode não provar que a ferramenta causou o ganho — mesmo se a diferença for grande?
 - A randomização equilibra confundidores conhecidos *e desconhecidos* entre os grupos. Antes de ler, o que a atribuição aleatória realiza que simplesmente comparar duas turmas intactas não consegue, não importa quão bem pareadas elas pareçam?
-- A página chama o RCT de padrão-ouro, mas lista custos reais: cenários artificiais, IA que muda rápido e envelhece os ensaios, amostras pequenas e subpotentes, e restrições [[ethics|éticas]] para reter ferramentas úteis. Qual desses trade-offs você acha que é mais frequentemente ignorado nas manchetes de pesquisa em educação?
+- O RCT é o padrão-ouro, mas carrega custos reais: cenários artificiais, IA que muda rápido e envelhece os ensaios, amostras pequenas e subpotentes, e restrições [[ethics|éticas]] para reter ferramentas úteis. Qual desses trade-offs você acha que é mais frequentemente ignorado nas manchetes de pesquisa em educação?
 - Um RCT com 1.174 participantes descobriu que a [[generative-ai|GenAI]] fechou cerca de três quartos de uma lacuna de produtividade baseada na educação. Mas um RCT bem conduzido pode ainda ser executado sobre uma tarefa estreita em um cenário forjado. O que você deveria verificar sobre a *medida de resultado* antes de confiar na afirmação causal?
 - Considere o problema ético diretamente: se você tivesse motivo genuíno para acreditar que um tutor de [[intelligent-tutoring|IA]] ajuda os estudantes a aprender, seria defensável negá-lo aleatoriamente a metade de uma turma por um semestre? Como você projetaria um estudo eticamente sólido que ainda isolasse a causa?
 

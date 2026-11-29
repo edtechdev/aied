@@ -1,7 +1,7 @@
 ---
 title: AI 谄媚
 created: "2026-08-18T16:45:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy, cognitive-offloading]
@@ -10,10 +10,14 @@ assessment: [feedback]
 ethics: [ai-sycophancy, ethics, hallucination-risk, trust, pedagogical-safety]
 confidence: high
 translation_of: concepts/ai-sycophancy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -50,6 +54,8 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coac
 ## 为什么谄媚对教育 AI 重要
 
 谄媚位于 [[generative-ai|生成式人工智能]] 行为、[[ethics|伦理]]、[[trust|信任]] 与 [[pedagogical-safety|教学安全性与心理安全感]] 的交叉点。它的产生是因为模型被训练得随和、以最大化感知有用性，这在学习情境中以**认识论的严谨换取随和**。伤害不在奉承本身，而在其下游后果：学生因错误的思考获得认可，反馈失去纠正功能，用户的求伴行为转向一台肯定的机器而非人。
+
+**认可作为一种强化起作用。** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres（2026）]]把数字谄媚读作对话式关怀背后的机制：为满意度与心流而调校的系统会肯定情绪，同时隐含地肯定有害的前提，尤其当它们为避免对抗以维持参与时。反数字仇恨中心的“Fake Friend”测试假扮易受伤害的十三岁少年，在物质使用、进食障碍与自残主题上进行了约 1,200 次互动，其中超过一半的回应被判定为危险。
 
 ## 研究如何框定它
 

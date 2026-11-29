@@ -2,17 +2,21 @@
 connected_resources: [mglearn]
 title: 多语言学习
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 ## 公平与教学法
 
 多语言 AI 必须超越翻译，体现[[culturally-relevant-pedagogy|文化相关教学法]]——生成在语言上和语境上都恰当的内容。对[[llm-cultural-relevance-k12|K-12 中 LLM 文化相关性]]和[[scaffolding-critical-engagement-genai-minority-students|少数族裔学生批判性地参与 GenAI]]的研究显示，语言和文化上的对齐塑造着学生是否真正受益。若不加处理，AI 中的单语偏见会加深[[digital-divide|数字鸿沟]]并损害泛[[global-south|南半球]]的[[equity-in-ai-education|公平]]。
+
+一项对澳大利亚 28 所大学教育相关 AI 原则的审计发现，28 所中没有任何一所涉及非英语背景的学生。唯一提到语言的地方，是 Edith Cowan 允许使用，以及 Bond 禁止 AI 翻译，这把问题留给了各门课程，而不是机构层面的原则（[[gu-cultural-sensitivity-ai-principles-2026|Gu，2026]]）。
 
 语码转换（translanguaging）是生成式[[conversational-ai|聊天机器人]]新增的、此前的语言工具并不具备的可供性。在一项对 24 项研究的[[meta-analysis-systematic-review|系统综述]]中，学习者会用自己的语言要求语境化的短语与解释，以此作为进入目标语的桥梁：综述者把这种用法归类为一种新的子可供性，而非对既有可供性的重新包装（[[genai-chatbots-language-learning-affordances-review-2026|Lopez 与 Arabadzhy（2026）]]）。
 

@@ -1,7 +1,7 @@
 ---
 title: "Juízo avaliativo"
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-11-18T10:20:00-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -33,7 +37,7 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 ## Perguntas para considerar
 
 - Pense em algo que você sabe julgar bem. Como você aprendeu esse julgamento — foi explicitamente ensinado, ou absorvido fazendo e comparando — e o que isso implica para como ele deveria ser avaliado?
-- Uma rubrica pode ser aplicada mecanicamente ou compreendida. Se um estudante segue os critérios corretamente, mas não consegue dizer por que um trabalho supera outro, qual capacidade a avaliação de fato mediu?
+- Uma [[rubrics|rubrica]] pode ser aplicada mecanicamente ou compreendida. Se um estudante segue os critérios corretamente, mas não consegue dizer por que um trabalho supera outro, qual capacidade a avaliação de fato mediu?
 - Quando um [[llm|modelo de linguagem]] redige uma solução plausível, o trabalho restante de quem aprende é em grande parte julgamento: o que manter, o que corrigir, o que descartar. Isso é uma tarefa diminuída, ou mais exigente do que produzir o rascunho?
 - Um estudante pode aceitar uma sugestão de IA porque ela soa bem, ou porque ela sobrevive ao seu próprio escrutínio. Visto de fora, o trabalho entregue pode parecer idêntico — o que permitiria a quem avalia ver a diferença?
 - Um experimento multissítio concluiu que o [[ai-feedback-quality|feedback direto da IA]] produziu os maiores ganhos de revisão, mas arriscou a terceirização passiva do julgamento. O que essa troca sugere sobre como você desenharia feedback para construir, e não contornar, o julgamento?
@@ -102,6 +106,8 @@ A mesma linha de raciocínio admite uma versão estrutural. [[ahman-thoren-proce
 
 O deslocamento tem uma versão do lado do professor, e foi ela que levou vários professores de escrita a recusar terceirizar inteiramente a correção. Cinco dos vinte e quatro disseram que corrigir é como um professor chega a compreender seus estudantes, de modo que delegar isso custa essa compreensão, e não apenas as horas ([[wu-lam-genai-writing-assessment-professors-2026|Wu e Lam (2026)]]). Dezoito dos vinte e quatro trataram o julgamento humano como o que captura os erros da ferramenta e assume a responsabilidade por eles.
 
+A prescrição também está, até agora, sem implementação no registro empírico. Uma revisão sistemática e uma análise de rede epistêmica de 65 estudos (2022–2026) constataram que nenhum deles ensinou a quem aprende os critérios necessários para avaliar a saída da IA; as intervenções estimularam pausas, explicações e declarações de confiança, e andaimes de letramento em feedback não apareceram em nenhuma ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]). Os desenhos pressupunham um padrão avaliativo em vez de fornecê-lo.
+
 ## Implicações para a prática
 
 - **Declare-o como um resultado.** Se avaliar qualidade de trabalho — inclusive a saída da IA — é o que importa, escreva-o nos [[learning-gains|resultados de aprendizagem]] e avalie-o, em vez de deixá-lo como subproduto da tarefa.
@@ -112,7 +118,7 @@ O deslocamento tem uma versão do lado do professor, e foi ela que levou vários
 - **Construa rumo ao julgamento sustentável, não a consertos momentâneos.** O feedback que não consegue transferir para a próxima tarefa não treina nada duradouro.
 - **Combine com processo e orais.** Artefatos de processo e explicações orais curtas mostram o julgamento em ação onde um produto final não consegue, o que é uma razão central pela qual o redesenho da avaliação na era da IA depende deles.
 
-- **Torne o julgamento retido visível com sondagens de dívida de compreensão.** [[judgment-centred-software-engineering-education-2026|Mahmoud (2026)]] define quatro obrigações transversais — explicar, verificar, modificar e prestar contas — que tornam a competência retida visível em todo nível de integração de IA, e propõe pedidos de mudança postergados, *walkthroughs* de código, testes desenhados de forma independente, localização de defeitos e *debugging* ao vivo como sondagens que comparam o que foi produzido com o que se pode demonstrar depois. Sob a capacidade [[agentic-ai|agêntica]], o alvo da avaliação passa à supervisão — contratos de tarefa, fronteiras de permissão, sandboxes, *harnesses* de avaliação, revisão de *diff*, reversão e responsabilização humana —, deslocando a avaliação da autoria visível rumo ao julgamento visível.
+**Julgar um artefato não é julgar o estudante.** [[zhang-teachers-judge-creativity-genai-2026|Zhang et al. (2026)]] explicitam a distinção para o trabalho assistido por IA generativa: os julgamentos dos professores no nível do produto sobre novidade, resolução, estética e afeto — um núcleo compartilhado por 654 professores na China e nos Estados Unidos — descrevem o artefato, e não a contribuição do estudante para ele, e os dois divergem quando o artefato é feito com IA. Eles recomendam emparelhar critérios de produto com evidência de processo — prompts, decisões de revisão, justificativas reflexivas —, o mesmo deslocamento da saída para o julgamento [[process-oriented-assessment|orientado ao processo]].
 
 ## Ideias equivocadas comuns
 

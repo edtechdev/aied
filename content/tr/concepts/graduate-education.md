@@ -1,17 +1,21 @@
 ---
 title: Lisansüstü Eğitim
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: concepts/graduate-education
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-21"
@@ -72,7 +76,7 @@ Mesleki dereceler, lisansüstü düzeydeki kanıtların çoğunu elinde tutar ve
 
 - **Simüle hastalar, erişimi ölçeklendirir; kanıtlanmış beceriyi ölçeklendirmez.** SOPHIE 2.0, bir tarayıcı avatarı ve bir LLM yargıcıyla 24 klinik senaryo sunar. Yargı insan uzlaşısına karşı Pearson 0,759 ve ICC 0,746'ya ulaştı; 59 katılımcının %92'si onu sürükleyici buldu; kontrol koşulu yokken yükselen puanlar eğitime yazılamaz ([[sophie-clinical-communication-ai-assessment-2026|Hasan, 2026]]).
 
-- **Bir kolaylaştırıcının yerini almak puanları korur, sürecin bedelini ödetir.** Dört haftalık bir farmakoloji dersinde, kolaylaştırıcı liderli ve YZ liderli [[problem-based-learning|problem temelli öğrenmede]] 136 ikinci sınıf tıp öğrencisi çoktan seçmeli sınavlarda eşit şekilde ilerledi (p = 0,474). Kolaylaştırıcı liderli gruplar eleştirel düşünmede 14,75'e karşı 13,09 (p < 0,001) ve grup rubriğinde 26,51'e karşı 24,74 (p = 0,035) ile daha yüksek aldı ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao, 2026]]).
+- **Bir kolaylaştırıcının yerini almak puanları korur, sürecin bedelini ödetir.** Dört haftalık bir farmakoloji dersinde, kolaylaştırıcı liderli ve YZ liderli [[problem-based-learning|problem temelli öğrenmede]] 136 ikinci sınıf tıp öğrencisi çoktan seçmeli sınavlarda eşit şekilde ilerledi (p = 0,474). Kolaylaştırıcı liderli gruplar eleştirel düşünmede 14,75'e karşı 13,09 (p < 0,001) ve grup [[rubrics|rubrics]] puanında 26,51'e karşı 24,74 (p = 0,035) ile daha yüksek aldı ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao, 2026]]).
 
 - **Klinik eğitim araştırması yetkinliğe ulaşmadı.** Danışmanlık eğitiminde yapılan bir [[meta-analysis-systematic-review|tarama derlemesi]] 14 kaynak buldu; bunların tümü 2023'ten sonraysa ve simüle müşterilerle egemen. Hiçbiri yetkinliği ölçmedi, hiçbiri kriz senaryosu sınamadı ve varsayılan kişilik, prompt kültürü belirtmediği sürece kültürel olarak nötrdü ([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Rath, 2026]]).
 

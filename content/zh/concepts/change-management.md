@@ -1,7 +1,7 @@
 ---
 title: 变革管理
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -10,10 +10,14 @@ confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 translation_of: concepts/change-management
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -73,6 +77,8 @@ AI 教育中的变革管理兼具正面与负面含义。**正面**来看，结�
 **对于 [[administrator|管理者]]和 [[educational-policy-ai|政策制定者]]**，证据支持参与式治理、基础设施投资和能力建设，而非抱负式战略文件；支持把国家政策转化为具体的教师支持，而非发布自上而下的命令。**对于教师**，变革管理意味着从采用者转变为探究驱动的实验者，让 [[pedagogical-partnerships|学生作为伙伴]]参与进来，把改革锚定在持久的教学法原则上，而非可能在几个月内过时的工具——但有一项告诫：专业发展必须瞄准完整的设计周期（需求评估、反馈），而不仅仅是工具使用，正如 [[dot-framework-survey-2026|DOT 框架调查]]所证明的。
 
 一个机构案例研究追溯了本科数学中长达十年的扩散弧线，从个人倡议和同伴工作坊，到教师联合授权和中心资助（[[flipped-classroom-ai-assessment-math-2026|Law, 2026]]）。
+
+[[learning-environments-as-systems|作为系统的学习环境]]为这一点提供了分析工具：针对某一层面发起的变革会在其他层面产生效应，因此一项从未触及工作量、采购或政策的教师发展计划，改变的恰恰是决定新实践能否存活的条件。
 
 课程重设计需要机构预算，而非假定其成本：采用一门 AI 整合课程在每门课程上大约需要 15 至 20 小时的重设计工作，然后才是任何持续的调整（[[packard-thinking-partner-framework-adult-learners-2026|Packard 等人（2026）]]）。
 

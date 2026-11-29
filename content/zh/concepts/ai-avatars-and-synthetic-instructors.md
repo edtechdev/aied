@@ -1,7 +1,7 @@
 ---
 title: AI 化身与合成教师
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-18T04:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -16,6 +16,10 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
     date: "2026-11-04"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -23,7 +27,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026]
@@ -59,7 +63,7 @@ AI 化身是由模型驱动的、渲染或动画化的人类表征；合成教�
 
 **角色扮演伙伴。** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]]让儿童操控一个机器人化身，以排练旁观者干预。ACLIME 把这称为第二种互动模式：一个持有既定角色、用于[[situated-learning|情境化]]对话的智能体。
 
-**评估对话方。** SOPHIE 的评判器依据沟通评分表为转录稿打分。[[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme 等人（2026）]]提出一种语音智能体，就课程内容访谈学生，以取代发放[[self-report-measures|书面问卷]]。
+**评估对话方。** SOPHIE 的评判器依据沟通[[rubrics|评分表]]为转录稿打分。[[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme 等人（2026）]]提出一种语音智能体，就课程内容访谈学生，以取代发放[[self-report-measures|书面问卷]]。
 
 ## 证据支持什么：逐角色来看
 

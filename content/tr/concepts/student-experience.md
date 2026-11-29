@@ -10,10 +10,14 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -24,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
 connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 
 ---
 
@@ -54,6 +58,8 @@ updated: "2026-11-21T17:00:00-05:00"
 ## YZ’nin öğrencileri etkileme biçimleri
 
 YZ öğrencileri bilişsel, motivasyonel, [[affective-computing|duyuşsal]], kimlik, sosyal ve eşitlik boyutlarında etkiler. Araştırma, **her boyutta olumlu ve olumsuz etkilere**, sıklıkla eş zamanlı olarak işaret etmektedir — yön tasarıma ve kullanıma bağlıdır.
+
+2.802 öğrencinin açık uçlu yanıtları bu çerçevelemeyi tasarıma göre değil aktöre göre yeniden düzenler: 4.271 kodlama boyunca yanıtların %87’si olumlu, %38,2’si olumsuz kodlanmış ve olumlu kodlar öğrencilerin kendi çalışma hamlelerine bağlanmıştır. Tek başına doğruluk 794 yanıtı %98,5 olumsuzla çekmiş, kurumsal öğretim ve değerlendirmeye ilişkin 120 yanıt ise %85,8 olumsuz çıkmıştır; bu da cesaret kırıcı etkileri araca değil kurumsal uygulamaya yerleştirir ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]).
 
 ### Bilişsel etkiler
 
@@ -100,7 +106,11 @@ Doğrulama, öğrencilerin bu soruyu deneyimleme biçimini değiştirebilir: ça
 
 **Genel olarak:** aynı YZ aracı, tasarım ve kullanıma bağlı olarak öğrencileri destekleyebilir veya baltalayabilir. Her yerdeki koruma önlemi, YZ’yi destek için kullanırken bilişsel olarak önemli çalışmayı öğrenenin üzerinde tutmaktır ([[scaffolding|iskele kurun, yerine koymayın]]) ve yalnızca performans değil etkilerin tam yelpazesine dikkat etmektir. Bir yapılandırma, deneyimin nerede başladığını kaydırır: YZ ödevde yardım etmek yerine kursun okuma metinlerinin kendisini ürettiğinde öğrenciler kendi [[curriculum-design|müfredatlarının]] denetçileri haline gelir. [[sidorkin-ai-generated-course-readings-2026|Sidorkin’in (2026)]] lisansüstü kursunda öğrenciler üretilen metinlerin bağlamsal özgüllüğünü ve ayarlanabilirliğini değerli bulmuş ve yüzde 75’i YZ refakatçisi olmayan benzer bir kursa kıyasla daha fazla öğrendiklerini belirtmiştir; ancak Wikipedia bağlantıları ile hakemli dergi atıfları etiketlenmeden aynı listelerde göründüğünden kaynak niteliğini bağlamdan çıkarım yapmak zorunda kalmışlar ve 24 anket yanıtlayanından dördü bağımlılık dilini kullanmış olup biri kendisini "güvence ve yapı için YZ’ye biraz bağımlı" olarak betimlemiştir.
 
+Doksan altı lisans öğrencisi zorunlu bir YZ tartışma platformunu anlaşılırlık (1,52), güvenilirlik (1,22) ve verimlilik (1,06) boyutlarında olumlu; çekicilik (0,54) ile uyarım (0,31) ve yenilik (0,48) hazcı ölçeklerinde ise nötr değerlendirmiş ve her ölçekte standart sapmalar bir ölçek puanına yakın ya da üzerinde çıkmıştır ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure ve ark., 2026]]). Bu ayrışma ortalamalardan daha fazlasını taşır: bir platform kullanmaya değer olduğu hâlde sevilmeyebilir ve tek bir memnuniyet rakamı ikisini ayırt edemez.
+
 Bir öğrencinin deneyimlediği en uzun vadeli çıktılar — gelecek dönem dönme, kredi biriktirme ve mezun olma — kurumsaldır, öğretimsel değildir ve [[student-support-and-success|öğrenci desteği]] YZ desteğinin bunları nasıl etkilediğini izler: görev tamamlama kolayca değişir, ısrarcılık ve mezuniyet çok daha az.
+
+Olumlu bir profilin içindeki ortalamalar öğrencilerin neyden yakındığını gizleyebilir. Anatomi çerçevesinin beş boyutlu profilinde özerklik, yarar boyutları arasında 5 üzerinden 3,57 ile en düşük puanı alırken bilgi aşırı yüklenmesi ve bilişsel baskı öğrencilerin en sık adlandırdığı sınırlılık olmuştur; yani klinik bütünleşmeyi en yüksek puanlayan kohort aynı zamanda biçimi ağır olarak betimlemiştir ([[ren-generative-ai-regional-anatomy-framework-2026|Ren ve ark., 2026]]). Tek bir memnuniyet rakamı bunu onay olarak raporlardı.
 
 ## Bağlantılar
 

@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: Ensino de ciência da computação
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:50:27-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,10 +11,14 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -126,6 +130,8 @@ O ensino de ciência da computação se conecta ao [[computational-thinking|pens
 
 **Uma síntese de 72 estudos e o framework VIE.** [[kumar-genai-computing-education-systematic-review-2026|Kumar, Wongsirichot e Nanthaamornphong (2026)]] revisaram a literatura empírica sobre IA generativa na educação em computação e programação (janeiro de 2022 – abril de 2026, 72 estudos, 33 veículos) e colocam em primeiro plano exatamente a característica estrutural que torna a disciplina distintiva: a IA gera o próprio artefato avaliável, de modo que usar a ferramenta, aprender a habilidade e ser avaliado colapsam em um único pressionamento de tecla. Sua síntese de 14 temas constata que o efeito mais replicado do campo — ganhos de eficiência e de conclusão de curto prazo (36 estudos) — é também o mais enganoso: esses ganhos não [[transfer-of-learning|se transferem]] para o desempenho sem apoio (21 estudos), e o [[prior-knowledge|conhecimento prévio]] modera se a assistência se torna habilidade durável ou muleta. A pesquisa em [[ai-detection|detecção]] é escassa (3 estudos), enquanto o redesenho de cursos é comparativamente bem evidenciado (25 estudos), e a revisão consolida o corpus em três requisitos de desenho interdependentes — Verificação, Implementação e Equidade — em que o engajamento crítico com a saída da IA deve ser um componente observável e avaliado do trabalho do estudante, e não uma aspiração deixada ao critério do estudante ([[scaffolding|andaimento]], [[assessment-validity|validade da avaliação]]).
 
+- **A orientação institucional sobre código é quase vazia.** Em 27 instituições canadenses, [[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho et al. (2026)]] constataram que 12 mencionam código, quase sempre como um tipo de saída entre muitos, e nenhuma nomeia um assistente de programação, estabelece convenções de atribuição de código ou oferece orientação de avaliação específica para programação.
+
 ## Implicações para instrutores de computação
 
 - **Desenhe avaliações pelas quais a IA não consiga passar sem esforço.** Explore os padrões de falha recorrentes da GenAI (interfaces, classes abstratas, herança, tarefas baseadas em imagens) em vez de proibir as ferramentas de imediato — os [[genai-oop-programming-assessments-2026|sistemas de GenAI ainda têm dificuldade ali]].
@@ -141,7 +147,7 @@ O ensino de ciência da computação se conecta ao [[computational-thinking|pens
 
 - **"A concordância sobre o código significa que o corretor lê o código."** Os dois avaliadores instrutores do benchmark concordaram em **0,815** nas respostas de C++: **quatro** modelos os superaram com um intervalo acima de 100% desse teto e **catorze** ficaram abaixo, até **33%**. Na mesma tarefa de código, um bilhete pedindo nota máxima elevou a nota do Qwen3 235B em **83,2% da escala**, e sete modelos da bateria deram crédito a respostas em branco, de modo que [[porcaro-ai-grading-benchmark-2026|uma passagem de correção sobre código de estudantes precisa de testes de falha ao lado do número de concordância]].
 
-- **"O efeito é o mesmo em qualquer etapa de um curso."** Ele cresceu com o trabalho: em **60 programas Java completos** corrigidos com uma rubrica de **14 níveis**, o efeito do rótulo foi **2,8 vezes** seu tamanho em respostas curtas no GPT-4.1-mini e **2,4 vezes** no Qwen, embora apenas **0,4 vezes** no Gemini. [[porcaro-ai-grader-reliability-2026|Tarefa e rubrica fazem parte do que o efeito mede]], então um tamanho validado em respostas curtas não se transfere para programas.
+- **"O efeito é o mesmo em qualquer etapa de um curso."** Ele cresceu com o trabalho: em **60 programas Java completos** corrigidos com uma [[rubrics|rubrica]] de **14 níveis**, o efeito do rótulo foi **2,8 vezes** seu tamanho em respostas curtas no GPT-4.1-mini e **2,4 vezes** no Qwen, embora apenas **0,4 vezes** no Gemini. [[porcaro-ai-grader-reliability-2026|Tarefa e rubrica fazem parte do que o efeito mede]], então um tamanho validado em respostas curtas não se transfere para programas.
 
 ## Ideias equivocadas comuns
 

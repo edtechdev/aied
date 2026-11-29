@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -105,6 +109,8 @@ Detta gör människa–AI-samarbete till ett *pedagogiskt* konstrukt i lika hög
 - **Rollrotation är en samarbetsmekanism som är oberoende av AI.** [[zhu-ai-pair-programming-secondary-2026|Zhu m.fl. (2026)]] fann att att rotera förare–navigator-roller i parprogrammering sänkte kognitiv belastning och programmeringsångest huruvida AI-stöd fanns eller inte, så en del av vinsten tillhör det mänskliga parandet snarare än verktyget.
 
 - **Kompetens som ansvarsskyldig delegering.** [[li-human-ai-professional-competence-2026|Li och Torrisi-Steele (2026)]] introducerar Human–AI Professional Competence och finner över 560 elever och 240 lärare att enbart kognitiv delegering inte förutsäger den (β = −0,041, p = 0,242), medan kognitivt ägande och erfarenhetsbaserat omdöme gör det; lärarna skiljer likaså mellan delegerbart utförande och icke-delegerbar verifiering och bedömning.
+
+Samarbetets enhet beskrivs också som en triad snarare än en dyad. I den redogörelsen bidrar systemet med dialogiskt responsivt innehåll medan det epistemiska ansvaret stannar hos människan, och den kompetens som bär det är generativt–evaluativt resonemang om ett tredje element vars bidrag självt måste utvärderas ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Den felmod som namnges där är reciprok delegering, där uppgiften både designas och slutförs av systemet och personen lämnas att läsa resultatet.
 
 ## Kopplingar
 

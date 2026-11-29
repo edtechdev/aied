@@ -1,7 +1,7 @@
 ---
 title: 共情
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -11,10 +11,14 @@ audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/empathy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -51,6 +55,8 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nur
 3. **人工智能作为共情的行动者。** 扮演病人、教练或陪伴者、并被设计得显得善解人意的聊天机器人，这引出了一个问题：这种共情是真实的、表演的，还是人际接触的替代品。
 
 前两者关乎学习者，第三项关乎系统。把三者混为一谈的页面，会产生“人工智能提升共情”这类说法，而它其实意味着三件不同的事。
+
+[[deskilling|去技能化]]同样触及情感领域——当共情本身被托付给机器时。
 
 ## 共情可以教吗？
 

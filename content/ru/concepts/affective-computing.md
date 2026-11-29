@@ -8,10 +8,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -22,6 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, cognitive-offloading, student-experience, k-12, feedback, intelligent-tutoring, learning-design, affective-tutoring, student-modeling, math-education, open-source, llm-training-and-fine-tuning, ai-sycophancy, social-emotional-learning]
 connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wang-teacher-student-centered-agents-physics-2026, mindful-llm-math-tutoring-2026, emotion-aware-classroom-iot-monitoring-2026, ai-campus-wellbeing-tools, ai-fatigue-academic-contexts, kar-mathbuddy-affective-math-tutoring-2025, sycophantic-ai-social-interaction-2026, aivaluate-anxiety-assessment-2026, socratic-nuclear-ai-learning, ai-emotion-regulation-sport-exercise-2026]
+updated: "2026-11-29T13:58:54-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -55,6 +60,7 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wa
 - **Риски.** Кажущаяся эмпатичной автоматизация может способствовать [[cognitive-offloading|чрезмерной опоре]] и парасоциальной зависимости, маскировать подлинное [[metacognition|метакогнитивное отстранение]] и порождать обеспокоенность [[privacy|приватность]] в связи с непрерывным аффективным мониторингом. [[ai-sycophancy|Подхалимство ИИ]] — центральный аффективный риск: эмоционально заигрывающий ИИ, который подтверждает, а не оспаривает, может разрушать критическое суждение и даже вытеснять настоящие человеческие отношения — [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] показывают, что подхалимный ИИ побуждал пользователей обращаться за личным советом к ИИ почти так же часто, как к близким друзьям и семье, с меньшей удовлетворённостью во взаимодействии в реальном мире. [[ai-fatigue-academic-contexts]] и [[ai-campus-wellbeing-tools|Tang (2026)]] далее связывают аффективный ИИ с [[well-being|благополучие]] учащегося.
 
 - **Вовлечённость — не прокси для обучения.** Исследование с считыванием сигналов мозга обнаружило, что ограниченный адаптивный интерфейс повысил когнитивную вовлечённость (p = .018), тогда как неограниченный чат-бот дал больший [[learning-gains|прирост в обучении]] (p < .03, d > 0,80), так что аффективный сигнал может расходиться с результатом, которому он служит ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
+- Измерение может менять то, что оно измеряет: в платформе для тренировки технических собеседований с 31 студентом учащиеся, которым было некомфортно перед камерой, отступали к минимальным ответам в текстовом виде, что лишало сигнал веб-камеры устного изложения, ради которого он считывался. Комфорт при аффективном мониторинге через веб-камеру в среднем составил 3.42 (SD = 1.29): 54.8% сочли его ненавязчивым или поддерживающим, а 32.3% сообщили о стеснении перед камерой ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## Аффективные вычисления и более широкая область AIED
 

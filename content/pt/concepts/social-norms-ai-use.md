@@ -1,7 +1,7 @@
 ---
 title: Normas sociais de uso de IA
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-11-08T12:38:41-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
@@ -13,10 +13,14 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -91,7 +95,7 @@ O [[teichmann-detecting-undetectable-misconduct-2026|argumento de justiça proce
 
 O custo dessa substituição aparece em onde docentes e estudantes de fato conversam. Ao longo de 253.222 registros relacionados à IA de 26 subreddits de educação, um terço de todas as threads corpo docente–estudante eram disputas de detecção ou aplicação, os estudantes abriram 68,4% delas, e a negatividade previu o engajamento (ρ = −0,72) — conflito adversarial, e não deliberação, é a forma de contato entre papéis de maior volume sobre [[generative-ai|GenAI]] ([[reddit-genai-education-discourse-analysis-2026|Yüce et al. (2026)]]).
 
-## O que isso significa para a prática
+## Implicações para a prática
 
 - **Torne o uso visível, em vez de inferi-lo.** Os estudantes não conseguem julgar uns aos outros com acurácia, e a colaboração repetida não corrige isso. Registros compartilhados leves do trabalho apoiado por IA, anotações ou históricos de prompt dão ao grupo algo factual sobre o que raciocinar.
 - **Espere que a norma falada supere a escrita.** Se o que é dito em sala contradiz o plano de curso, os estudantes seguirão a sala de aula. O alinhamento entre os dois vale mais que uma cláusula mais estrita.

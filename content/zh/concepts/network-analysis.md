@@ -1,16 +1,20 @@
 ---
 title: 网络分析（Network Analysis）
 created: "2026-08-22T01:40:00-04:00"
-updated: "2026-11-18T03:14:54-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
 translation_of: concepts/network-analysis
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -75,7 +79,8 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 1. **偏好过程方法而非仅产物指标。** 要评估 AI 工具是否支持学习，就用序列/网络方法建模学习者如何实际参与（采用、对话、修订），而不只依赖最终分数。
 2. **用 ENA 比较认知结构。** 当要问不同学习者或模式（人对 AI）如何结构其推理时，ENA 提供了共现网络的直接、可视化比较——这项技术非常适合[[student-modeling|学生建模]]学习者如何连接观念。
 3. **验证自动编码。** 面对大型日志数据集，[[llm|LLM]]分类很强大，但在解读网络结构前必须对照人工编码检查（报告评分者间一致性）。
-4. **为差异化而设计。** 网络分析常揭示*同一个* AI 工具在不同学习者子群中产生不同的互动模式——这为自适应设计提供信息，而非一刀切的评估。
+4. **把环境当作一个系统。** [[learning-environments-as-systems|作为系统的学习环境]]用网络方法，把“部分与互动”的图景在各层级上操作化。
+5. **为差异化而设计。** 网络分析常揭示*同一个* AI 工具在不同学习者子群中产生不同的互动模式——这为自适应设计提供信息，而非一刀切的评估。
 
 ## ENA 对仿真协作对话的验证
 

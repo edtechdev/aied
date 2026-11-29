@@ -1,7 +1,7 @@
 ---
 title: Kütüphaneler
 created: "2026-11-08T12:44:33-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -15,9 +15,13 @@ confidence: medium
 connected_resources: [public-ai-libraries]
 contributors: [editor]
 translation_of: concepts/libraries
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -53,6 +57,8 @@ Sayfa, insanları ve mesleki rollerini kapsayan [[librarians|kütüphaneciler]] 
 
 Dağılım önemlidir; çünkü zaten işlemsel olan işlerini otomatikleştiren bir kütüphaneyi betimler — yönlendirici soru, katalog kaydı, sohbet dökümü — yargı yoğun iş ise insanda kalır. Bu, bilgi tabanının başka yerlerindeki öğretim kanıtıyla tutarlıdır: bir öneri sisteminin en az güvendiği anda danışılan gömülü kütüphaneci, arama sorularına değil çoğunlukla kaynak değerlendirme sorularına baktı ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
 
+On yıla yayılan, açık erişimli yayınların bütünleştirici bir derlemesi bu hareketi, göreve özgü otomasyondan konuşmaya dayalı yardıma ve hesap verebilir hizmetlere doğru bir kayma olarak izler. [[ogungbo-ai-library-services-integrative-review-2026|Ogungbo (2026)]] beş eğilim bildirir: genişleyen bir uygulama kümesi, konuşmaya dayalı yardıma yönelik artan beklentiler, personel ve kullanıcılar arasında YZ okuryazarlığına daha güçlü talep, bölgeler ve kurumlar arasında eşitsiz erişim ve güvenilirliğe yönelik artan bir dikkat. Bu eğilimlerin arkasındaki sonuç kanıtı zayıftır — çoğu birkaç küçük hizmet değerlendirmesine dayanır — ve derleme bütünleştiricidir; yeni bir veri tabanı dışa aktarımı ya da atıf ağı iddia etmez.
+
 ## Arama katmanı yer değiştiriyor
 
 Kütüphanenin keşif sistemi artık kayda giden tek yol değil. 236 ABD üniversite öğrencisiyle yapılan bir ankette, akademik erişim için arama motorları baskınlığını korudu, ama üretici YZ önemli bir kaynak haline gelmişti; daha genç ve uluslararası öğrenciler onu kullanmaya daha yatkındı ve yoğun kullanıcılar yanıtlardan daha memnundu ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund ve ark., 2026]]). Davranışsal veriler [[self-report-measures|öz bildirimi]] karmaşıklaştırır: bir Çin üniversitesinde 3,2 milyon işlemi kapsayan dokuz yıllık ödünç kaydı, Ocak 2023 üretici YZ kırılma noktasında ne düzey ne de eğilim değişikliği gösterdi; oysa 368 öğrenciyle yapılan paralel bir anket, ikame edici YZ kullanımının basılı kaynağı kullanmayı sürdürme niyetiyle zayıf biçimde ilişkili olduğunu buldu ([[huang-genai-academic-information-resources-2026|Huang ve ark., 2026]]). Dürüst okuma, yer değiştirmenin belirtilen tercihte gerçek, davranışta ise düzensiz olduğudur; bu da tam olarak bir kütüphanenin ölçebileceği, bir dersin ölçemeyeceği türden bir boşluktur.
@@ -62,6 +68,8 @@ Kütüphanenin keşif sistemi artık kayda giden tek yol değil. 236 ABD üniver
 Kütüphaneler YZ öğretimini, bunun için bir [[curriculum-design|müfredatı]] olmadan taşır. 32 çalışmanın sistematik derlemesi entegrasyonun LibGuides, eğiticiler, atölyeler ve revize edilmiş modüller üzerinden yürüdüğünü buldu; 32 çalışmanın 30’u 2024 veya 2025’te yayımlanmıştı ve 11’i Amerika Birleşik Devletleri’ndendi ([[mirza-arif-ai-literacy-information-literacy-review-2026|Mirza ve Arif, 2026]]). Aynı dönemde 1.669 yayının scientometrik haritası, alanın ağırlık merkezini küçük bir kütüphane dergileri kümesinde gösterir; *Journal of Academic Librarianship* hem en üretken yayın organı hem de dergi ortak atıf ağının merkez düğümüdür ([[jabeen-lux-ai-information-literacy-scientometric-2026|Jabeen ve Lux, 2026]]). Hiçbir harita uygulamanın değiştiğini göstermiyor; ikisi de literatürün etki kanıtından daha hızlı büyüdüğünü gösteriyor.
 
 Personel kapasitesi anket çalışmalarında yinelenen kısıttır: 38 Nijerya kurumundaki 412 akademik kütüphaneci, bilgi okuryazarlığı ve YZ öğretiminde [[student-engagement|öğrenci katılımı]] stratejileri açısından incelendi ve personel gelişimi, derlemeler boyunca kütüphanelerin talep ettiği müdahale olarak yinelenir ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). İşlevsel soru, personelin eğitilip eğitilmeyeceği değil, eğitimin kütüphanenin yürütmeye karar verdiği bir hizmete bağlı olup olmadığıdır.
+
+Kadro, derlemelerin yerinden etme anlatısıyla ayrıştığı yerdir. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole ve Osuagwu (2026)]] 1.684 kaydı 42 çalışmaya daraltan bir PRISMA araması yürüttü ve yer değiştirme değil rol dönüşümü buldu: YZ kütüphanecisi kadroları, danışma, öğretim, üstveri ve yönetim işlerine emilen YZ görevleri ve başında YZ ile [[statistics-and-data-science-education|veri okuryazarlığı]] ve makine çıktısının [[critical-thinking|eleştirel değerlendirmesi]] bulunan beş yinelenen yeterlilik kümesi. Eğitim bulguları pratik olanıdır — literatür [[professional-training|yeniden beceri kazandırma]] beklerken bunun için çok az yapılandırılmış destek bildirir.
 
 ## Bir YZ sorunu olarak kamusal erişim
 

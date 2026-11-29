@@ -1,7 +1,7 @@
 ---
 title: "Kompetencje w zakresie SI (AI literacy)"
 created: "2026-10-15T15:05:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 technology: [generative-ai, llm]
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
@@ -11,10 +11,14 @@ confidence: high
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-competencies, addressing-common-misconceptions-ai-education, ai-guidance-children-under-13, verify-ai-output]
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-10-15"
@@ -31,6 +35,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
 > **Kompetencje w zakresie SI (AI literacy)** — wiedza, umiejętności i krytyczne nastawienia potrzebne do rozumienia, oceny i skutecznego korzystania z [[ai-technologies|technologii SI]] w kontekstach edukacyjnych. Kompetencje w zakresie SI obejmują fundamentalne rozumienie tego, jak SI działa, praktyczną biegłość w korzystaniu z narzędzi SI, krytyczną [[ai-ed-evaluation|ocenę wyników SI]] oraz etyczną świadomość społecznych konsekwencji SI.
@@ -94,6 +99,8 @@ Weryfikacja w konkretnej dyscyplinie podnosi tę poprzeczkę jeszcze wyżej. [[v
 **Zestaw wymiarów zależy od tego, kogo się uczy.** [[feng-ai-literacy-psychological-dimensions-2026|Feng i Carolus (2026)]] przefiltrowali 2642 rekordy do 58 badań nad edukacją szkolną i znaleźli trzy konstrukty pod jedną nazwą: sześć wymiarów dla nauczycieli, osiem dla uczniów i zestaw zorientowany na decyzje dla administratorów. Wiedza i umiejętności w zakresie SI, etyka i konsekwencje społeczne, kompetencja generatywnej SI oraz wymiar psychologiczny są wspólne dla wszystkich trzech. Wymiar psychologiczny dzieli się na elementy poznawcze — rozumowanie w 20 badaniach, [[metacognition|metapoznanie]] w 8, gotowość poznawcza w 7 — i niepoznawcze, z postawami w 16, [[self-efficacy|poczuciem własnej skuteczności]] w 9, motywacją w 9 i gotowością emocjonalną w 6.
 
 Niedawna mediacja moderowana daje temu twierdzeniu o rozwoju mechanizm. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang i Zou]] przebadali 421 studentów studiów licencjackich i stwierdzili, że kompetencja [[feedback|odbioru informacji zwrotnej]] niosła 71.98% związku między korzystaniem z GenAI a samoocenianym myśleniem krytycznym, a ścieżka bezpośrednia stała się nieistotna, gdy mediator wszedł do modelu. Myślenie refleksyjne moderowało strukturę: przy wysokiej refleksji efekt biegł niemal wyłącznie przez [[feedback-literacy|kompetencję odbioru informacji zwrotnej]], a przy niskiej korzystanie wiązało się bezpośrednio z myśleniem krytycznym — wzorzec, który ujęcie wyłącznie umiejętnościowe błędnie odczytałoby jako korzyść.
+
+Kalibracja ma drugi przedmiot: nie tylko to, jak bardzo zaufać wynikowi, lecz także to, do czego uprawnia brak dowodów. Werdykt o nowości — „Nie znalazłem wcześniejszych prac stawiających ten argument; wydaje się nowy” — łączy wyszukiwanie, porównanie i wnioskowanie z braku wykrycia, a te trzy elementy mogą zawieść niezależnie, więc to samo zdanie może być dobrze skalibrowane co do wyszukiwania i źle skalibrowane co do twierdzenia ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham i Alrofiai, 2026]]). Wyprowadzana przez nich dyscyplina to kalibracja twierdzeń — szukaj więcej albo twierdź mniej — co zamienia umiejętność promptowania w osąd o tym, co dociekanie stojące za odpowiedzią może uzasadnić.
 
 ## Jak rozwijają się kompetencje w zakresie SI
 

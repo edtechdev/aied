@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 title: "Öğretmen YZ Yetkinliği"
 created: "2026-10-14T22:20:00-04:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -160,6 +164,8 @@ Ders programında zaman olmadan eğitim öğrencilere ulaşmaz. iRAISE'in 2026 d
 Bir psikometrik çalışma, YZ okuryazarlığını [[teacher-education|dil öğretmeni eğitimi]] kapsamında ölçmek için Öğretmenlerin YZ Okuryazarlığı Ölçeğini (TAILS) geliştirmiş ve ED-AI çerçevesinin altı boyutunu işlevselleştirmiştir. Araç, öğrenciler veya genel kullanıcılar için yazılmış değerlendirmelerdeki bir boşluğu ele alır.
 
 Araç manzarasının kendisi bu arada incelendi. [[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal, Mohd Matore ve Maat'ın 2026 öğretmen YZ okuryazarlığı ölçüm araçları sistematik incelemesi]], 2019 ve 2025 arasında yayınlanan 33 aracı değerlendirdi ve alanın yöntemsel olarak tek düze olduğunu buldu: 31'i (%93,9) algılanan güvenin öz bildirim ölçekleriydi, yalnızca ikisi (%6,1) bilgiyi nesnel olarak test etti ve hiçbiri performans temelli görevler kullanmadı. İç tutarlılık en güçlü kalite alanıydı (33'ünün 28'i A düzeyinde) ve adillik en zayıf olanı, beş aracın (%15,2) ölçüm değişmezliği veya farklı madde işlevi kanıtı bildirdi. İçerik de teknolojinin gerisinde kaldı; çünkü 29 araç (%87,9) genel YZ kavramlarını hedeflerken yalnızca dördü (%12,1), hepsi 2025'ten, üretici YZ'yi ele aldı.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi ve Wang (2026)]], bu araçların dışarıda bıraktığını kapsamak üzere GAIRS-T'yi geliştirmiştir: bir öğretmenin neyi devrettiğini ve neyi denetlediğini betimleyen iki boyut olan insan–YZ görev bölüşümü ve eleştirel faillik. 284 Çinli K-12 öğretmeniyle altı faktörlü model iyi uyum göstermiştir (CFI = 0,985, RMSEA = 0,044).
 
 Bir programın yetkinliği hareket ettirebildiğine dair kanıt, araç literatüründen daha zayıftır. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] altı Özbek kurumunda, yüksek düzeydeki öğretmen adaylarının oranının %13,9'dan %47,9'a çıktığı bir yarı deneysel çalışma bildirir; ancak sonuç toplulaştırılmış frekanslar olarak tutulmuş ve her öğrenci kendi eğitmeni tarafından değerlendirilmiştir.
 

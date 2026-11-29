@@ -1,7 +1,7 @@
 ---
 title: Eşitlik
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring]
@@ -12,10 +12,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [research-gaps-aied, designing-educational-ai-software, equity-ethics-pedagogical-safety-research, how-ai-impacts-students, ai-guidance-children-under-13, ai-disabled-neurodivergent-learners, ai-bias-fairness-education]
 translation_of: concepts/equity-in-ai-education
-source_updated: "2026-11-24T01:20:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -84,12 +88,14 @@ YZ kullanma zorunluluğunun kendisi, arkasında eşitsiz sağlama olmadan eşitl
 
 ## Sonuç eşitliği
 
-- **Kanıt tabanı hâlihazırda hizmet verilenleri kapsar.** Eğitimde ajan YZ’si üzerine 170 çalışmayı (Scopus, 2022–2026) inceleyen sistematik bir derleme, kapsamın kayıtları tersine çevirdiğini bulmuştur: lisans düzeyi 37 çalışma ve **%21,8** ile ön plana çıkarken K-12 yalnızca 15 çalışma ve **%8,8** ile yer alır ve 102 çalışma (**%60,0**) hiçbir eğitim düzeyi belirtmez ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman ve ark. (2026)]]). En büyük öğrenme zorluklarıyla karşı karşıya olan popülasyonlar en az görünür: engelli öğrenciler 15 çalışmada (**%8,8**), İngilizce öğrenenler 3’te (**%1,8**) ve risk altındaki öğrenciler 1’de (**%0,6**) yer alırken öğretmenler 68 çalışmada (**%40,0**) bulunur. [[equity-in-ai-education|Eşitliği]] veya kapsayıcılığı açık bir gerekçe olarak ele alan yalnızca 16 çalışmadır (**%9,4**).
+- **Kanıt tabanı hâlihazırda hizmet verilenleri kapsar.** Eğitimde [[agentic-ai|ajan YZ]]’si üzerine 170 çalışmayı (Scopus, 2022–2026) inceleyen sistematik bir derleme, kapsamın kayıtları tersine çevirdiğini bulmuştur: lisans düzeyi 37 çalışma ve **%21,8** ile ön plana çıkarken [[k-12|K-12]] yalnızca 15 çalışma ve **%8,8** ile yer alır ve 102 çalışma (**%60,0**) hiçbir eğitim düzeyi belirtmez ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman ve ark. (2026)]]). En büyük öğrenme zorluklarıyla karşı karşıya olan popülasyonlar en az görünür: engelli öğrenciler 15 çalışmada (**%8,8**), İngilizce öğrenenler 3’te (**%1,8**) ve risk altındaki öğrenciler 1’de (**%0,6**) yer alırken öğretmenler 68 çalışmada (**%40,0**) bulunur. Eşitliği veya kapsayıcılığı açık bir gerekçe olarak ele alan yalnızca 16 çalışmadır (**%9,4**).
 - **Boşluk kendini güçlendirir.** Aynı derleme bir döngüyü betimler: araştırmacılar erişilebilir popülasyonları tanıdık ortamlarda inceler, bunun sonucunda ortaya çıkan kanıt yalnızca orada geçerlidir; başka yerlerdeki uygulayıcılar ona güvenle dayanamaz; fon sağlayıcılar kanıtlanmış etkinliği izler ve yeterince incelenmeyen bağlamlar fonsuz kalır.
 
 394 GenAI yükseköğretim çalışmasını kapsayan bir kapsam derlemesinde eşitlik ve erişim, [[metacognition|üstbiliş]], etik ve [[creativity|yaratıcılıkla]] birlikte en az hedeflenen sonuçlar arasında yer almıştır ([[mapping-genai-higher-ed-scoping-review|Lin ve ark. (2026)]]).
 
 İki okul yılı boyunca 8.549 öğrencinin günlüklerini kapsayan, [[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|MATHia’nın Bayes bilgi izlemesine yönelik büyük ölçekli bir adalet denetimi]], 2021–2022 döneminde toplam istatistiksel eşliğin −0,077 olduğunu, buna karşın 50 becerinin 36’sının gelişmekte olan okuyucular aleyhine yanlı olduğunu ve beceri düzeyindeki yanlılığın −0,262’ye (“üs alma”, tahmin edilen ustalıkta %26’lık bir boşluk) ulaştığını bulmuştur. Neredeyse adil görünen toplam tablo, okuma ağırlıklı bilgi bileşenlerinde yoğunlaşan yanlılığı gizlemiştir ve yazarlar yalnızca sistem düzeyindeki denetimlerin yetersiz olduğunu savunmaktadır.
+
+- **Farkındalıktan yoksun adalet mevcut bir boşluğu büyütür.** Cinsiyet veya engellilik değişkenleri olmadan eğitilen gradyan artırma temelli bir geçme tahmincisi, OULAD’da 14,5 puanlık geçme oranı boşluğunu 17,7 puanlık bir seçim boşluğuna genişletmiş; sonradan işleme ise fırsat eşitliği boşluğunu tespit edilebilir bir doğruluk maliyeti olmadan %54 azaltmıştır ([[wang-predictive-models-intersectional-fairness-2026|Wang ve Chen, 2026]]).
 
 - **Farklılaşan etki:** YZ araçları, eşitlik bakış açısı olmadan tasarlandıklarında boşlukları genişletebilir — [[genai-higher-education-systematic-review-2026|sistematik derlemeler]] ve [[ai-scoring-language-bias-physics|puanlama önyargısı çalışmaları]] öğrenen grupları arasında eşitsiz fayda ve zararları göstermektedir. Faydanın derlenmiş kanıtı da aynı sınırı taşır: [[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing ve ark. (2026)]], 35 çalışmadaki üniversite öğrencileri için orta ile büyük arası genel bir kazanım tahmin etmekte (g=0,53, %95 GA [0,48, 0,64]) ve yüksek maliyetli araçlara eşitsiz erişimin bu etki büyüklüklerinin yakalayamadığı risklerden biri olduğunu belirtmekte; akademik performans ve mesleki beceriler için anlamlı Egger testleri, huni grafiği asimetrisini ve küçük çalışma etkilerini çözümsüz bırakmaktadır.
 - **İki mertebe farklı maliyet aralığında eşdeğer öğrenme.** StudentBench, YZ özel derslerinin istatistiksel olarak uzman insan özel derslerine denk olduğunu bulmuştur; öğretmenler arasındaki yayılım öğrenme kazancımın her bir yüzde puanı için 0,005 ila 1,40 ABD doları arasında değişirken bir açık kaynak model, insan kazanımlarını puan başına maliyeti 918 kat daha düşük seviyede (puan başına 0,0052 ABD dolarına karşılık 4,81 ABD doları) yakalamış; bu da öğrenmenin birim maliyetini yalnızca bir kalite değişkeni değil, bir erişim değişkeni yapmaktadır ([[studentbench-ai-human-tutoring-gre-2026|Northcutt ve ark. (2026)]]).
@@ -125,6 +131,8 @@ YZ kullanma zorunluluğunun kendisi, arkasında eşitsiz sağlama olmadan eşitl
 - **Bir YZ özel dersçisinden kim fayda görür — keşfedici alan kanıtı:** Öğretmen aracılığıyla yürütülen bir YZ matematiği platformunun tüm ilçe kapsamlı uygulamasında [[alam-goblins-math-platform-2026|Goblins (Alam ve ark. 2026)]], BEP’si olan öğrenciler (+0,122 SS), İngilizce öğrenenler (+0,191 SS) ve Hispanik öğrenciler (+0,084 SS) için karşılaştırma gruplarına göre daha büyük başarı ilişkileri bulmuştur; bu, çok kipli girdinin ve yedi dilli ses desteğinin katılım engellerini düşürdüğüyle tutarlıdır. Yazarlar, keşfedici ve yeterli güce sahip olmayan alt grupların erişilebilirlik özelliklerinin farklılaşmaya neden olduğunu gösteremeyeceğini açıkça belirtir — bu, erken, hipotez üreten bir sinyaldir, bir eşitlik bulgusu değildir.
 - **Kültür:** [[culturally-relevant-pedagogy|Kültürel olarak ilgili pedagoji]] ve [[culturally-aware-aied-community-learning|topluluk merkezli AIED]], baskın normları dayatmaktan ziyade öğrenenlerin kültürel bağlamlarını yansıtan YZ çağrısında bulunmaktadır.
 - **Engellilik ve nöroçeşitlilik:** [[accessibility|Erişilebilir öğrenme]], [[universal-design-for-learning|evrensel tasarım]], [[neurodiversity|nöroçeşitlilik]] ve [[special-education|özel eğitim]] araştırmaları, YZ’nin engelli öğrenenleri nasıl destekleyebileceğini veya dışlayabileceğini incelemektedir — [[neurodivergent-computing-students|nöroçeşitli bilişim öğrencileri]], [[dyslexlens-dyslexic-learners-ai|dislektik öğrenenler]] ve [[inclusive-learning|erişilebilir eğitim materyalleri]] bunlara örnektir.
+
+Dışlamanın yerini [[nakata-cultural-interface-ai-education-2026|Nakata ve Biggs (2026)]] içerikte değil mimaride bulmaktadır. Argümanları şudur: Avustralya Yerli eğitimi politikasının neredeyse kırk yılı eksik kültürel içeriği ya da farkındalığı hedeflemiş, oysa standardizasyon için kurulmuş bir eğitim mimarisini olduğu gibi bırakmıştır; bu mimari, Yerli ve Batı bilgi sistemleri arasındaki kültürel arayüzde geliştirilen uzmanlığı tanıyamaz. Önerileri, Indigenous Rangers’ın kara ve deniz yönetiminde hâlihazırda sergilediği yetenekleri YZ ile haritalamak, belgelendirmek ve genişletmektir — müfredata bir ekleme değil, neyin başarı sayıldığının yeniden kurulması. Bu bir görüş yazısıdır: yazarlar uygulama verisi olmayan bir tasarım argümanı sunmaktadır.
 
 - **Tespit en çok çok dilli yazarlara isabet etmektedir.** Dedektörler kaynağa göre değil metinsel öngörülebilirliğe göre sınıflandırdığı için işaretledikleri düşük şaşırtıcılık ve kalıplaşmış yoğunluk, ek dilde [[writing-education|yazmanın]] da özellikleridir; belgelenmiş çalışmalar GPT dedektörlerinin ana dili İngilizce olmayan konuşmacıların özgün TOEFL kompozisyonlarının büyük bir bölümünü yanlış sınıflandırdığını bulmuştur; bu, teknik bir sorundan önce bir farklılaşan etki riskidir ([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier (2026)]]).
 - **Mekanizma yazarlık değil, dilsel ciladır.** Ana dili İngilizce olmayan bir yazara ait tek bir el yazmasının düzenlenmesi dedektör kararlarını iki yöne de kaydırmıştır: metnin YZ olarak işaretlenme olasılığı MAGE’de 10,7 puan azalmış, LastDE+’ta 5,8 puan artmıştır ve kayma, editörün metni ne kadar yoğun revize ettiğine göre büyümüştür ([[park-style-confound-ai-detection-non-native-writing-2026|Park, Jeong ve Kim (2026)]]). Yazarlık değişmediğine göre bu araçların okuduğu şey makine müdahalesi değil, iyileştirmedir.

@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -107,6 +111,8 @@ En kursplanekonsekvens av modellkapaciteten är att AI-resistent design går ut 
 Struktur, inte promptformulering, är det som gör AI-utkast pålitliga i produktion: [[curriculum-as-code-instructional-design-2026|Paiva (2026)]]:s Curriculum-as-Code-pipeline beskärde kontexten aggressivt och genererade material sektion för sektion över 28 projektkontexter, vilket skar ned lärarnas förberedelsetid från ungefär åtta till två timmar per instruktion och lämnade inga begreppsmässiga eller matematiska [[hallucination-risk|hallucinationer]] för [[human-in-the-loop-ai|mänsklig granskning]] att fånga.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha & Lee (2026)]] censuserade en hel kursplan i stället för att samla in kurser och skilde explicit AI-artikulerade kurser (1,5%) från latenta kandidater som redan förutsatte AI (11,7%) — en kvantifiering av artikulationsgapet som argument om omedesign på programnivå vanligtvis framför utan att mäta.
+
+Ett samdesignat alternativ riktat mot mitten av en utbildning gav fyra kategorier av förmåga, framtagna av 16 kursstudenter på grund- och avancerad nivå, 11 undervisande akademiker och sju branschrepresentanter inom utbildningsteknik under tre workshops. Forskarna valde ordet förmågor i stället för färdigheter eller kompetenser, gjorde inget obligatoriskt och erbjöd listan som en grund för fortsatt samtal snarare än som utfall att bädda in ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Kopplingar till närbesläktade begrepp
 

@@ -15,6 +15,10 @@ confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-10-01"
@@ -28,10 +32,11 @@ ai_assist:
     date: "2026-11-29"
     agent: hermes-agent
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
 connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -101,6 +106,8 @@ Mifumo ya msaada hutenda juu ya wanafunzi, ambayo hufanya hali zao za kushindwa 
 ## Masharti ya taasisi
 
 Kudumu katika nyaraka hizi ni sifa ya shirika, sio ya kiufundi. Programu ya CSUN iliishi miaka minne kwa sababu chaneli ilimilikiwa kati, ikisimamiwa pamoja na Ofisi ya Masomo ya Shahada ya Kwanza na Ofisi ya Msajili, na ikiandikwa na mtaalamu mmoja wa mawasiliano kwa sauti thabiti. Uelekezaji wake ulidhoofika kwa sababu ya shirika vile vile: kwa sababu data ya wanafunzi haikuwa katikati, ukumbusho wa msaada wa kifedha ulihitaji ofisi moja kutambua wasioajaza na nyingine kupitisha sehemu ndogo, na msuguano huo ulikuwa wa kuchosha kiasi kwamba kampeni zilizolengwa zilishuka kutoka 36% ya kampeni zote katika AY2018-19 hadi 6% ifikapo AY2022-23. Mahali kazi ilipo, nani anayedhibiti data, na kama uratibu kati ya vitengo unaendelea, hupima kile mfumo wa msaada unaweza kufanya — na hii ndiyo sababu ukurasa huu hubeba [[change-management|usimamizi wa mabadiliko]], [[governance|utawala wa AI]], na [[educational-policy-ai|sera ya AI katika elimu]] kama mambo badala ya kuchukulia utekelezaji kuwa uamuzi wa IT.
+
+Upatikanaji wa kiotomatiki si huduma ya kujali: dhiki, ulemavu na ugumu wa maisha vinahitaji tafsiri, upandishaji ngazi na mtu anayewajibika kwa jibu (Zagami, 2026). Hilo hufanya njia iliyotajwa ya kupandisha ngazi, na mtu anayeweza kuwajibishwa kwayo, kuwa sehemu ya masharti ya taasisi badala ya njia ya akiba pale mfumo unashindwa ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
 
 ## Mahusiano na dhana zinazohusiana
 

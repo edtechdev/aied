@@ -8,12 +8,16 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 created: "2026-10-27T03:54:34-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-26"
@@ -55,13 +59,15 @@ connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-t
 
 ## 生成物与效度问题
 
-这条支脉中最锋利的证据，是对三门数据科学课程中由 LLM 生成的[[retrieval-spacing-interleaving|提取练习]]所作的一次构念效度审计。在一项为期 10 周的研究中，模型的 Easy、Medium 与 Hard 标注与它随题目一同生成的 Bloom 层级几乎完美对应，却与学生实际作答表现基本无关。这些标注描述的是题目格式，而不是难度，于是 [[assessment-validity|效度]]成为要害问题：生成的题目元数据必须对照学生作答数据校准，教师才能信任它；而让它*看起来*自洽的那种相关结构，是同一个模型在同一步骤中生成的。同一研究还发现，学生大量使用 [[llm|LLM]] 来调试和问概念性问题，并报告了很高的满意度，而他们自感的深度学习收益在整个学期中下降——满意度与学习在同一间教室里分道而行。
+这条支脉中最锋利的证据，是对三门数据科学课程中由 LLM 生成的[[retrieval-spacing-interleaving|提取练习]]所作的一次构念效度审计（[[student-llm-use-ai-question-difficulty-data-science-2026|An 与 Wang，2026]]）。在一项为期 10 周的研究中，模型的 Easy、Medium 与 Hard 标注与它随题目一同生成的 Bloom 层级几乎完美对应，却与学生实际作答表现基本无关。这些标注描述的是题目格式，而不是难度，于是 [[assessment-validity|效度]]成为要害问题：生成的题目元数据必须对照学生作答数据校准，教师才能信任它；而让它*看起来*自洽的那种相关结构，是同一个模型在同一步骤中生成的。同一研究还发现，学生大量使用 [[llm|LLM]] 来调试和问概念性问题，并报告了很高的满意度，而他们自感的深度学习收益在整个学期中下降——满意度与学习在同一间教室里分道而行。
+
+Zou、Oliveira 与 Chee 增添的是一个自动过滤器，而不是一个标签：在 315 道数据科学 Parsons 问题的 1,260 个由 LLM 编写的干扰项中，有 750 个（59.52%）通过了每一项检查，而在那些能够编译的干扰项中，90.78% 也改变了程序的输出（[[zou-semantic-distractors-parsons-problems-2026|Zou，2026]]）。四个经过验证的范例把可编译率相对提高了 10.91%，但这一增益只在基于逻辑的干扰项上达到了语义定向；基于方法的替换则出现下滑，因此这项检查需要把错误类型作为一个参数。
 
 第二条支脉追问数据本身会怎样。合成数据生成被呈现为通往 [[personalized-learning|个性化]]的一条路径：把数据集与大学生的兴趣、学习目标及其技能水平相匹配，是真实数据集很少能满足的三重约束。由此得出的设计，是让语言模型智能体明确指定一个数据生成机制——变量、一个有向无环图、分布、带系数的公式——再由程序执行它，于是这个过程可检视、可复现，而不是一个不透明的生成器。作者自己道出了界限：合成数据无法支撑关于世界的结论，也无法教数据收集、测量与[[research-methods-aied|研究设计]]，因此这一路径是补充真实数据，而不是取代它。这一界限对统计学教育并非附带问题。它正是 PPDAC 排在第一和第二位的那部分循环。
 
 ## 为学科工具提供脚手架
 
-最清晰的正面结果，关乎为特定课程和特定语言打造的工具有。一位专为本科心理学学生打造、包裹在托管 API 之外、以系统提示要求"引导而非作答"的[[intelligent-tutoring|AI 辅导器]]，被部署在一门为期一学期的 R 编程课程中：在考试相关周，76% 到 84% 的学生使用过它；他们[[self-report-measures|自报]]把 53% 的学习工具时间花在它上面，而未经验证的 [[generative-ai|生成式 AI]] 工具为 8%；当每周内容不再计入考试后，使用率降至 50% 到 58%，并在[[oral-assessment|口试]]前一周回升至 64%。采用率如此紧密地跟随考核日历，提醒我们工具采纳是一种学习行为现象，而不只是质量信号。
+最清晰的正面结果，关乎为特定课程和特定语言打造的工具。一位专为本科心理学学生打造、包裹在托管 API 之外、以系统提示要求"引导而非作答"的[[intelligent-tutoring|AI 辅导器]]，被部署在一门为期一学期的 R 编程课程中（[[ai-tutor-statistical-programming-adoption-2026|Préau 等，2026]]）：在考试相关周，76% 到 84% 的学生使用过它；他们[[self-report-measures|自报]]把 53% 的学习工具时间花在它上面，而未经验证的 [[generative-ai|生成式 AI]] 工具为 8%；当每周内容不再计入考试后，使用率降至 50% 到 58%，并在[[oral-assessment|口试]]前一周回升至 64%。采用率如此紧密地跟随考核日历，提醒我们工具采纳是一种学习行为现象，而不只是质量信号。
 
 脚手架的质量独立于可及性而重要。一项对受引导与不受限制的 [[llm|大语言模型（LLM）]] 访问所作的实验比较发现，就聚焦推理的脚手架——分步提示、验证——进行显式训练，比不加批判的依赖带来更好的独立表现和更好的 [[self-assessment|自我评价]] 校准，这把教育性工作定位在结构化的互动中，而非模型中。可及性支脉对制品做了同样的动作：一条约 1,500 行的 JavaScript 流水线从板材尺寸推导触觉设计参数，提供五种模块化图表构建器，并在不到 250 毫秒内产出可打印的 STL，配有单遍[[assistive-technology|盲文]]与英文标注，并可选地用[[multimodal|多模态]]模型从上传图片中提取图表规格，打印前必须经[[teacher-role|教师]]审阅。两种设计都把生成与人工核查配对。
 

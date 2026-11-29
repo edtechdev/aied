@@ -10,11 +10,15 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-11-21T04:42:33-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -106,7 +110,7 @@ Gözetim uygulanamaz hale geldiğinde ve bir ajan işi tamamlayabildiğinde, bil
 
 **Yazarlık yerine sahipliği hedefleyin.** [[coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene|Ebrahimzadeh, Shibani ve Buckingham Shum]], harmanlanmış insan–YZ ortak yazarlığının geçerlilik kanıtının birkaç biçimini zayıflattığını savunur ve **ortak yazarlık bütünlüğünü** kendi başına bir geçerlilik kanıtı olarak önerir: bir öğrenci, anlamadığı YZ tarafından üretilmiş içerik teslim ettiğinde ihlal edilir. Anlamayı ölçekte denetlemek için bir **AI Viva** bildirirler; türü ve karmaşıklığı denetlenebilir kavrama sorularıyla melez bir sözlü savunma yürüten, uzman eğitimciler ve değerlendirme uzmanları tarafından doğrulanmış bir konuşmaya dayalı ajandır. Çevrim içi kurslar için bu gerçekten ölçeklenebilir bir doğrulama biçimidir ve kimin odada olduğuna değil, kavramaya ilişkin kanıt üretir.
 
-**Sözlü sınavı çevrim içine taşıyın.** [[asynchronous-oral-assessment-2026|Pentland, Lowenthal ve Krier (2026)]], istek metinlerini tam zamanında sunar ve öğrencilerin üzerine yeniden dönemedikleri kısa, süre sınırlı web kamerası yanıtlarını kaydetmesini ister; bunlar otomatik olarak üretilen yazı dökümleriyle gömülü derecelendirme ölçeklerine karşı notlanır. İki çalışma boyunca — orta düzey muhasebe pilotu ve bir veri analitiği kursu — öğrenciler bu değerlendirmelerde yüz yüze çoktan seçmeli sınavlara kıyasla daha yüksek puan almışlardır (ikinci çalışmada anlamlı, birincide olumlu bir eğilim), yakınsak geçerliliği destekleyen orta düzeyde çapraz biçim korelasyonlarıyla birlikte; öğrenciler farklı biçimde hazırlandıklarını ve daha etkin çalışma stratejileri kullandıklarını bildirmiştir. Biçim, eşzamansız sorunu doğrudan ele alır: düşünme, öğrencinin seçtiği bir zamanda canlı olarak gerçekleştirilir; idari maliyeti kohort büyüklüğüyle ölçeklenmez.
+**Sözlü sınavı çevrim içine taşıyın.** [[asynchronous-oral-assessment-2026|Pentland, Lowenthal ve Krier (2026)]], istek metinlerini tam zamanında sunar ve öğrencilerin üzerine yeniden dönemedikleri kısa, süre sınırlı web kamerası yanıtlarını kaydetmesini ister; bunlar otomatik olarak üretilen yazı dökümleriyle gömülü [[rubrics|derecelendirme ölçeklerine]] karşı notlanır. İki çalışma boyunca — orta düzey muhasebe pilotu ve bir veri analitiği kursu — öğrenciler bu değerlendirmelerde yüz yüze çoktan seçmeli sınavlara kıyasla daha yüksek puan almışlardır (ikinci çalışmada anlamlı, birincide olumlu bir eğilim), yakınsak geçerliliği destekleyen orta düzeyde çapraz biçim korelasyonlarıyla birlikte; öğrenciler farklı biçimde hazırlandıklarını ve daha etkin çalışma stratejileri kullandıklarını bildirmiştir. Biçim, eşzamansız sorunu doğrudan ele alır: düşünme, öğrencinin seçtiği bir zamanda canlı olarak gerçekleştirilir; idari maliyeti kohort büyüklüğüyle ölçeklenmez.
 
 **İşi, akıl yürütmenin önce kaydedileceği biçimde sıralayın.** [[brcic-effortless-trap-productive-struggle-2026|Brcic ve Frljic (2026)]], tasarım sorusunu izin olmaktan çok **yerleşim** olarak çerçeveler ve birleştirdikleri nedensel kanıt, sonucun yalnızca yerleşimle döndüğünü gösterir — lise öğrencilerini yardımsız bir sınavda yaklaşık **%17** geride bırakan aynı korumasız yardımcı, cevapları saklayacak biçimde yeniden kurulduğunda hiç zarar vermemiştir; buna karşın iyi tasarlanmış bir [[intelligent-tutoring|öğretmen]] öğrenmeyi yaklaşık **iki katına çıkarmıştır**. Saklı tutulması gereken teşhisleri şudur: *YZ’nin içeri girmesini görevi zahmetsiz hissettiriyorsa, yanlış yerde.* Uygulamada bu, bir çevrim içi kursun ödeve yazabileceği bir diziyi verir — düşün, taahhüt et, YZ kullan, eleştir, düzelt, açıkla — burada taahhüt adımı, geri kalanını değerlendirilebilir kılan şeydir; çünkü sıfırdan üretilmiş bir ürünün sorgulanacak düzeltme geçmişi yoktur. Altında, bu bilgi tabanının [[metacognitively-discordant-completion-genai-2026|üstbilişsel olarak uyumsuz tamamlama]] olarak adlandırdığı bir durum yatar: anlayışın hiç gelmediğini bilen bir öğrenci tarafından teslim edilen doğru, eksiksiz iş; bu da bir eşzamansız kursta, tasarım daha fazlasını istemedikçe başarıdan ayırt edilemez.
 

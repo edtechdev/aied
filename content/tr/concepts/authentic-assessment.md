@@ -1,7 +1,7 @@
 ---
 title: Özgün Değerlendirme
 created: "2026-10-14T22:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 foundations: [academic-integrity]
@@ -11,10 +11,14 @@ assessment: [assessment, assessment-validity, authentic-assessment, formative-as
 level: [higher ed]
 confidence: high
 translation_of: concepts/authentic-assessment
-source_updated: "2026-11-21T03:15:06-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -36,7 +40,7 @@ connected_articles: [ai-ethics-tensions-online-pedagogy-2026, assessing-student-
 - Özgün değerlendirme, performansı izole test maddeleri yerine değerli, gerçekçi entelektüel görevler üzerinde inceler. Okumaya başlamadan önce, "özgün" bir görevin basitçe gerçek dünya veya iş yeri senaryosunu tekrarladığını mı varsaydınız? Bu sayfa, özgünlüğün salt tekrardan çok daha öteye evrildiğini savunuyor — hangi diğer biçimleri alabilir?
 - Merkezi bir iddia şudur: bir dil modelinin ev ortamında inandırıcı biçimde simüle edebildiği her görev, özgün öğrenci yetkinliğinin kanıtı olarak geçerliliğini yitirir. Kendi öğretiminizde veya çalışmanızda hangi değerlendirmeyi artık "taklit edilebilir" olarak görürdünüz — ve bunu söylemenizi ne sağlıyor?
 - Sayfa çarpıcı bir boşluğu vurguluyor: 37 çalışmanın yalnızca 3’ü sosyal özgünlüğü — değerlendirmenin öğrencilerin toplumsal değişime katkıda bulunmasına yardımcı olup olmadığını — ele aldı. Özgünlüğün sosyal boyutunun neden bu kadar ihmal edildiğini düşünüyorsunuz ve onu değerlendirmek fiilen neye benzeyebilir?
-- Bilgi tabanı, özgünlüğün "yeniden tasarlanması, polislik yapılmaması" gerektiğini savunuyor. Öğrenciler rubrikleri birlikte yazdığında, ne ve nasıl gönderileceğini seçtiğinde ve gerçek zamanlı etkileşime girdiğinde, YZ kullanımı beklenen ve beyan edilen bir şey olur, gizlenen değil. Bu durum, öğrenci ile değerlendirici arasındaki ilişkiyi nasıl değiştirirdi?
+- Bilgi tabanı, özgünlüğün "yeniden tasarlanması, polislik yapılmaması" gerektiğini savunuyor. Öğrenciler [[rubrics|rubrikleri]] birlikte yazdığında, ne ve nasıl gönderileceğini seçtiğinde ve gerçek zamanlı etkileşime girdiğinde, YZ kullanımı beklenen ve beyan edilen bir şey olur, gizlenen değil. Bu durum, öğrenci ile değerlendirici arasındaki ilişkiyi nasıl değiştirirdi?
 - Sözlü sınavlar ve süreç temelli portfolyolar, YZ’ye dirençli özgün biçimler olarak sunulur. Ancak notlandırılan yansıma ve [[self-assessment|öz değerlendirme]] performatif hale gelme riski taşır — öğrenciler, istenen olduğunu düşündükleri yansımayı icra eder. Performans yerine gerçek yansıma için nasıl tasarım yapabilirdiniz?
 - YZ rubriği, geri bildirimi ve izlemeyi sağladığında, sayfa bir öğrencinin üstbilişsel uygulamasının yerini alınabileceği konusunda uyarıyor. Araç değerlendirmeyi yapıyorsa, öğrenenin fiilen pratik yapabileceği veya öğrenebileceği ne kalır?
 
@@ -90,6 +94,8 @@ Bilgi tabanı, özgünlüğün polislik yapılmak yerine tasarlanması gerektiğ
 İkinci bir başarısızlık kipi, yeniden tasarımın içinde yer alır: beş çevrimiçi dil [[pedagogy|öğretimi yöntemi]] boyunca, özgünlükle ilgili gerilimler öğretmenlerin anlatılarında baskındı (20’de 11), özgün olmaktan çok YZ’ye dirençli olacak biçimde yeniden tasarlanan etkinliklerde görev gerçekçiliğinin aşınması dahil ([[ai-ethics-tensions-online-pedagogy-2026|Baoyi ve Khan (2026)]]).
 
 Geri çekilme, vaka dosyası kanıtının görünür kıldığı bir kanıtsal maliyet taşır. [[munoz-misconduct-allegation-evidence-2026|Munoz vd. (2026)]], 1.162 üretken YZ suiistimal suçlamasını kodladı ve en güçlü kanıt türlerinin suçlamadan ziyade soruşturma veya gözetim tarafından üretildiğini; taslaklar, gözetim toplantıları ve sunumlar gibi süreç kanıtinin yalnızca bu uygulamaların zaten var olduğu yerde ortaya çıktığını buldu — bu nedenle yeniden tasarlanmamış bir değerlendirmede bu literatürün önerdiği süreç kanıti basitçe mevcut değildir ve davalar daha zayıf kategorilere dayanır. Onun yerine geçen şey, korpuslarındaki en zayıf materyaldir: [[ai-detection|dedektör]] çıktısı herhangi bir kategoriden en düşük ispat derecelendirmesini aldı ve [[hadra-ai-detector-accuracy-efl-2026|Hadra vd. (2026)]] nedenini gösterir: 192 metin üzerinde 0,69 (Originality) ve 0,61 (Turnitin) makro doğruluğu, insan–YZ melez yazımında neredeyse tam başarısızlık ve EFL öğrenci çalışmalarını YZ olarak yanlış okuma eğilimi. [[wright-transcription-not-generation-2026|Wright (2026)]], kural tasarımı boyutunu ekler: platform kimliğine göre değil işleve göre yazılan yasaklar tanımsal bir kaza yüzünden aşırı kapsamlıdır; bu nedenle denetlenen bir biçim, kuralın önlenmesi tasarlandığı şeyi yapmamış bir öğrenciyi yaptırıma bağlayabilir ve [[accessibility|erişilebilirlik]] için döküm araçlarına bel bağlayan öğrenciler üzerinde en ağır biçimde düşer. Birlikte okunduğunda, geri çekilme, özgün tasarımın ilk başta üretmiş olacağı süreç kanıtinin yerine mevcut en düşük ispat değerli kanıtı koyar.
+
+**Standartlaşma, öğrenme sayılan şeyi daraltır.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]], Birleşik Krallık’taki beş üniversitenin [[assessment|değerlendirme]] politikasını okur ve tek tip not sınırlarının, merkezî moderasyonun ve nicelleştirilmiş çıktıların ölçülebileni ayrıcalıklı kıldığını bulur. Yorumlayıcı yargı ve öğrenmenin yaratıcı gösterimi bu çerçevenin dışında kalır; bu nedenle [[authentic-assessment|özgün]] görevler, kimse bir dedektöre uzanmadan önce bile alan kaybeder. Esneklik çoğunlukla koşullu bir taviz olarak varlığını sürdürür: ek süreler ve özel durum değerlendirmesi, pedagojik bir hak olarak işlemek yerine resmî kanıt ve kurul onayı gerektirir.
 
 - **Öz düzenlemeli öğrenme:** özgün değerlendirmede öğrenci özerkliği (seçim, öz yansıtma, ortak tasarım), [[self-regulated-learning|öngörü → performans → öz yansıtma]] döngüsünü yansıtır; ancak notlandırılan yansıma performatif hale gelme riski taşır.
 - **Üstbiliş:** öğrencilerin çalışmalarını ortak tasarlanmış rubriklere karşı değerlendirebilmesi için [[metacognition|metabiliş]] gereklidir; YZ rubriği, geri bildirimi ve izlemeyi sağladığında, öğrencinin üstbilişsel uygulaması yerinden olabilir.

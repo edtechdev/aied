@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 title: Öğretmenlik
 created: "2026-10-14T21:30:00-04:00"
 type: concept
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -110,6 +114,8 @@ Son çalışmalar orkestrasyon metaforunu daha zengin rol kavramsallaştırmalar
 Bu roller, öğretmen çalışmasını [[distributed-cognition|dağıtık biliş]], [[situated-learning|bağlamsal öğrenme]], [[embodied-learning|vüut bulmuş öğrenme]] ve [[critical-pedagogy|eleştirel pedagoji]] ile bağlar ve öğretmeni yalnızca bir kullanıcı değil, YZ-[[sociocultural-learning|aracılı öğrenmenin]] tasarımcısı ve etik rehberi olarak yeniden çerçeveler.
 
 - **YZ destekli kararlar, davranışsal verinin bulunduğu yerde kümelenir.** [[ai-supported-lecturer-decision-making-2026|Köroğlu ve ark. (2026)]], 27 ampirik çalışmayı (2016–2025) gözden geçirmiş ve sekiz öğretim görevlisi karar türü belirlemiştir; YZ desteğinin öğretimsel, [[feedback|geri bildirim]] ve [[assessment|değerlendirme]] kararlarında yoğunlaştığını, müfredat, öğrenme ortamı, duygusal, etik ve idari kararların ise nadiren desteklendiğini bulmuştur. [[learning-analytics|Öğrenme analitiği]] Panoları en yaygın sistem olup, metin ve kayıt verilerini performans ve katılımın davranışsal göstergelerine işlemiştir; [[multimodal|Çok kipli YZ]] ve etkileşim temelli veriler, ajanik sistemler ve bilişsel, üstbilişsel, [[motivation|motivasyonel]] ve duyuşsal sonuçlar, gözden geçirilen derlemde nispeten nadirdi. Öğretim elemanları için pratik okuma şudur: bir YZ aracının açtığı karar alanı, görüntülediği veriyle sınırlıdır; bu nedenle araç seçimi aynı zamanda hangi öğretim kararlarının kaynaklandığına ilişkin bir seçimdir.
+
+Yerine geçme, sorulan her grup tarafından reddedilir ve devredilebilir görülen şey dardır. Eğitimciler, öğrenciler ve eğitim geliştiricilerinden gelen 20 katılımcı boyunca teknoloji, ikame değil yardım olarak çerçevelenmiştir: katılımcıların rolün devredeceği tek parçası bilgi aktarımıdır; yargı, tanılama ve hesap verebilirlik ise daralmak yerine genişleyen şeyler olarak betimlenmiştir ([[krebs-educator-roles-higher-education-interviews-2026|Krebs ve ark., 2026]]). Bu anlatıdaki gerilim kendi içindedir: aynı katılımcılar rolü hem büyüyen hem de sınırlanması zorlaşan bir şey olarak betimlemiştir; bu ne yerine geçme öyküsüne ne de basit bir genişletme öyküsüne uyar.
 
 ## Öğretim uygulamalarını YZ’ye göre nasıl uyarlamalı
 

@@ -1,7 +1,7 @@
 ---
 title: Problem Temelli Öğrenme
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, collaborative-learning, scaffolding]
@@ -10,10 +10,14 @@ discipline: [medical education, engineering education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/problem-based-learning
-source_updated: "2026-11-14T12:19:30-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -66,6 +70,8 @@ PBL, tıp eğitiminde doğdu (McMaster Üniversitesi, 1960’lar) ve o zamandan 
 - **Aşamalı geri çekilme, nihai seçimi bir yargı görevine dönüştürür.** [[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez ve ark. (2026)]]’de 105 ikinci sınıf mühendislik öğrencisi, bir problemi keşfetmek ve prototipler üretmek için GenAI kullandı, ardından araçları bilinçli biçimde kısıtlayan ve önceden belirlenen ölçütlerle bir çözüm seçti. Yazarlar eleştirel değerlendirmeyi araca değil bu kısıtlamaya atfediyor.
 
 - **YZ, özel öğretmenin bilgi aktarımını taşıyabilir ama grup öğrenmesinin sosyal düzenlenmesini taşıyamaz.** Dört haftalık bir farmakoloji yarı deneysel çalışmasında, [[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty ve Rao (2026)]], YZ aracılı PBL’nin kolaylaştırıcı yönetimindeki akademik kazanımlara eşit çıktığını (gruplar arası p = 0,474), kolaylaştırıcılı gruptaysa grup dinamiğinde (26,51’e karşı 24,74, p = 0,035) ve eleştirel düşünmede (14,75’e karşı 13,09, p < 0,001) üstünlük korunduğunu bulmuştur.
+
+Final sınavı puanlarına dayanan kanıt artık bu tasarım argümanlarının yanında duruyor, ama YZ'yi yalıtamayan bir tasarımda. 121 dördüncü sınıf acil tıp öğrencisiyle yapılan öz denetimli bir çalışmada, iki öğretim aşamasındaki final sınavı puanları ChatGPT destekli PBL ile 68,97 iken öncesinde 60,23'tü; ortalama fark 8,74 (%95 GA 7,16–10,31) ve geçme oranı %55,4'ten %78,5'e yükseldi ([[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng ve ark., 2026]]). Yazarlar, PBL ile ChatGPT'nin birlikte, sabit bir sırayla ve farklı konularda devreye girdiğini açıkça belirtir; bu yüzden kazanç modelden çok bütün koşula bağlanır.
 
 ## PBL ve ilgili pedagojiler
 

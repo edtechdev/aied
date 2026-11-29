@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: Plataforma Edtech
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-08T11:45:14-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-04T16:51:25-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -54,7 +58,7 @@ Plataformas na IA na educação desempenham várias funções distintas:
 - **Coletar e analisar dados de aprendizagem** — o substrato para [[learning-analytics|análise de aprendizagem]] e [[student-modeling|modelagem do estudante]].
 - **Governar acesso e implantação** — decisões sobre [[open-source|código aberto]] vs. proprietário, local vs. nuvem, e quais instituições e aprendizes podem usá-lo.
 
-## Principais achados dos artigos da base de conhecimento
+## Principais achados da pesquisa
 
 ### A adoção, não a capacidade, é frequentemente a restrição limitante
 
@@ -80,15 +84,15 @@ Um censo raro da escolha de plataforma relatada por educadores vem de uma tipolo
 
 ### Plataformas nativas de IA estão remodelando a educação online
 
-O próprio paradigma de plataforma está evoluindo. O **MAIC** (Massive AI-empowered Course) substitui o modelo de MOOC de "um vídeo para N estudantes" por uma sala de aula multiagente dirigida por [[llm|LLM]] — "N agentes para 1 estudante" — usando agentes especializados [[teacher-role|Teacher]], Assistant, Classmate e Analyzer para entregar aprendizagem personalizada e adaptativa em escala. Ele reduz a produção do curso de ~\$25K/60 horas para menos de \$2/30 minutos. ([[mooc-to-maic|Yu, 2024]]) De forma similar, designs de LMS integrados a IA propõem ir além de plataformas que servem apenas a fluxo de trabalho rumo a suporte instrucional em tempo real com IA limitada por política (delimitada), dicas formativas, revisão espaçada e [[visualization|painéis]] para professores. ([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]]) Na outra ponta do espectro de implantação, a IA embarcada em sala de aula precisa provar viabilidade em ambientes físicos ao vivo. O Community Builder ([[breideband-community-builder-cobi-2026|CoBi]]) — uma plataforma de alcance de sala de aula que usa [[speech-and-voice-technologies|reconhecimento de fala]] e compreensão de linguagem para visualizar o discurso colaborativo em pequenos grupos — foi implantado com sucesso em salas de aula barulhentas de ensino fundamental 2 usando microfones comuns e um pipeline de nuvem escalável, mostrando que a infraestrutura de fala-IA em tempo real pode funcionar em cenários autênticos de [[k-12|K-12]], mesmo quando incompatibilidades de interface (visões de professor vs. estudante sobre se o feedback era em nível de grupo ou de turma) criavam atrito na implantação.
+Uma plataforma pode governar quando e onde o trabalho avaliado acontece, e não apenas o que avalia: o saval.app é exclusivo de sala de aula por desenho, e o instrutor lança um código de quiz específico da sessão durante um tutorial agendado. Com prevenção de copiar e colar e registros de auditoria consultáveis após cada sessão, a questão da integridade é removida pelo envelope de entrega, e não respondida por um detector ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
 
 ### Recursos de plataforma baseados em interesses e cientes do contexto
 
-Plataformas podem personalizar além dos dados de desempenho. A **Taklif.AI** é uma plataforma movida por LLM que gera tarefas universitárias com base nos **interesses extracurriculares e contextos culturais** dos estudantes, alinhando-se à [[culturally-relevant-pedagogy|pedagogia culturalmente relevante]] e saindo de tarefas uniformes para todos rumo ao engajamento dirigido por interesses. ([[taklif-ai-interest-based-personalized-assignments|Kurdya, 2026]])
+O próprio paradigma de plataforma está evoluindo. O **MAIC** (Massive AI-empowered Course) substitui o modelo de MOOC de "um vídeo para N estudantes" por uma sala de aula multiagente dirigida por [[llm|LLM]] — "N agentes para 1 estudante" — usando agentes especializados [[teacher-role|Teacher]], Assistant, Classmate e Analyzer para entregar aprendizagem personalizada e adaptativa em escala. Ele reduz a produção do curso de ~\$25K/60 horas para menos de \$2/30 minutos. ([[mooc-to-maic|Yu et al., 2024]]) De forma similar, designs de LMS integrados a IA propõem ir além de plataformas que servem apenas a fluxo de trabalho rumo a suporte instrucional em tempo real com IA limitada por política (delimitada), dicas formativas, revisão espaçada e [[visualization|painéis]] para professores. ([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]]) Na outra ponta do espectro de implantação, a IA embarcada em sala de aula precisa provar viabilidade em ambientes físicos ao vivo. O Community Builder ([[breideband-community-builder-cobi-2026|CoBi]]) — uma plataforma de alcance de sala de aula que usa [[speech-and-voice-technologies|reconhecimento de fala]] e compreensão de linguagem para visualizar o discurso colaborativo em pequenos grupos — foi implantado com sucesso em salas de aula barulhentas de ensino fundamental 2 usando microfones comuns e um pipeline de nuvem escalável, mostrando que a infraestrutura de fala-IA em tempo real pode funcionar em cenários autênticos de [[k-12|K-12]], mesmo quando incompatibilidades de interface (visões de professor vs. estudante sobre se o feedback era em nível de grupo ou de turma) criavam atrito na implantação.
 
 ### Camadas construídas para fins específicos sobre modelos gerais
 
-A contribuição da plataforma costuma ser a estrutura que falta a um modelo geral. O [[learnmate2-llm-adaptive-learning|LearnMate^2]] envolve um LLM em planejamento de estudo, ajuda no contexto e atividades responsivas ao desempenho, e em uma comparação com 16 participantes superou o Khan Academy combinado com Gemini 2.5 Pro tanto nos quizzes (M = 13,375 vs 10,875, p = ,0126; 7,875 vs 5,875, p = ,0012). O [[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]] traduz instruções em linguagem natural em comportamento de robô no CoppeliaSim para iniciantes, tendo sucesso em 100% das tarefas simples, mas em 88,9% das complexas, ao longo de 108 casos.
+Plataformas podem personalizar além dos dados de desempenho. A **Taklif.AI** é uma plataforma movida por LLM que gera tarefas universitárias com base nos **interesses extracurriculares e contextos culturais** dos estudantes, alinhando-se à [[culturally-relevant-pedagogy|pedagogia culturalmente relevante]] e saindo de tarefas uniformes para todos rumo ao engajamento dirigido por interesses. ([[taklif-ai-interest-based-personalized-assignments|Kurdya et al., 2026]])
 
 ## Implicações para design e pesquisa
 

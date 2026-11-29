@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -107,6 +111,8 @@ Một hệ quả ở cấp chương trình của năng lực mô hình là thi�
 Cấu trúc, không phải cách diễn đạt prompt, là điều làm cho việc soạn thảo bằng AI trở nên đáng tin trong sản xuất: quy trình Curriculum-as-Code của [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] cắt tỉa ngữ cảnh mạnh tay và tạo tài liệu từng phần một trên 28 bối cảnh dự án, điều này cắt thời gian chuẩn bị của giảng viên từ khoảng tám xuống hai giờ mỗi bài giảng và không để lại [[hallucination-risk|ảo giác]] khái niệm hay toán học nào cho [[human-in-the-loop-ai|con người duyệt lại]] bắt được.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha và Lee (2026)]] khảo dò toàn một chương trình thay vì lấy mẫu các khóa học, và tách các khóa học bày tỏ AI một cách tường minh (1.5%) khỏi các ứng viên tiềm ẩn vốn đã ngầm giả định AI (11.7%), một lượng hoá khoảng cách bày tỏ mà các lập luận thiết kế lại ở cấp chương trình thường khẳng định mà không đo.
+
+Một phương án thay thế được đồng thiết kế, nhắm vào phần giữa của một chương trình cấp bằng, đã tạo ra bốn phạm trù năng lực, được xây dựng bởi 16 sinh viên đại học và sau đại học theo hình thức học phần, 11 giảng viên và bảy đại diện doanh nghiệp công nghệ giáo dục qua ba buổi hội thảo. Các nhà nghiên cứu chọn từ *năng lực* thay vì *kỹ năng* hay *năng lực chuyên môn*, không đặt ra điều gì là bắt buộc, và đưa danh sách ra như một nền tảng cho các cuộc trao đổi tiếp theo chứ không phải những chuẩn đầu ra cần nhúng vào ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Kết nối với các khái niệm liên quan
 

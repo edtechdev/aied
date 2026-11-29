@@ -1,7 +1,7 @@
 ---
 title: "Емпатія"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -11,10 +11,14 @@ audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/empathy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -47,6 +51,8 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nur
 3. **ШІ як емпатійний актор.** Чатботи, що грають пацієнтів, коучів або компаньйонів і створені, щоб здаватися розуміючими, що ставить питання, чи емпатія справжня, виконана чи замінює людський контакт.
 
 Перші два стосуються здобувачів; третій — систем. Сторінка, яка їх змішує, продукуватиме твердження на кшталт «ШІ покращує емпатію», які означають три різні речі.
+
+[[deskilling|Втрата навичок]] сягає й афективної сфери, коли саму емпатію делегують машині.
 
 ## Чи можна навчити емпатії?
 

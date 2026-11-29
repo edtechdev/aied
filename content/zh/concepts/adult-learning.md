@@ -1,7 +1,7 @@
 ---
 title: 成人学习者
 created: "2026-08-06T10:43:53-04:00"
-updated: "2026-11-18T03:14:54-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
@@ -11,10 +11,14 @@ confidence: medium
 methods: [usability-research]
 technology: [edtech-platform]
 translation_of: concepts/adult-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -49,6 +53,7 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, andragogy-cognitive-d
 - **成人教育与 GenAI 认知委托。** [[andragogy-cognitive-delegation-genai-2026|Hyoung（2026）]]在 AI 中介的认知委托之下重新审视 Knowles 的六条成人教育假定，论证在没有明显 AI 帮助下完成任务并不能证明有意义的自我导向。文章推导出五个分析维度——需求与目标所有权、委托控制、认识论校准、认知可恢复性与迁移、以及[[motivation|动机]]自主性——把成人学习与 [[cognitive-offloading|认知外包]] 和 [[self-regulated-learning|自我调节学习]] 连接起来，以评估学习者在 [[generative-ai|生成式人工智能]] 时代是否仍真正自我导向。
 - **成人学习 AI 工具的设计指南。** 基于国家成人学习与在线教育 AI 研究所（AI-ALOE）的纵向部署数据，DIS 2026 论文 [[ai-adult-learning-guidelines-dis2026|综合出 19 条经验基础扎实的设计指南]]，面向 AI 驱动的成人学习技术。这些指南源自七个部署系统中约 1,600 条利益相关者陈述，涵盖认知存在、社会存在与教学存在（[[community-of-inquiry|探究共同体]]框架），并强调工具应融入繁忙的成人生活（移动友好、可离线）、把内容连接到真实世界问题、有意义地个性化、提供实质性支持与反馈、并对数据保持透明。没有任何单一系统满足全部指南；需要完整的 AI-ALOE 生态才能覆盖它们。
 - **成人、远程与终身学习情境。** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties 等]]展示了开放大学如何通过六项[[design-based-research|基于设计的研究]]来设计与评估嵌入式 AI 助手（AIDA）；使用它的学生在课程上花了两倍长的时间，尽管研究警告技术能力必须与 [[governance|AI 治理]] 和组织准备度相匹配。[[ai-lifelong-learning-policy|Theodora 与 Tselios]]把 AI 在成人与 [[lifelong-learning|终身学习]] 中的双重角色框定为既是个性化、可规模化教育的推动者，也是公平与治理风险的来源，呼吁包容的、以人为本的政策。[[community-centered-ai-education-adults|一项中西部案例研究]]为一个服务不足社区中的 54 位成人共同设计了一个 AI 素养项目，发现面向公平的成人[[ai-education|AI 教育]]必须在基础[[ai-literacy|数字素养]]技能上从学习者所在处出发，围绕[[privacy|数据隐私]]建立 [[trust|信任]]，并与生活经验相连。[[sovereign-hive-titl-further-education-2026|Herron 的"Sovereign Hive"/Tutor-in-the-Loop 框架]]把继续教育中的 GenAI 公平视为氛围调节，而非单纯的工具获取，把教育者置于边缘化与 [[neurodiversity|神经多样]]成人学习者所需的关系性与认知支持的中心。
+- Crawford 与 Cowling 论证，生成式 AI 在高等教育中最具后果的影响不是作弊，而是社会性置换：聊天机器人吸收了学生本来会向同学、导师、图书馆员或学业顾问提出的问题（[[crawford-social-displacement-andragogy-2026|Crawford，2026]]）。他们的关系性成人教育学以五个条件作出回应——信任、共情、被重视感、心理安全感与相互性——并加上一项教学动作，让学生比较自己的回答、AI 的回答与同伴反馈，并为哪一个真正有帮助给出理由。
 
 ## 与相关概念的关联
 

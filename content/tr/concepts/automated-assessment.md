@@ -1,7 +1,7 @@
 ---
 title: Otomatik Değerlendirme
 created: "2026-10-14T22:50:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 foundations: [teacher-role]
@@ -11,10 +11,14 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: concepts/automated-assessment
-source_updated: "2026-11-18T04:45:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: revision
     date: "2026-09-22"
@@ -53,7 +57,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **Biçimlendirici değerlendirme:** [[automated-formative-assessments-a-level-sciences|A-level fen otomasyonu]] ve [[cotal-formative-assessment-scoring-2026|CoTAL]], [[summative-assessment|toplam]] kullanımdan ziyade biçimlendirici kullanıma odaklanır.
 - **Ölçekte YZ tarafından üretilen değerlendirmeler:** [[assessing-quality-ai-generated-exams-field-2025|YZ Tarafından Üretilen Sınavların Değerlendirilmesi]], yinelemeli biçimde iyileştirilen, kursa özel YZ tarafından üretilen sınavların 91 üniversite sınıfında uzman kaleme alınmış standart sınav sorularıyla eşdeğer [[item-response-theory|IRT]] ile ölçülmüş kaliteye ulaştığını göstermektedir (zorluk β̄ = −0,45’e karşı 0,35; ayırt edicilik ᾱ = 1,3’e karşı 1,2) — otomatik değerlendirmenin puanlamadan tam [[automated-question-generation|madde üretimine]] geçebileceğine dair kanıt.
 - **Performans değerlendirmesi:** [[engagement-assessment-video|Video etkileşim değerlendirmesi]] ve [[confidence-aware-student-drawing-assessment|çizim değerlendirmesi]], otomasyonu metnin ötesine genişletir.
-- **Çok modlu sınav verileri ve rubrikler:** [[multimodal-exam-obe-rubrics-2026|uzman tasarımı Outcome-Based Education rubriklerine sahip çok modlu bir sınav cevap veri kümesi]], çeşitli yanıt modalitelerinde ölçüt düzeyli otomatik değerlendirme için bir kıyaslama kaynağı sağlar; çok modlu öğrenci çalışmaları üzerinde [[benchmark|kıyaslamayı]] ve [[educational-measurement|ölçüm]] araştırmalarını destekler.
+- **Çok modlu sınav verileri ve [[rubrics|rubrikler]]:** [[multimodal-exam-obe-rubrics-2026|uzman tasarımı Outcome-Based Education rubriklerine sahip çok modlu bir sınav cevap veri kümesi]], çeşitli yanıt modalitelerinde ölçüt düzeyli otomatik değerlendirme için bir kıyaslama kaynağı sağlar; çok modlu öğrenci çalışmaları üzerinde [[benchmark|kıyaslamayı]] ve [[educational-measurement|ölçüm]] araştırmalarını destekler.
 - **Nörofizyolojik değerlendirme:** [[eeg-familiarity-automated-assessment-2026|Nanayakkara & Halloluwa (2026)]], EEG tabanlı tanıdıklık tahmini (yüzler ve matematik denklemleri) için ML/DL modellerini kıyaslar; bilgi edinimin doğrudan, nesnel ölçütlerine doğru bir adım olarak. Kritik biçimde, standart katmanlı çapraz doğrulamanın zamansal sızıntı yoluyla performansı şişirdiğini (0,9853 F1’e kadar), denemeye bağımsız Group K-Fold doğrulamasının ise tepe noktasını 0,6038 F1’e düşürdüğünü gösterirler — tüm otomatik değerlendirme kıyaslamaları için ihtiyatlı bir [[research-methods-aied|metodolojik]] ders.
 
 ### Otomatik notlandırma

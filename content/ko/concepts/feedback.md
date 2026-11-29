@@ -2,16 +2,20 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: 피드백
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
 confidence: high
 translation_of: concepts/feedback
-source_updated: "2026-11-18T10:20:00-05:00"
+source_updated: "2026-11-22T14:15:40-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -78,6 +82,10 @@ LearnLens는 그 매개를 하나의 메커니즘으로 만듭니다. 교사의 
 
 AI는 피드백을 세 가지 중대한 방향으로 바꾸며, 각 방향은 다른 측면들의 이해관계를 높입니다.
 
+- **설명은 신뢰할 것이 아니라 시험해야 합니다.** 루브릭 기반 교수 질 채점에서 모형 비의존적 SHAP 기여도가 LLM이 생성한 근거보다 더 충실한 것으로 드러났습니다. 상위 순위 문장을 삭제했을 때 예측이 더 일관되게 이동했고, SHAP은 구조를 가로질러 전이되었지만 LLM의 자기 설명은 그렇지 못했습니다([[shap-llm-rationales-teaching-quality-assessment|Bueno 외, 2026]]).
+- **유용성과 권위는 별개의 판정입니다.** 글쓰기를 ChatGPT가 채점했다고 들은 학부생 13명은 피드백이 명확하고 유용하다고 여겼으나, 거의 모두 그 판단과 시스템을 채점자로 받아들이는 것을 분리했습니다. 투명성을 교수적 개입으로 만드는 두 판정의 신뢰 분열입니다([[student-perspectives-ai-writing-grading-2026|AlGhamdi, 2026]]).
+- **기계 초안에 대한 루브릭 비평이 판단자를 기릅니다.** 한 2학년 심리학 평가에서 학생들은 ChatGPT가 작성한 보도자료를 수정하기 전에 채점 루브릭에 비추어 채점했습니다. 94%가 목표와 방법의 다룸을 credit 수준 이하로 평정한 반면 92%는 문체를 통과시켰고, 이른 루브릭 관여는 더 나은 원고 수정을 예측했습니다(d = 0.36)([[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls, 2025]]).
+
 - **양과 즉시성.** AI는 피드백을 즉각적으로 대규모로 생성하여 학생들이 받는 피드백의 양을 극적으로 늘릴 수 있습니다. [[genai-feedback-design-multisite-experiment|다중 현장 GenAI 피드백 연구]]와 [[ai-generated-feedback-higher-ed|고등교육에서의 AI 피드백]]은 수용 가능성과 지지성 면에서 AI 피드백이 교사 피드백과 비슷하게 경험된다는 것을 기록합니다. 2023–2025년 경험적 연구 42편을 다룬 PRISMA 기반 [[meta-analysis-systematic-review|체계적 검토]]는 이 규모의 이점을 뒷받침합니다 — LLM은 채점을 가속하고 대규모로, 특히 규모가 크거나 [[higher-ed|고등교육]] 집단에서 신속하고 개별화된 피드백을 전달할 수 있습니다 — 다만 그런 피드백이 때로 지나치게 일반적이거나 부여된 성적과 어긋나고, 더 길고, [[multilingual-learning|다국어]]이며, 미묘한 과제에서 신뢰성이 떨어진다고 경고합니다([[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa, 2026]]).
 - **[[personalized-learning|개별화]]는 편향의 경로다.** 8학년 에세이를 고정한 채, 네 LLM이 인종, 언어, 장애로 표시된 학생들에게는 과도한 칭찬을 하고 비판을 보류했습니다 — 따라서 피드백 시스템에 어떤 학생 속성이 들어가느냐는 것은 공정성에 관한 결정이지 중립적인 것이 아닙니다([[marked-pedagogies-linguistic-bias-writing-feedback|Tan, Phalen & Demszky (2026)]]).
 - **학습자에게 부과되는 평가 요구.** AI 피드백이 부정확하거나 환각일 수 있으므로, 학생들은 그것을 [[trust|신뢰]]하고 그에 따라 행동할지를 판단해야 합니다. 이것이 바로 [[feedback-literacy|피드백 리터러시]]와 [[trust-calibration|신뢰 보정]]이 결정적으로 되는 지점입니다. [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]]는 피드백 리터러시를 갖춘 학생만이 AI 피드백을 [[self-regulated-learning|자기조절 학습]]의 향상으로 전환함을 보여 주며 [[llm-fallacy-misattribution|LLM 오류]]는 학생들이 AI 피드백의 공을 자신의 능력으로 돌릴 수 있음을 포착합니다.
@@ -119,6 +127,8 @@ AI는 피드백을 세 가지 중대한 방향으로 바꾸며, 각 방향은 �
 "학습을 위한 평가" 패러다임은 피드백을 한 구성 요소가 아니라 지배적인 철학으로 다시 규정합니다. [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]]는 [[formative-assessment|형성]]적이고 지속적이며 개별화된 피드백을 그 철학의 중심으로 틀 짓기 위해 더 넓은 고등교육 문헌을 종합하며, 형성적 목적과 총괄적 목적의 균형을 잡고 [[agency|학생 주도성]], 자기 [[regulation|교육에서의 AI 규제]], [[metacognition|메타인지]] 기술을 부각합니다. 그러나 이들은 [[business-education|경영 교육]]에서 피드백이 풍부한 실천이 고르게 채택되지 않고 있음을 지적합니다. 자기 평가와 동료 평가(동료 피드백의 장소)가 문헌을 지배하는 반면, 재평가 — 피드백이 이끄는 두 번째 기회를 써서 학습을 개선하는 것 — 는 사실상 부재합니다.
 
 - **입증된 실행 가능성은 실행된 실행 가능성이 아니다.** 학생의 교수 평가 코멘트에 NLP를 적용한 연구 421편의 범위 검토에서, 61.3%가 입증된 결과 수준 이상의 산출물을 만들어 냈으나, 11.6%만이 의도된 사용자가 그것을 평가하거나 사용했다는 증거를 보였습니다([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva, 2026]]).
+
+- **수정 경로를 비교하면 입장이 드러납니다.** 논증 에세이 168편에 대한 평가 분석에서 동료 피드백 수정은 더 수축적으로 변한 반면 AI 수정은 계약/확장의 균형 잡힌 혼합을 유지했으므로, 둘을 연달아 실행하면 학생은 각 접근이 반대 견해를 어떻게 다루는지 볼 수 있습니다([[zhao-ji-appraisal-human-ai-revisions-2026|Zhao & Ji, 2026]]).
 
 ### 제공–수용 짝짓기
 

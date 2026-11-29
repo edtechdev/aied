@@ -11,10 +11,14 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -25,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
 connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -78,6 +82,8 @@ updated: "2026-11-28T11:00:00-05:00"
 
 - **API LMS обмежує те, що може оцінювати платформа з інтегрованою грою.** Пілот із гіпергаміфікації, який генерував придатний для гри світ із змісту Blackboard, не міг відтворити питання з вибором відповіді чи відкриті питання, оскільки токени, обмежені студентом, не повертали змісту питань, а endpoint для надсилання відповідей під час виконання не існував ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
 - **Ізоляція та вартість — це змінні дизайну платформи.** VISMATIC поєднує rootless-контейнери — які, на відміну від JupyterHub, запобігають горизонтальному переміщенню та компрометації хоста — з телеметрією процесів на рівні API, запускаючи 19 студентів і 1 880 записаних подій на одному вузлі Raspberry Pi 5, розрахованому на 10–20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).
+
+Платформа може керувати тим, коли і де відбувається оцінювана робота, а не лише тим, що вона оцінює: saval.app за задумом працює лише в аудиторії, і викладач запускає код тесту, специфічний для сеансу, під час запланованого практичного заняття. Завдяки запобіганню копіюванню й вставленню та журналам аудиту, доступним для запитів після кожного сеансу, питання доброчесності знімається самою оболонкою доставки, а не вирішується детектором ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
 
 ### ШІ-нативні платформи переосмислюють онлайн-освіту
 

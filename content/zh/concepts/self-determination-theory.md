@@ -1,7 +1,7 @@
 ---
 title: 自我决定理论
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,10 +9,14 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -53,6 +57,8 @@ SDT 在教育中的 AI [[research-methods-aied|研究]] 中日益被用作一面
 - **可用性不等于使用。** 在 406 名五至八年级学生中，学生写两次——一次不用数字工具，一次可选使用生成式 AI——自主满足下降（Δ = −0.28），而平均调节保持不变，AI 使用程度也没有预测任何画像归属（[[schweder-motivational-organization-ai-writing-sdt-2026|Schweder 与 Grahl（2026）]]）。
 
 在这里，承载动机增益的是自主，而不是轻松。一项三臂 [[rct|RCT]] 发现，一个保留提示的辅导工具——它让学习者继续构建自己的解答——是唯一提高内在动机的臂（2.82 对 2.42），而直接给出答案的无限制 ChatGPT 则没有（2.64，p = .076）（[[bassner-performance-learning-dissociation-ai-programming-2026|Bassner 等人（2026）]]）。
+
+在集体层面，[[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya 与 Yildiz Durak（2026）]]把 18 项由 ChatGPT-4o 中介的数学建模活动按集体自主、胜任与关联加以分类，并同时对照[[sociocultural-learning|社会共享调节]]的特征。ChatGPT-4o 被评为对胜任与自主有效，但在关联上有限，且少有活动直接针对它。
 
 一个组态式检验把这一点说得更锐利：在 498 名医学本科生中，GAI 使用与需求满足只有弱关联（β = 0.155），且被证明对高投入并不必要，而胜任需求满足是最强组态中的核心条件（[[genai-learning-engagement-medical-undergraduates-2026|He 等人（2026）]]）。
 

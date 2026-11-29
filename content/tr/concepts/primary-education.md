@@ -1,17 +1,21 @@
 ---
 title: İlkokul Eğitimi
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
 translation_of: concepts/primary-education
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-21"
@@ -67,6 +71,8 @@ Sistem asla tedavinin tamamı değildir. Bir öğretmen onu kimin kullanacağın
 
 - **Dokuz haftalık bir [[generative-ai|GenAI]] yazma programı derinliği değil duygu durumunu hareket ettirdi.** Doğu Çin'de sınıflara göre atanmış 301 5. ve 6. sınıf öğrencisiyle program, ideal ikinci dil yazma benliğini ve akademik süratlenmeyi yükseltmiş, dil kullanımını iyileştirmiştir. Büyüme zihniyetini, bilişsel veya metabilişsel etkinliği ya da örgütlemeyi hareket ettirmemiştir; etkiler küçüktür: [[motivation|motivasyon]] için kısmi η² .030, dil kullanımı için .014 ([[genai-writing-program-primary-l2-motivation-engagement|Lu ve ark., 2026]]).
 
+- **Yazmayı model karşılaştırmalarıyla taramak, ölçekte rubrik puanlamasını geçti.** Yedi LLM, 3–6. sınıf bilgilendirici yazılarını mutlak rubrik puanlarına karşı değil, ikili karşılaştırmalarla yargıladı; puanlar araştırmacı değerlendirmeleriyle örtüştü (r = ,59–,73), üç dalgada ortalanan puanlar ELA yeterliğini AUC = ,82–,86 düzeyinde sınıflandırdı ve daha maliyetli modeller geçerliliğe çok az şey ekledi ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed, 2026]]).
+
 Bir çocuğun kendi denemesi üzerine verilen koşula bağlı geri bildirim, jenerik rehberliğin yapamayacağı işi yapar ve bir yetişkin geri bildirimin gündeme getirdiğini devraldığında kazanım büyür.
 
 ## YZ okuryazarlığı ve çocukların sohbet robotlarını kendi kullanımları
@@ -81,6 +87,8 @@ Bir çocuğun kendi denemesi üzerine verilen koşula bağlı geri bildirim, jen
 
 Burada YZ okuryazarlığı, basitleştirilmiş tek bir [[curriculum-design|müfredat]] değildir. Dokuz yaşındaki birine yönelik çerçeve ile on yedi yaşındaki birine yönelik çerçeve tür olarak farklıdır: genç öğrenen hikâyelere, [[metaphors-and-analogies|analojiye]] ve yapmaya ihtiyaç duyarken, yaş olan bir sistemi eleştirebilir ve bir kararı hesap verebilir.
 
+İlkokul yılları, herhangi bir kademeden daha az kanıt taşır: gözden geçirilen 118 çalışmanın beşi erken çocukluktan ilkokulun alt sınıflarına uzanırken üst ilkokulda yirmi yedi çalışma vardır ve doğrulanmış dokuz aracın hiçbiri YZ ile çalışma sürecini kaydetmez ([[guo-ai-literacy-developmental-paces-2026|Guo ve ark., 2026]]).
+
 ## YZ okuryazarlığının içeriği ve çalışmaların ölçtüğü şey
 
 25 ampirik ilkokul çalışmasını inceleyen 2025 tarihli bir derleme, bu iddianın içeriğini doldurur: haritaladığı yapı dört boyuttan oluşur ve bunlar çok düzensiz oranlarda öğretilir. [[yim-ai-literacy-primary-schools-review-2025|Yim ve Su (2025)]], 25 çalışmanın 19'unda YZ ile etkileşim kurma konusunda dijital okuryazarlığı, 10'unda bilgisayarsal düşünmeyi, 10'unda YZ etiğini ve yalnızca 5'inde eleştirel veri okuryazarlığını bulmuştur.
@@ -89,7 +97,7 @@ Dolayısıyla bir kodlama birimi, dört boyuttan yalnızca birine ulaşır. Doku
 
 Öğretim yapılandırmacı mantığı izler, ancak kâğıt yerine ajanlarla. 25 çalışmanın 15'inde ajanlar, 8'inde yazılıma odaklı cihazlar, 3'ünde unplugged etkinlikler görünmüştür; Teachable Machine, Jibo, Cozmo ve Alexa, çocukların kod yazmadan bir model eğitmesini sağlar. Çerçeve adını andıran 16 çalışmadan 8'i yapılandırmacılığı veya yapıcılığı, 6'sı ARCS modelini kullanmıştır. Hakemler, kural tabanlı kodlamayı veri odaklı öğrenmeden önce öğreten yaygın sıralamayı sorgular; çünkü makine öğrenmesi bir çocuktan kural yazmak değil, örnekleri seçkinleştirmesini ister.
 
-Kanıt olarak sayılan şey, öğretilen şeyden daha incedir. 25 çalışmanın 19'unda anketler görünmüştür, çoğu hazır bulunuşluk veya niyet üzerine tek seferlik maddeler biçiminde; 25'in yalnızca 15'i herhangi bir öğrenme sonucu bildirmiştir. Görüşmeler (11) ve yapıt rubrikleri (8) kavramsal anlayışın göründüğü yerlerdi. Bu, yukarıdaki doğrulanmış [[self-assessment|öz değerlendirme]] ölçeğinin altındaki tabandır: algılanan yetkinlik için sağlam bir araç, nadiren gösterilmiş yetkinliği sınan bir literatürde.
+Kanıt olarak sayılan şey, öğretilen şeyden daha incedir. 25 çalışmanın 19'unda anketler görünmüştür, çoğu hazır bulunuşluk veya niyet üzerine tek seferlik maddeler biçiminde; 25'in yalnızca 15'i herhangi bir öğrenme sonucu bildirmiştir. Görüşmeler (11) ve yapıt [[rubrics|rubrikleri]] (8) kavramsal anlayışın göründüğü yerlerdi. Bu, yukarıdaki doğrulanmış [[self-assessment|öz değerlendirme]] ölçeğinin altındaki tabandır: algılanan yetkinlik için sağlam bir araç, nadiren gösterilmiş yetkinliği sınan bir literatürde.
 
 İlkokul fen araştırmasının sistematik bir haritası, farklı bir korpusdan aynı sorula ulaşır. 2023'ten 2026'nın başına kadar Scopus dizinli 103 yayında [[barokah-ai-elementary-science-review-2026|Barokah, Hermita ve Putra (2026)]], duygusal ve düzenleyici alana doğru genişleyen sonuçlar bulurken epistemik sonuçların ince kaldığını bulmuştur. Çalışmaların çoğu çocukların gözlemi akıl yürütmeden ayırt edip edemediğini veya YZ tarafından üretilmiş bir iddianın sınırlarını yargılayıp yargılayamayacağını sormamıştır. Onların değerlendirme uyarısı bu band için özgüdür: üst ilkokul performans görevleri kısmi açıklamalar, çizimlar ve jestler üretir; gelişimsel olarak üretken bir yanıtı yanlış işaretleyen bir puanlayıcı, biçimlendirici değeri ortadan kaldırır. Her iki literatürdeki katkıda bulunanlar Çin, Birleşik Devletler ve Hong Kong'da yoğunlaşır; ilkokul derlemesi bir cinsiyet farkı ekler, erkekler daha fazla güven ve hazır bulunuş bildirmektedir (Dai ve ark., 2020, Yim ve Su'da aktarıldığı biçimiyle).
 
@@ -99,13 +107,18 @@ Kanıt olarak sayılan şey, öğretilen şeyden daha incedir. 25 çalışmanın
 
 - **Doğrulama emeğini sayın.** Sayı becerisi deneyindeki öğretmenler hazır alıştırma listelerine değer vermiş, ancak fotoğraflama, bekleme ve tanıma hatalarını düzeltmenin maliyet olduğunu söylemiştir. İş yükü kazanımla negatif biçimde ilişkiliydi; en belirgin biçimde zihinsel talep için, −2.569.
 
+- **Davranışsal anı yetişkinin denetiminde tutun.** Özel eğitim literatüründen derlenen 923 vakaya dayalı diyalogda, 11 özel ders uygulamasının en güçlüsü belgelenmiş bir müdahaleyi uzun vadeli planların yalnızca %43,3'ünde karşıladı ve vakada önce çalışmanın doğrulanması öngörüldüğü yerde teselliye yöneldi ([[tutor-case-bench-challenging-behaviors-2026|Park ve ark., 2026]]).
+
 - **Ölçeklendirmeden önce eğitim verin.** Anketlenen 302 Türk ilkokul öğretmeninin yalnızca %19.2'si herhangi bir YZ eğitimi almıştır; eğitim ve kullanım sıklığı, olumlu algılarla en tutarlı biçimde ilişkili değişkenlerdir. İsteklilik (M = 3.98), deneyimin (M = 3.00) çok önündedir ([[cigerci-primary-teachers-perceptions-ai-mathematics-2026|Ciğerci ve Uygun, 2026]]).
 
 - **Kişisel ile paylaşılan bilgi arasındaki sınırı koruyun.** Üretilmiş ders planları, topluluk teminatı taşımadan toplulukça doğrulanmış uygulama gibi görünebilir. Risk, [[pedagogy|pedagojik]] içerik bilgisi hâlâ şekillenen acemilere en ağır biçimde düşer ([[webb-pck-genai-2026|Webb ve ark., 2026]]).
 
+- **Bir YZ gözlemcisi, değerlendirmenin değil mesleki yargının girdisidir.** TEACH Primary çerçevesiyle puanlanan 12 ilkokul sınıf videosunda, sekiz LLM uç noktası sertifikalı uzmanlarla tam anlaşmada %55'i aşan oranda ayrıştı, yinelenen çalıştırmalar geniş ölçüde değişti ve güvenilir modeller çoğu zaman en az doğru olanlardı — çünkü sürdürülen öğrenci [[self-regulated-learning|öz düzenlemesi]] yerine açık sözel ipuçlarına itibar ettiler ([[melo-llm-classroom-observation-teach-2026|Melo ve ark., 2026]]).
+
 - **Modeli seçmeden önce verinin nerede yaşayacağına karar verin.** Yalnızca okul ağında erişilebilen ve dış trafiğin yasak olduğu 1B ile 13B parametre arası okulda barındırılan küçük bir [[llm|dil modeli]], mimari gizlilik karşılığında akıl yürütme derinliğinden ödün verir. Sınama, liderlerin çocukların verisine ne olduğunu açıklayıp kontrol edip edemediğidir ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar ve Iqbal, 2026]]).
 
 - **[[equity-in-ai-education|Eşitlik]] kaldıraç olarak erişime değil, becerilere bakın.** Hollanda'da 4.497 6. sınıf öğrencisi arasında, dijital okuryazarlık YZ kullanımının yoğunluğu değil, arka plan ile [[learning-gains|başarı]] arasındaki bağı aracılık etmiştir ([[ai-divide-ses-personality-primary-education-2026|Wang ve ark., 2026]]).
+- Güney Kore'de bilgisayar bilimi geçmişi az olan sekiz ilkokul öğretmeni altı ay boyunca iki haftada bir bir araya geldi ve araç seçmekten kendi sınav üreticilerini, veri toplama uygulamalarını ve konuşma ortaklarını inşa etmeye geçti ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Tek seferlik teknoloji eğitimini, sonrasında geri dönmedikleri bir şey olarak anlattılar; değişimi ise küçük başarılı deneyimlere ve tamamlanmamış işi getirebilecekleri sürekli bir yere bağladılar.
 
 ## Bağlantılar
 

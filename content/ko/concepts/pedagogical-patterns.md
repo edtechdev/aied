@@ -1,7 +1,7 @@
 ---
 title: 교육 패턴
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [designing-ai-into-learning]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-30"
@@ -107,7 +111,7 @@ AI 피드백에 관해 지식 베이스의 가장 많이 복제된 발견은 그
 
 ### AI 비평 후 수정
 
-**증거: 검증됨. 중요한 영(null) 결과와 함께.** 초안을 작성하고, 루브릭 주도 피드백을 AI에 요청하고, 그 피드백을 루브릭과 출처에 대해 비판적으로 평가하고, 수정 계획을 쓰고, 수정하며, 반성합니다.
+**증거: 검증됨. 중요한 영(null) 결과와 함께.** 초안을 작성하고, [[rubrics|루브릭]] 주도 피드백을 AI에 요청하고, 그 피드백을 루브릭과 출처에 대해 비판적으로 평가하고, 수정 계획을 쓰고, 수정하며, 반성합니다.
 
 120명의 영어 전공자를 대상으로 한 통제 2 × 2 요인 실험은 글쓰기 질 향상이 걸러내기와 평가 모두를 훈련받은 집단에서 가장 높았음을(M = 7.92) 발견했고, 다른 조건들은 6.10, 4.56, 3.10이었으며, 깊은 수정은 28%에서 48%로 상승했고, 그 이점은 새 주제에서와 AI 지원이 제거된 후에도 지속되었습니다([[rethinking-ai-writing-feedback-literacy|Dai, 2026]]). 영 결과가 교훈적인 부분입니다: 70명 학생을 대상으로 한 무작위 3집단 실험에서 사고의 연쇄로 프롬프트된 AI 피드백은 제로샷 AI 피드백(p = .01)과 교사 피드백(p = .008) 모두보다 질이 유의하게 *더 높았으나*, 이 질적 이점은 **더 큰 수정 향상으로 옮겨지지 않았습니다**. 교사 피드백은 비교 가능한 향상을 낳았습니다([[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al., 2026]]).
 

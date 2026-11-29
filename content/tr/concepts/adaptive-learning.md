@@ -1,16 +1,20 @@
 ---
 title: Uyarlanabilir Öğrenme
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 created: "2026-10-14T22:48:00-04:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/adaptive-learning
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -57,6 +61,8 @@ Bilgi tabanı karışık kanıt belgeler: uyarlanabilir sistemler, uyarlama güv
 
 İki yıllık bir ilçe RCT’sinde bağlayıcı kısıt uyarlama mekanizması değil benimsemeydi: kaydı tek adıma indirmek, ilk oturum benimsemesini yalnızca tasarım değişiklikleriyle yaklaşık %45’ten %83’e çıkarmış ve niyet-ile-tedavi kazanımları benimseme arttıkça yükselmiştir ([[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos ve ark. (2026)]]).
 
+- **Uyarlanabilirliğe pay vermeden önce karşı-olguyla eşleştirin.** Çin kırsalındaki 105 ilkokulda 8.647 öğrenciyle yürütülen ön kayıtlı bir [[rct|RCT]]'de, YZ destekli [[adaptive-learning|uyarlanabilir]] bir bilgisayar destekli öğrenme programı, içerik, donanım, program, oyunlaştırma ve geri bildirim açısından uyarlanabilir olmayan bir sürümle eşleştirilmiştir. Uyarlanabilirlik tek başına standart bilgisayar destekli öğrenmeye karşı -0,037 SD üretmiş ve güven aralığı anlamlı bir olumlu etkiyi dışlamıştır ([[ma-ai-cal-rct-rural-china-2026|Ma ve ark., 2026]]).
+
 44 çalışmanın PRISMA uyumlu bir derlemesi, katılım literatürünün [[student-engagement|davranışsal katılıma]] yattığını ve etken katılımda en ince olduğunu bulur; ALEKS ve W-Pal boylamsal çalışmalarında aracın yeniliği solduğunda zaman içinde azalan katılım biçiminde bir yenilik etkisi bildirir ([[simon-student-engagement-adaptive-learning-2026|Simon, Zeng ve Fryer (2026)]]).
 
 ## YZ çağı: LLM temelli uyarlama ve riskleri
@@ -90,6 +96,8 @@ Uyarlanabilir öğrenme sıklıkla [[personalized-learning|kişiselleştirilmiş
 - **Tanıma uygulamanın önüne geçer.** 90 eğitimci arasında, 74’ü (%82,2) uyarlanmaya ihtiyaç duyan öğrencileri belirlemiş ancak yalnızca 50’si (%55,6) herhangi bir uyarlanabilir önlem uygulamıştır; bağlayıcı engel teknoloji değil, öğrencilere ilişkin bilgiydi ve bunu %12 adlandırmıştır ([[hilali-adaptive-learning-challenges-2026|Hilali ve Chergui (2026)]]).
 - **Denetim tedavinin parçasıdır.** Uyarlamayı kimin kontrol ettiği, neyin uyarlandığı kadar önemlidir: 83 çalışma genelinde sistem kontrolü bilgi üzerinde g = 1,05 (%95 GA [0,65; 1,45]), öğretmen kontrolü g = 0,86 [0,46; 1,26] üretirken öğrenci kontrolü yalnızca g = 0,31 [−0,44; 1,05]’e ulaşmıştır ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao ve ark., 2026]]).
 
+- **Kapalı döngü bellek, özel dersi alıştırmaya bağlar.** [[zhao-deeptutor-agentic-personalized-tutoring-2026|DeepTutor]], bir öğrencinin nasıl hata yaptığına dair üç düzeyli bir iz ormanı saklar; özel ders sırasında açığa çıkan zayıflıkların üretilen bir sonraki soruyu biçimlendirmesine izin verir ve bu, kişiselleştirilmiş ölçütlerde +%10,8, genel ajanik muhakemede +%29,4 kazanç sağlar.
+
 ## Uygulama için çıkarımlar
 
 **Eğitmenler ve tasarımcılar için**
@@ -104,6 +112,7 @@ Uyarlanabilir öğrenme sıklıkla [[personalized-learning|kişiselleştirilmiş
 
 - Adlandırılan her etki büyüklüğünün yanında “uyarlanabilir”in işletimsel tanımı bildirilmelidir, çünkü literatürün tanımları birbirinden ayrışır ve birleştirilmiş sayılar bu belirsizliği devralır.
 - Kendi doğrulamada ustalık ölçütü öğrenme sonuçlarından ayrılmalıdır. Doğrulama ölçüsü uyarlamayı yürüten sinyalin kendisiyse, o ölçü bağımsız kanıt değildir.
+
 ## Yaygın yanlış anlamalar
 
 - **“Uyarlanabilir, kişiselleştirilmiş ve bireyselleştirilmiş aynı şeydir.”** [[khalifeh-redefining-personalized-learning-ai-2026|Sistematik derlemeler]] bu dört terimin **literatürde tutarsız biçimde** kullanıldığını bulur; bu da bildirilen etki büyüklüklerinin uyarlamanın kendisine değil, büyük ölçüde uyarlamanın nasıl işletimselleştirildiğine bağlı olduğu anlamına gelir. Sözcükleri farklı kullanan çalışmaları birleştiren bir meta-analiz farklı müdahaleleri birleştirmektedir ve ortalama hiçbirini betimlemez.

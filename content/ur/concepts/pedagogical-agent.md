@@ -9,12 +9,16 @@ discipline: [stem education]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 translation_of: "concepts/pedagogical-agent"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-27T10:10:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -83,6 +87,8 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 - **ایجنٹوں کے مجموعے اصل میں کون سا کردار ادا کرتے ہیں:** پائیدار ترقی کے لیے تعلیم میں تولیدی ایجنٹوں کے 25 مطالعات پر 44 کرداری تعیناتیاں کوڈ ہوئیں — 16 میں مکالماتی ٹیوٹر، 12 میں تدریسی شریک ڈیزائنر، 7 میں منظر کا پیدا کنندہ — اور وہ متعارض ہم کلام جہاں نظام ایک قدرتی متصادم پر مداولہ برقرار رکھتا ہے ایک میں ظاہر ہوا ([[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez et al., 2026]])۔
 
 - **تدریسی اور ٹیکنالوجیکی جدت کا موضوع بڑا ہے مگر منتسب کمزور۔** 99 LLM تخلیقیت اور علم کی پیداوار کے ریکارڈز کا اسکوپنگ جائزہ ان میں سے **23** کو تدریسی اور ٹیکنالوجیکی جدت کو مختص کرتا ہے۔ اس میں [[pedagogical-agent|تدریسی ایجنٹ]]، [[virtual-and-augmented-reality|افزائی اور مجازی حقیقت]] کے ماحول، [[simulation|سمولیشن پلیٹ فارمز]] اور AI سے چلنے والا تدریسی ڈیزائن شامل ہیں ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]])۔ اس کی تنبیہ جانچ کے عمل سے براہ راست متعلق ہے: سمولیشن یا VR جزو خود بخود LLM کے حصے کا ثبوت نہیں دیتا، اور اس موضوع کو سیکھنے والے کی سطح کے نتائج سے الگ پڑھنا ہوگا۔ یہ شمار اشاعت کا حجم بیان کرتا ہے، ثبوت کی مضبوطی نہیں، کیونکہ جائزے نے کوئی تنقیدی جائزہ نہیں لیا۔
+
+[[he-metateacher-lite-efl-agents-2026|He et al. (2026)]] ایک ڈومین سے واقف کمپریشن اور ہائبرڈ روٹنگ ڈیزائن رپورٹ کرتے ہیں جس نے ایک EFL ایجنٹ کو 2150 MB سے 420 MB تک گھٹا دیا اور 83.1% تدریسی درستگی ناپی، مگر نتائج نظام کے پیمانے تھے، سیکھنے والوں کے نتائج نہیں۔
 
 ## عملی رہنمائی
 

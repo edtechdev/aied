@@ -1,7 +1,7 @@
 ---
 title: Educação matemática
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:50:27-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [generative-ai, intelligent-tutoring]
@@ -10,10 +10,14 @@ audience: [learners, instructors]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/math-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -47,12 +51,14 @@ A educação matemática tornou-se um domínio primário da [[ai-education|pesqu
 
 **A tutoria de matemática por IA e o scaffolding** é o maior agrupamento, com quatro artigos examinando como os tutores de IA apoiam ou minam a aprendizagem matemática. O **[[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]** demonstra que acrescentar consciência afetiva — detectar emoções dos estudantes a partir de texto e expressões faciais — produz uma vantagem de +23 pontos na taxa de vitória na tutoria de matemática, conectando-se a [[affective-computing|computação afetiva]] e a [[affective-tutoring|tutoria afetiva]]. O **[[zhang-tutormoments-2026|TutorMoments]]** avalia 462 transcrições anotadas por professores de tutoria de matemática do 2º ao 7º ano e descobre que os modelos de fronteira caem por padrão na excessiva prestatividade, raramente empurrando pelo rigor mesmo quando os estudantes estão prontos — desafiando diretamente o alinhamento entre a prestatividade da IA e os princípios de [[scaffolding|scaffolding]]. **[[lak2026-hint-button-unproductive-use|An et al.]]** analisaram 999 estudantes ao longo de três semestres no ITS *Decimal Point*, descobrindo que pedidos prematuros de dica e leitura superficial de dicas predizem consistentemente menores [[learning-gains|ganhos de aprendizagem]], mesmo após controlar por [[prior-knowledge|conhecimento prévio]] — um achado que conecta a [[help-seeking|busca de ajuda]] e a [[learning-analytics|analítica de aprendizagem]].
 
+Em um [[rct|RCT]] registrado com 8.647 estudantes do 4º ao 6º ano em 105 escolas primárias rurais de Sichuan, na China, o CAL [[adaptive-learning|adaptativo]] movido por IA não produziu ganho de desempenho em matemática contra um programa não adaptativo pareado ou contra nenhum CAL ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]). O desempenho em matemática foi padronizado em escores z sobre o grupo de controle, e o resultado nulo se manteve ao longo da dificuldade dos itens e da condição econômica domiciliar.
+
 **Desenho de tarefas, e não apenas tutoria.** Analisando 158 unidades de texto codificadas de 13 futuros professores do ensino fundamental, Ledezma et al. (2026) constataram que tarefas de geometria desenhadas por GenAI atingiram alta demanda cognitiva, mas redigiram instruções fechadas, e uma delas embutiu uma escala errada (4 m desenhados como 8 cm, declarados como 1 m = 4 cm) ([[ledezma-geometry-task-design-genai-preservice-2026|Ledezma et al., 2026]]).
 
 **A notação perceptual é ela mesma uma variável de desenho de tarefa:** [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|Zhang et al. (2026)]] constataram que desenhos de pistas visuais em problemas de ordem das operações se dividem em andaimes e dificuldades desejáveis. Ajustando modelos de BKT específicos por condição de pista a 19.952 pontos de dados de 688 alunos do sexto ano, verificaram que o espaçamento congruente com cor neutra (CSNC) era um andaime consistente — a única condição à frente da referência sem pista no pós-teste (B = 0,33, p = ,011).
 O espaçamento neutro com cor incongruente (NSIC) produziu a menor taxa de adivinhação (0,190), a maior taxa de aprendizagem (0,0379) e a menor taxa de esquecimento (0,0054).
 
-**Os ganhos de proposição de problemas são superficiais.** Com 57 futuros professores de matemática propondo problemas de divisão de frações antes e com o Gemini, as pontuações de rubrica subiram de 5,95 para 6,65 de 8. O ganho ficou no contexto e na linguagem, enquanto o tipo de problema e a solubilidade não tinham espaço para se mover, e invocar um significado de divisão de frações subiu de um piso de 1,00 para 1,37 ([[incikabi-fraction-division-problem-posing-genai-2026|Incikabi, 2026]]).
+**Os ganhos de proposição de problemas são superficiais.** Com 57 futuros professores de matemática propondo problemas de divisão de frações antes e com o Gemini, as pontuações de [[rubrics|rubrica]] subiram de 5,95 para 6,65 de 8. O ganho ficou no contexto e na linguagem, enquanto o tipo de problema e a solubilidade não tinham espaço para se mover, e invocar um significado de divisão de frações subiu de um piso de 1,00 para 1,37 ([[incikabi-fraction-division-problem-posing-genai-2026|Incikabi, 2026]]).
 
 **Uma penalidade de satisfação.** Conduzir um tutor LLM por um plano de [[productive-failure|falência produtiva]] em vez de deixá-lo responder elevou a fidelidade à estratégia e produziu 2,6 tentativas de solução por sessão em um estudo de 17 estudantes do ensino médio, mas os estudantes avaliaram o tutor de falha produtiva como menos útil que uma linha de base ([[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]]).
 
@@ -106,6 +112,7 @@ A educação matemática se situa dentro do domínio mais amplo de [[stem-educat
 - **Cuidado com a fragilidade de formato de superfície na pontuação por IA.** A [[representation-robustness-llm-math-problem-solving|sensibilidade à representação]] significa que problemas equivalentes podem inverter as respostas da IA — um risco de validade para a avaliação de matemática baseada em IA; prefira [[human-in-the-loop-ai|revisão humana]] para pontuação de alto impacto.
 - **Use a IA para baixar a barreira da prática personalizada.** [[ai-powered-personalized-learning-elementary-fractions-2026|Plataformas adaptativas]] melhoraram a compreensão de frações para estudantes com dificuldades de aprendizagem matemática; implante ferramentas adaptativas de IA seletivamente para estudantes que precisam de apoio diferenciado.
 - **Mantenha o professor no controle dos materiais instrucionais gerados por IA.** O [[teacher-control-ai-generation-math-visuals|controle dos visuais de IA pelo professor]] sustenta um framework que equilibra a eficiência da IA com a correção pedagógica.
+- **Selecione tarefas de modelagem por regulação e necessidade.** O painel Delphi de três rodadas de [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] classificou 18 atividades de modelagem matemática mediadas pelo ChatGPT-4o, rotulando cada uma por competência de modelagem, quatro características de regulação socialmente compartilhada e a necessidade psicológica coletiva que ela serve. Escolha-as pela característica de regulação e pela necessidade que alimentam, não pelo quão impressionante a saída parece; as atividades se agrupam por função entre acesso ao contexto, construção de modelo e avaliação.
 
 ## Ideias equivocadas comuns
 

@@ -1,7 +1,7 @@
 ---
 title: 学习分析
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-18T03:19:05-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -61,6 +65,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - **投入度分析：**[[student-engagement|投入度测量]]与[[engagement-intensity-learner-modeling|强度建模]]量化学生如何与 AI 系统交互。
 - **完成率可能掩盖一次投入度崩塌。**在一项组随机化的[[higher-ed|大学]]试验中，一门课程整合的[[intelligent-tutoring|AI 辅导者]]让作业提交保持不变，而平台参与急剧下降：页面浏览下降 0.37 个标准差、活跃天数下降 0.51，因此重要的分析信号是被工具取代的活动，而不是保持不变的完成率指标（[[liu-course-integrated-ai-tutoring-rct-2026|Liu 等人（2026）]]）。
 - **反馈分析：**[[teaching-feedback-classification-benchmark|反馈分类]]与[[ai-feedback-quality|质量评估]]分析学生收到的反馈。
+- **反馈作为关于教学的证据。**一条检索增强管线把来自四个队列的 6,072 条评分反馈转化为与课程对齐的错误模式，在 89.1% 的记录上与人工审阅者一致，而专家设计的分类法为 74.7%，教学团队随即用这些模式提出了课程修订建议（[[hua-curriculum-aligned-feedback-rag-2026|Hua 等人（2026）]]）。
 - **网络分析：**[[misiejuk-cognitive-offloading-prompting-2026|共现网络分析]]与[[epistemic-emotions-collaborative-problem-solving|认识网络分析]]揭示交互模式。
 - **隐私张力：**随着分析变得更细粒度与 AI 驱动，[[privacy|隐私]]关注增长。
 - **面向学生数据的治理审查框架。**LEAGUE 提出六根支柱——合法性、[[equity-in-ai-education|公平]]、能动性、治理、效用与设计伦理——把 FERPA 与 GDPR 合规当作底线，并建议在模型漂移时定时重估（[[league-ethical-governance-student-data-2026|Varadaraju & Vijayakumar（2026）]]）。
@@ -75,6 +80,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 学习分析被规范地框定为一个循环：学习者活动产生数据，数据被处理成测量与指标，再被翻译为**干预**——而干预又反馈进学习者活动以闭合回路。干预步骤是把分析与单纯监控或预测区分开的东西：没有它，分析描述并标记，却永不改变学习。这个循环是理解 AI 工具（仪表盘、反馈生成器、规定性推荐器）在管线中处于何处、自动化了哪一步的组织框架。
 
+两个编程智能体拿到同一份课程数据与三份规格说明，各自都构建出一个可用的仪表盘，而且两者都添加了一列没有任何规格要求的风险列——在轨、监测与有风险。这一列是在合并六个 CSV 文件的代码中创建的，因此它先于每一张图表存在，而界面审查永远不会遇到设定其阈值的规则（[[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia，2026]]）。
+
 面向学习者的仪表盘的好坏只取决于其触达：在一项香港九年级写作研究中，一个提示分类器达到宏 F1 0.757，46 名学生中约三分之一打开了三个生成式 AI 使用仪表盘，而抄袭与学习导向[[prompt-engineering|提示]]上的组差不显著（[[learning-analytics-genai-secondary-writing-2026|Fong 等人（2026）]]）。
 
 分析可以在学生接触作业之前就审计作业本身。在四个聚焦小组、26 名 STEM 本科生的研究中，讨论板被感知的有用性跟随的是提示的认知要求而非平台，因此设计回应是一个能对草稿提示分类并提出修改建议的教师仪表盘（[[reding-discussion-boards-tam-ai-analytics-2026|Reding、Gartner 与 Nugent，2026]]）。检测有着镜像的盲区：把 5,000 多条提示与一个 572 题的题库比对，有 121 条越过了 75 的相似度阈值，人工复核确认其中 74 条为寻求解答，因此逐字抄袭可见，而改写不可见（[[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski、Barry 与 Dosse，2026]]）。
@@ -82,6 +89,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 [[qualitative-research|质性]]数据的频率编码是入口而非裁决：在一项有十名参与者的研究中，有些教师把频率编码读作一种有成效的进入方式，另一些则警告它们掩盖了稀有但关键的回应，因此该设计把每个聚合视图都链接回逐字学生文本（[[wordstream-glass-learning-analytics|Nguyen 等人（2026）]]）。
 
 ## 从描述到干预
+
 - **证据基础尚非干预证据。**综合四项跨学生、学科、教育者与机构层面的研究，[[learning-analytics-genai-learning-design|Rienties、Divjak 与 Law（2026）]]发现该领域由横断面的、[[self-report-measures|自报]]的、基于话语的与专家判断的设计主导，并呼吁检验因果机制与更长期、分布性结果的干预研究。
 - **干预类型不可互换。**一项对 39 项实验与准实验研究的 PRISMA 综述发现，提示（prompts）关联[[self-regulated-learning|自我调节]]与知识结果，线索（cues）关联注意过程，而推动（nudges）关联行为投入，因此干预应按其针对的结果来选择（[[rako-prompts-cues-nudges-systematic-review-2026|Rako、Šimić 与 Rienties，2026]]）。
 
@@ -101,6 +109,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 一条互补的线索针对分析本身的*解释*。[[factria-responsible-institutional-analytics-2026|Marques 等人（2026）]]的 FACTRIA 框架组织了指标背后的偏置因素——管线、机构、课程与人口——而一个反思提示聊天机器人把 11 位利益相关者每个案例权衡的子因素从 1.41 提到 3.45（d = 2.15），使他们从直接读法转向条件读法。
 
 - 为反馈而收集的痕迹与为成绩而收集的痕迹是两种不同的行为：一旦学习者知道某条记录可能被评价，他们就会管理它所显示的内容，因此日志度量的既是学习的呈现，也是学习本身（[[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura，2026]]）。
+
+[[lluch-learning-analytics-self-regulation-2026|Lluch Molins 与 Lindín Soriano（2026）]]发现，相较于把同样的信息用于自己的决定，学生更期望教职人员与机构对有风险的分析采取行动——这指向一种期望落差：这类分析被呈现为自我调节的支持。
 
 ## 方法与网络分析
 
@@ -124,7 +134,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 ## 关联
 
-学习分析连接到[[knowledge-tracing|知识追踪]]（核心分析）、[[formative-assessment|形式性评估]]（分析驱动的评估）、[[student-modeling|学习者建模与自适应教学]]（分析所填充的学习者表征）、[[privacy|隐私]]（[[ethics|伦理]]约束）与[[edtech-platform|教育技术平台]]（分析的部署处）。由于规定性分析日益在[[simulating-students|模拟学习者]]上被评估——合成学生队列在受控测试中替代真实队列——学习分析也连接到学生模拟。
+学习分析连接到[[knowledge-tracing|知识追踪]]（核心分析）、[[formative-assessment|形式性评估]]（分析驱动的评估）、[[student-modeling|学习者建模与自适应教学]]（分析所填充的学习者表征）、[[privacy|隐私]]（[[ethics|伦理]]约束）与[[edtech-platform|教育技术平台]]（分析的部署处）。由于规定性分析日益在[[simulating-students|模拟学习者]]上被评估——合成学生队列在受控测试中替代真实队列——学习分析也连接到学生模拟。它是[[learning-environments-as-systems|作为系统的学习环境]]所汲取的传统之一，而它所闭合的循环，正是那种立场要求与上一层级对齐的循环。
 
 - **仪表盘使什么可见，决定教师对什么行动。**[[ai-supported-lecturer-decision-making-2026|Köroğlu 等人（2026）]]综述了 27 项实证研究（2016–2025），跨八种决策类型建立了 AI 支持的讲师决策的社会技术分类法：教学、课程、评估、反馈、学习环境、情感、行政与伦理。学习分析仪表盘是最常被报告的系统，而编码显示支持集中于行为文本与日志数据能告知的教学、反馈与评估决策上，而情感、伦理、课程与学习环境决策很少被支持。作者把这解读为一种注意效应而非能力限制：因为系统使行为学生数据可见且可操作，动机、[[metacognition|元认知]]、情感与环境关注就落在数据邀请讲师考虑的范围之外。
 

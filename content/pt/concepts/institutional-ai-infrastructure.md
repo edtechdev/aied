@@ -1,7 +1,7 @@
 ---
 title: Infraestrutura institucional de IA
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-16T20:30:23-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-16T20:30:23-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-19"
@@ -38,7 +42,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 
 ## Introdução
 
-As instituições passaram os primeiros anos da [[generative-ai|IA generativa]] comprando acesso: uma licença de [[conversational-ai|chatbot]] aqui, um assistente de escrita ali, cada um com seus próprios termos e seu próprio caminho de dados. O resultado é um portfólio que ninguém consegue descrever em uma frase e um conjunto de perguntas (para onde foi aquele prompt, quem aprovou este modelo, quanto gastamos) que nenhum setor isolado consegue responder.
+As instituições passaram os primeiros anos da [[generative-ai|IA generativa]] comprando acesso: uma licença de [[conversational-ai|chatbot]] aqui, um assistente de escrita ali, cada um com seus próprios termos e seu próprio caminho de dados. O resultado é um portfólio que ninguém consegue descrever em uma frase e um conjunto de perguntas (para onde foi aquele prompt, quem aprovou este modelo, quanto gastamos) que nenhum setor isolado consegue responder. O argumento de que essa camada medeia o significado, e não apenas entrega ferramentas, é desenvolvido em [[critiques-of-ai-in-education|Críticas à IA na educação]].
 
 Tratar a IA como infraestrutura é a resposta. Isso significa uma camada de serving compartilhada, um gateway que aplica as regras da instituição a cada requisição e telemetria suficiente para enxergar custo, carga e falhas. A afirmação na literatura não é a de que isso seja mais barato. É a de que isso torna a instituição a parte que decide, o que é um tipo diferente de afirmação, e mais difícil de testar.
 
@@ -104,7 +108,7 @@ O achado sobre adoção é o que os planejadores de infraestrutura devem guardar
 
 O [[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] argumenta que a evidência necessária para interpretar a aprendizagem já existe, mas está fragmentada em sistemas que não conseguem ler uns aos outros. Seu framework tem seis camadas funcionais, três fronteiras inferenciais que limitam o que um retrato instantâneo pode sustentar e sete requisitos de governança, incluindo auditabilidade, estimativa de incerteza e sobreposição humana. É um framework, não uma implantação, e os autores dizem isso.
 
-O [[lata-ferpa-compliant-local-llm-autograder|LaTA]] fornece o caso mais estreito: um modelo local de raciocínio que remove a questão [[privacy|FERPA]] de enviar trabalhos de estudantes a um fornecedor, em vez de gerenciá-la. Juntos, eles sugerem que a infraestrutura de avaliação não é um recurso de uma plataforma de aprendizagem, mas um problema separado, com seu próprio modelo de dados e seus próprios modos de falha.
+O [[lata-ferpa-compliant-local-llm-autograder|LaTA]] fornece o caso mais estreito: um modelo local de raciocínio que remove a questão [[privacy|FERPA]] de enviar trabalhos de estudantes a um fornecedor, em vez de gerenciá-la. Juntos, eles sugerem que a infraestrutura de avaliação não é um recurso de uma plataforma de aprendizagem, mas um problema separado, com seu próprio modelo de dados e seus próprios modos de falha. Este é o nível de infraestrutura de [[learning-environments-as-systems|ambientes de aprendizagem como sistemas]]: a camada que decide se uma ferramenta de nível de curso pode ser sustentada de todo.
 
 ## Custo, latência e o problema da visibilidade
 
@@ -115,6 +119,8 @@ Plataformas hospedadas em escala de rede de ensino relatam o mesmo tipo de aritm
 ## A soberania tem uma dimensão de equidade
 
 Um gateway pode rotear para um modelo local que lida mal com o idioma da instituição, e o silêncio resultante não é neutro. O argumento da infraestrutura e o argumento da [[digital-divide|divisão digital]] se encontram aqui: instituições com clusters e equipe ganham capacidade, e as que não têm absorvem o que o fornecedor oferecer, ao preço que o fornecedor definir. Os níveis gratuitos são genuinamente úteis e genuinamente frágeis, o que torna tratá-los como estratégia permanente uma decisão sobre quais instituições são atendidas.
+
+**A infraestrutura também medeia significado.** [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner e Brezovec (2026)]] tratam a IA generativa como infraestrutura que medeia significado, reformatando prompts, [[rubrics|rubricas]], feedback e gêneros em formas comunicativamente plausíveis, de modo que as compras e a auditoria precisam perguntar quais estilos comunicativos um sistema reconhece, que ajuda ele normaliza e se as expectativas sobre ritmo e polimento se deslocam mais rápido que o apoio.
 
 ## Implicações para a prática
 

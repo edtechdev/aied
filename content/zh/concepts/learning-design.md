@@ -1,7 +1,7 @@
 ---
 title: 学习设计
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -93,6 +97,8 @@ Aila 试验为这一模式给出了一个备课时间的数字。在其随机化
 学习设计是决定人工智能产出[[learning-gains|学习增益]]还是只是人工智能抬高的表现的杠杆。知识库的证据是一致的：**同一个人工智能工具依围绕它的学习体验如何设计，可以产生巨大增益或净伤害。** [[instructional-guidance-genai-learning|Hou 等人]]表明，一个基于学习理论的五步提问框架显著改善了高阶认知结果，而单有人工智能可得性则不然；[[genai-mindtool-generative-learning|心智工具]]与[[airis-cognitively-activated-ai-physics-2026|AIRIS]]框架保全了学习者的认知工作，从而得到持久增益（而非任务效率）。保护[[learning-gains|学习收益]]的设计选择 — 要求学生先尝试的脚手架、带无辅助结局测量的[[formative-assessment|形式性评估]]、以及使学习者始终是行动者的教学结构 — 镜像了该领域的发现（见[[learning-gains|学习收益]]）：当人工智能教练时是强增益，当它作答时是伤害。反之，设计拙劣的人工智能整合课程沦为[[cognitive-offloading|表现—学习差距]]的牺牲品，表面的成功掩盖了没有学习。
 
 一个示例相对于学生尝试所处的位置，正是这类选择之一：放在尝试之前的[[worked-examples|示例]]提供结构；而同样的示例若作为随时可查的答案册提供，就恰好取消了它们本应为之铺垫的练习。
+
+设计杠杆实际被使用的频率是可以测量的：一项对 2019 至 2023 年间 71 项教育聊天机器人实证研究的系统综述发现，82% 的部署并未将其设计锚定在任何正式的教育理论或学习理论之上。这使无根基的设计成为已部署领域的属性，而非个别产品的属性——这也正是在工作流中编码教学法、而不是把它留给模型自行裁量的理由（[[tan-learning-companion-critical-reasoning-2026|Tan，2026]]）。
 
 ## 面向设计者与开发者的实践指导
 

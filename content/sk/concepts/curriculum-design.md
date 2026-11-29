@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -107,6 +111,8 @@ Kurikulárnym dôsledkom schopnosti modelov je, že návrh odolný voči AI expi
 Štruktúra, a nie formulácia promptu, je to, čo robí navrhovanie s AI spoľahlivým v produkcii: [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] a jeho postup Curriculum-as-Code agresívne prerezával kontext a generoval materiály sekciu po sekcii naprieč 28 kontextmi projektov, čím skrátil čas prípravy inštruktora z približne ôsmich na dve hodiny na inštrukciu a nezanechal žiadne konceptuálne alebo matematické [[hallucination-risk|halucinácie]], ktoré by [[human-in-the-loop-ai|ľudská revízia]] musela zachytiť.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha a Lee (2026)]] scítali celé kurikulum namiesto vzorkovania kurzov a oddelili výslovne artikulované kurzy s AI (1,5 %) od laténtnych kandidátov, ktoré už AI predpokladali (11,7 %), čo je kvantifikácia artikulačnej medzery, ktorú argumenty redizajnu na úrovni programu zvyčajne uvádzajú bez merania.
+
+Spolunavrhnutá alternatíva zameraná na stred štúdia priniesla štyri kategórie schopností, ktoré vytvorilo 16 bakalárskych a postgraduálnych študentov kurzového štúdia, 11 vyučujúcich akademikov a sedem zástupcov priemyslu vzdelávacích technológií na troch workshopoch. Výskumníci zvolili slovo schopnosti namiesto zručností alebo kompetencií, nič neurobili povinným a zoznam ponúkli ako základ pre ďalší rozhovor, a nie ako výsledky na zakotvenie ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Súvislosti s príbuznými konceptmi
 

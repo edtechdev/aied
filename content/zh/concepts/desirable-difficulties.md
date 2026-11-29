@@ -1,7 +1,7 @@
 ---
 title: 可取的困难
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 connected_resources: [agentic-builds]
 foundations: [cognitive-offloading]
@@ -9,10 +9,14 @@ pedagogy: [cognitive-psychology, desirable-difficulties, learning-theories, meta
 connected_faqs: [reducing-over-reliance, study-with-ai]
 confidence: high
 translation_of: concepts/desirable-difficulties
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -60,7 +64,7 @@ connected_articles: [barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, 
 
 生产性失败是这一思想的、有结构的、理论驱动的版本：[[productive-failure|Kapur 的生产性失败]]（PF）把生产性挣扎正式化为两阶段设计（在教学*之前*先生成与探索，随后巩固与知识整合）。AI 时代的 PF 文献为本知识库提供了一套保全可取困难的具体设计词汇——[[kim-ai-productive-failure-adult-2026|Kim 等（2026）]]推导出 AI 设计原则（[[human-ai-collaboration|人机协作]]、反思性设计、非指令性支持），使 AI 不至于抹除挣扎；[[puech-pedagogical-steering-llm-productive-failure-2025|Puech 等（2025）]]表明[[llm|大语言模型（LLM）]]导学系统可以被引导去扣留解法并引出多次尝试；[[wang-safety-gap-productive-struggle-2026|Wang 与 Shan（2026）]]把"安全差距"——AI 辅助表现与无辅助能力之间的分离——正式化为移除挣扎的代价；而[[rhaimi-productivemath-2025|ProductiveMath]]用 AI 降低设计 PF 问题的负担。这些表明，可取困难的原则可以转化为具体的 AI 设计选择。
 
-约束可以在写作课堂内部承载同样的设计逻辑。在一个为期九周的议论文写作单元中，[[making-ai-annoying-constrained-writing-2026|Konradt、Boote 与 Taub（2026）]] 给四名高中生由教师限定范围的聊天机器人，它们只提问而不生成文章；学生对 AI 输出提出反驳而不是消费它，在反论证与证据整合上有所增益的同时发展了提示素养。
+约束可以在写作课堂内部承载同样的设计逻辑。在一个为期九周的议论文写作单元中，[[making-ai-annoying-constrained-writing-2026|Konradt、Boote 与 Taub（2026）]] 给四名高中生由[[teacher-role|教师]]限定范围的聊天机器人，它们只提问而不生成文章；学生对 AI 输出提出反驳而不是消费它，在反论证与证据整合上有所增益的同时发展了[[prompt-engineering|提示]]素养。
 
 ## 可取的困难 vs. 认知摩擦 vs. 生产性摩擦
 
@@ -68,12 +72,12 @@ connected_articles: [barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, 
 
 | 特征 | 可取的困难 | 生产性 / 认知摩擦 |
 |---|---|---|
-| 主要目标 | 最大化长期记忆与知识迁移 | 防止[[cognitive-offloading|认知外包]]并维持[[active-learning|主动投入]] |
+| [[primary-education|主要]]目标 | 最大化长期记忆与知识迁移 | 防止[[cognitive-offloading|认知外包]]并维持[[active-learning|主动投入]] |
 | 科学根源 | 认知科学与心理学（Bjork, 1994） | 人机交互（HCI）与用户体验设计 |
 | 所谓"威胁" | 胜任力错觉（因为现在感觉容易就以为自己懂了） | [[automation-bias|自动化偏见]]（让机器替你思考） |
 | AI 实现 | 对练习进行时序安排与结构化的算法（间隔、交错、提取） | [[conversational-ai|聊天机器人]]护栏与界面障碍，迫使学习者去做工作 |
 
-**可取的困难：记忆优化器。** 由 Robert 与 Elizabeth Bjork（1994）提出，这一框架来自[[cognitive-psychology|cognitive psychology]]。其核心思想是：感觉更难、初始表现更慢的学习策略，实际上产生更好的长期保持与[[transfer-of-learning|迁移]]。可取的困难关乎*大脑如何编码与提取信息*：如果学习在当时感觉太容易或太流畅（比如重读划了重点的教科书），大脑很可能没有进行让记忆留下所必需的深度加工。在 AI 中，一个使用这一框架的工具改变的是课堂的*[[pedagogy|教学法与教学策略]]*——例如，在提供摘要之前先让学生从记忆中提取（提取练习）、把复习安排在遗忘之前（间隔）、或把题型混编而非按类别分组（交错）。值得注意的是，这些费力策略的收益本身是内容依赖的：[[rachatasumrit-example-problem-ratio-2026|Rachatasumrit、Koedinger 与 Carvalho（2025）]]表明，提取练习主要强化逐字记忆（通过延迟遗忘），而获得一项可泛化的技能则需要把范例与练习整合——因此，有帮助的"困难"必须与被学知识的类型相匹配，而非一律施用。
+**可取的困难：记忆优化器。** 由 Robert 与 Elizabeth Bjork（1994）提出，这一框架来自[[cognitive-psychology|cognitive psychology]]。其核心思想是：感觉更难、初始表现更慢的学习策略，实际上产生更好的长期保持与[[transfer-of-learning|迁移]]。可取的困难关乎*大脑如何编码与提取信息*：如果学习在当时感觉太容易或太流畅（比如重读划了重点的教科书），大脑很可能没有进行让记忆留下所必需的深度加工。在 AI 中，一个使用这一框架的工具改变的是课堂的*[[pedagogy|教学法与教学策略]]*——例如，在提供摘要之前先让学生从记忆中提取（提取练习）、把复习安排在遗忘之前（间隔）、或把题型混编而非按类别分组（交错）。值得注意的是，这些费力策略的收益本身是内容依赖的：[[rachatasumrit-example-problem-ratio-2026|Rachatasumrit、Koedinger 与 Carvalho（2025）]]表明，提取练习主要强化逐字记忆（通过延迟遗忘），而获得一项可泛化的技能则需要把[[worked-examples|解题示例]]与练习整合——因此，有帮助的"困难"必须与被学知识的类型相匹配，而非一律施用。
 
 **生产性（认知）摩擦：投入护栏。** 这一框架来自用户体验与交互设计，在那里"摩擦"通常是敌人（一键结账、即时搜索）。在教育技术中，零摩擦意味着零思考：生产性摩擦把有意的"减速带"引入软件，防止用户把认知卸载给机器。它关乎*人与机器之间的交互*，让用户保持主动投入并防止自动化偏见——盲目信任 AI 的输出而不加评判。在 AI 中，一个使用这一框架的工具改变其*行为与设计*以阻断捷径——例如，一个[[socratic-method|苏格拉底式]]护栏，扣留直接答案而问学生注意到了哪些符号；一个努力检查点，在输入论文题目与提纲之前拒绝生成草稿；或延迟的[[feedback|反馈]]，要求先承诺一个答案并解释推理，然后才揭示解法。
 
@@ -89,6 +93,8 @@ AI 支持的学习所面临的核心张力在于，[[generative-ai|生成式 AI]
 - **把挣扎设计回来。** 教学设计可以有意识地保全生产性加工：先草稿的流程、只给提示不给答案的导学、延迟反馈，以及回讲/解释协议。这些是在[[reducing-ai-misuse|减少 AI 滥用]]与[[structured-llm-feedback-programming|Mihaylova (2026)]]之下探索的具体脚手架。一项 2026 年的概念延伸（[[friction-paradox-generative-ai-education-abroad-2026|Gupta]]）把同样的逻辑从结构化学习任务推进到关系性遭遇之中的困难：在海外教育中，它论证教育问题不在于生成式 AI 有多少在场，而在于它消解了哪些困难，并提出一个*中介梯度*，按其转移到系统的解释性[[agency|学习者自主性]]之多寡、而非按使用量来排序各种用法。
 
 **倒 U 形与努力悖论。** [[zohar-bloom-inzlicht-against-frictionless-ai-2026|Zohar、Bloom 与 Inzlicht（2026）]]给出了近期对"AI 消除摩擦为何并非自动是好事"最锋利的陈述。他们以两个理由把 AI 与先前的省力[[ai-technologies|技术]]区分开：它瞄准的是智力与创造性工作，而非体力或文书工作；而它的摩擦消除是*极端*的——先前的技术消除的是多余的摩擦，"那些对学习或意义几无益处的乏味或不可逾越的障碍"，而一个[[conversational-ai|聊天机器人]]让学习者从构思走到评价，"无需付出有意义的努力、无需质疑输出、无需投入培养拥有感、保持或批判性思考的认知过程"。他们组织性的主张是：努力—意义关系是曲线性的——中等摩擦增强意义与动机，过度摩擦则压垮人——因此 AI 的风险在于越过界进入摩擦太少，而非摩擦过多。两个后果在教学上要紧——努力本身是一种可训练的技能（奖励过程而非产物会增加努力与坚持的倾向），而努力在动机上的收益，恰好在 AI 取而代之的那些领域中被侵蚀，形成不断加深的依赖循环（[[cognitive-offloading|认知外包]]、[[motivation|动机]]）。
+
+- **帮助新手的指导可能伤害专家。**在四项面向三年级计算机科学学生、各为期八周的实验中，GenAI 支持降低了外在负荷，并提升了低专长学习者的独立编程表现，而对高专长学习者的增益更小；详细的指导则产生了交叉式的专长反转——提高了更博识者的外在负荷并削弱其表现（[[yusuf-genai-expertise-reversal-cognitive-load-2026|Yusuf 等人，2026]]）。因此，可取的困难并非一律：其价值取决于该支持对学习者是否仍然在认知上必要。
 
 ## 设计启示
 

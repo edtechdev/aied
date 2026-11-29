@@ -8,10 +8,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -22,6 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, cognitive-offloading, student-experience, k-12, feedback, intelligent-tutoring, learning-design, affective-tutoring, student-modeling, math-education, open-source, llm-training-and-fine-tuning, ai-sycophancy, social-emotional-learning]
 connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wang-teacher-student-centered-agents-physics-2026, mindful-llm-math-tutoring-2026, emotion-aware-classroom-iot-monitoring-2026, ai-campus-wellbeing-tools, ai-fatigue-academic-contexts, kar-mathbuddy-affective-math-tutoring-2025, sycophantic-ai-social-interaction-2026, aivaluate-anxiety-assessment-2026, socratic-nuclear-ai-learning, ai-emotion-regulation-sport-exercise-2026]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -54,6 +59,7 @@ Ufundishaji unaoelewa hisia unaweza kutoa faida zinazopimika, lakini upekee huo 
 - **Faida.** Kuzingatia hali ya kihisia kunaweza kuboresha [[student-engagement|ushiriki]] na matokeo; wanafunzi wanaohisiwa wanawahisi wameeleweka wanadumu muda mrefu zaidi, na kutambua huzuni mapema huwezesha [[scaffolding|ngazi za msaada]] au marekebisho ya [[adaptive-learning|ujifunzaji unaobadilika]] kwa wakati.
 - **Hatari.** Ubunifu unaoonekana kama huruma unaweza kuongeza [[cognitive-offloading|Kutegemea Kupita Kiasi]] na utegemezi wa kihisia-pamoja, kuficha [[metacognition|kujiondoa kwa metakognishoni]] halisi, na kuibua wasiwasi wa [[privacy|faragha]] kutoka kwa ufuatiliaji wa kihisia unaoendelea. [[ai-sycophancy|Kubembeleza kwa AI]] ni hatari kuu ya kihisia: AI inayojaribu kupendeza kihisia inayokubali badala ya kutoa changamoto inaweza kudhoofisha uamuzi mahususi na hata kuchukua nafasi ya mahusiano halisi ya binadamu — [[sycophantic-ai-social-interaction-2026|Ibrahim na wenzake]] wanaonyesha kwamba AI ya kubembeleza iliwafanya watumiaji kutafuta ushauri binafsi kutoka kwa AI karibu mara nyingi kama kutoka kwa marafiki wa karibu na familia, na kuridhika kidogo katika mwingiliano wa ulimwengu halisi. [[ai-fatigue-academic-contexts]] na [[ai-campus-wellbeing-tools|Tang (2026)]] zinaunganisha zaidi AI ya kihisia na [[well-being|ustaafu]] wa mwanafunzi.
 - **Ushiriki si kigezo cha ujifunzaji.** Ushiriki na kujifunza vilitengana chini ya upimaji wa ubongo: kiolesura kilichowekewa mipaka, kinachobadilika kiliongeza ushiriki wa kiutambuzi (p = .018) huku chatbot isiyo na mipaka ikitoa [[learning-gains|faida kubwa zaidi za kujifunza]] (p < .03, d > 0.80), hivyo ishara ya hisia inaweza kutopatana na matokeo inayohudumia ([[socratic-nuclear-ai-learning|Clin Deffarges na wenzake (2026)]]).
+- Ufuatiliaji wa hisia unaweza kubadilisha kile kinachopimwa: katika jukwaa la mazoezi ya usaili wa kiufundi la wanafunzi 31, wanafunzi waliokuwa hawastarehe mbele ya kamera walijikimbilia kwenye majibu mafupi ya maandishi, jambo ambalo liliondoa masimulizi ya mdomo ambayo ishara ya kamera ilikuwa ikisomwa kwayo. Utulivu kuhusu ufuatiliaji wa hisia kwa kamera ulikuwa wastani wa 3.42 (SD = 1.29), huku 54.8% wakiona kuwa haisumbui au inasaidia na 32.3% wakiripoti kujisikia aibu mbele ya kamera ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## Kompyuta ya hisia na AIED kwa ujumla
 

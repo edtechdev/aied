@@ -1,7 +1,7 @@
 ---
 title: 工程教育
 created: "2026-08-17T10:45:00-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -12,10 +12,14 @@ audience: [learners, instructors, faculty developers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/engineering-education
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-19T13:45:26-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -51,6 +55,7 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engin
 - **具身与[[multimodal|多模态人工智能]]评估：** [[multimodal-embodied-cognition-oral-explanations-2026|Morphew 等]]发展了一个把计算机视觉手势追踪与[[llm|大语言模型（LLM）]]言语分析整合起来的框架，以评估工科学生对统计的概念理解，显示手势提供了言语之外的诊断证据，且紧密的手势—言语耦合标志着连贯的理解。
 - **劳动力转型：** [[ai-engineering-computing-workforce-grey-literature-2026|Fletcher 等]]综述了美国关于 AI 与工程/计算机劳动力的灰色文献，框定"双轨列车问题"（快速变化 vs. 紧迫政策），并建议建立持久的 AI 能力、[[ethics|伦理]]与[[governance|AI 治理]]，以及面向新兴岗位的基于技能的凭证。
 - **学生的采纳与依赖：** [[tam-critical-use-genai-engineering-2026|Nguyen 等]]以*批判性使用*扩展了技术接受模型，以建模工程/计算机专业学生如何形成使用[[generative-ai|GenAI]]的意向，以及该意向如何预测其在理解、评估、编程与工程项目任务上的依赖——发现对理解相关任务有适度而恰当的依赖与重度使用，但对完整的评估写作使用有限。[[socio-cognitive-genai-adoption-engineering-2026|Asag 与 Al Mamun]]把 TAM 与[[technology-acceptance-model|UTAUT]]整合，建模孟加拉国工科学生的采纳，解释了 64% 的使用方差，并凸显工作相关性、结果可证明性与主观规范为关键驱动因素。
+- **习惯取代了人：** 一旦生成式 AI 可用，预测菲律宾工科学生与教育者是否更少向他人求助的是习惯而非意向，而学术诚信关切是唯一削弱这种取代的构念（[[habit-over-intention-genai-help-seeking-engineering-2026|Pao、Domingo 与 Bernardo，2026]]）。
 - **[[prompt-engineering|提示策略]]预测表现，而非使用量：** 在 128 名四年级工科学生中，AI 查询效率与 AI 驱动的问题解决是学业成功最强的预测因子，且在控制了累计 GPA 后仍然显著（[[isaza-chatgpt-engineering-prompting-2026|Isaza Dominguez 等（2026）]]）。
 
 - **学生自己的比喻超出了工具所能交付的：** [[ai-engineering-education-balancing-act|Kudina（2026）]]发现，100 名工科学生最看重 LLM 的写作支持、概念澄清与编程，却把它们框定为"神谕"与"导师"——那是一个概率性文本生成器无法供应的权威与[[personalized-learning|个性化]]，一种"残忍的乐观"，它依赖于学生仍在建立中的验证技能。

@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Освітній розвиток
 created: "2026-10-13T21:38:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 connected_podcasts: [orchestrators-not-sages]
 connected_videos: [educators-ai-evolution]
@@ -13,10 +13,14 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -155,6 +159,8 @@ connected_articles: [jordan-faculty-ai-oer-creation-2025, crompton-faculty-techn
 **Умови змінюють форму розвитку, а не потребу в ньому.** У медичній освіті ШІ-резидентура трактує розвиток викладачів і спільне навчання як механізм, а не як доповнення ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). Огляд 86 ресурсів раннього дитинства визначає розвиток освітян як одну з чотирьох своїх тем ([[early-childhood-ai-holistic-competencies-review-2026|огляд]]). Оновлення CTE звертається до розвитку викладачів, щойно зміна навчального плану виявляє прогалину в здатності ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). А серед 146 учителів залученість до професійного розвитку опосередковувала зв’язок між мотивацією та передбачуваним використанням GenAI ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
 
 Опрацьований приклад когортної моделі походить з університетської бібліотеки. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] виплатили стипендії сімом викладачам за восьмитижневу програму, що поєднувала чотири тижні навчання, самостійну розробку проєкту та взаємний зворотний зв’язок, заґрунтовану на принципах навчання дорослих Ноулза й рамці підказок CLEAR. Здобутки були скромними в обізнаності зі ШІ та більшими в обізнаності з OER, і автори трактують стипендію та колективну угоду, що дозволила платити ад’юнктам, як частину інтервенції, а не як адміністрування.
+
+Освітяни обходять професійний розвиток, який читають як оновлення інструмента. У тих самих інтерв’ю з освітянами, студентами та фахівцями з освітнього розвитку опір викликало саме технічне проходження по інструменту. Тим, що учасники описували як придатне до використання, була підтримка, прив’язана до їхнього власного предмета й до рішень, які вони вже ухвалюють, а засвоєння обмежували навантаження та культура дослідницьких винагород, яка трактує розвиток викладання як необов’язковий ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Це переносить проблему засвоєння з дефіциту навичок на проблему стимулів, якої не виправить жоден обсяг змісту воркшопу.
 
 ## Поширені хибні уявлення
 

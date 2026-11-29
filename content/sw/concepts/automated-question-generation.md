@@ -9,10 +9,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -23,6 +27,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, automated-essay-scoring, assessment, formative-assessment, adaptive-learning, personalized-learning, knowledge-tracing, student-modeling, rag, human-in-the-loop-ai, educational-measurement, item-response-theory, hallucination-risk, ai-ed-evaluation, benchmark, scaffolding, intelligent-tutoring, ai-education]
 connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -57,6 +62,7 @@ Utafiti wa hifadhi ya maarifa unaonyesha mbinu kadhaa:
 - **Mifumo ya RAG inayoshirikisha binadamu:** [[code-gen|CODE-GEN]] inachanganya [[rag|uzalishaji unaoongozwa na urejeshaji]] na ukaguzi wa [[human-in-the-loop-ai|binadamu katika mzunguko]] kwa kuzalisha [[automated-assessment|tathmini za chaguo-nyingi]].
 - **Mifumo ya kutoka maandishi hadi kipengele:** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] wanagawanya maandishi ya video kwa mada, wanatoa na kuainisha dhana kama za Msingi, Zinazosaidia au za Mpangilio, na kuzalisha swali moja la chaguo-nyingi kwa kila dhana ya msingi kwa GPT-4o. Ilani inajumuisha orodha ya Kasoro za Kuandika Kipengele, na kuifanya kuwa kizuizi cha uzalishaji badala ya kichujio kinachotumika baadaye.
 - **[[benchmark|Vipimo vya viwango]] na tathmini:** [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]] hutoa kiwango cha vitu vya kupiga kitendawili vya kisayansi/hisabati kwa kutathmini mifumo ya uundaji wa maswali na mantiki.
+- **Imejengwa juu ya uwasilishaji wa mtu binafsi:** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam, Datta na Chowdhury (2026)]] huzalisha vipengele kutoka kazi ya mwanafunzi mmoja mwenyewe badala ya mada, kitabu cha kiada au benki ya vipengele, wakiwa na kiwango cha Bloom kama kizuizi cha mfuatano na lango la ukaguzi wa mhadhiri kabla ya maswali kuulizwa. Nanga ya mwanafunzi mahususi ndiyo inayotenganisha hii na [[knowledge-tracing|ufuatiliaji wa maarifa]] na mbinu zinazofungwa na dhana potofu: kipengele kimefungwa na kazi ambayo mwanafunzi alizalisha kwa kweli. Ubora wa kipengele ni dai tofauti, na utafiti huu haukupima.
 
 ## Uthibitishaji na ubora
 
@@ -75,7 +81,8 @@ Makadirio yalikuwa nadra — vidole vya juu 3.31 na vidole vya chini 2.00 kwa vi
 - **Kutegemea kazi:** uaminifu wa uzalishaji unatofautiana na aina ya kipengele. [[cong-confidence-asag-2026|Upimaji wa majibu mafupi]] na [[self-referential-l2-writing-llm-assessment|tathmini ya uandishi wa kielelezo]] zinaonyesha kuwa vipengele vya jibu-wazi na uandishi ni vigumu kuzalisha na kupima kwa uaminifu kuliko vipengele vilivyo na muundo.
 - **Ubora wa kiutambuzi:** [[llm-educational-question-cognitive-depth|tathmini ya kina cha kiutambuzi]] inaonyesha kuwa vipengele vilivyozalishwa vinaweza kuelekea kwenye kufikiri cha kiwango cha chini isipokuwa yameundwa wazi kwa matokeo ya kiwango cha juu.
 - **[[rubrics|Orodha za uandishi wa vipengele]] hupita kabla ya upatanishaji.** Vipengele ishirini na saba vya kemia vilivyozalishwa na GPT-4 vilitimiza 87.71% ya vigezo 22 vya jozi vya uandishi wa kipengele kwa wastani, lakini 33.33% tu vilipunguza lugha maalum na 48.15% vililinganisha urefu wa chaguo, na upatanishaji wa kiwango cha umahiri ulifikia makubaliano kamili ya 25.93% dhidi ya ugumu uliodokezwa na Rasch ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). Ukaguzi unaojali ni ugumu wa kijaribio, si orodha ya vigezo.
-- **Kuweka lebo kiotomatiki kwa kiwango cha kiutambuzi hahamishi hadi vipengele vilivyozalishwa.** Kigezo cha uainishaji wa uainishaji wa Bloom kilichofunzwa kwenye benki ya vipengele iliyochaguliwa kilishindwa kwenye maswali yaliyozalishwa na AI — macro F1 kutoka 0.88 katika usambazaji hadi 0.48 na 0.20 nje yake — kwa sababu vipengele vilivyozalishwa vina maneno mengi zaidi kwa wastani (18.2 dhidi ya 9.3) na vinashiriki median 10.5% tu ya vitenzi vyao vya kichochezi vya Bloom na mkusanyiko uliochaguliwa, dhidi ya 35.1% kwa seti iliyo karibu zaidi; kufunza upya kwa data iliyowekewa lebo ya nje ya usambazaji ilikuwa faida moja kubwa zaidi, kwa kizingiti cha karibu N > 1,000 sampuli zilizowekewa lebo ([[bloom-classifier-ai-assisted-questions-2026|Castanares na wenzake, 2026]]).
+- **Kuweka lebo kiotomatiki kwa kiwango cha kiutambuzi hahamishi hadi vipengele vilivyozalishwa.** Kiainishaji cha taksonomia ya Bloom kilichofunzwa kwenye benki ya vipengele iliyochaguliwa kilishindwa kwenye maswali yaliyozalishwa na AI — macro F1 kutoka 0.88 katika usambazaji hadi 0.48 na 0.20 nje yake — kwa sababu vipengele vilivyozalishwa vina maneno mengi zaidi kwa wastani (18.2 dhidi ya 9.3) na vinashiriki median 10.5% tu ya vitenzi vyao vya kichochezi vya Bloom na mkusanyiko uliochaguliwa, dhidi ya 35.1% kwa seti iliyo karibu zaidi; kufunza upya kwa data iliyowekewa lebo ya nje ya usambazaji ilikuwa faida moja kubwa zaidi, kwa kizingiti cha karibu N > 1,000 sampuli zilizowekewa lebo ([[bloom-classifier-ai-assisted-questions-2026|Castanares na wenzake, 2026]]).
+- Gemini-2.5-flash ilizalisha vitu vya kuchanganya vya kimaana 1,260 kwa matatizo 315 ya Parsons ya sayansi ya data ya Python, na 750 (59.52%) vilipita kila ukaguzi wa ujumuishaji: zaidi ya nusu vilikompiliwa, huku 90.78% ya vilivyokompiliwa pia vikabadilisha matokeo ya programu ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 ## Jukumu katika kujifunza kwa kubadilika na kibinafsi
 

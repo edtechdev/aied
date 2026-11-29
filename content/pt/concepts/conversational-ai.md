@@ -1,16 +1,20 @@
 ---
 title: IA conversacional
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -47,6 +51,8 @@ A IA conversacional (CAI) é o termo guarda-chuva para agentes dirigidos por IA 
 **De chatbots a agentes de tutoria.** A base de conhecimento traça a evolução da CAI de chatbots de FAQ baseados em regras rumo a [[pedagogical-agent|agentes]] focados em [[intelligent-tutoring|tutoria]]. O [[conversational-ai-tutors-framework|framework de tutores de IA conversacional]] argumenta que [[ai-technologies|tecnologias]] comprovadas de ITS ([[knowledge-tracing|rastreamento de conhecimento]], detecção de afeto, [[student-modeling|modelagem do estudante]]) deveriam ancorar os tutores generativos, enquanto a [[generative-ai|IA generativa]] fornece o diálogo flexível. A pesquisa sobre [[measuring-llm-tutors-teach-vs-solve|se os tutores de LLM ensinam ou resolvem]] e sobre [[stanford-evidence-base-ai-k12-2026|IA específica de tutoria versus IA geral]] mostra que [[guardrails|barreiras de proteção]] pedagogicamente desenhadas importam: chatbots gerais crus podem curto-circuitar o raciocínio, enquanto tutores estruturados preservam as [[desirable-difficulties|dificuldades desejáveis]].
 
 Em estudos de aprendizagem baseada em problemas e em projetos, chatbots gerais produziram um efeito agrupado maior do que sistemas personalizados em plataformas de curso ou pacientes virtuais (g = 0,970 vs. 0,455), de modo que o modo de entrega pode importar mais do que o desenho sob medida ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. (2026)]]).
+
+O ordenamento oposto aparece quando o sistema sob medida é ajustado ao [[curriculum-design|currículo]] em vez de hospedado em plataforma. Em um [[rct|ensaio randomizado]] flamengo pré-registrado com 2.440 estudantes do ensino secundário, um chatbot de uso geral produziu resultados de aprendizagem indistinguíveis da instrução tradicional (−0,004 DP). Um chatbot construído para o módulo específico de letramento financeiro elevou os resultados em 0,126 DP, e a diferença passou pela conclusão: a ferramenta sob medida elevou a conclusão do módulo em 13,2 pontos percentuais contra uma linha de base de 23,8%, e a ferramenta genérica não ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Apenas 25,3% da amostra randomizada forneceu dados completos de pós-teste, de modo que a estimativa depende de como essas notas ausentes são tratadas. Os dois resultados são compatíveis: uma [[meta-analysis-systematic-review|meta-análise]] agrupada estima o efeito médio do tipo de ferramenta, enquanto este ensaio mede o retorno de desenhar para um currículo específico — e apenas a oferta sob medida recrutou os estudantes que de outro modo teriam parado.
 
 Os [[benchmark|benchmarks]] podem superestimar quanto do andaimento é de fato aproveitado: ao longo de 9.490 conversas em nove conjuntos de dados, estudantes em implementações reais contornaram o enquadramento pedagógico do chatbot a um custo interpessoal quase nulo, para conduzir a interação rumo seus próprios objetivos — um movimento instrumental de [[help-seeking|busca de ajuda]], e não de desengajamento ([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 

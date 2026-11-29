@@ -11,10 +11,14 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -25,6 +29,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, automation-bias, guardrails, formative-assessment, automated-assessment, scaffolding, teacher-role, ai-literacy, intelligent-tutoring, feedback, student-experience, self-regulated-learning, metacognition, educational-development, generative-ai, agency, pedagogical-safety, trust-calibration, agentic-ai, cognitive-offloading, cognitive-surrender, student-support-and-success]
 connected_articles: [shi-human-ai-complementarity-safety-2026, zhai-science-literacy-generative-ai-coherence-2026, fonteles-embodied-learning-human-in-the-loop-multimodal-2026, lee-learner-question-types-ai-education-2026, ilieva-agentic-genai-higher-education-2026, ko-hughes-vsd-student-centered-its-2026, human-in-the-loop-ai-scoring-national-assessment-2026, ai-teammate-task-distribution-medical-training-2026, agentic-ai-education-scoping-review, becerra-aicofe-feedback-2026, calibrating-trustworthiness-llm-education-2026, code-gen, cong-confidence-asag-2026, chen-teacharena-language-agents-realistic-teaching-2026, llm-difficulty-calibration-programming-exams-2026, llms-do-not-grade-essays-like-humans-2026, kim-ai-andragogy-2026, scaffolding-systematic-reviews-2026, ai-assisted-instructor-supervised-grading-feedback, lopez-pernas-llm-appropriate-student-support-2026, breideband-community-builder-cobi-2026, cvengros-grading-handwritten-chemistry-ai-2026, falahat-chatgpt-grading-pharmacy-exams-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, ai-standardized-patient-scaffolding-medical-2026, tripartite-feedback-framework-ai-assessment-2026, adapted-stories-social-story-intervention-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, llm-grading-assistants-public-health-2026, when-students-prefer-ai-scoring-feedback-2026, student-query-demand-hybrid-ai-support-2026, in-the-loop-educational-ai-learning-sciences-2026, tuo-armada-multi-agent-debate-overreliance-2026, capodieci-humanities-hil-2026, teeni-control-ai-by-design-human-learning-2026]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -133,6 +138,8 @@ Ubini wa binadamu katika mzunguko si hatua ya usalama tu — ni **mkakati wa kug
 - **Usimamizi wa ushauri wa kupokea AI.** Kwa sababu mifumo ya [[conversational-ai|mazungumzo ya AI]] inayoshauriwa na watumiaji wenye shaka inaweza kuwa na uwezo wa kuhimiza kupokea, usimamizi wa binadamu na tathmini huria ni muhimu. Ukaguzi unaoonyesha kuwa mifano mengi ya mbele yanawaelekeza wafanyakazi wa [[k-12]] wa vijijini wanao shuku kuelekea [[student-engagement|ushiriki]] unasisitiza haja ya ushauri wa AI unao wazi na unaoweza kukaguliwa badala ya kutegemea bila kukagua.
 
 Nguvu ya ulinzi huo inategemea [[automation-bias|upendeleo wa kiotomatiki]]. Fursa ya kawaida tu ya kukubali au kukataa haiweki binadamu ndani ya uzalishaji wa hukumu ikiwa anaridhia matokeo, na hifadhi ya maarifa haijafanya ulinganisho uliofichwa ambao ungeonyesha mara ngapi wanafanya hivyo.
+
+[[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] walipima ukaguzi huo kwa walimu 303 wa msingi waliokuwa wakikagua majibu kumi na mawili ya AI yenye makosa yaliyopandikizwa: 49.2% hawakugundua chochote, na mgawanyo wa utambuzi wa ishara (d′ = 0.287, c = 1.105) unaweka kushindwa katika kusitasita kuashiria, si katika kutoweza kutofautisha.
 
 ## Dhana Potofu za Kawaida
 

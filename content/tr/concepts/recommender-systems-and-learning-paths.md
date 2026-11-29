@@ -11,10 +11,14 @@ audience: [instructors, learners, researchers, instructional designers, software
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -25,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [knowledge-graph, explainable-ai, curriculum-design, learning-design, learning-analytics, cognitive-diagnosis, knowledge-tracing, student-modeling, personalized-learning, adaptive-learning, intelligent-tutoring, bias-mitigation, equity-in-ai-education, human-in-the-loop-ai, self-directed-learning, lifelong-learning, trust-calibration, student-support-and-success]
 connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 
 ---
 
@@ -90,9 +94,11 @@ Belirtmeye değer bir sınır: öneri sistemlerinin şu anda yaptığı iş işb
 
 ## Riskler ve Açık Sorular
 
-Kanıt tabanının tutarlı bir biçimi vardır: güçlü çevrimdışı sıralama metrikleri, öğrenme hakkında zayıf kanıt. Yukarıdaki her iki öneri çalışması da tarihsel etkileşim kayıtları üzerinde değerlendirilir ve bunu açıkça belirtir, CF–KG yazarları özellikle öğretmen değerlendirmeleri, öğrenen çalışmaları ve sonuca dayalı deneyler çağrısında bulunur. Popülerlik yanlılığı bir sistemde adalet farkında bir eğitim hedefinden sağ çıktı, dolayısıyla alan, maruziyeti güvenilir biçimde değiştiren bir yeniden sıralama ya da düzenlileştirme çözümine henüz işaret edemez ve adalet denetimleri LMS kayıtlarının içerdikleriyle sınırlı kalır. Soğuk başlangıç, anlamsal yapı yoluyla mimari düzeyde ele alınır, ama canlı uygulamada gerçekten yeni kullanıcılarda sınanmaz. Yol verimliliği daha iyi kanıtlanmıştır, yine de verimlilik sayıları hâlâ tek bir çalışmaya ve tek bir algoritma ailesine dayanır ve daha kısa yol, bir öğrenenin ihtiyaç duyduğu [[desirable-difficulties|verimli mücadeleyi]] ortadan kaldırıyorsa otomatik olarak daha iyi değildir. Resmî yol optimizasyonu çalışması noktayı iki yönde keskinleştirir: zor bir problemin garanti edilmesi, belirli bir derlem hakkında pek az şey söyler; NP-tamlık kanıtlarına rağmen bir tepe tırmanıcısı, her gerçek profil üzerinde [[retrieval-spacing-interleaving|aralıklı öğrenme]] rubriğinin tepesine vurdu ve kuramdan türetilmiş bir rubrik üzerinde 3,54 puan alan bir yol hâlâ hiçbir öğrenende sınanmamış bir yoldur; dolayısıyla rubrik kalitesi, sonuç kanıtının yerine geçen bir tasarımcı yüzü vekil ölçüdür. Kelime dağarcığı da kararsızdır: [[ikram-ai-personalized-learning-review-2026|Ikram ve meslektaşları (2026)]], 31 Scopus indeksli makalenin (2013–2025) bir [[meta-analysis-systematic-review|PRISMA]] derlemesinde, YZ etkin uyarlanabilir sistemler için orta ile büyük ölçekli bilişsel etkiler (g = 0,50–0,70) bildirir; bunlar uygulama kalitesi ve [[research-methods-aied|çalışma tasarımı]] tarafından ağır biçimde düzenlenir.
+Kanıt tabanının tutarlı bir biçimi vardır: güçlü çevrimdışı sıralama metrikleri, öğrenme hakkında zayıf kanıt. Yukarıdaki her iki öneri çalışması da tarihsel etkileşim kayıtları üzerinde değerlendirilir ve bunu açıkça belirtir, CF–KG yazarları özellikle öğretmen değerlendirmeleri, öğrenen çalışmaları ve sonuca dayalı deneyler çağrısında bulunur. Popülerlik yanlılığı bir sistemde adalet farkında bir eğitim hedefinden sağ çıktı, dolayısıyla alan, maruziyeti güvenilir biçimde değiştiren bir yeniden sıralama ya da düzenlileştirme çözümine henüz işaret edemez ve adalet denetimleri LMS kayıtlarının içerdikleriyle sınırlı kalır. Soğuk başlangıç, anlamsal yapı yoluyla mimari düzeyde ele alınır, ama canlı uygulamada gerçekten yeni kullanıcılarda sınanmaz. Yol verimliliği daha iyi kanıtlanmıştır, yine de verimlilik sayıları hâlâ tek bir çalışmaya ve tek bir algoritma ailesine dayanır ve daha kısa yol, bir öğrenenin ihtiyaç duyduğu [[desirable-difficulties|verimli mücadeleyi]] ortadan kaldırıyorsa otomatik olarak daha iyi değildir. Resmî yol optimizasyonu çalışması noktayı iki yönde keskinleştirir: zor bir problemin garanti edilmesi, belirli bir derlem hakkında pek az şey söyler; NP-tamlık kanıtlarına rağmen bir tepe tırmanıcısı, her gerçek profil üzerinde [[retrieval-spacing-interleaving|aralıklı öğrenme]] [[rubrics|rubriğinin]] tepesine vurdu ve kuramdan türetilmiş bir rubrik üzerinde 3,54 puan alan bir yol hâlâ hiçbir öğrenende sınanmamış bir yoldur; dolayısıyla rubrik kalitesi, sonuç kanıtının yerine geçen bir tasarımcı yüzü vekil ölçüdür. Kelime dağarcığı da kararsızdır: [[ikram-ai-personalized-learning-review-2026|Ikram ve meslektaşları (2026)]], 31 Scopus indeksli makalenin (2013–2025) bir [[meta-analysis-systematic-review|PRISMA]] derlemesinde, YZ etkin uyarlanabilir sistemler için orta ile büyük ölçekli bilişsel etkiler (g = 0,50–0,70) bildirir; bunlar uygulama kalitesi ve [[research-methods-aied|çalışma tasarımı]] tarafından ağır biçimde düzenlenir.
 
 Aynı literatür daralmaya karşı çözümler önermeye başladı, ama henüz bunları sınayıp sınamadığı belli değildir. [[najem-behavioral-clustering-adaptive-learning-recommendation-2026|Najem, Zaoui Seghroucheni ve Ziti (2026)]], 12 kendi bildirilen davranışsal, psikolojik ve çevresel girdi üzerinde 14.003 öğrenci kaydını K-Means++ ile altı profile, güçlü ayrım ile kümeleştirir (Silhouette 0,62; final notunda η² = 0,770, en yüksek ile en düşük profil arasında 40,17 puanlık ortalama sınav puanı farkı), ardından profilleri bir benzerlik puanıyla bir Felder-Silverman eşleme matrisi ve çeşitlilik düzenlileştirme terimi (λ = 0,30) birleşimi yoluyla öğrenme nesnelerine eşler; bunun açık amacı, bir öneri sisteminin bir profilin halihazırda tercih ettiklerine çökmesini durdurmaktır. Katkı tasarımdır, kanıt değil: öneri katmanı kavramsaldır, hiçbir uygulama ya da sonuç ölçümü bildirilmemiştir ve yazarlar, kümeleme girdilerinin LMS etkileşim izleri değil, kendi bildirilen vekiller olduğunu belirtir. Bu, bu sayfanın belirttiği düzenlileştirme boşluğuna aday bir yanıttır; sayfanın alanda eksik olduğunu söylediği doğrulamayı hâlâ beklemektedir.
+
+- **Çevrimdışı doğruluğun büyük kısmı platformun sıralama politikası olabilir.** Sekiz kamuya açık veri kümesinde [[jdidou-learning-platform-not-learner-recommender-2026|Jdidou (2026)]], yalnızca son etkinliği okuyan yordayıcıların en iyi yöntemin doğruluğunun 0,81–1,00 katına ulaştığını (medyan 0,95) ve geriye yalnızca 0,007–0,102 NDCG@10'luk anlamlı bir kişiselleştirme kazancı kaldığını buldu.
 
 ## Yaygın yanlış anlamalar
 

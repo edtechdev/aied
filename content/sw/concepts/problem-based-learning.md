@@ -9,10 +9,14 @@ discipline: [medical education, engineering education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/problem-based-learning
-source_updated: "2026-11-24T08:15:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -24,6 +28,7 @@ ai_assist:
 connected_concepts: [project-based-learning, case-based-learning, active-learning, collaborative-learning, scaffolding, critical-thinking, metacognition, cognitive-offloading, authentic-assessment, generative-ai, ai-literacy, medical-education, engineering-education, higher-ed, productive-failure]
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, educators-engagement-ai-pbl-review-2026, genai-simulate-patient-history-pbl-2026, learn-framework-responsible-genai-pbl-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, pbl-biomedical-engineering-genai-2026, ai-pbl-computational-thinking-2026, genai-counter-learner-groupthink-2025, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, genai-scenario-based-healthcare-education-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026]
 connected_faqs: [ai-help-hurt-collaborative-learning]
+updated: "2026-11-29T14:05:13-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -64,6 +69,8 @@ Meta-analysis ya viwango vitatu inayochanganya PBL unaoungwa na GenAI na kujifun
 - **GenAI katika PBL inayotegemea hali.** [[genai-scenario-based-healthcare-education-2026|Neto na wenzake (2026)]] wanajumuisha kujifunza kulingana na matatizo miongoni mwa mbinu zinazotegemea hali katika mapitio yao ya kimfumo ya GenAI katika elimu ya matibabu, wakigundua kuwa [[prompt-engineering|ubuni wa ilani]] hufanya kazi kama mpangilio wa kielimu na kuwa ushirikiano wa pamoja wa binadamu-AI hufanya vizuri zaidi kuliko mbinu za otomatiki kamili. Mapitio yanasisitiza hitaji la ulinganifu imara zaidi wa maudhui yaliyozalishwa na miundo ya kielimu na mazoezi ya kutoa ilani yanayoweza kurudiwa katika miktadha ya PBL.
 - **Uondoaji kwa awamu unageuza chaguo la mwisho kuwa kazi ya hukumu.** Katika [[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez et al. (2026)]], wanafunzi 105 wa mwaka wa pili wa uhandisi walitumia GenAI kuchunguza tatizo na kujenga vianzio, kisha wakachagua suluhisho huku zana zikizuiliwa kwa makusudi na vigezo vikiwa vimewekwa mapema. Waandishi wanahusisha tathmini mahusisi na kizuizi hicho, si zana.
 - **AI inaweza kubeba utoaji wa maarifa wa mfundishaji lakini si udhibiti wa kijamii wa kujifunza kwa kikundi.** Katika jaribio la karibu-ya-kijaribio la wiki nne la pharmacology, [[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty & Rao (2026)]] waligundua PBL inayoenezwa na AI ililingana na faida za kitaaluma zilizotawala na mwelekezi (p kati ya vikundi = 0.474), huku vikundi vilivyoongozwa na mwelekezi vikihifadhi faida katika mienendo ya kikundi (26.51 dhidi ya 24.74, p = 0.035) na ufikiri mahususi (14.75 dhidi ya 13.09, p < 0.001).
+
+Ushahidi wa alama za mtihani sasa unakaa kando ya hoja hizo za ubuni, katika muundo ambao hauwezi kutenga AI. Katika utafiti wa udhibiti binafsi wa wanafunzi 121 wa mwaka wa nne wa dawa ya dharura, alama za mtihani wa mwisho katika awamu mbili za ufundishaji zilikuwa 68.97 na PBL iliyosaidiwa na ChatGPT dhidi ya 60.23 kabla yake, tofauti ya wastani ya 8.74 (95% CI 7.16–10.31), na kiwango cha kufaulu kilipanda kutoka 55.4% hadi 78.5% ([[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng et al., 2026]]). Waandishi wako wazi kuwa PBL na ChatGPT viliingia pamoja, kwa mpangilio maalum, kwenye mada tofauti, kwa hivyo faida inahusiana na hali yote badala ya mfano.
 
 ## PBL dhidi ya mbinu zinazohusiana
 

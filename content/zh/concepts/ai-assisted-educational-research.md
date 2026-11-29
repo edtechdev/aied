@@ -1,7 +1,7 @@
 ---
 title: AI 辅助的教育研究
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-11-18T03:09:05-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration, academic-integrity]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -16,9 +16,13 @@ confidence: medium
 connected_resources: [learning-design-wiki]
 contributors: [editor]
 translation_of: concepts/ai-assisted-educational-research
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -106,7 +110,7 @@ LLM 转录指标在客观构念上与人类最一致（显式提问 κ = .778，
 
 [[zambrano-llm-human-ai-codebook-development-2026|Zambrano 等（2026）]]比较了 LLM 编码本构建的四种理论注入策略——无理论、点名理论、给出完整参考文献、提供论文——覆盖 12 个编码本，由 5 名评分者在 7 个维度上评分。点名理论而不提供其论文，在有用性（4.40 对给出完整参考文献的 3.20）与具体性（3.80 对提供论文的 2.40）上胜过给出全文，而完整论文只在理论对齐上胜出（4.60 对 3.60），并且尽管有指示避免，仍复现了四个模型阶段。两项研究中人工精炼都仍然必不可少：两名编码者合并了重叠的 GPT 提案，最终编码本分别落在 11 与 15 个构念上，因此该工作流是协作，而非委派。
 
-[[zhou-gaiva-human-ai-video-analysis-2026|Zhou 等（2026）]]提供了首个视频模态编码证据：GPT-4o 对课堂转录的编码在"协调协作"上达到 kappa 0.91，而人类—人类为 0.83。人工评分者可靠地应用了转录评分规则，在双重编码子集上准确度、完整性与特异性的 ICC 为 0.89–0.99。分阶段的设计——先 MLLM 转录，再基于转录的 LLM 编码——承载了结果，因为直接视频编码与人类的一致度最高只有 kappa 0.20。
+[[zhou-gaiva-human-ai-video-analysis-2026|Zhou 等（2026）]]提供了首个视频模态编码证据：GPT-4o 对课堂转录的编码在"协调协作"上达到 kappa 0.91，而人类—人类为 0.83。人工评分者可靠地应用了转录[[rubrics|评分规则]]，在双重编码子集上准确度、完整性与特异性的 ICC 为 0.89–0.99。分阶段的设计——先 MLLM 转录，再基于转录的 LLM 编码——承载了结果，因为直接视频编码与人类的一致度最高只有 kappa 0.20。
 
 [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone 等（2026）]]报告了迄今最大规模的多利益相关者编码案例：在一所学校、一所大学与一个州教育部门中，用 14,100 份学生反思微调 GPT-4o-mini，得到 18,883 个标注样本。准确率取决于构念：目标设定达到 91.28%，学习反思 67.44%，努力调节 60.74%，最终切分上总体为 81.94%。九阶段共同设计工作流花费约 744 小时，其中近 500 小时是专家算法开发劳动。
 

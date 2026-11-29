@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -107,6 +111,8 @@ Programowym skutkiem zdolności modeli jest to, że projektowanie odporne na SI 
 Struktura, a nie fraza promptu, czyni generowanie SI niezawodnym w produkcji: pipeline Curriculum-as-Code [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] agresywnie przycinał kontekst i generował materiały sekcja po sekcji w 28 kontekstach projektowych, co skróciło czas przygotowania wykładowcy z około ośmiu do dwóch godzin na jednostkę i nie pozostawiło żadnych pojęciowych ani matematycznych [[hallucination-risk|halucynacji]] do wychwycenia przez [[human-in-the-loop-ai|człowieka w pętli]].
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha i Lee (2026)]] przepisali cały program zamiast próbkować kursy i oddzielili kursy wprost zadeklarowane jako AI (1,5%) od potencjalnych kandydatów, które już zakładały SI (11,7%) — kwantyfikacja luki w artykulacji, którą argumenty za przeprojektowaniem na poziomie programu zwykle podają bez pomiaru.
+
+Współprojektowana alternatywa skierowana na środek programu studiów dała cztery kategorie zdolności, wypracowane przez 16 studentów studiów licencjackich i magisterskich (coursework), 11 nauczycieli akademickich i siedmiu przedstawicieli branży technologii edukacyjnych podczas trzech warsztatów. Badacze wybrali słowo zdolności (capabilities) zamiast umiejętności lub kompetencji, niczego nie uznali za obowiązkowe i zaproponowali listę jako podstawę dalszej rozmowy, a nie efekty do wdrożenia ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Powiązania z pokrewnymi koncepcjami
 

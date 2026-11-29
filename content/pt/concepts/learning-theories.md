@@ -1,7 +1,7 @@
 ---
 title: Teorias de aprendizagem
 created: "2026-08-16T03:36:31-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -55,6 +59,8 @@ A base de conhecimento documenta várias famílias de teoria da aprendizagem, ca
 
 Uma revisão sistemática de 2026 de 163 estudos de IA generativa mapeia a literatura em cinco tradições teóricas e constata que os desenhos construtivistas e conectivistas são dominantes, com os desenhos behavioristas de reforço confinados em grande parte a plataformas adaptativas dos anos iniciais ([[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya & Saravanan, 2026]]). Seus revisores inferiram a teoria de cada estudo a partir da prática descrita, porque os estudos primários raramente nomeavam uma, o que é, ele próprio, um achado sobre como o campo relata a teoria.
 
+A lacuna teórica se amplia quando os agentes agem sem serem solicitados. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] codificam 170 artigos sobre IA agêntica na educação e constatam que 153 (90,0%) não mobilizam nenhuma teoria de aprendizagem, 6 (3,5%) nomeiam uma, e 164 (96,5%) não mostram integração além de uma menção superficial. Os frameworks centrais estão quase ausentes: a [[cognitive-offloading|carga cognitiva]] aparece em um artigo, enquanto a teoria dos esquemas e a [[sociocultural-learning|teoria sociocultural]] não aparecem em nenhum, embora as três incidam diretamente sobre como um agente deve ritmar, estruturar e mediar a instrução. A revisão propõe a antecipação de andaimes, a carga de autonomia e a autonomia distribuída como construtos para estender frameworks existentes a agentes que iniciam a ação.
+
 ## Teorias de aprendizagem e ganhos de aprendizagem
 
 As teorias de aprendizagem são, em última instância, avaliadas por seus resultados, e o conceito de [[learning-gains|ganhos de aprendizagem]] da base de conhecimento é onde a teoria encontra a evidência. Cada teoria faz uma previsão diferente sobre o que *conta* como aprendizagem e como mensurá-la: o behaviorismo prevê ganhos de desempenho observáveis em tarefas de exercício e feedback; o construtivismo prevê compreensão mais profunda que se transfere a problemas novos; a teoria sociocultural prevê ganhos em participação e em [[problem-solving|resolução mediada de problemas]]; e a teoria da carga cognitiva prevê ganhos apenas quando a instrução respeita os limites da memória de trabalho. As escolhas de medição, então, decidem qual predição de uma teoria uma avaliação consegue confirmar. Na era da IA, a divergência acentuada entre o desempenho assistido por IA e os [[learning-gains|ganhos de aprendizagem]] sem assistência (veja [[generative-ai-reduced-study-time-math|Rismanchian (2026)]], [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]]) pode ser lida por essa lente: uma leitura behaviorista vê as notas de lição de casa infladas como sucesso, enquanto uma leitura construtivista, focada na compreensão durável, vê a mesma evidência como uma falha em aprender.
@@ -82,7 +88,7 @@ O trabalho teórico recente estende a vertente clássica em várias direções, 
 
 ## Como a base de conhecimento organiza essa vertente
 
-Em vez de tratar as teorias de aprendizagem como filosofia abstrata, a base de conhecimento fundamenta cada uma na pesquisa em IA na educação que a usa. As páginas [[constructivist|construtivista]] e [[behaviorism|behaviorismo]] documentam como os desenhos de IA incorporam (ou traem) cada teoria; a Teoria da Carga Cognitiva, a [[self-regulated-learning|aprendizagem autorregulada]], a [[metacognition|metacognição]] e a [[transfer-of-learning|transferência de aprendizagem]] conectam a teoria a mecanismos e resultados específicos da IA. Isso espelha como a base de conhecimento trata outros domínios guarda-chuva como o [[feedback|feedback]] e a [[assessment|avaliação]] — um sistema coerente de conceitos que interagem, e não páginas isoladas.
+Em vez de tratar as teorias de aprendizagem como filosofia abstrata, a base de conhecimento fundamenta cada uma na pesquisa em IA na educação que a usa. As páginas [[constructivist|construtivista]] e [[behaviorism|behaviorismo]] documentam como os desenhos de IA incorporam (ou traem) cada teoria; a Teoria da Carga Cognitiva, a [[self-regulated-learning|aprendizagem autorregulada]], a [[metacognition|metacognição]] e a [[transfer-of-learning|transferência de aprendizagem]] conectam a teoria a mecanismos e resultados específicos da IA. Isso espelha como a base de conhecimento trata outros domínios guarda-chuva como o [[feedback|feedback]] e a [[assessment|avaliação]] — um sistema coerente de conceitos que interagem, e não páginas isoladas. Vale explicitar a fronteira: os [[learning-environments-as-systems|ambientes de aprendizagem como sistemas]] não são uma teoria de aprendizagem. Eles não fazem nenhuma afirmação sobre o que acontece dentro de quem aprende; tratam o ambiente como um sistema de múltiplos níveis e perguntam como intervenções e medição devem ser posicionadas nele.
 
 ## Teorias de aprendizagem e "educação sobre IA"
 
@@ -94,7 +100,7 @@ As teorias de aprendizagem também aparecem como conteúdo nos currículos de [[
 
 Ao lado das famílias clássicas, a base de conhecimento documenta teorias escritas especificamente para a aprendizagem com sistemas de IA, e são elas que carregam as implicações de desenho que as teorias mais antigas deixam abertas. O [[yan-agentivism-learning-theory-ai-2026|Agentivismo (Yan e Gašević 2026)]] é um exemplo de alcance médio: ele define a aprendizagem como crescimento durável na capacidade humana, e não como conclusão bem-sucedida de tarefas, nomeia quatro mecanismos (agência delegada, monitoramento epistêmico e verificação, internalização reconstrutiva, e transferência sob apoio reduzido), e enuncia seis proposições testáveis, entre as quais a de que o apoio de IA que preserva a responsabilidade de quem aprende pelo enquadramento do problema, pelo estabelecimento de critérios e pela justificativa produz aprendizagem mais forte que o apoio que entrega respostas.
 
-A **Simbiose Pedagógica** de [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] faz uma afirmação ontológica mais forte: quem aprende é uma entidade *Pós-Humana* cuja cognição é híbrida, e não assistida por ferramentas, organizada por quatro princípios: descarregamento cognitivo e ampliação, coconstrução epistêmica, simbiose metacognitiva, e formação dinâmica de identidade; operacionalizada como uma rubrica de Portfólio Simbiótico e um [[teacher-role|papel docente]] de "Coreógrafo Cognitivo"; ela é explicitamente não testada.
+A **Simbiose Pedagógica** de [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] faz uma afirmação ontológica mais forte: quem aprende é uma entidade *Pós-Humana* cuja cognição é híbrida, e não assistida por ferramentas, organizada por quatro princípios: descarregamento cognitivo e ampliação, coconstrução epistêmica, simbiose metacognitiva, e formação dinâmica de identidade; operacionalizada como uma [[rubrics|rubrica]] de Portfólio Simbiótico e um [[teacher-role|papel docente]] de "Coreógrafo Cognitivo"; ela é explicitamente não testada.
 
 ## Implicações para a prática
 

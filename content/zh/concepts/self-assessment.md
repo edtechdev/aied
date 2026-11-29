@@ -1,7 +1,7 @@
 ---
 title: 自我评价
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -12,10 +12,14 @@ level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
 translation_of: concepts/self-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:23:33-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -73,6 +77,8 @@ AI 改变了这项技术的三件事。它可以生成题目和量规，使反�
 准确性是头号问题，方向也一致。最干净的证据来自一项研究，它在单一框架内建立了[[teacher-role|教师]][[ai-literacy|AI 素养]]的平行自我报告与客观测量。在 288 名 K-12 教师中，客观因素与自我报告因素之间的相关从 r = 0.07 到 r = 0.24 不等，[[latent-profile-analysis|潜在剖面分析]]找到六个剖面：43 名教师自评一贯很高而在客观测量上得分较低，59 名呈现相反的模式，其余剖面聚在均值附近或按先前的 AI 素养经验分裂。同一支队伍、同一个构念上建立的同一技能的两种测量，几乎没有共同之处。
 
 领域层面的图景与这一单项研究吻合。[[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal、Mohd Matore 与 Maat 2026 年对教师 AI 素养测量工具的综述]]评定了 2019 至 2025 年间发表的 33 种工具，发现其中 31 种（93.9%）是感知信心的自我报告量表，只有两种（6.1%）客观地测试了知识，且没有一种使用基于表现的任务。作者的解读正是本页"测量"那一面所依托的：自我报告分数记录的是报告出来的信心，而非能力，所以它不能代替胜任力；他们主张在自我评价之外配合表现任务和[[item-response-theory|项目反应理论]]分析，以把已验证的能力与报告的信心区分开。
+
+一项涵盖 67 项研究的 ChatGPT 与认知系统综述把这一测量告诫落到了实处：创造性思维通常以直接的表现任务来测量，而批判性思维则依赖[[self-report-measures|自我报告]]，因此两者之间显现出的差异有一部分反映的是测量工具，而非认知本身（[[chatgpt-critical-creative-thinking-review|Li 等人（2026）]]）。
 
 准确性还取决于被估的是什么。一项对基于分类法的 GenAI 素养自我评价的心理测量分析，涵盖 158 名大学教职员工和学生，发现了一个倒置的剖面：受访者在还没打下概念基础之前就声称掌握了"创造"，学生与学术人员剖面之间只有弱相关（r = 0.188）。一项对[[teacher-education|师范生]]的调查从另一侧显示出同样的形状：几乎所有人（97.8%）认为批判性媒介分析重要，而只有 13.8% 说自己的课程涉及了它，不到一半（44.9%）相信自己具备批判性分析媒介信息的技能。自评的媒介能力落后于自评的重要性。
 

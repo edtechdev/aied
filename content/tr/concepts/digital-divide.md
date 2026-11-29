@@ -1,6 +1,6 @@
 ---
 title: Dijital Uçurum
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 created: "2026-10-14T22:40:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
@@ -9,10 +9,14 @@ ethics: [accessibility, equity-in-ai-education]
 confidence: high
 connected_resources: [public-ai-libraries]
 translation_of: concepts/digital-divide
-source_updated: "2026-11-21T10:00:49-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -59,6 +63,8 @@ Uç çıkarım dönüşü, birinci düzey uçuruma bir donanım boyutu ekler. Ö
 - **Kamusal dijital hizmetler uçurumu yeniden üretir.** Kenya’nın eCitizen e-devlet platformu ağırlıklı olarak İngilizce, sınırlı Svahili ve yalnızca metin arayüzlüdür; bu da düşük okuryazarlıklı, görme engelli ve kırsal gençleri dışlar. Dört geçim platformu (Ajira Digital, KRA iTax, HELB, YEDF) genelinde görüşmeler ve on bir kişilik bir yuvarlak masa, dil teknolojileri ile WCAG 2.1 temelli tasarımı kapsayıcılık kaldıraçları olarak işaret eder ([[amol-ai-egovernance-digital-inclusion-2026|Amol ve Wanzare (2026)]]).
 - **Yalnızca erişimi değil, kullanımı da ayrıntılandırın.** [[raut-ai-rural-education-india-2026|Raut'un bütünleyici derlemesi]], 14–16 yaş arası kırsal Hintli ergenler arasında erkeklerin %85,5'inin ve kızların %79,4'ünün bir akıllı telefonu kullanabildiğini söylediğini bildirir; dolayısıyla hanehalkı sahipliği, pratik kullanımdaki cinsiyet farkını hafife alır.
 
+- **Kaynak düzeyi, bir sınıfa hangi YZ’nin ulaşacağını biçimlendirir.** Tıp eğitiminde YZ üzerine bir kapsam derlemesi, düşük gelirli ortamlarda ödev ve sınav hazırlığı için Snapchat AI gibi erişilebilir sohbet araçlarının bildirildiğini, daha yüksek kaynaklı ortamların ise doğum öncesi tarama araçları, sanal vaka öğretim platformları ve klinik destek sistemleri gibi özelleşmiş sistemleri devreye aldığını bulmuştur ([[ma-ai-medical-education-lmic-2026|Ma ve ark. (2026)]]). Altyapı bulunabilirliği, ağ erişimi, veri gizliliği ve dil uyarlaması gibi bildirilen engeller yalnızca model kapasitesinde değil, uçurumun birinci ve ikinci düzeylerinde yer alır; bu da bunu teknik olduğu kadar bir [[equity-in-ai-education|eşitlik]] sorunu yapar.
+
 ## YZ uçurumları derinleştirir (ve kapatabilir)
 
 YZ, teknolojinin eşitlik sonuçlarına yeni katmanlar ekler. Algoritmik önyargı marjinalleştirilmiş topluluklardan gelen öğrencileri orantısız biçimde etkileyebilir ve [[ai-literacy|YZ okuryazarlığı]] — YZ’nin önyargılarını ve risklerini anlama, eleştirel biçimde değerlendirme ve azaltma yetisi — YZ’nin boşlukları genişletip genişletmeyeceğinin kendisi açısından temel bir etkendir. [[research-methods-aied|Araştırmalar]], YZ okuryazarlığı daha yüksek olan eğitimcilerin önyargılı çıktıları belirlemede ve azaltmada daha etkili olduğunu göstermektedir. YZ çağında dijital uçurum bu nedenle salt teknik bir teminat sorunu değil, adalet ve katılım sorusudur: kim YZ’ye erişebilir, kim onu eleştirel biçimde kullanabilir ve kim yararlanır.
@@ -86,6 +92,8 @@ Okulda yapılandırılmış YZ eğitimi psikolojik bir katalizördür ama biliş
 - **Bu uçurum internetinki kadar derin olmayabilir.** Her ülkenin 2025 üretken YZ kullanımını benzer toplam kullanıma sahip internet yılıyla eşleştiren çalışmada, eğitim uçurumu eşleştirilebilen 16 ülkenin 13’ünde daha küçük çıkmıştır ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **Erişimin içinde bir yetenek katmanı yatar.** Kendi cebinden aylık 20 \$ abonelik ödeyen öğretim görevlileri, kurumlara ait ödemeli hesaplarda olan meslektaşlarına kıyasla daha fazla hata ve kısıtlı işlevsellik bildirmiştir; bu, aracın erişilebilir olup olmadığından çok ne yapabileceğiyle ilgili bir uçurumdur ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
+[[kreutz-media-repertoires-2026|Kreutz (2026)]], üçüncü düzeyi bir repertuvar yapısı özelliği olarak yeniden çerçeveler: YZ uçurumu, üretici YZ’nin ders kitapları, uzman kaynaklar ve doğrulama için toplumsal destekle birleştirildiği öğrenmeyle ilgili bir medya repertuvarı kurma fırsatındaki eşitsizliktir — yalnızca erişim ya da yetkinlik değil.
+
 ## İlgili kavramlarla bağlantılar
 
 Dijital uçurum, [[equity-in-ai-education|eşitlik]] araştırmalarının temel bir kaygısıdır; yapısal engelleri ele almada merkezi bir mekanizma olarak konumlandırılan [[ai-literacy|YZ okuryazarlığı]] ile ve algoritmik önyargının marjinalleştirilmiş grupları orantısız biçimde etkilemesi nedeniyle [[ethics|etik]] ile [[bias-mitigation|önyargı azaltma]] ile yakından bağlantılıdır. Erişim ve yetkinlik boşluklarının görünür olduğu ortamlar olarak [[ai-education|eğitimde yapay zeka]] ve [[higher-ed|yükseköğretim]] ile bağlantı kurar ve YZ ile şekillenen öğrenmeye kimin anlamlı biçimde katılabileceğini belirlediği ölçüde [[student-experience|öğrenci deneyimi]] ile ilişkilidir.
@@ -103,6 +111,7 @@ Dijital uçurum, [[equity-in-ai-education|eşitlik]] araştırmalarının temel 
 - Cihaz dağıtımını uçurumu kapatmak olarak ele almayın. Ölçülebilir boşluklar ifade etme becerisinde, arayüz dilinde ve bağlantıdadır ve hiçbiri donanımla giderilmez.
 - Bir aracın varsaydığı altyapıyı yayımlayın. Açıkça belirtilen bir gereksinim, kaynakları kısıtlı bir ortamın yatırım yapmadan önce uygunluğu yargılamasını sağlar.
 - Yazılım lisansını değil, tam konuşlandırmayı maliyetlendirin. Dijital ikiz kanıtları donanım faturasının sanallaştırmadan sağ çıkabildiğini göstermektedir.
+
 ## Yaygın yanlış anlamalar
 
 - **“Uçurum, araca erişimden ibarettir.”** Erişim ilk katmandır ve literatür onu aşmıştır. **İfade etme becerisi kendi başına ikinci düzey bir uçurumdur**: MedQA üzerinde doğruluk, istem gelişmişliğiyle **düşük okuryazarlıklı ifadede %82,4’ten uzman ifadesinde %83,4’e** yükselmiştir; bu, aynı erişime sahip iki öğrencinin aynı modelden farklı kalite aldığı anlamına gelir, çünkü biri nasıl soracağını bilmektedir. Bir istem yeniden yazma katmanı farkı daraltmıştır: uçurum yalnızca abonelikte değil, arayüzde ve kullanıcının akıcılığındadır.

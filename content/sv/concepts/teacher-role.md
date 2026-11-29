@@ -10,11 +10,15 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: "concepts/teacher-role"
-source_updated: "2026-11-25T07:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -114,6 +118,8 @@ Dessa roller kopplar lärararbetet till [[distributed-cognition]], [[situated-le
 
 - **AI-stödda beslut klustrar där beteendedata finns.** [[ai-supported-lecturer-decision-making-2026|Köroğlu m.fl. (2026)]] granskade 27 empiriska studier (2016-2025) och identifierade åtta typer av lärarbeslut, och fann att AI-stödet koncentrerades till beslut om undervisning, [[feedback]] och [[assessment]] medan beslut om läroplan, lärmiljö, emotioner, etik och administration sällan stöddes. Instrumentpaneler för [[learning-analytics]] var det vanligaste systemet och bearbetade text- och loggdata till beteendeindikatorer för prestation och engagemang; [[multimodal]] och interaktionsbaserade data, agentiska system samt kognitiva, metakognitiva, [[motivation|motivationella]] och affektiva utfall var alla relativt sällsynta i det granskade materialet. Den praktiska läsningen för lärare är att det beslutsrum ett AI-verktyg öppnar är begränsat av de data det visar, så verktygsval är också ett val av vilka undervisningsbeslut som får resurser.
 
+Ersättning avvisas av varje grupp som tillfrågas, och det som ses som delegerbart är snävt. Bland 20 deltagare hämtade från lärare, elever och utvecklare av undervisningen ramades tekniken in som stöd snarare än som substitution: den enda del av rollen som deltagarna skulle lämna ifrån sig är informationsförmedling, medan omdöme, diagnostik och ansvarsskyldighet beskrevs som växande snarare än krympande ([[krebs-educator-roles-higher-education-interviews-2026|Krebs m.fl., 2026]]). Spänningen i den redogörelsen är intern: samma deltagare beskrev rollen som växande och som svårare att avgränsa, vilket passar varken ersättningsberättelsen eller en enkel augmentationsberättelse.
+
 ## Hur lärare bör anpassa sin undervisning till AI
 
 Evidensen i kunskapsbasen pekar mot en uppsättning konkreta anpassningar:
@@ -186,6 +192,7 @@ Lärarrollen och [[learner-identity|elevidentitet]] är ömsesidiga sidor av sam
 Två färska prövningar sätter siffror på arbetsbelastningsargumentet och dess gränser. En klusterrandomiserad studie vid 68 engelska gymnasieskolor skar lektionsförberedelsetiden från 81,5 till 56,2 minuter i veckan, en besparing på 25,3 minuter, utan att någon förlust av lektionskvalitet kunde påvisas ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy m.fl., 2024]]). På ASSISTments såg lärare som fick LLM-sammanfattningar av uppdrag att fler elever startade och slutförde uppgifter, medan poängen på klassnivå inte förbättrades ([[lim-llm-summaries-teachers-rct-2026|Lim m.fl., 2026]]). Tid sparades och beteende förändrades; det uppmätta lärandet gjorde det inte.
 
 ## Konsekvenser för praktiken
+
 Evidensen stöder en specifik ordningsföljd för en lärare som antar AI, snarare än en lista över funktioner att lära sig.
 
 1. **Skriv aktiviteten innan du väljer verktyget.** Specificera målet, det elevförsök som kommer först och vad som räknas som evidens för förståelse. Verktyg som väljs först tenderar att skriva om aktiviteten kring sig själva.

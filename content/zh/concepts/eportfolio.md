@@ -1,7 +1,7 @@
 ---
 title: 电子档案袋
 created: "2026-08-20T09:00:00-04:00"
-updated: "2026-11-18T03:15:30-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -10,10 +10,14 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -50,7 +54,7 @@ connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-ep
 - **ChatGPT + 电子档案袋用于[[language-learning|语言学习]]。** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]] 将 ChatGPT 与电子档案袋评估（CEA 模型）结合用于 EFL 口语：MANOVA 显示口语表现有显著增益（F(1)=48.554, p<.001）且 [[feedback-literacy|反馈素养]]有显著增益（F(1)=16.135, p<.001），电子档案袋同时支持口语能力与有效运用反馈的[[metacognition|元认知]]能力。
 - **作为 AI 时代评估策略的档案袋。** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment (2026)]] 论证从一次性测试转向**以档案袋与能力本位方法的持续嵌入式评估**。[[pbl-structural-conditions-ai-2026|Rowe (2026)]] 把档案袋（连同口试与观察到的实践）命名为制品代理崩塌后"规模化评估"这一开放问题的部分答案。
 - **作为可评估学习痕迹的档案袋。** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]] 使用**个人学习档案袋**作为 LEARN 框架的机制——可评估的学习痕迹（档案袋、AI 使用披露），使 AI 依赖透明且可审计。
-- **面向混合学习者的共生档案袋。** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] 为后人类/混合学习者提出一种**共生档案袋**，由一条五标准评分标准评价（生成性对话、认识论审计、批判性反思等）——一个评价人类+AI 协作工作的显式模型。
+- **面向混合学习者的共生档案袋。** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] 为后人类/混合学习者提出一种**共生档案袋**，由一条五标准的[[rubrics|评分量规]]评价（生成性对话、认识论审计、批判性反思等）——一个评价人类+AI 协作工作的显式模型。
 
 ## 为什么电子档案袋对 AI 整合重要
 

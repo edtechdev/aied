@@ -1,7 +1,7 @@
 ---
 title: "Ganhos de aprendizagem"
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -11,10 +11,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -58,6 +62,8 @@ Achados-chave da base de conhecimento:
 
 Um tema central na pesquisa sobre ganhos de aprendizagem da base de conhecimento é que **a IA generativa pode inflar o desempenho aparente sem produzir ganhos de aprendizagem** — e que a escolha da medida de desfecho determina se isso fica visível. A [[generative-ai-reduced-study-time-math|pesquisa]] e os [[stromberg-generative-ai-learning-penalty-secondary-2026|dados de campo em larga escala]] mostram uma divergência aguda: o uso de IA melhora as notas em lições de casa assistidas por IA, ao mesmo tempo que *reduz* as notas em medidas supervisionadas, sem consulta e sem auxílio. A [[genai-performance-vs-learning|pesquisa desempenho-versus-aprendizagem]] e as [[young-people-learning-generative-ai-rapid-review-2026|revisões rápidas]] distinguem portanto o desempenho imediato com apoio de IA da aprendizagem duradoura, e tratam as medidas somativas sem auxílio (veja [[summative-assessment|avaliação somativa]]) como o sinal confiável de ganhos de aprendizagem genuínos.
 
+A linha de base também pode ser inflada. Em 39 questões de pré-teste de física, as respostas corretas subiram até 36% desde o outono de 2024 — cerca de 15% em média —, com quedas nas questões em que a ferramenta respondeu errado, de modo que uma comparação pré/pós pode registrar um ganho que a instrução nunca produziu ([[smith-online-pretests-generative-ai-physics-2026|Smith et al., 2026]]). O pré-teste que fixa o ponto de partida precisa das mesmas condições sem auxílio que o pós-teste.
+
 ## O que a pesquisa de eficácia mostra
 
 Ao longo dos [[rct|RCTs]], [[meta-analysis-systematic-review|metanálises]] e estudos de campo da base de conhecimento, emerge um quadro consistente de **eficácia de aprendizagem** (quais intervenções de IA realmente produzem ganhos de aprendizagem, e quão grandes):
@@ -99,6 +105,8 @@ O corpus da base de conhecimento — metanálises, RCTs, quase experimentos e es
 - **A IA pode prejudicar o [[teacher-role|ensino]] e o desempenho de alguns.** [[genai-can-harm-teaching-rct-2026|Um RCT de IA generativa voltada a professores]] concluiu que estudantes de professores abaixo da mediana perderam terreno (−0,129 DP).
 - **O abuso de dicas se correlaciona com menos aprendizagem.** A [[lak2026-hint-button-unproductive-use|pesquisa sobre botões de dica]] mostra que mais dicas, usadas de forma improdutiva, se correlacionam com menos aprendizagem.
 - **Os ganhos metanalíticos em programação são ilusórios.** A [[genai-meta-analysis-programming-learning|metanálise de IA generativa e programação]] conclui grandes ganhos de produtividade, mas nenhum ganho de aprendizagem significativo (g ≈ 0), separando eficiência de tarefa de aprendizagem duradoura.
+
+- **Um nulo preciso em um grande ensaio de CAL [[adaptive-learning|adaptativa]].** Em 8.647 estudantes de 105 escolas primárias rurais chinesas, um programa adaptativo movido por IA obteve -0,037 DP contra uma versão não adaptativa pareada, com o intervalo excluindo qualquer efeito acima de cerca de +0,01 DP. Contra nenhum CAL, a estimativa foi de -0,036 DP, e nenhum tercil de desempenho inicial mostrou efeito positivo; o CAL regular produziu sim um ganho modesto para estudantes do tercil intermediário ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
 
 **Efeitos condicionais e mistos (o contexto determina a direção):**
 - **O design é decisivo.** A mesma classe de ferramenta pode ser um forte ganho ou um dano líquido, dependendo da configuração ([[generative-ai-guardrails-harm-learning|Bastani, 2025]], [[stanford-evidence-base-ai-k12-2026|Walker (2026)]]).

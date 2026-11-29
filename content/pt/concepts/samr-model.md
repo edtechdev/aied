@@ -1,7 +1,7 @@
 ---
 title: Modelo SAMR
 created: "2026-09-10T09:50:00-04:00"
-updated: "2026-11-08T06:32:22-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 type: concept
 foundations: [educational-development, learning-design, teacher-ai-competency]
 technology: [ai-technologies, technology-acceptance-model]
@@ -10,10 +10,14 @@ audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/samr-model
-source_updated: "2026-11-02T09:55:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -50,7 +54,7 @@ O SAMR descreve a profundidade da transformação tecnológica das tarefas de ap
 
 O SAMR é frequentemente pareado com o [[icap-framework|framework ICAP]] porque os dois se alinham: os quatro cenários de cozinhar-para-aprender em [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall & Panadero (2026)]] mapeiam os modos de [[student-engagement|engajamento]] do ICAP nos níveis do SAMR — o ICAP *Passivo* com o SAMR *Substituição*, *Ativo* com *Aumento*, *Construtivo* com *Modificação* e *Interativo* com *Redefinição* — ilustrando uma progressão da delegação passiva à coconstrução interativa.
 
-## Evidência da base de conhecimento
+## Evidência da pesquisa
 
 - **A integração da IA no ensino superior é em grande parte incremental, e não transformadora.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al. (2026)]], em uma revisão sistemática PRISMA de 22 estudos de intervenção triados a partir de 959 registros, classificaram a integração da IA com o modelo SAMR e concluíram que a maioria dos estudos se agrupava no nível de **Substituição ou Aumento**, com menos em Modificação e apenas um se aproximando da Redefinição. A IA era tipicamente introduzida para melhorar a prática existente — dominada por [[automated-assessment|automação da avaliação]] e por apoio à [[personalized-learning|aprendizagem personalizada]] — em vez de para reconceitualizar currículos ou [[learning-gains|resultados de aprendizagem]].
 - **O SAMR é uma lente analítica comum para a mudança de [[curriculum-design|currículo]] movida pela GenAI.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani et al. (2026)]] mapeiam cinco deslocamentos curriculares (de estático a dinâmico, de transmissão a capacidade, de local a [[governance|institucional]]) em lentes estabelecidas, incluindo o SAMR e o alinhamento construtivo, usando o modelo para esclarecer os mecanismos [[pedagogy|pedagógicos]] pelos quais a GenAI ressignifica o currículo.
@@ -69,7 +73,7 @@ Três frameworks são frequentemente confundidos, mas respondem a perguntas dist
 - **[[tpack|TPACK]]** descreve o *conhecimento* de que um professor precisa para integrar a tecnologia de forma eficaz — a interação entre conhecimento tecnológico, pedagógico e de conteúdo, estendida na era da IA para TPACK de IA/TPACK de GenAI.
 - **O SAMR** classifica *quão profundamente* uma tecnologia transforma uma tarefa de aprendizagem, do aprimoramento à redefinição.
 
-O SAMR é melhor compreendido como uma lente de profundidade de integração usada no planejamento e na avaliação, complementando a teoria da adoção (que explica a aceitação) e o TPACK (que explica a capacidade docente). Na era da IA, ele é usado mais produtivamente para perguntar se a IA generativa está sendo aplicada para aprimorar tarefas existentes ou para viabilizar tarefas genuinamente novas — uma distinção que percorre toda a pesquisa de avaliação e de currículo da base de conhecimento.
+O SAMR é melhor compreendido como uma lente de profundidade de integração usada no planejamento e na avaliação, complementando a teoria da adoção (que explica a aceitação) e o TPACK (que explica a capacidade docente). Na era da IA, ele é usado mais produtivamente para perguntar se a IA generativa está sendo aplicada para aprimorar tarefas existentes ou para viabilizar tarefas genuinamente novas — uma distinção que percorre toda a pesquisa sobre avaliação e currículo.
 
 ## Implicações para a prática
 

@@ -1,6 +1,6 @@
 ---
 title: Ограничители (guardrails)
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:58:37-05:00"
 created: "2026-10-13T20:15:00-04:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 ### 1. Ограничители на уровне промптов (паттерн «подсказка, а не ответ»)
 
 Дизайн [[generative-ai-guardrails-harm-learning|Bastani]] GPT Tutor демонстрирует основополагающий паттерн: промпт предписывает модели **давать подсказки, а не ответы**, и насыщается **[[teacher-role|написанной преподавателем]] информацией, специфичной для конкретной задачи** (верное решение, типичные ошибки, указания по обратной связи), чтобы его подсказки были точными и проверяемыми. Смежное: [[socratic-method|сократический]] диалог и пошаговые требования [[scaffolding|скаффолдинг]] (опоры, постепенно снимаемой поддержки), которые заставляют учащегося формулировать мысль прежде, чем будет раскрыт вывод. Это стратегия [[prompt-engineering|промпт-инжиниринг]], которая сохраняет [[desirable-difficulties|продуктивную борьбу]].
+
+Пределы этого слоя архитектурные, а не промптовые: репетитор, работающий через промпт, остаётся реактивным, не удерживает никакого состояния о знаниях и целях учащегося и привязан к одной задаче, а не к учебному плану. Ограничители смягчают вред неструктурированного использования, но статья оценивает их измеренные эффекты на обучение как близкие к нулю и помещает выигрыш вместо этого в спроектированную среду ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]).
 
 ### 2. Заземление знаний (RAG)
 

@@ -1,7 +1,7 @@
 ---
 title: 医学与卫生专业教育
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-18T03:31:20-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,10 +11,14 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-11-16T09:58:00-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -78,9 +82,15 @@ AI 在医学与卫生专业教育中，是 AI 教育研究中日益增长的一�
 
 一项对医学教育中 GenAI 的 153 份报告的范围综述，绘制了应用图景——[[simulation|模拟]] 与临床技能最大（47 份报告），领先于评估生成与反馈（22）与案例式学习及临床推理（21）——然而只有 13 份报告带有随访或保持信号，也未发现任何患者层面的结果（[[genai-medical-education-transformation-review-2026|Zhao 等人（2026）]]）。
 
+- **采用程度更多跟随收入水平，而非工具可得性。** [[ma-ai-medical-education-lmic-2026|Ma 等（2026）]]筛选了 8,136 条记录，最终纳入 33 项关于中低收入国家医学教育中 AI 应用的研究，覆盖 2015 年 3 月至 2025 年 3 月。纳入研究中只有四项来自低收入国家，而中低收入国家与中高收入国家分别为十五项与十四项，其中以中国与印度为主。应用形式随资源而变：低收入环境使用 Snapchat AI 这类易得的对话工具完成作业与备考，中等收入环境使用通用[[generative-ai|生成式人工智能]]进行案例情境分析与题目生成，资源更高的环境则使用专门系统。
+
 - **AI 驱动的 PBL 与 CBL：六项随机试验，其中两项为 CBL。** [[wei-ai-pbl-cbl-medical-dental-meta-analysis-2025|Wei 等人（2025）]] 汇总了四项试验的知识结果（46%，95% CI 0.18 至 0.73）、三项试验的满意度（0.7，95% CI 0.47 至 0.92），而临床推理因测量工具不同而无法合并。只有两项试验检验了案例式学习，且该综述未分别分析这些形式，因此结果支持 AI 支持的问题式设计，却未能识别哪些案例特征起作用。
 
+- **卫生专业的创造力文献大多不是实验研究。** 一项 PRISMA-ScR 范围综述专门考察医学与卫生研究与教育中 LLM 在创造力与知识生成上的应用，于 2025 年 5 月 7 日检索 PubMed、Google Scholar 与 Dimensions，共编入 **99** 条记录（[[koirala-llm-creativity-knowledge-scoping-2026|Koirala 等（2026）]]）。其设计构成为 38 篇综述、20 项调查、18 篇概念论文、16 项实验研究与 7 篇理论论文，因此 99 条中有 63 条属非实验研究；纳入标准要求具备医学或卫生应用，这使它成为一幅学科层面的地图，而非通识教育的地图。
+
 ### 为什么它重要
+
+- **护理就绪度不是护理结果。** 在该综述的“创造力在教育中”主题（**23** 条记录）内，最清晰的内部区分是 AI 系统能产出什么与学习者随后能在无辅助时做什么。作者特别指出的[[nursing-education|护理]]条目测量的是构念之间的关联，例如 AI 能力自我效能、态度与创新心态，并不评估使用 LLM 的效果（[[koirala-llm-creativity-knowledge-scoping-2026|Koirala 等（2026）]]）。与该学科自身的证据缺口并读，实用的检验不变：辅助下的表现必须先经受住一项无辅助任务，才算得上学习。
 
 HPE 是一个高风险、以能力为基础的领域，AI 的好处（可扩展练习、自适应反馈、模拟）必须与风险（[[cognitive-offloading|过度依赖]]、临床动手技能的侵蚀、伦理与安全问题）相权衡。一般概念——[[teacher-role|教师角色]]、[[assessment|评估]]、[[feedback|反馈]]、[[equity-in-ai-education|公平]] 与 [[ethics|伦理]]——在卫生专业中以特别的强度适用，因为那里的错误后果直接抵达患者。
 

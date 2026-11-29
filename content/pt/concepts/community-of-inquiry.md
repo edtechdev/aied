@@ -1,7 +1,7 @@
 ---
 title: "Comunidade de investigação"
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-11-08T11:35:57-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-11-07T14:45:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -52,7 +56,7 @@ A CoI está fundamentada nas tradições pragmáticas [[constructivist|construti
 
 ## A CoI como framework para o ensino on-line
 
-A CoI se originou no, e permanece mais fortemente associada ao, [[online-teaching-and-learning|ensino e aprendizagem on-line]]. Ela oferece um vocabulário para diagnosticar *por que* um curso on-line funciona ou falha: o baixo [[student-engagement|engajamento]] e o isolamento em cursos assíncronos costumam ser falhas das presenças social e docente, enquanto a discussão superficial muitas vezes reflete uma presença cognitiva fraca. Isso torna a CoI uma lente prática de desenho para as próprias condições que o meio on-line cria — a remoção da co-presença física, a necessidade de construção deliberada de comunidade e a estruturação da discussão que substitui o contato face a face. Na era da [[generative-ai|IA generativa]], a CoI é também onde os professores on-line confrontam as novas perguntas mais difíceis: quem está "presente" quando agentes de [[llm|LLM]] publicam, moderam ou respondem, e como manter as três presenças significativas quando o discurso gerado por máquina pode mimetizá-las. A página de ensino on-line da base de conhecimento trata, portanto, a Comunidade de investigação como o framework central para a vertente de presença social e construção de comunidade de sua prática recomendada.
+A CoI se originou no, e permanece mais fortemente associada ao, [[online-teaching-and-learning|ensino e aprendizagem on-line]]. Ela oferece um vocabulário para diagnosticar *por que* um curso on-line funciona ou falha: o baixo [[student-engagement|engajamento]] e o isolamento em cursos assíncronos costumam ser falhas das presenças social e docente, enquanto a discussão superficial muitas vezes reflete uma presença cognitiva fraca. Isso torna a CoI uma lente prática de desenho para as próprias condições que o meio on-line cria — a remoção da co-presença física, a necessidade de construção deliberada de comunidade e a estruturação da discussão que substitui o contato face a face. Na era da [[generative-ai|IA generativa]], a CoI é também onde os professores on-line confrontam as novas perguntas mais difíceis: quem está "presente" quando agentes de [[llm|LLM]] publicam, moderam ou respondem, e como manter as três presenças significativas quando o discurso gerado por máquina pode mimetizá-las. A Comunidade de investigação é, portanto, o framework central para a vertente de presença social e construção de comunidade de sua prática recomendada.
 
 ## A CoI sob pressão da IA generativa
 
@@ -74,7 +78,7 @@ Os próprios autores do framework fornecem uma taxonomia de papéis para essa co
 ## Implicações práticas
 
 - A relação entre o envolvimento da IA generativa e a qualidade da investigação é **condicionada pela responsabilidade humana**, não linear: uma presença forte pode ocorrer com alto ou baixo envolvimento da IA generativa quando a responsabilidade é forte, e uma presença fraca com qualquer um dos dois quando a responsabilidade é fraca.
-- A [[assessment|avaliação]] da investigação deveria se deslocar de resultados finais polidos para **evidências sensíveis ao processo** — rastros de [[prompt-engineering|prompts]] e revisões, práticas de divulgação e atribuição, movimentos de verificação e registros de interação. Isso se alinha ao movimento mais amplo da base de conhecimento rumo a uma avaliação [[authentic-assessment|autêntica]] e [[process-oriented-assessment|reveladora de processo]] e ao afastamento de respostas baseadas em detecção.
+- A [[assessment|avaliação]] da investigação deveria se deslocar de resultados finais polidos para **evidências sensíveis ao processo** — rastros de [[prompt-engineering|prompts]] e revisões, práticas de divulgação e atribuição, movimentos de verificação e registros de interação. Isso se alinha ao movimento mais amplo rumo a uma avaliação [[authentic-assessment|autêntica]] e [[process-oriented-assessment|reveladora de processo]] e ao afastamento de respostas baseadas em detecção.
 - Pedagogicamente, os estudantes muitas vezes precisam de treinamento explícito (por exemplo, prática [[simulation|baseada em simulação]] com papéis roteirizados e pontos de decisão com IA generativa) para sustentar uma investigação autêntica sob condições de IA generativa — e os professores deveriam modelar como interrogar resultados gerados, o que depende de construir [[ai-literacy|letramento em IA]], [[critical-thinking|avaliação crítica]] e [[trust-calibration|confiança]] calibrada.
 
 ## Ideias equivocadas comuns

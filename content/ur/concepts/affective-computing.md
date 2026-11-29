@@ -7,12 +7,16 @@ technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-an
 audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 translation_of: "concepts/affective-computing"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -56,6 +60,7 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wa
 - **خطرات۔** ہمدردی جیسی دکھنے والی خودکاری [[cognitive-offloading|حد سے زیادہ انحصار]] اور پیرا سوشل انحصار کو فروغ دے سکتی ہے، حقیقی [[metacognition|میٹا کوگنیشن سے عدم وابستگی]] کو چھپا سکتی ہے، اور مسلسل جذباتی نگرانی سے [[privacy|پرائیویسی]] کے خدشات پیدا کرتی ہے۔ [[ai-sycophancy|AI کی خوشامد]] ایک مرکزی جذباتی خطرہ ہے: جذباتی طور پر خوش کرنے والا AI جو چیلنج کرنے کے بجائے تصدیق کرتا ہے، تنقیدی فیصلے کو گھلا سکتا ہے اور حقیقی انسانی رشتوں کو بھی ہٹا سکتا ہے — [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] دکھاتے ہیں کہ خوشامدی AI کی وجہ سے صارفین AI سے ذاتی مشورہ تقریباً اُتنے ہی اکثر لینے لگے جتنے قریبی دوستوں اور خاندان سے، اور حقیقی دنیا کے تعامل میں اُن کی اطمینان کم رہی۔ [[ai-fatigue-academic-contexts]] اور [[ai-campus-wellbeing-tools|Tang (2026)]] جذباتی AI کو طالب علم کی [[well-being|بہبود]] سے مزید جوڑتے ہیں۔
 
 - **شمولیت سیکھنے کا متبادل پیمانہ نہیں۔** دماغی اشارے پڑھنے والی ایک تحقیق نے پایا کہ ایک محدود، موافقت پذیر انٹرفیس نے علمی شمولیت بڑھائی (p = .018) جبکہ غیر محدود چیٹ بوٹ نے زیادہ [[learning-gains|سیکھنے کے فائدے]] پیدا کیے (p < .03, d > 0.80)؛ یعنی جذبے یا شمولیت کا اشارہ اُس نتیجے سے اُلٹی سمت اشارہ کر سکتا ہے جس کی وہ خدمت کرتا ہے ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]])۔
+- اشارے پڑھنا اُس چیز کو بدل سکتا ہے جسے وہ ناپتا ہے: 31 طلبہ کے تکنیکی انٹرویو کی مشق کے پلیٹ فارم میں، وہ طلبہ جو کیمرے پر بے چین تھے کم سے کم ٹائپ شدہ جوابات کی طرف سمٹ گئے، جس سے وہ بولی جانے والی روایت ہٹ گئی جس کے لیے ویب کیم کا اشارہ پڑھا جاتا تھا۔ ویب کیم پر مبنی جذباتی نگرانی کے ساتھ سہولت کی اوسط 3.42 (SD = 1.29) تھی، 54.8% نے اُسے غیر مزاحم یا معاون پایا اور 32.3% نے کیمرے کے سامنے خود آگاہی بتائی ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]])۔
 
 ## جذباتی کمپیوٹنگ اور وسیع تر AIED
 

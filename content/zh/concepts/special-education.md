@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 特殊教育
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T03:14:54-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,10 +10,14 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -52,6 +56,8 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 
 **AI 在阅读障碍的检测、支持与个性化学习上的跨领域应用。** 一项 2026 年的跨学科 [[meta-analysis-systematic-review|系统综述]]（Dabaghi, D'Urso & Sciarrone，PRISMA 指引，2018–2024，n=72）描绘了 AI 如何在教育中支持阅读障碍学生，发现 AI 被用于检测、辅助性支持与个性化学习——但这些线索平行演化而非整合，更多由技术机会而非整合的教育理论驱动。基于机器学习的帮助教育工具分为五个领域（具体应用、参与、个性化、推荐、通用支持），却强调技术性能与分类准确率，而忽视生态效度与实际课堂部署。检测研究（EEG、眼动、ML 模型）优先早期干预并显示出诊断前景，但常需专门设备与受控环境，限制了典型学校情境下的可扩展性与无障碍性。公开挑战包括有限的实验验证、可扩展性、敏感学生数据的 [[ethics|伦理]]/隐私关切、有限的教师支持与培训，以及语言/文化障碍（多数研究面向英语人群）。
 
+**该领域六十年的图谱。** 一项对 1964 至 2024 年间 977 篇被 Scopus 收录的文献所做的文献计量分析发现，产出在 2010 年后急剧加速，集中于美国（12.4%）与中国（9.0%），且技术导向的聚类比教学法导向的聚类更为密集（[[nzeyimana-ai-special-education-bibliometric-2026|Nzeyimana 与 Hussein，2026]]）。
+
 **学习障碍学生（SWLD）的认知卸载。** [[seung-basham-cognitive-offloading-swld-2026|Seung & Basham (2026)]] 是 *Learning Disability Quarterly* 一期"AI 与 LD 学生"专辑中的概念性综述，透过 [[cognitive-offloading|认知外包]] 透镜重构了生成式 [[generative-ai|AI]] 在 SWLD 中的使用。他们论证，生成式 AI 可以是一种**补偿性辅助或一条捷径**，取决于卸载决策如何与 SWLD 的认知与 [[motivation|动机]]画像（执行功能与工作记忆的挑战、升高的认知负荷、回避努力的表现目标、较低的学业自我效能感、以及对生成式 AI 的膨胀期望）及教学设计互动。对阅读与写作，生成式 AI 可以支架式地打开通道（文本分级、摘要、[[multimodal|多模态人工智能]] 输出、规划、起草、修改反馈），同时保全更高阶的 [[student-engagement|参与]]——但过度卸载有绕过理解、规划与监控过程的风险，而这对这些学习者本就脆弱，会助长"[[metacognition|元认知]]懒惰"并跨领域加重读写困难。该论文把**教学 [[guardrails|护栏]]** 定位为关键的调节因素，并建议 [[teacher-role|教授]]策略性卸载、构建 [[ai-literacy|AI 素养]] 以校准工具信任、编排掌控体验以建立 [[self-efficacy|自我效能]]、以及使任务与评估对齐于优先技能发展而非替代的 IEP 目标。这把特殊教育的证据扩展到卸载的公平维度：同一把降低准入门槛的工具，若无护栏，会替代 SWLD 最需要的练习。
 **AI 生成的干预内容需要预生成控制，而不只是审查。** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] 发现，从业者对共同设计的 Social Story 工具给出很高的可用性评价（SUS 86.8），却指出其图像泛西式、其行为追踪器与目标挂钩的临床判断不匹配——这些是他们本会在生成前就设下的约束。
 
@@ -66,6 +72,8 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 - **用 AI 缩小（而非扩大）表现差距。** [[adhd-video-segmentation-computing-education|AI 分段视频]]消除了 ADHD 表现差距——在证据显示其拉平结果之处部署自适应 AI，而非在它仅仅自动化之处。
 - **以残障主导的具身设计为中心。** [[embodied-string-learning-blindness-low-vision-musicians|盲人/低视力音乐家]]研究表明，非视觉的、残障主导的策略胜过默认的视觉界面——以残障学习者的专长构建并调整 AI。
 - **防范认识论边缘化。** [[genai-minoritized-knowledges-disability|批判性视角]]警告，以西方为中心的训练数据可能边缘化以残障为中心的知识——在 [[equity-in-ai-education|公平性]] 之外并行审计 AI 内容与工具的认识论正义。
+
+[[randolph-ai-special-education-replication-2026|Randolph 等（2026）]]重复了那项关于 IEP 目标的 AI 研究，发现平均优势在被试内模型中不再成立，且 ChatGPT 与人类评分之间一致性很差，这提醒人们不要把由 AI 起草的目标当作等同于人类撰写的目标。
 
 ## 常见误解
 

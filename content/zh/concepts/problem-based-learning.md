@@ -1,7 +1,7 @@
 ---
 title: 问题导向学习
 created: "2026-08-20T06:55:00-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, collaborative-learning, scaffolding]
@@ -10,10 +10,14 @@ discipline: [medical education, engineering education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/problem-based-learning
-source_updated: "2026-11-14T12:19:30-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -66,6 +70,8 @@ PBL 起源于医学教育（McMaster University，20 世纪 60 年代），此�
 - **分阶段撤除工具，把最终选择变成一个判断任务。** 在 [[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez 等（2026）]] 的研究中，105 名二年级工程专业学生借助 GenAI 探索问题并构建原型，随后在工具被刻意限制、评价标准事先设定的条件下选定一个方案。作者把这番限制——而非工具——归功于批判性评价的发生。
 
 - **AI 可以承担导师的知识传授，但承担不了小组学习的社会调节。** 在一项为期四周的药理学准实验中，[[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty 与 Rao（2026）]]发现，AI 中介的 PBL 与引导者主导的学业增益相当（组间 p = 0.474），而引导者主导的小组在小组动力（26.51 对 24.74，p = 0.035）和批判性思维（14.75 对 13.09，p < 0.001）上保留了优势。
+
+考试成绩证据如今与那些设计论证并列，而其设计本身无法分离出 AI。在一项 121 名四年级急诊医学学生的自身对照研究中，两个教学阶段的期末考试成绩为：ChatGPT 辅助的 PBL 期间 68.97，此前为 60.23，平均差 8.74（95% CI 7.16–10.31），通过率从 55.4% 升至 78.5%（[[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng 等，2026]]）。作者明确指出，PBL 与 ChatGPT 是一同引入的，顺序固定，且主题不同，因此增益归属于整个条件，而非模型。
 
 ## PBL 与相关教学法的关系
 

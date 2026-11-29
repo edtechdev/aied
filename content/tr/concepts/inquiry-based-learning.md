@@ -8,10 +8,14 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -22,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [problem-based-learning, project-based-learning, active-learning, critical-thinking, metacognition, self-regulated-learning, scaffolding, cognitive-offloading, generative-ai, llm, stem-education, collaborative-learning, higher-ed, k-12, productive-failure]
 connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-problem-posing-primary-2026, luo-ibl-patterns-llm-bloom-2026, mujib-ai-ibl-creative-math-2026, zhao-genai-higher-order-thinking-meta-2026, niri-steam-ai-literacy-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, lukesova-clue-before-correction-2026, ai-supported-inquiry-photosynthesis-respiration-2026, ai-information-extraction-undergraduate-thesis-2026, ai-assisted-inquiry-ssi-climate, geoscience-field-learning-genai-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026, yahya-generative-ai-inquiry-based-learning-review-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 
 ---
 
@@ -63,7 +67,7 @@ Sorgu temelli öğrenme, öğrenci güdümlü sorular ve sorgulama sürecinin ke
 
 SÖ’nün soru odaklı, sürece odaklı yapısı, verimli YZ kullanımının doğal yuvasıdır: öğrenciler YZ ile *birlikte* öğrenir, ikame olarak *ondan* değil. Bilgi tabanının kanıtları çekirdek bir gerginlikte birleşir — YZ bilgi erişiminin ve soru formülasyonunun sürtünmesini azaltabilir ([[cognitive-offloading|bilişsel yükü]] düşürerek daha derin [[reflection|yansıtma]]yı mümkün kılarak), ancak tasarım iskelelemesi olmadan aşırı güvenme ve üst düzey bilişi atlama riski taşır. YZ’nin sorgulamayı derinleştirip yerine geçmediğini belirleyen kaldıraçlar, kolaylaştırıcının rolü, iskelelerin tasarımı ve değerlendirme becerilerinin açık öğretimidir.
 
-Bir çalışma, kolaylaştırıcının yanına bir araç eklemek yerine kolaylaştırıcının yerini alır. Dört haftalık bir farmakoloji dersinde 136 ikinci sınıf tıp öğrencisi, kolaylaştırıcı öncülüğündeki ve YZ öncülüğündeki probleme dayalı öğrenme arasında bölündü. Her iki kol da ön/son çoktan seçmeli testlerde anlamlı kazanım sağladı ve gruplar arası fark anlamlı değildi (p = 0,474); ancak kolaylaştırıcı öncülüğündeki gruplar eleştirel düşünmede (14,75’e karşı 13,09, p < 0,001) ve [[group-work|grup değerlendirmesi]] rubriğinde (26,51’e karşı 24,74, p = 0,035) daha yüksek puan aldı ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty ve Rao, 2026]]). Sorgu çıktıları türe göre ayrıldı: içerik bilgisi ikameyi atlattı, muhakeme süreci atlatamadı; kolaylaştırıcının kaldıraç olduğunu söylemek tam olarak bunu anlatır.
+Bir çalışma, kolaylaştırıcının yanına bir araç eklemek yerine kolaylaştırıcının yerini alır. Dört haftalık bir farmakoloji dersinde 136 ikinci sınıf tıp öğrencisi, kolaylaştırıcı öncülüğündeki ve YZ öncülüğündeki probleme dayalı öğrenme arasında bölündü. Her iki kol da ön/son çoktan seçmeli testlerde anlamlı kazanım sağladı ve gruplar arası fark anlamlı değildi (p = 0,474); ancak kolaylaştırıcı öncülüğündeki gruplar eleştirel düşünmede (14,75’e karşı 13,09, p < 0,001) ve [[group-work|grup değerlendirmesi]] [[rubrics|rubriğinde]] (26,51’e karşı 24,74, p = 0,035) daha yüksek puan aldı ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty ve Rao, 2026]]). Sorgu çıktıları türe göre ayrıldı: içerik bilgisi ikameyi atlattı, muhakeme süreci atlatamadı; kolaylaştırıcının kaldıraç olduğunu söylemek tam olarak bunu anlatır.
 
 ### Verimli başarısızlık ve sorgulama
 

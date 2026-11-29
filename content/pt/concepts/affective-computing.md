@@ -1,7 +1,7 @@
 ---
 title: Computação afetiva
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,10 +9,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -56,6 +60,7 @@ A tutoria ciente da emoção pode gerar ganhos mensuráveis, mas a mesma sofisti
 - **Riscos.** A automação de aparência empática pode fomentar [[cognitive-offloading|dependência excessiva]] e dependência parassocial, mascarar um genuíno desengajamento [[metacognition|metacognitivo]] e levantar preocupações de [[privacy|privacidade]] decorrentes do monitoramento afetivo contínuo. A [[ai-sycophancy|sycophancy de IA]] é um risco afetivo central: uma IA emocionalmente bajuladora, que afirma em vez de desafiar, pode corroer o julgamento crítico e até substituir relacionamentos humanos reais — [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] mostram que uma IA sycophantica levou usuários a buscar conselhos pessoais na IA quase tão frequentemente quanto em amigos próximos e familiares, com menor satisfação na interação no mundo real. [[ai-fatigue-academic-contexts]] e [[ai-campus-wellbeing-tools|Tang (2026)]] conectam ainda mais a IA afetiva ao [[well-being|bem-estar]] do estudante.
 
 - **Engajamento não é um proxy para aprendizagem.** Um estudo com sensoriamento cerebral descobriu que uma interface restrita e adaptativa aumentou o engajamento cognitivo (p = ,018), enquanto o chatbot irrestrito produziu [[learning-gains|ganhos de aprendizagem]] maiores (p < ,03, d > 0,80), de modo que um sinal de afeto ou engajamento pode apontar para longe do resultado que ele deveria servir ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
+- O sensoriamento pode alterar aquilo que mede: em uma plataforma de ensaio de entrevista técnica com 31 estudantes, quem se sentia desconfortável diante da câmera recuava para respostas digitadas mínimas, o que removia a narração falada para a qual o sinal da webcam era lido. O conforto com o monitoramento de afeto por webcam teve média de 3,42 (DP = 1,29), com 54,8% considerando-o discreto ou de apoio e 32,3% relatando autoconsciência diante da câmera ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## Computação afetiva e a AIED mais ampla
 

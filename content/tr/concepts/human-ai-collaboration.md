@@ -1,17 +1,21 @@
 ---
 title: İnsan–YZ İşbirliği
 created: "2026-10-14T07:52:47-04:00"
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -104,6 +108,8 @@ Bu durum insan–YZ işbirliğini teknik bir kavram kadar *pedagojik* bir kavram
 - **Bir yapıta sahip olmak, onu yazarlamakla aynı şey değildir.** [[hong-authorship-legitimation-deficit-human-ai-co-creation-2026|Hong ve ark. (2026)]] bir *yazarlık meşrulaştırma açığı* adlandırır: bir kişi bir çıktıyı kendisinin olarak deneyimleyebilir ama yazar rolünü gerekçelendiremeyebilir; çünkü psikolojik sahiplik, [[agency|etkenlik]] duygusu ve çalışmayı yayımlama hesap verebilirliği hizalanması gerekmeyen ayrı yollardır. Yazarlığın emek bağıntısı katkıları rol rol sınıflandırır, böylece tek bir kayıt aynı anda editoryal bir iddiayı destekleyip tek yaratıcı iddiasında başarısız olabilir. Açıklama veri ve sınanmış model içermeyen kavramsal bir analizdir; dolayısıyla açık, öngörüleri sınanmamış önerilmiş bir yapıdır.
 
 - **Yönlendirmek, söylemek değil, bir ajanı yargılamak için kendi ölçütünü gerektirir.** Öğretmen kolaylaştırmasını yansıtmayı amaçlayan bir tasarım vakası, küratörlü bir tabana sınırlandırılmış bir bilgi ajanının doğruluk üzerinden değerlendirilebildiğini, öğrencileri kendi yanıtlarına yönlendirmesi beklenen bir ajanın ise değerlendirilemediğini buldu ([[humburg-scistory-ai-supported-inquiry-science-learning-games-2025|Humburg ve ark., 2025]]).
+
+İşbirliğinin birimi de ikili yerine üçlü olarak tanımlanıyor. Bu anlatıda sistem diyalojik olarak yanıt veren içerik sunarken epistemik sorumluluk insanda kalır ve bunu taşıyan yetkinlik, katkısı kendisinin de değerlendirilmesi gereken üçüncü bir öğeye ilişkin üretken–değerlendirici muhakemedir ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Burada adlandırılan başarısızlık kipi karşılıklı devretmedir: görev hem sistem tarafından tasarlanır hem de onun tarafından tamamlanır ve kişiye yalnızca sonucu okumak kalır.
 
 - **Ortaklık yalnızca öğrenci öğrenmesine değil araştırma sürecinin kendisine de uzanır** — [[potter-participatory-design-writing-analytics-2026|Potter ve ark. (2026)]], güvenli bir RAG platformunda GPT-4o'ya kodlar ve ön temalar yazdırırken üç çekirdek araştırmacı ve iki dış doğrulayıcı yorumlayıcı otoriteyi korumuş ve dört nihai temada birleşmiştir. Hibrit iş akışı araştırmacı emeğini ortadan kaldırmak yerine yeniden dağıtmıştır.
 

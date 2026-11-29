@@ -1,7 +1,7 @@
 ---
 title: Проєктування навчання
 created: "2026-10-13T21:55:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T14:08:50-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -14,6 +14,10 @@ connected_videos: [ai-adapted-learning-designer]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: revision
     date: "2026-09-22"
@@ -31,7 +35,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 connected_concepts: [interpreting-and-applying-aied-research, pedagogical-partnerships, online-teaching-and-learning, curriculum-design, scaffolding, educational-development, teacher-role, ai-literacy, generative-ai, intelligent-tutoring, personalized-learning, adaptive-learning, formative-assessment, higher-ed, k-12, agentic-ai, inclusive-learning, universal-design-for-learning, learning-theories, learning-sciences, learning-gains, behaviorism, educational-technology-developers, pedagogy, stakeholders]
@@ -97,6 +101,8 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-lea
 Проєктування навчання — це важіль, що вирішує, чи ШІ дає [[learning-gains|навчальні здобутки]], чи лише роздуту ШІ результативність. Докази на цьому послідовні: **той самий інструмент ШІ дає великі здобутки або чисту шкоду залежно від того, як навколо нього спроєктовано навчальний досвід.** [[instructional-guidance-genai-learning|Hou et al.]] показали, що п’ятикрокова рамка складання підказок, заґрунтована на теорії навчання, значно покращила когнітивні результати вищого порядку, тоді як сам доступ до ШІ — ні; рамки [[genai-mindtool-generative-learning|інструмента розуму]] та [[airis-cognitively-activated-ai-physics-2026|AIRIS]] зберігають когнітивну роботу здобувача, щоб тривалими були здобутки, а не ефективність завдання. Проєктувальні рішення, що захищають [[learning-gains|навчальні здобутки]] — скаффолдинг, який вимагає спроби студента, [[formative-assessment|формувальне оцінювання]] з вимірами результату без допомоги та педагогічна структура, що залишає агентність за здобувачем, — віддзеркалюють висновок галузі (див. [[learning-gains|навчальні здобутки]]), що ШІ є сильним здобутком, коли він тренує, і шкодою, коли відповідає. Натомість погано спроєктовані уроки з інтеграцією ШІ потрапляють у [[cognitive-offloading|розрив результативність–навчання]], де уявний успіх маскує відсутність навчання.
 
 Те, де стоїть приклад щодо спроби студента, — один із цих виборів: [[worked-examples|розібрані приклади]], розміщені перед спробою, дають структуру, тоді як ті самі приклади, подані як постійно доступний ключ відповідей, забирають саме ту практику, яку мали підготувати.
+
+Те, як часто важіль проєктування справді використовують, вимірюване: систематичний огляд 71 емпіричного дослідження освітніх чат-ботів із 2019 по 2023 рік виявив, що 82 % із них розгорнуто, не заземливши проєкт у формальній освітній чи навчальній теорії. Це робить незаземлене проєктування властивістю розгорнутого поля, а не окремих продуктів, і саме це є аргументом кодувати педагогіку в робочому процесі, а не залишати її на розсуд моделі ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Практичні настанови для проєктувальників і розробників
 

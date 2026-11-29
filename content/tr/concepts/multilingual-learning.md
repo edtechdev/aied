@@ -2,17 +2,21 @@
 connected_resources: [mglearn]
 title: Çok Dilli Öğrenme
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -54,6 +58,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 ## Eşitlik ve pedagoji
 
 Çok dilli YZ, [[culturally-relevant-pedagogy|kültürel olarak ilgili pedagojiyi]] yansıtacak şekilde çevirinin ötesine geçmelidir — dilsel ve bağlamsal olarak uygun içerik üretmelidir. [[llm-cultural-relevance-k12|K-12’de YZ kültürel ilgisi]] ve [[scaffolding-critical-engagement-genai-minority-students|azınlık öğrenciler arasında Üretken YZ ile eleştirel etkileşim]] çalışmaları, dilsel ve kültürel uyumun öğrencilerin gerçekten yarar görüp görmediğini şekillendirdiğini gösterir. Ele alınmadığında, YZ’deki tek dilli önyargı [[digital-divide|dijital uçurum]] derinleştirir ve [[equity-in-ai-education|Küresel Güney genelinde Eşitliği]] [[global-south|Küresel Güney genelinde]] zarara uğratır.
+
+28 Avustralya üniversitesinin eğitimle ilgili YZ ilkelerine ilişkin bir inceleme, 28’inin hiçbirinin ana dili İngilizce olmayan öğrencileri ele almadığını buldu. Dile yapılan tek atıflar, Edith Cowan’da izin verilen bir kullanım ve Bond’da YZ çevirisine getirilen bir yasaktı; bu da soruyu kurumsal ilkeye değil tek tek derslere bırakıyor ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
 Diller arası geçiş (translanguaging), üretken [[conversational-ai|sohbet robotlarının]] eklediği ve önceki dil araçlarının sahip olmadığı bir olanaktır. 24 çalışma üzerine bir [[meta-analysis-systematic-review|sistematik derlemede]] öğrenenler, hedef dile köprü olarak kendi dillerinde bağlamsallaştırılmış ifadeler ve açıklamalar istedi; derleyiciler bu kullanımı yeniden paketlenmiş değil yeni bir alt olanak olarak sınıflandırır ([[genai-chatbots-language-learning-affordances-review-2026|Lopez ve Arabadzhy (2026)]]).
 

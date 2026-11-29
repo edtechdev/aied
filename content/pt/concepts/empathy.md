@@ -1,7 +1,7 @@
 ---
 title: Empatia
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:51:48-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -10,11 +10,15 @@ ethics: [pedagogical-safety, privacy]
 audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_of: concepts/empathy
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -47,6 +51,8 @@ A IA entra em três pontos distintos, e confundi-los é a principal fonte de con
 3. **A IA como ator empático.** [[conversational-ai|Chatbots]] que fazem o papel de pacientes, treinadores ou companheiros e são desenhados para parecer compreensivos, o que levanta a questão de se a empatia é real, encenada ou um substituto do contato humano.
 
 As duas primeiras dizem respeito aos aprendizes; a terceira, aos sistemas. Uma página que as mistura produz afirmações como "a IA melhora a empatia" que significam três coisas diferentes.
+
+A [[deskilling|perda de habilidades]] também alcança o domínio afetivo, quando a própria empatia é delegada a uma máquina.
 
 ## A empatia pode ser ensinada?
 

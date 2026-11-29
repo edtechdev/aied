@@ -1,17 +1,21 @@
 ---
 title: 人机协作
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -110,6 +114,8 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai
 - **伙伴关系也延伸到研究过程本身，而不只是学生学习**——[[potter-participatory-design-writing-analytics-2026|Potter 等（2026）]]让 GPT-4o 在一个安全的 RAG 平台中起草编码与初步主题，同时由三位核心研究者与两位外部验证者保留解释权威，最终整合出四个主题。这种混合工作流重新分配了研究者的劳动，而不是取消它。
 
 - **角色轮换是一项独立于人工智能的协作杠杆。** [[zhu-ai-pair-programming-secondary-2026|Zhu 等（2026）]] 发现，在结对编程中轮换“驾驶者—导航者”角色会降低认知负荷与编程焦虑，无论是否有人工智能支持，因此部分收益归于人的配对本身而非工具。
+
+- **协作单位也可以被描述为三元组，而非二元组。** 在这一叙述中，系统提供对话式响应的内容，而认识责任仍留在人一方，承载它的能力是针对第三个要素的生成—评价式推理，而这个要素的贡献本身也必须被评价（[[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]）。其中指出的失效模式是互惠式委托：任务既由系统设计、也由系统完成，人只剩下阅读结果。
 
 - **胜任力是可问责的委托。** [[li-human-ai-professional-competence-2026|Li 与 Torrisi-Steele（2026）]] 提出“人—AI 专业胜任力”，并在 560 名学习者与 240 名教师中发现，单纯的认知委托不能预测它（β = −.041，p = .242），而认知所有与经验判断可以；教师同样把可委托的执行与不可委托的核验、判断区分开来。
 

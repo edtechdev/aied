@@ -1,7 +1,7 @@
 ---
 title: 教师 AI 素养
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -157,6 +161,8 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 一项心理测量研究开发了教师 AI 素养量表（TAILS），以在 [[teacher-education|语言教师教育]] 中测量 AI 素养，把 ED-AI 框架的六个维度操作化。该工具填补了一个空白：既有评估是为学生或一般使用者写的，而不是为教师。
 
 此后，工具格局本身也已被综述。[[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal、Mohd Matore 与 Maat（2026）关于教师 AI 素养测量工具的系统综述]] 比较了现有量表实际测量什么、在何处分歧，这是采用任何一份量表之前首先要读的东西。
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu、Yi 与 Wang（2026）]]开发的 GAIRS-T 覆盖了这些工具遗漏的内容：人机任务分工与批判性能动性——这两个维度描述教师把什么委派出去、又核查什么。在 284 名中国 K-12 教师中，六因子模型拟合良好（CFI = 0.985，RMSEA = 0.044）。
 
 项目能够推动素养的证据比测量工具文献更薄。[[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov（2026）]]报告了一项横跨六所乌兹别克斯坦机构的准实验：处于高水平的职前教师比例从 13.9% 升至 47.9%，但结果仅以汇总频数保留，且每名学生都由自己的授课教师评分。
 

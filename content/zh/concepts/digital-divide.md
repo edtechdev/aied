@@ -1,7 +1,7 @@
 ---
 title: 数字鸿沟
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
@@ -9,10 +9,14 @@ foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-21T10:00:49-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -62,6 +66,8 @@ connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-
 
 - **拆分使用，而不仅是获取。** [[raut-ai-rural-education-india-2026|Raut 的整合综述]]报告，在印度 14–16 岁的农村青少年中，85.5% 的男孩与 79.4% 的女孩表示他们能使用智能手机，因此家庭的设备可得性低估了实际使用上的性别差距。
 
+- **资源水平塑造哪一类 AI 能进入课堂。**一项关于医学教育中 AI 的范围综述发现，低收入情境报告的是 Snapchat AI 这类可获得的对话式工具，用于作业与考试准备；而资源更丰富的情境则部署了专业系统，包括产前筛查工具、虚拟病例教学平台与临床支持系统（[[ma-ai-medical-education-lmic-2026|Ma 等人（2026）]]）。所报告的障碍——基础设施可用性、网络接入、数据隐私与语言适配——位于鸿沟的第一与第二层，而非仅在模型能力之中，这使它与技术问题一样，也是一个[[equity-in-ai-education|公平性]]问题。
+
 ## AI 加深（也能够弥合）鸿沟
 
 AI 为技术的公平意涵增添了新的层面。算法偏见可能对来自边缘化社群的学习者造成不成比例的影响，而[[ai-literacy|AI 素养]]——理解、批判性评估并缓解 AI 的偏见与风险的能力——本身就是决定 AI 会扩大还是缩小差距的关键因素。[[research-methods-aied|研究]]表明，AI 素养较高的教育者在识别与缓解偏见结果方面更有效。因此 AI 时代的数字鸿沟并不只是一个技术供给问题，而是一个正义与参与的问题：谁能获取 AI，谁能批判性地使用它，以及谁从中受益。
@@ -87,6 +93,8 @@ AI 为技术的公平意涵增添了新的层面。算法偏见可能对来自�
 - **虚拟供给并不自动摆脱设备账单。** 一项对 11 项 STEM 高等教育数字孪生研究的[[meta-analysis-systematic-review|系统综述]]发现，四项研究中每个功能性工作站节点的硬件成本为 \$2000–\$15,000，五项中物理实体把并发访问限制在 1–3 名学生，且没有任何一项纳入研究产出投资回报分析（[[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-Gonzalez 等（2026）]]）。该综述把这一进入成本[[benchmark|对标]]为价值 \$30,000 至超过 \$150,000 的物理表征设备。
 
 - **这道鸿沟可能比互联网当年的更浅。** 把每个国家 2025 年的生成式 AI 使用，匹配到总体使用水平相当的互联网年份，在 35 个国家中可匹配的 16 个里，有 13 个国家的教育差距更小（[[watanabe-genai-education-gap-europe-2026|Watanabe（2026）]]）。
+
+[[kreutz-media-repertoires-2026|Kreutz（2026）]]把第三层重新框定为媒介储备结构的属性：AI 鸿沟是一种不平等的机会——去建构一种与学习相关的媒介储备，其中生成式 AI 与教科书、专业来源以及用于核验的社会支持相结合——而不只是接入或能力上的差距。
 
 - **获取之内还有能力层级。** 自掏每月 20 美元订阅的讲师，报告的错误更多、可用功能也比使用机构付费账户的同事更受限——这是一道关于工具能做什么、而非能否获得的鸿沟（[[negash-genai-lecturers-somaliland-2026|Negash（2026）]]）。
 

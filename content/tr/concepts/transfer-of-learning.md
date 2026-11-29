@@ -8,10 +8,14 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -22,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 
 ---
 
@@ -79,6 +83,8 @@ Korumalı bir sınıf da yanlış alışkanlık öğretebilir: [[shi-genai-exper
 **Katmana duyarlı dış kaynaklığa yükleme ve aktarım.** [[layer-sensitive-cognitive-offloading-writing-2026|Chen (2026)]], Salomon, Perkins ve Globerson’ın "teknolojinin içindeki etkiler ile onun etkisi" ayrımını [[generative-ai|GenAI]] destekli yazmada doğrudan test eder: sekiz haftalık bir yarı-deneysel çalışma, açık YZ işbirliğinin desteklenen yazma performansını en üst düzeye çıkardığını ama YZ’siz bağımsız yakın aktarım sonuçlarını en *düşük* düzeyde bıraktığını; yansımayla sınırlandırılmış desteğin ise bağımsız yetkinliği koruduğunu bulmuştur. Daha derin dış kaynaklığa yükleme katmanları (muhakeme, yapı) yüzeysel katmanlardan (dilbilgisi) daha kötü aktarımı öngörmüştür. Bu, YZ’nin *içindeki* destek performans kazanımlarının *onun etkisi* bağımsız performansa aktarılmadığına ilişkin doğrudan sınıf kanıtıdır — ve aktarımı şekillendiren şeyin YZ kullanılıp kullanılmadığı değil, devrin derinliği olduğunu gösterir.
 
 Tamamlayıcı, karışık gibi görünen bir örnek [[physics-education|fizik]] alanından gelir: Bochum Ruhr Üniversitesi’nin giriş düzeyi nükleer ve parçacık fizik kursunun yeniden tasarımında ([[ai-particle-physics-education-redesign-2026|Mikhasenko ve ark., 2026]]) öğrenciler işbirlikçi, kaynak zengini araştırma problemlerini YZ desteğiyle başarıyla tamamlamış; ancak aynı öğrenciler geleneksel yardımsız bir yazılı sınavda 80 üzerinden ortalama 20,6 almış ve ciddi çaba gösteren birkaçı standart hesaplamaları tamamlayamamıştır. Yazarlar bunu, yardımlı performansın kendiliğinden istenmeyen performansa aktarılmadığına ilişkin kanıt olarak okur ve çözümlerini bilinçli tasarımdır: yazılı sınavı tek not belirleyici yapmak, çözümlü problemleri önceden yayımlamak ki sınıf zamanı hazırlıklı tartışmaya dönüşsün ve keşif amaçlı YZ’ye izin verilen çalışmanın çevresine ön koşul hazırlığı, çözümlü örnekler ve pekiştirme eklemek.
+
+Bunun ayna görüntüsü, bir yeteneğin hiç oluşmadığı ya da kullanılmadan köreldiği [[deskilling|beceri körelmesidir]].
 
 ## Olumlu aktarımı destekleyen koşullar
 

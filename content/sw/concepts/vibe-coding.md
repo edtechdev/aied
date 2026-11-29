@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-29T03:40:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -64,6 +68,8 @@ Utafiti wa kulinganisha wa kusema unavyofikiri (think-aloud) ulijiuliza walimu 1
 Tofauti hiyo inaonyesha msingi wa maarifa ambao kila kikundi kilileta, si upungufu wa ujuzi. Ndio sababu waandishi wanadai kuwa maandalizi ya walimu yanapaswa kuunganisha utaalamu wa kiualimu, wa muktadha na wa kiufundi badala ya kufundisha ujuzi wa kutoa ilani peke yake.
 
 **Kuandika ni hatua ya tathmini, si hadithi ya upatikanaji peke yake.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] inatekeleza athari hii: kama vitu vilivyozalishwa havitoshi kuonyesha mawazo ambayo yalikusudiwa kutoa, tathmini lazima ichukue mchakato, na ushahidi wa mchakato unahitaji uangalizi wa kudumu ambao uwafanyakazi wachache hawawezi kutosha. Zana iliyojengwa na mwalimu inaweza kubeba maamuzi ya kiualimu, ngazi za msaada na motisha ambayo bidhaa iliyonunuliwa haibebi, jambo ambalo linairejesha tena uamuzi wa ubuni kwa mkufunzi anayetathmini kujifunza.
+
+Jamii ya mazoezi ya miezi sita, si zana, ilikuwa kuingilia kwa walimu wanane wa shule za msingi, wanachama watano waanzilishi waliojiunga kwanza na wanachama watatu wa ziada waliojiunga kwa mwaliko wa wenzao. Mabadiliko ambayo waandishi wanaelezea ni ya utambulisho badala ya ufundi, kutoka mkusanyaji hadi mtengenezaji, na maendeleo yanayoonekana yalificha kazi nzito ya kurekebisha, huku mwalimu mmoja akirekebisha programu yake zaidi ya mara 100 wakati ilionekana haijabadilika ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## Ufananishaji wa kubuni: upatikanaji bila anuwai
 

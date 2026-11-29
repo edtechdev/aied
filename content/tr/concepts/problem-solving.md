@@ -7,10 +7,14 @@ pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -21,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [critical-thinking, computational-thinking, collaborative-learning, problem-based-learning, inquiry-based-learning, creativity, scaffolding, self-regulated-learning, cognitive-psychology]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -57,11 +61,11 @@ YZ’nin problem çözme için ikili karakteri çalışmalar boyunca tutarlıdı
 
 ### Çıkarımlar
 
-Eğitimciler için kanıtların dengesi yapılandırılmış, sürece yönelik bütünleştirmeyi işaret ediyor: [[prompt-engineering|istek metni mühendisliği]] eğitimi öğrencileri odaksız etkileşimden üretken [[student-ai-interaction|YZ etkileşimine]] taşıyor; YZ’yi işbirlikçi sorgulama görevlerinin içine gömmek kalıcı [[learning-gains|kazanımlar]] sağlıyor; YZ hatalarını kasıtlı olarak bir kışkırtma olarak kullanmak bir sınırlılığı öğrenme fırsatına dönüştürüyor. Tasarımcılar için verimliliğin derin öğrenmeye eşit olmadığına dair tutarlı bulgu, cevap veren değil soru soran, meydan okuyan ve iskeleleyen YZ’nin savunulmasını gerektiriyor. Kurumlar için sorumlu bütünleştirme, [[generative-ai|GenAI]]’yi açık [[ai-literacy|YZ okuryazarlığı]] eğitimi ve doğru ürünlere değil akıl yürütme ile gerekçelendirmeye ödül veren değerlendirme rubrikleriyle eşleştirmeyi zorunlu kılar. [[cognitive-psychology|Bilişsel psikoloji]] temelli çalışmalarda yinelenen tema, problem çözmenin çabaya dayalı bağlılık yoluyla öğrenildiğidir — YZ’nin rolü bu çabayı korumak olmalı, silmek değil.
+Eğitimciler için kanıtların dengesi yapılandırılmış, sürece yönelik bütünleştirmeyi işaret ediyor: [[prompt-engineering|istek metni mühendisliği]] eğitimi öğrencileri odaksız etkileşimden üretken [[student-ai-interaction|YZ etkileşimine]] taşıyor; YZ’yi işbirlikçi sorgulama görevlerinin içine gömmek kalıcı [[learning-gains|kazanımlar]] sağlıyor; YZ hatalarını kasıtlı olarak bir kışkırtma olarak kullanmak bir sınırlılığı öğrenme fırsatına dönüştürüyor. Tasarımcılar için verimliliğin derin öğrenmeye eşit olmadığına dair tutarlı bulgu, cevap veren değil soru soran, meydan okuyan ve iskeleleyen YZ’nin savunulmasını gerektiriyor. Kurumlar için sorumlu bütünleştirme, [[generative-ai|GenAI]]’yi açık [[ai-literacy|YZ okuryazarlığı]] eğitimi ve doğru ürünlere değil akıl yürütme ile gerekçelendirmeye ödül veren değerlendirme [[rubrics|rubrikleriyle]] eşleştirmeyi zorunlu kılar. [[cognitive-psychology|Bilişsel psikoloji]] temelli çalışmalarda yinelenen tema, problem çözmenin çabaya dayalı bağlılık yoluyla öğrenildiğidir — YZ’nin rolü bu çabayı korumak olmalı, silmek değil.
 
 ### Diğer kavramlarla bağlantılar
 
-Problem çözme, [[critical-thinking|eleştirel düşünmenin]] ve [[computational-thinking|hesapsal düşünmenin]] uygulanmış sonucudur; [[problem-based-learning|probleme dayalı öğrenme]] ve [[inquiry-based-learning|sorgulamaya dayalı öğrenme]] çerçeveleri aracılığıyla geliştirilir. Bilişsel talebi koruyan [[scaffolding|i̇skeleleme]]’e, [[cognitive-offloading|bilişsel dış kaynak kullanımını]] önlemek için öz-[[self-regulated-learning|düzenleme]] ve [[metacognition|üstbilişsel]] denetime, insan ile YZ’nin birlikte çalıştığı [[collaborative-learning|işbirlikçi]] yapılara bağlıdır. [[cognitive-psychology|Bilişsel psikoloji]] ve [[transfer-of-learning|öğrenmenin transferi]] literatürü, öğrenen tarafından üretilen problemlerin ve yansıtıcı geri bildirimin neden daha kalıcı [[learning-gains|problem çözme kazanımları]] ürettiğine dair teorik temeli sağlar. Bu tür becerileri edinmede çözümlü örneklerle pratik arasındaki denge doğrudan içeriğe bağlıdır: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] genelleştirilebilir problem çözme becerilerinin en iyi örnek bütünleştirmeli pratikle (çözümlü örneklerle problemleri dönüşümlü olarak bir arada kullanarak) öğrenildiğini göstermektedir; çünkü çözümlü örnekler, doğru bir kuralı edinmek ve genellemek için gereken tümevarımsal bilgiyi sağlarken saf pratik, genel prosedür yerine sahte olarak ilişkilendirilmiş özellikleri güçlendirme riski taşır.
+Problem çözme, [[critical-thinking|eleştirel düşünmenin]] ve [[computational-thinking|hesapsal düşünmenin]] uygulanmış sonucudur; [[problem-based-learning|probleme dayalı öğrenme]] ve [[inquiry-based-learning|sorgulamaya dayalı öğrenme]] çerçeveleri aracılığıyla geliştirilir. Bilişsel talebi koruyan [[scaffolding|iskelemeye]], [[cognitive-offloading|bilişsel dış kaynak kullanımını]] önlemek için öz-[[self-regulated-learning|düzenleme]] ve [[metacognition|üstbilişsel]] denetime, insan ile YZ’nin birlikte çalıştığı [[collaborative-learning|işbirlikçi]] yapılara bağlıdır. [[cognitive-psychology|Bilişsel psikoloji]] ve [[transfer-of-learning|öğrenmenin transferi]] literatürü, öğrenen tarafından üretilen problemlerin ve yansıtıcı geri bildirimin neden daha kalıcı [[learning-gains|problem çözme kazanımları]] ürettiğine dair teorik temeli sağlar. Bu tür becerileri edinmede [[worked-examples|çözümlü örneklerle]] pratik arasındaki denge doğrudan içeriğe bağlıdır: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] genelleştirilebilir problem çözme becerilerinin en iyi örnek bütünleştirmeli pratikle (çözümlü örneklerle problemleri dönüşümlü olarak bir arada kullanarak) öğrenildiğini göstermektedir; çünkü çözümlü örnekler, doğru bir kuralı edinmek ve genellemek için gereken tümevarımsal bilgiyi sağlarken saf pratik, genel prosedür yerine sahte olarak ilişkilendirilmiş özellikleri güçlendirme riski taşır.
 
 ## LLM Ajanlarıyla İşbirlikçi Problem Çözmenin Benzetimi
 
@@ -87,6 +91,7 @@ Problem çözme, [[critical-thinking|eleştirel düşünmenin]] ve [[computation
 **Araştırmacılar için**
 
 - Katılımcıya özgü ajan benzetimleri, işbirlikçi düzenlemeyi incelemek için güçlü bir araçtır. Bunları denetimsiz öğrenci işbirliğine dair kanıt olarak değil, bu nitelikleriyle bildirin.
+
 ## Yaygın yanlış anlamalar
 
 **“Öğrencilerin bakış açılarını keşfetmesine yardım eden YZ, onların düşünmesine yardım ediyordur.”** Aynı davranış çok farklı iki sonucu destekler: YZ araçları öğrencilerin çoklu bakış açılarını keşfetmesine ve kendi problemlerini üretmesine yardım eder, ama üstbilişsel tembelliği de teşvik edebilir. Ayırt edici soru, çerçevelemeyi öğrencinin mi yaptığı yoksa onu teslim mi aldığıdır: aday bakış açıları sunan bir sistem, alıştırmanın talep etmek için var olduğu üretici adımı zaten gerçekleştirmiştir.
@@ -94,4 +99,3 @@ Problem çözme, [[critical-thinking|eleştirel düşünmenin]] ve [[computation
 **“Hedef problem çözmedir, dolayısıyla problem ortaya koyma bir ektir.”** Transfer, problem ortaya koymada inşa edilir; çünkü bu, öğrenenin sistemin sağladığı yapının içinde işlemek yerine yapıyı kurmasını gerektirir. Yalnızca iyi biçimlendirilmiş problemler sunan bir [[curriculum-design|müfredat]], iyi biçimlendirilmiş problemler üzerinde performans eğitir; bu da öğrencilerin sonrasında karşılaştığı koşul değildir.
 
 **“İşbirlikçi problem çözmenin benzetimi, işbirliğinin yerini alır.”** Bir benzetim etkileşim örüntüsünü yeniden üretir; geliştirilen beceri ise fiilen hazır bulunan katılımcıların ortak bir problemi düzenlemesidir. Gerçek işbirlikçileri modelleyen katılımcıya özgü ajanlar, bu düzenlemeyi incelemek için bir araştırma aracıdır: süreç hakkında açığa çıkardıkları bakımından yararlıdır, öğrencilere akranlar olmadan pratik sağlamanın bir yolu değildir.
-

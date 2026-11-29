@@ -1,7 +1,7 @@
 ---
 title: "Educação aberta"
 created: "2026-10-28T20:30:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -13,10 +13,14 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/open-education
-source_updated: "2026-11-17T18:50:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tradução automática da página em inglês, ainda sem revisão de uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
@@ -49,7 +53,7 @@ A literatura da era da IA trata, portanto, de três coisas ao mesmo tempo: o rec
 
 Um recurso educacional aberto (REA) é conteúdo publicado sob uma licença que permite reúso, revisão, remixagem e redistribuição. Todo o resto do campo é derivado dessa permissão e da obrigação de atribuí-la. [[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy (2026)]] mostra como essa obrigação se apresenta em um projeto pequeno: onze participantes trabalhando on-line por duas semanas produziram um site de seis páginas, um [[conversational-ai|chatbot]], um manual e cinco tutoriais em vídeo, publicados sob CC BY-NC-SA, e o pacote resultante teve pontuação alta em transparência e apenas média em licenciamento, replicabilidade, adaptabilidade e acessibilidade. Aberto no nome, parcialmente aberto no uso.
 
-A literatura sobre licenciamento é granular porque as falhas são granulares. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] constrói uma rubrica de sete princípios para revisar materiais de letramento em IA com licença aberta a partir de uma amostra intencional de 16 artigos centrais, uma extensão de 17 artigos e 36 referências direcionadas. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello e Havemann (2026)]] defendem que a unidade de governança se desloque do recurso para a infraestrutura que o hospeda, já que um bem comum de arquivos individuais sem plataforma mantida é um problema de fragmentação, e não um bem comum.
+A literatura sobre licenciamento é granular porque as falhas são granulares. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] constrói uma [[rubrics|rubrica]] de sete princípios para revisar materiais de letramento em IA com licença aberta a partir de uma amostra intencional de 16 artigos centrais, uma extensão de 17 artigos e 36 referências direcionadas. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello e Havemann (2026)]] defendem que a unidade de governança se desloque do recurso para a infraestrutura que o hospeda, já que um bem comum de arquivos individuais sem plataforma mantida é um problema de fragmentação, e não um bem comum.
 
 ## Colapso da geração e a guinada aos bens públicos digitais
 

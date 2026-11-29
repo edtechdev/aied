@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Dil Öğrenimi
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -12,10 +12,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [ai-support-reading-comprehension]
 translation_of: concepts/language-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T12:50:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -67,7 +71,7 @@ Söylem düzeyinde bir sistem, metni puanlamak yerine kusuru adlandırarak bir a
 
 Tasarım niteliği, kullanım sıklığı değil, öğretmen tarafından oluşturulmuş bir özel ders asistanındaki motivasyonel etkiyi taşıdı: kursa özgü bir Japonca GPT kullanan 74 lisans öğrencisi üzerinde ders dışı kullanım sıklığı özerklik, yetkinlik veya ilişkililikle anlamlı korelasyon göstermedi, oysa öğrenenler özel ders asistanını [[self-directed-learning|öz-yönelimli öğrenme]] için yüksek puanladı için yüksek puanladı (M = 4,39) ve duygusal güvenliğe atıfta bulundu (%60,8) ([[instructor-designed-ai-tutors-foreign-language-sdt-2026|Lee ve Kwon, 2026]]).
 
-**İlk kademede GenAI destekli yazma.** [[genai-writing-program-primary-l2-motivation-engagement|Lu ve ark. (2026)]], Doğu Çin’deki 301 Grade 5 ve 6 öğrencisiyle dokuz haftalık bir görüş yazma programı yürüttü; program veya geleneksel öğretime sekiz bütün sınıf rastgele atandı. Program öğrenenlerin ideal L2 yazma benliğini (ayarlanmış ortalama fark 0,20) ve akademik sıçrayabilirliğini (0,17) artırdı, davranışsal ve duygusal katılımı yükseltti, ancak büyüme zihniyetini, bilişsel veya üst bilişsel katılımı ya da rubrikle puanlanan örgütlenmeyi değiştirmedi — yazma boyutları arasında yalnızca dil kullanımı iyileşti. Tasarımın iki özelliği dil öğretmenleri için önemlidir: istek metni yazma açıkça öğretildi, belirli yazma hedeflerine bağlı kategorize bir istek metni bankası aracılığıyla; GenAI geri bildirimi öğretmen geri bildirimiyle karşılaştırma ve yinelenen revizyonla birlikte kullanıldı. Öğrenenlerin bildirdiği yazarlık kazanımları, aracın kendisinden çok bu öğretim yapısına dayandı ve yazarlar azalan [[metacognition|öz izleme]] ile kısayola yönelik stratejileri süregelen riskler olarak adlandırır.
+**İlk kademede GenAI destekli yazma.** [[genai-writing-program-primary-l2-motivation-engagement|Lu ve ark. (2026)]], Doğu Çin’deki 301 5. ve 6. sınıf öğrencisiyle dokuz haftalık bir görüş yazma programı yürüttü; program veya geleneksel öğretime sekiz bütün sınıf rastgele atandı. Program öğrenenlerin ideal L2 yazma benliğini (ayarlanmış ortalama fark 0,20) ve akademik sıçrayabilirliğini (0,17) artırdı, davranışsal ve duygusal katılımı yükseltti, ancak büyüme zihniyetini, bilişsel veya üst bilişsel katılımı ya da [[rubrics|rubrikle]] puanlanan örgütlenmeyi değiştirmedi — yazma boyutları arasında yalnızca dil kullanımı iyileşti. Tasarımın iki özelliği dil öğretmenleri için önemlidir: istek metni yazma açıkça öğretildi, belirli yazma hedeflerine bağlı kategorize bir istek metni bankası aracılığıyla; GenAI geri bildirimi öğretmen geri bildirimiyle karşılaştırma ve yinelenen revizyonla birlikte kullanıldı. Öğrenenlerin bildirdiği yazarlık kazanımları, aracın kendisinden çok bu öğretim yapısına dayandı ve yazarlar azalan [[metacognition|öz izleme]] ile kısayola yönelik stratejileri süregelen riskler olarak adlandırır.
 
 **GenAI dil bilgisi öğretimi, yorum yoluyla değil revizyon yoluyla işler.** 88 Etiyopyalı EFL öğrencisiyle yürütülen on haftalık bir yarı deneyde, taslak–istek–yansıt–revize döngüleri dil bilgisini (η² = 0,499) ve genel yazmayı yükseltmiş, istek metni içerik geri bildirimini yasaklamasına rağmen içerik puanları da artmıştır ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa ve Abo, 2026]]).
 
@@ -100,7 +104,11 @@ Tasarım niteliği, kullanım sıklığı değil, öğretmen tarafından oluştu
 
 **Çeviri öğrencileri yüzeysel düzeltmeden uzaklaştırılabilir.** Bir haber çevirisi dersinde [[xian-process-visualization-feedback-news-translation-2026|Xian ve ark. (2026)]], arama motoru başvurusunun oturum süresinin medyanında %15,6’dan %27,7’ye (p = 0,020, Holm düzeltmeli) ve bilgi temelli aramanın %7,2’den %28,8’e (p = 0,010) yükseldiğini buldu. Makine çevirisi kullanımı %28,5’ten %5,1’e düştü ama anlamlılığa ulaşmadı (p = 0,338) ve etkileşimli YZ kullanımı medyanda sıfırda kaldı. Kaldıraç, bir aracı yasaklamak değil öğrencilere kendi süreçlerini göstermekti.
 
+Bir sohbet robotunu pedagojik açıdan değerli kılan şey bütüncül olarak yargılanır. 533 Taylandlı öğretmen adayı, görev başındaki öğretmen ve üniversite öğretim elemanıyla yapılan psikometrik bir değerlendirme, oyunlaştırılmış ve amaca özel tasarlanmış L2 okuma-yazma sohbet robotları için 47 maddelik bir tasarım özellikleri havuzu geliştirdi ve bunu geçici 39 maddeye indirdi ([[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin ve ark., 2026]]). Yorumlanabilir üç bileşenli bir yapı — uyarlanabilir ve sınıfla bütünleşik destek, oyunlaştırılmış motivasyon ve ilerleme izleme, pedagojik açıdan zengin ve kültürel olarak ilgili içerik — çok yüksek faktör korelasyonlarıyla (0,883–0,926) bir arada bulundu ve ayırt edici geçerlilik testlerinde başarısız oldu. İki faktörlü (bifactor) bir model en iyi uyumu verdi: eğitimciler pedagojik tasarım kalitesine ilişkin geniş, genel bir algıyı daha küçük alana özgü bileşenlerle birlikte derecelendiriyor; bu nedenle üç alan tasarım önceliklerini düzenler ama doğrulanmış alt ölçekler değildir. Ölçek geçicidir ve değerlendirme amacıyla kullanılmadan önce bağımsız doğrulama gerektirir.
+
 Zhang, Aubrey, Wu ve Chiu'nun 48 kontrolü çalışmanın sentezi (N = 5.196), GenAI'nin yararının varlığa değil, yapılandırmaya bağlı olduğunu buluyor. Geri bildirim ve değerlendirme kullanımı en büyük etkiyi üretti (g = 1,15); öğretimsel bütünleştirmenin etkisi g = 0,28'dir ve öğrenen güdümlü kipler (g = 0,92) otonom olanları (g = 0,34) geride bıraktı. Okumada anlamlı bir etki yoktu ve konuşmanın çarpıcı g = 1,48'i, üç aşırı aykırı değer çıkarıldıktan sonra g = 0,65'e düştü ([[zhang-genai-l2-learning-meta-analysis-2026|Zhang ve ark., 2026]]).
+
+Yazılı doğruluk açısından [[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues ve Contreras-Falcones (2026)]], 41 A2 düzeyinde yazarla altı hafta boyunca yürütülen çalışmada ChatGPT artı öğretmen geri bildiriminin yalnızca öğretmen geri bildirimine göre saptanabilir bir avantajını bulmadı. Her iki grup da öğretmen aracılığı aldı ve güven aralıkları genişti; bu nedenle sonuç ne denklik ne de yararın yokluğu anlamına gelir.
 
 ## Yaygın yanlış anlamalar
 

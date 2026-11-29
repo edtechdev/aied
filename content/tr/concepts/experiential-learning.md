@@ -1,16 +1,20 @@
 ---
 title: Deneyimsel Öğrenme
 created: "2026-10-14T22:15:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -77,6 +81,7 @@ Deneyimsel öğrenme [[active-learning|etkin öğrenme]], [[project-based-learni
 **Program tasarımcıları için**
 
 - Uygulamalı programların laboratuvar vekilleri yerine gerçek uygulamalı iş içerdiğini denetleyin; aktarım iddiası karşılaşmanın otantikliğine dayanır.
+
 ## Yaygın yanlış anlamalar
 
 **“Deneyimsel öğrenme, elle yapılan etkinlik demektir.”** Etkinlik yüzeydir; öğrenme mekanizması yapma, yansıtma, kavramsallaştırma ve sınama döngüsüdür. Yapılandırılmış yansıtma içermeyen bir laboratuvar oturumu kavramsal değişim değil aşinalık üretir; "pratik bir bileşen ekledik" ifadesinin deneyimsel öğrenmenin kanıtı olmamasının nedeni budur.

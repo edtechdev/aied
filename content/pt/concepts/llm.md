@@ -1,7 +1,7 @@
 ---
 title: Grandes modelos de linguagem (LLMs)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-08T12:06:36-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 foundations: [ai-literacy]
@@ -10,10 +10,14 @@ assessment: [automated-assessment]
 ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 translation_of: concepts/llm
-source_updated: "2026-11-05T23:00:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -32,9 +36,9 @@ connected_articles: [assessing-quality-ai-generated-exams-field-2025, educationa
 
 ## Perguntas para refletir
 
-- O que você acredita que um [[conversational-ai|chatbot]] de IA "sabe" quando responde a você? A página enquadra os LLMs como geradores de texto provável, e não como recuperadores de fatos verificados — como essa distinção muda o quanto você confiaria nas explicações de um modelo?
+- O que você acredita que um [[conversational-ai|chatbot]] de IA "sabe" quando responde a você? Os LLMs geram texto provável, e não recuperam fatos verificados. Como essa distinção muda o quanto você confiaria nas explicações de um modelo?
 - Os LLMs são descritos como o motor por trás da maioria das ferramentas modernas de educação com IA — tutoria, correção, geração de conteúdo e até diagnóstico do que os estudantes sabem. Desses usos, quais você acha mais e menos adequados para um gerador probabilístico de texto, e por quê?
-- A página relata que três LLMs diferentes produziram planos de apoio acentuadamente divergentes para a mesma entrada de analítica de aprendizagem, cada um com pressupostos demográficos diferentes. Se os modelos não são intercambiáveis como consultores, o que isso significa para uma instituição que adota um deles?
+- Três LLMs diferentes produziram planos de apoio acentuadamente divergentes para a mesma entrada de analítica de aprendizagem, cada um com pressupostos demográficos diferentes. Se os modelos não são intercambiáveis como consultores, o que isso significa para uma instituição que adota um deles?
 - Como a saída dos LLMs é sensível a prompts e configurações, duas pessoas podem obter resultados muito diferentes do mesmo modelo. Como isso deveria influenciar a forma como você — como quem aprende ou como designer — formula pedidos, e o quanto confia em uma única saída?
 - Uma limitação-chave é a alucinação — conteúdo plausível, mas sem fundamento. Em um contexto de tutoria ou correção, o que seria necessário para você se sentir confiante de que o modelo não está inventando algo, e que salvaguardas você exigiria antes de deixá-lo avaliar um estudante real?
 
@@ -42,7 +46,9 @@ connected_articles: [assessing-quality-ai-generated-exams-field-2025, educationa
 
 ## Os LLMs como motor da AIED
 
-Os LLMs são o conceito mais referenciado da base de conhecimento (mais de 60 artigos) porque sustentam quase todas as aplicações de educação com IA:
+- **"A capacidade bruta do modelo determina quão bem ele diagnostica erros."** **A fundamentação** determina: [[reddig-maclellan-personalized-feedback-llm-2026|Reddig, Arora e MacLellan (2025)]] mostraram que fornecer ao GPT-4 a interface do tutor **mudou substancialmente** seu diagnóstico de erros. O que se fornece ao modelo sobre o contexto de quem aprende faz mais diferença do que qual modelo ele é.
+- **"Qualquer modelo de fronteira se comporta do mesmo modo como [[pedagogical-agent|parceiro de aprendizagem]]."** [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer, Cash e Connell Pensky (2025)]] estudaram **três famílias de fronteira** — ChatGPT, Gemini e Claude — em uma comparação em sala de aula, precisamente porque as famílias não são intercambiáveis como colaboradoras.
+- **"Modelos melhores significam menos [[scaffolding|andaimento]] necessário."** O GPT-4 **andaimentado com uma rubrica semanticamente precisa e co-refinada iterativamente** conseguia aproximar o [[evaluative-judgment|juízo avaliativo]] humano na [[design-based-research|aprendizagem baseada em design]]. A aproximação veio da rubrica refinada ao longo das iterações, e não do modelo sozinho.
 
 - **Tutoria:** os [[intelligent-tutoring|tutores de IA]] usam LLMs para diálogo, explicação e orientação de [[problem-solving|resolução de problemas]]. O [[llm-training-and-fine-tuning|treinamento e o ajuste fino]] adaptam LLMs gerais para uso educacional.
 - **Avaliação:** os [[automated-assessment|sistemas de correção]], a [[automated-essay-scoring|correção de redações]] e a [[llm-item-difficulty-prediction|previsão de dificuldade de itens]] se apoiam nas capacidades dos LLMs. [[razavi-powers-item-difficulty-llm-2026|Razavi e Powers (2026)]] mostram que o GPT-4o consegue estimar a dificuldade de itens de matemática e leitura do K-5 (N = 5170) calibrados pelo modelo de TRI de Rasch: as avaliações zero-shot se correlacionaram de moderada a fortemente com as dificuldades reais (r = 0,83 em matemática, r = 0,81 em leitura), mas variaram por série, enquanto uma estratégia baseada em atributos, na qual o LLM extrai atributos cognitivos e linguísticos para modelos baseados em árvores, alcançou correlações de até r = 0,87 — evidência de que a extração estruturada de atributos pode superar um julgamento holístico único do LLM. Ao longo da literatura agregada de correção, uma [[meta-analysis-systematic-review|revisão sistemática]] guiada pela PRISMA de 42 estudos empíricos (2023–2025) conclui que os LLMs igualam os corretores humanos em tarefas curtas e bem estruturadas com rubricas detalhadas, mas não conseguem substituir plenamente o juízo humano em trabalho complexo, aberto ou subjetivo, e que a versão do modelo é um determinante dominante da qualidade da correção ([[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa, 2026]]). A confiabilidade também varia acentuadamente por tipo de item: [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] constataram que o ChatGPT-5 se aproximou bastante do corpo docente em itens objetivos de provas de farmácia (CCC 0,935–1,000), mas foi não confiável em itens de resposta curta (CCC ≈0) e de redação (0,341–0,854), e que fornecer uma rubrica não melhorou consistentemente a concordância.
@@ -68,6 +74,3 @@ Evidências de codificação de NER mostram superioridade dependente da tarefa, 
 
 ## Ideias equivocadas comuns
 
-- **"A capacidade bruta do modelo determina quão bem ele diagnostica erros."** **A fundamentação** determina: [[reddig-maclellan-personalized-feedback-llm-2026|Reddig, Arora e MacLellan (2025)]] mostraram que fornecer ao GPT-4 a interface do tutor **mudou substancialmente** seu diagnóstico de erros. O que se fornece ao modelo sobre o contexto de quem aprende faz mais diferença do que qual modelo ele é.
-- **"Qualquer modelo de fronteira se comporta do mesmo modo como [[pedagogical-agent|parceiro de aprendizagem]]."** [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer, Cash e Connell Pensky (2025)]] estudaram **três famílias de fronteira** — ChatGPT, Gemini e Claude — em uma comparação em sala de aula, precisamente porque as famílias não são intercambiáveis como colaboradoras.
-- **"Modelos melhores significam menos [[scaffolding|andaimento]] necessário."** O GPT-4 **andaimentado com uma rubrica semanticamente precisa e co-refinada iterativamente** conseguia aproximar o [[evaluative-judgment|juízo avaliativo]] humano na [[design-based-research|aprendizagem baseada em design]]. A aproximação veio da rubrica refinada ao longo das iterações, e não do modelo sozinho.

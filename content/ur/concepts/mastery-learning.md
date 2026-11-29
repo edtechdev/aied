@@ -6,12 +6,16 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 translation_of: "concepts/mastery-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -35,6 +39,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 ## تعارف
 
 مہارت پر مبنی سیکھنا کہتا ہے کہ کامیابی کو مستقل رکھا جائے جبکہ وقت اور سہارا بدلتے رہیں: سیکھنے والے چھوٹی، اچھی طرح ترتیب دی گئی اکائیوں سے گزرتے ہیں اور اصلاحی فیڈبیک حاصل کرتے ہیں جب تک مہارت کا معیار پورا نہ ہو، بجائے اِس کے کہ اُنہیں اِس بات سے قطع نظر آگے بڑھا دیا جائے کہ اُنہوں نے کیا سیکھا۔ Bloom کی از سرِ نو تشکیل بار بار [[formative-assessment|تکوینی جانچ]] اور قابلیت کی واضح تعریف کو تدریس کے مرکز میں رکھتی ہے، اور یہی مجموعہ — تشخیص، فیڈبیک، انطباقی رفتار — ہے جسے [[adaptive-learning|انطباقی سیکھنا]] اور [[intelligent-tutoring|ذہین ٹیوٹرنگ]] خودکار بناتے ہیں۔ چنانچہ AI مہارت کے طریقوں کی عملیت کو وسیع کرتا ہے اور یہ سوال تیز کرتا ہے کہ پیدا شدہ فیڈبیک اِتنا کیلیبریٹ ہے یا نہیں کہ اُس پر مہارت کی تصدیق کی جا سکے۔
+
+معیار پر بغیر مدد کارکردگی بھی [[deskilling|مہارت کا زوال]] کا عملی امتحان ہے۔
 
 ## آغاز اور بنیادی خیال
 

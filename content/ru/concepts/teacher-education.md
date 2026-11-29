@@ -1,7 +1,7 @@
 ---
 title: "Педагогическое образование"
 created: "2026-10-13T21:12:00-04:00"
-updated: "2026-11-24T17:30:00-05:00"
+updated: "2026-11-29T13:55:17-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,10 +10,14 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -30,6 +34,7 @@ pedagogy: [tpack]
 connected_concepts: [teacher-role, tpack, teacher-ai-competency, ai-literacy, educational-development, k-12, ethics, ai-education, learning-sciences, chemistry-education]
 connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-genai-pd-math-creativity-2026, nash-preservice-teachers-classroom-ai-policies-2026, zou-is-this-a-trap-student-teachers-genai-2026, pishtari-teacher-ai-training-learning-design-2026, pedagogy-first-technology-second-teacher-knowledge-2026, preservice-teachers-responsible-genai-2026, harnessing-ai-preservice-teachers-scoping-2026, designing-ai-professional-development-itpack-2026, human-centered-ai-teacher-educators-2026, teaching-the-teachers-genai-tpk-review-2026, teachers-ai-knowledge-genai-lesson-planning-2026, choi-teacher-ai-interaction-lesson-design-2026, conceptualizing-preservice-teachers-ai-readiness-2026, ai-tpack-mathematics-teacher-education-2026, intelligent-tpack-ethics-teachers-trust-distrust-2026, microbit-robotics-machine-learning-teacher-training-2026, aaiwa-ai-authentic-assessment-metacognition-2026, science-educators-ai-literacy-postqualification-2026, context-based-ai-secondary-chemistry-2026, educasim-cs1-instructional-practice, chen-preservice-teachers-chatgpt-lpa-2026, motivation-shape-future-education-ai-switzerland-china, ai-supported-inquiry-photosynthesis-respiration-2026, reflective-triangle-model-teacher-ai-2026, sahab-model-genai-constructivist-id-2026, riandi-teacher-ai-green-energy-education-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, instructional-design-proficiency-masters-math-2026, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, teachers-collaborative-evaluation-ai-content-2026, ai-training-science-teacher-tpack-distance-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, unscaffolded-genai-preservice-teachers-quasi-experiment-2026, capability-decision-model-teacher-readiness-2026, heutagogical-teaching-ai-enhanced-education-2026, packard-thinking-partner-framework-adult-learners-2026, wang-genai-metacognitive-prompting-preconceptions-2026, webb-pck-genai-2026, idea-model-doctoral-education-genai-2026, al-harthi-institutional-ai-support-teacher-education-2026, tran-preservice-genai-lesson-planning-mindset-2026]
 ---
+
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 > **[[educational-development|Профессиональное развитие]]** — подготовка и непрерывное профессиональное развитие преподавателей, охватывающие доуниверситетскую подготовку учителей (программы начальной сертификации) и профессиональное развитие работающих учителей. В [[research-methods-aied|исследованиях]] по ИИ в образовании образование преподавателей стало центральной проблемой, поскольку ИИ-грамотность преподавателей, технологико-[[pedagogy|педагогические]] знания, [[ethics|этическая]] беглость и готовность интегрировать ИИ в преподавание определяют, будет ли внедрение ИИ в аудиториях успешным. Эта концепция организует существенное освещение в базе знаний того, как ИИ перестраивает подготовку, знания, убеждения и практику как будущих, так и практикующих преподавателей.
@@ -112,6 +117,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 - **Закрывайте разрыв между формулированием и осуществлением.** Преподаватели часто заявляют об операционных ИИ-навыках, но испытывают трудности с их педагогическим применением; проектируйте профессиональное развитие, которое ведёт от знания к осуществлённой практике ([[teachers-ai-knowledge-genai-lesson-planning-2026|планирование уроков]]).
 - **Используйте симулированную практику для масштабирования подготовки.** [[educasim-cs1-instructional-practice|EducaSim]]-подобные симулированные аудитории дают преподавателям в обучении недорогую, высокочастотную практику с обратной связью — дополнение к ограниченному живому коучингу.
 - **Работайте с убеждениями и доверием.** [[self-efficacy|самоэффективность]] предсказывает AI-TPACK, тогда как сильные традиционные убеждения о преподавании могут быть препятствием, а [[trust|доверие]] формируется прозрачностью / справедливостью, — уделяйте внимание этим психологическим факторам, а не только навыкам.
+- **Формируйте ответственное использование через творческую практику, а не через знакомство.** Среди 298 будущих преподавателей [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente, Martín-Sánchez и Del Moral-Marcos (2026)]] обнаружили, что креативность (β = 0,42) и цифровой поток (β = 0,37) предсказывали ориентацию на ответственное использование, тогда как частота использования GenAI — нет.
 
 - **Возврат от дилемм аудитории.** [[preservice-teachers-responsible-genai-2026|Kohnke et al. (2026)]] интервьюировали **17 будущих преподавателей** в университете Гонконга и двигались назад от ожидаемых дилемм аудитории к потребностям дизайна образования преподавателей. Будущие преподаватели высказывали обеспокоенность **[[academic-integrity|академической честностью]], приватностью и сохранением существенных человеческих навыков** в среде, управляемой GenAI, указывая на последствия для [[curriculum-design|учебного плана]], вплетающие **этику, [[privacy|приватность]] и ИИ-грамотность** (с навыками критического мышления) во всю подготовку преподавателей, а не трактующие ответственное использование как дополнение.
 

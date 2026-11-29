@@ -1,7 +1,7 @@
 ---
 title: "Toplayıcı Değerlendirme"
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/summative-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -46,9 +50,9 @@ Toplayıcı değerlendirme, biçimlendirici değerlendirmeden temelde farklı bi
 
 Araştırma, üretici YZ'nin toplayıcı değerlendirme manzarasını iki yönde temelden nasıl yeniden şekillendirdiğini belgeler: YZ sınavları ölçekte **puanlamak** için kullanılır ve YZ öğrenciler tarafından kendi öğrenmelerinin sınav temelli ölçümünden **kaçmak** için kullanılabilir.
 
-- **Puanlayıcı olarak YZ.** Toplayıcı değerlendirme, sınavların, denemelerin ve kısa yanıtların [[automated-assessment|automated scoring]] giderek artan biçimde dayanır. [[llms-do-not-grade-essays-like-humans-2026|Research on LLM essay grading]], [[llm|LLM]]'lerin denemeleri insanlarla aynı biçimde puanlamadığını bulur ve yüksek getirili otomatik puanlama için geçerlilik ve adillik soruları ortaya çıkarır. [[llm-automated-assessment-student-self-explanations|LLMs assessing student self-explanations]] ve [[cong-confidence-asag-2026|automatic short-answer grading]], toplayıcı bağlamlarda LLM puanlamasının güvenilirliğini araştırır; [[psyscore-essay-scoring-zpd-feedback|psychometrically-aware frameworks]] ise otomatik puanlamayı güvenilir ve uyarlanabilir tutmayı hedefler. 296 öğrencinin katıldığı elde yazılmış bir genel [[chemistry-education|kimya]] sınavı, seçici gözetimin neden gerekli olduğunu gösterir: [[multimodal|çok kipli]] bir LLM'nin asistan notlandırmasıyla toplam puan uyumu yüksekti (R² = 0,91) ancak madde düzeyinde güvenilirlik biçime göre keskin biçimde değişiyordu. Yanlış pozitiflerin (YZ'nin gerçekten yanlış yanıtları kredilendirmesi) tespit edilmeden kalma eğilimi vardı, çünkü öğrenciler nadiren itiraz eder — böylece "her şeyi puanlayan" tek tip bir YZ puanlayıcı, yüksek getirili kullanımda güven temelli insana erteleme olmadan savunulamaz ([[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros and Kortemeyer, 2026]]).
+- **Puanlayıcı olarak YZ.** Toplayıcı değerlendirme, sınavların, denemelerin ve kısa yanıtların [[automated-assessment|otomatik puanlamasına]] giderek artan biçimde dayanır. [[llms-do-not-grade-essays-like-humans-2026|LLM deneme puanlaması araştırması]], [[llm|LLM]]'lerin denemeleri insanlarla aynı biçimde puanlamadığını bulur ve yüksek getirili otomatik puanlama için geçerlilik ve adillik soruları ortaya çıkarır. [[llm-automated-assessment-student-self-explanations|Öğrenci öz açıklamalarını değerlendiren LLM'ler]] ve [[cong-confidence-asag-2026|otomatik kısa yanıt puanlama]], toplayıcı bağlamlarda LLM puanlamasının güvenilirliğini araştırır; [[psyscore-essay-scoring-zpd-feedback|psikometrik farkındalıklı çerçeveler]] ise otomatik puanlamayı güvenilir ve uyarlanabilir tutmayı hedefler. 296 öğrencinin katıldığı elde yazılmış bir genel [[chemistry-education|kimya]] sınavı, seçici gözetimin neden gerekli olduğunu gösterir: [[multimodal|çok kipli]] bir LLM'nin asistan notlandırmasıyla toplam puan uyumu yüksekti (R² = 0,91) ancak madde düzeyinde güvenilirlik biçime göre keskin biçimde değişiyordu. Yanlış pozitifler (YZ'nin gerçekten yanlış yanıtları kredilendirmesi) tespit edilmeden kalma eğilimindedir, çünkü öğrenciler nadiren itiraz eder — böylece "her şeyi puanlayan" tek tip bir YZ puanlayıcı, yüksek getirili kullanımda güven temelli insana erteleme olmadan savunulamaz ([[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros ve ark., 2026]]).
 - **Sonuç uyumu, kaba madde puanlamasından sağ çıkabilir.** Yönetilmiş resmî notlara karşı, 10.364 elde yazılmış Fizik Olimpiyatı ve üniversite sayfasını puanlayan çok kipli bir LLM, r = 0,93–0,96 ile korele oldu ve aynı beş öğrencili uluslararası takımı yeniden ortaya çıkardı; ancak tam soru parçası uyumu %70'e ulaştı — bir puanlayıcı, bilgilendirdiği kararlarla yargılanır ([[ai-grading-handwritten-physics-2026|Pathak et al. (2026)]]).
-- **Kaçış aracı olarak YZ.** Üretici YZ yazılı sorulara yanıt üretebildiğinden, gözetimsiz ve evde yapılan toplayıcı görevler geçerliliklerini yitirir: [[generative-ai-reduced-study-time-math|proctored, unassisted measures are essential]], çünkü gözetimsiz performans YZ tarafından şişirilir ve [[generative-ai-guardrails-harm-learning|guardrailed (hint-not-answer) tools]], korumasız YZ'nin yol açtığı sınav cezasını ortadan kaldırabilir. [[chirikov-ai-grade-inflation-2026|Chirikov's (2026)]] 500.000'den fazla not üzerindeki yarı-deneysel çalışması mekanizmayı somutlaştırır: ChatGPT'nin yayınlanmasından sonra, YZ maruziyeti daha fazla olan kurslarda A notlarının payı 13 puan arttı ve etki **ödev ağırlıklı kurslarda** yoğunlaştı (üçlü farklar tahmininde ek 16 puan) — gözetimsiz ödevlerin, gerçek [[learning-gains|learning gains]] değil, YZ'nin toplayıcı sonuçları şişirdiği yer olduğunun doğrudan kanıtı.
+- **Kaçış aracı olarak YZ.** Üretici YZ yazılı sorulara yanıt üretebildiğinden, gözetimsiz ve evde yapılan toplayıcı görevler geçerliliklerini yitirir: [[generative-ai-reduced-study-time-math|gözetimli, yardımsız ölçümler esastır]], çünkü gözetimsiz performans YZ tarafından şişirilir ve [[generative-ai-guardrails-harm-learning|koruma çitli (ipucu ver, yanıt verme) araçlar]], korumasız YZ'nin yol açtığı sınav cezasını ortadan kaldırabilir. [[chirikov-ai-grade-inflation-2026|Chirikov'un (2026)]] 500.000'den fazla not üzerindeki yarı-deneysel çalışması mekanizmayı somutlaştırır: ChatGPT'nin yayınlanmasından sonra, YZ maruziyeti daha fazla olan kurslarda A notlarının payı 13 puan arttı ve etki **ödev ağırlıklı kurslarda** yoğunlaştı (üçlü farklar tahmininde ek 16 puan) — gözetimsiz ödevlerin, gerçek [[learning-gains|öğrenme kazanımları]] değil, YZ'nin toplayıcı sonuçları şişirdiği yer olduğunun doğrudan kanıtı.
 
 - **Sınava giren ile puanlayan aynı yetkinliktir.** Giriş niteliğindeki bir Java nesne yönelimli programlama kursunun kendi testlerinde ve sınavında, öğrenci rubriğiyle puanlayan beş 2026 sistemi bir durum dışında her durumda kohort ortalamasını geçti (test 1’de 14,61’e karşı 13,76; test 2’de 14,87’ye karşı 13,39). Daha uzun görevlerde sıklıkla tam puan alırken arayüzler, soyut sınıflar ve görsel tabanlı sorularda hâlâ başarısız oldular ([[genai-oop-programming-assessments-2026|Lepp ve Kaimre (2026)]]).
 - **YZ üretimi sınavlar.** [[assessing-quality-ai-generated-exams-field-2025|A large-scale field study]] ve [[ai-vs-human-assessment-efl-tpck-2026|EFL assessment research]], YZ'nin yüksek kaliteli sınav ve değerlendirme görevleri *üretip üretemeyeceğini* inceler — YZ'nin toplayıcı tasarım amaçlı yeni ortaya çıkan bir kullanımı.

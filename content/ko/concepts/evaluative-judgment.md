@@ -1,7 +1,7 @@
 ---
 title: 평가적 판단
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:50:01-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-11-18T10:20:00-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -29,7 +33,7 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 ## 생각해 볼 질문들
 
 - 여러분이 잘 판단할 수 있는 무언가를 떠올려 보십시오. 그 판단을 어떻게 배웠습니까? 명시적으로 가르침을 받았습니까, 만들고 비교하는 과정에서 흡수했습니까? 그리고 그것은 어떻게 평가되어야 하는지를 무엇으로 함축할까요?
-- 루브릭은 기계적으로 적용될 수도 있고 이해될 수도 있습니다. 학생이 기준을 올바로 따르면서도 왜 한 작업이 다른 것보다 나은지 말할 수 없다면, 그 평가가 실제로 측정한 역량은 어느 쪽일까요?
+- [[rubrics|루브릭]]은 기계적으로 적용될 수도 있고 이해될 수도 있습니다. 학생이 기준을 올바로 따르면서도 왜 한 작업이 다른 것보다 나은지 말할 수 없다면, 그 평가가 실제로 측정한 역량은 어느 쪽일까요?
 - [[llm|언어 모델]]이 그럴듯한 해법을 초안으로 작성할 때, 학습자에게 남는 작업은 대체로 판단입니다. 무엇을 유지하고, 무엇을 고치고, 무엇을 버릴지. 그것은 축소된 과제일까요, 아니면 초안을 만드는 것보다 더 요구되는 과제일까요?
 - 학생이 AI 제안을 읽기 좋아서 받아들일 수도 있고, 자신의 검토를 통과해서 받아들일 수도 있습니다. 겉보기에는 제출물이 동일할 수 있습니다. 평가자가 그 차이를 볼 수 있게 하는 것은 무엇일까요?
 - 다기관 실험에서 직접 [[ai-feedback-quality|AI 피드백]]이 가장 큰 수정 이득을 냈으나 판단의 수동적 외주화를 초래할 위험이 있었습니다. 그 절충은 판단을 우회하기보다 기르도록 피드백을 어떻게 설계할지에 대해 무엇을 시사할까요?
@@ -98,6 +102,8 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 
 대체에는 교사 쪽 판본이 있으며, 그것이 여러 작문 교수가 채점의 완전한 외주화에 반대하게 만든 이유입니다. 스물네 명 가운데 다섯 명은 채점이 교사가 학습자를 이해하게 되는 방식이라고 말했고, 따라서 그것을 위임하면 시간만이 아니라 그 이해를 잃습니다([[wu-lam-genai-writing-assessment-professors-2026|Wu and Lam (2026)]]). 스물네 명 가운데 열여덟 명은 인간의 판단을 도구의 오류를 잡아내고 그 책임을 지는 것으로 다뤘습니다.
 
+그 처방은 또한 지금까지 경험적 기록에서 구현된 적이 없습니다. 2022–2026년 연구 65편에 대한 체계적 고찰과 인식론적 네트워크 분석은 AI 산출물을 평가하는 데 필요한 기준을 학습자에게 가르친 연구가 하나도 없음을 발견했습니다. 개입은 멈춤, 설명, 확신 진술을 촉구했을 뿐이며, 피드백 리터러시 스캐폴딩은 어디에도 나타나지 않았습니다([[yu-verification-without-criteria-2026|Yu 외(2026)]]). 그 설계들은 평가 기준을 공급하기보다 전제했습니다.
+
 ## 실천을 위한 함의
 
 - **그것을 결과로 명시하십시오.** AI 산출물을 포함한 작업 품질을 감정하는 것이 중요하다면, 그것을 과제의 부산물로 남겨두지 말고 [[learning-gains|학습 결과]]에 쓰고 평가하십시오.
@@ -109,6 +115,8 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 - **그것을 과정과 구두와 짝지으십시오.** 과정 산출물과 짧은 구두 설명은 최종 산출물이 할 수 없는 곳에서 판단을 행동 속에서 보여주며, 이것이 AI 시대의 평가 재설계가 그것에 의존하는 핵심 이유입니다.
 
 - **이해 부채 탐구로 유지된 판단을 가시화하십시오.** [[judgment-centred-software-engineering-education-2026|Mahmoud (2026)]]는 AI 통합의 모든 층위에서 유지된 역량을 가시화하는 네 가지 가로지르는 의무 — 설명하고, 검증하고, 수정하고, 설명을 제공하는 것 — 를 정의하며, 산출물과 나중에 입증될 수 있는 것을 비교하는 탐구로서 지연된 변경 요청, 코드 설명, 독립적으로 설계된 검사, 결함 위치 파악, 실시간 디버깅을 제안합니다. [[agentic-ai|agentic]] 역량 아래에서 평가 대상은 감독으로 옮아갑니다. 과제 계약, 권한 경계, 샌드박스, 평가 하네스, diff 검토, 롤백, 인간의 책임 귀속입니다. 이는 평가를 가시적 저작에서 가시적 판단으로 옮깁니다.
+
+**산출물을 판단하는 것은 학생을 판단하는 것이 아닙니다.** [[zhang-teachers-judge-creativity-genai-2026|Zhang 외(2026)]]는 GenAI 보조 작업에서 이 구분을 명시적으로 만듭니다. 참신성, 해결성, 미학, 정서에 대한 교사의 산출물 수준 판단 — 중국과 미국의 교사 654명에게 공유된 핵심 — 은 산출물을 서술하는 것이지 그것에 대한 학생의 기여를 서술하는 것이 아니며, 산출물이 AI로 만들어졌을 때 둘은 갈라집니다. 그들은 산출물 기준을 과정 증거 — 프롬프트, 수정 결정, 성찰적 근거 — 와 짝지을 것을 권고하며, 이는 산출물에서 [[process-oriented-assessment|과정 중심]] 판단으로 옮아가는 같은 전환입니다.
 
 ## 흔한 오해
 

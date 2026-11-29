@@ -11,11 +11,15 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: "concepts/learning-design"
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T02:20:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T14:00:44-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -93,6 +97,8 @@ En tre kurser lång MOOC-serie gör designerns eget arbetsflöde till undervisni
 Lärandedesign är den hävstång som avgör om AI ger [[learning-gains|lärandeeffekter]] eller bara AI-uppblåst prestation. Kunskapsbasens evidens är entydig här: **samma AI-verktyg ger stora vinster eller nettoskada beroende på hur lärupplevelsen är designad kring det.** [[instructional-guidance-genai-learning|Hou m.fl.]] visade att ett femstegs promptningsramverk grundat i lärandeteori avsevärt förbättrade högre ordningens kognitiva utfall, medan tillgång till AI ensam inte gjorde det; ramverken [[genai-mindtool-generative-learning|mindtool]] och [[airis-cognitively-activated-ai-physics-2026|AIRIS]] bevarar elevens kognitiva arbete så att varaktiga vinster (snarare än uppgiftseffektivitet) uppstår. Designval som skyddar [[learning-gains]] - strukturering som kräver ett elevförsök, [[formative-assessment]] med oassisterade utfallsmått och pedagogisk struktur som behåller eleven som agent - speglar fältets fynd (se [[learning-gains]]) att AI är en stark vinst när den handleder och en skada när den svarar. Omvänt faller dåligt designade AI-integrerade lektioner offer för [[cognitive-offloading|prestations-inlärningsgapet]], där skenbar framgång döljer uteblivet lärande.
 
 Var ett exempel ligger i förhållande till elevens försök är ett av dessa val: [[worked-examples|bearbetade exempel]] placerade före ett försök ger struktur, medan samma exempel som erbjuds som ett ständigt tillgängligt facit tar bort den övning de var tänkta att förbereda.
+
+Hur ofta designspaken faktiskt används är mätbart: en systematisk genomgång av 71 empiriska studier av pedagogiska chattbotar från 2019 till 2023 fann att 82% infördes utan att förankra sin design i en formell utbildnings- eller lärandeteori. Det gör oförankrad design till en egenskap hos det utplacerade fältet snarare än hos enskilda produkter, och det är argumentet för att koda in pedagogik i arbetsflödet i stället för att lämna den åt modellens gottfinnande ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Praktisk vägledning för designers och utvecklare
 

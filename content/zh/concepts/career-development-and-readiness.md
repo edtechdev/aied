@@ -1,17 +1,21 @@
 ---
 title: 职业发展与就绪度
 created: "2026-08-25T07:46:00-04:00"
-updated: "2026-11-18T03:03:18-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, professional-training]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/career-development-and-readiness
-source_updated: "2026-11-15T09:05:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -41,12 +45,15 @@ connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-em
 
 随着 AI 改造各职业，教育在职业发展中的角色已从授予资格扩展到培养**适应性** —— 在变化中的角色之间穿行、调整并茁壮成长的能力。这一概念把教育连接到可雇佣性，并与[[anxiety-and-stress|焦虑与压力]]相联：职业适应力更强的学生，经历的 AI 焦虑更少。
 
+忽视[[deskilling|去技能化]]的就绪主张，可能比它们所描述的那些技能活得更久。
+
 ## 职业发展与就绪度在研究中的体现
 
 - **职业适应性减少 AI 焦虑。** [[wang-career-adapt-abilities-ai-anxiety-english-2026|Wang（2026）]]显示职业适应力显著地负向预测英语专业学生的 AI 焦虑，且核心自我评价部分中介该关系；低适应组的 AI 焦虑最高。[[duan-ai-anxiety-career-decisions-college-2026|Duan 等]]用 SEM 确认该机制：AI 焦虑主要通过被侵蚀的职业适应性损害职业决策（占总效应的 63.35%），而自我效能只提供有限的缓冲。[[ustun-ai-anxiety-job-finding-anxiety-2026|Üstün 与 Danacıoğlu]]补充道，AI 焦虑与负面的 AI 态度预测 1,057 名学生的毕业后求职焦虑，女性、社科专业与二年级受影响最深。[[dag-ai-perceptions-career-anxiety-health-2026|Dağ 等]]把这一结论扩展到健康科学学生（821 人，r = 0.233）。职业就绪因此是经经验验证的、抵御[[anxiety-and-stress|与职业相关的 AI 焦虑]]的缓冲。
 
 - **就绪追随投入度，而非威胁水平。** 在[[ai-attitude-latent-profiles-career-development-2026|Song 等（2026）]]中，最焦虑的画像仍报告了最高的职业塑造（4.222）与自评可雇佣性（3.964），与那个无显著差异的有利画像并列 —— 因此焦虑水平并未指标职业就绪。
 - **AI 素养是必要的，但不充分。** [[ai-literacy-career-adaptability-business-2026|Testa 等]]主张单靠 AI 素养不足以实现职业就绪 —— 学生还需要适应性与正面的自我评价，这直接把[[ai-literacy|AI 素养]]与职业结果相连。[[ai-literacy-graduate-employability-2026|Hendrawan 与 Lestari（2026）]]用雅加达 455 名应届毕业生做定量检验：职业适应性具有显著的间接效应（β = 0.173），而成长型思维完全不调节该路径，因此起作用的是适应性而非心态。
+- 就绪的一部分是一种可以买到的表现：口语技术面试是一道招聘关卡，针对它的人类辅导每小时要 150 至 300 美元，这把演练对多数学生定价在外，而编程平台只在沉默中训练算法。因此一个多智能体演练平台被框定为一项公平措施，尽管其证据只是一项 30 分钟的可用性与压力实验室研究，而非关于招聘结果的研究（[[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando，2026]]）。
 
 - **中介性的信念是一个具体的未来自我。** 在一项对 1,945 名中国大学生的调查中，AI 素养与感知可雇佣性的关联经由未来工作自我显著性传导（0.503 到 0.201，间接效应 0.117），其强度是经由无边界职业心态（0.034）的三倍多（[[qiu-ai-literacy-employability-career-boundaries-2026|Qiu 等，2026]]）。
 - **一张构念地图，而非一条被测量的路径。** [[kong-ai-employability-cognitive-engagement-2026|Kong 与 Zhang（2026）]]把 46 篇出版物读作一篇批判性叙事综述，并在 AI 支持的学习与可雇佣性之间放入三种学习过程：伴随自我调节的认知投入、伴随动机调节的自我效能，以及作为通往职业探索之桥梁的职业适应性。他们把职业适应性归类为一种职业发展资源，而不是就业结果。由于该综合本身不收集数据，它提供的是可检验的命题而非效应量，而它报告的每一个数字都属于某篇被纳入的研究。例如，一个为期十二周、有 120 名非 STEM 学生参与的英国模块把 AI 资本与毕业六个月后的就业状态联系起来，而非随机化的单一课程设计无法把这一结果归因于该课程。

@@ -1,7 +1,7 @@
 ---
 title: 教育中的人工智能监管
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/regulation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -51,6 +55,7 @@ connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed
 - **伦理作为监管：** [[ethics|伦理]]框架日益发挥监管功能 — [[ai-ethics-education-public-discourse|关于人工智能伦理的公共话语]]塑造政策预期，而[[league-ethical-governance-student-data-2026|学生数据的伦理治理]]表明伦理原则如何硬化成有约束力的规则。
 - **平等与合理调整法：** 过度涵盖的人工智能规则可能与法定职责相撞。[[wright-transcription-not-generation-2026|Wright（2026）]]论证，不区分内容生成与格式转换而禁止“[[generative-ai|生成式人工智能]]”的禁令捕获了人工智能转写工具，并可能触发英国《2010 年平等法》、美国《残疾人法》与澳大利亚《1992 年反残疾歧视法》下的合理调整义务 — 使一项禁令的起草成为监管问题，而不只是学术诚信问题（见[[legal-issues-and-risks|法律问题与风险]]）。[[li-genai-assessment-language-equity-2026|Li（2026）]]把同一冲突延伸到语言背景：不区分合法语言支持与实质替代的评估规则，对把英语作为附加语言使用的学生施加了因队列而偏斜的合规负担，而为纠正这一点而设计的框架通过间接歧视推理加上行政法上“决策者能说明所适用的规则、所依赖的证据以及结果为何相称”的预期来捍卫 — 即复审时对行政决定适用的标准。
 - **合规与问责：** [[student-regulatory-awareness-genai|学生监管觉察]]考察学习者是否真的知道并遵守人工智能规则，而[[dot-framework-survey-2026|技术采用框架]]探讨监管与伦理关切如何影响采用决策。
+- **评估监管：** Ofqual（2024）认为，一个人工智能系统若作为学生作业的唯一评分者，不符合其监管规定，而欧盟《人工智能法》把评价学习成果的系统列为高风险（[[kainth-classification-vs-generative-ai-grading-2026|Kainth，2026）]]）。Kainth 把两者读作一道透明度检验：向学科专家公开、构念相关的特征、可重复性，以及可具体说明的训练数据——按题分类器能通过，而提示式生成评分器通不过。
 
 ## 治理差距
 

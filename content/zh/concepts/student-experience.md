@@ -1,7 +1,7 @@
 ---
 title: 学生体验
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-18T03:06:28-05:00"
+updated: "2026-11-29T14:06:35-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -53,6 +57,8 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 ## 人工智能影响学生的方式
 
 人工智能在认知、动机、[[affective-computing|情感]]、身份、社会与公平维度上影响学生。研究指向**每个维度上都有正向与负向影响**，常常同时发生 —— 方向取决于设计与使用。
+
+2,802 名学生的开放式回答把这一框架按行动者而非按设计重新分类：在 4,271 条编码中，87% 的回答带有正向编码、38.2% 带有负向编码，而正向编码附着在学生自己的学习动作上。仅准确性问题就引来 794 条回答，其中 98.5% 为负向；关于机构教学与评价的 120 条回答有 85.8% 为负向——这把令人沮丧的效应落在机构实践上，而不是工具本身（[[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]）。
 
 ### 认知影响
 
@@ -98,6 +104,10 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 **总体：** 同一个人工智能工具可以支持也可以破坏学生，取决于设计与使用。贯穿始终的护栏是让学习者持续做认知上重要的工作，同时用人工智能做支持（[[scaffolding|支架，而非替代]]），并关注影响的全部范围 —— 不只是表现。有一种配置改变了体验开始的位置：当人工智能生成课程阅读材料本身，而非只是帮做作业时，学生成了自己 [[curriculum-design|课程]] 的审计者。在 [[sidorkin-ai-generated-course-readings-2026|Sidorkin 的 (2026)]] 研究生课程中，学生重视生成文本的情境具体性与可调性，75% 同意他们比在没有人工智能伴侣的可比课程中学到更多，然而他们不得不从上下文推断来源质量，因为维基百科链接与同行评审引用出现在同样的列表里而没有标签，且 24 位调查受访者中有 4 位用了依赖语言，包括一位把自己描述为“在人工智能的安慰与结构上有些共依”。
 
 一名学生体验到的最长期结果 —— 他们是否下学期回来、累积学分并毕业 —— 是制度的而非教学的，而 [[student-support-and-success|学生支持与成功]] 追踪人工智能支持如何影响它们：任务完成容易移动，坚持与毕业则远不容易。
+
+正向画像内部的平均值可以掩盖学生抱怨的东西。在解剖学框架的五维画像中，自主性在收益维度中得分最低，为 5 分中的 3.57，而信息过载与认知压力是学生最常提到的局限——于是把临床整合评为最高的那群人，同时也把这个形式描述为沉重（[[ren-generative-ai-regional-anatomy-framework-2026|Ren 等（2026）]]）。单一满意度数字会把这报告为认可。
+
+96 名本科生对一项必修的 AI 讨论平台在清晰性（1.52）、可靠性（1.22）与效率（1.06）上给出正向评价，但在吸引力（0.54）以及刺激（0.31）与新颖性（0.48）这两个享乐量表上持中立态度，且每个量表的标准差都接近或超过一个量表点（[[colclasure-student-experience-ai-discussion-boards-2026|Colclasure 等（2026）]]）。这种分裂比平均值承载更多信息：一个平台可以值得使用却仍不被喜欢，而单一满意度数字无法区分这两者。
 
 ## 关联
 

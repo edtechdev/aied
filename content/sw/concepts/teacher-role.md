@@ -1,7 +1,7 @@
 ---
 title: Kufundisha
 created: "2026-10-13T14:30:00-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:58:54-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -113,6 +117,8 @@ Majukumu haya yanaunganisha kazi ya mwalimu na [[distributed-cognition|akili ili
 - **Mtafsiri wa utawala hadi masharti ya darasa.** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez, Reyes Ortiz na Torrez Meruvia (2026)]] wanasanisha vyanzo 137 katika jukumu la *uongozi wa kifalsafa* lenye awamu tatu: hukumu ya kimaadili kabla ya matumizi, mwongozo wa kufundisha wakati wake, na tafsiri ya sera. Hapa mwalimu anabadilisha mwongozo wa kimataifa — faragha, uwazi, uwajibikaji — kuwa masharti ya ilani, masharti ya tathmini na katazo wanafunzi wanaoweza kuona likitekelezwa. Mfano halisi wa mapitio unaweka taarifa zinazomtambulisha mtu nje ya ilani na kufanya uigaji uwe wazi badala ya kutangazwa. Jukumu hilo linatolewa kwa hoja badala ya kupimwa: mapitio hayaripoti jaribio la kama uongozi wa kifalsafa hubadilisha mazoezi.
 
 - **Maamuzi yanayosaidiwa na AI yanakusanyika pale data ya tabia inapatikana.** [[ai-supported-lecturer-decision-making-2026|Köroğlu na wenzake (2026)]] walipitia masomo 27 ya kiufundi (2016–2025) na walitambua aina nane za maamuzi ya wato wafundishaji, wakipata msaada wa AI umejizatiti kwenye maamuzi ya mafundisho, [[feedback|maoni]] na [[assessment|tathmini]] wakati maamuzi ya mtaala, mazingira ya kujifunza, hisia, maadili na utawala yalisaidiwa kidogo. Dashibodi za [[learning-analytics|uchanganuzi wa kujifunza]] zilikuwa mfumo wa kawaida zaidi, zikiendesha maandishi na data ya kumbukumbu kuwa viashiria vya tabia vya utendaji na mwingiliano; data ya [[multimodal|multimodal]] na inayotegemea mwingiliano, mifumo ya wakala na matokeo ya ufahamu, utambuzi, [[motivation|motisha]] na hisia yote yalikuwa ya kipekee kwa kulinganishwa katika mkusanyiko uliopitiwa. Kusomo kwa vitendo kwa wato wafundishaji ni kwamba nafasi ya maamuzi ambayo zana ya AI inafungua ina mipaka ya data inayoonyesha, kwa hivyo uteuzi wa zana pia ni uchaguzi wa maamuzi gani ya kufundisha yanapata rasilimali.
+
+Kubadilishwa kunakataliwa na kila kundi lililoulizwa, na kile kinachoonwa kuwa cha kukabidhiwa ni kidogo. Miongoni mwa washiriki 20 waliochukuliwa kutoka kwa waelimishaji, wanafunzi, na watengenezaji wa kielimu, teknolojia ilifasiriwa kama msaada badala ya ubadilishaji: sehemu pekee ya jukumu ambayo washiriki wangeikabidhi ni uwasilishaji wa taarifa, huku hukumu, utambuzi, na uwajibikaji vikielezwa kuwa vinapanuka badala ya kupungua ([[krebs-educator-roles-higher-education-interviews-2026|Krebs na wenzake, 2026]]). Msongo katika maelezo hayo ni wa ndani yake: washiriki hao hao walieleza jukumu kuwa linakua na kuwa gumu zaidi kuweka mipaka, jambo ambalo halingani na hadithi ya kubadilishwa wala na hadithi rahisi ya uongezaji.
 
 ## Jinsi wato wafundishaji wanapaswa kubadilisha mazoezi yao ya kufundisha kwa AI
 

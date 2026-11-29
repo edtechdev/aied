@@ -1,7 +1,7 @@
 ---
 title: "Elimu ya Msingi"
 created: "2026-11-29T03:20:00-05:00"
-updated: "2026-11-29T03:20:00-05:00"
+updated: "2026-11-29T14:05:13-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -10,10 +10,14 @@ confidence: medium
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [ai-elementary-language-education-review-2026, guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, age-tiered-ai-literacy-guidebooks-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, human-ai-complementarity-social-emotional-learning-2026]
 translation_of: concepts/primary-education
-source_updated: "2026-11-22T14:15:40-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -114,6 +118,7 @@ Ramani ya kimfumo ya utafiti wa sayansi ya msingi inafikia tatizo lilelile kutok
 - **Amua data inapoishi kabla ya kuchagua modeli.** [[llm|Modeli ndogo ya lugha]] ya vigezo bilioni 1 hadi 13 inayohifadhiwa shuleni, inayofikika tu kwenye mtandao wa shule na trafiki ya nje ikikatazwa, inabadilisha kina cha ufikiri kwa faragha ya usanifu. Jaribio ni kama viongozi wanaweza kueleza na kudhibiti kinachotokea kwa data ya watoto ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar na Iqbal, 2026]]).
 
 - **Chukulia ujuzi, si upatikanaji, kama kianzio cha [[equity-in-ai-education|usawa]].** Kati ya wanafunzi 4,497 wa darasa la 6 nchini Uholanzi, ujuzi wa kidijitali badala ya kiwango cha matumizi ya AI ulipatanisha uhusiano kati ya asili na [[learning-gains|mafanikio]] ([[ai-divide-ses-personality-primary-education-2026|Wang na wenzake, 2026]]).
+- Walimu wanane wa msingi nchini Korea Kusini wenye msingi mdogo wa sayansi ya kompyuta walikutana kila wiki mbili kwa miezi sita na kuhamia kutoka kuchagua zana hadi kujenga vizalishaji vyao vya maswali, programu za kukusanya data, na wenzi wa mazungumzo ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Walielezea mafunzo ya teknolojia ya mara moja kama kitu ambacho hawakurudia baadaye, na walihusisha mabadiliko hayo na uzoefu mdogo uliofanikiwa na mahali pa kudumu pa kuleta kazi isiyokamilika.
 
 ## Miunganisho
 

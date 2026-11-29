@@ -1,7 +1,7 @@
 ---
 title: 学习理论
 created: "2026-08-16T03:36:31-04:00"
-updated: "2026-11-18T03:03:49-05:00"
+updated: "2026-11-29T14:05:37-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -55,6 +59,8 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 一项 2026 年对 163 项生成式人工智能研究的系统综述把文献映射到五种理论传统，发现建构主义与联结主义设计占主导，行为主义的强化设计则大体局限于小学阶段的自适应平台（[[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya 与 Saravanan，2026]]）。其综述者是从研究所描述的做法中推断每一项研究的理论的，因为原始研究很少点明所用理论——这本身就是关于该领域如何报告理论的一项发现。
 
+一旦智能体开始在不被要求的情况下行动，理论缺口就进一步扩大。[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 等人（2026）]]编码了 170 篇智能体式人工智能教育论文，发现 153 篇（90.0%）不涉及任何学习理论，6 篇（3.5%）指名一种理论，164 篇（96.5%）除浅层提及之外没有任何整合。核心框架几乎缺席：[[cognitive-offloading|认知负荷]]只在一篇论文中出现，而图式理论与[[sociocultural-learning|社会文化理论]]一篇都没有——尽管这三者都直接关乎一个智能体应如何安排节奏、组织结构并中介教学。该综述提出支架预期、自主性负荷与分布式自主，作为把既有框架扩展到会主动发起行动的智能体之上的构念。
+
 ## 学习理论与学习增益
 
 学习理论最终由其结果来评价，而[[learning-gains|学习增益]]正是理论遇上证据之处。每种理论对*什么算作*学习、以及如何测量它，都有不同的预测：行为主义预测在操练–反馈任务上的可观察表现增益；建构主义预测可迁移到新问题的更深理解；社会文化理论预测参与与中介式[[problem-solving|问题解决]]上的增益；而认知负荷理论预测只有教学尊重工作记忆限度时才有增益。因此，测量选择决定了评价能够确认哪一种理论的预测。在人工智能时代，人工智能辅助的表现与无辅助[[learning-gains|学习增益]]之间的显著分歧（参见[[generative-ai-reduced-study-time-math|Rismanchian 等（2026）]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等（2026）]]）可以通过这一透镜来读：行为主义的读法把虚高的作业分数视为成功，而聚焦持久理解的建构主义读法，把同样的证据视为学习的失败。
@@ -82,7 +88,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 ## 理论之间如何关联
 
-学习理论不被当作抽象哲学，而是每一个都扎根于使用它的"人工智能教育"研究之中。[[constructivist|建构主义]]与[[behaviorism|行为主义]]页面记录了人工智能设计如何体现（或背叛）每一种理论；认知负荷理论、[[self-regulated-learning|自我调节学习]]、[[metacognition|元认知]]与[[transfer-of-learning|学习迁移]]把理论连接到具体的人工智能机制与结果。这镜像了其他总括领域（如[[feedback|反馈]]与[[assessment|评估]]）的处理方式——一个由相互作用的概念构成的连贯系统，而非彼此孤立的页面。
+学习理论不被当作抽象哲学，而是每一个都扎根于使用它的"人工智能教育"研究之中。[[constructivist|建构主义]]与[[behaviorism|行为主义]]页面记录了人工智能设计如何体现（或背叛）每一种理论；认知负荷理论、[[self-regulated-learning|自我调节学习]]、[[metacognition|元认知]]与[[transfer-of-learning|学习迁移]]把理论连接到具体的人工智能机制与结果。这镜像了其他总括领域（如[[feedback|反馈]]与[[assessment|评估]]）的处理方式——一个由相互作用的概念构成的连贯系统，而非彼此孤立的页面。边界值得点明：[[learning-environments-as-systems|作为系统的学习环境]]并不是一种学习理论。它不对学习者内部发生什么作出主张；它把环境当作一个多层级系统，并追问干预与测量应如何安置于其中。
 
 ## 学习理论与"关于人工智能的教育"
 
@@ -94,7 +100,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 与经典家族并列，还有一批理论专门论述"与人工智能系统一起学习"，它们承载着旧理论未加展开的设计意涵。[[yan-agentivism-learning-theory-ai-2026|能动主义（Agentivism，Yan 与 Gašević，2026）]]是一个中层例子。它把学习定义为人类能力的持久增长，而非任务的顺利完成，并命名了四种机制：被委托的能动性、认识上的监控与验证、重构性内化，以及在支持减少时的迁移。它还陈述了六个可检验的命题，其中之一是：那种保留了学习者对问题框定、标准设定与论证之责任的人工智能支持，比直接交付答案的支持产生更强的学习。
 
-[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed（2026）]]的**教学共生（Pedagogical Symbiosis）**提出了一个更强的本体论主张：学习者是一个*后人类*实体，其认知是混合的而非工具辅助的，由四条原则组织：认知卸载与增强、认识上的共同建构、元认知共生与动态身份形成；它以一份共生作品集量规和一种"认知编舞者"[[teacher-role|教师角色]]付诸操作；它明确未被检验。
+[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed（2026）]]的**教学共生（Pedagogical Symbiosis）**提出了一个更强的本体论主张：学习者是一个*后人类*实体，其认知是混合的而非工具辅助的，由四条原则组织：认知卸载与增强、认识上的共同建构、元认知共生与动态身份形成；它以一份共生作品集[[rubrics|量规]]和一种"认知编舞者"[[teacher-role|教师角色]]付诸操作；它明确未被检验。
 
 ## 实践启示
 

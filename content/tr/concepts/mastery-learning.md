@@ -6,12 +6,16 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-10-14T22:25:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -40,6 +44,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 
 Ustalık öğrenmesi, başarının sabit tutulması gerektiğini, zamanın ve desteğin değişmesi gerektiğini savunur: öğrenenler küçük, iyi sıralanmış birimler üzerinde çalışır ve ne öğrendiklerine bakılmaksızın yukarı taşınmak yerine bir ustalık ölçütünü karşılayana kadar düzeltici geri bildirim alır. Bloom’un yeniden çerçevelemesi, sık [[formative-assessment|biçimlendirici değerlendirme]] ve yeterliliğin açık bir tanımını öğretimin merkezine yerleştirir; ve tam olarak bu kombinasyon — tanı koyma, geri bildirim, uyarlamalı ilerleme hızı — [[adaptive-learning|uyarlanabilir öğrenme]] ve [[intelligent-tutoring|akıllı özel öğretim]] tarafından otomatikleştirilendir. Bu nedenle YZ, ustalık yaklaşımlarının uygulanabilirliğini genişletir ve üretilen geri bildirimin bunu sertifikalandırmaya yetecek kadar iyi kalibre edilip edilmediği sorusunu keskinleştirir.
 
+Ölçüt düzeyinde yardımsız performans, [[deskilling|beceri körelmesi]] için de pratik testtir.
+
 ## Kökenler ve Temel Fikir
 
 Bloom’un ustalık öğrenmesi, öğretimin amacını "öğrencileri yeteneğe göre ayırmaktan" "ilerlemeden önce yeterliliği sağlamaya" taşıdı. Geleneksel öğretimin zamanı sabit, başarıyı değişken olarak ele aldığı yerde, ustalık öğrenmesi bunu tersine çevirir: başarı sabit tutulur, zaman, geri bildirim ve alıştırma değişmesine izin verilir. Öğrenenler küçük, iyi sıralanmış birimler üzerinde çalışır ve — en önemlisi — ustalık ölçütünün altında kaldıklarında yine de yukarı taşınmak yerine düzeltici geri bildirim alırlar. Bu, [[formative-assessment|biçimlendirici değerlendirme]]’ı modelin kalbine yerleştirir — bir öğrencinin ilerlemeye hazır olup olmadığını teşhis eden sık, düşük riskli kontroller — ve koltuk süresine değil gözlemlenebilir performansa bağlı [[assessment|değerlendirme]]’ın açık bir kavramını önkoşul edinir.
@@ -62,7 +68,7 @@ Son olarak, kanıt, YZ tarafından üretilen desteğin tekdüze biçimde yararl�
 
 - **Paylaşımlı denetimli ustalık öğrenmesi, öğrenenin görev seçimi stratejisi kadar verimlidir.** Bir simülasyon çalışması (koşu başına 1.000 [[simulating-students|simüle öğrenci]], gerçek MathTutor ve DataShop kayıtlarına uydurulmuş AFM ve BKT parametreleri) dokuz görev seçimi stratejisini karşılaştırdı. Verimlilik bir mertebe farkla değişir: en kötü durumda ustalık kaybı en küçük olan beceriyi seçen riskten kaçınan "En Kötü Durum Kaybını En Aza İndir" stratejisi, denklem çözmede 30,28 kat fazla alıştırma üretir (grafik yorumlamada 28,93 kat), diğer stratejilerde ortalama 1,73 ± 0,38’e karşılık. Hedefli sistem kısıtları onu cerrahi bir şekilde kurtarır: görev seçimi kısıtları fazla alıştırmayı 12,88/14,46 kata indirir, soru seçimindeki "Daha Zor Olanı Tercih Et" önyargısı ise 1,98 kata (Cohen’s d = 1,86) indirir — hâlihazırda verimli stratejiler ise etkilenmez. Tasarım çıkarımı: kısıtlar strateji-farkında olmalı, iyi olanları vergilendirmeden patolojik öz-düzenleyicileri korumalı ve simülasyon-önce yeniden tasarım, çözümü keşfetmek için öğrencileri 30 kat fazla alıştırmaya maruz bırakmaktan kaçınmalıdır. ([[simulating-learner-task-selection|Noh, 2026]])
 
-Standartlara dayalı notlama, ustalık öğrenmesinin değerlendirme karşılığıdır ve [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]], bunu yükseköğretim eğitimcilerinin benimseyebileceği "öğrenmeye yönelik değerlendirme" ile uyumlu beş yenilikçi uygulama arasında tanımlar — ancak onu yönetim-eğitimi söyleminde neredeyse hiç bulunmadığını görürler. Bunu normatif engellere bağlarlar: norma-referanslı "eğri üzerinden notlama", dışsallaşmaya yönelik sinyalleme (sıralamalar, stajlar, akreditasyon) ve öğrencilerin araca dayalı zihniyeti, ustalık odaklı, notasız yaklaşımlara direnir. Önerileri kademeli denemelerdir — örneğin ölçeklendirmeden önce tek bir görev için standartlara dayalı rubrikler sunmak — program düzeyinde koordinasyon ve belgelenmiş Öğretmenlik ve Öğrenimi alanındaki bilimsel çalışmalara (Scholarship of [[teacher-role|Teaching]] and Learning) ilişkin kanıtlarla desteklenir.
+Standartlara dayalı notlama, ustalık öğrenmesinin değerlendirme karşılığıdır ve [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]], bunu yükseköğretim eğitimcilerinin benimseyebileceği "öğrenmeye yönelik değerlendirme" ile uyumlu beş yenilikçi uygulama arasında tanımlar — ancak onu yönetim-eğitimi söyleminde neredeyse hiç bulunmadığını görürler. Bunu normatif engellere bağlarlar: norma-referanslı "eğri üzerinden notlama", dışsallaşmaya yönelik sinyalleme (sıralamalar, stajlar, akreditasyon) ve öğrencilerin araca dayalı zihniyeti, ustalık odaklı, notasız yaklaşımlara direnir. Önerileri kademeli denemelerdir — örneğin ölçeklendirmeden önce tek bir görev için standartlara dayalı [[rubrics|rubrikler]] sunmak — program düzeyinde koordinasyon ve belgelenmiş Öğretmenlik ve Öğrenimi alanındaki bilimsel çalışmalara (Scholarship of [[teacher-role|Teaching]] and Learning) ilişkin kanıtlarla desteklenir.
 
 ## Yaygın yanlış anlamalar
 

@@ -1,7 +1,7 @@
 ---
 title: 教育技术平台
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-11-29T14:08:06-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -78,6 +82,8 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 
 - **LMS API限定了游戏集成平台能评估什么。** 一个从Blackboard内容生成可玩世界的高度游戏化试点，无法渲染选择题或开放题，因为学生作用域的token不返回题目内容，也不存在用于提交运行时答案的端点（[[hypergamification-game-engine-lms|Yusubov等人，2026]]）。
 - **隔离与成本是平台设计变量。** VISMATIC把无根容器（与JupyterHub不同，它阻止横向移动与主机失陷）与API级进程遥测配对，在单个标称支持10至20人的Raspberry Pi 5节点上运行19名学生和1,880条记录事件（[[vismatic-secure-sandbox-cs-education|Arroyo等人（2026）]]）。
+
+平台可以治理受评作业在何时、何地进行，而不只是评什么：saval.app 在设计上只限课堂使用，教师会在排定的辅导课期间启动一个针对本次会话的测验码。凭借禁止复制粘贴与每次会话后可查询的审计轨迹，诚信问题被交付信封本身消解，而不是由检测器来回答（[[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]）。
 
 ### AI原生平台正在重塑在线教育
 

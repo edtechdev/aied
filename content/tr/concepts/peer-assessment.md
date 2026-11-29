@@ -1,7 +1,7 @@
 ---
 title: Akran Değerlendirmesi
 created: "2026-10-14T08:02:11-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -33,9 +37,9 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 ## Üzerinde Düşünülecek Sorular
 
 - Bir zamanlar çalışmanızın bir akranınız tarafından değerlendirildiğini — ya da sizin onun çalışmasını değerlendirdiğinizi düşünün. Hangisinden daha çok şey öğrendiniz: geri bildirim vermekten mi, onu almaktan mı, ve neden?
-- Neden bir öğrencinin geri bildirimi, YZ geri bildiriminden daha bağlam farkında ve duygusal olarak destekleyici olabilir, YZ geri bildirimi ise daha tutarlı ve ölçüt odaklıyken? İkisi birbirini nasıl tamamlayabilir?
+- Neden bir öğrencinin geri bildirimi, YZ geri bildiriminden daha bağlam farkında ve duygusal olarak destekleyici olabilir, YZ geri bildirimi ise daha tutarlı ve [[rubrics|rubrik]] odaklıyken? İkisi birbirini nasıl tamamlayabilir?
 - Akranlar güçlü çalışmaları düşük notlamaya, YZ ise zayıf çalışmaları şişirmeye eğilimlidir. Eğer ikisi de tüm kalite aralığında güvenilir biçimde doğru değilse, iki kaynaktan gelen bir not ne için kullanılmalıdır?
-- Akran değerlendirmesi büyük ölçüde [[scaffolding|i̇skeleleme]]'e — iskelelemeye, yani kademeli desteğe — ve net ölçütlere bağlıdır; arkadaşlık önyargısı ve toplumsal [[anxiety-and-stress|kaygı]], eğitilmemiş akran incelemesini hiç olmamasından daha kötü yapabilir. Sizin bağlamınızda yeterli eğitim aslında neye benzer?
+- Akran değerlendirmesi büyük ölçüde [[scaffolding|iskelemeye]] ve net ölçütlere bağlıdır; arkadaşlık önyargısı ve toplumsal [[anxiety-and-stress|kaygı]], eğitilmemiş akran incelemesini hiç olmamasından daha kötü yapabilir. Sizin bağlamınızda yeterli eğitim aslında neye benzer?
 - YZ organizasyon ve yapı üzerine yorumlar taslak haline getirebiliyorsa, bu akran değerlendirmesini gereksiz kılar mı — yoksa akranları, yalnızca onların verebileceği özgün, kitle farkında geri bildirim vermeye özgürler mi?
 - GenAI destekli akran geri bildirimi, yalnızca istek metni iskelelemesi eklendiğinde, bir çalışmada sıradan akran geri bildiriminden daha iyi performans gösterdi. Orada iskelelenen nedir — YZ mi, öğrenci mi, yoksa değerlendirme mi?
 - YZ tarafından üretilen geri bildirimi eleştirel biçimde değerlendirmek, YZ okuryazarlığı ve yazınsal etkinlik geliştirmek olarak tanımlanmaktadır. Makineler çalışmalarımız üzerine giderek daha fazla yorum yaparken kendi çalışmanız üzerinde etkinliğe sahip olmak ne anlama gelir?
@@ -73,6 +77,8 @@ Baskın tasarım deseni akranı merkezde tutar ve çevresine YZ ekler. Peer and 
 Aynı 2024 uygulamasının ikinci bir yazımı, yansımaları öğrencilerin geri bildirimi nasıl puanladığından çok aracı nasıl adlandırdığı açısından okur. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman ve ark. (2026)]], 13 bölüm ve 10 kurstaki revizyon yansımalarını kodlamış ve öğrencilerin yalnızca yaklaşık yarısının istek metninin sunduğu insanbiçimci rollere başvurduğunu bulmuştur: özel ders öğretmeni (\%28,6) ve işbirlikçi (\%23,1). Geri kalanlar araç ya da kaynak (\%9,9), arkadaş ya da akran (\%7,7), robot ya da bilgisayar (\%7,7) ya da kendi şemalarını seçmiştir. Yazarlar bu yerleştirmeyi meselenin kendisi olarak okur: öğrenciler sohbet botunu, merkezinde öğrencinin, akranların ve öğretim elemanının bulunduğu bir yazma ekolojisinin çevresine yerleştirir.
 
 Desen, profesyonel yazmaya da genelleşir. [[gift-ai-pairr-business-writing-2025|MacArthur ve ark. (2025)]], PAIRR'ı üst düzey bir işletme yazma kursuna uyguladı; beş büyük ödevin her biri bir taslak, kitle analizi, 2–3 akran tarafından yapılan inceleme ve revizyon gerektiriyordu (kayıtlı 46 öğrencinin 34'ü katıldı; %69 çok dilli). Öğrenciler YZ geri bildirimine değer verdi ama onu bazen aşırı genel buldu ve akranların bağlamsal bilgisine değer verdi — "meslektaşlarım onu işverenin bakış açısıyla değerlendirdi… ChatGPT bunu o kadar yapmadı." Daha büyük PAIRR çalışmasındaki kodlanmış yansımaların dörtte biri, YZ geri bildirimine ilişkin şüphecilik veya yanlışlıklar bildirdi; yazarlar bunu gelişmekte olan YZ okuryazarlığı olarak okudu. Çalışma betimleyici ve kursa özgüdür.
+
+Bağlayıcı kısıt kalite değil, benimsemeydi. Öğrenci katkısına dayalı (learnersourcing) bir platformdaki satır içi asistan, 433 öğrenci genelinde kendi kalite ölçütlerinin çoğunu karşılayan geri bildirim üretti; ancak öğrenciler 7670 örneğin yalnızca %9'unu revize etti ve tamamlama üzerinden notlandırılan geri bildirim onlara harekete geçmek için bir neden vermedi ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov ve ark., 2026]]).
 
 ## Akran geri bildirimi ve grup değerlendirmesinde iskeleleme olarak GenAI
 

@@ -1,7 +1,7 @@
 ---
 title: YZ Geri Bildirim Kalitesi
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T14:02:24-05:00"
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 type: concept
@@ -10,10 +10,14 @@ technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, feedback, formative-assessment]
 confidence: high
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -47,7 +51,7 @@ YZ geri bildirim kalitesi yalnızca doğrulukla ilgili değildir. Etkili geri bi
 
 ## YZ geri bildirim kalitesi araştırmada nasıl görünüyor
 
-- **İnsan geri bildirimiyle karşılaştırılabilirlik:** [[ai-generated-feedback-higher-ed|Studies in higher education]], YZ tarafından üretilen geri bildirimin kabul edilebilir ve destekleyici — öğretmen geri bildirimiyle karşılaştırılabilir — olarak deneyimlendiğini buluyor. Ancak kabul edilebilirlik öğrenme etkililiğini garanti etmez. PRISMA kılavuzeli 42 ampirik çalışmanın (2023–2025) bir [[meta-analysis-systematic-review|systematic review]] de [[llm|büyük dil modelleri]] notlama ve geri bildirim kalitesini göreve koşullu buluyor — ayrıntılı rubriklerle kısa, iyi yapılandırılmış cevaplarda insan değerlendiricileriyle örtüşürken karmaşık, açık uçlu veya [[multilingual-learning|multilingual]] çalışmalarda bozulur, geri bildirim bazen çok genel veya notla uyumsuz olur — ve notlama ile geri bildirim kalitesinin belirleyici unsurları olarak istek metni kalitesi, rubrik ayrıntısı, model sürümü ve değerlendirme dilini belirler ([[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa, 2026]]).
+- **İnsan geri bildirimiyle karşılaştırılabilirlik:** [[ai-generated-feedback-higher-ed|Studies in higher education]], YZ tarafından üretilen geri bildirimin kabul edilebilir ve destekleyici — öğretmen geri bildirimiyle karşılaştırılabilir — olarak deneyimlendiğini buluyor. Ancak kabul edilebilirlik öğrenme etkililiğini garanti etmez. PRISMA kılavuzeli 42 ampirik çalışmanın (2023–2025) bir [[meta-analysis-systematic-review|systematic review]] de [[llm|büyük dil modelleri]] notlama ve geri bildirim kalitesini göreve koşullu buluyor — ayrıntılı [[rubrics|rubriklerle]] kısa, iyi yapılandırılmış cevaplarda insan değerlendiricileriyle örtüşürken karmaşık, açık uçlu veya [[multilingual-learning|multilingual]] çalışmalarda bozulur, geri bildirim bazen çok genel veya notla uyumsuz olur — ve notlama ile geri bildirim kalitesinin belirleyici unsurları olarak istek metni kalitesi, rubrik ayrıntısı, model sürümü ve değerlendirme dilini belirler ([[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa, 2026]]).
 - **LLM tarafından üretilen ders materyalleri insan yapımı olanlarla eşleşti — geri bildirim varken.** [[lin-rag-lesson-generation-tutor-training-2026|Lin et al. (2026)]], küratörlü araştırma kaynakları üzerinde [[rag|geri çağırma destekli]] bir boru hattıyla senaryo tabanlı öğretmen eğitim dersleri üretmiş ve bunları dikkatle elle yazılmış derslere karşı rastgele bir sekiz koşullu deneyde (N = 208) karşılaştırmıştır. İnsan yapımı ders daha yüksek son test performansı üretmiştir (0,793 / 0,730’e karşı), ancak yalnızca geri bildirim olmayan koşulda; anında açıklayıcı geri bildirimle kaynak farkı ortadan kalkmış ve geri bildirimin genel bir ana etkisi olmamıştır. İçerik üretimi için bulgu, insan-LLM boşluğunun bir iskeleleme boşluğu olduğunu öne sürer: üretilen materyaller, öğrenme ortamı dersin kendisinin sağlamadığı açıklayıcı geri bildirimi temin ettiğinde rekabetçidir.
 
 Öğrenci algılı kalite, kabul edilebilirlikten daha karışıktır: 93 üniversite öğrencisinden 77’si YZ geri bildirimini anlaşılması kolay bulmuş, 68’i tekrarlayan ve 79’u kendi kendini çürüten bulmuştur; yalnızca 31’i karmaşık veya yaratıcı yazımı notladığını kabul etmiş ve notun %40’ının etkili olduğu nihai bir ödevde insan notlamasını %81,7 tercih etmiştir ([[when-students-prefer-ai-scoring-feedback-2026|Yildirim-Erbasli et al. (2026)]]).
@@ -106,6 +110,8 @@ YZ–öğretmen uzlaşması tek bir yazma görevi içinde konuya bağlıdır: ke
 
 Üslup, bedeli olan bir kalite boyutudur: aynı modelle, yönlendirici geri bildirim temel özellikleri önceliklendirme ve özgüllük üzerinde daha yüksek puan almış; [[socratic-method|Sokratik]] geri bildirim ise anlama izlemeyi yükseltmiş — yönlendirici geri bildirim daha yüksek bilişsel yük taşımıştır ([[agent-type-feedback-style-self-directed-learning-2026|Han et al. (2026)]]).
 
+- **Yüzeysel doğruluk kazanımları argümantasyona ulaşmaz.** 44 çalışmanın (yaklaşık 28.400 öğrenci, 19 ülke) PRISMA meta-analizi, uyarlanabilir geri bildirim sistemleri için orta düzeyde havuzlanmış bir etki (g = 0,42) ama dik bir eğim bulmuştur: dil bilgisi ve yüzeysel doğruluk en çok iyileşirken (g = 0,74) argümantasyon kalitesi anlamlı bir etki göstermemiştir (g = 0,09) ([[al-washahi-ai-adaptive-feedback-meta-analysis-2026|Al Washahi, 2026]]).
+
 Geri bildirimin *üretiliş* biçimi de bu listeye aittir. Argüman düzenine sahip denemeler için modüler bir otomatik yazma değerlendirme sisteminde, 90 öğretmen etiketli deneme üzerinde denetimli [[llm-training-and-fine-tuning|ince ayar]] kullanılamaz geri bildirim üretmiştir — ince ayarlanmış GPT-4o, her çıkarımda 8.000 belirteçlik bağlam penceresini aşmış ve ince ayarlanmış LLaMA-3.3-70B ayrıştırılamayan JSON yaymıştır. Doğrudan Claude 3.7’ye istek metni vermek ise, öğretmenlerin %94,69’unu gerekli ve etkili bulduğu 40 deneme üzerinde 630 mikro yorum üretmiştir; yazarlar, deterministik olmayan bir üretme görevi için ince ayarın istek metni vererek çalışmayı geçebileceği sonucuna varmışlardır ([[wraft-automated-writing-evaluation-argumentative-2026|Labib et al., 2026]]).
 
 Öğreneni canlandıran model, karşılaşmayı yargılaması gereken model değildir. [[kim-ai-simbot-nursing-communication-2026|Kim ve Pankhania’nın (2026)]] YZ SimBot’unda 98 hemşirelik öncesi öğrencisi, GPT-4o tarafından canlandırılan 17 yaşında sanal bir hasta ile görüşmüş ve bu modelin geri bildirimi fakülte rubrine karşı yanlış ve aşırı olumlu çıkmıştır. Değerlendirici rolü O3-mini’ye geçmiş; bu model, rubriğe daha iyi oturan yargılar vermiş ve tüm konuşma boru hattı için öğrenci başına kabuca elli sent maliyet doğurmuştur. Kişilik sadakati ile değerlendirme doğruluğu ayrı gerekliliklerdir ve tek bir dağıtımın her ikisini de karşıladığı varsayılamaz.
@@ -124,6 +130,9 @@ YZ geri bildirim kalitesi, bilgi tabanında yakalanan birden fazla boyutu kapsar
 
 - **[[ethics|Etik]] ve şeffaflık:** İlk sıradaki 50 üniversiteden yalnızca 14’ü öğretmenlerin geri bildirim için YZ kullanımına ilişkin özgül rehberliğe sahipti ve öğrenciler açıklanmayan YZ geri bildirimini “samimiyetsiz” olarak tanımladı — şeffaflık ve rıza, geri bildirimin kabul edilip edilmediğini yalnızca doğru olup olmadığından bağımsız olarak şekillendirir ([[luo-eaton-ai-student-feedback-ethics-2026|Luo & Eaton (2026)]]).
 - **Kalibrasyon:** Sistem ne zaman belirsiz olduğunu biliyor mu? ([[automated-assessment|Confidence Aware AI Assessment]])
+- **Öğrenci kafasının karıştığını söyledikten hemen sonra ne yardımcı olur?** 1.718 doğal özel ders etkileşiminde somut açımlama — benzetmeler, karşılaştırmalar, çözümlü örnekler — anlayışın geri kazanılması olasılığını iki katına çıkarmış, daha uzun yanıtlar ise yeniden kafa karışıklığını artırmıştır; teşvik ve özür ise saptanabilir bir ilişki göstermemiştir ([[sharmin-micro-level-ai-feedback-studychat-tutoring-2026|Sharmin ve ark. (2026)]]).
+
+Mimari, yazarlıktan daha önemli olabilir. [[yap-liu-ai-hybrid-feedback-performance-2026|Yap ve Liu (2026)]], eğitimcilerin ölçütlerden, madde eşlemelerinden ve performans bantlarından kural tabanlı geri bildirim yazmasını sağlamış, ardından bir modeli yalnızca bunu ileri beslemeyle genişletmek için kullanmıştır. Öğrenciler bu melez geri bildirimi genel olarak tamamen YZ tarafından üretilen geri bildirimden farklı puanlamamış, ancak orta düzey performans gösterenler yalnızca YZ sürümünü tercih ederken güçlü performans gösterenler melez sürümü daha yüksek puanlamıştır.
 
 - **Doğrulayıcı tarafından puanlanan yayım ölçütleri.** LearnLens, üretilen geri bildirimi bilimsel doğruluk, açıklık ve özgüllük üzerinden puanlar ve her ölçüt bir eşiği geçene kadar bir doğrulama-revizyon döngüsü yineler; model ailesi önyargısını önlemek için üreticiden *ayrı* bir temel model kullanır; puanlaması MSE üzerinde her temel çizginin %8–13 altında kalmıştır (3,190) ([[zhao-learnlens-feedback-educators-loop|Zhao et al. (2025)]]).
 - **Öğrenenin kendi dilinde anlaşılabilirlik.** Geri bildirim yalnızca öğrenen işareti değil, açıklamayı izleyebildiğinde bir boşluğu kapatır. Ulusal teknik eğitim müfredatları üzerinde ince ayarlanmış yerelleşmiş bir model olan Kwara-STEM AI Tutor, öğrencileri cevapları ele vermek yerine yönlendirmiş ve karmaşık teknik terimleri Yoruba veya Nupe’ye çeviren bir “Açıkla” özelliği sunmuştur; böylece gerçek zamanlı düzeltme öğrenenin kendi dil bağlamında yere ulaşmıştır ([[real-time-ai-feedback-technical-skills-2026|Muritala, Ahmed & Olumorin, 2026]]). Kendi dilinde açıklama, eşzamanlı geri bildirimin yararlılığının bir koşuludur, dekoratif bir ek değil.
@@ -133,7 +142,13 @@ YZ geri bildirim kalitesi, bilgi tabanında yakalanan birden fazla boyutu kapsar
 - **Aynı boyutların okur tarafı.** Yirmi dört üniversite yazma profesörü çıktıyı karmaşık, aşırı uzun, belirsiz ya da uygulanamaz olarak betimledi; ikisi, önce zayıflıklara bakmaları söylenmedikçe çıktının güçlü yanları övdüğünü belirtti ([[wu-lam-genai-writing-assessment-professors-2026|Wu ve Lam (2026)]]). Yedisi, kabul edilebilir geri bildirime ulaşmanın yinelenen istem yazmayı gerektirdiğini, bunun da iş yükü kazancının sağlamayı amaçladığı zamanı tükettiğini söyledi.
 - **Uzunluk, iletinin ölçülen diğer tüm özelliklerinden daha güçlü yordadı.** Canlı bir programlama dersinde bir LLM ipucu sisteminin üç uygulamasında, 204,9 karakterlik her standart sapma daha düşük sonraki gönderim doğruluğunu (−0,733), daha fazla kalan denemeyi (0,187) ve yeniden göndermeden önce daha uzun beklemeyi (0,226) yordadı; Flesch-Kincaid düzeyi ise ilk ikisi için belirsizdi ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova ve ark. (2026)]]). Biçim de önemliydi, ama bir ödünleşim olarak: tanısal ipuçları daha sık doğru sonraki gönderim ve daha az deneme üretti, yeniden gönderim ise daha yavaştı.
 
+Hesap verebilirlik ayrı bir boyuttur: hiçbir eğitimcinin açıklayamadığı ya da savunamadığı geri bildirim, doğruluğu ne olursa olsun pedagojik incelme işaretidir (Zagami, 2026). Savunulabilir bir geri bildirim süreci bu yüzden, yargıyı üreten bir model değil, o yargıyı gerekçelendirebilecek adı geçen bir kişi gerektirir ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
+
 - **Kazancı model değil, yapı taşımıştır.** Dört aşama — ortaya çıkarma, sorgulama, yeniden çerçeveleme, pekiştirme — bir veri bilimi dersinde öğretmen yorumlarına karşı 5,64 puanlık bir eleştirel düşünme avantajı üretmiştir ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin ve ark. (2026)]]).
+
+Benimseme, kaliteyle birlikte değil ona karşı hareket edebilir. Öğrenci kaynaklı bir akran geri bildirim platformunda, bir GPT-4o mini asistanı 7.670 örnekte çoğunlukla doğru ve iyi yapılandırılmış akran geri bildirimi üretmiş, ancak bunların yalnızca %9'u (690) revize edilmiştir; yok sayılan örnekler doğrulukta daha yüksek puan alırken revizyonu daha zayıf özgüllük ve daha az olumlu ton çekmiştir ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov ve ark., 2026]]).
+
+Revizyon hacmi bir kalite vekili değildir. 329 öğrenciyle yürütülen on iki haftalık bir deneyde melez YZ geri bildirimi en çok revizyonu üretmiştir (%27,5); yönlendirici geri bildirim %21,1, üstbilişsel geri bildirim ise %12,1 düzeyinde kalmıştır; görev süresi, güven ve revize edilen işin kalitesi koşullar arasında anlamlı biçimde farklılaşmamıştır ([[alsaiari-directive-metacognitive-feedback-types-2026|Alsaiari ve ark., 2026]]).
 
 ## Daha geniş kavramlarla bağlantı
 
