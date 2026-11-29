@@ -1,7 +1,7 @@
 ---
 title: RAG (검색 증강 생성)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-11-29T14:49:13-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T14:21:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -44,18 +44,20 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 ## 교육에서 RAG가 쓰이는 방식
 
 - **근거성은 [[usability-research|사용성]]이 아니라 해당 도메인의 기준으로 판단됩니다.** 대만의 대학생 186명은 후웨이 유산 데이터베이스를 선별해 근거로 삼은 GPT-4o 챗봇과 ChatGPT 모바일 앱을 24개의 짝지은 문항에서 평가했습니다. 근거를 갖춘 시스템은 문화적 근거성과 신뢰도(ΔM = 0.65, Cohen's dz = 0.78), 참여와 지역적 해석(ΔM = 0.56, dz = 0.77), 인지된 [[learning-gains|유산 학습]](ΔM = 0.51, dz = 0.66)에서 우세했습니다. 사용성은 유의하게 다르지 않았습니다(p = 0.089). 인지된 우위는 시스템이 얼마나 쓰기 쉬운지가 아니라 도메인 고유의 신뢰도에 있었습니다([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). 두 시스템은 인터페이스, 모형 구성, 고정된 노출 순서에서도 달랐으므로, 이것은 근거 짓기를 분리해 내는 것이 아니라 배포된 애플리케이션을 비교한 것입니다.
+- **표기 인식을 갖춘 도메인 특정 검색:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]]는 이론적 [[cs-education|컴퓨터 과학]] 강좌를 위해 교과서, 강의 슬라이드 847장, 풀이된 연습문제 312개, 풀이된 증명 템플릿 156개, 복잡도 워크시트 89개를 색인화하고, 수학적 개체 인식과 표기 인식 재순위화를 더했습니다. 240초 시간 제한 안에 교수자가 작성한 시험문제 179문을 모두 답했으며(평균 38.0초), BLEU-4 = 0.0000과 0.7620의 [[rubrics|루브릭]] 점수를 산출했는데, 이는 이 아키텍처의 가치와 그것을 판단하는 데 쓰이는 지표의 한계를 모두 보여 줍니다.
+- **환각 감소:** [[eduguard-safe-rag-llm-tutor|EduGuard]]와 [[eduzone-llm-safety-k12|EduZone]]은 RAG를 사용하여 AI 튜터 응답을 검증된 교육 콘텐츠에 근거 짓게 하여 [[hallucination-risk|환각 위험]]를 줄입니다.
+- **안내는 다이얼이고, 근거성은 선호를 얻지 못합니다.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian 등(2025)]]은 교육자와 설계자 9명에게 RAG로 답한 수학 질문을 세 가지 프롬프트 안내 수준에 걸쳐 순위 매기게 했습니다. 낮은 안내 응답은 높은 안내보다 쌍대 선호에서 63.8%로 더 선호되었는데, 높은 안내가 가장 근거 있다고 인식되었음에도(0-2 척도에서 평균 0.90) 그랬습니다. 검색 문서 관련성은 인지된 근거성과 상관했지만(r = 0.56, p < 0.001) 선호와는 유의한 관계가 없었습니다. 근거 짓기는 튜터가 말하는 것을 형성하지, 학생이 그것을 선호하는지를 형성하지 않습니다.
 
 - **근거 짓기는 원천 검사만큼만 좋습니다:** 의도적으로 불일치시킨 원천 카드를 알아차린 참가자는 12명 중 1명뿐이었으므로, 출처 라벨은 검증의 초대가 아니라 권위의 인장처럼 작용할 수 있습니다([[veriforge-narrative-drafting-scaffolding-2026|Sun et al. (2026)]]).
 - **근거 짓기는 피드백이 어떻게 평가되는지를 개선했지, 학생이 그것으로 무엇을 하는지는 바꾸지 못했습니다.** AI 검토 도구에 검색을 더하자 두 [[graduate-education|대학원]] 글쓰기 코호트에서 지각된 품질(d = 0.45)과 유용성(d = 0.67)이 높아졌지만, 지각된 실행 가능성은 움직이지 않았습니다(d = −0.06)([[hughes-rag-ai-feedback-implementation-2026|Hughes 외(2026)]]).
-- **커리큘럼에 근거한 튜터링:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]]는 관련 커리큘럼 자료를 검색하여 튜터링 응답에 반영함으로써 강좌 콘텐츠와의 정렬을 보장합니다. 검색은 문서 색인 대신 강좌 [[knowledge-graph|지식 그래프]] 위에서도 이루어질 수 있습니다. 바이러스학 실험 모듈에서 어시스턴트는 오직 그 그래프에 근거해서만 답했고, 어시스턴트와 적응적 라우팅, 시뮬레이션으로 가르친 학급이 아무 변화 없는 학급보다 나은 성과를 보였습니다([[ai-multifactorial-virology-lab-teaching-2026|Liu 외, 2026]]).
+- **커리큘럼에 근거한 튜터링:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]]는 관련 커리큘럼 자료를 검색하여 튜터링 응답에 반영함으로써 강좌 콘텐츠와의 정렬을 보장합니다.
+- **강좌 지식 그래프 위에서의 검색:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]]처럼 문서 색인에 기반한 검색을 넘어, 검색은 강좌의 [[knowledge-graph|지식 그래프]] 위에서도 이루어질 수 있습니다. 바이러스학 실험 모듈에서 어시스턴트는 오직 그 그래프에 근거해서만 답했고, 어시스턴트와 적응적 라우팅, 시뮬레이션으로 가르친 학급이 아무 변화 없는 학급보다 나은 성과를 보였습니다([[ai-multifactorial-virology-lab-teaching-2026|Liu 외, 2026]]).
 - **기관 통제를 위한 사내 배포:** CourseChat은 로컬 벡터 데이터베이스와 Ollama가 서비스하는 8B 모형을 갖춘 로컬 엣지 호스트에서 학부 [[business-education|경영학 교육]]을 위한 다강좌 RAG 튜터를 운영하여, 강좌 자료와 학생 대화를 캠퍼스 인프라에 머물게 합니다. 더 큰 후보 모형들이 지연 게이트를 통과하지 못하면서, 모형 선택은 하드웨어와 서빙을 함께 고려하는 결정이 되었습니다([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 - **커리큘럼에 근거한 검색은 시간에서 두각을 드러내지 못했습니다.** Aila는 Oak National Academy의 품질 검증된 커리큘럼 계획에서 검색하며, 그 시험에서 교사들은 비교 집단 수업 준비 시간의 0.76을 썼습니다([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). 보고서는 이를 일반 [[generative-ai|ChatGPT]] 시험의 0.69와 비슷하게 읽으므로, 검증된 커리큘럼 콘텐츠에 근거한 것이 두 집단을 구별한 요인이 아니었습니다.
 
-- **안내는 다이얼이고, 근거성은 선호를 얻지 못합니다.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian 등(2025)]]은 교육자와 설계자 9명에게 RAG로 답한 수학 질문을 세 가지 프롬프트 안내 수준에 걸쳐 순위 매기게 했습니다. 낮은 안내 응답은 높은 안내보다 쌍대 선호에서 63.8%로 더 선호되었는데, 높은 안내가 가장 근거 있다고 인식되었음에도(0-2 척도에서 평균 0.90) 그랬습니다. 검색 문서 관련성은 인지된 근거성과 상관했지만(r = 0.56, p < 0.001) 선호와는 유의한 관계가 없었습니다. 근거 짓기는 튜터가 말하는 것을 형성하지, 학생이 그것을 선호하는지를 형성하지 않습니다.
 
 [[henriksen-rucai-local-first-teaching-assistant-2026|Henriksen (2026)]]은 [[teacher-role|교수]]가 선택한 코퍼스와 프롬프트를 학생 인스턴스에 고정하는, 로컬 우선 방식의 강좌 RAG를 설명합니다. 그래서 공개된 맥락은 고정된 채 남고, 교수는 진행 중인 강좌에서 계속 작업합니다.
 
-- **커리큘럼에 근거한 검색은 시간에서 두각을 드러내지 못했습니다.** Aila는 Oak National Academy의 품질 검증된 커리큘럼 계획에서 검색하며, 그 시험에서 교사들은 비교 집단 수업 준비 시간의 0.76을 썼습니다([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). 보고서는 이를 일반 [[generative-ai|ChatGPT]] 시험의 0.69와 비슷하게 읽으므로, 검증된 커리큘럼 콘텐츠에 근거한 것이 두 집단을 구별한 요인이 아니었습니다.
 - **교과서 및 자료 색인화:** [[book-level-synthetic-textbook-organization|합성 교과서 구성]]은 검색을 위해 교육 콘텐츠를 색인화합니다. [[structrag-diagram-reasoning-ai-tutoring|StructRAG]]는 검색을 구조화된 도표로 확장합니다.
 - **훈련 파이프라인 통합:** [[llm-training-and-fine-tuning|교수법적 LLM 훈련]]은 RAG를 사용하여 튜터 훈련을 교육적 모범 사례에 근거 짓습니다.
 - **강좌 특정 [[student-support-and-success|학업 지원]]:** [[course-specific-rag-help-seeking-higher-ed-2026|Beacon]]은 하나의 프로그래밍 모듈 승인 교수 자료를 검색하여, 강사를 찾아가기를 주저하는 학생을 돕습니다. 평가에 참여한 15명의 학생 중 89%가 그 응답을 강좌 자료와 높은 정렬 수준에 있다고 평가했습니다. 이 설계의 요점은 근거 짓기가 범용 [[llm|LLM]]과 모듈 수준 기대 사이의 불일치에 대한 기관적 해답이라는 것입니다.

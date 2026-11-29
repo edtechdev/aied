@@ -1,7 +1,7 @@
 ---
 title: RAG (Alım Artırımlı Üretim)
 created: "2026-10-14T21:38:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-11-29T14:49:21-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T14:21:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **RAG (Retrieval-Augmented Generation)** — bilgi alımını metin üretimiyle birleştiren, [[llm|YZ’lerin (LLM)]] yanıtlarını yalnızca eğitim verisine güvenmek yerine dış bilgi kaynaklarına dayandırmalarını sağlayan bir YZ mimarisidir. Eğitimde RAG, sanrıyı (hallucination) ele alır, [[curriculum-design|müfredat]] temelli özel ders desteğini mümkün kılar ve alana özgü [[intelligent-tutoring|YZ özel ders asistanlarına]] güç verir.
+> **RAG (Retrieval-Augmented Generation)** — bilgi alımını metin üretimiyle birleştiren, [[llm|YZ’lerin (LLM)]] yanıtlarını yalnızca eğitim verisine güvenmek yerine dış bilgi kaynaklarına dayandırmalarını sağlayan bir YZ mimarisidir. Eğitimde RAG, [[hallucination-risk|sanrıyı (hallucination)]] ele alır, [[curriculum-design|müfredat]] temelli özel ders desteğini mümkün kılar ve alana özgü [[intelligent-tutoring|YZ özel ders asistanlarına]] güç verir.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -47,15 +47,15 @@ Bu örüntünün yerel bir çeşidi [[physics-education|fizik öğretimi]] için
 
 ## RAG eğitimde nasıl kullanılır
 
-- **Notasyon farkındalıklı alana özgü alım:** AlgoRAG, kuramsal bilgisayar bilimi kursları için ders kitaplarını, 847 ders slaydını, 312 çözümlü alıştırma problemini, 156 işlenmiş kanıt şablonunu ve 89 karmaşıklık çalışma kağıdını indeksler; matematiksel varlık tanıma ve notasyon farkında yeniden sıralama ekler; 179 öğretmen yazımı sınav sorusunun tamamını 240 saniyelik bir zaman aşımı içinde (ortalama 38,0 saniye) yanıtladı, ancak BLEU-4 = 0,0000 ve 0,7620 rubrik puanı üretti; bu, hem mimarinin değerini hem onu değerlendirmek için kullanılan metriklerin sınırlarını gösterir.
-- **Sanrı azaltma:** EduGuard ve EduZone, YZ özel ders asistanı yanıtlarını doğrulanmış eğitim içeriğine dayandırarak [[hallucination-risk|halüsinasyon riski]] riskini azaltmak için RAG kullanır.
-
 - **Dayanaklılık, [[usability-research|kullanılabilirlikle]] değil alanın kendi terimleriyle yargılanır.** 186 Tayvanlı üniversite öğrencisi, küratörlü Huwei miras veritabanına dayandırılmış bir GPT-4o sohbet robotunu 24 eşleştirilmiş madde üzerinde ChatGPT mobil uygulamasıyla karşılaştırdı. Dayanaklı sistem kültürel dayanak ve güvenilirlikte (ΔM = 0,65, Cohen dz = 0,78), bağlılık ve yerel yorumlamada (ΔM = 0,56, dz = 0,77) ve algılanan [[learning-gains|miras öğrenmesinde]] (ΔM = 0,51, dz = 0,66) kazandı. Kullanılabilirlik anlamlı biçimde farklılaşmadı (p = 0,089): algılanan avantaj, sistemin ne kadar kolay kullanıldığında değil alana özgü güvenilirlikteydi ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). Sistemler arayüz, model yapılandırması ve sabit bir maruziyet sırası bakımından da farklılaşıyordu; dolayısıyla bu, dayanağı yalıtmak yerine dağıtılmış uygulamaları karşılaştırır.
 
-- **Yönlendirme bir kadran gibidir ve dayanaklılık tercihi kazanmaz.** Levonian ve ark. (2025), dokuz eğitimci ve tasarımcıya RAG ile yanıtlanan matematik sorularını üç istek yönlendirme düzeyinde sıralattı: düşük yönlendirmeli yanıtlar, yüksek yönlendirme en dayanaklı olarak algılansa da (0-2 ölçeğinde ortalama 0,90) ikili karşılaştırmalarda yüksek yönlendirmeye %63,8 oranında tercih edildi. Alınan belge alaka düzeyi algılanan dayanaklılıkla ilişkiliydi (r = 0,56, p < 0,001), ancak tercihle anlamlı bir ilişki göstermedi — dayanak, öğretmenin ne söylediğini şekillendirir, öğrencilerin onu tercih edip etmediğini değil.
+- **Notasyon farkındalıklı alana özgü alım:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]], kuramsal [[cs-education|bilgisayar bilimi]] kursları için ders kitaplarını, 847 ders slaydını, 312 çözümlü alıştırma problemini, 156 işlenmiş kanıt şablonunu ve 89 karmaşıklık çalışma kağıdını indeksler; matematiksel varlık tanıma ve notasyon farkında yeniden sıralama ekler; 179 öğretmen yazımı sınav sorusunun tamamını 240 saniyelik bir zaman aşımı içinde (ortalama 38,0 saniye) yanıtladı, ancak BLEU-4 = 0,0000 ve 0,7620 [[rubrics|rubrik]] puanı üretti; bu, hem mimarinin değerini hem onu değerlendirmek için kullanılan metriklerin sınırlarını gösterir.
+- **Sanrı azaltma:** [[eduguard-safe-rag-llm-tutor|EduGuard]] ve [[eduzone-llm-safety-k12|EduZone]], YZ özel ders asistanı yanıtlarını doğrulanmış eğitim içeriğine dayandırarak [[hallucination-risk|halüsinasyon riski]] riskini azaltmak için RAG kullanır.
+- **Yönlendirme bir kadran gibidir ve dayanaklılık tercihi kazanmaz.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian ve ark. (2025)]], dokuz eğitimci ve tasarımcıya RAG ile yanıtlanan matematik sorularını üç istek yönlendirme düzeyinde sıralattı: düşük yönlendirmeli yanıtlar, yüksek yönlendirme en dayanaklı olarak algılansa da (0-2 ölçeğinde ortalama 0,90) ikili karşılaştırmalarda yüksek yönlendirmeye %63,8 oranında tercih edildi. Alınan belge alaka düzeyi algılanan dayanaklılıkla ilişkiliydi (r = 0,56, p < 0,001), ancak tercihle anlamlı bir ilişki göstermedi — dayanak, öğretmenin ne söylediğini şekillendirir, öğrencilerin onu tercih edip etmediğini değil.
 - **Dayanak, kaynak incelemesi kadar iyidir:** 12 katılımcıdan yalnızca 1'i kasten uyuşmayan bir kaynak kartını fark etti; dolayısıyla bir köken (provenance) etiketi, alınan materyali doğrulamaya bir davet yerine bir otorite mührü gibi davranabilir ([[veriforge-narrative-drafting-scaffolding-2026|Sun ve ark. (2026)]]).
 - **Dayanak, geri bildirimin nasıl yargılandığını iyileştirmiştir; öğrencilerin onunla ne yaptığını değil.** Bir YZ inceleme aracına alım eklenmesi, iki [[graduate-education|lisansüstü]] yazma kohortunda algılanan kaliteyi (d = 0,45) ve faydalılığı (d = 0,67) artırmış; algılanan uygulanabilirlik ise kıpırdamamıştır (d = −0,06) ([[hughes-rag-ai-feedback-implementation-2026|Hughes ve ark. (2026)]]).
-- **Müfredat temelli özel ders desteği:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]], yanıtları bilgilendirmek için ilgili müfredat materyallerini alarak kurs içeriğiyle uyumu sağlar. Alım, bir belge indeksi yerine bir kurs [[knowledge-graph|bilgi grafiği]] üzerinde de çalışabilir: bir virologi laboratuvar modülünde asistan yalnızca o grafikten yanıt vermiş ve asistan, uyarlamalı yönlendirme ile simülasyonla öğretilen sınıf, değişmeden kalan bir sınıftan daha iyi sonuç almıştır ([[ai-multifactorial-virology-lab-teaching-2026|Liu ve ark., 2026]]).
+- **Müfredat temelli özel ders desteği:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]], yanıtları bilgilendirmek için ilgili müfredat materyallerini alarak kurs içeriğiyle uyumu sağlar.
+- **Kurs bilgi grafiği üzerinde alım:** belge indeksi alımının, örneğin [[retrieval-augmented-tutoring-algorithm-kite|KITE]]’ın, ötesinde alım bir kurs [[knowledge-graph|bilgi grafiği]] üzerinde de çalışabilir: bir virologi laboratuvar modülünde asistan yalnızca o grafikten yanıt vermiş ve asistan, uyarlamalı yönlendirme ile simülasyonla öğretilen sınıf, değişmeden kalan bir sınıftan daha iyi sonuç almıştır ([[ai-multifactorial-virology-lab-teaching-2026|Liu ve ark., 2026]]).
 - **Kurumsal kontrol için yerinde (on-premises) kurulum:** CourseChat, lisans düzeyi [[business-education|işletme eğitimi]] için çok kurslu bir RAG özel ders asistanını yerel bir vektör veri tabanı ve Ollama ile sunulan 8B bir modelle yerel uç sunucularda çalıştırır; kurs materyallerini ve öğrenci diyaloğunu yerleşke altyapısında tutar; daha büyük adaylar bir gecikme eşiğini geçemediğinde model seçimi, donanım ile sunumun ortak bir kararı haline geldi ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 - **Ders kitabı ve materyal indeksleme:** [[book-level-synthetic-textbook-organization|Sentetik ders kitabı örgütlenmesi]], eğitim içeriğini alım için indeksler. [[structrag-diagram-reasoning-ai-tutoring|StructRAG]], alımı yapılandırılmış diyagramlara genişletir.
 - **Eğitim hattı bütünleşimi:** [[llm-training-and-fine-tuning|Pedagojik LLM eğitimi]], özel ders asistanı eğitimini eğitimdeki en iyi uygulamalara dayandırmak için RAG kullanır.

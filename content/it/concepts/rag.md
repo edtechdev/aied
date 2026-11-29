@@ -1,7 +1,7 @@
 ---
 title: "RAG (Generazione Aumentata da Recupero)"
 created: "2026-10-14T22:08:00-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-11-29T14:49:13-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: "concepts/rag"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T14:21:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-> **RAG (Retrieval-Augmented Generation)** — un'architettura di IA che combina il recupero di informazioni con la generazione di testo, consentendo alle [[llm|LLM]] di ancorare le risposte a fonti di conoscenza esterne anziché fare affidamento esclusivamente sui dati di addestramento. Nell'educazione, il RAG affronta le allucinazioni, abilita il tutoring ancorato al [[curriculum-design|curricolo]] e alimenta i [[intelligent-tutoring|tutor di IA]] specifici di dominio.
+> **RAG (Retrieval-Augmented Generation)** — un'architettura di IA che combina il recupero di informazioni con la generazione di testo, consentendo alle [[llm|LLM]] di ancorare le risposte a fonti di conoscenza esterne anziché fare affidamento esclusivamente sui dati di addestramento. Nell'educazione, il RAG affronta le [[hallucination-risk|allucinazioni]], abilita il tutoring ancorato al [[curriculum-design|curricolo]] e alimenta i [[intelligent-tutoring|tutor di IA]] specifici di dominio.
 
 ## Domande da considerare
 
@@ -51,12 +51,12 @@ Una variante locale del pattern è documentata per l'[[physics-education|insegna
 
 ## Come si usa il RAG nell'educazione
 
-- **Recupero specifico di dominio con consapevolezza della notazione:** AlgoRAG indicizza libri di testo, 847 slide di lezione, 312 problemi pratici risolti, 156 template di dimostrazioni svolte e 89 schede di lavoro sulla complessità per corsi teorici di informatica, aggiungendo riconoscimento di entità matematiche e re-ranking consapevole della notazione; ha risposto a tutte le 179 domande d'esame redatte dagli istruttori entro un timeout di 240 secondi (media 38,0 secondi) ma ha prodotto BLEU-4 = 0,0000 e un punteggio di rubric di 0,7620, il che illustra sia il valore dell'architettura sia i limiti delle metriche usate per giudicarla.
-- **Riduzione delle allucinazioni:** EduGuard ed EduZone usano il RAG per mantenere le risposte del tutor di IA ancorate a contenuti educativi verificati, riducendo il [[hallucination-risk|rischio di allucinazione]].
+- **Recupero specifico di dominio con consapevolezza della notazione:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] indicizza libri di testo, 847 slide di lezione, 312 problemi pratici risolti, 156 template di dimostrazioni svolte e 89 schede di lavoro sulla complessità per corsi teorici di [[cs-education|informatica]], aggiungendo riconoscimento di entità matematiche e re-ranking consapevole della notazione; ha risposto a tutte le 179 domande d'esame redatte dagli istruttori entro un timeout di 240 secondi (media 38,0 secondi) ma ha prodotto BLEU-4 = 0,0000 e un punteggio di [[rubrics|rubric]] di 0,7620, il che illustra sia il valore dell'architettura sia i limiti delle metriche usate per giudicarla.
+- **Riduzione delle allucinazioni:** [[eduguard-safe-rag-llm-tutor|EduGuard]] ed [[eduzone-llm-safety-k12|EduZone]] usano il RAG per mantenere le risposte del tutor di IA ancorate a contenuti educativi verificati, riducendo il [[hallucination-risk|rischio di allucinazione]].
 
 - **L'ancoraggio si giudica nei termini del dominio, non in quelli dell'[[usability-research|usabilità]].** 186 studenti universitari taiwanesi hanno valutato un chatbot GPT-4o ancorato a un database curato del patrimonio di Huwei rispetto all'app ChatGPT su 24 item abbinati. Il sistema ancorato ha vinto su ancoraggio culturale e credibilità (ΔM = 0,65, dz di Cohen = 0,78), coinvolgimento e interpretazione locale (ΔM = 0,56, dz = 0,77) e [[learning-gains|apprendimento del patrimonio]] percepito (ΔM = 0,51, dz = 0,66). L'usabilità non differisce in modo significativo (p = 0,089): il vantaggio percepito risiedeva nella credibilità specifica del dominio, non nella facilità d'uso del sistema ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). I sistemi differivano anche per interfaccia, configurazione del modello e un ordine di esposizione fisso, quindi il confronto riguarda applicazioni dispiegate anziché l'isolamento dell'ancoraggio.
 
-- **L'orientamento è una manopola e l'ancoraggio non vince la preferenza.** Levonian et al. (2025) hanno chiesto a nove educatori e progettisti di ordinare domande di matematica risposte via RAG su tre livelli di orientamento del prompt: le risposte a basso orientamento sono state preferite a coppie rispetto a quelle ad alto orientamento nel 63,8% dei casi, anche se l'alto orientamento era percepito come il più ancorato (media 0,90 su una scala 0-2). La pertinenza dei documenti recuperati correlava con l'ancoraggio percepito (r = 0,56, p < 0,001) ma non mostrava alcuna relazione significativa con la preferenza — l'ancoraggio modella ciò che il tutor dice, non se gli studenti lo preferiscono.
+- **L'orientamento è una manopola e l'ancoraggio non vince la preferenza.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian et al. (2025)]] hanno chiesto a nove educatori e progettisti di ordinare domande di matematica risposte via RAG su tre livelli di orientamento del prompt: le risposte a basso orientamento sono state preferite a coppie rispetto a quelle ad alto orientamento nel 63,8% dei casi, anche se l'alto orientamento era percepito come il più ancorato (media 0,90 su una scala 0-2). La pertinenza dei documenti recuperati correlava con l'ancoraggio percepito (r = 0,56, p < 0,001) ma non mostrava alcuna relazione significativa con la preferenza — l'ancoraggio modella ciò che il tutor dice, non se gli studenti lo preferiscono.
 
 - **L'ancoraggio vale solo quanto l'ispezione delle fonti:** solo 1 dei 12 partecipanti ha notato una scheda di fonte volutamente non corrispondente, quindi un'etichetta di provenienza può agire da sigillo di autorità anziché da invito a verificare il materiale recuperato ([[veriforge-narrative-drafting-scaffolding-2026|Sun et al. (2026)]]).
 
@@ -66,7 +66,8 @@ Una variante locale del pattern è documentata per l'[[physics-education|insegna
 
 Il recupero serve anche domini in cui una risposta si argomenta per passi anziché citarla: [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] recupera su domande curate di informatica teorica ed è valutato sulla comparsa dei passaggi di ragionamento, non sulla corrispondenza di una frase chiave.
 
-- **Tutoring ancorato al curricolo:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] recupera i materiali curricolari rilevanti per informare le risposte di tutoring, assicurando l'allineamento con i contenuti del corso. Il recupero può anche correre su un [[knowledge-graph|grafo di conoscenza]] del corso anziché su un indice di documenti: in un modulo di laboratorio di virologia l'assistente rispondeva solo da quel grafo, e la classe insegnata con l'assistente, l'instradamento adattivo e la simulazione ha superato una classe invariata ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
+- **Tutoring ancorato al curricolo:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] recupera i materiali curricolari rilevanti per informare le risposte di tutoring, assicurando l'allineamento con i contenuti del corso.
+- **Recupero su un grafo di conoscenza del corso:** oltre al recupero su indice di documenti come quello di [[retrieval-augmented-tutoring-algorithm-kite|KITE]], il recupero può anche correre su un [[knowledge-graph|grafo di conoscenza]] del corso: in un modulo di laboratorio di virologia l'assistente rispondeva solo da quel grafo, e la classe insegnata con l'assistente, l'instradamento adattivo e la simulazione ha superato una classe invariata ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 - **Dispiegamento on-premise per il controllo istituzionale:** CourseChat esegue un tutor RAG multi-corso per l'[[business-education|educazione economica e aziendale]] universitaria su host edge locali, con un database vettoriale locale e un modello 8B servito da Ollama, mantenendo i materiali del corso e il dialogo degli studenti sull'infrastruttura del campus; la scelta del modello è diventata una decisione congiunta di hardware e serving quando i candidati più grandi non hanno superato una soglia di latenza ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 - **Il recupero fondato sul curricolo non si è distinto sui tempi.** Aila recupera dai piani curricolari di qualità garantita dell'Oak National Academy, e gli insegnanti del suo trial hanno speso 0,76 del tempo di preparazione delle lezioni del gruppo di confronto ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). Il rapporto lo legge come simile allo 0,69 del trial generale su [[generative-ai|ChatGPT]], quindi l'ancoraggio a contenuti curricolari verificati non è stato ciò che li ha separati.
 - **Indicizzazione di libri di testo e materiali:** [[book-level-synthetic-textbook-organization|l'organizzazione sintetica di libri di testo]] indicizza i contenuti educativi per il recupero. [[structrag-diagram-reasoning-ai-tutoring|StructRAG]] estende il recupero ai diagrammi strutturati.

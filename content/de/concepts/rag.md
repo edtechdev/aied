@@ -1,7 +1,7 @@
 ---
 title: RAG (retrieval-augmented generation / abrufgesteuerte Generierung)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-11-29T14:50:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T14:21:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **RAG (Retrieval-Augmented Generation)** — eine KI-Architektur, die Informationsabruf mit Textgenerierung verbindet und es [[llm|LLMs]] erlaubt, Antworten in externen Wissensquellen zu verankern, statt sich allein auf Trainingsdaten zu stützen. In der Bildung adressiert RAG Halluzinationen, ermöglicht [[curriculum-design|curriculum]]-gebundenes Tutoring und speist domänenspezifische [[intelligent-tutoring|KI-Tutoren]].
+> **RAG (Retrieval-Augmented Generation)** — eine KI-Architektur, die Informationsabruf mit Textgenerierung verbindet und es [[llm|LLMs]] erlaubt, Antworten in externen Wissensquellen zu verankern, statt sich allein auf Trainingsdaten zu stützen. In der Bildung adressiert RAG [[hallucination-risk|Halluzinationen]], ermöglicht [[curriculum-design|curriculum]]-gebundenes Tutoring und speist domänenspezifische [[intelligent-tutoring|KI-Tutoren]].
 
 ## Fragen zum Nachdenken
 
@@ -49,9 +49,13 @@ Eine lokale Variante des Musters ist für die [[physics-education|Physiklehre]] 
 
 - **Fundierung wird in den Begriffen der Domäne beurteilt, nicht in [[usability-research|Usability]].** 186 taiwanesische Universitätsstudierende bewerteten einen GPT-4o-Chatbot, der in einer kuratierten Kulturerbe-Datenbank zu Huwei verankert war, anhand von 24 abgestimmten Items gegen die ChatGPT-Mobil-App. Das verankerte System gewann bei kultureller Fundierung und Glaubwürdigkeit (ΔM = 0,65, Cohens dz = 0,78), bei Engagement und lokaler Interpretation (ΔM = 0,56, dz = 0,77) und bei wahrgenommenen [[learning-gains|Lernzuwächsen]] beim Kulturerbe (ΔM = 0,51, dz = 0,66). Die Usability unterschied sich nicht signifikant (p = 0,089): Der wahrgenommene Vorteil lag in domänenspezifischer Glaubwürdigkeit, nicht darin, wie einfach das System zu bedienen war ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). Die Systeme unterschieden sich außerdem in Schnittstelle, Modellkonfiguration und einer festen Darbietungsreihenfolge, sodass dies bereitgestellte Anwendungen vergleicht, statt die Verankerung zu isolieren.
 
+- **Domänenspezifischer Abruf mit Notation-Bewusstsein:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] indexiert Lehrbücher, 847 Vorlesungsfolien, 312 gelöste Übungsaufgaben, 156 ausgearbeitete Beweisvorlagen und 89 Arbeitsblätter zur Komplexität für theoretische Kurse in [[cs-education|Informatik]] und ergänzt mathematische Entitätenerkennung sowie notationsbewusstes Re-Ranking; es beantwortete alle 179 von der Lehrkraft verfassten Klausurfragen innerhalb eines 240-Sekunden-Zeitlimits (Mittelwert 38,0 Sekunden), erzeugte aber BLEU-4 = 0,0000 und einen [[rubrics|Rubrikwert]] von 0,7620, was sowohl den Wert der Architektur als auch die Grenzen der Metriken illustriert, mit denen sie beurteilt wird.
+- **Reduktion von Halluzinationen:** [[eduguard-safe-rag-llm-tutor|EduGuard]] und [[eduzone-llm-safety-k12|EduZone]] nutzen RAG, um die Antworten von KI-Tutoren in verifizierten Bildungsinhalten verankert zu halten und damit [[hallucination-risk|Halluzinationsrisiko]] zu senken.
+- **Orientierung ist ein Regler, und Fundierung gewinnt keine Präferenz.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian et al. (2025)]] ließen neun Lehrkräfte und Designer RAG-beantwortete Mathematikfragen über drei Stufen der Prompt-Orientierung hinweg in eine Rangfolge bringen: Antworten mit geringer Orientierung wurden in 63,8 % der Fälle paarweise gegenüber hoher Orientierung bevorzugt, obwohl hohe Orientierung als am stärksten fundiert wahrgenommen wurde (Mittelwert 0,90 auf einer Skala von 0 bis 2). Die Relevanz der abgerufenen Dokumente korrelierte mit der wahrgenommenen Fundierung (r = 0,56, p < 0,001), zeigte aber keinen signifikanten Zusammenhang mit der Präferenz — Fundierung prägt, was der Tutor sagt, nicht ob Studierende es bevorzugen.
 - **Verankerung ist nur so gut wie die Prüfung der Quelle:** Nur 1 von 12 Teilnehmenden bemerkte eine absichtlich unpassende Quellenkarte, sodass ein Herkunftslabel als Siegel der Autorität wirken kann statt als Einladung, das abgerufene Material zu prüfen ([[veriforge-narrative-drafting-scaffolding-2026|Sun et al. (2026)]]).
 - **Verankerung verbesserte, wie Feedback beurteilt wurde, nicht was Studierende damit taten.** Die Ergänzung eines KI-Review-Tools um Abruf erhöhte die wahrgenommene Qualität (d = 0,45) und Nützlichkeit (d = 0,67) über zwei [[graduate-education|postgraduale]] Schreibkohorten hinweg, während sich die wahrgenommene Umsetzbarkeit nicht bewegte (d = −0,06) ([[hughes-rag-ai-feedback-implementation-2026|Hughes et al. (2026)]]).
-- **Curriculum-gebundenes Tutoring:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] ruft relevante Curriculum-Materialien ab, um Tutoringantworten zu informieren und die Ausrichtung an den Kursinhalten sicherzustellen. Abruf kann auch über einen [[knowledge-graph|Wissensgraphen]] eines Kurses statt über einen Dokumentindex laufen: In einem Virologie-Labormodul antwortete der Assistent nur aus diesem Graphen, und die mit dem Assistenten, adaptivem Routing und Simulation unterrichtete Klasse übertraf eine unveränderte Klasse ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
+- **Curriculum-gebundenes Tutoring:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] ruft relevante Curriculum-Materialien ab, um Tutoringantworten zu informieren und die Ausrichtung an den Kursinhalten sicherzustellen.
+- **Abruf über einen Wissensgraphen des Kurses:** Anders als beim Abruf aus einem Dokumentindex wie bei [[retrieval-augmented-tutoring-algorithm-kite|KITE]] kann der Abruf auch über einen [[knowledge-graph|Wissensgraphen]] eines Kurses laufen: In einem Virologie-Labormodul antwortete der Assistent nur aus diesem Graphen, und die mit dem Assistenten, adaptivem Routing und Simulation unterrichtete Klasse übertraf eine unveränderte Klasse ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 - **Vor-Ort-Betrieb für institutionelle Kontrolle:** CourseChat betreibt einen RAG-Tutor über mehrere Kurse für die [[business-education|wirtschaftswissenschaftliche]] Ausbildung im Bachelor auf lokalen Edge-Hosts mit einer lokalen Vektordatenbank und einem von Ollama bereitgestellten 8B-Modell und hält Kursmaterialien und Studierendendialoge auf der Campus-Infrastruktur; die Modellwahl wurde zu einer gemeinsamen Entscheidung über Hardware und Bereitstellung, als größere Kandidaten an einem Latenzlimit scheiterten ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 - **Curriculum-gebundener Abruf hat sich zeitlich nicht abgesetzt.** Aila ruft aus den qualitätsgesicherten Curriculum-Plänen der Oak National Academy ab, und Lehrkräfte in seiner Erprobung brauchten 0,76 der Unterrichtsvorbereitungszeit der Vergleichsgruppe ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). Der Bericht liest das als ähnlich zum Wert 0,69 der allgemeinen [[generative-ai|ChatGPT]]-Erprobung, sodass die Verankerung in verifizierten Curriculum-Inhalten nicht das war, was sie auseinanderbrachte.
 - **Indexierung von Lehrbüchern und Materialien:** [[book-level-synthetic-textbook-organization|Synthetische Lehrbuchorganisation]] indexiert Bildungsinhalte für den Abruf. [[structrag-diagram-reasoning-ai-tutoring|StructRAG]] erweitert den Abruf auf strukturierte Diagramme.

@@ -1,7 +1,7 @@
 ---
 title: RAG（検索拡張生成）
 created: "2026-10-10T22:45:39-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-11-29T14:49:13-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T14:21:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **RAG（検索拡張生成）** — 情報検索とテキスト生成を組み合わせたAIアーキテクチャで、[[llm|LLM]]が学習データのみに頼るのではなく、外部の知識源に基づいて応答を根拠づけることを可能にします。教育において、RAGはハルシネーションに対処し、[[curriculum-design|カリキュラム]]に基づくチュータリングを実現し、分野特化型の[[intelligent-tutoring|AIチューター]]を支えます。
+> **RAG（検索拡張生成）** — 情報検索とテキスト生成を組み合わせたAIアーキテクチャで、[[llm|LLM]]が学習データのみに頼るのではなく、外部の知識源に基づいて応答を根拠づけることを可能にします。教育において、RAGは[[hallucination-risk|ハルシネーション]]に対処し、[[curriculum-design|カリキュラム]]に基づくチュータリングを実現し、分野特化型の[[intelligent-tutoring|AIチューター]]を支えます。
 
 ## 考えるための問い
 
@@ -43,12 +43,13 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 ## RAGが教育で使われる仕方
 
-- **記法を認識するドメイン特化型検索:** AlgoRAGは、理論系計算機科学コース向けに教科書、講義スライド847件、解答付き演習問題312件、解答例付き証明テンプレート156件、計算量ワークシート89件を索引化し、数式エンティティ認識と記法を考慮した再ランキングを追加する。240秒のタイムアウト内（平均38.0秒）で教員作成の試験問題179問すべてに回答したが、BLEU-4 = 0.0000、ルーブリック得点0.7620という結果であり、アーキテクチャの価値と、それを評価する指標の限界の両方を示している。
-- **ハルシネーションの低減:** EduGuardとEduZoneはRAGを用いてAIチューターの応答を検証済みの教育コンテンツに根拠づけ、[[hallucination-risk|ハルシネーションのリスク]]を低減する。
-- **ガイダンスは調整ダイヤルであり、根拠づけは選好を勝ち取らない。** Levonianら（2025）は、9名の教育者とデザイナーに、3段階のプロンプトガイダンス水準でRAGが回答した数学の問題を順位づけさせた。低ガイダンスの応答は、高ガイダンスの応答に対してペアワイズ比較で63.8%の割合で選ばれた。高ガイダンスのほうが最も根拠づけられていると知覚されていた（0〜2の尺度で平均0.90）にもかかわらずである。検索された文書の関連性は知覚された根拠づけと相関していた（r = 0.56、p < 0.001）が、選好とは有意な関係を示さなかった——根拠づけはチューターが何を言うかを形づくるのであり、学生がそれを好むかどうかではない。
+- **記法を認識するドメイン特化型検索:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]]は、理論系[[cs-education|計算機科学]]コース向けに教科書、講義スライド847件、解答付き演習問題312件、解答例付き証明テンプレート156件、計算量ワークシート89件を索引化し、数式エンティティ認識と記法を考慮した再ランキングを追加する。240秒のタイムアウト内（平均38.0秒）で教員作成の試験問題179問すべてに回答したが、BLEU-4 = 0.0000、[[rubrics|ルーブリック]]得点0.7620という結果であり、アーキテクチャの価値と、それを評価する指標の限界の両方を示している。
+- **ハルシネーションの低減:** [[eduguard-safe-rag-llm-tutor|EduGuard]]と[[eduzone-llm-safety-k12|EduZone]]はRAGを用いてAIチューターの応答を検証済みの教育コンテンツに根拠づけ、[[hallucination-risk|ハルシネーションのリスク]]を低減する。
+- **ガイダンスは調整ダイヤルであり、根拠づけは選好を勝ち取らない。** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonianら（2025）]]は、9名の教育者とデザイナーに、3段階のプロンプトガイダンス水準でRAGが回答した数学の問題を順位づけさせた。低ガイダンスの応答は、高ガイダンスの応答に対してペアワイズ比較で63.8%の割合で選ばれた。高ガイダンスのほうが最も根拠づけられていると知覚されていた（0〜2の尺度で平均0.90）にもかかわらずである。検索された文書の関連性は知覚された根拠づけと相関していた（r = 0.56、p < 0.001）が、選好とは有意な関係を示さなかった——根拠づけはチューターが何を言うかを形づくるのであり、学生がそれを好むかどうかではない。
 - **根拠づけの質は出典の吟味次第である:** 12名の参加者のうち、意図的に不一致にされた出典カードに気づいたのは1名だけであり、来歴ラベルは検索された資料を検証するよう促すものではなく、権威の保証印として機能しうる（[[veriforge-narrative-drafting-scaffolding-2026|Sunら（2026）]]）。
 - **根拠づけが改善したのはフィードバックの評価であり、学生がそれをどう活かしたかではない。** AIレビューツールに検索を追加すると、2つの[[graduate-education|大学院]]ライティング・コホートで知覚された品質（d = 0.45）と有用性（d = 0.67）が高まった一方、知覚された実行可能性は動かなかった（d = −0.06）（[[hughes-rag-ai-feedback-implementation-2026|Hughesら（2026）]]）。
-- **カリキュラムに根拠づけたチュータリング:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]]は関連するカリキュラム教材を検索してチュータリングの応答に反映し、コース内容との整合を確保する。検索は、文書の索引ではなくコースの[[knowledge-graph|知識グラフ]]上で行うこともできる。ウイルス学の実験モジュールでは、アシスタントはそのグラフのみから回答し、アシスタント、適応的なルーティング、シミュレーションを用いて教えたクラスは、変更を加えていないクラスを上回った（[[ai-multifactorial-virology-lab-teaching-2026|Liu ら（2026）]]）。
+- **カリキュラムに根拠づけたチュータリング:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]]は関連するカリキュラム教材を検索してチュータリングの応答に反映し、コース内容との整合を確保する。
+- **コースの知識グラフ上での検索:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]]のような文書索引による検索とは別に、検索はコースの[[knowledge-graph|知識グラフ]]上で行うこともできる。ウイルス学の実験モジュールでは、アシスタントはそのグラフのみから回答し、アシスタント、適応的なルーティング、シミュレーションを用いて教えたクラスは、変更を加えていないクラスを上回った（[[ai-multifactorial-virology-lab-teaching-2026|Liu ら（2026）]]）。
 - **機関が管理するためのオンプレミス展開:** CourseChatは、学部[[business-education|ビジネス教育]]向けの複数コース対応RAGチューターを、ローカルのベクトルデータベースとOllamaで提供される8Bモデルを用いてローカルのエッジホスト上で稼働させ、コース教材と学生の対話をキャンパスのインフラ内に留める。より大きな候補モデルがレイテンシの関門を通過できなかったため、モデル選定はハードウェアとサービングを一体とした意思決定となった（[[on-premises-rag-tutoring-business-education-2026|CourseChat]]）。
 - **カリキュラムに根拠づけた検索は、時間面で差を生まなかった。** AilaはOak National Academyの品質保証済みカリキュラム計画から検索を行い、その試行に参加した教員の授業準備時間は比較群の0.76倍であった（[[roy-aila-lesson-planning-teacher-choices-2026|Royら（2026）]]）。報告書はこれを汎用[[generative-ai|ChatGPT]]試行の0.69と同程度と解釈しており、検証済みカリキュラム内容への根拠づけが両者を分けたわけではなかった。
 - **教科書と教材の索引化:** [[book-level-synthetic-textbook-organization|合成教科書の編成]]は検索のために教育コンテンツを索引化する。[[structrag-diagram-reasoning-ai-tutoring|StructRAG]]は検索を構造化された図解へと拡張する。

@@ -1,7 +1,7 @@
 ---
 title: "RAG (Geração Aumentada por Recuperação)"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:58:37-05:00"
+updated: "2026-11-29T14:49:13-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T14:21:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*
 
-> **RAG (do inglês *Retrieval-Augmented Generation*, Geração Aumentada por Recuperação)** — uma arquitetura de IA que combina recuperação de informação com geração de texto, permitindo que [[llm|LLMs]] fundamentem suas respostas em fontes externas de conhecimento em vez de depender apenas dos dados de treinamento. Na educação, o RAG enfrenta a alucinação, viabiliza tutoria fundamentada no [[curriculum-design|currículo]] e potencializa [[intelligent-tutoring|tutores de IA]] específicos de domínio.
+> **RAG (do inglês *Retrieval-Augmented Generation*, Geração Aumentada por Recuperação)** — uma arquitetura de IA que combina recuperação de informação com geração de texto, permitindo que [[llm|LLMs]] fundamentem suas respostas em fontes externas de conhecimento em vez de depender apenas dos dados de treinamento. Na educação, o RAG enfrenta a [[hallucination-risk|alucinação]], viabiliza tutoria fundamentada no [[curriculum-design|currículo]] e potencializa [[intelligent-tutoring|tutores de IA]] específicos de domínio.
 
 ## Perguntas para considerar
 
@@ -47,7 +47,7 @@ Uma variante local do padrão está documentada para o [[physics-education|ensin
 
 ## Como o RAG é usado na educação
 
-- **Recuperação específica de domínio com consciência de notação:** o [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] indexa livros didáticos, 847 slides de aula, 312 problemas práticos resolvidos, 156 templates de demonstrações trabalhadas e 89 planilhas de complexidade para cursos teóricos de [[cs-education|ciência da computação]], acrescentando reconhecimento de entidades matemáticas e reordenação com consciência de notação; ele respondeu todas as 179 questões de prova de autoria dos instrutores dentro de um tempo limite de 240 segundos (média de 38,0 segundos), mas produziu BLEU-4 = 0,0000 e pontuação de rubrica de 0,7620, o que ilustra tanto o valor da arquitetura quanto os limites das métricas usadas para julgá-la.
+- **Recuperação específica de domínio com consciência de notação:** o [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] indexa livros didáticos, 847 slides de aula, 312 problemas práticos resolvidos, 156 templates de demonstrações trabalhadas e 89 planilhas de complexidade para cursos teóricos de [[cs-education|ciência da computação]], acrescentando reconhecimento de entidades matemáticas e reordenação com consciência de notação; ele respondeu todas as 179 questões de prova de autoria dos instrutores dentro de um tempo limite de 240 segundos (média de 38,0 segundos), mas produziu BLEU-4 = 0,0000 e pontuação de [[rubrics|rubrica]] de 0,7620, o que ilustra tanto o valor da arquitetura quanto os limites das métricas usadas para julgá-la.
 - **Redução de alucinação:** o [[eduguard-safe-rag-llm-tutor|EduGuard]] e o [[eduzone-llm-safety-k12|EduZone]] usam RAG para manter as respostas do tutor de IA fundamentadas em conteúdo educacional verificado, reduzindo o [[hallucination-risk|risco de alucinação]].
 
 - **A fundamentação é julgada nos termos do domínio, e não em termos de [[usability-research|usabilidade]].** 186 estudantes universitários taiwaneses avaliaram um chatbot GPT-4o fundamentado em um banco de dados curado do patrimônio de Huwei em comparação com o aplicativo móvel do ChatGPT em 24 itens pareados. O sistema fundamentado venceu em fundamentação cultural e credibilidade (ΔM = 0,65, dz de Cohen = 0,78), engajamento e interpretação local (ΔM = 0,56, dz = 0,77) e percepção de [[learning-gains|ganhos de aprendizagem]] sobre o patrimônio (ΔM = 0,51, dz = 0,66). A usabilidade não diferiu de forma significativa (p = 0,089): a vantagem percebida estava na credibilidade específica do domínio, e não na facilidade de uso do sistema ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). Os sistemas também diferiam em interface, configuração do modelo e uma ordem de exposição fixa, de modo que o que se compara são aplicações implantadas, e não a fundamentação isolada.
@@ -56,7 +56,8 @@ Uma variante local do padrão está documentada para o [[physics-education|ensin
 
 - **O fundamento é tão bom quanto a inspeção das fontes:** apenas 1 de 12 participantes notou um cartão de fonte deliberadamente incompatível, de modo que um rótulo de proveniência pode funcionar como um selo de autoridade em vez de um convite a verificar o material recuperado ([[veriforge-narrative-drafting-scaffolding-2026|Sun et al. (2026)]]).
 - **O fundamento melhorou como o feedback foi julgado, não o que os estudantes fizeram com ele.** Adicionar recuperação a uma ferramenta de revisão por IA elevou a qualidade percebida (d = 0,45) e a utilidade (d = 0,67) em duas coortes de escrita de [[graduate-education|pós-graduação]], enquanto a acionabilidade percebida não se moveu (d = −0,06) ([[hughes-rag-ai-feedback-implementation-2026|Hughes et al. (2026)]]).
-- **Tutoria fundamentada no currículo:** o [[retrieval-augmented-tutoring-algorithm-kite|KITE]] recupera materiais relevantes do currículo para informar as respostas de tutoria, garantindo alinhamento com o conteúdo do curso. A recuperação também pode rodar sobre um [[knowledge-graph|grafo de conhecimento]] do curso em vez de um índice de documentos: em um módulo de laboratório de virologia, o assistente respondeu apenas a partir desse grafo, e a turma ensinada com o assistente, roteamento adaptativo e simulação superou uma turma inalterada ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
+- **Tutoria fundamentada no currículo:** o [[retrieval-augmented-tutoring-algorithm-kite|KITE]] recupera materiais relevantes do currículo para informar as respostas de tutoria, garantindo alinhamento com o conteúdo do curso.
+- **Recuperação sobre um grafo de conhecimento do curso:** além da recuperação por índice de documentos como a do [[retrieval-augmented-tutoring-algorithm-kite|KITE]], a recuperação também pode rodar sobre um [[knowledge-graph|grafo de conhecimento]] do curso: em um módulo de laboratório de virologia, o assistente respondeu apenas a partir desse grafo, e a turma ensinada com o assistente, roteamento adaptativo e simulação superou uma turma inalterada ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 - **Implantação local para controle institucional:** o CourseChat opera um tutor RAG multicurso para graduação em [[business-education|negócios]] em hosts locais de borda, com um banco de dados vetorial local e um modelo 8B servido por Ollama, mantendo os materiais do curso e o diálogo dos estudantes na infraestrutura do campus; a escolha do modelo se tornou uma decisão conjunta de hardware e serviço quando candidatos maiores não passaram por um limiar de latência ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 
 [[henriksen-rucai-local-first-teaching-assistant-2026|Henriksen (2026)]] descreve um RAG de curso local-first que congela um corpus e um prompt escolhidos pelo [[teacher-role|professor]] em instâncias para os estudantes, de modo que os contextos publicados permaneçam fixos enquanto o professor continua trabalhando no curso ao vivo.
