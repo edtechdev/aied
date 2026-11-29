@@ -71,7 +71,12 @@ jobs:
       - run: npm ci
       # build:ci skips `astro check` - type-checking runs locally (npm run
       # build), and in CI the time is better spent on the build itself.
+      # The corpus is now ~17k routes across 32 locales; Node's default heap
+      # (about 4 GB) is not enough and the build dies with a rust/napi error
+      # during static-entrypoint compilation, not with an OOM message.
       - run: npm run build:ci
+        env:
+          NODE_OPTIONS: --max-old-space-size=12288
       - name: Verify output
         run: |
           echo "Articles built: $(find dist/articles -name 'index.html' | wc -l)"
