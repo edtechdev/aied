@@ -1,7 +1,7 @@
 ---
 title: Cognitive Surrender
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -79,6 +79,7 @@ The lab findings line up with field and observational work that independently re
 - **Dependent and autonomous modes are distinguishable only in consequence.** [[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]] follow 589 students and early-career workers across three waves: dependent offloading delegated core thinking and tracked with lower intrinsic motivation, while autonomous offloading did not, and immediate performance looked identical in both.
 - **The model's own contribution.** [[sycophantic-ai-social-interaction-2026|Sycophancy]] is the complement to surrender: an assistant that agrees, hedges toward the user's framing, or states a claim fluently gives the learner nothing to push against.
 - **Withdrawal is the unresolved half.** [[cognitive-washout-ai-skill-decay-2026|Work on cognitive washout]] points out that almost all of this research measures cognition *during* AI use, and almost none measures what happens when the assistant is taken away, which is exactly the question an exam, an outage or a license review poses.
+- Field evidence in adolescence arrives with a measurement warning. A [[self-report-measures|self-report]] survey of 909 Austrian students aged 14 to 21 built its offloading scale around three items, one asking whether the student adopts the tool's answers "without thinking much about them" — surrender's behavior, asked as a habit. That scale predicted lower grades and lower self-evaluation while a parallel efficiency scale predicted neither, and the authors concede the item cannot separate delegating a lookup from abandoning the judgment. The estimate therefore bounds surrender in this age band rather than measuring it ([[liebenwein-chatbot-cognitive-offloading-school-performance-2026|Liebenwein et al., 2026]]).
 
 - **"Whole-essay delegation stays hypothetical outside the lab."** It happened in a one-session online study with no policy and no encouragement. Of **77** college writers, **15 (19.5%)** submitted essays that were **100%** written by the model, without typing a word in the editor, and **20** participants asked outright for an entire essay, the most used code in the scheme. The heaviest user submitted **27** queries. [[jelson-students-chatgpt-essay-writing-2026|Surrender showed up as a request pattern]], not as a single detectable act.
 

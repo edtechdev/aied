@@ -4,7 +4,7 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: Agentic AI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -44,6 +44,8 @@ Agentic AI refers to artificial intelligence systems that can autonomously plan,
 A worked discriminator makes the line concrete. A static FAQ chatbot that can only answer a fixed set of questions meets **zero** criteria (no planning, no persistence, no initiative) and is plainly not agentic. A [[conversational-ai|conversational]] tutor that remembers the current session but never acts unless prompted, holds no cross-session [[student-modeling|learner model]], and cannot set sub-goals may meet only one or two (memory, some reasoning) — conversational, not agentic. By contrast, a tutor that plans multi-turn lessons, stores learner progress in a persistent profile, **proactively** fires a hint when a learner stalls, and re-plans the next step based on that profile satisfies planning, memory, autonomy, and goal-directed interaction — at least four criteria, so it qualifies as agentic. The value of running this test is not pedantry: labeling every LLM chat interface "agentic" blurs the very design question — what the system initiates versus what the learner must initiate — that determines whether it scaffolds or supplants learning.
 
 **Bounded agency as an educational design stance.** [[ilieva-agentic-genai-higher-education-2026|Ilieva et al.'s (2026)]] AGAI-HE framework accepts the capability list that definitions such as the six-criteria checklist describe, then deliberately constrains it: goals, roles, data sources, tools, checkpoints, stopping conditions, and final decisions are defined or approved by educators, and each agentic function must trace to a learning requirement, assessment purpose, or governance control. The framework also draws a line between agentic orchestration and advanced [[prompt-engineering|prompting]] — an agentic workflow preserves task state, allocates functions, checks completion conditions, returns to earlier stages when evidence is insufficient, and records material decisions. Notably, its exploratory perception study with 130 higher-education students found no significant difference between agent-supported and chatbot-supported learning, which the authors read as evidence that agentic *capability* does not by itself produce a perceived pedagogical advantage ([[human-in-the-loop-ai|human oversight]]).
+
+Muhammad and Maliki ([[muhammad-maliki-agentic-learning-human-ai-collaboration-2026|Muhammad and Maliki, 2026]]) bound the system by goal authority rather than autonomy level, and place that authority with the learner: it may recommend objectives and suggest milestones, while the student articulates and confirms the goal. A [[scaffolding|scaffold]] then counts as agentic only when the learner's next move is genuinely theirs, and [[governance|governance]] decides which of the other design decisions may be automated at all. The account is definitional and carries no data; its claim is that autonomy level describes what a system may do while goal authority describes what it may not take.
 
 ## The field: rapid expansion and current shape
 

@@ -1,7 +1,7 @@
 ---
 title: Problem Solving
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-11-30T07:07:31-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
@@ -40,6 +40,8 @@ On the measurement side, [[llm-computational-thinking-physics-2026|LLMs can mirr
 ### How AI both helps and hinders
 
 The dual character of AI for problem solving is consistent across studies. On the helping side, [[conversational-ai|chatbots]] outperform search engines for problem posing by improving question quality and integrating cognitive networks; adaptive scaffolds improve performance; and collaborative AI designs raise both [[critical-thinking|critical thinking]] and problem-solving scores while students remain primary decision-makers. On the hindering side, over-delegation reduces regulatory engagement, direct feedback without reflection encourages passive uptake, and heavy reliance on AI to build consensus threatens interpersonal skill development and [[motivation|intrinsic motivation]]. Notably, [[genai-feedback-design-multisite-experiment|a multisite randomized experiment]] found that reflective and hybrid feedback designs beat direct [[ai-feedback-quality|AI feedback]] on transfer measured later and without AI — evidence that AI's educational value depends less on access than on preserving [[agency|student agency]], [[evaluative-judgment|evaluative judgment]], and ownership during revision. Design principles emerging from the literature include prioritizing dialogic tension over seamless efficiency, enabling proactive co-regulation, and keeping metacognitive scaffolding and "mind-in-the-loop" oversight.
+
+The help-or-hinder question is not one question. Across 94 studies of LLM-based instruction, wrapped use accounted for 71.05% of the 38 well-structured studies and 71.43% of the 56 ill-structured ones, so the wrapper does not separate the two; what sits outside it does. General-purpose chatbots appeared in 26.32% of well-structured studies and 3.57% of ill-structured ones, while [[multimodal|multimodal]] production and multi-agent, simulation or role-play approaches ran the other way, at 0.00% and 2.63% against 12.50% each. The failure mode follows the structure: substitution where a generated answer can be checked against a standard, and accumulation where it cannot ([[liu-instructional-problem-solving-llm-review-2027|Liu et al., 2027]]).
 
 ### Implications
 

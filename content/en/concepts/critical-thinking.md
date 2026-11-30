@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: Critical Thinking
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-11-30T07:07:31-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -47,6 +47,8 @@ The literature also carries the pessimistic reading in argument rather than meas
 **A [[meta-analysis-systematic-review|meta-analytic]] anchor for the moderation claim.** Across 29 experiments GenAI raised higher-order thinking moderately (g = 0.609), with critical thinking at ES = 0.691 — below [[problem-solving|problem-solving]] (0.745) and above [[creativity|creativity]] (0.444) — strongest for 8–16-week interventions (0.759) and for high-SRL learners (0.863 against 0.284) ([[zhao-genai-higher-order-thinking-meta-2026|Zhao et al. (2025)]]).
 
 [[chatgpt-critical-creative-thinking-review|Reviews of ChatGPT's impact on thinking]] document mixed findings: AI can [[scaffolding|scaffold]] critical analysis when used deliberately (e.g., asking students to critique AI-generated arguments), but it can also short-circuit thinking when used as an answer engine. This tension connects to [[ai-literacy-assessment-misalignment|Zhang et al., 2026]] research showing that self-reported AI competence far exceeds actual critical evaluation ability. A critical review of 80 HCI studies of critical thinking with AI found the field measuring what it rarely defines: only 23 of the 80 stated how they understood critical thinking at all, 49 (61%) assessed it through self-report rather than performance, and 42 (52%) used no control group ([[critical-review-critical-thinking-hci-research-ai-2026|Inie et al., 2026]]).
+
+Part of that divergence is structural. In well-structured [[stem-education|STEM]] and programming tasks, the reviewed studies treated critical thinking as spotting logical errors, checking solutions against given rules and justifying intermediate steps, and template-based generation sat beside reduced originality. In ill-structured tasks they treated it as comparing alternative solutions, arguing a position and defending a chosen path, with gains reported in idea fluency, diversity and novelty. Error detection against a stated criterion and exploration of a solution space are different achievements, and a gain in one is not evidence of the other ([[liu-instructional-problem-solving-llm-review-2027|Liu et al., 2027]]).
 
 [[critical-thinking-paradox-genai-learning-2026|Lin and Al-Hada (2026)]] read that mixed picture as a product–process dissociation: GenAI can raise the quality of an assignment while lowering the unaided, delayed transfer behind it, so learning should be judged on unaided delayed performance rather than on the AI-assisted product.
 

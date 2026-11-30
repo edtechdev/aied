@@ -1,7 +1,7 @@
 ---
 title: AI Literacy
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -15,6 +15,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-competencies, addressing-common-misconceptions-ai-education, ai-guidance-children-under-13, verify-ai-output]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
@@ -66,6 +70,8 @@ Frameworks increasingly trace how these dimensions are enacted in practice: [[da
 **The demand depends on what the student and the system are jointly doing.** Literacy frameworks usually describe one generic set of competences, but what a GenAI-supported activity actually requires varies with how epistemic work is distributed inside it. [[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn and Rehm (2026)]] classified 102 empirical higher-education studies against Strobel et al.'s taxonomy of GenAI applications. Assistant and Enabler entanglements each dominated at 42.16% of those studies, while Generator, Reimaginator and Synthesizer together accounted for under a fifth. The authors attribute that skew to institutional legitimacy rather than model capability, since the same models support all five. Reading each type through Dohn's three context levels (domain-internal, activity-internal, activity-framing) shows demands cohering for Assistant work and fracturing for the marginal types, where what the activity asks of students diverges from what the institution recognizes as legitimate competence. Their conclusion moves literacy away from tool fluency altogether: GenAI literacy is the capacity to recognize how epistemic work and responsibility are distributed in a given entanglement, and to act appropriately within it.
 
 **Different dimensions predict different things.** Averaging AI literacy into one score hides which competence does what. In a task-based study of 162 university students writing a research abstract with an assistant built on DeepSeek V3, only the Use and Apply dimension independently predicted abstract quality (β = 0.206, p = 0.042), and only Know and Understand independently predicted lower perceived mental load (β = −0.344, p = 0.001). The total score predicted both, but neither it nor any dimension predicted [[motivation|motivation]] or [[self-efficacy|self-efficacy]] ([[chen-genai-literacy-task-performance-cognitive-load-2026|Chen et al. (2026)]]). A student can be competent enough to produce a better text and still find the task as demanding, which is an argument for assessing and teaching the dimensions separately instead of reporting one literacy number.
+
+Where that null was measured bounds it. A PLS-SEM survey of 350 Indonesian undergraduates who already used GenAI for coursework put GenAI literacy at β = .552 on [[self-efficacy|AI self-efficacy]] (R² = .305, f² ≈ .44), the largest path in a model whose other route ran directly to [[academic-integrity|responsible use]] at .388. The designs differ in what they predict — confidence in one, the quality of a written abstract in the other — so the negative result is one task-based study rather than a settled null for efficacy beliefs ([[rohmah-genai-literacy-self-efficacy-responsible-learning-2026|Rohmah et al., 2026]]).
 
 **Foundational knowledge:** Understanding what [[llm|LLMs]] are, how they differ from rule-based systems, and their fundamental limitations. This includes awareness of model capabilities, training data biases, and the distinction between task-specific AI and general-purpose models. Research in [[prompt-engineering|prompt engineering]] examines how understanding prompt mechanisms affects effective AI use.
 

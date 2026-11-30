@@ -1,12 +1,16 @@
 ---
 title: "Statistics and Data Science Education"
 created: "2026-10-25T11:40:00-04:00"
-updated: "2026-11-29T08:30:00-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-10-26"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 type: concept
 foundations: [ai-education]
@@ -68,6 +72,7 @@ Scaffolding quality matters independently of access. An experimental comparison 
 - **Adoption is not learning.** The R tutor evidence is usage, self-report and prediction, from 49 pretest and 34 posttest respondents in one course at one university.
 - **Most scaffolds are single-site and un-replicated**, and the responsible-data-science curriculum framework is described by its authors as conceptual and untested.
 - **No study tests transfer to real-data practice**, which is the outcome the discipline actually cares about: whether a student who learned on generated material can investigate real data.
+- **At school level the role distribution inverts.** Across twelve studies screened from 490 records, eight coded AI as the subject students were meant to understand, three as a tool and one as the context for probability, and none compared learning with and without AI. The taught cycle also stopped early: analyzing data appeared in all 11 studies that described learning activities and interpreting results in ten, but collecting or considering data in eight and formulating investigative questions in only two. The one effect size, d = 0.21 across 94 matched students, came from an assessment of [[machine-learning|machine-learning concepts]] that did not cover data interpretation ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Implications for AI in education
 

@@ -1,7 +1,7 @@
 ---
 title: Self-Efficacy
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-27T09:55:00-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -14,6 +14,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
 connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
@@ -39,6 +43,7 @@ Self-efficacy is distinct from actual competence: it is a belief about capabilit
 - **Declines under GenAI-plus-XR studio work:** in a 27-student architectural [[arts-and-media-education|design studio]], teams using a [[generative-ai|GenAI]] and multi-user XR pipeline showed larger relative pre–post declines in design self-efficacy confidence (β = −1.675, p = 0.021) and outcome expectancy (β = −2.088, p = 0.002) than teams continuing the normal workflow. There was no significant difference in blinded panel ratings of their presentations ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]). Tool-rich environments can depress efficacy beliefs even when the work itself is judged equivalent.
 - **A competence drop can be the learning.** In an asynchronous public speaking course, perceived competence fell from 5.63 to 5.12 (p < .01) and belief in being capable of doing well from 6.02 to 5.51 (p = .03), which [[petricini-ai-literacy-communication-equity-2026|Petricini and Cruz (2026)]] read as recalibration: meeting boundary cases tempered initial overconfidence.
 - **AI self-efficacy and career readiness:** [[ai-literacy-career-adaptability-business-2026|Research on AI readiness]] shows that AI self-efficacy moderates the relationship between AI literacy and AI readiness: literacy translates into readiness only when learners have confidence in using AI, and self-efficacy directly predicts [[career-development-and-readiness|career adaptability]].
+- Among 350 Indonesian undergraduates, [[ai-literacy|GenAI literacy]] reached responsible GenAI-supported learning along two paths: direct at β = .388 and indirect through AI self-efficacy at .211 (.552 into .383), about 35% of the total .599. Because the direct path stayed positive once efficacy entered — the pattern the authors read as partial mediation — literacy reaches conduct with or without the confidence, which bounds the reading that it converts only through efficacy. All three constructs are self-reports from one 26-item instrument, so the shares are associations ([[rohmah-genai-literacy-self-efficacy-responsible-learning-2026|Rohmah et al., 2026]]).
 
 - **Confidence is not always the lever.** A cross-sectional SEM of 502 university faculty found technological self-efficacy a small predictor of AI [[well-being|well-being]] (β = 0.082) while AI literacy dominated (β = 0.713), bounding the claim that confidence gates AI outcomes: for well-being, knowledge outweighed confidence ([[faculty-ai-well-being-social-supports-2026|Liu et al. (2026)]]).
 

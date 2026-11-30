@@ -1,7 +1,7 @@
 ---
 title: Cognitive Diagnosis
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 type: concept
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, student-modeling]
 assessment: [assessment, educational-measurement, psychometrically-aware-ai]
@@ -41,6 +41,7 @@ Whereas knowledge tracing typically estimates a scalar mastery over time, cognit
 - **Language-grounded diagnosis in place of ID embeddings.** [[process-grounded-language-cognitive-diagnosis-2026|Liu et al. (2026)]] replace discrete student, exercise and concept identifiers with LLM-built concept schemas and process-grounded evidence, calibrating each student's posterior state from response records. Across three [[math-education|mathematics]] [[online-teaching-and-learning|platform]] datasets the framework reaches 83.51% ACC / 85.37% AUC on XES3G5M and 87.16% ACC on MOOC, with the gain concentrated exactly where classical cognitive-diagnosis models degrade: new concepts (+4.60 ACC over KCD) and missing Q-matrix entries (+4.52). Ablating the structured evidence collapses MOOC accuracy from 87.16% to 78.95%, so the improvement comes from the language-derived structure rather than from model scale. ([[process-grounded-language-cognitive-diagnosis-2026|Liu et al., 2026]])
 - **Culturally embedded tasks can precede the AI analysis.** [[culturally-embedded-ai-diagnostic-assessment-2026|Anggara et al. (2026)]] had 178 junior-high students in Indonesia complete culturally contextualized open-ended tasks before AI response analysis; the AI diagnoses agreed with expert assessment (ICC = 0.81), while cultural embedding was associated with symbolic mathematical performance (β = 0.42) and engagement (β = 0.37).
 - **Strategy configuration can be diagnosed, not just knowledge state.** Five dimensions estimated from 36,234 grammar-game actions predicted the next success with AUC 0.826 while excluding current error counts, and varied within students (ICC = 0.14) rather than across them ([[configuration-aware-diagnostic-adaptive-scaffolding-2026|Geoffre et al. (2026)]]).
+- **A diagnosis is maintained, not only fitted.** Graph diagnostic models pass messages between students, exercises and concepts, so adding one student perturbs the embeddings of neighbors several hops away and long-established mastery profiles drift with no new evidence about those students. A [[machine-learning|continual learning]] wrapper that splits each node's embedding into a stage-unique and a stage-generic half, updating on the newest stage rather than the full history, beats naive fine-tuning on AUC (0.7108 against 0.7046 on ASSIST-17) while full retraining still leads on ranking quality (0.6950 against 0.6702) ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Why it matters
 

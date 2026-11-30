@@ -1,7 +1,7 @@
 ---
 title: "Learner Modeling and Adaptive Instruction"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
@@ -85,6 +85,8 @@ Hidden misconceptions show the same failure from the other side: [[correct-answe
 
 **How a model is validated is itself a validity question.** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, and Carvalho (2025)]] show that popular learner models (BKT, BKT-with-Forgetting, AFM) appear to capture human learning only when fit retroactively to a full multi-session dataset; under time-based (walk-forward) cross-validation — predicting a future session from earlier ones, how such models are actually deployed — they overestimate performance, miss the [[retrieval-spacing-interleaving|spacing effect]], and mis-order practice conditions. Because forgetting-augmented and forgetting-free models performed about equally across sessions, the authors conclude that forgetting is often absorbed into learner parameters rather than genuinely represented. The lesson for the family is that a faithful learner representation must be validated the way it is used — and that conflating in-the-moment performance with long-term retention produces models that look accurate yet misrepresent learners.
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi and Robb (2026)]] show the same failure from the classifier's side: inferring learning-style dimensions from 153 undergraduates' [[problem-solving|problem-solving]] dialogues looked moderate on accuracy until per-class recall exposed dominant-label prediction, with Intuitive and Global learners systematically under-identified and few-shot examples sometimes amplifying the majority-class bias.
+
+**An update can revise a learner nothing new was learned about.** When students, exercises and concepts share one message-passing graph, enrolling one student at the next refresh perturbs the embeddings of neighbors several hops away, so a returning student's profile moves without new evidence about that student. A continual-learning wrapper around three graph [[cognitive-diagnosis|cognitive-diagnosis]] backbones beats naive fine-tuning in most settings, yet forgetting stays negative for every pair and on ASSIST-17 with SeGCD the wrapper forgot more than fine-tuning (AF-ACC −0.2093 against −0.1654), so only per-cohort reporting shows which learners moved ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## LLM-era modeling
 

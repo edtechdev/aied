@@ -1,7 +1,7 @@
 ---
 title: Self-Report Measures
 created: "2026-09-12T11:05:00-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-30T06:39:26-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -116,6 +116,7 @@ Four properties separate a survey that can support a claim from one that cannot.
 - **Reliability and structure.** Factor-validated instruments recur across the literature, from [[teacher-education-ai-literacy-sdt-2026|teacher AI literacy measures grounded in self-determination theory]] to acceptance scales modeled with [[technology-acceptance-model|TAM]] and SEM in [[acceptance-ai-english-tools-2026|studies of AI-assisted language tools]].
 - **Invariance, when groups are compared.** A scale that behaves differently across populations cannot support a comparison. [[same-ai-different-pathways|Multigroup SEM work]] reports measurement invariance testing (configural, metric, scalar) alongside its indirect effects, and [[genai-thoughtless-use-self-directed-learning-2026|a Switzerland–China comparison]] found only intrinsic value reached metric invariance and not scalar invariance — a limitation stated rather than hidden, and one that constrains what its cross-country differences can mean.
 - **A performance alternative where competence is the construct.** GLAT's 20 multiple-choice items exist precisely because self-report cannot carry a competence claim.
+- **A validated scale still needs respondents who cannot see the treatment.** A purpose-built 26-item deep-thinking scale (α = .899, KMO = .848, four dimensions, piloted with 166 students) was the sole outcome of a between-class trial where students knew which class had the agent, so its 86.50-to-77.80 comparison is a self-report difference between aware groups ([[wang-teaching-agents-deep-thinking-junior-secondary-2026|Wang et al., 2026]]).
 
 **Most instruments in this space report reliability and almost none report validity.** [[kharbach-k12-ai-literacy-frameworks-scoping-review-2026|Kharbach et al. (2026)]] cite Su et al.'s review of 36 AI literacy studies, which found 63.8% of tools reporting reliability evidence and fewer than 20% reporting validity evidence. The same review found only one generative-AI-specific instrument, the 27-item GAIAS, among 50 [[k-12]] frameworks. A scale being internally consistent says nothing about whether it measures the construct named in its title.
 
@@ -160,6 +161,7 @@ The constructive answers are consistent, and none of them requires abandoning su
 - Watch for single-source designs. If predictors and outcomes both come from the same questionnaire at one time point, the associations are consistent with common-method variance as well as with the theory proposed.
 - Treat satisfaction as a design signal, not a learning outcome. High satisfaction plus untested learning is the standard configuration in AI tool evaluation, and the evidence shows the two diverging.
 - Prefer studies that show their working: stated response rates, stated limitations, and at least one source of evidence that does not come from asking.
+- **Check which direction counts as improvement.** A ten-week AI socio-scientific-issues unit fell on all four dimensions of a 1–7 orientation scale (ecological worldview 5.53 to 4.94), and the authors read the fall as growth from interview evidence; where humility is the target, a lower score is the predicted result of learning ([[chen-leung-ai-ssi-intellectual-humility-2026|Chen and Leung, 2026]]).
 
 ## Common Misconceptions
 

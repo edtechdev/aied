@@ -1,7 +1,7 @@
 ---
 title: Human-in-the-Loop
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-30T06:39:26-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 type: concept
 foundations: [ai-education]
@@ -105,6 +105,8 @@ Human-in-the-loop design has become central to the [[agentic-ai|agentic AI]] and
 - **HITL as an architecture for a whole discipline, not one workflow.** [[zhai-science-literacy-generative-ai-coherence-2026|Zhai et al. (2026)]] specify four interlocking layers, data infrastructure, model development, pedagogical interface and human governance, held together by three principles: human oversight and agency, co-adaptive intelligence, and contextual responsiveness.
 
 A check placed after generation is not a process a human authored: when the learner designs the prompts and verifies output, the loop governs substitution; when the system does, the same label describes review of a machine's plan ([[capodieci-humanities-hil-2026|Capodieci et al., 2026]]).
+
+A prior question sits before that pipeline: whether the tool may enter the activity at all. A 2026 outdoor-education framework proposes five admission tests for each use — necessity, proportionality, intelligibility, reversibility and verifiability — answered by the design of the lesson rather than by its output. Reversibility is the test with teeth, since an activity that collapses when the battery dies was not designed to be checked. Admissibility settled beforehand leaves the unaided version of the lesson already written, which is the thing a review step cannot supply once the tool is inside the activity ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
 
 ## Synthesis
 

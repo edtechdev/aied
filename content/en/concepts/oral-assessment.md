@@ -1,7 +1,7 @@
 ---
 title: Oral Assessment
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
@@ -66,6 +70,8 @@ The formats in this literature span a wide range of automation and synchronicity
 A rehearsal format belongs in this inventory: in AIView, 31 computing students attempted a 30-minute technical interview session with a multi-agent examiner that spoke its questions and transcribed their answers, then scored the attempt on a rubric. Among the 14 with prior interview experience, anxiety during practice was lower than their recalled interview anxiety (M = 2.26 vs M = 4.10, d = 1.98) while mental effort stayed at 2.90, so the format removed threat rather than work ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 **Oral evidence as defense rather than examination.** [[tool-invariant-framework-agentic-ai|A tool-invariant assessment framework]] pairs AI-free in-class quizzes with ten-minute oral defenses of comment-stripped, AI-assisted work, scored on code comprehension, method understanding, terminology, interpretation and verification, with verification required to pass regardless of the total. The design is argued rather than validated; the paper's own arithmetic for fifteen students is two and a half contact-hours per assignment and roughly twenty-eight contact-hours per semester across eleven defended assignments.
+
+**A defense the whole team has to be able to give.** In a 96-hour software development management course, the closing oral covers the lifecycle, the architectural decisions, risk management and product evolution, and any member can be asked about any part even though each presents one. The rule is announced at the start of term, and the authors' argument is that announcing it is what does the work: a team cannot hand one member the architecture and another the deployment when either may have to answer for both. Ownership becomes a condition of the design rather than something the defense happens to reveal ([[fontela-schenone-ai-tools-software-development-management-2026|Fontela and Schenone, 2026]]).
 
 **Sampled probing, not full coverage.** Deng (2026) proposes examining a random draw from a student's own submitted work face to face, under four credibility conditions: more than one prober, recorded and auditable sessions, an appeal route, and a consultant who is not the certifier ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). The design is argued rather than tested, but it meets the contact-hour wall by sampling rather than examining everything.
 

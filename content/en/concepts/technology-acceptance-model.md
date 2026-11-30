@@ -1,7 +1,7 @@
 ---
 title: Technology Adoption Models
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-11-28T16:25:00-05:00"
+updated: "2026-11-30T07:07:31-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -107,6 +107,8 @@ Risk's link to use also depends on the system: across the 49 TALIS 2024 systems 
 **Performance expectancy can carry a relationship that acceptance research reads as intention to use.** In [[kim-overtrust-ai-literacy-2026|Kim, Kim and Zhang (2026)]] performance expectancy predicted AI overtrust at B = 0.6107 and was the first mediator through which self-efficacy, intrinsic motivation and [[motivation|extrinsic motivation]] reached overtrust. The expectancy-only indirect path was positive for all three predictors, 0.1355 (95% CI [0.0542, 0.2330]) for self-efficacy, so expectancy was not merely predicting whether students would use the tool.
 
 In a survey of 521 business undergraduates in Egypt, [[emadeldeen-ai-intention-business-tam-2026|EmadEldeen et al. (2026)]] found attitude the strongest path to intention and anxiety positively associated with perceived ease of use — which the authors read as contextual, not a general reversal.
+
+One 2026 extension adds a predictor the model family has no slot for: the host environment. Among 245 Chinese international students in the UK, continuance intention was predicted by satisfaction and perceived usefulness, as the model expects, and also directly by [[anxiety-and-stress|academic stress]], language insufficiency and social isolation, entered as independent paths with no mediation through confirmation. Strain and satisfaction are separate addends, so intention can rise while the tool is judged no better ([[zou-continuance-intention-speaking-practice-ai-2026|Zou et al., 2026]]).
 
 ## Common Misconceptions
 

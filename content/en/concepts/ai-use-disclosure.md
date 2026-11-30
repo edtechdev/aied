@@ -1,7 +1,7 @@
 ---
 title: AI Use and Disclosure Statements
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-11-30T07:29:16-05:00"
 type: concept
 foundations: [academic-integrity]
 technology: [generative-ai]
@@ -77,6 +77,7 @@ The documents students actually receive carry less than the instructors who wrot
 - **Train faculty to build trust, not rely on detection.** Disclosure should never be followed by accusation; faculty should learn trust-building conversations instead of leaning on unreliable AI detectors.
 - **Design for equity.** Attend to differential disclosure across disciplines, language status, and student backgrounds, and avoid mechanisms that place uneven burdens on already-marginalized learners.
 - **Disclosure also runs the other way.** Every page here treats disclosure as the student's obligation, and the writing professors interviewed by [[wu-lam-genai-writing-assessment-professors-2026|Wu and Lam (2026)]] asked for the mirror of it: students should be told when and how a tool is used to assess their work, and their consent asked before the work is uploaded. The same transparency that makes student use legible is what makes an institution's assessment practice legible to the student.
+- A second mirror sits at manuscript level, where the discloser is the author and the rule-keeper is the venue. Three authors of a 2026 microbiology education commentary prompted ChatGPT (GPT-5.5) through a staged sequence and published a declaration naming the platform and version, the three roles it filled — literature synthesis, drafting, language refinement — and stating that all content was reviewed, verified and approved by the authors, who accept full responsibility. Role-level granularity lets a reader judge the extent of the assistance, and the ceiling belongs to the venue: how far an author may go depends on the journal's or publisher's policy, so the same manuscript can be acceptable in one outlet and not another ([[academic-integrity|academic integrity]]) ([[ling-human-authors-reflections-scholarly-writing-ai-2026|Ling et al., 2026]]).
 
 ## Connections
 

@@ -1,7 +1,7 @@
 ---
 title: Universal Design for Learning
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-20T09:20:00-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -38,6 +38,8 @@ UDL rests on the insight that learner variability is the norm, not the exception
 ### UDL in the AI era
 
 [[generative-ai|Generative AI]] creates new opportunities and new risks for UDL. AI can personalize representation and provide alternative pathways, supporting [[personalized-learning|personalized learning]] and accessibility. But it can also encode bias, assume dominant communication styles, and — if it reduces learner agency — undermine the engagement principle. [[research-methods-aied|Research]] on [[ai-misuse-learning-harm|AI misuse]] and equity shows that AI tools must be designed with inclusive principles or they recapitulate [[equity-in-ai-education|equity]] gaps. UDL therefore informs both how AI is deployed and how AI-literacy and assessment are designed to be fair across learner variability.
+
+**Timing is an accessibility property, not a delivery detail.** Four pre-service teachers put Gemini agents on a [[educational-robotics|Raspberry Pi 5 robot]] for English practice with slow learners and find pacing decides participation before content does: a response too fast, or a follow-up fired immediately, ends the exchange. They also enact UDL inside a supplied frame rather than inventing it, working from a UDL-oriented system-prompt reference covering simple vocabulary, short responses, repetition, encouraging feedback and voice options, which supports a claim of contextual adaptation rather than independent design ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee and Kim, 2026]]).
 
 Equity-by-design is one concrete way to operationalize this stance. Wenzel, Geiger, and Liening (2026) ground their CAIS-GBL framework for AI [[conversational-ai|conversational agents]] in business [[simulation|simulation]] games in an explicit **equity-by-design** approach aligned with universal design for learning, deriving meta-requirements that span cognitive, [[motivation|motivational]], [[affective-computing|affective]], and [[sociocultural-learning|socio-cultural]] engagement. Their design principles and features aim to address individual learner differences in strengths, challenges, and interests — a concrete application of UDL principles to the design of adaptive, AI-supported [[game-based-learning|game-based learning]].
 A tool can serve all three UDL principles and still narrow what a lecturer decides. [[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi (2026)]] argues that mapping a tool to a UDL principle is necessary but not sufficient for that reason, and proposes an annual deprofessionalization audit and a vendor-dependency register among its checks.

@@ -1,7 +1,7 @@
 ---
 title: Human AI Collaboration
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
@@ -14,6 +14,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 ---
 
@@ -85,6 +89,7 @@ This makes human-AI collaboration a *pedagogical* construct as much as a technic
 - **Complementary halves of classroom collaboration.** Two 2026 studies map complementary halves of human-AI collaboration in classrooms. MeduAI-SP ([[ai-standardized-patient-scaffolding-medical-2026|Yang et al.]]) argues for "functional complementarity" in [[medical-education|clinical]] education: AI agents handle repetitive role-play, consistent patient [[simulation|simulation]], checklist monitoring, [[socratic-method|Socratic]] prompting and preliminary [[formative-assessment|formative]] feedback, while faculty and human standardized patients provide contextual interpretation, nuanced emotional response, individualized remediation, professionalism assessment and readiness judgments — substitution being bounded by error consequences, task uncertainty, relational sensitivity and available human review, and an AI system explicitly barred from autonomously determining clinical competence. In the opposite direction, a 45-student mixed 3-human/3-agent ethics discussion ([[ethics-training-agents-group-ethics-discussion-2026|Seo et al., 2026]]) documents a double-edged pattern: agents lowered social barriers (participants spoke more directly because agents lack emotions, and felt no obligation to fill silences), yet the same comfort diverted interaction away from humans — 79.7% of questions went to agents versus the 60% their availability predicts (p = .017). Notably, the presence of other humans made participants treat the AI more respectfully, suggesting human co-presence is itself an affordance for calibrating AI engagement.
 - **Complementarity is conditional, not a default property of teams.** [[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al. (2026)]] found human-AI teams beat both humans and AI alone in only one of six conditions — the challenging cases where the AI was *less* accurate than the humans — reporting no consistent team advantage elsewhere, so adding an AI partner is not by itself a route to complementary performance.
 - **Professional programs redirect training from routine production toward collaboration competences (a design protocol):** [[wang-agentic-translation-education-2026|Wang (2026)]] proposes a design-based framework for translator education built around a task-displacement inventory (18 sub-tasks rated for AI displacement likelihood with [E]/[P] provenance tags) and four redirected competencies: cross-disciplinary knowledge, AI orchestration, strategic judgment, and critical AI evaluation. The framework is a pre-registered protocol with no empirical data yet; its contribution is the method — an auditable displacement analysis plus a co-design pathway for curriculum reform — which transfers to any professional program whose routine tasks agentic systems increasingly perform.
+- **Role adaptivity has an architecture, and its co-learning half is the weaker one.** ALPHA builds the switch into the system instead of a prompt: domain adaptation fine-tunes models on curated transcripts, roles-and-traits modeling defines the stances on offer, and state tracking moves the partner between them, so one partner is the [[simulating-students|virtual student]] rehearsed on and also the co-analyst. Co-learning is where it fails: AI partners standardized coding segment length where humans ranged from phrases to extended passages, and revised their codes less often after reading a peer's rationale, so an agent that will not be moved stays stable without learning with you ([[ke-role-fluid-ai-partnership-skills-2026|Ke et al., 2026]]).
 
 - **Entanglement types differ in what they demand of the student, and that is why some stay rare.** [[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn and Rehm (2026)]] classify 102 higher-education studies by how epistemic work is shared between student and system (Assistant, Enabler, Synthesizer, Generator, Reimaginator) and find the two forms that keep competence attributable to the individual student accounting for 42.16% of the studies each, while the forms that distribute authorship remain marginal. Their explanation is institutional rather than technical: the rare types ask students to take epistemic responsibility for outputs they did not produce while still being assessed as individual authors, and it is that contradiction — not the division of labor itself — that keeps them out of practice. The design response is to make the distribution of epistemic work explicit, sequence activities across the spectrum, and build reflection on how responsibility was shared.
 

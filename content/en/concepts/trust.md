@@ -1,7 +1,7 @@
 ---
 title: Trust
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-24T10:45:00-05:00"
+updated: "2026-11-30T07:23:40-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
@@ -28,6 +28,8 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-sim
 Trust in AI is shaped by perceived competence, transparency, consistency, and whether the system appears aligned with the learner's goals; it is closely tied to [[ai-literacy|AI literacy]] (knowing what to trust), [[critical-thinking|critical thinking]] (evaluating output), and the design of responsible AI. Interpersonal trust, by contrast, is built through relationships, disclosure, feedback, and [[pedagogy|pedagogical]] care — the qualities students rely on when they decide whether an instructor or an AI is a trustworthy source of guidance. The two domains increasingly interact: AI is woven into teacher-student relationships, so how students trust their instructor shapes how they trust (or question) the AI tools that instructor endorses.
 
 Trust is a measured casualty, not only a principle. In [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]], students said they trusted classmates less after discovering undisclosed genAI use in [[group-work|group work]], calling it "detrimental to the trust and ethics of academia", while a few suspected teachers used genAI and withheld that from students.
+
+Bryant (2026) argues that the trust decline arrived before the tools: competition, productivity and market forces became primary drivers of university values, making the degree transactional, and [[generative-ai|generative AI]] since 2023 amplified a crisis it did not start. His construct of **generative distrust** names the relational residue — erosion that sets in once fluent, weakly verifiable content and blurred authorship reset what counts as true. On that account, system-level properties such as transparency and consistency bound what [[trust-calibration|calibration]] can repair, because the damage sits in relationships rather than in outputs. The paper offers a diagnosis and a vocabulary, not a measurement ([[bryant-university-of-trust-generative-distrust-2026|Bryant, 2026]]).
 
 ## Trust in AI systems
 

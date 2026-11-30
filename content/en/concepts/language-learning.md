@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Language Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-26T12:50:00-05:00"
+updated: "2026-11-30T07:07:31-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -14,6 +14,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: revision
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 connected_faqs: [ai-support-reading-comprehension]
 reviewed_by: [editor]
@@ -53,6 +57,8 @@ A discourse-level system goes further by naming the defect rather than scoring t
 **[[accessibility|accessibility]] for language learners** connects to [[inclusive-learning|inclusive learning]]: **[[dyslexlens-dyslexic-learners-ai|DysLexLens]]** analyzed how dyslexic learners use AI for literacy support, and **[[ai-tools-arab-english-classrooms|Shormani et al. (2026)]]** explored AI tools in Arabic-English classroom contexts. These studies connect language learning to [[equity-in-ai-education|equity]] and [[special-education|special education]].
 
 **Motivational mechanisms in AI-assisted language learning** examine why learners engage with AI for language practice. **[[wang-goal-setting-ai-engagement-2026|Wang & Wang (2026)]]** used goal-setting theory with 758 Chinese university [[multilingual-learning|English learners]] to show that **teacher support** enhances engagement in AI-assisted learning through students' mastery-approach and performance-approach goals (not avoidance goals) — evidence that the pedagogical and social context, not just the AI tool, determines whether learners stay engaged with AI-assisted language practice. This connects language learning to [[motivation|motivation]] and [[student-engagement|student engagement]].
+
+Why a learner keeps practicing with a machine is not always a judgment about the machine. Among 245 Chinese international students in the UK, continuance intention for an AI speaking-practice system ran on satisfaction and perceived usefulness but also on [[anxiety-and-stress|academic stress]], language insufficiency and social isolation, and interviews described reliance receding as classroom contact returned. Strain supplied a second engine of engagement, independent of how the tool was judged, so heavy private practice in this population measures unmet need as much as motivation ([[zou-continuance-intention-speaking-practice-ai-2026|Zou et al., 2026]]).
 
 [[chatgpt-english-language-learning-malaysia|Annamalai et al. (2026)]] add a [[qualitative-research|qualitative]] self-determination case: in interviews with 25 Malaysian undergraduates, ChatGPT supported competence and autonomy, and its conversational responsiveness produced a sense of being heard — an "AI-mediated motivational ecology" in which relatedness is partly met by the tool, though inaccurate references demanded verification and human complement.
 

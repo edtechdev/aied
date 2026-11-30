@@ -1,7 +1,7 @@
 ---
 title: Transfer of Learning
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -91,6 +91,8 @@ This aligns with [[intelligent-tutoring|AI Tutoring]] research showing that tuto
 4. **Skill remediation:** Can explicit "AI-off" practice sessions reverse tool dependence?
 
 The time-scale question now has a formalization. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] names the post-withdrawal interval cognitive washout and gives it four candidate outcomes: elastic rebound, partial plateau, latent scaffold and over-recovery. Reversibility, the paper argues, is what determines severity, and it proposes a preregistrable three-arm, twenty-two-week protocol to measure it. The studies above tested transfer hours after assistance ended, so the weeks afterward are the part of the first open question that remains genuinely unmeasured.
+
+Nor is the gap confined to the studies above. A review of 41 ESL/EFL studies of GenAI-assisted academic writing found one, Tekir, that used delayed post-testing to check whether reflective gains persisted, and none that demonstrates gains surviving withdrawal of the tool. No other included study returns to the same writers once the model is gone, so in this domain the post-withdrawal interval is not thinly measured but unmeasured ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo and Ithindi, 2026]]).
 
 ### Connections to related concepts
 

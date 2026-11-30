@@ -1,7 +1,7 @@
 ---
 title: Anxiety and Stress
 created: "2026-08-25T09:40:00-04:00"
-updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-30T07:07:31-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
@@ -9,6 +9,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 technology: [affective-computing]
 assessment: [remote-proctoring]
@@ -121,6 +125,7 @@ The positive side: AI systems increasingly detect and help alleviate stress and 
 - **A system built to relieve anxiety can add it.** In ninth-grade chemistry laboratories a semester of AI emotional feedback coincided with rising laboratory anxiety (F = 4.60, p = 0.035), while the teacher-led class held steady ([[liu-chemistry-lab-emotional-feedback-2026|Liu et al. (2026)]]).
 - **Three support routes, three stress rates.** In a three-arm randomized trial with 149 sixth-form students, stress was reported by 5.8% of those with a human tutor, 19.2% with Khanmigo Lite, and 32.0% with unguided internet search, so what students reach for when stuck, rather than AI exposure alone, ordered their anxiety ([[ennion-human-tutoring-genai-tutoring-search-2026|Ennion & McLellan, 2026]]).
 - **A chatbot eased two of five anxiety dimensions.** Eight weeks of blended English writing with an AI chatbot lowered somatic anxiety and avoidance behavior among vocational college students but left test anxiety, self-doubt and time anxiety unchanged ([[bao-ai-chatbot-writing-anxiety-vocational-2026|Bao and Zhang, 2026]]).
+- Stress can be the reason a learner keeps using a tool rather than the state a tool relieves. Among 245 Chinese international students at UK universities practicing English speaking with an AI system, academic stress carried a direct path to continuance intention at β = 0.26, against β = 0.32 for [[technology-acceptance-model|perceived usefulness]], with language insufficiency at 0.21 and social isolation at 0.17 — three routes that bypass satisfaction entirely. Reliance tracked difficulty in interviews and receded as classroom and friendship contact returned. Used this way, a retention coefficient indexes unmet need rather than relief, so continued practice is not evidence that stress fell ([[zou-continuance-intention-speaking-practice-ai-2026|Zou et al., 2026]]).
 
 ## Why this is distinct from well-being
 

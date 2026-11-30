@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "Educational Technology Developers"
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-30T06:42:37-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -48,6 +48,8 @@ The role is also distinct from its neighbours. [[learning-design|Learning design
 **The evidence base is weaker than it looks.** [[oneill-presumed-effective-meta-analysis-2026]] audited 14 meta-analyses claiming that AI improves education and found none justified its claims: all but two defined the treatment as a tool rather than a pedagogical intervention, 61% of 59 vetted primary studies had validity problems, heterogeneity was high wherever reported, moderator analyses were underpowered, and publication bias was never validly assessed. A [[meta-analysis-systematic-review|meta-analysis]] that had been retracted still carried authority for 60% of the later papers sampled. For a developer, "AI improves learning" is a product-category claim, not a design input.
 
 **Report uncertainty and full cost, not just accuracy.** For [[stanbkt-bayesian-knowledge-tracing|StanBKT]], Bayesian inference buys nothing in prediction and everything in being able to say which effects were credible. [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al. (2026)]] reports retrieval ablations, quantization-aware [[llm-training-and-fine-tuning|fine-tuning]], VRAM, energy per query and [[hallucination-risk|hallucination]] measured against retrieved open resources — with the authors' own caveat that the system is not a validated tutor. That is the [[ai-ed-evaluation|evaluation]] discipline that makes a deployment claim checkable.
+
+**A headline average can hide the stage where a model got worse.** GRACE wraps an existing graph [[cognitive-diagnosis|cognitive-diagnosis]] backbone in a continual update: each 128-dimensional node embedding splits into a stage-unique and a stage-generic half, so parameter count and per-entity [[learning-analytics|learning-analytics]] storage stay fixed as new students and exercises arrive. It beat naive fine-tuning on most dataset–backbone pairs (AUC 0.7108 against 0.7046 on ASSIST-17), yet full retraining still won on ranking quality in most settings, and signed average forgetting was negative everywhere — GRACE lost more earlier-stage accuracy than fine-tuning on ASSIST-17 (AF-ACC −0.2093 against −0.1654). Ship per-stage metrics ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Co-design with teachers and learners
 

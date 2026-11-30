@@ -1,7 +1,7 @@
 ---
 title: Teacher AI Competency
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -161,6 +161,8 @@ Evidence that a program can move competence is thinner than the instrument liter
 Measurement assumes the individual is the right unit, and role distribution weakens that assumption. [[chen-future-faculty-development-ai-2027|Chen et al. (2026)]] distribute five of their seven teacher roles across a teaching team while keeping baseline technical and ethical competence universal, so an individual score describes one contributor's share rather than the capability the course actually runs on. A program that measures only individuals will read a well-staffed team as a set of partial teachers.
 
 A comparison task can make that judgment visible without settling it. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip and colleagues (2027)]] asked 18 pre-service teachers to plan a lesson, have generative AI draft the same lesson, and then account for what they kept, changed or rejected. Three patterns appeared — teacher-centered traditionalists, selective collaborators and emerging strategists — and the differences tracked prior experience and beliefs about whose responsibility a lesson is, not prompt fluency. The sequence is usable as a competency task: it produces evidence of evaluative reasoning, but not a shared standard for what good judgment looks like.
+
+**A design decision can be scored on purpose, judgment and consequence.** Four pre-service elementary teachers spend eight weeks building Gemini agents and moving selected ones onto a Raspberry Pi 5 robot for English practice with slow learners, and the authors count an edit only where a stated pedagogical purpose and an evaluative judgment about the model's output precede a consequential change, not revision alone. That rule travels to any setting where design decisions are graded, because it separates an artifact that runs from one whose changes can be justified: [[vibe-coding|vibe coding]] produced agents that ran while doing something other than the goal. Eight retrospective interviews describe the judgment and cannot show it developed ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee and Kim, 2026]]).
 
 ## Teacher AI competency and the transforming teacher role
 

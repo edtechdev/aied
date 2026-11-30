@@ -2,7 +2,7 @@
 connected_resources: [process-feedback]
 title: Self-Regulated Learning
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 type: concept
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, llm, personalized-learning]
@@ -42,11 +42,15 @@ Empirical work in a technology-mediated course confirms the phase links: in an e
 
 A systematic mapping of 84 AI–SRL studies found the research concentrated on higher-education students and on the metacognitive and cognitive aspects of self-regulation, with the motivational dimension underexplored and over a third of studies specifying no SRL theory at all ([[banihashem-ai-srl-systematic-mapping-review-2025|Banihashem et al. (2025)]]).
 
+A later review of 41 ESL/EFL studies counts coverage by Zimmerman phase rather than by dimension: 92.7% examined the performance phase, against 58.5% for forethought and 51.2% for self-reflection, and only 15 studies (36.6%) operationalized all three phases within one design. No included study tests whether phase coverage itself changes outcomes, so the three-phase account is assembled across studies rather than observed inside any of them, and forethought — measured mostly through retrospective goal-setting and self-efficacy items — is read as partly reconstructed ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo and Ithindi, 2026]]).
+
 Crucially, SRL around AI is shaped by *perception* as well as behavior: [[yilmaz-genai-feedback-srl-online-higher-ed-2026|Yilmaz et al.]] demonstrate that whether students perceive feedback as coming from AI or a human significantly affects their self-regulated learning and revision behavior — a reminder that the social framing of AI, not just its content, changes how learners regulate around it.
 
 One failure mode sits before regulation begins: GenAI-assisted learning procrastination — unnecessary delay in starting GenAI-supported work despite a genuine intention to use it. Among 1,243 Chinese undergraduates, more frequent GenAI use went with less of it (β = −0.195), and learning GenAI anxiety strengthened the intention-delay link ([[genai-learning-procrastination-planned-behavior-2026|Li et al. (2026)]]).
 
 Where GenAI enters the cycle decides its effect: mapping Zimmerman's forethought, performance, and reflection phases onto AI-mediated environments, a co-agency framework argues the point of entry determines whether the tool amplifies or erodes the learner's sense of control, and that offloading supports transformative learning only when the decision is intentional rather than routine ([[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]).
+
+Muhammad and Maliki ([[muhammad-maliki-agentic-learning-human-ai-collaboration-2026|Muhammad and Maliki, 2026]]) treat goal setting as an allocation of authority, not only a forethought-phase skill: the system recommends objectives, the learner confirms and revises the goal, which they make the condition for [[personalized-learning|personalization]] staying visible. The account is interpretive and leaves its dimensions unoperationalized, so what it adds here is a question rather than a finding: whether any current measure captures a constraint on the tool instead of a behavior of the learner.
 
 A cross-sectional survey of 434 [[special-education|special education]] undergraduates measures one such chain: [[generative-ai|GenAI]] literacy was positively associated with GenAI-assisted self-regulated learning behaviors (total B = 0.701), running mainly through learning [[agency|agency]] (B = 0.345) rather than challenge emotions (B = 0.061) ([[genai-literacy-srl-special-education-2026|Yang et al. (2026)]]).
 

@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: Scaffolding
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-30T07:23:40-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 ---
 
@@ -77,6 +81,8 @@ A fourth zone makes the source of the scaffold visible: [[scan-framework-task-as
 - **Place AI by phase of the idea, not by course.** The six-move placement frame holds AI out of the first hard attempt and final unaided check while licensing it between them for hints, examples and drill; if AI makes the task feel effortless, it is in the wrong place ([[brcic-effortless-trap-productive-struggle-2026|Brcic & Frljic, 2026]]).
 
 Scaffolding must be situation-appropriate, not maximal: [[zhang-tutormoments-2026|Zhang et al. (2026)]] introduce TutorMoments, which evaluates whether LM tutors scaffold only when support is needed, push for rigor when the student is ready, and avoid over-scaffolding (reducing cognitive demand more than the situation requires). Minimally prompted frontier models default to over-scaffolding at the expense of productive struggle.
+
+**Supplying the idea is not the same as supporting the planning.** In two four-day [[writing-education|story-writing]] workshops, 19 children aged 8–14 with an idea button spent 49.9% of composing time planning against 39.8% in the prompt-only version, and 47.5% translating against 59.8%, while revision stayed under 3% in both. Their stories scored higher on lexical diversity (69.40 against 59.22) and lower on referential cohesion (24.50 against 51.67) and narrativity (55.00 against 70.22) — a cohort comparison, not an effect estimate. The gain and the cost sat in the same texts on different dimensions ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).
 
 - **AI that scaffolds productive struggle.** [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] derive AI design principles (non-directive support, reflective design, [[human-in-the-loop-ai|human-in-the-loop]]) that keep scaffolding in the productive-struggle zone rather than collapsing to answer-giving; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] show [[llm|LLM]] tutors can be steered to give help only when strictly necessary — scaffolding that preserves the learner's own effort.
 

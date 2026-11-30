@@ -1,7 +1,7 @@
 ---
 title: "Teacher Education"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-30T06:42:37-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -86,6 +86,8 @@ A key finding across teacher-education research is the gap between what teachers
 ### Simulated instructional practice
 
 Beyond content and beliefs, teacher preparation increasingly uses **simulated classrooms** for hands-on practice that scales. [[educasim-cs1-instructional-practice|EducaSim]] uses generative student agents (with personas, course-grounded memories, and an [[llm|LLM]]-as-judge speech oracle) to simulate a small-group section for teachers-in-training in a CS1 course supporting ~20,000 students. Deployed as an optional prep tool across 254 sessions (mean ~16 min), it provides low-cost (\$0.05–\$0.10/session) role-play practice with structured post-session feedback (talk-time statistics, LLM-identified instructional behaviors) and self-reflection prompts. This complements the [[simulating-students|simulating students]] paradigm: simulated learners serve not just evaluation but experiential, high-frequency teacher preparation, especially for massive online courses where live coaching cannot scale. A subject-specific instance is **Student GPT** ([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang & Zhang 2025]]), a custom ChatGPT chatbot that role-plays a middle school student holding common ratio-reasoning misconceptions; preservice secondary mathematics teachers practiced diagnosing and remediating those misconceptions in low-risk, personalized interactions within a methods course, showing how lightweight [[generative-ai|GenAI]] role-play can support practice-based teaching.
+
+37 preservice secondary mathematics and science teachers rehearsed with [[simulating-students|virtual student agents]] that could shift from the role of student to that of co-analyst, across two sessions of about two hours in a multiplayer world. On a 10-item scenario-based knowledge and skill test they gained modestly, t(35) = 2.40, d = 0.40; on teaching [[self-efficacy|self-efficacy]] they gained at d = 0.74. There was no comparison condition. The larger number belongs to confidence, so a program reading it as preparation would be counting the easier outcome ([[ke-role-fluid-ai-partnership-skills-2026|Ke et al., 2026]]).
 
 ## Implications for teacher educators
 

@@ -2,11 +2,15 @@
 connected_resources: [pressing-prompts, teacherserver]
 title: Higher Education
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T08:30:00-05:00"
+updated: "2026-11-30T07:23:40-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 type: concept
 foundations: [academic-integrity, ai-education, educational-development]
@@ -36,6 +40,8 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 AI in higher education research spans every function of the university: from [[intelligent-tutoring|AI tutoring]] and [[automated-assessment|automated grading]] to faculty development, academic integrity, [[governance|institutional governance]], and student support. The higher education literature clusters around several key themes: institutional transformation, student experience at scale, faculty and teaching, assessment and integrity, and the rapid shift in policy and practice. Across the review's 394 GenAI higher-education studies, participant focus was students in 352, instructors in 15, both in 26, and multiple stakeholder groups in 1 — so the evidence base for perceptions and teaching practice is overwhelmingly student-based ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]).
 
 ### Institutional transformation
+
+Bryant (2026) argues that the university's crisis of [[trust|trust]] predates generative AI: competition, productivity and market forces became primary drivers of institutional values, making the degree transactional, and AI since 2023 amplified a legitimacy problem it did not create. He reads the institution through Humboldt's tension between Bildung, the inward formation of judgment, and Wissenschaft, the collective pursuit of knowledge, then adds three more living tensions — research against teaching, transactional against transformational, staff against students. Because the balance is the institution's reason for existing rather than a defect to resolve, it works as a diagnostic: an AI decision can be assessed by what it does to formation, not only by what it automates ([[bryant-university-of-trust-generative-distrust-2026|Bryant, 2026]]).
 
 [[institutional-change-framework-ai|Institutional change frameworks]] analyze how universities adapt to AI — not just at the classroom level but across policy, governance, and organizational structure. [[sangwa-epiq-ai-faculty-readiness-2026|The EPIQ-AI framework]] reframes faculty readiness as a sociotechnical alignment challenge involving epistemic, pedagogical, institutional, and quality domains. [[universities-ai-era-rethinking|Rethinking universities in the AI era]] examines whether current institutional models can accommodate AI-driven education. Adoption is not uniform: [[alrahmi-org-drivers-ai-adoption-he-2026|organizational-driver research]] identifies what enables or blocks institutional uptake, and [[ai-uk-higher-education-policy-2026|national policy analyses]] show how systemic context shapes university responses. A concrete institutional blueprint comes from [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]], who documents Lingnan University's repositioning as a "Research-Intensive Liberal Arts Institution in the Digital Era," mandating GenAI literacy for all undergraduates and embedding digital literacy across the Common Core while developing a human-in-the-loop model that foregrounds [[ethics|ethical]] reasoning and critical judgment — arguing the AI-for-education shift is an intellectual transformation, not technocentric augmentation. Macro-level mapping of 22 higher-education AI-integration interventions ([[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al., 2026]]) reinforces that transformation remains more aspiration than reality: graded on the [[samr-model|SAMR model]], most interventions sit at Substitution or Augmentation, integration is concentrated in [[medical-education|medicine]], engineering, and [[cs-education|computer science]] with little [[humanities-education|humanities]] presence, and evidence skews to North America and Asia with minimal [[global-south|Global South]] representation.
 

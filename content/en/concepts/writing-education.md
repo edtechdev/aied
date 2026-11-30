@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: Writing
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-11-30T07:23:40-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -93,6 +93,8 @@ A dimension-specific pattern recurs across this literature, and it is a useful d
 
 A 2026 [[meta-analysis-systematic-review|meta-analysis]] ([[genai-writing-performance-meta-analysis-2026|Teng, 2026]]) of 11 study-level effects drawn from 31 studies reinforces the diagnosis from the opposite direction. It reports a large average advantage for GenAI-supported writing instruction (g = 0.80) but heterogeneity high enough that a new implementation could plausibly show no benefit at all, and the only robust moderator was risk-of-bias classification rather than any pedagogical feature — study quality, not teaching design, explained most of the variance. The same synthesis finds GenAI consistently stronger on lower-order features (grammar, lexical diversity, sentence fluency) while higher-order effects on argumentation and coherence remain inconsistent, which is precisely the layer gap at the center of the design problem.
 
+A review of 41 ESL/EFL studies of GenAI-assisted academic writing puts the design mix at 46.3% mixed-methods, 29.3% qualitative and 19.5% quasi-experimental, with its strongest positive results coming from adapted MSLQ and SILL self-report scales rather than observed writing. It assembles the support-versus-displacement contrast by comparing separate studies rather than testing instructional guidance as a moderator, so the case for design over tool rests on the shape of the literature rather than on a tested interaction ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo and Ithindi, 2026]]).
+
 ### Designing AI writing support: coaching, not composing
 
 Because writing has no single correct answer, AI writing tools require a different design from answer-verifiable tutors. The design guidance (see the worked **AI writing coach** example in the FAQ on [[developing-ai-tutor|Designing an AI Tutor]]) centers on preserving authorship and [[evaluative-judgment|evaluative judgment]] rather than producing finished text:
@@ -104,6 +106,7 @@ Because writing has no single correct answer, AI writing tools require a differe
 - **Preserve authorial voice and guard against homogenization.** The coach should distinguish errors, clarity issues, rhetorical choices, and style preferences — and not automatically "correct" the latter, especially for [[multilingual-learning|multilingual]] writers and non-standard rhetorical styles.
 - **Budget the editing stage the draft creates.** In a first-year composition project with 28 students, the second cohort's central discovery was that model text strips voice — one student called it "a bland block or list of text" — and several noted that AI use could increase rather than reduce the time an assignment takes ([[dumin-ai-research-projects-first-year-writing-2026|Dumin, 2026]]). Naming and grading that reconciliation stage teaches the part students actually struggle with.
 - **Teach the process, not only the tool.** A five-week process–genre unit that built planning, genre analysis and revision around AI-supported multimodal writing raised all three outcomes in a 32-student seventh-grade quasi-experiment (informative text r = 0.66; multimodal r = 0.84; AI-assisted writing r = 0.86) ([[gunay-ozden-process-genre-ai-writing-2026|Günay and Özden, 2026]]).
+- **Planning time is not planning work.** In a cohort comparison of 19 children aged 8–14, those with an idea button spent 49.9% of writing time planning against 39.8%, and 47.5% translating against 59.8%, yet revision stayed under 3% in both versions. Their stories gained lexical diversity (69.40 against 59.22) while losing referential cohesion (24.50 against 51.67), a descriptive gap rather than a tested effect. [[scaffolding|Planning-stage support]] is therefore not cost-free: supplying ideas front-loads the plan and leaves the writer transcribing it, which bounds the stage-based guidance above ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).
 
 The boundary students actually draw is finer than a policy's. In a first-year literary-analysis course that permitted one GAIT-assisted essay and prohibited the others, [[lewin-appreciation-struggle-academic-writing-2026|Lewin and Farraj (2026)]] interviewed 18 English majors before and after the semester. Students framed the tools as both mentor and crutch, accepting only bounded, inspectable use confined to micro-tasks. They described interpretive claim-making, warranted analysis and writerly voice as "non-delegable." Surface polish improved on the permitted essay, yet instructor feedback across all three papers kept returning to thesis specificity, evidence selection and warranting — the work students refused to hand over. Struggle, in their accounts, was constitutive of becoming a writer rather than an obstacle to it.
 

@@ -1,7 +1,7 @@
 ---
 title: Hallucination Risk
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T21:50:00-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -31,6 +31,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 Hallucination in educational AI takes several forms: fabricated evidence in [[assessment|student assessment]], over-confident misdiagnosis of learner knowledge, and plausible-sounding but incorrect explanations that students accept as truth. The risk is amplified in education because the asymmetry of knowledge between AI and learner means the learner is poorly positioned to verify AI outputs. A further setting is AI-generated course readings that stand in for a textbook: in a graduate course that replaced its commercial text this way, only about 0.80% of 4,487 logged pages carried an APA-style in-text citation and DOI strings were essentially absent, so most claims could not be audited from within the artifact ([[sidorkin-ai-generated-course-readings-2026|Sidorkin, 2026]]). That traceability gap is distinct from a wrong answer, because the text reads as authoritative while offering limited internal means of confirmation.
 
 A 125-study review puts a range on the prevalence and the detection gap: hallucination rates of 10–40%, with medical students detecting AI errors only 44–55% of the time ([[genai-higher-education-systematic-review-2026|Rathnayake (2026)]]).
+
+**Some fabrications fail loudly, and the split matters.** Where the output is executable, one class of error is caught by the toolchain rather than by the reader: in a 96-hour software development course, assistants referenced missing libraries, invented methods and deprecated endpoints in code that was syntactically correct, and the errors surfaced at compile or run time. Teams contained them with continuous integration, checks against official documentation and independent testing of every suggested endpoint. What escaped those checks was subtler — logic errors and mishandled edge cases inside output that looked convincing — which is the failure mode [[human-in-the-loop-ai|human review]] still has to catch ([[fontela-schenone-ai-tools-software-development-management-2026|Fontela and Schenone, 2026]]).
 
 The risk is also language-dependent: [[genai-l2-written-feedback-scoping-review-2026|Crosthwaite and Sun (2026)]] found error detection strong for English but weaker for Greek and Chinese, with hallucinations and misreadings of author intent in L2 writing feedback.
 
