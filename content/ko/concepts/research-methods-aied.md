@@ -114,8 +114,7 @@ DBR은 [[rct|실험]]의 인과적 통제를 생태학적 진정성과 반복적
 
 - **강점:** 크고 파편화된 문헌의 효율적 종합. 메타분석은 통합된 효과 추정치를 만들고 조절 변수를 탐지합니다. 증거 기반 실천과 공백 규명에 필수적입니다.
 - **한계:** 포함된 연구의 품질에 의존합니다(쓰레기가 들어가면 쓰레기가 나옵니다). 출판 편향. 이질적인 방법과 결과 측정이 종합을 어렵게 만듭니다. AI 변화의 속도로 금세 낡아집니다.
-- 
-Google Scholar의 관련성 순위는 동적이므로, 그것을 포함하는 PRISMA 검색은 질의만으로는 완전히 재현될 수 없습니다([[ai-mathematics-education-prisma-review-2026|Omirzakova와 Tileubay (2026)]]).
+- Google Scholar의 관련성 순위는 동적이므로, 그것을 포함하는 PRISMA 검색은 질의만으로는 완전히 재현될 수 없습니다([[ai-mathematics-education-prisma-review-2026|Omirzakova와 Tileubay (2026)]]).
 - **메타연구 주의(2026):** AIED 종합 기반에 대한 비판은 초기 메타분석의 상당수가 구성 개념의 비일관성, 해결되지 않은 이질성, 효과크기 사이 의존성의 미해결, 그리고 타당하지 않은 출판 편향 평가로 훼손되어 — AI 효과크기의 표면값을 부풀린다는 것을 보여 줍니다([[bartos-ai-learning-meta-meta-analysis-2026|Bartoš, 2026]], [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]], [[weidlich-chatgpt-effect-search-cause-2025|Weidlich (2025)]] 참고). 통합된 AIED 효과크기를 상한으로 다루십시오.
 - **사례:** [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]], [[genai-higher-education-systematic-review-2026|Rathnayake (2026)]], [[chatgpt-critical-creative-thinking-review|Li (2026)]], [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]], [[agentic-ai-education-scoping-review|Wang (2026)]].
 

@@ -122,8 +122,7 @@ DBR [[rct|प्रयोगों]] के कारणीय नियंत�
 
 - **ताकत:** एक बड़े, खंडित साहित्य का कुशल संश्लेषण; मेटा-विश्लेषण एकत्रित प्रभाव अनुमान उत्पन्न करता है और मध्यस्थों का पता लगाता है; साक्ष्य-आधारित प्रथा और अंतरालों की पहचान के लिए आवश्यक।
 - **सीमाएँ:** शामिल अध्यायनों की गुणवत्ता पर निर्भर (कचरा-अंदर/कचरा-बाहर); प्रकाशन पूर्वाग्रह; विषम विधियाँ और परिणाम माप संश्लेषण को कठिन बनाते हैं; AI बदलाव की गति को देखते हुए तेज़ी से बूढ़ा हो रहा।
-- 
-Google Scholar की प्रासंगिकता रैंकिंग गतिशील होती है, इसलिए इसे शामिल करने वाला एक PRISMA खोज केवल प्रश्न से पूरी तरह पुनरुत्पादित नहीं किया जा सकता ([[ai-mathematics-education-prisma-review-2026|Omirzakova and Tileubay (2026)]])।
+- Google Scholar की प्रासंगिकता रैंकिंग गतिशील होती है, इसलिए इसे शामिल करने वाला एक PRISMA खोज केवल प्रश्न से पूरी तरह पुनरुत्पादित नहीं किया जा सकता ([[ai-mathematics-education-prisma-review-2026|Omirzakova and Tileubay (2026)]])।
 
 - **मेटा-शोध चेतावनी (2026):** AIED संश्लेषण आधार की आलोचनाएँ दिखाती हैं कि कई प्रारंभिक मेटा-विश्लेषण संरचना असंगतता, प्रभाव आकारों में अनिर्धारित निर्भरता, अनुपबद्ध प्रकाशन-पूर्वाग्रह आकलन — शीर्षक AI प्रभाव आकारों को फुलाते हुए — द्वारा कमज़ोर किए गए हैं ([[bartos-ai-learning-meta-meta-analysis-2026|Bartoš, 2026]], [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]], और [[weidlich-chatgpt-effect-search-cause-2025|Weidlich (2025)]] देखें)। एकत्रित AIED प्रभाव आकारों को ऊपरी सीमाओं के रूप में मानें।
 - **उदाहरण:** [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]], [[genai-higher-education-systematic-review-2026|Rathnayake (2026)]], [[chatgpt-critical-creative-thinking-review|Li (2026)]], [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]], [[agentic-ai-education-scoping-review|Wang (2026)]]।

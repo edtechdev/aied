@@ -68,8 +68,7 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 - **大規模な会話型・対話型チュータリング。** 実証済みの[[intelligent-tutoring|知的チュータリング]]技術([[conversational-ai-tutors-framework|keep/change/center/studyフレームワーク]])に基づく[[conversational-ai|対話型AI]]チューターは、学生の思考、質問、[[misconceptions|誤概念]]に働きかける高品質な対話ベースの指導を、人間によるチュータリングよりもはるかにスケーラブルに実現すると期待される。
 - **ファシリテーションと分析。** AIは[[collaborative-learning|オンライン討論]]と[[learning-analytics|ラーニングアナリティクス]]を支援し、エンゲージメントを予測し、教員が注意を配分するのを助けられる。[[hao-peer-exposure-bridging-social-capital-ai-summaries-2026|Hao & Cukurova (2026)]]はさらに、LLMが生成した討論の要約が、大規模な非同期フォーラムにおいてナビゲーション上の[[scaffolding|足場]]として機能し、要約作業の負担を学生や教員に課すことなく、学生のピアへの曝露とブリッジング型ソーシャルキャピタルのためのネットワーク条件を広げられると述べている。
 - **リスクのあるオンライン学習者のための早期警告分析。** [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries & Koprinska (2025)]]は、コンテンツ相互作用ログに対する解釈可能な[[machine-learning|機械学習]]が、大規模オンライン[[cs-education|プログラミング]]コースにおいてモジュール単位の進捗を予測し、モジュールの締切の7–8日前までにドロップアウト(「No submission」)の結果をフラグ付けできることを示した。これによりオンライン教員は、事後に失敗を知るのではなく、エンゲージメントを失った学生に[[teacher-role|介入]]するための具体的な時間的余裕を得られる。
-- 
-**プロアクティブな働きかけは、非同期コースに欠けているアカウンタビリティを補える。** 2つの大規模オンラインコースでは、毎週のパーソナライズされたチャットボットメッセージが、学習内容を教えることなく、リマインダーとチュータリングへの誘導を通じて、2,483人の学生のA/B率を4ポイント引き上げた([[chatbot-outreach-course-performance-2026|Meyer et al. (2026)]])。
+- **プロアクティブな働きかけは、非同期コースに欠けているアカウンタビリティを補える。** 2つの大規模オンラインコースでは、毎週のパーソナライズされたチャットボットメッセージが、学習内容を教えることなく、リマインダーとチュータリングへの誘導を通じて、2,483人の学生のA/B率を4ポイント引き上げた([[chatbot-outreach-course-performance-2026|Meyer et al. (2026)]])。
 
 - **低コストと迅速性。** AIは従来のコストのごく一部でコース教材を生成できる。MAICはMOOCのコース制作を約\$25K/60時間から\$2/30分未満へと削減した。
 

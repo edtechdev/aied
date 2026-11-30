@@ -108,8 +108,7 @@ DBR [[rct|পরীক্ষা]]-র কারণগত নিয়ন্ত�
 
 - **শক্তি:** বৃহৎ, খণ্ডিত সাহিত্যের দক্ষ সংশ্লেষণ; মেটা-বিশ্লেষণ পুলড প্রভাব-অনুমান দেয় ও মডারেটর শনাক্ত করে; প্রমাণ-ভিত্তিক অনুশীলন ও ফাঁক-শনাক্তকরণে অপরিহার্য।
 - **সীমাবদ্ধতা:** অন্তর্ভুক্ত গবেষণার গুণমানের উপর নির্ভরশীল (গarbage-in/garbage-out); প্রকাশনা-পক্ষপাত; ভিন্ন পদ্ধতি ও ফলাফল-পরিমাপ সংশ্লেষণ কঠিন করে তোলে; এআই পরিবর্তনের গতিতে দ্রুত পুরনো হয়।
-- 
-Google Scholar-এর প্রাসঙ্গিকতা-র‍্যাঙ্কিং গতিশীল, তাই এটি অন্তর্ভুক্ত একটি PRISMA অনুসন্ধান শুধু কোয়েরি থেকে সম্পূর্ণরূপে পুনরুৎপাদন করা যায় না ([[ai-mathematics-education-prisma-review-2026|Omirzakova and Tileubay (2026)]])।
+- Google Scholar-এর প্রাসঙ্গিকতা-র‍্যাঙ্কিং গতিশীল, তাই এটি অন্তর্ভুক্ত একটি PRISMA অনুসন্ধান শুধু কোয়েরি থেকে সম্পূর্ণরূপে পুনরুৎপাদন করা যায় না ([[ai-mathematics-education-prisma-review-2026|Omirzakova and Tileubay (2026)]])।
 
 - **মেটা-গবেষণা সতর্কতা (2026):** এআইইডি সংশ্লেষণ-ভিত্তির সমালোচনা দেখায় যে অনেক প্রারম্ভিক মেটা-বিশ্লেষণ ধারণাগত অসংগতি, অমীমাংসিত বৈচিত্র্য, প্রভাব-আকারের মধ্যে অসমাধান নির্ভরতা, এবং অবৈধ প্রকাশনা-পক্ষপাত মূল্যায়ন দ্বারা দুর্বল — যা শিরোনামের এআই প্রভাব-আকারকে ফুলিয়ে তোলে (দেখুন [[bartos-ai-learning-meta-meta-analysis-2026|Bartoš et al. (2026)]], [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]], এবং [[weidlich-chatgpt-effect-search-cause-2025|Weidlich et al. (2025)]])। পুলড এআইইডি প্রভাব-আকারকে ঊর্ধ্ব-সীমা হিসেবে বিবেচনা করুন।
 - **আদর্শ উদাহরণ:** [[zerkouk-comprehensive-review-its-2025|Zerkouk et al. (2025)]], [[genai-higher-education-systematic-review-2026|Rathnayake, 2026]], [[chatgpt-critical-creative-thinking-review|Li et al. (2026)]], [[zerkouk-comprehensive-review-its-2025|Zerkouk et al. (2025)]], [[agentic-ai-education-scoping-review|Wang et al. (2026)]]।

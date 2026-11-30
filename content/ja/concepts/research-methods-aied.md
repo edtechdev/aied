@@ -114,8 +114,7 @@ DBR は、[[rct|実験]]の因果的な統制と、生態学的真正性と反�
 
 - **強み：** 大規模で断片化した文献を効率的に統合できる。メタ分析はプールされた効果推定値をもたらし、調整変数（モデレーター）を検出する。エビデンスに基づく実践と研究のギャップの特定に不可欠である。
 - **限界：** 含められた研究の質に依存する（garbage-in/garbage-out）。出版バイアス。方法やアウトカム指標が異質であるため統合が難しい。AIの変化の速度を考えると、急速に陳腐化する。
-- 
-Google Scholarの関連度ランキングは動的であるため、これを含めたPRISMA検索はクエリだけでは完全に再現できない（[[ai-mathematics-education-prisma-review-2026|Omirzakova and Tileubay (2026)]]）。
+- Google Scholarの関連度ランキングは動的であるため、これを含めたPRISMA検索はクエリだけでは完全に再現できない（[[ai-mathematics-education-prisma-review-2026|Omirzakova and Tileubay (2026)]]）。
 
 - **メタ研究上の留意点(2026):** AIEDの統合的知見の基盤に対する批判的研究は、初期のメタ分析の多くが構成概念の不整合、未解決の異質性、効果量間の依存性への未対応、妥当性を欠く出版バイアス評価によって損なわれており、その結果としてAIの見かけ上の効果量が過大になっていることを示している――([[bartos-ai-learning-meta-meta-analysis-2026|Bartoš et al. (2026)]]、[[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]]、[[weidlich-chatgpt-effect-search-cause-2025|Weidlich et al. (2025)]]を参照)。AIEDでプールされた効果量は上限値として扱うこと。
 - **代表例:** [[zerkouk-comprehensive-review-its-2025|Zerkouk et al. (2025)]]、[[genai-higher-education-systematic-review-2026|Rathnayake, 2026]]、[[chatgpt-critical-creative-thinking-review|Li et al. (2026)]]、[[zerkouk-comprehensive-review-its-2025|Zerkouk et al. (2025)]]、[[agentic-ai-education-scoping-review|Wang et al. (2026)]]。

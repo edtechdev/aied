@@ -104,8 +104,7 @@ Los estudios de métodos mixtos combinan ramas cuantitativas y cualitativas, a m
 - **Limitaciones:** complejos, intensivos en recursos y metodológicamente exigentes; la integración puede ser superficial si no se diseña con cuidado; heredan igualmente las debilidades de cada rama (por ejemplo, el autoinforme).
 - **Ejemplos:** [[genai-over-reliance-learning-2026|Gao et al. (2026)]], [[t2i-competence-paradox-2026|Liu et al., 2026]], [[same-ai-different-pathways|Shen (2026)]], [[fouad-bentley-trust-utility-gap-physics-2026|Fouad et al. (2026)]].
 
-- 
-Google Scholar ordena por relevancia de forma dinámica, así que una búsqueda PRISMA que lo incluya no puede reproducirse del todo a partir de la consulta sola ([[ai-mathematics-education-prisma-review-2026|Omirzakova y Tileubay (2026)]]).
+- Google Scholar ordena por relevancia de forma dinámica, así que una búsqueda PRISMA que lo incluya no puede reproducirse del todo a partir de la consulta sola ([[ai-mathematics-education-prisma-review-2026|Omirzakova y Tileubay (2026)]]).
 
 ### Investigación basada en el diseño (DBR)
 

@@ -118,8 +118,7 @@ As revisões sintetizam a base de evidência, em vez de conduzir um novo experim
 
 - **Forças:** síntese eficiente de uma literatura grande e fragmentada; a meta-análise produz estimativas de efeito agrupadas e detecta moderadores; essencial para prática baseada em evidência e para identificar lacunas.
 - **Limitações:** dependem da qualidade dos estudos incluídos (entra lixo, sai lixo); viés de publicação; métodos e medidas de resultado heterogêneos tornam a síntese difícil; envelhecem rapidamente dado o ritmo da mudança em IA.
-- 
-Os rankings de relevância do Google Scholar são dinâmicos, de modo que uma busca PRISMA que o inclui não pode ser plenamente reproduzida apenas a partir da consulta ([[ai-mathematics-education-prisma-review-2026|Omirzakova e Tileubay (2026)]]).
+- Os rankings de relevância do Google Scholar são dinâmicos, de modo que uma busca PRISMA que o inclui não pode ser plenamente reproduzida apenas a partir da consulta ([[ai-mathematics-education-prisma-review-2026|Omirzakova e Tileubay (2026)]]).
 - **Ressalva de metapesquisa (2026):** críticas à base de síntese da AIED mostram que muitas meta-análises iniciais são minadas por incoerência de construto, heterogeneidade não resolvida, dependência não tratada entre tamanhos de efeito e avaliação inválida do viés de publicação —, inflando os tamanhos de efeito principais da IA (veja [[bartos-ai-learning-meta-meta-analysis-2026|Bartoš (2026)]], [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]] e [[weidlich-chatgpt-effect-search-cause-2025|Weidlich (2025)]]). Trate os tamanhos de efeito agrupados da AIED como limites superiores.
 - **Exemplares:** [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]], [[genai-higher-education-systematic-review-2026|Rathnayake (2026)]], [[chatgpt-critical-creative-thinking-review|Li (2026)]], [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]], [[agentic-ai-education-scoping-review|Wang (2026)]].
 

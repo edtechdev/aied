@@ -123,8 +123,7 @@ connected_articles: [ai-methodologies-science-education-research-2026, access-no
 
 - **نقاط القوة:** تركيب فعّال لأدبيات كبيرة ومجزأة؛ تنتج التحليلات التجميعية تقديرات أثر مجمّعة وتكشف عوامل التعديل؛ ضرورية للممارسة القائمة على الأدلة وتحديد الفجوات.
 - **القيود:** تعتمد على جودة الدراسات المضمنة (دخل فاسد فخرج فاسد)؛ انحياز النشر؛ تباين المناهج ومقاييس النتائج يجعل التركيب صعبًا؛ تتقادم سريعًا بالنظر إلى سرعة تغير الذكاء الاصطناعي.
-- 
-إن ترتيبات الملاءمة في Google Scholar ديناميكية، لذا لا يمكن إعادة إنتاج بحث PRISMA يتضمنه انطلاقًا من الاستعلام وحده ([[ai-mathematics-education-prisma-review-2026|Omirzakova and Tileubay (2026)]]).
+- إن ترتيبات الملاءمة في Google Scholar ديناميكية، لذا لا يمكن إعادة إنتاج بحث PRISMA يتضمنه انطلاقًا من الاستعلام وحده ([[ai-mathematics-education-prisma-review-2026|Omirzakova and Tileubay (2026)]]).
 
 - **تحفظ أبحاث حول الأبحاث (2026):** تُظهر نقد قاعدة التركيب في AIED أن كثيرًا من التحليلات التجميعية المبكرة تتعثر بعدم اتساق البنية، وعدم حل التباين، وإهمال الاعتماد بين أحجام الأثر، وتقييم غير صالح لانحياز النشر — مما يضخم أحجام أثر الذكاء الاصطناعي الرئيسية (انظر [[bartos-ai-learning-meta-meta-analysis-2026|Bartoš (2026)]]، [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]]، و[[weidlich-chatgpt-effect-search-cause-2025|Weidlich (2025)]]). تعامل مع أحجام أثر AIED المجمّعة كحدود عليا.
 - **نماذج:** [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]]، [[genai-higher-education-systematic-review-2026|Rathnayake (2026)]]، [[chatgpt-critical-creative-thinking-review|Li (2026)]]، [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]]، [[agentic-ai-education-scoping-review|Wang (2026)]].

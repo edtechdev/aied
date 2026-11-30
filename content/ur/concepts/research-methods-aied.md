@@ -114,8 +114,7 @@ DBR [[rct|تجربات]] کا سببی کنٹرول ماحولیاتی اصلی�
 
 - **خوبیاں:** بڑے، بکھرے ادب کا مؤثر اختصار؛ میٹا تجزیہ مشترکہ اثر کے اندازے دیتا اور ماڈریٹر پہچانتا ہے؛ ثبوت پر مبنی مشق اور خلا کی شناخت کے لیے لازمی۔
 - **حدود:** شامل مطالعات کے معیار پر منحصر (کچرا اندر/کچرا باہر)؛ اشاعت تعصب؛ متنوع طریقے اور نتیجے کی پیمائشیں یکجائی مشکل بناتی ہیں؛ AI کی تبدیلی کی رفتار کے باعث تیزی سے پرانا۔
-- 
-- **نمونے:** [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]]، [[genai-higher-education-systematic-review-2026|Rathnayake (2026)]]، [[chatgpt-critical-creative-thinking-review|Li (2026)]]، [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]]، [[agentic-ai-education-scoping-review|Wang (2026)]]۔
+- - **نمونے:** [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]]، [[genai-higher-education-systematic-review-2026|Rathnayake (2026)]]، [[chatgpt-critical-creative-thinking-review|Li (2026)]]، [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]]، [[agentic-ai-education-scoping-review|Wang (2026)]]۔
 - **میٹا ریسرچ کی تنبیہ (2026):** AIED یکجائی کی بنیاد پر تنقیدیں دکھاتی ہیں کہ بہت سے ابتدائی میٹا تجزیے تصوراتی عدمِ ربط، غیر حل شدہ متفاوتیت، اثر کے حجم کے درمیان غیر حل شدہ انحصار اور غلط اشاعت تعصب کی جانچ سے کمزور ہیں — جو سرخی کے AI اثر کے حجم کو پھلا دیتے ہیں (دیکھیں [[bartos-ai-learning-meta-meta-analysis-2026|Bartoš et al. (2026)]]، [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]]، اور [[weidlich-chatgpt-effect-search-cause-2025|Weidlich et al. (2025)]])۔ مجموعی AIED اثر کے حجم کو بالائی حد سمجھ کر پڑھا جائے۔
 Google Scholar کی مطابقت کی درجہ بندی متحرک ہے، اس لیے اسے شامل کرنے والی PRISMA تلاش صرف سوال سے مکمل دوبارہ تولید پذیر نہیں ([[ai-mathematics-education-prisma-review-2026|Omirzakova اور Tileubay (2026)]])۔
 

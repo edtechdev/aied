@@ -124,8 +124,7 @@ DBR מחליף את השליטה הסיבתית של [[rct|ניסויים]] בא
 
 - **חוזקות:** סינתזה יעילה של ספרות גדולה ומפוצלת; מטא-אנליזה מניבה הערכות אפקט מרוכזות ומגלה משתני מתווך; חיונית לפרקטיקה מבוססת-ראיות ולזיהוי פערים.
 - **מגבלות:** תלויות באיכות המחקרים הנכללים (זבל פנימה, זבל החוצה); הטיית פרסום; שיטות ומידות תוצאות הטרוגניות מקשות על סינתזה; מזדקנות במהירות לאור קצב השינוי של הבינה המלאכותית.
-- 
-דירוגי הרלוונטיות של Google Scholar דינמיים, ולכן חיפוש PRISMA שכולל אותם אינו ניתן לשחזור מלא מתוך השאילתה בלבד ([[ai-mathematics-education-prisma-review-2026|Omirzakova and Tileubay (2026)]]).
+- דירוגי הרלוונטיות של Google Scholar דינמיים, ולכן חיפוש PRISMA שכולל אותם אינו ניתן לשחזור מלא מתוך השאילתה בלבד ([[ai-mathematics-education-prisma-review-2026|Omirzakova and Tileubay (2026)]]).
 
 - **אזהרת מטא-מחקר (2026):** ביקורת על בסיס הסינתזה של AIED מראה שמטא-אנליזות מוקדמות רבות מתמוטטות עקב חוסר קוהרנטיות של הבנייה, הטרוגניות לא פתורה, תלות לא מטופלת בין גדלי אפקט, והערכת הטיית פרסום לא חוקית — מה שמנפח את גדלי האפקט המכוכבים של הבינה המלאכותית (ראו [[bartos-ai-learning-meta-meta-analysis-2026|Bartoš (2026)]], [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]] ו[[weidlich-chatgpt-effect-search-cause-2025|Weidlich (2025)]]). התייחסו לגדלי אפקט מרוכזים של AIED כגבולות עליונים.
 - **דוגמאות:** [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]], [[genai-higher-education-systematic-review-2026|Rathnayake (2026)]], [[chatgpt-critical-creative-thinking-review|Li (2026)]], [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]], [[agentic-ai-education-scoping-review|Wang (2026)]].
