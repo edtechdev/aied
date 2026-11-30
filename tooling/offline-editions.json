@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "managed_release_tag": "offline-latest",
-  "catalog_verified_at": "2026-11-30T04:17:54Z",
+  "catalog_verified_at": "2026-11-30T16:52:36Z",
   "editions": [
     {
       "locale": "en",
@@ -197,6 +197,66 @@
       "build_id": "20261130T021453Z-42837",
       "imported_from_commit": "e1701a25c552896c352caf754ed8faaa588d94e5",
       "provenance": "Imported from public/ during the release migration; the original build source commit and build time were not recorded."
+    },
+    {
+      "locale": "vi",
+      "format": "epub",
+      "filename": "aied.vi.epub",
+      "bytes": 3948499,
+      "sha256": "8d8eebf33bcb4ad6ef5436268fea1952bf5cf8069b9e25382777d87a0e2dbfa9",
+      "source_commit": "71495ae85",
+      "built_at": "2026-11-30T16:51:43Z",
+      "published_at": "2026-11-30T16:52:03Z",
+      "verified_at": "2026-11-30T16:52:03Z",
+      "asset_id": 813573056,
+      "build_id": "20261130T165151Z-481173",
+      "imported_from_commit": null,
+      "provenance": "Built from the Vietnamese parity translation commit"
+    },
+    {
+      "locale": "vi",
+      "format": "pdf",
+      "filename": "aied.vi.pdf",
+      "bytes": 9871540,
+      "sha256": "b942ec70c2c2f36170881053c74c02ec9d0bcb055253d4393fec06327b070c91",
+      "source_commit": "71495ae85",
+      "built_at": "2026-11-30T16:51:43Z",
+      "published_at": "2026-11-30T16:52:16Z",
+      "verified_at": "2026-11-30T16:52:16Z",
+      "asset_id": 813573663,
+      "build_id": "20261130T165151Z-481173",
+      "imported_from_commit": null,
+      "provenance": "Built from the Vietnamese parity translation commit"
+    },
+    {
+      "locale": "vi",
+      "format": "llms",
+      "filename": "llms.vi.txt",
+      "bytes": 70986,
+      "sha256": "26e149a6dd9a56a2d1f08f8df3dfed4ef64ebad80477e9a2ffe1574f55dde7e1",
+      "source_commit": "71495ae85",
+      "built_at": "2026-11-30T16:51:43Z",
+      "published_at": "2026-11-30T16:52:23Z",
+      "verified_at": "2026-11-30T16:52:23Z",
+      "asset_id": 813574484,
+      "build_id": "20261130T165151Z-481173",
+      "imported_from_commit": null,
+      "provenance": "Built from the Vietnamese parity translation commit"
+    },
+    {
+      "locale": "vi",
+      "format": "llmsConcepts",
+      "filename": "llms.vi-concepts.txt",
+      "bytes": 7153196,
+      "sha256": "18e1b0c3ed98da6dd234e4ad885cd82a72b5c41411cbeb10743ff7f172a4cb12",
+      "source_commit": "71495ae85",
+      "built_at": "2026-11-30T16:51:43Z",
+      "published_at": "2026-11-30T16:52:36Z",
+      "verified_at": "2026-11-30T16:52:36Z",
+      "asset_id": 813574839,
+      "build_id": "20261130T165151Z-481173",
+      "imported_from_commit": null,
+      "provenance": "Built from the Vietnamese parity translation commit"
     },
     {
       "locale": "zh",
