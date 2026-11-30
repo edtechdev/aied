@@ -1,7 +1,7 @@
 ---
 title: "Teacher Education"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-11-30T06:42:37-05:00"
+updated: "2026-11-30T10:00:33-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -60,6 +60,7 @@ Pre-service (initial) teacher education prepares future teachers during their ce
 - **No pre-service study measured pupil learning.** A review that could include only seven sources found ethics acknowledged but seldom taught or assessed, and pre-service teachers overconfident about critiquing AI ([[shukla-ai-teacher-education-frameworks-review-2026|Shukla (2026)]]).
 
 - **Institutional backing compounds.** In a survey of 618 pre-service teachers in Oman, perceived institutional support for AI predicted digital citizenship practices both directly and indirectly through AI self-efficacy ([[al-harthi-institutional-ai-support-teacher-education-2026|Al-Harthi et al., 2026]]); programs that supply backing and confidence together move practice more than either alone.
+
 ### In-service professional development
 
 In-service professional development supports practicing teachers in integrating AI. AI research here includes:

@@ -1,7 +1,7 @@
 ---
 title: AI Governance
 created: "2026-08-13T18:17:22-04:00"
-updated: "2026-11-30T07:47:13-05:00"
+updated: "2026-11-30T10:00:33-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -80,6 +80,7 @@ AI governance in education is increasingly urgent because [[generative-ai|genera
 - **A value/norm matrix for governance.** [[agarwal-ethical-values-norms-aied-2026|Agarwal et al. (2026)]], a [[meta-analysis-systematic-review|systematic review]] of 25 articles, consolidate AIED ethics into six main ethical values (non-discrimination, data stewardship, [[human-in-the-loop-ai|human oversight]], goodwill, explicability, educational aptness) and map the ethical norms extracted from the literature onto a stakeholder-by-value matrix. The mapping makes norms actionable rules for realizing specific values and offers a foundation for building detailed ethical frameworks and regulation for AIED — giving educational institutions, developers, and regulators concrete norms to implement. Norms for human oversight cluster on educational institutes and end users, educational aptness on educational institutes and regulators, and goodwill norms aimed at regulators are far more numerous (nine) than for any other set, signaling regulators' role in ensuring AIED benefits learners through policy and legislation.
 
 - **Children's rights as an audit dimension.** [[sigalapalli-childai-gov-edtech-policy-2026|Sigalapalli, Liang and Crivellaro (2026)]] build ChildAI-Gov, which scores an EdTech tool's privacy or AI policy against five children's-rights dimensions, grounding each score in retrieved provisions from the EU AI Act and UNICEF guidance. Across 57 real EdTech policies none was fully compliant (33 non-compliant, 24 partial), and grounding made scoring stricter while preserving rankings.
+
 ### Governance education
 
 AI governance operates at two levels that are best treated together: the *institutional rules* that govern AI use (policies, acceptable-use frameworks, [[assessment|assessment]] and declaration requirements) and *education about those rules* (preparing people to navigate them). Governance without education risks being unenforced or opaque; education without governance lacks teeth. Research in this strand includes [[genai-policies-higher-ed-computing|institutional GenAI policy analysis]], [[genai-declaration-frameworks-higher-education|AI declaration frameworks]], [[genai-assessment-governance|assessment governance]], [[ai-uk-higher-education-policy-2026|UK AI higher-education policy]], and [[raza-farooq-aied-review-2020-2025|comprehensive AIED reviews]] that situate governance in the wider policy landscape.

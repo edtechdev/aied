@@ -1,7 +1,7 @@
 ---
 title: Self-Report Measures
 created: "2026-09-12T11:05:00-04:00"
-updated: "2026-11-30T08:22:14-05:00"
+updated: "2026-11-30T09:56:36-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -65,9 +65,9 @@ Profiles derived from self-report behave the same way. [[najem-behavioral-cluste
 
 Behavioral traces can separate learners whom a self-report scale cannot: [[cognitive-offloading-llm-synthesis-writing|Poquet et al. (2026)]] found self-reported cognitive load did not differ significantly across offloading profiles that ranged from 80% to 2% in essay authorship, while the heaviest offloaders nonetheless reported the highest mental demand.
 
-[[ai-literacy-assessment-misalignment|A study that built parallel self-report and objective measures of teacher AI literacy]]
-Two items can manufacture the gap. In [[martinez-genai-accessibility-minnesota-educators-2026|a survey of Minnesota educators]], 83.1% endorsed the statement that generative AI benefits accessibility while 31.9% reported using it for that purpose. The second item was select-all, so a non-selection conflates "does not use" with "did not see the option" — an artifact of item wording rather than a finding about educators.
- found **weak agreement between the self-report and objective factors (r = 0.07 to r = 0.24)** in a sample of 288 teachers. Confirmatory factor analysis supported the construct validity of both measures while showing a **low correlation between the self-report and objective factors**. The two instruments were credible; they simply measured different things. In the full sample of 288 teachers the correlations between the objective and self-reported factors ran from r = 0.07 to r = 0.24, and [[latent-profile-analysis|latent profile analysis]] found 43 teachers who rated themselves high while scoring lower on the objective measure against 59 who showed the reverse pattern.
+[[ai-literacy-assessment-misalignment|A study that built parallel self-report and objective measures of teacher AI literacy]] found **weak agreement between the self-report and objective factors (r = 0.07 to r = 0.24)** in a sample of 288 teachers. Confirmatory factor analysis supported the construct validity of both measures while showing a **low correlation between the self-report and objective factors**. The two instruments were credible; they simply measured different things.
+
+Two items can manufacture the gap. In [[martinez-genai-accessibility-minnesota-educators-2026|a survey of Minnesota educators]], 83.1% endorsed the statement that generative AI benefits accessibility while 31.9% reported using it for that purpose. The second item was select-all, so a non-selection conflates "does not use" with "did not see the option" — an artifact of item wording rather than a finding about educators. In the full sample of 288 teachers the correlations between the objective and self-reported factors ran from r = 0.07 to r = 0.24, and [[latent-profile-analysis|latent profile analysis]] found 43 teachers who rated themselves high while scoring lower on the objective measure against 59 who showed the reverse pattern.
 
 [[jin-glat-genai-literacy-assessment|GLAT]] reaches the same conclusion from the other direction: its 20-item performance-based test predicted performance on [[generative-ai|GenAI]]-supported learning tasks in a within-subject study of 83 students, **while self-reported ChatGPT literacy did not**. The authors' framing is blunt — instruments in this area overwhelmingly rely on self-reported surveys, "which capture perceived rather than actual competence and are prone to bias and overestimation."
 

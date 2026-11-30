@@ -1,7 +1,7 @@
 ---
 title: Physics Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-24T10:35:00-05:00"
+updated: "2026-11-30T10:00:33-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [socratic-method]
@@ -99,6 +99,7 @@ A 2026 [[meta-analysis-systematic-review|PRISMA]] review of 11 empirical studies
 **Textbook structure is a curricular variable, not a backdrop.** [[liang-quantum-education-textbooks-2026|Liang, Poot, Schuck and Heusler (2026)]] coded 36 university quantum mechanics textbooks and found identical topics occupying different curricular roles; the wave-first/spin-first binary resolves into five entry-point archetypes, with 10 of 14 advanced texts axiom-first. The undergraduate-to-graduate transition therefore changes how the theory is organized, not only how hard it is.
 
 **Board writing is a measurable instructional signal.** [[hirschenberger-lecture-board-readability-2026|Hirschenberger, Segal and Ben Zion (2026)]] treat the lecture board itself as data: 2,645 frames from 56 archived physics and applied-mathematics courses taught by 18 lecturers, each scored 50 times by a [[multimodal|vision-language model]] on readability, organization and visual elements. Course-level readability tracked student-rated clarity (r = .434) and organization (r = .455) and was the only predictor left after controlling for class size, mean grade and study year, but it never reached significance for interest and held with only one image per lecture. Two cautions follow. The measure tracks perceived clarity rather than learning, so it belongs beside [[student-experience|perception]] evidence rather than replacing it; and measurement ease is not pedagogical relevance — visual richness was the dimension raters and models agreed on most, and the one least related to how clearly students experienced the teaching.
+
 ### Connections to related concepts
 
 Physics education sits within the broader [[stem-education|STEM education]] domain but has distinctive connections: to [[socratic-method|socratic method]] through the strong tradition of Socratic dialogue in physics problem-solving; to [[computational-thinking|computational thinking]] through the increasing role of computation in physics; to [[assessment-validity|assessment validity]] through the challenges of scoring physics explanations; and to [[professional-training|professional training]] through [[simulation|simulation]]-based preparation. The [[student-experience|student experience]] and [[ai-literacy|AI literacy]] concepts are essential for understanding how physics students navigate AI tools, while [[educational-measurement|educational measurement]] and [[automated-assessment|Automated Grading]] connect to the assessment dimension.
