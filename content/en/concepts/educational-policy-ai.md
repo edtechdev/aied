@@ -1,7 +1,7 @@
 ---
 title: Educational AI Policy
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-11-30T08:22:14-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -56,6 +56,7 @@ Policy is made at several levels at once, and they do not move together. The bul
 - **Government policy:** [[ai-lifelong-learning-policy|Lifelong learning policy]] examines regulatory approaches at national and regional levels. A critical, infra-level view of AI in government policy-making is [[perrotta-zero-shot-governance-2026|Perrotta (2026)]], whose analysis of the UK Redbox civil-service [[llm|LLM]] prototype shows how general-purpose AI enters the professional toolkit of policy through "zero-shot governance" — domain-agnostic foundation models intervening in decisions, wrapped in thin [[discipline-specific-aied|domain-specific]] [[scaffolding|scaffolds]].
 - **[[k-12]] policy:** [[stanford-evidence-base-ai-k12-2026|Stanford's evidence reviews]] grew from 818 repository papers and 20 strong causal studies in March 2026 to 1,686 papers and 52 causal studies in the November 2026 update, and they inform K-12 AI policy.
 - **Assessment policy:** [[ai-assessment-scale-reform|Assessment reform policies]] and [[authentic-assessment|authentic assessment]] frameworks represent policy-level responses to [[academic-integrity|AI-enabled cheating]]. The choice of summative assessment format — oral, proctored, closed-book — is itself an assessment-policy decision (see [[summative-assessment|summative assessment]]).
+- Canada's U15 research universities delegated the course-level decision through a standard instrument rather than through general guidance. In 60 policy documents collected in January 2025 from all 15 institutions, Queen's, Dalhousie, Ottawa, Toronto and McGill outlined the same three positions — permitted with citation, permitted for specific assignments with citation, or not permitted — and Queen's asked instructors to state in the syllabus which applied. Saskatchewan added a fourth, in which GenAI use is required as part of a learning outcome. What varies between institutions is which positions the published policy offers, not who decides ([[acharya-genai-policy-canadian-universities-professors-2025|Acharya et al., 2025]]).
 
 ### The maturity gap: policy written before use, and before evidence
 

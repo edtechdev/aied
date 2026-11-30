@@ -1,7 +1,7 @@
 ---
 title: Shadow AI
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-11-17T11:05:00-05:00"
+updated: "2026-11-30T08:22:14-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -15,6 +15,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
@@ -99,6 +103,8 @@ Department chairs can build the collegial support that let some teachers develop
 **"A ban will end it."** In the ASU survey, 30.3% of K-12 educators knew of a policy and 22 admitted breaking one. Prohibition without a sanctioned alternative changes where the use happens, not whether it does.
 
 **"This is a student problem."** Every study here is about educators: preparation, grading, communication, translation. The student story is real, but it is not the one with administrative credentials attached.
+
+**Students arrive at it differently.** Grammarly was named by students in the Liverpool interviews as a grammar and polish tool rather than an [[generative-ai|AI tool]], and the report notes that many students may not know such software incorporates AI at all, so a use that triggers an [[ai-use-disclosure|disclosure]] obligation can happen without anyone recognizing it as AI use. Seven interviews and 331 free-text comments cannot size the problem; they locate the mechanism, which is a definitional gap rather than concealment. The tool was never sanctioned, and no one decided to hide it ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **"Awareness training solves it."** 94% used the tools and 54% knew the policy, and the 40-point gap did not close when people were told. What closes it is a usable alternative with a short path to approval.
 

@@ -1,7 +1,7 @@
 ---
 title: Rubrics
 created: "2026-11-22T11:02:33-05:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-11-30T08:22:50-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -15,6 +15,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: drafting
     date: "2026-11-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -48,6 +52,8 @@ The premise a product rubric quietly assumes is that the artifact carries eviden
 
 [[guo-sophistication-without-clarity-genai-delegation-2026|Guo and colleagues (2026)]] locate the loss in a single criterion: their students' writing gained 14.9 Flesch points of readability over two semesters with no AI involved, while length-matched zero-shot model responses to the same prompts scored 22.9 points below the student texts. A rubric cell that rewards sophisticated vocabulary therefore pays for what unedited delegation supplies free and penalizes the clarity the course was building, which makes that criterion a delegation switch rather than a quality signal.
 
+Where a rubric's weights sit decides what a model can earn cheaply, so the weights are an integrity property rather than a neutral scale. High's film-studies redesign moved them: the retired essay rubric weighted summary at 20% and discussion at 25%, and the replacement puts 10% on a title, 25% on a synopsis and 15% on a poster. It also adds [[creativity|novelty]] of title, synopsis and poster as a criterion whose job is to separate above-average from average work rather than to reward quality, which makes a criterion a discriminator between bands instead of a quality signal ([[david-high-film-studies-assessment-genai-2026|High, 2026]]).
+
 That argument has been repeated, with variations, across the research literature. [[human-ai-collaboration-design-education-rubric-2026|The Merit Report]] extends [[tpack|TPACK]] with a fourth competency, AI-Validation Knowledge, on the grounds that a process-oriented rubric is only as good as the instructor's capacity to judge probabilistic output. [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan (2026)]] and [[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]] both make the visibility of judgment the design problem: a rubric has to make the reasoning trail legible, not only the final claim. The common thread is that the rubric is no longer only a scoring aid but a specification of what counts as the student's own work.
 
 ## Designing rubrics for AI-visible work
@@ -69,6 +75,10 @@ Reliability figures in this literature are conditional, and the condition is the
 [[yasar-llms-iterative-pedagogical-design-2026|Iterative rubric co-refinement]] with GPT-4 raised LLM–human agreement on 80 design posters from 54.75% to 81.25%, treating the rubric as a revisable interface between pedagogical intent and machine inference rather than a fixed instrument.
 
 The rubric's own granularity sets the ceiling: across 39,500 essays and 144 rubrics, exact agreement ran at 89% on two-band rubrics, fell to 46% on five-band ones, and recovered to 83% where the model was confident ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Fine-grained rubrics are therefore the boundary of what a model can mark exactly, so the extra levels buy discrimination a human marker can use rather than agreement a machine can reproduce.
+
+Agreement among markers certifies the rubric's usability, not its equivalence to the instrument it replaced. Five lecturers in an EAP standardization meeting marked the same five scripts with a ChatGPT-drafted rubric their team had [[human-in-the-loop-ai|rewritten]], reporting an intraclass correlation of 0.935; the scripts were chosen to span the mark range, and no lecturer used the rubric the module would otherwise have set. The draft's own failure was a band scale separated by quantity rather than quality, so a script developing two ideas well scored like one developing six thinly — the revision, not the model, is what the agreement measures ([[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang and Wang, 2026]]).
+
+Analytic structure is not a reliability guarantee. In a five-dimension comparison of twenty undergraduate engineering essays, two trained assessors working from the same rubric and calibration agreed at 0.471 on critical thinking and 0.706 on information literacy, while the pooled intraclass correlation read 0.784, good overall agreement resting on a dimension that fell below the authors' own threshold. The dimension the markers could not share carried the cohort difference the paper treats as a finding. Splitting a rubric into dimensions buys diagnosis and costs comparability, so the cell-level coefficient belongs beside the cell-level score as [[assessment-validity|validity evidence]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang et al., 2025]]).
 
 ## Exemplars, anchor papers and norming
 

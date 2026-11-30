@@ -1,7 +1,7 @@
 ---
 title: Curriculum Design
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-30T08:22:50-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -19,6 +19,14 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 
 ---
@@ -49,6 +57,8 @@ Reviewing the change as systemic rather than additive, [[rewriting-curriculum-ge
 Weighting changes what a curriculum analysis reports: [[genai-curriculum-analytics-mapping-higher-ed-2026|Jayalath et al. (2026)]] had GPT-o3-mini distribute 100% across seven enterprise skills for each of 48 assessments, reaching a Krippendorff's alpha of 0.81 against expert weights, but agreement turned negative for skills the descriptions never state explicitly (-0.19).
 
 An audit can be a stage of its own rather than the front half of a redesign. [[rodafinos-llm-curriculum-audit-2026|Rodafinos (2026)]] sequences program review as four audit prompts that fit inside one meeting — a curriculum health check, a mission-fit test, a course-by-competency map and an outcome-tagging pass — then competency mapping from job postings and disciplinary standards, with revision held as an optional third stage. No competency becomes a core priority without at least two supporting signals, which keeps a labor-market scan from setting the curriculum. The governance layer is what makes the separation work: a Curriculum Evidence Pack held constant across runs, a prompt log recording version, operator and model, repeat-run checks, and a decision log linked to the approving body, so an [[llm|LLM]] output enters committee deliberation as a time-stamped artifact rather than a finding.
+
+[[chen-genai-competence-framework-engineering-curriculum-2025|Chen et al. (2025)]] propose the amendment level as the unit of curriculum change: after a program review, every existing module is sorted into high, medium, or low amendment, which fixes whether staff rewrite content, add generative-AI applications to technical content, or leave content alone and redesign only the [[assessment|assessment]]. That classification is what turns a competence statement into a work plan and a cost estimate, and it makes the low-amendment module the modal case rather than an exception. It is a proposal; no program has run it, and the paper reports no outcome.
 
 **Modular structure outlasts current content.** A pattern recurs where the field moves faster than the review cycle: a stable core of [[ai-literacy|AI literacy]], critical appraisal, bias detection and [[ethics|ethics]], with specialty and locally available tool content attached as modules and revisited every six to twelve months ([[bursic-ai-residency-education-curriculum-2026|Bursic et al. (2026)]]). Postgraduate [[medical-education|medical education]] is the stated case, but the principle generalizes: the program commits to competencies that survive tool turnover and schedules the tool-specific layer for replacement.
 
@@ -89,6 +99,8 @@ A curriculum-level consequence of model capability is that AI-resistant design e
 **Curriculum integration is the treatment, not the packaging.** A pre-registered Flemish [[rct|trial]] randomized 2,440 secondary students within classrooms to traditional instruction, a general-purpose [[conversational-ai|chatbot]], or a chatbot built for the financial-literacy module on the same model backbone. The generic tool matched traditional instruction (−0.004 SD), while the tailored tool raised immediate learning by 0.126 SD. It did so by lifting module completion 13.2 percentage points, where the generic tool moved nothing ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). For curriculum designers the result reframes the build-versus-buy question: the return came from aligning exercises, feedback and scope to the taught sequence, not from the base model. The same study makes completion a curriculum-design outcome to watch, because most of the sample never finished the module and the learning estimate rests on how those missing scores are treated.
 
 **Depth of alignment, not frequency of use, separates integration patterns.** Across 17 business-module cases, six embedded GenAI systematically across teaching, learning and assessment (constructive), nine did so inconsistently (blended) and two sporadically (ad hoc); the constructive cases reported the strongest engagement, capability and curriculum-relevance outcomes ([[zhou-constructive-alignment-genai-business-2026|Zhou et al. (2026)]]).
+
+Schofield and Zhou (2025) propose a five-step alignment sequence for the module rather than the program: write the AI use into the intended learning outcome as a verb with an object and a standard, design the [[assessment|assessment]] that would evidence it, select the tool, build the activity, then monitor. The first step carries the argument, because constructive alignment supplies the structure and nothing else: it is silent on what [[ai-literacy|AI literacy]] consists of, so a module that lists a permitted tool has recorded a permission rather than an outcome. Monitoring is proposed as a step rather than an afterthought, and a module cannot align to a program outcome that does not yet exist ([[schofield-rethinking-ai-integration-higher-education-2025|Schofield and Zhou, 2025]]).
 
 **Constructive alignment advice under critical scrutiny.** Where the sources above report on alignment in practice, [[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes et al. (2026)]] read the guidance itself as a discourse. Their [[qualitative-research|critical discourse analysis]] of 14 pieces of gray literature published from November 2022 to April 2025 — mostly institutional pages and chapters from centrally positioned [[educational-development|learning and teaching units]] — found constructive alignment presented as an efficiency problem. Generative AI was "an effective and efficient way to draft [[rubrics|rubrics]]" that could "streamline the process", anthropomorphized as "an educational expert and assistant", a "sparring partner" or an "intelligent assistant in instructional design". Academic staff supplied only "subject matter expertise" and the tool took on "the heavy lifting of developing learning objectives, organizing course content ... and aligning course components". Copy-and-paste prompt recipes and numbered templates framed CA as a standardisable product, producing three failure modes: performativity (alignment that only looks aligned), erasure of situated and critical context, and shallow CA that conflates alignment with the constructive dimension. Their remedy re-sequences the curriculum-design workflow. Educators must understand CA well enough to direct, evaluate and reject AI output before delegating any part of it — and bounds any tool to an institutional [[rag|retrieval-augmented]] agent grounded in local policy, rubrics and graduate attributes, with a "liminal tutor" role that extends rather than replaces the [[educational-development|developer]] relationship.
 

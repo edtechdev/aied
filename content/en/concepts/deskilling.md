@@ -1,7 +1,7 @@
 ---
 title: Deskilling
 created: "2026-11-28T16:29:16-05:00"
-updated: "2026-11-28T16:29:16-05:00"
+updated: "2026-11-30T08:32:35-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -41,6 +41,8 @@ Three separate levels of loss recur in these studies, and they are often conflat
 **Individual.** The person can no longer do unaided what they could do before, or never learned it. The direct evidence here is experimental and recent.
 
 **Role.** A job is reclassified so that the parts requiring judgment move to the machine and the person keeps the residue. In [[professional-training|professional training]] and [[vocational-education|vocational education]] the loss is not forgetting but a change in what the role practices daily.
+
+Academics describe the role level from the inside. In an open-question survey of all 205 staff at one UK management school, 43 respondents kept interpretation, contextualization and final authorship of their own cases while handing over drafting, summarizing and question writing. They named the loss as cognitive rather than editorial: summarizing removes the reading through which disciplinary judgment is maintained, and habitual use would discourage the reflection the work depends on ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang and Christopoulou, 2026]]). It is self-report of feared rather than observed loss, so it locates the practice respondents expect to stop practicing.
 
 **Profession.** Junior members skip the struggle that used to produce senior expertise, so the field's stock of people able to check the machine thins out. This is a collective-action problem, not a personal failing.
 

@@ -1,7 +1,7 @@
 ---
 title: Personalized Learning
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-23T09:46:14-05:00"
+updated: "2026-11-30T08:26:04-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -97,6 +97,8 @@ Personalization can outweigh a human presenter: in a large online course (493 re
 Personalization can also assemble all three learner variables into one pipeline on a real second-language platform: [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi et al. (2026)]] combine preference, proficiency, and engagement models over NedBox logs from 7,346 learners.
 They rank materials with the lightweight EASE recommender (AUROC 0.955), re-rank the top-10 by DeepIRT proficiency estimates (best MCC 0.34), and filter items a survival forest flags as high dropout risk (C-index 0.662).
 Each learner's entry difficulty is set to the level whose predicted probability of a correct answer sits closest to 0.75.
+
+The preference a personalization system reads may be one it produced. Across two laboratory experiments with 61 engineering students, preference for similar recommendations tracked what participants had been served: median 4.5 in the accuracy-free cohort against 6.0 in both accurately ranked ones. Asking the preference question before rather than after the task moved it too, 3.0 against 6.0 in cohorts of 15 and 16. A [[recommender-systems-and-learning-paths|recommender]] that adapts to stated preference is partly fitting the exposure it created ([[songer-choice-diversity-educational-recommender-systems-2024|Songer and Yamamoto, 2024]]).
 
 **Generative AI reopens the learning-styles question without settling it.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela and Kodagoda (2026)]] reviewed 41 studies mapping Generative AI onto VARK, Kolb, Felder-Silverman and Honey & Mumford, and found the value lies in multimodal flexibility — the same content in several formats at once — rather than in matching a fixed style preference. The review also records the longstanding criticism that learning-style theories lack robust empirical evidence.
 ## How strong is the evidence

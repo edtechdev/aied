@@ -2,7 +2,7 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: Feedback
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-11-30T08:22:50-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
@@ -53,6 +53,8 @@ The effectiveness of a feedback loop depends on [[ai-feedback-quality|feedback q
 
 **The human in the loop:** feedback loops are not purely automated — teachers often mediate AI-generated feedback before it reaches learners. [[learner-centered-feedback-ai|Studies of AI feedback tools for teachers]] (e.g., the PolyFeed tool combining an ML detector with an [[llm|LLM]] rephraser) find teachers use professional judgment to **accept, edit, or reject** AI suggestions — an "assist but verify" pattern — and systematically moderate exaggerated praise and generic suggestions to protect authenticity and voice. The **relational/[[affective-computing|affective]] dimension** of feedback (student–teacher relationship, encouragement) most strongly resists AI delegation, suggesting this part of the loop remains inherently human. This human-in-the-loop mediation connects to [[human-in-the-loop-ai|human-in-the-loop]] and to [[teacher-role|teacher role]].
 - **The relational penalty is measurable, and separable from quality.** In a three-arm [[rct|RCT]] with 287 writers, AI and instructor feedback raised revised-essay quality equally (*d* = 0.60 and 0.59), but instructor feedback raised [[motivation|intrinsic motivation]] through perceived relatedness ([[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026|Liu & Shi (2026)]]).
+
+Recipients rank the arrangement, not the source. On a seven-point scale at three campuses, staff put comfort with AI feedback working alone at 2.857 and students at 3.179, both below the midpoint. AI feedback followed by teacher feedback drew 4.912 from staff and 5.316 from students, the only configuration either group placed above neutral, on item counts of 34 staff and 234 or 235 students. No test of difference was reported, so the gap is descriptive ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]).
 
 Luo and Eaton's policy review sharpens the same point: only 14 of 50 top-ranked universities had specific guidance on teachers' AI use for feedback, and students described undisclosed AI feedback as "disingenuous", making transparency and consent preconditions of ethical practice rather than courtesies ([[luo-eaton-ai-student-feedback-ethics-2026|Luo & Eaton (2026)]]).
 

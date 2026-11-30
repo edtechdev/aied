@@ -1,7 +1,7 @@
 ---
 title: Self-Report Measures
 created: "2026-09-12T11:05:00-04:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-11-30T08:22:14-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -135,6 +135,7 @@ Because surveys are cheap to administer, the sampling problems are usually where
 - [[ai-pedagogical-orientation|A faculty study]] draws on 90 [[stem-education|STEM]] faculty from 572 invited awardees — 16%.
 - [[student-genai-use-views-writing|A sociology survey]] obtained 504 respondents from 844 invitees, and the authors note response rates varied by question.
 - [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|A Delphi study]] completed its first round with 17 respondents, a limitation it states plainly.
+- Unmatched waves are a separate defect from a low response rate. In one ten-week undergraduate design module, 47 students answered the attitude questionnaire in week 1 and 37 in week 10, and the report never states how many answered both times, so a cohort-level change is described without a paired sample. No test, effect size, or confidence interval appears, yet the movement in self-reported image-generation use, from 74% new users to 41% regular users, is attributed to the course design (Huang et al., 2026). That is an [[assessment-validity|assessment validity]] problem before it is a statistical one: attrition and change are confounded, and the paired difference cannot be computed from what was printed ([[huang-dual-phase-design-learning-generative-ai-2026|Huang et al., 2026]]).
 
 Self-selection compounds this. [[chatgpt-inoculation-training-verification-2026|An inoculation study]] recruited 782 participants and retained 100 valid cases from a convenience sample of self-reported ChatGPT users; [[genai-assisted-problem-posing-physics-2026|a physics study]] had students self-select into an extra-credit task, plausibly skewing views toward the agreeable and excluding skeptics.
 

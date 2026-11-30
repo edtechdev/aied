@@ -1,7 +1,7 @@
 ---
 title: Productive Failure
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-30T08:26:04-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -66,6 +66,8 @@ A major theme in the [[research-methods-aied|research]] is the tension between A
 This makes productive failure a central lens for [[ai-ed-evaluation|evaluating AI in education]]: the question is not whether AI helps, but whether it helps in a way that **preserves the struggle through which durable learning is built**.
 
 ## Implications for instructors and instructional design
+
+- **Gate tool use behind the first attempt.** Griffin and James propose applying the attempt-before-instruction order inside a single [[assessment|assessment task]]: the student drafts from unaided knowledge, then selects a tool, then judges which recommendations to implement, then confirms ownership. Making the draft a dated gate turns the ordering into something an instructor can inspect rather than a disposition to hope for. The authors also place exemplars and model answers on the same list as chatbots, arguing that releasing either before students attempt the task removes the drafting struggle ([[griffin-silver-platter-productive-struggle-2025|Griffin and James, 2025]]).
 
 - **Design for struggle before instruction.** Sequence learning so students attempt problems before direct teaching, then consolidate — rather than the traditional instruction-first approach.
 - **Withhold solutions strategically.** Scaffold with hints, clues, and guiding questions ([[socratic-method|socratic method]]) that keep learners cognitively engaged rather than handing over answers.

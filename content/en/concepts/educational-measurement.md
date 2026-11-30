@@ -1,7 +1,7 @@
 ---
 title: Educational Measurement
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T22:25:00-05:00"
+updated: "2026-11-30T08:20:44-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -85,6 +85,7 @@ The evidence repeatedly shows that **how** a construct is measured changes the c
 
 [[assessing-student-drive-framework-2025|Oliveira et al. (2025)]] show the validation sequence for a novel process measure: scoring students' GenAI interaction logs against a 35-subcategory taxonomy reached only moderate inter-rater agreement (Cohen's κ = 0.44) yet correlated r = 0.54 with essay scores, giving the new measure convergent support.
 - **Agreement coefficients are properties of the sample, and scores are joint products.** An automated-scoring validation of 60 marketing posts reported absolute agreement ICC(2,1) of .435 for an LLM, .266 for a rules-plus-LLM hybrid and .091 for deterministic rules, with uncertainty estimated from 2,000 writer-cluster bootstrap samples and MAE of 6.28-17.22 points. Adding researcher-authored anchors moved inter-rater agreement from .338 to .902, showing how strongly these estimates depend on the reference set ([[automated-scoring-marketing-posts-agreement-2026|Li, 2026]]). An expert re-grading audit of [[physics-education|physics]] benchmarks makes the complementary point at the instrument level: 95.20% of audited rejections were benchmark or grader errors rather than model failures, so a measured score must be reported as a property of the item bank, the rubric and the grader together ([[frontier-models-physics-benchmark-audit-2026|Ansari et al., 2026]]).
+- The cases chosen supply the variance a reliability coefficient divides by. Five lecturers marking five scripts with the same [[rubrics|rubric]] in an EAP standardization meeting returned an intraclass correlation of 0.935, but the scripts had been picked to span the mark range. Script averages ran 36.8 to 78.4 while rater averages sat between 51.4 and 55.4, and the rater sum of squares (49.04) was negligible against the script sum of squares (5832.64). A cohort clustered mid-scale leaves those same raters far less to divide, so the coefficient describes the sample as much as the instrument ([[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang and Wang, 2026]]).
 
 **Reliability is partly recoverable from the model itself.** [[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar (2026)]] evaluate three cheap upgrades to LLM-based scoring on more than 20,000 responses to the Alternative Uses Test: reading the model's own token-level confidence, taking a probability-weighted mean over its top-n predicted scores instead of a single best guess, and ensembling across models. Each improved agreement with human scores (correlation rising from r = 0.781 to 0.823 and RMSE falling from 0.599 to 0.498 in the best configuration), and their diagnostics locate a specific failure of single-pass scoring: the model's expressed confidence was negatively related to its accuracy (β = −0.602). This is a measurement-approach result rather than a model result — the same model, scored differently, is a more reliable instrument — and it sits alongside the agreement evidence from the marketing-post study.
 

@@ -1,7 +1,7 @@
 ---
 title: Change Management
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-23T11:40:00-05:00"
+updated: "2026-11-30T08:20:44-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -12,6 +12,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 reviewed_by: [editor]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
@@ -43,6 +47,8 @@ A published response to a nursing study makes the unit of analysis explicit: [[s
 Scholarship converges on several change-management levers. **Governance frameworks** provide consensus-driven templates: the [[crompton-governing-genai-higher-ed-delphi-2026|global Delphi study]] proposes an eight-area GenAI governance framework (academic integrity, ethical use, [[privacy|privacy]], equitable access, literacy, integration, [[human-in-the-loop-ai|human oversight]], institutional support) plus a six-part review mechanism to keep policy current, positioning policies as enabling structures within an interconnected institutional ecosystem. **Anticipatory leadership** is the complementary thread: the [[baroudi-anticipatory-governance-ai-higher-ed-2026|scoping review]] finds institutions must shift from reactive to foresight-driven governance, with empowering and distributive leadership increasing adoption — yet only 7% of institutions have created senior AI leadership roles despite 49% viewing AI as a strategic priority.
 
 **Adoption drivers** reveal why change stalls or succeeds. The [[alrahmi-org-drivers-ai-adoption-he-2026|organizational drivers study]] shows that internal organizational culture and technological attributes (compatibility, relative advantage, low complexity) catalyze AI adoption, with government [[regulation|regulation]] as an external enabler — context-sensitive dynamics that individual-level [[technology-acceptance-model|technology acceptance]] models miss. Conversely, the [[ai-pedagogical-orientation|faculty orientation study]] finds that a faculty member's epistemic interpretation of AI — their pedagogical orientation toward what AI means for disciplinary knowledge — is the strongest predictor of adoption, while institutional initiatives and demographics are surprisingly weak predictors. This cautions that top-down strategic plans have limited impact unless they engage faculty beliefs, and that bottom-up peer networks (department colleagues were the top information source) matter more than central initiatives.
+
+Ownership is the mechanism the paragraph above names but does not measure. A cross-institutional community of practice of more than 150 members, fifteen of them building, produced a student-facing [[ai-literacy|AI literacy]] resource and then carried it into courses, where the first adopters embedded it and rewrote the framing for their discipline; it drew 2,596 views from 582 users in its first trimester. The authors locate the limit in the same mechanism. Voluntary participation makes the adopters self-selecting, and a course whose coordinator was never in the room inherits an icon without the framing, which can read as compliance. The paper names that risk and cannot measure it ([[lindsay-ai-power-up-ai-literacy-resource-2025|Lindsay et al., 2025]]).
 
 **Institutional transformation case studies** show how these levers play out in practice. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] analyzes Lingnan University's strategic change across four dimensions — instructional upgrade through AI, prioritization of irreplaceable human competencies, curriculum renewal, and retention of ethical/cultural values — illustrating how a long-established institution can manage [[generative-ai|GenAI]]-driven change without relinquishing its identity. It frames the transformation as intellectual rather than technocentric, giving institutional leaders a staged model for mandating AI literacy while preserving humanistic mission.
 

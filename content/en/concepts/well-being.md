@@ -1,7 +1,7 @@
 ---
 title: Well-Being
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-30T08:22:50-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -13,6 +13,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: revision
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 ethics: [ethics]
 audience: [learners]
@@ -83,6 +87,8 @@ A scoping review of 28 studies of conversational AI in higher education found th
 ## Well-being as a design consideration
 
 A recurring theme is that well-being should be a deliberate design consideration in AI in education, not an afterthought. This means: designing AI to support rather than replace human relationships; ensuring students can maintain agency and confidence rather than experiencing [[anxiety-and-stress|AI-induced anxiety]] or over-reliance; supporting educators' capacity and well-being as they integrate AI; and [[ai-ed-evaluation|evaluating AI]] systems not only for [[learning-gains|learning outcomes]] but also for their effects on students' and teachers' well-being. [[research-methods-aied|Research]] connects well-being to [[motivation|motivation]], [[self-regulated-learning|self-regulated learning]], and [[student-experience|student experience]] (belonging and engagement). [[daoism-ai-education-philosophy-2026|Xie (2026)]] argues for an educational telos to match: the Daoist "Zhenren" (真人) counter-ideal replaces frictionless optimization with "cultivated wholeness," reimagining learning as the harmonious integration of self, society and cosmos, and insisting that "no student is merely a dataset to be managed, but a whole being capable of achieving equanimity."
+
+Whether GenAI supports or undermines well-being may not be answerable at the level of the act. In five friendship trios, students drew the line by stakes and task, treating brief-decoding as preparation and essay drafting as substitution, and the authors read the same request for a walkthrough as augmenting when the student worked the next problem alone and replacing when they waited for the model. Accounts were coded against the eight Flourishing Scale elements with no score computed, so this is testimony about [[self-efficacy|capability]] and [[deskilling|atrophy]], not a well-being outcome. What it adds is that frequency of use cannot separate the two ([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
 
 **The social-emotional evidence base does not say who should act.** A [[meta-analysis-systematic-review|systematic review]] of 65 studies at the intersection of AI and [[social-emotional-learning|social-emotional learning]] found nearly three-quarters made no mention of policy implications, and the minority that did offered little actor-specific guidance on privacy, [[teacher-education|teacher training]] or resource allocation ([[policy-deficit-ai-sel-2026|Tran, Liu and Nguyen (2026)]]). Well-being as a design consideration therefore has evidence about effects and very little about responsibility, which leaves the question of who designs for it to the institution rather than to the literature.
 

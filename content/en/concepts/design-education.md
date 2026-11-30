@@ -1,7 +1,7 @@
 ---
 title: "Design Education"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-30T08:22:14-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -61,6 +61,7 @@ It is also distinct from [[design-thinking|design thinking]], a human-centered [
 
 - **AI critique can be bound to the artifact rather than the prompt.** [[critsly-design-education-ai-critique-2026|Kadir (2026)]] routes studio feedback through a shared board of designs, notes and pins and five bounded activities; the study reports simulated readiness (78% of 109 labels at Analyzing or above), not [[learning-gains|learning gains]].
 - **A process rubric can make AI verification the graded object.** [[human-ai-collaboration-design-education-rubric-2026|Orhon et al. (2026)]] propose the Merit Report, a four-criterion rubric (documented curatorial will 20%, tectonic translation 20%, rule-based technical validation 40%, peer audit 20%) that grades a student's documented AI-verification process rather than the artifact's polish, underwritten by a [[tpack|TPACK]] extension they call AI-Validation Knowledge.
+- **A two-phase sequence weights its phases against its own rationale.** One ten-week undergraduate design communication module spent six weeks on individual exploration worth 70% of the module mark, then four weeks on team integration worth 30%, closing each phase with a written [[reflection|reflection]]; 48 students took part. Self-reported image-generation use moved from 74% new users at week 1 to 41% regular users at week 10. No design skill, project grade, or comparison group was measured, so the [[assessment-validity|assessment validity]] question is where the marks sit: the collaborative, critically reflective phase the framework is built around is the minor half ([[huang-dual-phase-design-learning-generative-ai-2026|Huang et al., 2026]]).
 
 ## The studio and the critique under generative AI
 
@@ -69,6 +70,8 @@ Generative tools reach these disciplines through an existing ritual: work made p
 The tooling was awkward at both ends of the process. At the start, teams had no ideas yet to encode in a prompt; later, richer concepts made [[prompt-engineering|prompting]] easier but raised expectations of constraint-following, and when precision mattered students went back to SketchUp and Revit. They reported a dimensional-fidelity failure — "I asked it to make a 10 feet wall of 3D model, it wasn't 10 feet" — asset latency of seconds to minutes, and shared attention that drifted when team members looked at different parts of a model. Giving every participant a headset did not by itself produce [[collaborative-learning|coordinated collaboration]].
 
 The studio's accountabilities did shift. In a longitudinal study of generative models in design studios, [[genai-architectural-design-studios|Gül et al. (2026)]] distinguish using GenAI as visual stimulus in early ideation from a combinatorial use that expands the solution space during development, and locate the [[pedagogy|pedagogical]] problem in competence rather than access: without the discernment to differentiate between models and use them deliberately, abundant output produces [[design-thinking|design fixation]] and aesthetic lock-in. Their conclusion moves the [[teacher-role|instructor's role]] from transmitting craft toward coaching when, how and why to delegate creative exploration.
+
+A competition is a different instrument from a studio, and the difference is in what it can evidence. In January 2025, 20 students at the Liverpool School of Architecture took three briefs of 45, 75 and 90 minutes from first prompt to ranked and exhibited work inside three days, and the authors attribute the difficulty to the clock and the brief rather than to the model. A prize, a novel tool, three intensive days and a self-selected cohort each explain the enthusiasm on their own, so the format raises an [[assessment-validity|assessment-validity]] question as much as a teaching one: it produces work under constraint without showing that the constraint taught anything ([[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera and Britton, 2026]]).
 
 ## Professional formation and regulation
 

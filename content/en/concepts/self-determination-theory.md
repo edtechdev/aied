@@ -1,7 +1,7 @@
 ---
 title: Self-Determination Theory
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-11-30T08:22:14-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -45,6 +45,8 @@ SDT is increasingly used in AI in education [[research-methods-aied|research]] a
 
 A contrasting classroom result shows the needs do not move together: among 2,464 lower-secondary students, ChatGPT-supported competency-based learning raised autonomy support and competence satisfaction yet produced a larger share of low-quality motivational profiles, and relatedness satisfaction was weaker than in non-AI competency-based learning ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder, Hagenauer & Raufelder (2026)]]).
 - **Availability is not usage.** With 406 students in Grades 5–8 writing twice, once without digital tools and once with GenAI optional, autonomy satisfaction fell (Δ = −0.28) while mean regulation stayed stable and degree of AI use predicted no profile membership ([[schweder-motivational-organization-ai-writing-sdt-2026|Schweder & Grahl (2026)]]).
+
+A single-site interview study of fifteen people at one UK university, eight staff and seven students, turns on a condition these studies hold constant: whether an assessment rides on the task. Participants described the same tools as need-supportive during low-stakes ideation, the largest usage code at 11 mentions, and as need-frustrating once grades were involved, where avoiding a [[ai-detection|detection flag]] replaced engaging with the material as the motive. The authors read competence as satisfied and thwarted in the same act — met at completion, which is what lets the internalization competence requires be skipped — and call it the Efficiency-Erosion Paradox. The reading is interpretive, not measured ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
 
 Autonomy, not ease, carried the motivational gain here. A three-arm [[rct|RCT]] found that a hint-withholding tutor, which kept learners building their own solution, was the only arm to raise intrinsic motivation (2.82 vs 2.42), while unrestricted ChatGPT, which supplies the answer, did not (2.64, p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
 

@@ -1,7 +1,7 @@
 ---
 title: Prompt Engineering
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-30T08:20:44-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 
 ---
@@ -61,6 +65,7 @@ Prompt engineering is central to effective [[generative-ai|generative AI]] use i
 - **Prompting is the entry skill, not the discipline.** Gorsky (2026) frames [[ai-literacy|AI literacy]] for software professionals as the ability to manage [[agentic-ai|agents]] rather than to prompt them, naming framing, specification, context engineering, verification, multi-agent orchestration and auditability as the skills a curriculum must assess ([[ase-26-agentic-software-engineering-curriculum|Gorsky (2026)]]).
 - **Adaptive prompt routing:** [[learning-to-prompt-adaptive-tutoring|Learning to Prompt]] treats prompt selection as part of the tutoring system itself — subject-aware prompt routing over 14 pedagogical features, where a stochastic router selects the best prompt per conversation. This shifts prompting from a learner skill into an adaptive system-design lever, improving [[student-engagement|engagement]] and efficiency (28.1% vs 19.6% exercise conversion in a real-world A/B test).
 - **Prompt modalities:** [[voice-text-prompt-problems-computing-education|Voice vs. text input research]] examines whether prompting modality affects [[learning-gains|learning outcomes]]
+- In image generation the sentence is only half the input. A base image, plus a setting for how strongly it constrains the output, carries intent a prompt cannot: at a three-day [[design-education|architectural competition]] for 20 students, Midjourney parameters and base images were taught on day two, and students then fed their own sketches in as the seed. Wording alone leaves spatial and programmatic relations optional; the drawing makes them a requirement. Prompting a text-to-image model is therefore a two-channel specification — words for intent, a reference image for constraint — so control over the reference's influence is a skill to teach rather than a default to leave alone ([[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera and Britton, 2026]]).
 
 - **Prompting beyond text — scientific illustration.** Prompting can generate molecular and physical-[[chemistry-education|chemistry]] figures quickly, but a locally persuasive rendering can still be wrong or carry representational bias, so students must interrogate AI-generated [[visualization|visualizations]] against chemical principles rather than trust them ([[unesco-ai-guidelines-chemical-education-2026|Li et al. (2026)]]).
 - **Scaffolded prompting:** [[guided-llm-scaffolding-independent-learning|Guided LLM scaffolding]] and [[scaffolding-critical-engagement-genai-minority-students|critical engagement scaffolding]] teach structured prompting as a learning intervention

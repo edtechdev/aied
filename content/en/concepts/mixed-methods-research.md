@@ -1,7 +1,7 @@
 ---
 title: Mixed-Methods Research
 created: "2026-08-24T02:10:00-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-30T08:22:50-05:00"
 type: concept
 research_method: [survey]
 confidence: high
@@ -42,6 +42,7 @@ Of 394 [[generative-ai|GenAI]] higher-education studies, 213 (54%) used mixed me
 - **Integration without pooling.** [[wang-reflective-ai-use-engagement-programming-2026|Wang and Zhao (2026)]] coordinate a survey (N = 131), human coding of 66 Critical Engagement texts, and programming logs (N = 1,423) that come from different samples and are never merged, assigning the AI-free trace branch a boundary-test role rather than a confirmatory one — each strand is given a distinct inferential job instead of being reported side by side.
 - **Design and evaluation.** [[genai-feedback-design-multisite-experiment|A multisite experiment on GenAI feedback design]] combines experimental outcome measurement with qualitative feedback from learners, integrating quantitative effect estimation with design guidance.
 - **Process evidence inside a large trial.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]] pair system observation and discussions with administrators against a four-year randomized evaluation of 8,708 students across eight semesters, powered to detect effects of 0.05 standard deviations, so the same study explains the organizational conditions that sustained a [[conversational-ai|chatbot]] program and reports tightly bounded nulls on GPA and persistence.
+- A strand can also lose the comparison it was collected for. In a matched survey at three campuses, 34 staff and 234 or 235 students answered ten parallel items, and the free text from 33 staff and 121 students was then pooled into one thematic analysis. The ratings could be compared by role; the accounts could not. The divergence between them, staff rating detectors higher than students while neither role's open text endorsed them, was left uninterpretable. Integration requires the [[qualitative-research|qualitative strand]] to carry the grouping variable the quantitative strand compares ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]).
 
 - **Triangulating a policy phenomenon.** A study of student-privacy deferral in EdTech pairs twelve semi-structured interviews with a 48-platform document audit scored by two coders for inter-rater reliability (mean Cohen's κ = 0.781), using the interviews to explain why privacy is postponed and the audit to show the disclosure pattern that deferral produces — a convergent design in which neither strand alone could support the claim ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 

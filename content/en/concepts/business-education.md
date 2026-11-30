@@ -1,11 +1,15 @@
 ---
 title: Business Education
 created: "2026-08-20T09:05:00-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-30T08:22:50-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 type: concept
 foundations: [ai-education, curriculum-design]
@@ -40,6 +44,7 @@ AI in business education is a growing [[discipline-specific-aied|discipline-spec
 - **A decade of research.** [[espino-ai-business-education-review-2026|Espino & Espino (2026)]] bibliometrically mapped 213 articles (2015–2024) on AI in business education, identifying four clusters: AI-driven business education transformation, innovative digital pedagogies, AI-enhanced [[personalized-learning|personalization]], and business education aligned with the digital economy — with persistent gaps in curriculum coherence, educator readiness, and assessment validity.
 - **Constructive alignment.** [[zhou-constructive-alignment-genai-business-2026|Zhou et al. (2026)]] analyzed 17 cases of GenAI adoption at a UK business school, finding the balance between pedagogical benefits and risks was shaped by the **degree of curriculum integration** — constructive integration produced better outcomes.
 - **Student insights on curricula.** [[rook-plumb-genai-curricula-student-insights-2026|Rook & Plumb (2026)]] drew on 166 undergraduate business students in a capstone unit, finding strong support for integrating GenAI into curricula with three priority areas: understanding/optimizing GenAI functionality, exploring applications across contexts, and navigating ethical/legal dimensions.
+- Educator readiness has been counted, not described. Asked how ChatGPT had entered their work, 43 of the 205 academic staff at one UK management school reported using it for case and lecture preparation, question writing, summarizing and feedback. They kept interpretation, contextualization and the final output, and traced the risk to judgment rather than to the quality of what it produced ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang and Christopoulou, 2026]]). The 21% response rate and self-selected sample make this an account of how business faculty interpret the tool, not a measure of how much of the discipline's teaching work has moved.
 
 - **From memorization to judgment under ambiguity.** [[shi-genai-experiential-learning-management-education-2026|Shi, Dai & Zhang (2026)]] propose three generative-AI mechanisms for management courses — decomposing classic theories into assumptions and boundary conditions against real filings, tracking emerging cases between textbook editions, and a simulation whose AI role generates disruptive events and cascading consequences.
 - **Practical wisdom as the organizing aim.** [[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron and Meekins (2026)]] argue that AI intensifies business education's habit of treating information production as evidence of understanding, and propose REVEAL — research, examine, viewpoint, engage, align, learn — as a hermeneutic heuristic that keeps judgment and accountability with the learner while treating AI as a provisional interlocutor.

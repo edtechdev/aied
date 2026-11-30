@@ -1,7 +1,7 @@
 ---
 title: Teaching
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-30T06:37:31-05:00"
+updated: "2026-11-30T08:22:50-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -27,6 +27,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -100,6 +104,7 @@ Recent work expands the orchestration metaphor into richer role conceptualizatio
 - **Mediator of learning principles.** Educators operationalize age-old learning principles (experiential, situated, and distributed cognition) through AI, treating AI as a tool that enhances rather than replaces the educator's guiding role.([[fowlin-operationalizing-learning-principles-ai|Fowlin et al., 2026]])
 - **Critical mediator who turns AI output into an object of critique.** [[canonigo-teacher-mediation-generative-ai-mathematics-2026|Canonigo (2026)]] followed ten secondary [[math-education|mathematics]] teachers through an eight-week ChatGPT-4 intervention and identified five mediation practices: AI-generated problem posing, hint scaffolds designed to fade, critical comparison of AI output against students' own work, differentiated prompting (a visual analogy for a struggling student, a cubic extension for a peer), and AI as a reflective dialogue partner. Where teachers enacted these, output became something to argue with rather than an answer key, and students moved toward conjecture and metacognitive questioning; where mediation was absent, authority migrated toward the algorithm, with students consulting the AI before their teacher and returning only for validation, prompting one teacher to describe the move from "oracle" to "editor." The study's equity finding is the sharp one: across 300 model responses, the free-tier model was inaccurate in 32.7% of instances against 12% for the premium model (χ²(1) = 17.5, p < .001), so teachers in the under-resourced school called it "borderline useless for mathematics." Tool quality, not just tool access, becomes a pedagogical variable, and one teacher's school acceptable-use policy was a decade old and silent on AI, leaving the governance gap to the classroom.
 - **Unsettled and vulnerable professional identity.** [[farazouli-navigating-uncertainty-teachers-genai-2026|Farazouli et al. (2026)]] document the *emotional* side of role reconfiguration: 24 Swedish university teachers experienced GAI's emergence as alarming and overwhelming, reporting a "state of vulnerability" (low confidence, insecurity, fear of "not being ahead of students") and feeling "stuck" between utopian and dystopian discourses. GAI prompted them to re-evaluate their priorities — cultivating [[critical-thinking|critical thinking]], [[evaluative-judgment|evaluative judgment]], and ethical GAI use — and to question their own and the university's future role in a landscape that felt "out of control." This frames the teacher-role shift as identity-level and emotionally charged, not merely a skills or workflow change.
+- The two identity responses arrive together, in the same respondents, rather than as rival positions across studies. Among 43 academics at one UK management school, staff defended mentoring, interpretation, and the provocation of critical thought against a tool they called pattern recognition while also imagining facilitation and curation, and both moves keep judgment central and move transmission to the periphery ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang and Christopoulou, 2026]]). What is at stake is authorship of their own cases and prose, not only classroom authority.
 
 - **Identity restoration runs through relational work — and its cost lands on institutions.** Cheeseman, Ndorley and Cai propose that educators under AI pressure renegotiate humanness by intensifying mentorship and modeling of intellectual struggle, and that this is sustainable only where staffing, workload and promotion criteria recognize relational work ([[cheeseman-human-in-the-loop-humanness-higher-ed-2026|Cheeseman et al. (2026)]]).
 - **Academic developers as digital mediators, including as a brake.** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole (2026)]] interviews twelve academic developers and learning designers at two South African Historically Disadvantaged Institutions and finds the role shifting from facilitating reflective teaching toward technological intermediary and problem-solver, with mediation spanning pedagogy, ethics and institutional politics. The distinctive move is treating slowing down as part of the job: one participant describes translating between "what management wants, what the technology can do, and what lecturers are actually worried about," and naming plagiarism, student dependency and the outsourcing of thinking before enthusiasm sets the pace — "It is not just technical support; it is also negotiation." The same study documents the affective cost ("I feel like an impostor. I am learning AI as I go, but the institution expects expertise") and the professional-learning response: peer spaces that test and deliberately break tools, aiming at judgment rather than skill, and an explicit refusal of the adoption-or-resistance binary — "I am not anti-AI; I am pro-context."

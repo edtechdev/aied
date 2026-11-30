@@ -1,7 +1,7 @@
 ---
 title: Student Experience
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-30T08:22:50-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 
 ---
@@ -45,6 +49,7 @@ ai_assist:
 - **Motivation and agency:** [[ai-availability-student-motivation|AI availability and motivation]] examines whether knowing AI is available changes student effort. [[aied-unfinished-mission-bypass|AIED's unfinished mission]] frames [[agency|agency]] and [[motivation|motivation]] as central challenges.
 - **Perceptions and attitudes:** [[genai-usage-design-students-survey|GenAI usage surveys]] and [[student-mental-models-genai|mental model studies]] investigate how students understand and trust AI.
 - **Equity dimensions:** student-experience intersects with [[equity-in-ai-education|equity]] — AI access and effectiveness vary across student populations.
+- Volume and coverage are different things. The review behind a 2026 study of five friendship trios found that [[academic-integrity|academic integrity]] and performance had absorbed most of the GenAI attention, while purpose, belonging, engagement, relationships and self-respect — the conditions a [[well-being|well-being]] framework treats as the substance of university life — had gone largely unexamined. The imbalance matters practically: the facets a course would design for are the least studied, while the ones with most evidence are those assessment policy already acts on ([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
 
 ## Ways AI impacts students
 

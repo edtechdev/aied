@@ -1,7 +1,7 @@
 ---
 title: Chemistry Education
 created: "2026-08-19T12:55:00-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-30T08:26:04-05:00"
 type: concept
 foundations: [ai-literacy, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -31,6 +31,8 @@ Chemistry education has become a fertile domain for AI-in-education research bec
 ### Key research themes
 
 **AI-supported laboratory and experimental design** is a distinctive strength of chemistry-education research. **[[ai-supported-experimental-design-chemistry-2026|Yim & Lui]]** integrated AI [[conversational-ai|chatbots]] into an upper-division undergraduate analytical chemistry lab: students used AI to **design lab manuals**, implemented them hands-on, and had them validated by certification professionals — significantly enhancing experimental confidence and [[critical-thinking|critical thinking]]/[[problem-solving|problem-solving]] skills while shifting staff roles from "cookbook" demonstration toward guidance. The [[philosophy-experimentation-ai-chemistry-2026|philosophy-of-experimentation]] strand examines how AI reshapes the epistemology, ontology (AI predictions in a "liminal" space), and methodology of chemistry experiments, and warns of **[[agency|agency shift]]** and over-reliance.
+
+**What the practical examination certifies.** Analytical chemistry's signature assessment is the laboratory practical, and Luzyanin argues it grades the wrong construct: a student who reproduces a printed method to a target yield and purity has shown compliance with a recipe, while instrument operation, fault-finding and safety judgment — what an analytical laboratory hires for — go unrecorded. The remedy proposed is to make the practical open-book, site it in [[inquiry-based-learning|inquiry-based laboratory work]] where students adapt and defend a method, and add an [[oral-assessment|oral defense]]. The case is assembled from cited studies and the author's teaching; the redesign is not evaluated ([[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin, 2026]]).
 
 **Context-based and inquiry-based instruction** uses AI within structured [[pedagogy|pedagogies]]. **[[context-based-ai-secondary-chemistry-2026|Abdikayumova & Madybekova]]** combined the **7E instructional model** with PhET simulations and ChatGPT tutoring for Grade 10 chemistry, finding significantly higher achievement and engagement than inquiry-only or conventional teaching — demonstrating the synergy of contextualization, structured inquiry, and adaptive AI. This connects to [[constructivist|constructivism]] and [[personalized-learning|personalized learning]] frameworks.
 

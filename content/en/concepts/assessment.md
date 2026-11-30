@@ -2,7 +2,7 @@
 connected_resources: [idstack, lesson-md, master-instructional-design, designing-university-assessment-ai-2027]
 title: Assessment
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-24T18:30:00-05:00"
+updated: "2026-11-30T08:26:04-05:00"
 connected_faqs: [redesign-assessment-ai-era, reduce-ai-cheating, course-ai-policy, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -66,6 +66,8 @@ A PRISMA review of 25 studies adds a risk factor the detection debate leaves out
 ## Assessment redesign in the AI era
 
 The constructive question in the assessment literature is not "how do we prevent students from using AI?" but "how do we enable them to use it thoughtfully in contexts that mirror their future work?" This reframes assessment around:
+
+Griffin and James propose a temporal version of the same rule: instead of deciding whether a tool is permitted on a task, an assignment sequences the student's unaided draft first — the [[productive-failure|attempt-before-instruction]] order applied to tool use rather than to teaching — then tool selection, then judgment about which recommendations to implement, then an ownership confirmation. Their unit of analysis is a use rather than a tool, which puts exemplars and model answers in the same category as chatbots, since a released exemplar supplies the response the student was meant to build; they would move exemplars behind the first draft. The framework is proposed, not trialed ([[griffin-silver-platter-productive-struggle-2025|Griffin and James, 2025]]).
 
 - **Authentic and process-based tasks** that make AI use visible and assessed. [[authentic-assessment|Authentic assessment]] — examining student performance on worthy, realistic tasks — is the leading response to AI's challenge: any task an [[llm|LLM]] can credibly simulate loses its validity, so authenticity must be redesigned around real-time [[collaborative-learning|collaboration]], digital and social contribution, and individual meaning-making. This connects to [[zhan-boud-du-authentic-assessment-scoping-review-2025|design frameworks for authentic assessment]], [[authentic-products-authenticated-processes-2026|authentic products and authenticated processes]], and [[tool-invariant-framework-agentic-ai|tool-invariant assessment of process]].
 - **Responsible assessment design** grounded in validity evidence ([[responsible-assessment-ai-era-stanford-2026|ASSESSMENT et al., 2026]])

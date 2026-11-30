@@ -1,7 +1,7 @@
 ---
 title: Summative Assessment
 created: "2026-08-19T17:30:00-04:00"
-updated: "2026-11-30T07:47:13-05:00"
+updated: "2026-11-30T08:22:50-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -41,6 +41,8 @@ Research documents how generative AI has fundamentally reshaped the summative-as
 ## AI-resistant summative formats
 
 A key theme in the research is that **summative format determines AI-resistance** — the more a task requires live, in-person, individually-probed performance, the harder it is for students to substitute AI for their own learning.
+
+Transmissibility is a property of the answer, not of the item's difficulty. An item a model answers alone is a problem for the student consulting it; an item whose answer can be posted to a class channel is a problem for everyone enrolled, because what circulates is the answer rather than the model, which turns one student's shortcut into an [[academic-integrity|integrity]] problem for the class. Wood argues that one or two participants posting in a course [[social-norms-ai-use|chat server]] are enough to set a class's ceiling, and that the free model already cleared his own PHIL 007 items at C- to C+ ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
 
 A closed-book test removes the assistant from the sitting, not from the preparation. In a third-year immunology course, one cohort was encouraged to work through structured review questions with Copilot before a closed-book test worth 20% of the final mark; Test 2 means were 14.31 out of 20 without the encouragement and 14.60 with it, not significantly different. Because no assistant was available at the desk, the comparison concerns revision rather than substitution, and the mark certifies unaided performance at that sitting without showing how the learning behind it was produced ([[assessment-validity|assessment validity]]) ([[zhang-closed-book-test-preparation-genai-2026|Zhang et al., 2026]]).
 

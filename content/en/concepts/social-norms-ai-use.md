@@ -1,7 +1,7 @@
 ---
 title: Social Norms of AI Use
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-30T08:22:50-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
@@ -52,6 +56,8 @@ Two details matter for norms. First, misalignment did not shrink with repeated f
 If peers cannot see AI use accurately, then the rules that develop around it are enforced largely through social risk. [[shame-guilt-ai-regulation-computing-education|An interview study with 19 computing students]] examined shame and guilt as social regulators and found that they govern disclosure rather than use. Students described hiding behaviors and selective disclosure, and they reported shaming themselves, their peers, and their faculty. The important negative result is that these emotions coexisted with continued AI use, generating cycles of reduced [[agency|agency]] and moral tension rather than [[prompt-engineering|prompting]] anyone to stop.
 
 That pattern relocates the norm from "use or don't use" to "admit or don't admit." A classroom can have a strong anti-AI norm on paper, widespread use in practice, and an equilibrium of silence in between, without anyone being confused about what the rule says. It also predicts where the cost lands: on learners who are least able to manage the social risk, and on [[equity-in-ai-education|learners whose visible use carries different consequences]].
+
+An answer needs no disclosure, and the norm that forms around posting one is not about admitting use. Where a class gathers anonymously in a chat server and posts answers as they work, Wood argues that one or two participants are enough to set a class's ceiling, because the artifact transfers rather than the habit. Answer-sharing with concurrently enrolled students was "the most common way" respondents in Costley (2019) cheated, done "without much thought," and Malik et al. (2023) report 63.1% of the students they interviewed sharing exam answers with friends "most of the time ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]])."
 
 The instructor side of the same emotion is measurable. [[vassallo-ai-guilt-complex-faculty-2026|A survey of faculty]] using a four-item AI Guilt Index (Cronbach's alpha = 0.88) found anticipatory guilt exceeding experienced remorse: the mean index score was 2.39 (SD = 1.01), with 22.9% of participants above the midpoint. Non-users of AI reported *higher* guilt (M = 3.25, SD = 1.04, n = 8) than users (n = 101, M = 2.32, SD = 0.97), t(8.39) = 2.00, p = .078, and the remorse item separated the groups more sharply, t(7.79) = 2.44, p = .041. Cluster analysis produced four profiles: Comfortable Adopters (26.6%), Guilty Non-Users (29.4%), Cautious Users (28.4%) and Morally Distressed Avoiders (15.6%), with differences confirmed on guilt, F(3, 105) = 22.13, p < .001, eta-squared = 0.39.
 

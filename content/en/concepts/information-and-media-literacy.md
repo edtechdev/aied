@@ -1,7 +1,7 @@
 ---
 title: "Information and Media Literacy"
 created: "2026-11-05T04:08:36-05:00"
-updated: "2026-11-25T21:00:12-05:00"
+updated: "2026-11-30T08:20:44-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking, academic-integrity]
 pedagogy: [critical-pedagogy]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
@@ -58,6 +62,8 @@ The third is capacity. In a survey of 412 academic librarians across 38 Nigerian
 ## How AI complicates media literacy
 
 Media literacy's founding questions assumed a maker with a purpose. Deepfakes, voice cloning and automated bots break that assumption in three ways: the artifact may have no human author, the audience may be synthetic, and the intent may be optimization for engagement rather than persuasion by anyone.
+
+A fourth break is quieter: the person in the frame may be no one's choice. Prompts stripped of gender still returned a white male professor in a suit for a generic lecture request in one postgraduate media seminar, and a request for a scholar doing media research returned an Asian man. Naming the topic made it worse: with "on feminism" added, the scholar vanished and the image became a poster of slogans. Media literacy therefore has a representational object alongside provenance, because an unmarked prompt is filled from the training distribution and erasure arrives as a plausible picture rather than a refusal, which puts reading those defaults inside [[ai-literacy|AI literacy]] ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
 
 **Personalized argument is the current persuasion threat model.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] randomized 900 US adults to ten-minute online debates against a human or GPT-4, with or without six ordinary demographic fields. Unpersonalized GPT-4 was statistically indistinguishable from a human opponent, while personalized GPT-4 raised the odds of post-debate agreement by 81.2% and was more persuasive 64.4% of the time. Participants identified an AI opponent in about three of four debates yet shifted further when they believed the opponent was AI, so source detection did not work as inoculation. The manipulation was invisible in the prose: style measures differed little between conditions, locating the advantage in which arguments were chosen rather than how they were written.
 

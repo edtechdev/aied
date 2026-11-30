@@ -1,7 +1,7 @@
 ---
 title: "Pedagogical Partnerships"
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-30T08:22:14-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -57,6 +57,7 @@ The intersection of pedagogical partnership and AI is one of the fastest-growing
 - **Partnership to preserve pedagogical trust.** In the face of AI-driven uncertainty and "AI shame," partnership practices that nurture *pedagogical trust* — a confident, reciprocal learning relationship open to uncertainty and co-navigated through dialogue — offer a way to sustain the relational core of education ([[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews, 2025]]).
 - **Youth as co-designers of AI systems.** Participatory design approaches engage historically minoritized students as partners in designing the AI systems that will affect their classrooms, surfacing students' values and [[ethics|ethical]] commitments ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang et al., 2025]]).
 - **Students' lived realities as a design input.** Frameworks like entangled pedagogy illuminate the complex, "messy" realities students navigate with AI, arguing that policy and guidance should be co-designed with students in light of their lived experiences rather than imposed from above ([[fawns-entangled-pedagogy-genai-students-2026|Fawns et al., 2026]]).
+- A partnership's limit is where interpretive authority sits, not how much voice it admits. In one UK university's study of generative AI, two trained Student Ambassadors helped set the aims and produced the first open codes, which is why the assessment boundary emerged in students' own terms; senior academic staff then ran the deductive pass that mapped those codes onto [[self-determination-theory|self-determination theory]], and that pass decided the master finding. The report gives no inter-coder agreement figure and no negative case. Partnership bought grounded categories and left the frame with staff, which is a narrower claim than closing a voice gap ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
 
 These strands share a core claim: that the people who will live with [[ai-education|AI in education]] — students — must be meaningfully engaged in shaping it, or the resulting tools, policies, and practices risk being untrustworthy, inequitable, or ineffective.
 

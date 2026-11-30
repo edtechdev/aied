@@ -1,7 +1,7 @@
 ---
 title: Anxiety and Stress
 created: "2026-08-25T09:40:00-04:00"
-updated: "2026-11-30T07:07:31-05:00"
+updated: "2026-11-30T08:26:04-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
@@ -48,6 +48,8 @@ The clearest and most-studied source of AI-induced stress is [[remote-proctoring
 - Institutions adopting remote proctoring must pair AI monitoring with **accessible alternatives, clear communication, and support for test-taker anxiety**, and weigh it against [[authentic-assessment|authentic assessment]] alternatives that reduce surveillance.
 
 This cluster connects AI anxiety to [[privacy|privacy]], [[academic-integrity|academic integrity]], and [[equity-in-ai-education|equity]]: the stress falls hardest on tool-novice and already-vulnerable students.
+
+Removing the surveillance does not remove the stress; on Washbourn's argument it changes its kind. Presentations, vivas and reflective portfolios are hard for a model to sit because they expose a student in front of an audience, on a question that cannot be rehearsed, or in writing about her own reasoning. She separates the retrieval anxiety of an examination from the social and evaluative anxiety of a live defense, and from the anxiety of self-disclosure. [[oral-assessment|Oral assessment]] therefore carries a pressure that tracks perceived consequence rather than mark weight, and [[authentic-assessment|authentic assessment]] redistributes anxiety between students rather than resolving it. The students least able to absorb it are those with anxiety disorders, autism or other additional learning needs ([[washbourn-avoiding-ai-authentic-assessment-anxiety-2026|Washbourn, 2026]]).
 
 **Pressure that comes from continuous evaluation, not only from surveillance.** A 2026 conceptual manuscript revisiting Mulvenon's multi-stakeholder test-anxiety framework ([[mulvenon-test-anxiety-ai-accountability-2026|Mulvenon 2026]]) argues that the stressor itself has changed shape: as evaluation moves from episodic [[summative-assessment|high-stakes testing]] into continuous, data-rich interaction in [[adaptive-learning|adaptive]] and [[learning-analytics|analytics]]-mediated environments, acute test anxiety can fall while a diffuse, ongoing performance vigilance — what the paper calls "invisible anxiety" — rises in its place. It names "algorithmic accountability," carried by immediacy, visibility and data permanence, as the mechanism that redistributes pressure rather than removing it, and proposes an AI-Mediated Multi-Stakeholder Anxiety Model that measures none of its constructs, so the redistribution claim is argued from literature rather than demonstrated.
 

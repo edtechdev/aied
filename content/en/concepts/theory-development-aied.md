@@ -1,7 +1,7 @@
 ---
 title: Theory Development in AI in Education
 created: "2026-08-22T07:08:19-04:00"
-updated: "2026-11-21T15:40:00-05:00"
+updated: "2026-11-30T08:20:44-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -82,6 +82,8 @@ A further framework contribution is [[rismanchian-ai-education-four-decades-aixe
 ## The theory-use problem in AIEd
 
 The field's theorizing is uneven. [[limitations-in-aied-research|Limitations in AIEd research]] documents that AIEd studies frequently use theory weakly or uncritically — a recurring methodological weakness alongside reproducibility and measurement gaps. Reviews find many AIEd papers apply theory superficially or not at all (e.g., [[llm-critical-thinking-teamwork-review|literature reviews]] noting few studies ground interventions in learning theory). This makes theory *development* — and theory *use* — a quality concern as much as a scholarly output, connecting to [[research-methods-aied|research methods]] and [[ai-ed-evaluation|AI ed evaluation]].
+
+Framework development has a stage before falsification: whether the people who would apply a taxonomy read its categories the same way. Three academic staff at one New Zealand vocational and tertiary institution rated eight classifications of the AI-Teacher Teaching Tasks Spectrum and returned a Fleiss' kappa of 0.73, read as substantial and offered as a first step in an iterative [[ai-ed-evaluation|framework evaluation]] agenda. The check has a ceiling — the panel endorsed the procedural rungs, declined to judge the shared application and evaluative rungs, and split on creative and inspirational work — so legibility to three readers is established while the framework's central allocation stays untested ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
 
 ## Relationship to the philosophy of AI in education
 

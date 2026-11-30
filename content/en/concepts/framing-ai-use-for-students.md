@@ -1,7 +1,7 @@
 ---
 title: Framing AI Use for Students
 created: "2026-08-19T08:05:00-04:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-11-30T08:22:14-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -52,6 +52,8 @@ Because rule-awareness alone does not shift behavior, effective framing pairs cl
 ### Say why, not just what
 
 The most direct framing lever is supplying the *reason* for a boundary task by task, composed as though speaking to students ("you will…", "we will…"). [[mccorkle-aligned-genai-course-policy-2025|McCorkle's (2025)]] design case documents the mechanism: after office-hour conversations revealed that students who had read a prohibition did not believe it applied to them, she rebuilt the policy so that every allowed or unallowed use of GenAI was justified by the specific [[assessment|assessment]] it protects. One example: GenAI help with learning objectives is unallowed because "I am assessing your ability to compose learning objectives that are specific, measurable, and at an appropriate level." She delivered that rationale both in the syllabus and as just-in-time reminders inside assignment instructions. Framing by rationale is an [[equity-in-ai-education|equity]] move as much as a persuasive one: it assumes less shared background knowledge about authorship, originality, and attribution, and it turns policy into a dialogue rather than a verdict ([[academic-integrity|academic integrity]]).
+
+Students treat precedent as the rule. Across seven interviews and 331 free-text comments at one university, the binding rule was described as the department's and the individual teacher's, with [[educational-policy-ai|university guidance]] as background, and the authors describe participants' grasp of its content as superficial: many skimmed it or assumed, and several conflated generative AI rules with general integrity rules. The operative question became "is this allowed here," answered from what a marker had already accepted, and students asked for cases over prose — "they need examples just so students know. OK. Like what's fair and what's not?" Worked examples per assignment therefore carry the frame ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 ### Reframe anxiety and uncertainty into evaluative competence
 

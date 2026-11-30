@@ -1,7 +1,7 @@
 ---
 title: AI Ed Evaluation
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-23T11:40:00-05:00"
+updated: "2026-11-30T08:20:44-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -102,6 +102,7 @@ Context-conditioned benchmarks are needed: [[zhang-tutormoments-2026|Zhang et al
 - **Anchor evaluation suites to measured learning, not proxies.** Teaching-capability benchmarks, conversational-pedagogy rubrics and tutor latency should be validated against actual learning gains rather than treated as stand-ins for them, and latency is itself an evaluation axis because it shapes whether students engage at all ([[studentbench-ai-human-tutoring-gre-2026|Northcutt et al., 2026]]).
 - **A bibliometric map can expose what an evaluation culture rewards.** Across 1,403 medical-education publications, the most-cited works measured model capability — above all ChatGPT's performance on licensing examinations — while [[governance|governance]] scholarship lagged, so the authors call for empirical evaluation of governance frameworks rather than more capability tests ([[sriram-ethical-ai-medical-education-bibliometric-2026|Sriram et al. (2026)]]).
 - **Expert-judgment evaluations need their own reliability accounting.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] had 25 domain-matched experts rate 92 generated [[video-education|lecture videos]] against a rubric anchored to "a standard [[online-teaching-and-learning|MOOC]] lecture's quality," judging 87% at or above the bar (mean 3.42 of 5). Every video was rated once by one reviewer (k = 1), so the design spreads the panel across the video set at the cost of an inter-rater agreement statistic. A random-intercept model attributed about 35% of residual variance to the reviewer (ICC = 0.35), and the paper reports reviewer-clustered intervals instead of a single precision figure. An evaluation built on expert judgment is only as strong as the reliability analysis it publishes.
+- A panel can also agree by declining to judge. Three academic staff at one New Zealand tertiary institution rated eight teaching-task classifications for a framework, returning 83.33% overall agreement and a Fleiss' kappa of 0.73. The fixed-marginal calculation counted their shared "neither agree nor disagree" on the framework's shared rungs as consensus, so the unresolved hinge raised the statistic rather than lowering it. With three raters, the 95% interval runs from 0.41 to 1.00, spanning moderate to near-perfect agreement, so the figure establishes that the categories were legible, not that the classification is correct ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
 
 ## Common Misconceptions
 

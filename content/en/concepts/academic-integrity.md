@@ -1,7 +1,7 @@
 ---
 title: Academic Integrity
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-30T08:22:14-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 connected_podcasts: [integrity-designed-not-enforced]
 connected_videos: [rethinking-academic-integrity]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 
 ---
@@ -119,6 +123,8 @@ Language background rather than culture is a second axis of variation. [[li-gena
 ## From policing to pedagogy
 
 The field has shifted from AI as an integrity threat to be policed to AI as a tool whose appropriate use must be taught. This is the ethical dimension of [[ai-literacy|AI literacy]] and is [[embodied-learning|embodied]] in practical design:
+
+Policy can withdraw the detector without supplying what replaces it. Across 60 documents from all 15 U15 universities, collected in January 2025, every institution required or encouraged ethical and transparent use, while unauthorized use stayed an integrity breach at Queen's and British Columbia, handled like other misconduct. No institution officially endorsed a generative-AI [[ai-detection|detection tool]]; Waterloo's subscription to Turnitin for text matching and detection, with its limits acknowledged, was the exception. Toronto declined on reliability and on the consent problem of running student work through detection services, and McGill warned that false positives lead to students being wrongly accused. The prohibition outlived the instrument meant to evidence it ([[acharya-genai-policy-canadian-universities-professors-2025|Acharya et al., 2025]]).
 
 - **Task-specific AI-use declarations:** [[genai-declaration-frameworks-higher-education|Domain-specific declaration frameworks]] replace generic "I used AI" checkboxes with structured declarations mapping use to cognitive stages (e.g., structural planning vs. content generation), forcing reflection and shifting focus from policing to professional practice.
 - **Process-transparent assessment:** architectures such as [[credential-cognitive-stewardship-ai-assessment|cognitive stewardship]], staged submissions, oral defenses, and the [[coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene|AI Viva]] (a [[conversational-ai|conversational agent]] probing whether students understand their submissions) make [[human-in-the-loop-ai|human judgment]], verification, and responsibility visible. [[miles-prompt-literacy-human-centered-genai-framework-2026|Miles, Haber-Curran and Arar (2026)]] push the same logic down to the prompt itself: their sample rubric grades iterative refinement, critical interpretation of output, and reflective revision, so what is assessed is the student's engagement with the tool rather than the artifact it produced, and they argue that teaching students only to optimize output leaves the ethical and epistemological dimensions of use untouched.

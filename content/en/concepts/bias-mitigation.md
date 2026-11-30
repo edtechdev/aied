@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: Bias Mitigation
 created: "2026-07-14T10:44:35-04:00"
-updated: "2026-11-27T01:40:00-05:00"
+updated: "2026-11-30T08:20:44-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -70,6 +70,7 @@ The research illustrates several complementary strategies:
 - **Pipeline-wide auditing:** [[antiskillbench-persona-skills-privacy-2026|persona-skills auditing]] and systematic audits like the paternalistic-filter study show the value of auditing models across identity conditions before deployment.
 - **Fairness measurement is largely absent where analysis scales.** A PRISMA-ScR scoping review of 421 studies applying NLP to student evaluation of teaching found a formal fairness metric in only 8 studies (1.9%) and institutional-use risk in 18, while study limitations appeared in 70.5% and privacy protections in 42.3%; the authors read the coexistence as [[llm|LLM]] adoption broadening the technical repertoire without proportional gains in validation or responsible-use reporting ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **Group size is not a proxy for disadvantage:** two of six post-hoc fairness methods directed corrections at already-advantaged groups because they used group size to define disadvantage; reassigning disadvantage by observed disparity redirected one method but left the other flipping zero predictions — a limit on what post-hoc mitigation can claim ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+- Prompt neutrality does not remove the stereotype in image generation; it relocates it. In a postgraduate media seminar where students wrote prompts with no gender in them, a generic request for a professor delivering a lecture returned white male professors in suits on three runs, and women appeared only on the fourth and fifth. The empty category was filled from the training distribution rather than from the wording. Naming the topic changed the picture instead: adding "on feminism" replaced the scholar with a poster of slogans. Neutral prompting works as a diagnostic of a [[generative-ai|model's prior]], not as a fix for it ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
 
 [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et al. (2026)]] compared reweighting with adversarial debiasing in two prediction datasets and found that neither dominated: adversarial training raised accuracy in ASSISTments while widening two disparity measures, and the pattern reversed in OULAD.
 
