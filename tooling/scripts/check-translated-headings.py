@@ -33,7 +33,7 @@ LOCALES = list(content_paths.TRANSLATED)
 # source carries one (article-style concept pages). These are the localized labels the
 # renderer accepts for it, so a translated '## 引用' is drift, not an invented heading.
 CITATION_LABELS = {'citation', '引用', '인용', 'cita', 'citação', 'zitation', 'حوالہ جات', 'حوالہ', 'مراجع',
-                   'kutipan', 'atıf', 'atıflar', 'nimewo', 'nagwa'}
+                   'kutipan', 'atıf', 'atıflar', 'nimewo', 'nagwa', 'การอ้างอิง', 'sanggunian', 'استناد', 'цитирање', 'референце'}
 
 # English labels the renderer treats as connected lists, mapped to the kind used for
 # comparison. 'Connected Resources' has no per-locale pair yet, so it is parsed here

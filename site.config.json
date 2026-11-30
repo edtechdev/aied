@@ -147,6 +147,23 @@
       {
         "code": "tr",
         "label": "Türkçe"
+      },
+      {
+        "code": "th",
+        "label": "ไทย"
+      },
+      {
+        "code": "tl",
+        "label": "Tagalog"
+      },
+      {
+        "code": "fa",
+        "label": "فارسی",
+        "dir": "rtl"
+      },
+      {
+        "code": "sr",
+        "label": "Српски"
       }
     ]
   },
