@@ -26,7 +26,7 @@ const nl: FaqStrings = {
   title: 'FAQ',
   h1: 'Veelgestelde vragen',
   introHtml:
-    'Deze sectie beantwoordt veelgestelde vragen over <strong>AI in het onderwijs</strong> — wat het onderzoek zegt over hoe AI lesgeven en leren beïnvloedt, en hoe docenten, instructeurs en ontwerpers van onderwijs dat bewijs in de praktijk kunnen brengen. Elk antwoord destilleert resultaten uit het onderzoek dat in deze kennisbank is samengevat, en verbindt de vraag met de relevante concepten en artikelen voor verdere lectuur.',
+    'Deze sectie beantwoordt veelgestelde vragen over <strong>AI in het onderwijs</strong> — wat het onderzoek zegt over hoe AI lesgeven en leren beïnvloedt, en hoe docenten, instructeurs en ontwerpers van onderwijs dat bewijs in de praktijk kunnen brengen. Elk antwoord destilleert resultaten uit het onderzoek dat in deze kennisbank is samengevat, en verbindt de vraag met de relevante <a href="/aied/concepts/">concepten</a> en artikelen voor verdere lectuur.',
   assistantHtml:
     'Staat je vraag er niet bij? Vraag het aan je eigen AI-assistent via de pagina <a href="/aied/ai">Gebruik deze kennisbank met je eigen AI-assistent</a>, die laat zien hoe je een agent op de volledige catalogus richt voor onderbouwde antwoorden met bronvermeldingen.',
   empty: 'Nog geen FAQ\'s.',

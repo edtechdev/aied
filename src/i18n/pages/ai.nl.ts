@@ -94,7 +94,7 @@ const nl: AiStrings = {
   ],
   corpusHeading: 'Wat zit er in de kennisbank',
   corpusHtml1: `Ruim duizend onderzoeksamenvattingen behandelen tutoring en AI-tutoren, toetsing en feedback, academische integriteit, AI-geletterdheid, ontwikkeling van docenten en faculteit, gelijkheid en toegankelijkheid, privacy, beleid en governance, en leerthema's zoals cognitief uitbesteden en motivatie van leerlingen. Elke samenvatting eindigt met de volledige bronvermelding en een link naar het oorspronkelijke artikel, zodat je assistent de verwijzing kan doorgeven.`,
-  corpusHtml2: `Drie soorten pagina's beantwoorden verschillende vragen: conceptpagina's vatten samen wat het onderzoek zegt over één idee en linken naar de studies die eraan ten grondslag liggen, artikelpagina's behandelen één artikel tegelijk, en de FAQ's beantwoorden praktische vragen van docenten en bestuurders. Vraag om een conceptpagina als je een overzicht wilt, en om de artikelen erachter als je het bewijs wilt.`,
+  corpusHtml2: `Drie soorten pagina's beantwoorden verschillende vragen: <a href="/aied/concepts/">conceptpagina's</a> vatten samen wat het onderzoek zegt over één idee en linken naar de studies die eraan ten grondslag liggen, artikelpagina's behandelen één artikel tegelijk, en de FAQ's beantwoorden praktische vragen van docenten en bestuurders. Vraag om een conceptpagina als je een overzicht wilt, en om de artikelen erachter als je het bewijs wilt.`,
   answeredHeading: 'Vragen die al beantwoord zijn',
   answeredIntro:
     'Veel vragen die mensen eerst aan een AI stellen, zijn hier al met de hand beantwoord, met het onderzoek erbij:',

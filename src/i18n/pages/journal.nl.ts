@@ -26,7 +26,7 @@ const nl: JournalStrings = {
   title: 'Journaal',
   h1: 'Journaal',
   introTemplate:
-    'Index in omgekeerd chronologische volgorde van alle {articles} artikelen, {concepts} concepten, {faqs} FAQ\'s en {resources} bronnen in de kennisbank. {rss}',
+    'Index in omgekeerd chronologische volgorde van alle {articles} artikelen, {concepts} concepten, {faqs} FAQ\'s en {resources} bronnen in de kennisbank. Dezelfde aanvullingen worden wekelijks samengevat in de <a href="/aied/news/">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Abonneer je op de RSS-feed voor de nieuwste toevoegingen.',
   pageSingular: 'pagina',
   pagePlural: 'pagina\'s',

@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts?: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -191,6 +192,7 @@ const nl: UiStrings = {
     recentlyAddedPages: 'Recent toegevoegde pagina\'s',
     recentlyUpdatedConcepts: 'Recent bijgewerkte concepten',
     viewAllPages: 'Bekijk alle pagina\'s →',
+    viewAllConcepts: 'Bekijk alle concepten →',
     statsArticles: 'artikelen',
     statsConcepts: 'concepten',
     statsFaqs: 'FAQ\'s',
