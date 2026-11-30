@@ -1,7 +1,7 @@
 ---
 title: Critiques of AI in Education
 created: "2026-11-21T14:03:40-05:00"
-updated: "2026-11-26T03:25:00-05:00"
+updated: "2026-11-30T07:47:13-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-26"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [philosophy-of-ai-in-education, critical-pedagogy, limitations-in-aied-research, theory-development-aied, misconceptions, ai-literacy, agency, cognitive-offloading, equity-in-ai-education, digital-divide, institutional-ai-infrastructure, educational-policy-ai, governance, sustainability, teacher-role, educational-development, higher-ed, trust, automation-bias, critical-thinking]
@@ -58,6 +62,8 @@ A second cluster attacks the vocabulary rather than the machinery. Wang and Jin 
 ## Infrastructure, transduction and misrecognition
 
 A third cluster shifts attention from the tool to the infrastructure around it. Watson, Morgner and Brezovec treat generative AI as meaning-mediating infrastructure and name its mechanism *semantic transduction*: the reformatting of an educational demand — a prompt, brief, [[rubrics|rubric]], exam question, genre or policy — into a communicatively plausible form ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner and Brezovec, 2026]]). Because transduction is selective, it can include or exclude. Three sites recur: access and capability divides, misrecognition through templates of what a good answer or a good student sounds like, and normative drift in what pedagogy is taken to mean. The exclusion is often a pincer rather than a ban — institutions raise expectations about pace, polish and idiomatic fluency while tightening authenticity regimes at the same time.
+
+The critique has a material target the list above omits. Asked what was at stake in their learning spaces, 22 young people across three UK sites named the energy and data the systems consume, the unauthorized use of creative work in training, and the loss of jobs and creative futures. They treated all three as educational costs rather than as [[sustainability|externalities]], asking for "transparency, full understanding of what they are using." They counted the labor the tools add too: time spent establishing where an output came from and how to prompt for what was wanted, set against the promise of efficiency. The targets are the systems' inputs, not only their pedagogy ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 ## What the design rationale is, on the evidence
 

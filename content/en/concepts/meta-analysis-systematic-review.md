@@ -1,7 +1,7 @@
 ---
 title: Meta-Analysis and Systematic Review
 created: "2026-08-14T05:24:40-04:00"
-updated: "2026-11-30T06:37:31-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -127,6 +127,7 @@ Within the methodological landscape, meta-analysis and systematic review are the
 - **Effect-size reporting** in primary studies (e.g., [[rct|RCTs]]) is what makes later meta-analysis possible — reviews depend on studies reporting comparable, extractable effect sizes.
 - **Evaluation** ([[ai-ed-evaluation|AI ed evaluation]], [[benchmark|benchmark]]) assesses individual systems; reviews assess the *literature* on systems and interventions.
 - **Educational measurement** ([[educational-measurement|educational measurement]], [[assessment-validity|assessment validity]]) concerns the quality of the outcome measures that reviews pool.
+- **A corpus map is not a review.** Topic modeling over 5,821 abstracts from a single index, 2016–2025, sorts the literature into ten themes with no screening, no appraisal and no protocol, so its output describes what abstracts say rather than what studies found. Prevalence there counts abstracts containing a theme's vocabulary, and a theme reported as thin reports low publication volume rather than absent evidence. The map locates attention; it cannot say what works, and it carries every boundary of its index and language filter ([[limitations-in-aied-research|limitations of the evidence base]]) ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Implications for researchers
 

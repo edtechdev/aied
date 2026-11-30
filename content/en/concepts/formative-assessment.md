@@ -1,7 +1,7 @@
 ---
 title: Formative Assessment
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-24T09:30:00-05:00"
+updated: "2026-11-30T07:47:13-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -29,6 +29,8 @@ connected_articles: [llm-multi-agent-conversation-assessment-2025, causal-modeli
 Formative assessment is central to [[ai-education|AI in education]] because it sits at the junction of [[assessment|assessment]] and [[feedback|learning feedback]]. Its purpose is to close the loop: surface what students know and don't know, and provide feedback they can act on to improve. AI makes this feasible at scale — generating items, scoring responses, and delivering individualized feedback — but the research shows that quality varies dramatically across item types, and that feedback only helps when students actually enact it.
 
 [[correnti-erevise-validity-argument-formative-assessment-2026|Correnti et al. (2026)]] supply evidence that an automated writing system can serve an authentic formative purpose: growth appeared in revision quality and not only in feature scores, but only where teachers built the feedback into classroom discussion.
+
+Formative use has also been run as a conversation rather than a written task. In a seven-week bachelor-level statistics course, eleven of nineteen students used a course-grounded conversational examiner for practice in the week before the exam, in sessions averaging 53 turns. Nothing inside those dialogues was scored as learning — no pre-test, no post-test, no mark for the sessions — so the only outcome was the paper [[summative-assessment|exam]] every enrolled student sat anyway. Six of the eleven returned for a second session and averaged 42.57 of 46 against 39.2 for the thirteen others, a self-selected comparison the authors report as significant, on a p-value of 0.046 ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al., 2026]]).
 
 ## AI-generated formative items
 

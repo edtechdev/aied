@@ -1,7 +1,7 @@
 ---
 title: Trust
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-30T07:23:40-05:00"
+updated: "2026-11-30T07:47:13-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
@@ -52,6 +52,8 @@ The [[ai-overreliance-complex-adaptive-system-2026|modeling of AI overreliance a
 How explainable a system is — and in what terms — also shapes whether teachers trust its recommendations. In a within-subject experiment with 41 in-service [[chemistry-education|chemistry]] teachers using the AI grouping-recommendation tool [[xai-teachers-trust-edtech-recommendations-2026|GrouPer]], [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al. (2025)]] found that [[explainable-ai|explainable AI]] builds trust indirectly by increasing the *understandability* of the system's performance, and that **domain-driven** explanations framed in [[curriculum-design|curricular]]/pedagogical language fostered significantly greater understandability and learned trust than purely **data-driven** (feature-importance) explanations. Notably, understandability alone was insufficient for some teachers — they reported needing real classroom experience with the tool before fully relying on it — reinforcing that trust in AI is dynamic and validated through [[situated-learning|situated]] use, not granted by explanation alone.
 
 **Risk perception and trust are not opposites.** A 130-student perception study of [[agentic-ai|agentic]] GenAI in [[higher-ed|higher education]] found perceived risk moderately elevated (M = 3.33, SD 0.89) alongside more favorable trust and adoption intention (M = 3.62, SD 0.81), and — contrary to a simple deterrence expectation — a *positive* association between perceived risk and continued-use intention (Spearman's ρ = 0.317, p < 0.001) ([[ilieva-agentic-genai-higher-education-2026|Ilieva et al. 2026]]). The authors read this as informed adoption rather than indifference: engaged or experienced users recognize both the value and the limits of the technology, and only 45.4% said they trusted agents under instructor guidance. For [[trust-calibration|trust calibration]], the implication is that awareness of risk is not the absence of trust — it can be a component of it — while the cross-sectional design leaves awareness, exposure, and self-selection indistinguishable.
+
+- **Procedural fairness is a separate basis for trust.** An algorithm can be trusted because it looks less arbitrary than the people it replaces, independent of whether it is right. In the admissions literature Civan maps, 304 German students judged AI-based admissions fairer than human judgment, and comfort with an AI interview rose when it was framed as advisory rather than determinative (t = −4.19, p < .001) — a framing effect on acceptance, not evidence about the system. Trust earned this way is [[trust-calibration|calibration]]'s blind spot, which is why appropriate reliance has to be measured against outcomes rather than against how fair the process feels ([[civan-ai-higher-education-admissions-review-2026|Civan, 2026]]).
 
 Trust in AI behaves as a pathway from appraisal to reliance rather than a single attitude: perceived AI empowerment and perceived AI threat were near-independent (r=0.030) yet moved trust in opposite directions (β=0.576 and β=−0.328), and trust carried significant indirect associations with GenAI dependence in both directions ([[ai-empowerment-threat-genai-dependence-2026|Zhu et al. (2026)]]).
 

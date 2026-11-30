@@ -1,7 +1,7 @@
 ---
 title: Interpreting and Applying AIEd Research
 created: "2026-09-19T05:41:27-04:00"
-updated: "2026-11-19T14:06:00-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 type: concept
 connected_podcasts: [performance-illusion]
 connected_videos: [applying-aied-research]
@@ -100,6 +100,7 @@ Plain translations, so you can skim a study or a vendor page without a methods b
 - **Automated scoring is treated as solved.** High agreement with human raters is reliability, not quality. In one scoring study, human raters agreed with the multi-rater consensus at about r = 0.88, so automated scores near r = 0.85 were already at the task's own measurement ceiling ([[know-when-to-trust-ai-scoring-reliability-2026|Know When to Trust AI Scoring]]).
 - **The reference list is doing heavy lifting.** Thirty reference entries containing verifiably fabricated bibliographic information were confirmed across 14 [[cs-education|computing-education]] papers, all from 2025 and 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]]). If a claim rests on a citation, check the citation.
 - **Nobody measured the behavior your policy depends on.** Across 493 deduplicated records and 14 priority studies, no study measured whether verification succeeded *and* what the learner then did with it, judged against an independent standard of output quality ([[verification-quality-reliance-calibration-genai-2026|verification and reliance calibration]]). Course policies depend on exactly that behavior.
+- **The claim is about where attention sits, not what works.** A finding that [[language-learning|language learning]] is the fastest-growing area of AI in education comes from a topic model of 5,821 abstracts in one index, English only, 2016–2025, sorted into ten themes. Ask for each of those and for how the labels were assigned, because a theme's size counts abstracts that use its vocabulary. Where each abstract goes to its highest-probability topic, a falling share can mean reclassification rather than less work, so the trend line describes writing rather than learning ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## If you are building or buying a tool
 

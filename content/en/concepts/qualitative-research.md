@@ -1,7 +1,7 @@
 ---
 title: Qualitative Research
 created: "2026-08-24T02:00:00-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-30T07:47:13-05:00"
 type: concept
 research_method: [interviews, case study]
 confidence: high
@@ -57,6 +57,8 @@ A case study is an in-depth investigation of a bounded case (a course, an instit
 
 ### Interviews and focus groups
 Semi-structured **interviews** and **focus groups** are the primary data-collection instruments across all the above approaches. They elicit rich, contextual accounts. The qualitative evidence is built substantially on interviews (e.g., [[genai-expertise-pathways-sysadmin|expertise pathways]]) and focus groups (e.g., [[t2i-competence-paradox-2026|the text-to-image competence paradox]], [[ai-adult-learning-guidelines-dis2026|Reddig et al. (2026)]]). Quality depends on careful question design, sampling for variation, and rigorous analysis.
+
+Dyer and colleagues ran 12 speculative participatory workshops, plus four one-to-one sessions, with 22 young people, putting the tools in front of them to test, break and reimagine rather than asking what they had already done with a [[conversational-ai|chatbot]]. Collage, placards and zines carried much of the elicitation, and the sessions at the additional support needs school followed a co-design protocol built for minimally verbal participants. The analysis was post-qualitative, seeking dissensus, outlier moments and data "glows" rather than exhaustive coding, and the authors claim neither a reliability statistic nor saturation. That is a different warrant from the criteria above: the aim is a sharper disagreement, not a transferable mechanism ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 ## How qualitative research appears in AI in education
 

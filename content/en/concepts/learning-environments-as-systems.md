@@ -1,7 +1,7 @@
 ---
 title: Learning Environments as Systems
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-26T03:25:00-05:00"
+updated: "2026-11-30T07:47:13-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-26"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [ai-education, learning-design, curriculum-design, learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition, situated-learning, research-methods-aied, design-based-research, ai-ed-evaluation, change-management, governance, educational-policy-ai, institutional-ai-infrastructure, technology-acceptance-model, network-analysis, learning-analytics, feedback, assessment, agency, human-ai-collaboration, teacher-role, educational-development, critical-thinking, computational-thinking, theories-and-frameworks, learning-sciences, student-engagement, metacognition, shadow-ai]
 connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-control-vs-agency-history-2025, leveraging-complex-systems-leading-for-transformative-change, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, gnadlinger-educator-perspectives-its-design-2026, assessment-feedback-trilemma-model-2026, trikonet-trivalence-co-creativity-2026, pandey-davies-he-governance-administrative-ai-2026, ai-higher-ed-service-delivery-systematic-review-2026, nyale-ai-integrated-workplaces-digital-capability-2026, metacognitive-learning-scenarios-taxonomy, in-the-loop-educational-ai-learning-sciences-2026, videla-why-education-cannot-be-automated-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, zhao-genai-literacy-administrative-work-2026, learner-agency-ai-simulation-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, activity-theory-teachers-adoption-ai-sem-2026]
@@ -71,6 +75,8 @@ The stance is a bricolage, and it is worth being explicit about which tradition 
 **Activity theory.** [[activity-theory-aied|Activity theory]] (CHAT) analyses learning and work as tool-mediated, object-oriented, collective activity systems made of subject, object, tools, community, rules and division of labor. Its distinctive contribution is that **contradictions within the activity system are the driving force of development**, not defects to be eliminated — which makes it a diagnostic instrument for finding where an AI tool has shifted the division of labor without anyone agreeing to the shift.
 
 **Actor-network theory.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] treats non-human artifacts as constitutive network participants rather than as tools used by humans, and models creativity as an emergent effect of socio-technical networks — a triadic interplay of stabilization, destabilization and re-stabilization traced through problematization, interessement, enrollment and mobilization. Its contribution here is the insistence that an AI agent is an actor in the network, not an instrument of one, and that its effects appear through the network's re-stabilization rather than through its features.
+
+A learning space is produced, not given, and its production cuts across the levels. Reading 16 sessions with 22 young people through Lefebvre's triad, Dyer and colleagues put a model's training defaults and its assumptions about disability in the conceived space, a learner's wish to see himself in the picture in the lived space, and his clicking "recreate" in spatial practice. Exclusion appears in the collision of the three, so nothing at course or institutional level changes before a purpose-built image tool erases the child who asked for himself and his friend. Representational defaults are an environment property, testable in [[learning-design|learning design]] rather than by [[bias-mitigation|bias audit]] alone ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 **Connectivism.** Connectivism is the tradition that most directly licenses treating a learning environment as a network of nodes and links rather than as a container for individual minds.
 

@@ -1,7 +1,7 @@
 ---
 title: AI Governance
 created: "2026-08-13T18:17:22-04:00"
-updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-30T07:47:13-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 
 ---
@@ -93,6 +97,8 @@ Agentic AI moves the governing question again: [[wong-sun-agentic-ai-assessment-
 ### Governance across levels
 
 AI governance operates at multiple levels — from **national/regulatory** (government policy, the OECD framework, state AI guidelines) to **institutional** (university policies, AI steering groups, ethical review boards) to **classroom** (instructor guidelines, syllabus statements, assignment design). Effective governance aligns these levels: national frameworks set expectations, institutions translate them into policies and support structures, and educators implement them in ways that build students' AI literacy and agency. The research emphasizes that governance is not merely about restriction but about creating the conditions for responsible, equitable, and learning-supportive AI integration — including [[educational-development|faculty development]], transparent guidance, and ongoing evaluation.
+
+A six-month departmental case shows what level alignment costs. The unit that produced the [[assessment-validity|validity]] evidence — a Task Force running two pilots from October 2024 to April 2025 — could convene, fund and study but not compel: its April 2025 minutes record no authority to mandate adoption, benefits concentrated among early adopters, and scaling beyond departmental capacity. From September 2025 the university adopted the blueprint centrally, with a Portfolio Lead for AI in Education and Liaison Officers in each faculty, and from September 2026 every course must be labeled by permitted AI-use tier. The instrument scaled at institutional level; whether it still protects validity is, on the authors' account, an open empirical question ([[sadowski-assessment-validity-governance-framework-2026|Sadowski and Oliveira, 2026]]).
 
 **A level above the institution.** Cross-border faculty development adds a level the national–institutional–classroom stack does not name. [[tian-transnational-faculty-development-governance-2027|Tian, Sun and Wang (2026)]] describe shared governance among partner institutions, where a coordinating hub supplies continuity, common structure and an archive while partners keep authority over substance and adapt the work locally. They judge such a network by reciprocal influence, reuse and local adaptation rather than attendance, since recurring meetings or a convening institution do not by themselves demonstrate shared decision-making.
 

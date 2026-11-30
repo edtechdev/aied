@@ -1,7 +1,7 @@
 ---
 title: Rubrics
 created: "2026-11-22T11:02:33-05:00"
-updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -15,6 +15,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: drafting
     date: "2026-11-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, summative-assessment, peer-assessment, self-assessment, evaluative-judgment, feedback, feedback-literacy, process-oriented-assessment, educational-measurement, human-in-the-loop-ai, prompt-engineering, scaffolding, academic-integrity, equity-in-ai-education, cognitive-offloading, curriculum-design, metacognition, teacher-ai-competency, ai-literacy]
 connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026]
@@ -53,6 +57,8 @@ Three design moves recur. The first is to grade the interaction rather than the 
 Some of this design work is now done with models. [[harmogen-ai-assessment-rubric-generation|HARMOGEN-R]] generates candidate rubrics with reasoning-enhanced models and compares them with a human baseline across 308 open-ended programming responses. [[deepshikha-ai-grading-rubric-prompt-engineering-2026|Deepshikha and Singh (2026)]] re-marked 40 graduate engineering laboratory reports and found that a revised rubric plus a zero-assumption prompt moved agreement markedly. The prompt quantified the error hierarchy and removed implicit inference and compensatory partial credit, which places the lever in the wording of the criteria rather than in the model's capability. The practical implication is that rubric drafting has become a [[prompt-engineering|prompt-engineering]] task: the rubric is a specification the model reads, and vague cells produce vague marking.
 
 A qualitative study of educators moving to an AI-aware analytic rubric reported more defensible grading when criteria named process, participation and ethical AI use, while concealed AI use remained undetectable [[estaphan-ai-aware-rubric-transition-2026|Estaphan et al. (2026)]].
+
+Process criteria can also return no signal at all. On a CREATE rubric applied to 21 submitted prompts, the [[prompt-engineering|tinkering]] criterion averaged 1.00 and all 21 were rated Beginning, while the evaluate criterion went unscored; students had been asked to test their prompt only "if comfortable", so the assignment never required the second draft the criterion was meant to detect. One author scored the worksheets and interrater reliability was never tested, which makes the floor a property of the task and the instrument rather than of the students ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 ## Rubrics and automated scoring
 

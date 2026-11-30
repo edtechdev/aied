@@ -1,7 +1,7 @@
 ---
 title: Self-Report Measures
 created: "2026-09-12T11:05:00-04:00"
-updated: "2026-11-30T06:39:26-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -123,6 +123,8 @@ Four properties separate a survey that can support a claim from one that cannot.
 A recent faculty survey shows the failure in its extreme form. [[moreira-choez-explainable-ml-faculty-digital-competence-2026|Moreira-Choez et al. (2026)]] administered 300 items to 315 university faculty, reported α = 0.997 for the total scale, and ran no factor analysis, yet a Naive Bayes model classified 314 of 315 respondents correctly (accuracy 0.9968) into low, medium and high competence bands. An instrument whose items behave as near-duplicates can be predicted almost perfectly from a handful of demographic and institutional variables because it carries little independent information: the authors found affiliation the largest global contributor in their SHAP analysis, and the cut points defining the three bands were not retained.
 
 Pre-post wording can manufacture the change it reports. In a two-cohort pilot of an AI-simulated patient, [[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]] worded pre-encounter items as expectations and post-encounter items as experience, so the difference scores compared an expectation with a memory. Their provisional BSLS-P returned subscale alphas from −0.39 to 0.87 across administrations, and item sets that did not move together still carried a psychological-safety claim.
+
+Consistent wording does not remove the inflation. When a sixty-minute library workshop surveyed 43 first-year students before and after with the same five-point items, agreement that they understood how ChatGPT works rose from 38% to 85%, and prompt confidence from 51% to 79%. The single multiple-choice item on how the model generates output moved from 33% to 44%. A confidence gain that size beside a knowledge gain that small, in one sitting, marks the confidence item as a response to the session rather than a [[learning-gains|learning gain]] ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 ## Sampling, response, and non-response
 

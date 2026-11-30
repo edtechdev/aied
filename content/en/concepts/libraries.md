@@ -1,7 +1,7 @@
 ---
 title: "Libraries"
 created: "2026-11-05T03:32:52-05:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
@@ -58,6 +62,8 @@ Libraries carry AI instruction before they have a [[curriculum-design|curriculum
 Staff capacity is the recurring constraint in the survey work: 412 academic librarians across 38 Nigerian institutions were studied for their [[student-engagement|student engagement]] strategies in information literacy and AI instruction, and staff development recurs across reviews as the intervention libraries ask for ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). The operational question is not whether to train staff but whether the training is tied to a service the library has decided to run.
 
 Staffing is where the reviews disagree with the displacement narrative. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole and Osuagwu (2026)]] ran a PRISMA search that narrowed 1,684 records to 42 studies and found role transformation rather than replacement: dedicated AI librarian posts, AI duties absorbed into reference, instruction, metadata and management work, and five recurring competency clusters led by AI and [[statistics-and-data-science-education|data literacy]] and [[critical-thinking|critical evaluation]] of machine output. Their training finding is the practical one — the literature expects [[professional-training|reskilling]] while reporting little structured support for it.
+
+That literature counts reskilling as available or absent; a single-institution commentary asks who is inside it. Murph argues that programs for library staff mean administrators and [[librarians|librarians]], while the support staff and work-study student employees who handle much of the work the tools now reach are left outside — students who are employees under the amended 1938 Fair Labor Standards Act and on whose low-wage hours the library depends. Supervisors who ask those least able to refuse to try an AI tool turn adoption into a test run on the people with the least standing, which makes the training gap a question of who counts as staff before it is a question of hours ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## Public access as an AI question
 

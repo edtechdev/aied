@@ -1,7 +1,7 @@
 ---
 title: Summative Assessment
 created: "2026-08-19T17:30:00-04:00"
-updated: "2026-11-30T07:23:40-05:00"
+updated: "2026-11-30T07:47:13-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -48,6 +48,7 @@ AI-resistant formats defend the grade rather than rethink it: invigilated exams 
 
 - **[[oral-assessment|Oral exams]] and assessments.** [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton (2025)]] argues the oral exam is a low-tech, inherently AI-resistant summative format: its real-time, interactive dialogue tests comprehension, [[critical-thinking|critical thinking]], and reasoning rather than memorization, prevents students from using AI to generate and memorize answers, and mirrors professional practice. [[socratic-tests-conversational-assessment|Socratic tests]] and [[code-review-genai-cs1|code-review interviews]] extend this to dynamic, conversational, and interview-based summative assessment.
 - **Closed-book, proctored, unassisted measures.** [[generative-ai-reduced-study-time-math|Evidence]] and [[stromberg-generative-ai-learning-penalty-secondary-2026|large-scale field data]] show that proctored closed-book exams — not inflated homework or take-home work — are the reliable signal of actual learning when students use AI. [[responsible-assessment-ai-era-stanford-2026|Responsible assessment]] frameworks embed these unassisted measures within a validity-driven redesign. Where exams stay online, [[remote-proctoring|remote proctoring]] takes over that role, and two reviews of automated proctoring find privacy and [[bias-mitigation|fairness]] concerns alongside detection gains ([[automated-online-exam-proctoring-decade-review-2026|Malhotra et al. (2026)]], [[academic-dishonesty-automated-proctoring-ai-2026|Malhotra et al. (2026)]]).
+- The conversational examiner has also been tried in the summative role, and running it is not the same as testing it. The same course-grounded bot that ran the practice dialogues sat a fifteen-question mock drawn from the rubric with exam items removed, taken by six students only after the official exam, carrying no consequence and paid a 50-euro voucher regardless of performance. Human-graded scores from that session correlated with the exam at ρ = −0.14 — a null that six cases cannot distinguish from a moderate association either way. That is feasibility and rank agreement at zero stakes, not a grade of record ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al., 2026]]).
 
 - **Pair a vulnerable task with a confirming twin.** [[roe-assessment-twins-2026|Roe, Perkins & Giray (2026)]] keep a GenAI-vulnerable task for its learning value but pair it with a second task assessing the same outcomes, making the mark interdependent through a confirmatory threshold or weighting so the twin certifies the result.
 

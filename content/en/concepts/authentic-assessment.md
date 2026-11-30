@@ -1,7 +1,7 @@
 ---
 title: Authentic Assessment
 created: "2026-08-13T19:55:03-04:00"
-updated: "2026-11-24T09:30:00-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -29,6 +29,8 @@ connected_articles: [ai-ethics-tensions-online-pedagogy-2026, assessing-student-
 ## Introduction
 
 Authentic assessment sits at the heart of how [[assessment|assessment]] is being rethought in the AI era. It connects to [[assessment-validity|assessment validity]] (does the assessment measure what it claims?), [[formative-assessment|formative assessment]] (authentic tasks that inform learning), and [[academic-integrity|academic integrity]] (moving from detection to designing tasks where AI use is expected and declared). It is a central response in the assessment-redesign literature.
+
+Bauschard argues that what gives a task stakes is not its resemblance to professional practice but an audience with the authority to accept or reject the work, and consequences that land on the learner. A project a real community will use, a decision that binds a team, or responsibility for a younger student's progress each put something at risk, and the design condition is that the risk stay recoverable, so a student can fail inside a structure built to catch her. A realistic simulation that nobody outside the classroom can reject therefore remains an exercise, which is why he pairs open, AI-permitted work with a [[oral-assessment|secured oral defense]] ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
 
 ## The evolution of authenticity
 

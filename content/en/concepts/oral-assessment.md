@@ -1,7 +1,7 @@
 ---
 title: Oral Assessment
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-11-30T06:37:31-05:00"
+updated: "2026-11-30T07:47:13-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -99,6 +99,7 @@ The oral's integrity rationale is also time-limited: [[corbin-ai-glasses-wearabl
 
 - **The scale ceiling is the design constraint.** In a workshop with 73 [[cs-education|computing]] educators, oral and interactive assessment was reported as the strongest available evidence of individual understanding and the least scalable remedy. The mitigations participants described were distribution and sampling: shared teaching-assistant pools, [[peer-assessment|peer assessment]] weighted below a [[summative-assessment|final exam]], and calling on a rotating subset of students ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 - **Machine-scored conversation goes lenient where the interviewer scaffolds.** [[challen-conversational-assessment-chat-exams-2026|Challen and Zilles (2026)]] split a [[rubrics|rubric]]-blind interviewer from a hidden evaluator; a blind re-grade of 40 attempts agreed on 35% and awarded the top grade twice where the deployed evaluator gave it 20 times.
+- Timing belongs in the design, not only the format. In a single-group, fifteen-week Foundation Year study, 54 students at CEFR A2 to B1 debated weekly and were rated on a four-point spoken-argument [[rubrics|rubric]] at week 1, week 4 and the end. Two raters at Cohen's kappa 0.82 scored four domains separately, 162 observations each, and the domains diverged: claim clarity climbed from 2.10 to 2.78, use of evidence never left the 2.14 to 2.20 band, and logical organization fell from 2.32 to 2.05. An oral given once samples whichever domains happen to be moving at that point in the term ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ## Common Misconceptions
 

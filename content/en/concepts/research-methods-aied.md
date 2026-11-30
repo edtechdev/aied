@@ -1,7 +1,7 @@
 ---
 title: Research Methods in AIED
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-11-23T12:00:00-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -13,6 +13,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: revision
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
@@ -190,6 +194,8 @@ A distinct methodological strand — [[usability-research|usability and HCI rese
 In practice, AI-in-education research rarely falls cleanly into one tradition. The strongest evidence triangulates: a computational or usability evaluation establishes that a system works, an experiment establishes that it causes learning, quantitative instruments measure the constructs, and qualitative work reveals the mechanisms and meanings — together answering both *whether* a tool helps learning and *how and why*.
 
 [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]] adds a bibliometric strand that sits apart from these four: mapping 407 records by co-word and co-authorship network to trace a field's conceptual development. The author is explicit that the SWOT reading built on top of it is an interpretive device rather than an independent analytical technique, which marks the boundary between synthesis and analysis in this tradition.
+
+Topic modeling extends that bibliometric strand to the whole corpus and adds a time axis. A ten-topic LDA fitted to 5,821 abstracts published between 2016 and 2025 assigns each abstract to its highest-probability topic, then reads change from year-by-year shares of that single static fit. The design carries limits the data do not. A topic's falling share registers reclassification as readily as reduced activity, because an abstract moves between neighbouring labels on small vocabulary differences, and the ten labels were read off the model by the author, with no second coder and no reported coherence value. Unlike a [[meta-analysis-systematic-review|systematic review]], nothing screens or appraises the abstracts ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 - **"A statistic can be trusted once it is computed."** The benchmark checks the check first. Every probe and every verdict except six named sets of statistics was run on simulated graders with a planted effect and without one, and a measure whose check did not find the planted effect was reported as unmeasured rather than as a result. Its reports are generated from their own markdown and code, so every printed number links to the file and field it came from and is recomputed at build. [[porcaro-ai-grading-benchmark-2026|A Verdict is a design decision that can be tested]] before any real result is read.
 

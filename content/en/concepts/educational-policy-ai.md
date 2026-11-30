@@ -1,7 +1,7 @@
 ---
 title: Educational AI Policy
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 
 ---
@@ -66,6 +70,8 @@ Where consensus has formed to fill that gap, [[crompton-governing-genai-higher-e
 **Advisory documents outnumber binding policy.** A census of every accredited program in one professional field shows that the maturity gap is one of form as well as timing. [[institutional-ai-policy-health-informatics-2026|Eldredge et al. (2026)]] collected AI policy and guidance documents from all 48 CAHIIM-accredited health informatics and health information management master's programs in the United States and found that 40 (83%) had at least one publicly available AI-related document while 8 had none, but that the documents were mostly guidance rather than enforceable rules: 21 guidelines (53%) against 7 formal policies (18%). Their content centered on academic integrity and acceptable use, with privacy, intellectual property, and regulatory concepts (HIPAA, FERPA, research compliance) appearing far less often, and topic modeling returned the same student-conduct emphasis. Neither document type nor intended audience varied by delivery mode (Fisher's exact P = .85 and P = .71). The authors read this as evidence that academic program policy is a distinct activity from curriculum design and workforce competency development, and argue that accrediting bodies could reduce the resulting variation by providing AI policy frameworks that integrate academic integrity, data ethics, and equitable access.
 
 **Legal form is rarer than legal language.** In a 160-document scoping review, 2.5% of instruments carried legal force while 57.5% were guidance or toolkits, and only 3 of the 131 documents invoking legal controls were themselves legal instruments ([[generative-ai-governance-education-scoping-review-2026|Elmahjub et al. (2026)]]).
+
+Binding form and concrete content are separate properties. Coding 73 institution-wide AI policies from 95 state-funded universities in Germany, Austria and Switzerland, Egloffstein and Heil scored regulatory character and specificity on independent axes: 35 policies (47.9%) were regulative on binding signals such as sanctions, yet 44 (60.3%) supplied only general principles rather than an examination-specific operationalization. Among the 35 regulative policies, 57.1% stayed abstract, against 69.2% of the 26 recommendatory ones. Adoption by a university board bought the examiner a position rather than a provision — which is what [[governance|governance]] has to supply ([[egloffstein-assessment-ai-policies-2026|Egloffstein and Heil, 2026]]).
 
 **Legal force raises coverage, not the collegial core.** [[jiang-faculty-development-japan-2027|Jiang, Wang and Taguchi (2026)]] trace Japan's 2007 and 2008 statutory mandate for faculty development in graduate and undergraduate courses. Dedicated centers reached 87.5% of universities by 2016, and full participation climbed from 12.9% of universities in 2015 to 32.7% in 2023, while active-learning workshops fell from 42% to 33% and peer observation from 57% to 53%. Because the statute bound institutions rather than individuals, compliance could be shown through countable participation without building the collegial formats that carry developmental substance.
 

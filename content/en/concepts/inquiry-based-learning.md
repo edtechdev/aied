@@ -1,7 +1,7 @@
 ---
 title: Inquiry-Based Learning
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -53,6 +53,8 @@ One study substitutes the facilitator rather than adding a tool beside them. In 
 ### Productive failure and inquiry
 
 [[productive-failure|Productive failure (PF)]] is the most structured cousin of inquiry-based learning: learners explore problems and generate solutions *before* direct instruction, then consolidate. Both share the premise that learner-generated attempts (even failed ones) [[prior-knowledge|activate prior knowledge]] and prepare learners to learn from instruction. The AI-era PF [[research-methods-aied|research]] sharpens how AI should scaffold inquiry without short-circuiting it: [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] derive AI design principles for preserving struggle through problem exploration and solution generation; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] show LLM tutors can be steered to withhold answers and elicit multiple attempts; [[lukesova-clue-before-correction-2026|clue-before-correction]] tasks exemplify clue-based (vs. direct) scaffolding that keeps learners doing the reasoning. These connect inquiry and PF to the broader imperative that AI must not remove the [[desirable-difficulties|productive struggle]] through which durable learning forms.
+
+The essay draws a distinction the [[productive-failure|productive-failure]] sequence leaves open: between withholding the map and withholding the instruction. Bauschard concedes Kirschner, Sweller and Clark on novices — a student who will judge a machine's chemistry answer has to be taught chemistry first — so established knowledge is not what inquiry defers. What the adult withholds is the frame of inherited assumptions, including any prediction about what the work will be worth, while the knowledge needed to attempt the question is taught outright. Withholding the map then becomes a decision about which frame to remove rather than a decision to teach less ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
 
 In outdoor field settings the same imperative becomes spatial: GenAI can pre-structure what learners notice before they encounter the evidence, so a field-first sequence that withholds generated explanation until observations and initial interpretations are recorded protects the inquiry ([[geoscience-field-learning-genai-2026|Choi, 2026]]).
 

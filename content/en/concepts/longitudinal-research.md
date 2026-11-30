@@ -1,7 +1,7 @@
 ---
 title: Longitudinal Research
 created: "2026-11-12T14:28:00-05:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-11-30T07:47:13-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -73,6 +73,7 @@ The practical reading is that a trait measured once would have hidden the declin
 - **Longitudinal quasi-experiment.** Conditions compared across repeated measures, as in Melanou and colleagues' nine-week study of 87 students in three AI conditions, where knowledge rose in all groups (F(1, 50) = 29.8) and prior achievement moderated the benefit. Establishes whether a condition changes a trajectory; still not random assignment.
 - **Experience sampling and log panels.** Frequent in-situ measures or trace data. Establishes fine-grained dynamics; weak on constructs needing reflection.
 - **Repeated interview panel, stratified by measured change.** Three semi-structured interviews with the same 74 [[k-12|K-12]] teachers across two years, at 93% retention, with integration quality classified at each round, sent the 104 interviews from teachers whose practice level changed to the needs-satisfaction analysis and the 44 from teachers whose level did not to needs-frustration. Need talk is indexed to a change in measured practice rather than treated as a stable attitude, though the comparison is between two sets of interviews, not a test of what caused what. Self-report classifies the sample rather than serving as the outcome, which is what makes a two-year, school-level panel feasible at this size ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+- Spacing has to be symmetric as well as adequate. A three-wave study of 54 Foundation Year students rated spoken argument at week 1, week 4 and the end of a fifteen-week intervention, so the first window is three weeks long and the second most of the term. A domain that moves only between the middle and final ratings — rebuttal quality did, 2.25 to 2.58 — cannot be credited to the longer window it spans; the design cannot separate a late-emerging skill from a measurement taken late. A nominal mid-point in the first quarter of a term builds that ambiguity in ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ## Threats that bite in AI studies
 

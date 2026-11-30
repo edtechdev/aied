@@ -2,7 +2,7 @@
 
 title: Equity
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-11-30T07:47:13-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring]
@@ -74,6 +74,7 @@ In a scoping review of 394 GenAI higher-education studies, equity and access wer
 A large-scale [[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|fairness audit of MATHia's Bayesian knowledge tracing]] over two school years of logs from 8,549 students found aggregate statistical parity of −0.077 in 2021–2022 even as 36 of the 50 skills were biased against emerging readers, with skill-level bias as large as −0.262 ("apply exponent," a 26% gap in predicted mastery). The near-fair aggregate picture concealed bias concentrated in reading-heavy knowledge components, and the authors argue that system-level audits alone are insufficient.
 
 - **Fairness through unawareness amplifies an existing gap.** A gradient-boosted pass predictor trained without gender or disability widened a 14.5-point pass-rate gap to a 17.7-point selection gap on OULAD, and post-processing cut the equal-opportunity gap by 54% at no detectable accuracy cost ([[wang-predictive-models-intersectional-fairness-2026|Wang and Chen, 2026]]).
+- **Selection error is uneven where the decision is highest-stakes.** In the admissions studies Civan maps, classifiers right 87–89% of the time carried an 8.9% specificity gap and an 8.1% sensitivity gap for non-White applicants, and a 9.7-point gap for first-generation applicants. That is aggregate accuracy beside unequal error, in a decision that admits or refuses a person rather than flagging them for support. A second mechanism runs through the writing itself: Alvero et al. found AI-generated admission essays resemble those written by socioeconomically advantaged male applicants, so generative assistance standardizes expression toward an already privileged style that [[ai-detection|detection]] cannot address ([[civan-ai-higher-education-admissions-review-2026|Civan, 2026]]).
 
 - **Differentiated impact:** AI tools may widen gaps if designed without an equity lens — [[genai-higher-education-systematic-review-2026|systematic reviews]] and [[ai-scoring-language-bias-physics|scoring-bias studies]] show uneven benefits and harms across learner groups. The pooled evidence of benefit carries the same boundary: [[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al. (2026)]] estimate a moderate-to-large overall gain for undergraduates across 35 studies (g=0.53, 95% CI [0.48, 0.64]) while stating that inequitable access to high-cost tools is one of the risks those effect sizes cannot capture, and significant Egger's tests for academic performance and professional skills leave funnel-plot asymmetry and small-study effects unresolved.
 - **Equivalent learning across two orders of magnitude of cost.** StudentBench found pooled AI tutoring statistically equivalent to expert human tutoring while the spread across tutors ran from \$0.005 to \$1.40 per percentage point of learning gain and one open model matched human gains at 918× lower cost per point (\$0.0052 versus \$4.81), making cost per unit of learning an access variable rather than only a quality one ([[studentbench-ai-human-tutoring-gre-2026|Northcutt et al. (2026)]]).

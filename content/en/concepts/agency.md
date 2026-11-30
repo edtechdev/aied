@@ -1,7 +1,7 @@
 ---
 title: Learner Agency
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-23T12:00:00-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -16,6 +16,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: revision
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 ---
 
@@ -35,6 +39,8 @@ ai_assist:
 Agency matters because learning is most effective when learners are active, intentional participants rather than passive recipients. AI systems — whether tutoring agents, [[educational-robotics|robots]], or [[llm|chatbots]] — shape how much control learners retain over their learning process. Preserving agency is therefore a key design principle in responsible AI in education, alongside supporting [[self-efficacy|self-efficacy]], building [[trust|trust]], and avoiding [[cognitive-offloading|Over-Reliance]].
 
 **[[mishra-control-vs-agency-history-2025|Mishra et al.]]** frame control vs. agency as the essential, recurring tension in AI in education — from early ITS to today's [[generative-ai|generative AI]] — making learner agency the enduring axis of the field's debates.
+
+Bauschard argues that agency is the wrong target for the AI era, because what the construct measures — choosing, planning, persisting — is performance, and any performance that can be specified can be reproduced by a machine. What a model cannot hold is standing, the status a community confers when it can locate responsibility and attach consequences to a person. Protecting a learner's control over a task therefore says nothing about whether anyone is answerable for the result, and a pedagogy that removes stakes while preserving choice produces capable performance with nobody behind it. The design question shifts from how much control to hand the learner to what the learner must answer for, and to whom ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
 
 **A zero-sum view of agency with agentic tools:** [[emancipatory-ai-learner-flourishing-2026|Prieto & Dimitriadis (2026)]] argue that the more agency educational AI tools are given, the less learners retain — that agency is effectively a zero-sum game, and that current human-centered design approaches (e.g., value-sensitive design) are insufficient because over-reliance and isolation are driven by wider systemic factors and the human tendency to take the easiest path. Their emancipatory design vision, oriented toward learner flourishing within complex systems, treats preserving and cultivating learner agency as the central goal of generative AI design rather than an afterthought.
 

@@ -1,7 +1,7 @@
 ---
 title: Assessment Validity
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-30T07:23:40-05:00"
+updated: "2026-11-30T07:47:13-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 type: concept
 connected_resources: [vfwa]
@@ -183,6 +183,8 @@ A year-on-year comparison can fail its equivalence check before any post-test is
 ## Performance without capability
 
 A 2026 conceptual framework argues that [[generative-ai|generative AI]] has no uniform effect on validity, because the same tool becomes an engagement amplifier or a cognitive substitute depending on how the assessment is configured. It crosses two dimensions: how much **cognitive responsibility** the student retains, and how much **process** the assessor can see. Four conditions follow, two of which are traps: *cognitive substitute* (low responsibility, low visibility) produces performance without capability; *constrained engagement* (low responsibility, high visibility) shows that a visible reasoning trace documenting uncritical acceptance of model output is still evidence of substitution. Responsibility without evidentiary capture is the mirror failure: educationally sound, evidentially useless.([[performance-without-capability-genai-assessment-validity-2026|Kearney, 2026]])
+
+A departmental pilot supplies the magnitudes. Optional, unscaffolded [[rag|retrieval-augmented]] chatbots drew agreement from 74% of 19 surveyed students that the tool supported exam preparation and time-savings reports from 68%, while the 35 users among 116 enrolled students showed no detectable exam difference from non-users (d = 0.08). Across 70 students' interaction logs, four profiles separated partnership from delegation, and [[cognitive-offloading|passive delegation]] could accompany an acceptable essay — the variance a product grade cannot see ([[sadowski-assessment-validity-governance-framework-2026|Sadowski and Oliveira, 2026]]).
 
 The practical claim is narrow and testable: validity depends on whether the evidence warrants the inference being claimed, not on whether AI was involved. Where AI-supported practice *is* the capability being certified, excluding the tool reduces authenticity rather than protecting it.
 

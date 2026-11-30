@@ -1,7 +1,7 @@
 ---
 title: Misconceptions about AI
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-21T15:40:00-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -76,6 +76,8 @@ Teachers' pedagogical misconceptions are the mirror image of this: not misunders
 ## Correcting misconceptions
 
 Correction is not a one-time disclosure but an ongoing [[ai-literacy|AI literacy]] process that develops [[metacognition|metacognition]] and [[self-regulated-learning|self-regulated learning]]: helping students (and the adults around them) monitor their reliance, calibrate when to trust and when to question a model, and see the cost of bypassing their own [[cognitive-offloading|cognitive work]]. Because misconceptions are resistant, they are best addressed through direct confrontation with evidence — including the finding that students often *do not perceive* the learning harm of AI misuse.
+
+Confrontation is not displacement. A sixty-minute workshop whose technical segment walked through pre-training, fine-tuning and reinforcement learning left the retrieval belief where it found it: 35% of respondents still said ChatGPT searches the internet, against 36% before, and 53% of 36 had agreed during the session that the model is trained on internet material with no human involvement. The distractor was the one the segment was built to remove, which is the argument for measuring the specific belief on both sides of instruction rather than inferring that a correct explanation landed ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 **Refutation text is a core correction technique.** Because misconceptions are actively held and resistant, the most direct evidence-based strategy is the [[refutation-text|refutation text]] — an instructional text that states the misconception, explicitly refutes it, and presents the correct conception. This is the same family of technique used to correct the domain misconceptions studied in [[learning-theories|learning science]], applied here to students' beliefs about AI itself. The [[refutation-text|refutation text]] research synthesizes how this plays out in [[ai-education|AI in education]] in three complementary ways:
 
