@@ -1,6 +1,6 @@
 ---
 title: "How motivation and roles influence metacognitive engagement in student-GenAI interaction"
-created: "2026-11-30T02:42:57-05:00"
+created: "2026-08-23T14:00:00-04:00"
 updated: "2026-11-30T02:42:57-05:00"
 type: article
 authors: ["Cui, Y.", "Yan, W.", "Chiu, T. K. F.", "Nakajima, T."]
