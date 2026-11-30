@@ -1,7 +1,7 @@
 ---
 title: "چگونه مانع شوم دانشجویان بیش‌ازحد به هوش مصنوعی تکیه کنند؟"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 connected_podcasts: [design-dont-detect]
 weight: 80

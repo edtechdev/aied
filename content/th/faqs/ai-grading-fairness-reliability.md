@@ -1,7 +1,7 @@
 ---
 title: "ฉันใช้ AI ตรวจให้คะแนนงานของผู้เรียนอย่างยุติธรรมและเชื่อถือได้ได้หรือไม่?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84

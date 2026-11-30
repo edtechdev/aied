@@ -1,7 +1,7 @@
 ---
 title: "وقتی هوش مصنوعی می‌تواند کار را انجام دهد، دوره‌های آنلاین ناهم‌زمان را چگونه طراحی و تسهیل کنیم؟"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
 weight: 68
 type: faq

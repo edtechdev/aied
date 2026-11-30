@@ -1,7 +1,7 @@
 ---
 title: "شایستگی معلمان در هوش مصنوعی (Teacher AI Competency)"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]

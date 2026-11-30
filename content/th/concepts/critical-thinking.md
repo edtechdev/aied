@@ -1,8 +1,8 @@
 ---
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: "การคิดเชิงวิพากษ์ (Critical Thinking)"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 translation_of: "concepts/critical-thinking"
 source_updated: "2026-11-30T07:07:31-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"

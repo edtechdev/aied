@@ -1,7 +1,7 @@
 ---
 title: "Ano ang Ebidensya sa mga Interbensyong Literasiya sa AI sa Mas Mataas na Edukasyon?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 type: faq
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
 weight: 50

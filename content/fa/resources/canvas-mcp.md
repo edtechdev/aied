@@ -1,7 +1,7 @@
 ---
 title: "Canvas MCP"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 type: resource
 summary: "سرور MCP متن‌بازی که به Claude، Cursor، Codex و دیگر عامل‌ها اجازه می‌دهد درون Canvas LMS بخوانند و عمل کنند — ابزارهایی برای دانشجو، آموزشگر و طراح یادگیری، با کنش‌های نوشتن دروازه‌دار و ناشناس‌سازی اختیاری دادهٔ دانشجو."
 url: https://github.com/vishalsachdev/canvas-mcp

@@ -1,7 +1,7 @@
 ---
 title: "ฉันควรผสานการรู้เท่าทันเอไอเข้ากับรายวิชาของฉันอย่างไร?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_podcasts: [friction-is-your-friend]

@@ -1,7 +1,7 @@
 ---
 title: "เราควรออกแบบและอำนวยรายวิชาออนไลน์แบบไม่พร้อมกันอย่างไร เมื่อ AI ทำงานนั้นได้?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
 weight: 68
 type: faq

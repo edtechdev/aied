@@ -1,8 +1,8 @@
 ---
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: "Kritikal na Pag-iisip (Critical Thinking)"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]

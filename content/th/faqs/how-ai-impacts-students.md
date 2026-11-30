@@ -1,7 +1,7 @@
 ---
 title: "AI กำลังส่งผลกระทบต่อผู้เรียนอย่างไร?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 type: faq
 connected_faqs: [does-ai-help-students-learn, study-with-ai, ai-anxiety-wellbeing, ai-guidance-children-under-13]
 weight: 82

@@ -1,7 +1,7 @@
 ---
 title: "هوش مصنوعی چگونه بر اضطراب و بهزیستی دانشجویان اثر می‌گذارد و چه می‌توان کرد؟"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 connected_faqs: [how-ai-impacts-students, study-with-ai]
 weight: 60
 type: faq

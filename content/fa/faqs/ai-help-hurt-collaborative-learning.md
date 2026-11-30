@@ -1,7 +1,7 @@
 ---
 title: "هوش مصنوعی چگونه می‌تواند به یادگیری مشارکتی در درس من کمک کند یا به آن آسیب بزند؟"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 type: faq
 connected_faqs: [group-work-ai, asynchronous-online-courses-ai]
 weight: 80

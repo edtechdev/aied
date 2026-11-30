@@ -1,7 +1,7 @@
 ---
 title: "AI Tutor Pro and AI Teaching Assistant Pro"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 type: resource
 summary: "دو برنامهٔ وب رایگان و بدون ثبت‌نام AI از Contact North: AI Tutor Pro برای مطالعه و تمرین دانشجو، و AI Teaching Assistant Pro برای مدرسانی که پرسش، طرح درس، ویدیوهای کوتاه آموزشی و اسلاید می‌سازند."
 url: https://www.aitutorpro.ca/

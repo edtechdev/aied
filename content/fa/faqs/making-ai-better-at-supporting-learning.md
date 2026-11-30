@@ -1,7 +1,7 @@
 ---
 title: "چگونه می‌توانیم هوش مصنوعی را در حوزهٔ خودمان بهتر در پشتیبانی از یادگیری کنیم؟"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, developing-ai-tutor, designing-educational-ai-software]
 weight: 74
 type: faq

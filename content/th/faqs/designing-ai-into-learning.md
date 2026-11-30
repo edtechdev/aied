@@ -1,7 +1,7 @@
 ---
 title: "ควรออกแบบเอไอเข้าสู่ประสบการณ์การเรียนรู้อย่างไร?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_podcasts: [friction-is-your-friend]

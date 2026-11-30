@@ -1,7 +1,7 @@
 ---
 title: "Paano Dapat Isama ng Pananaliksik sa AI sa Edukasyon ang Equity, Accessibility, Privacy, Etika at Pedagogical Safety?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
 weight: 60

@@ -1,7 +1,7 @@
 ---
 title: "ฉันจะเขียนนโยบายเอไอประจำรายวิชาและสื่อสารให้ผู้เรียนเข้าใจได้อย่างไร?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
 weight: 70

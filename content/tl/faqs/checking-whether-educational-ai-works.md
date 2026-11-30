@@ -1,7 +1,7 @@
 ---
 title: "Paano Natin Malalaman na Tama ang Paggana ng Isang Pang-edukasyong AI, Hindi Lamang Mahusay ang Iskor Nito?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues]
 weight: 73
 type: faq

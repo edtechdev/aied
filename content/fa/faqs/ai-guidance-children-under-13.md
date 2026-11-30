@@ -1,7 +1,7 @@
 ---
 title: "والدین و معلمان چگونه باید با هوش مصنوعی و کودکان زیر 13 سال برخورد کنند؟"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq

@@ -1,7 +1,7 @@
 ---
 title: "เอไอช่วยสนับสนุนผู้เรียนที่มีความพิการและผู้เรียนที่มีความหลากหลายทางระบบประสาทในรายวิชาของฉันได้อย่างไร?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
 type: faq

@@ -1,7 +1,7 @@
 ---
 title: "แนวปฏิบัติที่ดีที่สุดในการรายงานและตีความงานวิจัยเอไอในการศึกษาคืออะไร?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
 type: faq

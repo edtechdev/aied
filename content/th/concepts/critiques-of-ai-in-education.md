@@ -1,7 +1,7 @@
 ---
 title: "ข้อวิพากษ์ต่อเอไอในการศึกษา (Critiques of AI in Education)"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 type: concept
 research_method: [literature review]
 confidence: high

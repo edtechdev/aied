@@ -1,7 +1,7 @@
 ---
 title: "Paano Natin Didesenyuhin at Papapangunahan ang mga Asynchronous na Online na Kurso Kapag Kayang Gawin ng AI ang Trabaho?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
 weight: 68
 type: faq

@@ -1,7 +1,7 @@
 ---
 title: "ฉันควรจัดการกับ AI ในงานกลุ่มและงานมอบหมายแบบร่วมมืออย่างไร?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 type: faq
 connected_faqs: [ai-help-hurt-collaborative-learning, course-ai-policy, asynchronous-online-courses-ai]
 weight: 60

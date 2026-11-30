@@ -1,7 +1,7 @@
 ---
 title: "Paano Nagpapakita ang Pagkiling at Kawalang-katarungan ng AI sa Edukasyon, at Ano ang Magagawa Natin?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
 weight: 80

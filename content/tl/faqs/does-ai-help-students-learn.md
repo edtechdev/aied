@@ -1,7 +1,7 @@
 ---
 title: "Talaga Bang Nakakatulong ang Paggamit ng AI sa Pagkatuto ng Aking mga Mag-aaral?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 weight: 90

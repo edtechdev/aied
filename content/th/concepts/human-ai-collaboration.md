@@ -1,7 +1,7 @@
 ---
 title: "ความร่วมมือระหว่างมนุษย์กับเอไอ (Human-AI Collaboration)"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]

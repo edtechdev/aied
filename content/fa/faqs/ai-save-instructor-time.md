@@ -1,7 +1,7 @@
 ---
 title: "هوش مصنوعی چگونه می‌تواند در نقش مدرس برای من وقت آزاد کند؟"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 type: faq
 connected_faqs: [ai-feedback-at-scale, faculty-ai-competencies]
 weight: 78

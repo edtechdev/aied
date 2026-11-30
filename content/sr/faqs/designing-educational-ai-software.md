@@ -1,7 +1,7 @@
 ---
 title: "Које су најбоље праксе и савети за дизајн делотворног образовног AI софтвера?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
 connected_podcasts: [friction-is-your-friend]

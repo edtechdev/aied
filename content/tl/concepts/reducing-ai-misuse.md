@@ -1,7 +1,7 @@
 ---
 title: "Pagbabawas ng Maling Paggamit ng AI (Reducing AI Misuse)"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 connected_podcasts: [design-dont-detect]
 connected_videos: [ai-misuse-to-collaboration]

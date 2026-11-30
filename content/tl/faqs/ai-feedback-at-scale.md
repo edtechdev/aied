@@ -1,7 +1,7 @@
 ---
 title: "Paano Makakatulong ang AI Upang Makapagbigay Ako ng Mas Mabuting Feedback sa Malaking Sukatan?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 weight: 70
 type: faq

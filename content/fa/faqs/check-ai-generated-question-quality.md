@@ -1,7 +1,7 @@
 ---
 title: "چگونه بررسی کنم که پرسش‌های آزمون و امتحانِ تولیدشده با هوش مصنوعی واقعاً خوب هستند؟"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78

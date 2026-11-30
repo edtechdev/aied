@@ -1,8 +1,8 @@
 ---
 connected_resources: [vibes-diy]
 title: "การคิดเชิงออกแบบ (Design Thinking)"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]

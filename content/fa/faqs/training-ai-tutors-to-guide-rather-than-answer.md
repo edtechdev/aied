@@ -1,7 +1,7 @@
 ---
 title: "چگونه معلم خصوصی هوش مصنوعی را طوری آموزش دهیم که راهنمایی کند نه پاسخ دهد؟"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 connected_faqs: [making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, developing-ai-tutor, ai-agents-support-students-instructors]
 weight: 72
 type: faq

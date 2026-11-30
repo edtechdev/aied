@@ -1,7 +1,7 @@
 ---
 title: "อาจารย์จำเป็นต้องมีความสามารถใดบ้างเกี่ยวกับ AI?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 type: faq
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
 connected_podcasts: [orchestrators-not-sages]

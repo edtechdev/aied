@@ -1,7 +1,7 @@
 ---
 title: "ความสามารถด้านเอไอของครู (Teacher AI Competency)"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 translation_of: "concepts/teacher-ai-competency"
 source_updated: "2026-11-30T06:37:31-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"

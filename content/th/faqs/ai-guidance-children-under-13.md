@@ -1,7 +1,7 @@
 ---
 title: "พ่อแม่และครูควรรับมือกับ AI สำหรับเด็กอายุต่ำกว่า 13 ปีอย่างไร?"
-created: "2026-11-30T15:07:55-05:00"
-updated: "2026-11-30T15:07:55-05:00"
+created: "2026-11-30T15:47:40-05:00"
+updated: "2026-11-30T15:47:40-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq

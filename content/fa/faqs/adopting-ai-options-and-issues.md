@@ -1,7 +1,7 @@
 ---
 title: "هنگام پذیرش ابزارهای هوش مصنوعی چه گزینه‌ها و مسائلی را باید در نظر گرفت؟"
-created: "2026-11-30T15:07:54-05:00"
-updated: "2026-11-30T15:07:54-05:00"
+created: "2026-11-30T15:47:39-05:00"
+updated: "2026-11-30T15:47:39-05:00"
 type: faq
 connected_faqs: [institutional-ai-policy, course-ai-policy, checking-whether-educational-ai-works, what-not-to-do-ai-education]
 weight: 88
