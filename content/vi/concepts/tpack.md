@@ -3,7 +3,7 @@ title: "Kiến thức Nội dung Sư phạm Công nghệ (TPACK)"
 created: "2026-11-30T10:58:25-05:00"
 updated: "2026-11-30T10:58:25-05:00"
 translation_of: "concepts/tpack"
-source_updated: "2026-11-30T09:35:00-05:00"
+source_updated: "2026-11-30T14:12:33-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 type: concept
@@ -64,8 +64,7 @@ Kỷ nguyên AI đã đẩy khuôn khổ này về phía một cách đọc côn
 - **Vượt ra ngoài kiến thức rời rạc.** [[ai-tpack-teacher-multi-agent-workflow|Nghiên cứu AI-TPACK]] lập luận rằng việc tích hợp AI hiệu quả không nảy sinh từ việc sở hữu các lĩnh vực riêng rẽ mà từ sự tương tác năng động của **[[learning-environments-as-systems|tư duy hệ thống]]**, **niềm tin sư phạm**, và **[[self-efficacy|tự hiệu quả]]** — thách thức các mô hình tĩnh, dựa trên danh sách kiểm tra về năng lực AI của giáo viên. Các kiểu mẫu giáo viên (Người tối ưu hóa Có hệ thống, Người sáng tạo Sung mãn, Người quan sát Thụ động) nảy sinh từ cách giáo viên thiết kế các quy trình giảng dạy đa tác tử.
 
 - **Những gì các khuôn khổ tích hợp bỏ sót.** Một phê phán từ góc độ đồng quyền chủ động cho rằng TPACK và [[samr-model|SAMR]] đề cập đến kiến thức và mức độ tiếp nhận của giáo viên nhưng để quyền lực, quyền sở hữu dữ liệu và trách nhiệm giải trình không được xử lý, nên kiến thức tích hợp cần một ranh giới đạo đức tường minh chứ không phải thêm một lĩnh vực kiến thức nữa ([[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]).
-- 
-HACC chuyển giao công việc tích hợp mà TPACK giao cho sư phạm của giáo viên sang [[metacognition|siêu nhận thức]] của chính người học, nên việc tích hợp phía người học nằm ngoài phạm vi của TPACK ([[dang-human-ai-collaboration-competency-2026|Dang và cộng sự (2026)]]).
+- HACC chuyển giao công việc tích hợp mà TPACK giao cho sư phạm của giáo viên sang [[metacognition|siêu nhận thức]] của chính người học, nên việc tích hợp phía người học nằm ngoài phạm vi của TPACK ([[dang-human-ai-collaboration-competency-2026|Dang và cộng sự (2026)]]).
 
 - **Bằng chứng đa cấp về hạt nhân sư phạm.** [[pedagogy-first-technology-second-teacher-knowledge-2026|Một nghiên cứu đa cấp trên 46 giáo viên và 2,832 học sinh trung học]] phát hiện kiến thức AI kỹ thuật đơn thuần là không đủ — thậm chí còn làm giảm nhẹ nhận thức của học sinh về AI vì lợi ích xã hội — trong khi kiến thức AI sư phạm (TPAIK) mới là thứ nuôi dưỡng nhận thức và ý định hành vi học AI của học sinh. Kết quả đúc lại thành nguyên tắc **"sư phạm trước, công nghệ sau"**, vang lại các phát hiện về vai trò trung gian ở trên.
 - **[[ethics|đạo đức]] như một trung gian tích hợp, không phải một ranh giới.** Trong một khảo sát 454 giảng viên đại học, kiến thức AI-công nghệ tách rời có liên hệ trực tiếp *tiêu cực* với AI-TPACK tích hợp (β = −0.303) trong khi tổng hiệu ứng của nó vẫn dương (β = 0.639), chạy qua kiến thức sư phạm, nội dung và đạo đức ([[ethically-mediated-ai-tpack-china-2026|Chen và cộng sự (2026)]]). Kiến thức đạo đức cũng dẫn truyền hiệu ứng đi tiếp, dự báo cả kiến thức sư phạm (β = 0.353) lẫn kiến thức nội dung (β = 0.269).

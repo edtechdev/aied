@@ -67,8 +67,7 @@ AI時代は、枠組みを技術に知性を持つ読みへと押し進めてき
 - **離散的な知識を超えて。** [[ai-tpack-teacher-multi-agent-workflow|AI-TPACK研究]]は、効果的なAI統合は個別の領域を所有することからではなく、**[[learning-environments-as-systems|システム思考]]**、**教育に関する信念**、**[[self-efficacy|自己効力感]]**の動的な相互作用から生まれると論じ、チェックリストに基づく静的な教師AIコンピテンシーモデルに異議を唱えている。教師のアーキタイプ（Systematic Optimizers、Prolific Creators、Passive Observers）は、教師がマルチエージェントによる授業ワークフローをどのように設計するかから生じる。
 
 - **統合フレームワークが見落としているもの。** コ・エージェンシーの批判は、TPACKと[[samr-model|SAMR]]が教師の知識と導入レベルを扱う一方で、権力、データの所有権、説明責任を扱わないままにしていると指摘する。そのため、統合の知識には、もう一つの知識領域ではなく、明示的な倫理的境界が必要となる（[[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]）。
-- 
-HACCは、TPACKが教師の教授法に割り当てている統合的な作業を、学習者自身の[[metacognition|メタ認知]]へと割り当て直すため、学習者側の統合はTPACKの範囲外となる（[[dang-human-ai-collaboration-competency-2026|Dang et al. (2026)]]）。
+- HACCは、TPACKが教師の教授法に割り当てている統合的な作業を、学習者自身の[[metacognition|メタ認知]]へと割り当て直すため、学習者側の統合はTPACKの範囲外となる（[[dang-human-ai-collaboration-competency-2026|Dang et al. (2026)]]）。
 
 - **教育的中核を裏づけるクロスレベルの証拠。** [[pedagogy-first-technology-second-teacher-knowledge-2026|教師46名と中等教育の生徒2,832名を対象とした多水準研究]]では、技術的AI知識だけでは不十分であり、社会的善のためのAIに対する生徒の認識をわずかに弱めることさえ示された一方、AIを学ぼうとする生徒の認識と行動意欲を促したのは教育学的AI知識(TPAIK)であった。この結果は、上述の媒介役割の知見と響き合う**「教育が先、技術は後」**という指針に集約される。
 - **境界ではなく統合的な媒介者としての[[ethics|倫理]]。** 大学教員454名を対象とした調査では、単独のAI技術的知識は統合されたAI-TPACKと*負の*直接的関連を示した(β = −0.303)一方、その総効果は正のままであり(β = 0.639)、教育学的知識、内容知識、倫理的知識を経由していた([[ethically-mediated-ai-tpack-china-2026|Chen et al. (2026)]])。倫理的知識はさらにその効果を先へ伝え、教育学的知識(β = 0.353)と内容知識(β = 0.269)の両方を予測した。
