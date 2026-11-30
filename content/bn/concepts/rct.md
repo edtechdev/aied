@@ -1,7 +1,7 @@
 ---
-title: "এআই শিক্ষায়_randomized controlled trial"
+title: "র্যান্ডমাইজড কন্ট্রোলড ট্রায়াল (RCT)"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-25T06:14:50-05:00"
+updated: "2026-11-29T20:45:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
