@@ -6,7 +6,11 @@
     <title>Sveltia CMS</title>
   </head>
   <body>
-    <script src="https://unpkg.com/@sveltia/cms@0.266.0/dist/sveltia-cms.js"></script>
+    <!-- Sveltia CMS v5, major-range pin. The docs recommend either the bare unpinned
+         URL or a major-range pin; pinning the major keeps a surprise 6.x off the admin
+         page while still taking 5.x fixes, which this project wants because the editor
+         components below are registered against the v5 API. -->
+    <script src="https://unpkg.com/@sveltia/cms@^5/dist/sveltia-cms.js"></script>
     <script>
       // Wiki-link editor components. Each renders [[slug]] / [[slug|label]] as an
       // inline chip in rich-text mode and opens a dialog on click. The slug is a
