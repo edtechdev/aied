@@ -78,5 +78,9 @@ cp -a "$B"/. dist/
 
 echo "Merged: $(find dist -name 'index.html' | wc -l) page(s)"
 
-node tooling/scripts/pagefind-index.mjs
-node generate-sw.mjs
+# SKIP_INDEX=1 for builds whose dist/ only feeds the edition exporter: the search index and
+# service worker are not read by it, and pagefind alone wants ~6 GB and 15 minutes.
+if [ "${SKIP_INDEX:-0}" != "1" ]; then
+  node tooling/scripts/pagefind-index.mjs
+  node generate-sw.mjs
+fi
