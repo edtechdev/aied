@@ -2,7 +2,7 @@
 connected_resources: [student-guide-to-ai]
 title: Metacognition
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -19,6 +19,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: drafting
     date: "2026-11-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 ---
 
@@ -44,6 +48,8 @@ Within [[self-regulated-learning|self-regulated learning]] frameworks, metacogni
 Metacognition is not the same construct as [[reflection|reflection]], and the two are often conflated. Monitoring is a judgment a learner makes about their own state, and it can happen with no record at all. Reflection is the deliberate, documented examination of a completed attempt, and what it produces is a text that can be reviewed or assessed. Keeping them apart matters most when AI is involved: a monitoring judgment is hard to hand over, while a reflection artifact can be produced by a model.
 
 How learners actually deploy metacognition around AI is shaped by more than the tool itself: [[cui-motivation-roles-metacognitive-genai-2026|Cui et al.]] find that student motivation and the interaction role they adopt shape their metacognitive [[student-engagement|engagement]] with [[generative-ai|GenAI]] — meaning whether AI use is metacognitively rich depends on the learner's stance as much as on the technology. [[miles-prompt-literacy-human-centered-genai-framework-2026|Miles, Haber-Curran and Arar (2026)]] add the [[student-ai-interaction|AI interaction]] itself as an object of that reflection: the closing step of their [[prompt-engineering|Prompt Literacy]] Cycle asks learners to examine what the process revealed about how prompts function and what assumptions shaped the response, and they make reflection and revision the phase in which authorship and critical judgment develop.
+
+Motivation separated how often the higher-order codes appeared, not how they connected: across 120 GenAI logs from 24 undergraduates, evaluation and elaboration were 25.2% of intrinsically motivated messages against 9.4% of extrinsically motivated ones, while the co-occurrence networks did not separate by motivation (ENA1 U = 1740.00, p = 0.26). Role did separate, and categorically — replacement-tool logs contained no evaluation or elaboration at all, collaborator logs put 82.4% of messages in monitoring, evaluation and elaboration. Counting evaluative messages and chaining monitoring to evaluation are different achievements ([[cui-motivation-roles-metacognitive-genai-2026|Cui et al., 2026]]).
 
 A more fundamental role for metacognition appears when the locus of coordination shifts from teacher to learner. [[dang-human-ai-collaboration-competency-2026|Dang, Hong, Doyle and Nguyen (2026)]] argue in their [[human-ai-collaboration|Human-AI Collaboration Competency (HACC)]] framework that the integrative work [[tpack|TPACK]] assigns to pedagogy passes, once the actor is the learner, to the learner's own metacognition — the competency that lets students direct the collaboration, [[trust-calibration|calibrate]] their reliance on [[generative-ai|AI]], and remain the authors of their learning. They treat metacognitive competency as the mechanism through which [[agency|learner agency]] is enacted, deliberately excluding agency as a separate component and reading it instead as the emergent quality of coordinating domain, AI, and metacognitive competency. Their [[network-analysis|Epistemic Network Analysis]] of interviews with 24 [[higher-ed|higher education]] educators found metacognitive talk rising with role level — senior educators connected it to domain, AI, and learning with AI — which the authors read as educators with broader curricular responsibility seeing students' persistent difficulties as regulatory rather than technical.
 

@@ -1,7 +1,7 @@
 ---
 title: Self-Determination Theory
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-24T07:20:00-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -13,6 +13,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: drafting
     date: "2026-11-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
 connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
@@ -50,11 +54,15 @@ At the collective level, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya
 
 **Dual pathways from learning climate to AI use.** [[dual-ai-learning-pathways-sdt-2026|Shen and Arunrugstichai (2026)]] integrate SDT with the Hook model of behavioral engagement to explain why GenAI use ranges from constructive support to compulsive dependence. In cross-sectional survey data from **508 university students** with different high-school backgrounds and current contexts (China and Thailand), retrospective reports of **high-school pressure vs. autonomy support** differentially predicted which of two pathways students followed into university — one toward constructive, autonomous GenAI use and another toward compulsive dependence — with results consistent across cross-contextual multi-group analyses. The model links SDT motivational processes to perceived quality of AI-supported learning, framing autonomy support as a lever that steers students toward productive rather than dependent AI use.
 
+Autonomy's lever is the meaning students attach to the tool, not the room to choose by itself. Among 333 design undergraduates, perceived autonomy predicted AI ethics (beta = .584), AI for social good (.558) and positive attitude to AI (.533) more strongly than anything else in the model. Its indirect path to [[self-regulated-learning|self-regulated learning]] (.287) ran larger than its direct path (.203), while [[critical-thinking|critical thinking]] fed the same perceptions far more weakly (.180 to .287). Autonomy support therefore reaches regulated AI study through what students believe the tool is worth, a representational route that need-satisfaction accounts leave unspecified ([[xia-autonomy-critical-thinking-srl-ai-2026|Xia et al., 2026]]).
+
 - **ChatGPT and SDT needs in language learning:** [[chatgpt-english-language-learning-malaysia|Annamalai et al. (2026)]] used an SDT lens with 25 Malaysian university students, finding that ChatGPT supports autonomy, relatedness, and competence in [[language-learning|English language learning]] — enhancing grammar, writing, and conversational tasks while letting [[teacher-role|educators]] focus on higher-order training.
 
 **SDT applied to instructors' own AI-mediated practice.** [[claassen-learning-analytics-genai-learning-design-2026|Claassen et al. (2026)]] used SDT as the interpretive lens on how instructors integrate [[learning-analytics|learning analytics]] and generative AI into [[learning-design|learning design]] — finding that supporting instructors' basic needs (autonomy, competence, relatedness) fosters the creative [[problem-solving|problem-solving]] their design work requires. In their ENA analysis, GenAI use was associated with designing for student self-determination (e.g., co-creating assessment [[rubrics|rubrics]] with students), extending SDT from learners to the educators who build need-supportive AI-mediated environments.
 
 For teachers themselves, AI collaboration cuts both ways: a three-wave study of 468 university teachers found it raised work engagement through psychological availability while lowering it through work alienation, and [[teacher-ai-competency|digital competency]] strengthened the first path and weakened the second ([[teacher-ai-collaboration-work-engagement-2026|Sun et al. (2026)]]).
+
+Across 31 studies of university English teachers, the contextual factors around a teacher sort unevenly by need rather than by amount of support. Student support accounts for 61 coded references to competence satisfaction, against 23 for institutional support and 15 for peers. Institutional shortcomings produce 68 competence-frustration references, against 51 from students and none from peers. The review reports no clear evidence that any factor satisfied autonomy, though institutional policy supplies the five autonomy-frustration references, so an empty satisfaction cell coexists with reported thwarting; satisfaction and frustration are coded separately, and the counts weight how much a study discusses a factor ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 A co-agency framework bounds SDT's reach in AI-mediated education: it changes the circumstances under which autonomy, competence, and relatedness arise but leaves [[equity-in-ai-education|equity]] of power, data ownership, and accountability unaddressed, which is why its authors set human epistemic accountability as a non-negotiable condition outside the theory ([[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]).
 

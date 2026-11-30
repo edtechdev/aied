@@ -1,7 +1,7 @@
 ---
 title: Teacher AI Competency
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -12,6 +12,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 audience: [faculty developers, learners, instructors]
 level: [k 12, higher ed]
@@ -68,6 +72,10 @@ A stronger version of that reframing holds that GenAI is a threshold concept rat
 **Two dimensions are commitments, not scores.** [[feng-ai-literacy-psychological-dimensions-2026|Feng and Carolus (2026)]] synthesize 58 school-education studies and place *contextual knowledge* and *continuous professional growth* among the six dimensions of teacher AI literacy, beside TPACK-based knowledge and skills, ethics, the psychological dimension and a generative-AI-specific one. Thirteen of the reviewed articles build their teacher conceptualisation on [[tpack|TPACK]]. Reading growth as a dimension rather than an outcome changes what a competency framework has to measure: a teacher's trajectory and school constraints become part of the competence, not conditions around it.
 
 **Competence-building does not answer the depletion path.** In the same survey of 436 university design teachers, [[ding-genai-colleague-teacher-depletion-2026|Ding et al. (2026)]] found generative AI use raised both teaching [[self-efficacy|self-efficacy]] (β = 0.322) and AI anxiety (β = 0.268) at once, and the anxiety predicted less innovative teaching and more work withdrawal (β = −0.152 and β = 0.264). A professional-development program that only builds skill leaves the second path untouched — the moderators were organizational support and psychological contract breach, not competence.
+
+Practice level tracks what a teacher can afford to show. Across 31 studies of university English teachers, 41 coded references describe teacher-centered integration against 27 for student-centered practice and 16 for resistance, and the review reads the teacher-centered level as the one that requires neither advanced AI competence nor [[educational-policy-ai|institutional approval]] — the safe option for a teacher whose competence is being questioned. Resistance is the fuller withdrawal and attaches to competence frustration specifically, with teachers describing the tool as a threat to professional competence and to the purpose of teaching writing. The counts are references, not teachers ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
+
+Mastery reports do not discriminate practice. Across three interviews over two years, 87% of the 74 [[k-12|K-12]] teachers described growing mastery and 70% goal achievement, yet practice split — 39 still used AI only to substitute for routine tasks, 35 reached student-centered use — and 82% separately described AI output overriding their professional judgment. A faculty can therefore score high on competence while the tool has taken judgment out of the work. The accounts of the 35 who changed describe room to adapt the tool to their own approach; the accounts of those who did not describe mandates and restricted choice ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
 
 Frameworks specify what a teacher should know and stay silent about the conditions under which that knowledge is exercised. [[ji-judgement-space-dialogic-inquiry-2027|Ji and Mercer (2026)]] read UNESCO's teacher framework, the OECD teaching compass, DigCompEdu and the BEME review as one genre of list, and note that the OECD's insistence that AI must not replace human judgment arrives without an account of what would make the claim true. Competency models that add another dimension therefore miss the gap the paper names.
 

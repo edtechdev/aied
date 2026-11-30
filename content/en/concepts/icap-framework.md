@@ -1,7 +1,7 @@
 ---
 title: ICAP Framework
 created: "2026-08-14T04:33:38-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
@@ -60,6 +60,8 @@ ICAP underlies critiques of shallow "engagement" metrics: interacting with a das
 Although ICAP describes a hierarchy, the most consequential shift for learning is the jump from *Active* to *Constructive* modes (Chi & Boucher, 2023). Active engagement (applying knowledge to similar-but-non-identical scenarios) prepares learners, but it is Constructive engagement — generating explanations, summaries, or new artifacts — that equips them to create new knowledge. This is the crux for AI in education: a tool that keeps learners in the Active mode (e.g., clicking through adaptive practice) may look productive but never pushes them into the constructive generation that yields durable understanding. Collaborative and literacy-focused interventions that deliberately scaffold the Active→Constructive leap tend to show the strongest gains.([[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]])
 
 The "strongest gains" part of that claim is an inference from the framework rather than a comparison the review ran. The nine-study review behind it (2015–2023) counts how many interventions *included* each mode (9 passive, 5 active, 7 constructive, 8 interactive), reports no effect size by mode, and notes that no included study relied on a single mode, so nothing in it isolates the Active→Constructive leap ([[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]). The ordering is Chi's; what the review adds is that practitioners combine modes rather than choose one.
+
+A 24-week study of 347 IELTS candidates on a GenAI writing platform coded 2,077 feedback-revision episodes and found a threshold where the hierarchy predicts a gradient. Passive was the modal mode at 48.68% and Interactive the rarest at 4.62%, yet profiles containing learner-generated construction grew 0.107 band points per week against 0.02 for the passive-dominant reference, while High Interactive (0.152) and Active-Constructive (0.131) were statistically indistinguishable (Δ = 0.021, Holm-adjusted p = .85). Above Constructive the mode stopped predicting growth: what separated the profiles was who produced the new argument ([[zhang-genai-feedback-l2-writing-icap-2027|Zhang et al., 2027]]).
 
 ### ICAP as an adaptive-scaffolding signal in ITS
 

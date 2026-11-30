@@ -1,7 +1,7 @@
 ---
 title: Framing AI Use for Students
 created: "2026-08-19T08:05:00-04:00"
-updated: "2026-11-18T16:50:00-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -83,6 +83,7 @@ The frame also prices the credential downstream: with ~1,750 US hiring professio
 - **Use honest, targeted messages** (e.g., inoculation and fallibility warnings) that build calibrated caution rather than blanket trust or distrust.
 - **Sequence the tool to the phase of learning.** The 30-expert consensus report's central practical claim is an order: acquire ideas first without GenAI, then use it to strengthen and consolidate what has been learned, then prioritize one's own thinking when applying those ideas in new contexts ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Its advice for students is blunter: short-term performance gains short-cut the learning needed for long-term success.
 - **Sell the purpose.** Connect AI use to durable learning and learner [[agency|agency]], and pair messages with the support that converts intent into take-up.
+- **Make the order itself the frame.** Putting authorization at Step 1 of a 16-step guide frames AI use as something a student asks permission for before starting rather than a [[ai-use-disclosure|disclosure]] made at submission, and pairing every opportunity with its risk inside one six-section document keeps either list from becoming the message. The sequence was revised from learner confusion rather than authored once: minute papers reporting uncertainty about how much output checking was required produced the verification and ethical-consideration steps, and 22 conference attendees asking for something fast to consult mid-task produced an infographic condensing steps 1–8 and 9–16 ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
 
 ## Common Misconceptions
 

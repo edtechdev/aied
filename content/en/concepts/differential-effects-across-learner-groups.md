@@ -1,7 +1,7 @@
 ---
 title: Differential Effects Across Learner Groups
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-11-25T09:35:00-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -41,6 +41,8 @@ It is deliberately not a duplicate of its neighbours. [[equity-in-ai-education|E
 **Subgroup analyses are usually too small to answer the question.** The [[ai-tutoring-micro-rct-gcse-science-2026|GCSE science micro-RCT]] is unusually explicit: its treatment-by-status interaction was 0.57 marks (95% CI −2.25 to 3.39), with stratified estimates of g = 0.28 (95% CI −0.04 to 0.59) for one group and g = 0.35 (95% CI 0.18 to 0.52) for the other. A subgroup interval that overlaps zero is a question for a local pilot, not a basis for a class-wide rule.
 
 **An average can improve while the distribution splits.** [[li-visual-ai-equity-tension-2026|Li et al. (2026)]] found a structured visual AI tutor rated higher on usability and perceived effectiveness than a text chatbot, yet the same data showed lower ratings from learners with uncomfortable prior chatbot experience and from those working on a tablet or phone rather than a laptop.
+
+The size of a learner-group gap depends on which engagement dimension was measured. Three latent personality profiles drawn from 412 students ordered identically on cognitive, behavioral and affective [[student-engagement|engagement]], yet the distance between the extremes was widest on behavior (−1.32 to 0.39 standardized means, omnibus χ² = 211.70) and narrowest on cognition (−0.91 to 0.29, χ² = 75.99). A subgroup contrast therefore looks large or moderate depending on the instrument chosen, which makes gap sizes incomparable across studies that operationalized engagement differently, and makes the dimension part of the claim rather than a detail of the analysis ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
 
 
 **Demographic attributes are usually simulated.** Real learner demographics are rarely attached to model inputs, so audits supply personas instead. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto and Hovy (2026)]] ran six instruction-tuned models across three educational tasks under model-default, explicit-persona, and implicit-history conditions — 192,480 inference calls — and found that both explicit personas and *implicit* conversation histories move model behavior. Their distinction is worth keeping: awareness of learner differences can be desirable (adjusting feedback for a learner's first language), while the same sensitivity is a harm when it shifts the judgment of identical work.
@@ -99,6 +101,7 @@ This strand is small in article count and strong in mechanism, because the evide
 - **Geography can be the binding constraint.** [[arc-hubs-k12-ai-robotics-rural-2026|ARC's account]] of [[k-12]] robotics and AI education reports that rural FIRST LEGO League participation fell in the 2020 remote season and never recovered while urban participation gradually did, and identifies sustained local technical mentorship — not kits or [[curriculum-design|curriculum]] — as the constraint that is distributed geographically.
 - **Adult learners are a separate design case,** covered by [[adult-learning|Adult Learning]] and the andragogy literature rather than by K-12 studies.
 - **Access still gates everything else:** see [[digital-divide|Digital Divide]] and the finding that [[access-not-enough-ai-tutoring-2026|access to AI tutoring is not enough]] without [[pedagogy|pedagogical]] integration.
+- Educational level is a differential axis this map does not yet carry. University samples in GenAI writing research generally report gains, while a two-month trial with 100 Secondary One students in Hong Kong finds a stage-aligned chatbot level with, and on the first essay behind, a process-instruction control that used worked examples and group work in its place (15.93 against 16.23, and 13.87 against 16.61). The authors read the contrast as maturity in [[self-regulated-learning|self-regulated learning]] and in tool use, which makes level a hypothesis about regulatory capacity that is testable per learner rather than a demographic category that predicts one student's result ([[lau-genai-secondary-writing-cognitive-processes-2026|Lau et al., 2026]]).
 
 ## Disciplinary background
 

@@ -1,7 +1,7 @@
 ---
 title: Teaching
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -27,6 +27,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 
 confidence: high
@@ -115,6 +119,8 @@ These roles connect teacher work to [[distributed-cognition|distributed cognitio
 - **AI-supported decisions cluster where behavioral data is available.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] reviewed 27 empirical studies (2016–2025) and identified eight lecturer decision types, finding AI support concentrated on instructional, [[feedback|feedback]] and [[assessment|assessment]] decisions while curriculum, learning-environment, emotional, ethical and administrative decisions were rarely supported. [[learning-analytics|Learning analytics]] Dashboards were the most common system, processing text and log data into behavioral indicators of performance and engagement; [[multimodal|multimodal]] and interaction-based data, agentic systems and cognitive, metacognitive, [[motivation|motivational]] and affective outcomes were all comparatively rare in the reviewed studies. The practical reading for instructors is that the decision space an AI tool opens is bounded by the data it displays, so tool selection is also a choice about which teaching decisions are being resourced.
 
 Replacement is rejected by every group asked, and what is seen as delegable is narrow. Across 20 participants drawn from educators, students, and educational developers, technology was framed as assistance rather than substitution: the only part of the role participants would hand over is information transmission, while judgment, diagnosis, and accountability were described as expanding rather than shrinking ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). The strain in that account is internal to it: the same participants described the role as growing and as harder to bound, which fits neither the replacement story nor a simple augmentation story.
+
+Two years of tracking 74 [[k-12|K-12]] teachers in one AI-focused professional learning community bounds how far the role shift runs: 67 had not integrated AI at the first interview, and by the third 39 still used it only to automate routine tasks against 35 working at high quality. What eroded was judgment and the relationship around it. 82% said AI output overrode or questioned their professional judgment, and 82% described students asking the AI first and the teacher becoming backup — a demotion reported by volunteers in an AI-focused community rather than by a resisting sample ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
 
 ## How instructors should adapt their teaching practices to AI
 

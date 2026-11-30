@@ -1,7 +1,7 @@
 ---
 title: Student-AI Interaction
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-11-27T09:45:00-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -13,6 +13,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: revision
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 technology: [generative-ai, intelligent-tutoring, learning-analytics, llm, prompt-engineering]
 audience: [learners]
@@ -57,6 +61,8 @@ Coding 50 sampled exchanges gives a three-way typology of the same behavior: [[t
 A complementary strand links the *form* of interaction to learning. Shallow or habitually narrow prompts (asking AI to produce the answer rather than to explain, probe, or evaluate) are associated with reduced learning and increased over-reliance, whereas reflective, verification-oriented interaction supports [[metacognition|metacognition]] and durable understanding. This connects student-AI interaction directly to [[intelligent-tutoring|intelligent tutoring]] design: systems can be built to invite a wider, more productive range of inquiry and to scaffold question-asking rather than merely answering. Interaction need not run through answer-seeking prompts at all — when AI critiques students' own work, the exchange becomes a reflective, verification-oriented dialogue. In [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer, Cash & Connell Pensky (2025)]], learners' responses to [[llm|LLM]] essay [[feedback|feedback]] showed reflection in 92.7%, acceptance in 93.6%, and active rebuttal of LLM claims in 87.8% of cases (inter-rater κs = 0.81–0.89), and their response-to-[[ai-feedback-quality|feedback quality]] improved across iterations as a learnable skill. The reflective side of interaction need not run through direct prompting — in [[breideband-community-builder-cobi-2026|CoBi]], students engaged with classroom-level AI [[visualization|visualizations]] of their own [[collaborative-learning|collaborative]] speech and deliberated over when the AI's classifications seemed off. That turned apparent misclassifications into opportunities for calibrating their understanding of the AI's capabilities and limits ([[trust-calibration|trust calibration]]) rather than purely accepting its output. The link between interaction form and learning has a limit, though: [[page-cognitive-partnership-cycle-human-ai-2026|Page (2026)]] separates *conversational iteration* from *cognitive iteration* on the ground that a learner can refine an output across many turns while the mental model behind it stays unchanged. The evidence of learning is therefore a change in the learner's cognitive position rather than the length or fluency of the exchange — turn count is not a proxy for engagement depth.
 
 The interaction, not the tool, fixes the pathway: in a field experiment with nearly 1,000 high-school mathematics students, unrestricted GPT-4 raised practice scores 48% but cut unassisted exam scores 17%, while the same model restricted to teacher-designed hints raised practice 127% and largely erased the deficit ([[naim-bypass-offload-scaffold-llm-learning-2026|Lee, 2026]]).
+
+What the student takes the tool to be sorts the exchange more sharply than their motivation does. Across 120 logs from 24 Chinese undergraduates, replacement-tool logs contained no evaluation or elaboration at all (0.0% of each) and gave 46.9% of messages to planning, while collaborator logs put 82.4% of messages in monitoring, evaluation and elaboration and were the only group to show a complete six-step chain. Role also tracked motivation closely (Cramér's V = 0.58), so a dialogue's metacognitive profile marks what the student made of the tool in that conversation, not a stable learner trait ([[cui-motivation-roles-metacognitive-genai-2026|Cui et al., 2026]]).
 
 A controlled coding task puts outcome numbers on those interaction types. [[shen-ai-skill-formation-2026|Shen and Tamkin (2026)]] randomized 52 working developers to learn an unfamiliar Python library with or without a GPT-4o assistant and coded every query against screen recordings. Six patterns emerged, and the three that kept the learner doing cognitive work scored far above the three that transferred it: conceptual inquiry only (65%), hybrid code-explanation (68%), and generation-then-comprehension (86%), against AI delegation (39%), progressive reliance (35%), and iterative AI debugging (24%). Delegation was the fastest pattern at 19.5 minutes; debugging through the assistant was both slower (31 minutes) and worst. The ordering says the decisive move is whether the exchange develops the learner's model or replaces it.
 

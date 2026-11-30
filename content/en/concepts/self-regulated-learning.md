@@ -2,7 +2,7 @@
 connected_resources: [process-feedback]
 title: Self-Regulated Learning
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, llm, personalized-learning]
@@ -166,6 +166,8 @@ A cluster of Learning Letters studies (2026) converges on a central tension: [[g
 The collective lesson: **SRL is the core mechanism distinguishing critical from uncritical AI use.** Whether GenAI functions as a scaffold, shortcut, or partner depends on learners' regulatory capacity and on whether tools are designed to preserve (rather than remove) the regulatory demands that build expertise.
 
 Which support is in play decides which mediator carries the association: among 3,003 Chinese pre-service teachers, perceived AI tool support ran to innovative competence mainly through AI [[self-efficacy|self-efficacy]] (60.88% of that path's total effect), while perceived school-based intelligent environment support ran mainly through self-regulated learning (29.64% versus 18.60%) ([[preservice-teachers-ai-support-innovative-competence-2026|Liu et al. (2026)]]).
+
+The prerequisite matters as much as the support. Among 333 design undergraduates, perceived autonomy reached self-regulated learning with AI mainly through what students thought the tool was for: [[ethics|AI ethics]] (beta = .143) and AI for social good (beta = .257) mediated it, and autonomy's indirect effect (.287) exceeded its direct effect (.203). [[critical-thinking|Critical thinking]] needed no such mediator, its direct path (.324) carrying most of its total. A general positive attitude to AI added nothing unique (beta = .112, p = .157) despite correlating .649 with self-regulated learning, so the perceptions that carry regulation name the tool's ends and the student's own conduct rather than enthusiasm for it ([[xia-autonomy-critical-thinking-srl-ai-2026|Xia et al., 2026]]).
 
 Students reported more procrastination (β = 0.525) alongside perceived performance gains, which separates delaying study work because AI is available from delaying it with AI's help — a distinction a single self-regulation score cannot carry ([[gouroubera-genai-benin-2026|Gouroubera et al., 2026]]).
 

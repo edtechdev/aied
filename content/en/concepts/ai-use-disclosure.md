@@ -1,7 +1,7 @@
 ---
 title: AI Use and Disclosure Statements
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-11-16T05:33:47-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 foundations: [academic-integrity]
 technology: [generative-ai]
@@ -57,6 +57,8 @@ A recurring institutional error is to treat declarations as a way to catch prohi
 The scale is documented: across 7,462 applications to a US public policy master's program, a signed no-AI attestation did not prevent 56.1% of 2025 applicants from submitting one essay a commercial detector classified as primarily AI-written, and each flagged essay associated with 1.5 to 2.6 percentage points lower admission probability ([[ai-written-admissions-essays-penalized-2026|Isley, Gaebler and Goel (2026)]]).
 
 The modeling work of [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mohamed and Temimi (2026)]] supplies the condition under which disclosure works, expressed as a design threshold rather than a hope: disclosed use beats hidden use only when the [[academic-integrity|cost of honesty]] stays below the deterrent it buys. Because that bound rises with detection credibility, detection and disclosure safety reinforce each other — but only if the false-positive risk of being flagged falls on honest and dishonest responses alike, in which case honesty keeps its comparative protection. Their design implication is direct: treat a declared AI use as context rather than a confession, which keeps the cost of honesty low precisely in the settings where monitoring is strongest, and read disclosure as a demonstration of [[evaluative-judgment|evaluative judgment]] rather than an admission. Permission and disclosure are separate levers — permission changes the formal boundary of acceptable use, disclosure changes visibility — and success at one says nothing about the other.
+
+Order is a third lever the two-lever account leaves out. The student guide Khan and colleagues refined across several teaching trimesters puts authorization first: Step 1 is “Consult with Instructors”, and generative AI is permitted only where an instructor has explicitly approved it, so a declaration made later records an approved plan rather than confessing an unapproved one. Asking before use lowers the cost of honesty while the student can still choose, which is the ex ante form of the threshold that makes disclosure worth more than concealment, and it forecloses the sequence in which a student works with AI, then reads the policy, then decides whether to disclose ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
 
 [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]] offers a suggestive test of the disclosure effect itself. The same course ran a blinded study (AlGhamdi 2024) and a transparent one, and only the transparent cohort explicitly bounded AI's role and questioned evaluative authority. Because the cohorts and years differ, the author calls the contrast suggestive rather than causal, but argues that disclosure operated as an instructional prompt rather than a disclaimer — transforming feedback from a taken-for-granted act into an object of reflection, with no sign of disengagement or resistance.
 

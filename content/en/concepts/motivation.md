@@ -1,7 +1,7 @@
 ---
 title: Motivation
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-28T16:25:00-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -54,6 +54,8 @@ Institutional generative-[[educational-policy-ai|AI policy]] is itself a stresso
 A dialogue format can raise motivation without improving overall evaluation: in 222 first-year high-school students, teacher–teacher dialogue raised ARCS motivation more than teacher–student format for learners high in concrete experience (b = 0.162, p < .001) yet scored significantly lower on overall evaluation (b = -0.126, p = .005) ([[tts-dialogue-lessons-learner-characteristics-2026|Watanabe et al. (2026)]]).
 
 Motivation shapes how students frame the tool, and the framing carries the [[metacognition|metacognitive]] payoff: [[cui-motivation-roles-metacognitive-genai-2026|Cui et al. (2026)]] found the collaborator role — 7.5% of logs — was the only one producing a complete metacognitive chain, while extrinsically motivated students used GenAI as a replacement tool in 64.6% of logs and produced no higher-order connections.
+
+The two predictors are not interchangeable. Motivational orientation separated the share of higher-order [[metacognition|metacognitive]] codes — evaluation and elaboration at 25.2% of intrinsic messages against 9.4% of extrinsic ones — but the co-occurrence networks did not differ on either axis (ENA1 U = 1740.00, p = 0.26; ENA2 U = 1272.00, p = 0.08). The categorical gap belonged to role: replacement-tool logs contained no evaluation or elaboration at all, collaborator logs 82.4% monitoring, evaluation and elaboration. Motivation predicts how much of a dialogue is evaluative, not whether evaluation follows monitoring ([[cui-motivation-roles-metacognitive-genai-2026|Cui et al., 2026]]).
 
 **Motivation gains are construct-specific, not general.** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] found that a nine-week GenAI-supported [[writing-education|writing]] program for 301 Grade 5 and 6 learners raised their ideal L2 writing self and academic buoyancy — the aspirational and the resilience components of motivation — while leaving growth mindset unchanged; the only growth-mindset gain appeared in the control group and did not survive correction for multiple comparisons. Students attributed the shift to seeing fluent text built from vocabulary they already knew, which made successful writing feel attainable. So motivation is not a single dial that AI turns up: what improved was the belief that one *can* write well, not the belief that ability grows with effort. The same construct-specificity appears when GenAI is itself the relevance intervention. [[genai-math-relevance-intervention-2026|Guo, Fryer and Shum (2026)]] had **218 high-school students** spend one hour in semi-structured dialogue with a [[conversational-ai|chatbot]] aimed at personal relevance to [[math-education|math]]; the collective, class-level version raised relevance as identification (F = 4.35, p = .014, η² = 0.04; against the control, F = 11.11, p = .001, η² = 0.073 — a medium effect) and, in the SEM, predicted relevance to a specific lesson one week later (β = 0.18, p < .01), while interest in the math class did not move (F = 0.29, p = .75, η² = 0.003). The authors attribute the decoupling to dose: a single one-hour session is too brief for relevance gains to consolidate into interest in the class.
 

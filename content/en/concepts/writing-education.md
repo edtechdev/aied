@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: Writing
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-26T10:35:00-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -17,6 +17,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: revision
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [automated-essay-scoring, ai-feedback-quality, academic-integrity, cognitive-offloading, ai-literacy, language-learning, higher-ed, metacognition, llm, generative-ai, formative-assessment, peer-assessment, self-regulated-learning, student-experience, feedback-literacy, feedback, discipline-specific-aied, english-education, assessment, agency, reflection]
 connected_articles: [powell-chatbot-enhanced-oer-composition-2026, gunay-ozden-process-genre-ai-writing-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, llm-comparative-judgment-writing-screening-2026, layer-sensitive-cognitive-offloading-writing-2026, coach-not-crutch-ai-writing, llms-do-not-grade-essays-like-humans-2026, pairr-ai-peer-review-2025, posthumanist-ai-literacy-2025, choi-anchor-aes-prompting-2025, aiawe-automated-writing-evaluation, agency-gap-ai-writing, ai-writing-support-stage-ownership-2026, genai-teacher-feedback-comparison, student-rationalization-ai-writing, care-full-feedback-genai, self-referential-l2-writing-llm-assessment, becerra-aicofe-feedback-2026, repeated-ai-writing-feedback-semester, ai-feedback-critical-thinking-writing-2026, marked-pedagogies-linguistic-bias-writing-feedback, bassett-ai-detectors-education-2026, academic-erasure-complexity-ai-writing-2026, lu-ai-multimodal-writing-critical-thinking-2026, student-genai-use-views-writing, genai-writing-program-primary-l2-motivation-engagement, automated-scoring-marketing-posts-agreement-2026, empowerment-ai-assisted-deep-revision-efl-writing-2026, llm-feedback-focus-adaptivity-student-writing-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, genai-writing-performance-meta-analysis-2026, customizing-ai-writing-pedagogy-systematic-review-2026, human-ai-collaboration-academic-writing-2026, zhao-ji-appraisal-human-ai-revisions-2026, engage-to-unlock-productive-friction-genai-2026, genai-srl-l2-writing-scale-2026, ai-peer-feedback-l2-writing-engagement-2026, when-students-prefer-ai-scoring-feedback-2026, biology-undergraduates-ai-enabled-feedback-scientific-writing-2026, tie-responsible-genai-use-academic-writing-review-2026, porcaro-ai-grading-benchmark-2026, porcaro-ai-grader-reliability-2026, jelson-students-chatgpt-essay-writing-2026, al-nafjan-genai-eap-writing-engagement-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, alam-process-oriented-collaborative-essays-2026, webb-davies-voice-first-written-assessment-2026, black-box-assessment-winstone-2026, dumin-ai-research-projects-first-year-writing-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, lewin-appreciation-struggle-academic-writing-2026]
@@ -69,6 +73,7 @@ Agreement is a property of the texts, not the scorer: [[automated-scoring-market
 - **Compliance can mask absent inquiry (academic erasure).** From 49 educator accounts, [[academic-erasure-complexity-ai-writing-2026|Nwagboso & Atuba (2026)]] name *academic erasure* — fluency that satisfies every surface criterion while bypassing the epistemic labor of argument — and trace its driver to assessment culture, where rubrics rewarding polish make AI use the rational response rather than misconduct.
 - [[corbin-essay-time-genai-2026|Corbin et al. (2026)]] trace the driver further back: the assessed essay had already become a research report — thesis, evidence, restated conclusion — abandoning the essayistic attempt whose value lay in the thinking writing produced.
 - **The largest randomized test of structured ChatGPT writing support is in EFL.** [[wardat-chatgpt-efl-writing-rct-2026|Wardat and Akour (2026)]] randomized 300 Jordanian undergraduates across four universities and measured a 9.964-mark adjusted advantage over conventional instruction (partial η2 = 0.545), with no delayed post-test.
+- That advantage depends on what the comparison condition received. A two-month quasi-experiment with 100 [[secondary-education|Secondary One]] students in Hong Kong assigned intact classes to process-based instruction with a purpose-built chatbot (n = 34), the same instruction with additional worked examples and more group work instead (n = 33), or the school's usual product-based lessons (n = 33). Both process arms beat product instruction on the second essay (15.93 and 16.23 against 11.94, F = 18.58, partial η² = 0.29), but the chatbot arm never beat the enriched one: 13.87 against 16.61 on the first essay (partial η² = 0.15), level on the second. The narrow claim is that a stage-aligned chatbot did not outperform more examples and more peer talk ([[lau-genai-secondary-writing-cognitive-processes-2026|Lau et al., 2026]]).
 
 ### Writing as thinking
 

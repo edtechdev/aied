@@ -2,7 +2,7 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: Feedback
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-22T14:15:40-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
@@ -121,6 +121,8 @@ The "assessment for learning" paradigm reframes feedback as an overarching philo
 ### The provision-uptake pairing
 
 The core feedback insight is that **feedback quality and feedback literacy are two sides of one system**: high-quality feedback is inert without a literate recipient, and a literate student gains little from poor feedback. [[ai-feedback-quality|AI feedback quality]] covers the provision side (is the feedback accurate, timely, actionable?), while [[feedback-literacy|feedback literacy]] covers the uptake side (can the student judge and act on it?). The feedback loop is what connects them — the mechanism by which quality feedback, received by a literate learner, closes the gap. Designing effective AI feedback therefore means designing both the system and the student.
+
+Enactment, not provision, is where a well-formed feedback system loses most of its yield. Every draft in a 24-week study of 347 IELTS candidates received the same argument-level feedback package and every learner held unlimited access to a chatbot, yet only 1,066 of 2,077 initial drafts were revised at all and 48.68% of coded episodes were passive. The revisions that did occur almost always helped the text in front of the learner — 85.4% raised the draft's score, by +0.60 bands on average — while growth on new prompts still separated the profiles, 0.107 against 0.02 band points per week ([[zhang-genai-feedback-l2-writing-icap-2027|Zhang et al., 2027]]).
 
 [[corbin-recognition-feedback-2026|Corbin, Tai and Flenady (2026)]] place mutual recognition beneath that pairing: each party must grant the other standing before quality or literacy can operate, so the same comment guides one student and vanishes for another.
 

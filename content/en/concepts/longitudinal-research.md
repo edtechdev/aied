@@ -1,7 +1,7 @@
 ---
 title: Longitudinal Research
 created: "2026-11-12T14:28:00-05:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -11,6 +11,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [research-methods-aied, quantitative-research, qualitative-research, mixed-methods-research, rct, design-based-research, learning-analytics, self-report-measures, limitations-in-aied-research, interpreting-and-applying-aied-research, developmental-psychology, self-regulated-learning, student-engagement]
@@ -68,6 +72,7 @@ The practical reading is that a trait measured once would have hidden the declin
 - **Growth-curve model.** Three or more waves modeling intercept and slope. Establishes shape and rate of change, and covariation between processes.
 - **Longitudinal quasi-experiment.** Conditions compared across repeated measures, as in Melanou and colleagues' nine-week study of 87 students in three AI conditions, where knowledge rose in all groups (F(1, 50) = 29.8) and prior achievement moderated the benefit. Establishes whether a condition changes a trajectory; still not random assignment.
 - **Experience sampling and log panels.** Frequent in-situ measures or trace data. Establishes fine-grained dynamics; weak on constructs needing reflection.
+- **Repeated interview panel, stratified by measured change.** Three semi-structured interviews with the same 74 [[k-12|K-12]] teachers across two years, at 93% retention, with integration quality classified at each round, sent the 104 interviews from teachers whose practice level changed to the needs-satisfaction analysis and the 44 from teachers whose level did not to needs-frustration. Need talk is indexed to a change in measured practice rather than treated as a stable attitude, though the comparison is between two sets of interviews, not a test of what caused what. Self-report classifies the sample rather than serving as the outcome, which is what makes a two-year, school-level panel feasible at this size ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
 
 ## Threats that bite in AI studies
 
