@@ -1,7 +1,7 @@
 ---
 title: "Perspectives of mathematics and science teachers on artificial intelligence through an extended Technology Acceptance Model"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-11-30T09:15:00-05:00"
+updated: "2026-11-30T09:39:18-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/ornek-math-science-teachers-ai-tam-bahrain-2026.md']
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Örnek and colleagues surveyed 258 in-service [[math-education|mathematics]] and science teachers in Bahraini public schools to test an extended [[technology-acceptance-model|Technology Acceptance Model]] in which [[self-efficacy]] and [[anxiety-and-stress|stress and anxiety]] sit upstream of expected benefits, ease of use, attitudes, and behavioral intention. A 48-item Likert questionnaire was analyzed with exploratory and confirmatory factor analysis and partial least squares structural equation modeling. Every measure is a [[self-report-measures|self-report]] response collected once, during the 2024–2025 academic year, so the path coefficients describe stated intentions inside one national system rather than observed classroom use. The model explained 77.2% of the variance in behavioral intention, with attitudes the strongest direct predictor (β = 0.769, p < .001) and self-efficacy the strongest influence on ease of use (β = 0.726, p < .001, f² = 0.902). Stress and anxiety showed no detectable association with either expected benefits (β = 0.007) or ease of use (β = 0.004), and intention did not differ by gender (p = .976) or teaching experience (p = .606).
+> **Synthesis:** Örnek and colleagues surveyed 258 in-service [[math-education|mathematics]] and science teachers in Bahraini public schools to test an extended [[technology-acceptance-model|Technology Acceptance Model]] in which [[self-efficacy]] and [[anxiety-and-stress|stress and anxiety]] sit upstream of expected benefits, ease of use, attitudes, and behavioral intention. A 48-item Likert questionnaire was analyzed with exploratory and confirmatory factor analysis and partial least squares structural equation modeling. Every measure is a [[self-report-measures|self-report]] response collected once, during the 2024–2025 academic year, so the path coefficients describe stated intentions inside one national system rather than observed classroom use. The model explained just over three quarters of the variance in behavioral intention, with attitudes the strongest direct predictor and self-efficacy the strongest influence on ease of use. Stress and anxiety showed no detectable association with either expected benefits or ease of use, and intention did not differ by gender or teaching experience.
 
 ## Key Findings
 1. **Attitudes were the strongest proximal predictor of intention.** The attitude-to-intention path was the largest in the model at 0.769, and the model explained 77.2% of the variance in behavioral intention.

@@ -1,7 +1,7 @@
 ---
 title: "Integrating TPACK and TAM to explain pre-service teachers’ acceptance of generative AI"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-11-30T09:15:00-05:00"
+updated: "2026-11-30T09:39:18-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/guo-tpack-tam-preservice-teachers-genai-2026.md']
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Guo and colleagues surveyed 469 pre-service teachers at six universities in G Province, China, to test whether [[tpack|TPACK]] and technological knowledge explain acceptance of [[generative-ai|generative AI]] within the [[technology-acceptance-model|Technology Acceptance Model]]. The 23-item questionnaire was administered once, in late September and early October 2023, and analyzed with structural equation modeling; six of the nine hypothesized paths were supported. Technological knowledge and TPACK both raised perceived ease of use (β = 0.31 and β = 0.44, both p < .001), and technological knowledge raised perceived usefulness (β = 0.43, p < .001), but TPACK's conditional path to usefulness was negative (β = -0.26, p < 0.05) despite a positive bivariate correlation (r = 0.34). Usefulness, not ease of use, carried attitude (β = 0.60 against β = 0.03), attitude carried intention (β = 0.38), and prior experience predicted intention (β = 0.17, p < 0.001) while gender and subject background did not. Every construct is a [[self-report-measures|self-report]] measure taken at one point in time, so the coefficients describe stated acceptance rather than observed use of generative AI in a classroom.
+> **Synthesis:** Guo and colleagues surveyed 469 pre-service teachers at six universities in G Province, China, to test whether [[tpack|TPACK]] and technological knowledge explain acceptance of [[generative-ai|generative AI]] within the [[technology-acceptance-model|Technology Acceptance Model]]. The 23-item questionnaire was administered once, in late September and early October 2023, and analyzed with structural equation modeling; six of the nine hypothesized paths were supported. Technological knowledge and TPACK both raised perceived ease of use, and technological knowledge raised perceived usefulness, but TPACK's conditional path to usefulness ran negative even though the two correlate positively on their own. Usefulness, not ease of use, carried attitude; attitude carried intention; and prior experience predicted intention while gender and subject background did not. Every construct is a [[self-report-measures|self-report]] measure taken at one point in time, so the coefficients describe stated acceptance rather than observed use of generative AI in a classroom.
 
 ## Key Findings
 1. **TPACK and technological knowledge both raised perceived ease of use.** Their standardized paths were 0.44 and 0.31, and the two constructs correlated at 0.76.
