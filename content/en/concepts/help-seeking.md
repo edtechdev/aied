@@ -1,7 +1,7 @@
 ---
 title: Help-Seeking
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-11-30T09:35:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -72,6 +72,8 @@ Scaffolding can also be delivered inside the task rather than before it. [[helpc
 
 A third lever on the cost of asking is *where* the help comes from. [[course-specific-rag-help-seeking-higher-ed-2026|Gray and Hobbs (2026)]] built Beacon, a course-specific [[rag|retrieval-augmented]] assistant grounded in one programming module's approved materials, and evaluated it with 15 computing students and four academics. 89% of participants rated its answers highly aligned with course materials and 66.7% said it supported rather than replaced their learning, though only around half to 60% reported gains in understanding or confidence. The motivation is a documented barrier: 62.5% of those students said they sometimes avoided asking for help when they needed it and 75% reported [[anxiety-and-stress|anxiety]] when a topic did not make sense, so a private, module-grounded channel is offered as a first rung before approaching a lecturer. The academics interviewed kept the counter-argument alive — they valued that Beacon withheld full solutions and worried that unrestricted tools let students skip a development stage — which is why the design earns its place by refusing to complete the work.
 
+
+Resource cost is a newer version of the same lever. A design framework for AI-assisted programming puts token, energy and water estimates on each request, on the argument that visible cost should inform how much help a student seeks rather than discourage asking ([[shahid-scout-token-energy-water-awareness-2026|Shahid and Imteaj (2026)]]); its prototype has not been evaluated with learners.
 ### Calibrating trust through transparency
 
 A classroom experiment with 252 students found that **warning students about AI fallibility increased help-seeking** in a math tutoring system. Transparency about potential system errors improved learners' engagement with the system — connecting help-seeking to [[trust-calibration|trust calibration]] and [[hallucination-risk|hallucination risk]].([[ai-fallibility-warning-help-seeking|Nagashima et al., 2026]])

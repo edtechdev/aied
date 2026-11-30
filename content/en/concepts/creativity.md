@@ -1,7 +1,7 @@
 ---
 title: Creativity
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-30T08:20:44-05:00"
+updated: "2026-11-30T09:35:00-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -31,7 +31,8 @@ Creativity spans the divergent-thinking end of the cognitive spectrum — genera
 ## Creativity and generative AI
 
 - **Amplification:** AI can act as a divergent-thinking partner — brainstorming alternatives, generating counterarguments, and offering perspectives the learner might not consider. Role-specialized [[agentic-ai|multi-agent]] configurations can restore ideational diversity.
-- **Modality matches the creative phase.** In a 2 × 2 experiment with 120 art and design students, text-based AI during divergence outperformed image-generative AI on divergent creative performance (mean difference 0.823, Holm-adjusted p < 0.001) ([[wei-genai-configurations-creative-phases-2026|Wei & Li (2026)]]). Image-generation's convergence advantage did not survive Holm correction (adjusted p = 0.052), and no sequence — including Text-to-Image — beat the alternatives on final creative performance. The phase-level gains did not sum to a superior product.
+
+- **Problem posing as the creativity task.** Among 154 students and teachers in Chile, Mexico and Peru, only 4.0% to 10.1% of authored problems reached the maximum of six necessary clues, and LLM raters agreed with humans at quadratic weighted kappa above 0.30 ([[araya-chain-of-thought-critical-thinking-problem-posing-2026|Araya et al. (2026)]]).- **Modality matches the creative phase.** In a 2 × 2 experiment with 120 art and design students, text-based AI during divergence outperformed image-generative AI on divergent creative performance (mean difference 0.823, Holm-adjusted p < 0.001) ([[wei-genai-configurations-creative-phases-2026|Wei & Li (2026)]]). Image-generation's convergence advantage did not survive Holm correction (adjusted p = 0.052), and no sequence — including Text-to-Image — beat the alternatives on final creative performance. The phase-level gains did not sum to a superior product.
 - **Homogenization risk:** single-model assistance can reduce the diversity of ideas across students, so the same model produces convergent outputs. This is a direct threat to creativity in [[writing-education|writing education]] and [[design-education|design education]].
 - **Homogenization is a property of deployment, not of AI assistance as such.** In a 247-participant writing experiment, single-model and two-model assistance both raised essay quality (Δ = 0.332 and 0.234 against control), yet only the two-model condition restored cross-participant idea diversity to baseline ([[multi-agent-llm-social-learning|Kumar et al. (2026)]]). The convergent outputs at issue are produced by *one* model used by everyone, so the design lever is the number and distinctness of assistants rather than the presence of AI.
 - **Protecting creative agency:** keeping the learner's generative process in the loop — draft-first routines, requiring original synthesis, and using AI to challenge rather than replace — preserves the creative work that produces durable learning.

@@ -1,7 +1,7 @@
 ---
 title: Automated Assessment
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-30T07:47:13-05:00"
+updated: "2026-11-30T09:35:00-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 foundations: [teacher-role]
@@ -144,6 +144,8 @@ Automated assessment connects to [[assessment-validity|assessment validity]] (qu
 - **Agentic grading was reliable on discrete items, not on drawings.** [[alghamdi-claude-code-agentic-grading-2026|AlGhamdi (2026)]] had Claude Code grade 60 scanned handwritten exams (r = 0.97, ICC = 0.96), but weighted kappa fell from 0.98 on multiple choice to 0.65 on evaluation items, with 55% exact agreement on diagrams.
 
 - **Selective automation for handwritten [[chemistry-education|chemistry]] (2026):** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]] graded a 296-student handwritten general-chemistry final page-by-page against rubric images with a multimodal, reasoning LLM, achieving high run-to-run reliability on total scores (ICC(A,1) = 0.967) and strong total-score agreement with TA grading (R² = 0.91). Because item-level reliability varied sharply by format — textual and chemical-reaction answers graded reliably while drawing and graphing scored worse than random — raw agreement was judged inadequate for high-stakes use. They operationalize [[human-in-the-loop-ai|human deferral]] through confidence filters (partial-credit thresholds, an [[item-response-theory|IRT]]-based risk threshold, and problem-type exclusion) that convert raw AI scores into an accept/deferral policy, and show that false positives (AI crediting genuinely wrong answers) tend to go undetected since students rarely contest them — a concrete [[psychometrically-aware-ai|psychometrically grounded]] route to selective automation ([[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros et al., 2026]]).
+
+- **The scoring system improved, not only the model.** Re-scoring the same 252 handwritten thermodynamics exams with each year's best workflow raised agreement most on the graphical task (R² from 0.0029 to 0.8027) and least on the numerical part (slope 0.7601 to 0.7734), leaving partial credit an instructor judgment ([[kortemeyer-ai-scoring-handwritten-physics-exam-2026|Kortemeyer (2026)]]).
 
 - **A criterion-level award can outrun the evidence in the image.** On stress-tested kinematics graphs, a distorted velocity–time submission earned 10/10 while other submissions under the same configuration lost substantial credit, and a 6/10 case passed the study's 0.60 cutoff with 0/4 on the stopping interval ([[zammel-mllm-kinematics-graph-grading-2026|Zammel et al., 2026]]). Numerical cutoffs supplied without units or a plotting convention left the basis of exact partial-credit awards unresolved — an operational specification problem for the rubric, not only for the model.
 

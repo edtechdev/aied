@@ -1,7 +1,7 @@
 ---
 title: Adaptive Learning
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-24T09:30:00-05:00"
+updated: "2026-11-30T09:35:00-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
@@ -42,6 +42,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 ## Effectiveness evidence
 
 The evidence is mixed: adaptive systems improve outcomes when adaptation is grounded in reliable [[student-modeling|student models]], but poorly-calibrated adaptation can harm learning. [[personalized-learning|Personalization research]] distinguishes effective adaptation from superficial customization. [[khalifeh-redefining-personalized-learning-ai-2026|Systematic reviews]] find that "adaptive," "personalized," "individualized," and "customized" learning are used inconsistently — so effect sizes depend heavily on how adaptation is operationalized, and the field calls for a unified framework.
+
+Reviews of state-aware adaptivity should be read the same way. Of 17 direct generative-AI-plus-digital-twin systems in engineering education, 11 reached state-aware coupling, yet feasibility and perception outcomes far outnumbered evidence on achievement, retention or transfer ([[xu-simulation-adaptive-tutoring-digital-twins-2026|Xu et al. (2026)]]).
 
 A PRISMA 2020 review that screened 959 records down to 22 higher-education interventions counts adaptive pathways and [[recommender-systems-and-learning-paths|recommender systems]] among the leading AI applications, but most studies improved existing practice rather than transforming it ([[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al. (2026)]]).
 

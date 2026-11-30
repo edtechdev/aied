@@ -1,7 +1,7 @@
 ---
 title: Assessment Validity
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-30T08:26:04-05:00"
+updated: "2026-11-30T09:35:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 type: concept
 connected_resources: [vfwa]
@@ -63,6 +63,8 @@ connected_articles: [le-cognitive-offloading-competence-assessment-2026, ai-agen
 - **Agreement can coexist with exploitability.** [[roy-premise-rubrics-llm-judges-2026|Roy et al. (2026)]] audited six rubric sources across four preference datasets and found none reliable, preference-predictive, and adversarially robust at once: judges can agree on a flawed reading while rubric wording admits responses that score high by violating the construct (46.4% verified exploits, cut to 36.0% by refinement).
 - **Validity of AI-generated items:** [[assessing-quality-ai-generated-exams-field-2025|Assessing AI-Generated Exams]] shows that AI-generated questions, validated via Bayesian [[item-response-theory|IRT]], achieve difficulty and discrimination on par with expert-written standardized-exam items (reliability 0.79 vs. 0.72) — supporting the validity of course-tailored AI-generated assessments when backed by psychometric evaluation.
 - **Perceptual quality is not a validity argument.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] had seven instructors rate 257 generated items on clarity, distractor plausibility, relevance and difficulty; the items were never administered to students, so it measures instructor perception rather than what the questions assess.
+- **A simulated expert panel is a weaker scoring key.** ChatGPT drafted script-concordance items that survived expert review, but its 15-virtual-expert key had lower internal consistency (alpha 0.27 and 0.43 against 0.55 and 0.59) and failed to separate specialists from residents where the human panel did ([[keskin-chatgpt-script-concordance-anesthesiology-2026|Keskin et al. (2026)]]).
+
 - **Single-best-answer formats strain against situational knowledge.** The same framework generated declarative, explicitly stated knowledge cleanly, while items targeting contextual, procedural or inferential knowledge produced ambiguity and overlapping options ([[cassano-llm-mcq-video-transcripts-2026|Cassano et al., 2026]]).
 - **Authentic assessment:** [[authentic-assessment|authentic assessment]] and [[ai-assessment-scale-reform|the AI Assessment Scale]] propose validity-preserving assessment redesigns.
 - **Confidence and calibration:** [[automated-assessment|Confidence-aware systems]] improve validity by flagging uncertain assessments.
