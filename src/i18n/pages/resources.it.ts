@@ -22,6 +22,7 @@ const it: ResourcesStrings = {
     'developer tool': 'Strumenti per sviluppatori e server',
     'prompt or gem library': 'Librerie di prompt e gem',
     'collection of tools': 'Raccolte di strumenti',
+    'app gallery': 'Gallerie di applicazioni per la classe',
     'collection of activities': 'Raccolte di attività',
     'assessment instrument': 'Strumenti di valutazione',
     'open format or specification': 'Formati aperti e specifiche',

@@ -32,6 +32,7 @@ const sv: ResourcesStrings = {
     'developer tool': 'Utvecklar- och serververktyg',
     'prompt or gem library': 'Bibliotek med prompter och gems',
     'collection of tools': 'Samlingar av verktyg',
+    'app gallery': 'Gallerier med klassrumsappar',
     'collection of activities': 'Samlingar av aktiviteter',
     'assessment instrument': 'Bedömningsinstrument',
     'open format or specification': 'Öppna format och specifikationer',

@@ -32,6 +32,7 @@ const sw: ResourcesStrings = {
     'developer tool': 'Zana za watengenezaji na seva',
     'prompt or gem library': 'Maktaba za prompts na gems',
     'collection of tools': 'Makusanyo ya zana',
+    'app gallery': 'Matunzio ya programu za darasa',
     'collection of activities': 'Makusanyo ya shughuli',
     'assessment instrument': 'Vyombo vya tathmini',
     'open format or specification': 'Fomati na vigezo vya wazi',

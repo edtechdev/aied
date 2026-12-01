@@ -32,6 +32,7 @@ const hi: ResourcesStrings = {
     'developer tool': 'डेवलपर और सर्वर टूल्स',
     'prompt or gem library': 'प्रॉम्प्ट और जेम संग्रह',
     'collection of tools': 'उपकरणों के संग्रह',
+    'app gallery': 'कक्षा ऐप गैलरी',
     'collection of activities': 'गतिविधियों के संग्रह',
     'assessment instrument': 'मूल्यांकन साधन',
     'open format or specification': 'खुले प्रारूप और विशिष्टियाँ',

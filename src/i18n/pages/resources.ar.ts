@@ -32,6 +32,7 @@ const ar: ResourcesStrings = {
     'developer tool': 'أدوات للمطورين والخوادم',
     'prompt or gem library': 'مكتبات المطالبات والأدوات الجاهزة',
     'collection of tools': 'مجموعات أدوات',
+    'app gallery': 'معارض تطبيقات الصفوف',
     'collection of activities': 'مجموعات أنشطة',
     'assessment instrument': 'أدوات تقييم',
     'open format or specification': 'صيغ ومواصفات مفتوحة',

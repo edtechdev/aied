@@ -32,6 +32,7 @@ const es: ResourcesStrings = {
     'developer tool': 'Herramientas para desarrolladores y servidores',
     'prompt or gem library': 'Bibliotecas de prompts y gems',
     'collection of tools': 'Colecciones de herramientas',
+    'app gallery': 'Galerías de aplicaciones para el aula',
     'collection of activities': 'Colecciones de actividades',
     'assessment instrument': 'Instrumentos de evaluación',
     'open format or specification': 'Formatos y especificaciones abiertos',

@@ -8,7 +8,7 @@ url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT (the prompt library; the studio states none)"
 last_verified: "2026-11-28"

@@ -32,6 +32,7 @@ const vi: ResourcesStrings = {
     'developer tool': 'Công cụ cho nhà phát triển và máy chủ',
     'prompt or gem library': 'Thư viện prompt và gem',
     'collection of tools': 'Bộ sưu tập công cụ',
+    'app gallery': 'Thư viện ứng dụng lớp học',
     'collection of activities': 'Bộ sưu tập hoạt động',
     'assessment instrument': 'Công cụ đánh giá',
     'open format or specification': 'Định dạng và đặc tả mở',

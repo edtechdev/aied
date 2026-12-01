@@ -32,6 +32,7 @@ const tl: ResourcesStrings = {
     'developer tool': 'Mga tool para sa developer at server',
     'prompt or gem library': 'Mga aklatan ng prompt at gem',
     'collection of tools': 'Mga koleksyon ng tool',
+    'app gallery': 'Mga gallery ng app sa klase',
     'collection of activities': 'Mga koleksyon ng gawain',
     'assessment instrument': 'Mga instrumento sa pagtatasa',
     'open format or specification': 'Mga bukas na format at ispesipikasyon',

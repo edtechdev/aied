@@ -32,6 +32,7 @@ const fi: ResourcesStrings = {
     'developer tool': 'Kehittäjä- ja palvelintyökalut',
     'prompt or gem library': 'Kehote- ja gemikirjastot',
     'collection of tools': 'Työkalukokoelmat',
+    'app gallery': 'Luokkahuoneen sovellusgalleria',
     'collection of activities': 'Aktiviteettikokoelmat',
     'assessment instrument': 'Arviointivälineet',
     'open format or specification': 'Avoimet formaatit ja määrittelyt',

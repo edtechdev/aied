@@ -32,6 +32,7 @@ const ko: ResourcesStrings = {
     'developer tool': '개발자 및 서버 도구',
     'prompt or gem library': '프롬프트 및 Gem 라이브러리',
     'collection of tools': '도구 모음',
+    'app gallery': '수업 앱 갤러리',
     'collection of activities': '활동 모음',
     'assessment instrument': '평가 도구',
     'open format or specification': '개방형 형식 및 사양',

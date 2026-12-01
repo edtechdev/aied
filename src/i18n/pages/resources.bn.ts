@@ -32,6 +32,7 @@ const bn: ResourcesStrings = {
     'developer tool': 'ডেভেলপার ও সার্ভার টুলস',
     'prompt or gem library': 'প্রম্পট ও জেম লাইব্রেরি',
     'collection of tools': 'টুলের সংগ্রহ',
+    'app gallery': 'ক্লাসরুম অ্যাপ গ্যালারি',
     'collection of activities': 'কার্যক্রমের সংগ্রহ',
     'assessment instrument': 'মূল্যায়ন যন্ত্র',
     'open format or specification': 'খোলা ফরম্যাট ও স্পেসিফিকেশন',

@@ -32,6 +32,7 @@ const hu: ResourcesStrings = {
     'developer tool': 'Fejlesztői és szervereszközök',
     'prompt or gem library': 'Prompt- és gyöngyszem-könyvtárak',
     'collection of tools': 'Eszközgyűjtemények',
+    'app gallery': 'Tantermi alkalmazásgalériák',
     'collection of activities': 'Tevékenység-gyűjtemények',
     'assessment instrument': 'Értékelési instrumentumok',
     'open format or specification': 'Nyílt formátumok és specifikációk',

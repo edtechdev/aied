@@ -32,6 +32,7 @@ const el: ResourcesStrings = {
     'developer tool': 'Εργαλεία για προγραμματιστές και διακομιστές',
     'prompt or gem library': 'Βιβλιοθήκες prompt και gems',
     'collection of tools': 'Συλλογές εργαλείων',
+    'app gallery': 'Συλλογές εφαρμογών τάξης',
     'collection of activities': 'Συλλογές δραστηριοτήτων',
     'assessment instrument': 'Εργαλεία μέτρησης αξιολόγησης',
     'open format or specification': 'Ανοιχτές μορφές και προδιαγραφές',

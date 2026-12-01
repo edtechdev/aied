@@ -32,6 +32,7 @@ const bg: ResourcesStrings = {
     'developer tool': 'Инструменти за разработчици и сървъри',
     'prompt or gem library': 'Библиотеки с подкани и скъпоценни материали',
     'collection of tools': 'Колекции от инструменти',
+    'app gallery': 'Галерии с приложения за класна стая',
     'collection of activities': 'Колекции от дейности',
     'assessment instrument': 'Инструменти за оценяване',
     'open format or specification': 'Отворени формати и спецификации',

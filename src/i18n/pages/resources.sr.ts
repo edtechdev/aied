@@ -32,6 +32,7 @@ const sr: ResourcesStrings = {
     'developer tool': 'Програмерске и серверске алатке',
     'prompt or gem library': 'Библиотеке prompt-ова и gem-ова',
     'collection of tools': 'Збирке алатки',
+    'app gallery': 'Галерије учионичких апликација',
     'collection of activities': 'Збирке активности',
     'assessment instrument': 'Инструменти за процену',
     'open format or specification': 'Отворени формати и спецификације',

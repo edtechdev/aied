@@ -447,6 +447,7 @@ const RESOURCE_TYPES = [
     'developer tool',
     'prompt or gem library',
     'collection of tools',
+    'app gallery',
     'collection of activities',
     'assessment instrument',
     'open format or specification',

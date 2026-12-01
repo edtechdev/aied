@@ -21,6 +21,7 @@ const he: ResourcesStrings = {
     'developer tool': 'כלים למפתחים ולשרתים',
     'prompt or gem library': 'ספריות הנחיות וג׳מים',
     'collection of tools': 'אוספי כלים',
+    'app gallery': 'גלריות אפליקציות כיתתיות',
     'collection of activities': 'אוספי פעילויות',
     'assessment instrument': 'מכשירי הערכה',
     'open format or specification': 'תבניות ומפרטים פתוחים',

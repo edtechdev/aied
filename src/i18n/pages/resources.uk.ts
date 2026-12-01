@@ -32,6 +32,7 @@ const uk: ResourcesStrings = {
     'developer tool': 'Інструменти для розробників і серверів',
     'prompt or gem library': 'Бібліотеки підказок і елементів gem',
     'collection of tools': 'Збірки інструментів',
+    'app gallery': 'Галереї класних застосунків',
     'collection of activities': 'Збірки занять',
     'assessment instrument': 'Інструменти оцінювання',
     'open format or specification': 'Відкриті формати та специфікації',

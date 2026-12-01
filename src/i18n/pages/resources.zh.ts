@@ -32,6 +32,7 @@ const zh: ResourcesStrings = {
     'developer tool': '开发者与服务器工具',
     'prompt or gem library': '提示词与 gem 资源库',
     'collection of tools': '工具合集',
+    'app gallery': '课堂应用画廊',
     'collection of activities': '活动合集',
     'assessment instrument': '测评工具',
     'open format or specification': '开放格式与规范',

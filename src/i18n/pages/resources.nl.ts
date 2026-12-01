@@ -32,6 +32,7 @@ const nl: ResourcesStrings = {
     'developer tool': 'Ontwikkelaars- en servertools',
     'prompt or gem library': 'Prompt- en gem-bibliotheken',
     'collection of tools': 'Collecties met tools',
+    'app gallery': 'Galerijen met klasapplicaties',
     'collection of activities': 'Collecties met activiteiten',
     'assessment instrument': 'Toetsinstrumenten',
     'open format or specification': 'Open formaten en specificaties',

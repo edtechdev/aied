@@ -32,6 +32,7 @@ const th: ResourcesStrings = {
     'developer tool': 'เครื่องมือสำหรับนักพัฒนาและเซิร์ฟเวอร์',
     'prompt or gem library': 'คลัง prompt และ gem',
     'collection of tools': 'คอลเลกชันเครื่องมือ',
+    'app gallery': 'แกลเลอรีแอปสำหรับห้องเรียน',
     'collection of activities': 'คอลเลกชันกิจกรรม',
     'assessment instrument': 'เครื่องมือประเมิน',
     'open format or specification': 'รูปแบบและข้อกำหนดแบบเปิด',

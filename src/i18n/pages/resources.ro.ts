@@ -32,6 +32,7 @@ const ro: ResourcesStrings = {
     'developer tool': 'Instrumente pentru dezvoltatori și servere',
     'prompt or gem library': 'Biblioteci de prompturi și gem-uri',
     'collection of tools': 'Colecții de instrumente',
+    'app gallery': 'Galerii de aplicații pentru clasă',
     'collection of activities': 'Colecții de activități',
     'assessment instrument': 'Instrumente de evaluare',
     'open format or specification': 'Formate deschise și specificații',

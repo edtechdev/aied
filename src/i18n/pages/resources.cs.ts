@@ -32,6 +32,7 @@ const cs: ResourcesStrings = {
     'developer tool': 'Nástroje pro vývojáře a servery',
     'prompt or gem library': 'Knihovny výzev a gemů',
     'collection of tools': 'Sbírky nástrojů',
+    'app gallery': 'Galerie aplikací do výuky',
     'collection of activities': 'Sbírky aktivit',
     'assessment instrument': 'Nástroje hodnocení',
     'open format or specification': 'Otevřené formáty a specifikace',

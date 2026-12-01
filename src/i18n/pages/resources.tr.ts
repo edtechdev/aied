@@ -21,6 +21,7 @@ const tr: ResourcesStrings = {
     'developer tool': 'Geliştirici ve sunucu araçları',
     'prompt or gem library': 'İstek Metni ve Gem Kütüphaneleri',
     'collection of tools': 'Araç Koleksiyonları',
+    'app gallery': 'Sınıf uygulamaları galerileri',
     'collection of activities': 'Etkinlik Koleksiyonları',
     'assessment instrument': 'Değerlendirme Enstrümanları',
     'open format or specification': 'Açık Formatlar ve Spesifikasyonlar',

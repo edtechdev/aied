@@ -32,6 +32,7 @@ const hr: ResourcesStrings = {
     'developer tool': 'Alati za razvijatelje i poslužitelje',
     'prompt or gem library': 'Knjižnice prompta i dragulja',
     'collection of tools': 'Zbirke alata',
+    'app gallery': 'Galerije razrednih aplikacija',
     'collection of activities': 'Zbirke aktivnosti',
     'assessment instrument': 'Instrumenti za procjenu',
     'open format or specification': 'Otvoreni formati i specifikacije',

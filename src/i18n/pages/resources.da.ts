@@ -32,6 +32,7 @@ const da: ResourcesStrings = {
     'developer tool': 'Udvikler- og serverværktøjer',
     'prompt or gem library': 'Prompt- og gem-biblioteker',
     'collection of tools': 'Værktøjssamlinger',
+    'app gallery': 'Gallerier med undervisningsapps',
     'collection of activities': 'Aktivitetssamlinger',
     'assessment instrument': 'Vurderingsinstrumenter',
     'open format or specification': 'Åbne formater og specifikationer',

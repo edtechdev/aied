@@ -32,6 +32,7 @@ const ru: ResourcesStrings = {
     'developer tool': 'Инструменты для разработчиков и серверов',
     'prompt or gem library': 'Библиотеки промптов и gems',
     'collection of tools': 'Подборки инструментов',
+    'app gallery': 'Галереи приложений для занятий',
     'collection of activities': 'Подборки занятий',
     'assessment instrument': 'Инструменты оценивания',
     'open format or specification': 'Открытые форматы и спецификации',

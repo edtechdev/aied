@@ -32,6 +32,7 @@ const fa: ResourcesStrings = {
     'developer tool': 'ابزارهای توسعه و سرور',
     'prompt or gem library': 'کتابخانه‌های پرسمان و Gem',
     'collection of tools': 'مجموعه‌های ابزار',
+    'app gallery': 'گالری‌های برنامه‌های کلاسی',
     'collection of activities': 'مجموعه‌های فعالیت',
     'assessment instrument': 'ابزارهای ارزیابی',
     'open format or specification': 'قالب‌ها و مشخصات باز',

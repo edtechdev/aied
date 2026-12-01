@@ -32,6 +32,7 @@ const de: ResourcesStrings = {
     'developer tool': 'Entwickler- und Serverwerkzeuge',
     'prompt or gem library': 'Prompt- und Gem-Bibliotheken',
     'collection of tools': 'Werkzeugsammlungen',
+    'app gallery': 'Galerien mit Unterrichts-Apps',
     'collection of activities': 'Aktivitätssammlungen',
     'assessment instrument': 'Bewertungsinstrumente',
     'open format or specification': 'Offene Formate und Spezifikationen',

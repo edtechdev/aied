@@ -32,6 +32,7 @@ const sk: ResourcesStrings = {
     'developer tool': 'Nástroje pre vývojárov a servery',
     'prompt or gem library': 'Knižnice výziev a gemov',
     'collection of tools': 'Kolekcie nástrojov',
+    'app gallery': 'Galérie učebných aplikácií',
     'collection of activities': 'Kolekcie aktivít',
     'assessment instrument': 'Hodnotiace nástroje',
     'open format or specification': 'Otvorené formáty a špecifikácie',

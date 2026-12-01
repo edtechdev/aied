@@ -32,6 +32,7 @@ const ur: ResourcesStrings = {
     'developer tool': 'ڈویلپر اور سرور ٹولز',
     'prompt or gem library': 'پرامپٹ اور Gem کے کتب خانے',
     'collection of tools': 'اوزار کے مجموعے',
+    'app gallery': 'کلاس روم ایپ گیلریاں',
     'collection of activities': 'سرگرمیوں کے مجموعے',
     'assessment instrument': 'جانچ کے آلات',
     'open format or specification': 'کھلے فارمیٹ اور تعیناتی',

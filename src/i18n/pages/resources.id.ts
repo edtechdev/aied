@@ -32,6 +32,7 @@ const id: ResourcesStrings = {
     'developer tool': 'Alat pengembang dan server',
     'prompt or gem library': 'Perpustakaan Prompt dan Gem',
     'collection of tools': 'Koleksi Alat',
+    'app gallery': 'Galeri aplikasi kelas',
     'collection of activities': 'Koleksi Aktivitas',
     'assessment instrument': 'Instrumen Asesmen',
     'open format or specification': 'Format dan Spesifikasi Terbuka',
