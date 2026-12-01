@@ -27,6 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CONTENT = ROOT / "content"
 OUT = ROOT / ".translation-map.json"
+TITLES_OUT = ROOT / ".titles-map.json"
 
 # Collections that carry translations, matching content.config.ts: every collection
 # except `articles`, which is English-only (one page per paper).
@@ -34,6 +35,7 @@ TRANSLATED_COLLECTIONS = ("concepts", "faqs", "resources")
 NEWSLETTERS = "newsletters"
 
 TRANS_OF = re.compile(r"^translation_of:\s*(.+?)\s*$", re.M)
+TITLE = re.compile(r"^title:\s*(.+?)\s*$", re.M)
 
 
 def fm_value(raw: str) -> str:
@@ -72,6 +74,32 @@ def collect() -> dict[str, list[str]]:
     return {loc: sorted(v) for loc, v in sorted(routes.items())}
 
 
+def collect_titles() -> dict[str, dict[str, str]]:
+    """locale -> {'<collection>/<slug>': translated title}.
+
+    `localizedTitles()` reads the same information from the `translations`
+    collection, which a shard cannot see in full either: the sidebar, the FAQ
+    index and /titles/<locale>.json all key off it, so on a shard that does not
+    hold Spanish every Spanish title fell back to English.
+    """
+    titles: dict[str, dict[str, str]] = {}
+    for locale_dir in sorted(p for p in CONTENT.iterdir() if p.is_dir()):
+        locale = locale_dir.name
+        if locale == "en":
+            continue
+        for coll in TRANSLATED_COLLECTIONS + (NEWSLETTERS,):
+            coll_dir = locale_dir / coll
+            if not coll_dir.is_dir():
+                continue
+            for page in sorted(coll_dir.glob("*.md")):
+                fm = frontmatter(page)
+                m = TITLE.search(fm)
+                if not m:
+                    continue
+                titles.setdefault(locale, {})[f"{coll}/{page.stem}"] = fm_value(m.group(1))
+    return {loc: dict(sorted(v.items())) for loc, v in sorted(titles.items())}
+
+
 def rendered(map_: dict[str, list[str]]) -> str:
     return json.dumps(map_, ensure_ascii=False, indent=0, sort_keys=True) + "\n"
 
@@ -86,6 +114,8 @@ def main() -> int:
         target = Path(args[1]) if len(args) > 1 else OUT
         check = True
     body = rendered(collect())
+    titles_body = json.dumps(collect_titles(), ensure_ascii=False, indent=0, sort_keys=True) + "\n"
+    titles_target = TITLES_OUT if target == OUT else target.with_name(".titles-map.json")
     if check:
         if not target.exists():
             print(f"FAIL - {target.relative_to(ROOT)} is missing; run tooling/scripts/write-translation-map.py")
@@ -93,11 +123,17 @@ def main() -> int:
         if target.read_text(encoding="utf-8") != body:
             print(f"FAIL - {target.relative_to(ROOT)} is stale; run tooling/scripts/write-translation-map.py")
             return 1
-        print(f"OK - {target.relative_to(ROOT)} matches the content tree")
+        if titles_target.read_text(encoding="utf-8") != titles_body:
+            print(f"FAIL - {titles_target.name} is stale; run tooling/scripts/write-translation-map.py")
+            return 1
+        print(f"OK - {target.relative_to(ROOT)} and {titles_target.name} match the content tree")
         return 0
     target.write_text(body, encoding="utf-8")
+    titles_target.write_text(titles_body, encoding="utf-8")
     total = sum(len(v) for v in json.loads(body).values())
+    titled = sum(len(v) for v in json.loads(titles_body).values())
     print(f"wrote {target.relative_to(ROOT)}: {len(json.loads(body))} locale(s), {total} route(s)")
+    print(f"wrote {titles_target.name}: {len(json.loads(titles_body))} locale(s), {titled} title(s)")
     return 0
 
 

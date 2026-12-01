@@ -1,0 +1,55 @@
+/**
+ * Build-time maps written from the whole content tree before the sharded build
+ * starts holding locales out of `content/`.
+ *
+ * Both `translationMapFrom()` and `localizedTitles()` are built from content
+ * collections, so each shard only sees the locales it kept: the language
+ * switcher, the sidebar's taxonomy, the starred list and the per-locale JSON
+ * endpoints all told readers that half the translations did not exist, and the
+ * left sidebar listed English titles on a Spanish page.
+ *
+ * `tooling/scripts/write-translation-map.py` writes these files while the tree
+ * is whole; every consumer unions them into what the collections gave it, so a
+ * shard's answer matches a single-process build.
+ *
+ * Server-only: reads the repository root at build time.
+ */
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+function readJson<T>(name: string): T | null {
+  const path = resolve(process.cwd(), name);
+  try {
+    return existsSync(path) ? (JSON.parse(readFileSync(path, 'utf8')) as T) : null;
+  } catch (error) {
+    console.warn(`[build-maps] could not read ${name}:`, error);
+    return null;
+  }
+}
+
+let routesCache: Record<string, string[]> | undefined;
+let titlesCache: Record<string, Record<string, string>> | undefined;
+
+/** `<locale>` → every site-relative route that has a translated page there. */
+export function wholeTranslationMap(): Record<string, string[]> {
+  routesCache ??= readJson<Record<string, string[]>>('.translation-map.json') ?? {};
+  return routesCache;
+}
+
+/** `<locale>` → `{'<collection>/<slug>': translated title}`. */
+export function wholeTitles(): Record<string, Record<string, string>> {
+  titlesCache ??= readJson<Record<string, Record<string, string>>>('.titles-map.json') ?? {};
+  return titlesCache;
+}
+
+/** Union `extra` routes into a locale-keyed route map, without duplicates. */
+export function unionRoutes(
+  target: Record<string, string[]>,
+  extra: Record<string, string[]>,
+): Record<string, string[]> {
+  for (const [code, routes] of Object.entries(extra)) {
+    const list = (target[code] ||= []);
+    for (const route of routes) if (!list.includes(route)) list.push(route);
+  }
+  return target;
+}

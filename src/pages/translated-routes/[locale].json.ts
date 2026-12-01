@@ -11,6 +11,7 @@ import type { APIContext } from 'astro';
 import { getCollection } from 'astro:content';
 import siteConfig from '../../config/siteConfig';
 import { translationMapFrom } from '../../i18n/config';
+import { unionRoutes, wholeTranslationMap } from '../../i18n/buildMaps';
 
 export async function getStaticPaths() {
   return siteConfig.i18n.locales.map((l) => ({ params: { locale: l.code } }));
@@ -18,7 +19,7 @@ export async function getStaticPaths() {
 
 export async function GET({ params }: APIContext) {
   const translations = await getCollection('translations');
-  const map = translationMapFrom(translations as any);
+  const map = unionRoutes(translationMapFrom(translations as any), wholeTranslationMap());
   const routes = map[params.locale ?? ''] ?? [];
   return new Response(JSON.stringify(routes), {
     headers: {

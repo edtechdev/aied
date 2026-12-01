@@ -14,6 +14,7 @@
  */
 import { getCollection } from 'astro:content';
 import { DEFAULT_LOCALE } from './config';
+import { wholeTitles } from './buildMaps';
 
 /** Keyed `<collection>/<slug>` (e.g. `faqs/designing-ai-into-learning`). */
 export type LocalizedTitles = Map<string, string>;
@@ -27,6 +28,12 @@ const titlesCache = new Map<string, Promise<LocalizedTitles>>();
 
 async function loadTitles(locale: string): Promise<LocalizedTitles> {
   const titles: LocalizedTitles = new Map();
+  // The whole-tree map first, so a shard that moved this locale out of content/
+  // still knows every translated title; the collection then wins on any key it
+  // holds, so a development edit is visible without regenerating the map.
+  for (const [key, title] of Object.entries(wholeTitles()[locale] ?? {})) {
+    titles.set(key, title);
+  }
   const translations = await getCollection('translations');
   for (const entry of translations) {
     const [entryLocale, collection, file] = entry.id.split('/');

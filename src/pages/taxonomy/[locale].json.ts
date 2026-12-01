@@ -18,6 +18,7 @@ import { conceptIndex } from '../../data/conceptIndex';
 import { faqIndex } from '../../data/faqIndex';
 import { strings } from '../../i18n';
 import { hasTranslation, localeHref, taxonomyHeading, translationMapFrom } from '../../i18n/config';
+import { unionRoutes, wholeTranslationMap } from '../../i18n/buildMaps';
 import { localizedTitles, localizedTitle } from '../../i18n/localizedTitles';
 import { orderFaqsForSidebar, sectionAnchor } from '../../lib/compactNav';
 
@@ -33,7 +34,10 @@ export async function GET({ params }: APIContext) {
     getCollection('translations'),
   ]);
   const localized = await localizedTitles(locale);
-  const translationMap = translationMapFrom(translations as any);
+  // A shard only sees the locales it kept, so the collection's map is half the
+  // story: without the whole-tree union every concept and FAQ in the sidebar
+  // linked to its English page on a translated site.
+  const translationMap = unionRoutes(translationMapFrom(translations as any), wholeTranslationMap());
 
   // Same fallback rule as localizeHref(), but with an explicit map: a static
   // endpoint may render locales concurrently, so it must not mutate the
