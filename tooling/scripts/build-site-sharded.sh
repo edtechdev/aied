@@ -38,6 +38,14 @@ for d in content/*/; do
   locales+=("$name")
 done
 
+# Write the whole translation map while content/ is still complete: the language
+# switcher, hreflang alternates and the link localizer read it, and every shard can
+# only see its own half once the holds start.
+python3 tooling/scripts/write-translation-map.py || {
+  echo "could not write .translation-map.json" >&2
+  exit 1
+}
+
 half=$(( (${#locales[@]} + 1) / 2 ))
 first=("${locales[@]:0:$half}")
 second=("${locales[@]:$half}")

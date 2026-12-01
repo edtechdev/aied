@@ -3,6 +3,8 @@
 // right recent column), and footer. The page's own content renders in the
 // middle column via <slot />, so every page gets the docs chrome automatically.
 import { getCollection } from 'astro:content';
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { conceptIndex } from '../data/conceptIndex';
 import TableOfContents from '../components/TableOfContents.astro';
 import RecentActivity from '../components/RecentActivity.astro';
@@ -58,6 +60,22 @@ const pageRoute = route ?? (routeFromUrl === '/' ? '/' : routeFromUrl);
 // counterparts in the other languages and an untranslated page does not.
 const translations = await getCollection('translations');
 const translationMap = translationMapFrom(translations as any);
+// A sharded build moves every locale but its own out of content/, so the collection
+// above only sees this shard's half; the switcher then reported the other half's
+// translations as "English only" and dropped their hreflang alternates.
+// build-site-sharded.sh writes the whole map before it holds anything, so union it in.
+const wholeMapPath = resolve(process.cwd(), '.translation-map.json');
+if (existsSync(wholeMapPath)) {
+  try {
+    const whole = JSON.parse(readFileSync(wholeMapPath, 'utf8')) as Record<string, string[]>;
+    for (const [code, routes] of Object.entries(whole)) {
+      const list = (translationMap[code] ||= []);
+      for (const r of routes) if (!list.includes(r)) list.push(r);
+    }
+  } catch (err) {
+    console.warn('[translation-map] could not read .translation-map.json:', err);
+  }
+}
 // Newsletter translations live in their own collection, so add their issue routes
 // to the same map the switcher and hreflang tags consult.
 const newsletterTranslations = await getCollection('newsletterTranslations');
