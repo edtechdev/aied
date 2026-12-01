@@ -141,6 +141,7 @@ def collect_newsletters() -> dict[str, dict[str, dict[str, str]]]:
                 "title": field("title"),
                 "summary": field("summary"),
                 "status": status,
+                "created": field("created"),
             }
     return dict(sorted(issues.items()))
 

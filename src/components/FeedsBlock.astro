@@ -18,9 +18,17 @@ const s = feedStrings(locale);
 const base = siteConfig.basePath;
 const origin = 'https://edtechdev.github.io';
 
+// Only French and Spanish publish a translated newsletter feed
+// (src/pages/<locale>/news/rss.xml.ts). Offering the English feed on a page that
+// has its own would send a French reader to English issues.
+const LOCALIZED_NEWS_FEEDS = new Set(['fr', 'es']);
+const newsletterFeed = LOCALIZED_NEWS_FEEDS.has(locale)
+  ? `${base}/${locale}/news/rss.xml`
+  : `${base}/news/rss.xml`;
+
 const feeds = [
   { key: 'articles', href: `${base}/rss.xml`, label: s.articles },
-  { key: 'newsletter', href: `${base}/news/rss.xml`, label: s.newsletter },
+  { key: 'newsletter', href: newsletterFeed, label: s.newsletter },
   { key: 'podcast', href: `${base}/audio/rss.xml`, label: s.podcast },
 ];
 ---

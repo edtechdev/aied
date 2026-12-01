@@ -11,6 +11,8 @@ import TranslationNotice from '../TranslationNotice.astro';
 import { strings } from '../../i18n';
 import { localizeHref } from '../../i18n/config';
 import { localizedTitles, localizedTitle } from '../../i18n/localizedTitles';
+import { wholeNewsletters } from '../../i18n/buildMaps';
+import siteConfig from '../../config/siteConfig';
 
 const { locale } = Astro.props;
 const s = strings(locale).journal;
@@ -35,8 +37,11 @@ const articles = await getCollection('articles');
 const concepts = await getCollection('concepts');
 const faqs = await getCollection('faqs');
 const resources = await getCollection('resources');
-// Newsletter issues are English-only and have one URL for every locale.
+// A newsletter issue has an English page and, where translated, one per locale.
+// The map knows the translated ones even in a build pass that held this locale out
+// of content/, which is the pass that usually writes this page.
 const newsletters = (await getCollection('newsletters')).filter(n => n.data.status !== 'draft');
+const translatedIssues = wholeNewsletters()[locale] ?? {};
 // Podcast episodes are pages too: they enter the journal on the day they are added,
 // with the same title in every locale, like the newsletter issues.
 const episodes = (await getCollection('audio')).filter(e => e.data.status !== 'draft');
@@ -133,16 +138,21 @@ const intro = s.introTemplate
       </summary>
       {byDate[date].map(item => {
         const slug = item.id.replace('.md', '');
-        // A newsletter issue exists once, in English, so it keeps its own URL for
-        // every locale and shows the newsletter name plus the issue number.
+        // An issue links to its translated page where one exists and to the English
+        // page otherwise; audio pages are English-only.
+        const issue = item.kind === 'newsletter' ? translatedIssues[slug] : undefined;
         const href =
-          item.kind === 'newsletter' || item.kind === 'audio'
-            ? `${BASES[item.kind]}/${slug}/`
-            : localizeHref(`${BASES[item.kind]}/${slug}/`, locale);
+          item.kind === 'audio'
+            ? `${BASES.audio}/${slug}/`
+            : item.kind === 'newsletter'
+              ? `${siteConfig.basePath}${issue ? `/${locale}` : ''}/news/${slug}/`
+              : localizeHref(`${BASES[item.kind]}/${slug}/`, locale);
         const title =
-          item.kind === 'newsletter' || item.kind === 'audio'
+          item.kind === 'audio'
             ? item.data.title
-            : localizedTitle(localized, COLLECTIONS[item.kind], slug, item.data.title);
+            : item.kind === 'newsletter'
+              ? (issue?.title ?? item.data.title)
+              : localizedTitle(localized, COLLECTIONS[item.kind], slug, item.data.title);
         return (
           <div class="journal-entry">
             <a href={href} set:html={`<span>${ICONS[item.kind]}</span> ${title}`}></a>

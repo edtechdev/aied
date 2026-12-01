@@ -29,7 +29,14 @@ function readJson<T>(name: string): T | null {
 
 let routesCache: Record<string, string[]> | undefined;
 let titlesCache: Record<string, Record<string, string>> | undefined;
-let newsCache: Record<string, Record<string, { title: string; summary: string; status: string }>> | undefined;
+export interface NewsIssue {
+  title: string;
+  summary: string;
+  status: string;
+  created: string;
+}
+
+let newsCache: Record<string, Record<string, NewsIssue>> | undefined;
 
 /** `<locale>` → every site-relative route that has a translated page there. */
 export function wholeTranslationMap(): Record<string, string[]> {
@@ -48,10 +55,7 @@ export function wholeTitles(): Record<string, Record<string, string>> {
  * newsletter issues. The archive page is built for every locale in every shard,
  * so the pass that writes a locale's copy usually did not hold that locale.
  */
-export function wholeNewsletters(): Record<
-  string,
-  Record<string, { title: string; summary: string; status: string }>
-> {
+export function wholeNewsletters(): Record<string, Record<string, NewsIssue>> {
   newsCache ??= readJson('.newsletters-map.json') ?? {};
   return newsCache;
 }
