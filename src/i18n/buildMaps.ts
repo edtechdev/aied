@@ -29,6 +29,7 @@ function readJson<T>(name: string): T | null {
 
 let routesCache: Record<string, string[]> | undefined;
 let titlesCache: Record<string, Record<string, string>> | undefined;
+let newsCache: Record<string, Record<string, { title: string; summary: string; status: string }>> | undefined;
 
 /** `<locale>` → every site-relative route that has a translated page there. */
 export function wholeTranslationMap(): Record<string, string[]> {
@@ -40,6 +41,19 @@ export function wholeTranslationMap(): Record<string, string[]> {
 export function wholeTitles(): Record<string, Record<string, string>> {
   titlesCache ??= readJson<Record<string, Record<string, string>>>('.titles-map.json') ?? {};
   return titlesCache;
+}
+
+/**
+ * `<locale>` → `{ '<issue slug>': {title, summary, status} }` for translated
+ * newsletter issues. The archive page is built for every locale in every shard,
+ * so the pass that writes a locale's copy usually did not hold that locale.
+ */
+export function wholeNewsletters(): Record<
+  string,
+  Record<string, { title: string; summary: string; status: string }>
+> {
+  newsCache ??= readJson('.newsletters-map.json') ?? {};
+  return newsCache;
 }
 
 /** Union `extra` routes into a locale-keyed route map, without duplicates. */

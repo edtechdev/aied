@@ -3,7 +3,7 @@
 // right recent column), and footer. The page's own content renders in the
 // middle column via <slot />, so every page gets the docs chrome automatically.
 import { getCollection } from 'astro:content';
-import { unionRoutes, wholeTranslationMap } from '../i18n/buildMaps';
+import { unionRoutes, wholeNewsletters, wholeTranslationMap } from '../i18n/buildMaps';
 import { conceptIndex } from '../data/conceptIndex';
 import TableOfContents from '../components/TableOfContents.astro';
 import RecentActivity from '../components/RecentActivity.astro';
@@ -283,10 +283,13 @@ const recentPageItems = recentPages.map(p => {
   // A newsletter issue has one English URL for every locale and its title is the
   // newsletter's name, so the list entry carries the issue number instead.
   if (p.kind === 'newsletter') {
+    // A translated issue is its own page at /<locale>/news/<issue>/; without one
+    // the English issue stays the destination.
+    const translatedIssue = wholeNewsletters()[locale]?.[slug];
     return {
       kind: p.kind,
-      title: p.entry.data.title,
-      url: `${siteConfig.basePath}/news/${slug}/`,
+      title: translatedIssue?.title ?? p.entry.data.title,
+      url: `${siteConfig.basePath}${translatedIssue ? `/${locale}` : ''}/news/${slug}/`,
       date: fmtDateTime(p.entry.data.created),
     };
   }

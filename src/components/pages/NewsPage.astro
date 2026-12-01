@@ -10,6 +10,7 @@ import TranslationNotice from '../TranslationNotice.astro';
 import { rssIcon } from '../../lib/pageTypeIcons';
 import { strings } from '../../i18n';
 import { localizeHtml } from '../../i18n/config';
+import { wholeNewsletters } from '../../i18n/buildMaps';
 import siteConfig from '../../config/siteConfig';
 
 const { locale } = Astro.props;
@@ -23,11 +24,20 @@ const issues = (await getCollection('newsletters'))
 // A locale may translate an issue without translating the rest of the
 // newsletter. Use the translated title and link when one exists; otherwise keep
 // the English issue and its English URL, matching the site's fallback rule.
+//
+// This archive is generated for every locale in every shard, so the pass that
+// writes French usually held French out of content/ and saw an empty
+// newsletterTranslations collection — every issue then linked to the English page
+// with the English title. The whole-tree map carries what the collection cannot.
+const translatedBySlug = new Map<string, { title: string; summary: string }>();
+for (const [slug, issue] of Object.entries(wholeNewsletters()[locale] ?? {})) {
+  translatedBySlug.set(`newsletters/${slug}`, { title: issue.title, summary: issue.summary });
+}
 const translatedIssues = (await getCollection('newsletterTranslations'))
   .filter((n) => n.data.status !== 'draft' && n.id.startsWith(`${locale}/`));
-const translatedBySlug = new Map(
-  translatedIssues.map((n) => [n.data.translation_of, n]),
-);
+for (const n of translatedIssues) {
+  translatedBySlug.set(n.data.translation_of, { title: n.data.title, summary: n.data.summary });
+}
 
 // Months and the numeral format follow the page's language, not the build machine's.
 const dateLocale = ({ zh: 'zh-CN', pt: 'pt-BR' } as Record<string, string>)[locale] || locale;
@@ -71,8 +81,8 @@ const feedsHtml = withIcon(s.feedsHtml);
       {issues.map((issue) => {
         const slug = issue.id.replace('.md', '');
         const translated = translatedBySlug.get(`newsletters/${slug}`);
-        const title = translated?.data.title ?? issue.data.title;
-        const summary = translated?.data.summary ?? issue.data.summary;
+        const title = translated?.title ?? issue.data.title;
+        const summary = translated?.summary ?? issue.data.summary;
         const href = translated
           ? `${base}/${locale}/news/${slug}/`
           : `${base}/news/${slug}/`;
