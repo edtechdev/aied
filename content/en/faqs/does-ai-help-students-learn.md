@@ -1,7 +1,7 @@
 ---
 title: "Does Using AI Actually Help My Students Learn?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-01T04:44:19-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 weight: 90
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-06"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -83,6 +87,8 @@ That is an instructional starting point rather than a validated sequence, and th
 Apply the principle to the objective, not mechanically to every feature. "Scaffold, do not substitute" is a good rule with a trap inside it. A complete worked example can be something students learn from, and a sequence of hints can still become something they click through without thinking. What matters is what the learner does with the assistance, which is why [[cognitive-offloading|cognitive offloading]] and [[help-seeking|help-seeking]] sit at opposite ends of what the same tool can produce.
 
 The counterexample is worth keeping in view, because it stops you from turning effort into a proxy for learning. In the preregistered experiments reported in [[coach-not-crutch-ai-writing|Coach not crutch]], adults who practiced revising cover letters with AI produced better no-AI writing afterward than those who practiced alone, and they expended less effort doing it. Benefits persisted at a one-day follow-up, and a second experiment found that viewing an AI-revised example produced comparable benefits to practicing with the tool. Those were brief, bounded writing tasks, not evidence of lasting improvement across all writing. They do show that less effort is not automatically less learning, and that the goal is to preserve the learning activity, not to maximize difficulty.
+
+The measure to watch is not the one that reports relief. In a survey of 1,157 university students recalling one generative AI-supported course task, both handing the core work to the tool and drawing on its explanations while working lowered reported overload and extraneous load, but only the second raised the effort spent understanding and integrating the material (β = 0.303 against −0.228), and that effort was what predicted how organized students found their knowledge ([[wu-genai-use-patterns-knowledge-organization-2026|Wu et al., 2026]]). A task that feels lighter is not yet a task that taught something.
 
 ## Make the retained thinking visible in what you grade
 
