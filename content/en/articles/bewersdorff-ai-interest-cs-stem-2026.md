@@ -1,7 +1,7 @@
 ---
 title: "Examining university students' interest in AI, computer science, and STEM"
-created: "2026-12-01T05:32:40-05:00"
-updated: "2026-12-01T05:32:40-05:00"
+created: "2026-12-01T05:22:02-05:00"
+updated: "2026-12-01T05:22:02-05:00"
 type: article
 authors: ["Bewersdorff, A.", "Zhai, X.", "Hornberger, M.", "Nerdel, C."]
 published: "2026"
