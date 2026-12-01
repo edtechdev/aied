@@ -94,7 +94,7 @@ const hu: AiStrings = {
   ],
   corpusHeading: 'Mit tartalmaz a tudásbázis',
   corpusHtml1: `Több mint ezer kutatási összefoglaló foglalkozik az oktatási segítségnyújtással és az AI-oktatókkal, az értékeléssel és a visszajelzésekkel, a tudományos becsülettel, az AI-írástudással, a tanárok és az oktatók fejlődésével, az esélyegyenlőséggel és az akadálymentesítéssel, az adatvédelemmel, a szabályozással és irányítással, valamint a tanulástudomány olyan témáival, mint a kognitív kiszervezés és a tanulók motivációja. Minden összefoglaló a teljes idézettel és az eredeti tanulmányra mutató linkkel zárul, így az asszisztens továbbíthatja a hivatkozást.`,
-  corpusHtml2: `Háromféle oldal különböző kérdésekre válaszol: a fogalomoldalak összefoglalják, hogy mit mond a kutatás egy-egy gondolatról, és linkelik a mögöttük álló vizsgálatokat, a cikkoldalak egyszerre egy tanulmányt tárgyalnak, a GYIK-ek pedig az oktatók és az intézményvezetők gyakorlati kérdéseire válaszolnak. Kérjen fogalomoldalt, ha áttekintést szeretne, és a mögötte álló cikkeket, ha a bizonyítékokat.`,
+  corpusHtml2: `Háromféle oldal különböző kérdésekre válaszol: a <a href=\"/aied/concepts/\">fogalomoldalak</a> összefoglalják, hogy mit mond a kutatás egy-egy gondolatról, és linkelik a mögöttük álló vizsgálatokat, a cikkoldalak egyszerre egy tanulmányt tárgyalnak, a GYIK-ek pedig az oktatók és az intézményvezetők gyakorlati kérdéseire válaszolnak. Kérjen fogalomoldalt, ha áttekintést szeretne, és a mögötte álló cikkeket, ha a bizonyítékokat.`,
   answeredHeading: 'Kérdések, amelyekre már van válasz',
   answeredIntro:
     'Sok olyan kérdésre, amelyet az emberek először egy AI-nak tesznek fel, itt már megvan a válasz — kézzel összeállítva, a kutatási eredményekkel együtt:',

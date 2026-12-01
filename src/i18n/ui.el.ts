@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -191,6 +192,7 @@ const el: UiStrings = {
     recentlyAddedPages: 'Πρόσφατα προστιθέμενες σελίδες',
     recentlyUpdatedConcepts: 'Πρόσφατα ενημερωμένες έννοιες',
     viewAllPages: 'Προβολή όλων των σελίδων →',
+    viewAllConcepts: 'Προβολή όλων των εννοιών →',
     statsArticles: 'άρθρα',
     statsConcepts: 'έννοιες',
     statsFaqs: 'συχνές ερωτήσεις',

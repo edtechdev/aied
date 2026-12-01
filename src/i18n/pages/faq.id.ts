@@ -26,7 +26,7 @@ const id: FaqStrings = {
   title: 'FAQ',
   h1: 'Pertanyaan yang Sering Diajukan',
   introHtml:
-    'Bagian ini menjawab pertanyaan-pertanyaan umum tentang <strong>AI dalam pendidikan</strong> — apa yang dikatakan riset tentang bagaimana AI memengaruhi pengajaran dan pembelajaran, serta bagaimana pendidik, pengajar, dan perancang pembelajaran dapat menerapkan bukti tersebut dalam praktik. Setiap jawaban mereduksi temuan dari riset yang diringkas di seluruh basis pengetahuan ini, menghubungkan pertanyaannya dengan konsep dan artikel yang relevan untuk bacaan lebih mendalam.',
+    'Bagian ini menjawab pertanyaan-pertanyaan umum tentang <strong>AI dalam pendidikan</strong> — apa yang dikatakan riset tentang bagaimana AI memengaruhi pengajaran dan pembelajaran, serta bagaimana pendidik, pengajar, dan perancang pembelajaran dapat menerapkan bukti tersebut dalam praktik. Setiap jawaban mereduksi temuan dari riset yang diringkas di seluruh basis pengetahuan ini, menghubungkan pertanyaannya dengan <a href="/aied/concepts/">konsep</a> dan artikel yang relevan untuk bacaan lebih mendalam.',
   assistantHtml:
     'Punya pertanyaan yang belum terjawab di sini? Tanyakan kepada asisten AI Anda sendiri melalui halaman <a href="/aied/ai">Gunakan Basis Pengetahuan Ini dengan Asisten AI Anda Sendiri</a>, yang menunjukkan cara mengarahkan sebuah agen ke katalog lengkap untuk memperoleh jawaban yang berbasis dan menyitir sumber.',
   empty: 'Belum ada FAQ.',

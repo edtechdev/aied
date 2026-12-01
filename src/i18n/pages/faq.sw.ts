@@ -26,7 +26,7 @@ const sw: FaqStrings = {
   title: 'FAQ',
   h1: 'Maswali Yanayoulizwa Sana',
   introHtml:
-    'Sehemu hii hujibu maswali ya kawaida kuhusu <strong>Akili Bandia katika elimu</strong> — yale yanayosema utafiti kuhusu jinsi Akili Bandia inavyoathiri ufundishaji na kujifunza, na jinsi walimu, watoa mafunzo na wabunifu wa mafunzo wanavyoweza kuitumia ushahidi huo katika mazoezi. Kila jibu hufupisha matokeo ya utafiti uliofupishwa katika hifadhi hii ya maarifa, na huunganisha swali na dhana na makala husika kwa usomaji wa kina.',
+    'Sehemu hii hujibu maswali ya kawaida kuhusu <strong>Akili Bandia katika elimu</strong> — yale yanayosema utafiti kuhusu jinsi Akili Bandia inavyoathiri ufundishaji na kujifunza, na jinsi walimu, watoa mafunzo na wabunifu wa mafunzo wanavyoweza kuitumia ushahidi huo katika mazoezi. Kila jibu hufupisha matokeo ya utafiti uliofupishwa katika hifadhi hii ya maarifa, na huunganisha swali na <a href=\"/aied/concepts/\">dhana</a> na makala husika kwa usomaji wa kina.',
   assistantHtml:
     'Una swali ambalo halijibiwi hapa? Uliza msaidizi wako wa Akili Bandia kwa kutumia ukurasa <a href="/aied/ai">Tumia Hifadhi Hii ya Maarifa na Msaidizi Wako wa Akili Bandia</a>, ambao unaonyesha jinsi ya kuelekeza wakala kwenye katalogi kamili ili kupata majibu yenye msingi na marejeo.',
   empty: 'Hakuna FAQ bado.',

@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -191,6 +192,7 @@ const fi: UiStrings = {
     recentlyAddedPages: 'Viimeksi lisätyt sivut',
     recentlyUpdatedConcepts: 'Viimeksi päivitetyt käsitteet',
     viewAllPages: 'Näytä kaikki sivut →',
+    viewAllConcepts: 'Näytä kaikki käsitteet →',
     statsArticles: 'artikkelia',
     statsConcepts: 'käsitettä',
     statsFaqs: 'UKK:ita',

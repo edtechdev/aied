@@ -26,7 +26,7 @@ const el: JournalStrings = {
   title: 'Ημερολόγιο',
   h1: 'Ημερολόγιο',
   introTemplate:
-    'Ευρετήριο σε ανάστροφη χρονολογική σειρά για {articles} άρθρα, {concepts} έννοιες, {faqs} συχνές ερωτήσεις και {resources} πόρους στη βάση γνώσεων. {rss}',
+    'Ευρετήριο σε ανάστροφη χρονολογική σειρά για {articles} άρθρα, {concepts} έννοιες, {faqs} συχνές ερωτήσεις και {resources} πόρους στη βάση γνώσεων. Οι ίδιες προσθήκες συνοψίζονται εβδομαδιαία στο <a href="/aied/news/">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Εγγραφείτε στην τροφοδοσία RSS για τις νεότερες προσθήκες.',
   pageSingular: 'σελίδα',
   pagePlural: 'σελίδες',

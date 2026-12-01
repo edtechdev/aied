@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -190,6 +191,7 @@ const hi: UiStrings = {
     recentlyAddedPages: 'हाल ही में जोड़े गए पृष्ठ',
     recentlyUpdatedConcepts: 'हाल ही में अद्यतन अवधारणाएँ',
     viewAllPages: 'सभी पृष्ठ देखें →',
+    viewAllConcepts: 'सभी अवधारणाएँ देखें →',
     statsArticles: 'लेख',
     statsConcepts: 'अवधारणाएँ',
     statsFaqs: 'सामान्य प्रश्न',

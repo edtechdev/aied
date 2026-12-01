@@ -34,16 +34,16 @@ const en: HomeStrings = {
   h1: '教育中的人工智能知识库',
   introHtml: `欢迎来到教育中的人工智能知识库，这是一个关于<a href="/aied/concepts/ai-education/">教育中的人工智能</a>的免费公共资源，面向从事教学、学习、设计或管理工作的人。它汇总并综合了近期开放获取的教育研究。页面由 AI 智能体撰写和更新，并由网站开发者提供编辑指导。`,
   navHeading: '在站内浏览',
-  navHtml: `在左侧边栏浏览按主题分组的索引，或<a href="/aied/search">搜索</a>某个主题。文章页面把一篇论文提炼为研究目的、方法和发现；概念页面汇集研究对某个概念的论述，并链接到其依据的研究。若想从问题入手，<a href="/aied/faq">常见问题</a>涵盖访客最先提出的问题，例如课程的人工智能政策或是否该使用 AI 检测工具。若想从工具入手，<a href="/aied/resources">资源页面</a>列出免费工具和资料集，并标明每件的制作者和费用。上方的概念图把这一领域分为十二个主题，并以<a href="/aied/concepts/ai-education/">教育中的人工智能</a>为中心节点。`,
+  navHtml: `在左侧边栏浏览按主题分组的索引，打开<a href="/aied/concepts/">概念索引</a>，或<a href="/aied/search">搜索</a>某个主题。文章页面把一篇论文提炼为研究目的、方法和发现；概念页面汇集研究对某个概念的论述，并链接到其依据的研究。若想从问题入手，<a href="/aied/faq">常见问题</a>涵盖访客最先提出的问题，例如课程的人工智能政策或是否该使用 AI 检测工具。若想从工具入手，<a href="/aied/resources">资源页面</a>列出免费工具和资料集，并标明每件的制作者和费用。上方的概念图把这一领域分为十二个主题，并以<a href="/aied/concepts/ai-education/">教育中的人工智能</a>为中心节点。`,
   chatHeading: '与知识库对话',
-  chatHtml: `整个知识库也以机器可读的文件发布，因此你可以把 AI 聊天机器人或智能体指向它，得到引用相关页面的答案。<a href="/aied/ai">提示词在这里</a>。新页面会进入<a href="/aied/journal">日志</a>，其中有 <a href="/aied/rss.xml">RSS 订阅</a>。离线阅读可下载 <a href="/aied/aied.epub">EPUB</a> 或 <a href="/aied/aied.pdf">PDF</a>。`,
+  chatHtml: `整个知识库也以机器可读的文件发布，因此你可以把 AI 聊天机器人或智能体指向它，得到引用相关页面的答案。<a href="/aied/ai">提示词在这里</a>。新页面会进入<a href="/aied/journal">日志</a>，其中有 <a href="/aied/rss.xml">RSS 订阅</a>。每周简报<a href="/aied/news/">AIEd Research Weekly Update</a>说明这些增补对教师、开发者、研究者和管理者意味着什么。离线阅读可下载 <a href="/aied/aied.epub">EPUB</a> 或 <a href="/aied/aied.pdf">PDF</a>。`,
   startingHeading: '按读者推荐的入门概念',
   startingIntro: '请从与你角色相符的分组开始。',
   groups: [
     {
       id: 'essential-concepts',
       heading: '核心概念',
-      html: `<a href="/aied/concepts/ai-literacy/">人工智能素养</a>、<a href="/aied/concepts/misconceptions/">关于 AI 的常见误解</a>、<a href="/aied/concepts/agentic-ai/">智能体式 AI</a>、<a href="/aied/concepts/cognitive-offloading/">认知卸载</a>，以及<a href="/aied/concepts/interpreting-and-applying-aied-research/">如何解读和应用这些研究</a>，包括为什么单项研究很少能为一个问题下定论。`,
+      html: `<a href="/aied/concepts/ai-literacy/">人工智能素养</a>、<a href="/aied/concepts/misconceptions/">关于 AI 的常见误解</a>、<a href="/aied/concepts/agentic-ai/">智能体式 AI</a>、<a href="/aied/concepts/cognitive-offloading/">认知卸载</a>，以及<a href="/aied/concepts/interpreting-and-applying-aied-research/">如何解读和应用这些研究</a>，包括为什么单项研究很少能为一个问题下定论。 <a href="/aied/concepts/">完整列表</a>涵盖所有主题。`,
     },
     {
       id: 'instructors',

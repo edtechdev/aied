@@ -91,7 +91,7 @@ const da: AiStrings = {
   ],
   corpusHeading: 'Hvad vidensbasen indeholder',
   corpusHtml1: `Over tusinde forskningsresuméer dækker vejledning og AI-vejledere, vurdering og feedback, akademisk redelighed, AI-dannelse, underviser- og fakultetsudvikling, ligestilling og tilgængelighed, privatliv, politik og styring samt læringsvidenskabelige emner som kognitiv udflytning og den studerendes motivation. Hvert resumé slutter med den fulde kildeangivelse og et link til originalen, så din assistent kan videregive kilden.`,
-  corpusHtml2: `Tre slags sider besvarer forskellige spørgsmål: begrebssider sammenfatter, hvad forskningen siger om én idé, og linker til undersøgelserne bag den, artikelsider dækker én artikel ad gangen, og FAQ\'erne besvarer praktiske spørgsmål fra undervisere og administratorer. Bed om en begrebsside, når du vil have et overblik, og om artiklerne bag den, når du vil have evidensen.`,
+  corpusHtml2: `Tre slags sider besvarer forskellige spørgsmål: <a href=\"/aied/concepts/\">begrebssider</a> sammenfatter, hvad forskningen siger om én idé, og linker til undersøgelserne bag den, artikelsider dækker én artikel ad gangen, og FAQ\'erne besvarer praktiske spørgsmål fra undervisere og administratorer. Bed om en begrebsside, når du vil have et overblik, og om artiklerne bag den, når du vil have evidensen.`,
   answeredHeading: 'Spørgsmål, der allerede er besvaret',
   answeredIntro: 'Mange af de spørgsmål, folk stiller til en AI først, er allerede besvaret her fra hånden, med forskningen vedhæftet:',
   answeredLinks: [

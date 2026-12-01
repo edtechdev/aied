@@ -94,7 +94,7 @@ const vi: AiStrings = {
   ],
   corpusHeading: 'Cơ sở tri thức có những gì',
   corpusHtml1: `Hơn một nghìn bản tóm tắt nghiên cứu bao quát các chủ đề về gia sư và gia sư AI, đánh giá và phản hồi, liêm chính học thuật, trình độ AI, phát triển đội ngũ giảng dạy, công bằng và khả năng tiếp cận, quyền riêng tư, chính sách và quản trị, cùng các chủ đề về khoa học học tập như giảm tải nhận thức và động lực của người học. Mỗi bản tóm tắt đều kết thúc bằng trích dẫn đầy đủ và liên kết đến bài báo gốc, để trợ lý của bạn có thể chuyển tiếp phần tham khảo.`,
-  corpusHtml2: `Ba loại trang trả lời những câu hỏi khác nhau: các trang khái niệm tóm tắt những gì nghiên cứu nói về một ý tưởng và liên kết đến các nghiên cứu đứng sau nó, các trang bài viết đề cập từng bài báo một, và các FAQ trả lời những câu hỏi thực tiễn từ giảng viên và nhà quản lý. Hãy hỏi về trang khái niệm khi bạn muốn một cái nhìn tổng quan, và về các bài báo đứng sau nó khi bạn muốn bằng chứng.`,
+  corpusHtml2: `Ba loại trang trả lời những câu hỏi khác nhau: <a href="/aied/concepts/">các trang khái niệm</a> tóm tắt những gì nghiên cứu nói về một ý tưởng và liên kết đến các nghiên cứu đứng sau nó, các trang bài viết đề cập từng bài báo một, và các FAQ trả lời những câu hỏi thực tiễn từ giảng viên và nhà quản lý. Hãy hỏi về trang khái niệm khi bạn muốn một cái nhìn tổng quan, và về các bài báo đứng sau nó khi bạn muốn bằng chứng.`,
   answeredHeading: 'Những câu hỏi đã có sẵn câu trả lời',
   answeredIntro:
     'Nhiều câu hỏi mà mọi người thường hỏi AI trước tiên đã được trả lời ở đây một cách thủ công, kèm theo cả nghiên cứu:',

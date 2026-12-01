@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts?: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -191,6 +192,7 @@ const vi: UiStrings = {
     recentlyAddedPages: 'Trang vừa được thêm',
     recentlyUpdatedConcepts: 'Khái niệm vừa cập nhật',
     viewAllPages: 'Xem tất cả các trang →',
+    viewAllConcepts: 'Xem tất cả các khái niệm →',
     statsArticles: 'bài viết',
     statsConcepts: 'khái niệm',
     statsFaqs: 'FAQ',

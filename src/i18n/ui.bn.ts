@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts?: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -191,6 +192,7 @@ const bn: UiStrings = {
     recentlyAddedPages: 'সাম্প্রতিক যোগ হওয়া পৃষ্ঠা',
     recentlyUpdatedConcepts: 'সাম্প্রতিক হালনাগাদ হওয়া ধারণা',
     viewAllPages: 'সব পৃষ্ঠা দেখুন →',
+    viewAllConcepts: 'সব ধারণা দেখুন →',
     statsArticles: 'নিবন্ধ',
     statsConcepts: 'ধারণা',
     statsFaqs: 'প্রশ্নোত্তর',

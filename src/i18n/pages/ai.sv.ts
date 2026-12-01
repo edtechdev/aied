@@ -94,7 +94,7 @@ const sv: AiStrings = {
   ],
   corpusHeading: 'Vad kunskapsbasen innehåller',
   corpusHtml1: `Över tusen forskningssammanfattningar täcker handledning och AI-handledare, bedömning och återkoppling, akademisk redlighet, AI-kompetens, lärar- och fakultetsutveckling, jämlikhet och tillgänglighet, integritet, policy och styrning, samt ämnen inom lärarvetenskapen som kognitiv avlastning och inlärningsmotivation. Varje sammanfattning slutar med fullständig källhänvisning och en länk till originalstudien, så att din assistent kan vidarebefordra referensen.`,
-  corpusHtml2: `Tre slags sidor besvarar olika frågor: begreppssidor sammanfattar vad forskningen säger om en idé och länkar till studierna bakom den, artikelsidor behandlar en studie i taget, och de vanliga frågorna besvarar praktiska frågor från lärare och administratörer. Fråga efter en begreppssida när du vill ha en översikt, och efter artiklarna bakom den när du vill ha evidensen.`,
+  corpusHtml2: `Tre slags sidor besvarar olika frågor: <a href="/aied/concepts/">begreppssidor</a> sammanfattar vad forskningen säger om en idé och länkar till studierna bakom den, artikelsidor behandlar en studie i taget, och de vanliga frågorna besvarar praktiska frågor från lärare och administratörer. Fråga efter en begreppssida när du vill ha en översikt, och efter artiklarna bakom den när du vill ha evidensen.`,
   answeredHeading: 'Frågor som redan är besvarade',
   answeredIntro:
     'Många av de frågor som människor först ställer till en AI har redan besvarats här för hand, med forskningen bifogad:',

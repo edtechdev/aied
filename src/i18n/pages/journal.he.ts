@@ -9,7 +9,7 @@ const he: JournalStrings = {
   title: 'יומן',
   h1: 'יומן',
   introTemplate:
-    'אינדקס בסדר כרונולוגי הפוך של כל המאמרים ({articles}), המושגים ({concepts}), השאלות הנפוצות ({faqs}) והמשאבים ({resources}) במאגר הידע. {rss}',
+    'אינדקס בסדר כרונולוגי הפוך של כל המאמרים ({articles}), המושגים ({concepts}), השאלות הנפוצות ({faqs}) והמשאבים ({resources}) במאגר הידע. התוספות האלה מסוכמות מדי שבוע בעלון <a href="/aied/news/">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'הירשמו לפיד ה-RSS כדי לקבל את התוספות האחרונות.',
   pageSingular: 'עמוד',
   pagePlural: 'עמודים',

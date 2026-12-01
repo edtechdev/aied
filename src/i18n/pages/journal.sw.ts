@@ -26,7 +26,7 @@ const sw: JournalStrings = {
   title: 'Jarida',
   h1: 'Jarida',
   introTemplate:
-    'Fahirisi ya makala {articles}, dhana {concepts}, FAQ {faqs} na rasilimali {resources} katika hifadhi ya maarifa, zilizopangwa kuanzia jipya hadi ya zamani. {rss}',
+    'Fahirisi ya makala {articles}, dhana {concepts}, FAQ {faqs} na rasilimali {resources} katika hifadhi ya maarifa, zilizopangwa kuanzia jipya hadi ya zamani. Nyongeza hizo hizo hufupishwa kila wiki katika <a href=\"/aied/news/\">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Jisajili kwenye mlisho wa RSS kupata nyongeza mpya.',
   pageSingular: 'ukurasa',
   pagePlural: 'kurasa',

@@ -26,7 +26,7 @@ const uk: JournalStrings = {
   title: 'Журнал',
   h1: 'Журнал',
   introTemplate:
-    'Індекс у зворотному хронологічному порядку всіх {articles} статей, {concepts} концепцій, {faqs} поширених питань і {resources} ресурсів у базі знань. {rss}',
+    'Індекс у зворотному хронологічному порядку всіх {articles} статей, {concepts} концепцій, {faqs} поширених питань і {resources} ресурсів у базі знань. Ті самі доповнення щотижня підсумовуються в <a href="/aied/news/">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Підпишіться на RSS-стрічку, щоб стежити за новими додаваннями.',
   pageSingular: 'сторінка',
   pagePlural: 'сторінок',

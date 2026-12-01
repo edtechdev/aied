@@ -91,7 +91,7 @@ const sw: AiStrings = {
   ],
   corpusHeading: 'Kilicho ndani ya hifadhi ya maarifa',
   corpusHtml1: `Zaidi ya muhtasari elfu moja wa utafiti hushughulikia ualimu na walimu wa akili bandia, tathmini na maoni, uadilifu wa kitaaluma, ujuzi wa akili bandia, maendeleo ya waalimu na wafanyikazi wa masomo, usawa na upatikanaji, faragha, sera na utawala, na mada za sayansi ya kujifunza kama vile upunguzaji wa mzigo wa kiakili na motisha ya wanafunzi. Kila muhtasari unaisha kwa marejeo kamili na kiungo cha karatasi asili, kwa hivyo msaidizi wako anaweza kupitisha rejea hiyo.`,
-  corpusHtml2: `Aina tatu za kurasa hujibu maswali tofauti: kurasa za dhana hufupisha kile utafiti unasema kuhusu wazo moja na huweka viungo vya utafiti unaozitegemea, kurasa za makala hushughulikia karatasi moja kwa wakati, na FAQ hujibu maswali ya vitendo kutoka kwa waalimu na wasimamizi. Omba ukurasa wa dhana unapotaka muhtasari, na makala yaliyo nyuma yake unapotaka ushahidi.`,
+  corpusHtml2: `Aina tatu za kurasa hujibu maswali tofauti: <a href=\"/aied/concepts/\">kurasa za dhana</a> hufupisha kile utafiti unasema kuhusu wazo moja na huweka viungo vya utafiti unaozitegemea, kurasa za makala hushughulikia karatasi moja kwa wakati, na FAQ hujibu maswali ya vitendo kutoka kwa waalimu na wasimamizi. Omba ukurasa wa dhana unapotaka muhtasari, na makala yaliyo nyuma yake unapotaka ushahidi.`,
   answeredHeading: 'Maswali ambayo tayari yamejibiwa',
   answeredIntro: 'Mengi ya maswali watu wanaouliza kwa akili bandia kwanza yamejibiwa hapa kwa mikono, na utafiti umeambatanishwa:',
   answeredLinks: [

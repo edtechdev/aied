@@ -94,7 +94,7 @@ const fi: AiStrings = {
   ],
   corpusHeading: 'Mitä tietopankki sisältää',
   corpusHtml1: `Yli tuhat tutkimustiivistelmää kattaa ohjauksen ja tekoälytuutorit, arvioinnin ja palautteen, akateemisen rehellisyyden, tekoälylukutaidon, opettajien ja opetushenkilöstön kehittymisen, tasa-arvon ja saavutettavuuden, yksityisyyden, käytännöt ja ohjausjärjestelmän sekä oppimistieteeseen liittyvät aiheet, kuten kognitiivisen ulkoistamisen ja oppijan motivaation. Jokainen tiivistelmä päättyy täyteen lähdeviitteeseen ja linkkiin alkuperäiseen tutkimukseen, joten avustajasi voi välittää viitteen eteenpäin.`,
-  corpusHtml2: `Kolmenlaiset sivut vastaavat erilaisiin kysymyksiin: käsitesivut tiivistävät sen, mitä tutkimus sanoo yhdestä ideasta, ja linkittävät niiden taustalla oleviin tutkimuksiin, artikkelisivut käsittelevät yhtä tutkimusta kerrallaan ja UKK:t vastaavat opettajien ja hallintohenkilöiden käytännön kysymyksiin. Pyydä käsitesivua, kun haluat yleiskuvan, ja sen taustalla olevia artikkeleita, kun haluat näytön.`,
+  corpusHtml2: `Kolmenlaiset sivut vastaavat erilaisiin kysymyksiin: <a href="/aied/concepts/">käsitesivut</a> tiivistävät sen, mitä tutkimus sanoo yhdestä ideasta, ja linkittävät niiden taustalla oleviin tutkimuksiin, artikkelisivut käsittelevät yhtä tutkimusta kerrallaan ja UKK:t vastaavat opettajien ja hallintohenkilöiden käytännön kysymyksiin. Pyydä käsitesivua, kun haluat yleiskuvan, ja sen taustalla olevia artikkeleita, kun haluat näytön.`,
   answeredHeading: 'Kysymykset, joihin on jo vastattu',
   answeredIntro:
     'Moniin kysymyksiin, jotka ihmiset esittävät ensin tekoälylle, on täällä jo vastattu käsin tutkimus liitteenä:',

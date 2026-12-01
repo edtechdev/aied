@@ -94,7 +94,7 @@ const ro: AiStrings = {
   ],
   corpusHeading: 'Ce conține baza de cunoștințe',
   corpusHtml1: `Peste o mie de sinteze de cercetare acoperă tutoriatul și tutorii AI, evaluarea și feedback-ul, integritatea academică, cultura despre AI, dezvoltarea profesională a cadrelor didactice, echitatea și accesibilitatea, confidențialitatea, politica și guvernanța, precum și subiecte din știința învățării, cum ar fi descărcarea cognitivă și motivația învățăceilor. Fiecare sinteză se încheie cu citarea completă și un link către lucrarea originală, astfel încât asistentul tău poate transmite referința mai departe.`,
-  corpusHtml2: `Trei tipuri de pagini răspund la întrebări diferite: paginile de concepte rezumă ce spune cercetarea despre o idee și leagă studiile din spatele ei, paginile de articole acoperă câte o lucrare la rând, iar FAQ-urile răspund la întrebări practice din partea cadrelor didactice și a administratorilor. Cere o pagină de concepte când vrei o imagine de ansamblu și articolele din spatele ei când vrei dovezile.`,
+  corpusHtml2: `Trei tipuri de pagini răspund la întrebări diferite: <a href="/aied/concepts/">paginile de concepte</a> rezumă ce spune cercetarea despre o idee și leagă studiile din spatele ei, paginile de articole acoperă câte o lucrare la rând, iar FAQ-urile răspund la întrebări practice din partea cadrelor didactice și a administratorilor. Cere o pagină de concepte când vrei o imagine de ansamblu și articolele din spatele ei când vrei dovezile.`,
   answeredHeading: 'Întrebări la care s-a răspuns deja',
   answeredIntro:
     'Multe dintre întrebările pe care oamenii le pun mai întâi unui AI au primit deja aici răspuns, făcut de mână, cu cercetarea atașată:',

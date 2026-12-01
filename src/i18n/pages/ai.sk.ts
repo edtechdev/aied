@@ -91,7 +91,7 @@ const sk: AiStrings = {
   ],
   corpusHeading: 'Čo je vo vedeckej databáze',
   corpusHtml1: `Viac ako tisíc výskumných zhrnutí pokrýva doučovanie a AI tutorov, hodnotenie a spätnú väzbu, akademickú integritu, počítačovú gramotnosť v oblasti AI, rozvoj učiteľov a fakúlt, rovnosť a prístupnosť, súkromie, politiku a riadenie a témy učebných vied, ako sú kognitívne odľahčenie a motivácia študentov. Každé zhrnutie končí úplnou citáciou a odkazom na pôvodnú prácu, takže váš asistent môže odkaz postúpiť ďalej.`,
-  corpusHtml2: `Tri druhy stránok odpovedajú na rôzne otázky: stránky pojmov zhrňujú to, čo výskum hovorí o jednej myšlienke, a odkazujú na štúdie za nimi, stránky článkov sa zaoberajú vždy jednou prácou a často kladené otázky odpovedajú na praktické otázky od vyučujúcich a správcov. Ak chcete prehľad, požiadajte o stránku pojmov; ak chcete dôkazy, požiadajte o články za ňou.`,
+  corpusHtml2: `Tri druhy stránok odpovedajú na rôzne otázky: <a href="/aied/concepts/">stránky pojmov</a> zhrňujú to, čo výskum hovorí o jednej myšlienke, a odkazujú na štúdie za nimi, stránky článkov sa zaoberajú vždy jednou prácou a často kladené otázky odpovedajú na praktické otázky od vyučujúcich a správcov. Ak chcete prehľad, požiadajte o stránku pojmov; ak chcete dôkazy, požiadajte o články za ňou.`,
   answeredHeading: 'Otázky, na ktoré už máme odpovede',
   answeredIntro: 'Mnohé otázky, ktoré ľudia pýtajú AI ako prvé, tu už boli zodpovedané ručne, s pripojeným výskumom:',
   answeredLinks: [

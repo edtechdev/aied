@@ -26,7 +26,7 @@ const ur: JournalStrings = {
   title: 'جریدہ',
   h1: 'جریدہ',
   introTemplate:
-    'علمی ذخیرے میں موجود تمام {articles} مضامین، {concepts} تصورات، {faqs} عمومی سوالات اور {resources} وسائل کا الٹی تاریخی انڈیکس۔ {rss}',
+    'علمی ذخیرے میں موجود تمام {articles} مضامین، {concepts} تصورات، {faqs} عمومی سوالات اور {resources} وسائل کا الٹی تاریخی انڈیکس۔ یہی اضافے ہفتہ وار <a href=\"/aied/news/\">AIEd Research Weekly Update</a> میں خلاصہ کیے جاتے ہیں۔ {rss}',
   rssLabel: 'نئے اضافے حاصل کرنے کے لیے RSS فیڈ کی رکنیت لیں۔',
   pageSingular: 'صفحہ',
   pagePlural: 'صفحات',

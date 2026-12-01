@@ -26,7 +26,7 @@ const cs: FaqStrings = {
   title: 'FAQ',
   h1: 'Často kladené otázky',
   introHtml:
-    'Tato sekce odpovídá na běžné otázky o <strong>AI ve vzdělávání</strong> — co výzkum říká o tom, jak AI ovlivňuje výuku a učení, a jak pedagogové, vyučující a návrháři výuky mohou tyto důkazy uvést do praxe. Každá odpověď destiluje zjištění z výzkumu shrnutého v této znalostní bázi a spojuje otázku s příslušnými pojmy a články pro hlubší čtení.',
+    'Tato sekce odpovídá na běžné otázky o <strong>AI ve vzdělávání</strong> — co výzkum říká o tom, jak AI ovlivňuje výuku a učení, a jak pedagogové, vyučující a návrháři výuky mohou tyto důkazy uvést do praxe. Každá odpověď destiluje zjištění z výzkumu shrnutého v této znalostní bázi a spojuje otázku s příslušnými <a href="/aied/concepts/">pojmy</a> a články pro hlubší čtení.',
   assistantHtml:
     'Máte otázku, na kterou tu není odpověď? Zeptejte se svého vlastního asistenta AI pomocí stránky <a href="/aied/ai">Použití této znalostní báze s vlastním asistentem AI</a>, která ukazuje, jak nasměrovat agenta na úplný katalog, aby odpovídal na základě zdrojů a citací.',
   empty: 'Zatím žádná FAQ.',

@@ -26,7 +26,7 @@ const sk: JournalStrings = {
   title: 'Zoznam noviniek',
   h1: 'Zoznam noviniek',
   introTemplate:
-    'Index všetkých {articles} článkov, {concepts} pojmov, {faqs} často kladených otázok a {resources} zdrojov vo vedeckej databáze v obrátenom chronologickom poradí. {rss}',
+    'Index všetkých {articles} článkov, {concepts} pojmov, {faqs} často kladených otázok a {resources} zdrojov vo vedeckej databáze v obrátenom chronologickom poradí. Tie isté prírastky sú každý týždeň zhrnuté v <a href=\"/aied/news/\">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Prihláste sa na odber RSS kanála pre najnovšie prídavky.',
   pageSingular: 'stránka',
   pagePlural: 'stránok',

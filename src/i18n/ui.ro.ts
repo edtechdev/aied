@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -191,6 +192,7 @@ const ro: UiStrings = {
     recentlyAddedPages: 'Pagini adăugate recent',
     recentlyUpdatedConcepts: 'Concepte actualizate recent',
     viewAllPages: 'Vezi toate paginile →',
+    viewAllConcepts: 'Vezi toate conceptele →',
     statsArticles: 'articole',
     statsConcepts: 'concepte',
     statsFaqs: 'FAQ',

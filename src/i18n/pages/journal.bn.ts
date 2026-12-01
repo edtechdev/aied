@@ -26,7 +26,7 @@ const bn: JournalStrings = {
   title: 'জার্নাল',
   h1: 'জার্নাল',
   introTemplate:
-    'নলেজ বেসের সব {articles}টি নিবন্ধ, {concepts}টি ধারণা, {faqs}টি প্রশ্নোত্তর ও {resources}টি রিসোর্সের বিপরীত-কালানুক্রমিক সূচক। {rss}',
+    'নলেজ বেসের সব {articles}টি নিবন্ধ, {concepts}টি ধারণা, {faqs}টি প্রশ্নোত্তর ও {resources}টি রিসোর্সের বিপরীত-কালানুক্রমিক সূচক। একই সংযোজনগুলো প্রতি সপ্তাহে <a href=\"/aied/news/\">AIEd Research Weekly Update</a>-এ সারসংক্ষেপ করা হয়। {rss}',
   rssLabel: 'নতুন যোগ হওয়ার জন্য RSS ফিড সাবস্ক্রাইব করুন।',
   pageSingular: 'পৃষ্ঠা',
   pagePlural: 'পৃষ্ঠা',

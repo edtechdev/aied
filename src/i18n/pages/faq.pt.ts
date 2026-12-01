@@ -26,7 +26,7 @@ const pt: FaqStrings = {
   title: 'Perguntas frequentes',
   h1: 'Perguntas frequentes',
   introHtml:
-    'Esta seção responde a perguntas comuns sobre <strong>IA na educação</strong> — o que a pesquisa diz sobre como a IA afeta o ensino e a aprendizagem, e como educadores, professores e designers instrucionais podem colocar essas evidências em prática. Cada resposta destila achados da pesquisa resumida ao longo de toda esta base de conhecimento, conectando a pergunta aos conceitos e artigos relevantes para uma leitura mais aprofundada.',
+    'Esta seção responde a perguntas comuns sobre <strong>IA na educação</strong> — o que a pesquisa diz sobre como a IA afeta o ensino e a aprendizagem, e como educadores, professores e designers instrucionais podem colocar essas evidências em prática. Cada resposta destila achados da pesquisa resumida ao longo de toda esta base de conhecimento, conectando a pergunta aos <a href=\"/aied/concepts/\">conceitos</a> e artigos relevantes para uma leitura mais aprofundada.',
   assistantHtml:
     'Tem uma pergunta que não é respondida aqui? Pergunte ao seu próprio assistente de IA usando a página <a href="/aied/ai">Use esta base de conhecimento com o seu próprio assistente de IA</a>, que mostra como apontar um agente para o catálogo completo e obter respostas fundamentadas e com citações.',
   empty: 'Ainda não há perguntas frequentes.',

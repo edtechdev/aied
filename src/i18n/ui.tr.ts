@@ -70,6 +70,7 @@ const tr: UiStrings = {
     recentlyAddedPages: 'Son Eklenen Sayfalar',
     recentlyUpdatedConcepts: 'Son Güncellenen Kavramlar',
     viewAllPages: 'Tüm sayfaları gör →',
+    viewAllConcepts: 'Tüm kavramları gör →',
     statsArticles: 'makale',
     statsConcepts: 'kavram',
     statsFaqs: 'SSS',

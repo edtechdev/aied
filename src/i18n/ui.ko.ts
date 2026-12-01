@@ -82,6 +82,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -184,6 +185,7 @@ const ko: UiStrings = {
     recentlyAddedPages: '최근 추가된 문서',
     recentlyUpdatedConcepts: '최근 갱신된 개념',
     viewAllPages: '모든 문서 보기 →',
+    viewAllConcepts: '모든 개념 보기 →',
     statsArticles: '문서',
     statsConcepts: '개념',
     statsFaqs: 'FAQ',

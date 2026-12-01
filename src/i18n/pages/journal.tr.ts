@@ -9,7 +9,7 @@ const tr: JournalStrings = {
   title: 'Günlük',
   h1: 'Günlük',
   introTemplate:
-    'Bilgi tabanındaki tüm {articles} makalenin, {concepts} kavramın, {faqs} SSS’nin ve {resources} kaynağın ters kronolojik dizini. {rss}',
+    'Bilgi tabanındaki tüm {articles} makalenin, {concepts} kavramın, {faqs} SSS’nin ve {resources} kaynağın ters kronolojik dizini. Aynı eklemeler her hafta <a href="/aied/news/">AIEd Research Weekly Update</a> bülteninde özetlenir. {rss}',
   rssLabel: 'Son eklemeler için RSS beslemesine abone olun.',
   pageSingular: 'sayfa',
   pagePlural: 'sayfa',

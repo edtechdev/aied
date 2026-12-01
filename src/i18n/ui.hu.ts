@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -191,6 +192,7 @@ const hu: UiStrings = {
     recentlyAddedPages: 'Nemrég hozzáadott oldalak',
     recentlyUpdatedConcepts: 'Nemrég frissített fogalmak',
     viewAllPages: 'Összes oldal megtekintése →',
+    viewAllConcepts: 'Összes fogalom megtekintése →',
     statsArticles: 'cikk',
     statsConcepts: 'fogalom',
     statsFaqs: 'GYIK',

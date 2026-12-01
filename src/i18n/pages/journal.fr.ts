@@ -26,7 +26,7 @@ const fr: JournalStrings = {
   title: 'Journal',
   h1: 'Journal',
   introTemplate:
-    'Index antichronologique de tous les {articles} articles, {concepts} concepts, {faqs} FAQ et {resources} ressources de la base de connaissances. {rss}',
+    'Index antichronologique de tous les {articles} articles, {concepts} concepts, {faqs} FAQ et {resources} ressources de la base de connaissances. Ces mêmes ajouts sont résumés chaque semaine dans la <a href="/aied/news/">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'S\'abonner au flux RSS pour être informé des dernières nouveautés.',
   pageSingular: 'page',
   pagePlural: 'pages',

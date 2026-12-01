@@ -26,7 +26,7 @@ const cs: JournalStrings = {
   title: 'Deník',
   h1: 'Deník',
   introTemplate:
-    'Index v obráceném chronologickém pořadí všech {articles} článků, {concepts} pojmů, {faqs} FAQ a {resources} zdrojů v znalostní bázi. {rss}',
+    'Index v obráceném chronologickém pořadí všech {articles} článků, {concepts} pojmů, {faqs} FAQ a {resources} zdrojů v znalostní bázi. Stejné přírůstky shrnuje každý týden <a href="/aied/news/">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Přihlaste se k odběru RSS kanálu a sledujte nové přírůstky.',
   pageSingular: 'stránka',
   pagePlural: 'stránek',

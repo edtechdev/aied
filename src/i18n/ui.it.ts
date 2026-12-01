@@ -70,6 +70,7 @@ const it: UiStrings = {
     recentlyAddedPages: 'Pagine aggiunte di recente',
     recentlyUpdatedConcepts: 'Concetti aggiornati di recente',
     viewAllPages: 'Vedi tutte le pagine →',
+    viewAllConcepts: 'Vedi tutti i concetti →',
     statsArticles: 'articoli',
     statsConcepts: 'concetti',
     statsFaqs: 'FAQ',

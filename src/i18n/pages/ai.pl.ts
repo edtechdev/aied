@@ -94,7 +94,7 @@ const pl: AiStrings = {
   ],
   corpusHeading: 'Co znajduje się w bazie wiedzy',
   corpusHtml1: `Ponad tysiąc streszczeń badań obejmuje tutoring i tutorów AI, ocenę i informację zwrotną, uczciwość akademicką, alfabet AI, rozwój nauczycieli i kadry dydaktycznej, równość i dostępność, prywatność, politykę i zarządzanie oraz zagadnienia z nauk o uczeniu się, takie jak odciążanie poznawcze i motywacja ucznia. Każde streszczenie kończy się pełnym cytatem i linkiem do oryginalnego artykułu, więc asystent może przekazać odwołanie dalej.`,
-  corpusHtml2: `Trzy rodzaje stron odpowiadają na różne pytania: strony pojęć streszczają to, co badania mówią o jednej idei, i linkują do leżących u ich podstaw badań, strony artykułów omawiają po jednym artykule naukowym, a FAQ odpowiadają na praktyczne pytania nauczycieli i administratorów. Poproś o stronę pojęć, gdy chcesz przejrzeć temat, a o artykuły, na których się opiera, gdy chcesz zobaczyć dowody.`,
+  corpusHtml2: `Trzy rodzaje stron odpowiadają na różne pytania: <a href="/aied/concepts/">strony pojęć</a> streszczają to, co badania mówią o jednej idei, i linkują do leżących u ich podstaw badań, strony artykułów omawiają po jednym artykule naukowym, a FAQ odpowiadają na praktyczne pytania nauczycieli i administratorów. Poproś o stronę pojęć, gdy chcesz przejrzeć temat, a o artykuły, na których się opiera, gdy chcesz zobaczyć dowody.`,
   answeredHeading: 'Pytania, które już mają odpowiedzi',
   answeredIntro:
     'Wiele pytań, które ludzie zadają najpierw AI, ma tu już odpowiedź przygotowaną ręcznie, wraz z badaniami:',

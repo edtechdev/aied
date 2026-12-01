@@ -59,7 +59,7 @@ const it: AiStrings = {
   ],
   corpusHeading: 'Che cosa contiene la base di conoscenze',
   corpusHtml1: `Oltre mille sintesi di ricerca coprono tutoraggio e tutor IA, valutazione e feedback, integrità accademica, alfabetizzazione sull’IA, sviluppo di docenti e faculty, equità e accessibilità, privacy, politica e governance, e argomenti di scienze dell’apprendimento come scaricamento cognitivo e motivazione dello studente. Ogni sintesi si chiude con la citazione completa e un link all’articolo originale, così il tuo assistente può passare il riferimento.`,
-  corpusHtml2: `Tre tipi di pagina rispondono a domande diverse: le pagine concetto sintetizzano ciò che la ricerca dice su un’idea e collegano gli studi dietro di essa, le pagine articolo coprono un articolo alla volta, e le FAQ rispondono a domande pratiche di docenti e amministratori. Chiedi una pagina concetto quando vuoi una panoramica, e gli articoli dietro di essa quando vuoi l’evidenza.`,
+  corpusHtml2: `Tre tipi di pagina rispondono a domande diverse: le <a href="/aied/concepts/">pagine concetto</a> sintetizzano ciò che la ricerca dice su un’idea e collegano gli studi dietro di essa, le pagine articolo coprono un articolo alla volta, e le FAQ rispondono a domande pratiche di docenti e amministratori. Chiedi una pagina concetto quando vuoi una panoramica, e gli articoli dietro di essa quando vuoi l’evidenza.`,
   answeredHeading: 'Domande già risposte',
   answeredIntro: 'Molte delle domande che si pongono per prime a un’IA sono già state risposte qui a mano, con la ricerca allegata:',
   answeredLinks: [

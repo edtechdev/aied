@@ -26,7 +26,7 @@ const bg: JournalStrings = {
   title: 'Дневник',
   h1: 'Дневник',
   introTemplate:
-    'Индекс в обратен хронологичен ред на всички {articles} статии, {concepts} понятия, {faqs} ЧЗВ и {resources} ресурса в базата знания. {rss}',
+    'Индекс в обратен хронологичен ред на всички {articles} статии, {concepts} понятия, {faqs} ЧЗВ и {resources} ресурса в базата знания. Същите допълнения се обобщават седмично в <a href="/aied/news/">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Абонирайте се за RSS емисията за най-новите добавления.',
   pageSingular: 'страница',
   pagePlural: 'страници',

@@ -26,7 +26,7 @@ const id: JournalStrings = {
   title: 'Jurnal',
   h1: 'Jurnal',
   introTemplate:
-    'Indeks kronologis-terbalik dari semua {articles} artikel, {concepts} konsep, {faqs} FAQ dan {resources} sumber daya di basis pengetahuan ini. {rss}',
+    'Indeks kronologis-terbalik dari semua {articles} artikel, {concepts} konsep, {faqs} FAQ dan {resources} sumber daya di basis pengetahuan ini. Tambahan yang sama diringkas setiap pekan dalam buletin <a href="/aied/news/">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Berlangganan umpan RSS untuk tambahan terbaru.',
   pageSingular: 'halaman',
   pagePlural: 'halaman',

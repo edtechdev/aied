@@ -91,7 +91,7 @@ const id: AiStrings = {
   ],
   corpusHeading: 'Apa saja yang terdapat dalam basis pengetahuan',
   corpusHtml1: `Lebih dari seribu ringkasan riset mencakup tutor dan tutor AI, asesmen dan umpan balik, integritas akademik, literasi AI, pengembangan dosen dan guru, kesetaraan dan aksesibilitas, privasi, kebijakan dan tata kelola, serta topik sains pembelajaran seperti pembongkaran kognitif dan motivasi peserta didik. Setiap ringkasan diakhiri dengan kutipan lengkap dan tautan ke makalah aslinya, sehingga asisten Anda bisa meneruskan referensinya.`,
-  corpusHtml2: `Tiga jenis halaman menjawab pertanyaan yang berbeda: halaman konsep meringkas apa yang dikatakan riset tentang satu gagasan dan menautkan studi di baliknya, halaman artikel mengulas satu makalah sekaligus, dan FAQ menjawab pertanyaan praktis dari pengajar dan administrator. Minta halaman konsep bila Anda ingin gambaran umum, dan artikel di baliknya bila Anda ingin buktinya.`,
+  corpusHtml2: `Tiga jenis halaman menjawab pertanyaan yang berbeda: <a href="/aied/concepts/">halaman konsep</a> meringkas apa yang dikatakan riset tentang satu gagasan dan menautkan studi di baliknya, halaman artikel mengulas satu makalah sekaligus, dan FAQ menjawab pertanyaan praktis dari pengajar dan administrator. Minta halaman konsep bila Anda ingin gambaran umum, dan artikel di baliknya bila Anda ingin buktinya.`,
   answeredHeading: 'Pertanyaan yang sudah terjawab',
   answeredIntro: 'Banyak pertanyaan yang biasanya diajukan orang kepada AI sudah dijawab di sini secara manual, dengan risetnya terlampir:',
   answeredLinks: [

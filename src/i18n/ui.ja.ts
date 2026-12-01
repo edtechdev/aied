@@ -82,6 +82,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -184,6 +185,7 @@ const ja: UiStrings = {
     recentlyAddedPages: '最近追加されたページ',
     recentlyUpdatedConcepts: '最近更新された概念',
     viewAllPages: 'すべてのページを見る →',
+    viewAllConcepts: 'すべての概念を見る →',
     statsArticles: '記事',
     statsConcepts: '概念',
     statsFaqs: 'FAQ',

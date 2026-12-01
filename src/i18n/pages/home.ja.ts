@@ -34,9 +34,9 @@ const ja: HomeStrings = {
   h1: '教育におけるAIナレッジベース',
   introHtml: `教育におけるAIナレッジベースへようこそ。これは<a href="/aied/concepts/ai-education/">教育における人工知能</a>に関する無料のパブリックドメインのリソースで、教育・学習・設計・運営に携わる方々に向けたものです。近年のオープンアクセス教育研究を要約し、統合しています。ページはAIエージェントが、サイト開発者の編集上の助言を得ながら執筆・更新しています。`,
   navHeading: 'サイトの見方',
-  navHtml: `左のサイドバーにある分野ごとの索引をたどるか、テーマがあれば<a href="/aied/search">検索</a>してください。記事ページは1本の論文を目的・手法・知見に凝縮し、概念ページは1つの考えについて研究が述べていることを集めて、その根拠となる研究にリンクしています。質問から始めたい場合は、<a href="/aied/faq">FAQ</a>が、コースのAIポリシーやAI検出ツールを使うべきかどうかなど、訪問者がまず尋ねることを扱っています。ツールから始めたい場合は、<a href="/aied/resources">リソースページ</a>に無料のツールとコレクションが並んでおり、それぞれ誰が作り、いくらかかるかが書かれています。上のマップはこの分野を12のまとまりに分けており、<a href="/aied/concepts/ai-education/">教育におけるAI</a>が中心のノードです。`,
+  navHtml: `左のサイドバーにある分野ごとの索引をたどるか、<a href="/aied/concepts/">概念の索引</a>を開くか、テーマがあれば<a href="/aied/search">検索</a>してください。記事ページは1本の論文を目的・手法・知見に凝縮し、概念ページは1つの考えについて研究が述べていることを集めて、その根拠となる研究にリンクしています。質問から始めたい場合は、<a href="/aied/faq">FAQ</a>が、コースのAIポリシーやAI検出ツールを使うべきかどうかなど、訪問者がまず尋ねることを扱っています。ツールから始めたい場合は、<a href="/aied/resources">リソースページ</a>に無料のツールとコレクションが並んでおり、それぞれ誰が作り、いくらかかるかが書かれています。上のマップはこの分野を12のまとまりに分けており、<a href="/aied/concepts/ai-education/">教育におけるAI</a>が中心のノードです。`,
   chatHeading: 'ナレッジベースとチャットする',
-  chatHtml: `ナレッジベース全体は機械可読なファイルとしても公開されているので、AIチャットボットやエージェントをそこに向ければ、ページを出典として示す答えが得られます。<a href="/aied/ai">プロンプトはこちら</a>にあります。新しいページは<a href="/aied/journal">ジャーナル</a>に追加され、<a href="/aied/rss.xml">RSSフィード</a>もあります。オフラインで読むなら、<a href="/aied/aied.epub">EPUB</a>または<a href="/aied/aied.pdf">PDF</a>をダウンロードしてください。`,
+  chatHtml: `ナレッジベース全体は機械可読なファイルとしても公開されているので、AIチャットボットやエージェントをそこに向ければ、ページを出典として示す答えが得られます。<a href="/aied/ai">プロンプトはこちら</a>にあります。新しいページは<a href="/aied/journal">ジャーナル</a>に追加され、<a href="/aied/rss.xml">RSSフィード</a>もあります。週刊ニュースレターの<a href="/aied/news/">AIEd Research Weekly Update</a>では、こうした追加が教員、開発者、研究者、管理者にとって何を意味するかを伝えています。オフラインで読むなら、<a href="/aied/aied.epub">EPUB</a>または<a href="/aied/aied.pdf">PDF</a>をダウンロードしてください。`,
   startingHeading: '対象読者別のおすすめの出発点',
   startingIntro:
     'ご自身の役割に合ったグループから始めてください。',
@@ -44,7 +44,7 @@ const ja: HomeStrings = {
     {
       id: 'essential-concepts',
       heading: '必須の概念',
-      html: `<a href="/aied/concepts/ai-literacy/">AIリテラシー</a>、<a href="/aied/concepts/misconceptions/">AIに関する誤解</a>、<a href="/aied/concepts/agentic-ai/">エージェント型AI</a>、<a href="/aied/concepts/cognitive-offloading/">認知のオフローディング</a>、そして<a href="/aied/concepts/interpreting-and-applying-aied-research/">この研究をどう解釈し応用するか</a>。1つの研究だけでは問いに決着がつかない理由も含みます。`,
+      html: `<a href="/aied/concepts/ai-literacy/">AIリテラシー</a>、<a href="/aied/concepts/misconceptions/">AIに関する誤解</a>、<a href="/aied/concepts/agentic-ai/">エージェント型AI</a>、<a href="/aied/concepts/cognitive-offloading/">認知のオフローディング</a>、そして<a href="/aied/concepts/interpreting-and-applying-aied-research/">この研究をどう解釈し応用するか</a>。1つの研究だけでは問いに決着がつかない理由も含みます。全体の<a href="/aied/concepts/">一覧</a>では、すべての分野を扱っています。`,
     },
     {
       id: 'instructors',

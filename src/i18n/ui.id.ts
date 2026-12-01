@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -190,6 +191,7 @@ const id: UiStrings = {
     recentlyAddedPages: 'Halaman yang Baru Ditambahkan',
     recentlyUpdatedConcepts: 'Konsep yang Baru Diperbarui',
     viewAllPages: 'Lihat semua halaman →',
+    viewAllConcepts: 'Lihat semua konsep →',
     statsArticles: 'artikel',
     statsConcepts: 'konsep',
     statsFaqs: 'FAQ',

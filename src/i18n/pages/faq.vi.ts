@@ -26,7 +26,7 @@ const vi: FaqStrings = {
   title: 'FAQ',
   h1: 'Câu hỏi thường gặp',
   introHtml:
-    'Mục này trả lời những câu hỏi phổ biến về <strong>AI trong giáo dục</strong> — những gì nghiên cứu cho thấy về tác động của AI đối với việc dạy và học, và cách các nhà giáo dục, giảng viên và nhà thiết kế giảng dạy có thể đưa những bằng chứng đó vào thực tiễn. Mỗi câu trả lời chắt lọc các kết quả từ những nghiên cứu được tóm tắt trong cơ sở tri thức này, nối câu hỏi với các khái niệm và bài viết liên quan để đọc sâu hơn.',
+    'Mục này trả lời những câu hỏi phổ biến về <strong>AI trong giáo dục</strong> — những gì nghiên cứu cho thấy về tác động của AI đối với việc dạy và học, và cách các nhà giáo dục, giảng viên và nhà thiết kế giảng dạy có thể đưa những bằng chứng đó vào thực tiễn. Mỗi câu trả lời chắt lọc các kết quả từ những nghiên cứu được tóm tắt trong cơ sở tri thức này, nối câu hỏi với các <a href="/aied/concepts/">khái niệm</a> và bài viết liên quan để đọc sâu hơn.',
   assistantHtml:
     'Có câu hỏi chưa được trả lời ở đây? Hãy hỏi trợ lý AI của riêng bạn bằng trang <a href="/aied/ai">Sử dụng cơ sở tri thức này với trợ lý AI của bạn</a>, trang này hướng dẫn cách trỏ một tác nhân vào toàn bộ danh mục để có câu trả lời dựa trên nguồn và có trích dẫn.',
   empty: 'Chưa có FAQ.',

@@ -26,7 +26,7 @@ const fi: JournalStrings = {
   title: 'Päiväkirja',
   h1: 'Päiväkirja',
   introTemplate:
-    'Käänteinen kronologinen hakemisto tietopankin kaikista {articles} artikkelista, {concepts} käsitteestä, {faqs} UKK:sta ja {resources} resurssista. {rss}',
+    'Käänteinen kronologinen hakemisto tietopankin kaikista {articles} artikkelista, {concepts} käsitteestä, {faqs} UKK:sta ja {resources} resurssista. Samat lisäykset kootaan viikoittain uutiskirjeessä <a href="/aied/news/">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Tilaa RSS-syöte saadaksesi uusimmat lisäykset.',
   pageSingular: 'sivu',
   pagePlural: 'sivua',

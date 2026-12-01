@@ -12,16 +12,16 @@ const he: HomeStrings = {
   h1: 'מאגר הידע לבינה מלאכותית בחינוך',
   introHtml: `ברוכים הבאים אל מאגר הידע לבינה מלאכותית בחינוך, משאב חופשי ונחלת הכלל בנושא <a href="/aied/concepts/ai-education/">בינה מלאכותית בחינוך</a>, למי שמלמד, לומד, מעצב או מנהל אותו. הוא מסכם ומסנתז מחקרים חינוכיים עדכניים בגישה פתוחה. סוכן בינה מלאכותית כותב ומעדכן את העמודים, בליווי עריכתי של מפתח האתר.`,
   navHeading: 'ניווט באתר',
-  navHtml: `עיינו באינדקס בסרגל הצד, המאורגן לפי אשכולות, או <a href="/aied/search">חפשו</a> נושא. עמודי מאמרים ממצים מאמר אחד למטרתו, לשיטותיו ולממצאיו; עמודי מושגים מכנסים את מה שהמחקר אומר על רעיון אחד ומקשרים למחקרים שמאחוריו. כדי להתחיל משאלה, <a href="/aied/faq">השאלות הנפוצות</a> מכסות את מה שנשאל ראשון, כמו מדיניות בינה מלאכותית בקורס או השאלה אם להפעיל גלאי בינה מלאכותית. כדי להתחיל מכלי, <a href="/aied/resources">עמוד המשאבים</a> מפרט כלים ואוספים חינמיים, עם מי שיצר כל אחד מהם וכמה הוא עולה. המפה שלמעלה מקבצת את התחום לשנים עשר אשכולות, כש<a href="/aied/concepts/ai-education/">AI in Education</a> הוא הצומת המרכזי.`,
+  navHtml: `עיינו באינדקס בסרגל הצד, המאורגן לפי אשכולות, פתחו את <a href="/aied/concepts/">אינדקס המושגים</a>, או <a href="/aied/search">חפשו</a> נושא. עמודי מאמרים ממצים מאמר אחד למטרתו, לשיטותיו ולממצאיו; עמודי מושגים מכנסים את מה שהמחקר אומר על רעיון אחד ומקשרים למחקרים שמאחוריו. כדי להתחיל משאלה, <a href="/aied/faq">השאלות הנפוצות</a> מכסות את מה שנשאל ראשון, כמו מדיניות בינה מלאכותית בקורס או השאלה אם להפעיל גלאי בינה מלאכותית. כדי להתחיל מכלי, <a href="/aied/resources">עמוד המשאבים</a> מפרט כלים ואוספים חינמיים, עם מי שיצר כל אחד מהם וכמה הוא עולה. המפה שלמעלה מקבצת את התחום לשנים עשר אשכולות, כש<a href="/aied/concepts/ai-education/">AI in Education</a> הוא הצומת המרכזי.`,
   chatHeading: 'שיחה עם מאגר הידע',
-  chatHtml: `כל מאגר הידע מתפרסם גם כקבצים קריאים למכונה, כך שתוכלו להפנות אליו צ׳אט בינה מלאכותית או סוכן ולקבל תשובות שמצטטות את העמודים. <a href="/aied/ai">ההנחיות כאן</a>. עמודים חדשים נכנסים ל<a href="/aied/journal">יומן</a>, שיש לו <a href="/aied/rss.xml">פיד RSS</a>. לקריאה לא מקוונת, הורידו את <a href="/aied/aied.epub">EPUB</a> או את <a href="/aied/aied.pdf">PDF</a>.`,
+  chatHtml: `כל מאגר הידע מתפרסם גם כקבצים קריאים למכונה, כך שתוכלו להפנות אליו צ׳אט בינה מלאכותית או סוכן ולקבל תשובות שמצטטות את העמודים. <a href="/aied/ai">ההנחיות כאן</a>. עמודים חדשים נכנסים ל<a href="/aied/journal">יומן</a>, שיש לו <a href="/aied/rss.xml">פיד RSS</a>. עלון שבועי, <a href="/aied/news/">AIEd Research Weekly Update</a>, מסביר מה המשמעות של התוספות האלה למלמדים, למפתחים, לחוקרים ולמנהלים. לקריאה לא מקוונת, הורידו את <a href="/aied/aied.epub">EPUB</a> או את <a href="/aied/aied.pdf">PDF</a>.`,
   startingHeading: 'נקודות פתיחה מומלצות לפי קהל יעד',
   startingIntro: 'התחילו בקבוצה שמתאימה לתפקיד שלכם.',
   groups: [
     {
       id: 'essential-concepts',
       heading: 'מושגי יסוד',
-      html: `<a href="/aied/concepts/ai-literacy/">אוריינות בינה מלאכותית</a>, <a href="/aied/concepts/misconceptions/">תפיסות שגויות לגבי בינה מלאכותית</a>, <a href="/aied/concepts/agentic-ai/">בינה מלאכותית סוכנית (agentic AI)</a>, <a href="/aied/concepts/cognitive-offloading/">פריקת עומס קוגניטיבי (cognitive offloading)</a>, ו<a href="/aied/concepts/interpreting-and-applying-aied-research/">כיצד לפרש וליישם את המחקר הזה</a>, כולל מדוע מחקר בודד כמעט אינו מכריע בשאלה.`,
+      html: `<a href="/aied/concepts/ai-literacy/">אוריינות בינה מלאכותית</a>, <a href="/aied/concepts/misconceptions/">תפיסות שגויות לגבי בינה מלאכותית</a>, <a href="/aied/concepts/agentic-ai/">בינה מלאכותית סוכנית (agentic AI)</a>, <a href="/aied/concepts/cognitive-offloading/">פריקת עומס קוגניטיבי (cognitive offloading)</a>, ו<a href="/aied/concepts/interpreting-and-applying-aied-research/">כיצד לפרש וליישם את המחקר הזה</a>, כולל מדוע מחקר בודד כמעט אינו מכריע בשאלה. <a href="/aied/concepts/">הרשימה המלאה</a> מכסה את כל האשכולות.`,
     },
     {
       id: 'instructors',

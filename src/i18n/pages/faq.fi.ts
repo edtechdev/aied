@@ -26,7 +26,7 @@ const fi: FaqStrings = {
   title: 'UKK',
   h1: 'Usein kysytyt kysymykset',
   introHtml:
-    'Tämä osio vastaa yleisiin kysymyksiin <strong>tekoälystä koulutuksessa</strong> — siitä, mitä tutkimus sanoo tekoälyn vaikutuksesta opettamiseen ja oppimiseen, sekä siitä, miten kasvattajat, opettajat ja oppimissuunnittelijat voivat hyödyntää tätä näyttöä käytännössä. Jokainen vastaus tiivistää tässä tietopankissa kootun tutkimuksen tulokset ja kytkee kysymyksen olennaisiin käsitteisiin ja artikkeleihin syvempää lukemista varten.',
+    'Tämä osio vastaa yleisiin kysymyksiin <strong>tekoälystä koulutuksessa</strong> — siitä, mitä tutkimus sanoo tekoälyn vaikutuksesta opettamiseen ja oppimiseen, sekä siitä, miten kasvattajat, opettajat ja oppimissuunnittelijat voivat hyödyntää tätä näyttöä käytännössä. Jokainen vastaus tiivistää tässä tietopankissa kootun tutkimuksen tulokset ja kytkee kysymyksen olennaisiin <a href="/aied/concepts/">käsitteisiin</a> ja artikkeleihin syvempää lukemista varten.',
   assistantHtml:
     'Onko sinulla kysymys, johon täällä ei ole vastausta? Kysy omalta tekoälyavustajaltasi <a href=\"/aied/ai\">Tietopankin käyttäminen omalla tekoälyavustajalla</a> -sivun avulla. Se näyttää, miten agentti ohjataan koko luetteloon, jotta vastaukset perustuvat lähteisiin ja siteerauksiin.',
   empty: 'UKK:ita ei ole vielä.',

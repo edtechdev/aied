@@ -26,7 +26,7 @@ const hu: JournalStrings = {
   title: 'Napló',
   h1: 'Napló',
   introTemplate:
-    'A tudásbázisban lévő összes {articles} cikk, {concepts} fogalom, {faqs} GYIK és {resources} forrás fordított időrendű indexe. {rss}',
+    'A tudásbázisban lévő összes {articles} cikk, {concepts} fogalom, {faqs} GYIK és {resources} forrás fordított időrendű indexe. Ugyanezeket a kiegészítéseket foglalja össze hetente a <a href=\"/aied/news/\">AIEd Research Weekly Update</a> hírlevél. {rss}',
   rssLabel: 'Iratkozzon fel az RSS-hírcsatornára a legújabb kiegészítésekért.',
   pageSingular: 'oldal',
   pagePlural: 'oldal',

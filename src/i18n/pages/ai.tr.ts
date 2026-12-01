@@ -60,7 +60,7 @@ const tr: AiStrings = {
   ],
   corpusHeading: 'Bilgi tabanında ne var',
   corpusHtml1: `Özel ders ve YZ özel dersleri, değerlendirme ve geri bildirim, akademik dürüstlük, YZ okuryazarlığı, öğretmen ve fakülte gelişimi, eşitlik ve erişilebilirlik, gizlilik, politika ve yönetişim ve bilişsel yük boşaltma ile öğrenen motivasyonu gibi öğrenme bilimi konularını kapsayan binden fazla araştırma özeti. Her özet tam atıf ve özgün makaleye bir bağlantı ile biter, böylece asistanınız referansı iletebilir.`,
-  corpusHtml2: `Üç tür sayfa farklı soruları yanıtlar: kavram sayfaları bir fikir üzerine araştırmanın ne söylediğini özetler ve arkasındaki çalışmalara bağlantı verir, makale sayfaları bir seferde bir makaleyi kapsar ve SSS’ler öğretmenlerin ve yöneticilerin pratik sorularını yanıtlar. Genel bakış istediğinizde bir kavram sayfası, kanıt istediğinizde arkasındaki makaleleri isteyin.`,
+  corpusHtml2: `Üç tür sayfa farklı soruları yanıtlar: <a href="/aied/concepts/">kavram sayfaları</a> bir fikir üzerine araştırmanın ne söylediğini özetler ve arkasındaki çalışmalara bağlantı verir, makale sayfaları bir seferde bir makaleyi kapsar ve SSS’ler öğretmenlerin ve yöneticilerin pratik sorularını yanıtlar. Genel bakış istediğinizde bir kavram sayfası, kanıt istediğinizde arkasındaki makaleleri isteyin.`,
   answeredHeading: 'Hâlihazırda yanıtlanmış sorular',
   answeredIntro: 'İnsanların bir YZ’ye önce sorduğu soruların çoğu burada elle, araştırma eşliğinde yanıtlanmıştır:',
   answeredLinks: [

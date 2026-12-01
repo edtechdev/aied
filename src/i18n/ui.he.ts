@@ -73,6 +73,7 @@ const he: UiStrings = {
     recentlyAddedPages: 'עמודים שנוספו לאחרונה',
     recentlyUpdatedConcepts: 'מושגים שעודכנו לאחרונה',
     viewAllPages: 'צפייה בכל העמודים ←',
+    viewAllConcepts: 'צפייה בכל המושגים',
     statsArticles: 'מאמרים',
     statsConcepts: 'מושגים',
     statsFaqs: 'שאלות נפוצות',

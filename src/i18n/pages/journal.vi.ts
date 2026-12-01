@@ -26,7 +26,7 @@ const vi: JournalStrings = {
   title: 'Nhật ký',
   h1: 'Nhật ký',
   introTemplate:
-    'Chỉ mục theo thứ tự thời gian ngược của tất cả {articles} bài viết, {concepts} khái niệm, {faqs} FAQ và {resources} tài nguyên trong cơ sở tri thức. {rss}',
+    'Chỉ mục theo thứ tự thời gian ngược của tất cả {articles} bài viết, {concepts} khái niệm, {faqs} FAQ và {resources} tài nguyên trong cơ sở tri thức. Những bổ sung đó được tóm tắt hằng tuần trong <a href="/aied/news/">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Đăng ký nguồn cấp RSS để nhận các bổ sung mới nhất.',
   pageSingular: 'trang',
   pagePlural: 'trang',

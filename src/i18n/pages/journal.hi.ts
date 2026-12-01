@@ -26,7 +26,7 @@ const hi: JournalStrings = {
   title: 'जर्नल',
   h1: 'जर्नल',
   introTemplate:
-    'ज्ञान आधार में {articles} लेख, {concepts} अवधारणाएँ, {faqs} सामान्य प्रश्न और {resources} संसाधन का उल्टे कालक्रम में सूचकांक। {rss}',
+    'ज्ञान आधार में {articles} लेख, {concepts} अवधारणाएँ, {faqs} सामान्य प्रश्न और {resources} संसाधन का उल्टे कालक्रम में सूचकांक। यही नई प्रविष्टियाँ हर सप्ताह <a href="/aied/news/">AIEd Research Weekly Update</a> न्यूज़लेटर में सारांशित होती हैं। {rss}',
   rssLabel: 'नई प्रविष्टियों के लिए RSS फ़ीड की सदस्यता लें।',
   pageSingular: 'पृष्ठ',
   pagePlural: 'पृष्ठ',

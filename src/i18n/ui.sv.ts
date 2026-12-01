@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -191,6 +192,7 @@ const sv: UiStrings = {
     recentlyAddedPages: 'Nyligen tillagda sidor',
     recentlyUpdatedConcepts: 'Nyligen uppdaterade begrepp',
     viewAllPages: 'Visa alla sidor →',
+    viewAllConcepts: 'Visa alla begrepp →',
     statsArticles: 'artiklar',
     statsConcepts: 'begrepp',
     statsFaqs: 'vanliga frågor',

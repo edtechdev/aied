@@ -82,6 +82,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts?: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -183,6 +184,7 @@ const zh: UiStrings = {
     recentlyAddedPages: '最近新增页面',
     recentlyUpdatedConcepts: '最近更新的概念',
     viewAllPages: '查看全部页面 →',
+    viewAllConcepts: '查看全部概念 →',
     statsArticles: '篇文章',
     statsConcepts: '个概念',
     statsFaqs: '个常见问题',

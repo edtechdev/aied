@@ -26,7 +26,7 @@ const pt: JournalStrings = {
   title: 'Diário',
   h1: 'Diário',
   introTemplate:
-    'Índice em ordem cronológica inversa de todos os {articles} artigos, {concepts} conceitos, {faqs} FAQs e {resources} recursos da base de conhecimento. {rss}',
+    'Índice em ordem cronológica inversa de todos os {articles} artigos, {concepts} conceitos, {faqs} FAQs e {resources} recursos da base de conhecimento. As mesmas adições são resumidas semanalmente na <a href=\"/aied/news/\">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Assine o feed RSS para receber as novidades mais recentes.',
   pageSingular: 'página',
   pagePlural: 'páginas',

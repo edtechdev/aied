@@ -26,7 +26,7 @@ const sv: JournalStrings = {
   title: 'Journal',
   h1: 'Journal',
   introTemplate:
-    'Omvänd kronologisk förteckning över alla {articles} artiklar, {concepts} begrepp, {faqs} vanliga frågor och {resources} resurser i kunskapsbasen. {rss}',
+    'Omvänd kronologisk förteckning över alla {articles} artiklar, {concepts} begrepp, {faqs} vanliga frågor och {resources} resurser i kunskapsbasen. Samma tillägg sammanfattas varje vecka i <a href=\"/aied/news/\">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Prenumerera på RSS-flödet för de senaste tillskotten.',
   pageSingular: 'sida',
   pagePlural: 'sidor',

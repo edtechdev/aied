@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -190,6 +191,7 @@ const sw: UiStrings = {
     recentlyAddedPages: 'Makala Zilizoongezwa Hivi Karibuni',
     recentlyUpdatedConcepts: 'Madhana Yaliyosasishwa Hivi Karibuni',
     viewAllPages: 'Ona kurasa zote →',
+    viewAllConcepts: 'Ona dhana zote →',
     statsArticles: 'makala',
     statsConcepts: 'madhana',
     statsFaqs: 'FAQ',

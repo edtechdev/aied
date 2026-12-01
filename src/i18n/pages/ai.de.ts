@@ -91,7 +91,7 @@ const de: AiStrings = {
   ],
   corpusHeading: 'Was in der Wissensbasis enthalten ist',
   corpusHtml1: `Über tausend Forschungszusammenfassungen behandeln Tutoring und KI-Tutoren, Prüfen und Feedback, akademische Integrität, KI-Kompetenz, die Fortbildung von Lehrkräften und Hochschullehrenden, Chancengerechtigkeit und Barrierefreiheit, Datenschutz, Politik und Governance sowie lerntheoretische Themen wie kognitive Entlastung und Lernmotivation. Jede Zusammenfassung endet mit der vollständigen Quellenangabe und einem Link zur Originalarbeit, sodass Ihr Assistent die Referenz weitergeben kann.`,
-  corpusHtml2: `Drei Arten von Seiten beantworten unterschiedliche Fragen: Konzeptseiten fassen zusammen, was die Forschung zu einer Idee sagt, und verlinken die dahinterstehenden Studien, Artikelseiten behandeln jeweils eine Arbeit, und die FAQs beantworten praktische Fragen von Lehrenden und der Administration. Fragen Sie nach einer Konzeptseite, wenn Sie einen Überblick möchten, und nach den dahinterstehenden Artikeln, wenn Sie die Belege möchten.`,
+  corpusHtml2: `Drei Arten von Seiten beantworten unterschiedliche Fragen: <a href="/aied/concepts/">Konzeptseiten</a> fassen zusammen, was die Forschung zu einer Idee sagt, und verlinken die dahinterstehenden Studien, Artikelseiten behandeln jeweils eine Arbeit, und die FAQs beantworten praktische Fragen von Lehrenden und der Administration. Fragen Sie nach einer Konzeptseite, wenn Sie einen Überblick möchten, und nach den dahinterstehenden Artikeln, wenn Sie die Belege möchten.`,
   answeredHeading: 'Fragen, die bereits beantwortet sind',
   answeredIntro: 'Viele der Fragen, die Menschen zuerst einer KI stellen, sind hier bereits von Hand beantwortet – mit der Forschung dazu:',
   answeredLinks: [

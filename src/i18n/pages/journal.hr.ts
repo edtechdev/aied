@@ -26,7 +26,7 @@ const hr: JournalStrings = {
   title: 'Časopis',
   h1: 'Časopis',
   introTemplate:
-    'Obrnuti kronološki popis svih {articles} članaka, {concepts} pojmova, {faqs} FAQ-a i {resources} resursa u bazi znanja. {rss}',
+    'Obrnuti kronološki popis svih {articles} članaka, {concepts} pojmova, {faqs} FAQ-a i {resources} resursa u bazi znanja. Isti se dodaci svaki tjedan sažimaju u newsletteru <a href="/aied/news/">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Pretplatite se na RSS kanal za najnovije sadržaje.',
   pageSingular: 'stranica',
   pagePlural: 'stranica',

@@ -26,7 +26,7 @@ const zh: JournalStrings = {
   title: '日志',
   h1: '日志',
   introTemplate:
-    '本知识库全部 {articles} 篇文章、{concepts} 个概念、{faqs} 条常见问题和 {resources} 个资源的倒序索引。{rss}',
+    '本知识库全部 {articles} 篇文章、{concepts} 个概念、{faqs} 条常见问题和 {resources} 个资源的倒序索引。同样的增补每周在<a href="/aied/news/">AIEd Research Weekly Update</a>中汇总。{rss}',
   rssLabel: '订阅 RSS，获取最新增补内容。',
   pageSingular: '个页面',
   pagePlural: '个页面',

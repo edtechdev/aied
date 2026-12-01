@@ -80,7 +80,7 @@ const no: AiStrings = {
   ],
   corpusHeading: 'Hva kunnskapsbasen inneholder',
   corpusHtml1: `Over tusen forskningsoppsummeringer dekker veiledning og AI-veiledere, vurdering og tilbakemelding, akademisk integritet, AI-kompetanse, lærer- og personalutvikling, likestilling og tilgjengelighet, personvern, politikk og styring, og læringsvitenskapelige temaer som kognitiv avlasting og motivasjon hos den lærende. Hver oppsummering slutter med full kildeliste og en lenke til opprinnelig artikkel, slik at assistenten din kan formidle referansen.`,
-  corpusHtml2: `Tre slags sider svarer på ulike spørsmål: begrepssider oppsummerer hva forskningen sier om én idé og lenker til studiene bak den, artikkelsider dekker ett papir om gangen, og FAQ-ene besvarer praktiske spørsmål fra instruktører og administratorer. Vil du ha en oversikt, be om en begrepsside; vil du ha bevismaterialet, be om artiklene bak den.`,
+  corpusHtml2: `Tre slags sider svarer på ulike spørsmål: <a href="/aied/concepts/">begrepssider</a> oppsummerer hva forskningen sier om én idé og lenker til studiene bak den, artikkelsider dekker ett papir om gangen, og FAQ-ene besvarer praktiske spørsmål fra instruktører og administratorer. Vil du ha en oversikt, be om en begrepsside; vil du ha bevismaterialet, be om artiklene bak den.`,
   answeredHeading: 'Spørsmål som allerede er besvart',
   answeredIntro:
     'Mange av spørsmålene folk stiller til en AI først, er allerede besvart her for hånd, med forskningen vedlagt:',

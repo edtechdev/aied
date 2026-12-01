@@ -91,7 +91,7 @@ const pt: AiStrings = {
   ],
   corpusHeading: 'O que há na base de conhecimento',
   corpusHtml1: `Mais de mil resumos de pesquisa cobrem tutoria e tutores de IA, avaliação e feedback, integridade acadêmica, letramento em IA, desenvolvimento de professores e do corpo docente, equidade e acessibilidade, privacidade, política e governança, e temas de ciência da aprendizagem, como descarregamento cognitivo e motivação dos estudantes. Todo resumo termina com a citação completa e um link para o artigo original, para que seu assistente possa repassar a referência.`,
-  corpusHtml2: `Três tipos de página respondem a perguntas diferentes: páginas de conceito resumem o que a pesquisa diz sobre uma ideia e linkam os estudos por trás dela, páginas de artigo tratam um trabalho por vez, e as perguntas frequentes respondem a dúvidas práticas de professores e administradores. Peça uma página de conceito quando quiser uma visão geral, e os artigos por trás dela quando quiser a evidência.`,
+  corpusHtml2: `Três tipos de página respondem a perguntas diferentes: <a href="/aied/concepts/">páginas de conceito</a> resumem o que a pesquisa diz sobre uma ideia e linkam os estudos por trás dela, páginas de artigo tratam um trabalho por vez, e as perguntas frequentes respondem a dúvidas práticas de professores e administradores. Peça uma página de conceito quando quiser uma visão geral, e os artigos por trás dela quando quiser a evidência.`,
   answeredHeading: 'Perguntas que já têm resposta',
   answeredIntro: 'Muitas das perguntas que as pessoas fazem primeiro a uma IA já foram respondidas aqui à mão, com a pesquisa anexada:',
   answeredLinks: [

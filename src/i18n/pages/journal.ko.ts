@@ -26,7 +26,7 @@ const ko: JournalStrings = {
   title: '저널',
   h1: '저널',
   introTemplate:
-    '지식베이스에 수록된 문서 {articles}편, 개념 {concepts}개, FAQ {faqs}개, 리소스 {resources}개를 최신순으로 정리한 색인입니다. {rss}',
+    '지식베이스에 수록된 문서 {articles}편, 개념 {concepts}개, FAQ {faqs}개, 리소스 {resources}개를 최신순으로 정리한 색인입니다. 같은 추가 항목은 매주 <a href="/aied/news/">AIEd Research Weekly Update</a>에서 요약합니다. {rss}',
   rssLabel: '새로 추가된 항목을 RSS 피드로 구독하십시오.',
   pageSingular: '페이지',
   pagePlural: '페이지',

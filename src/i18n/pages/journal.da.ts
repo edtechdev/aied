@@ -26,7 +26,7 @@ const da: JournalStrings = {
   title: 'Journal',
   h1: 'Journal',
   introTemplate:
-    'Omvendt kronologisk indeks over alle {articles} artikler, {concepts} begreber, {faqs} FAQ\'er og {resources} ressourcer i vidensbasen. {rss}',
+    'Omvendt kronologisk indeks over alle {articles} artikler, {concepts} begreber, {faqs} FAQ\'er og {resources} ressourcer i vidensbasen. De samme tilføjelser opsummeres hver uge i <a href=\"/aied/news/\">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Abonnér på RSS-feedet for at få de seneste tilføjelser.',
   pageSingular: 'side',
   pagePlural: 'sider',

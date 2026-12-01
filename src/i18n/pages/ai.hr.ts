@@ -91,7 +91,7 @@ const hr: AiStrings = {
   ],
   corpusHeading: 'Što baza znanja sadrži',
   corpusHtml1: `Više od tisuću sažetaka istraživanja pokriva podučavanje i AI tutore, procjenu i povratne informacije, akademski integritet, AI pismenost, razvoj nastavnika i fakulteta, pravednost i pristupačnost, privatnost, politiku i upravljanje, te teme znanosti o učenju poput kognitivnog rasterećenja i motivacije učenika. Svaki sažetak završava punom citacijom i poveznicom na izvorni rad, pa vaš asistent može proslijediti referencu.`,
-  corpusHtml2: `Tri vrste stranica odgovaraju na različita pitanja: stranice pojmova sažimaju ono što istraživanje kaže o jednoj ideji i povezuju studije iza nje, stranice članaka pokrivaju jedan rad po jedan, a FAQ-ovi odgovaraju na praktična pitanja nastavnika i administratora. Zatražite stranicu pojma kada želite pregled, a članke iza nje kada želite dokaze.`,
+  corpusHtml2: `Tri vrste stranica odgovaraju na različita pitanja: <a href="/aied/concepts/">stranice pojmova</a> sažimaju ono što istraživanje kaže o jednoj ideji i povezuju studije iza nje, stranice članaka pokrivaju jedan rad po jedan, a FAQ-ovi odgovaraju na praktična pitanja nastavnika i administratora. Zatražite stranicu pojma kada želite pregled, a članke iza nje kada želite dokaze.`,
   answeredHeading: 'Pitanja na koja je već odgovoreno',
   answeredIntro: 'Mnoga pitanja koja ljudi prvo postave AI-ju ovdje su već ručno odgovorena, s priloženim istraživanjem:',
   answeredLinks: [

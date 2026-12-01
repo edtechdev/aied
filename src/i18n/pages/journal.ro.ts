@@ -26,7 +26,7 @@ const ro: JournalStrings = {
   title: 'Jurnal',
   h1: 'Jurnal',
   introTemplate:
-    'Index în ordine cronologică inversă a tuturor celor {articles} articole, {concepts} concepte, {faqs} FAQ și {resources} resurse din baza de cunoștințe. {rss}',
+    'Index în ordine cronologică inversă a tuturor celor {articles} articole, {concepts} concepte, {faqs} FAQ și {resources} resurse din baza de cunoștințe. Aceleași adăugiri sunt rezumate săptămânal în <a href=\"/aied/news/\">AIEd Research Weekly Update</a>. {rss}',
   rssLabel: 'Abonează-te la fluxul RSS pentru cele mai noi adăugiri.',
   pageSingular: 'pagină',
   pagePlural: 'pagini',

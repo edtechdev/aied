@@ -26,7 +26,7 @@ const ar: JournalStrings = {
   title: 'السجل',
   h1: 'السجل',
   introTemplate:
-    'فهرس ترتيبي عكسي زمني لكل ما في قاعدة المعارف: {articles} من المقالات، و{concepts} من المفاهيم، و{faqs} من الأسئلة الشائعة، و{resources} من الموارد. {rss}',
+    'فهرس ترتيبي عكسي زمني لكل ما في قاعدة المعارف: {articles} من المقالات، و{concepts} من المفاهيم، و{faqs} من الأسئلة الشائعة، و{resources} من الموارد. ويلخّص <a href="/aied/news/">AIEd Research Weekly Update</a> هذه الإضافات نفسها أسبوعيًا. {rss}',
   rssLabel: 'اشترك في خلاصة RSS لتصلك أحدث الإضافات.',
   pageSingular: 'صفحة',
   pagePlural: 'صفحات',

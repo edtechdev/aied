@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts?: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -190,6 +191,7 @@ const uk: UiStrings = {
     recentlyAddedPages: 'Нещодавно додані сторінки',
     recentlyUpdatedConcepts: 'Нещодавно оновлені концепції',
     viewAllPages: 'Переглянути всі сторінки →',
+    viewAllConcepts: 'Переглянути всі концепції →',
     statsArticles: 'статей',
     statsConcepts: 'концепцій',
     statsFaqs: 'поширених питань',

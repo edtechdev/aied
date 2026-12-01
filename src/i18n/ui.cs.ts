@@ -88,6 +88,7 @@ export interface UiStrings {
     recentlyAddedPages: string;
     recentlyUpdatedConcepts: string;
     viewAllPages: string;
+    viewAllConcepts?: string;
     statsArticles: string;
     statsConcepts: string;
     statsFaqs: string;
@@ -190,6 +191,7 @@ const cs: UiStrings = {
     recentlyAddedPages: 'Nedávno přidané stránky',
     recentlyUpdatedConcepts: 'Nedávno aktualizované pojmy',
     viewAllPages: 'Zobrazit všechny stránky →',
+    viewAllConcepts: 'Zobrazit všechny pojmy →',
     statsArticles: 'články',
     statsConcepts: 'pojmy',
     statsFaqs: 'FAQ',

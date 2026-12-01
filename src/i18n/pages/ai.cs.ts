@@ -91,7 +91,7 @@ const cs: AiStrings = {
   ],
   corpusHeading: 'Co znalostní báze obsahuje',
   corpusHtml1: `Přes tisíc výzkumných shrnutí pokrývá doučování a AI tutory, hodnocení a zpětnou vazbu, akademickou integritu, AI gramotnost, rozvoj učitelů a pedagogů, rovnost a přístupnost, soukromí, politiku a vládnutí a témata výukové vědy, jako je kognitivní odlehčení a motivace žáků. Každé shrnutí končí úplnou citací a odkazem na původní studii, takže váš asistent může odkaz předat dál.`,
-  corpusHtml2: `Tři druhy stránek odpovídají na různé otázky: stránky pojmů shrnují, co výzkum říká o jednom tématu, a odkazují studie za nimi, stránky článků pokrývají jednu studii po druhé a FAQ odpovídají na praktické otázky vyučujících a administrátorů. Požádejte o stránku pojmů, když chcete přehled, a o články za ní, když chcete důkazy.`,
+  corpusHtml2: `Tři druhy stránek odpovídají na různé otázky: <a href="/aied/concepts/">stránky pojmů</a> shrnují, co výzkum říká o jednom tématu, a odkazují studie za nimi, stránky článků pokrývají jednu studii po druhé a FAQ odpovídají na praktické otázky vyučujících a administrátorů. Požádejte o stránku pojmů, když chcete přehled, a o články za ní, když chcete důkazy.`,
   answeredHeading: 'Otázky, na které už je odpovězeno',
   answeredIntro: 'Mnoho otázek, které lidé nejprve položí AI, tu už bylo ručně zodpovězeno, s připojeným výzkumem:',
   answeredLinks: [
