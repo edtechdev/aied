@@ -1,7 +1,7 @@
 ---
 title: "AI-based virtual patient interactions improve professional language proficiency in international nurses"
-created: "2026-12-01T09:45:00-05:00"
-updated: "2026-12-01T09:45:00-05:00"
+created: "2026-12-01T09:25:09-05:00"
+updated: "2026-12-01T09:25:09-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/ullrich-ai-virtual-patient-nurses-language-2026.md']
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Ullrich and colleagues added an AI virtual-patient platform to an existing 600-hour German-language course for internationally trained nurses, and measured what the licensing exam cares about: first-attempt failure on the B2 for Nursing examination. In a 25-person controlled study, 3 of 12 intervention participants failed (25.0%) against 6 of 9 controls (66.7%), a relative reduction of 62.5% (p = 0.028); counting early contract terminations as failures the intention-to-treat gap was 30.8% against 66.7% (p = 0.036). Overall exam scores were 140.25 against 125.50 (p = 0.030), and nearly all of the difference sat in active speaking (88.58 against 77.39, p = 0.009). The mechanism the authors describe is practice with [[simulation|simulated]] clinical conversation in a [[multilingual-learning|second language]], reinforced by classroom debriefings of recorded transcripts; dropout did not rise, which is the practical objection this design answers.
+> **Synthesis:** Ullrich and colleagues added an AI virtual-patient platform to an existing 600-hour German-language course for internationally trained nurses, and measured what the licensing exam cares about: first-attempt failure on the B2 for Nursing examination. In a 25-person controlled study, three of twelve intervention participants failed the examination against six of nine controls; counting early contract terminations as failures the gap held, with roughly half the control failure rate. Overall exam scores were higher for the intervention group, and nearly all of that difference sat in active speaking. The mechanism the authors describe is practice with [[simulation|simulated]] clinical conversation in a [[multilingual-learning|second language]], reinforced by classroom debriefings of recorded transcripts; dropout did not rise, which is the practical objection this design answers.
 
 ## Key Findings
 1. **First-attempt failure fell by more than half.** 25.0% failed in the intervention group (3 of 12) against 66.7% in the control group (6 of 9) on the per-protocol analysis.

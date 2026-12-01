@@ -1,7 +1,7 @@
 ---
 title: "Multi-layer evaluation of LLM-generated multiple-choice questions in Kazakh: instruction-language associations"
-created: "2026-12-01T09:35:00-05:00"
-updated: "2026-12-01T09:35:00-05:00"
+created: "2026-12-01T09:25:09-05:00"
+updated: "2026-12-01T09:25:09-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/orynbekova-llm-mcq-kazakh-evaluation-2026.md']
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Orynbekova and colleagues reanalysed a fixed corpus of 48 Kazakh multiple-choice questions generated under eight configurations that crossed model, instruction language and translation pathway, then rated them twice: 26,880 participant ratings of fluency, clarity and grammar, and three specialists' judgments of semantic accuracy, morphology and distractor quality. The two protocols agreed but were not interchangeable (item-level r = 0.725, within-configuration r = 0.637), and the specialist composite separated completely by instruction language — the four Kazakh-prompt configurations averaged 1.169 points higher than their matched English-prompt counterparts on a 0–5 scale, against 0.185 on the participants' 1–5 scale. Distractor quality was the weakest dimension overall (M = 2.93), which is the practical finding for [[automated-question-generation|item generation]] in a [[multilingual-learning|low-resource language]]: a fluent Kazakh stem can still carry unusable options. The authors treat the instruction-language gap as descriptive, not causal, because specialists may have seen configuration labels and only four matched contrasts exist.
+> **Synthesis:** Orynbekova and colleagues reanalysed a fixed corpus of 48 Kazakh multiple-choice questions generated under eight configurations that crossed model, instruction language and translation pathway, then rated them twice: 26,880 participant ratings of fluency, clarity and grammar, and three specialists' judgments of semantic accuracy, morphology and distractor quality. The two protocols agreed closely, at item level and within configurations, but were not interchangeable, and the specialist composite separated completely by instruction language — the four Kazakh-prompt configurations scored about a point higher than their matched English-prompt counterparts on a five-point scale, against a far smaller difference on the participants' scale. Distractor quality was the weakest dimension overall, which is the practical finding for [[automated-question-generation|item generation]] in a [[multilingual-learning|low-resource language]]: a fluent Kazakh stem can still carry unusable options. The authors treat the instruction-language gap as descriptive, not causal, because specialists may have seen configuration labels and only four matched contrasts exist.
 
 ## Key Findings
 1. **The two evaluation protocols diverge in profile.** Participant and specialist composites correlated at r = 0.725 overall and r = 0.637 within configurations, so they overlap without measuring the same thing.
@@ -54,7 +54,7 @@ Item quality is not one thing. A question can be grammatical, semantically accur
 
 ## What this means for practice
 
-- **Assessment designers working in a low-resource language.** Prompt in the target language where possible, and treat the language of the prompt, not just the model, as a design variable worth testing.
+- **Assessment designers.** In a low-resource language, prompt in the target language where possible, and treat the language of the prompt, not just the model, as a design variable worth testing.
 - **Anyone using generated items.** Screen distractors separately from stems. Fluency-oriented review missed the weakest dimension here by a wide margin.
 - **Program leads.** Do not substitute specialist review for student piloting: this corpus has no difficulty or discrimination data, so classroom readiness is unknown.
 - **Researchers.** Report agreement, not just means. With ICC(A,1) = 0.241, a three-specialist panel produces a composite that is far less stable than its face validity suggests.

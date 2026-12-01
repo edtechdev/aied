@@ -1,7 +1,7 @@
 ---
 title: "Generative artificial intelligence integration, cognitive adaptability, and teacher perceived professional competence in digital learning"
-created: "2026-12-01T10:00:00-05:00"
-updated: "2026-12-01T10:00:00-05:00"
+created: "2026-12-01T09:25:09-05:00"
+updated: "2026-12-01T09:25:09-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/duan-genai-cognitive-adaptability-teacher-competence-2026.md']
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Duan and colleagues surveyed 719 teachers across Chinese secondary schools, colleges and universities to ask how [[generative-ai|generative AI]] use relates to perceived professional competence, and their answer relocates the mechanism away from adoption. In the structural model, GenAI integration was strongly associated with cognitive adaptability (β = 0.6995) and learning agility (β = 0.7162), and those two capabilities in turn carried most of the association with [[teacher-ai-competency|perceived competence]] (β = 0.4189 and 0.3497). The direct path from integration to competence was marginal at β = 0.1000 (p = 0.043) and non-significant in both subsamples, while the total indirect association was 0.5435, and the model explained 54.96% of the variance in perceived competence. The interpretation the authors draw is a capability-development one: what teachers gain from generative AI depends on the adaptive cognitive and learning capacities the tool exercises, not on how much of it they use.
+> **Synthesis:** Duan and colleagues surveyed 719 teachers across Chinese secondary schools, colleges and universities to ask how [[generative-ai|generative AI]] use relates to perceived professional competence, and their answer relocates the mechanism away from adoption. In the structural model, GenAI integration was strongly associated with cognitive adaptability and with learning agility — the two largest paths in the model — and those two capabilities in turn carried most of the association with [[teacher-ai-competency|perceived competence]]. The direct path from integration to competence was negligible once they were in the model, and non-significant in both subsamples, while the indirect route through them dominated and the model accounted for more than half the variance in perceived competence. The interpretation the authors draw is a capability-development one: what teachers gain from generative AI depends on the adaptive cognitive and learning capacities the tool exercises, not on how much of it they use.
 
 ## Key Findings
 1. **Integration tracked adaptability more than competence.** Standardized paths ran at 0.6995 to cognitive adaptability and 0.7162 to learning agility, the two largest in the model.
