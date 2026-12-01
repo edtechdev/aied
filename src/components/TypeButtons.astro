@@ -1,0 +1,102 @@
+---
+// The five destinations under the concept map: one large labelled button per kind
+// of content, each using the same Lucide page-type icon the index page heading for
+// that kind uses (src/lib/pageTypeIcons.ts), so a reader learns the mark once.
+//
+// The AI button is not a page kind: it goes to the page that hands the knowledge
+// base to the reader's own assistant, and uses the sparkles mark for that reason.
+//
+// Labels are existing chrome strings, so every locale that translates the shell
+// gets translated buttons without a new copy key.
+import PageTypeIcon from './PageTypeIcon.astro';
+import { aiIcon, searchIcon } from '../lib/pageTypeIcons';
+import { localizeHref } from '../i18n/config';
+import { strings } from '../i18n';
+
+interface Props {
+  locale?: string;
+}
+
+const { locale = 'en' } = Astro.props;
+const chrome = strings(locale).ui.chrome;
+const ui = strings(locale).ui;
+
+const buttons = [
+  { label: chrome.concepts, href: '/aied/concepts/', kind: 'concept' as const },
+  { label: chrome.faqs, href: '/aied/faq/', kind: 'faq' as const },
+  { label: chrome.resources, href: '/aied/resources/', kind: 'resource' as const },
+  { label: ui.newsletterLink, href: '/aied/news/', kind: 'newsletter' as const },
+  { label: ui.journalLink, href: '/aied/journal/', kind: 'article' as const },
+  { label: chrome.useWithAi, href: '/aied/ai/', kind: 'ai' as const },
+  { label: chrome.search, href: '/aied/search/', kind: 'search' as const },
+  { label: ui.audioLink, href: '/aied/audio/', kind: 'audio' as const },
+];
+---
+
+<nav class="type-buttons" aria-label={chrome.knowledgeBaseTools}>
+  {buttons.map((b) => (
+    <a class="type-button" href={localizeHref(b.href, locale)}>
+      <span class="type-button-icon">
+        {b.kind === 'ai'
+          ? <Fragment set:html={aiIcon(26)} />
+          : b.kind === 'search'
+            ? <Fragment set:html={searchIcon(26)} />
+            : <PageTypeIcon kind={b.kind} size={26} />}
+      </span>
+      <span class="type-button-label">{b.label}</span>
+    </a>
+  ))}
+</nav>
+
+<style>
+  .type-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.75rem;
+    max-width: 900px;
+    margin: 0 auto 2rem auto;
+  }
+  .type-button {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.9rem 1.05rem;
+    border: 1px solid var(--muted-border-color);
+    border-radius: 14px;
+    background: var(--card-background-color, transparent);
+    color: inherit;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.02rem;
+    line-height: 1.25;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .type-button:hover,
+  .type-button:focus-visible {
+    border-color: var(--primary);
+    background: var(--primary-focus, transparent);
+  }
+  .type-button-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    color: var(--primary);
+  }
+  .type-button-label {
+    min-width: 0;
+  }
+  @media (max-width: 640px) {
+    .type-buttons {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.6rem;
+    }
+    .type-button {
+      padding: 0.8rem 0.9rem;
+      font-size: 0.96rem;
+    }
+    /* An odd button count would leave the last one alone in a half-width cell; span it
+       the full row instead. With an even count (eight today) the rule does not apply. */
+    .type-button:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

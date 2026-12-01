@@ -75,6 +75,35 @@ export const CONNECTED_SECTION_KIND: Record<string, PageKind> = {
 export const RSS_ICON_PATH =
   '<path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path><circle cx="5" cy="19" r="1"></circle>';
 
+/**
+ * Lucide "sparkles", for the page that hands the knowledge base to the reader's own
+ * AI assistant. Like the RSS mark this is not a page kind — it marks a destination
+ * that is about use rather than a type of content — so it stays out of PageKind and
+ * its label/badge maps, which the corpus gates validate.
+ */
+export const AI_ICON_PATH =
+  '<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path>';
+
+export function aiIcon(size = 16): string {
+  return (
+    `<svg class="page-type-icon" xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}"` +
+    ` viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"` +
+    ` stroke-linejoin="round" aria-hidden="true" focusable="false">${AI_ICON_PATH}</svg>`
+  );
+}
+
+/** Lucide "search", for the search page. Another affordance, not a page kind. */
+export const SEARCH_ICON_PATH =
+  '<circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path>';
+
+export function searchIcon(size = 16): string {
+  return (
+    `<svg class="page-type-icon" xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}"` +
+    ` viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"` +
+    ` stroke-linejoin="round" aria-hidden="true" focusable="false">${SEARCH_ICON_PATH}</svg>`
+  );
+}
+
 export function rssIcon(size = 16): string {
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}"` +

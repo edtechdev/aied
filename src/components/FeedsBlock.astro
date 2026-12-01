@@ -40,7 +40,7 @@ const feeds = [
       ))
     }
   </ul>
-  <p class="feeds-note">{s.note}</p>
+  <p class="feeds-note" set:html={s.followHtml} />
 </section>
 
 <style>

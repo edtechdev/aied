@@ -3,6 +3,8 @@
 // The English route is /aied/, other locales are /aied/<code>/ (see src/pages).
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ConceptMap from '../ConceptMap.astro';
+import TypeButtons from '../TypeButtons.astro';
+import LocaleIndex from '../LocaleIndex.astro';
 import KnowledgeBaseStats from '../KnowledgeBaseStats.astro';
 import TranslationNotice from '../TranslationNotice.astro';
 import FeedsBlock from '../FeedsBlock.astro';
@@ -22,6 +24,7 @@ const L = (html: string) => localizeArtifactLinks(localizeHtml(html, locale), lo
   <TranslationNotice locale={locale} html={ui.translationNoticeHtml} />
   <h1 class="page-title">{s.h1}</h1>
   <ConceptMap copy={s.conceptMap} locale={locale} />
+  <TypeButtons locale={locale} />
 
   <p class="intro-paragraph" set:html={L(s.introHtml)} />
 
@@ -44,6 +47,8 @@ const L = (html: string) => localizeArtifactLinks(localizeHtml(html, locale), lo
   <KnowledgeBaseStats heading={s.statsHeading} intro={s.statsIntro} locale={locale} />
 
   <FeedsBlock locale={locale} />
+
+  <LocaleIndex locale={locale} />
 </BaseLayout>
 
 <style>

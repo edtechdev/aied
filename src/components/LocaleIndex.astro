@@ -1,0 +1,153 @@
+---
+// Bottom-of-page language index: every locale the site publishes, each linking to
+// its home page, with the locale's own PDF, EPUB and LLM text where those have been
+// built. Locales that have offline editions are listed first — the order is the
+// signal, so the list needs no second heading.
+//
+// The artifact URLs come from the generated manifest (src/data/offlineArtifacts.ts)
+// rather than from hand-written paths, so a locale whose edition exists links its
+// own file and a locale without one shows no link instead of falling back to the
+// English file under a foreign name.
+import { LOCALES, DEFAULT_LOCALE, localeDir } from '../i18n/config';
+import { englishLocaleName } from '../i18n/localeNames';
+import { localeIndexStrings } from '../i18n/localeIndex';
+import { artifactUrl, hasOwnArtifact } from '../lib/offlineArtifacts';
+import siteConfig from '../config/siteConfig';
+import { strings } from '../i18n';
+
+interface Props {
+  locale?: string;
+}
+
+const { locale = 'en' } = Astro.props;
+const ui = strings(locale).ui;
+const s = localeIndexStrings(locale);
+
+const homeHref = (code: string) =>
+  code === DEFAULT_LOCALE ? `${siteConfig.basePath}/` : `${siteConfig.basePath}/${code}/`;
+
+const entries = LOCALES.map((l) => ({
+  code: l.code,
+  label: l.label,
+  english: englishLocaleName(l.code),
+  dir: localeDir(l.code),
+  href: homeHref(l.code),
+  pdf: hasOwnArtifact(l.code, 'pdf') ? artifactUrl(l.code, 'pdf') : undefined,
+  epub: hasOwnArtifact(l.code, 'epub') ? artifactUrl(l.code, 'epub') : undefined,
+  llm: hasOwnArtifact(l.code, 'llmsConcepts') ? artifactUrl(l.code, 'llmsConcepts') : undefined,
+}));
+
+// Offline editions first; within each group keep the configured locale order.
+const ordered = [
+  ...entries.filter((e) => e.pdf || e.epub || e.llm),
+  ...entries.filter((e) => !e.pdf && !e.epub && !e.llm),
+];
+const offlineCount = entries.filter((e) => e.pdf || e.epub || e.llm).length;
+---
+
+<section class="locale-index" aria-labelledby="languages">
+  <h2 id="languages">{ui.language}</h2>
+  <p class="locale-intro">{s.intro}</p>
+  <ul class="locale-list" data-offline-count={offlineCount}>
+    {ordered.map((e) => (
+      <li class="locale-row">
+        <a
+          class="locale-link"
+          href={e.href}
+          hreflang={e.code}
+          aria-current={e.code === locale ? 'true' : undefined}
+        >
+          <span class="locale-native" lang={e.code} dir={e.dir}>{e.label}</span>{e.english && e.english !== e.label && (
+            <span class="locale-english" lang="en"> ({e.english})</span>
+          )}{e.code === locale && <span class="locale-current" aria-hidden="true"> •</span>}
+        </a>
+        {(e.pdf || e.epub || e.llm) && (
+          <span class="locale-editions">
+            {e.pdf && <a class="edition" href={e.pdf} rel="noopener">PDF</a>}
+            {e.epub && <a class="edition" href={e.epub} rel="noopener">EPUB</a>}
+            {e.llm && <a class="edition edition-llm" href={e.llm} rel="noopener" title="llms-concepts.txt">LLM</a>}
+          </span>
+        )}
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  .locale-index {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--muted-border-color);
+  }
+  .locale-index h2 {
+    margin: 0 0 0.9rem 0;
+    font-size: 1.05rem;
+  }
+  .locale-intro {
+    margin: -0.4rem 0 0.9rem 0;
+    color: var(--muted-color);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    max-width: 62ch;
+  }
+  .locale-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(258px, 1fr));
+    gap: 0.35rem 1.6rem;
+  }
+  /* Two columns, not a flex row: the name takes what it needs and wraps inside its own
+     column, and the chips sit in a fixed second column. A flex row either overlaps in
+     the RTL locales or wraps the chips under some rows and not others, so the chips
+     never line up. */
+  .locale-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    column-gap: 0.5rem;
+    min-width: 0;
+  }
+  .locale-link {
+    color: inherit;
+    text-decoration: none;
+    font-size: 0.95rem;
+    border-bottom: 1px solid transparent;
+    min-width: 0;
+  }
+  .locale-link:hover,
+  .locale-link:focus-visible {
+    border-bottom-color: currentColor;
+  }
+  .locale-link[aria-current='true'] {
+    font-weight: 700;
+  }
+  .locale-current {
+    color: var(--primary);
+  }
+  .locale-english {
+    color: var(--muted-color);
+    font-size: 0.88rem;
+  }
+  .locale-editions {
+    display: inline-flex;
+    gap: 0.22rem;
+    flex: 0 0 auto;
+  }
+  .edition {
+    font-size: 0.68rem;
+    letter-spacing: 0.02em;
+    padding: 0.06rem 0.32rem;
+    border: 1px solid var(--muted-border-color);
+    border-radius: 6px;
+    color: var(--muted-color);
+    text-decoration: none;
+    line-height: 1.4;
+  }
+  .edition:hover,
+  .edition:focus-visible {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+</style>
