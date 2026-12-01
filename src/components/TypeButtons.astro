@@ -49,19 +49,23 @@ const buttons = [
 </nav>
 
 <style>
+  /* 180px is the widest label plus icon and padding, so a column is always wide
+     enough for one line and the strip picks 3 or 4 columns by available width. */
   .type-buttons {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 0.65rem;
     max-width: 900px;
     margin: 0 auto 2rem auto;
   }
-  /* min-width 0 matters: a grid item defaults to min-width auto, so a label wider than
-     its column grew the button past the cell and it lapped over its neighbour by a few
-     pixels — invisible until hover recoloured it. */
+  /* width and max-width both, because min-width: 0 alone does not stop a grid item
+     from growing past a track narrower than its content: the button lapped over its
+     neighbour by a few pixels, which only showed once hover recoloured it. */
   .type-button {
     display: flex;
     align-items: center;
+    width: 100%;
+    max-width: 100%;
     min-width: 0;
     gap: 0.55rem;
     padding: 0.8rem 0.85rem;
@@ -92,8 +96,9 @@ const buttons = [
     overflow-wrap: break-word;
   }
   @media (max-width: 640px) {
+    /* No fixed column count: auto-fit already drops to one column when two 180px
+       columns no longer fit, which keeps long labels off a mid-word break. */
     .type-buttons {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 0.6rem;
     }
     .type-button {
