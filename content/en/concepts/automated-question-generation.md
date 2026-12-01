@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Automated Question Generation
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-12-01T10:20:00-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -63,6 +63,7 @@ The central challenge in AQG is **quality control**:
 
 - **Hallucination risk:** LLMs can generate factually incorrect questions. [[generate-then-validate-question-gen|Generate-Then-Validate]] shows a dedicated validation phase sharply reduces this, and [[hallucination-risk|hallucination risk]] is a recognized concern throughout.
 - **Concept extraction is the real bottleneck:** in [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]], 15 generated items (5.84%) were rated totally wrong, and every one originated in the earlier concept-extraction step rather than in question writing, so reviewing the concept list before generation catches most of the damage.
+- **Distractor quality is the recurring weak dimension:** across 48 Kazakh items from eight generation configurations, specialists rated distractors lowest (M = 2.93 of 5), gave them the widest prompt-language contrast, and their ratings barely tracked participant clarity (r = 0.339) ([[orynbekova-llm-mcq-kazakh-evaluation-2026|Orynbekova et al. (2026)]]).
 - **Difficulty calibration:** generated questions must be calibrated to appropriate difficulty. [[llm-difficulty-calibration-programming-exams-2026|Difficulty-calibration research]] shows AI difficulty estimates correlate strongly with student performance (e.g., rho ≈ −0.87), enabling better item selection — while cautioning against high-stakes [[ai-misuse-learning-harm|misuse]]. [[razavi-powers-item-difficulty-llm-2026|Razavi and Powers (2026)]] extend this to K-5 math and reading items calibrated under the Rasch IRT model. GPT-4o's zero-shot difficulty ratings correlated moderately-to-strongly with true difficulties, but varied by grade, while a feature-based approach — LLM-extracted cognitive and linguistic features fed into tree-based models — reached correlations up to r = 0.87. The study's structured feature extraction (e.g., syntax complexity, [[cognitive-offloading|cognitive load]], distractor trickiness) and its practical seven-step workflow offer a template for calibrating generated items, while its early-grade range-restriction finding and generalizability caveats caution against high-stakes use. The decoupling can be specific to metadata: in a 10-week data science study, generated difficulty labels tracked the model's own [[bloom-taxonomy|Bloom]] levels almost perfectly while remaining unrelated to how students performed ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]).
 
 - **Large-scale student-perception evidence:** [[johnson-student-ratings-automatically-generated-questions-2025|Johnson et al. (2025)]] analyzed 5,214,211 student-question sessions on automatically generated fill-in-the-blank items in the CoachMe practice feature of the VitalSource Bookshelf ereader.

@@ -1,7 +1,7 @@
 ---
 title: Trust
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-30T07:47:13-05:00"
+updated: "2026-12-01T10:20:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
@@ -76,6 +76,8 @@ Trust in AI does not track national uptake either: Romanians, at 17.8% generativ
 ## Trust in AI tracks psychological state, not demographic category
 
 [[trust-in-ai-psychological-profiles-ml-2026|Kumar et al. (2026)]] clustered 107 students at a public HBCU on resilience, perceived stress and AI trust, and found three profiles in which **trust in AI dissociated from confidence in oneself**. The profiles were a high-resilience low-stress group with favorable AI trust, a moderately stressed group holding the *highest* AI trust of the three despite strain, and a psychologically resilient group that was nearly as resilient as the adopters but markedly lower in AI trust. Stress and AI trust separated the clusters most strongly (partial eta squared 0.528 and 0.521 against 0.315 for resilience), and gender was the only demographic variable significantly associated with membership, with [[stem-education|STEM]] affiliation, academic level, employment status and age group all non-significant. Two implications follow. First, low trust in AI is not a proxy for low confidence or low technical familiarity, since the skeptics were the most resilient and the most STEM-heavy group, which the authors read as calibrated skepticism rather than resistance. Second, because the clusters were only weakly separated (silhouette 0.288, with the Calinski-Harabasz index preferring two clusters), they should be treated as overlapping profiles rather than distinct student types. The findings come from one institution and a cross-sectional [[self-report-measures|self-report]] survey, so they establish that trust varies with psychological state, not why.
+A second configuration shows trust's two halves coming apart. Latent profile analysis of 502 Chinese seniors writing theses found a group whose belief in GenAI's capability was high while intention to rely on it stayed moderate, and that profile carried the most writing anxiety; the low-trust group carried the least ([[wang-trust-profiles-thesis-writing-anxiety-2026|Wang, Ni and Shi (2026)]]).
+
 
 ## Interpersonal trust in education
 

@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: CS Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-30T06:42:37-05:00"
+updated: "2026-12-01T10:20:00-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -82,6 +82,7 @@ The question "what should students still learn by hand?" now reshapes computing 
 Because programming is where AI assistance is most powerful, it is also where the failure modes are most visible.
 
 - **Trust ≠ appropriate reliance:** [[trust-reliance-ai-education-2026|Trust and reliance on AI (Pitts et al.)]] find that higher trust in an AI assistant predicted *worse* discrimination between correct and misleading suggestions during Python [[problem-solving|problem-solving]] — moderated by [[ai-literacy|AI literacy]] and need for cognition. Calibration, not confidence, is the goal.
+- **Mechanism-first unplugged computing:** five paper-and-fractions activities had 19 teens compute next-token probabilities and build Markov chains from their own data, and some then described generation as picking words by probability rather than searching the web ([[noh-markov-chains-unplugged-teens-2026|Noh, Morales-Navarro and Kafai (2026)]]).
 - **Epistemic AI literacy:** [[constructing-epistemic-ai-literacy-student-ai-co-programming|Wu (2026)]] shows that in student-AI co-programming, 78.8% of interactions relied on non-mastery-oriented aims and unreliable strategies (outsourcing, verification-seeking), with only 11.1% showing high epistemic engagement — genuine learning rarely emerges without deliberate design support.
 
 - **AI inquiries are narrow and generation-patterned.** Classifying 830 CS2 prompts against the Graesser taxonomy, [[student-ai-inquiry-types-cs2-2026|Amoozadeh and Alipour (2026)]] found assertion, verification, and instrumental prompts dominated both sessions, and that first-generation students asked fewer questions and leaned on verification while continuing-generation peers used the AI as an active problem-solving partner.

@@ -6,12 +6,14 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-11-29
-**Total backlog:** 0 articles awaiting ingest · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-01
+**Total backlog:** 1 article awaiting ingest · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
-Nothing is awaiting a full text as of 2026-11-29. Resolved by ingestion that day:
+- **From theory to practice: design and preliminary evaluation of a multi-component AI chatbot learning environment for digital intelligence education in primary schools** — Samat et al., *Smart Learning Environments*, DOI 10.1186/s40561-026-00479-5. Open access; the HTML extraction returned abstract and page chrome only (15k characters), so the full text needs fetching from the article PDF before a page can be written. Screened 2026-12-01 and ranked worth ingesting (design-based study, 60 Grade 6 pupils, eight-week pre/post).
+
+Nothing else is awaiting a full text as of 2026-12-01. Resolved by ingestion that day (none); previously resolved 2026-11-29:
 `krebs-educator-roles-higher-education-interviews-2026`,
 `bellingham-novelty-assessment-ai-literacy-2026`,
 `conrad-dyad-triad-human-ai-collaboration-2026`,

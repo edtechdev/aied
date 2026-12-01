@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Language Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-30T07:07:31-05:00"
+updated: "2026-12-01T10:20:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -38,7 +38,9 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai
 
 ## Introduction
 
-Language learning has emerged as a significant AI in education domain because language is inherently interactive — making it well-suited to conversational AI — and because AI's linguistic capabilities raise both opportunities ([[personalized-learning|personalized language practice]] at scale) and risks (systematic bias against non-native language patterns). The research explores both sides of this equation. Where the target language is **English specifically** — especially [[english-education|English for Academic Purposes (EAP)]] and EFL/ESL/L2 English [[teacher-role|teaching]] — see the dedicated [[english-education|English education]] concept page, which distinguishes English-specific research from general L2 acquisition and general writing.
+Language learning has emerged as a significant AI in education domain because language is inherently interactive — making it well-suited to conversational AI — and because AI's linguistic capabilities raise both opportunities ([[personalized-learning|personalized language practice]] at scale) and risks (systematic bias against non-native language patterns). The research explores both sides of this equation. **Culturally embedded content changes the tutoring problem.** In four Grade 9 EFL classes in Kazakhstan, teachers' verification of generated cultural claims — checking facts, qualifying generalizations, comparing against local usage — was the process that turned model output into usable material, and inaccurate or homogenized cultural content was the recurring cost ([[sharipzhanova-teacher-guided-ai-linguacultural-kazakhstan-2026|Sharipzhanova and Seidaliyeva (2026)]]).
+
+Where the target language is **English specifically** — especially [[english-education|English for Academic Purposes (EAP)]] and EFL/ESL/L2 English [[teacher-role|teaching]] — see the dedicated [[english-education|English education]] concept page, which distinguishes English-specific research from general L2 acquisition and general writing.
 
 **AI as language tutor and interlocutor** is the most developed theme. **[[ai-interlocutor-l2-spoken-dialogue|What Changes When the Interlocutor Is an AI?]]** examines interactional fluency and linguistic uptake when L2 learners converse with AI versus humans. **[[tact-pedagogically-adaptive-esl-tutoring|TACT]]** provides pedagogically adaptive ESL tutoring. **[[llm-children-reading-story-generation|Shen et al. (2026)]]** explores AI-generated stories for children's reading development. These connect to [[intelligent-tutoring|intelligent tutoring]] and [[generative-ai|generative AI]]. **[[llm-agents-5e-esl-grammar-2026|Yang, Weng and Yang (2026)]]** designed two [[llm|LLM]]-based agents — a conventional AI English teacher and one using the **5E framework** (engage, explore, explain, elaborate, evaluate) for inquiry-based grammar learning. Across **37 ESL students** in a randomized comparison, **high-performing students responded positively to the AI teacher** while low-performing students showed mixed attitudes, and the conditions differed in intrinsic motivation, cognitive change, and performance — indicating that LLM-agent design should be matched to learner proficiency.
 

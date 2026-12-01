@@ -1,7 +1,7 @@
 ---
 title: AI Literacy
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-30T08:20:44-05:00"
+updated: "2026-12-01T10:20:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -60,6 +60,8 @@ Knowing which of these a claim is about is most of the technical side of AI lite
 ## Dimensions of AI literacy
 
 **Output-directed and system-directed literacy are separate dimensions with evidence for the split.** [[bergdahl-student-epistemic-agency-ai-2026|Bergdahl (2026)]] found 47 Swedish year 7 students strong on source evaluation (Mdn = 3) and governance (Mdn = 4, 57% at the highest option) but weak on **data privacy (Mdn = 1, 66% at the lowest)** and **algorithmic manipulation (Mdn = 2, 47% at the lowest)**. Grouped by domain, the median output-directed score was 3 against 2 for system-directed. The finding is not that these students lacked literacy but that **literacy in reading AI output did not extend to questioning how that output was produced** — a distinction with direct consequences for how a program is scoped and measured, since a single score would average both registers and report a middle that describes neither.
+A complementary axis orders demand by the system's autonomy rather than by student stage: generative, agentic, and a prospective post-agentic zone, crossed by cognitive depth and socio-ethical scope ([[zhang-ai-literacy-continuum-agentic-2026|Zhang, Vate-U-Lan and Sriwisathiyakun (2026)]]). The authors present the co-expansion of those two dimensions as conditional rather than established.
+
 
 AI literacy [[research-methods-aied|research]] spans four interconnected dimensions:
 
