@@ -9,18 +9,28 @@ import KnowledgeBaseStats from '../KnowledgeBaseStats.astro';
 import TranslationNotice from '../TranslationNotice.astro';
 import FeedsBlock from '../FeedsBlock.astro';
 import { strings } from '../../i18n';
+import { feedStrings } from '../../i18n/feeds';
+import { localeIndexStrings } from '../../i18n/localeIndex';
 import { localizeHtml } from '../../i18n/config';
 import { localizeArtifactLinks } from '../../lib/offlineArtifacts';
 
 const { locale } = Astro.props;
 const s = strings(locale).home;
 const ui = strings(locale).ui;
+// The two blocks below the article copy carry their own headings from their own copy
+// maps, so the contents list is composed here from those same strings: the entry and
+// the heading cannot drift apart, and neither needs a per-locale `toc` line.
+const toc = [
+  ...s.toc,
+  { text: feedStrings(locale).heading, slug: 'feeds-heading', depth: 2 },
+  { text: localeIndexStrings(locale).heading, slug: 'languages', depth: 2 },
+];
 // Copy strings are written in the default locale's terms; this also points
 // their artifact links at this locale's own files when those exist.
 const L = (html: string) => localizeArtifactLinks(localizeHtml(html, locale), locale);
 ---
 
-<BaseLayout title={s.title} locale={locale} toc={s.toc}>
+<BaseLayout title={s.title} locale={locale} toc={toc}>
   <TranslationNotice locale={locale} html={ui.translationNoticeHtml} />
   <h1 class="page-title">{s.h1}</h1>
   <ConceptMap copy={s.conceptMap} locale={locale} />

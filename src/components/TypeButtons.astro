@@ -51,16 +51,20 @@ const buttons = [
 <style>
   .type-buttons {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 0.75rem;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 0.65rem;
     max-width: 900px;
     margin: 0 auto 2rem auto;
   }
+  /* min-width 0 matters: a grid item defaults to min-width auto, so a label wider than
+     its column grew the button past the cell and it lapped over its neighbour by a few
+     pixels — invisible until hover recoloured it. */
   .type-button {
     display: flex;
     align-items: center;
-    gap: 0.65rem;
-    padding: 0.9rem 1.05rem;
+    min-width: 0;
+    gap: 0.55rem;
+    padding: 0.8rem 0.85rem;
     border: 1px solid var(--muted-border-color);
     border-radius: 14px;
     background: var(--card-background-color, transparent);
@@ -83,6 +87,9 @@ const buttons = [
   }
   .type-button-label {
     min-width: 0;
+    /* Long single words in some locales wrap inside the button instead of running
+       under the next one. */
+    overflow-wrap: break-word;
   }
   @media (max-width: 640px) {
     .type-buttons {

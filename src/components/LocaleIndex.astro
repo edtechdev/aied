@@ -13,14 +13,12 @@ import { englishLocaleName } from '../i18n/localeNames';
 import { localeIndexStrings } from '../i18n/localeIndex';
 import { artifactUrl, hasOwnArtifact } from '../lib/offlineArtifacts';
 import siteConfig from '../config/siteConfig';
-import { strings } from '../i18n';
 
 interface Props {
   locale?: string;
 }
 
 const { locale = 'en' } = Astro.props;
-const ui = strings(locale).ui;
 const s = localeIndexStrings(locale);
 
 const homeHref = (code: string) =>
@@ -46,7 +44,7 @@ const offlineCount = entries.filter((e) => e.pdf || e.epub || e.llm).length;
 ---
 
 <section class="locale-index" aria-labelledby="languages">
-  <h2 id="languages">{ui.language}</h2>
+  <h2 id="languages">{s.heading}</h2>
   <p class="locale-intro">{s.intro}</p>
   <ul class="locale-list" data-offline-count={offlineCount}>
     {ordered.map((e) => (
@@ -74,10 +72,10 @@ const offlineCount = entries.filter((e) => e.pdf || e.epub || e.llm).length;
 </section>
 
 <style>
+  /* No rule above the list: the heading and the muted intro already set the block
+     apart, and every other section on this page is separated by space alone. */
   .locale-index {
     margin-top: 2.5rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--muted-border-color);
   }
   .locale-index h2 {
     margin: 0 0 0.9rem 0;
