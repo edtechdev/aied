@@ -445,6 +445,7 @@ const RESOURCE_TYPES = [
     'ai tutor',
     'agent skill',
     'developer tool',
+    'custom app builder',
     'prompt or gem library',
     'collection of tools',
     'app gallery',

@@ -8,7 +8,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]

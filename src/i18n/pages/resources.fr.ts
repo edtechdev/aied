@@ -28,6 +28,7 @@ const fr: ResourcesStrings = {
   groupLabels: {
     application: 'Applications',
     'ai tutor': 'Tuteurs d\'IA',
+    'custom app builder': 'Chatbots et applications personnalisés (avec RAG)',
     'agent skill': 'Compétences d\'agent',
     'developer tool': 'Outils pour développeurs et serveurs',
     'prompt or gem library': 'Bibliothèques de consignes et de gems',

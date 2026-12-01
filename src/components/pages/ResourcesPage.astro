@@ -24,16 +24,20 @@ const fieldFor = (slug: string, fb: { title: string; summary?: string }) =>
 
 // Grouped by the FIRST declared resource_type, so one tool that is both software and
 // a collection lands in a single place instead of being listed twice.
+// Order runs from what a teacher can hand to a student today, through the kits and
+// collections they build with, to the infrastructure and the reading. `application`
+// is the catch-all for single tools that fit nothing narrower, so it sits late.
 const GROUP_ORDER = [
-  'application',
   'ai tutor',
+  'custom app builder',
+  'app gallery',
   'agent skill',
-  'developer tool',
+  'assessment instrument',
   'prompt or gem library',
   'collection of tools',
-  'app gallery',
   'collection of activities',
-  'assessment instrument',
+  'application',
+  'developer tool',
   'open format or specification',
   'ebook or guide',
   'case study collection',
