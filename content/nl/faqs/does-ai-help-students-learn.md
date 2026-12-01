@@ -9,16 +9,20 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -83,6 +87,8 @@ Dat is een onderwijskundig vertrekpunt en geen gevalideerde reeks, en de juiste 
 Pas het principe toe op het leerdoel, niet mechanisch op elke functie. „Ondersteun, vervang niet” is een goede regel met een val erin. Een volledig uitgewerkt voorbeeld kan iets zijn waarvan studenten leren, en een reeks hints kan nog steeds iets worden waar ze doorheen klikken zonder na te denken. Wat ertoe doet is wat de lerende met de hulp doet, en daarom staan [[cognitive-offloading|cognitieve offloading]] en [[help-seeking|hulp zoeken]] aan tegenovergestelde uiteinden van wat hetzelfde hulpmiddel kan opleveren.
 
 Het tegenvoorbeeld is de moeite waard in het oog te houden, want het weerhoudt u ervan inspanning tot maatstaf voor leren te maken. In de vooraf geregistreerde experimenten die worden gerapporteerd in [[coach-not-crutch-ai-writing|Coach, geen kruk]] produceerden volwassenen die met AI sollicitatiebrieven leerden herzien daarna betere schrijfproducten zonder AI dan degenen die alleen oefenden, en ze deden minder inspanning. De voordelen bleven bij een nameting na één dag, en een tweede experiment vond dat het bekijken van een door AI herzien voorbeeld vergelijkbare voordelen opleverde als oefenen met het hulpmiddel. Dat waren korte, afgebakende schrijftaken, geen bewijs van blijvende verbetering in al het schrijven. Ze laten wel zien dat minder inspanning niet automatisch minder leren is, en dat het doel is de leeractiviteit te behouden, niet de moeilijkheid te maximaliseren.
+
+De maatstaf om op te letten is niet degene die verlichting meldt. In een enquête onder 1,157 universiteitsstudenten die terugblikten op één cursustaak met ondersteuning van generatieve AI, verlaagden zowel het uitbesteden van het kernwerk aan de tool als het gebruiken van de uitleg ervan tijdens het werken de gerapporteerde overbelasting en de overbodige belasting, maar alleen het tweede verhoogde de inspanning om de stof te begrijpen en te integreren (β = 0.303 tegen −0.228), en juist die inspanning voorspelde hoe geordend studenten hun kennis vonden ([[wu-genai-use-patterns-knowledge-organization-2026|Wu e.a., 2026]]). Een taak die lichter aanvoelt, is nog geen taak waarvan je iets hebt geleerd.
 
 ## Maak het behouden denkwerk zichtbaar in wat u beoordeelt
 

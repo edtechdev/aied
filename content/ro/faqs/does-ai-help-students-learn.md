@@ -9,16 +9,20 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-15T16:26:07-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -83,6 +87,8 @@ Acesta este un punct de plecare instrucțional, nu o secvență validată, iar c
 Aplică principiul la obiectiv, nu mecanic la fiecare funcție. „Oferă sprijin de tip schelă, nu substitui” este o regulă bună cu o capcană în interior. Un exemplu complet rezolvat poate fi ceva din care studenții învață, iar o secvență de indicii poate deveni totuși ceva prin care se trece dând clic fără să gândești. Ce contează este ce face învățăcelul cu asistența, motiv pentru care [[cognitive-offloading|descărcarea cognitivă]] și [[help-seeking|căutarea de ajutor]] stau la capete opuse a ceea ce poate produce același instrument.
 
 Contraexemplul merită păstrat în vedere, pentru că te oprește să transformi efortul într-un indicator indirect al învățării. În experimentele preregistrate raportate în [[coach-not-crutch-ai-writing|Coach not crutch]], adulții care au exersat rescrierea scrisorilor de intenție cu IA au produs texte fără IA mai bune după aceea decât cei care au exersat singuri și au depus mai puțin efort făcând-o. Beneficiile au persistat la o urmărire de o zi, iar un al doilea experiment a constatat că vizionarea unui exemplu revizuit de IA a produs beneficii comparabile cu exersarea cu instrumentul. Acelea au fost sarcini de scriere scurte și delimitate, nu dovezi ale unei îmbunătățiri de durată în orice tip de scriere. Ele arată însă că mai puțin efort nu înseamnă automat mai puțină învățare și că ținta este să păstrezi activitatea de învățare, nu să maximizezi dificultatea.
+
+Indicatorul de urmărit nu este cel care raportează ușurare. Într-un sondaj cu 1,157 studenți care își aminteau o sarcină de curs sprijinită de IA generativă, atât predarea muncii de bază către instrument, cât și folosirea explicațiilor acestuia în timpul lucrului au redus supraîncărcarea raportată și încărcarea extrinsecă, dar doar a doua a crescut efortul depus pentru a înțelege și integra materialul (β = 0.303 față de −0.228), iar acest efort a fost cel care a prezis cât de organizată au găsit studenții cunoștințele lor ([[wu-genai-use-patterns-knowledge-organization-2026|Wu et al., 2026]]). O sarcină care pare mai ușoară nu este încă o sarcină din care s-a învățat ceva.
 
 ## Fă gândirea reținută vizibilă în ce notezi
 

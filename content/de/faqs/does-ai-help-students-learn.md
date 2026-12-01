@@ -1,7 +1,7 @@
 ---
 title: "Hilft KI-Nutzung meinen Studierenden tatsächlich beim Lernen?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-15T15:41:17-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 weight: 90
@@ -12,7 +12,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -23,6 +23,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -87,6 +91,8 @@ Das ist ein instruktionaler Ausgangspunkt und keine validierte Abfolge, und das 
 Wenden Sie das Prinzip auf das Lernziel an, nicht mechanisch auf jedes Merkmal. „Scaffolden, nicht ersetzen“ ist eine gute Regel mit einer Falle darin. Ein vollständig durchgerechnetes Beispiel kann etwas sein, woraus Studierende lernen, und eine Abfolge von Hinweisen kann trotzdem zu etwas werden, das sie ohne Nachzudenken durchklicken. Entscheidend ist, was die Lernenden mit der Unterstützung tun, weshalb [[cognitive-offloading|kognitive Entlastung]] und [[help-seeking|Hilfesuche]] an entgegengesetzten Enden dessen stehen, was dasselbe Werkzeug hervorbringen kann.
 
 Das Gegenbeispiel lohnt sich im Blick zu behalten, weil es Sie davor bewahrt, Anstrengung zu einem Stellvertreter für Lernen zu machen. In den vorregistrierten Experimenten, über die [[coach-not-crutch-ai-writing|Coach not crutch]] berichtet, erzeugten Erwachsene, die das Überarbeiten von Anschreiben mit KI übten, anschließend bessere Texte ohne KI als diejenigen, die allein übten, und wandten dabei weniger Anstrengung auf. Die Vorteile hielten in einer Nachmessung nach einem Tag an, und ein zweites Experiment ergab, dass das Ansehen eines KI-überarbeiteten Beispiels vergleichbare Vorteile brachte wie das Üben mit dem Werkzeug. Das waren kurze, begrenzte Schreibaufgaben, kein Beleg für dauerhafte Verbesserung in allem Schreiben. Sie zeigen aber, dass weniger Anstrengung nicht automatisch weniger Lernen bedeutet und dass es darum geht, die Lernaktivität zu erhalten, nicht die Schwierigkeit zu maximieren.
+
+Der Wert, auf den Sie achten sollten, ist nicht der, der Erleichterung meldet. In einer Befragung von 1,157 Studierenden, die sich an eine einzelne Kursaufgabe mit Unterstützung durch generative KI erinnerten, senkten sowohl das Abgeben der Kernarbeit an das Werkzeug als auch das Nutzen seiner Erklärungen während der Arbeit die berichtete Überlastung und die extrinsische Belastung, aber nur das Zweite erhöhte die Anstrengung, die für das Verstehen und Integrieren des Materials aufgewendet wurde (β = 0.303 gegenüber −0.228), und genau diese Anstrengung sagte voraus, wie geordnet die Studierenden ihr Wissen empfanden ([[wu-genai-use-patterns-knowledge-organization-2026|Wu et al. (2026)]]). Eine Aufgabe, die sich leichter anfühlt, ist noch keine Aufgabe, die etwas beigebracht hat.
 
 ## Machen Sie das verbleibende Denken in der Bewertung sichtbar
 

@@ -1,7 +1,7 @@
 ---
 title: "使用人工智能真的能帮助我的学生学习吗？"
 created: "2026-09-22T19:41:09-04:00"
-updated: "2026-11-15T15:40:39-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 weight: 90
 audience: [instructors]
@@ -11,7 +11,7 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_of: faqs/does-ai-help-students-learn
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -27,6 +27,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -91,6 +95,8 @@ ai_assist:
 把这条原则用在目标上，而不是机械地用在每个功能上。“给脚手架，不要替代”是一条好规则，里面有陷阱。一个完整的示范解答可以是学生从中学习的东西，而一串提示同样可以变成他们不假思索点过去的东西。真正重要的是学习者拿这份帮助做了什么，这就是为什么[[cognitive-offloading|认知卸载]]与[[help-seeking|求助]]会落在同一个工具所能产生的两个相反端。
 
 反例值得留在视野里，因为它能阻止你把努力当作学习的替身。[[coach-not-crutch-ai-writing|Coach not crutch]]中报告的那几项预注册实验里，用 AI 练习修改求职信的成年人，事后在不使用 AI 的写作上比单独练习的人做得更好，而且投入的努力更少。收益在一天的追踪中仍然存在，第二项实验还发现，观看一份由 AI 修改的范例，与用工具练习带来的收益相当。那些是简短、有界的写作任务，不是写作能力整体持续提升的证据。它们确实说明：更少的努力并不自动等于更少的学习，目标应当是保住学习活动，而不是把难度拉到最大。
+
+该关注的指标不是报告“轻松感”的那个。在一项调查中，1,157 名大学生回顾了一项由生成式人工智能辅助完成的课程任务：把核心工作交给工具，以及在工作过程中借助它的解释，这两者都降低了自报的超载感和外在认知负荷，但只有后者提高了用于理解和整合材料的投入（β = 0.303，对比 −0.228），而正是这份投入预测了学生觉得自己的知识有多有条理（[[wu-genai-use-patterns-knowledge-organization-2026|Wu 等，2026]]）。感觉更轻松的任务，还不算是一项教会了东西的任务。
 
 ## 让留存下来的思考在你评分的东西里看得见
 

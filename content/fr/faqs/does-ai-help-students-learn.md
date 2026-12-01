@@ -1,7 +1,7 @@
 ---
 title: "Utiliser l'IA aide-t-il réellement mes étudiants à apprendre ?"
 created: "2026-09-22T19:14:45-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 weight: 90
 audience: [instructors]
@@ -10,7 +10,7 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_of: faqs/does-ai-help-students-learn
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -30,6 +30,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
@@ -96,6 +100,8 @@ C'est un point de départ pédagogique plutôt qu'une séquence validée, et la 
 Appliquez le principe à l'objectif, pas mécaniquement à chaque fonctionnalité. « Étayer, ne pas se substituer » est une bonne règle avec un piège à l'intérieur. Un exemple entièrement résolu peut être quelque chose dont les étudiants apprennent, et une séquence d'indices peut tout de même devenir quelque chose qu'ils cliquent sans réfléchir. Ce qui compte, c'est ce que l'apprenant fait de l'assistance, raison pour laquelle la [[cognitive-offloading|décharge cognitive]] et la [[help-seeking|recherche d'aide]] se situent aux extrémités opposées de ce que le même outil peut produire.
 
 Le contre-exemple mérite d'être gardé en vue, parce qu'il vous empêche de transformer l'effort en indicateur de l'apprentissage. Dans les expériences préenregistrées rapportées dans [[coach-not-crutch-ai-writing|Coach not crutch]], les adultes qui s'étaient entraînés à réviser des lettres de motivation avec l'IA produisaient ensuite une meilleure écriture sans IA que ceux qui s'étaient entraînés seuls, et ils y dépensaient moins d'effort. Les bénéfices persistaient à un suivi d'un jour, et une seconde expérience a trouvé que regarder un exemple révisé par IA produisait des bénéfices comparables à un entraînement avec l'outil. Il s'agissait de tâches d'écriture brèves et délimitées, pas de preuves d'une amélioration durable dans toute l'écriture. Elles montrent bien que moins d'effort n'est pas automatiquement moins d'apprentissage, et que le but est de préserver l'activité d'apprentissage, pas de maximiser la difficulté.
+
+L'indicateur à surveiller n'est pas celui qui annonce un soulagement. Dans une enquête menée auprès de 1,157 étudiants universitaires qui repensaient à une tâche de cours assistée par IA générative, confier le cœur du travail à l'outil et s'appuyer sur ses explications pendant le travail ont tous deux réduit la surcharge ressentie et la charge extrinsèque, mais seul le second a augmenté l'effort consacré à comprendre et à intégrer la matière (β = 0.303 contre −0.228), et c'est cet effort qui prédisait à quel point les étudiants trouvaient leurs connaissances organisées ([[wu-genai-use-patterns-knowledge-organization-2026|Wu et al., 2026]]). Une tâche qui paraît plus légère n'est pas encore une tâche qui a fait apprendre quelque chose.
 
 ## Rendre visible dans ce que vous notez la pensée qui est retenue
 

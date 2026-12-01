@@ -9,16 +9,20 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-15T16:20:24-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -83,6 +87,8 @@ Det er et undervisningsmessig utgangspunkt snarere enn en validert sekvens, og r
 Anvend prinsippet på læringsmålet, ikke mekanisk på hver funksjon. «Støtt, ikke erstatt» er en god regel med en felle i seg. Et fullstendig gjennomarbeidet eksempel kan være noe studentene lærer av, og en sekvens med hint kan fortsatt bli noe de klikker seg gjennom uten å tenke. Det som betyr noe, er hva studenten gjør med hjelpen, og det er derfor [[cognitive-offloading|kognitiv avlasting]] og [[help-seeking|hjelpsøking]] ligger i hver sin ende av spekteret det samme verktøyet kan produsere.
 
 Moteksemplet er verdt å ha i tankene, fordi det hindrer deg i å gjøre innsats til en erstatning for læring. I de forhåndsregistrerte eksperimentene som rapporteres i [[coach-not-crutch-ai-writing|Veileder, ikke krykke]], produserte voksne som øvde på å revidere søknadsbrev med AI, bedre skriving uten AI etterpå enn de som øvde alene, og de brukte mindre innsats på det. Fordelene holdt seg ved en oppfølging dagen etter, og et andre eksperiment fant at det å se et AI-revidert eksempel ga tilsvarende fordeler som å øve med verktøyet. Det var korte, avgrensede skriveoppgaver, ikke bevis på varig forbedring på tvers av all skriving. De viser at mindre innsats ikke automatisk er mindre læring, og at målet er å bevare læringsaktiviteten, ikke å maksimere vanskelighetsgraden.
+
+Målet å følge med på er ikke det som rapporterer lettelse. I en undersøkelse blant 1,157 universitetsstudenter som tenkte tilbake på én emneoppgave støttet av generativ AI, senket både det å overlate kjerneoppgaven til verktøyet og det å bruke forklaringene dets mens de arbeidet, den rapporterte overbelastningen og den irrelevante kognitive belastningen, men bare det andre økte innsatsen med å forstå og integrere stoffet (β = 0.303 mot −0.228), og det var denne innsatsen som forutsa hvor organisert studentene opplevde at kunnskapen deres var ([[wu-genai-use-patterns-knowledge-organization-2026|Wu et al., 2026]]). En oppgave som kjennes lettere, er ennå ikke en oppgave som har lært noen noe.
 
 ## Gjør den beholdte tenkningen synlig i det du vurderer
 

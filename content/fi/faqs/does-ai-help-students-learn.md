@@ -9,10 +9,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-15T16:19:29-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -20,6 +20,11 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
+    agent: hermes-agent
+
 ---
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
@@ -83,6 +88,8 @@ Se on opetuksellinen lähtökohta eikä validoitu sarja, ja oikea tuen määrä 
 Sovella periaatetta tavoitteeseen, ei mekaanisesti jokaiseen ominaisuuteen. ”Tue, älä korvaa” on hyvä sääntö, jossa on ansa sisällään. Valmis esimerkkiratkaisu voi olla jotain, josta opiskelijat oppivat, ja vihjesarja voi silti muuttua joksikin, jonka he klikkaavat läpi ajattelematta. Merkitsevää on se, mitä oppija tekee avun kanssa, minkä vuoksi [[cognitive-offloading|kognitiivinen siirtokuormitus]] ja [[help-seeking|avun hakeminen]] ovat saman työkalun tuottaman kirjon vastakkaisissa ääripäissä.
 
 Vastakkainen esimerkki kannattaa pitää näkyvissä, koska se estää sinua muuttamasta vaivannäköä oppimisen sijaisosoittimeksi. [[coach-not-crutch-ai-writing|Coach not crutch]] -tutkimuksen esirekisteröidyissä kokeissa aikuiset, jotka harjoittelivat hakemuskirjeiden muokkaamista tekoälyn kanssa, tuottivat sen jälkeen parempaa kirjoittamista ilman tekoälyä kuin yksin harjoitelleet, ja käyttivät siihen vähemmän vaivaa. Hyödyt säilyivät yhden päivän seurannassa, ja toinen koe havaitsi, että tekoälyn muokkaaman esimerkin katsominen tuotti verrattavia hyötyjä työkalulla harjoitteluun verrattuna. Ne olivat lyhyitä, rajattuja kirjoitustehtäviä, eivät näyttöä kaiken kirjoittamisen kestävästä paranemisesta. Ne kuitenkin osoittavat, että vähemmän vaivaa ei ole automaattisesti vähemmän oppimista, ja että tavoite on säilyttää oppimistoiminta eikä maksimoida vaikeutta.
+
+Mittari, jota kannattaa seurata, ei ole se, joka kertoo keventyneestä kuormituksesta. Kyselyssä, jossa 1,157 yliopisto-opiskelijaa muisteli yhtä generatiivisen tekoälyn tukemaa kurssitehtävää, sekä ydintyön antaminen työkalun tehtäväksi että sen selityksiin nojautuminen työn aikana laskivat raportoitua ylikuormitusta ja ylimääräistä kuormitusta, mutta vain jälkimmäinen nosti ponnistusta, joka kului materiaalin ymmärtämiseen ja yhdistämiseen (β = 0.303, kun vastaava kerroin oli −0.228), ja juuri tämä ponnistus ennusti sitä, miten jäsentyneiksi opiskelijat kokivat tietonsa ([[wu-genai-use-patterns-knowledge-organization-2026|Wu et al., 2026]]). Kevyemmältä tuntuva tehtävä ei ole vielä tehtävä, joka opetti jotain.
 
 ## Tee säilyvä ajattelu näkyväksi siinä, mitä arvostelet
 

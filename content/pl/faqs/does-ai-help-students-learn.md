@@ -9,16 +9,20 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-15T15:44:00-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -83,6 +87,8 @@ To punkt wyjścia dla nauczania, a nie zwalidowana sekwencja, a właściwa iloś
 Stosuj tę zasadę do celu, a nie mechanicznie do każdej funkcji. „Rusztuj, nie zastępuj” to dobra reguła z pułapką w środku. Kompletny rozwiązany przykład może być czymś, z czego studenci się uczą, a sekwencja podpowiedzi może wciąż stać się czymś, przez co się klika bez myślenia. Liczy się to, co uczący się robi z pomocą, dlatego [[cognitive-offloading|odciążanie poznawcze]] i [[help-seeking|szukanie pomocy]] leżą na przeciwnych końcach tego, co to samo narzędzie może wywołać.
 
 Kontrprzykład warto mieć w polu widzenia, bo powstrzymuje przed zamianą wysiłku w zastępczą miarę uczenia się. W prerejestrowanych eksperymentach opisanych w [[coach-not-crutch-ai-writing|Coach not crutch]] dorośli, którzy ćwiczyli redagowanie listów motywacyjnych z SI, pisali potem lepsze teksty bez SI niż ci, którzy ćwiczyli sami, i wkładali w to mniej wysiłku. Korzyści utrzymały się w kontroli po jednym dniu, a drugi eksperyment wykazał, że oglądanie przykładu poprawionego przez SI dawało korzyści porównywalne z ćwiczeniem z narzędziem. Były to krótkie, ograniczone zadania pisemne, a nie dowód trwałej poprawy w całym pisaniu. Pokazują jednak, że mniejszy wysiłek nie jest automatycznie mniejszym uczeniem się i że celem jest zachowanie aktywności uczenia się, a nie maksymalizowanie trudności.
+
+Miara, na którą warto patrzeć, nie jest ta, która pokazuje ulgę. W badaniu ankietowym wśród 1,157 studentów, którzy wspominali jedno zadanie kursowe wspierane przez generatywną AI, zarówno oddanie głównej pracy narzędziu, jak i korzystanie z jego wyjaśnień w trakcie pracy obniżały zgłaszane przeciążenie i obciążenie zewnętrzne, ale tylko to drugie zwiększało wysiłek włożony w zrozumienie i zintegrowanie materiału (β = 0.303 wobec −0.228), i to ten wysiłek przewidywał, jak uporządkowaną wiedzę odczuwali studenci ([[wu-genai-use-patterns-knowledge-organization-2026|Wu i in., 2026]]). Zadanie, które wydaje się lżejsze, nie jest jeszcze zadaniem, którego się czegoś nauczyło.
 
 ## Uwidocznienie zachowanej pracy myślowej w tym, co się ocenia
 

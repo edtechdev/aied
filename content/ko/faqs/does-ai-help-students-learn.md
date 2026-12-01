@@ -1,7 +1,7 @@
 ---
 title: "AI를 사용하는 것이 실제로 제 학생들의 학습에 도움이 될까요?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-15T15:43:03-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 weight: 90
@@ -11,7 +11,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -86,6 +90,8 @@ ai_assist:
 원리를 모든 기능에 기계적으로 적용하지 말고 목표에 적용하십시오. "대체하지 말고 비계를 세우라"는 좋은 규칙이지만 그 안에 함정이 있습니다. 완전한 예시 풀이도 학생이 배우는 대상이 될 수 있고, 힌트의 연속도 생각 없이 눌러 넘기는 것이 될 수 있습니다. 중요한 것은 학습자가 그 지원으로 무엇을 하는가이며, 그래서 [[cognitive-offloading|인지적 오프로딩]]과 [[help-seeking|도움 구하기]]가 같은 도구가 낳을 수 있는 것의 양 극단에 놓입니다.
 
 반례는 계속 염두에 둘 가치가 있습니다. 그것이 노력을 학습의 대리 지표로 바꾸는 것을 막아 주기 때문입니다. [[coach-not-crutch-ai-writing|코치이지 목발이 아니다]]에 보고된 사전등록 실험에서 AI와 함께 자기소개서 수정을 연습한 성인은 혼자 연습한 사람보다 이후 AI 없는 글쓰기에서 더 나은 결과를 냈고, 그렇게 하는 데 더 적은 노력을 들였습니다. 이득은 하루 뒤 추적에서도 지속되었고, 두 번째 실험에서는 AI가 수정한 예시를 보는 것이 도구로 연습하는 것과 비슷한 이득을 낳았습니다. 그것들은 짧고 경계가 정해진 글쓰기 과제였으며 모든 글쓰기에 걸친 지속적 개선의 증거는 아닙니다. 다만 더 적은 노력이 자동으로 더 적은 학습은 아니며, 목표는 난이도를 최대화하는 것이 아니라 학습 활동을 보존하는 것이라는 점을 보여 줍니다.
+
+주목해야 할 지표는 안도감을 보고하는 지표가 아닙니다. 생성형 AI의 지원을 받은 수업 과제 하나를 떠올린 대학생 1,157명을 대상으로 한 설문에서, 핵심 작업을 도구에 맡기는 것과 작업하면서 도구의 설명을 활용하는 것 모두 보고된 과부하와 외재적 부하를 낮췄지만, 자료를 이해하고 통합하는 데 드는 노력을 높인 것은 후자뿐이었고(β = 0.303 대 −0.228), 학생들이 자신의 지식을 얼마나 정돈된 것으로 느꼈는지를 예측한 것도 바로 이 노력이었습니다([[wu-genai-use-patterns-knowledge-organization-2026|Wu 외, 2026]]). 더 가볍게 느껴지는 과제가 곧 무언가를 가르친 과제는 아닙니다.
 
 ## 남은 사고를 채점 대상에서 보이게 만드십시오
 

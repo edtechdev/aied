@@ -9,16 +9,20 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-15T16:00:08-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -83,6 +87,8 @@ Rồi có câu hỏi liệu sinh viên có dùng phần trợ giúp hay không. 
 Hãy áp dụng nguyên lý vào mục tiêu, không áp dụng máy móc vào từng tính năng. “Làm giàn giáo, đừng thay thế” là một quy tắc tốt có một cái bẫy bên trong. Một ví dụ giải mẫu hoàn chỉnh có thể là thứ sinh viên học được, và một chuỗi gợi ý vẫn có thể trở thành thứ họ bấm qua mà không nghĩ. Điều quan trọng là người học làm gì với phần trợ giúp, và đó là lý do [[cognitive-offloading|giảm tải nhận thức]] và [[help-seeking|tìm kiếm trợ giúp]] nằm ở hai đầu đối lập của những gì cùng một công cụ có thể tạo ra.
 
 Phản ví dụ đáng giữ trong tầm mắt, vì nó ngăn bạn biến nỗ lực thành một thứ thay thế cho việc học. Trong các thí nghiệm đã đăng ký trước được báo cáo trong [[coach-not-crutch-ai-writing|Coach not crutch]], những người trưởng thành luyện sửa thư xin việc với AI tạo ra bài viết không có AI tốt hơn sau đó so với những người luyện một mình, và họ bỏ ra ít nỗ lực hơn khi làm việc đó. Lợi ích vẫn còn ở lần theo dõi sau một ngày, và một thí nghiệm thứ hai thấy rằng việc xem một ví dụ đã được AI sửa mang lại lợi ích tương đương với việc luyện tập với công cụ. Đó là những nhiệm vụ viết ngắn, có giới hạn, không phải bằng chứng về cải thiện lâu dài trên mọi kiểu viết. Chúng cho thấy ít nỗ lực hơn không tự động là ít học hơn, và mục tiêu là giữ lại hoạt động học tập, không phải tối đa hóa độ khó.
+
+Thước đo cần theo dõi không phải là thước đo báo cáo sự nhẹ nhõm. Trong một khảo sát 1,157 sinh viên đại học hồi tưởng về một nhiệm vụ học tập có AI tạo sinh hỗ trợ, cả việc giao phần việc cốt lõi cho công cụ lẫn việc dựa vào các giải thích của nó trong khi làm đều làm giảm tình trạng quá tải và tải nhận thức ngoại lai được báo cáo, nhưng chỉ cách thứ hai làm tăng nỗ lực dành cho việc hiểu và tích hợp tài liệu (β = 0.303 so với −0.228), và chính nỗ lực đó dự báo mức độ có tổ chức mà sinh viên cảm nhận về kiến thức của mình ([[wu-genai-use-patterns-knowledge-organization-2026|Wu và cộng sự, 2026]]). Một nhiệm vụ cảm thấy nhẹ hơn chưa phải là nhiệm vụ đã dạy được điều gì.
 
 ## Làm cho phần tư duy được giữ lại hiện ra trong thứ bạn chấm
 

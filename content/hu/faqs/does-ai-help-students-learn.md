@@ -9,16 +9,20 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-15T16:19:08-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -83,6 +87,8 @@ Ez oktatási kiindulópont, nem validált sorrend, és a támogatás megfelelő 
 Alkalmazza az elvet a célra, ne mechanikusan minden funkcióra. Az „állványozz, ne helyettesíts” jó szabály, benne egy csapdával. Egy teljesen kidolgozott példa lehet olyan, amiből a diákok tanulnak, és egy tippsorozat is válhat olyanná, amin gondolkodás nélkül kattintanak végig. Az számít, mit tesz a tanuló a segítséggel, ezért áll a [[cognitive-offloading|kognitív tehermentesítés]] és a [[help-seeking|segítségkérés]] ugyanazon eszköz lehetséges kimeneteinek két végén.
 
 Az ellenpéldát érdemes szem előtt tartani, mert megakadályozza, hogy az erőfeszítést a tanulás helyettesítő mércéjévé tegye. A [[coach-not-crutch-ai-writing|Coach, nem mankó]] című munkában jelentett előre regisztrált kísérletekben azok a felnőttek, akik MI-vel gyakorolták a motivációs levelek átdolgozását, utána jobb MI nélküli szöveget írtak, mint akik egyedül gyakoroltak, és kevesebb erőfeszítést fektettek bele. Az előnyök egy napos utánkövetésnél is fennmaradtak, és egy második kísérlet azt találta, hogy egy MI-vel átdolgozott példa megtekintése hasonló előnyöket hozott, mint az eszközzel való gyakorlás. Ezek rövid, korlátozott írásfeladatok voltak, nem bizonyítékai a tartós javulásnak minden írásban. Azt viszont megmutatják, hogy a kevesebb erőfeszítés nem automatikusan kevesebb tanulás, és hogy a cél a tanulási tevékenység megőrzése, nem a nehézség maximalizálása.
+
+A mérték, amelyre figyelni érdemes, nem az, amelyik megkönnyebbülésről számol be. Egy 1,157 egyetemi hallgatóval végzett felmérésben, akik egy generatív AI-val támogatott kurzusfeladatra emlékeztek vissza, a fő munka eszközre bízása és a munka közbeni magyarázatokra támaszkodás egyaránt csökkentette a jelentett túlterhelést és a külső terhelést, de csak az utóbbi növelte az anyag megértésére és összekapcsolására fordított erőfeszítést (β = 0.303 szemben a −0.228-cal), és ez az erőfeszítés jelezte előre, mennyire szervezettnek találták a hallgatók a tudásukat ([[wu-genai-use-patterns-knowledge-organization-2026|Wu és mtsai., 2026]]). Az a feladat, amely könnyebbnek tűnik, még nem feladat, amely megtanított valamit.
 
 ## Tegye láthatóvá a megőrzött gondolkodást abban, amit osztályoz
 

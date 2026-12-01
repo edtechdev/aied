@@ -9,16 +9,20 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-15T16:19:30-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -83,6 +87,8 @@ To je výchozí bod pro výuku, ne ověřený sled kroků, a správné množstv�
 Aplikujte princip na cíl, ne mechanicky na každou funkci. „Poskytovat scaffolding, nenahrazovat“ je dobré pravidlo s pastí uvnitř. Kompletně vypracovaný příklad může být něco, z čeho se studenti učí, a sled nápověd se přesto může stát něčím, co proklikají bez myšlení. Záleží na tom, co žák s pomocí udělá, a proto [[cognitive-offloading|kognitivní odklánění]] a [[help-seeking|vyhledávání pomoci]] leží na opačných koncích toho, co může týž nástroj způsobit.
 
 Protipříklad stojí za to mít na paměti, protože brání tomu, abyste z úsilí udělali zástupný ukazatel učení. V předregistrovaných experimentech popsaných v [[coach-not-crutch-ai-writing|Coach not crutch]] dospělí, kteří procvičovali revizi motivačních dopisů s AI, napsali potom lepší text bez AI než ti, kteří procvičovali sami, a vynaložili při tom menší úsilí. Přínosy přetrvaly při kontrole o den později a druhý experiment zjistil, že prohlížení příkladu revidovaného AI přineslo srovnatelné přínosy jako procvičování s nástrojem. Šlo o krátké, ohraničené úkoly psaní, ne o důkaz trvalého zlepšení v celém psaní. Ukazují však, že menší úsilí není automaticky méně učení a že cílem je zachovat učební aktivitu, ne maximalizovat obtížnost.
+
+Měřítko, na které je třeba dávat pozor, není to, které hlásí úlevu. V šetření mezi 1,157 vysokoškolskými studenty, kteří vzpomínali na jeden studijní úkol podpořený generativní AI, snížilo hlášené přetížení i vnější zátěž jak odevzdání hlavní práce nástroji, tak opírání se o jeho vysvětlení během práce, ale jen to druhé zvýšilo úsilí věnované porozumění a integraci látky (β = 0.303 proti −0.228), a právě toto úsilí předpovídalo, jak uspořádané studentům jejich znalosti připadaly ([[wu-genai-use-patterns-knowledge-organization-2026|Wu et al. (2026)]]). Úkol, který se zdá lehčí, ještě není úkol, který něco naučil.
 
 ## Ukažte zadržené myšlení v tom, co známkujete
 

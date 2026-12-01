@@ -1,7 +1,7 @@
 ---
 title: "¿Usar IA ayuda de verdad a que mi estudiantado aprenda?"
 created: "2026-09-22T18:32:58-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 weight: 90
@@ -11,7 +11,7 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_of: faqs/does-ai-help-students-learn
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -31,6 +31,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -95,6 +99,8 @@ Eso es un punto de partida instruccional y no una secuencia validada, y la canti
 Aplique el principio al objetivo, no mecánicamente a cada función. "Andamiar, no sustituir" es una buena regla con una trampa dentro. Un ejemplo resuelto completo puede ser algo de lo que los estudiantes aprenden, y una secuencia de pistas puede seguir siendo algo por lo que hacen clic sin pensar. Lo que importa es qué hace quien aprende con la asistencia, y por eso la [[cognitive-offloading|descarga cognitiva]] y la [[help-seeking|búsqueda de ayuda]] se sitúan en extremos opuestos de lo que una misma herramienta puede producir.
 
 Vale la pena mantener a la vista el contraejemplo, porque impide convertir el esfuerzo en un indicador indirecto del aprendizaje. En los experimentos prerregistrados que se reportan en [[coach-not-crutch-ai-writing|Coach not crutch]], los adultos que practicaron la revisión de cartas de presentación con IA produjeron después una escritura sin IA mejor que quienes practicaron solos, y emplearon menos esfuerzo en hacerlo. Los beneficios persistieron en un seguimiento de un día, y un segundo experimento encontró que ver un ejemplo revisado por IA producía beneficios comparables a practicar con la herramienta. Eran tareas de escritura breves y acotadas, no evidencia de una mejora duradera en toda la escritura. Sí muestran que menos esfuerzo no es automáticamente menos aprendizaje y que el objetivo es preservar la actividad de aprendizaje, no maximizar la dificultad.
+
+La medida que conviene vigilar no es la que informa de alivio. En una encuesta a 1,157 estudiantes universitarios que recordaban una tarea de curso apoyada en IA generativa, tanto entregar el trabajo central a la herramienta como apoyarse en sus explicaciones mientras se trabaja redujeron la sobrecarga declarada y la carga extrínseca, pero solo lo segundo aumentó el esfuerzo dedicado a comprender e integrar el material (β = 0.303 frente a −0.228), y ese esfuerzo fue lo que predijo cuán organizado encontraban los estudiantes su conocimiento ([[wu-genai-use-patterns-knowledge-organization-2026|Wu et al. (2026)]]). Una tarea que se siente más ligera todavía no es una tarea que haya enseñado algo.
 
 ## Haga visible en lo que califica el pensamiento retenido
 

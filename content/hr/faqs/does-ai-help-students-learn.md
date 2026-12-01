@@ -9,16 +9,20 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-15T16:26:07-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -83,6 +87,8 @@ To je nastavno polazište, a ne validirani slijed, a prava količina i vrijeme p
 Primijenite načelo na cilj, a ne mehanički na svaku pojedinost. „Postupna potpora, ne zamjena“ dobro je pravilo s zamkom unutra. Potpuno razrađen primjer može biti nešto iz čega studenti uče, a niz natuknica i dalje može postati nešto kroz što klikću bez razmišljanja. Važno je što učenik čini s pomoći, zbog čega [[cognitive-offloading|kognitivno rasterećenje]] i [[help-seeking|traženje pomoći]] stoje na suprotnim krajevima onoga što isti alat može proizvesti.
 
 Protuprimjer vrijedi držati na vidiku, jer vas sprječava da trud pretvorite u pokazatelj učenja. U preregistriranim eksperimentima opisanima u [[coach-not-crutch-ai-writing|Trener, a ne štake]], odrasli koji su uvježbavali dorađivanje propratnih pisama uz umjetnu inteligenciju nakon toga su napisali bolje tekstove bez umjetne inteligencije od onih koji su uvježbavali sami, i pritom su uložili manje truda. Koristi su ostale i na provjeri nakon jednog dana, a drugi eksperiment našao je da je gledanje primjera koji je doradila umjetna inteligencija dalo usporedive koristi kao uvježbavanje s alatom. To su bili kratki, ograničeni zadaci pisanja, a ne dokaz trajnog poboljšanja u svakom pisanju. Pokazuju doista da manje truda nije automatski manje učenja i da je cilj sačuvati aktivnost učenja, a ne povećati težinu do najveće mjere.
+
+Mjera koju treba promatrati nije ona koja izvještava o olakšanju. U anketi među 1,157 studenata koji su se prisjećali jednog kolegijskog zadatka podržanog generativnim AI-jem, i prepuštanje glavnog posla alatu i oslanjanje na njegova objašnjenja tijekom rada smanjili su prijavljeno preopterećenje i vanjsko opterećenje, ali samo je drugo povećalo trud uložen u razumijevanje i povezivanje gradiva (β = 0.303 prema −0.228), a upravo je taj trud predviđao koliko su studenti svoje znanje doživljavali organiziranim ([[wu-genai-use-patterns-knowledge-organization-2026|Wu i sur., 2026]]). Zadatak koji se čini lakšim još nije zadatak koji je nešto naučio.
 
 ## Učinite zadržano mišljenje vidljivim u onome što ocjenjujete
 

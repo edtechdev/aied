@@ -1,7 +1,7 @@
 ---
 title: "AI を使うことは実際に学生の学習を助けるのか？"
 created: "2026-10-10T22:54:48-04:00"
-updated: "2026-11-15T15:43:36-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 weight: 90
@@ -11,7 +11,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -86,6 +90,8 @@ ai_assist:
 原理は目的に適用し、すべての機能に機械的に適用しないでください。「足場をかけ、代替するな」は、内側に罠を抱えた良い規則です。完全に解いた例は学生が学べるものになりえ、ヒントの連続も考えずにクリックし続けるものになりえます。重要なのは学習者が援助で何をするかであり、それが、[[cognitive-offloading|認知的オフローディング]]と[[help-seeking|援助希求]]が、同じツールが生み出しうるものの両端に位置する理由です。
 
 反例を視野に保つ価値があります。それは努力を学習の代理指標に変えるのを止めるからです。[[coach-not-crutch-ai-writing|松葉杖ではなくコーチ]]で報告された事前登録された実験では、AIとともにカバーレターの改訂を練習した成人は、一人で練習した人よりも後にAIなしの文章でより良いものを生み出し、しかもそれに費やす努力は少なくてすみました。利益は1日後の追跡でも持続し、2番目の実験では、AIが改訂した例を見ることが、ツールで練習することと同程度の利益を生むことが分かりました。それらは短く境界づけられた文章課題であり、すべての文章にわたる持続的な改善の証拠ではありません。それらは、より少ない努力が自動的に少ない学習ではないこと、そして目標が学習活動を保つことであって難度を最大化することではないことを示しています。
+
+見るべき指標は、楽になったと報告する指標ではない。生成AIに支援された授業課題を1つ思い出してもらった大学生1,157人への調査では、中核の作業をツールに任せることと、作業しながらツールの説明を参照することの両方が、申告された過負荷と外在的負荷を下げた。しかし、教材を理解し統合するために費やした努力を高めたのは後者だけで（β = 0.303 対 −0.228）、また知識をどれだけ整理されたと感じたかを予測したのはこの努力だった（[[wu-genai-use-patterns-knowledge-organization-2026|Wu ほか, 2026]]）。楽に感じられる課題は、まだ何かを教えた課題ではない。
 
 ## 残った思考を採点する中で見えるようにする
 

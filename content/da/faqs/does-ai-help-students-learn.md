@@ -9,16 +9,20 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-15T16:01:30-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -83,6 +87,8 @@ Det er et undervisningsmæssigt udgangspunkt frem for en valideret sekvens, og d
 Anvend princippet på målet, ikke mekanisk på hver funktion. »Stilladsning, ikke substitution« er en god regel med en fælde i sig. Et komplet gennemarbejdet eksempel kan være noget, studerende lærer af, og en sekvens af hints kan stadig blive noget, de klikker igennem uden at tænke. Det, der betyder noget, er, hvad den lærende gør med assistance, og derfor sidder [[cognitive-offloading|kognitiv udlicitering]] og [[help-seeking|hjælpsøgning]] i hver sin ende af, hvad det samme værktøj kan frembringe.
 
 Modstykket er værd at holde for øje, for det forhindrer dig i at gøre indsats til en proxy for læring. I de præregistrerede eksperimenter, der rapporteres i [[coach-not-crutch-ai-writing|Coach not crutch]], producerede voksne, der øvede revidering af ansøgninger med AI, bedre skrivning uden AI bagefter end dem, der øvede alene, og de brugte mindre indsats på det. Fordelene bestod ved en opfølgning dagen efter, og et andet eksperiment fandt, at det at se et AI-revideret eksempel gav sammenlignelige fordele med at øve sig med værktøjet. Det var korte, afgrænsede skriveopgaver, ikke evidens for varig forbedring af al skrivning. De viser dog, at mindre indsats ikke automatisk er mindre læring, og at målet er at bevare læringsaktiviteten, ikke at maksimere sværhedsgraden.
+
+Det mål, du skal holde øje med, er ikke det, der melder om lettelse. I en undersøgelse blandt 1,157 universitetsstuderende, der mindedes én kursusopgave med støtte fra generativ AI, sænkede både det at aflevere kerneopgaven til værktøjet og det at trække på dets forklaringer undervejs den rapporterede overbelastning og extraneous belastning, men kun det andet øgede den indsats, der blev brugt på at forstå og integrere stoffet (β = 0.303 mod −0.228), og netop den indsats forudsagde, hvor velorganiseret de studerende oplevede deres viden ([[wu-genai-use-patterns-knowledge-organization-2026|Wu m.fl. (2026)]]). En opgave, der føles lettere, er endnu ikke en opgave, der har lært nogen noget.
 
 ## Gør den fastholdte tænkning synlig i det, du bedømmer
 

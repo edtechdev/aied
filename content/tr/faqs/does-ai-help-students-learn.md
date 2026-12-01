@@ -1,7 +1,7 @@
 ---
 title: "YZ Kullanmak Gerçekten Öğrencilerimin Öğrenmesine Yardımcı Oluyor mu?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 weight: 90
@@ -12,7 +12,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -23,6 +23,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -87,6 +91,8 @@ Bu, doğrulanmış bir sıra değil öğretimsel bir başlangıç noktasıdır v
 İlkeyi hedefe uygulayın, her özelliğe mekanik olarak değil. "İskele kur, yerine geçme" iyi bir kuraldır ve içinde bir tuzak taşır. Eksiksiz bir çözümlü örnek, öğrencilerin öğrenebileceği bir şey olabilir ve bir dizi ipucu yine de düşünmeden tıklayıp geçtikleri bir şeye dönüşebilir. Önemli olan, öğrencinin yardımla ne yaptığıdır; bu yüzden [[cognitive-offloading|bilişsel yük boşaltma]] ve [[help-seeking|yardım arama]] aynı aracın üretebileceklerinin karşıt uçlarında durur.
 
 Karşı örneği gözden uzak tutmamakta yarar var, çünkü bu sizi emeği öğrenmenin yerine geçen bir göstergeye dönüştürmekten alıkoyar. [[coach-not-crutch-ai-writing|Coach not crutch]] çalışmasında bildirilen ön kayıtlı deneylerde, ön yazıları YZ ile gözden geçirme alıştırması yapan yetişkinler, yalnız çalışanlara göre daha sonra YZ'siz yazmada daha iyi ürün verdi ve bunu yaparken daha az emek harcadı. Faydalar bir günlük izlemede sürdü ve ikinci bir deney, YZ ile düzenlenmiş bir örneği incelemenin araçla alıştırma yapmaya benzer faydalar ürettiğini buldu. Bunlar kısa ve sınırlı yazma görevleriydi, tüm yazma alanında kalıcı bir iyileşmenin kanıtı değil. Yine de daha az emeğin otomatik olarak daha az öğrenme olmadığını ve amacın öğrenme etkinliğini korumak, zorluğu en üst düzeye çıkarmak olmadığını gösteriyorlar.
+
+İzlenmesi gereken ölçü, rahatlama bildiren ölçü değildir. Üretken YZ destekli bir ders görevini hatırlayan 1,157 üniversite öğrencisiyle yapılan bir ankette, asıl işi araca bırakmak da çalışırken aracın açıklamalarından yararlanmak da bildirilen aşırı yükü ve konu dışı yükü azalttı, ancak yalnızca ikincisi materyali anlama ve bütünleştirme çabasını artırdı (β = 0.303; −0.228'e karşı) ve öğrencilerin bilgilerini ne kadar düzenli bulduğunu yordayan şey bu çabaydı ([[wu-genai-use-patterns-knowledge-organization-2026|Wu vd., 2026]]). Daha hafif hissettiren bir görev, henüz bir şey öğretmiş bir görev değildir.
 
 ## Korunan düşünmeyi notlandırdığınız şeyde görünür kılın
 

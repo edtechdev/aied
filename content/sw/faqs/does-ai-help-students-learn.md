@@ -10,7 +10,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,11 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
+    agent: hermes-agent
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 ---
 
@@ -87,6 +91,8 @@ Hicho ni mahali pa kuanzia kialimu badala ya mfuatano uliothibitishwa, na kiasi 
 Tumia kanuni hiyo kwa lengo, si kwa kila kipengele kwa njia ya kiufundi. "Saidia kwa hatua, usibadilishe" ni kanuni nzuri iliyo na mtego ndani yake. Mfano kamili uliofanyiwa kazi unaweza kuwa kitu wanafunzi wanajifunza kutoka kwake, na mfuatano wa vidokezo unaweza bado kuwa kitu wanachobonyeza bila kufikiri. Kinachohusika ni kile mwanafunzi anachofanya na msaada huo, ndiyo sababu [[cognitive-offloading|uhamishaji wa kiakili]] na [[help-seeking|kutafuta msaada]] viko kwenye ncha tofauti za kile zana hiyo hiyo inaweza kuzalisha.
 
 Mfano kinyume unafaa kuwekwa machoni, kwa sababu unakuzuia kufanya juhudi kuwa kipimo cha mbadala cha ujifunzaji. Katika majaribio yaliyosajiliwa mapema yaliyoripotiwa katika [[coach-not-crutch-ai-writing|Kocha, si kigongo]], watu wazima waliofanya mazoezi ya kurekebisha barua za maombi kwa AI walizalisha maandishi bora bila AI baadaye kuliko wale waliofanya mazoezi peke yao, na walitumia juhudi ndogo zaidi kufanya hivyo. Faida zilidumu kwenye ufuatiliaji wa siku moja, na jaribio la pili liligundua kwamba kuangalia mfano uliorekebishwa na AI kulizalisha faida zinazolingana na kufanya mazoezi na zana. Hiyo ilikuwa kazi fupi za uandishi zenye mipaka, si ushahidi wa uboreshaji unaodumu katika uandishi wote. Zinaonyesha kwamba juhudi ndogo si ujifunzaji mdogo kiotomatiki, na kwamba lengo ni kuhifadhi shughuli ya ujifunzaji, si kukuza ugumu kwa kiwango cha juu.
+
+Kipimo cha kuangalia si kile kinachoripoti nafuu. Katika utafiti wa wanafunzi 1,157 wa chuo kikuu waliokumbuka zoezi moja la kozi lililosaidiwa na akili bandia inayozalisha, kuikabidhi kazi ya msingi kwa zana na kutumia maelezo yake wakati wa kufanya kazi yalipunguza mzigo ulioripotiwa na mzigo wa kiakili wa nje, lakini ni jambo la pili tu lililoongeza juhudi za kuelewa na kuunganisha nyenzo (β = 0.303 dhidi ya −0.228), na juhudi hiyo ndiyo iliyotabiri jinsi wanafunzi walivyoona maarifa yao yakiwa yamepangwa ([[wu-genai-use-patterns-knowledge-organization-2026|Wu na wenzake, 2026]]). Kazi inayohisi nyepesi bado si kazi iliyofundisha kitu.
 
 ## Fanya fikra zilizohifadhiwa zionekane katika kile unachotoa alama
 

@@ -9,16 +9,20 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -83,6 +87,8 @@ Det är en didaktisk utgångspunkt snarare än en validerad sekvens, och rätt m
 Tillämpa principen på målet, inte mekaniskt på varje funktion. ”Stötta, ersätt inte” är en bra regel med en fälla i sig. Ett komplett genomräknat exempel kan vara något studenter lär sig av, och en sekvens av tips kan fortfarande bli något de klickar sig igenom utan att tänka. Det som spelar roll är vad den lärande gör med stödet, vilket är varför [[cognitive-offloading|kognitiv avlastning]] och [[help-seeking|hjälpsökande]] sitter i motsatta ändar av vad samma verktyg kan producera.
 
 Motexemplet är värt att hålla i sikte, för det hindrar dig från att göra ansträngning till en proxy för lärande. I de förregistrerade experimenten som rapporteras i [[coach-not-crutch-ai-writing|Coacht, inte kryckan]] producerade vuxna som övade på att revidera personliga brev med AI bättre skrivande utan AI efteråt än de som övade ensamma, och de lade mindre ansträngning på det. Vinsterna bestod vid en uppföljning dagen efter, och ett andra experiment fann att ett AI-reviderat exempel gav jämförbara vinster som att öva med verktyget. Det var korta, avgränsade skrivuppgifter, inte evidens för varaktig förbättring av allt skrivande. De visar att mindre ansträngning inte automatiskt är mindre lärande, och att målet är att bevara lärandeaktiviteten, inte att maximera svårigheten.
+
+Måttet att hålla ögonen på är inte det som rapporterar lättnad. I en enkät med 1,157 universitetsstudenter som mindes en kursuppgift som stöttades av generativ AI sänkte både att lämna kärnarbetet till verktyget och att använda dess förklaringar under arbetet den rapporterade överbelastningen och den irrelevanta kognitiva belastningen, men bara det andra ökade ansträngningen att förstå och integrera materialet (β = 0.303 mot −0.228), och det var den ansträngningen som förutsade hur organiserad studenterna upplevde att deras kunskap var ([[wu-genai-use-patterns-knowledge-organization-2026|Wu m.fl., 2026]]). En uppgift som känns lättare är ännu inte en uppgift som lärde ut något.
 
 ## Gör det bevarade tänkandet synligt i det du betygsätter
 

@@ -9,16 +9,20 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-15T15:57:25-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -83,6 +87,8 @@ Itu adalah titik awal instruksional, bukan urutan yang tervalidasi, dan jumlah s
 Terapkan prinsipnya pada tujuan, bukan secara mekanis pada setiap fitur. "Berikan perancah, jangan menggantikan" adalah aturan yang baik dengan jebakan di dalamnya. Contoh kerja yang lengkap bisa menjadi sesuatu yang dipelajari siswa, dan rangkaian petunjuk tetap bisa menjadi sesuatu yang mereka klik tanpa berpikir. Yang penting adalah apa yang dilakukan pembelajar dengan bantuan itu, dan itulah sebabnya [[cognitive-offloading|offloading kognitif]] dan [[help-seeking|pencarian bantuan]] berada di ujung yang berlawanan dari apa yang dapat dihasilkan alat yang sama.
 
 Contoh tandingannya layak diingat, karena itu mencegah Anda mengubah usaha menjadi proksi pembelajaran. Dalam eksperimen terpreregistrasi yang dilaporkan dalam [[coach-not-crutch-ai-writing|Coach not crutch]], orang dewasa yang berlatih merevisi surat lamaran dengan AI menghasilkan tulisan tanpa AI yang lebih baik sesudahnya daripada mereka yang berlatih sendiri, dan mereka mengeluarkan usaha yang lebih sedikit untuk melakukannya. Manfaatnya bertahan pada tindak lanjut satu hari, dan eksperimen kedua menemukan bahwa melihat contoh yang direvisi AI menghasilkan manfaat yang sebanding dengan berlatih dengan alat itu. Itu adalah tugas menulis yang singkat dan terbatas, bukan bukti perbaikan yang bertahan lama di semua penulisan. Itu memang menunjukkan bahwa usaha yang lebih sedikit tidak otomatis berarti pembelajaran yang lebih sedikit, dan bahwa tujuannya adalah mempertahankan aktivitas belajarnya, bukan memaksimalkan kesulitannya.
+
+Ukuran yang perlu diperhatikan bukanlah yang melaporkan kelegaan. Dalam survei terhadap 1,157 mahasiswa yang mengingat satu tugas mata kuliah berbantuan AI generatif, baik menyerahkan pekerjaan inti kepada alat maupun memanfaatkan penjelasannya saat mengerjakan sama-sama menurunkan kelebihan beban dan beban ekstrinsik yang dilaporkan, tetapi hanya yang kedua yang meningkatkan usaha untuk memahami dan memadukan materi (β = 0.303 dibanding −0.228), dan usaha itulah yang memprediksi seberapa terorganisir pengetahuan yang dirasakan mahasiswa ([[wu-genai-use-patterns-knowledge-organization-2026|Wu dkk., 2026]]). Tugas yang terasa lebih ringan belum tentu tugas yang mengajarkan sesuatu.
 
 ## Buat pemikiran yang bertahan terlihat dalam apa yang Anda nilai
 

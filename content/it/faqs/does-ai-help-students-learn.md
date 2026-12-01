@@ -8,10 +8,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
     agent: hermes-agent
 ---
 
@@ -90,6 +94,8 @@ Il [[learning-design|design didattico]] conta più del modello che usi. Il desig
 Applica il principio all'obiettivo, non meccanicamente a ogni funzione. «Fai da impalcatura, non sostituire» è una buona regola con una trappola dentro. Un esempio svolto completo può essere qualcosa da cui gli studenti imparano, e una sequenza di suggerimenti può comunque diventare qualcosa su cui si clicca senza pensare. Quello che conta è cosa fa lo studente con l'assistenza, ed è per questo che [[cognitive-offloading|scaricamento cognitivo]] e [[help-seeking|ricerca di aiuto]] stanno agli estremi opposti di ciò che lo stesso strumento può produrre.
 
 Vale la pena tenere presente il controesempio, perché ti impedisce di trasformare lo sforzo in un proxy dell'apprendimento. Negli esperimenti preregistrati riportati in [[coach-not-crutch-ai-writing|Coach not crutch]], gli adulti che si erano esercitati a rivedere lettere di presentazione con l'IA hanno prodotto in seguito una scrittura senza IA migliore di chi si era esercitato da solo, e hanno impiegato meno sforzo. I benefici persistevano a un follow-up di un giorno, e un secondo esperimento ha trovato che vedere un esempio rivisto dall'IA produceva benefici paragonabili all'esercizio con lo strumento. Erano compiti di scrittura brevi e delimitati, non prova di un miglioramento duraturo in ogni tipo di scrittura. Mostrano però che meno sforzo non è automaticamente meno apprendimento, e che l'obiettivo è preservare l'attività di apprendimento, non massimizzare la difficoltà.
+
+L’indicatore da tenere d’occhio non è quello che segnala sollievo. In un’indagine su 1,157 studenti universitari che ricordavano un compito di corso svolto con il supporto dell’IA generativa, sia affidare il lavoro centrale allo strumento sia appoggiarsi alle sue spiegazioni mentre si lavorava hanno ridotto il sovraccarico percepito e il carico estraneo, ma solo il secondo ha aumentato l’impegno dedicato a capire e integrare il materiale (β = 0.303 contro −0.228), e proprio quell’impegno prevedeva quanto gli studenti trovassero organizzate le proprie conoscenze ([[wu-genai-use-patterns-knowledge-organization-2026|Wu et al., 2026]]). Un compito che sembra più leggero non è ancora un compito che ha insegnato qualcosa.
 
 ## Rendi visibile il pensiero trattenuto in ciò che valuti
 

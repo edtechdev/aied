@@ -1,7 +1,7 @@
 ---
 title: "Talaga Bang Nakakatulong ang Paggamit ng AI sa Pagkatuto ng Aking mga Mag-aaral?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-01T05:20:00-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 weight: 90
@@ -17,8 +17,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-01"
+    agent: hermes-agent
 translation_of: "faqs/does-ai-help-students-learn"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -83,6 +87,8 @@ Panimulang punto sa instruksyon iyon at hindi napatunayang pagkakasunod-sunod, a
 Ilapat ang prinsipyo sa layunin, at hindi mekanikal sa bawat tampok. Ang "mag-scaffold, huwag pumalit" ay magandang tuntunin na may bitag sa loob. Ang kumpletong worked example ay maaaring maging bagay na pinag-aaralan ng mga mag-aaral, at ang pagkakasunod-sunod ng hint ay maaari pa ring maging bagay na kinaliitan nila nang walang pag-iisip. Ang mahalaga ay ang ginagawa ng mag-aaral sa tulong, kaya ang [[cognitive-offloading|cognitive offloading]] at [[help-seeking|help-seeking]] ay nasa magkasalungat na dulo ng kayang gawin ng iisang kasangkapan.
 
 Sulit panatilihin sa pananaw ang kontrahalimbawa, dahil pinipigilan ka nitong gawing proxy ng pagkatuto ang pagsisikap. Sa preregistered na mga eksperimentong iniulat sa [[coach-not-crutch-ai-writing|Coach not crutch]], ang mga matatanda na nagsanay sa pagrebisa ng cover letter gamit ang AI ay gumawa ng mas mahusay na pagsulat na walang AI pagkatapos kaysa sa mga nagsanay nang mag-isa, at mas kaunting pagsisikap ang ginugol nila. Nanatili ang mga pakinabang sa one-day follow-up, at natuklasan ng ikalawang eksperimento na ang pagtingin sa isang halimbawang nirebisa ng AI ay nagbunga ng katulad na pakinabang sa pagsasanay gamit ang kasangkapan. Maikli at may hangganan ang mga gawaing pagsulat na iyon, at hindi ebidensya ng pangmatagalang pagbuti sa lahat ng pagsulat. Ipinapakita nga nila na ang mas kaunting pagsisikap ay hindi awtomatikong mas kaunting pagkatuto, at ang layunin ay panatilihin ang gawaing pagkatuto, at hindi sagarin ang kahirapan.
+
+Ang sukat na dapat bantayan ay hindi ang nag-uulat ng kaginhawahan. Sa isang survey ng 1,157 mag-aaral sa unibersidad na nagbalik-tanaw sa isang gawain sa kurso na sinuportahan ng generative AI, kapwa ang pagbibigay ng pangunahing gawain sa tool at ang paggamit ng mga paliwanag nito habang nagtatrabaho ay nagpababa ng iniulat na overload at extraneous load, ngunit tanging ang pangalawa ang nagtaas ng pagsisikap na ginugol sa pag-unawa at pag-uugnay ng materyal (β = 0.303 kumpara sa −0.228), at ang pagsisikap na iyon ang humula kung gaano kaayos na nakikita ng mga mag-aaral ang kanilang kaalaman ([[wu-genai-use-patterns-knowledge-organization-2026|Wu et al., 2026]]). Ang gawaing mas magaan sa pakiramdam ay hindi pa gawaing may itinuro.
 
 ## Gawing nakikita sa iyong iginagrado ang pag-iisip na nananatili
 
