@@ -38,10 +38,10 @@ const buttons = [
     <a class="type-button" href={localizeHref(b.href, locale)}>
       <span class="type-button-icon">
         {b.kind === 'ai'
-          ? <Fragment set:html={aiIcon(26)} />
+          ? <Fragment set:html={aiIcon(22)} />
           : b.kind === 'search'
-            ? <Fragment set:html={searchIcon(26)} />
-            : <PageTypeIcon kind={b.kind} size={26} />}
+            ? <Fragment set:html={searchIcon(22)} />
+            : <PageTypeIcon kind={b.kind} size={22} />}
       </span>
       <span class="type-button-label">{b.label}</span>
     </a>
@@ -49,17 +49,18 @@ const buttons = [
 </nav>
 
 <style>
-  /* 180px is the widest label plus icon and padding, so a column is always wide
-     enough for one line and the strip picks 3 or 4 columns by available width. */
+  /* Four compact columns at desktop width. The minimum track is the widest label
+     plus icon and padding at the smaller type size, so a label holds one line and
+     the strip drops to three, then two, then one column as the viewport narrows. */
   .type-buttons {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     /* Rows at least one button tall, and free to grow for a wrapped label: the
        rendered row height otherwise came out shorter than the buttons and the rows
        ran into each other. */
-    grid-auto-rows: minmax(3.2rem, auto);
-    gap: 0.65rem;
-    max-width: 900px;
+    grid-auto-rows: minmax(2.6rem, auto);
+    gap: 0.8rem;
+    max-width: 940px;
     margin: 0 auto 2rem auto;
   }
   /* width and max-width both, because min-width: 0 alone does not stop a grid item
@@ -71,16 +72,16 @@ const buttons = [
     width: 100%;
     max-width: 100%;
     min-width: 0;
-    gap: 0.55rem;
-    padding: 0.8rem 0.85rem;
+    gap: 0.45rem;
+    padding: 0.55rem 0.7rem;
     border: 1px solid var(--muted-border-color);
-    border-radius: 14px;
+    border-radius: 12px;
     background: var(--card-background-color, transparent);
     color: inherit;
     text-decoration: none;
     font-weight: 600;
-    font-size: 1.02rem;
-    line-height: 1.25;
+    font-size: 0.94rem;
+    line-height: 1.2;
     transition: border-color 0.15s ease, background-color 0.15s ease;
   }
   .type-button:hover,
@@ -100,14 +101,14 @@ const buttons = [
     overflow-wrap: break-word;
   }
   @media (max-width: 640px) {
-    /* No fixed column count: auto-fit already drops to one column when two 180px
+    /* No fixed column count: auto-fit already drops to one column when two 150px
        columns no longer fit, which keeps long labels off a mid-word break. */
     .type-buttons {
       gap: 0.6rem;
     }
     .type-button {
-      padding: 0.8rem 0.9rem;
-      font-size: 0.96rem;
+      padding: 0.55rem 0.7rem;
+      font-size: 0.92rem;
     }
     /* An odd button count would leave the last one alone in a half-width cell; span it
        the full row instead. With an even count (eight today) the rule does not apply. */
