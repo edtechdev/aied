@@ -54,6 +54,10 @@ const buttons = [
   .type-buttons {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    /* Rows at least one button tall, and free to grow for a wrapped label: the
+       rendered row height otherwise came out shorter than the buttons and the rows
+       ran into each other. */
+    grid-auto-rows: minmax(3.2rem, auto);
     gap: 0.65rem;
     max-width: 900px;
     margin: 0 auto 2rem auto;
