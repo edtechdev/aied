@@ -54,7 +54,7 @@ REQUIRED = ('title', 'translation_of', 'source_updated', 'translation_note', 'ai
 # Bidi control marks break link rendering and the corpus forbids them.
 BIDI = ('\u200e', '\u200f', '\u202a', '\u202b', '\u202c', '\u202d', '\u202e', '\u2066',
         '\u2067', '\u2068', '\u2069')
-CJK = {'zh', 'ja', 'ko'}
+CJK = {'zh', 'zh-hant', 'ja', 'ko'}
 
 
 def read(path):

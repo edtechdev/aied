@@ -30,6 +30,10 @@
         "label": "中文"
       },
       {
+        "code": "zh-hant",
+        "label": "繁體中文"
+      },
+      {
         "code": "de",
         "label": "Deutsch"
       },
@@ -83,6 +87,10 @@
       {
         "code": "id",
         "label": "Bahasa Indonesia"
+      },
+      {
+        "code": "ms",
+        "label": "Bahasa Melayu"
       },
       {
         "code": "vi",

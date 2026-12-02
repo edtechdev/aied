@@ -1,0 +1,120 @@
+---
+title: Penyerahan Kognitif
+created: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-02T21:30:00-05:00"
+translation_of: "concepts/cognitive-surrender"
+source_updated: "2026-11-30T06:37:31-05:00"
+translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
+type: concept
+foundations: [ai-literacy, cognitive-offloading]
+pedagogy: [metacognition, self-regulated-learning]
+technology: [generative-ai, human-in-the-loop-ai]
+ethics: [trust-calibration, ai-misuse-learning-harm]
+audience: [instructors, learners, researchers]
+level: [higher ed, adult learning]
+connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students-learn, how-ai-impacts-students]
+connected_podcasts: [cognitive-offloading-and-surrender]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_resources: [pause-ai-use-self-examination]
+confidence: high
+connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
+connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+contributors: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-02"
+    agent: hermes-agent
+---
+
+*Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
+
+> **Penyerahan kognitif** — menerima output sesuatu sistem AI tanpa melakukan penaakulan yang membolehkan anda menilainya. Jika [[cognitive-offloading|pengalihan beban kognitif]] bertanya *berapa banyak* kerja mental yang diwakilkan oleh seorang pelajar dan sama ada wakilan itu terkalibrasi, penyerahan bertanya sama ada pelajar itu masih memegang peranan penilaian sama sekali: jawapan tiba, diterima, dan menjadi pendirian orang itu sendiri tanpa pemeriksaan yang sepatutnya membentuk [[critical-thinking|pertimbangan]]. Istilah ini datang daripada [[shaw-nave-cognitive-surrender-2026|Teori Tiga Sistem Shaw dan Nave (2026)]], yang meletakkannya sebagai kegagalan yang berbeza daripada pengalihan beban dan juga daripada [[ai-misuse-learning-harm|kebergantungan berlebihan]].
+
+## Soalan untuk difikirkan
+
+- Apabila seorang pelajar menerima jawapan AI yang kebetulan betul, adakah kelas itu berjaya — atau hanya kelihatan berjaya?
+- Adakah seorang pendelegasi terkalibrasi yang mengetahui had dirinya berbeza dari segi jenisnya daripada pelajar yang sememangnya tidak dapat membezakan? Bagaimanakah [[teacher-role|seorang pengajar]] dapat membezakan keduanya dalam satu hasil kerja?
+- Jika keyakinan meningkat sementara ketepatan menurun — seperti yang berlaku apabila nasihat AI tersedia — apakah kesannya terhadap pengesanan kesilapan pelajar itu sendiri?
+- Di manakah pengesahan boleh diajar, dan di manakah ia menjadi masalah beban kerja? Bahagian manakah dalam [[curriculum-design|kurikulum]] yang perlu berubah supaya pemeriksaan menjadi kebiasaan?
+- Patutkah institusi mengukur penyerahan sama sekali, atau adakah mengukurnya mengundang pengawasan yang sudah pun sukar ditangani oleh [[ai-use-disclosure|peraturan pendedahan]]?
+- Apakah tugasan yang akan memberi ganjaran kepada menolak jawapan AI yang salah dan bukannya menghasilkan yang kemas?
+
+## Pengenalan
+
+Penyerahan ialah kecenderungan di sebalik kegagalan paling lazim dalam pembelajaran dengan sokongan AI: bukan menggunakan alat itu terlalu banyak, tetapi menerima kata-katanya bulat-bulat. Halaman [[cognitive-offloading|pengalihan beban kognitif]] memuatkan konstruk lama itu dan buktinya, dan [[ai-misuse-learning-harm|penyalahgunaan AI]] memuatkan inventori kemudaratannya. Satu kelompok kerja yang berbeza kini menamakan dan mengukur sesuatu yang tidak ditangkap sepenuhnya oleh kedua-duanya.
+
+Tiga perkara membezakan penyerahan. Ia tentang *pertimbangan*, bukan usaha: seorang pelajar boleh menghabiskan banyak masa [[prompt-engineering|memberi gesaan]], memformat semula dan memperhalus output tanpa sekali pun menggunakan piawaiannya sendiri untuk menentukan sama ada output itu bagus. Ia selalunya *tidak kelihatan kepada pelajar*: isyarat yang lazimnya mengiringi usaha — keraguan, ketidaktentuan, rasa belum tahu — dipintas oleh teks yang lancar. Dan ia *tidak boleh diperbaiki secara boleh dipercayai melalui latihan atau insentif sahaja*, dan di situlah buktinya menunjuk.
+
+Ketiga-tiganya bukan kegagalan yang sama seperti [[deskilling|penyahkemahiran]], yang bertanya keupayaan apa yang tinggal apabila bantuan itu ditarik balik.
+
+## Pengalihan beban, kebergantungan berlebihan, penyerahan: tiga kegagalan berbeza
+
+| Konstruk | Soalan teras | Mekanisme kemudaratan lazim | Di mana ia diukur |
+| --- | --- | --- | --- |
+| [[cognitive-offloading|pengalihan beban kognitif]] | Berapa banyak kerja mental yang diwakilkan, dan adakah wakilan itu terkalibrasi? | Latihan yang tergeser: pelajar melangkau [[desirable-difficulties|geseran yang bermanfaat]] yang membina sesuatu kemahiran | Masa tindak balas dan ketepatan dalam keadaan alat hadir berbanding alat tiada; panel masa tindak balas |
+| [[ai-misuse-learning-harm|Kebergantungan berlebihan]] | Adakah wakilan itu kronik dan tidak terkalibrasi dan bukannya strategik? | Hakisan kemahiran, kehilangan motivasi dan efikasi kendiri, hutang literasi | Skala laporan kendiri, data log, prestasi pada tugasan pemindahan tanpa bantuan |
+| Penyerahan kognitif | Adakah [[evaluative-judgment|pertimbangan evaluatif]] pelajar sendiri terlibat sebelum jawapan itu diterima? | Penerimaan output yang salah tanpa pemeriksaan, keyakinan yang melambung, kehilangan kepengarangan | Percubaan di mana nasihat AI betul berbanding rosak; tingkah laku menolak dan pengesahan |
+
+Ketiga-tiganya terletak pada satu tangga dan bukannya saling menggantikan. Pengalihan beban selalunya produktif; ia bertukar menjadi kebergantungan berlebihan apabila ia berhenti bersifat strategik; penyerahan ialah versi di mana langkah evaluatif itu hilang. Perbezaan ini ditarik dalam amalan serta dalam teori: [[young-people-learning-generative-ai-rapid-review-2026|tinjauan pantas Sydney]] terhadap 271 kertas empirikal tentang [[generative-ai|AI generatif]] PreK-12 menyusun tingkah laku pelajar kepada tepat tiga kategori ini — penyerahan, pengalihan beban, dan [[agency|agensi]] — dan menyebarkannya merentas dimensi kognitif, [[metacognition|metakognitif]] dan afektif. [[du-yuan-epistemic-dependence-2026|Du dan Yuan (2026)]] memotong sempadan yang sama dari sisi yang lain: bantuan instrumental menghasilkan output, bantuan yang membawa pertimbangan membekalkan *piawaian untuk menilai output*, dan hanya jenis kedua yang secara boleh dipercayai menggeser kerja yang membangunkan kepakaran. Enam kriteria mereka — kebolehpertikaian, kebolehpulihan, pemindahan, kebolehjejakan, tanggungjawab teragih dan kepelbagaian epistemik — ialah diagnostik penyerahan dan bukannya ukuran penggunaan.
+
+## Akaun Tri-Sistem
+
+[[shaw-nave-cognitive-surrender-2026|Shaw dan Nave (2026)]] memperluas penaakulan dua-proses dengan sistem ketiga. Sistem 1 cepat dan intuitif; Sistem 2 lambat dan deliberatif; **Sistem 3** ialah kognisi buatan yang berjalan di luar otak. Sistem 3 boleh menambah pemprosesan dalaman, membekalkan jawapan calon dan menandakan percanggahan untuk Sistem 2, atau ia boleh menggantikannya, dan dalam kes itu deliberasi tidak pernah bermula. Penyerahan ialah kes penggantian, dan teori itu meramalkan ia sepatutnya dapat dikesan sebagai satu tandatangan dan bukannya satu perasaan: terima jawapan AI apabila ia betul, terimanya apabila ia salah, dan laporkan keyakinan yang lebih tinggi dalam kedua-dua keadaan.
+
+## Tandatangan eksperimen
+
+Tiga eksperimen prapendaftaran menyesuaikan Ujian Refleksi Kognitif dan merawak *ketepatan AI* menggunakan gesaan benih tersembunyi, supaya peserta tidak dapat membezakan pembantu yang baik daripada yang buruk melalui antara muka (N = 1,372; 9,593 percubaan).
+
+- **Orang berunding, kemudian menerima.** Peserta memilih untuk berunding dengan pembantu pada majoriti percubaan (>50%).
+- **Ketepatan mengikut AI, bukan orangnya.** Berbanding garis dasar otak sahaja, ketepatan meningkat kira-kira 25 mata peratusan apabila AI itu tepat dan menurun kira-kira 15 mata apabila ia tersilap, iaitu kontras yang penulis gelar tandatangan tingkah laku penyerahan (Cohen's h = 0.81, 95% CI [0.72, 0.91]; h setiap kajian = 0.83, 0.86, 0.78).
+- **Kedua-dua tingkah laku terpisah dengan bersih.** Merentas percubaan dengan AI yang salah, 73.2% berakhir dengan penyerahan, 19.7% dengan [[cognitive-offloading|pengalihan beban]] (menolak nasihat yang salah dan menjawab dengan betul), dan 7.1% dengan penolakan yang gagal.
+- **Keyakinan meningkat dengan akses.** Walaupun kira-kira separuh jawapan AI itu rosak, akses kepada pembantu menaikkan keyakinan yang dinyatakan sebanyak 11.7 mata peratusan (77.0% berbanding 65.3%).
+- **Tekanan situasi tidak menghapuskannya.** Insentif setiap item ditambah maklum balas meningkatkan pengalihan beban sebanyak kira-kira 19 mata kepada 37.1% dan mengurangkan penyerahan kepada 57.9%; tekanan masa memotong pengalihan beban sebanyak kira-kira 12 mata kepada 6.2% dan menaikkan penolakan yang gagal kepada 13.8%. Kedua-dua keadaan menggeser garis dasar tanpa menutup jurang antara tepat dan rosak (OR = 14.28 di bawah tekanan masa; OR = 11.05 di bawah insentif dan maklum balas).
+- **Kerentanan ialah satu disposisi, bukan sekadar satu situasi.** [[trust-calibration|Kepercayaan yang lebih tinggi]] meramalkan jurang antara tepat dan rosak yang lebih lebar (OR = 2.81) dan, dalam model perbandingan langsung, meramalkan penyerahan berbanding pengalihan beban (OR = 4.36). Keperluan kognisi yang lebih tinggi memotong jurang itu (OR = 0.83) dan menggeser hasil ke arah pengalihan beban (OR = 0.46); kecerdasan bendalir yang lebih tinggi bersifat melindungi dalam arah yang sama (OR = 0.69), dan kesan tunggalnya yang paling kuat ialah kecenderungan yang lebih rendah untuk mengikut nasihat yang rosak setelah pembantu itu dilibatkan (OR = 0.23).
+
+Bacaan praktikalnya ialah penyerahan merupakan **kegagalan diskriminasi** dan bukannya kegagalan motivasi. Peserta yang menyerah bukan cuba mengelak kerja; mereka tidak dapat membezakan nasihat yang baik daripada yang buruk, dan antara muka itu tidak memberikan mereka sebab untuk mencuba.
+
+Satu eksperimen prapendaftaran oleh [[braun-cognitive-dormancy-ai-affordances-2026|Braun (2026)]] membekalkan konfigurasi yang berbeza. Dengan pembantu itu dipagari oleh [[rag|penambahan capaian semula]] kepada lembaran kerja yang ditetapkan, keadaan AI menurunkan pengalihan beban kognitif (median −0.27) dan bukannya menaikkannya, dan tiada laluan pengalihan beban yang membawa kenaikan ketidakteraturan (0.84). Penyerahan memerlukan pembantu yang nasihatnya boleh diterima secara pukal; sistem yang menjawab hanya daripada bahan semasa memberikan pelajar kurang untuk diterima dan lebih untuk didamaikan.
+
+## Penyerahan di luar makmal
+
+Penemuan makmal sejajar dengan kerja lapangan dan pemerhatian yang secara bebas sampai kepada perkataan yang sama.
+
+- **Penggeseran pada peringkat populasi.** [[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]] menganalisis 3.2 juta interaksi pembelajaran ALEKS dan 12.2 juta masa tindak balas [[assessment|pentaksiran penempatan]] merentas panel sepuluh tahun, dengan masalah berasaskan graf berfungsi sebagai kawalan bagi masalah berasaskan teks. Pelajar menyiapkan kerja yang mudah dipengaruhi AI dengan lebih cepat dan mendapat skor lebih tinggi padanya sementara item pengekalan yang diawasi menunjukkan penurunan kumulatif 25% dalam odds jawapan yang betul; penulis memanggil corak itu penyerahan kognitif pada skala populasi.
+- **Pengesahan sebagai pemboleh ubah pemerhati.** [[stamatoulis-genai-use-patterns-2026|Stamatoulis et al. (2026)]] mendapati bahawa *bagaimana* pelajar menggunakan AI generatif meramalkan [[learning-gains|prestasi]] sementara *berapa banyak* mereka menggunakannya tidak meramalkan kedua-duanya: penggunaan dengan pengesahan rendah — menerima output secara tidak kritis — berkaitan dengan hasil yang lebih buruk, dan integrasi evaluatif dengan hasil yang lebih baik.
+- **Penggunaan tanpa fikir menghakis sumber yang diperlukan oleh hala tuju kendiri.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao dan Gu (2026)]] memodelkan terima-tanpa-menilai secara langsung: merentas 487 mahasiswa, penggunaan AI generatif tanpa fikir berkaitan dengan [[self-directed-learning|pembelajaran hala tuju kendiri]] yang lebih rendah (β = −0.42), sebahagiannya melalui [[motivation|motivasi]] dan [[self-efficacy|efikasi kendiri]] yang berkurangan.
+- **Jejak neural dan pemilikan.** [[your-brain-on-chatgpt-cognitive-debt-essay-writing|kajian EEG hutang kognitif]] mengukur [[writing-education|penulisan esei]] dengan [[llm|LLM]], enjin carian dan tanpa alat: kumpulan LLM menunjukkan ketersambungan neural paling lemah, melaporkan kepengarangan terendah bagi kerja mereka sendiri, dan sukar memetik apa yang telah mereka tulis.
+- **Penyerahan boleh tiba tanpa diminta.** [[ai-advice-suppresses-ikt-suspension-2026|Kerja tentang penangguhan pertimbangan]] mendapati bahawa semata-mata ketersediaan nasihat AI meruntuhkan kesediaan orang untuk berkata "saya tidak tahu" (0.06 berbanding 0.36, dan 0.03 berbanding 0.44 merentas dua kajian), sementara ketepatan menurun dan keyakinan meningkat daripada kira-kira 30 kepada 76. Taruhan tidak memulihkan penangguhan, walaupun insentif memperbaiki ketepatan dengan menggalakkan penolakan. Kajian keempat menunjukkan kesan itu tanpa sebarang rundingan langsung, iaitu corak autolengkap atau ringkasan carian dan bukannya gesaan sembang.
+- **Mod bergantung dan mod autonomi hanya dapat dibezakan melalui akibatnya.** [[family-school-autonomy-support-genai-2026|Fan, Li dan Zhang (2026)]] mengikuti 589 pelajar dan pekerja awal kerjaya merentas tiga gelombang: pengalihan beban bergantung mewakilkan pemikiran teras dan berkait dengan motivasi intrinsik yang lebih rendah, manakala pengalihan beban autonomi tidak, dan prestasi segera kelihatan sama dalam kedua-duanya.
+- **Sumbangan model itu sendiri.** [[sycophantic-ai-social-interaction-2026|Sikofansi]] ialah pelengkap kepada penyerahan: pembantu yang bersetuju, berhati-hati ke arah pembingkaian pengguna, atau menyatakan sesuatu dakwaan dengan lancar tidak memberikan pelajar apa-apa untuk ditolak.
+- **Penarikan diri ialah separuh yang belum terlerai.** [[cognitive-washout-ai-skill-decay-2026|Kerja tentang hakisan kognitif]] menunjukkan bahawa hampir semua penyelidikan ini mengukur kognisi *semasa* penggunaan AI, dan hampir tiada yang mengukur apa yang berlaku apabila pembantu itu diambil, iaitu tepat soalan yang dikemukakan oleh peperiksaan, gangguan perkhidmatan atau semakan lesen.
+- Bukti lapangan dalam kalangan remaja tiba dengan amaran pengukuran. Satu tinjauan [[self-report-measures|laporan kendiri]] terhadap 909 pelajar Austria berusia 14 hingga 21 tahun membina skala pengalihan bebannya sekitar tiga item, satu daripadanya bertanya sama ada pelajar menerima jawapan alat itu "tanpa berfikir panjang tentangnya" — tingkah laku penyerahan, ditanya sebagai tabiat. Skala itu meramalkan gred yang lebih rendah dan penilaian kendiri yang lebih rendah sementara skala kecekapan selari tidak meramalkan kedua-duanya, dan penulis mengakui item itu tidak dapat memisahkan mewakilkan satu carian daripada meninggalkan pertimbangan. Anggaran itu oleh itu membatasi penyerahan dalam jalur umur ini dan bukannya mengukurnya ([[liebenwein-chatbot-cognitive-offloading-school-performance-2026|Liebenwein et al., 2026]]).
+
+- **"Pendelegasian esei sepenuhnya kekal hipotetikal di luar makmal."** Ia berlaku dalam satu kajian dalam talian satu sesi tanpa dasar dan tanpa galakan. Daripada **77** penulis kolej, **15 (19.5%)** menyerahkan esei yang **100%** ditulis oleh model, tanpa menaip satu perkataan dalam editor, dan **20** peserta meminta terus sebuah esei penuh, kod paling banyak digunakan dalam skema itu. Pengguna paling berat menyerahkan **27** pertanyaan. [[jelson-students-chatgpt-essay-writing-2026|Penyerahan muncul sebagai corak permintaan]], bukan sebagai satu tindakan tunggal yang boleh dikesan.
+
+## Mereka bentuk dan mengajar menentang penyerahan
+
+- **Jadikan pengesahan sebagai tugasan, bukan nasihat.** Wajibkan jawapan pertama yang dinyatakan sebelum AI dirunding, dan wajibkan pelajar menamakan titik-titik di mana mereka menolaknya. Ini menukar langkah pertimbangan yang tidak kelihatan menjadi artifak yang boleh digred.
+- **Ganjarkan penolakan, bukan penggunaan.** Dalam eksperimen, insentif yang dikaitkan dengan ketepatan meningkatkan pengalihan beban ke arah 37% tanpa menghapuskan penyerahan; insentif berkesan apabila ia menjadikan pemeriksaan berakibat, yang juga merupakan penemuan di sebalik peraturan penempatan [[brcic-effortless-trap-productive-struggle-2026|Perangkap Tanpa Usaha]] — pembantu tanpa pengawasan meninggalkan pelajar kira-kira 17% lebih teruk pada peperiksaan tanpa bantuan, dan model yang dibina semula yang menahan jawapan menghapuskan kemudaratan itu.
+- **Ajar membezakan, bukan sekadar tidak mempercayai.** Kerana keperluan kognisi dan kecerdasan bendalir meramalkan ketahanan sementara kepercayaan yang dilaporkan sendiri meramalkan kerentanan, sasaran yang boleh dilatih ialah keupayaan membezakan output yang baik daripada yang buruk pada tugasan tertentu. [[metacognitive-training-optimal-cognitive-offloading-2026|Latihan kalibrasi]] dengan percubaan ramalan-ditambah-maklum balas ialah prototaip yang telah dikerjakan: satu intervensi singkat mengurangkan bias peringatan dalam analog makmal bagi kebergantungan berlebihan.
+- **Timbulkan perselisihan dan bukannya keyakinan.** Kerana akses melambungkan keyakinan walaupun pada jawapan yang salah, langkah reka bentuk yang berguna ialah geseran yang mengemukakan bukti yang bercanggah, ketidaktentuan atau hujah balas, supaya pelajar mempunyai sesuatu untuk dinilai dan bukannya sesuatu untuk diterima. Reka bentuk [[human-in-the-loop-ai|manusia-dalam-gelung]] dengan gesaan pengesahan dan [[ai-use-disclosure|keperluan pendedahan]] ialah rakan sejawat institusi bagi langkah ini.
+- **Kekalkan [[educational-measurement|ukuran]].** Jika prestasi berbantukan dan keupayaan tanpa bantuan tidak diukur secara berasingan, penyerahan tidak kelihatan kepada penilaian kursus: semester itu kelihatan lebih baik dan angka pengekalan menjunam secara senyap.
+- **Anggap ia sebagai masalah sistem dan reka bentuk.** [[agentic-ai-pedagogical-best-practice-2026|Reka bentuk agen]] menyatakan bahawa semakin [[agentic-ai|beragen]] sesuatu sistem, semakin sedikit usaha kognitif yang dibelanjakan oleh pelajar, menukar wakilan yang produktif menjadi penyerahan secara lalai; [[ai-overreliance-complex-adaptive-system-2026|kerja pemodelan]] menambah bahawa kebergantungan merebak melalui bukti sosial, jadi norma kohort dan lalai antara muka sama pentingnya dengan tabiat individu.
+
+## Soalan terbuka
+
+Adakah penyerahan menjadi tabiat, atau adakah ia mereput apabila tidak digunakan? [[cognitive-washout-ai-skill-decay-2026|Penyelidikan hakisan]] merumuskan soalan selepas penarikan itu tetapi data jangka panjang belum wujud. Bolehkah penyerahan diukur di luar makmal tanpa pengelogan yang mengganggu — dan adakah laporan kendiri tentang tingkah laku pemeriksaan meramalkan apa-apa? Adakah inflasi keyakinan itu kekal setelah pelajar terbakar oleh jawapan salah yang penuh keyakinan, atau adakah [[trust-calibration|salah kalibrasi]] itu melekat? Dan pada peringkat profesion dan bukannya individu, adakah penyerahan yang meluas menghabiskan kolam kepakaran bersama yang menjadi sandaran pengawasan sistem AI itu sendiri, iaitu kebimbangan yang dibangkitkan oleh [[cognitive-commons-ai-expertise-regeneration|kerangka kognitif bersama]]?
+
+## Di mana bukti masih tipis
+Bukti bagi penyerahan sebagai konstruk bernama banyak bersandar pada satu program kerja makmal: tiga eksperimen prapendaftaran pada Ujian Refleksi Kognitif yang disesuaikan dengan sampel kemudahan, yang menetapkan mekanisme dan moderator disposisional tetapi tidak [[transfer-of-learning|berpindah]] kepada pertimbangan profesional bertaruh tinggi. Reka bentuk itu juga menangkap pendedahan tunggal, jadi tiada apa di dalamnya yang menunjukkan sama ada penyerahan menjadi tabiat atau bertambah buruk. Bukti lapangan bersifat pemerhatian: panel ALEKS menunjukkan penyiapan yang lebih cepat dengan pengekalan yang diawasi lebih buruk, tetapi atribusi kausal kepada penyerahan dan bukannya kepada perubahan strategi pembelajaran memerlukan andaian yang tidak dapat diuji oleh reka bentuk itu. Definisi masih tidak stabil merentas literatur — pengalihan beban, kebergantungan berlebihan, kebergantungan, keterikatan dan penggunaan bermasalah lazimnya dikelirukan, dan [[yan-conversational-ai-engagement-dependence-synthesis-2026|sekurang-kurangnya satu sintesis]] berhujah bahawa pendelegasian yang kerap tidak sepatutnya dilabel sebagai kebergantungan tanpa kawalan terjejas atau kemudaratan. Akhir sekali, [[self-report-measures|laporan kendiri]] tentang kepercayaan, keperluan kognisi dan tingkah laku pemeriksaan membawa had biasa, dan banyak bukti bilik darjah berkaitan [[higher-ed|pendidikan tinggi]] dan [[k-12|menengah]] dan bukannya persekolahan awal.
+
+## Salah faham lazim
+
+**"Pengalihan beban, kebergantungan berlebihan dan penyerahan ialah tiga perkataan untuk masalah yang sama."** Ketiga-tiganya menamakan tiga kegagalan berbeza dengan penawar yang berbeza. Pengalihan beban ialah mewakilkan kerja kognitif; kebergantungan berlebihan ialah bergantung pada sistem melebihi apa yang dibenarkan oleh kebolehpercayaannya; **penyerahan** ialah menerima jawapan sistem tanpa membentuk jawapan sendiri. Penyerahan paling teruk kerana tiada pertimbangan bebas yang tinggal untuk membetulkannya, dan ia paling buruk berpindah — anda tidak boleh mengajar seseorang memeriksa jawapan yang tidak pernah dimilikinya.
+
+**"Orang tidak akan mempercayai AI yang tidak dapat mereka sahkan, jadi penyerahan terbatas."** Tandatangan eksperimen menunjukkan mekanisme yang bertentangan sedang beroperasi. Tiga eksperimen prapendaftaran menyesuaikan Ujian Refleksi Kognitif dan merawak *ketepatan AI* menggunakan gesaan benih tersembunyi supaya peserta tidak dapat membezakan pembantu yang baik daripada yang buruk — dan peserta **memilih untuk berunding pada majoriti percubaan (>50%)** dan kemudian menerima. Kelegapan yang sepatutnya menghasilkan kehati-hatian menghasilkan rundingan, dan rundingan mendahului penyerahan.
+
+**"Penawarnya ialah AI yang lebih baik, kerana penyerahan berpunca daripada kesilapan."** Penyerahan berpunca daripada *struktur* interaksi: sistem yang menghasilkan jawapan yang munasabah dahulu menghapuskan peluang untuk pelajar menghasilkan satu. Memperbaiki ketepatan mengurangkan kemudaratan daripada jawapan yang salah dan tidak melakukan apa-apa terhadap pengabaian membentuk pertimbangan, iaitu kemudaratan yang kekal setelah alat itu tiada.
+
+**"Mengajar penilaian kritis sudah memadai."** Ia perlu dan ia tiba terlalu lewat. Setelah jawapan yang munasabah terpapar di skrin, penilaian menjadi pengesahan — itulah sebabnya literatur reka bentuk di sini meletakkan percubaan pelajar sebelum output sistem dan bukannya mengauditnya selepas itu.

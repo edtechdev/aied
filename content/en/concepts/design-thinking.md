@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: Design Thinking
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-16T22:52:00-05:00"
+updated: "2026-12-02T22:05:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -56,4 +56,4 @@ Design thinking in AI education is deeply entangled with [[human-ai-collaboratio
 
 **"Design thinking is a process to be automated stage by stage."** It is a discipline of framing and reframing problems, which is what fixation forecloses. Automating the stages while leaving the frame unexamined produces competent output for the wrong problem.
 
-**"AI agents that agree with the [[student-support-and-success|student support]] their design reasoning."** The productive use documented here runs the other way: [[ai-agents-constructive-conflict-design-education-2026|constructive conflicts with AI agents]] tests adversarial prompting that forces reconsideration. An agreeable agent reinforces the fixation; a dissent-oriented one is the design with an educational claim behind it.
+**"AI agents that agree with the student support their design reasoning."** The productive use documented here runs the other way: [[ai-agents-constructive-conflict-design-education-2026|constructive conflicts with AI agents]] tests adversarial prompting that forces reconsideration. An agreeable agent reinforces the fixation; a dissent-oriented one is the design with an educational claim behind it.

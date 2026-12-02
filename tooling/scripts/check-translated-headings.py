@@ -48,7 +48,9 @@ def parse_tables() -> dict:
     src = (ROOT / 'src/i18n/sectionHeadings.ts').read_text(encoding='utf-8')
     body = src[src.index('CONNECTED_HEADINGS'):src.index('/** The connected headings')]
     out = {}
-    for loc, cc, ca in re.findall(r"(\w+): \{ connectedConcepts: '([^']*)', connectedArticles: '([^']*)' \}", body):
+    # Keys may be bare (`nl:`) or quoted for codes TypeScript cannot use as an
+    # identifier (`'zh-hant':`), so accept an optional quote pair and hyphens.
+    for loc, cc, ca in re.findall(r"['\"]?([\w-]+)['\"]?: \{ connectedConcepts: '([^']*)', connectedArticles: '([^']*)' \}", body):
         out[loc] = {'concepts': [cc], 'articles': [ca]}
 
     alias_src = src[src.index('CONNECTED_ALIASES'):src.index('};\n\n/** The connected headings')] \

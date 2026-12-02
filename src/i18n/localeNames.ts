@@ -29,6 +29,7 @@ export const ENGLISH_LOCALE_NAMES: Record<string, string> = {
   hr: 'Croatian',
   hu: 'Hungarian',
   id: 'Indonesian',
+  ms: 'Malay',
   it: 'Italian',
   ja: 'Japanese',
   ko: 'Korean',
@@ -49,6 +50,7 @@ export const ENGLISH_LOCALE_NAMES: Record<string, string> = {
   ur: 'Urdu',
   vi: 'Vietnamese',
   zh: 'Chinese',
+  'zh-hant': 'Traditional Chinese',
 };
 
 export function englishLocaleName(code: string): string | undefined {
