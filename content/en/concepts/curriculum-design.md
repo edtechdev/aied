@@ -1,7 +1,7 @@
 ---
 title: Curriculum Design
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-11-30T08:22:50-05:00"
+updated: "2026-12-02T08:02:00-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -53,6 +53,8 @@ Curriculum design addresses the *what* of education at the program level, comple
 Reviewing the change as systemic rather than additive, [[rewriting-curriculum-genai-pedagogy-2026|Sabani et al. (2026)]] triangulate a [[meta-analysis-systematic-review|scoping review]], bibliometric mapping of 209 records, 36 articles, and ten academic-leader interviews into five shifts — including knowledge transmission giving way to capability development and local experimentation to institutional governance.
 
 **Curriculum mapping and analysis** uses AI to understand existing curricula. **[[ai-assisted-se-curriculum-syllabus-analysis-2026|Geng et al.]]** analyzed 23 syllabi from AI-assisted software engineering courses, identifying common themes — [[prompt-engineering|prompt engineering]], code review with AI, [[ethics|ethical considerations]] — and deriving design guidance that emphasizes balancing tool fluency with foundational knowledge. **[[coursegraph-cs-course-comparison-2026|CourseGraph]]** applies computational methods to compare CS course structures across institutions.
+
+**Scope can be a property of the tool's output rather than of the syllabus alone.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu & Lee, 2026]] measure response dispersion, the share of constructs in an AI response the course has not yet taught, and cut it from 38% to 7% of presented constructs by constraining retrieval and prompting to course materials. Curriculum design therefore includes setting the boundary an assistant is held to, not only the sequence students follow.
 
 Weighting changes what a curriculum analysis reports: [[genai-curriculum-analytics-mapping-higher-ed-2026|Jayalath et al. (2026)]] had GPT-o3-mini distribute 100% across seven enterprise skills for each of 48 assessments, reaching a Krippendorff's alpha of 0.81 against expert weights, but agreement turned negative for skills the descriptions never state explicitly (-0.19).
 

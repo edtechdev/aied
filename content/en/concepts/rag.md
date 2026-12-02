@@ -1,7 +1,7 @@
 ---
 title: RAG (Retrieval-Augmented Generation)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:21:00-05:00"
+updated: "2026-12-02T08:02:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,6 +9,11 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-02"
+    agent: hermes-agent
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
 connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026]
 ---
@@ -36,6 +41,7 @@ A local variant of the pattern is documented for [[physics-education|physics tea
 - **Grounding is only as good as source inspection:** only 1 of 12 participants noticed a deliberately mismatched source card, so a provenance label can act as a seal of authority rather than an invitation to verify the retrieved material ([[veriforge-narrative-drafting-scaffolding-2026|Sun et al. (2026)]]).
 - **Grounding improved how feedback was judged, not what students did with it.** Adding retrieval to an AI review tool raised perceived quality (d = 0.45) and usefulness (d = 0.67) across two [[graduate-education|graduate]] writing cohorts, while perceived actionability did not move (d = −0.06) ([[hughes-rag-ai-feedback-implementation-2026|Hughes et al. (2026)]]).
 - **Curriculum-grounded tutoring:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] retrieves relevant curriculum materials to inform tutoring responses, ensuring alignment with course content.
+- **A correct answer can be out of scope.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu & Lee, 2026]] name *response dispersion*: constructs beyond the curriculum covered at the time of the query, regardless of factual accuracy. In a randomized trial with 106 programming students, a curriculum-grounded configuration cut out-of-scope constructs from 38% to 7% of those it presented, while expert-rated accuracy moved least and curriculum alignment most.
 - **Retrieval over a course knowledge graph:** beyond document-index retrieval like [[retrieval-augmented-tutoring-algorithm-kite|KITE]]'s, retrieval can also run over a course [[knowledge-graph|knowledge graph]]: in a virology laboratory module the assistant answered only from that graph, and the class taught with the assistant, adaptive routing and simulation outperformed an unchanged class ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 - **On-premises deployment for institutional control:** CourseChat runs a multi-course RAG tutor for undergraduate [[business-education|business education]] on local edge hosts with a local vector database and an Ollama-served 8B model, keeping course materials and student dialogue on campus infrastructure; model choice became a joint hardware-and-serving decision when larger candidates failed a latency gate ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 - **Curriculum-grounded retrieval did not separate itself on time.** Aila retrieves from Oak National Academy's quality-assured curriculum plans, and teachers in its trial spent 0.76 of the comparison group's lesson preparation time ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). The report reads that as similar to the general [[generative-ai|ChatGPT]] trial's 0.69, so grounding in verified curriculum content was not what separated them.
