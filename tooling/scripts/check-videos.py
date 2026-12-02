@@ -35,7 +35,8 @@ CONTENT = ROOT / "content"
 ENTRY_RE = re.compile(
     r"\{\s*slug:\s*'([^']+)',\s*youtubeId:\s*'([^']+)',\s*"
     r"""title:\s*(?:'([^']*)'|"([^"]*)"),"""
-    r".*?seconds:\s*(\d+),\s*concepts:\s*\[([^\]]*)\],\s*faqs:\s*\[([^\]]*)\],\s*\}",
+    r".*?seconds:\s*(\d+),\s*concepts:\s*\[([^\]]*)\],\s*faqs:\s*\[([^\]]*)\],\s*"
+    r"resources:\s*\[([^\]]*)\],\s*\}",
     re.S,
 )
 
@@ -45,7 +46,7 @@ def parse_data():
     text = DATA.read_text()
     entries = []
     for m in ENTRY_RE.finditer(text):
-        slug, vid, title_single, title_double, secs, concepts, faqs = m.groups()
+        slug, vid, title_single, title_double, secs, concepts, faqs, resources = m.groups()
         entries.append({
             "slug": slug,
             "id": vid,
@@ -53,6 +54,7 @@ def parse_data():
             "seconds": int(secs),
             "concepts": re.findall(r"'([^']+)'", concepts),
             "faqs": re.findall(r"'([^']+)'", faqs),
+            "resources": re.findall(r"'([^']+)'", resources),
         })
     if not entries:
         sys.exit("could not parse any entries out of src/data/videos.ts")
@@ -63,7 +65,11 @@ def check_pairings(entries):
     """Every page a video names must exist, and must name the video back."""
     bad = []
     for e in entries:
-        for folder, slugs in (("concepts", e["concepts"]), ("faqs", e["faqs"])):
+        for folder, slugs in (
+            ("concepts", e["concepts"]),
+            ("faqs", e["faqs"]),
+            ("resources", e["resources"]),
+        ):
             for slug in slugs:
                 page = CONTENT / "en" / folder / f"{slug}.md"
                 if not page.exists():

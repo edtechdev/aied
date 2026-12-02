@@ -489,6 +489,9 @@ const resources = defineCollection({
     connected_articles: connectedArticles,
     // A resource page may point back at an FAQ it answers; optional, usually empty.
     connected_faqs: connectedFaqs,
+    // Explainer videos a resource page embeds, same registry and same pairing rule
+    // as the concept and FAQ pages.
+    connected_videos: connectedVideos,
     ...structuredMeta,
     ...provenance,
   }),

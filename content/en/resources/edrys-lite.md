@@ -18,6 +18,7 @@ audience: [instructors, software developers]
 level: [higher ed, k 12]
 confidence: high
 connected_resources: [liascript]
+connected_videos: [edrys-lite-ai-agent-remote-lab]
 connected_concepts: [virtual-labs, simulation, learning-design, active-learning, experiential-learning, open-source, llm, agentic-ai, cs-education]
 contributors: [editor]
 ai_assist:

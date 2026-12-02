@@ -16,6 +16,8 @@ import MetadataTable from '../../components/MetadataTable.astro';
 import ResourceBar from '../../components/ResourceBar.astro';
 import StarButton from '../../components/StarButton.astro';
 import ConnectedList from '../../components/ConnectedList.astro';
+import ConnectedVideos from '../../components/ConnectedVideos.astro';
+import { VIDEO_BY_SLUG, checkVideoPairing } from '../../data/videos';
 import { renderMarkdown } from '../../lib/markdown';
 import { DEFAULT_LOCALE } from '../../i18n/config';
 
@@ -49,6 +51,15 @@ const connectedConcepts = (resource.data.connected_concepts || [])
   .map(s => conceptById.get(s))
   .filter((c): c is NonNullable<typeof c> => Boolean(c));
 
+// Connected Videos: explainer videos embedded in place. A demonstration video is
+// often the fastest way to see what a tool does, so it sits with the body rather than
+// in a link list; the registry and the page must name each other.
+const videoSlugs: string[] = resource.data.connected_videos || [];
+checkVideoPairing(slug, 'resources', videoSlugs);
+const connectedVideos = videoSlugs
+  .map(s => VIDEO_BY_SLUG.get(s))
+  .filter((v): v is NonNullable<typeof v> => Boolean(v));
+
 const allTitles: Record<string, string> = {};
 [...concepts, ...articles, ...faqs, ...resources].forEach(c => { allTitles[c.id.replace('.md', '')] = c.data.title; });
 const articleSlugs = new Set(articles.map(a => a.id.replace('.md', '')));
@@ -63,6 +74,7 @@ const toc = rendered.headings.filter(h => h.depth <= 3);
 if (connectedConcepts.length > 0) toc.push({ text: 'Connected Concepts', slug: 'connected-concepts', depth: 2 });
 if (connectedResources.length > 0) toc.push({ text: 'Connected Resources', slug: 'connected-resources', depth: 2 });
 if (connectedFaqs.length > 0) toc.push({ text: 'Connected FAQs', slug: 'connected-faqs', depth: 2 });
+if (connectedVideos.length > 0) toc.push({ text: 'Connected Videos', slug: 'connected-videos', depth: 2 });
 const createdDisplay = (created || '').split('T')[0];
 const updatedDisplay = (updated || created || '').split('T')[0];
 // This route serves the default locale only (the translated resource pages live in
@@ -146,6 +158,8 @@ const pagefindFilterPairs: string[] = metaFields
         kind: 'faq' as const,
       }))}
     />
+
+    <ConnectedVideos id="connected-videos" heading="Connected Videos" videos={connectedVideos} />
 
     <MetadataTable conceptTitles={conceptTitles} data={resource.data} />
     <SourceButtons filePath={contentFilePath('resources', resource.id)} />

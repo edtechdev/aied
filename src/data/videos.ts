@@ -24,6 +24,8 @@ export interface Video {
   seconds: number;
   concepts: string[];
   faqs: string[];
+  /** Resource pages that show the video; the same bidirectional rule applies. */
+  resources: string[];
 }
 
 export const VIDEOS: Video[] = [
@@ -36,6 +38,7 @@ export const VIDEOS: Video[] = [
     seconds: 528,
     concepts: ['framing-ai-use-for-students'],
     faqs: [],
+    resources: [],
   },
   {
     slug: 'rethinking-academic-integrity',
@@ -46,6 +49,7 @@ export const VIDEOS: Video[] = [
     seconds: 422,
     concepts: ['academic-integrity'],
     faqs: [],
+    resources: [],
   },
   {
     slug: 'ai-myths-in-education',
@@ -56,6 +60,7 @@ export const VIDEOS: Video[] = [
     seconds: 589,
     concepts: ['misconceptions'],
     faqs: ['addressing-common-misconceptions-ai-education'],
+    resources: [],
   },
   {
     slug: 'cognitive-offloading-vs-surrender',
@@ -66,6 +71,7 @@ export const VIDEOS: Video[] = [
     seconds: 382,
     concepts: ['cognitive-offloading', 'cognitive-surrender'],
     faqs: [],
+    resources: [],
   },
   {
     slug: 'ai-as-pedagogical-partner',
@@ -76,6 +82,7 @@ export const VIDEOS: Video[] = [
     seconds: 531,
     concepts: ['agentic-ai'],
     faqs: [],
+    resources: [],
   },
   {
     slug: 'agentic-ai-overview',
@@ -86,6 +93,7 @@ export const VIDEOS: Video[] = [
     seconds: 571,
     concepts: ['agentic-ai'],
     faqs: [],
+    resources: [],
   },
   {
     slug: 'a-new-ai-literacy',
@@ -96,6 +104,7 @@ export const VIDEOS: Video[] = [
     seconds: 516,
     concepts: ['ai-literacy'],
     faqs: [],
+    resources: [],
   },
   {
     slug: 'redefining-educator-roles',
@@ -106,6 +115,7 @@ export const VIDEOS: Video[] = [
     seconds: 526,
     concepts: ['teacher-role'],
     faqs: [],
+    resources: [],
   },
   {
     slug: 'applying-aied-research',
@@ -116,6 +126,7 @@ export const VIDEOS: Video[] = [
     seconds: 443,
     concepts: ['interpreting-and-applying-aied-research'],
     faqs: [],
+    resources: [],
   },
   {
     slug: 'educators-ai-evolution',
@@ -126,6 +137,7 @@ export const VIDEOS: Video[] = [
     seconds: 360,
     concepts: ['educational-development'],
     faqs: ['faculty-development-ai'],
+    resources: [],
   },
   {
     slug: 'ai-misuse-to-collaboration',
@@ -136,6 +148,7 @@ export const VIDEOS: Video[] = [
     seconds: 445,
     concepts: ['reducing-ai-misuse'],
     faqs: ['reduce-ai-cheating'],
+    resources: [],
   },
   {
     slug: 'ai-adapted-learning-designer',
@@ -146,6 +159,7 @@ export const VIDEOS: Video[] = [
     seconds: 507,
     concepts: ['learning-design'],
     faqs: ['designing-ai-into-learning'],
+    resources: [],
   },
   {
     slug: 'reality-of-ai-in-ed-research',
@@ -156,6 +170,7 @@ export const VIDEOS: Video[] = [
     seconds: 486,
     concepts: ['limitations-in-aied-research'],
     faqs: [],
+    resources: [],
   },
   {
     slug: 'does-ai-make-you-a-better-writer',
@@ -166,6 +181,7 @@ export const VIDEOS: Video[] = [
     seconds: 1875,
     concepts: ['writing-education'],
     faqs: [],
+    resources: [],
   },
   {
     slug: 'why-students-use-ai',
@@ -176,6 +192,29 @@ export const VIDEOS: Video[] = [
     seconds: 450,
     concepts: ['executive-function'],
     faqs: [],
+    resources: [],
+  },
+  {
+    slug: 'edrys-lite-ai-agent-remote-lab',
+    youtubeId: 'IEkxwEfK3rs',
+    title: 'Build a Remote Arduino Lab With an AI Agent – edrys-dev Demo',
+    summary:
+      'A demo of the edrys-Lite development server: an AI agent builds a real Arduino lab from a short description, writes a new LED control module, and gives students a tutor that hints rather than solves.',
+    seconds: 276,
+    concepts: [],
+    faqs: [],
+    resources: ['edrys-lite'],
+  },
+  {
+    slug: 'liascript-hello',
+    youtubeId: 'rbqm6MN0We4',
+    title: 'Hello LiaScript - English (original)',
+    summary:
+      'LiaScript introducing itself inside one of its own courses: video comments, slides, quizzes and runnable code written in plain Markdown.',
+    seconds: 178,
+    concepts: [],
+    faqs: [],
+    resources: ['liascript'],
   },
 ];
 
@@ -202,11 +241,17 @@ export function youtubeThumbnailUrl(video: Video): string {
  * and may not name a video that does not name it back. Called from the concept and
  * FAQ pages, which have the page's own frontmatter in hand.
  */
-export function checkVideoPairing(pageSlug: string, folder: 'concepts' | 'faqs', named: string[]): void {
+export function checkVideoPairing(
+  pageSlug: string,
+  folder: 'concepts' | 'faqs' | 'resources',
+  named: string[],
+): void {
+  const sideOf = (v: Video) =>
+    folder === 'concepts' ? v.concepts : folder === 'faqs' ? v.faqs : v.resources;
   for (const slug of named) {
     const video = VIDEO_BY_SLUG.get(slug);
     if (!video) continue;
-    const side = folder === 'concepts' ? video.concepts : video.faqs;
+    const side = sideOf(video);
     if (!side.includes(pageSlug)) {
       throw new Error(
         `connected_videos on ${folder}/${pageSlug}.md names "${slug}", but that video lists [${side.join(', ')}]`,
@@ -214,7 +259,7 @@ export function checkVideoPairing(pageSlug: string, folder: 'concepts' | 'faqs',
     }
   }
   for (const video of VIDEOS) {
-    const side = folder === 'concepts' ? video.concepts : video.faqs;
+    const side = sideOf(video);
     if (side.includes(pageSlug) && !named.includes(video.slug)) {
       throw new Error(
         `video "${video.slug}" names ${folder}/${pageSlug}, but that page does not name it in connected_videos`,
