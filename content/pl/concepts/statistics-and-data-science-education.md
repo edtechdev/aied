@@ -10,7 +10,7 @@ confidence: medium
 created: "2026-10-27T03:59:43-04:00"
 updated: "2026-11-29T13:51:48-05:00"
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-11-30T06:37:31-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,7 @@ Jakość rusztowania ma znaczenie niezależnie od dostępu. Eksperymentalne por�
 - **Adopcja to nie uczenie się.** Dowody dotyczące korepetytora R to użycie, autodeklaracje i predykcja, od 49 respondentów pretestu i 34 respondentów posttestu na jednym kursie na jednym uniwersytecie.
 - **Większość rusztowań jest jednoośrodkowa i niezreplikowana**, a ramy programu odpowiedzialnej nauki o danych autorzy opisują jako koncepcyjne i niesprawdzone.
 - **Żadne badanie nie sprawdza transferu do praktyki z rzeczywistymi danymi**, czyli wyniku, na którym dyscyplinie naprawdę zależy: czy uczeń, który uczył się na materiale generowanym, potrafi zbadać rzeczywiste dane.
+- **Na poziomie szkolnym rozkład ról się odwraca.** W dwunastu badaniach wyłonionych z 490 rekordów osiem kodowało SI jako przedmiot, który uczniowie mieli rozumieć, trzy jako narzędzie, a jedno jako kontekst prawdopodobieństwa, i żadne nie porównywało uczenia się z SI i bez niej. Nauczany cykl także kończył się wcześnie: analiza danych pojawiła się we wszystkich 11 badaniach opisujących aktywności uczenia się, a interpretacja wyników w dziesięciu, ale zbieranie lub rozważanie danych w ośmiu, a formułowanie pytań badawczych tylko w dwóch. Jedyny rozmiar efektu, d = 0.21 na 94 dopasowanych studentach, pochodził z oceniania [[machine-learning|koncepcji uczenia maszynowego]], które nie obejmowało interpretacji danych ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Implikacje dla SI w edukacji
 

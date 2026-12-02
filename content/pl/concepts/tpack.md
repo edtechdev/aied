@@ -9,7 +9,7 @@ audience: [faculty developers, instructors]
 confidence: high
 updated: "2026-11-29T13:58:54-05:00"
 translation_of: "concepts/tpack"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-11-30T14:12:33-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -98,6 +98,8 @@ Rama trafia też do doskonalenia zawodowego jako ograniczenie projektowe, a nie 
 TPACK jest ramą organizującą stronę nauczycielską bazy dowodów. Wyjaśnia, dlaczego kompetencje nauczycieli w zakresie SI to więcej niż biegłość w narzędziach: nauczyciele muszą integrować wiedzę technologiczną, pedagogiczną i przedmiotową razem, aby zamienić SI w [[learning-gains|efekty uczenia się]]. Strona [[teacher-ai-competency|kompetencji nauczycieli w zakresie SI]] w tej bazie wiedzy omawia wymiary kompetencji; TPACK jest *strukturą wiedzy*, która leży u ich podstaw. Badania nad [[teacher-ai-adoption-confidence|pewnością nauczycieli]], [[educational-development|doskonaleniem zawodowym]] i [[teacher-role|przekształcającą się rolą nauczyciela]] działają w obrębie tej ramy (lub przeciw niej). Rama jest obecnie rozszerzana na ocenę całych programów. [[wu-li-evaluation-indicator-ai-certificate-programs-2026|Wu i Li (2026)]] budują system ewaluacji AHP-Fuzzy-AHP dla programów certyfikatów SI na wymiarach TPACK i stwierdzają, że kompetencje zawodowe kadry — a nie infrastruktura techniczna — są największą luką między priorytetem ekspertów a obecną ofertą. To sygnalizuje, że certyfikacja powinna inwestować w zintegrowaną zdolność pedagogiczną nauczycieli.
 
 **Zapośredniczenie biegnie głównie przez łatwość użycia.** [[ai-literacy-tpack-preservice-2026|Zhao (2026)]] przetestował sześć ścieżek pośrednich od [[ai-literacy|kompetencji w zakresie SI]] i TPACK do głębokiego uczenia się u 423 przyszłych nauczycieli: TPACK przez [[technology-acceptance-model|postrzeganą łatwość użycia]] był największy (0,212), a kompetencje w zakresie SI przez użyteczność najmniejsze (0,033), więc wiedza o integracji działała przez [[usability-research|łatwość obsługi]], a nie przez wartość użytkową. **Komponenty nie ważą tyle samo w przypadku SI.** Wśród 988 przyszłych nauczycieli TCK (β = 0,67) i TPK (β = 0,41) przewidywały zintegrowany AI-TPACK, podczas gdy sama TK nie (β = -0,10, p = 0,066), a zintegrowany TPACK przewidywał postawę wobec GenAI (β = 0,75) ([[khalil-tpack-preservice-genai-attitudes-2026|Khalil i wsp., 2026]]).
+
+**Tłumienie, a nie proste zapośredniczenie.** Wśród 469 chińskich przyszłych nauczycieli TPACK podnosił postrzeganą łatwość użycia (β = 0.44), podczas gdy jego ścieżka warunkowa do postrzeganej użyteczności była ujemna (β = −0.26) wobec dodatniej korelacji dwuzmiennowej (r = 0.34) ([[guo-tpack-tam-preservice-teachers-genai-2026|Guo i in. (2026)]]).
 
 **Wdrażanie, nie rewizja, w warunkach ograniczonych zasobów.** Wykładowcy na uniwersytecie w Somalilandzie opisywali użycie kształtowane przez wsparcie instytucjonalne, brak polityki i comiesięczną subskrypcję w wysokości \$20, którą opłacali sami — kontekst, który TPACK obejmuje bez zmiany swoich komponentów ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 

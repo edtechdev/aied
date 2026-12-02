@@ -10,7 +10,7 @@ connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T08:22:14-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -43,6 +43,8 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 Tożsamość uczącego się dotyczy tego, kim uczący się rozumie sam siebie i kim się staje w obrębie dziedziny — to konstrukt motywacyjny i rozwojowy, odrębny od przekonań o zdolnościach, takich jak [[self-efficacy|poczucie własnej skuteczności]], które odpowiadają na węższe pytanie *czy potrafię to zrobić?* Tożsamość formuje się przez uczestnictwo, uznanie i autorstwo: przez widzenie siebie odzwierciedlonym w dziedzinie i walidację tego obrazu siebie przez innych. SI przekształca wszystkie trzy warunki, bo zmienia, kto wykonuje pracę, co liczy się jako własny wkład i czy uczący się jest uznawany za autora własnego uczenia się ([[agency|sprawczość]], [[metacognition|metapoznanie]]).
 
 Oceny są relacją i symbolem jednocześnie: studenci uczą się widzieć siebie przez nie, więc reforma, która zostawia transkrypcję bez zmian, zostawia bez zmian i tę relację ([[nieminen-grading-assessment-reform-2026|Nieminen i wsp. (2026)]]).
+
+Tożsamość może być zagrożona ze strony instytucji bez żadnego pytania o to, kto napisał pracę. W badaniu opartym na piętnastu wywiadach na jednym brytyjskim uniwersytecie uczestnicy opisywali [[educational-policy-ai|niejasne reguły dotyczące SI]] jako obniżające wartość samego dyplomu: kartka papieru poświadczająca wysoką ocenę nie mówi nic o tym, czy jej posiadacz wykonał pracę. Autorzy odczytują tę stratę jako utratę tożsamości, którą dyplom miał nadawać, a nie jako proceduralną skargę. Dewaluację dyplomu zakodowano 7 razy. Zagrożenie to biegnie przez uznanie, a nie przez autorstwo: wysiłek uczącego się pozostaje nienaruszony, podczas gdy instytucjonalna podstawa do roszczenia sobie tego wysiłku się zwęża, co jest porażką inną niż paradoks kompetencji opisany powyżej ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde i in., 2026]]).
 
 ## Dlaczego tożsamość ma znaczenie dla SI w edukacji
 

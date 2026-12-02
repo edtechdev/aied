@@ -4,7 +4,7 @@ type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-11-17T07:55:00-05:00"
+source_updated: "2026-12-01T18:15:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,7 +28,7 @@ updated: "2026-12-01T19:02:18-05:00"
 - Korepetytor matematyczny, który świetnie radzi sobie z informacją zwrotną „dobrze/źle”, może zawodzić w humanistyce, gdzie interpretacja i autorstwo znaczą więcej niż poprawność. Jak Twoja własna dziedzina definiuje to, co uchodzi za „dobrą informację zwrotną”?
 - Badania obejmujące 560 studentów wykazały, że przynależność dyscyplinarna przewiduje, jak często i jak otwarcie studenci korzystają z [[generative-ai|generatywnej SI]]. Dlaczego dziedzina miałaby działać jako cały „system aktywności” kształtujący korzystanie z SI — zamiast tego, by SI miała być neutralnym narzędziem wszędzie?
 - „Akt poznawczy” oddawany SI jest swoisty dla dziedziny: obliczenia w matematyce, kod w informatyce, komponowanie w pisaniu. Jeśli nadmierne poleganie wygląda inaczej w każdym polu, jak wykryłbyś je w swoim?
-- Co SI znaczy dla dziedziny, której sygnaturową pedagogiką jest praktyczna praca laboratoryjna albo interpretacyjne nadawanie sensu, a nie [[problem-solving|rozwiązywanie problemów]]? Czy istnieje przedmiot, w którym SI powinna odgrywać niewielką rolę?
+- Co SI znaczy dla dziedziny, której sygnaturową pedagogiką jest praktyczna praca [[virtual-labs|laboratoryjna]] albo interpretacyjne nadawanie sensu, a nie [[problem-solving|rozwiązywanie problemów]]? Czy istnieje przedmiot, w którym SI powinna odgrywać niewielką rolę?
 - Kilka dziedzin — prawo, historia, sztuki — pozostaje słabo obecnych w badaniach nad SI w edukacji. Korzystanie z SI w której dziedzinie najbardziej zasługuje na uwagę i co dobra SI w tym polu musiałaby respektować, czego ogólne narzędzia nie respektują?
 
 ## Wprowadzenie

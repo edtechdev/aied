@@ -7,7 +7,7 @@ confidence: high
 connected_concepts: [active-learning, project-based-learning, embodied-learning, simulation, educational-robotics, higher-ed, learning-theories, pedagogy, virtual-and-augmented-reality, reflection]
 connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-counter-learner-groupthink-2025, workforce-readiness-smart-manufacturing-wrl-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, genai-cybersecurity-ocr-multimodal-instruction-2025, bots-blocks-project-based-robotics-education-2026, edusim-llm-robotic-simulation-education-2026, white-wu-robotics-ai-education-2026, ai-lms-middle-school-longitudinal, li-ai-science-situated-learning-teachers-2025, ai-personas-fieldwork-experiential-learning-2026, hands-on-learning-necessity-age-of-ai-review-2026, shi-genai-experiential-learning-management-education-2026, gelli-experiential-language-learning-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, metacognitive-awareness-experiential-vs-instructional, yusuf-service-learning-mapping-2026]
 translation_of: concepts/experiential-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-01T18:15:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -27,7 +27,7 @@ updated: "2026-12-01T20:27:25-05:00"
 
 - Cykl Kolba opisuje uczenie się przez działanie: konkretne doświadczenie, refleksja, obserwacja, konceptualizacja, a następnie aktywne eksperymentowanie. Pomyśl o umiejętności, której naprawdę się nauczyłeś. Czy podążała za tą pętlą — i czy sam wykład mógłby dać taką samą głębię?
 - Uczenie się przez doświadczenie jest często rozwiązaniem domyślnym w edukacji w zakresie SI, cyberbezpieczeństwa i robotyki, gdzie uczniowie uczą się, pracując z prawdziwymi narzędziami. Jaki jest argument za tym, że praktyczna, stosowana praktyka zamyka lukę między teorią a praktyką, którą wykłady pozostawiają otwartą?
-- Niektóre podejścia doświadczalne wykorzystują teraz asystentów SI w wirtualnych laboratoriach i symulowanych robotach. Kiedy samo „doświadczenie" jest symulowane lub wspierane przez SI, czy nadal jest autentycznie doświadczalne — czy brak rzeczywistych konsekwencji zmienia to, czego się uczymy?
+- Niektóre podejścia doświadczalne wykorzystują teraz asystentów SI w [[virtual-labs|wirtualnych laboratoriach]] i symulowanych robotach. Kiedy samo „doświadczenie" jest symulowane lub wspierane przez SI, czy nadal jest autentycznie doświadczalne — czy brak rzeczywistych konsekwencji zmienia to, czego się uczymy?
 - Kiedy widziałeś, jak „uczenie się przez działanie" nie przyniosło uczenia się? Jakie warunki — refleksja, informacja zwrotna, realny problem — wydają się konieczne, żeby doświadczenie rzeczywiście uczyło?
 
 ## Wprowadzenie

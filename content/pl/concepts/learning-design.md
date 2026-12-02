@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 updated: "2026-11-29T13:51:48-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
@@ -109,6 +109,8 @@ Model jest też listą tego, co pomija. Przeglądając pięć faz ADDIE, William
 
 **Przyjmij ramę na poziomie zasad obok modelu dydaktycznego.** Model na poziomie kursu strukturyzuje jeden projekt; opublikowana rama wyznacza kryteria, które powinno spełniać wiele projektów. Przykładem wartym pełnej lektury jest *Powerful Learning with Emerging Technology* Digital Promise, która organizuje swoje wskazówki pod trzema zasadami - oparte na dowodach, skoncentrowane na uczącym się, budujące umiejętności - z których każda rozwijana jest w praktyki i strategie, i przypisuje [[privacy|prywatność]], [[explainable-ai|wyjaśnialność]] i sprawiedliwość do poszczególnych praktyk jako obowiązki bezpieczeństwa, a nie opcjonalne dodatki.([[powerful-learning-with-emerging-technology-2025|Mills et al., 2025]])
 **Dopasuj konfigurację SI do zadania, a nie do wyrafinowania.** [[pchl-he-framework-genai-content-creation-2026|Nalyvaiko (2026)]] rozróżnia cztery warstwy - prompt, kontekst, uprząż i pętla weryfikowana - i stosuje zasadę minimalnie wystarczającej warstwy: używaj najmniej złożonej konfiguracji zdolnej do weryfikowalnego wyniku, ponieważ dodana orkiestracja niesie koszty koordynacji, weryfikacji, prywatności i rozumienia.
+
+**Umiejscowienie to druga decyzja: w jakim środowisku osadzony jest model.** Moduł sztuki obliczeniowej na trzecim roku prowadził gotowy komponent [[generative-ai|Stable Diffusion]] wewnątrz TouchDesignera, opartego na węzłach środowiska programowania wizualnego, w którym studenci już pracowali, dzięki czemu lokalne osadzenie i mieszanie danych tekstowych i obrazowych zostało obsłużone, zanim studenci dotknęli modelu. Ich wysiłek szedł na to, co model robi z ich materiałem, a nie na składanie stosu wnioskowania; 13% zdecydowanie zgodziło się, a 45% zgodziło, że osadzona wersja była bardziej intuicyjna niż znane im wcześniej systemy generatywne, podczas gdy 38% było neutralnych ([[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]).
 
 **Używaj wieloagentowych przepływów opartych na rolach do produkcji treści.** Zamiast jednego ogólnego promptu, orkiestruj odrębnych agentów/role (wykładowca, projektant nauczania, koordynator kursu), którzy współpracują przez zdefiniowany proces - odzwierciedla to sposób pracy rzeczywistych zespołów kursowych i daje kompletniejsze materiały niż pojedynczy prompt.([[instructional-agents-multi-agent-course-gen|Yao et al., 2026]])([[wang-multi-agent-systems-learning-designers-2025|Wang et al. (2025)]])
 

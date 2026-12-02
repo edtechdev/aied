@@ -7,7 +7,7 @@ confidence: high
 connected_concepts: [business-education, ai-education, math-education, physics-education, chemistry-education, biology-education, cs-education, writing-education, language-learning, english-education, stem-education, teacher-education, medical-education, engineering-education, humanities-education, k-12, higher-ed, equity-in-ai-education, arts-and-media-education, design-education, information-technology, learning-sciences, nursing-education, vocational-education]
 connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplinary-higher-education-review-2026, llms-text-linguistics-teaching-2026, fowlin-operationalizing-learning-principles-ai, designing-ai-professional-development-itpack-2026, teaching-the-teachers-genai-tpk-review-2026, human-centered-ai-teacher-educators-2026, voicu-ai-interpretive-cognition-ssh-2026, becker-chatgpt-typology-physics-2026, code-review-genai-cs1, ai-writing-support-stage-ownership-2026, ai-engineering-education-balancing-act, ai-literacy-career-adaptability-business-2026, jiang-genai-activity-theory-disciplines-2026, jiang-ai-powered-simulation-nursing-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, ai-vocational-education-training-review, genai-architectural-design-studios, deceptive-overgeneralization-adaptive-learning-2026]
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-11-17T07:55:00-05:00"
+source_updated: "2026-12-01T18:15:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,7 +28,7 @@ updated: "2026-12-01T19:02:16-05:00"
 - ติวเตอร์คณิตศาสตร์ที่เก่งเรื่องผลป้อนกลับถูก/ผิดอาจล้มเหลวในมนุษยศาสตร์ ซึ่งการตีความและความเป็นผู้เขียนสำคัญกว่าความถูกต้อง สาขาวิชาของคุณนิยาม 'ผลป้อนกลับที่ดี' ว่าอย่างไร
 - งานวิจัยในนักศึกษา 560 คนพบว่าสังกัดสาขาวิชาทำนายว่าผู้เรียนใช้[[generative-ai|เอไอเชิงสร้างสรรค์]]บ่อยเพียงใดและเปิดเผยมากเพียงใด เหตุใดสาขาวิชาจึงอาจทำหน้าที่เป็น 'ระบบกิจกรรม' ทั้งระบบที่กำหนดรูปการใช้เอไอ — แทนที่เอไอจะเป็นเครื่องมือที่เป็นกลางในทุกหนแห่ง
 - 'การกระทำทางปัญญา' ที่ถูกถ่ายออกไปให้เอไอแตกต่างกันตามสาขาวิชา: การคำนวณในคณิตศาสตร์ โค้ดในวิทยาการคอมพิวเตอร์ การเขียนเรียงความในงานเขียน หากการพึ่งพามากเกินไปดูแตกต่างกันในแต่ละสาขา คุณจะตรวจจับมันในสาขาของคุณได้อย่างไร
-- เอไอมีความหมายอย่างไรต่อสาขาวิชาที่ศาสตร์การสอนอันเป็นเอกลักษณ์คือการทำงานในห้องปฏิบัติการด้วยมือ หรือการสร้างความหมายเชิงตีความ มากกว่า[[problem-solving|การแก้ปัญหา]] มีวิชาใดบ้างที่เอไอควรมีบทบาทเพียงเล็กน้อย
+- เอไอมีความหมายอย่างไรต่อสาขาวิชาที่ศาสตร์การสอนอันเป็นเอกลักษณ์คือการทำงานใน[[virtual-labs|ห้องปฏิบัติการ]]ด้วยมือ หรือการสร้างความหมายเชิงตีความ มากกว่า[[problem-solving|การแก้ปัญหา]] มีวิชาใดบ้างที่เอไอควรมีบทบาทเพียงเล็กน้อย
 - หลายสาขาวิชา — นิติศาสตร์ ประวัติศาสตร์ ศิลปะ — ยังคงบางเบาในงานวิจัยด้านการศึกษาเอไอ สาขาใดสมควรได้รับความสนใจมากที่สุด และเอไอที่ดีในสาขานั้นต้องเคารพสิ่งใดที่เครื่องมือทั่วไปไม่ได้เคารพ
 
 ## บทนำ

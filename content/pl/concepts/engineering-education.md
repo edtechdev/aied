@@ -10,7 +10,7 @@ audience: [learners, instructors, faculty developers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/engineering-education
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-01T18:15:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -32,7 +32,7 @@ updated: "2026-12-01T20:02:22-05:00"
 
 - Inżynieria to zawód, w którym decyzje absolwentów wpływają na bezpieczeństwo publiczne i infrastrukturę. Jeśli studenci polegają na SI przy pracy projektowej i [[problem-solving|rozwiązywaniu problemów]], co jest stawką, która nie liczyłaby się w przedmiocie czysto akademickim?
 - Instruktorzy inżynierii w tym samym zakładzie często mają fundamentalnie różne modele mentalne SI — jedni widzą w niej społecznego „agenta", inni techniczne „narzędzie". Jak te rozbieżne ramy mogą zmienić to, czego studenci uczą się robić z SI, w zależności od tego, na kogo trafią?
-- Ćwiczenia laboratoryjne i [[embodied-learning|uczenie się ucieleśnione]] od dawna definiują edukację inżynierską. Jeśli SI potrafi symulować, a nawet automatyzować zadania projektowe, czy doświadczenie praktyczne wciąż ma znaczenie — czy coś naprawdę ginie, gdy praktyka staje się symulowana?
+- Ćwiczenia [[virtual-labs|laboratoryjne]] i [[embodied-learning|uczenie się ucieleśnione]] od dawna definiują edukację inżynierską. Jeśli SI potrafi symulować, a nawet automatyzować zadania projektowe, czy doświadczenie praktyczne wciąż ma znaczenie — czy coś naprawdę ginie, gdy praktyka staje się symulowana?
 - Jeden nurt badań ocenia rozumienie inżynierskie, śledząc gesty studentów równolegle z ich mową, i stwierdza, że ścisłe sprzężenie gest–mowa sygnalizuje spójne rozumienie pojęciowe. Co ręce studenta mogą ujawnić o rozumieniu, co same słowa mogłyby ukryć?
 - Badania pokazują, że etyczne wskazówki dotyczące SI w inżynierii są w większości kierowane do studentów i zorientowane na zgodność, ze słabą wzajemną odpowiedzialnością kadry i instytucji. Czyja odpowiedzialność powinno być bezpieczne korzystanie z SI w inżynierii?
 

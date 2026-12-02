@@ -12,7 +12,7 @@ page_kind: [synthesis]
 confidence: high
 updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ Trzecia to zdolności kadry. W ankiecie 412 bibliotekarzy akademickich z 38 nige
 ## Jak SI komplikuje kompetencje medialne
 
 Fundamentowe pytania kompetencji medialnych zakładały twórcę z celem. Deepfake'i, klonowanie głosu i zautomatyzowane boty łamią to założenie na trzy sposoby: artefakt może nie mieć ludzkiego autora, publiczność może być syntetyczna, a intencja może być optymalizacją pod zaangażowanie, a nie perswazją kogokolwiek.
+
+Czwarte pęknięcie jest cichsze: osoba w kadrze może nie być niczyim wyborem. Prompty pozbawione płci i tak zwracały białego profesora w garniturze na ogólną prośbę o wykład na jednym podyplomowym seminarium medialnym, a prośba o badacza zajmującego się badaniami nad mediami zwróciła Azjatę. Nazwanie tematu pogorszyło sprawę: po dodaniu „o feminizmie” badacz zniknął, a obraz stał się plakatem haseł. Kompetencje medialne mają zatem obiekt reprezentacyjny obok proweniencji, ponieważ nieoznaczony prompt jest wypełniany z rozkładu treningowego, a wymazanie przychodzi jako prawdopodobny obraz, a nie odmowa — co lokuje czytanie tych domyślnych wartości w obrębie [[ai-literacy|kompetencji w zakresie SI]] ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
 
 **Spersonalizowany argument to obecny model zagrożenia perswazyjnego.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi i wsp. (2025)]] randomizowali 900 dorosłych Amerykanów do dziesięciominutowych debat online z człowiekiem albo GPT-4, z sześcioma zwykłymi polami demograficznymi lub bez nich. Niepersonalizowany GPT-4 był statystycznie nieodróżnialny od ludzkiego przeciwnika, podczas gdy spersonalizowany GPT-4 podnosił szanse na porozumienie po debacie o 81,2% i był bardziej przekonujący w 64,4% przypadków. Uczestnicy rozpoznali przeciwnika SI w około trzech na cztery debaty, a przesuwali się jeszcze bardziej, gdy wierzyli, że przeciwnikiem jest SI, więc wykrywanie źródła nie działało jako uodparnienie. Manipulacja była niewidoczna w prozie: miary stylu niewiele się różniły między warunkami, lokalizując przewagę w tym, które argumenty zostały wybrane, a nie w tym, jak zostały napisane.
 

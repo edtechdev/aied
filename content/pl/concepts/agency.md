@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 updated: "2026-11-23T17:44:00-05:00"
 translation_of: "concepts/agency"
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -44,6 +44,8 @@ connected_articles: [tench-ai-policy-isnt-a-playbook-2026, genai-reliance-human-
 Sprawczość ma znaczenie, ponieważ uczenie się jest najskuteczniejsze, gdy uczniowie są aktywnymi, intencjonalnymi uczestnikami, a nie biernymi odbiorcami. Systemy SI — czy to agenci tutoringowi, [[educational-robotics|roboty]], czy [[llm|chatboty]] — kształtują to, ile kontroli uczniowie zachowują nad procesem uczenia się. Zachowanie sprawczości jest więc kluczową zasadą projektową odpowiedzialnej SI w edukacji, obok wspierania [[self-efficacy|poczucia własnej skuteczności]], budowania [[trust|zaufania]] i unikania [[cognitive-offloading|nadmiernego polegania]].
 
 **[[mishra-control-vs-agency-history-2025|Mishra i wsp.]]** ramują kontrolę versus sprawczość jako zasadnicze, powracające napięcie w SI w edukacji — od wczesnych systemów ITS po dzisiejszą [[generative-ai|generatywną SI]] — czyniąc sprawczość ucznia trwałą osią debat w dziedzinie.
+
+Bauschard przekonuje, że sprawczość jest niewłaściwym celem dla ery SI, ponieważ to, co mierzy ta konstrukcja — wybieranie, planowanie, wytrwałość — to wykonanie, a każde wykonanie, które da się wyspecyfikować, da się odtworzyć maszynowo. Tym, czego model nie może utrzymać, jest pozycja, status, który wspólnota nadaje, gdy potrafi wskazać odpowiedzialność i przypiąć konsekwencje do osoby. Ochrona kontroli uczącego się nad zadaniem nie mówi zatem nic o tym, czy ktokolwiek odpowiada za wynik, a pedagogika, która usuwa stawkę, zachowując wybór, wytwarza sprawne wykonanie bez nikogo za nim. Pytanie projektowe przesuwa się z tego, ile kontroli dać uczącemu się, na to, za co uczący się musi odpowiedzieć i wobec kogo ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
 
 **Ujęcie sprawczości jako gry o sumie zerowej w kontekście narzędzi agentowych:** [[emancipatory-ai-learner-flourishing-2026|Prieto & Dimitriadis (2026)]] argumentują, że im więcej sprawczości otrzymują edukacyjne narzędzia SI, tym mniej zachowują uczniowie — że sprawczość jest w istocie grą o sumie zerowej, a obecne podejścia do projektowania skoncentrowanego na człowieku (np. projektowanie wrażliwe na wartości) są niewystarczające, ponieważ nadmierne poleganie i izolacja napędzane są szerszymi czynnikami systemowymi oraz ludzką skłonnością do wybierania najłatwiejszej drogi. Ich emancypacyjna wizja projektowa, zorientowana na rozkwit ucznia w złożonych systemach, traktuje zachowanie i kultywowanie sprawczości ucznia jako centralny cel projektowania generatywnej SI, a nie dodatek.
 

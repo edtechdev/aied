@@ -13,7 +13,7 @@ confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 updated: "2026-11-23T17:44:00-05:00"
 translation_of: "concepts/interpreting-and-applying-aied-research"
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -114,6 +114,7 @@ Proste tłumaczenia, żebyś mógł przejrzeć badanie lub stronę dostawcy bez 
 - **Zautomatyzowane ocenianie jest traktowane jako rozwiązane.** Wysoka zgodność z oceniającymi-ludźmi to rzetelność, nie jakość. W jednym badaniu oceniania oceniający-ludzie zgadzali się z konsensusem wielu oceniających na poziomie około r = 0.88, więc zautomatyzowane wyniki bliskie r = 0.85 były już na własnym pułapie pomiarowym zadania ([[know-when-to-trust-ai-scoring-reliability-2026|Kiedy ufać ocenianiu przez SI]]).
 - **Lista referencji dźwiga ciężar.** Trzydzieści pozycji bibliograficznych zawierających weryfikowalnie sfabrykowane informacje potwierdzono w 14 artykułach z dziedziny [[cs-education|edukacji informatycznej]], wszystkie z lat 2025 i 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny i wsp., 2026]]). Jeśli twierdzenie opiera się na cytacie, sprawdź cytat.
 - **Nikt nie zmierzył zachowania, od którego zależy Twoja polityka.** W 493 zdeduplikowanych rekordach i 14 badaniach priorytetowych żadne nie zmierzyło, czy weryfikacja się powiodła *i* co uczący się potem z nią zrobił, oceniane wobec niezależnego standardu jakości wyniku ([[verification-quality-reliance-calibration-genai-2026|weryfikacja i kalibracja polegania]]). Polityki kursów zależą dokładnie od tego zachowania.
+- **Twierdzenie dotyczy tego, gdzie lokuje się uwaga, a nie tego, co działa.** Ustalenie, że [[language-learning|nauka języków]] jest najszybciej rosnącym obszarem SI w edukacji, pochodzi z modelu tematycznego 5,821 abstraktów w jednym indeksie, tylko po angielsku, z lat 2016–2025, posortowanych w dziesięć tematów. Pytaj o każdy z nich i o to, jak przypisano etykiety, ponieważ wielkość tematu liczy abstrakty używające jego słownictwa. Gdy każdy abstrakt trafia do tematu o najwyższym prawdopodobieństwie, spadający udział może oznaczać reklasyfikację, a nie mniej pracy, więc linia trendu opisuje pisanie, a nie uczenie się ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Jeśli budujesz lub kupujesz narzędzie
 

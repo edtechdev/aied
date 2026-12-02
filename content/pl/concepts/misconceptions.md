@@ -11,7 +11,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -94,6 +94,8 @@ Pedagogiczne błędne przekonania nauczycieli są tego lustrzanym odbiciem: to n
 ## Korygowanie błędnych przekonań
 
 Korekta nie jest jednorazowym ujawnieniem, lecz trwającym procesem w zakresie [[ai-literacy|kompetencji SI]], który rozwija [[metacognition|metapoznanie]] i [[self-regulated-learning|samoregulowane uczenie się]]: pomaga uczniom (i otaczającym ich dorosłym) monitorować własne poleganie, kalibrować, kiedy ufać, a kiedy kwestionować model, oraz dostrzegać koszt pomijania własnej [[cognitive-offloading|pracy poznawczej]]. Ponieważ błędne przekonania są oporne, najlepiej podchodzić do nich poprzez bezpośrednią konfrontację z dowodami — w tym z ustaleniem, że uczniowie często *nie dostrzegają* szkody w uczeniu się wynikającej z niewłaściwego korzystania z SI.
+
+Konfrontacja nie jest przemieszczeniem. Sześćdziesięciominutowe warsztaty, których część techniczna przechodziła przez wstępne trenowanie, dostrajanie i uczenie ze wzmocnieniem, pozostawiły przekonanie o wyszukiwaniu tam, gdzie je zastały: 35% respondentów nadal twierdziło, że ChatGPT przeszukuje internet, wobec 36% przed warsztatem, a 53% z 36 osób zgodziło się w trakcie sesji, że model jest trenowany na materiale z internetu bez udziału człowieka. Dystraktor był tym, który segment miał usunąć, i to jest argument za mierzeniem konkretnego przekonania po obu stronach nauczania, a nie za wnioskowaniem, że poprawne wyjaśnienie dotarło ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault i in., 2025]]).
 
 **Tekst obalający jest podstawową techniką korekty.** Ponieważ błędne przekonania są aktywnie żywione i oporne, najbardziej bezpośrednią strategią opartą na dowodach jest [[refutation-text|tekst obalający]] — tekst dydaktyczny, który nazywa błędne przekonanie, wyraźnie je obala i przedstawia poprawną koncepcję. To ta sama rodzina technik, stosowana do korygowania błędnych przekonań dziedzinowych badanych w [[learning-theories|nauce o uczeniu się]], zastosowana tu do przekonań uczniów o samej SI. Strona koncepcji [[refutation-text]] w bazie wiedzy syntetyzuje, jak rozgrywa się to w [[ai-education|SI w edukacji]], na trzy uzupełniające się sposoby:
 

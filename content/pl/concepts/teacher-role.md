@@ -10,7 +10,7 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-30T16:45:42-05:00"
+source_updated: "2026-12-02T03:50:00-05:00"
 updated: "2026-11-29T13:51:48-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
@@ -120,6 +120,8 @@ Te role łączą pracę nauczyciela z [[distributed-cognition|poznaniem rozprosz
 Zastąpienie odrzuca każda pytana grupa, a to, co uznaje się za możliwe do delegowania, jest wąskie. Wśród 20 uczestników wywodzących się z edukatorów, studentów i developerów edukacyjnych technologię ramowano jako pomoc, a nie substytucję: jedyną częścią roli, którą uczestnicy oddaliby, jest przekazywanie informacji, podczas gdy osąd, diagnozę i odpowiedzialność opisywano jako rosnące, a nie kurczące się ([[krebs-educator-roles-higher-education-interviews-2026|Krebs i wsp., 2026]]). Napięcie w tym ujęciu jest wewnętrzne: ci sami uczestnicy opisywali rolę jako rosnącą i trudniejszą do ograniczenia, co nie pasuje ani do opowieści o zastąpieniu, ani do prostej opowieści o augmentacji.
 
 Dwa lata śledzenia 74 [[k-12|nauczycieli szkół średnich]] w jednej społeczności uczenia się zawodowego skupionej na SI zakreśla granice tego, jak daleko sięga przesunięcie roli: 67 osób nie zintegrowało SI w pierwszym wywiadzie, a do trzeciego wywiadu 39 nadal używało jej wyłącznie do automatyzowania rutynowych zadań wobec 35 pracujących na wysokiej jakości. To, co uległo erozji, to osąd i relacja wokół niego. 82% uznało, że wynik SI nadpisał lub podważył ich osąd zawodowy, a 82% opisało uczniów pytających najpierw SI i nauczyciela stającego się zapleczem - degradację zgłoszoną przez ochotników ze społeczności skupionej na SI, a nie przez próbę stawiającą opór ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+
+- **Nauczyciele nie przychodzą z jedną postawą:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook i Han (2027)]] przeprowadzili wywiady z 30 nauczycielami na jednym australijskim uniwersytecie i stwierdzili, że ich orientacje dzielą się w proporcji około dwa do jednego na rzecz zastosowań GenAI w ocenianiu skoncentrowanych na nauczycielu: zabezpieczania go przed nadużyciem, oszczędzania czasu przygotowania lub unikania go. Porady wdrożeniowe zakładające jedną chętną postawę adresują około jednej trzeciej sali.
 
 ## Jak wykładowcy powinni dostosować swoje praktyki dydaktyczne do SI
 

@@ -10,7 +10,7 @@ confidence: medium
 methods: [research-methods-aied]
 updated: "2026-11-23T17:44:00-05:00"
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,8 @@ Dalszym wkładem w ramy jest [[rismanchian-ai-education-four-decades-aixed-2026|
 ## Problem użycia teorii w AIED
 
 Teoretyzowanie w dziedzinie jest nierówne. [[limitations-in-aied-research|Ograniczenia badań AIEd]] dokumentują, że badania AIEd często używają teorii słabo lub bezkrytycznie — to powracająca słabość metodologiczna obok luk w reprodukowalności i pomiarze. Przeglądy wskazują, że wiele prac AIEd stosuje teorię powierzchownie lub wcale (np. [[llm-critical-thinking-teamwork-review|przeglądy literatury]] odnotowujące niewiele badań ugruntowujących interwencje w teorii uczenia się). To czyni *rozwój* teorii — i *użycie* teorii — kwestią jakości równie ważną jak dorobek naukowy, łącząc się z [[research-methods-aied|metodami badawczymi]] i [[ai-ed-evaluation|ewaluacją edukacji ze SI]].
+
+Rozwój ramy ma etap poprzedzający falsyfikację: czy osoby, które miałyby stosować taksonomię, czytają jej kategorie tak samo. Troje pracowników akademickich z jednej nowozelandzkiej instytucji kształcenia zawodowego i wyższego oceniło osiem klasyfikacji Spektrum Zadań Nauczycielskich SI i uzyskało kappę Fleissa 0.73, odczytaną jako istotna i zaproponowaną jako pierwszy krok iteracyjnego programu [[ai-ed-evaluation|ewaluacji ram]]. Sprawdzenie ma sufit — panel zaakceptował szczeble proceduralne, odmówił oceny szczebli wspólnego zastosowania i szczebli ewaluacyjnych, i podzielił się co do pracy twórczej i inspirującej — więc czytelność dla trojga czytelników została ustalona, podczas gdy centralna alokacja w ramie pozostaje nieprzetestowana ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh i in., 2025]]).
 
 ## Relacja z filozofią SI w edukacji
 

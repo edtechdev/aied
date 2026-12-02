@@ -12,7 +12,7 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-11-30T06:37:31-05:00"
 updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
@@ -93,6 +93,7 @@ Ustalenia laboratoryjne układają się w linię z pracą terenową i obserwacyj
 - **Tryby zależny i autonomiczny są rozróżnialne tylko w skutku.** [[family-school-autonomy-support-genai-2026|Fan, Li i Zhang (2026)]] śledzą 589 uczniów i osób na początku kariery zawodowej przez trzy fale: odciążanie zależne delegowało myślenie rdzeniowe i wiązało się z niższą motywacją wewnętrzną, a odciążanie autonomiczne nie, przy czym bezpośrednie wyniki wyglądały identycznie w obu przypadkach.
 - **Wkład samego modelu.** [[sycophantic-ai-social-interaction-2026|Sycophancy]] jest dopełnieniem kapitulacji: asystent, który potakuje, łagodzi ku ramie użytkownika lub płynnie formułuje twierdzenie, nie daje uczniowi niczego, o co mógłby się oprzeć.
 - **Wycofanie to nierozstrzygnięta połowa.** [[cognitive-washout-ai-skill-decay-2026|Praca o wymywaniu poznawczym]] wskazuje, że niemal wszystkie te badania mierzą poznanie *podczas* korzystania z SI, a niemal żadne nie mierzy tego, co dzieje się, gdy asystent zostaje zabrany - co jest dokładnie pytaniem, jakie stawia egzamin, awaria lub przegląd licencji.
+- Dowody terenowe z okresu dorastania przychodzą z ostrzeżeniem pomiarowym. [[self-report-measures|Samoocena]] w ankiecie 909 austriackich uczniów w wieku od 14 do 21 lat zbudowała skalę odciążania wokół trzech pozycji, z których jedna pytała, czy uczeń przyjmuje odpowiedzi narzędzia „bez zbytniego zastanawiania się nad nimi” — zachowanie właściwe dla poddania się, pytane jako nawyk. Skala ta przewidywała niższe oceny i niższą samoocenę, podczas gdy równoległa skala efektywności nie przewidywała ani jednego, ani drugiego, a autorzy przyznają, że pozycja nie potrafi odróżnić delegowania sprawdzenia od porzucenia osądu. Oszacowanie wyznacza zatem granice poddania się w tej grupie wiekowej, a nie je mierzy ([[liebenwein-chatbot-cognitive-offloading-school-performance-2026|Liebenwein i in., 2026]]).
 
 - **„Delegowanie całego eseju pozostaje hipotetyczne poza laboratorium.”** Zdarzyło się w jednosesyjnym badaniu internetowym bez polityki i bez zachęty. Spośród **77** studentów piszących na poziomie licencjackim **15 (19,5%)** oddało eseje w **100%** napisane przez model, nie wpisując ani słowa w edytorze, a **20** uczestników wprost poprosiło o cały esej, co było najczęściej używanym kodem w schemacie. Najcięższy użytkownik wysłał **27** zapytań. [[jelson-students-chatgpt-essay-writing-2026|Kapitulacja ujawniła się jako wzorzec próśb]], a nie jako pojedynczy wykrywalny akt.
 

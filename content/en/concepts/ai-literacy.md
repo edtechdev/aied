@@ -1,7 +1,7 @@
 ---
 title: AI Literacy
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-01T12:32:31-05:00"
+updated: "2026-12-02T04:07:36-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-01"
     agent: hermes-agent
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-competencies, addressing-common-misconceptions-ai-education, ai-guidance-children-under-13, verify-ai-output]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
@@ -326,7 +330,3 @@ Framework-to-material translation is where these guidelines stall in practice. [
 - **"Self-reported AI literacy tracks actual AI literacy."** It **diverges sharply from measured performance** — teachers **overestimate their skills by about 40%**, and [[ai-literacy-assessment-misalignment|research on literacy assessment]] shows the same **40% gap** between self-report and performance-based measurement. A survey of AI literacy measures confidence, not competence.
 - **"AI literacy is one construct."** [[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn and Rehm (2026)]] classified **102 empirical higher-education studies** and found the construct is not unitary. A program that builds one dimension leaves the others unaddressed.
 - **"A 40% overestimate is a minor calibration issue."** It means the students and teachers most confident about their AI literacy may be the ones least able to evaluate output — which is exactly the population an intervention has to reach first.
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: revision
-    date: "2026-12-01"
-    agent: hermes-agent

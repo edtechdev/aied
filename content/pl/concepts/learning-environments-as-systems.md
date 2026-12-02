@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,8 @@ Postawa jest *bricolage* — zestawem złożonym z różnych źródeł — i war
 **Teoria aktywności.** [[activity-theory-aied|Teoria aktywności]] (CHAT) analizuje uczenie się i pracę jako układy zbiorowej aktywności zapośrednicowane narzędziami, zorientowane na przedmiot, złożone z podmiotu, przedmiotu, narzędzi, społeczności, reguł i podziału pracy. Jej wyróżniającym wkładem jest to, że **sprzeczności wewnątrz układu aktywności są siłą napędową rozwoju**, a nie wadami do usunięcia — co czyni z niej instrument diagnostyczny do wykrywania, gdzie narzędzie SI przesunęło podział pracy, bez żadnego porozumienia co do tego przesunięcia.
 
 **Teoria aktora-sieci.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] traktuje artefakty nie-ludzkie jako konstytutywnych uczestników sieci, a nie jako narzędzia używane przez ludzi, i modeluje kreatywność jako emergentny efekt sieci społeczno-technicznych — trójstronną współzależność stabilizacji, destabilizacji i re-stabilizacji prześledzoną poprzez *problematization*, *interessement*, *enrollment* i *mobilization*. Jej wkładem tu jest nacisk, że agent SI jest aktorem w sieci, a nie instrumentem aktora, i że jego efekty pojawiają się przez re-stabilizację sieci, a nie przez jego cechy.
+
+Przestrzeń uczenia się jest wytwarzana, a nie dana, a jej wytwarzanie przecina poziomy. Czytając 16 sesji z 22 młodymi ludźmi przez triadę Lefebvre'a, Dyer i współpracownicy umieścili domyślne wartości treningowe modelu i jego założenia dotyczące niepełnosprawności w przestrzeni pomyślanej, pragnienie uczącego się, by zobaczyć siebie na obrazie, w przestrzeni przeżywanej, a jego kliknięcie „odtwórz” w praktyce przestrzennej. Wykluczenie pojawia się w zderzeniu tych trzech, więc nic na poziomie kursu ani instytucji nie zmienia się, zanim celowo zbudowane narzędzie obrazowe wymaże dziecko, które poprosiło o siebie i swojego przyjaciela. Domyślne wartości reprezentacji są właściwością środowiska, testowalną w [[learning-design|projektowaniu uczenia się]], a nie wyłącznie przez [[bias-mitigation|audyt uprzedzeń]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer i in., 2026]]).
 
 **Konektywizm.** Konektywizm to tradycja, która najbezpośredniej uprawnia do traktowania środowiska uczenia się jako sieci węzłów i połączeń, a nie jako pojemnika na indywidualne umysły.
 
