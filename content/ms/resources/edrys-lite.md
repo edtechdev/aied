@@ -9,7 +9,7 @@ type: resource
 summary: "Bilik darjah sumber terbuka berasaskan pelayar untuk makmal jauh: pelajar menyertai melalui pautan, berkongsi peralatan sebenar di satu stesen, dan bekerja bersama dalam bilik, dengan pelayan pembangunan setempat yang membolehkan agen AI membina makmal itu dan agen tutor menjawab pelajar semasa ia berjalan."
 url: https://edrys-labs.github.io/
 source_code: https://github.com/edrys-labs/edrys-Lite
-author: "André Dietrich, Sebastian Zug dan penyumbang edrys-labs"
+author: "André Dietrich, Sebastian Zug and the edrys-labs contributors"
 resource_type: [application, developer tool]
 access: [free]
 license: "MPL-2.0"

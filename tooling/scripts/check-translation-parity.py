@@ -76,6 +76,29 @@ def link_targets(text):
     return [m.group(1).strip() for m in re.finditer(r'\[\[([^\]|\n]+)', text)]
 
 
+def malformed_links(text):
+    """Wikilinks that open with [[ and close with only ] (or never close).
+
+    The target regex above stops at the first `]`, so an unterminated link still yields the same
+    target as a good one and the multiset check passes while the page renders the brackets as
+    literal text. A link is malformed when the next `]]` is missing or a second `[[` arrives first.
+    A label may legitimately contain a single `]` (e.g. "Young Scholar[s]"), so balance is judged
+    per link, not per line, and a link split across wrapped lines is still valid.
+    """
+    out, i = [], 0
+    while True:
+        i = text.find('[[', i)
+        if i < 0:
+            return out
+        close = text.find(']]', i + 2)
+        reopen = text.find('[[', i + 2)
+        if close < 0 or (0 <= reopen < close):
+            out.append(text[i:i + 60].split('\n')[0])
+            i += 2
+        else:
+            i = close + 2
+
+
 def h2_sections(body):
     """Body split on H2 headings; a section's text excludes its own heading line."""
     blocks = [b for b in re.split(r'\n(?=## )', body) if b.startswith('## ')]
@@ -290,6 +313,11 @@ def check_pair(en_path, loc, collection, slug, body_changed=True):
         extra = dict(got_targets - en_targets)
         msg = f'{label}: wikilink target multiset differs; missing={missing} extra={extra}'
         (errors if current else warnings).append(msg)
+
+    broken = malformed_links(body)
+    if broken:
+        (errors if current else warnings).append(
+            f'{label}: {len(broken)} wikilink(s) not closed with "]]", e.g. {broken[0]!r}')
 
     en_paras, got_paras = paragraph_counts(en_counted), paragraph_counts(body_counted)
     if got_paras != en_paras:

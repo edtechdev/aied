@@ -111,7 +111,7 @@ staged = subprocess.run(
     cwd=wiki, capture_output=True, text=True).stdout.split()
 seen = set()
 for rel in staged:
-    if not re.match(r'content/[a-z]{2}/(articles|concepts|faqs|resources)/.+\.md$', rel):
+    if not re.match(r'content/[a-z]{2}(?:-[a-z]{2,4})?/(articles|concepts|faqs|resources)/.+\.md$', rel):
         continue
     path = os.path.join(wiki, rel)
     if not os.path.exists(path):

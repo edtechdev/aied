@@ -8,7 +8,7 @@ translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum dise
 type: resource
 summary: "Jilid suntingan akses terbuka dengan lapan belas bab tentang mereka bentuk semula pentaksiran universiti selepas AI generatif, disusun sebagai asas konseptual, wawasan empirikal dan kemungkinan masa depan."
 url: https://www.taylorfrancis.com/books/oa-edit/10.4324/9781003780700/designing-university-assessment-world-artificial-intelligence-thomas-corbin-juuso-henrik-nieminen-joanna-tai-jack-walton-margaret-bearman
-author: "Thomas Corbin, Juuso Henrik Nieminen, Joanna Tai, Jack Walton, dan Margaret Bearman (eds.)"
+author: "Thomas Corbin, Juuso Henrik Nieminen, Joanna Tai, Jack Walton, and Margaret Bearman (eds.)"
 author_url: https://www.taylorfrancis.com/books/oa-edit/10.4324/9781003780700/designing-university-assessment-world-artificial-intelligence-thomas-corbin-juuso-henrik-nieminen-joanna-tai-jack-walton-margaret-bearman
 resource_type: [ebook or guide]
 access: [free]
