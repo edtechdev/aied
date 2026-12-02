@@ -1,7 +1,7 @@
 ---
 title: "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education"
-created: "2026-12-02T10:05:00-05:00"
-updated: "2026-12-02T10:05:00-05:00"
+created: "2026-12-02T09:17:35-05:00"
+updated: "2026-12-02T09:17:35-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/gutierrez-aid-cif-agent-mediated-curriculum-2026.md']

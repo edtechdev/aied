@@ -1,7 +1,7 @@
 ---
 title: "AI Literacy in UAE Libraries: Assessing Competencies, Training Needs, and Ethical Considerations for the Digital Age"
-created: "2026-12-02T09:59:00-05:00"
-updated: "2026-12-02T09:59:00-05:00"
+created: "2026-12-02T09:17:35-05:00"
+updated: "2026-12-02T09:17:35-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/khan-ai-literacy-uae-libraries-2026.md']

@@ -1,7 +1,7 @@
 ---
 title: "AIDetx2: Lightweight and Explainable Detection of AI-Generated Text"
-created: "2026-12-02T09:56:00-05:00"
-updated: "2026-12-02T09:56:00-05:00"
+created: "2026-12-02T09:17:35-05:00"
+updated: "2026-12-02T09:17:35-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/silva-aidetx2-explainable-ai-text-detection-2026.md']

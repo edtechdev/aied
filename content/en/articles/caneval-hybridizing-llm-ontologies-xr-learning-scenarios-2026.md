@@ -1,7 +1,7 @@
 ---
 title: "Hybridizing Large Language Models and Ontologies for the Automated Generation of XR Learning Scenarios"
-created: "2026-12-02T10:02:00-05:00"
-updated: "2026-12-02T10:02:00-05:00"
+created: "2026-12-02T09:17:35-05:00"
+updated: "2026-12-02T09:17:35-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/caneval-hybridizing-llm-ontologies-xr-learning-scenarios-2026.md']
