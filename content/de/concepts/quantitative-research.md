@@ -1,7 +1,7 @@
 ---
 title: Quantitative Forschung
 created: "2026-08-24T02:05:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
@@ -90,7 +90,7 @@ Bibliometrische Analyse ist eine weitere quantitative Familie: [[sriram-ethical-
 
 - **Stärken:** Präzision und statistische Power; Generalisierbarkeit auf definierte Populationen; kausale Schlussfolgerung (mit experimentellen Designs); effiziente Großstichproben-Abdeckung; kumulativ und über Studien hinweg vergleichbar.
 - **Grenzen:** erfasst, was messbar ist, und verpasst oft Prozess, Bedeutung und Kontext (siehe [[qualitative-research|qualitative Forschung]]); Selbstauskunfts-Bias; Instrumente können das falsche Konstrukt messen (siehe [[educational-measurement|Messprobleme]]); Korrelation ohne Kausalität; kann künstlich und langsam sein relativ zur KI-Veränderung.
-- **Pooling kann auf Review-Ebene scheitern.** Ein PRISMA-Review über 103 Studien zu GenAI in der Hochschulbildung führte keine Meta-Analyse durch, weil Designs, Vergleichsgruppen und Messungen zu heterogen waren, und berichtete stattdessen eine Übereinstimmung der Ergebnis-Typologie von κ = 0,781 ([[generative-ai-higher-education-systematic-review-2026|Hawi & Samaha (2026)]]).
+- **Pooling kann auf Review-Ebene scheitern.** Ein PRISMA-Review über 103 Studien zu GenAI in der Hochschulbildung führte keine Meta-Analyse durch, weil Designs, Vergleichsgruppen und Messungen zu heterogen waren, und berichtete stattdessen eine Übereinstimmung der Ergebnis-Typologie von κ = 0,781 ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi & Samaha (2026)]]).
 
 Quantitative und [[qualitative-research|qualitative]] Methoden sind Komplemente – quantitative Arbeit liefert Breite und kausale Kraft, qualitative Arbeit liefert Tiefe und Bedeutung. [[mixed-methods-research|Mixed-Methods-Designs]] kombinieren sie. Siehe [[research-methods-aied|Forschungsmethoden]] für den vollen Methodenvergleich und die Kontraste zwischen experimentellen, Erhebungs-, qualitativen und anderen Designs.
 

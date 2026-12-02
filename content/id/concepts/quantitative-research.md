@@ -6,7 +6,7 @@ assessment: [educational-measurement]
 research_method: [survey, experiment]
 confidence: high
 methods: [quantitative-research, research-methods-aied]
-updated: "2026-11-08T14:01:53-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 translation_of: "concepts/quantitative-research"
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -87,7 +87,7 @@ Analisis bibliometrik adalah keluarga kuantitatif lebih lanjut: [[sriram-ethical
 
 - **Kekuatan:** presisi dan kekuatan statistik; kemampuan generalisasi ke populasi yang didefinisikan; inferensi kausal (dengan desain eksperimental); cakupan sampel besar yang efisien; kumulatif dan sebanding antar studi.
 - **Keterbatasan:** menangkap apa yang terukur, sering melewatkan proses, makna, dan konteks (lihat [[qualitative-research|penelitian kualitatif]]); bias laporan diri; instrumen dapat mengukur konstruk yang salah (lihat [[educational-measurement|persoalan pengukuran]]); korelasi tanpa kausalitas; dapat bersifat artifisial dan lambat relatif terhadap perubahan AI.
-- **Penggabungan dapat gagal pada skala tinjauan.** Tinjauan PRISMA 103 studi tentang GenAI di pendidikan tinggi tidak menjalankan meta-analisis karena desain, pembanding, dan ukurannya terlalu heterogen, melaporkan kesepakatan tipologi hasil pada κ = 0.781 sebagai gantinya ([[generative-ai-higher-education-systematic-review-2026|Hawi & Samaha (2026)]]).
+- **Penggabungan dapat gagal pada skala tinjauan.** Tinjauan PRISMA 103 studi tentang GenAI di pendidikan tinggi tidak menjalankan meta-analisis karena desain, pembanding, dan ukurannya terlalu heterogen, melaporkan kesepakatan tipologi hasil pada κ = 0.781 sebagai gantinya ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi & Samaha (2026)]]).
 
 Metode kuantitatif dan [[qualitative-research|kualitatif]] saling melengkapi — kerja kuantitatif menyediakan keluasan dan kekuatan kausal, kerja kualitatif menyediakan kedalaman dan makna. [[mixed-methods-research|Desain metode campuran]] menggabungkan keduanya. Lihat [[research-methods-aied|metode penelitian dalam AIED]] untuk perbandingan metode lengkap dan kontras antara desain eksperimental, survei, kualitatif, dan lainnya.
 

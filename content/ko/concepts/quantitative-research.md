@@ -1,7 +1,7 @@
 ---
 title: 양적 연구
 created: "2026-08-24T02:05:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
@@ -88,7 +88,7 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 
 - **강점:** 정밀성과 통계적 검정력; 정의된 모집단으로의 일반화 가능성; 인과 추론(실험 설계의 경우); 효율적인 대규모 표본 포괄; 연구 간 누적적이고 비교 가능함.
 - **한계:** 측정 가능한 것만을 포착하여 과정, 의미, 맥락을 흔히 놓침([[qualitative-research|질적 연구]] 참조); 자기보고 편향; 검사 도구가 잘못된 구인을 측정할 수 있음([[educational-measurement|측정의 문제들]] 참조); 인과 없는 상관; AI 변화에 비해 인위적이고 느릴 수 있음.
-- **통합은 검토 규모에서 실패할 수 있습니다.** 고등교육 생성형 AI에 관한 103편 연구의 PRISMA 검토는 설계, 비교 대상, 측정치가 너무 이질적이라 메타분석을 수행하지 못했고, 대신 결과 유형론 일치도를 κ = 0.781로 보고했습니다([[generative-ai-higher-education-systematic-review-2026|Hawi & Samaha (2026)]]).
+- **통합은 검토 규모에서 실패할 수 있습니다.** 고등교육 생성형 AI에 관한 103편 연구의 PRISMA 검토는 설계, 비교 대상, 측정치가 너무 이질적이라 메타분석을 수행하지 못했고, 대신 결과 유형론 일치도를 κ = 0.781로 보고했습니다([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi & Samaha (2026)]]).
 
 양적 방법과 [[qualitative-research|질적]] 방법은 상호 보완적입니다. 양적 연구는 폭과 인과력을, 질적 연구는 깊이와 의미를 제공합니다. [[mixed-methods-research|혼합 방법 설계]]는 둘을 결합합니다. 전체 방법 비교와 실험, 설문, 질적 및 기타 설계 간의 대비는 [[research-methods-aied|AIED 연구 방법]]를 참조하십시오.
 

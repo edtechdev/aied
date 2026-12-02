@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-29T02:55:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
 source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -32,7 +32,7 @@ connected_podcasts: [clapping-for-the-car]
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-> **Keterbatasan dalam penelitian AIEd** — kelemahan dan kendala berulang yang memengaruhi seberapa besar keyakinan yang dapat kita berikan pada temuan AI dalam pendidikan, dan bagaimana pembaca semestinya menafsirkannya. Ini melintasi studi individual: keterbatasan metodologis (generalisabilitas, ukuran sampel, validitas, laporan diri), masalah kecepatan (AI dan temuan cepat usang sementara publikasi tertinggal), keterbatasan penelitian-praktik (reprodusibilitas, praktik FAIR, alat proprietari), dan penggunaan teori yang lemah. Batas metodologis terukur, bukan impresionistik: dalam tinjauan kritis 80 studi HCI tentang [[critical-thinking|berpikir kritis]] dengan AI, 42 (52%) tanpa kelompok kontrol dan sebagian besar sisanya mengandalkan laporan diri, sehingga temuan positif bidang ini bertumpu pada desain yang tak dapat memisahkan efek AI dari refleksi biasa ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Pengodean hasil pun tidak merata: tinjauan sistematis 103 studi pendidikan tinggi memilah korusnya ke tipologi hasil empat tingkat dan menempatkan 56% di satu pola bersyarat, tempat keyakinan dan motivasi naik tanpa kenaikan kompetensi yang bertahan ([[generative-ai-higher-education-systematic-review-2026|Hawi and Samaha, 2026]]). Mengenali batas ini penting untuk membaca literatur secara kritis dan merancang studi yang lebih kuat.
+> **Keterbatasan dalam penelitian AIEd** — kelemahan dan kendala berulang yang memengaruhi seberapa besar keyakinan yang dapat kita berikan pada temuan AI dalam pendidikan, dan bagaimana pembaca semestinya menafsirkannya. Ini melintasi studi individual: keterbatasan metodologis (generalisabilitas, ukuran sampel, validitas, laporan diri), masalah kecepatan (AI dan temuan cepat usang sementara publikasi tertinggal), keterbatasan penelitian-praktik (reprodusibilitas, praktik FAIR, alat proprietari), dan penggunaan teori yang lemah. Batas metodologis terukur, bukan impresionistik: dalam tinjauan kritis 80 studi HCI tentang [[critical-thinking|berpikir kritis]] dengan AI, 42 (52%) tanpa kelompok kontrol dan sebagian besar sisanya mengandalkan laporan diri, sehingga temuan positif bidang ini bertumpu pada desain yang tak dapat memisahkan efek AI dari refleksi biasa ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Pengodean hasil pun tidak merata: tinjauan sistematis 103 studi pendidikan tinggi memilah korusnya ke tipologi hasil empat tingkat dan menempatkan 56% di satu pola bersyarat, tempat keyakinan dan motivasi naik tanpa kenaikan kompetensi yang bertahan ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi and Samaha, 2026]]). Mengenali batas ini penting untuk membaca literatur secara kritis dan merancang studi yang lebih kuat.
 
 ## Pertanyaan yang Perlu Dipertimbangkan
 

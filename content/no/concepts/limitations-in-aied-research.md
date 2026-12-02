@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-29T02:55:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
 source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
@@ -32,7 +32,7 @@ connected_podcasts: [clapping-for-the-car]
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-> **Begrensninger i forskning på AI i utdanning** — de tilbakevendende svakhetene og begrensningene som påvirker hvor mye tillit vi kan feste til funn om AI i utdanning, og hvordan lesere bør tolke dem. De går på tvers av enkeltstudier: metodologiske begrensninger (generaliserbarhet, utvalgsstørrelse, validitet, selvrapport), hastighetsproblemet (AI og funn blir raskt utdaterte mens publiseringen henger etter), forskningspraktiske begrensninger (reproduserbarhet, FAIR-praksis, proprietære verktøy) og svak teoribruk. Metodologiske grenser er målbare snarere enn impresjonistiske: i en kritisk gjennomgang av 80 HCI-studier av [[critical-thinking|kritisk tenkning]] med AI kjørte 42 (52%) ingen kontrollgruppe, og de fleste av de resterende støttet seg på selvrapport, så feltets positive funn hviler på design som ikke kan skille AI sin effekt fra vanlig refleksjon ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Utfallskoding er ujevn på samme måte: en systematisk gjennomgang av 103 studier fra høyere utdanning sorterte korpuset sitt i en typologi på fire utfallsnivåer og plasserte 56% av det i ett enkelt betinget mønster, der selvtillit og motivasjon steg uten en tilsvarende gevinst i varig kompetanse ([[generative-ai-higher-education-systematic-review-2026|Hawi and Samaha, 2026]]).. Å gjenkjenne disse grensene er avgjørende for å lese litteraturen kritisk og for å designe sterkere studier.
+> **Begrensninger i forskning på AI i utdanning** — de tilbakevendende svakhetene og begrensningene som påvirker hvor mye tillit vi kan feste til funn om AI i utdanning, og hvordan lesere bør tolke dem. De går på tvers av enkeltstudier: metodologiske begrensninger (generaliserbarhet, utvalgsstørrelse, validitet, selvrapport), hastighetsproblemet (AI og funn blir raskt utdaterte mens publiseringen henger etter), forskningspraktiske begrensninger (reproduserbarhet, FAIR-praksis, proprietære verktøy) og svak teoribruk. Metodologiske grenser er målbare snarere enn impresjonistiske: i en kritisk gjennomgang av 80 HCI-studier av [[critical-thinking|kritisk tenkning]] med AI kjørte 42 (52%) ingen kontrollgruppe, og de fleste av de resterende støttet seg på selvrapport, så feltets positive funn hviler på design som ikke kan skille AI sin effekt fra vanlig refleksjon ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Utfallskoding er ujevn på samme måte: en systematisk gjennomgang av 103 studier fra høyere utdanning sorterte korpuset sitt i en typologi på fire utfallsnivåer og plasserte 56% av det i ett enkelt betinget mønster, der selvtillit og motivasjon steg uten en tilsvarende gevinst i varig kompetanse ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi and Samaha, 2026]]).. Å gjenkjenne disse grensene er avgjørende for å lese litteraturen kritisk og for å designe sterkere studier.
 
 ## Spørsmål å vurdere
 

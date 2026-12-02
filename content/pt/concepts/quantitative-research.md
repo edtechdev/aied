@@ -1,7 +1,7 @@
 ---
 title: Pesquisa quantitativa
 created: "2026-08-24T02:05:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
@@ -92,7 +92,7 @@ A análise bibliométrica é uma outra família quantitativa: [[sriram-ethical-a
 - **Pontos fortes:** precisão e poder estatístico; generalizabilidade para populações definidas; inferência causal (com desenhos experimentais); cobertura eficiente de grandes amostras; cumulativo e comparável entre estudos.
 - **Limitações:** captura o que é mensurável, frequentemente deixando passar processo, significado e contexto (ver [[qualitative-research|pesquisa qualitativa]]); viés de autorrelato; instrumentos podem medir o construto errado (ver [[educational-measurement|questões de mensuração]]); correlação sem causação; pode ser artificial e lento em relação à mudança da IA.
 
-- **A agregação pode falhar na escala da revisão.** Uma revisão PRISMA de 103 estudos sobre GenAI no ensino superior não realizou metanálise porque os desenhos, os comparadores e as medidas eram heterogêneos demais, relatando em vez disso a concordância de tipologia de desfechos em κ = 0,781 ([[generative-ai-higher-education-systematic-review-2026|Hawi & Samaha (2026)]]).
+- **A agregação pode falhar na escala da revisão.** Uma revisão PRISMA de 103 estudos sobre GenAI no ensino superior não realizou metanálise porque os desenhos, os comparadores e as medidas eram heterogêneos demais, relatando em vez disso a concordância de tipologia de desfechos em κ = 0,781 ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi & Samaha (2026)]]).
 
 Métodos quantitativos e [[qualitative-research|qualitativos]] são complementos — o trabalho quantitativo fornece amplitude e poder causal, o trabalho qualitativo fornece profundidade e significado. [[mixed-methods-research|Desenhos de métodos mistos]] os combinam. Ver [[research-methods-aied|métodos de pesquisa em AIED]] para a comparação completa de métodos e os contrastes entre desenhos experimentais, por levantamento, qualitativos e outros.
 

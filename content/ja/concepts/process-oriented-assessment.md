@@ -1,7 +1,7 @@
 ---
 title: プロセス志向の評価
 created: "2026-10-10T22:45:45-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -11,7 +11,7 @@ ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_of: concepts/process-oriented-assessment
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
-connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
+connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -89,7 +89,11 @@ Salameh（2026）のフェードと可視性のマトリクスは、同じ設計
 
 報告されている実践は、設計上の議論に遅れをとっています。[[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla and Mathew (2026)]]がコード化した5,091件の実践者の投稿では、検出と制裁が記録の43.2%に現れた一方、計画、モニタリング、内省がそろって現れたのはわずか2.2%でした。
 
+開示の陳述は、モデルが使われたことを記録するが、学生が何を理解したかを示すことはできない。[[yan-accountable-judgement-language-assessment-2026|Yan]] は、モデルがテキストを媒介するようになると流暢さはもはや学習の証拠にならないと論じ、代わりに評価が説明責任を負う判断を求めるべきだと提案する。すなわち学習者が、テキストの背後にある言語的、伝達的、文化的、倫理的な決定を説明し、証拠づけ、自ら引き受けることであり、注釈付きの下書き、リスクログ、口頭での正当化が付録ではなく証拠として数えられる。この主張は発見ではなく立場である——論文はデータを報告していない——が、検出と申告のどちらもこの問いを決着させられなかった理由を名指ししている。
+
 ## 設計と仕事量のコスト
+
+痕跡を採点することには、測定されたコストと測定された信頼性が伴います。ライティング中心の3つのコースにおける学生70人と記録された1,450件の相互作用を通じて、相互作用の質を測る[[rubrics|ルーブリック]]上での得点は作文の得点と r = .54 で相関し、1件のログの採点にはおよそ15分かかりました——おおよそ作文の採点と同じ規模であり、採点者間の一致は高いものでした。それらのログを相互作用プロファイルへと分類したプロンプト分類のタクソノミーは κ = 0.44 にとどまり、著者らはこれを探索には十分だが高ステークスの利用には弱すぎると述べています。プロセスの証拠はコースの規模では手頃です。しかし、それを読み取る道具は、まだ認定できるほど信頼できるものではありません([[sadowski-assessment-validity-governance-framework-2026|Sadowski & Oliveira, 2026]])。
 
 出典は、これが高くつくことを珍しく率直に述べています。Thapa and Lewisは、公平性の注意を直接述べます。内省的で対話的な課題は、包括的に設計され[[scaffolding|足場]]をかけられない限り、学問的な自己表現に自信のある生徒を優遇しえます。関係的で[[feedback|フィードバック集約的]]な作業は、大規模あるいは資源に制約のある環境における[[teacher-role|教育者]]の感情的・職業的労働を強めます——拡張性、標準化、測定可能な成績に関する制度的期待との矛盾です。Sharmaは、解釈的な言い方を加えます。記録された推論を要求することは、[[reflection|内省的な言説]]に堪能な[[learners|学習者]]学習者を優遇し、証拠としての判断は「機械的に検証可能なものではなく、関係的で状況づけられたものであり続けます」。
 

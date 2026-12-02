@@ -92,7 +92,7 @@ Uchanganuzi wa bibliometriki ni familia nyingine ya kiasi: [[sriram-ethical-ai-m
 - **Nguvu:** usahihi na nguvu ya hisabati; uwezo wa kujumuishwa kwa watu walioainishwa; uhojofu wa sababu (na miundo ya majaribio); ufikiaji wenye ufanisi wa sampuli kubwa; kuunganisha na kulinganisha katika masudio.
 - **Vikomo:** inakamata kile kinachoweza kupimwa, mara nyingi ikipoteza mchakato, maana, na muktadha (ona [[qualitative-research|utafiti wa kina]]); upendeleo wa kujitangaza; vyombo vinaweza kupima dhana isiyo sahihi (ona [[educational-measurement|masuala ya upimaji]]); uhusiano bila sababu; inaweza kuwa bandia na polepole kulingana na mabadiliko ya AI.
 
-- **Ujumlishaji unaweza kushindwa katika kiwango cha mapitio.** Mapitio ya PRISMA ya masomo 103 ya GenAI katika elimu ya juu hayakufanya meta-analysis kwa sababu miundo, vilinganishi na vipimo vilikuwa tofauti mno, na likaripoti makubaliano ya aina ya matokeo kwa κ = 0.781 badala yake ([[generative-ai-higher-education-systematic-review-2026|Hawi & Samaha (2026)]]).
+- **Ujumlishaji unaweza kushindwa katika kiwango cha mapitio.** Mapitio ya PRISMA ya masomo 103 ya GenAI katika elimu ya juu hayakufanya meta-analysis kwa sababu miundo, vilinganishi na vipimo vilikuwa tofauti mno, na likaripoti makubaliano ya aina ya matokeo kwa κ = 0.781 badala yake ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi & Samaha (2026)]]).
 
 Mbinu za kiasi na [[qualitative-research|kina]] ni zinazojumuisha — kazi ya kiasi hutoa upana na nguvu ya sababu, kazi ya kina hutoa kina na maana. [[mixed-methods-research|Miundo ya mbinu mchanganyiko]] inaunganisha. Ona [[research-methods-aied|mbinu za utafiti katika AIED]] kwa kulinganisha kamili kwa mbinu na tofauti kati ya majaribio, dodoso, kina, na miundo mingine.
 

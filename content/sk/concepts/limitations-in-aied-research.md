@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-29T02:55:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
 source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
@@ -32,7 +32,7 @@ connected_podcasts: [clapping-for-the-car]
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-> **Obmedzenia výskumu AIEd** — opakujúce sa slabiny a obmedzenia, ktoré ovplyvňujú, akú dôveru môžeme vkladať do zistení o AI vo vzdelávaní a ako ich čitatelia majú interpretovať. Prenikajú naprieč jednotlivými štúdiami: metodologické obmedzenia (zovšeobecniteľnosť, veľkosť vzorky, platnosť, samozapísanie), problém rýchlosti (AI a zistenia rýchlo zastarávajú, kým publikovanie zaostáva), obmedzenia výskum–prax (reprodukovateľnosť, praktiky FAIR, proprietárne nástroje) a slabé využitie teórie. Metodologické limity sú merateľné, nie dojmové: v kritickom prehľade 80 štúdií HCI o [[critical-thinking|kritickom myslení]] s AI 42 (52 %) nemalo kontrolnú skupinu a väčšina ostatných sa spoliehala na samozapísanie, takže pozitívne zistenia odboru stoja na dizajnoch, ktoré nedokážu oddeliť efekt AI od bežnej reflexie ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Kódovanie výsledkov je nerovnomerné rovnakým spôsobom: systematický prehľad 103 štúdií vysokého školstva roztriedil svoj korpus do štvorúrovňovej typológie výsledkov a 56 % z neho umiestnil do jedného podmieneného vzorca, kde dôvera a motivácia rástli bez zodpovedajúceho zisku v trvalej kompetencii ([[generative-ai-higher-education-systematic-review-2026|Hawi and Samaha, 2026]]). Rozpoznanie týchto limitov je nevyhnutné pre kritické čítanie literatúry a pre navrhovanie silnejších štúdií.
+> **Obmedzenia výskumu AIEd** — opakujúce sa slabiny a obmedzenia, ktoré ovplyvňujú, akú dôveru môžeme vkladať do zistení o AI vo vzdelávaní a ako ich čitatelia majú interpretovať. Prenikajú naprieč jednotlivými štúdiami: metodologické obmedzenia (zovšeobecniteľnosť, veľkosť vzorky, platnosť, samozapísanie), problém rýchlosti (AI a zistenia rýchlo zastarávajú, kým publikovanie zaostáva), obmedzenia výskum–prax (reprodukovateľnosť, praktiky FAIR, proprietárne nástroje) a slabé využitie teórie. Metodologické limity sú merateľné, nie dojmové: v kritickom prehľade 80 štúdií HCI o [[critical-thinking|kritickom myslení]] s AI 42 (52 %) nemalo kontrolnú skupinu a väčšina ostatných sa spoliehala na samozapísanie, takže pozitívne zistenia odboru stoja na dizajnoch, ktoré nedokážu oddeliť efekt AI od bežnej reflexie ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Kódovanie výsledkov je nerovnomerné rovnakým spôsobom: systematický prehľad 103 štúdií vysokého školstva roztriedil svoj korpus do štvorúrovňovej typológie výsledkov a 56 % z neho umiestnil do jedného podmieneného vzorca, kde dôvera a motivácia rástli bez zodpovedajúceho zisku v trvalej kompetencii ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi and Samaha, 2026]]). Rozpoznanie týchto limitov je nevyhnutné pre kritické čítanie literatúry a pre navrhovanie silnejších štúdií.
 
 ## Otázky na zamyslenie
 

@@ -1,7 +1,7 @@
 ---
 title: Grenzen der AIED-Forschung
 created: "2026-08-15T09:18:04-04:00"
-updated: "2026-11-29T02:55:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -36,7 +36,7 @@ connected_podcasts: [clapping-for-the-car]
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Grenzen der AIED-Forschung** — die wiederkehrenden Schwächen und Beschränkungen, die beeinflussen, wie viel Zuversicht wir in Befunde zu KI in der Bildung setzen können, und wie Lesende sie interpretieren sollten. Diese schneiden durch einzelne Studien: methodologische Grenzen (Generalisierbarkeit, Stichprobengröße, Validität, Selbstauskunft), das Geschwindigkeitsproblem (KI und Befunde veralten schnell, während Publikation nachhinkt), Forschung-Praxis-Grenzen (Reproduzierbarkeit, FAIR-Praktiken, proprietäre Werkzeuge) und schwacher Theorieeinsatz. Methodologische Grenzen sind messbar statt impressionistisch: In einem kritischen Review von 80 HCI-Studien zu [[critical-thinking|kritischem Denken]] mit KI liefen 42 (52%) ohne Kontrollgruppe, und die meisten der übrigen stützten sich auf Selbstauskunft, sodass die positiven Befunde des Felds auf Designs ruhen, die die Wirkung von KI nicht von gewöhnlicher Reflexion trennen können ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Ergebniskodierung ist auf dieselbe Weise ungleich: Ein systematischer Review von 103 Hochschulbildungsstudien sortierte sein Korpus in eine vierstufige Ergebnistypologie und platzierte 56% davon in einem einzigen bedingten Muster, in dem Zuversicht und Motivation stiegen ohne passenden Zuwachs an dauerhafter Kompetenz ([[generative-ai-higher-education-systematic-review-2026|Hawi and Samaha, 2026]]). Diese Grenzen zu erkennen ist wesentlich dafür, die Literatur kritisch zu lesen und stärkere Studien zu gestalten.
+> **Grenzen der AIED-Forschung** — die wiederkehrenden Schwächen und Beschränkungen, die beeinflussen, wie viel Zuversicht wir in Befunde zu KI in der Bildung setzen können, und wie Lesende sie interpretieren sollten. Diese schneiden durch einzelne Studien: methodologische Grenzen (Generalisierbarkeit, Stichprobengröße, Validität, Selbstauskunft), das Geschwindigkeitsproblem (KI und Befunde veralten schnell, während Publikation nachhinkt), Forschung-Praxis-Grenzen (Reproduzierbarkeit, FAIR-Praktiken, proprietäre Werkzeuge) und schwacher Theorieeinsatz. Methodologische Grenzen sind messbar statt impressionistisch: In einem kritischen Review von 80 HCI-Studien zu [[critical-thinking|kritischem Denken]] mit KI liefen 42 (52%) ohne Kontrollgruppe, und die meisten der übrigen stützten sich auf Selbstauskunft, sodass die positiven Befunde des Felds auf Designs ruhen, die die Wirkung von KI nicht von gewöhnlicher Reflexion trennen können ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Ergebniskodierung ist auf dieselbe Weise ungleich: Ein systematischer Review von 103 Hochschulbildungsstudien sortierte sein Korpus in eine vierstufige Ergebnistypologie und platzierte 56% davon in einem einzigen bedingten Muster, in dem Zuversicht und Motivation stiegen ohne passenden Zuwachs an dauerhafter Kompetenz ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi and Samaha, 2026]]). Diese Grenzen zu erkennen ist wesentlich dafür, die Literatur kritisch zu lesen und stärkere Studien zu gestalten.
 
 ## Fragen zum Nachdenken
 

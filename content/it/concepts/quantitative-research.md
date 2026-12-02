@@ -1,7 +1,7 @@
 ---
 title: Ricerca quantitativa
 created: "2026-10-14T22:02:00-04:00"
-updated: "2026-11-29T16:01:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
@@ -96,7 +96,7 @@ L'analisi bibliometrica è un'ulteriore famiglia quantitativa: [[sriram-ethical-
 
 - **Punti di forza:** precisione e potenza statistica; generalizzabilità a popolazioni definite; inferenza causale (con disegni sperimentali); copertura efficiente su campioni ampi; natura cumulativa e comparabilità tra studi.
 - **Limiti:** cattura ciò che è misurabile, perdendo spesso processo, significato e contesto (si veda [[qualitative-research|ricerca qualitativa]]); bias da auto-riferimento; gli strumenti possono misurare il costrutto sbagliato (si vedano i [[educational-measurement|problemi di misurazione]]); correlazione senza causalità; può risultare artificiale e lenta rispetto al cambiamento dell'IA.
-- **Il pooling può fallire alla scala della revisione.** Una revisione PRISMA di 103 studi sull'IA generativa nell'istruzione superiore non ha eseguito alcuna meta-analisi perché disegni, comparatori e misure erano troppo eterogenei, riportando invece un accordo sulla tipologia degli esiti pari a κ = 0,781 ([[generative-ai-higher-education-systematic-review-2026|Hawi e Samaha (2026)]]).
+- **Il pooling può fallire alla scala della revisione.** Una revisione PRISMA di 103 studi sull'IA generativa nell'istruzione superiore non ha eseguito alcuna meta-analisi perché disegni, comparatori e misure erano troppo eterogenei, riportando invece un accordo sulla tipologia degli esiti pari a κ = 0,781 ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi e Samaha (2026)]]).
 
 I metodi quantitativi e [[qualitative-research|qualitativi]] sono complementi — il lavoro quantitativo fornisce ampiezza e potenza causale, il lavoro qualitativo fornisce profondità e significato. I [[mixed-methods-research|disegni misti]] li combinano. Si veda [[research-methods-aied|metodi di ricerca nell'AIED]] per il confronto completo tra metodi e i contrasti tra disegni sperimentali, con indagine, qualitativi e altri.
 

@@ -1,64 +1,72 @@
 ---
 title: "The association between generative AI use and university students' critical thinking: a moderated mediation model of GenAI feedback literacy and reflective thinking"
 created: "2026-11-17T06:05:00-05:00"
-updated: "2026-11-17T06:05:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: article
-authors: ["Yan, Z.", "Fang, Z.", "Zou, W."]
-published: "2026"
-venue: "Frontiers in Psychology 17:1939286"
-source_url: https://doi.org/10.3389/fpsyg.2026.1939286
-foundations: [critical-thinking, ai-literacy]
-pedagogy: [student-ai-interaction, reflection]
-technology: [generative-ai]
-assessment: [feedback]
-methods: [quantitative-research]
-research_method: [survey, structural equation modeling]
-level: [higher ed]
-audience: [instructors, curriculum designers]
-page_kind: [evaluation]
+sources: ['raw/papers/10.3389_fpsyg.2026.1939286.md']
+confidence: high
 evidence_context: educational
-confidence: medium
-sources: ['raw/papers/yan-genai-use-critical-thinking-feedback-literacy-2026.md']
+published: "2026"
+page_kind: [evaluation]
+research_method: [survey, structural equation modeling]
+level: [higher ed, undergraduate]
+audience: [instructors, faculty developers, researchers]
+foundations: [critical-thinking, ai-education, cognitive-offloading, human-ai-collaboration, limitations-in-aied-research]
+pedagogy: [metacognition, self-regulated-learning]
+technology: [generative-ai, llm, prompt-engineering]
+assessment: [feedback-literacy, self-report-measures, feedback]
+methods: [quantitative-research]
 contributors: [editor]
 ai_assist:
-  - model: deepseek/deepseek-v4.1-flash-1017
+  - model: deepseek/deepseek-v4.1-flash
     role: drafting
+    date: "2026-09-30"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Yan, Fang and Zou (2026) surveyed 421 Chinese undergraduates and tested whether [[generative-ai|GenAI]] use helps or harms [[critical-thinking|critical thinking]] by asking what sits between the two. It is [[feedback|feedback]] literacy: use predicted feedback literacy (β = 0.438) and feedback literacy predicted critical thinking (β = 0.421), carrying 71.98% of the total effect, while the direct path from use to critical thinking went non-significant once the mediator entered. [[reflection|Reflective thinking]] moderated the structure — at high reflection the effect ran almost entirely through feedback literacy; at low reflection, use was associated with critical thinking directly.
+> **Synthesis:** Yan, Fang and Zou surveyed 421 Chinese undergraduates once during the 2024–2025 academic year and asked whether [[generative-ai|generative AI]] use and [[critical-thinking|critical thinking]] are linked through AI [[feedback-literacy|feedback literacy]], and whether reflective thinking changes that link. Use was associated with higher self-rated analytical skill, but the direct association was indistinguishable from zero once feedback literacy entered the model, and the indirect route carried 71.98 per cent of the total. The link was conditional in both directions: the direct route held only for less reflective students, and the [[feedback|feedback]] route was stronger for more reflective ones. Every variable came from one self-report questionnaire at one time, so no ordering is established.
 
 ## Key Findings
 
-- **Use is positively associated with self-reported critical thinking.** The direct coefficient before mediation was β = 0.257 (p < 0.001), which is the opposite sign to the "metacognitive laziness" prediction.
-- **Feedback literacy carries most of the effect.** The indirect path was β = 0.185, 95% CI [0.134, 0.254], with a variance-accounted-for of 71.98%, and the direct effect dropped to non-significance — near-complete mediation.
-- **Reflection changes the mechanism, not just the strength.** At high reflective thinking the association ran almost entirely through feedback literacy; at low reflective thinking use was directly associated with critical thinking.
-- **The conditional indirect effect is strongest at high reflection.** The moderated mediation index supports treating reflection as the condition under which AI use becomes a feedback-processing activity.
-- **All variables were measured at once, by self-report.** The authors are explicit that this describes associations consistent with the mechanism rather than a demonstrated causal order.
+- **Use was associated with self-rated critical thinking, but not on its own.** The total association was positive, and once feedback literacy entered the model the direct association could no longer be distinguished from zero.
+- **Most of the association travelled through feedback literacy.** Use was associated with greater feedback literacy, feedback literacy with stronger critical thinking, and the indirect route carried 71.98 per cent of the total association, which the authors read as near-complete mediation.
+- **Reflective thinking moderated both routes, in opposite directions.** It weakened the direct route from use to critical thinking and strengthened the route through feedback literacy.
+- **The direct route held only for less reflective students.** For students a standard deviation below the mean on reflective thinking the direct association was positive and distinguishable from zero; for students a standard deviation above it, the association was not.
+- **The feedback route was strongest for the most reflective students.** For students above the mean on reflective thinking the feedback-literacy route was clearly positive; for those below it, the route was weaker and no longer distinguishable from zero.
+- **The indirect route grew with reflective thinking.** Estimated at low, mean and high reflective thinking, it rose from about five hundredths through seven hundredths to roughly a tenth — a moderated mediation rather than one fixed indirect association.
+- **Correlations were positive throughout, and strongest with reflective thinking.** Critical thinking correlated most highly with reflective thinking, then with feedback literacy, then with use; use correlated most highly with feedback literacy. All correlations were positive and statistically distinguishable from zero.
+- **The model accounted for a substantial share of the outcome.** It explained about 40 per cent of the variance in critical thinking and about 19 per cent in feedback literacy; the strongest effects were use on feedback literacy and reflective thinking on critical thinking, while the direct effect of use on critical thinking was negligible.
 
-## What was tested
+## What the study measured, and how
 
-The model draws on the extended-mind framework, cognitive load theory and feedback-literacy theory, and it operationalises critical thinking as self-reported critical analytical skill rather than as a performance test. The sample is 421 undergraduates, 69.6% female, and the estimation is partial least squares structural equation modeling with 5,000 bootstrap resamples.
+- **Design.** A cross-sectional survey using convenience sampling and paper-and-pencil [[self-report-measures|questionnaires]], analyzed in SmartPLS 4.1.1.4 with PLS-SEM and 5,000 bias-corrected bootstrap resamples. Of the 421 retained respondents, 128 (30.4%) were male and 293 (69.6%) female; the year distribution was 116 first-year (27.6%), 101 second-year (24.0%), 164 third-year (39.0%) and 40 fourth-year (9.5%), drawn from a range of disciplines.
+- **Instruments.** GenAI use: the 17-item College Students' Generative AI Use Survey (Li et al., 2024), covering course learning, research activities, daily life, and further study and job seeking. Critical thinking: the eight-item Critical Analytical Skills sub-scale of Hou et al.'s (2022) Chinese Critical Thinking Scale, aggregated into three parcels. [[feedback-literacy|GenAI feedback literacy]]: the 39-item Generative AI Student Feedback Literacy Scale (GenAI-SFLS) of Cui et al. (2026), with cognitive, behavioral, affective and ethical dimensions. Reflective thinking: the Reflective Thinking Scale of Kember et al. (2000) in the Chinese-context revision of Fu and Hali (2025), spanning habitual action, understanding, reflection and critical reflection.
+- **Measurement quality.** The four-factor model was the best-fitting solution (χ²/df = 2.189; CFI = 0.731; TLI = 0.723; IFI = 0.732; RMSEA = 0.053); the authors attribute the sub-threshold incremental fit indices to model size (80 indicators, 39 from the GenAI-SFLS). Loadings ranged 0.755–0.929, Cronbach's α 0.761–0.894, CR 0.864–0.927, ρA 0.769–0.897 and AVE 0.632–0.761; HTMT ratios were 0.309, 0.514, 0.583, 0.315, 0.715 and 0.546, all below the 0.85 threshold. Harman's single-factor test put the first factor at 21.46% of variance, and adding an unmeasured method factor did not improve fit (CFI 0.699 vs. 0.731; TLI 0.688 vs. 0.723).
 
-The choice of mediator is the contribution. The literature has been arguing about whether AI use strengthens or weakens thinking, and this study reframes the question: what students do with the output determines which effect they get. A student who treats a response as feedback — reads it, judges it, decides what to accept — is practicing the skill the outcome measure asks about. A student who treats it as an answer is not, and the model's low-reflection class is where that shows up.
+## The dual-route reading, and its boundary
 
-## Why the moderation matters more than the average effect
+The authors frame the pattern as a **dual-route** interpretation: less reflective learners show a small, direct association between GenAI use and self-rated analytical skill that does not pass through systematic feedback engagement, while more reflective learners process AI outputs as material to be inspected, compared and revised, so their GenAI use is tied to feedback literacy instead. They advance this as a theoretically informed reading, not a demonstrated mechanism: the study collected no measure of shallow versus deep engagement and no behavioral trace of how students actually interacted with GenAI. The negative interaction on the direct path is a redistribution of the association, not evidence of harm.
 
-A headline correlation between AI use and critical thinking invites a policy answer: encourage use, or restrict it. The moderation says neither, because the same behavior has a different mechanism depending on the student. Low-reflection students get a direct association, which is the pattern that could be either a genuine scaffold or self-report contamination — students who use the tool a lot and think of themselves as analytical report both. High-reflection students get the mediated path, which is the pattern the theory wants: use produces feedback literacy, and feedback literacy produces thinking.
+The outcome is also narrower than "critical thinking" as a construct. It is students' perception of their own habitual analytical behavior on a self-report sub-scale, sharing a method with the predictors, so "predicts" throughout the paper means "is associated with higher self-rated analytical skill in a cross-sectional model," not better demonstrated reasoning.
 
-For teaching, that is an argument for making reflection an explicit, assessed part of any AI task. Not as a soft add-on but as the variable that decides which mechanism the task runs.
+The path estimates themselves, which belong here rather than in the findings list: the total effect of use on critical thinking was β = 0.257 (p < 0.001) and the direct effect with feedback literacy in the model was β = 0.072 (p = 0.227); use predicted feedback literacy at β = 0.438 and feedback literacy predicted critical thinking at β = 0.421 (both p < 0.001). The indirect effect was β = 0.185 with a 95% CI of [0.134, 0.254], a variance accounted for of 71.98%. The interaction terms were β = −0.125 (p = 0.002) for reflective thinking on the direct route and β = 0.069 (p = 0.047) on the feedback route, and the conditional indirect effects were 0.046 [−0.007, 0.100] at one standard deviation below the mean, 0.076 [0.030, 0.128] at the mean and 0.106 [0.047, 0.179] at one above. R² was 0.396 for critical thinking and 0.192 for feedback literacy, with f² of 0.238, 0.263, 0.032 and 0.004 for the four paths, Q²predict of 0.344 and 0.214, and SRMR of 0.073.
+
 
 ## What this means for practice
 
-- **Instructors:** require a reflection step on AI feedback — what the tool said, what the student accepted, what they rejected and why. The moderation says this is the difference between the two mechanisms.
-- **Assessment designers:** do not assess critical thinking with self-report if you can assess it with a task. This study's outcome is a self-rating, which inflates the direct path for confident users.
-- **Curriculum designers:** teach feedback literacy as the target skill, since it carries 71.98% of the association and is teachable in a way that "use AI well" is not.
-- **Instructors:** treat heavy use by low-reflection students as the group to watch, not the group to congratulate.
+- **Instructors and faculty developers.** Treat [[feedback-literacy|GenAI feedback literacy]] as the working surface, not access. In this model, use without feedback engagement carried a negligible direct effect (f² = 0.004), while feedback literacy carried the association. The authors suggest [[prompt-engineering|prompt engineering]] instruction, source-checking exercises and structured comparison of multiple AI outputs.
+- **Course designers.** Favor multi-stage assignments in which students draft, prompt for feedback, evaluate the response, revise and document their reasoning, rather than one-shot retrieval. The comprehension–evaluation–enaction structure of feedback literacy maps directly onto this loop.
+- **Instructors, on reflection.** Because the indirect path strengthened with reflective thinking (index of moderated mediation = 0.030), the authors recommend embedding [[reflection|learning journals]], structured debriefs, [[metacognition|metacognitive]] prompts and explicit "think-before-AI" protocols, particularly in early years when AI-use habits are forming.
+- **Policy.** The authors argue that usage-volume or access metrics are unlikely on this evidence to be sufficient for critical-thinking gains, and that institutions should measure feedback-literacy and reflection outcomes instead. They offer these as hypotheses for intervention research, not prescriptions.
 
 ## Limitations
 
-Cross-sectional, single country, all self-report, with critical thinking measured as self-rated skill rather than tested performance. That combination makes the near-complete mediation as consistent with a shared method factor as with the proposed mechanism. The sample is undergraduates in one institution cluster, and GenAI use was self-reported in frequency terms. Feedback literacy was measured with a scale developed for AI feedback specifically, which is new enough that its discriminant validity against general academic literacy is not settled.
+- **The cross-sectional design precludes causal inference.** All variables were measured concurrently, and the authors state that reverse or reciprocal orderings — for example, students with stronger analytical skills making heavier or more sophisticated GenAI use, or feedback literacy shaping use rather than the reverse — are equally compatible with the data. Longitudinal panel or randomized designs are needed.
+- **All measures were self-reported**, and the outcome in particular is self-reported critical analytical skills rather than demonstrated performance; performance-based or process-tracing measures (think-aloud protocols, interaction logs, expert ratings) would strengthen inference.
+- **The sample is Chinese and skewed female (69.6%)**, so cross-cultural and gender-balanced replications are needed, and the study did not measure processing depth directly.
+- **The outcome was a single analytical-skills sub-scale** of a Chinese instrument; broader operationalizations covering inference, evaluation, explanation and [[self-regulated-learning|self-regulation]], and comparisons across disciplines, remain untested. **The incremental fit indices of the item-level measurement model fell below conventional thresholds**, as the authors note is common with long instruments such as the 39-item GenAI-SFLS.
 
 ## Citation
 
-Yan, Z., Fang, Z., & Zou, W. (2026). [*The association between generative AI use and university students' critical thinking: a moderated mediation model of GenAI feedback literacy and reflective thinking*](https://doi.org/10.3389/fpsyg.2026.1939286). Frontiers in Psychology, 17, 1939286.
+Yan, Z., Fang, Z., & Zou, W. (2026). [The association between generative AI use and university students' critical thinking: a moderated mediation model of GenAI feedback literacy and reflective thinking](https://doi.org/10.3389/fpsyg.2026.1939286). *Frontiers in Psychology*, 17, 1939286.

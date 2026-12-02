@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-29T02:55:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
 source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
@@ -32,7 +32,7 @@ connected_podcasts: [clapping-for-the-car]
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-> **Omezení ve výzkumu AIEd** — opakující se slabiny a omezení, která ovlivňují, jakou důvěru můžeme vkládat do zjištění o AI ve vzdělávání a jak je mají čtenáři interpretovat. Prostupují jednotlivými studiemi: metodologická omezení (zobecnitelnost, velikost vzorku, validita, sebeposudek), problém rychlosti (AI a zjištění rychle stárnou, zatímco publikace zaostává), omezení výzkumné praxe (reprodukovatelnost, postupy FAIR, proprietární nástroje) a slabé využití teorie. Metodologická omezení jsou měřitelná, nikoli dojmová: v kritickém přehledu 80 studií HCI o [[critical-thinking|kritickém myšlení]] s AI nemělo 42 (52 %) žádnou kontrolní skupinu a většina ostatních se opírala o sebeposudek, takže pozitivní zjištění oboru stojí na designech, které nedokážou oddělit efekt AI od běžné reflexe ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Kódování výsledků je stejně nerovnoměrné: systematický přehled 103 studií vysokoškolského vzdělávání roztřídil svůj korpus do čtyřúrovňové typologie výsledků a 56 % z něj zařadil do jediného podmíněného vzorce, kde sebedůvěra a motivace rostly bez odpovídajícího zisku v trvalé kompetenci ([[generative-ai-higher-education-systematic-review-2026|Hawi and Samaha, 2026]]). Uznání těchto omezení je zásadní pro kritické čtení literatury i pro navrhování silnějších studií.
+> **Omezení ve výzkumu AIEd** — opakující se slabiny a omezení, která ovlivňují, jakou důvěru můžeme vkládat do zjištění o AI ve vzdělávání a jak je mají čtenáři interpretovat. Prostupují jednotlivými studiemi: metodologická omezení (zobecnitelnost, velikost vzorku, validita, sebeposudek), problém rychlosti (AI a zjištění rychle stárnou, zatímco publikace zaostává), omezení výzkumné praxe (reprodukovatelnost, postupy FAIR, proprietární nástroje) a slabé využití teorie. Metodologická omezení jsou měřitelná, nikoli dojmová: v kritickém přehledu 80 studií HCI o [[critical-thinking|kritickém myšlení]] s AI nemělo 42 (52 %) žádnou kontrolní skupinu a většina ostatních se opírala o sebeposudek, takže pozitivní zjištění oboru stojí na designech, které nedokážou oddělit efekt AI od běžné reflexe ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Kódování výsledků je stejně nerovnoměrné: systematický přehled 103 studií vysokoškolského vzdělávání roztřídil svůj korpus do čtyřúrovňové typologie výsledků a 56 % z něj zařadil do jediného podmíněného vzorce, kde sebedůvěra a motivace rostly bez odpovídajícího zisku v trvalé kompetenci ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi and Samaha, 2026]]). Uznání těchto omezení je zásadní pro kritické čtení literatury i pro navrhování silnějších studií.
 
 ## Otázky k zamyšlení
 

@@ -1,6 +1,7 @@
 ---
 title: Оценивание, ориентированное на процесс
 created: "2026-10-13T20:40:00-04:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -12,7 +13,7 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,7 +29,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
-connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
+connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
 
 ---
 
@@ -93,7 +94,11 @@ Francis, Rutherford и Smith превращают то же обязательс
 
 Сообщаемая практика отстаёт от аргумента о дизайне: среди 5 091 публикаций практиков, закодированных [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla и Mathew (2026)]], обнаружение и санкции фигурировали в 43,2% записей, тогда как планирование, мониторинг и рефлексия встречались вместе лишь в 2,2%.
 
+Заявления о раскрытии фиксируют, что модель использовалась, но не могут показать, что понял студент. [[yan-accountable-judgement-language-assessment-2026|Yan]] утверждает, что как только модель начинает опосредовать текст, беглость перестаёт свидетельствовать об обучении, и предлагает, чтобы оценивание вместо этого требовало подотчётного суждения: учащийся объясняет языковые, коммуникативные, культурные и этические решения, стоящие за текстом, подкрепляет их свидетельствами и берёт за них ответственность, а аннотированные черновики, журналы рисков и устное обоснование считаются свидетельствами, а не приложениями. Это утверждение — позиция, а не результат: работа не приводит данных, — но оно называет, почему ни обнаружение, ни декларирование так и не смогли решить вопрос.
+
 ## Цена дизайна и рабочей нагрузки
+
+Оценивание следа процесса имеет измеренную стоимость и измеренную надёжность. На выборке из 70 студентов и 1,450 зарегистрированных взаимодействий в трёх курсах с интенсивным письмом оценки качества взаимодействия по [[rubrics|рубрике]] качества взаимодействия коррелировали с оценками за эссе на уровне r = .54, а оценивание одного журнала занимало около 15 минут — примерно в масштабе проверки эссе, при высоком согласии между проверяющими. Таксономия классификации промптов, распределявшая эти журналы по профилям взаимодействия, достигла лишь κ = 0.44, что её авторы называют достаточным для исследования и слишком слабым для использования в решениях с высокими ставками. Свидетельства процесса недороги в масштабе курса; инструмент, который их читает, пока недостаточно надёжен, чтобы служить удостоверением ([[sadowski-assessment-validity-governance-framework-2026|Sadowski & Oliveira, 2026]]).
 
 Источники необычно откровенны в том, что это дорого. Thapa и Lewis прямо формулируют предостережение о справедливости: рефлексивные и диалогические задачи могут привилегировать студентов, более уверенных в академической самоартикуляции, если они не спроектированы инклюзивно и не поддержаны [[scaffolding|скаффолдингом]]. Реляционная, [[feedback|интенсивная по обратной связи]] работа усиливает эмоциональный и профессиональный труд [[teacher-role|преподавателей]] в больших или ресурсно ограниченных условиях — противоречие с институциональными ожиданиями масштабируемости, стандартизации и измеримой результативности. Sharma добавляет интерпретационную версию: требование документированного рассуждения привилегирует [[learners|учащиеся]], более беглых в [[reflection|рефлексивном дискурсе]], а суждение как свидетельство «остаётся реляционным и ситуативным, а не механически верифицируемым».
 

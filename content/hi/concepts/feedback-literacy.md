@@ -1,7 +1,7 @@
 ---
 title: "फीडबैक साक्षरता"
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-29T15:51:56-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, genai-use-critical-thinking-moderation-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -62,7 +62,7 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 
 - **AI फीडबैक के मूल्य के नियामक के रूप में फीडबैक साक्षरता:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] दिखाते हैं कि फीडबैक साक्षरता ChatGPT स्वीकृति और [[self-regulated-learning|स्व-नियंत्रित अधिगम]] के बीच के संबंध को नियंत्रित करती है: अधिक मजबूत साक्षरता वाले छात्र AI फीडबैक से अधिक SRL लाभ महसूस करते हैं, जबकि कमज़ोर साक्षरता वाले छात्रों में न्यूनतम या यहाँ तक कि नकारात्मक ([[cognitive-offloading|अति-निर्भरता]]) प्रभाव दिखते हैं। फीडबैक साक्षरता यह एक सीमा शर्त है कि छात्र AI फीडबैक का "अर्थ" निकाल पाते हैं या नहीं।
 
-- **GenAI उपयोग से महत्वपूर्ण सोच तक के मार्ग के रूप में फीडबैक साक्षरता:** 421 चीनी स्नातक छात्रों में, GenAI उपयोग का [[self-report-measures|स्व-रिपोर्ट की गई]] महत्वपूर्ण सोच से संबंध लगभग पूरी तरह से GenAI फीडबैक साक्षरता के माध्यम से चला (β=0.185, कुल प्रभाव का 71.98%), और यह मार्ग चिंतनशील सोच बढ़ने के साथ और भी मजबूत हुआ (नियंत्रित मध्यस्थता का सूचकांक = 0.030) ([[genai-use-critical-thinking-moderation-2026|Yan et al. (2026)]])।
+- **GenAI उपयोग से महत्वपूर्ण सोच तक के मार्ग के रूप में फीडबैक साक्षरता:** 421 चीनी स्नातक छात्रों में, GenAI उपयोग का [[self-report-measures|स्व-रिपोर्ट की गई]] महत्वपूर्ण सोच से संबंध लगभग पूरी तरह से GenAI फीडबैक साक्षरता के माध्यम से चला (β=0.185, कुल प्रभाव का 71.98%), और यह मार्ग चिंतनशील सोच बढ़ने के साथ और भी मजबूत हुआ (नियंत्रित मध्यस्थता का सूचकांक = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]])।
 
 - **साक्षरता और जुड़ाव का लूप दोनों दिशाओं में चलता है।** 399 चीनी स्नातक छात्रों के तीन-तरंग यादृच्छिक-अवरोधन पैनल में AI फीडबैक साक्षरता बाद के एजेंटिक जुड़ाव की भविष्यवाणी करती दिखी (β = 0.222) और उलटा मार्ग भी उतना ही मजबूत था (β = 0.263), तथा Wald परीक्षण उनके आकारों को अलग नहीं कर सका ([[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]])।
 

@@ -1,7 +1,7 @@
 ---
 title: Investigación cuantitativa
 created: "2026-09-28T19:11:02-04:00"
-updated: "2026-11-15T10:32:41-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
@@ -90,7 +90,7 @@ El análisis bibliométrico es otra familia cuantitativa: [[sriram-ethical-ai-me
 
 - **Fortalezas:** precisión y potencia estadística; generalizabilidad a poblaciones definidas; inferencia causal (con diseños experimentales); cobertura eficiente de muestras grandes; acumulativa y comparable entre estudios.
 - **Limitaciones:** captura lo que es medible y a menudo se pierde el proceso, el significado y el contexto (véase [[qualitative-research|investigación cualitativa]]); sesgo de autoinforme; los instrumentos pueden medir el constructo equivocado (véase [[educational-measurement|problemas de medición]]); correlación sin causalidad; puede ser artificial y lenta en relación con el ritmo de cambio de la IA.
-- **El agrupamiento puede fallar a escala de revisión.** Una revisión PRISMA de 103 estudios sobre IA generativa en la educación superior no realizó metaanálisis porque los diseños, los comparadores y las medidas eran demasiado heterogéneos, e informó en su lugar de una concordancia de tipología de resultados de κ = 0,781 ([[generative-ai-higher-education-systematic-review-2026|Hawi y Samaha (2026)]]).
+- **El agrupamiento puede fallar a escala de revisión.** Una revisión PRISMA de 103 estudios sobre IA generativa en la educación superior no realizó metaanálisis porque los diseños, los comparadores y las medidas eran demasiado heterogéneos, e informó en su lugar de una concordancia de tipología de resultados de κ = 0,781 ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi y Samaha (2026)]]).
 
 Los métodos cuantitativos y los [[qualitative-research|cualitativos]] son complementarios: el trabajo cuantitativo aporta amplitud y potencia causal, y el cualitativo, profundidad y significado. Los [[mixed-methods-research|diseños de métodos mixtos]] los combinan. Véase [[research-methods-aied|métodos de investigación]] para la comparación completa de métodos y los contrastes entre diseños experimentales, de encuesta, cualitativos y otros.
 

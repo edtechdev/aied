@@ -1,7 +1,7 @@
 ---
 title: "প্রক্রিয়া-কেন্দ্রিক মূল্যায়ন"
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-11-25T07:37:56-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -13,9 +13,9 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
-connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
+connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -84,7 +84,11 @@ Salameh-এর (2026) Fade–Visibility Matrix একই নকশা প্র�
 
 প্রতিবেদিত অনুশীলন নকশার যুক্তির চেয়ে পিছিয়ে আছে: [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla and Mathew (2026)]] দ্বারা কোড করা 5,091টি অনুশীলনকারীর পোস্ট জুড়ে শনাক্তকরণ ও শাস্তি 43.2% নথিতে দেখা গেছে, অথচ পরিকল্পনা, পর্যবেক্ষণ ও প্রতিফলন একসাথে দেখা গেছে মাত্র 2.2%-এ।
 
+প্রকাশ-বিবৃতি নথিভুক্ত করে যে একটি মডেল ব্যবহার করা হয়েছে; সেগুলো দেখাতে পারে না শিক্ষার্থী কী বুঝেছে। [[yan-accountable-judgement-language-assessment-2026|Yan]] যুক্তি দেন যে একবার একটি মডেল পাঠে মধ্যস্থতা করলে সাবলীলতা শেখার প্রমাণ দেওয়া বন্ধ করে দেয়, এবং প্রস্তাব করেন যে মূল্যায়ন বরং জবাবদিহিমূলক বিচক্ষণতা দাবি করুক: শিক্ষার্থী পাঠের পেছনের ভাষাগত, যোগাযোগগত, সাংস্কৃতিক ও নৈতিক সিদ্ধান্ত ব্যাখ্যা করে, তার প্রমাণ দেয় এবং তার মালিকানা নেয়, যেখানে টীকাযুক্ত খসড়া, ঝুঁকি লগ ও মৌখিক যুক্তিপ্রদান পরিশিষ্ট হিসেবে নয় বরং প্রমাণ হিসেবে গণ্য হয়। দাবিটি একটি অবস্থান, কোনো ফলাফল নয় — লেখাটি কোনো ডেটা প্রতিবেদন করে না — কিন্তু এটি নাম দেয় কেন শনাক্তকরণ ও ঘোষণা দুটোই প্রশ্নটি নিষ্পত্তি করতে ব্যর্থ হয়েছে।
+
 ## নকশা ও কাজের চাপের ব্যয়
+
+চিহ্নে নম্বর দেওয়ার একটি মাপা ব্যয় আছে এবং একটি মাপা নির্ভরযোগ্যতাও। তিনটি লেখন-নিবিড় কোর্সে 70 শিক্ষার্থী ও 1,450 নথিভুক্ত ইন্টারঅ্যাকশন জুড়ে, একটি ইন্টারঅ্যাকশন-গুণমান [[rubrics|রুব্রিক]]-এ ইন্টারঅ্যাকশন-গুণমানের স্কোর প্রবন্ধের স্কোরের সঙ্গে r = .54-এ সম্পর্কিত ছিল, এবং একটি লগে নম্বর দিতে প্রায় 15 মিনিট লাগত — মোটামুটি প্রবন্ধ-নম্বরকরণের মাপে, গ্রেডারদের মধ্যে উচ্চ সম্মতিসহ। যে প্রম্পট-শ্রেণিবিন্যাসের ট্যাক্সোনমি সেই লগগুলোকে ইন্টারঅ্যাকশন প্রোফাইলে সাজিয়েছিল, তা কেবল κ = 0.44-এ পৌঁছেছিল, যাকে এর লেখকেরা অন্বেষণের জন্য যথেষ্ট এবং উচ্চ-ঝুঁকির ব্যবহারের জন্য খুবই দুর্বল বলেন। প্রক্রিয়ার প্রমাণ কোর্সের মাপে সাশ্রয়ী; তা পড়ার যন্ত্রটি এখনো প্রত্যয়নের যোগ্য নির্ভরযোগ্য নয় ([[sadowski-assessment-validity-governance-framework-2026|Sadowski ও Oliveira, 2026]])।
 
 উৎসগুলো অস্বাভাবিকভাবে স্পষ্টভাবে বলেছে যে এটি ব্যয়বহুল। Thapa ও Lewis সরাসরি ন্যায্যতার সতর্কতা দিয়েছেন: প্রতিফলিত ও সংলাপমূলক কাজ এমন শিক্ষার্থীদের সুবিধা দিতে পারে যারা শৈক্ষিক আত্ম-প্রকাশে বেশি আত্মবিশ্বাসী, যদি না সেগুলো অন্তর্ভুক্তিমূলকভাবে নকশা ও [[scaffolding|সহায়তা]]প্রদান করা হয়। সম্পর্কমূলক, [[feedback|প্রতিক্রিয়া-নিবিড়]] কাজ বড় বা সম্পদ-সীমিত পরিবেশে [[teacher-role|শিক্ষক]]-দের মানসিক ও পেশাগত শ্রমও বাড়িয়ে তোলে — যা মাপযোগ্য কর্মক্ষমতা, মানককরণ ও স্কেলেবিলিটি সম্পর্কে প্রাতিষ্ঠানিক প্রত্যাশার সাথে বিরোধী। Sharma যুক্তি দেন ব্যাখ্যামূলক দিক থেকে: নথিভুক্ত যুক্তি দাবি করা এমন [[learners|শিক্ষার্থী]]-দের সুবিধা দেয় যারা [[reflection|প্রতিফলিত বক্তৃতা]]-তে বেশি সাবলীল, এবং প্রমাণ হিসেবে বিচক্ষণতা "যান্ত্রিকভাবে যাচাইযোগ্য নয়, বরং সম্পর্কমূলক ও পরিস্থিতিগত থেকে যায়।"
 

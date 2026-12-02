@@ -1,7 +1,7 @@
 ---
 title: 反馈素养
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, genai-use-critical-thinking-moderation-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -61,7 +61,7 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 ## 反馈素养如何出现在研究中
 
 - **反馈素养作为 AI 反馈价值的调节变量：** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza 等人（2026）]] 表明，反馈素养调节 ChatGPT 接受度与 [[self-regulated-learning|自我调节学习]] 之间的联系：素养较强的学生从 AI 反馈中感知到更大的 SRL 收益，而素养较弱的学生则显示出极小甚至负面（[[cognitive-offloading|过度依赖]]）的效果。反馈素养是学生能否「读懂」AI 反馈的边界条件。
-- **反馈素养作为从 GenAI 使用到批判性思维的路径：** 在 421 名中国本科生中，GenAI 使用与 [[self-report-measures|自陈]] 批判性思维的关联几乎完全经由 GenAI 反馈素养传递（β=0.185，占总效应的 71.98%），且该路径随反思性思维上升而增强（moderated mediation 指数 = 0.030）（[[genai-use-critical-thinking-moderation-2026|Yan 等人（2026）]]）。
+- **反馈素养作为从 GenAI 使用到批判性思维的路径：** 在 421 名中国本科生中，GenAI 使用与 [[self-report-measures|自陈]] 批判性思维的关联几乎完全经由 GenAI 反馈素养传递（β=0.185，占总效应的 71.98%），且该路径随反思性思维上升而增强（moderated mediation 指数 = 0.030）（[[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan 等人（2026）]]）。
 - **反馈素养预测从 AI 辅助写作中学习：** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins 等人（2026）]] 发现，在一项 AI 增强的写作任务中，反馈素养是作文成绩唯一显著的正向预测因子，而 [[liu-deris-ai-feedback-literacy-uptake|Liu 与 Deris（2025）]] 开发并验证了 AI 反馈素养（AIFL）量表，并显示它预测反馈的采纳。
 - **素养与投入的循环是双向的。** 一项针对 399 名中国本科生的三波随机截距面板研究发现，AI 反馈素养预测之后的能动性投入（β = 0.222），反向路径同样强（β = 0.263），Wald 检验无法区分两者的大小（[[ai-feedback-literacy-agentic-engagement-panel-2026|Xu（2026）]]）。
 

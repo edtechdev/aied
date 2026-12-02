@@ -11,9 +11,9 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
-connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
+connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-11-30T07:47:13-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-01T23:59:55-05:00"
-updated: "2026-12-01T23:59:55-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -84,6 +84,8 @@ Fade–Visibility Matrix ของ Salameh (2026) ตัดคำถามเช
 เกณฑ์การให้คะแนนเองก็สร้างใหม่โดยยึดเส้นทางการเรียนรู้ได้ [[rubrics-genai-process-based-assessment-2026|Oviedo and Díaz (2026)]] อ่านแบบจำลอง 3P ของ Biggs เป็นสามมิติการให้คะแนน — ความเป็นผู้กระทำและการกำกับดูแลอย่างวิพากษ์ การเสริมต่อเชิงบทสนทนา และอธิปไตยเชิงการรู้คิด — เส้นทางการเรียนรู้จึงถูกให้คะแนน แทนผลลัพธ์ที่หยุดนิ่ง
 
 การปฏิบัติที่รายงานล้าหลังข้อโต้แย้งเชิงการออกแบบ: ในบรรดาโพสต์ของผู้ปฏิบัติ 5,091 โพสต์ที่เข้ารหัสโดย[[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla and Mathew (2026)]] การตรวจจับและการลงโทษปรากฏใน 43.2% ของบันทึก ขณะที่การวางแผน การติดตาม และการสะท้อนคิดปรากฏร่วมกันเพียง 2.2%
+
+คำแถลงการเปิดเผยบันทึกว่าได้ใช้ตัวแบบ แต่ไม่อาจแสดงให้เห็นว่าผู้เรียนเข้าใจอะไร [[yan-accountable-judgement-language-assessment-2026|Yan]] โต้แย้งว่าเมื่อตัวแบบเป็นสื่อกลางของข้อความ ความลื่นไหลก็เลิกเป็นหลักฐานของการเรียนรู้ และเสนอให้การประเมินเรียกหาการตัดสินที่รับผิดชอบแทน: ผู้เรียนอธิบาย แสดงหลักฐาน และรับเป็นเจ้าของการตัดสินใจเชิงภาษา เชิงการสื่อสาร เชิงวัฒนธรรม และเชิงจริยธรรมที่อยู่เบื้องหลังข้อความ โดยมีฉบับร่างที่มีคำอธิบายประกอบ บันทึกความเสี่ยง และการให้เหตุผลด้วยวาจา นับเป็นหลักฐานไม่ใช่ภาคผนวก ข้ออ้างนี้เป็นจุดยืน ไม่ใช่ข้อค้นพบ — บทความไม่ได้รายงานข้อมูลใด — แต่มันระบุว่าทำไมการตรวจจับและการเปิดเผยจึงยังยุติคำถามนี้ไม่ได้
 
 ## ต้นทุนด้านการออกแบบและภาระงาน
 

@@ -1,7 +1,7 @@
 ---
 title: 量的研究
 created: "2026-10-10T22:45:39-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
@@ -87,7 +87,7 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 
 - **強み:** 精度と統計的検出力、定義された母集団への一般化可能性、因果推論（実験デザインの場合）、大規模サンプルの効率的な網羅、研究間で累積可能かつ比較可能であること。
 - **限界:** 測定可能なものしか捉えられず、プロセス、意味、文脈を見落とすことが多い（[[qualitative-research|質的研究]]を参照）、自己報告バイアス、測定器具が誤った構成概念を測定してしまう可能性がある（[[educational-measurement|測定の問題]]を参照）、相関があっても因果があるとは限らない、AIの変化の速さに比べると人為的で緩慢になりうる。
-- **プーリングはレビュー規模では失敗しうる。** 高等教育におけるGenAIを扱った103件の研究のPRISMAレビューは、デザイン、比較対象、測定指標があまりに異質であったためメタ分析を実施せず、代わりにアウトカム類型の一致度をκ = 0.781として報告した（[[generative-ai-higher-education-systematic-review-2026|Hawi & Samaha (2026)]]）。
+- **プーリングはレビュー規模では失敗しうる。** 高等教育におけるGenAIを扱った103件の研究のPRISMAレビューは、デザイン、比較対象、測定指標があまりに異質であったためメタ分析を実施せず、代わりにアウトカム類型の一致度をκ = 0.781として報告した（[[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi & Samaha (2026)]]）。
 
 量的方法と[[qualitative-research|質的]]方法は補完するものです。量的研究は幅と因果の力を、質的研究は深さと意味を提供します。[[mixed-methods-research|混合研究法のデザイン]]は両者を組み合わせます。方法の完全な比較と、実験、調査、質的その他のデザイン間の対照については[[research-methods-aied|AIED における研究方法]]を参照してください。
 

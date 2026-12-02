@@ -1,6 +1,6 @@
 ---
 title: Niceliksel Araştırma
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 created: "2026-10-14T21:36:00-04:00"
 type: concept
 assessment: [educational-measurement]
@@ -92,7 +92,7 @@ Bibliyometrik analiz bir başka niceliksel ailedir: [[sriram-ethical-ai-medical-
 
 - **Güçlü yönler:** kesinlik ve istatistiksel güç; tanımlı kitlelere genellenebilirlik; nedensel çıkarım (deneysel tasarımlarla); verimli büyük örneklem kapsaması; birikimsel ve çalışmalar arasında karşılaştırılabilir.
 - **Sınırlılıklar:** ölçülebilir olanı yakalar, sıklıkla süreci, anlamı ve bağlamı kaçırır (bkz. [[qualitative-research|Nitel araştırma]]); kendi bildirim yanlılığı; araçlar yanlış yapıyı ölçebilir (bkz. [[educational-measurement|ölçüm sorunları]]); nedensellik olmadan korelasyon; YZ değişimine göre yapay ve yavaş olabilir.
-- **Birleştirme, derleme ölçeğinde başarısız olabilir.** Yükseköğretimde GenAI üzerine 103 çalışmalık bir PRISMA derlemesi, tasarımlar, karşılaştırmalılar ve ölçütler çok heterojen olduğu için meta-analiz yürütmemiş; bunun yerine sonuç tipolojisi uyumunu κ = 0,781 olarak bildirmiştir ([[generative-ai-higher-education-systematic-review-2026|Hawi & Samaha (2026)]]).
+- **Birleştirme, derleme ölçeğinde başarısız olabilir.** Yükseköğretimde GenAI üzerine 103 çalışmalık bir PRISMA derlemesi, tasarımlar, karşılaştırmalılar ve ölçütler çok heterojen olduğu için meta-analiz yürütmemiş; bunun yerine sonuç tipolojisi uyumunu κ = 0,781 olarak bildirmiştir ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi & Samaha (2026)]]).
 
 Niceliksel ve [[qualitative-research|nitel]] yöntemler birbirini tamamlayıcıdır — niceliksel çalışma kapsam genişliği ve nedensel güç sağlar, nitel çalışma derinlik ve anlam sağlar. [[mixed-methods-research|Karma yöntemli tasarımlar]] bunları birleştirir. Deneysel, anket, nitel ve diğer tasarımlar arasındaki karşıtlıklarla birlikte tam yöntem karşılaştırması için [[research-methods-aied|AIED’de araştırma yöntemleri]] sayfasına bakın.
 

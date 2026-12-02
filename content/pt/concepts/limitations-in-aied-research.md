@@ -1,7 +1,7 @@
 ---
 title: Limitações na Pesquisa em AIEd
 created: "2026-08-15T09:18:04-04:00"
-updated: "2026-11-29T02:55:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -36,7 +36,7 @@ connected_podcasts: [clapping-for-the-car]
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-> **As limitações na pesquisa em AIEd** — as fraquezas e restrições recorrentes que afetam quanta confiança podemos depositar nos achados de IA na educação, e como os leitores deveriam interpretá-los. Elas atravessam estudos individuais: limitações metodológicas (generalizabilidade, tamanho de amostra, validade, autorrelato), o problema da velocidade (a IA e os achados envelhecem rapidamente enquanto a publicação fica atrás), limitações de pesquisa-prática (reprodutibilidade, práticas FAIR, ferramentas proprietárias) e uso fraco de teoria. Os limites metodológicos são mensuráveis, e não impressionistas: em uma revisão crítica de 80 estudos de HCI sobre [[critical-thinking|pensamento crítico]] com IA, 42 (52%) não rodaram nenhum grupo de controle e a maior parte do resto se apoiou em autorrelato, de modo que os achados positivos do campo repousam sobre designs que não conseguem separar o efeito da IA da reflexão ordinária ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). A codificação de resultados é desigual da mesma forma: uma revisão sistemática de 103 estudos de ensino superior ordenou seu corpus em uma tipologia de resultados de quatro níveis e colocou 56% dele em um único padrão condicional, onde confiança e motivação subiram sem um ganho correspondente em competência durável ([[generative-ai-higher-education-systematic-review-2026|Hawi and Samaha, 2026]]). Reconhecer esses limites é essencial para ler a literatura criticamente e para projetar estudos mais fortes.
+> **As limitações na pesquisa em AIEd** — as fraquezas e restrições recorrentes que afetam quanta confiança podemos depositar nos achados de IA na educação, e como os leitores deveriam interpretá-los. Elas atravessam estudos individuais: limitações metodológicas (generalizabilidade, tamanho de amostra, validade, autorrelato), o problema da velocidade (a IA e os achados envelhecem rapidamente enquanto a publicação fica atrás), limitações de pesquisa-prática (reprodutibilidade, práticas FAIR, ferramentas proprietárias) e uso fraco de teoria. Os limites metodológicos são mensuráveis, e não impressionistas: em uma revisão crítica de 80 estudos de HCI sobre [[critical-thinking|pensamento crítico]] com IA, 42 (52%) não rodaram nenhum grupo de controle e a maior parte do resto se apoiou em autorrelato, de modo que os achados positivos do campo repousam sobre designs que não conseguem separar o efeito da IA da reflexão ordinária ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). A codificação de resultados é desigual da mesma forma: uma revisão sistemática de 103 estudos de ensino superior ordenou seu corpus em uma tipologia de resultados de quatro níveis e colocou 56% dele em um único padrão condicional, onde confiança e motivação subiram sem um ganho correspondente em competência durável ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi and Samaha, 2026]]). Reconhecer esses limites é essencial para ler a literatura criticamente e para projetar estudos mais fortes.
 
 ## Questões a considerar
 

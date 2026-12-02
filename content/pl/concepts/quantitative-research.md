@@ -17,7 +17,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T00:23:42-05:00"
-updated: "2026-12-02T00:23:42-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -87,7 +87,7 @@ Analiza bibliometryczna to kolejna rodzina metod ilościowych: [[sriram-ethical-
 
 - **Mocne strony:** precyzja i moc statystyczna; uogólnialność na zdefiniowane populacje; wnioskowanie przyczynowe (przy planach eksperymentalnych); efektywne pokrycie dużych prób; kumulatywność i porównywalność między badaniami.
 - **Ograniczenia:** uchwytuje to, co mierzalne, często pomijając proces, znaczenie i kontekst (zobacz [[qualitative-research|badania jakościowe]]); obciążenie samoopisu; narzędzia mogą mierzyć niewłaściwy konstrukt (zobacz [[educational-measurement|kwestie pomiaru]]); korelacja bez przyczynowości; mogą być sztuczne i wolne wobec tempa zmian SI.
-- **Łączenie może zawieść w skali przeglądu.** Przegląd PRISMA obejmujący 103 badania nad generatywną SI w szkolnictwie wyższym nie przeprowadził metaanalizy, ponieważ plany, komparatory i miary były zbyt niejednorodne, i zamiast tego podał zgodność typologii wyników na poziomie κ = 0.781 ([[generative-ai-higher-education-systematic-review-2026|Hawi i Samaha (2026)]]).
+- **Łączenie może zawieść w skali przeglądu.** Przegląd PRISMA obejmujący 103 badania nad generatywną SI w szkolnictwie wyższym nie przeprowadził metaanalizy, ponieważ plany, komparatory i miary były zbyt niejednorodne, i zamiast tego podał zgodność typologii wyników na poziomie κ = 0.781 ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi i Samaha (2026)]]).
 
 Metody ilościowe i [[qualitative-research|jakościowe]] się uzupełniają — prace ilościowe dają szerokość i moc przyczynową, prace jakościowe dają głębię i znaczenie. [[mixed-methods-research|Plany metod mieszanych]] łączą je. Zobacz [[research-methods-aied|metody badań]], aby poznać pełne porównanie metod oraz kontrasty między planami eksperymentalnymi, ankietowymi, jakościowymi i innymi.
 

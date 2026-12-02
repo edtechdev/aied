@@ -1,7 +1,7 @@
 ---
 title: 过程导向评估
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -13,7 +13,7 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -33,7 +33,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
-connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
+connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -96,7 +96,11 @@ Salameh（2026）的 Fade-Visibility 矩阵把同一个设计问题与第二个�
 
 报告中的实践落后于设计论证：在 [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan、Ubilla 与 Mathew（2026）]]编码的 5,091 条实践者帖子中，检测与制裁出现在 43.2% 的记录里，而规划、监控与反思同时出现仅占 2.2%。
 
+披露声明记录了一个模型被使用过，却无法显示学生理解了什么。[[yan-accountable-judgement-language-assessment-2026|Yan]] 论证，一旦模型中介了文本，流畅就不再能证明学习；他提议评估转而要求可问责的判断：学习者要解释、举证并承担文本背后的语言、交际、文化与伦理决定，带批注的草稿、风险日志与口头论证都算作证据，而不是附录。这一主张是一种立场，而非一项发现——该文没有报告任何数据——但它点明了为何检测与声明都未能解决这个问题。
+
 ## 设计与工作量成本
+
+为痕迹评分有实测的成本，也有实测的信度。在三门写作密集型课程的 70 名学生与 1,450 条记录的交互中，互动质量[[rubrics|量规]]上的得分与作文分数的相关系数为 r = .54，而给一份日志评分约需 15 分钟——大致相当于作文批改的规模，评分者之间的一致性很高。把这些日志归入互动画像的提示分类法只达到 κ = 0.44，作者称其足以用于探索，但对高利害用途而言过于薄弱。过程证据在课程规模上是负担得起的；读取它的工具尚未可靠到可以认证（[[sadowski-assessment-validity-governance-framework-2026|Sadowski 与 Oliveira，2026]]）。
 
 各来源异常坦率地指出这是昂贵的。Thapa 与 Lewis 直接陈述了公平性告诫：反思性与对话性任务可能偏袒对学术性自我表达更有信心的学生，除非它们被包容性地设计并加以 [[scaffolding|脚手架支持]]。关系性的、[[feedback|反馈密集]]的工作在大型或资源受限的情境中加剧了 [[teacher-role|教育者]]的情感与专业劳动——与机构对可扩展性、标准化与可测量表现的期望相矛盾。Sharma 补充了诠释版本：要求有文档记录的推理偏袒更精通[[reflection|反思性话语]]的 [[learners|学习者]]，而作为证据的判断"仍是关系性与情境性的，而非机械可验证的"。
 

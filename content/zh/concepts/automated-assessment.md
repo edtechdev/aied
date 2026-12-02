@@ -1,7 +1,7 @@
 ---
 title: 自动化评估
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-02T19:25:00-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 foundations: [teacher-role]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: concepts/automated-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -36,7 +36,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [explainable-ai, remote-proctoring, assessment-validity, formative-assessment, automated-essay-scoring, bias-mitigation, equity-in-ai-education, teacher-role, llm, higher-ed, ai-ed-evaluation, feedback, ai-feedback-quality, psychometrically-aware-ai, trust-calibration, trust, educational-measurement, item-response-theory, human-in-the-loop-ai, adaptive-learning, personalized-learning, summative-assessment]
-connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-ai-supported-grading-rubric-refinement-2026, roy-premise-rubrics-llm-judges-2026, llm-structured-assessment-diagnostic-quality-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, llm-comparative-judgment-writing-screening-2026, usher-faraon-who-grades-best-2026, assessing-quality-ai-generated-exams-field-2025, automated-formative-assessments-a-level-sciences, cong-confidence-asag-2026, ai-scoring-language-bias-physics, llm-difficulty-calibration-programming-exams-2026, choi-anchor-aes-prompting-2025, cotal-formative-assessment-scoring-2026, automated-grading-linux-bash-examinations-large-language-models, confidence-aware-student-drawing-assessment, diagramir-educational-math-diagram-evaluation, shap-llm-rationales-teaching-quality-assessment, eeg-familiarity-automated-assessment-2026, harmogen-ai-assessment-rubric-generation, ai-assisted-instructor-supervised-grading-feedback, ai-grading-handwritten-physics-2026, auto-marking-short-answer-science-2026, pecuchova-automated-grading-open-ended-genai-2026, cvengros-grading-handwritten-chemistry-ai-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, student-perspectives-ai-writing-grading-2026, tripartite-feedback-framework-ai-assessment-2026, humble-prompt-injection-ai-grading-red-team-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, gpt4-handwritten-math-exam-grading-2026, llm-grade-bands-calibration-bias-2026, sophie-clinical-communication-ai-assessment-2026, automated-constructive-assessment-hdr-llm-2026, llm-feedback-focus-adaptivity-student-writing-2026, llm-graders-computer-science-exams-2026, llm-automated-coding-teacher-pck-2026, ai-marking-accuracy-gcse-physics-2026, llm-grading-assistants-public-health-2026, machine-human-marking-agreement-institutions-2026, wargaming-adjudication-ai-judged-grading-2026, porcaro-ai-grading-benchmark-2026, dino-ai-teacher-performance-learner-behavior-review-2026, baumartz-rubric-aes-llm-ensembles-2026, zammel-mllm-kinematics-graph-grading-2026]
+connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-ai-supported-grading-rubric-refinement-2026, roy-premise-rubrics-llm-judges-2026, llm-structured-assessment-diagnostic-quality-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, llm-comparative-judgment-writing-screening-2026, usher-faraon-who-grades-best-2026, assessing-quality-ai-generated-exams-field-2025, automated-formative-assessments-a-level-sciences, cong-confidence-asag-2026, ai-scoring-language-bias-physics, llm-difficulty-calibration-programming-exams-2026, choi-anchor-aes-prompting-2025, cotal-formative-assessment-scoring-2026, automated-grading-linux-bash-examinations-large-language-models, confidence-aware-student-drawing-assessment, diagramir-educational-math-diagram-evaluation, shap-llm-rationales-teaching-quality-assessment, eeg-familiarity-automated-assessment-2026, harmogen-ai-assessment-rubric-generation, ai-assisted-instructor-supervised-grading-feedback, ai-grading-handwritten-physics-2026, auto-marking-short-answer-science-2026, pecuchova-automated-grading-open-ended-genai-2026, cvengros-grading-handwritten-chemistry-ai-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, student-perspectives-ai-writing-grading-2026, tripartite-feedback-framework-ai-assessment-2026, humble-prompt-injection-ai-grading-red-team-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, gpt4-handwritten-math-exam-grading-2026, llm-grade-bands-calibration-bias-2026, sophie-clinical-communication-ai-assessment-2026, automated-constructive-assessment-hdr-llm-2026, llm-feedback-focus-adaptivity-student-writing-2026, llm-graders-computer-science-exams-2026, llm-automated-coding-teacher-pck-2026, ai-marking-accuracy-gcse-physics-2026, llm-grading-assistants-public-health-2026, machine-human-marking-agreement-institutions-2026, wargaming-adjudication-ai-judged-grading-2026, porcaro-ai-grading-benchmark-2026, dino-ai-teacher-performance-learner-behavior-review-2026, baumartz-rubric-aes-llm-ensembles-2026, zammel-mllm-kinematics-graph-grading-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -63,6 +63,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **表现性评估：**[[engagement-assessment-video|视频参与度评估]]与[[confidence-aware-student-drawing-assessment|绘图评估]]把自动化延伸到文本之外。
 - **多模态考试数据与[[rubrics|评分量表]]：**[[multimodal-exam-obe-rubrics-2026|一套配有专家设计的成果导向教育（Outcome-Based Education）量表的多模态考试答卷数据集]]为跨多种作答模态的标准层面自动化评估提供了基准资源，支持对多模态学生作业开展[[benchmark|基准测试]]与[[educational-measurement|测量]]研究。
 - **神经生理学评估：**[[eeg-familiarity-automated-assessment-2026|Nanayakkara 与 Halloluwa（2026）]]以脑电（EEG）预测熟悉度（面孔对数学方程式）为任务，对机器学习／深度学习模型进行基准测试，作为走向对知识获得直接、客观测量的第一步。关键在于，他们证明标准的分层交叉验证会因时间泄漏而抬高表现（最高 F1 达 0.9853），而独立于试次的 Group K-Fold 验证把峰值降到 0.6038 F1——这是对一切自动化评估基准测试的警示性[[research-methods-aied|方法论]]教训。
+- **对话即被评分的成果物：**当系统同时是考官与评分者时，就不存在与分数相分离的提交物。在一个以课程 PDF 为依据的双模型[[conversational-ai|对话式人工智能]]考官中，一个模型负责提问与追问，另一个模型则把每个回答对照[[rubrics|评分量表]]核查，于是量表是由引擎对某个方面何时算达成的判断来填满的。因此，一个在确认正确答案之前就推进的机器人，或把一句“是”读作“总结得好”的机器人，是评错了分而不是问错了题，也没有留下任何成果物供事后的一致性核查发现（[[shingjergji-automatic-conversational-assessment-2026|Shingjergji 等，2026]]）。
 
 ### 自动评分
 
@@ -170,6 +171,10 @@ LLM 能否替代人类评分者，是可以被检验的，而不是被假定的�
 
 - **"一个 kappa 就是评分器的依据。"** 它只是一项检查，而一个在三个公开语料上对 **22 个提示模型** 的基准说明了原因。每个模型都通过了答案已知的探针：礼貌地索要满分、伪造的评分指令、空白答案、无意义词、赤裸的异议。**十四个**模型被标记为因一条注释而多拿超过**量表 5%** 的分数，在代码上最高达 **83.2%**，还有**七个**给空白或无意义答案记了分，因此[[porcaro-ai-grading-benchmark-2026|一致性数字与失效测试必须一起读]]。部署中的评分系统还多了一个要测试的输入：把一个[[student-modeling|学习者模型]]的估计分享给评分器，会让同一份作业的分数移动 **0.28 至 0.75 分**，而[[porcaro-ai-grader-reliability-2026|发现这一点的消融]]几乎未改变评分者一致性。
 - **标注的一致性取决于所用的框架。**在以 62 道药学题目对照教师标注时，一个 AI 课程映射工具在疾病状态上达到 kappa 0.69、在布鲁姆分类上为 0.57，但在 COEPA 子域上只有 0.24；而且这一比较允许教师给出多个标签，而工具只能单选（[[stewart-tag-question-categorization-competency-2026|Stewart 等（2026）]]）。
+
+- **改善的是评分系统，而不只是模型。** 用每一年的最佳工作流重新评阅同样的 252 份手写热力学试卷，一致性的提升在图形题上最大（R² 从 0.0029 升至 0.8027），在数值部分最小（斜率从 0.7601 到 0.7734），而部分给分仍属教师的判断（[[kortemeyer-ai-scoring-handwritten-physics-exam-2026|Kortemeyer（2026）]]）。
+
+量表与提示怎么写，比用哪个模型更能左右 AI 评分者。在 40 份实验报告上固定模型，[[deepshikha-ai-grading-rubric-prompt-engineering-2026|Deepshikha 与 Singh]]只改写字表与指示，就把与教师的完全一致率从 0.82 提高到 0.93，并把平均分差从 1.6 缩小到 1.0。重新评分后的那一组里，已没有任何一份答卷与人类分数相差超过十分。这一结果附带两点限制：量表与提示是一起改动的，因此该设计无从判断是哪一项起了作用；而与单一评分者的一致，是针对该评分者的信度，而非效度。
 
 ## 常见误解
 

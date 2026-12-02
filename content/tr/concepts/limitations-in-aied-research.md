@@ -1,7 +1,7 @@
 ---
 title: "AIEd Araştırmalarındaki Sınırlılıklar"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T02:55:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -32,7 +32,7 @@ connected_articles: [thoeni-ai-chatbots-higher-education-expectations-evidence-2
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **AIEd araştırmalarındaki sınırlılıklar** — eğitimde YZ bulgularına ne kadar güven duyulabileceğini ve okuyucuların bunları nasıl yorumlaması gerektiğini etkileyen yinelenen zayıflıklar ve kısıtlardır. Bunlar bireysel çalışmaları keser: yöntemsel sınırlılıklar (genelleştirilebilirlik, örneklem büyüklüğü, geçerlilik, öz bildirim), hız sorunu (YZ ve bulgular hızla tarihlenirken yayın geriden gelir), araştırma–uygulama sınırlılıkları (yeniden üretilebilirlik, FAIR uygulamaları, tescilli araçlar) ve zayıf teori kullanımı. Yöntemsel sınırlar öznel izlenimden çok ölçülebilirdir: YZ ile [[critical-thinking|kritik düşünme]] üzerine 80 HCI çalışmasının kritik bir incelemesinde 42’si (%52) hiç denetim grubu çalıştırmamış ve geri kalanların çoğu öz bildirime dayanmıştır; dolayısıyla alanın olumlu bulguları, YZ’nin etkisini sıradan düşünmeden ayıramayan tasarımlara dayanmaktadır ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]) Sonuç kodlaması aynı biçimde düzensizdir: 103 yükseköğretim çalışmasının sistematik derlemesi derlemini dört düzeyli bir sonuç tipolojisine ayırmış ve bunun %56’sını tek bir koşullu örüntüye yerleştirmiştir; burada güven ve motivasyon, kalıcı yeterlilikte karşılık gelen bir kazanım olmadan yükselmiştir ([[generative-ai-higher-education-systematic-review-2026|Hawi and Samaha, 2026]]).. Bu sınırları tanımak, edebiyatı eleştirel okumak ve daha güçlü çalışmalar tasarlamak için esastır.
+> **AIEd araştırmalarındaki sınırlılıklar** — eğitimde YZ bulgularına ne kadar güven duyulabileceğini ve okuyucuların bunları nasıl yorumlaması gerektiğini etkileyen yinelenen zayıflıklar ve kısıtlardır. Bunlar bireysel çalışmaları keser: yöntemsel sınırlılıklar (genelleştirilebilirlik, örneklem büyüklüğü, geçerlilik, öz bildirim), hız sorunu (YZ ve bulgular hızla tarihlenirken yayın geriden gelir), araştırma–uygulama sınırlılıkları (yeniden üretilebilirlik, FAIR uygulamaları, tescilli araçlar) ve zayıf teori kullanımı. Yöntemsel sınırlar öznel izlenimden çok ölçülebilirdir: YZ ile [[critical-thinking|kritik düşünme]] üzerine 80 HCI çalışmasının kritik bir incelemesinde 42’si (%52) hiç denetim grubu çalıştırmamış ve geri kalanların çoğu öz bildirime dayanmıştır; dolayısıyla alanın olumlu bulguları, YZ’nin etkisini sıradan düşünmeden ayıramayan tasarımlara dayanmaktadır ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]) Sonuç kodlaması aynı biçimde düzensizdir: 103 yükseköğretim çalışmasının sistematik derlemesi derlemini dört düzeyli bir sonuç tipolojisine ayırmış ve bunun %56’sını tek bir koşullu örüntüye yerleştirmiştir; burada güven ve motivasyon, kalıcı yeterlilikte karşılık gelen bir kazanım olmadan yükselmiştir ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi and Samaha, 2026]]).. Bu sınırları tanımak, edebiyatı eleştirel okumak ve daha güçlü çalışmalar tasarlamak için esastır.
 
 ## Dikkate Alınması Gereken Sorular
 

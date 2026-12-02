@@ -1,7 +1,7 @@
 ---
 title: "Đánh giá định hướng quá trình (Process-Oriented Assessment)"
 created: "2026-11-30T10:10:11-05:00"
-updated: "2026-11-30T10:10:11-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -13,7 +13,7 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 translation_of: "concepts/process-oriented-assessment"
-source_updated: "2026-11-30T07:47:13-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
-connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
+connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -84,6 +84,8 @@ Cấu trúc này cũng phân biệt được với câu hỏi về cách chấm 
 Bản thân các tiêu chí trong bảng tiêu chí cũng có thể được xây lại quanh quỹ đạo. [[rubrics-genai-process-based-assessment-2026|Oviedo và Díaz (2026)]] đọc mô hình 3P của Biggs như ba chiều chấm điểm — quyền chủ động và giám sát có phê phán, giàn giáo đối thoại, và chủ quyền nhận thức — để quỹ đạo được chấm thay vì kết quả tĩnh.
 
 Thực tiễn được báo cáo đi sau lập luận thiết kế: trên 5,091 bài đăng của người hành nghề được [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla và Mathew (2026)]] mã hóa, phát hiện và chế tài xuất hiện trong 43.2% số bản ghi trong khi lập kế hoạch, giám sát và phản tư cùng xuất hiện chỉ trong 2.2%.
+
+Tuyên bố công bố ghi lại rằng một mô hình đã được dùng; chúng không thể cho thấy sinh viên đã hiểu gì. [[yan-accountable-judgement-language-assessment-2026|Yan]] lập luận rằng khi một mô hình trung gian hóa văn bản, độ trôi chảy không còn là bằng chứng của việc học, và đề xuất rằng đánh giá thay vào đó hãy đòi hỏi phán đoán có trách nhiệm: người học giải thích, đưa ra bằng chứng và nhận trách nhiệm về những quyết định ngôn ngữ, giao tiếp, văn hóa và đạo đức đằng sau văn bản, với bản thảo có chú giải, nhật ký rủi ro và biện minh bằng lời được tính là bằng chứng chứ không phải phụ lục. Tuyên bố này là một lập trường, không phải một phát hiện — bài viết không báo cáo dữ liệu nào — nhưng nó chỉ ra vì sao cả phát hiện lẫn công bố đều chưa giải quyết được câu hỏi.
 
 ## Chi phí thiết kế và khối lượng công việc
 

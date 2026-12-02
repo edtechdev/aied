@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-29T02:55:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
 source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
@@ -32,7 +32,7 @@ connected_podcasts: [clapping-for-the-car]
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-> **Begrænsninger i AIEd-forskning** — de tilbagevendende svagheder og begrænsninger, der påvirker, hvor meget tillid vi kan have til fund om AI i uddannelse, og hvordan læsere bør fortolke dem. De skærer på tværs af enkeltstudier: metodologiske begrænsninger (generaliserbarhed, stikprøvestørrelse, validitet, selvrapportering), hastighedsproblemet (AI og fund bliver hurtigt forældede, mens publiceringen halter efter), forskning–praksis-begrænsninger (reproducerbarhed, FAIR-praksis, proprietære værktøjer) og svag teoribrug. Metodologiske grænser er målbare snarere end impressionistiske: i et kritisk review af 80 HCI-studier af [[critical-thinking|kritisk tænkning]] med AI kørte 42 (52 %) uden kontrolgruppe, og de fleste af de øvrige støttede sig til selvrapportering, så feltets positive fund hviler på designs, der ikke kan adskille AI's effekt fra almindelig refleksion ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Udfaldskodning er ujævn på samme måde: et systematisk review af 103 videregående studier sorterede sit korpus i en fire-niveau-udfaldstypologi og placerede 56 % af det i ét betinget mønster, hvor selvtillid og motivation steg uden en tilsvarende gevinst i varig kompetence ([[generative-ai-higher-education-systematic-review-2026|Hawi and Samaha, 2026]]). At anerkende disse grænser er afgørende for at læse litteraturen kritisk og for at designe stærkere studier.
+> **Begrænsninger i AIEd-forskning** — de tilbagevendende svagheder og begrænsninger, der påvirker, hvor meget tillid vi kan have til fund om AI i uddannelse, og hvordan læsere bør fortolke dem. De skærer på tværs af enkeltstudier: metodologiske begrænsninger (generaliserbarhed, stikprøvestørrelse, validitet, selvrapportering), hastighedsproblemet (AI og fund bliver hurtigt forældede, mens publiceringen halter efter), forskning–praksis-begrænsninger (reproducerbarhed, FAIR-praksis, proprietære værktøjer) og svag teoribrug. Metodologiske grænser er målbare snarere end impressionistiske: i et kritisk review af 80 HCI-studier af [[critical-thinking|kritisk tænkning]] med AI kørte 42 (52 %) uden kontrolgruppe, og de fleste af de øvrige støttede sig til selvrapportering, så feltets positive fund hviler på designs, der ikke kan adskille AI's effekt fra almindelig refleksion ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Udfaldskodning er ujævn på samme måde: et systematisk review af 103 videregående studier sorterede sit korpus i en fire-niveau-udfaldstypologi og placerede 56 % af det i ét betinget mønster, hvor selvtillid og motivation steg uden en tilsvarende gevinst i varig kompetence ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi and Samaha, 2026]]). At anerkende disse grænser er afgørende for at læse litteraturen kritisk og for at designe stærkere studier.
 
 ## Spørgsmål at overveje
 

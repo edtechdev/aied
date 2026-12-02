@@ -10,7 +10,7 @@ discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
 source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T13:45:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, genai-use-critical-thinking-moderation-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -62,7 +62,7 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 
 - **אוריינות משוב כמתן את ערך משוב AI:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza ושות' (2026)]] מראים שאוריינות משוב מתווכת את הקישור בין קבלת ChatGPT ל[[self-regulated-learning|למידה עצמית מוסדרת]]: סטודנטים עם אוריינות חזקה יותר תופסים יתרון SRL גדול יותר ממשוב AI, בעוד סטודנטים בעלי אוריינות חלשה יותר מראים אפקטים מינימליים או אפילו שליליים ([[cognitive-offloading|הסתמכות מופרזת]]). אוריינות משוב היא תנאי-גבול לשאלה האם סטודנטים יכולים "ליצור משמעות" ממשוב AI.
 
-- **אוריינות משוב כמסלול משימוש GenAI לחשיבה ביקורתית:** בקרב 421 סטודנטים תת-חוג סינים, מתאמים של שימוש GenAI עם חשיבה ביקורתית [[self-report-measures|מדווחת-עצמית]] רץ כמעט כולו דרך אוריינות משוב של GenAI (β=0.185, 71.98% מהאפקט הכולל), ואותו מסלול התחזק ככל שהחשיבה הרפלקטיבית עלתה (מדד תיווך מתווך = 0.030) ([[genai-use-critical-thinking-moderation-2026|Yan ושות' (2026)]]).
+- **אוריינות משוב כמסלול משימוש GenAI לחשיבה ביקורתית:** בקרב 421 סטודנטים תת-חוג סינים, מתאמים של שימוש GenAI עם חשיבה ביקורתית [[self-report-measures|מדווחת-עצמית]] רץ כמעט כולו דרך אוריינות משוב של GenAI (β=0.185, 71.98% מהאפקט הכולל), ואותו מסלול התחזק ככל שהחשיבה הרפלקטיבית עלתה (מדד תיווך מתווך = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan ושות' (2026)]]).
 
 - **אוריינות משוב חוזה למידה מכתיבה בסיוע AI:** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins ושות' (2026)]] מוצאים שאוריינות משוב הייתה המנבאת החיובית המשמעותית היחידה של ציון חיבור במשימת כתיבת-חיבור מוגברת-AI, בעוד [[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]] מפתחים ומאמתים סולם אוריינות משוב AI (AIFL) ומראים שהוא חוזי קליטת-משוב.
 - **לולאת האוריינות-מעורבות פועלת בשני הכיוונים.** פאנל תלת-גלי עם חותך-אקראי של 399 סטודנטים תת-חוג סינים מצא שאוריינות משוב AI חזה מעורבות סוכנית מאוחרת יותר (β = 0.222), והמסלול ההפוך היה חזק באותה מידה (β = 0.263), כאשר מבחן Wald לא הצליח להפריד בין גדליהם ([[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]]).

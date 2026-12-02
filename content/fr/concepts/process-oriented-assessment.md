@@ -1,7 +1,7 @@
 ---
 title: Évaluation orientée sur le processus
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-02T18:20:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -33,7 +33,7 @@ ai_assist:
     date: "2026-11-01"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
-connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
+connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -97,7 +97,11 @@ Les critères de la grille eux-mêmes peuvent être reconstruits autour de la tr
 
 La pratique rapportée accuse du retard sur l'argument de conception : sur 5 091 publications de praticiens codées par [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla et Mathew (2026)]], la détection et la sanction apparaissaient dans 43,2 % des enregistrements, tandis que la planification, la surveillance et la réflexion apparaissaient ensemble dans 2,2 % seulement.
 
+Les déclarations de divulgation attestent qu'un modèle a été utilisé ; elles ne peuvent pas montrer ce que l'étudiant a compris. [[yan-accountable-judgement-language-assessment-2026|Yan]] soutient qu'une fois qu'un modèle médiatise le texte, la fluidité cesse d'attester l'apprentissage, et propose que l'évaluation demande plutôt un jugement responsable : l'apprenant explique, documente et assume les décisions linguistiques, communicatives, culturelles et éthiques qui sous-tendent le texte, les brouillons annotés, les journaux de risque et la justification orale comptant comme preuves plutôt que comme annexes. L'affirmation est une position, non un constat — le texte ne rapporte aucune donnée —, mais elle nomme pourquoi ni la détection ni la déclaration n'ont réussi à trancher la question.
+
 ## Les coûts de conception et de charge de travail
+
+Noter la trace a un coût mesuré et une fiabilité mesurée. Sur 70 étudiants et 1,450 interactions enregistrées dans trois cours à forte intensité d'écriture, les scores de qualité de l'interaction établis avec une [[rubrics|grille]] de qualité de l'interaction corrélaient avec les notes de dissertation à r = .54, et noter un journal prenait environ 15 minutes — à peu près l'échelle de la correction de dissertations, avec un fort accord entre correcteurs. La taxonomie de classification des prompts qui répartissait ces journaux en profils d'interaction n'atteignait que κ = 0.44, que ses auteurs jugent suffisante pour l'exploration et trop faible pour des usages à fort enjeu. Les preuves de processus sont abordables à l'échelle d'un cours ; l'instrument qui les lit n'est pas encore assez fiable pour les certifier ([[sadowski-assessment-validity-governance-framework-2026|Sadowski et Oliveira, 2026]]).
 
 Les sources sont exceptionnellement franches sur le fait que cela coûte cher. Thapa et Lewis énoncent directement la mise en garde sur l'équité : les tâches réflexives et dialogiques peuvent privilégier les étudiants les plus assurés dans l'auto-articulation académique, à moins d'être conçues de manière inclusive et [[scaffolding|étayées]]. Le travail relationnel et [[feedback|intensif en retours d'information]] accroît lui aussi la charge émotionnelle et professionnelle des [[teacher-role|éducateurs]] dans les contextes de grande taille ou aux ressources contraintes — une contradiction avec les attentes institutionnelles de montée en charge, de standardisation et de performance mesurable. Sharma en donne la version interprétative : exiger un raisonnement documenté privilégie les [[learners|apprenants]] plus fluents dans le [[reflection|discours réflexif]], et le jugement comme preuve « demeure relationnel et situé plutôt que mécaniquement vérifiable ».
 

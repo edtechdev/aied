@@ -1,7 +1,7 @@
 ---
 title: प्रोसेस-ओरिएंटेड असेसमेंट
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -30,10 +30,10 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
-connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
+connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -97,7 +97,11 @@ Salameh (2026) का Fade-Visibility Matrix उसी डिज़ाइन प
 
 रिपोर्ट किया गया अभ्यास डिज़ाइन-तर्क से पीछे है: [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla और Mathew (2026)]] द्वारा कोड किए गए 5,091 व्यवसायी पोस्ट में, पहचान और दंड रिकॉर्ड का 43.2% हिस्सा दिखे, जबकि नियोजन, निगरानी और चिंतन मिलकर केवल 2.2% में दिखे।
 
+प्रकटीकरण के बयान दर्ज करते हैं कि किसी मॉडल का उपयोग हुआ; वे यह नहीं दिखा सकते कि छात्र ने क्या समझा। [[yan-accountable-judgement-language-assessment-2026|Yan]] तर्क देते हैं कि जैसे ही कोई मॉडल पाठ में मध्यस्थता करता है, प्रवाहपूर्णता सीखने का प्रमाण देना बंद कर देती है, और प्रस्ताव देते हैं कि मूल्यांकन इसके बजाय जवाबदेह निर्णय माँगे: शिक्षार्थी पाठ के पीछे के भाषाई, संचारी, सांस्कृतिक और नैतिक निर्णयों की व्याख्या करता है, उनका प्रमाण देता है और उनका स्वामित्व लेता है, जिसमें टिप्पणीबद्ध प्रारूप, जोखिम लॉग और मौखिक औचित्य परिशिष्टों के बजाय प्रमाण के रूप में गिने जाते हैं। यह दावा एक स्थिति है, कोई निष्कर्ष नहीं — लेख कोई डेटा नहीं देता — पर यह नाम देता है कि पहचान और घोषणा दोनों प्रश्न को तय क्यों नहीं कर सके।
+
 ## डिज़ाइन और कार्य-भार की लागत
+
+ट्रेस के अंकन की एक मापी गई लागत है और एक मापी गई विश्वसनीयता भी। तीन लेखन-गहन पाठ्यक्रमों में 70 छात्रों और 1,450 दर्ज इंटरैक्शनों के आर-पार, एक इंटरैक्शन-गुणवत्ता [[rubrics|रूब्रिक]] पर इंटरैक्शन-गुणवत्ता स्कोर निबंध स्कोरों के साथ r = .54 पर सहसंबद्ध थे, और एक लॉग का अंकन लगभग 15 मिनट लेता था — मोटे तौर पर निबंध-जाँच के पैमाने पर, ग्रेडरों के बीच उच्च सहमति के साथ। जिस प्रॉम्प्ट-वर्गीकरण श्रेणी-व्यवस्था ने उन लॉगों को इंटरैक्शन प्रोफ़ाइलों में बाँटा, वह केवल κ = 0.44 तक पहुँची, जिसे उसके लेखक खोजपूर्ण काम के लिए पर्याप्त और उच्च-दांव उपयोग के लिए बहुत कमज़ोर कहते हैं। प्रक्रिया-प्रमाण पाठ्यक्रम के पैमाने पर किफ़ायती है; उसे पढ़ने वाला उपकरण अभी प्रमाणित करने लायक विश्वसनीय नहीं है ([[sadowski-assessment-validity-governance-framework-2026|सैडोवस्की और ओलिवेरा, 2026]])।
 
 स्रोत असाधारण रूप से स्पष्ट हैं कि यह महँगा है। थापा और लुईस न्यायसंगत सावधानी सीधे कहते हैं: विचार-छाँटे और संवादी कार्य उन छात्रों को विशेषाधिकार दे सकते हैं जो शैक्षणिक आत्म-अभिव्यक्ति में अधिक आत्मविश्वासी हैं, जब तक उन्हें समावेशी ढंग से डिज़ाइन और [[scaffolding|स्कैफोल्ड]] नहीं किया जाता। संबंधात्मक, [[feedback|प्रतिपुष्टि-गहन]] कार्य भी बड़े या संसाधन-सीमित सेटिंग में [[teacher-role|शिक्षकों]] की भावनात्मक और व्यावसायिक श्रम को बढ़ाता है — यह विस्तारशीलता, मानकीकरण और मापने योग्य प्रदर्शन के संस्थागत अपेक्षाओं के साथ एक विरोधाभास है। शर्मा व्याख्यात्मक संस्करण जोड़ते हैं: दर्ज तर्क की मांग [[learners|शिक्षार्थी]] को विशेषाधिकार देती है जो [[reflection|विचार-छाँटे प्रवचन]] में अधिक सक्षम हैं, और निर्णय के रूप में प्रमाण "यांत्रिक रूप से सत्यापनीय के बजाय संबंधात्मक और स्थित रहता है।"
 

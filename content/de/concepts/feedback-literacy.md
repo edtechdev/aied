@@ -1,7 +1,7 @@
 ---
 title: Feedback-Kompetenz
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, genai-use-critical-thinking-moderation-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -62,7 +62,7 @@ Feedback-Kompetenz wird weithin als eine Menge zusammenhängender Fähigkeiten g
 
 - **Feedback-Kompetenz als Moderator des Werts von KI-Feedback:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] zeigen, dass Feedback-Kompetenz die Verbindung zwischen ChatGPT-Akzeptanz und [[self-regulated-learning|selbstreguliertem Lernen]] moderiert: Studierende mit stärkerer Kompetenz nehmen größeren SRL-Nutzen von KI-Feedback wahr, während Studierende mit schwächerer Kompetenz minimale oder sogar negative ([[cognitive-offloading|Überabhängigkeits]]) Wirkungen zeigen. Feedback-Kompetenz ist eine Randbedingung dafür, ob Studierende KI-Feedback „verstehen“ können.
 
-- **Feedback-Kompetenz als Pfad von GenAI-Nutzung zu kritischem Denken:** bei 421 chinesischen Undergraduates lief der Zusammenhang von GenAI-Nutzung mit [[self-report-measures|selbstberichtetem]] kritischen Denken fast vollständig über GenAI-Feedback-Kompetenz (β=0,185, 71,98% des Gesamteffekts), und dieser Pfad verstärkte sich mit steigendem reflexiven Denken (Index der moderierten Vermittlung = 0,030) ([[genai-use-critical-thinking-moderation-2026|Yan et al. (2026)]]).
+- **Feedback-Kompetenz als Pfad von GenAI-Nutzung zu kritischem Denken:** bei 421 chinesischen Undergraduates lief der Zusammenhang von GenAI-Nutzung mit [[self-report-measures|selbstberichtetem]] kritischen Denken fast vollständig über GenAI-Feedback-Kompetenz (β=0,185, 71,98% des Gesamteffekts), und dieser Pfad verstärkte sich mit steigendem reflexiven Denken (Index der moderierten Vermittlung = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 
 - **Feedback-Kompetenz sagt Lernen beim KI-gestützten Schreiben vorher:** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et al. (2026)]] finden, dass Feedback-Kompetenz der einzige signifikante positive Prädiktor der Aufsatznote in einer KI-erweiterten Aufsatzschreibaufgabe war, während [[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]] eine AI Feedback Literacy (AIFL)-Skala entwickeln und validieren und zeigen, dass sie die Übernahme von Feedback vorhersagt.
 

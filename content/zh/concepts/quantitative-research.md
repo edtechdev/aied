@@ -1,7 +1,7 @@
 ---
 title: 量化研究
 created: "2026-08-24T02:05:00-04:00"
-updated: "2026-11-18T03:15:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
@@ -88,7 +88,7 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 
 - **优势：** 精确与统计效力；对已界定总体的可推广性；因果推断（配合实验设计）；高效的大样本覆盖；跨研究可累积且可比。
 - **局限：** 只捕捉可测量的东西，常遗漏过程、意义与情境（见 [[qualitative-research|质性研究]]）；自陈偏倚；工具可能测量错误的构念（见 [[educational-measurement|测量问题]]）；相关而非因果；相对于 AI 变化可能显得人为且缓慢。
-- **汇总可能在综述尺度上失败。** 一项针对高等教育中 GenAI 的 103 项研究 PRISMA 综述没有做元分析，因为设计、比较对象与测量过于异质，转而报告结果类型学的一致度为 κ = 0.781（[[generative-ai-higher-education-systematic-review-2026|Hawi 与 Samaha（2026）]]）。
+- **汇总可能在综述尺度上失败。** 一项针对高等教育中 GenAI 的 103 项研究 PRISMA 综述没有做元分析，因为设计、比较对象与测量过于异质，转而报告结果类型学的一致度为 κ = 0.781（[[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi 与 Samaha（2026）]]）。
 
 量化与 [[qualitative-research|质性]] 方法互为补充 —— 量化工作提供广度与因果力，质性工作提供深度与意义。[[mixed-methods-research|混合方法设计]] 把二者结合。完整的方法比较以及实验、调查、质性与其他设计之间的对照见 [[research-methods-aied|教育 AI 研究方法]]。
 

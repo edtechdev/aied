@@ -6,7 +6,7 @@ assessment: [educational-measurement]
 research_method: [survey, experiment]
 confidence: high
 methods: [quantitative-research, research-methods-aied]
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 translation_of: "concepts/quantitative-research"
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
@@ -87,7 +87,7 @@ Phân tích trắc lượng thư mục là một họ định lượng khác: [[
 
 - **Điểm mạnh:** độ chính xác và sức mạnh thống kê; khả năng khái quát hóa cho các nhóm dân cư đã xác định; suy luận nhân quả (với các thiết kế thực nghiệm); độ bao phủ mẫu lớn hiệu quả; tính tích lũy và so sánh được giữa các nghiên cứu.
 - **Hạn chế:** nắm bắt những gì đo được, thường bỏ sót quá trình, ý nghĩa và bối cảnh (xem [[qualitative-research|nghiên cứu định tính]]); thiên lệch tự báo cáo; công cụ có thể đo sai cấu trúc (xem [[educational-measurement|các vấn đề đo lường]]); tương quan không phải nhân quả; có thể nhân tạo và chậm so với tốc độ thay đổi của AI.
-- **Việc gộp dữ liệu có thể thất bại ở quy mô tổng quan.** Một tổng quan PRISMA trên 103 nghiên cứu về GenAI trong giáo dục đại học không thực hiện phân tích tổng hợp vì các thiết kế, nhóm so sánh và thước đo quá không đồng nhất, thay vào đó báo cáo mức đồng thuận về loại kết quả ở κ = 0.781 ([[generative-ai-higher-education-systematic-review-2026|Hawi & Samaha (2026)]]).
+- **Việc gộp dữ liệu có thể thất bại ở quy mô tổng quan.** Một tổng quan PRISMA trên 103 nghiên cứu về GenAI trong giáo dục đại học không thực hiện phân tích tổng hợp vì các thiết kế, nhóm so sánh và thước đo quá không đồng nhất, thay vào đó báo cáo mức đồng thuận về loại kết quả ở κ = 0.781 ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi & Samaha (2026)]]).
 
 Các phương pháp định lượng và [[qualitative-research|định tính]] bổ sung cho nhau — công trình định lượng cung cấp độ bao phủ và sức mạnh nhân quả, công trình định tính cung cấp độ sâu và ý nghĩa. [[mixed-methods-research|Các thiết kế phương pháp hỗn hợp]] kết hợp cả hai. Xem [[research-methods-aied|phương pháp nghiên cứu]] để có so sánh đầy đủ về phương pháp và những tương phản giữa thực nghiệm, khảo sát, định tính và các thiết kế khác.
 

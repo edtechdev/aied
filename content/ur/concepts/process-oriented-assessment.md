@@ -10,9 +10,9 @@ ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-02T18:40:00-05:00"
 translation_of: "concepts/process-oriented-assessment"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
-connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
+connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -89,7 +89,11 @@ Salameh (2026) کا Fade–Visibility Matrix اُسی ڈیزائن سوال کو
 
 رپورٹ شدہ عمل ڈیزائنی دلیل سے پیچھے رہا ہے: [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla اور Mathew (2026)]] کی طرف سے کوڈ کیے گئے 5,091 عملی پوسٹس میں پکڑ دھکڑ اور سزا 43.2% ریکارڈز میں ظاہر ہوئیں جبکہ منصوبہ بندی، نگرانی اور غور و فکر مل کر صرف 2.2% میں۔
 
+افشا کے بیانات درج کرتے ہیں کہ کوئی ماڈل استعمال ہوا؛ وہ یہ نہیں دکھا سکتے کہ طالب علم نے کیا سمجھا۔ [[yan-accountable-judgement-language-assessment-2026|Yan]] استدلال کرتے ہیں کہ جیسے ہی کوئی ماڈل متن میں ثالثی کرتا ہے، روانی سیکھنے کا ثبوت دینا بند کر دیتی ہے، اور تجویز کرتے ہیں کہ جانچ اِس کے بجائے جوابدہ فیصلہ مانگے: سیکھنے والا متن کے پیچھے کے لسانی، ارتباطی، ثقافتی اور اخلاقی فیصلوں کی وضاحت کرتا ہے، اُن کا ثبوت دیتا ہے اور اُن کی ملکیت لیتا ہے، جہاں تشریح شدہ مسودے، خطرے کے لاگ اور زبانی جواز ضمیمے کے بجائے ثبوت شمار ہوتے ہیں۔ یہ دعویٰ ایک موقف ہے، کوئی دریافت نہیں — تحریر کوئی ڈیٹا پیش نہیں کرتی — مگر یہ نام دیتی ہے کہ پکڑ دھکڑ اور اعلان دونوں سوال کو طے کیوں نہ کر سکے۔
+
 ## ڈیزائن اور کام کے بوجھ کی قیمتیں
+
+نشان کا اسکور کرنے کی ایک ناپی گئی قیمت ہے اور ایک ناپی گئی اعتبار بھی۔ تین تحریر پر زیادہ زور دینے والے کورسز میں 70 طلبہ اور 1,450 درج انٹرایکشنز کے دوران، ایک انٹرایکشن-معیار کے [[rubrics|روبرک]] پر انٹرایکشن-معیار کے اسکور مضمون کے اسکوروں کے ساتھ r = .54 پر متعلق تھے، اور ایک لاگ کا اسکور دینے میں تقریباً 15 منٹ لگتے تھے — تقریباً مضمون کی جانچ کے پیمانے پر، گریڈرز کے درمیان زیادہ مطابقت کے ساتھ۔ جو پرامپٹ کی درجہ بندی کی ٹیکسونومی اُن لاگوں کو انٹرایکشن پروفائلز میں ترتیب دیتی تھی، وہ صرف κ = 0.44 تک پہنچی، جسے اُس کے مصنفین کھوج کے لیے کافی اور اعلیٰ داؤ کے استعمال کے لیے بہت کمزور کہتے ہیں۔ عمل کا ثبوت کورس کے پیمانے پر قابلِ استطاعت ہے؛ اُسے پڑھنے والا آلہ ابھی تصدیق کے قابل اعتبار نہیں ([[sadowski-assessment-validity-governance-framework-2026|Sadowski اور Oliveira، 2026]])۔
 
 ذرائع غیر معمولی طور پر صاف گو ہیں کہ یہ مہنگا ہے۔ Thapa اور Lewis مساوات کی تنبیہ براہِ راست کرتے ہیں: عکاسانہ اور مکالماتی ٹاسک اُن طلبہ کو ترجیح دے سکتے ہیں جو تعلیمی خود بیانی میں زیادہ بااعتماد ہوں، جب تک اُنہیں شامل کرنے والے انداز میں ڈیزائن اور [[scaffolding|سہارا]] نہ دیا جائے۔ رشتوں پر مبنی، [[feedback|فیڈبیک کے کثرت سے استعمال والا]] کام بڑے یا وسائل کے لحاظ سے محدود ماحول میں [[teacher-role|اساتذہ]] کی جذباتی اور پیشہ ورانہ محنت کو شدید کرتا ہے — جو توسیع پذیری، معیاری کاری اور قابلِ پیمائش کارکردگی کی ادارہ جاتی توقعات سے متصادم ہے۔ Sharma تشریحی نسخہ جوڑتا ہے: دستاویزی استدلال کا تقاضا ایسے [[learners|سیکھنے والے]] کو ترجیح دیتا ہے جو [[reflection|عکاسانہ گفتگو]] میں زیادہ روانی رکھتے ہیں، اور بطور ثبوت فیصلہ "میکانی طور پر قابلِ تصدیق ہونے کے بجائے رشتوں پر مبنی اور سیاق و سباق میں جڑا رہتا ہے"۔
 
