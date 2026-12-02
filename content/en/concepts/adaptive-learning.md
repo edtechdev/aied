@@ -1,7 +1,7 @@
 ---
 title: Adaptive Learning
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-30T09:35:00-05:00"
+updated: "2026-12-02T10:15:00-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
@@ -58,6 +58,8 @@ A PRISMA-aligned review of 44 studies finds the engagement literature skewed tow
 ## The AI era: LLM-based adaptation and its risks
 
 [[generative-ai|Generative AI]] has expanded what adaptive systems can do — conversational [[agentic-ai|agentic]] tutors, [[rag|RAG]]-grounded content, and [[llm|LLM]]-driven [[intelligent-tutoring|tutoring]] adapt not only problem difficulty but language and explanation style (e.g., [[learnmate2-llm-adaptive-learning|LearnMate-2]], [[deeptutor]], [[chudziak-ai-math-tutoring-platform|multi-agent adaptive tutoring]]). However, LLM-based adaptation introduces new risks: without reliable [[student-modeling|student models]], adaptation may be based on shallow signals; over-adaptation can reduce the productive struggle students need (see [[desirable-difficulties|desirable difficulties]], [[cognitive-offloading|cognitive offloading]]); and the balance between personalizing and preserving learner [[agency|agency]] is an open design question (see [[agentic-ai|agentic AI]]). A learner-requested variant of adaptation runs without any [[student-modeling|student model]] at all. In Sidorkin's (2026) graduate course the readings adjusted only when students asked follow-up questions to reframe, deepen, simplify or localize them, and comprehension-oriented requests reliably produced denser [[scaffolding|scaffolding]] (3.4x to 8.7x more definitional markers than baseline text). Requiring at least three follow-up questions per reading turned the material into an interaction. It also relocates the adaptive burden onto the learner: adaptation here happens only if the student knows what to ask for.
+
+A complementary concern is coordination. [[gutierrez-aid-cif-agent-mediated-curriculum-2026|Gutiérrez (2026)]] argues that when agents compose content at the moment of use in a multi-section course, personalization must stay closed within the curriculum's admissible path set and generated content must meet fact, logic, norm and format tolerances. That recasts the reliability of a generative medium as a curricular property rather than a model property.
 
 ## Relationship to personalized learning and intelligent tutoring
 

@@ -1,7 +1,7 @@
 ---
 title: Conversational AI
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-11-30T09:35:00-05:00"
+updated: "2026-12-02T10:15:00-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
@@ -66,6 +66,8 @@ Adoption is not homogeneous: clustering 192 student and educator responses yield
 **Risks and ethics.** CAI agents carry persistent risks of [[cognitive-offloading|over-reliance]] and [[cognitive-offloading|cognitive offloading]] (the leading ethical concern in the umbrella review), plus technical limitations, [[hallucination-risk|hallucination]], bias, [[ai-detection|plagiarism]], and [[equity-in-ai-education|equity]] barriers. These concerns animate [[ai-literacy|AI literacy]] and [[reducing-ai-misuse|reducing AI misuse]] and require [[educational-policy-ai|policy]] and ethical-[[governance|governance]] responses. A further trust concern arises around the adoption advice staff increasingly receive: staff are urged to consult conversational AI about whether to adopt AI, yet such systems are built by organizations with a commercial stake in adoption. An audit of ten frontier LLMs found most acknowledge skeptical users' concerns before redirecting to engagement framings, raising questions about the neutrality of AI adoption advice.
 
 **Game-based conversational agents.** Beyond tutoring, conversational agents are being embedded in digital game-based learning. Wenzel, Geiger, and Liening (2026) use action design research to derive the **CAIS-GBL** framework — four design principles and fifteen design features for AI conversational agents in digital game-based learning — grounded in theory-driven meta-requirements spanning cognitive, motivational, [[affective-computing|affective]], and [[sociocultural-learning|socio-cultural]] [[student-engagement|engagement]] and an equity-by-design stance. Their instantiated agent (Lara) in a business [[simulation|simulation]] game was positively received for cognitive and [[community-of-inquiry|social presence]] and support for [[self-regulated-learning|self-regulated learning]], evaluated with student teachers and in a field study — a practical blueprint for [[adaptive-learning|adaptive instructional support]] via [[game-based-learning|conversational agents in serious games]].
+
+**A chatbot can be a learning environment, not a tutor.** [[samat-dq-friend-chatbot-digital-intelligence-primary-2026|Samat et al. (2026)]] built a LINE-based, six-component chatbot for primary digital-intelligence education. Grade 6 pupils gained 11.6 points on a 40-item assessment over eight weeks and help requests fell from 2.3 to 0.8 per mission as scaffolds faded, though the one-group design leaves the gain unattributed.
 
 ## Relationship to pedagogical agents and intelligent tutoring
 
