@@ -1,9 +1,11 @@
 ---
 title: "AI ช่วยสนับสนุนผู้เรียนที่ใช้หลายภาษาได้อย่างไร โดยไม่ประเมินความรู้ของพวกเขาผิดหรือกลบเสียงของพวกเขา?"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -19,7 +21,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "faqs/ai-multilingual-learners"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 ---
 

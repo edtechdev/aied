@@ -1,9 +1,11 @@
 ---
 title: "Hvordan kan AI støtte flersprogede lærende uden at fejlvurdere deres viden eller slette deres stemme?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-29T15:40:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -12,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
@@ -55,7 +57,7 @@ Skriv beslutningen ned, hvor de studerende kan læse den. Hvis studerende må ov
 
 Bedømmelse er der, hvor evidensen bliver skarpere, og indsatsen stiger. [[ai-scoring-language-bias-physics|Feser og Tschisgale (2026)]] sammenlignede elleve automatiserede scoringsmetoder med menneskelige ekspertscorer for 116 gymnasieelevers fysikforklaringer og fandt systematisk undervurdering af begrebsmæssig forståelse for sprogligt svagere forklaringer, i hver eneste metode. Designet isolerer mekanismen: det samme begrebsmæssige indhold, udtrykt i svagere prosa, blev scoret lavere. Det er ikke en påstand om noget bestemt lands flersprogede studerende, og det er præcis det mønster, der gør overordnet scoringsenighed til et dårligt diagnosticeringsværktøj. En scorer kan være enig med menneskelige bedømmere i gennemsnit og samtidig tage fejl i en konsistent retning for de studerende, hvis sprog stadig er under udvikling.
 
-[[multilingual-learning|Syntesen om flersproget læring]] beskriver skrive-screeningsforskning, der viser flersprogede prædiktionsbiasmønstre, som ligner menneskelige bedømmelsesbiaser. Læs de tre fund sammen, og den operationelle lære er snæver: hverken »AI fjerner menneskelig bias« eller »AI tilføjer sproglig bias« er en brugbar regel. Det, du har brug for, er et tjek af opgaven, populationen og sproget på det punkt, hvor en score bliver til en karakter.
+Syntesen om [[multilingual-learning|flersproget læring]] beskriver skrive-screeningsforskning, der viser flersprogede prædiktionsbiasmønstre, som ligner menneskelige bedømmelsesbiaser. Læs de tre fund sammen, og den operationelle lære er snæver: hverken »AI fjerner menneskelig bias« eller »AI tilføjer sproglig bias« er en brugbar regel. Det, du har brug for, er et tjek af opgaven, populationen og sproget på det punkt, hvor en score bliver til en karakter.
 
 ## Giv værktøjet en specifik støtterolle
 

@@ -2,6 +2,8 @@
 title: "Jak SI może pomóc w udzielaniu lepszej informacji zwrotnej na dużą skalę?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
@@ -10,9 +12,9 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-15T15:42:16-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -94,7 +96,7 @@ Aldino i wsp. znajdują ten sam wzorzec „najpierw pomoc, potem weryfikacja” 
 
 Dwunastu z 21 nauczycieli Aldino i wsp. dokonało dalszych poprawek na poziomie zdań, a dominującym wzorcem była kalibracja tonu: zmniejszanie pochwał (f = 11), usuwanie sugestii (f = 9), usuwanie zachęt (f = 8). Poprawki skupiały się w wymiarze relacyjnym, zwłaszcza w relacji student-nauczyciel (f = 24). Chronili autentyczność i zawodowy głos, a ta praca się nie automatyzuje.
 
-Studenci są drugą stroną tej weryfikacji, a ich ujęcie podziału pracy jest bliskie temu, co zaleca ta strona. W grupach fokusowych z 20 studentami studiów licencjackich informacja zwrotna nauczyciela była ceniona za to, że jest relacyjna, zindywidualizowana i oparta na ekspertyzie, podczas gdy informacja zwrotna generowana przez SI była odbierana jako bezosobowa i potencjalnie niesprawiedliwa; ci sami studenci byli otwarci na model hybrydowy, w którym nauczyciel czyta ich pracę i uzupełnia komentarze modelu ([[fong-chatgpt-feedback-evaluations-2026|Fong i wsp. (2026)]]). To samo badanie wykazało, że ich oceny zgadzały się z ocenami ChatGPT w zakresie konkretności i wykonalności, ale rozchodziły się w zakresie terminowości i pozytywności, więc wymiary, w których własnemu osądowi modelu można ufać, są węższe niż cała rubryka.
+Studenci są drugą stroną tej weryfikacji, a ich ujęcie podziału pracy jest bliskie temu zalecanemu. W grupach fokusowych z 20 studentami studiów licencjackich informacja zwrotna nauczyciela była ceniona za to, że jest relacyjna, zindywidualizowana i oparta na ekspertyzie, podczas gdy informacja zwrotna generowana przez SI była odbierana jako bezosobowa i potencjalnie niesprawiedliwa; ci sami studenci byli otwarci na model hybrydowy, w którym nauczyciel czyta ich pracę i uzupełnia komentarze modelu ([[fong-chatgpt-feedback-evaluations-2026|Fong i wsp. (2026)]]). To samo badanie wykazało, że ich oceny zgadzały się z ocenami ChatGPT w zakresie konkretności i wykonalności, ale rozchodziły się w zakresie terminowości i pozytywności, więc wymiary, w których własnemu osądowi modelu można ufać, są węższe niż cała rubryka.
 
 ## Nauczenie studentów czytania komentarza
 
@@ -146,6 +148,6 @@ Oceny satysfakcji mówią, że komentarze są trafne. W pilotażu w Deakin dodat
 
 ## Dokąd dalej
 
-[[feedback|Informacja zwrotna]] to pojęcie parasolowe dla całego systemu: dostarczania, pętli, przejmowania i kontekstu oceniania. [[ai-feedback-quality|Jakość informacji zwrotnej od SI]] omawia, co czyni generowane komentarze trafnymi, użytecznymi, terminowymi i uzasadnionymi pedagogicznie, a ta strona jest praktycznym środkiem: chodzi o to, które kombinacje tych części dają lepszą informację zwrotną na dużą skalę.
+[[feedback|Informacja zwrotna]] to pojęcie parasolowe dla całego systemu: dostarczania, pętli, przejmowania i kontekstu oceniania. [[ai-feedback-quality|Jakość informacji zwrotnej od SI]] omawia, co czyni generowane komentarze trafnymi, użytecznymi, terminowymi i uzasadnionymi pedagogicznie, a praktycznym pytaniem jest, które kombinacje tych części dają lepszą informację zwrotną na dużą skalę.
 
 Pytania o to, co ocena powinna znaczyć, gdy w grę wchodzi SI, w tym zastępowanie konstruktu, uwierzytelnione dowody procesu i zasady rzetelności, należą do stron [[redesign-assessment-ai-era|przeprojektowanie oceniania w erze SI]] i [[assessment-validity|trafność oceniania]], a nie tutaj. O szczególnym przypadku nauczania pisania zobacz [[writing-instruction-ai-best-practices|najlepsze praktyki nauczania pisania w kontekście SI]].

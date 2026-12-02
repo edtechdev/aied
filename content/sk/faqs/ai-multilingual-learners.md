@@ -1,9 +1,11 @@
 ---
 title: "Ako môže AI podporiť viacjazyčných študentov bez toho, aby nesprávne posúdila ich poznanie alebo vymazala ich hlas?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -12,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
@@ -55,7 +57,7 @@ Zapíšte rozhodnutie tam, kde si ho študenti môžu prečítať. Ak študenti 
 
 Hodnotenie je miesto, kde sa dôkazy vyostrujú a závažnosť rastie. [[ai-scoring-language-bias-physics|Feser a Tschisgale (2026)]] porovnali jedenásť prístupov k automatizovanému skórovaniu s hodnotením ľudských expertov pri fyzikálnych vysvetleniach 116 stredoškolákov a zistili systematické podhodnocovanie pojmového porozumenia pri jazykovo slabších vysvetleniach, a to v každom jednom prístupe. Dizajn izoluje mechanizmus: ten istý pojmový obsah vyjadrený slabšou prózou dostal nižšie skóre. Nie je to tvrdenie o viacjazyčných študentoch nejakej konkrétnej krajiny a je to presne ten vzorec, ktorý robí z celkovej zhody skórovania slabú diagnostiku. Hodnotiteľ môže priemerne súhlasiť s ľudskými hodnotiteľmi a zároveň sa mýliť konzistentným smerom pri študentoch, ktorých jazyk sa ešte vyvíja.
 
-Syntéza [[multilingual-learning]] opisuje výskum skríningu písania, ktorý ukazuje vzorce prediktívnej predpojatosti pri viacjazyčných študentoch podobné predpojatostiam ľudského skórovania. Prečítajte tri zistenia spolu a prevádzkové ponaučenie je úzke: ani „AI odstraňuje ľudskú predpojatosť“, ani „AI pridáva jazykovú predpojatosť“ nie je užitočným pravidlom. Potrebujete kontrolu úlohy, populácie a jazyka v bode, kde sa skóre stáva známkou.
+Syntéza [[multilingual-learning|viacjazyčného učenia]] opisuje výskum skríningu písania, ktorý ukazuje vzorce prediktívnej predpojatosti pri viacjazyčných študentoch podobné predpojatostiam ľudského skórovania. Prečítajte tri zistenia spolu a prevádzkové ponaučenie je úzke: ani „AI odstraňuje ľudskú predpojatosť“, ani „AI pridáva jazykovú predpojatosť“ nie je užitočným pravidlom. Potrebujete kontrolu úlohy, populácie a jazyka v bode, kde sa skóre stáva známkou.
 
 ## Dajte nástroju konkrétnu podpornú rolu
 
@@ -120,6 +122,6 @@ Poskytnite použiteľné alternatívy. Študenti potrebujú jasnú cestu k ľuds
 
 ## Kam ísť ďalej
 
-[[multilingual-learning]] je koncepčná stránka pre jazyk, translanguaging a hodnotenie v AI sprostredkovanom vyučovaní a [[assessment-validity|platnosť hodnotenia]] je štandardom pre to, či skóre podporuje inferenciu, ktorú robíte. [[differential-effects-across-learner-groups]] pokrýva, ako hľadať vzorce podskupín namiesto ich predpokladania.
+[[multilingual-learning|Viacjazyčné učenie]] je koncepčná stránka pre jazyk, translanguaging a hodnotenie v AI sprostredkovanom vyučovaní a [[assessment-validity|platnosť hodnotenia]] je štandardom pre to, či skóre podporuje inferenciu, ktorú robíte. [[differential-effects-across-learner-groups|rozdielne účinky naprieč skupinami študentov]] pokrýva, ako hľadať vzorce podskupín namiesto ich predpokladania.
 
 Pre prípad výučby písania, kde je jazykom konštrukt, pozri [[writing-instruction-ai-best-practices|osvedčené postupy pre výučbu písania]]. O tom, či sa automatizovanému skórovaniu dá vo vašom prostredí vôbec dôverovať, pozri [[ai-grading-fairness-reliability|hodnotenie s AI]] a [[checking-whether-educational-ai-works|overovanie, či vzdelávacia AI funguje]].

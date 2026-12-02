@@ -1,8 +1,10 @@
 ---
 title: "AI ช่วยให้ฉันให้ผลสะท้อนกลับที่ดีขึ้นในวงกว้างได้อย่างไร?"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
@@ -18,7 +20,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "faqs/ai-feedback-at-scale"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 ---
 

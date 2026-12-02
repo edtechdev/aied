@@ -1,9 +1,11 @@
 ---
 title: "איך בינה מלאכותית יכולה לתמוך בלומדים רב-לשוניים בלי לשפוט את הידע שלהם שלא כהלכה ובלי למחוק את הקול שלהם?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-23T14:45:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -12,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
@@ -77,7 +79,7 @@ ai_assist:
 
 ## הגנו על המשמעות ועל הקול של הסטודנט
 
-בקשו עזרה ממוקדת לפני שאתם מבקשים שכתוב, כי שכתוב מלא הוא המקום שבו החשיבה של הסטודנט יוצאת מהדף. בקשה שראויה להוראה: "זהו שני מקומות שבהם המשמעות שלי לא ברורה. הסבר את הבעיה והצע אפשרויות. שמור על הדוגמאות שלי ואל תוסיף טענות." אחר כך הסטודנט בוחר.
+בקשו עזרה ממוקדת לפני שאתם מבקשים שכתוב, כי שכתוב מלא הוא המקום שבו החשיבה של הסטודנט יוצאת מהטיוטה. בקשה שראויה להוראה: "זהו שני מקומות שבהם המשמעות שלי לא ברורה. הסבר את הבעיה והצע אפשרויות. שמור על הדוגמאות שלי ואל תוסיף טענות." אחר כך הסטודנט בוחר.
 
 רצף ששומר את העבודה אצל הסטודנט:
 

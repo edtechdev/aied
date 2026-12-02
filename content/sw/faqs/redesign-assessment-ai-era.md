@@ -2,12 +2,14 @@
 title: "Nitabuni Upya Tathmini Vipi Ili Alama Bado Iniambie Kitu Kinachoweza Kutetelewa Kuhusu Anachojua au Anaweza Kufanya Mwanafunzi?"
 created: "2026-10-13T05:34:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 foundations: [academic-integrity]
 assessment: [assessment, assessment-validity, authentic-assessment]
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-11-18T06:05:00-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -19,7 +21,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-19T19:40:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 ---
 

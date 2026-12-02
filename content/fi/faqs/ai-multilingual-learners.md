@@ -1,9 +1,11 @@
 ---
 title: "Miten tekoäly voi tukea monikielisiä oppijoita arvioimatta heidän tietojaan väärin tai häivyttämättä heidän ääntään?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:18:20-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -12,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
@@ -55,7 +57,7 @@ Kirjoita päätös näkyviin sinne, missä opiskelijat voivat lukea sen. Jos opi
 
 Arviointi on se, missä näyttö terävöityy ja panokset kasvavat. [[ai-scoring-language-bias-physics|Feser ja Tschisgale (2026)]] vertasivat yhtätoista automaattista pisteytysmenetelmää ihmisasiantuntijoiden pistemääriin 116 lukio-opiskelijan fysiikkaselityksissä ja havaitsivat järjestelmällistä käsitteellisen ymmärryksen aliarviointia kielellisesti heikommissa selityksissä jokaisessa yksittäisessä menetelmässä. Asetelma eristää mekanismin: sama käsitteellinen sisältö heikommassa proosassa ilmaistuna pisteytettiin alemmas. Tämä ei ole väite minkään tietyn maan monikielisistä opiskelijoista, ja se on täsmälleen se kuvio, joka tekee kokonaispisteytyksen yhdenmukaisuudesta huonon diagnostisen työkalun. Pisteyttäjä voi olla keskimäärin samaa mieltä inhimillisten arvioijien kanssa ja erehtyä johdonmukaiseen suuntaan niiden opiskelijoiden kohdalla, joiden kieli on vielä kehittymässä.
 
-[[multilingual-learning]]-synteesi kuvaa kirjoittamisen seulontatutkimusta, joka osoittaa monikielisiä ennustavia harhakuvioita, jotka muistuttavat inhimillisen pisteytyksen harhoja. Lue kolme löydöstä yhdessä, ja toiminnallinen opetus on kapea: kumpikaan väitteistä ”tekoäly poistaa inhimillisen harhan” tai ”tekoäly lisää kielellistä harhaa” ei ole hyödyllinen sääntö. Tarvitset tarkistuksen tehtävästä, populaatiosta ja kielestä siinä kohdassa, missä pistemäärästä tulee arvosana.
+[[multilingual-learning|monikielinen oppiminen]]-synteesi kuvaa kirjoittamisen seulontatutkimusta, joka osoittaa monikielisiä ennustavia harhakuvioita, jotka muistuttavat inhimillisen pisteytyksen harhoja. Lue kolme löydöstä yhdessä, ja toiminnallinen opetus on kapea: kumpikaan väitteistä ”tekoäly poistaa inhimillisen harhan” tai ”tekoäly lisää kielellistä harhaa” ei ole hyödyllinen sääntö. Tarvitset tarkistuksen tehtävästä, populaatiosta ja kielestä siinä kohdassa, missä pistemäärästä tulee arvosana.
 
 ## Anna työkalulle tarkka tukeva rooli
 
@@ -120,6 +122,6 @@ Tarjoa toimivia vaihtoehtoja. Opiskelijat tarvitsevat selkeän polun inhimillise
 
 ## Minne seuraavaksi
 
-[[multilingual-learning]] on käsitesivu kielelle, translanguagingille ja arvioinnille tekoälyn välittämässä opetuksessa, ja [[assessment-validity|arvioinnin validiteetti]] on standardi sille, tukeeko pistemäärä sitä päätelmää, jonka teet. [[differential-effects-across-learner-groups]] kattaa sen, miten alaryhmäkuvioita etsitään sen sijaan, että niitä oletettaisiin.
+[[multilingual-learning|monikielinen oppiminen]] on käsitesivu kielelle, translanguagingille ja arvioinnille tekoälyn välittämässä opetuksessa, ja [[assessment-validity|arvioinnin validiteetti]] on standardi sille, tukeeko pistemäärä sitä päätelmää, jonka teet. [[differential-effects-across-learner-groups|vaikutusten erot oppijaryhmien välillä]] kattaa sen, miten alaryhmäkuvioita etsitään sen sijaan, että niitä oletettaisiin.
 
 Kirjoittamisopetuksen tapauksesta, jossa kieli on konstrukti, katso [[writing-instruction-ai-best-practices|kirjoittamisen opetuksen parhaat käytännöt]]. Siitä, voiko automaattiseen pisteytykseen ylipäätään luottaa omassa ympäristössäsi, katso [[ai-grading-fairness-reliability|tekoälyarviointi]] ja [[checking-whether-educational-ai-works|toimiiko koulutuksellinen tekoäly]].

@@ -2,6 +2,8 @@
 title: "Hvordan kan AI hjelpe meg med å gi bedre tilbakemeldinger i stor skala?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
@@ -10,9 +12,9 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:17:50-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -28,9 +30,9 @@ ai_assist:
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-Det er uke seks. Du har en stabel med utkast, en rubrikk du tror på, og en voksende mistanke om at en tredjedel av kommentarene dine blir skummet og glemt. En kollega nevner at et verktøy nå kommenterer hvert utkast innen en time. Seksjonsmøtet trenger et svar: er dette en oppgradering, eller en raskere måte å produsere tekst ingen leser?
+Det er uke seks. Du har en stabel med utkast, en [[rubrics|rubrikk]] du tror på, og en voksende mistanke om at en tredjedel av kommentarene dine blir skummet og glemt. En kollega nevner at et verktøy nå kommenterer hvert utkast innen en time. Seksjonsmøtet trenger et svar: er dette en oppgradering, eller en raskere måte å produsere tekst ingen leser?
 
-Her er det korte svaret: AI-tilbakemelding gjør seg fortjent til plassen sin på dekning, rettidighet og konsistens, innenfor et smalt bånd. Språklig arbeid på korrekturlesingsnivå og [[rubrics|rubrikk]]styrte førstegangskommentarer er verdt å automatisere. Rekkevidde er den billige delen. I et klyngerandomisert eksperiment med 1 176 førsteårsstudenter slo refleksive og hybride design direkte AI-kritikk på forsinket [[transfer-of-learning|overføring]] uten AI. I et randomisert essayeksperiment med 70 studenter ga bedre vurdert AI-tilbakemelding ingen bedre revisjoner enn en erfaren [[teacher-role|lærers]]. Det en student gjør med en kommentar, avgjør utfallet, og [[feedback-literacy|tilbakemeldingskompetanse]] skiller studentene som vinner fra dem som kopierer.
+Her er det korte svaret: AI-tilbakemelding gjør seg fortjent til plassen sin på dekning, rettidighet og konsistens, innenfor et smalt bånd. Språklig arbeid på korrekturlesingsnivå og rubrikkstyrte førstegangskommentarer er verdt å automatisere. Rekkevidde er den billige delen. I et klyngerandomisert eksperiment med 1 176 førsteårsstudenter slo refleksive og hybride design direkte AI-kritikk på forsinket [[transfer-of-learning|overføring]] uten AI. I et randomisert essayeksperiment med 70 studenter ga bedre vurdert AI-tilbakemelding ingen bedre revisjoner enn en erfaren [[teacher-role|lærers]]. Det en student gjør med en kommentar, avgjør utfallet, og [[feedback-literacy|tilbakemeldingskompetanse]] skiller studentene som vinner fra dem som kopierer.
 
 ## Kortversjonen
 

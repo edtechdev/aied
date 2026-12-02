@@ -3,14 +3,16 @@ title: "Hvordan viser bias og urettferdighet i AI seg i utdanning, og hva kan vi
 created: "2026-11-06T01:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
-updated: "2026-11-15T16:18:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: "faqs/ai-bias-fairness-education"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -34,7 +36,7 @@ Bias og urettferdighet i utdannings-AI er ikke ett problem. Forskningen dokument
 
 **Generativ output: tekst, bilder og avatarer.** Modeller reproduserer dominerende normer med mindre de eksplisitt kontrolleres. En systematisk gjennomgang av 31 studier av tekst-til-bilde-verktøy i utdanning fant at bildene konsekvent sentrerte hvite, mannlige, vestlige, tynne og ikke-funksjonshemmede figurer, med mangfold i alder, kropp og funksjonsevne stort sett fraværende ([[bias-representation-text-to-image-education-2026|Alon mfl., 2026]]). Teamdannelsesassistenter ruter studenter til ulike erfaringer: tre språkmodeller som plasserte 11 200 programvareingeniøroppgaver, sendte menn minst 80 % sjeldnere enn kvinner til Interface Design i stedet for Core Development, og nasjonalitet flyttet plasseringene uavhengig av fortjeneste ([[genai-social-bias-software-engineering-education-2026|Entezami mfl., 2026]]). Selv identitetssignalene til en avatar endrer tillit: hvite avatarer ble vurdert som mer troverdige og kompetente i to eksperimenter (N = 396), mens eldre svarte kvinnelige avatarer ble straffet, med effekten forsterket i STEM-oppgaver ([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis og Kyriakidou-Zacharoudiou, 2026]]). Skriveverktøy kan overføre skjevhet til studentenes eget arbeid: en kjønnsskjev prompt gir mer kjønnsstereotypiske essayer, så verktøyets skjevhet blir den lærendes output ([[gender-bias-transfer-llm-writing|overføring av kjønnsskjevhet i LLM-assistert skriving]]).
 
-**Data, etiketter og infrastruktur.** Skjevhet er til stede før noen modell trenes. Ferdige navnedeteksjonsverktøy mistet afrikanske navn ved recall 0,7647 og asiatiske navn ved 0,8640 mot 0,9024 for europeiske og 0,9091 for amerikanske navn, gap som en fininnstilt modell eliminerte ([[ji-de-identification-personally-identifiable-information-2025|Ji mfl., 2025]]). Treningskorpus og tokenisering stiller strukturelt talere av underrepresenterte språk dårligere ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), elevprofiler generert av språkmodeller bærer regionale og kjønnede priorer som forplanter seg nedstrøms ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas mfl., 2026]]), og grunnsannhetsetikettene bak modellene fortjener samme gransking som modellene selv ([[ground-truth-reliability-aied|pålitelighet i grunnsannhet]]).
+**Data, etiketter og infrastruktur.** Skjevhet er til stede før noen modell trenes. Ferdige navnedeteksjonsverktøy mistet afrikanske navn ved recall 0,7647 og asiatiske navn ved 0,8640 mot 0,9024 for europeiske og 0,9091 for amerikanske navn, gap som en fininnstilt modell eliminerte ([[ji-de-identification-personally-identifiable-information-2025|Ji mfl., 2025]]). Treningsdata og tokenisering stiller strukturelt talere av underrepresenterte språk dårligere ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), elevprofiler generert av språkmodeller bærer regionale og kjønnede priorer som forplanter seg nedstrøms ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas mfl., 2026]]), og grunnsannhetsetikettene bak modellene fortjener samme gransking som modellene selv ([[ground-truth-reliability-aied|pålitelighet i grunnsannhet]]).
 
 **Deteksjonsverktøy rammer flerspråklige skrivere hardest.** Fordi [[ai-detection|detektorer]] klassifiserer etter tekstlig forutsigbarhet, utløser lav perplexitet og formelaktig tetthet i skriving på et tilleggsspråk falske «AI»-flagg: dokumenterte studier feilklassifiserte store deler av autentiske TOEFL-essayer av ikke-morsmålstalere ([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier, 2026]]), og redigering av en ikke-morsmålsoppgave flyttet vurderingene begge veier — 10,7 poeng mindre sannsynlig å bli flagget under én detektor, 5,8 poeng mer under en annen ([[park-style-confound-ai-detection-non-native-writing-2026|Park, Jeong og Kim, 2026]]).
 

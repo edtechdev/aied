@@ -3,14 +3,16 @@ title: "Jak uprzedzenia i niesprawiedliwość SI ujawniają się w edukacji i co
 created: "2026-11-06T01:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
-updated: "2026-11-15T15:42:16-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: "faqs/ai-bias-fairness-education"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -22,7 +24,7 @@ ai_assist:
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-Uprzedzenia i niesprawiedliwość w SI w edukacji to nie jeden problem. Badania w tej bazie wiedzy dokumentują uprzedzenia wchodzące na niemal każdym etapie życia systemu — dane treningowe, zachowanie modelu, [[prompt-engineering|prompty]], ocenianie, informacja zwrotna, decyzje o alokacji i infrastruktura pod nimi — i dotykają one nauczycieli, twórców oprogramowania, badaczy i administratorów w różny sposób. Wzorzec jest wystarczająco spójny, by powiedzieć to wprost: pytaj o liczby dla podgrup, nie o średnie; definiuj „pokrzywdzonego” przez wyniki, a nie przez liczebność grupy; i traktuj sprawiedliwość jako coś, co się projektuje i audytuje, a nie co się dokręca po fakcie.
+Uprzedzenia i niesprawiedliwość w SI w edukacji to nie jeden problem. Badania dokumentują uprzedzenia wchodzące na niemal każdym etapie życia systemu — dane treningowe, zachowanie modelu, [[prompt-engineering|prompty]], ocenianie, informacja zwrotna, decyzje o alokacji i infrastruktura pod nimi — i dotykają one nauczycieli, twórców oprogramowania, badaczy i administratorów w różny sposób. Wzorzec jest wystarczająco spójny, by powiedzieć to wprost: pytaj o liczby dla podgrup, nie o średnie; definiuj „pokrzywdzonego” przez wyniki, a nie przez liczebność grupy; i traktuj sprawiedliwość jako coś, co się projektuje i audytuje, a nie co się dokręca po fakcie.
 
 ## Gdzie ujawniają się uprzedzenia i niesprawiedliwość
 
@@ -34,7 +36,7 @@ Uprzedzenia i niesprawiedliwość w SI w edukacji to nie jeden problem. Badania 
 
 **Wyniki generatywne: tekst, obrazy i awatary.** Modele odtwarzają dominujące normy, jeśli nie zostaną wyraźnie sprawdzone. Przegląd systematyczny 31 badań narzędzi tekst-na-obraz w edukacji wykazał, że obrazy konsekwentnie stawiały w centrum białe, męskie, zachodnie, szczupłe i pełnosprawne postacie, a różnorodność wieku, ciała i sprawności była w dużej mierze nieobecna ([[bias-representation-text-to-image-education-2026|Alon i wsp., 2026]]). Asystenci tworzenia zespołów kierują uczniów do różnych doświadczeń: trzy modele językowe, które rozdzieliły 11 200 zadań z inżynierii oprogramowania, kierowały mężczyzn co najmniej 80% rzadziej niż kobiety do Interface Design zamiast do Core Development, a narodowość zmieniała przypisania niezależnie od zasług ([[genai-social-bias-software-engineering-education-2026|Entezami i wsp., 2026]]). Nawet wskazówki tożsamości awatara zmieniają zaufanie: białe awatary oceniano jako bardziej wiarygodne i kompetentne w dwóch eksperymentach (N = 396), a starsze czarne kobiece awatary były karane, z efektem wzmocnionym w zadaniach STEM ([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis i Kyriakidou-Zacharoudiou, 2026]]). Narzędzia do pisania mogą przenosić stronniczość do pracy samych uczniów: prompt stronniczy ze względu na płeć daje bardziej stereotypowe ze względu na płeć eseje, więc stronniczość narzędzia staje się wynikiem osoby uczącej się ([[gender-bias-transfer-llm-writing|przenoszenie stronniczości płciowej w pisaniu wspomaganym przez modele językowe]]).
 
-**Dane, etykiety i infrastruktura.** Stronniczość jest obecna, zanim wytrenuje się jakikolwiek model. Gotowe narzędzia do wykrywania imion pomijały imiona afrykańskie przy recall 0,7647, a imiona azjatyckie przy 0,8640 wobec 0,9024 dla imion europejskich i 0,9091 dla amerykańskich; luki te wyeliminował model dostrojony ([[ji-de-identification-personally-identifiable-information-2025|Ji i wsp., 2025]]). Korpusy treningowe i tokenizacja strukturalnie stawiają w gorszej pozycji użytkowników języków niedoreprezentowanych ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), generowane przez modele językowe profile uczniów niosą regionalne i płciowe uprzedzenia, które propagują się w dół ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas i wsp., 2026]]), a etykiety prawdy podstawowej stojące za modelami zasługują na taką samą analizę jak same modele ([[ground-truth-reliability-aied|wiarygodność prawdy podstawowej]]).
+**Dane, etykiety i infrastruktura.** Stronniczość jest obecna, zanim wytrenuje się jakikolwiek model. Gotowe narzędzia do wykrywania imion pomijały imiona afrykańskie przy recall 0,7647, a imiona azjatyckie przy 0,8640 wobec 0,9024 dla imion europejskich i 0,9091 dla amerykańskich; luki te wyeliminował model dostrojony ([[ji-de-identification-personally-identifiable-information-2025|Ji i wsp., 2025]]). Dane treningowe i tokenizacja strukturalnie stawiają w gorszej pozycji użytkowników języków niedoreprezentowanych ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), generowane przez modele językowe profile uczniów niosą regionalne i płciowe uprzedzenia, które propagują się w dół ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas i wsp., 2026]]), a etykiety prawdy podstawowej stojące za modelami zasługują na taką samą analizę jak same modele ([[ground-truth-reliability-aied|wiarygodność prawdy podstawowej]]).
 
 **Narzędzia detekcji uderzają najmocniej w piszących wielojęzycznie.** Ponieważ [[ai-detection|detektory]] klasyfikują na podstawie przewidywalności tekstu, niska perplexja i formułowatość tekstu w języku dodatkowym wywołują fałszywe flagi „SI”: udokumentowane badania błędnie zaklasyfikowały duże części autentycznych esejów TOEFL pisanych przez osoby niebędące rodzimymi użytkownikami języka ([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier, 2026]]), a edycja pracy osoby nierodzimej przesuwała werdykty w obie strony — o 10,7 punktu mniejsze prawdopodobieństwo flagi przy jednym detektorze, o 5,8 punktu większe przy innym ([[park-style-confound-ai-detection-non-native-writing-2026|Park, Jeong i Kim, 2026]]).
 
@@ -56,8 +58,8 @@ Uprzedzenia i niesprawiedliwość w SI w edukacji to nie jeden problem. Badania 
 
 **Poprawki parytetu po fakcie.** Każde działanie w badaniu wczesnego ostrzegania albo redystrybuowało błędy, albo korygowało już uprzywilejowanych, albo osiągało parytet przez uczynienie grupy mniej widoczną. Naprawa potoku bije łatanie wyniku.
 
-**Jedno działanie zaradcze wykonane raz.** Stronniczość wraca przez dane, prompty, ocenianie i wdrożenie; badania pokazują strategie komplementarne (uczciwe cele treningowe, projektowanie promptów, niezmienniczość dialektu, ocenianie oddzielające rozumienie od języka, wyjaśnialność, nadzór człowieka) właśnie dlatego, że żadna pojedyncza poprawka nie obejmuje całego potoku ([[bias-mitigation]]).
+**Jedno działanie zaradcze wykonane raz.** Stronniczość wraca przez dane, prompty, ocenianie i wdrożenie; badania pokazują strategie komplementarne (uczciwe cele treningowe, projektowanie promptów, niezmienniczość dialektu, ocenianie oddzielające rozumienie od języka, wyjaśnialność, nadzór człowieka) właśnie dlatego, że żadna pojedyncza poprawka nie obejmuje całego potoku ([[bias-mitigation|łagodzenie stronniczości]]).
 
 ## Gdzie szukać głębiej
 
-[[bias-mitigation|Łagodzenie obciążeń]] obejmuje źródła i podejścia w całym potoku; [[equity-in-ai-education|równość w edukacji ze SI]] obejmuje wymiary dostępu, reprezentacji i wyników wraz z dowodami dla każdego z nich; [[automation-bias|obciążenie automatyzacją]] obejmuje błąd po stronie czytelnika — zbytnie zaufanie do stronniczej lub po prostu błędnej rekomendacji; a [[differential-effects-across-learner-groups|zróżnicowane efekty między grupami uczących się]] zbiera badania śledzące, jak to samo narzędzie różnie trafia do różnych grup.
+[[bias-mitigation|Łagodzenie stronniczości]] obejmuje źródła i podejścia w całym potoku; [[equity-in-ai-education|równość w edukacji ze SI]] obejmuje wymiary dostępu, reprezentacji i wyników wraz z dowodami dla każdego z nich; [[automation-bias|obciążenie automatyzacją]] obejmuje błąd po stronie czytelnika — zbytnie zaufanie do stronniczej lub po prostu błędnej rekomendacji; a [[differential-effects-across-learner-groups|zróżnicowane efekty między grupami uczących się]] zbiera badania śledzące, jak to samo narzędzie różnie trafia do różnych grup.

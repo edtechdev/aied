@@ -1,15 +1,17 @@
 ---
 title: "¿Cómo se manifiestan el sesgo y la inequidad de la IA en la educación, y qué podemos hacer al respecto?"
 created: "2026-11-06T01:50:00-05:00"
-updated: "2026-11-07T13:00:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_of: faqs/ai-bias-fairness-education
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -34,7 +36,7 @@ El sesgo y la inequidad en la IA educativa no son un solo problema. La investiga
 
 **Salida generativa: texto, imágenes y avatares.** Los modelos reproducen las normas dominantes a menos que se los examine explícitamente. Una revisión sistemática de 31 estudios sobre herramientas de texto a imagen en educación encontró imágenes que centraban de forma consistente figuras blancas, masculinas, occidentales, delgadas y sin discapacidad, y la diversidad de edad, cuerpo y capacidad estaba en gran medida ausente ([[bias-representation-text-to-image-education-2026|Alon et al., 2026]]). Los asistentes de formación de equipos encaminan a los estudiantes hacia experiencias distintas: tres LLM que asignaron 11.200 tareas de ingeniería de software enviaron a los hombres a Interface Design en lugar de Core Development un 80% menos a menudo que a las mujeres, y la nacionalidad alteró las asignaciones con independencia del mérito ([[genai-social-bias-software-engineering-education-2026|Entezami et al., 2026]]). Incluso las señales de identidad de un avatar cambian la confianza: los avatares blancos fueron valorados como más creíbles y competentes en dos experimentos (N = 396), mientras que los avatares de mujeres negras mayores fueron penalizados, con un efecto amplificado en tareas STEM ([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis y Kyriakidou-Zacharoudiou, 2026]]). Las herramientas de escritura pueden transferir el sesgo al trabajo de los propios estudiantes: un prompt con sesgo de género produce ensayos más estereotípicos en cuanto al género, de modo que el sesgo de la herramienta se convierte en la salida de quien aprende ([[gender-bias-transfer-llm-writing|transferencia de sesgo de género en la escritura asistida por LLM]]).
 
-**Datos, etiquetas e infraestructura.** El sesgo está presente antes de que se entrene ningún modelo. Las herramientas comerciales de detección de nombres pasaron por alto nombres africanos con una exhaustividad de 0,7647 y nombres asiáticos con 0,8640, frente a 0,9024 para nombres europeos y 0,9091 para nombres estadounidenses, unas brechas que un modelo ajustado eliminó ([[ji-de-identification-personally-identifiable-information-2025|Ji et al., 2025]]). Los corpus de entrenamiento y la tokenización desfavorecen estructuralmente a los hablantes de lenguas subrepresentadas ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), los perfiles de estudiantes generados por LLM llevan sesgos regionales y de género que se propagan aguas abajo ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al., 2026]]), y las etiquetas de verdad de referencia que hay detrás de los modelos merecen el mismo escrutinio que los modelos ([[ground-truth-reliability-aied|fiabilidad de la verdad de referencia]]).
+**Datos, etiquetas e infraestructura.** El sesgo está presente antes de que se entrene ningún modelo. Las herramientas comerciales de detección de nombres pasaron por alto nombres africanos con una exhaustividad de 0,7647 y nombres asiáticos con 0,8640, frente a 0,9024 para nombres europeos y 0,9091 para nombres estadounidenses, unas brechas que un modelo ajustado eliminó ([[ji-de-identification-personally-identifiable-information-2025|Ji et al., 2025]]). Los datos de entrenamiento y la tokenización desfavorecen estructuralmente a los hablantes de lenguas subrepresentadas ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), los perfiles de estudiantes generados por LLM llevan sesgos regionales y de género que se propagan aguas abajo ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al., 2026]]), y las etiquetas de verdad de referencia que hay detrás de los modelos merecen el mismo escrutinio que los modelos ([[ground-truth-reliability-aied|fiabilidad de la verdad de referencia]]).
 
 **Las herramientas de detección golpean más duro a los escritores multilingües.** Como los [[ai-detection|detectores]] clasifican según la predictibilidad textual, la baja perplejidad y la densidad de fórmulas de la escritura en una lengua adicional activan falsas marcas de «IA»: estudios documentados clasificaron erróneamente grandes proporciones de ensayos TOEFL auténticos de hablantes no nativos ([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier, 2026]]), y editar un trabajo de un hablante no nativo desplazó los veredictos en ambos sentidos: 10,7 puntos menos de probabilidad de ser marcado con un detector y 5,8 puntos más con otro ([[park-style-confound-ai-detection-non-native-writing-2026|Park, Jeong y Kim, 2026]]).
 

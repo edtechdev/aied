@@ -2,6 +2,8 @@
 title: "Hogyan segíthet a MI abban, hogy jobb visszajelzést adjak nagy léptékben?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
@@ -10,9 +12,9 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:19:08-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -28,9 +30,9 @@ ai_assist:
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-Hatodik hét. Egy rakás vázlat, egy rubrika, amelyben hisz, és egy növekvő gyanú, hogy a megjegyzései egyharmadát átfutják és elfelejtik. Egy kolléga megemlíti, hogy egy eszköz most egy órán belül kommentál minden vázlatot. A tanszéki ülésen válasz kell: ez fejlesztés, vagy gyorsabb módja annak, hogy olyan szöveget állítsunk elő, amit senki nem olvas el?
+Hatodik hét. Egy rakás vázlat, egy [[rubrics|rubrika]], amelyben hisz, és egy növekvő gyanú, hogy a megjegyzései egyharmadát átfutják és elfelejtik. Egy kolléga megemlíti, hogy egy eszköz most egy órán belül kommentál minden vázlatot. A tanszéki ülésen válasz kell: ez fejlesztés, vagy gyorsabb módja annak, hogy olyan szöveget állítsunk elő, amit senki nem olvas el?
 
-Íme a rövid válasz: a MI-visszajelzés a lefedettségben, az időszerűségben és a konzisztenciában érdemli ki a helyét, egy szűk sávon belül. A korrektúra szintű nyelvi munkát és a [[rubrics|rubrika]] vezette első körös megjegyzéseket érdemes automatizálni. Az elérés az olcsó rész. Egy klaszter-randomizált kísérletben 1 176 elsőéves egyetemi hallgatóval a reflektív és a hibrid tervezés felülmúlta a közvetlen MI-kritikát a késleltetett, MI nélküli [[transfer-of-learning|transzferben]]. Egy 70 diákos randomizált esszékísérletben a jobbra értékelt MI-visszajelzés nem termelt jobb átdolgozást, mint egy tapasztalt [[teacher-role|tanár]]é. Az dönti el az eredményt, mit tesz a diák egy megjegyzéssel, és a [[feedback-literacy|visszajelzés-írástudás]] választja el a nyerő diákokat azoktól, akik másolnak.
+Íme a rövid válasz: a MI-visszajelzés a lefedettségben, az időszerűségben és a konzisztenciában érdemli ki a helyét, egy szűk sávon belül. A korrektúra szintű nyelvi munkát és a rubrika vezette első körös megjegyzéseket érdemes automatizálni. Az elérés az olcsó rész. Egy klaszter-randomizált kísérletben 1 176 elsőéves egyetemi hallgatóval a reflektív és a hibrid tervezés felülmúlta a közvetlen MI-kritikát a késleltetett, MI nélküli [[transfer-of-learning|transzferben]]. Egy 70 diákos randomizált esszékísérletben a jobbra értékelt MI-visszajelzés nem termelt jobb átdolgozást, mint egy tapasztalt [[teacher-role|tanár]]é. Az dönti el az eredményt, mit tesz a diák egy megjegyzéssel, és a [[feedback-literacy|visszajelzés-írástudás]] választja el a nyerő diákokat azoktól, akik másolnak.
 
 ## A rövid változat
 

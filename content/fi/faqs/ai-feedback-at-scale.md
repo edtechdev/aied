@@ -2,6 +2,8 @@
 title: "Miten tekoäly voi auttaa minua antamaan parempaa palautetta suuressa mittakaavassa?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
@@ -10,9 +12,9 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:16:13-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -28,9 +30,9 @@ ai_assist:
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-On kuudes viikko. Sinulla on pino luonnoksia, rubriikki, johon uskot, ja kasvava epäilys siitä, että kolmannes kommenteistasi silmäillään ja unohdetaan. Kollega mainitsee, että työkalu kommentoi nyt jokaisen luonnoksen tunnin sisällä. Laitoksen kokous tarvitsee vastauksen: onko tämä parannus vai nopeampi tapa tuottaa tekstiä, jota kukaan ei lue?
+On kuudes viikko. Sinulla on pino luonnoksia, [[rubrics|rubriikki]], johon uskot, ja kasvava epäilys siitä, että kolmannes kommenteistasi silmäillään ja unohdetaan. Kollega mainitsee, että työkalu kommentoi nyt jokaisen luonnoksen tunnin sisällä. Laitoksen kokous tarvitsee vastauksen: onko tämä parannus vai nopeampi tapa tuottaa tekstiä, jota kukaan ei lue?
 
-Lyhyt vastaus kollegalle: tekoälypalaute ansaitsee paikkansa kattavuudessa, oikea-aikaisuudessa ja johdonmukaisuudessa, kapealla kaistalla. Oikolukuluokan kielityö ja [[rubrics|rubriikki]]ohjatut ensikommentit kannattaa automatisoida. Kattavuus on se halpa osa. Klusterisatunnaistetussa kokeessa, jossa oli 1 176 ensimmäisen vuoden opiskelijaa, reflektoivat ja hybridisuunnitelmat voittivat suoran tekoälykritiikin viivästetyssä, ilman tekoälyä tapahtuvassa [[transfer-of-learning|siirtämisessä]]. Satunnaistetussa esseekokeessa 70 opiskelijan kanssa paremmin arvioitu tekoälypalaute ei tuottanut parempia revisioita kuin kokeneen [[teacher-role|opettajan]] palaute. Se, mitä opiskelija tekee kommentilla, ratkaisee lopputuloksen, ja [[feedback-literacy|palautelukutaito]] erottaa ne opiskelijat, jotka hyötyvät, niistä, jotka kopioivat.
+Lyhyt vastaus kollegalle: tekoälypalaute ansaitsee paikkansa kattavuudessa, oikea-aikaisuudessa ja johdonmukaisuudessa, kapealla kaistalla. Oikolukuluokan kielityö ja rubriikkiohjatut ensikommentit kannattaa automatisoida. Kattavuus on se halpa osa. Klusterisatunnaistetussa kokeessa, jossa oli 1 176 ensimmäisen vuoden opiskelijaa, reflektoivat ja hybridisuunnitelmat voittivat suoran tekoälykritiikin viivästetyssä, ilman tekoälyä tapahtuvassa [[transfer-of-learning|siirtämisessä]]. Satunnaistetussa esseekokeessa 70 opiskelijan kanssa paremmin arvioitu tekoälypalaute ei tuottanut parempia revisioita kuin kokeneen [[teacher-role|opettajan]] palaute. Se, mitä opiskelija tekee kommentilla, ratkaisee lopputuloksen, ja [[feedback-literacy|palautelukutaito]] erottaa ne opiskelijat, jotka hyötyvät, niistä, jotka kopioivat.
 
 ## Lyhyt versio
 

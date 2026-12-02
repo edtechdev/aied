@@ -2,14 +2,16 @@
 title: "میں جائزے کو کیسے نئے سرے سے ڈیزائن کروں تاکہ گریڈ اب بھی اس بارے میں کوئی قابلِ دفاع بات بتائے کہ طالب علم کیا جانتا ہے یا کیا کر سکتا ہے؟"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 foundations: [academic-integrity]
 assessment: [assessment, assessment-validity, authentic-assessment]
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-11-18T06:05:00-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:

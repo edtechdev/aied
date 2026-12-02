@@ -3,14 +3,16 @@ title: "Ako sa zaujatosť a nespravodlivosť AI prejavujú vo vzdelávaní a čo
 created: "2026-11-06T01:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: "faqs/ai-bias-fairness-education"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -34,7 +36,7 @@ Zaujatosť a nespravodlivosť v edukačnej AI nie sú jeden problém. Výskum do
 
 **Generatívny výstup: text, obrázky a avatary.** Modely reprodukujú dominantné normy, ak sa výslovne nekontrolujú. Systematický prehľad 31 štúdií nástrojov text-na-obraz vo vzdelávaní zistil, že obrázky dôsledne centrujú biele, mužské, západné, chudé postavy bez postihnutia, pričom rozmanitosť veku, tela a schopností väčšinou chýba ([[bias-representation-text-to-image-education-2026|Alon et al., 2026]]). Asistenti na tvorbu tímov smerujú študentov do odlišných skúseností: tri LLM, ktoré rozmiestnili 11 200 softvéroinžinierskych zadaní, posielali mužov na Interface Design namiesto Core Development aspoň o 80% menej často ako ženy a národnosť menila umiestnenia nezávisle od zásluh ([[genai-social-bias-software-engineering-education-2026|Entezami et al., 2026]]). Dokonca aj znaky identity avatara menia dôveru: biele avatary boli v dvoch experimentoch hodnotené ako dôveryhodnejšie a kompetentnejšie (N = 396), zatiaľ čo avatary starších černošských žien boli penalizované, pričom efekt sa zosilnil pri úlohách STEM ([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis and Kyriakidou-Zacharoudiou, 2026]]). Nástroje na písanie môžu preniesť zaujatosť do vlastnej práce študentov: rodovo zaujatý prompt produkuje viac rodovo stereotypných esejí, takže zaujatosť nástroja sa stáva výstupom študenta ([[gender-bias-transfer-llm-writing|prenos rodovej zaujatosti v písaní s pomocou LLM]]).
 
-**Dáta, označenia a infraštruktúra.** Zaujatosť je prítomná skôr, než sa vytrénuje akýkoľvek model. Hotové nástroje na detekciu mien vynechávali africké mená s recall 0,7647 a ázijské s 0,8640 oproti 0,9024 pre európske a 0,9091 pre americké mená; doladený model tieto medzery odstránil ([[ji-de-identification-personally-identifiable-information-2025|Ji et al., 2025]]). Tréningové korpusy a tokenizácia štrukturálne znevýhodňujú hovoriacich nedostatočne zastúpených jazykov ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), LLM-generované profily študentov nesú regionálne a rodové priority, ktoré sa šíria ďalej ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al., 2026]]), a označenia základnej pravdy za modelmi si zaslúžia rovnakú kontrolu ako samotné modely ([[ground-truth-reliability-aied|spoľahlivosť základnej pravdy]]).
+**Dáta, označenia a infraštruktúra.** Zaujatosť je prítomná skôr, než sa vytrénuje akýkoľvek model. Hotové nástroje na detekciu mien vynechávali africké mená s recall 0,7647 a ázijské s 0,8640 oproti 0,9024 pre európske a 0,9091 pre americké mená; doladený model tieto medzery odstránil ([[ji-de-identification-personally-identifiable-information-2025|Ji et al., 2025]]). Tréningové dáta a tokenizácia štrukturálne znevýhodňujú hovoriacich nedostatočne zastúpených jazykov ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), LLM-generované profily študentov nesú regionálne a rodové priority, ktoré sa šíria ďalej ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al., 2026]]), a označenia základnej pravdy za modelmi si zaslúžia rovnakú kontrolu ako samotné modely ([[ground-truth-reliability-aied|spoľahlivosť základnej pravdy]]).
 
 **Nástroje detekcie najviac zasahujú viacjazyčných pisateľov.** Keďže [[ai-detection|detektory]] klasifikujú podľa textovej predvídateľnosti, nízka perplexita a formulová hustota písania v ďalšom jazyku spúšťajú falošné signály „AI“: zdokumentované štúdie nesprávne klasifikovali veľké podiely autentických esejí TOEFL od nerodených hovoriacich ([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier, 2026]]), a úprava nerodeného textu posunula verdikty oboma smermi — o 10,7 bodu menšia pravdepodobnosť označenia pri jednom detektore, o 5,8 bodu väčšia pri inom ([[park-style-confound-ai-detection-non-native-writing-2026|Park, Jeong and Kim, 2026]]).
 
@@ -56,8 +58,8 @@ Zaujatosť a nespravodlivosť v edukačnej AI nie sú jeden problém. Výskum do
 
 **Dodatočné opravy parity.** Každá intervencia v štúdii včasného varovania buď prerozdelila chyby, alebo opravila už zvýhodnených, alebo dosiahla paritu tým, že skupinu urobila menej viditeľnou. Oprava pipeline poráža záplatu na výstupe.
 
-**Jedno zmiernenie vykonané raz.** Zaujatosť sa vracia cez dáta, prompty, skórovanie a nasadenie; výskum ukazuje komplementárne stratégie (spravodlivé tréningové ciele, dizajn promptov, dialektová invariantnosť, skórovanie, ktoré oddeľuje porozumenie od jazyka, vysvetliteľnosť, ľudský dohľad) práve preto, že žiadna jednotlivá oprava nepokrýva celý pipeline ([[bias-mitigation]]).
+**Jedno zmiernenie vykonané raz.** Zaujatosť sa vracia cez dáta, prompty, skórovanie a nasadenie; výskum ukazuje komplementárne stratégie (spravodlivé tréningové ciele, dizajn promptov, dialektová invariantnosť, skórovanie, ktoré oddeľuje porozumenie od jazyka, vysvetliteľnosť, ľudský dohľad) práve preto, že žiadna jednotlivá oprava nepokrýva celý pipeline ([[bias-mitigation|zmierňovanie zaujatosti]]).
 
 ## Kde ísť hlbšie
 
-Stránka [[bias-mitigation]] katalogizuje zdroje a prístupy zmierňovania naprieč pipeline; [[equity-in-ai-education]] pokrýva dimenzie prístupu, zastúpenia a výsledkov s dôkazmi pre každú z nich; [[automation-bias]] pokrýva zlyhanie na strane čitateľa — prílišnú dôveru voči zaujatému alebo jednoducho nesprávnemu odporúčaniu; a [[differential-effects-across-learner-groups]] zhromažďuje štúdie, ktoré sledujú, ako ten istý nástroj dopadá na rôzne skupiny odlišne.
+Stránka [[bias-mitigation|zmierňovanie zaujatosti]] katalogizuje zdroje a prístupy zmierňovania naprieč pipeline; [[equity-in-ai-education|rovnosť]] pokrýva dimenzie prístupu, zastúpenia a výsledkov s dôkazmi pre každú z nich; [[automation-bias|automatizačná zaujatosť]] pokrýva zlyhanie na strane čitateľa — prílišnú dôveru voči zaujatému alebo jednoducho nesprávnemu odporúčaniu; a [[differential-effects-across-learner-groups|rozdielne účinky naprieč skupinami študentov]] zhromažďuje štúdie, ktoré sledujú, ako ten istý nástroj dopadá na rôzne skupiny odlišne.

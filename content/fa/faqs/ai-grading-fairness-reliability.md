@@ -1,9 +1,11 @@
 ---
 title: "آیا می‌توانم از هوش مصنوعی برای نمره‌دهی منصفانه و قابل اعتماد به کار دانشجویان استفاده کنم؟"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
+connected_videos: [demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle]
 weight: 84
 technology: [generative-ai, llm, human-in-the-loop-ai]
 assessment: [automated-assessment, assessment-validity, ai-feedback-quality, summative-assessment, feedback]
@@ -12,7 +14,7 @@ research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
 translation_of: "faqs/ai-grading-fairness-reliability"
-source_updated: "2026-11-29T08:20:00-05:00"
+source_updated: "2026-12-02T10:05:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:

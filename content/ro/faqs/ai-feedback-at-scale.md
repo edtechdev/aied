@@ -2,6 +2,8 @@
 title: "Cum mă poate ajuta IA să ofer feedback mai bun la scară largă?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
@@ -10,9 +12,9 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-29T16:13:07-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -146,6 +148,6 @@ Evaluările de satisfacție îți spun că comentariile sunt exacte. În pilotul
 
 ## Încotro mai departe
 
-[[feedback]] este conceptul umbrelă pentru întregul sistem: oferire, buclă, preluare și context de evaluare. [[ai-feedback-quality|Calitatea feedbackului de IA]] acoperă ce face comentariile generate exacte, utile, la timp și solide pedagogic, iar această pagină este mijlocul practic, despre ce combinații ale acestor părți produc feedback mai bun la scară.
+[[feedback]] este conceptul umbrelă pentru întregul sistem: oferire, buclă, preluare și context de evaluare. [[ai-feedback-quality|Calitatea feedbackului de IA]] acoperă ce face comentariile generate exacte, utile, la timp și solide pedagogic, iar întrebarea practică este ce combinații ale acestor părți produc feedback mai bun la scară.
 
 Întrebările despre ce ar trebui să însemne o notă odată ce IA este implicată, inclusiv substituirea constructului, dovezile de proces autentificate și regulile de integritate, aparțin de [[redesign-assessment-ai-era|reproiectarea evaluării în era IA]] și de [[assessment-validity|validitatea evaluării]], nu de aici. Pentru cazul special al instruirii în scriere, vezi [[writing-instruction-ai-best-practices|bunele practici pentru instruirea în scriere în contextul IA]].

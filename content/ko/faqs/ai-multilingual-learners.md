@@ -1,9 +1,11 @@
 ---
 title: "AI가 다국어 학습자의 지식을 오판하지 않고 목소리를 지우지 않으면서 도울 수 있을까요?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:43:03-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -12,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
@@ -73,7 +75,7 @@ ai_assist:
 
 ## 학생의 의미와 목소리를 보호하십시오
 
-다시 쓰기를 요청하기 전에 표적화된 도움을 요청하십시오. 전체 다시 쓰기는 학생의 사고가 페이지에서 떠나는 지점이기 때문입니다. 가르칠 만한 요청은 이렇습니다. "내 의미가 불분명한 곳 두 군데를 찾아 줘. 문제를 설명하고 선택지를 제시해. 내 예시는 유지하고 주장을 추가하지 마." 그다음 학생이 고릅니다.
+다시 쓰기를 요청하기 전에 표적화된 도움을 요청하십시오. 전체 다시 쓰기는 학생의 사고가 초안에서 떠나는 지점이기 때문입니다. 가르칠 만한 요청은 이렇습니다. "내 의미가 불분명한 곳 두 군데를 찾아 줘. 문제를 설명하고 선택지를 제시해. 내 예시는 유지하고 주장을 추가하지 마." 그다음 학생이 고릅니다.
 
 작업을 학생에게 남기는 순서는 다음과 같습니다.
 

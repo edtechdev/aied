@@ -1,13 +1,13 @@
 ---
 title: "Comment repenser l'évaluation pour qu'une note me dise encore quelque chose de défendable sur ce que l'étudiant sait ou sait faire ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 weight: 84
 audience: [instructors, assessment designers]
 foundations: [academic-integrity]
 assessment: [assessment, assessment-validity, authentic-assessment]
-source_updated: "2026-11-18T06:05:00-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/redesign-assessment-ai-era
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -30,6 +30,8 @@ ai_assist:
     agent: hermes-agent
 
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*

@@ -3,14 +3,16 @@ title: "Cum apar părtinirea și nedreptatea IA în educație și ce putem face 
 created: "2026-11-06T01:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
-updated: "2026-11-15T16:17:19-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: "faqs/ai-bias-fairness-education"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -34,7 +36,7 @@ Părtinirea și nedreptatea în IA educațională nu sunt o singură problemă. 
 
 **Rezultat generativ: text, imagini și avatare.** Modelele reproduc normele dominante dacă nu sunt verificate explicit. O revizuire sistematică a 31 de studii ale instrumentelor text-în-imagine în educație a constatat că imaginile centrau consecvent figuri albe, masculine, occidentale, slabe și fără dizabilități, cu diversitatea de vârstă, corp și capacitate în mare parte absentă ([[bias-representation-text-to-image-education-2026|Alon et al., 2026]]). Asistenții de formare a echipelor îi îndrumă pe studenți către experiențe diferite: trei LLM-uri care au plasat 11.200 de teme de inginerie software i-au trimis pe bărbați cu cel puțin 80% mai rar decât pe femei la Interface Design în loc de Core Development, iar naționalitatea a schimbat plasamentele independent de merit ([[genai-social-bias-software-engineering-education-2026|Entezami et al., 2026]]). Chiar și indiciile de identitate ale unui avatar schimbă încrederea: avatarele albe au fost evaluate ca mai credibile și mai competente în două experimente (N = 396), în timp ce avatarele femeilor negre în vârstă au fost penalizate, efectul fiind amplificat la sarcinile STEM ([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis and Kyriakidou-Zacharoudiou, 2026]]). Instrumentele de scriere pot transfera părtinirea în propria muncă a studenților: un prompt părtinitor pe gen produce eseuri mai stereotipice pe gen, așa că părtinirea instrumentului devine rezultatul cursantului ([[gender-bias-transfer-llm-writing|transferul părtinirii de gen în scrierea asistată de LLM]]).
 
-**Date, etichete și infrastructură.** Părtinirea este prezentă înainte ca vreun model să fie antrenat. Instrumentele comerciale de detectare a numelor au ratat numele africane cu recall 0,7647 și numele asiatice cu 0,8640, față de 0,9024 pentru numele europene și 0,9091 pentru cele americane, decalaje pe care un model ajustat fin le-a eliminat ([[ji-de-identification-personally-identifiable-information-2025|Ji et al., 2025]]). Corpusurile de antrenare și tokenizarea dezavantajează structural vorbitorii limbilor subreprezentate ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), profilurile de cursanți generate de LLM poartă priorități regionale și de gen care se propagă în aval ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al., 2026]]), iar etichetele de adevăr de referință din spatele modelelor merită aceeași examinare ca modelele înseși ([[ground-truth-reliability-aied|fiabilitatea adevărului de referință]]).
+**Date, etichete și infrastructură.** Părtinirea este prezentă înainte ca vreun model să fie antrenat. Instrumentele comerciale de detectare a numelor au ratat numele africane cu recall 0,7647 și numele asiatice cu 0,8640, față de 0,9024 pentru numele europene și 0,9091 pentru cele americane, decalaje pe care un model ajustat fin le-a eliminat ([[ji-de-identification-personally-identifiable-information-2025|Ji et al., 2025]]). Datele de antrenare și tokenizarea dezavantajează structural vorbitorii limbilor subreprezentate ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), profilurile de cursanți generate de LLM poartă priorități regionale și de gen care se propagă în aval ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al., 2026]]), iar etichetele de adevăr de referință din spatele modelelor merită aceeași examinare ca modelele înseși ([[ground-truth-reliability-aied|fiabilitatea adevărului de referință]]).
 
 **Instrumentele de detectare îi lovesc cel mai tare pe scriitorii multilingvi.** Pentru că [[ai-detection|detectoarele]] clasifică după predictibilitatea textuală, perplexitatea scăzută și densitatea formulistică a scrierii într-o limbă suplimentară declanșează semnale false de „IA”: studii documentate au clasificat greșit mari părți din eseuri TOEFL autentice ale vorbitorilor non-nativi ([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier, 2026]]), iar editarea unei lucrări non-native a deplasat verdictele în ambele sensuri — cu 10,7 puncte mai puțin probabil să fie semnalată sub un detector, cu 5,8 puncte mai probabil sub altul ([[park-style-confound-ai-detection-non-native-writing-2026|Park, Jeong and Kim, 2026]]).
 
@@ -56,8 +58,8 @@ Părtinirea și nedreptatea în IA educațională nu sunt o singură problemă. 
 
 **Corecțiile de paritate post-hoc.** Fiecare intervenție din studiul de alertă timpurie fie a redistribuit erori, fie i-a corectat pe cei deja avantajați, fie a atins paritatea făcând un grup mai puțin vizibil. Repararea pipeline-ului bate patch-ul rezultatului.
 
-**O atenuare făcută o dată.** Părtinirea reintră prin date, prompturi, scorare și implementare; cercetarea arată strategii complementare (obiective de antrenare echitabile, design de prompturi, invarianță dialectală, scorare care separă înțelegerea de limbă, explicabilitate, supraveghere umană) exact pentru că nicio corecție unică nu acoperă pipeline-ul ([[bias-mitigation]]).
+**O atenuare făcută o dată.** Părtinirea reintră prin date, prompturi, scorare și implementare; cercetarea arată strategii complementare (obiective de antrenare echitabile, design de prompturi, invarianță dialectală, scorare care separă înțelegerea de limbă, explicabilitate, supraveghere umană) exact pentru că nicio corecție unică nu acoperă pipeline-ul ([[bias-mitigation|atenuarea părtinirii]]).
 
 ## Unde să mergi mai adânc
 
-Pagina [[bias-mitigation]] cataloghează surse și abordări de atenuare de-a lungul pipeline-ului; [[equity-in-ai-education]] acoperă dimensiunile de acces, reprezentare și rezultate cu dovezi pentru fiecare; [[automation-bias]] acoperă eșecul de partea cititorului — supraîncrederea într-o recomandare părtinitoare sau pur și simplu greșită; iar [[differential-effects-across-learner-groups]] adună studiile care urmăresc cum același instrument aterizează diferit pe grupuri diferite.
+Pagina [[bias-mitigation|atenuarea părtinirii]] cataloghează surse și abordări de atenuare de-a lungul pipeline-ului; [[equity-in-ai-education|echitatea]] acoperă dimensiunile de acces, reprezentare și rezultate cu dovezi pentru fiecare; [[automation-bias|părtinirea automatizării]] acoperă eșecul de partea cititorului — supraîncrederea într-o recomandare părtinitoare sau pur și simplu greșită; iar [[differential-effects-across-learner-groups|efectele diferențiale între grupurile de cursanți]] adună studiile care urmăresc cum același instrument aterizează diferit pe grupuri diferite.

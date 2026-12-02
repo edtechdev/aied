@@ -1,9 +1,11 @@
 ---
 title: "هوش مصنوعی چگونه می‌تواند از زبان‌آموزان چندزبانه پشتیبانی کند بی‌آنکه دانش آنان را نادرست ارزیابی کند یا صدایشان را از میان ببرد؟"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -19,7 +21,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "faqs/ai-multilingual-learners"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 ---
 

@@ -4,6 +4,9 @@ created: "2026-10-14T21:55:00-04:00"
 weight: 84
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+audience: [instructors, assessment designers]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 foundations: [academic-integrity]
 assessment: [assessment, assessment-validity, authentic-assessment]
 contributors: [editor]
@@ -20,9 +23,9 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-11-18T06:05:00-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 ---
 

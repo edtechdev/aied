@@ -1,9 +1,11 @@
 ---
 title: "Jak může AI podpořit vícejazyčné studenty, aniž by špatně posoudila jejich znalosti nebo setřela jejich hlas?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:19:30-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -12,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
@@ -120,6 +122,6 @@ Poskytněte použitelné alternativy. Studenti potřebují jasnou cestu k lidsk�
 
 ## Kam dál
 
-[[multilingual-learning]] je pojmová stránka pro jazyk, translanguaging a hodnocení v AI zprostředkované výuce a [[assessment-validity|validita hodnocení]] je standard pro to, zda skóre podporuje inferenci, kterou děláte. [[differential-effects-across-learner-groups]] pokrývá, jak hledat vzorce v podskupinách, místo abychom je předpokládali.
+[[multilingual-learning|vícejazyčné učení]] je pojmová stránka pro jazyk, translanguaging a hodnocení v AI zprostředkované výuce a [[assessment-validity|validita hodnocení]] je standard pro to, zda skóre podporuje inferenci, kterou děláte. [[differential-effects-across-learner-groups|rozdílné účinky napříč skupinami žáků]] pokrývá, jak hledat vzorce v podskupinách, místo abychom je předpokládali.
 
 Pro případ výuky psaní, kde je jazykem konstrukt, viz [[writing-instruction-ai-best-practices|osvědčené postupy pro výuku psaní]]. Pro to, zda lze automatizovanému skórování ve vašem prostředí vůbec věřit, viz [[ai-grading-fairness-reliability|hodnocení od AI]] a [[checking-whether-educational-ai-works|ověřování, zda vzdělávací AI funguje]].

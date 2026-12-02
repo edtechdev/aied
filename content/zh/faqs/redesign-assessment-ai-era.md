@@ -1,14 +1,16 @@
 ---
 title: "我该如何重新设计评价，使成绩仍然能够可靠地说明学生知道什么、能做什么？"
 created: "2026-09-22T19:50:48-04:00"
-updated: "2026-11-19T19:40:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 weight: 84
 audience: [instructors, assessment designers]
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 foundations: [academic-integrity]
 assessment: [assessment, assessment-validity, authentic-assessment]
-source_updated: "2026-11-18T06:05:00-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/redesign-assessment-ai-era
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]

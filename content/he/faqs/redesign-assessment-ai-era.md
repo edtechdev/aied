@@ -2,13 +2,16 @@
 title: "כיצד אתכנן מחדש הערכה כך שציון עדיין יגיד לי משהו הגני על מה שהסטודנט יודע או יכול לעשות?"
 created: "2026-10-12T21:30:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+audience: [instructors, assessment designers]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 foundations: [academic-integrity]
 assessment: [assessment, assessment-validity, authentic-assessment]
-updated: "2026-11-23T14:45:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-11-18T06:05:00-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:

@@ -3,14 +3,16 @@ title: "Jak se zkreslení a nespravedlnost AI projevují ve vzdělávání a co 
 created: "2026-11-06T01:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
-updated: "2026-11-15T16:16:44-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: "faqs/ai-bias-fairness-education"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -56,8 +58,8 @@ Zkreslení a nespravedlnost ve vzdělávací AI nejsou jediným problémem. Výz
 
 **Dodatečné opravy parity.** Každá intervence ve studii včasného varování buď přerozdělila chyby, nebo opravila už zvýhodněné, nebo dosáhla parity tím, že skupinu učinila méně viditelnou. Oprava pipeline je lepší než záplatování výstupu.
 
-**Jedno zmírnění provedené jednou.** Zkreslení se vrací daty, prompty, skórováním a nasazením; výzkum ukazuje doplňkové strategie (férové trénovací cíle, návrh promptů, dialektová invariance, skórování oddělující porozumění od jazyka, vysvětlitelnost, lidský dohled) právě proto, že žádná jednotlivá oprava nepokrývá celou pipeline ([[bias-mitigation]]).
+**Jedno zmírnění provedené jednou.** Zkreslení se vrací daty, prompty, skórováním a nasazením; výzkum ukazuje doplňkové strategie (férové trénovací cíle, návrh promptů, dialektová invariance, skórování oddělující porozumění od jazyka, vysvětlitelnost, lidský dohled) právě proto, že žádná jednotlivá oprava nepokrývá celou pipeline ([[bias-mitigation|zmírňování zkreslení]]).
 
 ## Kde jít hlouběji
 
-Stránka [[bias-mitigation]] katalogizuje zdroje a přístupy ke zmírnění napříč pipeline; [[equity-in-ai-education]] pokrývá dimenze přístupu, zastoupení a výsledků s důkazy pro každou; [[automation-bias]] pokrývá selhání na straně čtenáře — přehnanou důvěru ve zkreslené nebo jen chybné doporučení; a [[differential-effects-across-learner-groups]] shromažďuje studie, které sledují, jak stejný nástroj dopadá na různé skupiny různě.
+Stránka [[bias-mitigation|zmírňování zkreslení]] katalogizuje zdroje a přístupy ke zmírnění napříč pipeline; [[equity-in-ai-education|rovnost]] pokrývá dimenze přístupu, zastoupení a výsledků s důkazy pro každou; [[automation-bias|automatizační zkreslení]] pokrývá selhání na straně čtenáře — přehnanou důvěru ve zkreslené nebo jen chybné doporučení; a [[differential-effects-across-learner-groups|rozdílné účinky napříč skupinami žáků]] shromažďuje studie, které sledují, jak stejný nástroj dopadá na různé skupiny různě.

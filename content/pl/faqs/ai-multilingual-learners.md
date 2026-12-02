@@ -1,9 +1,11 @@
 ---
 title: "Jak AI może wspierać studentów wielojęzycznych, nie oceniając błędnie ich wiedzy i nie wymazując ich głosu?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:51:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -12,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
@@ -73,7 +75,7 @@ To zastosowania do pilotażu, a nie zweryfikowane interwencje. Narzędzie, któr
 
 ## Chroń znaczenie i głos studenta
 
-Proś o ukierunkowaną pomoc, zanim poprosisz o przepisanie, bo całe przepisanie to miejsce, w którym myślenie studenta schodzi z tekstu. Prośba warta nauczania: „Wskaż dwa miejsca, w których moje znaczenie jest niejasne. Wyjaśnij problem i zaproponuj opcje. Zachowaj moje przykłady i nie dodawaj twierdzeń”. Potem student wybiera.
+Proś o ukierunkowaną pomoc, zanim poprosisz o przepisanie, bo całe przepisanie to miejsce, w którym myślenie studenta schodzi ze szkicu. Prośba warta nauczania: „Wskaż dwa miejsca, w których moje znaczenie jest niejasne. Wyjaśnij problem i zaproponuj opcje. Zachowaj moje przykłady i nie dodawaj twierdzeń”. Potem student wybiera.
 
 Sekwencja, która zostawia pracę przy studencie:
 

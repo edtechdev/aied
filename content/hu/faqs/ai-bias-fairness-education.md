@@ -3,14 +3,16 @@ title: "Hogyan jelenik meg a MI torzítása és méltánytalansága az oktatásb
 created: "2026-11-06T01:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
-updated: "2026-11-15T16:21:23-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: "faqs/ai-bias-fairness-education"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -56,8 +58,8 @@ A torzítás és a méltánytalanság az oktatási MI-ben nem egyetlen probléma
 
 **Utólagos paritásjavítások.** A korai figyelmeztető tanulmány minden beavatkozása vagy újraelosztotta a hibákat, vagy a már előnyben lévőket korrigálta, vagy úgy érte el a paritást, hogy egy csoportot kevésbé láthatóvá tett. A folyamat javítása jobb, mint a kimenet foltozása.
 
-**Egy enyhítés egyszer.** A torzítás újra belép az adatokon, promptokon, osztályozáson és telepítésen keresztül; a kutatás komplementer stratégiákat mutat (tisztességes tanítási célok, prompttervezés, dialektus-invariancia, a megértést a nyelvtől elválasztó osztályozás, magyarázhatóság, emberi felügyelet), éppen azért, mert egyetlen javítás sem fedi le a folyamatot ([[bias-mitigation]]).
+**Egy enyhítés egyszer.** A torzítás újra belép az adatokon, promptokon, osztályozáson és telepítésen keresztül; a kutatás komplementer stratégiákat mutat (tisztességes tanítási célok, prompttervezés, dialektus-invariancia, a megértést a nyelvtől elválasztó osztályozás, magyarázhatóság, emberi felügyelet), éppen azért, mert egyetlen javítás sem fedi le a folyamatot ([[bias-mitigation|torzításmérséklés]]).
 
 ## Hová tovább
 
-A [[bias-mitigation]] oldal forrásokat és enyhítési megközelítéseket katalogizál a folyamat egészén; az [[equity-in-ai-education]] a hozzáférés, a reprezentáció és az eredmény dimenzióit fedi le, mindegyikhez bizonyítékkal; az [[automation-bias]] az olvasói oldal kudarcát fedi le — egy torzított vagy csupán téves ajánlás túlzott megbízását; a [[differential-effects-across-learner-groups]] pedig azokat a tanulmányokat gyűjti, amelyek nyomon követik, hogyan hat ugyanaz az eszköz másképp a különböző csoportokra.
+A [[bias-mitigation|torzításmérséklés]] oldal forrásokat és enyhítési megközelítéseket katalogizál a folyamat egészén; az [[equity-in-ai-education|esélyegyenlőség]] a hozzáférés, a reprezentáció és az eredmény dimenzióit fedi le, mindegyikhez bizonyítékkal; az [[automation-bias|automatizálási torzítás]] az olvasói oldal kudarcát fedi le — egy torzított vagy csupán téves ajánlás túlzott megbízását; a [[differential-effects-across-learner-groups|differenciális hatások a tanulócsoportok között]] pedig azokat a tanulmányokat gyűjti, amelyek nyomon követik, hogyan hat ugyanaz az eszköz másképp a különböző csoportokra.

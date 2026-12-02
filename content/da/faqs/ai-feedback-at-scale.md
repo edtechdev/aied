@@ -2,6 +2,8 @@
 title: "Hvordan kan AI hjælpe mig med at give bedre feedback i stor skala?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
@@ -10,9 +12,9 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-15T15:57:48-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -28,9 +30,9 @@ ai_assist:
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-Det er sjette uge. Du har en stak udkast, en rubrik du tror på, og en voksende mistanke om, at en tredjedel af dine kommentarer bliver skimmet og glemt. En kollega nævner, at et værktøj nu kommenterer hvert udkast inden for en time. Afdelingsmødet har brug for et svar: er det her en opgradering, eller en hurtigere måde at producere tekst, som ingen læser?
+Det er sjette uge. Du har en stak udkast, en [[rubrics|rubrik]] du tror på, og en voksende mistanke om, at en tredjedel af dine kommentarer bliver skimmet og glemt. En kollega nævner, at et værktøj nu kommenterer hvert udkast inden for en time. Afdelingsmødet har brug for et svar: er det her en opgradering, eller en hurtigere måde at producere tekst, som ingen læser?
 
-Det korte svar til en kollega: AI-feedback gør sig fortjent til sin plads på dækning, rettidighed og konsistens, inden for et snævert bånd. Sprogarbejde på korrekturlæsningsniveau og [[rubrics|rubrik]]styrede førstegangskommentarer er værd at automatisere. Rækkevidde er den billige del. I et klyngerandomiseret eksperiment med 1.176 førsteårsstuderende på bacheloruddannelser slog reflekterende og hybride design direkte AI-kritik på forsinket, AI-fri [[transfer-of-learning|transfer]]. I et randomiseret essayeksperiment med 70 studerende gav bedre bedømt AI-feedback ikke bedre revisioner end en erfaren [[teacher-role|undervisers]]. Det, en studerende gør med en kommentar, afgør udfaldet, og [[feedback-literacy|feedbackkompetence]] adskiller de studerende, der får noget ud af det, fra dem, der kopierer.
+Det korte svar til en kollega: AI-feedback gør sig fortjent til sin plads på dækning, rettidighed og konsistens, inden for et snævert bånd. Sprogarbejde på korrekturlæsningsniveau og rubrikstyrede førstegangskommentarer er værd at automatisere. Rækkevidde er den billige del. I et klyngerandomiseret eksperiment med 1.176 førsteårsstuderende på bacheloruddannelser slog reflekterende og hybride design direkte AI-kritik på forsinket, AI-fri [[transfer-of-learning|transfer]]. I et randomiseret essayeksperiment med 70 studerende gav bedre bedømt AI-feedback ikke bedre revisioner end en erfaren [[teacher-role|undervisers]]. Det, en studerende gør med en kommentar, afgør udfaldet, og [[feedback-literacy|feedbackkompetence]] adskiller de studerende, der får noget ud af det, fra dem, der kopierer.
 
 ## Den korte version
 

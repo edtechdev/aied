@@ -2,14 +2,16 @@
 title: "মূল্যায়ন কীভাবে পুনর্নকশা করব, যাতে একটি গ্রেড শিক্ষার্থী কী জানে বা কী করতে পারে সে সম্পর্কে রক্ষণযোগ্য কিছু বলে?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 foundations: [academic-integrity]
 assessment: [assessment, assessment-validity, authentic-assessment]
-updated: "2026-11-19T19:40:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-11-18T06:05:00-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:

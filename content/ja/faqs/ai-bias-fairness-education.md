@@ -3,14 +3,16 @@ title: "教育においてAIのバイアスと不公平はどのように現れ�
 created: "2026-11-06T01:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
-updated: "2026-11-15T15:43:36-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: "faqs/ai-bias-fairness-education"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -34,7 +36,7 @@ ai_assist:
 
 **生成的出力：テキスト、画像、アバター。** モデルは、明示的に確認されない限り、支配的な規範を再生産します。教育におけるテキストから画像へのツールに関する31研究の系統的レビューでは、画像が一貫して白人、男性、西洋、痩身、障害のない人物を中心にしており、年齢、体型、能力の多様性はほとんど存在しませんでした（[[bias-representation-text-to-image-education-2026|Alonら、2026年]]）。チーム編成アシスタントは、学生を異なる経験へと振り分けます。11,200件のソフトウェア工学の課題を配置した3つのLLMは、男性を女性より少なくとも80%低い頻度で、Interface Design ではなく Core Development へ送りました。また国籍は、能力とは独立に配置を変えました（[[genai-social-bias-software-engineering-education-2026|Entezamiら、2026年]]）。アバターの同一性の手がかりさえ信頼を変えます。2つの実験（N = 396）で白人のアバターはより信頼でき有能であると評価され、年配の黒人女性のアバターは不利に評価され、その効果はSTEMの課題で増幅しました（[[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis and Kyriakidou-Zacharoudiou、2026年]]）。執筆ツールは、バイアスを学生自身の作品へ移すことがあります。性別に偏ったプロンプトは、より性別ステレオタイプ的なエッセイを生むため、ツールのバイアスが学習者の出力になります（[[gender-bias-transfer-llm-writing|LLM支援執筆における性別バイアスの転移]]）。
 
-**データ、ラベル、インフラストラクチャ。** バイアスは、どのモデルが訓練されるよりも前に存在します。既製の姓名検出ツールは、アフリカ系の名前では再現率が 0.7647、アジア系では 0.8640 にとどまり、ヨーロッパ系の 0.9024、アメリカ系の 0.9091 と差がありましたが、この差は微調整したモデルが解消しました（[[ji-de-identification-personally-identifiable-information-2025|Jiら、2025年]]）。訓練コーパスとトークン化は、少数派の言語の話者を構造的に不利に扱い（[[structural-silence-underrepresented-language-ai-2026|Structural Silence]]）、LLMが生成した学習者プロファイルは地域的・ジェンダー的な事前分布を帯びて下流へ伝播します（[[lopez-pernas-llm-appropriate-student-support-2026|López-Pernasら、2026年]]）。モデルの背後にある正解ラベルも、モデル自体と同じ厳しさで検討されるべきです（[[ground-truth-reliability-aied|正解ラベルの信頼性]]）。
+**データ、ラベル、インフラストラクチャ。** バイアスは、どのモデルが訓練されるよりも前に存在します。既製の姓名検出ツールは、アフリカ系の名前では再現率が 0.7647、アジア系では 0.8640 にとどまり、ヨーロッパ系の 0.9024、アメリカ系の 0.9091 と差がありましたが、この差は微調整したモデルが解消しました（[[ji-de-identification-personally-identifiable-information-2025|Jiら、2025年]]）。訓練データとトークン化は、少数派の言語の話者を構造的に不利に扱い（[[structural-silence-underrepresented-language-ai-2026|Structural Silence]]）、LLMが生成した学習者プロファイルは地域的・ジェンダー的な事前分布を帯びて下流へ伝播します（[[lopez-pernas-llm-appropriate-student-support-2026|López-Pernasら、2026年]]）。モデルの背後にある正解ラベルも、モデル自体と同じ厳しさで検討されるべきです（[[ground-truth-reliability-aied|正解ラベルの信頼性]]）。
 
 **検出ツールは多言語の書き手に最も強く当たります。** [[ai-detection|検出器]]はテキストの予測可能性で分類するため、追加言語での執筆が持つ低いパープレキシティと定型的な密度が、誤った「AI」の印を引き起こします。記録された研究では、非母語話者による本物のTOEFLエッセイの大きな割合が誤分類され（[[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier、2026年]]）、非母語話者の論文を編集すると判定が両方向に動きました。ある検出器では印が付く確率が 10.7 ポイント下がり、別の検出器では 5.8 ポイント上がりました（[[park-style-confound-ai-detection-non-native-writing-2026|Park, Jeong and Kim、2026年]]）。
 

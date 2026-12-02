@@ -2,8 +2,10 @@
 title: "YZ Ölçekte Daha İyi Geri Bildirim Vermeme Nasıl Yardım Edebilir?"
 created: "2026-10-14T22:30:00-04:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
-updated: "2026-11-29T16:13:48-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 technology: [human-in-the-loop-ai]
 assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment]
@@ -12,7 +14,7 @@ research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:

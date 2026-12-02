@@ -3,14 +3,16 @@ title: "शिक्षा में AI पूर्वाग्रह और �
 created: "2026-11-06T01:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
-updated: "2026-11-15T16:03:53-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: "faqs/ai-bias-fairness-education"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -34,7 +36,7 @@ ai_assist:
 
 **जनरेटिव आउटपुट: पाठ, चित्र और अवतार।** मॉडल प्रभावी मानदंडों को दोहराते हैं जब तक स्पष्ट रूप से जाँच न की जाए। शिक्षा में टेक्स्ट-टू-इमेज उपकरणों के 31 अध्ययनों की व्यवस्थित समीक्षा ने पाया कि चित्र लगातार श्वेत, पुरुष, पश्चिमी, पतले और गैर-विकलांग आकृतियों को केंद्र में रखते थे, जबकि आयु, शरीर और क्षमता की विविधता बड़े भाग में अनुपस्थित थी ([[bias-representation-text-to-image-education-2026|Alon et al., 2026]])। टीम-गठन सहायक विद्यार्थियों को अलग-अलग अनुभवों में भेजते हैं: 11,200 सॉफ़्टवेयर-इंजीनियरिंग असाइनमेंट रखने वाले तीन LLM ने पुरुषों को महिलाओं की तुलना में Interface Design की ओर Core Development के बजाय कम से कम 80% कम बार भेजा, और राष्ट्रीयता ने योग्यता से स्वतंत्र रूप से स्थान बदले ([[genai-social-bias-software-engineering-education-2026|Entezami et al., 2026]])। अवतार के पहचान-संकेत भी विश्वास बदलते हैं: दो प्रयोगों (N = 396) में श्वेत अवतार अधिक विश्वसनीय और सक्षम आँके गए, जबकि वृद्ध काली महिला अवतारों को दंड मिला, और यह प्रभाव STEM कार्यों में और बढ़ा ([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis और Kyriakidou-Zacharoudiou, 2026]])। लेखन-उपकरण पूर्वाग्रह को विद्यार्थियों के अपने काम में स्थानांतरित कर सकते हैं: लैंगिक-पूर्वाग्रही प्रॉम्प्ट अधिक लैंगिक-रूढ़िवादी निबंध उत्पन्न करता है, इसलिए उपकरण का पूर्वाग्रह शिक्षार्थी का आउटपुट बन जाता है ([[gender-bias-transfer-llm-writing|LLM-सहायित लेखन में लैंगिक पूर्वाग्रह का स्थानांतरण]])।
 
-**डेटा, लेबल और अवसंरचना।** पूर्वाग्रह किसी मॉडल के प्रशिक्षण से पहले ही मौजूद होता है। ऑफ़-द-शेल्फ़ नाम-पहचान उपकरणों ने अफ़्रीकी नामों को 0.7647 रिकॉल और एशियाई नामों को 0.8640 पर छोड़ा, जबकि यूरोपीय के लिए 0.9024 और अमेरिकी के लिए 0.9091 था; एक फ़ाइन-ट्यून किए गए मॉडल ने ये अंतराल समाप्त कर दिए ([[ji-de-identification-personally-identifiable-information-2025|Ji et al., 2025]])। प्रशिक्षण-संग्रह और टोकनाइज़ेशन संरचनात्मक रूप से कम-प्रतिनिधित्व वाली भाषाओं के वक्ताओं को वंचित करते हैं ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), LLM-उत्पन्न शिक्षार्थी-प्रोफ़ाइल क्षेत्रीय और लैंगिक पूर्व-धारणाएँ ले जाती हैं जो आगे प्रसारित होती हैं ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al., 2026]]), और मॉडलों के पीछे के ग्राउंड-ट्रुथ लेबल भी उतनी ही जाँच के योग्य हैं जितने मॉडल स्वयं ([[ground-truth-reliability-aied|ग्राउंड-ट्रुथ विश्वसनीयता]])।
+**डेटा, लेबल और अवसंरचना।** पूर्वाग्रह किसी मॉडल के प्रशिक्षण से पहले ही मौजूद होता है। ऑफ़-द-शेल्फ़ नाम-पहचान उपकरणों ने अफ़्रीकी नामों को 0.7647 रिकॉल और एशियाई नामों को 0.8640 पर छोड़ा, जबकि यूरोपीय के लिए 0.9024 और अमेरिकी के लिए 0.9091 था; एक फ़ाइन-ट्यून किए गए मॉडल ने ये अंतराल समाप्त कर दिए ([[ji-de-identification-personally-identifiable-information-2025|Ji et al., 2025]])। प्रशिक्षण-डेटा और टोकनाइज़ेशन संरचनात्मक रूप से कम-प्रतिनिधित्व वाली भाषाओं के वक्ताओं को वंचित करते हैं ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), LLM-उत्पन्न शिक्षार्थी-प्रोफ़ाइल क्षेत्रीय और लैंगिक पूर्व-धारणाएँ ले जाती हैं जो आगे प्रसारित होती हैं ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al., 2026]]), और मॉडलों के पीछे के ग्राउंड-ट्रुथ लेबल भी उतनी ही जाँच के योग्य हैं जितने मॉडल स्वयं ([[ground-truth-reliability-aied|ग्राउंड-ट्रुथ विश्वसनीयता]])।
 
 **पहचान-उपकरण बहुभाषी लेखकों को सबसे अधिक चोट पहुँचाते हैं।** चूँकि [[ai-detection|पहचानकर्ता]] पाठ्य-पूर्वानुमेयता पर वर्गीकृत करते हैं, अतिरिक्त-भाषा लेखन की कम परप्लेक्सिटी और सूत्रबद्ध घनत्व झूठे "AI" झंडे बजाते हैं: दस्तावेज़ित अध्ययनों ने गैर-देशी वक्ताओं के प्रामाणिक TOEFL निबंधों के बड़े हिस्सों को गलत वर्गीकृत किया ([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier, 2026]]), और गैर-देशी पेपर संपादित करने से निर्णय दोनों दिशाओं में बदले — एक पहचानकर्ता के तहत झंडे बजने की संभावना 10.7 अंक कम, दूसरे के तहत 5.8 अंक अधिक ([[park-style-confound-ai-detection-non-native-writing-2026|Park, Jeong और Kim, 2026]])।
 

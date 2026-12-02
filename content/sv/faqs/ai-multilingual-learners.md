@@ -1,9 +1,11 @@
 ---
 title: "Hur kan AI stötta flerspråkiga studenter utan att felbedöma deras kunskaper eller sudda ut deras röst?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -12,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
@@ -55,7 +57,7 @@ Skriv ned beslutet där studenterna kan läsa det. Om studenter får översätta
 
 Bedömning är där evidensen blir skarpare och insatserna större. [[ai-scoring-language-bias-physics|Feser och Tschisgale (2026)]] jämförde elva metoder för automatisk poängsättning mot mänskliga expertpoäng för 116 gymnasieelevers fysikförklaringar och fann en systematisk underskattning av begreppslig förståelse för språkligt svagare förklaringar, i varje enskild metod. Designen isolerar mekanismen: samma begreppsliga innehåll, uttryckt i svagare prosa, fick lägre poäng. Det är inte ett påstående om något enskilt lands flerspråkiga studenter, och det är exakt det mönster som gör övergripande samstämmighet i poängsättning till en dålig diagnostik. En bedömare kan vara överens med mänskliga bedömare i genomsnitt och samtidigt fela i en konsekvent riktning för de studenter vars språk fortfarande utvecklas.
 
-Syntesen om [[multilingual-learning]] beskriver skrivscreeningforskning som visar flerspråkiga mönster av prediktiv bias som liknar mänskliga bedömningsbiaser. Läs de tre fynden tillsammans, och den operativa lärdomen är snäv: varken "AI tar bort mänsklig bias" eller "AI tillför språklig bias" är en användbar regel. Det du behöver är en kontroll av uppgiften, populationen och språket, vid den punkt där en poäng blir ett betyg.
+Syntesen om [[multilingual-learning|flerspråkigt lärande]] beskriver skrivscreeningforskning som visar flerspråkiga mönster av prediktiv bias som liknar mänskliga bedömningsbiaser. Läs de tre fynden tillsammans, och den operativa lärdomen är snäv: varken "AI tar bort mänsklig bias" eller "AI tillför språklig bias" är en användbar regel. Det du behöver är en kontroll av uppgiften, populationen och språket, vid den punkt där en poäng blir ett betyg.
 
 ## Ge verktyget en specifik stödjande roll
 
@@ -120,6 +122,6 @@ Tillhandahåll genomförbara alternativ. Studenter behöver en tydlig väg till 
 
 ## Vart du går härnäst
 
-[[multilingual-learning]] är begreppssidan för språk, translanguaging och bedömning i AI-förmedlad undervisning, och [[assessment-validity|bedömningsvaliditet]] är standarden för huruvida en poäng stöder den slutledning du gör. [[differential-effects-across-learner-groups]] täcker hur du letar efter delgruppsmönster i stället för att anta dem.
+[[multilingual-learning|flerspråkigt lärande]] är begreppssidan för språk, translanguaging och bedömning i AI-förmedlad undervisning, och [[assessment-validity|bedömningsvaliditet]] är standarden för huruvida en poäng stöder den slutledning du gör. [[differential-effects-across-learner-groups|differentiella effekter mellan elevgrupper]] täcker hur du letar efter delgruppsmönster i stället för att anta dem.
 
 För skrivundervisningsfallet där språket är konstrukten, se [[writing-instruction-ai-best-practices|bästa praxis för skrivundervisning]]. För huruvida automatisk poängsättning alls kan litas på i din miljö, se [[ai-grading-fairness-reliability|AI-bedömning]] och [[checking-whether-educational-ai-works|att kontrollera om en pedagogisk AI fungerar]].

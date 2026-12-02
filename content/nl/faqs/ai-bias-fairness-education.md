@@ -3,14 +3,16 @@ title: "Hoe komen bias en oneerlijkheid van AI in het onderwijs naar voren, en w
 created: "2026-11-06T01:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: "faqs/ai-bias-fairness-education"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -22,7 +24,7 @@ ai_assist:
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-Bias en oneerlijkheid in onderwijs-AI zijn niet één probleem. Het onderzoek in deze kennisbank documenteert bias die op bijna elke fase van het leven van een systeem binnenkomt — trainingsdata, modelgedrag, [[prompt-engineering|prompts]], scoring, feedback, toewijzingsbeslissingen en de infrastructuur eronder — en treft docenten, ontwikkelaars, onderzoekers en beheerders verschillend. Het patroon over het geheel is consistent genoeg om het ronduit te zeggen: vraag om cijfers per subgroep, niet om gemiddelden; definieer „benadeeld” op basis van uitkomsten, niet op basis van groepsgrootte; en behandel eerlijkheid als iets wat u ontwerpt en auditeert, niet als iets wat u achteraf vastschroeft.
+Bias en oneerlijkheid in onderwijs-AI zijn niet één probleem. Het onderzoek documenteert bias die op bijna elke fase van het leven van een systeem binnenkomt — trainingsdata, modelgedrag, [[prompt-engineering|prompts]], scoring, feedback, toewijzingsbeslissingen en de infrastructuur eronder — en treft docenten, ontwikkelaars, onderzoekers en beheerders verschillend. Het patroon over het geheel is consistent genoeg om het ronduit te zeggen: vraag om cijfers per subgroep, niet om gemiddelden; definieer „benadeeld” op basis van uitkomsten, niet op basis van groepsgrootte; en behandel eerlijkheid als iets wat u ontwerpt en auditeert, niet als iets wat u achteraf vastschroeft.
 
 ## Waar bias en oneerlijkheid opduiken
 
@@ -34,7 +36,7 @@ Bias en oneerlijkheid in onderwijs-AI zijn niet één probleem. Het onderzoek in
 
 **Generatieve output: tekst, afbeeldingen en avatars.** Modellen reproduceren dominante normen tenzij ze expliciet worden gecontroleerd. Een systematische review van 31 studies naar tekst-naar-afbeelding-hulpmiddelen in het onderwijs vond dat afbeeldingen consistent witte, mannelijke, westerse, magere en niet-gehandicapte figuren centraal stelden, waarbij diversiteit in leeftijd, lichaam en bekwaamheid grotendeels ontbrak ([[bias-representation-text-to-image-education-2026|Alon et al., 2026]]). Assistenten voor teamvorming sturen studenten naar verschillende ervaringen: drie LLM's die 11.200 software-engineeringopdrachten plaatsten, stuurden mannen minstens 80% minder vaak dan vrouwen naar Interface Design in plaats van Core Development, en nationaliteit verschoof plaatsingen onafhankelijk van verdienste ([[genai-social-bias-software-engineering-education-2026|Entezami et al., 2026]]). Zelfs de identiteitssignalen van een avatar veranderen vertrouwen: witte avatars werden in twee experimenten als geloofwaardiger en competenter beoordeeld (N = 396), terwijl oudere zwarte vrouwelijke avatars werden benadeeld, met het effect versterkt bij STEM-taken ([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis en Kyriakidou-Zacharoudiou, 2026]]). Schrijfhulpmiddelen kunnen bias overdragen naar het werk van studenten zelf: een gendergebiaste prompt levert meer genderstereotiepe essays op, zodat de bias van het hulpmiddel de output van de lerende wordt ([[gender-bias-transfer-llm-writing|overdracht van genderbias bij LLM-ondersteund schrijven]]).
 
-**Data, labels en infrastructuur.** Bias is aanwezig voordat er een model wordt getraind. Kant-en-klare naamdetectiehulpmiddelen misten Afrikaanse namen bij recall 0,7647 en Aziatische namen bij 0,8640 tegen 0,9024 voor Europese en 0,9091 voor Amerikaanse namen, lacunes die een fijn-afgesteld model elimineerde ([[ji-de-identification-personally-identifiable-information-2025|Ji et al., 2025]]). Trainingscorpora en tokenisatie benadelen sprekers van ondervertegenwoordigde talen structureel ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), door LLM's gegenereerde leerlingprofielen dragen regionale en gegenderde prioriteiten die zich stroomafwaarts voortplanten ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al., 2026]]), en de ground-truthlabels achter modellen verdienen dezelfde kritische blik als de modellen zelf ([[ground-truth-reliability-aied|betrouwbaarheid van ground truth]]).
+**Data, labels en infrastructuur.** Bias is aanwezig voordat er een model wordt getraind. Kant-en-klare naamdetectiehulpmiddelen misten Afrikaanse namen bij recall 0,7647 en Aziatische namen bij 0,8640 tegen 0,9024 voor Europese en 0,9091 voor Amerikaanse namen, lacunes die een fijn-afgesteld model elimineerde ([[ji-de-identification-personally-identifiable-information-2025|Ji et al., 2025]]). Trainingsdata en tokenisatie benadelen sprekers van ondervertegenwoordigde talen structureel ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), door LLM's gegenereerde leerlingprofielen dragen regionale en gegenderde prioriteiten die zich stroomafwaarts voortplanten ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al., 2026]]), en de ground-truthlabels achter modellen verdienen dezelfde kritische blik als de modellen zelf ([[ground-truth-reliability-aied|betrouwbaarheid van ground truth]]).
 
 **Detectiehulpmiddelen treffen meertalige schrijvers het hardst.** Omdat [[ai-detection|detectoren]] classificeren op tekstuele voorspelbaarheid, lokken de lage perplexiteit en formuleachtige dichtheid van schrijven in een aanvullende taal valse „AI”-signalen uit: gedocumenteerde studies classificeerden grote delen van authentieke TOEFL-essays van niet-moedertaalsprekers verkeerd ([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier, 2026]]), en het bewerken van een niet-moedertaalpaper verschoof de uitslagen beide kanten op — 10,7 punt minder kans om te worden gemarkeerd onder de ene detector, 5,8 punt meer onder een andere ([[park-style-confound-ai-detection-non-native-writing-2026|Park, Jeong en Kim, 2026]]).
 
@@ -56,8 +58,8 @@ Bias en oneerlijkheid in onderwijs-AI zijn niet één probleem. Het onderzoek in
 
 **Post-hoc pariteitsfixes.** Elke interventie in de vroegtijdige-waarschuwingsstudie herverdeelde fouten, corrigeerde de al bevoordeelden, of bereikte pariteit door een groep minder zichtbaar te maken. De pijplijn repareren verslaat het pleisteren van de output.
 
-**Eén mitigatie, één keer gedaan.** Bias komt opnieuw binnen via data, prompts, scoring en implementatie; het onderzoek toont complementaire strategieën (eerlijke trainingsdoelstellingen, promptontwerp, dialectinvariantie, scoring die begrip van taal scheidt, verklaarbaarheid, menselijk toezicht) juist omdat geen enkele fix de hele pijplijn dekt ([[bias-mitigation]]).
+**Eén mitigatie, één keer gedaan.** Bias komt opnieuw binnen via data, prompts, scoring en implementatie; het onderzoek toont complementaire strategieën (eerlijke trainingsdoelstellingen, promptontwerp, dialectinvariantie, scoring die begrip van taal scheidt, verklaarbaarheid, menselijk toezicht) juist omdat geen enkele fix de hele pijplijn dekt ([[bias-mitigation|mitigatie van bias]]).
 
 ## Waar u dieper kunt gaan
 
-De pagina [[bias-mitigation]] catalogiseert bronnen en mitigatiebenaderingen over de hele pijplijn; [[equity-in-ai-education]] behandelt de dimensies toegang, representatie en uitkomst met bewijs voor elk daarvan; [[automation-bias]] behandelt de fout aan de lezerskant — te veel vertrouwen in een gebiaste of simpelweg verkeerde aanbeveling; en [[differential-effects-across-learner-groups]] verzamelt de studies die nagaan hoe hetzelfde hulpmiddel verschillend neerslaat bij verschillende groepen.
+De pagina [[bias-mitigation|mitigatie van bias]] catalogiseert bronnen en mitigatiebenaderingen over de hele pijplijn; [[equity-in-ai-education|rechtvaardigheid]] behandelt de dimensies toegang, representatie en uitkomst met bewijs voor elk daarvan; [[automation-bias|automatiseringsbias]] behandelt de fout aan de lezerskant — te veel vertrouwen in een gebiaste of simpelweg verkeerde aanbeveling; en [[differential-effects-across-learner-groups|differentiële effecten tussen groepen lerenden]] verzamelt de studies die nagaan hoe hetzelfde hulpmiddel verschillend neerslaat bij verschillende groepen.

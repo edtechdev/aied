@@ -3,14 +3,16 @@ title: "Eğitimde YZ Yanlılığı ve Adaletsizliği Nasıl Ortaya Çıkar ve Bu
 created: "2026-11-06T01:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: "faqs/ai-bias-fairness-education"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -34,7 +36,7 @@ Eğitimde YZ yanlılığı ve adaletsizliği tek bir sorun değildir. Araştırm
 
 **Üretken çıktı: metin, görsel ve avatarlar.** Modeller, açıkça denetlenmedikçe baskın normları yeniden üretir. Eğitimde metinden görsele araçlar üzerine 31 çalışmanın sistematik incelemesi, görsellerin tutarlı biçimde beyaz, erkek, Batılı, zayıf ve engelsiz figürleri merkeze aldığını, yaş, beden ve yetenek çeşitliliğinin büyük ölçüde eksik olduğunu buldu ([[bias-representation-text-to-image-education-2026|Alon ve ark., 2026]]). Ekip oluşturma asistanları öğrencileri farklı deneyimlere yönlendirir: 11.200 yazılım mühendisliği ödevini yerleştiren üç LLM, erkekleri Arayüz Tasarımına kadınlardan en az %80 daha az sıklıkla gönderdi, milliyet ise yerleştirmeleri liyakatten bağımsız olarak kaydırdı ([[genai-social-bias-software-engineering-education-2026|Entezami ve ark., 2026]]). Bir avatarın kimlik ipuçları bile güveni değiştirir: iki deneyde (N = 396) beyaz avatarlar daha güvenilir ve yetkin bulundu, yaşlı siyah kadın avatarlar ise cezalandırıldı ve etki STEM görevlerinde daha da güçlendi ([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis ve Kyriakidou-Zacharoudiou, 2026]]). Yazma araçları yanlılığı öğrencilerin kendi işlerine aktarabilir: cinsiyet yanlılığı taşıyan bir istem daha fazla cinsiyet kalıp yargısı içeren denemeler üretir, böylece aracın yanlılığı öğrencinin çıktısı olur ([[gender-bias-transfer-llm-writing|LLM destekli yazmada cinsiyet yanlılığı aktarımı]]).
 
-**Veri, etiketler ve altyapı.** Yanlılık herhangi bir model eğitilmeden önce vardır. Hazır ad algılama araçları Afrika adlarını 0,7647 geri çağırma ile, Asya adlarını 0,8640 ile kaçırdı; bu oranlar Avrupa adları için 0,9024 ve Amerikan adları için 0,9091 idi ve ince ayarlı bir model bu farkları ortadan kaldırdı ([[ji-de-identification-personally-identifiable-information-2025|Ji ve ark., 2025]]). Eğitim derlemleri ve tokenizasyon, yeterince temsil edilmeyen dillerin konuşurlarını yapısal olarak dezavantajlı konuma sokar ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), LLM tarafından üretilen öğrenci profilleri aşağı akışa yayılan bölgesel ve cinsiyetli ön yargılar taşır ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas ve ark., 2026]]) ve modellerin arkasındaki gerçek referans etiketleri de modellerin kendisi kadar denetlenmeyi hak eder ([[ground-truth-reliability-aied|gerçek referans güvenilirliği]]).
+**Veri, etiketler ve altyapı.** Yanlılık herhangi bir model eğitilmeden önce vardır. Hazır ad algılama araçları Afrika adlarını 0,7647 geri çağırma ile, Asya adlarını 0,8640 ile kaçırdı; bu oranlar Avrupa adları için 0,9024 ve Amerikan adları için 0,9091 idi ve ince ayarlı bir model bu farkları ortadan kaldırdı ([[ji-de-identification-personally-identifiable-information-2025|Ji ve ark., 2025]]). Eğitim verisi ve tokenizasyon, yeterince temsil edilmeyen dillerin konuşurlarını yapısal olarak dezavantajlı konuma sokar ([[structural-silence-underrepresented-language-ai-2026|Structural Silence]]), LLM tarafından üretilen öğrenci profilleri aşağı akışa yayılan bölgesel ve cinsiyetli ön yargılar taşır ([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas ve ark., 2026]]) ve modellerin arkasındaki gerçek referans etiketleri de modellerin kendisi kadar denetlenmeyi hak eder ([[ground-truth-reliability-aied|gerçek referans güvenilirliği]]).
 
 **Algılama araçları en çok çok dilli yazarları vurur.** [[ai-detection|Algılayıcılar]] metinsel öngörülebilirliğe göre sınıflandırdığı için, ek dilde yazmanın düşük şaşkınlığı ve formül yoğunluğu yanlış "YZ" işaretlerini tetikler: belgelenmiş çalışmalar, ana dili olmayan konuşurların gerçek TOEFL denemelerinin büyük bir kısmını yanlış sınıflandırdı ([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier, 2026]]) ve ana dili olmayan bir makaleyi düzenlemek kararları iki yöne de kaydırdı — bir algılayıcıda işaretlenme olasılığı 10,7 puan azaldı, diğerinde 5,8 puan arttı ([[park-style-confound-ai-detection-non-native-writing-2026|Park, Jeong ve Kim, 2026]]).
 

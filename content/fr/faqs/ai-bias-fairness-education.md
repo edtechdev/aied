@@ -2,14 +2,16 @@
 created: "2026-11-06T01:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
 title: "Comment les biais et l'iniquité de l'IA se manifestent-ils en éducation, et que pouvons-nous y faire ?"
-updated: "2026-11-13T19:05:00-05:00"
-source_updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-02T20:30:00-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_of: faqs/ai-bias-fairness-education
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
@@ -21,7 +23,7 @@ ai_assist:
 ---
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-Les biais et l'iniquité dans l'IA éducative ne forment pas un problème unique. La recherche de cette base de connaissances documente des biais qui entrent à presque toutes les étapes de la vie d'un système — données d'entraînement, comportement du modèle, [[prompt-engineering|invites]], notation, rétroaction, décisions d'allocation et infrastructure qui les sous-tend — et ils touchent différemment les enseignants, les développeurs, les chercheurs et les administrateurs. Le schéma qui traverse l'ensemble est assez cohérent pour être énoncé simplement : demandez des chiffres par sous-groupe, pas des moyennes ; définissez « défavorisé » par les résultats, pas par la taille du groupe ; et traitez l'équité comme quelque chose que l'on conçoit et que l'on audite, pas comme quelque chose que l'on ajoute après coup.
+Les biais et l'iniquité dans l'IA éducative ne forment pas un problème unique. La recherche documente des biais qui entrent à presque toutes les étapes de la vie d'un système — données d'entraînement, comportement du modèle, [[prompt-engineering|invites]], notation, rétroaction, décisions d'allocation et infrastructure qui les sous-tend — et ils touchent différemment les enseignants, les développeurs, les chercheurs et les administrateurs. Le schéma qui traverse l'ensemble est assez cohérent pour être énoncé simplement : demandez des chiffres par sous-groupe, pas des moyennes ; définissez « défavorisé » par les résultats, pas par la taille du groupe ; et traitez l'équité comme quelque chose que l'on conçoit et que l'on audite, pas comme quelque chose que l'on ajoute après coup.
 
 ## Où les biais et l'iniquité se manifestent
 

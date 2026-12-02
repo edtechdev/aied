@@ -3,14 +3,16 @@ title: "Miten tekoälyn harha ja epäoikeudenmukaisuus näkyvät koulutuksessa, 
 created: "2026-11-06T01:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_videos: [ai-in-the-feedback-loop]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, inclusive-learning]
 audience: [instructors, administrators, software developers, researchers]
-updated: "2026-11-15T16:17:38-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: "faqs/ai-bias-fairness-education"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -56,8 +58,8 @@ Harha ja epäoikeudenmukaisuus koulutuksen tekoälyssä eivät ole yksi ongelma.
 
 **Jälkikäteiset pariteettikorjaukset.** Jokainen varhaisvaroitus­tutkimuksen interventio joko jakoi virheet uudelleen, korjasi jo etuoikeutettuja tai saavutti pariteetin tekemällä ryhmästä vähemmän näkyvän. Putken korjaaminen voittaa tuotoksen paikkaamisen.
 
-**Yksi lievennys kerran.** Harha palaa datan, kehotteiden, arvostelun ja käyttöönoton kautta; tutkimus osoittaa täydentäviä strategioita (oikeudenmukaiset koulutustavoitteet, kehotesuunnittelu, murreinvarianssi, arvostelu, joka erottaa ymmärryksen kielestä, selitettävyys, ihmisvalvonta) juuri siksi, ettei mikään yksittäinen korjaus kata putkea ([[bias-mitigation]]).
+**Yksi lievennys kerran.** Harha palaa datan, kehotteiden, arvostelun ja käyttöönoton kautta; tutkimus osoittaa täydentäviä strategioita (oikeudenmukaiset koulutustavoitteet, kehotesuunnittelu, murreinvarianssi, arvostelu, joka erottaa ymmärryksen kielestä, selitettävyys, ihmisvalvonta) juuri siksi, ettei mikään yksittäinen korjaus kata putkea ([[bias-mitigation|harhan lievennys]]).
 
 ## Minne seuraavaksi
 
-[[bias-mitigation]]-sivu luetteloi lähteet ja lievennysmenetelmät putken läpi; [[equity-in-ai-education]] kattaa pääsyn, edustuksen ja tulosten ulottuvuudet kullekin todisteineen; [[automation-bias]] kattaa lukijan puolen epäonnistumisen — harhaiseen tai pelkästään väärään suositukseen liiallisen luottamisen; ja [[differential-effects-across-learner-groups]] kokoaa tutkimukset, jotka jäljittävät, miten sama työkalu laskeutuu eri tavoin eri ryhmille.
+[[bias-mitigation|harhan lievennys]]-sivu luetteloi lähteet ja lievennysmenetelmät putken läpi; [[equity-in-ai-education|tasa-arvo]] kattaa pääsyn, edustuksen ja tulosten ulottuvuudet kullekin todisteineen; [[automation-bias|automaatioharha]] kattaa lukijan puolen epäonnistumisen — harhaiseen tai pelkästään väärään suositukseen liiallisen luottamisen; ja [[differential-effects-across-learner-groups|vaikutusten erot oppijaryhmien välillä]] kokoaa tutkimukset, jotka jäljittävät, miten sama työkalu laskeutuu eri tavoin eri ryhmille.

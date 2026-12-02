@@ -1,9 +1,11 @@
 ---
 title: "Hogyan támogathatja a MI a többnyelvű tanulókat anélkül, hogy félreítélné a tudásukat vagy eltörölné a hangjukat?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:17:55-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -12,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
@@ -73,7 +75,7 @@ Ezek pilotálandó használatok, nem érvényesített beavatkozások. Egy eszkö
 
 ## Védje a diák jelentését és hangját
 
-Célzott segítséget kérjen, mielőtt átírást kér, mert a teljes átírás az, ahol a diák gondolkodása elhagyja a szöveget. Egy kérés, amelyet érdemes megtanítani: „Azonosíts két helyet, ahol a jelentésem homályos. Magyarázd el a problémát, és ajánlj lehetőségeket. Tartsd meg a példáimat, és ne adj hozzá állításokat." Aztán a diák választ.
+Célzott segítséget kérjen, mielőtt átírást kér, mert a teljes átírás az, ahol a diák gondolkodása elhagyja a piszkozatot. Egy kérés, amelyet érdemes megtanítani: „Azonosíts két helyet, ahol a jelentésem homályos. Magyarázd el a problémát, és ajánlj lehetőségeket. Tartsd meg a példáimat, és ne adj hozzá állításokat." Aztán a diák választ.
 
 Egy sorrend, amely a diáknál tartja a munkát:
 
@@ -120,6 +122,6 @@ Adjon működő alternatívákat. A diákoknak tiszta út kell az emberi nyelvi 
 
 ## Hová tovább
 
-A [[multilingual-learning]] a nyelv, a transzlingvisztika és az értékelés fogalmi oldala a MI-közvetített tanításban, az [[assessment-validity|értékelési érvényesség]] pedig az a mérték, hogy egy pontszám alátámasztja-e a levont következtetést. A [[differential-effects-across-learner-groups]] azt fedi, hogyan keressünk alcsoport-mintákat, nehogy feltételezzük őket.
+A [[multilingual-learning|többnyelvű tanulás]] a nyelv, a transzlingvisztika és az értékelés fogalmi oldala a MI-közvetített tanításban, az [[assessment-validity|értékelési érvényesség]] pedig az a mérték, hogy egy pontszám alátámasztja-e a levont következtetést. A [[differential-effects-across-learner-groups|differenciális hatások a tanulócsoportok között]] azt fedi, hogyan keressünk alcsoport-mintákat, nehogy feltételezzük őket.
 
 Az írásoktatás esetére, ahol a nyelv a konstruktum, lásd [[writing-instruction-ai-best-practices|az írásoktatás bevált gyakorlatai]]. Arról, hogy az automatizált pontozás egyáltalán megbízható-e az Ön környezetében, lásd [[ai-grading-fairness-reliability|az MI-osztályozást]] és [[checking-whether-educational-ai-works|annak ellenőrzését, hogy egy oktatási MI működik-e]].

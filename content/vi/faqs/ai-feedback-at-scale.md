@@ -2,6 +2,8 @@
 title: "Làm thế nào AI có thể giúp tôi đưa ra phản hồi tốt hơn ở quy mô lớn?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
@@ -10,9 +12,9 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-15T15:57:48-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -146,6 +148,6 @@ Việc tiết kiệm thời gian là tự động. Khi được hỏi công cụ
 
 ## Đi tiếp từ đây
 
-[[feedback|Phản hồi]] là khái niệm bao trùm cho toàn bộ hệ thống: việc cung cấp, vòng lặp, sự tiếp nhận và bối cảnh đánh giá. [[ai-feedback-quality|Chất lượng phản hồi của AI]] bao quát điều gì làm cho các nhận xét được tạo ra trở nên chính xác, hữu ích, kịp thời và vững về sư phạm, và trang này là phần giữa thực hành, về việc những tổ hợp nào của các phần đó tạo ra phản hồi tốt hơn ở quy mô lớn.
+[[feedback|Phản hồi]] là khái niệm bao trùm cho toàn bộ hệ thống: việc cung cấp, vòng lặp, sự tiếp nhận và bối cảnh đánh giá. [[ai-feedback-quality|Chất lượng phản hồi của AI]] bao quát điều gì làm cho các nhận xét được tạo ra trở nên chính xác, hữu ích, kịp thời và vững về sư phạm, và câu hỏi thực hành là những tổ hợp nào của các phần đó tạo ra phản hồi tốt hơn ở quy mô lớn.
 
 Những câu hỏi về việc một điểm số nên có nghĩa gì khi đã có AI, gồm việc thay thế cấu trúc, bằng chứng về quá trình đã được xác thực và các quy tắc liêm chính, thuộc về [[redesign-assessment-ai-era|thiết kế lại đánh giá trong kỷ nguyên AI]] và [[assessment-validity|giá trị của đánh giá]] chứ không thuộc trang này. Với trường hợp đặc biệt của việc dạy viết, xem [[writing-instruction-ai-best-practices|những thực hành tốt nhất cho việc dạy viết trong bối cảnh AI]].

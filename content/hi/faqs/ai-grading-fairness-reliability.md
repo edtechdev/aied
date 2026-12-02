@@ -1,9 +1,11 @@
 ---
 title: "क्या AI से विद्यार्थी-कार्य का आकलन निष्पक्ष और विश्वसनीय हो सकता है?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
+connected_videos: [demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle]
 weight: 84
 technology: [generative-ai, llm, human-in-the-loop-ai]
 assessment: [automated-assessment, assessment-validity, ai-feedback-quality, summative-assessment, feedback]
@@ -11,7 +13,7 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-29T08:20:00-05:00"
+source_updated: "2026-12-02T10:05:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]

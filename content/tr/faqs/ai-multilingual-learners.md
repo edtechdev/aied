@@ -1,9 +1,11 @@
 ---
 title: "YZ, Çok Dilli Öğrencileri Bilgilerini Yanlış Değerlendirmeden ve Seslerini Silmeden Nasıl Destekleyebilir?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -12,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
@@ -73,7 +75,7 @@ Bunlar pilot uygulanacak kullanımlardır, doğrulanmış müdahaleler değil. B
 
 ## Öğrencinin anlamını ve sesini koruyun
 
-Bütün bir yeniden yazım, öğrencinin düşüncesinin sayfadan çıktığı yerdir; bu yüzden yeniden yazım istemeden önce hedefli yardım isteyin. Öğretmeye değer bir istek: "Anlamımın belirsiz olduğu iki yeri belirle. Sorunu açıkla ve seçenekler sun. Örneklerimi koru ve iddia ekleme." Sonra öğrenci seçer.
+Bütün bir yeniden yazım, öğrencinin düşüncesinin taslaktan çıktığı yerdir; bu yüzden yeniden yazım istemeden önce hedefli yardım isteyin. Öğretmeye değer bir istek: "Anlamımın belirsiz olduğu iki yeri belirle. Sorunu açıkla ve seçenekler sun. Örneklerimi koru ve iddia ekleme." Sonra öğrenci seçer.
 
 İşi öğrencide tutan bir sıra:
 

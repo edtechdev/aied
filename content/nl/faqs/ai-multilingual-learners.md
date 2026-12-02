@@ -1,9 +1,11 @@
 ---
 title: "Hoe kan AI meertalige lerenden ondersteunen zonder hun kennis verkeerd te beoordelen of hun stem uit te wissen?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -12,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
@@ -27,7 +29,7 @@ ai_assist:
 
 Een student begrijpt het concept en heeft vier extra minuten nodig om dat in het Engels te zeggen. De AI kan de opdracht vertalen, de terminologie uitleggen, de uitleg met de student oefenen, of het hele antwoord schrijven. Drie daarvan zijn onderwijs. Eén is de opdracht maken.
 
-Hier is het korte antwoord: bepaal wat de taal in deze taak doet voordat u bepaalt wat het hulpmiddel mag doen. Waar taal bijkomstig is, kan AI een drempel wegnemen die niets met uw construct te maken heeft. Waar de taal het construct is, omzeilt hetzelfde hulpmiddel het leren. Het risico loopt tegelijk beide kanten op: [[multilingual-learning|taalondersteuning]] kan de toegang verbeteren, en [[automated-assessment|geautomatiseerde scoring]] kan de student nog steeds verkeerd lezen. In één natuurkundestudie werden uitleg van lagere taalkundige kwaliteit systematisch onder het oordeel van experts beoordeeld door elke geteste AI-scoringsaanpak, negen [[machine-learning]]- en twee taalmodelsystemen bij 116 middelbare scholieren ([[ai-scoring-language-bias-physics|Feser en Tschisgale, 2026]]). Vloeiendheid en begrip werden als één ding gescoord.
+Hier is het korte antwoord: bepaal wat de taal in deze taak doet voordat u bepaalt wat het hulpmiddel mag doen. Waar taal bijkomstig is, kan AI een drempel wegnemen die niets met uw construct te maken heeft. Waar de taal het construct is, omzeilt hetzelfde hulpmiddel het leren. Het risico loopt tegelijk beide kanten op: [[multilingual-learning|taalondersteuning]] kan de toegang verbeteren, en [[automated-assessment|geautomatiseerde scoring]] kan de student nog steeds verkeerd lezen. In één natuurkundestudie werden uitleg van lagere taalkundige kwaliteit systematisch onder het oordeel van experts beoordeeld door elke geteste AI-scoringsaanpak, negen [[machine-learning|machine learning]]- en twee taalmodelsystemen bij 116 middelbare scholieren ([[ai-scoring-language-bias-physics|Feser en Tschisgale, 2026]]). Vloeiendheid en begrip werden als één ding gescoord.
 
 ## De korte versie
 
@@ -51,11 +53,11 @@ Schrijf de beslissing op waar studenten haar kunnen lezen. Als studenten de opdr
 
 ## Wat het onderzoek ondersteunt, en wat niet
 
-[[genai-chatbots-language-learning-affordances-review-2026|Lopez en Arabadzhy (2026)]] beoordeelden 24 empirische studies naar generatieve [[conversational-ai|chatbots]] in het [[language-learning|talenonderwijs]]. Hun bijdrage is taxonomisch: elke sub-affordance die voor pregeneratieve chatbots was gecatalogiseerd, bestaat voort, en drie zijn nieuw, waaronder **translanguaging**, het bewust bewegen tussen talen als deel van het leren. Dat is een kaart van gerapporteerd gebruik en ervaringen, geen gepoolde schatting, en het corpus is geografisch geconcentreerd: China, Iran, Taiwan en Turkije zijn goed voor 19 van de 24 studies en alle op één na vonden binnen formele instellingen plaats. Ondersteuning voor het gebruik van uitleg over taalgrenzen heen als leermiddel is geen ondersteuning voor het vertalen van elke opdracht.
+[[genai-chatbots-language-learning-affordances-review-2026|Lopez en Arabadzhy (2026)]] beoordeelden 24 empirische studies naar generatieve [[conversational-ai|chatbots]] in het [[language-learning|talenonderwijs]]. Hun bijdrage is taxonomisch: elke sub-affordance die voor pregeneratieve chatbots was gecatalogiseerd, bestaat voort, en drie zijn nieuw, waaronder **translanguaging**, het bewust bewegen tussen talen als deel van het leren. Dat is een kaart van gerapporteerd gebruik en ervaringen, geen gepoolde schatting, en de studies zijn geografisch geconcentreerd: China, Iran, Taiwan en Turkije zijn goed voor 19 van de 24 studies en alle op één na vonden binnen formele instellingen plaats. Ondersteuning voor het gebruik van uitleg over taalgrenzen heen als leermiddel is geen ondersteuning voor het vertalen van elke opdracht.
 
 Bij beoordeling wordt het bewijs scherper en stijgen de belangen. [[ai-scoring-language-bias-physics|Feser en Tschisgale (2026)]] vergeleken elf geautomatiseerde scoringsaanpakken met menselijke expertscores voor de natuurkundeuitleg van 116 middelbare scholieren en vonden een systematische onderschatting van conceptueel begrip bij taalkundig zwakkere uitleg, in elke afzonderlijke aanpak. Het ontwerp isoleert het mechanisme: dezelfde conceptuele inhoud, uitgedrukt in zwakkere taal, werd lager gescoord. Dit is geen claim over de meertalige studenten van een bepaald land, en het is precies het patroon dat algehele scorings-overeenstemming tot een slechte diagnostiek maakt. Een scorer kan gemiddeld overeenkomen met menselijke beoordelaars en tegelijk in een consistente richting fout zitten voor de studenten wier taal nog in ontwikkeling is.
 
-De synthese over [[multilingual-learning]] beschrijft onderzoek naar schrijfselectie dat patronen van voorspellende vertekening bij meertaligen laat zien die lijken op menselijke scoringsvertekening. Lees de drie bevindingen samen en de operationele les is smal: noch „AI haalt menselijke vertekening weg”, noch „AI voegt taalkundige vertekening toe” is een bruikbare regel. Wat u nodig hebt, is een controle op de taak, de populatie en de taal, op het punt waar een score een cijfer wordt.
+De synthese over [[multilingual-learning|meertalig leren]] beschrijft onderzoek naar schrijfselectie dat patronen van voorspellende vertekening bij meertaligen laat zien die lijken op menselijke scoringsvertekening. Lees de drie bevindingen samen en de operationele les is smal: noch „AI haalt menselijke vertekening weg”, noch „AI voegt taalkundige vertekening toe” is een bruikbare regel. Wat u nodig hebt, is een controle op de taak, de populatie en de taal, op het punt waar een score een cijfer wordt.
 
 ## Geef het hulpmiddel een specifieke ondersteunende rol
 
@@ -73,7 +75,7 @@ Dit zijn toepassingen om te piloten, geen gevalideerde interventies. Een hulpmid
 
 ## Bescherm de betekenis en de stem van de student
 
-Vraag om gerichte hulp voordat u om een herschrijving vraagt, want bij een volledige herschrijving verlaat het denken van de student de pagina. Een verzoek dat het leren waard is: „Wijs twee plekken aan waar mijn betekenis onduidelijk is. Leg het probleem uit en bied opties aan. Behoud mijn voorbeelden en voeg geen claims toe.” De student kiest dan.
+Vraag om gerichte hulp voordat u om een herschrijving vraagt, want bij een volledige herschrijving verlaat het denken van de student het concept. Een verzoek dat het leren waard is: „Wijs twee plekken aan waar mijn betekenis onduidelijk is. Leg het probleem uit en bied opties aan. Behoud mijn voorbeelden en voeg geen claims toe.” De student kiest dan.
 
 Een reeks die het werk bij de student houdt:
 
@@ -120,6 +122,6 @@ Bied werkbare alternatieven. Studenten hebben een duidelijke weg nodig naar mens
 
 ## Waar u verder kunt gaan
 
-[[multilingual-learning]] is de conceptpagina voor taal, translanguaging en beoordeling in AI-bemiddeld onderwijs, en [[assessment-validity|validiteit van beoordeling]] is de standaard voor de vraag of een score de gevolgtrekking ondersteunt die u maakt. [[differential-effects-across-learner-groups]] behandelt hoe u naar subgroeppatronen zoekt in plaats van ze aan te nemen.
+[[multilingual-learning|meertalig leren]] is de conceptpagina voor taal, translanguaging en beoordeling in AI-bemiddeld onderwijs, en [[assessment-validity|validiteit van beoordeling]] is de standaard voor de vraag of een score de gevolgtrekking ondersteunt die u maakt. [[differential-effects-across-learner-groups|differentiële effecten tussen groepen lerenden]] behandelt hoe u naar subgroeppatronen zoekt in plaats van ze aan te nemen.
 
 Voor het geval van schrijfonderwijs, waar de taal het construct is, zie [[writing-instruction-ai-best-practices|best practices voor schrijfonderwijs in de context van AI]]. Voor de vraag of geautomatiseerde scoring in uw setting überhaupt te vertrouwen is, zie [[ai-grading-fairness-reliability|AI-beoordeling]] en [[checking-whether-educational-ai-works|controleren of een educatieve AI werkt]].

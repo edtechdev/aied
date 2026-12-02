@@ -2,6 +2,8 @@
 title: "Hoe kan AI mij helpen betere feedback te geven op schaal?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
@@ -10,9 +12,9 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -28,9 +30,9 @@ ai_assist:
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-Het is week zes. U hebt een stapel concepten, een rubric waarin u gelooft, en een groeiend vermoeden dat een derde van uw commentaar wordt gescand en vergeten. Een collega noemt een hulpmiddel dat nu binnen het uur commentaar op elk concept geeft. De vakgroepvergadering wil een antwoord: is dit een verbetering, of een snellere manier om tekst te produceren die niemand leest?
+Het is week zes. U hebt een stapel concepten, een [[rubrics|rubric]] waarin u gelooft, en een groeiend vermoeden dat een derde van uw commentaar wordt gescand en vergeten. Een collega noemt een hulpmiddel dat nu binnen het uur commentaar op elk concept geeft. De vakgroepvergadering wil een antwoord: is dit een verbetering, of een snellere manier om tekst te produceren die niemand leest?
 
-Hier is het korte antwoord: AI-feedback verdient haar plaats op dekking, tijdigheid en consistentie, binnen een smalle band. Taalwerk op het niveau van correctiewerk en [[rubrics|rubric]]gestuurde eerste commentaarronde zijn het automatiseren waard. Bereik is het goedkope deel. In een cluster-gerandomiseerd experiment met 1.176 eerstejaarsstudenten versloegen reflectieve en hybride ontwerpen directe AI-kritiek op uitgestelde [[transfer-of-learning|transfer]] zonder AI. In een gerandomiseerd essay-experiment met 70 studenten leverde beter beoordeelde AI-feedback geen betere herzieningen op dan die van een ervaren [[teacher-role|docent]]. Wat een student met een opmerking doet, beslist de uitkomst, en [[feedback-literacy|feedbackgeletterdheid]] scheidt de studenten die ervan profiteren van degenen die kopiëren.
+Hier is het korte antwoord: AI-feedback verdient haar plaats op dekking, tijdigheid en consistentie, binnen een smalle band. Taalwerk op het niveau van correctiewerk en rubricgestuurde eerste commentaarronde zijn het automatiseren waard. Bereik is het goedkope deel. In een cluster-gerandomiseerd experiment met 1.176 eerstejaarsstudenten versloegen reflectieve en hybride ontwerpen directe AI-kritiek op uitgestelde [[transfer-of-learning|transfer]] zonder AI. In een gerandomiseerd essay-experiment met 70 studenten leverde beter beoordeelde AI-feedback geen betere herzieningen op dan die van een ervaren [[teacher-role|docent]]. Wat een student met een opmerking doet, beslist de uitkomst, en [[feedback-literacy|feedbackgeletterdheid]] scheidt de studenten die ervan profiteren van degenen die kopiëren.
 
 ## De korte versie
 
@@ -94,7 +96,7 @@ Aldino et al. vinden hetzelfde patroon van ondersteunen en dan verifiëren in de
 
 Twaalf van de 21 docenten bij Aldino et al. maakten verdere herzieningen op zinsniveau, en het dominante patroon was het kalibreren van toon: lof afzwakken (f = 11), suggesties verwijderen (f = 9), aanmoediging verwijderen (f = 8). Herzieningen clusterden in de relationele dimensie, vooral de relatie tussen student en docent (f = 24). Ze beschermden authenticiteit en professionele stem, en dat werk laat zich niet automatiseren.
 
-Studenten zijn de andere kant van die verificatie, en hun beeld van de taakverdeling ligt dicht bij wat deze pagina aanbeveelt. In focusgroepen met 20 bachelorstudenten werd docentfeedback gewaardeerd omdat die relationeel, gepersonaliseerd en door expertise gedreven was, terwijl door AI gegenereerde feedback onpersoonlijk en mogelijk oneerlijk overkwam; diezelfde studenten stonden open voor een hybride model waarin de docent hun werk leest en het commentaar van het model aanvult ([[fong-chatgpt-feedback-evaluations-2026|Fong et al. (2026)]]). Dezelfde studie vond dat hun oordelen overeenkwamen met die van ChatGPT op specificiteit en uitvoerbaarheid, maar afweken op tijdigheid en positiviteit, zodat de dimensies waarin het eigen oordeel van een model te vertrouwen is smaller zijn dan de volledige rubric.
+Studenten zijn de andere kant van die verificatie, en hun beeld van de taakverdeling ligt dicht bij de aanbevolen verdeling. In focusgroepen met 20 bachelorstudenten werd docentfeedback gewaardeerd omdat die relationeel, gepersonaliseerd en door expertise gedreven was, terwijl door AI gegenereerde feedback onpersoonlijk en mogelijk oneerlijk overkwam; diezelfde studenten stonden open voor een hybride model waarin de docent hun werk leest en het commentaar van het model aanvult ([[fong-chatgpt-feedback-evaluations-2026|Fong et al. (2026)]]). Dezelfde studie vond dat hun oordelen overeenkwamen met die van ChatGPT op specificiteit en uitvoerbaarheid, maar afweken op tijdigheid en positiviteit, zodat de dimensies waarin het eigen oordeel van een model te vertrouwen is smaller zijn dan de volledige rubric.
 
 ## Leer studenten de opmerking te lezen
 
@@ -146,6 +148,6 @@ Tevredenheidscijfers vertellen u dat de opmerkingen nauwkeurig zijn. In de pilot
 
 ## Waar u verder kunt gaan
 
-[[feedback]] is het overkoepelende concept voor het hele systeem: aanbod, lus, overname en beoordelingscontext. [[ai-feedback-quality|Kwaliteit van AI-feedback]] behandelt wat gegenereerde opmerkingen nauwkeurig, nuttig, tijdig en pedagogisch verantwoord maakt, en deze pagina is het praktische midden, over welke combinaties van die delen op schaal betere feedback opleveren.
+[[feedback]] is het overkoepelende concept voor het hele systeem: aanbod, lus, overname en beoordelingscontext. [[ai-feedback-quality|Kwaliteit van AI-feedback]] behandelt wat gegenereerde opmerkingen nauwkeurig, nuttig, tijdig en pedagogisch verantwoord maakt, en de praktische vraag is welke combinaties van die delen op schaal betere feedback opleveren.
 
 Vragen over wat een cijfer moet betekenen zodra AI in het spel is, inclusief vervanging van het construct, geauthenticeerd procesbewijs en integriteitsregels, horen bij [[redesign-assessment-ai-era|het herontwerpen van beoordeling in het AI-tijdperk]] en [[assessment-validity|validiteit van beoordeling]] en niet hier. Zie voor het bijzondere geval van schrijfonderwijs [[writing-instruction-ai-best-practices|best practices voor schrijfonderwijs in de context van AI]].

@@ -2,6 +2,8 @@
 title: "Kako mi umjetna inteligencija može pomoći davati bolje povratne informacije u velikom opsegu?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
@@ -10,9 +12,9 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:17:00-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -28,9 +30,9 @@ ai_assist:
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-Šesti je tjedan. Pred vama je hrpa nacrta, rubrika u koju vjerujete i rastuća sumnja da trećinu vaših komentara studenti prelete pogledom i zaborave. Kolega spominje da alat sada komentira svaki nacrt unutar jednog sata. Sastanak odjela traži odgovor: je li to nadogradnja ili brži način da se proizvede tekst koji nitko ne čita?
+Šesti je tjedan. Pred vama je hrpa nacrta, [[rubrics|rubrika]] u koju vjerujete i rastuća sumnja da trećinu vaših komentara studenti prelete pogledom i zaborave. Kolega spominje da alat sada komentira svaki nacrt unutar jednog sata. Sastanak odjela traži odgovor: je li to nadogradnja ili brži način da se proizvede tekst koji nitko ne čita?
 
-Evo kratkog odgovora: povratna informacija umjetne inteligencije zaslužuje svoje mjesto po pokrivenosti, pravodobnosti i dosljednosti, unutar uskog raspona. Jezični rad na razini lekture i prvi prolaz komentara vođenih [[rubrics|rubrikom]] vrijede automatizirati. Doseg je jeftini dio. U klaster-randomiziranom eksperimentu s 1.176 studenata prve godine refleksivni i hibridni dizajni nadmašili su izravnu UI kritiku u odgođenom [[transfer-of-learning|prijenosu]] bez umjetne inteligencije. U randomiziranom eksperimentu s esejima sa 70 studenata bolje ocijenjena UI povratna informacija nije proizvela bolje dorade od iskusnog [[teacher-role|nastavnika]]. Ono što student čini s komentarom odlučuje ishod, a [[feedback-literacy|pismenost o povratnoj informaciji]] razdvaja studente koji imaju koristi od onih koji prepisuju.
+Evo kratkog odgovora: povratna informacija umjetne inteligencije zaslužuje svoje mjesto po pokrivenosti, pravodobnosti i dosljednosti, unutar uskog raspona. Jezični rad na razini lekture i prvi prolaz komentara vođenih rubrikom vrijede automatizirati. Doseg je jeftini dio. U klaster-randomiziranom eksperimentu s 1.176 studenata prve godine refleksivni i hibridni dizajni nadmašili su izravnu UI kritiku u odgođenom [[transfer-of-learning|prijenosu]] bez umjetne inteligencije. U randomiziranom eksperimentu s esejima sa 70 studenata bolje ocijenjena UI povratna informacija nije proizvela bolje dorade od iskusnog [[teacher-role|nastavnika]]. Ono što student čini s komentarom odlučuje ishod, a [[feedback-literacy|pismenost o povratnoj informaciji]] razdvaja studente koji imaju koristi od onih koji prepisuju.
 
 ## Kratka verzija
 

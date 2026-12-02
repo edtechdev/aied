@@ -1,9 +1,11 @@
 ---
 title: "AIは多言語の学習者を、その知識を誤って判断したり声を消したりせずに、どう支援できますか？"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:43:36-05:00"
+updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -12,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -73,7 +75,7 @@ ai_assist:
 
 ## 学生の意味と声を守る
 
-書き直しを求める前に、狙いを定めた助けを求めてください。丸ごとの書き直しは、学生の思考がページから離れる場所だからです。教える価値のある依頼はこうです。「私の意味が不明な箇所を2つ特定してください。問題を説明し、選択肢を示してください。私の例は残し、主張を加えないでください。」そのうえで学生が選びます。
+書き直しを求める前に、狙いを定めた助けを求めてください。丸ごとの書き直しは、学生の思考が草稿から離れる場所だからです。教える価値のある依頼はこうです。「私の意味が不明な箇所を2つ特定してください。問題を説明し、選択肢を示してください。私の例は残し、主張を加えないでください。」そのうえで学生が選びます。
 
 仕事を学生の手元に残す順序はこうです。
 
