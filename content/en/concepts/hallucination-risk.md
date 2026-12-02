@@ -1,7 +1,7 @@
 ---
 title: Hallucination Risk
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-30T06:37:31-05:00"
+updated: "2026-12-02T15:00:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -12,7 +12,7 @@ confidence: high
 methods: [ai-ed-evaluation]
 reviewed_by: [editor]
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 ---
 
 > **Hallucination Risk** — the danger that AI systems generate plausible but factually incorrect or fabricated content in educational contexts, where such errors can mislead [[learners|learners]], undermine [[trust|trust]], and produce invalid assessments. Hallucination is particularly consequential in education because students may lack the domain knowledge to detect AI errors, and teachers may rely on AI-generated diagnoses or feedback that appears authoritative but is unfounded.
@@ -70,3 +70,5 @@ Detection is one thing; the disposition to look is another. [[lau-critical-think
 - **"Errors are obvious when they appear."** An AI diagnosing handwritten math could **fabricate evidence quotes that weren't there while claiming confidence**. The failure was not a plausible-but-wrong answer; it was invented support presented with certainty, which is the hardest kind to catch because it reads as precisely the evidence a careful reader would want.
 - **"Citation-less output is a formatting problem."** In a graduate course that replaced its commercial textbook with AI-generated readings, only **about 0.80% of 4,487 logged pages carried an APA-style in-text citation**. That is an absence of provenance across the whole set, not an occasional omission, and it means verification has no starting point.
 - **"Hallucination is a model-generation problem that newer models solve."** The rate range spans 10-40% across 125 studies, which is a property of the task and the deployment as much as the model. Rate reduction is real progress and does not change that a reader must be able to check.
+
+Error rates are not one number. A systematic review of 53 empirical studies of generative AI in higher education by [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva and colleagues]] reports domain-specific fabrication rates between 12 and 28 per cent, only 16 per cent of generated course content meeting the review's quality criteria, and near-perfect accuracy on closed-set tasks that collapsed once items fell outside the training distribution. The pattern matters for anyone setting a verification rule: a model that is reliable on the questions you have already asked is not thereby reliable on the ones you have not.

@@ -1,7 +1,7 @@
 ---
 title: Process-Oriented Assessment
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-12-02T10:35:00-05:00"
+updated: "2026-12-02T15:00:00-05:00"
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
@@ -15,6 +15,10 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-02"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-26"
@@ -24,7 +28,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
-connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
+connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
 ---
 
 > **Process-oriented assessment** — the design of [[assessment|assessment]] around how a learner reaches a conclusion rather than only around the artifact they hand in: staged submissions, reflective justification, dialogic and oral exchange, draft and version history, and criteria students can apply to themselves. It is not a synonym for [[authentic-assessment|task realism]] and not a claim about who marks the work: a realistic task whose only evidence is one unsupervised product is exposed to the same substitution problem as the essay it replaced. [[generative-ai|Generative AI]] is what makes the distinction urgent, because fluent output can now be produced on demand and a finished file no longer carries information about whose reasoning produced it.
@@ -86,6 +90,8 @@ The rubric criteria themselves can be rebuilt around the trajectory. [[rubrics-g
 
 Reported practice lags the design argument: across 5,091 practitioner posts coded by [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla and Mathew (2026)]], detection and sanction appeared in 43.2% of records while planning, monitoring and reflection appeared together in only 2.2%.
 
+
+Disclosure statements record that a model was used; they cannot show what the student understood. [[yan-accountable-judgement-language-assessment-2026|Yan]] argues that once a model mediates the text, fluency stops evidencing learning, and proposes that assessment ask for accountable judgment instead: the learner explains, evidences and owns the linguistic, communicative, cultural and ethical decisions behind the text, with annotated drafts, risk logs and oral justification counting as evidence rather than as appendices. The claim is a position, not a finding — the piece reports no data — but it names why detection and declaration have both failed to settle the question.
 ## The design and workload costs
 
 Grading the trace has a measured cost and a measured reliability. Across 70 students and 1,450 logged interactions in three writing-intensive courses, interaction-quality scores on an interaction-quality [[rubrics|rubric]] correlated with essay scores at r = .54, and scoring one log took about 15 minutes — roughly essay-marking scale, with high agreement between graders. The prompt-classification taxonomy that sorted those logs into interaction profiles reached only κ = 0.44, which its authors call adequate for exploration and too weak for high-stakes use. Process evidence is affordable at course scale; the instrument that reads it is not yet reliable enough to certify ([[sadowski-assessment-validity-governance-framework-2026|Sadowski and Oliveira, 2026]]).
