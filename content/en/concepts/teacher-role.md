@@ -1,7 +1,7 @@
 ---
 title: Teaching
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-30T16:45:42-05:00"
+updated: "2026-12-02T03:50:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -128,6 +128,8 @@ These roles connect teacher work to [[distributed-cognition|distributed cognitio
 Replacement is rejected by every group asked, and what is seen as delegable is narrow. Across 20 participants drawn from educators, students, and educational developers, technology was framed as assistance rather than substitution: the only part of the role participants would hand over is information transmission, while judgment, diagnosis, and accountability were described as expanding rather than shrinking ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). The strain in that account is internal to it: the same participants described the role as growing and as harder to bound, which fits neither the replacement story nor a simple augmentation story.
 
 Two years of tracking 74 [[k-12|K-12]] teachers in one AI-focused professional learning community bounds how far the role shift runs: 67 had not integrated AI at the first interview, and by the third 39 still used it only to automate routine tasks against 35 working at high quality. What eroded was judgment and the relationship around it. 82% said AI output overrode or questioned their professional judgment, and 82% described students asking the AI first and the teacher becoming backup — a demotion reported by volunteers in an AI-focused community rather than by a resisting sample ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+
+- **Teachers do not arrive with one stance:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook and Han (2027)]] interviewed 30 teachers at one Australian university and found their orientations split roughly two-to-one toward teacher-focused uses of GenAI in assessment: securing it against misuse, saving preparation time, or avoiding it. Adoption advice that assumes a single willing stance addresses about a third of the room.
 
 ## How instructors should adapt their teaching practices to AI
 

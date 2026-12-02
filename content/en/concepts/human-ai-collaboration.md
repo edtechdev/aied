@@ -1,7 +1,7 @@
 ---
 title: Human AI Collaboration
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-30T06:37:31-05:00"
+updated: "2026-12-02T03:50:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
@@ -103,6 +103,8 @@ This makes human-AI collaboration a *pedagogical* construct as much as a technic
 - **Competence as accountable delegation.** [[li-human-ai-professional-competence-2026|Li and Torrisi-Steele (2026)]] introduce Human–AI Professional Competence and, across 560 learners and 240 faculty, find that cognitive delegation alone does not predict it (β = −.041, p = .242) while cognitive ownership and experiential judgment do; faculty likewise separate delegable execution from nondelegable verification and judgment.
 
 The unit of collaboration is also described as a triad rather than a dyad. In that account the system contributes dialogically responsive content while epistemic responsibility stays with the human, and the competency that carries it is generative–evaluative reasoning about a third element whose contribution must itself be evaluated ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). The failure mode named there is reciprocal delegation, where the task is both designed by the system and completed by it and the person is left reading the result.
+
+- **Collaboration at design time, not only at learning time:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan & Kang (2026)]] follow one secondary science teacher co-designing an agent's role inside a collaborative planet-motion simulation. The teacher's judgment about when the agent should stay quiet became a design move, which is the partnership the replacement framing leaves out. The evidence is one two-hour workshop with seven teachers, not a classroom trial.
 
 ## Connections
 

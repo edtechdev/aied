@@ -1,7 +1,7 @@
 ---
 title: Formative Assessment
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-30T07:47:13-05:00"
+updated: "2026-12-02T03:50:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -107,6 +107,8 @@ Formative assessment in AI education connects to the learning process itself:
 
 - **Keep the vulnerable task and add a twin.** [[roe-assessment-twins-2026|Roe, Perkins & Giray (2026)]] argue take-home essays and research reports carry substantial formative value and should be retained for learning, paired with a second task assessing the same outcomes that supplies reliable summative evidence.
 - **Technology-supported formative assessment is a system property, not a tool.** [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]] defines it as the joint product of technological capacity, pedagogical regulation, learner agency, and human judgment, and argues its value lies in sustaining the evidence-feedback-reflection-action cycle rather than in automation.
+
+- **Designing the assessment so the artifact cannot stand in for the process:** [[huda-formative-assessment-cognitive-offloading-2026|Huda & Syafira (2026)]] rebuilt one undergraduate course's formative assessment around three drafts, a five-minute recorded defense of each, and a comparison with the student's own earlier reasoning. They report feasibility from 30 students in one class, not a measured effect. The principle is portable: when [[cognitive-offloading|offloading]] is the risk, the evidence of learning has to be a process a model cannot produce on the student's behalf.
 
 ## Risk: Assessment as surveillance
 
