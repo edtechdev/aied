@@ -57,11 +57,11 @@ Apa yang akan menyelesaikannya: perbandingan terhadap alternatif bukan AI yang r
 
 ## Ukur pembelajaran selepas alat itu tiada
 
-Kerja yang lebih baik semasa menggunakan AI bukan bukti pembelajaran yang kekal setelah bantuan itu tamat. Sintesis [[learning-gains|Keuntungan Pembelajaran]] dan [[cognitive-offloading|Pemunggahan Kognitif]] terus menarik garis yang sama antara prestasi berbantukan, pengetahuan yang dikekalkan, penaakulan bebas, dan pemindahan.
+Kerja yang lebih baik semasa menggunakan AI bukan bukti pembelajaran yang kekal setelah bantuan itu tamat. Sintesis [[learning-gains|Keuntungan Pembelajaran]] dan [[cognitive-offloading|Pemindahan kognitif]] terus menarik garis yang sama antara prestasi berbantukan, pengetahuan yang dikekalkan, penaakulan bebas, dan pemindahan.
 
 [[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] menunjukkan masalah pengukuran dalam eksperimen rawak dengan lebih daripada 6,000 pelajar sekolah menengah. Peraturan penguasaan tiga-betul-berturut-turut meningkatkan kejayaan yang ditakrifkan oleh platform tanpa, dengan sendirinya, menghasilkan keuntungan pembelajaran yang boleh dikesan seminggu kemudian. Bukti ujian tertunda yang paling kuat muncul apabila AI berada di dalam aliran kerja penguasaan dan menumpukan pada bahan yang dilatih.
 
-Jurang yang tinggal ialah tentang trajektori keupayaan, dan satu pascaujian tambahan tidak menutupnya. Tiada siapa yang menetapkan pengekalan merentas bulan, pemindahan merentas tugas, prestasi selepas penarikan, atau ketepatan pelajar dalam menilai apa yang mereka tahu, dan bidang ini belum memisahkan kegagalan memperoleh kemahiran daripada kemerosotan kemahiran yang sudah mantap. Penyelidikan pemunggahan masih perlu menunjukkan bila penyerahan menyokong trajektori itu dan bila ia menggantikan latihan yang membinanya.
+Jurang yang tinggal ialah tentang trajektori keupayaan, dan satu pascaujian tambahan tidak menutupnya. Tiada siapa yang menetapkan pengekalan merentas bulan, pemindahan merentas tugas, prestasi selepas penarikan, atau ketepatan pelajar dalam menilai apa yang mereka tahu, dan bidang ini belum memisahkan kegagalan memperoleh kemahiran daripada kemerosotan kemahiran yang sudah mantap. Penyelidikan pemindahan masih perlu menunjukkan bila penyerahan menyokong trajektori itu dan bila ia menggantikan latihan yang membinanya.
 
 ## Ketahui bahagian mana pakej itu yang melakukan kerja
 

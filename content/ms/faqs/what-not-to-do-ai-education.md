@@ -136,7 +136,7 @@ Tiga kegagalan berulang merentas peranan.
 
 **Jangan generalisasi daripada satu konteks dan menyebutnya penemuan.** Satu kursus, satu institusi, satu versi model, satu bahasa. Tingkah laku model berubah dengan setiap keluaran, dan pengesan yang dilatih pada satu generasi hilang kepekaan pada generasi berikutnya ([[research-gaps-aied]], [[ai-detection|pengesanan AI]]).
 
-**Jangan anggap korelasi antara interaksi dan hasil sebagai mekanisme.** Jumlah prompt tidak mengukur pemunggahan kognitif. Kluster mengikut jumlah tidak berbeza dalam taburan kerja kognitif, dan dialog yang dikodkan secara manual tidak menemui pemunggahan sama sekali dalam 49.6% daripada 125 dialog ([[student-cognitive-offloading-ai-higher-ed-2026|Piatnitckaia et al., 2026]]; [[cognitive-offloading|pemunggahan kognitif]]). Ukur kerja itu sendiri.
+**Jangan anggap korelasi antara interaksi dan hasil sebagai mekanisme.** Jumlah prompt tidak mengukur pemindahan kognitif. Kluster mengikut jumlah tidak berbeza dalam taburan kerja kognitif, dan dialog yang dikodkan secara manual tidak menemui pemindahan sama sekali dalam 49.6% daripada 125 dialog ([[student-cognitive-offloading-ai-higher-ed-2026|Piatnitckaia et al., 2026]]; [[cognitive-offloading|pemindahan kognitif]]). Ukur kerja itu sendiri.
 
 **Jangan terbitkan perenggan batasan yang boleh ditulis sebelum kajian itu dijalankan.** Namakan ancaman khusus, kiraan khusus, dan dakwaan yang dibatasinya. Itulah yang menjadikan sesuatu batasan boleh digunakan oleh pembaca seterusnya ([[interpreting-and-applying-aied-research|mentafsir dan menggunakan penyelidikan AIEd]]).
 
