@@ -1,7 +1,7 @@
 ---
 title: "Đánh giá định hướng quá trình (Process-Oriented Assessment)"
 created: "2026-11-30T10:10:11-05:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-02T19:52:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -13,7 +13,7 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 translation_of: "concepts/process-oriented-assessment"
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-02T19:45:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -89,7 +89,7 @@ Tuyên bố công bố ghi lại rằng một mô hình đã được dùng; ch�
 
 ## Chi phí thiết kế và khối lượng công việc
 
-Chấm điểm dấu vết có một chi phí đã được đo và một độ tin cậy đã được đo. Trên 70 sinh viên và 1,450 lượt tương tác được ghi nhật ký trong ba khóa học chuyên về viết, điểm chất lượng tương tác trên một [[rubrics|bảng tiêu chí]] chất lượng tương tác tương quan với điểm bài luận ở mức r = .54, và việc chấm một nhật ký mất khoảng 15 phút — xấp xỉ quy mô chấm bài luận, với độ đồng thuận cao giữa các người chấm. Hệ phân loại prompt dùng để sắp xếp những nhật ký đó thành các hồ sơ tương tác chỉ đạt κ = 0.44, mà các tác giả gọi là đủ cho khám phá và quá yếu để dùng trong các quyết định có hệ quả lớn. Bằng chứng về quá trình là thứ có thể chi trả được ở quy mô khóa học; công cụ đọc nó thì chưa đủ tin cậy để chứng nhận ([[sadowski-assessment-validity-governance-framework-2026|Sadowski và Oliveira, 2026]]).
+Chấm điểm dấu vết có một chi phí đã được đo và một độ tin cậy đã được đo. Trên 70 sinh viên và 1,450 lượt tương tác được ghi nhật ký trong ba khóa học chuyên về viết, điểm trên một [[rubrics|bảng tiêu chí]] chất lượng tương tác tương quan với điểm bài luận ở mức r = .54, và việc chấm một nhật ký mất khoảng 15 phút — xấp xỉ quy mô chấm bài luận, với độ đồng thuận cao giữa các người chấm. Hệ phân loại prompt dùng để sắp xếp những nhật ký đó thành các hồ sơ tương tác chỉ đạt κ = 0.44, mà các tác giả gọi là đủ cho khám phá và quá yếu để dùng trong các quyết định có hệ quả lớn. Bằng chứng về quá trình là thứ có thể chi trả được ở quy mô khóa học; công cụ đọc nó thì chưa đủ tin cậy để chứng nhận ([[sadowski-assessment-validity-governance-framework-2026|Sadowski và Oliveira, 2026]]).
 
 Các nguồn tài liệu thẳng thắn một cách bất thường rằng việc này tốn kém. Thapa và Lewis nêu trực tiếp lưu ý về tính công bằng: các nhiệm vụ phản tư và đối thoại có thể tạo lợi thế cho những sinh viên tự tin hơn trong việc tự diễn đạt học thuật, trừ khi chúng được thiết kế bao trùm và có [[scaffolding|giàn giáo]]. Công việc mang tính quan hệ, [[feedback|đậm đặc phản hồi]] cũng làm tăng lao động cảm xúc và nghề nghiệp của [[teacher-role|nhà giáo dục]] trong các bối cảnh quy mô lớn hoặc hạn chế nguồn lực — một mâu thuẫn với những kỳ vọng của thể chế về khả năng mở rộng, chuẩn hóa và hiệu năng đo lường được. Sharma bổ sung phiên bản diễn giải: việc đòi hỏi lập luận được ghi chép tạo lợi thế cho những [[learners|người học]] thành thạo [[reflection|diễn ngôn phản tư]] hơn, và phán đoán như một loại bằng chứng "vẫn mang tính quan hệ và định cảnh thay vì có thể kiểm chứng một cách máy móc".
 

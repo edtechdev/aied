@@ -1,7 +1,7 @@
 ---
 title: 过程导向评估
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-02T19:52:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -13,7 +13,7 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-02T19:45:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

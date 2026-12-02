@@ -1,7 +1,7 @@
 ---
 title: Prozessorientiertes Assessment
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-02T19:52:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-02T19:45:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -97,7 +97,7 @@ Offenlegungserklärungen halten fest, dass ein Modell verwendet wurde; sie könn
 
 ## Die Kosten für Design und Arbeitslast
 
-Die Bewertung der Spur hat gemessene Kosten und eine gemessene Verlässlichkeit. Über 70 Studierende und 1,450 protokollierte Interaktionen in drei schreibintensiven Kursen korrelierten Bewertungen der Interaktionsqualität anhand einer [[rubrics|Rubrik]] zur Interaktionsqualität mit den Essaynoten bei r = .54, und die Bewertung eines Logs dauerte etwa 15 Minuten – ungefähr im Maßstab der Essaybenotung, bei hoher Übereinstimmung zwischen den Bewertern. Die Prompt-Klassifikationstaxonomie, die diese Logs in Interaktionsprofile sortierte, erreichte nur κ = 0.44, was ihre Autoren als ausreichend für Exploration und zu schwach für Anwendungen mit hohem Einsatz bezeichnen. Prozessbelege sind im Kursmaßstab bezahlbar; das Instrument, das sie liest, ist noch nicht verlässlich genug, um zu bescheinigen ([[sadowski-assessment-validity-governance-framework-2026|Sadowski und Oliveira, 2026]]).
+Die Bewertung der Spur hat gemessene Kosten und eine gemessene Verlässlichkeit. Über 70 Studierende und 1,450 protokollierte Interaktionen in drei schreibintensiven Kursen korrelierten Bewertungen anhand einer [[rubrics|Rubrik]] zur Interaktionsqualität mit den Essaynoten bei r = .54, und die Bewertung eines Logs dauerte etwa 15 Minuten – ungefähr im Maßstab der Essaybenotung, bei hoher Übereinstimmung zwischen den Bewertern. Die Prompt-Klassifikationstaxonomie, die diese Logs in Interaktionsprofile sortierte, erreichte nur κ = 0.44, was ihre Autoren als ausreichend für Exploration und zu schwach für Anwendungen mit hohem Einsatz bezeichnen. Prozessbelege sind im Kursmaßstab bezahlbar; das Instrument, das sie liest, ist noch nicht verlässlich genug, um zu bescheinigen ([[sadowski-assessment-validity-governance-framework-2026|Sadowski und Oliveira, 2026]]).
 
 Die Quellen sind ungewöhnlich offen darin, dass dies teuer ist. Thapa und Lewis stellen die Gerechtigkeitswarnung direkt fest: reflektierte und dialogische Aufgaben können Lernende privilegieren, die in akademischer Selbstaussage zuversichtlicher sind, sofern sie nicht inklusiv gestaltet und [[scaffolding|gestützt]] werden, und die relationale, [[feedback|feedbackintensive]] Arbeit verstärkt die emotionale und berufliche Arbeit von [[teacher-role|Lehrenden]] in großen oder ressourcenarmen Settings — ein Widerspruch zu institutionellen Erwartungen an Skalierbarkeit, Standardisierung und messbare Leistung. Sharma fügt die interpretative Version hinzu: dokumentiertes Schlussfolgern zu verlangen privilegiert [[learners|Lernende]], die in [[reflection|reflektiertem Diskurs]] geübter sind, und Urteil als Evidenz „remains relational and situated rather than mechanically verifiable“.
 

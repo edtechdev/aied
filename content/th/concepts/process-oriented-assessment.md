@@ -13,7 +13,7 @@ contributors: [editor]
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
 connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-02T19:45:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-01T23:59:55-05:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-02T19:52:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -89,7 +89,7 @@ Fade–Visibility Matrix ของ Salameh (2026) ตัดคำถามเช
 
 ## ต้นทุนด้านการออกแบบและภาระงาน
 
-การให้คะแนนร่องรอยมีต้นทุนที่วัดได้และความน่าเชื่อถือที่วัดได้ ในบรรดาผู้เรียน 70 คนและการปฏิสัมพันธ์ที่บันทึกไว้ 1,450 ครั้งในรายวิชาเน้นการเขียนสามรายวิชา คะแนนคุณภาพการปฏิสัมพันธ์ตาม[[rubrics|เกณฑ์การให้คะแนน]]คุณภาพการปฏิสัมพันธ์สัมพันธ์กับคะแนนเรียงความที่ r = .54 และการให้คะแนนบันทึกหนึ่งฉบับใช้เวลาราว 15 นาที — ประมาณระดับเดียวกับการตรวจเรียงความ โดยมีความสอดคล้องสูงระหว่างผู้ให้คะแนน อนุกรมวิธานการจำแนกประเภทพรอมป์ที่จัดเรียงบันทึกเหล่านั้นเป็นรูปแบบการปฏิสัมพันธ์ทำได้เพียง κ = 0.44 ซึ่งผู้เขียนเรียกได้ว่าเพียงพอสำหรับการสำรวจและอ่อนเกินไปสำหรับการใช้ที่มีเดิมพันสูง หลักฐานกระบวนการมีต้นทุนที่จ่ายได้ในระดับรายวิชา แต่เครื่องมือที่อ่านมันยังไม่น่าเชื่อถือพอจะรับรอง ([[sadowski-assessment-validity-governance-framework-2026|Sadowski and Oliveira, 2026]])
+การให้คะแนนร่องรอยมีต้นทุนที่วัดได้และความน่าเชื่อถือที่วัดได้ ในบรรดาผู้เรียน 70 คนและการปฏิสัมพันธ์ที่บันทึกไว้ 1,450 ครั้งในรายวิชาเน้นการเขียนสามรายวิชา คะแนนจาก[[rubrics|เกณฑ์การให้คะแนน]]คุณภาพการปฏิสัมพันธ์มีสัมพันธ์กับคะแนนเรียงความที่ r = .54 และการให้คะแนนบันทึกหนึ่งฉบับใช้เวลาราว 15 นาที — ประมาณระดับเดียวกับการตรวจเรียงความ โดยมีความสอดคล้องสูงระหว่างผู้ให้คะแนน อนุกรมวิธานการจำแนกประเภทพรอมป์ที่จัดเรียงบันทึกเหล่านั้นเป็นรูปแบบการปฏิสัมพันธ์ทำได้เพียง κ = 0.44 ซึ่งผู้เขียนเรียกได้ว่าเพียงพอสำหรับการสำรวจและอ่อนเกินไปสำหรับการใช้ที่มีเดิมพันสูง หลักฐานกระบวนการมีต้นทุนที่จ่ายได้ในระดับรายวิชา แต่เครื่องมือที่อ่านมันยังไม่น่าเชื่อถือพอจะรับรอง ([[sadowski-assessment-validity-governance-framework-2026|Sadowski and Oliveira, 2026]])
 
 แหล่งข้อมูลเปิดเผยอย่างตรงไปตรงมาอย่างหาได้ยากว่าสิ่งนี้มีต้นทุนสูง Thapa and Lewis กล่าวคำเตือนเรื่องความเสมอภาคโดยตรง: ภารกิจเชิงสะท้อนคิดและเชิงบทสนทนาอาจให้สิทธิพิเศษแก่ผู้เรียนที่มีความมั่นใจมากกว่าในการแสดงออกทางวิชาการเกี่ยวกับตนเอง เว้นแต่จะออกแบบให้ครอบคลุมและมี[[scaffolding|การเสริมต่อ]] งานเชิงสัมพันธ์และเน้น[[feedback|ผลป้อนกลับ]]ยังเพิ่มความเข้มข้นของแรงงานทางอารมณ์และทางวิชาชีพของ[[teacher-role|นักการศึกษา]]ในบริบทขนาดใหญ่หรือที่มีทรัพยากรจำกัด — ซึ่งขัดกับความคาดหวังของสถาบันเรื่องการขยายขนาด การทำให้เป็นมาตรฐาน และผลการปฏิบัติที่วัดได้ Sharma เสริมเวอร์ชันเชิงการตีความ: การกำหนดให้มีเอกสารการให้เหตุผลให้สิทธิพิเศษแก่[[learners|ผู้เรียน]]ที่คล่องแคล่วกว่าใน[[reflection|วาทกรรมเชิงสะท้อนคิด]] และการตัดสินคุณค่าในฐานะหลักฐาน "ยังคงเป็นเรื่องเชิงสัมพันธ์และขึ้นกับสถานการณ์ มากกว่าที่จะตรวจสอบได้เชิงกลไก"
 

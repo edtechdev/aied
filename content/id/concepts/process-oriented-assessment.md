@@ -10,9 +10,9 @@ ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-02T19:52:00-05:00"
 translation_of: "concepts/process-oriented-assessment"
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-02T19:45:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -88,7 +88,7 @@ Praktik yang dilaporkan tertinggal dari argumen desain: di seluruh 5.091 kiriman
 Pernyataan pengungkapan mencatat bahwa sebuah model dipakai; pernyataan itu tidak dapat menunjukkan apa yang dipahami siswa. [[yan-accountable-judgement-language-assessment-2026|Yan]] berargumen bahwa begitu sebuah model memediasi teks, kelancaran berhenti membuktikan pembelajaran, dan mengusulkan agar penilaian menuntut pertimbangan yang akuntabel sebagai gantinya: pembelajar menjelaskan dan membuktikan keputusan linguistik, komunikatif, budaya, dan etis di balik teks serta mengakui kepemilikan atasnya, dengan draf beranotasi, log risiko, dan justifikasi lisan dihitung sebagai bukti alih-alih sebagai lampiran. Klaim itu adalah posisi, bukan temuan — tulisan ini tidak melaporkan data — tetapi ia menamai mengapa deteksi dan deklarasi sama-sama gagal menyelesaikan pertanyaan itu.
 ## Biaya Desain dan Beban Kerja
 
-Menilai jejak memiliki biaya yang terukur dan keandalan yang terukur. Di seluruh 70 siswa dan 1,450 interaksi yang tercatat dalam tiga mata kuliah intensif menulis, skor kualitas interaksi pada [[rubrics|rubrik]] kualitas interaksi berkorelasi dengan skor esai pada r = .54, dan menilai satu log memakan waktu sekitar 15 menit — kira-kira sepadan dengan skala penilaian esai, dengan kesepakatan tinggi antar-penilai. Taksonomi klasifikasi prompt yang menyortir log-log itu menjadi profil interaksi hanya mencapai κ = 0.44, yang oleh penulisnya disebut memadai untuk eksplorasi dan terlalu lemah untuk penggunaan berisiko tinggi. Bukti proses terjangkau pada skala mata kuliah; instrumen yang membacanya belum cukup andal untuk mensertifikasi ([[sadowski-assessment-validity-governance-framework-2026|Sadowski dan Oliveira, 2026]]).
+Menilai jejak memiliki biaya yang terukur dan keandalan yang terukur. Di seluruh 70 siswa dan 1,450 interaksi yang tercatat dalam tiga mata kuliah intensif menulis, skor pada [[rubrics|rubrik]] kualitas interaksi berkorelasi dengan skor esai pada r = .54, dan menilai satu log memakan waktu sekitar 15 menit — kira-kira sepadan dengan skala penilaian esai, dengan kesepakatan tinggi antar-penilai. Taksonomi klasifikasi prompt yang menyortir log-log itu menjadi profil interaksi hanya mencapai κ = 0.44, yang oleh penulisnya disebut memadai untuk eksplorasi dan terlalu lemah untuk penggunaan berisiko tinggi. Bukti proses terjangkau pada skala mata kuliah; instrumen yang membacanya belum cukup andal untuk mensertifikasi ([[sadowski-assessment-validity-governance-framework-2026|Sadowski dan Oliveira, 2026]]).
 
 Sumber-sumbernya luar biasa terbuka bahwa ini mahal. Thapa dan Lewis menyatakan kehati-hatian keadilannya secara langsung: tugas reflektif dan dialogis dapat mengistimewakan siswa yang lebih percaya diri dalam artikulasi diri akademik kecuali dirancang secara inklusif dan diberi [[scaffolding|perancah]]. Kerja relasional yang [[feedback|intensif umpan balik]] juga mengintensifkan kerja emosional dan profesional [[teacher-role|pendidik]] di lingkungan besar atau bersumber daya terbatas — sebuah kontradiksi dengan harapan institusional akan skalabilitas, standardisasi, dan kinerja yang terukur. Sharma menambahkan versi interpretifnya: menuntut penalaran yang terdokumentasi mengistimewakan [[learners|pembelajar]] yang lebih fasih dalam [[reflection|wacana reflektif]], dan pertimbangan sebagai bukti "tetap relasional dan tersituasi alih-alih dapat diverifikasi secara mekanis."
 

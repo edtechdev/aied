@@ -1,7 +1,7 @@
 ---
 title: Évaluation orientée sur le processus
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-12-02T18:20:00-05:00"
+updated: "2026-12-02T19:52:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-02T19:45:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -101,7 +101,7 @@ Les déclarations de divulgation attestent qu'un modèle a été utilisé ; elle
 
 ## Les coûts de conception et de charge de travail
 
-Noter la trace a un coût mesuré et une fiabilité mesurée. Sur 70 étudiants et 1,450 interactions enregistrées dans trois cours à forte intensité d'écriture, les scores de qualité de l'interaction établis avec une [[rubrics|grille]] de qualité de l'interaction corrélaient avec les notes de dissertation à r = .54, et noter un journal prenait environ 15 minutes — à peu près l'échelle de la correction de dissertations, avec un fort accord entre correcteurs. La taxonomie de classification des prompts qui répartissait ces journaux en profils d'interaction n'atteignait que κ = 0.44, que ses auteurs jugent suffisante pour l'exploration et trop faible pour des usages à fort enjeu. Les preuves de processus sont abordables à l'échelle d'un cours ; l'instrument qui les lit n'est pas encore assez fiable pour les certifier ([[sadowski-assessment-validity-governance-framework-2026|Sadowski et Oliveira, 2026]]).
+Noter la trace a un coût mesuré et une fiabilité mesurée. Sur 70 étudiants et 1,450 interactions enregistrées dans trois cours à forte intensité d'écriture, les scores établis avec une [[rubrics|grille]] de qualité de l'interaction corrélaient avec les notes de dissertation à r = .54, et noter un journal prenait environ 15 minutes — à peu près l'échelle de la correction de dissertations, avec un fort accord entre correcteurs. La taxonomie de classification des prompts qui répartissait ces journaux en profils d'interaction n'atteignait que κ = 0.44, que ses auteurs jugent suffisante pour l'exploration et trop faible pour des usages à fort enjeu. Les preuves de processus sont abordables à l'échelle d'un cours ; l'instrument qui les lit n'est pas encore assez fiable pour les certifier ([[sadowski-assessment-validity-governance-framework-2026|Sadowski et Oliveira, 2026]]).
 
 Les sources sont exceptionnellement franches sur le fait que cela coûte cher. Thapa et Lewis énoncent directement la mise en garde sur l'équité : les tâches réflexives et dialogiques peuvent privilégier les étudiants les plus assurés dans l'auto-articulation académique, à moins d'être conçues de manière inclusive et [[scaffolding|étayées]]. Le travail relationnel et [[feedback|intensif en retours d'information]] accroît lui aussi la charge émotionnelle et professionnelle des [[teacher-role|éducateurs]] dans les contextes de grande taille ou aux ressources contraintes — une contradiction avec les attentes institutionnelles de montée en charge, de standardisation et de performance mesurable. Sharma en donne la version interprétative : exiger un raisonnement documenté privilégie les [[learners|apprenants]] plus fluents dans le [[reflection|discours réflexif]], et le jugement comme preuve « demeure relationnel et situé plutôt que mécaniquement vérifiable ».
 

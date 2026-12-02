@@ -1,7 +1,7 @@
 ---
 title: Оцінювання, орієнтоване на процес
 created: "2026-10-13T21:30:00-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-02T19:52:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-02T19:45:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
 connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
@@ -97,7 +97,7 @@ Francis, Rutherford and Smith перетворюють те саме зобов�
 
 ## Витрати на проєктування та робоче навантаження
 
-Оцінювання сліду процесу має виміряну вартість і виміряну надійність. На вибірці з 70 студентів і 1,450 зафіксованих взаємодій у трьох курсах з інтенсивним письмом оцінки якості взаємодії за [[rubrics|рубрикою]] якості взаємодії корелювали з оцінками за есе на рівні r = .54, а оцінювання одного журналу тривало близько 15 хвилин — приблизно в масштабі перевірки есе, за високої узгодженості між перевіряльниками. Таксономія класифікації підказок, яка розподіляла ці журнали за профілями взаємодії, сягнула лише κ = 0.44, що її автори називають достатнім для дослідження і надто слабким для використання в рішеннях з високими ставками. Докази процесу недорогі в масштабі курсу; інструмент, що їх читає, поки недостатньо надійний, щоб слугувати посвідченням ([[sadowski-assessment-validity-governance-framework-2026|Sadowski & Oliveira, 2026]]).
+Оцінювання сліду процесу має виміряну вартість і виміряну надійність. На вибірці з 70 студентів і 1,450 зафіксованих взаємодій у трьох курсах з інтенсивним письмом оцінки за [[rubrics|рубрикою]] якості взаємодії корелювали з оцінками за есе на рівні r = .54, а оцінювання одного журналу тривало близько 15 хвилин — приблизно в масштабі перевірки есе, за високої узгодженості між перевіряльниками. Таксономія класифікації підказок, яка розподіляла ці журнали за профілями взаємодії, сягнула лише κ = 0.44, що її автори називають достатнім для дослідження і надто слабким для використання в рішеннях з високими ставками. Докази процесу недорогі в масштабі курсу; інструмент, що їх читає, поки недостатньо надійний, щоб слугувати посвідченням ([[sadowski-assessment-validity-governance-framework-2026|Sadowski & Oliveira, 2026]]).
 
 Джерела надзвичайно відверто стверджують, що це дорого. Thapa and Lewis прямо називають застереження щодо справедливості: рефлексивні та діалогічні завдання можуть привілейовувати студентів, які впевненіші в академічному самовираженні, якщо їх інклюзивно не проєктувати та не [[scaffolding|підтримати скаффолдингом]], і реляційна робота, що вимагає багато [[feedback|зворотного зв'язку]], посилює емоційну та професійну працю [[teacher-role|викладачів]] у великих або ресурсно обмежених контекстах — суперечність із інституційними очікуваннями щодо масштабованості, стандартизації та вимірної успішності. Sharma додає інтерпретаційну версію: вимога задокументованих міркувань привілейовує [[learners|здобувачі]], які вільно володіють [[reflection|рефлексивним дискурсом]], а судження як доказ "залишається реляційним і ситуативним, а не механічно перевірним".
 

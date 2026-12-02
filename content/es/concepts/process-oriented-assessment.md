@@ -11,8 +11,8 @@ level: [higher ed]
 confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 translation_of: concepts/process-oriented-assessment
-updated: "2026-12-02T18:20:00-05:00"
-source_updated: "2026-12-02T15:00:00-05:00"
+updated: "2026-12-02T19:52:00-05:00"
+source_updated: "2026-12-02T19:45:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -101,7 +101,7 @@ Las declaraciones de divulgación registran que se usó un modelo; no pueden mos
 
 ## Los costes de diseño y de carga de trabajo
 
-Calificar el rastro tiene un coste medido y una fiabilidad medida. En 70 estudiantes y 1,450 interacciones registradas en tres cursos intensivos en escritura, las puntuaciones de calidad de la interacción en una [[rubrics|rúbrica]] de calidad de la interacción se correlacionaron con las puntuaciones del ensayo en r = .54, y calificar un registro llevaba unos 15 minutos —aproximadamente la escala de la corrección de ensayos, con una concordancia alta entre calificadores. La taxonomía de clasificación de prompts que ordenaba esos registros en perfiles de interacción alcanzó solo κ = 0.44, que sus autores consideran adecuada para la exploración y demasiado débil para usos de alto impacto. La evidencia de proceso es asequible a escala de curso; el instrumento que la lee aún no es lo bastante fiable para certificarla ([[sadowski-assessment-validity-governance-framework-2026|Sadowski y Oliveira, 2026]]).
+Calificar el rastro tiene un coste medido y una fiabilidad medida. En 70 estudiantes y 1,450 interacciones registradas en tres cursos intensivos en escritura, las puntuaciones en una [[rubrics|rúbrica]] de calidad de la interacción se correlacionaron con las puntuaciones del ensayo en r = .54, y calificar un registro llevaba unos 15 minutos —aproximadamente la escala de la corrección de ensayos, con una concordancia alta entre calificadores. La taxonomía de clasificación de prompts que ordenaba esos registros en perfiles de interacción alcanzó solo κ = 0.44, que sus autores consideran adecuada para la exploración y demasiado débil para usos de alto impacto. La evidencia de proceso es asequible a escala de curso; el instrumento que la lee aún no es lo bastante fiable para certificarla ([[sadowski-assessment-validity-governance-framework-2026|Sadowski y Oliveira, 2026]]).
 
 Las fuentes son inusualmente francas en que esto es caro. Thapa y Lewis formulan la advertencia de equidad directamente: las tareas reflexivas y dialógicas pueden privilegiar al estudiantado con más confianza en la autoexpresión académica, a menos que se diseñen de forma inclusiva y con [[scaffolding|andamiaje]]. El trabajo relacional e [[feedback|intensivo en retroalimentación]] también intensifica el esfuerzo emocional y profesional del [[teacher-role|profesorado]] en contextos grandes o con recursos limitados, una contradicción con las expectativas institucionales de escalabilidad, estandarización y desempeño medible. Sharma añade la versión interpretativa: exigir razonamiento documentado privilegia a [[learners|quienes aprenden]] con más fluidez en el [[reflection|discurso reflexivo]], y el juicio como evidencia «sigue siendo relacional y situado en lugar de verificable mecánicamente».
 

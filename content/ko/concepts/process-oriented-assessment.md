@@ -1,7 +1,7 @@
 ---
 title: 과정 중심 평가
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-02T19:52:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-02T19:45:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
 connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
@@ -97,7 +97,7 @@ Salameh(2026)의 페이드-가시성 매트릭스는 같은 설계 질문에 두
 
 ## 설계와 업무량의 비용
 
-흔적을 채점하는 데는 측정된 비용과 측정된 신뢰도가 따릅니다. 글쓰기 집중 강좌 세 곳의 학생 70명과 기록된 상호작용 1,450건에 걸쳐, 상호작용 품질 [[rubrics|루브릭]]에 따른 상호작용 품질 점수는 글 점수와 r = .54로 상관했고, 로그 하나를 채점하는 데는 약 15분이 걸렸습니다. 이는 대략 글 채점과 같은 규모이며, 채점자 간 일치도는 높았습니다. 그 로그를 상호작용 프로파일로 분류한 프롬프트 분류 체계는 κ = 0.44에 그쳤는데, 저자들은 이를 탐색에는 충분하지만 고위험 용도에는 너무 약하다고 말합니다. 과정 증거는 강좌 규모에서 감당할 만합니다. 그러나 그것을 읽는 도구는 아직 인증할 만큼 신뢰할 수 없습니다([[sadowski-assessment-validity-governance-framework-2026|Sadowski and Oliveira, 2026]]).
+흔적을 채점하는 데는 측정된 비용과 측정된 신뢰도가 따릅니다. 글쓰기 집중 강좌 세 곳의 학생 70명과 기록된 상호작용 1,450건에 걸쳐, 상호작용 품질 [[rubrics|루브릭]] 점수는 글 점수와 r = .54로 상관했고, 로그 하나를 채점하는 데는 약 15분이 걸렸습니다. 이는 대략 글 채점과 같은 규모이며, 채점자 간 일치도는 높았습니다. 그 로그를 상호작용 프로파일로 분류한 프롬프트 분류 체계는 κ = 0.44에 그쳤는데, 저자들은 이를 탐색에는 충분하지만 고위험 용도에는 너무 약하다고 말합니다. 과정 증거는 강좌 규모에서 감당할 만합니다. 그러나 그것을 읽는 도구는 아직 인증할 만큼 신뢰할 수 없습니다([[sadowski-assessment-validity-governance-framework-2026|Sadowski and Oliveira, 2026]]).
 
 출처들은 이것이 비싸다는 점에서 이례적으로 솔직합니다. Thapa and Lewis는 형평성 주의를 직접적으로 밝힙니다. [[reflection|성찰적]]이고 대화적인 과제는 포용적으로 설계되고 [[scaffolding|스캐폴딩]]되지 않으면 학문적 자기 표현에 더 자신 있는 학생들을 특권화할 수 있고, 관계적이고 [[feedback|피드백 집약적인]] 작업은 크거나 자원이 제약된 환경에서 [[teacher-role|교육자]]들의 정서적이고 직업적인 노동을 강화하여, 확장성, 표준화, 측정 가능한 수행에 대한 기관의 기대와 모순됩니다. Sharma는 해석적 버전을 덧붙입니다. 문서화된 추론을 요구하는 것은 성찰적 담화에 더 능숙한 [[learners|학습자]]들을 특권화하며, 증거로서의 판단은 "기계적으로 검증 가능한 것이 아니라 관계적이고 상황에 놓인 채로 남습니다."
 

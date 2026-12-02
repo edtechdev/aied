@@ -1,7 +1,7 @@
 ---
 title: Sürece Yönelik Değerlendirme
 created: "2026-10-14T21:10:00-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-02T19:52:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-02T19:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
 connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026]
@@ -101,7 +101,7 @@ Beyanlar bir modelin kullanıldığını kaydeder; öğrencinin ne anladığın�
 
 ## Tasarım ve iş yükü maliyetleri
 
-Süreç izini puanlamanın ölçülmüş bir maliyeti ve ölçülmüş bir güvenilirliği var. Üç yazma yoğun derste 70 öğrenci ve 1,450 kayıtlı etkileşim genelinde, etkileşim kalitesi [[rubrics|rubriği]] üzerinden verilen etkileşim kalitesi puanları kompozisyon puanlarıyla r = .54 düzeyinde ilişkiliydi ve tek bir günlüğü puanlamak yaklaşık 15 dakika sürdü — kabaca kompozisyon puanlama ölçeğinde ve puanlayıcılar arasında yüksek uyuşmayla. Bu günlükleri etkileşim profillerine ayıran istem sınıflandırma taksonomisi ise yalnızca κ = 0.44'e ulaştı; yazarları bunu keşif için yeterli, yüksek riskli kullanım için ise fazla zayıf buluyor. Süreç kanıtı ders ölçeğinde karşılanabilir; onu okuyan araç ise henüz onaylamaya yetecek kadar güvenilir değil ([[sadowski-assessment-validity-governance-framework-2026|Sadowski ve Oliveira, 2026]]).
+Süreç izini puanlamanın ölçülmüş bir maliyeti ve ölçülmüş bir güvenilirliği var. Üç yazma yoğun derste 70 öğrenci ve 1,450 kayıtlı etkileşim genelinde, etkileşim kalitesi [[rubrics|rubriği]] üzerinden verilen puanlar kompozisyon puanlarıyla r = .54 düzeyinde ilişkiliydi ve tek bir günlüğü puanlamak yaklaşık 15 dakika sürdü — kabaca kompozisyon puanlama ölçeğinde ve puanlayıcılar arasında yüksek uyuşmayla. Bu günlükleri etkileşim profillerine ayıran istem sınıflandırma taksonomisi ise yalnızca κ = 0.44'e ulaştı; yazarları bunu keşif için yeterli, yüksek riskli kullanım için ise fazla zayıf buluyor. Süreç kanıtı ders ölçeğinde karşılanabilir; onu okuyan araç ise henüz onaylamaya yetecek kadar güvenilir değil ([[sadowski-assessment-validity-governance-framework-2026|Sadowski ve Oliveira, 2026]]).
 
 Kaynaklar, bunun pahalı olduğunu alışılmadık biçimde açıkça söylüyor. Thapa ve Lewis eşitlik uyarısını doğrudan dile getirir: yansıtıcı ve diyalojik görevler, kapsayıcı biçimde tasarlanıp [[scaffolding|iskelelenmedikçe]] akademik öz ifadede daha kendinden emin öğrencilere ayrıcalık tanıyabilir. İlişkisel, [[feedback|geri bildirim yoğun]] çalışma ise büyük veya kaynak kısıtlı ortamlarda [[teacher-role|eğitimcilerin]] duygusal ve mesleki emeğini yoğunlaştırır — ölçeklenebilirlik, standardizasyon ve ölçülebilir performansa yönelik kurumsal beklentilerle çelişen bir durum. Sharma yorumlayan sürümünü ekler: belgelenmiş akıl yürütme isteği, [[reflection|yansıtıcı söylemde]] daha akıcı olan [[learners|öğrenenler]]’a ayrıcalık tanır ve kanıt olarak yargı "mekanik olarak doğrulanabilir olmaktan çok ilişkisel ve durumsal kalır".
 

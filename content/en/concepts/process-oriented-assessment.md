@@ -1,7 +1,7 @@
 ---
 title: Process-Oriented Assessment
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-12-02T15:00:00-05:00"
+updated: "2026-12-02T19:45:00-05:00"
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
@@ -94,7 +94,7 @@ Reported practice lags the design argument: across 5,091 practitioner posts code
 Disclosure statements record that a model was used; they cannot show what the student understood. [[yan-accountable-judgement-language-assessment-2026|Yan]] argues that once a model mediates the text, fluency stops evidencing learning, and proposes that assessment ask for accountable judgment instead: the learner explains, evidences and owns the linguistic, communicative, cultural and ethical decisions behind the text, with annotated drafts, risk logs and oral justification counting as evidence rather than as appendices. The claim is a position, not a finding — the piece reports no data — but it names why detection and declaration have both failed to settle the question.
 ## The design and workload costs
 
-Grading the trace has a measured cost and a measured reliability. Across 70 students and 1,450 logged interactions in three writing-intensive courses, interaction-quality scores on an interaction-quality [[rubrics|rubric]] correlated with essay scores at r = .54, and scoring one log took about 15 minutes — roughly essay-marking scale, with high agreement between graders. The prompt-classification taxonomy that sorted those logs into interaction profiles reached only κ = 0.44, which its authors call adequate for exploration and too weak for high-stakes use. Process evidence is affordable at course scale; the instrument that reads it is not yet reliable enough to certify ([[sadowski-assessment-validity-governance-framework-2026|Sadowski and Oliveira, 2026]]).
+Grading the trace has a measured cost and a measured reliability. Across 70 students and 1,450 logged interactions in three writing-intensive courses, scores on an interaction-quality [[rubrics|rubric]] correlated with essay scores at r = .54, and scoring one log took about 15 minutes — roughly essay-marking scale, with high agreement between graders. The prompt-classification taxonomy that sorted those logs into interaction profiles reached only κ = 0.44, which its authors call adequate for exploration and too weak for high-stakes use. Process evidence is affordable at course scale; the instrument that reads it is not yet reliable enough to certify ([[sadowski-assessment-validity-governance-framework-2026|Sadowski and Oliveira, 2026]]).
 
 The sources are unusually candid that this is expensive. Thapa and Lewis state the equity caution directly: reflective and dialogic tasks can privilege students who are more confident in academic self-articulation unless they are inclusively designed and [[scaffolding|scaffolded]]. The relational, [[feedback|feedback-intensive]] work also intensifies the emotional and professional labor of [[teacher-role|educators]] in large or resource-constrained settings — a contradiction with institutional expectations for scalability, standardization, and measurable performance. Sharma adds the interpretive version: requiring documented reasoning privileges [[learners|learners]] more fluent in [[reflection|reflective discourse]], and judgment as evidence "remains relational and situated rather than mechanically verifiable."
 

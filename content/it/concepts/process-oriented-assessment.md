@@ -1,7 +1,7 @@
 ---
 title: Valutazione orientata al processo
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-02T18:20:00-05:00"
+updated: "2026-12-02T19:52:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-02T19:45:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -101,7 +101,7 @@ Le dichiarazioni di divulgazione registrano che un modello è stato usato; non p
 
 ## I costi di design e di carico di lavoro
 
-Valutare la traccia ha un costo misurato e un'affidabilità misurata. Su 70 studenti e 1,450 interazioni registrate in tre corsi intensivi di scrittura, i punteggi di qualità dell'interazione su una [[rubrics|rubrica]] di qualità dell'interazione correlavano con i punteggi dei saggi a r = .54, e valutare un log richiedeva circa 15 minuti — all'incirca la scala della correzione dei saggi, con un forte accordo tra correttori. La tassonomia di classificazione dei prompt che ordinava quei log in profili di interazione raggiungeva solo κ = 0.44, che i suoi autori considerano adeguata per l'esplorazione e troppo debole per usi ad alta posta in gioco. L'evidenza di processo è sostenibile alla scala del corso; lo strumento che la legge non è ancora abbastanza affidabile per certificarla ([[sadowski-assessment-validity-governance-framework-2026|Sadowski e Oliveira, 2026]]).
+Valutare la traccia ha un costo misurato e un'affidabilità misurata. Su 70 studenti e 1,450 interazioni registrate in tre corsi intensivi di scrittura, i punteggi su una [[rubrics|rubrica]] di qualità dell'interazione correlavano con i punteggi dei saggi a r = .54, e valutare un log richiedeva circa 15 minuti — all'incirca la scala della correzione dei saggi, con un forte accordo tra correttori. La tassonomia di classificazione dei prompt che ordinava quei log in profili di interazione raggiungeva solo κ = 0.44, che i suoi autori considerano adeguata per l'esplorazione e troppo debole per usi ad alta posta in gioco. L'evidenza di processo è sostenibile alla scala del corso; lo strumento che la legge non è ancora abbastanza affidabile per certificarla ([[sadowski-assessment-validity-governance-framework-2026|Sadowski e Oliveira, 2026]]).
 
 Le fonti sono insolitamente candide nel dire che questo è costoso. Thapa e Lewis enunciano direttamente la cautela sull'equità: i compiti riflessivi e dialogici possono privilegiare gli studenti più sicuri nell'auto-articolazione accademica a meno che non siano inclusivamente progettati e [[scaffolding|sostenuti da scaffold]]. Il lavoro relazionale e intensivo di [[feedback|feedback]] intensifica anche la fatica emotiva e professionale degli [[teacher-role|educatori]] in contesti numerosi o con risorse limitate — una contraddizione con le aspettative istituzionali di scalabilità, standardizzazione e prestazione misurabile. Sharma aggiunge la versione interpretativa: richiedere un ragionamento documentato privilegia i [[learners|studenti]] più disinvolti nel [[reflection|discorso riflessivo]], e il giudizio come evidenza "resta relazionale e situato anziché meccanicamente verificabile".
 
