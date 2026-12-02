@@ -1,12 +1,13 @@
 ---
 title: Learner Agency
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-12-02T10:20:00-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
 ethics: [ethics]
 connected_faqs: [group-work-ai]
+connected_podcasts: [learnification-trap]
 audience: [learners]
 confidence: high
 reviewed_by: [editor]

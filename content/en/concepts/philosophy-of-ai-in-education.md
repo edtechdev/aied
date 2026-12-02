@@ -1,7 +1,8 @@
 ---
 title: Philosophy of AI in Education
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-02T10:20:00-05:00"
+connected_podcasts: [learnification-trap]
 type: concept
 foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]

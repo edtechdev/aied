@@ -1,7 +1,8 @@
 ---
 title: Critical Pedagogy
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-24T10:45:00-05:00"
+updated: "2026-12-02T10:20:00-05:00"
+connected_podcasts: [learnification-trap]
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
