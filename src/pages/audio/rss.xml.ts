@@ -96,7 +96,14 @@ export async function GET() {
         },
       ];
     }),
-  ].sort((a, b) => (Date.parse(b.pubDate) || 0) - (Date.parse(a.pubDate) || 0));
+  ].sort((a, b) => {
+    const byDate = (Date.parse(b.pubDate) || 0) - (Date.parse(a.pubDate) || 0);
+    if (byDate) return byDate;
+    // Two episodes that share a page share that page's stamp, so the dates tie. The newer
+    // episode belongs first, and an explicit tie-break stops the order from depending on
+    // collection order, which is not something the feed should expose to a subscriber.
+    return (b.episode ?? -1) - (a.episode ?? -1);
+  });
 
   const itemXml = items
     .map(

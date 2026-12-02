@@ -1,9 +1,10 @@
 ---
 title: "How Can AI Support Multilingual Learners Without Misjudging Their Knowledge or Erasing Their Voice?"
 created: "2026-10-30T11:34:03-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-02T10:35:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_podcasts: [photo-at-the-finish-line]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]

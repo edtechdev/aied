@@ -1,8 +1,9 @@
 ---
 title: Authentic Assessment
 created: "2026-08-13T19:55:03-04:00"
-updated: "2026-11-30T08:26:04-05:00"
+updated: "2026-12-02T10:35:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_podcasts: [photo-at-the-finish-line]
 type: concept
 foundations: [academic-integrity]
 pedagogy: [metacognition, self-regulated-learning]
