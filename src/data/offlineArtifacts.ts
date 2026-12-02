@@ -204,7 +204,7 @@ export const offlineArtifacts: Record<string, Record<string, OfflineArtifact>> =
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.hi-concepts.txt",
-      "bytes": 11718351
+      "bytes": 9477369
     }
   },
   "ru": {
@@ -276,7 +276,7 @@ export const offlineArtifacts: Record<string, Record<string, OfflineArtifact>> =
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.bn-concepts.txt",
-      "bytes": 11846905
+      "bytes": 9477726
     }
   },
   "ur": {
@@ -402,7 +402,7 @@ export const offlineArtifacts: Record<string, Record<string, OfflineArtifact>> =
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.th-concepts.txt",
-      "bytes": 13282358
+      "bytes": 9499533
     }
   }
 };

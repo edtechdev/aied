@@ -101,6 +101,32 @@ def concept_order():
         pass
     return order
 
+def concept_sections():
+    """slug -> sidebar section heading, in taxonomy order.
+
+    Parsed from src/data/conceptIndex.ts, the generated sidebar. Used to keep a
+    size-limited concepts file representative: dropping the tail of the taxonomy
+    removes whole themes (the Thai file lost every assessment page before this),
+    so the cut is spread across sections instead.
+    """
+    idx_path = os.path.join(WIKI, 'src', 'data', 'conceptIndex.ts')
+    sections, current = {}, None
+    try:
+        with open(idx_path, encoding='utf-8') as fh:
+            text = fh.read()
+    except FileNotFoundError:
+        return sections
+    for line in text.splitlines():
+        m = re.search(r"heading: '((?:[^'\\]|\\.)*)'", line)
+        if m:
+            current = m.group(1)
+            continue
+        if current and 'items:' in line:
+            for slug in re.findall(r"'([a-z0-9-]+)'", line):
+                sections.setdefault(slug, current)
+    return sections
+
+
 def collect(locale):
     articles, concepts, faqs = [], [], []
     for d, store in [('articles', articles), ('concepts', concepts), ('faqs', faqs)]:
@@ -200,6 +226,16 @@ def build_llms_full(articles, concepts, faqs):
 # so the mechanism survives for any future caller that wants it.
 CONCEPTS_WORD_BUDGET = None
 
+# Ceiling for llms*-concepts.txt in UTF-8 bytes, or None for no ceiling.
+#
+# A word count measures nothing in a script written without spaces. Thai is the case
+# that exposed it: 256 concept pages reached 13 MB while `text.split()` reported a
+# number of "words" that never approached any word budget, so the file sailed past the
+# 10 MB attachment limit it exists to stay under and the warning fired on every build.
+# The limit being enforced is a size, so measure the size. Pages are dropped whole in
+# taxonomy order, as with the word budget, because truncating a sentence is not honest.
+CONCEPTS_BYTE_CEILING = 9_500_000
+
 
 def strip_nav_sections(body):
     """Drop the navigation-only sections from a concept page body.
@@ -239,13 +275,13 @@ def strip_nav_sections(body):
 
 
 DEFAULT_TRUNCATED_NOTE = (
-    "This file includes the first {included} of {total} concept pages so it stays "
-    "under the 500,000-word limit that chat products and ingesters enforce; the "
-    "remaining pages are published on the site.")
+    "This file includes {included} of {total} concept pages so it stays "
+    "small enough to attach to a chat or an ingester; the remaining pages are "
+    "published on the site.")
 
 
 def build_llms_concepts(concepts, notice=None, truncated_note=None,
-                        budget=None):
+                        budget=None, byte_ceiling=None):
     """Concept pages with their navigation sections removed, optionally capped.
 
     `llms-full.txt` carries every article, concept and FAQ and has grown past 19 MB,
@@ -306,6 +342,42 @@ def build_llms_concepts(concepts, notice=None, truncated_note=None,
             selected.append((c, b))
             used += w
         truncated = True
+
+    # The byte ceiling binds where a word budget cannot: a translated page can carry
+    # the same content in three times the bytes (Thai, Devanagari, Bengali) without
+    # ever looking "long" to split(). Applied only when the word budget left the file
+    # whole, and measured on the encoded bytes, which is what an upload limit counts.
+    ceiling = CONCEPTS_BYTE_CEILING if byte_ceiling is None else byte_ceiling
+    if not truncated and ceiling is not None:
+        rendered = "\n".join(header(len(bodies)) + [block(c, b) for c, b in bodies]) + "\n"
+        if len(rendered.encode('utf-8')) > ceiling:
+            note_tpl = truncated_note or DEFAULT_TRUNCATED_NOTE
+            reserve = len(note_tpl.format(included=999, total=999).encode('utf-8')) + 80
+            used = len(("\n".join(header(0)) + "\n").encode('utf-8'))
+            chosen = set()
+            # Round-robin across sidebar sections, in taxonomy order within each, so a
+            # size cut costs every theme a few pages instead of one theme all of them.
+            # The output keeps taxonomy order; only the SELECTION is spread.
+            by_section = {}
+            for i, (c, b) in enumerate(bodies):
+                by_section.setdefault(concept_sections().get(c['slug'], ''), []).append(i)
+            queues = [list(q) for q in by_section.values()]
+            progress = True
+            while progress:
+                progress = False
+                for queue in queues:
+                    while queue:
+                        i = queue.pop(0)
+                        size = len(block(*bodies[i]).encode('utf-8'))
+                        if used + size + reserve > ceiling:
+                            queue.clear()
+                            break
+                        chosen.add(i)
+                        used += size
+                        progress = True
+                        break
+            selected = [bodies[i] for i in sorted(chosen)]
+            truncated = True
 
     lines = header(len(selected))
     for c, b in selected:
@@ -446,7 +518,7 @@ def build_one(locale):
     words = len(concepts_text.split())
     if n_included < n_total:
         print(f"  {names['concepts']}: truncated to {n_included}/{n_total} pages, "
-              f"{words:,} words (budget {CONCEPTS_WORD_BUDGET:,})")
+              f"{words:,} words, {os.path.getsize(os.path.join(OUT, names['concepts'])):,} bytes")
     elif CONCEPTS_WORD_BUDGET is not None and words > CONCEPTS_WORD_BUDGET:
         print(f"  WARNING {names['concepts']}: {words:,} words, over the "
               f"{CONCEPTS_WORD_BUDGET:,} budget")
