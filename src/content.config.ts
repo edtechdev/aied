@@ -386,6 +386,9 @@ const articles = defineCollection({
     connected_concepts: connectedConcepts,
     connected_articles: connectedArticles,
     connected_notebooks: connectedNotebooks,
+    // A video that explains the paper, embedded after the body. Same registry and
+    // same bidirectional pairing rule as the other families.
+    connected_videos: connectedVideos,
     ...structuredMeta,
     ...provenance,
   }),

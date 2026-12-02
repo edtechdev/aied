@@ -26,6 +26,8 @@ export interface Video {
   faqs: string[];
   /** Resource pages that show the video; the same bidirectional rule applies. */
   resources: string[];
+  /** Article pages that show the video, for a paper the video explains. */
+  articles: string[];
 }
 
 export const VIDEOS: Video[] = [
@@ -39,6 +41,7 @@ export const VIDEOS: Video[] = [
     concepts: ['framing-ai-use-for-students'],
     faqs: [],
     resources: [],
+    articles: [],
   },
   {
     slug: 'rethinking-academic-integrity',
@@ -50,6 +53,7 @@ export const VIDEOS: Video[] = [
     concepts: ['academic-integrity'],
     faqs: [],
     resources: [],
+    articles: [],
   },
   {
     slug: 'ai-myths-in-education',
@@ -61,6 +65,7 @@ export const VIDEOS: Video[] = [
     concepts: ['misconceptions'],
     faqs: ['addressing-common-misconceptions-ai-education'],
     resources: [],
+    articles: [],
   },
   {
     slug: 'cognitive-offloading-vs-surrender',
@@ -72,6 +77,7 @@ export const VIDEOS: Video[] = [
     concepts: ['cognitive-offloading', 'cognitive-surrender'],
     faqs: [],
     resources: [],
+    articles: [],
   },
   {
     slug: 'ai-as-pedagogical-partner',
@@ -83,6 +89,7 @@ export const VIDEOS: Video[] = [
     concepts: ['agentic-ai'],
     faqs: [],
     resources: [],
+    articles: [],
   },
   {
     slug: 'agentic-ai-overview',
@@ -94,6 +101,7 @@ export const VIDEOS: Video[] = [
     concepts: ['agentic-ai'],
     faqs: [],
     resources: [],
+    articles: [],
   },
   {
     slug: 'a-new-ai-literacy',
@@ -105,6 +113,7 @@ export const VIDEOS: Video[] = [
     concepts: ['ai-literacy'],
     faqs: [],
     resources: [],
+    articles: [],
   },
   {
     slug: 'redefining-educator-roles',
@@ -116,6 +125,7 @@ export const VIDEOS: Video[] = [
     concepts: ['teacher-role'],
     faqs: [],
     resources: [],
+    articles: [],
   },
   {
     slug: 'applying-aied-research',
@@ -127,6 +137,7 @@ export const VIDEOS: Video[] = [
     concepts: ['interpreting-and-applying-aied-research'],
     faqs: [],
     resources: [],
+    articles: [],
   },
   {
     slug: 'educators-ai-evolution',
@@ -138,6 +149,7 @@ export const VIDEOS: Video[] = [
     concepts: ['educational-development'],
     faqs: ['faculty-development-ai'],
     resources: [],
+    articles: [],
   },
   {
     slug: 'ai-misuse-to-collaboration',
@@ -149,6 +161,7 @@ export const VIDEOS: Video[] = [
     concepts: ['reducing-ai-misuse'],
     faqs: ['reduce-ai-cheating'],
     resources: [],
+    articles: [],
   },
   {
     slug: 'ai-adapted-learning-designer',
@@ -160,6 +173,7 @@ export const VIDEOS: Video[] = [
     concepts: ['learning-design'],
     faqs: ['designing-ai-into-learning'],
     resources: [],
+    articles: [],
   },
   {
     slug: 'reality-of-ai-in-ed-research',
@@ -171,6 +185,7 @@ export const VIDEOS: Video[] = [
     concepts: ['limitations-in-aied-research'],
     faqs: [],
     resources: [],
+    articles: [],
   },
   {
     slug: 'does-ai-make-you-a-better-writer',
@@ -182,6 +197,7 @@ export const VIDEOS: Video[] = [
     concepts: ['writing-education'],
     faqs: [],
     resources: [],
+    articles: [],
   },
   {
     slug: 'why-students-use-ai',
@@ -193,6 +209,7 @@ export const VIDEOS: Video[] = [
     concepts: ['executive-function'],
     faqs: [],
     resources: [],
+    articles: [],
   },
   {
     slug: 'edrys-lite-ai-agent-remote-lab',
@@ -204,6 +221,7 @@ export const VIDEOS: Video[] = [
     concepts: [],
     faqs: [],
     resources: ['edrys-lite'],
+    articles: [],
   },
   {
     slug: 'liascript-hello',
@@ -215,6 +233,67 @@ export const VIDEOS: Video[] = [
     concepts: [],
     faqs: [],
     resources: ['liascript'],
+    articles: [],
+  },
+  {
+    slug: 'meet-snorkl-instant-feedback',
+    youtubeId: 'dd-0Tc_uyoo',
+    title: 'Meet Snorkl: Instant Feedback on Student Thinking',
+    summary:
+      'The company\'s short tour: students record spoken and drawn explanations, the AI responds to the reasoning in them, and the teacher sees the class at a glance.',
+    seconds: 75,
+    concepts: [],
+    faqs: [],
+    resources: ['snorkl'],
+    articles: [],
+  },
+  {
+    slug: 'openmaic-one-click-classroom',
+    youtubeId: 'yfvdfNVwh-Y',
+    title: 'OpenMAIC: Turn Any Topic Into an AI Classroom in One Click',
+    summary:
+      'A one-click walkthrough of OpenMAIC: a topic goes in, and a multi-agent classroom with AI teachers and classmates comes out.',
+    seconds: 822,
+    concepts: [],
+    faqs: [],
+    resources: ['openmaic'],
+    articles: [],
+  },
+  {
+    slug: 'deeptutor-ollama-lifelong-tutoring',
+    youtubeId: '9l5S0vMTISU',
+    title: 'DeepTutor + Ollama: Lifelong Personalized Tutoring with AI',
+    summary:
+      'A hands-on local tutorial that installs DeepTutor against Ollama and works through a tutoring session, with the learner memory left inspectable.',
+    seconds: 722,
+    concepts: [],
+    faqs: [],
+    resources: ['deeptutor'],
+    articles: [],
+  },
+  {
+    slug: 'learnharness-agent-harness',
+    youtubeId: 'nfTDljFG2g0',
+    title: 'Agent Harness for Learning Things',
+    summary:
+      'A walkthrough of one person\'s whole system for learning with AI -- goal, model of understanding, teaching, probing, practice -- then a live session in LearnHarness.',
+    seconds: 1357,
+    concepts: [],
+    faqs: [],
+    resources: ['learnharness'],
+    articles: [],
+  },
+  {
+    slug: 'omniedu-explained',
+    youtubeId: '-tcxhpEET8s',
+    title: 'Teaching AI Models to Be Tutors | OmniEdu Explained (arXiv 2609.23088)',
+    summary:
+      'A paper walkthrough of OmniEdu: models at 4B, 9B and 27B fine-tuned on education data organized by skill, so a model can map a question to the curriculum, see where a student is stuck and give the next hint.',
+    seconds: 392,
+    concepts: [],
+    faqs: [],
+    resources: ['omniedu'],
+    articles: ['omniedu-open-educational-foundation-models-2026'],
   },
 ];
 
@@ -243,11 +322,14 @@ export function youtubeThumbnailUrl(video: Video): string {
  */
 export function checkVideoPairing(
   pageSlug: string,
-  folder: 'concepts' | 'faqs' | 'resources',
+  folder: 'concepts' | 'faqs' | 'resources' | 'articles',
   named: string[],
 ): void {
   const sideOf = (v: Video) =>
-    folder === 'concepts' ? v.concepts : folder === 'faqs' ? v.faqs : v.resources;
+    folder === 'concepts' ? v.concepts
+    : folder === 'faqs' ? v.faqs
+    : folder === 'resources' ? v.resources
+    : v.articles;
   for (const slug of named) {
     const video = VIDEO_BY_SLUG.get(slug);
     if (!video) continue;

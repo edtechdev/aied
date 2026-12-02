@@ -23,6 +23,7 @@ ai_assist:
     date: "2026-10-07"
     agent: hermes-agent
 reviewed_by: [editor]
+connected_videos: [meet-snorkl-instant-feedback]
 connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multimodal, speech-and-voice-technologies, learning-analytics, k-12]
 ---
 

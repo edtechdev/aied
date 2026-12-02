@@ -19,6 +19,7 @@ audience: [instructors, learners, researchers, instructional designers, educatio
 confidence: high
 connected_resources: [openmaic]
 reviewed_by: [editor]
+connected_videos: [deeptutor-ollama-lifelong-tutoring]
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
 ---
 

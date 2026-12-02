@@ -36,7 +36,7 @@ ENTRY_RE = re.compile(
     r"\{\s*slug:\s*'([^']+)',\s*youtubeId:\s*'([^']+)',\s*"
     r"""title:\s*(?:'([^']*)'|"([^"]*)"),"""
     r".*?seconds:\s*(\d+),\s*concepts:\s*\[([^\]]*)\],\s*faqs:\s*\[([^\]]*)\],\s*"
-    r"resources:\s*\[([^\]]*)\],\s*\}",
+    r"resources:\s*\[([^\]]*)\],\s*articles:\s*\[([^\]]*)\],\s*\}",
     re.S,
 )
 
@@ -46,7 +46,8 @@ def parse_data():
     text = DATA.read_text()
     entries = []
     for m in ENTRY_RE.finditer(text):
-        slug, vid, title_single, title_double, secs, concepts, faqs, resources = m.groups()
+        (slug, vid, title_single, title_double, secs,
+         concepts, faqs, resources, articles_slugs) = m.groups()
         entries.append({
             "slug": slug,
             "id": vid,
@@ -55,6 +56,7 @@ def parse_data():
             "concepts": re.findall(r"'([^']+)'", concepts),
             "faqs": re.findall(r"'([^']+)'", faqs),
             "resources": re.findall(r"'([^']+)'", resources),
+            "articles": re.findall(r"'([^']+)'", articles_slugs),
         })
     if not entries:
         sys.exit("could not parse any entries out of src/data/videos.ts")
@@ -69,6 +71,7 @@ def check_pairings(entries):
             ("concepts", e["concepts"]),
             ("faqs", e["faqs"]),
             ("resources", e["resources"]),
+            ("articles", e["articles"]),
         ):
             for slug in slugs:
                 page = CONTENT / "en" / folder / f"{slug}.md"
@@ -94,14 +97,42 @@ def fetch(video_id):
     return json.loads(yt("--skip-download", "--dump-json", f"https://www.youtube.com/watch?v={video_id}"))
 
 
+def oembed(video_id):
+    """Title from YouTube's oEmbed endpoint.
+
+    yt-dlp sometimes cannot extract a video that is plainly still up (a JavaScript
+    challenge it has no runtime for, or the SABR-only experiment). oEmbed needs no
+    such machinery, so it is the fallback for the title; it carries no runtime.
+    """
+    url = f"https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={video_id}&format=json"
+    out = subprocess.run(["curl", "-sS", "-f", url], capture_output=True, text=True)
+    if out.returncode != 0 or not out.stdout.strip():
+        return None
+    try:
+        return json.loads(out.stdout)
+    except json.JSONDecodeError:
+        return None
+
+
 def check_live(entries):
     """Compare what YouTube says now with what the module pins."""
     drift = []
+    notes = []
     for e in entries:
         try:
             info = fetch(e["id"])
         except SystemExit as exc:
-            drift.append(f"{e['slug']} ({e['id']}): {exc}")
+            fallback = oembed(e["id"])
+            live = (fallback or {}).get("title", "").strip()
+            if fallback is None:
+                drift.append(f"{e['slug']} ({e['id']}): unreachable - yt-dlp and oEmbed both failed ({exc})")
+            elif e["title"] in (live, live.split(" - ", 1)[-1]):
+                notes.append(
+                    f"{e['slug']} ({e['id']}): yt-dlp could not extract it, oEmbed confirms the title; "
+                    "runtime not re-checked"
+                )
+            else:
+                drift.append(f"{e['slug']}: title is now {live!r}, pinned {e['title']!r}")
             continue
         # The uploads carry a channel prefix ("AI in Education Knowledge Base - ");
         # the data module keeps the display title, so accept either form.
@@ -111,7 +142,7 @@ def check_live(entries):
         secs = int(info.get("duration") or 0)
         if abs(secs - e["seconds"]) > 1:
             drift.append(f"{e['slug']}: runtime is now {secs}s, pinned {e['seconds']}s")
-    return drift
+    return drift, notes
 
 
 def page_slugs(description):
@@ -168,7 +199,11 @@ def main():
     if args.emit:
         emit(args.emit, entries)
     elif not args.offline:
-        drift = check_live(entries)
+        drift, notes = check_live(entries)
+        if notes:
+            print("not fully re-checked:")
+            for n in notes:
+                print("  -", n)
         if drift:
             print("drift against YouTube:")
             for d in drift:

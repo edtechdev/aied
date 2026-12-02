@@ -18,6 +18,7 @@ methods: [benchmark, ai-ed-evaluation]
 level: [k 12]
 audience: [instructors, researchers, software developers]
 confidence: high
+connected_videos: [omniedu-explained]
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
 contributors: [editor]

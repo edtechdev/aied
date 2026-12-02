@@ -25,6 +25,7 @@ ai_assist:
     date: "2026-11-02"
     agent: hermes-agent
 reviewed_by: [editor]
+connected_videos: [learnharness-agent-harness]
 connected_concepts: [agentic-ai, intelligent-tutoring, mastery-learning, scaffolding]
 ---
 

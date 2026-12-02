@@ -16,6 +16,7 @@ technology: [llm-training-and-fine-tuning, open-source, intelligent-tutoring, ll
 assessment: [assessment, automated-question-generation]
 methods: [benchmark, ai-ed-evaluation]
 connected_resources: [omniedu]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
