@@ -1,7 +1,7 @@
 ---
 title: Virtual and Remote Labs
 created: "2026-12-01T17:45:00-05:00"
-updated: "2026-12-01T17:45:00-05:00"
+updated: "2026-12-02T11:35:00-05:00"
 type: concept
 pedagogy: [experiential-learning, active-learning]
 technology: [simulation, virtual-and-augmented-reality, llm]
@@ -18,7 +18,13 @@ ai_assist:
     role: drafting
     date: "2026-12-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-02"
+    agent: hermes-agent
 ---
+
+> **Virtual and remote labs** — laboratory work conducted without a bench in the room: a **remote laboratory** lets a student operate real apparatus through a browser, while a **virtual laboratory** replaces the apparatus with a model. In [[ai-education|AI in education]] the two are usually counted as one treatment, "the online lab", which is how a curriculum decision goes wrong. One keeps real measurement, contamination and failure; the other keeps reach, repeatability and near-free seats. [[generative-ai|generative AI]] now appears on both sides of that line — as tutor, as authoring layer, and as the thing being studied.
 
 ## Questions to Consider
 
@@ -68,6 +74,27 @@ The counter-argument is about what disappears. Handling apparatus teaches calibr
 ## Connections
 
 Virtual and remote laboratories sit inside [[simulation|simulation]] as a special case with real apparatus on one side, and inside [[virtual-and-augmented-reality|virtual and augmented reality]] when the interface becomes spatial. They are a delivery route for [[experiential-learning|experiential learning]] and depend on [[learning-design|learning design]] for whatever teaching sequence surrounds them. Digital twins of learners connect to [[student-modeling|student modeling]] and [[simulating-students|simulating students]]; twins of apparatus connect here. [[accessibility|Accessibility]] and cost drive the adoption case, and [[generative-ai|generative AI]] and [[llm|LLMs]] are the newest layer: tutor, generator and, occasionally, the object of study.
+
+## Implications for Practice
+
+**For instructors**
+
+- Choose the arrangement by what you need preserved, not by what the institution can host. Remote fits a course whose point is real measurement — calibration, an unsettled reading, a sample that behaves badly; virtual fits rehearsal, variation and repetition, where the same run can be repeated a hundred times at no cost.
+- Pilot a virtual laboratory rather than assuming it is the inferior option. The one direct comparison in this literature had a Grade 9 virtual laboratory outperforming the physical one on achievement (23.45 against 16.57 of 30) and lowering intrinsic cognitive load — in three intact classes at one school, which is a reason to test rather than a reason to replace.
+- Treat the AI as a separate purchase from the simulation. Adding a conversational agent to the same virtual laboratory raised achievement and intrinsic motivation; adding a ChatGPT assistant to a biology laboratory produced a tutor that students judged less accurate and less pedagogically effective than the human graduate teaching assistants standing beside it.
+- Design the course around the laboratory rather than the reverse. The scoping review's complaint is that platform function gets measured while the surrounding sequence goes unexamined, and the sequence is what turns a simulation into a laboratory course.
+
+**For curriculum and programme designers**
+
+- Price the substitution honestly before promising coverage. Remote rigs are dense in engineering, intermediate in physics, a sustained minority in chemistry and almost absent in biology, and pre-university provision is thinner than the university case that dominates the research.
+- State what you are giving up with the bench. A simulated rig rehearses the procedure but not the craft: contamination, a reading that will not settle and the cost of breaking something are learned by handling the real thing, and they are exactly what the substitution drops.
+- Budget the shared rig against the marginal seat. A rig shared across institutions costs less per student than apparatus in every classroom, and a virtual seat costs almost nothing — which is why reach, not achievement, is the strong argument for adopting either.
+
+**For developers**
+
+- Report what your platform was validated on: platform function, a laboratory-operation score, or scientific reasoning. The review's complaint is that the first is routinely reported as the third.
+- Couple the twin's evidence to the next teaching action. The review of 145 digital-twin units found most systems at the low end of that coupling, which leaves the twin a display rather than an input to tutoring.
+- Keep the word "twin" for apparatus. A model of a learner's knowledge belongs with [[student-modeling|student modeling]]; calling it a digital twin invites a fidelity audit against a person.
 
 ## Common Misconceptions
 

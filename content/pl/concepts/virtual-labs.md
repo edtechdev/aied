@@ -12,7 +12,7 @@ connected_articles: [lizano-sanchez-remote-laboratories-scoping-review-2026, li-
 connected_resources: [edrys-lite, liascript]
 contributors: [editor]
 translation_of: concepts/virtual-labs
-source_updated: "2026-12-01T17:45:00-05:00"
+source_updated: "2026-12-02T11:35:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,10 +20,12 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-02T03:19:18-05:00"
-updated: "2026-12-02T03:19:18-05:00"
+updated: "2026-12-02T11:35:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
+
+> **Laboratoria wirtualne i zdalne** — praca laboratoryjna prowadzona bez stanowiska w sali: **laboratorium zdalne** pozwala studentowi obsługiwać prawdziwą aparaturę przez przeglądarkę, a **laboratorium wirtualne** zastępuje aparaturę modelem. W [[ai-education|edukacji z AI]] oba rozwiązania liczy się zwykle jako jeden zabieg, „laboratorium online”, i właśnie dlatego decyzja programowa idzie źle. Jedno zachowuje realny pomiar, zanieczyszczenie i możliwość awarii; drugie zachowuje zasięg, powtarzalność i niemal darmowe miejsca. [[generative-ai|Generatywna AI]] pojawia się dziś po obu stronach tej granicy — jako tutor, jako warstwa autorska i jako przedmiot samego badania.
 
 ## Pytania do rozważenia
 
@@ -73,6 +75,27 @@ Kontrargument dotyczy tego, co znika. Obsługa aparatury uczy kalibracji, staran
 ## Powiązania
 
 Laboratoria wirtualne i zdalne mieszczą się w [[simulation|symulacji]] jako szczególny przypadek z prawdziwą aparaturą po jednej stronie, a w [[virtual-and-augmented-reality|rzeczywistości wirtualnej i rozszerzonej]], gdy interfejs staje się przestrzenny. Są drogą dostarczania [[experiential-learning|uczenia się przez doświadczenie]] i zależą od [[learning-design|projektowania uczenia się]] w zakresie sekwencji dydaktycznej, która je otacza. Cyfrowe bliźniaki uczących się łączą się z [[student-modeling|modelowaniem ucznia]] i [[simulating-students|symulowaniem uczniów]]; bliźniaki aparatury łączą się tutaj. [[accessibility|Dostępność]] i koszt napędzają argument za wdrożeniem, a [[generative-ai|generatywna SI]] i [[llm|LLM-y]] to najnowsza warstwa: korepetytor, generator i, czasem, przedmiot badania.
+
+## Implikacje dla praktyki
+
+**Dla prowadzących zajęcia**
+
+- Wybieraj rozwiązanie według tego, co ma zostać zachowane, a nie według tego, co instytucja potrafi utrzymać. Zdalne pasuje do kursu, którego sednem jest realny pomiar — kalibracja, niestabilny odczyt, próbka, która zachowuje się nieprzewidywalnie; wirtualne pasuje do prób, wariantów i powtórzeń, gdzie ten sam przebieg można powtórzyć sto razy bez kosztu.
+- Pilotażuj laboratorium wirtualne, zamiast zakładać, że jest gorszą opcją. Jedyne bezpośrednie porównanie w tej literaturze dało laboratorium wirtualnemu w klasie 9 przewagę nad fizycznym w osiągnięciach (23,45 wobec 16,57 na 30) i niższe obciążenie poznawcze — w trzech całych klasach jednej szkoły, co jest powodem do testu, a nie do wymiany.
+- Traktuj AI jako osobną decyzję od symulacji. Dodanie agenta konwersacyjnego do tego samego laboratorium wirtualnego podniosło osiągnięcia i motywację wewnętrzną; dodanie asystenta ChatGPT do laboratorium biologii dało tutora ocenionego jako mniej trafny i mniej skuteczny dydaktycznie niż stojący obok niego doktoranci.
+- Projektuj kurs wokół laboratorium, nie odwrotnie. Zastrzeżenie przeglądu polega na tym, że mierzy się działanie platformy, a otaczającą sekwencję zostawia bez zbadania, tymczasem to sekwencja czyni symulację kursem laboratoryjnym.
+
+**Dla projektujących programy**
+
+- Wyceń zamianę uczciwie, zanim obiecasz pokrycie. Stanowiska zdalne są gęste w inżynierii, średnie w fizyce, trwale mniejszościowe w chemii i niemal nieobecne w biologii, a oferta przeduniwersytecka jest rzadsza niż dominujący w badaniach przypadek uniwersytecki.
+- Powiedz, z czego rezygnujesz wraz ze stanowiskiem. Symulowane stanowisko ćwiczy procedurę, ale nie rzemiosło: zanieczyszczenie, odczyt, który nie chce się ustalić, i koszt zepsucia czegoś uczą się przez kontakt z prawdziwym sprzętem, i to jest dokładnie to, co zamiana usuwa.
+- Porównuj wspólne stanowisko z krańcowym miejscem. Stanowisko dzielone między instytucjami kosztuje mniej na studenta niż aparatura w każdej sali, a wirtualne miejsce kosztuje prawie nic — dlatego właśnie zasięg, a nie osiągnięcia, jest mocnym argumentem za jednym i drugim.
+
+**Dla twórców systemów**
+
+- Podaj, na czym walidowano twoją platformę: na działaniu platformy, na wyniku operacji laboratoryjnej czy na rozumowaniu naukowym. Zarzut przeglądu jest taki, że pierwsze bywa raportowane jako trzecie.
+- Powiąż dowody z bliźniaka z następnym działaniem dydaktycznym. Przegląd 145 jednostek bliźniaków cyfrowych znalazł większość systemów na niskim końcu tego sprzężenia, co zostawia bliźniaka jako wyświetlacz, a nie wejście do tutoringu.
+- Zachowaj słowo „bliźniak” dla aparatury. Model wiedzy uczącego się należy do [[student-modeling|modelowania studenta]]; nazywanie go bliźniakiem cyfrowym zaprasza do audytu wierności wobec osoby.
 
 ## Częste nieporozumienia
 
