@@ -1,8 +1,9 @@
 ---
 title: "How Can AI Help Me Give Better Feedback at Scale?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-02T10:05:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_podcasts: [compressed-to-the-middle]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
