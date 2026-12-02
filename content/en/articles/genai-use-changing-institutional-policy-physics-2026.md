@@ -1,7 +1,7 @@
 ---
 title: "Student GenAI use under changing institutional policies: a mixed-methods case study in undergraduate physics"
 created: "2026-10-06T18:05:00-04:00"
-updated: "2026-10-06T18:05:00-04:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 foundations: [academic-integrity, curriculum-design]
 assessment: [authentic-assessment, evaluative-judgment, feedback-literacy]

@@ -1,7 +1,7 @@
 ---
 title: "Studying circular motion with an AI-generated smartphone physics lab"
 created: "2026-08-13T09:28:20-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 pedagogy: [online-teaching-and-learning]
 technology: [generative-ai, personalized-learning]

@@ -1,7 +1,7 @@
 ---
 title: "Research and Practice on Practical Cybersecurity Talent Development Based on Outcome-Based Education (OBE) in the Artificial Intelligence (AI) Era"
-created: "2026-11-27T15:50:00-05:00"
-updated: "2026-11-27T15:50:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 published: "2026-11-17"
 sources: ['raw/papers/yuan-cybersecurity-talent-ai-era-2026.md']

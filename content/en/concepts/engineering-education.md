@@ -1,7 +1,7 @@
 ---
 title: Engineering Education
 created: "2026-08-17T10:45:00-04:00"
-updated: "2026-11-19T13:45:26-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -22,7 +22,7 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engin
 
 - Engineering is a profession where graduates' decisions affect public safety and infrastructure. If students rely on AI to do design and [[problem-solving|problem-solving]] work, what is at stake that wouldn't matter in a purely academic subject?
 - Engineering instructors in the same department often hold fundamentally different mental models of AI — some see it as a social 'agent,' others as a technical 'tool.' How might those divergent framings change what students learn to do with AI depending on which instructor they get?
-- Hands-on laboratory and [[embodied-learning|embodied learning]] have long defined engineering education. If AI can simulate or even automate design tasks, does hands-on experience still matter — or is something genuinely lost when practice becomes simulated?
+- Hands-on [[virtual-labs|laboratory]] and [[embodied-learning|embodied learning]] have long defined engineering education. If AI can simulate or even automate design tasks, does hands-on experience still matter — or is something genuinely lost when practice becomes simulated?
 - One line of research assesses engineering understanding by tracking students' gestures alongside their speech, finding that close gesture–speech coupling signals coherent conceptual understanding. What could a student's hands reveal about understanding that their words alone might hide?
 - Research finds ethical guidance about AI in engineering is mostly student-facing and compliance-oriented, with weak reciprocal accountability for faculty and institutions. Whose responsibility should the safe use of AI in engineering really be?
 

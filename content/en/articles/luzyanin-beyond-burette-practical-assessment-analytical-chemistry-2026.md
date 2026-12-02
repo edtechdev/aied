@@ -1,7 +1,7 @@
 ---
 title: "Beyond the burette: Re-evaluating practical assessment in analytical chemistry"
 created: "2026-11-30T08:20:00-05:00"
-updated: "2026-11-30T08:20:00-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 authors: ["Luzyanin, K. V."]
 published: "2026"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Luzyanin argues that the practical examination in analytical chemistry certifies the wrong thing. A student who reproduces a printed method and hits the target yield has shown compliance with a recipe, not the instrument operation, fault-finding and safety judgment that analytical laboratories hire for. The remedy proposed is to make the practical open-book, site it in [[inquiry-based-learning|inquiry-based laboratory work]] where students adapt and defend a method, and grade it through observed practice, written reporting and an [[oral-assessment|oral defense]]. Structured oral design — fixed question tiers, enforced timing, rubrics — is offered as the safeguard against a viva that rewards confidence. None of this is measured: the case is assembled from other authors' studies and from the author's own teaching, and the model has not been evaluated.
+> **Synthesis:** Luzyanin argues that the practical examination in analytical chemistry certifies the wrong thing. A student who reproduces a printed method and hits the target yield has shown compliance with a recipe, not the instrument operation, fault-finding and safety judgment that [[virtual-labs|analytical laboratories]] hire for. The remedy proposed is to make the practical open-book, site it in [[inquiry-based-learning|inquiry-based laboratory work]] where students adapt and defend a method, and grade it through observed practice, written reporting and an [[oral-assessment|oral defense]]. Structured oral design — fixed question tiers, enforced timing, rubrics — is offered as the safeguard against a viva that rewards confidence. None of this is measured: the case is assembled from other authors' studies and from the author's own teaching, and the model has not been evaluated.
 
 Analytical chemistry is an applied science taught through a laboratory course, and the laboratory report is the evidence a degree program holds that its graduates can run an instrument, notice when a measurement has drifted, and stop a procedure that has become unsafe. What that report actually records is narrower. When the practical is time-constrained and the grade turns on a target yield at a target purity, the artifact measures how faithfully a student executed someone else's method. Instrument time, troubleshooting and protocol adherence — the things an employer assumes a chemistry graduate brings — sit outside the [[assessment-validity|validity]] claim the grade makes.
 

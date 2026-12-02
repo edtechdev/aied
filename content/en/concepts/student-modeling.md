@@ -1,13 +1,13 @@
 ---
 title: "Learner Modeling and Adaptive Instruction"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-30T06:37:31-05:00"
+updated: "2026-12-01T18:08:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [learners, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
+connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
 ---
 
@@ -105,6 +105,12 @@ A black-box estimator can also be distilled into a small self-explaining model: 
 ## Connections to other concepts
 
 Learner modeling and adaptive instruction feed into [[learning-analytics|learning analytics]] ([[visualization|dashboards]] and interventions), [[formative-assessment|formative assessment]] (analytics-driven assessment), and [[feedback|feedback]] (what the system tells the learner). It connects to [[ai-education|AI education]] as a core strand of AI for education.
+
+## The digital-twin vocabulary
+
+Calling a student model a **digital twin** has become common, and the metaphor carries one useful idea and one false one. Useful: a model can be kept current from live data and run forward, which is what [[simulating-students|simulated students]] need in order to behave like a particular learner rather than an average one. False: a twin of a laboratory rig mirrors a physical system's state exactly, and no student model does that — it infers, with error, from sparse evidence.
+
+So the term is worth keeping for equipment and for [[virtual-labs|virtual and remote labs]], and worth replacing with "model" when the subject is a person. A learner's twin cannot be calibrated against ground truth the way a machine's can.
 
 ## Common Misconceptions
 

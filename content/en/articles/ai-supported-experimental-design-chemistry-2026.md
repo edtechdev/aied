@@ -1,7 +1,7 @@
 ---
 title: "Supporting undergraduate students' learning in practical chemistry courses through AI-supported experimental design"
 created: "2026-08-19T12:46:00-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking]
 methods: [mixed-methods-research]
@@ -13,7 +13,7 @@ sources: ['raw/papers/ai-supported-experimental-design-chemistry-2026.md']
 confidence: high
 page_kind: [evaluation]
 ---
-> **Synthesis:** Yim and Lui (2026) report an authentic [[pedagogy|pedagogical]] approach integrating AI [[conversational-ai|chatbots]] into an **upper-division undergraduate analytical [[chemistry-education|chemistry]] laboratory course**: students used AI to **design lab manuals** for analyzing real-world samples, then implemented them through hands-on experimentation, with the manuals reviewed by independent testing and certification professionals. Surveys and focus-group [[feedback|feedback]] indicated significantly enhanced **student confidence in conducting experiments and soft skills** — [[critical-thinking|critical thinking]], [[problem-solving|problem-solving]], analytical abilities, and experimental design. A key finding was the **shift in staff roles** from the traditional "cookbook" demonstration model toward guiding and advising students as they address unexpected issues from student-designed lab manuals. 
+> **Synthesis:** Yim and Lui (2026) report an authentic [[pedagogy|pedagogical]] approach integrating AI [[conversational-ai|chatbots]] into an **upper-division undergraduate analytical [[chemistry-education|chemistry]] [[virtual-labs|laboratory]] course**: students used AI to **design lab manuals** for analyzing real-world samples, then implemented them through hands-on experimentation, with the manuals reviewed by independent testing and certification professionals. Surveys and focus-group [[feedback|feedback]] indicated significantly enhanced **student confidence in conducting experiments and soft skills** — [[critical-thinking|critical thinking]], [[problem-solving|problem-solving]], analytical abilities, and experimental design. A key finding was the **shift in staff roles** from the traditional "cookbook" demonstration model toward guiding and advising students as they address unexpected issues from student-designed lab manuals. 
 
 ## The pedagogical approach
 

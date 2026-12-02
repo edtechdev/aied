@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: Simulation
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-01T10:20:00-05:00"
+updated: "2026-12-01T18:05:00-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, ai-avatars-and-synthetic-instructors]
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026]
 ---
 
@@ -71,6 +71,12 @@ Cost and delivery format are separable questions from fidelity. A two-cohort pil
 Simulation connects to [[active-learning|active learning]], [[adaptive-learning|adaptive learning]], and [[pedagogical-agent|pedagogical agent]]. It is a mechanism for experiential and [[constructivist|constructivism]] learning and is amplified by AI's ability to generate adaptive, realistic practice environments.
 
 Simulation-based learning now includes synthetic patients, students and role-play partners, and [[ai-avatars-and-synthetic-instructors|AI avatars and synthetic instructors]] argues that their consent, disclosure and person-fidelity questions are not the same as equipment or scenario fidelity.
+
+## Where simulation stops being the right word
+
+Three things get called simulation in this literature, and they teach different skills. A **virtual laboratory** simulates the apparatus, so every reading is computed and every failure is designed; it is a model of an experiment. A **remote laboratory** does not simulate anything, because the equipment and the measurement are real and only the room is missing. A **digital twin** keeps a live computational counterpart of a physical system beside it, so a student can compare what the model predicted with what the rig did.
+
+The distinction matters for what a study can claim. A comparison that calls a virtual laboratory "simulation" and a remote laboratory "hands-on" is testing two different things at once, and published studies do this routinely. [[virtual-labs|Virtual and remote labs]] covers the arrangements and the evidence on them; simulation covers the model replacing the world.
 
 ## What cannot be delegated
 

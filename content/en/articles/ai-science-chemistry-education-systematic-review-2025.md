@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence in science and chemistry education: A systematic review"
 created: "2026-08-19T12:40:00-04:00"
-updated: "2026-09-19T06:55:23-04:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 technology: [generative-ai]
 ethics: [ethics]
@@ -22,7 +22,7 @@ The review addresses a gap: most AI-in-education research examines generic effec
 
 - **Screening:** 255 records identified across Web of Science (132) and Scopus (123), 106 duplicates removed, 80 excluded as off-topic, **18 studies included**.
 - **Distribution:** 3 (2021), 1 (2022), 3 (2023), 11 (2024) — reflecting the post-ChatGPT surge.
-- **Methods used:** experimental/quasi-experimental with control groups, case studies, laboratory studies, [[mixed-methods-research|mixed methods]], and self-study; several integrated [[learning-design|instructional design]] models (ADDIE, rapid prototyping).
+- **Methods used:** experimental/quasi-experimental with control groups, case studies, [[virtual-labs|laboratory]] studies, [[mixed-methods-research|mixed methods]], and self-study; several integrated [[learning-design|instructional design]] models (ADDIE, rapid prototyping).
 - **Samples:** mostly teacher candidates, middle/high-school students, and [[teacher-role|teachers]].
 
 ## AI tools and applications

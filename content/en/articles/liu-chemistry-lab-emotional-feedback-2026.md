@@ -1,7 +1,7 @@
 ---
 title: "A study on the synergistic effects of teacher–student interaction patterns and an AI-based emotional feedback system"
 created: "2026-11-12T09:30:00-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [quasi-experiment, thematic analysis]
@@ -30,7 +30,7 @@ assessment: [feedback]
 methods: [mixed-methods-research, quantitative-research]
 ---
 
-> **Synthesis:** An AI system built to detect and calm distress in the chemistry laboratory coincided with more anxiety, not less. Two Grade 9 [[chemistry-education|chemistry]] classes in one [[k-12|secondary school]] in eastern China worked through the same 16-week [[inquiry-based-learning|inquiry-based]] laboratory sequence; one had an AI emotional [[feedback|feedback]] system reading facial expressions and vocal features and offering calming prompts, the other had only its [[teacher-role|teacher]]. Anxiety rose in the AI-supported class and stayed flat in the teacher-only class, and sense of achievement grew only where the teacher worked alone. Interviews trace the rise to decisional conflict: students could not tell whether the system's regulation advice or the teacher's procedure governed. Accurate detection is not the same as usable support.
+> **Synthesis:** An AI system built to detect and calm distress in the [[virtual-labs|chemistry laboratory]] coincided with more anxiety, not less. Two Grade 9 [[chemistry-education|chemistry]] classes in one [[k-12|secondary school]] in eastern China worked through the same 16-week [[inquiry-based-learning|inquiry-based]] laboratory sequence; one had an AI emotional [[feedback|feedback]] system reading facial expressions and vocal features and offering calming prompts, the other had only its [[teacher-role|teacher]]. Anxiety rose in the AI-supported class and stayed flat in the teacher-only class, and sense of achievement grew only where the teacher worked alone. Interviews trace the rise to decisional conflict: students could not tell whether the system's regulation advice or the teacher's procedure governed. Accurate detection is not the same as usable support.
 
 ## Key Findings
 
@@ -70,11 +70,11 @@ Their reading is that a semester-long [[learning-design|instructional interventi
 
 ## What this means for practice
 
-- **Instructors:** Decide in advance, and tell students, whose signal governs when the system's regulation advice and your procedural instruction conflict. The documented harm here came from two authorities and no tie-break rule.
-- **Instructors:** Keep the interpretive work with the person who can also explain the chemistry. Students valued immediate face-to-face correction over system commentary, and the teacher-only class's advantage was in procedural rigor.
-- **Faculty developers:** Train teachers on the interpretive logic and functional boundaries of affect feedback before deployment. The authors' conclusion is that the system should be auxiliary and that boundary clarity is a training problem, not a software one.
-- **Administrators:** Do not procure affect recognition on the promise that it reduces [[anxiety-and-stress|anxiety]]. Recognition accuracy of ≥89% and latency under 0.5 s coexisted with rising anxiety, so accuracy is not the binding constraint.
-- **Researchers:** Report the teacher's side of a [[human-ai-collaboration|human-AI]] arrangement. Here every teacher-related remark came from students, and no teacher interview protocol was planned or conducted.
+- **Instructors.** Decide in advance, and tell students, whose signal governs when the system's regulation advice and your procedural instruction conflict. The documented harm here came from two authorities and no tie-break rule.
+- **Instructors.** Keep the interpretive work with the person who can also explain the chemistry. Students valued immediate face-to-face correction over system commentary, and the teacher-only class's advantage was in procedural rigor.
+- **Faculty developers.** Train teachers on the interpretive logic and functional boundaries of affect feedback before deployment. The authors' conclusion is that the system should be auxiliary and that boundary clarity is a training problem, not a software one.
+- **Administrators.** Do not procure affect recognition on the promise that it reduces [[anxiety-and-stress|anxiety]]. Recognition accuracy of ≥89% and latency under 0.5 s coexisted with rising anxiety, so accuracy is not the binding constraint.
+- **Researchers.** Report the teacher's side of a [[human-ai-collaboration|human-AI]] arrangement. Here every teacher-related remark came from students, and no teacher interview protocol was planned or conducted.
 
 ## Limitations
 

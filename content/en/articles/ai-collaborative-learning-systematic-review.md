@@ -1,7 +1,7 @@
 ---
 title: "A systematic review of AI-powered collaborative learning in higher education: Trends and outcomes from the last decade"
 created: "2026-08-11T06:15:03-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 pedagogy: [collaborative-learning]
 technology: [generative-ai, learning-analytics]
@@ -26,7 +26,7 @@ methods: [meta-analysis-systematic-review]
 
 ## About the Review
 
-The review synthesizes a decade (2014–2024) of research on AI-enhanced collaborative learning in higher education. [[inclusive-learning|Inclusion]] criteria: articles published 2014–2024, written in English, explicitly focused on AI-based collaborative learning in higher education, with eligible designs limited to empirical studies, case studies, and meta-analyses, and populations of higher education students or instructors. Six research questions structured the synthesis, covering the impact of AI-powered multimodal approaches on engagement and motivation; the influence of task design on AI-powered collaborative environments; the role of [[affective-computing|affective]] factors and social presence; the effectiveness of remote learning and virtual laboratories; innovative [[teacher-role|teaching]] methods enabled by AI; and future directions. Studies were coded and tabulated by focus area, methodology, application, main findings, and AI methods, and grouped by intervention type, outcome measures, and population characteristics.
+The review synthesizes a decade (2014–2024) of research on AI-enhanced collaborative learning in higher education. [[inclusive-learning|Inclusion]] criteria: articles published 2014–2024, written in English, explicitly focused on AI-based collaborative learning in higher education, with eligible designs limited to empirical studies, case studies, and meta-analyses, and populations of higher education students or instructors. Six research questions structured the synthesis, covering the impact of AI-powered multimodal approaches on engagement and motivation; the influence of task design on AI-powered collaborative environments; the role of [[affective-computing|affective]] factors and social presence; the effectiveness of remote learning and [[virtual-labs|virtual laboratories]]; innovative [[teacher-role|teaching]] methods enabled by AI; and future directions. Studies were coded and tabulated by focus area, methodology, application, main findings, and AI methods, and grouped by intervention type, outcome measures, and population characteristics.
 
 ## Key Results
 

@@ -1,7 +1,7 @@
 ---
 title: "From Prompts to Physical Laws: A Generative AI Workflow for Engineering Physics Education"
 created: "2026-09-18T09:15:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 technology: [generative-ai, simulation, multimodal]
 pedagogy: [experiential-learning, active-learning, inquiry-based-learning, problem-solving]

@@ -1,7 +1,7 @@
 ---
 title: "Exploring prompt literacy in allied health professions education: an explanatory sequential mixed-methods study of student and educator perspectives"
 created: "2026-11-16T10:20:00-05:00"
-updated: "2026-11-16T10:20:00-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 authors: ["Ago, J. L.", "Kwao, R. K.", "Quranchie, D."]
 published: "2026-11-13"

@@ -1,7 +1,7 @@
 ---
 title: "The Planetary University of Lifelong Education and Science: A Federated Conceptual Framework for the AI Era"
 created: "2026-11-27T12:30:00-05:00"
-updated: "2026-11-27T12:30:00-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/iabluchanskyi-planetary-university-ai-2026.md']

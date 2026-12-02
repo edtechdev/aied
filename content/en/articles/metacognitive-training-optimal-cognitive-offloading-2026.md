@@ -1,7 +1,7 @@
 ---
 title: "Metacognitive training facilitates optimal cognitive offloading"
 created: "2026-08-16T21:20:00-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]

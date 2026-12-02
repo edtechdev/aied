@@ -1,7 +1,7 @@
 ---
 title: "Generative artificial intelligence in university chemistry education: a critical review using Johnstone’s chemistry triplet and Biggs’ 3P model"
 created: "2026-09-23T12:30:00-04:00"
-updated: "2026-09-23T13:20:00-04:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking, cognitive-offloading, theories-and-frameworks]
 pedagogy: [prior-knowledge, scaffolding]
@@ -44,18 +44,18 @@ The review’s primary framework is Johnstone’s chemistry triplet, which separ
 
 ## Biggs’ 3P Model: Conditions, Process, and Outcomes
 
-Johnstone’s triplet locates the disciplinary risk; Biggs’ Presage-Process-Product model is the secondary lens that locates the [[pedagogy|pedagogy]]. Presage conditions include [[prior-knowledge|prior chemistry knowledge]], representational competence, [[ai-literacy|AI literacy]], access, policy, instructor readiness, and the model’s technical characteristics, which is why students cannot verify what they do not understand. Process covers what learners actually do with the system: prompting, comparing, calculating, revising, visualizing, coding, and explaining, with [[scaffolding|scaffolding]] on one side and [[cognitive-offloading|cognitive offloading]] through uncritical copying on the other. Product covers chemical accuracy, conceptual understanding, [[transfer-of-learning|transfer]], retention, representational fluency, laboratory judgment, and professional responsibility. The evidence is far stronger for short-term performance, perceptions, and feasibility than for delayed transfer or durable conceptual change.
+Johnstone’s triplet locates the disciplinary risk; Biggs’ Presage-Process-Product model is the secondary lens that locates the [[pedagogy|pedagogy]]. Presage conditions include [[prior-knowledge|prior chemistry knowledge]], representational competence, [[ai-literacy|AI literacy]], access, policy, instructor readiness, and the model’s technical characteristics, which is why students cannot verify what they do not understand. Process covers what learners actually do with the system: prompting, comparing, calculating, revising, visualizing, coding, and explaining, with [[scaffolding|scaffolding]] on one side and [[cognitive-offloading|cognitive offloading]] through uncritical copying on the other. Product covers chemical accuracy, conceptual understanding, [[transfer-of-learning|transfer]], retention, representational fluency, [[virtual-labs|laboratory judgment]], and professional responsibility. The evidence is far stronger for short-term performance, perceptions, and feasibility than for delayed transfer or durable conceptual change.
 
 ## Verification-Centered Design and Assessment
 
 The review’s central recommendation is verification-centered integration. Assessment should distinguish permitted support from evidence of independent mastery, using oral defense, annotated error analysis, staged drafts, authentic laboratory data, and delayed AI-free tasks. Model fallibility can become the object of study: students identify a false assumption, improve a prompt, compare representations, or justify rejecting a generated answer, which aligns [[academic-integrity|academic integrity]] with disciplinary learning rather than policing it separately. Design principles include making verification an assessed activity, preserving reasoning traces such as prompt logs and revision histories, using GenAI for comparison rather than authority, and separating support from work that must remain human. [[prompt-engineering|Prompting]] is framed as an epistemic act: a useful prompt specifies chemical constraints, assumptions, and adequacy criteria.
 
 ## What this means for practice
-- For instructors, the review's stance is neither automatic adoption nor blanket prohibition.
-- Verification should be designed into the task rather than announced as a rule: ask students to identify a false assumption, correct a unit or mechanism error, compare a symbolic structure with a submicroscopic model, or justify rejecting a generated answer.
-- Because students cannot verify what they do not yet understand, [[prior-knowledge|prior knowledge]] and [[scaffolding|scaffolding]] come first, and [[cognitive-offloading|cognitive offloading]] remains the main failure mode to watch.
-- Assessment should separate permitted support from evidence of independent mastery, using oral defense, annotated error analysis, staged drafts, authentic laboratory data, and delayed AI-free tasks, with prompt logs and revision histories kept as reasoning traces.
-- In laboratories, generated procedures and hazard controls require qualified human review before anyone acts on them. Institutions should keep policy, access, and privacy decisions visible, since the evidence supports feasibility and bounded instructional designs more than a general claim of improved learning.
+- **Instructors.** The review's stance is neither automatic adoption nor blanket prohibition.
+- **Instructional designers.** Design verification into the task rather than announcing it as a rule: ask students to identify a false assumption, correct a unit or mechanism error, compare a symbolic structure with a submicroscopic model, or justify rejecting a generated answer.
+- **Instructors.** Because students cannot verify what they do not yet understand, [[prior-knowledge|prior knowledge]] and [[scaffolding|scaffolding]] come first, and [[cognitive-offloading|cognitive offloading]] remains the main failure mode to watch.
+- **Assessment designers.** Separate permitted support from evidence of independent mastery, using oral defense, annotated error analysis, staged drafts, authentic laboratory data, and delayed AI-free tasks, with prompt logs and revision histories kept as reasoning traces.
+- **Laboratory supervisors.** Generated procedures and hazard controls require qualified human review before anyone acts on them. Institutions should keep policy, access, and privacy decisions visible, since the evidence supports feasibility and bounded instructional designs more than a general claim of improved learning.
 
 ## Limitations
 - The review used structured searches of Scopus, ACS Publications, the Journal of Chemical Education, ERIC, Google Scholar through Publish or Perish, and Web of Science Core Collection, with a targeted update through 21 August 2026.

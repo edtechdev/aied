@@ -1,7 +1,7 @@
 ---
 title: "Faculty Development and Pre-Faculty Development in Japan: A Dual-Track Analysis of Institutional Practices and Challenges"
 created: "2026-11-16T10:20:00-05:00"
-updated: "2026-11-17T13:10:00-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 authors: ["Jiang, Y.", "Wang, L.", "Taguchi, M."]
 published: "2026-10-31"

@@ -107,6 +107,11 @@
   - learning-design
   - open-source
   reason: Listed on the concept page(s) shown.
+- resource: edrys-lite
+  reviewed: '2026-12-01'
+  hosts:
+  - virtual-labs
+  reason: Listed on the concept page(s) shown.
 - resource: liascript
   reviewed: '2026-09-28'
   hosts:

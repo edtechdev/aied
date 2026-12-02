@@ -1,7 +1,7 @@
 ---
 title: "AIEd in the Disciplines"
 created: "2026-08-16T09:41:18-04:00"
-updated: "2026-11-17T07:55:00-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
@@ -23,7 +23,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - A math tutor that excels at right/wrong feedback may fail in the humanities, where interpretation and authorship matter more than correctness. How does your own discipline define what counts as 'good feedback'?
 - Research across 560 students found that disciplinary affiliation predicts how often and openly students use [[generative-ai|generative AI]]. Why might a discipline act as a whole 'activity system' shaping AI use — rather than AI being a neutral tool everywhere?
 - The 'cognitive act' being offloaded to AI is discipline-specific: computation in math, code in CS, composition in writing. If over-reliance looks different in each field, how would you detect it in yours?
-- What does AI mean for a discipline whose signature pedagogy is hands-on laboratory work, or interpretive meaning-making, rather than [[problem-solving|problem-solving]]? Is there any subject where AI should play little role?
+- What does AI mean for a discipline whose signature pedagogy is hands-on [[virtual-labs|laboratory]] work, or interpretive meaning-making, rather than [[problem-solving|problem-solving]]? Is there any subject where AI should play little role?
 - Several disciplines — law, history, the arts — remain thin in AI-education research. Which discipline's AI use most deserves attention, and what would good AI in that field have to honor that generic tools don't?
 
 ## Introduction

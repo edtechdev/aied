@@ -1,7 +1,7 @@
 ---
 title: "AI literacy over tool design: a mixed-methods study of scaffolded versus unrestricted generative AI in programming education"
 created: "2026-09-16T09:40:00-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding, self-regulated-learning]

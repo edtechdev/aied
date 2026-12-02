@@ -1,7 +1,7 @@
 ---
 title: "Reconstruction and practice of an AI-enhanced multifactorial teaching model for virology laboratory testing"
 created: "2026-11-19T10:13:00-05:00"
-updated: "2026-11-19T10:13:00-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 evidence_context: educational
 source_url: "https://doi.org/10.1186/s12909-026-10835-1"
@@ -25,7 +25,7 @@ confidence: medium
 page_kind: [implementation]
 ---
 
-> **Synthesis:** Liu and colleagues (2026) rebuilt a virology laboratory-testing module around four AI-supported parts — a course [[knowledge-graph|knowledge graph]], a graph-grounded [[rag|retrieval-augmented]] teaching assistant, adaptive routing between practice tiers, and [[simulation|virtual simulation]] — and taught it to one class of 30 while a second class of 30 took the unchanged course. The experimental class did substantially better on the theory examination, the laboratory-operation checklist and an emergency-plan task, and passed virtual practice far more often. The four parts arrived together in intact classes, so the gain belongs to the package rather than to any element in it — a limit the authors state themselves.
+> **Synthesis:** Liu and colleagues (2026) rebuilt a [[virtual-labs|virology laboratory-testing module]] around four AI-supported parts — a course [[knowledge-graph|knowledge graph]], a graph-grounded [[rag|retrieval-augmented]] teaching assistant, adaptive routing between practice tiers, and [[simulation|virtual simulation]] — and taught it to one class of 30 while a second class of 30 took the unchanged course. The experimental class did substantially better on the theory examination, the laboratory-operation checklist and an emergency-plan task, and passed virtual practice far more often. The four parts arrived together in intact classes, so the gain belongs to the package rather than to any element in it — a limit the authors state themselves.
 
 ## Key Findings
 

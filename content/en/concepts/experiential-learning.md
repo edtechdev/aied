@@ -1,7 +1,7 @@
 ---
 title: Experiential Learning
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
@@ -17,7 +17,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 - Kolb's cycle describes learning by doing: concrete experience, reflection, observation, conceptualizing, then active experimentation. Think of a skill you genuinely learned. Did it follow that loop — and could a lecture alone have produced the same depth?
 - Experiential learning is often the default in AI, cybersecurity, and robotics education, where students learn by working with real tools. What's the argument for why hands-on, applied practice closes the theory-practice gap that lectures leave open?
-- Some experiential approaches now use AI assistants inside virtual labs and simulated robots. When the 'experience' itself is simulated or AI-assisted, is it still genuinely experiential — or does the absence of real consequences change what's learned?
+- Some experiential approaches now use AI assistants inside [[virtual-labs|virtual labs]] and simulated robots. When the 'experience' itself is simulated or AI-assisted, is it still genuinely experiential — or does the absence of real consequences change what's learned?
 - When have you seen 'learning by doing' fail to produce learning? What conditions — reflection, feedback, a real problem — seem necessary for experience to actually teach?
 
 ## Introduction

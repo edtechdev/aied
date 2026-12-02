@@ -118,7 +118,7 @@ export const FACET_VOCAB = {
     'well-being',
     'worked-examples',
   ],
-  // Technologies and techniques (38 concepts) — registry section: Technologies and techniques
+  // Technologies and techniques (39 concepts) — registry section: Technologies and techniques
   technology: [
     'adaptive-learning',
     'affective-computing',
@@ -157,6 +157,7 @@ export const FACET_VOCAB = {
     'technology-acceptance-model',
     'vibe-coding',
     'virtual-and-augmented-reality',
+    'virtual-labs',
     'visualization',
   ],
   // Assessment and measurement (26 concepts) — registry section: Assessment and measurement

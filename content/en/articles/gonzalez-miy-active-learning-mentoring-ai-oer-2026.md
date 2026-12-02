@@ -2,7 +2,7 @@
 title: "Active learning, mentoring and AI-open educational resources: a case study in a virtual laboratory"
 published: "2026-03-20"
 created: "2026-10-28T18:18:15-04:00"
-updated: "2026-10-28T18:18:15-04:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [active-learning, collaborative-learning]
@@ -24,7 +24,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** González Miy (2026) asked how mentoring, framed as an [[active-learning|active learning]] strategy, shapes the collaborative development of a [[generative-ai|generative AI]]-based open educational resource in a virtual social innovation laboratory. The study is a [[qualitative-research|qualitative]] case study using digital ethnography and participant observation, with the author acting as the group's mentor; it is not an evaluation, and no learning outcome, [[usability-research|usability]] test, or adoption measure was collected. The case is one group of 11 participants, four women and seven men, all from the same university, working fully online for two weeks with two synchronous mentoring sessions per week and three [[group-work|group work]] sessions. They produced a Spanish-language package: a Wix website with six pages, a [[conversational-ai|chatbot]] built on Poe, a PDF manual, and five video tutorials, released under CC BY-NC-SA. The package rated high on transparency and medium on licensing, replicability, adaptability, and accessibility.
+> **Synthesis:** González Miy (2026) asked how mentoring, framed as an [[active-learning|active learning]] strategy, shapes the collaborative development of a [[generative-ai|generative AI]]-based open educational resource in a virtual social innovation [[virtual-labs|laboratory]]. The study is a [[qualitative-research|qualitative]] case study using digital ethnography and participant observation, with the author acting as the group's mentor; it is not an evaluation, and no learning outcome, [[usability-research|usability]] test, or adoption measure was collected. The case is one group of 11 participants, four women and seven men, all from the same university, working fully online for two weeks with two synchronous mentoring sessions per week and three [[group-work|group work]] sessions. They produced a Spanish-language package: a Wix website with six pages, a [[conversational-ai|chatbot]] built on Poe, a PDF manual, and five video tutorials, released under CC BY-NC-SA. The package rated high on transparency and medium on licensing, replicability, adaptability, and accessibility.
 
 ## Key Findings
 

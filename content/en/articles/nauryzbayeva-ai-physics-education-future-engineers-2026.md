@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence in professionally oriented physics education: patterns of use and perceived learning support among future engineers"
 created: "2026-11-04T14:09:25-05:00"
-updated: "2026-11-04T16:20:00-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 sources: ['raw/papers/nauryzbayeva-ai-physics-education-future-engineers-2026.md']
 confidence: high
@@ -23,7 +23,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** A cross-sectional anonymous survey of 209 engineering students at six [[higher-ed|universities]] in Kazakhstan asked how often they use AI while studying [[physics-education|physics]] and specialized disciplines, and how much support they believe it gives them. Among 208 valid responses, 36.1% reported regular use and 31.7% occasional use; activity-level use ranged from 43.5% for written assignments to 55.1% for clarifying difficult topics. Perceived support for [[problem-solving|independent problem solving]] was reported by 44.0% and for [[engineering-education|engineering thinking]] by 61.1%. More frequent use was associated with more favorable ratings on all six perception items (ρ = 0.451–0.605), but this is a [[self-report-measures|self-report]] pattern, not evidence that AI improved physics learning.
+> **Synthesis:** A cross-sectional anonymous survey of 209 engineering students at six [[higher-ed|universities]] in Kazakhstan asked how often they use AI while studying [[physics-education|physics]] and specialized disciplines, and how much support they believe it gives them. Among 208 valid responses, 36.1% reported regular use and 31.7% occasional use; activity-level use ranged from 43.5% for written assignments to 55.1% for clarifying difficult topics. Perceived support for [[problem-solving|independent problem solving]] was reported by 44.0% and for [[engineering-education|engineering thinking]] by 61.1%. More frequent use was associated with more favorable ratings on all six perception items, but this is a [[self-report-measures|self-report]] pattern, not evidence that AI improved physics learning.
 
 ## Key Findings
 

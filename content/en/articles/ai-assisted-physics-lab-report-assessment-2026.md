@@ -1,7 +1,7 @@
 ---
 title: "AI-Assisted Assessment of Experimental Physics Laboratory Reports: Potential, Limitations, and Support for Teaching Practice"
 created: "2026-09-22T09:31:48-04:00"
-updated: "2026-09-22T09:31:48-04:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 published: "2026-09-18"
 sources: ['raw/papers/ai-assisted-physics-lab-report-assessment-2026.md']
@@ -23,7 +23,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Abreu, Stari, and Martí revisit a previously reported experience in which [[generative-ai|ChatGPT]] models graded and commented on experimental physics laboratory reports alongside instructors, and ask what actually determines whether the output is usable. Their answer moves the question away from "can the model reason about physics" toward document conditions: a report can contain an equation, a graph, or a unit that the model never successfully retrieves, so an [[assessment-validity|apparently sound assessment]] may rest on evidence that was never available. They compare batch API processing against conversational review, propose a three-stage workflow that keeps [[evaluative-judgment|teacher judgment]] on the final decision, and argue that the strongest contribution of these tools is systematized information about recurring difficulties rather than a grade.
+> **Synthesis:** Abreu, Stari, and Martí revisit a previously reported experience in which [[generative-ai|ChatGPT]] models graded and commented on [[virtual-labs|experimental physics laboratory reports]] alongside instructors, and ask what actually determines whether the output is usable. Their answer moves the question away from "can the model reason about physics" toward document conditions: a report can contain an equation, a graph, or a unit that the model never successfully retrieves, so an [[assessment-validity|apparently sound assessment]] may rest on evidence that was never available. They compare batch API processing against conversational review, propose a three-stage workflow that keeps [[evaluative-judgment|teacher judgment]] on the final decision, and argue that the strongest contribution of these tools is systematized information about recurring difficulties rather than a grade.
 
 ## Key Findings
 1. **Model generation changed what could be attempted.** GPT-3.5 handled textual review and simple conceptual errors, GPT-4 added cross-section consistency, GPT-4o added joint text-and-image processing, and reasoning-oriented models extended multistep mathematical work.

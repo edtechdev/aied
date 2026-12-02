@@ -1,7 +1,7 @@
 ---
 title: "Beyond the Pyramid: Bloom's Taxonomy Meets Generative AI"
 created: "2026-11-21T02:33:00-05:00"
-updated: "2026-11-21T03:15:06-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 published: "2026"
 discipline: [learning sciences]

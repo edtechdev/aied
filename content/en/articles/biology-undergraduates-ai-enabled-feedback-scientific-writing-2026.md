@@ -1,7 +1,7 @@
 ---
 title: "Biology Undergraduates' Use of AI-Enabled Feedback to Revise Scientific Writing: Recipience and Barriers"
 created: "2026-10-26T09:30:00-04:00"
-updated: "2026-10-26T09:30:00-04:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/biology-undergraduates-ai-enabled-feedback-scientific-writing-2026.md']

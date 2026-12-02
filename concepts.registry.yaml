@@ -2047,6 +2047,10 @@ concepts:
     title: Simulating Students
     aliases:
     - AI students
+    - digital twin of a learner
+    - learner digital twin
+    - student digital twin
+    - student digital twins
     - simulate learners
     - simulated learner
     - simulated learners
@@ -2062,8 +2066,6 @@ concepts:
     - simulation-based learning
     - simulations
     - simulator
-    - virtual lab
-    - virtual laboratory
     - virtual patient
     - scenario-based learning
   situated-learning:
@@ -2394,6 +2396,23 @@ concepts:
     - mixed reality
     - virtual environment
     - virtual reality
+  virtual-labs:
+    title: Virtual and Remote Labs
+    aliases:
+    - digital twin
+    - digital twins
+    - lab work
+    - laboratory work
+    - remote experiment
+    - remote experiments
+    - remote lab
+    - remote labs
+    - remote laboratory
+    - remote laboratories
+    - virtual lab
+    - virtual labs
+    - virtual laboratory
+    - virtual laboratories
   visualization:
     title: Visualization
     aliases:
@@ -2585,6 +2604,7 @@ sections:
     - conversational-ai
     - simulation
     - virtual-and-augmented-reality
+    - virtual-labs
   - label: Learner modeling and adaptive systems
     items:
     - student-modeling

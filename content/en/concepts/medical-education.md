@@ -1,7 +1,7 @@
 ---
 title: Medical and Health Professions Education
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-30T09:35:00-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -101,6 +101,6 @@ The sub-Saharan African evidence makes that gap concrete under material constrai
 
 ## Graph-grounded teaching in laboratory courses
 
-A 2026 quasi-experiment in a Chinese virology laboratory course rebuilt the module around a course knowledge graph, a graph-grounded retrieval assistant, adaptive routing with published thresholds, and virtual simulation, then compared 30 students with 30 in the unchanged course. The experimental class scored 11.4 points higher on the final theory examination (d = 1.39) and 13.3 points higher on the laboratory operation checklist (d = 1.61).([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]])
+A 2026 quasi-experiment in a Chinese virology [[virtual-labs|laboratory]] course rebuilt the module around a course knowledge graph, a graph-grounded retrieval assistant, adaptive routing with published thresholds, and virtual simulation, then compared 30 students with 30 in the unchanged course. The experimental class scored 11.4 points higher on the final theory examination (d = 1.39) and 13.3 points higher on the laboratory operation checklist (d = 1.61).([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]])
 
 Two cautions travel with the numbers: allocation was by intact class, so clustering is unmodelled and the intervals are likely too narrow, and the four components were introduced together, so the effect belongs to the package rather than to the knowledge graph or the assistant.

@@ -2,7 +2,7 @@
 title: "Beyond ChatGPT: A Comparative Mapping of AI Research in STEM and Engineering Education and the Contemporary AI Tool Ecosystem"
 published: "2026-11-01"
 created: "2026-11-03T09:25:00-05:00"
-updated: "2026-11-03T09:25:00-05:00"
+updated: "2026-12-01T18:15:00-05:00"
 type: article
 sources: ['raw/papers/beyond-chatgpt-stem-ai-tool-mapping-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111834"
@@ -55,7 +55,7 @@ The ecosystem is also a snapshot: the curated set represents the tool landscape 
 
 ## What this means for practice
 
-- **Look past the chatbot when choosing what to study or adopt.** 73.7% of research attention went to conversational AI, so an absence of evidence about a simulation, instrument or [[learning-analytics|analytics]] tool is a gap in the literature, not evidence that the tool does not work.
+- **Instructors.** Look past the chatbot when choosing what to study or adopt. 73.7% of research attention went to conversational AI, so an absence of evidence about a simulation, instrument or [[learning-analytics|analytics]] tool is a gap in the literature, not evidence that the tool does not work.
 - **Fund and study laboratory-context AI explicitly.** With 23 laboratory publications in the dataset, engineering programs evaluating AI for lab work have almost no comparative base to draw on.
 - **Read a mapping review as a map of attention.** The 36-of-85 figure describes what researchers studied, not what institutions deployed or what students used.
 - **Ask function questions in local evaluations.** "What support does this task need" is answerable within an institution even where the published literature is silent.
