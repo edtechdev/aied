@@ -5,6 +5,7 @@ updated: "2026-12-02T10:35:00-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
 connected_podcasts: [photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai]
 weight: 84
 audience: [instructors, assessment designers]
 foundations: [academic-integrity]

@@ -4,6 +4,7 @@ created: "2026-09-16T15:58:20-04:00"
 updated: "2026-12-02T10:36:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]

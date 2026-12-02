@@ -4,6 +4,7 @@ created: "2026-05-07T10:44:35-04:00"
 updated: "2026-12-02T10:05:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
 type: concept
 foundations: [ai-education]
 technology: [generative-ai, human-in-the-loop-ai, learning-analytics, llm]

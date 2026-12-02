@@ -3,6 +3,7 @@ title: Sustainability
 created: "2026-08-28T14:40:00-04:00"
 updated: "2026-12-02T10:20:00-05:00"
 connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]

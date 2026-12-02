@@ -5,6 +5,7 @@ updated: "2026-12-02T10:36:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
 connected_podcasts: [correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]

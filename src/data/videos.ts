@@ -295,6 +295,57 @@ export const VIDEOS: Video[] = [
     resources: ['omniedu'],
     articles: ['omniedu-open-educational-foundation-models-2026'],
   },
+  // The explainer counterparts to episodes 13-16, uploaded 2026-12-02. Each one is the
+  // episode's argument written as a single-narrator script, so it belongs on the same
+  // pages the episode was attached to rather than on a page of its own.
+  {
+    slug: 'ai-in-the-feedback-loop',
+    youtubeId: 'csTJRtNeatQ',
+    title: "AI in the Feedback Loop",
+    summary:
+      'Where instant feedback helps and where it takes the learning away: a meta-analytic effect of g = 1.27 for volume and speed, a third of one tutor\'s hints too vague or too complete, and the relational cost of a comment that reads as machine-made.',
+    seconds: 528,
+    concepts: ['feedback', 'feedback-literacy', 'ai-feedback-quality', 'self-regulated-learning'],
+    faqs: ['ai-feedback-at-scale', 'ai-bias-fairness-education'],
+    resources: [],
+    articles: [],
+  },
+  {
+    slug: 'authentic-assessment-ai',
+    youtubeId: 'ljYxl6YQnuM',
+    title: "Authentic Assessment & AI",
+    summary:
+      'Why a realistic task stopped being proof of learning once a model could do the task, and what process evidence -- drafts, a timeline, a five-minute defense -- buys back.',
+    seconds: 494,
+    concepts: ['authentic-assessment', 'process-oriented-assessment', 'evaluative-judgment', 'assessment-validity'],
+    faqs: ['redesign-assessment-ai-era', 'ai-multilingual-learners'],
+    resources: [],
+    articles: [],
+  },
+  {
+    slug: 'critiques-of-ai-in-education',
+    youtubeId: 'OZDB51jItfA',
+    title: "Critiques of AI in Education",
+    summary:
+      'The critique in one pass: learnification, semantic transduction and the pincer of higher expectations with tighter surveillance, and why refusal is a literacy worth teaching.',
+    seconds: 515,
+    concepts: ['critiques-of-ai-in-education', 'philosophy-of-ai-in-education', 'critical-pedagogy', 'agency', 'sustainability'],
+    faqs: [],
+    resources: [],
+    articles: [],
+  },
+  {
+    slug: 'demystifying-ai-grading',
+    youtubeId: '64A1vUAJXsY',
+    title: "Demystifying AI Grading",
+    summary:
+      'How automated grading actually behaves: agreement with human markers that collapses away from the middle, a prompt injection that turned a fail into a pass, and confidence-aware routing that keeps a person on the uncertain fifth.',
+    seconds: 544,
+    concepts: ['automated-assessment', 'automated-essay-scoring', 'assessment-validity', 'human-in-the-loop-ai', 'equity-in-ai-education'],
+    faqs: ['ai-grading-fairness-reliability', 'ai-feedback-at-scale'],
+    resources: [],
+    articles: [],
+  },
 ];
 
 export const VIDEO_BY_SLUG = new Map(VIDEOS.map(v => [v.slug, v]));

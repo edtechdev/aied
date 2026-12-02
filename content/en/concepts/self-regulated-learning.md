@@ -9,6 +9,7 @@ technology: [generative-ai, llm, personalized-learning]
 assessment: [formative-assessment]
 connected_faqs: [reducing-over-reliance, study-with-ai, asynchronous-online-courses-ai]
 connected_podcasts: [correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop]
 audience: [learners]
 level: [k 12, higher ed]
 confidence: high

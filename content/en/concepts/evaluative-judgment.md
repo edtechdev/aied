@@ -3,6 +3,7 @@ title: Evaluative Judgment
 created: "2026-09-10T05:58:00-04:00"
 updated: "2026-12-02T10:35:00-05:00"
 connected_podcasts: [photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai]
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
