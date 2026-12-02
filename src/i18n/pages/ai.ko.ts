@@ -86,9 +86,8 @@ const ko: AiStrings = {
   assistantsHeading: '미리 만들어진 어시스턴트',
   assistantsIntro: '직접 설정하고 싶지 않으시다면, 다음 미리 만들어진 어시스턴트 중 하나를 사용하십시오:',
   assistants: [
-    '<strong>AI in Education Advisor</strong>: 이 지식베이스를 근거로 답하는 <a href="https://gemini.google.com/gem/1oRhk2pouJb-RpTE36aAMaIRfJrBdMR95?usp=sharing" target="_blank" rel="noopener">Gemini Gem</a>입니다. <a href="https://docs.google.com/document/d/1_6JIp40v9k42ifmANsmLHtKE5Xxgvl1uGHVUYe0gnc0/edit?usp=drivesdk" target="_blank" rel="noopener">사용자 지정 지침</a>이 공개되어 있으며, 지식베이스의 정적 사본으로 만들어졌기 때문에 가장 최신 페이지보다 뒤처질 수 있습니다.',
-    '<strong>NotebookLM 노트북</strong>: 같은 자료로 만든 <a href="https://notebooklm.google.com/notebook/7de87d06-8998-4f0a-81f5-c2523fc635d0?utm_source=nlmm_share" target="_blank" rel="noopener">Google NotebookLM 노트북</a>으로, 자동 생성된 보고서, 인포그래픽, 팟캐스트, 슬라이드, 그리고 <a href="https://youtu.be/mUJOSigOOkQ?is=veEKHgQsreaqLC4d" target="_blank" rel="noopener">영상</a>을 제공합니다.',
-  ],
+    '<strong>Gemini Notebook</strong>: 같은 자료로 만든 <a href="https://notebooklm.google.com/notebook/7de87d06-8998-4f0a-81f5-c2523fc635d0?utm_source=nlmm_share" target="_blank" rel="noopener">Gemini Notebook</a>으로, 자동 생성된 보고서, 인포그래픽, 팟캐스트, 슬라이드, 그리고 <a href="https://youtu.be/mUJOSigOOkQ?is=veEKHgQsreaqLC4d" target="_blank" rel="noopener">영상</a>을 제공합니다.',
+    '<strong>AI in Education Advisor</strong>: 이 지식베이스를 근거로 답하는 <a href="https://gemini.google.com/customize/skills/d/1oRhk2pouJb-RpTE36aAMaIRfJrBdMR95?usp=sharing" target="_blank" rel="noopener">Gemini Skill</a>입니다. <a href="https://docs.google.com/document/d/1_6JIp40v9k42ifmANsmLHtKE5Xxgvl1uGHVUYe0gnc0/edit?usp=drivesdk" target="_blank" rel="noopener">사용자 지정 지침</a>이 공개되어 있으며, 지식베이스의 정적 사본으로 만들어졌기 때문에 가장 최신 페이지보다 뒤처질 수 있습니다.',],
   corpusHeading: '지식베이스에 담긴 내용',
   corpusHtml1: `천 편이 넘는 연구 요약이 튜터링과 AI 튜터, 평가와 피드백, 학문적 정직성, AI 리터러시, 교수 및 교직원 개발, 형평성과 접근성, 프라이버시, 정책과 거버넌스, 그리고 인지적 오프로딩과 학습자 동기 같은 학습과학 주제를 다룹니다. 모든 요약은 끝에 전체 인용 정보와 원문 논문 링크를 붙이므로, 어시스턴트가 참고 문헌을 그대로 전달할 수 있습니다.`,
   corpusHtml2: `세 가지 종류의 페이지가 서로 다른 질문에 답합니다. <a href="/aied/concepts/">개념 페이지</a>는 하나의 개념에 대해 연구가 밝힌 내용을 요약하고 그 근거가 된 연구를 연결하며, 문서 페이지는 논문 한 편씩 다루고, FAQ는 교수자와 관리자가 실제로 하는 질문에 답합니다. 개요를 원하시면 개념 페이지를, 근거를 원하시면 그 뒤에 있는 문서를 요청하십시오.`,

@@ -89,9 +89,8 @@ const ja: AiStrings = {
   assistantsIntro:
     '何も設定したくない場合は、次のすぐに使えるアシスタントのいずれかをお使いください：',
   assistants: [
-    '<strong>AI in Education Advisor</strong>、このナレッジベースから答える<a href="https://gemini.google.com/gem/1oRhk2pouJb-RpTE36aAMaIRfJrBdMR95?usp=sharing" target="_blank" rel="noopener">Gemini Gem</a>です。その<a href="https://docs.google.com/document/d/1_6JIp40v9k42ifmANsmLHtKE5Xxgvl1uGHVUYe0gnc0/edit?usp=drivesdk" target="_blank" rel="noopener">カスタム指示</a>は公開されており、ナレッジベースの静的コピーから作られているため、最新のページより遅れている可能性があります。',
-    '<strong>NotebookLMノートブック</strong>：同じ資料から作られた<a href="https://notebooklm.google.com/notebook/7de87d06-8998-4f0a-81f5-c2523fc635d0?utm_source=nlmm_share" target="_blank" rel="noopener">Google NotebookLMノートブック</a>で、自動生成されたレポート、インフォグラフィック、ポッドキャスト、スライド、<a href="https://youtu.be/mUJOSigOOkQ?is=veEKHgQsreaqLC4d" target="_blank" rel="noopener">動画</a>が付いています。',
-  ],
+    '<strong>Gemini Notebook</strong>：同じ資料から作られた<a href="https://notebooklm.google.com/notebook/7de87d06-8998-4f0a-81f5-c2523fc635d0?utm_source=nlmm_share" target="_blank" rel="noopener">Gemini Notebook</a>で、自動生成されたレポート、インフォグラフィック、ポッドキャスト、スライド、<a href="https://youtu.be/mUJOSigOOkQ?is=veEKHgQsreaqLC4d" target="_blank" rel="noopener">動画</a>が付いています。',
+    '<strong>AI in Education Advisor</strong>、このナレッジベースから答える<a href="https://gemini.google.com/customize/skills/d/1oRhk2pouJb-RpTE36aAMaIRfJrBdMR95?usp=sharing" target="_blank" rel="noopener">Gemini Skill</a>です。その<a href="https://docs.google.com/document/d/1_6JIp40v9k42ifmANsmLHtKE5Xxgvl1uGHVUYe0gnc0/edit?usp=drivesdk" target="_blank" rel="noopener">カスタム指示</a>は公開されており、ナレッジベースの静的コピーから作られているため、最新のページより遅れている可能性があります。',],
   corpusHeading: 'ナレッジベースに含まれるもの',
   corpusHtml1: `千件を超える研究要約が、個別指導とAIチューター、評価とフィードバック、学問的誠実性、AIリテラシー、教員と大学教員の能力開発、公平性とアクセシビリティ、プライバシー、政策とガバナンス、そして認知のオフローディングや学習者の動機づけといった学習科学の話題を扱っています。各要約は完全な書誌情報と原論文へのリンクで終わるので、アシスタントは参考文献をそのまま伝えられます。`,
   corpusHtml2: `3種類のページがそれぞれ異なる問いに答えます。<a href="/aied/concepts/">概念ページ</a>は1つの考えについて研究が述べていることを要約し、根拠となる研究にリンクします。記事ページは1本の論文ずつ扱い、FAQは教員や管理者からの実務的な問いに答えます。全体像が欲しいときは概念ページを、根拠が欲しいときはその背後の論文を求めてください。`,

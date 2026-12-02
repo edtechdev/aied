@@ -86,9 +86,8 @@ const en: AiStrings = {
   assistantsHeading: '现成的助手',
   assistantsIntro: '如果你不想做任何设置，可以使用以下现成助手之一：',
   assistants: [
-    '<strong>AI in Education Advisor</strong>：一个依据本知识库作答的 <a href="https://gemini.google.com/gem/1oRhk2pouJb-RpTE36aAMaIRfJrBdMR95?usp=sharing" target="_blank" rel="noopener">Gemini Gem</a>。它的<a href="https://docs.google.com/document/d/1_6JIp40v9k42ifmANsmLHtKE5Xxgvl1uGHVUYe0gnc0/edit?usp=drivesdk" target="_blank" rel="noopener">自定义指令</a>是公开的，而且它基于知识库的静态副本构建，因此可能落后于最新的页面。',
-    '<strong>NotebookLM 笔记本</strong>：一个建立在相同材料之上的 <a href="https://notebooklm.google.com/notebook/7de87d06-8998-4f0a-81f5-c2523fc635d0?utm_source=nlmm_share" target="_blank" rel="noopener">Google NotebookLM 笔记本</a>，包含自动生成的报告、信息图、一档播客、幻灯片，以及<a href="https://youtu.be/mUJOSigOOkQ?is=veEKHgQsreaqLC4d" target="_blank" rel="noopener">一段视频</a>。',
-  ],
+    '<strong>Gemini Notebook</strong>：一个建立在相同材料之上的 <a href="https://notebooklm.google.com/notebook/7de87d06-8998-4f0a-81f5-c2523fc635d0?utm_source=nlmm_share" target="_blank" rel="noopener">Gemini Notebook</a>，包含自动生成的报告、信息图、一档播客、幻灯片，以及<a href="https://youtu.be/mUJOSigOOkQ?is=veEKHgQsreaqLC4d" target="_blank" rel="noopener">一段视频</a>。',
+    '<strong>AI in Education Advisor</strong>：一个依据本知识库作答的 <a href="https://gemini.google.com/customize/skills/d/1oRhk2pouJb-RpTE36aAMaIRfJrBdMR95?usp=sharing" target="_blank" rel="noopener">Gemini Skill</a>。它的<a href="https://docs.google.com/document/d/1_6JIp40v9k42ifmANsmLHtKE5Xxgvl1uGHVUYe0gnc0/edit?usp=drivesdk" target="_blank" rel="noopener">自定义指令</a>是公开的，而且它基于知识库的静态副本构建，因此可能落后于最新的页面。',],
   corpusHeading: '知识库包含什么',
   corpusHtml1: `一千多篇研究摘要把辅导与 AI 辅导系统、评估与反馈、学术诚信、人工智能素养、教师与院系发展、公平与无障碍、隐私、政策与治理，以及认知卸载、学习者动机等学习科学主题都涵盖在内。每篇摘要末尾都附有完整的引文和原文论文链接，因此你的助手可以把文献信息一并带出。`,
   corpusHtml2: `三类页面回答不同的问题：<a href="/aied/concepts/">概念页面</a>概括研究对某个概念的论述，并链接到其依据的研究；文章页面一次梳理一篇论文；常见问题回答教师和管理者提出的实际问题。想要某个主题的概貌时索取概念页面，想要证据时索取它背后的文章。`,
