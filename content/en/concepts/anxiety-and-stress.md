@@ -1,11 +1,15 @@
 ---
 title: Anxiety and Stress
 created: "2026-08-25T09:40:00-04:00"
-updated: "2026-11-30T08:26:04-05:00"
+updated: "2026-12-02T13:30:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-02"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-14"
@@ -22,7 +26,7 @@ connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 level: [adult learning]
 reviewed_by: [editor]
 connected_concepts: [career-development-and-readiness, well-being, remote-proctoring, social-emotional-learning, affective-computing, affective-tutoring, academic-integrity, privacy, student-experience, motivation, self-regulated-learning, ai-literacy, equity-in-ai-education, ethics, teacher-role, assessment, social-norms-ai-use]
-connected_articles: [academic-dishonesty-automated-proctoring-ai-2026, acceptance-ai-english-tools-2026, affective-text-wearable-student-health, ai-anxiety-strategic-regulation-writing-2026, ai-attitude-latent-profiles-career-development-2026, ai-campus-wellbeing-tools, ai-employment-threat-career-anxiety-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-speaking-practice-communicative-readiness-2026, aivaluate-anxiety-assessment-2026, automated-online-exam-proctoring-decade-review-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, chatbots-oral-proficiency-efl-systematic-review, chick-faculty-development-ethical-ai-2026, culturally-aware-student-stress-chatbot-2026, dag-ai-perceptions-career-anxiety-health-2026, duan-ai-anxiety-career-decisions-college-2026, farazouli-navigating-uncertainty-teachers-genai-2026, kim-ai-anxiety-comprehensive-analysis, moral-panic-genai-classroom, mu-ai-competence-ethical-awareness-anxiety-2026, parlant-emotional-micro-interventions-2026, perceived-ai-intelligence-medical-students-mental-health-2026, petricini-ai-literacy-communication-equity-2026, qu-wang-disclose-or-not-genai-2026, school-support-ai-learning-anxiety-control-value-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, tischkau-ai-simulated-patient-formats-2026, ustun-ai-anxiety-job-finding-anxiety-2026, vassallo-ai-guilt-complex-faculty-2026, wang-career-adapt-abilities-ai-anxiety-english-2026, watson-rainie-ai-challenge-faculty-survey-2026, zhao-genai-stress-scale-k12-teachers-2026]
+connected_articles: [academic-dishonesty-automated-proctoring-ai-2026, acceptance-ai-english-tools-2026, affective-text-wearable-student-health, ai-anxiety-strategic-regulation-writing-2026, ai-attitude-latent-profiles-career-development-2026, ai-campus-wellbeing-tools, ai-employment-threat-career-anxiety-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-speaking-practice-communicative-readiness-2026, aivaluate-anxiety-assessment-2026, automated-online-exam-proctoring-decade-review-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, chatbots-oral-proficiency-efl-systematic-review, chick-faculty-development-ethical-ai-2026, culturally-aware-student-stress-chatbot-2026, dag-ai-perceptions-career-anxiety-health-2026, duan-ai-anxiety-career-decisions-college-2026, farazouli-navigating-uncertainty-teachers-genai-2026, kim-ai-anxiety-comprehensive-analysis, moral-panic-genai-classroom, mu-ai-competence-ethical-awareness-anxiety-2026, parlant-emotional-micro-interventions-2026, perceived-ai-intelligence-medical-students-mental-health-2026, petricini-ai-literacy-communication-equity-2026, qu-wang-disclose-or-not-genai-2026, school-support-ai-learning-anxiety-control-value-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, tischkau-ai-simulated-patient-formats-2026, ustun-ai-anxiety-job-finding-anxiety-2026, vassallo-ai-guilt-complex-faculty-2026, wang-career-adapt-abilities-ai-anxiety-english-2026, watson-rainie-ai-challenge-faculty-survey-2026, zhao-genai-stress-scale-k12-teachers-2026, liu-ai-anxiety-burnout-music-students-2026]
 ---
 
 > **Anxiety and stress** — the negative emotional states that AI integration can induce in learners and educators (fear of being [[legal-issues-and-risks|falsely accused]], surveillance stress, worries about competence or [[academic-integrity|integrity]]), alongside the positive uses of AI to detect, monitor, and alleviate stress and anxiety. This concept sits within the broader [[well-being|well-being]] family and overlaps with [[social-emotional-learning|social-emotional learning]] and [[affective-computing|affective computing]], but names the specific emotion-construct — and its productive as well as harmful sides — that AI-in-education [[research-methods-aied|research]] now studies directly.
@@ -102,6 +106,8 @@ An agent that resembles an examiner can carry an examination's pressure with it.
 
 That pressure depends on who is watching. In a two-cohort pilot, five of seven students who interviewed an AI patient in front of classmates privately reported discomfort doing so, while the group's spoken debrief comments were largely positive ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). Public praise alongside private discomfort means a facilitator's read of the room can understate how exposed students felt.
 
+
+AI anxiety has an academic form that shows up as burnout rather than worry. In a survey of 1,168 Chinese music students, [[liu-ai-anxiety-burnout-music-students-2026|Liu]] found AI anxiety associated with lower engagement and higher burnout, with undergraduates the most anxious and least engaged and doctoral students the calmest, though the level differences were small and the stage of study did not change either association. Music is a useful case because the tool competes directly with the practice the degree is for: the anxiety is not only about learning with AI but about whether the training still leads anywhere.
 ## Career-related AI anxiety
 
 A distinct and increasingly studied dimension is **career anxiety** — the fear that AI will displace jobs, erode employability, or devalue one's professional future. Where proctoring anxiety is situational and learner-emotion anxiety is about in-task competence, career anxiety is forward-looking and identity-level, and it is tightly linked to [[career-development-and-readiness|career development and readiness]]. The [[kim-ai-anxiety-comprehensive-analysis|AI Anxiety comprehensive analysis]] identifies the **fear of replacement by AI** as the primary contributor to AI anxiety, alongside uncontrolled AI growth, privacy, misinformation, and bias. A growing empirical literature now quantifies how this fear affects students:

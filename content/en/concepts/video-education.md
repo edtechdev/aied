@@ -1,7 +1,7 @@
 ---
 title: Video in Education
 created: "2026-09-05T01:05:00-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-02T13:30:00-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning, student-engagement, video-education]
 technology: [adaptive-learning, generative-ai, learning-analytics, llm, multimodal, personalized-learning]
@@ -10,7 +10,12 @@ level: [higher ed, k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [online-teaching-and-learning, generative-ai, personalized-learning, adaptive-learning, multimodal, learning-analytics, student-engagement, pedagogical-agent, llm, trust]
-connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026]
+connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026, christensen-reveal-ai-educational-video-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-02"
+    agent: hermes-agent
 ---
 
 > **Video in education** — the use of video as a medium for [[teacher-role|teaching]] and learning, and how [[generative-ai|generative AI]] is reshaping it: AI-generated and AI-[[personalized-learning|personalized]] instructional videos, AI [[ai-avatars-and-synthetic-instructors|avatar]]s and presenters, adaptive video generation, video-based [[learning-analytics|learning analytics]] and attention/[[student-engagement|engagement]] sensing, and AI support for lecture-video consumption. Video is both an established online-learning medium and a rapidly evolving site of AI innovation, spanning [[online-teaching-and-learning|online]], hybrid, and in-person teaching.
@@ -49,6 +54,8 @@ A recurring tension is whether the value of [[personalized-learning|personalizat
 
 Producing effective AI video requires pedagogical structure and human oversight, and it raises distinct concerns: AI presenters may evoke discomfort or distrust (the "uncanny valley"); generative video risks factual inaccuracy that learners may not catch; scaling personalization requires collecting or inferring learner attributes, with attendant [[privacy|privacy]], bias, and [[governance|governance]] concerns; and a subset of learners object to AI-generated instruction on principled grounds (environmental impact, labor, automation, [[academic-integrity|academic integrity]]). Measurement is likewise in flux — much evidence rests on stated preference and perceived value rather than objective learning outcomes, so preference data must be read alongside (often forthcoming) outcome data.
 
+
+A teacher-facing tool can begin as a student-facing one and change because of who tested it. [[christensen-reveal-ai-educational-video-2026|Christensen and colleagues]] set out to build a recommender that put selected videos in front of pupils, and six educator focus groups, an advisory board and two prototype rounds moved it to teacher-directed search plus whole-class discussion. The same educators rated the system's generated quality scores below a colleague's judgment, which is the constraint any video-recommendation design inherits: teachers screening a clip need to know why it fits the lesson, and a model's rating does not supply that reason.
 ## Implications for Practice
 
 **For instructors**
