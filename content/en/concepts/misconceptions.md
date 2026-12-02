@@ -1,7 +1,7 @@
 ---
 title: Misconceptions about AI
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-12-02T12:30:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -14,7 +14,12 @@ connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-02"
+    agent: hermes-agent
 ---
 
 > **Misconceptions about AI** — the inaccurate beliefs people hold about what AI systems are, what they do, and what using them means for learning and work. Misconceptions are not a single falsehood but a family of calibration errors that cluster around two core mistakes: misjudging what the model is (authority vs. tool, neutral vs. biased, understanding vs. generating) and misjudging what learning requires (output vs. process). They are held not only by students but also by teachers, administrators, policymakers, and the broader public — and correcting them is a core aim of [[ai-literacy|AI literacy]] and [[trust-calibration|trust calibration]] education.
@@ -51,6 +56,8 @@ A misconception here is not mere ignorance of how a model works — it is an act
 
 The integrity gray zone has a structure, not just two extremes. Interviews with 20 students, together with their chat logs and course documents, found five separate sites where AI policy lives, from faculty intention through formal policy and student self-policy to actual practice, plus 23 distinct rationalizations in six classes ([[student-rationalization-ai-writing|Kim et al., 2026]]). The rationalizations were ad hoc and post hoc, assembled to explain use that had already happened rather than to guide it. A strict prohibition did not prevent use so much as intensify moral conflict in students who wanted to comply, which puts the correction target in the policy site rather than in the statement of the rule.
 
+
+A student can over- and under-estimate the same machine at once. In focus groups with ten Australian students aged 11 to 13, [[mills-genai-misconceptions-middle-school-2026|Mills and Morrison]] recorded generative AI described as an all-knowing vault and as a web search returning the most trusting source. The same students also held the opposite belief that the tool can only be as smart as its user, and almost none named fabrication when asked directly about limits. Existing accounts of misconception inventories are drawn largely from higher education. The middle-school version adds a retrieval model of the machine, against which a warning about hallucination has nothing to attach.
 ## Institutional and public AI myths
 
 Misconceptions are not confined to students — they saturate the institutional and public discourse about AI that students inherit. [[rudolph-ai-myths-critical-higher-ed|Rudolph et al. (2025)]] dismantle eight entrenched "myths" that shape higher-education policy and teaching: that AI is genuinely "artificial" (rather than built from exploited human labor), that it is truly "intelligent" and [[agentic-ai|agentic]], that it will unproblematically "make the world a better place," that it is "objective and unbiased," that the US holds a sole superpower monopoly, that it will not disrupt the job market, that it "revolutionises [[higher-ed|higher education]]," and that teachers can reliably detect AI-generated work. These institutional myths are the upstream source of many student misconceptions documented above — most directly the [[trust|neutrality illusion]] ("AI is objective") and the [[trust-calibration|authority fallacy]] ("AI is intelligent"), and the detection miscalibration that leads students to assume undetectable, unverifiable use is safe. Where students absorb and act on institutionally-repeated myths, correcting them requires confronting not only the learner's belief but the discourse that feeds it.
