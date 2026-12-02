@@ -1,9 +1,10 @@
 ---
 title: "How Does AI Bias and Unfairness Show Up in Education, and What Can We Do About It?"
 created: "2026-11-06T01:44:28-05:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-02T10:36:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works]
+connected_podcasts: [correct-answer-trap]
 weight: 80
 foundations: [ai-education]
 technology: [generative-ai, intelligent-tutoring]

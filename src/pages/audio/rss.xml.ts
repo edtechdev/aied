@@ -52,14 +52,12 @@ export async function GET() {
   // episode whose page has just changed is the one worth surfacing. Falling back to
   // the episode's own `updated`/`created` keeps an episode with no linked page in
   // the feed at the right place.
-  const concepts = await getCollection('concepts');
-  const conceptStamp = new Map(
-    concepts.map(c => [c.id.replace('.md', ''), c.data.updated || c.data.created]),
-  );
-  const episodeDate = (e: (typeof episodes)[number]) => {
-    const stamps = e.data.concepts.map(c => conceptStamp.get(c)).filter((d): d is string => Boolean(d));
-    return stamps.length ? stamps.sort().at(-1)! : e.data.updated || e.data.created;
-  };
+  // An episode is dated by when it was ingested, which is the page's `created` stamp. The
+  // earlier rule used the last update of the pages the episode names, so an episode moved
+  // whenever a concept page was touched: two episodes on one page shared a date, and an
+  // older episode could sit above a newer one. A subscriber reads the feed as "what is
+  // new", so the feed orders by when the audio arrived.
+  const episodeDate = (e: (typeof episodes)[number]) => e.data.created || e.data.updated;
 
   const items: Item[] = [
     ...episodes.map(e => {

@@ -1,9 +1,10 @@
 ---
 title: AI Feedback Quality
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-30T13:51:58-05:00"
+updated: "2026-12-02T10:36:00-05:00"
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
+connected_podcasts: [correct-answer-trap]
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
