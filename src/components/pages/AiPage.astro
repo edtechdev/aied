@@ -43,6 +43,18 @@ const copyLabels = { ok: s.copyOk, fail: s.copyFail };
     <summary style="cursor:pointer;font-weight:600">{s.techSummary}</summary>
     <ul style="line-height:1.9;margin-top:0.5rem">
       {s.techItems.map((item) => <li set:html={localizeArtifactLinks(item, locale)} />)}
+      {/* Attachment-sized exports exist only for the English corpus: the articles and FAQs
+          are not translated, and the parts are cut from the English concepts file. They are
+          emitted here rather than in the copy modules so every locale's module keeps the
+          same number of values, which check-locale-modules.py requires. */}
+      {locale === 'en' && (
+        <>
+          <li set:html={localizeArtifactLinks('<a href="/aied/llms-concepts-1.txt">llms-concepts-1.txt</a>: the concept pages, part 1 of 3, {llmsConcepts1Size} — each part ends on a page boundary', locale)} />
+          <li set:html={localizeArtifactLinks('<a href="/aied/llms-concepts-2.txt">llms-concepts-2.txt</a>: the concept pages, part 2 of 3, {llmsConcepts2Size}', locale)} />
+          <li set:html={localizeArtifactLinks('<a href="/aied/llms-concepts-3.txt">llms-concepts-3.txt</a>: the concept pages, part 3 of 3, {llmsConcepts3Size}', locale)} />
+          <li set:html={localizeArtifactLinks('<a href="/aied/llms-faqs.txt">llms-faqs.txt</a>: the FAQ pages on their own, in full, {llmsFaqsSize}', locale)} />
+        </>
+      )}
     </ul>
   </details>
 

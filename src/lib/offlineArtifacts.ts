@@ -13,13 +13,26 @@
 import siteConfig from '../config/siteConfig';
 import { offlineArtifacts, defaultLocale } from '../data/offlineArtifacts';
 
-export type ArtifactKind = 'epub' | 'pdf' | 'llms' | 'llmsConcepts' | 'llmsFull';
+export type ArtifactKind =
+  | 'epub'
+  | 'pdf'
+  | 'llms'
+  | 'llmsConcepts1'
+  | 'llmsConcepts2'
+  | 'llmsConcepts3'
+  | 'llmsFaqs'
+  | 'llmsConcepts'
+  | 'llmsFull';
 
 // The default-locale filenames, as they appear in the copy modules.
 const DEFAULT_FILENAMES: Record<ArtifactKind, string> = {
   epub: 'aied.epub',
   pdf: 'aied.pdf',
   llms: 'llms.txt',
+  llmsConcepts1: 'llms-concepts-1.txt',
+  llmsConcepts2: 'llms-concepts-2.txt',
+  llmsConcepts3: 'llms-concepts-3.txt',
+  llmsFaqs: 'llms-faqs.txt',
   llmsConcepts: 'llms-concepts.txt',
   llmsFull: 'llms-full.txt',
 };

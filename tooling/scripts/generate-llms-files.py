@@ -234,7 +234,88 @@ CONCEPTS_WORD_BUDGET = None
 # 10 MB attachment limit it exists to stay under and the warning fired on every build.
 # The limit being enforced is a size, so measure the size. Pages are dropped whole in
 # taxonomy order, as with the word budget, because truncating a sentence is not honest.
-CONCEPTS_BYTE_CEILING = 9_500_000
+# No ceiling by default: a partial concepts dump is worse than a large one for the thing
+# these files exist to do, which is let an assistant answer from the whole knowledge base.
+# The owner dropped the word cap on 2026-10-29 and, on 2026-12-02, the size cap this
+# constant briefly carried; what replaced it is a split of the English file into parts
+# small enough to attach (see write_split_exports below). The mechanism survives, so a
+# caller may still pass `byte_ceiling` to build_llms_concepts.
+CONCEPTS_BYTE_CEILING = None
+
+
+def _page_block(c, body):
+    """One concept or FAQ page as a top-level section, with its site address."""
+    return f"## [{c['title']}]({c['url']})\n\n{body}\n\n---\n"
+
+
+def build_concept_parts(concepts, parts=3, notice=None):
+    """The concepts file split into `parts` files, breaking only between pages.
+
+    The English concepts file is past the size several chat products accept as an
+    attachment, and a file that has to be cut is better cut predictably than by whoever
+    is pasting it. Each part keeps every page whole, states which pages it carries, and
+    names the other parts, so an assistant given one part knows what it is missing.
+    Returns a list of (filename_suffix, text) pairs.
+    """
+    bodies = [(c, strip_nav_sections(c['body']).strip()) for c in concepts]
+    blocks = [_page_block(c, b) for c, b in bodies]
+    sizes = [len(b.encode('utf-8')) for b in blocks]
+    total = sum(sizes) or 1
+    cumulative, run = [], 0
+    for n in sizes:
+        run += n
+        cumulative.append(run)
+
+    cuts = []
+    for k in range(1, parts):
+        want = total * k / parts
+        idx = min(range(len(cumulative)), key=lambda j: abs(cumulative[j] - want))
+        cuts.append(idx)
+    # A part must hold at least one page, and the cuts must strictly increase.
+    for i in range(1, len(cuts)):
+        cuts[i] = max(cuts[i], cuts[i - 1] + 1)
+    bounds = [0] + [c + 1 for c in cuts] + [len(blocks)]
+    bounds = [min(b, len(blocks)) for b in bounds]
+
+    out = []
+    for i in range(parts):
+        start, end = bounds[i], bounds[i + 1]
+        chosen = blocks[start:end]
+        if not chosen:
+            continue
+        header = [
+            f"# AI in Education Knowledge Base — Concepts, part {i + 1} of {parts}",
+            f"> Concept pages {start + 1}-{end} of {len(blocks)}, in sidebar order "
+            f"(foundational pages first). " + (
+                notice or ("Each page below is linked at its address on the site, so an "
+                           "assistant that can browse may prefer to follow the link; the "
+                           "text is included so an assistant that cannot browse can still "
+                           "answer from it.")),
+            "",
+            "# Concepts",
+            "",
+        ]
+        others = [f"llms-concepts-{j + 1}.txt" for j in range(parts) if j != i]
+        text = "\n".join(header) + "\n" + "".join(chosen) + (
+            f"\nThe rest of the concepts are in {', '.join(others)}, and the FAQ pages "
+            f"are in llms-faqs.txt.\n")
+        out.append((f"-{i + 1}", text))
+    return out
+
+
+def build_faq_export(faqs, notice=None):
+    """The FAQ pages on their own, for an assistant asked a question rather than a topic."""
+    lines = [
+        f"# AI in Education Knowledge Base — FAQs",
+        f"> Full text of {len(faqs)} FAQ pages. Each answers one question practitioners "
+        f"ask, in the terms the knowledge base's concepts establish. " + (
+            notice or ("Every answer is linked at its address on the site; each links the "
+                       "concept pages and papers behind it, which are not reproduced here.")),
+        "",
+    ]
+    for f in faqs:
+        lines.append(_page_block(f, f['body'].strip()))
+    return "\n".join(lines) + "\n"
 
 
 def strip_nav_sections(body):
@@ -528,16 +609,28 @@ def build_one(locale):
     if is_default:
         with open(os.path.join(OUT, names['full']), 'w', encoding='utf-8') as fh:
             fh.write(build_llms_full(articles, concepts, faqs))
+        # Attachment-sized exports of the English corpus: the concepts in three parts and
+        # the FAQ pages on their own. Written for the default locale only, because the
+        # articles and FAQs are not translated.
+        for suffix, text in build_concept_parts(concepts):
+            part_path = os.path.join(OUT, f'llms-concepts{suffix}.txt')
+            with open(part_path, 'w', encoding='utf-8') as fh:
+                fh.write(text)
+            print(f"  llms-concepts{suffix}.txt: {os.path.getsize(part_path)} bytes")
+        faqs_path = os.path.join(OUT, 'llms-faqs.txt')
+        with open(faqs_path, 'w', encoding='utf-8') as fh:
+            fh.write(build_faq_export(faqs))
+        print(f"  llms-faqs.txt: {os.path.getsize(faqs_path)} bytes")
 
     print(f"[{locale}] Articles: {len(articles)}, Concepts: {len(concepts)}, FAQs: {len(faqs)}")
     for key in ('catalog', 'concepts', 'full'):
         p = os.path.join(OUT, names[key])
         if os.path.exists(p):
             print(f"  {names[key]}: {os.path.getsize(p)} bytes")
-    concepts_bytes = os.path.getsize(os.path.join(OUT, names['concepts']))
-    if concepts_bytes > 9_500_000:
-        print(f"  WARNING: {names['concepts']} is {concepts_bytes / 1024 / 1024:.1f} MB, over the 10 MB "
-              "attachment limit it exists to stay under — trim or split the file.")
+    # No size warning: the owner dropped the attachment-size ceiling on 2026-12-02. A
+    # translated concepts file is legitimately larger than the English one (Thai carries
+    # the same content in three times the bytes), and the English file, which is the one
+    # meant for attaching, is published split into parts instead of being trimmed.
 
 
 if __name__ == '__main__':

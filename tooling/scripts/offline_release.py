@@ -19,7 +19,11 @@ REPO = Path(__file__).resolve().parents[2]
 DEFAULT_METADATA = REPO / 'tooling' / 'offline-editions.json'
 MANAGED_TAG = 'offline-latest'
 ALLOWED_REPOS = {'edtechdev/aied'}
-FORMAT_ORDER = ('epub', 'pdf', 'llms', 'llmsConcepts', 'llmsFull')
+FORMAT_ORDER = (
+    'epub', 'pdf', 'llms',
+    'llmsConcepts1', 'llmsConcepts2', 'llmsConcepts3', 'llmsFaqs',
+    'llmsConcepts', 'llmsFull',
+)
 SHA256_RE = re.compile(r'^[0-9a-f]{64}$')
 TAG_RE = re.compile(r'^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$')
 FILENAME_RE = re.compile(r'^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$')
@@ -80,6 +84,14 @@ def parse_filename(filename: str, site: dict[str, Any]) -> tuple[str, str]:
         return default, 'llmsConcepts'
     if filename == 'llms-full.txt':
         return default, 'llmsFull'
+    # Attachment-sized exports of the default locale's corpus: the concepts file in three
+    # parts, broken between pages, and the FAQ pages alone. English only - the articles
+    # and FAQs are not translated.
+    part = re.fullmatch(r'llms-concepts-([1-9])\.txt', filename)
+    if part:
+        return default, f'llmsConcepts{part.group(1)}'
+    if filename == 'llms-faqs.txt':
+        return default, 'llmsFaqs'
 
     patterns = (
         ('epub', re.compile(r'^aied\.([a-z]{2,3})\.epub$')),
