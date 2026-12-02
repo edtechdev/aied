@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 255
+**Total concepts:** 256
 
 ## Foundations of AI in education
 
@@ -144,10 +144,11 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`prompt-engineering`** — Prompt Engineering — phrases: prompt design; prompt engineering; prompt literacy; prompting; prompting strategies; prompting strategy
 - **`rag`** — RAG (Retrieval-Augmented Generation) — phrases: rag; retrieval augmentation; retrieval augmented; retrieval-augmented; retrieval-augmented generation
 - **`reinforcement-learning`** — Reinforcement Learning — phrases: reinforcement learning; reward model; RLHF
-- **`simulation`** — Simulation — phrases: simulation; simulation-based learning; simulations; simulator; virtual lab; virtual laboratory; virtual patient; scenario-based learning
+- **`simulation`** — Simulation — phrases: simulation; simulation-based learning; simulations; simulator; virtual patient; scenario-based learning
 - **`speech-and-voice-technologies`** — Speech and Voice Technologies — phrases: automatic speech recognition; pronunciation feedback; speech recognition; spoken dialogue; text-to-speech; voice assistant; voice-first
 - **`vibe-coding`** — Vibe Coding — phrases: building software by prompting; end user development; end-user development; natural language programming; natural-language programming; prompt-driven programming; vibe coding; vibe-coding
 - **`virtual-and-augmented-reality`** — Virtual and Augmented Reality — phrases: augmented reality; extended reality; head mounted display; head-mounted display; immersive environment; immersive learning; immersive simulation; metaverse; mixed reality; virtual environment; virtual reality
+- **`virtual-labs`** — Virtual and Remote Labs — phrases: digital twin; digital twins; lab work; laboratory work; remote experiment; remote experiments; remote lab; remote labs; remote laboratory; remote laboratories; virtual lab; virtual labs; virtual laboratory; virtual laboratories
 - **`visualization`** — Visualization — phrases: dashboards; data visualization; data visualisation; visual analytics; visual representations; visualisation; visualization; visualizations; visualisations
 
 ### Learner modeling and adaptive systems
@@ -165,7 +166,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`personalized-learning`** — Personalized Learning — phrases: adaptive learning path; individualized learning; personalisation; personalised learning; personalization; personalized learning
 - **`recommender-systems-and-learning-paths`** — Recommender Systems and Learning Paths — phrases: course sequencing; curriculum sequencing; learning path; learning paths; learning pathways; prerequisite relations; recommendation engine; recommender system; recommender systems
 - **`sensor-and-gaze-analytics`** — Sensor and Gaze Analytics — phrases: biometric sensing; eye tracking; eye-tracking; gaze analytics; physiological signals; sensor-based learning analytics; wearable sensors
-- **`simulating-students`** — Simulating Students — phrases: AI students; simulate learners; simulated learner; simulated learners; simulated student; simulated students; simulating students; student simulation; synthetic students
+- **`simulating-students`** — Simulating Students — phrases: AI students; digital twin of a learner; learner digital twin; student digital twin; student digital twins; simulate learners; simulated learner; simulated learners; simulated student; simulated students; simulating students; student simulation; synthetic students
 - **`student-modeling`** — Learner Modeling and Adaptive Instruction — phrases: learner model; learner modeling; learner modelling; learner modeling and adaptive instruction; learner modelling and adaptive instruction; student model; student modeling; student modelling
 
 ### Platforms, openness and adoption
