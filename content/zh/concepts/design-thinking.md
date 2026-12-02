@@ -70,4 +70,4 @@ connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-
 
 **"设计思维是一个可以逐阶段自动化的流程。"** 它是一门框定与重新框定问题的纪律，而固着恰恰取消了这件事。把各阶段自动化却不去检视框架，会为错误的问题产出胜任的输出。
 
-**"同意的 AI 智能体为学生的设计推理提供了[[student-support-and-success|学生支持]]。"** 这里记录的生产性用法方向相反：[[ai-agents-constructive-conflict-design-education-2026|与 AI 智能体的建设性冲突]]检验的是迫使重新考虑的对抗性提示。一个随和的智能体强化固着；一个面向异议的智能体，才是背后有教育主张的设计。
+**"同意的 AI 智能体为学生的设计推理提供了学生支持。"** 这里记录的生产性用法方向相反：[[ai-agents-constructive-conflict-design-education-2026|与 AI 智能体的建设性冲突]]检验的是迫使重新考虑的对抗性提示。一个随和的智能体强化固着；一个面向异议的智能体，才是背后有教育主张的设计。

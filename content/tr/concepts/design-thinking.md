@@ -72,4 +72,4 @@ Eğitimde YZ bağlamında tasarım odaklı düşünme [[human-ai-collaboration|i
 
 **"Tasarım odaklı düşünme evre evre otomatikleştirilecek bir süreçtir."** Problemleri çerçeveleme ve yeniden çerçeveleme disiplinidir; sabitlenmenin kapattığı da budur. Evreleri otomatikleştirip çerçeveyi incelenmeden bırakmak, yanlış problem için yetkin çıktı üretir.
 
-**"[[student-support-and-success|Öğrenciyle]] aynı fikirde olan YZ etmenleri tasarım akıl yürütmesini destekler."** Burada belgelenen verimli kullanım ters yönde işler: [[ai-agents-constructive-conflict-design-education-2026|YZ etmenleriyle yapıcı çatışmalar]], yeniden düşünmeyi zorlayan karşıt istek metinlerini sınar. Uysal bir etmen sabitlenmeyi pekiştirir; itiraz odaklı olan, arkasında eğitsel bir iddia bulunan tasarımdır.
+**"Öğrenciyle aynı fikirde olan YZ etmenleri tasarım akıl yürütmesini destekler."** Burada belgelenen verimli kullanım ters yönde işler: [[ai-agents-constructive-conflict-design-education-2026|YZ etmenleriyle yapıcı çatışmalar]], yeniden düşünmeyi zorlayan karşıt istek metinlerini sınar. Uysal bir etmen sabitlenmeyi pekiştirir; itiraz odaklı olan, arkasında eğitsel bir iddia bulunan tasarımdır.
