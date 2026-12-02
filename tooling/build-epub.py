@@ -1235,6 +1235,41 @@ _COVER_NODE_SLUGS = [
 ]
 
 
+def _cover_face_for(sample, chosen):
+    """(title, node) font paths that can draw every character in ``sample``.
+
+    The locale ladder below is a list of scripts someone remembered to route. A locale
+    it forgets falls through to the CJK faces, which carry no Thai, Greek or Persian,
+    and the whole cover comes out as tofu boxes -- which is what happened to Thai. This
+    checks the strings the cover will actually draw and, when the chosen face cannot
+    draw them, takes the first candidate that can.
+    """
+    need = {ord(c) for c in sample if not c.isspace()}
+    if not need:
+        return chosen
+    try:
+        from fontTools.ttLib import TTFont
+    except Exception:  # pragma: no cover - fontTools is a build extra
+        return chosen
+
+    def covers(path):
+        try:
+            cmap = TTFont(path, fontNumber=0, lazy=True).getBestCmap() or {}
+        except Exception:
+            return False
+        return need <= set(cmap)
+
+    if covers(chosen[0]) and covers(chosen[1]):
+        return chosen
+    for path in ('/usr/share/fonts/truetype/freefont/FreeSerifBold.ttf',
+                 '/usr/share/fonts/truetype/freefont/FreeSansBold.ttf',
+                 '/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf',
+                 '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'):
+        if os.path.exists(path) and covers(path):
+            return path, path
+    return chosen
+
+
 def _cover_labels():
     """(center, {slug: label}) from the locale's home page copy, i.e. the exact
     labels the site's concept map renders. Falls back to the English labels."""
@@ -1365,15 +1400,25 @@ def _locale_cover_path():
         title_font_path, node_font_path = free_bold, free_bold
     elif LOCALE == 'ar' and os.path.exists(naskh_arabic):
         title_font_path, node_font_path = naskh_arabic, naskh_arabic
+    elif LOCALE == 'th' and os.path.exists(free_serif):
+        # Thai needs one face that carries Thai AND Latin. The CJK faces carry no Thai
+        # at all, so every glyph on the Thai cover came out as a tofu box; the Noto Thai
+        # faces carry Thai but no Latin, so routing there would tofu the "AI" in the
+        # centre label ("AI ในการศึกษา") and in any node label that keeps the acronym.
+        # FreeSerifBold covers both and shapes Thai through GSUB.
+        title_font_path, node_font_path = free_serif, free_serif
     elif os.path.exists(cjk_serif) and os.path.exists(cjk_sans):
         title_font_path, node_font_path = cjk_serif, cjk_sans
     else:
         title_font_path, node_font_path = dejavu_serif, dejavu_sans
+    center, labels = _cover_labels()
+    title_font_path, node_font_path = _cover_face_for(
+        ''.join(_cover_title_lines()) + center + ''.join(labels.values()),
+        (title_font_path, node_font_path))
     if not (os.path.exists(title_font_path) and os.path.exists(node_font_path)):
         print('Warning: cover fonts not found; using the English cover')
         return default
 
-    center, labels = _cover_labels()
     W, H = 1200, 1800
     img = Image.new('RGB', (W, H), '#ffffff')
     d = ImageDraw.Draw(img)
