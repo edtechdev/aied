@@ -1,0 +1,62 @@
+---
+title: SI świadoma psychometrycznie (Psychometrically Aware AI)
+translation_of: concepts/psychometrically-aware-ai
+source_updated: "2026-11-22T12:10:00-05:00"
+translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
+type: concept
+technology: [llm]
+assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
+confidence: medium
+connected_concepts: [educational-measurement, assessment-validity, item-response-theory, automated-assessment, ai-ed-evaluation, llm, limitations-in-aied-research, ai-education]
+connected_articles: [genai-reliance-scale-problem-solving-2026, human-in-the-loop-ai-scoring-national-assessment-2026, assessment-latent-structure-human-llm-2026, llm-psychometric-calibration-cdp, llm-item-difficulty-prediction, cong-confidence-asag-2026, multimodal-item-parameter-estimation-2026, competency-based-education-genai-production-2026, ai-grading-handwritten-physics-2026, razavi-powers-item-difficulty-llm-2026, ai-literacy-measurement-conceptual-landscape-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, learning-style-inference-bias-student-ai-dialogues-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: '2026-12-01'
+    agent: hermes-agent
+contributors: [editor]
+created: "2026-12-01T23:59:58-05:00"
+updated: "2026-12-01T23:59:58-05:00"
+---
+
+*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
+
+> **SI świadoma psychometrycznie** — systemy oceniania oparte na SI zestrojone z teorią pomiaru — to standard wysunięty w [[llm-psychometric-calibration-cdp|Zhou i in. (2026)]], [[llm-item-difficulty-prediction|Wang i in. (2026)]], [[automated-assessment|ocenianiu SI z uwzględnieniem pewności]] oraz [[item-response-theory|teorii odpowiedzi na pozycję testową]]: skalibrowane, świadome niepewności ocenianie przez SI zachowuje rzetelność i trafność, zamiast zastępować dowody psychometryczne surową pewnością modelu.
+
+## Pytania do rozważenia
+
+- SI ocenia odpowiedź studenta i podaje wynik brzmiący pewnie. Na jakiej podstawie zaufałbyś tej liczbie — i czy twoja odpowiedź się zmieni, gdy dowiesz się, że model nie był kalibrowany względem żadnego standardu pomiaru?
+- Surowa pewność modelu nie zastępuje dowodów psychometrycznych. Przypomnij sobie sytuację, w której uwierzyłeś w pewny wynik SI, a okazał się błędny. Co sprawiło, że jego pewność była niezasłużona i jak wyglądałby zamiast tego wynik „świadomy niepewności"?
+- [[research-methods-aied|Badania]] wykazały, że na tym samym narzędziu oceniania struktury odpowiedzi ludzi i LLM-ów się rozchodzą — co znaczy, że model może wypadać dobrze, a mierzyć coś innego niż zamierza egzamin. Gdybyś jako [[teacher-role|nauczyciel]] używał oceniania przez SI, jak w ogóle wykryłbyś, że test „znaczy" coś innego dla maszyny niż dla twoich studentów?
+- Predykcja trudności pozycji wykorzystuje LLM-y do szacowania, jak trudne jest pytanie. Zanim przeczytasz dalej, zastanów się: czy „jak trudne jest to pytanie?" to fakt o pytaniu, czy o ludziach (lub modelach), którzy na nie odpowiadają — i co ta niejednoznaczność implikuje dla używania SI do kalibrowania egzaminów?
+- Kalibracja, rzetelność i trafność to pojęcia pomiarowe o precyzyjnych znaczeniach. Które z nich rzeczywiście przemyślałeś w swojej praktyce oceniania i gdzie możesz polegać na wyniku SI, który nigdy nie był wobec nich sprawdzony?
+- Dla [[administrator|administratora]] lub dewelopera: jeśli rozważane przez ciebie narzędzie oceniania przez SI podaje wyłącznie surową dokładność, jakie konkretne pytania zadałbyś teraz jego dostawcy, zanim wdrożysz je z prawdziwymi studentami?
+
+## Wprowadzenie
+
+Gdy systemy SI coraz częściej oceniają odpowiedzi, przewidują trudność i udzielają [[feedback|informacji zwrotnej]], kluczowym ryzykiem jest to, że podają wyniki brzmiące pewnie, a niezwalidowane wobec zasad pomiaru. SI świadoma psychometrycznie odpowiada na to, zakotwiczając [[assessment|ocenianie]] przez SI w ugruntowanej psychometrii — kalibrując wyniki, kwantyfikując niepewność i zachowując standardy [[assessment-validity|trafności oceniania]] oraz [[educational-measurement|pomiaru edukacyjnego]], zamiast opierać się na surowej dokładności czy [[self-report-measures|samoopisowej]] pewności.
+
+## Jak SI świadoma psychometrycznie pojawia się w badaniach
+
+- **Kalibracja i pewność:** [[automated-assessment|Ocenianie z uwzględnieniem pewności]] oraz [[llm-psychometric-calibration-cdp|kalibracja psychometryczna LLM]] zapewniają, że SI raportuje wyniki znaczące i świadome niepewności, a nie nadmiernie pewne oszacowania punktowe.
+- **Pewność modelu nie wystarcza.** Na SciEntsBank werbalizowana, ukryta i oparta na spójności pewność — każda z osobna — nie rozdzielała poprawnych krótkich odpowiedzi od niepoprawnych; najlepszą kalibrację dało dodanie aleatorycznej niepewności wyprowadzonej ze zbioru danych — entropii wewnątrz klastra osadzonych odpowiedzi — przez Random Forest plus Platt scaling, co umożliwiło selektywne automatyczne ocenianie i [[human-in-the-loop-ai|nadzór człowieka]] ([[cong-confidence-asag-2026|Cong i in. (2026)]]).
+- **Flagi pewności służą do triażu przeglądu, nie do akceptacji.** W ocenianiu odręcznych prac z fizyki o wysokiej stawce etykiety pewności SI wiązały się z dużo niższym błędem punktowym w częściach o wysokiej pewności, a jednak niektóre części o wysokiej pewności i bez flagi nadal różniły się od ocen oficjalnych, więc etykiety są użyteczne do ustalania priorytetów przeglądu egzaminatora, a nie do autoryzowania automatycznej akceptacji ([[ai-grading-handwritten-physics-2026|Pathak i in. (2026)]]).
+- **Predykcja trudności:** [[llm-item-difficulty-prediction|Predykcja trudności pozycji]] pokazuje, jak szacunki oparte na LLM muszą być walidowane wobec modeli psychometrycznych (zob. [[item-response-theory|teoria odpowiedzi na pozycję testową]]). [[razavi-powers-item-difficulty-llm-2026|Razavi i Powers (2026)]] dają demonstrację na dużą skalę: na 5,170 pozycjach z matematyki i czytania dla klas K-5 skalibrowanych w modelu IRT Rascha oceny trudności zero-shot GPT-4o korelowały umiarkowanie do silnie z prawdziwymi trudnościami (r = 0.83 matematyka, r = 0.81 czytanie), ale były nierówne między klasami, podczas gdy podejście oparte na cechach (cechy wyodrębnione przez LLM podane do modeli drzewiastych) osiągnęło korelacje sięgające r = 0.87. Interpretowalna [[explainable-ai|ważność cech]] w tym badaniu (poziom klasy i liczba słów jako najsilniejsze predyktory) oraz jego praktyczny siedmioetapowy workflow pokazują, jak SI świadomą psychometrycznie można operacjonalizować — a jego ustalenie o ograniczeniu zakresu w młodszych klasach i zastrzeżenia co do generalizowalności podkreślają potrzebę walidowania szacunków LLM wobec dopasowanych parametrów psychometrycznych.
+
+- **Odtworzenie krzywej to nie to samo co odtworzenie każdego parametru.** Model [[multimodal|multimodalny]] dostrojony jako [[simulating-students|symulowany respondent]] oszacował trudność pozycji poza próbą na poziomie r = 0.85 i odtworzył parametr zgadywania na 0.48, ale dyskryminacja była słaba — 0.31 — więc ustaleniem jest to, który parametr dana metoda odtwarza ([[multimodal-item-parameter-estimation-2026|Ormerod & Kim, 2026]]).
+- **Trafność pomiaru:** Pojęcie łączy się z [[assessment-validity|trafnością oceniania]] i [[educational-measurement|pomiarem edukacyjnym]] — ramami, które definiują, jak wygląda trafne i rzetelne ocenianie przez SI.
+- **Trafność struktury ukrytej:** [[assessment-latent-structure-human-llm-2026|Strugatski i in. (2026)]] pokazują, że postawa świadoma psychometrycznie musi także weryfikować, czy ocenianie mierzy *ten sam konstrukt ukryty* w LLM-ach, co u ludzi. Ponieważ struktury czynnikowe odpowiedzi LLM-ów i ludzi rozchodzą się na tych samych narzędziach, nawet dobrze punktowane modele mogą nie mierzyć konstruktu, który egzamin rzekomo mierzy — zastrzeżenie dla każdego oceniania przez SI, które zapożycza ludzkie dowody trafności.
+- **Etykieta może mierzyć więcej albo mniej, niż nazywa.** Osadzenie 55 konstruktów i 272 pozycji z 12 narzędzi [[ai-literacy|kompetencji w zakresie SI]] ujawniło pary typu jangle (ta sama etykieta, inny pomiar) i pary typu jingle (różne etykiety, niemal identyczne sformułowania), odtwarzając rzetelność na poziomie r = 0.49 — kontrola przed zbieraniem danych, czy odróżnienia konstruktów przechodzą do sformułowań pozycji ([[ai-literacy-measurement-conceptual-landscape-llm-2026|He i in. (2026)]]).
+- **Skala polegania, która odmawia zakotwiczenia w wynikach.** Cztery czynniki — korzystanie refleksyjne, ostrożne, bezrefleksyjne i kooperacyjne — wyłoniły się z 800 odpowiedzi i utrzymały na zadaniu o innym kształcie (CFI = .91), mierząc zachowanie w danym momencie zadania, zamiast etykietować je jako dobre lub złe ([[genai-reliance-scale-problem-solving-2026|Hou i in. (2025)]]).
+- **Potoki zdolności ukrytej i ustalanie standardów:** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi i in. (2026)]] dają konkretny szablon świadomego psychometrycznie oceniania na egzaminie krajowym. Punktowe wyniki pozycji z [[rubrics|rubryk]] nigdy nie są sumowane bezpośrednio, lecz podawane do modelu [[item-response-theory|IRT]], którego szacunki zdolności ukrytej są cięte metodą ustalania standardów Bookmark na kategorie Proficient / Close to Proficiency / Insufficient, przy czym zaliczenie wymaga co najmniej dwóch sekcji na poziomie Proficient, a pozostałej co najmniej na poziomie Close to Proficiency. Autorzy odtworzyli ten potok w formie zautomatyzowanej (67% prawdopodobieństwa poprawnej odpowiedzi na co najmniej 7 pozycji rubryki dla dolnego cięcia i co najmniej 10 dla górnego), pozwalając porównywać punktowe wyniki pozycji uzyskane przez SI i przez ludzi wobec identycznych kryteriów decyzyjnych, a nie wyłącznie na podstawie surowej zgodności.
+- **Model może wyglądać na skalibrowany, a przewidywać głównie jedną etykietę.** Poproszenie GPT-4o i Gemini 2.0 Flash o wywnioskowanie wymiarów stylu uczenia się z dialogów 153 studentów dało umiarkowaną dokładność, która — jak pokazał recall dla poszczególnych klas — była przewidywaniem dominującej etykiety, przy czym uczący się o stylach Intuitive i Global byli niedoidentyfikowani, a [[prompt-engineering|promptowanie]] few-shot niekiedy wzmacniało to obciążenie, zamiast je usuwać ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi i Robb (2026)]]).
+
+## Powiązania
+
+SI świadoma psychometrycznie leży na przecięciu [[educational-measurement|pomiaru edukacyjnego]], [[assessment-validity|trafności oceniania]], [[item-response-theory|teorii odpowiedzi na pozycję testową]] i [[automated-assessment|oceniania SI z uwzględnieniem pewności]]. Jest kluczowa dla [[ai-ed-evaluation|ewaluacji SI w edukacji]] (czy ocenianie przez SI jest godne zaufania) i łączy się z [[llm|LLM]]-owym [[automated-assessment|automatycznym ocenianiem]] oraz [[automated-assessment|automatycznym wystawianiem ocen]]. Jej nacisk na trafność odnosi się także do [[limitations-in-aied-research|ograniczeń pomiarowych]] badań nad [[ai-education|SI w edukacji]].
+
+## Częste nieporozumienia
+
+- **„Model, który dobrze punktuje, mierzy to samo."** Na **tym samym narzędziu oceniania** struktury odpowiedzi ludzi i LLM-ów **się rozchodzą** — model może dobrze punktować, mierząc coś innego niż zamierza narzędzie. Zgodność wyników to obserwacja; równoważność konstruktu to osobne twierdzenie, wymagające dowodu na poziomie struktury.
+- **„Kalibrację można odczytać z jednej liczby dokładności."** **Jedna liczba dokładności może ukryć model, który tylko wygląda na skalibrowany**: poproszenie GPT-4o i Gemini 2.0 Flash o wywnioskowanie wymiarów stylu uczenia się z dialogów **153 studentów** dało **umiarkowaną dokładność, która zachowywała się inaczej pod metrykami zrównoważonymi**. Zagregowana dokładność ukryła różnicę, którą metryki zrównoważone ujawniły.
+- **„Zautomatyzowane potoki oceniania nie potrafią odtworzyć procedury psychometrycznej."** Autorzy odtworzyli ugruntowany potok w formie zautomatyzowanej (**67% prawdopodobieństwa poprawnej odpowiedzi na co najmniej 7 pozycji rubryki dla dolnego cięcia i co najmniej 10 dla górnego**), pozwalając porównać punktowe wyniki pozycji uzyskane przez SI i przez ludzi na tych samych zasadach. Procedura była odtwarzalna; pytanie o konstrukt pozostaje.
