@@ -16,7 +16,7 @@ discipline: [physics education]
 level: [higher ed, undergraduate]
 audience: [instructors, curriculum designers]
 page_kind: [design case]
-research_method: [design-based-research]
+research_method: [system development]
 sources: ["raw/papers/benslama-depthstem-misconception-anchored-physics-2026.md"]
 confidence: medium
 contributors: [editor]
