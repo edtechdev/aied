@@ -2,7 +2,7 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: Feedback
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-02T10:36:00-05:00"
+updated: "2026-12-03T16:35:00-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
@@ -159,6 +159,8 @@ Two new studies narrow what AI feedback can claim. Across 391 German secondary s
 **The difference is dimensional rather than overall.** In a crossover experiment with 36 pre-service teachers, teacher feedback produced larger gains in writing teaching objectives while AI feedback produced larger gains in designing the teaching process, and teacher feedback led on every flow dimension ([[wang-human-ai-vs-teacher-collaboration-instructional-design-2026|Wang et al., 2026]]).
 
 The L2 synthesis gives that hierarchy an empirical anchor. Across 48 controlled studies, GenAI deployed as a feedback and assessment provider produced the largest effect (g = 1.15, falling to g = 0.83 after outlier removal), ahead of its use as an interaction partner (g = 0.81) or an instructional integrator (g = 0.28) ([[zhang-genai-l2-learning-meta-analysis-2026|Zhang et al., 2026]]).
+
+**Receiving feedback is emotional work, and the work changes with the source.** In interviews with 29 Singapore secondary students working through hypothetical teacher, peer and AI feedback, six regulation strategies appeared between receiving a comment and using it: situation modification, attention deployment, cognitive change, response modulation, competence modification, and seeking social support ([[rasooli-emotional-regulation-feedback-teachers-peers-ai-2026|Rasooli et al., 2026]]). Which one appeared depended on the learner, the feedback, the relationship, the task, the teacher and the cultural setting, and not uniformly: task value decided whether AI feedback was read at all, while concern for harmony showed up almost only in how students controlled their visible reaction. A feedback design that treats the receiver as a rational applier of information skips the step where the feeling is handled first.
 
 ## Common Misconceptions
 

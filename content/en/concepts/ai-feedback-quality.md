@@ -1,7 +1,7 @@
 ---
 title: AI Feedback Quality
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-02T10:36:00-05:00"
+updated: "2026-12-03T16:35:00-05:00"
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [correct-answer-trap]
@@ -145,6 +145,8 @@ The evidence behind those quality claims is thinner than the claims suggest. Acr
 A reply correct on the first turn can be wrong by the third: across 11 models, 12.7 percent flipped to an incorrect answer under authority pressure, so feedback quality has to be scored across an interaction rather than at first response ([[liu-educational-sycophancy-2026|Liu & Korolova, 2026]]).
 
 - **Quality gains come from reviewer support, not raw output.** TAs using FeedbackWriter adopted 51.3% of AI suggestions and corrected 11.3% of AI rubric judgments, then delivered longer comments with broader rubric coverage; revision quality rose by d = 0.50 with no post-test gain ([[lu-ai-mediated-feedback-feedbackwriter-rct-2026|Lu et al., 2026]]).
+
+**A tool can score well on accuracy and still be the wrong place to feel seen.** Rasooli and colleagues had 29 Singapore secondary students work through teacher, peer and AI feedback scenarios, and regulation of the AI comments ran almost entirely on informational grounds — accuracy, competence, usefulness — while the same students handled teacher and peer comments through trust, rapport, fear of embarrassment and perceived intention ([[rasooli-emotional-regulation-feedback-teachers-peers-ai-2026|Rasooli et al., 2026]]). Where they wanted recognition, they withheld disclosure from the tool and asked a person instead. A quality rubric that scores clarity and specificity therefore measures half of what a comment does when a person gives it; the relational half has no channel in the tool and has to be supplied around it.
 
 ## Common Misconceptions
 
