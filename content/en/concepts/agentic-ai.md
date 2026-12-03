@@ -4,7 +4,7 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: Agentic AI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-02T15:00:00-05:00"
+updated: "2026-12-03T06:45:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -62,6 +62,8 @@ The autonomy claims in this literature outrun both its theory and its evidence. 
 ## A role-based map of the field
 
 Where [[agentic-ai-education-scoping-review|the 474-study scoping review]] and [[kostopoulos-agentic-ai-education-2025|Kostopoulos et al.'s conceptual survey]] map research breadth and capability, [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] organizes agentic AI by the **role it plays** — an [[governance|institutional]] framing for deciding where to deploy and govern these systems. Across 48 higher-education studies, six roles emerge in order of evidential weight: personalized learning and adaptive tutoring (18/48), [[automated-assessment|automated assessment]] and feedback (12), teaching assistance and augmentation (11), administrative and [[student-support-and-success|student support]] (8), curriculum design and workforce alignment (5), and research support and academic operations (4). The role lens foregrounds a design choice that recurs in every deployment: how much moment-to-moment control the human retains (a "Copilot" relation) versus how much the agent owns (an "Autopilot" relation) — the autonomy axis that determines whether an agent scaffolds learning or supplants it.
+
+**A responsibility ladder is more useful than a capability list.** A design-science paper sets out five levels of AI agency in distance higher education, from a tool a student consults to a system that acts over several steps, and caps each of nine teaching tasks by the stakes, the verifiability of the work, and whether a mistake can be undone ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). Grading, proctoring, admission and progression stay with people at every level, delegation is conditional on an unassisted checkpoint, and no task sits at the top level. The scheme answers where an agent may act, not what an agent can do.
 
 ## Design and evaluation of agentic systems
 

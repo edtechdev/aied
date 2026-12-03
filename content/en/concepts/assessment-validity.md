@@ -1,7 +1,7 @@
 ---
 title: Assessment Validity
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-02T10:35:00-05:00"
+updated: "2026-12-03T06:45:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
@@ -182,6 +182,8 @@ Winstone, Gravett and Elkington frame the GenAI assessment problem as wicked in 
 A threat can also arrive at the instrument rather than the artifact. Two decades of University of Washington physics pretests had been stable enough to serve as baselines; from autumn 2024 correct responses rose by as much as 36%, about 15% on average across 39 questions in two algebra-based courses, and fell on the two questions where ChatGPT 4.0 answered incorrectly. A pretest establishes the starting point against which instruction is judged, so an unproctored online pretest can inflate that baseline and manufacture an apparent gain on a later written post-test; the authors recommend paper administration for any pretest used for research or curriculum evaluation ([[smith-online-pretests-generative-ai-physics-2026|Smith et al., 2026]]).
 
 A year-on-year comparison can fail its equivalence check before any post-test is read. Two consecutive cohorts of a third-year immunology course sat a [[summative-assessment|closed-book test]] built on one blueprint; before any encouragement to use generative AI, the later cohort already averaged 15.12 out of 20 against 14.19. On the test that followed the encouragement the gap narrowed to 14.60 against 14.31, neither difference significant. Because the pre-intervention gap exceeded the post-intervention gap, the later marks cannot be assigned to the tool, and a design without that baseline would have read the same numbers as a gain ([[zhang-closed-book-test-preparation-genai-2026|Zhang et al., 2026]]).
+
+**Eight years of exam records make the validity question empirical.** A Croatian business school kept written and oral results in one statistics course from 2017/18 to 2025/26, and after ChatGPT written scores on the first midterm fell from 0.684 to 0.462 while the oral exam rose from 0.600 to 0.704 ([[ivankovic-cognitive-offloading-statistics-exams-chatgpt-2026|Ivanković, 2026]]). Nothing moved before late 2022 and the gap appeared at the release date rather than drifting. Written performance fell relative to an unprotected oral condition, which is what a construct-irrelevant shift looks like.
 
 ## Common Misconceptions
 

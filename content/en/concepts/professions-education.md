@@ -1,7 +1,7 @@
 ---
 title: Professions Education
 created: "2026-11-16T22:40:00-05:00"
-updated: "2026-11-16T22:40:00-05:00"
+updated: "2026-12-03T06:45:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -47,6 +47,8 @@ That structure determines how generative AI arrives. In a discipline assessed by
 Every profession here certifies a judgment that cannot be outsourced, and every one now has to prove that the judgment was exercised. Three responses recur. The first is to move the evidence closer to practice: OSCE stations, clinical sign-off, studio review, teaching rounds. The second is to watch the candidate rather than the artifact, which is where remote proctoring and invigilation come in, and which the nursing literature prices in surveillance and equity. The third is to change what the gate asks, following the [[assessment-validity|validity]] argument that a test of the wrong construct is worse than a hard test of the right one.
 
 The professions have an advantage the disciplines lack: an external body that can be asked to redefine the gate. They also have the corresponding risk, which is that the gate moves slower than the tool. The Italian legal-examination study is the clearest case of a profession measuring its own gate against a model rather than arguing about it.
+
+**In some professions the report is the exhibit.** Forensic science education carries an evidentiary constraint most disciplines do not: the written account of a reconstruction is itself the work product, so a fluent document is a claim about evidence rather than a draft ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall and Preece, 2026]]). The authors argue that this makes generative AI's weaknesses sharper and its uses narrower in forensic programs than in general higher education, and that method justification and flaw detection are the skills that survive a system able to produce acceptable prose. The paper is a review, not a trial.
 
 ## Implications for professional programs
 

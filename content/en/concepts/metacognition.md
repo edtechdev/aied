@@ -2,7 +2,7 @@
 connected_resources: [student-guide-to-ai]
 title: Metacognition
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-03T01:45:00-05:00"
+updated: "2026-12-03T06:35:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -128,6 +128,8 @@ The cost is conditional. Task complexity strengthened that path (index -0.39, 95
 Across 65 studies, monitoring and evaluation were each reported in 93.85% and planning in 78.46%, yet where [[metacognition|metacognitive]] laziness was reported, planning sat apart from that cluster — a configuration the authors name *verification without criteria*: a forethought phase never completed rather than a decline in performance ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]).
 
 Survey work puts a number on that skip. [[najib-scaffolding-metacognition-offloading-writing-2026|Najib (2026)]] modeled questionnaire responses from 248 Indonesian university students who use generative AI for academic writing and found metacognitive awareness the strongest negative path to AI-induced cognitive offloading, ahead of instructional scaffolding. Offloading in turn predicted lower self-rated independent writing competence, and both indirect paths were significant. Every construct came from the same self-report instrument, so read the ordering as students' own account of where monitoring fails, not as a measured writing outcome.
+
+**Three outcomes are usually collapsed into one.** A critical review argues that perceived learning, performance while assisted, and knowledge retained afterward are treated as a single measure, and that generative AI pulls them apart ([[boateng-illusion-of-learning-metacognitive-blindness-2026|Boateng, 2026]]). Its framework keeps them separate: assisted practice can rise while delayed retention falls, and the calibration gap between the two is what monitoring is meant to detect. The review concedes that none of the five studies in its evidence base measures that gap directly, so the framework organizes what should be measured rather than reporting what was found.
 
 ## The Engagement–Motivation Distinction
 

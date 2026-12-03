@@ -1,7 +1,7 @@
 ---
 title: RAG (Retrieval-Augmented Generation)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-02T08:02:00-05:00"
+updated: "2026-12-03T06:35:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -57,6 +57,8 @@ A local variant of the pattern is documented for [[physics-education|physics tea
 
 Retrieval also serves domains where an answer is argued in steps rather than quoted: [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] retrieves over curated theoretical-computer-science questions and is scored on whether the reasoning steps appear, not whether a key sentence matches.
 
+
+**No reviewed system joins retrieval, autonomy and memory.** A synthesis of fifteen studies published between 2024 and 2026 found six with no retrieval at all, only three pairing an agentic element with retrieval, and none adding a learner profile that updates from the outcome of its own actions ([[sahithi-agentic-rag-personalized-learning-2026|Sahithi, 2026]]). The paper proposes the four-part architecture and an evaluation protocol rather than reporting a run. Read as a survey rather than a result, it marks where personalization systems usually stop: grounding the answer, and then remembering what the learner did with it.
 
 ## RAG vs fine-tuning
 

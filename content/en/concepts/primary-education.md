@@ -1,7 +1,7 @@
 ---
 title: Primary Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-29T08:30:00-05:00"
+updated: "2026-12-03T06:45:00-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -111,6 +111,8 @@ A systematic map of elementary science research arrives at the same problem from
 
 - **Treat skills, not access, as the [[equity-in-ai-education|equity]] lever.** Among 4,497 Grade 6 students in the Netherlands, digital literacy rather than intensity of AI use mediated the link between background and [[learning-gains|achievement]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
 - Eight primary teachers in South Korea with little computer science background met fortnightly for six months and moved from selecting tools to building their own quiz generators, data-collection apps, and conversation partners ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). They described one-off technology training as something they did not return to afterward, and credited small successful experiences and a standing place to bring unfinished work with the change.
+
+**Prompting is the literacy gap that shows up first.** Children aged seven to twelve in a five-day online workshop trained models in Teachable Machine, made media with generative tools and discussed AI's social implications, and the recurring difficulty was specification: they could not say what they wanted precisely enough for a tool to act on it ([[famaye-children-ai-literacy-online-workshop-2026|Famaye, Abimbade and Adisa, 2026]]). The authors read that struggle as the substance of AI literacy at this age rather than a usability problem. Their bias sessions produced no bias finding, which is worth knowing before citing the workshop for one.
 
 ## Connections
 

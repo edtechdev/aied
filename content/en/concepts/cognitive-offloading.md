@@ -1,7 +1,7 @@
 ---
 title: Cognitive Offloading
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-02T13:30:00-05:00"
+updated: "2026-12-03T06:35:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -242,6 +242,8 @@ The longer-run question, what remains of a capability after a term of delegation
 
 
 Dependence is not the same variable as frequency of use. Among 878 university students, [[ouyang-llm-dependence-critical-thinking-2026|Ouyang and colleagues]] found heavier use associated with stronger self-reported dependence, and dependence associated with weaker metacognitive awareness and weaker AI literacy, which carried most of the negative association with critical thinking; the direct path from dependence to critical thinking was the smallest in the model. The design implication follows from where the effect travels: a course that limits hours addresses the wrong term, while one that builds monitoring into the task targets the resources that actually carried the association.
+**Learner level does not predict who offloads.** Two intact classes at one Chinese university, thirty first-year undergraduates and thirty MBA students, took the same rule-governed agent-driven project course, and the amount of offloading was effectively identical ([[shi-offloads-co-creates-undergraduate-mba-agent-business-english-2026|Shi, Wu and Zhang, 2026]]). What separated students was type rather than cohort: a cluster of deeply engaged co-creators and a cluster of prudent self-reliants appeared in both groups. The authors attribute the containment to the course rules rather than to the students, which makes the design, not the intake, the variable a program can act on.
+
 ## Common Misconceptions
 
 - **"Prompt volume measures offloading."** **97 learners** were clustered by prompt volume, and **the volume clusters did not differ significantly in local-versus-global or active-role prompting**. Counting prompts counted activity, not the distribution of cognitive work.

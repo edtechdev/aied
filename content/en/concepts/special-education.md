@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Special Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-27T09:55:00-05:00"
+updated: "2026-12-03T06:45:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -56,6 +56,8 @@ Special education is a domain where AI's capacity for personalization and adapta
 - **Guard against epistemic marginalization.** [[genai-minoritized-knowledges-disability|Critical perspectives]] warn that Western-centric training data can marginalize disability-centered knowledge — audit AI content and tools for epistemic justice alongside [[equity-in-ai-education|equity]].
 
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] repeated the IEP-goal AI study and found the mean advantage did not survive a within-participant model, with poor agreement between ChatGPT and human ratings, which cautions against treating AI-drafted goals as equivalent to human-written ones.
+
+**Engagement is the first thing an agent changes, and it can be the only thing.** Eight neurodivergent students in a Danish special-education classroom used a generative agent for one mathematics session, logged in-app events, and answered a twelve-item questionnaire, with no control condition and no learning measure ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca and Khalid, 2026]]). Students stayed on task longer and asked for help more often. The design note worth keeping is that, for a heterogeneous group, the agent's fragility under network or format failure is an accessibility property rather than an engineering annoyance.
 
 ## Common Misconceptions
 

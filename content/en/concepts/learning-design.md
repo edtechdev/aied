@@ -1,7 +1,7 @@
 ---
 title: Learning Design
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-30T08:20:44-05:00"
+updated: "2026-12-03T06:35:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -82,6 +82,8 @@ Learning design is the bridge discipline of [[ai-education|AI in education]] —
 Co-design is the part of design practice where the relational work is least substitutable. [[zeivots-postdigital-co-design-genai-2025|Zeivots et al. (2025)]] treat [[generative-ai|GenAI]] as an unreliable collaborator rather than a drafting tool, and build a three-phase sequence around that unreliability: the model provokes, pluralises and facilitates, while the group interrogates its framings, generates counter-narratives and holds the deliberation itself. What stays human is the negotiation — which voices are missing, which framing the group adopts, and what the shared understanding will be. The article is a collective forum of nineteen authors with no experiment, so the sequence is a proposal about practice rather than a tested method.
 
 A three-course MOOC series makes the designer's own workflow the object of instruction, splitting tool-specific demonstrations from evergreen design principles so the material survives model releases ([[quintana-generative-ai-learning-design-partner-2025|Quintana et al. (2025)]]).
+
+**Care and justice are design-time commitments, not a closing module.** Three educational developers working in Egypt and South Africa describe a compassionate learning design model built on participation, justice, care, and praxis, and use it to argue that AI literacy courses should establish critical consciousness before introducing the tools ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt and Gachago, 2026]]). In their account an ethics week at the end of a course arrives after students have already formed habits with the tools. The design consequence is that who speaks, whose knowledge is represented, and who bears the cost have to be settled when activities are chosen, not when the syllabus is audited.
 
 ## How learning design determines learning gains
 
