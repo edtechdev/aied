@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: Intelligent Tutoring
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-25T09:35:00-05:00"
+updated: "2026-12-03T04:31:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -119,6 +119,7 @@ For instructors deploying AI tutors and developers building them, the findings t
 
 **Guard against answer disclosure.** The central failure mode of LLM tutoring is giving the answer away, which inflates immediate performance while undermining durable learning. Use Socratic prompting, calibrated hints, and non-disclosive scaffolding — and measure outcomes on unassisted, [[transfer-of-learning|transfer]] tasks, not just in-tool performance.([[measuring-llm-tutors-teach-vs-solve|Yao et al. (2026)]])([[socratic-method|socratic method]])
 
+**Guardrails hold only if they sit outside the model.** A physics deployment enforced its hint ladder with a cheap classifier that refused off-topic messages before the expensive model ran. It refused questions about collected homework or exams outright, paused the tutor for the rest of the day after three refusals, and locked problem solving on exam dates computed from the course calendar rather than from anything the student said ([[benslama-depthstem-misconception-anchored-physics-2026|Benslama, 2026]]). Its grounding was the lecture list, the [[misconceptions|misconception]] catalog, and the printed formula sheet students could bring to exams, so what could be consulted in the room and what the tutor could cite were one document, and no transcript was stored on the server.
 - **Numbering-only references defeat retrieval.** In a bilingual RAG tutor for a 400-student data science course, posts citing "P2 Q10" retrieved poorly until an extraction stage rewrote them as standalone questions, after which 97.46% of programming references resolved ([[multi-sourced-ai-tutor-non-native-english-2026|Shen et al. (2026)]]).
 
 - **A visual channel shifts tutoring toward checking work, and proactivity toward repair.** With a phone camera on the worksheet, correctness feedback rose from 40% of tutor messages to 63-69% and error identification from 20-22% to 41%, while a proactive tutor that waited after 96% of 5,047 paper analyses was rated supportive (5.53 of 7) rather than interrupting (2.45) ([[visual-access-proactive-ai-tutoring-handwritten-math-2026|Kotalwar et al. (2026)]]).
