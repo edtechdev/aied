@@ -1,7 +1,7 @@
 ---
 title: AI Governance
 created: "2026-08-13T18:17:22-04:00"
-updated: "2026-11-30T10:00:33-05:00"
+updated: "2026-12-03T08:05:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -147,6 +147,8 @@ Accreditation is the other operational route: [[isaifan-ai-governance-quality-as
 The most complete map of one institution type comes from [[libraries|academic libraries]]. [[jabeen-trust-but-verify-ai-governance-libraries-2026|Jabeen, Lux and Encheva (2026)]] review 43 studies from Web of Science and Scopus and sort the literature into six governance clusters across conceptual, institutional, operational and structural levels. What the field can name, it can name well: privacy, bias and transparency dominate. What it struggles to specify is operational accountability — who responds when a system causes harm, and with what procedure. Institutional capacity appears in 33 of the 43 studies against vendor dependence in 8, which is the difference between adopting a tool and governing one.
 
 UNESCO IESALC's survey of 200 higher education institutions across 19 countries in Latin America and the Caribbean found 87% reporting AI in use against 26% with a formal AI strategy, 8% with a dedicated budget and 9% with any evaluation mechanism ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
+
+**Opt-out is what an institution offers when the decision is already made.** A 2026 survey of AAUP members found faculty learning about deployments after contracts were signed: features pushed into platforms they already use, analytics and syllabus scanning introduced without consultation, and permission to refuse individually offered in place of a decision about whether the tool belongs there ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). The report's account of manufactured consent is the part governance research rarely names: committees convened to ratify a choice rather than make it, which turns participation into a formality that protects the institution. Its remedy is the bargaining contract, where procurement and data flows become enforceable rather than advisory.
 
 ## Common Misconceptions
 

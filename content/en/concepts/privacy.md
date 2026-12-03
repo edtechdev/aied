@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Privacy
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-24T10:35:00-05:00"
+updated: "2026-12-03T08:05:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -50,6 +50,8 @@ A two-stage verifier lifted precision to 0.8893 where false positives would corr
 - **Chat interfaces leak the conversation itself.** Auditing 42 AI chat platforms, [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] found 21 sending conversation titles to third-party trackers, and the seven education platforms averaged about 367 tracker requests each, with five leaking context.
 
 - **Competence and authority fail separately.** A Hypothesis and Theory framework for learner data protection names two contrasting failures: teachers who recognize a privacy problem but lack the authority or an approved alternative to act on it, and institutions that provide safeguarded services while teachers disclose unnecessary information or accept unsupported inferences ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). It treats each decision to collect, transmit, infer or disclose learner data as the unit of analysis, with demonstrated competence and institutional enablement measured separately.
+
+**Faculty are surveilled by the same systems that watch students.** A 2026 AAUP survey collected accounts of AI scanning course syllabi for terms such as DEI or gender, university email accounts used by outside firms, and chatbot features inside required platforms with no off switch ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). None of this was described as consented to, and respondents said they could not learn which protections applied. It is worth separating from proctoring: the system is not watching a student sit a test, it is watching the person hired to teach, through infrastructure the institution controls and the vendor can read.
 
 ## Child safety and K-12 protections
 
