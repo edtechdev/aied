@@ -53,6 +53,19 @@ place on, and what the record has to say to prove it.
 - A dismissal requires a coverage count from THAT page, written next to its slug
   (`teacher-education ('group formation' 0)`). The gate fails a discipline or level dismissal without
   one, because "it is only a setting" is a claim nobody checked.
+- **A count is proof the page was read, not proof it covers the claim.** Count the keyword the source
+  is about, not a generic one. `physics-education ('learning' 22)` clears the gate while hiding that
+  the page never mentions the paper's actual subject, and a zero for the source's own construct
+  (`language-learning ('LOTE' 0)`, `statistics-and-data-science-education ('conversational' 0)`) is a
+  gap to weave, not a dismissal to defend.
+- **Discipline pages are field surveys indexed by theme, so a design or implementation paper rarely
+  matches one.** What such a paper usually contributes is the field's implementation gap, or a
+  construct the survey has not named yet. Read the page's section headings against the paper's central
+  construct before writing `no_change`; a survey that covers tutoring and assessment can still have
+  nothing on plumbing, oral assessment, or under-resourced languages.
+- **Sweep, do not spot-check.** After a batch lands, run `check-concept-screen.py` over every article
+  added in the window rather than `--changed`: the changed form sees only articles whose file moved,
+  so screens written by a cron ingest are never gated and drift into unsupported dismissals.
 
 ## Two sources, one body of work
 
@@ -95,5 +108,13 @@ satisfy the gate; the narrative must mention the article.
   never assigned.
 - **Run one existence check over the whole list before dispatching** and fix the list, not the briefs:
   `for s in $SLUGS; do [ -f content/en/concepts/$s.md ] || echo MISSING:$s; done`.
+- **Pass the candidate set as a file, never as prose in the task.** A screen child needs the exact
+  slugs the gate will check, and a list typed into the prompt gets invented by whoever writes it: a
+  batch of thirteen screens once ran against made-up slugs (`higher-education`, `academic-writing`,
+  `structural-equation-modeling`) while the real candidates (`higher-ed`, `writing-education`,
+  `quantitative-research`) went undecided. Compute the set with one script — typed facet values plus
+  inline wikilinks, intersected with the files on disk — write `{article, candidates, prior_pass}` to a
+  JSON per article, and have the child read that path. Then verify the returned file before applying
+  it: `set(candidates) == set(integrated) | set(no_change)`.
 - **Tell the agents the list is verified**, so a missing file is reported as a defect rather than
   quietly skipped, and ask each to report per page whether it wove or declined.

@@ -467,6 +467,7 @@ To fully reproduce the ingestion workflow (including the inline-link HARD GATE a
 - **`wiki-site-quality`** — static-site bug fixes: dup H1, broken links, dead metadata chips, markdown tables, journal date quoting, public-repo privacy checks (`skills/research/wiki-site-quality/`)
 - **`wiki-astro-frontend`** — editing the Astro frontend (homepage, concept map, sidebar, icons, PWA, JSON-LD, theming) (`skills/research/wiki-astro-frontend/`)
 - **`adjacent-research-ingestion`** — the Tier 1/2/3 screening and writing path for AI research conducted outside education (`skills/research/adjacent-research-ingestion/`)
+- **`paper-batch-ingestion`** — the batch path: identify before archiving, dedupe by DOI against `source_url:`, land `pdf-sources/` and `raw/papers/`, copy the title verbatim, then run the gates (`skills/research/paper-batch-ingestion/`). Its companions are `pdf-source-identification` and `incoming-batch-dedupe`; `multicolumn-pdf-text-extraction`, a general skill with no mirror here, rebuilds reading order when `pdftotext` splices two columns.
 - **`evidence-context-provenance`** — the `evidence_context` schema, reader note, gate, and retrofit procedure (`skills/research/evidence-context-provenance/`)
 
 See `cron/` for the job prompts that wire them together, and

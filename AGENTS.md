@@ -6,10 +6,13 @@
    from an earlier turn does not carry forward. Commit locally, report the hash, ask, and wait. When
    the push is approved, push all pending local commits in one push so GitHub Actions builds once.
 2. **A page title is the source's title, verbatim.** No headline you invented, no shortened subtitle.
-   The `## Citation` line repeats the same string.
+   The `## Citation` line repeats the same string, byte for byte — including the quote characters. A paper
+   titled with curly `“…”` takes curly quotes inside `[*…*]`; a straight-quoted copy of a curly-quoted title
+   fails the title check that compares `title:` against the first link in `## Citation`.
 3. **`## Key Findings` is the first section after the synthesis blockquote, written as claims.** No
    coefficient dumps; those belong in the body section that reports the model.
-4. **Practice sections name the actor.** `- **Instructors:** ...` rather than a bare verb.
+4. **Practice sections name the actor.** `- **Instructors.** ...` rather than a bare verb or a colon label;
+   `check-summary-plain-language.py` rejects the colon form.
 5. **No self-referential prose.** A page is about its subject, not about "this page", "the corpus" or
    "the knowledge base". `tooling/scripts/check-self-reference.py` enforces it.
 6. **`created` cannot postdate the commit that added the page.** The journal sorts on it.
@@ -258,6 +261,11 @@ FAQ slug to that page's `connected_faqs` frontmatter (renders a **Connected FAQs
 - **Ingestion enrichment:** when a new article makes a significant contribution to a connected concept (novel framing, distinctive finding, or a missing dimension), integrate it into that concept's **body narrative** (research bullet / subsection / synthesis paragraph), not just its Connected Articles list. **NARRATIVE INTEGRATION, never append-only:** weave the enrichment into the thematically-appropriate EXISTING section as connected prose — NEVER tack it onto the end of the page as a standalone `##`/`###` section floating between the body and `## Connected Concepts`. Remove any orphaned heading you'd otherwise append. Only for a genuinely major contribution (e.g. a systematic review that reorganizes the whole area) is a full body rewrite warranted.
 - **Significant body edits:** whenever you make a substantive edit to a concept or article page (not just frontmatter or Connected lists), bump its `updated` timestamp to the current date+time and rebuild so the right sidebar listing refreshes.
 - **Source preservation (HARD RULE):** when a source PDF arrives in chat, copy it to `pdf-sources/<article-slug>.pdf` (or `<arXiv-id>.pdf`) BEFORE extracting its text, and never delete the original afterwards. The chat document cache rotates to a handful of recent files, so a PDF left only there is unrecoverable within days, while `raw/papers/<id>.md` is a derived artifact, not the original. `pdf-sources/` is gitignored — verify with `git status --short` that it never appears in a commit. Downloaded PDFs awaiting ingest belong in the same folder, not in a scratch directory.
+- **Two-column sources (2026-12-03):** plain `pdftotext` and `-layout` emit columns as horizontal bands, so
+  sentences splice across the fold and a quoted phrase that crosses the break never matches the source. Rebuild
+  reading order from `pdftotext -bbox-layout` coordinates (see the `multicolumn-pdf-text-extraction` skill), then
+  land THAT text as `raw/papers/<slug>.md` — `verify-number-grounding.py` compares against the raw copy, so a
+  clean extraction left only in scratch means the gate ran against mangled text.
 - **Full-text integrity:** save the complete paper text (cap 250,000 chars, not 50,000) — a body cut off at exactly ~50,000 chars is the old truncation signature and usually means the results, discussion and limitations are missing. Re-fetch from the source (arXiv PDF, or the publisher's open-access HTML/PDF) and rewrite the raw file before enriching that page.
 - **Tool generation (screen before writing, not after):** note the model version a study actually used (method section: `GPT-3`, `GPT-4`, "the free version", a dated build) and its data-collection window, and put both in the ingest summary — the mechanical gates cannot catch a well-designed study that describes a tool nobody can open anymore. Then choose one: state the vintage in a `## Limitations` bullet when the study's mechanism finding survives, scope the effect claim to its generation for capability or benchmark comparisons ("in the GPT-3.5-era comparison, X outperformed Y"), or record the paper in `AIED-REJECTED.md` when the capability comparison is its whole contribution — that file is private and gitignored, because a rejection must never be published. Never put the caveat in `## Citation`, and never edit the paper's title to hint at it: the citation states what the paper is, limits state what it can support.
 - Frontmatter carries **no `tags:` field** (retired 2026-09-17; the schema rejects it and a page that re-adds one fails the build). Every concept a page touches is named in a typed facet field whose values are concept slugs from the matching `concepts.registry.yaml` section, and the Metadata table hyperlinks each value to its concept page. The People section backs no field: it keeps its role pages for browsing, and `audience` alone answers who a page is written for. Optional fields (`level`, `audience`, `discipline`, `research_method`, `page_kind`) use closed vocabularies from `tooling/SCHEMA.md` and become PageFind search facets.

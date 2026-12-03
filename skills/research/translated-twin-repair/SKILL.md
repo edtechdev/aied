@@ -40,6 +40,15 @@ Sibling skills: `locale-parity-audit` (how the gate works and how to build the w
 grader stricter than the gate (word ratios, per-block prose checks, your own "quality" score) keeps pages
 "held" that the gate says are done, and the maintainer judges the gate's totals. Grade with the gate, ship
 what it passes, and quote its numbers.
+- **A twin can be right while its English page is wrong — never delete twin content to green a link multiset.**
+  When the gate reports `extra={...}` targets on a twin whose bullets read as research findings, run
+  `git log -S '<distinctive number>' -- content/en/<collection>/<slug>.md`. If the English page lost those
+  bullets to an earlier automated replace (a `replace` op that swapped a multi-bullet block for one shorter
+  bullet), the twin is the last surviving copy. Deleting its bullets to make the multiset match repeats the
+  damage the redo exists to repair. Restore the bullets in English verbatim from the parent commit, bump the
+  English `updated` (the updated-bump gate requires it once the narrative changes), and the twin then passes
+  with every bullet it had; the other locales become honestly stale and pick the bullets up in their next
+  delta pass instead of being reported as structurally broken.
 - **Three failed redrafts of the same page is the signal to stop redrafting.** Asked to rebuild a section, a
 model reproduces the same wrong shape on every attempt; the mechanical edit lands first try. Redrafting also
 drops links and numbers the existing translation already had right.

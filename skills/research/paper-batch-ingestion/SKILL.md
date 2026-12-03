@@ -25,6 +25,13 @@ and never invents an internal article slug. Tier 3 stays in the private backlog.
 1. **Identify before archiving.** For each PDF: `pdfinfo` for page count, then `pdftotext` page 1 for title,
 authors, journal and DOI. Do not start work from the filename.
 
+   **A two-column report needs its reading order rebuilt first.** Plain `pdftotext` and `-layout` emit the
+   columns as horizontal bands, so a sentence about faculty workload runs into an unrelated clause from the
+   other column, and a quoted phrase that crosses the break will never match the source. Rebuild the text from
+   `-bbox-layout` coordinates (`multicolumn-pdf-text-extraction` has the script), then land THAT text as
+   `raw/papers/<slug>.md`: `verify-number-grounding.py` compares against the raw copy, so a clean extraction
+   left only in scratch means the gate ran against mangled text.
+
    **The page `title:` is that verbatim title, never a headline you write.** The failure mode is subtle
    because a descriptive title reads better: one batch produced "Forensic AI Is Ahead of Forensic Teaching:
    A Systematic Review That Says So" for a paper actually titled "Artificial intelligence applications in
@@ -137,13 +144,33 @@ One or two FAQs per batch is normal; four plausible candidates yielding one edit
 
 ```bash
 tooling/scripts/validate-facets.py                       # facet placement, names the correct section
+#   Run this before the commit, not after CI fails: `research_method` is a closed enum of method
+#   labels (`system development`, `design and evaluation study`, ...), so a methods-section facet
+#   slug such as `design-based-research` is rejected even though it is a valid concept link. A
+#   design report that deploys a system with no measured outcome is `research_method: [system development]`.
+#   Read the comment above the enum before proposing a new value: exclusions are deliberate
+#   (`design-based research` was removed 2026-09-20 so a method is not stated twice), and the
+#   mapping is `design and evaluation study` for classroom DBR, `action design research` for the IS variant.
 python3 tooling/scripts/verify-number-grounding.py --changed
 tooling/scripts/audit-article-sections.py --changed       # word budget + canonical section names
 tooling/scripts/check-concept-screen.py --changed         # fails until every pair is recorded
 tooling/scripts/check-concept-prose.py --changed          # weave length and duplication
 python3 tooling/scripts/check-us-english.py <article> <every woven concept page> <every revised FAQ>
 python3 tooling/scripts/check-citation-attribution.py
+python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py . --all   # not in the local list above
 ```
+
+- **Numbered findings must be one contiguous list.** A blank line between items turns six findings into six
+  one-item lists, which `check_list_formatting.py` rejects (CI gate 11) while every local gate stays green.
+  Subagents asked for an "ordered list" produce the loose form about as often as the tight one, so run this
+  gate on anything a subagent drafted before the commit.
+- **The citation's link text is the title, byte for byte, quotes included.** A paper titled with curly
+  `“…”` needs those same characters inside `[*…*]`; a straight-quoted copy of a curly-quoted title fails the
+  title check that compares `title:` against the first link in `## Citation`.
+- **Do not keep a dead citation URL.** Resolve every one with `curl -s -o /dev/null -w '%{http_code}' -L`.
+  A DOI that 403s to a bot but resolves in a browser is fine; a publisher page that 404s, or a domain that
+  never answers, is not — cite the venue and issue with no link, and say in the report that the source prints
+  no DOI, rather than shipping a URL a reader cannot open.
 
 - `audit-article-sections.py` requires its canonical practice heading (e.g. `What this means for practice`);
   a heading invented as "What this means for teachers" fails even when the section is correct.
