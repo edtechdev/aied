@@ -100,7 +100,9 @@ export async function GET() {
     // Two episodes that share a page share that page's stamp, so the dates tie. The newer
     // episode belongs first, and an explicit tie-break stops the order from depending on
     // collection order, which is not something the feed should expose to a subscriber.
-    return (b.episode ?? -1) - (a.episode ?? -1);
+    const episodeNumber = (x: (typeof items)[number]) =>
+      x.kind === 'episode' ? (x.episode ?? -1) : -1;
+    return episodeNumber(b) - episodeNumber(a);
   });
 
   const itemXml = items
