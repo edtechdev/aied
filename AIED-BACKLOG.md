@@ -6,14 +6,14 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-01
+**Last updated:** 2026-12-03
 **Total backlog:** 1 article awaiting ingest · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
-- **From theory to practice: design and preliminary evaluation of a multi-component AI chatbot learning environment for digital intelligence education in primary schools** — Samat et al., *Smart Learning Environments*, DOI 10.1186/s40561-026-00479-5. Open access; the HTML extraction returned abstract and page chrome only (15k characters), so the full text needs fetching from the article PDF before a page can be written. Screened 2026-12-01 and ranked worth ingesting (design-based study, 60 Grade 6 pupils, eight-week pre/post).
+- **When AI Acts, How Do Students Experience Interview Practice? AI Interview Agents and Graduate Employability** — Meletiadou, *Education Sciences*, DOI 10.3390/educsci16122052. Open access; the MDPI page returned abstract and page chrome only (5.8k characters), so the full text needs fetching from the article PDF before a page can be written. Screened 2026-12-03 and ranked worth ingesting (sustained curricular intervention, mixed methods).
 
-Nothing else is awaiting a full text as of 2026-12-01. Resolved by ingestion that day (none); previously resolved 2026-11-29:
+Nothing else is awaiting a full text as of 2026-12-03. Resolved by ingestion on 2026-12-03: `samat-dq-friend-chatbot-digital-intelligence-primary-2026` (previously listed here; page exists in the corpus). Previously resolved 2026-11-29:
 `krebs-educator-roles-higher-education-interviews-2026`,
 `bellingham-novelty-assessment-ai-literacy-2026`,
 `conrad-dyad-triad-human-ai-collaboration-2026`,
