@@ -1,7 +1,7 @@
 ---
 title: "Statistics and Data Science Education"
 created: "2026-10-25T11:40:00-04:00"
-updated: "2026-11-30T06:37:31-05:00"
+updated: "2026-12-03T05:15:00-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -64,6 +64,8 @@ The clearest positive results concern tools built for a specific course and a sp
 Scaffolding quality matters independently of access. An experimental comparison of guided against unrestricted [[llm|LLM]] access found that explicit training in reasoning-focused scaffolding — stepwise hints, verification — produced better independent performance and better [[self-assessment|self-assessment]] calibration than uncritical reliance, which locates the educational work in the structured interaction rather than in the model. The accessibility strand makes a similar move for the artifact: a roughly 1,500-line JavaScript pipeline derives tactile design parameters from plate dimensions, offers five modular chart builders, and produces print-ready STL in under 250 milliseconds with single-pass [[assistive-technology|Braille]] and English labeling. Optionally it uses a [[multimodal|multimodal]] model to extract chart specifications from an uploaded image, with mandatory [[teacher-role|teacher]] review before printing. Generation is paired with a human check in both designs.
 
 - **Four-phase AI feedback moved critical thinking.** In an undergraduate analytics course, a structured cycle of elicitation, inquiry, reframing and consolidation produced a 5.64-point adjusted advantage over instructor comments, with formal deduction unmoved ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**The oral exam is the format a chatbot cannot sit for you.** A two-model conversational examiner grounded in the course PDFs ran in a bachelor statistics course, and eleven of nineteen students used it for formative practice in the week before the exam ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al. (2026)]]). The six who also returned for a no-stakes summative session averaged 42.57 of 46 on the course exam against 39.2 for the thirteen who did not, while their bot-assigned summative grades barely tracked exam grades at all. The two arms point opposite ways: as practice, the dialogue is worth scheduling; as a grade, it is not yet a measurement. That distinction is the discipline's own argument for keeping oral examination where the construct is reasoning under questioning.
 
 ## What the evidence does not yet establish
 

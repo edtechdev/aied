@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Language Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-01T10:20:00-05:00"
+updated: "2026-12-03T05:05:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -103,6 +103,8 @@ Zhang, Aubrey, Wu and Chiu's synthesis of 48 controlled studies (N = 5196) finds
 What makes a chatbot pedagogically valuable is judged holistically. A psychometric evaluation of 533 Thai pre-service teachers, in-service teachers and university lecturers developed a 47-item design-features pool for gamified, purpose-built L2 reading-and-writing chatbots, then winnowed it to a provisional 39 items ([[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin et al., 2026]]). An interpretable three-component structure — adaptive and classroom-integrated support, gamified motivation and progress tracking, and pedagogically rich, culturally relevant content — coexisted with very high factor correlations (0.883–0.926) and failed discriminant-validity tests. A bifactor model fit best: educators rate a broad general perception of pedagogical design quality with smaller domain-specific components, so the three domains organize design priorities but are not validated subscales. The instrument is provisional and needs independent validation before evaluative use.
 
 For written accuracy, [[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues and Contreras-Falcones (2026)]] found no detectable advantage for ChatGPT-plus-teacher feedback over teacher-only feedback across six weeks with 41 A2 writers. Both groups received teacher mediation and the intervals were wide, so the result establishes neither equivalence nor the absence of a benefit.
+
+**Support is uneven across languages, and the gap is paid in teachers' time.** Eighteen university teachers of languages other than English in China's Yangtze River Delta, split evenly between high-resource and low-resource languages, described the same pattern: where tools were mature, engagement was behavioral routine, and where tools were weak it became sustained cognitive and affective effort. [[wang-lote-teachers-generative-ai-engagement-2026|Wang, Ding and Liu (2026)]] name four forms of adaptive labor — adapting prompts, correcting the model's language, contextualizing culture, and switching tools — off-stage work that institutions neither recognized nor rewarded. Even French, Portuguese and Japanese teachers described weaker support than English enjoys, and the hierarchy ran between varieties of one language. Six conditions shaped engagement and none was necessary, with four high-engagement configurations forming an ease-of-use family and a belief-anchored family.
 
 ## Common Misconceptions
 
