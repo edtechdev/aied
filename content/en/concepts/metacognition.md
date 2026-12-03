@@ -2,7 +2,7 @@
 connected_resources: [student-guide-to-ai]
 title: Metacognition
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -112,6 +112,10 @@ Difficulty sets the ceiling on that demand. Across 109 [[help-seeking]] attempts
 [[braun-cognitive-dormancy-ai-affordances-2026|Braun (2026)]] gives the suppression account a preregistered causal test (N = 317) against worksheets. Disorganization rose by 0.84 (95% credible interval 0.47 to 1.21) and was the clearest effect in the model, while deep processing fell through a chain running from offloading to critical thinking rather than directly. The author names the state cognitive dormancy, in which monitoring and strategy selection go quiet while processing continues, and locates its cause in the affordances of the environment rather than in the learner.
 
 **Monitoring changes the route more than it blocks the path.** [[guo-overreliance-genai-feedback-2026|Guo and Dong (2026)]] split 600 undergraduates by a monitoring item and estimated each group separately: load predicted cognitive offloading at β = 0.844 for low monitors and β = 0.840 for high, effectively the same. Offloading predicted overreliance at 0.396 and 0.506, and the direct load path ran 0.560 and 0.419. Dependence among stronger monitors therefore traveled more through offloading and less directly. These are separate models, not a formal multi-group test.
+
+Monitoring is also the function that carries into dialogue with a tutor. In 112 spontaneous questions that 18 undergraduates asked a GPT-4o thermodynamics tutor, monitoring appeared in 87 questions, planning in 37 and evaluation in 7. Monitoring was the function associated with the deepest replies: it accounted for 11 of the 13 responses at the highest uptake level and was significantly associated with high-level uptake (OR = 5.78, p = .001). The seven evaluation questions produced none (OR = 0.00, p = 1.00), and planning showed no association (OR = 0.89, p = 1.00) ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]).
+
+Retrospective evaluation — the reflective move a design usually rewards — was the rarest thing students did, which the authors read as a design gap rather than a deficit in the learners. With 13 top-level responses and no comparison condition, the association is a hypothesis about mechanism rather than a confirmed effect.
 
 ## When monitoring is skipped
 

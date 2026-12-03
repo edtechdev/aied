@@ -1,7 +1,7 @@
 ---
 title: ICAP Framework
 created: "2026-08-14T04:33:38-04:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
@@ -74,6 +74,12 @@ Beyond selecting task modes, ICAP has been embedded directly into the *cognitive
 ### ICAP anchors assessment of reflective GenAI interaction
 
 ICAP's emphasis on generative, process-level engagement has been adopted by assessment frameworks that evaluate *how* students learn with generative AI. [[assessing-student-drive-framework-2025|The DRIVE framework]] explicitly aligns its core construct — deep reflective interaction with GenAI output — with the kind of generative engagement ICAP identifies as leading to deeper learning, and uses it to distinguish surface consumption from effortful, reflective reworking of AI-generated content. This positions ICAP as a theoretical anchor for designing and measuring meaningful [[generative-ai|GenAI]] learning interactions rather than merely tracking usage.
+
+### ICAP as an ordered menu of instructional options
+
+ICAP can also order the *instruction* rather than the learning activity. In a semester-long randomized trial in a first-year programming course, four approaches to teaching learning-oriented GenAI prompting were built at ascending ICAP levels: a passive two-sentence reminder, passive scenario readings with worked examples, active selection of each prompt component from three options, and constructive select-then-write with automated feedback. The 1,024 students allocated across them showed immediate gains in prompt quality that rose monotonically with the designed level, from 8 percentage points after the reminder to 39, 45, and 51. The same ordering held at an end-of-semester post-test six weeks later (6, 15, 17, and 24 points) ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Conditions 3 and 4 did not differ, so the constructive step bought durability rather than a larger immediate gain.
+
+The authors are careful with the inference, and the caution is the useful part. The conditions also differed in duration, from a median 0.89 to 36.92 minutes, and in how much of the six-component framework students saw; controlling for time-on-task left the differences essentially unchanged and time did not predict the delayed gains, but no direct manipulation check was collected. The four conditions are therefore best read as complete instructional options at realistic costs — the choice an instructor actually faces — rather than as four isolated levels of one psychological variable. That is a narrower claim than ICAP's ordering hypothesis and a more usable one.
 
 ## Implications for design and research
 

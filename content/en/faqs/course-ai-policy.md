@@ -1,7 +1,7 @@
 ---
 title: "How Do I Write a Course AI Policy and Communicate It to Students?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-20T07:49:27-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
 weight: 70
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-03"
     agent: hermes-agent
 ---
 
@@ -106,6 +110,8 @@ A statement you can adapt:
 > **AI use in this course.** I want you to leave this course able to do X yourself, so I assess X directly. You may use AI for [permitted uses] on [task list]; you may not use it for [restricted uses], because those are what I am grading. If you use AI anywhere in your work, tell me in the [single named place, such as a disclosure line on each submission] what you used it for and paste the prompts. Declaring it will never lower your grade. Failing to declare a use is the thing that carries a consequence. If you are unsure whether a use is allowed, ask me before you submit, not after.
 
 That last sentence moves the decision point to before the work, which is the only point at which the question is cheap to answer.
+
+One line in that statement is doing more work than it appears to. A two-sentence reminder that GenAI should act as a tutor rather than an answer source was enough, in a semester-long randomized trial with 1,024 first-year programming students, to raise learning-oriented prompting by 8 percentage points immediately and by 6 at the end-of-semester examination six weeks later, with no practice, feedback or booster session ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). The gain landed in the two components the sentence names — guardrails and a tutoring protocol — rather than spreading across the six the study scores. Two bounds come with it: the statement did not raise examination scores, and instruction that taught the six components explicitly gained 39 to 51 points. So add the sentence as a floor, not as the whole intervention. It costs a line and reaches every student in the room, including the ones who would never have asked what "for learning" means.
 
 ## Plan for the four conversations before they happen
 

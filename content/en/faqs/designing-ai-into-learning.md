@@ -1,7 +1,7 @@
 ---
 title: "How Should AI Be Designed Into the Learning Experience?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-20T07:39:42-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_podcasts: [friction-is-your-friend]
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-31"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-03"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ The default pattern that survives contact with a real class: **learner attempts,
 In practice that means asking for an initial prediction or solution before any assistance appears, and favoring questions, hints, examples, counterarguments and [[feedback|feedback]] over immediate completion. Preserve [[productive-failure|productive failure]] where it serves the learning. Require verification of consequential claims, build in explanation and [[learning-by-teaching|teach-back]], and fade the support as competence grows. Keep some AI-free work so learners can calibrate what they can do alone.
 
 The [[reducing-ai-misuse|Reducing AI Misuse]] synthesis recommends the same shape as a think-first, AI-second, reflect sequence with deliberate evaluation checkpoints.
+
+## Design for the question the student asks
+
+A tutor that answers is not yet a tutor that gets asked. In 112 spontaneous questions from 18 undergraduates working with an LLM tutor in thermodynamics, the questions that accompanied the deepest dialogue were monitoring moves — checks on one's own understanding mid-solution — which accounted for 11 of the 13 responses at the highest uptake level, while retrospective evaluation questions were rare (7 of 112) and never reached it ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). Two design lessons follow. The most common question concerned the problem's conditions rather than its execution (32.1%), so a task that makes students commit to assumptions gives monitoring somewhere to happen. And because 318 of 648 logged interactions contained no student question at all, with three students producing 58% of the problem-related ones, merely permitting inquiry reaches the already-engaged minority: the tutor has to invite it, at a decision point before the solution path or after an incorrect attempt.
 
 ## Name the mode you are designing for
 

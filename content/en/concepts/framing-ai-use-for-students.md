@@ -1,7 +1,7 @@
 ---
 title: Framing AI Use for Students
 created: "2026-08-19T08:05:00-04:00"
-updated: "2026-11-30T08:22:14-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -62,6 +62,10 @@ A [[mixed-methods-research|mixed-methods]] study of academic [[writing-education
 ### Use targeted messages to shape specific behaviors
 
 Small, well-designed messages can shift behavior. An **inoculation message** about ChatGPT's fallibility increased students' intentions to verify AI-provided information and their actual verification behavior.([[chatgpt-inoculation-training-verification-2026|Vu et al., 2026]]) Likewise, simply warning students about AI fallibility increased [[help-seeking|help-seeking]] in an [[intelligent-tutoring|intelligent tutoring]] system — a frame of *calibrated caution* rather than blanket distrust.([[ai-fallibility-warning-help-seeking|Nagashima et al., 2026]]) These point to a general principle: frame the tool's limits honestly, and students calibrate their behavior accordingly rather than either over-trusting or rejecting it.
+
+A two-sentence reminder is enough to change what students ask, and the change outlasts the course. In a semester-long randomized trial with 1,024 first-year programming students, reading only that GenAI should act as a tutor rather than an answer source — no practice, feedback, or booster session — raised learning-oriented prompting by 8 percentage points immediately and by 6 at the end-of-semester examination six weeks later. The gain sat in exactly the components the message names: guardrails rose 21.7 points and the tutoring protocol 22.3, while the other four components barely moved ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
+
+The study also bounds the claim. Teaching the six components explicitly gained 39 to 51 points, and none of the four conditions differed on final examination scores, so a framing message is a durable floor for how students query the tool rather than a route to achievement. What it changes is the default construal — the tool as answer source or as tutor — which is why the smallest version of the message still works.
 
 ### Secure buy-in and take-up, not just access
 
