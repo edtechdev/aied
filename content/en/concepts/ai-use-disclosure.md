@@ -1,7 +1,7 @@
 ---
 title: AI Use and Disclosure Statements
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-11-30T07:29:16-05:00"
+updated: "2026-12-03T02:40:00-05:00"
 type: concept
 foundations: [academic-integrity]
 technology: [generative-ai]
@@ -38,6 +38,8 @@ AI use declarations require or invite students to state whether and how they use
 ## Why disclosure matters for AI in education
 
 Disclosure is the mechanism that makes AI-assisted work *visible* and therefore governable — the counterpart to [[academic-integrity|academic integrity]] and the precondition for [[trust|trust]] between students and instructors. Without transparency about AI use, educators cannot distinguish legitimate support from misconduct, calibrate [[feedback|feedback]], or detect equity gaps. But the research reveals that disclosure is also an **[[affective-computing|affective]] and social process**, not just a policy one.
+
+A different axis comes from language teacher education, where the question is not whether use is declared but whether generated form was made available for examination. Tafazoli and Stockwell (2026) distinguish public generativity, in which a contribution stays visible and open to revision, from hidden generativity, in which generated form silently substitutes for consequential learner reasoning without accountable disclosure ([[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli & Stockwell, 2026]]). They separate this from privacy and permission on purpose: private drafting can be developmental, and a classroom can host hidden generativity when output is accepted without interrogation. Read this way, a declaration is evidence of accountability rather than the accountability itself.
 
 ## What the research shows
 
