@@ -123,6 +123,7 @@ collections:
         widget: select
         multiple: true
         required: false
+        hint: "How the study was done, as a study design. Design-research papers link the tradition in the Methods field and record the design here: classroom DBR cycles = design and evaluation study; the information-systems variant = action design research."
         options:
           - action design research
           - bibliometric
@@ -403,6 +404,7 @@ collections:
         widget: select
         multiple: true
         required: false
+        hint: "How the study was done, as a study design. Design-research papers link the tradition in the Methods field and record the design here: classroom DBR cycles = design and evaluation study; the information-systems variant = action design research."
         options:
           - action design research
           - bibliometric
@@ -660,6 +662,7 @@ collections:
         widget: select
         multiple: true
         required: false
+        hint: "How the study was done, as a study design. Design-research papers link the tradition in the Methods field and record the design here: classroom DBR cycles = design and evaluation study; the information-systems variant = action design research."
         options:
           - action design research
           - bibliometric

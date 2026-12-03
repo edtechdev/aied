@@ -208,6 +208,9 @@ const structuredMeta = {
     // measurement, learning analytics) were removed on 2026-09-20: those belong in
     // the concept facet fields (`methods`, `assessment`, `technology`), and having
     // both meant ~300 pages stated the same method twice in two vocabularies.
+    // So a design-research study records the tradition in `methods` and its study design
+    // here: classroom DBR cycles → `design and evaluation study`; the information-systems
+    // variant (intervention inside an organisation, per Sein et al.) → `action design research`.
     research_method: enumList(
         'action design research',
         'bibliometric',
