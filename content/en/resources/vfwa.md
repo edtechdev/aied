@@ -36,7 +36,7 @@ The paper behind it is a preprint on OSF, linked from the same page, and it is t
 
 ## Who it is for
 
-Program and module leads in higher education who still want extended writing to count but no longer trust a final essay as evidence of reasoning: law, health sciences, humanities and any discipline where the task is divergent rather than a single correct answer. Assessment designers looking for an alternative to [[ai-detection|detection]] will find the case made explicitly. It is not a fit where the learning outcome is mastery of written English, rhetorical performance or genre control, since those have to be assessed directly and securely.
+Program and module leads in [[higher-ed|higher education]] who still want extended writing to count but no longer trust a final essay as evidence of reasoning: law, health sciences, humanities and any discipline where the task is divergent rather than a single correct answer. Assessment designers looking for an alternative to [[ai-detection|detection]] will find the case made explicitly. It is not a fit where the learning outcome is mastery of written English, rhetorical performance or genre control, since those have to be assessed directly and securely.
 
 ## Notes and caveats
 

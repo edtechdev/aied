@@ -28,7 +28,7 @@ reviewed_by: [editor]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 ---
 
-**ES-LLMs Research Toolkit** is the official reproducibility repository for the [[intelligent-tutoring|intelligent tutoring]] architecture described in [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], which separates pedagogical decisions from the wording of a reply. The code is MIT-licensed and organized as a research toolkit rather than a deployable tutor: it contains the rule-based orchestrator and specialized agents, a 24-scenario pedagogical safety benchmark, a Monte Carlo simulator with four synthetic student archetypes, a multi-LLM judge with a seven-dimension rubric, and the human evaluation materials used in the paper.
+**ES-LLMs Research Toolkit** is the official reproducibility repository for the [[intelligent-tutoring|intelligent tutoring]] architecture described in [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], which separates [[pedagogy|pedagogical]] decisions from the wording of a reply. The code is MIT-licensed and organized as a research toolkit rather than a deployable tutor: it contains the rule-based orchestrator and specialized agents, a 24-scenario [[pedagogical-safety|pedagogical safety]] benchmark, a Monte Carlo [[simulation|simulator]] with four synthetic student archetypes, a multi-LLM judge with a seven-dimension rubric, and the human evaluation materials used in the paper.
 
 ## What you can do with it
 
@@ -36,7 +36,7 @@ The `benchmark` folder holds the 24-scenario safety set, including hint abuse an
 
 ## Who it is for
 
-Researchers who want to reproduce or contest the paper's comparisons, and developers building a constraint-heavy [[llm|LLM]] tutor who want a worked example of a deterministic orchestrator with a single rendering step. Instructional designers can read the rules and rubrics to see what an auditable [[agentic-ai|multi-agent]] tutoring policy looks like, but the repository is not a course-ready application.
+Researchers who want to reproduce or contest the paper's comparisons, and developers building a constraint-heavy [[llm|LLM]] tutor who want a worked example of a deterministic orchestrator with a single rendering step. Instructional designers can read the rules and [[rubrics]] to see what an auditable [[agentic-ai|multi-agent]] tutoring policy looks like, but the repository is not a course-ready application.
 
 ## Notes and caveats
 

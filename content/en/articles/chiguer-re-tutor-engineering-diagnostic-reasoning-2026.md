@@ -33,7 +33,7 @@ verified: [citation, numbers]
 
 ## Key Findings
 1. **Most participants moved from symptoms to mechanisms.** Sixteen of eighteen students fully articulated the shift from symptomatic actions to root-cause reasoning across the three renewable-energy scenarios; two showed only partial shifts.
-2. **The prompt, not the model, carried the pedagogy.** RE-Tutor constrains a standard chat interface with a fixed system prompt, and the authors report the Socratic posture held through the sessions without changes to the prompt.
+2. **The prompt, not the model, carried the [[pedagogy]].** RE-Tutor constrains a standard chat interface with a fixed system prompt, and the authors report the Socratic posture held through the sessions without changes to the prompt.
 3. **Coding was reliable at the episode level only.** Double coding of seven randomly selected transcripts gave Cohen's κ = 0.78 for episode-level ICAP categories, but the shift classifications and session-level dominant category were not separately double coded.
 4. **One student pushed back and eventually complied.** A single participant persistently requested direct numerical answers; the assistant decomposed the problem instead, and the authors treat this as an illustrative operational event rather than a frequency estimate.
 5. **There was no control condition and no retention test.** The study compared one regulated condition against nothing, so the observed reasoning shifts cannot be attributed to the regulation rather than to practice, the scenarios or the students themselves.
@@ -47,7 +47,7 @@ The tutoring target is diagnostic reasoning, the capacity to explain why a proce
 
 ## What the dialogue showed
 
-The evidence is qualitative and process-level: recorded dialogue, think-aloud accounts and an [[icap-framework|ICAP]]-informed coding scheme. The reported trajectory moves from asking the model for a fix, through evidence gathering, to a candidate mechanism the student can defend. The authors describe the shift as recurring across the three domains rather than isolated to one scenario.
+The evidence is [[qualitative-research|qualitative]] and process-level: recorded dialogue, think-aloud accounts and an [[icap-framework|ICAP]]-informed coding scheme. The reported trajectory moves from asking the model for a fix, through evidence gathering, to a candidate mechanism the student can defend. The authors describe the shift as recurring across the three domains rather than isolated to one scenario.
 
 Two details keep the claim honest. First, the unit of coding is the episode, not the student, so a single session can contain both symptomatic and mechanistic stretches. Second, the only deliberation check is the episode-level kappa; the more consequential classification of a student as "full" or "partial" rests on rules the coders applied but did not independently re-rate. Read as a description of what constrained dialogue can elicit, the result is plausible; read as an effect of the framework, it is untested.
 
@@ -55,12 +55,12 @@ Two details keep the claim honest. First, the unit of coding is the episode, not
 
 The authors are unusually explicit that the study measures in-session reasoning patterns, not durable learning. There is no unregulated comparison group, no delayed post-test and no transfer task, so the design cannot separate the prompt constraint from the novelty of talking to a model, the structure of the renewable-energy tasks, or the fact that every session had a researcher watching for factual errors.
 
-That last point is a hidden treatment. The facilitating researcher monitored responses and flagged domain errors during the session, which means the human oversight the framework recommends was itself part of the intervention. The paper treats the model as fallible throughout and cites a vendor-reported hallucination reduction for GPT-5.2 without independent verification, so the safety argument rests on the instructor in the loop rather than on the model.
+That last point is a hidden treatment. The facilitating researcher monitored responses and flagged domain errors during the session, which means the [[human-in-the-loop-ai|human oversight]] the framework recommends was itself part of the intervention. The paper treats the model as fallible throughout and cites a vendor-reported hallucination reduction for GPT-5.2 without independent verification, so the safety argument rests on the instructor in the loop rather than on the model.
 
 ## What this means for practice
 
 - **Engineering instructors.** Constrain the assistant before students meet it: name the role, forbid direct answers, and require a hypothesis before the next question.
-- **Instructional designers.** Treat the system prompt as instructional design that can be reviewed, versioned and shared, not as a chatbot setting.
+- **Instructional designers.** Treat the system prompt as [[learning-design|instructional design]] that can be reviewed, versioned and shared, not as a [[conversational-ai|chatbot]] setting.
 - **Program leaders in resource-limited settings.** A prompt-constrained chat interface can add structured formative dialogue where lab time and technician support are scarce, but it does not replace either.
 - **Instructors using any regulated assistant.** Keep a human monitoring responses for domain errors, because the framework's safety claim depends on that oversight.
 

@@ -61,7 +61,7 @@ This distinction matters for institutions tempted to measure adoption by logins 
 
 Every focal construct is a questionnaire response, and feedback uptake is reported practice rather than observed revision. The authors note that the study did not include separate measures of general self-regulated learning, feedback literacy, or learner agency, so it cannot show that cognitive responsibility explains variance beyond those related constructs.
 
-The four-wave spacing also means students could report on different courses and tasks at each wave, and task difficulty or teacher guidance could move with the measures. The final sample was 492 of 577 eligible students (85.3%), with no significant attrition differences on observed baseline variables, but the design remains observational and cannot establish that changing collaboration quality would change the chain.
+The four-wave spacing also means students could report on different courses and tasks at each wave, and task difficulty or [[teacher-role|teacher]] guidance could move with the measures. The final sample was 492 of 577 eligible students (85.3%), with no significant attrition differences on observed baseline variables, but the design remains observational and cannot establish that changing collaboration quality would change the chain.
 
 ## What this means for practice
 

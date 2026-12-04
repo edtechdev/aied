@@ -53,7 +53,7 @@ The evidence is thin by design, and the paper treats it that way. Nineteen teena
 - **[[k-12|Middle-school]] teachers.** Use the fraction-based entry point before any device-based AI unit; it requires no prior coding and works when devices are restricted.
 - **Curriculum designers.** Sequence prediction, then context length, then state diagrams, then data collection. The context-length step is where learners stumble and needs explicit contrast between first- and second-order chains.
 - **Facilitators.** Build in the check that transition numerators sum to the denominator; most observed errors were counting slips, not misunderstandings.
-- **AI literacy programs.** Have learners build a small probabilistic model before explaining large ones; the shift from search metaphors to probability language is the outcome worth designing for.
+- **AI literacy programs.** Have learners build a small probabilistic model before explaining large ones; the shift from search [[metaphors-and-analogies|metaphors]] to probability language is the outcome worth designing for.
 
 ## Limitations
 

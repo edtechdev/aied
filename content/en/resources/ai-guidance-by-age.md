@@ -29,9 +29,9 @@ Most AI guidance for education is written for one age or one role, and quietly a
 
 ## What you can do with it
 
-Pick a role (caregiver, K-12 or higher-education educator, administrator, workforce educator, student, researcher or policymaker), then a developmental domain and an age band, and the guide returns one entry. The domains run from cognitive foundations, knowledge and understanding, and reasoning and metacognition through language and literacy, numeracy, creativity, agency and motivation, emotion, social understanding and interaction, to relationships. The bands run from 0–2 to 26–40.
+Pick a role (caregiver, [[k-12]] or higher-education educator, [[administrator]], workforce educator, student, researcher or policymaker), then a developmental domain and an age band, and the guide returns one entry. The domains run from cognitive foundations, knowledge and understanding, and reasoning and [[metacognition]] through language and literacy, numeracy, [[creativity]], agency and motivation, emotion, social understanding and interaction, to relationships. The bands run from 0–2 to 26–40.
 
-Each entry has the same shape: a quick take, a numbered set of recommendations, the developmental processes and milestones that research already establishes for that age, then the two speculative sections on how AI might hinder and how AI might help, followed by further reading. A worked example at 15 to 17 for reasoning and metacognition recommends asking the teen for a first attempt and a stated confidence level before allowing AI, then having them use AI feedback on their own draft to find missing evidence or weak warrants. Entries can be downloaded as a PDF.
+Each entry has the same shape: a quick take, a numbered set of recommendations, the developmental processes and milestones that research already establishes for that age, then the two speculative sections on how AI might hinder and how AI might help, followed by further reading. A worked example at 15 to 17 for reasoning and metacognition recommends asking the teen for a first attempt and a stated confidence level before allowing AI, then having them use [[ai-feedback-quality|AI feedback]] on their own draft to find missing evidence or weak warrants. Entries can be downloaded as a PDF.
 
 ## Who it is for
 
@@ -39,7 +39,7 @@ Each entry has the same shape: a quick take, a numbered set of recommendations, 
 
 ## Notes and caveats
 
-The guidance is explicit about its own status. Its authors call the entries hypotheses built by abductive reasoning from established developmental science plus early, often small, AI research. It is not conclusive guidance, because systematic evidence on how AI shapes a developing mind may take a decade. The tool models careful deliberation rather than reporting effects.
+The guidance is explicit about its own status. Its authors call the entries hypotheses built by abductive reasoning from established [[developmental-psychology|developmental science]] plus early, often small, AI research. It is not conclusive guidance, because systematic evidence on how AI shapes a developing mind may take a decade. The tool models careful deliberation rather than reporting effects.
 
 Two further limits matter for teaching. The recommendations are design prompts, not tested interventions; nothing on the site reports an outcome. And the age-band structure imposes a coarse grid on development that varies within bands, across cultures and across contexts, which the guide itself acknowledges.
 

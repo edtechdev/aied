@@ -74,7 +74,7 @@ The cost is manual coding, and with 21 participants and one scenario the estimat
 
 - The sample is 21 final-year students in one cohort, and the analyses that require both a posttest and a transcript use 19 or 20 cases.
 - One scenario with one patient profile limits generalization; the disclosure contingency was written into the character specification, so its sensitivity to wording partly reflects implementation fidelity.
-- Perceived self-efficacy was self-reported, and accuracy compares scores with either the predefined profile or the disclosure actually elicited, two standards that can differ.
+- Perceived self-efficacy was [[self-report-measures|self-reported]], and accuracy compares scores with either the predefined profile or the disclosure actually elicited, two standards that can differ.
 - The study is a brief research report with no control group and no follow-up, so it cannot show whether the simulation improved later performance with real patients.
 
 ## Citation

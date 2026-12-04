@@ -29,7 +29,7 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **Literacy grew from use, not instruction.** Training was not a selection criterion; participants described moving from trusting AI to checking and re-prompting it after meeting errors.
+1. **Literacy grew from use, not instruction.** Training was not a selection criterion; participants described moving from trusting AI to checking and re-[[prompt-engineering|prompting]] it after meeting errors.
 2. **Verification was the most reported literacy practice.** Seventeen of 20 had rechecked an AI answer, 13 of 20 compared it with other sources, and 8 of 20 had caught a mismatch.
 3. **Confidence rested on knowing how to recover.** The 16 of 20 who felt more capable after repeated use described refining their questions, not gaining a better tool.
 4. **Failed answers kept people using AI rather than driving them off.** Thirteen of 20 received output that missed their need and treated the mismatch as a prompt problem to solve.
@@ -39,7 +39,7 @@ verified: [citation, numbers]
 
 ## Literacy without a course to learn it in
 
-Entry required three months of weekly use, not prior training. Yet the practices the authors coded were evaluative. Fifteen of 20 participants (75%) used AI for explanations, summaries, alternative solutions and material they had found difficult, and the shift described is from answer machine to fallible source: I3, a 35-year-old urban teacher, had assumed AI was "like a search engine whose answers were always correct". Prompt formulation came next — I12, a 28-year-old non-urban teacher, learned over time to phrase questions so that answers matched her need. Verification carried the most weight: 17 of 20 (85%) had rechecked AI answers, 13 of 20 (65%) routinely compared them with other sources, and 8 of 20 (40%) found information that did not correspond. Fourteen of 20 (70%) separated support from substitution; I5, a 27-year-old student, said that "if everything is done by AI, I feel that I am not really learning."
+Entry required three months of weekly use, not prior training. Yet the practices the authors coded were evaluative. Fifteen of 20 participants (75%) used AI for explanations, summaries, alternative solutions and material they had found difficult, and the shift described is from answer machine to fallible source: I3, a 35-year-old urban [[teacher-role|teacher]], had assumed AI was "like a search engine whose answers were always correct". Prompt formulation came next — I12, a 28-year-old non-urban teacher, learned over time to phrase questions so that answers matched her need. Verification carried the most weight: 17 of 20 (85%) had rechecked AI answers, 13 of 20 (65%) routinely compared them with other sources, and 8 of 20 (40%) found information that did not correspond. Fourteen of 20 (70%) separated support from substitution; I5, a 27-year-old student, said that "if everything is done by AI, I feel that I am not really learning."
 
 ## Confidence built by recovering from bad output
 
@@ -62,7 +62,7 @@ The cross-site comparison complicates a simple access story. Palangka Raya City 
 
 ## Limitations
 
-Twenty purposively selected weekly AI users in one province, over a single period: the design cannot support prevalence claims or statistical generalization, and the authors present it as exploratory. The percentage counts are proportions of 20 people, moving in five-person steps. It also cannot settle direction — literacy, confidence and self-directed learning are described as interlocking, and interviews cannot show which comes first, or whether confidence produces verification or the reverse. All data are self-report or researcher observation, in a technology that is changing quickly. One further caveat belongs to the source rather than the design: the results section calls its material "simulated findings" in a sentence that reads like a leftover from an earlier draft, and the paper does not explain it. Treat the proportions as the authors' coded counts, and the study as a qualitative account that has not been independently checked.
+Twenty purposively selected weekly AI users in one province, over a single period: the design cannot support prevalence claims or statistical generalization, and the authors present it as exploratory. The percentage counts are proportions of 20 people, moving in five-person steps. It also cannot settle direction — literacy, confidence and self-directed learning are described as interlocking, and interviews cannot show which comes first, or whether confidence produces verification or the reverse. All data are [[self-report-measures|self-report]] or researcher observation, in a technology that is changing quickly. One further caveat belongs to the source rather than the design: the results section calls its material "simulated findings" in a sentence that reads like a leftover from an earlier draft, and the paper does not explain it. Treat the proportions as the authors' coded counts, and the study as a qualitative account that has not been independently checked.
 
 ## Citation
 

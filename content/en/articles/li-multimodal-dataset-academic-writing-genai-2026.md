@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Li and colleagues release a [[multimodal|multimodal]] dataset from 117 [[higher-ed|university]] students who completed a common reading-and-writing task and then revised their essays with GPT-4, a human teacher, writing analytics or no additional support. The release joins three kinds of evidence that are usually studied apart: 3,820,220 platform trace events, 351 student-AI question-answer pairs and 989 student-teacher messages, alongside initial and revised essays, questionnaires, [[rubrics|rubric]] scores from self, GPT and human raters, and three interview waves. The framing is [[self-regulated-learning|self-regulated learning]]: seeking and using support is a regulation decision, and [[generative-ai|generative AI]] changes what a learner can delegate. The dataset is designed to let researchers connect process traces to dialogue to writing outcomes, which essay scores alone cannot do.
+> **Synthesis:** Li and colleagues release a [[multimodal|multimodal]] dataset from 117 [[higher-ed|university]] students who completed a common reading-and-writing task and then revised their essays with GPT-4, a human [[teacher-role|teacher]], writing analytics or no additional support. The release joins three kinds of evidence that are usually studied apart: 3,820,220 platform trace events, 351 student-AI question-answer pairs and 989 student-teacher messages, alongside initial and revised essays, [[self-report-measures|questionnaires]], [[rubrics|rubric]] scores from self, GPT and human raters, and three interview waves. The framing is [[self-regulated-learning|self-regulated learning]]: seeking and using support is a regulation decision, and [[generative-ai|generative AI]] changes what a learner can delegate. The dataset is designed to let researchers connect process traces to dialogue to writing outcomes, which essay scores alone cannot do.
 
 ## Key Findings
 1. **Three support conditions plus a control.** Students revised with GPT-4, a human teacher, rule-based writing analytics or no added support, allowing comparisons across AI, human and analytic help.
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 
 The design is a common task with randomized support. Every student read and wrote on the same prompt, then revised with one of the four supports. The environment logged platform events throughout, captured the dialogues students held with the AI or teacher, and collected essays before and after revision. Questionnaires covered background, motivation, knowledge, feedback-source judgment and post-task affect and value.
 
-The scoring arrangement is unusually complete. Each essay has a self-assigned rubric score, a GPT-assigned score and a human-assigned score, which lets a researcher study not only writing quality but the calibration of [[self-assessment|self-assessment]] and the reliability of automated scoring against a human anchor. The interview waves add a qualitative layer that the traces alone cannot supply.
+The scoring arrangement is unusually complete. Each essay has a self-assigned rubric score, a GPT-assigned score and a human-assigned score, which lets a researcher study not only [[writing-education|writing quality]] but the calibration of [[self-assessment|self-assessment]] and the reliability of [[automated-assessment|automated scoring]] against a human anchor. The interview waves add a [[qualitative-research|qualitative]] layer that the traces alone cannot supply.
 
 ## Why the framing is regulation, not tool use
 

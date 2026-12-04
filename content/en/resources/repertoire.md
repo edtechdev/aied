@@ -25,21 +25,21 @@ ai_assist:
 connected_concepts: [learning-design, guardrails, ai-use-disclosure]
 ---
 
-A builder for AI-integrated assignments, built by Joseph Slade at Oregon State University and operated by AI Education Labs, Inc. The premise is that the alternative to a free-for-all chatbot is not prohibition but structure: the instructor defines the steps a student moves through, decides what role the model plays at each step, and sets how far a student may lean on it. The assignment is then published as a join link rather than distributed as a prompt document.
+A builder for AI-integrated assignments, built by Joseph Slade at Oregon State University and operated by AI Education Labs, Inc. The premise is that the alternative to a free-for-all [[conversational-ai|chatbot]] is not prohibition but structure: the instructor defines the steps a student moves through, decides what role the model plays at each step, and sets how far a student may lean on it. The assignment is then published as a join link rather than distributed as a prompt document.
 
 ## What you can do with it
 
-- **Set the model's role per assignment.** The builder offers tutor, Socratic questioner, feedback provider and research assistant presets, plus a custom prompt, so the assistant behaves the way the task requires.
+- **Set the model's role per assignment.** The builder offers tutor, [[socratic-method|Socratic]] questioner, feedback provider and research assistant presets, plus a custom prompt, so the assistant behaves the way the task requires.
 - **Put gates between steps.** A step can require a student to explain their reasoning before advancing, and AI help can be capped per step — the interface shows a remaining count rather than open-ended access.
 - **Choose the working surface.** Students write on a document page with comments in the margin, with chat and notebook layouts available where they fit the task better than a page.
 - **Publish and watch reasoning, not just output.** A join link enrolls students, progress saves as they go, and the instructor can read each student's transcript and export it as CSV or Markdown.
 - **Draft with AI, then refine.** Setup can start from a few questions, an uploaded existing assignment or a previous one, with an instructor-side assistant filling in a first draft.
 
-The published examples suggest the intended range: a physics evidence-and-testimony task, a biology exercise diagnosing the reasoning error in an AI intern's explanation, and a psychology task checking whether a news story describes a study's design.
+The published examples suggest the intended range: a physics evidence-and-testimony task, a [[biology-education|biology]] exercise diagnosing the reasoning error in an AI intern's explanation, and a psychology task checking whether a news story describes a study's design.
 
 ## Who it is for
 
-Instructors in higher education who want [[learning-design|learning design]] to carry the AI policy — that is, who would rather constrain how a model can be used inside a task than police whether it was used. The gates and role settings are a design-time expression of [[guardrails|guardrails]], and the app is aimed at coursework rather than at institutional chat deployment.
+Instructors in [[higher-ed|higher education]] who want [[learning-design|learning design]] to carry the [[educational-policy-ai|AI policy]] — that is, who would rather constrain how a model can be used inside a task than police whether it was used. The gates and role settings are a design-time expression of [[guardrails|guardrails]], and the app is aimed at coursework rather than at institutional chat deployment.
 
 ## Notes and caveats
 

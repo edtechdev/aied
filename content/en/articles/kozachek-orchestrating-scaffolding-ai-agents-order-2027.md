@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Kozachek and colleagues randomized 192 [[higher-ed|higher education]] students and recent graduates into a single concept-mapping session on a fictional market-entry standard. One group worked with a generic AI agent answering questions directly; two others worked with a four-agent [[scaffolding|scaffolding]] system delivering the same conceptual, procedural, strategic, and metacognitive support, differing only in whether the [[metacognition|metacognitive]] scaffold opened or closed the sequence. Only the metacognitive-first order raised test scores above baseline, and metacognitive-last did no better than the plain chatbot. With intensity, turn limits, and adaptivity constant across both orchestrated arms, the authors locate the difference in when support arrived, not how much.
+> **Synthesis:** Kozachek and colleagues randomized 192 [[higher-ed|higher education]] students and recent graduates into a single concept-mapping session on a fictional market-entry standard. One group worked with a generic [[agentic-ai|AI agent]] answering questions directly; two others worked with a four-agent [[scaffolding|scaffolding]] system delivering the same conceptual, procedural, strategic, and metacognitive support, differing only in whether the [[metacognition|metacognitive]] scaffold opened or closed the sequence. Only the metacognitive-first order raised test scores above baseline, and metacognitive-last did no better than the plain [[conversational-ai|chatbot]]. With intensity, turn limits, and adaptivity constant across both orchestrated arms, the authors locate the difference in when support arrived, not how much.
 
 ## Key Findings
 
@@ -44,9 +44,9 @@ verified: [citation, numbers]
 
 The experiment enrolled 192 adults aged 18 to 29 (mean 24.9), recruited through Prolific and randomized by hash to three arms of 64. Six three-option items, given before and after the mapping rounds, produced the outcome: post-minus-pre gain. Pre-test scores ran high, with 23 to 30 participants per arm at the maximum beforehand.
 
-The task was concept mapping in a scenario built for the study: a German software startup entering a foreign market under "Adaptive Market Gatekeeping," a fictional construct no outside source could supply. Participants built maps with labeled nodes, edges, and at least six connections, over a baseline round with no agent and four rounds of up to five exchanges. A lead agent fixed which mechanism ran in which round; four sub-agents held conceptual, procedural, strategic, and metacognitive roles, writing each reply from the current map and from an expert-map comparison. The control was a retrieval-augmented agent answering questions from the same materials. Intensity stayed high in both orchestrated arms.
+The task was concept mapping in a scenario built for the study: a German software startup entering a foreign market under "Adaptive Market Gatekeeping," a fictional construct no outside source could supply. Participants built maps with labeled nodes, edges, and at least six connections, over a baseline round with no agent and four rounds of up to five exchanges. A lead agent fixed which mechanism ran in which round; four sub-agents held conceptual, procedural, strategic, and metacognitive roles, writing each reply from the current map and from an expert-map comparison. The control was a [[rag|retrieval-augmented]] agent answering questions from the same materials. Intensity stayed high in both orchestrated arms.
 
-Analysis of variance on gain gave F(2, 189) = 4.113, p = .018, ηp² = .042. Tukey comparisons put metacognitive-first 0.58 points above the generic agent (p = .031, d = 0.44) and 0.55 above metacognitive-last (p = .044, d = 0.41); metacognitive-last and generic did not differ (p = .990, d = 0.03). Metacognitive-first also began from the lowest pre-test mean, leaving regression toward the mean as a rival account of the raw gain; an item-level mixed-effects logistic model adjusting for pre-knowledge and item difficulty returned OR = 1.62 against the generic agent (p = .007), OR = 1.88 against metacognitive-last (p < .001), and OR = 0.87 for metacognitive-last against generic (p = .38). Paired tests showed pre-to-post improvement only under metacognitive-first, t(63) = 3.303, p = .002.
+Analysis of variance on gain gave F(2, 189) = 4.113, p = .018, ηp² = .042. Tukey comparisons put metacognitive-first 0.58 points above the generic agent (p = .031, d = 0.44) and 0.55 above metacognitive-last (p = .044, d = 0.41); metacognitive-last and generic did not differ (p = .990, d = 0.03). Metacognitive-first also began from the lowest pre-test mean, leaving regression toward the mean as a rival account of the raw gain; an item-level mixed-effects logistic model adjusting for pre-knowledge and [[item-response-theory|item difficulty]] returned OR = 1.62 against the generic agent (p = .007), OR = 1.88 against metacognitive-last (p < .001), and OR = 0.87 for metacognitive-last against generic (p = .38). Paired tests showed pre-to-post improvement only under metacognitive-first, t(63) = 3.303, p = .002.
 
 ## Why sequencing rather than intensity is the variable that moved
 
@@ -68,7 +68,7 @@ Novices point the same way, out-gaining advanced learners across the sample (Hed
 
 ## What four role-conditioned prompts can and cannot stand in for
 
-The agents are language models conditioned on a role, with fixed scope, under a policy that decides order and intensity for them. They do not plan their own sequences or set goals, and the authors say so. That thinness is what makes the design work: had the agents negotiated, order would have been their outcome rather than a variable. Fixing the policy turns a system property into an instructional one, which connects the result to [[intelligent-tutoring|intelligent tutoring]] — it is evidence about an authored tutoring policy, not autonomous pedagogy.
+The agents are [[llm|language models]] conditioned on a role, with fixed scope, under a policy that decides order and intensity for them. They do not plan their own sequences or set goals, and the authors say so. That thinness is what makes the design work: had the agents negotiated, order would have been their outcome rather than a variable. Fixing the policy turns a system property into an instructional one, which connects the result to [[intelligent-tutoring|intelligent tutoring]] — it is evidence about an authored tutoring policy, not autonomous [[pedagogy]].
 
 Nor can it say anything about systems choosing their own order, or about whether the four-way split is the right one rather than a convenient one. The comparison agent is stronger than a bare chatbot, retrieval-grounded and aware of the current map, so the contrast is conservative.
 
@@ -78,7 +78,7 @@ Nor can it say anything about systems choosing their own order, or about whether
 - **Designers of AI tutors.** Make delivery order a configurable policy that gets tested, not an emergent property of whichever agent activates first.
 - **Platform teams.** Log which mechanism spoke at each turn, so an ordering effect can be found in deployment, not only in trials.
 - **Researchers.** Counterbalance orderings instead of running the two extremes, and add a delayed post-test; both the mechanism and the durability of the gain remain open.
-- **Teacher educators.** Teach sequencing as part of AI literacy for teaching: the consequential decision here was not which support to offer but when to offer it.
+- **[[teacher-role|Teacher]] educators.** Teach sequencing as part of [[ai-literacy|AI literacy]] for teaching: the consequential decision here was not which support to offer but when to offer it.
 
 ## Limitations
 

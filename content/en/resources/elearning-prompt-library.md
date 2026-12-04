@@ -30,9 +30,9 @@ ai_assist:
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
 ---
 
-**eLearning Prompt Library** is a GitHub repository by Sunil Iyer that collects [[prompt-engineering|AI prompts]] written for instructional designers, eLearning developers and L&D project managers. Twenty-two prompt files sit in seven category folders — instructional design, content development, Articulate Storyline and Rise, assessment, project management, QA and review, and AI media. Each file is a copy-and-paste block with bracketed placeholders, and each names the learning theory it applies; a companion reference document lists sixty theories in six families. The author's framing is that generic prompts produce content which looks instructional without being grounded in how people learn, and that tagging every prompt with a named theory is what makes the set usable.
+**eLearning Prompt Library** is a GitHub repository by Sunil Iyer that collects [[prompt-engineering|AI prompts]] written for instructional designers, eLearning developers and L&D project managers. Twenty-two prompt files sit in seven category folders — [[learning-design|instructional design]], content development, Articulate Storyline and Rise, assessment, project management, QA and review, and AI media. Each file is a copy-and-paste block with bracketed placeholders, and each names the [[learning-theories|learning theory]] it applies; a companion reference document lists sixty theories in six families. The author's framing is that generic prompts produce content which looks instructional without being grounded in how people learn, and that tagging every prompt with a named theory is what makes the set usable.
 
-**ActionMap Prompt Studio** is the same author's browser-only companion, at [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). It takes a performance goal and a source procedure, selects a primary and secondary theory from the same sixty-theory set, and assembles a master prompt whose output is restricted to JSON. The prompt is copied into Gemini, Claude or ChatGPT by hand; the reply is pasted back; and a fixed course shell renders it into a single self-contained `.html` file. Nothing runs on a server, and no API key is involved.
+**ActionMap Prompt Studio** is the same author's browser-only companion, at [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). It takes a performance goal and a source procedure, selects a primary and secondary theory from the same sixty-theory set, and assembles a master prompt whose output is restricted to JSON. The prompt is copied into Gemini, Claude or [[generative-ai|ChatGPT]] by hand; the reply is pasted back; and a fixed course shell renders it into a single self-contained `.html` file. Nothing runs on a server, and no API key is involved.
 
 ## What you can do with it
 
@@ -48,7 +48,7 @@ Output is a single HTML file, which the README says suits web hosting, a Rise 36
 
 ## Who it is for
 
-Instructional designers and educational technology developers who want a theory-tagged starting point rather than an empty prompt box, and L&D teams building Articulate Rise or Storyline courses. It suits someone who already knows which theory fits a project and wants the prompt scaffold. It is a professional-production set aimed at adult and workplace learning, not a classroom tool for students.
+Instructional designers and educational technology developers who want a theory-tagged starting point rather than an empty prompt box, and L&D teams building Articulate Rise or Storyline courses. It suits someone who already knows which theory fits a project and wants the prompt scaffold. It is a professional-production set aimed at adult and [[professional-training|workplace learning]], not a classroom tool for students.
 
 The studio fits the same person at a later stage, when the deliverable is a scenario rather than a document. It asks for a source procedure, so it is a workplace or compliance tool before it is a teaching one.
 

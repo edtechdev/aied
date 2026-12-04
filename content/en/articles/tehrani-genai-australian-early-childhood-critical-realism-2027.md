@@ -29,11 +29,11 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Seventy-five Australian early childhood educators answered an anonymous online survey about how they use [[generative-ai|generative AI]] at work. Forty-nine used it at work and twenty-six did not; the users described between one and four purposes, across administration, planning and assessment, family communication, and professional development, and those counts sort them into four patterns. Read through a critical realist lens, breadth brings benefit and cost together: educators gain scaffolding and time, and accumulate worries about [[privacy|child privacy]], voice, deskilling, and [[governance|data governance]] as they widen use. None reported using these tools while working directly with children.
+> **Synthesis:** Seventy-five Australian early childhood educators answered an anonymous online survey about how they use [[generative-ai|generative AI]] at work. Forty-nine used it at work and twenty-six did not; the users described between one and four purposes, across administration, planning and assessment, family communication, and [[educational-development|professional development]], and those counts sort them into four patterns. Read through a critical realist lens, breadth brings benefit and cost together: educators gain [[scaffolding]] and time, and accumulate worries about [[privacy|child privacy]], voice, deskilling, and [[governance|data governance]] as they widen use. None reported using these tools while working directly with children.
 
 ## Key Findings
 
-1. **The use is desk work, and it stops at the door of the playroom.** Every purpose named — administration, planning and assessment, family communication, professional development — sits in non-contact time; not one of the forty-one described using a chatbot while supervising or teaching children.
+1. **The use is desk work, and it stops at the door of the playroom.** Every purpose named — administration, planning and assessment, family communication, professional development — sits in non-contact time; not one of the forty-one described using a [[conversational-ai|chatbot]] while supervising or teaching children.
 2. **Wider use produced more constraints, not fewer.** One purpose brought three common constraints, two brought five, three brought five, four brought seven: breadth of adoption tracked breadth of exposure to risk.
 3. **The benefits cluster where documentation and planning hurt most.** Analytical scaffolding for records, faster resource compilation, cleaner communication, and time returned to children recur across the patterns.
 4. **Every benefit arrived with its mirror cost.** Scaffolding brought fear of eroded cognitive agency, clearer communication brought inauthentic tone, and time saved came with proofreading that sometimes ate the saving.
@@ -58,13 +58,13 @@ What separates the patterns is the object the tool meets. At one purpose it is a
 
 ## Why constraints accumulate with breadth of use
 
-The narrowest users already named the deepest worry. Pattern 1 carried [[privacy|child data privacy]] and safety risks, inauthentic language and tone, and professional and work alienation — from educators whose only use was drafting a document. The alienation was specific: fear of replacement in documentation, and fear of skill atrophy in colleagues who could no longer explain their planning.
+The narrowest users already named the deepest worry. Pattern 1 carried [[privacy|child data privacy]] and safety risks, inauthentic language and tone, and professional and work alienation — from educators whose only use was drafting a document. The alienation was specific: fear of replacement in documentation, and fear of [[deskilling|skill atrophy]] in colleagues who could no longer explain their planning.
 
-Pattern 2 carried five, with environmental, social, and data governance concerns standing out: hallucinated references, misinformation, and what one educator called "the lack of guardrails". Pattern 3 carried five, alienation primary, alongside privacy, inauthentic tone, lack of contextual specificity, and inefficiency. Pattern 4 carried seven, most often eroded cognitive agency and governance.
+Pattern 2 carried five, with environmental, social, and data governance concerns standing out: hallucinated references, misinformation, and what one educator called "the lack of [[guardrails]]". Pattern 3 carried five, alienation primary, alongside privacy, inauthentic tone, lack of contextual specificity, and inefficiency. Pattern 4 carried seven, most often eroded cognitive agency and governance.
 
 The pattern is domain-matched, not general. Planning exposes agency: who did the analysis. Communication exposes voice: whose tone reaches the family. Administration exposes accuracy: what circulates under the service's name. Professional development exposes dependence: whether the educator can still read the literature. A broad user meets every surface, so the count tracks surfaces touched.
 
-That defuses the efficiency paradox: efficiency was the most cited benefit, named by 24 educators, yet four named inefficiency, because the saving is gross rather than net. Prompting, checking, and repairing American spelling consume part of what comes back.
+That defuses the efficiency paradox: efficiency was the most cited benefit, named by 24 educators, yet four named inefficiency, because the saving is gross rather than net. [[prompt-engineering|Prompting]], checking, and repairing American spelling consume part of what comes back.
 
 ## What critical realism adds to a usage survey
 
@@ -80,7 +80,7 @@ The framework buys an explanatory claim without a prevalence claim. "Plausible e
 - **Service leaders.** Settle the three questions now left to individual discretion: which child data may never be entered, when families must be told the tool was used, and how quality is checked when two educators on one team work differently.
 - **Policy makers.** A national framework exists for schools and not for services caring for children under five. [[educational-policy-ai|Guidance]] should name the tasks where drafting help is acceptable and those where educator judgment is the product, and treat [[governance|data governance]] for children's records as the minimum.
 - **Professional-development providers.** Teach the failure modes rather than the features: fabricated references, imported tone, lost local context, and the proofreading that erases the saving. Beginning educators need supervised practice from observation to analysis.
-- **Researchers.** State the denominator behind every share, because 75, 49, and 41 answer different questions. Pair self-report with logs or document analysis, and sample infant and toddler rooms, private providers, and beginning educators.
+- **Researchers.** State the denominator behind every share, because 75, 49, and 41 answer different questions. Pair [[self-report-measures|self-report]] with logs or document analysis, and sample infant and toddler rooms, private providers, and beginning educators.
 
 ## Limitations
 
@@ -88,7 +88,7 @@ The framework buys an explanatory claim without a prevalence claim. "Plausible e
 - One country, unevenly covered: 58% worked in Victoria, two jurisdictions are absent, 70% were in not-for-profit services, and 88% worked with children aged three to five.
 - Exploratory and abductive throughout. The patterns follow a counting rule applied to 41 people, single-person cells carry the same weight as ten-person ones, and no clustering test showed the groups are distinct.
 - Self-report only: no observation, no document analysis, no usage logs. The study reports what educators say they do, which is not the same claim as what they do.
-- One stakeholder group. No directors, pedagogical leaders, families, or children took part, so concerns about workload equity and [[teacher-role|professional identity]] remain forecasts rather than measured effects.
+- One stakeholder group. No directors, [[pedagogy|pedagogical]] leaders, families, or children took part, so concerns about workload [[equity-in-ai-education|equity]] and [[teacher-role|professional identity]] remain forecasts rather than measured effects.
 
 ## Citation
 

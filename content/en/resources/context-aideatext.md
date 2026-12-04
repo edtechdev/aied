@@ -31,11 +31,11 @@ conText is the cleanest small demonstration of a direction [[intelligent-tutorin
 
 The loop is deliberately short. Material goes in (up to 10 MB, eight PDF pages or 15,000 characters of text), the tutor reads it back, and the conversation is by voice, and the site says the tutor does not grade and does not write for the student. The graph is the artifact that makes the session worth something afterwards: it shows which ideas the student actually put into relation and which stayed loose, which is a far more specific thing to review than a chat transcript. The session can be exported as a graph XML file and re-uploaded on another day to continue, and the delete button erases it immediately; otherwise the server drops it after one hour.
 
-That combination, a tutor that withholds the answer and a visual record of the reasoning, is within what [[scaffolding|scaffolding]] and [[metacognition|metacognitive]] reflection try to achieve, and it gives a teacher something concrete to ask about rather than a finished essay or a correct number. The site's own framing is that a correct result no longer proves understanding once generative AI can produce it, so the process has to be visible.
+That combination, a tutor that withholds the answer and a visual record of the reasoning, is within what [[scaffolding|scaffolding]] and [[metacognition|metacognitive]] reflection try to achieve, and it gives a [[teacher-role|teacher]] something concrete to ask about rather than a finished essay or a correct number. The site's own framing is that a correct result no longer proves understanding once [[generative-ai|generative AI]] can produce it, so the process has to be visible.
 
 ## Who it is for
 
-Students working through a reading or a problem set who want to be questioned rather than answered for, teachers who want a low-stakes check on whether a student can connect ideas, and faculty developers looking for a concrete example of process evidence. Teachers have a curriculum-aligned guide in English, Spanish, Portuguese and French; the tool itself runs in English and Spanish, and the walkthrough video is in Spanish.
+Students working through a reading or a problem set who want to be questioned rather than answered for, teachers who want a low-stakes check on whether a student can connect ideas, and faculty developers looking for a concrete example of process evidence. Teachers have a [[curriculum-design|curriculum]]-aligned guide in English, Spanish, Portuguese and French; the tool itself runs in English and Spanish, and the walkthrough video is in Spanish.
 
 ## Notes and caveats
 

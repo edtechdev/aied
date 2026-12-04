@@ -35,7 +35,7 @@ verified: [citation, numbers]
 1. **Three zones order literacy demand by autonomy, not by tool generation.** Zone 1 covers evaluation of generated content; Zone 2 covers directing, monitoring and remaining accountable for [[agentic-ai|agentic systems]]; Zone 3 is a prospective governance horizon.
 2. **Two dimensions cross the zones.** Cognitive Depth runs from conceptual understanding to systems-level reasoning; Socio-ethical Scope runs from individual responsibility to institutional and civic governance.
 3. **The zones are analytic, not developmental stages.** Users and institutions may operate in several zones at once, and the ordering is not a universal sequence of individual development.
-4. **Current frameworks cover Zone 1 well.** Strong coverage of generative-AI literacy was found across the reviewed frameworks, with only selected agentic and governance elements.
+4. **Current frameworks cover Zone 1 well.** Strong coverage of [[generative-ai]] literacy was found across the reviewed frameworks, with only selected agentic and governance elements.
 5. **Co-expansion is conditional.** The framework claims cognitive depth and socio-ethical scope rise together only where autonomy, institutional embeddedness and consequential delegation increase together.
 6. **Divergence is an explicit possibility.** The paper states that offloading can lower individual cognitive engagement while socio-ethical consequences widen — a proposition it expects empirical tests to challenge.
 7. **Four propositions are offered for testing.** Autonomy–oversight, conditional co-expansion, divergence, and concurrent-demand, each with a stated disconfirming pattern.

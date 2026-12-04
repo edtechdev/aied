@@ -27,7 +27,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Mulyana and Purwita (2026) asked why students on the same [[generative-ai|generative AI]] platform report different satisfaction, testing a five-construct post-adoption model on 310 undergraduates in Surabaya with partial least squares structural equation modeling. Perceived information quality was the strongest correlate of satisfaction while effective use was not significantly related to it, and the cross-sectional design cannot show that [[ai-literacy|literacy]] caused satisfaction.
+> **Synthesis:** Mulyana and Purwita (2026) asked why students on the same [[generative-ai|generative AI]] platform report different satisfaction, testing a five-construct post-[[technology-acceptance-model|adoption model]] on 310 undergraduates in Surabaya with partial least squares structural equation modeling. Perceived information quality was the strongest correlate of satisfaction while effective use was not significantly related to it, and the cross-sectional design cannot show that [[ai-literacy|literacy]] caused satisfaction.
 
 ## Key Findings
 
@@ -62,7 +62,7 @@ The authors read the failed path substantively: prompt refinement and source com
 
 ## Limitations
 
-The design is cross-sectional and every measure is self-reported, so the paths are associations at one point in time. Nothing here shows that AI literacy caused satisfaction, or that information quality caused it; satisfied students rating output more generously fits the data equally well. The sample is purposive and drawn only from Surabaya universities, 66.8% from one institution, so external validity is limited. No minimum frequency or duration of GenAI use was required: 26 respondents (8.4%) had used GenAI once or twice in the previous 12 months and 21 (6.8%) for less than three months, so some responses may record first impressions.
+The design is cross-sectional and every measure is [[self-report-measures|self-reported]], so the paths are associations at one point in time. Nothing here shows that AI literacy caused satisfaction, or that information quality caused it; satisfied students rating output more generously fits the data equally well. The sample is purposive and drawn only from Surabaya universities, 66.8% from one institution, so external validity is limited. No minimum frequency or duration of GenAI use was required: 26 respondents (8.4%) had used GenAI once or twice in the previous 12 months and 21 (6.8%) for less than three months, so some responses may record first impressions.
 
 The pilot on 39 respondents produced Cronbach's alpha of 0.621 for AI literacy and 0.644 for self-efficacy, below 0.70, with AL2 (r=0.309) and AL4 (r=0.185) under the r-table value of 0.316 and an HTMT of 0.970 for the self-efficacy to satisfaction pair; the authors kept all 22 items, and the main sample met the criteria. AI literacy is also modeled as one construct, so the dimension-specific pattern Bećirović et al. (2025) reported cannot be detected. Satisfaction is measured, not observed: no interaction logs, performance-based literacy test or independent rating of output quality was collected.
 

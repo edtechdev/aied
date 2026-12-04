@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Comparing eight academic years of grades in one introductory statistics course at a Croatian business school, Marija Ivanković reports that written midterm scores fell relative to oral exam scores after ChatGPT's release in November 2022, with a difference-in-differences estimate of −0.211 points on a 0–1 scale. Because the [[oral-assessment|oral exam]] requires unaided, real-time reasoning and the written midterms do not, the divergence is read as [[cognitive-offloading|cognitive offloading]]: preparation with [[generative-ai|generative AI]] left less understanding than written scores had implied. Ivanković states plainly that student-level AI use was never observed, so the mechanism remains plausible rather than demonstrated. The result bears on [[statistics-and-data-science-education|statistics education]], where written problem sets remain the default evidence of competence.
+> **Synthesis:** Comparing eight academic years of grades in one introductory statistics course at a Croatian [[business-education|business school]], Marija Ivanković reports that written midterm scores fell relative to oral exam scores after ChatGPT's release in November 2022, with a difference-in-differences estimate of −0.211 points on a 0–1 scale. Because the [[oral-assessment|oral exam]] requires unaided, real-time reasoning and the written midterms do not, the divergence is read as [[cognitive-offloading|cognitive offloading]]: preparation with [[generative-ai|generative AI]] left less understanding than written scores had implied. Ivanković states plainly that student-level AI use was never observed, so the mechanism remains plausible rather than demonstrated. The result bears on [[statistics-and-data-science-education|statistics education]], where written problem sets remain the default evidence of competence.
 
 ## Key Findings
 1. **The formats moved in opposite directions.** Mean written scores fell from 0.684 to 0.462 on the first midterm (MT1) and from 0.569 to 0.379 on the second (MT2), while the oral exam rose from 0.600 to 0.704. Every test on the written drops was significant at conventional levels, and the oral rise held under all three tests the author reports.
@@ -78,9 +78,9 @@ Finally, with 340 students spread over eight years and one year missing, student
 ## What this means for practice
 
 - **Instructors in quantitative courses.** Add a short oral defense to written midterms — one problem explained aloud — because written scores alone appear to have stopped certifying unaided competence.
-- **Assessment designers.** Freeze the exam blueprint and record rubrics year to year; prior documentation is the only defense against exam drift.
+- **Assessment designers.** Freeze the exam blueprint and record [[rubrics]] year to year; prior documentation is the only defense against exam drift.
 - **Program directors.** Disaggregate by format before concluding learning held up; a flat mean can hide a falling written component.
-- **Institutional researchers.** Collect student-level AI-use data at assessment, even as a brief self-report, so the mechanism can be tested rather than inferred.
+- **Institutional researchers.** Collect student-level AI-use data at assessment, even as a brief [[self-report-measures|self-report]], so the mechanism can be tested rather than inferred.
 
 ## Limitations
 

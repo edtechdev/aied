@@ -36,8 +36,8 @@ verified: [citation, numbers]
 4. **The dominant emotion is relief, and it is about starting.** AI functions as an emotional buffer against the paralysis of a blank page: "It's like when someone tells you, 'Start here'. It puts my mind at ease."
 5. **Ethical unease is real but does not stop use.** Students described an "ethical traffic light" that never turns green — not knowing where the line is — while continuing to use the tools and accepting that their inputs persist.
 6. **The university appears as an institution catching up.** Metaphors of outdated architecture and blurred boundaries describe guidance that arrives as warnings rather than criteria.
-7. **Some AI use is a workaround for thin academic support.** Students used it as a compass, an interpreter, and an academic adviser when a lecturer was unavailable, unclear, or intimidating — including to decode a scholarship call for applications.
-8. **Clear expectations changed what students had to hide.** The two practices described with relief were a stated per-assignment AI policy with a use declaration, and an oral defense of a written submission.
+7. **Some AI use is a workaround for thin [[student-support-and-success|academic support]].** Students used it as a compass, an interpreter, and an academic adviser when a lecturer was unavailable, unclear, or intimidating — including to decode a scholarship call for applications.
+8. **Clear expectations changed what students had to hide.** The two practices described with relief were a stated per-assignment [[educational-policy-ai|AI policy]] with a use declaration, and an oral defense of a written submission.
 
 ## What an image set reaches that a survey cannot
 
@@ -59,7 +59,7 @@ Two fears sat beneath the relief. One was dependence, rendered as crutches, stri
 
 ## What an instructor should take from this
 
-The clearest institutional signal in the corpus is about ambiguity, not about the tool. Students described policy as threat rather than criteria: "There are no clear criteria, just threats. So everyone just gets on with it as best they can." The practice described with unmistakable relief was a lecturer who said at the start of a module that AI was permitted, provided students explained how they used it and which decisions were theirs; another was an oral assessment after a written submission, judged on whether the student knew what they had handed in. Both convert a hidden judgment into a stated one, which is [[ai-literacy|critical literacy]] work as much as policy work.
+The clearest institutional signal in the corpus is about ambiguity, not about the tool. Students described policy as threat rather than criteria: "There are no clear criteria, just threats. So everyone just gets on with it as best they can." The practice described with unmistakable relief was a lecturer who said at the start of a module that AI was permitted, provided students explained how they used it and which decisions were theirs; another was an [[oral-assessment|oral assessment]] after a written submission, judged on whether the student knew what they had handed in. Both convert a hidden judgment into a stated one, which is [[ai-literacy|critical literacy]] work as much as policy work.
 
 The second signal is that AI use often marks a gap in support. The compass, interpreter, and academic adviser configurations describe students using the tool where a lecturer, tutor, or adviser was unavailable, unclear, or intimidating: asking about a scholarship deadline, learning software normally taught on paid courses, drafting an email to a professor. Read that way, heavy use diagnoses the support map as much as integrity risk. Treat every AI-shaped artifact as a cheating problem and you will miss the request for help inside it, from the students least likely to ask directly.
 
@@ -67,7 +67,7 @@ The second signal is that AI use often marks a gap in support. The compass, inte
 
 - **Instructors.** State permitted use per assignment in writing, and require a short declaration of which decisions were the student's own; the module where a lecturer did this was the one students described as removing the need to hide.
 - **Instructors.** Assess the trace rather than only the text. An oral defense of a written submission, or a task that requires footage, editing, or a documented process, restores a visible link between work and author.
-- **Instructors.** Make yourself easier to ask than the chatbot. Students reported saving questions for AI when they were embarrassed to ask or felt "the moment had passed," which is a signal about access, not about laziness.
+- **Instructors.** Make yourself easier to ask than the [[conversational-ai|chatbot]]. Students reported saving questions for AI when they were embarrassed to ask or felt "the moment had passed," which is a signal about access, not about laziness.
 - **Curriculum designers.** Audit assignments that are repetitive by design. The student who used AI for almost all the work on essays justified it on the grounds that the tasks were "always similar," and the same student protected the video project.
 - **Administrators.** Read the compass, adviser, and interpreter metaphors as a map of missing student services: scholarship guidance, software access, and routine academic communication are being routed through a chatbot because the human route was unclear.
 
@@ -77,7 +77,7 @@ The second signal is that AI use often marks a gap in support. The compass, inte
 - **Accounts, not observations.** The data are elicited narratives; the study observed no use, measured no learning, and collected no institutional records, so it cannot show effects on learning, authorship, or university practice.
 - **Priming in the pre-task.** The introductory video described AI systems as able to analyze, learn, and act autonomously, which may have encouraged the agency metaphors the analysis then reports.
 - **Interviewer proximity.** The researcher who conducted all interviews also led the COIL sessions and had prior contact with participants, which may have shaped both willingness to take part and what students felt able to say.
-- **A single moment.** Interviews ran from November 2025 to February 2026, and the authors note that these representations may change as teaching practices, regulation, and familiarity evolve.
+- **A single moment.** Interviews ran from November 2025 to February 2026, and the authors note that these representations may change as [[pedagogy|teaching practices]], regulation, and familiarity evolve.
 - **Interpretive coding.** Metaphor identification and clustering involved researcher judgment; an external reviewer checked 30 per cent of transcripts, which bounds but does not remove that subjectivity.
 
 ## Citation

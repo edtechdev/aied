@@ -27,15 +27,15 @@ reviewed_by: [editor]
 connected_concepts: [agentic-ai, institutional-ai-infrastructure]
 ---
 
-**Canvas MCP** is an open-source Model Context Protocol server by Vishal Sachdev that connects an AI client to a Canvas LMS instance: the agent can list a student's upcoming work, read a course's assignments and submissions, message a class, or audit a course for accessibility, all through tools the server exposes rather than ad hoc screen scraping.
+**Canvas MCP** is an [[open-source]] Model Context Protocol server by Vishal Sachdev that connects an AI client to a Canvas LMS instance: the agent can list a student's upcoming work, read a course's assignments and submissions, message a class, or audit a course for accessibility, all through tools the server exposes rather than ad hoc screen scraping.
 
 ## What you can do with it
 
-The server ships three families of tools. Student tools answer "what's due this week", "have I submitted everything", "how many quiz attempts do I have left" against Canvas's own `self` endpoints. Educator tools list and create assignments, read submissions, bulk grade, send conversations and pull assignment analytics. Learning-designer tools cover course quality checks and WCAG accessibility scans. Up to 128 tools are available in total, though the default profile registers fewer and feature-gated tools raise the count. On top of the tools, eight agent skills package multi-step recipes — a weekly plan, a morning course-health check, a bulk-grading decision tree, a peer-review pipeline, a pre-semester course audit — installable into 40-plus agents through `skills.sh`.
+The server ships three families of tools. Student tools answer "what's due this week", "have I submitted everything", "how many quiz attempts do I have left" against Canvas's own `self` endpoints. Educator tools list and create assignments, read submissions, bulk grade, send conversations and pull assignment [[learning-analytics|analytics]]. Learning-designer tools cover course quality checks and WCAG accessibility scans. Up to 128 tools are available in total, though the default profile registers fewer and feature-gated tools raise the count. On top of the tools, eight agent skills package multi-step recipes — a weekly plan, a morning course-health check, a bulk-grading decision tree, a peer-review pipeline, a pre-semester course audit — installable into 40-plus agents through `skills.sh`.
 
 ## Who it is for
 
-Instructors who want an agent to handle the routine reading and messaging around a course, and [[institutional-ai-infrastructure|institutional teams]] evaluating what an agent connected to the LMS can actually reach. Learning designers get the closest thing here to an automated course review. The project is a worked example of [[agentic-ai|agentic tooling]] at the level of one institution's LMS rather than a generic chatbot.
+Instructors who want an agent to handle the routine reading and messaging around a course, and [[institutional-ai-infrastructure|institutional teams]] evaluating what an agent connected to the LMS can actually reach. Learning designers get the closest thing here to an automated course review. The project is a worked example of [[agentic-ai|agentic tooling]] at the level of one institution's LMS rather than a generic [[conversational-ai|chatbot]].
 
 ## Notes and caveats
 

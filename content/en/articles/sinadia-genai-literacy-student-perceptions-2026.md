@@ -29,7 +29,7 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **Students recognized what GenAI does far more readily than what it is.** Definitions ranged from machines that mimic human thinking, learning, and problem-solving to the circular "AI is artificial intelligence"; two gave conceptual definitions, others described AI's identity or function.
+1. **Students recognized what GenAI does far more readily than what it is.** Definitions ranged from machines that mimic human thinking, learning, and [[problem-solving]] to the circular "AI is artificial intelligence"; two gave conceptual definitions, others described AI's identity or function.
 2. **Every informant used GenAI as an academic aid, the most dominant theme.** Uses spanned understanding difficult material, summarizing, assignment ideas, translation, grammar correction, slides, and practice questions.
 3. **GenAI worked more often as a re-explainer than an answer machine.** One informant had it reinterpret class material in simpler language; another said information "can be obtained just by asking the AI".
 4. **Students matched applications to tasks rather than using one tool for everything.** One split work between ChatGPT for "obscure things", NotebookLM for slides, and Gemini for lesson resources.
@@ -38,7 +38,7 @@ verified: [citation, numbers]
 
 ## Eight written answers, four themes
 
-Eight students were coded I1 to I8. Seven were women and one was male, ages ranged from 19–24, and four were third-year and four fourth-year students. Six studied English Language Education, one Religious Education, and one Economic Education.
+Eight students were coded I1 to I8. Seven were women and one was male, ages ranged from 19–24, and four were third-year and four fourth-year students. Six studied English [[language-learning|Language Education]], one Religious Education, and one Economic Education.
 
 Data came from an open-ended questionnaire, not interviews: questions covered understanding, benefits, reasons for use, applications, form of use, and views on limitations and risks. The authors are explicit that the unit of evidence is a written answer, not a transcript. Analysis followed the Miles, Huberman, and Saldaña model and yielded the 24 initial codes consolidated into four themes. That design buys breadth across fixed prompts, but a written answer cannot be probed, and a follow-up is exactly where a verification claim would be tested.
 
@@ -48,7 +48,7 @@ Theme one covers how students describe GenAI, from the conceptual ("mimics human
 
 Theme two, the largest, lists uses across the assignment cycle — understanding, searching, processing, generating, and evaluating material. The authors separate cognitive benefits from instrumental ones such as faster searching. No learning gain was measured; the benefit is what students felt.
 
-Theme three is where the paper is most careful: verification shows up as checking whether links are active and relevant, noticing that an answer may be invalid, and recognizing that a request needs specific wording. Theme four is thinner: awareness of dependency plus a general injunction to use AI wisely, with the ethics of attribution left to the literature review.
+Theme three is where the paper is most careful: verification shows up as checking whether links are active and relevant, noticing that an answer may be invalid, and recognizing that a request needs specific wording. Theme four is thinner: awareness of dependency plus a general injunction to use AI wisely, with the [[ethics]] of attribution left to the [[meta-analysis-systematic-review|literature review]].
 
 ## Functional literacy first, critical literacy later
 
@@ -65,9 +65,9 @@ The conclusion follows: technical fluency does not carry evaluative skill with i
 
 ## Limitations
 
-The sample is eight students in education programs, six in one language-teacher program, with no host institution, sampling strategy, or selection criteria reported beyond year of study. Eight written answers cannot support a claim about students in general or Indonesian higher education; the authors claim only that conceptual, critical, and reflective dimensions "have not developed optimally".
+The sample is eight students in education programs, six in one language-[[teacher-role|teacher]] program, with no host institution, sampling strategy, or selection criteria reported beyond year of study. Eight written answers cannot support a claim about students in general or Indonesian [[higher-ed|higher education]]; the authors claim only that conceptual, critical, and reflective dimensions "have not developed optimally".
 
-The design also constrains the causal story. The themes come from self-report at one point in time, so the ordering from use to evaluation to responsible use is an analytic arrangement of answers, not evidence of progression; a student reporting heavy use and no verification is consistent with either inexperience or indifference. Theme re-verification used the same informant citations, with no member checking, second coder, or observation, and no learning outcome was measured.
+The design also constrains the causal story. The themes come from [[self-report-measures|self-report]] at one point in time, so the ordering from use to evaluation to responsible use is an analytic arrangement of answers, not evidence of progression; a student reporting heavy use and no verification is consistent with either inexperience or indifference. Theme re-verification used the same informant citations, with no member checking, second coder, or observation, and no learning outcome was measured.
 
 ## Citation
 

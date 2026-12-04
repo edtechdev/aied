@@ -72,7 +72,7 @@ They cannot show that practice transferred. The paper is explicit that the concl
 
 ## Limitations
 
-- All evidence is self-reported reflective diaries from 136 students in two institutions; no independent measure of interview performance was collected.
+- All evidence is [[self-report-measures|self-reported]] reflective diaries from 136 students in two institutions; no independent measure of interview performance was collected.
 - Themes were non-exclusive, so frequency counts describe how often a topic was mentioned, not how strongly students held it.
 - The six-week intervention had no control group and no follow-up, so durability and comparative effect are unknown.
 - The two cohorts differed in how often they raised AI limitations and recommendations, and the study cannot explain why.

@@ -37,7 +37,7 @@ verified: [citation, numbers]
 3. **Reported source-checking was frequent.** 73.0% selected one of the two higher-frequency options, 15.6% checked main points two or three times, and 5.4% reported minimal verification.
 4. **Verification accuracy was the top difficulty.** It was selected by 77.8%, ahead of maintaining an authentic writing style at 64.7% and producing useful prompts at 50.9%.
 5. **Verification guidance was the top requested support.** It was named by 51.5%, and the open responses sorted into policy clarity (44.8%), practical training (35.0%) and support infrastructure (20.2%).
-6. **The recommendations section needed the most rewriting.** It was chosen by 31.1%, ahead of the article summary at 24.6% and the usability analysis at 19.2%.
+6. **The recommendations section needed the most rewriting.** It was chosen by 31.1%, ahead of the article summary at 24.6% and the [[usability-research|usability]] analysis at 19.2%.
 7. **English writing confidence was a common self-reported driver.** 46.7% named it as an influence on their AI use, second only to time available (73.1%).
 
 ## The task students were reporting on

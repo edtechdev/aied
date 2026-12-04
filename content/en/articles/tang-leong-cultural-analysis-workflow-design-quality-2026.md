@@ -53,7 +53,7 @@ The rating design has an important check: each of the four supported class means
 
 ## Why allocation and provenance limit the claim
 
-Classes were allocated by a lottery the instructor described retrospectively, on 6 November 2026, after ratings had been collected; no contemporaneous record of the draw existed, so the authors analyze the study as a quasi-experiment with nonequivalent intact groups. Prior grades were unavailable in a form that could be linked to individual students, so the comparison is unadjusted for prior achievement.
+Classes were allocated by a lottery the instructor described retrospectively, on 6 November 2026, after ratings had been collected; no contemporaneous record of the draw existed, so the authors analyze the study as a quasi-experiment with nonequivalent intact groups. Prior grades were unavailable in a form that could be linked to individual students, so the comparison is unadjusted for [[learning-gains|prior achievement]].
 
 The provenance gap is a second threat. Fully linked submissions were a minority in both conditions and a much smaller share of supported work, so the primary sample is selected on whether images could be traced. Sensitivity checks kept point estimates positive, but among top-up visual-communication-design students the fully linked difference was 0.77 points with an interval spanning zero (95% CI −0.24 to 1.78), and inference varied by the clustering method used.
 

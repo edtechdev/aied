@@ -50,7 +50,7 @@ On the authors' dataset, BERT won binary detection at 0.948 AUPRC against 0.931 
 
 ## Why this matters for integrity workflows
 
-For [[academic-integrity|academic integrity]] and editorial review, the practical value of a detector is not a single accuracy number but whether a reviewer can act on its output. A tool that says "84% AI" invites either over-trust or dismissal; a tool that says "this segment shows compression and lexical patterns characteristic of model output, in these features" gives a human something to check against the draft, the revision history and the student's own account. AIDetx2 does not solve the deeper validity problem — detection remains probabilistic and generation-era-dependent — but it makes the evidence inspectable, which is the precondition for using it as one signal among several rather than as a verdict. The hybrid-localization task is the most relevant to real submissions, where a student may write the argument and use a model for a section.
+For [[academic-integrity|academic integrity]] and editorial review, the practical value of a detector is not a single accuracy number but whether a reviewer can act on its output. A tool that says "84% AI" invites either [[trust-calibration|over-trust]] or dismissal; a tool that says "this segment shows compression and lexical patterns characteristic of model output, in these features" gives a human something to check against the draft, the revision history and the student's own account. AIDetx2 does not solve the deeper validity problem — detection remains probabilistic and generation-era-dependent — but it makes the evidence inspectable, which is the precondition for using it as one signal among several rather than as a verdict. The hybrid-localization task is the most relevant to real submissions, where a student may write the argument and use a model for a section.
 
 ## What this means for practice
 
@@ -65,7 +65,7 @@ For [[academic-integrity|academic integrity]] and editorial review, the practica
 - **Five open-weight generators.** All AI text came from five open-weight LLMs, which may not represent newer or closed commercial models.
 - **Era confound.** Human and AI texts differ in era, so the models may partly capture when a text was written rather than whether a machine wrote it.
 - **Single dataset.** The comparison rests on one constructed corpus; generalization to other domains, genres and student populations is not established.
-- **Qualitative localization.** Hybrid-segment reliability depended on the classifier and transition type, so boundary detection is not a solved problem.
+- **[[qualitative-research|Qualitative]] localization.** Hybrid-segment reliability depended on the classifier and transition type, so boundary detection is not a solved problem.
 
 ## Citation
 

@@ -33,24 +33,24 @@ verified: [citation, numbers]
 2. **Confusion sat in the science, not the interface.** The Total Totals Index and the data analysis were the named confusions; fixes requested concerned layout, text volume, and navigation.
 3. **The agents helped but did not convince.** 72% reported a positive interactive experience and 85% comfort typing in the chat box, yet some found the agents unrealistic, citing repeated questions and a barely present peer agent.
 4. **AI dialogue was the part students could not map onto school.** 53% said the task was unlike their classroom activities, naming AI-mediated conversation as the novel element; 47% found it similar, citing familiar features like videos.
-5. **Perceived usefulness was high and untested.** 94% said the task helped them learn about weather concepts, a judgment offered in an interview rather than a measured gain.
-6. **Five themes, two categories.** Usability covered information clarity and task design; perception covered agent interaction, engagement with content, and classroom relevance.
+5. **[[technology-acceptance-model|Perceived usefulness]] was high and untested.** 94% said the task helped them learn about weather concepts, a judgment offered in an interview rather than a measured gain.
+6. **Five themes, two categories.** [[usability-research|Usability]] covered information clarity and task design; perception covered agent interaction, engagement with content, and classroom relevance.
 
 ## How the task elicits evidence
 
-The design pairs evidence-centered design with the AutoTutor framework for dialog and teaching tactics, using theory-driven speech acts so each conversational move yields interpretable evidence of reasoning. Six sections move students from a storm-formation module with video and concept map, through station selection, index calculation, and a prediction justified in writing, to a social media post on storm risk. Dr. Garcia, a scientist, and Art, a student peer, carry the conversation; a watcher, a formative assessor, and a summative assessor keep turns on rules, categorize responses, and aggregate evidence against Next Generation Science Standards expectations.
+The design pairs evidence-centered design with the AutoTutor framework for dialog and teaching tactics, using theory-driven speech acts so each conversational move yields interpretable evidence of reasoning. Six sections move students from a storm-formation module with video and concept map, through station selection, index calculation, and a prediction justified in writing, to a social media post on storm risk. Dr. Garcia, a scientist, and Art, a student peer, carry the conversation; a watcher, a formative assessor, and a [[summative-assessment|summative]] assessor keep turns on rules, categorize responses, and aggregate evidence against Next Generation Science Standards expectations.
 
 ## What the study collected
 
 Thirty-seven high school students were recruited through a digital flyer, representing all grade levels (9th (13), 10th (5), 11th (9), 12th (10)), female (13) and male (24) students, White (8), Hispanic or Latino (9), Black (3), Asian (14) and two or more races (3) backgrounds, with GPAs between 2.7 and 4.3. Each joined a virtual session with a facilitator and observer, cameras off, screen recorded, lasting about 90 minutes: an hour of task, then a structured interview of 12 multi-part questions on clarity, helpfulness, confusing elements, and the agents.
 
-Responses went into three spreadsheets by interview section and were coded with an LLM-enhanced thematic analysis in enterprise Bing Copilot. A researcher checked the first code set against students' answers, collapsed over-narrow themes, and re-coded every response.
+Responses went into three spreadsheets by interview section and were coded with an [[llm]]-enhanced thematic analysis in enterprise Bing Copilot. A researcher checked the first code set against students' answers, collapsed over-narrow themes, and re-coded every response.
 
 ## What the perceptions do and do not establish
 
 The usability story is a prototype story: students got through the task, liked its appearance, and asked for more color, less text, a bigger font, and working back navigation. Where they lost the thread was the assessment's own technical content: the index and the data analysis.
 
-Students were comfortable in the chat and credited the agents with explaining errors and pushing for revision, which is the intended behavior; what they doubted was authenticity. The authors propose fine-tuning for more human-like qualities and name the studies still needed: learning outcomes, a larger sample, and co-design with educators. Nothing here shows the task measures science reasoning accurately or that the background assessors agree with human raters.
+Students were comfortable in the chat and credited the agents with explaining errors and pushing for revision, which is the intended behavior; what they doubted was authenticity. The authors propose [[llm-training-and-fine-tuning|fine-tuning]] for more human-like qualities and name the studies still needed: learning outcomes, a larger sample, and co-design with educators. Nothing here shows the task measures science reasoning accurately or that the background assessors agree with human raters.
 
 ## What this means for practice
 

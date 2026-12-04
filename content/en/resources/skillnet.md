@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-**SkillNet** is an open-source adaptive course system from the ANFAIA project, released under Apache 2.0 and run on your own infrastructure with Docker. You give it a topic or upload PDF, DOCX, Markdown or TXT material; it builds a course with lessons and exercises, staffs it with a tutor that retrieves the enrolled sources and returns provenance, and records enrollments, attempts and mastery. The site labels the release as in development.
+**SkillNet** is an [[open-source]] adaptive course system from the ANFAIA project, released under Apache 2.0 and run on your own infrastructure with Docker. You give it a topic or upload PDF, DOCX, Markdown or TXT material; it builds a course with lessons and exercises, staffs it with a tutor that retrieves the enrolled sources and returns provenance, and records enrollments, attempts and mastery. The site labels the release as in development.
 
 ## What you can do with it
 

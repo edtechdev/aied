@@ -55,7 +55,7 @@ Instructors were few and firm: 83.3% called decompiling serious, 83.3% called fo
 
 ## Where the messages diverge
 
-The paper's most useful observation is that the common shorthand for AI policy — treat the tool as you would a classmate — cannot carry the weight placed on it. If peers disagree about what peer help means, the analogy inherits the disagreement rather than resolving it. The data show exactly that: the same [[group-work|forbidden group work]] case drew serious-cheating verdicts from 83.3% of instructors and 55.4% of students, and the same decompilation case drew 83.3% and 29.4%.
+The paper's most useful observation is that the common shorthand for [[educational-policy-ai|AI policy]] — treat the tool as you would a classmate — cannot carry the weight placed on it. If peers disagree about what peer help means, the [[metaphors-and-analogies|analogy]] inherits the disagreement rather than resolving it. The data show exactly that: the same [[group-work|forbidden group work]] case drew serious-cheating verdicts from 83.3% of instructors and 55.4% of students, and the same decompilation case drew 83.3% and 29.4%.
 
 The explanations diverge in a parallel way, and the divergence is about where responsibility sits. [[prior-knowledge|Missing prerequisite knowledge]] points at preparation and at the support a course provides; laziness points at the student's character. Students and teaching assistants chose the first, at 32.0% and 36.4%, while two of six instructors chose the second. Students also raised instructor actions and explanation quality (8.4%) as a cause, a category absent from every staff response. The authors decline to read this as blame shifting and treat it instead as evidence that the actors locate the problem in different parts of the same course.
 
@@ -63,7 +63,7 @@ The explanations diverge in a parallel way, and the divergence is about where re
 
 The practical unit here is not a policy document but a set of worked cases. A course that publishes its verdicts on the ambiguous situations it actually sets — debugging with AI, reusing a fragment, consulting a former student's repository, working with a neighbor — gives students and teaching assistants something to reason from that a general statement about honesty cannot. The 13 scenarios are a usable starting inventory, and the three AI and online items are the ones a contemporary course most needs to answer explicitly.
 
-Alignment also has to include teaching assistants, who in this sample read the AI cases much more leniently than faculty and who are often the person a student asks first. Norming them on the same scenarios before the term, and recording the answers, turns an informal apprenticeship into an explicit [[social-norms-ai-use|social norm]]. The motivational findings point at a second lever: where a third of students name missing preparation, adding support and clearer prerequisite scaffolding addresses a cause that enforcement cannot reach. Neither step requires new technology, and both make the boundary visible in the place where the decision is actually made.
+Alignment also has to include teaching assistants, who in this sample read the AI cases much more leniently than faculty and who are often the person a student asks first. Norming them on the same scenarios before the term, and recording the answers, turns an informal [[sociocultural-learning|apprenticeship]] into an explicit [[social-norms-ai-use|social norm]]. The [[motivation|motivational]] findings point at a second lever: where a third of students name missing preparation, adding support and clearer prerequisite [[scaffolding]] addresses a cause that enforcement cannot reach. Neither step requires new technology, and both make the boundary visible in the place where the decision is actually made.
 
 ## What this means for practice
 
@@ -80,7 +80,7 @@ Alignment also has to include teaching assistants, who in this sample read the A
 - **No response rate.** The authors could not determine how many people received the invitation, and students received extra credit while staff received nothing, so self-selection is uncontrolled.
 - **Hypothetical judgments.** Classifying a written scenario is not the same as acting in a real course, and the scenarios strip out syllabus wording, instructor relationship and prior history.
 - **Single coder.** Thematic coding was done by one researcher without inter-rater reliability, so theme assignment carries unmeasured coder judgment.
-- **Thin demographic findings.** Age and self-reported religiosity showed small associations with a few scenarios, and the authors treat them as exploratory rather than explanatory.
+- **Thin demographic findings.** Age and [[self-report-measures|self-reported]] religiosity showed small associations with a few scenarios, and the authors treat them as exploratory rather than explanatory.
 
 ## Citation
 

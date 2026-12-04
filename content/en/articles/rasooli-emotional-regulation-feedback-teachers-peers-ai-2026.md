@@ -29,13 +29,13 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Twenty-nine Singapore secondary students talked through hypothetical [[feedback|feedback]] scenes from a teacher, a peer and an AI tool, and said how they would manage the feeling each one produced. Six strategies came out — changing the situation, moving attention, reappraising, managing the visible response, building competence, seeking support — and what decided between them was not one thing but six: learner, feedback, interpersonal, task, teacher and cultural factors. The finding worth carrying away is a source asymmetry. Teacher and peer feedback were regulated both relationally and informationally; [[ai-feedback-quality|AI feedback]] was judged almost entirely on accuracy and usefulness, with the wish to be recognized redirected to people.
+> **Synthesis:** Twenty-nine Singapore secondary students talked through hypothetical [[feedback|feedback]] scenes from a [[teacher-role|teacher]], a peer and an AI tool, and said how they would manage the feeling each one produced. Six strategies came out — changing the situation, moving attention, reappraising, managing the visible response, building competence, seeking support — and what decided between them was not one thing but six: learner, feedback, interpersonal, task, teacher and cultural factors. The finding worth carrying away is a source asymmetry. Teacher and [[peer-assessment|peer feedback]] were regulated both relationally and informationally; [[ai-feedback-quality|AI feedback]] was judged almost entirely on accuracy and usefulness, with the wish to be recognized redirected to people.
 
 ## Key Findings
 
 1. **Students regulate the emotion before they use the feedback.** They described leaving the room, taking notes to avoid dwelling, reappraising criticism as advice, breathing and smiling, asking for another round of feedback, or finding a classmate to talk to — six [[self-regulated-learning|self-regulation]] moves that sit between receiving a comment and acting on it.
 2. **The strategies are not interchangeable, and the factors attach selectively.** Learner factors shaped all six strategies across all three sources, while task factors shaped only attention, reappraisal and competence-building, and cultural factors appeared almost exclusively in response modulation — nodding, suppressing visible distress, keeping a neutral face to preserve harmony in class.
-3. **Teacher and peer feedback are processed in two registers; AI feedback in one.** Regulation of teacher- and peer-linked feedback drew on trust, rapport, fear of embarrassment and perceived intention alongside clarity and value. Regulation of AI feedback was governed "almost entirely in an informational register: accuracy, competence, and perceived usefulness," with far fewer interpersonal codes.
+3. **Teacher and peer feedback are processed in two registers; AI feedback in one.** Regulation of teacher- and peer-linked feedback drew on trust, rapport, fear of embarrassment and perceived intention alongside clarity and value. Regulation of AI feedback was governed "almost entirely in an informational register: accuracy, competence, and [[technology-acceptance-model|perceived usefulness]]," with far fewer interpersonal codes.
 4. **Relational needs did not disappear when the source was a machine; they moved.** Where students wanted recognition, they withheld disclosure from the tool or redirected it to a person: asking a teacher, friends or family instead, on the reasoning that asking real people is better than using "some robot."
 5. **Volume is a distinct AI-feedback problem.** Students described being overwhelmed and losing interest when a tool produced feedback in bulk, then surrendering rather than working through it — a pattern the researchers note was less prominent in the teacher and peer data.
 
@@ -67,7 +67,7 @@ What survives is a well-specified hypothesis with a mechanism attached — that 
 
 - **Instructors.** Name the emotional step when handing back critical feedback; the students in this study could describe their regulation moves, but several only found them in an interview, not in class.
 - **Instructors using AI feedback.** Treat tool output as the informational half and schedule the relational half yourself — a short conversation, a peer exchange, a chance to ask.
-- **Assessment designers.** Watch the volume problem: bulk AI comments were the trigger for surrender, not just poor quality.
+- **Assessment designers.** Watch the volume problem: bulk AI comments were the trigger for [[cognitive-surrender|surrender]], not just poor quality.
 - **Peer-feedback designers.** Credibility judgments run on the giver's status as much as the comment's content; a disliked or lower-performing peer's feedback was dismissed as projection.
 - **Researchers.** The strategy–factor–source structure is a usable coding frame for the question "which contextual condition matters for which regulation, from which source."
 
@@ -75,7 +75,7 @@ What survives is a well-specified hypothesis with a mechanism attached — that 
 
 - Twenty-nine students from three schools in one national context, interviewed once; the authors state the findings are not generalizable.
 - Think-aloud responses to hypothetical scenarios record articulated reasoning, not observed regulation in a real feedback encounter.
-- The measure is self-report by design, so a student who cannot name a strategy may still use it, and one who names it may not enact it.
+- The measure is [[self-report-measures|self-report]] by design, so a student who cannot name a strategy may still use it, and one who names it may not enact it.
 - Coding was interpretive despite double-coding and negotiated consensus; the strategy–factor–source matrices were produced by two researchers reading the same transcripts.
 - The AI condition is not described by tool or model in the report, so the findings cannot be tied to a particular system's behavior.
 - Group interviews of three may have suppressed some responses, particularly the cultural and face-saving material the study is most interested in.

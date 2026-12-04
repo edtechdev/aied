@@ -34,7 +34,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Score generated output before students see it.** The **Evaluators** measure attributes of [[llm|LLM output]] — text complexity, [[feedback|feedback]], standards alignment and durable skills — and ship as Python and TypeScript SDKs on npm and PyPI. In practice they work as a regression check when a prompt or model changes, as a comparison across candidate models, or as a filter on generated items and explanations.
 
-**Package a teacher workflow.** **Agent Skills** bundle instructions, references and guardrails in an open, model-agnostic format: a check for understanding, tiered lesson differentiation, a standards-aligned lesson plan, and lesson preparation. They can be dropped into an agent framework or read as worked templates for how much structure a reliable classroom workflow needs.
+**Package a teacher workflow.** **Agent Skills** bundle instructions, references and [[guardrails]] in an open, model-agnostic format: a check for understanding, tiered lesson differentiation, a standards-aligned lesson plan, and lesson preparation. They can be dropped into an agent framework or read as worked templates for how much structure a reliable classroom workflow needs.
 
 **Move a curriculum into a learning management system.** Curriculum Sync is the platform step that turns a standards map into something a course can actually use in the LMS.
 

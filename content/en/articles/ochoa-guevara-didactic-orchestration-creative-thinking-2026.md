@@ -25,7 +25,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Ochoa Guevara and colleagues embedded AI tools inside a four-stage Colombian planning model (Diagnosis, Recreation, Application, Estimation) and measured students' [[creativity|creative]] behavior before and after with a 20-item self-report questionnaire, retaining 551 matched responses. Mean scores rose by about a quarter of a point on a five-point scale in all three dimensions, with the largest change in generating creative ideas, and interview and observation records pointed the same way. Because the study had no comparison group and measured how often students report behaving rather than judging the work they produced, it documents a coherent instructional pattern, not an effect of AI.
+> **Synthesis:** Ochoa Guevara and colleagues embedded AI tools inside a four-stage Colombian planning model (Diagnosis, Recreation, Application, Estimation) and measured students' [[creativity|creative]] behavior before and after with a 20-item self-report questionnaire, retaining 551 matched responses. Mean scores rose by about a quarter of a point on a five-point scale in all three dimensions, with the largest change in generating creative ideas, and interview and observation records pointed the same way. Because the study had no comparison group and measured how often students report behaving rather than judging the work they produced, it documents a coherent [[pedagogical-patterns|instructional pattern]], not an effect of AI.
 
 ## Key Findings
 
@@ -33,9 +33,9 @@ verified: [citation, numbers]
 2. **Generating creative ideas changed most.** Its 0.270-point gain was the largest of the three, ahead of the other two dimensions by less than a tenth of a point.
 3. **The overall shift was a quarter of a point, not a level change.** The total score moved from 3.446 to 3.689, an average gain of 0.243 points, or 4.86 points on the 20-item sum.
 4. **Individuals moved in both directions.** Of the 551 students, 333 had higher total scores at post-test, 23 were unchanged, and 195 finished lower than they started.
-5. **Interviews shifted the same way.** The share of favorable responses rose from 67.6% to 84.9% on proposing new ideas, from 78.9% to 88.8% on self-perceived creativity, and from 48.9% to 62.3% on not finding peer assessment difficult.
+5. **Interviews shifted the same way.** The share of favorable responses rose from 67.6% to 84.9% on proposing new ideas, from 78.9% to 88.8% on self-perceived creativity, and from 48.9% to 62.3% on not finding [[peer-assessment|peer assessment]] difficult.
 6. **Classroom observation captured participation more than invention.** Across 568 checklist records, 80.3% noted interest in participating and 72.4% noted drawings and diagrams, but only 59.5% recorded that the ideas students produced were different from one another.
-7. **The combined package is what was tested.** AI tools, the four-stage sequence, the learning activities and teacher facilitation ran together, so no result isolates the contribution of any one of them, and the authors say so repeatedly.
+7. **The combined package is what was tested.** AI tools, the four-stage sequence, the learning activities and [[teacher-role|teacher]] facilitation ran together, so no result isolates the contribution of any one of them, and the authors say so repeatedly.
 8. **Nothing in the study judges what students made.** The instrument counts how often students report a behavior; no student product was independently rated, so originality is inferred rather than observed.
 
 ## What didactic orchestration means here

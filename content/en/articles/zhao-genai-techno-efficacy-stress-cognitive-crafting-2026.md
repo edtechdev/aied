@@ -29,13 +29,13 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Xie and Zhao surveyed 904 Chinese [[higher-ed|university]] teachers and modeled how [[generative-ai|generative AI]] techno-efficacy and techno-stress relate to pedagogical innovation. Efficacy was positively associated with innovation and stress negatively associated with it, with GAI-driven cognitive crafting, a proactive restructuring of professional identity, partially mediating both paths. High-frequency use flattened the efficacy-to-crafting link, which the authors call a [[deskilling|deskilling paradox]]: heavier reliance on the tool may weaken the [[teacher-ai-competency|cognitive adaptation]] that makes [[teacher-role|pedagogical change]] more than technical adoption.
+> **Synthesis:** Xie and Zhao surveyed 904 Chinese [[higher-ed|university]] teachers and modeled how [[generative-ai|generative AI]] techno-efficacy and techno-stress relate to [[pedagogy|pedagogical]] innovation. Efficacy was positively associated with innovation and stress negatively associated with it, with GAI-driven cognitive crafting, a proactive restructuring of professional identity, partially mediating both paths. High-frequency use flattened the efficacy-to-crafting link, which the authors call a [[deskilling|deskilling paradox]]: heavier reliance on the tool may weaken the [[teacher-ai-competency|cognitive adaptation]] that makes [[teacher-role|pedagogical change]] more than technical adoption.
 
 ## Key Findings
 
 1. **Efficacy and stress pulled in opposite directions.** GAI techno-efficacy was positively associated with pedagogical innovation behavior, while techno-stress was negatively associated with it at a similar magnitude.
 2. **Cognitive crafting carried part of both effects.** The indirect path from efficacy through cognitive crafting was positive and the stress path was negative, with partial mediation in both cases.
-3. **Crafting itself predicted innovation.** GAI-driven cognitive crafting was positively associated with pedagogical innovation, supporting the claim that identity work matters beyond technical skill.
+3. **Crafting itself predicted innovation.** GAI-driven cognitive crafting was positively associated with pedagogical innovation, supporting the claim that [[learner-identity|identity work]] matters beyond technical skill.
 4. **Frequent use weakened the efficacy pathway.** The efficacy-by-usage interaction on cognitive crafting was negative, while the stress-by-usage interaction was not significant.
 5. **The model fit the survey data well.** Fit indices were strong, though the design remains cross-sectional.
 

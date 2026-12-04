@@ -29,11 +29,11 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Elizalde Ordoñez and colleagues synthesize 49 studies on how [[higher-ed|higher education]] supervises [[generative-ai|generative AI]] in Latin America, organizing the evidence around [[teacher-role|teacher competencies]], [[academic-integrity|academic integrity]] and [[self-regulated-learning|self-regulated learning]]. The reviewed studies are recent and narrow: 87.76% of the articles appeared in 2025 or 2026, and five countries account for 83.67% of the included work. The review finds consistent calls for training in technological, pedagogical, disciplinary, ethical and [[assessment|assessment]] competencies, alongside [[governance|governance]] and process-monitoring proposals, but the underlying studies are heterogeneous and mostly non-randomized. It therefore reports a field's agenda rather than an effect, and it says so plainly: the evidence cannot attribute a general causal benefit to supervision or to the tools it examines.
+> **Synthesis:** Elizalde Ordoñez and colleagues synthesize 49 studies on how [[higher-ed|higher education]] supervises [[generative-ai|generative AI]] in Latin America, organizing the evidence around [[teacher-role|teacher competencies]], [[academic-integrity|academic integrity]] and [[self-regulated-learning|self-regulated learning]]. The reviewed studies are recent and narrow: 87.76% of the articles appeared in 2025 or 2026, and five countries account for 83.67% of the included work. The review finds consistent calls for training in technological, [[pedagogy|pedagogical]], disciplinary, ethical and [[assessment|assessment]] competencies, alongside [[governance|governance]] and process-monitoring proposals, but the underlying studies are heterogeneous and mostly non-randomized. It therefore reports a field's agenda rather than an effect, and it says so plainly: the evidence cannot attribute a general causal benefit to supervision or to the tools it examines.
 
 ## Key Findings
 1. **The literature is very recent and geographically concentrated.** Of 49 included articles, 87.76% were published in 2025-2026; Peru (26.53%), Ecuador (20.41%), Brazil (14.29%), Chile (12.24%) and Colombia (10.20%) supply 83.67% of the included work.
-2. **Most evidence is non-randomized or descriptive.** Quantitative non-randomized studies make up 53.06%, descriptive quantitative studies 24.49% and qualitative studies 22.45%; no randomized designs appear in the included set.
+2. **Most evidence is non-randomized or descriptive.** [[quantitative-research|Quantitative]] non-randomized studies make up 53.06%, descriptive quantitative studies 24.49% and [[qualitative-research|qualitative]] studies 22.45%; no randomized designs appear in the included set.
 3. **Students dominate the samples.** University students, including [[teacher-education|preservice teachers]], are the population in 65.31% of studies, while teachers or teacher-education participants appear in 14.29%.
 4. **Competence demands converge across studies.** The synthesis identifies training needs in technological, pedagogical, disciplinary, ethical and assessment competencies, with repeated proposals for institutional governance and monitoring of the learning process.
 5. **The literature describes changes but cannot attribute them.** Intervention studies report outcomes specific to their own designs and samples, and the authors state that methodological heterogeneity precludes a general causal claim.
@@ -41,7 +41,7 @@ verified: [citation, numbers]
 
 ## What the review asked
 
-The study is a systematic review with narrative synthesis built from Scopus with an open-access filter for 2022-2026. From 2,664 initial records, year and document-type filters left 1,506, the open-access filter left 1,128, 50 full texts were assessed and 49 were included. The authors used this funnel to keep the review reproducible rather than to claim exhaustiveness, and they describe the result as the retrievable evidence rather than the field.
+The study is a [[meta-analysis-systematic-review|systematic review]] with narrative synthesis built from Scopus with an open-access filter for 2022-2026. From 2,664 initial records, year and document-type filters left 1,506, the open-access filter left 1,128, 50 full texts were assessed and 49 were included. The authors used this funnel to keep the review reproducible rather than to claim exhaustiveness, and they describe the result as the retrievable evidence rather than the field.
 
 Three themes organize the synthesis: the competencies teachers need to supervise AI-mediated work, the integrity and governance arrangements that surround it, and the self-regulation and feedback practices that supervision is meant to protect. That structure is itself an argument: supervision is treated as a teaching capability with institutional conditions, not as a compliance check.
 
@@ -59,8 +59,8 @@ The practical conclusion is a design recommendation rather than an effect size. 
 
 ## What this means for practice
 
-- **Faculty developers.** Treat AI supervision as a competency set spanning pedagogy, discipline, ethics and assessment, and train it explicitly rather than assuming it follows from tool familiarity.
-- **Institutional leaders.** Pair any AI policy with process monitoring and staff capability-building, because the review finds rules proposed far more often than evaluated.
+- **Faculty developers.** Treat AI supervision as a competency set spanning pedagogy, discipline, [[ethics]] and assessment, and train it explicitly rather than assuming it follows from tool familiarity.
+- **Institutional leaders.** Pair any [[educational-policy-ai|AI policy]] with process monitoring and staff capability-building, because the review finds rules proposed far more often than evaluated.
 - **Instructors.** Aim supervision at students' self-regulation: planning, monitoring and judging their own AI-assisted work, with feedback as the lever.
 - **Researchers.** The field needs randomized and quasi-experimental designs and evidence from outside the five countries that dominate the reviewed literature.
 

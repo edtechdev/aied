@@ -40,11 +40,11 @@ The audit is the contribution. Downing's framework treats Content, Response Proc
 ## Key Findings
 
 - **All thirteen applications worked on text that already existed.** Roles were [[ai-feedback-quality|feedback analysis and generation]] (9 of 13), scoring and competency mapping (five), report comparison (three) and clinical experience tracking (two). Radiology report review was the most studied context (three) and EPA narrative feedback appeared in four. No study examined real-time direct observation: no live Mini-CEX scoring, no point-of-care DOPS.
-- **Evidence clusters where a model meets a rubric and a human benchmark.** Content appeared in 12 of 13 studies (prompt–rubric alignment 11, content coverage 11, expert review nine), Response Process in 13 of 13, Relationship to Other Variables in 12 of 13. Response Process coverage was procedural: data security in 12 studies, quality assurance in 11, hallucination assessment in 10, mostly through proxies.
-- **Two sources are nearly empty, and three sub-items have no study at all.** Internal Structure appeared in 2 of 13 studies and Consequences in 4 of 13. None evaluated the quality of AI reasoning (0 of 13) despite chain-of-thought prompting in several, none compared models on identical inputs, and none assessed internal consistency across scoring dimensions.
+- **Evidence clusters where a model meets a [[rubrics|rubric]] and a human benchmark.** Content appeared in 12 of 13 studies (prompt–rubric alignment 11, content coverage 11, expert review nine), Response Process in 13 of 13, Relationship to Other Variables in 12 of 13. Response Process coverage was procedural: data security in 12 studies, quality assurance in 11, hallucination assessment in 10, mostly through proxies.
+- **Two sources are nearly empty, and three sub-items have no study at all.** Internal Structure appeared in 2 of 13 studies and Consequences in 4 of 13. None evaluated the quality of AI reasoning (0 of 13) despite chain-of-thought [[prompt-engineering|prompting]] in several, none compared models on identical inputs, and none assessed internal consistency across scoring dimensions.
 - **Agreement is respectable and task-bound.** Cohen's kappa ran 0.35 to 0.94 and F1 0.66 to 0.949, with percentage agreement 79.2% to 90%. Structured competency coding reached 0.82–0.94 and radiology discrepancy detection 0.29 to 0.74 by criterion complexity; fine-tuned or custom models out-agreed off-the-shelf ones.
 - **Reproducibility rests on one study, bias on one.** Five repeated inference runs gave an ICC of 0.690 for discrepancy counts and a weighted kappa of 0.94 for maximal severity classification. The single bias audit found sentiment penalties of approximately 5% for female-associated and 10% for gender-neutral language, mitigated by retraining.
-- **Learners were asked how they felt, not what they learned.** Acceptability appeared in four studies — 96.43% usefulness for surgical scenario feedback, satisfaction 3.50 out of 5, 84.5% teaching-point relevance, 44% very satisfied against 19% dissatisfied — while one measured impact on learner performance, through self-report alone. Unintended consequences appeared twice: roughly 20% prediction error in missed-diagnosis identification, and hallucination encounters reported by 38% of students.
+- **Learners were asked how they felt, not what they learned.** Acceptability appeared in four studies — 96.43% usefulness for surgical scenario feedback, satisfaction 3.50 out of 5, 84.5% teaching-point relevance, 44% very satisfied against 19% dissatisfied — while one measured impact on learner performance, through [[self-report-measures|self-report]] alone. Unintended consequences appeared twice: roughly 20% prediction error in missed-diagnosis identification, and hallucination encounters reported by 38% of students.
 
 ## A framework built to show absences
 
@@ -52,7 +52,7 @@ Independent sources are why the empty cells are legible. An argument-based frame
 
 ## Supervisor review is carrying the validity work
 
-The distinction the paper returns to is behind-the-scenes analytics versus direct learner-facing feedback. In the first, a clinician reads the output before it reaches anyone, and judgment absorbs the instability the missing evidence would have caught. In the second, feedback arrives unmediated and the compensating mechanism is gone. That is why the workload gain stays small: [[human-in-the-loop-ai|supervisor review]] substitutes for validity evidence, and removing the supervisor removes the evidence. With 10 of 13 studies on off-the-shelf models, 12 retrospective and all single-institution, nothing in the base offers a substitute.
+The distinction the paper returns to is behind-the-scenes [[learning-analytics|analytics]] versus direct learner-facing feedback. In the first, a clinician reads the output before it reaches anyone, and judgment absorbs the instability the missing evidence would have caught. In the second, feedback arrives unmediated and the compensating mechanism is gone. That is why the workload gain stays small: [[human-in-the-loop-ai|supervisor review]] substitutes for validity evidence, and removing the supervisor removes the evidence. With 10 of 13 studies on off-the-shelf models, 12 retrospective and all single-institution, nothing in the base offers a substitute.
 
 What follows is oversight without a supervisor in the loop: automated reproducibility monitoring, systematic bias testing, version-tracked output validation — continuous operations rather than certifications, because updates change scoring behavior and the historical model state may be unreachable.
 
@@ -63,16 +63,16 @@ Two models screened and a record needed both to reject it before exclusion, a de
 ## What this means for practice
 
 - **Clerkship directors.** Keep the supervisor between model and learner until reproducibility and bias evidence exists for that tool and task. Before adoption, require repeated runs on identical inputs with an agreement statistic and subgroup comparison by training level and language background. AI here assists observation; it does not replace it.
-- **Program directors writing procurement terms.** Ask for reproducibility data across versions and the model's version history; an opaque update cycle cannot supply the stability a longitudinal record assumes.
+- **Program directors writing procurement terms.** Ask for reproducibility data across versions and the model's version history; an opaque update cycle cannot supply the stability a [[longitudinal-research|longitudinal]] record assumes.
 - **Faculty developers.** Teach raters to treat fluent AI feedback as an unverified claim; [[hallucination-risk|fabricated findings]] and sentiment penalties against women and gender-neutral language are detectable by a reader who looks.
 - **Accreditation bodies.** Add continuous validity monitoring to what a program must show for AI-assisted assessment, as fairness evidence is for high-stakes testing.
 
 ## Limitations
 
 - Four databases, excluding Embase, CINAHL and PsycINFO, so nursing and allied-health work may be missed; English-language only, from 2022.
-- No formal quality appraisal, consistent with scoping review method: the counts record whether evidence of a kind exists, not whether it is good.
+- No formal quality appraisal, consistent with [[meta-analysis-systematic-review|scoping review]] method: the counts record whether evidence of a kind exists, not whether it is good.
 - Every study was single-institution and 12 of 13 retrospective, which limits claims about live deployment.
-- AI-assisted screening and extraction are exposed to prompt sensitivity and model drift, without human-review benchmarks. One author co-authored an included study; his verification was checked independently.
+- AI-assisted screening and extraction are exposed to prompt sensitivity and model drift, without human-review [[benchmark|benchmarks]]. One author co-authored an included study; his verification was checked independently.
 
 ## Citation
 

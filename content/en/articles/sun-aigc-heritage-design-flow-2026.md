@@ -50,7 +50,7 @@ The condition effect on product quality is the finding with the clearest practic
 
 ## Flow is the largest and least conclusive difference
 
-A half of the variance in reported flow (η2p = 0.50) is a very large effect for an instructional manipulation, and the authors treat it with proportionate caution. The students knew whether they had AI tools, the questionnaire came only at the end, and no attention-control condition existed, so novelty and demand characteristics are live alternatives. The paper also raises the productive-failure objection directly: fluent, frictionless production can feel engaging while bypassing the effortful comparison that builds cultural understanding. Because task fluency, reflective effort and [[metacognition|cognitive effort]] were not measured, the study cannot distinguish engagement that signals learning from engagement that substitutes for it.
+A half of the variance in reported flow (η2p = 0.50) is a very large effect for an instructional manipulation, and the authors treat it with proportionate caution. The students knew whether they had AI tools, the questionnaire came only at the end, and no attention-control condition existed, so novelty and demand characteristics are live alternatives. The paper also raises the [[productive-failure]] objection directly: fluent, frictionless production can feel engaging while bypassing the effortful comparison that builds cultural understanding. Because task fluency, reflective effort and [[metacognition|cognitive effort]] were not measured, the study cannot distinguish engagement that signals learning from engagement that substitutes for it.
 
 ## What this means for practice
 

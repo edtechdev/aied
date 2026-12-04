@@ -31,7 +31,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 
 ## What you can do with it
 
-Four phases organize the skills. Domain analysis extracts items and decomposes learning objectives; structure construction builds the prerequisite relation and enumerates feasible states, fringes and learning paths; application covers adaptive assessment with BLIM or PoLIM, personalized material generation and just-in-time lecture planning; maintenance updates the structure when a curriculum changes. A validation skill checks mathematical and educational properties before the structure is used. The project grounds the pipeline in Knowledge Space Theory, Competence-Based KST, Formal Concept Analysis and Evidence-Centered Design, with a bibliography of more than 60 references.
+Four phases organize the skills. Domain analysis extracts items and decomposes learning objectives; structure construction builds the prerequisite relation and enumerates feasible states, fringes and learning paths; application covers adaptive assessment with BLIM or PoLIM, personalized material generation and just-in-time lecture planning; maintenance updates the structure when a [[curriculum-design|curriculum]] changes. A validation skill checks mathematical and educational properties before the structure is used. The project grounds the pipeline in Knowledge Space Theory, Competence-Based KST, Formal Concept Analysis and Evidence-Centered Design, with a bibliography of more than 60 references.
 
 ## Who it is for
 

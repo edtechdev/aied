@@ -37,7 +37,7 @@ verified: [citation, numbers]
 2. **Limits of agreement were wide.** For PGY-1, the AI–expert mean difference was 3.81 points with 95% limits of agreement from −14.32 to 21.95; for PGY-3, from −41.55 to 39.71.
 3. **Peers did not agree closely either.** Peer–expert intraclass correlations were 0.42 in PGY-1 and 0.46 in PGY-3, so human peer ratings were also only marginally consistent with experts.
 4. **Correlations varied by training stage.** Spearman correlations were moderate and positive for PGY-1 in some structured modules (verification and initial communication, rho = 0.48) but weak or negative for most PGY-3 comparisons (total score, rho = −0.34).
-5. **The system was feasible and acceptable.** Post-training questionnaires described the AI patient as usable for [[formative-assessment|formative practice]], while the scoring comparison gave no support for treating its total score as an expert-equivalent judgment.
+5. **The system was feasible and acceptable.** [[llm-training-and-fine-tuning|Post-training]] [[self-report-measures|questionnaires]] described the AI patient as usable for [[formative-assessment|formative practice]], while the scoring comparison gave no support for treating its total score as an expert-equivalent judgment.
 
 ## What the AI standardized patient actually scored
 

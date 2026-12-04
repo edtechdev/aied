@@ -42,7 +42,7 @@ verified: [citation, numbers]
 
 ## What the model actually says
 
-The design is a cross-sectional survey of teachers recruited through Chinese professional networks between November 2024 and July 2025, with 754 submissions reduced to 719 after screening for incomplete and straight-lined responses. The constructs — GenAI integration, cognitive adaptability, learning agility and teacher perceived professional competence — were each measured by multi-item self-report scales, with confirmatory factor analysis supporting the measurement model before the structural paths were estimated. The authors frame the result through dynamic capability theory and cognitive flexibility theory: teachers who use generative AI encounter unfamiliar instructional situations that require them to restructure knowledge, and that restructuring, rather than the tool, is what shows up as competence. It is a plausible and well-argued account, but it is an account of associations measured at one moment, not of development over time.
+The design is a cross-sectional survey of teachers recruited through Chinese professional networks between November 2024 and July 2025, with 754 submissions reduced to 719 after screening for incomplete and straight-lined responses. The constructs — GenAI integration, cognitive adaptability, learning agility and [[teacher-role|teacher]] perceived professional competence — were each measured by multi-item self-report scales, with confirmatory factor analysis supporting the measurement model before the structural paths were estimated. The authors frame the result through dynamic capability theory and cognitive flexibility theory: teachers who use generative AI encounter unfamiliar instructional situations that require them to restructure knowledge, and that restructuring, rather than the tool, is what shows up as competence. It is a plausible and well-argued account, but it is an account of associations measured at one moment, not of development over time.
 
 ## Reading a mediation model honestly
 
@@ -52,7 +52,7 @@ The paper is more careful than most in this genre about what its numbers can car
 
 - **Faculty developers.** Design professional learning around adaptive reasoning with AI — evaluating generated recommendations, revising plans when output fails — rather than around tool walkthroughs.
 - **School and college leaders.** Do not equate adoption counts with capability; in this model, integration's direct association with perceived competence was marginal.
-- **Program designers.** Build in repeated, varied AI-supported problem solving, which is the experiential condition the learning-agility path assumes.
+- **Program designers.** Build in repeated, varied AI-supported [[problem-solving|problem solving]], which is the experiential condition the learning-agility path assumes.
 - **Researchers.** Treat the indirect paths as hypotheses for [[longitudinal-research|longitudinal]] or observational designs, since self-reported competence and self-reported integration share method variance.
 
 ## Limitations

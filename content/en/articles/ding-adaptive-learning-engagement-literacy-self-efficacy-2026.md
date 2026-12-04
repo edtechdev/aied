@@ -65,7 +65,7 @@ The practical value is in the pairing. A platform that raises scores while leavi
 
 ## What this means for practice
 
-- **Instructors.** Use adaptive platforms as practice tools while keeping a teacher-led comparison of what students can do without them; the study cannot show the platform produced the gains.
+- **Instructors.** Use adaptive platforms as practice tools while keeping a [[teacher-role|teacher]]-led comparison of what students can do without them; the study cannot show the platform produced the gains.
 - **Instructional designers.** Log and report the quality of interaction, not only time on task, so engagement measures distinguish productive use from click-through.
 - **Administrators.** Ask for a comparison condition before scaling an adaptive platform on the strength of pre–post gains.
 - **Researchers.** Add a control group and a baseline engagement measure; the current design cannot separate platform effects from concurrent instruction.

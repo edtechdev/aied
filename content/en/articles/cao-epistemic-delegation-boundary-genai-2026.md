@@ -36,12 +36,12 @@ verified: [citation, numbers]
 2. **The dangerous crossing is joint.** Inquiry is compromised when warrant evaluation and closure pass to the system together, because the learner then cannot judge whether an answer was justified.
 3. **Premature closure is a separate judgment.** Stopping early is classified against the learning objective, so the same behavior can be appropriate in one task and harmful in another.
 4. **Relief can lower later thresholds.** A fluent answer brings relief without repairing the learner's warrant, and the model treats that relief as a signal that may make future closure easier.
-5. **Emotions are both signals and outcomes.** Curiosity, surprise, confusion, anxiety, boredom and relief track appraised knowledge gaps, control and value, and they feed back into the thresholds.
-6. **The theory is testable by design.** A behavioral threshold task and a longitudinal micro-randomized design are specified, with preregistered comparisons among utility-only, stable-trait and dynamic-threshold models.
+5. **Emotions are both signals and outcomes.** Curiosity, surprise, confusion, [[anxiety-and-stress|anxiety]], boredom and relief track appraised knowledge gaps, control and value, and they feed back into the thresholds.
+6. **The theory is testable by design.** A behavioral threshold task and a [[longitudinal-research|longitudinal]] micro-randomized design are specified, with preregistered comparisons among utility-only, stable-trait and dynamic-threshold models.
 
 ## What the model claims
 
-The EDB starts from a familiar problem. A student can produce a better answer with AI while doing less of the epistemic work that produces durable learning, and existing accounts — [[cognitive-offloading|offloading]], [[trust|trust]], self-regulation, shared epistemic agency — describe the tension without specifying when the transfer becomes harmful. Cao's response is to make the moment estimable: a threshold per inquiry function, crossed when the system, rather than the learner, decides that justification is sufficient.
+The EDB starts from a familiar problem. A student can produce a better answer with AI while doing less of the epistemic work that produces durable learning, and existing accounts — [[cognitive-offloading|offloading]], [[trust|trust]], [[self-regulated-learning|self-regulation]], shared epistemic agency — describe the tension without specifying when the transfer becomes harmful. Cao's response is to make the moment estimable: a threshold per inquiry function, crossed when the system, rather than the learner, decides that justification is sufficient.
 
 The distinction between warrant evaluation and closure does the theoretical work. A learner can delegate evidence selection and still evaluate the warrant; that is co-agency. A learner who delegates both has handed over the judgment of whether the answer is justified and the decision that inquiry may stop, which is the point at which the activity stops being inquiry.
 

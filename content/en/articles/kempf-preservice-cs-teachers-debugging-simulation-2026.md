@@ -41,15 +41,15 @@ verified: [citation, numbers]
 
 ## How the simulation worked
 
-The environment is a VR classroom with simulated students that respond in real time and can edit and run code, so a pre-service teacher can question, intervene and observe the result. The GenAI student is the technical enabler: it lets a teacher candidate practice a debugging conversation without a real learner, and it makes the conversation recordable for analysis.
+The environment is a VR classroom with simulated students that respond in real time and can edit and run code, so a pre-service teacher can question, intervene and observe the result. The [[generative-ai|GenAI]] student is the technical enabler: it lets a teacher candidate practice a debugging conversation without a real learner, and it makes the conversation recordable for analysis.
 
-Twelve pre-service CS teachers each completed three debugging scenarios, giving 36 recorded conversations. Data included the recordings, cued retrospective think-aloud protocols and a post-interview with card sorting. Activities were coded into seven categories using qualitative content analysis, then placed on a scenario timeline so their sequence could be examined.
+Twelve pre-service CS teachers each completed three debugging scenarios, giving 36 recorded conversations. Data included the recordings, cued retrospective think-aloud protocols and a post-interview with card sorting. Activities were coded into seven categories using [[qualitative-research|qualitative]] content analysis, then placed on a scenario timeline so their sequence could be examined.
 
 ## What the sequence reveals
 
 The aggregate split matters less than the trajectory. Starting with a diagnostic question is the right instinct, and most participants had it. What decays is the diagnostic stance: as the conversation proceeds, teachers shift to implementing fixes, and the share of diagnostic questioning collapses. Evaluation appears late if at all.
 
-The consequence is a familiar teaching pattern made measurable. A teacher who diagnoses briefly, intervenes at length and rarely checks the effect is not modeling the debugging cycle students are supposed to learn. The simulation exposes that gap in a way a self-report cannot, because the self-report said the repertoire was broader.
+The consequence is a familiar [[pedagogical-patterns|teaching pattern]] made measurable. A teacher who diagnoses briefly, intervenes at length and rarely checks the effect is not modeling the debugging cycle students are supposed to learn. The simulation exposes that gap in a way a self-report cannot, because the self-report said the repertoire was broader.
 
 ## Why the method matters for teacher education
 
@@ -69,7 +69,7 @@ The limits are the usual ones for a small qualitative simulation study. Twelve p
 - Twelve pre-service teachers, one VR simulation and three scenarios per participant.
 - The GenAI-simulated student's realism is not validated against real students.
 - Qualitative coding of 1,009 activities with a seven-category scheme; category boundaries are interpretive.
-- The study describes one teacher-education context and does not test transfer to classroom teaching.
+- The study describes one [[teacher-education]] context and does not test transfer to classroom teaching.
 
 ## Citation
 

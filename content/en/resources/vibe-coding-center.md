@@ -27,7 +27,7 @@ reviewed_by: [editor]
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
 ---
 
-**The Vibe-Coding Center** is Miguel Guhlin's free field guide for a teacher who wants to [[vibe-coding|vibe-code]] a small static educational site with an AI coding assistant — an exit ticket, a quiz, a class portfolio — without shipping an exposed API key or student data along with it.
+**The Vibe-Coding Center** is Miguel Guhlin's free field guide for a [[teacher-role|teacher]] who wants to [[vibe-coding|vibe-code]] a small static educational site with an AI coding assistant — an exit ticket, a quiz, a class portfolio — without shipping an exposed API key or student data along with it.
 
 ## What you can do with it
 
@@ -39,7 +39,7 @@ The companion [EduSynth Hub examples](https://mguhlin.github.io/funquiz/examples
 
 ## Who it is for
 
-Teachers and [[learning-design|instructional designers]] in K-12 and higher education who can describe the tool they want and are willing to check what the assistant produced. It also suits a department that wants one shared checklist before anyone publishes a student-facing tool, and instructors teaching [[ai-literacy|AI literacy]] through building rather than through critique.
+Teachers and [[learning-design|instructional designers]] in [[k-12]] and [[higher-ed|higher education]] who can describe the tool they want and are willing to check what the assistant produced. It also suits a department that wants one shared checklist before anyone publishes a student-facing tool, and instructors teaching [[ai-literacy|AI literacy]] through building rather than through critique.
 
 ## Notes and caveats
 

@@ -34,7 +34,7 @@ verified: [citation, numbers]
 ## Key Findings
 
 1. **Offloading was held to the same level in both populations.** Module 1 averaged 3.89 for undergraduates and 3.86 for MBA students on the five-point scale, and neither the parametric nor the rank-based test separated them. "I often copy agent output directly without thinking" averaged 2.30 in both cohorts.
-2. **No outcome dimension survived correction for multiple comparisons.** AI courseware support favored undergraduates (4.09 against 3.80) and process-based assessment favored MBA students (3.95 against 3.71), and both differences dissolved once the tests were corrected; every other dimension sat within a third of a point.
+2. **No outcome dimension survived correction for multiple comparisons.** AI courseware support favored undergraduates (4.09 against 3.80) and [[process-oriented-assessment|process-based assessment]] favored MBA students (3.95 against 3.71), and both differences dissolved once the tests were corrected; every other dimension sat within a third of a point.
 3. **Error detection was the one medium-sized divide.** "I can detect flaws or errors in agent-generated content" scored 3.40 for undergraduates against 3.93 for MBA students — confidence rather than audited competence, the authors stress.
 4. **The sample divided into two types, not two cohorts.** Cluster analysis returned "deeply engaged" (n = 34, 56.7%; co-creation 4.21, risk 3.41) and "prudent self-reliant" (n = 26, 43.3%; co-creation 3.94, risk 2.51), and the type was independent of cohort.
 5. **Co-creation and dependence rose together.** The two types differed far more on risk than on co-creation, so heavy [[student-ai-interaction|engagement with the agent]] bought no protection from dependence; the split ran 20 to 10 among undergraduates against 14 to 16 among MBA students.
@@ -47,7 +47,7 @@ The study drew on two intact classes at a foreign studies university in South Ch
 
 The instrument was the Questionnaire on Learning Experience and Outcomes in AI-Agent-Assisted Business English, in parallel versions: seven modules, 70 items, five-point Likert (1 = strongly disagree, 5 = strongly agree), background items, and four open-ended questions. All 30 per cohort came back valid. Four items phrased "compared with before" were removed from module scores for between-group tests, because the cohorts hold different reference frames, leaving Module 2 at 9 items, Module 6 at 8, and Module 7 at 9.
 
-Analysis used Welch's t-tests with Mann-Whitney robustness checks, Cohen's d with confidence intervals, and Holm correction, plus a radar-chart profile comparison. Clustering standardized a co-creation composite (items 1, 2, 9, 10) against an offloading-risk composite (raw items 5, 8, 54) and ran K-means with k = 2-4 chosen by silhouette; hierarchical regression entered gender, prior GenAI experience, and use frequency before cohort. Module 6 covered [[student-engagement|engagement]], self-efficacy, and collaborative [[agency|agency]]. Open-ended responses were coded by two researchers at Cohen's κ = .84.
+Analysis used Welch's t-tests with Mann-Whitney robustness checks, Cohen's d with confidence intervals, and Holm correction, plus a radar-chart profile comparison. Clustering standardized a co-creation composite (items 1, 2, 9, 10) against an offloading-risk composite (raw items 5, 8, 54) and ran K-means with k = 2-4 chosen by silhouette; hierarchical regression entered gender, prior GenAI experience, and use frequency before cohort. Module 6 covered [[student-engagement|engagement]], [[self-efficacy]], and collaborative [[agency|agency]]. Open-ended responses were coded by two researchers at Cohen's κ = .84.
 
 ## Both cohorts co-created; the divide ran through them
 
@@ -59,9 +59,9 @@ The open-ended comparison undercut the predicted timing story. Both cohorts desc
 
 ## Why uniform rules, not learner level, set the floor
 
-The authors' explanation is instructional. Three rules did the work: "independent first, collaborative second," requiring a student draft before any AI contact; "no finished texts—only interrogation," barring the agent from producing deliverables; and "trace plus reflection," obliging submitted exchanges and attribution of each major revision. Together these institutionalize what stronger learners elsewhere had to invent. Open-ended GenAI use elsewhere produced a Matthew effect: prior domain knowledge separated autonomous planners from blind copiers at d = 1.35, and only high and medium performers reflowed argumentative responsibility to themselves through deliberate prompting. Here the reflow was written into the assignment.
+The authors' explanation is instructional. Three rules did the work: "independent first, collaborative second," requiring a student draft before any AI contact; "no finished texts—only interrogation," barring the agent from producing deliverables; and "trace plus reflection," obliging submitted exchanges and attribution of each major revision. Together these institutionalize what stronger learners elsewhere had to invent. Open-ended GenAI use elsewhere produced a Matthew effect: prior domain knowledge separated autonomous planners from blind copiers at d = 1.35, and only high and medium performers reflowed argumentative responsibility to themselves through deliberate [[prompt-engineering|prompting]]. Here the reflow was written into the assignment.
 
-Expertise narrowed rather than vanished. Detecting flaws in agent output is the schema-dependent quality-control step, and there the MBA advantage appeared (d = -0.67), consistent with the expectation that scaffolds helping novices matter less to learners who already hold the relevant schemas. The corollary the authors press hardest is that fluency is not gatekeeping: deciding when to work unaided remains an act of [[self-regulated-learning|self-regulation]] that tool exposure does not supply.
+Expertise narrowed rather than vanished. Detecting flaws in agent output is the schema-dependent quality-control step, and there the MBA advantage appeared (d = -0.67), consistent with the expectation that [[scaffolding|scaffolds]] helping novices matter less to learners who already hold the relevant schemas. The corollary the authors press hardest is that fluency is not gatekeeping: deciding when to work unaided remains an act of [[self-regulated-learning|self-regulation]] that tool exposure does not supply.
 
 ## Why this is weaker evidence than it looks
 
@@ -74,7 +74,7 @@ Everything is [[self-report-measures|self-report]]. No prompt logs, no copying r
 - **Instructors.** Put the sequence in the assignment, not the syllabus. A mandatory draft before any AI contact, a ban on finished AI text, and a submitted exchange log held copying at the same level in both classes.
 - **Program designers.** Stop differentiating by academic level: cohort explained at most 2.1% of additional variance while two learner types ran through both populations. Screen for dependence risk from early interaction data and target individuals, not classes.
 - **Instructors working with first-years.** Teach error detection rather than assuming tool fluency supplies it; a seeded-error exercise in finding the errors and boilerplate in AI output addresses the one measurable gap.
-- **Assessment designers.** Expect resistance to process-based grading to be uneven. MBA students were more receptive (Mann-Whitney p = .0099) while undergraduate perceptions were diffuse, so the rules need worked examples at the lower level.
+- **Assessment designers.** Expect resistance to process-based grading to be uneven. MBA students were more receptive (Mann-Whitney p = .0099) while undergraduate perceptions were diffuse, so the rules need [[worked-examples|worked examples]] at the lower level.
 - **Researchers.** Pair any self-report offloading scale with platform logs before claiming a design contains offloading; the mechanism proposed here is plausible and untested behaviorally.
 
 ## Limitations
@@ -84,7 +84,7 @@ Everything is [[self-report-measures|self-report]]. No prompt logs, no copying r
 - Retrospective items were dropped from between-group comparisons, losing information and shortening three modules.
 - Self-report throughout, with no behavioral verification of copying rates or error-detection accuracy.
 - Baseline non-equivalence on prior GenAI experience and curricular position, folded into the cohort variable.
-- Low reliability for Module 1 among MBA students and adjusted Module 7 among undergraduates, though the Module 1 result held on the positive-item composite; the MBA data also overlap with a companion paper's longitudinal study, and a few respondents were unsure what "facilitated seminar" meant.
+- Low reliability for Module 1 among MBA students and adjusted Module 7 among undergraduates, though the Module 1 result held on the positive-item composite; the MBA data also overlap with a companion paper's [[longitudinal-research|longitudinal study]], and a few respondents were unsure what "facilitated seminar" meant.
 
 ## Citation
 

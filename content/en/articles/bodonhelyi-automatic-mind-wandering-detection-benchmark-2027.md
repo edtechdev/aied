@@ -35,18 +35,18 @@ verified: [citation, numbers]
 
 1. **Reported accuracy falls sharply once the model is tested on unseen learners.** The China EEG dataset that reported strong separation under a user-dependent split fell to a thin margin above chance once participants were separated; the authors attribute the original figure to evaluation, not to a better model.
 2. **Mind wandering is frequent and costly across a population, and weakly predictive for any one learner.** It takes roughly 30% of study time (Wong et al., 2022) and about 46.9% of waking life (Killingsworth & Gilbert, 2010), yet accounts for approximately 7% of the variance in learning outcomes.
-3. **Simple classifiers match or beat deep and federated models.** Traditional machine learning led on four of seven EEG datasets, and logistic regression or a support vector machine won every facial-video dataset — a consequence, the authors argue, of small heterogeneous samples.
-4. **No modality is both accurate and deployable.** EEG carries the strongest signal but needs laboratory conditions and expert setup; webcam video scales and performs worst; the one fused multimodal dataset did not beat its own single modalities.
+3. **Simple classifiers match or beat deep and federated models.** Traditional [[machine-learning|machine learning]] led on four of seven EEG datasets, and logistic regression or a support vector machine won every facial-video dataset — a consequence, the authors argue, of small heterogeneous samples.
+4. **No modality is both accurate and deployable.** EEG carries the strongest signal but needs laboratory conditions and expert setup; webcam video scales and performs worst; the one fused [[multimodal]] dataset did not beat its own single modalities.
 5. **Detected lapses did not predict immediate learning in the new eye-tracking data.** Mind wandering frequency was not significantly related to post-test gain but predicted lower gaze synchrony, separating "the model found a lapse" from "the lapse cost something."
 6. **The window after a probe is easier to classify than the window before it.** Post-probe models beat pre-probe models on all three datasets with complete recordings, though the authors cannot say whether this is re-engagement or a reaction to the interruption.
 
 ## What the review and benchmark actually covered
 
-The review follows PRISMA 2020, screening 813 records from the initial search and 149 from an update, helped by ASReview, down to 60 studies of learning tasks; driving and clinical work were excluded, and with metrics too varied for pooling it is a qualitative synthesis organized by modality, environment, algorithm family, and task authenticity.
+The review follows [[meta-analysis-systematic-review|PRISMA]] 2020, screening 813 records from the initial search and 149 from an update, helped by ASReview, down to 60 studies of learning tasks; driving and clinical work were excluded, and with metrics too varied for pooling it is a [[qualitative-research|qualitative]] synthesis organized by modality, environment, algorithm family, and task authenticity.
 
 The benchmark re-evaluates every publicly available or author-accessible educational dataset under one pipeline: 14 datasets (seven EEG, two facial video, five eye tracking, one physiological, one fused multimodal), split by task authenticity into five authentic instructional tasks, four controlled learning tasks, and five general cognitive tasks. Thirteen traditional, neural, and federated models ran on a fixed 80–10–10 person-independent split with 5-fold tuning and five seeds, across more than 8,000 runs.
 
-The new eye-tracking dataset adds 56 participants watching three instructional videos on derivatives, gaze at 1000 Hz, keypress self-reports taken without interrupting viewing, and pre-, post-, and one-week retention tests; post-test scores rose substantially over pre-test.
+The new eye-tracking dataset adds 56 participants watching three [[video-education|instructional videos]] on derivatives, gaze at 1000 Hz, keypress self-reports taken without interrupting viewing, and pre-, post-, and one-week retention tests; post-test scores rose substantially over pre-test.
 
 ## Why person-independent evaluation collapses the numbers
 
@@ -60,9 +60,9 @@ Class imbalance compounds it: mind wandering is a minority class, so accuracy re
 
 EEG has the highest ceiling and the worst deployment profile: six of seven datasets were recorded in controlled laboratories, and the hardware runs from 8 to 64 expert-placed channels that never travel to a student's laptop.
 
-Facial video is the opposite trade: the camera is already in the machine and the ceiling is low, with logistic regression or SVMs winning every video dataset while neural models proved unstable across seeds. Eye tracking sits between, with no dominant model across five datasets. Physiological signals have one dataset and no firm conclusion; data scarcity, not model choice, is the binding constraint. Fusion did not help: on the one multimodal dataset, combined features underperformed the best single modality.
+Facial video is the opposite trade: the camera is already in the machine and the ceiling is low, with logistic regression or SVMs winning every video dataset while neural models proved unstable across seeds. Eye tracking sits between, with no dominant model across five datasets. [[sensor-and-gaze-analytics|Physiological signals]] have one dataset and no firm conclusion; data scarcity, not model choice, is the binding constraint. Fusion did not help: on the one multimodal dataset, combined features underperformed the best single modality.
 
-The cost side is pointed. Under the EU AI Act, continuous attention monitoring would likely be classified high-risk, requiring human oversight and bias mitigation. Facial video and gaze can reveal biometric identity, health information, and affective state well beyond the lesson. Monitoring also changes the thing it measures: a panopticon effect that raises anxiety, a Hawthorne effect that teaches students to perform attention for the algorithm. Models trained on neurotypical data risk reading gaze aversion or fidgeting in autistic and ADHD learners as drift. The authors' floor is privacy-by-design training such as federated learning, data minimization and consent, and a non-monitored pathway carrying no academic penalty.
+The cost side is pointed. Under the EU AI Act, continuous attention monitoring would likely be classified high-risk, requiring human oversight and [[bias-mitigation|bias mitigation]]. Facial video and gaze can reveal biometric identity, health information, and affective state well beyond the lesson. Monitoring also changes the thing it measures: a panopticon effect that raises [[anxiety-and-stress|anxiety]], a Hawthorne effect that teaches students to perform attention for the algorithm. Models trained on neurotypical data risk reading gaze aversion or fidgeting in autistic and ADHD learners as drift. The authors' floor is privacy-by-design training such as federated learning, data minimization and consent, and a non-monitored pathway carrying no academic penalty.
 
 ## Detection is not intervention
 
@@ -70,7 +70,7 @@ The benchmark answers whether a signal separates from on-task behavior; it does 
 
 Timing makes this harder. Real-time support needs inference in seconds, while the post-probe result suggests the most distinguishable signal arrives after the lapse, when a nudge is late and a summary of missed content may be the only useful response.
 
-Deployment risk is institutional. The paper names the misuse it expects — attention scores folded into grading — and prescribes a human in the loop, AI as advisory, and educators seeing aggregated class-level patterns rather than per-student scores. That keeps the system inside [[learning-analytics|learning analytics]] as support for [[self-regulated-learning|self-regulated learning]] rather than an [[assessment|assessment]] instrument, the only framing in which accuracy at this level is tolerable.
+Deployment risk is institutional. The paper names the misuse it expects — attention scores folded into grading — and prescribes a [[human-in-the-loop-ai|human in the loop]], AI as advisory, and educators seeing aggregated class-level patterns rather than per-student scores. That keeps the system inside [[learning-analytics|learning analytics]] as support for [[self-regulated-learning|self-regulated learning]] rather than an [[assessment|assessment]] instrument, the only framing in which accuracy at this level is tolerable.
 
 ## What this means for practice
 
@@ -86,7 +86,7 @@ Deployment risk is institutional. The paper names the misuse it expects — atte
 - One protocol carries every result: a single 80–10–10 person-independent split with 5-fold tuning and no nested cross-validation.
 - The benchmark measures detection accuracy, not benefit; no experiment tests whether a triggered intervention improves learning.
 - Binary labels and fixed 10-second windows flatten a heterogeneous phenomenon, leaving aware versus unaware lapses and continuous streams outside the measurement.
-- Only two of the 14 datasets include comprehension measures, and neurodivergent and culturally diverse learners are underrepresented — two datasets excluded neurodivergent participants outright.
+- Only two of the 14 datasets include comprehension measures, and [[neurodiversity|neurodivergent]] and culturally diverse learners are underrepresented — two datasets excluded neurodivergent participants outright.
 - Task type, environment, ground truth, and dataset size co-vary across the datasets, so the patterns described are descriptive rather than causal.
 
 ## Citation

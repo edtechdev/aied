@@ -30,7 +30,7 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **Readiness carries a third of the literacy pathway.** AI readiness accounted for 37.5% of the total association between AI literacy and intention — the one indirect pathway in the study large enough to argue for a curriculum that builds preparedness rather than knowledge alone.
+1. **Readiness carries a third of the literacy pathway.** AI readiness accounted for 37.5% of the total association between AI literacy and intention — the one indirect pathway in the study large enough to argue for a [[curriculum-design|curriculum]] that builds preparedness rather than knowledge alone.
 2. **The same mediator barely touches the belief pathway.** For the composite of attitude, subjective norms and perceived behavioral control, readiness carried 4.2% of the total association, so almost all of that association reached intention without passing through readiness.
 3. **Beliefs outweighed knowledge.** The composite's direct association with intention was far larger than literacy's, and attitude was the strongest single correlate of intention anywhere in the data.
 4. **Students wanted AI more than they felt able to use it.** 83.7% wanted AI content added to the curriculum and 85.5% were interested in the technology, yet perceived behavioral control scored lowest of the three antecedents at 15.03 of a possible 21.
