@@ -13,6 +13,7 @@
  */
 export const ENGLISH_LOCALE_NAMES: Record<string, string> = {
   en: 'English',
+  am: 'Amharic',
   ar: 'Arabic',
   bg: 'Bulgarian',
   bn: 'Bengali',
@@ -24,6 +25,7 @@ export const ENGLISH_LOCALE_NAMES: Record<string, string> = {
   fa: 'Persian',
   fi: 'Finnish',
   fr: 'French',
+  ha: 'Hausa',
   he: 'Hebrew',
   hi: 'Hindi',
   hr: 'Croatian',
@@ -33,6 +35,7 @@ export const ENGLISH_LOCALE_NAMES: Record<string, string> = {
   it: 'Italian',
   ja: 'Japanese',
   ko: 'Korean',
+  mr: 'Marathi',
   nl: 'Dutch',
   no: 'Norwegian',
   pl: 'Polish',
@@ -43,6 +46,7 @@ export const ENGLISH_LOCALE_NAMES: Record<string, string> = {
   sr: 'Serbian',
   sv: 'Swedish',
   sw: 'Swahili',
+  ta: 'Tamil',
   th: 'Thai',
   tl: 'Tagalog',
   tr: 'Turkish',

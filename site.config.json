@@ -161,6 +161,22 @@
         "label": "ไทย"
       },
       {
+        "code": "ta",
+        "label": "தமிழ்"
+      },
+      {
+        "code": "mr",
+        "label": "मराठी"
+      },
+      {
+        "code": "am",
+        "label": "አማርኛ"
+      },
+      {
+        "code": "ha",
+        "label": "Hausa"
+      },
+      {
         "code": "tl",
         "label": "Tagalog"
       },

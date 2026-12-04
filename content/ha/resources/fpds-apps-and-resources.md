@@ -1,0 +1,48 @@
+---
+title: "Ayyuka da Albarkatun FPDS"
+created: "2026-12-04T16:30:00-05:00"
+updated: "2026-12-04T16:30:00-05:00"
+translation_of: "resources/fpds-apps-and-resources"
+source_updated: "2026-11-13T08:48:20-05:00"
+translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
+type: resource
+summary: "Shafin albarkatun jamaʼa na Faculty Professional Development Services na Kwalejin Hillsborough, wanda ke tattara masu horar da ƙirar AI, kwas ɗin Canvas da jagororin samun dama a wuri ɗaya."
+url: https://fpdshc.github.io/apps/
+source_code: https://github.com/fpdshc/apps
+author: "Faculty Professional Development Services at Hillsborough College"
+resource_type: [collection of tools]
+access: [free]
+license: "MIT"
+last_verified: "2026-10-24"
+foundations: [academic-integrity, learning-design, educational-development, ai-literacy]
+pedagogy: [online-teaching-and-learning]
+technology: [generative-ai, open-source]
+ethics: [accessibility, universal-design-for-learning]
+audience: [instructors, faculty developers, instructional designers]
+level: [higher ed]
+confidence: high
+connected_resources: [eduprompts, gemini-notebook, liascript, vibe-coding-center]
+contributors: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-04"
+    agent: hermes-agent
+connected_concepts: [academic-integrity, learning-design, generative-ai, accessibility, educational-development, online-teaching-and-learning, ai-literacy]
+---
+
+*Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna.*
+
+**Ayyuka da Albarkatun FPDS** ita ce babbar cibiyar jamaʼa don kayan aikin koyarwa da Faculty Professional Development Services na Kwalejin Hillsborough ya gina kuma ya tattara. Shigarwa goma sha biyar suna ƙarƙashin manyan kanun kai uku — AI, samun dama da koyarwa — kuma kowace ɗaya tana buɗe kayan aikin da kanta.
+
+## Abin da za ka iya yi da shi
+
+Sashen AI ɗin yana ɗauke da masu horar da tattaunawa huɗu a Playlab: AI Teaching Coach wanda ke haɗa abin da ke hana ɗalibi cin nasara da dabarar da ta dogara da shaida, AI Literacy Design Coach wanda ke daidaita [[ai-literacy|ilimin AI]] da kwas, Academic Habits Coach na ɗalibai, da AI-Era Assignment Design Coach, wanda kuma akwai shi a matsayin littafin rubutu na NotebookLM da takardar aiki marar AI kuma yana ɗaukar ayyukan darasi a matsayin batun daidaito maimakon batun kare su daga AI. Har ila yau tana ɗauke da kwas na Canvas na kayan ilimin AI da aka riga aka shirya, ziyarar AI Petting Zoo da za a yi da kanka, Gemini Gem don tsara sasanni na kan layi, da wannan tushen ilimi. Samun dama, jerin dubawa na Canvas na ofishin kansa ne ke jagoranta, wanda ke tambayar abin da kake aiki da shi sannan ya bi shafuka, hotuna, takardu, silaidu, PDF, bidiyo da hanyoyin haɗi kafin cikakken bincike na kwas; gefensa akwai littafin Pressbooks na kwalejin kan [[universal-design-for-learning|samun damar dijital]] da Gemini Gem wanda ke rubuta rubutun madadin (alt text). Sashen Koyarwa yana tattara kwas na littafin jagora don [[online-teaching-and-learning|koyarwa a kan Canvas]], kayan farawa da za a kwafa cikin kwas ɗinka, kwas na dabaru da suka dogara da shaida tare da kayan Canvas da aka riga aka shirya, da jerin dubawa na koyarwa ta kan layi. Ita kanta cibiyar shafi ne a tsaye da aka gina da salon vibe coding — tsarin da [Vibe-Coding Center](/aied/resources/vibe-coding-center/) ke bayyanawa ga malamai da suke gina nasu: HTML, CSS da JavaScript tsarkaka a kan GitHub Pages, babu sabar, da maʼajiyar da ke da lasisin MIT wadda wani sashe zai iya kwafawa.
+
+## Waɗanda aka yi wa aikin
+
+Malamai da maʼaikatan [[educational-development|ci gaban ilimi]] a Kwalejin Hillsborough, da malamai a wasu wurare da ke neman misali da aka riga aka yi na ƙaramin shafi na ci gaban malamai da aka gina daga shafuka a tsaye wanda za a iya kwafawa maimakon sake ginawa.
+
+## Bayanan kula da gargadi
+
+Karatu baya buƙatar asusu, kuma kwas ɗin Canvas da jerin dubawa da yake haɗawa zuwa gare su na jamaʼa ne. Masu horar da Playlab da Gemini Gems da littattafan rubutu sabis ne na ɓangare na uku waɗanda suke buƙatar asusu. Katunan suna fitowa daga `apps.json`, don haka cikakken jerin yana buƙatar JavaScript kuma madadin marar-script ɗin yana ambaton takwas daga cikin goma sha biyar; gajeriyar hanyar haɗi `tinyurl.com/fpdapps` da lambar QR a kan kai suna buɗe shi a wayar hannu. Maʼajiyar software ce da ke da lasisin MIT, yayin da jagororin da yake haɗawa zuwa gare su suna da nasu lasisin, littafin Pressbooks yana cikinsu ƙarƙashin lasisin Creative Commons marar kasuwanci. Babu jadawalin wallafawa, don haka shafin yana canzawa ba tare da sanarwa ba.
