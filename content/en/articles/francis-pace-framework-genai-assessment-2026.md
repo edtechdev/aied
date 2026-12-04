@@ -1,6 +1,6 @@
 ---
 title: "Assessing the process, not the product: the PACE framework for generative AI in higher education"
-created: "2026-11-17T09:40:00-05:00"
+created: "2026-11-17T09:29:14-05:00"
 updated: "2026-11-17T09:40:00-05:00"
 type: article
 authors: ["Francis, N. J.", "Rutherford, S. M.", "Smith, D. P."]
@@ -55,10 +55,10 @@ Process assessment can reproduce the biases that discredited detection, so the f
 
 ## What this means for practice
 
-- **Instructors:** Pair every process artifact with a short synchronous conversation about the decisions inside it, because a log on its own is the kind of talk that changes nothing, and treat directing a tool as itself [[authentic-assessment|authentic assessment]] of professional practice.
-- **Assessment designers:** Report process and product as separate outcomes and grade a profile across the domains that matter for the task, rather than demanding the same level in all five; [[rubrics-genai-process-based-assessment-2026|process-based rubrics]] show how the mechanics can work.
-- **Faculty developers:** Calibrate markers on the four agency levels with exemplars before adopting the rubric; the authors concede that descriptors alone do not produce consistent judgments.
-- **Program directors:** Adopt PACE across a program rather than in one module, so students meet the same expectations repeatedly, and decide in advance whether GenAI tasks are compulsory or carry an equivalent alternative.
+- **Instructors.** Pair every process artifact with a short synchronous conversation about the decisions inside it, because a log on its own is the kind of talk that changes nothing, and treat directing a tool as itself [[authentic-assessment|authentic assessment]] of professional practice.
+- **Assessment designers.** Report process and product as separate outcomes and grade a profile across the domains that matter for the task, rather than demanding the same level in all five; [[rubrics-genai-process-based-assessment-2026|process-based rubrics]] show how the mechanics can work.
+- **Faculty developers.** Calibrate markers on the four agency levels with exemplars before adopting the rubric; the authors concede that descriptors alone do not produce consistent judgments.
+- **Program leaders.** Adopt PACE across a program rather than in one module, so students meet the same expectations repeatedly, and decide in advance whether GenAI tasks are compulsory or carry an equivalent alternative.
 
 ## Limitations
 

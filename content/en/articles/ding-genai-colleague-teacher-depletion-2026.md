@@ -60,10 +60,10 @@ The design is cross-sectional, so the sequence from use to anxiety to withdrawal
 
 ## What this means for practice
 
-- **Instructors:** Keep a two-column log for a month: tasks where generative AI returned time and tasks where it created rework. Bring the second column to whoever supports teaching technology rather than absorbing it.
-- **Faculty developers:** Move training from tool operation to instructional integration, using studio cases where the tool fails, and write generative AI into briefs where it has a defined job, keeping critique and selection with students. Pair every demonstration with a segment on what it cannot judge.
-- **Administrators:** Make support perceptible: a named support person, protected time, and a commitment that survives the semester. Announcing a pilot and then retrenching is the breach condition the model identifies.
-- **Researchers:** Separate mandated from voluntary use and test group differences. Both are the institutional variables the moderation argument depends on, and neither was measured.
+- **Instructors.** Keep a two-column log for a month: tasks where generative AI returned time and tasks where it created rework. Bring the second column to whoever supports teaching technology rather than absorbing it.
+- **Faculty developers.** Move training from tool operation to instructional integration, using studio cases where the tool fails, and write generative AI into briefs where it has a defined job, keeping critique and selection with students. Pair every demonstration with a segment on what it cannot judge.
+- **Administrators.** Make support perceptible: a named support person, protected time, and a commitment that survives the semester. Announcing a pilot and then retrenching is the breach condition the model identifies.
+- **Researchers.** Separate mandated from voluntary use and test group differences. Both are the institutional variables the moderation argument depends on, and neither was measured.
 
 ## Limitations
 

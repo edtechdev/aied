@@ -1,6 +1,6 @@
 ---
 title: "Training and Technology Acceptance of ChatGPT in University Students of Social Sciences: A Netcoincidental Analysis"
-created: "2026-11-17T06:35:00-05:00"
+created: "2026-11-17T06:03:44-05:00"
 updated: "2026-11-17T06:35:00-05:00"
 type: article
 authors: ["García-Alonso, E. M.", "León-Mejía, A. C.", "Sánchez-Cabrero, R.", "Guzmán-Ordaz, R."]
@@ -30,7 +30,7 @@ reviewed_by: [editor]
 ## Key Findings
 
 - **Usefulness and credibility organize the attitudes.** The coincidence network places perceived utility and credibility centrally, which is the TAM prediction arriving in a Spanish social science faculty.
-- **Prior experience predicts favour.** Students with earlier exposure to ChatGPT, familiarity with video games and some programming knowledge held more positive attitudes.
+- **Prior experience predicts favor.** Students with earlier exposure to ChatGPT, familiarity with video games and some programming knowledge held more positive attitudes.
 - **Training is associated with less confidence, not more.** Students who received specific training showed lower confidence in the tool, the opposite of what a skills-deficit account predicts.
 - **Academic year and gender structure the network.** Both variables appear as shaping attitudes and reported behavior rather than as controls.
 - **The sample is 216 students and highly feminised.** 72.3% female, from one faculty, by convenience sampling.
@@ -49,10 +49,10 @@ The social science context also matters. These students are being trained to int
 
 ## What this means for practice
 
-- **Instructors:** do not measure the success of AI training by enthusiasm. Lower confidence after training can be the intended outcome if the training taught students what the tool gets wrong.
-- **Faculty developers:** target credibility explicitly. It sits at the network's center alongside usefulness, and it is the belief that outlasts a workshop.
-- **Instructors:** assume prior experience is unevenly distributed — gaming and programming familiarity both mattered here — and teach the tool rather than assuming it.
-- **Programmes:** build calibration into the curriculum: when to trust an output, what to verify, what to disclose.
+- **Instructors.** Do not measure the success of AI training by enthusiasm. Lower confidence after training can be the intended outcome if the training taught students what the tool gets wrong.
+- **Faculty developers.** Target credibility explicitly. It sits at the network's center alongside usefulness, and it is the belief that outlasts a workshop.
+- **Instructors.** Assume prior experience is unevenly distributed — gaming and programming familiarity both mattered here — and teach the tool rather than assuming it.
+- **Program leaders.** Build calibration into the curriculum: when to trust an output, what to verify, what to disclose.
 
 ## Limitations
 

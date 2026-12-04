@@ -33,7 +33,7 @@ methods: [ai-ed-evaluation]
 4. **Turn-level simulators collapsed on hard profiles.** Turn-level GPT-OSS failed completely on at least one difficult or long-horizon profile in each environment, driving worst-profile scores to zero.
 5. **Supervised fine-tuning was the adaptation that worked.** Every improvement surviving correction came from adding SFT; no comparison involving reward-ranked fine-tuning (RAFT) was significantly positive.
 6. **The planner and generator do different jobs.** Ablating the planner returned prompted-level density and coverage, while ablating the generator reduced coverage — the planner maintains alignment, the generator broadens coverage.
-7. **The human-aligned judge agreed with blind human profile labels on every annotated trajectory.** Agreement was κ = 1.00 on profile labels, and 0.83 and 0.94 on two hard-signature checks.
+7. **The human-aligned judge agreed with blind human profile labels on every annotated trajectory.** Agreement was exact on profile labels and close on two harder signature checks.
 
 ## Why long horizons break turn-level simulation
 
@@ -55,10 +55,10 @@ That asymmetry is a deployment constraint rather than a footnote: a small model 
 
 ## What this means for practice
 
-- **Simulate trajectories, not turns, when testing a platform.** A simulator that re-decides every action drifts off its profile, which makes results from long sessions unreliable.
-- **Budget for a cheap supervision mix.** Three real trajectories per profile plus a teacher model held up in this study, which is within reach of a single course rather than a data team.
-- **Check coverage, not just consistency.** A faithful-looking simulator that under-represents the students an intervention targets will make the intervention look better than it is.
-- **Validate the backbone on your environment.** Architecture gains disappeared or reversed with a smaller model and long context, so configuration testing is part of the work.
+- **Researchers.** Simulate trajectories, not turns, when testing a platform. A simulator that re-decides every action drifts off its profile, which makes results from long sessions unreliable.
+- **Researchers.** Budget for a cheap supervision mix. Three real trajectories per profile plus a teacher model held up in this study, which is within reach of a single course rather than a data team.
+- **Researchers.** Check coverage, not just consistency. A faithful-looking simulator that under-represents the students an intervention targets will make the intervention look better than it is.
+- **Researchers.** Validate the backbone on your environment. Architecture gains disappeared or reversed with a smaller model and long context, so configuration testing is part of the work.
 
 ## Limitations
 

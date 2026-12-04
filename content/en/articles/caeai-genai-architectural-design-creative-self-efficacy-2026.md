@@ -28,12 +28,12 @@ source_depth: full text
 ## Key Findings
 
 1. Across 36 students, the GenAI and precedent-search workflows showed no significant overall differences in design performance, cognitive load, or task-specific creative self-efficacy after the revision phase.
-2. General creative self-efficacy declined significantly under GenAI support (DiD = −0.543, 95% CI [−1.068, −0.017]), even as task-specific confidence held roughly steady in both conditions.
-3. An exploratory subgroup analysis suggested novice GenAI users outperformed novice precedent-search users at revision (F(1, 32) = 4.303, p = 0.046, partial η² = 0.118), a pattern the authors treat cautiously.
-4. Prompt-level analyses found iterative, task-specific strategies (CD3 and CD6) associated with larger cognitive-load reductions (r = −0.566, p = 0.022; r = −0.518, p = 0.039), though neither survived multiple-comparison correction.
+2. General creative self-efficacy declined significantly under GenAI support — a moderate shift, reliably below zero — even as task-specific confidence held roughly steady in both conditions.
+3. An exploratory subgroup analysis suggested novice GenAI users outperformed novice precedent-search users at revision, by a small-to-moderate margin, a pattern the authors treat cautiously.
+4. Prompt-level analyses found iterative, task-specific strategies (CD3 and CD6) associated with larger cognitive-load reductions, though neither association survived multiple-comparison correction.
 5. Prompt count and word count showed no association with cognitive-load change, indicating that interaction volume mattered less than the iterative nature of engagement with generated outputs.
-6. Item-level workload analysis found a significant reduction in physical demand for the GenAI group (DiD = −0.55 SDs, 95% CI [−0.92, −0.17]) alongside a marginal rise in frustration (DiD = 0.76 SDs).
-7. GenAI participants produced substantially more text than those searching precedents (110 ± 74.73 versus 9.24 ± 9.63 words, p < 0.001), showing that prompt formulation itself carries a real cognitive cost.
+6. Item-level workload analysis found a significant reduction in physical demand for the GenAI group alongside a marginal rise in frustration.
+7. GenAI participants produced more than ten times as much text as those searching precedents, showing that prompt formulation itself carries a real cognitive cost.
 
 ## Two workflows, one null overall result
 
@@ -50,10 +50,10 @@ Prompt analysis of 16 GenAI participants showed wide variation — 3 to 26 promp
 ## What this means for practice
 
 - **Instructors.** Sequence AI-mediated and AI-free phases so students can distinguish their own contributions from generated content, protecting creative agency and general self-belief.
-- Treat prompt literacy as a teachable competency: model iterative, task-specific prompting rather than assuming students already know how to formulate effective requests.
-- Match [[scaffolding|scaffolding]] to competence — position GenAI as ideation support for novices and as a [[critical-thinking|critical evaluation]] tool for more experienced learners.
-- Because interaction volume did not reduce load, design activities around the quality of the generate–evaluate–refine cycle rather than around how many prompts students produce.
-- Provide structured guidance and explicit evaluation criteria, since unstructured GenAI use may redistribute rather than reduce cognitive effort.
+- **Instructors.** Treat prompt literacy as a teachable competency: model iterative, task-specific prompting rather than assuming students already know how to formulate effective requests.
+- **Instructors.** Match [[scaffolding|scaffolding]] to competence — position GenAI as ideation support for novices and as a [[critical-thinking|critical evaluation]] tool for more experienced learners.
+- **Curriculum designers.** Because interaction volume did not reduce load, design activities around the quality of the generate–evaluate–refine cycle rather than around how many prompts students produce.
+- **Assessment designers.** Provide structured guidance and explicit evaluation criteria, since unstructured GenAI use may redistribute rather than reduce cognitive effort.
 
 ## Limitations
 

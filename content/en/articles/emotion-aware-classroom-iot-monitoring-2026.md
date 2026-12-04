@@ -24,9 +24,9 @@ page_kind: [evaluation]
 
 ## What this means for practice
 
-- **Educators.** Use the group-level affective signal as a navigation aid rather than a verdict: a spike in "Disengaged" states after a concept introduction is a pulse check, and the authors explicitly frame the system as non-evaluative.
-- **Educators.** Avoid high-stakes individual inference from facial affect, because "Anger" or "Sadness" can reflect [[desirable-difficulties|productive struggle]] or deep concentration and the system cannot distinguish those states.
-- **[[educational-technology-developers|Edtech designers]].** Design to edge constraints from the outset: the frame-wise MobileNetV2 pipeline sustained 25 FPS with ULFG version-RFB (0.02 s), whereas RetinaFace's higher mAP (0.95) was too slow for a real-time [[feedback|feedback loop]].
+- **Instructors.** Use the group-level affective signal as a navigation aid rather than a verdict: a spike in "Disengaged" states after a concept introduction is a pulse check, and the authors explicitly frame the system as non-evaluative.
+- **Instructors.** Avoid high-stakes individual inference from facial affect, because "Anger" or "Sadness" can reflect [[desirable-difficulties|productive struggle]] or deep concentration and the system cannot distinguish those states.
+- **Edtech designers.** Design to edge constraints from the outset, as [[educational-technology-developers|educational technology developers]] must: the frame-wise MobileNetV2 pipeline sustained 25 FPS with ULFG version-RFB (0.02 s), whereas RetinaFace's higher mAP (0.95) was too slow for a real-time [[feedback|feedback loop]].
 - **Edtech designers.** Combine confidence-score filtering with temporal stabilization rather than relying on raw frame output, since frame-level predictions oscillate between adjacent emotion classes under low-intensity expressions.
 - **Researchers.** Budget for dataset composition and the annotation ceiling when validating classroom affect models: 40% of the Classroom Emotion Dataset is ages 6–10 versus 25% ages 15–18, and expert annotators reached only κ = 0.83 on the Passive Presence versus Attentive Listening boundary.
 

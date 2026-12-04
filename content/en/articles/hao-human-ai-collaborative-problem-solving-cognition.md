@@ -43,15 +43,15 @@ Drawing on the tension between system efficiency and regulatory engagement, the 
 ## Key Findings
 
 - Cluster analysis of 173 college students' human-AI dialogues identified **three collaborative problem-solving modes**: Delegated Reasoning (DR, n=78), Concerted Interpretation (CI, n=55), and Delegated Elaboration (DE, n=40).
-- The **DR group achieved the highest task performance, significantly outperforming the CI group** (H = 9.437, p = .009).
-- **Semantic similarity between human and AI discourse was highest in DR**; CI was significantly lower (b = −0.086), with no significant DE-vs-DR difference.
-- The **CI group reported significantly greater self-regulation** than DR (H = 7.06, p = .029); no differences emerged for co-regulation or socially-shared regulation, as generative AI acted reactively rather than as a proactive regulatory partner.
+- The **DR group achieved the highest task performance, significantly outperforming the CI group**.
+- **Semantic similarity between human and AI discourse was highest in DR**; CI was significantly lower, with no significant DE-vs-DR difference.
+- The **CI group reported significantly greater self-regulation** than DR; no differences emerged for co-regulation or socially-shared regulation, as generative AI acted reactively rather than as a proactive regulatory partner.
 - Epistemic Network Analysis revealed that DR/DE deploy **delegation/offloading logics** (metacognition tied to invitations), while CI reflects **dialogic co-construction** (metacognition tied to human reasoning and elaboration).
 - The study surfaces a **tension between system efficiency and regulatory depth** — efficient semantic coupling does not equal deep learning, and over-delegation may incur "cognitive debt."
 
 ## What this means for practice
 
-- **Instructional designers.** Build in dialogic tension rather than frictionless efficiency — strategic decoupling, counterexamples and pauses for reflection — because the Delegated Reasoning profile (n = 78) produced the highest task performance (H = 9.437, p = .009) but the lowest [[self-regulated-learning|self-regulation]].
+- **Instructional designers.** Build in dialogic tension rather than frictionless efficiency — strategic decoupling, counterexamples and pauses for reflection — because the Delegated Reasoning profile (n = 78) produced the highest task performance but the lowest [[self-regulated-learning|self-regulation]].
 - **Instructors.** Require students to restate or critique AI reasoning in their own words so [[metacognition|metacognition]] stays with the learner; the AI behaved as a reactive responder, leaving co-regulation and socially-shared regulation unchanged across all three profiles.
 - **Researchers.** Instrument for regulatory depth as well as task accuracy, since semantic similarity between human and AI discourse was highest in Delegated Reasoning yet did not index deeper learning.
 

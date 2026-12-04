@@ -36,10 +36,10 @@ page_kind: [evaluation]
 ## What this means for practice
 
 - **Instructors.** Cast the AI as a "more capable peer" inside the learner's Zone of Proximal Development rather than an answer engine, so that explanations and hints carry the abstraction, decomposition, and debugging the task requires.
-- Put the AI to work on specific cognitive moves — idea generation, code explanation, iterative debugging, decision-logic formulation, reflective writing — and leave assembly, testing, and revision of the robot with the students.
+- **Instructors.** Put the AI to work on specific cognitive moves — idea generation, code explanation, iterative debugging, decision-logic formulation, reflective writing — and leave assembly, testing, and revision of the robot with the students.
 - **Curriculum designers.** Budget a full semester, not a few sessions: the intervention ran 14 weeks at three contact hours a week (42 hours) on [[authentic-assessment|authentic tasks]] such as line-following, assistive, recycling-sorting, and search-and-rescue robots.
-- Choose AI tools that work in low-infrastructure settings — a general [[conversational-ai|chatbot]] plus a browser-based classifier trainer alongside Arduino kits — because the equity case for AI-PBL rests on contexts where expert facilitators and robotics hardware are scarce.
-- Do not read the null gender effect as automatic equity: the authors condition it on equal access to AI tools and call for investment in [[teacher-education|teacher training]] and context-aware, localized AI-PBL frameworks, with infrastructure and teacher readiness named as the remaining barriers.
+- **Program designers.** Choose AI tools that work in low-infrastructure settings — a general [[conversational-ai|chatbot]] plus a browser-based classifier trainer alongside Arduino kits — because the equity case for AI-PBL rests on contexts where expert facilitators and robotics hardware are scarce.
+- **Program leaders.** Do not read the null gender effect as automatic equity: the authors condition it on equal access to AI tools and call for investment in [[teacher-education|teacher training]] and context-aware, localized AI-PBL frameworks, with infrastructure and teacher readiness named as the remaining barriers.
 
 ## Limitations
 

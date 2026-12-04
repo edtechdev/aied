@@ -50,7 +50,7 @@ The authors are candid that the constraint was partly technical and partly struc
 
 ## What this means for practice
 
-- **Developers building conversational agents for classrooms.** Bound knowledge agents to a curated base and judge them on accuracy; judge guiding agents on whether the student does more thinking, and expect those two criteria to pull against each other.
+- **Program designers.** Building conversational agents for classrooms, bound knowledge agents to a curated base and judge them on accuracy; judge guiding agents on whether the student does more thinking, and expect those two criteria to pull against each other.
 - **Designers of feedback loops.** Preserve and use the history of a student's revisions, since the failure here was not wrong feedback but feedback that did not register the change the student made in response to it.
 - **Instructors.** An optional help affordance does not survive contact with a classroom; if the design's purpose is to catch confusion, the scaffold has to reach the student rather than wait to be summoned.
 - **Teams deploying on school hardware.** The model tier is a design parameter, not an implementation detail, and choosing a small open model to fit rural devices has consequences for what pedagogical work the agent can do at all.

@@ -20,10 +20,10 @@ The findings connect to broader concerns in [[equity-in-ai-education|equity]] an
 
 ## What this means for practice
 
-- **Learners.** Ask for recurring teams instead of one fixed semester-long group: 50% of neurodivergent students reported some discomfort with semester-long teams compared with 22% of neurotypical students.
+- **Instructors.** Use recurring teams instead of one fixed semester-long group: 50% of neurodivergent students reported some discomfort with semester-long teams compared with 22% of neurotypical students.
 - **Instructors.** Provide fully structured assignments and define team roles explicitly: 87.5% of neurodivergent respondents were comfortable with fully structured assignments versus 16.67% with no structure provided, and interviewees described role assignment as reducing [[anxiety-and-stress|anxiety]] about the workload.
-- Keep teams small and stable — neurodivergent students preferred working with 3-4 people who meet on a recurring basis, which limits repeated social negotiation.
-- Do not treat self-disclosure as the default accommodation route; students described anonymous disclosure of access needs as a way to receive support while avoiding the emotional cost and stigma risk of naming a diagnosis.
+- **Instructors.** Keep teams small and stable — neurodivergent students preferred working with 3-4 people who meet on a recurring basis, which limits repeated social negotiation.
+- **Instructors.** Do not treat self-disclosure as the default accommodation route; students described anonymous disclosure of access needs as a way to receive support while avoiding the emotional cost and stigma risk of naming a diagnosis.
 
 ## Limitations
 

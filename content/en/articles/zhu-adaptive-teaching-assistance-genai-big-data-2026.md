@@ -30,10 +30,10 @@ reviewed_by: [editor]
 ## Key Findings
 
 - The model links four stages in one loop: cross modal alignment of audio and score, error quantification, reward mapping, and PPO-driven generation of practice tracks.
-- Cosine similarity between generated practice trajectories and learner skill profiles peaked at 0.962 plus or minus 0.014 at the primary difficulty level.
-- Rhythm error detection reached 91.2% recall and 98.4% specificity, with an F1 of 0.904, against 83.7% for a baseline CNN.
-- The PPO policy stabilized at a cumulative expected reward of 95.12 plus or minus 1.23 after 300 iterations, about 0.79 per step.
-- Across 120 participants, the Group x Time interaction was significant at beta = 0.52, 95% CI [0.31, 0.73], meaning the experimental group improved faster than the control group.
+- Cosine similarity between generated practice trajectories and learner skill profiles peaked highest at the primary difficulty level.
+- Rhythm error detection was accurate on both counts, catching most errors while rarely flagging a correct rhythm, and clearly ahead of a baseline CNN.
+- The PPO policy stabilized after 300 iterations at a steady expected reward that rose by roughly four-fifths of a point per step.
+- Across 120 participants, the experimental group improved faster than the control group: the Group x Time interaction was significant.
 
 ## Aligning Performance Audio with Notation
 
@@ -51,7 +51,7 @@ Participants were 120 music majors aged 20 to 24 at one university, each with at
 
 - **Instructors.** Treat detection as triage rather than assessment: precision of 89.7% means roughly one flagged rhythm error in ten is a false alarm, so review flags before they drive a practice plan.
 - **Instructors.** Reserve scarce teaching hours for interpretation and expression, which experts rated as the system's weakest area, and let the automated loop handle technical drills.
-- **Adoption leads.** Plan for the compute the study used, including multiple A100 class GPUs, and retest on classroom hardware, since the latency came from a laboratory cluster.
+- **Administrators.** Plan for the compute the study used, including multiple A100 class GPUs, and retest on classroom hardware, since the latency came from a laboratory cluster.
 - **Researchers.** Adopt the two tier protocol separating technical metrics on a held-out test set from learning outcomes on the full cohort.
 
 ## Limitations

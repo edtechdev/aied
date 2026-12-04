@@ -1,6 +1,6 @@
 ---
 title: "Catalysts, Not Only Constraints: Pre-Service EFL Teacher Agency in Generative AI-Assisted Lesson Planning"
-created: "2026-11-27T15:10:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T15:10:00-05:00"
 type: article
 published: "2026-10-26"

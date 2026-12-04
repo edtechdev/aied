@@ -24,16 +24,16 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Guerra and Aslanov ask whether the countries where [[generative-ai|generative AI]] spread furthest are the same ones whose 15-year-olds lost the most ground in PISA between 2022 and 2025. In a preregistered country-level study, four independent national AI-use measures correlated positively with 2025 achievement (r = 0.64 to 0.76) yet negatively with the 2022–2025 change, with all 12 correlations pointing the same way. The association with change was no longer detectable after adjusting for 2018 performance, before generative AI existed. Reading fell 14 points and mathematics 9 points over the period, and the spread of country means — stable since 2015 — narrowed by 6.8% to 8.5% as upper-middle performers lost ground. This is an ecological correlation: it shows that countries moved together, not that AI use caused any individual student's decline.
+> **Synthesis:** Guerra and Aslanov ask whether the countries where [[generative-ai|generative AI]] spread furthest are the same ones whose 15-year-olds lost the most ground in PISA between 2022 and 2025. In a preregistered country-level study, four independent national AI-use measures correlated positively with 2025 achievement, moderately to strongly, yet negatively with the 2022–2025 change, with all 12 correlations pointing the same way. The association with change was no longer detectable after adjusting for 2018 performance, before generative AI existed. Reading fell 14 points and mathematics 9 points over the period, and the spread of country means — stable since 2015 — narrowed by 6.8% to 8.5% as upper-middle performers lost ground. This is an ecological correlation: it shows that countries moved together, not that AI use caused any individual student's decline.
 
 ## Key Findings
-1. **AI use tracked higher 2025 scores.** The Microsoft measure correlated r = 0.64 to 0.68, OpenAI rs = 0.60 to 0.69 and Anthropic r = 0.76 in every domain; the 34-country Eurostat measure gave only r = 0.17 to 0.25.
-2. **AI use tracked larger 2022–2025 declines.** All 12 correlations were negative, including Microsoft r = −0.35 in reading, OpenAI rs = −0.38 in mathematics and Anthropic r = −0.29 in reading.
-3. **Adjusting for 2018 erased the link.** Microsoft partial r fell to −0.07 to 0.01 and Anthropic to 0.09 to 0.10, with OpenAI and Eurostat estimates small and non-significant (PFDR ≥ 0.133).
-4. **Before the pandemic there was no such association.** For 2015–2018 no measure correlated with the change in any domain (r or rs = −0.19 to 0.21, all PFDR ≥ 0.363), so high-AI countries were not already on a worse trajectory.
-5. **The pandemic window showed a weaker, mathematics-heavy signal.** Between 2018 and 2022 the mean correlation was −0.21 against −0.28 for 2022–2025, significant in mathematics for two measures and in reading for one.
-6. **Country means converged 2022–2025.** The standard deviation fell 6.8% in mathematics, 8.5% in reading and 7.4% in science, the smallest spread of four PISA cycles, against between-cycle ratios near 1.00 earlier.
-7. **The narrowing came from the bottom and the upper-middle.** The lowest quarter changed 7.8 to 8.9 points more favorably than average, the upper-middle quarter 5.4 to 9.3 points less favorably, with gains concentrated in Georgia, Montenegro, Thailand and Jordan.
+1. **AI use tracked higher 2025 scores.** Countries where the tools had spread furthest scored higher in 2025 in every domain: strongly on the Microsoft measure, nearly as strongly on OpenAI's message ranks, and most strongly of all on Anthropic's usage per capita. The 34-country Eurostat self-report measure gave only a weak association.
+2. **AI use tracked larger 2022–2025 declines.** All 12 correlations ran the other way: the wider a country's AI use, the larger its fall between 2022 and 2025, with the Anthropic measure weakest in reading.
+3. **Adjusting for 2018 erased the link.** Once each country's 2018 mean, from before ChatGPT existed, was taken into account, the Microsoft and Anthropic associations shrank to near zero, and the OpenAI and Eurostat estimates were small and statistically indistinguishable from zero.
+4. **Before the pandemic there was no such association.** For 2015–2018 no measure moved with the change in any domain, so high-AI countries were not already on a worse trajectory.
+5. **The pandemic window showed a weaker, mathematics-heavy signal.** Between 2018 and 2022 the association was weaker than in 2022–2025, and held statistically only in mathematics for two measures and in reading for one.
+6. **Country means converged 2022–2025.** The spread of country means shrank by roughly 7% to 8.5% across the three domains, the smallest spread of four PISA cycles, against near-unchanged spreads earlier.
+7. **The narrowing came from the bottom and the upper-middle.** The lowest quarter of countries changed about 8 to 9 points more favorably than average, the upper-middle quarter 5 to 9 points less favorably, with gains concentrated in Georgia, Montenegro, Thailand and Jordan.
 
 ## What the study measured
 
@@ -49,9 +49,9 @@ A second finding is hard to explain by individual use alone. The spread of count
 
 ## What this means for practice
 
-- **Instructors.** Do not treat wider chatbot access as a benefit in itself: unrestricted GPT-4 access raised practice scores 48% but lowered later exam scores 17%, whereas a [[teacher-role|teacher]]-designed hint version raised practice 127% without harming the later exam.
+- **Instructors.** Do not treat wider chatbot access as a benefit in itself: unrestricted GPT-4 access raised practice scores but lowered later exam scores, whereas a [[teacher-role|teacher]]-designed hint version raised practice scores sharply without harming the later exam.
 - **Instructors.** Protect the tasks that build literacy: reading fell 14 points and mathematics 9 points from 2022 to 2025, and the largest declines were on items requiring long or multiple texts.
-- **Policymakers.** Favor tools designed for learning over general-purpose [[conversational-ai|chatbots]], and pair any school rollout with evaluations that follow students over time, since country-level data cannot separate AI use from performance level.
+- **Administrators.** Favor tools designed for learning over general-purpose [[conversational-ai|chatbots]], and pair any school rollout with evaluations that follow students over time, since country-level data cannot separate AI use from performance level.
 - **Curriculum designers.** Build in chances to evaluate AI-generated information: students performed slightly better when frequent AI use came with such practice, which is less common among disadvantaged students.
 
 ## Limitations

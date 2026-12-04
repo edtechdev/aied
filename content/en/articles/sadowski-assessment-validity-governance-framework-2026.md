@@ -1,6 +1,6 @@
 ---
 title: "Protecting assessment validity in AI-augmented higher education: a governance framework for responsible integration"
-created: "2026-11-30T09:40:00-05:00"
+created: "2026-11-30T08:03:34-05:00"
 updated: "2026-11-30T09:40:00-05:00"
 type: article
 authors: ["Sadowski, B. M.", "Oliveira, M."]

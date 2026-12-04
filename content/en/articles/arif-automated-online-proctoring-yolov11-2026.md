@@ -54,7 +54,7 @@ The [[privacy|privacy]] exposure is structural rather than incidental: continuou
 
 ## Where this sits against the wider evidence
 
-The paper's framing, that rule-based monitoring has failed and that better sensing will fix it, is the same escalation [[villanueva-ai-vulnerability-assessment-audit-2026|Villanueva (2026)]] argues against. His audit of 53,915 assessment items found most assessed marks resting on work whose authorship cannot be verified after submission, and his remedy was sufficient evidence of learning at key stages rather than maximum surveillance of every submission. A detector that watches posture more precisely does not change what the assessment can certify.
+The paper's framing, that rule-based monitoring has failed and that better sensing will fix it, is the same escalation [[villanueva-ai-vulnerability-assessment-audit-2026|Villanueva (2026)]] argues against. His audit of more than fifty thousand assessment items found most assessed marks resting on work whose authorship cannot be verified after submission, and his remedy was sufficient evidence of learning at key stages rather than maximum surveillance of every submission. A detector that watches posture more precisely does not change what the assessment can certify.
 
 The evidential standard also matters for how such a system should be read. Published proctoring evaluations that report student outcomes rather than classifier metrics are the ones that bear on [[academic-integrity|academic integrity]], and those tend to report fear, distraction, and differential burden alongside detection rates. This paper reports none of them, which is a scope limit rather than a flaw in the engineering.
 

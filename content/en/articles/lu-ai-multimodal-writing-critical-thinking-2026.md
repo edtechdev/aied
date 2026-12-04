@@ -30,8 +30,8 @@ The study contributes a rare upper-primary, multimodal test of conversational AI
 ## What this means for practice
 
 - **Instructors.** Before students view AI-generated images of their narratives, have them write what a reader must infer from the text alone: making meaning explicit in images removed the need to "guess," which the authors offer as an explanation for inference showing no change across the three time points.
-- Schedule peer-questioning rounds during revision, because classmates' misreadings created inference occasions — why a peer misread a scene, how other readers might interpret it — that solo bot interaction did not.
-- Schedule self-regulation checkpoints beyond the end of the unit rather than relying on the boost captured during it, which had faded by the one-month follow-up.
+- **Instructors.** Schedule peer-questioning rounds during revision, because classmates' misreadings created inference occasions — why a peer misread a scene, how other readers might interpret it — that solo bot interaction did not.
+- **Instructors.** Schedule self-regulation checkpoints beyond the end of the unit rather than relying on the boost captured during it, which had faded by the one-month follow-up.
 - **Curriculum designers.** Pair each multimodal AI composing cycle with a text-only or audio-only task so inferential and self-regulatory work is not systematically outsourced to the image.
 - **Researchers.** Report critical thinking dimension by dimension; an aggregate score would have concealed that interpretation, analysis, evaluation, and explanation rose and held while inference did not move.
 

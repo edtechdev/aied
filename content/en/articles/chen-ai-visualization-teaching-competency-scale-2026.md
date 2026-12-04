@@ -26,17 +26,17 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Chen, Qiao, Luo, Chen and Zhang built and validated an instrument for a construct they argue existing frameworks miss: teachers' capacity to use AI to generate, judge and act on [[visualization|visual representations]] of instructional content. Drawing on [[tpack|AI-TPACK]], visual and [[statistics-and-data-science-education|data literacy]], cognitive load theory and [[self-efficacy|self-efficacy]] theory, they defined five dimensions and drafted 36 items from 12 [[teacher-role|teacher]] interviews, of which five experts removed five. A convenience sample from five western Chinese provinces returned 566 valid questionnaires, 95.8% of 591. Item analysis kept all 31 items; exploratory factor analysis on one random half (n = 283) produced five factors explaining 71.074% of variance; confirmatory factor analysis on the other half (n = 283) fitted a first-order model at chi-square/df = 2.465, CFI = 0.918, TLI = 0.910, RMSEA = 0.072 and SRMR = 0.045. Subscale alpha ran from 0.911 to 0.934, the full scale reached 0.967, and strict invariance held across gender, school type and teaching stage. It measures what teachers report they can do, in one region, with no test-retest and no observation of practice.
+> **Synthesis:** Chen, Qiao, Luo, Chen and Zhang built and validated an instrument for a construct they argue existing frameworks miss: teachers' capacity to use AI to generate, judge and act on [[visualization|visual representations]] of instructional content. Drawing on [[tpack|AI-TPACK]], visual and [[statistics-and-data-science-education|data literacy]], cognitive load theory and [[self-efficacy|self-efficacy]] theory, they defined five dimensions and drafted 36 items from 12 [[teacher-role|teacher]] interviews, which five experts trimmed to 31. A convenience sample from five western Chinese provinces returned 566 valid questionnaires out of 591. Splitting the sample in half produced five clean factors on one half that the other half confirmed at acceptable fit, with high internal consistency on every subscale and on the full scale. Strict invariance held across gender, school type and teaching stage, so the instrument behaves the same way in each. It measures what teachers report they can do, in one region, without retest or observation of practice.
 
 ## Key Findings
 
-1. Of 591 questionnaires, 566 were valid (95.8%): 170 male and 396 female, 468 public and 98 private school, and 201 primary, 201 middle and 164 high school teachers (35.5%, 35.5%, 29.0%).
-2. Item analysis kept all 31 items: each separated the top and bottom 27% of scorers (t > 3.000, p < 0.001, Cohen's d above 0.80) and correlated with the total above r1 and r2 > 0.400.
-3. Exploratory factor analysis on n = 283 gave KMO = 0.945 and a significant Bartlett test (chi-square = 7248.268, p < 0.001), with five factors at eigenvalues from 16.107 to 1.058, 71.074% cumulative variance and no item removed.
-4. Confirmatory factor analysis on n = 283 fitted the first-order model at chi-square/df = 2.465, CFI = 0.918, TLI = 0.910, RMSEA = 0.072 and SRMR = 0.045, and the second-order model at 2.594, 0.910, 0.902, 0.075 and 0.060.
-5. Subscale alpha was 0.913, 0.925, 0.934, 0.922 and 0.911, the full scale 0.967, split-half alpha 0.946 and 0.953, and Spearman-Brown 0.860.
-6. Strict invariance held across gender, school type and teaching stage, with the largest change in CFI at 0.006 and in RMSEA at 0.003, against criteria of ΔCFI < 0.010 and ΔRMSEA < 0.015.
-7. All five dimensions correlated with all seven TPACK dimensions from r = 0.560 to r = 0.737 (all p < 0.001).
+1. Of 591 questionnaires, 566 were valid: 170 male and 396 female, 468 from public and 98 from private schools, and 201 primary, 201 middle and 164 high school teachers.
+2. Item analysis kept all 31 items: each separated the top and bottom 27% of scorers and correlated with the total above the authors' threshold.
+3. Exploratory factor analysis on half the sample gave a five-factor solution explaining 71% of the variance, with no item removed and the data well suited to factoring.
+4. Confirmatory factor analysis on the other half fitted the first-order model at acceptable levels on every index, and the second-order model at slightly weaker but still acceptable levels.
+5. Internal consistency was high on all five subscales and higher on the full scale, with split-half and Spearman-Brown estimates in the same range.
+6. Strict invariance held across gender, school type and teaching stage, with changes in fit well inside the conventional criteria.
+7. All five dimensions correlated positively with all seven TPACK dimensions, moderately to strongly.
 
 ## The five dimensions and the fit that supports them
 

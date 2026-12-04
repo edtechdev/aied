@@ -36,7 +36,7 @@ ai_assist:
 - **The predictive gain is small and not distinguishable from zero.** Gradient Boosting's student-level MAE is 3.023 against 3.138 for the median baseline, a 0.114-point difference with a conditional 95% interval of [−0.245, +0.013].
 - **A ceiling effect undercuts the whole task.** Of 175 matched student–semester records, 160 (91.4%) scored above 90, so the outcome variable has little room to vary and constant baselines do well by default.
 - **Error sits in a small stratum.** The lowest scoring quartile holds 25.7% of the matched records but contributes 62.1% of Gradient Boosting's absolute error, so aggregate MAE hides who the model fails.
-- **Linear models lose to a constant.** Ridge (3.331) and Elastic Net (3.344) are worse than the median baseline, and all six fitted models have negative mean fold R².
+- **Linear models lose to a constant.** Ridge and Elastic Net score worse than the median baseline, and none of the six fitted models explains variance better than a constant across folds.
 - **Feature ablations move the result by a few hundredths of a point.** Dropping request-type ratios gives 3.070 and dropping prompt, conversation-count and active-day features gives 3.079, while all 15 features give 3.024.
 
 ## Why the study asks for a baseline, not a score
@@ -57,10 +57,10 @@ The authors are explicit that the study does not demonstrate a learning effect: 
 
 ## What this means for practice
 
-- **Compare every tutoring-analytics model to a constant baseline.** Report the median-prediction MAE beside the model's, as this study does, before telling [[teacher-role|instructors]] the data has predictive value.
-- **Break error down by score band, not just whole-cohort averages.** A model level with the baseline overall can be badly wrong for the lowest quartile, which is where support decisions are actually made.
-- **Treat interaction volume as a proxy until a cross-course test exists.** A term's chat count reflects [[learning-design|course design]] and task affordances as much as learning, so use it for formative conversation, not for prediction claims.
-- **For learning-analytics designers, prefer this evaluation harness.** Repeated nested cross-validation with paired intervals and explicit error populations gives a defensible verdict on whether a feature set earns its place in a dashboard.
+- **Learning analytics designers.** Compare every tutoring-analytics model to a constant baseline. Report the median-prediction MAE beside the model's, as this study does, before telling [[teacher-role|instructors]] the data has predictive value.
+- **Learning analytics designers.** Break error down by score band, not just whole-cohort averages. A model level with the baseline overall can be badly wrong for the lowest quartile, which is where support decisions are actually made.
+- **Researchers.** Treat interaction volume as a proxy until a cross-course test exists. A term's chat count reflects [[learning-design|course design]] and task affordances as much as learning, so use it for formative conversation, not for prediction claims.
+- **Learning analytics designers.** Prefer this evaluation harness. Repeated nested cross-validation with paired intervals and explicit error populations gives a defensible verdict on whether a feature set earns its place in a dashboard.
 
 ## Limitations
 

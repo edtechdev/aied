@@ -59,11 +59,11 @@ That has a cost worth naming. The report is only as useful as the teacher's capa
 
 ## What this means for practice
 
-- **Learning analytics designers in constrained settings.** Fit the tool to the device and the workflow teachers already have, and treat the refusal of convenience features as a design decision to defend in writing rather than a backlog.
-- **Developers building AI scoring into teacher workflows.** Ship the reliability warning. Participants asked for it unasked, and it converted a worry about accuracy into a procedure for checking, which is a cheaper intervention than improving accuracy alone.
-- **Software teams designing reports.** Teachers did not want shorter reports; they wanted layered ones — per-competency diagnostics, a global summary, and concrete improvement examples. Treat "more detail, better organized" as the requirement, not "less".
-- **Administrators and instructional designers.** Onboarding by step-by-step guide, not by training session. One participant asked for it because she was not confident with technology, which is the population a low-infrastructure tool is meant to reach.
-- **Anyone evaluating an adoption claim.** High [[usability-research|usability]] scores from nine self-selected teachers in one session are a readiness signal, not evidence of sustained use or of better student writing.
+- **Program designers.** In constrained settings, fit the tool to the device and the workflow teachers already have, and treat the refusal of convenience features as a design decision to defend in writing rather than a backlog.
+- **Assessment designers.** Where AI scoring enters a teacher's workflow, ship the reliability warning. Participants asked for it unasked, and it converted a worry about accuracy into a procedure for checking, which is a cheaper intervention than improving accuracy alone.
+- **Program designers.** Teachers did not want shorter reports; they wanted layered ones — per-competency diagnostics, a global summary, and concrete improvement examples. Treat "more detail, better organized" as the requirement, not "less".
+- **Administrators.** Onboard by step-by-step guide, not by training session. One participant asked for it because she was not confident with technology, which is the population a low-infrastructure tool is meant to reach.
+- **Researchers.** High [[usability-research|usability]] scores from nine self-selected teachers in one session are a readiness signal, not evidence of sustained use or of better student writing.
 
 ## Limitations
 

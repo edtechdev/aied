@@ -74,11 +74,11 @@ This is a strong result for AI feedback systems:
 
 ## What this means for practice
 
-- **Learners.** Use AI feedback as a working explanation rather than a verdict: in this experiment the AI condition matched educator feedback on learning after controlling for pre-test scores (𝐹 = 0.91, partial 𝜂² = 0.0047) and was rated clearer, more specific, and less cognitively demanding.
+- **Learners.** Use AI feedback as a working explanation rather than a verdict: in this experiment the AI condition matched educator feedback on learning after controlling for pre-test scores and was rated clearer, more specific, and less cognitively demanding.
 - **Learners.** Read the linked slide and play the audio narration alongside the text instead of skimming the text alone — the three channels are designed to carry context that any one of them omits.
 - **Instructors.** Keep live human feedback where it earns its cost. Educator feedback drove more total submissions on multiple-choice questions, while AI feedback lowered the barrier to revising open-ended answers.
 - **Instructors.** Do not assume AI feedback is the weaker option: it was rated equivalent on correctness, trust, and acceptance and better on all six experiential dimensions, including reduced [[cognitive-offloading|cognitive load]].
-- Target response latency that allows revision inside the same session — the system returned multiple-choice feedback in a median of 0.299 seconds and open-ended feedback in 6.23 seconds.
+- **Educational technology developers.** Target response latency that allows revision inside the same session — the system returned multiple-choice feedback in a median of 0.299 seconds and open-ended feedback in 6.23 seconds.
 
 ## Limitations
 

@@ -53,10 +53,10 @@ The belief–strategy–practice cycle in the discussion is offered as an interp
 
 ## What this means for practice
 
-- **Instructors:** the transferable move is task design that keeps thinking visible — an answer produced before any AI check, a justification of what a prompt contained, or an [[oral-assessment|oral defense]] — because that is how the teachers here say they distinguish engagement from delegation.
-- **Administrators:** [[educational-development|professional development]] aimed at judgment, disciplinary depth and the metacognitive habit of monitoring participation fits what participants describe needing. The same accounts report that AI increased rather than reduced workload, so tool training alone addresses the wrong constraint.
-- **Designers:** verification is the workflow these teachers describe running, and the five strategies named here are concrete requirements rather than abstractions. Cross-model comparison, bounded corpora and traceable sources are the features that would support them.
-- **Researchers:** the next step is observational. Whether teachers enact the arrangements they describe, and what those arrangements do to students' monitoring and judgment, cannot be answered by asking teachers again.
+- **Instructors.** The transferable move is task design that keeps thinking visible — an answer produced before any AI check, a justification of what a prompt contained, or an [[oral-assessment|oral defense]] — because that is how the teachers here say they distinguish engagement from delegation.
+- **Administrators.** [[educational-development|Professional development]] aimed at judgment, disciplinary depth and the metacognitive habit of monitoring participation fits what participants describe needing. The same accounts report that AI increased rather than reduced workload, so tool training alone addresses the wrong constraint.
+- **Designers.** Verification is the workflow these teachers describe running, and the five strategies named here are concrete requirements rather than abstractions. Cross-model comparison, bounded corpora and traceable sources are the features that would support them.
+- **Researchers.** The next step is observational. Whether teachers enact the arrangements they describe, and what those arrangements do to students' monitoring and judgment, cannot be answered by asking teachers again.
 
 ## Limitations
 

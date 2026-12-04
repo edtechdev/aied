@@ -29,10 +29,10 @@ This PRISMA-based systematic literature review searched Scopus and Web of Scienc
 ## What this means for practice
 
 - **Instructors.** Deliver personalization together with real-time feedback and a visible human channel. The positive findings attach to adaptive pathways paired with instructor or community contact, not to automation running on its own.
-- Route early-warning signals to a person. Emotion-aware systems, gaze tracking, and predictive analytics can flag disengagement in time for intervention, but the follow-up should be a human check-in rather than another automated nudge.
-- Decide tool adoption as a governance question, not a usability one: data [[privacy|privacy]], [[bias-mitigation|algorithmic bias]], over-reliance, hallucination, and deployment cost each need an institutional answer before rollout.
-- Evaluate against learning, not satisfaction. Quasi-experimental and survey designs dominate the field and [[self-report-measures|self-reported]] satisfaction cannot substitute for measured outcomes, so build evaluation that captures both.
-- Adopt [[human-in-the-loop-ai|human-in-the-loop]] oversight in which educators interpret AI analytics and recommendations, which the review offers as the route to limiting over-automation of [[pedagogy|pedagogical]] decisions.
+- **Instructors.** Route early-warning signals to a person. Emotion-aware systems, gaze tracking, and predictive analytics can flag disengagement in time for intervention, but the follow-up should be a human check-in rather than another automated nudge.
+- **Administrators.** Decide tool adoption as a governance question, not a usability one: data [[privacy|privacy]], [[bias-mitigation|algorithmic bias]], over-reliance, hallucination, and deployment cost each need an institutional answer before rollout.
+- **Assessment designers.** Evaluate against learning, not satisfaction. Quasi-experimental and survey designs dominate the field and [[self-report-measures|self-reported]] satisfaction cannot substitute for measured outcomes, so build evaluation that captures both.
+- **Program leaders.** Adopt [[human-in-the-loop-ai|human-in-the-loop]] oversight in which educators interpret AI analytics and recommendations, which the review offers as the route to limiting over-automation of [[pedagogy|pedagogical]] decisions.
 
 ## Limitations
 

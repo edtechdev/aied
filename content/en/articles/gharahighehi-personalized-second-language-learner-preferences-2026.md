@@ -25,11 +25,11 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **Simple recommenders beat deep models for preference.** The shallow EASE model led all seven recommender systems on every measure (AUROC 0.955, MAP 0.283, NDCG@3 0.205, NDCG@5 0.279), with IKNN second and equal on AUROC 0.955; deep and ensemble models such as MVAE (AUROC 0.949) and PentaForest (0.953) trailed on ranking metrics, and matrix factorization fared worst (IALS 0.719, UKNN 0.767).
-2. **DeepIRT is the strongest interpretable proficiency model.** Across five knowledge tracing models, the deep ones dominated: DeepIRT reached AUROC 0.76, accuracy 0.81, F1 0.89, and the best MCC 0.34, while Bayesian KT (MCC 0.05) and explanatory IRT (0.07) lagged badly on exercise data that is around 80% imbalanced.
-3. **DeepIRT agrees with classical IRT.** Pearson correlations between DeepIRT and explanatory IRT estimates were strong and statistically significant for both latent variables: difficulty 0.51 (last) and 0.66 (mean), ability 0.51 (last) and 0.56 (mean), all p < .001.
-4. **Engagement models need proficiency features.** Random survival forest was the best survival method on its own (Harrell's C-index 0.559, Uno's 0.529, integrated AUROC 0.548), but adding DeepIRT and IRT ability and difficulty estimates lifted it to 0.662, 0.623, and 0.649 respectively.
-5. **Proficiency re-ranking improves recommendations.** Re-ranking EASE's top-10 recommendations by predicted proficiency raised NDCG@3 by approximately 3%.
+1. **Simple recommenders beat deep models for preference.** The shallow EASE model led all seven recommender systems on every measure, with the nearest-neighbour model second and equal on ranking quality; deep and ensemble models such as MVAE and PentaForest trailed on ranking, and matrix factorization fared worst.
+2. **DeepIRT is the strongest interpretable proficiency model.** Across five knowledge-tracing models, the deep ones dominated: DeepIRT matched the best accuracy and F1 while Bayesian knowledge tracing and explanatory IRT lagged badly on exercise data that is around 80% imbalanced.
+3. **DeepIRT agrees with classical IRT.** Difficulty and ability estimates from the two approaches correlated strongly and significantly, for both the last-exercise and mean versions of each.
+4. **Engagement models need proficiency features.** Random survival forest was the best survival method on its own, but adding DeepIRT and IRT ability and difficulty estimates improved its discrimination on every index.
+5. **Proficiency re-ranking improves recommendations.** Re-ranking EASE's top-10 recommendations by predicted proficiency raised top-3 ranking quality by approximately 3%.
 6. **Teachers endorse preference and proficiency, keep engagement in the background.** All six interviewed teachers supported preference- and proficiency-driven ranking, half accepted engagement signals only as a hidden background parameter, and all opposed reordering competencies or long textual explanations.
 
 ## The NedBox setting and the teachers' view
@@ -52,11 +52,11 @@ Engagement was modeled as time-to-dropout on publications using survival analysi
 
 ## What this means for practice
 
-- **Prefer simple collaborative filtering for content recommendation.** EASE (AUROC 0.955) outperformed deep models such as MVAE (0.949) and PentaForest (0.953) at a fraction of the complexity, suggesting lightweight interaction-only models are a strong privacy-preserving default on preference-heavy platforms.
-- **Choose interpretable proficiency models when mastery decisions matter.** DeepIRT's MCC 0.34 beat Bayesian KT (0.05) and IRT (0.07) while still exposing ability and difficulty estimates that correlate with classical IRT (0.51 to 0.66).
-- **Feed dropout models with proficiency signals.** Random survival forest's Harrell's C-index rose from 0.559 to 0.662 when DeepIRT and IRT estimates were added as features, so engagement models improve when they know about learner proficiency.
-- **Respect teacher constraints when designing personalization.** All six interviewed teachers opposed reordering competencies and long explanations, favoring short text or simple visual cues such as arrows or color coding.
-- **Set entry difficulty to a target probability rather than a default level.** The authors propose starting learners at the difficulty whose predicted mean probability of a correct answer is closest to 0.75, rather than always beginning at the easiest level.
+- **Program designers.** Prefer simple collaborative filtering for content recommendation. EASE outperformed deep models such as MVAE and PentaForest at a fraction of the complexity, suggesting lightweight interaction-only models are a strong privacy-preserving default on preference-heavy platforms.
+- **Assessment designers.** Choose interpretable proficiency models when mastery decisions matter. DeepIRT beat Bayesian knowledge tracing and IRT on the heavily imbalanced exercise data while still exposing ability and difficulty estimates that track classical IRT.
+- **Program designers.** Feed dropout models with proficiency signals. The random survival forest predicted dropout better once DeepIRT and IRT estimates were added as features, so engagement models improve when they know about learner proficiency.
+- **Program designers.** Respect teacher constraints when designing personalization. All six interviewed teachers opposed reordering competencies and long explanations, favoring short text or simple visual cues such as arrows or color coding.
+- **Curriculum designers.** Set entry difficulty to a target probability rather than a default level. The authors propose starting learners at the difficulty whose predicted mean chance of a correct answer is closest to three in four, rather than always beginning at the easiest level.
 
 ## Limitations
 

@@ -21,15 +21,15 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Wu and colleagues model the first fifty years of *Computers & Education* — 5,739 records assembled, 5,387 eligible articles and reviews — with an eighteen-topic structural topic model, tracing prevalence across five historical periods and the ordered pairing of primary and secondary topics inside each article. The ten most frequent topic pairs fall from 74.4% of documents in 1976–1989 to 16.5% in 2010–2019, a diversification the authors treat as the journal's real intellectual history. A dictionary-based, human-validated AI corpus of 390 records (7.2%) spreads across 17 of the 18 topics, and annual AI prevalence accelerates sharply after 2018. The authors insist this records research attention, not demonstrated effectiveness.
+> **Synthesis:** Wu and colleagues model the first fifty years of *Computers & Education* — 5,739 records assembled, 5,387 eligible articles and reviews — with an eighteen-topic structural topic model, tracing prevalence across five historical periods and the ordered pairing of primary and secondary topics inside each article. The ten most frequent topic pairs covered nearly three-quarters of documents in 1976–1989 and only about a sixth by 2010–2019, a diversification the authors treat as the journal's real intellectual history. A dictionary-based, human-validated AI corpus of 390 records (7.2%) spreads across 17 of the 18 topics, and annual AI prevalence accelerates sharply after 2018. The authors insist this records research attention, not demonstrated effectiveness.
 
 ## Key Findings
 1. **A fifty-year corpus, modeled as eighteen topics.** The authors assembled 5,739 records, retained 5,387 eligible articles and reviews, and fitted an eighteen-topic structural topic model over 2,412 terms and 471,226 tokens.
-2. **Four concerns anchor the topic structure.** The four most prevalent topics — learning achievement, teacher integration, computer-assisted learning in engineering and mathematics, and educational tool design — account for 33.9% of modeled text, led by technology interventions and learning achievement at 9.6%.
-3. **Within-article combinations diversified sharply.** The ten most frequent primary–secondary topic pairs represented 74.4% of documents in 1976–1989 but only 16.5% in 2010–2019, while observed ordered pairs rose from 67 to 261.
-4. **The recent period is slightly less diverse, not more concentrated.** In 2020–partial 2026 the archive shows 211 observed pairs and a top-ten share of 18.7%, a modest decline from the 2010s peak that the authors attribute partly to the shorter window.
-5. **AI is distributed across the curriculum of concerns.** The validated AI corpus contains 390 records (7.2%) and appears in 17 of the 18 topics; [[self-regulated-learning|self-regulated learning]] and personalized support carries 85 of 299 records (28.4%), intelligent tutoring 81 of 342 (23.7%), learning analytics 54 of 253 (21.3%), and language learning 23 of 120 (19.2%).
-6. **AI publication prevalence turned upward after 2018.** The annual odds that an article was AI-related rose by 21.8% per year from 1976 to 1989 (OR = 1.218), declined by 3.7% annually through 2018 (OR = .963), then increased by 40.1% annually to 2025 (OR = 1.401), reaching a 30.9% share in 2025 and 52.1% in partial 2026.
+2. **Four concerns anchor the topic structure.** The four most prevalent topics — learning achievement, teacher integration, computer-assisted learning in engineering and mathematics, and educational tool design — account for about a third of modeled text, led by technology interventions and learning achievement at just under a tenth.
+3. **Within-article combinations diversified sharply.** The ten most frequent primary–secondary topic pairs represented nearly three-quarters of documents in 1976–1989 but only about a sixth in 2010–2019, while observed ordered pairs rose from 67 to 261.
+4. **The recent period is slightly less diverse, not more concentrated.** In 2020–partial 2026 the archive shows 211 observed pairs and a top-ten share of about a fifth, a modest decline from the 2010s peak that the authors attribute partly to the shorter window.
+5. **AI is distributed across the curriculum of concerns.** The validated AI corpus contains 390 records and appears in 17 of the 18 topics; [[self-regulated-learning|self-regulated learning]] and personalized support carries the largest share, followed by intelligent tutoring, learning analytics and language learning.
+6. **AI publication prevalence turned upward after 2018.** The annual odds that an article was AI-related rose by about a fifth a year through the late 1980s, declined slightly until 2018, then increased by about two-fifths a year to 2025, reaching a share of about a third in 2025 and a majority in partial 2026.
 
 ## A journal history told through topic mixtures
 
@@ -57,9 +57,9 @@ The temporal pattern is the paper's sharpest correction to prevailing narratives
 
 ## What this means for practice
 
-- **Do not read topic growth as evidence of learning benefit.** The paper's own framing separates prevalence from effectiveness; a rise in AI-related articles, including the 30.9% share in 2025, documents what researchers study, not what works for students.
-- **Evaluate AI inside the educational configuration it enters.** Because AI records appear in 17 of 18 topics, the useful question is which function a system performs, for whom, under what pedagogy and assessment regime, and against which outcome — not whether a document mentions AI.
-- **Treat self-regulation and writing as the current pressure points.** The concentration of AI work in self-regulated learning and personalized support (28.4% of that topic's records) and in language learning and higher-order thinking (19.2%) marks where questions about learner agency, evaluation, and authorship are being worked out.
+- **Researchers.** Do not read topic growth as evidence of learning benefit. The paper's own framing separates prevalence from effectiveness; a rise in AI-related articles, including the recent surge, documents what researchers study, not what works for students.
+- **Program designers.** Evaluate AI inside the educational configuration it enters. Because AI records appear in 17 of 18 topics, the useful question is which function a system performs, for whom, under what pedagogy and assessment regime, and against which outcome — not whether a document mentions AI.
+- **Instructors.** Treat self-regulation and writing as the current pressure points. The concentration of AI work in self-regulated learning and personalized support, and in language learning and higher-order thinking, marks where questions about learner agency, evaluation, and authorship are being worked out.
 
 ## Limitations
 

@@ -50,7 +50,7 @@ The paper's third contribution is methodological: it treats the operational reco
 
 - **Instructors.** Stop treating volume as an answering problem. The largest demand class is "where is my submission?", so surfacing process state to students removes load without anyone writing a better answer.
 - **Administrators.** Record authorship and approval in separate fields on every path, as the peer paths already do, so contribution becomes measurable system-wide rather than only where approval routing happens to capture it.
-- **[[educational-technology-developers|Educational technology developers]].** Scope a grounded assistant to procedure and route status questions to a live system of record; a retrieval-bound agent cannot answer per-student state, and asking it to try invites unsupported output.
+- **Program designers.** Scope a grounded assistant to procedure and route status questions to a live system of record; a retrieval-bound agent cannot answer per-student state, and asking it to try invites unsupported output — a constraint [[educational-technology-developers|educational technology developers]] have to build around.
 - **Researchers.** Treat support-ticket records as censored and semantically loaded. Check closure-timestamp clustering and what an acceptance field actually encodes before reading contributor or latency figures as evidence.
 
 ## Limitations

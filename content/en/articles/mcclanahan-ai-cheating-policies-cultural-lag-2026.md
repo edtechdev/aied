@@ -66,10 +66,10 @@ For administrators, the practical claim is narrow but firm: blanket [[educationa
 
 ## What this means for practice
 
-- **Instructors:** State the institution's definition of cheating in concrete cases rather than relying on a syllabus prohibition. Students who classify their own use as legitimate do not experience the policy as a risk, so a worked example — this is allowed, this is not, here is why — does more than a warning.
-- **Administrators:** Treat a blanket ban as a message only some students will hear. The students most likely to cheat already discount detection and are the least moved by severity, so invest in making detection credible and in early response to first offences rather than in escalating stated penalties.
-- **Designers:** Build assignments that make permitted AI use visible and bounded, and add oral or in-person components where the claim is individual competence. If students cannot tell where the line is, a tighter rule mostly changes how they describe what they did.
-- **Researchers:** Test rewards and conformist risks alongside sanctions. This study manipulated only the risk side, and its own qualitative data point to loss aversion and perceived peer behavior as competing explanations.
+- **Instructors.** State the institution's definition of cheating in concrete cases rather than relying on a syllabus prohibition. Students who classify their own use as legitimate do not experience the policy as a risk, so a worked example — this is allowed, this is not, here is why — does more than a warning.
+- **Administrators.** Treat a blanket ban as a message only some students will hear. The students most likely to cheat already discount detection and are the least moved by severity, so invest in making detection credible and in early response to first offences rather than in escalating stated penalties.
+- **Assessment designers.** Build assignments that make permitted AI use visible and bounded, and add oral or in-person components where the claim is individual competence. If students cannot tell where the line is, a tighter rule mostly changes how they describe what they did.
+- **Researchers.** Test rewards and conformist risks alongside sanctions. This study manipulated only the risk side, and its own qualitative data point to loss aversion and perceived peer behavior as competing explanations.
 
 ## Limitations
 

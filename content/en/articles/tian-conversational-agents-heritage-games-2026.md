@@ -1,6 +1,6 @@
 ---
 title: "Exploring the Role of Conversational Agents in Immersive Cultural Heritage Serious Games: A User Study of Agent Interaction Styles"
-created: "2026-11-27T16:30:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T16:30:00-05:00"
 type: article
 published: "2026-11-08"

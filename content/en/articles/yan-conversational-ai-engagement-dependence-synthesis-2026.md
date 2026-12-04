@@ -22,16 +22,16 @@ page_kind: [synthesis, framework]
 - **Constructs are routinely conflated:** Trust (expectations about system competence), reliance (behavioral delegation), over-reliance (delegation without scrutiny), attachment/companionship (emotional closeness), and problematic use/dysregulated dependence (impaired control) refer to different processes yet are often treated as one continuum; several distinct instruments share overlapping labels without a stable object of measurement.
 - **Cross-sectional correlates, not causation:** Mainly cross-sectional studies linked stronger engagement or dependence-oriented scores to poorer well-being, fatigue, weaker critical thinking, procrastination, loneliness, and academic stress — but none of these findings establish prediction or consequence.
 - **Both supportive and harmful experiences are reported:** [[qualitative-research|Qualitative]] and quasi-experimental work documents both relational support (perceived disclosure, lower loneliness in some settings) and distress linked to emotionally significant use, with limited, context-dependent evidence of short-term reductions in loneliness and social anxiety.
-- **Evidence is largely low leverage:** Of 22 first-order empirical records, 16 (72.7%) provided lower-leverage evidence for directional claims and six moderate-leverage evidence; none supported a firm causal model, and direct cross-cultural and platform-comparative research remains rare.
+- **Evidence is largely low leverage:** Of 22 first-order empirical records, 16 provided lower-leverage evidence for directional claims and six moderate-leverage evidence; none supported a firm causal model, and direct cross-cultural and platform-comparative research remains rare.
 - **A provisional framework:** Separating use orientation (instrumental-cognitive vs. relational-emotional) from regulation offers an interpretive — not validated — way to organize the field; frequent use, reliance, or attachment should not be labeled dependence without impaired control or functional harm.
 
 ## What this means for practice
 
 - **Researchers.** Match the instrument to the construct before measuring: trust (expectations about system competence), reliance (behavioral delegation), over-reliance (delegation without scrutiny), attachment, and dysregulated dependence refer to different processes that current scales often conflate under shared labels.
-- Do not label frequent use, reliance, or attachment as dependence without documented impaired control or functional harm; only 22 of the 51 retained records supplied first-order empirical evidence, and 16 of those (72.7%) were lower-leverage for directional claims.
-- Design for temporal ordering, because the corpus is dominated by cross-sectional surveys in which modeled mediation cannot establish that the mediator preceded the reported outcome.
+- **Researchers.** Do not label frequent use, reliance, or attachment as dependence without documented impaired control or functional harm; only 22 of the 51 retained records supplied first-order empirical evidence, and 16 of those were lower-leverage for directional claims.
+- **Researchers.** Design for temporal ordering, because the corpus is dominated by cross-sectional surveys in which modeled mediation cannot establish that the mediator preceded the reported outcome.
 - **Educators.** Distinguish instrumental-cognitive use (explanation, thinking support) from relational-emotional use (companionship, disclosure) when monitoring [[student-engagement|student engagement]], and route emotionally significant use toward well-being support rather than treating it as educational over-reliance.
-- Keep educational delegation claims separate from relational attachment and clinical addiction constructs when interpreting classroom chatbot use.
+- **Researchers.** Keep educational delegation claims separate from relational attachment and clinical addiction constructs when interpreting classroom chatbot use.
 
 ## Limitations
 

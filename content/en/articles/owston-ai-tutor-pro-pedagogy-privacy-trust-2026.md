@@ -55,11 +55,11 @@ Owston reads the range as consistent with the design: anonymity makes institutio
 
 ## What this means for practice
 
-- **Evaluate a study tool by its instructional functions.** Ask what each mode is for and whether it supports a learning process the course already values, rather than whether the chat feels fluent.
-- **Check the privacy terms against what students will type.** Anonymous use is a real advantage, but students should still be told not to enter sensitive material, as Toronto's listing does.
-- **Use source-restricted modes where accuracy matters.** OpenStax mode and Wolfram Alpha make the basis of an answer visible; a general chat answer does not.
-- **Tie study use to course work if you want it taken seriously.** The Guelph lab's graded summary is a stronger design than an optional study link.
-- **Do not treat interaction counts as evidence of learning.** They measure use, and the article says so.
+- **Instructors.** Evaluate a study tool by its instructional functions. Ask what each mode is for and whether it supports a learning process the course already values, rather than whether the chat feels fluent.
+- **Administrators.** Check the privacy terms against what students will type. Anonymous use is a real advantage, but students should still be told not to enter sensitive material, as Toronto's listing does.
+- **Instructors.** Use source-restricted modes where accuracy matters. OpenStax mode and Wolfram Alpha make the basis of an answer visible; a general chat answer does not.
+- **Instructors.** Tie study use to course work if you want it taken seriously. The Guelph lab's graded summary is a stronger design than an optional study link.
+- **Administrators.** Do not treat interaction counts as evidence of learning. They measure use, and the article says so.
 
 ## Limitations
 

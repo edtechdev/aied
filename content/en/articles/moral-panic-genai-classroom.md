@@ -26,17 +26,17 @@ confidence: high
 ## Key Findings
 
 ### Applied questions — "available" hurt, "integrated" recovered
-- **Main effect of GenAI availability:** F(2,5) = 5.85, p = 0.049, **ω² = 0.35** (GenAI availability accounts for 35% of variance in applied-question performance).
+- **GenAI availability moved applied-question performance:** availability accounted for about 35% of the variance in applied-question scores, a significant main effect.
 - In the **GenAI-available** condition, applied performance was **significantly lower** than baseline on Quizzes 4, 5, 6. Because applied questions could *not* be answered directly by GenAI, the drop indicates students were **less prepared** — either unable to use GenAI effectively or unable to critically evaluate its output.
 - In the **GenAI-integrated** condition, applied performance **returned to ~pre-GenAI levels** (and exceeded baseline on one harder quiz). [[teacher-role|Teaching]] students to use GenAI for data summarizing levelled the field.
 
 ### Knowledge questions — availability masked cheating; paper quiz revealed a deficit
-- Same main effect, **ω² = 0.35**. Knowledge performance stayed at baseline during GenAI-available, then **dropped below baseline** once delivered on paper in the integrated condition.
+- The same main effect applied to knowledge questions, again about 35% of the variance. Knowledge performance stayed at baseline during GenAI-available, then **dropped below baseline** once delivered on paper in the integrated condition.
 - The authors interpret the *stable central tendency but elevated variability* during GenAI-available as evidence that **some students unethically used GenAI** to boost knowledge scores (heterogeneous use masked underlying learning differences). Moving knowledge quizzes to paper removed that opportunity and exposed that integrated-cohort students were **less prepared** — plausibly from [[cognitive-offloading|over-reliance]] on GenAI to summarize content.
 
 ### Variability — the headline signal
-- **Applied-question variability:** F(2,5) = 64.84, p < 0.001, **ω² = 0.88** — GenAI availability accounted for **88%** of variability. Variability spiked in the GenAI-available condition, returned to baseline under integration.
-- **Knowledge-question variability:** availability × time interaction F(6,15) = 11.65, p < 0.001, ω² = 0.57; main effect ω² = 0.78. GenAI availability accounted for **78%** of the increase. Paper delivery produced the **lowest, most stable variability** → read as greater **[[equity-in-ai-education|equity]]** in the classroom.
+- **Applied-question variability:** GenAI availability accounted for **88%** of the variability, a far larger effect than on the mean. Variability spiked in the GenAI-available condition, returned to baseline under integration.
+- **Knowledge-question variability:** GenAI availability accounted for **78%** of the increase, with a significant interaction between availability and quiz number. Paper delivery produced the **lowest, most stable variability** → read as greater **[[equity-in-ai-education|equity]]** in the classroom.
 
 ### Student feedback (pilot, n = 28/149 responded)
 Mixed: 53% preferred the new split format (paper knowledge + take-home applied); common praise was reduced stress and more active calculation. Others preferred the old 25-min efficiency.

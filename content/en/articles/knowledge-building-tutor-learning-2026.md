@@ -28,13 +28,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. Conceptual and procedural learning both improved across the intervention: mean conceptual scores rose from 0.78 to 0.90 (t(22) = −4.47, p < 0.001) and procedural scores from 0.70 to 0.81 (t(22) = −2.68, p < 0.05).
-2. Prior knowledge did not predict knowledge-building. The paths from conceptual and procedural pre-test scores to the proportion of knowledge-building responses (%KBR) were not significant (β = .440, p = .10 and β = .206, p = .16), which the authors read as evidence that the behavior is prompted by the agent's questioning rather than being a facet of prior understanding.
-3. Knowledge-building did predict conceptual post-test performance (β = .138, p < 0.05), though the effect was roughly half that of conceptual pre-test on the same outcome (β = .301, p = .001).
-4. Procedural pre-test predicted conceptual post-test (β = .157, p = .001), but the reverse path did not hold — the bidirectional relationship between the two knowledge types that earlier work reported was not replicated here.
-5. Among low-prior students, those who produced more knowledge-building responses outperformed their low-%KBR peers at post-test (t(8) = 4.4, p < 0.01) despite no significant difference between the groups at pre-test (t(9) = 1.1, p = 0.32), and their post-test scores were statistically equivalent to high-prior students'.
-6. The pattern differed for high-prior students: their prior knowledge correlated with knowledge-building (%KBR against conceptual pre-test r(9) = 0.76, p < 0.05; against procedural pre-test r(9) = 0.64, p < 0.05), and splitting them by knowledge-building produced no post-test difference (t(2) = −0.20, p = 0.24).
-7. In the low-prior group the correlations between knowledge-building and prior knowledge were absent (r(9) = 0.21, p = 0.54 for conceptual and r(9) = 0.15, p = 0.67 for procedural), so their knowledge-building was not explained by what they already knew.
+1. Conceptual and procedural learning both improved across the intervention: mean conceptual scores rose from 0.78 to 0.90 and procedural scores from 0.70 to 0.81, both increases statistically significant.
+2. Prior knowledge did not predict knowledge-building. Neither conceptual nor procedural pre-test scores predicted the share of knowledge-building responses, which the authors read as evidence that the behavior is prompted by the agent's questioning rather than being a facet of prior understanding.
+3. Knowledge-building did predict conceptual post-test performance, though the effect was roughly half that of conceptual pre-test on the same outcome.
+4. Procedural pre-test predicted conceptual post-test, but the reverse path did not hold — the bidirectional relationship between the two knowledge types that earlier work reported was not replicated here.
+5. Among low-prior students, those who produced more knowledge-building responses outperformed their low-%KBR peers at post-test, even though the two groups did not differ at pre-test, and their post-test scores were statistically equivalent to high-prior students'.
+6. The pattern differed for high-prior students: their prior knowledge correlated with knowledge-building on both the conceptual and the procedural pre-test, yet splitting them by knowledge-building produced no post-test difference.
+7. In the low-prior group the correlations between knowledge-building and prior knowledge were absent altogether, so their knowledge-building was not explained by what they already knew.
 8. A [[qualitative-research|qualitative]] trace shows the mechanism: a low-prior tutor first wrongly disputed the agent's correct algebra step with incoherent reasoning, then, after an adaptive follow-up question, corrected themselves and explained why the step isolated the variable — and in a later interaction produced a knowledge-building response after only one follow-up.
 
 ## The intervention
@@ -51,9 +51,9 @@ The paper's argument is that knowledge-building acts as a sensor of learning rat
 
 ## What this means for practice
 
-- **Instructors using learning-by-teaching.** Design for explanation, not recitation. The measure that predicted learning here was the share of responses that built knowledge, and the agent's job was to keep asking until the tutor produced one.
-- **Educational technology developers.** The three-LLM split is a reusable pattern: generate the target response, detect the gap, then ask about the gap. Scripted follow-up questions had previously produced procedural but not conceptual gains, which is what the adaptive layer is for.
-- **Instructors and designers worried about prior-knowledge gaps.** Do not pre-select for prepared students. Prior knowledge did not predict who would engage in knowledge-building, and low-prior students who did engage finished level with high-prior peers ([[learning-gains|learning gains]]).
+- **Instructors.** In learning-by-teaching lessons, design for explanation, not recitation. The measure that predicted learning here was the share of responses that built knowledge, and the agent's job was to keep asking until the tutor produced one.
+- **Program designers.** The three-LLM split is a reusable pattern: generate the target response, detect the gap, then ask about the gap. Scripted follow-up questions had previously produced procedural but not conceptual gains, which is what the adaptive layer is for.
+- **Instructors.** Where prior-knowledge gaps are the worry, do not pre-select for prepared students. Prior knowledge did not predict who would engage in knowledge-building, and low-prior students who did engage finished level with high-prior peers ([[learning-gains|learning gains]]).
 - **Researchers.** Treat the correlational result as a hypothesis for an experiment rather than an established effect; the authors themselves name a [[rct|randomized controlled trial]] as the next step ([[limitations-in-aied-research|limitations in AIEd research]]).
 
 ## Limitations

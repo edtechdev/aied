@@ -53,9 +53,9 @@ The study uses web-based document analysis with Braun and Clarke's six-phase the
 ## What this means for practice
 
 - **Assessment designers.** Start from the competency rather than the task: name the target competencies, select strategies that can validly measure them, then choose methods, checking alignment in both directions.
-- **Instructors in ICT programs.** Favor methods that leave process evidence, such as portfolios, debugging and code tracing, milestone [[group-work|group projects]], and capstone work, since single-point artifacts are what GenAI produces with minimal engagement.
+- **Instructors.** In ICT programs, favor methods that leave process evidence, such as portfolios, debugging and code tracing, milestone [[group-work|group projects]], and capstone work, since single-point artifacts are what GenAI produces with minimal engagement.
 - **Program and policy leaders.** Values, governance, and support infrastructure are preconditions, so course-level redesign without policy clarity and [[educational-development|staff development]] is likely to stall.
-- **[[educational-policy-ai|Institutional policy]] teams.** Build the facilitative route alongside the rules, since the analysis links punitive detection regimes to inequitable outcomes for non-native English speakers.
+- **Administrators.** Working on [[educational-policy-ai|institutional policy]], build the facilitative route alongside the rules, since the analysis links punitive detection regimes to inequitable outcomes for non-native English speakers.
 
 ## Limitations
 

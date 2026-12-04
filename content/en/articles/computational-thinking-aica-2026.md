@@ -15,7 +15,7 @@ confidence: high
 audience: [instructors, instructional designers]
 ---
 
-> **Synthesis:** Zhao, Wang, Chen, Kang, and Lan (2026) examined how students' [[computational-thinking|computational thinking]] (CT) levels shape learning when using an [[generative-ai|AI coding assistant]] (AICA) in [[k-12]] Python instruction. In a four-week AICA-assisted coding course, 52 eighth-grade students (26 high-CT, 26 low-CT, split by validated CT pre-test) were compared on learning performance (pre/post-tests), behavior (Lag Sequential Analysis of screen recordings), and cognition ([[network-analysis|Epistemic Network Analysis]] of reflection journals). The high-CT group significantly outperformed the low-CT group on post-test performance (72.54 vs. 61.73, p = .031). Behaviorally, high-CT students used the AICA for code understanding, debugging, and explanation; low-CT students used it for immediate answer retrieval and code copying. Cognitively, high-CT students showed strong, well-connected self-regulatory coherence across planning, execution, and [[reflection|self-reflection]] phases, whereas low-CT students showed a sparse network dominated by [[help-seeking|help-seeking]]. The authors propose differentiated instruction: open-ended AICA support for high-CT students and structured SRL guidance for low-CT students.
+> **Synthesis:** Zhao, Wang, Chen, Kang, and Lan (2026) examined how students' [[computational-thinking|computational thinking]] (CT) levels shape learning when using an [[generative-ai|AI coding assistant]] (AICA) in [[k-12]] Python instruction. In a four-week AICA-assisted coding course, 52 eighth-grade students (26 high-CT, 26 low-CT, split by validated CT pre-test) were compared on learning performance (pre/post-tests), behavior (Lag Sequential Analysis of screen recordings), and cognition ([[network-analysis|Epistemic Network Analysis]] of reflection journals). The high-CT group significantly outperformed the low-CT group on post-test performance (mean 72.54 against 61.73). Behaviorally, high-CT students used the AICA for code understanding, debugging, and explanation; low-CT students used it for immediate answer retrieval and code copying. Cognitively, high-CT students showed strong, well-connected self-regulatory coherence across planning, execution, and [[reflection|self-reflection]] phases, whereas low-CT students showed a sparse network dominated by [[help-seeking|help-seeking]]. The authors propose differentiated instruction: open-ended AICA support for high-CT students and structured SRL guidance for low-CT students.
 
 ## Core Finding
 
@@ -44,9 +44,9 @@ This article directly links learner cognition (CT) to measurable [[learning-gain
 ## What this means for practice
 
 - **Instructors.** Differentiate AI coding assistant access by computational-thinking level: give high-CT students open-ended exploration and low-CT students a structured goal-setting, monitoring, and evaluation script.
-- Watch for answer-retrieval sequences (immediate query, copied code, run) as an early signal that an AI coding assistant is functioning as an answer source rather than a cognitive partner.
-- **Instructional designers.** Build process indicators into AI-assisted coding tasks; only the post-test separated the groups (72.54 vs. 61.73, p = .031), so process evidence is needed to catch differences earlier.
-- Treat low-CT students' sparse self-regulatory network as a design target, since their journals showed [[help-seeking|help-seeking]] dominating with weak planning and reflection connections.
+- **Instructors.** Watch for answer-retrieval sequences (immediate query, copied code, run) as an early signal that an AI coding assistant is functioning as an answer source rather than a cognitive partner.
+- **Instructional designers.** Build process indicators into AI-assisted coding tasks; only the post-test separated the groups (mean 72.54 against 61.73), so process evidence is needed to catch differences earlier.
+- **Instructional designers.** Treat low-CT students' sparse self-regulatory network as a design target, since their journals showed [[help-seeking|help-seeking]] dominating with weak planning and reflection connections.
 
 ## Limitations
 

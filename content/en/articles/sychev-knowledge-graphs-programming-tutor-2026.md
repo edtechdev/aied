@@ -1,6 +1,6 @@
 ---
 title: "Adapting Knowledge Graphs Representation for Storing Learning Problems in an Intelligent Programming Tutor: LOQI Format for Human-Readable Knowledge Graphs"
-created: "2026-11-27T17:00:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T17:00:00-05:00"
 type: article
 published: "2026-11-12"

@@ -54,10 +54,10 @@ The focus groups were fewer and smaller than planned in the Netherlands and in o
 
 ## What this means for practice
 
-- **Name an accountable owner for AI, even without a new post.** The finding is about designated responsibility, not headcount: a named lead inside an existing function satisfies the recommendation, and 17% awareness is the gap to close.
-- **Write the mandate wider than compliance.** Training, ethics, data security and strategy were all expected of the role; a post scoped only to procurement or policy checking leaves most of the expected mandate unstaffed.
-- **Consult students before designing the role.** Students were the heaviest AI users in the sample (78% had used AI tools in their studies) and are the group an AI manager's decisions reach first.
-- **Expect the job description to differ from what staff rate in a survey.** The authors' contrast between hypothetical rating and focus-group discussion is a warning against building the post from questionnaire data alone.
+- **Administrators.** Name an accountable owner for AI, even without a new post. The finding is about designated responsibility, not headcount: a named lead inside an existing function satisfies the recommendation, and 17% awareness is the gap to close.
+- **Administrators.** Write the mandate wider than compliance. Training, ethics, data security and strategy were all expected of the role; a post scoped only to procurement or policy checking leaves most of the expected mandate unstaffed.
+- **Program leaders.** Consult students before designing the role. Students were the heaviest AI users in the sample (78% had used AI tools in their studies) and are the group an AI manager's decisions reach first.
+- **Administrators.** Expect the job description to differ from what staff rate in a survey. The authors' contrast between hypothetical rating and focus-group discussion is a warning against building the post from questionnaire data alone.
 
 ## Limitations
 

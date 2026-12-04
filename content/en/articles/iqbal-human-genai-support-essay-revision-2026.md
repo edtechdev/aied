@@ -28,13 +28,13 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-- 87 participants (mean age 22.29, SD = 3.63; 56% undergraduate) were randomly assigned to revise with ChatGPT 4.0 (n = 29), a human expert (n = 28) or no support (n = 30).
-- Four clusters fit best in both tasks (writing task log-likelihood −33249.39, BIC 69058.57; revision task −16821.87 and 35494.48).
+- 87 participants (average age about 22; 56% undergraduate) were randomly assigned to revise with ChatGPT 4.0 (n = 29), a human expert (n = 28) or no support (n = 30).
+- Model comparison favored four clusters in both the writing and the revision task.
 - The four revision strategies were Writing Supported by Reading and Help-Seeking (n = 25), Writing with Gradually Decreasing Help-Seeking (n = 31), Writing-Centric with Multiple Supporting Processes (n = 26) and Fragmented Processes (n = 5).
-- Strategy choice carried over moderately from the preceding writing task (Fisher's exact test p < 0.0001; Cramér's V = 0.333) and was strongly associated with the support condition (p < 0.0001; Cramér's V = 0.668).
-- Metacognitive judgment accuracy (p = 0.172), writing skills (p = 0.261) and motivation (p = 0.683) showed no significant association with revision strategy; a permutation test found a marginal difference only in the no-support condition (p = 0.0460).
-- Revision strategies were not associated with the change in essay score (H(3) = 3.895, p = 0.273, η² = 0.0108) or with the revised essay score (H(3) = 4.643, p = 0.200, η² = 0.0198).
-- The experimental condition was associated with score improvement (H(2) = 16.591, p = 0.00025, η² = 0.174): students with GenAI support gained more than those with human-expert or no support.
+- Strategy choice carried over moderately from the preceding writing task, and was strongly associated with the support condition — more strongly than the carry-over from the earlier task.
+- Metacognitive judgment accuracy, writing skills and motivation showed no significant association with revision strategy; a permutation test found a marginal difference only in the no-support condition.
+- Revision strategies were not associated with the change in essay score, or with the revised essay score.
+- The experimental condition was associated with score improvement: students with GenAI support gained more than those with human-expert or no support.
 
 ## Study design and the four revision strategies
 
@@ -50,10 +50,10 @@ Revision strategies were not associated with learning performance: neither score
 
 ## What this means for practice
 
-- Target revision [[scaffolding|scaffolds]] using the strategy a student adopted during the writing task, the strongest internal predictor of revision choice.
-- Leave room for self-evaluation: metacognitive judgment accuracy was linked to strategy choice only when no external support was available.
-- Instruct GenAI to prompt reflection on writing and revision strategies instead of supplying direct help, to counter over-reliance.
-- Treat GenAI score gains as provisional: revision strategies were unrelated to performance, so higher scores did not come from better self-regulation.
+- **Instructors.** Target revision [[scaffolding|scaffolds]] using the strategy a student adopted during the writing task, the strongest internal predictor of revision choice.
+- **Instructors.** Leave room for self-evaluation: metacognitive judgment accuracy was linked to strategy choice only when no external support was available.
+- **Program designers.** Instruct GenAI to prompt reflection on writing and revision strategies instead of supplying direct help, to counter over-reliance.
+- **Instructors.** Treat GenAI score gains as provisional: revision strategies were unrelated to performance, so higher scores did not come from better self-regulation.
 
 ## Limitations
 

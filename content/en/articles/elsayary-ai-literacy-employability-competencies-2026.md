@@ -28,12 +28,12 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-- Self-reported AI literacy means were uniformly high, from M=4.17 (SD=0.64) for Analyze & Evaluate to M=4.57 (SD=0.58) for Attitudes & Mindsets.
-- Perceived employability composites ranged from M=4.14 (SD=0.69) for Adaptability to M=4.57 (SD=0.48) for Learning Agility & Professional/Ethical Behavior.
-- Five background controls explained R2=0.054 of the variance in overall perceived employability readiness; adding the four AI literacy dimensions produced ΔR2=0.554 (p<0.001).
-- In the final readiness model all four dimensions were significant: Analyze & Evaluate β=0.286, Attitudes & Mindsets β=0.266, Use & Application/Create & Innovate β=0.217, Understand & Knowledge β=0.187 (all p<0.001).
-- For career readiness only Analyze & Evaluate (β=0.216, p<0.001) and Attitudes & Mindsets (β=0.192, p=0.004) were significantly associated (ΔR2=0.263; R2=0.280).
-- It was predicted by Use & Application/Create & Innovate (β=0.511) and Understand & Knowledge (β=0.276) but not by Analyze & Evaluate (β=0.046, p=0.344); indirect associations through it were significant for those two across all eight outcomes.
+- Self-reported AI literacy was uniformly high across all four dimensions, with Attitudes & Mindsets rated highest and Analyze & Evaluate lowest.
+- Perceived employability was rated high on every one of the eight composites, with Learning Agility & Professional/Ethical Behavior highest and Adaptability lowest.
+- Background controls on their own explained little of the variance in overall perceived employability readiness; adding the four AI literacy dimensions raised the explained share to 60.8%.
+- In the final readiness model all four dimensions carried independent weight, in order: Analyze & Evaluate, Attitudes & Mindsets, Use & Application/Create & Innovate, and Understand & Knowledge.
+- Perceived career readiness was associated only with Analyze & Evaluate and Attitudes & Mindsets, not with the other two dimensions.
+- Attitudes & Mindsets was associated with Use & Application/Create & Innovate and Understand & Knowledge but not with Analyze & Evaluate, and indirect paths through it reached all eight employability outcomes.
 
 ## Design, instrument, and sample
 
@@ -49,9 +49,9 @@ Two hierarchical regressions tested the dimensions against overall perceived emp
 
 ## What this means for practice
 
-- Treat AI literacy as multidimensional: the evaluative (Analyze & Evaluate) and affective (Attitudes & Mindsets) dimensions behaved differently from foundational knowledge in this sample.
-- Where programs target perceived career readiness, attend to critical [[ai-ed-evaluation|evaluation of AI]] outputs and students' orientation towards AI; knowledge and hands-on use were weaker there.
-- Do not read high self-ratings as competence: pair self-report instruments with objective knowledge tests and authentic AI-task performance assessments, and report sample composition alongside results, before drawing program conclusions.
+- **Curriculum designers.** Treat AI literacy as multidimensional: the evaluative (Analyze & Evaluate) and affective (Attitudes & Mindsets) dimensions behaved differently from foundational knowledge in this sample.
+- **Program designers.** Where programs target perceived career readiness, attend to critical [[ai-ed-evaluation|evaluation of AI]] outputs and students' orientation towards AI; knowledge and hands-on use were weaker there.
+- **Researchers.** Do not read high self-ratings as competence: pair self-report instruments with objective knowledge tests and authentic AI-task performance assessments, and report sample composition alongside results, before drawing program conclusions.
 
 ## Limitations
 

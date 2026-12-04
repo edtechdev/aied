@@ -13,7 +13,7 @@ audience: [institutions, instructors]
 methods: [ai-ed-evaluation, meta-analysis-systematic-review]
 ---
 
-> **Synthesis:** **[[generative-ai|Generative AI]] [[ai-technologies|technologies]] and educational outcomes: a comprehensive meta-analysis comparing traditional and AI-driven approaches** — Dong (2026), *[[humanities-education|Humanities]] and Social Sciences Communications* 13, 559. A PRISMA-based meta-analysis of 53 studies that pools the effect of generative AI (GenAI) on educational outcomes. The central conclusion: GenAI generally outperforms traditional and non-GenAI approaches on [[learning-gains|academic achievement]], higher-order thinking, and writing skills, and GenAI feedback is particularly effective — though game-assisted GenAI shows no significant added benefit, and gains vary by country and are consistent across university and secondary levels.
+> **Synthesis:** **[[generative-ai|Generative AI]] [[ai-technologies|technologies]] and educational outcomes: a comprehensive meta-analysis comparing traditional and AI-driven approaches** — Dong (2026), *[[humanities-education|Humanities]] and Social Sciences Communications*. A PRISMA-based meta-analysis of 53 studies that pools the effect of generative AI (GenAI) on educational outcomes. The central conclusion: GenAI generally outperforms traditional and non-GenAI approaches on [[learning-gains|academic achievement]], higher-order thinking, and writing skills, and GenAI feedback is particularly effective — though game-assisted GenAI shows no significant added benefit, and gains vary by country and are consistent across university and secondary levels.
 
 ## Key Findings
 

@@ -1,6 +1,6 @@
 ---
 title: "Development and Initial Validation of the GenAI Stress Scale for Chinese K-12 Teachers (T-GenAISS)"
-created: "2026-11-21T14:15:00-05:00"
+created: "2026-11-21T09:15:43-05:00"
 updated: "2026-11-21T14:15:00-05:00"
 type: article
 published: "2026"

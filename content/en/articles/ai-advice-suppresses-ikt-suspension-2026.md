@@ -22,7 +22,7 @@ level: [adult learning]
 ## Key Findings
 
 - **Availability of AI collapses judgment suspension.** In Studies 1a–1b, participants who could seek AI advice suspended judgment far less than baseline (0.06 vs. 0.36; 0.03 vs. 0.44). The replication ruled out tool malfunction as an explanation.
-- **Stakes don't restore suspension.** Monetary incentives for accuracy did not moderate the AI effect on suspension in Studies 2–4 (the pre-registered AI × stakes interaction was non-significant: p = .312, .506, .784). AI availability and stakes acted largely independently.
+- **Stakes don't restore suspension.** Monetary incentives for accuracy did not moderate the AI effect on suspension in Studies 2–4 (the pre-registered interaction between AI access and stakes was non-significant in all three studies). AI availability and stakes acted largely independently.
 - **But incentives improve accuracy when AI is present.** Rewarding accuracy made participants **seek AI advice less** (e.g., 5.44→4.93 and 5.27→4.53 of 6 questions) and improved correctness specifically in the AI-advice conditions — by encouraging people to override AI rather than by restoring "I don't know."
 - **Confidence nearly doubled while accuracy fell.** Without incentives, pooled correctness was 27.5% (no AI) vs. 9.2% (AI), while mean confidence jumped ~29.6 → 75.9. The AI advice converted some would-be-correct responses into errors, and divergent-but-wrong advice *raised* confidence instead of lowering it.
 - **The effect survives unsolicited AI.** Study 4 presented AI advice automatically (mirroring search summaries, writing assistants, autocomplete) and found the same near-elimination of suspension — no active consultation required.

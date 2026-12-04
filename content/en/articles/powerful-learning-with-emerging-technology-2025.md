@@ -59,10 +59,10 @@ Nothing here is an effect size. The principles were derived from expert opinion 
 
 ## What this means for practice
 
-- **Developers and designers:** treat the practices as review gates rather than a feature list — who holds pedagogical expertise on the team, which learning theory the interaction encodes, which outcome the tool will be measured against, and what the learner sees when the AI is wrong.
-- **Instructors and instructional designers:** the Learner-Centered and Skill-Building strategies translate directly into classroom checks: does the tool let learners choose, does it let them struggle productively, does it scaffold creativity or replace it, and does it preserve peer-to-peer talk.
-- **Procurement and evaluation:** the Evidence-Based principle is a usable questionnaire for a vendor conversation — which research base, which measures, which co-design partners — while the three safety spotlights name what to ask about privacy, explainability and fairness in the data processing agreement.
-- **Anyone citing the framework:** cite it for vocabulary and shared criteria, not for efficacy; the report supplies the criteria by which a tool's own evidence should be judged.
+- **Program designers.** Treat the practices as review gates rather than a feature list — who holds pedagogical expertise on the team, which learning theory the interaction encodes, which outcome the tool will be measured against, and what the learner sees when the AI is wrong.
+- **Instructors.** The Learner-Centered and Skill-Building strategies translate directly into classroom checks: does the tool let learners choose, does it let them struggle productively, does it scaffold creativity or replace it, and does it preserve peer-to-peer talk.
+- **Administrators.** The Evidence-Based principle is a usable questionnaire for a vendor conversation — which research base, which measures, which co-design partners — while the three safety spotlights name what to ask about privacy, explainability and fairness in the data processing agreement.
+- **Researchers.** Cite the framework for vocabulary and shared criteria, not for efficacy; the report supplies the criteria by which a tool's own evidence should be judged.
 
 ## Limitations
 

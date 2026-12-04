@@ -27,12 +27,12 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-- **Teacher–AI collaboration was positively related to work engagement.** In the regression model, teacher–AI collaboration predicted work engagement with a coefficient of 0.24 (p < 0.001), and the bootstrap total effect was 0.24 (95% CI [0.18, 0.30]).
-- **The gain path ran through psychological availability.** Teacher–AI collaboration predicted psychological availability (0.66, p < 0.001), psychological availability predicted work engagement (0.29, p < 0.001), and the indirect effect was 0.19 (95% CI [0.13, 0.25]).
-- **The loss path ran through work alienation.** Teacher–AI collaboration predicted work alienation (0.14, p < 0.001), work alienation predicted lower work engagement (−0.27, p < 0.001), and the indirect effect was −0.03 (95% CI [−0.06, −0.02]).
-- **The two paths partly offset each other.** The total indirect effect was 0.16 and the direct effect was 0.08, both positive, leaving the net relationship positive.
-- **Digital competency moderated both links.** The slope from teacher–AI collaboration to psychological availability rose from 0.54 at low digital competency to 0.61 at the mean and 0.68 at high; the slope to work alienation fell from 0.38 to 0.27 to 0.17 across the same levels.
-- **The moderated mediation followed the same pattern.** The indirect effect through psychological availability moved from 0.16 to 0.18 to 0.20 from low to high digital competency, while the indirect effect through work alienation moved from −0.10 to −0.07 to −0.05.
+- **Teacher–AI collaboration was positively related to work engagement.** In the regression model, teacher–AI collaboration predicted higher work engagement, and the bootstrap estimate of the total effect was positive and clear of zero.
+- **The gain path ran through psychological availability.** Teacher–AI collaboration predicted higher psychological availability, availability predicted higher work engagement, and the indirect effect was positive.
+- **The loss path ran through work alienation.** Teacher–AI collaboration predicted higher work alienation, alienation predicted lower work engagement, and the indirect effect was small and negative.
+- **The two paths partly offset each other.** The total indirect effect was larger than the direct effect and both were positive, leaving the net relationship positive.
+- **Digital competency moderated both links.** The slope from teacher–AI collaboration to psychological availability rose with digital competency, while the slope to work alienation fell, from clearly positive at low competency to nearly flat at high.
+- **The moderated mediation followed the same pattern.** The indirect effect through psychological availability grew slightly from low to high digital competency, while the indirect effect through work alienation shrank toward zero.
 
 ## How the study was done
 
@@ -46,10 +46,10 @@ The paper's contribution is treating [[human-ai-collaboration|human AI collabora
 
 ## What this means for practice
 
-- **Faculty developers.** Treat AI capability as autonomy support, not tool training: high [[teacher-ai-competency|digital competency]] flipped the alienation slope down from 0.38 to 0.17 and lifted the availability slope from 0.54 to 0.68, so development should cover output evaluation, limitations and ethical judgment, not just operation.
+- **Faculty developers.** Treat AI capability as autonomy support, not tool training: high [[teacher-ai-competency|digital competency]] cut the alienation slope by more than half and steepened the availability slope, so development should cover output evaluation, limitations and ethical judgment, not just operation.
 - **Administrators.** Protect the final teaching decision. The loss path was driven by AI shaping work processes, so institutions should position AI output as material for professional review rather than a ready-made decision.
-- **Instructors.** Watch the alienation signal. Work alienation was negatively related to engagement (−0.27, p < 0.001); if AI use starts to feel like managing machine output, that is the mechanism the paper says suppresses engagement.
-- **Institutions.** Evaluate AI adoption by psychological outcomes, not usage counts — whether AI use increases teachers' sense of control, competence and teaching meaning, alongside the engagement (0.24) and indirect effects.
+- **Instructors.** Watch the alienation signal. Work alienation was negatively related to engagement; if AI use starts to feel like managing machine output, that is the mechanism the paper says suppresses engagement.
+- **Institutions.** Evaluate AI adoption by psychological outcomes, not usage counts — whether AI use increases teachers' sense of control, competence and teaching meaning, alongside the engagement and indirect effects.
 
 ## Limitations
 

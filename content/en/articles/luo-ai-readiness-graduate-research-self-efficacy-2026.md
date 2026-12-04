@@ -58,10 +58,10 @@ Two within-group patterns appeared: readiness facilitators predicted self-effica
 
 ## What this means for practice
 
-- **Instructors:** Treat AI readiness as an entry ticket to a conversation, not an outcome. The efficacy gain came from supervisors spending reclaimed time on research design and methods, so build those exchanges into supervision rather than assuming tool fluency transfers.
-- **Administrators:** Fund supervisor capability in AI-mediated research — methodological guidance, timely feedback, and the judgment to know when an AI-assisted draft is weak — since supervisor support carried the largest direct association with student confidence.
-- **Designers:** Build [[ai-literacy|AI literacy]] training around output interrogation (accuracy, privacy, over-reliance) rather than around enthusiasm. In this sample, students who voiced those concerns reported higher, not lower, trust.
-- **Researchers:** Measure AI use behavior and research performance, not only [[self-report-measures|self-reported]] confidence, before treating readiness programs as proven.
+- **Instructors.** Treat AI readiness as an entry ticket to a conversation, not an outcome. The efficacy gain came from supervisors spending reclaimed time on research design and methods, so build those exchanges into supervision rather than assuming tool fluency transfers.
+- **Administrators.** Fund supervisor capability in AI-mediated research — methodological guidance, timely feedback, and the judgment to know when an AI-assisted draft is weak — since supervisor support carried the largest direct association with student confidence.
+- **Designers.** Build [[ai-literacy|AI literacy]] training around output interrogation (accuracy, privacy, over-reliance) rather than around enthusiasm. In this sample, students who voiced those concerns reported higher, not lower, trust.
+- **Researchers.** Measure AI use behavior and research performance, not only [[self-report-measures|self-reported]] confidence, before treating readiness programs as proven.
 
 ## Limitations
 

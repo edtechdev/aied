@@ -29,12 +29,12 @@ source_depth: full text
 ## Key Findings
 
 1. **Coverage is not alignment.** Under zero-shot prompting LearnLM, Llama-7B and Mistral-7B covered all seven focus types, while Gemini and Mistral-24B missed Praise and Qwen-70B missed Other, so full coverage said little about proportions.
-2. **The best-aligned model was built for teaching.** LearnLM had the lowest Jensen-Shannon divergence from the teacher distribution (0.1344), ahead of Llama-7B (0.1619) and Mistral-24B (0.1780); Mistral-7B was furthest at 0.2695.
-3. **Most models over-produce one focus type.** Gemini, Qwen-70B and Mistral-7B assigned more than 50% of their feedback to Elaboration and Llama-7B gave over 60% to Mistakes, while LearnLM and Mistral-24B kept every type below 50%.
-4. **Prompting barely closed the gap.** Giving models category names or worked examples increased divergence for most of them; only Mistral-7B improved (0.2695 to 0.2398), leaving the zero-shot baseline closest to teachers.
-5. **Teachers adapt across drafts; models mostly do not.** The teacher changed significantly on five focus types between draft stages, the closest model (Mistral-24B) on three, Mistral-7B on none; teacher Praise rose from 26.9% initially to 84.9% in final drafts.
+2. **The best-aligned model was built for teaching.** LearnLM sat closest to the teacher distribution, ahead of Llama-7B and Mistral-24B, while Mistral-7B sat furthest away.
+3. **Most models over-produce one focus type.** Gemini, Qwen-70B and Mistral-7B assigned more than half of their feedback to Elaboration and Llama-7B gave over 60% to Mistakes, while LearnLM and Mistral-24B kept every type below half.
+4. **Prompting barely closed the gap.** Giving models category names or worked examples increased divergence for most of them; only Mistral-7B improved, leaving the zero-shot baseline closest to teachers.
+5. **Teachers adapt across drafts; models mostly do not.** The teacher changed significantly on five focus types between draft stages, the closest model on three and Mistral-7B on none; teacher Praise rose from about a quarter of comments in first drafts to about five in six in final drafts.
 6. **Adapting to student performance is thin and narrow.** The teacher differentiated high and low performers on Task Constraints and Praise; Gemini and Mistral-24B moved on Clarification, LearnLM on Mistakes, Qwen-70B on Elaboration; the two smallest models never moved.
-7. **A released [[benchmark|benchmark]], not only a finding.** FEEDTYPE publishes annotated teacher and LLM feedback across [[writing-education|composition]], ESL composition and fiction courses, with a Gemini 2.0 Flash annotator matching human labels at κ = 0.78.
+7. **A released [[benchmark|benchmark]], not only a finding.** FEEDTYPE publishes annotated teacher and LLM feedback across [[writing-education|composition]], ESL composition and fiction courses, with an automated annotator that matched human labels closely.
 
 ## Turning feedback focus into seven annotatable types
 
@@ -53,7 +53,7 @@ Both adaptivity questions were restricted to the composition course, because the
 - **Instructors.** Check the focus mix of [[generative-ai|generative]] feedback before adopting it, because covering every focus type can coexist with a distribution unlike your own commenting.
 - **Instructors.** Do not expect prompt tweaks to close the gap: category definitions or examples made most models more divergent from teachers, so treat focus-type instructions as something to test.
 - **Instructional designers.** Build checks that feedback actually shifts across drafts and performance levels, since models changed mainly in the focus types they already over-produce.
-- **[[educational-technology-developers|Educational technology developers]].** Audit a model's focus distribution against a teacher reference using FEEDTYPE, because distribution similarity is measurable and does not track model size.
+- **Assessment designers.** Audit a model's focus distribution against a teacher reference using FEEDTYPE, and expect [[educational-technology-developers|developers]] to run the same audit, because distribution similarity is measurable and does not track model size.
 
 ## Limitations
 

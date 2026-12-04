@@ -1,6 +1,6 @@
 ---
 title: "Adolescents’ Motivation for AI-Enabled Environmental Actions: The Role of Supportive Environments and Expectancy-Value Theory"
-created: "2026-11-27T14:10:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T14:10:00-05:00"
 type: article
 published: "2026-11-05"

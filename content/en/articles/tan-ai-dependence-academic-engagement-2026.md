@@ -1,6 +1,6 @@
 ---
 title: "AI dependence and academic engagement among Chinese university students: a three-wave longitudinal conditional process study of self-efficacy and physical activity"
-created: "2026-11-18T09:40:00-05:00"
+created: "2026-11-18T09:22:29-05:00"
 updated: "2026-11-18T09:40:00-05:00"
 type: article
 pedagogy: [self-efficacy, student-engagement]
@@ -25,7 +25,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Tan, Liu, Ma, Zhou and Zang (2026) tracked 1,068 Chinese university students across three [[self-report-measures|questionnaire]] waves — baseline, week 4 and week 8 — to test whether [[cognitive-offloading|psychological dependence]] on [[generative-ai|generative AI]] predicts later [[student-engagement|academic engagement]] through [[self-efficacy|self-efficacy for learning and performance]]. Higher baseline AI dependence was associated with lower self-efficacy four weeks later (β = −0.137), and higher week-4 self-efficacy with higher engagement at week 8 (β = 0.114), after adjusting for baseline self-efficacy, baseline engagement and AI-use frequency and duration. The standardized indirect association was small (about −0.016) and the design cannot rule out reciprocal effects, so the authors frame the finding as a short-term temporally ordered association rather than a causal mechanism. Physical activity moderated the first stage only weakly: the dependence–self-efficacy slope was −0.210 at low activity and −0.063 at high activity, an interaction that added ΔR² = 0.005.
+> **Synthesis:** Tan, Liu, Ma, Zhou and Zang (2026) tracked 1,068 Chinese university students across three [[self-report-measures|questionnaire]] waves — baseline, week 4 and week 8 — to test whether [[cognitive-offloading|psychological dependence]] on [[generative-ai|generative AI]] predicts later [[student-engagement|academic engagement]] through [[self-efficacy|self-efficacy for learning and performance]]. Higher baseline AI dependence was associated with lower self-efficacy four weeks later, and higher week-4 self-efficacy with higher engagement at week 8, after adjusting for baseline self-efficacy, baseline engagement and AI-use frequency and duration. The indirect association was small and the design cannot rule out reciprocal effects, so the authors frame the finding as a short-term temporally ordered association rather than a causal mechanism. Physical activity moderated the first stage only weakly: the dependence–self-efficacy slope was steeper at low activity than at high activity, and the interaction explained almost none of the additional variance.
 
 ## Key Findings
 

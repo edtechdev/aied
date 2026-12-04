@@ -30,10 +30,10 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-- **GenAI use went with lower interpersonal trust.** GenAI use significantly and negatively predicted interpersonal trust (β = −0.19, t = −3.96, p < 0.001), and the two were negatively correlated (r = −0.19, p < 0.01).
-- **Warmth and competence each carried part of the association.** GenAI use predicted lower perceived warmth (β = −0.11, t = −2.19, p < 0.05) and lower perceived competence (β = −0.12, t = −2.27, p < 0.05), while perceived warmth (β = 0.47, t = 9.71, p < 0.001) and perceived competence (β = 0.32, t = 6.68, p < 0.001) both predicted trust. The indirect effect through warmth was −0.05, 95% CI [−0.11, −0.01]; through competence it was −0.04, 95% CI [−0.08, −0.004]. The direct path remained significant but shrank after the mediators entered (β = −0.09, t = −2.19, p < 0.05).
-- **Perceived AI literacy buffered the direct path only.** The interaction between GenAI use and perceived AI literacy predicted interpersonal trust (β = 0.13, t = 5.35, p < 0.001, 95% CI [0.08, 0.18]). Simple slopes were β = −0.23 (t = −5.69, p < 0.001) at low perceived AI literacy, β = −0.10 (t = −3.00, p < 0.01) at average, and β = 0.03 (t = 0.55, p = 0.57) at high.
-- **It did not moderate the indirect paths.** The interaction did not predict perceived warmth (β = 0.04, t = 1.00, p = 0.32, 95% CI [−0.04, 0.11]) or perceived competence (β = 0.05, t = 1.46, p = 0.15, 95% CI [−0.02, 0.12]), and the index of moderated mediation was 0.02 for each mediator.
+- **GenAI use went with lower interpersonal trust.** Students who rated a classmate as a heavier GenAI user trusted that classmate less, and the association held with the control variables in the model.
+- **Warmth and competence each carried part of the association.** Heavier GenAI use predicted lower perceived warmth and lower perceived competence, and both perceptions in turn predicted trust. Each carried a small share of the total association, and the direct link between use and trust weakened once they were in the model.
+- **Perceived AI literacy buffered the direct path only.** The negative link between GenAI use and trust was strong when perceived AI literacy was low, weaker at average literacy, and absent at high literacy.
+- **It did not moderate the indirect paths.** Perceived AI literacy did not change how much warmth or competence carried the association, so the buffer worked only on the direct route.
 
 ## How the study was run
 
@@ -49,10 +49,10 @@ The paper's story is that GenAI use is read socially: observers see a heavy user
 
 ## What this means for practice
 
-- **Treat AI use as a social signal, not only an integrity question.** In this sample, peer trust tracked perceived warmth (β = 0.47) and perceived competence (β = 0.32) more strongly than GenAI use itself, so how a class frames AI use may matter as much as whether it is permitted.
-- **Make reasoning about AI visible.** The negative association between use and trust was significant at low perceived AI literacy (β = −0.23) but not at high (β = 0.03, p = 0.57), which suggests work that surfaces how a student evaluates and checks AI output can shape peers' reading of that student.
-- **Do not expect a literacy framing to change the character judgment.** Perceived AI literacy did not moderate the warmth or competence paths, so presentations about "[[ethics|responsible AI]] use" address the direct trust concern, not the impression of the user's warmth.
-- **Watch peer-rating contexts.** Because students judge one another partly through AI use, [[peer-assessment|peer assessment]] and [[group-work|group work]] routines that make AI use salient without context risk importing that penalty into evaluations of the person.
+- **Instructors.** Treat AI use as a social signal, not only an integrity question. In this sample, peer trust tracked perceived warmth and perceived competence more strongly than GenAI use itself, so how a class frames AI use may matter as much as whether it is permitted.
+- **Instructors.** Make reasoning about AI visible. The negative association between use and trust was strong at low perceived AI literacy and absent at high, which suggests work that surfaces how a student evaluates and checks AI output can shape peers' reading of that student.
+- **Faculty developers.** Do not expect a literacy framing to change the character judgment. Perceived AI literacy did not moderate the warmth or competence paths, so presentations about "[[ethics|responsible AI]] use" address the direct trust concern, not the impression of the user's warmth.
+- **Assessment designers.** Watch peer-rating contexts. Because students judge one another partly through AI use, [[peer-assessment|peer assessment]] and [[group-work|group work]] routines that make AI use salient without context risk importing that penalty into evaluations of the person.
 
 ## Limitations
 

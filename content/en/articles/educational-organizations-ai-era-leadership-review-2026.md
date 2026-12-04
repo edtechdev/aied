@@ -51,11 +51,11 @@ The review's most useful move is to refuse to treat its three variables separate
 
 ## What this means for practice
 
-- Treat AI adoption as a change-management program. Budget for [[professional-training|professional training]] and protected experimentation time before buying tools, since the review ties results to competence, not procurement.
-- Build competence across all three dimensions. Technical training alone leaves the pedagogical and ethical layers, including [[privacy|privacy]] awareness and judgment about AI output.
-- Fund leadership development, not just devices. The review's leaders set vision, allocate resources, and make experimentation safe.
-- Check policy alignment. Ask whether institutional strategy, [[pedagogy|teaching practice]], and [[governance|governance]] rules point the same way, since the authors attribute fragmented results to misalignment.
-- Plan for equity and bias explicitly. Include [[bias-mitigation|bias mitigation]] review and provision for students with different access conditions.
+- **Administrators.** Treat AI adoption as a change-management program. Budget for [[professional-training|professional training]] and protected experimentation time before buying tools, since the review ties results to competence, not procurement.
+- **Faculty developers.** Build competence across all three dimensions. Technical training alone leaves the pedagogical and ethical layers, including [[privacy|privacy]] awareness and judgment about AI output.
+- **Program leaders.** Fund leadership development, not just devices. The review's leaders set vision, allocate resources, and make experimentation safe.
+- **Program leaders.** Check policy alignment. Ask whether institutional strategy, [[pedagogy|teaching practice]], and [[governance|governance]] rules point the same way, since the authors attribute fragmented results to misalignment.
+- **Administrators.** Plan for equity and bias explicitly. Include [[bias-mitigation|bias mitigation]] review and provision for students with different access conditions.
 
 ## Limitations
 

@@ -25,16 +25,16 @@ reviewed_by: [editor]
 
 ---
 
-> **Synthesis:** Wang and Zhao (2026) ask whether accepting an AI coding assistant is the same as learning from it, and answer with an evidence-integration framework, not a single experiment. The Reflective AI Acceptance Integration Framework (RAIAF) coordinates three independent public datasets that are never pooled: a survey structural equation model (N = 131) covering [[technology-acceptance-model|technology acceptance]], reflective use, [[self-efficacy|self-efficacy]], and [[student-engagement|engagement]]; human coding of 66 Critical Engagement texts from a GitHub Copilot field study; and modeling of Digital Teaching Assistant (DTA) programming logs (N = 1,423; 40 percent window N = 1,122) that carry no AI-use measure. In the survey, acceptance predicted reflective use (β = 0.774) and engagement (β = 0.694), and reflective use predicted self-efficacy (β = 0.519) and engagement (β = 0.273), but no indirect effect was significant. Text and log evidence stayed exploratory and weak. Acceptance and reflective use are separate constructs, and the mechanism linking them to learning is only partially supported.
+> **Synthesis:** Wang and Zhao (2026) ask whether accepting an AI coding assistant is the same as learning from it, and answer with an evidence-integration framework, not a single experiment. The Reflective AI Acceptance Integration Framework (RAIAF) coordinates three independent public datasets that are never pooled: a survey structural equation model (N = 131) covering [[technology-acceptance-model|technology acceptance]], reflective use, [[self-efficacy|self-efficacy]], and [[student-engagement|engagement]]; human coding of 66 Critical Engagement texts from a GitHub Copilot field study; and modeling of Digital Teaching Assistant (DTA) programming logs (N = 1,423; 40 percent window N = 1,122) that carry no AI-use measure. In the survey, acceptance predicted reflective use and engagement, and reflective use predicted self-efficacy and, more weakly, engagement, but no indirect effect was significant. Text and log evidence stayed exploratory and weak. Acceptance and reflective use are separate constructs, and the mechanism linking them to learning is only partially supported.
 
 ## Key Findings
 
 - **RAIAF coordinates survey, text, and trace evidence on acceptance, reflective use, self-efficacy, and engagement** without pooling the three datasets.
-- **In the N = 131 survey, acceptance predicted reflective use (β = 0.774) and engagement (β = 0.694)**, both significant at p < 0.001.
-- **Reflective use predicted self-efficacy (β = 0.519, p < 0.001) and engagement (β = 0.273, p = 0.034)**; self-efficacy did not predict engagement (β = 0.021, p = 0.813).
+- **In the 131-person survey, acceptance predicted reflective use and engagement**, both strongly and significantly.
+- **Reflective use predicted self-efficacy and, more weakly, engagement**; self-efficacy did not predict engagement.
 - **No hypothesized indirect effect was significant**, including the serial reflective-use-to-self-efficacy pathway, so the study reports partial support rather than mediation.
-- **Coders agreed on only 38 of 66 Critical Engagement texts (57.6 percent)**, with κ = 0.421 and ordinal α = 0.495; consensus-coded reflective use did not predict productive engagement.
-- **Recovery-related DTA log features raised held-out Macro-F1 for solving all 11 tasks from 0.725 to 0.743**, yet repeated and window-sensitivity gains stayed at 0.000 to 0.001.
+- **Coders agreed on only 38 of 66 Critical Engagement texts (57.6 percent)**, a level of agreement only moderately better than chance; consensus-coded reflective use did not predict productive engagement.
+- **Recovery-related DTA log features improved prediction for solving all 11 tasks**, but only marginally, and the gain shrank to almost nothing under repeated sampling and window sensitivity.
 
 ## Three strands, one framework
 
@@ -51,7 +51,7 @@ The Copilot branch coded 66 nonblank Critical Engagement responses on a four-lev
 ## What this means for practice
 
 - **Instructors.** Treat tool acceptance as a starting condition, not evidence of learning: acceptance and reflective use behaved as separate constructs, so a satisfied class is not a reflective one.
-- **Instructional designers.** Build [[reflection|reflection]] prompts into AI programming tools instead of assuming students will evaluate suggestions spontaneously; the authors call for experimental tests.
+- **Program designers.** Build [[reflection|reflection]] prompts into AI programming tools instead of assuming students will evaluate suggestions spontaneously; the authors call for experimental tests.
 - **Researchers.** Read the three strands separately: the survey is strongest, the text module is exploratory, and the log model is a boundary test, not a replication.
 - **Researchers.** Treat recovery and persistence log indicators as approximations, not validated self-efficacy measures.
 

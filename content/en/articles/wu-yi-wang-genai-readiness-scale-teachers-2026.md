@@ -1,6 +1,6 @@
 ---
 title: "Development and validation of a generative AI readiness scale for K-12 teachers: knowledge, beliefs, practice and the regulation of cognitive offloading"
-created: "2026-11-29T08:36:00-05:00"
+created: "2026-11-29T08:24:53-05:00"
 updated: "2026-11-29T08:36:00-05:00"
 type: article
 authors: ["Wu, J.", "Yi, H.", "Wang, Z."]

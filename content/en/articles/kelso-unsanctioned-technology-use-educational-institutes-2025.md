@@ -63,9 +63,9 @@ This is the argument for treating [[privacy|privacy]] as a [[curriculum-design|c
 ## What this means for practice
 
 - **Administrators.** Treat the approval queue as a service-level commitment. Seven administrators recommended unsanctioned tools and all but three fielded integration requests, which makes a slow or opaque review process a cause of shadow use rather than a defense against it; publish decision paths and exception timelines.
-- **Instructors.** Run the check before adoption rather than after. Only 24 of 375 weighed security or privacy at selection, and 62 kept tools they already distrusted, so the moment of choosing is the only leverage most educators have.
-- **IT and security teams.** Enumerate the credential path first. 338 K–12 and 140 HEI apps required students to log in with institutional credentials; that is where a personal tool becomes an institutional data flow and where FERPA exposure begins.
-- **[[educational-development|Professional development]] leads.** Recruit privacy champions among peers and reward them. Formal warnings reached 107 educators and moved 33; colleagues were the discovery channel for 290.
+- **Instructors.** Run the check before adoption rather than after. Fewer than one in fifteen weighed security or privacy at selection, and dozens kept tools they already distrusted, so the moment of choosing is the only leverage most educators have.
+- **Administrators.** Enumerate the credential path first. Hundreds of apps required students to log in with institutional credentials; that is where a personal tool becomes an institutional data flow and where FERPA exposure begins.
+- **Faculty developers.** Recruit privacy champions among peers and reward them. Formal warnings changed behavior for only about a third of those who received one; colleagues, not procurement or formal [[educational-development|professional development]], were how most educators found their tools.
 
 ## Limitations
 

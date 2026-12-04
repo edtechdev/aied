@@ -63,7 +63,7 @@ That is the appropriate status for a framework paper, and it sets the evidential
 
 - **Instructors.** Decide what processing is constitutive of the learning goal before deciding whether a tool may be used, because the same assistant is peripheral to one task and constitutive to the next, and the policy has to be written per task rather than per course.
 - **Instructional designers.** Design the post-generation step explicitly — having students verify, explain, or reconstruct the output is what the framework says converts a potentially erosive offload into an augmenting one, so it is not optional enrichment.
-- **[[teacher-role|teacher role]]** Teach offloading regulation as a skill rather than issuing a permission list, since the framework's literacy claim is that students need to recognize when they are bypassing the processing they are supposed to be doing.
+- **Instructors.** Teach offloading regulation as a [[teacher-role|teaching]] skill rather than issuing a permission list, since the framework's literacy claim is that students need to recognize when they are bypassing the processing they are supposed to be doing.
 - **Researchers.** Report the comparison condition and the peripheral/constitutive placement of the operations involved, because the framework's predictions are about differences between configurations and are unfalsifiable against an average effect alone.
 - **Assessment designers.** Measure retention separately from acquisition, since the framework treats erosion of maintenance as a distinct failure and a single post-test will miss it.
 

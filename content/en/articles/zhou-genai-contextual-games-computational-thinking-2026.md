@@ -34,8 +34,8 @@ connected_articles: [ai-pbl-computational-thinking-2026, roboblockly-conversatio
 
 ## Key Findings
 
-1. **The AI group gained modestly on self-reported CT tendencies.** Adjusted posttest means favored the GenAI class, 4.325 against 4.037, a small difference.
-2. **Algorithmic knowledge did not separate the groups.** Posttest means were 80.7 and 74.9; the gap was not statistically significant, though both classes improved from about 60.
+1. **The AI group gained modestly on self-reported CT tendencies.** Adjusted posttest scores favored the GenAI class, but by a small margin.
+2. **Algorithmic knowledge did not separate the groups.** The AI class scored somewhat higher on the posttest, but the gap was not statistically significant, and both classes improved from about the same starting point.
 3. **Every student in the experimental group questioned the in-game teacher.** Two thirds said the interaction encouraged inquiry, and several said they asked what they feared asking the real teacher.
 4. **Solution seeking was the largest question category.** Of the logged questions, 278 sought a solution or strategy, 252 described the problem, 226 broke it into parts, 75 asked what a symbol meant, and 53 explored alternatives.
 5. **Both conditions were enjoyable; only the AI group prized the questioning.** Both groups described strong emotional engagement, and about half emphasized motivational benefits, while 61.9% of the experimental group singled out the chance to ask.
@@ -67,9 +67,9 @@ The authors lean on that point: dispositions shift within weeks, while understan
 
 ## What this means for practice
 
-- **Instructors:** treat the in-game AI as a place to ask, not a place to get answers. Students valued formulating a question, hearing it restated and trying again, so protect that cycle instead of letting the AI supply the solution.
-- **Instructional designers:** log the questions students type. They are the cheapest process data a game like this produces, and they show which part of a task students cannot name well enough to ask about.
-- **Administrators:** judge a GenAI game on whether it changes how students work, not on whether they enjoyed it. Both conditions here were rated fun, and the measurable difference was small.
+- **Instructors.** Treat the in-game AI as a place to ask, not a place to get answers. Students valued formulating a question, hearing it restated and trying again, so protect that cycle instead of letting the AI supply the solution.
+- **Curriculum designers.** Log the questions students type. They are the cheapest process data a game like this produces, and they show which part of a task students cannot name well enough to ask about.
+- **Administrators.** Judge a GenAI game on whether it changes how students work, not on whether they enjoyed it. Both conditions here were rated fun, and the measurable difference was small.
 
 ## Limitations
 

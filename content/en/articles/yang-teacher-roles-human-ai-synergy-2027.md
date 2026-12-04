@@ -45,11 +45,11 @@ reviewed_by: [editor]
 
 ## What this means for practice
 
-- **Write the target capability as observable performance.** "Uses AI well" cannot be developed or evaluated. A department can specify what it looks like instead: selects a tool against a stated learning problem, verifies an output against a source, assigns and explains responsibility in a task, and states what remains under human control.
-- **Make the division of responsibility explicit in every AI-supported task.** State what the teacher decides, what the student must do and be able to defend, and what the system is permitted to produce. Students who are told only that AI is allowed will distribute responsibility themselves, usually toward the system.
-- **Assess the process the task was built to develop.** Question formation, source selection, prompt iteration, comparison of alternatives, verification, oral explanation and reflective revision are all observable. A submission that cannot be defended orally is evidence about the artifact, not about the learning.
-- **Sequence training by career stage rather than by tool.** New faculty need ethical standards and safe handling; experienced faculty need course-based inquiry into AI-supported learning; senior faculty need to lead standards and interdisciplinary work. The progression is in the object of inquiry, not in the software.
-- **Fix the reward structure before announcing the role.** If teaching counts less than research in promotion, the redefinition will not survive the first review cycle. Teaching-oriented posts and equivalent weighting are the precondition, not the follow-up.
+- **Program leaders.** Write the target capability as observable performance. "Uses AI well" cannot be developed or evaluated. A department can specify what it looks like instead: selects a tool against a stated learning problem, verifies an output against a source, assigns and explains responsibility in a task, and states what remains under human control.
+- **Instructors.** Make the division of responsibility explicit in every AI-supported task. State what the teacher decides, what the student must do and be able to defend, and what the system is permitted to produce. Students who are told only that AI is allowed will distribute responsibility themselves, usually toward the system.
+- **Assessment designers.** Assess the process the task was built to develop. Question formation, source selection, prompt iteration, comparison of alternatives, verification, oral explanation and reflective revision are all observable. A submission that cannot be defended orally is evidence about the artifact, not about the learning.
+- **Faculty developers.** Sequence training by career stage rather than by tool. New faculty need ethical standards and safe handling; experienced faculty need course-based inquiry into AI-supported learning; senior faculty need to lead standards and interdisciplinary work. The progression is in the object of inquiry, not in the software.
+- **Administrators.** Fix the reward structure before announcing the role. If teaching counts less than research in promotion, the redefinition will not survive the first review cycle. Teaching-oriented posts and equivalent weighting are the precondition, not the follow-up.
 
 ## Limitations
 

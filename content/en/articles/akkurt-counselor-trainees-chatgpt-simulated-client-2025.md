@@ -48,10 +48,10 @@ The cultural finding is sharper. A model that returns culturally neutral respons
 
 ## What this means for practice
 
-- **Instructors:** use the simulator for first-attempt rehearsal and anxiety reduction, and schedule human role-play for resistance, silence and cultural dynamics.
-- **Instructors:** make the prompt itself assessable. Trainees who wrote detailed context got a more useful client, and prompt writing is a form of case conceptualisation.
-- **Clinical educators:** build in a debrief on what the simulator got wrong. The agreeableness and cultural flatness are teaching material, not defects to hide.
-- **Programmes:** do not read low voluntary uptake as low interest. Nine of 212 invited students submitted transcripts, which says something about workload and incentives.
+- **Instructors.** Use the simulator for first-attempt rehearsal and anxiety reduction, and schedule human role-play for resistance, silence and cultural dynamics.
+- **Instructors.** Make the prompt itself assessable. Trainees who wrote detailed context got a more useful client, and prompt writing is a form of case conceptualization.
+- **Instructors.** In supervision, build in a debrief on what the simulator got wrong. The agreeableness and cultural flatness are teaching material, not defects to hide.
+- **Program leaders.** Do not read low voluntary uptake as low interest. Nine of 212 invited students submitted transcripts, which says something about workload and incentives.
 
 ## Limitations
 

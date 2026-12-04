@@ -1,6 +1,6 @@
 ---
 title: "The relationship between school support and teachers' perceived AI teaching application competence: the mediating roles of psychological and cognitive factors and the moderating role of practical experience"
-created: "2026-11-18T09:55:00-05:00"
+created: "2026-11-18T09:22:29-05:00"
 updated: "2026-11-18T09:55:00-05:00"
 type: article
 technology: [generative-ai]
@@ -25,7 +25,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Zhou, Xie and Chen (2026) surveyed 782 primary and secondary teachers across 16 Chinese schools and modeled [[teacher-ai-competency|perceived AI teaching application competence]] with partial least squares structural equation modeling. Perceived school support had no significant direct association with competence (β = −0.013), but it worked entirely through four mediators: AI-TPACK (indirect effect 0.204), [[self-efficacy|self-efficacy]], psychological resilience and [[anxiety-and-stress|AI anxiety]]. The strongest direct predictor of competence was AI-TPACK (β = 0.372), followed by self-efficacy (0.308) and practical experience (0.258), while AI anxiety was negative (−0.111). Practical experience also moderated the model: the self-efficacy path to competence was non-significant at low experience (β = −0.013) and significant at mean and high experience, and the full model explained 72.0% of the variance in competence.
+> **Synthesis:** Zhou, Xie and Chen (2026) surveyed 782 primary and secondary teachers across 16 Chinese schools and modeled [[teacher-ai-competency|perceived AI teaching application competence]] with partial least squares structural equation modeling. Perceived school support had no significant direct association with competence, but it worked entirely through four mediators: AI-TPACK, [[self-efficacy|self-efficacy]], psychological resilience and [[anxiety-and-stress|AI anxiety]]. The strongest direct predictor of competence was AI-TPACK, followed by self-efficacy and practical experience, while AI anxiety was negative. Practical experience also moderated the model: the self-efficacy path to competence was non-significant at low experience and significant at mean and high experience, and the model explained nearly three-quarters of the variance in competence.
 
 ## Key Findings
 
@@ -52,8 +52,8 @@ The experience moderation adds a second qualifier. Self-efficacy without practic
 
 - **Administrators.** Fund the training channel, not just the tool: support reached competence through AI-TPACK and efficacy, so provisioning without professional learning leaves the main path empty.
 - **Faculty developers.** Sequence knowledge-building before confidence-building; self-efficacy did not predict competence for teachers with little practical experience.
-- **Faculty developers.** Treat AI anxiety as a real negative predictor (β = −0.111) rather than an attitude problem, and address it alongside knowledge.
-- **Policymakers.** Note that urban and rural schools showed no structural differences here, so a single support model is not obviously wrong, though the sample was not probability-based.
+- **Faculty developers.** Treat AI anxiety as a real negative predictor rather than an attitude problem, and address it alongside knowledge.
+- **Administrators.** Note that urban and rural schools showed no structural differences here, so a single support model is not obviously wrong, though the sample was not probability-based.
 
 ## Limitations
 

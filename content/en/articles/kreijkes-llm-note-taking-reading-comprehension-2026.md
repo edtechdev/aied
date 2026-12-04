@@ -62,10 +62,10 @@ The 4,929 prompts are the paper's other contribution to [[learning-design|learni
 
 ## What this means for practice
 
-- **Instructors:** sequence the tools rather than co-presenting them. Query first, close the chatbot, then write; the copying data is the reason.
-- **Instructional designers:** build the writing step into the task instead of assuming students will do it. Blocking paste or requiring notes in a separate window are cheap levers.
-- **Administrators:** do not treat enjoyment or perceived helpfulness as evidence that a tool works. Ask for a delayed, closed-book task before scaling.
-- **Researchers:** the missing arm is reading only. Without it this design cannot say the chatbot produced less learning than ordinary reading.
+- **Instructors.** Sequence the tools rather than co-presenting them. Query first, close the chatbot, then write; the copying data is the reason.
+- **Curriculum designers.** Build the writing step into the task instead of assuming students will do it. Blocking paste or requiring notes in a separate window are cheap levers.
+- **Administrators.** Do not treat enjoyment or perceived helpfulness as evidence that a tool works. Ask for a delayed, closed-book task before scaling.
+- **Researchers.** The missing arm is reading only. Without it this design cannot say the chatbot produced less learning than ordinary reading.
 
 ## Limitations
 

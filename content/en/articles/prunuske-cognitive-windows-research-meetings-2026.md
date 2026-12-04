@@ -43,11 +43,11 @@ verified: [citation, numbers, links]
 
 ## What this means for practice
 
-- **Ask for the reasoning chain before the result.** Have the trainee state which data the analysis used, which data existed but were not available to the tool, and what they would verify next. A single question about the tool's inputs exposes whether the summary was understood or accepted.
-- **Demand a second representation.** A sketch of the mechanism, a workflow diagram, or an annotation of the figure reveals conceptual coherence in a way that prose repeating the AI output cannot, and it makes gaps available for revision.
-- **Name the epistemic status of AI output, and set that norm in advance.** Calling a generated analysis a hypothesis to be tested rather than an authority to be deferred to is what gives a lower-authority team member permission to challenge it, and that person is often the one holding the missing explanation. Decide in advance how AI-assisted analyses will be reported and interrogated, so the norm exists before anyone is under time pressure.
-- **Budget agenda time for reasoning.** The failure in the case is partly structural: a deadline-compressed round of quick updates leaves no room for the questions that would have caught the gap. If reasoning is worth assessing, it needs protected minutes.
-- **Use the case and facilitator guide as a mentoring training session.** It requires no data collection and targets mentors rather than trainees, which makes it usable in departmental or center-level [[educational-development|professional development]].
+- **Researchers.** Ask for the reasoning chain before the result. Have the trainee state which data the analysis used, which data existed but were not available to the tool, and what they would verify next. A single question about the tool's inputs exposes whether the summary was understood or accepted.
+- **Researchers.** Demand a second representation. A sketch of the mechanism, a workflow diagram, or an annotation of the figure reveals conceptual coherence in a way that prose repeating the AI output cannot, and it makes gaps available for revision.
+- **Researchers.** Name the epistemic status of AI output, and set that norm in advance. Calling a generated analysis a hypothesis to be tested rather than an authority to be deferred to is what gives a lower-authority team member permission to challenge it, and that person is often the one holding the missing explanation. Decide in advance how AI-assisted analyses will be reported and interrogated, so the norm exists before anyone is under time pressure.
+- **Researchers.** Budget agenda time for reasoning. The failure in the case is partly structural: a deadline-compressed round of quick updates leaves no room for the questions that would have caught the gap. If reasoning is worth assessing, it needs protected minutes.
+- **Faculty developers.** Use the case and facilitator guide as a mentoring training session. It requires no data collection and targets mentors rather than trainees, which makes it usable in departmental or center-level [[educational-development|professional development]].
 
 ## Limitations
 

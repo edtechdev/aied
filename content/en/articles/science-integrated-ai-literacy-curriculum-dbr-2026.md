@@ -13,20 +13,20 @@ discipline: [science education, stem education]
 methods: [design-based-research, mixed-methods-research]
 ---
 
-> **Synthesis:** Moore, Rabinowitz, Ali, Weckel, Lee, Gupta, and Chaffee (2026) present a [[mixed-methods-research|mixed-methods]] analysis of the iterative design of an informal science-integrated [[machine-learning|machine learning]] curriculum for high school youth enrolled in a four-week summer program. Each step of the two-year design-based [[research-methods-aied|research]] (DBR) process was informed by input from an advisory board consisting of alumni and industry experts. Participants in both cohorts gained understanding in ML knowledge, with gains in Cohort 2 (M2-M1=0.175, p < 0.001, n = 42) exceeding those of Cohort 1 (M2-M1=0.076, p < 0.001, n = 35). Participants who identified as female and non-White tended to show greater [[learning-gains|learning gains]] than their White male counterparts.
+> **Synthesis:** Moore, Rabinowitz, Ali, Weckel, Lee, Gupta, and Chaffee (2026) present a [[mixed-methods-research|mixed-methods]] analysis of the iterative design of an informal science-integrated [[machine-learning|machine learning]] curriculum for high school youth enrolled in a four-week summer program. Each step of the two-year design-based [[research-methods-aied|research]] (DBR) process was informed by input from an advisory board consisting of alumni and industry experts. Participants in both cohorts gained understanding of ML, and the second cohort's gains were more than twice those of the first. Participants who identified as female and non-White tended to show greater [[learning-gains|learning gains]] than their White male counterparts.
 
 ## Key Findings
 
 - A two-year DBR process designed an informal science-integrated ML curriculum for high school youth, informed by a youth and AI-expert advisory board.
-- Participants in both cohorts gained ML knowledge, with Cohort 2 gains (M2-M1=0.175) exceeding Cohort 1 (M2-M1=0.076).
+- Participants in both cohorts gained ML knowledge, with second-cohort gains more than twice those of the first.
 - Participants who identified as female and non-White tended to show greater learning gains than their White male counterparts.
 - The project exemplifies a participatory [[curriculum-design|curriculum design]] process that centers youth voices in an advisory capacity.
 - Findings have implications for educational designers seeking to integrate AI/ML into existing curricula.
 
 ## What this means for practice
 
-- **Educators.** Teach machine learning through authentic science datasets and tools rather than as standalone computing content, so learners see how the technique serves a disciplinary question.
-- **Educators.** Use unplugged and online [[simulation|simulations]] alongside media such as *Coded Bias* to make ML's limitations and societal bias concrete: youth reported these activities as the clearest route to understanding what models get wrong.
+- **Instructors.** Teach machine learning through authentic science datasets and tools rather than as standalone computing content, so learners see how the technique serves a disciplinary question.
+- **Instructors.** Use unplugged and online [[simulation|simulations]] alongside media such as *Coded Bias* to make ML's limitations and societal bias concrete: youth reported these activities as the clearest route to understanding what models get wrong.
 - **Curriculum designers.** Run explicit [[design-based-research|design-based research]] cycles with an advisory board of program alumni and industry experts, and revise the curriculum from interview, item-distractor, and survey evidence at each cycle.
 - **Curriculum designers.** Analyze wrong answers item by item to find the [[misconceptions|misconception]] behind each distractor, then rebuild the activity around it — the practice that drove the second iteration here.
 - **Researchers.** Report [[equity-in-ai-education|equity]] outcomes by subgroup rather than only as aggregate pre-post gains: the Cycle 2 revisions narrowed a persistent gender gap in ML general knowledge.

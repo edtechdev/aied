@@ -1,6 +1,6 @@
 ---
 title: "Verification-confidence tension in first-year student reports of generative AI use in a permitted higher education assessment"
-created: "2026-12-01T09:30:00-05:00"
+created: "2026-12-01T09:25:09-05:00"
 updated: "2026-12-01T09:30:00-05:00"
 type: article
 published: "2026"

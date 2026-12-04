@@ -58,11 +58,11 @@ In **content and language integrated learning**, the tensions are conceptual hol
 
 ## What this means for practice
 
-- **Design assessment around process, not only product.** The authors call for [[process-oriented-assessment|process-based assessment]] standards precisely because authenticity-related tensions dominated their data; a polished final artifact is the least diagnostic evidence you can collect.
-- **Make AI use visible in group work.** The collaboration-related tensions (trust erosion cycle, collaborative hollowing) follow from concealment, so transparency requirements for group tasks address the mechanism rather than the symptom.
-- **Set teacher-AI role boundaries explicitly.** Authority-related tensions recur across methods, and the authors advise teachers to act as guides and "consolers" who steer students toward using AI as an assistive tool rather than an exclusive one.
-- **Write method-specific guidance, not one campus-wide [[educational-policy-ai|AI policy]].** The study's main recommendation to policymakers is to move beyond general AI strategies and tailor ethical policy to each pedagogical method.
-- **Do not read the framework as evidence of student behavior.** It records what teachers perceive; pair it with student self-reports, observation, or AI-use logs before acting on a specific tension.
+- **Assessment designers.** Design assessment around process, not only product. The authors call for [[process-oriented-assessment|process-based assessment]] standards precisely because authenticity-related tensions dominated their data; a polished final artifact is the least diagnostic evidence you can collect.
+- **Instructors.** Make AI use visible in group work. The collaboration-related tensions (trust erosion cycle, collaborative hollowing) follow from concealment, so transparency requirements for group tasks address the mechanism rather than the symptom.
+- **Instructors.** Set teacher-AI role boundaries explicitly. Authority-related tensions recur across methods, and the authors advise teachers to act as guides and "consolers" who steer students toward using AI as an assistive tool rather than an exclusive one.
+- **Administrators.** Write method-specific guidance, not one campus-wide [[educational-policy-ai|AI policy]]. The study's main recommendation to policymakers is to move beyond general AI strategies and tailor ethical policy to each pedagogical method.
+- **Researchers.** Do not read the framework as evidence of student behavior. It records what teachers perceive; pair it with student self-reports, observation, or AI-use logs before acting on a specific tension.
 
 ## Limitations
 

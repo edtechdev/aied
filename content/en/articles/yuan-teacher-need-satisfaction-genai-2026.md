@@ -25,17 +25,17 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Yuan, Yang, Zhao and Li test a [[self-determination-theory|self-determination]] account of why teachers adopt [[generative-ai|generative AI]], surveying 146 teachers who had just finished a GenAI learning program and modeling competence, autonomy and relatedness as antecedents of [[motivation|intrinsic motivation]], with engagement in [[educational-development|professional development]] as the bridge to intention. Only competence survives: it predicts intrinsic motivation at β = 0.308, while autonomy (β = 0.177, p = 0.544) and relatedness (β = 0.392, p = 0.256) do not, nulls the authors attribute partly to a 146-person sample and to careers long on experience. Motivation then carries the model, predicting engagement at β = 0.720 and intention at β = 0.444, with a significant indirect path through engagement (0.233 [0.025, 0.591]) and 50.9% of intention variance explained. Read against [[teacher-ai-competency|teacher AI competency]] work, the practical reading is that [[teacher-role|teacher role]] confidence, not permission or collegiality, is the lever this sample responds to, and that [[student-engagement|engagement]] in training is where motivation becomes adoption.
+> **Synthesis:** Yuan, Yang, Zhao and Li test a [[self-determination-theory|self-determination]] account of why teachers adopt [[generative-ai|generative AI]], surveying 146 teachers who had just finished a GenAI learning program and modeling competence, autonomy and relatedness as antecedents of [[motivation|intrinsic motivation]], with engagement in [[educational-development|professional development]] as the bridge to intention. Only competence survives: it predicts intrinsic motivation clearly, while autonomy and relatedness do not, nulls the authors attribute partly to a 146-person sample and to careers long on experience. Motivation then carries the model, predicting engagement strongly and intention substantially, with a real indirect path through engagement and about half the variance in intention explained. Read against [[teacher-ai-competency|teacher AI competency]] work, the practical reading is that [[teacher-role|teacher role]] confidence, not permission or collegiality, is the lever this sample responds to, and that [[student-engagement|engagement]] in training is where motivation becomes adoption.
 
 ## Key Findings
 
-1. **Competence predicted intrinsic motivation; autonomy and relatedness did not.** GAC to IMU was β = 0.308 (p < 0.05); autonomy was β = 0.177 (p = 0.544), relatedness β = 0.392 (p = 0.256).
-2. **Motivation was the strongest predictor of engagement.** IMU to PDE reached β = 0.720 (p < 0.001, CI [0.523, 0.981]), far above any need-satisfaction path in the model.
-3. **Engagement partially mediated motivation's effect on intention.** The indirect path was β = 0.233 (p < 0.05, CI [0.025, 0.591]) against a direct β = 0.444 and a total effect of 0.677.
-4. **The model explained half the variance in intention.** R2 was 68.5% for intrinsic motivation, 51.9% for professional development engagement and 50.9% for intention to use GenAI.
-5. **Fit was acceptable; discriminant validity qualified.** χ2(126) = 236.808, CFI = 0.943, TLI = 0.930, RMSEA = 0.078, SRMR = 0.059, but autonomy and relatedness reached an HTMT of 0.905.
-6. **Four of 22 items failed and were dropped.** Loadings of 0.020, 0.174, 0.238 and 0.225 fell below the 0.40 threshold, leaving 18 items across six constructs.
-7. **The sample was experienced and male.** Of 146 teachers, 69.9% were men, 63.7% had over 10 years of experience and 52.1% taught primary grades.
+1. **Competence predicted intrinsic motivation; autonomy and relatedness did not.** Perceived competence with GenAI was the only need that moved intrinsic motivation; both autonomy and relatedness fell well short of significance.
+2. **Motivation was the strongest predictor of engagement.** Intrinsic motivation predicted engagement in professional development far more strongly than any need-satisfaction path in the model.
+3. **Engagement partially mediated motivation's effect on intention.** The indirect path through engagement was significant, and a substantial direct path remained, so engagement carries part of the effect rather than all of it.
+4. **The model explained half the variance in intention.** It also accounted for a large share of intrinsic motivation and of engagement in training.
+5. **Fit was acceptable; discriminant validity qualified.** The model met conventional fit criteria, but autonomy and relatedness were nearly indistinguishable as measured.
+6. **Four of 22 items failed and were dropped.** Four indicators loaded below the conventional threshold and were removed, leaving 18 items across six constructs.
+7. **The sample was experienced and male.** Most of the 146 teachers were men, about two-thirds had over 10 years of experience and about half taught primary grades.
 
 ## Summary
 
@@ -55,10 +55,10 @@ The mediation result is the paper's more practical contribution. Intrinsic motiv
 
 ## What this means for practice
 
-- **Instructors.** Treat your own engagement in training as the operative variable: intention ran through engagement (β = 0.233 indirect), so a passively attended program is unlikely to change [[teacher-role|practice]].
+- **Instructors.** Treat your own engagement in training as the operative variable: intention ran through engagement in this model, so a passively attended program is unlikely to change [[teacher-role|practice]].
 - **Faculty developers.** Build competence first: only perceived competence moved intrinsic motivation, so hands-on mastery of specific GenAI tasks for lesson planning beats [[philosophy-of-ai-in-education|philosophical]] framing or autonomy rhetoric.
-- **Administrators.** Do not assume collegial support substitutes for capability: relatedness did not predict motivation here, and 90.4% of these teachers were in public schools where autonomy is already high.
-- **Researchers.** Replicate the need paths with samples that can distinguish autonomy from relatedness (HTMT = 0.905), and add a pre-post or longitudinal design before treating engagement as causal.
+- **Administrators.** Do not assume collegial support substitutes for capability: relatedness did not predict motivation here, and nine in ten of these teachers were in public schools where autonomy is already high.
+- **Researchers.** Replicate the need paths with samples that can distinguish autonomy from relatedness, which this one could not, and add a pre-post or longitudinal design before treating engagement as causal.
 
 ## Limitations
 

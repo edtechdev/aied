@@ -15,14 +15,14 @@ sources: ['raw/papers/2604.16738.md']
 confidence: high
 ---
 
-> **Synthesis:** Teacher-authored prompt layers function as orchestration levers that translate [[pedagogy|pedagogical]] intent into structured [[student-ai-interaction|student-ai interaction]] at classroom scale. In a Spring 2025 multi-subject pilot across 39 classrooms, teachers predominantly authored highly specific tasks targeting higher-order thinking (92% at [[critical-thinking|Depth of Knowledge]] 2–3), and deployed student-AI conversations were largely aligned with instructional intent — 71% fully on-track and fewer than 1% substantially off-track. Yet a persistent design-enactment gap emerged for cognitive demand: 38% of conversations under-reached the teacher-targeted DOK level, approaching 50% when targeting DOK 3. Prompt features measurably narrowed this gap — explicit finish lines reduced the DOK gap by 0.22 levels (p < .001), and "no direct answers" [[governance|guardrails]] cut AI final-answer rates by 8.5 percentage points. The findings position teacher-authored configuration as a promising but incomplete bridge between [[generative-ai|generative AI]] capabilities and [[k-12]] classroom constraints.
+> **Synthesis:** Teacher-authored prompt layers function as orchestration levers that translate [[pedagogy|pedagogical]] intent into structured [[student-ai-interaction|student-ai interaction]] at classroom scale. In a Spring 2025 multi-subject pilot across 39 classrooms, teachers predominantly authored highly specific tasks targeting higher-order thinking (92% at [[critical-thinking|Depth of Knowledge]] 2–3), and deployed student-AI conversations were largely aligned with instructional intent — 71% fully on-track and fewer than 1% substantially off-track. Yet a persistent design-enactment gap emerged for cognitive demand: 38% of conversations under-reached the teacher-targeted DOK level, approaching 50% when targeting DOK 3. Prompt features measurably narrowed this gap — explicit finish lines closed part of the distance between intended and enacted demand, and "no direct answers" [[governance|guardrails]] cut AI final-answer rates by about eight percentage points. The findings position teacher-authored configuration as a promising but incomplete bridge between [[generative-ai|generative AI]] capabilities and [[k-12]] classroom constraints.
 
 ## Key Findings
 
 1. Teachers used authoring control to build structured, higher-order tasks: 80.9% of the 94 authored prompts were highly specific, and 92% targeted DOK levels 2–3 rather than basic recall.
 2. Enactment stayed largely aligned with intent: 71% of the 1,479 student-AI conversations were fully on-track and fewer than 1% substantially off-track.
 3. Cognitive demand persistently under-reached intent: 38% of conversations fell below the teacher-targeted DOK level, approaching 50% for DOK 3 targets.
-4. Explicit finish lines in prompts reduced the DOK gap by 0.22 levels (p < .001).
+4. Explicit finish lines in prompts measurably narrowed the gap between the demand a teacher targeted and the demand the conversation reached.
 5. "No direct answers" [[governance|guardrails]] reduced AI final-answer rates by 8.5 percentage points.
 6. Teachers under-used scaffolds and epistemic framing: 41.5% of prompts included no [[scaffolding|scaffolding]] instruction, 57.4% none for epistemic framing, and only 29.8% included [[guardrails|guardrails]].
 
@@ -64,7 +64,7 @@ The work extends [[human-ai-collaboration|human AI collaboration]] and [[human-i
 
 ## What this means for practice
 
-- **Instructors.** Add two prompt-level levers to every AI activity: an explicit finish line, which reduced the DOK gap by 0.22 levels (p < .001), and a "no direct answers" guardrail, which reduced AI final-answer rates by 8.5 percentage points. Treat these as [[formative-assessment|formative assessment]] and [[feedback|feedback]] design decisions rather than technical extras.
+- **Instructors.** Add two prompt-level levers to every AI activity: an explicit finish line, which measurably narrows the gap between intended and enacted cognitive demand, and a "no direct answers" guardrail, which cut AI final-answer rates by about eight percentage points. Treat these as [[formative-assessment|formative assessment]] and [[feedback|feedback]] design decisions rather than technical extras.
 - **Instructors.** Expect enacted rigor to fall short of the prompt's target and plan a mid-activity check for it: 38% of conversations under-reached the teacher-targeted DOK level, approaching 50% when the target was DOK 3.
 - **Instructors.** Write the prompt layer as a teaching artifact that names the AI's role, the expected epistemic work (justify, cite evidence, revise), pacing constraints, and completion criteria — only 29.8% of the 94 authored prompts included [[guardrails|guardrails]], 41.5% included no [[scaffolding|scaffolding]] instruction, and 57.4% none for epistemic framing.
 - **Instructors.** Keep orchestration load tractable with lightweight monitoring signals, one-click conversation summaries, and a closure route that returns student-AI transcripts to peer or whole-class discussion.

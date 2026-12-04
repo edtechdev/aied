@@ -62,11 +62,11 @@ The weaker half of the story is how much remains unexplained. Trust has the lowe
 
 ## What this means for practice
 
-- **Instructors:** Judge an avatar by what learners can see and check, not by its feature list. Before adopting one, ask the vendor for a plain statement of scope, data handling and response logic, and test whether students can tell what the avatar does and does not know.
-- **Designers:** Design for transparency before adding features. State the avatar's functional scope, what it does with learner data and how it reaches its responses, and keep those explanations consistent across interactions — this is the path with the largest estimated association with trust in the study.
-- **Designers:** Make outcomes visible, not just mechanisms explainable. Observability is learners seeing progress and results from their own use, so surface what changed after an interaction rather than only describing how the system works.
-- **Administrators:** Do not assume uniform uptake. Younger respondents and those in education or technology roles reported higher intention; plan onboarding for older and non-technical learners rather than treating adoption as one audience.
-- **Researchers:** Measure trust alongside intention when piloting an avatar, and report disconfirming paths. Trust was the least-explained construct here, and a pilot that only tracks satisfaction will miss it.
+- **Instructors.** Judge an avatar by what learners can see and check, not by its feature list. Before adopting one, ask the vendor for a plain statement of scope, data handling and response logic, and test whether students can tell what the avatar does and does not know.
+- **Program designers.** Design for transparency before adding features. State the avatar's functional scope, what it does with learner data and how it reaches its responses, and keep those explanations consistent across interactions — this is the path with the largest estimated association with trust in the study.
+- **Program designers.** Make outcomes visible, not just mechanisms explainable. Observability is learners seeing progress and results from their own use, so surface what changed after an interaction rather than only describing how the system works.
+- **Administrators.** Do not assume uniform uptake. Younger respondents and those in education or technology roles reported higher intention; plan onboarding for older and non-technical learners rather than treating adoption as one audience.
+- **Researchers.** Measure trust alongside intention when piloting an avatar, and report disconfirming paths. Trust was the least-explained construct here, and a pilot that only tracks satisfaction will miss it.
 
 ## Limitations
 

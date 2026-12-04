@@ -23,9 +23,9 @@ level: [primary education]
 
 ## What this means for practice
 
-- **For primary educators:** Digital literacy and its development matter more than raw AI access or usage; [[teacher-role|teaching]] AI-era digital skills is an equity-relevant intervention.
-- **For policymakers:** Equity policy should target digital-skills formation and personality-supportive learning environments, not merely device or AI-tool access.
-- **For [[research-methods-aied|researchers]]:** The study models AI-usage and digital-literacy as distinct pathways, urging future work to separate "access/usage" from "skills" when measuring AI-related inequality.
+- **Instructors.** Digital literacy and its development matter more than raw AI access or usage; [[teacher-role|teaching]] AI-era digital skills is an equity-relevant intervention.
+- **Administrators.** Equity policy should target digital-skills formation and personality-supportive learning environments, not merely device or AI-tool access.
+- **Researchers.** The study models AI-usage and digital-literacy as distinct pathways, urging future [[research-methods-aied|research]] to separate "access/usage" from "skills" when measuring AI-related inequality.
 
 ## Limitations
 

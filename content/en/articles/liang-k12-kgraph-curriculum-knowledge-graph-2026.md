@@ -29,7 +29,7 @@ ai_assist:
 1. **Benchmarks test answers, not curriculum structure.** The paper separates factual recall from curriculum cognition: prerequisite order, concept taxonomy, experiment–concept links and where an idea sits in the textbook.
 2. **One graph backs both resources.** K12-KGraph covers four subjects of People's Education Press textbooks and defines nine node types and fourteen relation types across textual and [[multimodal|multimodal]] components.
 3. **Ten models stalled on K12-Bench.** Gemini-3-Flash reached 57.1% exact match and Gemma-4-31B-IT 46.4% on 23,640 multi-select questions; Prereq and Neighbor stayed below 35% even for the best model.
-4. **Smaller models were barely above guessing.** Meta-LLaMA-3-8B-Instruct scored 7.2% exact match overall against a random baseline of 6.7%, while Ground and Evidence reached the highest F1, above 75% and 72%.
+4. **Smaller models were barely above guessing.** Meta-LLaMA-3-8B-Instruct scored 7.2% exact match overall against a random baseline of 6.7%, while the Ground and Evidence tasks drew the highest scores, above 75% and 72%.
 5. **Curriculum-grounded data was sample-efficient.** At a matched 2,300-sample budget, K12-Train-Text beat eight equally sized instruction corpora, adding 24.1 GaokaoBench points over the strongest baseline on Qwen3-4B-Base and 32.4 on Llama3.1-8B-Base.
 6. **Gains transferred beyond the trained subjects.** K12-Train covers only mathematics, physics, chemistry and biology, yet it also produced the top Chinese (120.18) and humanities mathematics (132.00) scores on GaokaoBench.
 7. **Textual and visual supervision were complementary.** K12-Train-Full, combining 2,267 text-only and 5,068 multimodal samples, led Gaokao-MM (39.9), MDK12-Bench (52.94) and K12Vista (79.95) among all training configurations.
@@ -46,7 +46,7 @@ K12-Train renders node properties and edge semantics into question–answer pair
 ## What this means for practice
 - **Instructors.** Do not read a high exam-style score as evidence that a tool knows your course sequence: the best model missed the complete answer set on most prerequisite and neighbor questions, so test a tutoring assistant on the concepts that precede a lesson.
 - **Curriculum designers.** Treat the prerequisite map as a checkable artifact: the four benchmark families are a usable audit template for a scope and sequence.
-- **[[educational-technology-developers|Educational technology developers]].** Extract curriculum structure before scaling a fine-tuning set: curriculum-aligned question–answer pairs beat an equal-sized slice of a large general corpus in text-only and multimodal evaluations.
+- **Educational technology developers.** Extract curriculum structure before scaling a fine-tuning set: curriculum-aligned question–answer pairs beat an equal-sized slice of a large general corpus in text-only and multimodal evaluations, which is why [[educational-technology-developers|teams that fine-tune]] should extract the structure first.
 - **Researchers.** Use the released graph, benchmark and corpus as fixed baselines for [[ai-ed-evaluation|evaluating AI in education]], and inspect the matching graph edge when an item fails.
 
 ## Limitations

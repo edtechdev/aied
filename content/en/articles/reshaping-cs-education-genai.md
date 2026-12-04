@@ -47,7 +47,7 @@ Assessment reform is where the report is most concrete — and most aware of its
 
 - **Instructors.** Treat specification and verification as teachable content rather than advanced electives: pair AI code generation with static analysis, property-based testing, or type-driven specification so students practice the senior-engineer workflow.
 - **Learners.** Expect [[process-oriented-assessment|assessment of process]] as well as product, and recognize that abstraction and decomposition are exactly the skills AI assistance can quietly substitute for.
-- Sequence AI-native skills as Breadcrumbs across all four years rather than isolating them in one course, and state which level of the verification spectrum each course teaches and assesses.
+- **Curriculum designers.** Sequence AI-native skills as Breadcrumbs across all four years rather than isolating them in one course, and state which level of the verification spectrum each course teaches and assesses.
 
 ## Limitations
 

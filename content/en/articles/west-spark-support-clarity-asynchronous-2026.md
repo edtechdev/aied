@@ -25,14 +25,14 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** West, Clark and Hanshaw (2026) compared students who used Spark, a custom Socratic [[generative-ai|generative AI]] assistant built for Azusa Pacific University Global's asynchronous online courses, with students who did not, using 4,587 end-of-course surveys across multiple terms. Spark users reported slightly higher Student Experience (4.54 vs 4.49, p = .011, Cliff's δ = 0.041) and Sense of Clarity (4.56 vs 4.49, p < .001, δ = 0.079), and the associations survived controls for course and instructor. Sentiment analysis of open comments found no significant group differences. The authors are careful about the inference: the pattern is consistent with Spark serving some functions of a Vygotskian [[sociocultural-learning|More Knowledgeable Other]], but the design cannot show that [[intelligent-tutoring|Spark]] caused the difference or that learning improved.
+> **Synthesis:** West, Clark and Hanshaw (2026) compared students who used Spark, a custom Socratic [[generative-ai|generative AI]] assistant built for Azusa Pacific University Global's asynchronous online courses, with students who did not, drawing on 4,587 end-of-course surveys across multiple terms. Spark users rated Student Experience and Sense of Clarity slightly higher, by less than a tenth of a point on a five-point scale, and the small advantage survived controls for course and instructor. Sentiment analysis of the open comments found no difference between the groups. The authors are careful about the inference: the pattern is consistent with Spark serving some functions of a Vygotskian [[sociocultural-learning|More Knowledgeable Other]], but the design cannot show that [[intelligent-tutoring|Spark]] caused the difference or that learning improved.
 
 ## Key Findings
 
-1. **Both outcomes differed by a small amount.** On a survey scale where both groups averaged above four on a five-point scale, Spark users were 0.05 points higher on Student Experience and 0.07 higher on Sense of Clarity.
-2. **Controls did not remove the association.** Multiple regression adjusting for course and instructor variation kept Spark use significant for both constructs (b = 0.054 for Student Experience; 0.071 for Sense of Clarity).
-3. **Sentiment did not differ.** Open-ended comments from Spark users and non-users had statistically indistinguishable affective tone (M = 0.21 vs 0.24, p = .221, δ = -0.039), and a second comment set showed a non-significant difference in the other direction.
-4. **Effects are small by the authors' own measure.** Cliff's delta of 0.041 and 0.079 fall well below conventional thresholds for a meaningful effect, which the paper reports plainly.
+1. **Both outcomes differed by a small amount.** On a survey scale where both groups averaged above four out of five, Spark users scored less than a tenth of a point higher on Student Experience and on Sense of Clarity.
+2. **Controls did not remove the association.** Multiple regression adjusting for course and instructor variation kept Spark use associated with both constructs, at the same small advantage.
+3. **Sentiment did not differ.** Open-ended comments from Spark users and non-users had statistically indistinguishable affective tone, and a second comment set showed a non-significant difference in the other direction.
+4. **The differences are small by the authors' own measure.** The effect sizes fall well below conventional thresholds for a meaningful effect, which the paper reports plainly.
 5. **The construct is perception, not learning.** The survey measures encouragement, engagement, support, clarity, structure and feedback, not achievement, persistence or transfer.
 
 ## What Spark is and how it was studied
@@ -53,11 +53,11 @@ Selection is the unresolved problem. Students choose whether to use Spark, and s
 
 ## What this means for practice
 
-- **Treat course-specific assistants as a support layer, not a learning intervention.** The evidence here is about perceived clarity and support, which are worth having but are not achievement.
-- **Expect small effects from optional tools.** A 0.05-point difference on a five-point scale will not close a completion gap; it may improve the margin.
-- **Build the Socratic behavior deliberately.** Spark's design difference — asking rather than answering — is the plausible mechanism, and it is worth preserving when adapting the approach.
-- **Measure use, not just satisfaction.** Self-reported use and end-of-course surveys cannot separate the tool's effect from the user's disposition.
-- **Run a design that can attribute change.** A within-course comparison with pre/post measures, or random assignment to Spark access, would answer the question this study cannot.
+- **Instructors.** Treat course-specific assistants as a support layer, not a learning intervention. The evidence here is about perceived clarity and support, which are worth having but are not achievement.
+- **Administrators.** Expect small effects from optional tools. A difference of a few hundredths of a point on a five-point scale will not close a completion gap; it may improve the margin.
+- **Program designers.** Build the Socratic behavior deliberately. Spark's design difference — asking rather than answering — is the plausible mechanism, and it is worth preserving when adapting the approach.
+- **Researchers.** Measure use, not just satisfaction. Self-reported use and end-of-course surveys cannot separate the tool's effect from the user's disposition.
+- **Researchers.** Run a design that can attribute change. A within-course comparison with pre/post measures, or random assignment to Spark access, would answer the question this study cannot.
 
 ## Limitations
 

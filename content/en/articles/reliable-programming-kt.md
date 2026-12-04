@@ -14,13 +14,13 @@ page_kind: [evaluation]
 methods: [benchmark]
 ---
 
-> **Synthesis:** > This ITS 2026 study re-evaluates attention-augmented Programming [[knowledge-tracing|Knowledge Tracing]] (PKT) models on the CodeWorkout dataset and argues that many reported performance gains are artifacts of flawed experimental protocols rather than genuine architectural superiority. The authors identify three systemic biases in prior work — a causally invalid Softmax dimension in attention-based code representation, temporal causality violations from ignoring ServerTimestamp during sequence construction, and hyperparameter leakage across cross-validation folds — and show that once these are rectified, the performance gap between attention-enhanced models and the standard DKT baseline narrows dramatically, with architectural complexity failing to translate consistently into better prediction.
+> **Synthesis:** This ITS 2026 study re-evaluates attention-augmented Programming [[knowledge-tracing|Knowledge Tracing]] (PKT) models on the CodeWorkout dataset and argues that many reported performance gains are artifacts of flawed experimental protocols rather than genuine architectural superiority. The authors identify three systemic biases in prior work — a causally invalid Softmax dimension in attention-based code representation, temporal causality violations from ignoring ServerTimestamp during sequence construction, and hyperparameter leakage across cross-validation folds — and show that once these are rectified, the performance gap between attention-enhanced models and the standard DKT baseline narrows dramatically, with architectural complexity failing to translate consistently into better prediction.
 
 ## Key Findings
 
 1. Attention-augmented PKT models (Code-DKT, ECKT) report gains over DKT largely because of causal flaws in their evaluation: the Softmax in attention-based code representation normalizes across the time dimension (dim=1) rather than the path dimension (dim=2), introducing look-ahead leakage.
 2. Failing to sort student attempts by ServerTimestamp violates temporal causality — a "submit-and-fix" cycle can place a later failure before an earlier success in the input sequence, systematically overestimating performance.
-3. Under a controlled protocol with task-specific hyperparameter optimization, the performance gap between attention-enhanced models and standard DKT is significantly reduced; DKT on assignment 439 improves from 0.6821 to 0.7480 AUC purely from proper tuning.
+3. Under a controlled protocol with task-specific hyperparameter optimization, the performance gap between attention-enhanced models and standard DKT shrinks sharply; plain DKT on assignment 439 improves from 0.68 to 0.75 AUC purely from proper tuning.
 4. Extending the maximum sequence length from 50 to 100 does not produce consistent gains, suggesting longer interaction histories add noise rather than useful context.
 
 ## Analysis
@@ -49,11 +49,11 @@ Task-specific hyperparameter optimization is a prerequisite for fair comparison.
 
 ## What this means for practice
 
-- **Software developers.** Normalize the attention weights in code representation across the path dimension (dim=2) rather than the temporal dimension (dim=1) before reusing Code-DKT: normalizing over time lets a code feature's importance at time step *t* depend on future states, which inflates reported AUC.
-- Sort every attempt sequence by ServerTimestamp as an explicit preprocessing step — in a submit-and-fix debugging cycle the raw file order can place a later failure before an earlier success and leak future information into the input.
-- Tune hyperparameters per assignment instead of once globally: optimal early-stopped epochs ranged from 42.4 to 75.2 across assignments, and DKT's AUC on assignment 439 rose from 0.6821 to 0.7480 purely from task-specific tuning.
-- Keep the truncation at Lmax = 50 rather than extending it to 100: the longer setting produced mostly degradation or negligible change, suggesting extended histories add irrelevant or weakly informative interactions.
-- Benchmark against a properly tuned baseline before claiming architectural superiority, and prefer structured context integration (ECKT) over simple feature concatenation (Code-DKT), which underperformed the tuned DKT baseline on several assignments under causally valid settings.
+- **Researchers.** Normalize the attention weights in code representation across the path dimension (dim=2) rather than the temporal dimension (dim=1) before reusing Code-DKT: normalizing over time lets a code feature's importance at time step *t* depend on future states, which inflates reported AUC.
+- **Researchers.** Sort every attempt sequence by ServerTimestamp as an explicit preprocessing step — in a submit-and-fix debugging cycle the raw file order can place a later failure before an earlier success and leak future information into the input.
+- **Researchers.** Tune hyperparameters per assignment instead of once globally: optimal early-stopped epochs varied widely across assignments, and DKT's accuracy on assignment 439 rose from 0.68 to 0.75 purely from task-specific tuning.
+- **Researchers.** Keep the truncation at 50 interactions rather than extending it to 100: the longer setting produced mostly degradation or negligible change, suggesting extended histories add irrelevant or weakly informative interactions.
+- **Researchers.** Benchmark against a properly tuned baseline before claiming architectural superiority, and prefer structured context integration (ECKT) over simple feature concatenation (Code-DKT), which underperformed the tuned DKT baseline on several assignments under causally valid settings.
 
 ## Limitations
 

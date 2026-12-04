@@ -58,11 +58,11 @@ The cultural theme is the least tractable. Participants described colleagues who
 
 ## What this means for practice
 
-- Teach frameworks for appraising AI output rather than product-specific skills, and schedule a review of any tool-specific content at least annually.
-- Build a core module on AI literacy, critical appraisal, bias, and human-AI metacognition, then attach specialty and local-tool elements to it.
-- Fund [[educational-development|faculty development]] and co-teaching explicitly; treat resident fluency as a teaching resource rather than a gap.
-- Ask for [[educational-policy-ai|institutional policy]] on data handling and patient privacy before designing clinical AI exercises, and record what a site's approvals permit.
-- Involve ethicists and medico-legal experts in curriculum design, not only in incident review.
+- **Instructors.** Teach frameworks for appraising AI output rather than product-specific skills, and schedule a review of any tool-specific content at least annually.
+- **Curriculum designers.** Build a core module on AI literacy, critical appraisal, bias, and human-AI metacognition, then attach specialty and local-tool elements to it.
+- **Program leaders.** Fund [[educational-development|faculty development]] and co-teaching explicitly; treat resident fluency as a teaching resource rather than a gap.
+- **Administrators.** Ask for [[educational-policy-ai|institutional policy]] on data handling and patient privacy before designing clinical AI exercises, and record what a site's approvals permit.
+- **Curriculum designers.** Involve ethicists and medico-legal experts in curriculum design, not only in incident review.
 
 ## Limitations
 

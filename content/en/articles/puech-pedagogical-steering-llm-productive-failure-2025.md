@@ -36,7 +36,7 @@ This paper is the key technical anchor connecting LLM-based [[intelligent-tutori
 
 ## What this means for practice
 
-- **[[educational-technology-developers|EdTech designers]].** Control the tutoring strategy explicitly instead of relying on the base model's assistant behavior: the unsteered baseline never elicited multiple solution attempts, while the StratL tutor produced an average of 2.6 student solution attempts (RSMs) per session (p = .05).
+- **EdTech designers.** For [[educational-technology-developers|edtech design]], control the tutoring strategy explicitly instead of relying on the base model's assistant behavior: the unsteered baseline never elicited multiple solution attempts, while the StratL tutor produced an average of 2.6 student solution attempts (RSMs) per session (p = .05).
 - **EdTech designers.** Build the plan with learning scientists as a transition graph of per-turn tutoring intents, so the pedagogical strategy — not the model's default helpfulness — determines each response.
 - **EdTech designers.** Plan for the perceived-helpfulness penalty and explain it in the interface. StratL had no significant effect on coherence or empathy but was rated less helpful than the baseline, because the PF tutor gives help only when strictly necessary and students spend longer stuck.
 - **Instructors.** Frame stuck time as intended [[desirable-difficulties|productive struggle]] in student-facing language; the StratL condition reached higher PF fidelity (significant for problem Consistency, p = .046) precisely by withholding the solutions students would immediately have preferred.

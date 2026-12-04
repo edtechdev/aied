@@ -1,6 +1,6 @@
 ---
 title: "Redesigning Teaching, Learning, and Assessment in the Age of Generative AI: A Constructive Alignment Perspective for Higher Education"
-created: "2026-11-17T06:45:00-05:00"
+created: "2026-11-17T06:03:44-05:00"
 updated: "2026-11-17T06:45:00-05:00"
 type: article
 authors: ["Klapproth, F."]
@@ -42,10 +42,10 @@ The strongest part of the argument is the claim that the two pathways are not a 
 
 ## What this means for practice
 
-- **Instructors:** rewrite outcomes to specify the conditions of performance — with AI, without AI, or with disclosed use — so the evidence matches the claim.
-- **Assessment designers:** judge formats by validity under AI conditions. If the evidence can be produced without the learning, the format is the problem.
-- **Curriculum designers:** separate AI-as-object tasks (critique the output) from AI-as-tool tasks (use it to draft), and make the distinction visible in the assignment.
-- **Instructors:** design for elaboration. The scaffold pathway is produced by tasks that require explanation, comparison and defense, not by adding AI to an existing task.
+- **Instructors.** Rewrite outcomes to specify the conditions of performance — with AI, without AI, or with disclosed use — so the evidence matches the claim.
+- **Assessment designers.** Judge formats by validity under AI conditions. If the evidence can be produced without the learning, the format is the problem.
+- **Curriculum designers.** Separate AI-as-object tasks (critique the output) from AI-as-tool tasks (use it to draft), and make the distinction visible in the assignment.
+- **Instructors.** Design for elaboration. The scaffold pathway is produced by tasks that require explanation, comparison and defense, not by adding AI to an existing task.
 
 ## Limitations
 

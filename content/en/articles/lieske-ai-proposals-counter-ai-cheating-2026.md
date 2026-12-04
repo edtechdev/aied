@@ -56,11 +56,11 @@ The authors also argue that effectiveness here is binary rather than relative: i
 
 ## What this means for practice
 
-- **Instructors**: Read the top approaches as task-design moves rather than surveillance purchases. Personalization and authentic-interactive design lead precisely because a task tied to local data, class discussion or a student's own experience is one a context-free model cannot produce.
-- **Instructors**: Do not treat detection as a foundation. If the models that generate the text rank detection last as a countermeasure, adding another detector to a course is the least promising of the options on the list.
-- **Administrators**: The paper's recommendation is program management, not tool procurement: integration, scope, time, risk and quality elements, with any extra funding for constructive assessment disbursed equitably across disciplines rather than concentrated where a pilot happens to sit.
-- **Assessment designers**: Oral follow-up held a high place in the models' rankings and is the cheapest of the top approaches to trial. It is also the one that fits existing formats without new software.
-- **Researchers**: The gap the paper names is evaluation. Fifteen approaches are catalogued here and none has been tested against a comparison condition, so the useful next study is a trial of two or three of the top approaches rather than a longer list.
+- **Instructors.** Read the top approaches as task-design moves rather than surveillance purchases. Personalization and authentic-interactive design lead precisely because a task tied to local data, class discussion or a student's own experience is one a context-free model cannot produce.
+- **Instructors.** Do not treat detection as a foundation. If the models that generate the text rank detection last as a countermeasure, adding another detector to a course is the least promising of the options on the list.
+- **Administrators.** The paper's recommendation is program management, not tool procurement: integration, scope, time, risk and quality elements, with any extra funding for constructive assessment disbursed equitably across disciplines rather than concentrated where a pilot happens to sit.
+- **Assessment designers.** Oral follow-up held a high place in the models' rankings and is the cheapest of the top approaches to trial. It is also the one that fits existing formats without new software.
+- **Researchers.** The gap the paper names is evaluation. Fifteen approaches are catalogued here and none has been tested against a comparison condition, so the useful next study is a trial of two or three of the top approaches rather than a longer list.
 
 ## Limitations
 

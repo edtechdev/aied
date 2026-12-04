@@ -27,7 +27,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Zhang, Aubrey, Wu and Chiu synthesize 67 effect sizes from 48 controlled studies (N = 5196) published between 2023 and 2026 to ask not *whether* [[generative-ai|GenAI]] helps [[language-learning|second language learning]] but *when*. The unadjusted pooled effect is large (g = 0.76, 95% CI [0.50, 1.02]); after removing three extreme outliers it falls to g = 0.57 and stays significant. The variation is systematic. Effects are largest where GenAI provides [[feedback|feedback]] and assessment (g = 1.15), moderate where it acts as an interaction partner (g = 0.81), and small where it is an instructional integrator (g = 0.28) — and configurations that keep the learner in charge outperform autonomous AI-led ones. Their conclusion is that GenAI's effectiveness is a property of instructional design, not of the technology.
+> **Synthesis:** Zhang, Aubrey, Wu and Chiu synthesize 67 effect sizes from 48 controlled studies (N = 5196) published between 2023 and 2026 to ask not *whether* [[generative-ai|GenAI]] helps [[language-learning|second language learning]] but *when*. The unadjusted pooled effect is large; after removing three extreme outliers it falls to a moderate level and stays significant. The variation is systematic. Effects are largest where GenAI provides [[feedback|feedback]] and assessment, moderate where it acts as an interaction partner, and small where it is an instructional integrator — and configurations that keep the learner in charge outperform autonomous AI-led ones. Their conclusion is that GenAI's effectiveness is a property of instructional design, not of the technology.
 
 ## What the synthesis did that earlier ones did not
 
@@ -61,21 +61,21 @@ Study design also moderated the estimate: randomized trials showed larger effect
 
 ## Key Findings
 
-1. GenAI produced a large unadjusted effect on L2 outcomes (g = 0.76, 95% CI [0.50, 1.02]) across 48 studies with N = 5196, which fell to a moderate g = 0.57 after three extreme outliers were removed.
-2. Effects are skill-specific: speaking benefits most on the full sample (g = 1.48) but drops to g = 0.65 after outlier adjustment, while vocabulary (g = 0.66) and writing (g = 0.61) hold and reading is non-significant (g = 0.076).
-3. GenAI works best as a feedback and assessment provider (g = 1.15), less well as an interaction partner (g = 0.81), and least as an instructional integrator (g = 0.28).
-4. Learner-directed configurations outperform AI-led ones: assistive mode g = 0.92 against autonomous mode g = 0.34, with co-creation at g = 0.82.
-5. Randomized trials reported larger effects (g = 1.02) than quasi-experiments (g = 0.48), so design type moderates the pooled estimate in an unexpected direction.
-6. Teacher role did not moderate effects in the primary analysis; after outlier removal, teachers as observers were associated with larger effects (g = 0.99), which the authors present as a hypothesis rather than a finding.
+1. GenAI produced a large effect on second language outcomes across 48 studies and 5,196 learners, which settled at a moderate level once three extreme outliers were removed.
+2. Effects are skill-specific: speaking benefits most before outlier adjustment and still holds after it, while vocabulary and writing gains hold and reading does not improve measurably.
+3. GenAI works best as a feedback and assessment provider, less well as an interaction partner, and least as an instructional integrator.
+4. Learner-directed configurations outperform AI-led ones: an assistive mode beats an autonomous one, with co-creation in between.
+5. Randomized trials reported larger effects than quasi-experiments, so design type moderates the pooled estimate in an unexpected direction.
+6. Teacher role did not moderate effects in the primary analysis; after outlier removal, teachers as observers were associated with larger effects, which the authors present as a hypothesis rather than a finding.
 7. The reading null is explained as indirect support — vocabulary or metacognitive scaffolding — rather than direct comprehension gain, and is named as the question process data should answer.
 
 ## What this means for practice
 
-- **Use GenAI for formative feedback, not content delivery.** The feedback-and-assessment configuration is the strongest in the corpus; a draft–AI diagnostic–revision–teacher review pipeline is the worked example the authors give for writing.
-- **Keep the learner as decision-maker.** Ask students to draft first, request targeted feedback rather than generated content, revise, and explain which suggestions they accepted or rejected and why.
-- **Deploy speaking practice as low-stakes conversation.** The speaking effect is real but fragile after outlier adjustment, and its rationale rests on interaction and reduced anxiety rather than on measurable long-term proficiency.
-- **Do not expect reading comprehension gains.** Treat reading support as indirect and design for vocabulary or metacognitive scaffolds rather than assuming comprehension will follow.
-- **Treat teacher observation as a design option to test locally.** The observer advantage appeared only after sensitivity analysis, so it is not yet a rule.
+- **Instructors.** Use GenAI for formative feedback, not content delivery. The feedback-and-assessment configuration is the strongest in the corpus; a draft–AI diagnostic–revision–teacher review pipeline is the worked example the authors give for writing.
+- **Instructors.** Keep the learner as decision-maker: ask students to draft first, request targeted feedback rather than generated content, revise, and explain which suggestions they accepted or rejected and why.
+- **Instructors.** Deploy speaking practice as low-stakes conversation. The speaking effect is real but fragile after outlier adjustment, and its rationale rests on interaction and reduced anxiety rather than on measurable long-term proficiency.
+- **Curriculum designers.** Do not expect reading comprehension gains. Treat reading support as indirect and design for vocabulary or metacognitive scaffolds rather than assuming comprehension will follow.
+- **Program designers.** Treat teacher observation as a design option to test locally. The observer advantage appeared only after sensitivity analysis, so it is not yet a rule.
 
 ## Limitations
 

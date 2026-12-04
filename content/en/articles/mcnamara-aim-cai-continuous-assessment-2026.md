@@ -35,10 +35,10 @@ The conceptual-shift table is the article's core deliverable for practitioners: 
 
 ## What this means for practice
 
-- **For institutions:** the architecture gives a vocabulary for auditing existing evidence flows — which of the six functions your current LMS/AI-tutor/assessment stack actually implements, and where the gaps (typically serialization and translation) sit.
-- **For governance design:** the tension table is a ready-made review checklist — each tension has a concrete failure mode and a menu of governance responses, usable as a procurement or policy review framework.
-- **For assessment reform:** the shift table reframes "continuous assessment" from a technology project (more data capture) into an interpretation-and-governance project (evidence integration with preserved context and contestability).
-- **For credentialing:** the transparent-longitudinal-evidence shift is the concrete alternative to both transcript inflation and skills-badge fragmentation.
+- **Administrators.** The architecture gives a vocabulary for auditing existing evidence flows — which of the six functions your current LMS/AI-tutor/assessment stack actually implements, and where the gaps (typically serialization and translation) sit.
+- **Program leaders.** The tension table is a ready-made review checklist — each tension has a concrete failure mode and a menu of governance responses, usable as a procurement or policy review framework.
+- **Assessment designers.** The shift table reframes "continuous assessment" from a technology project (more data capture) into an interpretation-and-governance project (evidence integration with preserved context and contestability).
+- **Administrators.** The transparent-longitudinal-evidence shift is the concrete alternative to both transcript inflation and skills-badge fragmentation.
 
 ## Limitations
 

@@ -23,16 +23,16 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This quasi-experiment with 64 Chinese undergraduates, all pre-service [[chemistry-education|chemistry]], physics, or mathematics teachers, compared conventional teacher [[feedback|feedback]] (n = 32) against ChatGPT-assisted teacher feedback (n = 32) across two argumentative writing tasks in an 18-week course. Both groups began with comparable [[critical-thinking|critical thinking skills]], and only the experimental group improved significantly after the intervention (p < 0.001), with post-test Cohen's d rising from 0.25 to 3.74. The proposed mechanism is revision behavior: the experimental group revised 91.00% (435/478) of feedback-related units against 85.21% (242/284) in the control group, and [[network-analysis|epistemic network analysis]] linked their revisions to analysis, evaluation, and creation more often than to recognition and understanding. All eight interviewees found the feedback comprehensive and reasonable, while six also flagged imprecision and unprofessionalism, which frames ChatGPT as a capable but fallible [[generative-ai|generative]] partner whose output a [[teacher-role|teacher]] still has to curate. Critical thinking was measured with the 34-item California Critical Thinking Skills questionnaire, and revision behavior was coded with Murphy's five-phase framework.
+> **Synthesis:** This quasi-experiment with 64 Chinese undergraduates, all pre-service [[chemistry-education|chemistry]], physics, or mathematics teachers, compared conventional teacher [[feedback|feedback]] (n = 32) against ChatGPT-assisted teacher feedback (n = 32) across two argumentative writing tasks in an 18-week course. Both groups began with comparable [[critical-thinking|critical thinking skills]], and only the experimental group improved by post-test, by a wide margin. The proposed mechanism is revision behavior: the experimental group revised 91.00% of feedback-related units against 85.21% in the control group, and [[network-analysis|epistemic network analysis]] linked their revisions to analysis, evaluation, and creation more often than to recognition and understanding. All eight interviewees found the feedback comprehensive and reasonable, while six also flagged imprecision and unprofessionalism, which frames ChatGPT as a capable but fallible [[generative-ai|generative]] partner whose output a [[teacher-role|teacher]] still has to curate. Critical thinking was measured with the 34-item California Critical Thinking Skills questionnaire, and revision behavior was coded with Murphy's five-phase framework.
 
 ## Key Findings
 
-- **The groups were equivalent before the intervention.** The pretest showed no statistically significant difference in critical thinking skills between the control and experimental groups (p > 0.05).
-- **Only ChatGPT-assisted feedback produced a significant gain.** The experimental group improved significantly from pretest to posttest (p < 0.001), which the authors attribute to the hybrid design.
+- **The groups were equivalent before the intervention.** The pretest showed no reliable difference in critical thinking skills between the control and experimental groups.
+- **Only ChatGPT-assisted feedback produced a significant gain.** The experimental group improved reliably from pretest to posttest, which the authors attribute to the hybrid design.
 - **The assisted group revised more of what it received.** Revision rates were 91.00% (435 of 478 units) for the experimental group and 85.21% (242 of 284 units) for the control.
-- **The conditions delivered different feedback mixes.** The experimental group received more demonstration (33.1% vs. 10.9%) and question-closely (21.5% vs. 6.0%) feedback; the control group more instruction (41.9% vs. 15.3%) and evaluation (39.4% vs. 27.8%).
-- **Assisted feedback pushed revisions toward higher-order cognitive phases.** Epistemic network analysis showed stronger co-occurrence of demonstration with analysis (Difference[D-A] = 0.29) and question-closely with analysis (Difference[Q-A] = 0.27) in the experimental group.
-- **Teacher-only feedback kept revisions at recognition and understanding.** The control group showed stronger co-occurrence of instruction with recognize (Difference[I-R] = −0.26) and understand (Difference[I-U] = −0.17), plus evaluation with recognize (Difference[Ev-R] = −0.18).
+- **The conditions delivered different feedback mixes.** The experimental group received much more demonstration and question-closely feedback; the control group much more instruction and evaluation.
+- **Assisted feedback pushed revisions toward higher-order cognitive phases.** Epistemic network analysis showed demonstration co-occurring with analysis, and question-closely with analysis, more strongly in the experimental group than in the control.
+- **Teacher-only feedback kept revisions at recognition and understanding.** The control group showed instruction co-occurring with recognize and with understand, and evaluation co-occurring with recognize, more strongly than the experimental group.
 - **Students saw the feedback as comprehensive but imperfect.** All eight interviewees called ChatGPT's output comprehensive and reasonable, while six cited imprecision and six unprofessionalism, such as superficial content or knowledge errors.
 
 ## How the intervention was built
@@ -49,10 +49,10 @@ The significant posttest gain (Cohen's d of 3.74 against 0.25 at pretest) is the
 
 ## What this means for practice
 
-- Treat generative AI output as raw material for a teacher to filter, expand, revise, or discard: 14% of ChatGPT feedback was discarded and 9% needed correction.
-- Design feedback for higher-order revision, since demonstration and question-closely prompts accompanied analysis, evaluation, and creation codes, while instruction and evaluation prompts mostly produced recognition and understanding.
-- Train teachers in information literacy and encourage deliberate skepticism toward AI output, because the teacher here had to verify, narrow, and rewrite what the model produced.
-- Prefer [[human-in-the-loop-ai|hybrid human-AI feedback]] over replacing instructors, and plan for more than two writing tasks: a single semester may be short for durable change.
+- **Instructors.** Treat generative AI output as raw material for a teacher to filter, expand, revise, or discard: 14% of ChatGPT feedback was discarded and 9% needed correction.
+- **Assessment designers.** Design feedback for higher-order revision, since demonstration and question-closely prompts accompanied analysis, evaluation, and creation codes, while instruction and evaluation prompts mostly produced recognition and understanding.
+- **Faculty developers.** Train teachers in information literacy and encourage deliberate skepticism toward AI output, because the teacher here had to verify, narrow, and rewrite what the model produced.
+- **Program designers.** Prefer [[human-in-the-loop-ai|hybrid human-AI feedback]] over replacing instructors, and plan for more than two writing tasks: a single semester may be short for durable change.
 
 ## Limitations
 

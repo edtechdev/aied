@@ -1,6 +1,6 @@
 ---
 title: "Evaluating the validity and reliability of AI-generated rubrics for EAP assessments: A case study in a transnational university"
-created: "2026-11-30T14:20:00-05:00"
+created: "2026-11-30T08:39:17-05:00"
 updated: "2026-11-30T14:20:00-05:00"
 type: article
 authors: ["Wang, A.", "Wang, J."]

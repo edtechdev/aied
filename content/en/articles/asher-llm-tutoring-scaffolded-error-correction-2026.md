@@ -1,6 +1,6 @@
 ---
 title: "Turning Errors into Successes: Designing LLM Tutoring Around Scaffolded Error Correction"
-created: "2026-11-17T09:40:00-05:00"
+created: "2026-11-17T09:29:14-05:00"
 updated: "2026-11-17T09:40:00-05:00"
 type: article
 authors: ["Asher, M. W.", "Cao, M.", "Carvalho, P. F."]
@@ -25,17 +25,17 @@ ai_assist:
     role: drafting
 ---
 
-> **Synthesis:** [[generative-ai|Generative AI]] [[intelligent-tutoring|tutors]] usually sit beside the problem and wait to be asked, which gives students a way to skip the practice that makes tutoring work. Asher, Cao and Carvalho tested a different placement: after every error, an [[llm|LLM]] tutor stepped in and used [[socratic-method|Socratic questioning]] to walk the learner back to a correct equation. In a preregistered online experiment, 400 adults practiced setting up constraint equations and received one of four responses to each attempt: the correct answer, a generic explanation, a personalized explanation, or Socratic tutoring. The tutor resolved 64% of the errors it saw, and Socratic participants scored 0.24 SD higher on practice-aligned posttest items than the explanation-only conditions, nine percentage points at p = .048, while reporting more interest, less frustration and lower perceived cost despite spending nearly twice as long. Personalized explanations added nothing over generic ones, and neither reliably beat simply showing the correct answer.
+> **Synthesis:** [[generative-ai|Generative AI]] [[intelligent-tutoring|tutors]] usually sit beside the problem and wait to be asked, which gives students a way to skip the practice that makes tutoring work. Asher, Cao and Carvalho tested a different placement: after every error, an [[llm|LLM]] tutor stepped in and used [[socratic-method|Socratic questioning]] to walk the learner back to a correct equation. In a preregistered online experiment, 400 adults practiced setting up constraint equations and received one of four responses to each attempt: the correct answer, a generic explanation, a personalized explanation, or Socratic tutoring. The tutor resolved 64% of the errors it saw, and Socratic participants scored nine percentage points higher on practice-aligned posttest items than the explanation-only conditions, a reliable gain, while reporting more interest, less frustration and lower perceived cost despite spending nearly twice as long. Personalized explanations added nothing over generic ones, and neither reliably beat simply showing the correct answer.
 
 ## Key Findings
 
-- **Socratic tutoring beat explaining the answer.** On questions aligned with the practiced skill it gained nine percentage points, 0.24 SD, contradicting the preregistered prediction of no benefit.
+- **Socratic tutoring beat explaining the answer.** On questions aligned with the practiced skill it gained nine percentage points, a moderate advantage, contradicting the preregistered prediction of no benefit.
 - **The tutor resolved most of the errors it engaged.** Participants reached a correct equation in 131 of 206 errors (64%), and 89% of the 91 who made an error resolved at least one with help.
 - **Personalized explanations added nothing.** Tailoring the explanation to the student's own wrong answer did not improve any of the three performance outcomes over a generic explanation.
 - **Explaining did not beat showing the answer.** Plain correct-answer feedback performed about as well as either explanation condition on the practice-aligned items.
 - **The gain did not transfer.** The pretest-aligned question rose from 15% to 64% equally in every condition, and no condition effect appeared on the challenge question.
-- **Motivation improved despite the time cost.** Socratic tutoring took 13.3 minutes against 6.8 to 7.3 elsewhere, yet cut perceived cost and frustration by about 0.38 SD each.
-- **Resolved errors tracked better outcomes.** Inside the Socratic condition, each error coached to a correct answer was associated with 0.41 SD higher practice-aligned performance.
+- **Motivation improved despite the time cost.** Socratic tutoring took 13.3 minutes against 6.8 to 7.3 elsewhere, yet lowered perceived cost and frustration by a similar moderate margin.
+- **Resolved errors tracked better outcomes.** Inside the Socratic condition, each error coached to a correct answer was associated with noticeably stronger practice-aligned performance.
 
 ## Four ways to answer a wrong attempt
 
@@ -55,10 +55,10 @@ The personalized condition appended a two- to three-sentence account of the part
 
 ## What this means for practice
 
-- **Instructors:** put the tutor after the attempt, not beside the page. A chatbot reachable before a first attempt invites answer-seeking, and the design that worked here returned students to the same problem until they solved it.
-- **Educational technology developers:** build retry-until-correct and a reply cap into the loop before investing in personalization. The personalization pass bought no measurable learning in this experiment.
-- **Instructors:** expect [[transfer-of-learning|near transfer]] only. The tutor improved the skills it practiced and did nothing for a combined problem that required assembling them.
-- **Administrators:** budget for the dialogue, not the message. Twelve cents per learner per session is trivial against a human tutor and material at institutional scale, especially where sessions repeat.
+- **Instructors.** Put the tutor after the attempt, not beside the page. A chatbot reachable before a first attempt invites answer-seeking, and the design that worked here returned students to the same problem until they solved it.
+- **Program designers.** Build retry-until-correct and a reply cap into the loop before investing in personalization. The personalization pass bought no measurable learning in this experiment.
+- **Instructors.** Expect [[transfer-of-learning|near transfer]] only. The tutor improved the skills it practiced and did nothing for a combined problem that required assembling them.
+- **Administrators.** Budget for the dialogue, not the message. Twelve cents per learner per session is trivial against a human tutor and material at institutional scale, especially where sessions repeat.
 
 ## Limitations
 

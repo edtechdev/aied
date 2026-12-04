@@ -14,7 +14,7 @@ confidence: high
 methods: [ai-ed-evaluation, meta-analysis-systematic-review]
 ---
 
-> **Synthesis:** **In brief:** Liu, Lin, Ng, Yang, and Dai conduct a three-level [[meta-analysis-systematic-review|meta-analysis]] of 59 empirical studies (172 effect sizes, 7,211 participants) on [[ai-literacy|AI literacy]] interventions. They find a large, statistically significant overall effect (g = 0.837, p < .001) with substantial heterogeneity; moderator analyses show interventions in East Asia and Europe outperformed those in North America, and knowledge-focused interventions outperformed those targeting skills, attitudes, or [[ethics|ethics]]. They conclude AI literacy education should move beyond knowledge toward skills, practices, [[ethics|ethics]], and attitudes, supported by integrated and reflective [[pedagogy|pedagogies]] and [[generative-ai|GenAI]]-supported tools.
+> **Synthesis:** **In brief:** Liu, Lin, Ng, Yang, and Dai conduct a three-level [[meta-analysis-systematic-review|meta-analysis]] of 59 empirical studies (172 effect sizes, 7,211 participants) on [[ai-literacy|AI literacy]] interventions. They find a large, statistically significant overall effect with substantial heterogeneity between studies; moderator analyses show interventions in East Asia and Europe outperformed those in North America, and knowledge-focused interventions outperformed those targeting skills, attitudes, or [[ethics|ethics]]. They conclude AI literacy education should move beyond knowledge toward skills, practices, [[ethics|ethics]], and attitudes, supported by integrated and reflective [[pedagogy|pedagogies]] and [[generative-ai|GenAI]]-supported tools.
 
 This meta-analysis answers the question of how — and under what conditions — AI literacy interventions support student development. Synthesizing 172 effect sizes from 59 studies and 7,211 participants, it estimates a large overall effect (g = 0.837) but with a wide 95% prediction interval [−0.292,1.966], indicating effectiveness varies considerably across settings. Moderator analyses identify geographical region and learning-outcome focus as significant: interventions in East Asia and Europe yielded stronger effects than North America, and knowledge-focused interventions outperformed those targeting skills, attitudes, or ethics.
 
@@ -29,18 +29,18 @@ The paper's central argument is that AI literacy education should move beyond kn
 ## Key Findings
 
 - **59 studies, 172 effect sizes, 7,211 participants** synthesized via a three-level meta-analysis.
-- **Large overall effect:** g = 0.837, p < .001, with a wide prediction interval [−0.292,1.966] indicating considerable variation.
-- **Geography matters:** East Asia (g ≈ .78) and Europe (≈ .96) outperformed North America (≈ .66), likely reflecting an access-and-engagement-over-mastery focus there.
-- **Knowledge-focused interventions outperformed** others: knowledge gains (g ≈ .97) exceeded skills (≈ .67), attitudes (≈ .68), and ethics (≈ .64), all significant — durable dispositions lag understanding.
+- **Large overall effect:** positive and statistically significant, with a prediction interval wide enough to show that the effect varies considerably between settings.
+- **Geography matters:** East Asia and Europe outperformed North America, likely reflecting an access-and-engagement-over-mastery focus there.
+- **Knowledge-focused interventions outperformed** others: gains in knowledge exceeded gains in skills, attitudes and ethics, all significant — durable dispositions lag understanding.
 - (Nonsignificant) descriptives: mixed and reflective pedagogies, generative-AI tools, and performance tasks each showed numerically larger effects, tentative signals worth testing.
 - **Conclusion:** AI literacy education should move beyond knowledge toward skills, practices, ethics, and attitudes, via integrated and reflective pedagogies.
 
 ## What this means for practice
 
-- **Instructors.** Pair every concept lesson with sustained practice: AI knowledge gains (g = 0.965) far outpaced skills (g = 0.672), attitudes (g = 0.676), and ethics (g = 0.635), so build in [[problem-solving|problem-solving]], critical output evaluation, and ethics discussion rather than single-shot content delivery.
-- **Instructors.** Assess with performance tasks where feasible — they captured the descriptively larger effect (g = 0.901) than [[self-report-measures|self-reported]] data (g = 0.774), which are more prone to overstating learning.
-- **Faculty developers.** Fit programs to local conditions instead of importing a standard model: Europe (g = 0.960) and East Asia (g = 0.782) outperformed North America (g = 0.658), indicating that [[culturally-relevant-pedagogy|culturally relevant]] design — [[curriculum-design|curriculum]], access, and policy context — shapes what works.
-- **Researchers.** Pilot before scaling: with a 95% prediction interval from −0.292 to 1.966, no [[ai-literacy|AI literacy]] intervention is guaranteed to transfer to a given classroom.
+- **Instructors.** Pair every concept lesson with sustained practice: AI knowledge gains far outpaced skills, attitudes and ethics, so build in [[problem-solving|problem-solving]], critical output evaluation, and ethics discussion rather than single-shot content delivery.
+- **Instructors.** Assess with performance tasks where feasible — they captured a descriptively larger effect than [[self-report-measures|self-reported]] data, which are more prone to overstating learning.
+- **Faculty developers.** Fit programs to local conditions instead of importing a standard model: Europe and East Asia outperformed North America, indicating that [[culturally-relevant-pedagogy|culturally relevant]] design — [[curriculum-design|curriculum]], access, and policy context — shapes what works.
+- **Researchers.** Pilot before scaling: effects vary widely enough across studies that no [[ai-literacy|AI literacy]] intervention is guaranteed to transfer to a given classroom.
 
 ## Limitations
 

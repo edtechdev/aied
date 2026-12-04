@@ -28,14 +28,14 @@ connected_concepts: [information-and-media-literacy, libraries, librarians, gene
 
 1. Preferred place to begin an academic search: Google 45.5%, library homepage 27.9%, AI chatbot or LLM 26.6%.
 2. Reported uses in the past month average 18.71 for Google, 14.73 for library resources and 12.95 for generative AI.
-3. Generative AI use distribution: never 15.3%, less than monthly 43.0%, monthly 24.3%, weekly 7.7%, daily 9.8%. Library databases: never 1.7%, daily 3.8%.
-4. Age predicts the starting point (χ² = 38.87, p < 0.01): among 18–25-year-olds, Google 52%, AI tools 32% and the library homepage 16%; among students 31 and older, the library homepage is 54%, Google 23% and AI 23%.
-5. International students substitute AI for library resources: mean monthly AI uses 16.76 versus 7.86 for domestic students (F = 28.09, p < 0.01), while library use is 12.51 versus 17.78 (F = 13.48, p < 0.01). Google use is nearly identical (18.99 versus 19.08).
-6. About 28.1% have never used generative AI alone for academic tasks, and 24.4% have never used library databases or search engines first and then AI; 58% of domestic students have never used AI alone against 8% of international students (F = 95.33, p < 0.01).
+3. Generative AI use was occasional rather than frequent: never 15.3%, less than monthly 43.0%, monthly 24.3%, weekly 7.7% and daily 9.8%. Only 1.7% had never used library databases, and 3.8% used them daily.
+4. Age predicts the starting point: among 18–25-year-olds, Google 52%, AI tools 32% and the library homepage 16%; among students 31 and older, the library homepage 54%, Google 23% and AI 23%.
+5. International students substitute AI for library resources: they reported about 17 AI uses a month against 8 for domestic students, while library use ran the other way, about 13 against 18. Google use was nearly identical.
+6. About 28.1% have never used generative AI alone for academic tasks, and 24.4% have never used library databases or search engines first and then AI; 58% of domestic students have never used AI alone against 8% of international students.
 7. Confidence that an answer is complete: 58.7% are somewhat or very confident in generative AI, against 48.9% who are very confident in library databases; yet 19.6% have no confidence at all in AI's completeness while only 15.3% never use it.
 8. AI loses to search engines on perceived relevance, likelihood of use and satisfaction for job-related, coursework, exam, weather, news and storytelling information; the two tie only on instructions for performing a task.
-9. Frequency of AI use tracks satisfaction with AI (r = 0.31 to 0.57 across information types, all p < 0.01) but not satisfaction with search engines, whose means are near-identical between frequent and infrequent AI users.
-10. Gender shows a bimodal pattern (χ² = 98.03, p < 0.01): 13.2% of men never use AI against 2.2% of women, while 11.4% of men use it daily against 3.3% of women.
+9. Frequency of AI use tracks satisfaction with AI across information types, but not satisfaction with search engines, whose averages are near-identical between frequent and infrequent AI users.
+10. Gender shows a bimodal pattern: 13.2% of men never use AI against 2.2% of women, while 11.4% of men use it daily against 3.3% of women.
 
 ## What the substitution pattern means
 
@@ -51,10 +51,10 @@ Within that limit the instrument is unusually transparent. It adapts items from 
 
 ## What this means for practice
 
-- **Segment instruction by what students already do.** Age and international status predict the starting point more strongly than anything else measured; a single session for all students addresses a population that does not exist.
-- **Treat international students as a design target, not a diversity footnote.** The substitution is largest there and the support need — language, source evaluation, local academic norms — is specific.
-- **Ask about completeness, not just accuracy.** A fifth of users have no confidence in AI's completeness yet keep using it; instruction that teaches verification addresses a doubt students already hold.
-- **Instrument the door, not only the desk.** If a quarter of academic searches start outside the library, usage counts from the library's own systems will understate the change.
+- **Librarians.** Segment instruction by what students already do. Age and international status predict the starting point more strongly than anything else measured; a single session for all students addresses a population that does not exist.
+- **Librarians.** Treat international students as a design target, not a diversity footnote. The substitution is largest there and the support need — language, source evaluation, local academic norms — is specific.
+- **Librarians.** Ask about completeness, not just accuracy. A fifth of users have no confidence in AI's completeness yet keep using it; instruction that teaches verification addresses a doubt students already hold.
+- **Administrators.** Instrument the door, not only the desk. If a quarter of academic searches start outside the library, usage counts from the library's own systems will understate the change.
 
 ## Limitations
 

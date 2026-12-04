@@ -61,11 +61,11 @@ Two studies reach further. Jang et al. (2021) reported reduced impulsivity, impr
 
 ## What this means for practice
 
-- **Treat chatbot effects as task-level support, not developmental change.** The review's own duration findings show gains that track the chatbot interaction; plan for fading support and transfer activities rather than assuming durable executive-function growth.
-- **Start with structured, goal-directed bots where the evidence is strongest.** The ADHD cluster — ForME, NUROW and Tobaki — targets behavioral regulation, attention and planning with predefined dialogs, the most consistent body of evidence here.
-- **Do not assume open-ended LLM chat builds working memory.** The largest LLM study is a cross-sectional survey, and the only experimental LLM working-memory study had 3 participants and mixed results plus an over-reliance risk.
-- **Measure executive function directly and follow up past one month.** The corpus relies on BRIEF-2, BRIEF, CANTAB, N-Back, CAARS and self-report stress scales; programs should pair a direct EF measure with a delayed follow-up instead of stopping at post-test.
-- **Build privacy, transparency and bias review into procurement.** The authors flag privacy violation, algorithmic bias, hallucinations and reduced human interaction as design risks, and no safeguard is empirically evaluated.
+- **Instructors.** Treat chatbot effects as task-level support, not developmental change. The review's own duration findings show gains that track the chatbot interaction; plan for fading support and transfer activities rather than assuming durable executive-function growth.
+- **Instructors.** Start with structured, goal-directed bots where the evidence is strongest. The ADHD cluster — ForME, NUROW and Tobaki — targets behavioral regulation, attention and planning with predefined dialogs, the most consistent body of evidence here.
+- **Instructors.** Do not assume open-ended LLM chat builds working memory. The largest LLM study is a cross-sectional survey, and the only experimental LLM working-memory study had 3 participants and mixed results plus an over-reliance risk.
+- **Researchers.** Measure executive function directly and follow up past one month. The corpus relies on BRIEF-2, BRIEF, CANTAB, N-Back, CAARS and self-report stress scales; programs should pair a direct EF measure with a delayed follow-up instead of stopping at post-test.
+- **Administrators.** Build privacy, transparency and bias review into procurement. The authors flag privacy violation, algorithmic bias, hallucinations and reduced human interaction as design risks, and no safeguard is empirically evaluated.
 
 ## Limitations
 

@@ -17,11 +17,11 @@ level: [higher ed]
 
 ## Key Findings
 
-- **AIF sustains participation.** Relative to lecturer-feedback baseline, students receiving GPT-4 feedback maintained the highest [[student-engagement|participation]] over the eight tasks (still ~50% by Task 8, vs ~30% for LF and PF); the LF-vs-AIF difference was significant at the 10% level (Fisher's exact, p = 0.054), whereas PF did not significantly outperform LF.
+- **AIF sustains participation.** Relative to lecturer-feedback baseline, students receiving GPT-4 feedback maintained the highest [[student-engagement|participation]] over the eight tasks (still ~50% by Task 8, vs ~30% for LF and PF); the LF-versus-AIF difference was significant but only marginally, whereas PF did not significantly outperform LF.
 
 - **AIF induces greater effort on the intensive margin.** Random-effects models on task-by-task changes show returning AIF students wrote ~29 characters more per answer than their LF counterparts (significant), while the PF effect was smaller and insignificant — evidence of stronger [[motivation|activation]] rather than mere group-level feedback.
 
-- **AIF produces the strongest content [[learning-gains|learning gains]].** AIF students showed a significant improvement in content scores (~0.11, p < 0.10; rising to 0.16 when restricted to those who actually received prior feedback), while no significant differences emerged for answer style across conditions — the activation-boosting intervention also produced higher-quality output.
+- **AIF produces the strongest content [[learning-gains|learning gains]].** AIF students improved their content scores significantly, and the gain was larger among those who had actually received prior feedback, while no significant differences emerged for answer style across conditions — the activation-boosting intervention also produced higher-quality output.
 
 - **Feedback reliability drives the AI advantage.** Nearly all AIF respondents (369/398) received both textual and numeric feedback, whereas under two-thirds of PF students received no textual [[peer-assessment|peer feedback]] at all; many peers delivered non-targeted praise rather than task-focused, improvement-oriented guidance. When high-quality textual peer feedback was received, PF performance matched AIF, indicating the AI's edge stems from consistent, reliable provision rather than inherent superiority.
 

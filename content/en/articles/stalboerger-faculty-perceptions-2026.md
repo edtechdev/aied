@@ -61,11 +61,11 @@ That gap matters. An institution measuring success by time saved will record ado
 
 ## What this means for practice
 
-- **Sequence professional development around the observed order.** Efficiency is the benefit faculty report first; the ethical and curricular questions arrive after use, not before it. Opening with philosophy loses the room; stopping at time savings leaves the harder questions unaddressed. Pair the efficiency workshop with the integrity conversation rather than running separate tracks.
-- **Write the policy faculty are asking for.** In 2024 participants described a vacuum — one said "I made up my own" rules — and by 2025 they wanted guidance on ethical AI use in research and syllabus language they could share with students. Leaving this to individual instructors produces the variation the same faculty then complain about.
-- **Treat rising skepticism as an outcome of learning.** The counter-cases became more critical as they understood the tools better. Give that stance a legitimate place, because a program built only around adoption reads thoughtful hesitation as failure.
-- **Do not read comfort as competence.** Faculty became more at ease while still describing limited knowledge and persistent concern about [[hallucination-risk|fabrication]] and [[privacy|data privacy]]. Comfort is a precondition for use, not evidence that use is good.
-- **Make the terms of use explicit in the course.** Conditional confidence depends on the instructor deciding when AI enters an activity. A syllabus statement that says when and why sets student expectations and preserves the control that made faculty willing to engage.
+- **Faculty developers.** Sequence professional development around the observed order: efficiency is the benefit faculty report first, and the ethical and curricular questions arrive after use, not before it. Opening with philosophy loses the room; stopping at time savings leaves the harder questions unaddressed. Pair the efficiency workshop with the integrity conversation rather than running separate tracks.
+- **Administrators.** Write the policy faculty are asking for. In 2024 participants described a vacuum — one said "I made up my own" rules — and by 2025 they wanted guidance on ethical AI use in research and syllabus language they could share with students. Leaving this to individual instructors produces the variation the same faculty then complain about.
+- **Faculty developers.** Treat rising skepticism as an outcome of learning: the counter-cases became more critical as they understood the tools better. Give that stance a legitimate place, because a program built only around adoption reads thoughtful hesitation as failure.
+- **Program leaders.** Do not read comfort as competence. Faculty became more at ease while still describing limited knowledge and persistent concern about [[hallucination-risk|fabrication]] and [[privacy|data privacy]]. Comfort is a precondition for use, not evidence that use is good.
+- **Instructors.** Make the terms of use explicit in the course. Conditional confidence depends on the instructor deciding when AI enters an activity. A syllabus statement that says when and why sets student expectations and preserves the control that made faculty willing to engage.
 
 ## Limitations
 

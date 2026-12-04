@@ -1,6 +1,6 @@
 ---
 title: "Toward a framework of “Synthetic Credentialism”: AI-Generated competence signals and the crisis of academic certification"
-created: "2026-11-18T05:30:00-05:00"
+created: "2026-11-18T05:23:03-05:00"
 updated: "2026-11-18T05:30:00-05:00"
 type: article
 page_kind: [framework]
@@ -54,10 +54,10 @@ The weakness is that nothing here is measured. The vulnerability matrix and dime
 
 ## What this means for practice
 
-- **Institutions:** treat AI policy as a question about verification, not a permission list. The test is whether a response re-establishes attribution; a rule that only lists allowed tools leaves the paradox intact.
-- **Assessment designers:** audit the program's assessment mix for exposure rather than prestige. Where written coursework carries the credential, add process evidence, oral defense of AI-assisted work, in-situ performance or documented provenance; count a portfolio as verification-preserving only when it carries version history and oral examination.
-- **Quality assurance and regulators:** institution-level reform is insufficient on the authors' account. Assurance would need to ask how attribution is demonstrated rather than whether an AI policy exists, and to watch who bears detection-based sanctions.
-- **Researchers:** the paper offers a testable agenda: vignette and audit studies of employer discounting for Signal Decoupling, comparative work on verification resilience across disciplines for Verification Collapse, and case studies of disclosure and provenance regimes for Normative Ambiguity.
+- **Administrators.** Treat AI policy as a question about verification, not a permission list. The test is whether a response re-establishes attribution; a rule that only lists allowed tools leaves the paradox intact.
+- **Assessment designers.** Audit the program's assessment mix for exposure rather than prestige. Where written coursework carries the credential, add process evidence, oral defense of AI-assisted work, in-situ performance or documented provenance; count a portfolio as verification-preserving only when it carries version history and oral examination.
+- **Program leaders.** Institution-level reform is insufficient on the authors' account. Assurance would need to ask how attribution is demonstrated rather than whether an AI policy exists, and to watch who bears detection-based sanctions.
+- **Researchers.** The paper offers a testable agenda: vignette and audit studies of employer discounting for Signal Decoupling, comparative work on verification resilience across disciplines for Verification Collapse, and case studies of disclosure and provenance regimes for Normative Ambiguity.
 
 ## Limitations
 

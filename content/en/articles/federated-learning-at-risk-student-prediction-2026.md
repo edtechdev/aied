@@ -26,10 +26,10 @@ source_depth: full text
 
 ## Key Findings
 
-1. Federated logistic regression retained 99.3-99.9% of centralized performance across all four scenarios, with a maximum gap of 0.64 percentage points in AUC-PR — a negligible privacy-utility trade-off.
-2. FedProx showed no statistically significant advantage over FedAvg for logistic regression in any scenario (AUC-PR differences of -0.03 to +0.19 percentage points, overlapping confidence intervals, Wilcoxon p > 0.05).
-3. FedProx did help a neural-network model under data-quality heterogeneity, gaining up to 6.40 percentage points in AUC-PR and reducing training variance fortyfold, which the authors read as a stability mechanism for non-linear architectures rather than a universal gain.
-4. Cross-semester evaluation found no statistically significant temporal drift (Wilcoxon p = 0.32).
+1. Federated logistic regression retained nearly all of the centralized model's predictive performance across all four scenarios, with a maximum gap well under one percentage point — a negligible privacy-utility trade-off.
+2. FedProx showed no significant advantage over FedAvg for logistic regression in any scenario; the differences were small and the confidence intervals overlapped.
+3. FedProx did help a neural-network model under data-quality heterogeneity, improving ranking performance by several points and cutting training variance fortyfold, which the authors read as a stability mechanism for non-linear architectures rather than a universal gain.
+4. Cross-semester evaluation found no significant temporal drift.
 5. SHAP attribution identified Active Days, Assessments Submitted and Mean Assessment Score as the dominant predictors across programs, with discipline-level differences in feature salience.
 6. Forum Interactions ranked last in every discipline, diverging from Tinto's social-integration prediction and attributed to clinical placements and in-person [[collaborative-learning|peer learning]] rather than asynchronous forums.
 
@@ -57,7 +57,7 @@ The discordant result is forum interaction. It ranked last in every discipline, 
 
 - **Learning analytics designers.** Federated logistic regression is a defensible default when privacy rules block data sharing: the measured utility cost was 0.64 percentage points of AUC-PR at most, so the barrier to cross-institutional modeling is organizational rather than statistical.
 - **Administrators and program leads.** Do not import a predictor set from a distance-education dataset without checking the discipline. Forum activity, a standard early-warning feature, was the weakest signal in every simulated health program here.
-- **[[educational-technology-developers|Educational technology developers]].** Choose the aggregation method to fit the model. FedProx bought nothing for logistic regression but stabilized a neural network under noisy data, so proximal regularization is worth its complexity only for non-linear models.
+- **Program designers.** Choose the aggregation method to fit the model, and brief the [[educational-technology-developers|educational technology developers]] who implement it: FedProx bought nothing for logistic regression but stabilized a neural network under noisy data, so proximal regularization is worth its complexity only for non-linear models.
 - **Researchers.** Treat the forum result as a hypothesis about placement-based programs rather than a settled finding, since it rests on a simulation using an analogue dataset rather than real health-professional-education records.
 
 ## Limitations

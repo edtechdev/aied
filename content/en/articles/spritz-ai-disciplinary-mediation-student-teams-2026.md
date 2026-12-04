@@ -25,10 +25,10 @@ methods: [qualitative-research]
 ## What this means for practice
 
 - **Learners.** Use an AI mediator as a neutral organizer that surfaces and compares positions, and stay alert that this neutrality erodes as soon as the AI begins to advise or challenge the team.
-- Let members review, edit, or redact how their private perspectives are synthesized back into the shared discussion, since the private channel was valued precisely because it lowered the facework cost of disagreement.
-- Require the AI to label when it is summarizing, translating, advising, or challenging, so the team can apply the right level of trust and scrutiny to each contribution.
+- **Designers.** Let members review, edit, or redact how their private perspectives are synthesized back into the shared discussion, since the private channel was valued precisely because it lowered the facework cost of disagreement.
+- **Designers.** Require the AI to label when it is summarizing, translating, advising, or challenging, so the team can apply the right level of trust and scrutiny to each contribution.
 - **Designers.** Make AI intervention negotiable rather than automatic — detecting a boundary is not the same as intervening appropriately — for example by offering a low-friction prompt before pausing team discussion.
-- Preserve human ownership of team decisions: an AI mediator should support negotiation rather than present its synthesis as a final judgment.
+- **Instructors.** Preserve human ownership of team decisions: an AI mediator should support negotiation rather than present its synthesis as a final judgment.
 
 ## Limitations
 

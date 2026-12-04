@@ -45,11 +45,11 @@ reviewed_by: [editor]
 
 ## What this means for practice
 
-- **Administrators: fund the secretariat, not the summit.** A network that spends its budget on an annual event and none on coordination has bought visibility. The authors' five priorities imply a standing function — someone whose job is the rhythm, the archive, and the follow-up — and that function is what makes the event worth holding.
-- **Faculty developers: write the agenda at session granularity.** Replace "responsible AI" on the program with the specific questions a teacher faces next week: what to permit in this assignment, what to disclose, what to do about a detection claim, which disciplinary judgment the tool cannot make. Abstract ambition is not a curriculum.
-- **Coordinating hubs: give every partner a deliverable, not an invitation.** Ask each institution for a case, a policy comparison, or a session it leads, and put the contribution in the program. Distributed participation is produced by the design of the work, not by a statement of intent.
-- **Whoever owns the archive should date-stamp it.** Shared resources need an owner, a review date and a visible revision history, or they become a record of what the network believed in its first year. Build the revision cycle into the calendar, not into good intentions.
-- **Evaluate the network by reuse, not by attendance.** Count repeat participants, local adaptations, and resources that were revised by someone other than their author. Those numbers describe whether the collaboration has become infrastructure.
+- **Administrators.** Fund the secretariat, not the summit. A network that spends its budget on an annual event and none on coordination has bought visibility. The authors' five priorities imply a standing function — someone whose job is the rhythm, the archive, and the follow-up — and that function is what makes the event worth holding.
+- **Faculty developers.** Write the agenda at session granularity. Replace "responsible AI" on the program with the specific questions a teacher faces next week: what to permit in this assignment, what to disclose, what to do about a detection claim, which disciplinary judgment the tool cannot make. Abstract ambition is not a curriculum.
+- **Program leaders.** Coordinating hubs should give every partner a deliverable, not an invitation. Ask each institution for a case, a policy comparison, or a session it leads, and put the contribution in the program. Distributed participation is produced by the design of the work, not by a statement of intent.
+- **Administrators.** Whoever owns the archive should date-stamp it. Shared resources need an owner, a review date and a visible revision history, or they become a record of what the network believed in its first year. Build the revision cycle into the calendar, not into good intentions.
+- **Program leaders.** Evaluate the network by reuse, not by attendance. Count repeat participants, local adaptations, and resources that were revised by someone other than their author. Those numbers describe whether the collaboration has become infrastructure.
 
 ## Limitations
 

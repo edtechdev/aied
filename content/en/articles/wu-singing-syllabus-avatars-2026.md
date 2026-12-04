@@ -1,6 +1,6 @@
 ---
 title: "Designing singing syllabi with virtual avatars: AI-assisted syllabus reauthoring"
-created: "2026-11-16T09:00:00-04:00"
+created: "2026-11-16T07:34:23-05:00"
 updated: "2026-11-16T09:00:00-04:00"
 type: article
 authors: ["Wu, X."]
@@ -50,11 +50,11 @@ The design rationale is drawn from literature on syllabus engagement, music and 
 
 ## What this means for practice
 
-- **Budget the verification time, not the generation time.** The models are fast; the accuracy check is not. Anyone adopting this should plan to check every transformed line against the official syllabus, keep the mapping table the paper models, and preserve a link back to the formal text at every point where a policy is paraphrased.
-- **Chunk by decision, not by section.** The design principle worth copying is that policies students actually need at the moment of action — grading weights, submission dates, integrity rules — become short segments rather than verses inside a long song. That also makes each segment reusable on its own.
-- **Keep the accessibility layer non-negotiable.** Wu states that captions, transcripts and the original syllabus document should remain available, and that not all students prefer, benefit from, or can reliably access audio-video material. A sung syllabus that exists only as video excludes students it was meant to welcome.
-- **Check institutional tone before publishing.** The paper flags alignment with institutional policy, tone and course communication norms as a design constraint. A joke that lands in one department reads as trivializing a conduct policy in another.
-- **Treat the avatar as optional, and the claim as unproven.** The pipeline works without the face: the lyric video is the core and the avatar an enhancement whose value depends on learner comfort. If a course team pilots the fuller version, the honest evaluation compares comprehension and recall against a text syllabus, including whether students open it after week one.
+- **Instructors.** Budget the verification time, not the generation time. The models are fast; the accuracy check is not. Anyone adopting this should plan to check every transformed line against the official syllabus, keep the mapping table the paper models, and preserve a link back to the formal text at every point where a policy is paraphrased.
+- **Instructors.** Chunk by decision, not by section. The design principle worth copying is that policies students actually need at the moment of action — grading weights, submission dates, integrity rules — become short segments rather than verses inside a long song. That also makes each segment reusable on its own.
+- **Administrators.** Keep the accessibility layer non-negotiable. Wu states that captions, transcripts and the original syllabus document should remain available, and that not all students prefer, benefit from, or can reliably access audio-video material. A sung syllabus that exists only as video excludes students it was meant to welcome.
+- **Program designers.** Check institutional tone before publishing. The paper flags alignment with institutional policy, tone and course communication norms as a design constraint. A joke that lands in one department reads as trivializing a conduct policy in another.
+- **Researchers.** Treat the avatar as optional, and the claim as unproven. The pipeline works without the face: the lyric video is the core and the avatar an enhancement whose value depends on learner comfort. If a course team pilots the fuller version, the honest evaluation compares comprehension and recall against a text syllabus, including whether students open it after week one.
 
 ## Limitations
 

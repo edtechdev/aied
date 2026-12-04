@@ -25,16 +25,16 @@ assessment: [self-report-measures, learning-gains]
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Li, Zhang and Yang surveyed 982 students at three institutions in Guangdong and tested whether [[cognitive-offloading|generative AI dependency]] reaches [[learning-gains|perceived learning outcomes]] by eroding [[self-regulated-learning|effort regulation]]. Dependency was negatively associated with effort regulation (β = −0.257), effort regulation was positively associated with outcomes (β = 0.497), and the indirect path between them was negative and significant (β = −0.128) while the direct path was not (β = 0.041). The total association was small (β = −0.087) and stopped being significant once frequency of AI use was controlled — the authors' practical point is that how often students use [[generative-ai|generative AI]] says less than whether reliance displaces the effort they would otherwise regulate themselves. The design is cross-sectional and entirely [[self-report-measures|self-report]], so every path is an association.
+> **Synthesis:** Li, Zhang and Yang surveyed 982 students at three institutions in Guangdong and tested whether [[cognitive-offloading|generative AI dependency]] reaches [[learning-gains|perceived learning outcomes]] by eroding [[self-regulated-learning|effort regulation]]. Dependency was negatively associated with effort regulation, effort regulation was positively associated with outcomes, and the indirect path through effort was negative and significant while the direct path between dependency and outcomes was not. The total association was small and stopped being significant once frequency of AI use was controlled — the authors' practical point is that how often students use [[generative-ai|generative AI]] says less than whether reliance displaces the effort they would otherwise regulate themselves. The design is cross-sectional and entirely [[self-report-measures|self-report]], so every path is an association.
 
 ## Key Findings
 
-1. **Dependency erodes effort regulation.** GenAI dependency was negatively associated with effort regulation (β = −0.257) in a covariance-based structural model whose measurement model fit acceptably (CFI = 0.953, TLI = 0.944, RMSEA = 0.043, SRMR = 0.041).
-2. **Effort regulation is the strongest predictor of perceived learning.** Effort regulation was positively associated with perceived learning outcomes at β = 0.497, more than three times the size of any other path in the model.
-3. **The association runs through effort, not around it.** The indirect association via effort regulation was negative and significant (β = −0.128) under 5,000 bias-corrected bootstrap resamples, while the residual direct path was nonsignificant (β = 0.041).
-4. **The headline negative effect is small.** Dependency's total association with perceived learning outcomes was β = −0.087, and after adjustment for GenAI use frequency even that small total was no longer significant, though the indirect path remained.
+1. **Dependency erodes effort regulation.** GenAI dependency was negatively associated with effort regulation in a covariance-based structural model whose measurement model fit acceptably.
+2. **Effort regulation is the strongest predictor of perceived learning.** Effort regulation was positively associated with perceived learning outcomes, more than three times the size of any other path in the model.
+3. **The association runs through effort, not around it.** The indirect association via effort regulation was negative and significant under 5,000 bias-corrected bootstrap resamples, while the residual direct path was nonsignificant.
+4. **The headline negative effect is small.** Dependency's total association with perceived learning outcomes was small, and after adjustment for GenAI use frequency even that was no longer significant, though the indirect path remained.
 5. **Frequency and dependency are different constructs.** Sensitivity analyses that controlled for how often students used GenAI left the meditational pattern intact, which the authors read as evidence that problematic reliance is a quality-of-use question rather than a volume-of-use question.
-6. **Common method variance was tested, not assumed away.** Harman's single-factor test put the first unrotated factor at 23.05% of variance, and a single-factor CFA fit poorly (CFI = 0.392, RMSEA = 0.149), which the authors report as no evidence of a dominant common factor.
+6. **Common method variance was tested, not assumed away.** Harman's single-factor test left the first unrotated factor holding under a quarter of the variance, and a single-factor confirmatory model fit poorly, which the authors report as no evidence of a dominant common factor.
 
 ## What dependency was measured against
 
@@ -56,10 +56,10 @@ The measurement model was checked properly for a survey of this kind (seven fact
 
 ## What this means for practice
 
-- **Watch dependency, not minutes.** Use frequency alone told the authors little once dependency entered the model, so an instructor's warning sign is a student who cannot start or continue without the tool, not a student who uses it often.
+- **Instructors.** Watch dependency, not minutes. Use frequency alone told the authors little once dependency entered the model, so an instructor's warning sign is a student who cannot start or continue without the tool, not a student who uses it often.
 - **Design for the effort you want to keep.** Ask for reasoning records, revision histories or short justifications of AI-assisted work, so the effort regulation the model rewards is visible in what students submit.
 - **Assess process, not only product.** Process evidence such as drafts and reflective accounts of human–AI collaboration is the assessment change that follows from the meditational finding; final-product grading leaves the pathway unmeasured.
-- **Treat dependency as an [[ai-literacy|AI literacy]] topic.** The authors place effort regulation and responsible reliance alongside verification and [[ethics|ethics]] in literacy instruction, rather than treating literacy as technical competence alone.
+- **Instructors.** Treat dependency as an [[ai-literacy|AI literacy]] topic. The authors place effort regulation and responsible reliance alongside verification and [[ethics|ethics]] in literacy instruction, rather than treating literacy as technical competence alone.
 
 ## Limitations
 

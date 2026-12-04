@@ -60,10 +60,10 @@ Two rival explanations for the goal-attainment pattern are acknowledged rather t
 
 ## What this means for practice
 
-- **Instructors:** Do not expect a single session to change much. Goal attainment was flat at first and only separated later, so the value of AI coaching appears to depend on repeated, spaced engagement rather than a one-off conversation, and a one-off trial will look like a failure even when the design is sound.
-- **Designers:** Build for the process, not the chat. The intervention worked through goal clarification, resource activation, barrier planning and cross-session continuity, which are design features a generic assistant does not supply by default.
-- **Administrators:** Treat AI coaching as a scalable complement to existing support, not a substitute for it. It moved goal progress but not stress, and the authors recommend pairing it with interventions that target stress directly. Watch who stays as well: retention was highest in the chatbot arm, which may signal engagement or novelty, and this design cannot separate them.
-- **Researchers:** Measure the alliance and goal difficulty. Neither was assessed here, and both are plausible explanations for why the effect stopped at goal attainment instead of reaching well-being.
+- **Instructors.** Do not expect a single session to change much. Goal attainment was flat at first and only separated later, so the value of AI coaching appears to depend on repeated, spaced engagement rather than a one-off conversation, and a one-off trial will look like a failure even when the design is sound.
+- **Program designers.** Build for the process, not the chat. The intervention worked through goal clarification, resource activation, barrier planning and cross-session continuity, which are design features a generic assistant does not supply by default.
+- **Administrators.** Treat AI coaching as a scalable complement to existing support, not a substitute for it. It moved goal progress but not stress, and the authors recommend pairing it with interventions that target stress directly. Watch who stays as well: retention was highest in the chatbot arm, which may signal engagement or novelty, and this design cannot separate them.
+- **Researchers.** Measure the alliance and goal difficulty. Neither was assessed here, and both are plausible explanations for why the effect stopped at goal attainment instead of reaching well-being.
 
 ## Limitations
 

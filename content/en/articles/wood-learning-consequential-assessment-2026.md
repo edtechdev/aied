@@ -1,6 +1,6 @@
 ---
 title: "Learning-consequential assessment: making learning count when students use generative AI"
-created: "2026-11-18T10:00:00-05:00"
+created: "2026-11-18T09:22:29-05:00"
 updated: "2026-11-18T10:00:00-05:00"
 type: article
 assessment: [assessment, assessment-validity, evaluative-judgment, process-oriented-assessment]

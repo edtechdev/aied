@@ -28,14 +28,14 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Mirpour and Behdarvandirad built and validated two three-item scales for the motivational question [[generative-ai|generative AI]] has made unavoidable: whether students still value learning material themselves when a tool can produce the work, and whether they believe they can learn without it. Across 882 US [[higher-ed|undergraduates]], the two constructs separated cleanly in factor analysis (CFI = .993, RMSEA = .041), held across traditional-age and [[adult-learning|adult learners]], and predicted effort and persistence beyond conventional task value and [[self-efficacy|self-efficacy]]. Students who used AI more scored lower on both, and just over half of AI use's negative association with effort ran indirectly through them, with no direct path remaining. The authors' practical claim is that [[motivation|motivation]] in AI-rich contexts is the variable to measure, not the amount of AI use.
+> **Synthesis:** Mirpour and Behdarvandirad built and validated two three-item scales for the motivational question [[generative-ai|generative AI]] has made unavoidable: whether students still value learning material themselves when a tool can produce the work, and whether they believe they can learn without it. Across 882 US [[higher-ed|undergraduates]], the two constructs separated cleanly in factor analysis, with a model that fit the data closely, held across traditional-age and [[adult-learning|adult learners]], and predicted effort and persistence beyond conventional task value and [[self-efficacy|self-efficacy]]. Students who used AI more scored lower on both, and just over half of AI use's negative association with effort ran indirectly through them, with no direct path remaining. The authors' practical claim is that [[motivation|motivation]] in AI-rich contexts is the variable to measure, not the amount of AI use.
 
 ## Key Findings
 
 - **Two constructs, not one.** A two-factor model beat a one-factor model and an orthogonal two-factor model, so valuing learning in AI contexts and feeling capable without AI are distinct dispositions rather than two names for confidence.
-- **Both scales are short and psychometrically adequate.** Three items each, with internal consistency at α = .80 for learning value and α = .72 for learning self-efficacy.
+- **Both scales are short and psychometrically adequate.** Three items each, with internal consistency at .80 for learning value and .72 for learning self-efficacy.
 - **They measure the same thing across traditional-age and adult learners.** A partial scalar invariance model held across 469 traditional-age and 407 adult students.
-- **More AI use goes with less of both.** Learning value correlated with AI use at r = −.30 and learning self-efficacy at r = −.32, while both correlated only moderately with their classical counterparts.
+- **More AI use goes with less of both.** Heavier AI users scored lower on both constructs, with moderate negative correlations, while both correlated only moderately with their classical counterparts.
 - **The constructs predict effort and persistence, not grades.** Adding them explained more variance in effort expenditure and persistence intention, but added nothing for GPA.
 - **AI use's association with effort runs through the motivational beliefs.** Once both constructs entered the model, the direct AI-use path fell to non-significance, with just over half its total association carried indirectly.
 - **The items are narrow and specific.** They ask whether learning the material oneself is worthwhile when tools can answer quickly, and whether one can rely on one's own ability when tasks are challenging.
@@ -57,11 +57,11 @@ The second half of the argument is about direction of concern. If the value of l
 
 ## What this means for practice
 
-- **Instructors:** ask what a student believes about learning without the tool, not just how much they use it. These six items are short enough to run at the start and end of a course.
-- **Instructors:** design tasks that require unaided explanation or retrieval, so the belief that one can learn without help has evidence behind it.
-- **Faculty developers:** use the two constructs to frame AI guidance. Framing AI as a tool that saves work while leaving learning untouched addresses the value side; framing it as something students cannot manage without addresses the efficacy side.
-- **Administrators:** measure motivational correlates before and after an AI policy change rather than relying on usage logs. The scales are brief enough for an institutional pulse survey.
-- **Researchers:** use the scales where AI-contextualized motivation is a mediator; the exploratory path model suggests AI use's effect on effort is largely carried by them.
+- **Instructors.** Ask what a student believes about learning without the tool, not just how much they use it. These six items are short enough to run at the start and end of a course.
+- **Instructors.** Design tasks that require unaided explanation or retrieval, so the belief that one can learn without help has evidence behind it.
+- **Faculty developers.** Use the two constructs to frame AI guidance. Framing AI as a tool that saves work while leaving learning untouched addresses the value side; framing it as something students cannot manage without addresses the efficacy side.
+- **Administrators.** Measure motivational correlates before and after an AI policy change rather than relying on usage logs. The scales are brief enough for an institutional pulse survey.
+- **Researchers.** Use the scales where AI-contextualized motivation is a mediator; the exploratory path model suggests AI use's effect on effort is largely carried by them.
 
 ## Limitations
 

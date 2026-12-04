@@ -24,15 +24,15 @@ source_depth: full text
 pedagogy: [tpack]
 ---
 
-> **Synthesis:** Can [[tpack|TPACK]] — [[teacher-role|teacher]] knowledge as an integration of technology, pedagogy, and content — be specified for [[generative-ai|generative AI]], and does that integrated knowledge travel with pre-service teachers' attitudes? This [[quantitative-research|survey]] of 988 pre-service teachers in Egypt and Oman answers both questions with a four-factor structural model, and the answer is qualified: the model fits acceptably (CFI = 0.952, RMSEA = 0.059) and integrated TPACK predicts a single attitude item at β = 0.75 (R² = 0.563), yet the four knowledge constructs refuse to separate empirically (HTMT = 0.92–0.99). Technological knowledge alone does not predict integrated TPACK (β = -0.10, p = 0.066), while technological [[pedagogy|pedagogical]] and content knowledge do, which the authors read as support for [[teacher-ai-competency|teacher AI competency]] built through [[discipline-specific-aied|subject-specific]] pedagogy. Read it as a measurement caution for [[ai-literacy|AI literacy]] work in [[teacher-education|teacher education]]: near-ceiling self-ratings may reflect one general confidence factor, not four competences.
+> **Synthesis:** Can [[tpack|TPACK]] — [[teacher-role|teacher]] knowledge as an integration of technology, pedagogy, and content — be specified for [[generative-ai|generative AI]], and does that integrated knowledge travel with pre-service teachers' attitudes? This [[quantitative-research|survey]] of 988 pre-service teachers in Egypt and Oman answers both questions with a four-factor structural model, and the answer is qualified. The model fits the data acceptably and integrated TPACK strongly predicts a single attitude item. Yet the four knowledge constructs refuse to separate empirically — their intercorrelations run high enough that they behave as one general factor. Technological knowledge alone does not predict integrated TPACK, while technological [[pedagogy|pedagogical]] and content knowledge do, which the authors read as support for [[teacher-ai-competency|teacher AI competency]] built through [[discipline-specific-aied|subject-specific]] pedagogy. Read it as a measurement caution for [[ai-literacy|AI literacy]] work in [[teacher-education|teacher education]]: near-ceiling self-ratings may reflect one general confidence factor, not four competences.
 
 ## Key Findings
-1. In a cross-sectional survey of 988 pre-service teachers in Egypt and Oman, the four-factor AI-integrated TPACK model fit acceptably (χ²/df = 4.47, CFI = 0.952, RMSEA = 0.059; loadings 0.65 to 0.87).
-2. Technological content knowledge predicted integrated TPACK at β = 0.67 (p < 0.001) and technological pedagogical knowledge at β = 0.41 (p = 0.025); technological knowledge did not (β = -0.10, p = 0.066).
-3. Discriminant validity failed: HTMT ratios ran from 0.92 to 0.99, TPK and TCK shared 88.7% of their variance, and VIF reached 10.42 for TPK and 9.49 for TCK.
-4. Integrated TPACK was strongly associated with the single attitude item (β = 0.75, p < 0.001; R² = 0.563), explaining over half the variance in the belief that generative AI supports innovative teaching.
-5. Correlations with that item barely differed (TK 0.686, TPK 0.700, TCK 0.724, TPACK 0.731), so integrated TPACK was not clearly stronger than TCK in this sample.
-6. Self-ratings clustered near the ceiling (means of 4.26 to 4.31 on the scale), and gender differences did not survive Holm correction; only academic year did.
+1. In a cross-sectional survey of 988 pre-service teachers in Egypt and Oman, the four-factor AI-integrated TPACK model fit the data acceptably, with strong loadings on every item.
+2. Technological content knowledge and technological pedagogical knowledge each predicted integrated TPACK, while technological knowledge on its own did not.
+3. Discriminant validity failed: the four scales correlated so closely that technological pedagogical and content knowledge shared nearly nine-tenths of their variance, and collinearity between predictors was severe.
+4. Integrated TPACK was strongly associated with the single attitude item, explaining over half the variance in the belief that generative AI supports innovative teaching.
+5. Correlations with that item barely differed across the four knowledge types, so integrated TPACK was not clearly stronger than technological content knowledge in this sample.
+6. Self-ratings clustered near the top of the scale, and gender differences did not survive correction for multiple comparisons; only academic year did.
 
 ## Summary
 
@@ -53,8 +53,8 @@ The attitude path is the paper's cleanest finding and its most limited one. Inte
 ## What this means for practice
 
 - **Instructors.** Build AI tasks into subject-matter methods courses — designing content, generating exercises, evaluating disciplinary output — because the direct path from generic technological knowledge was not significant.
-- **Faculty developers.** Stop reporting TPACK subscales as separate competences when HTMT exceeds 0.85; here the four scales behaved as one general factor.
-- **Faculty developers.** Supplement self-report inventories with performance tasks such as lesson design or prompt-and-revise exercises, since means of 4.26 to 4.31 describe confidence, not competence.
+- **Faculty developers.** Stop reporting TPACK subscales as separate competences when the subscales correlate that closely; here the four scales behaved as one general factor.
+- **Faculty developers.** Supplement self-report inventories with performance tasks such as lesson design or prompt-and-revise exercises, since ratings near the top of the scale describe confidence, not competence.
 - **Administrators.** Treat uniformly high self-ratings as a signal to audit the instrument, not as evidence a cohort is ready to teach with AI.
 - **Researchers.** Model technological knowledge as partly indirect through TPK and pair structural models with multi-item attitude scales.
 

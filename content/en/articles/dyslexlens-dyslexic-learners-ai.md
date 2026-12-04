@@ -24,11 +24,11 @@ By grounding analysis in real user discourse rather than controlled experiments,
 
 ## What this means for practice
 
-- **Learners.** Treat every AI answer as a draft to check against a source rather than a finished product: the audited responses averaged 0.75 answer relevancy but only 0.43 response groundedness, and 6 of 100 audited claims could not be traced to any evidence.
-- Rewrite a query with the exact terms of your own material when the output looks off: keyword-perturbed queries dropped to 0.34 mean answer relevancy, while paraphrased queries held at 0.58, so substituting vocabulary matters more than rephrasing the same words.
-- Ask for the passage behind each claim and check it yourself, because only 10 of 11 main responses were fully verifiable while 56 of 89 follow-up responses were only partially verifiable.
-- Log which tools help with which [[language-learning|literacy tasks]] and which fail, then bring that record to [[special-education|disability services]] or instructors, so accommodation choices rest on your own reported experience rather than vendor claims.
-- Do not read a reliable-sounding answer as an accessible one: the [[research-methods-aied|study]] finds learners describe existing AI tools as useful but still limited, so push back on tools that produce inconsistent output quality or no [[inclusive-learning|accessibility]] options.
+- **Learners.** Treat every AI answer as a draft to check against a source rather than a finished product: the audited responses read as relevant but often were not grounded in the retrieved text, and a handful of audited claims could not be traced to any evidence at all.
+- **Learners.** Rewrite a query with the exact terms of your own material when the output looks off: queries that swapped in different vocabulary fell far in relevance while paraphrases held up, so substituting vocabulary matters more than rephrasing the same words.
+- **Learners.** Ask for the passage behind each claim and check it yourself, because follow-up answers were much weaker than first answers on whether they could be traced to evidence.
+- **Learners.** Log which tools help with which [[language-learning|literacy tasks]] and which fail, then bring that record to [[special-education|disability services]] or instructors, so accommodation choices rest on your own reported experience rather than vendor claims.
+- **Learners.** Do not read a reliable-sounding answer as an accessible one: the [[research-methods-aied|study]] finds learners describe existing AI tools as useful but still limited, so push back on tools that produce inconsistent output quality or no [[inclusive-learning|accessibility]] options.
 
 ## Limitations
 

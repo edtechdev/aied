@@ -31,9 +31,9 @@ Learning-by-[[teacher-role|teaching]] is an effective [[active-learning|active l
 
 ## Key Findings
 
-- **Improved knowledge and programming gains.** The teachable-ChatGPT group scored significantly higher on the knowledge test (adjusted mean 11.86 vs. 10.53; F = 35.54, η² = 0.74) and on code **clearness** (4.13 vs. 3.17; F = 7.39, η² = 0.37) and **readability** (F = 4.32, η² = 0.26).
+- **Improved knowledge and programming gains.** The teachable-ChatGPT group scored significantly higher on the knowledge test (adjusted mean 11.86 against 10.53) and on code **clearness** (4.13 against 3.17) and **readability**, with large effects on all three.
 - **Limited error-correction benefit.** There was **no significant difference in code correctness** (control slightly higher), likely because ChatGPT tends to generate correct code, removing opportunities to practice spotting and fixing bugs. The control group averaged **2.90 submission attempts** vs. **1.95** for the experimental group — more debugging practice, not worse performance.
-- **Higher self-efficacy and self-regulated learning.** The teachable-ChatGPT group reported significantly higher **self-efficacy** (F = 37.26, η² = 0.75) and **cognitive strategies** (F = 18.97, η² = 0.61).
+- **Higher self-efficacy and self-regulated learning.** The teachable-ChatGPT group reported significantly higher **self-efficacy** and greater use of **cognitive strategies**, both with large effects.
 - **Accountability drove effort.** Students were responsible for making the ChatGPT-generated code pass the judging platform, which motivated sustained effort and compelled them to articulate a personal understanding of the backtracking algorithm in plain natural language.
 
 ## What this means for practice

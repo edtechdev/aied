@@ -25,16 +25,16 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This longitudinal quasi-experimental study asks whether [[generative-ai|generative AI]] changes the dynamics of learning across a full semester in [[higher-ed|higher education]], and whether [[learning-gains|prior achievement]] or prior AI experience moderates any benefit. Three parallel classes of business informatics students (N=87) were assigned to tutor-AI, unguided AI, or a no-AI control condition and measured three times during a nine-week IT-Fundamentals II course. Knowledge rose significantly in all groups (F(1, 50)=29.87, p<0.001, η²p=0.374) with no advantage for either AI condition and no Matthew effect (BF01 =8.70). Germane cognitive load increased and predicted knowledge gain (β=0.51, p=0.001); [[motivation|motivation]] and [[critical-thinking|critical thinking]] stayed stable; reflective use was higher in the AI condition (F(1, 40)=20.21, p<0.001) and predicted critical thinking (β=0.43, p<0.001). The authors conclude that the educational value of AI depends on [[pedagogy|pedagogical]] framing and learners' [[metacognition|metacognitive]] regulation rather than tool access.
+> **Synthesis:** This longitudinal quasi-experimental study asks whether [[generative-ai|generative AI]] changes the dynamics of learning across a full semester in [[higher-ed|higher education]], and whether [[learning-gains|prior achievement]] or prior AI experience moderates any benefit. Three parallel classes of business informatics students (N=87) were assigned to tutor-AI, unguided AI, or a no-AI control condition and measured three times during a nine-week IT-Fundamentals II course. Knowledge rose significantly in all groups, with no advantage for either AI condition and no sign that stronger or more experienced students gained more. Germane cognitive load increased and predicted knowledge gain; [[motivation|motivation]] and [[critical-thinking|critical thinking]] stayed stable; reflective use was markedly higher in the AI conditions and predicted critical thinking. The authors conclude that the educational value of AI depends on [[pedagogy|pedagogical]] framing and learners' [[metacognition|metacognitive]] regulation rather than tool access.
 
 ## Key Findings
 
-- Knowledge rose from T1 to T3 in all three groups (F(1, 50)=29.87, p<0.001, η²p=0.374), but the Time × Group interaction was not significant (F(2, 50)=0.77, p=0.469, Cohen's f=0.18).
-- The unguided AI group gained most descriptively (M=16.57), ahead of tutor-AI (M=11.33) and control (M=9.05), yet these differences were not significant.
-- No Matthew effect emerged: prior school grade and prior AI experience failed to moderate gains (F(1, 48)=2.46, p=0.124 and F(1, 48)=0.001, p=0.970), with Bayesian comparison supporting the absence (BF01 =8.70).
-- Germane cognitive load increased over time (F(1, 37)=10.86, p=0.002, η²p=0.227) and, with extraneous load, predicted knowledge gain (R2=0.23; β=0.51 and β=0.36).
-- Motivation stayed stable (no Time effect, F(1, 39)=0.54, p=0.467) and did not predict knowledge gain (R2=0.010, β=0.10, p=0.533), contrary to the study's hypothesis.
-- Reflective use was much higher in the AI condition than in the control group (F(1, 40)=20.21, p<0.001, η²p=0.336) and predicted critical thinking (R2=0.183, β=0.43, p<0.001).
+- Knowledge rose from the first to the last measurement in all three groups, but the gap between conditions did not: the time-by-group interaction was not significant and the effect was small.
+- The unguided AI group gained most on average, ahead of tutor-AI and control, yet these differences were not significant.
+- No Matthew effect emerged: prior school grade and prior AI experience failed to moderate gains, and a Bayesian comparison supported the absence of a differential benefit.
+- Germane cognitive load increased over time and, with extraneous load, predicted knowledge gain.
+- Motivation stayed stable and did not predict knowledge gain, contrary to the study's hypothesis.
+- Reflective use was much higher in the AI condition than in the control group and predicted critical thinking.
 
 ## Design: three parallel classes, three measurement points
 
@@ -54,10 +54,10 @@ Reflective use, the metacognitive practice of checking sources and verifying AI 
 
 ## What this means for practice
 
-- Do not treat AI access as an intervention: knowledge gains were equivalent across all three conditions, so tool availability alone does not raise outcomes.
-- Design for reflective use rather than tool use: reflective use was markedly higher in the AI condition and was the one construct tied to critical thinking.
-- Protect germane processing through tasks that require elaboration and explanation: germane load increased over the semester and predicted knowledge gain.
-- Expect stable rather than rising motivation and critical thinking within one semester; the brief motivation scale also showed low internal consistency (α≈0.50).
+- **Instructors.** Do not treat AI access as an intervention: knowledge gains were equivalent across all three conditions, so tool availability alone does not raise outcomes.
+- **Instructors.** Design for reflective use rather than tool use: reflective use was markedly higher in the AI condition and was the one construct tied to critical thinking.
+- **Assessment designers.** Protect germane processing through tasks that require elaboration and explanation: germane load increased over the semester and predicted knowledge gain.
+- **Researchers.** Expect stable rather than rising motivation and critical thinking within one semester; the brief motivation scale also showed low internal consistency, a measurement limit worth fixing before the nulls are read as absence of effect.
 
 ## Limitations
 

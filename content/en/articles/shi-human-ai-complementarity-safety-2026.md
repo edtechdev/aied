@@ -29,13 +29,13 @@ verified: [citation, numbers, links]
 ## Key Findings
 
 1. **The complementarity opportunity is large.** Human committees and the model scored 62.5% and 65.3% respectively, with humans correct where Sonnet was wrong on 12.7% of the 3,957 items and where Gemini was wrong on 13.2%. Oracle selection would have reached 78.0% and 76.6%.
-2. **The two sources fail on different items.** Human–model error correlation was φ = 0.41, against 0.60 between Sonnet and Gemini, and pairing a human with a model produced a higher oracle ceiling (78.1–79.1%) than pairing the two models (74.9%).
+2. **The two sources fail on different items.** Human and model errors overlapped only weakly, whereas the two models failed on much the same items, and pairing a human with a model produced a higher oracle ceiling (78.1–79.1%) than pairing the two models (74.9%).
 3. **Assistance barely moved the average.** Committee accuracy went from 62.5% unassisted to 61.7% with Top-NN assistance and 64.5% with iterative subtask delegation, and the averages hide swings of more than 30 points in both directions across domains.
 4. **Assistance cut the corrections that matter most.** On items the model got wrong, committee accuracy fell from 36.7% to 20.6% under Top-NN and from 36.2% to 21.8% under subtask delegation. On items the model got right, accuracy rose by 7.3 and 11.5 points. Assistance made raters agree with the model.
 5. **Raters rarely found the correct alternative.** When Top-NN's leading candidate was wrong but another candidate was right, only 11% of candidate selections on Liar's Bench and 16% on Attune took the correct alternative, with rankings hidden.
 6. **Subtask delegation mostly pre-filled the answer.** On CulturalBench the model supplied answers for 96% of subtasks and 86.5% of sessions had no unanswered subtasks, so raters reviewed model answers rather than producing their own.
 7. **The loss lands on the risky cases.** On detailed unsafe SafeAgentBench plans, accuracy fell from 89.7% to 81.2% (Top-NN) and 84.9% (subtask delegation), while accuracy on safe plans rose.
-8. **Routing did not recover the opportunity.** Across 260 dataset–signal–calibration–pairing configurations, the best test-performing routing policy averaged −0.3 percentage points against the better single source. Confidence AUROC was 0.73 for Sonnet and 0.68 for Gemini against 0.64 for human committee agreement, and better calibration lowered expected calibration error without improving that discrimination.
+8. **Routing did not recover the opportunity.** Across 260 dataset–signal–calibration–pairing configurations, the best test-performing routing policy averaged −0.3 percentage points against the better single source. The models' confidence signals told right from wrong more reliably than the human committee's agreement did, and better calibration lowered the error in predicted confidence without improving that discrimination.
 
 ## What the study measured
 
@@ -71,10 +71,10 @@ The raters were paid crowd workers judging short, safety-relevant items, not tea
 
 ## What this means for practice
 
-- **Instructors:** if a task asks students to check AI output, have them commit to their own answer first, in writing, before the model's answer is revealed. The order is the intervention.
-- **Students:** when you open a chatbot answer, write down your own attempt first, even a rough one. Checking after reading is a different and harder task than checking against your own reasoning.
-- **Tool designers:** a review interface that presents a finished draft, pre-filled subtasks and a confidence score is optimizing for agreement. Withholding the verdict, or requiring an independent entry, is the design that preserves the correction.
-- **Administrators:** "human in the loop" describes a position in the workflow, not a guarantee of independent judgment. Ask where in the sequence the human judgment is recorded.
+- **Instructors.** If a task asks students to check AI output, have them commit to their own answer first, in writing, before the model's answer is revealed. The order is the intervention.
+- **Instructors.** Tell students that when they open a chatbot answer they should write down their own attempt first, even a rough one. Checking after reading is a different and harder task than checking against your own reasoning.
+- **Program designers.** A review interface that presents a finished draft, pre-filled subtasks and a confidence score is optimizing for agreement. Withholding the verdict, or requiring an independent entry, is the design that preserves the correction.
+- **Administrators.** "human in the loop" describes a position in the workflow, not a guarantee of independent judgment. Ask where in the sequence the human judgment is recorded.
 
 ## Limitations
 

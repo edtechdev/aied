@@ -14,12 +14,12 @@ methods: [meta-analysis-systematic-review]
 pedagogy: [tpack]
 ---
 
-> **Synthesis:** Liu and Zhong (2025) [[meta-analysis-systematic-review|systematically review]] 71 high-quality empirical studies (74 effect sizes) of [[generative-ai|generative AI]] integration into student learning, published after ChatGPT's release (November 30, 2022), through the lens of the [[tpack|TPACK]] framework. A random-effects meta-analysis finds a medium-to-large overall effect on [[learning-gains|learning outcomes]] (Hedges' g = 0.752, 95% CI [0.566, 0.937]), with strong cognitive (g = 0.831) and [[affective-computing|affective]] (g = 0.729) gains but a negligible effect on behavioral [[student-engagement|engagement]]. The review identifies two critical priorities: developing students' GenAI literacy and establishing GenAI-TPACK professional development for teachers.
+> **Synthesis:** Liu and Zhong (2025) [[meta-analysis-systematic-review|systematically review]] 71 high-quality empirical studies (74 effect sizes) of [[generative-ai|generative AI]] integration into student learning, published after ChatGPT's release (November 30, 2022), through the lens of the [[tpack|TPACK]] framework. A random-effects meta-analysis finds a medium-to-large overall effect on [[learning-gains|learning outcomes]], with strong cognitive and [[affective-computing|affective]] gains but a negligible effect on behavioral [[student-engagement|engagement]]. The review identifies two critical priorities: developing students' GenAI literacy and establishing GenAI-TPACK professional development for teachers.
 
 ## Key Findings
 
-- **Overall positive effect.** Across 47 journal articles and 74 effect sizes, learners using GenAI outperformed control groups (Hedges' g = 0.752, p < 0.001), a medium-to-large effect.
-- **[[discipline-specific-aied|Domain-specific]] outcomes.** GenAI showed a strong effect on cognitive outcomes (SMD = 0.831, 95% CI [0.596, 1.066]) and a medium-to-large effect on affective outcomes (SMD = 0.729, 95% CI [0.414, 1.044]), but only a small, non-significant effect on behavioral engagement (SMD = 0.057, p = 0.828).
+- **Overall positive effect.** Across 47 journal articles and 74 effect sizes, learners using GenAI outperformed control groups by a medium-to-large margin.
+- **[[discipline-specific-aied|Domain-specific]] outcomes.** GenAI showed a strong effect on cognitive outcomes and a medium-to-large effect on affective outcomes, but only a small, non-significant effect on behavioral engagement.
 - **Uneven adoption.** GenAI is more widely applied in [[higher-ed|higher education]] than in [[k-12]]; quasi-experimental designs dominate; most studies focus on [[pedagogy|pedagogical]] development rather than [[curriculum-design|curriculum]] development.
 - **GenAI as a tool role.** GenAI most often acted as a learning tool, with tool roles varying by discipline. Pedagogical [[scaffolding|scaffolding]] of GenAI use was frequently incomplete.
 - **Moderating variables.** [[research-methods-aied|Research]] method/focus and key instructional-design variables (learning content, tool, strategy, assessment, outcome) moderated learning outcomes.
@@ -36,9 +36,9 @@ The review applies the [[tpack|TPACK]] framework to identify what knowledge teac
 ## What this means for practice
 
 - **Faculty developers.** Build GenAI-TPACK rather than delivering isolated tool training: teachers need integrated technological, pedagogical and content knowledge to judge when and how GenAI serves a subject-specific learning goal.
-- **Instructors.** Pair GenAI access with structured pedagogical [[scaffolding|scaffolding]], because scaffolding of GenAI use was frequently incomplete across the 71 reviewed studies and the tool alone did not raise behavioral engagement (SMD = 0.057, p = 0.828).
+- **Instructors.** Pair GenAI access with structured pedagogical [[scaffolding|scaffolding]], because scaffolding of GenAI use was frequently incomplete across the 71 reviewed studies and the tool alone did not raise behavioral engagement.
 - **Instructors.** Teach students to evaluate and use GenAI responsibly as a distinct curriculum goal — the review's first critical priority — instead of assuming literacy follows from exposure.
-- **Learners.** Use GenAI as a domain-specific learning tool with deliberate study strategies; the cognitive payoff is real (g = 0.831) but it comes from how the tool is used, not from access.
+- **Learners.** Use GenAI as a domain-specific learning tool with deliberate study strategies; the cognitive payoff is real but it comes from how the tool is used, not from access.
 - **Administrators.** Extend GenAI integration beyond [[higher-ed|higher education]] and fund systematic AI curricula for K-12, where adoption and pedagogical strategy for [[critical-thinking|higher-order thinking]] remain underdeveloped and quasi-experimental designs still dominate.
 
 ## Limitations

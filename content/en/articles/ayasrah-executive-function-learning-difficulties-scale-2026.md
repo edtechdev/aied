@@ -60,19 +60,19 @@ The dimensions are treated as distinct but correlated rather than as one general
 ## Key Findings
 
 1. The instrument has 35 items across six subscales: 6 each on cognitive offloading, illusion of understanding, informational bias, memory erosion, and critical thinking, and 5 on cognitive laziness.
-2. Validation rested on 616 Jordanian secondary school students (370 male, 246 female; mean age 16.4 years, SD = 1.43), split into two subsamples of 308 for EFA and CFA.
-3. The six-factor solution explained 67.16% of total variance, with factors ranging from 9.49% to 12.45%.
-4. Confirmatory fit was acceptable for both first-order (CFI = 0.916, RMSEA = 0.076, χ2/df = 2.76) and second-order (CFI = 0.915, RMSEA = 0.076, χ2/df = 2.75) models.
-5. Reliability was high: Cronbach's alpha 0.893 to 0.958, ICC 0.774 to 0.879, and omega and composite reliability above 0.89.
-6. Exploratory graph analysis recovered six dimensions in 99.8% of 1,000 bootstrap samples, and measurement invariance held across gender with CFI and RMSEA changes below 0.01.
-7. Random forest importance ranked AI-Induced Informational Bias first (56.5657) and Cognitive Offloading second (44.88452), with item EFB26 the single strongest predictor at 19.90%.
+2. Validation rested on 616 Jordanian secondary school students (370 male, 246 female; mean age 16.4 years), split into two subsamples of 308 for exploratory and confirmatory factor analysis.
+3. The six-factor solution explained about two-thirds of the total variance, with each factor accounting for roughly a tenth.
+4. Confirmatory fit was acceptable for both the first-order and the second-order models.
+5. Reliability was high: Cronbach's alpha ran from 0.89 to 0.96, with test-retest reliability above 0.77 and composite reliability above 0.89.
+6. Exploratory graph analysis recovered six dimensions in nearly every resample, and measurement invariance held across gender on every fit index.
+7. Random forest importance ranked AI-induced informational bias first and cognitive offloading second, with item EFB26 the single strongest predictor.
 
 ## What this means for practice
 
-- **Screen, do not diagnose.** The scale profiles habits, so use it to open a conversation about how a learner works with AI, not to label a deficit or refer for clinical assessment.
-- **Target the subscale, not the total.** A learner with high informational bias needs verification routines and contrasting sources; a learner with high memory erosion needs retrieval practice and AI-free recall. Averaging six dimensions hides the distinction the instrument was built to make.
-- **Build [[ai-literacy|AI literacy]] around verification, not tool fluency.** The item content is about checking, comparing, and retaining, so instruction that only teaches prompting leaves the measured behaviors untouched.
-- **Keep scores out of accountability systems.** These are self-reports of behavior students may not want to admit; using them for evaluation would corrupt the responses they depend on.
+- **Instructors.** Screen, do not diagnose. The scale profiles habits, so use it to open a conversation about how a learner works with AI, not to label a deficit or refer for clinical assessment.
+- **Instructors.** Target the subscale, not the total. A learner with high informational bias needs verification routines and contrasting sources; a learner with high memory erosion needs retrieval practice and AI-free recall. Averaging six dimensions hides the distinction the instrument was built to make.
+- **Instructors.** Build [[ai-literacy|AI literacy]] around verification, not tool fluency. The item content is about checking, comparing, and retaining, so instruction that only teaches prompting leaves the measured behaviors untouched.
+- **Administrators.** Keep scores out of accountability systems. These are self-reports of behavior students may not want to admit; using them for evaluation would corrupt the responses they depend on.
 
 ## Limitations
 

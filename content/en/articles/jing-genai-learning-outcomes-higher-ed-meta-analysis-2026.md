@@ -24,15 +24,15 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|meta-analysis]] pools 35 experimental and quasi-experimental studies published between 2022 and 2024 to estimate how [[generative-ai|generative AI]] affects undergraduates' learning outcomes across three dimensions: [[learning-gains|academic performance]], professional skills and emotional attitude. Across 175 effect sizes the pooled effect was g=0.53 (95% CI [0.48, 0.64]), largest for professional skills (g=0.72), then academic performance (g=0.46) and emotional attitude (g=0.44). Effects were not uniform: intervention duration moderated all three dimensions, while GenAI interaction method and teaching model moderated academic performance and emotional attitude but not professional skills. Discipline type and learning method were not significant moderators. The very large estimates from short interventions and small subgroups are treated as descriptive rather than generalizable, and the authors caution against reading GenAI as a uniform boost across teaching contexts. They also report that possible publication bias, funnel-plot asymmetry and small-study effects should be considered when interpreting the academic performance and professional skills findings.
+> **Synthesis:** This [[meta-analysis-systematic-review|meta-analysis]] pools 35 experimental and quasi-experimental studies published between 2022 and 2024 to estimate how [[generative-ai|generative AI]] affects undergraduates' learning outcomes across three dimensions: [[learning-gains|academic performance]], professional skills and emotional attitude. Across 175 effect sizes the pooled effect was moderate to large, largest for professional skills, then academic performance and emotional attitude, each of which was a moderate gain. Effects were not uniform: intervention duration moderated all three dimensions, while GenAI interaction method and teaching model moderated academic performance and emotional attitude but not professional skills. Discipline type and learning method were not significant moderators. The very large estimates from short interventions and small subgroups are treated as descriptive rather than generalizable, and the authors caution against reading GenAI as a uniform boost across teaching contexts. They also report that possible publication bias, funnel-plot asymmetry and small-study effects should be considered when interpreting the academic performance and professional skills findings.
 
 ## Key Findings
 
-- GenAI had a moderate-to-large positive effect on undergraduates' learning outcomes overall: g=0.53 (95% CI [0.48, 0.64]) across 175 effect sizes from 35 experimental and quasi-experimental studies.
-- Professional skills gained most (k=45, g=0.72, 95% CI [0.52, 0.93]), ahead of academic performance (k=81, g=0.46, 95% CI [0.32, 0.61]) and emotional attitude (k=49, g=0.44, 95% CI [0.22, 0.67]).
-- Intervention duration significantly moderated all three dimensions: academic performance fell from g=5.07 at 0 to 4 weeks to g=0.01 beyond 12 weeks (Q=35.19, p<0.001).
-- Teaching model moderated academic performance (Q=14.63, p=0.001): flipped classrooms produced g=1.96 from 7 effect sizes, traditional classrooms g=0.46 and self-directed learning g=0.26.
-- Discipline type and learning method did not significantly moderate any dimension, and fail-safe N values of 3767, 3096 and 2657 suggest the pooled findings are unlikely to be overturned by unpublished null results.
+- GenAI had a moderate-to-large positive effect on undergraduates' learning outcomes overall, pooling 175 effect sizes from 35 experimental and quasi-experimental studies.
+- Professional skills gained most, ahead of academic performance and emotional attitude, both of which were close to a moderate gain.
+- Intervention duration significantly moderated all three dimensions: academic performance gains were very large in interventions of four weeks or less, still moderate at four to twelve weeks, and gone beyond twelve weeks.
+- Teaching model moderated academic performance: flipped classrooms produced a very large gain, traditional classrooms a moderate one, and self-directed learning a smaller one.
+- Discipline type and learning method did not significantly moderate any dimension, and the fail-safe counts suggest the pooled findings are unlikely to be overturned by unpublished null results.
 
 ## How the evidence base was assembled
 
@@ -48,10 +48,10 @@ Moderation analysis showed that context, not the tool alone, decides the size of
 
 ## What this means for practice
 
-- Match the tool to the objective: for professional skills, prioritize simulation practice, project tasks and instant feedback; for academic knowledge, use GenAI for [[personalized-learning|personalized tutoring]], concept explanation and resource integration.
-- Plan the timeline deliberately: benefits clustered in interventions of up to 12 weeks, while estimates beyond 12 weeks were g=0.01 for academic performance and g=0.18 for emotional attitude.
-- Keep [[teacher-role|teacher]] guidance and peer interaction in the design: self-directed GenAI use without them produced the weakest academic gain (g=0.26) and a negative emotional attitude estimate (g=−0.20).
-- Treat teacher AI instructional competency and ethical governance (privacy, [[academic-integrity|academic integrity]], [[equity-in-ai-education|equitable]] access) as the policy priority rather than tool procurement alone.
+- **Instructors.** Match the tool to the objective: for professional skills, prioritize simulation practice, project tasks and instant feedback; for academic knowledge, use GenAI for [[personalized-learning|personalized tutoring]], concept explanation and resource integration.
+- **Curriculum designers.** Plan the timeline deliberately: benefits clustered in interventions of up to 12 weeks, while estimates beyond 12 weeks were near zero for academic performance and small for emotional attitude.
+- **Instructors.** Keep [[teacher-role|teacher]] guidance and peer interaction in the design: self-directed GenAI use without them produced the weakest academic gain and a negative emotional attitude estimate.
+- **Administrators.** Treat teacher AI instructional competency and ethical governance (privacy, [[academic-integrity|academic integrity]], [[equity-in-ai-education|equitable]] access) as the policy priority rather than tool procurement alone.
 
 ## Limitations
 

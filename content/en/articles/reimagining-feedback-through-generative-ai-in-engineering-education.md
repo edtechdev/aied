@@ -19,11 +19,11 @@ audience: [instructors, assessment designers]
 
 ## Key Findings
 
-- Students rated both feedback sources highly (GenAI mean = 4.09; teacher mean = 4.38 on a 5-point scale) and perceived GenAI feedback as beneficial; for some assignments (requirements specification, activity diagram) they found no significant difference between GenAI and teacher feedback, while teacher feedback was rated higher for use-case and class diagrams.
-- **Teacher feedback was more effective for learning**: students receiving teacher feedback gained on average 0.87 points more than those receiving GenAI feedback on score gain, and scored significantly higher on the automatically evaluated theoretical quizzes (p < 0.01) — though feedback source did not significantly influence final theoretical exam scores.
-- Feedback source significantly influenced performance on the **visual modeling tasks** of the [[summative-assessment|final exam]] (p < 0.05), where teacher feedback led to better outcomes — teacher feedback was more effective in helping students master abstract modeling tasks.
-- **Perceived [[ai-feedback-quality|feedback quality]]** (not source alone) significantly predicted final exam performance; a mediation analysis suggested feedback source influenced perceived quality (β = −0.28, marginally non-significant p = 0.056).
-- **GenAI feedback was more repetitive and less linguistically rich**: teacher feedback had higher TTR, Hapax, and Entropy values. GenAI feedback skewed heavily toward diagnostic feedback (66% vs. teacher's 48%), was predominantly positive/neutral in early tasks but overly punitive in complex visual modeling, and had reduced capacity for nuance with partial or ambiguous diagrammatic content.
+- Students rated both feedback sources highly, favoring teacher feedback slightly on a five-point scale, and perceived GenAI feedback as beneficial; for some assignments (requirements specification, activity diagram) they found no significant difference between the two sources, while teacher feedback was rated higher for use-case and class diagrams.
+- **Teacher feedback was more effective for learning.** Students receiving teacher feedback gained almost a point more on score than those receiving GenAI feedback, and scored significantly higher on the automatically evaluated theoretical quizzes, though feedback source did not significantly influence final theoretical exam scores.
+- Feedback source significantly influenced performance on the **visual modeling tasks** of the [[summative-assessment|final exam]], where teacher feedback led to better outcomes — teacher feedback was more effective in helping students master abstract modeling tasks.
+- **Perceived [[ai-feedback-quality|feedback quality]]** (not source alone) significantly predicted final exam performance; a mediation analysis suggested feedback source influenced perceived quality, though that path was only marginally significant.
+- **GenAI feedback was more repetitive and less linguistically rich.** Teacher feedback drew on a wider and more varied vocabulary. GenAI feedback skewed heavily toward diagnostic comments (66% against the teacher's 48%), was predominantly positive or neutral in early tasks but overly punitive in complex visual modeling, and had reduced capacity for nuance with partial or ambiguous diagrammatic content.
 - The findings argue for **hybrid feedback architectures** where GenAI operates as a first-pass evaluator and instructors retain formative oversight, given GenAI's "brittle" [[pedagogy|pedagogical]] judgment in ambiguity, abstraction, and design variation.
 
 ## Study Design & Method
@@ -32,11 +32,11 @@ This empirical study was conducted across two cohorts (N = 262 students) in a un
 
 ## What this means for practice
 
-- **Instructors.** Reserve teacher feedback for abstract and ambiguous modeling work: students receiving teacher feedback gained on average 0.87 points more than those receiving GenAI feedback, and feedback source significantly influenced performance on the visual modeling tasks of the final exam (p < 0.05).
+- **Instructors.** Reserve teacher feedback for abstract and ambiguous modeling work: students receiving teacher feedback gained almost a point more than those receiving GenAI feedback, and feedback source significantly influenced performance on the visual modeling tasks of the final exam.
 - **Instructors.** Deploy GenAI as a first-pass evaluator on well-specified tasks — students found no significant difference between the two sources for requirements specification and activity diagrams — while keeping formative oversight on partial or ambiguous diagrams, where GenAI feedback turned overly punitive.
-- **Assessment designers.** Judge a feedback system by perceived quality rather than by its source: perceived feedback quality significantly predicted final exam performance, while the mediation path from source through perceived quality was only marginal (β = −0.28, p = 0.056).
-- **Assessment designers.** Expect source effects to be outcome-specific, and design the assessment mix accordingly: teacher feedback raised performance on the automatically evaluated quizzes (p < 0.01) but feedback source did not significantly influence final theoretical exam scores.
-- **Assessment designers.** Audit generated feedback for redundancy and pedagogical range before scaling it: GenAI feedback was more repetitive and less linguistically rich than teacher feedback (lower TTR, Hapax and Entropy), skewed toward diagnostic comments (66%, against the teacher's 48%), and supplied motivational comments only 4% of the time.
+- **Assessment designers.** Judge a feedback system by perceived quality rather than by its source: perceived feedback quality significantly predicted final exam performance, while the mediation path from source through perceived quality was only marginal.
+- **Assessment designers.** Expect source effects to be outcome-specific, and design the assessment mix accordingly: teacher feedback raised performance on the automatically evaluated quizzes but feedback source did not significantly influence final theoretical exam scores.
+- **Assessment designers.** Audit generated feedback for redundancy and pedagogical range before scaling it: GenAI feedback was more repetitive and less linguistically rich than teacher feedback (a narrower and less varied vocabulary), skewed toward diagnostic comments (66%, against the teacher's 48%), and supplied motivational comments only 4% of the time.
 
 ## Limitations
 

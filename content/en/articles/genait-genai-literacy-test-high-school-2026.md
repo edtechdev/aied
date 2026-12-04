@@ -27,17 +27,17 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** GenAIT is an 18-item multiple-choice [[educational-measurement|test]] of the conceptual knowledge component of [[ai-literacy|generative AI literacy]], developed in Estonian and validated on 7,432 [[k-12]] students from 100 Estonian high schools. Expert review gave an S-CVI-Ave of .99 across the retained items, and the final three-parameter logistic [[item-response-theory|item response theory]] model fit well (RMSEA = .013, TLI = .987, CFI = .990, SRMSR = .021), supporting a single total score for group-level research but not for high-stakes individual classification. Score reliability was broadly adequate (marginal reliability = .72, KR-20 = .69) while precision was markedly better above the trait mean than below it. Most strikingly, demonstrated knowledge bore almost no relation to how students feel about [[llm|large language models]]: perceived ease of use was unrelated (ρ = .01), perceived usefulness was very slightly negative (ρ = −.05), and general (ρ = −.16) and school-related (ρ = −.19) LLM use frequency were both negatively associated. The study's lesson for [[ai-education|AI education]] is that [[generative-ai|generative AI]] adoption and favorable [[trust|perceptions]] cannot be read as evidence of conceptual [[trust|understanding]].
+> **Synthesis:** GenAIT is an 18-item multiple-choice [[educational-measurement|test]] of the conceptual knowledge component of [[ai-literacy|generative AI literacy]], developed in Estonian and validated on 7,432 [[k-12]] students from 100 Estonian high schools. Expert review gave near-perfect agreement across the retained items, and the final three-parameter logistic [[item-response-theory|item response theory]] model fit well, supporting a single total score for group-level research but not for high-stakes individual classification. Score reliability was broadly adequate while precision was markedly better above the trait mean than below it. Most strikingly, demonstrated knowledge bore almost no relation to how students feel about [[llm|large language models]]: perceived ease of use was unrelated, perceived usefulness was very slightly negative, and both general and school-related LLM use frequency were negatively associated. The study's lesson for [[ai-education|AI education]] is that [[generative-ai|generative AI]] adoption and favorable [[trust|perceptions]] cannot be read as evidence of conceptual [[trust|understanding]].
 
 ## Key Findings
 
-1. **The test is psychometrically sound but group-level only.** The 18-item 3PL [[item-response-theory|IRT]] model fit well (RMSEA = .013, TLI = .987, CFI = .990, SRMSR = .021) with marginal reliability = .72 and KR-20 = .69, yet conditional reliability ranged from .55 at the 5th percentile to .89 at the 95th percentile.
-2. **Expert review established [[assessment-validity|content validity]].** Five experts reviewed the item pool in January 2026; the initial 21-item version reached an S-CVI-Ave of .96, and the retained 18 items retrospectively reached .99.
-3. **Knowledge and LLM perceptions barely co-vary.** GenAIT scores showed no significant association with perceived ease of use (ρ = .01) and a very small negative association with perceived usefulness (ρ = −.05).
-4. **Higher literacy went with less use.** General LLM use frequency correlated at ρ = −.16 and school-related use at ρ = −.19 with GenAIT scores, both small to medium negative effects.
+1. **The test is psychometrically sound but group-level only.** The 18-item 3PL [[item-response-theory|IRT]] model fit well and overall reliability was adequate, yet precision fell away at the low end of the trait, so the total score supports group description rather than individual decisions.
+2. **Expert review established [[assessment-validity|content validity]].** Five experts reviewed the item pool in January 2026; the initial 21-item version reached a high content validity index, and the retained 18 items reached an even higher one retrospectively.
+3. **Knowledge and LLM perceptions barely co-vary.** GenAIT scores showed no significant association with perceived ease of use and a very small negative association with perceived usefulness.
+4. **Higher literacy went with less use.** General LLM use frequency and school-related use both correlated negatively with GenAIT scores, at small to medium strength.
 5. **[[self-report-measures|Self-report]] instruments measure something different.** The authors argue that objective [[assessment|assessment]] captures real knowledge that perceived competence, shaped by [[metacognition|metacognitive]] calibration, does not.
-6. **The scale is mis-targeted for struggling students.** Conditional reliability exceeded the .70 benchmark only between θ = −0.27 and θ = 2.62, covering approximately 61% of students.
-7. **Students answered many items incorrectly.** Raw GenAIT scores averaged 8.35 of 18 (SD = 3.39), with the hardest technical items answered correctly by 19.9% to 48.1% of students.
+6. **The scale is mis-targeted for struggling students.** Precision cleared the conventional benchmark only across a middle band of the trait, covering roughly three in five students.
+7. **Students answered many items incorrectly.** Raw GenAIT scores averaged 8.35 of 18, and the hardest technical items were answered correctly by fewer than half the students.
 
 ## What GenAIT measures and how it was built
 
@@ -61,11 +61,11 @@ Both general and school-related LLM use frequency were negatively associated wit
 
 ## What this means for practice
 
-- **Instructors.** Teach foundational mechanisms, not just tool operation, because students answered many technical items incorrectly, with correct-response rates as low as 19.9% to 48.1% on the hardest technical items.
-- **Instructors.** Do not treat frequent [[llm|LLM]] use or confident [[self-assessment|self-assessment]] as evidence of understanding, since demonstrated knowledge correlated negatively with both general (ρ = −.16) and school-related (ρ = −.19) use frequency.
-- **Assessment designers.** Use GenAIT for group-level research and description of aggregate response patterns, and avoid high-stakes individual classification given reliability of .72 and precision that is uneven across the trait.
+- **Instructors.** Teach foundational mechanisms, not just tool operation, because students answered many technical items incorrectly, with fewer than half answering the hardest technical items correctly.
+- **Instructors.** Do not treat frequent [[llm|LLM]] use or confident [[self-assessment|self-assessment]] as evidence of understanding, since demonstrated knowledge correlated negatively with both general and school-related use frequency.
+- **Assessment designers.** Use GenAIT for group-level research and description of aggregate response patterns, and avoid high-stakes individual classification given only moderate reliability and precision that is uneven across the trait.
 - **Assessment designers.** Report any literacy score alongside its criterion, and treat [[self-report-measures|self-report]] and objective scores as measuring different constructs rather than interchangeable ones.
-- **Instructional designers.** Build [[scaffolding|scaffolding]] that addresses conceptual gaps directly, because the pilot data showed that a knowledge measure can diverge sharply from how students rate their own competence.
+- **Curriculum designers.** Build [[scaffolding|scaffolding]] that addresses conceptual gaps directly, because the pilot data showed that a knowledge measure can diverge sharply from how students rate their own competence.
 
 ## Limitations
 

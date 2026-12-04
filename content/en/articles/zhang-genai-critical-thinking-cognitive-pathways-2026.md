@@ -1,6 +1,6 @@
 ---
 title: "Competing cognitive pathways associated with generative AI tool use and self-reported critical thinking in higher education"
-created: "2026-11-27T09:45:00-05:00"
+created: "2026-11-27T09:14:21-05:00"
 updated: "2026-11-27T09:45:00-05:00"
 published: "2026-11-26"
 type: article

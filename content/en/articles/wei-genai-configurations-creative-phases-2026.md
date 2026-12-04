@@ -25,15 +25,15 @@ foundations: [design-thinking]
 assessment: [learning-gains]
 methods: [quantitative-research]
 ---
-> **Synthesis:** As [[generative-ai|generative AI]] tools move into creative classrooms, the question has shifted from whether to use them to which configuration helps at which stage of the creative process. This randomized 2 x 2 experiment assigned 120 art and design students (30 per condition) to four AI sequences — Text-to-Text, Text-to-Image, Image-to-Text, Image-to-Image — across divergent exploration and convergent development. Text-based AI during divergence produced higher divergent creative performance than image-generative AI (mean difference = 0.823, Holm-adjusted p < 0.001), whereas image-generative AI during convergence improved Aesthetic Quality only at the unadjusted level (difference = 0.493, p = 0.026). The hypothesized Text-to-Image sequence did not significantly outperform alternatives in Overall Creative Performance (contrast = 0.066, p = 0.671) but did raise baseline-adjusted immediate post-task knowledge (contrast = 1.478, 95% CI [1.050, 1.906], p < 0.001). The findings reposition [[creativity|creativity]], [[design-thinking|design thinking]], and [[learning-gains|learning gains]] within an outcome-contingent view of AI orchestration for [[arts-and-media-education|art and design education]].
+> **Synthesis:** As [[generative-ai|generative AI]] tools move into creative classrooms, the question has shifted from whether to use them to which configuration helps at which stage of the creative process. This randomized 2 x 2 experiment assigned 120 art and design students (30 per condition) to four AI sequences — Text-to-Text, Text-to-Image, Image-to-Text, Image-to-Image — across divergent exploration and convergent development. Text-based AI during divergence produced clearly higher divergent creative performance than image-generative AI, whereas image-generative AI during convergence improved aesthetic quality only before the correction for multiple comparisons. The hypothesized Text-to-Image sequence did not significantly outperform the alternatives in overall creative performance, but it did raise baseline-adjusted immediate post-task knowledge. The findings reposition [[creativity|creativity]], [[design-thinking|design thinking]], and [[learning-gains|learning gains]] within an outcome-contingent view of AI orchestration for [[arts-and-media-education|art and design education]].
 
 ## Key Findings
 1. In a randomized 2 x 2 between-subjects experiment, 120 art and design students (30 per condition) completed a standardized cultural-heritage chromatic reconstruction task.
 2. The four configurations were crossed across divergent exploration and convergent development, with primary hypothesis tests evaluated using Holm correction.
-3. Text-based AI during divergence produced higher divergent creative performance than image-generative AI (mean difference = 0.823, Holm-adjusted p < 0.001).
-4. Image-generative AI during convergence yielded higher Aesthetic Quality at the unadjusted level (difference = 0.493, p = 0.026), but not after Holm correction (adjusted p = 0.052).
-5. The hypothesized Text-to-Image sequence did not significantly outperform alternatives in Overall Creative Performance (contrast = 0.066, p = 0.671), and the factorial interaction was nonsignificant (p = 0.541).
-6. Text-to-Image achieved higher baseline-adjusted immediate post-task knowledge scores (contrast = 1.478, 95% CI [1.050, 1.906], p < 0.001), with no significant cross-phase interaction (p = 0.404).
+3. Text-based AI during divergence produced clearly higher divergent creative performance than image-generative AI.
+4. Image-generative AI during convergence yielded higher aesthetic quality before the correction for multiple comparisons, but not after it.
+5. The hypothesized Text-to-Image sequence did not significantly outperform the alternatives in overall creative performance, and the interaction between the two phases was not significant.
+6. Text-to-Image achieved higher baseline-adjusted immediate post-task knowledge scores, with no significant interaction across phases.
 
 ## The phase-matching hypothesis
 
@@ -53,8 +53,8 @@ The authors interpret these results as an outcome-contingent account of [[human-
 
 ## What this means for practice
 
-- **Instructors.** Use dialogic text-based AI during divergent exploration — fluency, flexibility, and originality all improved (mean difference = 0.823) — but do not assume phase gains compound into a superior final product.
-- **Curriculum designers.** Treat text-then-image sequencing as a provisional design hypothesis: it predicted immediate post-task knowledge (contrast = 1.478) but not Overall Creative Performance (contrast = 0.066), so match tools to the outcome you intend to move.
+- **Instructors.** Use dialogic text-based AI during divergent exploration, where fluency, flexibility, and originality all improved, but do not assume phase gains compound into a superior final product.
+- **Curriculum designers.** Treat text-then-image sequencing as a provisional design hypothesis: it predicted immediate post-task knowledge but not overall creative performance, so match tools to the outcome you intend to move.
 - **Researchers.** Report creative and knowledge outcomes separately, and test adaptive or educator-directed orchestration directly; the fixed sequences examined here do not evaluate it.
 
 ## Limitations

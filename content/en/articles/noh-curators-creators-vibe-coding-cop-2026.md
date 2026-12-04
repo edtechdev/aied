@@ -1,6 +1,6 @@
 ---
 title: "When curators become creators: A community of practice approach to vibe coding for teacher designers"
-created: "2026-11-29T07:00:00-05:00"
+created: "2026-11-29T06:49:31-05:00"
 updated: "2026-11-29T07:00:00-05:00"
 type: article
 authors: ["Noh, I.", "Narayan, V."]

@@ -44,10 +44,10 @@ This essay adds a **procedural epistemology** for AI-assisted [[qualitative-rese
 ## What this means for practice
 
 - **Researchers.** Log the full prompt–response sequence and the corpus version behind every LLM pass, because fluency makes a generated theme list look inevitable long before its evidentiary work has begun.
-- Pair each prevalence claim with a complete or explicitly sampled unit–topic record, keeping quotations verbatim and linked to stable record identifiers, and leave units that fit multiple topics, fit none, or contradict a topic visible rather than dropping them.
-- Record the successive semantic lenses through which the corpus was reorganized so a reader can retrace the path from raw responses to the finished claim, not only inspect the claim.
-- Keep warrant artifacts claim-relative: an exploratory map may need only a source-linked topic table and a saved model interaction, while a study touching identity or community representation calls for participant response or explicit counterexample tracking.
-- Report AI use as a pathway rather than a disclosure, stating which inferential moves the model made, which the researchers made, and where human judgment entered.
+- **Researchers.** Pair each prevalence claim with a complete or explicitly sampled unit–topic record, keeping quotations verbatim and linked to stable record identifiers, and leave units that fit multiple topics, fit none, or contradict a topic visible rather than dropping them.
+- **Researchers.** Record the successive semantic lenses through which the corpus was reorganized so a reader can retrace the path from raw responses to the finished claim, not only inspect the claim.
+- **Researchers.** Keep warrant artifacts claim-relative: an exploratory map may need only a source-linked topic table and a saved model interaction, while a study touching identity or community representation calls for participant response or explicit counterexample tracking.
+- **Researchers.** Report AI use as a pathway rather than a disclosure, stating which inferential moves the model made, which the researchers made, and where human judgment entered.
 
 ## Limitations
 

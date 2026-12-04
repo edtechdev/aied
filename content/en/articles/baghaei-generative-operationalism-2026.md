@@ -48,10 +48,10 @@ This is why the authors treat [[automated-question-generation|automated question
 
 ## What this means for practice
 
-- **Assessment designers:** Write the construct specification before you prompt. Facets, response processes, population and irrelevant variance belong in the brief; a generated pool that cannot be mapped back to them is a draft lexicon, not an item bank.
-- **Assessment designers:** Audit for paraphrase families before trusting reliability. Sort generated items by semantic similarity and read the clusters; a cluster of near-identical stems is coverage lost, however high the coefficient.
-- **Researchers:** Report the generation procedure as part of the validity argument. If the model supplied the operationalization, say so, and treat post-hoc psychometrics as description rather than as warrant.
-- **Developers:** Expose provenance in the tool. Item generators that show the facet, the construct-irrelevant features the item controls for, and the specification they were given make review possible; those that show only a score do not.
+- **Assessment designers.** Write the construct specification before you prompt. Facets, response processes, population and irrelevant variance belong in the brief; a generated pool that cannot be mapped back to them is a draft lexicon, not an item bank.
+- **Assessment designers.** Audit for paraphrase families before trusting reliability. Sort generated items by semantic similarity and read the clusters; a cluster of near-identical stems is coverage lost, however high the coefficient.
+- **Researchers.** Report the generation procedure as part of the validity argument. If the model supplied the operationalization, say so, and treat post-hoc psychometrics as description rather than as warrant.
+- **Assessment designers.** Require provenance in the tool. Item generators that show the facet, the construct-irrelevant features the item controls for, and the specification they were given make review possible; those that show only a score do not.
 
 ## Limitations
 

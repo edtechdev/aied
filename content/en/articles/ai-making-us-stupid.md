@@ -56,10 +56,10 @@ Notably, the article **cites the PNAS [[guardrails|guardrails]] paper** (Bastani
 ## What this means for practice
 
 - **Instructors.** Keep students in the cognitive loop: when AI is permitted on practice, require them to review or explain the AI's solution, or ask for a hint rather than an answer, because the form of the offloading — not its presence — determines whether the skill survives.
-- Prefer tutor-style assistance over answer-giving. In the high-school math study the authors cite, a tool that solved the practice problems raised practice scores but lowered scores on a later no-AI test, while a tutor designed to probe knowledge and fill gaps left students no worse than those who never had AI.
-- Assess the specific skill with AI withdrawn. Performance during AI-supported practice is an unreliable proxy; the endoscopy evidence the authors cite — adenoma detection falling from 28.4% to 22.4% when the tool was unavailable — shows how quickly a supported skill decays.
-- Name the one skill each assignment is meant to build and protect it from offloading, since the costs appear limited to the skills actually offloaded rather than spread across basic cognitive ability.
-- Build in metacognitive checks against source-monitoring error, so students can tell whether an insight came from their own reasoning or from the model.
+- **Instructors.** Prefer tutor-style assistance over answer-giving. In the high-school math study the authors cite, a tool that solved the practice problems raised practice scores but lowered scores on a later no-AI test, while a tutor designed to probe knowledge and fill gaps left students no worse than those who never had AI.
+- **Assessment designers.** Assess the specific skill with AI withdrawn. Performance during AI-supported practice is an unreliable proxy; the endoscopy evidence the authors cite — adenoma detection falling from 28.4% to 22.4% when the tool was unavailable — shows how quickly a supported skill decays.
+- **Instructors.** Name the one skill each assignment is meant to build and protect it from offloading, since the costs appear limited to the skills actually offloaded rather than spread across basic cognitive ability.
+- **Instructors.** Build in metacognitive checks against source-monitoring error, so students can tell whether an insight came from their own reasoning or from the model.
 
 ## Limitations
 

@@ -56,10 +56,10 @@ The cluster results sharpen this. Agnostics were the majority at 58%, and the pa
 
 ## What this means for practice
 
-- **Instructors:** treat an AI mention in an app description as a claim to verify, not a quality signal. Ask what the model does, what it was trained on, and whether the app's feedback or curriculum content has been checked for accuracy.
-- **Administrators:** do not assume staff will screen GenAI-enabled apps on their own. Provide short evaluation checklists and a procurement route that surfaces AI use, data handling and evidence of learning.
-- **Designers:** disclosure alone will not win or lose adoptions. If GenAI supports a documented [[pedagogy|pedagogical]] function, say which one and show the evidence; generic AI branding produced no download advantage in either study.
-- **Researchers:** test disclosure effects in real app stores, where quality varies and companies may not disclose AI use at all. The present null-to-small effects come from uniformly well-designed stimuli.
+- **Instructors.** Treat an AI mention in an app description as a claim to verify, not a quality signal. Ask what the model does, what it was trained on, and whether the app's feedback or curriculum content has been checked for accuracy.
+- **Administrators.** Do not assume staff will screen GenAI-enabled apps on their own. Provide short evaluation checklists and a procurement route that surfaces AI use, data handling and evidence of learning.
+- **Designers.** Disclosure alone will not win or lose adoptions. If GenAI supports a documented [[pedagogy|pedagogical]] function, say which one and show the evidence; generic AI branding produced no download advantage in either study.
+- **Researchers.** Test disclosure effects in real app stores, where quality varies and companies may not disclose AI use at all. The present null-to-small effects come from uniformly well-designed stimuli.
 
 ## Limitations
 

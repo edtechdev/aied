@@ -1,6 +1,6 @@
 ---
 title: "Engagement Profiles in AI-Assisted ESAP: Associations with AI Use Indicators and Speaking Performance"
-created: "2026-11-27T15:00:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T15:00:00-05:00"
 type: article
 published: "2026-10-27"

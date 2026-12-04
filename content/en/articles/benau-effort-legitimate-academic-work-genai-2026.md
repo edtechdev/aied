@@ -58,11 +58,11 @@ For [[assessment|assessment]], this points away from [[ai-detection|detection]] 
 
 ## What this means for practice
 
-- **Instructors:** examine the assignment's purpose before banning or permitting a tool. If the process is the learning, say so and assess the process; if the product is what matters, effort norms are doing work that the criteria should be doing.
-- **Instructors:** teach students to claim their output. Disclosure plus the ability to explain and defend a submission is a defensible boundary, and it is teachable in a way that "don't use AI" is not.
-- **Faculty developers:** surface the effort norm explicitly in AI workshops. The discomfort many faculty report is a moral response to a norm nobody has stated, and naming it makes the policy conversation possible.
-- **Administrators:** apply one standard to machine and human assistance. If hiring a copyeditor or consulting a statistician is legitimate, the justification has to rest on ownership and disclosure rather than on the identity of the helper.
-- **Researchers:** treat moral discomfort around AI use as data. Shame, guilt and imposture feelings are documented responses, and their presence shapes disclosure behavior and therefore what any AI-use study can measure.
+- **Instructors.** Examine the assignment's purpose before banning or permitting a tool. If the process is the learning, say so and assess the process; if the product is what matters, effort norms are doing work that the criteria should be doing.
+- **Instructors.** Teach students to claim their output. Disclosure plus the ability to explain and defend a submission is a defensible boundary, and it is teachable in a way that "don't use AI" is not.
+- **Faculty developers.** Surface the effort norm explicitly in AI workshops. The discomfort many faculty report is a moral response to a norm nobody has stated, and naming it makes the policy conversation possible.
+- **Administrators.** Apply one standard to machine and human assistance. If hiring a copyeditor or consulting a statistician is legitimate, the justification has to rest on ownership and disclosure rather than on the identity of the helper.
+- **Researchers.** Treat moral discomfort around AI use as data. Shame, guilt and imposture feelings are documented responses, and their presence shapes disclosure behavior and therefore what any AI-use study can measure.
 
 ## Limitations
 

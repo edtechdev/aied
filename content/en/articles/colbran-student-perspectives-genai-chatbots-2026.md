@@ -37,10 +37,10 @@ This paper gives the knowledge base rich, real-world evidence on [[student-ai-in
 
 ## What this means for practice
 
-- **Instructors.** Design chatbot availability around 24/7 needs: over a third of interactions (36.8%) occurred after hours, which matters most for online and distance learners.
-- **Designers.** Reconsider intrusive entry points, since usability and especially the pop-up design was the largest non-use theme at 23%.
-- Target [[ai-literacy|AI literacy]] rather than general digital proficiency, which was associated with willingness and confidence to use chatbots far more weakly than AI familiarity.
-- State assessment rules inside the tool, because fear of breaching [[academic-integrity|academic integrity]] was a named reason for non-use.
+- **Instructors.** Design chatbot availability around 24/7 needs: over a third of interactions happened after hours, which matters most for online and distance learners.
+- **Instructional designers.** Reconsider intrusive entry points, since usability and especially the pop-up design was the largest non-use theme, named by nearly a quarter of non-users.
+- **Curriculum designers.** Target [[ai-literacy|AI literacy]] rather than general digital proficiency, which was associated with willingness and confidence to use chatbots far more weakly than AI familiarity.
+- **Instructors.** State assessment rules inside the tool, because fear of breaching [[academic-integrity|academic integrity]] was a named reason for non-use.
 
 ## Limitations
 

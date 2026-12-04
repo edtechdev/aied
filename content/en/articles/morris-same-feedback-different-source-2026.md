@@ -61,11 +61,11 @@ The authors are careful about this. Believability was not manipulated, so the co
 
 ## What this means for practice
 
-- **Instructors:** Label AI-written feedback as AI-written. Students who were told the truth worked and produced at a normal level; students who caught a false human label withdrew.
-- **Instructors:** Treat the delay before feedback as part of the design. A pause changed what students produced even though nobody was told about it.
-- **Designers:** Tune timing for output quality and attribution for effort, and do not bundle them inside a human-like wrapper that hides the credibility risk.
-- **Administrators:** Promise human feedback only where a person has really reviewed the work. The benefit attached to believed presence, not to the wording of a label.
-- **Researchers:** Measure whether students believe the attribution, not only what they were assigned. Averaging believers with non-believers hides both the benefit and the cost.
+- **Instructors.** Label AI-written feedback as AI-written. Students who were told the truth worked and produced at a normal level; students who caught a false human label withdrew.
+- **Instructors.** Treat the delay before feedback as part of the design. A pause changed what students produced even though nobody was told about it.
+- **Designers.** Tune timing for output quality and attribution for effort, and do not bundle them inside a human-like wrapper that hides the credibility risk.
+- **Administrators.** Promise human feedback only where a person has really reviewed the work. The benefit attached to believed presence, not to the wording of a label.
+- **Researchers.** Measure whether students believe the attribution, not only what they were assigned. Averaging believers with non-believers hides both the benefit and the cost.
 
 ## Limitations
 

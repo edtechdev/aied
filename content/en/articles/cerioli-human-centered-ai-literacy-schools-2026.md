@@ -64,11 +64,11 @@ The conclusion across all four is the report's most portable finding: infrastruc
 
 ## What this means for practice
 
-- **Policymakers:** legislate the timetable, not just the framework. Decide whether digital and AI literacy is its own subject, is integrated into existing ones or runs as cross-curricular projects, and state what it replaces.
-- **School and district leaders:** treat [[teacher-ai-competency|teacher confidence]] as infrastructure. In all four countries, anxiety about tools shaped whether anything was used at all.
-- **Teacher educators:** place training inside paid working time, beginning in initial teacher education and differentiated by subject and role rather than delivered as one generic AI course.
-- **Curriculum designers:** build AI literacy on media and information literacy rather than beside it, which is also how the PISA 2029 assessment will treat it.
-- **Funders:** prefer multi-year, recurrent commitments. Political cycles are shorter than the time teacher training and evaluation need to show effects.
+- **Administrators.** Legislate the timetable, not just the framework. Decide whether digital and AI literacy is its own subject, is integrated into existing ones or runs as cross-curricular projects, and state what it replaces.
+- **Program leaders.** Treat [[teacher-ai-competency|teacher confidence]] as infrastructure. In all four countries, anxiety about tools shaped whether anything was used at all.
+- **Faculty developers.** Place training inside paid working time, beginning in initial teacher education and differentiated by subject and role rather than delivered as one generic AI course.
+- **Curriculum designers.** Build AI literacy on media and information literacy rather than beside it, which is also how the PISA 2029 assessment will treat it.
+- **Administrators.** Prefer multi-year, recurrent commitments. Political cycles are shorter than the time teacher training and evaluation need to show effects.
 
 ## Limitations
 

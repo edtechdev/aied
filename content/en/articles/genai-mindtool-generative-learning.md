@@ -52,10 +52,10 @@ The authors extend A2-GLD into an **agentic workflow** that assigns each phase a
 ## What this means for practice
 
 - **Instructors.** Assign GenAI a mindtool role tied to a named generative strategy — summarizing, mapping, drawing, imagining, self-testing, self-explaining, teaching, or enacting — so the AI supports [[learning-design|knowledge construction]] instead of producing the finished product.
-- **Designers.** Sequence activities through the five A2-GLD phases (Prime the learning task, Enact or Visualize, Explain with AI, Human Scaffolding, Reflect and Transfer) and keep the instructor present in the Human Scaffolding phase, where AI-student artifacts are reviewed, peer discussion is facilitated, and [[metacognition|metacognitive]] prompts are embedded.
+- **Curriculum designers.** Sequence activities through the five A2-GLD phases (Prime the learning task, Enact or Visualize, Explain with AI, Human Scaffolding, Reflect and Transfer) and keep the instructor present in the Human Scaffolding phase, where AI-student artifacts are reviewed, peer discussion is facilitated, and [[metacognition|metacognitive]] prompts are embedded.
 - **Faculty developers.** Prepare teachers to configure a "primed" GenAI tool for one specific activity rather than defaulting to a general chatbot; most current student use clusters around search, content generation, and editing, including a 16-country survey (n = 3839) where 86% of higher-education students reported using GenAI.
-- Scaffold advanced generative strategies so they reach all learners — partially completed concept maps and metacognitive prompts — because the fit of a strategy with learners' age and cognitive capacity determines whether it helps.
-- Keep the learner's own generation non-negotiable: route AI output into revision and self-explanation rather than substitution, protecting the [[creativity|creativity]] and reasoning the activity is designed to develop and the [[transfer-of-learning|transfer]] it targets.
+- **Instructors.** Scaffold advanced generative strategies so they reach all learners — partially completed concept maps and metacognitive prompts — because the fit of a strategy with learners' age and cognitive capacity determines whether it helps.
+- **Curriculum designers.** Keep the learner's own generation non-negotiable: route AI output into revision and self-explanation rather than substitution, protecting the [[creativity|creativity]] and reasoning the activity is designed to develop and the [[transfer-of-learning|transfer]] it targets.
 
 ## Limitations
 

@@ -58,11 +58,11 @@ Mapping to CACREP domains shows where the field has concentrated and where it ha
 
 ## What this means for practice
 
-- **Treat simulated clients as a supplement, not a substitute.** The literature consistently positions AI as supplementary to supervised practice, but no study has tested that positioning.
-- **Write culture into the prompt deliberately.** The default is neutrality, so cultural competence will not emerge from unstructured practice.
-- **Do not deploy AI for crisis or risk assessment without evidence.** This is the least studied and most consequential scenario in the corpus.
-- **Measure competence, not perceptions.** The field needs validated pre/post skills measures and transfer to practicum before claims about training effectiveness can be made.
-- **Use a counselor development model to design sequences.** Specifying what AI practice adds at each developmental stage would make studies comparable.
+- **Instructors.** Treat simulated clients as a supplement, not a substitute. The literature consistently positions AI as supplementary to supervised practice, but no study has tested that positioning.
+- **Instructors.** Write culture into the prompt deliberately. The default is neutrality, so cultural competence will not emerge from unstructured practice.
+- **Program designers.** Do not deploy AI for crisis or risk assessment without evidence. This is the least studied and most consequential scenario in the corpus.
+- **Researchers.** Measure competence, not perceptions. The field needs validated pre/post skills measures and transfer to practicum before claims about training effectiveness can be made.
+- **Curriculum designers.** Use a counselor development model to design sequences. Specifying what AI practice adds at each developmental stage would make studies comparable.
 
 ## Limitations
 

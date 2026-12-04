@@ -13,7 +13,7 @@ confidence: high
 discipline: [medical education, nursing education]
 ---
 
-> **Synthesis:** **AI perceptions and career anxiety among health sciences students** — a cross-sectional study of **821 health sciences students** across Turkish universities showing a moderate, positive, significant correlation (r = 0.233, p < 0.001) between **[[anxiety-and-stress|AI anxiety]] and job search anxiety**; AI anxiety remained a significant predictor of job search anxiety even after controlling socio-demographic variables (β = 0.234, p < 0.001).
+> **Synthesis:** **AI perceptions and career anxiety among health sciences students** — a cross-sectional study of **821 health sciences students** across Turkish universities showing a moderate, positive association between **[[anxiety-and-stress|AI anxiety]] and job search anxiety**; AI anxiety remained a significant predictor of job search anxiety even after controlling for socio-demographic variables.
 
 Dağ, Nal, Topuz, Kılınç, Demir, & Bektaş (2026) extend the career-anxiety evidence base to **[[medical-education|health professions]]**, showing that AI anxiety is not merely an attitude toward technology but a psychological factor shaping students' perceptions of their professional futures and fear of unemployment. This is the fourth empirical career-anxiety study linked to the [[career-development-and-readiness|career development and readiness]] concept.
 
@@ -25,8 +25,8 @@ Dağ, Nal, Topuz, Kılınç, Demir, & Bektaş (2026) extend the career-anxiety e
 
 ## Key Findings
 
-- **AI anxiety predicts job search anxiety.** Moderate positive correlation (r = 0.233, p < 0.001); AI anxiety remained a significant predictor (β = 0.234, p < 0.001) even controlling for socio-demographics.
-- **Demographic effects:** income status (p = 0.011, β = −0.088) and educational attainment (p = 0.001, β = 0.208) significantly affected job search anxiety.
+- **AI anxiety predicts job search anxiety.** The correlation is moderate and positive, and AI anxiety remained a significant predictor even after controlling for socio-demographics.
+- **Demographic effects.** Income status and educational attainment both significantly affected job search anxiety, with a small effect for income and a larger one for educational attainment.
 - **Core conclusion:** AI anxiety is not merely a technology attitude but an important psychological factor shaping students' perceptions of their professional futures and fears of unemployment.
 
 ## What this means for practice

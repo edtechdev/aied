@@ -1,6 +1,6 @@
 ---
 title: "Enacting AI Literacy in Historical Inquiry Among Chinese Junior Secondary Students"
-created: "2026-11-27T14:30:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T14:30:00-05:00"
 type: article
 published: "2026-11-01"

@@ -64,11 +64,11 @@ Two boundaries are worth stating before the findings are generalized. The apprai
 
 ## What this means for practice
 
-- **Treat data handling as feedback design, not as paperwork.** Privacy uncertainty directly dampened engagement in this study, so state plainly what a tool retains about student writing before asking students to use it — the explanation is part of the intervention.
-- **Give the tool the work it is trusted with.** Language-level, broadly applicable revision comments are what students in this study authorized AI to provide; argument, structure at the level of the essay's purpose, and judgment about which problems matter first are where they wanted a teacher.
-- **Answer the volume problem with selection.** Because an unprompted model tends to comment on everything, add instructions or a review step that asks for the few most consequential revisions, rather than passing a full list to a student.
-- **Keep the human thread visible in the feedback workflow.** The goodwill gap was about relationship, not tone, so a warm-sounding comment from the tool does not close it; schedule the instructor's individual response rather than assuming the tool substitutes for it.
-- **Build the appraisal into instruction.** Asking students to say which feedback they will act on, and why, turns an implicit credibility judgment into [[feedback-literacy|feedback literacy]] and [[ai-literacy|critical AI literacy]] rather than leaving it tacit.
+- **Instructors.** Treat data handling as feedback design, not as paperwork. Privacy uncertainty directly dampened engagement in this study, so state plainly what a tool retains about student writing before asking students to use it — the explanation is part of the intervention.
+- **Instructors.** Give the tool the work it is trusted with. Language-level, broadly applicable revision comments are what students in this study authorized AI to provide; argument, structure at the level of the essay's purpose, and judgment about which problems matter first are where they wanted a teacher.
+- **Instructors.** Answer the volume problem with selection. Because an unprompted model tends to comment on everything, add instructions or a review step that asks for the few most consequential revisions, rather than passing a full list to a student.
+- **Instructors.** Keep the human thread visible in the feedback workflow. The goodwill gap was about relationship, not tone, so a warm-sounding comment from the tool does not close it; schedule the instructor's individual response rather than assuming the tool substitutes for it.
+- **Instructors.** Build the appraisal into instruction. Asking students to say which feedback they will act on, and why, turns an implicit credibility judgment into [[feedback-literacy|feedback literacy]] and [[ai-literacy|critical AI literacy]] rather than leaving it tacit.
 
 ## Limitations
 

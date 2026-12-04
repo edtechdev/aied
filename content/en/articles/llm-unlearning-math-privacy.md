@@ -34,10 +34,10 @@ Online mathematics learning platforms increasingly adopt LLMs for scalable, on-d
 ## What this means for practice
 
 - **Software developers.** Treat post-hoc unlearning as a complement to data curation rather than a substitute for it: models pretrained on data where detected PII had already been removed still generated non-trivial PII-containing responses (clean-data baselines 13.9%, 11.5%, and 16.5%).
-- Order the unlearning stages harmful-content-first, then PII, and treat that order as a design decision rather than a detail: the harmful→PII sequence cut PII-containing output to 0.1% across all three models, against 1.0% (Llama-1), 1.8% (Llama-2), and 0.2% (GPT-J) for the PII→harmful order.
-- Re-verify downstream utility in your own pipeline before shipping, using the single-label and multi-label [[math-education|math]] classification tasks the study applied: unlearned F1 stayed near 0.80–0.84 (Llama-1 at 0.809 for both pre-trained and unlearned H→P at n = 100).
-- Calibrate the forget set instead of maximizing it; sensitivity analyses across 20K to 150K unlearning samples showed the PII reductions were robust but did not improve monotonically with more unlearning examples.
-- Guard against the failure mode of naive gradient-based unlearning, especially pure gradient ascent on the forget set, which can trigger catastrophic collapse such as sharp utility degradation and degenerate/gibberish outputs, and pair model-level mitigations with [[pedagogical-safety|pedagogical safety]] and [[governance|governance]] safeguards for [[k-12]] deployments.
+- **Software developers.** Order the unlearning stages harmful-content-first, then PII, and treat that order as a design decision rather than a detail: the harmful→PII sequence cut PII-containing output to 0.1% across all three models, against 1.0% (Llama-1), 1.8% (Llama-2), and 0.2% (GPT-J) for the PII→harmful order.
+- **Software developers.** Re-verify downstream utility in your own pipeline before shipping, using the single-label and multi-label [[math-education|math]] classification tasks the study applied: unlearned F1 stayed near 0.80–0.84 (Llama-1 at 0.809 for both pre-trained and unlearned H→P at n = 100).
+- **Software developers.** Calibrate the forget set instead of maximizing it; sensitivity analyses across 20K to 150K unlearning samples showed the PII reductions were robust but did not improve monotonically with more unlearning examples.
+- **Software developers.** Guard against the failure mode of naive gradient-based unlearning, especially pure gradient ascent on the forget set, which can trigger catastrophic collapse such as sharp utility degradation and degenerate/gibberish outputs, and pair model-level mitigations with [[pedagogical-safety|pedagogical safety]] and [[governance|governance]] safeguards for [[k-12]] deployments.
 
 ## Limitations
 

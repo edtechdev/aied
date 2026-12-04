@@ -29,10 +29,10 @@ source_depth: full text
 ## Key Findings
 
 1. Across two weeks, 130 undergraduates at one autonomous Singapore university worked in mixed-discipline groups on AI and Blockchain activities, some with ChatGPT and some without, producing 499 Miro notes for analysis.
-2. Non-STEM students reported significantly higher cognitive engagement than STEM students (Q = 7.08, p < .05, ξ = .19), with a post hoc difference of .64 regardless of ChatGPT condition.
-3. A medium interaction effect on physical engagement (Q = 9.87, p < .05, ξ = .41) showed STEM students more engaged with ChatGPT and non-STEM students more engaged without it.
+2. Non-STEM students reported significantly higher cognitive engagement than STEM students, a medium-sized difference that held regardless of ChatGPT condition.
+3. A medium interaction effect on physical engagement showed STEM students more engaged with ChatGPT and non-STEM students more engaged without it.
 4. Emotional engagement did not differ by ChatGPT condition or by STEM versus non-STEM background, indicating the divergence was specific to the physical and cognitive dimensions.
-5. Notes from the non-ChatGPT condition showed significantly higher diversity (Q = 2.02, p < .05, ξ = .34) and integration (Q = 3.46, p < .05, ξ = .25) than notes from the ChatGPT condition.
+5. Notes from the non-ChatGPT condition showed significantly higher diversity and integration than notes from the ChatGPT condition.
 6. Interdisciplinary learning quality did not differ between STEM and non-STEM students, and no interaction effects were found across its four dimensions of grounding, diversity, integration, and cognitive advancement.
 7. Integration scored lower than the other three dimensions across the sample, and the authors attribute the ChatGPT-related quality drop to reduced critical thinking or to added extraneous cognitive load.
 
@@ -57,8 +57,8 @@ Effects were estimated with robust ANOVA and robust two-way ANOVA using 20% trim
 ## What this means for practice
 
 - **Instructors.** Expect that a tool introduced to help everyone will land differently across disciplines, and plan targeted support for the students it disadvantages. If non-STEM students disengage physically when ChatGPT is present, pair the tool with explicit guidance so it functions as a collaborative partner rather than an answer provider.
-- **Course and program designers.** Build scaffolds into AI-supported interdisciplinary tasks so students generate and integrate ideas across fields instead of outsourcing that integration to the model.
-- **[[educational-technology-developers|Educational technology developers]].** Consider surfacing disciplinary context and [[prompt-engineering|prompting]] [[reflection|reflection]], since the study ties the quality drop to reduced critical thinking and to cognitive load imposed by the interface itself.
+- **Curriculum designers.** Build scaffolds into AI-supported interdisciplinary tasks so students generate and integrate ideas across fields instead of outsourcing that integration to the model.
+- **Program designers.** Consider surfacing disciplinary context and [[prompt-engineering|prompting]] [[reflection|reflection]], as [[educational-technology-developers|educational technology developers]] must, since the study ties the quality drop to reduced critical thinking and to cognitive load imposed by the interface itself.
 - **Researchers.** Treat disciplinary background as a variable in AI-in-education studies, not just a control, and measure it directly rather than through program enrollment.
 
 ## Limitations

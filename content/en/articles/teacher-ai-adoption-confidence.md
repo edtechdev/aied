@@ -30,19 +30,19 @@ The problem: many teachers struggle with adoption because of limited training, u
 
 ## Key Findings
 
-- Teachers reported strongly positive attitudes toward AI (mean = 4.92, SD = 0.86), low concern about adoption (mean = 2.14, SD = 0.89) and high confidence in using AI tools (mean = 4.72, SD = 0.89); confidence in handling technical issues was comparatively lower.
-- Perceived institutional support was strong (mean = 4.32, SD = 1.08), particularly access to devices, software and ethical guidelines, while support for internet reliability and infrastructure was only moderate.
-- **Support drove confidence.** Institutional support had a strong, significant positive effect on confidence (β = 0.537, p < 0.001); the model accounted for 47.6% of the variance in confidence (R² = 0.476) with strong overall fit (F = 87.35, p < 0.001).
-- **Concerns did not moderate.** Concerns did not significantly moderate the support–confidence relationship (β = 0.021, p = 0.661) and had no direct effect on confidence (β = −0.104, p = 0.625).
-- **Attitudes were driven by confidence, not support.** Confidence had a strong positive effect on attitudes (β = 0.855, p < 0.001); the direct effect of support on attitudes was not significant (β = 0.128, p = 0.106). Concerns neither predicted attitudes (β = 0.220, p = 0.151) nor moderated the support–attitude relationship (β = −0.047, p = 0.173). The model explained 74.2% of the variance in attitudes (R² = 0.742, F = 205.9, p < 0.001).
-- **Full mediation.** In the mediation model, support predicted confidence (β = 0.58, p < .001) and confidence predicted attitudes (β = 0.85, p < .001), but with confidence in the model the direct effect of support on attitudes became non-significant (β = 0.03, p = .385). The indirect effect through confidence (a × b = 0.4961) was significant on the Sobel test (z = 12.63, p < .001).
+- Teachers reported strongly positive attitudes toward AI, little concern about adopting it, and high confidence in using AI tools — all near the top of a five-point scale — though confidence in handling technical issues was comparatively lower.
+- Perceived institutional support was strong, particularly access to devices, software and ethical guidelines, while support for internet reliability and infrastructure was only moderate.
+- **Support drove confidence.** Institutional support had a strong, significant positive effect on confidence, and support explained just under half of the variation in confidence, with the model fitting well overall.
+- **Concerns did not moderate.** Concerns did not significantly moderate the support–confidence relationship and had no direct effect on confidence.
+- **Attitudes were driven by confidence, not support.** Confidence had a strong positive effect on attitudes, while the direct effect of support on attitudes was not significant. Concerns neither predicted attitudes nor moderated the support–attitude relationship. The model explained nearly three-quarters of the variation in attitudes.
+- **Full mediation.** In the mediation model, support predicted confidence and confidence predicted attitudes, but with confidence in the model the direct effect of support on attitudes became non-significant. The indirect effect through confidence was significant.
 
 ## What this means for practice
 
-- **Instructors.** Build fluency through hands-on use rather than reassurance: confidence had a strong positive effect on attitudes (β = 0.855, p < 0.001), while concerns neither predicted attitudes (β = 0.220, p = 0.151) nor moderated the support–attitude relationship (β = −0.047, p = 0.173).
-- **Faculty developers.** Treat institutional support as necessary but not sufficient: it improved attitudes chiefly by raising confidence (indirect effect a × b = 0.4961, z = 12.63, p < .001), while its direct effect on attitudes was non-significant (β = 0.128, p = 0.106), so structured [[educational-development|professional development]], mentoring and technical assistance matter more than tool provision.
+- **Instructors.** Build fluency through hands-on use rather than reassurance: confidence had a strong positive effect on attitudes, while concerns neither predicted attitudes nor moderated the support–attitude relationship.
+- **Faculty developers.** Treat institutional support as necessary but not sufficient: it improved attitudes chiefly by raising confidence, while its direct effect on attitudes was non-significant, so structured [[educational-development|professional development]], mentoring and technical assistance matter more than tool provision.
 - **Faculty developers.** Target the weakest confidence area directly, since confidence in handling technical issues was comparatively lower than general confidence in using AI tools.
-- **Administrators.** Embed [[ai-literacy|AI literacy]] in [[teacher-education|teacher education]] programs, because resistance more often reflects systemic support gaps than individual reluctance: support had a strong effect on confidence (β = 0.537, p < 0.001; R² = 0.476), while support for internet reliability and infrastructure was only moderate.
+- **Administrators.** Embed [[ai-literacy|AI literacy]] in [[teacher-education|teacher education]] programs, because resistance more often reflects systemic support gaps than individual reluctance: support had a strong effect on confidence and explained just under half of the variation in it, while support for internet reliability and infrastructure was only moderate.
 
 ## Limitations
 

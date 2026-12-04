@@ -1,6 +1,6 @@
 ---
 title: "Engage, understand, reflect, and learn: an exploratory qualitative study of AI-generated reflective visuals in students’ assessments"
-created: "2026-12-02T14:10:00-05:00"
+created: "2026-12-02T13:46:44-05:00"
 updated: "2026-12-02T14:10:00-05:00"
 type: article
 published: "2026-11-16"

@@ -62,10 +62,10 @@ A worked example makes the shift concrete. A second-year take-home project might
 
 ## What this means for practice
 
-- **Instructors:** rewrite each major brief as an assessment condition statement, naming the claim, the permitted AI use, the required evidence, and the threats to inference, so students know what the grade will mean.
-- **Assessment designers:** add one responsive channel to every artifact-heavy task, whether a two-minute code walkthrough, a small unseen modification, or a repair task, rather than relying on detection.
-- **Administrators:** plan evidence across a program instead of policing single assignments, and fund the staff time that oral audits and verification marking require.
-- **Researchers:** test whether evidence bundles actually support stronger inferences than final artifacts, since the paper offers an architecture and no validity evidence for the design as a whole.
+- **Instructors.** Rewrite each major brief as an assessment condition statement, naming the claim, the permitted AI use, the required evidence, and the threats to inference, so students know what the grade will mean.
+- **Assessment designers.** Add one responsive channel to every artifact-heavy task, whether a two-minute code walkthrough, a small unseen modification, or a repair task, rather than relying on detection.
+- **Administrators.** Plan evidence across a program instead of policing single assignments, and fund the staff time that oral audits and verification marking require.
+- **Researchers.** Test whether evidence bundles actually support stronger inferences than final artifacts, since the paper offers an architecture and no validity evidence for the design as a whole.
 
 ## Limitations
 

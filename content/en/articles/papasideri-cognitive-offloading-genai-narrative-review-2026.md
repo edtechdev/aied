@@ -62,10 +62,10 @@ The authors' conclusion is a qualified offloading-cost hypothesis. A metacogniti
 
 ## What this means for practice
 
-- **Instructors:** require an unaided attempt first — a draft, an estimate, an explanation — before the model is opened. Without one, there is nothing for the student to compare against.
-- **Instructional designers:** build justification into the task. Prompts that ask learners to defend or critique an answer reduced offloading and improved argument quality in the studies reviewed.
-- **Assessment designers:** grade the process. Drafts, reasoning steps and verification carry what the polished artifact cannot, and delayed retrieval tasks expose what offloading left unpracticed.
-- **Administrators and curriculum leads:** schedule AI-free practice rather than assuming students will choose it. The memory findings point to retrieval without the tool as the mechanism that repairs the gap.
+- **Instructors.** Require an unaided attempt first — a draft, an estimate, an explanation — before the model is opened. Without one, there is nothing for the student to compare against.
+- **Instructional designers.** Build justification into the task. Prompts that ask learners to defend or critique an answer reduced offloading and improved argument quality in the studies reviewed.
+- **Assessment designers.** Grade the process. Drafts, reasoning steps and verification carry what the polished artifact cannot, and delayed retrieval tasks expose what offloading left unpracticed.
+- **Administrators.** Working with curriculum leads, schedule AI-free practice rather than assuming students will choose it. The memory findings point to retrieval without the tool as the mechanism that repairs the gap.
 
 ## Limitations
 

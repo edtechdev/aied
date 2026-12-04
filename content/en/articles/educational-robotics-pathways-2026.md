@@ -59,8 +59,8 @@ Notably, the study is **qualitative** — it deliberately does not report quanti
 
 - **Curriculum designers.** Treat designing, play, and real-world troubleshooting as legitimate endpoints in robotics and AI curricula, not stepping stones toward real coding.
 - **Instructors.** Build material variability (wheel calibration, battery level, lighting, surface reflectivity) into the curriculum as intended content, since it drove students' reasoning about sensor and data limits.
-- Give students room to personalize code and explore features beyond the assignment; one student's sensor experiment produced the insight that the robot can only sense, not see.
-- Extend robotics activities into explicit [[ai-literacy|AI literacy]] discussion, for example why background clutter and lighting degrade an image-recognition model.
+- **Instructors.** Give students room to personalize code and explore features beyond the assignment; one student's sensor experiment produced the insight that the robot can only sense, not see.
+- **Instructors.** Extend robotics activities into explicit [[ai-literacy|AI literacy]] discussion, for example why background clutter and lighting degrade an image-recognition model.
 
 ## Limitations
 

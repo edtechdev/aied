@@ -57,10 +57,10 @@ Training used proximal policy optimization against [[simulating-students|simulat
 
 ## What this means for practice
 
-- **Instructors:** A rule such as "AI unlocks after two genuine attempts" reproduces the logic of the agent without any infrastructure, and it outperformed leaving the tool open in this study. Tell students the rule in advance, because some will otherwise treat failed attempts as a currency.
-- **Designers:** The decision rests on signals a tutor already logs — failed attempts, elapsed time and prior AI use in the session — so an access gate is cheap to add to an existing tutor or quiz.
-- **Administrators:** The result argues against both blanket bans and unrestricted defaults. Timing is a middle policy that needs no custom model and works with off-the-shelf tools.
-- **Researchers:** The fact that 43.2% of the timed-access group never used AI means part of the effect may be withholding rather than timing, and the paper's own next step is an ablation of the reward terms.
+- **Instructors.** A rule such as "AI unlocks after two genuine attempts" reproduces the logic of the agent without any infrastructure, and it outperformed leaving the tool open in this study. Tell students the rule in advance, because some will otherwise treat failed attempts as a currency.
+- **Program designers.** The decision rests on signals a tutor already logs — failed attempts, elapsed time and prior AI use in the session — so an access gate is cheap to add to an existing tutor or quiz.
+- **Administrators.** The result argues against both blanket bans and unrestricted defaults. Timing is a middle policy that needs no custom model and works with off-the-shelf tools.
+- **Researchers.** The fact that 43.2% of the timed-access group never used AI means part of the effect may be withholding rather than timing, and the paper's own next step is an ablation of the reward terms.
 
 ## Limitations
 

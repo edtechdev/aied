@@ -53,10 +53,10 @@ The paper's contribution to that argument is the observation that the second fam
 
 ## What this means for practice
 
-- **Instructors:** Diagnose the assignment before you add surveillance. If the task can be completed by a model, process artifacts, in-class writing and oral checks address the cause; monitoring addresses the symptom.
-- **Faculty developers:** Put instructor well-being on the agenda. It appears here as a stated reason instructors act, not as an incidental cost, and it is rarely in AI-policy workshops.
-- **Administrators:** Expect an equity argument, not only an integrity one. Instructors report the conflict between inclusive practice and enforcement, and policies that ignore it push the dilemma onto individual courses.
-- **Instructors:** Use detectors as triage, not as verdicts. The instructors in this sample who used them described them as prompts for a closer look.
+- **Instructors.** Diagnose the assignment before you add surveillance. If the task can be completed by a model, process artifacts, in-class writing and oral checks address the cause; monitoring addresses the symptom.
+- **Faculty developers.** Put instructor well-being on the agenda. It appears here as a stated reason instructors act, not as an incidental cost, and it is rarely in AI-policy workshops.
+- **Administrators.** Expect an equity argument, not only an integrity one. Instructors report the conflict between inclusive practice and enforcement, and policies that ignore it push the dilemma onto individual courses.
+- **Instructors.** Use detectors as triage, not as verdicts. The instructors in this sample who used them described them as prompts for a closer look.
 
 ## Limitations
 

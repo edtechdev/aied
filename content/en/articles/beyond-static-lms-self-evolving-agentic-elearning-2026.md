@@ -47,10 +47,10 @@ Capability evolution follows a controlled lifecycle: observe need from behaviora
 
 ## What this means for practice
 
-- **Instrument and modularize before automating.** Reliable data contracts, APIs, component registries and accessibility standards are prerequisites for credible capability evolution.
-- **Compose before you generate.** Reusing trusted versioned components is faster and easier to reverse than producing new code, which stays sandboxed until it passes assurance.
-- **Protect a stable core and keep humans on high-consequence calls.** Identity, records, assessment rules and privacy controls should not change silently, and grading or progression stays under [[human-in-the-loop-ai|human control]].
-- **Budget for forgetting.** Retirement, rollback and a ledger that preserves negative results are design features, since systems otherwise accumulate complexity.
+- **Administrators.** Instrument and modularize before automating. Reliable data contracts, APIs, component registries and accessibility standards are prerequisites for credible capability evolution.
+- **Program designers.** Compose before you generate. Reusing trusted versioned components is faster and easier to reverse than producing new code, which stays sandboxed until it passes assurance.
+- **Administrators.** Protect a stable core and keep humans on high-consequence calls. Identity, records, assessment rules and privacy controls should not change silently, and grading or progression stays under [[human-in-the-loop-ai|human control]].
+- **Program designers.** Budget for forgetting. Retirement, rollback and a ledger that preserves negative results are design features, since systems otherwise accumulate complexity.
 
 ## Limitations
 

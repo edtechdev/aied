@@ -58,11 +58,11 @@ What survives that caution is the structural argument, which does not depend on 
 
 ## What this means for practice
 
-- **Decompose the research workflow before designing mentorship.** Map stages, mark where AI may assist, and name the human checks that cannot be delegated.
+- **Program designers.** Decompose the research workflow before designing mentorship. Map stages, mark where AI may assist, and name the human checks that cannot be delegated.
 - **Pair in both directions deliberately.** Assign a tool-fluent intern or trainee to a disciplinary expert and give both explicit teaching responsibilities, rather than treating the trainee as support staff.
 - **Protect recurring contact.** Weekly studio hours carried the pattern in this pilot, and a bootcamp alone will not sustain workflow-level mentoring.
 - **Assess judgment, not tool use.** Ask trainees to defend evidence sufficiency, catch a planted error and explain a limitation, which are the capacities AI does not supply.
-- **For faculty developers, run this as a cohort program with a showcase.** The public artifact creates accountability, and the cross-disciplinary mix is what produced peer mentoring.
+- **Faculty developers.** Run this as a cohort program with a showcase. The public artifact creates accountability, and the cross-disciplinary mix is what produced peer mentoring.
 
 ## Limitations
 

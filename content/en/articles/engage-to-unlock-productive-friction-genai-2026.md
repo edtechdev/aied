@@ -29,7 +29,7 @@ source_depth: full text
 
 ## Key Findings
 
-1. Engagement-based unlocking redistributed effort: Engage-to-Unlock writers spent more time writing (M = 28.02 min versus 23.26 min under Standard Chatbot) and reported greater required effort (M = 5.15 versus 4.47), without increasing total task duration.
+1. Engagement-based unlocking redistributed effort: Engage-to-Unlock writers spent more time writing (28 minutes versus 23 under Standard Chatbot) and reported greater required effort (5.15 versus 4.47 on the scale), without increasing total task duration.
 2. Evaluation became faster and equally accurate. Engage-to-Unlock participants completed the eight-item passage evaluation in 17.41 min, versus 22.21 min (Standard Chatbot) and 20.29 min (Time-Matched Unlock), while overall judgment accuracy stayed between 61.61% and 66.36%.
 3. Participants prompted more. Engage-to-Unlock participants submitted an average of 7.70 prompts, more than Time-Matched Unlock (5.40) and Standard Chatbot (3.35), with most interaction continuing in Teach-me mode even after Tell-me became available.
 4. Error classification improved once a flaw was detected (90.43% versus 78.12% under Standard Chatbot), but this advantage did not extend to statistically significant complete-diagnosis gains across all flawed passages.
@@ -54,7 +54,7 @@ The experiment's strongest test compares Engage-to-Unlock with a yoked Time-Matc
 - **Instructors.** Treat withholding generation as a design choice, not a ban: the study's friction reduced verbatim AI-text coverage in final essays (27.32% versus 47.16%) while keeping the assistant available for conversation, so writers still got support for retrieval, questioning, and reflection.
 - **Instructors.** Ask for a position and a supporting argument before generative help arrives. Requiring these two elements is what the mechanism gated on, and it front-loaded the sensemaking that participants later drew on to evaluate AI-generated content faster.
 - **Instructors.** Do not expect delayed access alone to do the work. The time-matched condition unlocked on schedule yet often opened before writers had articulated anything; design the trigger around evidence of engagement.
-- **[[educational-technology-developers|Educational technology developers]].** Consider [[adaptive-learning|adaptivity]] across capabilities rather than at the system level: the paper's boundary exposed one capability while leaving conversational assistance intact, and its authors suggest varying which capabilities are gated by expertise, task stakes, or demonstrated engagement.
+- **Educational technology developers.** Consider [[adaptive-learning|adaptivity]] across capabilities rather than at the system level, as [[educational-technology-developers|edtech developers]] must: the paper's boundary exposed one capability while leaving conversational assistance intact, and its authors suggest varying which capabilities are gated by expertise, task stakes, or demonstrated engagement.
 
 ## Limitations
 

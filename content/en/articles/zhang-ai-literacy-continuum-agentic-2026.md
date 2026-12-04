@@ -1,6 +1,6 @@
 ---
 title: "The AI literacy continuum: a developmental framework across generative, agentic, and prospective post-agentic contexts"
-created: "2026-12-01T09:40:00-05:00"
+created: "2026-12-01T09:25:09-05:00"
 updated: "2026-12-01T09:40:00-05:00"
 type: article
 published: "2026"

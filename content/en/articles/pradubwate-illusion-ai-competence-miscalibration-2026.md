@@ -50,11 +50,11 @@ The contribution is a vocabulary and a measurement agenda. Naming AI-O, AI-E and
 
 ## What this means for practice
 
-- **Instructors**: A [[curriculum-design|curriculum]] built only around prompting, tool selection and workflow integration strengthens the dimension whose success signals drive the faulty inference while leaving evaluation untouched. Teaching evaluation as the primary skill, with error-detection exercises on outputs seeded with plausible fabrications, targets the dimension that ordinary use never gives feedback on.
-- **Instructors**: Telling students about the risk is unlikely to work, because the illusion is sustained by an absence in the student's own experience. Students need to encounter their own miscalibration where the discrepancy is unambiguous.
-- **Assessment designers**: Measure the dimensions apart. Unassisted performance belongs alongside AI-assisted performance in the same course, and evaluative competence should be assessed through verification tasks with known ground truth rather than through confidence ratings.
-- **Instructional designers**: Interface features are the highest-leverage point the review identifies, through calibrated uncertainty display, source attribution, selective friction on high-stakes queries and forcing functions. The obstacle named is incentives rather than feasibility, since each of these reduces the fluency that drives adoption.
-- **Researchers**: The immediate need is an instrument battery assessing AI-O, AI-E and DT independently with confidence elicited for each, plus longitudinal designs, because single-session studies cannot address a cumulative mechanism.
+- **Instructors.** A [[curriculum-design|curriculum]] built only around prompting, tool selection and workflow integration strengthens the dimension whose success signals drive the faulty inference while leaving evaluation untouched. Teaching evaluation as the primary skill, with error-detection exercises on outputs seeded with plausible fabrications, targets the dimension that ordinary use never gives feedback on.
+- **Instructors.** Telling students about the risk is unlikely to work, because the illusion is sustained by an absence in the student's own experience. Students need to encounter their own miscalibration where the discrepancy is unambiguous.
+- **Assessment designers.** Measure the dimensions apart. Unassisted performance belongs alongside AI-assisted performance in the same course, and evaluative competence should be assessed through verification tasks with known ground truth rather than through confidence ratings.
+- **Instructional designers.** Interface features are the highest-leverage point the review identifies, through calibrated uncertainty display, source attribution, selective friction on high-stakes queries and forcing functions. The obstacle named is incentives rather than feasibility, since each of these reduces the fluency that drives adoption.
+- **Researchers.** The immediate need is an instrument battery assessing AI-O, AI-E and DT independently with confidence elicited for each, plus longitudinal designs, because single-session studies cannot address a cumulative mechanism.
 
 ## Limitations
 

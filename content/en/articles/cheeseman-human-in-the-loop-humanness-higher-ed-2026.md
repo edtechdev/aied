@@ -59,11 +59,11 @@ For administrators, the claim is that procedural measures alone are insufficient
 
 ## What this means for practice
 
-- **Faculty developers:** open AI professional development with the identity question — what in your work is not substitutable — before tool training. The framework treats that articulation as the buffer against disruption.
-- **Instructors:** treat ambivalence as a professional posture rather than a stage to get past. Holding both appraisals while making task-specific decisions is the model's definition of a considered position.
-- **Administrators:** count relational work. Office hours, mentorship and modeling of intellectual struggle are the activities the framework expects educators to intensify, and they are the ones workload models usually leave out.
-- **Department chairs:** watch for workload-driven burnout after AI adoption rather than treating resistance as the problem; the framework locates the risk in unsupported relational intensity.
-- **Researchers:** use the operationalizations as written. Each proposition names the design and the evidence that would weaken it, which makes the framework unusually easy to test and easy to falsify.
+- **Instructors.** Treat ambivalence as a professional posture rather than a stage to get past. Holding both appraisals while making task-specific decisions is the model's definition of a considered position.
+- **Faculty developers.** Open AI professional development with the identity question — what in your work is not substitutable — before tool training. The framework treats that articulation as the buffer against disruption.
+- **Administrators.** Count relational work. Office hours, mentorship and modeling of intellectual struggle are the activities the framework expects educators to intensify, and they are the ones workload models usually leave out.
+- **Department chairs.** Watch for workload-driven burnout after AI adoption rather than treating resistance as the problem; the framework locates the risk in unsupported relational intensity.
+- **Researchers.** Use the operationalizations as written. Each proposition names the design and the evidence that would weaken it, which makes the framework unusually easy to test and easy to falsify.
 
 ## Limitations
 

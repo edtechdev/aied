@@ -27,7 +27,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Liu et al. (2026) ask what happens to teachers after they adopt [[generative-ai|AI]], not whether they adopt it. With survey data from 1,661 primary and secondary school teachers in China and a serial mediation model grounded in [[theories-and-frameworks|Job Demands-Resources theory]], they find AI use positively associated with teaching performance: a direct path (β = 0.142) plus larger indirect paths through [[motivation|teacher enthusiasm]] and teaching engagement. The strongest route runs from use through enthusiasm, then engagement, to performance (β = 0.155, 37.08% of the total association). [[self-efficacy|Technological self-efficacy]] and school AI support both strengthen the AI-to-engagement link; where either is low, the link is not significant. The design is cross-sectional and self-reported, so the paper documents associations, not effects.
+> **Synthesis:** Liu et al. (2026) ask what happens to teachers after they adopt [[generative-ai|AI]], not whether they adopt it. With survey data from 1,661 primary and secondary school teachers in China and a serial mediation model grounded in [[theories-and-frameworks|Job Demands-Resources theory]], they find AI use positively associated with teaching performance: a small direct path plus larger indirect paths through [[motivation|teacher enthusiasm]] and teaching engagement. The strongest route runs from use through enthusiasm, then engagement, to performance, and accounts for just over a third of the total association. [[self-efficacy|Technological self-efficacy]] and school AI support both strengthen the AI-to-engagement link; where either is low, the link is not significant. The design is cross-sectional and self-reported, so the paper documents associations, not effects.
 
 ## Key Findings
 1. **AI use is associated with better teaching performance, mostly indirectly.** The direct link is small; most of the association runs through teacher enthusiasm and teaching engagement rather than straight from use to performance.
@@ -58,10 +58,10 @@ The authors read this through the resource interaction hypothesis: a job resourc
 
 ## What this means for practice
 
-- **Instructors:** Read your own enthusiasm as a diagnostic, not a mood. AI use related to performance mainly by raising enjoyment and interest first (β = 0.387) and effort second; if AI work feels like extra administration, the pathway is not running.
-- **Administrators:** Adoption counts are a weak success metric. The AI-to-engagement link held where teachers reported high school AI support (simple slope 0.108) and vanished where support was low (0.012) — training, technical help, and tolerance for failed experiments are the levers.
-- **Administrators:** Differentiate by confidence. Teachers low in self-efficacy showed no AI-to-engagement association (-0.020), so hands-on guidance and [[professional-training|professional development]] matter more than autonomy.
-- **Researchers:** Model the affective step. A two-mediator chain explained more of the association than either mediator alone (37.08% of the total effect); engagement-only models will understate why AI use changes practice.
+- **Instructors.** Read your own enthusiasm as a diagnostic, not a mood. AI use related to performance mainly by raising enjoyment and interest first and effort second; if AI work feels like extra administration, the pathway is not running.
+- **Administrators.** Adoption counts are a weak success metric. The AI-to-engagement link held where teachers reported high school AI support and vanished where support was low — training, technical help, and tolerance for failed experiments are the levers.
+- **Administrators.** Differentiate by confidence. Teachers low in self-efficacy showed no AI-to-engagement association, so hands-on guidance and [[professional-training|professional development]] matter more than autonomy.
+- **Researchers.** Model the affective step. A two-mediator chain explained more of the association than either mediator alone, about a third of the total effect; engagement-only models will understate why AI use changes practice.
 
 ## Limitations
 

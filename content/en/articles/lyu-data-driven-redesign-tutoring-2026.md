@@ -24,20 +24,20 @@ The core mechanism is making implicit or missing [[knowledge-tracing|knowledge c
 
 ## Key findings
 
-- **Learning gains did not differ by condition** (Redesigned mean gain 0.20 vs. Original 0.21, t(279) = −0.30, p = .760), despite both being substantial pre-to-post gains (d ≈ 0.57–0.64); the null held across units and interactions (ps > .20).
-- **Students using the Redesigned Tutor spent significantly more time productively engaged**: more logged-in time (47.7 vs. 39.3 min, t(235) = 2.44, p = .015) and more active non-idle time (38.9 vs. 31.6 min, t(234) = 4.62, p < .001), with idle time statistically identical.
-- **Practice was reallocated toward harder, newly identified skills** — practice was significantly more difficult (β = −0.10, p = .020), students received more opportunities overall (β = 0.30, p < .001), and new KCs received relatively more practice (β = 0.23, p = .041), though still less than established KCs (β = −0.74, p < .001).
-- **Total knowledge mastered increased**: iAFM estimates 7.61 vs. 6.03 skills (t(115) = 4.33, p < .001, dp = 0.40) and BKT estimates 8.96 vs. 7.30 (t(115) = 3.67, p < .001) — reflecting five additional skills covered, since average per-KC mastery did not differ (AFM 0.683 vs. 0.658, p = .270).
-- **The redesign did not significantly reduce overpractice beyond 80% mastery** (β = 0.16, p = .080; interaction β = 0.28, p = .083) — the adaptive selection's overpractice-reduction claim was not confirmed in this classroom context.
-- **Productivity gains were unit-specific**: completed steps differed significantly only in Unit 7.06 (β = 37.76, p = .001), the unit whose redesign simplified the interface rather than only the KC model; logged-in time rose 28% there vs. 16% in 7.05, 18% in one equation unit, and −4% in the other.
-- **Practice quantity likely constrained gains**: six 20-minute sessions across four units left AFM mastery below 70% in both conditions, and the post-test lacked items on the newly split interpolation skill — the authors attribute the null primarily to insufficient practice and outcome coverage, not redesign failure.
+- **Learning gains did not differ by condition.** Both groups made substantial pre-to-post gains, but the redesigned tutor left students at much the same level as the original, and the null held across units and interactions.
+- **Students using the redesigned tutor spent more time productively engaged.** They were logged in longer and worked more actively, while idle time was unchanged.
+- **Practice was reallocated toward harder, newly identified skills.** Practice was more difficult, students received more opportunities overall, and the newly split knowledge components drew relatively more practice — though still less than established ones.
+- **Total knowledge mastered increased.** Students covered five additional skills in the same class time, while average mastery per skill did not differ: a coverage effect, not a depth effect.
+- **The redesign did not significantly reduce overpractice beyond 80% mastery.** The adaptive selection's overpractice-reduction claim was not confirmed in this classroom context.
+- **Productivity gains were unit-specific.** Completed steps rose measurably only in Unit 7.06, the unit whose redesign simplified the interface rather than only the knowledge-component model.
+- **Practice quantity likely constrained gains.** Six 20-minute sessions across four units left mastery below 70% in both conditions, and the post-test lacked items on the newly split interpolation skill — the authors attribute the null primarily to insufficient practice and outcome coverage, not redesign failure.
 
 ## What this means for practice
 
-- **For [[educational-technology-developers|educational software developers]]:** the method transfers to content nobody pre-selected for improvement. The three-step loop — KC-model refinement from learning curves, task/scaffolding redesign, adaptive problem selection with mastered-step skipping — is implementable with existing DataShop tooling and is the article's practical contribution.
-- **For evaluation design:** pair process measures with post-test items that cover newly split skills, or a genuine improvement will read as a null. The missing interpolation item is the paper's own cautionary example.
-- **For practitioners interpreting null results:** "no learning-gain difference" is not "redesign failed" — check practice dose first. Six 20-minute sessions could not carry either condition to mastery; most deployed tutors may offer less.
-- **For researchers:** the per-KC mastery null alongside the total-mastery gain is a coverage effect, not a depth effect — report both. The overpractice-reduction null (p = .080) is a hypothesis worth re-testing at higher power rather than treating as settled.
+- **Program designers.** For [[educational-technology-developers|edtech developers]] building or rebuilding a tutor, the method transfers to content nobody pre-selected for improvement. The three-step loop — KC-model refinement from learning curves, task/scaffolding redesign, adaptive problem selection with mastered-step skipping — is implementable with existing DataShop tooling and is the article's practical contribution.
+- **Assessment designers.** Pair process measures with post-test items that cover newly split skills, or a genuine improvement will read as a null. The missing interpolation item is the paper's own cautionary example.
+- **Program leaders.** "No learning-gain difference" is not "redesign failed" — check practice dose first. Six 20-minute sessions could not carry either condition to mastery; most deployed tutors may offer less.
+- **Researchers.** The per-KC mastery null alongside the total-mastery gain is a coverage effect, not a depth effect — report both. The overpractice-reduction null is a hypothesis worth re-testing at higher power rather than treating as settled.
 
 ## Limitations
 

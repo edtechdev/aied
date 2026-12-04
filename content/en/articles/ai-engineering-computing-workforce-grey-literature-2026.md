@@ -10,7 +10,7 @@ audience: [administrators, instructors]
 research_method: [interviews]
 discipline: [engineering education, stem education, cs education]
 level: [higher ed]
-sources: ['raw/papers/ai-engineering-computing-workforce-gray-literature-2026.md']
+sources: ['raw/papers/ai-engineering-computing-workforce-grey-literature-2026.md']
 confidence: high
 institutions: [governance]
 methods: [meta-analysis-systematic-review]

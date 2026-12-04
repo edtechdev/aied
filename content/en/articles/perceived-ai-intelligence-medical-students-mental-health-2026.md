@@ -25,15 +25,15 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Chen and colleagues tested a serial mediation model in which perceived AI assistant intelligence predicts medical students' [[well-being|mental health]] through learning goal progress and academic anxiety, with [[ai-literacy|AI literacy]] as a moderator. The paper uses two studies in China: a cross-sectional survey of 721 medical students and an experiment in which 398 medical students were randomly assigned to a higher-capability (GPT-4) or lower-capability (GPT-3.5) AI assistant for a medical paragraph-revision task. In the survey, perceived intelligence positively predicted study goal progress (B = 0.512), and the serial indirect path to mental health through goal progress and [[anxiety-and-stress|anxiety and stress]] was significant (B = 0.098, 95% CI [0.071, 0.129]); AI literacy strengthened the intelligence-to-progress link (B = 0.155). The experiment reproduced the pattern, but its outcomes were measured immediately after a brief task, and the survey is cross-sectional, so no causal direction is established.
+> **Synthesis:** Chen and colleagues tested a serial mediation model in which perceived AI assistant intelligence predicts medical students' [[well-being|mental health]] through learning goal progress and academic anxiety, with [[ai-literacy|AI literacy]] as a moderator. The paper uses two studies in China: a cross-sectional survey of 721 medical students and an experiment in which 398 medical students were randomly assigned to a higher-capability (GPT-4) or lower-capability (GPT-3.5) AI assistant for a medical paragraph-revision task. In the survey, perceived intelligence positively predicted study goal progress, and the serial path to mental health through goal progress and [[anxiety-and-stress|anxiety and stress]] was significant; AI literacy strengthened the intelligence-to-progress link. The experiment reproduced the pattern, but its outcomes were measured immediately after a brief task, and the survey is cross-sectional, so no causal direction is established.
 
 ## Key Findings
 
-1. **Perceived AI assistant intelligence predicted study goal progress.** In the survey of 721 students the path was significant (B = 0.512, SE = 0.043, p < 0.001), supporting H1.
-2. **Study goal progress and academic anxiety serially mediated the path to mental health.** The indirect effect was B = 0.098 (SE = 0.015), 95% CI [0.071, 0.129], and the direct effect was B = 0.120 (SE = 0.041), 95% CI [0.040, 0.200].
-3. **AI literacy strengthened the first link.** The interaction between perceived intelligence and AI literacy predicted study goal progress (B = 0.155, SE = 0.046, p < 0.01). The conditional indirect effect on mental health was 0.124 (95% CI [0.090, 0.163]) at high AI literacy against 0.072 (95% CI [0.045, 0.102]) at low, a difference of 0.052 (95% CI [0.023, 0.087]).
-4. **The experiment moved all three outcomes.** The higher-capability assistant produced higher study goal progress (M = 3.30, SD = 1.166, against M = 2.54, SD = 1.022; F(1, 396) = 47.249, p < 0.001, ηp2 = 0.107), lower academic anxiety (M = 2.54, SD = 0.868, against M = 3.12, SD = 0.817; F(1, 396) = 46.410, p < 0.001, ηp2 = 0.105) and higher post-task mental health (M = 3.51, SD = 1.087, against M = 2.68, SD = 0.987; F(1, 396) = 62.864, p < 0.001, ηp2 = 0.137).
-5. **The serial mediation replicated under experimental assignment.** The condition indirectly affected post-task mental health through goal progress and anxiety (B = 0.108, SE = 0.032, 95% CI [0.048, 0.173]), with the conditional indirect effect stronger at high AI literacy (0.152, 95% CI [0.066, 0.242]) than at low (0.065, 95% CI [0.017, 0.125]).
+1. **Perceived AI assistant intelligence predicted study goal progress.** In the survey of 721 students the path was statistically significant, supporting H1.
+2. **Study goal progress and academic anxiety serially mediated the path to mental health.** The indirect path through both was significant, and a direct path from perceived intelligence to mental health remained.
+3. **AI literacy strengthened the first link.** The interaction between perceived intelligence and AI literacy predicted study goal progress, and the indirect effect on mental health was larger at high AI literacy than at low.
+4. **The experiment moved all three outcomes.** The higher-capability assistant produced higher study goal progress (a mean of 3.30 against 2.54), lower academic anxiety (2.54 against 3.12) and higher post-task mental health (3.51 against 2.68).
+5. **The serial mediation replicated under experimental assignment.** The condition indirectly affected post-task mental health through goal progress and anxiety, and the indirect effect was stronger at high AI literacy than at low.
 
 ## What the survey measured
 
@@ -49,10 +49,10 @@ The important qualification is what the experiment measured. All outcomes were a
 
 ## What this means for practice
 
-- **Instructors.** Judge an AI assistant by the learning support students perceive, not by how capable the model is on paper. The survey link from perceived intelligence to study goal progress (B = 0.512) is about what students believe the tool can do for their learning.
-- **[[curriculum-design|Curriculum]] and faculty developers.** Treat [[ai-literacy|AI literacy]] as a lever, not a prerequisite nobody teaches: the higher-capability condition helped most when AI literacy was high, with the conditional indirect effect at 0.152 (95% CI [0.066, 0.242]) against 0.065 (95% CI [0.017, 0.125]).
+- **Instructors.** Judge an AI assistant by the learning support students perceive, not by how capable the model is on paper. The survey link from perceived intelligence to study goal progress is about what students believe the tool can do for their learning.
+- **Faculty developers.** Treat [[ai-literacy|AI literacy]] as a lever in [[curriculum-design|curriculum design]], not a prerequisite nobody teaches: the higher-capability condition helped most when AI literacy was high.
 - **Learning designers.** If the mechanism runs through goal progress to anxiety, build assistants into goal setting and progress review, where the survey showed the strongest available handle on mental health.
-- **Administrators.** Read the effect sizes as short-horizon. The experimental gains are post-task states measured right after one revision exercise, not documented improvements in students' mental health over a term.
+- **Administrators.** Read the gains as short-horizon. The experimental improvements are post-task states measured right after one revision exercise, not documented improvements in students' mental health over a term.
 
 ## Limitations
 

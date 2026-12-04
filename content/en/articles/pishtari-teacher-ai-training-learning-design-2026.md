@@ -20,18 +20,18 @@ confidence: high
 
 ## Key Findings
 
-- **AI access improved design quality.** Bloom attainment (>=2 higher-order tasks) rose from 41.7 percent (no AI) to 91.7 percent (AI access), a significant change (Cochran's Q = 8.86, p = .01, Kendall's W = .37), with a shift toward higher-order Bloom categories (analyze/evaluate/create). [[icap-framework|ICAP]] attainment rose modestly (58.3 to 75 percent) but not significantly.
-- **AI access lowered perceived cognitive effort.** The composite effort score dropped sharply from Median 6.33 (no AI) to 3.33 (AI access) (Friedman chi2 = 10.86, p = .004, Kendall's W = .49); all three component measures (pedagogical objectives, task creation, narrative) declined.
+- **AI access improved design quality.** Attainment of at least two higher-order Bloom tasks rose from 41.7% without AI to 91.7% with access, a significant change, with a shift toward the analyze, evaluate and create categories. [[icap-framework|ICAP]] attainment rose modestly but not significantly.
+- **AI access lowered perceived cognitive effort.** The composite effort score dropped sharply, from a median of 6.33 without AI to 3.33 with access, a significant change; all three component measures (pedagogical objectives, task creation, narrative) declined.
 - **Training did not further improve quality but raised effort slightly.** Activity 3 (after training) plateaued on quality yet showed a small, non-significant effort increase — interpreted as possible germane load (deliberate application of new strategies) or extraneous load/fatigue, not resolvable in this design.
-- **Positive training evaluation and adoption intentions.** [[llm-training-and-fine-tuning|Post-training]] evaluations averaged M=4.14/5 (utility highest at 4.25); adoption intentions were strong (M=4.21/6). Pre-training, teachers reported high [[technology-acceptance-model|perceived usefulness]] (TAM M=6.00/7) but only moderate AI-related technological-pedagogical knowledge (AI-TPK M=3.90/7).
+- **Positive training evaluation and adoption intentions.** [[llm-training-and-fine-tuning|Post-training]] evaluations averaged 4.14 out of 5, with utility rated highest at 4.25, and adoption intentions were strong at 4.21 out of 6. Before training, teachers reported high [[technology-acceptance-model|perceived usefulness]] but only moderate AI-related technological-pedagogical knowledge.
 - **A caution on interpretation.** Quality gains alone do not prove teachers internalized practices — they may reflect delegating routine work to AI or adopting AI-generated structure, consistent with [[cognitive-offloading|cognitive offloading]] concerns.
 
 ## What this means for practice
 
-- **Faculty developers.** Get working AI access into teachers' hands early: access alone raised higher-order Bloom task attainment from 41.7% to 91.7% and dropped the composite cognitive-effort median from 6.33 to 3.33, so a short orientation may deliver more than a gated certification sequence.
+- **Faculty developers.** Get working AI access into teachers' hands early: access alone sharply raised higher-order Bloom task attainment and cut perceived cognitive effort, so a short orientation may deliver more than a gated certification sequence.
 - **Faculty developers.** Plan beyond a single session. A short training did not further improve [[learning-design|learning design]] quality and slightly increased effort, so add mentoring, coaching, or longitudinal follow-up to convert stated intentions into changed practice.
 - **Instructors.** Check whether the [[critical-thinking|higher-order thinking]] in an AI-assisted activity is yours or the chatbot's, since a Bloom-tagged objective can reflect delegated structure rather than internalized design skill and risk [[cognitive-offloading|cognitive offloading]].
-- **Learning designers.** Read a small post-training effort increase as possibly productive difficulty rather than failure, and inspect chatbot interaction logs before concluding that the training burdened teachers.
+- **Faculty developers.** Read a small post-training effort increase as possibly productive difficulty rather than failure, and inspect chatbot interaction logs before concluding that the training burdened teachers.
 - **Researchers.** Replicate with larger, more diverse samples and longer consolidation windows to establish whether the quality plateau after training reflects a ceiling effect or the study's short session.
 
 ## Limitations

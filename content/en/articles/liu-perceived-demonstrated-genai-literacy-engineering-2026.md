@@ -26,16 +26,16 @@ assessment: [assessment-validity, self-assessment, self-report-measures]
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Liu, Zhang and Pan gave 1,206 mechanical engineering students at three Chinese [[higher-ed|universities]] both a 20-item self-report of their [[ai-literacy|AI literacy]] and a 12-item scenario test of the same construct, then two engineering tasks, and found the two measures share about 7% of their variance (r = 0.265). [[self-assessment|Perceived competence]] is therefore not a proxy for [[assessment-validity|demonstrated competence]]. What did predict task performance was the reported frequency of verification: students who said they check AI output scored higher, verification carried roughly a third of the association between demonstrated literacy and performance, and the moderation by perceived literacy was real but tiny. For engineering instructors the actionable variable is not how capable students believe they are but whether they habitually check the output, which is a behavior a course can require.
+> **Synthesis:** Liu, Zhang and Pan gave 1,206 mechanical engineering students at three Chinese [[higher-ed|universities]] both a 20-item self-report of their [[ai-literacy|AI literacy]] and a 12-item scenario test of the same construct, then two engineering tasks, and found the two measures share only about 7% of their variance. [[self-assessment|Perceived competence]] is therefore not a proxy for [[assessment-validity|demonstrated competence]]. What did predict task performance was the reported frequency of verification: students who said they check AI output scored higher, verification carried roughly a third of the association between demonstrated literacy and performance, and the moderation by perceived literacy was real but tiny. For engineering instructors the actionable variable is not how capable students believe they are but whether they habitually check the output, which is a behavior a course can require.
 
 ## Key Findings
 
-1. **Perceived and demonstrated literacy are nearly different constructs.** The two measures correlated at r = 0.265 (95% CI [0.212, 0.317]) and shared approximately 7% of their variance, so a literacy questionnaire answers a different question from a scenario test.
-2. **Verification frequency was the stronger correlate of performance.** Reported verification correlated with engineering performance at r = 0.493, above demonstrated literacy at r = 0.404, and it predicted performance at b = 1.901 (β = 0.400).
-3. **Verification carried about a third of the literacy–performance association.** The indirect association was 0.124 (95% CI [0.096, 0.154]), approximately 33.6% of the total 0.369, with a direct path of 0.245 remaining.
-4. **Students who felt most literate verified least effectively.** The verification-by-perceived-literacy interaction was negative (b = −0.444, β = −0.050, p = 0.038), and the performed slope fell from 2.192 at low perceived literacy to 1.730 at high.
-5. **The interaction is statistically real and practically negligible.** It added ΔR² = 0.0024 to an outcome model already explaining 30.4% of variance, and its confidence interval [−0.863, −0.025] approaches zero; the paper says so itself.
-6. **The literacy questionnaire's subscales did not hold up.** HTMT values among the four perceived domains ran from 0.901 to 0.955 and a single-factor model also fitted well, so overall fit did not demonstrate distinct subscales.
+1. **Perceived and demonstrated literacy are nearly different constructs.** The two measures shared approximately 7% of their variance, so a literacy questionnaire answers a different question from a scenario test of the same construct.
+2. **Verification frequency was the stronger correlate of performance.** Reported verification correlated with engineering performance more strongly than demonstrated literacy did, and it was the main predictor in the model.
+3. **Verification carried about a third of the literacy–performance association.** Roughly a third of the association between demonstrated literacy and performance ran through verification, with a direct association still remaining.
+4. **Students who felt most literate got less from verifying.** The association between verification and performance weakened as perceived literacy rose, so the same reported checking bought less performance from students who rated themselves highly.
+5. **The interaction is statistically real and practically negligible.** It added a fraction of a percent to an outcome model that already explained about 30% of the variance, and the paper says so itself.
+6. **The literacy questionnaire's subscales did not hold up.** The four perceived domains behaved like a single factor, so overall model fit did not demonstrate distinct subscales.
 
 ## What was measured, and how
 
@@ -57,9 +57,9 @@ The scenario test is the study's real asset and its main open question: a 12-ite
 
 ## What this means for practice
 
-- **Stop surveying AI literacy and start testing it.** A self-report and a scenario test of the same construct shared 7% of their variance here, so a questionnaire cannot stand in for a demonstration when the decision matters.
-- **Make verification a graded requirement.** Ask for the check itself — the source compared, the test re-run, the output corrected — rather than for a statement that the output was checked, since verification frequency is self-reported even in this study.
-- **Watch the confident non-checkers.** The negative interaction is small, but the students most at risk are the ones who rate themselves highly and skip inspection, and a course can find them by grading the check rather than the answer.
+- **Assessment designers.** Stop surveying AI literacy and start testing it. A self-report and a scenario test of the same construct shared 7% of their variance here, so a questionnaire cannot stand in for a demonstration when the decision matters.
+- **Instructors.** Make verification a graded requirement. Ask for the check itself — the source compared, the test re-run, the output corrected — rather than for a statement that the output was checked, since verification frequency is self-reported even in this study.
+- **Instructors.** Watch the confident non-checkers. The negative interaction is small, but the students most at risk are the ones who rate themselves highly and skip inspection, and a course can find them by grading the check rather than the answer.
 - **Assessment designers.** A 12-item scenario test produced usable variance across 0 to 12; a short constructed-response instrument is a realistic alternative to a literacy scale for program-level evaluation.
 
 ## Limitations

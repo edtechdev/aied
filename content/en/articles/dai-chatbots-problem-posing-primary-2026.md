@@ -15,11 +15,11 @@ page_kind: [evaluation]
 methods: [network-analysis]
 ---
 
-> **Synthesis:** This quasi-experimental study (N = 97 Chinese third-graders, split by class) compared [[generative-ai|GenAI]]-based [[conversational-ai|chatbots]] against search engines for fostering science problem posing in [[inquiry-based-learning|inquiry-based learning]]. [[conversational-ai|Chatbots]] significantly improved problem quality (t = 2.47, p = 0.015) and overall problem posing ability (t = 3.07, p = 0.003), produced a more integrated epistemic [[network-analysis|network structure]] (ENA), and reduced [[cognitive-offloading|cognitive load]] while raising [[technology-acceptance-model|technology acceptance]].
+> **Synthesis:** This quasi-experimental study of 97 Chinese third-graders, split by class, compared [[generative-ai|GenAI]]-based [[conversational-ai|chatbots]] against search engines for fostering science problem posing in [[inquiry-based-learning|inquiry-based learning]]. [[conversational-ai|Chatbots]] improved problem quality and overall problem posing ability, produced a more integrated epistemic [[network-analysis|network structure]] (ENA), and reduced [[cognitive-offloading|cognitive load]] while raising [[technology-acceptance-model|technology acceptance]].
 
 ## Key Findings
 
-1. **Chatbots beat search engines for problem posing.** The experimental chatbot group outperformed the search-engine control on problem quality (t = 2.47, p = 0.015) and total problem posing ability (t = 3.07, p = 0.003), with no significant difference in the number or category of posed questions.
+1. **Chatbots beat search engines for problem posing.** The experimental chatbot group outperformed the search-engine control on problem quality and total problem posing ability, with no significant difference in the number or category of posed questions.
 2. **More integrated cognitive networks.** Epistemic network analysis (ENA) showed the chatbot group developed a broad, high-density, integrated network (e.g., applying → scientific-question contexts), whereas the control group exhibited local clustering.
 3. **Lower cognitive load, higher acceptance.** The chatbot group reported lower cognitive load and higher technology acceptance than the search-engine group.
 4. **Three rounds of progressive inquiry.** Following three rounds of progressive problem-based inquiry [[learning-gains|learning]], students' problem posing ability increased significantly in both groups (number and quality dimensions), with chatbots amplifying the effect.
@@ -28,8 +28,8 @@ methods: [network-analysis]
 
 - **Instructors.** Use the chatbot to scaffold the questioning phase of [[inquiry-based-learning|inquiry]], not to supply answers: the chatbot group improved the *quality* of posed problems and total problem posing ability while reporting lower [[cognitive-offloading|cognitive load]].
 - **Instructors.** Structure inquiry in progressive rounds: both groups improved problem posing across three rounds of problem-based inquiry and the chatbot amplified the effect, so pair sustained dialogue with a repeated questioning cycle rather than a one-off task.
-- **Designers.** Choose conversational dialogue over keyword retrieval when the goal is [[metacognition|questioning]]: the chatbot's "questioning–answering–follow-up questioning" cycle is what distinguished it from the search-engine group's one-way retrieval.
-- **Designers.** Keep the search engine as a legitimate alternative for simple information lookup: this study found no significant difference between the groups in the number or category of posed questions, only in their quality.
+- **Curriculum designers.** Choose conversational dialogue over keyword retrieval when the goal is [[metacognition|questioning]]: the chatbot's "questioning–answering–follow-up questioning" cycle is what distinguished it from the search-engine group's one-way retrieval.
+- **Curriculum designers.** Keep the search engine as a legitimate alternative for simple information lookup: this study found no significant difference between the groups in the number or category of posed questions, only in their quality.
 
 ## Limitations
 

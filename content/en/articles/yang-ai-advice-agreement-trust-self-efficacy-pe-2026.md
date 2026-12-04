@@ -26,15 +26,15 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Yang (2026) asked what happens to trust and self-efficacy when an AI recommendation contradicts a physical educator's judgment. The design is experimental but hypothetical: four between-subjects scenario experiments (total N = 859) in which participants judged a scenario, received a fabricated AI recommendation that either agreed or conflicted with that judgment, then rated [[trust|machine trust]], collaborative decision-making [[self-efficacy|self-efficacy]], and [[self-report-measures|self-reported]] adaptive responses. Conflict lowered trust (Study 1: 5.42 vs 4.31, d = 1.061) and self-efficacy (Study 2: B = -0.687), and both mediators carried negative indirect associations with adaptive responses (Study 1, B = -0.428; Study 2, B = -0.201 and B = -0.127). Resilience weakened the self-efficacy difference (B = 0.276) and a rationale weakened the trust difference (-0.811 black-box vs -0.182). With no established advice accuracy and self-reported outcomes, this identifies response patterns, not better decisions.
+> **Synthesis:** Yang (2026) asked what happens to trust and self-efficacy when an AI recommendation contradicts a physical educator's judgment. The design is experimental but hypothetical: four between-subjects scenario experiments with 859 participants in total, in which participants judged a scenario, received a fabricated AI recommendation that either agreed or conflicted with that judgment, then rated [[trust|machine trust]], collaborative decision-making [[self-efficacy|self-efficacy]], and [[self-report-measures|self-reported]] adaptive responses. Conflict lowered trust, from 5.42 to 4.31 on the rating scale in the first study, and lowered self-efficacy in the second, and both losses carried through to fewer adaptive responses. Resilience cushioned the self-efficacy drop, and a stated rationale softened the trust drop. With no established advice accuracy and self-reported outcomes, this identifies response patterns, not better decisions.
 
 ## Key Findings
 
-1. In Study 1 (n = 168), conflict reduced machine trust from M = 5.42 to M = 4.31, t(166) = 6.87, p < 0.001, d = 1.061, and adaptive behavior from M = 4.78 to M = 4.15, t(166) = 4.62, d = 0.698.
-2. Study 1's trust pathway ran a = -1.108 and b = 0.386, giving an indirect effect of B = -0.428 (95% CI [-0.591, -0.286]) and a direct effect of -0.201 (p = 0.002) against a total of -0.629; the indirect path was 68.0% of the total.
-3. In Study 2 (n = 187), conflict lowered trust (a1 = -1.042) and self-efficacy (a2 = -0.687, p < 0.001); indirect effects were -0.201 [-0.296, -0.118] and -0.127 [-0.207, -0.058], with a nonsignificant contrast, B = -0.074 [-0.176, 0.021].
-4. In Study 3 (n = 261), conflict predicted lower self-efficacy, B = -0.612, and the condition by resilience interaction was B = 0.276 (SE = 0.084, p = 0.001); the effect was -0.888 at low resilience and -0.336 at high, with an index of moderated mediation of 0.115 [0.041, 0.203].
-5. In Study 4 (n = 243), rationale provision moderated the condition-to-trust association, F(1, 239) = 11.348, p = 0.00088, partial η2 = 0.045: the conflict effect was -0.811 (p < 0.001) in the black-box condition and -0.182 (p = 0.170) when a rationale was provided.
+1. In Study 1 (168 participants), conflict reduced machine trust from 5.42 to 4.31 and adaptive behavior from 4.78 to 4.15, both large and reliable drops.
+2. In Study 1 the trust pathway carried about two-thirds of the total effect on adaptive responses, with the rest direct.
+3. In Study 2 (187 participants), conflict lowered both trust and self-efficacy, and each carried a negative indirect effect through to adaptive responses; the two routes were not distinguishable from each other.
+4. In Study 3 (261 participants), conflict predicted lower self-efficacy, and resilience cushioned it: the drop among less resilient teachers was more than twice as steep as among more resilient ones.
+5. In Study 4 (243 participants), supplying a rationale changed the conflict effect on trust: it was strong against a black-box recommendation and not distinguishable from zero when the system explained itself.
 
 ## Scenarios with a fabricated advisor
 

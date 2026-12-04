@@ -14,7 +14,7 @@ confidence: high
 methods: [ai-ed-evaluation]
 ---
 
-> **Synthesis:** **GLAT (Generative [[ai-literacy|AI Literacy]] Assessment Test)** — a 20-item, performance-based multiple-choice instrument for measuring GenAI literacy in higher education. Validated with classical test theory (CTT) and [[item-response-theory|item response theory]] (IRT) on responses from 355 higher education students, the final 2-parameter logistic (2PL) model showed strong structural validity (RMSEA = 0.03, CFI = 0.97) and reliability (Cronbach's alpha = 0.80, omega total = 0.81). Crucially, GLAT scores predicted performance on GenAI-supported learning tasks better than [[self-report-measures|self-reported]] measures such as perceived ChatGPT proficiency, demonstrating external validity.
+> **Synthesis:** **GLAT (Generative [[ai-literacy|AI Literacy]] Assessment Test)** — a 20-item, performance-based multiple-choice instrument for measuring GenAI literacy in higher education. Validated with classical test theory (CTT) and [[item-response-theory|item response theory]] (IRT) on responses from 355 higher education students, the final 2-parameter logistic (2PL) model fit the data well and reliability was high by both Cronbach's alpha and omega total. Crucially, GLAT scores predicted performance on GenAI-supported learning tasks better than [[self-report-measures|self-reported]] measures such as perceived ChatGPT proficiency, demonstrating external validity.
 
 ## Summary
 
@@ -25,20 +25,20 @@ The instrument's items were built from a blueprint of 25 GenAI concepts organize
 ## Key Findings
 
 - **A 20-item performance-based MCQ test.** GLAT assesses GenAI literacy via 20 multiple-choice items spanning [[generative-ai|generative AI]] knowledge, application, evaluation, and ethics — targeting skills self-report instruments miss.
-- **Rigorous psychometric development.** Built following established measurement standards, with a 25-concept blueprint, expert review, and a 200-student content-validity pilot (Cronbach's alpha = 0.81 across relevance, comprehensiveness, comprehensibility, and face validity).
-- **Validated with CTT + IRT.** With 355 higher education students, the best-fitting 2-parameter logistic (2PL) model showed strong structural validity (RMSEA = 0.03, CFI = 0.97, SRMSR = 0.052) and reliability (Cronbach's alpha = 0.80, omega total = 0.81).
-- **Item selection via CTT.** Five of 25 items with discrimination indices below 0.3 were excluded, leaving 20 items with discrimination indices of 0.33–0.55 and difficulties of 0.25–0.90.
-- **Unidimensionality confirmed.** A single-factor model fit well (χ²/df = 1.51, RMSEA = 0.038) with local independence confirmed, supporting a single latent GenAI literacy construct.
-- **Most informative for lower proficiency.** The test information function peaked at θ = −0.8, indicating GLAT is most precise for learners with low to moderate GenAI literacy — its intended target group given the novelty of GenAI.
-- **External validity (RQ2).** In a study with 83 students using a RAG-based GenAI chatbot, GLAT scores significantly predicted AI-assisted task performance (β = 0.220, p = .040), controlling for baseline performance and [[visualization|visualization]] literacy.
-- **Outperforms self-report.** Self-reported ChatGPT literacy (Lee & Park, 2024) was not a significant predictor (β = −0.159, p = .118), whereas GLAT was — evidence that [[assessment-validity|assessment validity]] and predictive utility favor performance-based measurement over [[self-assessment|self-assessment]].
+- **Rigorous psychometric development.** Built following established measurement standards, with a 25-concept blueprint, expert review, and a 200-student content-validity pilot that rated the instrument highly for relevance, comprehensiveness, comprehensibility and face validity.
+- **Validated with CTT + IRT.** With 355 higher education students, the best-fitting 2-parameter logistic (2PL) model showed strong structural validity on every fit index the authors report, and reliability was high by both Cronbach's alpha and omega total.
+- **Item selection via CTT.** Five of 25 items with discrimination indices too low to keep were excluded, leaving 20 items with acceptable discrimination and a wide spread of difficulty.
+- **Unidimensionality confirmed.** A single-factor model fit well, with local independence confirmed, supporting a single latent GenAI literacy construct.
+- **Most informative for lower proficiency.** The test information function peaked below the middle of the proficiency scale, indicating GLAT is most precise for learners with low to moderate GenAI literacy — its intended target group given the novelty of GenAI.
+- **External validity (RQ2).** In a study with 83 students using a RAG-based GenAI chatbot, GLAT scores significantly predicted AI-assisted task performance after controlling for baseline performance and [[visualization|visualization]] literacy.
+- **Outperforms self-report.** Self-reported ChatGPT literacy (Lee & Park, 2024) was not a significant predictor, whereas GLAT was — evidence that [[assessment-validity|assessment validity]] and predictive utility favor performance-based measurement over [[self-assessment|self-assessment]].
 
 ## What this means for practice
 
-- **Instructors.** Diagnose GenAI literacy with a performance test rather than a self-rating: GLAT scores predicted AI-assisted task performance (β = 0.220, p = .040) while self-reported ChatGPT proficiency did not (β = −0.159, p = .118).
-- **Instructors.** Plan instruction around what the instrument measures — Know & Understand, Use & Apply, Evaluate & Create, and Ethics — and note that the test is most precise for low to moderate GenAI literacy (its information function peaked at θ = −0.8), the typical entry level.
+- **Instructors.** Diagnose GenAI literacy with a performance test rather than a self-rating: GLAT scores predicted AI-assisted task performance while self-reported ChatGPT proficiency did not.
+- **Instructors.** Plan instruction around what the instrument measures — Know & Understand, Use & Apply, Evaluate & Create, and Ethics — and note that the test is most precise for low to moderate GenAI literacy (its information function peaked below the middle of the scale), the typical entry level.
 - **Curriculum designers.** Use the 25-concept blueprint (foundation models, prompt-based development, RAG, [[hallucination-risk|hallucination]], copyright, privacy) to sequence GenAI content instead of teaching tool use in the abstract.
-- **Researchers.** Adopt the development path as a template for new AI assessments: [[item-response-theory|CTT item selection]], IRT validation of a 2PL model (RMSEA = 0.03, CFI = 0.97), then a within-subject external-validity study.
+- **Researchers.** Adopt the development path as a template for new AI assessments: [[item-response-theory|CTT item selection]], IRT validation of a two-parameter model that fit well, then a within-subject external-validity study.
 - **Researchers.** Move beyond perceived competence: the GLAT model explained 32.1% of variance in GenAI-supported performance, and adding self-reported literacy did not improve prediction.
 
 ## Limitations

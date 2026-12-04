@@ -31,9 +31,9 @@ source_depth: full text
 ## Key Findings
 
 1. Of 157 enrolled students, 95 registered for the optional platform and 34 attempted at least one question, together generating 230 submissions; the median active user made three submissions and the most active made 40.
-2. Platform users rated all five experiential constructs above the neutral midpoint of three, highest for [[student-engagement|engagement]] and [[active-learning|active learning]] (3.97 out of 5; 79% agreement) and lowest for preferring the system over the existing problem booklet (42%).
-3. Users were markedly more convinced than non-users that immediate AI feedback, even with errors, is more useful than delayed demonstrator feedback (79% versus 59%), suggesting direct experience strengthened rather than eroded [[trust|trust]].
-4. The strongest single survey item was that students actively thought about solutions rather than guessing (95% agreement); a well-established booklet with worked solutions remained the preferred resource (42%).
+2. Platform users rated all five experiential constructs above the neutral midpoint, highest for [[student-engagement|engagement]] and [[active-learning|active learning]] (nearly four on the five-point scale) and lowest for preferring the system over the existing problem booklet (under half agreed).
+3. Users were markedly more convinced than non-users that immediate AI feedback, even with errors, is more useful than delayed demonstrator feedback, four in five against three in five, suggesting direct experience strengthened rather than eroded [[trust|trust]].
+4. The strongest single survey item was that students actively thought about solutions rather than guessing, endorsed by almost every user; a well-established booklet with worked solutions remained the preferred resource, chosen by fewer than half.
 5. Thematic analysis of open responses surfaced four themes: immediacy as the core value, calibrated trust, pinpointing the exact mistaken step, and a desire for better progress tracking and control.
 6. Three highly engaged students improved their progress-test percentile ranks (82nd to 99th, 13th to 32nd, 52nd to 82nd), presented as illustrative trajectories rather than evidence of a platform effect.
 
@@ -54,8 +54,8 @@ To probe whether engagement related to attainment, the authors examined the thre
 - **Instructors.** Keep the human in the loop at solution verification, not real-time grading, so feedback stays immediate while retaining the oversight students trust, and build on an existing demonstrator-verified problem set.
 - **Instructors.** Design feedback prompts explicitly around feed-forward behavior—locate the error and guide the next step instead of revealing the answer—and expect this to be the hardest behavior to deliver consistently.
 - **Instructors.** Invest early in symbolic and notation-heavy answer entry, algebraic-equivalence handling, and a preview function, since answer input is a [[usability-research|usability]] issue in [[math-education|mathematical subjects]], not an edge case.
-- **Platform and [[curriculum-design|curriculum]] designers.** Embed the tool in the subject's workflow by linking it to topics or low-stakes checkpoints rather than releasing it as a standalone optional resource, to close the registration-to-use gap.
-- **Institutions.** Position GenAI for practice rather than [[assessment|assessment]] to ease trust and governance concerns, and be transparent that the AI can [[hallucination-risk|hallucinate]] while solutions are human-verified, which our experience suggests supports calibrated trust rather than over-reliance.
+- **Curriculum designers.** Embed the tool in the subject's workflow by linking it to [[curriculum-design|curriculum]] topics or low-stakes checkpoints rather than releasing it as a standalone optional resource, to close the registration-to-use gap.
+- **Administrators.** Position GenAI for practice rather than [[assessment|assessment]] to ease trust and governance concerns, and be transparent that the AI can [[hallucination-risk|hallucinate]] while solutions are human-verified, which our experience suggests supports calibrated trust rather than over-reliance.
 
 ## Limitations
 

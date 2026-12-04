@@ -1,6 +1,6 @@
 ---
 title: "Motivation, Ethics, and Trust: A Data-Informed Analysis of Generative AI's Impact on EFL Students"
-created: "2026-11-16T09:00:00-04:00"
+created: "2026-11-16T07:34:23-05:00"
 updated: "2026-11-16T09:00:00-04:00"
 type: article
 evidence_context: educational
@@ -33,10 +33,10 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-- **The intervention group outperformed the control group on every reported post-test scale, by large margins.** Motivation scale sums were 21.47 (SD 2.56) against 7.85 (SD 2.00), attitudes 25.52 (3.46) against 9.63 (2.24), and trust 8.54 (1.35) against 3.28 (1.05), each at t(308) beyond −38 and p < .001; the total scale score was 81.01 (9.11) against 30.14 (6.26).
-- **Proficiency gains were reported on all three sections of the standardized test.** On the 100-point test the experimental group averaged 92.83 (2.49) against 56.87 (3.68), a mean difference of 35.96, t(308) = −100.79, p < .001; the writing section carried the largest gap, 46.17 against 26.16 out of 50.
-- **Frequency of use was the sole significant predictor of motivation.** In a stepwise regression on the experimental group (n = 155), GenAI use frequency entered alone with β = .46, B = 1.18, SE = 0.19, t = 6.36, p < .001, F(1, 153) = 40.45, and the model explained 20.4% of variance; prior proficiency and anxiety were excluded as non-significant.
-- **Transparency, fairness and trust each predicted motivation independently.** Transparency carried β = .35 (B = 0.69, p < .001), fairness β = .30 (B = 0.64, p < .001) and trust β = .18 (B = 0.34, p = .023); bias concerns were not a significant predictor in that model (β = −.02, p = .865).
+- **The intervention group outperformed the control group on every reported post-test scale, by large margins.** Motivation, attitudes and trust all scored far higher for the students who used Gemini and Grammarly, and the total scale score showed the same pattern.
+- **Proficiency gains were reported on all three sections of the standardized test.** On the 100-point test the experimental group averaged 92.83 against 56.87, a mean difference of nearly 36 points; the writing section carried the largest gap, 46.17 against 26.16 out of 50.
+- **Frequency of use was the sole significant predictor of motivation.** In a stepwise regression on the experimental group (n = 155), GenAI use frequency entered alone and explained about a fifth of the variance in motivation; prior proficiency and anxiety were excluded as non-significant.
+- **Transparency, fairness and trust each predicted motivation independently.** Transparency and fairness were the stronger predictors and trust a smaller but still significant one; bias concerns did not predict motivation in that model.
 - **Bias concerns behaved as an accompaniment to engagement, not an obstacle.** In the correlation matrix they were positively and substantially associated with motivation, trust and fairness, which the authors treat as evidence of critical awareness rather than resistance.
 - **Interviews located the motivational mechanism in the speed and tone of the feedback loop.** Students described moving from avoiding revision to a "fix-as-you-write" approach, writing longer paragraphs, and feeling less afraid of error, which the authors map onto the competence need in [[self-determination-theory|self-determination theory]].
 - **Students asked for human oversight rather than less AI.** Thematic analysis produced four themes — transparency and accountability, fairness and equity, responsible use and guidance, and the irreplaceable human educator — and the authors report that students overwhelmingly wanted GenAI to supplement rather than replace the instructor.
@@ -52,11 +52,11 @@ Quantitative analysis used SPSS version 22: independent-samples t tests for post
 
 ## What this means for practice
 
-- **Design for frequency, not for a single showcase task.** Because use frequency was the only significant predictor of motivation, the authors recommend short, repeated, low-stakes writing exercises rather than one high-stakes AI assignment; the benefit then reaches students regardless of their starting proficiency.
-- **Treat ethical inquiry as part of the curriculum rather than a preamble.** Transparency, fairness and trust predicted motivation directly, and bias concerns correlated with engagement, so structured discussion of bias and fairness is a way to build [[trust-calibration|calibrated trust]] rather than a risk to be managed.
-- **Keep the instructor in the loop explicitly.** Students themselves asked for this, and the authors recommend that educators interpret, contextualize and ethically frame AI feedback instead of forwarding it; that is also the cheapest defense against the overreliance the paper flags.
-- **Teach verification as a routine step.** Interviewed students described the tool as useful but imperfect and stressed checking output, which the authors read as the practical form of critical AI literacy and the outcome a course should be able to name.
-- **Plan for the access baseline before adopting.** The intervention depended on personal devices and campus Wi-Fi; the authors flag that in less digitally equipped settings this dependence becomes an [[digital-divide|equity constraint]] rather than a detail.
+- **Instructors.** Design for frequency, not for a single showcase task. Because use frequency was the only significant predictor of motivation, the authors recommend short, repeated, low-stakes writing exercises rather than one high-stakes AI assignment; the benefit then reaches students regardless of their starting proficiency.
+- **Curriculum designers.** Treat ethical inquiry as part of the curriculum rather than a preamble. Transparency, fairness and trust predicted motivation directly, and bias concerns correlated with engagement, so structured discussion of bias and fairness is a way to build [[trust-calibration|calibrated trust]] rather than a risk to be managed.
+- **Instructors.** Keep the instructor in the loop explicitly. Students themselves asked for this, and the authors recommend that educators interpret, contextualize and ethically frame AI feedback instead of forwarding it; that is also the cheapest defense against the overreliance the paper flags.
+- **Instructors.** Teach verification as a routine step. Interviewed students described the tool as useful but imperfect and stressed checking output, which the authors read as the practical form of critical AI literacy and the outcome a course should be able to name.
+- **Administrators.** Plan for the access baseline before adopting. The intervention depended on personal devices and campus Wi-Fi; the authors flag that in less digitally equipped settings this dependence becomes an [[digital-divide|equity constraint]] rather than a detail.
 
 ## Limitations
 

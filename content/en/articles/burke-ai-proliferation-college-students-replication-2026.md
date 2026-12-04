@@ -1,6 +1,6 @@
 ---
 title: "The Proliferation of AI among College Students: A Replication and 2-Year Follow-Up"
-created: "2026-11-17T09:20:00-05:00"
+created: "2026-11-17T04:18:58-05:00"
 updated: "2026-11-17T09:20:00-05:00"
 type: article
 foundations: [academic-integrity, ai-literacy]
@@ -52,11 +52,11 @@ Students who did consider it cheating were not abstainers. 30.2% of them reporte
 
 ## What this means for practice
 
-- **Instructors:** assume use, not abstention. With 81% of students using AI in college and nearly a third of self-identified cheaters using it anyway, a policy that depends on non-use is a policy that is not being followed.
-- **Instructors:** target the studying use case deliberately. Students now reach for AI first to study and to have material explained, which is the use most compatible with learning if the task is designed so the explanation has to be applied.
-- **Curriculum designers:** do not read low social-science use as low interest. The 36% figure tracks task shape — fewer problem sets, more essays and interpretation — so assessment redesign in those disciplines has to start from what the work is, not from the prevalence number.
-- **Administrators:** replace the cheating binary in policy language. Students already reason conditionally about how AI is used, and a rule written as a prohibition spends credibility on a distinction they do not accept.
-- **Faculty developers:** treat the 14-point drop in cheating perception as a teaching problem rather than a discipline problem, and build [[ai-literacy|AI literacy]] around the distinction students already draw. The norm moved while most course designs did not.
+- **Instructors.** Assume use, not abstention. With 81% of students using AI in college and nearly a third of self-identified cheaters using it anyway, a policy that depends on non-use is a policy that is not being followed.
+- **Instructors.** Target the studying use case deliberately. Students now reach for AI first to study and to have material explained, which is the use most compatible with learning if the task is designed so the explanation has to be applied.
+- **Curriculum designers.** Do not read low social-science use as low interest. The 36% figure tracks task shape — fewer problem sets, more essays and interpretation — so assessment redesign in those disciplines has to start from what the work is, not from the prevalence number.
+- **Administrators.** Replace the cheating binary in policy language. Students already reason conditionally about how AI is used, and a rule written as a prohibition spends credibility on a distinction they do not accept.
+- **Faculty developers.** Treat the 14-point drop in cheating perception as a teaching problem rather than a discipline problem, and build [[ai-literacy|AI literacy]] around the distinction students already draw. The norm moved while most course designs did not.
 
 ## Limitations
 

@@ -61,9 +61,9 @@ Khan uses that agreement to separate usefulness from warranted attribution and t
 
 ## What this means for practice
 
-- Instructors and designers should describe what a system does at the level the evidence supports — detected a pattern, generated empathic language, simulated an appraisal — and reserve "cared" or "performed emotional labor" for claims that also defend a subject of feeling, evidence for its state, and a form of responsibility the system can bear.
-- Evaluators should ask which dimension of emotion a metric includes and which it treats as dispensable, since adding a camera, microphone, or physiological monitor enlarges the data available to an appraisal model without instantiating the bodily organization an embodied account treats as constitutive.
-- Teacher educators can teach the three questions directly, so students encountering first-person, emotionally fluent systems can distinguish proxy performance from the ontological and ethical claims inferred from it.
+- **Instructors.** Describe what a system does at the level the evidence supports — detected a pattern, generated empathic language, simulated an appraisal — and reserve "cared" or "performed emotional labor" for claims that also defend a subject of feeling, evidence for its state, and a form of responsibility the system can bear.
+- **Assessment designers.** Ask which dimension of emotion a metric includes and which it treats as dispensable, since adding a camera, microphone, or physiological monitor enlarges the data available to an appraisal model without instantiating the bodily organization an embodied account treats as constitutive.
+- **Faculty developers.** Teach the three questions directly, so students encountering first-person, emotionally fluent systems can distinguish proxy performance from the ontological and ethical claims inferred from it.
 
 ## Limitations
 

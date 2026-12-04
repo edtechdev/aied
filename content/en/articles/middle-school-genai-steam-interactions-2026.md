@@ -34,9 +34,9 @@ reviewed_by: [editor]
 2. **STEAM knowledge and information was the largest content category,** at 51.1% of 370 coded content entries, followed by [[problem-solving|problem-solving]] process at 24.9% and inquiry plan at 15.7%; analysis and results reached 4.3%, presentation and display 3.5%, and evaluation and reflection only 0.5%. Result verification and future inquiry directions were never coded at all.
 3. **Exact copying of the instructor's instruction was the most frequent student standpoint,** at 47.1% of 310 prompts, ahead of spontaneous inquiry at 28.7% and summary of instruction at 21.3%; copying GenAI's own recommendations was rare at 2.3%.
 4. **Direct retrieval/review prompts made up 64.4% of 315 coded prompts,** with optimization prompts at 33.0% and non-functional scope prompts at 1.9%.
-5. **Satisfaction was high: M = 4.75, SD = 0.40 on a 5-point retrospective rating.** Trust was lower but still positive, at M = 3.91, SD = 0.72. Interview accounts described satisfaction either rising with familiarity or fluctuating with specific outputs.
+5. **Satisfaction was high, at 4.75 on a 5-point retrospective rating.** Trust was lower but still positive, at 3.91. Interview accounts described satisfaction either rising with familiarity or fluctuating with specific outputs.
 6. **Students named eight distinct roles for GenAI, four positive and four neutral.** Information retrieval/integration assistant and slide generation were each mentioned by all twelve students (positive), while research plan evaluation/refinement and contextual awareness and memory were the most-cited neutral roles.
-7. **Module ratings differed slightly:** satisfaction was M = 4.65 (SD = 0.43) for the mathematics-engineering module and M = 4.54 (SD = 0.50) for mathematics-arts. Seven students reported no module difference in trust, four favored mathematics-engineering and one favored mathematics-arts; seven considered GenAI more suitable for mathematics-engineering, one for mathematics-arts and four saw no difference.
+7. **Module ratings differed slightly:** satisfaction was 4.65 for the mathematics-engineering module and 4.54 for mathematics-arts. Seven students reported no module difference in trust, four favored mathematics-engineering and one favored mathematics-arts; seven considered GenAI more suitable for mathematics-engineering, one for mathematics-arts and four saw no difference.
 
 ## What the interaction logs showed
 
@@ -52,10 +52,10 @@ Students also liked what GenAI did without feeling it was theirs. They valued th
 
 ## What this means for practice
 
-- **Build verification into the task, not the prompt.** Require each group to check at least one key GenAI output against textbooks, reliable sites or empirical data, justify accepting or rejecting it, and revise through follow-up prompts; with evaluation and reflection at 0.5% of coded content and result verification never coded, this cycle will not happen on its own.
-- **Fade prompt [[scaffolding|scaffolding]] instead of publishing a script.** The 47.1% exact-copy rate suggests that modeled prompts become templates; move from full models, to prompt frames, to students formulating and revising their own prompts and explaining the rationale.
-- **Teach [[critical-thinking|critical thinking]] about aggregated answers.** Students read the "reads dozens of pages" signal as authority; explicit instruction on source checking and on plausible-but-wrong output addresses the limited critical evaluation the interviews exposed.
-- **Treat modality as a design choice, not a default.** Satisfaction and trust were slightly higher for mathematics-engineering and students found objective, verifiable tasks a better fit; for open-ended arts work, help students build their own criteria for judging GenAI output before using it.
+- **Instructors.** Build verification into the task, not the prompt. Require each group to check at least one key GenAI output against textbooks, reliable sites or empirical data, justify accepting or rejecting it, and revise through follow-up prompts; with evaluation and reflection at 0.5% of coded content and result verification never coded, this cycle will not happen on its own.
+- **Instructors.** Fade prompt [[scaffolding|scaffolding]] instead of publishing a script: the 47.1% exact-copy rate suggests that modeled prompts become templates, so move from full models, to prompt frames, to students formulating and revising their own prompts and explaining the rationale.
+- **Instructors.** Teach [[critical-thinking|critical thinking]] about aggregated answers. Students read the "reads dozens of pages" signal as authority; explicit instruction on source checking and on plausible-but-wrong output addresses the limited critical evaluation the interviews exposed.
+- **Instructors.** Treat modality as a design choice, not a default. Satisfaction and trust were slightly higher for mathematics-engineering and students found objective, verifiable tasks a better fit; for open-ended arts work, help students build their own criteria for judging GenAI output before using it.
 
 ## Limitations
 

@@ -50,8 +50,8 @@ Three implications follow. Systems should support pre-generation steering, not o
 
 ## What this means for practice
 - **Instructors.** Treat AI drafts as a starting point that still needs your clinical framing: these stories were fluent but sometimes missed the intervention target their titles implied.
-- **[[educational-technology-developers|Educational technology developers]].** Build the intent controls before the generation button: fixing cultural and clinical mismatches afterward adds back the preparation time AI was meant to save.
-- **Program administrators.** Budget for the visual pipeline, not just the text model: inconsistent, culturally mismatched imagery most limited real-world readiness.
+- **Program designers.** Build the intent controls before the generation button, as [[educational-technology-developers|educational technology developers]] must: fixing cultural and clinical mismatches afterward adds back the preparation time AI was meant to save.
+- **Administrators.** Budget for the visual pipeline, not just the text model: inconsistent, culturally mismatched imagery most limited real-world readiness.
 - **Researchers.** Practitioner prototype ratings are a prerequisite for child-outcome studies, not evidence of effect: nothing here measures learning, behavior change, or preparation time.
 
 ## Limitations

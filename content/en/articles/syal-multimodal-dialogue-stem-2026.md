@@ -19,10 +19,10 @@ page_kind: [evaluation]
 
 ## Key Findings
 
-1. **The multimodal performance cliff is real and large.** Across GPT-5, Claude Sonnet-4.5, and Gemini-3 Pro Preview, accuracy drops from 96% text-only to 74% on multimodal OpenStax physics problems (95% CI [0.66, 0.82]).
+1. **The multimodal performance cliff is real and large.** Across GPT-5, Claude Sonnet-4.5, and Gemini-3 Pro Preview, accuracy drops from 96% on text-only problems to 74% on multimodal OpenStax physics problems.
 2. **A four-category error taxonomy emerged empirically.** Visual Processing Errors (most prevalent), Context Misinterpretation, Mathematical Computation Errors (least), and Hybrid Errors; visual and hybrid failures appeared only on multimodal items.
 3. **A three-step structured dialogue repairs the errors.** Elicit a visual description, correct only observable properties — vector direction, graph intercept, axis labels — without giving physics principles or formulas, then re-prompt for the solution.
-4. **Recovery is near-ceiling with zero retraining.** The protocol corrects 82% of all multimodal errors (95% CI [0.655, 0.932]) and 100% of visual processing errors (17/17), lifting accuracy to 95% (95% CI [0.904, 0.983]).
+4. **Recovery is near-ceiling with zero retraining.** The protocol corrects 82% of all multimodal errors and every one of the visual processing errors, lifting accuracy to 95%.
 5. **It is implementable anywhere.** Structured [[prompt-engineering|prompt design]] needs no fine-tuning, proprietary model access, benchmark infrastructure, or GPUs, so under-resourced institutions can adopt it immediately.
 6. **The effect is a live [[equity-in-ai-education|equity]] concern.** Image-rich problems are exactly those that build conceptual understanding, so weaker AI support on them disadvantages students who depend on free public tools.
 7. **The design implication is a visual grounding checkpoint.** Systems should describe what they see before solving, echoing the verification step in [[ai-tutor-behavioral-evaluation|Niousha et al. (2026)]] and [[stanford-evidence-base-ai-k12-2026|tutoring-specific guardrails]].
@@ -48,9 +48,9 @@ The equity reading is less comfortable. Students working through diagrammatic pr
 ## What this means for practice
 
 - **Designers.** Make visual grounding the default first step for any image-containing problem: have the tutor describe what it sees and correct only observable misreadings — vector direction, graph intercept, axis labels — before it solves, a sequence that repaired 82% of multimodal errors and 100% of visual processing errors.
-- Surface that visual description to the student for confirmation rather than correcting it silently, because the same protocol lifted accuracy from 74% to 95% with no fine-tuning, proprietary model access, or GPU infrastructure.
-- Do not expect image description to repair problem-framing errors: context misinterpretation was corrected in only 44% of cases overall and not at all for Claude or Gemini, so add a separate framing check on diagram-heavy items.
-- **Researchers.** Replicate the protocol on larger, multi-textbook problem sets and in [[chemistry-education|chemistry]], [[biology-education|biology]], and engineering, and score partial credit instead of binary correctness, since the 100% visual-error result rests on 17 of 17 corrections with a 95% CI of [0.815, 1.000].
+- **Designers.** Surface that visual description to the student for confirmation rather than correcting it silently, because the same protocol lifted accuracy from 74% to 95% with no fine-tuning, proprietary model access, or GPU infrastructure.
+- **Designers.** Do not expect image description to repair problem-framing errors: context misinterpretation was corrected in only 44% of cases overall and not at all for Claude or Gemini, so add a separate framing check on diagram-heavy items.
+- **Researchers.** Replicate the protocol on larger, multi-textbook problem sets and in [[chemistry-education|chemistry]], [[biology-education|biology]], and engineering, and score partial credit instead of binary correctness, since the 100% visual-error result rests on just 17 corrections.
 - **Researchers.** Blind-audit the researcher-authored correction prompts for leaked physics principles and test the dialogue when students rather than researchers supply the corrections in step two.
 
 ## Limitations

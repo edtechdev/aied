@@ -25,13 +25,13 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This eight-week [[qualitative-research|qualitative]] multiple-case study examined how ten secondary mathematics teachers in two contrasting public schools used [[generative-ai|ChatGPT]]-4 to scaffold learning, and what happened to classroom authority and [[equity-in-ai-education|equity]] when they did. Five teacher-mediated practices were identified: provoking inquiry with AI-generated problems, sequencing hint-based scaffolds, facilitating critical comparison of AI output, customizing prompts for diverse learners, and using AI as a reflective dialogue partner. Where teachers enacted these practices, AI output became an artifact for critique rather than an answer key, and student activity shifted toward conjecture and metacognitive questioning. Where mediation was absent, authority migrated toward the algorithm and teachers became validators rather than first sources of knowledge. An exploratory comparison of 300 model responses found the free-tier model inaccurate in 32.7% of instances against 12% for the premium model (χ2(1)=17.5, p<0.001). The paper concludes that GenAI amplifies existing [[pedagogy|pedagogical]] conditions, and that its equitable promise is contingent on critical mediation and systemic support.
+> **Synthesis:** This eight-week [[qualitative-research|qualitative]] multiple-case study examined how ten secondary mathematics teachers in two contrasting public schools used [[generative-ai|ChatGPT]]-4 to scaffold learning, and what happened to classroom authority and [[equity-in-ai-education|equity]] when they did. Five teacher-mediated practices were identified: provoking inquiry with AI-generated problems, sequencing hint-based scaffolds, facilitating critical comparison of AI output, customizing prompts for diverse learners, and using AI as a reflective dialogue partner. Where teachers enacted these practices, AI output became an artifact for critique rather than an answer key, and student activity shifted toward conjecture and metacognitive questioning. Where mediation was absent, authority migrated toward the algorithm and teachers became validators rather than first sources of knowledge. An exploratory comparison of 300 model responses found the free-tier model inaccurate in 32.7% of instances against 12% for the premium model, a gap far wider than chance would produce. The paper concludes that GenAI amplifies existing [[pedagogy|pedagogical]] conditions, and that its equitable promise is contingent on critical mediation and systemic support.
 
 ## Key Findings
 
 - Five teacher-mediated scaffolding practices were identified: AI-generated problem posing, sequenced hint scaffolds, critical comparison of AI output, differentiated [[prompt-engineering|prompting]], and reflective dialogue.
 - Students using AI as a reflective dialogue partner moved from answer retrieval to self-regulated reasoning; one student reported the AI "didn't answer, it made me figure it out myself."
-- An exploratory comparison of 300 model responses found the free-tier model inaccurate in 49 of its 150 responses (32.7%) against 18 instances (12%) for the premium model (χ2(1)=17.5, p<0.001).
+- An exploratory comparison of 300 model responses found the free-tier model inaccurate in 49 of its 150 responses (32.7%) against 18 instances (12%) for the premium model, a gap the authors treat as a real difference in quality between tiers.
 - Power shifted toward the algorithm: students consulted the AI before their teacher and returned for validation. One teacher described moving from "oracle" to "editor."
 - Coding reached saturation after 80% of the data; double coding of 25% of the data yielded 89% average agreement.
 - One teacher said the school acceptable use policy was 10 years old and did not mention AI; another described "conducting an experiment without informed consent."
@@ -54,10 +54,10 @@ The authors argue that GenAI is not a neutral tool but a culturally situated art
 
 ## What this means for practice
 
-- Treat AI output as a provisional artifact for critique: require students to place it beside their own work and justify which method is better.
-- Sequence AI assistance as hints that fade, pre-prompting the tool to withhold solutions so support declines as competence grows.
-- Teach and model [[critical-thinking|critical evaluation]] explicitly, since episodes where the AI errs become the strongest openings for mathematical argument.
-- Advocate for parity in tool quality and current data governance, given the ten-year-old acceptable use policy teachers described.
+- **Instructors.** Treat AI output as a provisional artifact for critique: require students to place it beside their own work and justify which method is better.
+- **Instructors.** Sequence AI assistance as hints that fade, pre-prompting the tool to withhold solutions so support declines as competence grows.
+- **Instructors.** Teach and model [[critical-thinking|critical evaluation]] explicitly, since episodes where the AI errs become the strongest openings for mathematical argument.
+- **Administrators.** Advocate for parity in tool quality and current data governance, given the ten-year-old acceptable use policy teachers described.
 
 ## Limitations
 

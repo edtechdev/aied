@@ -1,6 +1,6 @@
 ---
 title: "Bridging the articulation gap: A multi-agent conversational AI platform for compassionate scaffolding of technical interview skills"
-created: "2026-11-29T07:00:00-05:00"
+created: "2026-11-29T06:49:31-05:00"
 updated: "2026-11-29T07:00:00-05:00"
 type: article
 authors: ["Fernando, O. N. N.", "Lai, D. M. X.", "Manoj, S.", "Ong, C. A.", "Merritt, T. R.", "Quek, C. L. G."]

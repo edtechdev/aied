@@ -46,9 +46,9 @@ Readers searching for code will find [a GitHub repository named AgenticMath](htt
 
 ## What this means for practice
 
-- **Budget for filtering and evaluation, not only for generation.** The gains come from the stages that remove weak problems, so a synthesis pipeline without quality gates is likely to waste its data budget.
-- **Score problems before you synthesize from them.** Filtering seed items for complexity, information value, and clarity is cheap and improved downstream results, which is useful when a course already has a problem bank.
-- **Know that the supervision is model-written.** Items generated this way carry no human answer, so anyone reusing such a corpus should check a sample before trusting it for [[assessment|assessment]].
+- **Program designers.** Budget for filtering and evaluation, not only for generation. The gains come from the stages that remove weak problems, so a synthesis pipeline without quality gates is likely to waste its data budget.
+- **Curriculum designers.** Score problems before you synthesize from them. Filtering seed items for complexity, information value, and clarity is cheap and improved downstream results, which is useful when a course already has a problem bank.
+- **Assessment designers.** Know that the supervision is model-written. Items generated this way carry no human answer, so anyone reusing such a corpus should check a sample before trusting it for [[assessment|assessment]].
 
 ## Limitations
 

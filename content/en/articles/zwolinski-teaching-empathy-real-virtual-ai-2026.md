@@ -26,7 +26,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Zwoliński, Dubiel and Kamińska (2026) compared three ways of teaching [[empathy|empathy]] to 64 first-semester master's students in an accessibility and universal design course at Lodz University of Technology: real-world role-play with wheelchairs, aging suits and pregnancy simulators in a grocery store; the same equipment combined with a VR lab; and a purely dialogic condition in which students built personas and explored shopping barriers with ChatGPT-4.0. All three produced statistically significant pre-post gains on the Davis Interpersonal Reactivity Index, but the ordering was consistent: role-play gained 13.2%, VR 11.6%, and AI 8.8%. Only the Personal Distress subscale differed significantly between groups (F(2, 61) = 7.595, p = .0011), and the custom persona questionnaire found no between-group differences at all. The comparison is confounded by exposure time — 125, 87 and 42 minutes respectively — which the authors acknowledge.
+> **Synthesis:** Zwoliński, Dubiel and Kamińska (2026) compared three ways of teaching [[empathy|empathy]] to 64 first-semester master's students in an accessibility and universal design course at Lodz University of Technology: real-world role-play with wheelchairs, aging suits and pregnancy simulators in a grocery store; the same equipment combined with a VR lab; and a purely dialogic condition in which students built personas and explored shopping barriers with ChatGPT-4.0. All three produced statistically significant pre-post gains on the Davis Interpersonal Reactivity Index, but the ordering was consistent: role-play gained the most (13.2%), VR next, and the AI condition least. Only the Personal Distress subscale differed significantly between groups, with role-play higher than the AI condition and VR lower than role-play, while the custom persona questionnaire found no between-group differences at all. The comparison is confounded by exposure time — 125, 87 and 42 minutes respectively — which the authors acknowledge.
 
 **Relevance to [[ai-education|AI education]]:** This is a direct test of whether an LLM can substitute for embodied experience in [[experiential-learning|experiential learning]] about disability and accessibility. It finds a real but smaller effect for the dialogic condition, which matters for [[design-education|design education]] programs that cannot afford simulators, wheelchairs or store visits.
 
@@ -54,10 +54,10 @@ It is also the subscale most likely to reflect the experience of the task itself
 
 ## What this means for practice
 
-- **Do not treat an LLM as a replacement for embodied experience when the goal is affective learning.** The AI condition worked, but it produced the smallest gains in the least time, so the honest claim is "cheaper and faster with a smaller effect," not "equivalent."
-- **Budget the time, not just the tool.** Because the conditions differed threefold in duration, a fair comparison would equalize exposure.
-- **Use the AI condition for scale and preparation.** Building personas with an LLM is a plausible pre-briefing or homework step before a store visit or VR session, which is what students themselves recommended.
-- **Measure the specific attitude you care about.** The generic IRI and the persona-specific questionnaire disagreed about whether method mattered.
+- **Instructors.** Do not treat an LLM as a replacement for embodied experience when the goal is affective learning. The AI condition worked, but it produced the smallest gains in the least time, so the honest claim is "cheaper and faster with a smaller effect," not "equivalent."
+- **Curriculum designers.** Budget the time, not just the tool. Because the conditions differed threefold in duration, a fair comparison would equalize exposure.
+- **Instructors.** Use the AI condition for scale and preparation. Building personas with an LLM is a plausible pre-briefing or homework step before a store visit or VR session, which is what students themselves recommended.
+- **Assessment designers.** Measure the specific attitude you care about. The generic IRI and the persona-specific questionnaire disagreed about whether method mattered.
 
 ## Limitations
 

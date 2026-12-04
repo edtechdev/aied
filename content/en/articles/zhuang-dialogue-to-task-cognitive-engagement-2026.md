@@ -68,10 +68,10 @@ The process models explain why a count is a poor summary. Dialogue recurred thro
 
 ## What this means for practice
 
-- **Instructors:** Stop reading prompt volume as effort, and stop reading a Passive thread as passivity. Ask what the student wrote in it and what they did after it, because a Passive thread with a self-written request behaved differently from one built from starters.
-- **Instructors:** Put the student's own artifact or claim in front of the companion. Creation produced the most Constructive and Interactive dialogue because there was a draft to explain, defend and revise, and that condition is reproducible in any task.
-- **Instructional designers:** Treat starters as an entry point, not a substitute. A template that asks students to name the difficulty or say what they have already considered preserves accessibility while leaving room for a student-composed message.
-- **Administrators:** Commission four separate indicators rather than one engagement score — message source, engagement mode, position in the workflow, and what followed the dialogue — and report continuation and correctness separately in practice settings.
+- **Instructors.** Stop reading prompt volume as effort, and stop reading a Passive thread as passivity. Ask what the student wrote in it and what they did after it, because a Passive thread with a self-written request behaved differently from one built from starters.
+- **Instructors.** Put the student's own artifact or claim in front of the companion. Creation produced the most Constructive and Interactive dialogue because there was a draft to explain, defend and revise, and that condition is reproducible in any task.
+- **Curriculum designers.** Treat starters as an entry point, not a substitute. A template that asks students to name the difficulty or say what they have already considered preserves accessibility while leaving room for a student-composed message.
+- **Administrators.** Commission four separate indicators rather than one engagement score — message source, engagement mode, position in the workflow, and what followed the dialogue — and report continuation and correctness separately in practice settings.
 
 ## Limitations
 

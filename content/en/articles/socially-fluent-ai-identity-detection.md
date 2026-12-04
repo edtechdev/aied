@@ -19,8 +19,8 @@ The implications for education are significant. As AI agents increasingly partic
 
 - **Researchers.** Report signal-detection sensitivity rather than raw accuracy: explicit identity judgments performed near chance (AUC = 0.527, 95% CI [0.48, 0.57]) while the same interactional cues classified ground-truth identity at mean AUC = 0.983 under group-wise cross-validation.
 - **Instructors.** Disclose AI teammates in the assignment itself instead of expecting students to detect them, since the suspicion heuristics students use — response latency and perceived fluency — were only weakly aligned with actual identity.
-- Shift [[ai-literacy|AI literacy]] work away from detection training toward source verification and disclosure norms, because even participants who formed coherent social impressions of their teammates did not convert those impressions into correct identity judgments.
-- Design [[group-work|group work]] for the social consequences of undisclosed agents rather than for detectability: participants calibrated perceived trust and humanness to conversational stance even while identity inference failed.
+- **Curriculum designers.** Shift [[ai-literacy|AI literacy]] work away from detection training toward source verification and disclosure norms, because even participants who formed coherent social impressions of their teammates did not convert those impressions into correct identity judgments.
+- **Instructors.** Design [[group-work|group work]] for the social consequences of undisclosed agents rather than for detectability: participants calibrated perceived trust and humanness to conversational stance even while identity inference failed.
 
 ## Limitations
 

@@ -61,8 +61,8 @@ The study measures text, not readers. Its educational value is a design and eval
 ## What this means for practice
 
 - **Instructors.** Read AI-generated explanations, worked examples and feedback as drafts with a readability problem of their own: the difficulty is syntactic and lexical rather than a matter of length, so a readability score will not catch it, and simplifying a dense explanation may mean rewriting it rather than shortening it.
-- **[[learning-design|Instructional designers]].** When AI produces reading material for a course, check the constructions this study names — stacked nouns, nominalized verbs, inanimate subjects, long dependencies — rather than relying on a grade-level formula alone.
-- **[[educational-technology-developers|Educational technology developers]].** Screen generated content on psycholinguistic features before it reaches learners, and treat readability as something to enforce at generation or post-training time, not only to measure after the fact.
+- **Curriculum designers.** In [[learning-design|instructional design]], when AI produces reading material for a course, check the constructions this study names — stacked nouns, nominalized verbs, inanimate subjects, long dependencies — rather than relying on a grade-level formula alone.
+- **Program designers.** As [[educational-technology-developers|educational technology developers]], screen generated content on psycholinguistic features before it reaches learners, and treat readability as something to enforce at generation or post-training time, not only to measure after the fact.
 - **Researchers.** Evaluate AI-written educational text against meaning-preserving paraphrases and human baselines for the genre, so that a claim about readability distinguishes what the content required from what the model preferred.
 
 ## Limitations

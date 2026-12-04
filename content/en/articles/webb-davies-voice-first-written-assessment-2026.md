@@ -67,9 +67,9 @@ Three illustrative configurations carry the model across disciplines: an argumen
 
 ## What this means for practice
 
-- **Start from one task, not the whole programme.** Pick a single high-stakes written assignment, add an observed and ungraded capture of reasoning on an unseen prompt, and grade the final artifact against that baseline.
-- **Specify what Stage 1 must show, not what form it takes.** Position on the question, warrant, competing interpretations and selection rationale should be visible whether the student speaks, outlines or draws.
-- **Keep the viva rare and narrow.** Reserve it for submissions where continuity of question, stance or reasoning cannot be reconstructed, and ask how the argument developed rather than whether the student wrote it.
+- **Assessment designers.** Start from one task, not the whole program. Pick a single high-stakes written assignment, add an observed and ungraded capture of reasoning on an unseen prompt, and grade the final artifact against that baseline.
+- **Assessment designers.** Specify what Stage 1 must show, not what form it takes. Position on the question, warrant, competing interpretations and selection rationale should be visible whether the student speaks, outlines or draws.
+- **Assessment designers.** Keep the viva rare and narrow. Reserve it for submissions where continuity of question, stance or reasoning cannot be reconstructed, and ask how the argument developed rather than whether the student wrote it.
 
 ## Limitations
 

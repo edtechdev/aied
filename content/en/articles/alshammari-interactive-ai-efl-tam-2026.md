@@ -74,11 +74,11 @@ What they do establish independently is the conditionality. Acceptance coexists 
 
 ## What this means for practice
 
-- **Instructors:** Design AI tasks around follow-up dialogue and error-specific feedback rather than one-shot answers. Interactivity and feedback moved different beliefs, so optimizing for one does not substitute for the other.
-- **Language instructors:** Require students to compare AI output against course materials and to say which suggestions they rejected and why. The interviewees who used the tool well described exactly that selective practice.
-- **Educational technology developers:** Prioritize adjustable explanations, requests for simpler or fuller responses, and guidance that names the error instead of rewriting the text.
-- **Administrators:** Fund training in prompt formulation, verification, privacy and integrity, and publish rules separating acceptable assistance from misconduct; formal training reached a small minority here while most learned alone.
-- **Researchers:** Pair intention instruments with usage logs or performance measures before claiming that acceptance predicts learning.
+- **Instructors.** Design AI tasks around follow-up dialogue and error-specific feedback rather than one-shot answers. Interactivity and feedback moved different beliefs, so optimizing for one does not substitute for the other.
+- **Instructors.** Require students to compare AI output against course materials and to say which suggestions they rejected and why. The interviewees who used the tool well described exactly that selective practice.
+- **Program designers.** When choosing a language tool, prioritize adjustable explanations, requests for simpler or fuller responses, and guidance that names the error instead of rewriting the text.
+- **Administrators.** Fund training in prompt formulation, verification, privacy and integrity, and publish rules separating acceptable assistance from misconduct; formal training reached a small minority here while most learned alone.
+- **Researchers.** Pair intention instruments with usage logs or performance measures before claiming that acceptance predicts learning.
 
 ## Limitations
 

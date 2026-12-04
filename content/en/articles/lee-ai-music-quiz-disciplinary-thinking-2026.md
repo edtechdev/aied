@@ -71,10 +71,10 @@ Student 26 supplies the design conclusion in miniature: the tool was "an interes
 
 ## What this means for practice
 
-- **Instructors:** Do not make a quiz app the central or compulsory tutorial activity for everyone. The authors recommend optional or semi-structured review outside class time, with class time reserved for discussion and interpretation, and no more than a brief in-class demonstration or debrief.
-- **Designers:** Build open-ended and opinion-based prompts, make [[ai-feedback-quality|feedback]] explicitly interpretive rather than only corrective, and test whether the system can distinguish a copied keyword from an argued answer before students trust its verdicts.
-- **Administrators:** Report app-experience items separately from perceived topic understanding. A high understanding mean alongside a low rating for comparison with traditional tutorials describes a cohort that felt it had learned but did not endorse the mode, and averaging the two hides the decision you need to make.
-- **Researchers:** Treat recommendation groups as analytic categories rather than student types, and pair self-report with objective or artifact-based measures, since this design cannot separate the app's effect from the novelty of the activity.
+- **Instructors.** Do not make a quiz app the central or compulsory tutorial activity for everyone. The authors recommend optional or semi-structured review outside class time, with class time reserved for discussion and interpretation, and no more than a brief in-class demonstration or debrief.
+- **Designers.** Build open-ended and opinion-based prompts, make [[ai-feedback-quality|feedback]] explicitly interpretive rather than only corrective, and test whether the system can distinguish a copied keyword from an argued answer before students trust its verdicts.
+- **Administrators.** Report app-experience items separately from perceived topic understanding. A high understanding mean alongside a low rating for comparison with traditional tutorials describes a cohort that felt it had learned but did not endorse the mode, and averaging the two hides the decision you need to make.
+- **Researchers.** Treat recommendation groups as analytic categories rather than student types, and pair self-report with objective or artifact-based measures, since this design cannot separate the app's effect from the novelty of the activity.
 
 ## Limitations
 

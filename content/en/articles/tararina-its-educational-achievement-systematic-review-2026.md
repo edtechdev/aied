@@ -63,10 +63,10 @@ The supply-side shift is worth noting alongside this. All 21 LLM-based evaluatio
 
 ## What this means for practice
 
-- **Administrators:** ask what the comparison was. A vendor claim that a system improves achievement usually means it beat no system, and the review gives no more than 13 studies on how it fares against the platform or tutoring service you would otherwise fund.
-- **Instructors:** expect the largest effects where students use the system across a term rather than in a single session; 89% of studies lasting 13 weeks or longer reported an advantage against 58% of single-session studies.
-- **Instructors:** check what the system adapts to. The review excluded systems that do not adapt from performance data, so a tool that returns generic hints is outside this evidence, whatever its interface suggests.
-- **Educational technology developers:** report the comparison arm explicitly, including which features were disabled for the control. Without that, your evaluation lands in the design-feature group and cannot speak to whether the system works.
+- **Administrators.** Ask what the comparison was. A vendor claim that a system improves achievement usually means it beat no system, and the review gives no more than 13 studies on how it fares against the platform or tutoring service you would otherwise fund.
+- **Instructors.** Expect the largest effects where students use the system across a term rather than in a single session; 89% of studies lasting 13 weeks or longer reported an advantage against 58% of single-session studies.
+- **Instructors.** Check what the system adapts to. The review excluded systems that do not adapt from performance data, so a tool that returns generic hints is outside this evidence, whatever its interface suggests.
+- **Educational technology developers.** Report the comparison arm explicitly, including which features were disabled for the control. Without that, your evaluation lands in the design-feature group and cannot speak to whether the system works.
 
 ## Limitations
 

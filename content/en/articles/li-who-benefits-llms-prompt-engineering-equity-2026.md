@@ -23,18 +23,18 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Two linked studies ask where the benefit of [[llm|large language models]] actually accrues. In a survey of 380 Chinese undergraduates, [[prompt-engineering|prompt engineering competence]] correlated strongly with perceived academic gains (*r* = .793) but only weakly with perceived [[equity-in-ai-education|educational inequity]] (*r* = −.131), and family digital capital worked largely *through* competence rather than alongside it. A second, within-subject experiment then showed that a five-component prompt scaffold — Role, Goal, Input, Process, Output — raised rated output quality from 3.318 to 4.603 across four model families and four task types, which is what makes competence teachable rather than a fixed endowment.
+> **Synthesis:** Two linked studies ask where the benefit of [[llm|large language models]] actually accrues. In a survey of 380 Chinese undergraduates, [[prompt-engineering|prompt engineering competence]] tracked perceived academic gains closely but perceived [[equity-in-ai-education|educational inequity]] hardly at all, and family digital capital worked largely *through* competence rather than alongside it. A second, within-subject experiment then showed that a five-component prompt scaffold — Role, Goal, Input, Process, Output — lifted rated output quality from 3.318 to 4.603 on a five-point scale across four model families and four task types, which is what makes competence teachable rather than a fixed endowment.
 
 ## Key Findings
 
 1. Stage 1 surveyed 407 Chinese undergraduates who had used LLMs and analyzed 380 who passed the attention check; 35.3% were computer-science or CS-related majors, and gender was balanced (48.7% male, 48.9% female).
-2. Prompt engineering competence (PEC) was strongly associated with perceived academic gains, *r* = .793, *p* < .001, and only weakly, negatively associated with perceived educational inequity, *r* = −.131, *p* = .010.
+2. Prompt engineering competence (PEC) was strongly associated with perceived academic gains and only weakly, negatively with perceived educational inequity; both associations were reliable.
 3. Family digital capital sat below the scale midpoint in this sample, and its association with perceived academic gains was largely indirect through PEC rather than direct.
 4. Gaming experience and a planning/independent-work tendency explained substantial variance in PEC alongside background resources — experience and disposition mattered as much as household capital.
 5. Stage 2 ran 400 matched basic-versus-refined prompt comparisons across four higher-education task types (situational, problem-based, [[project-based-learning|project-based]], reflective learning) and four model families, generating 800 outputs rated on seven quality dimensions by two human experts and an LLM rater.
-6. Refined prompts improved overall quality from *M* = 3.318 to *M* = 4.603, a paired difference of Δ = +1.285, 95% CI [1.255, 1.315], with nonparametric tests agreeing.
-7. Gains were largest where structure was previously missing: use of provided materials +1.546, role and context consistency +1.341, actionability and improvement orientation +1.320, structure and format compliance +1.285.
-8. Every model family improved under the scaffold, from +1.161 (OpenAI) to +1.436 (Claude), and models with lower baseline quality gained more — a lower-baseline, larger-marginal-return pattern.
+6. Refined prompts lifted overall rated quality from 3.318 to 4.603 on a five-point scale, a gain of about one and a quarter points, with nonparametric tests agreeing.
+7. Gains were largest where structure was previously missing: use of provided materials, role and context consistency, actionability and improvement orientation, then structure and format compliance — in that order.
+8. Every model family improved under the scaffold, OpenAI least and Claude most, and models with lower baseline quality gained more — a lower-baseline, larger-marginal-return pattern.
 
 ## Two stages, two kinds of evidence, one argument
 
@@ -64,7 +64,7 @@ The cross-model robustness matters for institutions that cannot standardise on o
 
 - **Instructors.** Teach prompt structure explicitly, not prompting as a knack. A five-component prompt — role, goal, inputs, process constraints, output format — is checkable [[feedback|feedback]] material, and in this experiment it lifted rated quality on every model tested.
 - **Curriculum designers.** Put prompt competence in the assessed [[curriculum-design|curriculum]] rather than in optional study-skills advice. If competence mediates who converts access into gain, leaving it informal reproduces the gap the tool was supposed to close.
-- **[[administrator|Administrators]] and policymakers.** Count competence, not licenses. Provisioning the same model to everyone does not equalise benefit when household capital works through skill; measure and teach the skill.
+- **Administrators and policymakers.** Count competence, not licenses. Provisioning the same model to everyone does not equalize benefit when household capital works through skill; [[administrator|administrators]] should measure and teach the skill.
 - **Researchers.** Treat rated output quality and learning as different outcomes. The experiment here measures what the model produced, not what the student learned, and the next study needs the learning measure.
 
 ## Limitations

@@ -1,6 +1,6 @@
 ---
 title: "Miscalibrated AI improves human calibration: An alignment problem for AI-assisted Decision education"
-created: "2026-11-19T09:30:00-05:00"
+created: "2026-11-19T09:27:58-05:00"
 updated: "2026-11-19T09:30:00-05:00"
 type: article
 published: "2026"

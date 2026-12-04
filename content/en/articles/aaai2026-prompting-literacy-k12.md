@@ -44,12 +44,12 @@ The lowest accuracy (Purpose, 0.85) stemmed from the auto-grader over-generating
 ## Key Findings
 
 ### Prompting Skill Improvement
-- Students improved significantly at **embedding background/context information** in prompts (McNemar test, p = .039 from Q1 to Q3)
+- Students improved significantly at **embedding background/context information** in prompts, the one dimension that moved between the first question and the third
 - Students performed well on Relevance, Conciseness, and Purpose even in the first question (ceiling effects)
-- **Prior AI usage frequency was positively correlated with initial prompt quality** (r = 0.27, p = .017), suggesting an [[equity-in-ai-education|equity]] concern
+- **Prior AI usage frequency was positively associated with initial prompt quality**, suggesting an [[equity-in-ai-education|equity]] concern: students who already used AI often began with stronger prompts
 
 ### Confidence and Perception
-- [[self-report-measures|Self-reported]] confidence in using AI for learning **increased by 10.4%** (p < .001)
+- [[self-report-measures|Self-reported]] confidence in using AI for learning **increased by about a tenth**, a significant gain
 - **87% of students** reported learning AI-related knowledge (how to use AI for learning, how to ask effective questions, AI's capabilities)
 - Students valued: direct [[student-ai-interaction|AI interaction]], scenario-based design, immediate comprehensive feedback, and visual elements
 

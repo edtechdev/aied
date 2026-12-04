@@ -27,10 +27,10 @@ The authors are careful that distributional realism and ability alignment are di
 
 ## What this means for practice
 
-- **[[educational-measurement|Educational measurement]] researchers.** When predicting [[item-response-theory|item difficulty]] from few labeled examples, prefer a simulator aligned by preference pairs over one finetuned only to imitate real responses: SFT conditions weakly on ability because its objective rewards reproducing response text, not tying quality to ability.
-- Do not read the large-model result as a free win. CAP's advantage is specific to the few-pair regime at the smaller scale; at 3B, with more rejected responses per chosen response, it is comparable to SMART rather than clearly better.
-- Treat realism and ability alignment as separate goals when validating a simulator: check aggregate distributional metrics (MAUVE, FID, KL divergence) alongside the ability-alignment metric, because a simulator can be realistic in aggregate yet poorly tied to the prompted ability.
-- Build preference pairs from the ability gap directly rather than from scoring likelihood. CAP selects each pair because one response comes from a student of a sufficiently different ability, which needs no extra machinery beyond the ability labels and the IRT scoring already in the pipeline.
+- **Researchers.** In [[educational-measurement|educational measurement]], when predicting [[item-response-theory|item difficulty]] from few labeled examples, prefer a simulator aligned by preference pairs over one finetuned only to imitate real responses: SFT conditions weakly on ability because its objective rewards reproducing response text, not tying quality to ability.
+- **Researchers.** Do not read the large-model result as a free win. CAP's advantage is specific to the few-pair regime at the smaller scale; at 3B, with more rejected responses per chosen response, it is comparable to SMART rather than clearly better.
+- **Researchers.** Treat realism and ability alignment as separate goals when validating a simulator: check aggregate distributional metrics (MAUVE, FID, KL divergence) alongside the ability-alignment metric, because a simulator can be realistic in aggregate yet poorly tied to the prompted ability.
+- **Researchers.** Build preference pairs from the ability gap directly rather than from scoring likelihood. CAP selects each pair because one response comes from a student of a sufficiently different ability, which needs no extra machinery beyond the ability labels and the IRT scoring already in the pipeline.
 
 ## Limitations
 

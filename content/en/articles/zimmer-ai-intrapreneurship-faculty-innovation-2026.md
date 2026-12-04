@@ -14,13 +14,13 @@ audience: [instructors, faculty developers, administrators]
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Zimmer argues that [[generative-ai|generative AI]] disrupted [[higher-ed|higher education]] faster than institutions could respond, and that the answer is not top-down strategy but educator-led "AI intrapreneurship." Drawing on intrapreneurship theory (Pinchot, 1985; Neessen et al., 2019), he defines it across three interdependent modes: building AI-powered [[pedagogy|pedagogical]] tools, building AI-resilient [[assessment|assessment]] and learning strategies, and reclaiming bandwidth by using AI to cut administrative burden. The case rests on a documented gap — 72% of surveyed US instructors have used generative AI for at least one instructional purpose, yet only 14% feel confident using it for teaching — and on his claim that AI both created the disruption and lowered the barrier to answering it, through [[vibe-coding|vibe coding]] and no-code building. He maps concrete use cases and organizational enablers, then concludes that universities must learn to recognize, support and scale faculty-built innovation or "risk being innovated around by their own faculty." Students and employers, he warns, may otherwise stop treating the degree as evidence of learning.
+> **Synthesis:** Zimmer argues that [[generative-ai|generative AI]] disrupted [[higher-ed|higher education]] faster than institutions could respond, and that the answer is not top-down strategy but educator-led "AI intrapreneurship." Drawing on intrapreneurship theory (Pinchot, 1985; Neessen et al., 2019), he defines it across three interdependent modes: building AI-powered [[pedagogy|pedagogical]] tools, building AI-resilient [[assessment|assessment]] and learning strategies, and reclaiming bandwidth by using AI to cut administrative burden. The case rests on a documented gap: 72% of surveyed US instructors have used generative AI for at least one instructional purpose, yet only 14% feel confident using it for teaching. It also rests on his claim that AI both created the disruption and lowered the barrier to answering it, through [[vibe-coding|vibe coding]] and no-code building. He maps concrete use cases and organizational enablers, then concludes that universities must learn to recognize, support and scale faculty-built innovation or "risk being innovated around by their own faculty." Students and employers, he warns, may otherwise stop treating the degree as evidence of learning.
 
 ## Key Findings
 
 - AI intrapreneurship describes educators who take hands-on responsibility for building AI-powered teaching solutions, building AI-resilient solutions that "ensure authentic, verifiable student learning," and reclaiming bandwidth by reducing administrative burden.
-- Adoption outruns confidence: 72% of surveyed US instructors have used generative AI instructionally, yet only 14% feel confident using it for teaching; faculty adoption rose from 24% in 2023 to 49% in 2025.
-- Institutional response lags the disruption: 57% of institutions treat AI as a strategic priority, yet only 22% had an institution-wide AI strategy and 39% formal acceptable use [[educational-policy-ai|policies]].
+- Adoption outruns confidence: 72% of surveyed US instructors have used generative AI instructionally, yet only 14% feel confident using it for teaching, and faculty adoption roughly doubled between 2023 and 2025.
+- Institutional response lags the disruption: a majority of institutions treat AI as a strategic priority, yet few had an institution-wide AI strategy or formal acceptable use [[educational-policy-ai|policies]].
 - The author argues for redesign over detection, pointing to Australia's TEQSA Two-Lane Approach and the AI Assessment Scale's "five-level framework for calibrating AI use."
 - Vibe coding lowers the barrier: Karpathy coined the term in February 2025, and the author — who says he does not know how to code — used Claude Code to build a link-checker for 321 course links.
 - Hornsby et al.'s (2002) Corporate Entrepreneurship Assessment Instrument names five organizational enablers, and Adobe's Kickbox gave each employee a kit with \$1,000 in seed funding and "no approval requirement."
@@ -39,10 +39,10 @@ Vibe coding — Karpathy's February 2025 coinage for building software through n
 
 ## What this means for practice
 
-- Treat faculty-built AI tools as innovations to support, not shadow IT to suppress, with lightweight prototyping and no early approval gates.
-- Count assessment redesign as scholarly work in promotion and tenure, the enabler Mode 2 depends on.
-- Design two-lane assessment: secure verification for foundational competency, [[explainable-ai|transparent AI]]-engaged work for professional capability.
-- Protect faculty time; three hours a week saved on compliance can fund redesign and tool building.
+- **Program leaders.** Treat faculty-built AI tools as innovations to support, not shadow IT to suppress, with lightweight prototyping and no early approval gates.
+- **Administrators.** Count assessment redesign as scholarly work in promotion and tenure, the enabler Mode 2 depends on.
+- **Assessment designers.** Design two-lane assessment: secure verification for foundational competency, [[explainable-ai|transparent AI]]-engaged work for professional capability.
+- **Administrators.** Protect faculty time; three hours a week saved on compliance can fund redesign and tool building.
 
 ## Limitations
 

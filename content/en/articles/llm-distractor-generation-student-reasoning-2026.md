@@ -22,16 +22,16 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **Reasoning improves alignment.** Proportional match rises from direct [[prompt-engineering|prompting]] to chain-of-thought to reasoning: DeepSeek-V3.2 goes 0.34, 0.51, 0.52 on Eedi and 0.08, 0.13, 0.14 on SciQ; GLM-4.7 goes 0.42, 0.50, 0.52 and 0.12, 0.15, 0.15.
-2. **A ten-strategy taxonomy captures the process.** Tags cover interpretation (INTER), correct-answer reference (CORR), conceptual link (LINK), error description (ERR_DESC), error [[simulation|simulation]] (ERR_SIM), outcome instantiation (INST), plausibility (PLAUS), discriminability (DISCR), curation (CURATE) and reconsideration (RECON); annotation reached precision 0.97 and recall 0.95 on a 64-trace human-checked subset.
+1. **Reasoning improves alignment.** Proportional match rises from direct [[prompt-engineering|prompting]] to chain-of-thought to reasoning: on Eedi both models reached about half of the human-authored distractors, while on SciQ they stayed near one in seven.
+2. **A ten-strategy taxonomy captures the process.** Tags cover interpretation (INTER), correct-answer reference (CORR), conceptual link (LINK), error description (ERR_DESC), error [[simulation|simulation]] (ERR_SIM), outcome instantiation (INST), plausibility (PLAUS), discriminability (DISCR), curation (CURATE) and reconsideration (RECON). On a 64-trace human-checked subset, annotation came close to perfect on both precision and recall.
 3. **The domains use different construction strategies.** LINK is prevalent on SciQ but nearly absent on Eedi, whereas ERR_DESC and ERR_SIM dominate on Eedi and appear only sporadically on SciQ; DISCR and RECON differ less sharply but consistently between the two datasets.
 4. **Models solve first, then inject an error.** 95.2% of traces construct a step-by-step solution, and 73.8% of those diverge at a specific step to insert a misconception.
-5. **Error simulation rarely fails.** Simulating a specific Eedi misconception, DeepSeek-V3.2 reaches mean accuracy 0.92 plus or minus 0.02, though only 62% of faithful distractors appear in the human-authored ground-truth set.
-6. **Correct-solution recovery is a primary bottleneck.** Giving the correct answer in the prompt raises proportional match by 6.4% relative on Eedi (0.52 to 0.56) and 30.7% on SciQ (0.14 to 0.18), both significant under a paired t-test at p<0.01.
-7. **Selection is a second bottleneck.** An oracle ranker over proposed candidates raises proportional match from 0.52 to 0.67 on Eedi and 0.14 to 0.29 on SciQ; the model argues against keeping 28% of valid candidates on Eedi and 15% on SciQ.
+5. **Error simulation rarely fails.** Simulating a specific Eedi misconception, DeepSeek-V3.2 reached about 92% accuracy, though only 62% of its faithful distractors appeared in the human-authored ground-truth set.
+6. **Correct-solution recovery is a primary bottleneck.** Giving the correct answer in the prompt raised proportional match by 6.4% relative on Eedi and 30.7% on SciQ, both significant under a paired t-test.
+7. **Selection is a second bottleneck.** An oracle ranker over proposed candidates raised proportional match from about half to two-thirds on Eedi and from one in seven to nearly three in ten on SciQ; the model argued against keeping 28% of valid candidates on Eedi and 15% on SciQ.
 8. **Some valid distractors are never generated.** 33% of human-authored distractors on Eedi and 71% on SciQ never appear in the reasoning trace.
-9. **Enforced structure adds nothing.** A prompt mandating explicit multi-step reasoning gives no significant gain (DeepSeek 0.52 to 0.55; GLM 0.52 to 0.52; p>0.05); the models already self-organize an effective structure.
-10. **Reasoning cuts invalid and redundant options.** Enabling reasoning lowers candidates equal to the correct answer by about 92% and repetitions by about 82% on Eedi, with correct-answer candidates falling 82% on SciQ.
+9. **Enforced structure adds nothing.** A prompt mandating explicit multi-step reasoning gave no significant gain; the models already self-organize an effective structure.
+10. **Reasoning cuts invalid and redundant options.** Enabling reasoning lowered candidates equal to the correct answer by about 92% and repetitions by about 82% on Eedi, with correct-answer candidates falling 82% on SciQ.
 
 ## How the taxonomy was built
 
@@ -47,9 +47,9 @@ Failures localize cleanly. Error simulation and the implicit reasoning structure
 
 ## What this means for practice
 
-- **Model developers** building item-generation tools should anchor generation to an explicit, verified correct solution and treat candidate ranking as a separate stage, since the oracle gap shows selection discards valid options.
-- **Assessment designers** should expect domain-dependent behavior and concentrate [[human-in-the-loop-ai|human review]] on solution recovery and final set selection, the pipeline's two weak points.
-- **Researchers and educators** can reuse the ten-strategy taxonomy as an annotation scheme to inspect why a generated distractor is wrong, supporting [[cognitive-diagnosis|diagnostic]] intervention design and [[trust|trust]] in automated item generation.
+- **Assessment designers.** Anchor generation to an explicit, verified correct solution and treat candidate ranking as a separate stage, since the oracle gap shows selection discards valid options.
+- **Assessment designers.** Expect domain-dependent behavior and concentrate [[human-in-the-loop-ai|human review]] on solution recovery and final set selection, the pipeline's two weak points.
+- **Researchers.** Reuse the ten-strategy taxonomy as an annotation scheme to inspect why a generated distractor is wrong, supporting [[cognitive-diagnosis|diagnostic]] intervention design and [[trust|trust]] in automated item generation.
 
 ## Limitations
 

@@ -66,11 +66,11 @@ The author also reports the counter-evidence directly: research among Chinese un
 
 ## What this means for practice
 
-- **Instructors:** Build the decision-making tasks, not just tool fluency. [[self-assessment|Self-appraisal]], occupational information search, goal selection, planning and [[problem-solving|problem solving]] are the activities the larger pathway runs through, and they are teachable without any platform.
-- **Instructors:** Pair assistance with [[trust-calibration|calibrated trust]] exercises. Ask students to check an AI claim about a labor market or qualification requirement against a primary source, and to say what would change their mind — the trust measure captures belief in accuracy, privacy and nonmaleficence, not verified reliability.
-- **Advisers:** Put the tool inside a structured search, not in place of one. Students who used GenAI more also explored more, but the study cannot tell purposeful exploration from anxious browsing, so require a written plan and a record of what was checked.
-- **Administrators:** Treat self-perceived employability as a leading indicator, not an outcome, and track applications, interviews, offers and starting salaries alongside any confidence survey.
-- **Researchers:** Measure GenAI use by purpose and reliance rather than frequency alone; the four-item scale cannot distinguish career exploration from application drafting.
+- **Instructors.** Build the decision-making tasks, not just tool fluency. [[self-assessment|Self-appraisal]], occupational information search, goal selection, planning and [[problem-solving|problem solving]] are the activities the larger pathway runs through, and they are teachable without any platform.
+- **Instructors.** Pair assistance with [[trust-calibration|calibrated trust]] exercises. Ask students to check an AI claim about a labor market or qualification requirement against a primary source, and to say what would change their mind — the trust measure captures belief in accuracy, privacy and nonmaleficence, not verified reliability.
+- **Advisers.** Put the tool inside a structured search, not in place of one. Students who used GenAI more also explored more, but the study cannot tell purposeful exploration from anxious browsing, so require a written plan and a record of what was checked.
+- **Administrators.** Treat self-perceived employability as a leading indicator, not an outcome, and track applications, interviews, offers and starting salaries alongside any confidence survey.
+- **Researchers.** Measure GenAI use by purpose and reliance rather than frequency alone; the four-item scale cannot distinguish career exploration from application drafting.
 
 ## Limitations
 

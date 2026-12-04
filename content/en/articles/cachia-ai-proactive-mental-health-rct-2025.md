@@ -59,11 +59,11 @@ Two features matter for interpretation. First, the significant terms are Conditi
 
 ## What this means for practice
 
-- **Administrators:** A low-intensity, [[self-directed-learning|self-directed]] app can be offered to a whole student population without screening, and the benefit to expect is maintenance and social connection rather than symptom relief. It belongs upstream in a stepped-care model, alongside counseling rather than in place of it.
-- **Instructors:** Nothing here shows a well-being app raises academic outcomes; academic self-efficacy was unchanged. If you mention the app to students, frame it as personal growth rather than treatment, which is how the tested product presents itself.
-- **Designers:** The active ingredients named here are conversational: affect labeling, an activity matched to the student's context, and a reflective loop that returns patterns to the user. Building a [[conversational-ai|chatbot]] wrapper without that loop does not reproduce what was tested.
-- **Researchers:** Report buffering and improvement separately. A flat treatment arm against a declining control arm is a real effect, but it is not the same claim as a gain, and Week 6 cross-sectional differences can be marginal even when the interaction is significant.
-- **Institutions:** Six weeks is the whole evidence window. Nothing here establishes durability past the end of the semester, and the paper says so.
+- **Administrators.** A low-intensity, [[self-directed-learning|self-directed]] app can be offered to a whole student population without screening, and the benefit to expect is maintenance and social connection rather than symptom relief. It belongs upstream in a stepped-care model, alongside counseling rather than in place of it.
+- **Instructors.** Nothing here shows a well-being app raises academic outcomes; academic self-efficacy was unchanged. If you mention the app to students, frame it as personal growth rather than treatment, which is how the tested product presents itself.
+- **Program designers.** The active ingredients named here are conversational: affect labeling, an activity matched to the student's context, and a reflective loop that returns patterns to the user. Building a [[conversational-ai|chatbot]] wrapper without that loop does not reproduce what was tested.
+- **Researchers.** Report buffering and improvement separately. A flat treatment arm against a declining control arm is a real effect, but it is not the same claim as a gain, and Week 6 cross-sectional differences can be marginal even when the interaction is significant.
+- **Administrators.** Six weeks is the whole evidence window. Nothing here establishes durability past the end of the semester, and the paper says so.
 
 ## Limitations
 

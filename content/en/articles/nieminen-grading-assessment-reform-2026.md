@@ -1,6 +1,6 @@
 ---
 title: "Grading in an age of assessment reform: the elephant in the room"
-created: "2026-11-13T16:30:00-05:00"
+created: "2026-11-13T16:24:05-05:00"
 updated: "2026-11-13T16:30:00-05:00"
 type: article
 published: 2026-07-08
@@ -65,11 +65,11 @@ Removing grades is not a solution by itself. Pass/fail grading can create new fo
 
 ## What this means for practice
 
-- **Instructors:** When you AI-proof a task, state what the resulting grade will and will not tell a reader. A defended exam protects the mark; it does not make it a fuller account of what the student can do.
-- **Program leaders:** Check whether program-level reform changed anything a transcript records. If not, it is local to tasks while the program certifies achievement the old way.
-- **Assessment designers:** Treat AI grading as a measurement decision before a workflow decision: document what the marker claims to measure, where human judgment stays accountable, and what students are told.
-- **Administrators:** Write the grading question into AI policy. Guidance on student use and marking is not a position on whether letter grades remain the right representation.
-- **Policymakers:** Ask institutions to justify the achievement data they publish — who it serves and what it cannot show — not only whether AI produced it.
+- **Instructors.** When you AI-proof a task, state what the resulting grade will and will not tell a reader. A defended exam protects the mark; it does not make it a fuller account of what the student can do.
+- **Program leaders.** Check whether program-level reform changed anything a transcript records. If not, it is local to tasks while the program certifies achievement the old way.
+- **Assessment designers.** Treat AI grading as a measurement decision before a workflow decision: document what the marker claims to measure, where human judgment stays accountable, and what students are told.
+- **Administrators.** Write the grading question into AI policy. Guidance on student use and marking is not a position on whether letter grades remain the right representation.
+- **Administrators.** Ask institutions to justify the achievement data they publish — who it serves and what it cannot show — not only whether AI produced it.
 
 ## Limitations
 

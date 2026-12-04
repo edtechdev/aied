@@ -29,13 +29,13 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-- **Empowerment and threat moved trust in opposite directions.** Perceived AI empowerment was positively associated with trust in AI (β = 0.576, 95% CI [0.493, 0.653]), whereas perceived AI threat was negatively associated with trust in AI (β = −0.328, 95% CI [−0.420, −0.235]).
-- **Trust was the strongest single predictor of dependence.** Trust in AI was positively associated with GenAI dependence (β = 0.455, 95% CI [0.326, 0.581]).
-- **Both appraisals retained a direct association with dependence.** Perceived AI empowerment showed a positive direct association with dependence (β = 0.216, SE = 0.059, 95% CI [0.095, 0.328]), and perceived AI threat showed a negative direct association (β = −0.201, SE = 0.052, 95% CI [−0.305, −0.099]). H1–H5 were supported.
-- **The indirect paths through trust were significant in both directions.** Empowerment had a positive indirect association with dependence through trust (β = 0.262, SE = 0.044, 95% CI [0.182, 0.356]), accounting for 54.8% of the total effect; threat had a negative indirect association through trust (β = −0.149, SE = 0.033, 95% CI [−0.223, −0.094]), accounting for 42.6% of the total effect. Neither interval included zero, supporting H6a and H6b and indicating partial mediation.
-- **Total effects.** The total effect of empowerment on dependence was positive (β = 0.478, SE = 0.041, 95% CI [0.393, 0.552]); the total effect of threat was negative (β = −0.351, SE = 0.046, 95% CI [−0.442, −0.263]).
-- **The two appraisals were close to independent.** The correlation between perceived AI empowerment and perceived AI threat was weak and non-significant (r = 0.030), so positive and negative appraisals did not behave as opposite ends of one continuum.
-- **The model explained substantial variance.** Empowerment and threat jointly explained 42.7% of the variance in trust in AI (R² = 0.427); empowerment, threat and trust together explained 45.9% of the variance in dependence (R² = 0.459).
+- **Empowerment and threat moved trust in opposite directions.** Perceived AI empowerment was positively associated with trust in AI, whereas perceived AI threat was negatively associated with it. Both associations were strong and reliably above or below zero, and the empowerment path was close to twice the size of the threat path.
+- **Trust was the strongest single predictor of dependence.** Trust in AI was positively associated with GenAI dependence, a moderate-to-strong association that was reliably above zero.
+- **Both appraisals retained a direct association with dependence.** Perceived AI empowerment kept a positive direct association with dependence once trust was in the model, and perceived AI threat kept a negative one. Both were modest but reliably different from zero, so trust did not absorb the appraisals entirely. H1–H5 were supported.
+- **The indirect paths through trust were significant in both directions.** Empowerment carried a positive indirect association with dependence through trust, and threat carried a negative one. The trust pathway accounted for just over half of the empowerment total effect and a little over two-fifths of the threat total effect, and neither interval included zero, supporting H6a and H6b and indicating partial mediation.
+- **Total effects.** The total effect of empowerment on dependence was positive and the total effect of threat was negative, both reliably so, with the empowerment total somewhat larger in magnitude than the threat total.
+- **The two appraisals were close to independent.** The correlation between perceived AI empowerment and perceived AI threat was weak and non-significant, so positive and negative appraisals did not behave as opposite ends of one continuum.
+- **The model explained substantial variance.** Empowerment and threat jointly explained close to 43% of the variance in trust in AI, and empowerment, threat and trust together explained close to 46% of the variance in dependence.
 
 ## How the study was run
 

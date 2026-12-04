@@ -61,11 +61,11 @@ The transcripts support the reading. One participant described working with Copi
 
 ## What this means for practice
 
-- **Instructors:** keep human pair programming in the [[learning-design|course design]]. It produced lower performance and higher workload here, but also more positive, more aroused engagement and a retention trend that favored it.
-- **Instructors:** treat fast completion as a signal to check understanding, not as evidence of it. The AI advantage was large in the session and had disappeared from absolute retest scores a week later.
-- **Designers:** build friction into AI assistance for learning tasks — require an explanation of the plan before code exists, or a prediction of what the AI will produce. The condition with the best retention required students to reason aloud to a partner.
-- **Administrators:** do not use time-on-task or workload as proxies for learning. The lowest mental demand, time pressure and effort in the study sat in the condition with the weaker retention result.
-- **Researchers:** measure retention on tasks students have not already solved. The retest here repeated the same four problems, which makes it a test of reproduction rather than [[transfer-of-learning|transfer]].
+- **Instructors.** Keep human pair programming in the [[learning-design|course design]]. It produced lower performance and higher workload here, but also more positive, more aroused engagement and a retention trend that favored it.
+- **Instructors.** Treat fast completion as a signal to check understanding, not as evidence of it. The AI advantage was large in the session and had disappeared from absolute retest scores a week later.
+- **Program designers.** Build friction into AI assistance for learning tasks — require an explanation of the plan before code exists, or a prediction of what the AI will produce. The condition with the best retention required students to reason aloud to a partner.
+- **Administrators.** Do not use time-on-task or workload as proxies for learning. The lowest mental demand, time pressure and effort in the study sat in the condition with the weaker retention result.
+- **Researchers.** Measure retention on tasks students have not already solved. The retest here repeated the same four problems, which makes it a test of reproduction rather than [[transfer-of-learning|transfer]].
 
 ## Limitations
 

@@ -64,11 +64,11 @@ Because the area combines emotional data, student populations, educational autho
 
 ## What this means for practice
 
-- **Keep the [[human-in-the-loop-ai|human in the loop]].** Treat AI output as a prompt for professional judgment — teachers, coaches, and counselors interpret emotional patterns and decide on referral, and no automated diagnosis should stand in for professional review.
-- **Design for [[agency|agency]] and choice.** Adapt tasks, group sizes, and recovery options in response to observed need, and offer alternative activity formats rather than uniform prescriptions when [[anxiety-and-stress|anxiety]] or fatigue appears.
-- **Put governance before features.** Decide data minimization, consent, opt-out routes, and retention rules first; use aggregated wellbeing dashboards for service planning rather than individual surveillance.
-- **Embed tools in the campus ecology.** Connect anything you deploy to physical education, sport clubs, counseling, and peer-led activity so it strengthens [[well-being|well-being]] through belonging and enjoyment rather than isolating students in an app.
-- **Treat the framework as a hypothesis.** Adopt these pathways as design principles to be tested, not as evidence that AI-supported exercise already improves emotion regulation.
+- **Instructors.** Keep the [[human-in-the-loop-ai|human in the loop]]. Treat AI output as a prompt for professional judgment — teachers, coaches, and counselors interpret emotional patterns and decide on referral, and no automated diagnosis should stand in for professional review.
+- **Instructors.** Design for [[agency|agency]] and choice. Adapt tasks, group sizes, and recovery options in response to observed need, and offer alternative activity formats rather than uniform prescriptions when [[anxiety-and-stress|anxiety]] or fatigue appears.
+- **Administrators.** Put governance before features. Decide data minimization, consent, opt-out routes, and retention rules first; use aggregated wellbeing dashboards for service planning rather than individual surveillance.
+- **Program leaders.** Embed tools in the campus ecology. Connect anything you deploy to physical education, sport clubs, counseling, and peer-led activity so it strengthens [[well-being|well-being]] through belonging and enjoyment rather than isolating students in an app.
+- **Program designers.** Treat the framework as a hypothesis. Adopt these pathways as design principles to be tested, not as evidence that AI-supported exercise already improves emotion regulation.
 
 ## Limitations
 

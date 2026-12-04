@@ -31,10 +31,10 @@ A Hidden Markov Model tracked the dynamic evolution of knowledge states, computi
 
 ## What this means for practice
 
-- **Designers.** Replace fixed-order remediation with shortest-path sequencing over diagnosed knowledge states; the personalized paths averaged 3.82 steps and were 22.4% shorter than random paths.
+- **Program designers.** Replace fixed-order remediation with shortest-path sequencing over diagnosed knowledge states; the personalized paths averaged 3.82 steps and were 22.4% shorter than random paths.
 - **Researchers.** Measure the mechanism rather than assume it: cognitive load mediated 53.7% of the total effect, with an indirect effect of 0.36 in the single-mediator model.
-- Schedule deliberate re-practice of the attribute the model flags as the bottleneck: A5 Analytical Thinking had the lowest forward transition probability (0.31) and the highest backward transition probability (0.22-0.23).
-- Re-validate any inherited Q-matrix, since 14 of 918 A5 items had statistically rejected entries and correcting them reduced a spurious knowledge-state pattern from 14.2% to 3.8%.
+- **Instructors.** Schedule deliberate re-practice of the attribute the model flags as the bottleneck: A5 Analytical Thinking had the lowest forward transition probability (0.31) and the highest backward transition probability (0.22-0.23).
+- **Assessment designers.** Re-validate any inherited Q-matrix, since 14 of 918 A5 items had statistically rejected entries and correcting them reduced a spurious knowledge-state pattern from 14.2% to 3.8%.
 
 ## Limitations
 

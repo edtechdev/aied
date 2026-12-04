@@ -27,10 +27,10 @@ The design is a concrete contribution to how we train and evaluate [[pedagogical
 
 ## What this means for practice
 
-- **AI tutor developers and researchers.** When training a tutoring model against a simulated student, do not reward the student's success on the tutored problem with the tutor's words still in context — that reward is trivially satisfiable by revealing the answer. Test the student afterward on a masked variant and gate the reward on the student's own turns.
-- Separate "teaching" from "telling" with two explicit gates rather than one tuned penalty: a factual-correctness gate on the tutor's response and a no-solution-handover gate. The ablation shows the gates, not the raw learning-gain reward, are what actually reduce handover.
-- Expect a single-problem reward horizon to eliminate behaviors whose payoff is delayed, such as fading support and assigning independent work. If fading matters, the reward must extend beyond the current episode; otherwise the model will quietly stop fading even when nothing penalizes it.
-- Weigh thinking tokens as a cost in interactive tutoring. EDUARDO-27B reached frontier-comparable performance at 2.4–6.2× fewer thinking tokens, which is the difference between a tutor that feels responsive in conversation and one that does not.
+- **Researchers.** When training a tutoring model against a simulated student, do not reward the student's success on the tutored problem with the tutor's words still in context — that reward is trivially satisfiable by revealing the answer. Test the student afterward on a masked variant and gate the reward on the student's own turns.
+- **Researchers.** Separate "teaching" from "telling" with two explicit gates rather than one tuned penalty: a factual-correctness gate on the tutor's response and a no-solution-handover gate. The ablation shows the gates, not the raw learning-gain reward, are what actually reduce handover.
+- **Researchers.** Expect a single-problem reward horizon to eliminate behaviors whose payoff is delayed, such as fading support and assigning independent work. If fading matters, the reward must extend beyond the current episode; otherwise the model will quietly stop fading even when nothing penalizes it.
+- **Program designers.** Weigh thinking tokens as a cost in interactive tutoring. EDUARDO-27B reached frontier-comparable performance at 2.4–6.2× fewer thinking tokens, which is the difference between a tutor that feels responsive in conversation and one that does not.
 
 ## Limitations
 

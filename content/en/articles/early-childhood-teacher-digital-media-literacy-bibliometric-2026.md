@@ -52,11 +52,11 @@ Content analysis of the ten most-cited papers supplies the human detail. The rec
 
 ## What this means for practice
 
-- **Teacher educators:** teach the judgment layer explicitly — choosing and critiquing a resource for a specific age group, deciding what a tool may record — rather than adding another software walkthrough to a competence module.
-- **Program designers:** audit where the ethical dimension actually sits in course guides, not only in program aims.
-- **Faculty developers:** stop measuring training with confidence surveys. Ask candidates to evaluate a generated storybook, plan a media discussion, or justify refusing a tool, and score the artifact rather than the feeling.
-- **Researchers:** build a shared instrument for AI literacy in early childhood preparation, and test the continuity model instead of assuming it.
-- **Administrators:** treat the field's growth as activity rather than evidence. A small, nationally concentrated literature will not settle a procurement or curriculum question on its own.
+- **Instructors.** Teach the judgment layer explicitly — choosing and critiquing a resource for a specific age group, deciding what a tool may record — rather than adding another software walkthrough to a competence module.
+- **Program designers.** Audit where the ethical dimension actually sits in course guides, not only in program aims.
+- **Faculty developers.** Stop measuring training with confidence surveys. Ask candidates to evaluate a generated storybook, plan a media discussion, or justify refusing a tool, and score the artifact rather than the feeling.
+- **Researchers.** Build a shared instrument for AI literacy in early childhood preparation, and test the continuity model instead of assuming it.
+- **Administrators.** Treat the field's growth as activity rather than evidence. A small, nationally concentrated literature will not settle a procurement or curriculum question on its own.
 
 ## Limitations
 

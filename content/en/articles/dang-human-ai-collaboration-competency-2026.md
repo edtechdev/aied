@@ -31,7 +31,7 @@ reviewed_by: [editor]
 - Its seven dimensions are the three components plus four intersections — Working with AI, Agentic Learning with AI, Agentic Personal and Professional Development, and HACC itself.
 - Twenty-four educators (9 early-career, 8 senior, 7 principal) across New Zealand disciplines recognized all seven dimensions, with domain (12–19%) and AI (16–22%) talk taking the largest share of 1,650 coded units.
 - Metacognition was more prominent among senior educators, who connected it to domain, AI, and learning with AI, matching the claim that students' persistent difficulties are regulatory rather than technical.
-- Principal educators' networks differed significantly from senior educators (U = 10.00, p = .04) and early-career educators (U = 7.00, p = .01) on the first ENA axis, centering on AI with links to HACC and professional development.
+- Principal educators' networks differed from both their senior and early-career colleagues on the first ENA axis, centering on AI with links to HACC and professional development.
 
 ## The HACC Framework
 

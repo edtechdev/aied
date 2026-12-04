@@ -1,6 +1,6 @@
 ---
 title: "Hybrid intelligence feedback systems in design thinking development: Stage-specific insights on pedagogical effects and characteristics of generative AI and instructors"
-created: "2026-11-15T08:45:00-05:00"
+created: "2026-11-15T08:14:28-05:00"
 updated: "2026-11-15T08:45:00-05:00"
 type: article
 foundations: [design-thinking, human-ai-collaboration]

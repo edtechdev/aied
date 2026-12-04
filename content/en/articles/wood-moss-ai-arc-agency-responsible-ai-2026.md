@@ -40,10 +40,10 @@ For [[stakeholders|instructional designers]], the framework becomes a planning r
 
 ## What this means for practice
 
-- Treat [[educational-policy-ai|AI policy]] as a design problem: decide where AI supports inquiry, where human judgment stays central, and where students must synthesize alone.
-- Build reflection into assignments so students document how they used AI and how they ensured authorship in the final product.
-- Scaffold without rescinding autonomy — provide prompts, checklists, and journals, but let students choose engagement depth.
-- Use the ARC stages as criteria when reviewing whether a course supports ethical AI use and preserves student authorship.
+- **Program designers.** Treat [[educational-policy-ai|AI policy]] as a design problem: decide where AI supports inquiry, where human judgment stays central, and where students must synthesize alone.
+- **Instructors.** Build reflection into assignments so students document how they used AI and how they ensured authorship in the final product.
+- **Instructors.** Scaffold without rescinding autonomy — provide prompts, checklists, and journals, but let students choose engagement depth.
+- **Curriculum designers.** Use the ARC stages as criteria when reviewing whether a course supports ethical AI use and preserves student authorship.
 
 ## Limitations
 

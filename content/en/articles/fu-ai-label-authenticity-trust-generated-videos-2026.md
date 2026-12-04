@@ -25,17 +25,17 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Fu, Zhang and Zhang (2026) asked whether an [[ai-use-disclosure|AI disclosure label]] changes [[trust|trust]] in an [[video-education|AI-generated instructional video]]. The design was a 2 x 2 between-subjects experiment: 617 adults aged 18 to 25, recruited through Credamo, were randomly assigned to label present or absent crossed with high or low video quality, in cells of 154, 154, 154 and 155. All watched the same 5 min and 24 s Sora-generated video on the Pomodoro method, then rated authenticity, processing, trust, risk and intentions. The label lowered perceived authenticity (B = -0.214, p = 0.029; means of 4.92 without and 4.21 with) and directly changed nothing else: trust was B = -0.130, p = 0.216, and risk, adoption and sharing were null. Trust tracked authenticity (B = 0.535) and systematic processing (B = 0.478), with a small indirect path through risk (0.061). Nothing measured is learning: the outcomes are judgments about a video and intentions toward it, taken once after viewing, so the study can say how a labeled video is evaluated, not whether anyone understood it.
+> **Synthesis:** Fu, Zhang and Zhang (2026) asked whether an [[ai-use-disclosure|AI disclosure label]] changes [[trust|trust]] in an [[video-education|AI-generated instructional video]]. The design was a 2 x 2 between-subjects experiment: 617 adults aged 18 to 25, recruited through Credamo, were randomly assigned to label present or absent crossed with high or low video quality, in cells of 154, 154, 154 and 155. All watched the same 5 min and 24 s Sora-generated video on the Pomodoro method, then rated authenticity, processing, trust, risk and intentions. The label lowered perceived authenticity (a mean of 4.21 with the label against 4.92 without) and directly changed nothing else: trust, risk, adoption and sharing were all unaffected. Trust tracked authenticity and systematic processing, with a small indirect path through risk. Nothing measured is learning: the outcomes are judgments about a video and intentions toward it, taken once after viewing, so the study can say how a labeled video is evaluated, not whether anyone understood it.
 
 ## Key Findings
 
-1. The AI label reduced perceived authenticity, B = -0.214, SE = 0.098, 95% CI [-0.406, -0.022], p = 0.029, with ηp2 = 0.008 and condition means of 4.92 without the label and 4.21 with it.
-2. The label did not affect trust (B = -0.130, p = 0.216), risk (B = -0.173, p = 0.314), adoption intention (B = 0.091, p = 0.463) or sharing intention (B = -0.035, p = 0.811); no interaction was significant.
-3. Video quality had no effect on authenticity (B = 0.096, p = 0.329) or trust (B = 0.080, p = 0.445), but higher quality was associated with less heuristic processing (coef = -0.310, p = 0.034); the check separated the versions (M = 5.547 vs 4.552, Welch t = 9.752, p < 0.001).
-4. Systematic processing was positively associated with trust (coef = 0.478, p < 0.001) and heuristic processing negatively associated with it (coef = -0.112, p = 0.003).
-5. Perceived authenticity was positively associated with trust (coef = 0.535, p < 0.001) and negatively with risk (coef = -0.330, p < 0.001); risk was negatively associated with trust (coef = -0.186, p < 0.001), and the indirect authenticity to risk to trust path was 0.061, 95% CI [0.038, 0.079].
-6. Trust predicted adoption intention (coef = 0.548, p < 0.001, R2 = 0.469) and sharing intention (coef = 0.617, p < 0.001, R2 = 0.502), with risk negative in both (coef = -0.152, -0.130).
-7. Literacy moderated two paths only: label by [[ai-literacy|AI literacy]] on trust (coef = 0.160, p = 0.036), label by media literacy on adoption intention (coef = 0.168, p = 0.024).
+1. The AI label reduced perceived authenticity — ratings averaged 4.21 with the label against 4.92 without — and the effect was small.
+2. The label did not affect trust, risk, adoption intention or sharing intention, and no interaction was significant.
+3. Video quality had no effect on authenticity or trust, but higher quality was associated with less heuristic processing, and the manipulation check separated the two versions.
+4. Systematic processing was positively associated with trust and heuristic processing negatively associated with it.
+5. Perceived authenticity was positively associated with trust and negatively with risk, while risk was negatively associated with trust; the path from authenticity through risk to trust was small but positive.
+6. Trust predicted adoption and sharing intentions, and risk was negatively associated with both.
+7. [[ai-literacy|AI literacy]] moderated the label's effect on trust, and media literacy moderated its effect on adoption intention; those were the only two paths moderated.
 
 ## Who judged what, and what the design carries
 
@@ -55,7 +55,9 @@ Every variable between label and intention was measured at one post-exposure mom
 
 ## What this means for practice
 
-Instructors should not treat a disclosure label as doing [[pedagogy|pedagogical]] work. It tells students about origin and nothing about accuracy, and this study suggests it will not by itself make them more skeptical or more trusting. Pair it with a task that requires evaluating a specific claim, since systematic processing was the construct most associated with trust. For faculty developers and platform designers, the moderation points the same way: the label's effect on trust depended on AI literacy, and on adoption intention on media literacy.
+- **Instructors.** Do not treat a disclosure label as doing [[pedagogy|pedagogical]] work. It tells students about origin and nothing about accuracy, and the study suggests it will not by itself make them more skeptical or more trusting. Pair it with a task that requires evaluating a specific claim, since systematic processing was the construct most associated with trust.
+- **Faculty developers.** Build AI and media literacy together rather than relying on the label: the label's effect on trust depended on AI literacy, and its effect on adoption intention depended on media literacy.
+- **Program designers.** Make the label part of a checkable task rather than a badge beside the video. A bare disclosure lowered perceived authenticity and left trust, risk and adoption untouched.
 
 ## Limitations
 

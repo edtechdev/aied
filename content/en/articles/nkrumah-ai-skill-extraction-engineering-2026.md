@@ -1,6 +1,6 @@
 ---
 title: "Comparing AI Approaches for Automated Skill Extraction: From Embeddings to Agentic Systems for Engineering Education"
-created: "2026-11-16T09:30:00-04:00"
+created: "2026-11-16T07:34:23-05:00"
 updated: "2026-11-16T09:30:00-04:00"
 type: article
 authors: ["Nkrumah, S. K.", "Tucker, S. M.", "Boyle, F.", "Walsh, J."]
@@ -51,11 +51,11 @@ Scoring used an eight-layer pipeline applied from strictest to loosest — exact
 
 ## What this means for practice
 
-- **Program administrators commissioning a curriculum-alignment pilot.** Start with the tool-grounded configuration. Its 62.8% exact recall means extracted skills carry valid ESCO identifiers that can go into a committee report or a database without a manual relabeling pass, which is the difference between an analysis and a demo.
-- **Career services staff advising individual students.** Use the higher-recall agent and budget the review time. ReAct's 89.7% recall comes with 22.7% precision and outputs three to five times longer than tool-grounded generation, so the advisor's job becomes pruning a candidate list rather than wondering what was missed. The authors frame the same service as an [[equity-in-ai-education|equity]] measure: explicit skill-to-career mapping gives first-generation students the intelligence their peers get informally through professional networks, provided a human stays in the advising loop.
-- **Instructors building a skills-gap exercise.** Combine configurations rather than choosing one: a low-cost embedding pass over hundreds of postings to find high-frequency skills, then tool-grounded generation to align the shortlist with taxonomy entries. The authors describe exactly this pipeline for an annual program review.
-- **Institutions weighing procurement and infrastructure.** Price latency and API calls against volume. SBERT runs locally at 11 milliseconds with no incremental cost, cloud generation runs seconds per sample with per-request cost, and the agent runs about 16 seconds — which rules the agent out of anything interactive such as live form feedback.
-- **Researchers and evaluation designers.** Do not score extraction with string equality. The 11–72 point swing from one matching pipeline is the strongest argument in the paper that an exact-match evaluation measures formatting as much as capability.
+- **Administrators.** Commissioning a curriculum-alignment pilot, start with the tool-grounded configuration. Its 62.8% exact recall means extracted skills carry valid ESCO identifiers that can go into a committee report or a database without a manual relabeling pass, which is the difference between an analysis and a demo.
+- **Administrators.** In career services, advising individual students, use the higher-recall agent and budget the review time. ReAct's 89.7% recall comes with 22.7% precision and outputs three to five times longer than tool-grounded generation, so the advisor's job becomes pruning a candidate list rather than wondering what was missed. The authors frame the same service as an [[equity-in-ai-education|equity]] measure: explicit skill-to-career mapping gives first-generation students the intelligence their peers get informally through professional networks, provided a human stays in the advising loop.
+- **Instructors.** Building a skills-gap exercise, combine configurations rather than choosing one: a low-cost embedding pass over hundreds of postings to find high-frequency skills, then tool-grounded generation to align the shortlist with taxonomy entries. The authors describe exactly this pipeline for an annual program review.
+- **Administrators.** Weighing procurement and infrastructure, price latency and API calls against volume. SBERT runs locally at 11 milliseconds with no incremental cost, cloud generation runs seconds per sample with per-request cost, and the agent runs about 16 seconds — which rules the agent out of anything interactive such as live form feedback.
+- **Researchers.** Do not score extraction with string equality. The 11–72 point swing from one matching pipeline is the strongest argument in the paper that an exact-match evaluation measures formatting as much as capability.
 
 ## Limitations
 

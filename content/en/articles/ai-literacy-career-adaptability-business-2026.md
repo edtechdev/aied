@@ -20,11 +20,11 @@ discipline: [business education]
 ## Key Findings
 
 - **AI readiness mediates the relationship between AI literacy and career adapt-abilities** — literacy alone does not directly translate into career outcomes; competencies become career-relevant when translated into readiness to engage with AI in applied settings.
-- **AI literacy predicts AI readiness (β = 0.148, p = .005)**, and **AI self-efficacy also predicts AI readiness (β = 0.178, p = .005)** — the model predicting AI readiness was significant (F(3,335) = 38.64, p < .001, R² = 0.257).
-- **AI self-efficacy moderates the literacy–readiness link:** the interaction was significant (β = 0.299, p < .001); the effect of AI literacy on AI readiness was not significant at low self-efficacy (β = −0.067) but positive at medium (β = 0.123) and high (β = 0.327) levels.
-- **AI self-efficacy shows a direct positive association with career adapt-abilities (β = 0.255, p < .001)** — a distinct [[motivation|motivational]] resource beyond literacy — and also interacts with AI literacy (β = 0.236, p < .001) in predicting career outcomes.
-- **Moderated mediation confirmed:** the indirect effect of AI literacy on career adapt-abilities through AI readiness was not significant at low self-efficacy (β = −0.012) but positive and significant at medium (β = 0.022) and high (β = 0.057) levels, with a significant index of moderated mediation (index = 0.052).
-- The full model predicting career adapt-abilities explained 40% of variance (F(4,334) = 55.75, p < .001, R² = 0.4004), with AI literacy (β = 0.120, p = .008) and AI readiness (β = 0.175, p < .001) as significant predictors.
+- **AI literacy predicts AI readiness**, and **AI self-efficacy also predicts AI readiness** — the model predicting AI readiness explained a substantial share of its variance.
+- **AI self-efficacy moderates the literacy–readiness link:** the interaction was significant; the effect of AI literacy on AI readiness was near zero at low self-efficacy but positive at medium and higher levels.
+- **AI self-efficacy shows a direct positive association with career adapt-abilities** — a distinct [[motivation|motivational]] resource beyond literacy — and also interacts with AI literacy in predicting career outcomes.
+- **Moderated mediation confirmed:** the indirect effect of AI literacy on career adapt-abilities through AI readiness was not significant at low self-efficacy but positive and significant at medium and high levels.
+- The full model predicting career adapt-abilities explained 40% of variance, with AI literacy and AI readiness as significant predictors.
 
 ## Study Design & Method
 
@@ -32,9 +32,9 @@ This survey study collected data from 339 university students enrolled in econom
 
 ## What this means for practice
 
-- **Learners.** Do not treat literacy as the finish line: the effect of AI literacy on career adapt-abilities ran through AI readiness, so the competencies only became career-relevant once they translated into readiness to use AI in applied settings.
-- **Learners.** Seek supervised, iterative experimentation with AI tools rather than one-off exposure — the indirect effect was not significant at low AI self-efficacy (β = −0.012) but positive at medium (β = 0.022) and high (β = 0.057) levels.
-- **Learners.** Treat confidence as a distinct resource: AI self-efficacy had a direct association with career adapt-abilities (β = 0.255, p < .001) beyond the readiness pathway, so self-efficacy work is not a by-product of skills training.
+- **Instructors.** Do not treat literacy as the finish line: the effect of AI literacy on career adapt-abilities ran through AI readiness, so the competencies only became career-relevant once they translated into readiness to use AI in applied settings.
+- **Instructors.** Seek supervised, iterative experimentation with AI tools rather than one-off exposure — the indirect effect was not significant at low AI self-efficacy but positive at medium and high levels.
+- **Instructors.** Treat confidence as a distinct resource: AI self-efficacy had a direct association with career adapt-abilities beyond the readiness pathway, so self-efficacy work is not a by-product of skills training.
 - **Instructors.** Keep literacy, readiness, and self-efficacy separate in [[learning-design|course design]] and assessment instead of reporting one aggregate AI-skills index, because the three played different roles in this model.
 - **Instructors.** Assess applied judgment — problem framing, verification of outputs, responsible use — alongside technical understanding, and thread AI literacy across courses and progression points rather than confining it to a single module.
 

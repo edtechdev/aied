@@ -23,16 +23,16 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Yu, Kim, Chang, and Huang meta-analyze 16 empirical studies that taught artificial intelligence itself, rather than using AI to support instruction, to [[k-12]] learners. Searching 8 databases from January 2014 to March 2024 and extending the search by snowballing through October 2025, they identified 57 effect sizes covering 3,837 students in studies published between 2021 and 2025. The pooled effect of [[ai-education|AI education]] classes on [[ai-literacy|AI literacy]] was Hedges' g=0.892 (95% CI: [0.548, 1.236], p<0.001), a large effect by Cohen's criteria, and all 57 individual effect sizes were positive, ranging from 0.16 to 4.93. Heterogeneity was substantial (I2=94.68%), yet moderators by publication source, publication year, and school level showed no significant differences, and trim-and-fill adjustment left the effect positive and significant (g=0.952). The authors read the consistency as support for teaching AI concepts to younger learners, and the unexplained variability as evidence that the field has not agreed on how to measure AI literacy.
+> **Synthesis:** Yu, Kim, Chang, and Huang meta-analyze 16 empirical studies that taught artificial intelligence itself, rather than using AI to support instruction, to [[k-12]] learners. Searching 8 databases from January 2014 to March 2024 and extending the search by snowballing through October 2025, they identified 57 effect sizes covering 3,837 students in studies published between 2021 and 2025. The pooled effect of [[ai-education|AI education]] classes on [[ai-literacy|AI literacy]] was large by conventional criteria, and every one of the 57 individual effect sizes was positive, from a modest gain to one several times the size of the pooled figure. The studies disagreed far more than sampling error would explain, yet moderators by publication source, publication year, and school level showed no significant differences, and an adjustment for possible missing null results left the effect positive and significant. The authors read the consistency as support for teaching AI concepts to younger learners, and the unexplained variability as evidence that the field has not agreed on how to measure AI literacy.
 
 ## Key Findings
 
-- Across 16 studies and 57 effect sizes covering 3,837 K-12 students, AI education classes raised AI literacy with a pooled Hedges' g=0.892 (95% CI: [0.548, 1.236]), a large effect.
-- All 57 extracted effect sizes pointed in a positive direction, ranging from 0.16 to 4.93, so the overall result does not rest on a subset of null findings.
-- Heterogeneity was substantial (I2=94.68%; Q(56)=752.67, p<0.001), so most observed variance reflected true differences among studies rather than sampling error.
-- Publication characteristics explained little: journal articles showed β=0.8047 (p=0.0008), other publication types did not differ significantly, and year was unrelated to effect size (b=-0.0381, p=0.840).
-- Robustness held: the pooled effect and standard error stayed at 0.892 and 0.160 across assumed pre-post correlations from 0 to 1, and trim-and-fill gave g=0.952 (95% CI: [0.809, 1.096]).
-- AI knowledge was the most common outcome (10 of 16 articles, 62.5%), while AI career interest appeared in 3 articles (18.8%), showing how differently the construct was operationalized.
+- Across 16 studies and 57 effect sizes covering 3,837 K-12 students, AI education classes raised AI literacy with a large pooled effect.
+- All 57 extracted effect sizes pointed in a positive direction, from a modest gain to a very large one, so the overall result does not rest on a subset of null findings.
+- The studies disagreed far more than sampling error alone would explain, so most of the observed variation reflected real differences in what was taught and how it was measured.
+- Publication characteristics explained little overall: studies published as journal articles showed a larger effect than other publication types, while publication year was unrelated to effect size.
+- Robustness held: the pooled effect barely moved across plausible assumptions about how strongly pre-test and post-test scores correlate, and an adjustment for unpublished null results left it positive and significant.
+- AI knowledge was the most common outcome, measured in 10 of the 16 articles, while AI career interest appeared in only 3, so the construct was operationalized very differently across studies.
 
 ## How the synthesis was assembled
 
@@ -48,10 +48,10 @@ Three moderator analyses came back null, and the authors treat that nullity as i
 
 ## What this means for practice
 
-- K-12 AI education can be justified empirically: the pooled large effect held across school levels, publication types, and years, giving [[educational-policy-ai|policymakers]] a defensible rationale for [[curriculum-design|curriculum]] integration.
-- Design AI education around explicit AI literacy goals rather than tool practice, since the synthesized interventions taught concepts, principles, ethics, and applications.
-- Pair rollout with [[teacher-ai-competency|professional development]] for pre- and in-service teachers, which the authors name as a precondition for implementation.
-- Read single-study effect sizes cautiously, because the range from 0.16 to 4.93 partly tracks differences in what each study called AI literacy.
+- **Administrators.** K-12 AI education can be justified empirically: the pooled large effect held across school levels, publication types, and years, giving [[educational-policy-ai|policymakers]] a defensible rationale for [[curriculum-design|curriculum]] integration.
+- **Curriculum designers.** Design AI education around explicit AI literacy goals rather than tool practice, since the synthesized interventions taught concepts, principles, ethics, and applications.
+- **Program leaders.** Pair rollout with [[teacher-ai-competency|professional development]] for pre- and in-service teachers, which the authors name as a precondition for implementation.
+- **Researchers.** Read single-study effect sizes cautiously, because the wide range between studies partly tracks differences in what each study called AI literacy.
 
 ## Limitations
 

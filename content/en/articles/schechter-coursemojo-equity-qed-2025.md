@@ -62,11 +62,11 @@ The threshold language matters for adoption decisions. With 2% high-dosage users
 
 ## What this means for practice
 
-- **Instructors:** aim for at least twelve weeks and 1.7 days per week before judging the platform. The dosage contrasts are moderate, but they compare users with users, so they describe an implementation target rather than a proven dose.
-- **Administrators:** budget for the support model, not just licenses. This pilot included summer orientation, coaching on district development days, and classroom observation; the authors attribute implementation success partly to that layer.
-- **Designers:** the weakest participation was in writing (45%) and Close Read with Quick Write (6%); the authors recommend user research on writing, which drew less engagement than reading.
-- **Researchers:** report adaptive and accountability measures side by side. Here they disagree, and the disagreement is more informative than either result alone.
-- **Policymakers:** an ESSA Tier 2 label rests on a quasi-experiment with two treatment schools, not a randomized causal estimate.
+- **Instructors.** Aim for at least twelve weeks and 1.7 days per week before judging the platform. The dosage contrasts are moderate, but they compare users with users, so they describe an implementation target rather than a proven dose.
+- **Administrators.** Budget for the support model, not just licenses. This pilot included summer orientation, coaching on district development days, and classroom observation; the authors attribute implementation success partly to that layer.
+- **Program designers.** The weakest participation was in writing (45%) and Close Read with Quick Write (6%); the authors recommend user research on writing, which drew less engagement than reading.
+- **Researchers.** Report adaptive and accountability measures side by side. Here they disagree, and the disagreement is more informative than either result alone.
+- **Program leaders.** An ESSA Tier 2 label rests on a quasi-experiment with two treatment schools, not a randomized causal estimate.
 
 ## Limitations
 

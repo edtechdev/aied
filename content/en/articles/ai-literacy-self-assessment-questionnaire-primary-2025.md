@@ -20,7 +20,7 @@ reviewed_by: [editor]
 
 - The AIL-SAQ is a 15-item instrument covering Learning About AI, Learning About How AI Works, and Learning for Life with AI, written for Grades 4 to 6 students aged 9 to 12.
 - Study 1 (n = 335) recovered a clean three-factor structure; Study 2 (n = 579, evenly split at 193 students per grade) confirmed it in a fresh sample.
-- Confirmatory fit was excellent: chi-square = 105.066, df = 87, p = .091, CFI = .994, TLI = .993, RMSEA = .019, SRMR = .022.
+- Confirmatory fit was excellent, with all the fit indices the authors report sitting inside the range they treat as good.
 - Reliability was high: overall Cronbach's alpha = .934, with subscale alphas of .841 for LAI, .846 for HAI, and .828 for FAI, above the .70 threshold the authors cite.
 - Standardized loadings ranged from .638 to .774 and explained variance (R2) from .407 to .599; items i11 and i12 were kept despite lower FAI loadings.
 - Study 1 reclassified four items, moving i5 to FAI, i4 to HAI, and i6 and i7 to LAI, so the final model is empirically organized.

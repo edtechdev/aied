@@ -25,16 +25,16 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Xu (2026) asked whether [[feedback-literacy|AI feedback literacy]] and [[student-engagement|agentic engagement]] build each other, rather than one simply preceding the other, in 480 Chinese undergraduates measured three times at six-week intervals. Two things had to be pulled apart first: how much a student differs from their classmates, and how much a student differs from their own usual level on a given occasion. A random-intercept cross-lagged panel model put the stable trait correlation at r = 0.315 (p < 0.001) and found both within-person pathways positive and significant — literacy to engagement β = 0.222, engagement to literacy β = 0.263 — with a Wald test unable to distinguish their magnitudes (p = 0.972). Dropping the random intercepts, as a traditional cross-lagged panel model does, returned β = 0.116 and β = 0.157, so the conventional design was suppressing the reciprocal signal rather than manufacturing it. Xu reads the symmetry through [[self-determination-theory|self-determination theory]] and the mutualism principle, extends mutualism from a pairing of two internal constructs to a pairing of an internal competency with an outward behavior, and reframes [[ai-feedback-quality|AI feedback]] literacy as a developmental resource partly constituted by the [[agency|agency]] it enables.
+> **Synthesis:** Xu (2026) asked whether [[feedback-literacy|AI feedback literacy]] and [[student-engagement|agentic engagement]] build each other, rather than one preceding the other, in 480 Chinese undergraduates measured three times at six-week intervals. A random-intercept cross-lagged panel model separated how much a student differs from classmates from how much they differ from their own usual level, and found a modest but reliable trait-level association, both within-person pathways positive, and no evidence either path was larger. Dropping the random intercepts, as a traditional cross-lagged panel model does, returned paths roughly half as large, so the conventional design suppressed the reciprocal signal rather than manufacturing it. Xu reads the symmetry through [[self-determination-theory|self-determination theory]] and the mutualism principle, extending mutualism from two internal constructs to a competency paired with an outward behavior, and reframing [[ai-feedback-quality|AI feedback]] literacy as a developmental resource partly constituted by the [[agency|agency]] it enables.
 
 ## Key Findings
-1. Students who were consistently more AI feedback literate than their peers were also consistently more agentically engaged, with a trait-level correlation of r = 0.315 between the two random intercepts (p < 0.001).
-2. Literacy predicted later engagement: when a student sat above their own usual AI feedback literacy, their agentic engagement six weeks later sat above its own usual level (β = 0.222, p < 0.001).
-3. The reverse path was just as strong, and nominally larger: deviations in agentic engagement predicted later deviations in AI feedback literacy (β = 0.263, p < 0.001).
-4. A Wald test could not distinguish the two paths in size (ΔB = 0.002, p = 0.972), so the panel gives no evidence that either resource is the upstream cause of the other.
-5. Without random intercepts, a traditional cross-lagged panel model returned β = 0.116 and β = 0.157; the within-person estimates were 1.7 to 1.9 times larger (Δχ2(3) = 49.37, p < 0.001).
-6. Concurrent correlations between the two scales ranged from 0.22 to 0.33 across waves, low enough that AI feedback literacy is not a restatement of engagement in different words.
-7. Baseline AI use frequency predicted higher trait levels of both constructs (β = 0.194 and β = 0.128) without shifting the cross-lagged paths by more than 0.01.
+1. Students who were consistently more AI feedback literate than their peers were also consistently more agentically engaged, a modest but reliable trait-level association between the two random intercepts.
+2. Literacy predicted later engagement: when a student sat above their own usual AI feedback literacy, their agentic engagement six weeks later sat above its own usual level.
+3. The reverse path was just as strong, and nominally larger: deviations in agentic engagement predicted later deviations in AI feedback literacy.
+4. A Wald test could not distinguish the two paths in size, so the panel gives no evidence that either resource is the upstream cause of the other.
+5. Without random intercepts, a traditional cross-lagged panel model returned paths roughly half as large, so the within-person estimates were about 1.7 to 1.9 times bigger.
+6. Concurrent correlations between the two scales ranged from weak to moderate across waves, low enough that AI feedback literacy is not a restatement of engagement in different words.
+7. Baseline AI use frequency predicted higher trait levels of both constructs without shifting the cross-lagged paths by more than a negligible margin.
 
 ## Separating the trait from the fluctuation
 
@@ -56,7 +56,7 @@ Statistically the two resources are interchangeable starting points; pedagogical
 
 - **Instructors.** Design assignments that exercise both halves of the loop in sequence: a written interrogation protocol before major work, a feedback log through it, and an in-class comparison of how classmates judged the same AI output.
 - **Faculty developers.** Stop running AI feedback workshops as evaluation training alone. A program that teaches students to judge AI output without creating occasions to contest it leaves half the developmental loop ungrounded, and the reverse program produces confident misuse.
-- **Administrators.** Treat tool access as the smaller problem. Baseline use was already at a median of three to four times per week and predicted trait levels of both constructs (β = 0.194 and β = 0.128) without changing the six-week dynamics; what the panel credits is designed practice.
+- **Administrators.** Treat tool access as the smaller problem. Baseline use was already at a median of three to four times per week and predicted higher trait levels of both constructs without changing the six-week dynamics; what the panel credits is designed practice.
 - **Researchers.** Make the random-intercept specification the default for reciprocity questions about feedback and engagement, and plan four or more waves. Three waves with equality constraints are the minimum for identification, and the traditional model returned effects 1.7 to 1.9 times smaller here.
 
 ## Limitations

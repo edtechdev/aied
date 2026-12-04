@@ -12,16 +12,16 @@ sources: ['raw/papers/gerlich-ai-tools-cognitive-offloading-critical-thinking.md
 confidence: medium
 ---
 
-> **Synthesis:** Gerlich (2025) investigates whether frequent use of AI tools erodes [[critical-thinking|critical thinking]], using [[cognitive-offloading|cognitive offloading]] as the proposed mediating mechanism. Using a mixed-method design with 666 valid UK participants (convenience + purposive sampling across age groups, educational backgrounds, and occupations) plus 50 semi-structured interviews, the study combined a 23-item questionnaire (drawing on the Halpern Critical Thinking Assessment and Terenzini's [[self-report-measures|self-reported]] measures) with thematic analysis. Both [[quantitative-research|quantitative]] and [[qualitative-research|qualitative]] analyses converge on a central finding: heavier AI tool usage is associated with lower critical thinking, and cognitive offloading — delegating memory, decision-making, and information retrieval to external systems — significantly mediates this negative relationship. The results were robust across ANOVA, correlation, multiple regression, and random forest regression, and were corroborated by interview themes of AI Dependence, Cognitive [[student-engagement|Engagement]], and [[ethics|Ethical]] Concerns.
+> **Synthesis:** Gerlich (2025) investigates whether frequent use of AI tools erodes [[critical-thinking|critical thinking]], using [[cognitive-offloading|cognitive offloading]] as the proposed mediating mechanism. Using a mixed-method design with 666 valid UK participants (convenience + purposive sampling across age groups, educational backgrounds, and occupations) plus 50 semi-structured interviews, the study combined a structured self-report questionnaire (drawing on established critical-thinking and [[self-report-measures|self-reported]] measures) with thematic analysis. Both [[quantitative-research|quantitative]] and [[qualitative-research|qualitative]] analyses converge on a central finding: heavier AI tool usage is associated with lower critical thinking, and cognitive offloading — delegating memory, decision-making, and information retrieval to external systems — significantly mediates this negative relationship. The results were robust across ANOVA, correlation, multiple regression, and random forest regression, and were corroborated by interview themes of AI Dependence, Cognitive [[student-engagement|Engagement]], and [[ethics|Ethical]] Concerns.
 
 ## Key Findings
 
-- **Frequent AI tool use correlates negatively with critical thinking** (r = −0.68); ANOVA showed significant differences in critical thinking across AI usage levels (p < 0.001). Hypothesis 1 confirmed.
-- **Cognitive offloading partially mediates the relationship:** total effect b = −0.42 (p < 0.001), indirect effect through offloading b = −0.25 (p < 0.001), direct effect b = −0.17 (p < 0.01). Hypothesis 2 confirmed.
-- **Strong inter-variable correlations:** AI use ↔ offloading (r = +0.72); AI use ↔ critical thinking (r = −0.68); offloading ↔ critical thinking (r = −0.75).
+- **Frequent AI tool use goes with weaker critical thinking.** Students who used AI tools most often scored lowest on critical thinking, and the differences across usage levels were significant. Hypothesis 1 confirmed.
+- **Cognitive offloading partly explains the relationship.** Heavier AI use predicted more offloading, and offloading predicted weaker critical thinking; the path through offloading carried most of the association, and a direct link remained. Hypothesis 2 confirmed.
+- **The three variables moved together.** AI use rose with offloading, AI use fell with critical thinking, and offloading fell with critical thinking; every correlation was strong.
 - **Younger participants (17–25) show higher AI dependence and cognitive offloading but lower critical thinking** than older participants (46+), who used AI less and scored higher.
-- **Higher educational attainment is associated with better critical thinking regardless of AI use** (education ↔ critical thinking r = +0.34); a significant interaction (β = 0.02, p = 0.046) indicates education moderates and mitigates the negative AI effect.
-- **Multiple regression:** AI use negatively predicted critical thinking (β = −1.76, p < 0.001, R² = 0.244); random forest (R² = 0.370) flagged AI use and offloading as dominant predictors (permutation p = 0.0099).
+- **Higher educational attainment is associated with better critical thinking regardless of AI use.** Attainment tracked higher scores and weakened the negative AI association, so education buffered part of the effect.
+- **Multivariate models pointed the same way.** Holding other factors constant, heavier AI use still predicted lower critical thinking, and offloading ranked among the strongest predictors; a machine-learning model made the same two variables dominant.
 - **Qualitative themes** — AI Dependence, Cognitive Engagement, Ethical Concerns — corroborated the quantitative results; lower-attainment users were more likely to trust AI outputs without scrutiny.
 
 ## What this means for practice
@@ -34,10 +34,10 @@ confidence: medium
 
 ## Limitations
 
-- Both key variables are self-reported — AI tool usage and critical thinking were captured through a 23-item questionnaire — so the associations may partly reflect shared method variance rather than independent measurement.
+- Both key variables are self-reported — AI tool usage and critical thinking were captured through the same self-report questionnaire — so the associations may partly reflect shared method variance rather than independent measurement.
 - The 666 UK participants were recruited by convenience and purposive sampling; the author names potential sample bias as a limitation and cautions against broad generalization.
 - The design is cross-sectional and correlational: mediation is modeled statistically, not manipulated, so the author calls for longitudinal and experimental work before causal claims about AI eroding critical thinking.
-- Even the best-fitting random forest model accounted for 37% of the variance in critical thinking (R² = 0.370), leaving most of the outcome unexplained by AI use and offloading.
+- Even the best-fitting random forest model accounted for R² = 0.370 of the variance in critical thinking, leaving most of the outcome unexplained by AI use and offloading.
 
 ## Citation
 

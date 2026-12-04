@@ -22,9 +22,9 @@ audience: [researchers, learning analytics designers]
 ## What this means for practice
 
 - **Designers.** Trigger affect-aware responses on ordered trajectories of confusion and frustration rather than isolated signals or summary frequencies, because the models show short-range persistence and directional transitions instead of instantaneous states.
-- Distinguish [[desirable-difficulties|productive struggle]] from disengagement in collaborative tasks: slower groups showed sustained confused–conflicted connections, while faster groups showed frequent but fleeting disengagement that may indicate one or two members carrying the work.
-- Treat probe-caught and self-caught reports as different measurements — probe-caught networks showed stronger self-loops around curiosity, optimism, and confusion, whereas self-caught reports clustered around frustration, surprise, and conflict — and log which mechanism produced each report.
-- Timestamp every affect report and preserve the raw event sequence, since the analysis depends on ordering within a moving window rather than on totals.
+- **Instructors.** Distinguish [[desirable-difficulties|productive struggle]] from disengagement in collaborative tasks: slower groups showed sustained confused–conflicted connections, while faster groups showed frequent but fleeting disengagement that may indicate one or two members carrying the work.
+- **Researchers.** Treat probe-caught and self-caught reports as different measurements — probe-caught networks showed stronger self-loops around curiosity, optimism, and confusion, whereas self-caught reports clustered around frustration, surprise, and conflict — and log which mechanism produced each report.
+- **Researchers.** Timestamp every affect report and preserve the raw event sequence, since the analysis depends on ordering within a moving window rather than on totals.
 - **Researchers.** Triangulate retrospective cued-recall reports with physiological or behavioral signals, because recall bias and temporal imprecision feed directly into the modeled ordering of affective states.
 
 ## Limitations

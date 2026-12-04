@@ -29,9 +29,9 @@ Instead of bypassing cognition, the Maieutic Interaction Framework returns cogni
 
 ## What this means for practice
 
-- **Designers.** Treat refusal as a designed mechanic rather than a missing feature: wherever the labor of articulation is the point of the activity, have the tool return [[scaffolding|scaffolded]] questions instead of drafts, as Actor's Note does with three rehearsal-stage-specific questions per entry, so the constructive thought process AI would otherwise bypass is protected against generative efficiency.
-- **Instructors.** Evaluate such tools by internalization rather than output speed — after assistance was removed, participants recalled or self-generated the AI's questioning style at M = 4.87 on a 7-point scale — and build a post-tool performance check into any AI-supported learning task.
-- **[[educational-technology-developers|Edtech designers]].** Match friction to the workflow phase as the 14-day crossover deployment found: low-friction prompts to break early inertia, harder challenging questions later to counter fixation, since the early-AI group showed a momentum effect while the late-AI group gained Narrative Transportation (p = .0128).
+- **Curriculum designers.** Treat refusal as a designed mechanic rather than a missing feature: wherever the labor of articulation is the point of the activity, have the tool return [[scaffolding|scaffolded]] questions instead of drafts, as Actor's Note does with three rehearsal-stage-specific questions per entry, so the constructive thought process AI would otherwise bypass is protected against generative efficiency.
+- **Instructors.** Evaluate such tools by internalization rather than output speed — after assistance was removed, participants reported recalling or self-generating the AI's questioning style at a high level on a seven-point scale — and build a post-tool performance check into any AI-supported learning task.
+- **Curriculum designers.** For [[educational-technology-developers|edtech design]], match friction to the workflow phase as the 14-day crossover deployment found: low-friction prompts to break early inertia, harder challenging questions later to counter fixation, since the early-AI group showed a momentum effect while the late-AI group gained Narrative Transportation.
 - **Instructors.** Frame AI reflection spaces as non-judgmental sandboxes so students disclose unpolished thinking, then route that material back into human [[feedback|feedback loops]] instead of letting private AI work replace them.
 
 ## Limitations

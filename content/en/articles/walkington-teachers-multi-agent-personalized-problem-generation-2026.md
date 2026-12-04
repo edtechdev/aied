@@ -48,10 +48,10 @@ Realism was the dimension the agents handled best, and it shows how easily a mod
 
 ## What this means for practice
 
-- **Keep a teacher in the loop.** Agents handled realism and readability, but teachers adjusted local fit and mathematical framing.
-- **Do not assume one topic fits a class.** Interests are fine-grained, and 160 of 422 responses rejected the topic built for them.
-- **Let students narrow or author their own interests**, since several asked to enter their interests or have problems matched by interest rather than by class.
-- **Expect multiple revision passes to be normal**, because 46 of the 212 problems needed 179 teacher moves before teachers were satisfied.
+- **Instructors.** Keep a teacher in the loop: agents handled realism and readability, but teachers adjusted local fit and mathematical framing.
+- **Instructors.** Do not assume one topic fits a class: interests are fine-grained, and 160 of 422 responses rejected the topic built for them.
+- **Instructors.** Let students narrow or author their own interests, since several asked to enter their interests or have problems matched by interest rather than by class.
+- **Program designers.** Expect multiple revision passes to be normal, because 46 of the 212 problems needed 179 teacher moves before teachers were satisfied.
 
 ## Limitations
 

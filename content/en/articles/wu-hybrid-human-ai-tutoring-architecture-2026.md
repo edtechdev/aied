@@ -33,9 +33,9 @@ institutions: [educational-policy-ai]
 
 1. **The contribution is a taxonomy of four architectures, not a new intervention.** The architectures differ in who delivers instruction and who reviews, supports, alternates with or is augmented by AI; they are conceptual starting points, not an exhaustive classification.
 2. **Overall human involvement is the wrong summary statistic.** The AI Literacy Tutor and PLUS sit at similar points on a one-dimensional human-involvement spectrum, yet the former uses humans only for engagement and accountability while the latter also directs targeted instruction — so "how much human" misses "which functions."
-3. **Human tutoring is effective and expensive.** Recent meta-analyses put effects at roughly 0.29 to 0.40 SD; personnel accounted for 83% of one national scaling blueprint's expenditures at about \$1,022 per student per year, and Saga Education's high-dosage model cost about \$3,100 per student from 2015 to 2019.
-4. **AI tutoring is cheaper but its evidence base is thin.** ITS meta-analyses range from effect sizes of 0.01–0.09 and non-significant to 1.07 and significant depending on system and comparison, and a 2026 Stanford SCALE review found only 20 of 800 LLM-tutoring papers with strong causal evidence, none in U.S. K–12.
-5. **Access does not produce use.** In a randomized evaluation of Khanmigo, the median student used it on one-third of practice days and in 17% of sessions in which they made a mistake; human tutors' support raised platform use by 71–80%, yet usage stayed low and [[learning-gains|achievement]] did not improve.
+3. **Human tutoring is effective and expensive.** Recent meta-analyses find real but moderate gains; staffing accounted for 83% of one national scaling blueprint's expenditures at about \$1,022 per student per year, and Saga Education's high-dosage model cost about \$3,100 per student from 2015 to 2019.
+4. **AI tutoring is cheaper but its evidence base is thin.** Estimates for intelligent tutoring systems range from negligible to large depending on the system and the comparison used, and a 2026 Stanford SCALE review found only 20 of 800 LLM-tutoring papers with strong causal evidence, none in U.S. K–12.
+5. **Access does not produce use.** In a randomized evaluation of Khanmigo, the median student used it on a third of practice days and in a sixth of the sessions where they made a mistake; human tutors' support raised platform use substantially, yet usage stayed low and [[learning-gains|achievement]] did not improve.
 6. **The equity risk is structural, not incidental.** If human attention becomes a selectively allocated resource, students with fewer resources may spend more of their tutoring time with AI while advantaged peers retain sustained human relationships, creating tiers rather than closing gaps.
 
 ## The iron triangle, and why the division of labor is the lever
@@ -64,11 +64,11 @@ The methodological precondition is comparability. Cost estimates in the reviewed
 
 ## What this means for practice
 
-- **Describe a hybrid model by its function assignments, not its human-to-AI ratio.** Two programs with similar overall human involvement can differ completely in who motivates, who diagnoses and who instructs; ask for the function-by-function division before comparing outcomes.
-- **Budget the human layer as an engagement intervention with its own target.** Human support raised AI platform use by 71–80% but did not raise achievement in the cited study, so specify what the human is supposed to change and measure that, rather than assuming contact is sufficient.
-- **Treat \$15-per-student AI as a complement, not a substitute, in the cost model.** The gap between AI licensing and \$1,022–\$3,100 human tutoring is real, but the cheap tier is the one with the weakest causal evidence and the lowest observed dosage.
-- **Require function-level and cost-denominator reporting in procurement.** Without common metrics, a district cannot tell whether a quoted per-session price covers software, tutor time or both.
-- **Screen for tiering before scaling.** If human minutes fall fastest for the students with the least need met elsewhere, a hybrid model can widen gaps while raising average performance.
+- **Program designers.** Describe a hybrid model by its function assignments, not its human-to-AI ratio. Two programs with similar overall human involvement can differ completely in who motivates, who diagnoses and who instructs; ask for the function-by-function division before comparing outcomes.
+- **Program leaders.** Budget the human layer as an engagement intervention with its own target. Human support raised AI platform use by 71–80% but did not raise achievement in the cited study, so specify what the human is supposed to change and measure that, rather than assuming contact is sufficient.
+- **Administrators.** Treat \$15-per-student AI as a complement, not a substitute, in the cost model. The gap between AI licensing and \$1,022–\$3,100 human tutoring is real, but the cheap tier is the one with the weakest causal evidence and the lowest observed dosage.
+- **Administrators.** Require function-level and cost-denominator reporting in procurement. Without common metrics, a district cannot tell whether a quoted per-session price covers software, tutor time or both.
+- **Program leaders.** Screen for tiering before scaling. If human minutes fall fastest for the students with the least need met elsewhere, a hybrid model can widen gaps while raising average performance.
 
 ## Limitations
 

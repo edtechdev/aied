@@ -1,6 +1,6 @@
 ---
 title: "Prompts, cues, and nudges interventions in higher education: a systematic review"
-created: "2026-11-15T08:45:00-05:00"
+created: "2026-11-15T08:14:28-05:00"
 updated: "2026-11-15T08:45:00-05:00"
 type: article
 pedagogy: [self-regulated-learning, student-engagement]

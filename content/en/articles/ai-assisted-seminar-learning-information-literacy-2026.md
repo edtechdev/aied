@@ -18,7 +18,7 @@ confidence: medium
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Engineering teams need information literacy spanning patents, technical standards, and industry reports that generic AI recommenders rarely cover or judge. Huang built a platform fusing three components: a collaborative-filtering and NLP [[recommender-systems-and-learning-paths|recommendation engine]], an [[librarians|embedded librarian]] module for human consultation, and a seminar layer for peer discussion. A quasi-experimental pre-/post-test with 60 engineering students from three programs compared the integrated platform (n = 30) with conventional library instruction (n = 30) over an eight-week intervention. The experimental group gained 0.78 points overall on an ACRL-based instrument versus 0.25 for controls, with large within-group effect sizes (Cohen's d = 1.12–1.45), and search skills improved most (+0.87). Logs and interviews show where the human layer carried the load: 312 librarian consultations, source-evaluation questions dominating at 38.5%, and librarian assistance rated highest for satisfaction (4.3/5.0). The design treats AI as a retrieval engine and humans as evaluators; its single-site, non-randomized structure keeps the findings preliminary.
+> **Synthesis:** Engineering teams need information literacy spanning patents, technical standards, and industry reports that generic AI recommenders rarely cover or judge. Huang built a platform fusing three components: a collaborative-filtering and NLP [[recommender-systems-and-learning-paths|recommendation engine]], an [[librarians|embedded librarian]] module for human consultation, and a seminar layer for peer discussion. A quasi-experimental pre-/post-test with 60 engineering students from three programs compared the integrated platform (n = 30) with conventional library instruction (n = 30) over an eight-week intervention. The experimental group gained 0.78 points overall on an ACRL-based instrument versus 0.25 for controls, with large within-group gains on every subscale, and search skills improved most (+0.87). Logs and interviews show where the human layer carried the load: 312 librarian consultations, source-evaluation questions dominating at 38.5%, and librarian assistance rated highest for satisfaction (4.3/5.0). The design treats AI as a retrieval engine and humans as evaluators; its single-site, non-randomized structure keeps the findings preliminary.
 
 ## Key Findings
 
@@ -42,9 +42,9 @@ Usage logs show the librarian layer handling exactly the cases where the AI was 
 
 ## What this means for practice
 
-- **Instructors and instructional designers:** keep a human expert at the credibility decision point. Precision of 0.68 left about a third of surfaced material unmatched, and source evaluation was the most-requested consultation type (38.5%).
-- Build routing, not a help desk. Matching inquiries to librarians by expertise and workload let 312 consultations be absorbed at 10.4 per participant.
-- Expect heterogeneous use. Eleven of 30 students leaned on AI, 8 on librarians, and 11 used both, so a single mandated pathway will under-serve one group or another.
+- **Instructors.** Working with instructional designers, keep a human expert at the credibility decision point. Precision of 0.68 left about a third of surfaced material unmatched, and source evaluation was the most-requested consultation type (38.5%).
+- **Administrators.** Build routing, not a help desk. Matching inquiries to librarians by expertise and workload let 312 consultations be absorbed at 10.4 per participant.
+- **Instructors.** Expect heterogeneous use. Eleven of 30 students leaned on AI, 8 on librarians, and 11 used both, so a single mandated pathway will under-serve one group or another.
 
 ## Limitations
 

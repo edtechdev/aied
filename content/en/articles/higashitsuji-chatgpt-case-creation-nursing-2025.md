@@ -63,10 +63,10 @@ It also marks the study's largest gap: students never operated ChatGPT. The tool
 
 ## What this means for practice
 
-- **Instructors:** Draft cases with ChatGPT, then read every one for clinical accuracy and the complexity a course needs before students see it; the time saved per case is worth spending on that review, not on adding more cases.
-- **Faculty developers:** Issue a short usage guide before expecting a time saving; these instructors had never used ChatGPT for teaching and still cut median creation time from 106.0 minutes to 71.0 minutes.
-- **Curriculum designers:** Do not bank the saved time as capacity. The study's quality result covers discussion in one session, so redirect the time into case review, facilitator training, and follow-up assessment.
-- **Researchers:** Plan for 70 participants, replace the bespoke burden scale with a validated measure, and test student-facing AI use as a separate condition rather than inferring it from faculty time savings.
+- **Instructors.** Draft cases with ChatGPT, then read every one for clinical accuracy and the complexity a course needs before students see it; the time saved per case is worth spending on that review, not on adding more cases.
+- **Faculty developers.** Issue a short usage guide before expecting a time saving; these instructors had never used ChatGPT for teaching and still cut median creation time from 106.0 minutes to 71.0 minutes.
+- **Curriculum designers.** Do not bank the saved time as capacity. The study's quality result covers discussion in one session, so redirect the time into case review, facilitator training, and follow-up assessment.
+- **Researchers.** Plan for 70 participants, replace the bespoke burden scale with a validated measure, and test student-facing AI use as a separate condition rather than inferring it from faculty time savings.
 
 ## Limitations
 

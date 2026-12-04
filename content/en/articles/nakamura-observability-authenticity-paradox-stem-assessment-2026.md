@@ -68,10 +68,10 @@ In a density unit, if every exchange counted, students would stop voicing the mi
 
 ## What this means for practice
 
-- **Instructors:** Decide in advance which conversations count toward a grade and say so, then keep exploratory talk unscored. Read a chat history to adjust teaching, not as a window into what a student knows.
-- **Instructional designers:** Build the boundary into task and tool: retention limits, learner-selected sharing, declared checkpoints with stated criteria, transcripts that stay with the student. The question is which record supports a defensible claim, not how much a system captures.
-- **Administrators:** Treat continuous logging as an assessment decision needing a validity argument, not a procurement feature. Ask which inference it supports, how long it is kept, and which groups may react differently.
-- **Assessment designers:** Use the paper's tests rather than its conclusions. Compare declared and undeclared conditions, check whether indicators function equivalently across groups, and pilot the three principles before scaling them.
+- **Instructors.** Decide in advance which conversations count toward a grade and say so, then keep exploratory talk unscored. Read a chat history to adjust teaching, not as a window into what a student knows.
+- **Instructional designers.** Build the boundary into task and tool: retention limits, learner-selected sharing, declared checkpoints with stated criteria, transcripts that stay with the student. The question is which record supports a defensible claim, not how much a system captures.
+- **Administrators.** Treat continuous logging as an assessment decision needing a validity argument, not a procurement feature. Ask which inference it supports, how long it is kept, and which groups may react differently.
+- **Assessment designers.** Use the paper's tests rather than its conclusions. Compare declared and undeclared conditions, check whether indicators function equivalently across groups, and pilot the three principles before scaling them.
 
 ## Limitations
 

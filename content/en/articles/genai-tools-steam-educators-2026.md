@@ -48,10 +48,10 @@ Across disciplines the review pairs each tool category with a specific instructi
 ## What this means for practice
 
 - **Instructors.** Design tasks that require process documentation, verification and critique of AI outputs, and make the contribution visible: prompt logs, process [[eportfolio|portfolios]] and annotation of AI-suggested work reframe [[academic-integrity|integrity]] as a matter of visible process rather than prohibition.
-- **[[curriculum-design|Curriculum]] and instructional designers.** Embed [[ai-literacy|AI literacy]], [[statistics-and-data-science-education|data literacy]], [[computational-thinking|computational thinking]] and ethical reasoning inside disciplinary and interdisciplinary goals rather than adding AI as a standalone unit or optional extra.
+- **Curriculum designers.** Embed [[ai-literacy|AI literacy]], [[statistics-and-data-science-education|data literacy]], [[computational-thinking|computational thinking]] and ethical reasoning inside disciplinary and interdisciplinary [[curriculum-design|curriculum]] goals rather than adding AI as a standalone unit or optional extra.
 - **Assessment designers.** Reserve high-stakes judgment for human review and lean on [[formative-assessment|formative]], [[process-oriented-assessment|process-oriented]] uses of AI; redesign toward [[oral-assessment|oral defense]], iterative drafts, studio critique and in-class design reviews.
 - **Faculty developers.** Build sustained, collegial, [[discipline-specific-aied|discipline-specific]] communities of practice where teachers test prompts and compare lesson designs, rather than one-off tool demonstrations.
-- **Institutions.** Set procurement criteria on pedagogical fit, accessibility, privacy compliance and [[explainable-ai|explainability]] alongside functionality, and adopt layered [[governance|governance]] that leaves teachers professional discretion within clear ethical boundaries.
+- **Administrators.** Set procurement criteria on pedagogical fit, accessibility, privacy compliance and [[explainable-ai|explainability]] alongside functionality, and adopt layered [[governance|governance]] that leaves teachers professional discretion within clear ethical boundaries.
 
 ## Limitations
 

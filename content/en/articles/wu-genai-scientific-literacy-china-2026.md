@@ -70,10 +70,10 @@ The authors give reverse causation equal weight: students who struggle with scie
 
 ## What this means for practice
 
-- **Instructors:** Ask what the tool was used for, not whether it was used. The gap between learning-oriented and other purposes at equal frequency is the actionable distinction, so set tasks that require students to explain a concept or defend their reasoning.
-- **Instructors:** Route chatbot output back into class. Make "bring a question the chatbot raised" a routine contribution to discussion, since the strongest positive path runs through asking teachers and classmates rather than through the tool.
-- **Administrators:** Fund [[ai-literacy|instruction in judging AI-generated information]] before widening access: more than half of students had never or almost never been asked in lessons to assess the quality of AI-generated information, and nearly a third reported that AI tools were not available to them at school.
-- **Researchers:** Record purpose alongside frequency and measure help-seeking with source and timing built in. The paper's limits point to panel designs with prior achievement and episode-level data on whom students ask about what.
+- **Instructors.** Ask what the tool was used for, not whether it was used. The gap between learning-oriented and other purposes at equal frequency is the actionable distinction, so set tasks that require students to explain a concept or defend their reasoning.
+- **Instructors.** Route chatbot output back into class. Make "bring a question the chatbot raised" a routine contribution to discussion, since the strongest positive path runs through asking teachers and classmates rather than through the tool.
+- **Administrators.** Fund [[ai-literacy|instruction in judging AI-generated information]] before widening access: more than half of students had never or almost never been asked in lessons to assess the quality of AI-generated information, and nearly a third reported that AI tools were not available to them at school.
+- **Researchers.** Record purpose alongside frequency and measure help-seeking with source and timing built in. The paper's limits point to panel designs with prior achievement and episode-level data on whom students ask about what.
 
 ## Limitations
 

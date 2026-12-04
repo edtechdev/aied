@@ -56,10 +56,10 @@ The review's third question produces its most consequential result, and it is a 
 
 ## What this means for practice
 
-- **Instructors and advisors: define the escalation path before the bot goes live.** The evidence supports chatbots for templated administrative questions, not for academic judgment. Anadolu users asked for academic help their rule-based assistant could not provide, so route those questions to a named human channel and tell students where it is.
-- **Administrators: fund the human tier as part of the AI service, not as a fallback.** 23 studies reported constraints, with reduced human interaction among them, and multiple authors recommend AI as a [[human-in-the-loop-ai|complement]]. A support model that counts only bot resolution rates will look successful while displacing the relationship students actually need.
-- **Support service designers: instrument who is reached.** Only 2 of 61 studies named a subgroup, so add first-generation status, disability status, and language background to routine evaluation, and check whether uptake and benefit differ across them rather than reporting an average.
-- **Researchers: the empty cells are the agenda.** The learner transition phase had no AI intervention, and intelligent tutoring and assessment each had one use. A study of transition support, or of a subgroup the corpus ignores, would add more than another chatbot evaluation.
+- **Instructors.** Define the escalation path before the bot goes live. The evidence supports chatbots for templated administrative questions, not for academic judgment. Anadolu users asked for academic help their rule-based assistant could not provide, so route those questions to a named human channel and tell students where it is.
+- **Administrators.** Fund the human tier as part of the AI service, not as a fallback. 23 studies reported constraints, with reduced human interaction among them, and multiple authors recommend AI as a [[human-in-the-loop-ai|complement]]. A support model that counts only bot resolution rates will look successful while displacing the relationship students actually need.
+- **Program designers.** Instrument who is reached. Only 2 of 61 studies named a subgroup, so add first-generation status, disability status, and language background to routine evaluation, and check whether uptake and benefit differ across them rather than reporting an average.
+- **Researchers.** The empty cells are the agenda. The learner transition phase had no AI intervention, and intelligent tutoring and assessment each had one use. A study of transition support, or of a subgroup the corpus ignores, would add more than another chatbot evaluation.
 
 ## Limitations
 

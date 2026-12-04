@@ -14,7 +14,7 @@ page_kind: [synthesis]
 methods: [meta-analysis-systematic-review]
 ---
 
-> **Synthesis:** Wang, Zhang, and Zou (2026) meta-analyze 11 empirical studies (17 effect sizes, N = 595) of AI-enhanced **[[embodied-learning|embodied]] robot-assisted [[language-learning|language learning]] (RALL)** for second-language (L2) learning. A three-level random-effects model finds a positive overall effect (Hedges' g = 0.83, 95% CI [0.46, 1.21], p < .001) with high heterogeneity (I² = 84.4%). Of six moderators tested, only **robot-learner interaction format** reached significance (p = .049) — group-based formats showing larger effects than one-on-one — while robot morphology, modality, autonomy, social role, and duration did not. The central finding: L2 outcomes track how robots are positioned within instruction and interaction (especially group participation), not their technical sophistication.
+> **Synthesis:** Wang, Zhang, and Zou (2026) meta-analyze 11 empirical studies (17 effect sizes, N = 595) of AI-enhanced **[[embodied-learning|embodied]] robot-assisted [[language-learning|language learning]] (RALL)** for second-language (L2) learning. A three-level random-effects model finds a substantial positive overall effect, with wide variation between studies and a small evidence base. Of six moderators tested, only **robot-learner interaction format** reached significance — group-based formats showing larger effects than one-on-one — while robot morphology, modality, autonomy, social role, and duration did not. The central finding: L2 outcomes track how robots are positioned within instruction and interaction (especially group participation), not their technical sophistication.
 
 ## Context
 
@@ -22,8 +22,8 @@ Embodied robots are increasingly used to support second-language (L2) learning, 
 
 ## Key Findings
 
-- **Positive overall effect.** RALL had a positive overall effect on L2 learning (Hedges' g = 0.83, 95% CI [0.46, 1.21], p < .001), but high heterogeneity (I² = 84.4%) and a small evidence base warrant caution — a provisional [[benchmark|benchmark]], not a settled value.
-- **Interaction format is the key moderator.** Only robot-learner interaction format reached significance (p = .049), with **group-based** formats showing larger effects than one-on-one interaction.
+- **Positive overall effect.** RALL had a substantial positive effect on L2 learning, but studies varied widely and the evidence base is small, so it is a provisional [[benchmark|benchmark]] rather than a settled value.
+- **Interaction format is the key moderator.** Only robot-learner interaction format separated the studies reliably, and only narrowly, with **group-based** formats showing larger effects than one-on-one interaction.
 - **Technical features do not drive outcomes.** Robot morphology, communicative modality, autonomy, social role, and intervention duration did not significantly moderate outcomes.
 - **[[teacher-role|Teaching]]-assistant role showed the largest subgroup effect** (though social role was not independently significant, and is confounded with interaction format).
 - **Richer multimodal/autonomous designs were not consistently linked to stronger learning.**

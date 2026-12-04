@@ -1,6 +1,6 @@
 ---
 title: "Understanding Behavioral Intention to Use AI Note-Taking Tools in Online Learning: A Self-Determination Theory Perspective"
-created: "2026-11-27T13:50:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T13:50:00-05:00"
 type: article
 published: "2026-11-11"

@@ -45,10 +45,10 @@ Analysis used hybrid inductive and deductive thematic coding in NVivo, version 1
 
 ## What this means for practice
 
-- Treat [[ai-feedback-quality|AI feedback]] as a prompt for verification rather than as an authority. The students who gained most compared ChatGPT's output with their own analysis and interrogated the difference; the documented error happened where polished fluency went unchecked.
-- Scaffold peer feedback with explicit criteria and expert oversight. Peer dialogue surfaced errors and ambiguity, but groups of novices sometimes converged through practical necessity rather than evidence, and students wanted an authoritative check on the conclusion.
-- Design comparison into the task. Ask students to compare feedback from AI, peers and their own analysis and to justify where accounts agree or diverge, so [[feedback-literacy|feedback literacy]] and [[trust-calibration|trust calibration]] become explicit learning goals rather than byproducts.
-- Attend explicitly to what the tool cannot see. Assumption checking, variable selection and reporting standards fell outside both feedback modes, so instructors should assess those steps directly rather than assume feedback covered them.
+- **Instructors.** Treat [[ai-feedback-quality|AI feedback]] as a prompt for verification rather than as an authority. The students who gained most compared ChatGPT's output with their own analysis and interrogated the difference; the documented error happened where polished fluency went unchecked.
+- **Instructors.** Scaffold peer feedback with explicit criteria and expert oversight. Peer dialogue surfaced errors and ambiguity, but groups of novices sometimes converged through practical necessity rather than evidence, and students wanted an authoritative check on the conclusion.
+- **Assessment designers.** Design comparison into the task. Ask students to compare feedback from AI, peers and their own analysis and to justify where accounts agree or diverge, so [[feedback-literacy|feedback literacy]] and [[trust-calibration|trust calibration]] become explicit learning goals rather than byproducts.
+- **Instructors.** Attend explicitly to what the tool cannot see. Assumption checking, variable selection and reporting standards fell outside both feedback modes, so instructors should assess those steps directly rather than assume feedback covered them.
 
 ## Limitations
 

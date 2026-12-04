@@ -60,10 +60,10 @@ None of it tracked the self-report gains. Change in self-reported readiness show
 
 ## What this means for practice
 
-- **Instructors:** Teach the evaluation move explicitly — check an AI claim against a reliable source, name the assumption it rests on, and state whether the output should be used, changed, or rejected. Perceived evaluative capacity, not motivation, was the construct tied to readiness.
-- **Instructors:** Rehearse prompts that carry sensitive educational information, not just identifiers. Participants stripped a student's name far more consistently than diagnostic or disability-related detail.
-- **Administrators:** Publish AI guidance specific enough to act on — permitted tools, prohibited student data inputs, documentation standards, and decisions reserved to humans. Governance clarity predicted readiness independently of individual capacity and was rated far lower.
-- **Researchers:** Score applied reasoning alongside self-report in any AI training evaluation. Here the two measures were unrelated, so a satisfaction-style post-survey would have reported success the scenario tasks did not corroborate.
+- **Instructors.** Teach the evaluation move explicitly — check an AI claim against a reliable source, name the assumption it rests on, and state whether the output should be used, changed, or rejected. Perceived evaluative capacity, not motivation, was the construct tied to readiness.
+- **Instructors.** Rehearse prompts that carry sensitive educational information, not just identifiers. Participants stripped a student's name far more consistently than diagnostic or disability-related detail.
+- **Administrators.** Publish AI guidance specific enough to act on — permitted tools, prohibited student data inputs, documentation standards, and decisions reserved to humans. Governance clarity predicted readiness independently of individual capacity and was rated far lower.
+- **Researchers.** Score applied reasoning alongside self-report in any AI training evaluation. Here the two measures were unrelated, so a satisfaction-style post-survey would have reported success the scenario tasks did not corroborate.
 
 ## Limitations
 

@@ -1,6 +1,6 @@
 ---
 title: "Vanity metrics but no real gains the role of generative AI in unsupervised assessments in finance"
-created: "2026-11-18T05:30:00-05:00"
+created: "2026-11-18T05:23:03-05:00"
 updated: "2026-11-18T05:30:00-05:00"
 type: article
 evidence_context: educational

@@ -26,7 +26,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Torres-Peralta and colleagues surveyed 1477 high school students, university students, and teachers in Sonora, Mexico, comparing what students say they learn from ChatGPT with what they report doing with its output. They built a Learning Engagement Index (LEI, 0–1) from three behaviors — reading, modifying, adding one's own ideas — and set it against a single 0–10 self-rating. Adoption and self-rated learning both rose with level, yet the two barely moved together (pooled correlation 0.052). The authors read this as a warning for [[assessment-validity|assessment validity]], not a verdict on learning: take-home work no longer proxies for mastery.
+> **Synthesis:** Torres-Peralta and colleagues surveyed 1477 high school students, university students, and teachers in Sonora, Mexico, comparing what students say they learn from ChatGPT with what they report doing with its output. They built a Learning Engagement Index (LEI, 0–1) from three behaviors — reading, modifying, adding one's own ideas — and set it against a single 0–10 self-rating. Adoption and self-rated learning both rose with level, yet the two barely moved together. The authors read this as a warning for [[assessment-validity|assessment validity]], not a verdict on learning: take-home work no longer proxies for mastery.
 
 ## Key Findings
 
@@ -57,11 +57,11 @@ The ethics data point the same way. High school students judged use by whether t
 
 ## What this means for practice
 
-- **Instructors:** Grade the process, not just the product. Collect the prompt, draft answer, and annotated revisions so the three LEI behaviors become visible, not inferred from a polished page.
-- **Instructional designers:** Make read–modify–integrate required, credited steps, and design transfer items a fluent model answer cannot satisfy alone.
-- **Administrators:** Treat homework completion as formative evidence, not mastery evidence, and say so in policy; teachers at both levels reported acting without guidance.
-- **Researchers:** Pair perceived-learning items with behavioral or performance measures before claiming benefit; the LEI is a usable start but needs outcome validation.
-- **Policymakers:** Fund connectivity and devices alongside AI guidance; students described uneven access, and the authors warn unmanaged integration widens gaps.
+- **Instructors.** Grade the process, not just the product. Collect the prompt, draft answer, and annotated revisions so the three LEI behaviors become visible, not inferred from a polished page.
+- **Instructional designers.** Make read–modify–integrate required, credited steps, and design transfer items a fluent model answer cannot satisfy alone.
+- **Administrators.** Treat homework completion as formative evidence, not mastery evidence, and say so in policy; teachers at both levels reported acting without guidance.
+- **Researchers.** Pair perceived-learning items with behavioral or performance measures before claiming benefit; the LEI is a usable start but needs outcome validation.
+- **Policymakers.** Fund connectivity and devices alongside AI guidance; students described uneven access, and the authors warn unmanaged integration widens gaps.
 
 ## Limitations
 

@@ -40,9 +40,9 @@ Validation ran for one year at the Institute of Technology and Leadership in Sã
 
 ## What this means for practice
 
-- **Instructional designers.** Replace ad-hoc prompting with a staged, stage-gated pipeline — context scoping, pedagogical and technical calibration, structural planning, section-by-section implementation, then independent automated review plus instructor validation — because the workflow's structure mattered more than prompt phrasing or the [[llm|foundation model]].
-- Author materials as code (LaTeX with Beamer plus parameterized Python figures) so output is version-controlled, reproducible, and automatically consistent with institutional visual identity, and keep the human-AI interface to plain text and source code.
-- Prune context aggressively and generate section by section: this combination eliminated mathematical and conceptual hallucinations across all 28 project contexts, leaving only minor bracket mismatches for the review agent.
+- **Curriculum designers.** Replace ad-hoc prompting with a staged, stage-gated pipeline — context scoping, pedagogical and technical calibration, structural planning, section-by-section implementation, then independent automated review plus instructor validation — because the workflow's structure mattered more than prompt phrasing or the [[llm|foundation model]].
+- **Curriculum designers.** Author materials as code (LaTeX with Beamer plus parameterized Python figures) so output is version-controlled, reproducible, and automatically consistent with institutional visual identity, and keep the human-AI interface to plain text and source code.
+- **Curriculum designers.** Prune context aggressively and generate section by section: this combination eliminated mathematical and conceptual hallucinations across all 28 project contexts, leaving only minor bracket mismatches for the review agent.
 - **Faculty developers.** Capture instructors' tacit rules — cognitive-load limits, per-slide time restrictions, a project-anchored activity after every theoretical block — as explicit reusable constraints so materials scale beyond their original author.
 - **Administrators.** Expect substantial workload relief: instructor preparation time fell from about eight hours to about two hours per instruction, and the same assets were delivered by six different faculty.
 

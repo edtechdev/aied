@@ -39,7 +39,7 @@ A recurring structural theme is that privacy risk is amplified by conditions out
 
 ## What this means for practice
 - **Instructors.** Treat consent and transparency as teaching problems, not only administrative ones: students report limited awareness of data protection laws, and opaque privacy policies reduce their readiness to engage.
-- **Instructors and [[curriculum-design|curriculum]] designers.** Build privacy and data-literacy content into existing courses, since limited understanding of data practices constrains how students use AI.
+- **Curriculum designers.** In [[curriculum-design|curriculum design]], build privacy and data-literacy content into existing courses, since limited understanding of data practices constrains how students use AI.
 - **Administrators.** Pair AI deployment with visible accountability — clear data-governance policies, informed-consent procedures, and a way for students to access, correct, or delete data held by AI platforms.
 - **Policymakers and institutions.** Address cross-border data flows when adopting external [[learning-analytics|learning analytics]] or AI providers, and fund continuous privacy training for staff.
 

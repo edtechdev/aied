@@ -50,11 +50,11 @@ Responsible design appears everywhere but in different sociotechnical forms: con
 
 ## What this means for practice
 
-- Judge an educational AI by what cognitive work it leaves with the learner, and by whether it can act before the learner asks for help rather than only after.
-- Treat persistent learner state as the design target, since in-session and task-local adaptation is the norm and the framework's clearest gap.
-- Evaluate against delayed retention, transfer, conceptual change and metacognitive growth instead of engagement, helpfulness or completion metrics.
-- Decide the institutional conditions of use, including oversight, data governance and whether the tool strengthens or substitutes for teaching relationships, before deployment rather than after.
-- Plan for learners who do not ask for help, and for those who over-rely on it, since proactive initiation and monitoring support are separate capabilities.
+- **Administrators.** Judge an educational AI by what cognitive work it leaves with the learner, and by whether it can act before the learner asks for help rather than only after.
+- **Program designers.** Treat persistent learner state as the design target, since in-session and task-local adaptation is the norm and the framework's clearest gap.
+- **Researchers.** Evaluate against delayed retention, transfer, conceptual change and metacognitive growth instead of engagement, helpfulness or completion metrics.
+- **Administrators.** Decide the institutional conditions of use, including oversight, data governance and whether the tool strengthens or substitutes for teaching relationships, before deployment rather than after.
+- **Instructors.** Plan for learners who do not ask for help, and for those who over-rely on it, since proactive initiation and monitoring support are separate capabilities.
 
 ## Limitations
 

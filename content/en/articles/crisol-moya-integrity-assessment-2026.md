@@ -64,11 +64,11 @@ The assessment section inherits the same status. Its recommendations for [[asses
 
 ## What this means for practice
 
-- **Instructors:** Target support at use and skills, not at integrity. Integrity rated uniformly high across programs, so the case for discipline-specific ethics instruction is weak here; discipline-specific AI literacy support follows from the data.
-- **Administrators:** Do not read small disciplinary differences as a divide. A program-level AI policy justified by "our students use it differently" rests on effect sizes of 0.030 and 0.014, and the paper cannot even say which programs differ.
-- **Designers:** Survey your own cohort before importing the ranking. The five-dimension structure is a usable local diagnostic, but the published means come from 546 students at one Spanish university, with no per-dimension reliability or scale anchors available for comparison.
-- **Assessment leads:** Pilot the redesign instead of citing this paper as proof. Authentic tasks, process evidence and disclosure are design arguments here, so adopt them as hypotheses with local evaluation rather than as validated fixes.
-- **Researchers:** Treat a high integrity mean as climate, then verify conduct through work and process evidence. This study measured perceptions and nothing about assessment formats, and the proposed framework remains untested.
+- **Instructors.** Target support at use and skills, not at integrity. Integrity rated uniformly high across programs, so the case for discipline-specific ethics instruction is weak here; discipline-specific AI literacy support follows from the data.
+- **Administrators.** Do not read small disciplinary differences as a divide. A program-level AI policy justified by "our students use it differently" rests on effect sizes of 0.030 and 0.014, and the paper cannot even say which programs differ.
+- **Program designers.** Survey your own cohort before importing the ranking. The five-dimension structure is a usable local diagnostic, but the published means come from 546 students at one Spanish university, with no per-dimension reliability or scale anchors available for comparison.
+- **Assessment designers.** Pilot the redesign instead of citing this paper as proof. Authentic tasks, process evidence and disclosure are design arguments here, so adopt them as hypotheses with local evaluation rather than as validated fixes.
+- **Researchers.** Treat a high integrity mean as climate, then verify conduct through work and process evidence. This study measured perceptions and nothing about assessment formats, and the proposed framework remains untested.
 
 ## Limitations
 

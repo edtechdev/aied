@@ -38,8 +38,8 @@ A distinctive contribution is the four-part verification architecture covering *
 ## What this means for practice
 
 - **Instructors.** Match the AI configuration to the task's epistemic demands: use the least complex layer that can produce a verifiable result, reserving verified loops for work where intermediate products and human oversight genuinely matter.
-- Require students to disclose the PCHL-HE layer, evidence set, tools, iterations, and human decisions with any AI-assisted submission — this yields richer process evidence than a binary AI-permitted declaration.
-- Judge AI-assisted workflows by the cost of obtaining a trustworthy, pedagogically valid result rather than by generation speed, since agentic systems can cut production effort while raising provenance, monitoring, and oversight burden.
+- **Instructors.** Require students to disclose the PCHL-HE layer, evidence set, tools, iterations, and human decisions with any AI-assisted submission — this yields richer process evidence than a binary AI-permitted declaration.
+- **Instructors.** Judge AI-assisted workflows by the cost of obtaining a trustworthy, pedagogically valid result rather than by generation speed, since agentic systems can cut production effort while raising provenance, monitoring, and oversight burden.
 - **Administrators.** Adopt the eight dimensions and the four-part verification architecture (output, evidence, process, and human decision validity) as shared vocabulary for tool selection and policy, and keep high-stakes decisions such as grading, misconduct judgments, and admissions out of autonomous loops.
 - **Researchers.** Treat the eight propositions as a staged research agenda ([[meta-analysis-systematic-review|scoping review]], expert validation, comparative pilots) and test whether users can classify tasks reliably by layer.
 

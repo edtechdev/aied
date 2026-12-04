@@ -1,6 +1,6 @@
 ---
 title: "Designed, not delegated: Human-centred prompt engineering as a promising approach to AI-supported learning design"
-created: "2026-11-29T07:00:00-05:00"
+created: "2026-11-29T06:49:31-05:00"
 updated: "2026-11-29T07:00:00-05:00"
 type: article
 authors: ["Mair, R."]

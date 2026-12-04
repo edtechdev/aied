@@ -24,16 +24,16 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Lee, Son, and Hong ask a question most [[ai-literacy|AI literacy]] frameworks skip: does expert agreement that a competency matters imply agreement about where it belongs? Working from a focused synthesis of 15 sources and a two-round Delphi study with 11 experts, they propose three domains (AI Understanding, AI Application, AI Integration) holding nine competencies, then show that judgments converge on content while dispersing on structure. Non-exclusive domain overlap (M = 4.45, SD = 0.52) and primary and secondary domain associations (M = 4.73, SD = 0.47) drew positive ratings from all 11 experts, while the proposed representation of competency placement and cross-domain applicability drew M = 3.73, SD = 1.19, IQR = 1.50. The authors read that split as grounds for treating the domains as functional rather than mutually exclusive categories. This is a conceptual and Delphi study, so no model generation applies: the [[generative-ai|generative AI]] the panel had in mind is described only as systems built on [[llm|large language models]], not as named products.
+> **Synthesis:** Lee, Son, and Hong ask a question most [[ai-literacy|AI literacy]] frameworks skip: does expert agreement that a competency matters imply agreement about where it belongs? Working from a focused synthesis of 15 sources and a two-round Delphi study with 11 experts, they propose three domains (AI Understanding, AI Application, AI Integration) holding nine competencies, then show that judgments converge on content while dispersing on structure. Non-exclusive domain overlap and primary and secondary domain associations drew positive ratings from all 11 experts, while the proposed representation of competency placement and cross-domain applicability drew the panel's weakest and most divided response. The authors read that split as grounds for treating the domains as functional rather than mutually exclusive categories. This is a conceptual and Delphi study, so no model generation applies: the [[generative-ai|generative AI]] the panel had in mind is described only as systems built on [[llm|large language models]], not as named products.
 
 ## Key Findings
 
 1. Eleven experts, all with at least 10 years of experience in SW or AI education and prior Ministry of Education or regional office policy activity, completed both rounds without attrition (100% response).
-2. Round 1 competency content was rated favorably, with means from 4.27 to 4.82 and positive ratings from 81.8% to 100%; Understanding of AI Concepts and Principles scored highest (M = 4.82, SD = 0.40).
-3. Structural items drew weaker convergence in Round 1: domain distinctiveness reached M = 3.91, SD = 1.22, IQR = 1.50, and cross-domain overlap M = 4.09, SD = 1.14, IQR = 2.00.
-4. After between-round revision, non-exclusive domain overlap (M = 4.45, SD = 0.52) and primary and secondary domain associations (M = 4.73, SD = 0.47) received positive ratings from every expert.
-5. The placement representation stayed contested at M = 3.73, SD = 1.19, IQR = 1.50, with 7 of 11 positive ratings, the lowest mean among the eight Round 2 items.
-6. Experts endorsed observable behavioral indicators (M = 4.36, SD = 0.81) and human-centered agency (M = 4.27, SD = 1.19), keeping judgment, oversight, and responsibility with the human learner rather than the system.
+2. Round 1 competency content was rated favorably, with positive ratings from more than four in five experts on every item; Understanding of AI Concepts and Principles scored highest and drew the tightest agreement.
+3. Structural items drew weaker convergence in Round 1: domain distinctiveness and cross-domain overlap both rated below the competency content, with wide spread across the panel.
+4. After between-round revision, non-exclusive domain overlap and primary and secondary domain associations received positive ratings from every expert.
+5. The placement representation stayed contested, with 7 of 11 experts positive and the lowest rating among the eight Round 2 items.
+6. Experts endorsed observable behavioral indicators and human-centered agency, keeping judgment, oversight, and responsibility with the human learner rather than the system.
 
 ## Two Judgments, Not One
 

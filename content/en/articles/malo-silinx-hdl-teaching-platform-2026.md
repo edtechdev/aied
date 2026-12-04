@@ -54,10 +54,10 @@ A browser tool changes the logistics of a lab more than its [[benchmark|benchmar
 
 ## What this means for practice
 
-- **Instructors:** Price the toolchain, not just the board. A board that needs a 2013 installer costs lab time on every new laptop; a browser-based flow removes that recurring cost.
-- **Instructors:** Check that your HDL idioms build before rewriting course material. The vendor tool could not read 15 of the 67 designs here and rejected 7 more over pin constraints, the kind of papercut that turns into a lab worksheet rewrite.
-- **Educational technology developers:** Treat byte-identical output against the incumbent as the acceptance test. Equivalence with the tool instructors already trust is what makes substitution low-risk.
-- **Administrators:** Depreciation schedules should include software support. Keeping existing FPGA boards usable for a decade longer is a capital-avoidance argument that competes with buying new boards.
+- **Instructors.** Price the toolchain, not just the board. A board that needs a 2013 installer costs lab time on every new laptop; a browser-based flow removes that recurring cost.
+- **Instructors.** Check that your HDL idioms build before rewriting course material. The vendor tool could not read 15 of the 67 designs here and rejected 7 more over pin constraints, the kind of papercut that turns into a lab worksheet rewrite.
+- **Program designers.** Building a replacement toolchain, treat byte-identical output against the incumbent as the acceptance test. Equivalence with the tool instructors already trust is what makes substitution low-risk.
+- **Administrators.** Depreciation schedules should include software support. Keeping existing FPGA boards usable for a decade longer is a capital-avoidance argument that competes with buying new boards.
 
 ## Limitations
 

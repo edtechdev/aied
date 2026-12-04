@@ -42,11 +42,11 @@ Review-level estimates in health were likewise uneven. A scoping review of 33 st
 
 ## What this means for practice
 
-- **Treat AI coaching as short-term support, not a route to durable outcomes.** Motivation, self-reflection and some behavior change show up; sustained engagement, performance and clinically meaningful change do not, and the reviewers describe the evidence as mixed.
-- **Keep the [[human-in-the-loop-ai|human in the loop]] for the parts that require friction.** Purpose-built chatbots were well received, but general-purpose LLMs affirm 49% more than humans, so goal clarification, constructive challenge and accountability should stay with people.
-- **Design against [[hallucination-risk|hallucination]] and dependence, not just for engagement.** The same availability, [[personalized-learning|personalization]] and warmth that attract users also drive [[cognitive-offloading|overreliance]], especially among lonely or distressed users; the review's safeguards include explaining system limits, preserving [[agency|user agency]] and routing vulnerable users to professional support.
-- **Distinguish coaching from clinical care.** The reviewers recommend clear boundaries between coaching, therapy and crisis support, with referral to qualified professionals, consistent with WHO [[ethics|ethics]] and governance guidance.
-- **Tell learners what these systems do.** Public education about sycophantic responses, hallucinations and unhealthy dependence should accompany deployment, since warnings alone are unlikely to counteract users' trust in a warm, responsive interaction.
+- **Program designers.** Treat AI coaching as short-term support, not a route to durable outcomes. Motivation, self-reflection and some behavior change show up; sustained engagement, performance and clinically meaningful change do not, and the reviewers describe the evidence as mixed.
+- **Instructors.** Keep the [[human-in-the-loop-ai|human in the loop]] for the parts that require friction. Purpose-built chatbots were well received, but general-purpose LLMs affirm 49% more than humans, so goal clarification, constructive challenge and accountability should stay with people.
+- **Program designers.** Design against [[hallucination-risk|hallucination]] and dependence, not just for engagement. The same availability, [[personalized-learning|personalization]] and warmth that attract users also drive [[cognitive-offloading|overreliance]], especially among lonely or distressed users; the review's safeguards include explaining system limits, preserving [[agency|user agency]] and routing vulnerable users to professional support.
+- **Administrators.** Distinguish coaching from clinical care. The reviewers recommend clear boundaries between coaching, therapy and crisis support, with referral to qualified professionals, consistent with WHO [[ethics|ethics]] and governance guidance.
+- **Program leaders.** Tell learners what these systems do. Public education about sycophantic responses, hallucinations and unhealthy dependence should accompany deployment, since warnings alone are unlikely to counteract users' trust in a warm, responsive interaction.
 
 ## Limitations
 

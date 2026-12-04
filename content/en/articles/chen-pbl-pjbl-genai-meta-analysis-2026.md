@@ -64,11 +64,11 @@ The base is small: twenty-two studies, six for the product model, two for the in
 
 ## What this means for practice
 
-- **Instructors:** Place the tool where the cycle needs help — framing, inquiry scaffolding, artifact production, critique of a draft — not at the front as an answer service. Ask students to explain, challenge and revise what it returns.
-- **Instructional designers:** Name the AI-use phase in the design and record what students did with the tool. The studies under review mostly did not, and a design that logs its own evidence is the only kind that can later be evaluated.
-- **Curriculum designers:** Do not justify a program-wide redesign on the headline effect. Budget for a moderate gain and put the strongest claim behind achievement and skilled performance, not higher-order thinking or collaboration.
-- **Administrators:** Resist mandating a custom platform on the assumption that a purpose-built tool beats a general chatbot. Here the opposite pooled higher, and the gap is as likely to be implementation support as software.
-- **Faculty developers:** Prepare instructors for the group version of the task. Collaboration is the one design choice the authors still recommend despite its marginal statistics, and it changes how a session is planned.
+- **Instructors.** Place the tool where the cycle needs help — framing, inquiry scaffolding, artifact production, critique of a draft — not at the front as an answer service. Ask students to explain, challenge and revise what it returns.
+- **Instructional designers.** Name the AI-use phase in the design and record what students did with the tool. The studies under review mostly did not, and a design that logs its own evidence is the only kind that can later be evaluated.
+- **Curriculum designers.** Do not justify a program-wide redesign on the headline effect. Budget for a moderate gain and put the strongest claim behind achievement and skilled performance, not higher-order thinking or collaboration.
+- **Administrators.** Resist mandating a custom platform on the assumption that a purpose-built tool beats a general chatbot. Here the opposite pooled higher, and the gap is as likely to be implementation support as software.
+- **Faculty developers.** Prepare instructors for the group version of the task. Collaboration is the one design choice the authors still recommend despite its marginal statistics, and it changes how a session is planned.
 
 ## Limitations
 

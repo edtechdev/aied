@@ -27,10 +27,10 @@ The work connects to [[equity-in-ai-education|equity in AI education]] by making
 
 ## What this means for practice
 
-- **Higher-education institutions and program leaders.** Do not treat AI-era assessment redesign as a tooling or detection problem. Run all three dimensions at once: examine the language and assumptions in use, map where tools and resources actually flow, and inspect who holds decision-making power before changing any format.
-- Use the four-phase matrix as a program checklist: (1) critically analyze current practice across all three dimensions, (2) co-design interventions with shared language, equitably accessible tools, and inclusive governance, (3) implement with differentiated support and active monitoring of power dynamics, and (4) evaluate discourse shifts, tool effectiveness across populations, and whether governance changes disrupted or reinforced hierarchies.
-- Build critical AI literacy and participatory governance before deployment. The practice insights show that redesign stalls or backfires when institutions move resources through existing power structures without centering traditionally marginalized voices.
-- Value incremental change and productive tension as legitimate outcomes. The framework explicitly rejects "frictionless implementation" narratives, which matters when leadership pressure demands rapid, uniform rollouts.
+- **Program leaders.** Do not treat AI-era assessment redesign as a tooling or detection problem. Run all three dimensions at once: examine the language and assumptions in use, map where tools and resources actually flow, and inspect who holds decision-making power before changing any format.
+- **Program designers.** Use the four-phase matrix as a program checklist: (1) critically analyze current practice across all three dimensions, (2) co-design interventions with shared language, equitably accessible tools, and inclusive governance, (3) implement with differentiated support and active monitoring of power dynamics, and (4) evaluate discourse shifts, tool effectiveness across populations, and whether governance changes disrupted or reinforced hierarchies.
+- **Administrators.** Build critical AI literacy and participatory governance before deployment. The practice insights show that redesign stalls or backfires when institutions move resources through existing power structures without centering traditionally marginalized voices.
+- **Program leaders.** Value incremental change and productive tension as legitimate outcomes. The framework explicitly rejects "frictionless implementation" narratives, which matters when leadership pressure demands rapid, uniform rollouts.
 
 ## Limitations
 

@@ -28,11 +28,11 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Best configuration is competitive with direct prompting.** The top setting reaches macro-F1 0.673 with Cohen's κ 0.688, against a published prompting maximum of 0.61 macro-F1 and 0.58 κ, and 0.76 macro-F1 for fine-tuned RoBERTa-base.
-2. **One schema rested on 221 assertions.** A panel of five language models annotated 74 corpus-derived, 48 construct-derived, and 100 automatic "contains the word X" assertions across 10 sessions and 3,217 [[teacher-role|teacher]] utterances from the 566-transcript TalkMoves corpus.
-3. **Agreement filtering helped the strongest annotators.** Requiring Krippendorff's α of at least 0.5 kept 33 of 74 corpus-derived and 11 of 48 construct-derived assertions, and median cross-model agreement was only 0.401.
-4. **Keyword counts alone carry little signal.** A words-only baseline using the 100 automatic assertions scored 0.339 macro-F1 and κ 0.328, far below every configuration that also used learned behavioral assertions.
-5. **Per-class performance is uneven.** For the best configuration, per-class F1 ranged from 0.432 on the Revo talk move to 0.932 on None, so reviewers see where a schema fails.
+1. **Best configuration beats direct prompting and trails a fine-tuned encoder.** The top setting agreed with expert labels substantially more often than the best published prompting result, though still less often than a classifier fine-tuned on expert-annotated data.
+2. **One schema rested on 221 assertions.** A panel of five language models annotated corpus-derived, construct-derived and automatic word-presence assertions across ten sessions of the TalkMoves corpus.
+3. **Agreement filtering helped the strongest annotators.** Requiring a minimum level of agreement kept fewer than half the corpus-derived assertions and about one in five construct-derived ones, and median agreement across models was weak.
+4. **Keyword counts alone carry little signal.** A words-only baseline scored far below every configuration that also used learned behavioral assertions.
+5. **Per-class performance is uneven.** In the best configuration one talk move was detected less than half the time while the empty class was near perfect, so reviewers can see where a schema fails.
 6. **Two tools ship with the paper.** EduBehaviors-Studio is a self-hosted, bring-your-own-key app for iterating on assertions, and EduBehaviors-kit packages 49 pretrained [[open-source|open source]] encoder classifiers for reuse.
 
 ## The framework: assertions separated from interpretation
@@ -52,7 +52,7 @@ The evaluation uses the seven Teacher TalkMoves labels of a [[k-12]] mathematics
 - **Researchers.** Replace single-label prompting with an assertion schema: annotate observable behaviors separately, fit a transparent classifier over them, and report per-assertion agreement, not only final κ.
 - **Assessment designers.** Use an agreement filter to triage an assertion library, but treat it as screening: at a threshold of 0.5 it kept only 33 of 74 corpus-derived assertions and changed which schema won for each annotator.
 - **Researchers.** Do not present cross-model agreement as validity evidence — audit assertion annotations even when agreement is high, because shared model errors survive the filter.
-- **[[educational-technology-developers|Educational technology developers]].** Reuse the released encoders and pipeline when the target corpus resembles TalkMoves, but re-validate assertions on the new setting first; the pretrained classifiers encode TalkMoves behaviors trained on model-generated labels.
+- **Researchers.** Reuse the released encoders and pipeline when the target corpus resembles TalkMoves' [[teacher-role|teacher]] utterances, but re-validate assertions on the new setting first; the pretrained classifiers encode TalkMoves behaviors trained on model-generated labels. [[educational-technology-developers|Educational technology developers]] adopting the toolkit should expect the same limits.
 
 ## Limitations
 

@@ -50,10 +50,10 @@ That asymmetry is worth naming. The paper argues that AI should be folded into i
 
 ## What this means for practice
 
-- **Treat the proposal as a design brief, not evidence.** Nothing here shows that AI-delivered instruction works; it argues that the delivery channel has moved.
-- **Start with the checkable risk.** Fabricated references and unsupported claims are failures a short verification routine can catch, and they are the most defensible reason to teach AI evaluation.
-- **Put the librarian in the loop by design.** The paper's strongest institutional claim is that librarians, not vendors, should own the integration; that requires a named role in whatever service is procured.
-- **Do not cite this for outcomes.** It reports no data and should not be used as evidence that AI improves information-literacy learning.
+- **Curriculum designers.** Treat the proposal as a design brief, not evidence. Nothing here shows that AI-delivered instruction works; it argues that the delivery channel has moved.
+- **Curriculum designers.** Start with the checkable risk. Fabricated references and unsupported claims are failures a short verification routine can catch, and they are the most defensible reason to teach AI evaluation.
+- **Administrators.** Put the librarian in the loop by design. The paper's strongest institutional claim is that librarians, not vendors, should own the integration; that requires a named role in whatever service is procured.
+- **Researchers.** Do not cite this for outcomes. It reports no data and should not be used as evidence that AI improves information-literacy learning.
 
 ## Limitations
 

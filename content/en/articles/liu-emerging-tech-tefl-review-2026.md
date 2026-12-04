@@ -13,7 +13,7 @@ page_kind: [synthesis, evaluation]
 methods: [meta-analysis-systematic-review]
 ---
 
-> **Synthesis:** **In brief:** Liu, Hashim, and Sulaiman [[meta-analysis-systematic-review|systematically review]] and meta-analyze 33 experimental and quasi-experimental studies (N = 3,181) on emerging [[ai-technologies|technologies]] for [[teacher-role|teaching]] [[english-education|English as a foreign language]] (TEFL) across primary, secondary, and tertiary education. They find a small-to-moderate positive overall effect (Hedges' g = 0.38, 95% CI [0.26, 0.50]) with substantial heterogeneity; effect sizes rose with educational level (primary g = 0.29, secondary g = 0.35, tertiary g = 0.44) and were largest for VR/AR, with productive skills (speaking, writing) showing greater gains than receptive skills.
+> **Synthesis:** **In brief:** Liu, Hashim, and Sulaiman [[meta-analysis-systematic-review|systematically review]] and meta-analyze 33 experimental and quasi-experimental studies (N = 3,181) on emerging [[ai-technologies|technologies]] for [[teacher-role|teaching]] [[english-education|English as a foreign language]] (TEFL) across primary, secondary, and tertiary education. They find a small-to-moderate positive overall effect with substantial heterogeneity; effect sizes rose with educational level and were largest for VR/AR, with productive skills (speaking, writing) showing greater gains than receptive skills.
 
 This systematic review and meta-analysis examines the applications, effectiveness, and challenges of emerging technologies for TEFL. The technologies investigated span mobile-assisted [[language-learning|language learning]] apps, AI-powered tools ([[conversational-ai|chatbots]], [[automated-essay-scoring|automated writing evaluation]], [[intelligent-tutoring|intelligent tutoring systems]]), virtual and [[virtual-and-augmented-reality|augmented reality]] environments, [[game-based-learning|gamification]] platforms, and social media tools. Following PRISMA 2020 guidelines, 33 studies (N = 3,181) from Web of Science, Scopus, and ERIC (2015–2024) were analyzed with a random-effects meta-analysis.
 
@@ -22,8 +22,8 @@ The overall effect is small-to-moderate (g = 0.38) with substantial heterogeneit
 ## Key Findings
 
 - **33 experimental/quasi-experimental studies (N = 3,181)**, 2015–2024, across primary, secondary, and tertiary education.
-- **Small-to-moderate overall effect:** Hedges' g = 0.38, 95% CI [0.26, 0.50], p < 0.001, with substantial heterogeneity (I² = 90.14%).
-- **Effect sizes rose with educational level:** primary g = 0.29, secondary g = 0.35, tertiary g = 0.44.
+- **Small-to-moderate overall effect.** The pooled effect was modest and positive, with substantial heterogeneity across studies.
+- **Effect sizes rose with educational level.** Gains were smallest in primary and largest in tertiary settings.
 - **VR/AR yielded the largest effects** among technology types.
 - **Productive skills (speaking, writing) showed greater gains** than receptive skills (reading, listening); vocabulary and grammar also improved significantly.
 - Tertiary effects likely reflect greater learner autonomy and more sophisticated technological infrastructure.
@@ -32,7 +32,7 @@ The overall effect is small-to-moderate (g = 0.38) with substantial heterogeneit
 
 - **Teachers.** Select technology against the five practices this review synthesized — [[personalized-learning|personalization]], authentic contexts, [[collaborative-learning|collaborative learning]], [[multimodal|multimodal]] integration, and cultural responsiveness — rather than against novelty.
 - **Teachers.** Weight [[language-learning|language learning]] technology toward production: productive skills (speaking and writing) gained more than receptive skills (reading and listening), and vocabulary and grammar also improved significantly.
-- **Instructional designers.** Scaffold more for younger learners: effects rose with educational level (primary g = 0.29, secondary g = 0.35, tertiary g = 0.44), reflecting younger students' greater need for adaptation support.
+- **Instructional designers.** Scaffold more for younger learners: effects rose with educational level, smallest in primary and largest in tertiary, reflecting younger students' greater need for adaptation support.
 - **Instructional designers.** Plan for the implementation barriers this review documented — infrastructure gaps, hardware and licensing costs, and insufficient teacher technological [[llm-training-and-fine-tuning|pedagogical training]] — not just the technology itself.
 
 ## Limitations

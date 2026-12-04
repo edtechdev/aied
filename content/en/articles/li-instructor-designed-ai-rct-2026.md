@@ -1,6 +1,6 @@
 ---
 title: "Instructor-designed AI improves learning in a randomized trial across 19 universities"
-created: "2026-11-17T09:40:00-05:00"
+created: "2026-11-17T09:29:14-05:00"
 updated: "2026-11-17T09:40:00-05:00"
 type: article
 authors: ["Li, J.", "Bray, R.", "Martin, S.", "Van den Steen, N.", "Wu, A.", "Ni, X."]
@@ -27,17 +27,17 @@ ai_assist:
     role: drafting
 ---
 
-> **Synthesis:** A pre-registered [[rct|randomized controlled trial]] asked whether AI designed by frontline instructors, rather than a chatbot prescribed from the top, improves learning. Across 7,200 students in 55 classes at 19 universities over three semesters, spring 2025 to spring 2026, classes were randomly assigned to deploy their instructor's AI innovation immediately or after a one-term delay. Learning, measured on proctored in-person examinations that AI could not assist, rose 0.32 SD at the student level (SE=0.13; P=0.019) and 0.26 SD at the class level (SE=0.12; P=0.038) relative to each class's own history. Engagement and course evaluations did not move. The instructors built 33 kinds of intervention, from Socratic coaching agents to stakeholder role-play, and students who used them rated the experience far above the achievement data alone would predict.
+> **Synthesis:** A pre-registered [[rct|randomized controlled trial]] asked whether AI designed by frontline instructors, rather than a chatbot prescribed from the top, improves learning. Across 7,200 students in 55 classes at 19 universities over three semesters, spring 2025 to spring 2026, classes were randomly assigned to deploy their instructor's AI innovation immediately or after a one-term delay. Learning, measured on proctored in-person examinations that AI could not assist, rose by roughly a third of a standard deviation at the student level and a quarter at the class level relative to each class's own history, and both gains were unlikely to be chance. Engagement and course evaluations did not move. The instructors built 33 kinds of intervention, from Socratic coaching agents to stakeholder role-play, and students who used them rated the experience far above the achievement data alone would predict.
 
 ## Key Findings
 
-- **Instructor-designed AI raised exam scores.** Learning rose 0.32 SD (SE=0.13; P=0.019) at the student level and 0.26 SD (SE=0.12; P=0.038) at the class level, measured on proctored, AI-free assessments.
-- **Engagement and satisfaction did not change.** The engagement estimate was a 0.07 SD decline (SE=0.14; P=0.60) and satisfaction a 0.11 SD decline (SE=0.10; P=0.29); neither differed from zero.
+- **Instructor-designed AI raised exam scores.** Learning rose by about a third of a standard deviation at the student level and a quarter at the class level, measured on proctored, AI-free assessments, and both estimates were unlikely to be chance.
+- **Engagement and satisfaction did not change.** Engagement and satisfaction both drifted slightly downward, and neither change differed from zero.
 - **The comparison arm was a one-term delay.** 55 classes taught by 42 instructors at 19 universities were block-randomized within subject and level, and every control instructor deployed the innovation the following term.
 - **No single AI design dominated.** Instructors produced 33 distinct student-facing interventions across seven pedagogical functions, with the average class's innovation serving 3.0 of those functions.
-- **Students valued practice and explanation most.** Of 1,414 informative answers, 49.2% named practice and exam preparation, 33.0% recall and problem solving, and 23.2% content tailored to the course.
+- **Students valued practice and explanation most.** Of 1,414 informative answers, about half named practice and exam preparation, a third recall and problem solving, and nearly a quarter content tailored to the course.
 - **Perception tracked satisfaction, not scores.** Students who said the AI improved the educational experience rated "I learned a lot in this course" at 4.18, against 3.35 for students who said it worsened the experience.
-- **The effect is large for an education intervention.** The paper sets 0.26 SD against a 0.10 SD median for pre-K–12 randomized interventions and 0.47 SD for active learning in undergraduate STEM.
+- **The effect is large for an education intervention.** The paper sets that class-level gain against a much smaller median for pre-K–12 randomized interventions and a larger benchmark for active learning in undergraduate STEM.
 
 ## A waitlist trial inside 55 real courses
 
@@ -57,10 +57,10 @@ The student survey ran in treatment classes only: 2,019 of 4,898 students respon
 
 ## What this means for practice
 
-- **Instructors:** design the AI around the problems your own students hit, and require an attempt before it answers. The effect was earned on proctored exams, not on quizzes taken with the tool open.
-- **Administrators:** fund instructor design time and a shared, compliant deployment platform instead of mandating one approved assistant. The control condition was a delay, not a ban, so the trial removed nothing from anyone.
-- **Developers:** build for instructor configuration of prompts, course materials and agent behavior. A generic assistant was not what produced these gains; the course-specific configuration was.
-- **Researchers:** treat end-of-term course evaluations as a satisfaction measure, not as evidence about learning. Here they were flat while achievement rose.
+- **Instructors.** Design the AI around the problems your own students hit, and require an attempt before it answers. The effect was earned on proctored exams, not on quizzes taken with the tool open.
+- **Administrators.** Fund instructor design time and a shared, compliant deployment platform instead of mandating one approved assistant. The control condition was a delay, not a ban, so the trial removed nothing from anyone.
+- **Developers.** Build for instructor configuration of prompts, course materials and agent behavior. A generic assistant was not what produced these gains; the course-specific configuration was.
+- **Researchers.** Treat end-of-term course evaluations as a satisfaction measure, not as evidence about learning. Here they were flat while achievement rose.
 
 ## Limitations
 

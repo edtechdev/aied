@@ -62,10 +62,10 @@ Educators described the mechanism in instructional terms. An assistant principal
 
 ## What this means for practice
 
-- **Instructors:** plan for at least 2.5 days per week in the weeks the platform is used. Below that band, users in this study performed at or below comparison students, so a light-touch rollout is unlikely to reproduce the headline result.
-- **Administrators:** treat scheduling and instructional support as part of the intervention. The report's own account of implementation includes [[curriculum-design|curriculum alignment]], daily independent practice and teacher access to misconception data, not just account provisioning.
-- **Designers:** the writing activities drew the weakest participation (66%) and the combined Close Read with Quick Write activity the weakest of all (50%). The mix of activity types, not only total minutes, may shape whether the platform reaches its intended coverage.
-- **Researchers:** the next step the authors recommend is a multi-site [[rct|randomized controlled trial]] with longitudinal follow-up. Until then, the state-test estimate should be read as the result of a school-level comparison in one district, with a small average effect and a large dosage gradient.
+- **Instructors.** Plan for at least 2.5 days per week in the weeks the platform is used. Below that band, users in this study performed at or below comparison students, so a light-touch rollout is unlikely to reproduce the headline result.
+- **Administrators.** Treat scheduling and instructional support as part of the intervention. The report's own account of implementation includes [[curriculum-design|curriculum alignment]], daily independent practice and teacher access to misconception data, not just account provisioning.
+- **Curriculum designers.** The writing activities drew the weakest participation (66%) and the combined Close Read with Quick Write activity the weakest of all (50%). The mix of activity types, not only total minutes, may shape whether the platform reaches its intended coverage.
+- **Researchers.** The next step the authors recommend is a multi-site [[rct|randomized controlled trial]] with longitudinal follow-up. Until then, the state-test estimate should be read as the result of a school-level comparison in one district, with a small average effect and a large dosage gradient.
 
 ## Limitations
 

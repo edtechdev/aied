@@ -35,7 +35,7 @@ verified: [citation, numbers, links]
 - **Executive help dominates.** Students sought the most executive help from the internet and GenAI and the least from instructors and tutors, preferring machines to people.
 - **Self-efficacy and [[trust|trust]] pull opposite ways.** Higher internet help-seeking [[self-efficacy|self-efficacy]] went with less GenAI help-seeking of both kinds, while higher trust in GenAI content went with more shortcut-seeking.
 - **Professor encouragement works.** Greater encouragement from professors was associated with more instrumental GenAI use, as was avoiding asking peers for help.
-- **A scaffolded writing coach was accepted.** ABE's ratings for Ease of Use, Learning Expectancy, Attitude, and Curiosity ranged from 4.69 to 4.92 out of 6, frustration was relatively low (Mean = 3.03, SD = 1.51), and Counter Arguments was most used (89%).
+- **A scaffolded writing coach was accepted.** ABE's ratings for Ease of Use, Learning Expectancy, Attitude, and Curiosity ranged from 4.69 to 4.92 out of 6, frustration was relatively low at about 3 out of 6, and Counter Arguments was most used (89%).
 - **Teachers' awareness outpaces use.** Of 1,505 teachers in five countries, 42.1% called themselves "very" or "extremely" familiar with GenAI but only 51.5% were comparably confident using it.
 - **Benefits and risks coexist.** 72% said GenAI streamlined routine tasks and 73.1% saw better learning outcomes, while 68.9% saw more plagiarism and 62.4% less student [[creativity|creativity]].
 

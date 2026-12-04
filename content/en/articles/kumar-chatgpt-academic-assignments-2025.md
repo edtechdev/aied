@@ -26,7 +26,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Kumar, Janani and Shobha (2025) surveyed 304 undergraduate and postgraduate students at two universities in Karnataka, India, on their use of ChatGPT for assignments, then modeled paths from [[ai-literacy|digital literacy]], perceived usefulness, and ethical awareness to self-reported performance. Digital literacy predicted most strongly (β = 0.393), perceived usefulness next (β = 0.259), and ethical awareness not at all (β = −0.006, p = 0.924). The authors read that null path as evidence that [[academic-integrity|ethics]] shapes conduct rather than grades, and argue that institutions must treat ethics instruction and digital-skills training as separate investments. The survey also surfaced a problem the model never tested: students who want ChatGPT's premium features pay for them personally, so access to the better tool tracks ability to pay.
+> **Synthesis:** Kumar, Janani and Shobha (2025) surveyed 304 undergraduate and postgraduate students at two universities in Karnataka, India, on their use of ChatGPT for assignments, then modeled paths from [[ai-literacy|digital literacy]], [[technology-acceptance-model|perceived usefulness]], and ethical awareness to self-reported performance. Digital literacy predicted performance most strongly, perceived usefulness next, and ethical awareness not at all. The authors read that null path as evidence that [[academic-integrity|ethics]] shapes conduct rather than grades, and argue that institutions must treat ethics instruction and digital-skills training as separate investments. The survey also surfaced a problem the model never tested: students who want ChatGPT's premium features pay for them personally, so access to the better tool tracks ability to pay.
 
 ## Key Findings
 
@@ -57,11 +57,11 @@ The discussion adds a cost dimension the model never tested — the part most li
 
 ## What this means for practice
 
-- **Instructors:** Make digital literacy the intervention, since it carries the clearest evidence here (β = 0.393). Build assignments around evaluating, verifying, and revising output, and grade the revision rather than only the final text.
-- **Instructors:** Do not expect ethics content to lift marks. Teach it for the behavior you want — disclosure, citation, refusal of the shortcut — and [[assessment|assess]] that behavior directly.
-- **Administrators:** Audit which ChatGPT features your license covers before assuming equal access. If premium capability is bought individually, the [[equity-in-ai-education|equity gap]] is real and invisible in aggregate performance data.
-- **Designers:** Show students how the tool improves outlining, drafting, or feedback; perceived usefulness independently predicted performance (β = 0.259).
-- **Researchers:** Keep the measurement sequence — EFA, CFA, HTMT, then SEM — but replace [[self-report-measures|self-reported]] performance items with institutional records.
+- **Instructors.** Make digital literacy the intervention, since it carried the strongest prediction in the model. Build assignments around evaluating, verifying, and revising output, and grade the revision rather than only the final text.
+- **Instructors.** Do not expect ethics content to lift marks. Teach it for the behavior you want — disclosure, citation, refusal of the shortcut — and [[assessment|assess]] that behavior directly.
+- **Administrators.** Audit which ChatGPT features your license covers before assuming equal access. If premium capability is bought individually, the [[equity-in-ai-education|equity gap]] is real and invisible in aggregate performance data.
+- **Instructors.** Show students how the tool improves outlining, drafting, or feedback; perceived usefulness independently predicted performance.
+- **Researchers.** Keep the measurement sequence — EFA, CFA, HTMT, then SEM — but replace [[self-report-measures|self-reported]] performance items with institutional records.
 
 ## Limitations
 

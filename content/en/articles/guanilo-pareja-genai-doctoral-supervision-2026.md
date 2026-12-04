@@ -53,10 +53,10 @@ Left to individual supervisors, expectations vary with personal confidence, prod
 
 ## What this means for practice
 
-- **Instructors:** Negotiate AI use in the supervisory agreement at candidature start — permitted, conditional, prohibited — revisit it when methods, data sensitivity, or tools change, and ask how the tool contributed rather than whether it was used.
-- **Administrators:** Replace detection-led and prohibition-led responses with risk-tiered [[governance|governance]], approved systems, and a milestone cycle that produces proportionate evidence and documented follow-up.
-- **Designers:** Build what the cycle needs — disclosure records, discipline-sensitive examples, and exercises where candidates critique machine advice against supervisor advice.
-- **Administrators:** Fund [[ai-literacy|AI literacy]] for supervisors as well as candidates, and check that access to licenses and training does not sort candidates into advantaged groups.
+- **Instructors.** Negotiate AI use in the supervisory agreement at candidature start — permitted, conditional, prohibited — revisit it when methods, data sensitivity, or tools change, and ask how the tool contributed rather than whether it was used.
+- **Administrators.** Replace detection-led and prohibition-led responses with risk-tiered [[governance|governance]], approved systems, and a milestone cycle that produces proportionate evidence and documented follow-up.
+- **Program designers.** Build what the cycle needs — disclosure records, discipline-sensitive examples, and exercises where candidates critique machine advice against supervisor advice.
+- **Administrators.** Fund [[ai-literacy|AI literacy]] for supervisors as well as candidates, and check that access to licenses and training does not sort candidates into advantaged groups.
 
 ## Limitations
 

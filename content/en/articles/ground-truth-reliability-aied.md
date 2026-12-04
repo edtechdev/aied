@@ -84,10 +84,10 @@ The paper illustrates these shifts through case studies of **multimodal tutoring
 ## What this means for practice
 
 - **Researchers.** Report the whole annotation workflow — rater expertise and training, codebook development, how disagreements were reconciled, and how continuous multimodal data was segmented — rather than a standalone coefficient, since the authors note many studies fail to report internal reliability at all.
-- Stop treating κ > 0.8 as a gate. Read IRR as a diagnostic that localizes where raters disagree, and use that disagreement to refine the construct rather than discussing cases until the coefficient reaches 0.80.
-- Audit any LLM annotator before trusting it and keep an independent verification step in the loop: the paper cites evidence that showing annotators LLM pre-labels reduced their accuracy when the model was wrong.
-- Add at least one validity check beyond agreement to every labeled-dataset paper — multilabel annotation with confidence levels for ambiguous items, a predictive test that the label forecasts a distinct outcome, or a close-the-loop test of whether a model trained on the labels improves learning over a control condition.
-- Budget domain expertise into annotation design. For high-inference constructs such as [[student-engagement|engagement]], minimally trained crowd-workers are unlikely to approximate ground truth; the paper points to certified-observer protocols such as BROMP as the standard to normalize.
+- **Researchers.** Stop treating an agreement score above 0.8 as a gate. Read IRR as a diagnostic that localizes where raters disagree, and use that disagreement to refine the construct rather than discussing cases until the coefficient clears the threshold.
+- **Researchers.** Audit any LLM annotator before trusting it, and keep an independent verification step in the loop: the paper cites evidence that showing annotators LLM pre-labels reduced their accuracy when the model was wrong.
+- **Researchers.** Add at least one validity check beyond agreement to every labeled-dataset paper — multilabel annotation with confidence levels for ambiguous items, a predictive test that the label forecasts a distinct outcome, or a close-the-loop test of whether a model trained on the labels improves learning over a control condition.
+- **Researchers.** Budget domain expertise into annotation design. For high-inference constructs such as [[student-engagement|engagement]], minimally trained crowd-workers are unlikely to approximate ground truth; the paper points to certified-observer protocols such as BROMP as the standard to normalize.
 
 ## Limitations
 

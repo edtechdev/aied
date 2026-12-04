@@ -25,15 +25,15 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Guo and colleagues synthesize 62 empirical studies (61 records) of [[educational-development|professional development]] designed to raise K–12 teachers' [[ai-literacy|AI literacy]], covering both [[teacher-education|preservice]] and in-service teachers across five continents. Using the Digital Intelligence framework to organize outcomes into knowledge, skills, and attitudes/values, they combine a [[qualitative-research|qualitative]] synthesis of program design with a three-level [[meta-analysis-systematic-review|meta-analysis]]. The primary model, pooling 212 effect sizes from 34 studies, finds a significant positive average effect (g = 0.76). All three dimensions improve, but heterogeneity is substantial (I² = 90.13%), and Bayesian selection-model analysis suggests publication selection inflated the pooled estimate to an adjusted g of roughly 0.49 to 0.51. The authors read the results as support for AI literacy PD while cautioning that programs remain uneven and evidence of lasting change is thin.
+> **Synthesis:** Guo and colleagues synthesize 62 empirical studies (61 records) of [[educational-development|professional development]] designed to raise K–12 teachers' [[ai-literacy|AI literacy]], covering both [[teacher-education|preservice]] and in-service teachers across five continents. Using the Digital Intelligence framework to organize outcomes into knowledge, skills, and attitudes/values, they combine a [[qualitative-research|qualitative]] synthesis of program design with a three-level [[meta-analysis-systematic-review|meta-analysis]]. The primary model, pooling 212 effect sizes from 34 studies, finds a sizeable positive average effect, but the programs disagree widely about how large it is. All three dimensions improve, and a Bayesian selection-model analysis suggests publication selection inflated the headline estimate, which fell by about a third once selection was modeled. The authors read the results as support for AI literacy PD while cautioning that programs remain uneven and evidence of lasting change is thin.
 
 ## Key Findings
-1. The primary meta-analysis pooled 212 effect sizes from 34 studies and found a significant positive average effect, g = 0.76, 95% CI [0.50, 1.02], p < .001.
-2. All three dimensions improved: knowledge g = 0.77, skills g = 0.91, and attitudes/values g = 0.61 (all p < .001), with no reliable difference between them, F(2, 15.83) = 2.14, p = .151.
-3. Heterogeneity was substantial: total I² = 90.13%, with a 95% prediction interval from −0.87 to 2.38, meaning effects vary widely across programs and contexts.
-4. Publication selection likely inflated the headline estimate: the Bayesian adjusted effect was g = 0.49, 95% CrI [0.00, 0.79], the conditional estimate g = 0.51, 95% CrI [0.19, 0.80], and the effect-inclusion Bayes factor was 35.16.
+1. The primary meta-analysis pooled 212 effect sizes from 34 studies and found a sizeable positive average effect.
+2. All three dimensions improved — knowledge, skills, and attitudes and values — with no reliable difference among them.
+3. Programs varied widely: effect estimates ran from clearly harmful to very large, so the average hides as much as it reports.
+4. Publication selection likely inflated the headline estimate: adjusting for it cut the pooled effect by roughly a third, still positive but closer to moderate.
 5. No moderator reached significance, including career stage, school level, intervention duration, [[research-methods-aied|research design]], outcome measurement type, gender composition, or MMAT criteria met.
-6. Analyzed separately, single-group pre–post studies yielded g = 0.73, 95% CI [0.44, 1.02] (26 studies, 171 effects), and controlled two-group studies g = 0.85, 95% CI [0.11, 1.60], p = .031 (8 studies, 41 effects).
+6. Analyzed separately, single-group pre–post studies and controlled two-group studies both showed positive effects, with the two-group studies somewhat larger.
 7. Coverage was uneven: knowledge appeared in 51 records, skills in 47, and attitudes/values in 35, while explicit ethical knowledge appeared in only 11.
 
 ## Uneven coverage: knowledge first, values last

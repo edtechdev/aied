@@ -38,9 +38,9 @@ However, these perceived benefits did **not** translate into statistically signi
 
 - **Instructors.** Do not treat clearer diagnostics as a fix: LLM-rewritten messages were rated significantly more readable and less cognitively demanding, but produced no statistically significant improvement in fix rate, time-to-fix, or number of attempts.
 - **Instructors.** Keep repair practice central and the standard interpreter message available — pragmatic rewrites drew the strongest subjective ratings yet still produced no reliable objective gain.
-- **[[educational-technology-developers|Edtech designers]].** Drive adaptation from interaction signals — repeated failed attempts, time spent before editing, edit location, error recurrence — rather than a one-time [[scaffolding|skill]] classification.
+- **Assessment designers.** In [[educational-technology-developers|educational technology]], drive adaptation from interaction signals — repeated failed attempts, time spent before editing, edit location, error recurrence — rather than a one-time [[scaffolding|skill]] classification.
 - **Software developers.** Evaluate diagnostic tooling by whether it improves eventual repair, not by clarity or preference ratings.
-- **Researchers.** Report perceived and behavioral outcomes together: higher proficiency scores did predict correct fixes (r_pb = 0.368), yet message style did not change repair performance.
+- **Researchers.** Report perceived and behavioral outcomes together: higher proficiency scores did predict correct fixes, yet message style did not change repair performance.
 
 ## Limitations
 

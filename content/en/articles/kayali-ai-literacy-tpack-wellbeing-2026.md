@@ -59,10 +59,10 @@ The honesty is in the variance. The model explains 11 percent of job satisfactio
 
 ## What this means for practice
 
-- **Instructors:** Judge a new AI competence by whether it reduces work on a real task; a tool that does not change how you plan, teach or assess adds a demand without a resource.
-- **Faculty developers:** Build AI professional development around subject-specific lesson design and collaborative inquiry rather than tool tours; the survey-course model is the one associated with lower satisfaction.
-- **Administrators:** Measure AI integration by changes in workload and role clarity as well as adoption; training completion is not the outcome, and satisfaction with the work is the pathway the model finds.
-- **Researchers:** Test the direction with a [[longitudinal-research|longitudinal design]] or an intervention that raises AI-TCK specifically, since a cross-section cannot separate the resource account from the selection account.
+- **Instructors.** Judge a new AI competence by whether it reduces work on a real task; a tool that does not change how you plan, teach or assess adds a demand without a resource.
+- **Faculty developers.** Build AI professional development around subject-specific lesson design and collaborative inquiry rather than tool tours; the survey-course model is the one associated with lower satisfaction.
+- **Administrators.** Measure AI integration by changes in workload and role clarity as well as adoption; training completion is not the outcome, and satisfaction with the work is the pathway the model finds.
+- **Researchers.** Test the direction with a [[longitudinal-research|longitudinal design]] or an intervention that raises AI-TCK specifically, since a cross-section cannot separate the resource account from the selection account.
 
 ## Limitations
 

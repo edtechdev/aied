@@ -27,10 +27,10 @@ discipline: [math education]
 ## What this means for practice
 
 - **Instructors.** Treat stalled progress and quiet compliance as diagnostic signals rather than absence of effort: workshop participants described students who disengaged without visible frustration and named distinguishing confusion from avoidance as one of their hardest judgments.
-- Read platform usage time against context. The teachers attributed low persistence to motivation and buy-in, cognitive roadblocks, resilience under challenge, and contextual barriers such as attendance and unreliable devices, so a few minutes of practice time cannot by itself reveal which is at work.
-- Aim [[learning-analytics|learning analytics]] displays at interpretation rather than reporting — surfacing where a student has stalled and when to intervene — since teachers said tracking aggregate [[student-engagement|student engagement]] metrics mattered less than knowing where students get stuck.
-- Pair each persistence priority with a concrete classroom response, such as reframing [[desirable-difficulties|productive struggle]] or building independent [[problem-solving|problem-solving]] routines, because participants treated resilience as a teachable skill their current routines and [[visualization|dashboards]] did little to support.
-- Update the [[teacher-role|teacher role]] expectations embedded in [[adaptive-learning|adaptive learning]] rollouts: give teachers time and permission to investigate cause before the system nudges them toward more practice minutes.
+- **Instructors.** Read platform usage time against context. The teachers attributed low persistence to motivation and buy-in, cognitive roadblocks, resilience under challenge, and contextual barriers such as attendance and unreliable devices, so a few minutes of practice time cannot by itself reveal which is at work.
+- **Program designers.** Aim [[learning-analytics|learning analytics]] displays at interpretation rather than reporting — surfacing where a student has stalled and when to intervene — since teachers said tracking aggregate [[student-engagement|student engagement]] metrics mattered less than knowing where students get stuck.
+- **Instructors.** Pair each persistence priority with a concrete classroom response, such as reframing [[desirable-difficulties|productive struggle]] or building independent [[problem-solving|problem-solving]] routines, because participants treated resilience as a teachable skill their current routines and [[visualization|dashboards]] did little to support.
+- **Administrators.** Update the [[teacher-role|teacher role]] expectations embedded in [[adaptive-learning|adaptive learning]] rollouts: give teachers time and permission to investigate cause before the system nudges them toward more practice minutes.
 
 ## Limitations
 

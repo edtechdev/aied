@@ -56,11 +56,11 @@ The authors are unusually careful about what counts they can defend. Prevalence 
 
 ## What this means for practice
 
-- **Assess AI systems used with children at session level.** For companion tutors, review what accumulates over weeks, not whether individual replies are safe.
-- **Write the escalation procedure as part of the deployment.** The severity in the institutional cases came from what humans did after a flag, so specify human confirmation before any consequential action.
-- **Put child-specific consequence modeling in procurement.** Ask vendors what the failure looks like for the affected child, who can appeal, and what guardians can see.
-- **For developers, treat dependence as a design outcome.** Anthropomorphic framing and persuasive continuity are the affordances that pair with over-reliance, so instrument for escalating use rather than celebrating it.
-- **For policymakers, fund the missing evidence.** Requiring incident reporting that includes child-specific detail and caregiver voice is the cheapest way to fix a corpus that currently under-counts slow harm.
+- **Administrators.** Assess AI systems used with children at session level: for companion tutors, review what accumulates over weeks, not whether individual replies are safe.
+- **Administrators.** Write the escalation procedure as part of the deployment. The severity in the institutional cases came from what humans did after a flag, so specify human confirmation before any consequential action.
+- **Administrators.** Put child-specific consequence modeling in procurement. Ask vendors what the failure looks like for the affected child, who can appeal, and what guardians can see.
+- **Designers.** Treat dependence as a design outcome. Anthropomorphic framing and persuasive continuity are the affordances that pair with over-reliance, so instrument for escalating use rather than celebrating it.
+- **Administrators.** Fund the missing evidence. Requiring incident reporting that includes child-specific detail and caregiver voice is the cheapest way to fix a corpus that currently under-counts slow harm.
 
 ## Limitations
 

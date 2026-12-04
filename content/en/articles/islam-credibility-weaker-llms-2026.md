@@ -67,11 +67,11 @@ Role descriptions clustered into three configurations that appeared across all c
 
 ## What this means for practice
 
-- **Instructors:** sequence matters more than exhortation. Requiring an initial answer before the model is consulted produced the largest downward shift in credibility, larger than requiring verification after consultation.
-- **Course leads:** put the accountability cue in the assignment text. Both active conditions constrained how AI entered the task, and both differed from unrestricted use.
-- **Designers:** treat model capability as a design variable rather than a quality setting. A weaker local model makes fallibility encounterable; a fluent one can remove the occasions that prompt checking.
-- **Instructors:** watch the friction ceiling. The authors warn that latency and context limits can dominate an activity and produce frustration, and recommend prompt templates, turn limits and scoped tasks to keep the constraint productive.
-- **Researchers:** pair perception measures with behavioral ones. This study measured reported credibility; prompt logs, revision histories and artifact comparisons would show whether verification actually changed.
+- **Instructors.** Sequence matters more than exhortation. Requiring an initial answer before the model is consulted produced the largest downward shift in credibility, larger than requiring verification after consultation.
+- **Instructors.** Put the accountability cue in the assignment text. Both active conditions constrained how AI entered the task, and both differed from unrestricted use.
+- **Program designers.** Treat model capability as a design variable rather than a quality setting. A weaker local model makes fallibility encounterable; a fluent one can remove the occasions that prompt checking.
+- **Instructors.** Watch the friction ceiling. The authors warn that latency and context limits can dominate an activity and produce frustration, and recommend prompt templates, turn limits and scoped tasks to keep the constraint productive.
+- **Researchers.** Pair perception measures with behavioral ones. This study measured reported credibility; prompt logs, revision histories and artifact comparisons would show whether verification actually changed.
 
 ## Limitations
 

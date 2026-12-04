@@ -1,6 +1,6 @@
 ---
 title: "Coding the Curriculum: A Critique of \"How AI Makes Its Mark on Instructional Design\""
-created: "2026-11-16T09:00:00-04:00"
+created: "2026-11-16T07:34:23-05:00"
 updated: "2026-11-16T09:00:00-04:00"
 type: article
 evidence_context: educational
@@ -50,10 +50,10 @@ Extraction used a coding framework covering AI applications, instructional desig
 
 ## What this means for practice
 
-- **Instructional designers:** treat a vendor or pilot claim of efficiency as a question about measurement. The critique's most portable point is that ROI answers a cost question and cannot answer whether the learning experience improved, so a design decision needs a second criterion — completion, revision quality, or the judgment of the people who teach with the output.
-- **Administrators:** budget the support, not just the license. The phase-by-phase list is effectively an implementation checklist: tool access, training, curriculum fit, connectivity, software compatibility and evaluation of higher-order outcomes, each of which fails somewhere in the account and none of which is a property of the AI tool itself.
-- **Faculty developers:** the recommendation that survives is ordinary professional development on ethical use, tool capability and collaborative design, which is the same conclusion the faculty-survey literature reaches from the other direction.
-- **Researchers:** report effect sizes and follow cohorts over time. The authors note that the reviewed studies rarely quantify AI's effect and almost never track it beyond a single term, which is why a five-phase account of what AI could do in design still rests on self-report.
+- **Program designers.** Treat a vendor or pilot claim of efficiency as a question about measurement. The critique's most portable point is that ROI answers a cost question and cannot answer whether the learning experience improved, so a design decision needs a second criterion — completion, revision quality, or the judgment of the people who teach with the output.
+- **Administrators.** Budget the support, not just the license. The phase-by-phase list is effectively an implementation checklist: tool access, training, curriculum fit, connectivity, software compatibility and evaluation of higher-order outcomes, each of which fails somewhere in the account and none of which is a property of the AI tool itself.
+- **Faculty developers.** The recommendation that survives is ordinary professional development on ethical use, tool capability and collaborative design, which is the same conclusion the faculty-survey literature reaches from the other direction.
+- **Researchers.** Report effect sizes and follow cohorts over time. The authors note that the reviewed studies rarely quantify AI's effect and almost never track it beyond a single term, which is why a five-phase account of what AI could do in design still rests on self-report.
 
 ## Limitations
 

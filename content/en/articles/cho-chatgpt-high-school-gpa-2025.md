@@ -59,10 +59,10 @@ The counterweight is [[cognitive-offloading|overreliance]]. Cho distinguishes re
 
 ## What this means for practice
 
-- **Instructors:** Keep the human revision loop around AI drafts; a ChatGPT pass alone raised polish without raising learning. In mathematics, add a checking step before answers enter notes.
-- **Administrators:** Fund what the private-school advantage rested on — [[teacher-ai-competency|teacher training]], an AI coordinator role, bandwidth, and devices — before buying licenses.
-- **Designers:** Build prompts that ask students to explain, predict, or check rather than accept; the metacognitive pattern is the one tied to durable gains.
-- **Policymakers:** Treat AI literacy as an equity measure: interpretation skill, not device distribution, drove the income gap.
+- **Instructors.** Keep the human revision loop around AI drafts; a ChatGPT pass alone raised polish without raising learning. In mathematics, add a checking step before answers enter notes.
+- **Administrators.** Fund what the private-school advantage rested on — [[teacher-ai-competency|teacher training]], an AI coordinator role, bandwidth, and devices — before buying licenses.
+- **Assessment designers.** Build prompts that ask students to explain, predict, or check rather than accept; the metacognitive pattern is the one tied to durable gains.
+- **Administrators.** Treat AI literacy as an equity measure: interpretation skill, not device distribution, drove the income gap.
 
 ## Limitations
 

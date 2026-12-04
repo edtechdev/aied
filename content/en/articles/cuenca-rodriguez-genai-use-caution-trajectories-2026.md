@@ -66,10 +66,10 @@ The paper sketches a classroom sequence: two plausible AI responses with short s
 
 ## What this means for practice
 
-- **Instructors:** put explicit evaluation instruction in front of students at 13-14, before use habits consolidate, and make the task category the unit of the rule: citation and synthesis work warrants different scrutiny than translation. Pair assisted work with a short unassisted explanation.
-- **Designers:** build assignments that require students to justify acceptance and rejection — two plausible AI answers with source passages, a revised unsupported claim, annotated evidence — rather than asking only whether AI was used.
-- **Administrators:** coordinate the response across stages rather than waiting for final-year work to produce caution indirectly, since the first clear correction signal appears only near degree completion.
-- **Researchers:** pair perception measures with behavioral trials that embed correct and incorrect outputs; [[student-ai-interaction|student-AI interaction]] research relying on self-reported reliability cannot separate informed caution from unfamiliarity.
+- **Instructors.** Put explicit evaluation instruction in front of students at 13-14, before use habits consolidate, and make the task category the unit of the rule: citation and synthesis work warrants different scrutiny than translation. Pair assisted work with a short unassisted explanation.
+- **Assessment designers.** Build assignments that require students to justify acceptance and rejection — two plausible AI answers with source passages, a revised unsupported claim, annotated evidence — rather than asking only whether AI was used.
+- **Administrators.** Coordinate the response across stages rather than waiting for final-year work to produce caution indirectly, since the first clear correction signal appears only near degree completion.
+- **Researchers.** Pair perception measures with behavioral trials that embed correct and incorrect outputs; [[student-ai-interaction|student-AI interaction]] research relying on self-reported reliability cannot separate informed caution from unfamiliarity.
 
 ## Limitations
 

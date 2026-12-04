@@ -48,10 +48,10 @@ Three annotators with college-level mathematics backgrounds labeled 45 sampled Z
 
 ## What this means for practice
 
-- Treat generated personalization as a draft to be checked, not a finished item, and budget one validation and revision pass before students see it.
-- Match the coordination pattern to the criterion: localized realism and readability fixes respond well to dedicated revisers, while authenticity needs holistic, planned revision.
-- Keep mathematical structure and [[pedagogy|pedagogical]] intent under review, since a more realistic scenario can silently change what the problem is practicing.
-- Ask teachers or students to confirm authenticity, because validators and annotators both struggle to judge relatability without topic familiarity.
+- **Instructors.** Treat generated personalization as a draft to be checked, not a finished item, and budget one validation and revision pass before students see it.
+- **Program designers.** Match the coordination pattern to the criterion: localized realism and readability fixes respond well to dedicated revisers, while authenticity needs holistic, planned revision.
+- **Curriculum designers.** Keep mathematical structure and [[pedagogy|pedagogical]] intent under review, since a more realistic scenario can silently change what the problem is practicing.
+- **Assessment designers.** Ask teachers or students to confirm authenticity, because validators and annotators both struggle to judge relatability without topic familiarity.
 
 ## Limitations
 

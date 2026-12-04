@@ -28,11 +28,11 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-- **AI literacy related directly to continued ChatGPT use** (beta = 0.16, p = 0.002), so knowledge of the tool left its own trace even once trust and self-efficacy entered the model.
-- **The serial path from literacy to trust to self-efficacy to continued use was significant** (indirect effect = 0.07, 95% CI [0.04, 0.10]), so the two mediators behaved as ordered links.
+- **AI literacy related directly to continued ChatGPT use**, so knowledge of the tool left its own trace even once trust and self-efficacy entered the model.
+- **The serial path from literacy to trust to self-efficacy to continued use was significant**, so the two mediators behaved as ordered links.
 - **Trust was the pivot of the chain.** The literacy to trust path was the model's largest association (beta = 0.50), and trust to self-efficacy reached 0.48.
 - **AI anxiety weakened the literacy to trust link** (interaction beta = -0.25), with simple slopes falling from 0.76 at one standard deviation below the mean of anxiety to 0.25 above it.
-- **The negative index of moderated mediation** (-0.03, 95% CI [-0.05, -0.02]) showed the indirect chain thinned as anxiety rose, not only its first link.
+- **The negative index of moderated mediation** showed the indirect chain thinned as anxiety rose, not only its first link.
 - **Every path held when continued-use intention and current use were modeled separately**, and because the design is cross-sectional the ordering remains a modeling assumption rather than an observed sequence.
 
 ## Study Design & Method
@@ -55,8 +55,8 @@ Two readings remain open and the design cannot separate them. Anxiety may interf
 
 ## What this means for practice
 
-- **Instructors.** Treat [[ai-literacy|AI literacy]] as a psychological competence, not a feature tour, because trust carried the largest share of the literacy to use association (beta = 0.50). Teach what [[generative-ai|generative AI]] does well, where it fails, and how to verify output, so that [[trust-calibration|calibrated trust]] is the outcome.
-- **Instructors.** Address AI anxiety alongside skills through supervised practice, worked examples, and explicit normalization of uncertainty, since the literacy to trust slope fell from 0.76 to 0.25 across the anxiety range.
+- **Instructors.** Treat [[ai-literacy|AI literacy]] as a psychological competence, not a feature tour, because trust carried the largest share of the literacy to use association. Teach what [[generative-ai|generative AI]] does well, where it fails, and how to verify output, so that [[trust-calibration|calibrated trust]] is the outcome.
+- **Instructors.** Address AI anxiety alongside skills through supervised practice, worked examples, and explicit normalization of uncertainty, since the literacy to trust association shrank as anxiety rose across the range.
 - **Designers.** Build transparency into student-facing tools so a system's reasoning and limits are legible, which the authors argue supports calibrated trust and eases the anxiety its absence produces, and frame tools around students' academic goals so small early successes can build [[self-efficacy|self-efficacy]].
 - **Researchers and administrators.** These implications concern students who already use the tool; the study offers no basis for recommendations about encouraging first-time uptake.
 

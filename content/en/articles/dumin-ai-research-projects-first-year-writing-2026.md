@@ -1,6 +1,6 @@
 ---
 title: "Analysis of AI Research Projects in 1st-Year English Composition"
-created: "2026-11-16T09:00:00-04:00"
+created: "2026-11-16T07:34:23-05:00"
 updated: "2026-11-16T09:00:00-04:00"
 type: article
 evidence_context: educational
@@ -50,11 +50,11 @@ Consent was collected before the project and sealed in an envelope the instructo
 
 ## What this means for practice
 
-- **Start from tool mechanics, and make the analysis the assignment.** The finding that surprises most is how many first-year students had never used the assigned model. A short guided first contact, with permission to be unimpressed, costs one class session and replaces a lot of assumption. Students then produced the learning by interrogating output — its evidence, its framing, its word choices. An assignment that asks for the output instead gets a product and an integrity problem.
-- **Schedule the editing stage explicitly.** The second cohort's central discovery was that using a model creates work: reconciling voice, cutting generic phrasing, checking claims. Naming that stage in the assignment, and grading it, teaches the thing students actually struggle with.
-- **Choose depth or breadth on purpose.** One model per group for five weeks produces fluency and a feel for a specific system's habits; rotating models produces comparison. The paper's second-semester requirement of five interactions bought depth at the cost of breadth, and either is defensible if it is the stated goal.
-- **Use the four reflection questions.** They are reusable as written and they produced the evidence the instructor could not get from the group deliverables: what helped, what frustrated, what changed in prompting, what still feels unfinished, what worries you.
-- **The approach travels outside composition.** The author's example is a history class comparing the words a model uses for an event, "riot" against "massacre"; the object of analysis can be any disciplinary text the model generates.
+- **Instructors.** Start from tool mechanics, and make the analysis the assignment. The finding that surprises most is how many first-year students had never used the assigned model. A short guided first contact, with permission to be unimpressed, costs one class session and replaces a lot of assumption. Students then produced the learning by interrogating output — its evidence, its framing, its word choices. An assignment that asks for the output instead gets a product and an integrity problem.
+- **Instructors.** Schedule the editing stage explicitly. The second cohort's central discovery was that using a model creates work: reconciling voice, cutting generic phrasing, checking claims. Naming that stage in the assignment, and grading it, teaches the thing students actually struggle with.
+- **Curriculum designers.** Choose depth or breadth on purpose. One model per group for five weeks produces fluency and a feel for a specific system's habits; rotating models produces comparison. The paper's second-semester requirement of five interactions bought depth at the cost of breadth, and either is defensible if it is the stated goal.
+- **Instructors.** Use the four reflection questions. They are reusable as written and they produced the evidence the instructor could not get from the group deliverables: what helped, what frustrated, what changed in prompting, what still feels unfinished, what worries you.
+- **Instructors.** The approach travels outside composition. The author's example is a history class comparing the words a model uses for an event, "riot" against "massacre"; the object of analysis can be any disciplinary text the model generates.
 
 ## Limitations
 

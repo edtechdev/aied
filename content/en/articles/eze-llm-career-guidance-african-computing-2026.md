@@ -1,6 +1,6 @@
 ---
 title: "Evaluating Large Language Models for career guidance: a comparative analysis of computing competency recommendations across ten African countries"
-created: "2026-11-15T08:45:00-05:00"
+created: "2026-11-15T08:14:28-05:00"
 updated: "2026-11-15T08:45:00-05:00"
 type: article
 pedagogy: [career-development-and-readiness]

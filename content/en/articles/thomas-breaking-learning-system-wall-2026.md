@@ -32,10 +32,10 @@ The key empirical claim is that video-derived transcripts capture learning *invi
 
 ## What this means for practice
 
-- **For measurement researchers:** the learning system wall is a *definition* problem (attempt/hint constructs differ per platform), not just a data-format problem; video-derived transcripts are a platform-agnostic measurement substrate that could eventually standardize event extraction across MATHia/i-Ready/IXL.
-- **For infrastructure projects (NTO, SeerNet, SafeInsights):** the pipeline's alignment procedure (anchor + periodic recalibration) is a reusable pattern for any multi-stream tutoring analytics problem, even before cross-system generalization is proven.
-- **For tutoring platforms:** native logs systematically under-report the [[pedagogy|pedagogy]] that tutors actually do (whiteboard scaffolding, calculator guidance, silent support) — video transcription recovers it, which matters for studying what makes tutoring effective.
-- **For anyone building on MLLM video understanding:** the paper is a cautionary template — sub-second resolution, autoregressive missequencing of concurrent events, context-window partitioning losses, and privacy constraints are all documented failure modes, with the strict-JSON + overlap + dedupe design as a partial mitigation.
+- **Researchers.** The learning system wall is a *definition* problem (attempt/hint constructs differ per platform), not just a data-format problem; video-derived transcripts are a platform-agnostic measurement substrate that could eventually standardize event extraction across MATHia/i-Ready/IXL.
+- **Program leaders.** Infrastructure projects such as NTO, SeerNet and SafeInsights can reuse the pipeline's alignment procedure — anchor plus periodic recalibration — as a pattern for any multi-stream tutoring analytics problem, even before cross-system generalization is proven.
+- **Program designers.** Tutoring platforms should treat native logs as an undercount: they systematically under-report the [[pedagogy|pedagogy]] that tutors actually do (whiteboard scaffolding, calculator guidance, silent support), while video transcription recovers it, which matters for studying what makes tutoring effective.
+- **Researchers.** Anyone building on multimodal video understanding should read the paper as a cautionary template — sub-second resolution, autoregressive missequencing of concurrent events, context-window partitioning losses, and privacy constraints are all documented failure modes, with the strict-JSON + overlap + dedupe design as a partial mitigation.
 
 ## Limitations
 

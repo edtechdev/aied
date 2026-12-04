@@ -47,10 +47,10 @@ Two failure modes recur. The strategic surface learner is the lowest-scoring of 
 
 ## What this means for practice
 
-- **Evaluate tutor agents on teaching, not answering.** Ask whether the system elicits learner reasoning, adapts after failure, and verifies transfer.
-- **Report judgment and enactment separately.** A high score on packaged teaching decisions says little about the same system in a tutorial or workflow.
-- **Treat consequential LMS action as bounded delegation.** Require that evidence precede action, that changes land in designated objects, and that messages stay within authorized audiences.
-- **Expect over-helpfulness and design against it.** Systems are weakest with shortcut-seeking learners, so objectives should reward calibrated support over immediate answers.
+- **Administrators.** Evaluate tutor agents on teaching, not answering: ask whether the system elicits learner reasoning, adapts after failure, and verifies transfer.
+- **Researchers.** Report judgment and enactment separately. A high score on packaged teaching decisions says little about the same system in a tutorial or workflow.
+- **Administrators.** Treat consequential LMS action as bounded delegation. Require that evidence precede action, that changes land in designated objects, and that messages stay within authorized audiences.
+- **Designers.** Expect over-helpfulness and design against it. Systems are weakest with shortcut-seeking learners, so objectives should reward calibrated support over immediate answers.
 
 ## Limitations
 

@@ -42,14 +42,14 @@ ai_assist:
 ### Perceived feedback quality
 
 - **No baseline difference, and no first-cycle difference.** Independent-samples t-tests found no significant difference on any of the five dimensions before the intervention (affect, description, identification, justification, constructiveness), and ANCOVA after cycle 1 also found no significant group differences.
-- **Divergence appeared in cycle 2.** Significant differences emerged for affect [F(1, 58) = 4.624, p = 0.036, η² = 0.075] and description [F(1, 58) = 4.381, p = 0.041, η² = 0.071], both medium effects.
-- **Four of five dimensions separated by cycle 3.** Affect [F(1, 58) = 16.005, p < 0.001, η² = 0.219], description [F(1, 58) = 4.904, p = 0.031, η² = 0.079], justification [F(1, 58) = 14.646, p < 0.001, η² = 0.204], and constructiveness [F(1, 58) = 39.447, p < 0.001, η² = 0.409] all significantly favored the experimental group, with large effects on affect, justification, and constructiveness. Identification was the only dimension that never reached significance [F(1, 58) = 0.687, p = ns].
+- **Divergence appeared in cycle 2.** Affect and description both separated, each by a medium margin, while identification, justification, and constructiveness still did not.
+- **Four of five dimensions separated by cycle 3.** Affect, description, justification, and constructiveness all significantly favored the experimental group. The margins were large for affect, justification, and constructiveness, and smaller for description. Identification was the only dimension that never reached significance.
 - **The improvement was staggered.** The authors read this as consistent with skill-acquisition theory: supportive tone and clear description developed first, while justification and constructiveness, which require more reasoning, needed more cycles.
 
 ### Emotional responses and feedback literacy
 
-- **Enjoyment rose, anxiety fell.** Controlling for pre-test scores, the experimental group scored higher on task enjoyment [F(1, 58) = 5.931, p = 0.018, η² = 0.094] and lower on [[anxiety-and-stress|task anxiety]] [F(1, 58) = 5.705, p = 0.020, η² = 0.091], both medium effects. Means moved from 16.76 to 20.43 (enjoyment) and 22.26 to 18.70 (anxiety) in the experimental group, against 18.56 to 19.43 and 22.93 to 21.60 in the control group.
-- **Every feedback literacy dimension improved.** Feedback-related knowledge and abilities [F(1, 58) = 9.780, p = 0.003, η² = 0.146], willingness to participate [F(1, 58) = 27.434, p < 0.001, η² = 0.325], [[collaborative-learning|cooperative learning]] ability [F(1, 58) = 4.673, p = 0.035, η² = 0.076], and appreciation of peer feedback [F(1, 58) = 7.936, p = 0.007, η² = 0.122] all significantly favored the experimental group, with willingness to participate showing the largest effect.
+- **Enjoyment rose, anxiety fell.** Controlling for pre-test scores, the experimental group scored significantly higher on task enjoyment and significantly lower on [[anxiety-and-stress|task anxiety]], both by medium margins. Enjoyment climbed by close to four points and anxiety dropped by more than three in the experimental group, while the control group barely moved on either.
+- **Every feedback literacy dimension improved.** Feedback-related knowledge and abilities, willingness to participate, [[collaborative-learning|cooperative learning]] ability, and appreciation of peer feedback all significantly favored the experimental group, with willingness to participate showing the largest effect.
 
 ## Study Design
 
@@ -75,11 +75,11 @@ ai_assist:
 
 ## What this means for practice
 
-- **Treat linguistic over-focus as the thing to correct.** Students defaulted to using AI as a [[conversational-ai|language editor]] rather than as a feedback partner, which the authors attribute partly to form-related anxiety common among [[multilingual-learning|L2 learners]] and partly to a pre-existing schema of AI as a linguistic aid. Targeted [[ai-literacy|AI literacy]] work, covering capabilities, ethics, and dispositions, is what shifts that perception, since demonstration alone did not.
-- **Build in repetition, not a single session.** Nothing measurable appeared after cycle 1; the gains accumulated over three cycles. Plan multi-session, semester-long peer review programs rather than one-off AI-supported tasks.
-- **Sequence the skills.** Supportive tone and clear description moved first, justification and constructiveness later. Scaffold the foundational dimensions early and introduce the higher-order ones as students gain experience.
-- **Position AI as a non-judgmental intermediary.** The authors argue AI lowers [[anxiety-and-stress|anxiety]] by acting as a neutral third party and reduces [[cognitive-offloading|load]] on a task that is cognitively and emotionally demanding in a [[language-learning|second language]], with competence gains feeding [[motivation|intrinsic motivation]] and [[motivation|engagement]].
-- **Protect evaluative ownership.** Simple prompting worked here, and the authors suggest some students may have deliberately kept content evaluation for themselves. Frame training around AI as a [[scaffolding|scaffold]] rather than a substitute, and keep the boundary between AI-assisted refinement and independent judgment an explicit topic rather than an assumption.
+- **Instructors.** Treat linguistic over-focus as the thing to correct. Students defaulted to using AI as a [[conversational-ai|language editor]] rather than as a feedback partner, which the authors attribute partly to form-related anxiety common among [[multilingual-learning|L2 learners]] and partly to a pre-existing schema of AI as a linguistic aid. Targeted [[ai-literacy|AI literacy]] work, covering capabilities, ethics, and dispositions, is what shifts that perception, since demonstration alone did not.
+- **Instructors.** Build in repetition, not a single session. Nothing measurable appeared after cycle 1; the gains accumulated over three cycles. Plan multi-session, semester-long peer review programs rather than one-off AI-supported tasks.
+- **Instructors.** Sequence the skills. Supportive tone and clear description moved first, justification and constructiveness later. Scaffold the foundational dimensions early and introduce the higher-order ones as students gain experience.
+- **Instructors.** Position AI as a non-judgmental intermediary. The authors argue AI lowers [[anxiety-and-stress|anxiety]] by acting as a neutral third party and reduces [[cognitive-offloading|load]] on a task that is cognitively and emotionally demanding in a [[language-learning|second language]], with competence gains feeding [[motivation|intrinsic motivation]] and [[motivation|engagement]].
+- **Instructors.** Protect evaluative ownership. Simple prompting worked here, and the authors suggest some students may have deliberately kept content evaluation for themselves. Frame training around AI as a [[scaffolding|scaffold]] rather than a substitute, and keep the boundary between AI-assisted refinement and independent judgment an explicit topic rather than an assumption.
 
 ## Limitations
 

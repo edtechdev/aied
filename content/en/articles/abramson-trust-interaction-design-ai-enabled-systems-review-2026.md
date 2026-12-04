@@ -53,11 +53,11 @@ The review recommends designing for [[trust-calibration|calibrated trust]] rathe
 
 ## What this means for practice
 
-- **Design for calibrated trust, not maximum trust.** The review's central recommendation is to aim at appropriate reliance, so a design decision should be judged by whether it helps users separate reliable outputs from unreliable ones rather than by whether it raises raw [[trust|trust]].
-- **Do not assume that explanations build trust.** [[explainable-ai]] was the most studied factor (20 studies), yet effects were mixed: heatmaps aided comprehension in complex visual tasks, while stacking several explanation types at once raised cognitive load, slowed users down, and in some cases left trust unchanged.
-- **Treat expressed confidence as a calibration lever.** Misalignment between a system's stated confidence and its actual accuracy tended to produce over-reliance or degraded trust, while well-calibrated expressions of uncertainty supported more appropriate reliance decisions.
-- **Plan for error recovery, not error avoidance alone.** The two error studies disagreed about whether early or late errors were more damaging, but both agreed that trust can recover when performance improves afterward, and that stakes matter: trust collapses abruptly in high-stakes settings while low-stakes users are more forgiving.
-- **Match modality to context instead of assuming more human-like is better.** Interface studies favored text-based [[conversational-ai|conversational interfaces]] over speech and embodied formats, but both papers shared authors and one institution, and anthropomorphism produced no clear causal effect on trust in controlled settings.
+- **Program designers.** Design for calibrated trust, not maximum trust. The review's central recommendation is to aim at appropriate reliance, so a design decision should be judged by whether it helps users separate reliable outputs from unreliable ones rather than by whether it raises raw [[trust|trust]].
+- **Program designers.** Do not assume that explanations build trust. [[explainable-ai]] was the most studied factor (20 studies), yet effects were mixed: heatmaps aided comprehension in complex visual tasks, while stacking several explanation types at once raised cognitive load, slowed users down, and in some cases left trust unchanged.
+- **Program designers.** Treat expressed confidence as a calibration lever. Misalignment between a system's stated confidence and its actual accuracy tended to produce over-reliance or degraded trust, while well-calibrated expressions of uncertainty supported more appropriate reliance decisions.
+- **Program designers.** Plan for error recovery, not error avoidance alone. The two error studies disagreed about whether early or late errors were more damaging, but both agreed that trust can recover when performance improves afterward, and that stakes matter: trust collapses abruptly in high-stakes settings while low-stakes users are more forgiving.
+- **Program designers.** Match modality to context instead of assuming more human-like is better. Interface studies favored text-based [[conversational-ai|conversational interfaces]] over speech and embodied formats, but both papers shared authors and one institution, and anthropomorphism produced no clear causal effect on trust in controlled settings.
 
 ## Limitations
 

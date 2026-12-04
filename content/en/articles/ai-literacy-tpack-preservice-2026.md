@@ -57,10 +57,10 @@ Harman's single-factor test accounted for 43.199% of variance, under the 50% ben
 
 ## What this means for practice
 
-- **Reduce friction before adding content.** Ease-of-use paths were the largest in the model and ease of use was sufficient on its own in the configurational analysis, so reliability and [[usability-research|usability]] of the AI tooling belong in the [[curriculum-design|curriculum plan]] rather than in IT support.
-- **Teach TPACK integration explicitly, not AI literacy alone.** TPACK carried the two largest indirect paths; a course that teaches AI concepts without the pedagogical integration work targets the smaller route.
-- **Do not expect one design to fit every pre-service teacher.** With 26 of 28 configurations clearing the consistency threshold and no necessary condition, the authors' own conclusion is that different combinations work for different students.
-- **Measure more than perception when you evaluate such a course.** Everything here is [[self-report-measures|self-reported]] at one time point; the authors call for observational data, [[learning-analytics|learning analytics]] and lesson-plan evaluation.
+- **Program designers.** Reduce friction before adding content: ease-of-use paths were the largest in the model and ease of use was sufficient on its own in the configurational analysis, so reliability and [[usability-research|usability]] of the AI tooling belong in the [[curriculum-design|curriculum plan]] rather than in IT support.
+- **Instructors.** Teach TPACK integration explicitly, not AI literacy alone: TPACK carried the two largest indirect paths, so a course that teaches AI concepts without the pedagogical integration work targets the smaller route.
+- **Program designers.** Do not expect one design to fit every pre-service teacher: with 26 of 28 configurations clearing the consistency threshold and no necessary condition, the authors' own conclusion is that different combinations work for different students.
+- **Researchers.** Measure more than perception when you evaluate such a course. Everything here is [[self-report-measures|self-reported]] at one time point; the authors call for observational data, [[learning-analytics|learning analytics]] and lesson-plan evaluation.
 
 ## Limitations
 

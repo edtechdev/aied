@@ -59,11 +59,11 @@ Theory is where the explanatory gap becomes a pattern. Twelve studies used a nam
 
 ## What this means for practice
 
-- **Instructors: design the reflection before the tool.** If AI is used to plan and produce service materials, keep at least one reflective artifact that AI did not draft, and assess the interpretation rather than the artifact. The phase counts (preparation 18, action 15, reflection 3) describe the field's default; a course can choose differently.
-- **Instructional designers: specify a beneficiary outcome and collect it.** With beneficiary outcomes in two of 26 studies, the community side of a partnership is usually unevidenced. Name one partner-level result — access, usability, a delivered resource — and measure it with the partner, not for them.
-- **Administrators: fund readiness and access, not licenses.** Eleven of 26 studies reported concerns; unreliable output was the most common, and access barriers fell hardest on under-resourced partners. Budget for verification time, training and devices, and treat [[equity-in-ai-education|equity]] as a deployment condition.
-- **Instructors: keep the human in the assessment loop.** Where AI gave feedback (three studies), the strongest example kept teachers responsible for final grades and able to adjust AI judgments. Formative use is what the corpus supports; automated judgment is not.
-- **Researchers: comparison before enthusiasm.** The field needs designs that separate AI's contribution from service-learning's established effects, measures shared across studies, and theory that is tested rather than applied.
+- **Instructors.** Design the reflection before the tool. If AI is used to plan and produce service materials, keep at least one reflective artifact that AI did not draft, and assess the interpretation rather than the artifact. The phase counts describe the field's default; a course can choose differently.
+- **Curriculum designers.** Specify a beneficiary outcome and collect it. With beneficiary outcomes in two of 26 studies, the community side of a partnership is usually unevidenced. Name one partner-level result — access, usability, a delivered resource — and measure it with the partner, not for them.
+- **Administrators.** Fund readiness and access, not licenses. Eleven of 26 studies reported concerns; unreliable output was the most common, and access barriers fell hardest on under-resourced partners. Budget for verification time, training and devices, and treat [[equity-in-ai-education|equity]] as a deployment condition.
+- **Instructors.** Keep the human in the assessment loop. Where AI gave feedback (three studies), the strongest example kept teachers responsible for final grades and able to adjust AI judgments. Formative use is what the corpus supports; automated judgment is not.
+- **Researchers.** Comparison before enthusiasm. The field needs designs that separate AI's contribution from service-learning's established effects, measures shared across studies, and theory that is tested rather than applied.
 
 ## Limitations
 

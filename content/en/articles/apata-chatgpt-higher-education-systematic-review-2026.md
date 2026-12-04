@@ -24,7 +24,7 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-- The review synthesized 82 empirical studies from January 1, 2022 to October 20, 2025, sourced from five databases plus targeted searches; inter-rater agreement was 92% (κ = 0.82).
+- The review synthesized 82 empirical studies from January 1, 2022 to October 20, 2025, sourced from five databases plus targeted searches; two independent coders agreed on 58 of the 63 articles they both screened, a 92% agreement rate well beyond chance.
 - Perceptions of ChatGPT's accuracy and reliability were divided: 13 studies reported positive views, 7 negative views, and 8 mixed views among students and faculty.
 - Privacy was the most consistent ethical concern: 83% of faculty members reported concern about privacy and ethical use, and 80.5% of undergraduates would not discuss personal matters with ChatGPT.
 - Reliability doubts were widespread: 73.4% of students agreed that ChatGPT raises uncertainty about the reliability of information provided, citing sporadic errors and limited contextual awareness.
@@ -49,10 +49,10 @@ Asked how ChatGPT might reshape conventional teaching, faculty and students desc
 
 ## What this means for practice
 
-- Publish clear course and university rules on when and how ChatGPT may be used, stating the rationale when use is restricted.
-- Require disclosure of the AI tool and the model or version used so assessment decisions remain defensible.
-- Teach [[ai-literacy|AI literacy]] directly: bias identification, privacy awareness, citation of AI-generated content, fact-checking, and the limits of generated output.
-- Verify AI outputs against learning objectives and keep AI supplementary, so it enhances rather than replaces critical thinking.
+- **Administrators.** Publish clear course and university rules on when and how ChatGPT may be used, stating the rationale when use is restricted.
+- **Assessment designers.** Require disclosure of the AI tool and the model or version used so assessment decisions remain defensible.
+- **Instructors.** Teach [[ai-literacy|AI literacy]] directly: bias identification, privacy awareness, citation of AI-generated content, fact-checking, and the limits of generated output.
+- **Instructors.** Verify AI outputs against learning objectives and keep AI supplementary, so it enhances rather than replaces critical thinking.
 
 ## Limitations
 

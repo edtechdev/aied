@@ -63,11 +63,11 @@ The scope is narrow by design. Meiosis is a visually rich topic in a visually ri
 
 ## What this means for practice
 
-- **Instructors:** Do not treat high satisfaction as evidence of learning. The text-only chatbot matched the multimodal one on ease and engagement and still produced the lowest post-test mean, 6.55 against 7.24.
-- **Designers:** In visually rich subjects, retrieve and render the source's own figures inside the answer rather than describing them in prose. The authors attribute the score gain to that visual channel rather than to any behavioral difference.
-- **Administrators:** When a vendor or a department touts a tutoring chatbot, ask what the answer actually shows. A fluent, chatty interface is cheap to build; grounded figure retrieval and block-level citations are the parts that carried the learning gain here.
-- **Instructors:** Expect students to under-use the textbook when the chatbot answers fluently. Multimodal users opened citation links less often than text-only users, a non-significant trend the authors read as reliance on the generated visuals instead of the source.
-- **Researchers:** Measure outcomes and experience separately, and log behavior alongside both. The dissociation between the two is the finding here; a satisfaction survey alone would have ranked the three systems in the wrong order.
+- **Instructors.** Do not treat high satisfaction as evidence of learning. The text-only chatbot matched the multimodal one on ease and engagement and still produced the lowest post-test mean, 6.55 against 7.24.
+- **Designers.** In visually rich subjects, retrieve and render the source's own figures inside the answer rather than describing them in prose. The authors attribute the score gain to that visual channel rather than to any behavioral difference.
+- **Administrators.** When a vendor or a department touts a tutoring chatbot, ask what the answer actually shows. A fluent, chatty interface is cheap to build; grounded figure retrieval and block-level citations are the parts that carried the learning gain here.
+- **Instructors.** Expect students to under-use the textbook when the chatbot answers fluently. Multimodal users opened citation links less often than text-only users, a non-significant trend the authors read as reliance on the generated visuals instead of the source.
+- **Researchers.** Measure outcomes and experience separately, and log behavior alongside both. The dissociation between the two is the finding here; a satisfaction survey alone would have ranked the three systems in the wrong order.
 
 ## Limitations
 

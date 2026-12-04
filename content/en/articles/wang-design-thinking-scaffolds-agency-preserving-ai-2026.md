@@ -1,6 +1,6 @@
 ---
 title: "Design-thinking scaffolds for learner-agency-preserving AI use: effects on creative self-efficacy, cognitive flexibility, and engagement"
-created: "2026-11-15T08:45:00-05:00"
+created: "2026-11-15T08:14:28-05:00"
 updated: "2026-11-15T08:45:00-05:00"
 type: article
 foundations: [agency, cognitive-offloading, design-thinking]

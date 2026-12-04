@@ -1,6 +1,6 @@
 ---
 title: "Quality of Authentic Assessment in Digital Marketing Education in the GenAI Era"
-created: "2026-11-27T16:40:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T16:40:00-05:00"
 type: article
 published: "2026-10-29"

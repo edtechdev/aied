@@ -27,17 +27,17 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Satmaz and Adiyaman (2026) asked whether [[anxiety-and-stress|AI anxiety]] statistically accounts for part of the association between preservice teachers' [[ai-literacy|AI literacy]] and their attitudes toward AI, on the premise that favorable and unfavorable evaluations are separate dimensions. In one wave of questionnaires from 335 preservice teachers at a single faculty of education in Turkey in May 2026, AI literacy correlated 0.290 with positive attitudes and -0.150 with negative attitudes, while AI anxiety correlated 0.667 with negative attitudes and -0.012, not significant, with positive attitudes. Two PROCESS Model 4 models found a significant indirect path through anxiety for negative attitudes (B = -0.1237, 95% CI [-0.2065, -0.0398]) and none for positive attitudes (B = -0.0056, 95% CI [-0.0306, 0.0151]). Every variable was measured at once, so these paths decompose concurrent correlations; the authors' own reversed models show the data cannot say whether anxiety precedes negative attitudes or follows them.
+> **Synthesis:** Satmaz and Adiyaman (2026) asked whether [[anxiety-and-stress|AI anxiety]] statistically accounts for part of the association between preservice teachers' [[ai-literacy|AI literacy]] and their attitudes toward AI, on the premise that favorable and unfavorable evaluations are separate dimensions. In one wave of questionnaires from 335 preservice teachers at a single faculty of education in Turkey in May 2026, AI literacy was weakly associated with both attitudes: positive with favorable appraisal, negative with unfavorable appraisal. AI anxiety tracked negative attitudes strongly and was unrelated to positive ones. Two mediation models found that anxiety carried a significant share of the link from literacy to negative attitudes and none of the link to positive attitudes, where literacy kept a direct association. Every variable was measured at once, so these paths decompose concurrent correlations; the authors' own reversed models show the data cannot say whether anxiety precedes negative attitudes or follows them.
 
 ## Key Findings
 
-1. AI literacy correlated -0.178 with AI anxiety, 0.290 with positive attitudes, and -0.150 with negative attitudes; AI anxiety correlated 0.667 with negative attitudes and -0.012, non-significant, with positive attitudes (all others p < 0.01).
-2. AI literacy was negatively associated with AI anxiety, B = -0.1775, SE = 0.0569, β = -0.169, p = 0.0020.
-3. AI anxiety was strongly associated with negative attitudes, B = 0.6968, β = 0.659, p < 0.001, while the direct path from literacy to negative attitudes was not, B = -0.0328, p = 0.4790.
-4. The total association between literacy and negative attitudes was B = -0.1565, p = 0.0100, and the indirect association through anxiety was B = -0.1237, 95% CI [-0.2065, -0.0398].
-5. For positive attitudes, literacy retained a direct association, B = 0.2674, β = 0.303, p < 0.001, anxiety was unrelated, B = 0.0315, p = 0.4849, and the indirect association was B = -0.0056, 95% CI [-0.0306, 0.0151].
-6. A direct bootstrap contrast confirmed the two indirect associations differed, B = -0.1181, BootSE = 0.0415, 95% CI [-0.2007, -0.0394].
-7. Rescoring literacy on the nine non-reverse-worded items kept the indirect association significant (B = -0.0929, 95% CI [-0.1736, -0.0083]) but rendered the total association with negative attitudes non-significant (B = -0.0861, p = 0.122).
+1. AI literacy was negatively associated with AI anxiety and, more weakly, with negative attitudes, and positively with positive attitudes. AI anxiety tracked negative attitudes strongly and was unrelated to positive ones; the remaining associations were statistically significant.
+2. The path from AI literacy to AI anxiety was negative but modest.
+3. AI anxiety was strongly associated with negative attitudes, while the direct path from literacy to negative attitudes was not significant.
+4. The total association between literacy and negative attitudes was small but significant, and most of it ran through anxiety.
+5. For positive attitudes, literacy retained a direct association, anxiety was unrelated to them, and the indirect path through anxiety was indistinguishable from zero.
+6. A direct contrast confirmed that the two indirect associations differed from each other.
+7. Rescoring literacy on the nine non-reverse-worded items kept the indirect association significant but rendered the total association with negative attitudes non-significant.
 
 ## Two dimensions, one questionnaire
 

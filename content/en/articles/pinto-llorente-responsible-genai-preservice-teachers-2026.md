@@ -1,6 +1,6 @@
 ---
 title: "Competency‑based and emotional predictors of pre‑service teachers’ orientation towards the responsible use of Generative AI"
-created: "2026-11-29T08:28:00-05:00"
+created: "2026-11-29T08:24:53-05:00"
 updated: "2026-11-29T08:28:00-05:00"
 type: article
 authors: ["Pinto-Llorente, A. M.", "Martín-Sánchez, Ó. J.", "Del Moral-Marcos, M. T."]

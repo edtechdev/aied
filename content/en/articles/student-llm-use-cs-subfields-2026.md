@@ -30,10 +30,10 @@ source_depth: full text
 ## Key Findings
 
 1. Across seven assignments and 211 students, LLM adoption varied substantially by task — highest in algorithms (89.6%) and web development (80.6%), and lowest in software engineering (15.2%).
-2. A Kruskal–Wallis test found prompt-count distributions differed significantly across assignments (H = 71.18, df = 6, p < 0.001), with moderate prompting (3–5 prompts) the most common pattern for 29–46% of users.
-3. Students predominantly conceptualized the LLM as an assistant (61.6% in algorithms, 63.0% in web development), while expert use stayed low (0.0%–9.0%) and role distribution differed significantly across assignments (χ2 = 358.73, df = 18, p < 0.001).
-4. Verification was nearly universal: 93%–100% of LLM users reported at least one method, and manual reasoning was the most consistent (70.7%–82.4%) with no significant difference across assignments (χ2 = 5.73, p = 0.455).
-5. Testing varied by task (χ2 = 133.03, df = 6, p < 0.001), highest in algorithms (87.8%) and lowest in HCI (27.5%); web search was highest in HCI (56.0%) and lowest in databases (32.5%).
+2. A Kruskal–Wallis test found prompt-count distributions differed significantly across assignments, with moderate prompting (3–5 prompts) the most common pattern for 29–46% of users.
+3. Students predominantly conceptualized the LLM as an assistant (61.6% in algorithms, 63.0% in web development), while expert use stayed low (0.0%–9.0%) and role distribution differed significantly across assignments.
+4. Verification was nearly universal: 93%–100% of LLM users reported at least one method, and manual reasoning was the most consistent (70.7%–82.4%) with no significant difference across assignments.
+5. Testing varied by task, highest in algorithms (87.8%) and lowest in HCI (27.5%); web search was highest in HCI (56.0%) and lowest in databases (32.5%).
 6. Most students combined strategies — 49.7% used exactly two methods and 15.6% used three — with manual reasoning plus tests the most common combination (27.5%).
 
 ## Adoption Tracks Task Demands
@@ -53,7 +53,7 @@ Verification was the norm, not the exception: 93%–100% of LLM users reported a
 - **Instructors.** Expect LLM use to track assignment difficulty and testability, not subfield: adoption ran from 89.6% in algorithms to 15.2% in software engineering under one [[learning-design|instructional design]], so plan for very uneven uptake across a course.
 - **Instructors.** Engineer verification into the task itself. Testing was the check students actually used where it was available, so keep outputs executable and testable when you want testing; where work is open-ended, require external sources, as HCI students reached for web search at 56.0%.
 - **Instructors.** Treat low adoption as ambiguous. The Git exercise was procedural and explicitly scaffolded, so low use may reflect genuine low need rather than avoidance — ask students why instead of assuming disengagement.
-- **[[curriculum-design|Curriculum]] and course designers.** Build in post-assignment reflection. Every finding here rests on short reflection surveys completed after each task, which is what made a within-subject, cross-subfield comparison possible.
+- **Curriculum designers.** Build in post-assignment reflection. Every finding here rests on short reflection surveys completed after each task, which is what made a within-subject, cross-subfield comparison possible, so [[curriculum-design|curriculum design]] for AI-supported courses should schedule that reflection rather than leave it optional.
 - **Researchers.** Extend the single-course design across more assignments and institutions, and validate self-reported prompt counts against server-side usage logs.
 
 ## Limitations

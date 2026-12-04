@@ -25,15 +25,15 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Barcaui tested whether unrestricted ChatGPT use as a study aid harms long-term retention by randomly assigning 120 undergraduate business administration students at a Brazilian university to an AI-assisted or a traditional learning group. Both groups studied the same curated set of AI and [[machine-learning|machine learning]] topics and prepared a short presentation, but only the AI group could use [[generative-ai|generative AI]] through the ChatGPT web interface. Retention was then measured with a surprise 20-question test 45 days after the learning intervention, under a randomized design intended to isolate the causal effect of AI assistance. Students who used ChatGPT scored 57.5% correct against 68.5% correct for traditional learners, t(83) = −3.19, p = .002, Cohen's d = 0.68 — a result Barcaui reads through [[cognitive-offloading|cognitive offloading]] and [[desirable-difficulties|desirable difficulties]].
+> **Synthesis:** Barcaui tested whether unrestricted ChatGPT use as a study aid harms long-term retention by randomly assigning 120 undergraduate business administration students at a Brazilian university to an AI-assisted or a traditional learning group. Both groups studied the same curated set of AI and [[machine-learning|machine learning]] topics and prepared a short presentation, but only the AI group could use [[generative-ai|generative AI]] through the ChatGPT web interface. Retention was then measured with a surprise 20-question test 45 days after the learning intervention, under a randomized design intended to isolate the causal effect of AI assistance. Students who used ChatGPT scored 57.5% correct against 68.5% correct for traditional learners — a gap of about eleven percentage points, statistically reliable and moderate in size — a result Barcaui reads through [[cognitive-offloading|cognitive offloading]] and [[desirable-difficulties|desirable difficulties]].
 
 ## Key Findings
 
-1. **The AI-assisted group retained less after 45 days.** Traditional learners averaged 6.85 of 10 (SD = 1.7) against 5.75 (SD = 1.5) for AI-assisted learners, a gap of about 11 percentage points (t(83) = −3.19, p = .002, Cohen's d = 0.68, 95% CI [0.24, 1.12]).
+1. **The AI-assisted group retained less after 45 days.** Traditional learners averaged 6.85 of 10 against 5.75 for AI-assisted learners, a gap of about eleven percentage points that was statistically reliable and moderate in size.
 2. **Score distributions differed in shape.** Roughly 73.8% of traditional learners scored 6 or above against about 51.2% of AI-assisted learners, whose scores were more widely spread.
-3. **The AI group studied less, and the effect survived that difference.** Time-on-task was 3.2 hours against 5.8 hours (t(83) = −4.92, p < .001), an approximately 45% reduction; with study time as a covariate the disadvantage remained (F(1, 82) = 7.89, p = .006), with adjusted means of 6.50 and 5.85, a difference of 0.65 points (95% CI [0.19, 1.11]).
-4. **Prior AI familiarity did not moderate the outcome.** The correlation between AI familiarity and retention was weak and non-significant (r = 0.18, p = .10), so even frequent users showed no protection against the offloading effect.
-5. **The deficit held across topic areas, largest for technical material.** Subgroup effect sizes were d = 0.92 for technical topics, d = 0.60 for other topics and d = 0.45 for [[ethics|ethics]] and society, with low heterogeneity (I² = 28%, p = .21).
+3. **The AI group studied less, and the effect survived that difference.** Time-on-task was 3.2 hours against 5.8 hours, an approximately 45% reduction; holding study time constant, the disadvantage remained, with adjusted scores of 6.50 against 5.85.
+4. **Prior AI familiarity did not moderate the outcome.** The link between AI familiarity and retention was weak and not statistically reliable, so even frequent users showed no protection against the offloading effect.
+5. **The deficit held across topic areas, largest for technical material.** The gap was widest for technical topics, narrower for other topics, and narrowest for [[ethics|ethics]] and society, with consistent effects across subgroups.
 
 ## How the trial was run and what its design controls for
 
@@ -53,7 +53,7 @@ This [[cognitive-psychology|cognitive psychology]] framing is an interpretation 
 
 - **Instructors.** Do not hand students unrestricted AI access during the initial encoding of new or conceptually demanding material; the technical-topic subgroup showed the largest deficit (d = 0.92), precisely where productive struggle matters most.
 - **Instructors.** Sequence the assistance: delay AI until after an AI-free attempt and a quick self-quiz, then use it to compare answers and surface gaps ("AI-after-attempt"), or run it as a retrieval coach that responds only after students commit to an answer.
-- **Instructional designers.** Treat time-on-task as a signal to watch. The AI group studied roughly 45% less, and the group by study-time interaction was not significant (F(1, 81) = 1.02, p = .31), so the disadvantage is not simply a quantity-of-time artifact.
+- **Curriculum designers.** Treat time-on-task as a signal to watch. The AI group studied roughly 45% less, and the group by study-time interaction was not significant (F(1, 81) = 1.02, p = .31), so the disadvantage is not simply a quantity-of-time artifact.
 - **Researchers.** Prior AI familiarity did not moderate retention (r = 0.18, p = .10), which the paper frames as a possible [[metacognition|metacognitive]] blind spot; telemetry, self-quizzing logs and metacognitive judgments are the suggested next step for testing the mechanism.
 
 ## Limitations

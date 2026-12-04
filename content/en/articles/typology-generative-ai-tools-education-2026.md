@@ -73,11 +73,11 @@ Nothing in the list speaks to learning outcomes, cost of ownership, privacy term
 
 ## What this means for practice
 
-- **Use it to build a short list, not to settle a choice.** Pick the category that matches the teaching task, take the top two or three tools, then test them against your own material before adopting anything.
-- **Check access terms before class use.** "Free" in this typology means a publicly available free tier, not a free product: limits, storage and advanced features are subscription-gated, and the free tiers carry age restrictions that decide whether a tool can be given to students.
-- **Prefer source-grounded tools where accuracy matters.** For study, revision and research tasks, the document-grounded tools answer over material you supplied, which makes their output checkable in a way that open-ended chat is not.
-- **Re-verify names, prices and features before reuse.** A 2025 snapshot with links ages quickly, and both renames and tier changes have already occurred since the survey.
-- **Treat the classification as a use case, not a product boundary.** If a tool you already have appears in a category you had not considered, the typology is evidence that other educators are using it that way, not that the tool is designed for it.
+- **Instructors.** Use the list to build a short list, not to settle a choice. Pick the category that matches the teaching task, take the top two or three tools, then test them against your own material before adopting anything.
+- **Administrators.** Check access terms before class use. "Free" in this typology means a publicly available free tier, not a free product: limits, storage and advanced features are subscription-gated, and the free tiers carry age restrictions that decide whether a tool can be given to students.
+- **Instructors.** Prefer source-grounded tools where accuracy matters. For study, revision and research tasks, the document-grounded tools answer over material you supplied, which makes their output checkable in a way that open-ended chat is not.
+- **Administrators.** Re-verify names, prices and features before reuse. A 2025 snapshot with links ages quickly, and both renames and tier changes have already occurred since the survey.
+- **Curriculum designers.** Treat the classification as a use case, not a product boundary. If a tool you already have appears in a category you had not considered, the typology is evidence that other educators are using it that way, not that the tool is designed for it.
 
 ## Limitations
 

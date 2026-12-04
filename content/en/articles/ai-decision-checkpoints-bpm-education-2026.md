@@ -56,7 +56,7 @@ Two adjustments follow directly from the learning-management-system evidence. Fi
 - **Instructors.** Turn each lifecycle phase into a graded decision point where students must justify, configure, or reject an AI component with phase-appropriate evidence, rather than testing whether they can build one.
 - **Instructors.** Chain modules so each output feeds the next; the case shows groups revise overconfident AI claims only after a baseline simulation exposes the real bottleneck, so the sequencing carries the lesson.
 - **Curriculum designers.** Embed AI reasoning inside existing process-management courses instead of appending a standalone AI module, keeping the lifecycle backbone while letting the supporting tools change.
-- **[[educational-technology-developers|Educational technology developers]].** Provide platforms that make AI failure visible — schema-constrained outputs, confidence thresholds, fallback paths, and human approval steps — because students need those affordances to convert governance into practice.
+- **Program designers.** Provide platforms that make AI failure visible — schema-constrained outputs, confidence thresholds, fallback paths, and human approval steps, as [[educational-technology-developers|educational technology developers]] must, because students need those affordances to convert governance into practice.
 
 ## Limitations
 

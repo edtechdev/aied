@@ -1,6 +1,6 @@
 ---
 title: "When social interaction becomes an algorithm: AI-mediated education, intercultural competence, and the risks to democratic schooling"
-created: "2026-11-18T10:10:00-05:00"
+created: "2026-11-18T09:22:29-05:00"
 updated: "2026-11-18T10:10:00-05:00"
 type: article
 pedagogy: [social-emotional-learning, collaborative-learning]

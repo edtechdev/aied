@@ -23,17 +23,17 @@ technology: [multimodal, visualization]
 methods: [usability-research]
 ---
 
-> **Synthesis:** Lian and colleagues (2026) present GuideSlide, a system that turns a PDF slide deck into an AI-narrated presentation carrying **[[visualization|dynamic visual guidance]]**: the viewport zooms to the region being discussed, then time-aligned highlights mark the element inside it. The target is the split-attention effect in [[video-education|narrated slide viewing]] — narration unfolds linearly while content is distributed spatially, splitting [[multimodal|audio and visual channels]], so viewers burn [[cognitive-psychology|working memory]] searching for what the voice refers to. The contribution is hierarchical: prior systems cue elements but presuppose viewers can already find the right region, whereas zoom restructures the visual field first. In a within-subjects [[usability-research|user study]], 24 participants watching 5-minute-28-second decks on their own phones showed NASA-TLX workload falling from 5.74 to 4.53 (d = 0.84), immediate comprehension rising from 5.54 to 6.54 out of 9 (d = 0.46), and 21–22 of 24 preferring guidance on every forced-choice item. The 24-hour delayed advantage missed significance (p = .054).
+> **Synthesis:** Lian and colleagues (2026) present GuideSlide, a system that turns a PDF slide deck into an AI-narrated presentation carrying **[[visualization|dynamic visual guidance]]**: the viewport zooms to the region being discussed, then time-aligned highlights mark the element inside it. The target is the split-attention effect in [[video-education|narrated slide viewing]] — narration unfolds linearly while content is distributed spatially, splitting [[multimodal|audio and visual channels]], so viewers burn [[cognitive-psychology|working memory]] searching for what the voice refers to. The contribution is hierarchical: prior systems cue elements but presuppose viewers can already find the right region, whereas zoom restructures the visual field first. In a within-subjects [[usability-research|user study]], 24 participants watching 5-minute-28-second decks on their own phones showed NASA-TLX workload falling from 5.74 to 4.53, a large drop, immediate comprehension rising from 5.54 to 6.54 out of 9, a modest one, and 21–22 of 24 preferring guidance on every forced-choice item. The 24-hour delayed advantage fell short of significance.
 
 ## Key Findings
 
-1. **Workload dropped 1.20 points.** NASA-TLX overall fell from 5.74 to 4.53, Δ = −1.20, p < .001, d = 0.84, with mental demand strongest (d = 0.86).
-2. **Knowing where to look drove the largest effect.** Perceived attentional guidance rose from 3.32 to 5.05, Δ = 1.73, d = 1.06; the item "I knew where to look at each moment" gave d = 1.01.
-3. **Immediate comprehension improved modestly but reliably.** Scores rose from 5.54 to 6.54 out of 9 — about 18% — with Δ = 1.00, 95% CI [0.08, 1.92], p = .035, d = 0.46.
-4. **The 24-hour advantage missed its threshold.** Delayed scores were 5.12 versus 4.46, Δ = 0.67, W = 49, p = .054, r = .39; retention (d = 0.38) beat [[transfer-of-learning|transfer]] (d = 0.20).
-5. **Preference was near-unanimous.** 21–22 of 24 chose guidance on all four forced-choice comparisons (all p < .001); UEQ-S rose from 3.41 to 4.38 (d = 0.68).
-6. **Zoom generation was accurate; highlight position was not.** Zoom trigger timing scored 3.00 of 3 and zoom position 2.71, but highlight position scored 2.36 (88.0% of ratings ≥ 2).
-7. **Highlight localization held across 80 slides.** Across 20 decks from 13 universities, 428 highlight items averaged 2.65, 91.2% scored 2 or above, none scored 0, weighted kappa .75.
+1. **Workload dropped sharply.** NASA-TLX overall fell from 5.74 to 4.53, a reliable drop of 1.20 points, with mental demand the strongest single component.
+2. **Knowing where to look drove the largest effect.** Perceived attentional guidance rose from 3.32 to 5.05 — by far the biggest gain of any measure — and the item "I knew where to look at each moment" moved with it.
+3. **Immediate comprehension improved modestly but reliably.** Scores rose from 5.54 to 6.54 out of 9 — about 18% — and the gain held up statistically.
+4. **The 24-hour advantage missed its threshold.** Delayed scores were 5.12 versus 4.46, a difference that fell short of significance; retention outran [[transfer-of-learning|transfer]].
+5. **Preference was near-unanimous.** 21–22 of 24 chose guidance on all four forced-choice comparisons, and usability ratings rose from 3.41 to 4.38.
+6. **Zoom generation was accurate; highlight position was not.** Zoom trigger timing scored 3.00 of 3 and zoom position 2.71, but highlight position scored 2.36, with 88.0% of ratings at 2 or above.
+7. **Highlight localization held across 80 slides.** Across 20 decks from 13 universities, 428 highlight items averaged 2.65, 91.2% scored 2 or above, and none scored 0, with strong agreement between raters.
 
 ## Two levels of search, one missing layer
 
@@ -52,7 +52,7 @@ Twenty-four participants (16 female, 8 male, aged 18–29, M = 22.1) watched two
 - **Designers of instructional materials.** Give narrated slides a macro cue before a micro one: zoom to the region, keep 30% padding for context, then highlight the element.
 - **Designers of instructional materials.** Optimize for phones first: 13 of 24 participants said the advantage was amplified on their 6.1–6.7-inch screens, where dense layouts were unreadable.
 - **Designers of instructional materials.** Automate generation, but audit highlight grounding: zoom trigger timing scored 3.00 of 3 while highlight position scored 2.36, the one dimension with room to improve.
-- **Instructors.** Set expectations at first-pass understanding and keep an overview on screen: immediate comprehension rose about 18%, but the delayed difference was p = .054 and transfer gave d = 0.20, while losing context while zoomed in was the top concern (32 mentions, 15 participants).
+- **Instructors.** Set expectations at first-pass understanding and keep an overview on screen: immediate comprehension rose about 18%, but the delayed difference fell short of significance and transfer gains were small, while losing context while zoomed in was the top concern (32 mentions, 15 participants).
 
 ## Limitations
 

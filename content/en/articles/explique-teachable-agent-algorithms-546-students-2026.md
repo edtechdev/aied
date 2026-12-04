@@ -31,17 +31,17 @@ page_kind: [evaluation]
 
 ## Key Findings
 
-- **Explanation-oriented dialogue predicts success.** Each additional "deep learning" act (showing reasoning, providing elaboration, giving examples) during an LBT dialogue was associated with a **2.7% decrease in the expected number of quiz attempts** (IRR 0.973, p < .001); both Show Reasoning (β = −0.059) and Provide Elaboration (β = −0.049) were individually significant.
+- **Explanation-oriented dialogue predicts success.** Each additional deep learning act (showing reasoning, providing elaboration, giving examples) during an LBT dialogue was associated with a **2.7% decrease in the expected number of quiz attempts**, and showing reasoning and providing elaboration were each significant on their own.
 - **External-content reuse hurts.** Direct reuse of externally sourced content (detected via word-per-minute and LLM coding) was associated with more repeated attempts.
-- **Interactions cluster into three patterns that shift over the semester.** Overall, 53.3% of dialogues were **Detailed**, 19.5% **Minimal**, and 27.2% **External Content Use**. Detailed interactions were highest early (~75% in Week 1) and declined to 45–55% by the later weeks, while External Content Use rose from under 15% to roughly **30–35% by Weeks 10–11** — a circumvention problem the design must counter.
+- **Interactions cluster into three patterns that shift over the semester.** Overall, 53.3% of dialogues were **Detailed**, 19.5% **Minimal**, and 27.2% **External Content Use**. Detailed interactions were highest early (approximately three-quarters in Week 1) and declined to 45–55% by the later weeks, while External Content Use rose from under 15% to roughly **30–35% by Weeks 10–11** — a circumvention problem the design must counter.
 - **Sustained but variable [[student-engagement|engagement]].** Students averaged about **eight conversational turns per activity** each week (range 6.8–9.7), and average message length rose from ~31 to over 70 words across the semester (though this is partly confounded by rising content reuse). Dialogue acts: Provide Elaboration 27.2%, Produce Basic Info 23.4%, External Content Use 15.9%, Show Reasoning 15.4%, Provide Acknowledgment 13.4%, Give Examples 3.5%, with active [[help-seeking|help-seeking]] acts (Seek Elaboration 0.8%, Seek Answer 0.2%) rare.
-- **Modest LBT benefit vs. reading.** Compared to a baseline reading activity, the LBT condition corresponded to a modest reduction in expected quiz attempts (β = −0.050, p = .012), though the comparison is confounded by substantial differences in time-on-task.
+- **Modest LBT benefit vs. reading.** Compared to a baseline reading activity, the LBT condition corresponded to a modest reduction in expected quiz attempts, though the comparison is confounded by substantial differences in time-on-task.
 
 ## What this means for practice
 
 - **Instructors.** Run the teachable-agent exercise as a recurring, low-stakes weekly activity integrated into the existing course (a 3–5 item MCQ quiz worth an optional 5% unlocked by completing it), which sustained multi-turn teaching across an 11-week semester at a scale of 546 students.
 - **Instructional designers.** Prompt explicitly for elaboration and reasoning — each additional deep learning act was associated with a 2.7% decrease in expected quiz attempts — and keep the apprentice's refusal to reveal or hint at the target explanation in place.
-- **Instructional designers.** Monitor for circumvention as the semester progresses: detailed interaction fell from roughly 75% in Week 1 to 45–55% later, while direct reuse of external content rose to about 30–35% by Weeks 10–11.
+- **Instructional designers.** Monitor for circumvention as the semester progresses: detailed interaction fell from approximately three-quarters in Week 1 to 45–55% later, while direct reuse of external content rose to about 30–35% by Weeks 10–11.
 - **Instructors.** Use platform logs to connect interaction quality to quiz performance, since dialogue coding plus autograded attempts made LBT behavior measurable in an authentic high-enrollment course.
 - **Instructional designers.** Counterbalance conditions across weeks when comparing teaching with reading, so that every [[student-experience|student experiences]] both activities rather than one group carrying the baseline.
 

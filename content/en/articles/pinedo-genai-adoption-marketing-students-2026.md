@@ -24,18 +24,18 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** A cross-sectional [[quantitative-research|survey]] of 310 marketing students at two private Latin American universities tested a [[technology-acceptance-model|UTAUT2]] model of [[generative-ai|GenAI]] adoption with PLS-SEM. Habit was the strongest predictor of both behavioral intention (β = 0.426) and self-reported use (β = 0.412), while performance expectancy, effort expectancy and social influence were statistically indistinguishable from zero. The authors read that pattern as evidence that GenAI has passed the novelty stage and settled into routine academic practice.
+> **Synthesis:** A cross-sectional [[quantitative-research|survey]] of 310 marketing students at two private Latin American universities tested a [[technology-acceptance-model|UTAUT2]] model of [[generative-ai|GenAI]] adoption with PLS-SEM. Habit was the strongest predictor of both behavioral intention and self-reported use, while performance expectancy, effort expectancy and social influence were statistically indistinguishable from zero. The authors read that pattern as evidence that GenAI has passed the novelty stage and settled into routine academic practice.
 
 ## Key Findings
 
-1. The sample was 310 marketing students at two private universities, 201 in Peru and 109 in Costa Rica, recruited by non-probability purposive sampling in the first academic semester of 2026; 62% were female and mean age was 23 years (SD = 7).
+1. The sample was 310 marketing students at two private universities, 201 in Peru and 109 in Costa Rica, recruited by non-probability purposive sampling in the first academic semester of 2026; 62% were female and the average age was 23.
 2. The instrument was a structured questionnaire adapted from five prior instruments — Mistry et al. (2025), Tang et al. (2025), Cabero-Almenara et al. (2025), Grassini et al. (2024) and Ren et al. (2026) — administered online through Google Forms between March and June 2026 on a five-point Likert scale.
-3. It began with 57 items and ended with 53: four indicators (EE4, EE5, FC3, SI7) were dropped for loading below 0.708, leaving retained loadings from 0.715 to 0.938, Cronbach's alpha from 0.864 to 0.946, composite reliability from 0.901 to 0.956 and AVE from 0.566 to 0.789.
-4. The model explained a large share of both endogenous constructs: *R*² = 0.665 (adjusted 0.659) for behavioral intention and *R*² = 0.707 (adjusted 0.705) for use, with Q²_predict values from 0.373 to 0.601 and PLS-SEM prediction errors below the linear-model benchmark in most indicators.
-5. Habit drove behavioral intention at β = 0.426 (*t* = 5.522, *p* < 0.001) and use at β = 0.412 (*t* = 5.920, *p* < 0.001). Hedonic motivation reached β = 0.196 (*p* = 0.008), price value β = 0.187 (*p* = 0.009), facilitating conditions on use β = 0.219 (*p* < 0.001), and intention on use β = 0.324 (*p* < 0.001).
-6. The three classic acceptance paths failed: performance expectancy β = 0.037 (*p* = 0.610), effort expectancy β = 0.054 (*p* = 0.277) and social influence β = 0.048 (*p* = 0.338), so hypotheses H1–H3 were rejected.
-7. Effect sizes told the same story. Habit was moderate on both outcomes (f² = 0.254 on intention, f² = 0.250 on use), intention and facilitating conditions were small (f² = 0.125 and 0.096), and performance expectancy, social influence and effort expectancy were effectively nil (f² = 0.001, 0.003 and 0.005).
-8. Only four of eighteen moderation hypotheses held: age on the hedonic-motivation path (β = 0.131, *p* = 0.023) and on the habit path (β = −0.130, *p* = 0.006), gender on the hedonic-motivation path (β = 0.299, *p* = 0.012), and university on the intention-to-use path (β = −0.238, *p* = 0.011).
+3. It began with 57 items and ended with 53: four indicators (EE4, EE5, FC3, SI7) were dropped for weak loading, and the retained items cleared the conventional reliability and convergent-validity thresholds.
+4. The model explained a large share of variance in both behavioral intention and use, and its out-of-sample predictions beat the linear benchmark in most indicators.
+5. Habit was the strongest driver of behavioral intention and of use. Hedonic motivation and price value added small effects on intention, facilitating conditions a small effect on use, and intention a moderate effect on use; all were significant.
+6. The three classic acceptance paths failed: performance expectancy, effort expectancy and social influence were all indistinguishable from zero, so hypotheses H1–H3 were rejected.
+7. Effect sizes told the same story. Habit was moderate on both intention and use, intention and facilitating conditions small, and performance expectancy, social influence and effort expectancy effectively nil.
+8. Only four of eighteen moderation hypotheses held: age on the hedonic-motivation path and on the habit path, gender on the hedonic-motivation path, and university on the intention-to-use path.
 9. ChatGPT was the most frequently named tool, followed by Gemini and Copilot, with Perplexity, Canva, Claude and DeepSeek mentioned at lower frequency in the open-ended responses.
 
 ## What the design can and cannot establish
@@ -66,7 +66,7 @@ The moderation results add a caution about the "university" moderator. The two i
 
 - **Instructors.** Do not build a case for GenAI on demonstrated usefulness. In this sample, usefulness beliefs did not predict intention. Build on routine instead: scheduled, repeated, low-stakes use inside existing assignments creates the habit that the model finds predictive, and hedonic motivation suggests the experience should be engaging rather than merely efficient.
 - **Program designers.** Treat [[ai-literacy|AI literacy]] as a separate objective from adoption. Students in this sample had already adopted; what they lacked, on the authors' account, was critical validation of outputs, awareness of limits, and [[motivation|deliberate]] rather than automatic use. A [[curriculum-design|curriculum]] that only teaches tool operation addresses a problem these students no longer have.
-- **Administrators.** Facilitating conditions had a real, if small, effect on use (β = 0.219, f² = 0.096), and price value a small effect on intention (β = 0.187). Access, licensing and technical support remain levers, but they are second-order compared with whether use has become normal in the program's daily work.
+- **Administrators.** Facilitating conditions had a real, if small, effect on use, and price value a small effect on intention. Access, licensing and technical support remain levers, but they are second-order compared with whether use has become normal in the program's daily work.
 - **Researchers.** Report the discriminant-validity ratios for intention and use when both are in the model, and consider whether self-reported frequency can carry the weight a habit construct places on it. The [[technology-acceptance-model|adoption-model]] literature needs measures of use that are not themselves self-reported habit.
 
 ## Limitations

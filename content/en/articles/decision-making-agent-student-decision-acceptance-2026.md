@@ -30,12 +30,12 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-- **Teacher-made decisions were accepted more than AI-made decisions.** Acceptance was M = 4.48 (SD = 1.50) in the teacher condition against M = 3.47 (SD = 1.16) in the AI condition, F(1,246) = 40.61, p < 0.001, partial η² = 0.14, and the zero-order correlation between agent and acceptance was r = 0.35.
-- **Perceived fairness showed the same gap.** Fairness was M = 3.58 (SD = 1.01) for teacher decisions against M = 2.99 (SD = 0.93) for AI decisions, F(1,246) = 25.85, p < 0.001, partial η² = 0.095.
-- **Perceived fairness partially mediated the effect, carrying most of it.** The indirect effect was ab = 0.79, the direct effect c′ = 0.38 and the total effect 1.17, so the mediating pathway explained 67.52% of the relationship; the index of moderated mediation was 0.51, 95% CI [0.12, 0.91].
-- **Explanations raised both outcomes but did not close the agent gap.** Explanatory feedback had a significant main effect on acceptance, F(1,246) = 32.01, p < 0.001, partial η² = 0.11 (M = 4.42, SD = 1.41 with explanations against M = 3.52, SD = 1.30 without), while its interaction with the agent was not significant for acceptance, F(1,246) = 1.08, p = 0.30, partial η² = 0.004.
-- **On fairness, explanations widened the gap instead.** The agent × feedback interaction on fairness was significant, F(1,246) = 5.99, p = 0.015, partial η² = 0.02: teacher decisions rose from M = 3.17 (SD = 1.03) without explanations to M = 3.99 (SD = 0.79) with them, while AI decisions moved only from M = 2.86 (SD = 0.92) to M = 3.11 (SD = 0.92).
-- **The mediating pathway was significant only when explanations were present.** The indirect effect was 0.79, 95% CI [0.52, 1.09] in the explanation group against 0.27, 95% CI [−0.03, 0.59] without explanations; both groups kept a significant direct effect (0.38, 95% CI [0.30, 0.73] and 0.57, 95% CI [0.23, 0.90]).
+- **Teacher-made decisions were accepted more than AI-made decisions.** Students accepted a decision graded by their teacher far more readily than the same score delivered by an automated system, and the gap was large and statistically reliable.
+- **Perceived fairness showed the same gap.** Teacher decisions were rated fairer than AI decisions, and the difference was reliable.
+- **Perceived fairness partially mediated the effect, carrying most of it.** Fairness carried about two-thirds of the relationship between who decided and whether students accepted the decision, with the rest running directly from the agent to acceptance. How much fairness mediated depended on whether explanations were given.
+- **Explanations raised both outcomes but did not close the agent gap.** Explanations raised acceptance on their own, in both the teacher and the AI conditions, while their interaction with the agent was not significant for acceptance.
+- **On fairness, explanations widened the gap instead.** The interaction on fairness was significant: teacher decisions gained substantially in perceived fairness when explanations were added, while AI decisions barely moved.
+- **The mediating pathway was significant only when explanations were present.** The pathway through fairness was reliable only when explanations were present; without them it could not be distinguished from zero, though a direct effect remained in both groups.
 
 ## How the study was run
 
@@ -47,9 +47,9 @@ The authors read the pattern as a boundary condition rather than a failure of tr
 
 ## What this means for practice
 
-- **Instructors and assessment designers.** Keep a teacher in the loop for grading decisions that carry weight: the acceptance gap (M = 4.48 against M = 3.47) persisted at every level of explanation, and the authors recommend reserving final decision authority and interpretation power for teachers rather than handing it to an automated system.
-- **Assessment designers.** Provide written rationales for scores anyway. Explanatory feedback produced a significant main effect on acceptance (M = 4.42 against M = 3.52) and lifted perceived fairness in both conditions, even though it did not equalize them.
-- **[[educational-technology-developers|Edtech developers]].** Do not treat interpretability as a substitute for relationship. Clear, specific grading criteria are still worth building, but the study's pattern suggests they will not by themselves close a gap rooted in students' trust in the person deciding.
+- **Assessment designers.** Keep a teacher in the loop for grading decisions that carry weight: the acceptance gap persisted at every level of explanation, and the authors recommend reserving final decision authority and interpretation power for teachers rather than handing it to an automated system.
+- **Assessment designers.** Provide written rationales for scores anyway. Explanatory feedback raised acceptance and lifted perceived fairness in both conditions, even though it did not equalize them.
+- **Educational technology developers.** Do not treat interpretability as a substitute for relationship, as [[educational-technology-developers|edtech developers]] are learning. Clear, specific grading criteria are still worth building, but the study's pattern suggests they will not by themselves close a gap rooted in students' trust in the person deciding.
 - **Administrators.** Build [[ai-literacy|AI literacy]] alongside AI tools. The authors argue that a single evaluation experience does not reshape stable attitudes toward algorithms, and that acceptance shifts only through sustained, routine contact with AI in schoolwork.
 - **Program leaders.** Evaluate acceptance, not only scoring accuracy. The mediating path shows that the same score can land differently depending on who is seen to have produced it.
 

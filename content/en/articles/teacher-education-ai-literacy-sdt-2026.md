@@ -18,9 +18,9 @@ page_kind: [framework]
 
 ## Key Findings
 
-- **Need-supportive PD positively predicts needs satisfaction (β = .77, p < .001) and behavioral engagement in PLCs (β = .47, p < .001)** — a well-designed PD can spark ongoing, [[collaborative-learning|collaborative learning]].
-- **Needs satisfaction significantly predicts AI literacy (β = .52), attitude (β = .68), and reduces [[anxiety-and-stress|AI anxiety]] (β = −.66)** — PD content alone is insufficient; *how* it is delivered (whether it supports psychological needs) determines its effectiveness in changing teachers' AI knowledge, feelings, and beliefs.
-- **AI literacy is the key cognitive gateway to sustained engagement**: among the AI [[learning-gains|learning outcomes]], only AI literacy had a significant direct effect on behavioral engagement in PLCs (β = .39, p < .001); attitude (p = .72) and anxiety (p = .18) were non-significant — teachers need a foundation of ability before actively engaging in peer-to-peer learning.
+- **Need-supportive PD positively predicts needs satisfaction and behavioral engagement in PLCs** — a well-designed PD can spark ongoing, [[collaborative-learning|collaborative learning]].
+- **Needs satisfaction predicts stronger AI literacy and more positive attitudes, and reduces [[anxiety-and-stress|AI anxiety]]** — PD content alone is insufficient; *how* it is delivered (whether it supports psychological needs) determines its effectiveness in changing teachers' AI knowledge, feelings, and beliefs.
+- **AI literacy is the key cognitive gateway to sustained engagement**: among the AI [[learning-gains|learning outcomes]], only AI literacy had a significant direct effect on behavioral engagement in PLCs; attitude and anxiety were non-significant — teachers need a foundation of ability before actively engaging in peer-to-peer learning.
 - The theoretical contribution is a validated [[motivation|motivational]] pathway: PD needs support → needs satisfaction → cognitive (AI literacy) and [[affective-computing|affective]] (attitude, anxiety) learning → sustained behavioral engagement, with AI literacy as the primary cognitive driver.
 - **Nine design strategies** were identified: four autonomy-supportive (elective AI topic selection, collaborative AI resource development/co-design, individualized AI integration targets, non-mandatory task completion), two competence-supportive (expert-[[peer-assessment|peer feedback]] on AI learning designs, public sharing of AI [[teacher-role|teaching]] artifacts), and three relatedness-supportive (cross-disciplinary AI design teams, mentorship, mission-alignment of AI learning).
 
@@ -31,9 +31,9 @@ This sequential mixed-methods study examined 382 secondary school teachers engag
 ## What this means for practice
 
 - **Faculty developers.** Build the nine need-supportive strategies into the structure of the program (elective AI topics, collaborative co-design, individualized integration targets, non-mandatory completion, expert peer feedback, cross-disciplinary teams, mentorship, mission alignment) rather than adding more AI content to a transmission-style workshop.
-- **Faculty developers.** Sequence foundational [[ai-literacy|AI literacy]] before expecting peer participation: AI literacy was the only learning outcome with a significant direct effect on behavioral engagement in the PLC (β = .39), while attitude (p = .72) and anxiety (p = .18) were not.
+- **Faculty developers.** Sequence foundational [[ai-literacy|AI literacy]] before expecting peer participation: AI literacy was the only learning outcome with a significant direct effect on behavioral engagement in the PLC, while attitude and anxiety were not.
 - **Faculty developers.** Treat the program as a catalyst and plan the handoff that keeps the PLC need-supportive after the structured sessions end, since sustaining that culture is where the design is most exposed.
-- **Administrators.** Remove the systemic constraints that undercut need-supportive PD — rigid curricula, limited resources, top-down mandates — because needs satisfaction is what carried the effects on AI literacy (β = .52), attitude (β = .68), and reduced anxiety (β = .66).
+- **Administrators.** Remove the systemic constraints that undercut need-supportive PD — rigid curricula, limited resources, top-down mandates — because needs satisfaction is what carried the effects on AI literacy, attitude, and reduced anxiety.
 
 ## Limitations
 

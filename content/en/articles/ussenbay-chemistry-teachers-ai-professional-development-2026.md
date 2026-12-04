@@ -24,13 +24,13 @@ technology: [generative-ai]
 methods: [mixed-methods-research]
 foundations: [teacher-ai-competency, educational-development]
 ---
-> **Synthesis:** Teachers are increasingly expected to act as practitioner-researchers, which makes [[teacher-ai-competency|teacher AI competency]] part of the research dimension of professional expertise. This mixed-methods study traced 105 chemistry teachers through a six-week, AI-supported [[educational-development|professional development]] program built around [[generative-ai|generative AI]] tools. Research competence correlated positively with [[social-emotional-learning|social-emotional monitoring]] practices (r = .664, p < .01) and readiness to use AI (r = .622, p < .01), and all measured dimensions improved significantly from pre-test to post-test (p < .001), with Cohen's dz values ranging from 0.47 to 0.63. Qualitatively, teachers shifted from seeing AI as a tool for information retrieval and writing to viewing it as support for research planning and data-informed decision-making in [[ai-assisted-educational-research|AI-assisted educational research]]. The study proposes an empirically informed conceptual model integrating teacher inquiry, social-emotional monitoring, and AI-supported research practices for [[chemistry-education|chemistry education]], grounding AI-supported research practices in teachers' everyday inquiry and positioning AI as an analytic partner for evidence-informed [[pedagogy|pedagogy]].
+> **Synthesis:** Teachers are increasingly expected to act as practitioner-researchers, which makes [[teacher-ai-competency|teacher AI competency]] part of the research dimension of professional expertise. This mixed-methods study traced 105 chemistry teachers through a six-week, AI-supported [[educational-development|professional development]] program built around [[generative-ai|generative AI]] tools. Research competence moved closely with [[social-emotional-learning|social-emotional monitoring]] practices and with readiness to use AI, and every measured dimension improved significantly from pre-test to post-test, with small-to-moderate standardized gains. Qualitatively, teachers shifted from seeing AI as a tool for information retrieval and writing to viewing it as support for research planning and data-informed decision-making in [[ai-assisted-educational-research|AI-assisted educational research]]. The study proposes an empirically informed conceptual model integrating teacher inquiry, social-emotional monitoring, and AI-supported research practices for [[chemistry-education|chemistry education]], grounding AI-supported research practices in teachers' everyday inquiry and positioning AI as an analytic partner for evidence-informed [[pedagogy|pedagogy]].
 
 ## Key Findings
 1. Data came from 105 chemistry teachers, using closed-ended questionnaire scales and two open-ended questions administered before and after a six-week AI-supported professional development program.
-2. Research competence correlated positively with social-emotional monitoring practices (r = .664, p < .01) and with readiness to use AI (r = .622, p < .01).
-3. Statistically significant pre-post improvements appeared across all measured dimensions (p < .001), with Cohen's dz values ranging from 0.47 to 0.63.
-4. The largest standardized change was in teachers' research competence (dz = 0.63), whose mean rose from 3.50 (SD = 0.88) to 4.16 (SD = 0.52).
+2. Research competence correlated positively and strongly with social-emotional monitoring practices and with readiness to use AI.
+3. Statistically significant pre-post improvements appeared across all measured dimensions, with small-to-moderate standardized effects.
+4. The largest standardized change was in teachers' research competence, whose average rose from 3.50 to 4.16 on the scale used.
 5. Qualitatively, teachers' perception of AI shifted from a tool for information retrieval and writing to one supporting research planning and data-informed decision-making.
 6. The study proposes an empirically informed conceptual model integrating teacher inquiry, social-emotional monitoring, and AI-supported research practices.
 
@@ -54,7 +54,7 @@ The qualitative analysis documented a shift in how teachers characterized AI: be
 
 - **Instructors.** Use AI as a cognitive and methodological support in teachers' research, not a substitute for expertise; the gains were associated with a program that also included research-methods training, classroom inquiry, and collaborative reflection.
 - **Faculty developers.** Structure professional development around authentic classroom inquiry — one research stage per week, with AI tools matched to each stage from literature review through data analysis to a mini research report.
-- **Administrators.** Expect the largest shifts in teachers' research competence and readiness to use AI (dz = 0.63 and 0.54), but treat single-group pre-post results as changes associated with participation rather than causal proof.
+- **Administrators.** Expect the largest shifts in teachers' research competence and readiness to use AI, but treat single-group pre-post results as changes associated with participation rather than causal proof.
 
 ## Limitations
 

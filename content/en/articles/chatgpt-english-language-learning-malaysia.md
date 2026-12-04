@@ -35,9 +35,9 @@ The study also documented important limitations: ChatGPT sometimes produced inac
 ## What this means for practice
 
 - **Instructors.** Treat ChatGPT as a [[scaffolding|scaffold]] rather than a substitute, since students reported that inaccurate references and unverifiable answers undermined confidence and demanded extra verification effort.
-- Teach students to distinguish appropriate from inaccurate AI use before assigning AI-mediated tasks; participants retained final responsibility for judging information.
-- Pair AI-mediated practice with human interaction, because participants reported an absence of emotional connection and a risk of over-dependence.
-- Use judgment-free rehearsal deliberately, as students attributed gains in fluency, pronunciation, and confidence to low-stakes conversational practice.
+- **Instructors.** Teach students to distinguish appropriate from inaccurate AI use before assigning AI-mediated tasks; participants retained final responsibility for judging information.
+- **Instructors.** Pair AI-mediated practice with human interaction, because participants reported an absence of emotional connection and a risk of over-dependence.
+- **Instructors.** Use judgment-free rehearsal deliberately, as students attributed gains in fluency, pronunciation, and confidence to low-stakes conversational practice.
 
 ## Limitations
 

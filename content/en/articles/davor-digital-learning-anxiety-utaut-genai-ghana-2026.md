@@ -24,15 +24,15 @@ ethics: [global-south, digital-divide]
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Davor and colleagues extended the [[technology-acceptance-model|UTAUT model]] with digital learning anxiety and tested it on 350 [[higher-ed|undergraduates]] in the College of Humanities at one Ghanaian public university. Performance expectancy was the strongest predictor of intention to use [[generative-ai|generative AI]] (β = 0.377), effort expectancy followed (β = 0.281), and social influence was not associated with intention at all (β = −0.038). Anxiety reduced intention directly (β = −0.281) and also sat between effort expectancy and intention, so the students who found the tool harder to use were the more anxious ones and therefore the less likely to adopt it. The practical reading for a [[global-south|low-resource context]] is that access and ease of use are the adoption levers, and peer and lecturer opinion are not.
+> **Synthesis:** Davor and colleagues extended the [[technology-acceptance-model|UTAUT model]] with digital learning anxiety and tested it on 350 [[higher-ed|undergraduates]] in the College of Humanities at one Ghanaian public university. Performance expectancy was the strongest predictor of students' intention to use [[generative-ai|generative AI]], effort expectancy followed, and social influence was not associated with intention at all. Anxiety reduced intention directly, about as strongly as effort expectancy raised it, and it also sat between effort expectancy and intention, so the students who found the tool harder to use were the more anxious ones and therefore the less likely to adopt it. The practical reading for a [[global-south|low-resource context]] is that access and ease of use are the adoption levers, and peer and lecturer opinion are not.
 
 ## Key Findings
 
-1. **Performance expectancy drove intention most.** Its standardized path to behavioral intention was β = 0.377 (B = 0.343, critical ratio 7.772, p < 0.001), the largest association in the model.
-2. **Effort expectancy mattered almost as much.** The path was β = 0.281 (p < 0.001), which the authors read as evidence that a natural-language interface lowers the barrier that learning-management systems impose.
-3. **Social influence did not predict intention.** β = −0.038, p = 0.413 — lecturers, peers and institutional norms added nothing once usefulness and ease of use were in the model, contrary to the original UTAUT proposition.
-4. **Anxiety suppressed intention directly.** [[anxiety-and-stress|Digital learning anxiety]] predicted intention at β = −0.281 (p < 0.001), equal in size and opposite in sign to effort expectancy's path, and second only to performance expectancy.
-5. **Ease of use worked partly through anxiety.** Effort expectancy reduced anxiety (β = −0.126, p = 0.017), and the indirect path from effort expectancy to intention through anxiety was β = 0.035 (95% CI [0.030, 0.099]).
+1. **Performance expectancy drove intention most.** Students who expected the tool to improve their performance were the most willing to use it, the largest association in the model.
+2. **Effort expectancy mattered almost as much.** The association was strong and statistically reliable, which the authors read as evidence that a natural-language interface lowers the barrier that learning-management systems impose.
+3. **Social influence did not predict intention.** Lecturers, peers and institutional norms added nothing once usefulness and ease of use were in the model, contrary to the original UTAUT proposition.
+4. **Anxiety suppressed intention directly.** [[anxiety-and-stress|Digital learning anxiety]] predicted intention about as strongly as effort expectancy raised it, in the opposite direction, and second only to performance expectancy.
+5. **Ease of use worked partly through anxiety.** Effort expectancy reduced anxiety, and anxiety in turn carried part of the effect of effort expectancy on intention.
 6. **The sample was one college, not one country's student body.** 350 of 3,200 undergraduates in English, linguistics and communication studies, surveyed in paper form during scheduled lectures over three weeks.
 
 ## What the model adds
@@ -55,11 +55,11 @@ The English-medium setting also narrows the claim: these students study in the l
 
 ## What this means for practice
 
-- **Sell usefulness with evidence from the students' own courses.** Performance expectancy carried the largest path, so examples drawn from their [[assessment|assessments]] will move intention more than general claims about AI skills.
-- **Lower the effort barrier first.** Effort expectancy both raised intention and reduced anxiety, which makes a guided first task with a working device more valuable than a lecture on AI's potential.
-- **Treat anxiety as an adoption variable, not a personality trait.** Anxiety reduced intention more than ease of use raised it, so induction and low-stakes practice are adoption work.
-- **Do not rely on endorsement.** Social influence was null here; a policy statement or a lecturer's recommendation is not a substitute for making the tool useful and easy in context.
-- **Administrators in low-resource settings.** Device access and English-medium instruction were not modeled, and both condition every coefficient above; plan infrastructure before campaigns.
+- **Instructors.** Sell usefulness with evidence from the students' own courses. Performance expectancy carried the largest path, so examples drawn from their [[assessment|assessments]] will move intention more than general claims about AI skills.
+- **Instructors.** Lower the effort barrier first. Effort expectancy both raised intention and reduced anxiety, which makes a guided first task with a working device more valuable than a lecture on AI's potential.
+- **Instructors.** Treat anxiety as an adoption variable, not a personality trait. Anxiety reduced intention more than ease of use raised it, so induction and low-stakes practice are adoption work.
+- **Administrators.** Do not rely on endorsement. Social influence was null here; a policy statement or a lecturer's recommendation is not a substitute for making the tool useful and easy in context.
+- **Administrators.** In low-resource settings, device access and English-medium instruction were not modeled, and both condition every coefficient above; plan infrastructure before campaigns.
 
 ## Limitations
 

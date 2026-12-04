@@ -27,7 +27,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Barokah, Hermita, and Putra (2026) map 103 Scopus-indexed publications from 2023 to early 2026 to describe how research on artificial intelligence is being conducted in elementary science education. They report rapid growth alongside weak consolidation: much of the corpus is general AI-in-education reviews, bibliometric work, or higher education studies, and only a smaller cluster addresses primary science directly. They sort the literature into five application clusters, from generative lesson design to educational robotics, and find outcomes increasingly measured affectively and regulatorily while epistemic outcomes such as evaluating evidence remain thin. Their contribution is a three-dimensional framework (cognitive-epistemic, instructional-interactional, systemic-ethical) plus open challenges spanning longitudinal evidence, teacher readiness, [[assessment-validity|assessment validity]] for young learners, equity, and ethical governance. The paper measures the shape of a literature, not the effects of any tool.
+> **Synthesis:** Barokah, Hermita, and Putra (2026) map 103 Scopus-indexed publications from 2023 to early 2026 to describe how research on artificial intelligence is being conducted in elementary science education. They report rapid growth alongside weak consolidation: much of the corpus is general AI-in-education reviews, bibliometric work, or higher education studies, and only a smaller cluster addresses primary science directly. They sort the literature into five application clusters, from generative lesson design to [[educational-robotics|educational robotics]], and find outcomes increasingly measured affectively and regulatorily while epistemic outcomes such as evaluating evidence remain thin. Their contribution is a three-dimensional framework (cognitive-epistemic, instructional-interactional, systemic-ethical) plus open challenges spanning longitudinal evidence, teacher readiness, [[assessment-validity|assessment validity]] for young learners, [[equity-in-ai-education|equity]], and ethical governance. The paper measures the shape of a literature, not the effects of any tool.
 
 ## Key Findings
 
@@ -56,11 +56,11 @@ The mapped studies lean on constructivist and sociocultural foundations, [[techn
 
 ## What this means for practice
 
-- **Instructors:** treat generative AI as a planning partner and verify each explanation for scientific accuracy, developmental fit, and local relevance before it reaches children.
-- **Curriculum designers:** specify the science concept and practice a task teaches, not just its STEM label; a robotics challenge may build collaboration while teaching nothing about force or ecosystems.
-- **Administrators:** fund professional development that joins [[ai-literacy|AI literacy]] to science pedagogy, including judging outputs and protecting student data, not generic prompt-writing training.
-- **Assessment designers:** build scoring around partial, drawn, oral, and multimodal evidence, and keep teacher interpretation inside the loop rather than treating automated scores as the outcome.
-- **Policymakers:** require transparent rules on student data, human oversight, and age-appropriate consent before elementary classrooms adopt these tools at scale.
+- **Instructors.** Treat generative AI as a planning partner and verify each explanation for scientific accuracy, developmental fit, and local relevance before it reaches children.
+- **Curriculum designers.** Specify the science concept and practice a task teaches, not just its STEM label; a robotics challenge may build collaboration while teaching nothing about force or ecosystems.
+- **Administrators.** Fund professional development that joins [[ai-literacy|AI literacy]] to science pedagogy, including judging outputs and protecting student data, not generic prompt-writing training.
+- **Assessment designers.** Build scoring around partial, drawn, oral, and multimodal evidence, and keep teacher interpretation inside the loop rather than treating automated scores as the outcome.
+- **Administrators.** Require transparent rules on student data, human oversight, and age-appropriate consent before elementary classrooms adopt these tools at scale.
 
 ## Limitations
 

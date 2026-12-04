@@ -47,7 +47,7 @@ Prediction was scored on the confirmatory half with pooled AUC as the primary st
 
 ## What this means for practice
 - **Instructors.** Read a mastery badge as a claim about unaided work: when progress rests on hinted completions, check the learner can do the skill cold before treating the unit as finished.
-- **[[educational-technology-developers|Educational technology developers]].** Record the assistance level on every performance and say whether a mastery claim rests on unaided evidence — a schema change, not a new model.
+- **Program designers.** Record the assistance level on every performance and say whether a mastery claim rests on unaided evidence — a schema change, not a new model, and the kind of change [[educational-technology-developers|educational technology developers]] deliver.
 - **Administrators.** Audit any progression gate for the rule behind its mastery estimate: the lenient rule certified 93.9% of pairs here and its early declarations performed below average.
 - **Researchers.** Test the criterion result where hints teach a skill rather than reveal the answer, and repeat the comparison under individualized, dynamic Bayesian and deep tracing models.
 

@@ -59,7 +59,7 @@ There is also a construct-validity question worth naming. Perceived knowledge wa
 - **Instructors.** Teach [[ai-ed-evaluation|evaluation of AI]] output rather than operation of AI tools, because perceived ease of use did not distinguish students once they were already users, while perceived knowledge did.
 - **Instructional designers.** Build the checking step into the task, since the model puts self-efficacy and trust on the pathway from knowledge to intention, and a task that supplies an evaluation criterion exercises both.
 - **Researchers.** Treat perceived knowledge as belief rather than competence and measure the two separately, because the model's strongest predictor is a self-report and the paper says so.
-- **[[teacher-role|teacher role]]** Do not read reported dependence as evidence of harm; measure outcomes such as retention or unaided performance if the question is whether reliance has become costly.
+- **Researchers.** Do not read reported dependence as evidence of harm. If the question is whether reliance has become costly for the [[teacher-role|role of the teacher]], measure outcomes such as retention or unaided performance.
 - **Educational technology developers.** Do not rely on frictionless interfaces to build confidence, since ease of use was the null result here and perceived capability was what moved the model.
 
 ## Limitations

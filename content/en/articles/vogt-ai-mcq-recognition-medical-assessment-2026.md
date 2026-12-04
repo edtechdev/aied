@@ -29,11 +29,11 @@ source_depth: full text
 ## Key Findings
 1. 119 fifth-year medical students at Saarland University took a tablet-based Family Medicine MCQ exam containing 30 AI-generated and 30 National Licensing Exam (NLE) questions; AI items were generated from the course's own digital learning materials using ChatGPT-4o and Gemini 1.5 Pro.
 2. Experts accepted 82% of the generated questions, with minor edits to retained items and removal of those needing major changes; 18.2% of the initially generated MCQs were eliminated during [[human-in-the-loop-ai|human review]].
-3. Correct source attribution did not differ significantly between AI-generated and NLE items (t(29.6) = −1.24, p = .225 for AI; t(29.6) = 1.18, p = .246 for NLE), and no significant correlation was found between item difficulty and recognition (τ_b: p = .534).
-4. Recognition did not differ by model either: mean correct recognition was 68.6 (SD 14.3) for ChatGPT items, 71.0 (SD 18.3) for Gemini items and 77.5 (SD 22.7) for NLE items, with no overall effect of source (χ²(2) = 2.17, p = 0.338).
-5. Distractor distributions did not differ across ChatGPT, Gemini and NLE items (χ²(2) = 2.61, p = .271), and student-perceived curricular alignment did not differ by source (mixed-effects model: OR = 1.04, 95% CI 0.385–2.81, p = 0.938).
-6. Item difficulty did not differ between AI and NLE items overall, but exploratory source-specific analysis found an overall difference among the three sources (χ²(2) = 6.71, p = 0.035), driven by a difference between Gemini and NLE items (p = 0.028) and not between ChatGPT and NLE items (p = 0.984).
-7. Item difficulty was strongly associated with students' judgment of curricular alignment — easier items were rated as aligned (ρ = 0.762, p < 0.001) and harder items as not aligned (ρ = −0.762, p < 0.001) — and the authors contrast this with students' post-exam confidence that they could "recognize AI questions very easily."
+3. Correct source attribution did not differ between AI-generated and licensing-exam items, and recognition was unrelated to how difficult a student found the item.
+4. Recognition did not differ by model either: students identified ChatGPT items, Gemini items and licensing-exam items about equally often, with no overall effect of source.
+5. Distractor distributions did not differ across ChatGPT, Gemini and licensing-exam items, and students rated the three sources as similarly aligned with the curriculum.
+6. Item difficulty did not differ between AI and licensing-exam items overall, but an exploratory analysis by source found a difference among the three sources, driven by a gap between the Gemini items and the licensing-exam items and not by the ChatGPT items.
+7. Item difficulty tracked students' judgment of curricular alignment almost exactly — easier items were rated as aligned and harder items as not aligned — which the authors contrast with students' post-exam confidence that they could "recognize AI questions very easily."
 
 ## What the study can and cannot claim
 
@@ -47,10 +47,10 @@ For [[assessment-validity|assessment validity]], the result cuts two ways. A stu
 
 ## What this means for practice
 
-- **Use AI item drafting inside a review panel, and budget the review.** 18.2% of generated items were unusable and retained items needed edits; the workload claim is a shift from drafting to reviewing, not a reduction in educator time or judgment.
-- **Watch for specialty bias in review.** The panel's own tendency to underrate Family Medicine competency (specialist referrals as distractors for a primary-care ultrasound item) is a review-time error, so build in a domain check rather than treating human review as automatically correct.
-- **Do not read non-recognition as validation alone.** Students could not distinguish AI from licensing-exam items and also misjudged which items were aligned with the curriculum; ask what students believe about an assessment instrument rather than assuming they read it as designed.
-- **Extend AI drafting into formative use.** The authors' own suggestion is that the same generation workflow can produce practice questions with explanations and feedback for distractors — the formative application may carry more value than the [[summative-assessment|summative]] one.
+- **Assessment designers.** Use AI item drafting inside a review panel, and budget the review. 18.2% of generated items were unusable and retained items needed edits; the workload claim is a shift from drafting to reviewing, not a reduction in educator time or judgment.
+- **Assessment designers.** Watch for specialty bias in review. The panel's own tendency to underrate Family Medicine competency (specialist referrals as distractors for a primary-care ultrasound item) is a review-time error, so build in a domain check rather than treating human review as automatically correct.
+- **Instructors.** Do not read non-recognition as validation alone. Students could not distinguish AI from licensing-exam items and also misjudged which items were aligned with the curriculum; ask what students believe about an assessment instrument rather than assuming they read it as designed.
+- **Instructors.** Extend AI drafting into formative use. The authors' own suggestion is that the same generation workflow can produce practice questions with explanations and feedback for distractors — the formative application may carry more value than the [[summative-assessment|summative]] one.
 
 ## Limitations
 

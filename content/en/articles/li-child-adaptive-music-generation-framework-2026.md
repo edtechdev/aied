@@ -1,6 +1,6 @@
 ---
 title: "A multi-theoretical framework for child-adaptive music generation in early childhood education"
-created: "2026-12-01T10:05:00-05:00"
+created: "2026-12-01T09:25:09-05:00"
 updated: "2026-12-01T10:05:00-05:00"
 type: article
 published: "2026"

@@ -22,7 +22,7 @@ page_kind: [evaluation]
 - **Multimodal fusion outperforms unimodal models:** every fused approach beat all unimodal baselines; the best was ELECTRA + a complementary neural network, reaching 97% accuracy, 0.997 precision/recall, and an F1 of 0.996, versus 0.75 for the best unimodal transformer (BERT).
 - **Transformer text classification alone is limited:** eight state-of-the-art transformers (Longformer, RoBERTa, XLNet, ERNIE, BERT, ELECTRA, DistilBERT, ALBERT) were fine-tuned on 512-token chunks, with BERT achieving the top unimodal F1 of 0.75.
 - **Linguistic features are weak in isolation:** a random search over 500 deep neural network topologies classifying ten categories of linguistic characteristics (readability, lexical richness, sentiment, NER, etc.) reached only an F1 of 0.392, with low information-gain values indicating poor linear separability.
-- **Statistically significant gains:** paired t-tests confirmed significant differences (p < 0.05) between unimodal and multimodal approaches on accuracy, precision, recall, and F1, but not on inference time (p = 0.244) — fusion adds capability without meaningful latency cost.
+- **Statistically significant gains:** paired tests confirmed the fused approach's advantage over every unimodal model on accuracy, precision, recall, and F1, but found no meaningful difference in inference time — fusion adds capability without a latency cost.
 - **Pareto-optimal trade-offs:** considering F1 and inference time, the non-dominated models were unimodal DistilBERT and multimodal ALBERT, DistilBERT, and ELECTRA, balancing capability against the limited hardware accessible in schools.
 - **Stakeholder-facing web application:** a no-code Flask tool lets educators input text and receive Key Stage distribution, an overall reading-age score, key vocabulary (Oxford 3000 / Academic Word List) ranked by attention, curriculum-aligned linguistic-feature detection, and most/least complex excerpts.
 - **Public dataset:** a balanced 20,000-row dataset (5,000 per Key Stage 2–5) derived from Project Gutenberg books cross-referenced with Lexile scores was released under the MIT license for interdisciplinary [[research-methods-aied|research]].
@@ -30,8 +30,8 @@ page_kind: [evaluation]
 ## What this means for practice
 
 - **Instructors.** Triage candidate texts with the toolkit's combined outputs — Key Stage distribution, reading-age score, Oxford 3000 and Academic Word List vocabulary ranked by attention, and most/least complex excerpts — instead of leaning on a single readability formula.
-- **Designers.** Choose the model by the hardware it must run on: the Pareto frontier for F1 versus inference time retained unimodal DistilBERT and the multimodal ALBERT, DistilBERT, and ELECTRA models, and fusion did not add significant latency over unimodal inference (p = 0.244).
-- **Designers.** Ship the no-code interface, not the model: the Flask tool takes pasted text and returns stage, reading age, vocabulary, and complexity signals for non-technical users such as English teachers and [[librarians|librarians]].
+- **Program designers.** Choose the model by the hardware it must run on: the Pareto frontier for F1 versus inference time retained unimodal DistilBERT and the multimodal ALBERT, DistilBERT, and ELECTRA models, and fusion did not add significant latency over unimodal inference (p = 0.244).
+- **Program designers.** Ship the no-code interface, not the model: the Flask tool takes pasted text and returns stage, reading age, vocabulary, and complexity signals for non-technical users such as English teachers and [[librarians|librarians]].
 - **Researchers.** Reuse the released 20,000-row MIT-licensed dataset (5,000 excerpts per Key Stage 2–5) to test whether the fusion advantage holds on modern texts and on whole books rather than 512-token excerpts.
 
 ## Limitations

@@ -62,11 +62,11 @@ What the paper does establish is feasibility at a specific institution with spec
 
 ## What this means for practice
 
-- **Budget for labor, and check who the money can reach.** Stipends decide participation. If adjuncts cannot be paid under current contracts, the fix is an agreement, not a workaround.
-- **Decide the licensing model before the first prompt.** Choose tools and workflows whose outputs can carry the license you intend to publish under, or plan to keep model output out of the licensed layer.
-- **Teach evaluation, not prompt tricks.** The CLEAR framework worked as a shared standard for judging output; the durable skill is critique, not phrasing.
-- **Run it as a cohort.** Weekly peer feedback and a showcase gave participants a reason to finish, which solo training rarely supplies.
-- **Measure what the program can move.** Familiarity and confidence are legitimate targets for an eight-week intervention; learning gains are not, and claiming them from self-report would misstate the evidence.
+- **Faculty developers.** Budget for labor, and check who the money can reach. Stipends decide participation. If adjuncts cannot be paid under current contracts, the fix is an agreement, not a workaround.
+- **Program leaders.** Decide the licensing model before the first prompt. Choose tools and workflows whose outputs can carry the license you intend to publish under, or plan to keep model output out of the licensed layer.
+- **Faculty developers.** Teach evaluation, not prompt tricks. The CLEAR framework worked as a shared standard for judging output; the durable skill is critique, not phrasing.
+- **Program leaders.** Run it as a cohort. Weekly peer feedback and a showcase gave participants a reason to finish, which solo training rarely supplies.
+- **Assessment designers.** Measure what the program can move. Familiarity and confidence are legitimate targets for an eight-week intervention; learning gains are not, and claiming them from self-report would misstate the evidence.
 
 ## Limitations
 

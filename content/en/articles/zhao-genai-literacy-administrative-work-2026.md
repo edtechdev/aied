@@ -63,10 +63,10 @@ Organizational structure combined nine items covering formalization and centrali
 
 ## What this means for practice
 
-- **Administrators:** Treat the five dimensions as separate professional-development targets rather than one AI training block: reliable use, prompt design, output verification, workflow application, and compliance.
-- **Administrators:** Build the sharing infrastructure the second pathway describes: shared prompt and case repositories, output-evaluation guidance, cross-departmental learning, and responsible-use protocols.
-- **Faculty developers:** Weight prompt engineering and output verification, since prompt engineering had the largest estimate toward knowledge sharing and quality evaluation the largest toward perceived adaptability.
-- **Institutional leaders:** Do not read the positive structure interaction as a case for centralizing decisions: the authors' reading is procedural clarity plus preserved discretion, and the composite cannot separate the two components.
+- **Administrators.** Treat the five dimensions as separate professional-development targets rather than one AI training block: reliable use, prompt design, output verification, workflow application, and compliance.
+- **Administrators.** Build the sharing infrastructure the second pathway describes: shared prompt and case repositories, output-evaluation guidance, cross-departmental learning, and responsible-use protocols.
+- **Faculty developers.** Weight prompt engineering and output verification, since prompt engineering had the largest estimate toward knowledge sharing and quality evaluation the largest toward perceived adaptability.
+- **Administrators.** Do not read the positive structure interaction as a case for centralizing decisions: the authors' reading is procedural clarity plus preserved discretion, and the composite cannot separate the two components.
 
 ## Limitations
 

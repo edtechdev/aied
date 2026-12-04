@@ -74,11 +74,11 @@ The design limits what can be concluded. Moderators are study-level descriptors,
 
 ## What this means for practice
 
-- **Instructors:** Target resource management and metacognitive support first. These produced the largest pooled effects, and several included interventions built help-seeking, planning, and monitoring into the task itself.
-- **Instructors:** Do not expect short AI exposure to change elaboration or organization. Cognitive strategies showed the smallest pooled effect, and the authors suggest content-rich scaffolds aimed directly at these strategies, paired with teacher guidance.
-- **Instructional designers:** Prefer tools that give guidance over tools that only display data. Feedback and scaffolding roles produced larger estimates than monitoring or analytics, and dashboards alone leave interpretation and planning with the learner.
-- **Instructors:** Design for handover, not dependence. The authors frame the goal as transferring regulation to the learner, consistent with [[human-ai-collaboration|human-AI collaboration]], which matters when prompts are frequent enough to substitute for the learner's own planning.
-- **Administrators:** Evaluate tools on self-regulated learning, not achievement alone. The authors recommend that institutions include planning, monitoring, and reflection in procurement criteria and fund professional development that shows how AI supports those processes.
+- **Instructors.** Target resource management and metacognitive support first. These produced the largest pooled effects, and several included interventions built help-seeking, planning, and monitoring into the task itself.
+- **Instructors.** Do not expect short AI exposure to change elaboration or organization. Cognitive strategies showed the smallest pooled effect, and the authors suggest content-rich scaffolds aimed directly at these strategies, paired with teacher guidance.
+- **Curriculum designers.** Prefer tools that give guidance over tools that only display data. Feedback and scaffolding roles produced larger estimates than monitoring or analytics, and dashboards alone leave interpretation and planning with the learner.
+- **Instructors.** Design for handover, not dependence. The authors frame the goal as transferring regulation to the learner, consistent with [[human-ai-collaboration|human-AI collaboration]], which matters when prompts are frequent enough to substitute for the learner's own planning.
+- **Administrators.** Evaluate tools on self-regulated learning, not achievement alone. The authors recommend that institutions include planning, monitoring, and reflection in procurement criteria and fund professional development that shows how AI supports those processes.
 
 ## Limitations
 

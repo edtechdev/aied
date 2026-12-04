@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [adult learning]
 ---
 
-> **Synthesis:** This PLS-SEM study of 434 in-service [[teacher-role|teachers]] in the Dominican Republic designs and psychometrically validates an extended [[technology-acceptance-model|Technology Acceptance Model]] (TAM) instrument for assessing teacher digital competence in integrating [[generative-ai|generative AI]] tools into curriculum planning. All 12 hypothesized paths were supported, and **behavioral intention emerged as the main predictor of digital competence** (β = 0.479), with [[self-efficacy|self-efficacy]] exerting the largest effect on perceived enjoyment (f² = 1.839). The model demonstrated strong reliability, convergent and discriminant validity, and good explanatory power (BI R² = 0.694; DC R² = 0.230), positioning behavioral intention as a strategic priority for [[teacher-ai-competency|teacher AI competency]] development.
+> **Synthesis:** This PLS-SEM study of 434 in-service [[teacher-role|teachers]] in the Dominican Republic designs and psychometrically validates an extended [[technology-acceptance-model|Technology Acceptance Model]] (TAM) instrument for assessing teacher digital competence in integrating [[generative-ai|generative AI]] tools into curriculum planning. All 12 hypothesized paths were supported, and **behavioral intention emerged as the main predictor of digital competence**, with [[self-efficacy|self-efficacy]] exerting the largest effect on perceived enjoyment. The model demonstrated strong reliability, convergent and discriminant validity, and good explanatory power, positioning behavioral intention as a strategic priority for [[teacher-ai-competency|teacher AI competency]] development.
 
 ## Core Finding
 

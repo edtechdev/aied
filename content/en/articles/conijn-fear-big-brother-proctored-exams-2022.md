@@ -26,7 +26,7 @@ Conijn, Kleingeld, Matzat, & Snijders (2022) provide the strongest empirical evi
 
 ## Key Findings
 
-- **Proctoring raises test anxiety.** Students in proctored online exams reported higher test anxiety than in non-proctored online exams (β = 0.60, p < 0.001); online exams generally raised anxiety vs. on-campus (β = 0.82). 38% of variance in test anxiety resided at the student level and 14% at the course level.
+- **Proctoring raises test anxiety.** Students in proctored online exams reported higher test anxiety than in non-proctored online exams, and online exams raised anxiety generally compared with on-campus exams. Most of the variation in reported anxiety sat with the individual student rather than with the course.
 - **No effect on cheating.** Proctoring had **no effect** on the temptation to cheat — directly challenging the integrity rationale for surveillance.
 - **No effect on exam difficulty or performance.** Proctoring did not change perceived difficulty or exam grades; the test-anxiety→performance negative relationship was not amplified by proctoring.
 - **Who is most anxious:** Female students, students with financial stress, and those lacking a dedicated study space or reliable technology reported higher test anxiety. **Internet literacy** and **environmental-structuring learning strategies** reduced anxiety.
@@ -34,10 +34,10 @@ Conijn, Kleingeld, Matzat, & Snijders (2022) provide the strongest empirical evi
 
 ## What this means for practice
 
-- **Assessment professionals.** Prefer less intrusive integrity assurance — limiting exam time, restricting access to already-completed questions, and randomizing question and answer order — over [[remote-proctoring|remote proctoring]], which raised test anxiety (β = 0.60, p < 0.001) while showing no effect on the temptation to cheat.
+- **Assessment professionals.** Prefer less intrusive integrity assurance — limiting exam time, restricting access to already-completed questions, and randomizing question and answer order — over [[remote-proctoring|remote proctoring]], which raised test anxiety while showing no effect on the temptation to cheat.
 - **Administrators.** Open on-campus study spaces with reliable internet during proctored exams and route support to the students carrying the highest anxiety burden — those with financial stress, low internet literacy, and weaker home study environments — since proctoring widens rather than narrows [[equity-in-ai-education|inequity]].
 - **Instructors.** Teach time management and environmental structuring explicitly and give students practice with the exam platform, because these learning strategies and skills are the ones associated with lower [[anxiety-and-stress|test anxiety]].
-- **Designers.** Build the alternative to surveillance into the [[assessment|assessment design]] itself, treating [[authentic-assessment|authentic assessment]] as the default where the integrity case for proctoring remains unproven.
+- **Assessment designers.** Build the alternative to surveillance into the [[assessment|assessment design]] itself, treating [[authentic-assessment|authentic assessment]] as the default where the integrity case for proctoring remains unproven.
 
 ## Limitations
 

@@ -25,14 +25,14 @@ foundations: [teacher-role, teacher-ai-competency]
 methods: [qualitative-research]
 ---
 
-> **Synthesis:** Walkington, Feng, Pruitt-Britton, Beauchamp and Lan watched 7 [[k-12|middle school]] mathematics teachers use [[generative-ai|ChatGPT]] to rewrite 143 [[curriculum-design|curriculum]] problems as [[personalized-learning|context-personalized tasks]] for their seventh graders, and analyzed the 558 prompts they wrote, the students' ratings, and three open-ended feedback questions (454, 449 and 446 responses). Personalization with a [[human-in-the-loop-ai|teacher in the loop]] happened at a broad grain size — a popular-culture topic area rather than a specific reference the student would recognize — while students asked for finer-grained, specific references. Teachers averaged 3.9 prompts (SD = 2.6) and about 4 minutes per problem, and their [[prompt-engineering|prompting]] was largely [[teacher-ai-competency|epistemic monitoring]]: fixing realism, age-appropriateness, readability and math structure, and catching inappropriate or biased outputs.
+> **Synthesis:** Walkington, Feng, Pruitt-Britton, Beauchamp and Lan watched 7 [[k-12|middle school]] mathematics teachers use [[generative-ai|ChatGPT]] to rewrite 143 [[curriculum-design|curriculum]] problems as [[personalized-learning|context-personalized tasks]] for their seventh graders, and analyzed the 558 prompts they wrote, the students' ratings, and three open-ended feedback questions (454, 449 and 446 responses). Personalization with a [[human-in-the-loop-ai|teacher in the loop]] happened at a broad grain size — a popular-culture topic area rather than a specific reference the student would recognize — while students asked for finer-grained, specific references. Teachers averaged just under four prompts and about four minutes per problem, and their [[prompt-engineering|prompting]] was largely [[teacher-ai-competency|epistemic monitoring]]: fixing realism, age-appropriateness, readability and math structure, and catching inappropriate or biased outputs.
 
 ## Key Findings
 
 1. **[[teacher-role|Teacher]]-in-the-loop personalization landed at a broad grain size.** Of 415 follow-up prompts, 19 gave only a general popular-culture topic area and 105 swapped in a specific reference the teacher chose, while 56 asked the model to choose a brand or reference itself.
 2. **Students wanted finer grain than their teachers supplied.** Of the open-ended feedback, 103 students said the problem needed no change and 30 said it should change without saying how; many of the rest asked for a specific reference swap rather than a new topic area.
-3. **Cost was about four minutes per problem.** Teachers used 558 prompts to write 143 problems, 3.9 prompts per problem (SD = 2.6), averaging 246 s (SD = 165.7 s), with teacher means from 2.0 to 5.5 minutes and 2.7 to 6.6 prompts.
-4. **Students were lukewarm on the results.** Mean interestingness was 2.46 (SD = 1.24) and mean rated closeness to their interests 2.53 (SD = 1.28) on the study's scale, with ratings peaking visually around 3–5 prompts and declining at higher prompt counts.
+3. **Cost was about four minutes per problem.** Teachers used 558 prompts to write 143 problems, roughly four prompts per problem and about four minutes of work each, with individual teachers ranging from about two to five and a half minutes and from under three to over six prompts.
+4. **Students were lukewarm on the results.** On the study's scale, students rated the problems only moderately interesting and only moderately close to their interests, with ratings peaking at around three to five prompts and declining at higher counts.
 5. **Most prompting was repair, not ideation.** Realism of the numbers and quantities drew 76 prompts, realism of the context 64, and brainstorming or research 45 — teachers were correcting generated problems more often than inventing new ones.
 6. **Teachers caught ethical problems themselves.** Six prompts addressed output that was inappropriate or biased, including problematic celebrities, a gender swap the model introduced, and a weight-tracking scenario; 27 addressed readability and 16 addressed math difficulty or clarity.
 7. **Students were not the realism check their teachers were.** Only 13 responses named an inaccurate context and 5 named inaccurate numbers, while most feedback stayed on surface features such as whether the reference was current.
@@ -57,10 +57,10 @@ For [[math-education|mathematics education]] specifically, the repair prompts ab
 
 ## What this means for practice
 
-- **Ask for the specific reference, not the topic area.** Teacher prompts at broad grain size produced tasks students rated as only moderately close to their interests, and student feedback asked for specific swaps.
-- **Budget for repair, not just generation.** Most follow-up prompts corrected realism, readability or math structure, so a workflow that stops at the first generated problem leaves the work undone.
-- **Keep an ethical check in the loop.** Six prompts caught inappropriate or biased output in this small sample, which is enough to show the failure mode exists.
-- **Do not promise large time savings yet.** The four-minute average comes from seven trained, observed teachers with no non-AI baseline, so it is a description rather than an efficiency finding.
+- **Instructors.** Ask for the specific reference, not the topic area. Teacher prompts at broad grain size produced tasks students rated as only moderately close to their interests, and student feedback asked for specific swaps.
+- **Instructors.** Budget for repair, not just generation. Most follow-up prompts corrected realism, readability or math structure, so a workflow that stops at the first generated problem leaves the work undone.
+- **Instructors.** Keep an ethical check in the loop. Six prompts caught inappropriate or biased output in this small sample, which is enough to show the failure mode exists.
+- **Program leaders.** Do not promise large time savings yet. The four-minute average comes from seven trained, observed teachers with no non-AI baseline, so it is a description rather than an efficiency finding.
 
 ## Limitations
 

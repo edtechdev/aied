@@ -20,10 +20,10 @@ For [[writing-education|writing education]], this represents a paradigm shift. T
 
 ## What this means for practice
 
-- **Designers.** Treat acceptance and editing cost as two separate design targets rather than one quality score — the two metrics come apart across models, with GPT-5.1 achieving the highest HAR overall while Gemini-2.5-Pro attained the lowest KED.
-- Log accept, edit, and reject decisions at paragraph granularity and report them by document position: paragraph-level acceptance rates rose monotonically from the front to the middle and back sections of articles across all evaluated models and interaction settings.
-- Tune proactivity thresholds to writing stage and domain; acceptance rates were consistently lower in Creative than in Scientific domains, so one threshold will over-suggest or under-suggest depending on the genre.
-- Model interaction history instead of treating each suggestion as stateless: moving from L1 to L2 yielded systematic gains in acceptance and reduced editing effort, and proactive collaboration lowered window switching and completion time for the 30 study participants.
+- **Program designers.** Treat acceptance and editing cost as two separate design targets rather than one quality score — the two metrics come apart across models, with GPT-5.1 achieving the highest HAR overall while Gemini-2.5-Pro attained the lowest KED.
+- **Researchers.** Log accept, edit and reject decisions at paragraph granularity and report them by document position: paragraph-level acceptance rates rose monotonically from the front to the middle and back sections of articles across all evaluated models and interaction settings.
+- **Program designers.** Tune proactivity thresholds to writing stage and domain; acceptance rates were consistently lower in Creative than in Scientific domains, so one threshold will over-suggest or under-suggest depending on the genre.
+- **Program designers.** Model interaction history instead of treating each suggestion as stateless: moving from L1 to L2 yielded systematic gains in acceptance and reduced editing effort, and proactive collaboration lowered window switching and completion time for the 30 study participants.
 
 ## Limitations
 

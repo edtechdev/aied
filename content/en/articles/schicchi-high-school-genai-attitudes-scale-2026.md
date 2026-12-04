@@ -32,11 +32,11 @@ ai_assist:
 ## Key Findings
 
 1. **Attitudes separate into three factors, not the two the study set out to probe.** The authors intended two latent dimensions, general AI use and ChatGPT integration; the solution returned readiness, expected benefit, and hands-on tool use.
-2. **The short scale is internally consistent enough for pilot work.** Alpha was 0.803 for Mindful AI Learning, 0.848 for Embracing AI Effects and 0.853 for LLM Learning Companion, with sampling adequacy of 0.833, RMSEA of 0.0428 and TLI of 0.970.
+2. **The short scale is internally consistent enough for pilot work.** Each of the three subscales reached reliability in the low to mid 0.8s, and the factor solution fit the data well on the usual adequacy and fit indices.
 3. **Interest is the highest-rated attitude and reliance the lowest.** Interest in experimenting with new educational technology averaged 3.58 against 2.14 for reliance ("I ask ChatGPT and avoid using the textbook") — curiosity without dependence.
 4. **Students see ChatGPT as useful but not as a person.** Usefulness averaged 3.46 against 2.29 for perceived human similarity, evidence that students keep a clear machine boundary.
-5. **Belief in AI's benefits is broad, uniform and only loosely tied to use.** Life, work and humanity beliefs clustered tightly (3.35, 3.32, 3.27) and correlated only 0.374 with the LLM factor, so optimism is not a proxy for adoption.
-6. **The factors are only weakly related, so attitudes need separate scores.** Correlations ran from 0.318 to 0.374, which argues against collapsing them into one attitude total.
+5. **Belief in AI's benefits is broad, uniform and only loosely tied to use.** Life, work and humanity beliefs clustered tightly together at similar mid-scale ratings and were only weakly related to the tool-use factor, so optimism is not a proxy for adoption.
+6. **The factors are only weakly related, so attitudes need separate scores.** Every pairwise correlation was weak, which argues against collapsing them into one attitude total.
 
 ## How the instrument was built
 
@@ -58,10 +58,10 @@ This is the paper's cautious but optimistic reception: curiosity and hope withou
 
 ## What this means for practice
 
-- **Instructors:** use the item set as a cheap pre-unit needs check across the three [[student-ai-interaction|student AI interaction]] domains; a class can be hopeful and still barely use it.
-- **Assessment professionals:** treat the scale as a pilot. Do not use its scores for program evaluation, placement or individual decisions until a new sample supports a confirmatory model and [[assessment-validity|construct validity]] checks.
-- **Administrators:** moderate familiarity alongside high interest points to structured [[ai-literacy|AI literacy]] provision rather than assumed fluency; the low reliance score argues against panic about textbook abandonment.
-- **Designers:** the human-similarity gap (2.29 against 3.46) suggests students accept a study tool that stays visibly a tool; tutor or companion personas are not what this sample asked for.
+- **Instructors.** Use the item set as a cheap pre-unit needs check across the three [[student-ai-interaction|student AI interaction]] domains; a class can be hopeful and still barely use it.
+- **Assessment designers.** Treat the scale as a pilot. Do not use its scores for program evaluation, placement or individual decisions until a new sample supports a confirmatory model and [[assessment-validity|construct validity]] checks.
+- **Administrators.** Moderate familiarity alongside high interest points to structured [[ai-literacy|AI literacy]] provision rather than assumed fluency; the low reliance score argues against panic about textbook abandonment.
+- **Program designers.** The human-similarity gap (2.29 against 3.46) suggests students accept a study tool that stays visibly a tool; tutor or companion personas are not what this sample asked for.
 
 ## Limitations
 

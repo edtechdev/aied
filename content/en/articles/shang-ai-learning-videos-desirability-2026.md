@@ -57,11 +57,11 @@ Two design limits matter for interpretation. The structural model codes the thre
 
 ## What this means for practice
 
-- **Instructors:** Choose the format against the outcome you want. Co-created videos produced the highest test performance while holding enjoyment and continuance intention at levels comparable to the other formats, so they suit tasks where ownership and knowledge construction matter.
-- **Instructors:** Use the structured formats when the goal is to lower the barrier. The branching and situated videos were perceived as more feasible, even though the differences among the three AI conditions did not reach significance.
-- **Designers:** [[scaffolding|Scaffold]] co-creation rather than dropping learners into the generator. Break the task into manageable steps, supply templates or prompt guides, and build in feedback so the technical burden does not consume the gain in concreteness.
-- **Designers:** Do not trade feasibility for desirability. High appeal without a clear path through the task leaves students motivated but without the performance gain.
-- **Administrators:** Fund AI video production as a design capability, not a replacement for teaching. The authors warn that heavy reliance on AI content risks losing emotional connection and eroding the teacher's role as facilitator.
+- **Instructors.** Choose the format against the outcome you want. Co-created videos produced the highest test performance while holding enjoyment and continuance intention at levels comparable to the other formats, so they suit tasks where ownership and knowledge construction matter.
+- **Instructors.** Use the structured formats when the goal is to lower the barrier. The branching and situated videos were perceived as more feasible, even though the differences among the three AI conditions did not reach significance.
+- **Program designers.** [[scaffolding|Scaffold]] co-creation rather than dropping learners into the generator. Break the task into manageable steps, supply templates or prompt guides, and build in feedback so the technical burden does not consume the gain in concreteness.
+- **Program designers.** Do not trade feasibility for desirability. High appeal without a clear path through the task leaves students motivated but without the performance gain.
+- **Administrators.** Fund AI video production as a design capability, not a replacement for teaching. The authors warn that heavy reliance on AI content risks losing emotional connection and eroding the teacher's role as facilitator.
 
 ## Limitations
 

@@ -1,6 +1,6 @@
 ---
 title: "Teaching beyond AI: Gamified problem-based formative assessment aligned with UNESCO AI competency frameworks"
-created: "2026-11-29T07:00:00-05:00"
+created: "2026-11-29T06:49:31-05:00"
 updated: "2026-11-29T07:00:00-05:00"
 type: article
 authors: ["Durrani, U.", "Akpinar, M.", "Al Naymat, G."]

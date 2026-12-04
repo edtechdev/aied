@@ -58,10 +58,10 @@ The third theme, performative adoption, explains a pattern that would otherwise 
 
 ## What this means for practice
 
-- **Instructors:** Map your tasks before adopting anything. Keep AI on planning, materials and administration where it returns time, and tell students plainly that movement diagnosis stays with you; confidence here followed usefulness, not encouragement.
-- **Faculty developers:** Run subject-specific sessions, not generic tool training, and design a first project where teachers see AI work with their own students, such as fitness testing or motion analysis. The useful question is not how to prompt but what this can do that my eyes and voice cannot.
-- **Administrators:** Audit where AI equipment and funding land. If the answer is the competitive squads, extend the allocation or expect the department to read adoption as somebody else's project.
-- **Researchers:** Test the proposed mechanism. The claim that peer demonstration outweighs institutional support needs a design comparing the two.
+- **Instructors.** Map your tasks before adopting anything. Keep AI on planning, materials and administration where it returns time, and tell students plainly that movement diagnosis stays with you; confidence here followed usefulness, not encouragement.
+- **Faculty developers.** Run subject-specific sessions, not generic tool training, and design a first project where teachers see AI work with their own students, such as fitness testing or motion analysis. The useful question is not how to prompt but what this can do that my eyes and voice cannot.
+- **Administrators.** Audit where AI equipment and funding land. If the answer is the competitive squads, extend the allocation or expect the department to read adoption as somebody else's project.
+- **Researchers.** Test the proposed mechanism. The claim that peer demonstration outweighs institutional support needs a design comparing the two.
 
 ## Limitations
 

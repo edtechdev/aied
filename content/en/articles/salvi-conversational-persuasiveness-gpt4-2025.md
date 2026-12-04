@@ -59,11 +59,11 @@ The authors read their result as warranting platform-level responses, writing th
 
 ## What this means for practice
 
-- **Instructors:** Treat tailored persuasion as the threat model when teaching [[critical-thinking|critical thinking]], not synthetic text alone. Participants here recognized an AI opponent in about three debates out of four and still shifted toward it more when they believed it was a machine.
-- **Instructors:** If you run AI debate or argument practice, disclose what the system can see about the student. The measured advantage came from ordinary demographic fields and one instruction, so a partner briefed on a learner's background is not a neutral sparring exercise.
-- **Designers:** Assume that demographic metadata exposed to a [[conversational-ai|conversational agent]] will be used persuasively. Keep an audit trail of what profile fields a dialogue system received, since the manipulation was invisible in the text itself.
-- **Researchers:** Report the direct briefed-versus-unbriefed contrast alongside the headline effect. It fell short of significance here, so the claim that personalization adds power is weaker than the claim that a briefed chatbot beats a human.
-- **Researchers:** Replicate with learners and learning outcomes before importing the effect into [[ai-ed-evaluation|AI ed evaluation]]. The authors' own account of the mechanism, a change in which issues are raised, is testable with transcript coding that this design did not attempt.
+- **Instructors.** Treat tailored persuasion as the threat model when teaching [[critical-thinking|critical thinking]], not synthetic text alone. Participants here recognized an AI opponent in about three debates out of four and still shifted toward it more when they believed it was a machine.
+- **Instructors.** If you run AI debate or argument practice, disclose what the system can see about the student. The measured advantage came from ordinary demographic fields and one instruction, so a partner briefed on a learner's background is not a neutral sparring exercise.
+- **Program designers.** Assume that demographic metadata exposed to a [[conversational-ai|conversational agent]] will be used persuasively. Keep an audit trail of what profile fields a dialogue system received, since the manipulation was invisible in the text itself.
+- **Researchers.** Report the direct briefed-versus-unbriefed contrast alongside the headline effect. It fell short of significance here, so the claim that personalization adds power is weaker than the claim that a briefed chatbot beats a human.
+- **Researchers.** Replicate with learners and learning outcomes before importing the effect into [[ai-ed-evaluation|AI ed evaluation]]. The authors' own account of the mechanism, a change in which issues are raised, is testable with transcript coding that this design did not attempt.
 
 ## Limitations
 

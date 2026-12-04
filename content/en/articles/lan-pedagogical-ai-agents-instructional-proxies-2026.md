@@ -68,9 +68,9 @@ Xiaokaibi's kernel is an oral-narration objective, four phases, on-topic branche
 
 ## What this means for practice
 
-- **Instructors:** Write the specification as teaching decisions, not prompts: one objective, the phase order, branch conditions, what counts as on-topic, and what the agent must never do. Test with ordinary, ambiguous, and off-task inputs before learners meet it.
-- **Instructional designers:** Keep one function per agent and add a coordinating agent rather than widening scope. Record which elements are the invariant kernel and which are surface adaptation, so a device change cannot quietly become a pedagogy change.
-- **Administrators:** Treat device availability as a design constraint, not a procurement detail. Fund the review time that fidelity requires, and let teachers suspend an agent whose behavior leaves its approved bounds.
+- **Instructors.** Write the specification as teaching decisions, not prompts: one objective, the phase order, branch conditions, what counts as on-topic, and what the agent must never do. Test with ordinary, ambiguous, and off-task inputs before learners meet it.
+- **Curriculum designers.** Keep one function per agent and add a coordinating agent rather than widening scope. Record which elements are the invariant kernel and which are surface adaptation, so a device change cannot quietly become a pedagogy change.
+- **Administrators.** Treat device availability as a design constraint, not a procurement detail. Fund the review time that fidelity requires, and let teachers suspend an agent whose behavior leaves its approved bounds.
 
 ## Limitations
 

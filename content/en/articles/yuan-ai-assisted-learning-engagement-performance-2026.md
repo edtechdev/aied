@@ -62,10 +62,10 @@ Partial mediation sounds like a finding about mechanism, but in a one-wave desig
 
 ## What this means for practice
 
-- **Instructors:** Design AI use for engagement, not access. Have students generate alternative explanations, find gaps in their understanding, compare output with course material and revise their answers, and treat self-rated improvement as a prompt to check rather than an outcome.
-- **Faculty developers:** Make verification explicit in assignment design — require students to justify an answer, name where AI output was wrong, and show what they changed — since the paper's own reading is that benefit depends on how output is checked.
-- **Administrators:** Pair tool access with task-level guidance on acceptable use and disclosure, discipline-specific examples, and evaluation criteria built on learning quality and equity rather than frequency of use or time saved.
-- **Researchers:** Report the direct path's interval in any single-survey mediation model, and ask whether its lower bound is meaningfully above zero before naming the result partial mediation.
+- **Instructors.** Design AI use for engagement, not access. Have students generate alternative explanations, find gaps in their understanding, compare output with course material and revise their answers, and treat self-rated improvement as a prompt to check rather than an outcome.
+- **Faculty developers.** Make verification explicit in assignment design — require students to justify an answer, name where AI output was wrong, and show what they changed — since the paper's own reading is that benefit depends on how output is checked.
+- **Administrators.** Pair tool access with task-level guidance on acceptable use and disclosure, discipline-specific examples, and evaluation criteria built on learning quality and equity rather than frequency of use or time saved.
+- **Researchers.** Report the direct path's interval in any single-survey mediation model, and ask whether its lower bound is meaningfully above zero before naming the result partial mediation.
 
 ## Limitations
 

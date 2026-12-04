@@ -24,16 +24,16 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Liu and colleagues tested a structural equation model of AI-related [[well-being|well-being]] among university faculty, drawing on a cross-sectional online survey of 523 respondents at one research-intensive Chinese university (502 valid responses, 96%). The model, built from social support theory and [[self-determination-theory|self-determination theory]], placed [[ai-literacy|AI literacy]] and technological [[self-efficacy|self-efficacy]] as mediators between perceived social and organizational support and AI well-being. Social support predicted AI literacy (β = 0.435) and technological self-efficacy (β = 0.272); organizational support predicted both (β = 0.217 and β = 0.281); AI literacy was by far the strongest predictor of well-being (β = 0.713) against a modest self-efficacy path (β = 0.082). Because every construct was [[self-report-measures|self-reported]] at one time point, the paths describe association rather than established causal direction.
+> **Synthesis:** Liu and colleagues tested a structural equation model of AI-related [[well-being|well-being]] among university faculty, drawing on a cross-sectional online survey of 523 respondents at one research-intensive Chinese university (502 valid responses, 96%). The model, built from social support theory and [[self-determination-theory|self-determination theory]], placed [[ai-literacy|AI literacy]] and technological [[self-efficacy|self-efficacy]] as mediators between perceived social and organizational support and AI well-being. Social and organizational support each predicted AI literacy and technological self-efficacy, with social support the stronger route to literacy and organizational support slightly the stronger route to confidence; AI literacy was by far the strongest predictor of well-being, against a modest self-efficacy path. Because every construct was [[self-report-measures|self-reported]] at one time point, the paths describe association rather than established causal direction.
 
 ## Key Findings
 
-- **Social support had the stronger link to AI literacy** — β = 0.435 (SE = 0.061, t = 7.590, p < 0.001), against β = 0.217 (SE = 0.064, t = 3.895, p < 0.001) for organizational support.
-- **Organizational support was slightly the stronger predictor of technological self-efficacy** — β = 0.281 (SE = 0.060, t = 4.614, p < 0.001), against β = 0.272 (SE = 0.056, t = 4.415, p < 0.001) for social support.
-- **AI literacy dominated the path to well-being** — β = 0.713 (SE = 0.039, t = 18.390, p < 0.001), while technological self-efficacy was significant but small — β = 0.082 (SE = 0.044, t = 2.174, p < 0.05).
-- **Supports reached well-being only indirectly** — standardized indirect effects of 0.332 for social support and 0.178 for organizational support, equal to their total effects, so no direct support-to-well-being path was estimated.
-- **The measurement model held up** — composite reliability from 0.881 to 0.966, average variance extracted from 0.644 to 0.851, and Cronbach's α from 0.921 to 0.966; Harman's single-factor test gave a first factor at 48.220%.
-- **Fit was good** — χ2/df = 2.84, GFI = 0.92, NFI = 0.96, IFI = 0.97, TLI = 0.97, CFI = 0.97, and RMSEA = 0.06.
+- **Social support had the stronger link to AI literacy.** Collegial support was the stronger predictor of faculty AI literacy, against a smaller but still significant path from organizational support.
+- **Organizational support was slightly the stronger predictor of technological self-efficacy.** Structured institutional provision edged out social support in its link to confidence with technology, though the two were close.
+- **AI literacy dominated the path to well-being.** Literacy was by far the strongest predictor of AI well-being, while technological self-efficacy was significant but small.
+- **Supports reached well-being only indirectly** — the effects ran through literacy and self-efficacy, which accounted for all of the total effect, so no direct support-to-well-being path was estimated.
+- **The measurement model held up** — every construct met the conventional reliability and convergent-validity thresholds, and Harman's single-factor test stayed below the level that would signal common method bias.
+- **Fit was good** — the model met conventional thresholds on every fit index the authors report, including a root-mean-square error of approximation within the usual acceptance range.
 
 ## How the study was run
 
@@ -51,10 +51,10 @@ The [[technology-acceptance-model|technology acceptance model]] tradition asks w
 
 ## What this means for practice
 
-- **Faculty developers.** Target AI literacy rather than tool confidence: the literacy path to well-being (β = 0.713) dwarfed the self-efficacy path (β = 0.082). Sessions should build conceptual understanding, ethical reasoning and [[pedagogy|pedagogical]] integration, not just hands-on fluency with tools.
-- **Institutional leaders.** Social and organizational support reached well-being only indirectly (0.332 and 0.178), so spending on infrastructure or collegial encouragement pays off through the competencies it actually produces — not as a direct well-being intervention.
-- **Department heads.** Social support carried the larger coefficient for AI literacy (β = 0.435), so peer collaboration and visible leadership encouragement are not soft extras alongside formal training.
-- **Program designers.** Read the two paths as complementary: organizational support slightly better predicted technological self-efficacy (β = 0.281), suggesting structured provision (infrastructure, policy, incentives) is the lever for confidence, while collegial networks are the lever for literacy.
+- **Faculty developers.** Target AI literacy rather than tool confidence: the literacy path to well-being dwarfed the self-efficacy path. Sessions should build conceptual understanding, ethical reasoning and [[pedagogy|pedagogical]] integration, not just hands-on fluency with tools.
+- **Administrators.** Social and organizational support reached well-being only indirectly, so spending on infrastructure or collegial encouragement pays off through the competencies it actually produces — not as a direct well-being intervention.
+- **Program leaders.** Social support carried the larger link to AI literacy, so peer collaboration and visible leadership encouragement are not soft extras alongside formal training.
+- **Program designers.** Read the two paths as complementary: organizational support slightly better predicted technological self-efficacy, suggesting structured provision (infrastructure, policy, incentives) is the lever for confidence, while collegial networks are the lever for literacy.
 
 ## Limitations
 

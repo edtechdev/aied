@@ -22,10 +22,10 @@ Proposes a four-component AI literacy framework for legal translation profession
 ## What this means for practice
 
 - **Instructors.** Sequence AI out of the early [[curriculum-design|curriculum]]: have students build core legal translation competence through human from-scratch translation before you introduce AI-assisted workflows.
-- Require an AI-or-human risk assessment as the first step of every assignment, in which students decide whether a task is safe to delegate and how much human intervention it needs.
-- Teach post-editing and verification as graded skills: have students detect [[hallucination-risk|hallucinations]], mistranslations, terminological inconsistencies, and breaches of legal drafting conventions in AI output, and name the automation-bias and illusion-of-quality pressures that make those errors easy to miss.
-- Move [[prompt-engineering|prompting]] instruction beyond zero-shot requests. In the author's pilot survey of 22 first-year MA students, most prompts were simple zero-shot or thinly contextualized requests and iterative interaction with the model was rare.
-- Invite practicing legal translators to discuss confidentiality, liability, and access-to-justice questions, so students see the professional judgment the strategic dimension requires rather than only technical operation.
+- **Instructors.** Require an AI-or-human risk assessment as the first step of every assignment, in which students decide whether a task is safe to delegate and how much human intervention it needs.
+- **Instructors.** Teach post-editing and verification as graded skills: have students detect [[hallucination-risk|hallucinations]], mistranslations, terminological inconsistencies, and breaches of legal drafting conventions in AI output, and name the automation-bias and illusion-of-quality pressures that make those errors easy to miss.
+- **Instructors.** Move [[prompt-engineering|prompting]] instruction beyond zero-shot requests. In the author's pilot survey of 22 first-year MA students, most prompts were simple zero-shot or thinly contextualized requests and iterative interaction with the model was rare.
+- **Instructors.** Invite practicing legal translators to discuss confidentiality, liability, and access-to-justice questions, so students see the professional judgment the strategic dimension requires rather than only technical operation.
 
 ## Limitations
 

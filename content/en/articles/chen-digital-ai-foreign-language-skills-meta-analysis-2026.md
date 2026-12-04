@@ -24,16 +24,16 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This meta-analysis pools 40 quasi-experimental and experimental studies published between 2014 and 2025, covering 3367 participants, to estimate the effect of digital and [[ai-technologies|AI technologies]] on foreign language [[language-learning|language learning]]. Using Hedges' g and a random-effects model, the pooled effect is 0.962 (95% CI 0.765 to 1.159), a large positive effect. The authors organize eight moderators with the Technology-Organization-Environment framework. Only three show significant between-group differences: [[research-methods-aied|research design]] (QB = 9.635, p < 0.01), intervention duration (QB = 15.179, p < 0.01) and the number of technologies used (QB = 19.132, p < 0.001). Language skill type, educational level, sample size, learning setting and technology type show no significant differences. Heterogeneity is high (Q = 263.122, I2 = 85.178), and publication-bias checks support the pooled figure (Orwin's fail-safe N = 5853; Egger's test p = 0.84465). The authors conclude that effectiveness cannot be attributed to a technology label or a skill category, and that longer or more tool-heavy interventions are not automatically better.
+> **Synthesis:** This meta-analysis pools 40 quasi-experimental and experimental studies published between 2014 and 2025, covering 3367 participants, to estimate the effect of digital and [[ai-technologies|AI technologies]] on foreign language [[language-learning|language learning]]. Using a random-effects model, the pooled effect is large and positive, just under one standard deviation. The authors organize eight moderators with the Technology-Organization-Environment framework. Only three show significant between-group differences: [[research-methods-aied|research design]], intervention duration and the number of technologies used. Language skill type, educational level, sample size, learning setting and technology type show no significant differences. Heterogeneity is high and well above the threshold the authors set for substantial variation, which is why the random-effects estimate is the reported one, and publication-bias checks support the pooled figure. The authors conclude that effectiveness cannot be attributed to a technology label or a skill category, and that longer or more tool-heavy interventions are not automatically better.
 
 ## Key Findings
 
-- Across 40 studies and 3367 participants, digital and AI technologies produced an overall pooled effect of 0.962 (95% CI 0.765 to 1.159, Z = 9.586, p = 0.000), which the authors classify as large.
-- Heterogeneity was high (Q = 263.122, I2 = 85.178, p = 0.000), above the 75% threshold the authors set for substantial variation, so the random-effects estimate is the reported one.
-- Research design moderated outcomes (QB = 9.635, p < 0.01): quasi-experimental studies reported g = 1.019 while true experiments reported g = 0.474.
-- Intervention duration moderated outcomes (QB = 15.179, p < 0.01) but not linearly: 5 to 8 weeks gave g = 1.112, 9 to 24 weeks g = 0.847, and under 2 weeks g = 0.163.
-- The number of technologies used moderated outcomes (QB = 19.132, p < 0.001), ranging from g = 0.882 for one tool to g = 2.205 for four, though only one study used four or five tools.
-- Writing showed the largest skill subgroup effect (g = 1.198) and reading the smallest (g = 0.747), yet skill type did not moderate effects (QB = 2.853).
+- Across 40 studies and 3367 participants, digital and AI technologies produced a large overall pooled effect, just under one standard deviation, which the authors classify as large.
+- Heterogeneity was high, well above the 75% threshold the authors set for substantial variation, so the random-effects estimate is the reported one.
+- Research design moderated outcomes: quasi-experimental studies reported roughly twice the effect of true experiments.
+- Intervention duration moderated outcomes, but not linearly: 5 to 8 weeks produced the largest effects, 9 to 24 weeks noticeably smaller ones, and under 2 weeks the smallest by far.
+- The number of technologies used moderated outcomes, with effects rising from one tool to four, though only one study used four or five tools.
+- Writing showed the largest skill subgroup effect and reading the smallest, yet skill type did not moderate effects.
 
 ## How the corpus was assembled
 
@@ -53,10 +53,10 @@ The funnel plot was asymmetric, and trim-and-fill estimated three missing studie
 
 ## What this means for practice
 
-- Select tools by instructional objective, learner proficiency and task type, since AI and general digital tools did not differ significantly (QB = 0.049).
-- Do not assume that longer interventions or more tools are better; the duration and tool-count patterns were non-linear, and several subgroups rest on one or two studies.
-- Read quasi-experimental effect estimates cautiously, as they ran more than twice the size of true-experiment estimates (g = 1.019 vs 0.474).
-- Pair adoption with data protection for learner records and attention to unequal access, the two risks the authors flag for technology-supported language learning.
+- **Instructors.** Select tools by instructional objective, learner proficiency and task type, since AI and general digital tools did not differ significantly.
+- **Curriculum designers.** Do not assume that longer interventions or more tools are better; the duration and tool-count patterns were non-linear, and several subgroups rest on one or two studies.
+- **Researchers.** Read quasi-experimental effect estimates cautiously, as they ran more than twice the size of true-experiment estimates.
+- **Administrators.** Pair adoption with data protection for learner records and attention to unequal access, the two risks the authors flag for technology-supported language learning.
 
 ## Limitations
 

@@ -62,11 +62,11 @@ The framing also inherits a measurement ambiguity. Higher BRIEF-A scores mean mo
 
 ## What this means for practice
 
-- **Instructors:** Screen for stress before restricting tools. If stress is doing most of the predictive work, a response aimed only at ChatGPT use addresses the weaker of the two signals; treat elevated stress and executive complaints as the primary reason to refer a student for support.
-- **Advisors:** Read BRIEF-A profiles as self-report, not diagnosis. A student reporting poor initiation or working memory is describing everyday difficulty that may reflect sleep, workload, anxiety, or depression. Use the profile to open a conversation, not to assign a cognitive label.
-- **Instructors:** Teach the displaced skill rather than banning the tool. The paper's own recommendation is workshops on managing academic stress and on using AI consciously, which fits a [[higher-ed|higher education]] setting better than blanket prohibition and targets the self-regulation gap the authors describe.
-- **Administrators:** Watch for compensatory use. Students who struggle to start work may be the heaviest users, so usage data alone will misidentify them as enthusiasts. Pair usage signals with [[assessment-validity|assessment validity]] evidence about what students can do unaided.
-- **Course designers:** Design tasks that keep the cognitive work visible. Where a course lets generative AI draft, it removes exactly the initiation and planning practice the paper worries about; staged drafts, oral defense of written work, and in-class retrieval tasks keep that practice in view.
+- **Instructors.** Screen for stress before restricting tools. If stress is doing most of the predictive work, a response aimed only at ChatGPT use addresses the weaker of the two signals; treat elevated stress and executive complaints as the primary reason to refer a student for support.
+- **Administrators.** Advisers reading BRIEF-A profiles should treat them as self-report, not diagnosis. A student reporting poor initiation or working memory is describing everyday difficulty that may reflect sleep, workload, anxiety, or depression. Use the profile to open a conversation, not to assign a cognitive label.
+- **Instructors.** Teach the displaced skill rather than banning the tool. The paper's own recommendation is workshops on managing academic stress and on using AI consciously, which fits a [[higher-ed|higher education]] setting better than blanket prohibition and targets the self-regulation gap the authors describe.
+- **Administrators.** Watch for compensatory use. Students who struggle to start work may be the heaviest users, so usage data alone will misidentify them as enthusiasts. Pair usage signals with [[assessment-validity|assessment validity]] evidence about what students can do unaided.
+- **Curriculum designers.** Design tasks that keep the cognitive work visible. Where a course lets generative AI draft, it removes exactly the initiation and planning practice the paper worries about; staged drafts, oral defense of written work, and in-class retrieval tasks keep that practice in view.
 
 ## Limitations
 

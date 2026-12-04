@@ -23,17 +23,17 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Guo, Lu, and Gao (2026) asked how teachers' [[ai-literacy|AI literacy]] relates to open education teaching in Chinese open universities, whether innovative behavior carries part of that relation, and whether school support conditions it. They collected a cross-sectional survey from teachers across 30 provinces on November 17-18, 2025, kept 512 of 535 responses (about 95.7%), and fitted a moderated mediation model with PROCESS Model 15 and 5,000 bootstrap samples. AI literacy predicted open education teaching directly (β = 0.432) and indirectly through innovative behavior (indirect effect 0.154, 95% CI [0.112, 0.198]). School support interacted negatively with both predictors, and the conditional indirect effect fell from 0.218 at one standard deviation below the mean to 0.042 and non-significant one standard deviation above (index of moderated mediation -0.088, 95% CI [-0.142, -0.045]). The design is single-wave and single-source, so causal order is not established and the comfort-zone explanation was never measured.
+> **Synthesis:** Guo, Lu, and Gao (2026) asked how teachers' [[ai-literacy|AI literacy]] relates to open education teaching in Chinese open universities, whether innovative behavior carries part of that relation, and whether school support conditions it. They collected a cross-sectional survey from teachers across 30 provinces on November 17-18, 2025, kept 512 of 535 responses (about 95.7%), and fitted a moderated mediation model with PROCESS Model 15 and 5,000 bootstrap samples. AI literacy predicted open education teaching directly and indirectly through innovative behavior. School support interacted negatively with both predictors, and the indirect path weakened as support rose, losing significance above the mean. The design is single-wave and single-source, so causal order is not established and the comfort-zone explanation was never measured.
 
 ## Key Findings
 
-1. AI literacy was strongly associated with innovative behavior, β = 0.542 (p < 0.001), the largest path in the model and the same value as their zero-order correlation.
-2. AI literacy also predicted [[open-education|open education]] teaching directly, β = 0.432 (p < 0.001), and innovative behavior predicted it at β = 0.284 (p < 0.001), so mediation was partial rather than complete.
-3. The indirect path through innovative behavior was 0.154, 95% CI [0.112, 0.198], which excludes zero and confirms Hypothesis 4.
-4. School support interacted negatively with AI literacy (β = -0.145, p < 0.01) and with innovative behavior (β = -0.162, p < 0.001) in predicting open education teaching, even though its own main effect on teaching was positive (β = 0.254 and β = 0.265).
-5. The conditional indirect effect was 0.218 [0.156, 0.292] at one standard deviation below mean support, 0.154 [0.094, 0.205] at the mean, and 0.042 [-0.015, 0.108] at one standard deviation above, where it lost significance.
-6. In a median split, the high-support subgroup (n = 248) showed no significant path from innovative behavior to teaching (β = 0.142, p > 0.05), while the low-support subgroup (n = 264) showed β = 0.455 (p < 0.001) and an adjusted R-squared of 0.492 against 0.385.
-7. Measurement held up: the four-factor model fit at chi-square/df = 2.14, RMSEA = 0.047, CFI = 0.965, with Cronbach's alpha of 0.974, 0.908, 0.943, and 0.960, and the first unrotated factor accounted for 36.4% of variance.
+1. AI literacy was strongly associated with innovative behavior, the largest path in the model and the same value as their zero-order correlation.
+2. AI literacy also predicted [[open-education|open education]] teaching directly, and innovative behavior predicted it too, so mediation was partial rather than complete.
+3. The indirect path through innovative behavior was significant, which confirms Hypothesis 4.
+4. School support interacted negatively with AI literacy and with innovative behavior in predicting open education teaching, even though its own main effect on teaching was positive.
+5. The indirect effect was strongest where support was low, smaller at the mean, and no longer significant where support was high.
+6. In a median split, the high-support subgroup showed no significant path from innovative behavior to teaching, while the low-support subgroup showed a strong path and considerably more explained variance.
+7. Measurement held up: the four-factor model fit well, all four scales were internally consistent, and the first unrotated factor accounted for over a third of the variance.
 
 ## A two-day census of one national system
 

@@ -13,7 +13,7 @@ methods: [meta-analysis-systematic-review]
 institutions: [change-management]
 ---
 
-> **Synthesis:** **In brief:** Teo, Scherer, Fung, and Fung meta-analyze 233 correlations from 32 studies (N = 16,977) to synthesize the factors shaping [[higher-ed|post-secondary]] students' adoption of AI. A three-level model yields moderate positive correlations for individual (r = 0.57), contextual (r = 0.53), and technological (r = 0.50) factors — no single category dominates — with usage intentions the strongest specific predictor (r = 0.64). The review argues the field over-relies on traditional [[technology-acceptance-model|technology acceptance]] models (TAM, UTAUT) and neglects AI-specific factors such as anthropomorphism and [[ethics|ethics]].
+> **Synthesis:** **In brief:** Teo, Scherer, Fung, and Fung meta-analyze 233 correlations from 32 studies (N = 16,977) to synthesize the factors shaping [[higher-ed|post-secondary]] students' adoption of AI. A three-level model finds moderate positive associations for individual, contextual, and technological factors — no single category dominates — with students' intentions to use a tool the strongest specific predictor. The review argues the field over-relies on traditional [[technology-acceptance-model|technology acceptance]] models (TAM, UTAUT) and neglects AI-specific factors such as anthropomorphism and [[ethics|ethics]].
 
 This [[meta-analysis-systematic-review|meta-analysis]] addresses the scattered evidence on why tertiary students adopt AI for learning. Synthesizing 233 correlations from 32 studies across 16,977 participants, the authors group predictors into individual, contextual, and technological factors and use a three-level correlated-effects model. The result is a balanced picture: individual (r = 0.57), contextual (r = 0.53), and technological (r = 0.50) factors all matter moderately, with usage intentions the single strongest predictor (r = 0.64). Notably, perceived risks and [[trust|trust]] showed weaker associations than expected. Large heterogeneity (I² > 98%) was partly explained by construct diversity and students' prior experience with AI.
 
@@ -22,17 +22,17 @@ The review's theoretical contribution is its critique of the field's reliance on
 ## Key Findings
 
 - **233 correlations from 32 studies (N = 16,977)** synthesized via a three-level correlated-effects meta-analysis.
-- **Moderate positive correlations** for individual (r = 0.57), contextual (r = 0.53), and technological (r = 0.50) factors — no single category dominates.
-- **Usage intentions are the strongest predictor** (r = 0.64); perceived risks and trust showed weaker associations.
-- **Large heterogeneity (I² > 98%)**, partly explained by construct diversity and students' AI experience.
+- **Moderate positive associations** for individual, contextual, and technological factors — no single category dominates.
+- **Usage intentions are the strongest predictor**; perceived risks and trust showed weaker associations.
+- **The studies disagree widely**, with a spread partly explained by construct diversity and students' AI experience.
 - **The field over-relies on TAM/UTAUT** and neglects AI-specific factors (anthropomorphism, ethics).
 - Practice implication: target specific constructs and adapt integration to students' experience levels.
 
 ## What this means for practice
 
-- **Instructors.** Target specific, measurable constructs rather than generic "AI acceptance": usage intentions were the strongest predictor of adoption (r = 0.64), so design integration around students' intent to use a tool for learning.
+- **Instructors.** Target specific, measurable constructs rather than generic "AI acceptance": usage intentions were the strongest predictor of adoption, so design integration around students' intent to use a tool for learning.
 - **Instructors.** Calibrate integration to students' prior AI experience, which moderated the association with individual factors — samples with at least some AI experience showed higher correlations than those with little, none, or unstated experience.
-- **Administrators.** Do not chase a single lever: individual (r = 0.57), contextual (r = 0.53), and technological (r = 0.50) factors all matter moderately with no category dominating, and the authors tie closing the theory gap to evidence-based policy.
+- **Administrators.** Do not chase a single lever: individual, contextual, and technological factors all matter moderately with no category dominating, and the authors tie closing the theory gap to evidence-based policy.
 - **Researchers.** Move past TAM and UTAUT: the review argues these frameworks predate modern intelligent systems and leave AI-specific factors — anthropomorphism, perceived intelligence, and [[ethics|ethical]] considerations — largely unexamined, so new studies should draw on AI-specific frameworks such as AIDUA.
 - **Instructors.** Do not assume trust is the binding constraint: perceived risk and [[trust|trust]] showed weaker associations than expected, which the authors attribute to measurement approaches that fail to capture the ethical dimensions of AI.
 

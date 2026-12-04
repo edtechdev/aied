@@ -1,6 +1,6 @@
 ---
 title: "Generative AI in Humanities Education: A Conceptual Framework for Academic Integrity and Critical Digital Literacy"
-created: "2026-11-17T06:55:00-05:00"
+created: "2026-11-17T06:03:44-05:00"
 updated: "2026-11-17T06:55:00-05:00"
 type: article
 authors: ["Stornaiuolo, A.", "Elkins, K."]
@@ -51,10 +51,10 @@ The framework also explains why humanities instructors have been the most likely
 
 ## What this means for practice
 
-- **Instructors:** assess the judgment, not the artifact. Ask for interpretive choices, warrants and revisions rather than a final polished product.
-- **Assessment designers:** build tasks where the student must evaluate a model-produced reading. That converts the tool from a threat into the object of study.
-- **Curriculum designers:** integrate critical digital literacy into existing humanities methods teaching rather than as a separate module.
-- **Administrators:** do not write integrity policy that depends on detection. The framework's premise is that the evidentiary route is closed.
+- **Instructors.** Assess the judgment, not the artifact. Ask for interpretive choices, warrants and revisions rather than a final polished product.
+- **Assessment designers.** Build tasks where the student must evaluate a model-produced reading. That converts the tool from a threat into the object of study.
+- **Curriculum designers.** Integrate critical digital literacy into existing humanities methods teaching rather than as a separate module.
+- **Administrators.** Do not write integrity policy that depends on detection. The framework's premise is that the evidentiary route is closed.
 
 ## Limitations
 

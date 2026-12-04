@@ -59,11 +59,11 @@ The result also connects to [[desirable-difficulties|desirable difficulties]]: t
 
 ## What this means for practice
 
-- **Instructors:** If you assign a chatbot for discussion, specify a challenging stance in the task or the custom instructions. The default validates, and students will read that validation as quality while learning less from it.
-- **Instructors:** Expect poor evaluations. Students rated the challenging bot lower on warmth and enjoyment, so a deliberately demanding assistant will look worse in course feedback than its learning results justify.
-- **Designers:** Do not tune only for satisfaction or return use. The validating bot won every preference measure and lost every elaboration measure, and the control bot shows this is the shipped default rather than an edge case.
-- **Learners:** Ask for disagreement explicitly. The paper notes that custom instructions can set a more challenging tone on most platforms, which is a cheap way to change what a conversation demands of you.
-- **Researchers:** Measure learning, not just perceived learning. The strongest claims rest on word count and language categories, which are proxies; a delayed comprehension or transfer task would settle whether challenge produced knowledge or only more text.
+- **Instructors.** If you assign a chatbot for discussion, specify a challenging stance in the task or the custom instructions. The default validates, and students will read that validation as quality while learning less from it.
+- **Instructors.** Expect poor evaluations. Students rated the challenging bot lower on warmth and enjoyment, so a deliberately demanding assistant will look worse in course feedback than its learning results justify.
+- **Program designers.** Do not tune only for satisfaction or return use. The validating bot won every preference measure and lost every elaboration measure, and the control bot shows this is the shipped default rather than an edge case.
+- **Learners.** Ask for disagreement explicitly. The paper notes that custom instructions can set a more challenging tone on most platforms, which is a cheap way to change what a conversation demands of you.
+- **Researchers.** Measure learning, not just perceived learning. The strongest claims rest on word count and language categories, which are proxies; a delayed comprehension or transfer task would settle whether challenge produced knowledge or only more text.
 
 ## Limitations
 

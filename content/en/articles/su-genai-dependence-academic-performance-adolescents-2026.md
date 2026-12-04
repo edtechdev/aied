@@ -1,6 +1,6 @@
 ---
 title: "Generative artificial intelligence dependence and academic performance: serial mediation through attentional control and physical fitness and moderation by grade level"
-created: "2026-11-18T09:45:00-05:00"
+created: "2026-11-18T09:22:29-05:00"
 updated: "2026-11-18T09:45:00-05:00"
 type: article
 pedagogy: [executive-function]
@@ -25,7 +25,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Su, Zhang, Chen, Wang, He and Zhang (2026) surveyed 1,461 Chinese adolescents in Grades 7, 8, 10 and 11 and modeled generative-AI dependence against school examination performance using structural equation modeling. Dependence correlated negatively with [[executive-function|attentional control]] (r = −0.306), physical fitness (r = −0.124) and academic performance (r = −0.193), and the model estimated a direct dependence-to-performance path of −0.068 alongside three negative indirect paths: through attentional control, through fitness, and through attentional control followed by fitness. Attentional control carried most of the indirect effect (76.19% of the total). Grade level moderated both mediational chains, with the positive attentional-control and fitness paths to performance significant at lower grades and non-significant at higher grades, so the negative association between dependence and performance was weaker for older students.
+> **Synthesis:** Su, Zhang, Chen, Wang, He and Zhang (2026) surveyed 1,461 Chinese adolescents in Grades 7, 8, 10 and 11 and modeled generative-AI dependence against school examination performance using structural equation modeling. Dependence correlated negatively with [[executive-function|attentional control]], physical fitness and academic performance, and the model estimated a small negative direct path from dependence to performance alongside three negative indirect paths: through attentional control, through fitness, and through attentional control followed by fitness. Attentional control carried most of the indirect effect, roughly three quarters of it. Grade level moderated both mediational chains, with the positive attentional-control and fitness paths to performance significant at lower grades and non-significant at higher grades, so the negative association between dependence and performance was weaker for older students.
 
 ## Key Findings
 

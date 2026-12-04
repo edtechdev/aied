@@ -59,7 +59,7 @@ The authors note that their findings contrast sharply with several X-based studi
 - **Instructors.** Build activities that keep the cognitive work with the student, since the highest-engagement criticisms targeted tasks where AI completes the thinking instead of supporting it.
 - **Administrators and institutions.** Publish clear, explicit AI-use policies; calls for transparency, [[privacy|privacy]] protection, and stated limits on institutional AI use recurred throughout the corpus.
 - **Policymakers.** Note that discussion volume grew while sentiment did not improve, even after major guidance from the U.S. Department of Education, a White House executive order, and UNESCO frameworks — suggesting that announcements alone do not shift public confidence.
-- **[[educational-technology-developers|Educational technology developers]].** Address the quality and reliability concerns users raise most often, such as biased, hallucinated, or inaccurate outputs, and be open about how data is used, since trust and perceived responsibility for these systems sit at the center of the discourse.
+- **Educational technology developers.** Address the quality and reliability concerns users raise most often, such as biased, hallucinated, or inaccurate outputs, and be open about how data is used, as [[educational-technology-developers|edtech developers]] should, since trust and perceived responsibility for these systems sit at the center of the discourse.
 
 ## Limitations
 

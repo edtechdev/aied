@@ -34,8 +34,8 @@ Evaluation combined automatic semantic metrics (BLEU, ROUGE-L, BERTScore, perple
 
 ## What this means for practice
 
-- **[[educational-technology-developers|Edtech designers]].** Choose the quantization level deliberately: 8-bit preserved semantic structure and coherence best, while the 4- and 5-bit models cut inference latency with only minimal degradation in instructional quality, so match bit width to the deployment hardware.
-- **Edtech designers.** Validate cultural acceptability with native speakers rather than relying on automatic metrics alone — the study paired BLEU, ROUGE-L, BERTScore, perplexity, and lexical diversity with human cultural assessment by native speakers.
+- **Educational technology developers.** For [[educational-technology-developers|deployment teams]], choose the quantization level deliberately: 8-bit preserved semantic structure and coherence best, while the 4- and 5-bit models cut inference latency with only minimal degradation in instructional quality, so match bit width to the deployment hardware.
+- **Educational technology developers.** Validate cultural acceptability with native speakers rather than relying on automatic metrics alone — the study paired BLEU, ROUGE-L, BERTScore, perplexity, and lexical diversity with human cultural assessment by native speakers.
 - **Institutions.** Treat the locally curated corpus as the unit of investment: fine-tuning used a 416,343-entry Nigerian Pidgin corpus scraped from BBC Pidgin and Prime9ja, showing that a low-resource language can be served without massive cloud infrastructure.
 - **Institutions.** Plan for constrained connectivity, since offline and low-bandwidth functionality is named as necessary to reach learners in under-resourced settings.
 

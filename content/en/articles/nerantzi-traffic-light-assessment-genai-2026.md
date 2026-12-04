@@ -1,6 +1,6 @@
 ---
 title: "A reflective conversation on assessment in the age of generative AI using the traffic light framework at the University of Leeds"
-created: "2026-11-16T09:00:00-04:00"
+created: "2026-11-16T07:34:23-05:00"
 updated: "2026-11-16T09:00:00-04:00"
 type: article
 authors: ["Nerantzi, C.", "Palfreyman, J.", "Pavlopoulou, M."]
@@ -52,11 +52,11 @@ Two institutional facts frame the discussion. The traffic light has been in plac
 
 ## What this means for practice
 
-- **A color code needs a written local definition, or it is not a policy.** Amber is the test case: if the rule is "allowed within rules set by the module leader," students in two modules are living under two policies and cannot generalize. A department that keeps a traffic light should publish, per module, what amber permits, what must be disclosed, and what evidence of use is expected.
-- **Assess the process, not only the artifact.** The concrete practices described here — an appendix documenting tool, task and purpose; a reflective component asking what worked and what did not; a podcast interview generated from the assignment and then listened to — all make the learning visible. They also make the work harder to outsource, because the student has to account for decisions.
-- **Model use before requiring it.** Both academics describe showing their own AI use, including in course and assessment design, as what built trust. A policy that students experience as policing while staff use tools quietly teaches the opposite of the transparency it asks for.
-- **Do not ban in the assignment what you encourage in the module.** The red category creates a split the authors find indefensible once [[reflection|reflective]] and process evidence is available. Where a task genuinely must be unaided, say why in terms of the competence being certified, as the paper does when it asks what a machine cannot do in seconds.
-- **Treat the framework as transitional.** The authors' own next step is a collaborative inquiry using the seven TaLAI principles, which is a reasonable template for a department: run the review as a structured inquiry with students in the room rather than as a communications refresh.
+- **Program leaders.** A color code needs a written local definition, or it is not a policy. Amber is the test case: if the rule is "allowed within rules set by the module leader," students in two modules are living under two policies and cannot generalize. A department that keeps a traffic light should publish, per module, what amber permits, what must be disclosed, and what evidence of use is expected.
+- **Assessment designers.** Assess the process, not only the artifact. The concrete practices described here — an appendix documenting tool, task and purpose; a reflective component asking what worked and what did not; a podcast interview generated from the assignment and then listened to — all make the learning visible. They also make the work harder to outsource, because the student has to account for decisions.
+- **Faculty developers.** Model use before requiring it. Both academics describe showing their own AI use, including in course and assessment design, as what built trust. A policy that students experience as policing while staff use tools quietly teaches the opposite of the transparency it asks for.
+- **Assessment designers.** Do not ban in the assignment what you encourage in the module. The red category creates a split the authors find indefensible once [[reflection|reflective]] and process evidence is available. Where a task genuinely must be unaided, say why in terms of the competence being certified, as the paper does when it asks what a machine cannot do in seconds.
+- **Program leaders.** Treat the framework as transitional. The authors' own next step is a collaborative inquiry using the seven TaLAI principles, which is a reasonable template for a department: run the review as a structured inquiry with students in the room rather than as a communications refresh.
 
 ## Limitations
 

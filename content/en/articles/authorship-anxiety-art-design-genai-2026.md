@@ -26,14 +26,14 @@ methods: [mixed-methods-research]
 ethics: [ai-use-disclosure]
 ---
 
-> **Synthesis:** He, Liu, Ye, Jiang, Li and Wang surveyed 2,441 [[generative-ai|generative AI]]-using students across 33 art and design institutions in China and interviewed 22 of them, asking whether [[creativity|authorship]] anxiety varies by field. It does not: authorship anxiety ranged only from 4.62 to 4.90 across seven disciplinary categories (F(6, 2,434) = 1.75, p = 0.105, η² = 0.004), and the fine-art versus pooled-design difference was d = −0.08. What differed was use — design students found GenAI more useful (d = −0.28) and used it more often (d = −0.39) — and the interviews explain the split: fine-art students grounded authorship in [[embodied-learning|embodied]] making and human imperfection, while design students located it in judgment, selection and control.
+> **Synthesis:** He, Liu, Ye, Jiang, Li and Wang surveyed 2,441 [[generative-ai|generative AI]]-using students across 33 art and design institutions in China and interviewed 22 of them, asking whether [[creativity|authorship]] anxiety varies by field. It does not: authorship anxiety stayed in a narrow band, from 4.62 to 4.90 on the scale, across seven disciplinary categories, with no reliable overall difference and a negligible fine-art-versus-design gap. What differed was use — design students found GenAI more useful and used it more often — and the interviews explain the split: fine-art students grounded authorship in [[embodied-learning|embodied]] making and human imperfection, while design students located it in judgment, selection and control.
 
 ## Key Findings
 
-1. **Authorship anxiety was flat across fields and institutions.** Means spanned 4.62 to 4.90 across seven categories, with no significant omnibus difference (F(6, 2,434) = 1.75, p = 0.105, η² = 0.004) and no detectable institution-level variance component.
-2. **Fine art and design were equivalent within a narrow band, not identical.** The contrast was d = −0.08 (cluster-robust p = 0.147), meeting an equivalence bound of ±d = 0.20 (p = 0.013) but not ±0.15 (p = 0.078) or ±0.10 (p = 0.315).
-3. **Design students rated GenAI more useful.** [[technology-acceptance-model|Perceived usefulness]] was higher in pooled design than in fine art (d = −0.28, cluster-robust p = 0.001, 95% CI [−0.403, −0.145]), one of only two contrasts that survived all four specifications.
-4. **Design students also used it more.** [[self-report-measures|Self-reported]] use frequency was the largest fine-art/design contrast (d = −0.39), and dependency differences (d = −0.18) were weaker, reaching significance under the bootstrap interval but not the cluster-robust test (p = 0.052).
+1. **Authorship anxiety was flat across fields and institutions.** Scores spanned 4.62 to 4.90 across seven categories, with no statistically significant difference between them and no detectable variation between institutions.
+2. **Fine art and design were equivalent within a narrow band, not identical.** The gap between the two fields was negligible, small enough to count as equivalent at a lenient bound but not at stricter ones.
+3. **Design students rated GenAI more useful.** [[technology-acceptance-model|Perceived usefulness]] was higher in pooled design than in fine art, a small but statistically reliable difference, and one of only two contrasts that survived all four specifications.
+4. **Design students also used it more.** [[self-report-measures|Self-reported]] use frequency was the largest fine-art/design contrast, while dependency differences were weaker, reaching significance under one inference method but not the stricter one.
 5. **Five of six constructs varied by field; authorship anxiety was the exception.** Creative agency, dependency, usefulness, [[anxiety-and-stress|AI anxiety]] and [[critical-thinking|critical evaluation]] all differed across the seven categories after Holm correction, while authorship anxiety did not.
 6. **The interviews produced two distinct authorial models.** Fine-art participants tied authorship to manual practice, emotional expression and imperfection ("it cannot paint my flaws"), while design participants treated AI as an execution system and authorship as control and decision rights.
 7. **The sample was large and clustered.** 2,441 students from 33 institutions, with design effects from 2.24 to 4.61 that reduced the effective sample size to between 530 and 1,089, which is why every comparison used institution-aware inference.
@@ -58,10 +58,10 @@ The caution is that the survey measured self-reported tendencies and the intervi
 
 ## What this means for practice
 
-- **Separate the anxiety question from the use question.** Concern about authorship was universal in this sample, so an assignment policy that assumes art students resist AI and design students embrace it is aimed at the wrong variable.
-- **Assess where each field locates authorship.** In design, assess selection, judgment and control over generated alternatives; in fine art, keep production-based assessment and permit AI in support tasks such as references and backgrounds.
-- **State the execution/conception line explicitly.** Students in both fields already use it verbally; writing it into the brief makes the rule they are applying visible and gradeable.
-- **Report equivalence properly when a difference is null.** If a program evaluates whether an [[educational-policy-ai|AI policy]] changed student attitudes across fields, a non-significant test alone will not show that the fields converged.
+- **Instructors.** Separate the anxiety question from the use question. Concern about authorship was universal in this sample, so an assignment policy that assumes art students resist AI and design students embrace it is aimed at the wrong variable.
+- **Assessment designers.** Assess where each field locates authorship. In design, assess selection, judgment and control over generated alternatives; in fine art, keep production-based assessment and permit AI in support tasks such as references and backgrounds.
+- **Instructors.** State the execution/conception line explicitly. Students in both fields already use it verbally; writing it into the brief makes the rule they are applying visible and gradeable.
+- **Researchers.** Report equivalence properly when a difference is null. If a program evaluates whether an [[educational-policy-ai|AI policy]] changed student attitudes across fields, a non-significant test alone will not show that the fields converged.
 
 ## Limitations
 

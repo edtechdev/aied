@@ -61,11 +61,11 @@ Ragab extends the concern from the design of controls to the consequences of fai
 
 ## What this means for practice
 
-- **Write the permitted and prohibited uses before deploying any tool.** Ragab's sequence starts with defining permitted and prohibited AI use at program and course level, then aligning assessments with measurable outcomes and establishing misconduct-review procedures.
-- **Treat every detector flag as the start of a human process.** Require corroborating evidence and an opportunity for the student to explain the work, since a 61.22% average false-positive rate makes automated penalties indefensible.
-- **Stage the verification points, and pilot before scaling.** Add secure supervised assessment at entry where appropriate, at designated progression points, at the end of each year and before graduation, and make the final one a condition of conferral; Ragab's pilot indicators include student understanding of AI policies, reported violation rates, faculty workload, appeal outcomes and stakeholder confidence.
-- **Do not let the exit examination stand alone.** Pair it with oral defenses, supervised demonstrations, portfolios and performance-based tasks, and evaluate each method's validity, cost and accessibility against program outcomes.
-- **Review outcomes for unequal effects.** Disaggregate [[assessment|assessment]] performance and appeal outcomes and publish correction channels, because students whose language and technology access differ from the assumed norm are the most exposed to false accusation.
+- **Program leaders.** Write the permitted and prohibited uses before deploying any tool. Ragab's sequence starts with defining permitted and prohibited AI use at program and course level, then aligning assessments with measurable outcomes and establishing misconduct-review procedures.
+- **Administrators.** Treat every detector flag as the start of a human process. Require corroborating evidence and an opportunity for the student to explain the work, since a 61.22% average false-positive rate makes automated penalties indefensible.
+- **Program designers.** Stage the verification points, and pilot before scaling. Add secure supervised assessment at entry where appropriate, at designated progression points, at the end of each year and before graduation, and make the final one a condition of conferral; Ragab's pilot indicators include student understanding of AI policies, reported violation rates, faculty workload, appeal outcomes and stakeholder confidence.
+- **Assessment designers.** Do not let the exit examination stand alone. Pair it with oral defenses, supervised demonstrations, portfolios and performance-based tasks, and evaluate each method's validity, cost and accessibility against program outcomes.
+- **Administrators.** Review outcomes for unequal effects. Disaggregate [[assessment|assessment]] performance and appeal outcomes and publish correction channels, because students whose language and technology access differ from the assumed norm are the most exposed to false accusation.
 
 ## Limitations
 

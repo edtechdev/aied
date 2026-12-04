@@ -24,16 +24,16 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Koduah and colleagues ask whether [[ai-literacy|AI literacy]] relates to [[learning-gains|academic performance]] among non-STEM students, and whether that relationship runs through perceived [[edtech-platform|LMS]] quality and [[online-teaching-and-learning|blended-learning]] satisfaction. In a cross-sectional survey of 432 non-STEM students at Kwame Nkrumah University of Science and Technology (KNUST), Ghana, AI literacy was strongly associated with perceived LMS quality (β = .814) and, more weakly, with academic performance (β = .222). LMS quality was not directly associated with performance (β = .074, p = .233), but the longer pathway through satisfaction was (β = .263, p < .001). The authors read AI literacy as a user-side capability whose academic value depends on the quality of the blended-learning experience it enables. The design supports association only, not cause.
+> **Synthesis:** Koduah and colleagues ask whether [[ai-literacy|AI literacy]] relates to [[learning-gains|academic performance]] among non-STEM students, and whether that relationship runs through perceived [[edtech-platform|LMS]] quality and [[online-teaching-and-learning|blended-learning]] satisfaction. In a cross-sectional survey of 432 non-STEM students at Kwame Nkrumah University of Science and Technology (KNUST), Ghana, AI literacy was strongly associated with perceived LMS quality and, more weakly, with academic performance. LMS quality was not directly associated with performance, but the longer pathway through blended-learning satisfaction was. The authors read AI literacy as a user-side capability whose academic value depends on the quality of the blended-learning experience it enables. The design supports association only, not cause.
 
 ## Key Findings
-1. AI literacy was strongly associated with perceived LMS quality (β = .814, t = 42.050, p < .001), the largest path in a model built from 432 non-STEM [[higher-ed|higher education]] students.
-2. AI literacy also showed a smaller positive association with academic performance (β = .222, p = .001), one of four of five direct paths supported by the analysis.
-3. Perceived LMS quality was strongly associated with blended-learning satisfaction (β = .604, p < .001), matching the information-systems logic that system quality precedes satisfaction.
-4. Blended-learning satisfaction was the strongest correlate of academic performance (β = .535, p < .001), whereas LMS quality alone was not associated with it (β = .074, p = .233).
-5. LMS quality did not independently mediate the AI literacy–performance link (β = .061, p = .236), but the sequential path through LMS quality and satisfaction did (β = .263, p < .001).
-6. The model explained moderate variance in academic performance (R² = .590) and substantially more in LMS quality (R² = .663); an importance–performance analysis flagged AI literacy as highest-importance but comparatively low-performing.
-7. All four constructs were self-reported; the direct AI literacy–performance path carried the smallest effect (f² = .030) against AI literacy's very large effect on LMS quality (f² = 1.963).
+1. AI literacy was strongly associated with perceived LMS quality, the largest path in a model built from 432 non-STEM [[higher-ed|higher education]] students.
+2. AI literacy also showed a smaller positive association with academic performance, one of four of five direct paths supported by the analysis.
+3. Perceived LMS quality was strongly associated with blended-learning satisfaction, matching the information-systems logic that system quality precedes satisfaction.
+4. Blended-learning satisfaction was the strongest correlate of academic performance, whereas LMS quality alone was not associated with it.
+5. LMS quality did not independently mediate the AI literacy–performance link, but the sequential path through LMS quality and satisfaction did.
+6. The model explained a moderate share of variance in academic performance and substantially more in LMS quality; an importance–performance analysis flagged AI literacy as highest-importance but comparatively low-performing.
+7. All four constructs were self-reported; the direct AI literacy–performance path carried the smallest effect, against AI literacy's very large effect on LMS quality.
 
 ## How AI literacy connects to performance
 The study's central move is to treat [[ai-literacy|AI literacy]] not as a technical skill set that directly lifts grades but as a user-side capability that shapes how students experience digital learning. AI literacy was the strongest correlate of perceived LMS quality (β = .814; f² = 1.963), a large association by the study's own thresholds, far exceeding its direct association with academic performance (β = .222; f² = .030). The authors connect this to [[technology-acceptance-model|technology-adoption]] accounts in which literate, confident users judge platforms as more usable and put more of their features to work. On the importance–performance map, AI literacy had the highest total effect on performance (.546) yet one of the lower performance scores (71.237), a gap the authors read as an argument for training rather than hardware alone. Because the design is a single cross-sectional survey, every one of these numbers describes association: AI literacy and perceived LMS quality move together, and the direction of influence is not identifiable.
@@ -46,10 +46,10 @@ The model explained substantial variance in perceived LMS quality (R² = .663) a
 
 ## What this means for practice
 
-- **Instructors.** Treat [[ai-literacy|AI literacy]] development as part of [[learning-design|course design]] rather than an optional add-on: it was the strongest associate of perceived LMS quality (β = .814), and importance–performance analysis flagged it as high-importance but underperforming.
-- **Instructors.** Invest in the satisfying parts of [[online-teaching-and-learning|blended delivery]] — timely feedback, well-structured materials, and student interaction — because satisfaction (β = .535) carried the association with performance that LMS quality alone did not.
-- **Administrators.** Pair any platform investment with AI literacy support instead of assuming a better LMS raises [[learning-gains|achievement]]; the direct LMS-quality–performance path was not significant (β = .074, p = .233).
-- **Policymakers.** Fold AI literacy into non-STEM curricula and address fair access to digital infrastructure, since the study frames literacy support as unequally distributed, particularly in resource-constrained contexts.
+- **Instructors.** Treat [[ai-literacy|AI literacy]] development as part of [[learning-design|course design]] rather than an optional add-on: it was the strongest associate of perceived LMS quality, and importance–performance analysis flagged it as high-importance but underperforming.
+- **Instructors.** Invest in the satisfying parts of [[online-teaching-and-learning|blended delivery]] — timely feedback, well-structured materials, and student interaction — because satisfaction carried the association with performance that LMS quality alone did not.
+- **Administrators.** Pair any platform investment with AI literacy support instead of assuming a better LMS raises [[learning-gains|achievement]]; the direct LMS-quality–performance path was not significant.
+- **Administrators.** Fold AI literacy into non-STEM curricula and address fair access to digital infrastructure, since the study frames literacy support as unequally distributed, particularly in resource-constrained contexts.
 - **Researchers.** Replicate the sequential mediation in STEM cohorts and across institutions; this [[research-methods-aied|design]] is one Ghanaian university and cannot establish temporal order.
 
 ## Limitations

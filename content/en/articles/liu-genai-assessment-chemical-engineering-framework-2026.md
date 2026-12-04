@@ -1,6 +1,6 @@
 ---
 title: "Generative AI and Assessment Redesign in Chemical Engineering Education: A Conceptual Framework for Learning Evidence"
-created: "2026-11-27T16:50:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T16:50:00-05:00"
 type: article
 published: "2026-11-14"

@@ -1,6 +1,6 @@
 ---
 title: "Artificial Intelligence in Teaching Evaluation: A Systematic Review of Validation Evidence, Bias and Human–AI Roles"
-created: "2026-11-17T06:35:00-05:00"
+created: "2026-11-17T06:03:44-05:00"
 updated: "2026-11-17T06:35:00-05:00"
 type: article
 authors: ["Xu, X.", "Majid, F.", "Lai, E.", "Zhang, S.", "Fukui, N.", "Ravishankar, J."]
@@ -49,10 +49,10 @@ The review's framing of human–AI roles matters here. If a model drafts a summa
 
 ## What this means for practice
 
-- **Administrators:** require validation evidence before an AI evaluation tool informs personnel decisions — reliability across raters and occasions, and differential performance by instructor group.
-- **Assessment professionals:** treat agreement with human raters as a starting point, not as validity. Two raters can agree and both be biased.
-- **Institutions:** publish the human–AI division of labor. Who sees the model output, at what stage, and what they can override.
-- **Researchers:** the 41 adjacent studies are the obvious place to add validation work rather than new models.
+- **Administrators.** Require validation evidence before an AI evaluation tool informs personnel decisions: reliability across raters and occasions, and differential performance by instructor group.
+- **Assessment designers.** Treat agreement with human raters as a starting point, not as validity. Two raters can agree and both be biased.
+- **Administrators.** Publish the human–AI division of labor: who sees the model output, at what stage, and what they can override.
+- **Researchers.** The 41 adjacent studies are the obvious place to add validation work rather than new models.
 
 ## Limitations
 

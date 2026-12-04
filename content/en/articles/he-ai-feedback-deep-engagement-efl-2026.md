@@ -61,10 +61,10 @@ All five constructs came from one questionnaire administered once, so the sequen
 
 ## What this means for practice
 
-- **Instructors:** Require an explicit uptake decision rather than a polished draft: have students compare each AI suggestion with their intended meaning and with earlier teacher or peer comments, then record what they accepted, changed or rejected and why.
-- **Course designers:** Ask for the reason separately from the rewrite. The student who under time pressure made a sentence look better could not explain the change, and that gap is the signal worth catching.
-- **Faculty developers:** AI literacy is a plausible lever on whether feedback use is experienced as control, but the interaction is provisional and untested as training; evaluate any critical-evaluation module against writing quality and observed revision, not against satisfaction.
-- **Researchers:** Pair repeated measures with interaction records and draft histories. Only designs that link what a student was shown, what they did with it, and how the text changed can separate perceived engagement from enacted revision.
+- **Instructors.** Require an explicit uptake decision rather than a polished draft: have students compare each AI suggestion with their intended meaning and with earlier teacher or peer comments, then record what they accepted, changed or rejected and why.
+- **Curriculum designers.** Ask for the reason separately from the rewrite. The student who under time pressure made a sentence look better could not explain the change, and that gap is the signal worth catching.
+- **Faculty developers.** AI literacy is a plausible lever on whether feedback use is experienced as control, but the interaction is provisional and untested as training; evaluate any critical-evaluation module against writing quality and observed revision, not against satisfaction.
+- **Researchers.** Pair repeated measures with interaction records and draft histories. Only designs that link what a student was shown, what they did with it, and how the text changed can separate perceived engagement from enacted revision.
 
 ## Limitations
 

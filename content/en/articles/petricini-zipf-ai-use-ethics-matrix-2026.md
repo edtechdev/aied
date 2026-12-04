@@ -39,11 +39,11 @@ Each quadrant implies a design intervention. Against Q4 dynamics the authors rec
 
 ## What this means for practice
 
-- Treat [[educational-policy-ai|AI policy]] as a relational act: state which uses are permitted, encouraged, discouraged or prohibited, explain the [[critical-thinking|reasoning]], and restate it in assignment descriptions and class discussion.
-- Design assessment so process is visible and gradable, since students' own ethical distinction tracks whether assignments reward process or product.
-- Address both axes together; guidance without assessment redesign can produce more sophisticated evasion rather than virtuous use.
-- Move from detection toward disclosure-based frameworks, which the authors frame as justice-informed because surveillance concentrates false-accusation risk.
-- Use the matrix diagnostically to find which axis a course is actually low on rather than defaulting to a rule change.
+- **Instructors.** Treat [[educational-policy-ai|AI policy]] as a relational act: state which uses are permitted, encouraged, discouraged or prohibited, explain the [[critical-thinking|reasoning]], and restate it in assignment descriptions and class discussion.
+- **Assessment designers.** Design assessment so process is visible and gradable, since students' own ethical distinction tracks whether assignments reward process or product.
+- **Program leaders.** Address both axes together; guidance without assessment redesign can produce more sophisticated evasion rather than virtuous use.
+- **Administrators.** Move from detection toward disclosure-based frameworks, which the authors frame as justice-informed because surveillance concentrates false-accusation risk.
+- **Instructors.** Use the matrix diagnostically to find which axis a course is actually low on rather than defaulting to a rule change.
 
 ## Limitations
 

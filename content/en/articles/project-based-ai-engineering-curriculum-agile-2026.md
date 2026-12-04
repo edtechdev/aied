@@ -59,11 +59,11 @@ The completion figures should be read as program-level outcomes rather than a co
 
 ## What this means for practice
 
-- **Put the AI inside the ceremonies, not in a separate module.** Have students use it for backlog refinement, architectural reasoning and test generation, and require a written justification of what was delegated.
-- **Keep at least one individual oral assessment.** When every artifact can be generated, an in-person check of foundational concepts is the only remaining evidence of understanding.
-- **Schedule reflection on human responsibility.** Specify in the project brief who owns acceptance criteria, risk trade-offs and accountability, and review those decisions at each sprint boundary.
-- **Teach the tool boundary explicitly.** If students personify the assistant, name the difference between a collaborator and a tool before team roles harden around it.
-- **For curriculum designers, budget project credits.** A program with AI content but fewer than 12 ECTS of project work is the pattern this paper argues against.
+- **Instructors.** Put the AI inside the ceremonies, not in a separate module. Have students use it for backlog refinement, architectural reasoning and test generation, and require a written justification of what was delegated.
+- **Assessment designers.** Keep at least one individual oral assessment. When every artifact can be generated, an in-person check of foundational concepts is the only remaining evidence of understanding.
+- **Instructors.** Schedule reflection on human responsibility. Specify in the project brief who owns acceptance criteria, risk trade-offs and accountability, and review those decisions at each sprint boundary.
+- **Instructors.** Teach the tool boundary explicitly. If students personify the assistant, name the difference between a collaborator and a tool before team roles harden around it.
+- **Curriculum designers.** Budget project credits. A program with AI content but fewer than 12 ECTS of project work is the pattern this paper argues against.
 
 ## Limitations
 

@@ -1,6 +1,6 @@
 ---
 title: "Experts, Avoiders, and In-Betweens: Creating a Quadrant Model for the Identification of Different LLM User Groups Within the Student Body"
-created: "2026-11-21T14:10:00-05:00"
+created: "2026-11-21T09:15:43-05:00"
 updated: "2026-11-21T14:10:00-05:00"
 type: article
 published: "2026"

@@ -36,7 +36,7 @@ Using Prolific, the authors surveyed ~1,750 U.S. professionals with hiring decis
 - **The substitution framing penalized applicants — especially high-GPA ones.** The strong framing was associated with decreased interview-likelihood scores and, more starkly, decreased willingness to negotiate salary; high-GPA applicants took significantly larger penalties on both margins regardless of race/sex — direct evidence that employers discount grade signals they believe AI may have produced, complementing prior findings that AI weakens cover-letter signal value.
 - **Post-interview margins matter.** The stronger salary effect suggests some of AI's cost to job seekers is borne *after* the interview stage — a margin resume-audit studies cannot observe by design.
 - **In-person testing was the only universally reassuring remedy.** While various factors allayed concerns for the mild-framing group, only in-person tests were selected by both treatment groups — respondents gravitated toward verifying the individual directly and relying less on the academic record.
-- **Randomization balance held.** Chi-square tests across education, organization size, industry, hiring frequency, degree requirements, GPA importance, and AI-use measures showed no detectable imbalance (p = 0.50–0.96), supporting clean treatment assignment.
+- **Randomization balance held.** Chi-square tests across education, organization size, industry, hiring frequency, degree requirements, GPA importance, and AI-use measures showed no detectable imbalance between treatment and control groups, supporting clean treatment assignment.
 
 ## What this means for practice
 

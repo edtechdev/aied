@@ -62,10 +62,10 @@ Breakdowns are the paper's corrective to affordance talk. The authors describe a
 
 ## What this means for practice
 
-- **Instructors:** Teach configuration, not just access — which role for which task, which modality fits conversation versus grammar or vocabulary work, and how to notice when a configuration has stopped serving the goal. A learner who can name the role they need can also judge whether the tool is still filling it.
-- **Designers:** Build monitoring into tasks that depend on correction accuracy. Writing correction and grammar explanation were the activities most associated with accuracy concerns, and learners are poorly placed to detect a wrong correction in a language they do not yet command.
-- **Learners:** Treat personalization as a maintenance obligation rather than a feature. Memory customisation produced the highest concern rate in the study, so setups that promise the most continuity also demand the most checking when context or platform conditions change.
-- **Researchers:** Pair self-report with process evidence. The corpus cannot show whether learners recognized a breakdown or adapted to it, so claims about [[metacognition|metacognitive]] gain need logs, think-alouds, or validated [[self-regulated-learning|self-regulation]] measures rather than retrospective posts.
+- **Instructors.** Teach configuration, not just access — which role for which task, which modality fits conversation versus grammar or vocabulary work, and how to notice when a configuration has stopped serving the goal. A learner who can name the role they need can also judge whether the tool is still filling it.
+- **Program designers.** Build monitoring into tasks that depend on correction accuracy. Writing correction and grammar explanation were the activities most associated with accuracy concerns, and learners are poorly placed to detect a wrong correction in a language they do not yet command.
+- **Instructors.** Teach learners to treat personalization as a maintenance obligation rather than a feature. Memory customisation produced the highest concern rate in the study, so setups that promise the most continuity also demand the most checking when context or platform conditions change.
+- **Researchers.** Pair self-report with process evidence. The corpus cannot show whether learners recognized a breakdown or adapted to it, so claims about [[metacognition|metacognitive]] gain need logs, think-alouds, or validated [[self-regulated-learning|self-regulation]] measures rather than retrospective posts.
 
 ## Limitations
 

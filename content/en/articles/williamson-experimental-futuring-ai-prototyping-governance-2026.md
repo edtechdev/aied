@@ -56,11 +56,11 @@ The paper's central conceptual claim is that experimental futuring amalgamates t
 
 ## What this means for practice
 
-- **School leaders and administrators.** Ask who owns the evidence a product pilot produces, whether participation gives you any leverage over how results are used, and whether joining a testbed fits your school's priorities or mainly supplies demonstrations for national scaling.
-- **Teachers.** Treat pilot participation as a change to working conditions as well as a tool trial: prototypes that require standardized, machine-readable materials respecify lesson planning and assessment, so negotiate what is expected to become routine.
-- **Policymakers.** Distinguish promissory evidence from validated effects. A "rapid" pipeline that reports promising signals is not a substitute for robust evaluation, and the paper argues it can secure consent for a single pathway while foreclosing alternatives.
-- **[[educational-technology-developers|EdTech developers]] and researchers.** Note the ethical gap the authors identify: live testing without oversight of functionality may affect students' and teachers' rights, and trials can render innovations unavailable for independent [[critical-thinking|critical evaluation]].
-- **Institutions.** Build in deliberation — participatory horizon scanning, future design, citizens' assemblies — so that choices about AI in schools are debated rather than settled by engineering demonstration.
+- **Administrators.** Ask who owns the evidence a product pilot produces, whether participation gives you any leverage over how results are used, and whether joining a testbed fits your school's priorities or mainly supplies demonstrations for national scaling.
+- **Instructors.** Treat pilot participation as a change to working conditions as well as a tool trial: prototypes that require standardized, machine-readable materials respecify lesson planning and assessment, so negotiate what is expected to become routine.
+- **Program leaders.** Distinguish promissory evidence from validated effects. A "rapid" pipeline that reports promising signals is not a substitute for robust evaluation, and the paper argues it can secure consent for a single pathway while foreclosing alternatives.
+- **Researchers.** Working with [[educational-technology-developers|EdTech developers]], note the ethical gap the authors identify: live testing without oversight of functionality may affect students' and teachers' rights, and trials can render innovations unavailable for independent [[critical-thinking|critical evaluation]].
+- **Administrators.** Build in deliberation — participatory horizon scanning, future design, citizens' assemblies — so that choices about AI in schools are debated rather than settled by engineering demonstration.
 
 ## Limitations
 

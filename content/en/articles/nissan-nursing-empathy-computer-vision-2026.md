@@ -26,17 +26,17 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Nissan and colleagues (2026) tested whether computer-vision algorithms can score the [[empathy|empathy]] that nursing students display in video-recorded [[simulation|simulation]], comparing algorithm outputs with two trained observers for 37 second- to fourth-year students at Ben-Gurion University. Observer-rated body gestures correlated strongly with the Empathy in Response Inventory total (r = 0.41 to 0.63), and the physical-contact algorithm agreed moderately with four observer measures (0.46 to 0.54, p < .01). Two algorithms failed: eye contact and heatmap showed no significant association with observer ratings, and the smile algorithm correlated *negatively* with three observer measures (−0.33 to −0.37) and with total empathy (r = −0.322). The authors read the smile result as evidence that a facial action without clinical context can mean the opposite of empathy — a patient in pain, a nervous student — which is the paper's most useful contribution.
+> **Synthesis:** Nissan and colleagues (2026) tested whether computer-vision algorithms can score the [[empathy|empathy]] that nursing students display in video-recorded [[simulation|simulation]], comparing algorithm outputs with two trained observers for 37 second- to fourth-year students at Ben-Gurion University. Observer-rated body gestures tracked the Empathy in Response Inventory total closely, and the physical-contact algorithm agreed moderately with four of the observer measures. Two algorithms failed: eye contact and heatmap showed no reliable association with observer ratings, and the smile algorithm moved in the *opposite* direction from three observer measures and from total empathy. The authors read the smile result as evidence that a facial action without clinical context can mean the opposite of empathy — a patient in pain, a nervous student — which is the paper's most useful contribution.
 
 **Relevance to [[ai-education|AI in Education]]:** Automated [[educational-measurement|measurement]] of empathy would make [[simulation|simulation]]-based assessment cheaper and more scalable, but this study shows the construct and the signal diverging in ways that matter for high-stakes use. It belongs with the [[sensor-and-gaze-analytics|sensor and gaze analytics]] literature on the inferential gap between behavior and internal state.
 
 ## Key Findings
 
-- **Observers agree with each other and with the construct.** The 12-item Empathy in Response Inventory (cognitive, affective and motivational subscales, 1–7) had α = 0.91, and the six-gesture observer scale had α = 0.93.
-- **Physical contact is the one algorithm that tracked observer judgment** — moderate positive correlations of 0.46 to 0.54 with four observer-reported measures (p < .01).
-- **Smiling was inversely related to rated empathy.** The smile algorithm correlated −0.33 to −0.37 with three observer measures and r = −0.322 with total empathy (p = .05).
-- **Eye contact and heatmap detection did not work.** Neither algorithm showed a significant association with observer assessments of body gestures.
-- **The sample was small and homogenous.** 37 students, 94.6% women, mean age 25.75, one simulation center, one scenario.
+- **Observers agree with each other and with the construct.** The 12-item Empathy in Response Inventory (cognitive, affective and motivational subscales) was highly reliable, and so was the six-gesture observer scale.
+- **Physical contact is the one algorithm that tracked observer judgment** — it agreed moderately with four observer-reported measures of body gestures.
+- **Smiling was inversely related to rated empathy.** The smile algorithm moved in the opposite direction from three observer measures and from total empathy, so more smiling went with lower rated empathy.
+- **Eye contact and heatmap detection did not work.** Neither algorithm showed a reliable association with observer assessments of body gestures.
+- **The sample was small and homogenous.** 37 students, 94.6% women, one simulation center, one scenario.
 
 ## How the study was run
 
@@ -52,10 +52,10 @@ The eye-contact failure is a different problem. The algorithm measured gaze geom
 
 ## What this means for practice
 
-- **Use vision models as a second reader, not an umpire.** Physical contact detection is the strongest candidate for triage or feedback, but every algorithm here needs human calibration before it touches a grade.
-- **Report the context the model cannot see.** A smile during a breaking-bad-news scenario and a smile during a greeting are not the same event, and a model without scenario context will conflate them.
-- **Validate against your own raters.** The pattern of agreement and disagreement is setting-specific; a pipeline validated in one simulation center should not be assumed to transfer.
-- **Prefer behavioral counts for formative feedback.** "You maintained close body position for most of the encounter" is defensible from the video; a single "empathy score" is not.
+- **Instructors.** Use vision models as a second reader, not an umpire. Physical contact detection is the strongest candidate for triage or feedback, but every algorithm here needs human calibration before it touches a grade.
+- **Assessment designers.** Report the context the model cannot see. A smile during a breaking-bad-news scenario and a smile during a greeting are not the same event, and a model without scenario context will conflate them.
+- **Assessment designers.** Validate against your own raters. The pattern of agreement and disagreement is setting-specific; a pipeline validated in one simulation center should not be assumed to transfer.
+- **Instructors.** Prefer behavioral counts for formative feedback. "You maintained close body position for most of the encounter" is defensible from the video; a single "empathy score" is not.
 
 ## Limitations
 

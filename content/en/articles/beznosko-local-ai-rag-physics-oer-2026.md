@@ -51,11 +51,11 @@ That makes it useful for a specific reader — an instructor or department techn
 
 ## What this means for practice
 
-- **Start with the data question, not the model.** If the reason for local inference is student records, the setup should be justified by what it keeps on the machine, and documented that way for review.
-- **Match model size to hardware before promising capability.** Pick the largest model the machine runs comfortably, and expect accuracy to fall as size drops.
-- **Audit the document set you retrieve from.** Materials with broken structure or inconsistent notation will surface as bad answers that look like model failures.
-- **Keep validation in the loop.** Generated quizzes and feedback should be treated as drafts, with the instructor's read as the quality gate.
-- **Do not cite a demonstration as an effect.** If a department adopts this, the useful evaluation is a small comparison — instructor time saved, error rate in generated items — not a satisfaction survey.
+- **Instructors.** Start with the data question, not the model. If the reason for local inference is student records, the setup should be justified by what it keeps on the machine, and documented that way for review.
+- **Instructors.** Match model size to hardware before promising capability. Pick the largest model the machine runs comfortably, and expect accuracy to fall as size drops.
+- **Instructors.** Audit the document set you retrieve from. Materials with broken structure or inconsistent notation will surface as bad answers that look like model failures.
+- **Instructors.** Keep validation in the loop. Generated quizzes and feedback should be treated as drafts, with the instructor's read as the quality gate.
+- **Researchers.** Do not cite a demonstration as an effect. If a department adopts this, the useful evaluation is a small comparison — instructor time saved, error rate in generated items — not a satisfaction survey.
 
 ## Limitations
 

@@ -16,18 +16,18 @@ confidence: high
 
 ## Key Findings
 
-- **AI anxiety correlates with lower motivation and poorer regulation:** AI anxiety was negatively correlated with emotion regulation (r=−0.172) and academic motivation (r=−0.175), whereas emotion regulation was positively correlated with academic motivation (r=0.457), all p<0.001.
-- **Emotion regulation partially mediates the path:** Bootstrap analysis (5,000 resamples) confirmed a significant negative indirect association between AI anxiety and academic motivation through emotion regulation (indirect effect=−0.076, 95% CI −0.108 to −0.047), with the direct path also remaining significant.
-- **Gender moderates the regulation–motivation link:** The positive association between emotion regulation and academic motivation was stronger among male students, making gender a boundary condition for this pathway.
-- **Weak and cautious use-duration signal:** Daily AI use showed only a weak positive correlation with academic motivation (r=0.053), interpreted cautiously given most students reported under one hour of use per day — exposure duration alone does not capture purpose or quality of AI [[student-engagement|engagement]].
-- **Practical implication for [[ai-literacy|AI literacy]] education:** Findings suggest AI literacy education should integrate emotion-regulation and [[metacognition|metacognitive]] support with differentiated, gender-aware learning assistance.
+- **AI anxiety correlates with lower motivation and poorer regulation.** Students who reported more AI anxiety also reported weaker emotion regulation and lower academic motivation, while students with stronger emotion regulation reported higher motivation — the strongest of the three links.
+- **Emotion regulation partially mediates the path.** A bootstrap test confirmed a significant negative indirect association between AI anxiety and academic motivation through emotion regulation, with the direct path also remaining significant.
+- **Gender moderates the regulation–motivation link.** The positive association between emotion regulation and academic motivation was stronger among male students, making gender a boundary condition for this pathway.
+- **Weak and cautious use-duration signal.** Daily AI use showed only a weak positive link to academic motivation, read cautiously given that most students reported under one hour of use per day — exposure duration alone does not capture purpose or quality of AI [[student-engagement|engagement]].
+- **Practical implication for [[ai-literacy|AI literacy]] education.** Findings suggest AI literacy education should integrate emotion-regulation and [[metacognition|metacognitive]] support with differentiated, gender-aware learning assistance.
 
 ## What this means for practice
 
-- **Instructors.** Treat AI anxiety as a motivational risk rather than a comfort issue: it correlated negatively with academic motivation (r = −0.175) and with emotion regulation (r = −0.172), both p < 0.001.
-- **Instructors.** Teach emotion-regulation, metacognitive, and [[self-efficacy|confidence]]-building strategies alongside AI literacy, because emotion regulation was the pathway linking anxiety to lower motivation (indirect effect = −0.076, 95% CI −0.108 to −0.047).
-- **Faculty developers.** Avoid one-size-fits-all support: the regulation–motivation association was stronger for male students (B = 0.519) than for female students (B = 0.358), so differentiate by student.
-- **Administrators.** Stop reading usage time as engagement: daily AI use correlated only weakly with motivation (r = 0.053), and 72.6 percent of these students used AI less than an hour a day.
+- **Instructors.** Treat AI anxiety as a motivational risk rather than a comfort issue: it went with lower academic motivation and weaker emotion regulation, both at conventional significance.
+- **Instructors.** Teach emotion-regulation, metacognitive, and [[self-efficacy|confidence]]-building strategies alongside AI literacy, because emotion regulation was the pathway linking anxiety to lower motivation.
+- **Faculty developers.** Avoid one-size-fits-all support: the regulation–motivation association was stronger for male students than for female students, so differentiate by student.
+- **Administrators.** Stop reading usage time as engagement: daily AI use correlated only weakly with motivation, and nearly three in four of these students used AI less than an hour a day.
 
 ## Limitations
 

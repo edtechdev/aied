@@ -30,7 +30,7 @@ verified: [citation, numbers, links]
 ## Key Findings
 
 1. **The platform unifies two pipelines behind one interface.** Question generation from objectives and knowledge-component extraction from an existing bank both run from a dashboard, accepting .xlsx, .csv and .json rather than the JSONL the underlying algorithm expects.
-2. **[[usability-research|Usability]] was strong for a first prototype.** Eight instructional designers completed both tasks in think-aloud sessions; SUS scores averaged 78.8 (SD = 10.3, range 65–92.5), a "B+" on the standard curved benchmark.
+2. **[[usability-research|Usability]] was strong for a first prototype.** Eight instructional designers completed both tasks in think-aloud sessions; SUS scores averaged 78.8, within a range of 65 to 92.5, a "B+" on the standard curved benchmark.
 3. **Seven of eight expected to adopt it.** Participants described wanting "a system better than generic [[generative-ai|ChatGPT]]", whose output they said produced trivial distractors at scale requiring item-by-item revision.
 4. **Cost scales with the deadline, not just the bank.** On a 576-question bank the engine cost \$1.98–4.11 and took 36–158 minutes; a fitted model over 17 production runs explained 97% of variance in completion time.
 5. **Small jobs are dominated by start-up.** A 64-question bank took 21 minutes on a single instance, 92% of it waiting for the instance to start, against 13% overhead for a full course bank.
@@ -51,10 +51,10 @@ The most practical finding is also the least glamorous: five participants notice
 
 ## What this means for practice
 
-- **Instructional designers:** Ask for steerability rather than autonomy. The designers in this study wanted to set difficulty, reading level and item type, and treated unconstrained generation as a source of trivial distractors.
-- **Educational technology developers:** Show provenance in the interface if you want institutional adoption. Trust was the explicit condition two participants set, and the prototype could not show why an item or component was produced.
-- **Educational technology developers:** Design for the first small job. Start-up overhead consumed most of a 64-question run, which is exactly the scale at which a new user forms an impression.
-- **Researchers:** Evaluate the workflow, not only the engine. This study's requirements — steerability, expressiveness, provenance, cost — come from users and would not appear in a benchmark of generated-item quality.
+- **Curriculum designers.** Ask for steerability rather than autonomy. The designers in this study wanted to set difficulty, reading level and item type, and treated unconstrained generation as a source of trivial distractors.
+- **Program designers.** Building the tool, show provenance in the interface if you want institutional adoption. Trust was the explicit condition two participants set, and the prototype could not show why an item or component was produced.
+- **Program designers.** Design for the first small job. Start-up overhead consumed most of a 64-question run, which is exactly the scale at which a new user forms an impression.
+- **Researchers.** Evaluate the workflow, not only the engine. This study's requirements — steerability, expressiveness, provenance, cost — come from users and would not appear in a benchmark of generated-item quality.
 
 ## Limitations
 

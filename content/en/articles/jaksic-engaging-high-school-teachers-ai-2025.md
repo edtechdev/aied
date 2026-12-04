@@ -1,6 +1,6 @@
 ---
 title: "Engaging High School Teachers with Artificial Intelligence Concepts, Applications, and Developments"
-created: "2026-11-16T09:30:00-04:00"
+created: "2026-11-16T07:34:23-05:00"
 updated: "2026-11-16T09:30:00-04:00"
 type: article
 authors: ["Jaksic, N.", "Ansaf, B.", "Massey, M."]
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Jaksic, Ansaf and Massey (2025) describe a one-day, hands-on [[professional-training|professional development]] workshop for nine high school teachers from two local school districts, built to change what teachers believe about artificial intelligence by showing them what it already does in their daily lives. The workshop ran from 9:00 to 12:00 and covered four modules: intelligent behaviors and systems, [[ethics|ethics]], six families of AI application (classification, recognition, memory, decision-making, optimization, prediction), and AI tools that support teaching. A pre-workshop survey found the group split on whether AI is a threat — 40 percent thought so, 20 percent did not, 40 percent were undecided — and unsure about what their students knew. The exit survey, whose percentages imply eight respondents, was uniformly positive: every teacher reported learning something new, all rated the workshop excellent or very good, and 12.5 percent declined to join a follow-on project, which the authors traced to that teacher having just taken an administrative post. One participant integrated AI content into a coding course, and one author went on to build a three-credit graduate elective, ED 537 AI in K-12 Education. The authors present this as a proof of concept for university-school partnership, and it is best read as one: nine self-selected teachers, same-day self-report, no comparison group.
+> **Synthesis:** Jaksic, Ansaf and Massey (2025) describe a one-day, hands-on [[professional-training|professional development]] workshop for nine high school teachers from two local school districts, built to change what teachers believe about [[ai-technologies|artificial intelligence]] by showing them what it already does in their daily lives. The workshop ran from 9:00 to 12:00 and covered four modules: intelligent behaviors and systems, [[ethics|ethics]], six families of AI application (classification, recognition, memory, decision-making, optimization, prediction), and AI tools that support teaching. A pre-workshop survey found the group split on whether AI is a threat — 40 percent thought so, 20 percent did not, 40 percent were undecided — and unsure about what their students knew. The exit survey, whose percentages imply eight respondents, was uniformly positive: every teacher reported learning something new, all rated the workshop excellent or very good, and 12.5 percent declined to join a follow-on project, which the authors traced to that teacher having just taken an administrative post. One participant integrated AI content into a coding course, and one author went on to build a three-credit graduate elective, ED 537 AI in K-12 Education. The authors present this as a proof of concept for university-school partnership, and it is best read as one: nine self-selected teachers, same-day self-report, no comparison group.
 
 ## Key Findings
 
@@ -53,10 +53,10 @@ The paper also functions as a curriculum artifact: it lists the module topics, t
 
 ## What this means for practice
 
-- **For faculty developers and outreach coordinators.** A three-hour session can move teachers from "AI is a threat" to "AI is a set of tools," and the cheapest lever is concrete everyday examples rather than technical instruction. The finding that teachers assumed AI tools were expensive is a recruitment argument: lead with free resources.
-- **For workshop designers.** Pair every concept with an application the teacher already uses, and reserve time for the question "what can I do Monday." The two items teachers valued most were resource discovery and a named person to contact, which are logistics as much as content.
-- **For K-12 curriculum leads.** The teaching-tools taxonomy is directly reusable: analytic AI for individualized plans, interactive assistants, functional support for students with special needs, and visual AI for accessibility. It gives teachers a way to see that some tools in their building already count as AI.
-- **For anyone planning to evaluate this kind of workshop.** Follow the teachers into their classrooms. This study can show that participants liked the workshop and reported learning; it cannot show that the one reported implementation, or any other, changed student learning.
+- **Faculty developers.** Run as outreach, a three-hour session can move teachers from "AI is a threat" to "AI is a set of tools," and the cheapest lever is concrete everyday examples rather than technical instruction. The finding that teachers assumed AI tools were expensive is a recruitment argument: lead with free resources.
+- **Program designers.** Pair every concept with an application the teacher already uses, and reserve time for the question "what can I do Monday." The two items teachers valued most were resource discovery and a named person to contact, which are logistics as much as content.
+- **Curriculum designers.** The teaching-tools taxonomy is directly reusable: analytic AI for individualized plans, interactive assistants, functional support for students with special needs, and visual AI for accessibility. It gives teachers a way to see that some tools in their building already count as AI.
+- **Researchers.** Anyone planning to evaluate this kind of workshop should follow the teachers into their classrooms. This study can show that participants liked the workshop and reported learning; it cannot show that the one reported implementation, or any other, changed student learning.
 
 ## Limitations
 

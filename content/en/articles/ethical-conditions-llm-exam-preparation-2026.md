@@ -19,9 +19,9 @@ page_kind: [evaluation]
 
 ## Key Findings
 
-- All three ethical dimensions are necessary conditions for forming the intention to use LLMs for exam preparation (moral equity d = 0.338, consequentialism d = 0.274, deontology d = 0.207, all p < 0.001).
-- Only consequentialism (β = 0.350) and deontology (β = 0.329) had significant sufficient effects on intention; moral equity did not (β = 0.108, p = 0.414).
-- Intention to use is both a necessary (d = 0.325) and a very strong sufficient predictor of actual use (β = 0.905, p < 0.001).
+- All three ethical dimensions — moral equity, consequentialism and deontology — are necessary conditions for forming the intention to use LLMs for exam preparation, with moral equity the strongest.
+- Only consequentialism and deontology were sufficient predictors of that intention; moral equity was not.
+- Intention to use is both a necessary and a very strong sufficient predictor of actual use.
 - Students apply multiple normative ethical frames rather than a single moral stance when deciding whether to adopt LLMs in assessment contexts.
 
 ## What this means for practice

@@ -25,10 +25,10 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **Fine-grained models win when generalizing to new students on known content.** In student-blocked cross-validation, Actionable Element ID achieved the best AFM performance (RMSE = 0.4083, AUC = 0.7617), almost tied with Item ID (RMSE = 0.4085), with both implementations agreeing on the ranking.
-2. **Semantic mid-level models win for new content.** In item-blocked cross-validation, Property ID + Exercise Type (Multi-skill) ranked first under AFM (RMSE = 0.4243), while fine-grained identifiers collapsed: Actionable Element ID fell from 1st to 17th (RMSE = 0.4447) because its KC values never recur across held-out elements.
-3. **Model fit and complexity criteria disagree.** Under AIC both AFM and PFA favored fine-grained models — Exercise ID (AIC = 151004.18) under AFM and Actionable Element ID (AIC = 148742.47) under PFA — but under AFM BIC the best model was Property ID + Exercise Type (Single-skill), BIC = 172952.26, while Actionable Element ID was penalized to BIC = 233856.01 because student and KC effects are estimated as fixed effects.
-4. **Learning dynamics are granularity-dependent.** Fine-grained models showed near-zero mean learning rates (Actionable Element ID µγ = 0.000; Item ID µγ = −0.001) partly from sparse repeated opportunities, while Exercise ID (µγ = 0.126) and Property ID + Exercise Type (Single-skill) (µγ = 0.058) showed positive practice signals.
+1. **Fine-grained models win when generalizing to new students on known content.** In student-blocked cross-validation, Actionable Element ID gave the best AFM performance, almost tied with Item ID, with both implementations agreeing on the ranking.
+2. **Semantic mid-level models win for new content.** In item-blocked cross-validation, Property ID + Exercise Type (Multi-skill) ranked first under AFM, while fine-grained identifiers collapsed: Actionable Element ID fell from first to seventeenth because its KC values never recur across held-out elements.
+3. **Model fit and complexity criteria disagree.** Under AIC both AFM and PFA favored fine-grained models — Exercise ID under AFM and Actionable Element ID under PFA — but under AFM BIC the best model was Property ID + Exercise Type (Single-skill), while Actionable Element ID was penalized because student and KC effects are estimated as fixed effects.
+4. **Learning dynamics are granularity-dependent.** Fine-grained models showed near-zero mean learning rates, partly from sparse repeated opportunities, while Exercise ID and Property ID + Exercise Type (Single-skill) showed positive practice signals.
 5. **Filtering for annotation coverage was substantial but concentrated.** Strict property mapping initially removed 45.7% of records; a newer annotation tool variant reduced this to 30.6%, with the combined label positive|statement alone accounting for 74.9% of excluded records.
 
 ## Representation choice is a modeling decision
@@ -51,10 +51,10 @@ Learning-rate and learning-curve analyses give a related diagnostic view. Near-z
 
 ## What this means for practice
 
-- **Choose granularity by the modeling task, not by tradition.** If the goal is predicting familiar items for new students, fine-grained item-level KCs are appropriate; if the system must sequence activities the learner has not seen, semantic mid-level KCs such as Property + Exercise Type generalize better (AFM item-blocked RMSE 0.4243 vs. 0.4447 for Actionable Element ID).
-- **Evaluate candidate KC models the way this study did, with student-blocked and item-blocked cross-validation side by side.** A model that wins only on student-blocked prediction may be memorizing item identifiers rather than tracking transferable knowledge, which matters for adaptive exercise selection.
-- **Expect fit criteria and cross-validation to disagree.** AIC, BIC, and learning rates answer different questions, and the BIC ranking depends on whether student and KC effects are fixed- or random-effects; report and interpret each within its own framework.
-- **Audit annotation-driven filtering before trusting semantic KCs.** The 45.7% initial record reduction and its concentration in a few frequent combined labels (positive|statement at 74.9% of exclusions) mean that coverage artifacts, not grammar topics, drove most of the filtering.
+- **Researchers.** Choose granularity by the modeling task, not by tradition. If the goal is predicting familiar items for new students, fine-grained item-level KCs are appropriate; if the system must sequence activities the learner has not seen, semantic mid-level KCs such as Property + Exercise Type generalize better (AFM item-blocked RMSE 0.4243 vs. 0.4447 for Actionable Element ID).
+- **Researchers.** Evaluate candidate KC models the way this study did, with student-blocked and item-blocked cross-validation side by side. A model that wins only on student-blocked prediction may be memorizing item identifiers rather than tracking transferable knowledge, which matters for adaptive exercise selection.
+- **Researchers.** Expect fit criteria and cross-validation to disagree. AIC, BIC, and learning rates answer different questions, and the BIC ranking depends on whether student and KC effects are fixed- or random-effects; report and interpret each within its own framework.
+- **Researchers.** Audit annotation-driven filtering before trusting semantic KCs. The 45.7% initial record reduction and its concentration in a few frequent combined labels (positive|statement at 74.9% of exclusions) mean that coverage artifacts, not grammar topics, drove most of the filtering.
 
 ## Limitations
 

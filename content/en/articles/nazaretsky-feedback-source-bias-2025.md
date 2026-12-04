@@ -24,15 +24,15 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Nazaretsky, Mejia-Domenzain, Swamy, Frej and Käser ask a narrow question with a practical consequence: does telling students who wrote their [[feedback|feedback]] change how they rate it? At EPFL, 472 students across six courses rated two variants of feedback on their own coursework, one from the teaching team and one generated with GPT-4.0, first without knowing the source and then again after it was revealed. Most could not reliably tell them apart: 287 out of 472 guessed correctly. In blind conditions the two variants scored almost the same. Once the label was disclosed, students lowered their ratings of the [[ai-feedback-quality|AI feedback]] and raised their ratings of the human feedback, with the fall statistically significant for Genuineness (authentic, sincere) but not for Objectivity or Usefulness. On credibility, human providers were rated 3.28 (σ = 0.77) against 2.25 (σ = 0.85) for AI, a medium effect (Cohen's d = 0.57). The bias the study documents attaches to the source, not to the text, which the authors kept deliberately comparable.
+> **Synthesis:** Nazaretsky, Mejia-Domenzain, Swamy, Frej and Käser ask a narrow question with a practical consequence: does telling students who wrote their [[feedback|feedback]] change how they rate it? At EPFL, 472 students across six courses rated two variants of feedback on their own coursework, one from the teaching team and one generated with GPT-4.0, first without knowing the source and then again after it was revealed. Most could not reliably tell them apart: 287 out of 472 guessed correctly. In blind conditions the two variants scored almost the same. Once the label was disclosed, students lowered their ratings of the [[ai-feedback-quality|AI feedback]] and raised their ratings of the human feedback, with the fall statistically significant for Genuineness (authentic, sincere) but not for Objectivity or Usefulness. On credibility, human providers were rated well above AI, a medium-sized gap on the same scale. The bias the study documents attaches to the source, not to the text, which the authors kept deliberately comparable.
 
 ## Key Findings
 
 1. **A within-subject experiment in real courses.** Four-hundred and seventy two EPFL students in six courses rated feedback on their own assignments in fall 2023, once blind to the source and once after disclosure.
-2. **Students could barely identify the source.** In total, 287 out of 472 guessed the feedback provider correctly. Only ICC1 (79% correct, n = 65) and ASE (80% correct, n = 70) beat chance after Bonferroni correction; AICC reached 54% and ADA 43%.
+2. **Students could barely identify the source.** In total, 287 out of 472 guessed the feedback provider correctly. Only two of the six courses beat chance once the comparison was corrected for multiple tests, at 79% and 80% correct; the others sat at or below 54%.
 3. **Blind ratings of the two variants were close.** Across Objectivity, Usefulness and Genuineness, students rated AI and human feedback similarly while blind, and the paper's companion quality analysis found the two variants comparable.
-4. **Disclosure moved ratings in opposite directions.** After the source was revealed, students increased scores for human feedback and decreased them for AI feedback. The decline was statistically significant for Genuineness (p < .01), the dimension measured by "authentic" and "sincere".
-5. **Credibility showed the clearest source effect.** Human providers were rated more credible (μ = 3.28, σ = 0.77) than AI (μ = 2.25, σ = 0.85), a medium effect (Cohen's d = 0.57), with human identity correlating positively with credibility (p < .001).
+4. **Disclosure moved ratings in opposite directions.** After the source was revealed, students increased scores for human feedback and decreased them for AI feedback. The decline was statistically reliable for Genuineness, the dimension measured by "authentic" and "sincere", and not for Objectivity or Usefulness.
+5. **Credibility showed the clearest source effect.** Human providers were rated more credible than AI by a medium-sized margin, and knowing that a provider was human raised credibility ratings.
 6. **Low-rated human feedback was read as AI.** Of 219 instances of human feedback seen as low quality, 205 were misperceived as AI and only 14 were correctly identified as human; of 325 AI feedback instances only 40 were misattributed to humans.
 
 ## How the experiment held content constant
@@ -50,8 +50,8 @@ The paper's companion quality analysis is what makes the pattern interpretable: 
 ## What this means for practice
 
 - **Instructors.** Do not assume acceptance follows quality. Feedback held comparable to the human version was rated lower once labeled AI, so resistance to an AI draft is not evidence that the draft is bad.
-- **Course teams.** Disclose that [[generative-ai|generative AI]] was used and what a human checked. The authors call concealing the source unethical and argue that transparency teaches students to recognize and handle AI errors.
-- **Designers.** Build student [[ai-literacy|AI literacy]] and [[feedback-literacy|feedback literacy]], since only six students mentioned the metacognitive value of feedback that the AI variant supplied more of.
+- **Instructors.** Disclose that [[generative-ai|generative AI]] was used and what a human checked. The authors call concealing the source unethical and argue that transparency teaches students to recognize and handle AI errors.
+- **Curriculum designers.** Build student [[ai-literacy|AI literacy]] and [[feedback-literacy|feedback literacy]], since only six students mentioned the metacognitive value of feedback that the AI variant supplied more of.
 - **Administrators.** Plan [[human-in-the-loop-ai|human-in-the-loop]] review rather than automatic delivery: the barrier documented here is perceptual, so pair AI drafts with human validation.
 
 ## Limitations

@@ -41,9 +41,9 @@ This article contributes empirical evidence to the knowledge base's [[feedback|f
 ## What this means for practice
 
 - **Instructors.** Supply structured prompt scaffolding (context, objective, role) rather than open GenAI access for peer feedback; only the scaffolded group excelled on rebuttal data and warrant and on addressing the opposing view.
-- **Instructional designers.** Require students to state which GenAI suggestions they adopt, modify, or reject and why, converting reliance into the critical judgment the [[scaffolding|scaffold]] is meant to build.
-- Prepare students for the neutral and negative feedback GenAI surfaces rather than avoiding it; in the scaffolded group those signals were productively paired with higher-order feedback content.
-- **Teacher educators.** Deploy GenAI as an evaluative scaffold in argumentation, where students otherwise struggle to produce rebuttals or treat criticism as a personal attack.
+- **Instructors.** Require students to state which GenAI suggestions they adopt, modify, or reject and why, converting reliance into the critical judgment the [[scaffolding|scaffold]] is meant to build.
+- **Instructors.** Prepare students for the neutral and negative feedback GenAI surfaces rather than avoiding it; in the scaffolded group those signals were productively paired with higher-order feedback content.
+- **Faculty developers.** Deploy GenAI as an evaluative scaffold in argumentation, where students otherwise struggle to produce rebuttals or treat criticism as a personal attack.
 
 ## Limitations
 

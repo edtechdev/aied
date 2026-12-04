@@ -1,6 +1,6 @@
 ---
 title: "Beyond Bilingual: Studying Quadrilingual Code-Switching with Conversational AI"
-created: "2026-11-17T09:40:00-05:00"
+created: "2026-11-17T09:29:14-05:00"
 updated: "2026-11-17T09:40:00-05:00"
 type: article
 authors: ["Bush, A.", "Minnaar, M.", "Sultan, S.", "Tashin, M. T. H.", "Bhatt, A.", "Aksoy, M."]
@@ -31,11 +31,11 @@ ai_assist:
 ## Key Findings
 
 - **English carried both conversations.** Two-thirds of participants (66.7%) named English as their preferred language with AI, against 59.5% naming Dutch for university and 73.8% naming Papiamentu/o for family.
-- **Topic moved language choice, unevenly.** Papiamentu/o and Spanish rose from 14.9% to 23.6% of messages overall; in GPT sessions alone the rise was 2.8% to 22.4% (pHolm = .0428), with no significant shift in Llama sessions.
+- **Topic moved language choice, unevenly.** Papiamentu/o and Spanish rose from 14.9% to 23.6% of messages overall; in GPT sessions alone the rise was 2.8% to 22.4% and statistically significant, with no significant shift in Llama sessions.
 - **Switching happened between turns, not inside them.** Only 1.6% to 3.2% of messages mixed languages — 13 instances in total, 12 of which paired English with another language from the repertoire.
 - **New questions triggered most switches.** Between 89% and 97% of detected switches across all four conversation datasets followed a chatbot turn that introduced a new question.
-- **No evidence that switching felt less comfortable with AI.** The AI-referenced comfort item averaged 2.93 against a 3.0 midpoint (p = .664), and the seven-item switching composite averaged 2.91 (p = .969).
-- **Familiarity with AI predicted less switching.** Each point of self-rated AI familiarity was associated with 1.26 fewer switches (b = −1.26, p = .018) in a model explaining 24% of variance.
+- **No evidence that switching felt less comfortable with AI.** Neither measure differed from the midpoint: the AI-referenced comfort item averaged 2.93 and the seven-item switching composite 2.91, both against a 3.0 midpoint.
+- **Familiarity with AI predicted less switching.** Each point of self-rated AI familiarity was associated with about one fewer switch, a relationship that held in the adjusted model, which explained about a quarter of the variance in switching.
 
 ## Four languages, two islands, one English opener
 
@@ -63,10 +63,10 @@ The behavioral evidence points to accommodation instead. More familiarity with A
 
 ## What this means for practice
 
-- **Instructors:** Ask students which language an AI tool actually handles before assigning work in it. The English default here tracked what students expected the system to do well, not what they preferred, so it can hide which language they would otherwise use.
-- **Instructors:** Treat turn-by-turn language change as normal in multilingual classrooms. Students who move between languages in a single conversation are not being inconsistent; they are matching language to topic.
-- **Designers:** Detect the language of every incoming turn rather than setting it once at session start, and say plainly which languages the system supports so users do not have to discover the limits by failing.
-- **Researchers:** Log conversations rather than relying on recall. The survey put switching below the midpoint (M = 2.91) while the transcripts showed it concentrated by topic and turn, so [[self-report-measures|self-report]] alone would have missed where and why it happened.
+- **Instructors.** Ask students which language an AI tool actually handles before assigning work in it. The English default here tracked what students expected the system to do well, not what they preferred, so it can hide which language they would otherwise use.
+- **Instructors.** Treat turn-by-turn language change as normal in multilingual classrooms. Students who move between languages in a single conversation are not being inconsistent; they are matching language to topic.
+- **Program designers.** Detect the language of every incoming turn rather than setting it once at session start, and say plainly which languages the system supports so users do not have to discover the limits by failing.
+- **Researchers.** Log conversations rather than relying on recall. The survey put switching just below the midpoint while the transcripts showed it concentrated by topic and turn, so [[self-report-measures|self-report]] alone would have missed where and why it happened.
 
 ## Limitations
 

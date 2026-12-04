@@ -55,11 +55,11 @@ The training claim rests on [[human-ai-collaboration|supervised practice]]: prob
 
 ## What this means for practice
 
-- **Move teaching-assistant hours from grading to probing.** The transition needs no new posts and can begin inside existing courses, with assistants running short sampled probes on reasoning and faculty reviewing consequential decisions.
-- **Write the competence framework before the probes.** Certification depends on a statement of what every graduate must do and which competences are certified without AI and which with it; without it, probing has no standard to score against.
-- **Separate the consultant from the certifier.** Assign consultation and certification to different people, and record and audit sampled sessions so decisions can be reviewed.
-- **Open supervised posts by demonstrated competence, not seniority.** Scope each post to framework areas the holder has been certified in, pay or credit it, and stage harder cases after feedback on easier ones.
-- **Treat personal paths as certifiable, not exempt.** A task agreed with an adviser can be probed against the common framework, which is what lets personalized learning sit inside a degree without lowering the standard.
+- **Instructors.** Move teaching-assistant hours from grading to probing. The transition needs no new posts and can begin inside existing courses, with assistants running short sampled probes on reasoning and faculty reviewing consequential decisions.
+- **Administrators.** Write the competence framework before the probes. Certification depends on a statement of what every graduate must do and which competences are certified without AI and which with it; without it, probing has no standard to score against.
+- **Administrators.** Separate the consultant from the certifier. Assign consultation and certification to different people, and record and audit sampled sessions so decisions can be reviewed.
+- **Administrators.** Open supervised posts by demonstrated competence, not seniority. Scope each post to framework areas the holder has been certified in, pay or credit it, and stage harder cases after feedback on easier ones.
+- **Program designers.** Treat personal paths as certifiable, not exempt. A task agreed with an adviser can be probed against the common framework, which is what lets personalized learning sit inside a degree without lowering the standard.
 
 ## Limitations
 

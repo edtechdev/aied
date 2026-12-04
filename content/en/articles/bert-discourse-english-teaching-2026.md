@@ -48,8 +48,8 @@ Feedback generation retrieves semantically similar high-scoring fragments (Sente
 
 - **Assessment designers.** Replace surface-feature scoring with sentence-pair discourse-relation classification; the fine-tuned model reached a mean F1 of at least 0.891 and accuracy of at least 0.902 on long essays.
 - **Instructors.** Deliver localized breakpoint reports instead of a global score so students see which sentence pair breaks coherence; teacher-judged adoption of the generated [[feedback|feedback]] ranged from 71.2% to 88.4%.
-- **Software developers.** Plan for CPU-only deployment: the system ran at roughly 521ms latency and 989MB peak memory per essay on an Intel i7-11800H.
-- Weight the loss function when the incoherent class is rare; weighted cross-entropy raised that class's F1 from about 0.31 to 0.78.
+- **Program designers.** Plan for CPU-only deployment: the system ran at roughly 521ms latency and 989MB peak memory per essay on an Intel i7-11800H.
+- **Program designers.** Weight the loss function when the incoherent class is rare; weighted cross-entropy raised that class's F1 from about 0.31 to 0.78.
 
 ## Limitations
 

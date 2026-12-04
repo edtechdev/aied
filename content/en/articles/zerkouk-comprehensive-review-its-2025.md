@@ -32,9 +32,9 @@ This review provides the most comprehensive mapping of the [[intelligent-tutorin
 
 | Claim in review | Supporting evidence in knowledge base | Contradictory evidence |
 |---|---|---|
-| ITS show mixed real-world effectiveness | [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] (only 20/818 papers meet causal standards) | [[llm-training-and-fine-tuning|EduQwen]] (96.52% benchmark, but benchmark ≠ classroom) |
+| ITS show mixed real-world effectiveness | [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] (few of the reviewed papers meet causal standards) | [[llm-training-and-fine-tuning|EduQwen]] (strong benchmark scores, but benchmark ≠ classroom) |
 | Need for stronger experimental rigor | [[educational-llm-alignment|Hardy & Kim]] (benchmark≠[[teacher-role|teaching]] quality) | — |
-| NLP advances for dialogue | [[huang-interpretable-knowledge-tracing-2026|Huang et al. (2026)]] (interpretable dialogue modeling) | [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] (multi-turn degradation: 17.7% → 77.8%) |
+| NLP advances for dialogue | [[huang-interpretable-knowledge-tracing-2026|Huang et al. (2026)]] (interpretable dialogue modeling) | [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] (sharp degradation as dialogue turns accumulate) |
 | [[affective-computing|Affective computing]] as advancement | [[affective-tutoring|MathBuddy]] (+23 points win rate) | [[hazra-safetutors-pedagogical-safety-2026|Hazra et al. (2026)]] (emotional risks, parasocial dependency) |
 | [[agentic-ai|Multi-agent]] architectures | [[agentic-workflows-education|Kamalov et al. (2026)]] (four paradigms), [[human-in-the-loop-ai|human-in-the-loop]] (MAIC) | [[golrang-propact-pair-programming-2026|ProPACT]] (effective but requires [[sensor-and-gaze-analytics|eye-track]]ing hardware) |
 
@@ -49,10 +49,10 @@ This review provides the most comprehensive mapping of the [[intelligent-tutorin
 ## What this means for practice
 
 - **Researchers.** State the tutoring principles a system is meant to enact before evaluating it, because the review finds many implementations driven by technical capability rather than pedagogical grounding, which leaves their behavior untraceable to any stated theory.
-- Design [[rct|RCT-quality]] studies that separate the effect of a specific ITS feature from confounds such as novelty, instructor quality, and student self-selection, and run them in real educational settings rather than laboratories.
-- Pre-register the design and report a unified set of key performance indicators, since evaluation methods ranging from user surveys to pre/post testing currently block comparison and reproducibility across studies.
-- Disaggregate outcomes by gender, socioeconomic background, and [[prior-knowledge|prior knowledge]] level; the review finds demographic disaggregation consistently absent from reported results.
-- **Designers.** Model metacognition, motivation, and affect alongside domain knowledge and embed [[learning-analytics|learning analytics]] from the first deployment, then treat benchmark scores as a starting point rather than evidence of classroom effectiveness and plan explicitly for [[curriculum-design|curriculum]] alignment, [[teacher-education|teacher training]], and LMS integration.
+- **Researchers.** Design [[rct|RCT-quality]] studies that separate the effect of a specific ITS feature from confounds such as novelty, instructor quality, and student self-selection, and run them in real educational settings rather than laboratories.
+- **Researchers.** Pre-register the design and report a unified set of key performance indicators, since evaluation methods ranging from user surveys to pre/post testing currently block comparison and reproducibility across studies.
+- **Researchers.** Disaggregate outcomes by gender, socioeconomic background, and [[prior-knowledge|prior knowledge]] level; the review finds demographic disaggregation consistently absent from reported results.
+- **Curriculum designers.** Model metacognition, motivation, and affect alongside domain knowledge and embed [[learning-analytics|learning analytics]] from the first deployment, then treat benchmark scores as a starting point rather than evidence of classroom effectiveness and plan explicitly for [[curriculum-design|curriculum]] alignment, [[teacher-education|teacher training]], and LMS integration.
 
 ## Limitations
 

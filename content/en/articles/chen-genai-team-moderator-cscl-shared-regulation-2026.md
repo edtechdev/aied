@@ -58,7 +58,7 @@ The limitation to hold alongside this is that equality is a distributional stati
 
 - **Instructors.** Decide whether the agent's job is content or process before adopting it, because the study's intervention was a process moderator and the content-support agent was held constant across conditions rather than tested as the treatment.
 - **Instructional designers.** Build the adaptivity into the regulation prompts rather than into the content delivery, since the comparison that produced the gains was adaptive versus static *regulation* scaffolding with content support present in both arms.
-- **[[teacher-role|teacher role]]** Keep the instructor's briefing and task set-up in the design; the intervention sat inside a structured 90-minute session with teacher-led framing, not in unstructured group time.
+- **Instructors.** Keep the [[teacher-role|instructor's]] briefing and task set-up in the design; the intervention sat inside a structured 90-minute session with teacher-led framing, not in unstructured group time.
 - **Researchers.** Use a both-arms-have-an-agent contrast when the claim is about a specific AI *function*, because an AI-versus-no-AI design cannot separate the function from the mere presence of a chatbot.
 - **[[assessment|Assessment designers]].** Read participation metrics as distributional rather than [[qualitative-research|qualitative]], and pair them with a discourse-structure analysis if the claim is about the quality of collaborative reasoning.
 

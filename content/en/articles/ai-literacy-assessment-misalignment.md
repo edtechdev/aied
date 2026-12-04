@@ -14,7 +14,7 @@ level: [k 12, higher ed]
 confidence: high
 sources: ['raw/papers/2601.06101.md']
 ---
-> **Synthesis:** Compares parallel self-report and objective-based measures of [[ai-literacy|AI literacy]] built inside the same Concept, Use, Evaluate, Ethics framework for 288 K-12 teachers, and finds the two barely agree. Correlations between the objective and [[self-report-measures|self-reported]] factors ranged from r = 0.07 to r = 0.24, and [[latent-profile-analysis|latent profile analysis]] found six profiles: 43 teachers rated themselves consistently high while scoring lower on the objective measure, 59 showed the opposite pattern, and the rest clustered near the mean or split by prior AI literacy experience.
+> **Synthesis:** Compares parallel self-report and objective-based measures of [[ai-literacy|AI literacy]] built inside the same Concept, Use, Evaluate, Ethics framework for 288 K-12 teachers, and finds the two barely agree. Correlations between the objective and [[self-report-measures|self-reported]] factors were weak throughout, ranging from negligible to modest, and [[latent-profile-analysis|latent profile analysis]] found six profiles: 43 teachers rated themselves consistently high while scoring lower on the objective measure, 59 showed the opposite pattern, and the rest clustered near the mean or split by prior AI literacy experience.
 
 ## Key Findings
 
@@ -33,7 +33,7 @@ The [[research-methods-aied|research]] responds to the widespread adoption of AI
 - **Faculty developers.** Do not place teachers into AI training from self-report alone. The self-report and objective-based factors were only weakly associated, so what teachers say about their AI skills is not a usable proxy for what they can demonstrate.
 - **Faculty developers.** Administer both instruments before and after training and read them as diagnostics of growth and calibration rather than summarizing them into one AI literacy score.
 - **Faculty developers.** Differentiate support by profile: teachers whose self-ratings outrun their performance (n = 43) need calibration against performance criteria, while the low–low group — found only among teachers without prior AI literacy learning experience (n = 102) — needs foundational experience first.
-- **Teachers.** Cross-check your confidence against a performance task before choosing an AI-focused professional development course; the underestimating profile (n = 59) shows that low self-ratings and near-average performance also occur.
+- **Instructors.** Cross-check your confidence against a performance task before choosing an AI-focused professional development course; the underestimating profile (n = 59) shows that low self-ratings and near-average performance also occur.
 - **Researchers.** Report self-report and objective measures separately rather than substituting one for the other, and treat prior AI literacy experience as a moderator: it was associated with fewer extreme mismatches, not uniformly higher self-ratings.
 
 ## Limitations

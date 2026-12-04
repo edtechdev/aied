@@ -17,16 +17,16 @@ sources: ['raw/papers/adaptive-intelligent-tutoring-primary-mathematics-2026.md'
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This field experiment isolates one adaptive mechanism, dynamic task difficulty, by comparing two versions of the same second-grade mathematics tutor. Both were built by the research team on the CTAT+TutorShop platform and were identical in content, interface, feedback, and spoken hints; they differed only in whether task selection followed a [[knowledge-tracing|Bayesian Knowledge Tracing]] mastery estimate. N = 132 second-grade students (mean age 7.66 years) were randomly assigned to the adaptive (n = 65) or non-adaptive (n = 67) version, practiced for 30 min, and completed paper-based pre- and posttests. Against the hypothesis, condition had no significant effect on posttest performance, F(1, 124) = 0.32, p = .574, and no effect on mental effort, subjective difficulty, or enjoyment. Exploratory analyses showed that non-adaptive students reached higher average mastery probabilities (M = 0.67 vs. M = 0.58, p = .006) and that conscientiousness moderated perceptions but not achievement.
+> **Synthesis:** A field experiment isolates one adaptive mechanism, dynamic task difficulty, by comparing two versions of the same second-grade mathematics tutor. Both were built by the research team on the CTAT+TutorShop platform and were identical in content, interface, feedback, and spoken hints; they differed only in whether task selection followed a [[knowledge-tracing|Bayesian Knowledge Tracing]] mastery estimate. N = 132 second-grade students (mean age 7.66 years) were randomly assigned to the adaptive (n = 65) or non-adaptive (n = 67) version, practiced for 30 min, and completed paper-based pre- and posttests. Against the hypothesis, the adaptive version produced no detectable difference in posttest performance, mental effort, subjective difficulty, or enjoyment. Exploratory log analyses showed non-adaptive students reaching higher average mastery probabilities, the reverse of the expected direction, and conscientiousness moderating perceptions but not achievement.
 
 ## Key Findings
 
-1. **Isolated difficulty adaptation gave no learning advantage.** With [[prior-knowledge|prior knowledge]] controlled, condition had no significant effect on posttest scores (F(1, 124) = 0.32, p = .574, η²p = .00).
-2. **Subjective experience was unchanged.** Mental effort (p = .938), subjective difficulty (p = .210), and enjoyment (p = .525) showed no condition effects.
-3. **Non-adaptive students progressed further.** Log data showed higher mastery probabilities in the non-adaptive condition (M = 0.67 vs. M = 0.58; F(1, 128) = 7.85, p = .006).
-4. **Prior knowledge dominated posttest performance.** Prior knowledge predicted posttest scores (F(1, 124) = 206.99, p < .001, η²p = .63), and the condition × prior knowledge interaction was not significant (p = .802).
-5. **Conscientiousness moderated perceptions only.** Condition effects on subjective difficulty (F(1, 115) = 4.39, p = .038) and enjoyment (F(1, 114) = 5.63, p = .019) appeared for conscientiousness, not achievement.
-6. **Progression, not adaptivity, tracked performance.** Adding mastery probability as a covariate yielded a condition effect (F(1, 122) = 5.42, p = .022, d = 0.46) the authors treat as non-causal.
+1. **Isolated difficulty adaptation gave no learning advantage.** With [[prior-knowledge|prior knowledge]] controlled, posttest scores did not differ detectably between conditions.
+2. **Subjective experience was unchanged.** Mental effort, subjective difficulty, and enjoyment showed no condition effects.
+3. **Non-adaptive students progressed further.** Log data showed higher mastery probabilities in the non-adaptive condition, roughly two-thirds against three-fifths.
+4. **Prior knowledge dominated posttest performance.** Prior knowledge strongly predicted posttest scores, and the interaction between condition and prior knowledge was not significant.
+5. **Conscientiousness moderated perceptions only.** Condition effects on subjective difficulty and enjoyment appeared for conscientiousness, not for achievement.
+6. **Progression, not adaptivity, tracked performance.** Adding mastery probability as a covariate yielded a condition effect that the authors treat as non-causal.
 
 ## What was compared, and how
 
@@ -43,8 +43,8 @@ Two exploratory analyses complicate the null result. Mastery-gated progression k
 ## What this means for practice
 
 - **Instructors.** A difficulty-adaptive tutor is not automatically better than a fixed sequence: posttest means were 10.30 (SD = 3.86) versus 9.98 (SD = 3.99), with no condition effect (p = .574).
-- **Instructional designers.** Choose progression logic deliberately: mastery gating held adaptive students at unsolved skills (M = 0.58), while non-adaptive students advanced further (M = 0.67).
-- **Designers.** For young learners, adapt the level of support rather than task difficulty: the authors recommend more [[scaffolding|scaffolding]], guidance, or hints when students struggle.
+- **Curriculum designers.** Choose progression logic deliberately: mastery gating held adaptive students at unsolved skills (M = 0.58), while non-adaptive students advanced further (M = 0.67).
+- **Program designers.** For young learners, adapt the level of support rather than task difficulty: the authors recommend more [[scaffolding|scaffolding]], guidance, or hints when students struggle.
 - **Researchers.** Do not read a condition effect from an intervention-derived covariate as causal; the d = 0.46 ANCOVA result is a signal about progression only.
 
 ## Limitations

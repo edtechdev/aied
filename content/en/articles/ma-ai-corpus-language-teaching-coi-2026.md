@@ -65,9 +65,9 @@ The authors' interpretation is that social network analysis and presence coding 
 
 ## What this means for practice
 
-- Design online professional development so that a low-stakes ice-breaker and explicit respect norms precede any technical task, because the case data tie early social presence to later willingness to report failures and test tools publicly.
-- Mix pre- and in-service teachers deliberately: the pre-service teacher in this study gained most in pedagogical language knowledge, while the in-service teachers gained most in learning and practice and contextual knowledge, so each group supplies what the other lacks.
-- Do not use post counts or centrality alone to judge participation or award credit; pair network metrics with interviews, lesson-plan revisions, and reflective tasks so reading-only participants are assessed on what they constructed.
+- **Faculty developers.** Design online professional development so that a low-stakes ice-breaker and explicit respect norms precede any technical task, because the case data tie early social presence to later willingness to report failures and test tools publicly.
+- **Program designers.** Mix pre- and in-service teachers deliberately: the pre-service teacher in this study gained most in pedagogical language knowledge, while the in-service teachers gained most in learning and practice and contextual knowledge, so each group supplies what the other lacks.
+- **Program leaders.** Do not use post counts or centrality alone to judge participation or award credit; pair network metrics with interviews, lesson-plan revisions, and reflective tasks so reading-only participants are assessed on what they constructed.
 
 ## Limitations
 

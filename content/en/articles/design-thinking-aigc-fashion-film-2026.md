@@ -25,15 +25,15 @@ technology: [generative-ai]
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Liu, Guo, Mu, Rao, Ni, Shen and You surveyed 409 first- and third-year students at three Chinese universities who had used [[generative-ai|AIGC tools]] in fashion film design projects, and tested whether [[design-thinking|design thinking mindset]] holds its five-dimensional structure across year groups. It did: the five dimensions formed a distinguishable, correlated structure with measurement invariance by year, and third-year students scored higher on all five latent means, from 0.622 for Empathy to 0.865 for Abductive Reasoning. The authors' argument is that [[creativity|generative capacity]] is not the same thing as design judgment, so a program that only teaches students to produce more alternatives leaves the mindset untested.
+> **Synthesis:** Liu, Guo, Mu, Rao, Ni, Shen and You surveyed 409 first- and third-year students at three Chinese universities who had used [[generative-ai|AIGC tools]] in fashion film design projects, and tested whether [[design-thinking|design thinking mindset]] holds its five-dimensional structure across year groups. It did: the five dimensions formed a distinguishable, correlated structure that held its meaning across year groups, and third-year students scored higher on all five, with the largest gap in abductive reasoning and the smallest in empathy. The authors' argument is that [[creativity|generative capacity]] is not the same thing as design judgment, so a program that only teaches students to produce more alternatives leaves the mindset untested.
 
 ## Key Findings
 
-1. **Five DTM dimensions held as a distinguishable structure.** Uncertainty and Risk, Empathy, Experimentation, Abductive Reasoning and Creative Confidence were modeled as correlated first-order factors over 16 items and fit well (CFI = 1.000, TLI = 1.004, RMSEA = 0.000, SRMR = 0.021), where a one-factor model did not (CFI = 0.779, RMSEA = 0.170).
+1. **Five DTM dimensions held as a distinguishable structure.** Uncertainty and Risk, Empathy, Experimentation, Abductive Reasoning and Creative Confidence were modeled as correlated factors over 16 items. That five-factor model fit the responses cleanly; collapsing them into a single factor did not.
 2. **The structure was comparable across year groups.** Measurement invariance testing supported comparison of latent means between first- and third-year students, which is what makes the year difference interpretable.
-3. **Third-year students had higher latent means on all five dimensions.** Standardized differences ran 0.718 (Uncertainty and Risk), 0.622 (Empathy), 0.721 (Experimentation), 0.865 (Abductive Reasoning) and 0.760 (Creative Confidence), all Holm-adjusted p < 0.001.
+3. **Third-year students had higher averages on all five dimensions.** Every gap was moderate to large, running from about two-thirds of a standard deviation upward, and all five survived adjustment for multiple comparisons.
 4. **Abductive reasoning and creative confidence showed the largest estimates.** The authors note that no formal contrast between dimension-specific differences was tested, so the ranking is descriptive.
-5. **Observed-score tests converged with the latent model.** Welch t tests on observed means were significant across all five dimensions after Holm adjustment, with Cohen's d from 0.594 to 0.719.
+5. **Raw scores told the same story as the latent model.** Comparing students' average scores directly, third-year students were higher on all five dimensions, and the differences held after correction for multiple comparisons.
 6. **University membership did not explain the year difference.** A sensitivity analysis adjusting for university shifted the year coefficients by roughly 1.3–3.5%, and all five remained significant.
 7. **The sample was balanced and clean.** 411 [[self-report-measures|questionnaires]] yielded 409 usable cases after excluding two straight-lined responses; 201 first-year and 208 third-year students, with no missing values on the 16 items.
 
@@ -57,10 +57,10 @@ The questionnaire measures self-reported tendencies, not observed design behavio
 
 ## What this means for practice
 
-- **Assess selection and justification, not output volume.** Generated alternatives are cheap now, so the gradeable work is the reasoning that picks among them and the audience reasoning behind the pick.
-- **Teach tolerance for uncertainty explicitly.** It was the dimension with one of the larger year differences (0.718), and it is coachable through briefs that leave the right answer genuinely open.
-- **Build abductive reasoning into studio critique.** The largest year difference was in forming plausible creative directions (0.865), which suggests critique time spent on "what could this become and why" rather than on execution quality.
-- **Do not read year differences as proof of [[curriculum-design|curriculum]] effect.** The design compares two cohorts at one time point; use a within-cohort pre/post or a longitudinal design to test whether the program causes the change.
+- **Instructors.** Assess selection and justification, not output volume. Generated alternatives are cheap now, so the gradeable work is the reasoning that picks among them and the audience reasoning behind the pick.
+- **Instructors.** Teach tolerance for uncertainty explicitly. It was one of the dimensions with the larger year difference, and it is coachable through briefs that leave the right answer genuinely open.
+- **Instructors.** Build abductive reasoning into studio critique. The largest year difference was in forming plausible creative directions, which suggests spending critique time on "what could this become and why" rather than on execution quality.
+- **Researchers.** Do not read year differences as proof of [[curriculum-design|curriculum]] effect. The design compares two cohorts at one time point; use a within-cohort pre/post or a longitudinal design to test whether the program causes the change.
 
 ## Limitations
 

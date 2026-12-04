@@ -63,11 +63,11 @@ Resource quality was checked twice. The blind panel found no difference in rank,
 
 ## What this means for practice
 
-- **Instructors:** treat ChatGPT as a tool for bounded planning tasks, such as generating practice questions or activity ideas, rather than as a lesson generator. The time saving in this trial came from that kind of use, and the teachers who used it most and knew the guidance best saved the most.
-- **Designers:** build guidance around a small set of concrete use cases with worked prompts, as the trial's guide did, and expect follow-up [[prompt-engineering|prompting]] to be rare unless it is taught explicitly. The report flags dialogic refinement of outputs as an area for further development.
-- **Administrators:** a workload case can be made at roughly 25 minutes per teacher per week, but it depends on staff actually adopting the tool. Only 38.6% of the ChatGPT arm met the compliance criteria, and use fell from 39% to 29% of lessons across the trial.
-- **Subject leaders:** check outputs against reliable sources, particularly when a teacher is using ChatGPT outside their subject confidence. The report notes this matters most for teachers who are less confident in the topic and therefore less able to spot an error.
-- **Researchers:** measure workload and resource quality together. A time saving is only interpretable alongside evidence that the materials stayed usable.
+- **Instructors.** Treat ChatGPT as a tool for bounded planning tasks, such as generating practice questions or activity ideas, rather than as a lesson generator. The time saving in this trial came from that kind of use, and the teachers who used it most and knew the guidance best saved the most.
+- **Program designers.** Build guidance around a small set of concrete use cases with worked prompts, as the trial's guide did, and expect follow-up [[prompt-engineering|prompting]] to be rare unless it is taught explicitly. The report flags dialogic refinement of outputs as an area for further development.
+- **Administrators.** A workload case can be made at roughly 25 minutes per teacher per week, but it depends on staff actually adopting the tool. Only 38.6% of the ChatGPT arm met the compliance criteria, and use fell from 39% to 29% of lessons across the trial.
+- **Curriculum designers.** Acting as a subject leader, check outputs against reliable sources, particularly when a teacher is using ChatGPT outside their subject confidence. The report notes this matters most for teachers who are less confident in the topic and therefore less able to spot an error.
+- **Researchers.** Measure workload and resource quality together. A time saving is only interpretable alongside evidence that the materials stayed usable.
 
 ## Limitations
 

@@ -1,6 +1,6 @@
 ---
 title: "EGS: A Complementary Safety Framework for Educational LLMs"
-created: "2026-11-18T09:35:00-05:00"
+created: "2026-11-18T09:22:29-05:00"
 updated: "2026-11-18T09:35:00-05:00"
 type: article
 technology: [llm, generative-ai]

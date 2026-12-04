@@ -45,10 +45,10 @@ Subjectification, the domain Biesta treats as central, appeared as personally me
 
 ## What this means for practice
 
-- Do not reduce AI education to technical skills alone; make the "why" explicit so that competencies acquire context from socialization and subjectification rather than standing as ends in themselves.
-- Support [[teacher-role|teachers]] in connecting students' AI skills with responsibility, [[ethics|ethics]], and personal [[agency|agency]], and deliberately plan space for subjectification in classroom work.
-- Design professional learning that addresses both the "how" and the "why", complementing technical frameworks such as [[tpack|TPACK]] with sustained attention to educational purpose.
-- Treat the three domains as contextual judgment rather than a prescriptive template: reflection takes more mediated forms in [[early-childhood-elementary-ai-education|early childhood]] and more societally oriented forms in later schooling.
+- **Curriculum designers.** Do not reduce AI education to technical skills alone; make the "why" explicit so that competencies acquire context from socialization and subjectification rather than standing as ends in themselves.
+- **Program leaders.** Support [[teacher-role|teachers]] in connecting students' AI skills with responsibility, [[ethics|ethics]], and personal [[agency|agency]], and deliberately plan space for subjectification in classroom work.
+- **Faculty developers.** Design professional learning that addresses both the "how" and the "why", complementing technical frameworks such as [[tpack|TPACK]] with sustained attention to educational purpose.
+- **Curriculum designers.** Treat the three domains as contextual judgment rather than a prescriptive template: reflection takes more mediated forms in [[early-childhood-elementary-ai-education|early childhood]] and more societally oriented forms in later schooling.
 
 ## Limitations
 

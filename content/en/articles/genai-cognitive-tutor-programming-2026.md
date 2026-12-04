@@ -15,7 +15,7 @@ audience: [instructors, curriculum designers, researchers]
 level: [higher ed]
 ---
 
-> **Synthesis:** Aquino Vara and Encarnación Valentín examine whether [[generative-ai|generative AI]] tools serve as an effective informal tutor or encourage uncritical [[cognitive-offloading|cognitive offloading]] in novice programming education. In a pilot study of 38 early-cycle Information Systems technical students at SENATI (Peru), a 20-item Likert questionnaire measured GenAI usage (functional and critical-reflective) and programming learning (conceptual understanding, [[problem-solving|problem-solving]], autonomy, confidence, global perception). Spearman rank correlation across 36 complete records found a strong, significant positive association (rs=0.802, p<0.001), with students chiefly using GenAI to untangle abstract concepts and explain compiler error messages — while indicators of independent progress scored lowest. The authors warn that the divergence between task-resolution confidence and autonomous conceptual transfer demands calibrated instructional designs that curb illusions of competence and epistemic debt.
+> **Synthesis:** Aquino Vara and Encarnación Valentín examine whether [[generative-ai|generative AI]] tools serve as an effective informal tutor or encourage uncritical [[cognitive-offloading|cognitive offloading]] in novice programming education. In a pilot study of 38 early-cycle Information Systems technical students at SENATI (Peru), a 20-item Likert questionnaire measured GenAI usage (functional and critical-reflective) and programming learning (conceptual understanding, [[problem-solving|problem-solving]], autonomy, confidence, global perception). Spearman rank correlation across 36 complete records found a strong positive association between GenAI use and self-reported learning, with students chiefly using GenAI to untangle abstract concepts and explain compiler error messages — while indicators of independent progress scored lowest. The authors warn that the divergence between task-resolution confidence and autonomous conceptual transfer demands calibrated instructional designs that curb illusions of competence and epistemic debt.
 
 ## GenAI as Informal Cognitive Tutor
 
@@ -34,10 +34,10 @@ The authors conclude that while GenAI operates as effective cognitive scaffoldin
 ## What this means for practice
 
 - **Instructors.** Replace answer-giving with graduated hints: configure practice environments to offer heuristics, conceptual analogies, or incomplete pseudocode rather than finished code.
-- Add explanation gates, requiring students to write why the error occurred and how they intend to fix it before the tool will accept the technical query.
-- Preserve unaided transfer assessments — blind code reading, manual debugging, logic diagramming — because perceived resolution (M = 4.05) outran reported autonomy without ongoing instructor support (M = 3.84).
-- **Curriculum designers.** Sequence the work so the two highest-rated uses, clarifying abstract concepts and explaining compiler errors (both M = 4.11), are followed by independent transfer tasks that expose the gap between fluency and understanding.
-- **Researchers.** Pair [[self-report-measures|self-report]] scales with objective measures (blind tests, grades, repository activity), since the single-instrument design here produced Cronbach's α > 0.97 on both scales.
+- **Instructors.** Running tool-supported practice, add explanation gates, requiring students to write why the error occurred and how they intend to fix it before the tool will accept the technical query.
+- **Assessment designers.** Preserve unaided transfer assessments — blind code reading, manual debugging, logic diagramming — because perceived resolution outran reported autonomy without ongoing instructor support.
+- **Curriculum designers.** Sequence the work so the two highest-rated uses, clarifying abstract concepts and explaining compiler errors, are followed by independent transfer tasks that expose the gap between fluency and understanding.
+- **Researchers.** Pair [[self-report-measures|self-report]] scales with objective measures (blind tests, grades, repository activity), since the single-instrument design here produced near-perfect internal consistency on both scales.
 
 ## Limitations
 

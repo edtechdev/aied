@@ -53,11 +53,11 @@ The null result on [[self-regulated-learning|self-regulated learning]] is the mo
 
 ## What this means for practice
 
-- **Instructors:** Use a Socratic tutor alongside argument-based inquiry, not instead of it. Inquiry alone did not reliably beat ordinary lessons on argumentation here; the AI condition did.
-- **Instructors:** Keep the question-only rule. The tutor was set never to give answers, and the authors attribute the reasoning gains to that [[conversational-ai|dialogue design]] rather than to chatbot access as such.
-- **Designers:** Do not assume reasoning gains become study skills. Build in explicit planning and monitoring prompts, and plan to fade the AI's cues, because self-regulation did not improve.
-- **Administrators:** Budget for the prerequisites. Every student first completed an AI literacy and argumentation module, and the class was selected for English proficiency, so the result will not transfer cheaply to every setting.
-- **Researchers:** Report the writing data. Essays were collected during the intervention and at posttest but not analyzed, and no delayed posttest was run.
+- **Instructors.** Use a Socratic tutor alongside argument-based inquiry, not instead of it. Inquiry alone did not reliably beat ordinary lessons on argumentation here; the AI condition did.
+- **Instructors.** Keep the question-only rule. The tutor was set never to give answers, and the authors attribute the reasoning gains to that [[conversational-ai|dialogue design]] rather than to chatbot access as such.
+- **Instructional designers.** Do not assume reasoning gains become study skills. Build in explicit planning and monitoring prompts, and plan to fade the AI's cues, because self-regulation did not improve.
+- **Administrators.** Budget for the prerequisites. Every student first completed an AI literacy and argumentation module, and the class was selected for English proficiency, so the result will not transfer cheaply to every setting.
+- **Researchers.** Report the writing data. Essays were collected during the intervention and at posttest but not analyzed, and no delayed posttest was run.
 
 ## Limitations
 

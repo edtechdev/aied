@@ -35,7 +35,7 @@ ai_assist:
 - **Static learner profiles are the wrong unit.** Strategy scores vary mainly by context, not by student, with a mean intraclass correlation of 0.14 across the 234 learners, so a stable trait estimate discards most of the signal a tutor needs.
 - **Unproductive states are sticky.** In the state-transition graph, 74.6% of High-Demand Failure cases loop back into another failure without intervention, and Low-Demand Failure self-loops 62.3% of the time.
 - **Strategy configuration predicts the next outcome.** A strategy-only model reaches AUC 0.826 while deliberately excluding current error counts, and adding sequential context raises it to 0.902 (Δ = +0.076).
-- **Strategies interact, not just add.** Chain-Aware paired with Randomness is strongly antagonistic (β = −1.475), while Chain-Aware paired with Strategic Commitment is synergistic (β = +1.363); nine pairwise interactions survive Bonferroni correction.
+- **Strategies interact, not just add.** Chain-Aware paired with Randomness works strongly against the student, while Chain-Aware paired with Strategic Commitment works with them; nine pairwise interactions survive correction for multiple comparisons.
 - **Adaptive transitions do happen.** 45.9% of transitions are adaptive, and the Fragile Success state flows toward Sound Reasoning 52.4% of the time, so the state model is not a story of uniform failure.
 - **The pipeline is cheap enough for live use.** Scoring runs in under 12 ms per validation on classroom hardware, and calibration in the 0.3–0.7 probability band is close to the diagonal, the band where scaffold triggers operate.
 
@@ -57,11 +57,11 @@ The configurational effects make a design claim as well as a diagnostic one. Cha
 
 ## What this means for practice
 
-- **Trigger support on reasoning state, not on a score.** Use signals like repeated undirected exploration or abandoned hypothesis chains to fire a hint, and leave learners in stable productive states alone.
-- **Interrupt the failure loop early.** Because 74.6% of high-demand failures repeat without intervention, treat the first high-demand failure as the trigger point rather than waiting for a second or third.
-- **Do not build permanent learner profiles from strategy data.** With an ICC of 0.14, a static label misrepresents the student within a few tasks; recompute rather than store.
-- **For developers, keep the diagnostic features interpretable.** Five named dimensions with transparent estimation gave near-baseline calibration, and they let a teacher see why the system intervened.
-- **For instructional designers, inspect exercises for coordination demand.** A task that requires several cues to be combined can be identified before delivery and sequenced behind simpler ones.
+- **Instructors.** Trigger support on reasoning state, not on a score: use signals like repeated undirected exploration or abandoned hypothesis chains to fire a hint, and leave learners in stable productive states alone.
+- **Instructors.** Interrupt the failure loop early: because 74.6% of high-demand failures repeat without intervention, treat the first high-demand failure as the trigger point rather than waiting for a second or third.
+- **Program designers.** Do not build permanent learner profiles from strategy data: with a mean intraclass correlation of 0.14 across learners, a static label misrepresents the student within a few tasks, so recompute rather than store.
+- **Program designers.** Keep the diagnostic features interpretable: five named dimensions with transparent estimation gave near-baseline calibration, and they let a teacher see why the system intervened.
+- **Instructional designers.** Inspect exercises for coordination demand: a task that requires several cues to be combined can be identified before delivery and sequenced behind simpler ones.
 
 ## Limitations
 

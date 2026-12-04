@@ -52,10 +52,10 @@ One caution attaches to the whole paper: it is a journal pre-proof, the accepted
 
 ## What this means for practice
 
-- **Designers:** expose focus and depth as configuration, not as a single "[[ai-feedback-quality|AI feedback]]" switch. Elaboration buys competence, process and self-regulation prompts buy autonomy, and warm [[personalized-learning|personalization]] buys relatedness — but keep praise aimed at progress rather than at the person's traits, so it does not flood the response.
-- **Instructors:** decide which outcome you want before choosing a feedback mode. If the target is grades, elaboration is the lever; if it is engagement, strategy and monitoring prompts with real learner choice are; if it is persistence, the relational register matters more than information density.
-- **Administrators:** ask vendors whether a product can vary feedback focus and depth and whether it logs learner uptake. A generator that always produces the same elaborated commentary leaves three of the four design levers unused, and there is no evidence that more text is better.
-- **Researchers:** between-group path comparisons at these cell sizes are underpowered, and the marginal competence result shows it. Replication needs larger cells, delayed outcomes and models other than GPT-4.
+- **Designers.** Expose focus and depth as configuration, not as a single "[[ai-feedback-quality|AI feedback]]" switch. Elaboration buys competence, process and self-regulation prompts buy autonomy, and warm [[personalized-learning|personalization]] buys relatedness — but keep praise aimed at progress rather than at the person's traits, so it does not flood the response.
+- **Instructors.** Decide which outcome you want before choosing a feedback mode. If the target is grades, elaboration is the lever; if it is engagement, strategy and monitoring prompts with real learner choice are; if it is persistence, the relational register matters more than information density.
+- **Administrators.** Ask vendors whether a product can vary feedback focus and depth and whether it logs learner uptake. A generator that always produces the same elaborated commentary leaves three of the four design levers unused, and there is no evidence that more text is better.
+- **Researchers.** Between-group path comparisons at these cell sizes are underpowered, and the marginal competence result shows it. Replication needs larger cells, delayed outcomes and models other than GPT-4.
 
 ## Limitations
 

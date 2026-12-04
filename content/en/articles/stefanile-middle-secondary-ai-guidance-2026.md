@@ -1,6 +1,6 @@
 ---
 title: "Artificial Intelligence in Middle and Secondary Education: Instructional Opportunities, Limitations and Ethical Considerations"
-created: "2026-11-18T10:20:00-05:00"
+created: "2026-11-18T10:16:12-05:00"
 updated: "2026-11-18T10:20:00-05:00"
 type: article
 pedagogy: [scaffolding]

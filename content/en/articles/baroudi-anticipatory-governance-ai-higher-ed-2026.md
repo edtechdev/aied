@@ -39,9 +39,9 @@ This paper strengthens the knowledge base's treatment of [[governance|governance
 ## What this means for practice
 
 - **Administrators.** Shift from reactive crisis management to anticipatory governance, building foresight and stakeholder co-creation into AI decisions before adoption becomes urgent.
-- Create senior or distributed AI leadership: only 7% of institutions had established such roles even though 49% treated AI as a strategic priority, and cross-functional AI task forces support system-level change.
-- Fund [[ai-literacy|AI literacy]] and hands-on training for faculty and staff, sequencing it with established [[change-management|change management]] models (Valente's contagion model; Rieber and Welliver's five-stage framework).
-- Test governance templates against local infrastructure and policy capacity before adopting Western-centric models, which the review found fit Global South contexts poorly.
+- **Administrators.** Create senior or distributed AI leadership: only 7% of institutions had established such roles even though 49% treated AI as a strategic priority, and cross-functional AI task forces support system-level change.
+- **Administrators.** Fund [[ai-literacy|AI literacy]] and hands-on training for faculty and staff, sequencing it with established [[change-management|change management]] models (Valente's contagion model; Rieber and Welliver's five-stage framework).
+- **Administrators.** Test governance templates against local infrastructure and policy capacity before adopting Western-centric models, which the review found fit Global South contexts poorly.
 
 ## Limitations
 

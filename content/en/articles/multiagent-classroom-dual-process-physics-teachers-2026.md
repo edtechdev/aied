@@ -13,7 +13,7 @@ confidence: medium
 audience: [faculty developers, researchers]
 ---
 
-> **Synthesis:** Tufino (2026) pilots a simulated [[agentic-ai|multi-agent]] AI classroom where five AI students each enact distinct dual-process theory (DPT) reasoning hazards, giving prospective [[physics-education|physics]] teachers rare practice in responding to authentic student reasoning. Fifteen graduate students showed significant improvement in diagnostic scores (p=0.014, r=0.79), but during the [[simulation|simulation]] itself used predominantly uniform guiding questions — revealing a knowing-doing gap on the developmental trajectory toward responsive [[pedagogy|teaching]].
+> **Synthesis:** Tufino (2026) pilots a simulated [[agentic-ai|multi-agent]] AI classroom where five AI students each enact distinct dual-process theory (DPT) reasoning hazards, giving prospective [[physics-education|physics]] teachers rare practice in responding to authentic student reasoning. Fifteen graduate students improved significantly on diagnostic scores, a large gain, but during the [[simulation|simulation]] itself used predominantly uniform guiding questions — revealing a knowing-doing gap on the developmental trajectory toward responsive [[pedagogy|teaching]].
 
 Responding productively to authentic student reasoning is among the most difficult [[teacher-role|teaching]] skills to develop, and prospective teachers get few opportunities to practice it. This pilot study created a [[simulation|simulated]] class of five AI students, each consistently enacting a distinct dual-process theory reasoning hazard. Fifteen graduate students in a [[physics-education|physics]] [[teacher-education|teacher preparation]] course diagnosed vignettes before/after interacting with the simulated class, showing significant diagnostic improvement — but their actual questioning during the simulation revealed a gap between knowing DPT vocabulary and applying it in real-time.
 
@@ -31,8 +31,8 @@ Each participant pair, in the teacher's role, interacts with the class in writte
 
 ## Key Findings
 
-1. Diagnostic scores on written vignettes improved significantly from PRE to POST (n=11 paired, Wilcoxon p=0.014, r=0.79, a large effect on a 0–18 scale), with the gain concentrated in formulating appropriate next questions (+1.45/9, p=0.031) rather than in diagnosis itself.
-2. During the simulation, questioning was strongly undifferentiated: 69% of the 71 substantive teacher turns were guiding questions, while the conflict and falling-back strategies the framework prescribes for specific hazards together accounted for only 28.2% and were rarely matched to the hazard of the agent addressed.
+1. Diagnostic scores on written vignettes improved significantly from PRE to POST on a 0–18 scale, a large effect, with the gain concentrated in formulating appropriate next questions rather than in diagnosis itself.
+2. During the simulation, questioning was strongly undifferentiated: most of the 71 substantive teacher turns were guiding questions, while the conflict and falling-back strategies the framework prescribes for specific hazards together accounted for just over a quarter and were rarely matched to the hazard of the agent addressed.
 3. The DPT lexicon — hazard, process 1/2, bias, intuition — appeared in only 2 of 71 substantive teacher turns during the simulation, even though it came readily in writing (7 of 13 POST sheets, and 7 of 14 hypotheses sheets minutes before the interaction), a knowing–doing gap that tracks distance from the live action.
 4. The simulation locates each participant on the developmental trajectory of responsiveness to student ideas with transcript-level granularity, and the collective debrief appears to reconnect practice to the framework: four participants spontaneously classified the new vignette characters by hazard at POST, something no one had done at PRE.
 
@@ -44,11 +44,11 @@ A recurrent practical cue emerged: when a session was going well, Davide would v
 
 ## What this means for practice
 
-- **Teacher educators.** Give prospective teachers a simulated multi-agent classroom as low-stakes deliberate practice early in their preparation: the sequence produced large diagnostic gains (n = 11 paired, p = 0.014, r = 0.79) and a complete transcript of every exchange for debrief.
+- **Teacher educators.** Give prospective teachers a simulated multi-agent classroom as low-stakes deliberate practice early in their preparation: the sequence produced large diagnostic gains and a complete transcript of every exchange for debrief.
 - **Teacher educators.** Teach strategy-to-hazard matching explicitly, not just the questioning repertoire: possessing a strategy does not guarantee aiming it correctly, and in one session a falling-back question directed at the rationalizing agent left her more confident in her wrong answer.
 - **Teacher educators.** Debrief with the transcripts close at hand: DPT vocabulary appeared in only 2 of 15 [[reflection|reflections]] immediately after the session but back on 7 of 13 POST sheets after the class re-examined its own logs, and four participants then spontaneously classified new vignette characters by hazard.
 - **Teacher educators.** Drill the hesitation cue — when a student concedes while signaling doubt ("ok… but it still feels weird"), guiding questions move them forward; with no hesitation at all, create conflict first. All seven sessions where the cue appeared converged, and the single failed session lacked it.
-- **Researchers.** Code for differentiation, not correctness alone: 69% of the 71 substantive teacher turns were guiding questions and only 28.2% used the conflict or falling-back strategies the framework prescribes for specific hazards.
+- **Researchers.** Code for differentiation, not correctness alone: most of the 71 substantive teacher turns were guiding questions and only a minority used the conflict or falling-back strategies the framework prescribes for specific hazards.
 
 ## Limitations
 

@@ -1,6 +1,6 @@
 ---
 title: "Exploring the Role of Generative AI as a Research Assistant in Undergraduate Sociology Research Methods"
-created: "2026-11-16T09:00:00-04:00"
+created: "2026-11-16T07:34:23-05:00"
 updated: "2026-11-16T09:00:00-04:00"
 type: article
 evidence_context: educational
@@ -49,11 +49,11 @@ Analysis was descriptive: frequencies and percentages in SPSS. Wells states plai
 
 ## What this means for practice
 
-- **Bound the tool to named tasks and keep the deliverable human.** The design that produced these results let students use Copilot for topic selection, question refinement, hypothesis refinement, outline generation, instrument search and sampling choice, then required them to write the proposal without it. An instructor copying the pattern needs to publish that list and the consequence for the graded product, because students' interpretation of where the line sits is what the assignments test.
-- **Teach follow-up prompting, not just the first prompt.** Every workshop shipped with an instructor-written prompt, and the flat ratings on literature review outlines are the case for going further: students who do not know how to ask for organization by theme or chronology get a generic outline and read it as a weak answer.
-- **Say what the tool cannot decide.** The three decisions that mattered most, measurement, sampling and the research question itself, are exactly where a fabricated instrument or a confidently wrong sampling suggestion does damage. Early instruction that names those failure modes is cheaper than discovering them in a graded proposal.
-- **Add a reflection checkpoint per task.** Wells recommends requiring students to record how the tool helped on each specific task. That turns the workshop into evidence of [[human-ai-collaboration|collaboration]] rather than a submission, and it gives the instructor a way to see overreliance before the proposal is due.
-- **Budget for the infrastructure.** The privacy argument in the paper depends on a licensed, closed system and a training gate with a pass mark. That is a real institutional cost, and a course that skips it is running a different intervention from the one evaluated here.
+- **Instructors.** Bound the tool to named tasks and keep the deliverable human. The design that produced these results let students use Copilot for topic selection, question refinement, hypothesis refinement, outline generation, instrument search and sampling choice, then required them to write the proposal without it. An instructor copying the pattern needs to publish that list and the consequence for the graded product, because students' interpretation of where the line sits is what the assignments test.
+- **Instructors.** Teach follow-up prompting, not just the first prompt. Every workshop shipped with an instructor-written prompt, and the flat ratings on literature review outlines are the case for going further: students who do not know how to ask for organization by theme or chronology get a generic outline and read it as a weak answer.
+- **Instructors.** Say what the tool cannot decide. The three decisions that mattered most, measurement, sampling and the research question itself, are exactly where a fabricated instrument or a confidently wrong sampling suggestion does damage. Early instruction that names those failure modes is cheaper than discovering them in a graded proposal.
+- **Instructors.** Add a reflection checkpoint per task. Wells recommends requiring students to record how the tool helped on each specific task. That turns the workshop into evidence of [[human-ai-collaboration|collaboration]] rather than a submission, and it gives the instructor a way to see overreliance before the proposal is due.
+- **Administrators.** Budget for the infrastructure. The privacy argument in the paper depends on a licensed, closed system and a training gate with a pass mark. That is a real institutional cost, and a course that skips it is running a different intervention from the one evaluated here.
 
 ## Limitations
 

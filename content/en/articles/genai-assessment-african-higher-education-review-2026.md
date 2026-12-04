@@ -31,7 +31,7 @@ reviewed_by: [editor]
 ## Key Findings
 
 1. **Students use generative AI substantially more than educators do**, a gap reported across Nigeria, South Africa, and the multi-country study that erodes confidence in [[assessment-validity|assessment validity]].
-2. **Faculty attitudes are mixed, not prohibitive.** Acceptance of ChatGPT was generally low among 102 surveyed lecturers, yet greater exposure predicted significantly more favorable perceptions (p = 0.001).
+2. **Faculty attitudes are mixed, not prohibitive.** Acceptance of ChatGPT was generally low among 102 surveyed lecturers, yet greater exposure predicted significantly more favorable perceptions.
 3. **Institutional guidance is thin.** Only 5 of 26 surveyed higher education institutions in South Africa had publicly available AI policy documents.
 4. **Redesign, not prohibition, is the most recommended response**, with tasks rebuilt to require contextual reasoning generic AI answers cannot supply.
 5. **Process-oriented assessment is the most consistently recommended strategy**, through reflective [[eportfolio|portfolios]], [[oral-assessment|oral examinations]], or multi-stage assignments that reward reasoning over final products.
@@ -55,11 +55,11 @@ Chaka et al. (2024) analyzed AI policies across 26 South African universities an
 
 ## What this means for practice
 
-- Instructors: move marks from final answers to the process, requiring students to document iterations and explain how AI output was used, verified, or rejected.
-- Instructors: rebuild assignments around contextual reasoning and justification, and pilot draft questions against generative AI to find prompts generic answers cannot satisfy.
-- Assessment designers: since AI-generated text defeats detection-based approaches, carry assessment validity through task design rather than detection scores.
-- Administrators: publish explicit acceptable-use guidance with disclosure requirements, since only 5 of 26 surveyed institutions had public policy, and fund [[educational-development|faculty development]].
-- Institutional leaders and policymakers: treat AI literacy as an explicit learning outcome and invest in connectivity so AI-enhanced assessment does not widen inequalities.
+- **Instructors.** Move marks from final answers to the process, requiring students to document iterations and explain how AI output was used, verified, or rejected.
+- **Instructors.** Rebuild assignments around contextual reasoning and justification, and pilot draft questions against generative AI to find prompts generic answers cannot satisfy.
+- **Assessment designers.** Since AI-generated text defeats detection-based approaches, carry assessment validity through task design rather than detection scores.
+- **Administrators.** Publish explicit acceptable-use guidance with disclosure requirements, since only 5 of 26 surveyed institutions had public policy, and fund [[educational-development|faculty development]].
+- **Program leaders.** Treat AI literacy as an explicit learning outcome and invest in connectivity so AI-enhanced assessment does not widen inequalities.
 
 ## Limitations
 

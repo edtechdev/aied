@@ -21,17 +21,17 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Using [[educational-measurement|item-analysis records]] for 265 four-option multiple-choice [[math-education|mathematics items]] from centralized examinations across Grades 4–12, this study tested whether an item's intended Bloom's taxonomy level predicts how it actually behaves once administered. Intended cognitive level was directionally related to difficulty (Kruskal–Wallis H = 11.26, p = .004; Jonckheere–Terpstra J = 7943, z = −2.56, p = .006) but the effect was weak (ε² = .043; Spearman ρ = −.16), and discrimination was flat across cognitive bands (H = 0.54, p = .77). An independent [[llm|LLM]] classification produced by Claude, a form of [[automated-assessment|AI-assisted coding]], agreed with expert coders only fairly (Cohen's κ = .22 at the six-level resolution and κ = .17 at the band level; raw agreement 51.7% and 58.1%), and it systematically pushed items toward the apply/analyze band. The authors caution against replacing expert human coders with current LLMs in high-stakes item classification, while holding that the taxonomy remains useful for coverage planning.
+> **Synthesis:** Using [[educational-measurement|item-analysis records]] for 265 four-option multiple-choice [[math-education|mathematics items]] from centralized examinations across Grades 4–12, this study tested whether an item's intended Bloom's taxonomy level predicts how it actually behaves once administered. Intended cognitive level was related to difficulty in the expected direction, but weakly: it explained under 5% of the variance, so most of what makes an item hard sits outside its Bloom code. Discrimination was flat across cognitive bands. An independent [[llm|LLM]] classification produced by Claude, a form of [[automated-assessment|AI-assisted coding]], agreed with expert coders only fairly — raw agreement sat barely above half at both the six-level and band resolutions — and it systematically pushed items toward the apply/analyze band. The authors caution against replacing expert human coders with current LLMs in high-stakes item classification, while holding that the taxonomy remains useful for coverage planning.
 
 ## Key Findings
 
-1. Of 265 items, 41.5% fell in the remember/understand band, 52.8% in apply/analyze and 5.7% in the higher-order band, against a 40/50/10 blueprint target (χ²(2) = 5.57, p = .062).
-2. Mean difficulty declined monotonically across bands — remember/understand p = .718, apply/analyze p = .674, higher-order p = .535 — but intended cognitive level explained under 5% of the variance in difficulty (ε² = .043; ρ = −.16).
-3. Discrimination did not differ across cognitive bands (mean point-biserial .463, .447 and .468; Kruskal–Wallis H = 0.54, p = .77), and difficulty and discrimination were essentially uncorrelated across the pool (ρ = −.05, p = .43).
-4. Human–AI agreement was only fair: raw agreement was 51.7% at the six-level resolution and 58.1% at band level, with Cohen's κ = .22 (unweighted), .21 (linear-weighted) and .19 (quadratic-weighted) at six levels.
+1. Of 265 items, 41.5% fell in the remember/understand band, 52.8% in apply/analyze and 5.7% in the higher-order band, against a 40/50/10 blueprint target — a shortfall in higher-order coverage that sat just outside conventional significance.
+2. Mean difficulty (the proportion of students answering correctly) fell from .718 on remember/understand items to .674 on apply/analyze and .535 on higher-order ones, but intended cognitive level explained under 5% of the variance in difficulty.
+3. Discrimination did not differ across cognitive bands (mean point-biserial of .463, .447 and .468 across the three bands), and difficulty and discrimination were essentially uncorrelated across the pool.
+4. Human–AI agreement was only fair: raw agreement was 51.7% at the six-level resolution and 58.1% at band level, and chance-corrected agreement stayed low under every weighting.
 5. The model compressed the cognitive scale toward the middle band: of 110 items experts coded as remember/understand, 73 were moved into apply/analyze, and of 15 higher-order items it recovered only 2 and placed 10 in apply/analyze.
-6. Agreement varied widely by form (κ from −.24 for Grade 9 General to .38 for Grade 4 General), with no systematic advantage for either the General or the Advanced track.
-7. General- and Advanced-track items did not differ reliably in difficulty (p = .693 vs. .639; Mann–Whitney U = 2710, p = .095) or discrimination (.475 vs. .470; U = 3216, p = .96).
+6. Agreement varied widely by form, from worse-than-chance on one Grade 9 form to moderate on a Grade 4 form, with no systematic advantage for either the General or the Advanced track.
+7. General- and Advanced-track items did not differ reliably in difficulty or discrimination.
 
 ## The blueprint assumption, tested on operational items
 
@@ -51,10 +51,10 @@ A single number cannot settle whether an AI classifier can substitute for expert
 
 ## What this means for practice
 
-- **Instructors.** Judge an item on its own field evidence rather than its taxonomic label: intended cognitive level explained under 5% of the variance in difficulty (ε² = .043) and carried no information about discrimination (H = 0.54, p = .77).
+- **Instructors.** Judge an item on its own field evidence rather than its taxonomic label: intended cognitive level explained under 5% of the variance in difficulty and carried no information about discrimination.
 - **Administrators.** Continue using the taxonomy for coverage planning, but validate difficulty and discrimination directly through pretesting instead of inferring them from blueprint coding, and watch higher-order coverage — the pool ran 5.7% against a 10% target.
-- **Researchers.** Use AI classification as a decision-support flag, not an authoritative judgment: expert–model agreement was only fair (κ = .22 at six levels), and the model recovered only 2 of 15 higher-order items.
-- **Instructors.** Fund item-writer training for higher-order items specifically, since higher-order demand appears comparatively hard both to produce and to recognize — by human and machine coders alike.
+- **Researchers.** Use AI classification as a decision-support flag, not an authoritative judgment: expert–model agreement was only fair — raw agreement barely cleared half — and the model recovered only 2 of 15 higher-order items.
+- **Administrators.** Fund item-writer training for higher-order items specifically, since higher-order demand appears comparatively hard both to produce and to recognize — by human and machine coders alike.
 
 ## Limitations
 

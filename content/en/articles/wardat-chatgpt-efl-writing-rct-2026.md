@@ -66,10 +66,10 @@ The reading these results support is [[constructivist|social-constructivist]] an
 
 ## What this means for practice
 
-- **Instructors:** Keep the tool inside the writing cycle rather than at its edges. The reported uses were brainstorming, draft feedback, evaluation and revision, and each ran under instructor supervision in the experimental condition.
-- **Curriculum designers:** Build the evaluation step into the assignment. Most interviewees described judging suggestions against criteria, which is the behavior that separated use from delegation here, and it needs a task structure — [[process-oriented-assessment|process evidence]] such as drafts, revision notes and an account of how AI was used — that rewards it.
-- **Administrators:** Pair any rollout with [[academic-integrity|integrity]] and authorship guidance, since students raised dependence and originality unprompted and the intervention made student authorship of ideas and final text explicit.
-- **Researchers:** Report the experimental and associational strands separately, as this paper does. A post-only self-report mediator cannot carry a mediation claim, whatever the path coefficients show.
+- **Instructors.** Keep the tool inside the writing cycle rather than at its edges. The reported uses were brainstorming, draft feedback, evaluation and revision, and each ran under instructor supervision in the experimental condition.
+- **Curriculum designers.** Build the evaluation step into the assignment. Most interviewees described judging suggestions against criteria, which is the behavior that separated use from delegation here, and it needs a task structure — [[process-oriented-assessment|process evidence]] such as drafts, revision notes and an account of how AI was used — that rewards it.
+- **Administrators.** Pair any rollout with [[academic-integrity|integrity]] and authorship guidance, since students raised dependence and originality unprompted and the intervention made student authorship of ideas and final text explicit.
+- **Researchers.** Report the experimental and associational strands separately, as this paper does. A post-only self-report mediator cannot carry a mediation claim, whatever the path coefficients show.
 
 ## Limitations
 

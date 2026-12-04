@@ -49,9 +49,9 @@ The CEFR-balanced evaluation is what makes the comparison interpretable. Learner
 ## What this means for practice
 
 - **Instructors.** Treat a transcript-based language guess as a hypothesis about a learner's background, never as a fact. Where such a system is used, it should inform support, not placement.
-- **Educational technology developers.** If a speaking tool already transcribes responses, the transcript channel is nearly free; use it alongside audio rather than replacing one with the other.
+- **Program designers.** If a speaking tool already transcribes responses, the transcript channel is nearly free; use it alongside audio rather than replacing one with the other.
 - **Researchers.** Report second-language speech results by proficiency level, as this study does, or the accuracy figure is not comparable across corpora.
-- **Instructors using [[ai-feedback-quality|AI feedback]] on speech.** Ask what the model actually inferred. A confidence score on a first-language guess says nothing about the learner's proficiency in the target language.
+- **Instructors.** Using [[ai-feedback-quality|AI feedback]] on speech, ask what the model actually inferred. A confidence score on a first-language guess says nothing about the learner's proficiency in the target language.
 
 ## Limitations
 

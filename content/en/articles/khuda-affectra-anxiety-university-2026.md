@@ -1,6 +1,6 @@
 ---
 title: "Affectra: AI-Driven Bayesian Application for Estimating General Anxiety Status in University Students"
-created: "2026-11-27T16:10:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T16:10:00-05:00"
 type: article
 published: "2026-11-13"

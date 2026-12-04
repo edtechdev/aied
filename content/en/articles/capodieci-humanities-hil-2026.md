@@ -64,11 +64,11 @@ That asymmetry governs the central claim. The authors describe the link between 
 
 ## What this means for practice
 
-- **Require an independent attempt before the tool, and an unaided task after it.** The review's only causal evidence is a sequencing effect: gains persisted when students generated their own idea first and disappeared when the system supplied the solution outright. Build both ends into the assignment rather than announcing a policy.
-- **Assign the sequence, not the artifact.** Where a task can be decomposed — translation, source analysis, counterfactual construction — have students order and supervise the steps and record the choices, instead of delegating the whole sequence and grading the result. The review proposes this configuration without a documented case, so treat it as a design bet to evaluate.
-- **Put verification where the output gives no cue.** A substitution presented as a translation will not prompt a check on its own. For classical-language work, require comparison against a second text, a named edition or a peer reading, so the check is a task step rather than an assumed disposition.
-- **Do not read agentic autonomy as pedagogical depth.** The one humanities agentic case leaves the learner receiving a finished essay. More system capability moved the learner further from the interpretive work, not closer to it.
-- **Grade the process record.** Ask for the prompt sequence, the discarded branches and the verification decisions alongside the artifact; those are the traces that distinguish authored work from accepted output.
+- **Instructors.** Require an independent attempt before the tool, and an unaided task after it. The review's only causal evidence is a sequencing effect: gains persisted when students generated their own idea first and disappeared when the system supplied the solution outright. Build both ends into the assignment rather than announcing a policy.
+- **Instructors.** Assign the sequence, not the artifact. Where a task can be decomposed — translation, source analysis, counterfactual construction — have students order and supervise the steps and record the choices, instead of delegating the whole sequence and grading the result. The review proposes this configuration without a documented case, so treat it as a design bet to evaluate.
+- **Instructors.** Put verification where the output gives no cue. A substitution presented as a translation will not prompt a check on its own. For classical-language work, require comparison against a second text, a named edition or a peer reading, so the check is a task step rather than an assumed disposition.
+- **Program designers.** Do not read agentic autonomy as pedagogical depth. The one humanities agentic case leaves the learner receiving a finished essay. More system capability moved the learner further from the interpretive work, not closer to it.
+- **Assessment designers.** Grade the process record. Ask for the prompt sequence, the discarded branches and the verification decisions alongside the artifact; those are the traces that distinguish authored work from accepted output.
 
 ## Limitations
 

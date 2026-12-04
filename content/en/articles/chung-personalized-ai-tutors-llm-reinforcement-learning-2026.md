@@ -18,11 +18,11 @@ reviewed_by: [editor]
 ## Key Findings
 
 - 1,047 students from 10 high schools in Taipei (8 public, 2 private) enrolled in the program; results are reported on a sample of 770 students after pre-registered exclusions.
-- Adaptive sequencing raised final certification exam performance by 0.156 standard deviations (p < 0.05), unchanged at 0.150 standard deviations with baseline controls plus school and grade-level fixed effects.
-- The 0.150 SD gain is equivalent to approximately six to nine months of additional schooling by some estimates, achieved without increasing instruction time or [[teacher-role|teacher]] workload.
-- Beginners with no prior skill gained 0.215 SD (p = 0.012), while students with prior skill gained a negligible 0.008 SD (p = 0.941); lower-tier schools gained 0.173 SD (p = 0.045) versus 0.039 SD (p = 0.752) in higher-tier schools.
-- Treatment students produced significantly higher chat quality scores (p < 0.001) on a 1-10 [[llm|LLM]]-judged scale, while the number of completed practice problems was nearly identical across groups (p = 0.905).
-- Mediation analysis attributes the effect to engagement: ACME of 0.185 SD via total time spent and 0.149 SD via total attempts (both p < 0.001), with small, insignificant direct effects.
+- Adaptive sequencing raised final certification exam performance by about a sixth of a standard deviation, and the gain held after accounting for prior achievement, school and grade level.
+- The gain is equivalent to approximately six to nine months of additional schooling by some estimates, achieved without increasing instruction time or [[teacher-role|teacher]] workload.
+- Beginners with no prior skill gained the most, roughly a fifth of a standard deviation, while students who already had some skill gained almost nothing; lower-tier schools gained where higher-tier schools did not.
+- Treatment students produced significantly higher chat quality scores, while the number of completed practice problems was nearly identical across groups.
+- Mediation analysis attributes the effect to engagement: more time spent and more attempts carry the gain, with small and non-significant direct effects.
 
 ## Why reactive chatbot tutors underperform
 
@@ -38,10 +38,10 @@ The intervention was tested in the "AI for Python Learning" course, launched by 
 
 ## What this means for practice
 
-- Personalizing the problem sequence is a higher-leverage design move than tuning the chatbot, and it can be layered onto an existing LLM tutor.
-- Engagement, not problem volume or difficulty inflation, carries the benefit: track time-on-task and persistence rather than counting completed items.
-- Chat quality is a usable signal, so instrumenting student-chatbot conversations pays off both pedagogically and [[educational-measurement|measurement]].
-- [[guardrails]] requiring demonstrated effort before answers keep the chatbot from becoming an answer dispenser.
+- **Curriculum designers.** Personalizing the problem sequence is a higher-leverage design move than tuning the chatbot, and it can be layered onto an existing [[llm|LLM]] tutor.
+- **Instructors.** Engagement, not problem volume or difficulty inflation, carries the benefit: track time-on-task and persistence rather than counting completed items.
+- **Program designers.** Chat quality is a usable signal, so instrumenting student-chatbot conversations pays off both pedagogically and [[educational-measurement|measurement]].
+- **Instructors.** [[guardrails|Guardrails]] requiring demonstrated effort before answers keep the chatbot from becoming an answer dispenser.
 
 ## Limitations
 

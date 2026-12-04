@@ -25,10 +25,10 @@ audience: [instructional designers, software developers]
 
 ## What this means for practice
 
-- **Designers.** Keep the author in charge of narrative synthesis while the system takes initiative only over domain discovery; only 1 of 12 participants detected a deliberately mismatched source card, so a provenance label can act as a seal of authority rather than an invitation to verify.
-- Calibrate provenance friction to the stakes of the task: lightweight cues may suffice for creative writing, while legal or clinical retrieval needs interactive mechanisms that invite active inspection.
-- Surface knowledge gaps proactively as authors draft, since the gaps most threatening to verisimilitude are ones writers cannot formulate as queries.
-- Anchor returned knowledge to sources by pairing conversational responses with source-anchored Knowledge Cards, and note that the system does not determine whether a retrieved term is used correctly.
+- **Program designers.** Keep the author in charge of narrative synthesis while the system takes initiative only over domain discovery; only 1 of 12 participants detected a deliberately mismatched source card, so a provenance label can act as a seal of authority rather than an invitation to verify.
+- **Program designers.** Calibrate provenance friction to the stakes of the task: lightweight cues may suffice for creative writing, while legal or clinical retrieval needs interactive mechanisms that invite active inspection.
+- **Program designers.** Surface knowledge gaps proactively as authors draft, since the gaps most threatening to verisimilitude are ones writers cannot formulate as queries.
+- **Program designers.** Anchor returned knowledge to sources by pairing conversational responses with source-anchored Knowledge Cards, and note that the system does not determine whether a retrieved term is used correctly.
 - **Researchers.** Extend evaluation beyond 30-minute sessions and a single genre, since the study captured only the cold-start phase of domain discovery.
 
 ## Limitations

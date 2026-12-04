@@ -26,17 +26,17 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Guo and Ren (2026) asked whether students' judgment that [[generative-ai|generative AI]] [[feedback|feedback]] is credible reaches deeper learning through cognitive engagement. The design is a cross-sectional survey: 506 undergraduates at 10 universities in Jinan, China, completed self-report scales once, and a structural equation model was fitted to that single wave. Credibility predicted engagement at β = 0.428, engagement predicted deep learning at β = 0.394, and a direct path of β = 0.356 remained, with an indirect effect of β = 0.168 (95% CI [0.115, 0.232]) that was 32.1% of a total effect of β = 0.524. The authors concede that the structural model was saturated and that its fit indices do not support the proposed ordering, and both mediator and outcome are self-reports. The study establishes a pattern of association at one moment, not a mechanism or change.
+> **Synthesis:** Guo and Ren (2026) asked whether students' judgment that [[generative-ai|generative AI]] [[feedback|feedback]] is credible reaches deeper learning through cognitive engagement. The design is a cross-sectional survey: 506 undergraduates at 10 universities in Jinan, China, completed self-report scales once, and a structural equation model was fitted to that single wave. Credibility predicted engagement, engagement predicted deep learning, and a smaller direct path from credibility to deep learning remained; engagement carried about a third of the total association. The authors concede that the structural model was saturated and that its fit indices do not support the proposed ordering, and both mediator and outcome are self-reports. The study establishes a pattern of association at one moment, not a mechanism or change.
 
 ## Key Findings
 
-1. Perceived GAI feedback credibility was positively associated with cognitive engagement, β = 0.428 (p < 0.001), the largest standardized path.
-2. Cognitive engagement was positively associated with deep learning, β = 0.394 (p < 0.001).
-3. Credibility also retained a direct association with deep learning, β = 0.356 (p < 0.001), so engagement did not absorb the relationship.
-4. The bootstrapped indirect effect through engagement was β = 0.168 (p = 0.001, 95% CI [0.115, 0.232]) over 2,000 resamples, 32.1% of the total effect of β = 0.524.
-5. The measurement model fit well, χ2(132) = 141.245, χ2/df = 1.070, CFI = 0.998, RMSEA = 0.012, SRMR = 0.028, with Cronbach's alpha of 0.893 for credibility, 0.898 for engagement, and 0.840 for deep learning.
-6. Every item mean sat above the scale midpoint, from 3.438 to 3.866; deep learning items were highest (M = 3.714 to 3.866) and continued use of earlier feedback was weakest (M = 3.438).
-7. Of 700 [[self-report-measures|questionnaires]], 550 were returned (78.57%); 44 invalid responses were removed, leaving 506 (92.00%), of whom 352 (69.6%) had used ChatGPT and 356 (70.4%) had used GAI for feedback on assignments.
+1. Perceived GAI feedback credibility was positively associated with cognitive engagement, the largest standardized path in the model.
+2. Cognitive engagement was positively associated with deep learning.
+3. Credibility also retained a direct association with deep learning, so engagement did not absorb the relationship.
+4. The indirect path through engagement was significant and accounted for about a third of the total association, and it held across resampling.
+5. The measurement model fit well, with every fit index inside conventional thresholds and internal consistency acceptable for all three scales.
+6. Every item mean sat above the scale midpoint, with deep learning items highest and continued use of earlier feedback weakest.
+7. Of 700 [[self-report-measures|questionnaires]], 550 were returned and 44 invalid responses were removed, leaving 506; roughly seven in ten of those students had used ChatGPT and roughly seven in ten had used generative AI for feedback on assignments.
 
 ## One wave, and a model with nothing left to test
 

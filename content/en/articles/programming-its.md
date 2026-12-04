@@ -67,10 +67,10 @@ The upcoming EU AI Act classifies some AI-in-education applications as high risk
 ## What this means for practice
 
 - **Learners.** Use the hint button before reaching for a complete solution: the Step Generator predicts the next program state and the Hint Generator turns it into a hint that narrows the gap to that step without disclosing it, preserving the effort a copied answer removes and supplying individualized feedback where tutor capacity does not scale.
-- Opt in deliberately if you want your work to count as research data: keystroke-level recording is switched on only with explicit, additional consent, and SCRIPT remains usable as a pure teaching tool without it.
-- Expect guidance anchored to the task's knowledge components rather than to a generic answer key — the system was built because prior programming ITS rarely support Python, and hint content draws on the domain model's task context in an advanced data-science course.
-- Self-host an open-weight model rather than calling commercial LLM APIs: SCRIPT hosts open-weight models through Ollama, which the authors argue satisfies the EU AI Act's high-risk expectations while improving reproducibility through exact model versioning, plus privacy and environmental footprint.
-- Budget for compliance before deploying, especially in the EU: the authors' own semester-long rollout was postponed for a year while GDPR, EU AI Act, and research-ethics procedures were found and approved, and they advise anyone administering AI education systems under those rules to anticipate the effort.
+- **Learners.** Opt in deliberately if you want your work to count as research data: keystroke-level recording is switched on only with explicit, additional consent, and SCRIPT remains usable as a pure teaching tool without it.
+- **Instructors.** Expect guidance anchored to the task's knowledge components rather than to a generic answer key — the system was built because prior programming ITS rarely support Python, and hint content draws on the domain model's task context in an advanced data-science course.
+- **Software developers.** Self-host an open-weight model rather than calling commercial LLM APIs: SCRIPT hosts open-weight models through Ollama, which the authors argue satisfies the EU AI Act's high-risk expectations while improving reproducibility through exact model versioning, plus privacy and environmental footprint.
+- **Administrators.** Budget for compliance before deploying, especially in the EU: the authors' own semester-long rollout was postponed for a year while GDPR, EU AI Act, and research-ethics procedures were found and approved, and they advise anyone administering AI education systems under those rules to anticipate the effort.
 
 ## Limitations
 

@@ -1,6 +1,6 @@
 ---
 title: "Conversational pedagogy in practice: Exploring a unit-embedded GenAI chatbot in higher education"
-created: "2026-11-29T07:00:00-05:00"
+created: "2026-11-29T06:49:31-05:00"
 updated: "2026-11-29T07:00:00-05:00"
 type: article
 authors: ["Jha, M.", "Colbran, S.", "Schiavone, C."]

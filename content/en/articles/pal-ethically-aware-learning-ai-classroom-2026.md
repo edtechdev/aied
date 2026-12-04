@@ -1,6 +1,6 @@
 ---
 title: "Ethically Aware Learning in an AI-Enabled Classroom"
-created: "2026-11-16T09:00:00-04:00"
+created: "2026-11-16T07:34:23-05:00"
 updated: "2026-11-16T09:00:00-04:00"
 type: article
 evidence_context: educational
@@ -39,7 +39,7 @@ reviewed_by: [editor]
 - **Inconsistent rules across courses pushed students to one of two extremes.** The university left AI policy to individual instructors, so students met everything from outright bans to unrestricted acceptance. Some used tools "within reason" while unsure of the parameters; one said she avoids AI entirely so her work can never be challenged as not her own.
 - **Worked examples of bias were more persuasive than warnings.** A team workshop on hiring had ChatGPT generate candidate profiles and rank them. Students saw bias in the ranking, and most concluded that the model should not make the decision alone. Another team's scenarios covered monitoring employees, criminal justice and grading student work.
 - **The model was a useful second reader with a blind spot.** Several teams had missed stakeholders in their case analyses. ChatGPT surfaced some of them but also glossed over moral components the students thought central, which is what led students to argue for [[human-in-the-loop-ai|human oversight]] and collaboration rather than delegation.
-- **Confidence rose on procedure, not on self-knowledge.** Self-rated ability to recognize the ethical dilemma moved from 7.24 to 8.39 and to make a sound and justifiable decision from 7.24 to 8.45, both at p < .001 on a 0–10 scale. Using ethical theories and terminology to explain a decision rose from 5.39 to 7.08. Identifying one's own key virtues, values and rights (p = .063) and explaining how personal values affect a decision (p = .124) did not move significantly.
+- **Confidence rose on procedure, not on self-knowledge.** Self-rated ability to recognize the ethical dilemma moved from 7.24 to 8.39 and to make a sound and justifiable decision from 7.24 to 8.45 on a 0–10 scale, both by a statistically significant margin. Using ethical theories and terminology to explain a decision rose from 5.39 to 7.08. Identifying one's own key virtues, values and rights and explaining how personal values affect a decision did not move significantly.
 - **The course framed this as [[ai-literacy|AI literacy]] for work, not only for school.** Three of the 16 final team workshops chose AI in the workplace as their topic and five cited AI in their projects, most often to build discussion scenarios for classmates.
 
 ## How the study was done
@@ -50,11 +50,11 @@ The quantitative strand is a researcher-created confidence instrument of 16 item
 
 ## What this means for practice
 
-- **If you write an AI policy, specify documentation, not just permission.** The failure mode in this course was not students hiding their use but students citing a tool without saying what they did with it. A policy that asks for both — when and how — gives you something to respond to and gives students a concrete standard to meet.
-- **A course-level rule does not travel.** Where an institution leaves policy to instructors, students carry a patchwork. Saying explicitly how your rule differs from the course next door, and why, costs one discussion and removes a source of quiet non-compliance.
-- **Design the comparison as the work.** The learning here came from students testing their own reasoning against the model's and annotating the gap. An assignment where the model performs the comparison produces an integrity dispute instead.
-- **Sequence without the tool first.** Running the same case unaided and then with ChatGPT gave students a baseline to compare against; it also made the model's contributions and omissions visible in a way a single AI-assisted attempt would not.
-- **Read confidence gains carefully.** Gains clustered on the analytical steps the course drilled and stopped at the two items that ask students to know their own values. If you use a similar survey, treat movement on procedural items as a check on instruction rather than as evidence that the AI component worked.
+- **Administrators.** If you write an AI policy, specify documentation, not just permission. The failure mode in this course was not students hiding their use but students citing a tool without saying what they did with it. A policy that asks for both — when and how — gives you something to respond to and gives students a concrete standard to meet.
+- **Instructors.** A course-level rule does not travel. Where an institution leaves policy to instructors, students carry a patchwork. Saying explicitly how your rule differs from the course next door, and why, costs one discussion and removes a source of quiet non-compliance.
+- **Instructors.** Design the comparison as the work. The learning here came from students testing their own reasoning against the model's and annotating the gap. An assignment where the model performs the comparison produces an integrity dispute instead.
+- **Instructors.** Sequence without the tool first. Running the same case unaided and then with ChatGPT gave students a baseline to compare against; it also made the model's contributions and omissions visible in a way a single AI-assisted attempt would not.
+- **Faculty developers.** Read confidence gains carefully. Gains clustered on the analytical steps the course drilled and stopped at the two items that ask students to know their own values. If you use a similar survey, treat movement on procedural items as a check on instruction rather than as evidence that the AI component worked.
 
 ## Limitations
 

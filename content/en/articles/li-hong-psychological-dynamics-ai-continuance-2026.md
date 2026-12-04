@@ -30,16 +30,16 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Li and Hong surveyed 655 [[teacher-education|preservice teachers]] at [[higher-ed|four Chinese universities]] and modeled the path from two "bright" dispositions — perseverance of effort and consistency of interest — and two "dark" ones — technophobia and creepiness — to perceived usefulness, confirmation, perceived AI-assisted performance and intention to keep using [[generative-ai|generative AI]]. The model explained 56.8% of the variance in continuance intention, driven mainly by confirmation (β = 0.710) and perceived usefulness (β = 0.471). Technophobia predicted creepiness strongly (β = 0.649), and creepiness carried a small positive association with self-reported performance (β = 0.095, p = 0.006) while its direct path to continuance intention did not reach significance. The counter-intuitive result is the paper's point: discomfort with the tool did not translate into intention to stop using it.
+> **Synthesis:** Li and Hong surveyed 655 [[teacher-education|preservice teachers]] at [[higher-ed|four Chinese universities]] and modeled the path from two "bright" dispositions — perseverance of effort and consistency of interest — and two "dark" ones — technophobia and creepiness — to perceived usefulness, confirmation, perceived AI-assisted performance and intention to keep using [[generative-ai|generative AI]]. The model explained 56.8% of the variance in continuance intention, driven mainly by confirmation and perceived usefulness. Technophobia predicted creepiness strongly, and creepiness carried a small positive association with self-reported performance while its direct path to continuance intention did not reach significance. The counter-intuitive result is the paper's point: discomfort with the tool did not translate into intention to stop using it.
 
 ## Key Findings
 
 - **Confirmation and usefulness carried continuance intention.** Confirmation drove perceived usefulness and usefulness drove the intention to keep using generative AI, with perceived performance adding a further path.
 - **The two grit dimensions behaved differently.** Perseverance of effort predicted confirmation but not perceived usefulness, while consistency of interest predicted both.
 - **Technophobia fed creepiness almost mechanically.** The path from general technology fear to interaction-specific discomfort was the strongest relationship in the model.
-- **Creepiness did not deter continued use.** Its direct path to continuance intention was not significant (p = 0.065), and its association with self-reported performance was small but positive.
+- **Creepiness did not deter continued use.** Its direct path to continuance intention did not reach significance, and its association with self-reported performance was small but positive.
 - **Perceived performance was mostly a usefulness story.** Usefulness predicted perceived AI-assisted performance while confirmation's direct path did not reach significance.
-- **The model explained over half the variance in intention.** Explained variance was 0.568 for continuance intention and 0.373 for perceived performance, with acceptable approximate fit.
+- **The model explained over half the variance in intention.** Continuance intention had the larger share explained and perceived performance a substantial one, with acceptable approximate fit.
 
 
 ## How the model was built
@@ -58,11 +58,11 @@ For a teacher education program the implication is about dispositions rather tha
 
 ## What this means for practice
 
-- **Instructors:** do not read discomfort as resistance. Students who report finding AI creepy still intend to use it, so a course that addresses unease by removing the tool removes it from students who were going to use it anyway.
-- **Faculty developers:** build verification into AI tasks. The one mechanism that could explain why discomfort coincided with higher self-rated performance is more checking, and checking is teachable.
-- **Instructors:** support stable interest rather than sheer persistence. Consistency of interest predicted both perceived usefulness and confirmation; perseverance predicted only confirmation.
-- **Researchers:** measure creepiness and technophobia with differentiated items before treating them as separate constructs; the two share fear and threat wording.
-- **Administrators:** treat continuance intention as an outcome shaped by perceived benefit, not by comfort. Usefulness and confirmation, not unease, drove intention in this sample.
+- **Instructors.** Do not read discomfort as resistance. Students who report finding AI creepy still intend to use it, so a course that addresses unease by removing the tool removes it from students who were going to use it anyway.
+- **Faculty developers.** Build verification into AI tasks. The one mechanism that could explain why discomfort coincided with higher self-rated performance is more checking, and checking is teachable.
+- **Instructors.** Support stable interest rather than sheer persistence. Consistency of interest predicted both perceived usefulness and confirmation; perseverance predicted only confirmation.
+- **Researchers.** Measure creepiness and technophobia with differentiated items before treating them as separate constructs; the two share fear and threat wording.
+- **Administrators.** Treat continuance intention as an outcome shaped by perceived benefit, not by comfort. Usefulness and confirmation, not unease, drove intention in this sample.
 
 ## Limitations
 

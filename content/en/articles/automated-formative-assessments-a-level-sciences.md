@@ -19,10 +19,10 @@ audience: [instructors, assessment designers]
 ## What this means for practice
 
 - **Instructors.** Replace two termly human-graded mocks with weekly or bi-weekly automatically marked practice: the intervention cohort completed 4.1 times the practice volume and scored an adjusted 81.2% on the final mock against 64.4% for the control group.
-- Act on the granular annotations within the two-hour return window, since the study attributes "error-type decay" — students correcting procedural [[misconceptions|misconceptions]] weeks before their peers — to step-by-step marking at the precise point of failure.
-- Keep the assessments handwritten and blind-graded even though feedback is automated, as high-stakes conditions and external marking were what preserved [[assessment-validity|assessment validity]] in this design.
-- **Designers.** Prioritize error-carried-forward logic and marginalia that locate the specific failing step over blanket comments, because intervention students favored granular annotations to general remarks like "check your working."
-- Log turnaround time, submission frequency, and practice volume as first-class outputs; the reported gains are inseparable from evidence that higher-frequency assessment is actually reaching students.
+- **Instructors.** Act on the granular annotations within the two-hour return window, since the study attributes "error-type decay" — students correcting procedural [[misconceptions|misconceptions]] weeks before their peers — to step-by-step marking at the precise point of failure.
+- **Assessment designers.** Keep the assessments handwritten and blind-graded even though feedback is automated, as high-stakes conditions and external marking were what preserved [[assessment-validity|assessment validity]] in this design.
+- **Assessment designers.** Prioritize error-carried-forward logic and marginalia that locate the specific failing step over blanket comments, because intervention students favored granular annotations to general remarks like "check your working."
+- **Administrators.** Log turnaround time, submission frequency, and practice volume as first-class outputs; the reported gains are inseparable from evidence that higher-frequency assessment is actually reaching students.
 
 ## Limitations
 

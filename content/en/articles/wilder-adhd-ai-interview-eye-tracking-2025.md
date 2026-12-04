@@ -69,11 +69,11 @@ Two cautions belong here. The model's constant is very large, a sign of a fit st
 
 ## What this means for practice
 
-- **Instructors and interview coaches:** Coach attention balance rather than eye contact. The tier difference sat in time spent working out the question, and the gaze-at-interviewer contrast was null, so rehearsal should practice switching between comprehending a question and responding to the person who asked it.
-- **Disability services and special educators:** Add task-switching practice to interview preparation and do not rely on students' self-assessments of readiness. The timed card-sorting measure predicted tier; the self-report measure did not.
-- **Designers:** Publish what the tiers mean and what they are computed from, and treat gaze as [[assistive-technology|assistive feedback]] the candidate can use rather than a scoring channel. A candidate who looks at content longer may be compensating, not disengaging.
-- **Administrators:** Audit AI screening interviews for differential impact before adopting them, and offer processing time or question previews as accommodations, consistent with [[equity-in-ai-education|equitable access]].
-- **Researchers:** Report group means, state the outcome coding, and publish the promised effect sizes. Without them, a reader cannot reconstruct the fixation difference or verify the regression's direction.
+- **Instructors.** Coach attention balance rather than eye contact, in interview coaching and in class rehearsal. The tier difference sat in time spent working out the question, and the gaze-at-interviewer contrast was null, so rehearsal should practice switching between comprehending a question and responding to the person who asked it.
+- **Instructors.** In disability services and special education, add task-switching practice to interview preparation and do not rely on students' self-assessments of readiness. The timed card-sorting measure predicted tier; the self-report measure did not.
+- **Assessment designers.** Publish what the tiers mean and what they are computed from, and treat gaze as [[assistive-technology|assistive feedback]] the candidate can use rather than a scoring channel. A candidate who looks at content longer may be compensating, not disengaging.
+- **Administrators.** Audit AI screening interviews for differential impact before adopting them, and offer processing time or question previews as accommodations, consistent with [[equity-in-ai-education|equitable access]].
+- **Researchers.** Report group means, state the outcome coding, and publish the promised effect sizes. Without them, a reader cannot reconstruct the fixation difference or verify the regression's direction.
 
 ## Limitations
 

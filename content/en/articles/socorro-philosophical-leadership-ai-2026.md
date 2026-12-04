@@ -56,11 +56,11 @@ The method is a [[meta-analysis-systematic-review|conceptual integrative review]
 
 ## What this means for practice
 
-- **Instructors:** Set the ethical conversation while the assignment is being set, not after: name the bias, the training-data limits and the model's non-neutrality, then constrain the tool to a job the learner has already begun and require verification of what it returns.
-- **Faculty developers:** Build the role through coaching and mentoring relationships rather than one-off workshops. The mechanism the review names is sustained dialogue about judgment, which is a different design from a tool-skills session.
-- **Administrators:** Fund the coaching and mentoring the review recommends and protect time for it; a framework that exists only in a strategy document asks teachers to invent the classroom version alone.
-- **Policymakers:** Write guidance that names the classroom decisions it is meant to reach. The finding is not that frameworks are absent but that their vocabulary does not say who does what.
-- **Researchers:** Test the construct rather than assume it: measure whether coaching or mentoring changes ethical judgment and classroom practice, and follow a cohort beyond a single term.
+- **Instructors.** Set the ethical conversation while the assignment is being set, not after: name the bias, the training-data limits and the model's non-neutrality, then constrain the tool to a job the learner has already begun and require verification of what it returns.
+- **Faculty developers.** Build the role through coaching and mentoring relationships rather than one-off workshops. The mechanism the review names is sustained dialogue about judgment, which is a different design from a tool-skills session.
+- **Administrators.** Fund the coaching and mentoring the review recommends and protect time for it; a framework that exists only in a strategy document asks teachers to invent the classroom version alone.
+- **Policymakers.** Write guidance that names the classroom decisions it is meant to reach. The finding is not that frameworks are absent but that their vocabulary does not say who does what.
+- **Researchers.** Test the construct rather than assume it: measure whether coaching or mentoring changes ethical judgment and classroom practice, and follow a cohort beyond a single term.
 
 ## Limitations
 

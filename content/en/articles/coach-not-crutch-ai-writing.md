@@ -22,17 +22,17 @@ page_kind: [evaluation, framework]
 - **"Work less, learn more" is empirically possible.** Across pre-registered studies, AI access reduced practice effort but improved (or did not harm) [[learning-gains|learning outcomes]] — effort and learning rate can move in opposite directions.
 - **Public belief in the crutch intuition.** In the Gallup survey (N = 2,472, ages 18–28), 73% scored above the midpoint on negative AI-impact attitudes: 79% agreed AI makes people lazier, 63% that it makes people less smart, 62% that it reduces ability to learn.
 - **Practice with AI beat practice without AI.** Random-assignment experiment: those who practiced cover letters with an AI tool wrote better no-AI cover letters than those who practiced on their own.
-- **AI beat Google Search and human editors.** Practicing with AI improved writing more than googling examples/tips (test d = 0.46) and more than personalized feedback from experienced human editors (test d = 0.20).
+- **AI beat Google Search and human editors.** Practicing with AI improved writing more than googling examples and tips, and more than personalized feedback from experienced human editors, both by a clear margin.
 - **No illusion-of-mastery effect.** AI-practice participants did not over-report learning or skill vs. editor-feedback participants, mitigating concern that gains reflect inflated [[self-assessment|self-assessment]].
 - **AI teaches by example.** Participants who only viewed an AI-revised cover letter improved as much as those who practiced with the AI tool — the [[scaffolding|scaffolding]]/example function, not just practice, drives the gain.
 - **Two-channel framework.** AI simultaneously (a) reduces effort (crutch risk) and (b) improves the learning environment (coach benefit, e.g., worked examples). Skill outcomes hinge on the net effect.
 
 ## What this means for practice
 
-- **Learners.** Practice the target skill with an AI tool rather than avoiding it on principle: participants who practiced cover letters with AI wrote better unaided letters than those who practiced alone (d = .38) or not at all (d = .46), and the advantage persisted to the one-day follow-up (d = .29).
-- **Learners.** Use the tool to obtain a worked example of the principle, not only a finished product: merely viewing one AI-revised letter, with no further practice, improved unaided writing as much as practicing with the tool did (d = .02 between those two conditions, p = .830).
+- **Learners.** Practice the target skill with an AI tool rather than avoiding it on principle: participants who practiced cover letters with AI wrote better unaided letters than those who practiced alone or not at all, and the advantage persisted to the one-day follow-up.
+- **Learners.** Use the tool to obtain a worked example of the principle, not only a finished product: merely viewing one AI-revised letter, with no further practice, improved unaided writing as much as practicing with the tool did.
 - **Learners.** Attempt the task on your own before consulting the tool — the paper notes that trying first has been shown to improve learning more than using AI first — and treat the gain as a single-exposure effect rather than license for habitual use.
-- **Learners.** Prefer AI over a search engine when you want guidance: practicing with AI beat googling tips and examples (d = .46) and personalized feedback from professional editors (d = .20) on the unaided test, and the AI-generated examples were themselves rated higher in quality (d = 1.66).
+- **Learners.** Prefer AI over a search engine when you want guidance: practicing with AI beat googling tips and examples and personalized feedback from professional editors on the unaided test, and the AI-generated examples were themselves rated higher in quality.
 - **Learners.** Judge the tool by what it shows you rather than by how hard the session felt: AI users spent less time and fewer keystrokes yet reported similar subjective effort, and did not over-report how much they had learned.
 
 ## Limitations

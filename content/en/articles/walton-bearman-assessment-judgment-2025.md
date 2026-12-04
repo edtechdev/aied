@@ -45,9 +45,9 @@ The most striking insight is the gap between students' accounts and their artifa
 ## What this means for practice
 
 - **Instructors.** If tasks can be completed with GenAI in ways that circumvent the intended learning — the online quizzes described by Samantha and Rashid — copy-and-paste should not be a surprise; the authors argue the prevailing focus on cheating is more usefully reframed as a challenge for learning.
-- **Students.** Learners need support not only to know about GenAI and how it might be used, but to understand and reflect on their relationships with knowledge, with technology, and with themselves.
-- Design assessments that include [[evaluative-judgment|evaluative judgment]] of the student's own contribution, not only of the GenAI contribution; interim submission steps are proposed to counter what Fan et al. (2025) call "[[metacognition|metacognitive]] laziness."
-- Attend to how assessment positions knowledge — whether tasks reinforce a separation between content and process acquisition, or bring the two together through explicit teaching tied to task design.
+- **Instructors.** Learners need support not only to know about GenAI and how it might be used, but to understand and reflect on their relationships with knowledge, with technology, and with themselves.
+- **Assessment designers.** Design assessments that include [[evaluative-judgment|evaluative judgment]] of the student's own contribution, not only of the GenAI contribution; interim submission steps are proposed to counter what Fan et al. (2025) call "[[metacognition|metacognitive]] laziness."
+- **Curriculum designers.** Attend to how assessment positions knowledge — whether tasks reinforce a separation between content and process acquisition, or bring the two together through explicit teaching tied to task design.
 
 ## Limitations
 

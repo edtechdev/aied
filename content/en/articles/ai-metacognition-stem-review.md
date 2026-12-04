@@ -110,8 +110,8 @@ Teacher ↔ AI System ↔ Student
 ## What this means for practice
 
 - **Instructors.** Treat [[ai-literacy|AI literacy]] as a prerequisite for tool selection: understand how a specific tool scaffolds planning, monitoring, and evaluation before adopting it for metacognitive work.
-- Schedule reflection around the tool rather than assuming it. Add explicit reflection prompts and self-monitoring checkpoints so AI enhances metacognitive processes instead of replacing them, and cap AI-generated feedback to avoid the cognitive overload the review flags.
-- Combine tool categories instead of betting on one: pair an [[intelligent-tutoring|ITS]] for content mastery with [[learning-analytics|learning analytics]] dashboards that externalize monitoring, and use [[generative-ai|generative AI]] for metacognitive prompts.
+- **Instructors.** Schedule reflection around the tool rather than assuming it. Add explicit reflection prompts and self-monitoring checkpoints so AI enhances metacognitive processes instead of replacing them, and cap AI-generated feedback to avoid the cognitive overload the review flags.
+- **Instructors.** Combine tool categories instead of betting on one: pair an [[intelligent-tutoring|ITS]] for content mastery with [[learning-analytics|learning analytics]] dashboards that externalize monitoring, and use [[generative-ai|generative AI]] for metacognitive prompts.
 - **Researchers.** Standardize how metacognitive outcomes are measured. The review finds measurement methods inconsistent across studies, which blocks meta-analysis and makes cross-study comparison of effects unreliable.
 - **Researchers.** Prioritize longitudinal and experimental designs: most reviewed work is cross-sectional, so the review can show that AI tools accompany better reflective thinking and self-regulation but cannot establish causal or sustained effects.
 

@@ -1,6 +1,6 @@
 ---
 title: "Challenges, opportunities, and observations from a professional development workshop on Artificial Intelligence (AI) in EFL teacher development"
-created: "2026-11-19T09:30:00-05:00"
+created: "2026-11-19T09:27:58-05:00"
 updated: "2026-11-19T09:30:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-ai-competency, academic-integrity, limitations-in-aied-research]

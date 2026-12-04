@@ -33,10 +33,10 @@ The paper specifies the components of vigilance, the mechanism that ties it to l
 ## What this means for practice
 
 - **Instructors.** Keep the evaluation with the learner. Generation, retrieval, and drafting can be handed over, but never the judgment the lesson exists to teach: a learner who evaluates a derivation is practicing judgment, not deriving.
-- Make the check go wide, not just deep enough to follow the steps. Ask students to test the AI's answer against their prior knowledge and to explain why it holds, since that processing is where the learning happens.
-- Treat [[critical-thinking|critical thinking]] and [[hallucination-risk|hallucination risk]] awareness as central to [[learning-design|instructional design]] rather than peripheral: prompts, feedback, and scaffolding work only insofar as they engage the learner's evaluation of the output.
-- Aim [[scaffolding|scaffolding]] and differentiated support at the disposition to evaluate rather than at tool access, because vigilance is unevenly distributed and uniform AI integration is likely to widen the gap between better- and less-prepared students.
-- Fade the support as learners take the evaluation over, so that the disposition to evaluate is built rather than assumed.
+- **Instructors.** Make the check go wide, not just deep enough to follow the steps. Ask students to test the AI's answer against their prior knowledge and to explain why it holds, since that processing is where the learning happens.
+- **Curriculum designers.** Treat [[critical-thinking|critical thinking]] and [[hallucination-risk|hallucination risk]] awareness as central to [[learning-design|instructional design]] rather than peripheral: prompts, feedback, and scaffolding work only insofar as they engage the learner's evaluation of the output.
+- **Instructors.** Aim [[scaffolding|scaffolding]] and differentiated support at the disposition to evaluate rather than at tool access, because vigilance is unevenly distributed and uniform AI integration is likely to widen the gap between better- and less-prepared students.
+- **Instructors.** Fade the support as learners take the evaluation over, so that the disposition to evaluate is built rather than assumed.
 
 ## Limitations
 

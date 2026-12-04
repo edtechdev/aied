@@ -64,11 +64,11 @@ Across 11 recent ChatGPT studies, nine outside Africa, performance expectancy wa
 
 ## What this means for practice
 
-- **Administrators:** Treat facilitating conditions as infrastructure and policy, not as messaging. The strongest intention coefficient came from resources, knowledge and compatibility, and the authors note there was no clear institutional AI use policy when data were collected — which points to [[educational-policy-ai|educational AI policy]] work.
-- **Administrators:** Fund connectivity, devices and licenses with a [[digital-divide|digital divide]] lens. Most respondents were from historically disadvantaged groups, and a tool that assumes reliable bandwidth and a modern laptop is not equally available to them.
-- **Instructors:** Build repeated, low-stakes ChatGPT use into routine course tasks rather than relying on novelty. Habit carried by far the largest association with reported use.
-- **Instructors:** Do not spend time on tool tutorials as the lever. Time is better spent showing how the tool fits the actual assignment, because ease of use did not independently predict intention once other factors were in the model.
-- **Researchers:** Do not read these path rankings as causal, and measure use with more than a frequency item. The design is cross-sectional, every construct is [[self-report-measures|self-reported]], and the sample was small and self-selected.
+- **Administrators.** Treat facilitating conditions as infrastructure and policy, not as messaging. The strongest intention coefficient came from resources, knowledge and compatibility, and the authors note there was no clear institutional AI use policy when data were collected — which points to [[educational-policy-ai|educational AI policy]] work.
+- **Administrators.** Fund connectivity, devices and licenses with a [[digital-divide|digital divide]] lens. Most respondents were from historically disadvantaged groups, and a tool that assumes reliable bandwidth and a modern laptop is not equally available to them.
+- **Instructors.** Build repeated, low-stakes ChatGPT use into routine course tasks rather than relying on novelty. Habit carried by far the largest association with reported use.
+- **Instructors.** Do not spend time on tool tutorials as the lever. Time is better spent showing how the tool fits the actual assignment, because ease of use did not independently predict intention once other factors were in the model.
+- **Researchers.** Do not read these path rankings as causal, and measure use with more than a frequency item. The design is cross-sectional, every construct is [[self-report-measures|self-reported]], and the sample was small and self-selected.
 
 ## Limitations
 

@@ -59,11 +59,11 @@ The individual difference most associated with resistance was need for cognition
 
 ## What this means for practice
 
-- **Instructors:** Put a checkable ground truth where students can reach it after the AI's answer — an answer key, a worked solution, a dataset — instead of telling them to be skeptical.
-- **Assessment designers:** Make the check part of the submission: require students to compare the model's reasoning with a worked solution and name where the two diverged.
-- **Program designers:** Sequence AI use so early tasks carry fast, unambiguous feedback, and save open-ended tasks for when students have seen the model fail.
-- **Faculty developers:** Run the check live in workshops, verifying a prompt against a source in front of participants, because self-rated expertise protected nobody here.
-- **Researchers:** Treat "users will notice when the model is wrong" as an untested assumption; in these experiments they noticed only when something told them.
+- **Instructors.** Put a checkable ground truth where students can reach it after the AI's answer — an answer key, a worked solution, a dataset — instead of telling them to be skeptical.
+- **Assessment designers.** Make the check part of the submission: require students to compare the model's reasoning with a worked solution and name where the two diverged.
+- **Program designers.** Sequence AI use so early tasks carry fast, unambiguous feedback, and save open-ended tasks for when students have seen the model fail.
+- **Faculty developers.** Run the check live in workshops, verifying a prompt against a source in front of participants, because self-rated expertise protected nobody here.
+- **Researchers.** Treat "users will notice when the model is wrong" as an untested assumption; in these experiments they noticed only when something told them.
 
 ## Limitations
 

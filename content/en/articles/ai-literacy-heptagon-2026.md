@@ -30,10 +30,10 @@ The study used an integrative literature review (distinct from a meta-analysis, 
 
 ## What this means for practice
 - **Instructors.** Audit your course against all seven Heptagon dimensions rather than equating [[ai-literacy|AI literacy]] with tool proficiency, and record which dimensions your modules currently leave untouched.
-- Set Beginner-level competence in every dimension as the baseline for all students, and reserve Intermediate and Expert targets for the domain-specific extensions your discipline actually requires.
-- Give legal and [[regulation|regulatory]] knowledge explicit curricular time: it was the most underrepresented dimension in the reviewed literature yet covers obligations such as the EU AI Act that graduates meet as AI deployers.
-- Use the four proficiency levels (Unaware, Beginner, Intermediate, Expert) to run a competency-gap analysis of existing modules, then redesign the modules whose outcomes cluster in a single dimension.
-- Design [[assessment|assessment]] tasks that require students to combine several dimensions at once — for example, by having them justify a tool choice on technical, [[ethics|ethical]], and legal grounds together — rather than testing technical skill and ethical reasoning as separate items — and make explicit where AI literacy ends and computational or [[statistics-and-data-science-education|data literacy]] begins.
+- **Curriculum designers.** Set Beginner-level competence in every dimension as the baseline for all students, and reserve Intermediate and Expert targets for the domain-specific extensions your discipline actually requires.
+- **Curriculum designers.** Give legal and [[regulation|regulatory]] knowledge explicit curricular time: it was the most underrepresented dimension in the reviewed literature yet covers obligations such as the EU AI Act that graduates meet as AI deployers.
+- **Instructors.** Use the four proficiency levels (Unaware, Beginner, Intermediate, Expert) to run a competency-gap analysis of existing modules, then redesign the modules whose outcomes cluster in a single dimension.
+- **Assessment designers.** Design [[assessment|assessment]] tasks that require students to combine several dimensions at once — for example, by having them justify a tool choice on technical, [[ethics|ethical]], and legal grounds together — rather than testing technical skill and ethical reasoning as separate items — and make explicit where AI literacy ends and computational or [[statistics-and-data-science-education|data literacy]] begins.
 
 ## Limitations
 

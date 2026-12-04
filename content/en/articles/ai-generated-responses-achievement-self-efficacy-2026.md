@@ -25,15 +25,15 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Oladayo and Diri (2026) used a quasi-experimental design in Ughelli North, Delta State, Nigeria, to test whether [[generative-ai|AI-generated responses]] improve [[math-education|mathematics]] achievement and [[self-efficacy|self-efficacy]] among [[k-12|secondary school]] students. From a population of 1,369 Senior Secondary School I students, 115 were sampled from two coeducational schools: an experimental group of 62 taught with ChatGPT-supported feedback on quadratic equations and a control group of 53 taught conventionally, over 6 weeks. The experimental group scored higher on the Quadratic Equation Achievement Test (mean 29.18 versus 24.06; t(113) = 7.38, p = .000), and students reported that AI responses boosted their confidence (grand mean 2.61 on a four-point scale). Male students outperformed female students on the posttest (30.95 versus 25.16). The authors argue that AI can support learning when teachers provide their own input and students engage [[ethics|ethically]], while flagging [[privacy|privacy]], bias, and infrastructure as conditions that must be addressed in under-resourced contexts.
+> **Synthesis:** Oladayo and Diri (2026) used a quasi-experimental design in Ughelli North, Delta State, Nigeria, to test whether [[generative-ai|AI-generated responses]] improve [[math-education|mathematics]] achievement and [[self-efficacy|self-efficacy]] among [[k-12|secondary school]] students. From a population of 1,369 Senior Secondary School I students, 115 were sampled from two coeducational schools: an experimental group of 62 taught with ChatGPT-supported feedback on quadratic equations and a control group of 53 taught conventionally, over 6 weeks. The experimental group scored higher on the Quadratic Equation Achievement Test (mean 29.18 versus 24.06), a difference that was statistically significant, and students reported that AI responses boosted their confidence (grand mean 2.61 on a four-point scale). Male students outperformed female students on the posttest (30.95 versus 25.16). The authors argue that AI can support learning when teachers provide their own input and students engage [[ethics|ethically]], while flagging [[privacy|privacy]], bias, and infrastructure as conditions that must be addressed in under-resourced contexts.
 
 ## Key Findings
 
 1. **AI-supported group outperformed.** The 62 students taught quadratic equations with ChatGPT-generated feedback scored a mean of 29.18 on the posttest against 24.06 for the 53 controls, a mean gain of 5.12.
-2. **The achievement difference was significant.** An independent-samples t-test returned t(113) = 7.38 at p = .000, leading the authors to reject the null hypothesis of no difference between the two groups.
+2. **The achievement difference was significant.** An independent-samples t-test led the authors to reject the null hypothesis of no difference between the two groups.
 3. **Self-efficacy rose.** On a five-item questionnaire, students agreed that AI responses boosted their marks (2.67), that teachers encouraged their use (2.74), and that the tools raised self-esteem (2.73); the grand mean was 2.61.
-4. **Gender gap in achievement.** Male students scored a mean of 30.95 versus 25.16 for female students on the posttest, a difference of 5.79 that was statistically significant (t(60) = 6.08, p = .00).
-5. **No gender gap in self-efficacy.** The self-efficacy scores of male and female students did not differ significantly (t(60) = 0.08, p = .94), with means of 2.47 and 2.54.
+4. **Gender gap in achievement.** Male students scored a mean of 30.95 versus 25.16 for female students on the posttest, a difference of 5.79 that was statistically significant.
+5. **No gender gap in self-efficacy.** The self-efficacy scores of male and female students did not differ significantly, with means of 2.47 and 2.54.
 6. **Ethical conditions matter.** The authors tie the benefit to [[teacher-role|teacher]] guidance, [[ai-literacy|AI literacy]], privacy safeguards, and low-bandwidth access, warning that unmonitored AI can widen [[equity-in-ai-education|inequities]] for under-resourced Nigerian schools.
 
 ## AI-supported feedback and mathematics achievement
@@ -53,7 +53,7 @@ Male students in the experimental group outperformed female students by 5.79 poi
 - **Instructors.** Integrate AI-generated responses into mathematics lessons while providing your own input: the experimental group improved only when trained teachers guided how students used ChatGPT to check steps and get hints.
 - **Instructors.** Ask AI to explain why an answer is correct rather than supply the solution, since the authors warn that instant answers can encourage copying over reasoning and may widen gender gaps.
 - **Curriculum designers.** Review secondary mathematics syllabi to reflect AI-generated response tools as recommended [[pedagogy|teaching strategies]], and build AI literacy and ethical guidelines into the curriculum.
-- **Policymakers.** Establish regulations, local ethics committees, and governance frameworks before scaling AI adoption, and address the electricity, connectivity, and device gaps that could otherwise widen inequities.
+- **Administrators.** Establish regulations, local ethics committees, and governance frameworks before scaling AI adoption, and address the electricity, connectivity, and device gaps that could otherwise widen inequities.
 - **Researchers.** Follow up with longitudinal and gender-disaggregated studies: this six-week study cannot show whether sustained AI use builds autonomy or breeds dependency.
 
 ## Limitations

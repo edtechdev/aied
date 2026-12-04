@@ -55,10 +55,10 @@ The AI learning companion implements a five-phase inquiry cycle — Engagement, 
 
 ## What this means for practice
 
-- **Instructors:** Prepare students for automatic guidance rather than on-demand help: the companion offers support on its own schedule, so students who expect to ask for help when stuck will need a routine for reading the prompt in front of them.
-- **Instructional designers:** Judge an AI companion by more than student satisfaction. Attitude was the strongest correlate of perceived learning, which is exactly the kind of appraisal a likable tool earns without teaching anything.
-- **Developers:** Instrument perceived learning against objective performance before claiming [[learning-gains|learning gains]]; this study measured only self-reported learning after one 45-minute session, and the authors call for objective problem-solving measures.
-- **Researchers:** Report the intraclass structure when students are nested in classes and schools. These students came from 6 schools and 24 classes, and the analysis did not model that clustering, so the reported standard errors may understate uncertainty.
+- **Instructors.** Prepare students for automatic guidance rather than on-demand help: the companion offers support on its own schedule, so students who expect to ask for help when stuck will need a routine for reading the prompt in front of them.
+- **Curriculum designers.** Judge an AI companion by more than student satisfaction. Attitude was the strongest correlate of perceived learning, which is exactly the kind of appraisal a likable tool earns without teaching anything.
+- **Program leaders.** Instrument perceived learning against objective performance before claiming [[learning-gains|learning gains]]; this study measured only self-reported learning after one 45-minute session, and the authors call for objective problem-solving measures.
+- **Researchers.** Report the intraclass structure when students are nested in classes and schools. These students came from 6 schools and 24 classes, and the analysis did not model that clustering, so the reported standard errors may understate uncertainty.
 
 ## Limitations
 

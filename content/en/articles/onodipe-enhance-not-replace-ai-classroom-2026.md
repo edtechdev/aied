@@ -66,11 +66,11 @@ Three implementation lessons are reported with unusual specificity. Resistance w
 
 ## What this means for practice
 
-- **Instructors:** Distribute a structured tutor prompt rather than telling students to "use AI." The prompt in this study enforced one question at a time, prior-knowledge elicitation and explanation in the student's own words; most students used it by semester's end, and it is the cheapest element to replicate.
-- **Instructors:** Collect the conversation and a short reflection as the artifact. Requiring the shared transcript plus reflection made AI use visible without banning it, and gave the instructors evidence of how students prompted.
-- **Faculty developers:** Judge the intervention on exam or assignment performance, not on satisfaction. Perceived engagement and confidence rose significantly while exam scores did not; a department adopting this repertoire should build a comparison into its own course rather than citing these survey gains as proof.
-- **Designers:** Keep human-worked examples as the anchor in quantitative courses. Students here converged on using ChatGPT for procedure and concepts while trusting class examples for calculations — a division of labor worth designing for explicitly.
-- **Administrators:** Budget staff time for the oral-exam variant. The AI prompt reduced instructor load compared with live one-to-one Zoom orals, but rotating through breakout rooms and refining the prompt took repeated adjustment across the term.
+- **Instructors.** Distribute a structured tutor prompt rather than telling students to "use AI." The prompt in this study enforced one question at a time, prior-knowledge elicitation and explanation in the student's own words; most students used it by semester's end, and it is the cheapest element to replicate.
+- **Instructors.** Collect the conversation and a short reflection as the artifact. Requiring the shared transcript plus reflection made AI use visible without banning it, and gave the instructors evidence of how students prompted.
+- **Faculty developers.** Judge the intervention on exam or assignment performance, not on satisfaction. Perceived engagement and confidence rose significantly while exam scores did not; a department adopting this repertoire should build a comparison into its own course rather than citing these survey gains as proof.
+- **Designers.** Keep human-worked examples as the anchor in quantitative courses. Students here converged on using ChatGPT for procedure and concepts while trusting class examples for calculations — a division of labor worth designing for explicitly.
+- **Administrators.** Budget staff time for the oral-exam variant. The AI prompt reduced instructor load compared with live one-to-one Zoom orals, but rotating through breakout rooms and refining the prompt took repeated adjustment across the term.
 
 ## Limitations
 

@@ -56,11 +56,11 @@ The authors are careful about the limits of the artifact. Showing which tools in
 
 ## What this means for practice
 
-- **Expose retrievals, not reasoning, when you need something checkable.** If an assistant cites sources, rank them by measured influence and let users remove and re-run rather than showing a generated explanation.
-- **Show the removal test, not just the list.** The accept/re-run loop is what turns an explanation into a verification, and it is cheap to implement on a traced pipeline.
-- **Do not present influence scores as percentages.** They are per-item absolute values, and labeling them as shares misstates the measurement.
-- **For developers, instrument the agent before you need transparency.** A provenance tree requires trace-level telemetry, and retrofitting it after deployment is the expensive path.
-- **For evaluators, verify the ranking with counterfactuals.** Tool-removal tests check that the transparency artifact tracks dependence instead of merely looking plausible.
+- **Program designers.** Expose retrievals, not reasoning, when you need something checkable. If an assistant cites sources, rank them by measured influence and let users remove and re-run rather than showing a generated explanation.
+- **Program designers.** Show the removal test, not just the list. The accept/re-run loop is what turns an explanation into a verification, and it is cheap to implement on a traced pipeline.
+- **Researchers.** Do not present influence scores as percentages: they are per-item absolute values, and labeling them as shares misstates the measurement.
+- **Program designers.** Instrument the agent before you need transparency. A provenance tree requires trace-level telemetry, and retrofitting it after deployment is the expensive path.
+- **Researchers.** Verify the ranking with counterfactuals: tool-removal tests check that the transparency artifact tracks dependence instead of merely looking plausible.
 
 ## Limitations
 

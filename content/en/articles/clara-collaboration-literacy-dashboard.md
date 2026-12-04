@@ -13,12 +13,12 @@ confidence: high
 audience: [learning analytics designers, instructors, researchers]
 ---
 
-> **Synthesis:** LLM-generated 7C collaboration assessments fall within the range of human expert variability: overall Spearman's ρ = .701 (p < .001) between LLM and human-consensus scores, and adding the LLM as an additional analyst did not reduce inter-rater agreement (Krippendorff's α .637 → .639).
+> **Synthesis:** LLM-generated 7C collaboration assessments fall within the range of human expert variability: the model's overall scores tracked the human consensus closely, and adding the LLM as an additional analyst did not reduce agreement between the human raters.
 
 ## Key Findings
 
-2. Artifact-grounded retrieval nearly doubled recall on analytical queries, from Recall@5 = .371 (transcript-only) to .739 (all artifacts), because concept maps and collaboration assessments bridge the vocabulary gap between evaluative educator queries and informal student speech.
-3. The full artifact-access agent was rated significantly higher than the transcript-only baseline on groundedness, analytical depth, and helpfulness, with an overall effect size of r = .792 (p = .001), while factual accuracy did not differ.
+2. Artifact-grounded retrieval nearly doubled the hit rate on analytical queries, from about a third of queries with transcripts alone to nearly three quarters with all artifacts, because concept maps and collaboration assessments bridge the vocabulary gap between evaluative educator queries and informal student speech.
+3. The full artifact-access agent was rated significantly higher than the transcript-only baseline on groundedness, analytical depth, and helpfulness, a large effect, while factual accuracy did not differ.
 4. Concept maps and 7C assessments are complementary retrieval infrastructure — combining them outperforms either alone — and both are indexed into distinct vector-database collections to support mixed-initiative, human-AI reasoning over shared representations.
 
 ## Synthesis
@@ -45,10 +45,10 @@ CLARA was designed around the idea that learners, educators, and AI should reaso
 
 ## What this means for practice
 
-- **Instructors.** Debrief from the artifacts rather than replaying the recording: the concept map and 7C assessment give groups a structured characterization they can agree with, push back on, or use as a starting point, and the automated scores fell within the range of human expert variability (overall ρ = .701, p < .001). Treat them as [[scaffolding|scaffolds]], not ground truth.
-- **Instructors.** Ask the artifact-grounded agent the analytical questions you would otherwise reserve for manual review: full artifact access nearly doubled retrieval on analytical queries over transcript-only (Recall@5 = .371 to .739, MRR@5 = .942), and the agent drew higher ratings for groundedness, analytical depth, and helpfulness (r = .792, p = .001) without any difference in factual accuracy.
-- **Designers.** Index concept maps and 7C assessments in separate collections and expose that choice to the user, so a facilitator can restrict which artifact types the agent consults; CLARA's mixed-initiative controls exist precisely so users can compare representations.
-- **Designers.** Treat AI-produced artifacts as shared working material rather than endpoints — the architecture's principle is that both the user and the agent reason over the same representations, which is what makes the output open to challenge rather than simply accepted.
+- **Instructors.** Debrief from the artifacts rather than replaying the recording: the concept map and 7C assessment give groups a structured characterization they can agree with, push back on, or use as a starting point, and the automated scores fell within the range of human expert variability. Treat them as [[scaffolding|scaffolds]], not ground truth.
+- **Instructors.** Ask the artifact-grounded agent the analytical questions you would otherwise reserve for manual review: full artifact access nearly doubled retrieval on analytical queries over transcript-only, and the agent drew higher ratings for groundedness, analytical depth, and helpfulness without any difference in factual accuracy.
+- **Program designers.** Index concept maps and 7C assessments in separate collections and expose that choice to the user, so a facilitator can restrict which artifact types the agent consults; CLARA's mixed-initiative controls exist precisely so users can compare representations.
+- **Program designers.** Treat AI-produced artifacts as shared working material rather than endpoints — the architecture's principle is that both the user and the agent reason over the same representations, which is what makes the output open to challenge rather than simply accepted.
 - **Researchers.** Compare LLM and human assessments on the written reasoning as well as the score, and average repeated runs with presentation order randomized: CLARA used an independent judge model on behavioral alignment and evidence correspondence across all human-human and human-LLM pairs, with a blank key-evidence field treated as agreement when both analysts reached a similar conclusion.
 
 ## Limitations

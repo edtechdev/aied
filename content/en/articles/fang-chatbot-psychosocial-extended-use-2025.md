@@ -66,10 +66,10 @@ For education the study is a background condition, not a classroom finding. It m
 
 ## What this means for practice
 
-- **Instructors:** Treat sustained daily use of a companion-style assistant as a reason to check in, not as engagement. In this trial the participants who chose to spend the most time had the worst outcomes on all four measures.
-- **Administrators:** Do not market companion features by time-on-app. Duration was a harm marker here, and the study's own suggested levers are soft caps and break nudges rather than more availability.
-- **Designers:** Separate warmth from substitution. The engaging voice was rated most human-like yet did not improve outcomes, and trust plus social attraction — not expressiveness — marked the users who became dependent.
-- **Researchers:** Test duration directly. The authors did not manipulate usage, so the central association is correlational; a trial that assigns capped versus uncapped use would settle whether the pathway is causal.
+- **Instructors.** Treat sustained daily use of a companion-style assistant as a reason to check in, not as engagement. In this trial the participants who chose to spend the most time had the worst outcomes on all four measures.
+- **Administrators.** Do not market companion features by time-on-app. Duration was a harm marker here, and the study's own suggested levers are soft caps and break nudges rather than more availability.
+- **Program designers.** Separate warmth from substitution. The engaging voice was rated most human-like yet did not improve outcomes, and trust plus social attraction — not expressiveness — marked the users who became dependent.
+- **Researchers.** Test duration directly. The authors did not manipulate usage, so the central association is correlational; a trial that assigns capped versus uncapped use would settle whether the pathway is causal.
 
 ## Limitations
 

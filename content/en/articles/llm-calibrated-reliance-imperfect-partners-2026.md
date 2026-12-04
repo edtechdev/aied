@@ -56,10 +56,10 @@ The education analogue is concrete. A [[pedagogical-agent|tutor agent]] that con
 
 ## What this means for practice
 
-- **Constrain when agents may spend on verification.** If a model cannot price a test's expected value of information, put the threshold in the system prompt or the orchestration logic rather than leaving the decision to the model.
-- **Evaluate agents on decision sequences, not single answers.** Score a tutoring or research agent against the best available action at each step, including the option to abstain or escalate.
-- **Do not assume that exposing confidence fixes reliance.** Posterior information helped the weakest model here and slightly harmed the strongest, so measure the effect before building it into a workflow.
-- **For developers, log the actions not taken.** The failure modes show up as misallocated assistance and refused cooperation, which success-only logging will never surface.
+- **Program designers.** Constrain when agents may spend on verification. If a model cannot price a test's expected value of information, put the threshold in the system prompt or the orchestration logic rather than leaving the decision to the model.
+- **Researchers.** Evaluate agents on decision sequences, not single answers. Score a tutoring or research agent against the best available action at each step, including the option to abstain or escalate.
+- **Researchers.** Do not assume that exposing confidence fixes reliance. Posterior information helped the weakest model here and slightly harmed the strongest, so measure the effect before building it into a workflow.
+- **Program designers.** Log the actions not taken. The failure modes show up as misallocated assistance and refused cooperation, which success-only logging will never surface.
 
 ## Limitations
 

@@ -1,6 +1,6 @@
 ---
 title: "Didactic orchestration integrating artificial intelligence tools to develop creative thinking skills in students"
-created: "2026-12-02T14:10:00-05:00"
+created: "2026-12-02T13:46:44-05:00"
 updated: "2026-12-02T14:10:00-05:00"
 type: article
 published: "2026-11-19"

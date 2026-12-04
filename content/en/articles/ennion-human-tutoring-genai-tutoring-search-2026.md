@@ -65,10 +65,10 @@ Behavioral challenge-seeking did not differ by condition (p = 0.225) but tracked
 
 ## What this means for practice
 
-- **Instructors:** treat support as task design, not convenience. Human tutoring gave the calmest, steadiest experience, so keep a person available when students must get through difficulty.
-- **Instructors:** coach [[help-seeking|help-seeking]] explicitly. Students were told to ask for guidance, not answers, but not trained to do it, so specify what to request and what to refuse.
-- **Instructional designers:** expect an AI tutor to raise effort and difficulty together, and add a resolution step, such as a worked solution or teacher check, so effort is not stranded.
-- **Administrators:** position GenAI tutors as a replacement for unguided search, not for staffing. Stress ran at 32.0% in the internet group against 19.2% under the GenAI tutor.
+- **Instructors.** Treat support as task design, not convenience. Human tutoring gave the calmest, steadiest experience, so keep a person available when students must get through difficulty.
+- **Instructors.** Coach [[help-seeking|help-seeking]] explicitly. Students were told to ask for guidance, not answers, but not trained to do it, so specify what to request and what to refuse.
+- **Curriculum designers.** Expect an AI tutor to raise effort and difficulty together, and add a resolution step, such as a worked solution or teacher check, so effort is not stranded.
+- **Administrators.** Position GenAI tutors as a replacement for unguided search, not for staffing. Stress ran at 32.0% in the internet group against 19.2% under the GenAI tutor.
 
 ## Limitations
 

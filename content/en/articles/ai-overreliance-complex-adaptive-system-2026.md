@@ -44,10 +44,10 @@ A **cascade tipping result** (Prop. 3), building on Brock–Durlauf discrete cho
 ## What this means for practice
 
 - **Designers.** Make verification visible rather than merely cheap. In the model, exposing peer verification (`sV = 1.0`) drives the population to near-complete verification and cuts regret to 0.07, while lowering the private cost of checking is the weakest lever and does not reduce regret at all.
-- Do not let unverified AI use be the visible default. As social proof for unverified use rises from 0 to 0.6, verification collapses from 0.29 to 0.002 and overreliance climbs from 0.30 to 0.52.
-- Scope AI assistance to task difficulty and model quality instead of deploying it uniformly: overreliance rises from about 0.02 to 0.38 as tasks get harder, and hard tasks paired with a poor model produce the most overreliance.
+- **Program leaders.** Do not let unverified AI use be the visible default. As social proof for unverified use rises from 0 to 0.6, verification collapses from 0.29 to 0.002 and overreliance climbs from 0.30 to 0.52.
+- **Program designers.** Scope AI assistance to task difficulty and model quality instead of deploying it uniformly: overreliance rises from about 0.02 to 0.38 as tasks get harder, and hard tasks paired with a poor model produce the most overreliance.
 - **Researchers.** Estimate the model's parameters — per-task verification rates, the strength of social proof, and how trust updates after verified versus unverified use — from longitudinal traces of AI-assisted work.
-- Judge deployments by regret rather than by raw reliance rates, since the highest-regret condition (0.441, high-quality AI on hard tasks) is not the highest-overreliance condition.
+- **Administrators.** Judge deployments by regret rather than by raw reliance rates, since the highest-regret condition (0.441, high-quality AI on hard tasks) is not the highest-overreliance condition.
 
 ## Limitations
 

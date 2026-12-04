@@ -32,8 +32,8 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-- **Microclimate predicted physiological stress modestly.** A random-forest model using environmental variables reached R² = 0.425 for one EDA feature and 0.622 for another; CO₂ concentration was the most influential predictor, followed by temperature, humidity and infrared radiation.
-- **AI-generated pollution imagery was more arousing than a photograph.** Viewing a generative-filled polluted image produced a mean TVSymp of 2.27 against 1.07 for the original polluted photograph, with a Kruskal-Wallis p of 3.54E-12.
+- **Microclimate predicted physiological stress modestly.** A random-forest model using environmental variables explained a moderate share of the variance in two electrodermal features; CO₂ concentration was the most influential predictor, followed by temperature, humidity and infrared radiation.
+- **AI-generated pollution imagery was more arousing than a photograph.** Viewing a generative-filled polluted image produced more than twice the mean electrodermal arousal of the original polluted photograph, a difference far beyond chance.
 - **The scale is tiny.** Five participants (four men, one woman) generated more than 30,000 environmental readings and 300,000 EDA readings in the first experiment; four men took part in the second.
 - **The construct is not measured.** Empathy, pro-social values and stewardship are the stated aims; the reported outcomes are electrodermal features and self-assessment manikin ratings.
 
@@ -53,9 +53,9 @@ There is also a design question worth flagging. Making environmental degradation
 
 ## What this means for practice
 
-- **Use the pipeline, not the conclusion.** Body-based environmental data plus explainable models is a genuine [[inquiry-based-learning|inquiry]] activity; "this raises empathy" is not yet supported.
-- **Treat AI-generated imagery as a stimulus to be tested.** If the goal is emotional engagement, measure engagement and then measure the attitude you actually want to change.
-- **Plan for the affective response you might get.** Distressing imagery can demotivate; pair it with efficacy — something the learner can do — rather than with more threat.
+- **Instructors.** Use the pipeline, not the conclusion. Body-based environmental data plus explainable models is a genuine [[inquiry-based-learning|inquiry]] activity; "this raises empathy" is not yet supported.
+- **Curriculum designers.** Treat AI-generated imagery as a stimulus to be tested. If the goal is emotional engagement, measure engagement and then measure the attitude you actually want to change.
+- **Instructors.** Plan for the affective response you might get. Distressing imagery can demotivate; pair it with efficacy — something the learner can do — rather than with more threat.
 
 ## Limitations
 

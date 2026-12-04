@@ -23,12 +23,12 @@ ai_assist:
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Chen et al. (2026) ran a 2×2 between-subjects experiment with 24 Canadian undergraduates to test whether access to ChatGPT helps students learn a new programming concept or merely finish the task. Beginners with ChatGPT passed far more of 500 generated tests than beginners without it (410.7 vs 80.7, p=0.015), while intermediate performance barely moved (291.0 vs 290.8). Understanding ran the other way: four of six beginners with ChatGPT gave weak explanations of their own solutions, and intermediates without the tool gave the strongest explanations. The authors read this as students using [[generative-ai|generative AI]] as a [[problem-solving|problem-solving]] rather than a learning tool, and argue that both heavy reliance and minimal use produced weaker [[learning-gains|knowledge gains]] in [[cs-education|computing education]].
+> **Synthesis:** Chen et al. (2026) ran a 2×2 between-subjects experiment with 24 Canadian undergraduates to test whether access to ChatGPT helps students learn a new programming concept or merely finish the task. Beginners with ChatGPT passed far more of 500 generated tests than beginners without it (410.7 against 80.7, a reliable difference), while intermediate performance barely moved (291.0 against 290.8). Understanding ran the other way: four of six beginners with ChatGPT gave weak explanations of their own solutions, and intermediates without the tool gave the strongest explanations. The authors read this as students using [[generative-ai|generative AI]] as a [[problem-solving|problem-solving]] rather than a learning tool, and argue that both heavy reliance and minimal use produced weaker [[learning-gains|knowledge gains]] in [[cs-education|computing education]].
 
 ## Key Findings
 
-1. **Complete solutions won the task, not the concept.** Among the twelve participants who had ChatGPT, those who generated whole solutions averaged 495 of 500 tests with five of six passing every test, against 206.7 and one of six for stepwise generation (p=0.032). Only one of those twelve, P3, showed strong understanding.
-2. **Beginners gained most in score.** Beginners with ChatGPT averaged 410.7 passed tests against 80.7 without it (p=0.015). Intermediates were effectively unchanged by access to the tool, at 291.0 with ChatGPT and 290.8 without.
+1. **Complete solutions won the task, not the concept.** Among the twelve participants who had ChatGPT, those who generated whole solutions averaged 495 of 500 tests with five of six passing every test, against 206.7 and one of six for stepwise generation, a reliable difference. Only one of those twelve showed strong understanding.
+2. **Beginners gained most in score.** Beginners with ChatGPT averaged 410.7 passed tests against 80.7 without it, a reliable gain. Intermediates were effectively unchanged by access to the tool, at 291.0 with ChatGPT and 290.8 without.
 3. **Beginners' explanations ran the other way.** Four of six beginners with ChatGPT were rated weak on understanding their own solution, against one of six beginners without it. The no-ChatGPT beginners explained their reasoning more clearly even when their code failed to compile, as it did for P14 and P15.
 4. **Intermediates without the tool understood most.** Four of six intermediates without ChatGPT reached strong understanding of their solution and three of six reached strong understanding of the concept. With ChatGPT, half were partial and half weak on both measures.
 5. **Concept understanding was the one place beginners gained.** Beginners with ChatGPT split one strong, two partial, and three weak on the concept, against five partial and one weak without it. The authors connect this to four beginners asking for concept explanations, compared with one intermediate.
@@ -52,11 +52,11 @@ The transcripts also show that strategy, not access, separated the outcomes. P1 
 
 ## What this means for practice
 
-- **Instructors:** grade the explanation alongside the artifact. Working code and weak explanation coexisted for four of six beginners with ChatGPT, so a passing test suite is not evidence that the concept landed.
-- **Instructors:** teach a strategy rather than a policy. The single strong case among the twelve, P3, used complete-solution generation but read and interrogated the explanation; the authors argue against an all-or-nothing stance of banning the tool or allowing unrestricted, unguided use.
-- **Designers:** make conceptual explanation the default request. Only 33% of participants asked for code or concept explanations without [[prompt-engineering|prompting]], and concept explanation was requested by four beginners against one intermediate.
-- **Administrators:** do not read rising pass rates as learning. Beginner scores rose from 80.7 to 410.7 passed tests while beginners' solution explanations became weaker.
-- **Researchers:** test understanding inferentially and after a delay. The paper reports p-values only for task performance and codes understanding descriptively, so the knowledge-gain comparison rests on distributions of six participants per cell.
+- **Instructors.** Grade the explanation alongside the artifact. Working code and weak explanation coexisted for four of six beginners with ChatGPT, so a passing test suite is not evidence that the concept landed.
+- **Instructors.** Teach a strategy rather than a policy. The single strong case among the twelve, P3, used complete-solution generation but read and interrogated the explanation; the authors argue against an all-or-nothing stance of banning the tool or allowing unrestricted, unguided use.
+- **Designers.** Make conceptual explanation the default request. Only 33% of participants asked for code or concept explanations without [[prompt-engineering|prompting]], and concept explanation was requested by four beginners against one intermediate.
+- **Administrators.** Do not read rising pass rates as learning. Beginner scores rose from 80.7 to 410.7 passed tests while beginners' solution explanations became weaker.
+- **Researchers.** Test understanding inferentially and after a delay. The paper reports significance tests only for task performance and codes understanding descriptively, so the knowledge-gain comparison rests on distributions of six participants per cell.
 
 ## Limitations
 

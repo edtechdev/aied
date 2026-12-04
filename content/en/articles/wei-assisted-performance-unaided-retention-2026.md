@@ -60,11 +60,11 @@ The closing proposal is a design specification, and the most portable part of th
 
 ## What this means for practice
 
-- **Instructors:** Decide which of the three conditions each assessment is meant to report, and label it that way: a task completed with AI is evidence of supported performance, not of what students can do when the tool is gone.
-- **Assessment designers:** If a no-AI test is meant to certify independent capability, write the access restriction and the compliance check into the procedure, and treat a paper-based or merely invigilated test as unverified until both exist.
-- **Faculty developers:** Pair any AI-integrated unit with a scheduled unaided retrieval task later on, since the review's positive examples combined structured support with a separate independent measure.
-- **Administrators:** Do not read rising assisted-task scores as learning gains in program review; ask instead which assessments in the program produce unaided evidence and how test-time access was verified.
-- **Researchers:** Report AI availability during learning and at each test, the construct assessed, and the learning activities between assessments, since these are the three omissions that make the twelve studies uncomparable.
+- **Instructors.** Decide which of the three conditions each assessment is meant to report, and label it that way: a task completed with AI is evidence of supported performance, not of what students can do when the tool is gone.
+- **Assessment designers.** If a no-AI test is meant to certify independent capability, write the access restriction and the compliance check into the procedure, and treat a paper-based or merely invigilated test as unverified until both exist.
+- **Faculty developers.** Pair any AI-integrated unit with a scheduled unaided retrieval task later on, since the review's positive examples combined structured support with a separate independent measure.
+- **Administrators.** Do not read rising assisted-task scores as learning gains in program review; ask instead which assessments in the program produce unaided evidence and how test-time access was verified.
+- **Researchers.** Report AI availability during learning and at each test, the construct assessed, and the learning activities between assessments, since these are the three omissions that make the twelve studies uncomparable.
 
 ## Limitations
 

@@ -29,9 +29,9 @@ The paper identifies and validates two computationally straightforward behaviora
 
 ## Key Findings
 
-- **Pre-post learning gains were significant across all semesters** (η²_p = 0.059–0.259, all p < .001), confirming ITS effectiveness.
-- **Both unproductive behaviors were strongly negatively correlated with pretest scores** (ρ = −0.57 to −0.74), meaning lower-prior-knowledge students engaged in them more.
-- **After controlling for pretest scores via OLS regression**, premature hint requests still significantly predicted lower posttest (β = −0.14 to −0.28) and delayed posttest scores (β = −0.17 to −0.37). Superficial reading showed similar patterns (β = −0.06 to −0.11 posttest; β = −0.08 to −0.14 delayed).
+- **Learning gains were substantial in every semester**, confirming ITS effectiveness.
+- **Both unproductive behaviors were strongly negatively correlated with pretest scores**, meaning lower-prior-knowledge students engaged in them more.
+- **After controlling for pretest scores**, premature hint requests still predicted lower posttest and lower delayed posttest scores. Superficial hint reading showed the same pattern, more weakly.
 - **These associations replicated across all three semesters** with remarkable consistency (999 students total).
 - **The negative associations were strongest for delayed posttests**, suggesting unproductive hint use particularly harms knowledge retention.
 
@@ -49,11 +49,11 @@ Unlike prior "gaming the system" detectors requiring complex machine-learned mod
 
 ## What this means for practice
 
-- **Learning analytics designers.** Compute the two flags directly from standard ITS logs — a hint request before any solution attempt, and hint advancement faster than the 4 words/second [[benchmark|benchmark]] — instead of maintaining a 24–40-feature machine-learned gaming detector; both indicators replicated across all three semesters of the 999-student sample.
-- **Instructional designers.** Gate the bottom-out hint behind a minimum [[student-engagement|engagement]] time or a solution attempt; premature hint requests still predicted lower posttest scores (β = −0.14 to −0.28) and lower delayed posttest scores (β = −0.17 to −0.37) after controlling for pretest performance.
-- **Learning analytics designers.** Aim interventions at the students who trigger these behaviors most — both correlated strongly with low pretest scores (ρ = −0.57 to −0.74) — and track delayed posttests, where the negative associations were strongest, rather than immediate posttests alone.
+- **Program designers.** Compute the two flags directly from standard ITS logs — a hint request before any solution attempt, and hint advancement faster than the 4 words/second [[benchmark|benchmark]] — instead of maintaining a 24–40-feature machine-learned gaming detector; both indicators replicated across all three semesters of the 999-student sample.
+- **Curriculum designers.** Gate the bottom-out hint behind a minimum [[student-engagement|engagement]] time or a solution attempt; premature hint requests still predicted lower posttest and delayed posttest scores after controlling for pretest performance.
+- **Program designers.** Aim interventions at the students who trigger these behaviors most — both correlated strongly with low pretest scores — and track delayed posttests, where the negative associations were strongest, rather than immediate posttests alone.
 - **Researchers.** Do not treat improved [[help-seeking|help-seeking]] behavior as evidence of learning: the paper cites prior interventions that changed observed behavior without producing matching gains in [[learning-gains|learning]].
-- **Instructional designers.** Reframe the design question from whether to provide hints to how delivery is structured, aligning hint timing with productive-struggle principles rather than removing [[scaffolding|scaffolds]] altogether.
+- **Curriculum designers.** Reframe the design question from whether to provide hints to how delivery is structured, aligning hint timing with productive-struggle principles rather than removing [[scaffolding|scaffolds]] altogether.
 
 ## Limitations
 

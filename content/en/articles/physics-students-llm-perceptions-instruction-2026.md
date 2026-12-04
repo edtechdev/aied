@@ -39,8 +39,8 @@ Every number in this study is self-report from anonymous surveys, with no linked
 
 ## What this means for practice
 - **Instructors.** Pair any lesson on how LLMs work with a change to the conditions of use. Beliefs shifted in this study while convenience-driven use did not, so a policy or task redesign has to carry the behavioral half.
-- **Course and [[curriculum-design|curriculum]] designers.** Address deadline pressure explicitly, since it was the second strongest motivator reported; alternative submission timing or scaffolded problem sets act on the stated driver rather than on attitudes.
-- **Learning designers.** Build the reflective lesson into the course sequence rather than delivering it once; the belief shift this study measured is the easier half, and repeated contact with how these models actually work is what keeps it available when a deadline arrives.
+- **Curriculum designers.** Address deadline pressure explicitly in the [[curriculum-design|curriculum]], since it was the second strongest motivator reported; alternative submission timing or scaffolded problem sets act on the stated driver rather than on attitudes.
+- **Curriculum designers.** Build the reflective lesson into the course sequence rather than delivering it once; the belief shift this study measured is the easier half, and repeated contact with how these models actually work is what keeps it available when a deadline arrives.
 
 ## Limitations
 - 53 pre-lesson and 42 post-lesson responses from one required first-year course for physics majors at a single institution, with anonymous surveys that cannot be linked across the two waves.

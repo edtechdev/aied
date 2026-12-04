@@ -1,6 +1,6 @@
 ---
 title: "From AI fatigue to compassionate practice: Building student AI literacy through continuous feedback and reflective practice"
-created: "2026-11-29T07:00:00-05:00"
+created: "2026-11-29T06:49:31-05:00"
 updated: "2026-11-29T07:00:00-05:00"
 type: article
 authors: ["Galea, G.", "Cowling, M. A."]

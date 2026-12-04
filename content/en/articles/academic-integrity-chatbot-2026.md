@@ -56,10 +56,10 @@ Because the raters helped build the scenarios, the benchmark tests whether the t
 
 ## What this means for practice
 
-- **Use an internal expert benchmark as a first filter, not as evidence of accuracy.** A positive mean from colleagues who wrote the test cases answers "does this look right to us", not "is this right".
-- **Read the lower tail, not the mean.** The authors' design guidance — uncertainty-first wording, explicit context checks, human escalation — comes from the worst-rated responses rather than from the average.
-- **Assign an owner for policy versioning.** A guidance chatbot quoting an outdated policy is a governance failure, so policy ownership and audit belong in the deployment plan.
-- **Test fresh sessions and repeated generations before rollout.** This evaluation rated one fixed response per scenario from a single conversation, which is not how students will use the tool.
+- **Program leaders.** Use an internal expert benchmark as a first filter, not as evidence of accuracy. A positive mean from colleagues who wrote the test cases answers "does this look right to us", not "is this right".
+- **Program designers.** Read the lower tail, not the mean. The authors' design guidance — uncertainty-first wording, explicit context checks, human escalation — comes from the worst-rated responses rather than from the average.
+- **Administrators.** Assign an owner for policy versioning. A guidance chatbot quoting an outdated policy is a governance failure, so policy ownership and audit belong in the deployment plan.
+- **Program leaders.** Test fresh sessions and repeated generations before rollout. This evaluation rated one fixed response per scenario from a single conversation, which is not how students will use the tool.
 
 ## Limitations
 

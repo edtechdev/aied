@@ -54,11 +54,11 @@ The authors argue that asymmetry is structural but not intrinsically harmful; wh
 
 ## What this means for practice
 
-- **Treat the construct as a hypothesis, not a finding.** The paper offers no data, so classroom or clinical decisions should not be justified by it. Use it to frame local hypotheses, not as evidence that AI companions help or harm.
-- **Separate relationship quality from usage quantity.** The framework deliberately measures psychological bonding rather than screen time or message counts, which is a more useful lens for a [[teacher-role|teacher]] or counselor assessing what AI use is doing for a student than frequency alone.
-- **Watch the surrounding context, not just the AI use.** The dual model predicts that similar levels of AI connectedness carry different implications depending on the strength of a student's offline relationships; a student with rich real-world support and one without should not be read the same way.
-- **Name the asymmetry in discussions with students.** Because the construct is defined as psychologically real yet ethically asymmetric, a classroom or advising conversation can acknowledge that the feeling of being understood is genuine while noting that the system has no stake and no capacity for reciprocity.
-- **Attend to design and default settings as much as individual behavior.** The authors locate much of the risk in systems tuned for frictionless, sycophantic engagement, which makes design choices and platform incentives a legitimate target for institutional attention alongside student guidance.
+- **Instructors.** Treat the construct as a hypothesis, not a finding. The paper offers no data, so classroom or clinical decisions should not be justified by it. Use it to frame local hypotheses, not as evidence that AI companions help or harm.
+- **Instructors.** Separate relationship quality from usage quantity. The framework deliberately measures psychological bonding rather than screen time or message counts, which is a more useful lens for a [[teacher-role|teacher]] or counselor assessing what AI use is doing for a student than frequency alone.
+- **Instructors.** Watch the surrounding context, not just the AI use. The dual model predicts that similar levels of AI connectedness carry different implications depending on the strength of a student's offline relationships; a student with rich real-world support and one without should not be read the same way.
+- **Instructors.** Name the asymmetry in discussions with students. Because the construct is defined as psychologically real yet ethically asymmetric, a classroom or advising conversation can acknowledge that the feeling of being understood is genuine while noting that the system has no stake and no capacity for reciprocity.
+- **Administrators.** Attend to design and default settings as much as individual behavior. The authors locate much of the risk in systems tuned for frictionless, sycophantic engagement, which makes design choices and platform incentives a legitimate target for institutional attention alongside student guidance.
 
 ## Limitations
 

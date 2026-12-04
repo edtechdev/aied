@@ -74,11 +74,11 @@ The integrity number is more actionable. 81% of students were unaware or unsure 
 
 ## What this means for practice
 
-- **Instructors:** Redesign the demand, not the attitude. If workload drives use, staggering deadlines and staging large assignments changes the condition that produces last-minute AI use. A workshop for students who already use the tool weekly has little room to move.
-- **Instructors:** Grade process artifacts, not only products. Because the performance outcome is a self-rating, add one task the student cannot self-assess: an unaided exercise, a short oral defense, or a graded revision log.
-- **Instructors:** Teach the citation rule as a rule. Give students the concrete form — what must be disclosed, how AI assistance is cited in this course, what counts as unacceptable — and test it on examples. The 81% is a norm that was never made operational for them.
-- **Administrators:** Treat GenAI as coping infrastructure in low-resource systems. Prohibition without workload relief relocates use rather than removing it, and access quality — data cost, connectivity, device capability — needs measuring separately from access itself.
-- **Researchers:** Read perceived improvement as experience, not achievement. Label the performance result as self-reported perceived change, and pair it with an outcome measure from a different source.
+- **Instructors.** Redesign the demand, not the attitude. If workload drives use, staggering deadlines and staging large assignments changes the condition that produces last-minute AI use. A workshop for students who already use the tool weekly has little room to move.
+- **Instructors.** Grade process artifacts, not only products. Because the performance outcome is a self-rating, add one task the student cannot self-assess: an unaided exercise, a short oral defense, or a graded revision log.
+- **Instructors.** Teach the citation rule as a rule. Give students the concrete form — what must be disclosed, how AI assistance is cited in this course, what counts as unacceptable — and test it on examples. The 81% is a norm that was never made operational for them.
+- **Administrators.** Treat GenAI as coping infrastructure in low-resource systems. Prohibition without workload relief relocates use rather than removing it, and access quality — data cost, connectivity, device capability — needs measuring separately from access itself.
+- **Researchers.** Read perceived improvement as experience, not achievement. Label the performance result as self-reported perceived change, and pair it with an outcome measure from a different source.
 
 ## Limitations
 

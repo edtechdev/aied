@@ -26,7 +26,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Wu and Zhang surveyed 500 students in grades 7–12 and fitted a structural equation model in which self-reported [[generative-ai|generative AI]] use predicts two self-reported competencies: innovation capability and digital literacy. The paths are large — β = 0.862 and β = 0.835, both p < .001, with R² = .744 and R² = .697. Read against the paper's correlation table, though, the model is one predictor against two correlated outcomes: the coefficients restate the correlations, so heavier users rate themselves higher, but use may not have produced the gain. The usable finding is narrower than the abstract — depth and breadth of use track the outcomes, frequency does not, and prior AI experience moderated nothing.
+> **Synthesis:** Wu and Zhang surveyed 500 students in grades 7–12 and fitted a structural equation model in which self-reported [[generative-ai|generative AI]] use predicts two self-reported competencies: innovation capability and digital literacy. The paths are large and the model explains most of the variance in both outcomes. Read against the paper's correlation table, though, the model is one predictor against two correlated outcomes: the coefficients restate the correlations, so heavier users rate themselves higher, but use may not have produced the gain. The usable finding is narrower than the abstract — depth and breadth of use track the outcomes, frequency does not, and prior AI experience moderated nothing.
 
 ## Key Findings
 
@@ -60,10 +60,10 @@ The null prior-experience interaction points the same way. One in four students 
 
 ## What this means for practice
 
-- **Instructors:** design for depth and variety, not logins. Rotate generative AI across analysis, drafting, critique and revision rather than repeating one familiar workflow.
-- **Curriculum designers:** treat innovation capability and digital literacy as one target. The 0.791 association favors tasks that need both a creative solution and an evaluated source.
-- **Administrators:** do not tier access by self-reported experience; a quarter had none and experience did not moderate the outcome.
-- **Researchers:** do not repeat the single-predictor specification. Add prior achievement and a mediator, and use two waves if bidirectionality is the claim.
+- **Instructors.** Design for depth and variety, not logins. Rotate generative AI across analysis, drafting, critique and revision rather than repeating one familiar workflow.
+- **Curriculum designers.** Treat innovation capability and digital literacy as one target. The strong association between them favors tasks that need both a creative solution and an evaluated source.
+- **Administrators.** Do not tier access by self-reported experience; a quarter had none and experience did not moderate the outcome.
+- **Researchers.** Do not repeat the single-predictor specification. Add prior achievement and a mediator, and use two waves if bidirectionality is the claim.
 
 ## Limitations
 

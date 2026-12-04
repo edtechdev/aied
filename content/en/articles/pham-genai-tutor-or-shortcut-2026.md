@@ -30,7 +30,7 @@ ethics: [differential-effects-across-learner-groups]
 ## Key Findings
 
 1. **A purpose-built tutor beat strong conventional teaching.** At Harvard, 194 introductory physics students using a tutor built on the course's own problems and feedback notes learned more than twice as much as the [[active-learning|active-learning]] class in less time, a median of about 49 versus 75 minutes.
-2. **A general course assistant lowered grades across a whole university.** At Maryland, 30 instructors and 2,379 students used a GPT-4o assistant for a full semester: final grades fell 0.37 SD and participation in course activities fell 0.90 SD, with larger losses for first-generation students.
+2. **A general course assistant lowered grades across a whole university.** At Maryland, 30 instructors and 2,379 students used a GPT-4o assistant for a full semester: final grades fell by about a third of a standard deviation and participation in course activities by nearly a full standard deviation, with larger losses for first-generation students.
 3. **Usage patterns, not access, explain the Maryland failure.** Only about 15% of students used the tool; about 74% of requests sought information, explanations or solutions and only 0.7% asked for feedback on the student's own work; nearly all instructors kept the default direct-instruction mode, and none built the tool into assignments.
 4. **Grounding a chatbot in course materials was not enough on its own.** A course-grounded [[conversational-ai|chatbot]] across about 500 marketing students over one semester produced no significant effects on achievement, interest, self-efficacy or engagement, and unrestricted ChatGPT access reduced student effort and knowledge retention.
 5. **One design choice decided help versus harm in a school trial.** Among nearly 1,000 Turkish high-school students given GPT-4, a standard ChatGPT-like interface raised practice performance by 48% over control but left students scoring 17% lower once access was removed; a version prompted not to give answers showed no such decline.
@@ -63,11 +63,11 @@ Pham argues the mandated code of conduct should be written as a teaching framewo
 
 ## What this means for practice
 
-- **Configure the tool for guidance, not answers.** Where a tutor mode exists, turn it on; where it does not, give students a prompt that asks AI to guide rather than answer.
-- **Build the tool into the assignment, and pilot with a comparison group before scaling.** Require the attempt, the AI feedback and the revision as a sequence: the Maryland tool arrived without lecturer training in course design and with no instructor wiring it into assignments.
-- **Keep an [[assessment|assessment]] component without AI.** In-class tests, oral checks or presentations are the only measures here that show what students can do once the tool is gone.
-- **Watch the students with the weakest preparation.** The largest losses fell on first-generation students and participation fell 0.90 SD across treated classes, so monitoring should target disengagement rather than average performance.
-- **Do not let detector output decide a case.** Seven detectors averaged 61.3% false positives on non-native English essays; treat a flag as a reason for human review.
+- **Instructors.** Configure the tool for guidance, not answers. Where a tutor mode exists, turn it on; where it does not, give students a prompt that asks AI to guide rather than answer.
+- **Instructors.** Build the tool into the assignment, and pilot with a comparison group before scaling. Require the attempt, the AI feedback and the revision as a sequence: the Maryland tool arrived without lecturer training in course design and with no instructor wiring it into assignments.
+- **Assessment designers.** Keep an [[assessment|assessment]] component without AI. In-class tests, oral checks or presentations are the only measures here that show what students can do once the tool is gone.
+- **Instructors.** Watch the students with the weakest preparation. The largest losses fell on first-generation students and participation fell sharply across treated classes, so monitoring should target disengagement rather than average performance.
+- **Administrators.** Do not let detector output decide a case. Seven detectors averaged 61.3% false positives on non-native English essays; treat a flag as a reason for human review.
 
 ## Limitations
 

@@ -27,7 +27,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** A survey of 381 full-time students at a technical university in Uzbekistan compared how undergraduates and graduate students report using [[generative-ai|generative AI]] alongside attention, cognitive load, [[motivation|motivation]], [[self-regulated-learning|self-regulation]] and ethical autonomy. Graduate students scored higher on six of seven scales, most sharply on ethics and academic autonomy (d = 1.47) and AI use (d = 1.29); cognitive load did not (p = .296). Ethics (β = 0.446), self-regulation (β = 0.279) and motivation (β = 0.178) predicted the authors' exploratory Neuro-AI Pedagogical Competence scale (R2 = 0.799), but use frequency did not (β = 0.030, p = .399). Academic stage appears to shape how students regulate and justify AI use, not just how often they use it, though overlapping scales keep the model exploratory.
+> **Synthesis:** A survey of 381 full-time students at a technical university in Uzbekistan compared how undergraduates and graduate students report using [[generative-ai|generative AI]] alongside attention, cognitive load, [[motivation|motivation]], [[self-regulated-learning|self-regulation]] and ethical autonomy. Graduate students scored higher on six of seven scales, most sharply on [[ethics|ethics]] and academic autonomy and on how much they use AI; cognitive load was the one scale that did not differ. Ethics, self-regulation and motivation predicted the authors' exploratory Neuro-AI Pedagogical Competence scale and accounted for most of its variance, but use frequency did not. Academic stage appears to shape how students regulate and justify AI use, not just how often they use it, though overlapping scales keep the model exploratory.
 
 ## Key Findings
 
@@ -58,11 +58,11 @@ The reliability reporting is transparent: the 30-item instrument spans seven sca
 
 ## What this means for practice
 
-- **Instructors:** Treat ethical reasoning as a teachable undergraduate target: undergraduates averaged 3.527 (SD = 1.003) against 4.627; build appraisal tasks around the line between support and substitution.
-- **Instructors:** Do not read heavy AI use as competence. Frequency predicted nothing once self-regulation and ethics were controlled, so require planning, monitoring and justification routines, not prompt counts.
-- **Designers:** Differentiate AI-integrated tasks by level: scaffolded, structured tasks early, more autonomous ethics-focused tasks at postgraduate level.
-- **Administrators:** Fund attention and workload support separately from tool access: digital attention was the lowest scale (M = 2.642) and cognitive load did not differ by level, so buying more licenses fixes neither.
-- **Researchers:** Treat the scale as a draft: run confirmatory factor analysis on an independent sample and drop items duplicating the predictors before comparing cohorts.
+- **Instructors.** Treat ethical reasoning as a teachable undergraduate target: undergraduates scored markedly lower than graduate students on the ethics scale, so build appraisal tasks around the line between support and substitution.
+- **Instructors.** Do not read heavy AI use as competence. Frequency predicted nothing once self-regulation and ethics were controlled, so require planning, monitoring and justification routines, not prompt counts.
+- **Curriculum designers.** Differentiate AI-integrated tasks by level: scaffolded, structured tasks early, more autonomous ethics-focused tasks at postgraduate level.
+- **Administrators.** Fund attention and workload support separately from tool access: digital attention was the weakest scale across the sample and cognitive load did not differ by level, so buying more licenses fixes neither.
+- **Researchers.** Treat the scale as a draft: run confirmatory factor analysis on an independent sample and drop items duplicating the predictors before comparing cohorts.
 
 ## Limitations
 

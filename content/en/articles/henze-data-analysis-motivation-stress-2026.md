@@ -58,10 +58,10 @@ The emotional results are read through [[self-determination-theory|self-determin
 
 ## What this means for practice
 
-- **Instructors:** Do not expect a chatbot to raise test scores in a single guided session. In this study it did not, and the honest measure is an unaided post-test rather than how supported students felt while working.
-- **Designers:** The features implicated here are conversational and structural, not model-specific: a mentor-not-solver prompt, stepwise pauses that force the student to choose the next move, and feedback tied to the student's own data. Excel users also preferred the AI method, which the authors attribute partly to the reduced manual calculation it required.
-- **Researchers:** Measure affect and achievement separately, because they moved in opposite directions. A control that offers the same feedback without [[generative-ai|generative AI]] would separate interactivity from the model, and the chatbot's scientific outputs need systematic validation, which this study did not perform.
-- **Administrators:** Satisfaction and perceived effectiveness will favor the AI tool even when learning is unchanged, so procurement decisions based on student ratings alone will overstate the benefit.
+- **Instructors.** Do not expect a chatbot to raise test scores in a single guided session. In this study it did not, and the honest measure is an unaided post-test rather than how supported students felt while working.
+- **Program designers.** The features implicated here are conversational and structural, not model-specific: a mentor-not-solver prompt, stepwise pauses that force the student to choose the next move, and feedback tied to the student's own data. Excel users also preferred the AI method, which the authors attribute partly to the reduced manual calculation it required.
+- **Researchers.** Measure affect and achievement separately, because they moved in opposite directions. A control that offers the same feedback without [[generative-ai|generative AI]] would separate interactivity from the model, and the chatbot's scientific outputs need systematic validation, which this study did not perform.
+- **Administrators.** Satisfaction and perceived effectiveness will favor the AI tool even when learning is unchanged, so procurement decisions based on student ratings alone will overstate the benefit.
 
 ## Limitations
 

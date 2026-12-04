@@ -1,6 +1,6 @@
 ---
 title: "Comparing human-AI collaboration and teacher-student collaboration in developing pre-service teachers' instructional design competence: an experimental study"
-created: "2026-11-18T09:50:00-05:00"
+created: "2026-11-18T09:22:29-05:00"
 updated: "2026-11-18T09:50:00-05:00"
 type: article
 pedagogy: [collaborative-learning]
@@ -26,7 +26,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wang and colleagues (2026) ran an eight-week crossover experiment with 36 pre-service primary teachers at one Chinese normal university, alternating between revision [[feedback|feedback]] from a [[generative-ai|generative AI]] and from frontline teachers while students drafted one instructional design per week. Both conditions improved [[learning-design|instructional design]] competence substantially — the time main effect was F(1.67, 56.86) = 463.96, ηp² = 0.932, with scores rising from 3.11 to 4.04 to 4.43 across pre-test, week 4 and week 8. Overall gains did not differ significantly between the two strategies (0.74 for teacher-student collaboration versus 0.59 for [[human-ai-collaboration|human-AI collaboration]], p = 0.217, d = 0.21), but the profiles differed by dimension: teacher feedback produced larger gains in writing teaching objectives (d = 0.47) while the AI produced larger gains in designing the teaching process (d = 0.36). Students also reported a markedly better learning experience with the teacher on every flow dimension measured.
+> **Synthesis:** Wang and colleagues (2026) ran an eight-week crossover experiment with 36 pre-service primary teachers at one Chinese normal university, alternating between revision [[feedback|feedback]] from a [[generative-ai|generative AI]] and from frontline teachers while students drafted one instructional design per week. Both conditions improved [[learning-design|instructional design]] competence substantially — scores rose from 3.11 to 4.04 to 4.43 across pre-test, week 4 and week 8, and time accounted for almost all of the variance. Overall gains did not differ significantly between the two strategies (0.74 for teacher-student collaboration versus 0.59 for [[human-ai-collaboration|human-AI collaboration]], a small gap), but the profiles differed by dimension: teacher feedback produced larger gains in writing teaching objectives while the AI produced larger gains in designing the teaching process. Students also reported a markedly better learning experience with the teacher on every flow dimension measured.
 
 ## Key Findings
 
@@ -55,7 +55,7 @@ The learning-experience result is the sharper signal. On the flow measure, which
 
 - **Faculty developers.** Use AI for the parts of design work that benefit from generating options — activities, sequences, materials — and keep [[human-in-the-loop-ai|human review]] on the objective-setting stage, where this study found AI weaker.
 - **Instructors.** Do not read "no significant difference" as "either is fine"; the learning-experience gap is real and affects whether students stay engaged with revision.
-- **Teacher educators.** Build in explicit feedback comparison, asking pre-service teachers to contrast AI suggestions with expert feedback, so the difference in what each notices becomes part of the curriculum.
+- **Faculty developers.** Build in explicit feedback comparison, asking pre-service teachers to contrast AI suggestions with expert feedback, so the difference in what each notices becomes part of the curriculum.
 - **Researchers.** Report dimension-level and experience outcomes alongside total scores; the total-score comparison hid two opposite effects.
 
 ## Limitations

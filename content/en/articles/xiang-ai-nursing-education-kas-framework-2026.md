@@ -33,9 +33,9 @@ verified: [citation, numbers, links]
 ## Key Findings
 
 1. The search across PubMed, Embase, Web of Science and CNKI returned 1,750 records; 322 duplicates were removed, 6 of the included studies had been retracted, 1,197 records were excluded on title and abstract, and 225 full texts were assessed to yield 23 studies.
-2. The included work spans 2022 to 2026 and 15 countries, with 14 of the 23 studies (60.9%) published in 2025, and the United States (5, 21.7%) and China (3, 13.0%) accounting for the largest shares.
+2. The included work spans 2022 to 2026 and 15 countries, with 14 of the 23 studies published in 2025, and the United States (5 studies) and China (3) accounting for the largest shares.
 3. Most of the evidence is itself secondary: 15 of the 23 studies are reviews, against 4 [[qualitative-research|qualitative]] and 4 [[quantitative-research|quantitative]] studies, so the proposed framework is built largely on syntheses of syntheses.
-4. Learners were the target population in 12 studies (52.2%), educators in 5 (21.7%) and both in 6 (26.1%), while [[medical-education|medical education]] was the dominant application domain with 11 studies (47.8%) ahead of general education with 9 (39.1%). Nursing contributed 6 of those 11 medical-education studies.
+4. Learners were the target population in 12 studies, educators in 5 and both in 6, while [[medical-education|medical education]] was the dominant application domain with 11 studies ahead of general education with 9. Nursing contributed 6 of those 11 medical-education studies.
 5. The KAS model yields three dimensions and 12 sub-dimensions: foundational, technical, ethics and application knowledge; critical thinking, responsibility, ethical values, and openness and adaptability; and operational, application, collaborative and evaluation skills.
 6. Attention is concentrated in foundational AI knowledge, AI ethics knowledge (14 studies), responsibility (14), application skills (16) and evaluation skills (18), while technical AI knowledge, AI application knowledge and operational skills were each addressed in only 9 studies and collaborative skills in 7.
 7. Existing nursing frameworks were reviewed and found wanting: the N.U.R.S.E.S. framework, the AI-ABCs framework and the CARE [[prompt-engineering|prompt engineering]] framework either lack a clear [[pedagogy|pedagogical]] pathway or cover isolated skills, which is the gap the 12-dimension version is meant to close.
@@ -54,10 +54,10 @@ The recommendation that follows from the counts is a sequencing rule, and it is 
 
 ## What this means for practice
 
-- Map each course to the 12 sub-dimensions before choosing tools. The count of what the literature discusses is not a count of what works, but a curriculum that cannot name which sub-dimension a module targets has no way to notice that its ethics content is doing the work while its operational skills content is absent.
-- Treat evaluation skill as the clinical core, not an advanced topic. It is the most strongly supported sub-dimension at 18 studies, it has the clearest reliability evidence in nursing at an intraclass correlation above 0.97 for scoring therapeutic communication, and it is the competency that preserves the nurse's final judgment.
-- Sequence for the infrastructure the program actually has. Foundational and ethics knowledge, critical thinking, responsibility and evaluation can be taught through case discussion and workflow demonstration; operational skills need simulation, and a program that cannot fund high-fidelity or virtual reality simulation should say so and use screen-based cases rather than dropping the dimension.
-- Do not treat the named nursing frameworks as curricula. N.U.R.S.E.S., AI-ABCs and CARE each cover a slice and none supplies assessment methods or a pedagogical pathway, which is why adopting one whole leaves a program unable to say what it teaches or how it checks.
+- **Curriculum designers.** Map each course to the 12 sub-dimensions before choosing tools. The count of what the literature discusses is not a count of what works, but a curriculum that cannot name which sub-dimension a module targets has no way to notice that its ethics content is doing the work while its operational skills content is absent.
+- **Curriculum designers.** Treat evaluation skill as the clinical core, not an advanced topic. It is the most strongly supported sub-dimension at 18 studies, it has the clearest reliability evidence in nursing at an intraclass correlation above 0.97 for scoring therapeutic communication, and it is the competency that preserves the nurse's final judgment.
+- **Program leaders.** Sequence for the infrastructure the program actually has. Foundational and ethics knowledge, critical thinking, responsibility and evaluation can be taught through case discussion and workflow demonstration; operational skills need simulation, and a program that cannot fund high-fidelity or virtual reality simulation should say so and use screen-based cases rather than dropping the dimension.
+- **Curriculum designers.** Do not treat the named nursing frameworks as curricula. N.U.R.S.E.S., AI-ABCs and CARE each cover a slice and none supplies assessment methods or a pedagogical pathway, which is why adopting one whole leaves a program unable to say what it teaches or how it checks.
 
 ## Limitations
 

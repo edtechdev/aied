@@ -1,6 +1,6 @@
 ---
 title: "Student perceptions of generative artificial intelligence in university education: a study using the ZMET technique"
-created: "2026-12-02T14:10:00-05:00"
+created: "2026-12-02T13:46:44-05:00"
 updated: "2026-12-02T14:10:00-05:00"
 type: article
 published: "2026-11-16"

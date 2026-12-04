@@ -1,6 +1,6 @@
 ---
 title: "Development and Preliminary Psychometric Evaluation of a Digital-Intelligence Literacy Self-Report Scale Among Students in Medical and Health-Related Programs"
-created: "2026-11-27T14:50:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T14:50:00-05:00"
 type: article
 published: "2026-10-28"

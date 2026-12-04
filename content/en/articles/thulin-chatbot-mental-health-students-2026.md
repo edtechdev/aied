@@ -60,10 +60,10 @@ Stigma behaved unlike the hypothesis. Perceived stigma was associated with use o
 
 ## What this means for practice
 
-- **Instructors:** Treat chatbot use as ordinary background behavior rather than a fringe practice. 15.4% had used one for a mental health reason, and the likeliest users knew least about AI. Teach students to verify AI-generated mental health information, to recognize the limits of general-purpose systems, and to know which situations require professional or emergency support, without presenting chatbots as either uniformly harmful or clinically adequate.
-- **Administrators:** Read chatbot prevalence as a signal about service access. Use rose with each additional barrier, so cost, scheduling, privacy and identity-based mistreatment are the levers that plausibly reduce reliance on general-purpose tools.
-- **Designers:** Do not read user trust as [[trust-calibration|calibrated trust]]. Trust was low even among users, and the students with the least AI knowledge were the most likely to be using the tool.
-- **Researchers:** Test the direction of these associations. This survey cannot say whether need and barriers lead to chatbot use, whether use changes perceptions of need, or where in a help-seeking sequence the chatbot sits.
+- **Instructors.** Treat chatbot use as ordinary background behavior rather than a fringe practice. 15.4% had used one for a mental health reason, and the likeliest users knew least about AI. Teach students to verify AI-generated mental health information, to recognize the limits of general-purpose systems, and to know which situations require professional or emergency support, without presenting chatbots as either uniformly harmful or clinically adequate.
+- **Administrators.** Read chatbot prevalence as a signal about service access. Use rose with each additional barrier, so cost, scheduling, privacy and identity-based mistreatment are the levers that plausibly reduce reliance on general-purpose tools.
+- **Program designers.** Do not read user trust as [[trust-calibration|calibrated trust]]. Trust was low even among users, and the students with the least AI knowledge were the most likely to be using the tool.
+- **Researchers.** Test the direction of these associations. This survey cannot say whether need and barriers lead to chatbot use, whether use changes perceptions of need, or where in a help-seeking sequence the chatbot sits.
 
 ## Limitations
 

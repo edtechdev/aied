@@ -28,11 +28,11 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-- Human- and AI-moderated debates did not differ significantly on any measured dimension; t statistics ran from 0.23 to 1.30 and p values from 0.198 to 0.818.
-- Mean ratings were close, and modestly higher in the AI condition for hedonic motivation (3.95 versus 3.68), utility (3.76 versus 3.61) and usage intention (3.59 versus 3.27).
-- Moderation effectiveness predicted perceived utility in every group: 0.694 in the full sample, 0.697 in the bot group and 0.722 in the human group, all p = 0.000.
-- Perceived utility predicted usage intention everywhere, most strongly under AI moderation (0.806, p = 0.004 versus 0.495, p = 0.014), while satisfaction did so only in the human group (0.556, p = 0.002).
-- In the human-moderated group, moderation effectiveness showed no significant indirect effect on usage intention through satisfaction (p = 0.164) or utility (p = 0.084).
+- Human- and AI-moderated debates did not differ significantly on any measured dimension; the differences were small throughout.
+- Mean ratings were close, with the AI condition slightly ahead on enjoyment, perceived utility and intention to use.
+- Moderation effectiveness predicted perceived utility in every group, with near-identical coefficients in the full sample, the bot group and the human group.
+- Perceived utility predicted usage intention everywhere, most strongly under AI moderation; satisfaction predicted it only in the human-moderated group.
+- In the human-moderated group, moderation effectiveness had no significant indirect effect on usage intention through either satisfaction or utility.
 
 ## Design and setting
 
@@ -60,10 +60,10 @@ The paper also flags what the design cannot show: [[llm|language models]] strugg
 
 ## What this means for practice
 
-- Treat AI debate moderators as a scaling aid for large or lightly staffed courses rather than a replacement, keeping human oversight for ethical, relational and [[pedagogy|pedagogical]] reasons.
-- Design the moderator prompt around the behaviors expected of faculty: neutrality, equal speaking time, short directions, on-topic enforcement, follow-up questions and de-escalation.
-- For AI-moderated activities, make usefulness visible rather than relying on enjoyment; perceived utility, not satisfaction, drove reuse in the bot condition.
-- Evaluate deployments for equity before scaling, because the study did not test handling of sarcasm, indirect language or minority communication styles.
+- **Program leaders.** Treat AI debate moderators as a scaling aid for large or lightly staffed courses rather than a replacement, keeping human oversight for ethical, relational and [[pedagogy|pedagogical]] reasons.
+- **Instructors.** Design the moderator prompt around the behaviors expected of faculty: neutrality, equal speaking time, short directions, on-topic enforcement, follow-up questions and de-escalation.
+- **Instructors.** For AI-moderated activities, make usefulness visible rather than relying on enjoyment; perceived utility, not satisfaction, drove reuse in the bot condition.
+- **Administrators.** Evaluate deployments for equity before scaling, because the study did not test handling of sarcasm, indirect language or minority communication styles.
 
 ## Limitations
 

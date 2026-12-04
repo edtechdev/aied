@@ -1,6 +1,6 @@
 ---
 title: "Comparison of vision language models on medical examination questions including medical image modalities"
-created: "2026-12-01T10:10:00-05:00"
+created: "2026-12-01T09:25:09-05:00"
 updated: "2026-12-01T10:10:00-05:00"
 type: article
 published: "2026"

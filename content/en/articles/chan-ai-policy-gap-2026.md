@@ -37,7 +37,7 @@ ethics: [ai-use-disclosure, privacy]
 3. **Five themes, unevenly carried.** Human-centeredness, safeguarding, embeddedness, governance and AI readiness organized the corpus. Human-centeredness was most prominent (42 codings in funding-specific policies, 70 in general), safeguarding next (32 and 63), embeddedness third (11 and 22). Governance appeared only in general policies (46 codings) and AI readiness only there (26), present in just 16 of the 46 documents.
 4. **The missing themes are the machinery.** No funding-specific document contained a governance code — no oversight structure, monitoring process or data-management provision — and none contained an AI-readiness code covering training, infrastructure or research capacity. The instruments that bind applicants regulate conduct; the instruments that describe governance do not bind them.
 5. **Disclosure is the operative condition, and it is specified inconsistently.** Applicants may generally use AI if they disclose it: the National Endowment for the Humanities requires them to indicate clearly where AI-generated outputs appear, Cancer Research UK requires the model and the prompts, and other funders ask only for a general statement. Reviewers are commonly barred from uploading applications and from using AI to rate proposals; the European Research Council sets "non-delegation" as a principle.
-6. **The coding is checkable.** A second researcher independently reviewed 312 coded extracts, agreeing on 288 and disagreeing on 24, an overall agreement rate of 92.3% with Cohen's kappa of 0.90.
+6. **The coding is checkable.** A second researcher independently reviewed 312 coded extracts, agreeing with the first on 288 and disagreeing on 24 — an agreement rate of 92.3%, far above what chance alone would produce.
 
 ## Why the funder layer does not reproduce national AI policy
 
@@ -69,11 +69,11 @@ What remains is a description. Using [[qualitative-research|document analysis]],
 
 ## What this means for practice
 
-- **Write the funding-specific document, not just the institutional one.** A general AI policy addresses a funder's own staff and is not a condition of award. Most bodies stop there, leaving applicants to infer expectations from documents not written for them.
-- **Specify disclosure at the granularity the decision requires.** Name the model, the prompts and where in the proposal output appears, as Cancer Research UK does. A general statement gives a reviewer nothing to check and invites the speculation several funders prohibit.
-- **Keep applicant and reviewer rules separate.** Permission with disclosure for applicants and non-delegation for evaluators address different risks: authorship and [[privacy|data privacy]] on one side, judgment on the other. One rule for both mis-specifies what is protected.
-- **Fund the readiness line if you require the capability.** No funding-specific policy in the corpus mentions training, infrastructure or research capacity. A funder expecting AI-assisted proposals without funding the capacity shifts the cost to institutions and rewards those already equipped.
-- **For researchers, read the funder's funding-specific policy before the institutional one.** Where none exists, the operative constraints are the general AI policy plus existing research-integrity and data-protection rules.
+- **Administrators.** Write the funding-specific document, not just the institutional one. A general AI policy addresses a funder's own staff and is not a condition of award. Most bodies stop there, leaving applicants to infer expectations from documents not written for them.
+- **Administrators.** Specify disclosure at the granularity the decision requires. Name the model, the prompts and where in the proposal output appears, as Cancer Research UK does. A general statement gives a reviewer nothing to check and invites the speculation several funders prohibit.
+- **Administrators.** Keep applicant and reviewer rules separate. Permission with disclosure for applicants and non-delegation for evaluators address different risks: authorship and [[privacy|data privacy]] on one side, judgment on the other. One rule for both mis-specifies what is protected.
+- **Program leaders.** Fund the readiness line if you require the capability. No funding-specific policy in the corpus mentions training, infrastructure or research capacity. A funder expecting AI-assisted proposals without funding the capacity shifts the cost to institutions and rewards those already equipped.
+- **Researchers.** Read the funder's funding-specific policy before the institutional one. Where none exists, the operative constraints are the general AI policy plus existing research-integrity and data-protection rules.
 
 ## Limitations
 

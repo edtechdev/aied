@@ -1,6 +1,6 @@
 ---
 title: "Digital governance of generative AI in higher education: authentic assessment as a pathway to student engagement and educational equity"
-created: "2026-11-15T08:45:00-05:00"
+created: "2026-11-15T08:14:28-05:00"
 updated: "2026-11-15T08:45:00-05:00"
 type: article
 institutions: [governance, educational-policy-ai]
@@ -26,7 +26,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Jiang (2026) tests whether institutional [[governance|AI governance]] reaches students as anything more than a policy on a website. Two-wave survey data from 644 undergraduate and [[graduate-education|postgraduate]] students across research-intensive, teaching-oriented, and vocational-applied universities in eastern, central, and western China were combined with objective coding of each institution's [[educational-policy-ai|AI policy]], and the model was estimated with institution-clustered standard errors. Perceived governance quality predicted [[authentic-assessment|authentic assessment]] — the [[assessment|assessment]] students actually experience — well beyond mere policy awareness (β = 0.36 against 0.12) and raised explained variance from 7.7% to 19.1%; authentic assessment then fully mediated the path to [[student-engagement|engagement]] (indirect 0.150) and partially mediated the path to perceived [[equity-in-ai-education|educational equity]] (0.076). [[digital-divide|Digital access]] remained an independent predictor of equity, which governance could not substitute for.
+> **Synthesis:** Jiang (2026) tests whether institutional [[governance|AI governance]] reaches students as anything more than a policy on a website. Two-wave survey data from 644 undergraduate and [[graduate-education|postgraduate]] students across research-intensive, teaching-oriented, and vocational-applied universities in eastern, central, and western China were combined with objective coding of each institution's [[educational-policy-ai|AI policy]], and the model was estimated with institution-clustered standard errors. Perceived governance quality predicted [[authentic-assessment|authentic assessment]] — the [[assessment|assessment]] students actually experience — far more strongly than mere policy awareness did, and adding it more than doubled the variance the model explained; authentic assessment then fully carried the path to [[student-engagement|engagement]] and partly carried the path to perceived [[equity-in-ai-education|educational equity]]. [[digital-divide|Digital access]] remained an independent predictor of equity, which governance could not substitute for.
 
 ## Key Findings
 1. **Quality of governance, not awareness of it, did the work.** Perceived governance quality predicted perceived authentic assessment well beyond policy awareness, and adding it more than doubled the explained variance.

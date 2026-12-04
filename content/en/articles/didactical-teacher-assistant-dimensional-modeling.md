@@ -19,10 +19,10 @@ page_kind: [framework]
 ## What this means for practice
 
 - **Instructors.** Write down the intent-to-didactic-approach mapping you already apply when answering students, then encode it as the system's routing layer — the paper's architecture keeps content selection and didactic structuring outside the LLM so tutoring behavior can be traced and reproduced.
-- Do not rely on raw semantic retrieval to surface definitions and comparisons: on the 195 authentic questions, EXPLAIN queries retrieved at roughly 50% while COMPARE fell to 7.5%, so resolve intent and concept before retrieving content.
-- Treat abstention as a recovery step rather than a system failure, since a wrong intent propagates silently into a pedagogically incorrect answer while a refusal triggers a reformulation request — the pattern detector correctly refused 37 out-of-scope or social queries.
-- **Designers.** Evaluate intent detection, concept resolution, and retrieval as separate modules, which is what makes each failure mode diagnosable instead of hidden behind a single end-to-end quality score.
-- Expect a lexicon-based detector to cover only a fraction of authentic questions: the pattern baseline answered 32% of queries, and adding an LLM fallback cut LLM calls by about a third while lowering joint detection accuracy below the LLM alone.
+- **Instructors.** Do not rely on raw semantic retrieval to surface definitions and comparisons: on authentic questions, requests to explain retrieved only about half the time and comparison requests far less, so resolve intent and concept before retrieving content.
+- **Instructors.** Treat abstention as a recovery step rather than a system failure, since a wrong intent propagates silently into a pedagogically incorrect answer while a refusal triggers a reformulation request — the pattern detector correctly refused 37 out-of-scope or social queries.
+- **Instructional designers.** Evaluate intent detection, concept resolution, and retrieval as separate modules, which is what makes each failure mode diagnosable instead of hidden behind a single end-to-end quality score.
+- **Researchers.** Expect a lexicon-based detector to cover only a fraction of authentic questions: the pattern baseline answered 32% of queries, and adding an LLM fallback cut LLM calls by about a third while lowering joint detection accuracy below the LLM alone.
 
 ## Limitations
 

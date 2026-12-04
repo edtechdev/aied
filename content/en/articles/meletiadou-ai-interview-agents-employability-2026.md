@@ -1,6 +1,6 @@
 ---
 title: "When AI Acts, How Do Students Experience Interview Practice? AI Interview Agents and Graduate Employability in Higher Education"
-created: "2026-12-04T09:48:00-05:00"
+created: "2026-12-04T09:13:27-05:00"
 updated: "2026-12-04T09:48:00-05:00"
 type: article
 published: "2026"

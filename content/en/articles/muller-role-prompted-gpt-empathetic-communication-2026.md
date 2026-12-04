@@ -26,15 +26,15 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Müller, Lemberg, Gellert and Zoellick (2026) gave 162 medical students at Charité in Berlin a single conversation with a role-prompted GPT-4o chatbot, in one of four scenarios chosen to exercise [[empathy|empathic communication]]: shared decision-making, motivational interviewing, a sexually transmitted infection consultation, and breaking bad news. Students rated their perceived communication competence before and after, and the mean rose from 5.89 to 6.83 on a 0–10 scale — a difference of 0.94 (95% CI 0.69–1.20, Cohen's d = 0.58) after an average of 13 prompt-response pairs. Students rated the AI [[feedback|feedback]] useful (7.92 out of 10), but the rated adequacy of that feedback did not predict the gain (r = 0.08), and the design had no control group, so the improvement cannot be separated from practice, repetition or expectancy.
+> **Synthesis:** Müller, Lemberg, Gellert and Zoellick (2026) gave 162 medical students at Charité in Berlin a single conversation with a role-prompted GPT-4o chatbot, in one of four scenarios chosen to exercise [[empathy|empathic communication]]: shared decision-making, motivational interviewing, a sexually transmitted infection consultation, and breaking bad news. Students rated their perceived communication competence before and after, and the mean rose from 5.89 to 6.83 on a 0–10 scale — a gain of 0.94 points, a moderate effect, after an average of 13 prompt-response pairs. Students rated the AI [[feedback|feedback]] useful (7.92 out of 10), but the rated adequacy of that feedback was unrelated to the gain, and the design had no control group, so the improvement cannot be separated from practice, repetition or expectancy.
 
 **Relevance to [[ai-education|AI in Education]]:** This is a clean example of using a [[conversational-ai|conversational agent]] as a [[simulating-students|simulated patient]] for [[professional-training|professional communication training]] at a scale that standardized patients cannot match — and of the measurement problem that comes with it, since the outcome is self-assessment rather than observed performance.
 
 ## Key Findings
 
-- **Self-assessed competence rose after one conversation.** Mean perceived communication competence increased 0.94 points (SD 1.64) from 5.89 to 6.83, d = 0.58, across all four scenarios.
-- **The dose was small.** The average conversation was 13 prompt-response pairs (SD 4.8), which the authors describe as a single short interaction rather than sustained practice.
-- **Students liked the feedback but its quality did not explain the gain.** Usefulness averaged 7.92 (SD 1.61), while the correlation between feedback adequacy and competence gain was r = 0.08 (p = .32).
+- **Self-assessed competence rose after one conversation.** Mean perceived communication competence increased 0.94 points, from 5.89 to 6.83, across all four scenarios.
+- **The dose was small.** The average conversation ran 13 prompt-response pairs, which the authors describe as a single short interaction rather than sustained practice.
+- **Students liked the feedback but its quality did not explain the gain.** Usefulness averaged 7.92 out of 10, while the rated adequacy of the feedback was unrelated to the competence gain.
 - **No control group.** The quasi-experimental pre-post design cannot rule out test-retest effects, novelty, or the general effect of rehearsing a conversation.
 - **The tool needs no fine-tuning.** GPT-4o at default settings with scenario-specific system prompts produced the simulated counterpart, in German.
 
@@ -52,10 +52,10 @@ The feedback result sharpens the point. If the mechanism were the quality of AI 
 
 ## What this means for practice
 
-- **Use it as rehearsal, not assessment.** A role-prompted chatbot is a low-cost way to get every student talking before they meet a standardized patient; it is not evidence that they can do it.
-- **Pair it with observed performance.** The authors themselves call for randomization, control groups and external assessment, and for spoken interaction or avatars to approximate a real encounter.
-- **Do not infer feedback quality from satisfaction.** High usefulness ratings and null associations with gain are a reminder to evaluate feedback by what it changes.
-- **Match case to stage.** The study did this deliberately, and it is the main design decision that makes a generic model feel like a curriculum tool.
+- **Instructors.** Use it as rehearsal, not assessment. A role-prompted chatbot is a low-cost way to get every student talking before they meet a standardized patient; it is not evidence that they can do it.
+- **Assessment designers.** Pair it with observed performance. The authors themselves call for randomization, control groups and external assessment, and for spoken interaction or avatars to approximate a real encounter.
+- **Researchers.** Do not infer feedback quality from satisfaction. High usefulness ratings and null associations with gain are a reminder to evaluate feedback by what it changes.
+- **Curriculum designers.** Match case to stage. The study did this deliberately, and it is the main design decision that makes a generic model feel like a curriculum tool.
 
 ## Limitations
 

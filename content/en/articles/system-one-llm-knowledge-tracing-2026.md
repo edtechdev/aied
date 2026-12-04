@@ -49,10 +49,10 @@ JevKT combines the model's prior, which Jev0-shot measures alone, with evidence 
 
 ## What this means for practice
 
-- **Instructors.** Treat a single-pass System-One probability as usable when a course has few or no logged learners: Jev0-shot reaches .706 with no target-platform data, and the paper's own [[ethics|ethics]] note still asks that predictions support, not replace, instructor decisions.
-- **[[educational-technology-developers|Educational technology developers]].** Do not wait for a training corpus before shipping a prediction: a new course can be served immediately at \$44 per million predictions, whereas deep KT must be retrained for every course and platform.
+- **Instructors.** Treat a single-pass System-One probability as usable when a course has few or no logged learners: with no target-platform data it already outperforms the best deep models trained on that platform, and the paper's own [[ethics|ethics]] note still asks that predictions support, not replace, instructor decisions.
+- **Program designers.** Do not wait for a training corpus before shipping a prediction: [[educational-technology-developers|educational technology developers]] can serve a new course immediately at \$44 per million predictions, whereas deep KT must be retrained for every course and platform.
 - **Assessment designers.** Budget for the crossover, not the headline: the System-One lead is significant up to 16 learners and gone by 128, so plan to switch to a supervised model once a course accumulates enough learners.
-- **Researchers.** Report [[educational-measurement|calibration]] alongside AUC: Thinking-KT's ten-sample vote frequencies produce an ECE of .253 against .084 for a single Jev pass, and a System-Two pipeline can cost \$4,360 per million predictions while losing on all seven datasets.
+- **Researchers.** Report [[educational-measurement|calibration]] alongside AUC: Thinking-KT's ten-sample vote frequencies leave it far worse calibrated than a single pass, and a System-Two pipeline can cost \$4,360 per million predictions while losing on all seven datasets.
 
 ## Limitations
 

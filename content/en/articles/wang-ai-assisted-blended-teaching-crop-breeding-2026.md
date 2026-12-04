@@ -29,14 +29,14 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Wang and colleagues added ten percent AI-supported interactive learning to an undergraduate crop breeding course at Qingdao Agricultural University and compared the AI and conventional arms across two consecutive cohorts, 15 students each in 2024 and 13 each in 2025. Final [[summative-assessment|examination]] scores rose descriptively in both years (76.9 to 80.8, and 75.5 to 80.2) but never significantly, with medium effect sizes and achieved power of 0.38 and 0.24. Confidence in genetic analysis moved far more than achievement, reaching a mean of 4.27 against 2.47 in 2024, and comprehension pressure fell significantly in 2025 (U = 112.5, p = 0.02). The authors read the split as evidence that AI reduced the felt burden of a hard subject without changing what students could do at examination time.
+> **Synthesis:** Wang and colleagues added ten percent AI-supported interactive learning to an undergraduate crop breeding course at Qingdao Agricultural University and compared the AI and conventional arms across two consecutive cohorts, 15 students each in 2024 and 13 each in 2025. Final [[summative-assessment|examination]] scores rose descriptively in both years (76.9 to 80.8, and 75.5 to 80.2) but never significantly, and the samples were too small to decide the question either way. Confidence in genetic analysis moved far more than achievement, reaching a mean of 4.27 against 2.47 in 2024, and comprehension pressure fell significantly in 2025. The authors read the split as evidence that AI reduced the felt burden of a hard subject without changing what students could do at examination time.
 
 ## Key Findings
 
 - **Examination gains were consistent and never significant.** Mean scores rose in both cohorts, from 76.9 to 80.8 in 2024 and from 75.5 to 80.2 in 2025, with medium effect sizes and no significant difference either year.
-- **The null result is a power problem rather than an absence of effect.** Each arm held only 15 students in 2024 and 13 in 2025, giving achieved power of 0.38 and 0.24 to detect the medium effects observed.
-- **Confidence in genetic analysis separated the groups by a wide margin.** Students in the AI arm rated their capacity to analyze genetic problems far higher than controls (d = 2.84 in 2024).
-- **Comprehension pressure fell significantly in one year.** The 2025 comparison gave U = 112.5, p = 0.02, with a small effect size of 0.13; the 2024 comparison was not significant.
+- **The null result is a power problem rather than an absence of effect.** Each arm held only 15 students in 2024 and 13 in 2025, leaving little chance of detecting an effect the size of the one observed.
+- **Confidence in genetic analysis separated the groups by a wide margin.** Students in the AI arm rated their capacity to analyze genetic problems far higher than controls did in 2024.
+- **Comprehension pressure fell significantly in one year.** The 2025 comparison found lower comprehension pressure in the AI arm, with a small effect size, while the 2024 comparison did not.
 - **Perceived learning difficulty barely moved.** Students rated the subject about as hard either way, with no significant difference in either cohort.
 - **The AI was a general-purpose model, not a tutor.** Students used DeepSeek for ten percent of instructional time to ask about concepts they had not followed in class, with mandatory cross-verification against authoritative sources.
 
@@ -57,11 +57,11 @@ The statistics behind that reading are modest on the examination and large on th
 
 ## What this means for practice
 
-- **Instructors:** do not expect an AI study companion to raise examination performance in a computation-heavy applied course; expect it to change how students rate their own capability, and design an assessment that can tell the two apart.
-- **Instructors:** verify-then-use is the operating rule. The course required students to check AI answers against authoritative sources, which is also why the model's weak multi-step calculations cost time rather than being trusted.
-- **Curriculum designers:** put AI time where the failure is conceptual — clarifying terminology and connecting lecture material — and keep field and laboratory work as the place disciplinary judgment is built.
-- **Researchers:** report achieved power when a class-sized trial returns a medium effect and no significance; here d = 0.61 with power 0.38 is a study that cannot decide its own question.
-- **Administrators:** treat self-efficacy and comprehension-pressure ratings as outcomes in their own right, not proxies for learning. The largest movement in this study was in confidence, which no examination measures.
+- **Instructors.** Do not expect an AI study companion to raise examination performance in a computation-heavy applied course; expect it to change how students rate their own capability, and design an assessment that can tell the two apart.
+- **Instructors.** Verify-then-use is the operating rule. The course required students to check AI answers against authoritative sources, which is also why the model's weak multi-step calculations cost time rather than being trusted.
+- **Curriculum designers.** Put AI time where the failure is conceptual — clarifying terminology and connecting lecture material — and keep field and laboratory work as the place disciplinary judgment is built.
+- **Researchers.** Report achieved power when a class-sized trial returns a medium effect and no significance; here a medium effect with too little power is a study that cannot decide its own question.
+- **Administrators.** Treat self-efficacy and comprehension-pressure ratings as outcomes in their own right, not proxies for learning. The largest movement in this study was in confidence, which no examination measures.
 
 ## Limitations
 

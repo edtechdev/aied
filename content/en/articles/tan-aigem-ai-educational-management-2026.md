@@ -30,9 +30,9 @@ institutions: [change-management, educational-policy-ai, governance]
 ## What this means for practice
 
 - **Administrators.** Sequence governance before [[learning-analytics|analytics]]: the framework's P2 gives Responsible AI Governance a positive effect on AI-Driven Decision Intelligence, so build oversight and accountability structures before investing in predictive [[visualization|dashboards]].
-- Keep a named human accountable for every AI-supported decision, since the framework assigns computational efficiency and prediction to AI while contextual understanding, ethical reasoning, creativity, and strategic leadership stay with staff.
+- **Administrators.** Keep a named human accountable for every AI-supported decision, since the framework assigns computational efficiency and prediction to AI while contextual understanding, ethical reasoning, creativity, and strategic leadership stay with staff.
 - **Policymakers.** Budget and evaluate AI as an institutional capability across all six AIGEM dimensions rather than as a classroom technology purchase, and tie implementation reporting to SDG 4, 8, 9, and 16 so efficiency gains are not the only success measure.
-- Extend [[educational-development|staff development]] beyond AI literacy to data literacy, digital ethics, strategic thinking, innovation, change leadership, and lifelong learning, which the framework treats as the content of AI Competency Development.
+- **Faculty developers.** Extend [[educational-development|staff development]] beyond AI literacy to data literacy, digital ethics, strategic thinking, innovation, change leadership, and lifelong learning, which the framework treats as the content of AI Competency Development.
 - **Researchers.** Test the propositions as stated, including the P6 mediation in which Responsible AI Governance mediates the link between AI Strategic Leadership and Sustainable Educational Value Creation, rather than citing the framework as an established effect model.
 
 ## Limitations

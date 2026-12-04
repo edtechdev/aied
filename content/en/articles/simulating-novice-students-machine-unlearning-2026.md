@@ -49,9 +49,10 @@ Two relearning paths were tested. The static path fine-tunes the unlearned model
 ## What this means for practice
 
 - **Researchers building simulated students.** Treat knowledge state as something to construct, not just to request. Prompting a capable model to act like a novice is not the same as giving it a novice's knowledge, and this paper offers a working alternative with released code ([[benchmark|benchmark]], [[ai-ed-evaluation|AI ed evaluation]]).
-- **Researchers studying [[learning-by-teaching|learning by teaching]].** A teachable agent whose knowledge can be dialed to a target level makes instructional effects measurable: the protégé effect depends on the agent having something real to learn.
+- **Researchers.** Studying [[learning-by-teaching|learning by teaching]], a teachable agent whose knowledge can be dialed to a target level makes instructional effects measurable: the protégé effect depends on the agent having something real to learn.
 - **Assessment designers.** The process-assessment proposal is worth testing directly: inferring a student's understanding from the quality and consequences of their teaching moves — explanation quality, responsiveness to error, pedagogical decision-making — rather than from their own answers ([[process-oriented-assessment|process-oriented assessment]]).
-- **Educational technology developers and faculty developers.** Because the same method yields agents at several knowledge levels, it could supply practice partners for tutors and teachers rehearsing how to respond to varied learner needs, which is hard to arrange at scale with role-play.
+- **Educational technology developers.** Because the same method yields agents at several knowledge levels, it could supply practice partners for tutors and teachers rehearsing how to respond to varied learner needs, which is hard to arrange at scale with role-play.
+- **Faculty developers.** Agents at several knowledge levels make rehearsal with varied learner needs possible at scale, replacing role-play partners that are hard to arrange for a whole cohort.
 
 ## Limitations
 

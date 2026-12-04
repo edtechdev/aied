@@ -74,10 +74,10 @@ Saliency maps on image classification are a testbed, not a classroom. The partic
 
 ## What this means for practice
 
-- **Software developers:** do not ship a faithfulness metric as evidence that an explanation helps. Pair it with a task that measures what a user can do after seeing the explanation, and report both.
-- **Researchers:** if you evaluate an explanation feature with satisfaction or trust items, add an ability measure. The flat-subjective, differentiated-objective pattern is the reason.
-- **Instructional designers:** an explanation view that users find satisfying may still leave them unable to predict the system's behavior. Test comprehension by asking users to predict a specific outcome, not to rate the explanation.
-- **Administrators:** when a vendor justifies explainability with a technical score, ask for the user study that shows a decision changing.
+- **Software developers.** Do not ship a faithfulness metric as evidence that an explanation helps. Pair it with a task that measures what a user can do after seeing the explanation, and report both.
+- **Researchers.** If you evaluate an explanation feature with satisfaction or trust items, add an ability measure. The flat-subjective, differentiated-objective pattern is the reason.
+- **Instructional designers.** An explanation view that users find satisfying may still leave them unable to predict the system's behavior. Test comprehension by asking users to predict a specific outcome, not to rate the explanation.
+- **Administrators.** When a vendor justifies explainability with a technical score, ask for the user study that shows a decision changing.
 
 ## Limitations
 

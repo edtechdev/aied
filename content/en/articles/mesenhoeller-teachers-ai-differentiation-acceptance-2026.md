@@ -30,10 +30,10 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-- **Perceived usefulness rose after the three-hour training.** A paired-samples t-test on 100 teachers showed a significant pre-to-post increase, t(99) = -3.24, p = .002, mean difference = -0.14, a small effect (d = .32).
-- **Perceived ease of use also rose**, with a significant increase reported after participation and a small effect size (d = .25), indicating teachers found AI-based technologies somewhat easier to use.
+- **Perceived usefulness rose after the three-hour training.** A paired-samples comparison of the same 100 teachers before and after showed a small but significant increase.
+- **Perceived ease of use also rose**, with a significant increase reported after participation and a small effect size, indicating teachers found AI-based technologies somewhat easier to use.
 - **Behavioral intention did not change.** The intention to actually use AI-based technologies for differentiation showed no significant pre-post difference, despite the gains in usefulness and ease of use.
-- **Baselines were already favorable.** Before the training, perceived usefulness averaged 2.89 (SD = .49), perceived ease of use 2.85 (SD = .72), and behavioral intention 3.07 (SD = .63) on a four-point Likert scale, suggesting a possible ceiling effect.
+- **Baselines were already favorable.** Before the training, all three measures sat above the midpoint of a four-point Likert scale — perceived usefulness at 2.89, perceived ease of use at 2.85 and behavioral intention at 3.07 — suggesting a possible ceiling effect.
 - **The training was rated highly helpful and relevant** across subjects, school types, and grade levels, although ratings for participants' own future lesson planning and [[learning-design|instructional design]] were somewhat lower than for general relevance.
 
 ## Study Design & Method
@@ -48,7 +48,7 @@ Perceived usefulness and perceived ease of use both increased significantly, sup
 
 - **Trainers and faculty developers.** A three-hour session can measurably improve how teachers judge AI tools, so short formats are worth building where teachers cannot commit to lengthy programs. Do not expect a short session, on its own, to change stated intention to adopt.
 - **School leaders.** Pair any training with the conditions that make adoption possible, since the study's authors point to time, digital infrastructure, and unclear institutional rules as likely constraints on turning favorable perceptions into practice.
-- **Designers of [[teacher-ai-competency|teacher AI competency]] programs.** Anchor content in concrete instructional demands such as differentiation and individualized materials, which is how INSIGHT connected AI capabilities to teachers' daily planning work.
+- **Program designers.** Building [[teacher-ai-competency|teacher AI competency]] programs, anchor content in concrete instructional demands such as differentiation and individualized materials, which is how INSIGHT connected AI capabilities to teachers' daily planning work.
 - **Policymakers.** Treat regulation and guidance as part of the adoption equation rather than as background, because participants evaluated the training before national recommendations on educational AI use were available.
 
 ## Limitations

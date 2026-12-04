@@ -28,11 +28,11 @@ source_depth: full text
 > **Synthesis:** Can [[llm|large language models]] stand in for a teacher's students? This two-phase study generated 8,820 simulated ideas with six models from 49 NGSS-aligned lesson plans and compared them with real-lesson ideas and with what six teachers saw. Overlap was moderate and mostly appropriate, but the models drifted most for younger students, producing reasoning that was too broad, too technical, and too certain. Teachers found them useful when the ideas triggered their own sensemaking, positioning [[simulating-students|simulating students]] as a starting point for [[scaffolding|instructional planning]] rather than a finished product. The authors frame the work as evidence for [[generative-ai|generative AI]]-supported [[science-education|responsive science teaching]] and [[teacher-role|teacher sensemaking]], not a replacement.
 
 ## Key Findings
-1. Six LLMs generated 30 ideas per lesson from 49 lesson plans across three domains and grade bands: 1,470 per model, 8,820 total (lesson plans averaged 28, SD = 10).
-2. Simulated ideas matched lesson ideas at mean cosine similarity 0.52 (SD = 0.07), inside the 0.42–0.70 band prior work accepts; every model beat Mistral-7B (0.47), Gemini-2.5-Flash highest (0.55).
-3. Overall 69% of ideas sat at or below the target grade's reading level; Llama-4 best (over 80%), GPT-5-mini worst, exceeding it 0.41 more often (OR = 153, 95% CI [21.2, 1103], p < .001).
-4. Overall 91% of ideas stayed within expected knowledge scope, GPT-4o and Llama-4 strongest; GPT-5-mini exceeded grade-level boundaries 0.27 more often than either (Δ proportion = −0.27).
-5. Grade level, not subject, drove most gaps: elementary and [[k-12|middle school]] ideas matched lesson ideas more closely than high school ideas (β = 0.05, p = .01 both), though within-scope proportions were lower for middle school (OR = 0.14) and elementary (OR = 0.07).
+1. Six LLMs generated 30 ideas per lesson from 49 lesson plans across three domains and grade bands — 1,470 per model and 8,820 in total.
+2. Simulated ideas matched lesson ideas at a similarity of 0.52 on average, inside the 0.42–0.70 band prior work accepts; every model beat Mistral-7B (0.47), and Gemini-2.5-Flash scored highest (0.55).
+3. Overall 69% of ideas sat at or below the target grade's reading level; Llama-4 was best (over 80%) and GPT-5-mini worst, overshooting grade level far more often than the others.
+4. Overall 91% of ideas stayed within expected knowledge scope, with GPT-4o and Llama-4 strongest; GPT-5-mini exceeded grade-level boundaries 0.27 more often than either.
+5. Grade level, not subject, drove most gaps: elementary and [[k-12|middle school]] ideas matched lesson ideas more closely than high school ideas, though within-scope proportions were lower for middle school and lower still for elementary.
 6. Divergence coding found 60.54% of ideas reasoned broadly from lesson contexts, 35.71% used more technical vocabulary, 14.63% carried fewer uncertainty markers, 7.48% used analogies.
 7. Six teachers found the ideas realistic and aligned with lesson objectives, most useful when they sparked sensemaking, but flagged advanced vocabulary and leading prompts.
 
@@ -54,9 +54,9 @@ Teachers judged outputs on authenticity and usefulness: realistic, aligned with 
 
 ## What this means for practice
 - **Instructors.** Treat simulated ideas as a rehearsal aid, not a script; correct vocabulary and certainty before use.
-- **[[curriculum-design|Curriculum]] and instructional designers.** Validate lower-grade output against NGSS grade-band expectations: readability and scope slipped for elementary and middle school.
-- **Model selection is not one-dimensional.** [[llm|Models]] strong on similarity can still overshoot grade level; Llama-4, Gemini-2.5-Flash, and GPT-4o were most balanced, GPT-5-mini weak on level and scope.
-- **Teacher educators.** Pair deployment with [[educational-development|professional development]] on [[human-in-the-loop-ai|refining]] [[generative-ai|AI-generated]] ideas through iterative re-prompting.
+- **Curriculum and instructional designers.** Validate lower-grade output against NGSS grade-band [[curriculum-design|curriculum]] expectations: readability and scope slipped for elementary and middle school.
+- **Curriculum designers.** Model selection is not one-dimensional. [[llm|Models]] strong on similarity can still overshoot grade level; Llama-4, Gemini-2.5-Flash, and GPT-4o were most balanced, GPT-5-mini weak on level and scope.
+- **Faculty developers.** Pair deployment with [[educational-development|professional development]] on [[human-in-the-loop-ai|refining]] [[generative-ai|AI-generated]] ideas through iterative re-prompting.
 - **Administrators.** Set data-privacy rules for student information fed to [[llm|LLMs]]; over-reliance on inaccurate [[simulation|simulations]] can narrow responsiveness.
 
 ## Limitations

@@ -57,8 +57,8 @@ Because a [[machine-learning|trained classifier]] decides the support tier, seve
 
 ## What this means for practice
 
-- **[[educational-technology-developers|Edtech designers]].** Collect local primary data before trusting predictor rankings: the training set is not Pakistani, so the second-place teacher-student relationship signal (10.0%) is a hypothesis to test rather than a design fact.
-- **Edtech designers.** Track the direction of misclassification when tiering support — the observed Low-as-Moderate confusion routes students toward more support, but the harmful direction must be measured rather than assumed rare.
+- **Program designers.** For [[educational-technology-developers|edtech design]], collect local primary data before trusting predictor rankings: the training set is not Pakistani, so the second-place teacher-student relationship signal (10.0%) is a hypothesis to test rather than a design fact.
+- **Program designers.** Track the direction of misclassification when tiering support — the observed Low-as-Moderate confusion routes students toward more support, but the harmful direction must be measured rather than assumed rare.
 - **Administrators.** Resource the human escalation path before launch, since the high-stress tier only asks the model to point toward professional services and no referral protocol is specified.
 - **Administrators.** Decide how distress disclosures are stored, who can see them and how long they are kept before a single student answers the 20-question assessment.
 - **Researchers.** Evaluate the conversational layer with actual students on cultural appropriateness, emotional safety and satisfaction, and add k-fold confidence intervals to a classifier validated on one stratified 70/15/15 split.

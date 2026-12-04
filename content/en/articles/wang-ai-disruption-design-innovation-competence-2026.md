@@ -26,16 +26,16 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Wang, Hou, Luo, Du and Yuan (2026) asked whether design students' awareness that AI may replace parts of design work helps or damages their innovation competence, and whether regulatory focus carries the association while AI critical thinking sets its strength. 568 [[design-education|design students]] at Chinese universities answered a 28-item questionnaire in one wave in early 2026 through convenience and snowball sampling, and the authors fitted a moderated dual-path model. Awareness was positively associated with competence (β = 0.375, p < 0.001), and the two indirect paths nearly offset each other: 0.0929 through promotion focus and -0.0884 through prevention focus, summing to 0.0045 with a confidence interval spanning zero. Critical thinking strengthened the promotion path and, unexpectedly, the prevention path too, flipping that slope from -0.1688 to 0.3270. The ordering is theoretical, not observed: the double-edged sword names two offsetting correlations, not a mechanism.
+> **Synthesis:** Wang, Hou, Luo, Du and Yuan (2026) asked whether design students' awareness that AI may replace parts of design work helps or damages their innovation competence, and whether regulatory focus carries the association while AI critical thinking sets its strength. 568 [[design-education|design students]] at Chinese universities answered a 28-item questionnaire in one wave in early 2026 through convenience and snowball sampling, and the authors fitted a moderated dual-path model. Awareness was positively associated with competence, and the two indirect paths nearly offset each other: a small positive route through promotion focus and an almost identical negative route through prevention focus, summing to nearly nothing, with an interval that straddled zero. Critical thinking strengthened the promotion path and, unexpectedly, the prevention path too, reversing that slope from negative to positive. The ordering is theoretical, not observed: the double-edged sword names two offsetting correlations, not a mechanism.
 
 ## Key Findings
 
-1. Awareness was positively associated with competence before mediators entered (β = 0.375, p < 0.001, R² = 0.142) and stayed positive with both foci controlled (b = 0.349, p < 0.001; R² = 0.307).
-2. Promotion focus carried a positive indirect association of 0.0929, 95% CI (0.0532, 0.1416); prevention focus carried a negative one of -0.0884, 95% CI (-0.1229, -0.0532), or 26.8% and -25.5% of the total effect.
-3. The indirect paths summed to 0.0045, 95% CI (-0.0433, 0.0596), so the total indirect effect straddled zero while the direct effect of 0.3424, 95% CI (0.2681, 0.4167) carried 98.7% of the total.
-4. Prevention focus went with lower competence (b = -0.393, p < 0.001), the largest coefficient in the model, correlating at r = -0.262.
-5. The critical thinking interaction was significant on both paths: b = 0.2088, p < 0.001 for promotion focus, where simple slopes rose from 0.2033 to 0.7578 between -1 and +1 SD, and b = 0.1867, p < 0.001 for prevention focus.
-6. On the prevention path the slope ran -0.1688, p = 0.0001 at low critical thinking and 0.3270, p < 0.001 at high; the conditional indirect effect moved from 0.066, 95% CI (0.017, 0.107) to -0.129, 95% CI (-0.187, -0.075), index -0.073, 95% CI (-0.101, -0.043).
+1. Awareness was positively associated with competence before the motivational paths entered the model and stayed positive with both foci controlled.
+2. Promotion focus carried a positive indirect association and prevention focus a negative one of almost identical size — each about a quarter of the total effect, in opposite directions.
+3. The two indirect paths summed to almost nothing, so the total indirect effect straddled zero while nearly all of the association ran through the direct path.
+4. Prevention focus went with lower competence — the largest association in the model.
+5. Critical thinking strengthened both paths: where students were high in it, the promotion-focus link to competence was far steeper than where they were low, and the prevention path responded the same way.
+6. On the prevention path the slope flipped with critical thinking — negative at low critical thinking, positive at high — and the conditional indirect effect reversed sign to match.
 
 ## One questionnaire, one sitting
 
@@ -55,7 +55,7 @@ The expectation was a buffer: [[critical-thinking|critical thinking]] should wea
 
 ## What this means for practice
 
-For instructors, the usable claim concerns appraisal, not exposure. On the paper's reading, raising or lowering awareness is the wrong lever, since both [[motivation|motivational]] routes are live in one classroom; the lever is how students are taught to read what they notice. That points to verification of AI output, ethical reasoning about bias and authorship, and integration with domain knowledge, differentiated by profile: low-threat tasks for students who hear disruption as a personal verdict, [[ethics|ethics]] and quality-assurance work for students whose caution is already reasoned. One subgroup result: the awareness to prevention association was weaker among students with formal AI training (β = 0.186, p < 0.01) than without it (β = 0.300, p < 0.001).
+For instructors, the usable claim concerns appraisal, not exposure. On the paper's reading, raising or lowering awareness is the wrong lever, since both [[motivation|motivational]] routes are live in one classroom; the lever is how students are taught to read what they notice. That points to verification of AI output, ethical reasoning about bias and authorship, and integration with domain knowledge, differentiated by profile: low-threat tasks for students who hear disruption as a personal verdict, [[ethics|ethics]] and quality-assurance work for students whose caution is already reasoned. One subgroup result: the awareness-to-prevention association was weaker among students who had formal AI training than among those who did not.
 
 ## Limitations
 

@@ -57,10 +57,10 @@ The method is a pragmatic exploratory review rather than a systematic one, with 
 
 ## What this means for practice
 
-- **Start from the evidence the outcome needs, then decide AI's role.** The chain's ordering is the actionable part: naming a permission level first locks in a design that may not collect evidence of the intended learning.
-- **Prefer assurance to friction where the outcome is load-bearing.** A viva or supervised component survives model improvement; a "use your own data" requirement does not.
-- **Do not build assessment around disclosure.** Policies value declarations, but students do not reliably complete them, so a grade that depends on an accurate declaration rests on an unevidenced assumption.
-- **Treat peer review the same way and say so.** If a review is judged on quality, the policy should not imply that human authorship of every sentence is the criterion.
+- **Assessment designers.** Start from the evidence the outcome needs, then decide AI's role. The chain's ordering is the actionable part: naming a permission level first locks in a design that may not collect evidence of the intended learning.
+- **Assessment designers.** Prefer assurance to friction where the outcome is load-bearing. A viva or supervised component survives model improvement; a "use your own data" requirement does not.
+- **Program leaders.** Do not build assessment around disclosure. Policies value declarations, but students do not reliably complete them, so a grade that depends on an accurate declaration rests on an unevidenced assumption.
+- **Administrators.** Treat peer review the same way and say so. If a review is judged on quality, the policy should not imply that human authorship of every sentence is the criterion.
 
 ## Limitations
 

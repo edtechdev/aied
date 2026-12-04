@@ -69,11 +69,11 @@ Each lesson follows the same shape: introduce the metaphor with an image or exam
 
 ## What this means for practice
 
-- **Choose metaphors for the feature you want students to examine.** A metaphor that is memorable but points at the wrong feature will produce confidence without understanding. Check explanatory power before adopting a familiar comparison.
-- **Treat the metaphor as a claim to test.** Ask learners to name what the comparison preserves, what it distorts, and what it leaves out. The critique is the lesson, not an optional extension.
-- **Check cultural accessibility before assuming familiarity.** Source domains that feel universal to an instructor may not be shared by an international or first-generation classroom. Offer alternatives or let students supply their own comparisons.
-- **Use several partial metaphors rather than one total explanation.** A funhouse mirror, a map, and an echo chamber can coexist because each illuminates a different dimension. Keep a technical account of training data and probabilistic generation nearby so the metaphors open the topic instead of replacing it.
-- **Do not treat metaphor use as evidence of learning.** This framework describes a teaching design. It does not show that students who discuss metaphors understand AI better than students who receive a conventional lesson.
+- **Instructors.** Choose metaphors for the feature you want students to examine. A metaphor that is memorable but points at the wrong feature will produce confidence without understanding. Check explanatory power before adopting a familiar comparison.
+- **Instructors.** Treat the metaphor as a claim to test. Ask learners to name what the comparison preserves, what it distorts, and what it leaves out. The critique is the lesson, not an optional extension.
+- **Instructors.** Check cultural accessibility before assuming familiarity. Source domains that feel universal to an instructor may not be shared by an international or first-generation classroom. Offer alternatives or let students supply their own comparisons.
+- **Curriculum designers.** Use several partial metaphors rather than one total explanation. A funhouse mirror, a map, and an echo chamber can coexist because each illuminates a different dimension. Keep a technical account of training data and probabilistic generation nearby so the metaphors open the topic instead of replacing it.
+- **Researchers.** Do not treat metaphor use as evidence of learning. This framework describes a teaching design. It does not show that students who discuss metaphors understand AI better than students who receive a conventional lesson.
 
 ## Limitations
 

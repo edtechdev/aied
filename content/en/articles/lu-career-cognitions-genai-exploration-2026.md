@@ -64,11 +64,11 @@ None of this identifies a mechanism. Every variable was measured at one time poi
 
 ## What this means for practice
 
-- **[[student-support-and-success|Career services]] and instructors:** Teach purposeful use rather than more use. Show students when, how and for what purpose to bring generative AI into career preparation; judged usefulness carried the largest association with use in the model.
-- **Instructors:** Require verification. Build problem framing, [[prompt-engineering|prompt design]], cross-checking against a second source, and discussion of what AI-generated career advice cannot know. The authors warn that students may accept output without checking or reflecting.
-- **Career advisers:** Keep investing in [[self-efficacy|confidence-building]] — job-search training, mock interviews, feedback and individual counseling. Confidence had the strongest direct association with exploration of any belief measured, independent of any technology.
-- **Administrators:** Do not build AI programs around anxious students. Worry about the job market was unrelated to AI use once other beliefs were accounted for; offer concrete job information and next steps instead of treating insecurity as an adoption lever.
-- **Researchers:** Measure the quality and verification of AI use, not only its frequency, and report effect sizes alongside significance tests; a sample this large makes small coefficients significant.
+- **Instructors.** Teach purposeful use rather than more use. In [[student-support-and-success|career support]], show students when, how and for what purpose to bring generative AI into career preparation; judged usefulness carried the largest association with use in the model.
+- **Instructors.** Require verification. Build problem framing, [[prompt-engineering|prompt design]], cross-checking against a second source, and discussion of what AI-generated career advice cannot know. The authors warn that students may accept output without checking or reflecting.
+- **Career advisers.** Keep investing in [[self-efficacy|confidence-building]] — job-search training, mock interviews, feedback and individual counseling. Confidence had the strongest direct association with exploration of any belief measured, independent of any technology.
+- **Administrators.** Do not build AI programs around anxious students. Worry about the job market was unrelated to AI use once other beliefs were accounted for; offer concrete job information and next steps instead of treating insecurity as an adoption lever.
+- **Researchers.** Measure the quality and verification of AI use, not only its frequency, and report effect sizes alongside significance tests; a sample this large makes small coefficients significant.
 
 ## Limitations
 

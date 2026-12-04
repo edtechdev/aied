@@ -21,7 +21,7 @@ reviewed_by: [editor]
 3. **The dimensions form a relay-like network.** The network contained nine items and 30 nonzero connections out of a theoretical maximum of 36; the item asserting that AI "can never replace ultimate human responsibility" carried the highest cross-construct weight at 0.273, linking autonomy to the benefits-outweigh-risks item, while the harm-minimization item bridged toward social justice.
 4. **Five latent profiles span comprehensive to low awareness.** Profiles were "Comprehensive Very High" (133 students, 26.1 percent), the largest "Very High Autonomy-High Ethical" (180, 35.4 percent), "Fairness-Oriented High" (78, 15.3 percent), "Moderate Awareness" (95, 18.7 percent), and "Low Ethical Awareness" (23, 4.5 percent), whose beneficence score of 2.06 fell in the rejecting range.
 5. **Close to a quarter of students fall below the headline averages.** The two lowest-scoring profiles together account for close to a quarter of the sample, so aggregate means obscure a meaningful minority well below the construct averages.
-6. **Gender adds no meaningful variation.** One-way MANOVA found no statistically significant difference between male and female students (Pillai's trace 0.005, F = 0.869, p = 0.457).
+6. **Gender adds no meaningful variation.** A one-way multivariate analysis of variance found no statistically significant difference between male and female students.
 
 ## Measuring Ethical Awareness Across Contexts
 
@@ -36,7 +36,7 @@ The profile and network analyses add a distributional story that a mean would hi
 Because profiles differ in shape, not just level, the authors argue a uniform curriculum fits almost no one well. The largest profile pairs strong [[agency|agency]] endorsement with lower beneficence, the "Moderate Awareness" group sits near the neutral midpoint, and the smallest group scored 2.06 on beneficence. Recommended responses differ accordingly: dilemma-based modules for the middle group, more intensive and possibly mentored engagement for the smallest, and modules connecting autonomy to outcomes for the largest. The authors also flag the retained five-class solution's entropy of 0.816 against the four-class solution's 0.929, and suggest consolidating profiles for a more stable grouping.
 
 ## What this means for practice
-- **Instructors and [[curriculum-design|curriculum]] designers.** Weight AI ethics teaching toward beneficence, the weakest dimension, and connect it explicitly to autonomy rather than assuming it follows from general ethical awareness.
+- **Instructors.** Weight AI ethics content in the [[curriculum-design|curriculum]] toward beneficence, the weakest dimension, and connect it explicitly to autonomy rather than assuming it follows from general ethical awareness.
 - **Instructors.** Plan at least two or three intervention tiers rather than one compulsory module, since the five profiles mean a single lesson will land very differently.
 - **Researchers.** Use the validated instrument to compare Global South contexts, collect richer background data than gender alone, and treat the responsibility–benefit bridge as a theory-building target.
 

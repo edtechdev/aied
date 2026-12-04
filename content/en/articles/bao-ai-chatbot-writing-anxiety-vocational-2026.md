@@ -1,6 +1,6 @@
 ---
 title: "Changes in specific dimensions of English writing anxiety during AI chatbot-supported blended instruction: evidence from Chinese vocational college students"
-created: "2026-11-15T08:45:00-05:00"
+created: "2026-11-15T08:14:28-05:00"
 updated: "2026-11-15T08:45:00-05:00"
 type: article
 pedagogy: [online-teaching-and-learning, well-being]
@@ -26,12 +26,12 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Bao and Zhang (2026) asked which dimensions of second-language [[anxiety-and-stress|writing anxiety]] an AI chatbot actually moves. In a quasi-experiment, 120 Chinese vocational [[higher-ed|college students]] in two intact classes spent eight weeks on [[language-learning|English writing]], one class with blended instruction built around the Doubao chatbot and the other with conventional instruction, and completed a five-dimension writing anxiety scale before and after; ten experimental students were also interviewed. Somatic anxiety fell further in the chatbot class (*F*(1, 118) = 14.682, *p* < 0.001, partial η² = 0.111) and avoidance behavior fell sharply (*F*(1, 118) = 23.866, *p* < 0.001, partial η² = 0.168), while test anxiety, self-doubt, and time anxiety showed no between-group difference. Interviews described the chatbot as a non-judgmental companion that students checked and revised against rather than simply copied.
+> **Synthesis:** Bao and Zhang (2026) asked which dimensions of second-language [[anxiety-and-stress|writing anxiety]] an AI chatbot actually moves. In a quasi-experiment, 120 Chinese vocational [[higher-ed|college students]] in two intact classes spent eight weeks on [[language-learning|English writing]], one class with blended instruction built around the Doubao chatbot and the other with conventional instruction, and completed a five-dimension writing anxiety scale before and after; ten experimental students were also interviewed. Somatic anxiety and avoidance behavior fell substantially further in the chatbot class than in the conventional class, while test anxiety, self-doubt, and time anxiety showed no between-group difference. Interviews described the chatbot as a non-judgmental companion that students checked and revised against rather than simply copied.
 
 ## Key Findings
 1. **Two of five anxiety dimensions moved.** Somatic anxiety and avoidance behavior fell further in the chatbot class than in the control, while test anxiety, self-doubt, and time anxiety did not differ.
-2. **Test anxiety, self-doubt, and time anxiety did not differ.** All three Group × Time interactions were non-significant, with partial eta-squared below 0.001.
-3. **Baselines were equivalent.** Pre-test means differed by 0.03 to 0.15 across the five dimensions, with *p* values from 0.355 to 0.864, so the interaction effects carry the comparison.
+2. **Test anxiety, self-doubt, and time anxiety did not differ.** None of the three group-by-time interactions reached significance.
+3. **Baselines were equivalent.** Pre-test scores differed only trivially across the five dimensions, so the group-by-time effects carry the comparison.
 4. **Students described verification, not substitution.** Interviewees reported seeking help from the chatbot, checking its suggestions, and revising their drafts during writing rather than after it.
 5. **Writing performance was never measured.** The study tracks anxiety only, so it cannot say whether the reductions came with better or worse writing.
 
@@ -49,7 +49,7 @@ The study is explicit that writing performance and [[writing-education|writing q
 
 ## What this means for practice
 - **Instructors.** Expect a chatbot to reduce the bodily and avoidance symptoms of writing anxiety before it touches evaluative worry; test anxiety and self-doubt need separate instructional attention.
-- **Language teachers.** Teach the checking behavior explicitly, because the students who benefited described verifying and revising against suggestions rather than accepting them.
+- **Instructors.** Teach the checking behavior explicitly, because the students who benefited described verifying and revising against suggestions rather than accepting them.
 - **Researchers.** Pair an anxiety measure with a writing-quality measure; without it, the field cannot tell whether lower anxiety is a route to better writing or a route around it.
 
 ## Limitations

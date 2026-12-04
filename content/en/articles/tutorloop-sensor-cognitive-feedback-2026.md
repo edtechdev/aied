@@ -29,12 +29,12 @@ ai_assist:
 ## Key Findings
 
 1. A [[reinforcement-learning|DRL]] agent trained only on simulated students transferred unchanged to a new real task (N=187), suggesting sensor-derived cognitive states generalize better than course-specific content.
-2. The Full group combining the DRL model with the [[llm|LLM]] tutor reached the highest attention (M=0.739), beating TutorUp (p=.044) and DRL Only (p=.002), while Control scored lower than Full (p=.013).
-3. Workload fell furthest in the Full group, significantly below DRL Only (p<.001); the pure DRL policy over-delivered feedback and raised load.
-4. TutorLoop delivered significantly less [[feedback|feedback]] than DRL Only and TutorUp (both p<.001) yet produced stronger outcomes, indicating more selective, adaptively timed interventions.
-5. The Full group led on all four outcome metrics (concept M=0.662, detail M=0.448, semantic M=0.284, lexical M=0.151), with significant gains over Control on each (p=.031, p<.001, p<.001, p=.029).
-6. Attention correlated only weakly with learning (r=0.017, p=.814) while workload correlated strongly and negatively (r=-0.168, p=.022), echoing the Yerkes–Dodson tradeoff in [[cognitive-psychology|cognitive psychology]].
-7. [[active-learning|Active engagement]] via slide switching rose in the Full group (r=0.173, p=.018) even though no feedback explicitly instructed slide switching.
+2. The Full group combining the DRL model with the [[llm|LLM]] tutor reached the highest attention of any condition, above TutorUp and DRL Only, while Control scored below it.
+3. Workload fell furthest in the Full group, significantly below DRL Only; the pure DRL policy over-delivered feedback and raised load.
+4. TutorLoop delivered significantly less [[feedback|feedback]] than DRL Only and TutorUp yet produced stronger outcomes, indicating more selective, adaptively timed interventions.
+5. The Full group led on all four outcome metrics — concept coverage, detail, semantic quality and lexical quality — with significant gains over Control on each.
+6. Attention correlated only weakly with learning while workload correlated strongly and negatively, echoing the Yerkes–Dodson tradeoff in [[cognitive-psychology|cognitive psychology]].
+7. [[active-learning|Active engagement]] via slide switching rose in the Full group even though no feedback explicitly instructed slide switching.
 
 ## Reading cognitive states from a webcam
 
@@ -56,7 +56,7 @@ The evaluation used a between-subjects design with four groups — Control, Tuto
 
 - **Instructors.** Fewer, well-timed prompts beat constant reminders: TutorLoop achieved better outcomes with significantly less feedback, so nudging at moments of declining attention or rising workload matters more than frequency.
 - **Instructional designers.** Treat attention and workload as a tradeoff, not independent targets; interfaces should detect over-engagement and drifting attention, echoing the Yerkes–Dodson account.
-- **[[educational-technology-developers|Educational technology developers]].** A hybrid division of labor works well: let a [[simulation|simulator]]-trained [[reinforcement-learning|reinforcement learning]] policy decide whether and when to intervene, and let an [[llm|LLM]] handle phrasing, tone, and [[personalized-learning|personalization]].
+- **Program designers.** For [[educational-technology-developers|educational technology developers]], a hybrid division of labor works well: let a [[simulation|simulator]]-trained [[reinforcement-learning|reinforcement learning]] policy decide whether and when to intervene, and let an [[llm|LLM]] handle phrasing, tone, and [[personalized-learning|personalization]].
 - **Researchers.** Domain-agnostic behavioral signals such as gaze can transfer across subjects and [[edtech-platform|platforms]] without retraining, but cross-context calibration and ethical sensing deserve explicit attention.
 
 ## Limitations

@@ -55,11 +55,11 @@ The control condition matters for interpretation. Free-form ChatGPT was itself a
 
 ## What this means for practice
 
-- **Instructors:** Use utility-value prompting when an abstract unit tends to lose its point for students. It held value where the explaining prompt did not — but do not expect it to raise value above what plain ChatGPT already produces.
-- **Instructors:** Set expectations before the first session. Students who expected the bot to hand over answers disengaged when it withheld them, and only about half used it meaningfully at least once per task.
-- **Designers:** Do not ship a strategy chatbot and assume strategy use follows. The explaining prompts produced no measurable change in reported or applied elaboration; the authors argue for longer cycles with implementation guidance and monitoring.
-- **Administrators:** Do not treat four 45-minute sessions as an SRL [[curriculum-design|curriculum]]. The authors write that promoting SRL in that window "may be overly optimistic" and call for integration across the school year.
-- **Researchers:** Analyze the dialogue logs. The study collected them, but its interaction measures capture engagement and compliance rather than planning, monitoring or [[explainable-ai|explanation quality]].
+- **Instructors.** Use utility-value prompting when an abstract unit tends to lose its point for students. It held value where the explaining prompt did not — but do not expect it to raise value above what plain ChatGPT already produces.
+- **Instructors.** Set expectations before the first session. Students who expected the bot to hand over answers disengaged when it withheld them, and only about half used it meaningfully at least once per task.
+- **Program designers.** Do not ship a strategy chatbot and assume strategy use follows. The explaining prompts produced no measurable change in reported or applied elaboration; the authors argue for longer cycles with implementation guidance and monitoring.
+- **Administrators.** Do not treat four 45-minute sessions as an SRL [[curriculum-design|curriculum]]. The authors write that promoting SRL in that window "may be overly optimistic" and call for integration across the school year.
+- **Researchers.** Analyze the dialogue logs. The study collected them, but its interaction measures capture engagement and compliance rather than planning, monitoring or [[explainable-ai|explanation quality]].
 
 ## Limitations
 

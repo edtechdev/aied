@@ -68,11 +68,11 @@ The resulting R² of 0.30 is best read as an honest ceiling for what baseline pe
 
 ## What this means for practice
 
-- **Instructors:** Score the chain, not the label. Ask students to name an issue, the value it implicates, and a specific remedy, then review where the chain breaks — issue recognition consistently outran solution quality here.
-- **Assessment designers:** Keep a human-defined ontology and adjudication in the loop, and audit low-frequency categories first. Accountability and employee training were the least reliable labels, and that is where a reviewer's attention earns the most.
-- **Learning analytics designers:** Report coverage and balance as descriptive features, never as quality scores. A response concentrated on one warranted value can be ethically stronger than a broad one, and the authors are careful to say so.
-- **Curriculum designers:** Add cases on automation dependence and public governance. Human autonomy and civic-social responsibility were the least activated values, and links from accountability to regulation were uncommon.
-- **Researchers:** Treat expert-labeled semantic coding as an instrument that needs its own reliability reporting. Pre-adjudication agreement around 0.80 to 0.84 means part of any measured disagreement is label noise.
+- **Instructors.** Score the chain, not the label. Ask students to name an issue, the value it implicates, and a specific remedy, then review where the chain breaks — issue recognition consistently outran solution quality here.
+- **Assessment designers.** Keep a human-defined ontology and adjudication in the loop, and audit low-frequency categories first. Accountability and employee training were the least reliable labels, and that is where a reviewer's attention earns the most.
+- **Assessment designers.** Working with learning analytics, report coverage and balance as descriptive features, never as quality scores. A response concentrated on one warranted value can be ethically stronger than a broad one, and the authors are careful to say so.
+- **Curriculum designers.** Add cases on automation dependence and public governance. Human autonomy and civic-social responsibility were the least activated values, and links from accountability to regulation were uncommon.
+- **Researchers.** Treat expert-labeled semantic coding as an instrument that needs its own reliability reporting. Pre-adjudication agreement around 0.80 to 0.84 means part of any measured disagreement is label noise.
 
 ## Limitations
 

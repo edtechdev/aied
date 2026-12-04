@@ -64,11 +64,11 @@ What survives both readings is a design principle. An environment can provide pa
 
 ## What this means for practice
 
-- **Do not count access as adoption.** Two conditions had parameter controls installed and one had an AI agent; whether learners used them, and how, varied enough to swamp the experimental contrast. [[learning-analytics|Analytics]] that measure whether a feature is available say nothing about whether it did anything.
-- **Look at where the difficult reasoning happens.** The positive parameter results came from the conceptually hardest lesson and the negative ones from the easier lesson, so the same interaction can be productive in one part of a course and displacing in another.
-- **Treat an optional AI agent as a resource, not an intervention.** Usage ranged from zero to 32 questions with a median of 3, and the most active users were not the highest gainers, so logging volume is a poor proxy for learning.
-- **Support the decisions around the choice.** If students are meant to choose a lesson order, parameters to test, or questions to ask, they need prompts that help them decide and then notice the consequences — the study's own conclusion is that access alone was insufficient.
-- **Watch the ceiling in your own assessments.** Nineteen of 55 participants hit within one point of the maximum; an assessment that cannot separate strong learners will not detect an intervention's effect.
+- **Program designers.** Do not count access as adoption. Two conditions had parameter controls installed and one had an AI agent; whether learners used them, and how, varied enough to swamp the experimental contrast. [[learning-analytics|Analytics]] that measure whether a feature is available say nothing about whether it did anything.
+- **Instructors.** Look at where the difficult reasoning happens. The positive parameter results came from the conceptually hardest lesson and the negative ones from the easier lesson, so the same interaction can be productive in one part of a course and displacing in another.
+- **Program leaders.** Treat an optional AI agent as a resource, not an intervention. Usage ranged from zero to 32 questions with a median of 3, and the most active users were not the highest gainers, so logging volume is a poor proxy for learning.
+- **Instructors.** Support the decisions around the choice. If students are meant to choose a lesson order, parameters to test, or questions to ask, they need prompts that help them decide and then notice the consequences — the study's own conclusion is that access alone was insufficient.
+- **Assessment designers.** Watch the ceiling in your own assessments. Nineteen of 55 participants hit within one point of the maximum; an assessment that cannot separate strong learners will not detect an intervention's effect.
 
 ## Limitations
 

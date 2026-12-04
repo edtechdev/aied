@@ -71,9 +71,9 @@ One design question the paper leaves open is how far hands-on tallying should sc
 
 - **Instructors.** Run the full 90-minute core plan — Introduction 15, Training 20, Generation 20, Pre-trained Generation 20, Closing 15 — and expect the room to engage only at the Generation stage, after the first shareback of generated text.
 - **Instructors.** Keep students hand-tallying the first model even though pre-trained booklets exist, and switch to the [[open-source|open source]] tool only to scale: it tokenizes any document, so you can pre-train on medical case studies, legal documents, poetry or your students' own essays.
-- Use the synthetic-data extension to make model collapse visible in one session, where students train a new model on their own generated text and watch rare words vanish as common phrases dominate.
-- Organize participants in groups of two to three per model and swap models between groups during Extensions, so peer comparison rather than delivery carries the concept.
-- Do not gate [[ai-literacy|AI literacy]] on prior programming or mathematics: the material assumes neither, and the majority of the roughly 400 participants were senior Australian Public Service leaders rather than computer science students.
+- **Instructors.** Use the synthetic-data extension to make model collapse visible in one session, where students train a new model on their own generated text and watch rare words vanish as common phrases dominate.
+- **Instructors.** Organize participants in groups of two to three per model and swap models between groups during Extensions, so peer comparison rather than delivery carries the concept.
+- **Curriculum designers.** Do not gate [[ai-literacy|AI literacy]] on prior programming or mathematics: the material assumes neither, and the majority of the roughly 400 participants were senior Australian Public Service leaders rather than computer science students.
 
 ## Limitations
 

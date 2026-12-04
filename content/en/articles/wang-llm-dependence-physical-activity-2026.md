@@ -1,6 +1,6 @@
 ---
 title: "Physical Activity in Relation to University Students’ Large Language Model Dependence: Moderated Mediation Effect Between Self-Control and Exploratory Learning Ability"
-created: "2026-11-27T15:20:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T15:20:00-05:00"
 type: article
 published: "2026-11-06"

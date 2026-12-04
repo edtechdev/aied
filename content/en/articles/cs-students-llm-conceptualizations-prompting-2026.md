@@ -64,10 +64,10 @@ One confound caps the reading: 53 of the 56 peer-framed students also used a hum
 
 ## What this means for practice
 
-- **Instructors:** Teach the mechanism before the [[prompt-engineering|prompting]] etiquette. Have students predict how the same question changes when they add a role, a constraint or an example, run both, and grade the prediction; that shows whether they understand why context matters.
-- **Curriculum designers:** Place the LLM unit before the units that require AI use, and require one documented prompt revision per project so students see the effect.
-- **Faculty developers:** Use "An LLM is like ____" as a five-minute diagnostic and sort responses with the paper's four-level scale, so staff can see who needs the prediction explanation.
-- **Researchers:** Code persona and role separately and report reliability, since the two co-occur often enough to confound each other.
+- **Instructors.** Teach the mechanism before the [[prompt-engineering|prompting]] etiquette. Have students predict how the same question changes when they add a role, a constraint or an example, run both, and grade the prediction; that shows whether they understand why context matters.
+- **Curriculum designers.** Place the LLM unit before the units that require AI use, and require one documented prompt revision per project so students see the effect.
+- **Faculty developers.** Use "An LLM is like ____" as a five-minute diagnostic and sort responses with the paper's four-level scale, so staff can see who needs the prediction explanation.
+- **Researchers.** Code persona and role separately and report reliability, since the two co-occur often enough to confound each other.
 
 ## Limitations
 

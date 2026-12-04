@@ -49,7 +49,7 @@ Evaluation uses three datasets. S Math ([[math-education|math education]]) has 1
 - **Instructors.** Treat automated concept tags as a first-pass index rather than a verdict: even the best configuration tops out at macro F1 0.7602, so a meaningful share of fine-grained labels still miss on the hardest datasets.
 - **Instructional designers.** The two-model pattern — a cheap classifier to shortlist, a reasoning model to choose — is reusable whenever a tagging or routing decision involves a large, highly similar label set.
 - **Researchers.** Report top-K retrieval accuracy alongside top-1 accuracy when you build a tagging [[benchmark|benchmark]]: here the shortlist recovered the correct concept far more often than top-1 did, and that gap is exactly what the rest of the system had to close.
-- **[[educational-technology-developers|Educational technology developers]].** The pruning mechanism cut training time from 14.1 to 7.2 hours at equal accuracy, so efficiency tuning is worth testing before assuming a full reinforcement-learning budget.
+- **Educational technology developers.** The pruning mechanism cut training time from 14.1 to 7.2 hours at equal accuracy, so for [[educational-technology-developers|teams building a tagger]] efficiency tuning is worth testing before assuming a full reinforcement-learning budget.
 
 ## Limitations
 

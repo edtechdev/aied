@@ -58,11 +58,11 @@ Verification, by contrast, is a behavior rather than a self-appraisal, and it ac
 
 ## What this means for practice
 
-- **Instructors:** Stop treating confidence as the goal. Build the checking habit into the task: require the model's output alongside the student's annotated corrections, and give credit for the corrections rather than for the polished text.
-- **Administrators:** Put [[reducing-ai-misuse|integrity strategy]] upstream of the submission. Since dependence carries the association, invest in briefs that state permitted AI involvement and in assessment that makes unaided competence visible — oral components, in-class work, process portfolios.
-- **Researchers:** Measure dependence and felt agency as separate constructs, and prefer behavioral traces over self-report: self-assessed and observed reliance diverge, so copy-paste records and revision histories are the natural next test.
-- **Developers:** Design for friction where it matters: a required step before a task is handed over — stating what the answer should look like, or attempting the first move unaided — matches the point in the process where the data locate the risk.
-- **Instructors and advisers:** Treat [[trust-calibration|miscalibrated trust]] as teachable. A short exercise with model output at a known error rate shows students where the tool fails in their own field, which is what a reliance decision needs.
+- **Instructors.** Stop treating confidence as the goal. Build the checking habit into the task: require the model's output alongside the student's annotated corrections, and give credit for the corrections rather than for the polished text.
+- **Administrators.** Put [[reducing-ai-misuse|integrity strategy]] upstream of the submission. Since dependence carries the association, invest in briefs that state permitted AI involvement and in assessment that makes unaided competence visible — oral components, in-class work, process portfolios.
+- **Researchers.** Measure dependence and felt agency as separate constructs, and prefer behavioral traces over self-report: self-assessed and observed reliance diverge, so copy-paste records and revision histories are the natural next test.
+- **Software developers.** Design for friction where it matters: a required step before a task is handed over — stating what the answer should look like, or attempting the first move unaided — matches the point in the process where the data locate the risk.
+- **Instructors.** Treat [[trust-calibration|miscalibrated trust]] as teachable. A short exercise with model output at a known error rate shows students where the tool fails in their own field, which is what a reliance decision needs.
 
 ## Limitations
 

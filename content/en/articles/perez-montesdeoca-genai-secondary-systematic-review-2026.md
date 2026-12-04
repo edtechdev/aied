@@ -27,15 +27,15 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Pérez-Montesdeoca, Rodríguez-Rodríguez, and Fernández-Sogorb (2026) searched Scopus and Web of Science on 11 November 2024 and synthesized 33 studies of [[generative-ai|generative AI]] in [[secondary-education|secondary education]] under PRISMA (κ = .89). Only 21 collected original classroom data; MMAT appraisal put that empirical work at moderate to high quality, with small samples the recurring weakness. Twenty-six studies describe how the technology is used — teacher-initiated writing support, STEM problem solving, assessment workflows — and 7 examine what changes for students. The review's argument is conditional: writing, motivation, and [[critical-thinking|critical thinking]] gains appear where teachers mediate the tool and students judge its output, and fade where the tool produces the work.
+> **Synthesis:** Pérez-Montesdeoca, Rodríguez-Rodríguez, and Fernández-Sogorb (2026) searched Scopus and Web of Science on 11 November 2024 and synthesized 33 studies of [[generative-ai|generative AI]] in [[secondary-education|secondary education]] under PRISMA, with strong agreement between the two screeners. Only 21 collected original classroom data; MMAT appraisal put that empirical work at moderate to high quality, with small samples the recurring weakness. Twenty-six studies describe how the technology is used — teacher-initiated writing support, STEM problem solving, assessment workflows — and 7 examine what changes for students. The review's argument is conditional: writing, motivation, and [[critical-thinking|critical thinking]] gains appear where teachers mediate the tool and students judge its output, and fade where the tool produces the work.
 
 ## Key Findings
 
 1. **Adoption is teacher-led and scattered.** Of the 26 use-focused studies, 7 examined problem solving, 6 assessment, 3 question generation, 3 teacher training, and 2 each for narrative creation, image generation, and language learning — nearly all teacher-initiated and run in isolation.
-2. **Accuracy collapses as tasks get harder.** BingChat and Bard reached 92.11% on basic biology questions, yet every tool fell below 20% on higher-order items, and ChatGPT-3.5 dropped from 83.4% to 63.8% as physics content advanced. GPT-4 and GPT-4o solved 82%-87% of mathematics problems; Gemini solved 32%.
-3. **Automated grading is close but not substitutable.** LLM agreement with human evaluators reached only 50.8%, and a fine-tuned ChatGPT-3.5 beat BERT by 9.1% in scoring accuracy — useful inside a supervised workflow, not grounds for removing the teacher.
+2. **Accuracy collapses as tasks get harder.** BingChat and Bard answered basic biology questions almost perfectly, yet every tool fell below 20% on higher-order items, and ChatGPT-3.5 lost about twenty points as physics content advanced. GPT-4 and GPT-4o solved most mathematics problems; Gemini solved about a third.
+3. **Automated grading is close but not substitutable.** LLM agreement with human evaluators reached only about half, and a fine-tuned ChatGPT-3.5 outscored BERT on scoring accuracy — useful inside a supervised workflow, not grounds for removing the teacher.
 4. **Feedback is the strongest application.** Meyer et al. found LLM feedback improved text revisions and motivation, and Khan et al. reported that immediate, tailored vocabulary feedback nearly doubled scores.
-5. **Students who evaluate gain; students who delegate do not.** Lee et al. found full delegation narrowed learning while comparing and rejecting output deepened engagement; Chen and Chang found ChatGPT with game-based learning raised performance (M = 49.06 vs. M = 44.46) and lowered cognitive load (M = 3.24/3.32 vs. 3.74) against the game alone.
+5. **Students who evaluate gain; students who delegate do not.** Lee et al. found full delegation narrowed learning while comparing and rejecting output deepened engagement; Chen and Chang found ChatGPT with game-based learning raised performance and lowered cognitive load against the game alone.
 6. **Self-reported gains are thinner than the enthusiasm.** In Tamimi et al., 37.4% of students reported better performance and 44.3% reported no significant change in productivity.
 
 ## What the corpus contains
@@ -60,11 +60,11 @@ Through the [[icap-framework|ICAP]] lens the authors favor, the corpus sorts by 
 
 ## What this means for practice
 
-- **Instructors:** Assign GenAI to stages you can inspect — planning notes, revision rationales, comparisons of model answers — not the finished product, since gains appear where students judge output.
-- **Instructors:** Budget editing time; every study producing texts, quizzes, or lab procedures reported errors or missing context.
-- **Administrators:** Treat [[ai-literacy|AI literacy]] as taught curriculum, not assumption. Deepfake workshops left detection flat, so skepticism must be practiced against real examples.
-- **Designers:** Build outputs that invite checking — flag uncertainty, show sources, expose reasoning — because the documented failures are confident errors, not refusals.
-- **Researchers:** Measure process alongside post-test scores; the corpus cannot say whether gains persist.
+- **Instructors.** Assign GenAI to stages you can inspect — planning notes, revision rationales, comparisons of model answers — not the finished product, since gains appear where students judge output.
+- **Instructors.** Budget editing time; every study producing texts, quizzes, or lab procedures reported errors or missing context.
+- **Administrators.** Treat [[ai-literacy|AI literacy]] as taught curriculum, not assumption. Deepfake workshops left detection flat, so skepticism must be practiced against real examples.
+- **Program designers.** Build outputs that invite checking — flag uncertainty, show sources, expose reasoning — because the documented failures are confident errors, not refusals.
+- **Researchers.** Measure process alongside post-test scores; the corpus cannot say whether gains persist.
 
 ## Limitations
 

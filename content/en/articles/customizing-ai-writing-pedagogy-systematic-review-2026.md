@@ -52,9 +52,9 @@ Customization rarely encodes the principles a study names. Process-oriented peda
 
 ## What this means for practice
 - **Instructors.** Ask what a tool's feedback was optimized for; AI feedback matches raters on content and organization but is unstable on context-sensitive features, so learners need support to use it critically.
-- **Instructional designers and [[curriculum-design|curriculum]] teams.** Treat theory as an architecture decision, not a wrapper: sequencing stages, withholding answers, and revision loops change behavior.
-- **Assessment designers and administrators.** Keep a [[human-in-the-loop-ai|human in the loop]] for high-stakes AI scoring: precision gaps (83% versus 99% against teachers) argue for complementary use, not replacement.
-- **Educational technology developers.** Build hybrid architectures that embed pedagogical rules, domain knowledge, and adaptive control rather than prompt constraints.
+- **Curriculum designers.** In [[curriculum-design|curriculum]] work, treat theory as an architecture decision, not a wrapper: sequencing stages, withholding answers, and revision loops change behavior.
+- **Assessment designers.** Keep a [[human-in-the-loop-ai|human in the loop]] for high-stakes AI scoring: precision gaps (83% versus 99% against teachers) argue for complementary use, not replacement.
+- **Program designers.** Build hybrid architectures that embed pedagogical rules, domain knowledge, and adaptive control rather than prompt constraints.
 - **Researchers.** Pursue longitudinal, multi-cycle designs, fine-grained analysis of dialogue logs and revision histories, and how learners take up AI guidance.
 
 ## Limitations

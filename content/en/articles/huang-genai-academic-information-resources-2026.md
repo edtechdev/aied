@@ -24,17 +24,17 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** One Chinese university paired 368 student questionnaires with a nine-year record of 3.2 million print-loan transactions and platform statistics for its digital library. The survey found that [[generative-ai|substitutive GenAI use]] — having AI write whole passages — was weakly negatively associated with intention to keep using print, β = −0.100. The loan logs found no level or trend change at the January 2023 breakpoint. Students' [[self-report-measures|self-reports]] and their borrowing behavior told different stories, and the paper is most useful read as a study of that gap.
+> **Synthesis:** One Chinese university paired 368 student questionnaires with a nine-year record of 3.2 million print-loan transactions and platform statistics for its digital library. The survey found that [[generative-ai|substitutive GenAI use]] — having AI write whole passages — was weakly negatively associated with intention to keep using print. The loan logs found no level or trend change at the January 2023 breakpoint. Students' [[self-report-measures|self-reports]] and their borrowing behavior told different stories, and the paper is most useful read as a study of that gap.
 
 ## Key Findings
 
 1. The design is a convergent [[mixed-methods-research|triangulation]]: 368 valid questionnaires collected in 2026, roughly 3.2 million print-loan records covering 2017–2025, and digital-platform usage statistics from 2021 through the first half of 2026. The three sources were analyzed independently and compared only at the interpretation stage.
 2. Respondents could not be linked to the logs under the institution's data-governance rules, so the behavioral data corroborate the research propositions in aggregate and cannot validate individual-level structural paths.
 3. Annual print loans fell from 406,120 in 2017 to 46,339 in 2025; unique borrowers fell from 30,033 to 7,278, and loans per borrower from 13.5 to 6.4.
-4. The interrupted time-series model (107 months) put the baseline decline at 535.6 books per month before GenAI existed, *p* < 0.001. The pandemic breakpoint produced a level change of −9,248.8, *p* = 0.001, and a slope change of 511.3, *p* = 0.004.
-5. At the January 2023 GenAI breakpoint the level change was 1,167.4, *p* = 0.504, and the slope change −159.6, *p* = 0.300. Re-estimating with March 2023, September 2023 and January 2025 as breakpoints left both estimates non-significant.
-6. In the survey, deep-reading demand predicted print continuance intention at β = 0.908, 95% CI [0.756, 1.136], *f*² = 0.949. Auxiliary GenAI use predicted digital continuance intention at β = 0.844, 95% CI [0.652, 1.026], *f*² = 0.490, but not print continuance intention, β = 0.038, *p* = 0.631.
-7. Substitutive use was negatively associated with print continuance intention, β = −0.100, *p* = 0.024, *f*² = 0.104, and unrelated to digital continuance intention, β = −0.030, *p* = 0.470. Task–channel fit did not moderate anything, β = 0.053, *p* = 0.473.
+4. The interrupted time-series model (107 months) put the baseline decline at 535.6 books per month before GenAI existed. The pandemic breakpoint produced a sharp level drop and a slower subsequent decline, both statistically significant.
+5. At the January 2023 GenAI breakpoint neither the level nor the slope changed significantly. Re-estimating with March 2023, September 2023 and January 2025 as breakpoints left both estimates non-significant.
+6. In the survey, deep-reading demand was by far the strongest predictor of intention to keep using print. Auxiliary GenAI use — using AI to find and understand material — predicted intention to keep using digital resources, but not print.
+7. Substitutive use was negatively associated with print continuance intention and unrelated to digital continuance intention. Task–channel fit did not moderate anything.
 8. Platform-embedded AI features recorded 326,449 operations in 2025, 0.10% of the total, and 766,246 in the first half of 2026, 0.53%, while traditional operations rose from 279,834,736 in 2021 to 317,332,412 in 2025.
 
 ## A divergence the design was built to find

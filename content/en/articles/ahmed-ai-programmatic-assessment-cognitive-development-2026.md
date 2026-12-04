@@ -60,11 +60,11 @@ For a program already running programmatic assessment, the practical claim is th
 
 ## What this means for practice
 
-- **Assessment designers:** stop buying detection. Add an unaided task and an AI-available task on the same construct, at the same difficulty, and read the difference rather than either score alone.
-- **Instructors:** attach a short oral defense to AI-permitted work. The viva is what separates orchestration quality from output quality and it is the cheapest version of the third evidence stream.
-- **Program directors:** teach orchestration before assessing it. A framework that grades AI-mediated judgment without a [[curriculum-design|curriculum]] that built it penalizes students for a capability nobody taught.
-- **Administrators:** budget assessor time honestly. Three evidence streams and matched tasks are a staffing decision, not a software purchase.
-- **Researchers:** treat cognitive erosion as a hypothesis requiring a documented baseline; the cross-sectional evidence the paper reviews cannot separate decline from non-development.
+- **Assessment designers.** Stop buying detection. Add an unaided task and an AI-available task on the same construct, at the same difficulty, and read the difference rather than either score alone.
+- **Instructors.** Attach a short oral defense to AI-permitted work. The viva is what separates orchestration quality from output quality and it is the cheapest version of the third evidence stream.
+- **Program designers.** Teach orchestration before assessing it. A framework that grades AI-mediated judgment without a [[curriculum-design|curriculum]] that built it penalizes students for a capability nobody taught.
+- **Administrators.** Budget assessor time honestly. Three evidence streams and matched tasks are a staffing decision, not a software purchase.
+- **Researchers.** Treat cognitive erosion as a hypothesis requiring a documented baseline; the cross-sectional evidence the paper reviews cannot separate decline from non-development.
 
 ## Limitations
 

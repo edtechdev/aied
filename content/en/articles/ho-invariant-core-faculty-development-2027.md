@@ -45,11 +45,11 @@ reviewed_by: [editor]
 
 ## What this means for practice
 
-- **Name the constitutive process before choosing the tool.** For each assignment, write down the process it certifies — integrating constructs into a working program, interpreting ambiguous data, defending a judgment — and decide what may be offloaded against that sentence rather than a general policy on AI.
-- **Build desirable difficulty in, and say so out loud.** Students read effort as failure. Tell them which struggle is the learning and why; otherwise the tools will keep winning the argument about how learning should feel.
-- **Weight assessment toward process, and build the means to see it.** A final artifact is now cheap to produce. Supervised in-class work, iterative drafts, oral defense and tracked revision are not, and capturing them requires tools and time that a department has to allocate deliberately.
-- **Author small tools instead of buying large ones, then review them like institutional software.** A teacher-built tutor can carry pedagogical decisions that a vendor's product will not. Run it in a sandbox, keep student data inside the institution's review process, and treat the security question as unresolved.
-- **Apply the same test to faculty development itself.** A program that generates its own materials with AI faces the question it teaches faculty to ask, and polished syllabi are as easy to produce without thought as student essays are.
+- **Instructors.** Name the constitutive process before choosing the tool. For each assignment, write down the process it certifies — integrating constructs into a working program, interpreting ambiguous data, defending a judgment — and decide what may be offloaded against that sentence rather than a general policy on AI.
+- **Instructors.** Build desirable difficulty in, and say so out loud. Students read effort as failure. Tell them which struggle is the learning and why; otherwise the tools will keep winning the argument about how learning should feel.
+- **Assessment designers.** Weight assessment toward process, and build the means to see it. A final artifact is now cheap to produce. Supervised in-class work, iterative drafts, oral defense and tracked revision are not, and capturing them requires tools and time that a department has to allocate deliberately.
+- **Faculty developers.** Author small tools instead of buying large ones, then review them like institutional software. A teacher-built tutor can carry pedagogical decisions that a vendor's product will not. Run it in a sandbox, keep student data inside the institution's review process, and treat the security question as unresolved.
+- **Program leaders.** Apply the same test to faculty development itself. A program that generates its own materials with AI faces the question it teaches faculty to ask, and polished syllabi are as easy to produce without thought as student essays are.
 
 ## Limitations
 

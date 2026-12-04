@@ -57,11 +57,11 @@ That combination, high trust alongside a demand for proof, is the finding a prac
 
 ## What this means for practice
 
-- **Instructors:** schedule the moment the tool leaves the room. Restricting GenAI during solution selection, with criteria set in advance, is what turned the activity into judgment work.
-- **Instructional designers:** build validation into the task itself, for example a required comparison of AI output against a second source, rather than adding a warning to the brief. Students already trusted the output; the design has to make checking unavoidable.
-- **Instructors running group work:** assign the iteration explicitly. The reported failure was a group accepting an AI answer and stopping, so a team checkpoint on what changed after the first draft addresses the actual risk.
-- **Administrators:** the requests students made were institutional, not technical. Industry case libraries, guest practitioners and longer design sprints need partnerships and scheduling, not another tool license.
-- **Researchers:** treat the trust and engagement scores as descriptions of one cohort. Replications with a no-GenAI comparison arm are the missing piece.
+- **Instructors.** Schedule the moment the tool leaves the room. Restricting GenAI during solution selection, with criteria set in advance, is what turned the activity into judgment work.
+- **Program designers.** Build validation into the task itself, for example a required comparison of AI output against a second source, rather than adding a warning to the brief. Students already trusted the output; the design has to make checking unavoidable.
+- **Instructors.** Running group work, assign the iteration explicitly. The reported failure was a group accepting an AI answer and stopping, so a team checkpoint on what changed after the first draft addresses the actual risk.
+- **Administrators.** The requests students made were institutional, not technical. Industry case libraries, guest practitioners and longer design sprints need partnerships and scheduling, not another tool license.
+- **Researchers.** Treat the trust and engagement scores as descriptions of one cohort. Replications with a no-GenAI comparison arm are the missing piece.
 
 ## Limitations
 

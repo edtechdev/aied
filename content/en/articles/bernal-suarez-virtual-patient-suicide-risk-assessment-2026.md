@@ -1,6 +1,6 @@
 ---
 title: "Elicitation, disclosure, and scoring errors in the assessment of suicidal thoughts and behaviors: transcript analysis of undergraduate psychology students interviewing an LLM-based virtual patient"
-created: "2026-12-04T09:44:00-05:00"
+created: "2026-12-04T09:13:27-05:00"
 updated: "2026-12-04T09:44:00-05:00"
 type: article
 published: "2026"

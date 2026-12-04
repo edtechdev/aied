@@ -17,10 +17,10 @@ page_kind: [evaluation, framework]
 ## What this means for practice
 
 - **Software developers.** When a platform logs only single-time-point skill snapshots, do not discard them: treat inclusion relations among learners' skill sets as a pseudo-temporal ordering and model skill expansion as a proxy for learning progression.
-- Favor this approach as skill maps grow. Its win rate against each baseline held or increased as the number of skills rose, on both synthetic and real-world data.
-- Expect imperfect prerequisite structure: with injected prerequisite-violation noise the method kept high win rates across metrics while several baselines degraded.
-- Report calibration alongside accuracy. On the real-world [[knowledge-tracing|knowledge tracing]] benchmark the method led on ACE (0.626 versus 0.853 for the Bayesian Network baseline) and cut MSE to 0.0571, while its accuracy edge was smaller (0.769, against an oracle upper bound of 0.807).
-- Keep the non-forgetting assumption in view when shipping: the formulation assumes skills are not lost, so [[knowledge-tracing|knowledge tracing]] and [[cognitive-diagnosis|cognitive diagnosis]] deployments for learners who regress need modification first.
+- **Software developers.** Favor this approach as skill maps grow. Its win rate against each baseline held or increased as the number of skills rose, on both synthetic and real-world data.
+- **Software developers.** Expect imperfect prerequisite structure: with injected prerequisite-violation noise the method kept high win rates across metrics while several baselines degraded.
+- **Software developers.** Report calibration alongside accuracy. On the real-world [[knowledge-tracing|knowledge tracing]] benchmark the method led on ACE (0.626 versus 0.853 for the Bayesian Network baseline) and cut MSE to 0.0571, while its accuracy edge was smaller (0.769, against an oracle upper bound of 0.807).
+- **Software developers.** Keep the non-forgetting assumption in view when shipping: the formulation assumes skills are not lost, so [[knowledge-tracing|knowledge tracing]] and [[cognitive-diagnosis|cognitive diagnosis]] deployments for learners who regress need modification first.
 
 ## Limitations
 

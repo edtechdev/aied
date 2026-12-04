@@ -50,8 +50,8 @@ The discussion works through a single loop-tracing item: students were given a s
 - **Instructors.** Diagnose the cause behind a wrong trace: one output can reflect two overlapping misconceptions, or one invisible when the answer is right.
 - **Instructors.** Teach loop parts in explicit order — initialization, condition check, body, update — because several iteration errors concern when the update happens.
 - **Learners.** The difficulties concern reading and predicting behavior, not syntax, so practice should target mental models of control flow.
-- Keep the reference-linked categories as a triage checklist, so a "new" error is checked against known facets first.
-- The hierarchy is extendable, so additions such as sequence or subroutines need no rebuild.
+- **Instructors.** Keep the reference-linked categories as a triage checklist, so a "new" error is checked against known facets first.
+- **Researchers.** Treat the hierarchy as extendable, so additions such as sequence or subroutines need no rebuild.
 
 ## Limitations
 

@@ -22,18 +22,18 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** A cross-sectional survey of 291 Portuguese university students, analyzed with partial least squares structural equation modeling (PLS-SEM), asks whether general AI use travels with students' sense of [[self-efficacy|self-efficacy for independent learning]] and with their absence from in-person classes. Drawing on digital displacement theory alongside locus of control and self-efficacy theory, the model explains 38.7% of the variance in absenteeism and 34.4% in self-efficacy. General AI use was positively associated with both — self-efficacy (β = 0.266) and absenteeism (β = 0.148) — which is the paper's "confident but absent" pattern. The association with absenteeism is small (f² = 0.029) and secondary to [[social-norms-ai-use|peer influence]] (β = 0.510) and time management (β = −0.163). Self-efficacy itself did not predict absenteeism (β = −0.068, p = 0.276). The design is a single-country, self-report, cross-sectional survey, so it supports association claims only: the paper is explicit that it cannot show AI caused either confidence or absenteeism, and it did not measure whether AI was used as a complement to or a substitute for in-person learning.
+> **Synthesis:** A cross-sectional survey of 291 Portuguese university students, analyzed with partial least squares structural equation modeling (PLS-SEM), asks whether general AI use travels with students' sense of [[self-efficacy|self-efficacy for independent learning]] and with their absence from in-person classes. Drawing on digital displacement theory alongside locus of control and self-efficacy theory, the model accounts for just over a third of the variation in absenteeism and in self-efficacy. General AI use was positively associated with both — with self-efficacy for independent learning and, more weakly, with absenteeism — which is the paper's "confident but absent" pattern. The absenteeism association is small and secondary to [[social-norms-ai-use|peer influence]], the strongest correlate of skipping class, and to time management, which lowered it. Self-efficacy itself did not predict absenteeism. The design is a single-country, self-report, cross-sectional survey, so it supports association claims only: the paper is explicit that it cannot show AI caused either confidence or absenteeism, and it did not measure whether AI was used as a complement to or a substitute for in-person learning.
 
 ## Key Findings
 
-1. General AI use was positively associated with self-efficacy for independent learning (H4a: β = 0.266, p = 0.000, f² = 0.106) and, separately, with absenteeism (H4b: β = 0.148, p = 0.001, f² = 0.029). The authors call the absenteeism association modest and secondary.
-2. Internal locus of control was the strongest correlate of self-efficacy (H1: β = 0.382, p = 0.000, f² = 0.210).
-3. [[social-norms-ai-use|Peer influence]] was the strongest correlate of absenteeism (H2b: β = 0.510, p = 0.000, f² = 0.326 — a medium effect) and also predicted self-efficacy (H2a: β = 0.145, p = 0.012, f² = 0.021).
-4. Time management lowered absenteeism (H3c: β = −0.163, p = 0.001) and raised self-efficacy (H3b: β = 0.219, p = 0.000).
-5. The hypothesized moderator ran the other way: time management weakened, rather than strengthened, the locus-of-control–self-efficacy link (H3a: β = −0.159, p = 0.001), so H3a was not supported.
-6. Self-efficacy for independent learning did not predict absenteeism (H5: β = −0.068, p = 0.276, f² = 0.005). Seven of the nine hypotheses were supported.
-7. The model explained 38.7% of the variance in absenteeism and 34.4% in self-efficacy; predictive relevance was positive for both (Q²predict = 0.371 for absenteeism and 0.297 for self-efficacy).
-8. In multigroup analysis by gender, only one path difference reached the conventional 5% level: the AI-use–self-efficacy link was stronger among males (Δβ = −0.289, p = 0.013; female β = 0.159, male β = 0.449). The authors label all gender findings exploratory.
+1. General AI use was positively associated with self-efficacy for independent learning and, separately, with absenteeism. The authors call the absenteeism association modest and secondary.
+2. Internal locus of control was the strongest correlate of self-efficacy of any predictor in the model.
+3. [[social-norms-ai-use|Peer influence]] was the strongest correlate of absenteeism, at a medium-sized effect, and it also predicted self-efficacy.
+4. Time management lowered absenteeism and raised self-efficacy.
+5. The hypothesized moderator ran the other way: time management weakened, rather than strengthened, the locus-of-control–self-efficacy link, so that hypothesis was not supported.
+6. Self-efficacy for independent learning did not predict absenteeism. Seven of the nine hypotheses were supported.
+7. The model accounted for just over a third of the variance in absenteeism and in self-efficacy, and both outcomes carried positive predictive relevance.
+8. In multigroup analysis by gender, only one path difference reached the conventional 5% level: the AI-use–self-efficacy link was stronger among men. The authors label all gender findings exploratory.
 
 ## How the study was built
 
@@ -53,11 +53,11 @@ The multigroup analysis used the MICOM procedure and established only partial me
 
 ## What this means for practice
 
-- **Treat AI use as tied to attendance as well as to confidence.** The same construct was positively associated with both self-efficacy and absenteeism, so a strategy that only asks whether AI improves students' confidence misses the attendance side of the pattern.
-- **Work peer norms.** Peer influence was the strongest correlate of absenteeism (β = 0.510, f² = 0.326), far ahead of AI use (f² = 0.029), which points to the social side of class attendance rather than the technological side.
-- **Support time management, not just motivation.** Time management was associated with both lower absenteeism and higher self-efficacy, and the unexpected negative interaction (H3a) suggests structured routines may compensate for dispositional control rather than simply reinforce it.
-- **Do not read confidence as attendance.** Self-efficacy did not predict absenteeism, so building independent-learning confidence is not a route to better attendance in this model.
-- **Hold the claims at the level of association.** The paper cannot say AI caused either outcome, and it cannot separate complementary from substitutive AI use.
+- **Program leaders.** Treat AI use as tied to attendance as well as to confidence: the same construct was positively associated with both self-efficacy and absenteeism, so a strategy that only asks whether AI improves students' confidence misses the attendance side of the pattern.
+- **Instructors.** Work peer norms: peer influence was the strongest correlate of absenteeism, far ahead of AI use, which points to the social side of class attendance rather than the technological side.
+- **Instructors.** Support time management, not just motivation: time management was associated with both lower absenteeism and higher self-efficacy, and the unexpected negative interaction suggests structured routines may compensate for dispositional control rather than simply reinforce it.
+- **Administrators.** Do not read confidence as attendance: self-efficacy did not predict absenteeism, so building independent-learning confidence is not a route to better attendance in this model.
+- **Researchers.** Hold the claims at the level of association: the paper cannot say AI caused either outcome, and it cannot separate complementary from substitutive AI use.
 
 ## Limitations
 

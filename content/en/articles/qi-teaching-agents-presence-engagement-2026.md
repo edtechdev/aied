@@ -61,11 +61,11 @@ The design lesson is that the agent's functions must be coordinated with instruc
 
 ## What this means for practice
 
-- **Instructors:** Use the agent as a presenter and first responder, not as the authority on the content. Its answers to straightforward questions were timely; answers to complex, multi-concept questions were sometimes fragmented or wrong, and your correction is what made them usable.
-- **Designers:** Fix synchronization before adding features. The complaints were about pauses, transitions and gestures out of step with speech, not about a lack of visual cues.
-- **Designers:** Pair public questioning with a private text channel, but plan for the teacher to route recurring questions back to the whole class. Without that loop the channel collects questions the class never hears answered.
-- **Administrators:** Judge a teaching-agent rollout on more than attendance or participation counts. Presence moved before engagement, and the authors argue engagement needs longer terms, more demanding inquiry tasks and visible use of feedback.
-- **Researchers:** Instrument the private channel. Anonymous questions, response uptake and question quality are the engagement signals a Likert scale will miss.
+- **Instructors.** Use the agent as a presenter and first responder, not as the authority on the content. Its answers to straightforward questions were timely; answers to complex, multi-concept questions were sometimes fragmented or wrong, and your correction is what made them usable.
+- **Designers.** Fix synchronization before adding features. The complaints were about pauses, transitions and gestures out of step with speech, not about a lack of visual cues.
+- **Designers.** Pair public questioning with a private text channel, but plan for the teacher to route recurring questions back to the whole class. Without that loop the channel collects questions the class never hears answered.
+- **Administrators.** Judge a teaching-agent rollout on more than attendance or participation counts. Presence moved before engagement, and the authors argue engagement needs longer terms, more demanding inquiry tasks and visible use of feedback.
+- **Researchers.** Instrument the private channel. Anonymous questions, response uptake and question quality are the engagement signals a Likert scale will miss.
 
 ## Limitations
 

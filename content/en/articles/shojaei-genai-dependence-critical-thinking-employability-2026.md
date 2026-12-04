@@ -27,16 +27,16 @@ reviewed_by: [editor]
 
 ---
 
-> **Synthesis:** Shojaei, Armosh, Lihe, Hamacha, and Labib (2026) survey 412 undergraduate business students in Oman to ask whether [[generative-ai|generative AI]] use supports or undercuts learning and [[career-development-and-readiness|career readiness]]. Using [[quantitative-research|PLS-SEM]] as the primary estimator, with CB-SEM as a robustness check, they find that GenAI use is positively associated with GenAI dependence (β = 0.378, p < 0.001) and with self-perceived employability (β = 0.255, p < 0.001), and that its adjusted association with self-reported [[critical-thinking|critical thinking]] disposition is positive (β = 0.185) even though the zero-order correlation is nearly zero (r = 0.050). GenAI dependence, modeled as both outcome and boundary condition, is negatively associated with both outcomes (β = −0.389 for critical-thinking disposition; β = −0.328 for employability) and weakens the links from use to those outcomes (β = −0.239 and β = −0.191). The authors read this as support for [[student-ai-interaction|reflective augmentation]] over substitutive reliance, making the quality of use, not its frequency, the actionable target.
+> **Synthesis:** Shojaei, Armosh, Lihe, Hamacha, and Labib (2026) survey 412 undergraduate business students in Oman to ask whether [[generative-ai|generative AI]] use supports or undercuts learning and [[career-development-and-readiness|career readiness]]. Using [[quantitative-research|PLS-SEM]] as the primary estimator, with CB-SEM as a robustness check, they find that GenAI use is strongly and positively associated with GenAI dependence and, more modestly, with self-perceived employability, while its adjusted association with self-reported [[critical-thinking|critical thinking]] disposition is positive even though the raw correlation is close to zero. GenAI dependence, modeled as both outcome and boundary condition, is negatively associated with both outcomes, and more strongly with critical-thinking disposition than with employability, and it weakens the links from use to those outcomes. The authors read this as support for [[student-ai-interaction|reflective augmentation]] over substitutive reliance, making the quality of use, not its frequency, the actionable target.
 
 ## Key Findings
 
-- **GenAI use was positively associated with GenAI dependence** (β = 0.378, p < 0.001), consistent with a [[cognitive-offloading|cognitive offloading]] and habit account of reliance.
-- **Dependence was negatively associated with both outcomes** as main effects: critical-thinking disposition (β = −0.389, p < 0.001) and employability (β = −0.328, p < 0.001).
-- **Dependence weakened the use to outcome links**, with negative interactions for critical-thinking disposition (β = −0.239, p < 0.001) and employability (β = −0.191, p < 0.001).
-- **The use to critical-thinking link held only in the adjusted model** (β = 0.185); the zero-order correlation was r = 0.050 and the indirect path through dependence was −0.147.
-- **Simple slopes showed attenuation, not reversal:** the disposition slope fell from 0.424 at low dependence to 0.185 at the mean and −0.054 at high dependence.
-- **Critical-thinking disposition was positively associated with employability** (β = 0.437); the model explained R² = 0.476 of employability variance, 0.186 for disposition, and 0.143 for dependence.
+- **GenAI use was positively associated with GenAI dependence**, a strong association consistent with a [[cognitive-offloading|cognitive offloading]] and habit account of reliance.
+- **Dependence was negatively associated with both outcomes** as main effects, and more strongly with critical-thinking disposition than with employability.
+- **Dependence weakened the use to outcome links**, with negative interactions for critical-thinking disposition and employability alike.
+- **The use to critical-thinking link held only in the adjusted model.** The raw correlation was close to zero, and the indirect path through dependence ran in the opposite direction, largely canceling the positive direct association.
+- **Simple slopes showed attenuation, not reversal:** the disposition slope was highest at low dependence, fell by more than half at the mean, and sat slightly below zero at high dependence, where the interval included zero.
+- **Critical-thinking disposition was positively associated with employability**, and the model explained roughly half the variance in employability, far less for disposition and dependence.
 - **All six hypotheses held in direction and significance under CB-SEM.**
 
 ## Study Design and Method
@@ -50,9 +50,9 @@ The moderation results read best as a boundary condition on GenAI use, not as ev
 ## What this means for practice
 
 - **Instructors.** Require [[metacognition|verification and comparison]] of AI output, since gains here track reflective engagement rather than frequency.
-- **Instructors.** Treat critical-thinking disposition as a pathway to [[career-development-and-readiness|employability]] (β = 0.437) and frame coursework around judgment tasks rather than output production.
+- **Instructors.** Treat critical-thinking disposition as a pathway to [[career-development-and-readiness|employability]] and frame coursework around judgment tasks rather than output production.
 - **Program leaders.** Because dependence tracks lower outcomes while use tracks higher employability, [[reducing-ai-misuse|misuse prevention]] should target habitual and substitutive patterns rather than discourage use.
-- **Institutions.** The authors point to clear [[educational-policy-ai|institutional AI policies]], [[ai-literacy|AI literacy]] training, and instructor preparation as practical levers.
+- **Administrators.** The authors point to clear [[educational-policy-ai|institutional AI policies]], [[ai-literacy|AI literacy]] training, and instructor preparation as practical levers.
 
 ## Limitations
 - The cross-sectional design cannot show that GenAI use causes dependence or that students move from augmentation to substitution over time; reverse explanations remain open, including that students with weaker confidence in independent [[problem-solving|problem solving]] report both greater dependence and weaker disposition.

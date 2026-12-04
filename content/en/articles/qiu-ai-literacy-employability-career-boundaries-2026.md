@@ -24,15 +24,15 @@ assessment: [self-report-measures]
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Qiu and colleagues surveyed 1,945 Chinese university students and modeled [[ai-literacy|AI literacy]] as a second-order construct feeding two career-psychology mediators — future work self salience, meaning how clearly a student pictures a future working self, and boundaryless career mindset — on the way to perceived employability. AI literacy was associated with perceived employability at β = 0.307 directly and 0.164 indirectly, and the model explained 25.1% of the variance. The interesting result is the mediation pattern rather than its size: the future-self pathway (0.117) carried more than three times the boundaryless-mindset pathway (0.034). Every outcome is self-report and the reverse-order model fitted equally well, so what the study establishes is that these beliefs travel together — which matters for [[career-development-and-readiness|career preparation]] even though nothing here shows that teaching AI literacy makes anyone more employable.
+> **Synthesis:** Qiu and colleagues surveyed 1,945 Chinese university students and modeled [[ai-literacy|AI literacy]] as a second-order construct feeding two career-psychology mediators — future work self salience, meaning how clearly a student pictures a future working self, and boundaryless career mindset — on the way to perceived employability. AI literacy was associated with perceived employability both directly and through the two mediators, and the model explained about a quarter of the variance in it. The interesting result is the mediation pattern rather than its size: the future-self pathway carried more than three times the boundaryless-mindset pathway. Every outcome is self-report and the reverse-order model fitted equally well, so what the study establishes is that these beliefs travel together — which matters for [[career-development-and-readiness|career preparation]] even though nothing here shows that teaching AI literacy makes anyone more employable.
 
 ## Key Findings
 
-1. **AI literacy was associated with perceived employability directly.** The standardized path was β = 0.307, with a direct unstandardized association of 0.354 (95% CI [0.293, 0.419]) after both mediators entered.
-2. **The future-self pathway dominated.** The indirect association through future work self salience was 0.117 (95% CI [0.083, 0.150]) against 0.034 through boundaryless career mindset ([0.019, 0.052]) and 0.013 through both in sequence.
-3. **The total association was moderate and mostly direct.** Total indirect association was 0.164 ([0.125, 0.200]) against a total association of 0.518 ([0.459, 0.576]), so roughly a third of the association ran through the career-psychology mediators.
-4. **AI literacy predicted both mediators unevenly.** It predicted future work self salience at β = 0.503 and boundaryless career mindset at β = 0.246, and the model explained 25.3% of the variance in the former and 14.7% in the latter.
-5. **The model explained a quarter of perceived employability.** R² was 25.1%, with latent correlations among the four constructs ranging from 0.288 to 0.503 — moderate associations rather than near-collinearity.
+1. **AI literacy was associated with perceived employability directly.** The direct association remained clear and reliable even after both career-psychology mediators entered the model.
+2. **The future-self pathway dominated.** The indirect association through future work self salience was more than three times the one through boundaryless career mindset, and the route through both in sequence was smaller again.
+3. **The total association was moderate and mostly direct.** The indirect part accounted for about a third of the total, so most of the association ran from AI literacy to perceived employability rather than through the mediators.
+4. **AI literacy predicted both mediators unevenly.** It predicted future work self salience about twice as strongly as boundaryless career mindset, and it explained a quarter of the variance in the former against roughly half that in the latter.
+5. **The model explained a quarter of perceived employability.** The four constructs were moderately correlated rather than nearly interchangeable, so the mediators are not simply restating the predictor.
 6. **The reverse-order model fitted equally well.** The authors report that the data cannot distinguish their specified ordering from the reversed one, which they treat as a limit on the mediation claim rather than a footnote.
 
 ## What the career constructs add
@@ -55,9 +55,9 @@ The larger caution is substantive. All four constructs are self-reports collecte
 
 ## What this means for practice
 
-- **Teach the vocational picture, not just the tool.** The pathway that carried the association was future work self salience, so an AI literacy module that never asks students to describe a specific future role leaves the strongest mediator untouched.
-- **Use AI literacy as an advising prompt.** Asking a student to sketch how AI changes the work they want to do produces the same construct the study measures, and it is cheap to run in a tutorial or an internship briefing.
-- **Do not promise employability.** Perceived employability is a belief, measured by self-report; employment outcomes were not collected, and the reverse model fits equally well.
+- **Instructors.** Teach the vocational picture, not just the tool. The pathway that carried the association was future work self salience, so an AI literacy module that never asks students to describe a specific future role leaves the strongest mediator untouched.
+- **Instructors.** Use AI literacy as an advising prompt. Asking a student to sketch how AI changes the work they want to do produces the same construct the study measures, and it is cheap to run in a tutorial or an internship briefing.
+- **Administrators.** Do not promise employability. Perceived employability is a belief, measured by self-report; employment outcomes were not collected, and the reverse model fits equally well.
 - **Administrators.** Career services and AI literacy programs here address the same student belief from two directions, and the finding argues for connecting them rather than running them as separate initiatives.
 - **Researchers.** Publication-quality measurement does not rescue a cross-sectional mediation; the next study needs performance-based AI assessment and actual employment data.
 

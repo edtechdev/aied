@@ -1,6 +1,6 @@
 ---
 title: "From emotion regulation to academic success: A self-determination theory-based emotional agent-mediated approach"
-created: "2026-11-15T08:45:00-05:00"
+created: "2026-11-15T08:14:28-05:00"
 updated: "2026-11-15T08:45:00-05:00"
 type: article
 pedagogy: [self-determination-theory, motivation, well-being]

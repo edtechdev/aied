@@ -48,10 +48,10 @@ The author's recommendation follows from that distribution rather than from the 
 
 ## What this means for practice
 
-- **Instructors:** screen generated items for discrimination before reuse. Nine in 80 failed, which is a rate worth checking rather than assuming.
-- **Assessment designers:** audit the Bloom's distribution of any generated bank before it enters a course. The reliability statistics will look fine while the coverage is wrong.
-- **Instructors:** expect distractor quality to be the weakest link, and budget human editing time there rather than on stems.
-- **Curriculum designers:** if higher-order assessment is the goal, treat generation as a first draft for recall items only, and write the analysis and evaluation items yourself.
+- **Instructors.** Screen generated items for discrimination before reuse. Nine in 80 failed, which is a rate worth checking rather than assuming.
+- **Assessment designers.** Audit the Bloom's distribution of any generated bank before it enters a course. The reliability statistics will look fine while the coverage is wrong.
+- **Instructors.** Expect distractor quality to be the weakest link, and budget human editing time there rather than on stems.
+- **Curriculum designers.** If higher-order assessment is the goal, treat generation as a first draft for recall items only, and write the analysis and evaluation items yourself.
 
 ## Limitations
 

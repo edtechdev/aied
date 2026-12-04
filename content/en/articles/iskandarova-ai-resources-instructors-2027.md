@@ -50,11 +50,11 @@ Phase three was a formative evaluation between May and September 2025, again an 
 
 ## What this means for practice
 
-- **Faculty developers: survey your own instructors before you choose a format.** The Virginia data are a template as much as a finding. A short instrument that asks about goals, barriers, content priorities, format preference, and willingness to adapt will produce a local design brief, and the questions here are reusable.
-- **Instructional designers: build for the second visit, not the first.** Reviewers wanted material they could find, evaluate, and implement quickly, and they resented clicking. Short modules with visible entry points, written summaries beside video, and a clear distinction between core and optional material address the failure the evaluation actually found.
-- **Librarians and OER teams: license for remixing from the start.** The stated preference for adaptability is the argument for open licensing, but the paper's harder point is maintenance. Modular structure, version histories, and update schedules are what keep an AI resource from going stale within a semester.
-- **Centers for teaching and learning: make non-adoption a legitimate answer.** A resource that reads as advocacy loses the instructors who are skeptical, and the paper records exactly that reaction. Framing adoption, selective use, limitation, and refusal as pedagogical choices keeps the skeptical instructor in the conversation.
-- **Institutional leaders: fund the maintenance, not only the launch.** The authors treat community contribution and periodic revision as what separates a living resource from a static one, which means staff time, contributor guidelines, and a named owner after the grant ends.
+- **Faculty developers.** Survey your own instructors before you choose a format. The Virginia data are a template as much as a finding. A short instrument that asks about goals, barriers, content priorities, format preference, and willingness to adapt will produce a local design brief, and the questions here are reusable.
+- **Curriculum designers.** Build for the second visit, not the first. Reviewers wanted material they could find, evaluate, and implement quickly, and they resented clicking. Short modules with visible entry points, written summaries beside video, and a clear distinction between core and optional material address the failure the evaluation actually found.
+- **Librarians and OER teams.** License for remixing from the start. The stated preference for adaptability is the argument for open licensing, but the paper's harder point is maintenance. Modular structure, version histories, and update schedules are what keep an AI resource from going stale within a semester.
+- **Faculty developers.** Make non-adoption a legitimate answer. A resource that reads as advocacy loses the instructors who are skeptical, and the paper records exactly that reaction. Framing adoption, selective use, limitation, and refusal as pedagogical choices keeps the skeptical instructor in the conversation.
+- **Administrators.** Fund the maintenance, not only the launch. The authors treat community contribution and periodic revision as what separates a living resource from a static one, which means staff time, contributor guidelines, and a named owner after the grant ends.
 
 ## Limitations
 

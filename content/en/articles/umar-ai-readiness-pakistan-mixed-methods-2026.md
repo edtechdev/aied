@@ -1,6 +1,6 @@
 ---
 title: "Undergraduate Students' AI Readiness, Attitudes, and Perceptions of AI-Supported Learning: A Sequential Mixed-Methods Study in Khyber Pakhtunkhwa, Pakistan"
-created: "2026-11-27T09:45:00-05:00"
+created: "2026-11-27T09:14:21-05:00"
 updated: "2026-11-27T09:45:00-05:00"
 published: "2026-11-25"
 type: article

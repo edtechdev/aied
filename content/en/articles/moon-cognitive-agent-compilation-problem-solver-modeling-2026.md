@@ -46,10 +46,10 @@ Three problems surfaced. First, prior knowledge works against the framework: a m
 
 ## What this means for practice
 
-- **Treat the knowledge base as the unit of review.** Corrections are readable items, so educators can inspect and edit what the system assumes a learner knows.
-- **Scale retrieval deliberately.** Similarity search stopped surfacing new items as the base grew, so a more selective mechanism is needed before the base expands.
-- **Test whether success depends on compiled knowledge.** Removing a core item and re-running the problem shows whether the executor leans on prior knowledge instead.
-- **Do not read this prototype as a learner model.** No student data was used, and goals such as predicting resolvability from knowledge states stay untested.
+- **Program designers.** Treat the knowledge base as the unit of review. Corrections are readable items, so educators can inspect and edit what the system assumes a learner knows.
+- **Program designers.** Scale retrieval deliberately. Similarity search stopped surfacing new items as the base grew, so a more selective mechanism is needed before the base expands.
+- **Researchers.** Test whether success depends on compiled knowledge. Removing a core item and re-running the problem shows whether the executor leans on prior knowledge instead.
+- **Researchers.** Do not read this prototype as a learner model. No student data was used, and goals such as predicting resolvability from knowledge states stay untested.
 
 ## Limitations
 

@@ -73,8 +73,8 @@ The institutional argument follows. If evidence accumulates across contexts, ins
 
 - **Administrators.** Do not procure a platform and call it infrastructure. Settle competency frameworks, evidence stewardship, retention, access, and contestability policies before AI-supported inference goes live, then pilot where decisions are low-stakes.
 - **Assessment designers.** Write down the claim each evidence stream can support. A correct answer after a hint naming the fix warrants a much narrower inference than unaided success, and the design should record which one it is.
-- **Learning analytics and platform developers.** Treat semantic mappings as versioned objects with confidence and equivalence metadata, not as binary matches; preserve the original framework whenever equivalence is uncertain.
-- **Faculty and [[curriculum-design|curriculum]] leads.** Use bounded implementations in [[formative-assessment|formative feedback]] and advising to learn how models fail, and keep human review attached to any inference that affects progression or credentials.
+- **Program designers.** Treat semantic mappings as versioned objects with confidence and equivalence metadata, not as binary matches; preserve the original framework whenever equivalence is uncertain.
+- **Curriculum designers.** With faculty leads, use bounded implementations inside the [[curriculum-design|curriculum]] — in [[formative-assessment|formative feedback]] and advising — to learn how models fail, and keep human review attached to any inference that affects progression or credentials.
 
 ## Limitations
 
