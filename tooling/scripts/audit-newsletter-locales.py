@@ -88,7 +88,9 @@ def audit(path, en_path):
         probs.append(f'source_updated={src} (english updated={en_updated})')
 
     created = iso(fm.get('created'))
-    updated = iso(fm.get('updated'))
+    # Older translated issues carry `created` only; a missing `updated` is not a
+    # defect, and an empty string here used to fail every page that omitted it.
+    updated = iso(fm.get('updated')) or created
     if not (created >= en_updated[:10] and updated >= created):
         probs.append(f'created/updated {created} / {updated} predate the English issue')
 
@@ -106,6 +108,12 @@ def audit(path, en_path):
 
     eu = re.findall(r'\]\((https?://[^)]+)\)', ebody)
     tu = re.findall(r'\]\((https?://[^)]+)\)', body)
+    # A translated issue may point at /<loc>/concepts/ where the English one
+    # points at /concepts/. Both reach the same page, so compare the destination
+    # rather than the string: a locale-prefixed link is not a missing link.
+    loc = path.split('/')[1]
+    eu = [u.replace(f'/aied/{loc}/', '/aied/') for u in eu]
+    tu = [u.replace(f'/aied/{loc}/', '/aied/') for u in tu]
     missing = [u for u in eu if u not in tu]
     extra = [u for u in tu if u not in eu]
     if missing:
@@ -161,7 +169,8 @@ def main():
             else:
                 print(f'ok   {loc} {issue}')
     print(f'{checked - failures}/{checked} clean')
+    return 1 if failures else 0
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())
