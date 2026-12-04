@@ -6,14 +6,12 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-03
-**Total backlog:** 1 article awaiting ingest · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-04
+**Total backlog:** 0 articles awaiting a full text · 8 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
-- **When AI Acts, How Do Students Experience Interview Practice? AI Interview Agents and Graduate Employability** — Meletiadou, *Education Sciences*, DOI 10.3390/educsci16122052. Open access; the MDPI page returned abstract and page chrome only (5.8k characters), so the full text needs fetching from the article PDF before a page can be written. Screened 2026-12-03 and ranked worth ingesting (sustained curricular intervention, mixed methods).
-
-Nothing else is awaiting a full text as of 2026-12-03. Resolved by ingestion on 2026-12-03: `samat-dq-friend-chatbot-digital-intelligence-primary-2026` (previously listed here; page exists in the corpus). Previously resolved 2026-11-29:
+Nothing is awaiting a full text as of 2026-12-04. **Resolved 2026-12-04:** the MDPI PDF for Meletiadou, *When AI Acts, How Do Students Experience Interview Practice?* (DOI 10.3390/educsci16122052) was retrieved in full (128,945 characters) and ingested as `meletiadou-ai-interview-agents-employability-2026`. Previously resolved by ingestion on 2026-12-03: `samat-dq-friend-chatbot-digital-intelligence-primary-2026` (previously listed here; page exists in the corpus). Previously resolved 2026-11-29:
 `krebs-educator-roles-higher-education-interviews-2026`,
 `bellingham-novelty-assessment-ai-literacy-2026`,
 `conrad-dyad-triad-human-ai-collaboration-2026`,
@@ -31,6 +29,19 @@ was either supplied as a PDF and ingested, or logged in the local-only declined-
 The two sections after this note are **not** an article backlog: they track pages already in the
 knowledge base whose saved source text is truncated or missing, and they stay because those
 pages still need a PDF supplied. They are left intact rather than being declined.
+
+## Ranked for a later run — 2026-12-04
+
+Open-access candidates screened in scope and ranked worth ingesting, held back by the per-run cap of 20 rather than by any defect. Full texts are retrievable.
+
+- [Before they teach - future educators reasoning about GenAI](https://doi.org/10.1007/s10639-026-14202-x) — DOI: 10.1007/s10639-026-14202-x
+- [AI education beyond computer science: a humanities-led hackathon case study](https://doi.org/10.1080/2331186x.2026.2750058) — DOI: 10.1080/2331186x.2026.2750058
+- [Pedagogical supervision of generative artificial intelligence in higher education: teacher competencies, academic integrity, and self-regulated learning in Latin American universities](https://doi.org/10.3389/feduc.2026.1955869) — DOI: 10.3389/feduc.2026.1955869
+- [Enacted Diagnostic-Interventive Activities of Pre-Service Computer Science Teachers in a Debugging Simulation](https://arxiv.org/abs/2612.02721)
+- [Regulating generative AI to scaffold diagnostic reasoning in engineering education](https://doi.org/10.1007/s44217-026-02525-3) — DOI: 10.1007/s44217-026-02525-3
+- [When answers end inquiry: epistemic emotions and the epistemic delegation boundary in generative AI-supported learning](https://doi.org/10.3389/fpsyg.2026.1961265) — DOI: 10.3389/fpsyg.2026.1961265
+- [Supervising AI-mediated research: the SAGE-R framework for accountable research ownership](https://doi.org/10.3389/feduc.2026.2030368) — DOI: 10.3389/feduc.2026.2030368
+- [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](https://arxiv.org/abs/2612.06141)
 
 ## Ingested pages whose source text is truncated (PDF needed)
 

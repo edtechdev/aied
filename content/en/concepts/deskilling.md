@@ -1,7 +1,7 @@
 ---
 title: Deskilling
 created: "2026-11-28T16:29:16-05:00"
-updated: "2026-11-30T08:32:35-05:00"
+updated: "2026-12-04T09:55:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -42,7 +42,7 @@ Three separate levels of loss recur in these studies, and they are often conflat
 
 **Role.** A job is reclassified so that the parts requiring judgment move to the machine and the person keeps the residue. In [[professional-training|professional training]] and [[vocational-education|vocational education]] the loss is not forgetting but a change in what the role practices daily.
 
-Academics describe the role level from the inside. In an open-question survey of all 205 staff at one UK management school, 43 respondents kept interpretation, contextualization and final authorship of their own cases while handing over drafting, summarizing and question writing. They named the loss as cognitive rather than editorial: summarizing removes the reading through which disciplinary judgment is maintained, and habitual use would discourage the reflection the work depends on ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang and Christopoulou, 2026]]). It is self-report of feared rather than observed loss, so it locates the practice respondents expect to stop practicing.
+Academics describe the role level from the inside. In an open-question survey of all 205 staff at one UK management school, 43 respondents kept interpretation, contextualization and final authorship of their own cases while handing over drafting, summarizing and question writing. They named the loss as cognitive rather than editorial: summarizing removes the reading through which disciplinary judgment is maintained, and habitual use would discourage the reflection the work depends on ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang and Christopoulou, 2026]]). It is self-report of feared rather than observed loss, so it locates the practice respondents expect to stop practicing. At the role level the loss can also appear as a flattening: in a survey of 904 Chinese university teachers, high-frequency generative-AI use weakened the link between techno-efficacy and the cognitive crafting that predicted pedagogical innovation ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie and Zhao, 2026]]).
 
 **Profession.** Junior members skip the struggle that used to produce senior expertise, so the field's stock of people able to check the machine thins out. This is a collective-action problem, not a personal failing.
 

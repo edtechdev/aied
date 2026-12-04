@@ -1,7 +1,7 @@
 ---
 title: Psychology Education
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-11-28T16:25:00-05:00"
+updated: "2026-12-04T09:55:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -17,7 +17,7 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 ---
 
 > **Psychology education** — the teaching of psychology as a discipline: the introductory and methods sequence, the undergraduate major, and the clinical and counseling training that leads to practice. It has the largest AI literature of any discipline in this base, and most of that literature does not study the psychology [[curriculum-design|curriculum]] at all. Psychology students are the most convenient sample in [[higher-ed|higher education]]. They supply the respondents for generic studies of [[motivation|motivation]] and feedback. A smaller set of studies examines the courses themselves: assessment design in a second-year unit, an [[intelligent-tutoring|AI tutor]] in a statistics course, and the clinical training where AI is both a tool and a professional risk. The distinction matters because a finding that psychology students use [[generative-ai|generative AI]] in one way is not a finding about teaching psychology.
@@ -59,6 +59,8 @@ Clinical psychology is where AI enters as a professional question rather than a 
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya and Brown]] used GPT-4o as a simulated client for counselor trainees. Nine transcripts and a four-person focus group is thin evidence, but the pattern is specific: the [[simulation|simulator]] lowered performance anxiety and built confidence, while the client agreed too readily, carried no emotional nuance and stayed culturally neutral — removing exactly the resistance and identity dynamics that counseling training exists to practice.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] modeled 286 psychology students and psychotherapy trainees across six domains and found three to four latent classes in every one. There is no average trainee: skepticism, learning anxiety, job anxiety and risk concern form separate profiles, and the profiles differ by whether the tool is a feedback aid or a treatment recommender.
+
+A second simulated-client study moves from anxiety to assessment. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez and González-Martín (2026)]] had 21 final-year students interview an LLM patient and score the Columbia screen: confidence rose, but 38.1% placed the patient below the high-risk category, and transcript coding split the errors between questions never asked and disclosures later retracted.
 
 ## What psychology students know, believe and do
 
