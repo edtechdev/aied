@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Privacy
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-04T08:03:03-05:00"
+updated: "2026-12-04T08:23:15-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -73,7 +73,7 @@ A two-stage verifier lifted precision to 0.8893 where false positives would corr
 
 Privacy connects to [[learning-analytics|learning analytics]] (the data collector), [[personalized-learning|personalized learning]] (the data consumer), [[k-12]] (heightened protections), [[ethics|ethics]] (the normative framework), [[regulation|regulation]] (legal requirements), [[governance|governance]] (institutional responsibility), [[equity-in-ai-education|equity]] (who is protected), [[pedagogical-safety|pedagogical safety]] (child protection), and [[educational-policy-ai|educational AI policy]] (policy responses). It is one of the foundational constraints that any responsible AI deployment in education must satisfy: the reason trustworthy AI begins with trustworthy data.
 
-**Attention monitoring needs the body, and the body is the privacy problem.** Detecting mind wandering reliably requires EEG, facial video, eye tracking or physiological signals, and the benchmark that tested all four found person-independent accuracy barely above chance in every modality ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). The same study notes that under the EU AI Act such systems would likely be classed high-risk, and that continuous monitoring invites the panopticon and Hawthorne effects, with students performing attention for the algorithm. A capability that works poorly and costs this much to deploy has to justify itself twice.
+**Attention monitoring would arrive as high-risk infrastructure.** The signals it needs are biometric, and the benchmark that found their accuracy thin (see [[sensor-and-gaze-analytics|sensor and gaze analytics]]) notes that under the EU AI Act such systems would likely be classed high-risk. Continuous monitoring, the authors add, invites the panopticon and Hawthorne effects: students performing attention for the algorithm rather than engaging with the material ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). A capability that works poorly and costs this much to deploy has to justify itself twice.
 
 ## Common Misconceptions
 

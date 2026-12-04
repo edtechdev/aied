@@ -1,7 +1,7 @@
 ---
 title: Sensor and Gaze Analytics
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-04T08:23:15-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -78,6 +78,8 @@ Every use above depends on a chain: a physiological or behavioral event, a featu
 The label is often the weakest link. E3Sense predicted learners' own segment ratings, and 63% of those ratings sat at the two engaged levels. A model can score well by learning the distribution rather than the state. When the researchers added learners' own definitions of engagement, accuracy rose from 64.6% to 71.5%, which suggests the labels and the signals were measuring partly different things ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]]).
 
 [[assessment-validity|Validation]] can inflate the model. A benchmark of fifteen models for EEG-based familiarity prediction reached 0.9853 F1 under stratified cross-validation. Trial-independent Group K-Fold, which respects temporal structure, dropped the peak to 0.6038 F1 against a 25% chance level ([[eeg-familiarity-automated-assessment-2026|Nanayakkara and Halloluwa, 2026]]). The first number describes leakage; the second describes learning.
+
+**The inflation is systematic, not one lab's mistake.** Re-running 14 datasets under a single person-independent protocol cut the field's reported accuracy toward chance. On the China EEG dataset an 87.6% AUC from the original user-dependent evaluation became 59.1% once the test learners were unseen, and no modality — EEG, facial video, eye tracking or physiological signals — cleared chance by much ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Simpler classifiers matched or beat deep and federated models, which is what a thin signal looks like. Mind wandering is the test case; the protocol is the argument, because every claim that a sensor reads a mental state is a claim about generalizing to a learner the model has never seen.
 
 A neural correlate is not a score. Reconstructed images from EEG correlated with test performance at R² = 0.79 across 55 participant-video observations. Correctly answered items also showed higher semantic similarity than incorrect ones. Yet one participant produced high-quality reconstructions and answered incorrectly, so reconstruction quality cannot be read as correctness ([[seeing-cognitive-representations-eeg-reconstruction|Su et al., 2026]]).
 
