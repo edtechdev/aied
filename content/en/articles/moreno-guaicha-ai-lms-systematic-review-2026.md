@@ -1,9 +1,11 @@
 ---
 title: "Artificial Intelligence in LMS Integration: A Systematic Review of Its Impact on Learning Personalization, Academic Performance, and Motivation"
 created: "2026-12-04T14:22:00-05:00"
-updated: "2026-12-04T14:22:00-05:00"
+updated: "2026-12-04T15:05:00-05:00"
 type: article
 sources: ['raw/papers/moreno-guaicha-ai-lms-systematic-review-2026.md']
+source_url: "https://doi.org/10.19173/irrodl.v27i4.9406"
+doi: "10.19173/irrodl.v27i4.9406"
 published: "2026"
 confidence: medium
 evidence_context: educational
@@ -45,9 +47,9 @@ Full-text extraction covered 100 records with a conversation protocol in ChatGPT
 
 ## What the four functions look like inside real platforms
 
-The review sorts implementations into [[learning-analytics|predictive analytics]], content personalization, [[automated-assessment|automated assessment]], and [[conversational-ai|conversational AI]], and each has a platform signature. Moodle implementations carry the widest range: the [[open-source|open-source]] LAMB suite for source-attributed chatbots, a deep Q-network [[reinforcement-learning|reinforcement-learning]] deployment for VARK adaptation, and an ELAI plugin that replaced static narration with multilingual AI avatars in Moodle 4.3. Blackboard appears as early-warning dashboards built on ANN models and as Bayesian risk scoring piped into PowerBI; Canvas appears through LTI connections to GPT-4 for generated pathways and 24/7 tutoring. Immersive platforms such as Unity-based VR serve learners with disabilities in the reviewed studies.
+The review sorts implementations into [[learning-analytics|predictive analytics]], content personalization, [[automated-assessment|automated assessment]], and [[conversational-ai|conversational AI]], and each has a platform signature. Moodle implementations carry the widest range: the [[open-source|open-source]] LAMB suite for source-attributed chatbots, a deep Q-network [[reinforcement-learning|reinforcement-learning]] deployment for VARK adaptation, and an ELAI plugin that replaced static narration with multilingual [[ai-avatars-and-synthetic-instructors|AI avatars]] in Moodle 4.3. Blackboard appears as early-warning dashboards built on ANN models and as Bayesian risk scoring piped into PowerBI; Canvas appears through LTI connections to GPT-4 for generated pathways and 24/7 tutoring. Immersive platforms such as Unity-based VR serve [[special-education|learners with disabilities]] in the reviewed studies.
 
-The accuracy figures attached to these functions are prediction figures, not learning figures: random forest at 0.91 accuracy for recommending interventions, a CNN identifying at-risk students at an F-measure of 0.92, and BERT sentiment analysis at 93.4% for detecting learning difficulty. Those numbers say a model can sort students reliably; they say nothing about whether the intervention that follows helps.
+The accuracy figures attached to these functions are prediction figures, not learning figures: random forest at 0.91 accuracy for recommending interventions, a CNN identifying at-risk students at an F-measure of 0.92, and BERT [[affective-computing|sentiment analysis]] at 93.4% for detecting learning difficulty. Those numbers say a model can sort students reliably; they say nothing about whether the intervention that follows helps.
 
 ## Reading the outcome numbers
 
@@ -59,7 +61,7 @@ None of it is pooled. The review computes no effect size, reports no heterogenei
 
 ## The framework's four-stage path
 
-The authors' own contribution, AIPLF-LMS, layers data fed to predictive models, adaptive algorithms and generative services, which in turn drive sequencing, performance-based feedback and material generation under teacher oversight. What makes it more than a diagram is the maturity path: [[teacher-ai-competency|teacher readiness]] in reading analytics and using generative tools responsibly; interoperable infrastructure with LTI/xAPI, auditable logs and explainable panels; deployment of strategies with both technical and pedagogical input; and continuous evaluation of learning, equity, workload and privacy.
+The authors' own contribution, AIPLF-LMS, layers data fed to predictive models, adaptive algorithms and generative services, which in turn drive sequencing, performance-based feedback and material generation under teacher oversight. What makes it more than a diagram is the maturity path: [[teacher-ai-competency|teacher readiness]] in reading analytics and using generative tools responsibly; interoperable infrastructure with LTI/xAPI, auditable logs and explainable panels; deployment of strategies with both technical and [[pedagogy|pedagogical]] input; and continuous evaluation of learning, equity, workload and privacy.
 
 For an institution, that order inverts the usual procurement sequence. The interoperability layer comes before the personalization strategy, which is the same claim the platform research makes from the other direction: what the LMS can expose decides what any model above it can adapt to.
 
@@ -82,4 +84,4 @@ For an institution, that order inverts the usual procurement sequence. The inter
 
 ## Citation
 
-Moreno-Guaicha, J., Escobar-Córdova, S., Salazar-Luna, P., Rendón-Enríquez, I., Miño Armijos, P., Vimos, T., & Quizhpi, E. (2026). Artificial Intelligence in LMS Integration: A Systematic Review of Its Impact on Learning Personalization, Academic Performance, and Motivation. *International Review of Research in Open and Distributed Learning, 27*(4), 309–333.
+Moreno-Guaicha, J., Escobar-Córdova, S., Salazar-Luna, P., Rendón-Enríquez, I., Miño Armijos, P., Vimos, T., & Quizhpi, E. (2026). [Artificial Intelligence in LMS Integration: A Systematic Review of Its Impact on Learning Personalization, Academic Performance, and Motivation](https://doi.org/10.19173/irrodl.v27i4.9406). *International Review of Research in Open and Distributed Learning, 27*(4), 308–333.
