@@ -1,7 +1,7 @@
 ---
 title: Meta-Analysis and Systematic Review
 created: "2026-08-14T05:24:40-04:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-12-03T22:05:00-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -141,6 +141,8 @@ Within the methodological landscape, meta-analysis and systematic review are the
 ## GenAI in Healthcare Scenario Learning
 
 - **PRISMA 2020 review of GenAI in healthcare scenario learning.** Neto and colleagues (2026) systematically searched five databases (9 Nov 2025) for peer-reviewed GenAI studies across scenario-, case-, problem-, and [[simulation|simulation]]-based healthcare education, screening 1,151 records down to 23 included studies appraised with the [[mixed-methods-research|Mixed Methods]] Appraisal Tool (MMAT). Their thematic synthesis surfaced six cross-cutting themes anchored on [[prompt-engineering|prompt design]] as instructional specification, and documented gaps in validation standardization, longitudinal/comparative designs, and efficiency quantification — a template for rigorous [[medical-education|domain-specific]] GenAI systematic review.
+
+**The AI-feedback literature is large, recent, and concentrated.** A 2026 scoping review screened more than 32,000 records to include 104 studies published between 2008 and 2024: experimental designs (49) and mixed methods (44) dominate, 55 of the studies came from Asian countries (30 from China, 15 from the US), and ChatGPT was the tool under study in 41 ([[lipnevich-ai-driven-feedback-scoping-review-2026|Lipnevich et al., 2026]]). The absences matter more than the counts. K-12 samples, low-income countries and neurodivergent learners are barely represented, so a pooled estimate drawn from this literature is an estimate about higher-education students in a handful of systems using one commercial model.
 
 ## Common Misconceptions
 

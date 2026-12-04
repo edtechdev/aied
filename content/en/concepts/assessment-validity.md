@@ -1,7 +1,7 @@
 ---
 title: Assessment Validity
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-03T06:45:00-05:00"
+updated: "2026-12-03T22:05:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
@@ -190,6 +190,8 @@ A year-on-year comparison can fail its equivalence check before any post-test is
 - **"LLM grading bias is a reason to abandon it."** In a **large-scale national writing assessment**, an LLM scorer showed a **systematic conservative (under-grading) bias** — problematic as a final mark and potentially **useful as a screening** signal. A bias with a known direction is a different instrument from an unpredictable one.
 - **"Grade inflation after AI is speculation."** In a **difference-in-differences study of 500,000+ grades across 319 courses (2018-2025)**, courses with more AI-exposed tasks (writing, coding) **saw the share of A grades rise**. The effect concentrated where tasks were exposed.
 - **"Faculty have adopted AI broadly."** **62.4% (53)** declined to use generative AI at all, and adopters' use was **confined largely to proofreading (43.8%) and clarity checks (34.4%)**. The adoption pattern is cautious and narrow, which changes what a validity argument needs to cover.
+
+**An effect size near 1.0 is a measurement finding before it is a teaching finding.** A twelve-week quasi-experiment with 60 Grade 10 STEM students reported eta-squared of 0.998 for its cognitive test and 0.988 for its observation rubric, values that mean the group variable accounts for essentially all of the post-test variance ([[abouelenein-3d4e-generative-ai-visual-thinking-stem-2026|Abouelenein et al., 2026]]). Arithmetic on the reported t statistics reproduces those figures exactly as t²/(t²+29), which makes them a restatement of the t test rather than an independent estimate of how much the treatment mattered. When a purpose-built test and an unblinded teacher-rated rubric produce that pattern, the informative question is what the instrument measures, not how large the gain is.
 
 ## Performance without capability
 

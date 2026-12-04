@@ -1,7 +1,7 @@
 ---
 title: Learning Analytics
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-12-03T22:05:00-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -136,6 +136,8 @@ Process-level instrumentation is the descriptive layer's next step down. [[pulla
 Dashboards and early-alert systems concentrate the risk of [[automation-bias|automation bias]]: a flag asserts a judgment that a person may accept because it exists rather than because it was checked.
 
 Holding the multimodal indicators constant and adding only a narrative explanation raised pre-service teachers' interpretation (η² = 0.166) and meaning construction (η² = 0.220), while actionable transformation did not move — the interpretation layer, not the data, was the bottleneck ([[liu-teaching-analytics-dashboard-2026|Liu et al., 2026]]).
+
+**A dashboard changes practice when the teacher can change the student's work.** Three secondary mathematics teachers used the same interactive dashboard on the same task and followed the same sequence every time — monitor a submission, intervene, prompt reflection — but toward different ends: collective verification, student-directed testing, and teacher-directed validation ([[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma & Olsher, 2027]]). What separated their practice from ordinary analytics was editability. The teacher could alter a student's submission, adding a rectangle to a drawing meant to show squareness, project it back, and turn a display of student reasoning into a counter-example the class had to answer. An analytics layer that only visualizes reasoning leaves the intervention to whatever the teacher can improvise.
 
 ## Common Misconceptions
 
