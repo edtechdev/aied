@@ -1,7 +1,7 @@
 ---
 title: Educational Measurement
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-30T08:20:44-05:00"
+updated: "2026-12-04T09:35:09-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -144,6 +144,8 @@ In short, educational measurement can **miss** what it does not sample (process,
 
 Educational measurement is the foundation for [[item-response-theory|item response theory]], [[assessment-validity|assessment validity]], [[knowledge-tracing|knowledge tracing]], and [[student-modeling|student modeling]]. It connects to [[learning-analytics|learning analytics]] (measurement of learning data), [[educational-nlp|educational NLP]] (measuring language), and [[psychometrically-aware-ai|psychometrically aware AI]] (AI aligned with measurement theory). Its validity and reliability concerns underpin [[ai-ed-evaluation|AI ed evaluation]] and the [[limitations-in-aied-research|measurement limitations]] of the field. For the constructs it measures, it intersects with [[ai-literacy|AI literacy]], [[technology-acceptance-model|technology acceptance model]], [[self-efficacy|self-efficacy]], [[motivation|motivation]], and [[student-engagement|student engagement]].
 - **Causal modeling of support interventions (2026):** a structural causal modeling protocol moves educational assessment beyond associative item-response-theory belief updating toward interventional and counterfactual reasoning (e.g., the effect of hints), with structural equations elicited from experts using purely logical information — illustrated on compulsory-school algorithmic-skills tasks ([[causal-modeling-competency-assessment-2026|Mangili et al., 2026]]).
+
+**The rubric is the measurement specification, not paperwork around it.** PReMISE argues that the same LLM judge conditioned on two rubrics is two different evaluators, and audits rubric sets on structural adequacy, reliability, preference fit and adversarial robustness across four human-preference corpora and six rubric sources ([[roy-premise-rubrics-llm-judges-2026|Roy et al., 2026]]). No source led on every axis: the best inter-judge agreement was alpha = .58, and robustness values stayed low across the board. A judge's reported accuracy therefore says little until the rubric it was given is treated as the instrument being validated.
 
 ## Common Misconceptions
 

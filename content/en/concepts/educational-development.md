@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Educational Development
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-02T13:30:00-05:00"
+updated: "2026-12-04T09:35:09-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -151,6 +151,8 @@ Educators route around professional development they read as a tool update. In t
 
 
 What faculty believe about institutional policy shapes whether they change practice. Surveying 374 faculty at 18 institutions, [[li-faculty-readiness-responsible-ai-integration-2026|Li and colleagues]] found perceived policy support associated with psychological readiness, and readiness with engagement, innovation and responsible practice; the direct path from perceived policy to engagement was not significant, while a small direct path to responsible practice survived. The practical reading for a teaching center is that publishing a policy is not the intervention: faculty have to experience the policy as support before it reaches what they do in class.
+**Practical judgment is the aim, and it cannot be delegated.** A business-education argument holds that generative AI exposes a pre-existing habit of treating polished information production as evidence of understanding, and proposes phronesis, the capacity to deliberate about what is good and fitting in a particular situation, as the organizing aim instead ([[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron and Meekins, 2026]]). Hermeneutics supplies the method: understanding is situated, dialogic and revisable, so the curriculum works through interpretation of a case rather than reproduction of a procedure. Professional judgment depends on examining one's own preconceptions, which a system that generates options without accountability cannot do.
+
 ## Common Misconceptions
 
 **"A skills workshop is the intervention educational development needs."** Readiness is a sociotechnical alignment problem, not an individual deficit, which is why a standalone "AI workshop" falls short of the need it addresses. A program that worked the question directly was a **six-week summer institute** taking ten faculty from Education, Health Sciences, Business and other programs through identity-level work. Duration and cohort are not incidental to that design; they are what distinguishes it from a feature tour.

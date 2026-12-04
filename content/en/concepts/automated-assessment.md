@@ -1,7 +1,7 @@
 ---
 title: Automated Assessment
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-04T09:55:00-05:00"
+updated: "2026-12-04T09:35:09-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
@@ -171,6 +171,8 @@ Automated assessment connects to [[assessment-validity|assessment validity]] (qu
 
 
 How the rubric and prompt are written moves an AI marker more than which model is used. Holding the model fixed across 40 laboratory reports, [[deepshikha-ai-grading-rubric-prompt-engineering-2026|Deepshikha and Singh]] raised exact agreement with the educator from 0.82 to 0.93 and cut the average mark gap from 1.6 to 1.0 by rewriting only the rubric and the instruction. The re-marked set no longer contained any script more than ten marks from the human mark. Two limits travel with that result: the rubric and the prompt changed together, so the design cannot say which did the work, and agreement with a single marker is reliability against that marker, not validity.
+**Prompt strategy moves coding quality as much as model choice does.** GAIVA paired multimodal and text-only models to transcribe, code and interpret classroom video with researchers in the loop, and tested five prompting strategies on 50 segments and 250 outputs ([[zhou-gaiva-human-ai-video-analysis-2026|Zhou et al., 2026]]). Strategies differed significantly on accuracy, completeness and specificity; role-assignment was the most balanced and the zero-shot baseline scored lowest on all three. On this evidence the pipeline's quality is a property of the task framing, not of the model alone, which matters for anyone reporting automated coding as a fixed instrument.
+
 ## Common Misconceptions
 
 - **"An automated score is a single reliable number."** A practical computer vision exam (**570 dual-graded students**) was graded under **171 configurations**, and a second machine-learning exam under further ones — the configuration drove the score. A grade presented as a number conceals the configuration that produced it.

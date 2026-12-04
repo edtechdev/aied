@@ -1,7 +1,7 @@
 ---
 title: Assessment Validity
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-04T09:55:00-05:00"
+updated: "2026-12-04T09:35:21-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
@@ -186,6 +186,8 @@ A year-on-year comparison can fail its equivalence check before any post-test is
 **Eight years of exam records make the validity question empirical.** A Croatian business school kept written and oral results in one statistics course from 2017/18 to 2025/26, and after ChatGPT written scores on the first midterm fell from 0.684 to 0.462 while the oral exam rose from 0.600 to 0.704 ([[ivankovic-cognitive-offloading-statistics-exams-chatgpt-2026|Ivanković, 2026]]). Nothing moved before late 2022 and the gap appeared at the release date rather than drifting. Written performance fell relative to an unprotected oral condition, which is what a construct-irrelevant shift looks like.
 
 **The high-visibility, high-responsibility corner has a worked design.** An Indonesian undergraduate course combined process portfolios, AI audit logs and five-minute oral defenses so that no single artifact could carry a delegated argument: drafts showed how a claim changed, logs recorded what was checked, and defenses tested what the student could explain unaided ([[huda-formative-assessment-cognitive-offloading-2026|Huda and Syafira, 2026]]). The instructor's baseline was two years of essays that grew more fluent and shallower, with references that did not exist. Validity here is not a property of the task type but of the evidentiary chain the course requires.
+
+**AI-generated text can be harder to read than the text it replaces, and that is a validity question.** In a randomized comparison, 110 university students rated a ChatGPT passage on the Kursk submarine disaster as more burdensome than a human-written BBC piece on the same event: 3.20 against 2.05 on a six-item composite, with 38.2% reporting mental tiredness against 10.9% ([[haguma-reader-burden-ai-text-2026|Haguma et al., 2026]]). Linguistic differences moved in different directions by register, so no single readability formula captures the effect. A test assembled from fluent model output may measure reading stamina rather than the construct it names.
 
 ## Common Misconceptions
 

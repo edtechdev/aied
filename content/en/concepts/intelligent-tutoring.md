@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: Intelligent Tutoring
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-03T04:31:00-05:00"
+updated: "2026-12-04T09:35:09-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -177,6 +177,8 @@ Effective tutoring requires continual adaptation: [[zhang-tutormoments-2026|Zhan
 - **Design rationale as a trust claim.** [[owston-ai-tutor-pro-pedagogy-privacy-trust-2026|Owston (2026)]] separates retrieval practice, guided dialogue and voice conversation into three modes, and argues that anonymity, OpenStax-restricted answers and Wolfram Alpha verification are what make a free study tool recommendable; the article reports adoption examples but no learning outcomes.
 
 Two new studies test who controls the timing of help, and neither finds a simple win. In a controlled experiment with 90 students, proactive tutor initiation produced no average gain over reactive support (.14 vs .13 CT proficiency growth on pseudocoding, p = .81) and interacted negatively with initial proficiency (β = −0.48) ([[rai-calibrating-tutor-initiation-2026|Rai et al., 2026]]). A reinforcement-learning policy that decided when students could open an LLM scored 5.11 on an unassisted post-test against 4.03 with unrestricted access (t(71) = 2.51, p = .014, d = 0.59) and did not differ significantly from no access at all ([[rotter-access-timing-scaffolding-2026|Rotter et al., 2026]]).
+
+**Mastery estimates inherit whatever the model leaves out.** Bayesian knowledge tracing on two years of MATHia logs from 8,549 students tracked a real gap in first-answer mastery between emerging and non-emerging readers, .687 against .776, and predicted roughly the same gap ([[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al., 2026]]). Aggregate fairness metrics looked mild, with statistical parity at -0.077, but individual skills such as applying exponents produced prediction gaps of 26%. The knowledge-tracing model did not create the disadvantage; it reproduced a reading difficulty it never modeled, which is enough to make the practice sequence wrong for those students.
 
 ## Common Misconceptions
 

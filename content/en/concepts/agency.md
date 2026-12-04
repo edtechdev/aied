@@ -1,7 +1,7 @@
 ---
 title: Learner Agency
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-02T15:00:00-05:00"
+updated: "2026-12-04T09:35:09-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -142,6 +142,8 @@ A closely related framing is **relational epistemic agency** ([[du-yuan-epistemi
 [[wang-consequential-human-agency-higher-education-2026|Wang (2026)]] argues that AI competence is insufficient without institutional conditions that make judgment consequential — notice, intelligible reasons, human review, appeal and override, and documented accountability — and reframes agency as achieved in interaction with institutional authority rather than held individually. Universities can enable or constrain it as purchasers, assessment authorities and surveillance users, shifting the question from learner competence alone to the rights and procedures through which judgment alters AI-mediated decisions.
 
 - **Delegated agency as a mechanism, not only a risk.** [[yan-agentivism-learning-theory-ai-2026|Yan and Gašević (2026)]] treat the delegation of cognitive work to AI as part of how learning happens, not merely a threat to it: in their account assisted performance becomes durable capability only when the learner keeps responsibility for framing the problem, setting criteria, and justifying answers, a division of labor they call delegated agency. That makes the allocation itself the design variable, since the same tool can preserve or dissolve learner agency depending on which responsibilities it absorbs.
+
+**A falling score can be a rise in judgment.** Chen and Leung taught a ten-week AI-socioscientific-issues curriculum to 45 tenth-graders and measured socioscientific orientation before and after: all four dimensions fell, ecological worldview most, from 5.53 to 4.94 ([[chen-leung-ai-ssi-intellectual-humility-2026|Chen and Leung, 2026]]). Interviews with six students suggest the movement was not disengagement. Their accounts shifted from absolutist verdicts to conditional, evidence-weighing ones, which the authors read as intellectual humility rather than loss of agency. Self-report scales register the confidence, not the reasoning behind it.
 
 ## Common Misconceptions
 
