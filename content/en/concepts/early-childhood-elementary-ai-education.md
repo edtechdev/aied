@@ -1,7 +1,7 @@
 ---
 title: Early Childhood Education
 created: "2026-08-25T13:30:00-04:00"
-updated: "2026-11-15T06:45:00-05:00"
+updated: "2026-12-04T08:03:03-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, ai-literacy, computational-thinking]
@@ -81,6 +81,8 @@ Because young learners are more vulnerable and less able to self-regulate their 
 A four-country comparison sharpens the curriculum gap: Japan, South Korea and China's national early childhood guidelines contain no explicit AI literacy references (Shanghai's city-level action plan is the lone exception, specifying no learning progressions), while Australia shows only limited, uneven alignment — strongest in interacting with AI agents, absent in understanding human-AI relationships — leaving AI literacy to the home ([[ai-literacy-ecec-curricula-four-country-2026|Cohrssen et al. (2026)]]).
 
 A first neuroimaging window on this question arrives with a caution: 6–7-year-olds holding a five-minute spoken conversation with ChatGPT in an MRI scanner showed weaker within-network connectivity than adults in the frontoparietal control, salience and dorsal attention networks, at matched creativity scores, and lacked the creativity–connectivity coupling adults showed. Because those executive functions are still immature at first grade, the authors read the result as relevant to the minimum-age debate — while flagging a framing confound and the absence of a no-ChatGPT control as limits on what it settles ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]).
+
+**In early childhood settings, generative AI has arrived as office software.** Seventy-five Australian educators described using [[generative-ai|generative AI]] for administration, planning and assessment, family communication and professional development, and none during contact time with children ([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani et al., 2027]]). The benefit is time and analytical scaffolding for documentation; the cost accumulates with breadth, from child privacy and inauthentic tone at one purpose to professional alienation and data-governance worries at four. A sector policy that assumes classroom use would be aimed at the wrong door.
 
 ## Common Misconceptions
 

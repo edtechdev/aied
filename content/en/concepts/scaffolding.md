@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: Scaffolding
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-30T07:23:40-05:00"
+updated: "2026-12-04T08:03:03-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -116,6 +116,8 @@ A [[longitudinal-research|longitudinal]] randomized trial (preprint) assigned st
 The most portable scaffold is also the easiest to over-apply: [[worked-examples|worked examples]] carry the structure a novice cannot yet build, and add only material to process once the learner can build it.
 
 Staged GenAI scaffolding in a clinical domain currently has a design-and-perception result, not an effect. A four-stage regional anatomy framework ran GenAI support from pre-class preparation through donor dissection, surgeon-led case analysis, and simulation, specifying an oversight arrangement at each stage for 124 students, and reported unit means between 70.37% and 75.37% with perceptions from 3.43 to 3.99 on a five-point scale ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). There was no comparison group and no pre-course baseline, and the authors say so: the study documents the design and how students read it, while the cognitive-load explanation for it stays their interpretation.
+
+**Delivery order is a design variable, not a detail.** Two orchestrated AI systems delivered identical conceptual, procedural, strategic and metacognitive scaffolds to 192 students; the only difference was whether metacognition came first or last, and only the metacognitive-first arm produced gains over a generic agent ([[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek et al., 2027]]). Scaffold intensity was held constant, so the effect belongs to sequence: a learner who plans an approach before receiving content treats that content differently from one who receives it and reflects afterward. Sequencing belongs in the same design vocabulary as fading and contingency.
 
 ## Common Misconceptions
 
