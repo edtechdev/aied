@@ -1,7 +1,7 @@
 ---
 title: "How Can AI Support Disabled and Neurodivergent Learners in My Course?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
 type: faq
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-06"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-04"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Primary classrooms now have their own scoping review. [[gibson-neuro-inclusive-e
 Universal design removes the need for a student to identify themselves as needing special provision. Accommodation requires exactly that, and the stigma is part of the cost. So when a barrier turns out to be shared, the design change is the better buy: it reaches the students who never disclose.
 
 The segmentation result is the clearest case. A video cut into single-instruction chunks with fixed pauses improved all learners in the study, not only those with ADHD, and brought the ADHD participants' errors and hesitations to parity. That is the universal-design outcome, achieved with an edit rather than a product.
+
+The same split runs through generative AI use, and it can surface inside one tool. In [[le-cunff-neurodivergent-students-genai-higher-ed-2027|a 2027 think-aloud study of 24 students]], neurodivergent participants described using Copilot to conserve energy on readings — accommodation wearing the costume of a study habit — and described losing their place across conversation threads as the interface charging them for the platform's architecture, which is a design fault rather than a deficit. Which side a use falls on is a decision about the product, not a fact about the student.
 
 The honest limit: that is 17 learners with ADHD and 10 without, in one study, and nothing in this literature tells you how far to generalize from one classroom result, or when a student's need is distinct enough to require an individual arrangement. That judgment stays with you and the accessibility office.
 

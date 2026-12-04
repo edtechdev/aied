@@ -1,7 +1,7 @@
 ---
 title: Executive Function
 created: "2026-11-12T18:35:44-05:00"
-updated: "2026-12-04T12:18:03-05:00"
+updated: "2026-12-04T18:30:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -14,7 +14,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [metacognition, cognitive-offloading, self-regulated-learning, cognitive-psychology, developmental-psychology, special-education, neurodiversity, scaffolding, assistive-technology, conversational-ai, generative-ai, teacher-role, higher-ed, k-12, longitudinal-research]
-connected_articles: [genai-reliance-executive-functioning-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sidorkin-extended-executive-cognition-2025, wilder-adhd-ai-interview-eye-tracking-2025, ayasrah-executive-function-learning-difficulties-scale-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, sharma-chatgpt-dependency-executive-dysfunction-stress-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, papasideri-cognitive-offloading-genai-narrative-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026]
+connected_articles: [genai-reliance-executive-functioning-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sidorkin-extended-executive-cognition-2025, wilder-adhd-ai-interview-eye-tracking-2025, ayasrah-executive-function-learning-difficulties-scale-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, sharma-chatgpt-dependency-executive-dysfunction-stress-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, papasideri-cognitive-offloading-genai-narrative-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, le-cunff-neurodivergent-students-genai-higher-ed-2027]
 connected_notebooks:
   - title: "Executive function"
     url: https://notebooklm.link.google/Q0iPRc8FGXFu
@@ -80,6 +80,8 @@ Children and adults given an identical ChatGPT task differed in how their contro
 [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep, Ghosh and Natoli's]] review of 28 studies on AI for college students with ADHD treats the technology as a support gap rather than a diagnostic one. The tools range from explainable classifiers to adaptive planners and conversational agents. The review reports promise and a boundary: a pupillometric model reached AUROC 0.856, while an SVM classifier reached 66.1 to 68.8 percent accuracy, below what clinical use would require.
 
 Their ethical discussion generalizes beyond ADHD. Accommodation, privacy, consent and over-reliance belong to the same question. A tool that compensates well can remove the practice that would have built the capacity, and the learner least able to judge that trade-off is often the one who needs the compensation most. That is an argument for pairing support with periodic unaided work, not for withholding support.
+
+The accommodation frame rarely reaches the interface, though the interface sets the demand. Neurodivergent students summarizing in Copilot described long sessions as "a scrolling nightmare" and lost track of what each conversation thread held, friction they named as a design failure that penalized them rather than as a personal deficit ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett and Compton (2027)]]). Keeping one's place across threads is working-memory work, and an interface that leaves it to the learner charges them for the platform's architecture.
 
 ## Where the construct is heading
 
