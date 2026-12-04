@@ -313,7 +313,25 @@ def get_narrative(txt):
 def is_in_link(nar, pos):
     # True if position pos is inside an existing [[...]] link
     before = nar[:pos]
-    return before.rfind('[[') > before.rfind(']]')
+    if before.rfind('[[') > before.rfind(']]'):
+        return True
+    # Markdown link destinations: [text](url). Inserting inside the URL corrupts
+    # the href (2026-12-04: "…/owston-ai-tutor-pro-[[pedagogy]]-privacy-trust-2026/"
+    # shipped on a resource page). A link target ends at the first ")" after "](".
+    open_paren = before.rfind('](')
+    if open_paren != -1 and before.rfind(')', open_paren) == -1:
+        return True
+    # Inline code spans: a concept word inside backticks is a literal, not prose.
+    line_start = before.rfind('\n') + 1
+    if before[line_start:].count('`') % 2 == 1:
+        return True
+    # Bare URLs and domain tokens.
+    start = before.rfind(' ', 0, pos) + 1
+    end = nar.find(' ', pos)
+    token = nar[start:end if end != -1 else len(nar)]
+    if '://' in token or token.startswith('www.'):
+        return True
+    return False
 
 ALIASES = EMBEDDED_ALIASES  # replaced at run time by the registry, see load_registry_aliases()
 
@@ -371,6 +389,23 @@ ALLOW_PAIRS = {
 }
 
 REJECT_PAIRS = {
+    # --- 2026-12-04, resources inline-link pass: auto-applied links hand-reverted ---
+    ('gamified', 'game-based-learning'),                    # gamification is not game-based learning
+    ('google analytics', 'learning-analytics'),             # a product name in a privacy note
+    ('readability', 'reading-education'),                   # a text-difficulty metric, not reading pedagogy
+    ('learning design alliance', 'learning-design'),        # an organisation name in a GitHub URL credit
+    ('teaching of psychology', 'psychology-education'),     # Society for the Teaching of Psychology, a division name
+    ('psychology apprenticeship', 'sociocultural-learning'),# a course title
+    ('mental health professionals', 'well-being'),          # practitioners, not the well-being construct
+    ('prerequisite relations', 'recommender-systems-and-learning-paths'),  # knowledge-graph structure, not recommendations
+    ('video generation', 'video-education'),                # a modality list, not video in teaching
+    ('ai education labs', 'ai-education'),                  # a company name
+    ('teacher hive', 'teacher-role'),                       # a product name
+    # --- 2026-12-04, recent-articles pass: hand-reverted (one entry per revert) ---
+    ('conceptual visualization', 'visualization'),           # mental imagery in a cognitive task
+    ('information seeking', 'information-and-media-literacy'),# a research site's purpose, not the literacy construct
+    ('explanation quality', 'explainable-ai'),               # the quality of an instructor's explanation
+    ('philosophical nicety', 'philosophy-of-ai-in-education'),# an idiom, not the field
     # --- 2026-11-15, weekly journal scan: auto-applied links hand-reverted (one entry per revert) ---
     ('procedural fairness', 'legal-issues-and-risks'),  # governance fairness students perceive, not legal risk
     ('responsible AI use', 'ai-literacy'),             # sits beside an explicit [[ethics]] link; the literacy page is not the referent
@@ -833,7 +868,7 @@ def main():
     pages = []
     if args and args[0] == '--all':
         base = content_base(wiki)
-        for d in ['articles', 'concepts', 'faqs']:
+        for d in ['articles', 'concepts', 'faqs', 'resources']:
             dd = os.path.join(base, d)
             if not os.path.isdir(dd):
                 continue
@@ -843,7 +878,7 @@ def main():
     else:
         for s in args:
             base = content_base(wiki)
-            for d in ['articles', 'concepts', 'faqs']:
+            for d in ['articles', 'concepts', 'faqs', 'resources']:
                 if os.path.exists(os.path.join(base, d, f'{s}.md')):
                     pages.append((s, d))
                     break
