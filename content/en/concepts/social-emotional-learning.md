@@ -1,7 +1,7 @@
 ---
 title: Social-Emotional Learning
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -63,7 +63,7 @@ Emotional regulation is a key SEL competency with direct learning consequences, 
 ### Shame, guilt, and emotional responses to AI use
 Emotions regulate *how* students make AI use visible. [[shame-guilt-ai-regulation-computing-education|"Stuck in a Spiral"]] (19 computing students) found that shame and guilt act as social regulators of AI use, driving hiding behaviors and selective disclosure and creating cycles of reduced agency. [[ai-anxiety-strategic-regulation-writing-2026|AI anxiety]] can be transformed into strategic regulation of AI as a learning resource. These connect SEL's social awareness and self-management to [[academic-integrity|academic integrity]] and responsible AI use.
 
-### Trust and belonging
+### Trust and [[belonging|belonging]]
 SEL supports relational learning and social cohesion. [[finkelstein-principled-ai-education-2025|Principled AI education]] and [[ai-chatbot-collective-efficacy-collaborative-learning|AI chatbots for collaborative learning]] connect to **belonging** and collective efficacy — the shared belief in a team's ability to accomplish tasks. The Brookings premortem emphasizes that overreliance on AI threatens social-emotional well-being, teacher-peer relationships, and student [[privacy|privacy]]/safety — dimensions of belonging and connectedness. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Teacher-student trust]] is central to whether AI is perceived as supportive.
 
 There is a sharper edge to belonging here: empathy sought from AI can be penalized. [[shastry-gray-empathy-offloading-2026|Shastry and Gray (2026)]] had participants read about a distressed student who went to a [[conversational-ai|chatbot]], a friend, a therapist, or no one. In the chatbot condition participants privately reported the least willingness to offload, then used the most indifference words about that student and rated them as stranger and more desperate. Peer judgment of the AI-seeking route compounds the hiding documented above, which is why disclosure norms belong in SEL design rather than in integrity policy alone.

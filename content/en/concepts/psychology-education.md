@@ -1,7 +1,7 @@
 ---
 title: Psychology Education
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-12-04T09:55:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -38,7 +38,7 @@ Separating the two is the whole of the discipline's AI problem. What is known ab
 
 ## Why psychology dominates the literature
 
-Three conditions explain the volume. Psychology departments run participant pools, so recruiting a few hundred undergraduates to complete a survey costs almost nothing. The scholarship of teaching and learning is well established in the discipline, which gives instructors a route to publish course-level work that medicine and law mainly route through accreditation. And the constructs the field studies — motivation, self-efficacy, feedback, [[critical-thinking|critical thinking]] — are the same constructs the AI literature wants to measure, which makes psychology the natural place to develop and validate instruments.
+Three conditions explain the volume. Psychology departments run participant pools, so recruiting a few hundred [[undergraduate-education|undergraduates]] to complete a survey costs almost nothing. The scholarship of teaching and learning is well established in the discipline, which gives instructors a route to publish course-level work that medicine and law mainly route through accreditation. And the constructs the field studies — motivation, self-efficacy, feedback, [[critical-thinking|critical thinking]] — are the same constructs the AI literature wants to measure, which makes psychology the natural place to develop and validate instruments.
 
 The result is a literature where the discipline is the setting rather than the subject. A survey of 991 undergraduates at five universities, 300 of them psychology majors, tells you how students in general use AI; it does not tell you whether a psychology degree should require a statistics course in which the tool is banned. Both questions are worth asking, and the second one is what the distinction is for.
 

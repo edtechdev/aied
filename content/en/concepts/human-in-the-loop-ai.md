@@ -1,7 +1,7 @@
 ---
 title: Human-in-the-Loop
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-02T10:05:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
@@ -84,7 +84,7 @@ Human-in-the-loop design has become central to the [[agentic-ai|agentic AI]] and
 - **Reframed as a supportive analytic partner.** [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone et al. (2026)]] reframe human-in-the-loop AI from an approval gate into a supportive analytic partner whose misclassifications and boundary cases become inputs to human meaning negotiation, not defects to filter. In their sentence-level coding of 18,883 labeled samples, the model detected construct presence at 81.94% overall accuracy but never judged quality or relevance, so disputed cases were routed back into human codebook refinement.
 - **Learner agency.** Keeping a human in the loop preserves [[agency|agency]] and supports [[self-regulated-learning|self-regulated learning]], countering the [[cognitive-offloading|over-reliance]] that fully autonomous assistance can induce.
 
-- **Students put the human at the high-stakes end themselves.** Among 93 undergraduates, 81.7% preferred human scoring for a final paper worth 40% of the grade, 75 of 93 wanted AI to assist rather than replace graders, and 69 wanted AI scoring always human-reviewed ([[when-students-prefer-ai-scoring-feedback-2026|Yildirim-Erbasli et al. (2026)]]).
+- **Students put the human at the high-stakes end themselves.** Among 93 [[undergraduate-education|undergraduates]], 81.7% preferred human scoring for a final paper worth 40% of the grade, 75 of 93 wanted AI to assist rather than replace graders, and 69 wanted AI scoring always human-reviewed ([[when-students-prefer-ai-scoring-feedback-2026|Yildirim-Erbasli et al. (2026)]]).
 - **Trust and calibration.** Transparent human oversight supports [[trust-calibration|trust calibration]] — learners and instructors know a qualified human stands behind the system.
 - **Criteria visible before review raise agreement.** [[calibrating-trustworthiness-llm-education-2026|Coscia et al. (2026)]] found that surfacing trustworthiness metrics to reviewers as they compared LLM responses lifted inter-rater agreement from Krippendorff's alpha 0.3987 to 0.4931, while adding further measures added cognitive overhead without return.
 - **Bounded agency as an architecture, not a disclaimer.** [[ilieva-agentic-genai-higher-education-2026|Ilieva et al.'s (2026)]] AGAI-HE framework for [[agentic-ai|agentic]] learning support builds supervision into the model itself, as a third layer alongside the pedagogical-workflow and agentic-support layers: it defines acceptable AI use, pedagogical boundaries, [[privacy|privacy]] rules, [[ai-use-disclosure|disclosure requirements]], source verification, instructor checkpoints, [[academic-integrity|integrity]] mechanisms, and final human accountability, and requires every agentic function to trace to a learning requirement, assessment purpose, or governance control. It is a concrete instantiation of the principle that HITL is a system-design property rather than a policy statement — and the authors' 130-student perception study is a reminder that adding agentic orchestration under that oversight did not, by itself, register as better learning support than a chatbot.

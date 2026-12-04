@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Yip, Ji, Pretorius and Won (2027) asked 18 pre-service teachers at an Australian university to write a lesson plan, have [[generative-ai|generative AI]] produce one for the same class, and then explain what they kept, changed, or rejected. Three interaction patterns emerged from the interviews: [[teacher-role|teacher]]-centered traditionalists, selective collaborators, and emerging strategists, and the differences followed prior experience and beliefs about a teacher's responsibility more than fluency with prompts. The guided sequence made evaluative work visible without moving participants toward a shared view of the tool's place in planning. The paper's distinguishing claim is that professional judgment, including the judgment to decline the tool, is what decides whether AI output enters a lesson at all.
+> **Synthesis:** Yip, Ji, Pretorius and Won (2027) asked 18 pre-service teachers at an Australian [[higher-ed|university]] to write a lesson plan, have [[generative-ai|generative AI]] produce one for the same class, and then explain what they kept, changed, or rejected. Three interaction patterns emerged from the interviews: [[teacher-role|teacher]]-centered traditionalists, selective collaborators, and emerging strategists, and the differences followed prior experience and beliefs about a teacher's responsibility more than fluency with prompts. The guided sequence made evaluative work visible without moving participants toward a shared view of the tool's place in planning. The paper's distinguishing claim is that professional judgment, including the judgment to decline the tool, is what decides whether AI output enters a lesson at all.
 
 ## Key Findings
 

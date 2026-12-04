@@ -1,7 +1,7 @@
 ---
 title: Design-Based Research
 created: "2026-08-24T02:30:00-04:00"
-updated: "2026-11-23T11:40:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -35,7 +35,7 @@ DBR is not a single design but an iterative loop, typically comprising:
 4. **Refinement** — analyzing data, revising the design, and iterating (often over multiple cycles).
 5. **Theory and artifact output** — producing both a usable intervention and generalizable design principles or a validated model.
 
-The canonical AIEd example is the [[ai-assisted-collaborative-learning-model-dbr|AI-Assisted Collaborative Learning (AACL) Model study]], which ran a four-phase DBR cycle — needs analysis, model design, an eight-week classroom implementation with Indonesian undergraduates, and model refinement — iterating on a four-stage learning cycle (problem identification → AI-assisted [[collaborative-learning|collaborative]] inquiry → collaborative [[problem-solving|problem-solving]] → reflection and presentation).
+The canonical AIEd example is the [[ai-assisted-collaborative-learning-model-dbr|AI-Assisted Collaborative Learning (AACL) Model study]], which ran a four-phase DBR cycle — needs analysis, model design, an eight-week classroom implementation with Indonesian [[undergraduate-education|undergraduates]], and model refinement — iterating on a four-stage learning cycle (problem identification → AI-assisted [[collaborative-learning|collaborative]] inquiry → collaborative [[problem-solving|problem-solving]] → reflection and presentation).
 
 ## How DBR appears in the research
 

@@ -1,7 +1,7 @@
 ---
 title: Virtual and Remote Labs
 created: "2026-12-01T17:45:00-05:00"
-updated: "2026-12-02T11:35:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 pedagogy: [experiential-learning, active-learning]
 technology: [simulation, virtual-and-augmented-reality, llm]
@@ -55,7 +55,7 @@ Where a study does compare modalities directly, the result is worth stating prec
 
 The comparison that most often decides adoption is not virtual against physical but AI against no AI. Adding a conversational agent to a virtual laboratory raised achievement and intrinsic motivation over the same laboratory without it ([[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li and Ahmad, 2026]]); a knowledge graph, a graph-grounded retrieval assistant, adaptive routing between practice tiers and virtual simulation, together, produced better theory and laboratory-operation scores than an unchanged virology module ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]). Building the simulation itself is now cheap: an LLM can generate an interactive physics simulation for a specific teaching need in the time a bespoke applet used to take ([[benzion-ai-physics-simulations-virtual-lab|Ben-Zion et al., 2025]]).
 
-One result inverts the enthusiasm. Tested as a **virtual teaching assistant** in an undergraduate biology laboratory, ChatGPT was judged less accurate and less pedagogically effective than human graduate teaching assistants on student-generated questions about an enzyme-activity exercise ([[chatgpt-virtual-lab-teaching-assistant-biology-2026|Doğru and Faulconer, 2026]]). A tutor beside the bench is not automatically an improvement on a person beside the bench.
+One result inverts the enthusiasm. Tested as a **virtual teaching assistant** in an [[undergraduate-education|undergraduate]] biology laboratory, ChatGPT was judged less accurate and less pedagogically effective than human graduate teaching assistants on student-generated questions about an enzyme-activity exercise ([[chatgpt-virtual-lab-teaching-assistant-biology-2026|Doğru and Faulconer, 2026]]). A tutor beside the bench is not automatically an improvement on a person beside the bench.
 
 What is missing is a body of evidence on **transfer**. Almost nothing measures whether skill acquired on a remote rig or a simulated one survives contact with the physical apparatus later, which is a question for [[transfer-of-learning|transfer of learning]] and for [[assessment-validity|assessment validity]] rather than for platform comparison.
 

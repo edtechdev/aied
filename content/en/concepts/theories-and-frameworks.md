@@ -1,7 +1,7 @@
 ---
 title: Theories and Frameworks
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-11-28T16:25:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -61,7 +61,7 @@ These explain mechanisms: they name the parts that do the work and predict what 
 - **[[tpack|TPACK]]** — the teacher knowledge that blends technology, pedagogy, and content; the default framework for teacher-facing AI studies.
 - **[[bloom-taxonomy|Bloom's Taxonomy]]** — the shared vocabulary for the cognitive demand of tasks, used both to code items and to sequence them; in AI in education it has become as much a measurement problem as a design one.
 - **[[technology-acceptance-model|Adoption models]]** — intention as a function of perceived usefulness and ease of use. Used widely enough that the field's reliance on intention rather than behavior is a standing critique. [[theory-of-planned-behavior|The theory of planned behavior]] is the other half of that family: it keeps the social expectation that adoption models drop, and it explains intention–behavior gaps that perceived usefulness alone cannot.
-- **Expectation-confirmation model (ECM)** — satisfaction as the confirmation of prior expectations, with continuance rather than initial adoption as the outcome. In a one-semester sociology methods pilot with 24 undergraduates, 87% rated Copilot good or excellent and 91% would recommend it, but only 57% intended to keep using it ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). The gap is the model's point: a satisfied user can still decline to return, so satisfaction and continuance need separate measures.
+- **Expectation-confirmation model (ECM)** — satisfaction as the confirmation of prior expectations, with continuance rather than initial adoption as the outcome. In a one-semester sociology methods pilot with 24 [[undergraduate-education|undergraduates]], 87% rated Copilot good or excellent and 91% would recommend it, but only 57% intended to keep using it ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). The gap is the model's point: a satisfied user can still decline to return, so satisfaction and continuance need separate measures.
 - **[[icap-framework|ICAP]]** — ranks engagement as passive, active, constructive, interactive; useful for asking what mode an [[student-ai-interaction|AI interaction]] actually affords.
 - **[[samr-model|SAMR]]** — substitution through redefinition. Popular as a maturity story, weak as a measurement instrument.
 - **[[universal-design-for-learning|Universal design for learning]]**, **[[inclusive-learning|inclusive learning]]**, and **[[accessibility|accessibility]]** — design frames for who gets served, and the ones most often invoked in disability and [[equity-in-ai-education|equity]] work.

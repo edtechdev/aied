@@ -1,7 +1,7 @@
 ---
 title: Reducing AI Misuse
 created: "2026-08-12T19:13:02-04:00"
-updated: "2026-11-20T07:49:27-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 connected_podcasts: [design-dont-detect]
 connected_videos: [ai-misuse-to-collaboration]
@@ -31,7 +31,7 @@ connected_articles: [ivory-psychology-assessment-integrity-2026, tuo-armada-mult
 
 The concept rests on the evidence that AI misuse actively harms durable learning — the performance–learning gap documented in [[ai-misuse-learning-harm|AI misuse]] — even while inflating immediate performance. Interventions therefore target the mechanisms of that harm: answer-copying, [[cognitive-offloading|cognitive offloading]], motivation erosion, and learning displacement. They are not mutually exclusive; a robust approach combines a structural floor with educative capacity-building.
 
-The mechanism by which misuse forms now has a measured chain behind it. [[guo-overreliance-genai-feedback-2026|Guo and Dong (2026)]] surveyed 600 undergraduates and found perceived cognitive load predicting cognitive offloading at β = 0.844 in the low-monitoring group and β = 0.840 in the high one. Offloading then predicted overreliance on AI feedback at β = 0.396 and β = 0.506 respectively, with indirect effects of 0.335 [0.069, 0.611] and 0.426 [0.149, 0.648]. Load also predicted overreliance directly (β = 0.560 and 0.419), so offloading is a partial mediator, and the antecedent a structural lever can attack is the load itself.
+The mechanism by which misuse forms now has a measured chain behind it. [[guo-overreliance-genai-feedback-2026|Guo and Dong (2026)]] surveyed 600 [[undergraduate-education|undergraduates]] and found perceived cognitive load predicting cognitive offloading at β = 0.844 in the low-monitoring group and β = 0.840 in the high one. Offloading then predicted overreliance on AI feedback at β = 0.396 and β = 0.506 respectively, with indirect effects of 0.335 [0.069, 0.611] and 0.426 [0.149, 0.648]. Load also predicted overreliance directly (β = 0.560 and 0.419), so offloading is a partial mediator, and the antecedent a structural lever can attack is the load itself.
 
 ## Why structural levers matter most
 

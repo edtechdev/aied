@@ -1,7 +1,7 @@
 ---
 title: "Statistics and Data Science Education"
 created: "2026-10-25T11:40:00-04:00"
-updated: "2026-12-03T05:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -59,7 +59,7 @@ A second strand asks what happens to the data itself. Synthetic data generation 
 
 ## Scaffolding the tools of the discipline
 
-The clearest positive results concern tools built for a specific course and a specific language. A purpose-built [[intelligent-tutoring|AI tutor]] wrapped around a hosted API, system-prompted to guide rather than answer, was deployed in a semester-long R programming course for psychology undergraduates ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% to 84% of students used it in exam-relevant weeks. They [[self-report-measures|self-reported]] spending 53% of their study-tool time with it against 8% for unvetted [[generative-ai|generative AI]] tools, use fell to 50% to 58% once weekly content stopped counting for the exam, and rebounded to 64% in the week before the [[oral-assessment|oral examination]]. Adoption tracking the assessment calendar that closely is a reminder that tool uptake is a study-behavior phenomenon, not only a quality signal.
+The clearest positive results concern tools built for a specific course and a specific language. A purpose-built [[intelligent-tutoring|AI tutor]] wrapped around a hosted API, system-prompted to guide rather than answer, was deployed in a semester-long R programming course for psychology [[undergraduate-education|undergraduates]] ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% to 84% of students used it in exam-relevant weeks. They [[self-report-measures|self-reported]] spending 53% of their study-tool time with it against 8% for unvetted [[generative-ai|generative AI]] tools, use fell to 50% to 58% once weekly content stopped counting for the exam, and rebounded to 64% in the week before the [[oral-assessment|oral examination]]. Adoption tracking the assessment calendar that closely is a reminder that tool uptake is a study-behavior phenomenon, not only a quality signal.
 
 Scaffolding quality matters independently of access. An experimental comparison of guided against unrestricted [[llm|LLM]] access found that explicit training in reasoning-focused scaffolding — stepwise hints, verification — produced better independent performance and better [[self-assessment|self-assessment]] calibration than uncritical reliance, which locates the educational work in the structured interaction rather than in the model. The accessibility strand makes a similar move for the artifact: a roughly 1,500-line JavaScript pipeline derives tactile design parameters from plate dimensions, offers five modular chart builders, and produces print-ready STL in under 250 milliseconds with single-pass [[assistive-technology|Braille]] and English labeling. Optionally it uses a [[multimodal|multimodal]] model to extract chart specifications from an uploaded image, with mandatory [[teacher-role|teacher]] review before printing. Generation is paired with a human check in both designs.
 

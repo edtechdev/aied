@@ -1,7 +1,7 @@
 ---
 title: Longitudinal Research
 created: "2026-11-12T14:28:00-05:00"
-updated: "2026-11-30T07:47:13-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -42,7 +42,7 @@ The stronger studies establish less than their labels suggest, and the design fa
 
 ## Within-person change versus between-person difference
 
-The distinction that does the most work is between a stable trait and an occasion-specific state. Xu (2026) measured [[feedback-literacy|AI feedback literacy]] and [[student-engagement|agentic engagement]] in 480 Chinese undergraduates three times at six-week intervals, and used a random-intercept cross-lagged panel model to separate the two levels. The stable trait correlation was r = 0.315 (p < 0.001); the within-person cross-lagged paths told a different story about which construct moved first. Without that separation, a cross-sectional correlation between the two would have been reported as evidence of a relationship, and it would have been ambiguous: people who are generally more feedback-literate may also be generally more engaged, without either changing the other.
+The distinction that does the most work is between a stable trait and an occasion-specific state. Xu (2026) measured [[feedback-literacy|AI feedback literacy]] and [[student-engagement|agentic engagement]] in 480 Chinese [[undergraduate-education|undergraduates]] three times at six-week intervals, and used a random-intercept cross-lagged panel model to separate the two levels. The stable trait correlation was r = 0.315 (p < 0.001); the within-person cross-lagged paths told a different story about which construct moved first. Without that separation, a cross-sectional correlation between the two would have been reported as evidence of a relationship, and it would have been ambiguous: people who are generally more feedback-literate may also be generally more engaged, without either changing the other.
 
 This is the design's core contribution. Most questions in this literature (does AI feedback build engagement, does reliance erode self-regulation, does use predict well-being) are questions about change, and a single measurement cannot answer a question about change no matter how large the sample.
 

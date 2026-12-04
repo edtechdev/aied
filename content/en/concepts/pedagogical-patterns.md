@@ -1,7 +1,7 @@
 ---
 title: Pedagogical Patterns
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -73,7 +73,7 @@ The one field study that tests the full sequence with a steered tutor used 17 hi
 
 A pre-post study of 13 students in an online database course rose from 4.25 to 6.83 out of 7 (t(12) ≈ 5.10, p < .001, d = 1.49) using weekly critique-and-refinement cycles built on deliberate AI failure cases, but with no control group the gain cannot be separated from the [[curriculum-design|curriculum]] or instructor ([[pedagogy-ai-mistakes|Hosseini, 2026]]). A [[meta-analysis-systematic-review|systematic review]] of 72 computing-education studies reports that error analysis is a *distinct competence*: students performed significantly worse at correcting LLM-generated code than at traditional programming exam tasks ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., 2026]]). No study reports a controlled test of erroneous-example instruction as such.
 
-### Worked examples with self-explanation
+### [[worked-examples|Worked examples]] with self-explanation
 
 **Evidence: mixed — the two halves diverge.** A worked example is presented with missing justifications to complete, or with errors to find; the student completes or repairs it, explains their reasoning, and then attempts the next problem.
 
@@ -165,7 +165,7 @@ A preregistered experiment with 375 adults found personalized misconception AI d
 
 ## Contexts and disciplines
 
-The pattern determines what the context requires, and several patterns were tested in only one setting. Pooled estimates make that dependence [[quantitative-research|quantitative]]. Across 35 experimental and quasi-experimental studies and 175 effect sizes, generative AI's pooled effect on undergraduate [[learning-gains|academic performance]] was g = 0.46, and the teaching model moderated it (Q = 14.63, p = 0.001). Flipped classrooms reached g = 1.96 from 7 effect sizes, traditional classrooms g = 0.46, and [[self-directed-learning|self-directed learning]] g = 0.26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). Intervention duration moderated it too, with the academic-performance effect falling from g = 5.07 at 0 to 4 weeks to g = 0.01 beyond 12 weeks. The authors treat the very large short-duration estimates as descriptive rather than generalizable, so an effect size for "AI in teaching" is a claim about a design, and the patterns here are those designs.
+The pattern determines what the context requires, and several patterns were tested in only one setting. Pooled estimates make that dependence [[quantitative-research|quantitative]]. Across 35 experimental and quasi-experimental studies and 175 effect sizes, generative AI's pooled effect on [[undergraduate-education|undergraduate]] [[learning-gains|academic performance]] was g = 0.46, and the teaching model moderated it (Q = 14.63, p = 0.001). Flipped classrooms reached g = 1.96 from 7 effect sizes, traditional classrooms g = 0.46, and [[self-directed-learning|self-directed learning]] g = 0.26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). Intervention duration moderated it too, with the academic-performance effect falling from g = 5.07 at 0 to 4 weeks to g = 0.01 beyond 12 weeks. The authors treat the very large short-duration estimates as descriptive rather than generalizable, so an effect size for "AI in teaching" is a claim about a design, and the patterns here are those designs.
 
 - **Online and asynchronous.** Retrieval and spacing, the Socratic variants, worked examples with self-explanation, prompt-scaffolded use, asynchronous [[oral-assessment|oral assessment]], and the learning-by-teaching deployments. Asynchronous settings make the *sequencing* load-bearing, because the system cannot see whether the student attempted first.
 - **Face-to-face and blended.** [[productive-failure|Productive failure]], error analysis, the flipped variants, oral code review, scripted collaboration, and the conceptual-change studies. Class time is often reallocated rather than replaced — in the oral-review pattern, lectures moved to video so class time could hold the interviews.

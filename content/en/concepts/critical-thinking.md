@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: Critical Thinking
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-02T18:55:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -35,7 +35,7 @@ Structured dialogue control, not a better prompt, is what separates a fallacy tu
 
 Critical thinking is studied through [[design-based-research|design-based]] and empirical lenses. [[ai-agents-constructive-conflict-design-education-2026|Adversarial AI agents]] enact constructive conflict to prompt reconsideration in novice designers — a Socratic variant that forces critical re-evaluation. [[genai-can-harm-teaching-rct-2026|RCT research on GenAI in teaching]] raises the question of whether AI tools that optimize for surface-level outcomes may inadvertently suppress the critical thinking that leads to deeper learning. Measured evidence sharpens the point: whether critical thinking moves depends on how AI-mediated feedback and tasks are designed, and on learners' [[metacognition|metacognitive]] regulation, not on access to a model.
 
-Disposition also runs upstream of AI use, not only downstream of it. In a survey of 333 design undergraduates, self-reported critical thinking — planning for complex problems, eagerness for challenging concepts — predicted [[self-regulated-learning|self-regulated learning]] with AI at beta = .324, the largest coefficient in the model, and only .131 of that total ran through students' perceptions of the tool. Students who describe themselves as critical thinkers therefore regulated AI-supported study without holding any particular view of AI, the reverse of the direction most of this literature tests, where AI use is asked what it did to their thinking ([[xia-autonomy-critical-thinking-srl-ai-2026|Xia et al., 2026]]).
+Disposition also runs upstream of AI use, not only downstream of it. In a survey of 333 design [[undergraduate-education|undergraduates]], self-reported critical thinking — planning for complex problems, eagerness for challenging concepts — predicted [[self-regulated-learning|self-regulated learning]] with AI at beta = .324, the largest coefficient in the model, and only .131 of that total ran through students' perceptions of the tool. Students who describe themselves as critical thinkers therefore regulated AI-supported study without holding any particular view of AI, the reverse of the direction most of this literature tests, where AI use is asked what it did to their thinking ([[xia-autonomy-critical-thinking-srl-ai-2026|Xia et al., 2026]]).
 
 GenAI use's link to self-reported critical thinking ran almost entirely through GenAI [[feedback-literacy|feedback literacy]]: in 421 Chinese undergraduates, feedback literacy mediated 71.98% of the total association (β=0.185), and the residual direct path was positive only for less reflective students (β=0.177) and non-significant for more reflective ones ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 

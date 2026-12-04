@@ -1,7 +1,7 @@
 ---
 title: Social Norms of AI Use
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-11-30T08:22:50-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
@@ -63,7 +63,7 @@ The instructor side of the same emotion is measurable. [[vassallo-ai-guilt-compl
 
 A norm that makes people who have not acted feel guilty is doing its work through anticipation. That is a real regulatory mechanism, and it is invisible to any policy audit that looks only at what faculty and students do.
 
-A survey of 409 undergraduates puts the same mechanism into a regression: perceived peer disclosure and comfort with instructors were the strongest predictors of a student's own disclosure, ahead of moral disengagement ([[qu-wang-disclose-or-not-genai-2026|Qu and Wang (2026)]]). What a student treats as the norm is what they believe their peers do, which is the impression the perception study above shows to be systematically coarse. Disclosure, on this evidence, is a response to a believed norm rather than to a written rule or to a personal ethical standard.
+A survey of 409 [[undergraduate-education|undergraduates]] puts the same mechanism into a regression: perceived peer disclosure and comfort with instructors were the strongest predictors of a student's own disclosure, ahead of moral disengagement ([[qu-wang-disclose-or-not-genai-2026|Qu and Wang (2026)]]). What a student treats as the norm is what they believe their peers do, which is the impression the perception study above shows to be systematically coarse. Disclosure, on this evidence, is a response to a believed norm rather than to a written rule or to a personal ethical standard.
 
 ## The local rulebook: disciplines and classrooms
 

@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Rakhmetov and colleagues followed 113 future computer science teachers through a compulsory 16-week programming course at one Kazakh university that taught prompt construction and required students to disclose how they used ChatGPT. Students endorsed the principles: they agreed that a well-specified prompt improves code, that outputs must be checked, and that substantial AI help should be declared. Their paperwork told a thinner story. Of 1,034 [[ai-use-disclosure|AI-use disclosures]], 55.3% merely named the tool, and only 88 explained how a response was tested and reworked. Scores stayed high across practical assignments, unaided control tasks and group projects, so the cohort's pattern is a gap between espoused verification and documented verification rather than a performance collapse.
+> **Synthesis:** Rakhmetov and colleagues followed 113 future [[cs-education|computer science]] teachers through a compulsory 16-week programming course at one Kazakh [[higher-ed|university]] that taught prompt construction and required students to disclose how they used [[generative-ai|ChatGPT]]. Students endorsed the principles: they agreed that a well-specified prompt improves code, that outputs must be checked, and that substantial AI help should be declared. Their paperwork told a thinner story. Of 1,034 [[ai-use-disclosure|AI-use disclosures]], 55.3% merely named the tool, and only 88 explained how a response was tested and reworked. Scores stayed high across practical assignments, unaided control tasks and group projects, so the cohort's pattern is a gap between espoused verification and documented verification rather than a performance collapse.
 
 ## Key Findings
 

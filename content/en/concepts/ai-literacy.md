@@ -1,7 +1,7 @@
 ---
 title: AI Literacy
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-03T09:17:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -73,7 +73,7 @@ A complementary axis orders demand by the system's autonomy rather than by stude
 
 AI literacy [[research-methods-aied|research]] spans four interconnected dimensions:
 
-Frameworks increasingly trace how these dimensions are enacted in practice: [[dai-chan-responsible-genai-research-ai-literacy-2026|Dai & Chan (2026)]] show how [[graduate-education|postgraduate]] researchers enact all four dimensions when using [[generative-ai|generative AI]] across the research workflow and scaffold research-specific responsible-use guidelines from them, while [[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan & Orhan Karsak (2026)]] use Word-Association mapping to show that Turkish undergraduates' AI cognition is instrumentally "black-box" dominated, with ethical-governance concepts structurally isolated (τ=−0.819) — evidence that credential design must deliberately bridge experiential tool use and ethical frameworks.
+Frameworks increasingly trace how these dimensions are enacted in practice: [[dai-chan-responsible-genai-research-ai-literacy-2026|Dai & Chan (2026)]] show how [[graduate-education|postgraduate]] researchers enact all four dimensions when using [[generative-ai|generative AI]] across the research workflow and scaffold research-specific responsible-use guidelines from them, while [[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan & Orhan Karsak (2026)]] use Word-Association mapping to show that Turkish [[undergraduate-education|undergraduates]]' AI cognition is instrumentally "black-box" dominated, with ethical-governance concepts structurally isolated (τ=−0.819) — evidence that credential design must deliberately bridge experiential tool use and ethical frameworks.
 
 **Experts converge on the competencies and not on where they sit.** Eleven experts rated a nine-competency, three-domain framework's content favorably yet disagreed on competency placement (M = 3.73, SD = 1.19, IQR = 1.50) while endorsing non-exclusive domain relations (M = 4.45, SD = 0.52), reading the domains as functional roles rather than fixed buckets ([[lee-ai-literacy-expert-convergence-2026|Lee, Son and Hong (2026)]]).
 

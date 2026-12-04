@@ -1,7 +1,7 @@
 ---
 title: "Legal Issues and Risks"
 created: "2026-09-18T05:40:00-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [academic-integrity, reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring]
@@ -68,7 +68,7 @@ Copyright is the other legal question in this territory, and it runs in the oppo
 
 ### Beyond the campus gate
 
-For professional programs the exposure does not end at graduation. Gutowski and Hurley record that the professional conduct rules binding practicing lawyers — the duty of technological competence, confidentiality, supervision of others using the tools, candour toward the tribunal — already attach to AI use, and that [[hallucination-risk|hallucinated]] authority has produced sanctions for practitioners who filed fabricated cases. The same transfer logic applies wherever a license, registration or statutory duty follows the graduate, which is why the discipline pages for [[legal-education|Legal Education]] and the [[medical-education|health professions]] belong next to this one.
+For [[professions-education|professional programs]] the exposure does not end at graduation. Gutowski and Hurley record that the professional conduct rules binding practicing lawyers — the duty of technological competence, confidentiality, supervision of others using the tools, candour toward the tribunal — already attach to AI use, and that [[hallucination-risk|hallucinated]] authority has produced sanctions for practitioners who filed fabricated cases. The same transfer logic applies wherever a license, registration or statutory duty follows the graduate, which is why the discipline pages for [[legal-education|Legal Education]] and the [[medical-education|health professions]] belong next to this one.
 
 ## Open Questions
 

@@ -30,7 +30,7 @@ verified: [citation]
 
 ---
 
-> **Synthesis:** Yarwood (2026) analyzed assessment policy documents from five UK [[higher-ed|universities]] using Fairclough's critical discourse analysis and found four dominant discursive themes: efficiency, surveillance, standardization and pastoral power. Each one narrows the space for flexible, student-centered assessment. Formal policy texts set structural barriers, and wider institutional discourse reinforces them. Where [[generative-ai|artificial intelligence]] appears at all it sits in supplementary guidance rather than core policy, and it is framed through detection and misconduct rather than as a formative tool.
+> **Synthesis:** Yarwood (2026) analyzed assessment [[educational-policy-ai|policy]] documents from five UK [[higher-ed|universities]] using Fairclough's critical discourse analysis and found four dominant discursive themes: efficiency, surveillance, standardization and pastoral power. Each one narrows the space for flexible, student-centered assessment. Formal policy texts set structural barriers, and wider institutional discourse reinforces them. Where [[generative-ai|artificial intelligence]] appears at all it sits in supplementary guidance rather than core policy, and it is framed through detection and misconduct rather than as a formative tool.
 
 *Critical discourse analysis of published assessment policy documents from five UK universities, read across Fairclough's textual, discursive-practice and social-practice dimensions. Document analysis only; no staff or student participants.*
 

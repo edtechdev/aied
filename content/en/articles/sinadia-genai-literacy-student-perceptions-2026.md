@@ -25,7 +25,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** This descriptive qualitative study asks how eight education students understood [[generative-ai|generative AI]], what they used it for, how they checked its output, and whether they saw a dependency risk. Open-ended questionnaire answers became 24 initial codes and four themes, read as a progression from understanding to responsible use. Students valued GenAI for speed and re-explanation, but only half described a verification habit, so their [[ai-literacy|AI literacy]] stayed functional rather than critical. Eight written self-reports from one program describe these students and nothing wider.
+> **Synthesis:** This descriptive [[qualitative-research|qualitative]] study asks how eight education students understood [[generative-ai|generative AI]], what they used it for, how they checked its output, and whether they saw a dependency risk. Open-ended questionnaire answers became 24 initial codes and four themes, read as a progression from understanding to responsible use. Students valued GenAI for speed and re-explanation, but only half described a verification habit, so their [[ai-literacy|AI literacy]] stayed functional rather than critical. Eight written self-reports from one program describe these students and nothing wider.
 
 ## Key Findings
 

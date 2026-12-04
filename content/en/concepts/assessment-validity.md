@@ -1,7 +1,7 @@
 ---
 title: Assessment Validity
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-04T09:35:21-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
@@ -149,7 +149,7 @@ The same section of the evidence base supplies the case-file counterpart, and it
 
 [[opraise-automated-marking-ai-assessment-2026|The OpRaise comparison of three frontier models against 761 authentic essays across three UK universities]] makes the benchmark part of the validity argument. Human marks were used as ground truth on the explicit ground that academic judgment is the socially accepted standard, while the authors acknowledge that human markers agree only moderately with one another — which caps the AI–human agreement that could reasonably be demanded, and means a correlation cannot be read as ready-or-not without a reference point. Within that frame the failures appeared as systematic structure rather than random error: marks compressed toward the middle of the scale, so the best and worst essays were misjudged most; agreement was weakest at grade boundaries; and AI marks tracked vocabulary range, connectives and sentence complexity while human marks were broadly insensitive to them. The practical lesson is double-edged, because the same study found reliability to be excellent — identical re-marks across time and high agreement between models. A validity case for automated marking therefore cannot rest on stability or on average agreement; it has to show the absence of systematic deviation, which is exactly what this evidence did not find.
 
-Pooled agreement can hide the dimension that decides the claim. Two assessors re-scored twenty undergraduate engineering essays on five [[rubrics|rubric]] dimensions; the intraclass correlation came to 0.784 overall, while critical thinking scored 0.471 (95% CI -0.394 to 0.794) and information literacy 0.706. The difference the paper reports as significant sits on the dimension two trained assessors could not score consistently, and its other difference sits on the one they could. A single pooled coefficient does not tell a reader which of several simultaneous differences the instrument can support ([[pang-transferable-skills-academic-integrity-genai-2025|Pang et al., 2025]]).
+Pooled agreement can hide the dimension that decides the claim. Two assessors re-scored twenty [[undergraduate-education|undergraduate]] engineering essays on five [[rubrics|rubric]] dimensions; the intraclass correlation came to 0.784 overall, while critical thinking scored 0.471 (95% CI -0.394 to 0.794) and information literacy 0.706. The difference the paper reports as significant sits on the dimension two trained assessors could not score consistently, and its other difference sits on the one they could. A single pooled coefficient does not tell a reader which of several simultaneous differences the instrument can support ([[pang-transferable-skills-academic-integrity-genai-2025|Pang et al., 2025]]).
 
 Supplying the human mark and the marker's feedback repairs the average without restoring the ordering: [[kay-genai-mimic-human-markers-2026|Kay et al. (2026)]] found a calibration slope of 0.038 where perfect agreement gives 1, so in-context calibration cannot close the benchmark's ceiling.
 

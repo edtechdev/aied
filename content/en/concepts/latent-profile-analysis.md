@@ -1,7 +1,7 @@
 ---
 title: "Latent Profile Analysis"
 created: "2026-09-20T12:39:59-04:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
@@ -10,7 +10,7 @@ connected_concepts: [quantitative-research, mixed-methods-research, research-met
 connected_articles: [ai-attitude-latent-profiles-career-development-2026, wu-psychological-adaptation-ai-japanese-learning-2026, liang-ai-learning-motivation-sdt-2026, trust-in-ai-psychological-profiles-ml-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, teachers-ai-belief-profiles-talis-2024-2026]
 ---
 
-> **Latent profile analysis (LPA)** — a person-centered method that sorts a sample into unobserved subgroups (profiles) when each case is described by several variables at once. It is the continuous-indicator member of the mixture-modeling family; its sibling **latent class analysis (LCA)** applies the same logic to categorical indicators. Both ask a different question from the [[quantitative-research|variable-centered]] models that dominate AI-in-education research. Rather than how much X predicts Y on average, they ask how many different kinds of learner, [[teacher-role|teacher]], or manager hide inside that average. The method shows that one AI tool lands very differently across subgroups: five ethical-awareness profiles among Ghanaian undergraduates, six readiness typologies among Ukrainian education managers, four [[generative-ai|generative-AI]]-acceptance profiles among Taiwanese pre-service teachers.
+> **Latent profile analysis (LPA)** — a person-centered method that sorts a sample into unobserved subgroups (profiles) when each case is described by several variables at once. It is the continuous-indicator member of the mixture-modeling family; its sibling **latent class analysis (LCA)** applies the same logic to categorical indicators. Both ask a different question from the [[quantitative-research|variable-centered]] models that dominate AI-in-education research. Rather than how much X predicts Y on average, they ask how many different kinds of learner, [[teacher-role|teacher]], or manager hide inside that average. The method shows that one AI tool lands very differently across subgroups: five ethical-awareness profiles among Ghanaian [[undergraduate-education|undergraduates]], six readiness typologies among Ukrainian education managers, four [[generative-ai|generative-AI]]-acceptance profiles among Taiwanese pre-service teachers.
 
 ## Questions to Consider
 

@@ -24,7 +24,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Five researchers at two Nigerian universities built and deployed a personalized learning platform in which Google Gemini supplies every intelligent function: adaptive course content, auto-generated quizzes, a context-aware tutor and progress analytics. The paper reports the architecture, a 12-class object model and 8 functional requirements, then spends three sentences on user acceptance testing with student and educator cohorts, giving no sample size, instrument or statistic. It is a [[edtech-platform|platform]] build and demonstration, not an evaluation of learning. Nothing reported here shows that [[personalized-learning|personalization]] improves outcomes; the one effect size in the paper belongs to another study.
+> **Synthesis:** Five researchers at two Nigerian universities built and deployed a personalized learning platform in which Google Gemini supplies every intelligent function: adaptive course content, auto-generated quizzes, a context-aware tutor and progress [[learning-analytics|analytics]]. The paper reports the architecture, a 12-class object model and 8 functional requirements, then spends three sentences on user acceptance testing with student and educator cohorts, giving no sample size, instrument or statistic. It is a [[edtech-platform|platform]] build and demonstration, not an evaluation of learning. Nothing reported here shows that [[personalized-learning|personalization]] improves outcomes; the one effect size in the paper belongs to another study.
 
 ## Key Findings
 

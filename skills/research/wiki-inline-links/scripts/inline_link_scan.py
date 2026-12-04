@@ -358,6 +358,18 @@ AUTO_APPLY_DENYLIST = {
 # hand-reverted, so the same mistake cannot recur in a later batch.
 REJECTED_HITS = []  # populated during a scan; reported so suppressed matches stay visible
 
+# Page-scoped overrides of REJECT_PAIRS: a phrase rejected because of one page's usage
+# ("a benchmark of 68.0" is a threshold) still names the concept on a page about a
+# benchmark suite. Keyed (page slug, phrase, slug) so the exception travels with the page.
+ALLOW_PAIRS = {
+    ('bodonhelyi-automatic-mind-wandering-detection-benchmark-2027', 'benchmark', 'benchmark'),
+    ('yu-academiclaw-student-challenges-ai-agents-2026', 'benchmark', 'benchmark'),
+    ('tseng-ai4design-digital-system-design-2026', 'benchmark', 'benchmark'),
+    ('xu-graph-knowledge-tracing-survey-2026', 'benchmark', 'benchmark'),
+    ('jingru-fan-agentic-university-collaborative-agents-2026', 'benchmark', 'benchmark'),
+    ('fei-egs-educational-guardrail-safety-2026', 'benchmarks', 'benchmark'),
+}
+
 REJECT_PAIRS = {
     # --- 2026-11-15, weekly journal scan: auto-applied links hand-reverted (one entry per revert) ---
     ('procedural fairness', 'legal-issues-and-risks'),  # governance fairness students perceive, not legal risk
@@ -656,7 +668,7 @@ def line_has_heading_at(nar, pos):
     le = len(nar) if le == -1 else le
     return nar[ls:le].lstrip().startswith('#')
 
-def context_rejected(nar, s, e, tgt):
+def context_rejected(nar, s, e, tgt, page=None):
     """True if a REJECT_PAIRS phrase *covering this span* maps to the same slug.
 
     A rejected phrase can be longer than the term that matched it: with
@@ -667,6 +679,8 @@ def context_rejected(nar, s, e, tgt):
     """
     for term, slug in REJECT_PAIRS:
         if slug != tgt:
+            continue
+        if page and (page, term, tgt) in ALLOW_PAIRS:
             continue
         for m in re.finditer(r'(?<![a-zA-Z])' + re.escape(term) + r'(?![a-zA-Z])', nar, re.I):
             if m.start() <= s and e <= m.end():
@@ -682,7 +696,7 @@ def find_mentions(nar, slug, concepts, apply_mode=False):
         tgt = term2slug[term]
         if tgt == slug or tgt in linked:
             continue
-        if (term, tgt) in REJECT_PAIRS:
+        if (term, tgt) in REJECT_PAIRS and (slug, term, tgt) not in ALLOW_PAIRS:
             # Known semantic false positive: record it for the report, never link it.
             for m in re.finditer(r'(?<![a-zA-Z])' + re.escape(term) + r'(?![a-zA-Z])', nar, re.I):
                 if line_has_heading_at(nar, m.start()) or is_in_link(nar, m.start()):
@@ -698,7 +712,7 @@ def find_mentions(nar, slug, concepts, apply_mode=False):
             if is_in_link(nar, m.start()):
                 continue
             s, e = m.start(), m.end()
-            if context_rejected(nar, s, e, tgt):
+            if context_rejected(nar, s, e, tgt, slug):
                 REJECTED_HITS.append((term, tgt))
                 break
             # Skip if this match overlaps a range already claimed by a longer term

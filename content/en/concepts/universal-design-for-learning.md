@@ -1,7 +1,7 @@
 ---
 title: Universal Design for Learning
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-30T06:37:31-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -57,7 +57,7 @@ UDL turns "fix the learner" into "fix the design." For instructors and designers
 **Engagement — offer multiple ways to spark and sustain motivation.**
 - Let learners choose how they engage: problem-based, game-based, discussion, or self-paced options.
 - Use AI to surface relevance — personalized examples, real-world connections, or choice of topic — rather than a single generic task.
-- *Example:* A course uses AI to generate varied worked examples tied to different learner interests (business, health, arts), letting students pick the context that motivates them.
+- *Example:* A course uses AI to generate varied [[worked-examples|worked examples]] tied to different learner interests (business, health, arts), letting students pick the context that motivates them.
 
 **Representation — present information in multiple formats.**
 - Offer the same content as text, audio, video, and interactive — AI can auto-generate captions, transcripts, summaries, and alternative explanations at different reading levels.

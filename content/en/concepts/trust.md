@@ -1,7 +1,7 @@
 ---
 title: Trust
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-01T10:20:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
@@ -67,7 +67,7 @@ Transparency can be the strongest way into trust without trust being the stronge
 
 [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]] supports a **function-specific rather than global** account of trust in algorithms: neither algorithm aversion nor algorithm appreciation described these 13 students, who simultaneously trusted ChatGPT for surface-level feedback and distrusted it as a grader. Their trust was conditional on instructor oversight, and their skepticism stemmed from the AI's contextual limits — misreading scanned handwriting ("it spelled my last name wrong and it thinks I made mistakes in my spelling when I didn't"), not knowing the instructor's rating system, and chronic positivity — rather than from technophobia, suggesting trust measures should be decomposed by the function an AI performs and the stakes attached to it.
 
-The three Source Credibility dimensions can dissociate: seventeen EFL undergraduates granted an AI writing assistant broad expertise, doubted its trustworthiness mainly over what the platform retained, and rated its goodwill lowest - the ceiling on their reliance sat in care, not competence ([[bounded-reliance-ai-writing-feedback-2026|Serpil & Mor, 2026]]).
+The three Source Credibility dimensions can dissociate: seventeen EFL [[undergraduate-education|undergraduates]] granted an AI writing assistant broad expertise, doubted its trustworthiness mainly over what the platform retained, and rated its goodwill lowest - the ceiling on their reliance sat in care, not competence ([[bounded-reliance-ai-writing-feedback-2026|Serpil & Mor, 2026]]).
 
 Credibility cues can raise reliance on wrong answers: adding citations and authority signals to a debate interface raised abandonment of a correct judgment for the AI's position from 15.0% to 31.8%, while withholding a recommended position cut that switching to 5.7–8.2% ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 

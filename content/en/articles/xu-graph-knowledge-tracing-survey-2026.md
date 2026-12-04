@@ -10,7 +10,7 @@ research_method: [literature review]
 audience: [researchers, educational technology developers]
 level: [k 12, higher ed]
 technology: [knowledge-tracing, knowledge-graph]
-methods: [benchmark]
+methods: benchmark]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

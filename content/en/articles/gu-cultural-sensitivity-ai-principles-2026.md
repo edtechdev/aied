@@ -27,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Gu, Hu and Swiatek read the education-related [[educational-policy-ai|AI principles]] of 28 of Australia's 42 universities and asked whether they account for cultural difference. None of the 28 used the term cultural sensitivity or any close variant. Engagement sorted into three depths: six institutions framed AI as compliance, 18 layered generic [[inclusive-learning|inclusion]] language over [[governance|governance]], and four treated Indigenous knowledge and data sovereignty as a commitment. Language support was emptiest, and [[equity-in-ai-education|equity]] commitments mostly routed around culture. The authors propose a three-stage framework ending in co-development with communities.
+> **Synthesis:** Gu, Hu and Swiatek read the education-related [[educational-policy-ai|AI principles]] of 28 of Australia's 42 [[higher-ed|universities]] and asked whether they account for cultural difference. None of the 28 used the term cultural sensitivity or any close variant. Engagement sorted into three depths: six institutions framed AI as compliance, 18 layered generic [[inclusive-learning|inclusion]] language over [[governance|governance]], and four treated Indigenous knowledge and data sovereignty as a commitment. Language support was emptiest, and [[equity-in-ai-education|equity]] commitments mostly routed around culture. The authors propose a three-stage framework ending in co-development with communities.
 
 ## Key Findings
 

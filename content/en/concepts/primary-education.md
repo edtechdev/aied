@@ -1,7 +1,7 @@
 ---
 title: Primary Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-03T06:45:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -61,7 +61,7 @@ The system is never the whole treatment. A teacher decides who uses it, for how 
 
 - **Adaptive feedback beat well-made generic guidance.** In a preregistered within-subjects experiment, 155 German fifth and sixth graders revised six short plans, three with LLM feedback on their own text and three with expert-written guidance matched on structure, tone, and length. Median plan quality rose from 2 to 3 under generic guidance and from 2 to 5 under adaptive feedback ([[ai-feedback-adaptivity-children-plans-2026|Sukjaitham et al., 2026]]).
 
-- **A nine-week [[generative-ai|GenAI]] writing program moved affect, not depth.** With 301 Grade 5 and 6 students in eastern China assigned by class, the program raised the ideal second-language writing self and academic buoyancy and improved language use. It did not move growth mindset, cognitive or metacognitive engagement, or organization, and effects were small: partial η² of .030 for [[motivation]] and .014 for language use ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
+- **A nine-week [[generative-ai|GenAI]] writing program moved affect, not depth.** With 301 Grade 5 and 6 students in eastern China assigned by class, the program raised the ideal second-language writing self and academic buoyancy and improved language use. It did not move [[mindset|growth mindset]], cognitive or metacognitive engagement, or organization, and effects were small: partial η² of .030 for [[motivation]] and .014 for language use ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
 
 - **Screening writing with model comparisons beat rubric scoring at scale.** Seven LLMs judged Grades 3–6 informational writing pairwise rather than against absolute rubric scores; scores converged with researcher ratings (r = .59–.73), averaged three-wave scores classified ELA proficiency at AUC = .82–.86, and costlier models added little validity ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed, 2026]]).
 

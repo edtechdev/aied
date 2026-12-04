@@ -1,7 +1,7 @@
 ---
 title: Student-AI Interaction
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-12-03T01:45:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -64,7 +64,7 @@ The interaction, not the tool, fixes the pathway: in a field experiment with nea
 
 Grading the student's reply rather than the question adds the missing half of that picture. An uptake framework built from accountable-talk research codes each student response to an AI turn from Level 0 (no uptake, subject changed) through Level 1 (repetition, restatement, acknowledgment) and Level 2 (clarification, elaboration, building, pressing for reasoning, challenge) to Level 3 (connecting to another concept, hypothesizing, applying the principle).
 
-Applied to 112 student-initiated exchanges with 18 undergraduates in a thermodynamics tutor, 71.4% of responses reached Level 2 and 11.6% Level 3, Level 1 was rare at 3.6%, and 13.4% showed no uptake; the distribution describes the quality of initiated dialogue, not the base rate across all 648 logged interactions ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). The same study shows why the unit matters: a bare confirmation from the tutor was enough to trigger a student to extend the concept to an Einstein solid, a Level 3 move that no question taxonomy would record.
+Applied to 112 student-initiated exchanges with 18 [[undergraduate-education|undergraduates]] in a thermodynamics tutor, 71.4% of responses reached Level 2 and 11.6% Level 3, Level 1 was rare at 3.6%, and 13.4% showed no uptake; the distribution describes the quality of initiated dialogue, not the base rate across all 648 logged interactions ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). The same study shows why the unit matters: a bare confirmation from the tutor was enough to trigger a student to extend the concept to an Einstein solid, a Level 3 move that no question taxonomy would record.
 
 What the student takes the tool to be sorts the exchange more sharply than their motivation does. Across 120 logs from 24 Chinese undergraduates, replacement-tool logs contained no evaluation or elaboration at all (0.0% of each) and gave 46.9% of messages to planning, while collaborator logs put 82.4% of messages in monitoring, evaluation and elaboration and were the only group to show a complete six-step chain. Role also tracked motivation closely (Cramér's V = 0.58), so a dialogue's metacognitive profile marks what the student made of the tool in that conversation, not a stable learner trait ([[cui-motivation-roles-metacognitive-genai-2026|Cui et al., 2026]]).
 

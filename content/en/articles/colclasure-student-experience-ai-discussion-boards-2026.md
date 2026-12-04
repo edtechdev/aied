@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Colclasure, Greig, Ruth, and Beasley surveyed 96 undergraduates in a general elective arts and humanities course about their [[student-experience|experience]] of Packback, an AI-driven discussion board platform they had to buy for \$49.00 USD. On the User Experience Questionnaire, students rated perspicuity (1.52), dependability (1.22), and efficiency (1.06) positively on a -3 to 3 scale, but were neutral on attractiveness (0.54), stimulation (0.31), and novelty (0.48). Standard deviations of 0.97 to 1.36 mean the averages hide a divided class.
+> **Synthesis:** Colclasure, Greig, Ruth, and Beasley surveyed 96 undergraduates in a general elective arts and [[humanities-education|humanities]] course about their [[student-experience|experience]] of Packback, an AI-driven discussion board [[edtech-platform|platform]] they had to buy for \$49.00 USD. On the User Experience Questionnaire, students rated perspicuity (1.52), dependability (1.22), and efficiency (1.06) positively on a -3 to 3 scale, but were neutral on attractiveness (0.54), stimulation (0.31), and novelty (0.48). Standard deviations of 0.97 to 1.36 mean the averages hide a divided class.
 
 When a required platform sits in front of students for a semester, how does it feel to use, and does that vary by student? The [[online-teaching-and-learning|online discussion board]] is a fair test, because students work there without an instructor present.
 

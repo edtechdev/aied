@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Shi, Wu, and Zhang (2026) ran the same rule-governed [[project-based-learning|project-based]] Business English course for two intact classes at one Chinese university — 30 first-year undergraduates and 30 MBA students, same instructor, same textbook — and asked which group slid into [[cognitive-offloading|cognitive offloading]] and which into [[human-ai-collaboration|co-creation]] with the [[agentic-ai|agent]]. Neither, disproportionately. Offloading containment was effectively identical, no outcome dimension survived correction, and the sample split instead into a "deeply engaged" 56.7% and a "prudent self-reliant" 43.3% that ran through both cohorts. Cohort added at most .021 to explained variance. The authors read the similarity as an accomplishment of the rules rather than a property of the learners.
+> **Synthesis:** Shi, Wu, and Zhang (2026) ran the same rule-governed [[project-based-learning|project-based]] Business [[language-learning|English]] course for two intact classes at one Chinese university — 30 first-year undergraduates and 30 MBA students, same instructor, same textbook — and asked which group slid into [[cognitive-offloading|cognitive offloading]] and which into [[human-ai-collaboration|co-creation]] with the [[agentic-ai|agent]]. Neither, disproportionately. Offloading containment was effectively identical, no outcome dimension survived correction, and the sample split instead into a "deeply engaged" 56.7% and a "prudent self-reliant" 43.3% that ran through both cohorts. Cohort added at most .021 to explained variance. The authors read the similarity as an accomplishment of the rules rather than a property of the learners.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: Self-Efficacy
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-02T12:30:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -47,7 +47,7 @@ Self-efficacy is distinct from actual competence: it is a belief about capabilit
 - **Declines under GenAI-plus-XR studio work:** in a 27-student architectural [[arts-and-media-education|design studio]], teams using a [[generative-ai|GenAI]] and multi-user XR pipeline showed larger relative pre–post declines in design self-efficacy confidence (β = −1.675, p = 0.021) and outcome expectancy (β = −2.088, p = 0.002) than teams continuing the normal workflow. There was no significant difference in blinded panel ratings of their presentations ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]). Tool-rich environments can depress efficacy beliefs even when the work itself is judged equivalent.
 - **A competence drop can be the learning.** In an asynchronous public speaking course, perceived competence fell from 5.63 to 5.12 (p < .01) and belief in being capable of doing well from 6.02 to 5.51 (p = .03), which [[petricini-ai-literacy-communication-equity-2026|Petricini and Cruz (2026)]] read as recalibration: meeting boundary cases tempered initial overconfidence.
 - **AI self-efficacy and career readiness:** [[ai-literacy-career-adaptability-business-2026|Research on AI readiness]] shows that AI self-efficacy moderates the relationship between AI literacy and AI readiness: literacy translates into readiness only when learners have confidence in using AI, and self-efficacy directly predicts [[career-development-and-readiness|career adaptability]].
-- Among 350 Indonesian undergraduates, [[ai-literacy|GenAI literacy]] reached responsible GenAI-supported learning along two paths: direct at β = .388 and indirect through AI self-efficacy at .211 (.552 into .383), about 35% of the total .599. Because the direct path stayed positive once efficacy entered — the pattern the authors read as partial mediation — literacy reaches conduct with or without the confidence, which bounds the reading that it converts only through efficacy. All three constructs are self-reports from one 26-item instrument, so the shares are associations ([[rohmah-genai-literacy-self-efficacy-responsible-learning-2026|Rohmah et al., 2026]]).
+- Among 350 Indonesian [[undergraduate-education|undergraduates]], [[ai-literacy|GenAI literacy]] reached responsible GenAI-supported learning along two paths: direct at β = .388 and indirect through AI self-efficacy at .211 (.552 into .383), about 35% of the total .599. Because the direct path stayed positive once efficacy entered — the pattern the authors read as partial mediation — literacy reaches conduct with or without the confidence, which bounds the reading that it converts only through efficacy. All three constructs are self-reports from one 26-item instrument, so the shares are associations ([[rohmah-genai-literacy-self-efficacy-responsible-learning-2026|Rohmah et al., 2026]]).
 
 - **Confidence is not always the lever.** A cross-sectional SEM of 502 university faculty found technological self-efficacy a small predictor of AI [[well-being|well-being]] (β = 0.082) while AI literacy dominated (β = 0.713), bounding the claim that confidence gates AI outcomes: for well-being, knowledge outweighed confidence ([[faculty-ai-well-being-social-supports-2026|Liu et al. (2026)]]).
 

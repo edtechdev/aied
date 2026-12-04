@@ -1,7 +1,7 @@
 ---
 title: "Learning Sciences"
 created: "2026-09-17T14:12:00-04:00"
-updated: "2026-11-30T06:42:37-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [cognitive-psychology, learning-theories, pedagogy]
@@ -56,7 +56,7 @@ The substantive knowledge such methods have produced covers what learners do wit
 
 - **The integration gap, mapped:** [[malik-bashir-reconceptualizing-learning-sciences-hybrid-intelligence-2026|Malik and Bashir (2026)]] synthesized 32 studies ([[meta-analysis-systematic-review|PRISMA]] 2020, thematic analysis) into four themes: epistemological fragmentation within the field, theory–technology contradictions (computational systems run on prediction and measurable behavior while educational theories emphasize context and social interaction), the datafication of learning through analytics, and [[human-ai-collaboration|hybrid intelligence]] as an emerging paradigm. Their Hybrid Intelligence Framework is a conceptual synthesis, not a validated model — the authors state it awaits empirical testing — but the four-theme map is a useful audit lens for the theory-to-computation translation problem this field keeps hitting.
 - **How students use a generative model matters more than whether they do.** Coding 50 undergraduate exchanges found 64% were passive review or transactional questions and only 36% strategic dialogue, and a reflection-structured assignment shifted the balance toward dialogue ([[three-pathways-student-ai-interaction-2026|Zahra, 2026]]).
-- **Within-person reliance precedes a drop in perceived [[agency|agency]].** Across three waves of data from 342 undergraduates in 85 fixed groups in an AI-supported [[collaborative-learning|collaborative]] [[writing-education|writing]] course, higher-than-usual GenAI reliance predicted lower subsequent perceived human agency, while the reverse path was weaker and not statistically supported ([[genai-reliance-human-agency-collaborative-learning-2026|Wu and Lu (2026)]]).
+- **Within-person reliance precedes a drop in perceived [[agency|agency]].** Across three waves of data from 342 [[undergraduate-education|undergraduates]] in 85 fixed groups in an AI-supported [[collaborative-learning|collaborative]] [[writing-education|writing]] course, higher-than-usual GenAI reliance predicted lower subsequent perceived human agency, while the reverse path was weaker and not statistically supported ([[genai-reliance-human-agency-collaborative-learning-2026|Wu and Lu (2026)]]).
 
 - **The distribution of GenAI use is an institutional choice.** [[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn and Rehm (2026)]] classified 102 higher-education studies by how epistemic work was distributed between student and system and found Assistant and Enabler entanglements dominating at 42.16% each, reading the skew as institutional legitimacy rather than technological capability.
 

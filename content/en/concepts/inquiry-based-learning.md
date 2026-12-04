@@ -1,7 +1,7 @@
 ---
 title: Inquiry-Based Learning
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -42,7 +42,7 @@ Inquiry-based learning centers on student-driven questions and the inquiry proce
 
 **[[equity-in-ai-education|Equity]] and context.** A conceptual framework bridges generative-AI co-design with [[open-education|open educational practices]] to support inquiry-led STEM teaching in under-resourced contexts, using AI-generated, [[multilingual-learning|multilingual]], contextually relevant [[simulation|simulations]].
 
-**AI-scaffolded evidence comparison.** [[ai-information-extraction-undergraduate-thesis-2026|An and colleagues (2026)]] show how an AI-powered information-extraction system shifts the undergraduate literature review from summarization toward **evidence organization and comparison** — students moving from isolated reading to cross-study comparison and evidence-based justification in support of research-based learning and thesis completion. This concretizes how [[generative-ai|AI]] can scaffold inquiry processes in [[stem-education|STEM]] undergraduate research.
+**AI-scaffolded evidence comparison.** [[ai-information-extraction-undergraduate-thesis-2026|An and colleagues (2026)]] show how an AI-powered information-extraction system shifts the [[undergraduate-education|undergraduate]] literature review from summarization toward **evidence organization and comparison** — students moving from isolated reading to cross-study comparison and evidence-based justification in support of research-based learning and thesis completion. This concretizes how [[generative-ai|AI]] can scaffold inquiry processes in [[stem-education|STEM]] undergraduate research.
 
 ## Why inquiry-based learning matters for AI integration
 

@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Language Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-03T05:05:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -62,7 +62,7 @@ A discourse-level system goes further by naming the defect rather than scoring t
 
 Why a learner keeps practicing with a machine is not always a judgment about the machine. Among 245 Chinese international students in the UK, continuance intention for an AI speaking-practice system ran on satisfaction and perceived usefulness but also on [[anxiety-and-stress|academic stress]], language insufficiency and social isolation, and interviews described reliance receding as classroom contact returned. Strain supplied a second engine of engagement, independent of how the tool was judged, so heavy private practice in this population measures unmet need as much as motivation ([[zou-continuance-intention-speaking-practice-ai-2026|Zou et al., 2026]]).
 
-[[chatgpt-english-language-learning-malaysia|Annamalai et al. (2026)]] add a [[qualitative-research|qualitative]] self-determination case: in interviews with 25 Malaysian undergraduates, ChatGPT supported competence and autonomy, and its conversational responsiveness produced a sense of being heard — an "AI-mediated motivational ecology" in which relatedness is partly met by the tool, though inaccurate references demanded verification and human complement.
+[[chatgpt-english-language-learning-malaysia|Annamalai et al. (2026)]] add a [[qualitative-research|qualitative]] self-determination case: in interviews with 25 Malaysian [[undergraduate-education|undergraduates]], ChatGPT supported competence and autonomy, and its conversational responsiveness produced a sense of being heard — an "AI-mediated motivational ecology" in which relatedness is partly met by the tool, though inaccurate references demanded verification and human complement.
 
 Design quality, not usage frequency, carried the motivational effect in an instructor-built tutor: across 74 undergraduates using a course-scoped Japanese GPT, out-of-class usage frequency showed no significant correlation with autonomy, competence, or relatedness, while learners rated the tutor highly for [[self-directed-learning|self-directed learning]] (M = 4.39) and cited affective safety (60.8%) ([[instructor-designed-ai-tutors-foreign-language-sdt-2026|Lee & Kwon, 2026]]).
 

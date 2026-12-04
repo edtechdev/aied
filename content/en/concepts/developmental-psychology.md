@@ -1,7 +1,7 @@
 ---
 title: Developmental Psychology
 created: "2026-11-12T14:20:00-05:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -32,7 +32,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-dev
 
 Developmental psychology sits underneath several neighboring concepts without being any of them. [[cognitive-psychology|Cognitive psychology]] explains the mechanisms (working memory, load, bias, retrieval) but says nothing about how those mechanisms change with age. [[early-childhood-elementary-ai-education|Early childhood education]] is a level page: it covers preschool and primary schooling as settings, and its scope note says explicitly that its concerns are developmentally specific without providing the developmental account. [[parents-and-families|Parents and families]] covers the home as a context. What none of them does is treat development itself as the explanatory frame: the reason a design that suits one age band misfires in another, and the reason claims about long-term effects on a developing mind are so hard to make.
 
-That frame matters more in AI education than in most fields, because AI tools are typically evaluated on adults and then deployed downward. A chatbot tested with undergraduates reaches a 12-year-old through a school license; a story-generation app designed for early readers reaches classrooms; AI toys enter play before anyone has asked what they do to play. The reviews keep arriving at the same conclusion from different directions: the developmental evidence is thin, the mechanisms are plausible, and the guidance is being written ahead of the research.
+That frame matters more in AI education than in most fields, because AI tools are typically evaluated on adults and then deployed downward. A chatbot tested with [[undergraduate-education|undergraduates]] reaches a 12-year-old through a school license; a story-generation app designed for early readers reaches classrooms; AI toys enter play before anyone has asked what they do to play. The reviews keep arriving at the same conclusion from different directions: the developmental evidence is thin, the mechanisms are plausible, and the guidance is being written ahead of the research.
 
 ## Stages and capacities as design constraints
 

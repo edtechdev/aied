@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Bodonhelyi and colleagues pair a review of 60 studies with a benchmark of 14 datasets, and the two halves say different things. The review finds a field that measures attention drift in incompatible ways. The benchmark re-runs the same data under one person-independent protocol and finds that most of the reported accuracy does not survive the move. Detection above chance exists in every modality, but the margin is thin, and simpler models are usually as good as complex ones. The sharpest contribution is negative: a detector that separates mind wandering from on-task behavior is not evidence that responding to it helps anyone learn.
+> **Synthesis:** Bodonhelyi and colleagues pair a review of 60 studies with a [[benchmark|benchmark]] of 14 datasets, and the two halves say different things. The review finds a field that measures attention drift in incompatible ways. The benchmark re-runs the same data under one person-independent protocol and finds that most of the reported accuracy does not survive the move. Detection above chance exists in every modality, but the margin is thin, and simpler models are usually as good as complex ones. The sharpest contribution is negative: a detector that separates mind wandering from on-task behavior is not evidence that responding to it helps anyone learn.
 
 ## Key Findings
 

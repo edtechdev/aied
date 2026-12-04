@@ -1,7 +1,7 @@
 ---
 title: Humanities Education
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-17T07:20:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -46,7 +46,7 @@ The exposure of humanities assessment is measured rather than assumed. [[villanu
 
 [[corbin-essay-time-genai-2026|Corbin et al. (2026)]] narrow the claim: the assessed essay had already contracted into a thesis-and-evidence report, so what GenAI simulates is a report genre rather than essayistic thinking. Read together, the two studies say the vulnerable artifact is the one whose thinking is already formulaic.
 
-Institutional strategy is also documented. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] describes Lingnan University repositioning itself as a research-intensive liberal arts institution in the digital era, with mandatory GenAI literacy for undergraduates and a required first-year course covering latent spaces, diffusion models, prompting, fine-tuning, bias and misinformation. The argument is that the shift is intellectual rather than technocentric.
+Institutional strategy is also documented. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] describes Lingnan University repositioning itself as a research-intensive liberal arts institution in the digital era, with mandatory GenAI literacy for [[undergraduate-education|undergraduates]] and a required first-year course covering latent spaces, diffusion models, prompting, fine-tuning, bias and misinformation. The argument is that the shift is intellectual rather than technocentric.
 
 ## Implications for humanities instructors
 

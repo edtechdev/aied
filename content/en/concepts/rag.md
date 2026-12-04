@@ -1,7 +1,7 @@
 ---
 title: RAG (Retrieval-Augmented Generation)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-03T06:35:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -43,7 +43,7 @@ A local variant of the pattern is documented for [[physics-education|physics tea
 - **Curriculum-grounded tutoring:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] retrieves relevant curriculum materials to inform tutoring responses, ensuring alignment with course content.
 - **A correct answer can be out of scope.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu & Lee, 2026]] name *response dispersion*: constructs beyond the curriculum covered at the time of the query, regardless of factual accuracy. In a randomized trial with 106 programming students, a curriculum-grounded configuration cut out-of-scope constructs from 38% to 7% of those it presented, while expert-rated accuracy moved least and curriculum alignment most.
 - **Retrieval over a course knowledge graph:** beyond document-index retrieval like [[retrieval-augmented-tutoring-algorithm-kite|KITE]]'s, retrieval can also run over a course [[knowledge-graph|knowledge graph]]: in a virology laboratory module the assistant answered only from that graph, and the class taught with the assistant, adaptive routing and simulation outperformed an unchanged class ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
-- **On-premises deployment for institutional control:** CourseChat runs a multi-course RAG tutor for undergraduate [[business-education|business education]] on local edge hosts with a local vector database and an Ollama-served 8B model, keeping course materials and student dialogue on campus infrastructure; model choice became a joint hardware-and-serving decision when larger candidates failed a latency gate ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
+- **On-premises deployment for institutional control:** CourseChat runs a multi-course RAG tutor for [[undergraduate-education|undergraduate]] [[business-education|business education]] on local edge hosts with a local vector database and an Ollama-served 8B model, keeping course materials and student dialogue on campus infrastructure; model choice became a joint hardware-and-serving decision when larger candidates failed a latency gate ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 - **Curriculum-grounded retrieval did not separate itself on time.** Aila retrieves from Oak National Academy's quality-assured curriculum plans, and teachers in its trial spent 0.76 of the comparison group's lesson preparation time ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). The report reads that as similar to the general [[generative-ai|ChatGPT]] trial's 0.69, so grounding in verified curriculum content was not what separated them.
 - **Textbook and materials indexing:** [[book-level-synthetic-textbook-organization|Synthetic textbook organization]] indexes educational content for retrieval. [[structrag-diagram-reasoning-ai-tutoring|StructRAG]] extends retrieval to structured diagrams.
 - **Training pipeline integration:** [[llm-training-and-fine-tuning|Pedagogical LLM training]] uses RAG to ground tutor training in educational best practices.

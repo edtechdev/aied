@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Bauschard argues that [[generative-ai|generative AI]] is commoditizing the exact cognitive performance schools were built to rank, and that the sector's two standard replies, teach the tools and defend human warmth, both lose on their own terms. What cannot be commoditized, he argues, is standing: the status of an entity a community can hold responsible, [[trust|trust]] and blame, and that has something at stake in the outcome. He proposes a pedagogy that confers real stakes instead of instruction, and reads building, debating, designing and conjuring as four faces of one practice, authorship a student must answer for.
+> **Synthesis:** Bauschard argues that [[generative-ai|generative AI]] is commoditizing the exact cognitive performance [[k-12|schools]] were built to rank, and that the sector's two standard replies, teach the tools and defend human warmth, both lose on their own terms. What cannot be commoditized, he argues, is standing: the status of an entity a community can hold responsible, [[trust|trust]] and blame, and that has something at stake in the outcome. He proposes a pedagogy that confers real stakes instead of instruction, and reads building, debating, designing and conjuring as four faces of one practice, authorship a student must answer for.
 
 *(Conceptual essay: no primary data. This is a self-published argument dated 28 November 2026; every figure it cites is attributed to the study that reports it.)*
 

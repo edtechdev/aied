@@ -1,7 +1,7 @@
 ---
 title: Music Education
 created: "2026-11-16T20:55:00-05:00"
-updated: "2026-12-03T06:35:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -55,7 +55,7 @@ Adaptive systems promise the loop that individual practice cannot supply. [[zhu-
 
 ## Engagement, motivation and the classroom
 
-Classroom studies cluster around motivation rather than achievement. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang and Tang (2026)]] surveyed 850 undergraduate music students at four Chinese universities five times across a semester and modeled classroom engagement, flow and self-perceived musical emotional intelligence as parallel growth processes, which is the strongest design in the cluster and still self-report. [[chatgpt-music-education-junior-high-2026|Weng and Chiang (2026)]] asked 508 Taiwanese junior high students what shaped their attitude to ChatGPT for lyric learning, joining experiential marketing's Sense, Feel, Think, Act and Relate to the [[technology-acceptance-model|technology acceptance model]]. [[middle-school-genai-steam-interactions-2026|Zhao and Li (2026)]] observed twelve eighth-grade students in six collaborative groups across two STEAM modules, one mathematics-and-engineering, one mathematics-and-music, holding the smallest sample and the only direct observation of use.
+Classroom studies cluster around motivation rather than achievement. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang and Tang (2026)]] surveyed 850 [[undergraduate-education|undergraduate]] music students at four Chinese universities five times across a semester and modeled classroom engagement, flow and self-perceived musical emotional intelligence as parallel growth processes, which is the strongest design in the cluster and still self-report. [[chatgpt-music-education-junior-high-2026|Weng and Chiang (2026)]] asked 508 Taiwanese junior high students what shaped their attitude to ChatGPT for lyric learning, joining experiential marketing's Sense, Feel, Think, Act and Relate to the [[technology-acceptance-model|technology acceptance model]]. [[middle-school-genai-steam-interactions-2026|Zhao and Li (2026)]] observed twelve eighth-grade students in six collaborative groups across two STEAM modules, one mathematics-and-engineering, one mathematics-and-music, holding the smallest sample and the only direct observation of use.
 
 **The evidence base is smaller and narrower than the volume of claims suggests.** A systematic review of the field kept ten empirical studies published between 2020 and 2025, nine appraised high on the MMAT, concentrated in Chinese universities and split between two questions rarely asked together: whether AI changes learning, and whether students accept it ([[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]). Almost every outcome is self-reported, and the review's conclusion is conditional: gains appear where the tool is matched to a task that needs it. Acceptance turned on self-efficacy and readiness rather than on measured benefit.
 

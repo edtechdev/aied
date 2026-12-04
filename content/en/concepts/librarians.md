@@ -1,7 +1,7 @@
 ---
 title: "Librarians"
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, academic-integrity, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
@@ -45,7 +45,7 @@ The tension cuts both ways. The cases AI handled worst were credibility question
 
 ## Co-design, partnership, and who pays for verification
 
-Librarians also appear as co-designers rather than service providers. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand, and Fundator]] document Partners for Algorithmic Literacy at Purdue — a six-week student–faculty learning community facilitated by academic librarians, where undergraduates and faculty co-produce AI course [[educational-policy-ai|policies]] and AI-integrated [[group-work|group projects]]. The authors frame it as an alternative to deficit-based narratives about student [[ai-misuse-learning-harm|misuse of AI]], and the SPIRaL program's student reflections show information literacy being relearned: participants initially equated it with source evaluation, then moved toward reading it as a layered scholarly practice tied to [[agency|agency]]. That shift — from checking sources to judging knowledge production — is the one the librarian is positioned to produce.
+Librarians also appear as co-designers rather than service providers. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand, and Fundator]] document Partners for Algorithmic Literacy at Purdue — a six-week student–faculty learning community facilitated by academic librarians, where [[undergraduate-education|undergraduates]] and faculty co-produce AI course [[educational-policy-ai|policies]] and AI-integrated [[group-work|group projects]]. The authors frame it as an alternative to deficit-based narratives about student [[ai-misuse-learning-harm|misuse of AI]], and the SPIRaL program's student reflections show information literacy being relearned: participants initially equated it with source evaluation, then moved toward reading it as a layered scholarly practice tied to [[agency|agency]]. That shift — from checking sources to judging knowledge production — is the one the librarian is positioned to produce.
 
 Two more strands set the limits of the role. [[pearls-epistemic-verification-2026|The PEARLS framework]] names Access, Legitimacy, and Source among its six verification dimensions and notes that verification consumes database access, disciplinary language, and sometimes paid tools — so learners with fewer resources bear a larger burden to prove responsible use, and librarians are named among the parties co-design requires. [[aarc-ai-research-competency-2026|The AARC framework]] makes the instructional goal explicit: verify, cite, and reflect as recurring commitments, assessed through the research process — including detecting fabrication and bias — rather than the product. [[hingle-collaborative-ai-literacy-2025|Hingle and Johri]]'s review shows the same designs libraries already use transfer: group work's benefits for information literacy generalize to [[ai-literacy|AI literacy]] learning, including with [[agentic-ai|AI agents]] as partners.
 

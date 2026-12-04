@@ -1,7 +1,7 @@
 ---
 title: Psychometrically Aware AI
 created: "2026-07-28T16:52:03-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 technology: [llm]
 assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
@@ -39,7 +39,7 @@ As AI systems increasingly score responses, predict difficulty, and provide [[fe
 - **A label can measure more, or less, than it names.** Embedding 12 [[ai-literacy|AI literacy]] instruments' 55 constructs and 272 items surfaced jangle pairs (same label, different measurement) and jingle pairs (different labels, near-identical wording), recovering reliability at r = 0.49, a pre-collection check that construct distinctions survive into item wording ([[ai-literacy-measurement-conceptual-landscape-llm-2026|He et al. (2026)]]).
 - **A reliance scale that refuses outcome anchoring.** Four factors — reflective, cautious, thoughtless and collaborative use — emerged from 800 responses and held across a differently shaped task (CFI = .91), measuring behavior per task moment instead of labeling it good or bad ([[genai-reliance-scale-problem-solving-2026|Hou et al. (2025)]]).
 - **Latent-ability pipelines and standard setting:** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] provide a concrete template for psychometrically aware scoring in a national exam. [[rubrics|rubric]] item scores are never summed directly but fed into an [[item-response-theory|IRT]] model whose latent-ability estimates are cut with the Bookmark standard-setting method into Proficient / Close to Proficiency / Insufficient, with passing requiring at least two Proficient sections and the remaining one at least Close to Proficiency. The authors reproduced that pipeline in automated form (a 67% probability of answering at least 7 rubric items correctly for the lower cut and at least 10 for the upper), letting AI and human item scores be compared against identical decision criteria rather than on raw agreement alone.
-- **A model can look calibrated while mostly predicting one label.** Asking GPT-4o and Gemini 2.0 Flash to infer learning-style dimensions from 153 undergraduates' dialogues produced moderate accuracy that per-class recall showed was dominant-label prediction, with Intuitive and Global learners under-identified and few-shot [[prompt-engineering|prompting]] sometimes amplifying the bias rather than removing it ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi and Robb (2026)]]).
+- **A model can look calibrated while mostly predicting one label.** Asking GPT-4o and Gemini 2.0 Flash to infer learning-style dimensions from 153 [[undergraduate-education|undergraduates]]' dialogues produced moderate accuracy that per-class recall showed was dominant-label prediction, with Intuitive and Global learners under-identified and few-shot [[prompt-engineering|prompting]] sometimes amplifying the bias rather than removing it ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi and Robb (2026)]]).
 
 ## Connections
 

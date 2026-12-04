@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: Constructivism
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
@@ -106,4 +106,4 @@ Constructivism also shapes how AI literacy itself is taught. If knowledge is con
 
 - **"You can detect constructivist teaching from the questions asked."** A DeBERTa classifier **classified factual knowledge-transmitter questions at 96.67% precision but facilitator questions at only 78.79%**, and **every model confused the two higher-order roles**. The construct that matters most is the one automated detection handles worst.
 - **"Surface features of a lesson reveal its pedagogy."** The classifier's failure is not an implementation detail. Facilitator and constructivist roles are the hard cases precisely because they are defined by what the teacher does with the learner's thinking, and that relation is not recoverable from the question text alone.
-- **"Constructivism means the teacher does not explain."** The theory locates learning in the learner's construction from experience, which is compatible with direct instruction. Treating it as a prohibition on telling misreads both the theory and the evidence on worked examples.
+- **"Constructivism means the teacher does not explain."** The theory locates learning in the learner's construction from experience, which is compatible with direct instruction. Treating it as a prohibition on telling misreads both the theory and the evidence on [[worked-examples|worked examples]].

@@ -1,7 +1,7 @@
 ---
 title: AI Avatars and Synthetic Instructors
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -41,7 +41,7 @@ The material is organized by role: which role the synthetic human occupies, what
 
 ## Six roles a synthetic human can occupy
 
-**Instructor on screen.** A cloned presenter delivers recorded video. In a large online undergraduate course, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] rendered three domain-tailored variants of each topic with a HeyGen avatar cloned from the instructor, reviewed before publication, and pushed to the LMS.
+**Instructor on screen.** A cloned presenter delivers recorded video. In a large online [[undergraduate-education|undergraduate]] course, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] rendered three domain-tailored variants of each topic with a HeyGen avatar cloned from the instructor, reviewed before publication, and pushed to the LMS.
 
 **Tutor or pedagogical agent.** [[elevate-genai-virtual-tutors|ELEVATE]] builds a 3D avatar tutor that runs entirely on local hardware, with a teacher-facing layer controlling persona, voice, stance and pacing. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] describes the same role in immersive media: an agent that guides, questions and explains.
 

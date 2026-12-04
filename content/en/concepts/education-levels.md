@@ -1,7 +1,7 @@
 ---
 title: "Levels of Education"
 created: "2026-09-20T13:08:39-04:00"
-updated: "2026-11-15T06:45:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -32,7 +32,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 The `level` metadata field names the band of education a source is about — bands, not ages: **preschool**, **primary education**, **middle school**, **secondary**, **K-12**, **higher ed**, **undergraduate**, **graduate**, **adult learning**, **special education**. Some name a stage of schooling, two name the very different halves of university study, and two name a [[learners|learner population]] rather than a stage. A source can carry several bands at once. Teacher education is not a band: it is a professional field, tagged under [[discipline-specific-aied|discipline]] because it runs through undergraduate and graduate study (preservice) and through k 12 and adult learning (in-service).
 
-The band pages do the deep work and belong with any reading of the field. Within the school years: [[early-childhood-elementary-ai-education|early childhood education]] (preschool and the first years), [[primary-education|primary education]] (roughly ages 5 to 11), and [[secondary-education|secondary education]] (middle and high school together), with [[k-12]] holding the cross-cutting findings. Within university study: [[higher-ed|higher education]] as the umbrella, [[undergraduate-education|undergraduate education]] for coursework under external judgment, and [[graduate-education|graduate education]] for supervision, research training and professional programs. Outside the two ladders: [[adult-learning|adult learning]], [[vocational-education|vocational education]], [[special-education|special education]] and [[teacher-education|teacher education]].
+The band pages do the deep work and belong with any reading of the field. Within the school years: [[early-childhood-elementary-ai-education|early childhood education]] (preschool and the first years), [[primary-education|primary education]] (roughly ages 5 to 11), and [[secondary-education|secondary education]] (middle and high school together), with [[k-12]] holding the cross-cutting findings. Within university study: [[higher-ed|higher education]] as the umbrella, [[undergraduate-education|undergraduate education]] for coursework under external judgment, and [[graduate-education|graduate education]] for supervision, research training and [[professions-education|professional programs]]. Outside the two ladders: [[adult-learning|adult learning]], [[vocational-education|vocational education]], [[special-education|special education]] and [[teacher-education|teacher education]].
 
 ## What distinguishes one band from another
 

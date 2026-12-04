@@ -1,7 +1,7 @@
 ---
 title: Rubrics
 created: "2026-11-22T11:02:33-05:00"
-updated: "2026-11-30T08:22:50-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -78,7 +78,7 @@ The rubric's own granularity sets the ceiling: across 39,500 essays and 144 rubr
 
 Agreement among markers certifies the rubric's usability, not its equivalence to the instrument it replaced. Five lecturers in an EAP standardization meeting marked the same five scripts with a ChatGPT-drafted rubric their team had [[human-in-the-loop-ai|rewritten]], reporting an intraclass correlation of 0.935; the scripts were chosen to span the mark range, and no lecturer used the rubric the module would otherwise have set. The draft's own failure was a band scale separated by quantity rather than quality, so a script developing two ideas well scored like one developing six thinly — the revision, not the model, is what the agreement measures ([[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang and Wang, 2026]]).
 
-Analytic structure is not a reliability guarantee. In a five-dimension comparison of twenty undergraduate engineering essays, two trained assessors working from the same rubric and calibration agreed at 0.471 on critical thinking and 0.706 on information literacy, while the pooled intraclass correlation read 0.784, good overall agreement resting on a dimension that fell below the authors' own threshold. The dimension the markers could not share carried the cohort difference the paper treats as a finding. Splitting a rubric into dimensions buys diagnosis and costs comparability, so the cell-level coefficient belongs beside the cell-level score as [[assessment-validity|validity evidence]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang et al., 2025]]).
+Analytic structure is not a reliability guarantee. In a five-dimension comparison of twenty [[undergraduate-education|undergraduate]] engineering essays, two trained assessors working from the same rubric and calibration agreed at 0.471 on critical thinking and 0.706 on information literacy, while the pooled intraclass correlation read 0.784, good overall agreement resting on a dimension that fell below the authors' own threshold. The dimension the markers could not share carried the cohort difference the paper treats as a finding. Splitting a rubric into dimensions buys diagnosis and costs comparability, so the cell-level coefficient belongs beside the cell-level score as [[assessment-validity|validity evidence]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang et al., 2025]]).
 
 ## Exemplars, anchor papers and norming
 

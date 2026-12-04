@@ -25,7 +25,7 @@ ai_assist:
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Traberg and colleagues interviewed 15 Norwegian university students about how [[generative-ai|generative AI]] moved from occasional help to routine practice, and describe a self-reinforcing loop rather than a single decision to depend on it. Academic friction made the tool attractive; repeated useful assistance lowered the deliberation before the next use; and recurrent AI-assisted practice changed how students experienced working without it. Two themes in their analysis are the counterweight — students drawing lines around what they would delegate, and efforts to protect what they called their thinking self. The design implication is that reliance is not a trait to screen for but a trajectory set by how often the tool is available when work gets hard.
+> **Synthesis:** Traberg and colleagues interviewed 15 Norwegian [[higher-ed|university]] students about how [[generative-ai|generative AI]] moved from occasional help to routine practice, and describe a self-reinforcing loop rather than a single decision to depend on it. Academic friction made the tool attractive; repeated useful assistance lowered the deliberation before the next use; and recurrent AI-assisted practice changed how students experienced working without it. Two themes in their analysis are the counterweight — students drawing lines around what they would delegate, and efforts to protect what they called their thinking self. The design implication is that reliance is not a trait to screen for but a trajectory set by how often the tool is available when work gets hard.
 
 ## Key Findings
 

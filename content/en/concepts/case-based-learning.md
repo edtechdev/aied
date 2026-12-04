@@ -1,7 +1,7 @@
 ---
 title: Case-Based Learning
 created: "2026-11-07T09:26:35-05:00"
-updated: "2026-11-19T13:45:26-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -49,7 +49,7 @@ The third distinction is among case formats. A full narrative case can run for p
 
 ## Why cases work
 
-Cases are a bridge from abstract knowledge to situated judgment. They give learners a context in which concepts have consequences, and they make [[prior-knowledge|prior knowledge]] visible: students have to notice what the case affords, what it leaves ambiguous, and which principles apply. In professional education, that is the point. [[legal-education|Legal education]] uses cases and Socratic dialogue to teach students to read authority, distinguish holdings, and reason from precedent. Business education uses cases to practice analysis under uncertainty, often with a decision that has no single right answer. Health professions education uses clinical cases to rehearse diagnosis, management, and communication before real patients are at risk.
+Cases are a bridge from abstract knowledge to situated judgment. They give learners a context in which concepts have consequences, and they make [[prior-knowledge|prior knowledge]] visible: students have to notice what the case affords, what it leaves ambiguous, and which principles apply. In professional education, that is the point. [[legal-education|Legal education]] uses cases and Socratic dialogue to teach students to read authority, distinguish holdings, and reason from precedent. Business education uses cases to practice analysis under uncertainty, often with a decision that has no single right answer. Health [[professions-education|professions education]] uses clinical cases to rehearse diagnosis, management, and communication before real patients are at risk.
 
 The mechanism is not simply "real-world examples." A case can be realistic and still teach very little if the discussion never asks students to discriminate, justify, or compare. The stronger designs use cases to create a problem space before explanation, which is the link to [[productive-failure|productive failure]]: students attempt a case, encounter the limits of their current model, and then receive instruction that addresses the gap. Contrasting cases sharpen this further. When two cases differ on a feature that matters, learners can see the feature rather than the surface story. The existing study of a three-week GenAI course for 78 ethnic minority preparatory students used [[teacher-role|teacher]] modeling with contrasting cases to move students from efficient copying toward critical co-creation ([[scaffolding-critical-engagement-genai-minority-students|Wang et al., 2026]]). That is a case-comparison design, not a test of case-based learning in law or business, but it shows the mechanism in a real classroom.
 

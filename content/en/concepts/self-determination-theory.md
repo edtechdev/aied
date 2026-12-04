@@ -1,7 +1,7 @@
 ---
 title: Self-Determination Theory
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-30T08:22:14-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -50,7 +50,7 @@ A single-site interview study of fifteen people at one UK university, eight staf
 
 Autonomy, not ease, carried the motivational gain here. A three-arm [[rct|RCT]] found that a hint-withholding tutor, which kept learners building their own solution, was the only arm to raise intrinsic motivation (2.82 vs 2.42), while unrestricted ChatGPT, which supplies the answer, did not (2.64, p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
 
-A configurational test sharpens the point: among 498 medical undergraduates, GAI use was only weakly associated with need satisfaction (β = 0.155) and proved unnecessary for high engagement, while competence need satisfaction was the core condition in the strongest configuration ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
+A configurational test sharpens the point: among 498 medical [[undergraduate-education|undergraduates]], GAI use was only weakly associated with need satisfaction (β = 0.155) and proved unnecessary for high engagement, while competence need satisfaction was the core condition in the strongest configuration ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 
 At the collective level, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] classified 18 ChatGPT-4o-mediated mathematical modeling activities against collective autonomy, competence and relatedness, alongside [[sociocultural-learning|socially shared regulation]] features. ChatGPT-4o was judged effective for competence and autonomy but limited on relatedness, and few activities directly targeted it.
 

@@ -1,7 +1,7 @@
 ---
 title: Differential Effects Across Learner Groups
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -107,7 +107,7 @@ This strand is small in article count and strong in mechanism, because the evide
 
 Disciplinary background is a further differential axis: the same tool can distribute its benefit unevenly across fields rather than across student demographics.
 
-- **A tool can engage one discipline and disengage another.** In a two-week quasi-experiment with 130 undergraduates on mixed-discipline teams, [[generative-ai|ChatGPT]] raised physical [[student-engagement|engagement]] for STEM students and lowered it for non-STEM students (Q = 9.87, p < .05), and notes written without ChatGPT scored higher on diversity and integration of disciplinary ideas ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
+- **A tool can engage one discipline and disengage another.** In a two-week quasi-experiment with 130 [[undergraduate-education|undergraduates]] on mixed-discipline teams, [[generative-ai|ChatGPT]] raised physical [[student-engagement|engagement]] for STEM students and lowered it for non-STEM students (Q = 9.87, p < .05), and notes written without ChatGPT scored higher on diversity and integration of disciplinary ideas ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
 
 ## Where the evidence is missing
 

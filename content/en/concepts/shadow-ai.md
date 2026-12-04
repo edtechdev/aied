@@ -1,7 +1,7 @@
 ---
 title: Shadow AI
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-11-30T08:22:14-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -86,7 +86,7 @@ The fourth is to treat [[ai-literacy|AI literacy]] as a control, not a [[curricu
 
 ## Implications for Practice
 
-Faculty developers can publish the sanctioned path with worked examples, in the language of teaching rather than procurement. The teachers in the district study asked for rules, a vetted list, examples and time; none of those requires a new platform. An approval route that takes a week is long enough for a new model to ship, so the useful target is days.
+Faculty developers can publish the sanctioned path with [[worked-examples|worked examples]], in the language of teaching rather than procurement. The teachers in the district study asked for rules, a vetted list, examples and time; none of those requires a new platform. An approval route that takes a week is long enough for a new model to ship, so the useful target is days.
 
 Instructors can adopt the habits the careful users in that study already had. Redact student names before pasting anything, use an institutional account so the record can be audited, and treat generated text as a draft to check rather than an authority to cite.
 

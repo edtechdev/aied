@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Kelsall and Preece review how [[generative-ai|generative artificial intelligence]] is entering forensic science education, weighing pedagogical gains against risks that matter when the eventual product is evidence. The evidence assembled comes almost entirely from general higher education and adjacent STEM fields: global survey percentages, single studies of report writing and quiz generation, and UK policy guidance. Forensic-specific empirical work is absent. The review’s most useful move is to relocate the problem from cheating to authorship, since an expert witness must defend every sentence of a statement in court and a model can supply sentences no student can defend. It recommends [[ai-literacy|AI literacy]], assessment redesign and co-created rules.
+> **Synthesis:** Kelsall and Preece review how [[generative-ai|generative artificial intelligence]] is entering forensic [[science-education|science education]], weighing pedagogical gains against risks that matter when the eventual product is evidence. The evidence assembled comes almost entirely from general [[higher-ed|higher education]] and adjacent STEM fields: global survey percentages, single studies of report writing and quiz generation, and UK policy guidance. Forensic-specific empirical work is absent. The review’s most useful move is to relocate the problem from cheating to authorship, since an expert witness must defend every sentence of a statement in court and a model can supply sentences no student can defend. It recommends [[ai-literacy|AI literacy]], assessment redesign and co-created rules.
 
 ## Key Findings
 

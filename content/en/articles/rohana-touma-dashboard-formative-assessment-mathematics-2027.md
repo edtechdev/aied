@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Three mid-career Israeli mathematics teachers, graduates of the same year-long professional development program, taught the same open-ended modeling task on the same platform with the same dashboard. What differed was what they did with it. One ran whole-class verification, one handed the testing to students, one validated on their behalf. The dashboard's distinguishing feature was not display but editability: it let the teacher alter a submission and project the result, inserting a counter-example the student had not thought of. Rohana-Touma and Olsher argue that this editability is what moves a [[learning-analytics|learning analytics]] display from insight into [[formative-assessment|formative assessment]].
+> **Synthesis:** Three mid-career Israeli [[math-education|mathematics]] teachers, graduates of the same year-long professional development program, taught the same open-ended modeling task on the same platform with the same dashboard. What differed was what they did with it. One ran whole-class verification, one handed the testing to students, one validated on their behalf. The dashboard's distinguishing feature was not display but editability: it let the teacher alter a submission and project the result, inserting a counter-example the student had not thought of. Rohana-Touma and Olsher argue that this editability is what moves a [[learning-analytics|learning analytics]] display from insight into [[formative-assessment|formative assessment]].
 
 ## Key Findings
 

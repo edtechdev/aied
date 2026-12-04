@@ -1,7 +1,7 @@
 ---
 title: Social Science Education
 created: "2026-11-16T22:30:00-05:00"
-updated: "2026-11-24T18:30:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -53,7 +53,7 @@ The honest reading is that this cluster knows more about how AI is being used in
 
 ## Where the cluster is thin
 
-**Psychology: sampled more often than studied.** The discipline now has its own page, [[psychology-education|psychology education]], because it carries more course-level evidence than the rest of the cluster combined. What follows is the cluster-level summary and the reason it exists. Most psychology evidence comes from studies that recruit psychology students as convenient participants rather than examine the psychology curriculum. Four exceptions look at the course itself. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond and Nicholls]] replaced peer assessment in a second-year psychology "Media Assignment" with ChatGPT, in a task that turns a published article into a media release and video. [[ai-tutor-statistical-programming-adoption-2026|Préau and colleagues]] deployed "R-Tutor" across a semester-long R programming course for psychology undergraduates at Tübingen, preregistered and longitudinal.
+**Psychology: sampled more often than studied.** The discipline now has its own page, [[psychology-education|psychology education]], because it carries more course-level evidence than the rest of the cluster combined. What follows is the cluster-level summary and the reason it exists. Most psychology evidence comes from studies that recruit psychology students as convenient participants rather than examine the psychology curriculum. Four exceptions look at the course itself. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond and Nicholls]] replaced peer assessment in a second-year psychology "Media Assignment" with ChatGPT, in a task that turns a published article into a media release and video. [[ai-tutor-statistical-programming-adoption-2026|Préau and colleagues]] deployed "R-Tutor" across a semester-long R programming course for psychology [[undergraduate-education|undergraduates]] at Tübingen, preregistered and longitudinal.
 
 Two more test what psychology students know and how they judge. [[mental-health-literacy-students-llms-2026|Richter and colleagues]] put 30 mental-health statements to 150 psychology students, and to four LLMs across 80 runs each. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed and colleagues]] tested whether AI literacy predicts applied ethical judgment across 531 undergraduates, using six vignettes.
 

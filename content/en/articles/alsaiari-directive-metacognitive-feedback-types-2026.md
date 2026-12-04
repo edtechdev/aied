@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Alsaiari and colleagues ran a semester-long [[rct|randomized controlled trial]] with 329 students in an introductory design and programming course, assigning each one to AI-generated [[feedback|feedback]] that was directive, metacognitive, or a blend of both, then logging what students did next. Hybrid feedback drew the most revision at 27.5%, directive 21.1%, and metacognitive 12.1%, while time on task, self-rated confidence, and the quality of the revised resource did not differ across groups. More revision did not mean better work.
+> **Synthesis:** Alsaiari and colleagues ran a semester-long [[rct|randomized controlled trial]] with 329 students in an introductory design and [[cs-education|programming]] course, assigning each one to AI-generated [[feedback|feedback]] that was directive, metacognitive, or a blend of both, then logging what students did next. Hybrid feedback drew the most revision at 27.5%, directive 21.1%, and metacognitive 12.1%, while time on task, self-rated confidence, and the quality of the revised resource did not differ across groups. More revision did not mean better work.
 
 Directive feedback tells a student what to fix. [[metacognition|Metacognitive feedback]] asks the student to work out what to fix. Both can be generated at scale, yet they are rarely compared in the same course, on the same task, with the same students.
 

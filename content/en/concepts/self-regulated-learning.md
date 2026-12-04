@@ -2,7 +2,7 @@
 connected_resources: [process-feedback]
 title: Self-Regulated Learning
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-03T09:17:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, llm, personalized-learning]
@@ -53,7 +53,7 @@ A later review of 41 ESL/EFL studies counts coverage by Zimmerman phase rather t
 
 Crucially, SRL around AI is shaped by *perception* as well as behavior: [[yilmaz-genai-feedback-srl-online-higher-ed-2026|Yilmaz et al.]] demonstrate that whether students perceive feedback as coming from AI or a human significantly affects their self-regulated learning and revision behavior — a reminder that the social framing of AI, not just its content, changes how learners regulate around it.
 
-One failure mode sits before regulation begins: GenAI-assisted learning procrastination — unnecessary delay in starting GenAI-supported work despite a genuine intention to use it. Among 1,243 Chinese undergraduates, more frequent GenAI use went with less of it (β = −0.195), and learning GenAI anxiety strengthened the intention-delay link ([[genai-learning-procrastination-planned-behavior-2026|Li et al. (2026)]]).
+One failure mode sits before regulation begins: GenAI-assisted learning procrastination — unnecessary delay in starting GenAI-supported work despite a genuine intention to use it. Among 1,243 Chinese [[undergraduate-education|undergraduates]], more frequent GenAI use went with less of it (β = −0.195), and learning GenAI anxiety strengthened the intention-delay link ([[genai-learning-procrastination-planned-behavior-2026|Li et al. (2026)]]).
 
 Where GenAI enters the cycle decides its effect: mapping Zimmerman's forethought, performance, and reflection phases onto AI-mediated environments, a co-agency framework argues the point of entry determines whether the tool amplifies or erodes the learner's sense of control, and that offloading supports transformative learning only when the decision is intentional rather than routine ([[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]).
 

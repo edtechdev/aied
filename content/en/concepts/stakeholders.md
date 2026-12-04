@@ -1,7 +1,7 @@
 ---
 title: Stakeholders
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
@@ -44,7 +44,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## Identity across audiences
 
-A common thread across these stakeholders is **identity** — the sense of who one is and is becoming in relation to AI and to the domain. Identity is distributed across audiences rather than belonging to any single group.
+A common thread across these stakeholders is **identity** — the sense of who one is and is becoming in relation to AI and to the domain. Identity is distributed across audiences rather than [[belonging|belonging]] to any single group.
 
 - **Learner identity** — the evolving disciplinary, professional, creative, and academic identity of students ([[learner-identity|learner identity]]). It is distinct from, but causally connected to, [[agency|agency]]: agency is the [[situated-learning|situated]] capacity to act, while identity is the durable sense of self that accumulates from agentic acts and is threatened by authorship loss and competence doubt under AI.
 - **Teacher identity** — the professional self-understanding of educators ([[teacher-role|teacher role]]), reshaped by AI as a question of purpose and role rather than skills alone (see [[laidlaw-genai-identity-crisis-faculty-2026|GenAI as identity crisis]]).

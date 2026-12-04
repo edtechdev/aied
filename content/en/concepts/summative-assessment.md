@@ -1,7 +1,7 @@
 ---
 title: Summative Assessment
 created: "2026-08-19T17:30:00-04:00"
-updated: "2026-11-30T08:22:50-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -69,7 +69,7 @@ The assessment literature consistently emphasizes that [[assessment|assessment]]
 - **Automated scoring needs psychometric scrutiny:** using LLMs to grade high-stakes exams requires evaluation of reliability, fairness, and validity, not just accuracy.
 - Grading error is also grade-dependent: across 32 public-health exam submissions, the LLMs avoided the scale's ends — no E or F appeared in fast mode — while the best model matched the human grade exactly on 50.0% and within ±1 grade on 90.6% ([[llm-grading-assistants-public-health-2026|Brevik et al. (2026)]]).
 - **AI can also generate exams:** AI-assisted exam and task generation is an emerging summative-design application that itself needs quality evaluation.
-- **Reconsider grading purpose, not just format.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]] critique traditional summative, norm-referenced grading for encouraging superficial, fragmented learning, giving students little control or transparency, harming intrinsic [[motivation|motivation]], fueling stress and [[well-being|anxiety]], and perpetuating inequities while largely assessing recall rather than real-world application. They position reassessment, [[mastery-learning|standards-based grading]], and ungrading as grading-focused innovations that can soften summative-heavy practice, while acknowledging these remain marginal in [[business-education|management education]] because of normative barriers — grading on a curve, external signaling (rankings, internships, accreditation), and students' instrumental mindset — and recommend incremental experimentation with institutional support.
+- **Reconsider grading purpose, not just format.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]] critique traditional summative, norm-referenced grading for encouraging superficial, fragmented learning, giving students little control or transparency, harming intrinsic [[motivation|motivation]], fueling stress and [[well-being|anxiety]], and perpetuating inequities while largely assessing recall rather than real-world application. They position reassessment, [[mastery-learning|standards-based grading]], and ungrading as grading-focused innovations that can soften summative-heavy practice, while acknowledging these remain marginal in [[business-education|management education]] because of normative barriers — grading on a curve, external signaling (rankings, internships, accreditation), and students' instrumental [[mindset|mindset]] — and recommend incremental experimentation with institutional support.
 
 ## Common Misconceptions
 

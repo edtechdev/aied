@@ -1,7 +1,7 @@
 ---
 title: Adaptive Learning
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-02T10:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
@@ -76,7 +76,7 @@ Adaptive learning is frequently conflated with [[personalized-learning|personali
 - **Correctness-based adaptivity can stop practice too early.** [[deceptive-overgeneralization-adaptive-learning-2026|An, McLaren, and Stamper (2026)]] found that adaptive systems inferring mastery from correctness risk terminating practice before learners encounter contexts where the learned action should be withheld — leaving deceptive overgeneralization undetected. They recommend including "do-not-act" detector tasks before mastery stopping rules trigger, so adaptation tests conditional understanding (knowing when to withhold an action), not only correctness.
 
 - **A mastery streak is not durable learning.** In a 6,000-student middle-school field experiment, an AI-supported three-correct-in-a-row mastery rule raised platform-defined attainment by roughly 28.7 percentage points without improving a delayed test a week later, so mastery metrics need validating against delayed learning rather than standing in for it ([[making-ai-tutoring-productive-mastery-math-2026|Oreopoulos et al. (2026)]]).
-- **Adapt the *type* of cognitive engagement, not only the difficulty.** [[adaptive-scaffolding-cognitive-engagement-its|Tithi et al. (2026)]] found BKT and deep-RL policies assigning guided (active) or buggy (constructive) worked examples both beat random assignment in a 113-student logic tutor (posttest 72.3 and 72.5 vs 65.7), with BKT serving low [[prior-knowledge|prior knowledge]] students best and DRL the high.
+- **Adapt the *type* of cognitive engagement, not only the difficulty.** [[adaptive-scaffolding-cognitive-engagement-its|Tithi et al. (2026)]] found BKT and deep-RL policies assigning guided (active) or buggy (constructive) [[worked-examples|worked examples]] both beat random assignment in a 113-student logic tutor (posttest 72.3 and 72.5 vs 65.7), with BKT serving low [[prior-knowledge|prior knowledge]] students best and DRL the high.
 
 - **More feedback is not better feedback.** In an eight-week adaptive stochastics course (194 students), directive, informative and transformative feedback were taken up differently, and transformative feedback was associated with cognitive overload rather than better regulation — adaptivity has to match the learner's phase and need, not maximize feedback density ([[mejeh-fromm-srl-adaptive-learning-feedback-2026|Mejeh & Fromm (2026)]]).
 

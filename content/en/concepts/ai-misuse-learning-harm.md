@@ -1,7 +1,7 @@
 ---
 title: AI Misuse and Learning Harm
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
@@ -51,7 +51,7 @@ The core concept, articulated in [[genai-performance-vs-learning|Yan et al. (202
 
 ## Dependency as a pathway to burnout
 
-Misuse harms more than achievement. A survey of 276 Chinese undergraduates
+Misuse harms more than achievement. A survey of 276 Chinese [[undergraduate-education|undergraduates]]
 ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) modeled AI dependency as the mediator between
 protective learner resources and learning burnout, and found it carried the entire effect: [[self-efficacy|academic self-efficacy]]
 and, more weakly, [[teacher-role|teacher]] support both reduced AI dependency, which in turn predicted burnout. Both indirect paths

@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: Socratic Method
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-26T13:42:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -81,7 +81,7 @@ In [[medical-education|clinical]]-interview training, [[ai-standardized-patient-
 
 Fidelity is not guaranteed by configuration: a purpose-configured ISLE facilitator restored the test-before-prediction order students had inverted, yet when pressed to "just tell us" which can weighed more it produced mass values no one had measured, crossing from questioning into fabricating data ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] mapped an eight-step GenAI Socratic workflow in one undergraduate course and found 22 of 45 reflections contained explicit metacognitive language, while step ratings were high; no learning outcome was measured.
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] mapped an eight-step GenAI Socratic workflow in one [[undergraduate-education|undergraduate]] course and found 22 of 45 reflections contained explicit metacognitive language, while step ratings were high; no learning outcome was measured.
 
 ## Research evidence
 

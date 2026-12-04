@@ -1,7 +1,7 @@
 ---
 title: Engineering Education
 created: "2026-08-17T10:45:00-04:00"
-updated: "2026-12-03T09:17:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -42,7 +42,7 @@ Engineering education research is distinctive because it sits at the intersectio
 
 - **Students' own metaphors exceed what the tools deliver:** [[ai-engineering-education-balancing-act|Kudina (2026)]] found 100 engineering students most valued LLMs for writing support, conceptual clarification and coding, yet framed them as "oracle" and "tutor" — authority and [[personalized-learning|personalization]] a probabilistic text generator cannot supply, a "cruel optimism" that depends on verification skills students are still building.
 
-- **Embed AI in the discipline, not beside it:** a project-based thermal-engineering [[curriculum-design|curriculum]] folded machine learning into existing thermal topics across introductory, application and advanced levels rather than adding computer-science courses, and undergraduates meeting only minimal entry requirements produced weaker projects than graduate peers ([[mechanical-engineering-ai-curriculum-2026|Li et al. (2026)]]).
+- **Embed AI in the discipline, not beside it:** a project-based thermal-engineering [[curriculum-design|curriculum]] folded machine learning into existing thermal topics across introductory, application and advanced levels rather than adding computer-science courses, and [[undergraduate-education|undergraduates]] meeting only minimal entry requirements produced weaker projects than graduate peers ([[mechanical-engineering-ai-curriculum-2026|Li et al. (2026)]]).
 - **[[intelligent-tutoring|AI tutoring]] and feedback for [[quantitative-research|quantitative]] engineering courses:** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin et al. (2026)]] introduce Arthur, an AI teaching assistant that delivers real-time, personalized feedback on Calculated Formula Questions in an undergraduate Engineering Economics course — a domain where pen-and-paper, unstructured solutions have blocked prior AI support. Its full life-cycle pipeline (curating previously graded handwritten submissions, random-masking [[machine-learning|data augmentation]], per-question XGBoost diagnosis backbones, and a dialogue-based question-bank web interface) offers a scalable pathway for [[ai-feedback-quality|AI feedback]] across engineering courses that lack structured digital data, and the framework is designed to generalize to CFQs in other engineering disciplines.
 - **Prompt-constrained tutoring can move students from fixes to mechanisms.** In a single-arm design-based study, 18 final-year engineering students working with a Socratic-prompted assistant shifted toward root-cause explanations in renewable-energy scenarios, with no comparison condition or retention test ([[chiguer-re-tutor-engineering-diagnostic-reasoning-2026|Chiguer et al., 2026]]).
 

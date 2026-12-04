@@ -1,7 +1,7 @@
 ---
 title: Deskilling
 created: "2026-11-28T16:29:16-05:00"
-updated: "2026-12-04T09:55:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -90,7 +90,7 @@ The tool does not set the direction; the interaction mode does. In a survey of 5
 
 Two mechanisms are testable rather than aspirational. Making the consequence visible before each choice cut offloading and raised later unaided success, which turns the decision itself into the lesson. Requiring a specific ask is the other: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] intervenes only when a question is too vague, and defines targeted [[help-seeking|help-seeking]] by the knowledge component a student needs and the scaffold type they want.
 
-One caution belongs here. [[hahn-ai-worked-examples-physics-undergraduate-2026|A chatbot-delivered intelligent worked example]] in an undergraduate electrodynamics course produced no learning advantage over a static one; only usability rose. "AI-supported" is not by itself the active ingredient.
+One caution belongs here. [[hahn-ai-worked-examples-physics-undergraduate-2026|A chatbot-delivered intelligent worked example]] in an [[undergraduate-education|undergraduate]] electrodynamics course produced no learning advantage over a static one; only usability rose. "AI-supported" is not by itself the active ingredient.
 
 ## Using AI well is a skill that has to be taught
 

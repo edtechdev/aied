@@ -1,7 +1,7 @@
 ---
 title: Teaching
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-02T03:50:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -147,7 +147,7 @@ The evidence converges on a set of concrete adaptations:
 
 **Plan for the delivery medium.** Adaptation is not medium-neutral: [[online-teaching-and-learning|online teaching]] with AI multiplies both the opportunities (scalable [[personalized-learning|personalization]], always-on support) and the risks (integrity, offloading). Design the AI wrapper as deliberately in online as in face-to-face contexts.([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al., 2026]])
 
-**Reply to the thread, not to every post.** Visible presence was the external factor students credited most in four focus groups with 26 STEM undergraduates, and the pattern they described was an instructor who pushes discussion, asks students to respond to each other, then replies later in the week ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]). Bounded presence at the thread level was enough; replying to each post was not what earned the credit.
+**Reply to the thread, not to every post.** Visible presence was the external factor students credited most in four focus groups with 26 STEM [[undergraduate-education|undergraduates]], and the pattern they described was an instructor who pushes discussion, asks students to respond to each other, then replies later in the week ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]). Bounded presence at the thread level was enough; replying to each post was not what earned the credit.
 
 **Decide what to automate and what to keep human.** A framework for AI-mediated online teaching treats social presence as a design criterion rather than an outcome: three risks — task automation displacing engagement, diminished empathy, and a drift toward efficiency-led decisions — reinforce one another, and a five-step evaluate–identify–adjust–test–refine loop turns that into a routine. The instructor's added responsibility is judging which relational work a tool may take and which requires a person ([[dyer-social-presence-literacy-ai-2026|Dyer et al., 2026]]).
 

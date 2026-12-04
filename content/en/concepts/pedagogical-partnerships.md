@@ -1,7 +1,7 @@
 ---
 title: "Pedagogical Partnerships"
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-11-30T08:22:14-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -76,7 +76,7 @@ Pedagogical partnership is related to but distinct from several neighboring conc
 
 ## Key research themes
 
-- Whether and how partnership improves [[learning-gains|learning outcomes]], [[student-engagement|student engagement]], [[motivation|motivation]], and a sense of belonging.
+- Whether and how partnership improves [[learning-gains|learning outcomes]], [[student-engagement|student engagement]], [[motivation|motivation]], and a [[belonging|sense of belonging]].
 - The relational conditions — trust, psychological safety, dialogue, shared responsibility — required to bring partnerships about and sustain them.
 - How AI both enables and complicates partnership: as students co-design AI tools and policies, and as deficit narratives around AI threaten the trust partnership depends on.
 - Equity in partnership: which students get to participate, whose voices are centered, and how whole-class vs. selective forms distribute benefit.

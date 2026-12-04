@@ -1,7 +1,7 @@
 ---
 title: "Information Technology Education"
 created: "2026-09-17T14:06:00-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -43,7 +43,7 @@ What is distinctive about AI in this field is that the same technology is both t
 ## Assessment and the learner side of IT AI use
 
 - **Learner questions as diagnostic signals.** Lee, Atif, and Kang classified 434 authentic student queries from 12 IT courses into three [[constructivist|constructivism]] instructional roles — knowledge transmitter, facilitator, and co-learner — reaching consensus labeling with [[human-in-the-loop-ai|human-in-the-loop]] review (Fleiss' kappa 0.60 rising to 0.83) and augmenting the set to 582 balanced questions ([[lee-learner-question-types-ai-education-2026|Lee et al., 2026]]). The per-class results were uneven: DeBERTa scored 86.36% accuracy and 96.67% precision on factual questions, facilitator precision slid to 78.79%, and a fine-tuned BERT showed 92.00% recall but only 74.19% precision on co-learner items. Errors came from conceptual similarity between roles, ambiguous learner intent, and domain phrasing misread as cognitive depth; the authors warn that augmentation may have introduced lexical shortcuts, and the 11-student, IT-only sample cannot yet generalize to other fields.
-- **Wide but shallow mental models.** From 64 usable concept maps drawn from 86 undergraduates in a required technology-ethics course, five mental-model categories emerged: technical-process based, educational-tool based, transitional, consequence-aware, and integrated ([[student-mental-models-genai|Ganguly et al., 2026]]). Every map showed declarative knowledge, 25 showed procedural, 17 conditional, and only 9 integrated all three. Technical and social-regulatory clusters sat far apart, which the authors read as [[ai-literacy|AI literacy]] and [[ethics|ethical]] awareness developing separately; integrity-centered guidelines, they argue, address only one dimension of how students conceptualize the tool.
+- **Wide but shallow mental models.** From 64 usable concept maps drawn from 86 [[undergraduate-education|undergraduates]] in a required technology-ethics course, five mental-model categories emerged: technical-process based, educational-tool based, transitional, consequence-aware, and integrated ([[student-mental-models-genai|Ganguly et al., 2026]]). Every map showed declarative knowledge, 25 showed procedural, 17 conditional, and only 9 integrated all three. Technical and social-regulatory clusters sat far apart, which the authors read as [[ai-literacy|AI literacy]] and [[ethics|ethical]] awareness developing separately; integrity-centered guidelines, they argue, address only one dimension of how students conceptualize the tool.
 - **Rules known, compliance uncertain.** A survey of 151 undergraduates in Business Information Systems and E-Government programs found most students actively using GenAI but over half unsure whether their usage complied with institutional regulation, with only weak to moderate associations between [[regulation|regulatory]] awareness and actual behavior, and reliance mostly on privately accessed tools rather than institutional ones ([[student-regulatory-awareness-genai|Bischof et al., 2026]]). Knowing the rules did not strongly predict what students did.
 
 ## Institutional policy and the governance gap

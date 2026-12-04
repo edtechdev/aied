@@ -1,7 +1,7 @@
 ---
 title: Undergraduate Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -107,7 +107,7 @@ First-year students arrive with habits formed in school and little standing to q
 
 ## Connections
 
-Undergraduate sits between two bands studied with different methods. [[secondary-education]] assumes compulsory attendance, an adult who mediates the tool, and the classroom as the unit of deployment. Undergraduate teaching assumes learners who set their own hours and treats the course as the unit. [[higher-ed]] is the wider frame — [[governance]], [[educational-development|faculty development]], procurement and professional programs — and most evidence on grading accuracy and [[educational-policy-ai|institutional policy]] sits there. [[graduate-education]] shifts the unit of work from coursework to supervised research, where the question becomes judgment. [[education-levels]] sets out the full set of bands.
+Undergraduate sits between two bands studied with different methods. [[secondary-education]] assumes compulsory attendance, an adult who mediates the tool, and the classroom as the unit of deployment. Undergraduate teaching assumes learners who set their own hours and treats the course as the unit. [[higher-ed]] is the wider frame — [[governance]], [[educational-development|faculty development]], procurement and [[professions-education|professional programs]] — and most evidence on grading accuracy and [[educational-policy-ai|institutional policy]] sits there. [[graduate-education]] shifts the unit of work from coursework to supervised research, where the question becomes judgment. [[education-levels]] sets out the full set of bands.
 
 ## Implications for Practice
 

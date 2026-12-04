@@ -26,7 +26,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Zhang-Wu, Lundin, and Lerner (2026) ask what [[ai-literacy|AI literacy]] looks like inside a university writing center, interviewing 15 [[multilingual-learning|multilingual writers]] and 10 consultants at a private research university in the northeastern United States. Students described a practical, workflow-based literacy built on grammar checking, translation, and brainstorming; consultants described an ethical, pedagogical, and institutional one built on plagiarism, authorship, and writing development. The two accounts rarely met, and the authors read that mismatch as reason to make the writing center the place where the two are reconciled.
+> **Synthesis:** Zhang-Wu, Lundin, and Lerner (2026) ask what [[ai-literacy|AI literacy]] looks like inside a [[higher-ed|university]] [[writing-education|writing]] center, interviewing 15 [[multilingual-learning|multilingual writers]] and 10 consultants at a private research university in the northeastern United States. Students described a practical, workflow-based literacy built on grammar checking, translation, and brainstorming; consultants described an ethical, pedagogical, and institutional one built on plagiarism, authorship, and writing development. The two accounts rarely met, and the authors read that mismatch as reason to make the writing center the place where the two are reconciled.
 
 ## Key Findings
 

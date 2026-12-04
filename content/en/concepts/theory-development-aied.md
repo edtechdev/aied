@@ -1,7 +1,7 @@
 ---
 title: Theory Development in AI in Education
 created: "2026-08-22T07:08:19-04:00"
-updated: "2026-11-30T08:20:44-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -41,7 +41,7 @@ A growing cluster of articles explicitly creates new theory for the AI era rathe
 The synthetic position adds a rival bid that does state propositions: it names *synthetic promotion* and *authorial suspension* — a self densely voiced yet un-authored — and predicts a crossover interaction in which a life-decision narrative's rated authorship and coherence move in opposite directions ([[synthetic-position-self-authorship-2026|Du et al. (2026)]]).
 - **Agentivism.** [[yan-agentivism-learning-theory-ai-2026|Yan and Gašević (2026)]] propose Agentivism as a mid-range learning theory for [[human-ai-collaboration|human-AI interaction]], defining learning as durable growth in human capability rather than successful task completion with AI, and specifying four mechanisms: delegated agency, epistemic monitoring and verification, reconstructive internalization, and transfer under reduced support. What separates it from the other current bids is falsifiability: it states six propositions, including that learning is stronger when AI preserves learner responsibility for problem framing, criteria setting and justification than when it supplies answers. It also holds that requiring verification should improve delayed performance while repeated low-friction delegation without reconstruction should weaken learners' calibration of their own competence.
 
-Teacher-side theorizing now makes the same testability commitment: the Capability–Decision Model orders [[tpack|AI-TPACK]] capability upstream of attitude and perceived behavioral control and names four disconfirmation conditions — mediation failure, discriminant collapse, moderation nullity and context redundancy — though the model remains untested ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
+Teacher-side theorizing now makes the same testability commitment: the Capability–Decision Model orders [[tpack|AI-TPACK]] capability upstream of attitude and [[theory-of-planned-behavior|perceived behavioral control]] and names four disconfirmation conditions — mediation failure, discriminant collapse, moderation nullity and context redundancy — though the model remains untested ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 
 - **Epistemic co-agency.** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Learning with Machines]] builds "toward a theory of epistemic co-agency," a theory-informed model of how learners and GenAI systems jointly produce knowledge and understanding.
 - **Cognitive partnership cycle.** [[page-cognitive-partnership-cycle-human-ai-2026|Page (2026)]] proposes the Cognitive Partnership Cycle, a six-phase recursive model — Human Question, AI Expansion, Human Reflection, Integration, Revision, and New Question — that locates learning in a change in the learner's cognitive position rather than in prompt sophistication, and names four failure modes where the same recursion substitutes for or distorts thinking.
