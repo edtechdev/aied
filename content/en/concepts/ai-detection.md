@@ -2,7 +2,7 @@
 connected_resources: [process-feedback]
 title: AI Detection
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-30T08:22:50-05:00"
+updated: "2026-12-04T08:28:38-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]
@@ -121,6 +121,8 @@ The constructive question shifts from "how do we prevent students from using AI?
 - **Beyond detection: dialog over surveillance.** A practitioner account of Grand Canyon University's learning-verification framework ([[best-response-student-ai-dialog-2026|Mandernach 2026]]) argues the best response to [[student-ai-interaction|student AI use]] is dialog, not detection. Because detectors are unreliable (and biased against nonnative writers), GCU stopped asking "did the student use AI?" and instead asks students to demonstrate understanding in a brief conversation — an extension of [[authentic-assessment|assessment redesign]] that treats detection as a dead end and verification as good teaching.
 
 - **Reliance outruns confidence, at a cost to teaching.** In a survey of 20 higher-education professionals, 15 reported heavy institutional reliance on AI-detection software while only 4 expressed confidence in it, and respondents described "[[pedagogy|pedagogical]] burnout" from policing that displaced [[learning-design|instructional design]] and student mentorship ([[evaluation-age-ai-output-evidence-2026|Chowdhury & Khan (2026)]]).
+
+**The strongest technical case for detection still measures the wrong thing.** AIDetx2 handled three tasks in one pipeline across 923,162 samples: human-versus-AI classification, attribution to the producing model, and localization of hybrid segments. Fine-tuned BERT reached AUPRC 0.948 against 0.931 for lightweight models ([[silva-aidetx2-explainable-ai-text-detection-2026|Silva et al., 2026]]). All AI text came from five open-weight models, so the benchmark's ground truth is synthetic in origin, and era acted as a confound. Those are the controlled conditions the objection above says do not transfer to real submissions: a detector validated on known provenance has not been validated on the case that matters.
 
 ## Common Misconceptions
 

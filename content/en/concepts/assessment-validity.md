@@ -1,7 +1,7 @@
 ---
 title: Assessment Validity
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-03T22:05:00-05:00"
+updated: "2026-12-04T08:28:38-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
@@ -184,6 +184,8 @@ A threat can also arrive at the instrument rather than the artifact. Two decades
 A year-on-year comparison can fail its equivalence check before any post-test is read. Two consecutive cohorts of a third-year immunology course sat a [[summative-assessment|closed-book test]] built on one blueprint; before any encouragement to use generative AI, the later cohort already averaged 15.12 out of 20 against 14.19. On the test that followed the encouragement the gap narrowed to 14.60 against 14.31, neither difference significant. Because the pre-intervention gap exceeded the post-intervention gap, the later marks cannot be assigned to the tool, and a design without that baseline would have read the same numbers as a gain ([[zhang-closed-book-test-preparation-genai-2026|Zhang et al., 2026]]).
 
 **Eight years of exam records make the validity question empirical.** A Croatian business school kept written and oral results in one statistics course from 2017/18 to 2025/26, and after ChatGPT written scores on the first midterm fell from 0.684 to 0.462 while the oral exam rose from 0.600 to 0.704 ([[ivankovic-cognitive-offloading-statistics-exams-chatgpt-2026|Ivanković, 2026]]). Nothing moved before late 2022 and the gap appeared at the release date rather than drifting. Written performance fell relative to an unprotected oral condition, which is what a construct-irrelevant shift looks like.
+
+**The high-visibility, high-responsibility corner has a worked design.** An Indonesian undergraduate course combined process portfolios, AI audit logs and five-minute oral defenses so that no single artifact could carry a delegated argument: drafts showed how a claim changed, logs recorded what was checked, and defenses tested what the student could explain unaided ([[huda-formative-assessment-cognitive-offloading-2026|Huda and Syafira, 2026]]). The instructor's baseline was two years of essays that grew more fluent and shallower, with references that did not exist. Validity here is not a property of the task type but of the evidentiary chain the course requires.
 
 ## Common Misconceptions
 

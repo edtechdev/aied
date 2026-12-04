@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: CS Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-01T10:20:00-05:00"
+updated: "2026-12-04T08:28:38-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -120,6 +120,8 @@ CS education connects to [[computational-thinking|computational thinking]], [[st
 
 - **Institutional guidance on code is nearly empty.** Across 27 Canadian institutions, [[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho et al. (2026)]] found 12 mention code, almost always as one output type among many, and none names a coding assistant, sets code-attribution conventions, or offers programming-specific assessment guidance.
 
+
+**Interest in AI is not interest in computing.** Measured as three latent constructs among 397 university students in Germany and the United States, AI, computer science and STEM interest separated cleanly: one-factor and two-factor models fit far worse, and measurement invariance held across both national samples ([[bewersdorff-ai-interest-cs-stem-2026|Bewersdorff et al., 2026]]). Age, gender and discipline explained roughly half as much variance in AI interest as in CS interest, and the gender gap was smaller for AI. A recruitment argument that treats AI enthusiasm as a proxy for computing interest is measuring a different construct.
 
 ## Implications for computing instructors
 

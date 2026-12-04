@@ -1,7 +1,7 @@
 ---
 title: Student Engagement
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-11-28T03:30:00-05:00"
+updated: "2026-12-04T08:28:38-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -97,6 +97,8 @@ A systematic synthesis of [[higher-ed|AI in higher education]] ([[long-ai-higher
 A two-dimensional account makes the same point from the instructional side. Al Nafjan's Rigor–Commitment Alignment Framework treats engagement under GenAI as jointly determined by how demanding the task is and how committed the teacher is to students' learning, and it predicts four configurations ([[al-nafjan-genai-eap-writing-engagement-2026|Al Nafjan, 2026]]). Weak rigor with weak commitment (Neglectful) and weak rigor with strong commitment (Indulgent) both settle into surface use, since nothing obliges the student to evaluate or justify what the tool produced. High rigor with thin support (Punitive) is predicted to push students toward concealment rather than responsible use, and only high rigor with high support is predicted to yield deep, agentic engagement.
 
 The framework's load-bearing claim is amplification rather than causation. Differences between the four configurations should widen as GenAI becomes readily available, as assessment rewards the final product, and as composing processes stay invisible, so the tool magnifies conditions the task and the teacher already set instead of creating engagement patterns on its own. Al Nafjan states that the framework is propositional and untested, which makes the four profiles expectations awaiting empirical test rather than observed effects.
+
+**The questions students ask a tutor are regulation, not information requests.** Coding 112 spontaneous questions from 18 undergraduates to a GPT-4o physics tutor yielded 131 metacognitive function codes: monitoring in 87 questions, planning in 37, evaluation in only 7 ([[kim-student-questioning-physics-tutoring-2026|Kim and Jho, 2026]]). Monitoring accompanied the deepest dialogic uptake, and evaluation questions produced none of the highest-level responses. Framing the problem was the most common intent at 32.1% of questions, ahead of solution requests at 23.2%. Engagement with a tutor shows in what students ask before they ask for answers.
 
 ## Connections to related concepts
 
