@@ -284,7 +284,6 @@
   - agentic-ai
   - intelligent-tutoring
   reason: The app is an agent harness that plans and teaches a lesson from a probed picture of the learner's understanding, so agentic-ai (which already hosts deeptutor) and intelligent-tutoring are the two concept pages whose narrative it serves; both list it in connected_resources.
-
 - resource: learning-commons
   reviewed: '2026-11-04'
   hosts:
@@ -373,79 +372,72 @@
   - simulation
   - agentic-ai
   reason: 'Primer builds the artifact the simulation page describes — an adaptive scenario a student plays through with a mentor, a practice counterpart and transcript-based feedback — so that page lists it. It also sits on agentic-ai because the authoring pipeline (Intake, Design, Casting Director, Image Generation, Experience Builder) is a worked, inspectable multi-agent workflow, which is what that page discusses in the abstract. Not listed on learning-design: the page covers designing learning, while Primer designs the simulation artifact inside a design the educator has already chosen. Not listed on intelligent-tutoring: it is not a tutor that adapts to a learner, it is an authoring system an instructor operates before anyone plays.'
-
 - resource: canvas-mcp
   reviewed: '2026-11-16'
   hosts:
   - agentic-ai
   - institutional-ai-infrastructure
   reason: An MCP server for Canvas LMS, listed on the two concept pages it serves.
-
 - resource: integrating-generative-ai-in-psychology-courses
   reviewed: '2026-11-17'
   hosts:
   - psychology-education
   - social-sciences-education
   reason: 'The volume is the course-level practice the social science page says psychology lacks: 20 chapters of instructors describing how they changed a specific psychology course, including the statistics and research-methods courses the page treats as method light. Listed there because that page names psychology as the cluster discipline whose evidence is thinnest, and this book is the concrete counter-example. Not listed on ai-literacy or academic-integrity: both pages already carry the arguments the book restates, and the book is about what to do in a course rather than about either concept.'
-
 - resource: gradebench
   reviewed: '2026-11-17'
   hosts:
   - benchmark
-  reason: 'The benchmark page needs a live example of a leaderboard that scores grading against instructor rubric selections, which is what this resource publishes.'
-
+  reason: The benchmark page needs a live example of a leaderboard that scores grading against instructor rubric selections, which is what this resource publishes.
 - resource: raid-benchmark-leaderboard
   reviewed: '2026-11-17'
   hosts:
   - benchmark
-  reason: 'The benchmark page names detection leaderboards as a distinct evaluation surface; this resource is the canonical one.'
-
+  reason: The benchmark page names detection leaderboards as a distinct evaluation surface; this resource is the canonical one.
 - resource: fab-ai-benchmark-leaderboard
   reviewed: '2026-11-17'
   hosts:
   - benchmark
-  reason: 'The benchmark page argues some benchmarks exist to compare access rather than capability; this resource is that case.'
-
+  reason: The benchmark page argues some benchmarks exist to compare access rather than capability; this resource is that case.
 - resource: repertoire
   reviewed: '2026-11-19'
   hosts:
   - learning-design
-  reason: 'The learning-design page argues assignment structure is where AI policy becomes concrete; this resource is a builder that enacts that on the assignment itself, with instructor-set AI roles and engagement gates.'
-
+  reason: The learning-design page argues assignment structure is where AI policy becomes concrete; this resource is a builder that enacts that on the assignment itself, with instructor-set AI roles and engagement gates.
 - resource: elearning-prompt-library
   reviewed: '2026-11-23'
   hosts:
   - prompt-engineering
   - learning-design
   reason: 'The repository is a prompt library, so it belongs beside eduprompts, pedagogical-promptbook and matt-pocock-skills on prompt-engineering; it also grounds every prompt in a named learning theory, which is the substance learning-design claims. Not listed on bloom-taxonomy or assessment: the library covers those as three prompts among twenty-two, and a single facet prompt is not a reason to host a whole collection.'
-
 - resource: designing-university-assessment-ai-2027
   reviewed: '2026-11-24'
   hosts:
   - assessment
   - academic-integrity
   reason: 'The volume is the current redesign literature for both pages. On assessment it supplies what the page lacked: a framing of AI-and-assessment as a wicked problem rather than a puzzle, and one multi-program implementation with figures (18 tasks redesigned, 17 proposed, 50 hours per program). On academic-integrity it supplies the attribution-versus-referencing distinction and names style-guide grading as a defect, neither of which the page had. Not listed on assessment-validity or authentic-assessment: validity already argues inference and the two-lane model in its own terms, and authentic-assessment already covers process evidence and orals, so the book restates rather than moves them. Not listed on rubrics, feedback-literacy or evaluative-judgment: those pages would gain an example, not a changed claim.'
-
 - resource: knowledge-spaces
   reviewed: '2026-11-27'
   hosts: []
-  reason: 'A Claude Code skill suite for building Knowledge Space Theory structures. It serves adaptive-learning and knowledge-graph in principle, but using it requires a Claude Code setup and the concept pages are practitioner-facing, so it stays in the resource index until the project has an evaluated classroom workflow.'
-
+  reason: A Claude Code skill suite for building Knowledge Space Theory structures. It serves adaptive-learning and knowledge-graph in principle, but using it requires a Claude Code setup and the concept pages are practitioner-facing, so it stays in the resource index until the project has an evaluated classroom workflow.
 - resource: es-llms-toolkit
   reviewed: '2026-11-27'
   hosts: []
-  reason: 'The toolkit is the reproducibility package for the Kadir article and the article links it directly in prose; the intelligent-tutoring concept page would gain an implementation example, not a changed claim, so no concept host.'
-
+  reason: The toolkit is the reproducibility package for the Kadir article and the article links it directly in prose; the intelligent-tutoring concept page would gain an implementation example, not a changed claim, so no concept host.
 - resource: luddy-ai-teaching-gallery
   reviewed: '2026-11-28'
   hosts:
   - educational-development
   - ai-literacy
   reason: 'The course-audit consultant and the six-month faculty program are faculty-development instruments, so educational-development hosts it; DAIL is a student AI-literacy activity, so ai-literacy does too. Not listed on assessment: the tools act on course design and student reasoning, and the page does not change what assessment-validity claims.'
-
 - resource: omniedu
   reviewed: '2026-11-29'
   hosts:
   - llm-training-and-fine-tuning
   - open-source
   reason: 'llm-training-and-fine-tuning argues how corpora and supervision shape a fine-tune; OmniEdu is a complete, inspectable instance of that argument — the mixture, the six-stage filter, and the LLaMA-Factory configuration at three scales — so it belongs there as the worked example. open-source already hosts the open education-model releases, and this one ships weights, data and training code under an explicit licence split. Not listed on curriculum-design or intelligent-tutoring: those pages would gain a product mention, not a changed claim about designing curriculum or tutoring.'
+- resource: skillnet
+  reviewed: '2026-12-04'
+  hosts:
+  - generative-ai
+  reason: The generative-UI thread on that page cites the research; this is the working implementation of model-generated learning interfaces.
