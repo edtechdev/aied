@@ -1,6 +1,6 @@
 ---
 title: "Empowered by AI: adaptive learning engagement and its associations with literacy, self-efficacy, and future career choices"
-created: "2026-12-04T09:40:00-05:00"
+created: "2026-12-04T09:13:00-05:00"
 updated: "2026-12-04T09:40:00-05:00"
 type: article
 published: "2026"
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Ding followed 312 senior [[secondary-education|secondary]] students in the Republic of Korea through eight weeks of an AI-based [[adaptive-learning|adaptive literacy platform]], with three 30-minute sessions each week. Literacy scores rose from 68.4 to 76.9 on a 100-point scale (d = 1.35), [[self-efficacy|academic self-efficacy]] from 4.43 to 5.15 on a seven-point scale (d = 0.62), and career-choice confidence from 3.38 to 3.76 on a five-point scale (d = 0.47). Platform [[student-engagement|engagement]] was correlated with all three outcomes, but the single-group pre–post design means the gains cannot be credited to the platform rather than to instruction, maturation, or testing.
+> **Synthesis:** Ding followed 312 senior [[secondary-education|secondary]] students in the Republic of Korea through eight weeks of an AI-based [[adaptive-learning|adaptive literacy platform]], with three 30-minute sessions each week. Literacy scores rose from 68.4 to 76.9 on a 100-point scale, [[self-efficacy|academic self-efficacy]] from 4.43 to 5.15 on a seven-point scale, and career-choice confidence from 3.38 to 3.76 on a five-point scale. Platform [[student-engagement|engagement]] was correlated with all three outcomes, but the single-group pre–post design means the gains cannot be credited to the platform rather than to instruction, maturation, or testing.
 
 ## Key Findings
 

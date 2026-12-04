@@ -1,7 +1,7 @@
 ---
 title: Early Childhood Education
 created: "2026-08-25T13:30:00-04:00"
-updated: "2026-12-04T08:03:03-05:00"
+updated: "2026-12-04T09:40:58-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, ai-literacy, computational-thinking]
@@ -27,7 +27,7 @@ connected_articles: [early-childhood-ai-holistic-competencies-review-2026, prese
 
 ## Introduction
 
-This page covers the preschool and early-primary years, where play is the dominant learning mode and an adult mediates most encounters with a tool. The later primary grades, where subject teaching and whole-class deployment take over, are on [[primary-education|primary education]]. Young children interact with AI increasingly early — through AI-enabled toys, chatbots, [[adaptive-learning|adaptive learning]] platforms, and classroom robots — yet they differ developmentally from the K-12 and higher-education learners who dominate most AI-in-education [[research-methods-aied|research]]. That younger band has its own evidence base. It sits within the broader [[k-12|K-12]] umbrella but is distinct because the concerns are developmentally specific: [[game-based-learning|play]] as a primary learning mode, adult (parent/teacher) scaffolding, age-appropriate [[ai-literacy|AI literacy]], and heightened attention to [[well-being|well-being]] and [[pedagogical-safety|safety]]. The developmental account behind these claims — how capacities change with age, and why "age-appropriate" is a relation rather than a label — is on [[developmental-psychology|developmental psychology]].
+The preschool and early-primary years are where play is the dominant learning mode and an adult mediates most encounters with a tool. The later primary grades, where subject teaching and whole-class deployment take over, are on [[primary-education|primary education]]. Young children interact with AI increasingly early — through AI-enabled toys, chatbots, [[adaptive-learning|adaptive learning]] platforms, and classroom robots — yet they differ developmentally from the K-12 and higher-education learners who dominate most AI-in-education [[research-methods-aied|research]]. That younger band has its own evidence base. It sits within the broader [[k-12|K-12]] umbrella but is distinct because the concerns are developmentally specific: [[game-based-learning|play]] as a primary learning mode, adult (parent/teacher) scaffolding, age-appropriate [[ai-literacy|AI literacy]], and heightened attention to [[well-being|well-being]] and [[pedagogical-safety|safety]]. The developmental account behind these claims — how capacities change with age, and why "age-appropriate" is a relation rather than a label — is on [[developmental-psychology|developmental psychology]].
 
 ## How the research clusters
 
@@ -68,7 +68,7 @@ This page covers the preschool and early-primary years, where play is the domina
 
 The frameworks above present unplugged play as the developmentally appropriate entry to AI concepts. The wider primary literature treats it as a minority design. In the 25 studies [[yim-ai-literacy-primary-schools-review-2025|Yim and Su (2025)]] reviewed, agents appeared in 15 and software-focused devices in 8, while unplugged activities appeared in 3. Unplugged work here is a defensible [[pedagogy|pedagogical]] argument more than a measured one: the base for it is thinner than for agent- and device-based designs.
 
-Where the constructionist tradition does carry over, the sequence is contested. Programming routes use Scratch, MIT App Inventor, and Cognimates to teach rule-based coding before data-driven learning, and Yim and Su question that order, since machine learning asks a learner to curate examples rather than write rules. For a five-year-old whose only model of a computer is a list of commands, that is the distance between programming a robot and teaching one. The review also lists [[generative-ai|generative AI]] as a future direction rather than a finding, so most of the storytelling and agent work described on this page postdates the evidence base it could draw on.
+Where the constructionist tradition does carry over, the sequence is contested. Programming routes use Scratch, MIT App Inventor, and Cognimates to teach rule-based coding before data-driven learning, and Yim and Su question that order, since machine learning asks a learner to curate examples rather than write rules. For a five-year-old whose only model of a computer is a list of commands, that is the distance between programming a robot and teaching one. The review also lists [[generative-ai|generative AI]] as a future direction rather than a finding, so most of the storytelling and agent work described above postdates the evidence base it could draw on.
 
 Engagement is the outcome these designs most often report, and it is not understanding. [[barokah-ai-elementary-science-review-2026|Barokah, Hermita and Putra (2026)]] map 103 publications from 2023 to early 2026 into five application clusters, robotics among them, and warn that a child absorbed in a build challenge may learn nothing about the phenomenon it models. Their broader finding is that value depends on how the teacher frames and mediates the task, an argument they support from cited work rather than from their own coding.
 

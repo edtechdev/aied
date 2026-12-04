@@ -1,6 +1,6 @@
 ---
 title: "From human–AI collaboration quality to GenAI-supported study engagement: a four-wave examination of the responsibility–feedback pathway"
-created: "2026-12-04T09:24:00-05:00"
+created: "2026-12-04T09:13:00-05:00"
 updated: "2026-12-04T09:24:00-05:00"
 type: article
 published: "2026"
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Chen followed 492 [[undergraduate-education|undergraduates]] at a Chinese [[engineering-education|engineering]] university through four surveys spaced two weeks apart, asking whether the quality of their [[human-ai-collaboration|human–AI collaboration]] with [[generative-ai|generative AI]] predicted later [[student-engagement|study engagement]]. Collaboration quality at Time 1 was associated with cognitive responsibility two weeks later (β = 0.371), cognitive responsibility with [[feedback-literacy|feedback uptake quality]] at Time 3 (β = 0.419), and feedback uptake with engagement at Time 4 (β = 0.291). The direct path from collaboration quality to engagement was not significant; the association ran through the two mediators, which places [[feedback]] use and [[agency|cognitive responsibility]] rather than tool exposure at the center of the account.
+> **Synthesis:** Chen followed 492 [[undergraduate-education|undergraduates]] at a Chinese [[engineering-education|engineering]] university through four surveys spaced two weeks apart, asking whether the quality of their [[human-ai-collaboration|human–AI collaboration]] with [[generative-ai|generative AI]] predicted later [[student-engagement|study engagement]]. Collaboration quality at Time 1 predicted cognitive responsibility two weeks later, cognitive responsibility predicted [[feedback-literacy|feedback uptake quality]] at Time 3, and feedback uptake predicted engagement at Time 4. The direct path from collaboration quality to engagement was not significant; the association ran through the two mediators, which places [[feedback]] use and [[agency|cognitive responsibility]] rather than tool exposure at the center of the account.
 
 ## Key Findings
 

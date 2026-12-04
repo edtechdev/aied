@@ -1,6 +1,6 @@
 ---
 title: "Navigating the double-edged sword of generative AI: techno-efficacy, techno-stress, and cognitive crafting in university teachers’ professional development"
-created: "2026-12-04T09:36:00-05:00"
+created: "2026-12-04T09:13:00-05:00"
 updated: "2026-12-04T09:36:00-05:00"
 type: article
 published: "2026"
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Xie and Zhao surveyed 904 Chinese university teachers and modeled how [[generative-ai|generative AI]] techno-efficacy and techno-stress relate to pedagogical innovation. Efficacy was positively associated with innovation (β = 0.33) and stress negatively associated with it (β = −0.33), with GAI-driven cognitive crafting, a proactive restructuring of professional identity, partially mediating both paths. High-frequency use flattened the efficacy-to-crafting link, which the authors call a [[deskilling|deskilling paradox]]: heavier reliance on the tool may weaken the [[teacher-ai-competency|cognitive adaptation]] that makes [[teacher-role|pedagogical change]] more than technical adoption.
+> **Synthesis:** Xie and Zhao surveyed 904 Chinese university teachers and modeled how [[generative-ai|generative AI]] techno-efficacy and techno-stress relate to pedagogical innovation. Efficacy was positively associated with innovation and stress negatively associated with it, with GAI-driven cognitive crafting, a proactive restructuring of professional identity, partially mediating both paths. High-frequency use flattened the efficacy-to-crafting link, which the authors call a [[deskilling|deskilling paradox]]: heavier reliance on the tool may weaken the [[teacher-ai-competency|cognitive adaptation]] that makes [[teacher-role|pedagogical change]] more than technical adoption.
 
 ## Key Findings
 
