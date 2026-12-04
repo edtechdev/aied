@@ -1,7 +1,7 @@
 ---
 title: Primary Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-04T12:19:03-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -73,7 +73,7 @@ Contingent feedback on a child's own attempt does work generic guidance cannot, 
 
 - **Knowledge of AI grows with age; safety judgment does not.** Among 71 children aged 10 to 16, foundational AI knowledge rose with age, β = 0.17. Ratings of how important AI safety is (M = 2.51) and how safe AI is now (M = 2.77) clustered near the midpoint of a four-point scale, with no age effect. One 12-year-old reasoned that "if they are good friends he doesn't spy so much" ([[children-ai-safety-misconceptions-2026|Leisten et al., 2026]]).
 
-- **Teaching about AI produces large [[self-report-measures|self-reported]] gains.** A meta-analysis of 16 studies that taught AI itself pooled 57 effect sizes from 3,837 K-12 students at g = 0.892, with heterogeneity at I² = 94.68%.
+- **Teaching about AI produces large measured gains.** A meta-analysis of 16 studies that taught AI itself pooled 57 effect sizes from 3,837 K-12 students at g = 0.892, with heterogeneity at I² = 94.68%. Every one of its effects was positive, and an adjustment for missing null results left the pooled estimate significant ([[yu-k12-ai-education-ai-literacy-meta-analysis-2026|Yu et al., 2026]]).
 
 - **A validated self-report scale exists for the upper primary years.** The 15-item AI Literacy [[self-assessment]] Questionnaire covers learning about AI, how AI works, and life with AI for Grades 4 to 6, with CFI = .994 and alpha = .934. Its authors state that it measures perceived, not demonstrated, competence ([[ai-literacy-self-assessment-questionnaire-primary-2025|Thianwan and Srikoon, 2025]]).
 
@@ -81,11 +81,15 @@ AI literacy here is not one [[curriculum-design|curriculum]] made simpler. A fra
 
 The primary years carry the least evidence of any band: five of 118 reviewed studies cover early childhood to lower primary, against twenty-seven in upper primary, and none of the nine validated instruments records the process of working with AI ([[guo-ai-literacy-developmental-paces-2026|Guo et al., 2026]]).
 
+Age changes what a child gets from the same conversation: fifteen six- and seven-year-olds given an identical five-minute ChatGPT task produced less creative divergence than sixteen adults, and their control and salience networks engaged less strongly ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]).
+
 ## What AI literacy contains, and what the studies measure
 
 A 2025 review of 25 empirical primary studies fills in the contents of that claim: the construct it maps has four strands, and they are taught in very uneven proportion. [[yim-ai-literacy-primary-schools-review-2025|Yim and Su (2025)]] found digital literacy for interacting with AI in 19 of the 25 studies, computational thinking in 10, AI ethics in 10, and critical data literacy in only 5.
 
 A coding unit therefore reaches one strand of four. The strand that would let a nine-year-old see how training data shapes what a classifier says is the one the literature mostly skips. Yim and Su read the pattern as technical framing that pushes societal implications into a supporting role.
+
+A design that reaches several strands at once is possible. Children aged eight to twelve built an escape game about misinformation, using AI to draft proposals and putting an unreliable chatbot inside the game, and mean AI literacy rose by about 0.6 points on a five-point scale with all five DigComp areas improving ([[karampa-students-game-designers-ai-literacy-2026|Karampa et al., 2026]]).
 
 Teaching follows constructionist logic, but with agents rather than paper. Agents appeared in 15 of 25 studies, software-focused devices in 8, and unplugged activities in 3; Teachable Machine, Jibo, Cozmo, and Alexa let children train a model without writing code. Of the 16 studies naming a framework, 8 used constructionism or constructivism and 6 used the ARCS model. The reviewers question the common sequence that teaches rule-based coding before data-driven learning, since machine learning asks a child to curate examples rather than write rules.
 
@@ -94,6 +98,8 @@ What counts as evidence is thinner than what is taught. Surveys appeared in 19 o
 A systematic map of elementary science research arrives at the same problem from a different corpus. Across 103 Scopus-indexed publications from 2023 to early 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita and Putra (2026)]] found outcomes broadening into affective and regulatory territory while epistemic outcomes stayed thin. Few studies asked whether children could separate observation from inference or judge the limits of an AI-generated claim. Their assessment warning is specific to this band: upper elementary performance tasks yield partial explanations, drawings, and gestures, and a scorer that marks a developmentally productive answer as wrong removes the formative value. Contributors to both literatures concentrate in China, the United States, and Hong Kong, and the primary review adds a gender gap, with boys reporting more confidence and readiness (Dai et al., 2020, as reported in Yim and Su).
 
 ## Design decisions that matter at this level
+
+Simulated student ideas are a planning aid with a known bias: across 49 science lessons, LLM-generated ideas exceeded the target grade's knowledge scope and reading level more often in elementary and middle-school lessons, and an explicit grade-level prompt repaired most models ([[llm-simulating-student-scientific-thinking-2026|Nguyen and Cao, 2026]]).
 
 - **Deploy at class level, not device level.** A shared screen with a teacher typing prompts keeps output inside adult review, and a teacher-mediated workflow can reach students who never touch the tool. The Brazilian unplugged design is the clearest case: paper and pen for children, a camera and a server for the teacher.
 

@@ -1,7 +1,7 @@
 ---
 title: Explainable AI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-12-04T12:18:03-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -89,6 +89,8 @@ Kainth (2026) argues that whether a decision can be contested is settled before 
 **What a model says it used depends on the family as much as on the data.** Across seven models on one cohort, [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar et al. (2026)]] found symbolic approaches leaning on cognitive and [[motivation|motivational]] factors, sub-symbolic models on cognitive aspects, learned knowledge and gender, and both largely overlooking metacognitive factors, while the neural-symbolic model used a more integrated set. The same students and the same indicators produced different accounts of what mattered, so alignment with [[learning-theories|learning theory]] becomes a claim about attributions rather than about accuracy.
 
 The metrics used to certify explanation quality do not measure the fit. In a preregistered study of 166 participants comparing three saliency methods (LIME, Grad-CAM, Guided Backpropagation), satisfaction and trust ratings were flat across conditions, a task measure favored Grad-CAM, and mathematical faithfulness metrics favored Guided Backpropagation — three families of evidence pointing at three different methods ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Some metric–performance relationships ran in the direction opposite to the one the metrics are meant to certify. A faithfulness score is evidence about the model, not about whether a user can act on the explanation.
+
+A recommender can carry explanations and still fail the claim they were meant to support: on single-course Moodle logs, path-based and counterfactual explanations kept ranking quality high while catalog-level popularity bias persisted after fairness training and diversity reranking, and counterfactual stability held only moderately ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Naming the features behind a recommendation says nothing about whether the pool it drew from was fair.
 
 ## Teaching explainability as accountability practice
 

@@ -1,7 +1,7 @@
 ---
 title: Teaching
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-04T12:19:03-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -94,6 +94,8 @@ The dominant metaphor in the literature is *orchestration*: teachers coordinate 
 
 The conductor is the more accurate figure than the soloist. [[chen-future-faculty-development-ai-2027|Chen et al. (2026)]] describe a teacher who coordinates expertise rather than supplying all of it, since in a large multi-section course one or two colleagues can redesign the tasks and [[rubrics|rubrics]] while others take learning architecture, tool evaluation or evidence collection. Their distribution comes with a floor: every member of the team keeps baseline technical and ethical competence, so the role is conducted rather than outsourced.
 
+The proxy role is sometimes literal. In 19 Brazilian elementary classes, students kept paper and pen while the teacher photographed their work for an AI system, and the learning gain traced to a single training session rather than to the system ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al., 2026]]).
+
 ### Evolving and critical teacher roles
 
 Recent work expands the orchestration metaphor into richer role conceptualizations:
@@ -130,6 +132,8 @@ Replacement is rejected by every group asked, and what is seen as delegable is n
 Two years of tracking 74 [[k-12|K-12]] teachers in one AI-focused professional learning community bounds how far the role shift runs: 67 had not integrated AI at the first interview, and by the third 39 still used it only to automate routine tasks against 35 working at high quality. What eroded was judgment and the relationship around it. 82% said AI output overrode or questioned their professional judgment, and 82% described students asking the AI first and the teacher becoming backup — a demotion reported by volunteers in an AI-focused community rather than by a resisting sample ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
 
 - **Teachers do not arrive with one stance:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook and Han (2027)]] interviewed 30 teachers at one Australian university and found their orientations split roughly two-to-one toward teacher-focused uses of GenAI in assessment: securing it against misuse, saving preparation time, or avoiding it. Adoption advice that assumes a single willing stance addresses about a third of the room.
+
+A diagnostic can be built to expect the teacher to push back: ETQ-AI pairs each of its 50 misconception items with a dialogic layer carrying meta-analytic evidence, so the teacher's judgment rather than the AI's verdict settles the item ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
 
 ## How instructors should adapt their teaching practices to AI
 

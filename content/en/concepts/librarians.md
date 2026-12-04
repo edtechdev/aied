@@ -1,7 +1,7 @@
 ---
 title: "Librarians"
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-04T12:16:56-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, academic-integrity, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
@@ -17,6 +17,8 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 ---
 
 > **Librarians** — the library and information professionals who teach information literacy, staff research consultations, build collections and discovery systems, and increasingly sit as the human counterpart to AI search and recommendation tools. In the research they appear as the people who handle the credibility question a model cannot settle — whether a patent, a technical standard, or an industry report deserves to be relied on — and as partners in course and policy co-design. Their place in [[ai-education|AI in education]] is therefore double: as educators who teach source evaluation and search strategy, and as the [[human-in-the-loop-ai|human layer]] inside systems built around AI retrieval.
+
+Text selection is one part of that work where a tool now exists. Bird's no-code interface fuses a fine-tuned transformer with computational-linguistics features to return Key Stage, reading age and ranked vocabulary for a pasted text, reaching an F1 of 0.996 where no single model family came close ([[bird-multimodal-educational-literature-2026|Bird, 2026]]).
 
 ## Questions to Consider
 

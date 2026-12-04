@@ -1,7 +1,7 @@
 ---
 title: Experiential Learning
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-04T12:18:03-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
@@ -50,6 +50,8 @@ phase: several included studies report reduced exploratory sketching and gradual
 need not mean greater iterative depth, and students can miss the failure and material-constraint encounters that make hands-on work
 educative. Consistent with this, [[prompt-engineering|prompting]] alone did not raise [[creativity|creativity]] in the reviewed work, whereas multi-step operations
 (generate, modify, select) did — again locating the learning in the learner's judgment rather than in the generation.
+
+The ordering holds where the construct is empathy: across three ways of teaching it to master's students, real role-play with wheelchairs and aging suits produced the largest pre–post gain, VR came next, and a purely dialogic ChatGPT persona exercise came last ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński et al. (2026)]]). Exposure time fell in the same order, which the authors concede leaves the comparison confounded.
 
 Experiential learning connects to [[active-learning|active learning]], [[project-based-learning|project-based learning]], [[embodied-learning|embodied learning]], [[simulation|simulation]], [[educational-robotics|educational robotics]], and [[higher-ed|higher education]] professional preparation.
 

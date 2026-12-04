@@ -1,14 +1,14 @@
 ---
 title: Cognitive Psychology
 created: "2026-08-27T10:52:12-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-04T11:30:18-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 > **Cognitive psychology / cognitivism** — the family of theories that explain learning through internal mental processes — attention, perception, memory, reasoning, and metacognition — rather than through observable behavior alone. In [[ai-education|AI in education]], cognitivist assumptions underpin the field's most distinctive contributions: [[intelligent-tutoring|intelligent tutoring]] systems that model learner knowledge, [[knowledge-tracing|knowledge tracing]] and [[cognitive-diagnosis|cognitive diagnosis]] that track what a learner knows, [[feedback|feedback]] designs grounded in error diagnosis, and the whole [[student-modeling|learner modeling and adaptive instruction]] family. Cognitivism is the middle ground between [[behaviorism|behaviorism]] (learning as behavioral change) and [[constructivist|constructivism]] (learning as active meaning-making), and it is the theoretical lens most closely tied to the computer metaphor of the mind that animated early AIED.
@@ -49,6 +49,16 @@ Cognitive Load Theory (CLT) is the most widely applied cognitivist framework in 
 Load tracked how effort was organized, not how much was spent: among 67 pre-service teachers designing lesson plans with GenAI, the higher-quality group did not differ on reported effort (2.85 vs 3.26) yet reported lower mental demand (3.09 vs 4.03) and frustration (2.12 vs 3.82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 
 Mayer's Cognitive Theory of Multimedia Learning (CTML) applies the same working-memory assumptions to the materials themselves, and its prescriptions are unusually concrete: learners do better from words and pictures together than from words alone, when extraneous material is excluded, when a lesson is segmented and user-paced rather than presented as one continuous unit, when corresponding words and pictures appear near and at the same time, and when narration is conversational and in a friendly human voice rather than formal or machine-generated.
+
+### Attention: measured constantly, defined rarely
+
+Cognitivism put attention among its core processes and then left the term loose, and the AI education literature has carried the looseness forward. In the studies here it names three different things: where gaze points, whether the mind stays on the task, and how much control effort the task recruits. Each has its own measure, and conflating them is why accuracy figures travel badly between papers.
+
+Mind-wandering detection shows the cost of that looseness. Bodonhelyi and colleagues reviewed 60 studies, then re-ran 14 datasets under one person-independent protocol: mean AUC fell from 87.6% as reported to 59.1% once the model was tested on unseen learners ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Every modality stayed above chance and none cleared it by much, which is the honest state of the art for [[sensor-and-gaze-analytics|sensing attention]] in classrooms.
+
+Attention is also an outcome that AI use is accused of degrading, and the evidence splits by mechanism. Among 530 college students, the strategies that co-occurred with lower digital distraction were self-regulation ones — goal setting, environment structuring, time management — not willpower ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]]). Thirteen children aged six to seven and sixteen adults held the same five-minute conversation with ChatGPT in a scanner; adults showed stronger within-network connectivity in the frontoparietal (F(1,27) = 8.77, P = 0.006) and salience networks (F(1,27) = 5.65, P = 0.025), and the children did not ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]). That is a small developmental difference in one task, not a verdict on attention spans.
+
+For practice, the distinction matters: a tool that reports "attention" is usually reporting gaze or an off-task classifier, and neither licenses the claim that the learner is engaged or learning. See [[student-engagement|student engagement]] for the outcome side.
 
 ### Cognitivism vs. behaviorism and constructivism
 

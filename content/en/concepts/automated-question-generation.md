@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Automated Question Generation
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-01T10:20:00-05:00"
+updated: "2026-12-04T12:18:03-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -70,6 +70,9 @@ The central challenge in AQG is **quality control**:
 Ratings were rare - 3.31 thumbs up and 2.00 thumbs down per 1,000 sessions - and thumbs down tracked generator-controlled features, including sentence importance (odds ratio 2.38), answer importance (1.64), and answer part of speech, while thumbs-up models were nearly empty. Thresholding the two importance variables would cut the thumbs-down rate to approximately 1.62 per 1,000 sessions, making student end-user ratings a practical quality signal for tuning generation.
 
 - Average psychometric parity can mask item-level shortfalls: a [[meta-analysis-systematic-review|scoping review]] of 153 medical-education reports found AI item generation sometimes matched human difficulty and discrimination, yet in one physiology comparison only 9 of 40 ChatGPT items met all ideal criteria against 19 of 40 faculty items ([[genai-medical-education-transformation-review-2026|Zhao et al. (2026)]]).
+
+The largest field test of iterative refinement points the other way: across 91 college classes, items built by a generate–judge–revise loop matched expert AP Statistics questions in both difficulty and discrimination under a two-parameter item-response model, though the AI items ran somewhat easier ([[assessing-quality-ai-generated-exams-field-2025|Isley et al. (2025)]]). Exam-level parity, like its absence in one course, is a property of the pipeline and the instructor materials it was fed.
+
 - **Recognizability in a live exam, and what review actually removes:** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt et al. (2026)]] put 30 AI-generated and 30 National Licensing Exam MCQs into a graded tablet-based exam taken by 119 fifth-year [[medical-education|medical students]], with the AI items drafted from the course's own materials by ChatGPT-4o and Gemini 1.5 Pro through an expert panel that accepted 82% of them and eliminated 18.2% as unusable. Students' source attribution did not differ between the two kinds of item, and item difficulty, distractor distribution and perceived curricular alignment were statistically indistinguishable — a *recognition* result rather than a quality result, and the reason the authors describe the workflow's benefit as shifting educator effort from drafting to reviewing rather than removing it. One exploratory difference survived: Gemini items were harder than the licensing-exam items (p = 0.028), while ChatGPT items were not (p = 0.984).
 - **Task-dependence:** generation reliability varies by item type. [[cong-confidence-asag-2026|Short-answer grading]] and [[self-referential-l2-writing-llm-assessment|analytic writing assessment]] show that open-response and writing items are harder to generate and grade reliably than structured items.
 - **Cognitive quality:** [[llm-educational-question-cognitive-depth|cognitive-depth evaluation]] shows generated items may skew toward lower-order thinking unless explicitly designed for higher-order outcomes.

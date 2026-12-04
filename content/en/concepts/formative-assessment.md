@@ -1,7 +1,7 @@
 ---
 title: Formative Assessment
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-04T12:18:03-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -75,6 +75,8 @@ A large body of research examines AI-generated formative feedback:
 [[ai-learning-tools-engineering-education-needs|LearnLens]] addresses three persistent problems in AI formative assessment: **error-aware assessment** (capturing nuanced reasoning errors rather than surface mistakes), **topic-linked memory chains** (replacing noisy similarity-based [[rag|RAG]] with structured [[curriculum-design|curriculum]]-grounded retrieval), and **educator-in-the-loop** design (teacher customization and oversight, not full automation). This connects to the broader tension in [[human-in-the-loop-ai|human-in-the-loop]]: scalable automation with expert validation.
 
 [[hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026|Hoppe, Loibl & Leuders (2026)]] sharpen what educator-in-the-loop means once a tool produces its own claims rather than raw observations. Their conceptual analysis argues that AI-generated diagnostic inferences are qualitatively different evidence, because they are already the product of algorithmic interpretation, so teachers need a further layer the authors call **meta-diagnosis**: deliberately accepting, rejecting, or modifying an inference and integrating it with their own contextual knowledge. Specifying the DiaCoM framework for this treats AI-generated inferences as a situation characteristic and the accept, reject, or modify decision as diagnostic behavior, while expanding the person characteristics teachers need to include knowledge of how AI systems actually work. Because current systems rest mostly on performance data such as task correctness and completion time, motivational states and classroom dynamics stay largely absent, so the paper keeps teachers, not the dashboard, as the responsible reflective agents and frames judging algorithmic claims as a target for [[educational-development|professional development]].
+
+The contest runs both ways when the inference is about the teacher's own misconception rather than the student's work. ETQ-AI pairs a diagnostic questionnaire with a Gemini layer prompted to cite [[meta-analysis-systematic-review|meta-analytic]] evidence so the teacher can argue back, and its judgments matched an expert panel's on 96.8% of benchmark items while teachers rated those replies clearer and more actionable than static author comments ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani (2026)]]).
 
 Matching the AI's role to achievement level is a related design move: pre-service science teachers described ChatGPT as a Patient Tutor for low achievers, a Personal Coach for medium achievers, and an Intellectual Sparring Partner for high achievers, while the instructor kept the final explanation of difficult content ([[instructor-ai-roles-chatgpt-formative-assessment-2026|Ratniyom et al., 2026]]).
 

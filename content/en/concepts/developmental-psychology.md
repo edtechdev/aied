@@ -1,7 +1,7 @@
 ---
 title: Developmental Psychology
 created: "2026-11-12T14:20:00-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-04T12:18:03-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -45,6 +45,8 @@ The risk in all such schemes is that the bands become coarse proxies. A five-yea
 ## Executive function as the operative construct
 
 Where the evidence gets specific about mechanism, it usually lands on executive function: the processes that plan, inhibit, shift and hold information long enough to use it. The developmental question is which of those a given tool supports, and whether the support outlasts the tool. Vasileiou and colleagues' separation of compensation, scaffolding and development is the sharpest statement of the distinction, and Klarin's account of adolescent reliance names the failure mode: the capacities being displaced are still forming. The construct, its measurement and the dependence evidence now have their own page, [[executive-function|executive function]].
+
+Whether a chatbot develops a capacity or only scaffolds it is mostly unresolved: of the studies one review retained on chatbot executive-function training, almost all measured gains immediately or on the trained task, and the longest follow-up any of them ran was a month ([[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis et al. (2025)]]). A gain measured at the end of training cannot separate a developed capacity from a well-scaffolded performance.
 
 ## Adolescence as a distinct case
 

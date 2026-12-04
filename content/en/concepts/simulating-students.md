@@ -1,7 +1,7 @@
 ---
 title: Simulating Students
 created: "2026-08-12T22:10:30-04:00"
-updated: "2026-12-01T18:06:00-05:00"
+updated: "2026-12-04T12:16:56-05:00"
 type: concept
 connected_faqs: [checking-whether-educational-ai-works, making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 foundations: [agentic-ai, teacher-role]
@@ -69,6 +69,8 @@ Validity is the central concern: a simulated student is only useful if its behav
 The failure is quantified: across seven models from 4B to 120B parameters, simulators flipped to the correct answer at near-uniform rates whatever the feedback, so output similarity says nothing about the belief state behind it, while training against the Selective Flip Score lifted faithfulness by up to +0.56 ([[llm-student-simulation-misconception-faithfulness|Do, Sonkar & Sachan (2026)]]).
 
 **Simulated clients remove the clarification phase, and the trainee's behavior follows.** [[rudolph-llm-simulated-counselling-clients-2026|Rudolph et al. (2026)]] compared 64 human-human chat counseling role-plays with 74 human-LLM conversations (Mixtral 8x7B, 4-bit) under the GeCCo category system and found that LLM clients disclosed the problem embedded in their prompt rather than circling it. Counselors consequently reached Problem-Solving in 17.63% of coded behavior against 10.67% with human clients, relied more on factual reflection than facilitative moderation, and closed sessions with formalities more often (11.95% vs 5.95%). The design consequence is that a curriculum built mainly on simulated clients trains the second half of a session: eliciting a reluctant account is exactly what the simulated client skips, so a prompt that makes the client withhold restores it.
+
+A simulated patient can produce a felt gain without evidence of changed behavior. One role-prompted GPT-4o conversation raised medical students' self-assessed communication competence by 0.94 points, while how useful they rated its feedback was unrelated to the gain and no control group separated practice from novelty ([[muller-role-prompted-gpt-empathetic-communication-2026|Müller et al., 2026]]).
 
 ## Connection to other concepts
 

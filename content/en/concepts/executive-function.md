@@ -1,7 +1,7 @@
 ---
 title: Executive Function
 created: "2026-11-12T18:35:44-05:00"
-updated: "2026-11-24T08:05:00-05:00"
+updated: "2026-12-04T12:18:03-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -72,6 +72,8 @@ Ayasrah and colleagues give the construct a measurement instrument built from in
 [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder and Stratchan's]] study of 46 college students with ADHD is the clearest attempt in this literature to connect a performance task to behavior. Participants completed a structured interview simulation while a Tobii tracker recorded gaze. The NIH Dimensional Card Sorting task, a measure of cognitive flexibility, was the only cognitive predictor of interview tier (β = -0.065, SE = 0.024, Wald = 7.487, p = 0.006). Inhibition as measured by the Flanker test did not predict tier (p = 0.710), and neither did the MSLQ self-regulation subscale (p = 0.312).
 
 The result cautions against treating executive function as one thing. Task-switching predicted performance in a demanding social situation. Inhibition and self-reported regulation did not. The sample was small and the tier analysis collapsed three levels, so this is a signal rather than a settled effect.
+
+Children and adults given an identical ChatGPT task differed in how their control networks were engaged — frontoparietal–salience coupling was stronger in adults and tracked creativity only there, though creativity measured outside the scanner was similar in both groups ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]). A task score can sit at the same level across ages while the executive machinery behind it is still assembling.
 
 ## Support, accommodation and the ethical frame
 
