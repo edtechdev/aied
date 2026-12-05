@@ -26,7 +26,6 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
-    agent: hermes-agent
 ---
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*

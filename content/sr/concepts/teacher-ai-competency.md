@@ -26,7 +26,6 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
-    agent: hermes-agent
 ---
 
 *Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник.*
