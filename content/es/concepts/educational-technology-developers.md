@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "Desarrolladores de tecnología educativa"
 created: "2026-09-28T20:12:29-04:00"
-updated: "2026-11-15T10:15:46-05:00"
+updated: "2026-11-30T06:42:37-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -10,8 +10,10 @@ audience: [instructional designers, software developers, learning analytics desi
 page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
+connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
+connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 translation_of: concepts/educational-technology-developers
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -19,8 +21,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -58,6 +58,8 @@ El rol también es distinto del de sus vecinos. [[learning-design|El diseño del
 **La base de evidencia es más débil de lo que parece.** [[oneill-presumed-effective-meta-analysis-2026|Una auditoría de 14 metaanálisis]] que afirmaban que la IA mejora la educación encontró que ninguno justificaba sus afirmaciones: todos menos dos definían el tratamiento como una herramienta y no como una intervención pedagógica, el 61% de 59 estudios primarios examinados tenía problemas de validez, la heterogeneidad era alta dondequiera que se informara, los análisis de moderadores carecían de potencia y el sesgo de publicación nunca se evaluó de forma válida. Un [[meta-analysis-systematic-review|metaanálisis]] retractado seguía citándose como autoridad por el 60% de los artículos posteriores muestreados. Para un desarrollador, «la IA mejora el aprendizaje» es una afirmación de categoría de producto, no un insumo de diseño.
 
 **Informe de la incertidumbre y del coste completo, no solo de la precisión.** Para [[stanbkt-bayesian-knowledge-tracing|StanBKT]], la inferencia bayesiana no aporta nada en predicción y todo en poder decir qué efectos eran creíbles. [[shen-sustainable-ai-knowledge-base-cs-education-2026|El informe de Shen et al.]] aporta ablaciones de recuperación, [[llm-training-and-fine-tuning|ajuste fino]] consciente de la cuantización, VRAM, energía por consulta y [[hallucination-risk|alucinaciones]] medidas contra recursos abiertos recuperados, con la propia advertencia de los autores de que el sistema no es un tutor validado. Esa es la disciplina de [[ai-ed-evaluation|evaluación]] que hace comprobable una afirmación de despliegue.
+
+**Un promedio titular puede ocultar la etapa en la que un modelo empeoró.** GRACE envuelve una base de [[cognitive-diagnosis|diagnóstico cognitivo]] basada en grafos en una actualización continua: cada incrustación de nodo de 128 dimensiones se divide en una mitad propia de la etapa y otra genérica de la etapa, de modo que el número de parámetros y el almacenamiento de [[learning-analytics|analítica del aprendizaje]] por entidad se mantienen fijos a medida que llegan nuevos estudiantes y ejercicios. Superó al ajuste fino ingenuo en la mayoría de los pares de conjunto de datos y base (AUC 0,7108 frente a 0,7046 en ASSIST-17), pero el reentrenamiento completo siguió ganando en calidad de ordenación en la mayoría de los entornos, y el olvido medio con signo fue negativo en todos: GRACE perdió más precisión de etapas anteriores que el ajuste fino en ASSIST-17 (AF-ACC −0,2093 frente a −0,1654). Publique métricas por etapa ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Codiseño con docentes y estudiantes
 

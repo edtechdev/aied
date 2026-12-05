@@ -1,7 +1,7 @@
 ---
 title: Desarrollo teórico en la IA en la educación
 created: "2026-09-28T21:02:41-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -9,8 +9,10 @@ research_method: [literature review]
 page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
+connected_concepts: [learning-theories, philosophy-of-ai-in-education, limitations-in-aied-research, research-methods-aied, generative-ai, constructivist, metacognition, cognitive-offloading, learning-gains, ai-education, ai-ed-evaluation, community-of-inquiry, cognitive-surrender, critiques-of-ai-in-education]
+connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, yan-agentivism-learning-theory-ai-2026, deceptive-overgeneralization-adaptive-learning-2026, reclaiming-epistemic-agency-co-agency-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, du-yuan-epistemic-dependence-2026, absent-cognitive-baseline-2026, cognitive-commons-ai-expertise-regeneration, genai-performance-vs-learning, constructing-epistemic-ai-literacy-student-ai-co-programming, credential-cognitive-stewardship-ai-assessment, ai-cognitive-partner-co-regulation-learning, epistemic-proactivity-math, strydom-human-gai-paradigms-2026, critical-thinking-paradox-genai-learning-2026, dollinger-equitable-assessment-ai-2026, shaw-nave-cognitive-surrender-2026, reconceptualizing-community-inquiry-generative-ai, farazouli-navigating-uncertainty-teachers-genai-2026, rismanchian-ai-education-four-decades-aixed-2026, daoism-ai-education-philosophy-2026, edubehaviors-auditable-coding-educational-dialogues-2026, metacognitive-ownership-human-ai-regulation-2026, synthetic-position-self-authorship-2026, capability-decision-model-teacher-readiness-2026, ai-connectedness-adolescent-mental-health-2026, page-cognitive-partnership-cycle-human-ai-2026, friction-paradox-generative-ai-education-abroad-2026, webb-pck-genai-2026]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -22,8 +24,6 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [learning-theories, philosophy-of-ai-in-education, limitations-in-aied-research, research-methods-aied, generative-ai, constructivist, metacognition, cognitive-offloading, learning-gains, ai-education, ai-ed-evaluation, community-of-inquiry, cognitive-surrender, critiques-of-ai-in-education]
-connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, yan-agentivism-learning-theory-ai-2026, deceptive-overgeneralization-adaptive-learning-2026, reclaiming-epistemic-agency-co-agency-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, du-yuan-epistemic-dependence-2026, absent-cognitive-baseline-2026, cognitive-commons-ai-expertise-regeneration, genai-performance-vs-learning, constructing-epistemic-ai-literacy-student-ai-co-programming, credential-cognitive-stewardship-ai-assessment, ai-cognitive-partner-co-regulation-learning, epistemic-proactivity-math, strydom-human-gai-paradigms-2026, critical-thinking-paradox-genai-learning-2026, dollinger-equitable-assessment-ai-2026, shaw-nave-cognitive-surrender-2026, reconceptualizing-community-inquiry-generative-ai, farazouli-navigating-uncertainty-teachers-genai-2026, rismanchian-ai-education-four-decades-aixed-2026, daoism-ai-education-philosophy-2026, edubehaviors-auditable-coding-educational-dialogues-2026, metacognitive-ownership-human-ai-regulation-2026, synthetic-position-self-authorship-2026, capability-decision-model-teacher-readiness-2026, ai-connectedness-adolescent-mental-health-2026, page-cognitive-partnership-cycle-human-ai-2026, friction-paradox-generative-ai-education-abroad-2026, webb-pck-genai-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -56,7 +56,7 @@ La posición sintética añade una apuesta rival que sí enuncia proposiciones: 
 
 - **Agentivismo.** [[yan-agentivism-learning-theory-ai-2026|Yan y Gašević (2026)]] proponen el agentivismo como una teoría del aprendizaje de alcance medio para la [[human-ai-collaboration|interacción entre personas e IA]], que define el aprendizaje como un crecimiento duradero de la capacidad humana y no como la finalización exitosa de una tarea con IA, y que especifica cuatro mecanismos: la agencia delegada, el seguimiento y la verificación epistémicos, la internalización reconstructiva y la transferencia con apoyo reducido. Lo que lo separa de las otras apuestas actuales es la falsabilidad: enuncia seis proposiciones, entre ellas que el aprendizaje es más sólido cuando la IA preserva la responsabilidad de quien aprende sobre el encuadre del problema, el establecimiento de criterios y la justificación que cuando suministra respuestas. También sostiene que exigir verificación debería mejorar el desempeño diferido, mientras que la delegación repetida y de bajo roce sin reconstrucción debería debilitar la calibración que el estudiantado tiene de su propia competencia.
 
-La teorización del lado docente asume ahora el mismo compromiso de comprobabilidad: el Modelo de Capacidad-Decisión sitúa la capacidad de [[tpack|AI-TPACK]] aguas arriba de la actitud y el control conductual percibido y nombra cuatro condiciones de refutación —fallo de mediación, colapso discriminante, nulidad de moderación y redundancia de contexto—, aunque el modelo sigue sin probarse ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
+La teorización del lado docente asume ahora el mismo compromiso de comprobabilidad: el Modelo de Capacidad-Decisión sitúa la capacidad de [[tpack|AI-TPACK]] aguas arriba de la actitud y el [[theory-of-planned-behavior|control conductual percibido]] y nombra cuatro condiciones de refutación —fallo de mediación, colapso discriminante, nulidad de moderación y redundancia de contexto—, aunque el modelo sigue sin probarse ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 
 - **Co-agencia epistémica.** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Aprender con máquinas]] construye «hacia una teoría de la co-agencia epistémica», un modelo informado por la teoría sobre cómo quienes aprenden y los sistemas de IA generativa producen conjuntamente conocimiento y comprensión.
 - **La línea base cognitiva ausente (ACB).** [[absent-cognitive-baseline-2026|La línea base cognitiva ausente]] teoriza una brecha estructural en la [[self-assessment|autoevaluación]] académica del estudiantado nativo en IA: un marco de tres dimensiones que explica por qué el estudiantado sobreestima su aprendizaje cuando la IA infla su desempeño.
@@ -96,6 +96,8 @@ Otra contribución de marco es [[rismanchian-ai-education-four-decades-aixed-202
 ## El problema del uso de la teoría en la IA en la educación
 
 La teorización del campo es desigual. [[limitations-in-aied-research|Las limitaciones de la investigación sobre IA en la educación]] documentan que los estudios del área usan con frecuencia la teoría de forma débil o acrítica, una debilidad metodológica recurrente junto a las lagunas de reproducibilidad y de medición. Las revisiones encuentran que muchos artículos aplican la teoría de forma superficial o no la aplican en absoluto (por ejemplo, [[llm-critical-thinking-teamwork-review|revisiones de literatura]] que señalan pocos estudios que fundamenten las intervenciones en la teoría del aprendizaje). Esto convierte el *desarrollo* teórico —y el *uso* de la teoría— en una preocupación de calidad tanto como en un producto académico, y conecta con los [[research-methods-aied|métodos de investigación]] y con la [[ai-ed-evaluation|evaluación de la IA en la educación]].
+
+El desarrollo de marcos tiene una etapa anterior a la falsación: si las personas que aplicarían una taxonomía leen sus categorías del mismo modo. Tres miembros del personal académico de una institución neozelandesa de formación profesional y terciaria calificaron ocho clasificaciones del AI-Teacher Teaching Tasks Spectrum y devolvieron un kappa de Fleiss de 0,73, leído como sustancial y ofrecido como un primer paso en una agenda iterativa de [[ai-ed-evaluation|evaluación de marcos]]. La comprobación tiene un techo: el panel respaldó los peldaños procedimentales, declinó juzgar los peldaños de aplicación compartida y evaluativos, y se dividió ante el trabajo creativo e inspirador, así que la legibilidad para tres lectores queda establecida mientras la asignación central del marco sigue sin probarse ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
 
 ## Relación con la filosofía de la IA en la educación
 

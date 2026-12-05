@@ -1,15 +1,10 @@
 ---
 title: Aprendizaje adaptativo
 created: "2026-09-28T19:11:03-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
-confidence: high
-translation_of: concepts/adaptive-learning
-source_updated: "2026-11-24T09:30:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -23,8 +18,17 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+confidence: high
 connected_concepts: [online-teaching-and-learning, knowledge-tracing, personalized-learning, intelligent-tutoring, student-modeling, scaffolding, cognitive-diagnosis, llm, learning-analytics, higher-ed, k-12, formative-assessment, behaviorism, ai-technologies, recommender-systems-and-learning-paths]
 connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffold-collaborative-problem-solving-2026, adaptive-pretesting-retention, adaptive-scaffolding-cognitive-engagement-its, ai-enhanced-pbl-chatgpt-scaffolding-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-student-engagement-online-learning-review-2025, alsheikh-mapping-ai-integration-higher-education-2026, an-goel-self-directed-modeling-2026, ayasrah-adaptive-assessment-conceptual-mastery-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, bin-bakheet-adaptive-ai-stem-deep-learning-2026, burneo-can-edtech-close-learning-gaps-2026, chudziak-ai-math-tutoring-platform, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, colearn-agentic-tutor-co-learning-loop-2026, configuration-aware-diagnostic-adaptive-scaffolding-2026, context-based-ai-secondary-chemistry-2026, deceptive-overgeneralization-adaptive-learning-2026, graph-its-adaptive-algorithms-2026, khalifeh-redefining-personalized-learning-ai-2026, making-ai-tutoring-productive-mastery-math-2026, mars-momentum-aware-adaptive-rating-assessment-2026, mejeh-fromm-srl-adaptive-learning-feedback-2026, riedmann-reinforcement-learning-education-review-2026, simon-student-engagement-adaptive-learning-2026, stanford-evidence-base-ai-k12-2026, turano-ai-tutoring-not-a-monolith-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, zerkouk-comprehensive-review-its-2025, zhao-deeptutor-agentic-personalized-tutoring-2026, ma-ai-cal-rct-rural-china-2026]
+translation_of: concepts/adaptive-learning
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -55,6 +59,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 
 La evidencia es mixta: los sistemas adaptativos mejoran los resultados cuando la adaptación se apoya en [[student-modeling|modelos del estudiante]] fiables, pero una adaptación mal calibrada puede perjudicar el aprendizaje. La [[personalized-learning|investigación sobre personalización]] distingue la adaptación eficaz de la personalización superficial. [[khalifeh-redefining-personalized-learning-ai-2026|Las revisiones sistemáticas]] encuentran que el aprendizaje «adaptativo», «personalizado», «individualizado» y «a medida» se usa de forma inconsistente, así que los tamaños del efecto dependen en gran medida de cómo se operacionalice la adaptación, y el campo reclama un marco unificado.
 
+Las revisiones de la adaptatividad consciente del estado deben leerse del mismo modo. De 17 sistemas directos de IA generativa con gemelo digital en educación en ingeniería, 11 alcanzaron un acoplamiento consciente del estado, y aun así los resultados de viabilidad y percepción superaron con creces la evidencia sobre rendimiento, retención o transferencia ([[xu-simulation-adaptive-tutoring-digital-twins-2026|Xu et al. (2026)]]).
+
 Una revisión PRISMA 2020 que cribó 959 registros hasta quedarse con 22 intervenciones en educación superior sitúa las rutas adaptativas y los [[recommender-systems-and-learning-paths|sistemas de recomendación]] entre las principales aplicaciones de la IA, pero la mayoría de los estudios mejoraron la práctica existente en lugar de transformarla ([[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al. (2026)]]).
 
 **Lo que impulsa la adaptación es la fundamentación pedagógica, no la capacidad técnica.** Una revisión de 15 años sobre 127 estudios de tutoría inteligente encuentra que la mayoría de los sistemas se construyeron en torno a lo que la tecnología puede hacer y no a un principio pedagógico declarado, y sitúa la ganancia media de los ITS en torno al 20% frente a hasta un 98% en la tutoría humana ([[zerkouk-comprehensive-review-its-2025|Zerkouk et al. (2025)]]).
@@ -68,6 +74,8 @@ Una revisión alineada con PRISMA de 44 estudios encuentra que la literatura sob
 ## La era de la IA: la adaptación basada en LLM y sus riesgos
 
 La [[generative-ai|IA generativa]] ha ampliado lo que pueden hacer los sistemas adaptativos: los tutores conversacionales [[agentic-ai|agénticos]], el contenido fundamentado en [[rag|RAG]] y la tutoría impulsada por [[llm|LLM]] que ofrecen los [[intelligent-tutoring|sistemas de tutoría inteligente]] adaptan no solo la dificultad de los problemas, sino también el lenguaje y el estilo de explicación (por ejemplo, [[learnmate2-llm-adaptive-learning|LearnMate-2]], [[deeptutor|DeepTutor]], [[chudziak-ai-math-tutoring-platform|tutoría adaptativa multiagente]]). Sin embargo, la adaptación basada en LLM introduce riesgos nuevos: sin [[student-modeling|modelos del estudiante]] fiables, la adaptación puede apoyarse en señales superficiales; la sobre-adaptación puede reducir el esfuerzo productivo que el estudiantado necesita (véanse [[desirable-difficulties|dificultades deseables]] y [[cognitive-offloading|dependencia excesiva]]); y el equilibrio entre personalizar y preservar la [[agency|agencia]] de quien aprende es una pregunta de diseño abierta (véase [[agentic-ai|IA agéntica]]). Una variante de adaptación solicitada por quien aprende funciona sin [[student-modeling|modelo del estudiante]] alguno. En el curso de posgrado de Sidorkin (2026) las lecturas se ajustaban solo cuando el estudiantado hacía preguntas de seguimiento para reformularlas, profundizarlas, simplificarlas o localizarlas, y las peticiones orientadas a la comprensión producían de forma fiable un [[scaffolding|andamiaje]] más denso (entre 3,4 y 8,7 veces más marcadores definicionales que el texto de referencia). Exigir al menos tres preguntas de seguimiento por lectura convirtió el material en una interacción. También traslada la carga adaptativa a quien aprende: aquí la adaptación solo ocurre si el estudiante sabe qué pedir.
+
+Una preocupación complementaria es la coordinación. [[gutierrez-aid-cif-agent-mediated-curriculum-2026|Gutiérrez (2026)]] sostiene que, cuando los agentes componen contenido en el momento de uso en un curso con varias secciones, la personalización debe mantenerse cerrada dentro del conjunto de rutas admisibles del currículo y el contenido generado debe cumplir tolerancias de hecho, lógica, norma y formato. Eso replantea la fiabilidad de un medio generativo como una propiedad curricular y no como una propiedad del modelo.
 
 ## Relación con el aprendizaje personalizado y la tutoría inteligente
 
@@ -84,7 +92,7 @@ El aprendizaje adaptativo se confunde con frecuencia con el [[personalized-learn
 - **La adaptatividad basada en la corrección puede detener la práctica demasiado pronto.** [[deceptive-overgeneralization-adaptive-learning-2026|An, McLaren y Stamper (2026)]] encontraron que los sistemas adaptativos que infieren el dominio a partir de la corrección corren el riesgo de terminar la práctica antes de que quien aprende se enfrente a contextos en los que debería abstenerse de la acción aprendida, lo que deja sin detectar la sobre-generalización engañosa. Recomiendan incluir tareas detectoras de «no actuar» antes de que se activen las reglas de parada por dominio, de modo que la adaptación ponga a prueba la comprensión condicional (saber cuándo abstenerse de actuar) y no solo la corrección.
 
 - **Una racha de dominio no es aprendizaje duradero.** En un experimento de campo de 6.000 estudiantes de secundaria, una regla de dominio de tres aciertos consecutivos apoyada por IA elevó el rendimiento definido por la plataforma en alrededor de 28,7 puntos porcentuales sin mejorar una prueba diferida una semana después, así que las métricas de dominio necesitan validarse contra el aprendizaje diferido en lugar de sustituirlo ([[making-ai-tutoring-productive-mastery-math-2026|Oreopoulos et al. (2026)]]).
-- **Adapte el *tipo* de implicación cognitiva, no solo la dificultad.** [[adaptive-scaffolding-cognitive-engagement-its|Tithi et al. (2026)]] encontraron que las políticas de BKT y de aprendizaje por refuerzo profundo que asignaban ejemplos resueltos guiados (activos) o con errores (constructivos) superaron ambas a la asignación aleatoria en un tutor de lógica con 113 estudiantes (postest 72,3 y 72,5 frente a 65,7), sirviendo el BKT mejor al estudiantado con bajo [[prior-knowledge|conocimiento previo]] y el DRL al de conocimiento alto.
+- **Adapte el *tipo* de implicación cognitiva, no solo la dificultad.** [[adaptive-scaffolding-cognitive-engagement-its|Tithi et al. (2026)]] encontraron que las políticas de BKT y de aprendizaje por refuerzo profundo que asignaban [[worked-examples|ejemplos resueltos]] guiados (activos) o con errores (constructivos) superaron ambas a la asignación aleatoria en un tutor de lógica con 113 estudiantes (postest 72,3 y 72,5 frente a 65,7), sirviendo el BKT mejor al estudiantado con bajo [[prior-knowledge|conocimiento previo]] y el DRL al de conocimiento alto.
 
 - **Más retroalimentación no es mejor retroalimentación.** En un curso adaptativo de estocástica de ocho semanas (194 estudiantes), la retroalimentación directiva, informativa y transformadora se adoptaron de forma distinta, y la transformadora se asoció con sobrecarga cognitiva en lugar de con una mejor regulación: la adaptatividad tiene que encajar con la fase y la necesidad de quien aprende, no maximizar la densidad de la retroalimentación ([[mejeh-fromm-srl-adaptive-learning-feedback-2026|Mejeh y Fromm (2026)]]).
 - **Un perfil no es un rasgo.** Las puntuaciones de estrategia variaron principalmente por el contexto y no por el estudiante, con una correlación intraclase media de 0,14 en 234 estudiantes de primaria, y el 74,6% de los fallos con alta demanda de coordinación volvían directamente a otro fallo sin intervención ([[configuration-aware-diagnostic-adaptive-scaffolding-2026|Geoffre, Yuan y Geoffre (2026)]]). Una adaptación construida sobre un tipo estable de estudiante descarta la mayor parte de la señal; leer el estado en el que se encuentra quien aprende no lo hace.

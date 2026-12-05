@@ -1,7 +1,7 @@
 ---
 title: Educación en profesiones
 created: "2026-11-17T15:00:00-05:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-12-03T06:45:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -9,17 +9,21 @@ assessment: [assessment-validity, authentic-assessment]
 level: [higher ed]
 confidence: medium
 audience: [instructors, administrators, curriculum designers]
-translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [discipline-specific-aied, medical-education, nursing-education, legal-education, teacher-education, design-education, libraries, stem-education, social-sciences-education, assessment-validity, authentic-assessment, professional-training]
 connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026]
+translation_of: concepts/professions-education
+source_updated: "2026-12-03T06:45:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -53,6 +57,8 @@ Esa estructura determina cómo llega la IA generativa. En una disciplina evaluad
 Cada profesión de este conjunto certifica un juicio que no puede externalizarse, y todas ellas tienen ahora que demostrar que ese juicio se ejerció. Recurren tres respuestas. La primera es acercar la evidencia a la práctica: estaciones de ECOE, validación clínica, revisión de taller, visitas docentes. La segunda es vigilar a la persona candidata en lugar del artefacto, que es donde entran la supervisión remota y la vigilancia, y cuyo coste la literatura de enfermería tasa en vigilancia y equidad. La tercera es cambiar lo que la puerta pregunta, siguiendo el argumento de [[assessment-validity|validez]] de que una prueba del constructo equivocado es peor que una prueba difícil del constructo correcto.
 
 Las profesiones tienen una ventaja de la que carecen las disciplinas: un organismo externo al que se le puede pedir que redefina la puerta. También tienen el riesgo correspondiente, que es que la puerta se mueva más despacio que la herramienta. El estudio de los exámenes jurídicos italianos es el caso más claro de una profesión que mide su propia puerta contra un modelo en lugar de discutir sobre ella.
+
+**En algunas profesiones el informe es la prueba.** La educación en ciencias forenses conlleva una restricción probatoria que la mayoría de las disciplinas no tiene: el relato escrito de una reconstrucción es en sí mismo el producto del trabajo, de modo que un documento fluido es una afirmación sobre la evidencia y no un borrador ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall y Preece, 2026]]). Los autores sostienen que esto hace que las debilidades de la IA generativa sean más agudas y sus usos más estrechos en los programas forenses que en la educación superior general, y que la justificación del método y la detección de fallos son las habilidades que sobreviven a un sistema capaz de producir prosa aceptable. El artículo es una revisión, no un ensayo.
 
 ## Implicaciones para los programas profesionales
 

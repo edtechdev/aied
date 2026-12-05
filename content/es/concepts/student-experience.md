@@ -1,7 +1,7 @@
 ---
 title: Experiencia del estudiantado
 created: "2026-09-28T19:10:59-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-02T15:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -10,10 +10,8 @@ ethics: [equity-in-ai-education]
 level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
-translation_of: concepts/student-experience
-source_updated: "2026-11-29T09:15:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
+connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026, rojas-estrada-zmet-student-perceptions-genai-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -27,8 +25,14 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
-connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+translation_of: concepts/student-experience
+source_updated: "2026-12-02T15:00:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -53,6 +57,7 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 - **Motivación y agencia:** [[ai-availability-student-motivation|La disponibilidad de IA y la motivación]] examina si saber que la IA está disponible cambia el esfuerzo del estudiantado. [[aied-unfinished-mission-bypass|La misión inacabada de la IA en educación]] enmarca la [[agency|agencia]] y la [[motivation|motivación]] como retos centrales.
 - **Percepciones y actitudes:** las [[genai-usage-design-students-survey|encuestas sobre uso de IA generativa]] y los [[student-mental-models-genai|estudios sobre modelos mentales]] investigan cómo entiende y confía el estudiantado en la IA.
 - **Dimensiones de equidad:** la experiencia del estudiantado se cruza con la [[equity-in-ai-education|equidad en la educación con IA]]: el acceso a la IA y su eficacia varían entre poblaciones estudiantiles.
+- El volumen y la cobertura son cosas distintas. La revisión que hay detrás de un estudio de 2026 con cinco tríos de amistad encontró que la [[academic-integrity|integridad académica]] y el rendimiento habían absorbido la mayor parte de la atención sobre IA generativa, mientras que el propósito, la pertenencia, la implicación, las relaciones y el respeto propio, las condiciones que un marco de [[well-being|bienestar]] trata como la sustancia de la vida universitaria, apenas se habían examinado. El desequilibrio importa en la práctica: las facetas que un curso diseñaría son las menos estudiadas, mientras que las que tienen más evidencia son aquellas sobre las que ya actúa la política de evaluación ([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
 
 ## Cómo afecta la IA al estudiantado
 
@@ -108,6 +113,8 @@ Los resultados de más largo plazo que vive el estudiantado —si vuelve el trim
 Las medias dentro de un perfil positivo pueden ocultar aquello de lo que se queja el estudiantado. En el perfil de cinco dimensiones del marco de anatomía, la autonomía obtuvo la puntuación más baja de las dimensiones de beneficio, 3,57 sobre 5, mientras que la sobrecarga de información y la presión cognitiva fueron la limitación más frecuente que nombró el estudiantado, de modo que la cohorte que valoró más alto la integración clínica también describió el formato como pesado ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). Una única cifra de satisfacción lo registraría como aprobación.
 
 Noventa y seis estudiantes de grado valoraron una plataforma de discusión con IA obligatoria como positiva en claridad (1,52), fiabilidad (1,22) y eficiencia (1,06), pero neutra en atractivo (0,54) y en las escalas hedónicas de estimulación (0,31) y novedad (0,48), con desviaciones estándar cercanas o superiores a un punto de la escala en todas ellas ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]). Esa división aporta más que las medias: una plataforma puede valer la pena usarla y aun así no gustar, y una única cifra de satisfacción no distingue lo uno de lo otro.
+
+Dos estudiantes pueden describir un uso idéntico de la IA y referirse a cosas distintas. En [[rojas-estrada-zmet-student-perceptions-genai-2026|un estudio ZMET con 20 estudiantes de grado]] de cuatro universidades latinoamericanas, el estudiantado asignó a la herramienta uno de tres roles (instrumento, interlocutor o autoridad que ya sabe), y los sentimientos que acompañaban al rol diferían más que la conducta. El alivio por poder empezar convivía con la incomodidad de cruzar una línea, y ninguno de los dos cambió lo que hacían. El método también merece atención: la elicitación de metáforas sacó a la luz la asignación de rol que un ítem Likert sobre frecuencia habría aplanado.
 
 ## Conexiones
 

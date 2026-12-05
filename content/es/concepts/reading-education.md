@@ -1,6 +1,7 @@
 ---
 title: "Enseñanza de la lectura"
 created: "2026-11-05T02:16:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -9,11 +10,8 @@ assessment: [assessment, assessment-validity]
 ethics: [neurodiversity, accessibility]
 audience: [instructors, curriculum designers, researchers]
 level: [primary education, k 12, higher ed]
+connected_faqs: [ai-support-reading-comprehension]
 confidence: medium
-updated: "2026-11-15T10:32:41-05:00"
-translation_of: "concepts/reading-education"
-source_updated: "2026-11-14T08:32:58-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -24,9 +22,15 @@ ai_assist:
     role: translation
     date: "2026-11-05"
     agent: hermes-agent
-connected_faqs: [ai-support-reading-comprehension]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [ai-education, language-learning, writing-education, english-education, educational-nlp, assessment, motivation, scaffolding, neurodiversity, accessibility, generative-ai]
 connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026]
+translation_of: "concepts/reading-education"
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -60,7 +64,7 @@ Ese es un resultado de medición, no un estudio de resultados, y la distinción 
 
 ## Evaluar la lectura
 
-La evaluación de la lectura es donde la IA aparece más a menudo como un dispositivo que ahorra trabajo. El estudio de caso profesional de Almirabi construyó la Evaluación de Lectura Motivacional Mediada por IA en torno a seis cuestionarios de opción múltiple con 53 estudiantes de grado de EFL con L1 árabe, pasando de un pasaje de libro de texto a pasajes generados por IA, y de la aplicación en línea sin supervisión al papel con vigilancia ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Las puntuaciones subieron del 69,4% en el cuestionario del libro de texto a una media de ciclo del 76,5%, con el agregado de IA 4,2 puntos por encima del cuestionario del libro de texto una vez excluidos los cuestionarios sin supervisión. El autor es explícito en que la fuente del pasaje, la modalidad de aplicación, la vigilancia y la secuencia no se aislaron, y en que la [[motivation|motivación]] nunca se midió, de modo que los datos son compatibles con un beneficio motivacional más que evidencia de él.
+La evaluación de la lectura es donde la IA aparece más a menudo como un dispositivo que ahorra trabajo. El estudio de caso profesional de Almirabi construyó la Evaluación de Lectura Motivacional Mediada por IA en torno a seis cuestionarios de opción múltiple con 53 [[undergraduate-education|estudiantes de grado]] de EFL con L1 árabe, pasando de un pasaje de libro de texto a pasajes generados por IA, y de la aplicación en línea sin supervisión al papel con vigilancia ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Las puntuaciones subieron del 69,4% en el cuestionario del libro de texto a una media de ciclo del 76,5%, con el agregado de IA 4,2 puntos por encima del cuestionario del libro de texto una vez excluidos los cuestionarios sin supervisión. El autor es explícito en que la fuente del pasaje, la modalidad de aplicación, la vigilancia y la secuencia no se aislaron, y en que la [[motivation|motivación]] nunca se midió, de modo que los datos son compatibles con un beneficio motivacional más que evidencia de él.
 
 Un segundo estudio avanza en la dirección opuesta, tratando la retroalimentación de IA como un proceso centrado en el estudiante y no como una comodidad de puntuación. En un cuasiexperimento de dos meses con 200 estudiantes de séptimo grado en Shenzhen, la [[feedback|retroalimentación]] apoyada en ChatGPT sobre lectura en chino produjo una ganancia de 30,40 puntos en una medida de retroalimentación y de 17,95 en orientación a la retroalimentación, frente a descensos en la clase con retroalimentación convencional ([[chatgpt-feedback-orientation-chinese-reading-2026|Chen et al., 2026]]). El mecanismo que se afirma es la [[feedback-literacy|alfabetización en retroalimentación]], no la comprensión, y la pregunta de [[assessment|evaluación]] —si las puntuaciones significan lo mismo en todas las condiciones— queda abierta.
 

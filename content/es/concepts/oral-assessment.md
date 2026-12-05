@@ -1,9 +1,10 @@
 ---
 title: Evaluación oral
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-11-30T08:26:04-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
+connected_resources: [code-viva]
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [scaffolding, metacognition]
 technology: [generative-ai, llm, speech-and-voice-technologies]
@@ -12,10 +13,6 @@ ethics: [trust]
 audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
-connected_resources: [code-viva]
-translation_of: concepts/oral-assessment
-source_updated: "2026-11-29T09:15:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -34,8 +31,15 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
+translation_of: concepts/oral-assessment
+source_updated: "2026-11-30T08:26:04-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -59,6 +63,8 @@ Ese giro es ahora visible en toda la investigación, pero de forma desigual. Par
 
 [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton (2025)]] presenta la forma más fuerte del argumento. Partiendo de la literatura sobre la [[authentic-assessment|evaluación auténtica]], el caso que el artículo hace a favor del examen oral se apoya en su interactividad: las preguntas pueden retenerse hasta el momento del examen, las preguntas de seguimiento pueden improvisarse y quien aprende no puede ensayar una respuesta a una pregunta que no ha visto. El formato también bloquea la memorización mecánica, porque el recuerdo se comprueba mediante la explicación y no mediante la reproducción. El artículo es una revisión y una toma de posición en *Educational Researcher*, no un estudio empírico, y termina con trece recomendaciones de implementación numeradas en lugar de con evidencia de mejores resultados.
 
+Las recomendaciones son donde se decide la validez del formato. Luzyanin cita la literatura sobre el oral estructurado para cuatro controles: el mismo número de preguntas de cada nivel de dificultad para cada candidato, un tiempo y una asignación de preguntas impuestos, calificación con [[rubrics|rúbrica]] en tiempo real y una explicación completa al estudiantado de la estructura de antemano. Su propósito es impedir que la apariencia, el acento o la [[anxiety-and-stress|ansiedad]] de base muevan una puntuación, lo que convierte la viva en un instrumento de evidencia del proceso y no en un test de personalidad. Los controles son diseño prestado, ofrecidos sin evidencia de que un oral estructurado produzca mejores juicios sobre la materia ([[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin, 2026]]).
+
 La versión honesta de la afirmación sobre la integridad es más estrecha de como se formula a menudo. Los exámenes orales hacen que la sustitución sea más difícil de ocultar; la evidencia no muestra que reduzcan el uso de IA. En [[code-review-genai-cs1|el estudio de revisión oral de código en CS1]], las entrevistas semanales de quince minutos cargaban con el setenta por ciento de la nota de cada tarea, y los caracteres pegados sobre el total siguieron subiendo del 61,0% al 68,1% (p < 0,0001) a lo largo de tres semestres, mientras que las notas de examen variaron un dos por ciento estadísticamente no significativo. El noventa por ciento del estudiantado dijo que las revisiones le motivaron a entender mejor su código y el sesenta y cinco por ciento que le ayudaron a evitar la dependencia excesiva de la IA, pero la conducta medida no acompañó. La evaluación oral cambió lo que podía ocultarse, no lo que hizo el estudiantado.
 
 La versión acotada de esa salvaguarda aparece en el modelo de evaluación de Webb-Davies, Ratner y Bassett, donde un oral se activa solo cuando quien evalúa no puede reconstruir un vínculo plausible entre una línea base de razonamiento observada y el trabajo final entregado. Los autores son explícitos en que no se trata de un oral rutinario: pregunta cómo se desarrolló una posición o por qué se eligió una evidencia, y una explicación confirmada no conlleva penalización. El diseño mantiene la evaluación oral lo bastante rara como para ser escalable, a la vez que reconoce que el juicio en sí no puede automatizarse ([[webb-davies-voice-first-written-assessment-2026|Webb-Davies et al., 2026]]).
@@ -79,6 +85,8 @@ Un formato de ensayo pertenece a este inventario: en AIView, 31 estudiantes de i
 
 **La evidencia oral como defensa y no como examen.** [[tool-invariant-framework-agentic-ai|Un marco de evaluación invariable respecto a la herramienta]] combina pruebas en clase sin IA con defensas orales de diez minutos de trabajos asistidos por IA a los que se han quitado los comentarios, puntuadas por comprensión del código, entendimiento del método, terminología, interpretación y verificación, con la verificación exigida para aprobar independientemente del total. El diseño se argumenta más que se valida; la propia aritmética del artículo para quince estudiantes son dos horas y media de contacto por tarea y unas veintiocho horas de contacto por semestre repartidas en once tareas defendidas.
 
+**Una defensa que todo el equipo tiene que poder dar.** En un curso de 96 horas de gestión del desarrollo de software, el oral final cubre el ciclo de vida, las decisiones arquitectónicas, la gestión de riesgos y la evolución del producto, y a cualquier miembro se le puede preguntar por cualquier parte aunque cada uno presente una. La regla se anuncia al inicio del curso, y el argumento de los autores es que anunciarla es lo que hace el trabajo: un equipo no puede entregar la arquitectura a un miembro y el despliegue a otro cuando cualquiera de los dos puede tener que responder por ambos. La propiedad se convierte en una condición del diseño y no en algo que la defensa revele por casualidad ([[fontela-schenone-ai-tools-software-development-management-2026|Fontela y Schenone, 2026]]).
+
 **Sondeo por muestreo, no cobertura total.** Deng (2026) propone examinar cara a cara una selección aleatoria del propio trabajo entregado por el estudiantado, bajo cuatro condiciones de credibilidad: más de un examinador, sesiones grabadas y auditables, una vía de apelación y un consultor que no sea el certificador ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). El diseño se argumenta y no se pone a prueba, pero resuelve el muro de las horas de contacto mediante el muestreo en lugar de examinar todo.
 
 El formato de interacción decide qué puede certificar una tarea de habla mediada por IA. Las tareas de diálogo del Duolingo English Test, 713 de ellas en el piloto, exigían seleccionar respuestas y no conversar de forma reactiva, lo que según quienes revisaron el examen desalinea las exigencias cognitivas de la tarea con el constructo que el test afirma medir ([[ai-second-language-listening-speaking-assessment-2025|Goh y Aryadoust (2025)]]).
@@ -88,6 +96,8 @@ El coste de preparación que hace escasas las vivas no es fijo. Un estudio de ci
 ## Ansiedad, sesgo y a quién perjudica el formato
 
 Se defienden los exámenes orales por motivos de inclusión, porque una respuesta hablada es más difícil de comprar que una escrita, y se critican por los mismos motivos. [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton]] cataloga los retos directamente: carga de programación, ansiedad y sesgo por género, origen étnico, lengua y velocidad de respuesta, además de los efectos de una calificación no anónima. Frente a ello, la evidencia que cita el artículo sugiere que los exámenes orales pueden ser tan inclusivos como los escritos, incluso para estudiantado con dislexia, y que es la falta de familiaridad, y no el formato en sí, lo que impulsa la mayor parte de la ansiedad declarada; el estudiantado de un estudio citado estaba menos ansioso en sus exámenes orales posteriores.
+
+Washbourn sostiene que la explicación de la falta de familiaridad confunde el tipo de ansiedad en juego. La ansiedad ante los exámenes tiene que ver con la recuperación bajo presión de tiempo y responde a la práctica y a condiciones predecibles; la [[anxiety-and-stress|ansiedad]] de una defensa en directo es social y evaluativa: ser observado, cuestionado en el momento, incapaz de ensayar las palabras exactas. Como responde a la consecuencia percibida y no al peso en la nota, una viva que vale una parte modesta de un módulo puede aun así leerse como una audición, y la familiaridad no toca eso. Para el estudiantado con trastornos de ansiedad, autismo u otras necesidades de aprendizaje adicionales, sostiene que el formato añade una barrera que la práctica no puede eliminar, y que algunos responden pidiendo una alternativa, renunciando al desarrollo de habilidades transferibles que el rediseño pretendía ofrecer ([[washbourn-avoiding-ai-authentic-assessment-anxiety-2026|Washbourn, 2026]]).
 
 Cuando la ansiedad baja de verdad, importa el motivo. En la viva mediada por IA, la calma [[self-report-measures|autoinformada]] fue significativamente mayor que en la versión cara a cara (medias 6,50 frente a 5,86, t(34) = −1,97, p = 0,028), y la [[usability-research|usabilidad]] se valoró como buena. Pero la condición cara a cara puntuó significativamente más alto en ayudar al estudiantado a entender su propio trabajo (p = 0,004). Eliminar la observación en directo del profesorado dejó al estudiantado más tranquilo y, según su propio informe, menos esclarecido para sí mismo.
 
@@ -106,6 +116,7 @@ La justificación de integridad del oral también tiene fecha de caducidad: [[co
 - **El techo de escala es la restricción de diseño.** En un taller con 73 docentes de [[cs-education|informática]], la evaluación oral e interactiva se señaló como la evidencia más sólida disponible del entendimiento individual y el remedio menos escalable. Las mitigaciones que describieron quienes participaron fueron la distribución y el muestreo: bolsas compartidas de ayudantes docentes, [[peer-assessment|evaluación entre pares]] con menos peso que un [[summative-assessment|examen final]] y preguntar a un subconjunto rotatorio de estudiantes ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 
 - **La conversación puntuada por máquina se vuelve indulgente cuando quien entrevista andamia.** [[challen-conversational-assessment-chat-exams-2026|Challen y Zilles (2026)]] separaron a un entrevistador ciego a la [[rubrics|rúbrica]] de un evaluador oculto; una recalificación ciega de 40 intentos coincidió en el 35% y otorgó la nota máxima dos veces donde el evaluador desplegado la dio 20 veces.
+- El momento forma parte del diseño, no solo del formato. En un estudio de un solo grupo y quince semanas en un curso preparatorio, 54 estudiantes de nivel A2 a B1 del MCER debatieron semanalmente y fueron calificados con una [[rubrics|rúbrica]] de argumentación oral de cuatro puntos en la semana 1, la semana 4 y el final. Dos evaluadores con un kappa de Cohen de 0,82 puntuaron cuatro dominios por separado, 162 observaciones cada uno, y los dominios divergieron: la claridad de la tesis subió de 2,10 a 2,78, el uso de evidencia nunca salió de la banda de 2,14 a 2,20, y la organización lógica cayó de 2,32 a 2,05. Un oral aplicado una sola vez toma una muestra de los dominios que estén en movimiento en ese punto del trimestre ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ## Concepciones erróneas
 

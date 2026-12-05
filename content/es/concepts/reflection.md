@@ -1,6 +1,7 @@
 ---
 title: "Reflexión"
 created: "2026-11-04T14:20:00-05:00"
+updated: "2026-12-02T15:00:00-05:00"
 type: concept
 foundations: [ai-literacy, academic-integrity]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -12,10 +13,6 @@ level: [higher ed, k 12]
 page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
-updated: "2026-11-23T14:15:00-05:00"
-translation_of: "concepts/reflection"
-source_updated: "2026-11-23T12:00:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -26,8 +23,15 @@ ai_assist:
     role: translation
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
-connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026]
+connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026]
+translation_of: "concepts/reflection"
+source_updated: "2026-12-02T15:00:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -83,6 +87,8 @@ La autenticidad es el problema vivo. [[5p-reflection-model-genai-2026|Kadel et a
 Otros sitúan la reflexión dentro de la maquinaria de evaluación. [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha y Hidayat (2026)]] convierten la reflexión estructurada en una entrada viva que recalibra el siguiente ciclo de retroalimentación en lugar de un añadido a posteriori. [[pedlow-genai-selfassessment-2026|Pedlow y Maldon (2026)]] integran la reflexión guiada dentro de la [[self-assessment|autoevaluación]] de antes y después del semestre como vía hacia la [[academic-integrity|integridad]] y la confianza ética con la IA generativa.
 
 La advertencia más útil proviene de [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard y Prilop (2026)]], cuyo estudio de un año en ocho centros daneses de secundaria superior (59 docentes, 48 estudiantes) encontró cuatro prácticas con IA generativa —explicación, creación, inspiración, mejora— que se expanden en once procesos, cada uno de los cuales puede apoyar el pensamiento reflexivo o reemplazarlo.
+
+Una imagen generada puede hacer visible una carencia en lugar de llenarla. En [[al-muhtadi-ai-reflective-visuals-assessments-2026|un estudio exploratorio con diez estudiantes de primer año]] que ilustraron tareas reflexivas con imágenes generadas por IA, el estudiantado informó de que el valor residía en el ciclo de formular el prompt, juzgar una imagen pobre o inexacta y revisarla, y no en la imagen en sí, y el intento fallido fue a menudo lo que sacó a la luz un malentendido. El estudio es pequeño, de un solo curso y se basa en lo que dijo el estudiantado, así que respalda una hipótesis de diseño y no una afirmación sobre el aprendizaje: el artefacto es útil cuando la corrección es la tarea.
 
 ## Un socio de reflexión con IA puede fallar de forma invisible
 

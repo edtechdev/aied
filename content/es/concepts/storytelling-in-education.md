@@ -1,15 +1,17 @@
 ---
 title: Narrativa en la educación
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-11-15T10:14:32-05:00"
+updated: "2026-11-30T07:23:40-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
 discipline: [language learning]
 level: [k 12]
 confidence: high
+connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
+connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026]
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T07:23:40-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -17,8 +19,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
-connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -45,6 +45,7 @@ La narrativa se fundamenta en la [[motivation|motivación]], la [[student-engage
 - **Narrativa y creatividad:** la narración apoya la [[creativity|creatividad]] y el desarrollo del [[language-learning|idioma]], y se usa para mejorar la motivación y la implicación en contextos de [[k-12]].
 - **La narrativa digital como contrapeso a la IA:** a medida que asciende la [[generative-ai|IA generativa]], la narrativa digital se reencuadra como un vehículo para las capacidades emocionales, culturales y narrativas de las que carece la IA. En un modelo de [[project-based-learning|aprendizaje basado en proyectos]] para la educación en arte y [[design-education|diseño]], el estudiantado tradujo el patrimonio cultural local a narrativas [[multimodal|multimodales]] en 92 obras de narrativa digital, lo que demuestra cómo la narración sostiene la creatividad humana en la era de la IA.
 - **La narrativa generada es fácil de producir y difícil de mantener coherente.** Con 22 estudiantes de STEM, la ficción interactiva generada por IA puntuó bien en claridad narrativa (M = 4,11) y longitud (M = 4,14), pero la implicación se situó en el punto medio neutro (M = 3,08) y la coherencia del contenido de la historia fue lo más débil (M = 2,92) ([[ai-generated-interactive-fiction-education-2026|Rogosch and Schrader, 2026]]). La cocreación hereda esa debilidad en la capa en la que se supone que una historia hace su trabajo.
+- **El coste de la cocreación recae en la estructura y no en la autoría.** A lo largo de dos talleres de cuatro días, 19 niños y niñas de 8 a 14 años escribieron con un botón de sugerencias (10) o con prompts fijos (9). El grupo con sugerencias modificó el 73% de lo que aceptó, aceptó detalles de escenario el 78% de las veces y giros argumentales solo el 48%, e informó de una [[agency|autoría]] de 72,00 frente a 75,56. Sus historias, sin embargo, puntuaron 55,00 en narratividad frente a 70,22, una diferencia descriptiva en una comparación de cohortes. La autoría a nivel de oración sobrevivió; la estructura que sostiene una historia no ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).
 
 - **La historia es el marco evaluativo, no solo el destino de la producción.** En un preescolar turco, 22 niños construyeron libros ilustrados con una docente que redactó todos los prompts de imagen. Sus juicios sobre las imágenes generadas trataban de la adecuación a la historia —cuál de cuatro candidatas conservaría la clase, si un objeto añadido «como un piloto» tenía lugar, si una imagen era fea porque faltaba una flor solicitada—, junto a juicios de verosimilitud como «una mariposa con gafas no puede ser» ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca y Yigit-Gencten, 2026]]). La narrativa dio a la clase una razón para inspeccionar las salidas característica por característica, y fue eso lo que hizo visible en absoluto su razonamiento sobre la herramienta.
 

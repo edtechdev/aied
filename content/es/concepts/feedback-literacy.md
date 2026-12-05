@@ -1,16 +1,20 @@
 ---
 title: Alfabetización en retroalimentación
 created: "2026-09-28T19:12:31-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
+connected_podcasts: [correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop]
 foundations: [ai-literacy]
 pedagogy: [self-regulated-learning]
 assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessment, peer-assessment]
 discipline: [writing education]
 confidence: high
+connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -26,8 +30,6 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -62,7 +64,7 @@ La alfabetización en retroalimentación se enmarca ampliamente como un conjunto
 
 - **La alfabetización en retroalimentación como moderadora del valor de la retroalimentación con IA:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] muestran que la alfabetización en retroalimentación modera el vínculo entre la aceptación de ChatGPT y el [[self-regulated-learning|aprendizaje autorregulado]]: el estudiantado con mayor alfabetización percibe un mayor beneficio de autorregulación en la retroalimentación con IA, mientras que quienes tienen menos alfabetización muestran efectos mínimos o incluso negativos ([[cognitive-offloading|dependencia excesiva]]). La alfabetización en retroalimentación es una condición límite para que el estudiantado pueda «dar sentido» a la retroalimentación con IA.
 
-- **La alfabetización en retroalimentación como vía del uso de IA generativa al pensamiento crítico:** en 421 estudiantes universitarios chinos, la asociación entre el uso de IA generativa y el pensamiento crítico [[self-report-measures|autoinformado]] pasó casi por completo por la alfabetización en retroalimentación con IA generativa (β=0,185, 71,98% del efecto total), y esa vía se fortaleció a medida que aumentaba el pensamiento reflexivo (índice de mediación moderada = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
+- **La alfabetización en retroalimentación como vía del uso de IA generativa al pensamiento crítico:** en 421 [[undergraduate-education|estudiantes de grado]] chinos, la asociación entre el uso de IA generativa y el pensamiento crítico [[self-report-measures|autoinformado]] pasó casi por completo por la alfabetización en retroalimentación con IA generativa (β=0,185, 71,98% del efecto total), y esa vía se fortaleció a medida que aumentaba el pensamiento reflexivo (índice de mediación moderada = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 
 - **La alfabetización en retroalimentación predice el aprendizaje en la escritura asistida por IA:** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et al. (2026)]] encuentran que la alfabetización en retroalimentación fue el único predictor positivo significativo de la nota del ensayo en una tarea de escritura de ensayos mejorada con IA, mientras que [[liu-deris-ai-feedback-literacy-uptake|Liu y Deris (2025)]] desarrollan y validan una escala de Alfabetización en Retroalimentación con IA (AIFL) y muestran que predice la incorporación de la retroalimentación.
 
@@ -107,6 +109,6 @@ Actuar sobre la retroalimentación no es lo mismo que mejorar el artefacto. Entr
 
 ## Concepciones erróneas
 
-- **«La retroalimentación con IA mejora el pensamiento crítico de forma directa.»** En **421 estudiantes universitarios chinos**, la asociación entre el uso de IA generativa y el pensamiento crítico [[self-report-measures|autoinformado]] **pasó por la alfabetización en retroalimentación**. La alfabetización es el mediador, así que una intervención que añade retroalimentación con IA sin desarrollar la capacidad de leerla ataca el término equivocado.
+- **«La retroalimentación con IA mejora el pensamiento crítico de forma directa.»** El volumen no es el mecanismo: añadir retroalimentación con IA sin desarrollar la capacidad de leerla ataca el término equivocado, y las ganancias [[self-report-measures|autoinformadas]] no son ganancias demostradas.
 - **«La alfabetización es una condición previa, no un resultado.»** Un **panel de intercepto aleatorio de tres olas con 399 estudiantes universitarios chinos** encontró que la alfabetización en retroalimentación con IA predecía la implicación agéntica **posterior** (**β = 0,222**), así que el bucle funciona en ambos sentidos. Es dinámica y no una puerta que se cruza una sola vez.
 - **«La accionabilidad es lo que hace que la retroalimentación cambie la escritura.»** A lo largo de tres ciclos de retroalimentación y revisión de escritura en **dos clases intactas de 48 estudiantes cada una**, **la comprensión fue la dimensión** que cargó con el rédito de la revisión. Una retroalimentación que el estudiantado no puede interpretar no mejora por hacerla más accionable.

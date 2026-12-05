@@ -1,6 +1,7 @@
 ---
 title: Analítica del aprendizaje
 created: "2026-09-25T04:30:56-04:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -10,11 +11,6 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
-translation_of: concepts/learning-analytics
-source_updated: "2026-11-29T08:05:00-05:00"
-updated: "2026-11-29T13:00:49-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -48,8 +44,16 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026]
+translation_of: concepts/learning-analytics
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -101,7 +105,7 @@ Dos agentes de programación a los que se dieron los mismos datos de curso y tre
 
 Un panel orientado al estudiantado vale tanto como su alcance: en un estudio de escritura de grado 9 en Hong Kong, un clasificador de consignas alcanzó un F1 macro de 0,757, cerca de un tercio de los 46 estudiantes abrió los tres paneles de uso de IA generativa, y las diferencias de grupo en copia y en [[prompt-engineering|formulación de consignas]] orientada al aprendizaje no fueron fiables ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
-La analítica puede auditar la tarea antes de que el estudiantado se la encuentre. En cuatro grupos focales con 26 estudiantes universitarios de áreas STEM, la utilidad percibida de un foro de discusión siguió a la demanda cognitiva de la consigna y no a la plataforma, razón por la cual la respuesta de diseño es un panel para el docente que clasifica una consigna en borrador y sugiere revisiones ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner y Nugent, 2026]]). La detección tiene el punto ciego simétrico: al comparar más de 5.000 consignas con un banco de 572 preguntas, 121 superaron el umbral de similitud de 75 y la revisión manual confirmó 74 como búsqueda de soluciones, de modo que la copia literal era visible y la paráfrasis no ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry y Dosse, 2026]]).
+La analítica puede auditar la tarea antes de que el estudiantado se la encuentre. En cuatro grupos focales con 26 [[undergraduate-education|estudiantes universitarios]] de áreas STEM, la utilidad percibida de un foro de discusión siguió a la demanda cognitiva de la consigna y no a la plataforma, razón por la cual la respuesta de diseño es un panel para el docente que clasifica una consigna en borrador y sugiere revisiones ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner y Nugent, 2026]]). La detección tiene el punto ciego simétrico: al comparar más de 5.000 consignas con un banco de 572 preguntas, 121 superaron el umbral de similitud de 75 y la revisión manual confirmó 74 como búsqueda de soluciones, de modo que la copia literal era visible y la paráfrasis no ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry y Dosse, 2026]]).
 
 Una codificación de frecuencias de datos [[qualitative-research|cualitativos]] es un punto de entrada y no un veredicto: en un estudio con diez participantes, algunos docentes leían las codificaciones de frecuencia como una vía productiva para entrar en el material, mientras otros advertían que ocultan respuestas raras pero críticas, de modo que el diseño mantiene cada vista agregada vinculada al texto literal del estudiantado ([[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]).
 
@@ -171,6 +175,8 @@ La instrumentación a nivel de proceso es el siguiente escalón hacia abajo de l
 Los paneles y los sistemas de alerta temprana concentran el riesgo de [[automation-bias|sesgo de automatización]]: una bandera afirma un juicio que una persona puede aceptar porque existe y no porque se haya comprobado.
 
 Manteniendo constantes los indicadores multimodales y añadiendo solo una explicación narrativa, la interpretación (η² = 0,166) y la construcción de significado (η² = 0,220) del profesorado en formación inicial aumentaron, mientras que la transformación accionable no se movió: la capa de interpretación, y no los datos, era el cuello de botella ([[liu-teaching-analytics-dashboard-2026|Liu et al., 2026]]).
+
+**Un panel cambia la práctica cuando el docente puede cambiar el trabajo del estudiante.** Tres docentes de matemáticas de secundaria usaron el mismo panel interactivo en la misma tarea y siguieron la misma secuencia cada vez (supervisar una entrega, intervenir, pedir reflexión) pero con fines distintos: verificación colectiva, comprobación dirigida por el estudiantado y validación dirigida por el docente ([[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma y Olsher, 2027]]). Lo que separaba su práctica de la analítica ordinaria era la editabilidad. El docente podía alterar la entrega de un estudiante, añadir un rectángulo a un dibujo que debía mostrar un cuadrado, proyectarlo de vuelta y convertir una muestra del razonamiento del estudiantado en un contraejemplo que la clase tenía que responder. Una capa de analítica que solo visualiza el razonamiento deja la intervención a lo que el docente pueda improvisar.
 
 ## Concepciones erróneas
 

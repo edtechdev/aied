@@ -1,17 +1,7 @@
 ---
 title: "Educación en estadística y ciencia de datos"
-type: concept
-foundations: [ai-education]
-pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
-technology: [generative-ai, llm, intelligent-tutoring, simulation]
-assessment: [assessment-validity]
-discipline: [statistics and data science education]
-confidence: medium
 created: "2026-10-26T21:38:51-04:00"
-updated: "2026-11-29T13:00:49-05:00"
-translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-29T08:30:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+updated: "2026-12-04T10:35:49-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -30,8 +20,22 @@ ai_assist:
     role: translation
     date: "2026-10-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+type: concept
+foundations: [ai-education]
+pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
+technology: [generative-ai, llm, intelligent-tutoring, simulation]
+assessment: [assessment-validity]
+discipline: [statistics and data science education]
+confidence: medium
 connected_concepts: [math-education, cs-education, stem-education, discipline-specific-aied, assessment-validity, automated-question-generation, personalized-learning, inquiry-based-learning, situated-learning, intelligent-tutoring, explainable-ai]
 connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-tutor-statistical-programming-adoption-2026, student-llm-use-ai-question-difficulty-data-science-2026, tactile-statistical-graphs-accessibility, guided-llm-scaffolding-independent-learning, lund-socially-accountable-data-science-xai-2026]
+translation_of: concepts/statistics-and-data-science-education
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -71,10 +75,12 @@ Una segunda línea pregunta qué ocurre con los datos mismos. La generación de 
 
 ## Andamiar las herramientas de la disciplina
 
-Los resultados positivos más claros se refieren a herramientas construidas para un curso concreto y un lenguaje concreto. Un [[intelligent-tutoring|tutor de IA]] hecho a medida, envuelto alrededor de una API alojada y con un prompt de sistema para guiar en lugar de responder, se desplegó en un curso semestral de programación en R para estudiantes de grado de psicología ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): entre el 76% y el 84% del estudiantado lo usó en las semanas relevantes para el examen, [[self-report-measures|autoinformaron]] dedicarle el 53% de su tiempo de herramientas de estudio frente al 8% de herramientas de [[generative-ai|IA generativa]] no validadas, el uso cayó del 50% al 58% cuando el contenido semanal dejó de contar para el examen, y repuntó al 64% en la semana previa al [[oral-assessment|examen oral]]. Que la adopción siga tan de cerca el calendario de evaluación recuerda que el uso de una herramienta es un fenómeno de conducta de estudio y no solo una señal de calidad.
+Los resultados positivos más claros se refieren a herramientas construidas para un curso concreto y un lenguaje concreto. Un [[intelligent-tutoring|tutor de IA]] hecho a medida, envuelto alrededor de una API alojada y con un prompt de sistema para guiar en lugar de responder, se desplegó en un curso semestral de programación en R para [[undergraduate-education|estudiantes de grado]] de psicología ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): entre el 76% y el 84% del estudiantado lo usó en las semanas relevantes para el examen, [[self-report-measures|autoinformaron]] dedicarle el 53% de su tiempo de herramientas de estudio frente al 8% de herramientas de [[generative-ai|IA generativa]] no validadas, el uso cayó del 50% al 58% cuando el contenido semanal dejó de contar para el examen, y repuntó al 64% en la semana previa al [[oral-assessment|examen oral]]. Que la adopción siga tan de cerca el calendario de evaluación recuerda que el uso de una herramienta es un fenómeno de conducta de estudio y no solo una señal de calidad.
 
 La calidad del andamiaje importa con independencia del acceso. Una comparación experimental entre acceso guiado y acceso sin restricciones a un [[llm|grandes modelos de lenguaje]] encontró que el entrenamiento explícito en andamiaje centrado en el razonamiento (pistas paso a paso, verificación) produjo mejor desempeño independiente y mejor calibración de la [[self-assessment|autoevaluación]] que la confianza acrítica, lo que sitúa el trabajo educativo en la interacción estructurada y no en el modelo. La línea de accesibilidad hace un movimiento similar con el artefacto: una canalización de JavaScript de unas 1.500 líneas deriva parámetros de diseño táctil a partir de las dimensiones de la placa, ofrece cinco constructores de gráficos modulares y produce STL listo para imprimir en menos de 250 milisegundos con etiquetado en [[assistive-technology|braille]] y en inglés en una sola pasada, y de forma opcional usa un modelo [[multimodal|IA multimodal]] para extraer especificaciones de gráficos de una imagen cargada, con revisión obligatoria del [[teacher-role|docente]] antes de imprimir. En ambos diseños la generación se empareja con una comprobación humana.
 - **La retroalimentación de IA en cuatro fases movió el pensamiento crítico.** En un curso de grado de analítica, un ciclo estructurado de elicitación, indagación, reformulación y consolidación produjo una ventaja ajustada de 5.64 puntos sobre los comentarios del profesorado, con la deducción formal sin cambios ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**El examen oral es el formato que un chatbot no puede hacer por ti.** Un examinador conversacional de dos modelos anclado en los PDF del curso se usó en un curso de grado de estadística, y once de diecinueve estudiantes lo emplearon para práctica formativa en la semana previa al examen ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al. (2026)]]). Los seis que además volvieron para una sesión sumativa sin consecuencias promediaron 42,57 sobre 46 en el examen del curso frente a 39,2 de los trece que no lo hicieron, mientras que las calificaciones sumativas asignadas por el bot apenas siguieron las del examen. Los dos brazos apuntan en direcciones opuestas: como práctica, el diálogo merece programarse; como calificación, todavía no es una medición. Esa distinción es el argumento propio de la disciplina para mantener el examen oral allí donde el constructo es el razonamiento bajo cuestionamiento.
 
 ## Lo que la evidencia aún no establece
 
@@ -83,6 +89,7 @@ La calidad del andamiaje importa con independencia del acceso. Una comparación 
 - **La adopción no es aprendizaje.** La evidencia del tutor de R es de uso, autoinforme y predicción, a partir de 49 encuestados en el pretest y 34 en el postest en un curso de una universidad.
 - **La mayoría de los andamiajes son de un solo sitio y no se han replicado**, y el marco curricular de ciencia de datos responsable lo describen sus autores como conceptual y no probado.
 - **Ningún estudio prueba la transferencia a la práctica con datos reales**, que es el resultado que de verdad le importa a la disciplina: si un estudiante que aprendió con material generado puede investigar datos reales.
+- **En el nivel escolar la distribución de roles se invierte.** Entre doce estudios cribados de 490 registros, ocho codificaron la IA como la materia que el estudiantado debía comprender, tres como herramienta y uno como contexto para la probabilidad, y ninguno comparó el aprendizaje con IA y sin ella. El ciclo enseñado también se detenía pronto: el análisis de datos apareció en los 11 estudios que describían actividades de aprendizaje y la interpretación de resultados en diez, pero la recogida o consideración de datos en ocho y la formulación de preguntas de investigación en solo dos. El único tamaño del efecto, d = 0,21 en 94 estudiantes emparejados, provino de una evaluación de [[machine-learning|conceptos de aprendizaje automático]] que no cubría la interpretación de datos ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Implicaciones para la IA en la educación
 

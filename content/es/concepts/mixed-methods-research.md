@@ -1,13 +1,15 @@
 ---
 title: Investigación con métodos mixtos
 created: "2026-09-28T18:15:49-04:00"
-updated: "2026-11-15T10:16:27-05:00"
+updated: "2026-11-30T08:22:50-05:00"
 type: concept
 research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
+connected_concepts: [research-methods-aied, qualitative-research, quantitative-research, educational-measurement, learning-gains, theory-development-aied, ai-ed-evaluation, student-experience]
+connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, same-ai-different-pathways, genai-feedback-design-multisite-experiment, hazra-safetutors-pedagogical-safety-2026, becker-chatgpt-typology-physics-2026, edtech-privacy-deferral-2026, bluesky-aied-discourse-social-media-analysis-2026]
 translation_of: concepts/mixed-methods-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:22:50-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -19,8 +21,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [research-methods-aied, qualitative-research, quantitative-research, educational-measurement, learning-gains, theory-development-aied, ai-ed-evaluation, student-experience]
-connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, same-ai-different-pathways, genai-feedback-design-multisite-experiment, hazra-safetutors-pedagogical-safety-2026, becker-chatgpt-typology-physics-2026, edtech-privacy-deferral-2026, bluesky-aied-discourse-social-media-analysis-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -52,10 +52,11 @@ En 394 estudios sobre [[generative-ai|IA generativa]] en educación superior, lo
 ## Cómo aparecen los métodos mixtos en la investigación
 
 - **Explicar mecanismos.** [[same-ai-different-pathways|Shen (2026)]] combina líneas para desentrañar los mecanismos del aprendizaje mediado por IA en distintos contextos de disciplina e institución, donde las diferencias cuantitativas por sí solas serían opacas.
-- **Complementar los datos de resultados con la experiencia.** [[hazra-safetutors-pedagogical-safety-2026|La seguridad de los tutores de IA]] empareja indicadores cuantitativos de daño con relatos cualitativos de daño [[pedagogy|pedagógico]]; [[t2i-competence-paradox-2026|Liu (2026)]] empareja resultados cuantitativos de encuesta con relatos cualitativos de negociación de la identidad.
+- **Complementar los datos de resultados con la experiencia.** [[hazra-safetutors-pedagogical-safety-2026|La seguridad de los tutores de IA]] empareja indicadores cuantitativos de daño con relatos cualitativos de daño [[pedagogy|pedagógico]]; [[t2i-competence-paradox-2026|Liu et al., 2026]] empareja resultados cuantitativos de encuesta con relatos cualitativos de negociación de la identidad.
 - **Integración sin agrupación.** [[wang-reflective-ai-use-engagement-programming-2026|Wang y Zhao (2026)]] coordinan una encuesta (N = 131), la codificación humana de 66 textos de Compromiso Crítico y registros de programación (N = 1.423) procedentes de muestras distintas que nunca se fusionan, asignando a la línea de trazas sin IA un papel de prueba de límites en lugar de confirmatorio — cada línea recibe una tarea inferencial distinta en vez de presentarse una al lado de la otra.
 - **Diseño y evaluación.** [[genai-feedback-design-multisite-experiment|Un experimento multisitio sobre el diseño de retroalimentación con IA generativa]] combina la medición experimental de resultados con retroalimentación cualitativa de quien aprende, integrando la estimación cuantitativa del efecto con orientaciones de diseño.
 - **Evidencia de proceso dentro de un gran ensayo.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]] emparejan la observación del sistema y conversaciones con administradores con una evaluación aleatorizada de cuatro años y 8.708 estudiantes a lo largo de ocho semestres, con potencia para detectar efectos de 0,05 desviaciones estándar, de modo que el mismo estudio explica las condiciones organizativas que sostuvieron un programa de [[conversational-ai|chatbot]] y reporta nulos estrechamente acotados en GPA y persistencia.
+- Una línea también puede perder la comparación para la que se recogió. En una encuesta emparejada en tres campus, 34 miembros del personal y 234 o 235 estudiantes respondieron diez ítems paralelos, y el texto libre de 33 miembros del personal y 121 estudiantes se agrupó después en un único análisis temático. Las valoraciones podían compararse por rol; los relatos no. La divergencia entre ambos, con el personal valorando los detectores por encima del estudiantado mientras ningún rol respaldaba los detectores en su texto abierto, quedó sin interpretación posible. La integración exige que la [[qualitative-research|línea cualitativa]] lleve la variable de agrupación que compara la cuantitativa ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]).
 
 - **Triangular un fenómeno de política.** Un estudio sobre el aplazamiento de la privacidad estudiantil en el EdTech empareja doce entrevistas semiestructuradas con una auditoría documental de 48 plataformas puntuada por dos codificadores para la fiabilidad interevaluador (κ de Cohen medio = 0,781), usando las entrevistas para explicar por qué se pospone la privacidad y la auditoría para mostrar el patrón de divulgación que produce ese aplazamiento — un diseño convergente en el que ninguna línea por sí sola podría sostener la afirmación ([[edtech-privacy-deferral-2026|Nair y Greenstadt, 2026]]).
 

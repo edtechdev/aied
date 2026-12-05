@@ -1,13 +1,15 @@
 ---
 title: Investigación basada en el diseño
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
+connected_concepts: [research-methods-aied, rct, quantitative-research, qualitative-research, mixed-methods-research, usability-research, learning-design, educational-measurement, learning-gains, limitations-in-aied-research, theory-development-aied, learning-sciences]
+connected_articles: [ai-assisted-collaborative-learning-model-dbr, genai-literacy-training-teacher-education-dbr-2026, crompton-faculty-technology-integration-standards-2026, human-centered-ai-teacher-educators-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, critical-thinking-genai-scaffolding, science-integrated-ai-literacy-curriculum-dbr-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, yasar-llms-iterative-pedagogical-design-2026]
 translation_of: concepts/design-based-research
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -19,8 +21,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [research-methods-aied, rct, quantitative-research, qualitative-research, mixed-methods-research, usability-research, learning-design, educational-measurement, learning-gains, limitations-in-aied-research, theory-development-aied, learning-sciences]
-connected_articles: [ai-assisted-collaborative-learning-model-dbr, genai-literacy-training-teacher-education-dbr-2026, crompton-faculty-technology-integration-standards-2026, human-centered-ai-teacher-educators-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, critical-thinking-genai-scaffolding, science-integrated-ai-literacy-curriculum-dbr-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, yasar-llms-iterative-pedagogical-design-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -49,7 +49,7 @@ La IBD no es un diseño único, sino un bucle iterativo que normalmente comprend
 4. **Refinamiento** — analizar los datos, revisar el diseño e iterar (a menudo a lo largo de varios ciclos).
 5. **Producción de teoría y artefacto** — producir tanto una intervención utilizable como principios de diseño generalizables o un modelo validado.
 
-El ejemplo canónico en la investigación sobre IA educativa es el [[ai-assisted-collaborative-learning-model-dbr|estudio del modelo de aprendizaje colaborativo asistido por IA (AACL)]], que desarrolló un ciclo de IBD de cuatro fases —análisis de necesidades, diseño del modelo, una implementación de ocho semanas en el aula con estudiantes de grado indonesios y refinamiento del modelo— iterando sobre un ciclo de aprendizaje de cuatro etapas (identificación del problema → indagación [[collaborative-learning|colaborativa]] asistida por IA → [[problem-solving|resolución de problemas]] colaborativa → reflexión y presentación).
+El ejemplo canónico en la investigación sobre IA educativa es el [[ai-assisted-collaborative-learning-model-dbr|estudio del modelo de aprendizaje colaborativo asistido por IA (AACL)]], que desarrolló un ciclo de IBD de cuatro fases —análisis de necesidades, diseño del modelo, una implementación de ocho semanas en el aula con [[undergraduate-education|estudiantes de grado]] indonesios y refinamiento del modelo— iterando sobre un ciclo de aprendizaje de cuatro etapas (identificación del problema → indagación [[collaborative-learning|colaborativa]] asistida por IA → [[problem-solving|resolución de problemas]] colaborativa → reflexión y presentación).
 
 ## Cómo aparece la IBD en la investigación
 

@@ -1,16 +1,14 @@
 ---
 title: "Educación de grado"
 created: "2026-11-15T10:10:19-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
 technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
-translation_of: concepts/undergraduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
@@ -20,9 +18,15 @@ ai_assist:
     role: translation
     date: "2026-11-15"
     agent: hermes-agent
-contributors: [editor]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
 connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, li-who-benefits-llms-prompt-engineering-equity-2026, llm-math-homework-offloading-traces-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
+translation_of: concepts/undergraduate-education
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -115,7 +119,7 @@ El alumnado de primer año llega con hábitos formados en la escuela y poca auto
 
 ## Conexiones
 
-La educación de grado se sitúa entre dos franjas estudiadas con métodos distintos. La [[secondary-education|educación secundaria]] supone asistencia obligatoria, un adulto que media la herramienta y el aula como unidad de despliegue. La enseñanza de grado supone aprendices que fijan sus propios horarios y trata el curso como unidad. [[higher-ed|Educación superior]] es el marco más amplio —[[governance|gobernanza]], [[educational-development|desarrollo del profesorado]], contratación y programas profesionales— y allí se sitúa la mayor parte de la evidencia sobre precisión de la calificación y [[educational-policy-ai|política institucional]]. La [[graduate-education|educación de posgrado]] desplaza la unidad de trabajo del curso a la investigación supervisada, donde la pregunta pasa a ser el juicio. [[education-levels|Niveles educativos]] expone el conjunto completo de franjas.
+La educación de grado se sitúa entre dos franjas estudiadas con métodos distintos. La [[secondary-education|educación secundaria]] supone asistencia obligatoria, un adulto que media la herramienta y el aula como unidad de despliegue. La enseñanza de grado supone aprendices que fijan sus propios horarios y trata el curso como unidad. [[higher-ed|Educación superior]] es el marco más amplio —[[governance|gobernanza]], [[educational-development|desarrollo del profesorado]], contratación y [[professions-education|programas profesionales]]— y allí se sitúa la mayor parte de la evidencia sobre precisión de la calificación y [[educational-policy-ai|política institucional]]. La [[graduate-education|educación de posgrado]] desplaza la unidad de trabajo del curso a la investigación supervisada, donde la pregunta pasa a ser el juicio. [[education-levels|Niveles educativos]] expone el conjunto completo de franjas.
 
 ## Implicaciones para la práctica
 

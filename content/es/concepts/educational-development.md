@@ -2,18 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Desarrollo educativo
 created: "2026-09-28T18:15:33-04:00"
-updated: "2026-11-29T13:00:49-05:00"
-connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
-type: concept
-foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
-audience: [faculty developers, instructors]
-level: [higher ed, k 12]
-confidence: high
-institutions: [educational-policy-ai]
-translation_of: concepts/educational-development
-source_updated: "2026-11-29T09:15:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+updated: "2026-12-04T09:35:09-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -43,10 +32,25 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [teacher-ai-competency, teacher-role, ai-literacy, metaphors-and-analogies, educational-policy-ai, higher-ed, k-12, learning-design, curriculum-design, professional-training, teacher-education, learning-sciences, educational-technology-developers, stakeholders]
-connected_articles: [jordan-faculty-ai-oer-creation-2025, crompton-faculty-technology-integration-standards-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, nicola-richmond-programwide-assessment-genai-2025, engineering-faculty-metaphors-ai-understanding-2026, fear-awe-genai-metaphor-workshops-2025, roe-perkins-furze-metaphors-critical-ai-literacy-2025, governing-unseen-ai-literacy-language-teachers-2026, sangwa-epiq-ai-faculty-readiness-2026, teacher-ai-adoption-confidence, institutional-change-framework-ai, genai-policies-higher-ed-computing, ai-tpack-preservice-math-teachers, crewscaler-ai-upskilling-framework, ai-assessment-scale-reform, pchl-he-framework-genai-content-creation-2026, genai-pd-ai-pck-learning-gain-2026, genai-higher-education-systematic-review-2026, laidlaw-genai-identity-crisis-faculty-2026, zuo-instructor-power-genai-writing-2026, reflective-triangle-model-teacher-ai-2026, sutedjo-faculty-genai-tpack-21-2026, intelligent-tpack-pd-intervention-hongkong-2025, instructional-design-proficiency-masters-math-2026, talebzadeh-ai-group-activity-roles-2026, farazouli-navigating-uncertainty-teachers-genai-2026, chick-faculty-development-ethical-ai-2026, vassallo-ai-guilt-complex-faculty-2026, watson-rainie-ai-challenge-faculty-survey-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, physics-faculty-learning-community-ai-2026, faculty-ai-well-being-social-supports-2026, ai-competence-framework-landscape-2026, fajardo-ramos-teacher-education-ai-agenda-2026, ussenbay-chemistry-teachers-ai-professional-development-2026, ma-ai-corpus-language-teaching-coi-2026, white-scandinavian-teachers-genai-attitudes-2026, yuan-teacher-need-satisfaction-genai-2026, bodek-prompted-to-explore-microlearning-2026, bursic-ai-residency-education-curriculum-2026, early-childhood-ai-holistic-competencies-review-2026, dangol-relief-or-displacement-teachers-generative-ai-2026, robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, wang-legacy-curriculum-ai-cte-renewal-2026, aalhe-capacity-disposition-genai-assessment-2026, chen-future-faculty-development-ai-2027, ji-judgement-space-dialogic-inquiry-2027, jiang-faculty-development-japan-2027, tian-transnational-faculty-development-governance-2027, ho-invariant-core-faculty-development-2027, sheridan-teaching-academics-genai-plans-2026]
-connected_videos: [educators-ai-evolution]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 connected_podcasts: [orchestrators-not-sages]
+connected_videos: [educators-ai-evolution]
+type: concept
+foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
+audience: [faculty developers, instructors]
+level: [higher ed, k 12]
+confidence: high
+institutions: [educational-policy-ai]
+connected_concepts: [teacher-ai-competency, teacher-role, ai-literacy, metaphors-and-analogies, educational-policy-ai, higher-ed, k-12, learning-design, curriculum-design, professional-training, teacher-education, learning-sciences, educational-technology-developers, stakeholders]
+connected_articles: [jordan-faculty-ai-oer-creation-2025, crompton-faculty-technology-integration-standards-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, nicola-richmond-programwide-assessment-genai-2025, engineering-faculty-metaphors-ai-understanding-2026, fear-awe-genai-metaphor-workshops-2025, roe-perkins-furze-metaphors-critical-ai-literacy-2025, governing-unseen-ai-literacy-language-teachers-2026, sangwa-epiq-ai-faculty-readiness-2026, teacher-ai-adoption-confidence, institutional-change-framework-ai, genai-policies-higher-ed-computing, ai-tpack-preservice-math-teachers, crewscaler-ai-upskilling-framework, ai-assessment-scale-reform, pchl-he-framework-genai-content-creation-2026, genai-pd-ai-pck-learning-gain-2026, genai-higher-education-systematic-review-2026, laidlaw-genai-identity-crisis-faculty-2026, zuo-instructor-power-genai-writing-2026, reflective-triangle-model-teacher-ai-2026, sutedjo-faculty-genai-tpack-21-2026, intelligent-tpack-pd-intervention-hongkong-2025, instructional-design-proficiency-masters-math-2026, talebzadeh-ai-group-activity-roles-2026, farazouli-navigating-uncertainty-teachers-genai-2026, chick-faculty-development-ethical-ai-2026, vassallo-ai-guilt-complex-faculty-2026, watson-rainie-ai-challenge-faculty-survey-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, physics-faculty-learning-community-ai-2026, faculty-ai-well-being-social-supports-2026, ai-competence-framework-landscape-2026, fajardo-ramos-teacher-education-ai-agenda-2026, ussenbay-chemistry-teachers-ai-professional-development-2026, ma-ai-corpus-language-teaching-coi-2026, white-scandinavian-teachers-genai-attitudes-2026, yuan-teacher-need-satisfaction-genai-2026, bodek-prompted-to-explore-microlearning-2026, bursic-ai-residency-education-curriculum-2026, early-childhood-ai-holistic-competencies-review-2026, dangol-relief-or-displacement-teachers-generative-ai-2026, robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, wang-legacy-curriculum-ai-cte-renewal-2026, aalhe-capacity-disposition-genai-assessment-2026, chen-future-faculty-development-ai-2027, ji-judgement-space-dialogic-inquiry-2027, jiang-faculty-development-japan-2027, tian-transnational-faculty-development-governance-2027, ho-invariant-core-faculty-development-2027, sheridan-teaching-academics-genai-plans-2026, li-faculty-readiness-responsible-ai-integration-2026]
+translation_of: concepts/educational-development
+source_updated: "2026-12-04T09:35:09-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -168,6 +172,9 @@ La participación y la sustancia pueden moverse en direcciones opuestas, y la ra
 Un ejemplo práctico del modelo de cohorte viene de una biblioteca universitaria. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] pagaron estipendios a siete docentes por un programa de ocho semanas que combinaba cuatro semanas de instrucción, desarrollo independiente de proyectos y retroalimentación entre pares, basado en los principios de aprendizaje de adultos de Knowles y en el marco de prompts CLEAR. Las ganancias fueron modestas en familiaridad con la IA y mayores en familiaridad con los REA, y los autores consideran el estipendio y el convenio sindical que permitió pagar a los profesores adjuntos parte de la intervención, no de la administración.
 
 El profesorado esquiva el desarrollo profesional que lee como una actualización de herramientas. En las mismas entrevistas con docentes, estudiantado y responsables del desarrollo educativo, la formación en IA que generó resistencia fue el recorrido técnico paso a paso. Lo que los participantes describieron como utilizable era un apoyo ligado a su propia materia y a las decisiones que ya toman, y su adopción estaba acotada por la carga de trabajo y por una cultura de recompensa a la investigación que trata el desarrollo docente como opcional ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Eso desplaza el problema de la adopción de un déficit de habilidades a un problema de incentivos, que ningún contenido de taller corrige.
+
+Lo que el profesorado cree sobre la política institucional condiciona si cambia su práctica. En una encuesta a 374 docentes de 18 instituciones, [[li-faculty-readiness-responsible-ai-integration-2026|Li y colaboradores]] encontraron el apoyo político percibido asociado a la disposición psicológica, y la disposición al compromiso, la innovación y la práctica responsable; la vía directa de la política percibida al compromiso no fue significativa, mientras que sobrevivió una pequeña vía directa a la práctica responsable. La lectura práctica para un centro de enseñanza es que publicar una política no es la intervención: el profesorado tiene que experimentar la política como apoyo antes de que llegue a lo que hace en clase.
+**El juicio práctico es el objetivo, y no se puede delegar.** Un argumento desde la educación empresarial sostiene que la IA generativa expone un hábito preexistente de tratar la producción pulida de información como evidencia de comprensión, y propone la phronesis, la capacidad de deliberar sobre lo que es bueno y adecuado en una situación concreta, como objetivo organizador en su lugar ([[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron y Meekins, 2026]]). La hermenéutica aporta el método: la comprensión es situada, dialógica y revisable, así que el currículo trabaja mediante la interpretación de un caso y no la reproducción de un procedimiento. El juicio profesional depende de examinar las preconcepciones propias, algo que un sistema que genera opciones sin rendición de cuentas no puede hacer.
 
 ## Concepciones erróneas comunes
 

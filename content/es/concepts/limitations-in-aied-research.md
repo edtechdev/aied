@@ -1,7 +1,7 @@
 ---
 title: Limitaciones de la investigación en AIEd
 created: "2026-09-28T20:10:35-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -10,9 +10,13 @@ research_method: [literature review]
 page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
+connected_podcasts: [clapping-for-the-car]
+connected_videos: [reality-of-ai-in-ed-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
+connected_concepts: [interpreting-and-applying-aied-research, research-methods-aied, ai-ed-evaluation, educational-measurement, assessment-validity, benchmark, rct, meta-analysis-systematic-review, ai-education, icap-framework, learning-design, llm, generative-ai, cognitive-offloading, theory-development-aied, critiques-of-ai-in-education]
+connected_articles: [thoeni-ai-chatbots-higher-education-expectations-evidence-2026, ground-truth-reliability-aied, ai-literacy-assessment-misalignment, machines-misread-pedagogical-quality, favero-critical-ai-tutors-empower-enslave-2025, cross-dataset-bloom-question-classification, eeg-familiarity-automated-assessment-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, prisma-llm-ai-assisted-systematic-reviews-2026, frontier-models-physics-benchmark-audit-2026, ai-supported-instruction-stem-meta-analysis-2026, domain-specific-chatbot-stem-enthusiasm-2025, studentbench-ai-human-tutoring-gre-2026, llm-feedback-focus-adaptivity-student-writing-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, synthetic-educational-data-structural-fidelity-2026, digital-competence-ai-responsive-pedagogy-2026, k12-teachers-genai-beliefs-five-countries-2026, hawi-genai-higher-ed-uses-outcomes-risks-2026, automated-essay-scoring-critical-thinking-physics-2026, tischkau-ai-simulated-patient-formats-2026, ma-ai-medical-education-lmic-2026]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,10 +32,6 @@ ai_assist:
     role: translation
     date: "2026-10-09"
     agent: hermes-agent
-connected_concepts: [interpreting-and-applying-aied-research, research-methods-aied, ai-ed-evaluation, educational-measurement, assessment-validity, benchmark, rct, meta-analysis-systematic-review, ai-education, icap-framework, learning-design, llm, generative-ai, cognitive-offloading, theory-development-aied, critiques-of-ai-in-education]
-connected_articles: [thoeni-ai-chatbots-higher-education-expectations-evidence-2026, ground-truth-reliability-aied, ai-literacy-assessment-misalignment, machines-misread-pedagogical-quality, favero-critical-ai-tutors-empower-enslave-2025, cross-dataset-bloom-question-classification, eeg-familiarity-automated-assessment-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, prisma-llm-ai-assisted-systematic-reviews-2026, frontier-models-physics-benchmark-audit-2026, ai-supported-instruction-stem-meta-analysis-2026, domain-specific-chatbot-stem-enthusiasm-2025, studentbench-ai-human-tutoring-gre-2026, llm-feedback-focus-adaptivity-student-writing-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, synthetic-educational-data-structural-fidelity-2026, digital-competence-ai-responsive-pedagogy-2026, k12-teachers-genai-beliefs-five-countries-2026, hawi-genai-higher-ed-uses-outcomes-risks-2026, automated-essay-scoring-critical-thinking-physics-2026, tischkau-ai-simulated-patient-formats-2026, ma-ai-medical-education-lmic-2026]
-connected_videos: [reality-of-ai-in-ed-research]
-connected_podcasts: [clapping-for-the-car]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -85,7 +85,7 @@ La literatura sobre [[research-methods-aied|métodos de investigación]] detalla
 
 La IA cambia de forma continua, y las conclusiones extraídas de un modelo o sistema dado pueden quedar **obsoletas rápidamente**. Un estudio de una generación de [[llm|LLM]] puede no describir la siguiente; las puntuaciones de los puntos de referencia, la calidad de la tutoría e incluso la utilidad práctica de un hallazgo cambian a medida que mejoran los modelos. A esto se suma que el **proceso de publicación es lento** —desde el diseño del estudio hasta la publicación revisada por pares puede pasar un año o más—, así que un resultado publicado puede describir ya un sistema obsoleto. Quienes revisan y quienes leen deberían, por tanto, tratar los hallazgos de AIEd como afirmaciones provisionales y sensibles a la fecha, y no como verdades estables, y preferir trabajos recientes, orientados a la replicación y explícitos sobre la versión.
 
-[[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni y Fryer (2026)]] hacen concreta la consecuencia para una literatura: como los sistemas basados en [[rag|RAG]] solo estuvieron disponibles públicamente en noviembre de 2023, sostienen que los hallazgos sobre [[intelligent-tutoring|tutoría inteligente]] anteriores a 2023 —que se apoyaban en sistemas de NLP basados en reglas, coincidencia de palabras clave o heurísticas, con poca semejanza funcional con los grandes modelos de lenguaje actuales— deberían tratarse como contexto histórico y no como evidencia directamente comparable, e informan de que su revisión no encontró ningún [[rct|ECA]] publicado que examinara un [[conversational-ai|chatbot]] de IA basado en RAG en educación de grado a lo largo de un curso académico completo. La implicación es que quizá haya que volver a plantear las preguntas fundacionales sobre cómo afecta la IA generativa al aprendizaje frente a cada nueva generación de modelos, en lugar de darlas por resueltas agrupando resultados más antiguos.
+[[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni y Fryer (2026)]] hacen concreta la consecuencia para una literatura: como los sistemas basados en [[rag|RAG]] solo estuvieron disponibles públicamente en noviembre de 2023, sostienen que los hallazgos sobre [[intelligent-tutoring|tutoría inteligente]] anteriores a 2023 —que se apoyaban en sistemas de NLP basados en reglas, coincidencia de palabras clave o heurísticas, con poca semejanza funcional con los grandes modelos de lenguaje actuales— deberían tratarse como contexto histórico y no como evidencia directamente comparable, e informan de que su revisión no encontró ningún [[rct|ECA]] publicado que examinara un [[conversational-ai|chatbot]] de IA basado en RAG en [[undergraduate-education|educación de grado]] a lo largo de un curso académico completo. La implicación es que quizá haya que volver a plantear las preguntas fundacionales sobre cómo afecta la IA generativa al aprendizaje frente a cada nueva generación de modelos, en lugar de darlas por resueltas agrupando resultados más antiguos.
 
 ## Limitaciones de la investigación y la práctica
 

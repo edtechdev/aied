@@ -1,7 +1,7 @@
 ---
 title: Autoevaluación
 created: "2026-09-28T20:10:38-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -11,8 +11,10 @@ audience: [learners, instructors]
 level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
+connected_concepts: [evaluative-judgment, self-report-measures, peer-assessment, metacognition, self-regulated-learning, feedback-literacy, formative-assessment, assessment-validity, self-efficacy, scaffolding, cognitive-offloading, cognitive-surrender, trust-calibration, assessment, learning-gains, educational-measurement, ai-literacy, reflection]
+connected_articles: [self-directed-growth-generative-ai-learning-analytics, age-tiered-ai-literacy-guidebooks-2026, chatgpt-critical-creative-thinking-review, yasir-llm-tutoring-agents-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026]
 translation_of: concepts/self-assessment
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -24,8 +26,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [evaluative-judgment, self-report-measures, peer-assessment, metacognition, self-regulated-learning, feedback-literacy, formative-assessment, assessment-validity, self-efficacy, scaffolding, cognitive-offloading, cognitive-surrender, trust-calibration, assessment, learning-gains, educational-measurement, ai-literacy, reflection]
-connected_articles: [self-directed-growth-generative-ai-learning-analytics, age-tiered-ai-literacy-guidebooks-2026, chatgpt-critical-creative-thinking-review, yasir-llm-tutoring-agents-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -50,7 +50,7 @@ Ambas importan en un [[assessment|diseño de la evaluación]] de la era de la IA
 
 Las prácticas que caen bajo este epígrafe son conocidas: la autocalificación con arreglo a una rúbrica, la autorrevisión de un borrador antes de entregarlo, la autocomprobación de las soluciones de un problema, los [[reflection|prompts de reflexión]] que preguntan qué haría distinto quien aprende y las tareas de predicción en las que un estudiante estima su rendimiento y luego lo compara. Su propósito es desarrollador. Un estudiante que revisa su propio borrador con arreglo a criterios está ensayando la valoración que también entrenan la revisión entre pares y la [[feedback|retroalimentación]] del profesorado, y está construyendo el estándar interno que usará cuando nadie mire.
 
-La evidencia de que la técnica funciona, y de qué versión funciona, viene sobre todo de la escritura y de la investigación sobre aprendizaje autorregulado. En un estudio comparativo sobre alfabetización en retroalimentación, estudiantes de primer año de grado (N = 118 en China, 56 en un grupo con IA generativa y 62 en un grupo de pares) recorrieron tres ciclos de autoevaluación a lo largo de un semestre. La ventaja del grupo con IA generativa sobre el grupo de pares fue pequeña, solo 0,17 puntos de escala (eta cuadrado parcial = 0,03), y la conclusión práctica del estudio es la que se repite: la autoevaluación necesita andamiaje. Las rúbricas preentrenadas, las directrices para los prompts y las hojas de trabajo son lo que separa un ciclo de autoevaluación que construye [[feedback-literacy|alfabetización en retroalimentación]] de uno que produce [[cognitive-offloading|descarga cognitiva]].
+La evidencia de que la técnica funciona, y de qué versión funciona, viene sobre todo de la escritura y de la investigación sobre aprendizaje autorregulado. En un estudio comparativo sobre alfabetización en retroalimentación, estudiantes de primer año de [[undergraduate-education|grado]] (N = 118 en China, 56 en un grupo con IA generativa y 62 en un grupo de pares) recorrieron tres ciclos de autoevaluación a lo largo de un semestre. La ventaja del grupo con IA generativa sobre el grupo de pares fue pequeña, solo 0,17 puntos de escala (eta cuadrado parcial = 0,03), y la conclusión práctica del estudio es la que se repite: la autoevaluación necesita andamiaje. Las rúbricas preentrenadas, las directrices para los prompts y las hojas de trabajo son lo que separa un ciclo de autoevaluación que construye [[feedback-literacy|alfabetización en retroalimentación]] de uno que produce [[cognitive-offloading|descarga cognitiva]].
 
 La autoevaluación es también donde el ciclo del [[self-regulated-learning|aprendizaje autorregulado]] se hace visible como destreza y no como disposición. En un estudio de estadística de grado, el estudiantado que recibió formación explícita en andamiaje centrado en el razonamiento (pistas paso a paso y prompts de verificación) rindió mejor en una tarea posterior intentada sin asistencia del modelo y mostró una mejor calibración de su autoevaluación que el estudiantado que se apoyó en el modelo sin sentido crítico. La parte interesante es la segunda medida: las estimaciones de su propia comprensión del grupo entrenado se alineaban mejor con lo que de verdad podían hacer. Una técnica orientada a la reflexión cambió una propiedad de medición de quien aprende.
 

@@ -1,7 +1,7 @@
 ---
 title: Mal uso de la IA y daño al aprendizaje
 created: "2026-09-28T21:02:41-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
@@ -9,8 +9,10 @@ pedagogy: [metacognition, motivation, self-regulated-learning]
 technology: [generative-ai]
 assessment: [assessment]
 confidence: high
+connected_concepts: [self-directed-learning, remote-proctoring, cognitive-offloading, academic-integrity, assessment, self-regulated-learning, motivation, metacognition, scaffolding, generative-ai, student-experience, cognitive-surrender]
+connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rho-disengaged-conversational-behaviors-2026, genai-thoughtless-use-self-directed-learning-2026, generative-ai-guardrails-harm-learning, genai-performance-vs-learning, ai-availability-student-motivation, genai-skill-bypass-literacy, cognitive-shift-ai-education, misiejuk-cognitive-offloading-prompting-2026, cognitive-commons-ai-expertise-regeneration, lodge-loble-cognitive-offloading-2026, ai-overreliance-complex-adaptive-system-2026, academic-erasure-complexity-ai-writing-2026, ai-dependency-self-efficacy-teacher-support-burnout-2026, uneven-impact-generative-ai-student-learning-2026, this-is-how-we-ai-teaching-guide-2026]
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -26,8 +28,6 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
-connected_concepts: [self-directed-learning, remote-proctoring, cognitive-offloading, academic-integrity, assessment, self-regulated-learning, motivation, metacognition, scaffolding, generative-ai, student-experience, cognitive-surrender]
-connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rho-disengaged-conversational-behaviors-2026, genai-thoughtless-use-self-directed-learning-2026, generative-ai-guardrails-harm-learning, genai-performance-vs-learning, ai-availability-student-motivation, genai-skill-bypass-literacy, cognitive-shift-ai-education, misiejuk-cognitive-offloading-prompting-2026, cognitive-commons-ai-expertise-regeneration, lodge-loble-cognitive-offloading-2026, ai-overreliance-complex-adaptive-system-2026, academic-erasure-complexity-ai-writing-2026, ai-dependency-self-efficacy-teacher-support-burnout-2026, uneven-impact-generative-ai-student-learning-2026, this-is-how-we-ai-teaching-guide-2026]
 ---
 
 *Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
@@ -55,7 +55,7 @@ El concepto central, articulado en [[genai-performance-vs-learning|Yan et al. (2
 
 ## Mecanismos del daño
 
-- **[[cognitive-surrender|Rendición cognitiva]]** — el término que los investigadores emplean para el estudiantado que delega el pensamiento en la IA como una dependencia pasiva y poco reflexiva, por oposición a la forma deliberada y estratégica del [[cognitive-offloading|cognitive offloading]]. Produce un declive medible, a nivel poblacional, del conocimiento duradero.
+- **[[cognitive-surrender|Rendición cognitiva]]** — el término que los investigadores emplean para el estudiantado que delega el pensamiento en la IA como una dependencia pasiva y poco reflexiva, por oposición a la forma deliberada y estratégica del [[cognitive-offloading|descarga cognitiva]]. Produce un declive medible, a nivel poblacional, del conocimiento duradero.
 - **Copiar respuestas como muleta** — el mal uso está impulsado menos por los errores de la IA que inducen a error al estudiantado que por el hecho de que el estudiantado copia respuestas en lugar de aprender. Cuando el análisis de la [[student-engagement|implicación estudiantil]] muestra que el estudiantado sobre todo «pide la respuesta», el daño al aprendizaje se sigue de ello.
 - **Erosión de la motivación** — la disponibilidad percibida de un atajo de IA sin esfuerzo reduce la motivación autónoma y la persistencia, según la [[self-determination-theory|teoría de la autodeterminación]]. Como la persistencia es lo que produce el aprendizaje profundo, su erosión agrava el daño directo.
 - **Desplazamiento del aprendizaje** — la sustitución de la salida de la IA por los procesos esforzados (elaboración, recuerdo, autoexplicación) que consolidan el conocimiento, en coherencia con la [[cognitive-offloading|dependencia excesiva]].
@@ -69,7 +69,7 @@ El concepto central, articulado en [[genai-performance-vs-learning|Yan et al. (2
 
 ## La dependencia como vía hacia el agotamiento
 
-El mal uso perjudica a algo más que al rendimiento. Una encuesta a 276 estudiantes universitarios chinos ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) modelizó la dependencia de la IA como mediadora entre los recursos protectores de quien aprende y el agotamiento por el estudio, y encontró que soportaba el efecto por completo: la [[self-efficacy|autoeficacia académica]] y, de forma más débil, el apoyo del [[teacher-role|docente]] reducían ambos la dependencia de la IA, que a su vez predecía el agotamiento. Ambas vías indirectas fueron significativas y plenamente mediadoras —los efectos directos pasaron a no ser significativos una vez que la dependencia entró en el modelo— y la vía de la autoeficacia fue la más fuerte de las dos. Leído junto con la brecha entre desempeño y aprendizaje anterior, el resultado extiende el coste del mal uso desde el conocimiento duradero degradado hasta el agotamiento y la desvinculación de quien aprende, y sitúa el mecanismo en la dependencia misma y no en el uso de la IA como tal: los recursos que protegen contra el mal uso parecen funcionar impidiendo la dependencia, no contrarrestando sus efectos después. Los autores advierten de una cautela de medición —su Escala de Dependencia de la IA está adaptada del Test de Adicción a Internet y su validez de contenido para la IA no está establecida—, de modo que la vía se trata mejor como una hipótesis bien modelizada que como un tamaño de efecto asentado.
+El mal uso perjudica a algo más que al rendimiento. Una encuesta a 276 [[undergraduate-education|estudiantes universitarios]] chinos ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) modelizó la dependencia de la IA como mediadora entre los recursos protectores de quien aprende y el agotamiento por el estudio, y encontró que soportaba el efecto por completo: la [[self-efficacy|autoeficacia académica]] y, de forma más débil, el apoyo del [[teacher-role|docente]] reducían ambos la dependencia de la IA, que a su vez predecía el agotamiento. Ambas vías indirectas fueron significativas y plenamente mediadoras —los efectos directos pasaron a no ser significativos una vez que la dependencia entró en el modelo— y la vía de la autoeficacia fue la más fuerte de las dos. Leído junto con la brecha entre desempeño y aprendizaje anterior, el resultado extiende el coste del mal uso desde el conocimiento duradero degradado hasta el agotamiento y la desvinculación de quien aprende, y sitúa el mecanismo en la dependencia misma y no en el uso de la IA como tal: los recursos que protegen contra el mal uso parecen funcionar impidiendo la dependencia, no contrarrestando sus efectos después. Los autores advierten de una cautela de medición —su Escala de Dependencia de la IA está adaptada del Test de Adicción a Internet y su validez de contenido para la IA no está establecida—, de modo que la vía se trata mejor como una hipótesis bien modelizada que como un tamaño de efecto asentado.
 
 ## La naturaleza dependiente de la evaluación del daño
 

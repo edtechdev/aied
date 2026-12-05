@@ -1,7 +1,7 @@
 ---
 title: Rendición cognitiva
 created: "2026-09-28T21:09:18-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ ethics: [trust-calibration, ai-misuse-learning-harm]
 audience: [instructors, learners, researchers]
 level: [higher ed, adult learning]
 connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students-learn, how-ai-impacts-students]
+connected_podcasts: [cognitive-offloading-and-surrender]
+connected_videos: [cognitive-offloading-vs-surrender]
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
+connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
+connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -25,10 +29,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
-connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
-connected_videos: [cognitive-offloading-vs-surrender]
-connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -87,12 +87,13 @@ Los hallazgos de laboratorio coinciden con el trabajo de campo y observacional q
 
 - **Desplazamiento a escala poblacional.** [[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]] analizan 3,2 millones de interacciones de aprendizaje en ALEKS y 12,2 millones de tiempos de respuesta de [[assessment|evaluación de nivel]] a lo largo de un panel de diez años, con problemas basados en grafos como control de los basados en texto. El estudiantado completó más rápido el trabajo susceptible a la IA y obtuvo mejores puntuaciones en él, mientras que los ítems de retención supervisados mostraron una disminución acumulada del 25% en las probabilidades de una respuesta correcta; los autores llaman a este patrón rendición cognitiva a escala poblacional.
 - **La verificación como variable discriminante.** [[stamatoulis-genai-use-patterns-2026|Stamatoulis et al. (2026)]] encuentran que *cómo* usan el estudiantado la IA generativa predice el [[learning-gains|rendimiento]], mientras que *cuánto* la usan no predice ni lo uno ni lo otro: una adopción con poca verificación —aceptar la salida sin criterio— se asoció con peores resultados, y la integración evaluativa con mejores.
-- **El uso irreflexivo erosiona los recursos que necesita la autodirección.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao y Gu (2026)]] modelan directamente el adoptar sin evaluar: en 487 estudiantes de grado, el uso irreflexivo de la IA generativa se asoció con un menor [[self-directed-learning|aprendizaje autodirigido]] (β = −0,42), en parte a través de una menor [[motivation|motivación]] y [[self-efficacy|autoeficacia]].
+- **El uso irreflexivo erosiona los recursos que necesita la autodirección.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao y Gu (2026)]] modelan directamente el adoptar sin evaluar: en 487 [[undergraduate-education|estudiantes de grado]], el uso irreflexivo de la IA generativa se asoció con un menor [[self-directed-learning|aprendizaje autodirigido]] (β = −0,42), en parte a través de una menor [[motivation|motivación]] y [[self-efficacy|autoeficacia]].
 - **El rastro neuronal y de autoría.** [[your-brain-on-chatgpt-cognitive-debt-essay-writing|el estudio EEG sobre deuda cognitiva]] midió la [[writing-education|escritura de ensayos]] con un [[llm|LLM]], con un buscador y sin herramienta: el grupo del LLM mostró la conectividad neuronal más débil, declaró la menor autoría sobre su propio trabajo y tuvo dificultades para citar lo que había escrito.
 - **La rendición puede llegar sin que se pida.** [[ai-advice-suppresses-ikt-suspension-2026|El trabajo sobre la suspensión del juicio]] encontró que la mera disponibilidad de consejo de IA hizo colapsar la disposición de las personas a decir «no lo sé» (0,06 frente a 0,36, y 0,03 frente a 0,44 en dos estudios), mientras que la corrección bajó y la confianza subió de unos 30 a 76. Lo que estaba en juego no restauró la suspensión, aunque los incentivos mejoraron la precisión al fomentar las anulaciones. Un cuarto estudio mostró el efecto sin ninguna consulta, el patrón de un autocompletado o de un resumen de búsqueda más que el de un prompt de chat.
 - **Los modos dependiente y autónomo solo se distinguen en sus consecuencias.** [[family-school-autonomy-support-genai-2026|Fan, Li y Zhang (2026)]] siguen a 589 estudiantes y trabajadores en inicio de carrera a lo largo de tres oleadas: la descarga dependiente delegaba el pensamiento central y se asociaba con menor motivación intrínseca, mientras que la descarga autónoma no lo hacía, y el rendimiento inmediato parecía idéntico en ambos casos.
 - **La aportación del propio modelo.** [[sycophantic-ai-social-interaction-2026|La sicofancia]] es el complemento de la rendición: un asistente que da la razón, que se pliega al encuadre de la persona usuaria o que afirma una tesis con fluidez no le da a quien aprende nada contra lo que empujar.
 - **La retirada es la mitad no resuelta.** [[cognitive-washout-ai-skill-decay-2026|El trabajo sobre el desgaste cognitivo]] señala que casi toda esta investigación mide la cognición *durante* el uso de la IA, y casi ninguna mide qué ocurre cuando se retira el asistente, que es exactamente la pregunta que plantea un examen, una caída del servicio o una revisión de licencia.
+- La evidencia de campo en la adolescencia llega con una advertencia de medición. Una encuesta [[self-report-measures|autoinformada]] de 909 estudiantes austriacos de 14 a 21 años construyó su escala de externalización en torno a tres ítems, uno de los cuales preguntaba si el estudiantado adopta las respuestas de la herramienta «sin pensar mucho en ellas», la conducta de la rendición preguntada como hábito. Esa escala predijo calificaciones más bajas y una autoevaluación más baja, mientras que una escala paralela de eficiencia no predijo ninguna de las dos cosas, y los autores reconocen que el ítem no puede separar delegar una consulta de abandonar el juicio. La estimación, por tanto, acota la rendición en esta franja de edad en lugar de medirla ([[liebenwein-chatbot-cognitive-offloading-school-performance-2026|Liebenwein et al., 2026]]).
 - **«La delegación de un ensayo completo sigue siendo hipotética fuera del laboratorio.»** Ocurrió en un estudio en línea de una sola sesión, sin política ni incentivo alguno. De **77** estudiantes universitarios de escritura, **15 (19,5%)** entregaron ensayos escritos al **100%** por el modelo, sin teclear una sola palabra en el editor, y **20** participantes pidieron directamente un ensayo completo, el código más usado del esquema. La persona que más lo usó envió **27** consultas. [[jelson-students-chatgpt-essay-writing-2026|La rendición apareció como un patrón de solicitudes]], no como un acto único detectable.
 
 ## Diseñar y enseñar contra la rendición

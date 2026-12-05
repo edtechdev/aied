@@ -1,7 +1,7 @@
 ---
 title: IA en la sombra
 created: "2026-11-12T22:30:00-05:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,9 +10,6 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 contributors: [editor]
-translation_of: concepts/shadow-ai
-source_updated: "2026-11-17T11:05:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -22,8 +19,15 @@ ai_assist:
     role: translation
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
+translation_of: concepts/shadow-ai
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -90,7 +94,7 @@ El cuarto es tratar la [[ai-literacy|alfabetización en IA]] como un control y n
 
 ## Implicaciones para la práctica
 
-Quienes desarrollan profesionalmente al profesorado pueden publicar la vía autorizada con ejemplos resueltos, en el lenguaje de la enseñanza y no en el de las compras. El profesorado del estudio de distrito pidió normas, una lista de herramientas evaluadas, ejemplos y tiempo; nada de eso requiere una plataforma nueva. Una ruta de aprobación que tarda una semana es lo bastante larga para que salga un modelo nuevo, así que el objetivo útil son días.
+Quienes desarrollan profesionalmente al profesorado pueden publicar la vía autorizada con [[worked-examples|ejemplos resueltos]], en el lenguaje de la enseñanza y no en el de las compras. El profesorado del estudio de distrito pidió normas, una lista de herramientas evaluadas, ejemplos y tiempo; nada de eso requiere una plataforma nueva. Una ruta de aprobación que tarda una semana es lo bastante larga para que salga un modelo nuevo, así que el objetivo útil son días.
 
 El profesorado puede adoptar los hábitos que ya tenían los usuarios cuidadosos de ese estudio. Oculte los nombres del estudiantado antes de pegar cualquier cosa, use una cuenta institucional para que el registro pueda auditarse y trate el texto generado como un borrador que hay que comprobar y no como una autoridad que citar.
 
@@ -107,6 +111,8 @@ Quienes dirigen los departamentos pueden construir el apoyo colegiado que permit
 **«Una prohibición acabará con ella.»** En la encuesta de ASU, el 30,3% de los educadores de k-12 conocía una política y 22 admitieron infringir una. La prohibición sin alternativa autorizada cambia dónde ocurre el uso, no si ocurre.
 
 **«Esto es un problema de los estudiantes.»** Todos los estudios que aquí se recogen tratan de educadores: preparación, calificación, comunicación, traducción. La historia del estudiantado es real, pero no es la que lleva credenciales administrativas.
+
+**El estudiantado llega de otra manera.** El estudiantado de las entrevistas de Liverpool nombró Grammarly como una herramienta de gramática y pulido y no como una [[generative-ai|herramienta de IA]], y el informe señala que muchas personas estudiantes pueden no saber siquiera que ese software incorpora IA, de modo que un uso que activa una obligación de [[ai-use-disclosure|declaración]] puede ocurrir sin que nadie lo reconozca como uso de IA. Siete entrevistas y 331 comentarios de texto libre no pueden dimensionar el problema; localizan el mecanismo, que es una brecha de definición y no un ocultamiento. La herramienta nunca fue autorizada, y nadie decidió esconderla ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **«La formación en concienciación lo resuelve.»** El 94% usaba las herramientas y el 54% conocía la política, y la brecha de 40 puntos no se cerró cuando se informó a la gente. Lo que la cierra es una alternativa utilizable con una vía corta hacia la aprobación.
 

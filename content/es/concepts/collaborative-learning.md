@@ -1,20 +1,16 @@
 ---
 title: Aprendizaje colaborativo
 created: "2026-09-28T21:06:00-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
+connected_resources: [nowcomment]
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
 ethics: [equity-in-ai-education]
-connected_resources: [nowcomment]
 connected_faqs: [ai-help-hurt-collaborative-learning, asynchronous-online-courses-ai, group-work-ai]
 audience: [learners]
 level: [k 12, higher ed]
 confidence: high
-translation_of: concepts/collaborative-learning
-source_updated: "2026-11-24T08:15:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -32,8 +28,16 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, pedagogical-partnerships, group-work, problem-based-learning, online-teaching-and-learning, active-learning, icap-framework, scaffolding, teacher-role, human-in-the-loop-ai, equity-in-ai-education, ai-literacy, k-12, higher-ed, inclusive-learning, neurodiversity, distributed-cognition, self-regulated-learning, project-based-learning, human-ai-collaboration, trust-calibration, pedagogical-agent, student-modeling, student-engagement, pedagogy]
-connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborative-mathematics-2026, genai-support-threaten-learning-k20-expert-consensus-2026, chen-pbl-pjbl-genai-meta-analysis-2026, jin-emergent-learner-agency-implicit-hai-2026, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-counter-learner-groupthink-2025, polished-artifacts-fragile-engagement-2026, epistemic-emotions-collaborative-problem-solving, hingle-collaborative-ai-literacy-2025, neurodivergent-computing-students, teacher-student-agency-orchestration, niari-ai-pedagogical-mediator-collaborative-learning, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, academic-league-of-ai-2026, icap-cognitive-engagement-llm-agents, llm-facilitation-timing-online-discussions, ba-ai-agents-cscl-review-2026, wei-perkins-genai-student-collaboration-scoping-2026, astra-multi-agent-tutoring-benchmark-2026, xu-genai-collaborative-space-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, chen-zou-genai-group-assessment-agency-2026, ethics-training-agents-group-ethics-discussion-2026, chen-bertopic-ai-online-learning-research-topics-2026, wang-genai-metacognitive-prompting-preconceptions-2026, bjet-many-hands-make-light-work-2026, alam-process-oriented-collaborative-essays-2026, xu-llm-role-configurations-preservice-teachers-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026]
+connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborative-mathematics-2026, genai-support-threaten-learning-k20-expert-consensus-2026, chen-pbl-pjbl-genai-meta-analysis-2026, jin-emergent-learner-agency-implicit-hai-2026, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-counter-learner-groupthink-2025, polished-artifacts-fragile-engagement-2026, epistemic-emotions-collaborative-problem-solving, hingle-collaborative-ai-literacy-2025, neurodivergent-computing-students, teacher-student-agency-orchestration, niari-ai-pedagogical-mediator-collaborative-learning, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, academic-league-of-ai-2026, icap-cognitive-engagement-llm-agents, llm-facilitation-timing-online-discussions, ba-ai-agents-cscl-review-2026, wei-perkins-genai-student-collaboration-scoping-2026, astra-multi-agent-tutoring-benchmark-2026, xu-genai-collaborative-space-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, chen-zou-genai-group-assessment-agency-2026, ethics-training-agents-group-ethics-discussion-2026, chen-bertopic-ai-online-learning-research-topics-2026, wang-genai-metacognitive-prompting-preconceptions-2026, bjet-many-hands-make-light-work-2026, alam-process-oriented-collaborative-essays-2026, xu-llm-role-configurations-preservice-teachers-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, liu-psychological-needs-knowledge-practices-vocational-2026, zhang-collaborative-knowledge-construction-genai-2026]
+translation_of: concepts/collaborative-learning
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -105,7 +109,8 @@ La minería de procesos situó la negociación de consultas a la IA en un centro
 
 El aprendizaje colaborativo ocupa la cima del [[icap-framework|marco ICAP]] (interactivo–constructivo–activo–pasivo): el modo *interactivo* —coconstruir significado mediante el diálogo, defender una posición o resolver de forma conjunta— produce el cambio de conocimiento más profundo en la taxonomía de Chi. Esto convierte el ICAP tanto en una justificación de las pedagogías colaborativas como en una restricción de diseño para la IA. Una IA que media la discusión (como hacen [[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]] o [[golrang-propact-pair-programming-2026|ProPACT]]) es valiosa precisamente cuando sostiene la implicación *interactiva*; una IA que responde por el grupo o suaviza el conflicto cognitivo puede degradar la colaboración a un modo meramente *activo* o *pasivo*. La anotación basada en ICAP (véase [[icap-cognitive-engagement-llm-agents|la medición extendida del ICAP del diálogo colaborativo]]) y la investigación sobre el momento de la facilitación tratan ambas la calidad del discurso interactivo como el resultado de interés, lo que fundamenta el aprendizaje colaborativo en la [[student-engagement|implicación del estudiantado]] y en la jerarquía del ICAP.([[icap-cognitive-engagement-llm-agents|Do, 2026]])([[llm-facilitation-timing-online-discussions|Tsirmpas, 2026]])
 
-- **La IA generativa puede ocupar el asiento del moderador en lugar del del tutor.** Chen et al. (2026) realizaron un cuasiexperimento de 16 semanas con 64 estudiantes de grado en el que ambas condiciones contaban con un agente de IA y una plataforma estructurada, y solo difería el andamiaje de regulación: un agente adaptativo de SSRL frente a hojas de trabajo digitales estáticas ([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]). El grupo adaptativo mostró una mayor igualdad de participación pero no una mayor intensidad, la firma de una redistribución y no de más conversación.
+- **La IA generativa puede ocupar el asiento del moderador en lugar del del tutor.** Chen et al. (2026) realizaron un cuasiexperimento de 16 semanas con 64 [[undergraduate-education|estudiantes de grado]] en el que ambas condiciones contaban con un agente de IA y una plataforma estructurada, y solo difería el andamiaje de regulación: un agente adaptativo de SSRL frente a hojas de trabajo digitales estáticas ([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]). El grupo adaptativo mostró una mayor igualdad de participación pero no una mayor intensidad, la firma de una redistribución y no de más conversación.
+- **La redistribución favorece la evaluación y el desafío.** En un cruce contrabalanceado con 71 estudiantes, la facilitación con IA generativa elevó la probabilidad de usar evidencia, evaluar, desafiar y reparar, mientras reducía la formulación de preguntas, la explicación, la propuesta y la decisión ([[zhang-collaborative-knowledge-construction-genai-2026|Zhang et al., 2026]]).
 - **El inicio de la regulación supera a la adaptación estratégica.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] usaron un agente metacognitivo simulado para orientar a 14 grupos de futuros docentes durante una indagación de 60 minutos sobre energía; a lo largo de 58 indicaciones, los grupos iniciaron la regulación tras el 55% de ellas pero se adaptaron estratégicamente solo en el 16%, y las indicaciones sobre la falta de una perspectiva compartida fueron las menos aceptadas, suscitando una defensividad abierta.
 - **Lo interactivo no es automáticamente más profundo.** En un cuasiexperimento de ocho semanas con 87 estudiantes de grado, las parejas que trabajaron con un sistema multiagente de IA generativa produjeron los mejores proyectos de diseño (M = 89,64 frente a 86,45 del trabajo individual con el mismo sistema). Las ganancias en conciencia de pensamiento crítico fueron en la dirección opuesta: mayores en solitario (M = 0,41), casi planas en la colaboración entre pares (M = 0,06) y ligeramente negativas en la condición de IA en pareja (M = -0,04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai y Zhai (2026)]]). La configuración cambió qué tipo de pensamiento se activaba, no cuánto.
 
@@ -133,6 +138,8 @@ El estatus de par se gana socialmente. La capacidad matemática apenas entró en
 - Ya existe una estimación metaanalítica directa del apoyo adaptativo: en 83 estudios experimentales y cuasi experimentales recogidos en 80 artículos (2004-2023), el apoyo adaptado a la actividad colaborativa arrojó un efecto agrupado de g = 0,73, IC del 95% [0,56, 0,90], mayor para el conocimiento individual (g = 0,93) y menor para el afecto (g = 0,28) ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
 
 - **El rol asignado al LLM cambia la colaboración, no solo la producción.** Con 210 futuros docentes, [[xu-llm-role-configurations-preservice-teachers-2026|Xu, Lu y Yang (2026)]] encontraron que un rol de apoyo elevaba la alfabetización en IA y reducía la carga mental, mientras que un rol desafiante duplicaba con creces la densidad de integración a un esfuerzo mental más alto.
+
+Sentirse conectado no hace que el estudiantado comparta con un modelo lo que produce. En una encuesta a 300 estudiantes de informática de formación profesional, [[liu-psychological-needs-knowledge-practices-vocational-2026|Liu]] encontró que la autonomía y la competencia se asociaban tanto con la indagación individual como con el intercambio de conocimiento, pero la relación se asociaba solo con la indagación, y solo indirectamente con la eficacia percibida a través de ella. La asimetría explica un patrón de aula familiar: quien se lleva bien con el grupo sigue preparando en solitario, porque la conducta de compartir necesita una razón incorporada a la tarea y no un clima más cálido a su alrededor.
 
 ## Concepciones erróneas
 

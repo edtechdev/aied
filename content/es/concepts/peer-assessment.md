@@ -1,7 +1,7 @@
 ---
 title: Evaluación entre pares
 created: "2026-09-28T19:11:29-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -9,10 +9,8 @@ assessment: [ai-feedback-quality, formative-assessment, group-work]
 confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
-translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
+connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -26,8 +24,14 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
-connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+translation_of: concepts/peer-assessment
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -82,7 +86,7 @@ La adopción, y no la calidad, era la restricción efectiva. Un asistente integr
 
 ## La IA generativa como andamiaje dentro de los comentarios entre pares y la evaluación en grupo
 
-La prueba más rigurosa de cuánto importa el diseño es un experimento aleatorizado por conglomerados en varios centros. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] aleatorizó 48 secciones de 4 universidades —1.176 estudiantes de grado de primer año de [[biology-education|biología]], [[chemistry-education|química]] y [[physics-education|física]]— a cuatro condiciones para la argumentación científica: solo comentarios entre pares, comentarios directos de IA generativa, comentarios reflexivos de IA generativa (autoevaluación y luego crítica de la IA) y un híbrido de autoevaluación → comentarios entre pares → crítica de IA. La IA generativa directa superó a los comentarios entre pares en la calidad inmediata de la argumentación, pero mostró una [[transfer-of-learning|transferencia]] más débil; los diseños reflexivo e híbrido produjeron un mayor aprovechamiento de los comentarios y un mejor aprendizaje autorregulado; el híbrido mostró la ventaja más clara en aprendizaje conceptual; y ambos superaron a la IA generativa directa en la transferencia diferida sin IA. El valor de la IA generativa, concluyen los autores, depende menos del acceso que de si el entorno preserva la agencia y la propiedad del estudiantado durante la revisión.
+La prueba más rigurosa de cuánto importa el diseño es un experimento aleatorizado por conglomerados en varios centros. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] aleatorizó 48 secciones de 4 universidades —1.176 [[undergraduate-education|estudiantes de grado]] de primer año de [[biology-education|biología]], [[chemistry-education|química]] y [[physics-education|física]]— a cuatro condiciones para la argumentación científica: solo comentarios entre pares, comentarios directos de IA generativa, comentarios reflexivos de IA generativa (autoevaluación y luego crítica de la IA) y un híbrido de autoevaluación → comentarios entre pares → crítica de IA. La IA generativa directa superó a los comentarios entre pares en la calidad inmediata de la argumentación, pero mostró una [[transfer-of-learning|transferencia]] más débil; los diseños reflexivo e híbrido produjeron un mayor aprovechamiento de los comentarios y un mejor aprendizaje autorregulado; el híbrido mostró la ventaja más clara en aprendizaje conceptual; y ambos superaron a la IA generativa directa en la transferencia diferida sin IA. El valor de la IA generativa, concluyen los autores, depende menos del acceso que de si el entorno preserva la agencia y la propiedad del estudiantado durante la revisión.
 
 Secuenciar los comentarios de la IA antes de la discusión entre pares, en lugar de después, también mejoró los resultados: frente a los comentarios entre pares por sí solos, 122 estudiantes chinos de inglés como lengua extranjera que recibieron comentarios integrados de IA más pares informaron de una mayor implicación afectiva, conductual y cognitiva (η² parcial = 0,29, 0,28, 0,32) y superaron al grupo de comparación en las cuatro dimensiones de escritura del IELTS, con la mayor diferencia en el logro de la tarea (d = 1,41) ([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]).
 

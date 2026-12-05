@@ -1,7 +1,7 @@
 ---
 title: Diseño de aprendizaje
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-03T06:35:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -9,12 +9,10 @@ technology: [generative-ai]
 audience: [instructors, faculty developers]
 level: [higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-literacy, designing-ai-into-learning, designing-educational-ai-software, asynchronous-online-courses-ai]
+connected_podcasts: [friction-is-your-friend]
+connected_videos: [ai-adapted-learning-designer]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
-translation_of: concepts/learning-design
-source_updated: "2026-11-29T08:05:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -40,10 +38,16 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [interpreting-and-applying-aied-research, pedagogical-partnerships, online-teaching-and-learning, curriculum-design, scaffolding, educational-development, teacher-role, ai-literacy, generative-ai, intelligent-tutoring, personalized-learning, adaptive-learning, formative-assessment, higher-ed, k-12, agentic-ai, inclusive-learning, universal-design-for-learning, learning-theories, learning-sciences, learning-gains, behaviorism, educational-technology-developers, pedagogy, stakeholders]
 connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-learning-with-emerging-technology-2025, claassen-learning-analytics-genai-learning-design-2026, tang-chatbots-learning-design-2026, choi-teacher-ai-interaction-lesson-design-2026, long-ai-higher-ed-engagement-teaching-methods-2026, curriculum-as-code-instructional-design-2026, dohn-boundary-object-classifying-genai-learning-activities-2026, instructional-agents-multi-agent-course-gen, didactical-teacher-assistant-dimensional-modeling, instructional-guidance-genai-learning, courseblueprint-adaptive-video-generation, bridging-instructional-design-framework-math, cotal-formative-assessment-scoring-2026, genai-mindtool-generative-learning, ludia-udl-ai-thought-partner-2026, pchl-he-framework-genai-content-creation-2026, jeon-isd-agent-bench-2026, ai-web-agents-lesson-design-2025, airis-cognitively-activated-ai-physics-2026, wang-multi-agent-systems-learning-designers-2025, ai-tpack-teacher-multi-agent-workflow, halani-designing-for-reach-2026, fowlin-operationalizing-learning-principles-ai, ai-video-dual-gatekeeping-2026, rhaimi-productivemath-2025, kibar-ilgaz-ai-instructional-design-review-2026, graph-its-adaptive-algorithms-2026, making-ai-annoying-constrained-writing-2026, instructional-design-proficiency-masters-math-2026, ai-modeling-problem-generation-platform-2026, wang-teacher-ai-co-design-review-2026, talebzadeh-ai-group-activity-roles-2026, yasar-llms-iterative-pedagogical-design-2026, zeivots-postdigital-co-design-genai-2025, zhang-genai-l2-learning-meta-analysis-2026, williams-coding-curriculum-critique-2026, chng-ai-instructional-design-2023, bubnys-sustainable-ai-reflective-learning-2026]
-connected_videos: [ai-adapted-learning-designer]
-connected_podcasts: [friction-is-your-friend]
+translation_of: concepts/learning-design
+source_updated: "2026-12-03T06:35:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -100,6 +104,8 @@ El codesarrollo es la parte de la práctica de diseño en la que el trabajo rela
 
 Una serie de tres cursos MOOC convierte el propio flujo de trabajo de quien diseña en el objeto de la enseñanza, separando las demostraciones específicas de cada herramienta de los principios de diseño perdurables para que el material sobreviva a las nuevas versiones de los modelos ([[quintana-generative-ai-learning-design-partner-2025|Quintana et al. (2025)]]).
 
+**El cuidado y la justicia son compromisos del momento del diseño, no un módulo de cierre.** Tres desarrolladores educativos que trabajan en Egipto y Sudáfrica describen un modelo de diseño compasivo del aprendizaje construido sobre la participación, la justicia, el cuidado y la praxis, y lo usan para argumentar que los cursos de alfabetización en IA deberían establecer la conciencia crítica antes de introducir las herramientas ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt y Gachago, 2026]]). En su relato, una semana de ética al final de un curso llega cuando el estudiantado ya ha formado hábitos con las herramientas. La consecuencia de diseño es que quién habla, cuyo conocimiento está representado y quién soporta el coste tienen que resolverse cuando se eligen las actividades, no cuando se audita el programa.
+
 ## Cómo el diseño de aprendizaje determina las ganancias de aprendizaje
 
 El diseño de aprendizaje es la palanca que decide si la IA produce [[learning-gains|ganancias de aprendizaje]] o apenas un rendimiento inflado por la IA. La evidencia es coherente en esto: **la misma herramienta de IA produce grandes ganancias o un daño neto según cómo se diseñe la experiencia de aprendizaje a su alrededor.** [[instructional-guidance-genai-learning|Hou et al.]] mostraron que un marco de prompts de cinco pasos fundamentado en la teoría del aprendizaje mejoró significativamente los resultados cognitivos de orden superior, mientras que el acceso a la IA por sí solo no lo hizo; los marcos [[genai-mindtool-generative-learning|herramienta mental]] y [[airis-cognitively-activated-ai-physics-2026|AIRIS]] preservan el trabajo cognitivo de quien aprende para que resulten ganancias duraderas y no solo eficiencia en la tarea. Las decisiones de diseño que protegen las [[learning-gains|ganancias de aprendizaje]] (andamiaje que exige un intento del estudiante, [[formative-assessment|evaluación formativa]] con medidas de resultado sin ayuda, y una estructura pedagógica que mantiene a quien aprende como agente) reflejan el hallazgo del campo (véase [[learning-gains|ganancias de aprendizaje]]) de que la IA es una ganancia fuerte cuando entrena y un daño cuando responde. A la inversa, las lecciones con IA mal diseñadas caen en la [[cognitive-offloading|brecha entre rendimiento y aprendizaje]], donde un éxito aparente oculta una ausencia de aprendizaje.
@@ -118,6 +124,8 @@ El modelo también es una lista de lo que deja fuera. Al revisar las cinco fases
 
 **Adopte un marco a nivel de principios además de un modelo instruccional.** Un modelo de nivel de curso estructura un diseño; un marco publicado fija los criterios que muchos diseños deberían satisfacer. Un ejemplo que vale la pena leer completo es *Powerful Learning with Emerging Technology* de Digital Promise, que organiza su orientación en tres principios (basado en evidencia, centrado en quien aprende, constructor de habilidades), cada uno desplegado en prácticas y estrategias, y que vincula la [[privacy|privacidad]], la [[explainable-ai|explicabilidad]] y la equidad a prácticas concretas como obligaciones de seguridad y no como extras opcionales.([[powerful-learning-with-emerging-technology-2025|Mills et al., 2025]])
 **Ajuste la configuración de la IA a la tarea, no a la sofisticación.** [[pchl-he-framework-genai-content-creation-2026|Nalyvaiko (2026)]] distingue cuatro capas (prompt, contexto, arnés y bucle verificado) y aplica un principio de capa mínimamente suficiente: use la configuración menos compleja capaz de dar un resultado verificable, ya que la orquestación añadida trae costos de coordinación, verificación, privacidad y comprensión.
+
+**La ubicación es una segunda decisión: en qué entorno se sitúa el modelo.** Un módulo de arte computacional de tercer año ejecutó un componente preconstruido de [[generative-ai|Stable Diffusion]] dentro de TouchDesigner, el entorno de programación visual basado en nodos en el que el estudiantado ya construía, de modo que la incrustación local y la mezcla de datos textuales y visuales se resolvían antes de que el estudiantado tocara el modelo. Su esfuerzo se dirigió a lo que el modelo hacía con su material y no a ensamblar una pila de inferencia, y el 13% estuvo muy de acuerdo y el 45% de acuerdo en que la versión incrustada era más intuitiva que los sistemas generativos que ya conocían, mientras que el 38% se mostró neutral ([[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]).
 
 **Use flujos multiagente basados en roles para producir contenido.** En lugar de un único prompt genérico, orqueste agentes o roles distintos (profesorado docente, diseñador instruccional, coordinador de curso) que colaboren mediante una canalización definida: eso refleja cómo trabajan los equipos de curso reales y produce materiales más completos que un solo prompt.([[instructional-agents-multi-agent-course-gen|Instructional Agents]])([[wang-multi-agent-systems-learning-designers-2025|Wang et al. (2025)]])
 

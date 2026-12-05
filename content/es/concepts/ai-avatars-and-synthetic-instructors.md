@@ -1,7 +1,7 @@
 ---
 title: Avatares de IA e instructores sintéticos
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,9 +13,6 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 contributors: [editor]
-translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
@@ -25,8 +22,15 @@ ai_assist:
     role: translation
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026]
+translation_of: concepts/ai-avatars-and-synthetic-instructors
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -49,7 +53,7 @@ El material se organiza por rol: qué rol ocupa el ser humano sintético, qué e
 
 ## Seis roles que puede ocupar un ser humano sintético
 
-**Docente en pantalla.** Un presentador clonado imparte vídeo grabado. En un curso universitario en línea con muchos estudiantes, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] generaron tres variantes de cada tema adaptadas al dominio con un avatar de HeyGen clonado del docente, las revisaron antes de publicarlas y las subieron al LMS.
+**Docente en pantalla.** Un presentador clonado imparte vídeo grabado. En un [[undergraduate-education|curso de grado]] en línea con muchos estudiantes, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] generaron tres variantes de cada tema adaptadas al dominio con un avatar de HeyGen clonado del docente, las revisaron antes de publicarlas y las subieron al LMS.
 
 **Tutor o agente pedagógico.** [[elevate-genai-virtual-tutors|ELEVATE]] construye un tutor con avatar 3D que funciona enteramente en hardware local, con una capa orientada al profesorado que controla persona, voz, postura y ritmo. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] describe el mismo rol en medios inmersivos: un agente que guía, pregunta y explica.
 

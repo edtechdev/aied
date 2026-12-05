@@ -1,7 +1,7 @@
 ---
 title: Diseño universal para el aprendizaje
 created: "2026-09-28T21:16:52-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -9,8 +9,10 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 audience: [learners]
 level: [special education]
 confidence: high
+connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-11-20T09:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -26,8 +28,6 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
 ---
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
@@ -56,6 +56,8 @@ El DUA se apoya en la idea de que la variabilidad del estudiantado es la norma y
 
 La [[generative-ai|IA generativa]] crea nuevas oportunidades y nuevos riesgos para el DUA. La IA puede personalizar la representación y ofrecer caminos alternativos, apoyando el [[personalized-learning|aprendizaje personalizado]] y la accesibilidad. Pero también puede codificar sesgos, dar por supuestos estilos de comunicación dominantes y — si reduce la agencia de quien aprende — socavar el principio de implicación. La [[research-methods-aied|investigación]] sobre el [[ai-misuse-learning-harm|mal uso de la IA y el daño al aprendizaje]] y sobre la equidad muestra que las herramientas de IA deben diseñarse con principios inclusivos o reproducen las brechas de [[equity-in-ai-education|equidad en la educación con IA]]. El DUA informa por tanto tanto de cómo se despliega la IA como de cómo se diseñan la alfabetización en IA y la evaluación para que sean justas ante la variabilidad del estudiantado.
 
+**El momento es una propiedad de accesibilidad, no un detalle de entrega.** Cuatro docentes en formación pusieron agentes Gemini en un [[educational-robotics|robot Raspberry Pi 5]] para practicar inglés con estudiantes de aprendizaje lento y encuentran que el ritmo decide la participación antes que el contenido: una respuesta demasiado rápida, o una pregunta de seguimiento lanzada de inmediato, termina el intercambio. También aplican el DUA dentro de un marco provisto en lugar de inventarlo, trabajando a partir de una referencia de prompt de sistema orientada al DUA que cubre vocabulario sencillo, respuestas cortas, repetición, retroalimentación alentadora y opciones de voz, lo que respalda una afirmación de adaptación contextual y no de diseño independiente ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee y Kim, 2026]]).
+
 La equidad por diseño es una forma concreta de operacionalizar esta postura. Wenzel, Geiger y Liening (2026) fundamentan su marco CAIS-GBL para [[conversational-ai|agentes conversacionales]] de IA en juegos de [[simulation|simulación]] empresarial en un enfoque explícito de **equidad por diseño** alineado con el diseño universal para el aprendizaje, del que derivan metarrequisitos que abarcan la implicación cognitiva, [[motivation|motivacional]], [[affective-computing|afectiva]] y [[sociocultural-learning|sociocultural]]. Sus principios y características de diseño pretenden atender las diferencias individuales de fortalezas, dificultades e intereses: una aplicación concreta de los principios del DUA al diseño del [[game-based-learning|aprendizaje basado en juegos]] adaptativo y apoyado por IA.
 Una herramienta puede servir a los tres principios del DUA y aun así estrechar lo que decide el profesorado. [[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi (2026)]] sostiene que, por esa razón, vincular una herramienta a un principio del DUA es necesario pero no suficiente, y propone entre sus comprobaciones una auditoría anual de desprofesionalización y un registro de dependencia de proveedores.
 
@@ -73,7 +75,7 @@ El DUA convierte «arreglar al estudiante» en «arreglar el diseño». Para el 
 
 - Deje que quienes aprenden elijan cómo implicarse: opciones basadas en problemas, en juegos, en discusión o a su propio ritmo.
 - Use la IA para sacar a la luz la relevancia — ejemplos personalizados, conexiones con el mundo real o elección de tema — en lugar de una única tarea genérica.
-- *Ejemplo:* un curso usa la IA para generar ejemplos resueltos variados ligados a distintos intereses del estudiantado (empresa, salud, artes), lo que permite elegir el contexto que les motiva.
+- *Ejemplo:* un curso usa la IA para generar [[worked-examples|ejemplos resueltos]] variados ligados a distintos intereses del estudiantado (empresa, salud, artes), lo que permite elegir el contexto que les motiva.
 
 **Representación — presentar la información en múltiples formatos.**
 

@@ -1,7 +1,7 @@
 ---
 title: Rúbricas
 created: "2026-11-23T14:15:00-05:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -10,9 +10,6 @@ assessment: [assessment, assessment-validity, authentic-assessment, automated-as
 ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
-translation_of: concepts/rubrics
-source_updated: "2026-11-29T08:05:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -23,8 +20,15 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, summative-assessment, peer-assessment, self-assessment, evaluative-judgment, feedback, feedback-literacy, process-oriented-assessment, educational-measurement, human-in-the-loop-ai, prompt-engineering, scaffolding, academic-integrity, equity-in-ai-education, cognitive-offloading, curriculum-design, metacognition, teacher-ai-competency, ai-literacy]
 connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026]
+translation_of: concepts/rubrics
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -53,6 +57,8 @@ La premisa que una rúbrica de producto asume en silencio es que el artefacto ll
 
 [[guo-sophistication-without-clarity-genai-delegation-2026|Guo y sus colegas (2026)]] sitúan la pérdida en un único criterio: la escritura de su estudiantado ganó 14,9 puntos Flesch de legibilidad a lo largo de dos semestres sin intervención de la IA, mientras que respuestas zero-shot del modelo, emparejadas en longitud, a las mismas consignas puntuaron 22,9 puntos por debajo de los textos del estudiantado. Una celda de rúbrica que premia el vocabulario sofisticado paga, por tanto, lo que la delegación sin edición aporta gratis y penaliza la claridad que el curso estaba construyendo, lo que convierte ese criterio en un interruptor de delegación y no en una señal de calidad.
 
+Dónde se sitúan los pesos de una rúbrica decide qué puede ganar un modelo a bajo coste, así que los pesos son una propiedad de integridad y no una escala neutra. El rediseño de High para estudios cinematográficos los movió: la rúbrica de ensayo retirada ponderaba el resumen al 20% y la discusión al 25%, y la que la sustituye pone un 10% en un título, un 25% en una sinopsis y un 15% en un póster. Añade además la [[creativity|novedad]] del título, la sinopsis y el póster como criterio cuya función es separar el trabajo por encima de la media del trabajo medio en lugar de recompensar la calidad, lo que convierte un criterio en un discriminador entre bandas y no en una señal de calidad ([[david-high-film-studies-assessment-genai-2026|High, 2026]]).
+
 Ese argumento se ha repetido, con variaciones, en la literatura de investigación. [[human-ai-collaboration-design-education-rubric-2026|El informe Merit]] extiende el [[tpack|TPACK]] con una cuarta competencia, el conocimiento de validación de IA, alegando que una rúbrica orientada al proceso solo es tan buena como la capacidad del docente para juzgar una salida probabilística. [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan (2026)]] y [[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]] convierten la visibilidad del juicio en el problema de diseño: una rúbrica tiene que hacer legible la huella del razonamiento, no solo la afirmación final. El hilo común es que la rúbrica ya no es solo una ayuda para puntuar, sino una especificación de lo que cuenta como trabajo propio de la persona estudiante.
 
 ## Diseñar rúbricas para un trabajo visible por la IA
@@ -63,6 +69,8 @@ Parte de este trabajo de diseño se hace ahora con modelos. [[harmogen-ai-assess
 
 Un estudio cualitativo con docentes que pasaban a una rúbrica analítica consciente de la IA informó de una calificación más defendible cuando los criterios nombraban el proceso, la participación y el uso ético de la IA, mientras que el uso encubierto de la IA seguía siendo indetectable ([[estaphan-ai-aware-rubric-transition-2026|Estaphan et al. (2026)]]).
 
+Los criterios de proceso también pueden no devolver ninguna señal. En una rúbrica CREATE aplicada a 21 prompts entregados, el criterio de [[prompt-engineering|prueba y ajuste]] promedió 1,00 y los 21 se calificaron como Inicial, mientras que el criterio de evaluación quedó sin puntuar; al estudiantado se le había pedido probar su prompt solo «si se sentía cómodo», así que la tarea nunca exigió el segundo borrador que el criterio debía detectar. Un solo autor puntuó las hojas de trabajo y la fiabilidad entre evaluadores nunca se comprobó, lo que convierte el suelo en una propiedad de la tarea y del instrumento y no del estudiantado ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
+
 ## Rúbricas y calificación automatizada
 
 Una vez que una rúbrica es legible para una máquina, se convierte en la interfaz entre un modelo y una nota. [[zhao-ai-supported-grading-rubric-refinement-2026|Zhao y colegas (2026)]] pusieron en marcha un flujo de calificación con LLM en dos cursos de computación que tomaba la misma decisión binaria de presente/ausente en cada ítem de la rúbrica que toma una persona calificadora, recuperando hasta cinco entregas calificadas a mano previamente como ejemplos few-shot. La concordancia IA-persona alcanzó el 89–100%, y los desacuerdos se convirtieron en un instrumento para refinar la rúbrica y no en una razón para desconfiar del modelo. [[rubric-aware-grading-rec-cbm|REC-CBM]] convierte la rúbrica en la representación interna del modelo, de modo que el razonamiento detrás de una puntuación puede inspeccionarse, una respuesta a la objeción de que un calificador de caja negra exacto es inutilizable porque un docente no puede verificarlo.
@@ -72,6 +80,10 @@ Las cifras de fiabilidad en esta literatura son condicionales, y la condición e
 La [[yasar-llms-iterative-pedagogical-design-2026|correfinación iterativa de rúbricas]] con GPT-4 elevó la concordancia entre LLM y personas en 80 pósteres de diseño del 54,75% al 81,25%, tratando la rúbrica como una interfaz revisable entre la intención pedagógica y la inferencia de la máquina, y no como un instrumento fijo.
 
 La granularidad de la propia rúbrica fija el techo: en 39.500 ensayos y 144 rúbricas, la concordancia exacta fue del 89% con rúbricas de dos bandas, cayó al 46% con las de cinco bandas y se recuperó hasta el 83% cuando el modelo se mostraba seguro ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Las rúbricas de grano fino son, por tanto, el límite de lo que un modelo puede calificar con exactitud, de modo que los niveles adicionales compran discriminación que una persona calificadora puede usar, y no concordancia que una máquina pueda reproducir.
+
+La concordancia entre evaluadores certifica la usabilidad de la rúbrica, no su equivalencia con el instrumento al que sustituyó. Cinco docentes en una reunión de estandarización de EAP calificaron los mismos cinco guiones con una rúbrica redactada por ChatGPT que su equipo había [[human-in-the-loop-ai|reescrito]], informando de una correlación intraclase de 0,935; los guiones se eligieron para cubrir todo el rango de notas, y ningún docente usó la rúbrica que el módulo habría fijado de otro modo. El fallo del borrador era una escala de bandas separada por cantidad y no por calidad, así que un guion que desarrollaba bien dos ideas puntuaba como otro que desarrollaba seis de forma superficial: la revisión, y no el modelo, es lo que mide la concordancia ([[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang y Wang, 2026]]).
+
+La estructura analítica no es una garantía de fiabilidad. En una comparación de cinco dimensiones con veinte ensayos de ingeniería de [[undergraduate-education|estudiantes de grado]], dos evaluadores entrenados que trabajaban con la misma rúbrica y calibración coincidieron en 0,471 en pensamiento crítico y en 0,706 en alfabetización informacional, mientras que la correlación intraclase agrupada marcaba 0,784, una buena concordancia global que descansaba en una dimensión por debajo del umbral de los propios autores. La dimensión que los evaluadores no pudieron compartir portaba la diferencia de cohorte que el artículo trata como hallazgo. Dividir una rúbrica en dimensiones compra diagnóstico y cuesta comparabilidad, así que el coeficiente por celda pertenece junto a la puntuación por celda como [[assessment-validity|evidencia de validez]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang et al., 2025]]).
 
 ## Ejemplares, trabajos ancla y normación
 

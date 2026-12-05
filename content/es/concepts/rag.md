@@ -1,17 +1,13 @@
 ---
 title: RAG (Generación Aumentada por Recuperación)
 created: "2026-09-28T18:15:22-04:00"
-updated: "2026-11-29T14:50:00-05:00"
-connected_faqs: [making-ai-better-at-supporting-learning]
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
+connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
 ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
-translation_of: concepts/rag
-source_updated: "2026-11-29T14:21:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -33,8 +29,16 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
 connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026]
+translation_of: concepts/rag
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -63,8 +67,9 @@ Una variante local del patrón está documentada para la [[physics-education|ens
 - **La fundamentación solo es tan buena como la inspección de la fuente:** solo 1 de 12 participantes advirtió una tarjeta de fuente deliberadamente mal emparejada, así que una etiqueta de procedencia puede actuar como un sello de autoridad en lugar de como una invitación a verificar el material recuperado ([[veriforge-narrative-drafting-scaffolding-2026|Sun et al. (2026)]]).
 - **La fundamentación mejoró cómo se juzgó la retroalimentación, no lo que el estudiantado hizo con ella.** Añadir recuperación a una herramienta de revisión con IA elevó la calidad percibida (d = 0,45) y la utilidad percibida (d = 0,67) en dos cohortes de [[graduate-education|posgrado]] de escritura, mientras que la accionabilidad percibida no se movió (d = −0,06) ([[hughes-rag-ai-feedback-implementation-2026|Hughes et al. (2026)]]).
 - **Tutoría fundamentada en el currículo:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] recupera materiales curriculares relevantes para informar las respuestas de tutoría, asegurando la alineación con el contenido del curso.
+- **Una respuesta correcta puede estar fuera de alcance.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu y Lee, 2026]] nombran la *dispersión de respuestas*: constructos que van más allá del currículo cubierto en el momento de la consulta, con independencia de su exactitud fáctica. En un ensayo aleatorizado con 106 estudiantes de programación, una configuración fundamentada en el currículo redujo los constructos fuera de alcance del 38% al 7% de los que presentaba, mientras que la exactitud valorada por expertos fue lo que menos se movió y la alineación con el currículo lo que más.
 - **Recuperación sobre un grafo de conocimiento del curso:** más allá de la recuperación sobre un índice de documentos como la de [[retrieval-augmented-tutoring-algorithm-kite|KITE]], la recuperación también puede ejecutarse sobre un [[knowledge-graph|grafo de conocimiento]] del curso: en un módulo de laboratorio de virología, el asistente respondió solo a partir de ese grafo, y la clase impartida con el asistente, la ruta adaptativa y la simulación superó a otra sin cambios ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
-- **Despliegue local para el control institucional:** CourseChat ejecuta un tutor RAG multidcurso para la educación empresarial de grado ([[business-education|negocios]]) en servidores edge locales, con una base de datos vectorial local y un modelo de 8B servido por Ollama, manteniendo los materiales del curso y el diálogo del estudiantado en la infraestructura del campus; la elección del modelo se convirtió en una decisión conjunta de hardware y servicio cuando los candidatos mayores no superaron un umbral de latencia ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
+- **Despliegue local para el control institucional:** CourseChat ejecuta un tutor RAG multidcurso para la educación empresarial de [[undergraduate-education|grado]] ([[business-education|negocios]]) en servidores edge locales, con una base de datos vectorial local y un modelo de 8B servido por Ollama, manteniendo los materiales del curso y el diálogo del estudiantado en la infraestructura del campus; la elección del modelo se convirtió en una decisión conjunta de hardware y servicio cuando los candidatos mayores no superaron un umbral de latencia ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 - **La recuperación fundamentada en el currículo no se distinguió en tiempo.** Aila recupera de los planes de estudio con garantía de calidad de Oak National Academy, y el profesorado de su ensayo dedicó 0,76 del tiempo de preparación de clases del grupo de comparación ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). El informe lo lee como similar al 0,69 del ensayo general con [[generative-ai|ChatGPT]], así que fundamentar en contenido curricular verificado no fue lo que los separó.
 - **Indexación de libros de texto y materiales:** [[book-level-synthetic-textbook-organization|La organización sintética de libros de texto]] indexa contenido educativo para su recuperación. [[structrag-diagram-reasoning-ai-tutoring|StructRAG]] extiende la recuperación a diagramas estructurados.
 - **Integración en el pipeline de entrenamiento:** [[llm-training-and-fine-tuning|El entrenamiento pedagógico de LLM]] usa RAG para fundamentar el entrenamiento de tutores en las mejores prácticas educativas.
@@ -76,6 +81,8 @@ Una variante local del patrón está documentada para la [[physics-education|ens
 [[henriksen-rucai-local-first-teaching-assistant-2026|Henriksen (2026)]] describe un RAG de curso con enfoque local primero que congela un corpus y un prompt seleccionados por el [[teacher-role|docente]] en instancias para el estudiantado, de modo que los contextos publicados permanecen fijos mientras el docente sigue trabajando en el curso activo.
 
 La recuperación también sirve a dominios en los que una respuesta se argumenta por pasos en lugar de citarse: [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] recupera sobre preguntas curadas de informática teórica y se evalúa por si aparecen los pasos de razonamiento, y no por si coincide una frase clave.
+
+**Ningún sistema revisado une recuperación, autonomía y memoria.** Una síntesis de quince estudios publicados entre 2024 y 2026 encontró seis sin recuperación alguna, solo tres que emparejaban un elemento agéntico con recuperación, y ninguno que añadiera un perfil de quien aprende que se actualizara a partir del resultado de sus propias acciones ([[sahithi-agentic-rag-personalized-learning-2026|Sahithi, 2026]]). El artículo propone la arquitectura de cuatro partes y un protocolo de evaluación en lugar de informar de una ejecución. Leído como una revisión y no como un resultado, marca dónde suelen detenerse los sistemas de personalización: fundamentar la respuesta y después recordar qué hizo quien aprende con ella.
 
 ## RAG frente al ajuste fino
 

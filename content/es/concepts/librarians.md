@@ -1,7 +1,7 @@
 ---
 title: "Bibliotecarios"
 created: "2026-09-28T20:10:55-04:00"
-updated: "2026-11-15T10:26:22-05:00"
+updated: "2026-12-04T12:16:56-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, academic-integrity, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
@@ -11,8 +11,10 @@ institutions: [governance, educational-policy-ai]
 audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium
+connected_concepts: [ai-literacy, information-and-media-literacy, libraries, evaluative-judgment, critical-thinking, academic-integrity, human-in-the-loop-ai, human-ai-collaboration, recommender-systems-and-learning-paths, knowledge-graph, scaffolding, inquiry-based-learning, research-methods-aied, higher-ed, learners]
+connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, genai-academic-search-workshop, maybee-disruptive-partnerships-sap-2025, aarc-ai-research-competency-2026, pearls-epistemic-verification-2026, hingle-collaborative-ai-literacy-2025, ithaka-sr-ai-skills-college-graduates-2026, bird-multimodal-educational-literature-2026, cognitive-offloading-llm-synthesis-writing, citation-errors-hallucinations-computing-education-2026]
 translation_of: concepts/librarians
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -24,13 +26,13 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [ai-literacy, information-and-media-literacy, libraries, evaluative-judgment, critical-thinking, academic-integrity, human-in-the-loop-ai, human-ai-collaboration, recommender-systems-and-learning-paths, knowledge-graph, scaffolding, inquiry-based-learning, research-methods-aied, higher-ed, learners]
-connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, genai-academic-search-workshop, maybee-disruptive-partnerships-sap-2025, aarc-ai-research-competency-2026, pearls-epistemic-verification-2026, hingle-collaborative-ai-literacy-2025, ithaka-sr-ai-skills-college-graduates-2026, bird-multimodal-educational-literature-2026, cognitive-offloading-llm-synthesis-writing, citation-errors-hallucinations-computing-education-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
 > **Bibliotecarios**: los profesionales de las bibliotecas y de la información que enseñan alfabetización informacional, atienden consultas de investigación, construyen colecciones y sistemas de descubrimiento y, cada vez más, ocupan el lugar de contraparte humana frente a las herramientas de búsqueda y recomendación con IA. En la investigación aparecen como las personas que se ocupan de la cuestión de credibilidad que un modelo no puede resolver —si una patente, una norma técnica o un informe sectorial merece ser tenido en cuenta— y como socios en el codiseño de cursos y políticas. Su lugar en la [[ai-education|IA en la educación]] es, por tanto, doble: como educadores que enseñan la evaluación de fuentes y la estrategia de búsqueda, y como la [[human-in-the-loop-ai|capa humana]] dentro de sistemas construidos en torno a la recuperación con IA.
+
+La selección de textos es una parte de ese trabajo para la que ahora existe una herramienta. La interfaz sin código de Bird fusiona un transformador ajustado con características de lingüística computacional para devolver el Key Stage, la edad lectora y el vocabulario clasificado de un texto pegado, alcanzando un F1 de 0,996 donde ninguna familia de modelos se acercó ([[bird-multimodal-educational-literature-2026|Bird, 2026]]).
 
 ## Preguntas para reflexionar
 
@@ -59,9 +61,11 @@ La tensión corta en ambos sentidos. Los casos que la IA manejaba peor eran cues
 
 ## Codiseño, colaboración y quién paga la verificación
 
-Los bibliotecarios aparecen también como codiseñadores y no como proveedores de servicios. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand y Fundator]] documentan Partners for Algorithmic Literacy en Purdue, una comunidad de aprendizaje de seis semanas entre estudiantado y profesorado facilitada por bibliotecarios académicos, en la que estudiantes de grado y docentes coproducen [[educational-policy-ai|políticas]] de curso sobre IA y [[group-work|proyectos de grupo]] integrados con IA. Los autores lo enmarcan como alternativa a las narrativas de déficit sobre el [[ai-misuse-learning-harm|mal uso de la IA]] por parte del estudiantado, y las reflexiones del estudiantado del programa SPIRaL muestran una alfabetización informacional que se reaprende: al principio los participantes la equiparaban a la evaluación de fuentes y después pasaron a leerla como una práctica académica por capas vinculada a la [[agency|agencia]]. Ese giro —de comprobar fuentes a juzgar la producción de conocimiento— es el que el bibliotecario está en posición de producir.
+Los bibliotecarios aparecen también como codiseñadores y no como proveedores de servicios. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand y Fundator]] documentan Partners for Algorithmic Literacy en Purdue, una comunidad de aprendizaje de seis semanas entre estudiantado y profesorado facilitada por bibliotecarios académicos, en la que [[undergraduate-education|estudiantes de grado]] y docentes coproducen [[educational-policy-ai|políticas]] de curso sobre IA y [[group-work|proyectos de grupo]] integrados con IA. Los autores lo enmarcan como alternativa a las narrativas de déficit sobre el [[ai-misuse-learning-harm|mal uso de la IA]] por parte del estudiantado, y las reflexiones del estudiantado del programa SPIRaL muestran una alfabetización informacional que se reaprende: al principio los participantes la equiparaban a la evaluación de fuentes y después pasaron a leerla como una práctica académica por capas vinculada a la [[agency|agencia]]. Ese giro —de comprobar fuentes a juzgar la producción de conocimiento— es el que el bibliotecario está en posición de producir.
 
 Otros dos hilos marcan los límites del rol. [[pearls-epistemic-verification-2026|El marco PEARLS]] nombra el acceso, la legitimidad y la fuente entre sus seis dimensiones de verificación y señala que la verificación consume acceso a bases de datos, lenguaje disciplinar y a veces herramientas de pago, de modo que quienes aprenden con menos recursos soportan una carga mayor para demostrar un uso responsable, y los bibliotecarios figuran entre las partes que exige el codiseño. [[aarc-ai-research-competency-2026|El marco AARC]] hace explícito el objetivo instructivo: verificar, citar y reflexionar como compromisos recurrentes, evaluados a través del proceso de investigación —incluida la detección de fabricaciones y sesgos— y no del producto. La revisión de [[hingle-collaborative-ai-literacy-2025|Hingle y Johri]] muestra que los mismos diseños que ya usan las bibliotecas se transfieren: los beneficios del trabajo en grupo para la alfabetización informacional se generalizan al aprendizaje de la [[ai-literacy|alfabetización en IA]], incluso con [[agentic-ai|agentes de IA]] como socios.
+
+El rol tiene también una cara laboral que los estudios anteriores no miden. Murph sostiene que la respuesta de la profesión a la IA generativa se dirigió casi por completo al estudiantado (sesiones de prompting de una sola vez, diapositivas de ética para quienes escriben en primer año), mientras que lo que las herramientas hacen a las tareas del propio bibliotecario quedó sin preguntar. Esa exposición se concentra por debajo de la línea profesional: personal de apoyo al que se le dice que pruebe Copilot y estudiantes empleados de cuyas horas depende la biblioteca. Las partes del trabajo que construyen juicio son también las más fáciles de ceder, un riesgo de [[deskilling|pérdida de habilidades]] que precede a cualquier decisión de plantilla. La biblioteconomía es 82,5 % mujeres, lo que convierte la capa que la profesión dejó sin formar en una cuestión distributiva y no de horarios ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## Implicaciones para la IA en la educación
 

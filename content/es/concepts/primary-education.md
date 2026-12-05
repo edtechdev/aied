@@ -1,15 +1,13 @@
 ---
 title: "Educación primaria"
 created: "2026-11-15T10:10:19-05:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-04T12:19:03-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
-translation_of: concepts/primary-education
-source_updated: "2026-11-29T08:30:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -23,9 +21,15 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-contributors: [editor]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [ai-elementary-language-education-review-2026, guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, age-tiered-ai-literacy-guidebooks-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, human-ai-complementarity-social-emotional-learning-2026]
+translation_of: concepts/primary-education
+source_updated: "2026-12-04T12:19:03-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -73,7 +77,7 @@ El sistema nunca es todo el tratamiento. Un docente decide quién lo usa, durant
 
 - **La retroalimentación adaptativa superó una guía genérica bien elaborada.** En un experimento intra-sujeto prerregistrado, 155 estudiantes alemanes de quinto y sexto grado revisaron seis planes breves, tres con retroalimentación de un LLM sobre su propio texto y tres con guía escrita por expertos equiparada en estructura, tono y longitud. La calidad mediana de los planes pasó de 2 a 3 con la guía genérica y de 2 a 5 con la retroalimentación adaptativa ([[ai-feedback-adaptivity-children-plans-2026|Sukjaitham et al., 2026]]).
 
-- **Un programa de escritura con [[generative-ai|IA generativa]] de nueve semanas movió lo afectivo, no la profundidad.** Con 301 estudiantes de quinto y sexto grado del este de China asignados por clase, el programa elevó el yo ideal de escritura en segunda lengua y la flotabilidad académica y mejoró el uso de la lengua. No movió la mentalidad de crecimiento, el compromiso cognitivo o metacognitivo ni la organización, y los efectos fueron pequeños: η² parcial de .030 para la [[motivation|motivación]] y de .014 para el uso de la lengua ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
+- **Un programa de escritura con [[generative-ai|IA generativa]] de nueve semanas movió lo afectivo, no la profundidad.** Con 301 estudiantes de quinto y sexto grado del este de China asignados por clase, el programa elevó el yo ideal de escritura en segunda lengua y la flotabilidad académica y mejoró el uso de la lengua. No movió la [[mindset|mentalidad de crecimiento]], el compromiso cognitivo o metacognitivo ni la organización, y los efectos fueron pequeños: η² parcial de .030 para la [[motivation|motivación]] y de .014 para el uso de la lengua ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
 
 - **Cribar la escritura con comparaciones entre modelos superó a la puntuación por rúbrica a escala.** Siete LLM juzgaron la escritura informativa de los cursos 3.º a 6.º por pares y no contra puntuaciones absolutas de rúbrica; las puntuaciones convergieron con las valoraciones de los investigadores (r = .59–.73), la media de las puntuaciones de tres oleadas clasificó la competencia en inglés como lengua extranjera con un AUC = .82–.86, y los modelos más caros apenas añadieron validez ([[llm-comparative-judgment-writing-screening-2026|Mercer y Reed, 2026]]).
 
@@ -85,7 +89,7 @@ La retroalimentación contingente sobre el propio intento del niño logra lo que
 
 - **El conocimiento sobre la IA crece con la edad; el juicio de seguridad no.** Entre 71 niños de 10 a 16 años, el conocimiento fundacional de la IA aumentó con la edad, β = 0.17. Las valoraciones de cuán importante es la seguridad de la IA (M = 2.51) y de cuán segura es ahora (M = 2.77) se agruparon cerca del punto medio de una escala de cuatro puntos, sin efecto de la edad. Un niño de 12 años razonó que «si son buenos amigos, no espía tanto» ([[children-ai-safety-misconceptions-2026|Leisten et al., 2026]]).
 
-- **Enseñar sobre la IA produce grandes ganancias [[self-report-measures|autodeclaradas]].** Un metaanálisis de 16 estudios que enseñaban la IA en sí misma agrupó 57 tamaños del efecto de 3,837 estudiantes de K-12 en g = 0.892, con una heterogeneidad de I² = 94.68 %.
+- **Enseñar sobre la IA produce grandes ganancias medidas.** Un metaanálisis de 16 estudios que enseñaban la IA en sí misma agrupó 57 tamaños del efecto de 3,837 estudiantes de K-12 en g = 0.892, con una heterogeneidad de I² = 94.68 %. Todos sus efectos fueron positivos, y un ajuste por los resultados nulos ausentes dejó la estimación agrupada significativa ([[yu-k12-ai-education-ai-literacy-meta-analysis-2026|Yu et al., 2026]]).
 
 - **Existe una escala de autoevaluación validada para los últimos años de primaria.** El Cuestionario de [[self-assessment|autoevaluación]] de Alfabetización en IA, de 15 ítems, abarca aprender sobre la IA, cómo funciona la IA y la vida con la IA para los grados 4 a 6, con CFI = .994 y alfa = .934. Sus autores afirman que mide la competencia percibida, no la demostrada ([[ai-literacy-self-assessment-questionnaire-primary-2025|Thianwan y Srikoon, 2025]]).
 
@@ -93,11 +97,15 @@ La alfabetización en IA aquí no es un [[curriculum-design|currículo]] hecho m
 
 Los años de primaria son los que menos evidencia aportan de cualquier franja: cinco de 118 estudios revisados cubren la primera infancia y la primaria inferior, frente a veintisiete en la primaria superior, y ninguno de los nueve instrumentos validados registra el proceso de trabajo con la IA ([[guo-ai-literacy-developmental-paces-2026|Guo et al., 2026]]).
 
+La edad cambia lo que un niño obtiene de la misma conversación: quince niños de seis y siete años a quienes se dio una tarea idéntica de cinco minutos en ChatGPT produjeron menos divergencia creativa que dieciséis adultos, y sus redes de control y de saliencia se activaron con menos fuerza ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]).
+
 ## Qué contiene la alfabetización en IA y qué miden los estudios
 
 Una revisión de 2025 de 25 estudios empíricos de primaria completa el contenido de esa afirmación: el constructo que traza tiene cuatro hilos, y se enseñan en proporciones muy desiguales. [[yim-ai-literacy-primary-schools-review-2025|Yim y Su (2025)]] encontraron alfabetización digital para interactuar con la IA en 19 de los 25 estudios, pensamiento computacional en 10, ética de la IA en 10 y alfabetización crítica de datos solo en 5.
 
 Una unidad de programación, por tanto, alcanza uno de cada cuatro hilos. El hilo que permitiría a un niño de nueve años ver cómo los datos de entrenamiento moldean lo que dice un clasificador es el que la literatura mayormente omite. Yim y Su leen el patrón como un encuadre técnico que empuja las implicaciones sociales a un papel secundario.
+
+Un diseño que alcanza varios hilos a la vez es posible. Niños de ocho a doce años construyeron un juego de escape sobre la desinformación, usando la IA para redactar propuestas e incluyendo en el juego un chatbot poco fiable, y la alfabetización en IA media subió unos 0,6 puntos en una escala de cinco, con las cinco áreas de DigComp mejorando ([[karampa-students-game-designers-ai-literacy-2026|Karampa et al., 2026]]).
 
 La enseñanza sigue la lógica construccionista, pero con agentes en lugar de papel. Los agentes aparecieron en 15 de 25 estudios, los dispositivos centrados en software en 8 y las actividades sin conexión en 3; Teachable Machine, Jibo, Cozmo y Alexa permitieron a los niños entrenar un modelo sin escribir código. De los 16 estudios que nombran un marco, 8 usaron el construccionismo o el constructivismo y 6 el modelo ARCS. Los revisores cuestionan la secuencia habitual que enseña programación basada en reglas antes del aprendizaje basado en datos, ya que el aprendizaje automático pide al niño curar ejemplos en lugar de escribir reglas.
 
@@ -106,6 +114,8 @@ Lo que cuenta como evidencia es más delgado que lo que se enseña. Las encuesta
 Un mapa sistemático de la investigación en ciencias de primaria llega al mismo problema desde otro corpus. En 103 publicaciones indexadas en Scopus de 2023 a principios de 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita y Putra (2026)]] encontraron que los resultados se ampliaban hacia territorio afectivo y regulatorio mientras los resultados epistémicos seguían siendo escasos. Pocos estudios preguntaron si los niños podían separar la observación de la inferencia o juzgar los límites de una afirmación generada por IA. Su advertencia sobre la evaluación es específica de esta franja: las tareas de desempeño de la primaria superior producen explicaciones parciales, dibujos y gestos, y un evaluador que marca como incorrecta una respuesta productiva para el desarrollo elimina el valor formativo. Los autores de ambas literaturas se concentran en China, Estados Unidos y Hong Kong, y la revisión de primaria añade una brecha de género, con los niños informando más confianza y disposición (Dai et al., 2020, según se informa en Yim y Su).
 
 ## Decisiones de diseño que importan en este nivel
+
+Las ideas simuladas de estudiantado son una ayuda de planificación con un sesgo conocido: en 49 clases de ciencias, las ideas generadas por LLM excedieron el alcance de conocimiento y el nivel de lectura del grado objetivo con más frecuencia en las clases de primaria y secundaria, y un prompt explícito de nivel de grado reparó la mayoría de los modelos ([[llm-simulating-student-scientific-thinking-2026|Nguyen y Cao, 2026]]).
 
 - **Despliegue a nivel de clase, no de dispositivo.** Una pantalla compartida con un docente escribiendo instrucciones mantiene la salida dentro de la revisión adulta, y un flujo mediado por el docente puede llegar a estudiantes que nunca tocan la herramienta. El diseño brasileño sin conexión es el caso más claro: papel y lápiz para los niños, una cámara y un servidor para el docente.
 
@@ -123,6 +133,8 @@ Un mapa sistemático de la investigación en ciencias de primaria llega al mismo
 
 - **Trate las habilidades, no el acceso, como la palanca de [[equity-in-ai-education|equidad]].** Entre 4,497 estudiantes de sexto grado en los Países Bajos, la alfabetización digital, y no la intensidad del uso de IA, medió el vínculo entre el origen y el [[learning-gains|rendimiento]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
 - Ocho docentes de primaria de Corea del Sur con escasa formación en ciencias de la computación se reunieron quincenalmente durante seis meses y pasaron de seleccionar herramientas a construir sus propios generadores de cuestionarios, aplicaciones de recolección de datos y compañeros de conversación ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Describieron la formación tecnológica puntual como algo a lo que no volvían después, y atribuyeron el cambio a pequeñas experiencias de éxito y a un espacio estable donde llevar el trabajo inacabado.
+
+**La formulación de prompts es la brecha de alfabetización que aparece primero.** Niños de siete a doce años en un taller en línea de cinco días entrenaron modelos en Teachable Machine, crearon medios con herramientas generativas y discutieron las implicaciones sociales de la IA, y la dificultad recurrente fue la especificación: no podían decir lo que querían con la precisión suficiente para que una herramienta actuara sobre ello ([[famaye-children-ai-literacy-online-workshop-2026|Famaye, Abimbade y Adisa, 2026]]). Los autores leen esa dificultad como la sustancia de la alfabetización en IA a esta edad y no como un problema de usabilidad. Sus sesiones sobre sesgos no produjeron ningún hallazgo de sesgo, algo que conviene saber antes de citar el taller por un hallazgo de sesgo.
 
 ## Conexiones
 

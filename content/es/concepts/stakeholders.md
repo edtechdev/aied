@@ -1,14 +1,16 @@
 ---
 title: Partes interesadas
 created: "2026-09-28T20:10:26-04:00"
-updated: "2026-11-15T10:14:32-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
+connected_concepts: [learners, teacher-role, learner-identity, agency, teacher-ai-competency, teacher-education, educational-development, tpack, student-experience, student-engagement, misconceptions, administrator, learning-design, curriculum-design, educational-policy-ai, governance, ai-literacy, equity-in-ai-education, higher-ed, k-12, adult-learning, parents-and-families, student-support-and-success]
+connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-education-policy-2026, ai-campus-wellbeing-tools, ai-tpack-mathematics-teacher-education-2026, genai-policies-higher-ed-computing, ethical-ai-higher-ed-game-theory, student-rationalization-ai-writing, ai-changing-teaching-workflows, beyond-hype-stakeholder-perceptions-genai-2026, edtech-privacy-deferral-2026]
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -20,8 +22,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [learners, teacher-role, learner-identity, agency, teacher-ai-competency, teacher-education, educational-development, tpack, student-experience, student-engagement, misconceptions, administrator, learning-design, curriculum-design, educational-policy-ai, governance, ai-literacy, equity-in-ai-education, higher-ed, k-12, adult-learning, parents-and-families, student-support-and-success]
-connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-education-policy-2026, ai-campus-wellbeing-tools, ai-tpack-mathematics-teacher-education-2026, genai-policies-higher-ed-computing, ethical-ai-higher-ed-game-theory, student-rationalization-ai-writing, ai-changing-teaching-workflows, beyond-hype-stakeholder-perceptions-genai-2026, edtech-privacy-deferral-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -59,7 +59,7 @@ La [[ai-education|IA en la educación]] trata en el fondo de personas: quienes a
 
 ## La identidad a través de las audiencias
 
-Un hilo común entre estas partes interesadas es la **identidad**: el sentido de quién es uno y en quién se está convirtiendo en relación con la IA y con el dominio. La identidad se distribuye entre las audiencias y no pertenece a un solo grupo.
+Un hilo común entre estas partes interesadas es la **identidad**: el sentido de quién es uno y en quién se está convirtiendo en relación con la IA y con el dominio. La identidad se distribuye entre las audiencias en lugar de ser [[belonging|pertenencia]] de un solo grupo.
 
 - **Identidad de quien aprende** — la identidad disciplinar, profesional, creativa y académica en evolución del estudiantado ([[learner-identity|identidad de quien aprende]]). Es distinta de la [[agency|agencia]], pero está causalmente conectada a ella: la agencia es la capacidad [[situated-learning|situada]] de actuar, mientras que la identidad es el sentido duradero de uno mismo que se acumula a partir de actos agentivos y que se ve amenazado por la pérdida de autoría y la duda sobre la propia competencia bajo la IA.
 - **Identidad docente** — la autocomprensión profesional de los educadores ([[teacher-role|rol docente]]), remodelada por la IA como una cuestión de propósito y de rol y no solo de habilidades (véase [[laidlaw-genai-identity-crisis-faculty-2026|la IA generativa como crisis de identidad]]).

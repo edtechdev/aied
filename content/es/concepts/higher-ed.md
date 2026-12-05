@@ -1,19 +1,8 @@
 ---
+connected_resources: [pressing-prompts, teacherserver]
 title: Educación superior
 created: "2026-09-25T03:07:36-04:00"
-updated: "2026-11-29T13:00:49-05:00"
-type: concept
-foundations: [academic-integrity, ai-education, educational-development]
-technology: [generative-ai]
-audience: [learners, instructors, faculty developers, administrators]
-level: [higher ed]
-connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
-confidence: high
-translation_of: concepts/higher-ed
-source_updated: "2026-11-29T08:30:00-05:00"
-translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
-connected_resources: [pressing-prompts, teacherserver]
-contributors: [editor]
+updated: "2026-12-04T10:35:49-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -31,13 +20,28 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+type: concept
+foundations: [academic-integrity, ai-education, educational-development]
+technology: [generative-ai]
+audience: [learners, instructors, faculty developers, administrators]
+level: [higher ed]
+connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
+confidence: high
 connected_concepts: [undergraduate-education, graduate-education, pedagogical-patterns, online-teaching-and-learning, generative-ai, llm, student-experience, educational-development, academic-integrity, ai-literacy, assessment-validity, educational-policy-ai, regulation, remote-proctoring, self-directed-learning, problem-based-learning, teacher-role, stakeholders, arts-and-media-education, student-support-and-success]
 connected_articles: [chan-ai-institutionalization-index-global-universities-2026, sangwa-epiq-ai-faculty-readiness-2026, ai-in-the-wild-college, institutional-change-framework-ai, genai-availability-grades-satisfaction, ai-assessment-scale-reform, universities-ai-era-rethinking, teacher-ai-adoption-confidence, enright-staff-perspectives-genai-2026, alrahmi-org-drivers-ai-adoption-he-2026, luo-eaton-ai-student-feedback-ethics-2026, beyond-detection-authentic-assessment-ai-2025, genai-student-experiences-uk-he-survey-2026, ithaka-sr-ai-skills-college-graduates-2026, generative-ai-reduced-study-time-math, ai-uk-higher-education-policy-2026, ai-tools-academic-work-cheating-2026, assessing-quality-ai-generated-exams-field-2025, fenton-oral-exams-ai-authentic-assessment-2025, roe-assessment-twins-2026, student-perceptions-ai-study-productivity-2026, stenalt-good-education-teacher-ai-conceptions-2026, ai-digital-transformation-liberal-arts-lingnan-2026, alsheikh-mapping-ai-integration-higher-education-2026, farazouli-navigating-uncertainty-teachers-genai-2026, gpt4-feedback-student-activation-2026, pecuchova-automated-grading-open-ended-genai-2026, mesny-innovative-assessment-grading-management-2026, dai-chan-responsible-genai-research-ai-literacy-2026, engagement-intensity-learner-modeling, ai-assisted-writing-research-teams, studentbench-ai-human-tutoring-gre-2026, sun-student-genai-entanglement-literacy-demands-2026, students-at-stake-ai-deployment-risks-2026, airri-machine-resistant-reading-interface-2026, corbin-ai-glasses-wearable-ai-assessment-2026, ranieri-biagini-ai-higher-education-taxonomy-review-2026, ai-ethics-tensions-online-pedagogy-2026, ai-literacy-determinants-university-students-2026, faculty-ai-well-being-social-supports-2026, zaripova-genai-self-regulation-neuroai-competence-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, jacome-vasconez-chatgpt-adoption-xai-2026, kong-ai-employability-cognitive-engagement-2026, klapproth-constructive-alignment-genai-2026, meng-synthetic-credentialism-framework-2026]
+translation_of: concepts/higher-ed
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
 
-> **Educación superior** — la integración de la inteligencia artificial en la [[teacher-role|docencia]], el aprendizaje, la evaluación y la [[administrator|administración]] universitarias. La educación superior es el contexto más estudiado de esta literatura, con más de 100 estudios que examinan cómo la IA transforma la enseñanza a nivel universitario, la [[educational-policy-ai|política institucional]] y la [[student-experience|experiencia del estudiantado]]. La IA en la educación superior es a la vez el ámbito dominante de la [[research-methods-aied|investigación]] en [[ai-education|AIEd]] y el lugar donde sus tensiones son más visibles: entre la promesa de [[generative-ai|IA generativa]] de ofrecer una [[personalized-learning|personalización]] escalable y sus riesgos para la [[academic-integrity|integridad]], el [[cognitive-offloading|aprendizaje]], la [[privacy|privacidad]] y la [[equity-in-ai-education|equidad]]. Abarca tanto los estudios de grado como los de posgrado, incluidos programas profesionales como la [[medical-education|medicina]] y los [[business-education|negocios]].
+> **Educación superior** — la integración de la inteligencia artificial en la [[teacher-role|docencia]], el aprendizaje, la evaluación y la [[administrator|administración]] universitarias. La educación superior es el contexto más estudiado de esta literatura, con más de 100 estudios que examinan cómo la IA transforma la enseñanza a nivel universitario, la [[educational-policy-ai|política institucional]] y la [[student-experience|experiencia del estudiantado]]. La IA en la educación superior es a la vez el ámbito dominante de la [[research-methods-aied|investigación]] en [[ai-education|AIEd]] y el lugar donde sus tensiones son más visibles: entre la promesa de [[generative-ai|IA generativa]] de ofrecer una [[personalized-learning|personalización]] escalable y sus riesgos para la [[academic-integrity|integridad]], el [[cognitive-offloading|aprendizaje]], la [[privacy|privacidad]] y la [[equity-in-ai-education|equidad]]. Abarca tanto los estudios de grado como los de posgrado, incluidos [[professions-education|programas profesionales]] como la [[medical-education|medicina]] y los [[business-education|negocios]].
 
 ## Preguntas para considerar
 
@@ -53,6 +57,8 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 La investigación sobre la IA en la educación superior abarca todas las funciones de la universidad: desde la [[intelligent-tutoring|tutoría con IA]] y la [[automated-assessment|calificación automatizada]] hasta el desarrollo del profesorado, la integridad académica, la [[governance|gobernanza institucional]] y el apoyo al estudiantado. La literatura sobre educación superior se agrupa en torno a varios temas clave: la transformación institucional, la experiencia del estudiantado a escala, el profesorado y la enseñanza, la evaluación y la integridad, y el rápido cambio de la política y la práctica. En los 394 estudios de IA generativa en educación superior de la revisión, el foco de participantes era el estudiantado en 352, el profesorado en 15, ambos en 26 y varios grupos de interés en 1, de modo que la base de evidencia sobre percepciones y práctica docente es abrumadoramente estudiantil ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]).
 
 ### Transformación institucional
+
+Bryant (2026) sostiene que la crisis de [[trust|confianza]] de la universidad es anterior a la IA generativa: la competencia, la productividad y las fuerzas del mercado se convirtieron en motores primarios de los valores institucionales, lo que volvió transaccional la titulación, y la IA desde 2023 amplificó un problema de legitimidad que no creó. Lee la institución a través de la tensión de Humboldt entre Bildung, la formación interior del juicio, y Wissenschaft, la búsqueda colectiva del conocimiento, y añade otras tres tensiones vivas: la investigación frente a la enseñanza, lo transaccional frente a lo transformacional y el personal frente al estudiantado. Como el equilibrio es la razón de ser de la institución y no un defecto que haya que resolver, funciona como diagnóstico: una decisión sobre IA puede evaluarse por lo que hace a la formación, y no solo por lo que automatiza ([[bryant-university-of-trust-generative-distrust-2026|Bryant, 2026]]).
 
 Los [[institutional-change-framework-ai|marcos de cambio institucional]] analizan cómo se adaptan las universidades a la IA, no solo en el aula, sino en toda la política, la gobernanza y la estructura organizativa. El [[sangwa-epiq-ai-faculty-readiness-2026|marco EPIQ-AI]] reformula la preparación del profesorado como un reto de alineación sociotécnica que implica dominios epistémicos, pedagógicos, institucionales y de calidad. [[universities-ai-era-rethinking|Repensar las universidades en la era de la IA]] examina si los modelos institucionales actuales pueden dar cabida a una educación impulsada por la IA. La adopción no es uniforme: la [[alrahmi-org-drivers-ai-adoption-he-2026|investigación sobre factores organizativos]] identifica qué permite o bloquea la adopción institucional, y los [[ai-uk-higher-education-policy-2026|análisis de la política nacional]] muestran cómo el contexto sistémico condiciona las respuestas de las universidades. Un plano institucional concreto procede de [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]], que documenta el reposicionamiento de la Universidad de Lingnan como «institución de artes liberales de intensa actividad investigadora en la era digital», haciendo obligatoria la alfabetización en IA generativa para todo el estudiantado de grado e integrando la alfabetización digital en todo el Common Core, a la vez que desarrolla un modelo con participación humana que pone en primer plano el razonamiento [[ethics|ético]] y el juicio crítico, y sostiene que el giro hacia la IA en la educación es una transformación intelectual, no una mejora tecnocéntrica. La cartografía a nivel macro de 22 intervenciones de integración de la IA en la educación superior ([[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al., 2026]]) confirma que la transformación sigue siendo más una aspiración que una realidad: medidas con el [[samr-model|modelo SAMR]], la mayoría de las intervenciones se sitúan en Substitution o Augmentation, la integración se concentra en la [[medical-education|medicina]], la ingeniería y la [[cs-education|informática]] con escasa presencia de las [[humanities-education|humanidades]], y la evidencia se inclina hacia Norteamérica y Asia con una representación mínima del [[global-south|Sur Global]].
 

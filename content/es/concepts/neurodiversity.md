@@ -1,15 +1,17 @@
 ---
 title: Neurodiversidad
 created: "2026-09-28T20:10:38-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-04T18:30:00-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
 audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
+connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-04T18:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -25,8 +27,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -57,6 +57,8 @@ Dos revisiones definen la forma del campo, y ambas describen fragmentación y no
 - **Las aulas de primaria muestran la misma concentración.** Una revisión de alcance sobre tecnología educativa para aulas de primaria neuroinclusivas (3.340 registros examinados, 93 estudios) encontró evidencia concentrada en estudiantes autistas y en apoyo académico y cognitivo individualizado, con los resultados sociales, comunicativos y de interacción entre pares desatendidos y el valor educativo validado principalmente por investigadores y no por quienes usan las aulas ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola y Goodacre (2026)]]).
 
 [[dabaghi-ai-dyslexia-education-review-2026|La revisión interdisciplinar de la IA para la dislexia (Dabaghi, D'Urso y Sciarrone, 2026)]] cubre 2018–2024 con 72 estudios y encuentra que la IA se usa para la detección, el apoyo asistencial y la [[personalized-learning|personalización]], con esas líneas evolucionando en paralelo en lugar de integrarse, y el campo impulsado más por la oportunidad tecnológica que por una teoría educativa consolidada. Su investigación sobre detección ([[sensor-and-gaze-analytics|EEG]], seguimiento ocular, modelos de [[machine-learning|aprendizaje automático]]) muestra potencial diagnóstico para la intervención temprana, pero a menudo necesita equipo especializado y condiciones controladas, lo que limita su uso en aulas ordinarias. Esa es la prueba práctica que esta línea entera no deja de suspender: el apoyo tiene que estar integrado en el curso que el estudiante está cursando de verdad.
+
+Un estudio primario observa el uso mismo en lugar de encuestarlo después. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett y Compton (2027)]] pidieron a 24 estudiantes, 12 neurodivergentes y 12 neurotípicos, que resumieran fuentes en Microsoft Copilot y narraran una repetición de su propia sesión. Ambos grupos resumieron, citaron fuentes, reformularon y comprobaron; los motivos difirieron. Las personas neurodivergentes nombraron sus necesidades de procesamiento, usaron la herramienta para conservar energía y gestionar demandas ejecutivas, la describieron como un andamiaje para el trabajo académico y algunas humanizaron la interacción, mientras que los relatos neurotípicos se apoyaban en la rapidez y la comodidad.
 
 ## Autismo y TDAH en el aula
 

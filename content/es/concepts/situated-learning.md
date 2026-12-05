@@ -1,13 +1,15 @@
 ---
 title: Aprendizaje situado
 created: "2026-09-28T19:10:59-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
+connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
 translation_of: concepts/situated-learning
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -19,8 +21,6 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -48,7 +48,7 @@ La investigación trata el aprendizaje situado no solo como una teoría abstract
 
 - **Oportunidades y obstáculos.** Una [[meta-analysis-systematic-review|revisión sistemática]] PRISMA de 60 artículos (tres décadas) encuentra que la IA puede potenciar el aprendizaje situado —mediante sistemas adaptativos ajustados a las necesidades cambiantes del estudiantado, tutoría inteligente situada en escenarios auténticos, automatización de tareas administrativas y apoyo al profesorado basado en datos—, mientras que los principales obstáculos son el aprendizaje pasivo y unidireccional de la escuela tradicional, un énfasis excesivo en resultados predefinidos y el conocimiento contextual limitado del profesorado. La orientación humana sigue siendo esencial para el anclaje ético.([[vargas-situated-learning-ai-review-2024|Vargas, 2024]])
 - **La IA como catalizador que conecta la educación con la realidad.** La IA puede actuar como *catalizador* del aprendizaje situado al conectar la educación con la realidad y con contextos auténticos, habilitando un aprendizaje anclado en escenarios del mundo real.([[vargas-ai-catalyst-situated-learning-2026|Vargas and Chiappe, 2026]])
-- **Artefactos de mediación en la indagación auténtica.** En el [[science-education|aprendizaje de las ciencias]], las herramientas de IA (laboratorios virtuales, simulaciones, tutoría inteligente) funcionan como «artefactos de mediación» que amplían el aprendizaje situado al habilitar comunidades de práctica digitales y el cruce de fronteras entre la escuela, el mundo real y contextos interdisciplinares, transformando al estudiantado de «aprendices de conocimiento» en «practicantes científicos».([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
+- **Artefactos de mediación en la indagación auténtica.** En el [[science-education|aprendizaje de las ciencias]], las herramientas de IA ([[virtual-labs|laboratorios virtuales]], simulaciones, tutoría inteligente) funcionan como «artefactos de mediación» que amplían el aprendizaje situado al habilitar comunidades de práctica digitales y el cruce de fronteras entre la escuela, el mundo real y contextos interdisciplinares, transformando al estudiantado de «aprendices de conocimiento» en «practicantes científicos».([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
 - **Dispositivos de [[curriculum-design|diseño curricular]] situados.** La [[ai-literacy|alfabetización en IA]] puede desarrollarse mediante *Episodios de Aprendizaje Situado*: instrumentos activos de [[teacher-role|enseñanza]] (anticipar, producir, reflexionar) que construyen competencias en IA a través de la [[problem-solving|resolución de problemas]] del mundo real y no de la instrucción abstracta.([[panciroli-ai-literacy-episodes-situated-learning|Panciroli, 2023]])
 - **Evaluación situada en el aprendizaje [[design-based-research|basado en el diseño]].** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] fundamentaron su estudio en la teoría del aprendizaje situado y en la [[pedagogy|pedagogía]] del diseño iterativo, y evaluaron 80 pósteres de diseño del estudiantado en los roles de docente, revisor par y revisor de subvenciones. El [[prompt-engineering|prompting]] consciente del rol produjo retroalimentación evaluativa cualitativamente distinta —docentes que animan y se orientan al proceso, pares que apoyan y conversan, revisores de subvenciones formales y orientados a los resultados—, diferencias que eran epistémicas y no meramente estilísticas, al poner en primer plano aspectos distintos de la práctica del diseño. Esto muestra cómo una evaluación situada y específica de cada rol puede ser emulada por un [[llm|LLM]] cuando se le dota de andamiaje mediante una [[rubrics|rúbrica]] semánticamente precisa, y cómo la evaluación en el aprendizaje basado en el diseño emerge de la tarea auténtica y de sus roles en lugar de separarse de ellos.
 - **Ética situada de la IA.** El razonamiento ético sobre la IA se trata mejor, también, como algo *situado*: anclado en el contexto cultural-histórico y ecológico y no en principios abstractos.([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])

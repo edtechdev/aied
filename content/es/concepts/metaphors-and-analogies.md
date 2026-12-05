@@ -1,7 +1,7 @@
 ---
 title: Metáforas y analogías
 created: "2026-11-07T12:10:00-05:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, misconceptions]
 pedagogy: [student-engagement]
@@ -9,9 +9,6 @@ technology: [generative-ai]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-translation_of: concepts/metaphors-and-analogies
-source_updated: "2026-11-17T11:05:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,8 +19,15 @@ ai_assist:
     role: translation
     date: "2026-11-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [ai-literacy, critical-thinking, misconceptions, student-ai-interaction, pedagogical-agent, learning-design, educational-development, engineering-education, cs-education, cognitive-offloading, trust-calibration, equity-in-ai-education, teacher-role, explainable-ai, student-engagement, higher-ed]
 connected_articles: [roe-perkins-furze-metaphors-critical-ai-literacy-2025, student-reception-genai-analogies-computing-2026, fear-awe-genai-metaphor-workshops-2025, engineering-faculty-metaphors-ai-understanding-2026, genai-professionalization-metaphors-2026, thermomix-genai-education-analogy-2026, anvil-ai-educational-animations, ai-engineering-education-balancing-act, code-anchor-multi-view-visualization, stillman-dear-gemini-pairr-critical-ai-literacies-2026, daoism-ai-education-philosophy-2026, rodak-hire-ai-future-focused-literacy-2026]
+translation_of: concepts/metaphors-and-analogies
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -69,7 +73,7 @@ El estudiantado muestra un abanico similar. [[genai-professionalization-metaphor
 
 El hallazgo transversal es que la metáfora es un diagnóstico de la expectativa. Un estudiante que llama oráculo a un LLM no usa simplemente una palabra colorida. La etiqueta predice qué hará cuando el modelo se equivoque y qué creerá sobre la verificación. Un miembro del profesorado que lo llama motor de búsqueda no es simplemente impreciso. La etiqueta predice qué pedirá al estudiantado que haga con él. Por eso los programas de [[educational-development|desarrollo educativo]] pueden usar la elicitación de metáforas antes de rediseñar las políticas o la evaluación, y por eso la [[engineering-education|educación en ingeniería]] y la [[cs-education|enseñanza de la informática]] necesitan [[discipline-specific-aied|conversaciones específicas de cada disciplina]] y no una única definición institucional.
 
-[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] llevó la metáfora del asistente al programa de la asignatura: 72 estudiantes de grado contrataron un asistente con nombre, escribieron su descripción de puesto y su alcance de trabajo. El encuadre cambió la pregunta que se hacía el estudiantado: de si se permitía usar la IA a si una tarea entraba dentro del puesto que habían definido. La lista de alcance de cada estudiante excluía la copia y pega no declarada y las tareas entregadas completas, mientras que el 81% contrató al asistente para preguntas de práctica y corrección de pruebas.
+[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] llevó la metáfora del asistente al programa de la asignatura: 72 [[undergraduate-education|estudiantes de grado]] contrataron un asistente con nombre, escribieron su descripción de puesto y su alcance de trabajo. El encuadre cambió la pregunta que se hacía el estudiantado: de si se permitía usar la IA a si una tarea entraba dentro del puesto que habían definido. La lista de alcance de cada estudiante excluía la copia y pega no declarada y las tareas entregadas completas, mientras que el 81% contrató al asistente para preguntas de práctica y corrección de pruebas.
 
 Una línea [[philosophy-of-ai-in-education|filosófica]] empuja la metáfora en otra dirección: [[daoism-ai-education-philosophy-2026|Xie (2026)]] propone «Zhenren» como contraideal del estudiante gestionado por algoritmos, y trata la imagen como una forma de argumentar sobre los fines educativos y no de explicar un proceso técnico.
 

@@ -1,12 +1,14 @@
 ---
 title: Análisis de perfiles latentes
 created: "2026-09-28T21:04:13-04:00"
-updated: "2026-11-15T10:26:22-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
+connected_concepts: [quantitative-research, mixed-methods-research, research-methods-aied, machine-learning, learning-analytics, student-modeling, educational-measurement, self-report-measures, differential-effects-across-learner-groups, technology-acceptance-model]
+connected_articles: [ai-attitude-latent-profiles-career-development-2026, wu-psychological-adaptation-ai-japanese-learning-2026, liang-ai-learning-motivation-sdt-2026, trust-in-ai-psychological-profiles-ml-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, teachers-ai-belief-profiles-talis-2024-2026]
 translation_of: concepts/latent-profile-analysis
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -18,13 +20,11 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [quantitative-research, mixed-methods-research, research-methods-aied, machine-learning, learning-analytics, student-modeling, educational-measurement, self-report-measures, differential-effects-across-learner-groups, technology-acceptance-model]
-connected_articles: [ai-attitude-latent-profiles-career-development-2026, wu-psychological-adaptation-ai-japanese-learning-2026, liang-ai-learning-motivation-sdt-2026, trust-in-ai-psychological-profiles-ml-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, teachers-ai-belief-profiles-talis-2024-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **El análisis de perfiles latentes (LPA)** — un método centrado en las personas que clasifica una muestra en subgrupos no observados (perfiles) cuando cada caso se describe mediante varias variables a la vez. Es el miembro de indicadores continuos de la familia del modelado de mezclas; su pariente, el **análisis de clases latentes (LCA)**, aplica la misma lógica a los indicadores categóricos. Ambos plantean una pregunta distinta de la de los modelos [[quantitative-research|centrados en las variables]] que dominan la investigación sobre IA en la educación: no «cuánto predice X a Y en promedio», sino «cuántos tipos distintos de persona que aprende, de [[teacher-role|docente]] o de directivo se esconden dentro de ese promedio». El método muestra que una misma herramienta de IA aterriza de forma muy distinta según los subgrupos: cinco perfiles de conciencia ética entre estudiantes de grado ghaneses, seis tipologías de preparación entre directivos ucranianos de la educación y cuatro perfiles de aceptación de la [[generative-ai|IA generativa]] entre futuros docentes taiwaneses.
+> **El análisis de perfiles latentes (LPA)** — un método centrado en las personas que clasifica una muestra en subgrupos no observados (perfiles) cuando cada caso se describe mediante varias variables a la vez. Es el miembro de indicadores continuos de la familia del modelado de mezclas; su pariente, el **análisis de clases latentes (LCA)**, aplica la misma lógica a los indicadores categóricos. Ambos plantean una pregunta distinta de la de los modelos [[quantitative-research|centrados en las variables]] que dominan la investigación sobre IA en la educación: no «cuánto predice X a Y en promedio», sino «cuántos tipos distintos de persona que aprende, de [[teacher-role|docente]] o de directivo se esconden dentro de ese promedio». El método muestra que una misma herramienta de IA aterriza de forma muy distinta según los subgrupos: cinco perfiles de conciencia ética entre [[undergraduate-education|estudiantes de grado]] ghaneses, seis tipologías de preparación entre directivos ucranianos de la educación y cuatro perfiles de aceptación de la [[generative-ai|IA generativa]] entre futuros docentes taiwaneses.
 
 ## Preguntas para reflexionar
 
@@ -67,6 +67,7 @@ Ninguna estadística por sí sola selecciona la solución; la retención es un j
 - **[[explainable-ai|Interpretabilidad]] y tamaño de los perfiles.** El estudio de perfilado de la confianza en la IA mantuvo tres conglomerados aunque el índice de Calinski–Harabasz prefería dos, porque tres eran interpretables, y señala que un coeficiente de silueta de 0,288 apunta a una separación débil o limítrofe. Chen y sus colegas advierten de que su perfil más pequeño (14,06 por ciento de 128 casos) puede ser inestable, y el perfil más pequeño del estudio ghanés contiene solo 23 estudiantes, que sus autores proponen fusionar.
 - **Estabilidad bajo remuestreo.** La estabilidad por bootstrap es la comprobación honesta de si los perfiles reaparecerían en una nueva muestra: el índice Rand ajustado medio fue de 0,385 para la solución ucraniana de seis clases, pero de 0,989 a lo largo de 100 inicializaciones aleatorias en el estudio sobre la confianza en la IA: el mismo diseño nominal, un peso probatorio muy distinto.
 - **Las pruebas de razón de verosimilitud por bootstrap (BLRT)** y la prueba de Lo–Mendell–Rubin son compañeras habituales del BIC y la entropía en la literatura más amplia sobre modelado de mezclas, pero los estudios de perfiles examinados no las informan. Cuando una página informa solo de BIC y entropía, trate el número de clases como provisional.
+- La entropía mide con qué limpieza una solución ordena los casos, no cuánto explica. Un análisis de perfiles latentes de la implicación de 412 estudiantes universitarios con la [[generative-ai|IA generativa]] clasificó con más limpieza a nivel de faceta que a nivel de rasgo (entropía 0,983 frente a 0,891) y devolvió los mismos tres perfiles con proporciones distintas, aunque los autores no informan de una validez predictiva incremental clara para ningún resultado de implicación. Sitúan el valor de la solución más fina en la diferenciación y la descripción de perfiles y no en la predicción. Afinar la asignación y mejorar la predicción son logros separados, y solo el segundo justifica preferir un modelo más rico cuando lo que se busca es el resultado ([[xia-personality-profiles-ai-engagement-2026|Xia et al. (2026)]]).
 
 - **La comprobación de razón de verosimilitud que la mayoría de los estudios de perfiles omiten.** [[ai-attitude-latent-profiles-career-development-2026|Song et al. (2026)]] retuvieron cuatro perfiles (entropía 0,824) de 379 estudiantes de empresa e informaron de la decisión de Lo–Mendell–Rubin: significativa en cuatro (p = 0,035) y no significativa en cinco (p = 0,376).
 - **Retención defendida con la solución rival y una prueba de razón de verosimilitud.** [[suria-martinez-academic-self-efficacy-motor-disabilities-2026|Suriá-Martínez et al. (2026)]] informan de que una solución de cuatro perfiles se ajustaba ligeramente mejor a los 102 estudiantes, pero no mejoraba de forma significativa y dejaba la clase más pequeña en 12,7 por ciento, así que retienen tres perfiles (entropía 0,89) en lugar del modelo que mejor ajustaba numéricamente. Informar de la solución perdedora y de lo que la descalificó es lo que convierte el número de clases retenido en un juicio que quien lee puede comprobar, y la medida de uso de IA de 12 ítems construida a propósito para el estudio —validada en una muestra separada de 85 que los autores califican de preliminar— marca el otro límite de su evidencia.

@@ -1,7 +1,7 @@
 ---
 title: Normas sociales del uso de la IA
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-11-15T10:14:32-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
@@ -12,9 +12,6 @@ ethics: [ai-use-disclosure, trust, equity-in-ai-education, privacy, ai-misuse-le
 audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
-translation_of: concepts/social-norms-ai-use
-source_updated: "2026-11-14T08:32:58-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
@@ -25,8 +22,15 @@ ai_assist:
     role: translation
     date: "2026-10-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+translation_of: concepts/social-norms-ai-use
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -61,11 +65,13 @@ Si los pares no pueden ver con precisión el uso de IA, entonces las reglas que 
 
 Ese patrón reubica la norma de «usar o no usar» a «admitir o no admitir». Un aula puede tener una norma anti-IA fuerte sobre el papel, un uso generalizado en la práctica y un equilibrio de silencio en medio, sin que nadie se confunda sobre lo que dice la regla. También predice dónde recae el coste: en quienes aprenden y son menos capaces de gestionar el riesgo social, y en [[equity-in-ai-education|quienes aprenden cuyo uso visible conlleva consecuencias distintas]].
 
+Una respuesta no exige declaración, y la norma que se forma en torno a publicarla no tiene que ver con admitir su uso. Cuando una clase se reúne de forma anónima en un servidor de chat y publica respuestas mientras trabaja, Wood sostiene que basta con una o dos personas participantes para fijar el techo de una clase, porque lo que se transfiere es el artefacto y no el hábito. Compartir respuestas con estudiantes matriculados al mismo tiempo fue «la forma más común» de hacer trampa entre las personas encuestadas por Costley (2019), hecha «sin pensarlo mucho», y Malik et al. (2023) informan de que el 63,1 % del estudiantado que entrevistaron compartía respuestas de exámenes con amistades «la mayoría de las veces» ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
+
 El lado docente de la misma emoción es medible. [[vassallo-ai-guilt-complex-faculty-2026|Una encuesta al profesorado]] que usó un Índice de Culpa por IA de cuatro ítems (alfa de Cronbach = 0,88) encontró una culpa anticipatoria superior al remordimiento experimentado: la puntuación media del índice fue 2,39 (DE = 1,01), con el 22,9% de los participantes por encima del punto medio. Quienes no usaban IA informaron de *más* culpa (M = 3,25, DE = 1,04, n = 8) que quienes la usaban (n = 101, M = 2,32, DE = 0,97), t(8,39) = 2,00, p = 0,078, y el ítem de remordimiento separó a los grupos con más nitidez, t(7,79) = 2,44, p = 0,041. El análisis de conglomerados produjo cuatro perfiles: adoptantes cómodos (26,6%), no usuarios con culpa (29,4%), usuarios cautelosos (28,4%) y evitadores con malestar moral (15,6%), con diferencias confirmadas en culpa, F(3, 105) = 22,13, p < 0,001, eta cuadrado = 0,39.
 
 Una norma que hace que se sientan culpables quienes no han actuado está funcionando por anticipación. Ese es un mecanismo regulador real, y es invisible para cualquier auditoría de políticas que solo mire lo que hacen el profesorado y el estudiantado.
 
-Una encuesta con 409 estudiantes universitarios sitúa el mismo mecanismo en una regresión: la declaración percibida de los pares y la comodidad con el profesorado fueron los predictores más fuertes de la propia declaración de un estudiante, por delante de la desconexión moral ([[qu-wang-disclose-or-not-genai-2026|Qu y Wang (2026)]]). Lo que un estudiante considera la norma es lo que cree que hacen sus pares, que es justamente la impresión que el estudio de percepción anterior muestra sistemáticamente tosca. La declaración, según esta evidencia, responde a una norma creída y no a una regla escrita ni a un estándar ético personal.
+Una encuesta con 409 [[undergraduate-education|estudiantes universitarios]] sitúa el mismo mecanismo en una regresión: la declaración percibida de los pares y la comodidad con el profesorado fueron los predictores más fuertes de la propia declaración de un estudiante, por delante de la desconexión moral ([[qu-wang-disclose-or-not-genai-2026|Qu y Wang (2026)]]). Lo que un estudiante considera la norma es lo que cree que hacen sus pares, que es justamente la impresión que el estudio de percepción anterior muestra sistemáticamente tosca. La declaración, según esta evidencia, responde a una norma creída y no a una regla escrita ni a un estándar ético personal.
 
 ## El reglamento local: disciplinas y aulas
 

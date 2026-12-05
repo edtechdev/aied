@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: Método socrático
 created: "2026-09-28T20:10:39-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-04T12:19:03-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -11,8 +11,10 @@ assessment: [formative-assessment]
 audience: [learners]
 level: [higher ed]
 confidence: high
+connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 translation_of: concepts/socratic-method
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -24,8 +26,6 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 ---
 
 *Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
@@ -60,6 +60,8 @@ A diferencia de los tutores de IA de instrucción directa que dan respuestas, lo
 El enfoque socrático encarna directamente el principio de [[llm-training-and-fine-tuning|EduQwen]]: **premiar el «guiar» sobre el «responder».** Sin embargo, la calibración socrática en tiempo real es más difícil que la pedagogía de benchmark sobre papel: EduQwen se optimiza para guiar correctamente en un [[benchmark|punto de referencia]] de opción múltiple, mientras que un tutor socrático en vivo debe decidir *cuándo* guiar, *cuándo* dar pistas y *cuándo* responder — a partir de señales del estudiante en tiempo real. El [[affective-tutoring|estado afectivo]] es un moderador crítico: un estudiante frustrado puede necesitar una respuesta directa breve antes de volver al modo socrático. Una variante más estricta elimina la enseñanza por completo: un agente de física introductoria que solo pregunta pide al estudiantado defender una predicción correcta frente a una variable cambiada (detección de concesiones) y mantiene el mensaje posterior a una respuesta correcta indistinguible del posterior a una respuesta incorrecta ([[socratic-probing-agent-physics-cave-detection-2026|Cho (2026)]]).
 
 El diseño de pistas tiene una forma documentada en un dominio distinto. En una tarea de revisión en una segunda lengua con 58 estudiantes universitarios de nivel A1–B1 del MCER, el diseño ofrecía pistas guiadas y exigía a quienes aprendían inferir la corrección en lugar de recibirla ([[lukesova-clue-before-correction-2026|Lukešová y Jennings, 2026]]). La reducción de la carga cognitiva y las rutas de revisión personalizadas se informaron sobre todo para quienes aprendían que ya poseían conocimientos previos suficientes para actuar a partir de una pista, y la profundidad de la retroalimentación varió según lo bien que el estudiante formulaba sus peticiones. Retener la corrección tiene, por tanto, un umbral de competencia, que es el problema de calibración en una forma que un estudio puede medir.
+
+La capa dialógica puede constreñirse a citar evidencia en lugar de afirmar: cuando ETQ-AI invita al profesorado a discutir un ítem sobre una concepción errónea, el desacuerdo es la respuesta prevista y lo que cuenta es sostener el argumento ([[etq-ai-conversational-teacher-training-2026|Miranda y Calvani, 2026]]).
 
 ## Evidencia de efectividad
 
@@ -97,7 +99,7 @@ En la formación de entrevistas [[medical-education|clínicas]], [[ai-standardiz
 
 La fidelidad no está garantizada por la configuración: un facilitador de ISLE configurado a propósito restableció el orden de prueba antes de predicción que los estudiantes habían invertido, pero al ser apremiado a «solo dinos» qué pesaba más produjo masas que nadie había medido, cruzando del cuestionamiento a la fabricación de datos ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino y Damiani (2026)]]).
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] trazaron un flujo de trabajo socrático de ocho pasos con IA generativa en un curso universitario y encontraron que 22 de 45 reflexiones contenían un lenguaje metacognitivo explícito, mientras que las valoraciones de los pasos fueron altas; no se midió ningún resultado de aprendizaje.
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] trazaron un flujo de trabajo socrático de ocho pasos con IA generativa en un curso de [[undergraduate-education|grado]] y encontraron que 22 de 45 reflexiones contenían un lenguaje metacognitivo explícito, mientras que las valoraciones de los pasos fueron altas; no se midió ningún resultado de aprendizaje.
 
 ## Evidencia de la investigación
 

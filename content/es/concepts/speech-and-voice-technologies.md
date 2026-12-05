@@ -1,7 +1,7 @@
 ---
 title: Tecnologías del habla y de la voz
 created: "2026-09-28T18:15:49-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -10,8 +10,10 @@ confidence: medium
 audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
+connected_concepts: [language-learning, conversational-ai, accessibility, assistive-technology, assessment, authentic-assessment, human-in-the-loop-ai, multimodal, inclusive-learning, equity-in-ai-education]
+connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, tts-dialogue-lessons-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
 translation_of: concepts/speech-and-voice-technologies
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -23,8 +25,6 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [language-learning, conversational-ai, accessibility, assistive-technology, assessment, authentic-assessment, human-in-the-loop-ai, multimodal, inclusive-learning, equity-in-ai-education]
-connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, tts-dialogue-lessons-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -33,7 +33,7 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-base
 
 ## Preguntas para reflexionar
 
-- La retroalimentación del ASR ayuda más a quien aprende con más nivel que a quien tiene menos: en una encuesta a 325 estudiantes de grado chinos, el rendimiento del comportamiento reflexivo y de la motivación era débil y no significativo con competencia baja, y se volvía marcadamente más fuerte en niveles medios y altos. Si una herramienta eleva la media a la vez que amplía la brecha, ¿es un éxito?
+- La retroalimentación del ASR ayuda más a quien aprende con más nivel que a quien tiene menos: en una encuesta a 325 [[undergraduate-education|estudiantes de grado]] chinos, el rendimiento del comportamiento reflexivo y de la motivación era débil y no significativo con competencia baja, y se volvía marcadamente más fuerte en niveles medios y altos. Si una herramienta eleva la media a la vez que amplía la brecha, ¿es un éxito?
 - La narración con TTS igualó a la voz del propio docente en comprensión, concentración y valoración global, pero el TTS en formato de diálogo superó al TTS de un solo hablante en comprensión e implicación cognitiva aunque sonaba *menos* natural. ¿Cuál elegiría para una primera introducción a un concepto, y cuál para un recorrido procedimental denso?
 - Dos hallazgos van contra la intuición: el estudiantado que más leyó la salida de la IA durante tareas de interpretación fue el que peor fluidez de entrega tuvo, y a quien respondió con dos palabras se le marcó como correcto mientras que una respuesta hablada más completa fue señalada. ¿Hasta qué punto una interfaz de voz mide fluidez verbal y no comprensión?
 - Un agente de voz con acento británico fue tratado como una herramienta, mientras que los agentes con acento indio y afroamericano se antropomorfizaron y se trataron como pares en el [[group-work|trabajo en grupo]] de [[k-12]]. Si el acento cambia cómo se relaciona quien aprende con un agente, ¿quién debería decidir con qué voz se lanza un producto educativo?

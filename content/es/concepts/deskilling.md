@@ -1,5 +1,7 @@
 ---
 title: "Pérdida de habilidades"
+created: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -8,18 +10,20 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
-created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
-translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+translation_of: concepts/deskilling
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -46,6 +50,8 @@ En estos estudios reaparecen tres niveles distintos de pérdida, que a menudo se
 **Individual.** La persona ya no puede hacer sin ayuda lo que antes hacía, o nunca lo aprendió. La evidencia directa en este nivel es experimental y reciente.
 
 **Rol.** Un puesto se reclasifica de modo que las partes que exigen juicio pasan a la máquina y la persona se queda con el residuo. En el [[professional-training|aprendizaje en el lugar de trabajo]] y en la [[vocational-education|educación y formación profesional]] la pérdida no es el olvido, sino un cambio en lo que el rol practica a diario.
+
+El personal académico describe el nivel del rol desde dentro. En una encuesta de preguntas abiertas a todo el personal de una escuela de negocios británica (205 personas), 43 personas encuestadas conservaron la interpretación, la contextualización y la autoría final de sus propios casos mientras entregaban la redacción, el resumen y la escritura de preguntas. Nombraron la pérdida como cognitiva y no editorial: resumir elimina la lectura mediante la cual se mantiene el juicio disciplinar, y el uso habitual desalentaría la reflexión de la que depende el trabajo ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang y Christopoulou, 2026]]). Es autoinforme de una pérdida temida y no observada, así que localiza la práctica que quienes responden esperan dejar de practicar. En el nivel del rol la pérdida también puede aparecer como un aplanamiento: en una encuesta a 904 docentes universitarios chinos, el uso frecuente de IA generativa debilitó el vínculo entre la tecnoeficacia y la elaboración cognitiva que predecía la innovación pedagógica ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie y Zhao, 2026]]).
 
 **Profesión.** Los miembros junior se saltan el esfuerzo que antes producía la experiencia de los senior, de modo que se adelgaza la reserva del campo de personas capaces de comprobar la máquina. Es un problema de acción colectiva, no un fallo personal.
 
@@ -93,7 +99,7 @@ La herramienta no fija la dirección; la fija el modo de interacción. En una en
 
 Dos mecanismos son verificables y no solo aspiracionales. Hacer visible la consecuencia antes de cada elección redujo la descarga y elevó el éxito posterior sin ayuda, lo que convierte la propia decisión en la lección. Exigir una petición específica es el otro: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] interviene solo cuando una pregunta es demasiado vaga, y define la [[help-seeking|búsqueda de ayuda]] dirigida por el componente de conocimiento que el estudiante necesita y el tipo de andamiaje que quiere.
 
-Aquí corresponde una advertencia. [[hahn-ai-worked-examples-physics-undergraduate-2026|Un ejemplo resuelto inteligente entregado por chatbot]] en un curso de grado de electrodinámica no produjo ninguna ventaja de aprendizaje sobre uno estático; solo subió la usabilidad. «Apoyado por IA» no es por sí mismo el ingrediente activo.
+Aquí corresponde una advertencia. [[hahn-ai-worked-examples-physics-undergraduate-2026|Un ejemplo resuelto inteligente entregado por chatbot]] en un curso de electrodinámica de [[undergraduate-education|grado]] no produjo ninguna ventaja de aprendizaje sobre uno estático; solo subió la usabilidad. «Apoyado por IA» no es por sí mismo el ingrediente activo.
 
 ## Usar bien la IA es una habilidad que hay que enseñar
 

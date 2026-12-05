@@ -1,17 +1,18 @@
 ---
 title: Ética
 created: "2026-09-25T03:54:01-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
-translation_of: concepts/ethics
-source_updated: "2026-11-29T08:05:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+connected_concepts: [business-education, equity-in-ai-education, privacy, bias-mitigation, regulation, pedagogical-safety, academic-integrity, ai-use-disclosure, governance, ai-literacy, cognitive-offloading, teacher-role, teacher-education, chemistry-education, biology-education, civic-and-political-education]
+connected_articles: [adarkwah-genai-unesco-policy-2026, agarwal-ethical-values-norms-aied-2026, ai-ethics-bibliometric-2026, ai-ethics-education-public-discourse, alharbi-ethical-genai-eap-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, ayanwale-ethical-engagement-ai-growth-modeling-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, cost-of-ethics-crisis-cs-ethics-education, daoism-ai-education-philosophy-2026, ethical-ai-higher-ed-game-theory, ethical-conditions-llm-exam-preparation-2026, ethical-use-ai-engineering-education-review-2026, ethically-mediated-ai-tpack-china-2026, ethics-education-meta-analysis-moral-outcomes-2026, fekete-ethical-ai-literacy-gaps-2026, genai-higher-ed-agency-responsibility-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, gonsalves-student-non-compliance-ai-declarations-2025, hazra-safetutors-pedagogical-safety-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learning-analytics-to-educational-interventions-2026, licardo-students-ethical-challenges-genai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, luo-eaton-ai-student-feedback-ethics-2026, mu-ai-competence-ethical-awareness-anxiety-2026, pal-ethically-aware-learning-ai-classroom-2026, qi-information-ethics-ai-judgment-2026, raffaghelli-situated-ai-ethics-2026, vetter-hidden-cost-disclosure-genai-2026, xai-education-framework]
+connected_notebooks:
+  - title: "Ethics"
+    url: https://notebooklm.link.google/7YQF3FxFIQMa
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -33,9 +34,14 @@ ai_assist:
     role: translation
     date: "2026-10-09"
     agent: hermes-agent
-connected_concepts: [business-education, equity-in-ai-education, privacy, bias-mitigation, regulation, pedagogical-safety, academic-integrity, ai-use-disclosure, governance, ai-literacy, cognitive-offloading, teacher-role, teacher-education, chemistry-education, biology-education, civic-and-political-education]
-connected_articles: [adarkwah-genai-unesco-policy-2026, agarwal-ethical-values-norms-aied-2026, ai-ethics-bibliometric-2026, ai-ethics-education-public-discourse, alharbi-ethical-genai-eap-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, ayanwale-ethical-engagement-ai-growth-modeling-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, cost-of-ethics-crisis-cs-ethics-education, daoism-ai-education-philosophy-2026, ethical-ai-higher-ed-game-theory, ethical-conditions-llm-exam-preparation-2026, ethical-use-ai-engineering-education-review-2026, ethically-mediated-ai-tpack-china-2026, ethics-education-meta-analysis-moral-outcomes-2026, fekete-ethical-ai-literacy-gaps-2026, genai-higher-ed-agency-responsibility-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, gonsalves-student-non-compliance-ai-declarations-2025, hazra-safetutors-pedagogical-safety-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learning-analytics-to-educational-interventions-2026, licardo-students-ethical-challenges-genai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, luo-eaton-ai-student-feedback-ethics-2026, mu-ai-competence-ethical-awareness-anxiety-2026, pal-ethically-aware-learning-ai-classroom-2026, qi-information-ethics-ai-judgment-2026, raffaghelli-situated-ai-ethics-2026, vetter-hidden-cost-disclosure-genai-2026, xai-education-framework]
-connected_notebooks:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+translation_of: concepts/ethics
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -78,7 +84,7 @@ El uso ético de la IA no es solo una cuestión de principios, sino de cómo las
 
 **La ética es central en el campo pero rara vez un resultado.** En 394 estudios sobre IA generativa en educación superior, la ética y la integridad académica estuvieron entre los resultados menos abordados, y las prácticas de gobernanza se informaron poco ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]).
 
-- **Los marcos normativos no son intercambiables.** Entre 151 estudiantes de grado españoles, la equidad moral era una condición necesaria para la intención de usar LLM en la preparación de exámenes (d = 0,338) pero no un predictor suficiente, mientras que los juicios consecuencialistas (β = 0,350) y deontológicos (β = 0,329) sí lo eran: el estudiantado aplica varios marcos normativos ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al. (2026)]]).
+- **Los marcos normativos no son intercambiables.** Entre 151 [[undergraduate-education|estudiantes de grado]] españoles, la equidad moral era una condición necesaria para la intención de usar LLM en la preparación de exámenes (d = 0,338) pero no un predictor suficiente, mientras que los juicios consecuencialistas (β = 0,350) y deontológicos (β = 0,329) sí lo eran: el estudiantado aplica varios marcos normativos ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al. (2026)]]).
 - **Una estructura multidimensional compartida.** Los seis temas de [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç y Sever]], que abarcan la ética de los datos, la ética de los algoritmos y la ética pedagógica, forman una cadena causal interconectada que va de los principios fundamentales (transparencia, rendición de cuentas, justicia, autonomía) a los resultados conductuales, lo que subraya que el uso responsable de la IA depende tanto de hojas de ruta institucionales claras como de la conciencia individual.
 - **La prominencia ética crece con el nivel educativo.** [[licardo-students-ethical-challenges-genai-2026|Licardo y Šindić (2026)]] encuestaron a 1.299 estudiantes eslovenos de primaria, secundaria y educación superior y encontraron que la importancia percibida de los desafíos éticos de la IA generativa aumentaba de forma monótona con el nivel. El conocimiento autodeclarado de IA y la familiaridad no añadieron nada detectable, así que el eje del nivel, y no el conocimiento previo, organizaba la preocupación ética.
 - Las preguntas éticas crecieron con la confianza en lugar de bloquearla, ya que la autoría y la rendición de cuentas se volvieron más acuciantes para el profesorado en formación que había llegado a depender del modelo. El estudio lee esa incomodidad como un juicio ético en desarrollo, de modo que la creciente incertidumbre sobre quién diseñó qué marca una etapa de la asociación y no una resistencia a la adopción ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
@@ -104,7 +110,7 @@ El encuadre cívico plantea una pregunta distinta de la de la integridad. La [[c
 
 Un cambio teórico importante es la crítica de la ética universalista de «lista de verificación» basada en principios en favor de concepciones situadas, ecológicas y transformadoras:
 
-- **Ética de la IA situada.** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al. (2026)]] fusionan la teoría de los sistemas ecológicos de Bronfenbrenner con la [[activity-theory-aied|teoría de la actividad]] histórico-cultural para enmarcar la IA como un ensamblaje sociotécnico no neutro cuyas implicaciones éticas se producen históricamente y se negocian localmente. En siete casos nacionales, el profesorado queda posicionado como guardián moral del uso de la IA mientras carece de apoyo estructural, institucional y epistémico, y el marco amplía la [[ai-literacy|alfabetización en IA]] más allá de las habilidades técnicas hacia una agencia crítica, política y ecológica, incluida la resistencia al capitalismo de la vigilancia y al daño ambiental.
+- **Ética de la IA situada.** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al. (2026)]] fusionan la [[learning-environments-as-systems|teoría de sistemas]] ecológicos de Bronfenbrenner con la [[activity-theory-aied|teoría de la actividad]] histórico-cultural para enmarcar la IA como un ensamblaje sociotécnico no neutro cuyas implicaciones éticas se producen históricamente y se negocian localmente. En siete casos nacionales, el profesorado queda posicionado como guardián moral del uso de la IA mientras carece de apoyo estructural, institucional y epistémico, y el marco amplía la [[ai-literacy|alfabetización en IA]] más allá de las habilidades técnicas hacia una agencia crítica, política y ecológica, incluida la resistencia al capitalismo de la vigilancia y al daño ambiental.
 - **El giro hacia la práctica situada.** [[ai-ethics-bibliometric-2026|Un análisis bibliométrico de 282 artículos]] muestra que el discurso sobre la ética de la IA posterior a 2021 enmarca cada vez más la ética en torno al juicio profesional, la confianza, la [[human-ai-collaboration|colaboración entre personas y IA]] y la práctica interpretativa, y no solo en torno al cumplimiento técnico, con la educación como contexto conceptualmente importante.
 - **La ética de la colaboración.** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] se apoyan en la eticista ambiental Carolyn Merchant para proponer una ética de la colaboración —interdependencia mutua, respeto a la diversidad, inclusividad, rendición de cuentas y sostenibilidad a largo plazo— como alternativa basada en el diálogo, e informan de datos suecos de encuesta y de grupos de discusión en los que el 31% de las personas participantes planteó la ética de forma espontánea.
 - **Una explicación histórico-cultural de la responsabilidad.** Este replanteamiento conecta la ética con las [[learning-theories|teorías del aprendizaje]] y la [[teacher-ai-competency|competencia del profesorado en IA]]: el uso responsable de la IA se trata como una agencia sensible al contexto, colectiva y transformadora, y no como un cumplimiento individual de listas de verificación. Una encuesta a 454 docentes universitarios respalda ese planteamiento: el conocimiento ético sobre la IA medió la vía que va del conocimiento técnico de la IA a la competencia docente integrada (β = 0,186) y la canalizó hacia delante a través del conocimiento pedagógico y de contenido ([[ethically-mediated-ai-tpack-china-2026|Chen et al. (2026)]]).

@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Privacidad
 created: "2026-09-28T19:11:03-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-04T08:23:15-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -10,8 +10,10 @@ ethics: [equity-in-ai-education, ethics]
 level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
+connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
+connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026]
 translation_of: concepts/privacy
-source_updated: "2026-11-24T10:35:00-05:00"
+source_updated: "2026-12-04T08:23:15-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -27,8 +29,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
-connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -61,6 +61,8 @@ La privacidad es la condición previa para una IA fiable en la educación. Dado 
 - **La seguridad, el anonimato y el origen de los datos.** Incluso los datos legítimos pueden causar daño si se filtran o se manejan mal. Las técnicas que preservan la privacidad reaparecen en esta literatura: [[teachlm-post-training-llms-education|TeachLM]] demuestra una canalización rigurosa de consentimiento por sesión, eliminación de información personal identificable (PII) en servidores internos y confidencialidad de nivel empresarial para el posentrenamiento de modelos de tutoría con datos auténticos, lo que muestra que los datos de aprendizaje obtenidos éticamente son a la vez posibles y un requisito previo para una tutoría de alta calidad. Las [[ai-lms-middle-school-longitudinal|arquitecturas federadas y de IA en el borde]] mantienen los datos en local y reducen la recopilación central. La inferencia residente en el navegador lleva esto más lejos: un tutor WebLLM se ejecuta como sitio estático con los pesos en caché en IndexedDB, de modo que el código, los prompts y las transcripciones del estudiantado nunca salen del dispositivo y no se necesitan claves de API ni facturación por llamada. El coste en [[equity-in-ai-education|equidad]] es, sin embargo, una nueva brecha de capacidad de hardware, ya que una generación rápida y fluida depende de una GPU del lado del cliente con capacidad suficiente ([[browser-sized-agents-slm-webllm-tutor-2026|Suvernev et al. (2026)]]). Las herramientas de [[ai-detection|detección]] añaden un caso paralelo de manejo de datos: [[bassett-ai-detectors-education-2026|Bassett et al. (2026)]] advierten de que los proveedores de detectores almacenan el trabajo del estudiantado en servidores de terceros, a veces en el extranjero y bajo estándares de privacidad más débiles, junto con el riesgo de filtraciones y la posible explotación comercial de la escritura estudiantil.
 
 - **La desidentificación depende de una calidad de detección medible.** [[ji-de-identification-personally-identifiable-information-2025|Ji et al. (2025)]] evalúan cinco configuraciones de detección de información personal identificable (PII) sobre texto estudiantil. GPT-4o-mini ajustado finamente alcanzó una exhaustividad de 0,9589 por 0,92 dólares por millón de tokens, alrededor de una sexta parte de los 4,90 dólares por millón de tokens de Azure AI Language. Un verificador de dos etapas elevó la precisión a 0,8893 donde los falsos positivos corromperían la utilidad del corpus, y el modo de fallo de baja precisión es semánticamente disruptivo: sustituye «Newton» por «David» en un pasaje de matemáticas o marca a Jesús, María y José en un relato cuya pista es Nazaret.
+
+**El profesorado es vigilado por los mismos sistemas que vigilan al estudiantado.** Una encuesta de la AAUP de 2026 recogió relatos de IA que escaneaba los programas de las asignaturas en busca de términos como DEI o género, cuentas de correo universitarias usadas por empresas externas y funciones de chatbot dentro de plataformas obligatorias sin forma de desactivarlas ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). Nada de esto se describió como consentido, y quienes respondieron dijeron que no podían saber qué protecciones se aplicaban. Conviene separarlo de la supervisión de exámenes: el sistema no observa a un estudiante haciendo una prueba, observa a la persona contratada para enseñar, a través de una infraestructura que la institución controla y que el proveedor puede leer.
 
 - **La reescritura puede reducir la identificabilidad sin perder valor analítico.** Una canalización que descompone las publicaciones del estudiantado en contenido, estructura y estilo y agrega sobre particiones de ejemplos disjuntas por estudiante redujo el riesgo de atribución de autoría frente a tres atacantes, a la vez que mantuvo el rendimiento en la tarea posterior dentro de 1,8 puntos del entrenamiento con los originales ([[li-authorship-attribution-risk-student-texts-2026|Li et al. (2026)]]).
 
@@ -100,6 +102,8 @@ Los entornos de [[k-12|educación K-12]] exigen salvaguardas de privacidad más 
 ## Conexiones
 
 La privacidad se conecta con la [[learning-analytics|analítica del aprendizaje]] (quien recopila los datos), el [[personalized-learning|aprendizaje personalizado]] (quien los consume), la [[k-12|educación K-12]] (protecciones reforzadas), la [[ethics|ética]] (el marco normativo), la [[regulation|regulación]] (los requisitos legales), la [[governance|gobernanza]] (la responsabilidad institucional), la [[equity-in-ai-education|equidad]] (quién queda protegido), la [[pedagogical-safety|seguridad pedagógica]] (la protección de la infancia) y la [[educational-policy-ai|política educativa]] (las respuestas políticas). Es una de las restricciones fundacionales que debe satisfacer cualquier despliegue responsable de IA en educación, la razón por la que la IA fiable empieza por datos fiables.
+
+**La monitorización de la atención llegaría como infraestructura de alto riesgo.** Las señales que necesita son biométricas, y el punto de referencia que encontró su precisión escasa (véase [[sensor-and-gaze-analytics|analítica de sensores y mirada]]) señala que, conforme al Reglamento de IA de la UE, esos sistemas probablemente se clasificarían como de alto riesgo. La monitorización continua, añaden los autores, invita a los efectos panóptico y Hawthorne: el estudiantado representa la atención para el algoritmo en lugar de implicarse con el material ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Una capacidad que funciona mal y cuesta tanto desplegar tiene que justificarse dos veces.
 
 ## Concepciones erróneas comunes
 

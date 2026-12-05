@@ -1,7 +1,7 @@
 ---
 title: "Educación en tecnología de la información"
 created: "2026-09-28T18:23:55-04:00"
-updated: "2026-11-15T10:15:41-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -11,8 +11,10 @@ audience: [administrators, curriculum designers, instructional designers, instru
 level: [higher ed, adult learning]
 confidence: high
 institutions: [governance]
+connected_concepts: [cs-education, stem-education, business-education, vocational-education, higher-ed, professional-training, ai-literacy, academic-integrity, governance, cognitive-offloading, equity-in-ai-education]
+connected_articles: [ai-gamification-security-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, genai-expertise-pathways-sysadmin, institutional-ai-policy-health-informatics-2026, lee-learner-question-types-ai-education-2026, student-mental-models-genai, student-regulatory-awareness-genai]
 translation_of: concepts/information-technology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -24,8 +26,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [cs-education, stem-education, business-education, vocational-education, higher-ed, professional-training, ai-literacy, academic-integrity, governance, cognitive-offloading, equity-in-ai-education]
-connected_articles: [ai-gamification-security-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, genai-expertise-pathways-sysadmin, institutional-ai-policy-health-informatics-2026, lee-learner-question-types-ai-education-2026, student-mental-models-genai, student-regulatory-awareness-genai]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -57,7 +57,7 @@ Lo que es distintivo de la IA en este campo es que la misma tecnología es a la 
 ## La evaluación y el lado de quien aprende en el uso de IA en TI
 
 - **Las preguntas del estudiantado como señales de diagnóstico.** Lee, Atif y Kang clasificaron 434 consultas auténticas de estudiantes de 12 asignaturas de TI en tres roles instruccionales [[constructivist|constructivistas]] —transmisor de conocimiento, facilitador y compañero de aprendizaje—, alcanzando un etiquetado por consenso con revisión [[human-in-the-loop-ai|con intervención humana]] (kappa de Fleiss 0,60 que sube a 0,83) y ampliando el conjunto a 582 preguntas equilibradas ([[lee-learner-question-types-ai-education-2026|Lee, 2026]]). Los resultados por clase fueron desiguales: DeBERTa alcanzó una exactitud del 86,36% y una precisión del 96,67% en preguntas factuales, la precisión del rol de facilitador cayó al 78,79%, y un BERT ajustado mostró un recuerdo del 92,00% pero solo un 74,19% de precisión en ítems de compañero de aprendizaje. Los errores provenían de la similitud conceptual entre roles, de la intención ambigua de quien aprende y de formulaciones del dominio mal leídas como profundidad cognitiva; los autores advierten de que la ampliación puede haber introducido atajos léxicos, y que la muestra de 11 estudiantes y solo de TI todavía no puede generalizarse a otros campos.
-- **Modelos mentales amplios pero superficiales.** A partir de 64 mapas conceptuales utilizables extraídos de 86 estudiantes de grado en una asignatura obligatoria de ética tecnológica, emergieron cinco categorías de modelo mental: basado en procesos técnicos, basado en la herramienta educativa, transicional, consciente de las consecuencias e integrado ([[student-mental-models-genai|Ganguly, 2026]]). Todos los mapas mostraban conocimiento declarativo, 25 mostraban procedimental, 17 condicional y solo 9 integraban los tres. Los grupos técnico y sociorregulatorio quedaron muy separados, lo que los autores leen como que la [[ai-literacy|alfabetización en IA]] y la conciencia [[ethics|ética]] se desarrollan por separado; las directrices centradas en la integridad, sostienen, abordan solo una dimensión de cómo el estudiantado conceptualiza la herramienta.
+- **Modelos mentales amplios pero superficiales.** A partir de 64 mapas conceptuales utilizables extraídos de 86 [[undergraduate-education|estudiantes de grado]] en una asignatura obligatoria de ética tecnológica, emergieron cinco categorías de modelo mental: basado en procesos técnicos, basado en la herramienta educativa, transicional, consciente de las consecuencias e integrado ([[student-mental-models-genai|Ganguly, 2026]]). Todos los mapas mostraban conocimiento declarativo, 25 mostraban procedimental, 17 condicional y solo 9 integraban los tres. Los grupos técnico y sociorregulatorio quedaron muy separados, lo que los autores leen como que la [[ai-literacy|alfabetización en IA]] y la conciencia [[ethics|ética]] se desarrollan por separado; las directrices centradas en la integridad, sostienen, abordan solo una dimensión de cómo el estudiantado conceptualiza la herramienta.
 - **Normas conocidas, cumplimiento incierto.** Una encuesta a 151 estudiantes de grado de programas de Sistemas de Información Empresarial y Administración Electrónica encontró que la mayoría usaba IA generativa activamente, pero más de la mitad no sabía si su uso cumplía la normativa institucional, con asociaciones solo débiles o moderadas entre la conciencia [[regulation|regulatoria]] y el comportamiento real, y con una dependencia sobre todo de herramientas de acceso privado en lugar de institucional ([[student-regulatory-awareness-genai|Bischof, 2026]]). Conocer las normas no predijo con fuerza lo que hacía el estudiantado.
 
 ## Política institucional y la brecha de gobernanza

@@ -1,18 +1,13 @@
 ---
 title: Gestión del cambio
 created: "2026-09-28T20:10:55-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-30T08:20:44-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
 level: [higher ed]
 confidence: medium
 institutions: [change-management]
-connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
-translation_of: concepts/change-management
-source_updated: "2026-11-23T11:40:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
@@ -26,8 +21,17 @@ ai_assist:
     role: translation
     date: "2026-10-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 connected_concepts: [governance, educational-policy-ai, educational-development, administrator, ai-literacy, equity-in-ai-education, technology-acceptance-model, academic-integrity, student-support-and-success]
 connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustaining-ai-enabled-student-support-2026, institutional-change-framework-ai, leveraging-complex-systems-leading-for-transformative-change, crompton-governing-genai-higher-ed-delphi-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, ai-adaptation-gap-higher-education-2026, ai-uk-higher-education-policy-2026, alrahmi-org-drivers-ai-adoption-he-2026, adarkwah-genai-unesco-policy-2026, ai-digital-transformation-liberal-arts-lingnan-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, computing-assessment-genai-workshop-report-2026, instruction-partners-ai-in-action-learning-tour-2026, dot-framework-survey-2026, flipped-classroom-ai-assessment-math-2026, packard-thinking-partner-framework-adult-learners-2026]
+translation_of: concepts/change-management
+source_updated: "2026-11-30T08:20:44-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -56,6 +60,8 @@ Una respuesta publicada a un estudio de enfermería hace explícita la unidad de
 La investigación converge en varias palancas de gestión del cambio. Los **marcos de gobernanza** ofrecen plantillas basadas en el consenso: el [[crompton-governing-genai-higher-ed-delphi-2026|estudio Delphi global]] propone un marco de gobernanza de la IA generativa en ocho áreas (integridad académica, uso ético, [[privacy|privacidad]], acceso equitativo, alfabetización, integración, [[human-in-the-loop-ai|supervisión humana]], apoyo institucional) más un mecanismo de revisión en seis partes para mantener la política al día, y sitúa las políticas como estructuras habilitadoras dentro de un ecosistema institucional interconectado. El **liderazgo anticipatorio** es el hilo complementario: la [[baroudi-anticipatory-governance-ai-higher-ed-2026|revisión de alcance]] encuentra que las instituciones deben pasar de una gobernanza reactiva a otra impulsada por la prospectiva, con un liderazgo capacitador y distributivo que aumenta la adopción; sin embargo, solo el 7% de las instituciones ha creado roles de liderazgo sénior en IA pese a que el 49% considera la IA una prioridad estratégica.
 
 Los **factores impulsores de la adopción** revelan por qué el cambio se estanca o prospera. El [[alrahmi-org-drivers-ai-adoption-he-2026|estudio sobre impulsores organizacionales]] muestra que la cultura organizacional interna y los atributos tecnológicos (compatibilidad, ventaja relativa, baja complejidad) catalizan la adopción de la IA, con la [[regulation|regulación]] gubernamental como facilitador externo: dinámicas sensibles al contexto que los modelos de [[technology-acceptance-model|aceptación tecnológica]] a nivel individual pasan por alto. A la inversa, el [[ai-pedagogical-orientation|estudio sobre la orientación del profesorado]] encuentra que la interpretación epistémica que cada docente hace de la IA —su orientación pedagógica sobre lo que la IA significa para el conocimiento disciplinar— es el predictor más fuerte de la adopción, mientras que las iniciativas institucionales y la demografía son predictores sorprendentemente débiles. Esto advierte de que los planes estratégicos de arriba abajo tienen un impacto limitado a menos que impliquen las creencias del profesorado, y de que las redes de pares de abajo arriba (los colegas de departamento fueron la principal fuente de información) importan más que las iniciativas centrales.
+
+La propiedad es el mecanismo que el párrafo anterior nombra pero no mide. Una comunidad de práctica interinstitucional de más de 150 miembros, quince de ellos construyendo, produjo un recurso de [[ai-literacy|alfabetización en IA]] orientado al estudiantado y luego lo llevó a los cursos, donde quienes lo adoptaron primero lo integraron y reescribieron el encuadre para su disciplina; atrajo 2.596 visitas de 582 usuarios en su primer trimestre. Los autores sitúan el límite en el mismo mecanismo. La participación voluntaria hace que quienes adoptan se autoseleccionen, y un curso cuyo coordinador nunca estuvo en la conversación hereda un icono sin el encuadre, lo que puede leerse como cumplimiento. El artículo nombra ese riesgo y no puede medirlo ([[lindsay-ai-power-up-ai-literacy-resource-2025|Lindsay et al., 2025]]).
 
 Los **estudios de caso de transformación institucional** muestran cómo se plasman estas palancas en la práctica. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] analiza el cambio estratégico de la Universidad de Lingnan en cuatro dimensiones —mejora de la docencia mediante la IA, priorización de las competencias humanas irremplazables, renovación del currículo y conservación de los valores éticos y culturales—, lo que ilustra cómo una institución de larga tradición puede gestionar un cambio impulsado por la [[generative-ai|IA generativa]] sin renunciar a su identidad. Enmarca la transformación como intelectual y no tecnocéntrica, y ofrece a quienes lideran instituciones un modelo por etapas para exigir la alfabetización en IA preservando a la vez la misión humanística.
 

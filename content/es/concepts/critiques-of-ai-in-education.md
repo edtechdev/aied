@@ -1,7 +1,9 @@
 ---
 title: Críticas a la IA en la educación
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-02T10:20:00-05:00"
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 type: concept
 research_method: [literature review]
 confidence: high
@@ -12,18 +14,21 @@ technology: [generative-ai, llm, adaptive-learning]
 ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
-translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [philosophy-of-ai-in-education, critical-pedagogy, limitations-in-aied-research, theory-development-aied, misconceptions, ai-literacy, agency, cognitive-offloading, equity-in-ai-education, digital-divide, institutional-ai-infrastructure, educational-policy-ai, governance, sustainability, teacher-role, educational-development, higher-ed, trust, automation-bias, critical-thinking]
 connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026, komodromos-generative-ai-pedagogical-sustainability-2026, videla-why-education-cannot-be-automated-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, tlili-double-edged-sword-oer-generative-ai-2026, fajardo-ramos-teacher-education-ai-agenda-2026, li-mroziak-reorienting-critical-ai-literacy, ai-literacy-power-knowledge, caeai-ai-companions-learning-over-performance-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, beyond-agent-label-agentic-ai-governance-2026, ma-ai-cal-rct-rural-china-2026]
-
+translation_of: concepts/critiques-of-ai-in-education
+source_updated: "2026-12-02T10:20:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -58,6 +63,8 @@ Un segundo grupo ataca el vocabulario antes que la maquinaria. Wang y Jin leen d
 ## Infraestructura, transducción y reconocimiento erróneo
 
 Un tercer grupo desplaza la atención de la herramienta a la infraestructura que la rodea. Watson, Morgner y Brezovec tratan la IA generativa como una infraestructura mediadora del significado y denominan a su mecanismo *transducción semántica*: la reformulación de una demanda educativa —una indicación, un encargo, una [[rubrics|rúbrica]], una pregunta de examen, un género o una política— en una forma comunicativamente plausible ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner y Brezovec (2026)]]). Como la transducción es selectiva, puede incluir o excluir. Tres lugares se repiten: las brechas de acceso y de capacidad, el reconocimiento erróneo a través de plantillas sobre cómo suena una buena respuesta o una buena persona estudiante, y la deriva normativa en lo que se entiende por pedagogía. La exclusión suele ser una tenaza y no una prohibición: las instituciones elevan las expectativas sobre el ritmo, el pulido y la fluidez idiomática mientras endurecen al mismo tiempo los regímenes de autenticidad.
+
+La crítica tiene un blanco material que la lista anterior omite. Preguntados por lo que estaba en juego en sus espacios de aprendizaje, 22 jóvenes de tres sedes del Reino Unido nombraron la energía y los datos que consumen los sistemas, el uso no autorizado de obra creativa en el entrenamiento y la pérdida de empleos y de futuros creativos. Trataron los tres como costos educativos y no como [[sustainability|externalidades]], y pidieron «transparencia, comprensión plena de lo que están usando». También contaron el trabajo que añaden las herramientas: el tiempo dedicado a establecer de dónde venía una salida y cómo formular el prompt para lo que se quería, frente a la promesa de eficiencia. Los blancos son las entradas de los sistemas, y no solo su pedagogía ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 ## Qué dice la evidencia sobre la lógica de diseño
 

@@ -1,7 +1,7 @@
 ---
 title: Los entornos de aprendizaje como sistemas
 created: "2026-11-23T14:15:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-30T07:47:13-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -10,18 +10,21 @@ methods: [research-methods-aied, design-based-research, network-analysis, ai-ed-
 institutions: [governance, educational-policy-ai, change-management, institutional-ai-infrastructure]
 level: [higher ed, k 12]
 confidence: medium
-translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [ai-education, learning-design, curriculum-design, learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition, situated-learning, research-methods-aied, design-based-research, ai-ed-evaluation, change-management, governance, educational-policy-ai, institutional-ai-infrastructure, technology-acceptance-model, network-analysis, learning-analytics, feedback, assessment, agency, human-ai-collaboration, teacher-role, educational-development, critical-thinking, computational-thinking, theories-and-frameworks, learning-sciences, student-engagement, metacognition, shadow-ai]
 connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-control-vs-agency-history-2025, leveraging-complex-systems-leading-for-transformative-change, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, gnadlinger-educator-perspectives-its-design-2026, assessment-feedback-trilemma-model-2026, trikonet-trivalence-co-creativity-2026, pandey-davies-he-governance-administrative-ai-2026, ai-higher-ed-service-delivery-systematic-review-2026, nyale-ai-integrated-workplaces-digital-capability-2026, metacognitive-learning-scenarios-taxonomy, in-the-loop-educational-ai-learning-sciences-2026, videla-why-education-cannot-be-automated-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, zhao-genai-literacy-administrative-work-2026, learner-agency-ai-simulation-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, activity-theory-teachers-adoption-ai-sem-2026]
-
+translation_of: concepts/learning-environments-as-systems
+source_updated: "2026-11-30T07:47:13-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -72,6 +75,8 @@ La postura es un bricolaje, y vale la pena ser explícito sobre qué tradición 
 **Teoría de la actividad.** La [[activity-theory-aied|teoría de la actividad]] (CHAT) analiza el aprendizaje y el trabajo como sistemas de actividad colectiva, orientados a objetos y mediados por herramientas, compuestos por sujeto, objeto, herramientas, comunidad, normas y división del trabajo. Su contribución distintiva es que **las contradicciones dentro del sistema de actividad son la fuerza motriz del desarrollo**, y no defectos que eliminar, lo que la convierte en un instrumento de diagnóstico para encontrar dónde una herramienta de IA ha desplazado la división del trabajo sin que nadie haya acordado el desplazamiento.
 
 **Teoría del actor-red.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] trata los artefactos no humanos como participantes constitutivos de la red y no como herramientas usadas por personas, y modela la creatividad como un efecto emergente de redes sociotécnicas, una interacción triádica de estabilización, desestabilización y reestabilización trazada a través de la problematización, el interés, el enrolamiento y la movilización. Su contribución aquí es la insistencia en que un agente de IA es un actor en la red y no un instrumento de un actor, y en que sus efectos aparecen a través de la reestabilización de la red y no a través de sus características.
+
+Un espacio de aprendizaje se produce, no se da, y su producción atraviesa los niveles. Al leer 16 sesiones con 22 personas jóvenes a través de la tríada de Lefebvre, Dyer y sus colegas sitúan los valores por defecto de entrenamiento de un modelo y sus supuestos sobre la discapacidad en el espacio concebido, el deseo de un joven de verse a sí mismo en la imagen en el espacio vivido, y su clic en «recrear» en la práctica espacial. La exclusión aparece en la colisión de los tres, así que nada cambia a nivel de curso ni de institución antes de que una herramienta de imágenes creada a propósito borre al niño que pidió aparecer con él y con su amigo. Los valores por defecto representacionales son una propiedad del entorno, comprobable en el [[learning-design|diseño del aprendizaje]] y no solo mediante una [[bias-mitigation|auditoría de sesgo]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 **Conectivismo.** El conectivismo es la tradición que más directamente autoriza tratar un entorno de aprendizaje como una red de nodos y vínculos y no como un contenedor de mentes individuales.
 

@@ -1,19 +1,10 @@
 ---
 title: Bienestar
 created: "2026-09-28T20:10:26-04:00"
-updated: "2026-11-29T15:40:38-05:00"
+updated: "2026-12-02T13:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
-ethics: [ethics]
-audience: [learners]
-level: [higher ed]
-confidence: high
-connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
-translation_of: concepts/well-being
-source_updated: "2026-11-29T08:05:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -27,8 +18,21 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+ethics: [ethics]
+audience: [learners]
+level: [higher ed]
+confidence: high
+connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
+translation_of: concepts/well-being
+source_updated: "2026-12-02T13:30:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -86,9 +90,15 @@ Una revisión de alcance de 28 estudios sobre IA conversacional en educación su
 
 La cifra de prevalencia más clara en una sola institución procede de una encuesta en una gran universidad británica, donde una cuarta parte de 2.020 personas encuestadas declaró haber usado IA generativa para apoyo en salud mental en los seis meses anteriores. [[lambert-genai-mental-health-support-students-2026|Lambert y sus colegas (2026)]] encontraron que el uso se concentraba en estudiantado con menor bienestar en una escala validada de bienestar positivo, estudiantado con una discapacidad declarada, estudiantado de 26 a 29 años y estudiantado que se identifica como asiático, y el 2,7% dijo haber recurrido a la herramienta mientras experimentaba pensamientos de autolesión. Es una vía de apoyo que opera fuera de los servicios de orientación, y por eso los autores sostienen que las universidades deberían anticiparla en lugar de tratarla como una novedad. Los límites son severos: una sola institución, una tasa de respuesta del 9,1% y uso autoinformado.
 
+Bajo el colapso de la infraestructura, la pregunta sobre el bienestar pasa a ser si el potencial puede activarse siquiera. [[al-hroub-gaza-faculty-ai-trauma-underachievement-2026|Al-Hroub y Shuayb]] entrevistaron a nueve miembros del profesorado en Gaza y encontraron que leían las notas descendentes del estudiantado de alto potencial como trayectorias bloqueadas y no como pérdida de capacidad, y aceptaban el aprendizaje apoyado por IA solo como aumento guiado y condicionado a la electricidad, los dispositivos, la conectividad y la tutoría. La literatura sobre bienestar se ocupa del estrés y la pertenencia dentro de instituciones que funcionan. Este relato añade el caso en el que la propia institución ha sido dañada y una herramienta que necesita energía y ancho de banda no puede ser la intervención.
+
+La relación entre el uso de IA y el bienestar puede no ser monotónica. [[yang-ai-empowerment-paradox-inverted-u-2026|Yang]] sostiene, desde un análisis teórico y no desde datos nuevos, que el empoderamiento sube mientras el estudiantado valora la IA como potenciadora de su competencia y después baja una vez que la delegación erosiona la autonomía y la competencia percibida, con el agotamiento digital como paso mediador y la autoeficacia académica como límite. El argumento no está probado y su propia autoría lo dice, pero hace una predicción que la base de evidencia actual no está diseñada para comprobar: que la misma cantidad de uso de IA podría ser útil en un curso y dañina en otro según lo que el estudiantado crea que sigue haciendo.
+
 ## El bienestar como consideración de diseño
 
 Un tema recurrente es que el bienestar debería ser una consideración de diseño deliberada en la IA en la educación, y no algo secundario. Esto significa: diseñar la IA para apoyar y no sustituir las relaciones humanas; garantizar que el estudiantado pueda mantener su agencia y su confianza en lugar de experimentar [[anxiety-and-stress|ansiedad inducida por la IA]] o dependencia excesiva; apoyar la capacidad y el bienestar del profesorado a medida que integra la IA; y [[ai-ed-evaluation|evaluar]] los sistemas de IA no solo por sus [[learning-gains|resultados de aprendizaje]] sino también por sus efectos en el bienestar del estudiantado y del profesorado. La [[research-methods-aied|investigación]] conecta el bienestar con la [[motivation|motivación]], el [[self-regulated-learning|aprendizaje autorregulado]] y la [[student-experience|experiencia del estudiantado]] (pertenencia e implicación). [[daoism-ai-education-philosophy-2026|Xie (2026)]] aboga por un telos educativo a la altura: el contraideal daoísta del «Zhenren» (真人) sustituye la optimización sin fricción por la «plenitud cultivada», reimaginando el aprendizaje como la integración armoniosa del yo, la sociedad y el cosmos, e insistiendo en que «ningún estudiante es solo un conjunto de datos que gestionar, sino un ser completo capaz de alcanzar la ecuanimidad».
+
+Que la IA generativa sostenga o socave el bienestar puede no ser respondible a nivel del acto. En cinco tríos de amistad, el estudiantado trazó la línea según lo que estaba en juego y la tarea, y trató la decodificación breve como preparación y la redacción de ensayos como sustitución, y los autores leyeron la misma petición de una explicación paso a paso como aumento cuando el estudiante resolvía el siguiente problema solo y como reemplazo cuando esperaba al modelo. Los relatos se codificaron contra los ocho elementos de la Escala de Florecimiento sin calcular ninguna puntuación, así que esto es testimonio sobre la [[self-efficacy|capacidad]] y la [[deskilling|atrofia]], no un resultado de bienestar. Lo que añade es que la frecuencia de uso no puede separar ambas cosas ([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
 
 **La base de evidencia socioemocional no dice quién debería actuar.** Una [[meta-analysis-systematic-review|revisión sistemática]] de 65 estudios en la intersección entre la IA y el [[social-emotional-learning|aprendizaje socioemocional]] encontró que casi tres cuartas partes no mencionaban implicaciones de política, y la minoría que sí lo hacía ofrecía pocas orientaciones sobre qué actor debía encargarse de la privacidad, la [[teacher-education|formación del profesorado]] o la asignación de recursos ([[policy-deficit-ai-sel-2026|Tran, Liu y Nguyen (2026)]]). El bienestar como consideración de diseño dispone por tanto de evidencia sobre los efectos y de muy poca sobre la responsabilidad, lo que deja la pregunta de quién diseña para él en manos de la institución y no de la literatura.
 

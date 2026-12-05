@@ -1,7 +1,7 @@
 ---
 title: Infraestructura institucional de IA
 created: "2026-11-12T22:30:00-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-30T02:58:58-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -11,9 +11,6 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 contributors: [editor]
-translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-23T11:40:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -23,8 +20,15 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
 connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+translation_of: concepts/institutional-ai-infrastructure
+source_updated: "2026-11-30T02:58:58-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -45,6 +49,8 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 Las instituciones pasaron los primeros años de la [[generative-ai|IA generativa]] comprando acceso: una licencia de [[conversational-ai|chatbot]] aquí, un asistente de escritura allá, cada uno con sus propios términos y su propia ruta de datos. El resultado es una cartera que nadie puede describir en una frase, y un conjunto de preguntas (adónde fue ese prompt, quién aprobó este modelo, cuánto gastamos) que ninguna oficina puede responder por sí sola. El argumento de que esta capa media el significado y no se limita a entregar herramientas se desarrolla en las [[critiques-of-ai-in-education|críticas a la IA en la educación]].
 
 Tratar la IA como infraestructura es la respuesta. Significa una capa de servicio compartida, una pasarela que aplica las reglas de la institución a cada petición y telemetría suficiente para ver coste, carga y fallo. La afirmación de la literatura no es que esto sea más barato. Es que convierte a la institución en la parte que decide, lo cual es un tipo de afirmación distinto y más difícil de contrastar.
+
+Desde el lado de la docencia, la capa institucional se registra sobre todo como obstrucción. En 31 estudios sobre profesorado universitario de inglés, las carencias institucionales produjeron 68 referencias codificadas de frustración de la competencia frente a 51 para el estudiantado. El apoyo institucional explica 23 referencias de satisfacción de la competencia y 5 de relación; una [[educational-policy-ai|política]] poco clara o inexistente es una de las cuatro restricciones que nombra la revisión, junto a una formación que se detuvo en las funciones de las herramientas y un escaso apoyo entre pares. Una institución que no ha decidido se vive como una amenaza para la competencia y no como un permiso retenido, que es el lado del coste de la afirmación de que la infraestructura convierte a la institución en la parte que decide. Los recuentos ponderan la atención en la literatura, no al profesorado ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 Los artículos aquí reunidos también amplían lo que cuenta como infraestructura. Dos se ocupan de la inferencia para el chat y la docencia, uno de la oficina de registro y uno de los registros de evaluación. Una vez que la articulación de cursos, el [[learning-analytics|análisis de la carga de trabajo]] y la acumulación de evidencia dependen de embeddings y llamadas a modelos, la trastienda forma parte de la pila tanto como el bastidor de GPU. El argumento es que la infraestructura está allí donde una institución ha delegado silenciosamente una decisión en un modelo.
 

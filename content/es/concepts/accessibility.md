@@ -2,15 +2,17 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Accesibilidad
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]
 type: concept
 foundations: [learning-design]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning, universal-design-for-learning]
 level: [special education]
 confidence: high
+connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education]
+connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026]
 translation_of: concepts/accessibility
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -30,8 +32,6 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education]
-connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026]
 ---
 
 *Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
@@ -94,4 +94,4 @@ Un vídeo con subtítulos precisos y una transcripción correctamente etiquetada
 - **«Una función de accesibilidad que se ve peor es peor.»** La superposición de franjas **degradó la extracción más que ninguna otra técnica (+35,9% de error de caracteres, +38,3% de error de palabras)**, y aun así **cuatro personas expertas en tipografía y diseño consideraron legibles las franjas verticales**, mientras que los patrones diagonales fallaron. La legibilidad automática y la legibilidad humana son mediciones distintas, y optimizar una puede perjudicar la otra. Las afirmaciones sobre accesibilidad deben indicar para qué lector son.
 - **«Accesibilidad significa adaptación.»** Una revisión de alcance de **40 estudios** sobre tecnologías digitales de asistencia para estudiantes neurodivergentes encontró que **28 exigían un diagnóstico formal como condición de participación**. Es un modelo condicionado por el diagnóstico, y excluye a todo aprendiz que tiene necesidades pero no una etiqueta: lo contrario del diseño universal.
 - **«Los efectos medios zanjan la cuestión.»** [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]] metaanalizan **29 estudios** y encuentran un efecto positivo medio, que es real y a la vez no dice nada sobre qué herramienta para qué necesidad. La media de intervenciones heterogéneas no es una recomendación.
-- **«La velocidad y la inmediatez son comodidades.»** En un estudio de caso cualitativo con **21 estudiantes universitarios con discapacidad visual** de tres universidades palestinas, quienes aprenden enmarcaron la inmediatez como un **requisito de accesibilidad fundacional y no como una comodidad**. Lo que desde fuera parece un lujo es una condición previa para participar.
+- **«La velocidad y la inmediatez son comodidades.»** En un estudio de caso cualitativo con **21 [[undergraduate-education|estudiantes universitarios]] con discapacidad visual** de tres universidades palestinas, quienes aprenden enmarcaron la inmediatez como un **requisito de accesibilidad fundacional y no como una comodidad**. Lo que desde fuera parece un lujo es una condición previa para participar.

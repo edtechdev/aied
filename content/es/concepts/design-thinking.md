@@ -2,15 +2,17 @@
 connected_resources: [vibes-diy]
 title: "Pensamiento de diseño"
 created: "2026-09-28T20:20:21-04:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
 audience: [learners]
 level: [higher ed]
 confidence: low
+connected_concepts: [ai-education, generative-ai, agentic-ai, higher-ed, student-experience, scaffolding, feedback, socratic-method, creativity, agency, human-ai-collaboration, teacher-role, ai-literacy, equity-in-ai-education, educational-development, human-in-the-loop-ai, ai-ed-evaluation, k-12, professional-training, academic-integrity, open-source, arts-and-media-education]
+connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey]
 translation_of: concepts/design-thinking
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -18,8 +20,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [ai-education, generative-ai, agentic-ai, higher-ed, student-experience, scaffolding, feedback, socratic-method, creativity, agency, human-ai-collaboration, teacher-role, ai-literacy, equity-in-ai-education, educational-development, human-in-the-loop-ai, ai-ed-evaluation, k-12, professional-training, academic-integrity, open-source, arts-and-media-education]
-connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -49,7 +49,7 @@ El pensamiento de diseño se sitúa en la intersección de la creatividad, el of
 
 - **La IA en la pedagogía del diseño y los marcos para el personal docente.** El pensamiento de diseño también estructura cómo el personal docente construye aprendizaje apoyado por IA. [[gaide-vibe-coding-k12-teachers|GAIDE]] ofrece un marco basado en el pensamiento de diseño para que el profesorado de K-12 cree herramientas impulsadas por IA mediante [[vibe-coding|vibe coding]], eleva su alfabetización en IA y apoya el aprendizaje creando, como [[educational-development|desarrollo educativo]] y [[professional-training|formación profesional]]. [[dot-framework-survey-2026|La encuesta sobre el marco DOT]] (n=72) ancla el pensamiento de diseño en la teoría de sistemas abiertos y encontró que quienes ejercen la práctica usan con frecuencia la iteración de prompts y la generación de contenido, pero desaprovechan la evaluación de necesidades y los bucles de retroalimentación, una brecha entre práctica y teoría que operacionaliza la IA como colaboradora cointeligente falible bajo la supervisión de [[human-in-the-loop-ai|la IA con intervención humana]]. Incluso [[social-robot-study-companions|la cocreación de robots sociales abiertos]] con estudiantes aplicó el Double Diamond (una variante del pensamiento de diseño), rediseñando la construcción en torno a la accesibilidad para que la reparabilidad y los principios de [[open-source|código abierto]] se conviertan en espacios de aprendizaje continuo.
 
-**La mentalidad en sí es medible, y se mueve a lo largo de un programa.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] validaron cinco dimensiones de la mentalidad de pensamiento de diseño en 409 estudiantes de cine de moda que usaban AIGC y encontraron que el estudiantado de tercer curso puntuaba más alto en las cinco, con el razonamiento abductivo (0,865) y la confianza creativa (0,760) como las mayores diferencias estandarizadas: un resultado de la [[design-education|educación en diseño]] que la generación de alternativas por sí sola no evidencia.
+**La [[mindset|mentalidad]] en sí es medible, y se mueve a lo largo de un programa.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] validaron cinco dimensiones de la mentalidad de pensamiento de diseño en 409 estudiantes de cine de moda que usaban AIGC y encontraron que el estudiantado de tercer curso puntuaba más alto en las cinco, con el razonamiento abductivo (0,865) y la confianza creativa (0,760) como las mayores diferencias estandarizadas: un resultado de la [[design-education|educación en diseño]] que la generación de alternativas por sí sola no evidencia.
 
 ## Orientaciones prácticas
 

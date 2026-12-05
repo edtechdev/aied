@@ -1,13 +1,15 @@
 ---
 title: Psicología cognitiva
 created: "2026-09-28T18:22:10-04:00"
-updated: "2026-11-15T10:15:00-05:00"
+updated: "2026-12-04T11:30:18-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -19,8 +21,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -63,6 +63,16 @@ La Teoría de la Carga Cognitiva (TCC) es el marco cognitivista más ampliamente
 La carga registrada reflejó cómo se organizaba el esfuerzo, no cuánto se gastaba: entre 67 docentes en formación que diseñaban planes de clase con IA generativa, el grupo de mayor calidad no se diferenció en el esfuerzo declarado (2,85 frente a 3,26), pero sí declaró una menor demanda mental (3,09 frente a 4,03) y menor frustración (2,12 frente a 3,82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 
 La Teoría Cognitiva del Aprendizaje Multimedia de Mayer (CTML, por sus siglas en inglés) aplica los mismos supuestos sobre la memoria de trabajo a los propios materiales, y sus prescripciones son inusualmente concretas: quien aprende rinde mejor con palabras e imágenes juntas que solo con palabras, cuando se excluye el material extrínseco, cuando la lección se segmenta y se ajusta al ritmo del usuario en lugar de presentarse como una unidad continua, cuando las palabras y las imágenes correspondientes aparecen cerca y al mismo tiempo, y cuando la narración es conversacional y con una voz humana cercana en lugar de formal o generada por máquina.
+
+### La atención: medida constantemente, definida pocas veces
+
+El cognitivismo situó la atención entre sus procesos centrales y luego dejó el término suelto, y la literatura sobre IA en educación ha arrastrado esa laxitud. En los estudios que aquí se recogen, el término nombra tres cosas distintas: hacia dónde apunta la mirada, si la mente permanece en la tarea y cuánto esfuerzo de control reclama la tarea. Cada una tiene su propia medida, y confundirlas es la razón por la que las cifras de exactitud viajan mal entre artículos.
+
+La detección de la divagación mental muestra el costo de esa laxitud. Bodonhelyi y colegas revisaron 60 estudios y luego repitieron 14 conjuntos de datos bajo un único protocolo independiente de la persona: el AUC medio cayó del 87,6% informado al 59,1% una vez que el modelo se probó con estudiantes no vistos ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Todas las modalidades se mantuvieron por encima del azar y ninguna lo superó por mucho, que es el estado honesto del arte para [[sensor-and-gaze-analytics|detectar la atención]] en las aulas.
+
+La atención es también un resultado del que se acusa al uso de IA de degradar, y la evidencia se divide por mecanismo. Entre 530 estudiantes universitarios, las estrategias que coexistían con una menor distracción digital fueron las de autorregulación (fijación de metas, estructuración del entorno, gestión del tiempo) y no la fuerza de voluntad ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]]). Trece niños de seis a siete años y dieciséis adultos mantuvieron la misma conversación de cinco minutos con ChatGPT en un escáner; los adultos mostraron una conectividad intra-red más fuerte en las redes frontoparietal (F(1,27) = 8,77, P = 0,006) y de saliencia (F(1,27) = 5,65, P = 0,025), y los niños no ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]). Es una diferencia evolutiva pequeña en una sola tarea, no un veredicto sobre la capacidad de atención.
+
+Para la práctica, la distinción importa: una herramienta que informa de «atención» suele informar de la mirada o de un clasificador de desconexión de la tarea, y ninguno de los dos autoriza la afirmación de que quien aprende está implicado o aprendiendo. Véase [[student-engagement|implicación del estudiantado]] para el lado del resultado.
 
 ### Cognitivismo frente a conductismo y constructivismo
 

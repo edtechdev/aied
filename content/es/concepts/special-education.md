@@ -2,15 +2,17 @@
 connected_resources: [teacherserver]
 title: Educación especial
 created: "2026-09-28T19:11:16-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-03T06:45:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
+connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -18,8 +20,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -67,6 +67,8 @@ La educación especial es un ámbito en el que la capacidad de personalización 
 - **Protéjase contra la marginación epistémica.** [[genai-minoritized-knowledges-disability|Las perspectivas críticas]] advierten de que unos datos de entrenamiento centrados en Occidente pueden marginar el conocimiento centrado en la discapacidad: audite el contenido y las herramientas de IA en busca de justicia epistémica junto con la [[equity-in-ai-education|equidad en la educación con IA]].
 
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] repitieron el estudio sobre metas de IEP y encontraron que la ventaja media no se mantenía en un modelo intraparticipante, con una concordancia pobre entre ChatGPT y las valoraciones humanas, lo que advierte contra tratar las metas redactadas por IA como equivalentes a las escritas por personas.
+
+**La implicación es lo primero que cambia un agente, y puede ser lo único.** Ocho estudiantes neurodivergentes de un aula danesa de educación especial usaron un agente generativo durante una sesión de matemáticas, se registraron los eventos dentro de la aplicación y respondieron a un cuestionario de doce ítems, sin condición de control y sin medida de aprendizaje ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca y Khalid, 2026]]). El estudiantado permaneció más tiempo en la tarea y pidió ayuda con más frecuencia. La nota de diseño que vale la pena conservar es que, para un grupo heterogéneo, la fragilidad del agente ante fallos de red o de formato es una propiedad de accesibilidad y no una molestia de ingeniería.
 
 ## Concepciones erróneas
 

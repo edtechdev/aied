@@ -1,18 +1,10 @@
 ---
 title: Interacción entre el estudiantado y la IA
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
-technology: [generative-ai, intelligent-tutoring, learning-analytics, llm, prompt-engineering]
-audience: [learners]
-level: [higher ed]
-confidence: high
-translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-27T09:45:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -26,8 +18,20 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+technology: [generative-ai, intelligent-tutoring, learning-analytics, llm, prompt-engineering]
+audience: [learners]
+level: [higher ed]
+confidence: high
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
 connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+translation_of: concepts/student-ai-interaction
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -66,6 +70,12 @@ Codificar 50 intercambios muestreados da una tipología triple del mismo comport
 Una línea complementaria vincula la *forma* de la interacción con el aprendizaje. Los prompts superficiales o habitualmente estrechos (pedir a la IA que produzca la respuesta en lugar de que explique, indague o evalúe) se asocian con menos aprendizaje y más dependencia, mientras que una interacción reflexiva y orientada a la verificación apoya la [[metacognition|metacognición]] y una comprensión duradera. Esto conecta directamente la interacción entre el estudiantado y la IA con el diseño de la [[intelligent-tutoring|tutoría inteligente]]: se pueden construir sistemas que inviten a un rango de indagación más amplio y más productivo y que andamien el formular preguntas en lugar de limitarse a responder. La interacción no tiene por qué pasar en absoluto por prompts que buscan la respuesta: cuando la IA critica el trabajo del propio estudiantado, el intercambio se convierte en un diálogo reflexivo y orientado a la verificación. En [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer, Cash y Connell Pensky (2025)]], las respuestas de quien aprende a la [[feedback|retroalimentación]] de un [[llm|LLM]] sobre sus ensayos mostraron reflexión en el 92,7% de los casos, aceptación en el 93,6% y refutación activa de las afirmaciones del LLM en el 87,8% (κs entre evaluadores = 0,81–0,89), y su respuesta a la [[ai-feedback-quality|calidad de la retroalimentación]] mejoró a lo largo de las iteraciones como una habilidad aprendible. El lado reflexivo de la interacción no tiene por qué pasar por el prompting directo: en [[breideband-community-builder-cobi-2026|CoBi]], el estudiantado interactuó con [[visualization|visualizaciones]] de IA a nivel de aula de su propio habla [[collaborative-learning|colaborativa]] y deliberó sobre cuándo las clasificaciones de la IA parecían equivocadas, convirtiendo aparentes errores de clasificación en oportunidades para calibrar su comprensión de las capacidades y los límites de la IA ([[trust-calibration|calibración de la confianza]]) en lugar de aceptar sin más su resultado. El vínculo entre la forma de la interacción y el aprendizaje tiene, no obstante, un límite: [[page-cognitive-partnership-cycle-human-ai-2026|Page (2026)]] separa la *iteración conversacional* de la *iteración cognitiva* sobre la base de que quien aprende puede refinar una salida a lo largo de muchos turnos mientras el modelo mental que hay detrás permanece inalterado, de modo que la evidencia del aprendizaje es un cambio en la posición cognitiva de quien aprende y no la longitud o la fluidez del intercambio: el número de turnos no es un indicador indirecto de la profundidad de la implicación.
 
 La interacción, y no la herramienta, fija la trayectoria: en un experimento de campo con casi 1.000 estudiantes de secundaria de matemáticas, GPT-4 sin restricciones elevó las puntuaciones de práctica un 48% pero recortó las de examen sin asistencia un 17%, mientras que el mismo modelo restringido a pistas diseñadas por el docente elevó la práctica un 127% y borró en gran medida el déficit ([[naim-bypass-offload-scaffold-llm-learning-2026|Lee, 2026]]).
+
+Calificar la respuesta del estudiante en lugar de la pregunta añade la mitad que faltaba de ese cuadro. Un marco de uptake construido a partir de la investigación sobre accountable talk codifica cada respuesta del estudiantado a un turno de la IA desde el nivel 0 (sin uptake, cambio de tema) pasando por el nivel 1 (repetición, reformulación, reconocimiento) y el nivel 2 (clarificación, elaboración, construcción, exigencia de razonamiento, impugnación) hasta el nivel 3 (conectar con otro concepto, formular hipótesis, aplicar el principio).
+
+Aplicado a 112 intercambios iniciados por el estudiantado con 18 [[undergraduate-education|estudiantes de grado]] en un tutor de termodinámica, el 71,4% de las respuestas alcanzó el nivel 2 y el 11,6% el nivel 3, el nivel 1 fue raro con un 3,6%, y el 13,4% no mostró uptake; la distribución describe la calidad del diálogo iniciado, no la tasa base entre las 648 interacciones registradas ([[kim-student-questioning-physics-tutoring-2026|Kim y Jho, 2026]]). El mismo estudio muestra por qué importa la unidad de análisis: una confirmación escueta del tutor bastó para que un estudiante extendiera el concepto a un sólido de Einstein, un movimiento de nivel 3 que ninguna taxonomía de preguntas registraría.
+
+Lo que el estudiante entiende que es la herramienta ordena el intercambio con más nitidez que su motivación. Entre 120 registros de 24 estudiantes universitarios chinos, los registros de herramienta sustitutiva no contenían ninguna evaluación ni elaboración (0,0% en cada una) y daban el 46,9% de los mensajes a la planificación, mientras que los registros de colaborador situaban el 82,4% de los mensajes en monitorización, evaluación y elaboración y fueron el único grupo que mostró una cadena completa de seis pasos. El rol también siguió de cerca la motivación (V de Cramér = 0,58), así que el perfil metacognitivo de un diálogo marca lo que el estudiante hizo de la herramienta en esa conversación y no un rasgo estable de quien aprende ([[cui-motivation-roles-metacognitive-genai-2026|Cui et al., 2026]]).
 
 Una tarea de programación controlada pone cifras de resultado a esos tipos de interacción. [[shen-ai-skill-formation-2026|Shen y Tamkin (2026)]] aleatorizaron a 52 desarrolladores en activo para aprender una biblioteca de Python desconocida con o sin un asistente GPT-4o y codificaron cada consulta contra grabaciones de pantalla. Surgieron seis patrones, y los tres que mantenían a quien aprende haciendo el trabajo cognitivo puntuaron muy por encima de los tres que lo transferían: consulta conceptual únicamente (65%), explicación de código híbrida (68%) y generación seguida de comprensión (86%), frente a delegación en la IA (39%), dependencia progresiva (35%) y depuración iterativa con la IA (24%). La delegación fue el patrón más rápido, con 19,5 minutos; la depuración a través del asistente fue a la vez más lenta (31 minutos) y la peor. El orden indica que el movimiento decisivo es si el intercambio desarrolla el modelo de quien aprende o lo sustituye.
 

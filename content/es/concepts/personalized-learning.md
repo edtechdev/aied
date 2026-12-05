@@ -1,7 +1,7 @@
 ---
 title: Aprendizaje personalizado
 created: "2026-09-25T04:31:17-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-30T08:26:04-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -9,8 +9,10 @@ technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, person
 audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
+connected_concepts: [adaptive-learning, intelligent-tutoring, student-modeling, knowledge-tracing, cognitive-diagnosis, scaffolding, student-experience, learning-analytics, formative-assessment, summative-assessment, generative-ai, edtech-platform, higher-ed, online-teaching-and-learning, recommender-systems-and-learning-paths]
+connected_articles: [aybar-bellido-genai-individualization-sustainable-higher-ed-2026, bespoke-industry-personalized-lecture-videos-2026, prompt-engineering-personalization-ai-teaching-assistant-2026, turano-ai-tutoring-not-a-monolith-2026, mishra-control-vs-agency-history-2025, khalifeh-redefining-personalized-learning-ai-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-coaching-rl-skill-development, personalized-ai-generated-videos-preference-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, graph-its-adaptive-algorithms-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, marked-pedagogies-linguistic-bias-writing-feedback, alsheikh-mapping-ai-integration-higher-education-2026, riedmann-reinforcement-learning-education-review-2026, student-reception-genai-analogies-computing-2026, personalization-paradox-adaptive-learning-emotions-2026, personapath-personalized-learning-paths-2026, govea-sotomayor-personalized-learning-meta-analysis-2026, nawarathne-genai-learning-styles-2026]
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-23T09:46:14-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -34,8 +36,6 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, intelligent-tutoring, student-modeling, knowledge-tracing, cognitive-diagnosis, scaffolding, student-experience, learning-analytics, formative-assessment, summative-assessment, generative-ai, edtech-platform, higher-ed, online-teaching-and-learning, recommender-systems-and-learning-paths]
-connected_articles: [aybar-bellido-genai-individualization-sustainable-higher-ed-2026, bespoke-industry-personalized-lecture-videos-2026, prompt-engineering-personalization-ai-teaching-assistant-2026, turano-ai-tutoring-not-a-monolith-2026, mishra-control-vs-agency-history-2025, khalifeh-redefining-personalized-learning-ai-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-coaching-rl-skill-development, personalized-ai-generated-videos-preference-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, graph-its-adaptive-algorithms-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, marked-pedagogies-linguistic-bias-writing-feedback, alsheikh-mapping-ai-integration-higher-education-2026, riedmann-reinforcement-learning-education-review-2026, student-reception-genai-analogies-computing-2026, personalization-paradox-adaptive-learning-emotions-2026, personapath-personalized-learning-paths-2026, govea-sotomayor-personalized-learning-meta-analysis-2026, nawarathne-genai-learning-styles-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -121,6 +121,8 @@ Una cuarta dimensión es el *público destinatario* y no la persona que aprende:
 La personalización puede superar a un presentador humano: en un curso en línea grande (493 encuestados), el estudiantado clasificó los vídeos personalizados generados por IA por encima de los grabados por personas sin personalizar (rango medio 2,26 frente a 2,69) y el 88,4% situó algún vídeo personalizado en primer lugar, frente al 73,8% de los grabados por personas ([[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]]).
 
 La personalización también puede reunir las tres variables de quien aprende en un único flujo de trabajo en una plataforma real de segundas lenguas: [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi et al. (2026)]] combinan modelos de preferencia, competencia e implicación sobre registros de NedBox de 7.346 personas que aprenden. Ordenan los materiales con el recomendador ligero EASE (AUROC 0,955), reordenan los 10 primeros según las estimaciones de competencia de DeepIRT (mejor MCC 0,34) y filtran los ítems que un bosque de supervivencia marca como de alto riesgo de abandono (índice C 0,662). La dificultad de entrada de cada persona se fija en el nivel cuya probabilidad prevista de respuesta correcta se sitúa más cerca de 0,75.
+
+La preferencia que lee un sistema de personalización puede ser una que él mismo produjo. En dos experimentos de laboratorio con 61 estudiantes de ingeniería, la preferencia por recomendaciones similares siguió lo que se les había servido: mediana de 4,5 en la cohorte sin optimización por exactitud frente a 6,0 en las dos cohortes ordenadas por exactitud. Formular la pregunta sobre la preferencia antes y no después de la tarea también la movió, 3,0 frente a 6,0 en cohortes de 15 y 16. Un [[recommender-systems-and-learning-paths|sistema de recomendación]] que se adapta a la preferencia declarada se ajusta en parte a la exposición que él mismo creó ([[songer-choice-diversity-educational-recommender-systems-2024|Songer y Yamamoto, 2024]]).
 
 **La IA generativa reabre la cuestión de los estilos de aprendizaje sin zanjarla.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela y Kodagoda (2026)]] revisaron 41 estudios que mapeaban la IA generativa sobre VARK, Kolb, Felder-Silverman y Honey y Mumford, y encontraron que el valor reside en la flexibilidad multimodal —el mismo contenido en varios formatos a la vez— y no en ajustarse a una preferencia de estilo fija. La revisión recoge además la crítica de larga data de que las teorías de los estilos de aprendizaje carecen de evidencia empírica sólida.
 

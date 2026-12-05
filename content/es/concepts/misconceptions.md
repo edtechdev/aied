@@ -1,7 +1,7 @@
 ---
 title: Ideas erróneas sobre la IA
 created: "2026-09-28T19:11:07-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-02T12:30:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -10,10 +10,10 @@ ethics: [trust-calibration]
 audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
-translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+connected_podcasts: [confident-and-wrong-misconceptions]
+connected_videos: [ai-myths-in-education]
+connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026]
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
@@ -27,10 +27,14 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
-connected_videos: [ai-myths-in-education]
-connected_podcasts: [confident-and-wrong-misconceptions]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+translation_of: concepts/misconceptions
+source_updated: "2026-12-02T12:30:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -69,6 +73,8 @@ Una idea errónea aquí no es mera ignorancia sobre cómo funciona un modelo, si
 
 La zona gris de la integridad tiene una estructura, y no solo dos extremos. Entrevistas con 20 estudiantes, junto con sus registros de chat y documentos del curso, encontraron cinco sitios distintos donde vive la política sobre IA, desde la intención del profesorado hasta la política formal y la autopolítica del estudiantado y la práctica real, además de 23 racionalizaciones distintas en seis clases ([[student-rationalization-ai-writing|Kim et al., 2026]]). Las racionalizaciones eran ad hoc y posteriores al hecho, ensambladas para explicar un uso que ya había ocurrido y no para guiarlo. Una prohibición estricta no impidió el uso tanto como intensificó el conflicto moral en el estudiantado que quería cumplir, lo que sitúa el objetivo de la corrección en el sitio de la política y no en el enunciado de la regla.
 
+Un estudiante puede sobreestimar y subestimar la misma máquina a la vez. En grupos focales con diez estudiantes australianos de 11 a 13 años, [[mills-genai-misconceptions-middle-school-2026|Mills y Morrison]] registraron que la IA generativa se describía como una bóveda que todo lo sabe y como una búsqueda web que devuelve la fuente más crédula. Los mismos estudiantes sostenían también la creencia opuesta de que la herramienta solo puede ser tan inteligente como quien la usa, y casi ninguno nombró la fabricación cuando se les preguntó directamente por sus límites. Los relatos existentes sobre inventarios de ideas erróneas proceden en gran medida de la educación superior. La versión de secundaria básica añade un modelo de recuperación de la máquina, contra el cual una advertencia sobre la alucinación no tiene dónde engancharse.
+
 ## Mitos institucionales y públicos sobre la IA
 
 Las ideas erróneas no se limitan al estudiantado: saturan el discurso institucional y público sobre la IA que el estudiantado hereda. [[rudolph-ai-myths-critical-higher-ed|Rudolph et al. (2025)]] desmontan ocho «mitos» arraigados que moldean la política y la enseñanza de la educación superior: que la IA es genuinamente «artificial» (y no construida a partir de trabajo humano explotado), que es de verdad «inteligente» y [[agentic-ai|agéntica]], que «hará del mundo un lugar mejor» sin más problemas, que es «objetiva y sin sesgos», que Estados Unidos tiene el monopolio exclusivo como superpotencia, que no alterará el mercado laboral, que «revoluciona la [[higher-ed|educación superior]]» y que el profesorado puede detectar de forma fiable el trabajo generado por IA. Estos mitos institucionales son la fuente aguas arriba de muchas de las ideas erróneas del estudiantado documentadas más arriba, de forma más directa la [[trust|ilusión de neutralidad]] («la IA es objetiva») y la [[trust-calibration|falacia de autoridad]] («la IA es inteligente»), y la descalibración respecto a la detección que lleva al estudiantado a suponer que un uso indetectable e inverificable es seguro. Cuando el estudiantado absorbe mitos repetidos institucionalmente y actúa según ellos, corregirlos exige confrontar no solo la creencia de quien aprende, sino el discurso que la alimenta.
@@ -94,6 +100,8 @@ Las ideas erróneas pedagógicas del profesorado son la imagen especular de esto
 ## Corregir las ideas erróneas
 
 La corrección no es una revelación puntual, sino un proceso continuo de [[ai-literacy|alfabetización en IA]] que desarrolla la [[metacognition|metacognición]] y el [[self-regulated-learning|aprendizaje autorregulado]]: ayudar al estudiantado (y a las personas adultas que lo rodean) a vigilar su dependencia, a calibrar cuándo confiar en un modelo y cuándo cuestionarlo, y a ver el coste de eludir su propio [[cognitive-offloading|trabajo cognitivo]]. Como las ideas erróneas son resistentes, lo mejor es abordarlas mediante una confrontación directa con la evidencia, incluido el hallazgo de que el estudiantado a menudo *no percibe* el daño al aprendizaje del mal uso de la IA.
+
+La confrontación no es desplazamiento. Un taller de sesenta minutos cuyo segmento técnico recorrió el preentrenamiento, el ajuste fino y el aprendizaje por refuerzo dejó la creencia de recuperación donde la encontró: el 35 % de quienes respondieron seguía diciendo que ChatGPT busca en internet, frente al 36 % anterior, y el 53 % de 36 había aceptado durante la sesión que el modelo se entrena con material de internet sin intervención humana. El distractor era el que el segmento estaba diseñado para eliminar, lo que es el argumento para medir la creencia específica a ambos lados de la instrucción en lugar de inferir que una explicación correcta caló ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 **El texto de refutación es una técnica de corrección central.** Como las ideas erróneas se sostienen activamente y son resistentes, la estrategia más directa basada en la evidencia es el [[refutation-text|texto de refutación]]: un texto instruccional que enuncia la idea errónea, la refuta de forma explícita y presenta la concepción correcta. Es la misma familia de técnicas que se usa para corregir las ideas erróneas de dominio que estudia la [[learning-theories|ciencia del aprendizaje]], aplicada aquí a las creencias del estudiantado sobre la propia IA. La investigación sobre el [[refutation-text|texto de refutación]] sintetiza cómo se desarrolla esto en la [[ai-education|IA en la educación]] de tres formas complementarias:
 

@@ -1,7 +1,7 @@
 ---
 title: "Alianzas pedagógicas"
 created: "2026-09-28T18:18:41-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -9,8 +9,10 @@ assessment: [assessment]
 audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
+connected_concepts: [pedagogy, collaborative-learning, agency, self-directed-learning, curriculum-design, learning-design, assessment, authentic-assessment, teacher-role, student-engagement, student-experience, educational-policy-ai, governance, equity-in-ai-education, inclusive-learning, human-ai-collaboration, student-ai-interaction, generative-ai]
+connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-custom-gpts-sap-2026, williams-ingle-assessment-co-creation-ai-2025, matthews-five-guiding-principles-ai-sap-trust-2025, chang-co-designing-ai-youth-relational-privacy-2025, fawns-entangled-pedagogy-genai-students-2026, anastasia-shared-agency-partnership-framework-2026, maybee-disruptive-partnerships-sap-2025, student-centered-genai-responsible-framework-2026, zangari-student-created-ai-agents-codesigned-instruction-2026]
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -30,8 +32,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [pedagogy, collaborative-learning, agency, self-directed-learning, curriculum-design, learning-design, assessment, authentic-assessment, teacher-role, student-engagement, student-experience, educational-policy-ai, governance, equity-in-ai-education, inclusive-learning, human-ai-collaboration, student-ai-interaction, generative-ai]
-connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-custom-gpts-sap-2026, williams-ingle-assessment-co-creation-ai-2025, matthews-five-guiding-principles-ai-sap-trust-2025, chang-co-designing-ai-youth-relational-privacy-2025, fawns-entangled-pedagogy-genai-students-2026, anastasia-shared-agency-partnership-framework-2026, maybee-disruptive-partnerships-sap-2025, student-centered-genai-responsible-framework-2026, zangari-student-created-ai-agents-codesigned-instruction-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -79,6 +79,7 @@ La intersección entre la alianza pedagógica y la IA es uno de los hilos de má
 - **La alianza para preservar la confianza pedagógica.** Frente a la incertidumbre que impulsa la IA y a la "vergüenza por la IA", las prácticas de alianza que cultivan la *confianza pedagógica*, entendida como una relación de aprendizaje segura y recíproca, abierta a la incertidumbre y conavigada mediante el diálogo, ofrecen una vía para sostener el núcleo relacional de la educación ([[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews, 2025]]).
 - **La juventud como codesñadora de sistemas de IA.** Los enfoques de diseño participativo implican a estudiantado históricamente minorizado como socio en el diseño de los sistemas de IA que afectarán a sus aulas, y hacen aflorar sus valores y compromisos [[ethics|éticos]] ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang et al., 2025]]).
 - **Las realidades vividas del estudiantado como insumo de diseño.** Marcos como la pedagogía enredada (entangled pedagogy) iluminan las realidades complejas y desordenadas que el estudiantado atraviesa con la IA, y sostienen que las políticas y las orientaciones deberían codiseñarse con el estudiantado a la luz de sus experiencias vividas y no imponerse desde arriba ([[fawns-entangled-pedagogy-genai-students-2026|Fawns et al., 2026]]).
+- El límite de una alianza está en dónde se sitúa la autoridad interpretativa, no en cuánta voz admite. En el estudio de una universidad británica sobre IA generativa, dos embajadores estudiantiles formados ayudaron a fijar los objetivos y produjeron los primeros códigos abiertos, y por eso el límite de la evaluación emergió en los propios términos del estudiantado; después el personal académico sénior realizó la pasada deductiva que mapeó esos códigos sobre la [[self-determination-theory|teoría de la autodeterminación]], y esa pasada decidió el hallazgo principal. El informe no ofrece ninguna cifra de acuerdo entre codificadores ni ningún caso negativo. La alianza compró categorías fundamentadas y dejó el marco en manos del personal, lo que es una afirmación más estrecha que cerrar una brecha de voz ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
 
 Estos hilos comparten una afirmación central: las personas que vivirán con la [[ai-education|IA en la educación]], es decir, el estudiantado, deben participar de manera significativa en darle forma, o las herramientas, las políticas y las prácticas resultantes corren el riesgo de ser poco fiables, inequitativas o ineficaces.
 
@@ -97,7 +98,7 @@ La alianza pedagógica se relaciona con varios conceptos vecinos, pero se distin
 
 ## Temas clave de investigación
 
-- Si la alianza mejora los [[learning-gains|resultados de aprendizaje]], la [[student-engagement|implicación estudiantil]], la [[motivation|motivación]] y el sentido de pertenencia, y cómo lo hace.
+- Si la alianza mejora los [[learning-gains|resultados de aprendizaje]], la [[student-engagement|implicación estudiantil]], la [[motivation|motivación]] y un [[belonging|sentido de pertenencia]], y cómo lo hace.
 - Las condiciones relacionales (confianza, seguridad psicológica, diálogo, responsabilidad compartida) necesarias para poner en marcha las alianzas y sostenerlas.
 - Cómo la IA habilita y a la vez complica la alianza: cuando el estudiantado codiseña herramientas y políticas de IA, y cuando las narrativas deficitarias sobre la IA amenazan la confianza de la que depende la alianza.
 - La equidad en la alianza: qué estudiantes llegan a participar, qué voces se sitúan en el centro y cómo las formas de clase entera frente a las selectivas distribuyen el beneficio.

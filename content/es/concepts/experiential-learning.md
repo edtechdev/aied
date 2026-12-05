@@ -1,13 +1,15 @@
 ---
 title: Aprendizaje experiencial
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T12:18:03-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
+connected_concepts: [active-learning, project-based-learning, embodied-learning, simulation, educational-robotics, higher-ed, learning-theories, pedagogy, virtual-and-augmented-reality, reflection]
+connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-counter-learner-groupthink-2025, workforce-readiness-smart-manufacturing-wrl-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, genai-cybersecurity-ocr-multimodal-instruction-2025, bots-blocks-project-based-robotics-education-2026, edusim-llm-robotic-simulation-education-2026, white-wu-robotics-ai-education-2026, ai-lms-middle-school-longitudinal, li-ai-science-situated-learning-teachers-2025, ai-personas-fieldwork-experiential-learning-2026, hands-on-learning-necessity-age-of-ai-review-2026, shi-genai-experiential-learning-management-education-2026, gelli-experiential-language-learning-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, metacognitive-awareness-experiential-vs-instructional, yusuf-service-learning-mapping-2026]
 translation_of: concepts/experiential-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -23,8 +25,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [active-learning, project-based-learning, embodied-learning, simulation, educational-robotics, higher-ed, learning-theories, pedagogy, virtual-and-augmented-reality, reflection]
-connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-counter-learner-groupthink-2025, workforce-readiness-smart-manufacturing-wrl-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, genai-cybersecurity-ocr-multimodal-instruction-2025, bots-blocks-project-based-robotics-education-2026, edusim-llm-robotic-simulation-education-2026, white-wu-robotics-ai-education-2026, ai-lms-middle-school-longitudinal, li-ai-science-situated-learning-teachers-2025, ai-personas-fieldwork-experiential-learning-2026, hands-on-learning-necessity-age-of-ai-review-2026, shi-genai-experiential-learning-management-education-2026, gelli-experiential-language-learning-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, metacognitive-awareness-experiential-vs-instructional, yusuf-service-learning-mapping-2026]
 ---
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
@@ -34,7 +34,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 - El ciclo de Kolb describe el aprendizaje haciendo: experiencia concreta, reflexión, observación, conceptualización y, después, experimentación activa. Piense en una destreza que haya aprendido de verdad. ¿Siguió ese bucle, y podría una clase expositiva por sí sola haber producido la misma profundidad?
 - El aprendizaje experiencial suele ser la opción por defecto en la educación en IA, ciberseguridad y robótica, donde el estudiantado aprende trabajando con herramientas reales. ¿Cuál es el argumento de que la práctica aplicada y manual cierra la brecha entre teoría y práctica que dejan abierta las clases expositivas?
-- Algunos enfoques experienciales usan ahora asistentes de IA dentro de laboratorios virtuales y robots simulados. Cuando la «experiencia» en sí es simulada o asistida por IA, ¿sigue siendo genuinamente experiencial, o cambia lo que se aprende al faltar consecuencias reales?
+- Algunos enfoques experienciales usan ahora asistentes de IA dentro de [[virtual-labs|laboratorios virtuales]] y robots simulados. Cuando la «experiencia» en sí es simulada o asistida por IA, ¿sigue siendo genuinamente experiencial, o cambia lo que se aprende al faltar consecuencias reales?
 - ¿Cuándo ha visto que «aprender haciendo» no produzca aprendizaje? ¿Qué condiciones —la reflexión, la retroalimentación, un problema real— parecen necesarias para que la experiencia realmente enseñe?
 
 ## Introducción
@@ -55,6 +55,8 @@ El aprendizaje experiencial está estrechamente relacionado con el [[active-lear
 ## Dos formas de aprendizaje práctico en un currículo apoyado por IA
 
 Una revisión temática de 32 estudios revisados por pares sobre aprendizaje práctico en la [[design-education|educación en diseño]] apoyada por IA ([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu y Zhu, 2026]]) sostiene que la IA reorganiza y no sustituye el aprendizaje experiencial, y traza una distinción que otras fuentes tienden a colapsar: el *aprendizaje práctico corporeizado*, que depende de la acción corporal, las herramientas y los materiales, y el *aprendizaje práctico cognitivo*, que se desarrolla mediante la operación continuada, el juicio y el ajuste de salidas generadas por IA. Ambos recorren el mismo ciclo de acción–retroalimentación–reflexión–refinamiento, pero obtienen la retroalimentación de fuentes distintas —la resistencia material del mundo real en el primer caso, los resultados lingüísticos y visuales en el segundo—, por lo que no deben tratarse como equivalentes ni como sustitutos. La advertencia de la revisión es que la eficiencia de la generación puede comprimir la fase exploratoria: varios de los estudios incluidos informan de una reducción del bocetado exploratorio y del ensayo y error gradual, de modo que más iteraciones facilitadas por la IA no implican necesariamente mayor profundidad iterativa, y el estudiantado puede perderse los encuentros con el fracaso y con las restricciones materiales que hacen educativa la práctica manual. En consonancia con esto, [[prompt-engineering|la ingeniería de prompts]] por sí sola no elevó la [[creativity|creatividad]] en los trabajos revisados, mientras que las operaciones de varios pasos (generar, modificar, seleccionar) sí lo hicieron, situando de nuevo el aprendizaje en el juicio de quien aprende y no en la generación.
+
+Ese orden se mantiene cuando el constructo es la empatía: entre tres formas de enseñarla a estudiantes de máster, el juego de roles real con sillas de ruedas y trajes de envejecimiento produjo la mayor ganancia antes y después, la realidad virtual quedó después y un ejercicio puramente dialógico con una persona de ChatGPT quedó en último lugar ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński et al. (2026)]]). El tiempo de exposición cayó en el mismo orden, lo que los autores reconocen que deja la comparación confundida.
 
 El aprendizaje experiencial conecta con el [[active-learning|aprendizaje activo]], el [[project-based-learning|aprendizaje por proyectos]], el [[embodied-learning|aprendizaje corporeizado]], la [[simulation|simulación]], la [[educational-robotics|robótica educativa]] y la formación profesional de [[higher-ed|educación superior]].
 

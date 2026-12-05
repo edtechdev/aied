@@ -1,15 +1,17 @@
 ---
 title: "Transferencia del aprendizaje"
 created: "2026-09-28T20:20:21-04:00"
-updated: "2026-11-29T15:38:38-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
 technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
+connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
+connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026]
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -21,8 +23,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
-connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -105,6 +105,10 @@ Esto se alinea con la investigación sobre [[intelligent-tutoring|tutoría con I
 4. **Remediación de habilidades:** ¿pueden las sesiones explícitas de práctica «sin IA» revertir la dependencia de la herramienta?
 
 La cuestión de la escala temporal tiene ahora una formalización. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] denomina «desvanecimiento cognitivo» al intervalo posterior a la retirada y le atribuye cuatro resultados candidatos: rebote elástico, meseta parcial, andamiaje latente y recuperación excesiva. La reversibilidad, sostiene el artículo, es lo que determina la gravedad, y propone un protocolo preregistrable de tres brazos y veintidós semanas para medirla. Los estudios anteriores probaron la transferencia horas después de que terminara la asistencia, así que las semanas posteriores son la parte de la primera pregunta abierta que sigue genuinamente sin medir.
+
+La brecha tampoco se limita a los estudios anteriores. Una revisión de 41 estudios ESL/EFL sobre escritura académica asistida por IA generativa encontró uno, Tekir, que usó pruebas posteriores diferidas para comprobar si las ganancias reflexivas persistían, y ninguno que demuestre ganancias que sobrevivan a la retirada de la herramienta. Ningún otro de los estudios incluidos vuelve a los mismos escritores una vez que el modelo desaparece, así que en este dominio el intervalo posterior a la retirada no está medido de forma escasa, sino sin medir ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo y Ithindi, 2026]]).
+
+La transferencia entre lenguas es la forma más débil del registro. En un estudio de [[english-education|EAP]] de quince semanas en Arabia Saudí, la afirmación de que las estrategias argumentativas pasaban al árabe se apoyaba en 18 segmentos autodeclarados de 330 reflexiones codificadas, y no se ejecutó ninguna tarea de argumentación en la primera lengua para comprobarlo; los mismos registros que aportaron la evidencia también aportaron la instrucción de reflexionar. La transferencia autodeclarada es una afirmación sobre lo que quien aprende cree que hizo, y no puede separar la generalización de un estudiante que aprende qué debe contener una reflexión ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ### Conexiones con conceptos relacionados
 

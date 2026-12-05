@@ -1,24 +1,30 @@
 ---
 title: Función ejecutiva
 created: "2026-11-12T22:30:00-05:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-04T18:30:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [research-methods-aied]
 contributors: [editor]
-translation_of: concepts/executive-function
-source_updated: "2026-11-24T08:05:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [metacognition, cognitive-offloading, self-regulated-learning, cognitive-psychology, developmental-psychology, special-education, neurodiversity, scaffolding, assistive-technology, conversational-ai, generative-ai, teacher-role, higher-ed, k-12, longitudinal-research]
 connected_articles: [genai-reliance-executive-functioning-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sidorkin-extended-executive-cognition-2025, wilder-adhd-ai-interview-eye-tracking-2025, ayasrah-executive-function-learning-difficulties-scale-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, sharma-chatgpt-dependency-executive-dysfunction-stress-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, papasideri-cognitive-offloading-genai-narrative-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, le-cunff-neurodivergent-students-genai-higher-ed-2027]
-connected_videos: [why-students-use-ai]
 connected_notebooks:
+  - title: "Executive function"
+    url: https://notebooklm.link.google/Q0iPRc8FGXFu
+connected_videos: [why-students-use-ai]
+translation_of: concepts/executive-function
+source_updated: "2026-12-04T18:30:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -74,11 +80,15 @@ El estudio de [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder y Stratchan]] 
 
 El resultado advierte contra tratar la función ejecutiva como una sola cosa. El cambio de tarea predijo el desempeño en una situación social exigente. La inhibición y la regulación autoinformada no. La muestra era pequeña y el análisis de niveles agrupó tres niveles, así que es una señal y no un efecto asentado.
 
+Niños y adultos a quienes se dio una tarea idéntica con ChatGPT difirieron en cómo se implicaban sus redes de control: el acoplamiento entre las redes frontoparietal y de saliencia era más fuerte en los adultos y solo allí seguía la creatividad, aunque la creatividad medida fuera del escáner era similar en ambos grupos ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]). Una puntuación de tarea puede situarse en el mismo nivel en distintas edades mientras la maquinaria ejecutiva que la sostiene todavía se está formando.
+
 ## Apoyo, adaptación y marco ético
 
 La revisión de [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep, Ghosh y Natoli]] de 28 estudios sobre IA para estudiantes universitarios con TDAH trata la tecnología como una brecha de apoyo y no como una brecha diagnóstica. Las herramientas van de clasificadores explicables a planificadores adaptativos y agentes conversacionales. La revisión informa tanto de promesas como de un límite: un modelo pupilométrico alcanzó un AUROC de 0,856, mientras que un clasificador SVM alcanzó una exactitud de 66,1 a 68,8 por ciento, por debajo de lo que exigiría un uso clínico.
 
 Su discusión ética se generaliza más allá del TDAH. La adaptación, la privacidad, el consentimiento y la dependencia excesiva pertenecen a la misma pregunta. Una herramienta que compensa bien puede eliminar la práctica que habría construido la capacidad, y quien es menos capaz de juzgar ese intercambio suele ser precisamente quien más necesita la compensación. Eso es un argumento para emparejar el apoyo con trabajo sin ayuda periódico, no para negar el apoyo.
+
+El marco de la adaptación rara vez llega a la interfaz, aunque la interfaz fija la demanda. Estudiantes neurodivergentes que hacían resúmenes en Copilot describieron las sesiones largas como «una pesadilla de desplazamiento» y perdían el hilo de lo que contenía cada hilo de conversación, una fricción que nombraron como un fallo de diseño que los penalizaba y no como un déficit personal ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett y Compton (2027)]]). Conservar el lugar propio entre hilos es una tarea de la memoria de trabajo, y una interfaz que la deja en manos de quien aprende le cobra la arquitectura de la plataforma.
 
 ## Hacia dónde va el constructo
 

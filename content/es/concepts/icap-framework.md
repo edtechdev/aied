@@ -1,15 +1,17 @@
 ---
 title: Marco ICAP
 created: "2026-09-28T18:22:28-04:00"
-updated: "2026-11-15T10:15:41-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
 pedagogy: [active-learning, cognitive-psychology, collaborative-learning, learning-theories]
 technology: [educational-nlp, learning-analytics]
 confidence: high
+connected_concepts: [active-learning, collaborative-learning, student-engagement, learning-analytics, constructivist, learning-design, metacognition, ai-literacy, human-in-the-loop-ai, limitations-in-aied-research]
+connected_articles: [icap-cognitive-engagement-llm-agents, hingle-collaborative-ai-literacy-2025, interactive-learning-dashboards-engagement, multimodal-learning-genai, llm-facilitation-timing-online-discussions, adaptive-scaffolding-cognitive-engagement-its, cogevolution-student-cognitive-evolution-agent-2026, assessing-student-drive-framework-2025]
 translation_of: concepts/icap-framework
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -17,8 +19,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [active-learning, collaborative-learning, student-engagement, learning-analytics, constructivist, learning-design, metacognition, ai-literacy, human-in-the-loop-ai, limitations-in-aied-research]
-connected_articles: [icap-cognitive-engagement-llm-agents, hingle-collaborative-ai-literacy-2025, interactive-learning-dashboards-engagement, multimodal-learning-genai, llm-facilitation-timing-online-discussions, adaptive-scaffolding-cognitive-engagement-its, cogevolution-student-cognitive-evolution-agent-2026, assessing-student-drive-framework-2025]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -71,6 +71,8 @@ Aunque ICAP describe una jerarquía, el cambio más trascendental para el aprend
 
 La parte de «ganancias más fuertes» de esa afirmación es una inferencia a partir del marco y no una comparación que la revisión realizara. La revisión de nueve estudios que la sustenta (2015–2023) cuenta cuántas intervenciones *incluían* cada modo (9 pasivas, 5 activas, 7 constructivas, 8 interactivas), no informa de ningún tamaño de efecto por modo y señala que ningún estudio incluido se basó en un solo modo, así que nada en ella aísla el salto Activo→Constructivo ([[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]). El ordenamiento es de Chi; lo que la revisión añade es que los profesionales combinan modos en lugar de elegir uno.
 
+Un estudio de 24 semanas con 347 candidatos de IELTS en una plataforma de escritura con IA generativa codificó 2.077 episodios de retroalimentación-revisión y encontró un umbral donde la jerarquía predice un gradiente. El modo pasivo fue el modal con un 48,68% y el interactivo el más raro con un 4,62%, pero los perfiles que contenían construcción generada por quien aprende crecieron 0,107 puntos de banda por semana frente a 0,02 en la referencia dominada por lo pasivo, mientras que el interactivo alto (0,152) y el activo-constructivo (0,131) eran estadísticamente indistinguibles (Δ = 0,021, p ajustada por Holm = 0,85). Por encima de lo constructivo el modo dejó de predecir el crecimiento: lo que separaba los perfiles era quién producía el argumento nuevo ([[zhang-genai-feedback-l2-writing-icap-2027|Zhang et al., 2027]]).
+
 ### ICAP como señal de andamiaje adaptativo en un STI
 
 Los modos de ICAP pueden operacionalizarse como *estados objetivo* entre los que un [[intelligent-tutoring|tutor adaptativo]] elige para andamiar la implicación cognitiva a partir de un [[student-modeling|modelo del estudiante]] en evolución. En un STI de lógica, [[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi et al.]] eligieron dinámicamente entre un modo *Activo* de ejemplo resuelto «Guiado» y un modo *Constructivo* de ejemplo «Con errores». Al comparar el Seguimiento del Conocimiento Bayesiano (BKT) con el [[reinforcement-learning|Aprendizaje por Refuerzo]] Profundo (DRL) y una línea base no adaptativa con 113 estudiantes, ambas políticas adaptativas mejoraron el rendimiento en el postest, pero de forma diferenciada: el BKT dio las mayores ganancias a quienes tenían menos conocimiento previo (ayudándoles a ponerse al día), mientras que el DRL produjo las puntuaciones más altas en el postest entre quienes tenían más conocimiento previo. Es una demostración concreta de que *personalizar* eficazmente el modo ICAP de un tutor inteligente depende de modelar el conocimiento actual de quien aprende, y de que ningún modo ni método adaptativo único sirve para todo el estudiantado. Conecta la jerarquía de ICAP directamente con el diseño de [[adaptive-learning|aprendizaje adaptativo]] y de [[knowledge-tracing|seguimiento del conocimiento]].
@@ -82,6 +84,12 @@ Más allá de seleccionar modos de tarea, ICAP se ha integrado directamente en e
 ### ICAP ancla la evaluación de la interacción reflexiva con IA generativa
 
 El énfasis de ICAP en una implicación generativa y a nivel de proceso lo han adoptado marcos de evaluación que valoran *cómo* aprende el estudiantado con IA generativa. [[assessing-student-drive-framework-2025|El marco DRIVE]] alinea explícitamente su constructo central —la interacción reflexiva profunda con la salida de la IA generativa— con el tipo de implicación generativa que ICAP identifica como conducente a un aprendizaje más profundo, y lo usa para distinguir el consumo superficial del retrabajo reflexivo y esforzado del contenido generado por IA. Esto sitúa a ICAP como ancla teórica para diseñar y medir interacciones de aprendizaje significativas con [[generative-ai|IA generativa]] en lugar de limitarse a registrar su uso.
+
+### ICAP como menú ordenado de opciones instruccionales
+
+ICAP también puede ordenar la *instrucción* y no solo la actividad de aprendizaje. En un ensayo aleatorizado de un semestre en un curso de programación de primer año, se construyeron cuatro enfoques para enseñar a formular prompts de IA generativa orientados al aprendizaje en niveles ascendentes de ICAP: un recordatorio pasivo de dos frases, lecturas pasivas de escenarios con [[worked-examples|ejemplos resueltos]], selección activa de cada componente del prompt entre tres opciones, y selección y escritura constructivas con retroalimentación automatizada. Los 1.024 estudiantes asignados a ellos mostraron ganancias inmediatas en la calidad de los prompts que subían de forma monótona con el nivel diseñado, de 8 puntos porcentuales tras el recordatorio a 39, 45 y 51. El mismo orden se mantuvo en un postest de fin de semestre seis semanas después (6, 15, 17 y 24 puntos) ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Las condiciones 3 y 4 no difirieron, así que el paso constructivo compró durabilidad y no una ganancia inmediata mayor.
+
+Los autores son cuidadosos con la inferencia, y la cautela es la parte útil. Las condiciones también difirieron en duración, de una mediana de 0,89 a 36,92 minutos, y en cuánto del marco de seis componentes veía el estudiantado; controlar por tiempo en la tarea dejó las diferencias esencialmente intactas y el tiempo no predijo las ganancias diferidas, pero no se recogió ninguna comprobación directa de la manipulación. Las cuatro condiciones se leen por tanto mejor como opciones instruccionales completas con costes realistas (la elección a la que se enfrenta de verdad quien enseña) que como cuatro niveles aislados de una variable psicológica. Es una afirmación más estrecha que la hipótesis de ordenación de ICAP y una más utilizable.
 
 ## Implicaciones para el diseño y la investigación
 

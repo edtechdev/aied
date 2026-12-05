@@ -1,14 +1,16 @@
 ---
 title: Resolución de problemas
 created: "2026-09-28T19:10:59-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-11-30T07:07:31-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
+connected_concepts: [critical-thinking, computational-thinking, collaborative-learning, problem-based-learning, inquiry-based-learning, creativity, scaffolding, self-regulated-learning, cognitive-psychology]
+connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026]
 translation_of: concepts/problem-solving
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T07:07:31-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,8 +30,6 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [critical-thinking, computational-thinking, collaborative-learning, problem-based-learning, inquiry-based-learning, creativity, scaffolding, self-regulated-learning, cognitive-psychology]
-connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -62,6 +62,8 @@ En el lado de la medición, [[llm-computational-thinking-physics-2026|los LLM pu
 ### Cómo ayuda y cómo obstaculiza la IA
 
 El doble carácter de la IA para la resolución de problemas es consistente entre los estudios. Del lado de la ayuda, los [[conversational-ai|chatbots]] superan a los motores de búsqueda en el planteamiento de problemas al mejorar la calidad de las preguntas e integrar redes cognitivas; los andamiajes adaptativos mejoran el rendimiento; y los diseños colaborativos con IA elevan tanto las puntuaciones de [[critical-thinking|pensamiento crítico]] como las de resolución de problemas mientras el estudiantado sigue siendo el principal responsable de las decisiones. Del lado del obstáculo, la delegación excesiva reduce la implicación reguladora, la retroalimentación directa sin reflexión fomenta una adopción pasiva, y la dependencia intensa de la IA para construir consenso amenaza el desarrollo de habilidades interpersonales y la [[motivation|motivación intrínseca]]. Cabe destacar que [[genai-feedback-design-multisite-experiment|un experimento aleatorizado multisitio]] encontró que los diseños de retroalimentación reflexiva e híbrida superaron a la [[ai-feedback-quality|retroalimentación directa de la IA]] en la transferencia diferida y sin IA, evidencia de que el valor educativo de la IA depende menos del acceso que de preservar la [[agency|agencia del estudiantado]], el [[evaluative-judgment|juicio evaluativo]] y la propiedad del trabajo durante la revisión. Entre los principios de diseño que emergen de la literatura están priorizar la tensión dialógica sobre la eficiencia sin fricción, habilitar la corregulación proactiva y mantener el andamiaje metacognitivo y la supervisión con la «mente en el bucle».
+
+La pregunta de si ayuda o estorba no es una sola pregunta. En 94 estudios sobre instrucción basada en LLM, el uso con envoltorio pedagógico representó el 71,05% de los 38 estudios bien estructurados y el 71,43% de los 56 mal estructurados, así que el envoltorio no distingue entre ambos tipos; lo que queda fuera de él sí lo hace. Los chatbots de propósito general aparecieron en el 26,32% de los estudios bien estructurados y en el 3,57% de los mal estructurados, mientras que la producción [[multimodal|multimodal]] y los enfoques multiagente, de simulación o de juego de roles fueron en la dirección contraria, con un 0,00% y un 2,63% frente a un 12,50% cada uno. El modo de fallo sigue a la estructura: sustitución donde una respuesta generada puede comprobarse contra un estándar, y acumulación donde no puede ([[liu-instructional-problem-solving-llm-review-2027|Liu et al., 2027]]).
 
 ### Implicaciones
 

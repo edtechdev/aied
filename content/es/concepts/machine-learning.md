@@ -4,9 +4,11 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-09-28T20:20:21-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-30T07:47:13-05:00"
+connected_concepts: [student-modeling, learning-analytics, intelligent-tutoring, adaptive-learning, personalized-learning, reinforcement-learning, generative-ai, llm]
+connected_articles: [at-risk-students-ml-prediction, trace-course-grade-prediction-2026, precision-education-student-digital-twins-2026, sc2r-counterfactual-recourse-educational-2026, interactive-online-learning-ai-2025, adaptive-scaffolding-cognitive-engagement-its, pedagogical-safety-rl, automated-online-exam-proctoring-decade-review-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, bird-multimodal-educational-literature-2026, razavi-powers-item-difficulty-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, culturally-aware-student-stress-chatbot-2026, synthetic-educational-data-structural-fidelity-2026]
 translation_of: concepts/machine-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -18,8 +20,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [student-modeling, learning-analytics, intelligent-tutoring, adaptive-learning, personalized-learning, reinforcement-learning, generative-ai, llm]
-connected_articles: [at-risk-students-ml-prediction, trace-course-grade-prediction-2026, precision-education-student-digital-twins-2026, sc2r-counterfactual-recourse-educational-2026, interactive-online-learning-ai-2025, adaptive-scaffolding-cognitive-engagement-its, pedagogical-safety-rl, automated-online-exam-proctoring-decade-review-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, bird-multimodal-educational-literature-2026, razavi-powers-item-difficulty-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, culturally-aware-student-stress-chatbot-2026, synthetic-educational-data-structural-fidelity-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -60,6 +60,8 @@ Una aplicación distinta es la supervisión automatizada de exámenes. Los siste
 ## Límites y preocupaciones éticas
 
 La literatura sintetizada es franca sobre los límites del aprendizaje automático. Las ganancias suelen proceder de datos de [[benchmark|referencia]] o de una sola institución y pueden no generalizarse sin reentrenamiento; [[sc2r-counterfactual-recourse-educational-2026|SC2R]] y [[trace-course-grade-prediction-2026|TRACE]] lo reconocen. Los modelos predictivos entrenados con calificaciones históricas pueden codificar sesgos sistémicos, y las puntuaciones de riesgo aplicadas a datos sensibles del estudiantado plantean preocupaciones de [[privacy|privacidad]] y [[equity-in-ai-education|equidad]] que exigen [[governance|gobernanza]] y [[human-in-the-loop-ai|supervisión humana]]. La interpretabilidad es una tensión recurrente: las políticas de [[reinforcement-learning|RL]] pueden superar a las heurísticas interpretables y seguir siendo opacas. Y el [[pedagogical-safety-rl|hackeo de la recompensa]] muestra que un sistema de aprendizaje automático puede ser mediblemente exitoso y pedagógicamente dañino, que es por lo que importan las restricciones arquitectónicas de seguridad y la infraestructura de auditoría.
+
+- **En la selección, la decisión histórica es la etiqueta.** Un modelo entrenado con resultados de admisión pasados aprende las preferencias del comité y no el mérito: en el modelo de admisión a posgrado de Li et al., la media acumulada de calificaciones fue el predictor más influyente, mientras que la experiencia en investigación y las puntuaciones TOEFL aportaron comparativamente poco, de modo que el algoritmo reprodujo una ponderación institucional y la devolvió como una puntuación neutral. La exactitud frente a esa etiqueta es, por tanto, una cuestión de [[assessment-validity|validez]] antes que de sesgo: un clasificador que acierta el 87-89 % de las veces puede distribuir sus errores de forma desigual y seguir siendo exacto según el único objetivo que se le dio ([[civan-ai-higher-education-admissions-review-2026|Civan, 2026]]).
 
 La práctica de validación es otra fuente de exceso de confianza. [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan y Carvalho (2025)]] muestran que los modelos de seguimiento del conocimiento (BKT, BKT con olvido, AFM) parecen capturar tendencias de aprendizaje cuando se ajustan retrospectivamente a todas las sesiones disponibles, pero bajo una **validación cruzada basada en el tiempo (walk-forward)** —entrenar con sesiones anteriores para predecir las posteriores, reflejando el despliegue real— sobreestiman el rendimiento futuro, pasan por alto el [[retrieval-spacing-interleaving|efecto de espaciamiento]] y ordenan mal las condiciones de práctica; los modelos sin olvido incluso igualaron a los aumentados con olvido, lo que indica que el olvido se absorbía en otros parámetros en lugar de aprenderse. Cuando las distribuciones de entrenamiento y despliegue están separadas en el tiempo —lo habitual en datos longitudinales de estudiantado—, un buen ajuste en muestra o retrospectivo no garantiza la validez predictiva.
 

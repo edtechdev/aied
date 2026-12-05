@@ -1,7 +1,7 @@
 ---
 title: Educación en ciencias sociales
 created: "2026-11-17T15:00:00-05:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -10,17 +10,21 @@ level: [higher ed]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
-translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [discipline-specific-aied, humanities-education, stem-education, business-education, civic-and-political-education, environmental-education, assessment-validity, research-methods-aied]
 connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, csaszar-ai-management-education-2026, espino-ai-business-education-review-2026, drummond-genai-business-schools-framework-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, daniel-ai-sustainability-scoping-review-2026, aied-carbon-footprint-reporting, ai-assisted-inquiry-ssi-climate, hawkins-feedback-literacy-ai-essay-writing, critical-genai-use-predictors, student-genai-use-views-writing, wells-genai-research-assistant-sociology-2026, farazouli-navigating-uncertainty-teachers-genai-2026, richmond-nicholls-genai-psych-feedback-ai-literacies, ai-tutor-statistical-programming-adoption-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, adaptive-virtual-patient-psychotherapy-training, burke-ai-proliferation-college-students-replication-2026, baudin-ai-generated-mcq-psychology-exams-2025, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, dixon-buchmann-llm-reliability-sociology-quiz-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, garcia-alonso-chatgpt-acceptance-social-science-students-2024]
+translation_of: concepts/social-sciences-education
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -60,7 +64,7 @@ La lectura honesta es que este conjunto sabe más sobre cómo se usa la IA en su
 
 ## Dónde el conjunto es escaso
 
-**Psicología: muestreada con más frecuencia de la que se estudia.** La disciplina tiene ahora su propia página, [[psychology-education|educación en psicología]], porque reúne más evidencia a nivel de curso que el resto del conjunto combinado. Lo que sigue es el resumen a nivel de conjunto y la razón de su existencia. La mayor parte de la evidencia sobre psicología proviene de estudios que reclutan estudiantes de psicología como participantes accesibles en lugar de examinar el currículo de psicología. Cuatro excepciones miran el curso mismo. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond y Nicholls]] sustituyeron la evaluación entre pares en una «tarea de medios» de segundo año de psicología por ChatGPT, en una tarea que convierte un artículo publicado en una nota de prensa y un vídeo. [[ai-tutor-statistical-programming-adoption-2026|Préau y colaboradores]] desplegaron «R-Tutor» a lo largo de un curso semestral de programación en R para estudiantes de grado de psicología en Tubinga, preregistrado y longitudinal.
+**Psicología: muestreada con más frecuencia de la que se estudia.** La disciplina tiene ahora su propia página, [[psychology-education|educación en psicología]], porque reúne más evidencia a nivel de curso que el resto del conjunto combinado. Lo que sigue es el resumen a nivel de conjunto y la razón de su existencia. La mayor parte de la evidencia sobre psicología proviene de estudios que reclutan estudiantes de psicología como participantes accesibles en lugar de examinar el currículo de psicología. Cuatro excepciones miran el curso mismo. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond y Nicholls]] sustituyeron la evaluación entre pares en una «tarea de medios» de segundo año de psicología por ChatGPT, en una tarea que convierte un artículo publicado en una nota de prensa y un vídeo. [[ai-tutor-statistical-programming-adoption-2026|Préau y colaboradores]] desplegaron «R-Tutor» a lo largo de un curso semestral de programación en R para [[undergraduate-education|estudiantes de grado]] de psicología en Tubinga, preregistrado y longitudinal.
 
 Otras dos pruebas examinan qué sabe el estudiantado de psicología y cómo juzga. [[mental-health-literacy-students-llms-2026|Richter y colaboradores]] presentaron 30 afirmaciones sobre salud mental a 150 estudiantes de psicología y a cuatro LLM en 80 ejecuciones cada uno. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed y colaboradores]] probaron si la alfabetización en IA predice el juicio ético aplicado en 531 estudiantes de grado, con seis viñetas.
 

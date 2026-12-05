@@ -1,16 +1,14 @@
 ---
 title: Desarrollo y preparación profesional
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, professional-training]
 level: [higher ed, adult learning]
 confidence: high
-translation_of: concepts/career-development-and-readiness
-source_updated: "2026-11-29T08:05:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+connected_concepts: [professional-training, ai-literacy, self-efficacy, motivation, anxiety-and-stress, higher-ed, student-experience, well-being, student-support-and-success]
+connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-employer-responses-genai-2026, ai-literacy-graduate-employability-2026, mccorkle-aligned-genai-course-policy-2025, wang-career-adapt-abilities-ai-anxiety-english-2026, ai-literacy-career-adaptability-business-2026, calle-martinez-chatgpt-employability-soft-skills-2026, ithaka-sr-ai-skills-college-graduates-2026, workforce-readiness-smart-manufacturing-wrl-2026, ai-engineering-computing-workforce-grey-literature-2026, post-covid-ict-career-aspirations, kim-ai-anxiety-comprehensive-analysis, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, ai-attitude-latent-profiles-career-development-2026, sadik-ai-ready-engineering-talent-faculty-2026, kong-ai-employability-cognitive-engagement-2026, nyale-ai-integrated-workplaces-digital-capability-2026, lu-career-cognitions-genai-exploration-2026, meletiadou-ai-interview-agents-employability-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -20,8 +18,14 @@ ai_assist:
     role: translation
     date: "2026-10-04"
     agent: hermes-agent
-connected_concepts: [professional-training, ai-literacy, self-efficacy, motivation, anxiety-and-stress, higher-ed, student-experience, well-being, student-support-and-success]
-connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-employer-responses-genai-2026, ai-literacy-graduate-employability-2026, mccorkle-aligned-genai-course-policy-2025, wang-career-adapt-abilities-ai-anxiety-english-2026, ai-literacy-career-adaptability-business-2026, calle-martinez-chatgpt-employability-soft-skills-2026, ithaka-sr-ai-skills-college-graduates-2026, workforce-readiness-smart-manufacturing-wrl-2026, ai-engineering-computing-workforce-grey-literature-2026, post-covid-ict-career-aspirations, kim-ai-anxiety-comprehensive-analysis, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, ai-attitude-latent-profiles-career-development-2026, sadik-ai-ready-engineering-talent-faculty-2026, kong-ai-employability-cognitive-engagement-2026, nyale-ai-integrated-workplaces-digital-capability-2026, lu-career-cognitions-genai-exploration-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+translation_of: concepts/career-development-and-readiness
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -55,7 +59,7 @@ Las afirmaciones sobre la preparación que ignoran la [[deskilling|pérdida de h
 - **Quienes emplean responden a la señal, no solo a la lista de habilidades.** [[boyd-swan-employer-responses-genai-2026|Boyd-Swan y Reynolds (2026)]] aleatorizaron a unos 1.750 profesionales estadounidenses de contratación entre dos encuadres del [[student-ai-interaction|uso de la IA por parte del estudiantado]] antes de que valoraran currículos por lo demás similares. Enmarcar la IA como herramienta de asistencia solo elevó moderadamente la preocupación y no penalizó a quienes solicitaban; enmarcarla como sustituto del esfuerzo y la capacidad del estudiantado redujo la probabilidad de entrevista y, de forma más marcada, la disposición a negociar el salario, con penalizaciones mayores para quienes tenían notas medias más altas. Ambos grupos de tratamiento señalaron las pruebas presenciales como el remedio que los tranquilizaba, lo que hace que la preparación dependa de si una credencial sigue aportando evidencia que quienes emplean acepten.
 - **Los filtros de contratación sin IA dejan de certificar lo que el trabajo exige.** En entrevistas con 23 estudiantes y recién graduados de ingeniería en India, todos salvo uno usaron IA para prepararse para pruebas de colocación que la excluían, mientras que quienes se graduaban describían lugares de trabajo que esperaban IA desde el primer día, de modo que, según la teoría de la señalización, una CGPA obtenida con ayuda de IA ya no separa a los candidatos por coste ([[ai-free-gates-engineering-students-india-2026|Goutham y Gu (2026)]]).
 - **La política de curso como decisión sobre competencias laborales.** El caso de diseño de [[mccorkle-aligned-genai-course-policy-2025|McCorkle (2025)]] hace explícito el compromiso a nivel de tarea: para cada paso de un proyecto de semestre, el profesorado empareja una competencia laboral emergente en [[generative-ai|IA generativa]] (prompting para objetivos, generación de imágenes, escritura de guiones, narración con [[speech-and-voice-technologies|texto a voz]]) con la necesidad de evaluar una habilidad fundacional, y permite la IA solo cuando gana la competencia. Es una forma concreta de incorporar a las tareas existentes las habilidades de flujo de trabajo que valoran quienes emplean ([[prompt-engineering|ingeniería de prompts]], evaluación de la salida de un [[llm|LLM]]) en lugar de añadir un curso aparte sobre IA.
-- **El trabajo de empleabilidad ya pasa por ChatGPT.** [[loidl-chatgpt-career-development-2026|Loidl, Cao y Huang (2026)]] encuestaron a 102 estudiantes de grado de una universidad R1 del Medio Oeste y encontraron que alrededor del 81% había usado ChatGPT para actividades relacionadas con la empleabilidad en los 12 meses anteriores. Los currículos encabezaron la lista con un 52,94%, seguidos de la comunicación en el trabajo (38,24%) y las cartas de presentación (35,29%). Las entrevistas leen ese uso como un trabajo de adaptación y ensayo más que de externalización, así que la preparación profesional tiene que construirse sobre una preparación que la herramienta ya media, y no solo sobre las capacidades que persiguen los marcos de preparación profesional.
+- **El trabajo de empleabilidad ya pasa por ChatGPT.** [[loidl-chatgpt-career-development-2026|Loidl, Cao y Huang (2026)]] encuestaron a 102 [[undergraduate-education|estudiantes de grado]] de una universidad R1 del Medio Oeste y encontraron que alrededor del 81% había usado ChatGPT para actividades relacionadas con la empleabilidad en los 12 meses anteriores. Los currículos encabezaron la lista con un 52,94%, seguidos de la comunicación en el trabajo (38,24%) y las cartas de presentación (35,29%). Las entrevistas leen ese uso como un trabajo de adaptación y ensayo más que de externalización, así que la preparación profesional tiene que construirse sobre una preparación que la herramienta ya media, y no solo sobre las capacidades que persiguen los marcos de preparación profesional.
 - **El asesoramiento profesional con LLM arrastra un contexto occidental por defecto.** Preguntados por lo que exigen los empleos de informática de nivel inicial en diez países africanos, seis modelos reconocieron los ecosistemas locales, las necesidades lingüísticas y las políticas nacionales solo el 35,4% de las veces, de modo que el consejo técnico se transfiere y el contexto no ([[eze-llm-career-guidance-african-computing-2026|Eze, Lunn y Berhane, 2026]]).
 - **El modo de uso reorganiza lo que el estudiantado considera empleabilidad.** En ocho grupos focales de una universidad de Madrid (30 estudiantes), quienes usaban ChatGPT atribuían eficiencia, filtrado de las sugerencias de la IA y refinamiento de la salida, mientras que quienes no lo usaban atribuían deliberación, originalidad y trabajo en equipo: 8 de las 9 menciones al trabajo en equipo procedían de quienes no lo usaban ([[calle-martinez-chatgpt-employability-soft-skills-2026|Calle-Martinez et al. 2026]]). Los autores nombran los dos caminos autonomía asistida y creatividad lenta, y advierten de que ninguno se midió.
 - **Marcos de preparación específicos de cada sector.** [[workforce-readiness-smart-manufacturing-wrl-2026|La preparación laboral para la fabricación inteligente]] y [[ai-engineering-computing-workforce-grey-literature-2026|el futuro de la fuerza laboral de ingeniería e informática]] traducen la empleabilidad general en marcos de competencias [[discipline-specific-aied|específicos de cada disciplina]].
@@ -63,6 +67,8 @@ Las afirmaciones sobre la preparación que ignoran la [[deskilling|pérdida de h
 - **Transiciones laborales.** El estudio sobre las [[post-covid-ict-career-aspirations|aspiraciones profesionales en TIC]] examina cómo cambian las intenciones profesionales del estudiantado en respuesta al cambio tecnológico.
 - **Fundamentación teórica.** El [[kim-ai-anxiety-comprehensive-analysis|análisis integral de la ansiedad ante la IA]] identifica el **miedo a ser reemplazado por la IA** como un factor principal de la ansiedad ante la IA: la dimensión profesional que este concepto aborda de lleno.
 - Parte de la preparación es una actuación que se puede comprar: la entrevista técnica oral es una puerta de entrada al empleo, y el acompañamiento humano para prepararla cuesta entre 150 y 300 dólares por hora, lo que deja el ensayo fuera del alcance de la mayoría del estudiantado mientras las plataformas de programación entrenan algoritmos en silencio. Por eso una plataforma multiagente de ensayo se presenta como medida de equidad, aunque la evidencia es un estudio de laboratorio de 30 minutos sobre usabilidad y estrés, y no sobre resultados de contratación ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
+- **El ensayo con un agente de entrevistas de IA se valoró como preparación, no como sustitución.** En 952 diarios reflexivos de 136 estudiantes de negocios de Vietnam y Türkiye, [[meletiadou-ai-interview-agents-employability-2026|Meletiadou (2026)]] encontró prominentes la práctica repetida y la retroalimentación, mientras que el 72,1% de los diarios señaló los límites de la simulación y el valor continuo de una entrevista humana.
 
 ## La preparación profesional como objetivo protector y de desarrollo
 

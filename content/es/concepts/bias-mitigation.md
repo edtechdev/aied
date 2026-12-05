@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: Mitigación de sesgos
 created: "2026-09-28T19:11:29-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-30T08:20:44-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -11,8 +11,10 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 connected_faqs: [ai-bias-fairness-education]
+connected_concepts: [differential-effects-across-learner-groups, automation-bias, explainable-ai, guardrails, equity-in-ai-education, ethics, ai-ed-evaluation, automated-assessment, automated-essay-scoring, educational-measurement, knowledge-tracing, llm, generative-ai, privacy, human-in-the-loop-ai, trust, cognitive-offloading, ai-literacy, student-experience, ai-education, recommender-systems-and-learning-paths]
+connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026]
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-27T01:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,8 +30,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, automation-bias, explainable-ai, guardrails, equity-in-ai-education, ethics, ai-ed-evaluation, automated-assessment, automated-essay-scoring, educational-measurement, knowledge-tracing, llm, generative-ai, privacy, human-in-the-loop-ai, trust, cognitive-offloading, ai-literacy, student-experience, ai-education, recommender-systems-and-learning-paths]
-connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -87,6 +87,7 @@ La investigación ilustra varias estrategias complementarias:
 - **Auditoría de toda la canalización:** [[antiskillbench-persona-skills-privacy-2026|la auditoría de habilidades de persona]] y auditorías sistemáticas como el estudio del filtro paternalista muestran el valor de auditar los modelos en distintas condiciones identitarias antes del despliegue.
 - **La medición de la equidad está en gran medida ausente donde el análisis escala.** Una revisión de alcance PRISMA-ScR de 421 estudios que aplican PLN a la evaluación del estudiantado sobre la docencia encontró una métrica de equidad formal en solo 8 estudios (1,9%) y riesgo de uso institucional en 18, mientras que las limitaciones del estudio aparecían en el 70,5% y las protecciones de privacidad en el 42,3%; los autores leen la coexistencia como que la adopción de [[llm|LLM]] amplió el repertorio técnico sin ganancias proporcionales en validación ni en reporte de uso responsable ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher y da Silva (2026)]]).
 - **El tamaño del grupo no es un indicador de desventaja:** dos de seis métodos de equidad post hoc dirigieron correcciones a grupos ya aventajados porque usaban el tamaño del grupo para definir la desventaja; reasignar la desventaja por la disparidad observada redirigió un método pero dejó al otro volteando cero predicciones — un límite a lo que puede reclamar la mitigación post hoc ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+- La neutralidad del prompt no elimina el estereotipo en la generación de imágenes: lo reubica. En un seminario de posgrado sobre medios donde el estudiantado escribió prompts sin género, una petición genérica de un profesor impartiendo una clase devolvió profesores hombres blancos con traje en tres ejecuciones, y las mujeres aparecieron solo en la cuarta y la quinta. La categoría vacía se llenó desde la distribución de entrenamiento y no desde el enunciado. Nombrar el tema cambió la imagen: añadir «sobre feminismo» sustituyó a la académica por un cartel de consignas. El prompting neutro funciona como diagnóstico del [[generative-ai|prior del modelo]], no como solución para él ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
 
 [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et al. (2026)]] compararon la reponderación con el desesgado adversarial en dos conjuntos de datos de predicción y encontraron que ninguno predominaba: el entrenamiento adversarial elevó la exactitud en ASSISTments al tiempo que ampliaba dos medidas de disparidad, y el patrón se invirtió en OULAD.
 

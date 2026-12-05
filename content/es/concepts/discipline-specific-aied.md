@@ -1,15 +1,10 @@
 ---
 title: "La IA en las disciplinas"
 created: "2026-09-28T20:10:03-04:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
-confidence: high
-translation_of: concepts/discipline-specific-aied
-source_updated: "2026-11-17T07:55:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -19,8 +14,17 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+confidence: high
 connected_concepts: [business-education, ai-education, math-education, physics-education, chemistry-education, biology-education, cs-education, writing-education, language-learning, english-education, stem-education, teacher-education, medical-education, engineering-education, humanities-education, k-12, higher-ed, equity-in-ai-education, arts-and-media-education, design-education, information-technology, learning-sciences, nursing-education, vocational-education]
 connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplinary-higher-education-review-2026, llms-text-linguistics-teaching-2026, fowlin-operationalizing-learning-principles-ai, designing-ai-professional-development-itpack-2026, teaching-the-teachers-genai-tpk-review-2026, human-centered-ai-teacher-educators-2026, voicu-ai-interpretive-cognition-ssh-2026, becker-chatgpt-typology-physics-2026, code-review-genai-cs1, ai-writing-support-stage-ownership-2026, ai-engineering-education-balancing-act, ai-literacy-career-adaptability-business-2026, jiang-genai-activity-theory-disciplines-2026, jiang-ai-powered-simulation-nursing-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, ai-vocational-education-training-review, genai-architectural-design-studios, deceptive-overgeneralization-adaptive-learning-2026]
+translation_of: concepts/discipline-specific-aied
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -32,7 +36,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - Un tutor de matemáticas que destaca en la retroalimentación de correcto/incorrecto puede fracasar en humanidades, donde la interpretación y la autoría importan más que la corrección. ¿Cómo define su propia disciplina qué cuenta como «buena retroalimentación»?
 - La investigación con 560 estudiantes encontró que la afiliación disciplinar predice con qué frecuencia y con cuánta apertura usa el estudiantado la [[generative-ai|IA generativa]]. ¿Por qué podría una disciplina actuar como todo un «sistema de actividad» que da forma al uso de la IA, en lugar de que la IA sea una herramienta neutral en todas partes?
 - El «acto cognitivo» que se delega a la IA es específico de cada disciplina: el cálculo en matemáticas, el código en informática, la composición en escritura. Si la dependencia excesiva se ve distinta en cada campo, ¿cómo la detectaría usted en el suyo?
-- ¿Qué significa la IA para una disciplina cuya pedagogía característica es el trabajo de laboratorio práctico, o la construcción interpretativa de significado, en lugar de la [[problem-solving|resolución de problemas]]? ¿Hay alguna materia en la que la IA deba desempeñar un papel pequeño?
+- ¿Qué significa la IA para una disciplina cuya pedagogía característica es el trabajo de [[virtual-labs|laboratorio]] práctico, o la construcción interpretativa de significado, en lugar de la [[problem-solving|resolución de problemas]]? ¿Hay alguna materia en la que la IA deba desempeñar un papel pequeño?
 - Varias disciplinas —derecho, historia, las artes— siguen siendo escasas en investigación sobre IA y educación. ¿El uso de la IA en qué disciplina merece más atención, y qué debería respetar una buena IA en ese campo que las herramientas genéricas no respetan?
 
 ## Introducción
@@ -69,7 +73,7 @@ Varias áreas de conocimiento tienen páginas de concepto dedicadas:
 
 Varios hilos atraviesan todas las disciplinas, aunque se despliegan de forma distinta en cada una:
 
-- **La disciplina como sistema de actividad.** [[jiang-genai-activity-theory-disciplines-2026|Jiang et al. (2026)]] muestran, en 560 estudiantes de grado de cinco ámbitos académicos, que la afiliación disciplinar se asocia de forma significativa con la **frecuencia de uso y las prácticas de declaración** de IA generativa del estudiantado: las disciplinas funcionan como [[activity-theory-aied|sistemas de actividad]] cuyas normas, políticas y expectativas de rol dan forma a cómo el estudiantado se implica con la IA generativa y la declara. Es evidencia directa de que la IA en la educación no es neutral respecto a la disciplina.
+- **La disciplina como sistema de actividad.** [[jiang-genai-activity-theory-disciplines-2026|Jiang et al. (2026)]] muestran, en 560 [[undergraduate-education|estudiantes de grado]] de cinco ámbitos académicos, que la afiliación disciplinar se asocia de forma significativa con la **frecuencia de uso y las prácticas de declaración** de IA generativa del estudiantado: las disciplinas funcionan como [[activity-theory-aied|sistemas de actividad]] cuyas normas, políticas y expectativas de rol dan forma a cómo el estudiantado se implica con la IA generativa y la declara. Es evidencia directa de que la IA en la educación no es neutral respecto a la disciplina.
 - **La forma misma de lo «interdisciplinar» la determina la disciplina.** La revisión [[meta-analysis-systematic-review|PRISMA]] de [[xia-ai-interdisciplinary-higher-education-review-2026|Xia et al. (2026)]] sobre 59 estudios cataloga seis formas de educación interdisciplinar en las que aparece la IA: integración STEM (n = 26), cohortes con trayectorias estudiantiles interdisciplinares (n = 14), campos no STEM (n = 10), contenidos de aprendizaje interdisciplinares (n = 10), integración inter-STEM (n = 8) y STEAM (n = 2). La distribución es un hallazgo de nivel disciplinar y no de herramienta: la interdisciplinariedad apoyada en IA está abrumadoramente alojada en STEM, y las cohortes con trayectorias interdisciplinares se estudian más a menudo que los campos no STEM que esas cohortes deberían conectar. La revisión muestra además que las mismas funciones de IA reaparecen en estos contextos —asistente (n = 43), evaluador (n = 22), agente (n = 14), monitor (n = 9)— mientras que sus efectos cognitivos, conductuales y afectivos difieren según la disciplina y el actor, con el estudiantado como el grupo más estudiado con diferencia (n = 57), el profesorado después (n = 26) y el personal administrativo apenas examinado (n = 4).
 - **Tutoría y retroalimentación.** Los sistemas de tutoría con IA ([[intelligent-tutoring|tutoría con IA]], [[intelligent-tutoring|tutoría inteligente]], [[feedback|retroalimentación]], [[ai-feedback-quality|calidad de la retroalimentación con IA]]) aparecen en casi todas las disciplinas, desde los tutores de [[math-education|matemáticas]] y [[physics-education|física]] hasta la retroalimentación de [[writing-education|escritura]] y [[language-learning|idiomas]]. La disciplina determina qué cuenta como buena retroalimentación: correcto/incorrecto en matemáticas, calidad del argumento en escritura, fluidez en idiomas.
 - **Evaluación.** La [[automated-assessment|evaluación automatizada]], la [[automated-assessment|corrección automatizada]], la [[automated-essay-scoring|corrección automática de ensayos]] y la [[formative-assessment|evaluación formativa]] se reimaginan con IA en todas las disciplinas, pero los constructos de puntuación difieren (precisión procedimental frente a profundidad interpretativa frente a competencia comunicativa).

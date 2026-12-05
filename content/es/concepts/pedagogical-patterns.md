@@ -1,7 +1,7 @@
 ---
 title: Patrones pedagógicos
 created: "2026-09-30T16:48:24-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -11,9 +11,6 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [designing-ai-into-learning]
 connected_resources: [learning-design-wiki]
-translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-22T12:10:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
@@ -24,8 +21,15 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [pedagogy, learning-design, scaffolding, feedback, formative-assessment, peer-assessment, ai-feedback-quality, evaluative-judgment, feedback-literacy, human-in-the-loop-ai, oral-assessment, process-oriented-assessment, productive-failure, retrieval-spacing-interleaving, desirable-difficulties, misconceptions, refutation-text, learning-by-teaching, socratic-method, collaborative-learning, cognitive-offloading, metacognition, prompt-engineering, transfer-of-learning, assessment-validity, academic-integrity, ai-literacy, online-teaching-and-learning, higher-ed, k-12]
 connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2025, stillman-dear-gemini-pairr-critical-ai-literacies-2026, ai-peer-feedback-l2-writing-engagement-2026, chang-genai-peer-feedback-collaborative-argumentation-2026, rethinking-ai-writing-feedback-literacy, farrokhnia-genai-feedback-student-revisions-2026, guardrails-ai-teaching-assistants-programming-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, agent-type-feedback-style-self-directed-learning-2026, adaptive-pretesting-retention, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, ai-tutor-modality-randomized-field-experiment-2026, rachatasumrit-example-problem-ratio-2026, adaptive-scaffolding-cognitive-engagement-its, structured-reflection-ai-explanatory-feedback-2026, generative-ai-guardrails-harm-learning, guided-llm-scaffolding-independent-learning, preferred-scaffolding-ai-mathematical-modeling, puech-pedagogical-steering-llm-productive-failure-2025, pedagogy-ai-mistakes, kumar-genai-computing-education-systematic-review-2026, lukesova-clue-before-correction-2026, wang-genai-novice-learner-learning-by-teaching-2026, chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, socrates-students-instructors-llms-lbt-2025, code-review-genai-cs1, asynchronous-oral-assessment-2026, aivaluate-anxiety-assessment-2026, ai-supported-oral-assessment-tvet-2026, quantum-education-its, agentic-education-coding, pbl-biomedical-engineering-genai-2026, walkington-teachers-multi-agent-personalized-problem-generation-2026, zhao-learnlens-feedback-educators-loop, humble-prompt-injection-ai-grading-red-team-2026, golrang-propact-pair-programming-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, paratutor-parent-child-tutoring, ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, ai-supported-inquiry-photosynthesis-respiration-2026, ai-enhanced-flipped-classroom-three-year-2026, flipped-learning-genai-design-education-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, ai-tutor-statistical-programming-adoption-2026, beck-genai-literacy-economics-hands-on, ccct-cooperative-learning-technique, ai-assisted-seminar-learning-information-literacy-2026, alam-process-oriented-collaborative-essays-2026]
+translation_of: concepts/pedagogical-patterns
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -77,7 +81,7 @@ El único estudio de campo que prueba la secuencia completa con un tutor guiado 
 
 Un estudio pre-post de 13 estudiantes en un curso de bases de datos en línea subió de 4,25 a 6,83 sobre 7 (t(12) ≈ 5,10, p < 0,001, d = 1,49) usando ciclos semanales de crítica y refinamiento construidos sobre casos deliberados de fallo de la IA, pero sin grupo de control la ganancia no puede separarse del [[curriculum-design|currículo]] ni del docente ([[pedagogy-ai-mistakes|Hosseini, 2026]]). Una [[meta-analysis-systematic-review|revisión sistemática]] de 72 estudios de educación en informática informa de que el análisis de errores es una *competencia distinta*: los estudiantes rindieron significativamente peor al corregir código generado por un LLM que en tareas tradicionales de examen de programación ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., 2026]]). Ningún estudio informa de una prueba controlada de la instrucción con ejemplos erróneos como tal.
 
-### Ejemplos resueltos con autoexplicación
+### [[worked-examples|Ejemplos resueltos]] con autoexplicación
 
 **Evidencia: mixta — las dos mitades divergen.** Se presenta un ejemplo resuelto con justificaciones faltantes que completar, o con errores que encontrar; el estudiante lo completa o lo repara, explica su razonamiento y luego intenta el siguiente problema.
 
@@ -169,7 +173,7 @@ Un experimento preregistrado con 375 adultos encontró que el diálogo personali
 
 ## Contextos y disciplinas
 
-El patrón determina lo que requiere el contexto, y varios patrones se probaron en un único entorno. Las estimaciones agrupadas hacen [[quantitative-research|cuantitativa]] esa dependencia. A lo largo de 35 estudios experimentales y cuasiexperimentales y 175 tamaños del efecto, el efecto agrupado de la IA generativa sobre el [[learning-gains|rendimiento académico]] de grado fue g = 0,46, y el modelo de enseñanza lo moderó (Q = 14,63, p = 0,001). Las aulas invertidas alcanzaron g = 1,96 a partir de 7 tamaños del efecto, las tradicionales g = 0,46 y el [[self-directed-learning|aprendizaje autodirigido]] g = 0,26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). La duración de la intervención también lo moderó, con el efecto sobre el rendimiento académico cayendo de g = 5,07 de 0 a 4 semanas a g = 0,01 más allá de 12 semanas. Los autores tratan las estimaciones muy grandes de corta duración como descriptivas y no generalizables, así que un tamaño del efecto para «la IA en la enseñanza» es una afirmación sobre un diseño, y los patrones de aquí son esos diseños.
+El patrón determina lo que requiere el contexto, y varios patrones se probaron en un único entorno. Las estimaciones agrupadas hacen [[quantitative-research|cuantitativa]] esa dependencia. A lo largo de 35 estudios experimentales y cuasiexperimentales y 175 tamaños del efecto, el efecto agrupado de la IA generativa sobre el [[learning-gains|rendimiento académico]] del [[undergraduate-education|estudiantado de grado]] fue g = 0,46, y el modelo de enseñanza lo moderó (Q = 14,63, p = 0,001). Las aulas invertidas alcanzaron g = 1,96 a partir de 7 tamaños del efecto, las tradicionales g = 0,46 y el [[self-directed-learning|aprendizaje autodirigido]] g = 0,26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). La duración de la intervención también lo moderó, con el efecto sobre el rendimiento académico cayendo de g = 5,07 de 0 a 4 semanas a g = 0,01 más allá de 12 semanas. Los autores tratan las estimaciones muy grandes de corta duración como descriptivas y no generalizables, así que un tamaño del efecto para «la IA en la enseñanza» es una afirmación sobre un diseño, y los patrones de aquí son esos diseños.
 
 - **En línea y asíncrono.** La recuperación y el espaciado, las variantes socráticas, los ejemplos resueltos con autoexplicación, el uso con andamiaje de prompt, la [[oral-assessment|evaluación oral]] asíncrona y los despliegues de aprender enseñando. Los entornos asíncronos hacen que la *secuenciación* sea determinante, porque el sistema no puede ver si el estudiante intentó primero.
 - **Presencial y semipresencial.** El [[productive-failure|fracaso productivo]], el análisis de errores, las variantes de aula invertida, la revisión oral de código, la colaboración guionizada y los estudios de cambio conceptual. El tiempo de clase a menudo se reasigna en lugar de reemplazarse — en el patrón de revisión oral, las clases magistrales se pasaron a vídeo para que el tiempo de clase pudiera albergar las entrevistas.

@@ -1,7 +1,7 @@
 ---
 title: Analítica de sensores y de la mirada
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T11:30:18-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,9 +12,6 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
-translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
@@ -28,8 +25,15 @@ ai_assist:
     role: translation
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+translation_of: concepts/sensor-and-gaze-analytics
+source_updated: "2026-12-04T11:30:18-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -88,6 +92,8 @@ Estas señales difieren en frecuencia de muestreo, ruido y carga instrumental. E
 Todos los usos anteriores dependen de una cadena: un evento fisiológico o conductual, un rasgo calculado a partir de él, un modelo entrenado con etiquetas y una afirmación sobre un estado mental. Cada eslabón tiene fugas.
 
 La etiqueta suele ser el eslabón más débil. E3Sense predijo las valoraciones de los propios estudiantes por segmento, y el 63% de esas valoraciones se situaba en los dos niveles de implicación. Un modelo puede puntuar bien aprendiendo la distribución en lugar del estado. Cuando los investigadores añadieron las definiciones de implicación de los propios estudiantes, la exactitud subió del 64,6% al 71,5%, lo que sugiere que las etiquetas y las señales medían en parte cosas distintas ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]]).
+
+**La inflación es sistemática y no el error de un laboratorio.** Volver a ejecutar 14 conjuntos de datos bajo un único protocolo independiente de la persona recortó la exactitud informada del campo hacia el azar. En el conjunto de datos chino de EEG, un AUC del 87,6% de la evaluación original dependiente del usuario pasó a 59,1% una vez que el estudiantado de prueba fue no visto, y ninguna modalidad (EEG, vídeo facial, seguimiento ocular o señales fisiológicas) superó el azar por mucho ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Los clasificadores más simples igualaron o superaron a los modelos profundos y federados, que es el aspecto que tiene una señal débil. La divagación mental es el caso de prueba; el protocolo es el argumento, porque toda afirmación de que un sensor lee un estado mental es una afirmación sobre generalizar a un estudiante que el modelo nunca ha visto.
 
 La [[assessment-validity|validación]] puede inflar el modelo. Un banco de pruebas de quince modelos para la predicción de familiaridad con EEG alcanzó un F1 de 0,9853 con validación cruzada estratificada. El Group K-Fold independiente del ensayo, que respeta la estructura temporal, hizo caer el máximo a un F1 de 0,6038 frente a un nivel de azar del 25% ([[eeg-familiarity-automated-assessment-2026|Nanayakkara y Halloluwa, 2026]]). El primer número describe fuga de información; el segundo describe aprendizaje.
 

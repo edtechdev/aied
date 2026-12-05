@@ -1,7 +1,7 @@
 ---
 title: Aprendizaje basado en casos
 created: "2026-11-07T13:00:00-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -9,9 +9,6 @@ technology: [generative-ai, simulation, intelligent-tutoring]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-translation_of: concepts/case-based-learning
-source_updated: "2026-11-19T13:45:26-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,8 +19,15 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [problem-based-learning, productive-failure, inquiry-based-learning, pedagogical-patterns, simulation, professional-training, legal-education, business-education, medical-education, nursing-education, critical-thinking, ai-literacy, hallucination-risk, human-in-the-loop-ai, assessment, higher-ed]
 connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashitsuji-chatgpt-case-creation-nursing-2025, wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, scaffolding-critical-engagement-genai-minority-students, ai-standardized-patient-scaffolding-medical-2026, genai-medical-education-transformation-review-2026, hardie-genai-nursing-scoping-review-2026, lorteau-sarro-ai-legal-education-2025, csaszar-ai-management-education-2026, ethics-education-meta-analysis-moral-outcomes-2026]
+translation_of: concepts/case-based-learning
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -57,7 +61,7 @@ La tercera distinción es entre formatos de caso. Un caso narrativo completo pue
 
 ## Por qué funcionan los casos
 
-Los casos son un puente entre el conocimiento abstracto y el juicio situado. Dan a quienes aprenden un contexto en el que los conceptos tienen consecuencias y hacen visible el [[prior-knowledge|conocimiento previo]]: el estudiantado tiene que notar qué ofrece el caso, qué deja ambiguo y qué principios se aplican. En la educación profesional, ese es el punto. La [[legal-education|educación jurídica]] usa casos y diálogo socrático para enseñar a leer la autoridad, distinguir los fallos y razonar desde el precedente. La [[business-education|educación empresarial]] usa casos para practicar el análisis bajo incertidumbre, a menudo con una decisión que no tiene una única respuesta correcta. La educación de las profesiones de la salud usa casos clínicos para ensayar el diagnóstico, el manejo y la comunicación antes de que haya pacientes reales en riesgo.
+Los casos son un puente entre el conocimiento abstracto y el juicio situado. Dan a quienes aprenden un contexto en el que los conceptos tienen consecuencias y hacen visible el [[prior-knowledge|conocimiento previo]]: el estudiantado tiene que notar qué ofrece el caso, qué deja ambiguo y qué principios se aplican. En la educación profesional, ese es el punto. La [[legal-education|educación jurídica]] usa casos y diálogo socrático para enseñar a leer la autoridad, distinguir los fallos y razonar desde el precedente. La [[business-education|educación empresarial]] usa casos para practicar el análisis bajo incertidumbre, a menudo con una decisión que no tiene una única respuesta correcta. La [[professions-education|educación de las profesiones de la salud]] usa casos clínicos para ensayar el diagnóstico, el manejo y la comunicación antes de que haya pacientes reales en riesgo.
 
 El mecanismo no es simplemente «ejemplos del mundo real». Un caso puede ser realista y enseñar muy poco si la discusión nunca pide al estudiantado discriminar, justificar o comparar. Los diseños más sólidos usan casos para crear un espacio de problema antes de la explicación, que es el vínculo con el [[productive-failure|fracaso productivo]]: el estudiantado intenta un caso, encuentra los límites de su modelo actual y luego recibe instrucción que aborda esa brecha. Los casos contrastantes agudizan esto aún más. Cuando dos casos difieren en un rasgo que importa, quienes aprenden pueden ver el rasgo y no la historia superficial. El estudio existente de un curso de IA generativa de tres semanas para 78 estudiantes de minorías étnicas de un programa preparatorio usó el [[teacher-role|modelado docente]] con casos contrastantes para llevar al estudiantado de la copia eficiente a la cocreación crítica ([[scaffolding-critical-engagement-genai-minority-students|Wang and Bian, 2026]]). Es un diseño de comparación de casos, no una prueba del aprendizaje basado en casos en derecho o en administración de empresas, pero muestra el mecanismo en un aula real.
 

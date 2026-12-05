@@ -1,7 +1,7 @@
 ---
 title: "Educación ambiental"
 created: "2026-09-28T18:15:49-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -10,8 +10,10 @@ ethics: [sustainability, ethics, global-south]
 institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
+connected_concepts: [sustainability, global-south, critical-pedagogy, inquiry-based-learning, science-education, engineering-education, teacher-education, curriculum-design, ethics, governance]
+connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-inquiry-ssi-climate, aied-carbon-footprint-reporting, llm-environmental-impact-student-usage-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
 translation_of: concepts/environmental-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -23,8 +25,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [sustainability, global-south, critical-pedagogy, inquiry-based-learning, science-education, engineering-education, teacher-education, curriculum-design, ethics, governance]
-connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-inquiry-ssi-climate, aied-carbon-footprint-reporting, llm-environmental-impact-student-usage-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -57,11 +57,13 @@ En el plano del [[curriculum-design|currículo]], el marco AI-SEE integra la IA 
 
 Dos estudios más pequeños cubren el lado del diseño. El [[learning-design|diseño instruccional]] asistido por IA bajo restricciones de Pedagogía del Desarrollo Sostenible mejoró los planes de clase del profesorado en formación con un efecto inverosímilmente grande (d = 2,80, 28 equipos, sin grupo de control). Por separado, un estudio de ecuaciones estructurales con 122 docentes en activo encontró que el uso *práctico* de la IA en tareas de ciencia y energía verde, más la participación en el desarrollo de materiales alineados con la EDS, predecía la capacidad de integración de la IA, mientras que el conocimiento y las actitudes abstractas sobre la IA no lo hacían, aunque un [[self-report-measures|cuestionario]] dicotómico y un constructo débil de conocimiento limitan hasta dónde puede generalizarse.([[talebzadeh-ai-green-education-2026|Talebzadeh, 2026]])([[riandi-teacher-ai-green-energy-education-2026|Riandi, 2026]])
 
+Los entornos al aire libre y de campo son una línea propia, y la más escasa. Una revisión preliminar identificó 60 registros, evaluó 24 textos completos e incluyó 12 estudios sobre IA en educación al aire libre; las aplicaciones se agruparon en clasificación asistida, calidad de los datos, documentación y generación de hipótesis, casi todas en contextos de secundaria o de investigación, y los autores no encontraron evidencia sólida de mejores resultados de aprendizaje. Su ciclo de seis fases sitúa la [[inquiry-based-learning|indagación]] en primer lugar: la IA aparece solo en la cuarta fase, después de que el estudiantado haya comprometido hipótesis sin ella, y cada resultado se contrasta con la observación, las guías de campo y el educador ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
+
 ## La huella ambiental de la IA en la educación
 
 Esta mitad es donde la evidencia es más escasa. Una revisión de los 396 artículos de las actas de AIED 2025 encontró «adopción de LLM sin divulgación»: la mayoría de los proyectos usan [[llm|LLM]], 85 artículos informaron de algún coste computacional y solo 57 mencionaron el impacto ambiental, usando métricas incompatibles, de modo que el campo no puede agregar su propia evidencia. Los autores sostienen que no informar del coste ambiental es en sí mismo una preocupación [[ethics|ética]] y proponen un método de [[open-source|código abierto]] (CodeCarbon más una estimación de FLOPs de dos parámetros para modelos propietarios).([[aied-carbon-footprint-reporting|Eimler, 2026]])
 
-En el lado de quien aprende, se estudió una interfaz de retroalimentación ecológica que expone el compromiso entre latencia y carbono durante el uso de LLM en vivo con 89 estudiantes de grado en informática en un curso de ética computacional: el estudiantado eligió el modo de menor carbono en aproximadamente el 45 % de las interacciones de baja latencia, pero en menos del 5 % con latencia alta, y la conciencia de sostenibilidad elevó significativamente esa elección. La muestra es pequeña y excepcionalmente informada en lo técnico, pero es la única evidencia directa de que la información sobre la huella mueve a quien aprende, y sugiere que la restricción vinculante es la paciencia, no los valores.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
+En el lado de quien aprende, se estudió una interfaz de retroalimentación ecológica que expone el compromiso entre latencia y carbono durante el uso de LLM en vivo con 89 [[undergraduate-education|estudiantes de grado]] en informática en un curso de ética computacional: el estudiantado eligió el modo de menor carbono en aproximadamente el 45 % de las interacciones de baja latencia, pero en menos del 5 % con latencia alta, y la conciencia de sostenibilidad elevó significativamente esa elección. La muestra es pequeña y excepcionalmente informada en lo técnico, pero es la única evidencia directa de que la información sobre la huella mueve a quien aprende, y sugiere que la restricción vinculante es la paciencia, no los valores.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
 
 La evidencia de mitigación proviene de un asistente de base de conocimiento de [[cs-education|informática]] en local, sobre una única GPU de consumo (12 GB de VRAM) con contenido de licencia abierta: 1,8 mWh por consulta en el mejor caso —unos 0,54 Wh para una clase de 30 estudiantes que envían diez consultas cada uno— con un [[llm-training-and-fine-tuning|ajuste fino]] consciente de la cuantización que contuvo tanto la pérdida de precisión como el aumento de [[hallucination-risk|alucinaciones]] que provocaba la compresión por sí sola. Es un referente de ingeniería, no un estudio de aprendizaje, pero muestra que la cuestión de la huella tiene palancas de diseño (anclaje, cuantización, ubicación del despliegue), no solo palancas de disciplina de uso.([[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen, 2026]])
 

@@ -1,14 +1,17 @@
 ---
 title: Educación en humanidades
 created: "2026-09-28T18:15:33-04:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
+technology: [generative-ai]
+discipline: [humanities education]
 level: [higher ed]
 confidence: high
-discipline: [humanities education]
+connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
+connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026]
 translation_of: concepts/humanities-education
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -16,9 +19,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
-connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026]
-technology: [generative-ai]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -56,7 +56,7 @@ La exposición de la evaluación en humanidades está medida y no supuesta. [[vi
 
 [[corbin-essay-time-genai-2026|Corbin et al. (2026)]] acotan la afirmación: el ensayo evaluado ya se había estrechado hasta convertirse en un informe de tesis y evidencia, así que lo que la IA generativa simula es un género de informe y no el pensamiento ensayístico. Leídos juntos, los dos estudios dicen que el artefacto vulnerable es aquel cuyo pensamiento ya era previsible y repetitivo.
 
-La estrategia institucional también está documentada. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] describe a la Universidad de Lingnan reposicionándose como institución de artes liberales orientada a la investigación en la era digital, con alfabetización en IA generativa obligatoria para el estudiantado de grado y un curso obligatorio de primer año que abarca espacios latentes, modelos de difusión, formulación de prompts, ajuste fino, sesgo y desinformación. El argumento es que el giro es intelectual y no tecnocéntrico.
+La estrategia institucional también está documentada. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] describe a la Universidad de Lingnan reposicionándose como institución de artes liberales orientada a la investigación en la era digital, con alfabetización en IA generativa obligatoria para el [[undergraduate-education|estudiantado de grado]] y un curso obligatorio de primer año que abarca espacios latentes, modelos de difusión, formulación de prompts, ajuste fino, sesgo y desinformación. El argumento es que el giro es intelectual y no tecnocéntrico.
 
 ## Implicaciones para el profesorado de humanidades
 

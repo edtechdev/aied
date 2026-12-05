@@ -1,7 +1,7 @@
 ---
 title: Niveles educativos
 created: "2026-09-28T20:10:35-04:00"
-updated: "2026-11-15T10:13:31-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -14,8 +14,10 @@ ethics: [differential-effects-across-learner-groups, equity-in-ai-education, pri
 discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
+connected_concepts: [primary-education, secondary-education, undergraduate-education, graduate-education, k-12, early-childhood-elementary-ai-education, higher-ed, adult-learning, special-education, teacher-education, vocational-education, learners, parents-and-families, differential-effects-across-learner-groups]
+connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai-chatbots-problem-posing-primary-2026, chatgpt-music-education-junior-high-2026, ai-lms-middle-school-longitudinal, stromberg-generative-ai-learning-penalty-secondary-2026, llm-reliance-types-undergrad, ai-assisted-seminar-learning-information-literacy-2026, ai-mediated-research-agency-formation-2026, data-privacy-ai-african-higher-education-2026, ai-adoption-readiness-ukraine-education-managers-2026, ai-ive-pbl-vocational-design-creativity-2026, preschool-teachers-ai-behavioral-intention-2026, vahedian-children-attitudes-ai-chatbot-2026, yim-ai-literacy-primary-schools-review-2025, perez-montesdeoca-genai-secondary-systematic-review-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026, zhi-modeling-measuring-graduate-genai-literacy-2026]
 translation_of: concepts/education-levels
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -27,8 +29,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [primary-education, secondary-education, undergraduate-education, graduate-education, k-12, early-childhood-elementary-ai-education, higher-ed, adult-learning, special-education, teacher-education, vocational-education, learners, parents-and-families, differential-effects-across-learner-groups]
-connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai-chatbots-problem-posing-primary-2026, chatgpt-music-education-junior-high-2026, ai-lms-middle-school-longitudinal, stromberg-generative-ai-learning-penalty-secondary-2026, llm-reliance-types-undergrad, ai-assisted-seminar-learning-information-literacy-2026, ai-mediated-research-agency-formation-2026, data-privacy-ai-african-higher-education-2026, ai-adoption-readiness-ukraine-education-managers-2026, ai-ive-pbl-vocational-design-creativity-2026, preschool-teachers-ai-behavioral-intention-2026, vahedian-children-attitudes-ai-chatbot-2026, yim-ai-literacy-primary-schools-review-2025, perez-montesdeoca-genai-secondary-systematic-review-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026, zhi-modeling-measuring-graduate-genai-literacy-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -46,7 +46,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 El campo de metadatos `level` nombra la banda educativa sobre la que trata una fuente: bandas, no edades: **preescolar**, **educación primaria**, **educación media**, **secundaria**, **K-12**, **educación superior**, **grado**, **posgrado**, **aprendizaje de personas adultas** y **educación especial**. Algunas nombran una etapa de la escolarización, dos nombran las dos mitades muy distintas del estudio universitario, y dos nombran una [[learners|población de aprendientes]] y no una etapa. Una fuente puede llevar varias bandas a la vez. La formación docente no es una banda: es un campo profesional, etiquetado en [[discipline-specific-aied|disciplina]] porque atraviesa los estudios de grado y posgrado (formación inicial) y la educación K-12 y el aprendizaje de personas adultas (formación continua).
 
-Las páginas de banda hacen el trabajo profundo y pertenecen a cualquier lectura del campo. Dentro de los años escolares: [[early-childhood-elementary-ai-education|educación infantil]] (preescolar y los primeros cursos), [[primary-education|educación primaria]] (aproximadamente de 5 a 11 años) y [[secondary-education|educación secundaria]] (educación media y secundaria juntas), con [[k-12|K-12]] reuniendo los hallazgos transversales. Dentro del estudio universitario: [[higher-ed|educación superior]] como paraguas, [[undergraduate-education|educación de grado]] para el trabajo de curso bajo juicio externo, y [[graduate-education|educación de posgrado]] para la supervisión, la formación investigadora y los programas profesionales. Fuera de las dos escaleras: [[adult-learning|aprendizaje de personas adultas]], [[vocational-education|formación profesional]], [[special-education|educación especial]] y [[teacher-education|formación docente]].
+Las páginas de banda hacen el trabajo profundo y pertenecen a cualquier lectura del campo. Dentro de los años escolares: [[early-childhood-elementary-ai-education|educación infantil]] (preescolar y los primeros cursos), [[primary-education|educación primaria]] (aproximadamente de 5 a 11 años) y [[secondary-education|educación secundaria]] (educación media y secundaria juntas), con [[k-12|K-12]] reuniendo los hallazgos transversales. Dentro del estudio universitario: [[higher-ed|educación superior]] como paraguas, [[undergraduate-education|educación de grado]] para el trabajo de curso bajo juicio externo, y [[graduate-education|educación de posgrado]] para la supervisión, la formación investigadora y los [[professions-education|programas profesionales]]. Fuera de las dos escaleras: [[adult-learning|aprendizaje de personas adultas]], [[vocational-education|formación profesional]], [[special-education|educación especial]] y [[teacher-education|formación docente]].
 
 ## Qué distingue una banda de otra
 

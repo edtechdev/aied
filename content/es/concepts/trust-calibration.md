@@ -1,7 +1,7 @@
 ---
 title: Calibración de la confianza
 created: "2026-09-28T19:11:03-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-30T08:22:14-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -9,7 +9,6 @@ ethics: [hallucination-risk, trust-calibration]
 audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -23,11 +22,16 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T21:50:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
 connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026]
+contributors: [editor]
+translation_of: concepts/trust-calibration
+source_updated: "2026-11-30T08:22:14-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
@@ -63,6 +67,7 @@ El orden del juicio importa tanto como el hábito. En un experimento de supervis
 - **Conciencia del contexto:** reconocer que la [[trust|fiabilidad]] varía según la tarea; un tema muy transitado que el modelo ha visto extensamente es más seguro que uno oscuro, de alto riesgo o de evolución rápida.
 - **Ajuste según lo que está en juego:** aplicar más escrutinio donde los errores son costosos (trabajos entregados, afirmaciones médicas o legales) y menos donde son benignos.
 - **Monitoreo metacognitivo:** rastrear cuándo y por qué uno confía en exceso, lo que conecta la calibración con la [[metacognition|metacognición]] y el [[self-regulated-learning|aprendizaje autorregulado]].
+- **La calibración también funciona con un presupuesto.** En siete entrevistas y 331 comentarios de texto libre, el estudiantado incorporó la comprobación al cálculo de la tarea en lugar de juzgar lo que estaba en juego después de recibir la salida. La IA se ganaba su lugar allí donde el resultado podía comprobarse rápido: un formato de referencia, una corrección gramatical, un error de compilación. Una estudiante abandonó la herramienta por completo, diciendo que no podía saber si su información era cierta. Donde la verificación costaba tanto como la tarea, el tiempo ahorrado se anulaba y la herramienta quedaba sin usar. Lo que el estudiantado calculaba era el costo de comprobar, no el costo de equivocarse, así que rechazar la herramienta es un veredicto de calibración y no una falta de valor ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 ### Dónde está realmente el límite de la dependencia
 

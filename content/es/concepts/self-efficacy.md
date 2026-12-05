@@ -1,7 +1,7 @@
 ---
 title: Autoeficacia
 created: "2026-09-28T19:11:56-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -9,10 +9,6 @@ assessment: [assessment]
 connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
-translation_of: concepts/self-efficacy
-source_updated: "2026-11-27T09:55:00-05:00"
-translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
@@ -26,8 +22,16 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
-connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
+connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026, wang-ai-painting-tools-adolescent-art-motivation-2026]
+translation_of: concepts/self-efficacy
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
+contributors: [editor]
 ---
 *Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
 
@@ -51,6 +55,7 @@ La autoeficacia es distinta de la competencia real: es una creencia sobre la cap
 - **Descensos en el trabajo de estudio con IA generativa y realidad extendida:** en un [[arts-and-media-education|estudio de diseño]] arquitectónico con 27 estudiantes, los equipos que usaban una cadena de [[generative-ai|IA generativa]] y realidad extendida multiusuario mostraron mayores descensos relativos de antes a después en la confianza en la autoeficacia de diseño (β = −1,675, p = 0,021) y en la expectativa de resultados (β = −2,088, p = 0,002) que los equipos que continuaron con el flujo de trabajo normal. No hubo diferencias significativas en las valoraciones a ciegas de un panel sobre sus presentaciones ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]). Los entornos ricos en herramientas pueden deprimir las creencias de eficacia incluso cuando el propio trabajo se juzga equivalente.
 - **Una caída de competencia puede ser el aprendizaje.** En un curso asíncrono de oratoria, la competencia percibida cayó de 5,63 a 5,12 (p < 0,01) y la creencia de ser capaz de hacerlo bien, de 6,02 a 5,51 (p = 0,03), lo que [[petricini-ai-literacy-communication-equity-2026|Petricini y Cruz (2026)]] leen como recalibración: enfrentarse a casos límite templó el exceso de confianza inicial.
 - **Autoeficacia en IA y preparación para la carrera:** la [[ai-literacy-career-adaptability-business-2026|investigación sobre la preparación en IA]] muestra que la autoeficacia en IA modera la relación entre la alfabetización en IA y la preparación en IA: la alfabetización se traduce en preparación solo cuando quienes aprenden tienen confianza en el uso de la IA, y la autoeficacia predice directamente la [[career-development-and-readiness|adaptabilidad profesional]].
+- Entre 350 [[undergraduate-education|estudiantes de grado]] indonesios, la [[ai-literacy|alfabetización en IA generativa]] llegó al aprendizaje responsable apoyado por IA generativa por dos vías: directa con β = 0,388 e indirecta a través de la autoeficacia en IA con 0,211 (0,552 por 0,383), alrededor del 35% del total de 0,599. Como la vía directa siguió siendo positiva una vez que entró la eficacia (el patrón que los autores leen como mediación parcial), la alfabetización llega a la conducta con o sin la confianza, lo que acota la lectura de que se convierte solo a través de la eficacia. Los tres constructos son autoinformes de un único instrumento de 26 ítems, así que las proporciones son asociaciones ([[rohmah-genai-literacy-self-efficacy-responsible-learning-2026|Rohmah et al., 2026]]).
 - **La confianza no siempre es la palanca.** Un modelo de ecuaciones estructurales transversal de 502 docentes universitarios encontró que la autoeficacia tecnológica era un predictor pequeño del [[well-being|bienestar]] con la IA (β = 0,082), mientras que la alfabetización en IA dominaba (β = 0,713), acotando la afirmación de que la confianza condiciona los resultados con la IA: para el bienestar, el conocimiento pesó más que la confianza ([[faculty-ai-well-being-social-supports-2026|Liu et al., 2026]]).
 - **Las habilidades pueden posibilitar la dependencia mientras la autoeficacia la amortigua.** Entre 478 estudiantes de grado israelíes, las dimensiones de habilidad de la [[ai-literacy|alfabetización en IA]] se asociaron positivamente con la dependencia de la IA (usar/comprender la IA, β = 0,404), mientras que la autoeficacia en IA se asoció negativamente (β = −0,132), por lo que una formación en alfabetización que desarrolle solo la habilidad con la herramienta puede aumentar la dependencia ([[student-dependency-on-ai-literacy-self-efficacy-2026|Maizel et al., 2026]]).
 - **Una confianza baja conduce a un uso más intenso de la IA y después a puntuaciones más bajas.** En un curso de demostraciones con 153 estudiantes, un punto más de autoeficacia de partida predecía un 39 % menos de mensajes al chatbot, y un punto menos de autoeficacia correspondía a 0,62 puntos menos de examen por la vía del uso del chatbot ([[ai-proof-learning-cognitive-offloading-2026|Chen et al. (2026)]]).
@@ -96,6 +101,8 @@ La autoeficacia se conecta con la [[motivation|motivación]], el [[self-regulate
 - **Las implicaciones profesionales de la IA se dividen en dos rutas.** Entre 415 estudiantes universitarios chinos, [[zhang-ai-career-selfefficacy-2026|Zhang (2026)]] encontró que las percepciones positivas llegaban a la autoeficacia para la decisión de carrera a través de la planificación de la carrera, mientras que las percepciones negativas solo llegaban a ella a través de la ansiedad por la carrera (β indirecto = −0,184).
 
 - **El apoyo puede elevar la ansiedad que pretende reducir.** Entre 1.012 estudiantes chinos, [[cao-writing-self-efficacy-ai-dependency-2026|Cao y Park (2026)]] encontraron que el apoyo emocional del profesorado se asociaba con una menor ansiedad académica cuando la autoeficacia en escritura era baja, pero con una mayor ansiedad cuando era alta, y que la vía indirecta protectora hacia la dependencia de la IA era más débil donde el apoyo era alto.
+
+La autoeficacia creativa puede subir mientras el producto creativo queda sin medir. La comparación retrospectiva de [[wang-ai-painting-tools-adolescent-art-motivation-2026|Wang]] con 342 adolescentes chinos encontró que el estudiantado de arte que usaba herramientas de pintura con IA al menos dos horas por semana declaraba una autoeficacia creativa más alta que sus pares que trabajaban con medios tradicionales, junto con mayor motivación intrínseca y menos agotamiento en el aprendizaje del arte. No se recogió ni se valoró ninguna obra que produjeran. La autoeficacia aquí es una creencia sobre la propia capacidad de hacer, que una herramienta que rebaja la barrera técnica elevaría se haga o no algo distinto: una distinción que conviene mantener cuando el resultado en juego es el logro creativo y no la confianza creativa.
 
 ## Concepciones erróneas
 

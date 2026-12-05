@@ -1,7 +1,7 @@
 ---
 title: Aprendizaje socioemocional
 created: "2026-09-28T21:02:41-04:00"
-updated: "2026-11-15T10:14:32-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -11,8 +11,10 @@ connected_faqs: [ai-guidance-children-under-13, ai-anxiety-wellbeing]
 audience: [learners]
 level: [higher ed]
 confidence: high
+connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -24,8 +26,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -78,7 +78,7 @@ La regulación emocional es una competencia clave del SEL con consecuencias dire
 ### Vergüenza, culpa y respuestas emocionales al uso de la IA
 Las emociones regulan *cómo* el estudiantado hace visible su uso de la IA. [[shame-guilt-ai-regulation-computing-education|«Atrapados en una espiral»]] (19 estudiantes de informática) encontró que la vergüenza y la culpa actúan como reguladores sociales del uso de la IA, impulsan conductas de ocultamiento y declaración selectiva y crean ciclos de menor agencia. [[ai-anxiety-strategic-regulation-writing-2026|La ansiedad ante la IA]] puede transformarse en una regulación estratégica de la IA como recurso de aprendizaje. Estas conexiones vinculan la conciencia social y la autogestión del SEL con la [[academic-integrity|integridad académica]] y el uso responsable de la IA.
 
-### Confianza y pertenencia
+### Confianza y [[belonging|pertenencia]]
 El SEL sostiene el aprendizaje relacional y la cohesión social. [[finkelstein-principled-ai-education-2025|La educación en IA basada en principios]] y los [[ai-chatbot-collective-efficacy-collaborative-learning|chatbots de IA para el aprendizaje colaborativo]] conectan con la **pertenencia** y la eficacia colectiva, es decir, la creencia compartida en la capacidad de un equipo para lograr tareas. El premortem de Brookings subraya que la dependencia excesiva de la IA amenaza el bienestar socioemocional, las relaciones entre profesorado y pares y la [[privacy|privacidad]] y la seguridad del estudiantado, dimensiones de la pertenencia y la conexión. La [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|confianza entre profesorado y estudiantado]] es central para que la IA se perciba como un apoyo.
 
 Aquí hay un filo más agudo en la pertenencia: buscar empatía en la IA puede penalizarse. [[shastry-gray-empathy-offloading-2026|Shastry y Gray (2026)]] hicieron que las personas participantes leyeran sobre un estudiante angustiado que acudía a un [[conversational-ai|chatbot]], a una amistad, a un terapeuta o a nadie. En la condición del chatbot, las personas participantes informaron en privado de la menor disposición a descargar la empatía, y después usaron más palabras de indiferencia sobre ese estudiante y lo valoraron como más ajeno y más desesperado. El juicio de los pares sobre la vía de búsqueda en la IA agrava el ocultamiento documentado más arriba, y por eso las normas de divulgación pertenecen al diseño del aprendizaje socioemocional y no solo a la política de integridad.

@@ -1,7 +1,7 @@
 ---
 title: "Educación jurídica"
 created: "2026-09-28T20:10:03-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -14,8 +14,10 @@ level: [higher ed]
 audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
+connected_concepts: [academic-integrity, assessment-validity, authentic-assessment, ai-use-disclosure, governance, educational-policy-ai, critical-thinking, case-based-learning, socratic-method, experiential-learning, professional-training, career-development-and-readiness, ai-literacy, hallucination-risk, legal-issues-and-risks]
+connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026]
 translation_of: concepts/legal-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -31,8 +33,6 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment-validity, authentic-assessment, ai-use-disclosure, governance, educational-policy-ai, critical-thinking, case-based-learning, socratic-method, experiential-learning, professional-training, career-development-and-readiness, ai-literacy, hallucination-risk, legal-issues-and-risks]
-connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -51,7 +51,7 @@ La educación jurídica prepara al estudiantado para una profesión habilitada c
 
 La base de evidencia es hoy escasa y muy centrada en políticas. Un artículo sustancial sostiene la mayor parte del peso: [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski y Hurley (2025)]] encuestaron y compararon las políticas institucionales sobre IA generativa de facultades de derecho estadounidenses aprobadas por la ABA y propusieron un marco de gobernanza. Ese desequilibrio es en sí mismo un hallazgo, y se declara abiertamente en lugar de disimularse.
 
-Está empezando a llegar evidencia experimental: [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] aleatorizaron a 84 estudiantes de grado de Derecho entre un juego de rol de misterio escrito por IA generativa y la clase del mismo docente, y el grupo del juego obtuvo puntuaciones mucho más altas en un postest de conocimiento y razonamiento (*η*² parcial = 0,566).
+Está empezando a llegar evidencia experimental: [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] aleatorizaron a 84 [[undergraduate-education|estudiantes de grado]] de Derecho entre un juego de rol de misterio escrito por IA generativa y la clase del mismo docente, y el grupo del juego obtuvo puntuaciones mucho más altas en un postest de conocimiento y razonamiento (*η*² parcial = 0,566).
 
 ## Cómo aparece la IA en la educación jurídica
 

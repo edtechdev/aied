@@ -1,7 +1,7 @@
 ---
 title: "Cuestiones y riesgos legales"
 created: "2026-09-28T21:12:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [academic-integrity, reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring]
@@ -13,8 +13,10 @@ level: [higher ed]
 audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
+connected_concepts: [academic-integrity, ai-detection, remote-proctoring, assessment-validity, privacy, regulation, governance, educational-policy-ai, ai-use-disclosure, accessibility, assistive-technology, neurodiversity, equity-in-ai-education, student-experience, hallucination-risk, reducing-ai-misuse]
+connected_articles: [munoz-misconduct-allegation-evidence-2026, hadra-ai-detector-accuracy-efl-2026, van-vlasselaer-ai-detector-reliability-2026, bassett-ai-detectors-education-2026, teichmann-detecting-undetectable-misconduct-2026, wright-transcription-not-generation-2026, harerimana-remote-proctoring-nursing-scoping-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, gutowski-hurley-genai-policy-legal-education-2025, qian-governing-genai-higher-ed-policy-2026, crompton-governing-genai-higher-ed-delphi-2026, sharma-judgment-visible-genai-assessment-2026, shin-ai-policies-sld-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, watson-rainie-ai-challenge-faculty-survey-2026]
 translation_of: concepts/legal-issues-and-risks
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -30,8 +32,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, remote-proctoring, assessment-validity, privacy, regulation, governance, educational-policy-ai, ai-use-disclosure, accessibility, assistive-technology, neurodiversity, equity-in-ai-education, student-experience, hallucination-risk, reducing-ai-misuse]
-connected_articles: [munoz-misconduct-allegation-evidence-2026, hadra-ai-detector-accuracy-efl-2026, van-vlasselaer-ai-detector-reliability-2026, bassett-ai-detectors-education-2026, teichmann-detecting-undetectable-misconduct-2026, wright-transcription-not-generation-2026, harerimana-remote-proctoring-nursing-scoping-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, gutowski-hurley-genai-policy-legal-education-2025, qian-governing-genai-higher-ed-policy-2026, crompton-governing-genai-higher-ed-delphi-2026, sharma-judgment-visible-genai-assessment-2026, shin-ai-policies-sld-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, watson-rainie-ai-challenge-faculty-survey-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -86,7 +86,7 @@ Los derechos de autor son la otra cuestión jurídica de este ámbito, y van en 
 
 ### Más allá de la puerta del campus
 
-En los programas profesionales, la exposición no termina con la graduación. Gutowski y Hurley recogen que las reglas de conducta profesional que obligan a quienes ejercen la abogacía —el deber de competencia tecnológica, la confidencialidad, la supervisión de terceros que usan las herramientas, la franqueza ante el tribunal— ya se aplican al uso de IA, y que una autoridad [[hallucination-risk|alucinada]] ha producido sanciones para profesionales que presentaron casos fabricados. La misma lógica de transferencia se aplica allí donde una licencia, un registro o un deber legal acompaña a quien se gradúa, y por eso las páginas disciplinares de [[legal-education|educación jurídica]] y de las [[medical-education|profesiones sanitarias]] deben leerse junto a esta.
+En los [[professions-education|programas profesionales]], la exposición no termina con la graduación. Gutowski y Hurley recogen que las reglas de conducta profesional que obligan a quienes ejercen la abogacía —el deber de competencia tecnológica, la confidencialidad, la supervisión de terceros que usan las herramientas, la franqueza ante el tribunal— ya se aplican al uso de IA, y que una autoridad [[hallucination-risk|alucinada]] ha producido sanciones para profesionales que presentaron casos fabricados. La misma lógica de transferencia se aplica allí donde una licencia, un registro o un deber legal acompaña a quien se gradúa, y por eso las páginas disciplinares de [[legal-education|educación jurídica]] y de las [[medical-education|profesiones sanitarias]] deben leerse junto a esta.
 
 ## Cuestiones abiertas
 

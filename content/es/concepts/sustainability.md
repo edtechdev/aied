@@ -1,7 +1,9 @@
 ---
 title: Sostenibilidad
 created: "2026-09-28T19:11:56-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-04T12:16:56-05:00"
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,8 +12,10 @@ discipline: [teacher education]
 level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
+connected_concepts: [ethics, governance, ai-education, higher-ed, k-12, teacher-education, teacher-role, learning-design, engineering-education, critical-thinking, cognitive-offloading, agency, open-source, critiques-of-ai-in-education]
+connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partnership-ethics-genai-higher-education-2026, daniel-ai-sustainability-scoping-review-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, llm-environmental-impact-student-usage-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, caruana-pre-university-ai-education-slr-2026, komodromos-generative-ai-pedagogical-sustainability-2026]
 translation_of: concepts/sustainability
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -27,8 +31,6 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [ethics, governance, ai-education, higher-ed, k-12, teacher-education, teacher-role, learning-design, engineering-education, critical-thinking, cognitive-offloading, agency, open-source, critiques-of-ai-in-education]
-connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partnership-ethics-genai-higher-education-2026, daniel-ai-sustainability-scoping-review-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, llm-environmental-impact-student-usage-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, caruana-pre-university-ai-education-slr-2026, komodromos-generative-ai-pedagogical-sustainability-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -63,6 +65,8 @@ Un corpus creciente de trabajo trata la IA como herramienta *para* la [[environm
 - **Currículos integrados con IA que construyen conciencia de sostenibilidad.** [[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]] proponen el marco AI-SEE (impulsado por la inteligencia, capacitado para lo verde, liderado por la responsabilidad, integrado con la práctica), que integra la IA en todo el [[curriculum-design|currículo]] como [[scaffolding|andamiaje]] cognitivo y recurso para el análisis de sostenibilidad a nivel de sistema. En un caso de ingeniería con 144 estudiantes, mejoró la conciencia de sostenibilidad y produjo [[student-engagement|implicación]] conductual en los niveles personal, académico, profesional y social, con difusión social más allá del aula.
 - **La IA en la educación verde y sostenible.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]] encontró que el [[learning-design|diseño didáctico]] asistido por IA bajo restricciones de pedagogía del desarrollo sostenible mejoró los flujos de trabajo docentes y el diseño [[pedagogy|pedagógico]]. [[riandi-teacher-ai-green-energy-education-2026|Riandi et al. (2026)]] encontraron que el uso práctico de la IA por parte del profesorado en ciencias y energía verde, y su implicación en el desarrollo de materiales alineados con la EDS —más que el conocimiento o las actitudes abstractas sobre la IA—, predecía su capacidad para integrar la IA en la [[k-12|educación en energía verde]].
 - **La sostenibilidad como proyecto basado en valores.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami y Atallah (2026)]] sostienen que la contribución de la IA a la educación sostenible es condicional y está mediada por la gobernanza: solo apoya la sostenibilidad cuando la adopción se subordina a valores educativos explícitos y a propósitos centrados en las personas, y no a la tecnologización y la mercantilización. Esto vincula la sostenibilidad con la [[ethics|ética]] y la [[critical-pedagogy|pedagogía crítica]].
+
+La evidencia de la vía afectiva es más débil que el encuadre. En una demostración pequeña, unas imágenes generadas de un paisaje contaminado produjeron aproximadamente el doble de activación electrodérmica que una fotografía real, mientras que la empatía y la responsabilidad hacia el entorno no se midieron ([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
 
 ## Hacer que la IA misma sea sostenible
 

@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: Plataforma edtech
 created: "2026-09-28T21:09:18-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-04T14:25:00-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -11,10 +11,8 @@ technology: [adaptive-learning, generative-ai, llm, personalized-learning, edtec
 ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
-translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
+connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -24,8 +22,14 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
-connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+translation_of: concepts/edtech-platform
+source_updated: "2026-12-04T14:25:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -75,6 +79,8 @@ Un censo poco habitual de la elección de plataforma según el profesorado proce
 - **Las plataformas propietarias** crean barreras para la investigación: quien quiere replicar o ampliar experimentos de [[adaptive-learning|aprendizaje adaptativo]] suele quedar confinado a un pequeño número de plataformas cerradas.
 - **Las plataformas abiertas** rebajan esa barrera. **OATutor** es el primer sistema de tutoría adaptativa de código abierto construido sobre principios de STI: una base de código con licencia MIT con una biblioteca de contenido de álgebra en Creative Commons, estimación de dominio mediante [[knowledge-tracing|seguimiento del conocimiento]] y pruebas A/B integradas, que permite a quien investiga bifurcar, experimentar y publicar el sistema completo de extremo a extremo.([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **La transparencia está concentrada al principio.** En la misma auditoría de 48 políticas de plataformas, la recogida de datos y la cesión a terceros se declaraban relativamente bien, mientras que la divulgación y la rendición de cuentas específicas de la IA iban por detrás, y 16 de 48 plataformas (el 33%) no hacían ninguna divulgación significativa sobre IA pese a tener funciones de IA visibles ([[edtech-privacy-deferral-2026|Nair y Greenstadt, 2026]]).
+
+- **La apertura se manifiesta como adopción, no solo como comodidad para la investigación.** En 43 estudios sobre IA dentro de sistemas de gestión del aprendizaje, Moodle alojó el 44,4% de las implementaciones, lo que los autores atribuyen a sus API REST y a su soporte de LTI; Canvas y Blackboard entraron sobre todo mediante API de analítica empresarial ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]]).
 
 - **La API del LMS acota lo que una plataforma integrada con un juego puede evaluar.** Un piloto de hipergamificación que generaba un mundo jugable a partir de contenido de Blackboard no pudo mostrar preguntas de opción múltiple ni de respuesta abierta, porque los tokens con alcance de estudiante no devolvían contenido de preguntas y no existía ningún endpoint para publicar respuestas en tiempo de ejecución ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
 

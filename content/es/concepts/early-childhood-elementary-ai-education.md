@@ -1,16 +1,18 @@
 ---
 title: Educación infantil
 created: "2026-09-28T20:10:03-04:00"
+updated: "2026-12-04T09:40:58-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, ai-literacy, computational-thinking]
 pedagogy: [well-being]
-connected_resources: [ai-guidance-by-age]
 connected_faqs: [ai-guidance-children-under-13]
 level: [k 12, preschool]
 confidence: high
+connected_concepts: [developmental-psychology, k-12, ai-literacy, computational-thinking, educational-robotics, pedagogical-agent, game-based-learning, experiential-learning, ai-education, math-education, writing-education, well-being, agency, pedagogical-safety, trust-calibration, equity-in-ai-education, digital-divide, parents-and-families]
+connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026]
 translation_of: concepts/early-childhood-elementary-ai-education
-source_updated: "2026-11-15T06:45:00-05:00"
-updated: "2026-11-15T10:12:55-05:00"
+source_updated: "2026-12-04T09:40:58-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -30,8 +32,6 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
-connected_concepts: [developmental-psychology, k-12, ai-literacy, computational-thinking, educational-robotics, pedagogical-agent, game-based-learning, experiential-learning, ai-education, math-education, writing-education, well-being, agency, pedagogical-safety, trust-calibration, equity-in-ai-education, digital-divide, parents-and-families]
-connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026]
 ---
 *Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
 
@@ -48,7 +48,7 @@ connected_articles: [early-childhood-ai-holistic-competencies-review-2026, prese
 
 ## Introducción
 
-Esta página abarca los años de preescolar y de primaria temprana, donde el juego es el modo de aprendizaje dominante y un adulto media la mayoría de los encuentros con una herramienta. Los cursos superiores de primaria, donde toman el relevo la enseñanza por asignaturas y el despliegue a toda la clase, se tratan en [[primary-education|educación primaria]]. Los niños pequeños interactúan con la IA cada vez más temprano —a través de juguetes con IA, chatbots, plataformas de [[adaptive-learning|aprendizaje adaptativo]] y robots de aula—, aunque difieren en su desarrollo de los estudiantes de K-12 y de educación superior que dominan la mayor parte de la [[research-methods-aied|investigación]] sobre IA en la educación. Esa franja más joven tiene su propia base de evidencia. Se sitúa dentro del paraguas más amplio de [[k-12|K-12]], pero es distinto porque las preocupaciones son específicas del desarrollo: el [[game-based-learning|juego]] como modo principal de aprendizaje, el andamiaje adulto (padres/madres y docentes), la [[ai-literacy|alfabetización en IA]] apropiada para la edad, y una atención acentuada al [[well-being|bienestar]] y a la [[pedagogical-safety|seguridad]]. La explicación evolutiva que sustenta estas afirmaciones —cómo cambian las capacidades con la edad y por qué «apropiado para la edad» es una relación y no una etiqueta— está en [[developmental-psychology|psicología del desarrollo]].
+En los años de preescolar y de primaria temprana, el juego es el modo de aprendizaje dominante y un adulto media la mayoría de los encuentros con una herramienta. Los cursos superiores de primaria, donde toman el relevo la enseñanza por asignaturas y el despliegue a toda la clase, se tratan en [[primary-education|educación primaria]]. Los niños pequeños interactúan con la IA cada vez más temprano —a través de juguetes con IA, chatbots, plataformas de [[adaptive-learning|aprendizaje adaptativo]] y robots de aula—, aunque difieren en su desarrollo de los estudiantes de K-12 y de educación superior que dominan la mayor parte de la [[research-methods-aied|investigación]] sobre IA en la educación. Esa franja más joven tiene su propia base de evidencia. Se sitúa dentro del paraguas más amplio de [[k-12|K-12]], pero es distinto porque las preocupaciones son específicas del desarrollo: el [[game-based-learning|juego]] como modo principal de aprendizaje, el andamiaje adulto (padres/madres y docentes), la [[ai-literacy|alfabetización en IA]] apropiada para la edad, y una atención acentuada al [[well-being|bienestar]] y a la [[pedagogical-safety|seguridad]]. La explicación evolutiva que sustenta estas afirmaciones —cómo cambian las capacidades con la edad y por qué «apropiado para la edad» es una relación y no una etiqueta— está en [[developmental-psychology|psicología del desarrollo]].
 
 ## Cómo se agrupa la investigación
 
@@ -90,6 +90,8 @@ Como los estudiantes jóvenes son más vulnerables y menos capaces de autorregul
 Una comparación de cuatro países agudiza la brecha curricular: las directrices nacionales de educación infantil de Japón, Corea del Sur y China no contienen ninguna referencia explícita a la alfabetización en IA (el plan de acción de la ciudad de Shanghái es la única excepción, y no especifica progresiones de aprendizaje), mientras que Australia muestra solo una alineación limitada y desigual —más fuerte en la interacción con agentes de IA, ausente en la comprensión de las relaciones entre personas e IA—, lo que deja la alfabetización en IA al hogar ([[ai-literacy-ecec-curricula-four-country-2026|Cohrssen et al. (2026)]]).
 
 Una primera ventana de neuroimagen sobre esta cuestión llega con una cautela: niños de 6 a 7 años que mantuvieron una conversación hablada de cinco minutos con ChatGPT en un escáner de resonancia magnética mostraron una conectividad dentro de la red más débil que los adultos en las redes de control frontoparietal, de relevancia y de atención dorsal, con puntuaciones de creatividad equiparadas, y carecían del acoplamiento creatividad–conectividad que mostraban los adultos. Como esas funciones ejecutivas aún son inmaduras en el primer curso, los autores leen el resultado como relevante para el debate sobre la edad mínima, a la vez que señalan como límites de lo que zanja un posible sesgo de encuadre y la ausencia de un control sin ChatGPT ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]).
+
+**En los entornos de primera infancia, la IA generativa ha llegado como software de oficina.** Setenta y cinco educadores australianos describieron el uso de [[generative-ai|IA generativa]] para la administración, la planificación y la evaluación, la comunicación con las familias y el desarrollo profesional, y ninguno durante el tiempo de contacto con los niños ([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani et al., 2027]]). El beneficio es tiempo y andamiaje analítico para la documentación; el costo se acumula con la amplitud, desde la privacidad infantil y el tono poco auténtico en un solo propósito hasta la alienación profesional y las preocupaciones de gobernanza de datos en cuatro. Una política sectorial que da por supuesto el uso en el aula apuntaría a la puerta equivocada.
 
 ## Concepciones erróneas
 

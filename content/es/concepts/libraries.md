@@ -1,6 +1,7 @@
 ---
 title: "Bibliotecas"
 created: "2026-11-05T03:45:00-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -12,10 +13,6 @@ level: [higher ed, adult learning]
 page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
-updated: "2026-11-29T13:00:49-05:00"
-translation_of: "concepts/libraries"
-source_updated: "2026-11-28T16:10:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -26,8 +23,15 @@ ai_assist:
     role: translation
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
 connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+translation_of: "concepts/libraries"
+source_updated: "2026-11-30T07:52:09-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -66,6 +70,8 @@ Las bibliotecas imparten instrucción sobre IA antes de tener un [[curriculum-de
 La capacidad del personal es la restricción recurrente en el trabajo de encuesta: se estudió a 412 bibliotecarios académicos de 38 instituciones nigerianas por sus estrategias de [[student-engagement|implicación estudiantil]] en alfabetización informacional e instrucción en IA, y el desarrollo del personal reaparece en las revisiones como la intervención que las bibliotecas solicitan ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). La pregunta operativa no es si formar al personal, sino si la formación está ligada a un servicio que la biblioteca ha decidido prestar.
 
 La dotación de personal es donde las revisiones discrepan del relato de la sustitución. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole y Osuagwu (2026)]] hicieron una búsqueda PRISMA que redujo 1.684 registros a 42 estudios y encontraron transformación de roles y no reemplazo: puestos dedicados de bibliotecario de IA, tareas de IA absorbidas por el trabajo de referencia, instrucción, metadatos y gestión, y cinco grupos de competencias recurrentes encabezados por la IA y la [[statistics-and-data-science-education|alfabetización en datos]] y la [[critical-thinking|evaluación crítica]] de la salida de las máquinas. Su hallazgo sobre la formación es el práctico: la literatura espera [[professional-training|recualificación]] mientras informa de poco apoyo estructurado para ella.
+
+Esa literatura cuenta la recualificación como disponible o ausente; un comentario de una sola institución pregunta quién queda dentro de ella. Murph sostiene que los programas para el personal bibliotecario se refieren a quienes administran y a los [[librarians|bibliotecarios]], mientras que el personal de apoyo y el estudiantado con becas de trabajo que se ocupa de buena parte del trabajo que ahora alcanzan las herramientas quedan fuera: estudiantes que son empleados según la Ley de Normas Laborales Justas (Fair Labor Standards Act) de 1938, en su versión enmendada, y de cuyas horas mal pagadas depende la biblioteca. Los supervisores que piden a quienes menos pueden negarse que prueben una herramienta de IA convierten la adopción en una prueba sobre las personas con menos posición, lo que hace de la brecha de formación una cuestión de quién cuenta como personal antes que una cuestión de horas ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## El acceso público como cuestión de IA
 

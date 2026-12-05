@@ -1,17 +1,21 @@
 ---
 title: Enmarcar el uso de la IA para el estudiantado
 created: "2026-09-28T20:16:26-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy]
 pedagogy: [collaborative-learning, motivation]
 connected_faqs: [course-ai-policy]
+connected_podcasts: [say-why-framing-ai-use]
+connected_videos: [rethinking-ai-in-education]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
+connected_concepts: [reducing-ai-misuse, ai-literacy, student-experience, technology-acceptance-model, educational-policy-ai, academic-integrity, motivation, self-determination-theory, agency, trust-calibration, student-engagement, misconceptions]
+connected_articles: [genai-support-threaten-learning-k20-expert-consensus-2026, mccorkle-aligned-genai-course-policy-2025, moral-panic-genai-classroom, student-rationalization-ai-writing, student-regulatory-awareness-genai, ai-anxiety-strategic-regulation-writing-2026, chatgpt-inoculation-training-verification-2026, ai-fallibility-warning-help-seeking, shame-guilt-ai-regulation-computing-education, access-not-enough-ai-tutoring-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, youtube-frames-chatgpt-education, ai-ethics-education-public-discourse, ithaka-sr-ai-skills-college-graduates-2026, ssaho-ai-academic-integrity-review-2025]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-18T16:50:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -27,10 +31,6 @@ ai_assist:
     role: translation
     date: "2026-10-09"
     agent: hermes-agent
-connected_concepts: [reducing-ai-misuse, ai-literacy, student-experience, technology-acceptance-model, educational-policy-ai, academic-integrity, motivation, self-determination-theory, agency, trust-calibration, student-engagement, misconceptions]
-connected_articles: [genai-support-threaten-learning-k20-expert-consensus-2026, mccorkle-aligned-genai-course-policy-2025, moral-panic-genai-classroom, student-rationalization-ai-writing, student-regulatory-awareness-genai, ai-anxiety-strategic-regulation-writing-2026, chatgpt-inoculation-training-verification-2026, ai-fallibility-warning-help-seeking, shame-guilt-ai-regulation-computing-education, access-not-enough-ai-tutoring-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, youtube-frames-chatgpt-education, ai-ethics-education-public-discourse, ithaka-sr-ai-skills-college-graduates-2026, ssaho-ai-academic-integrity-review-2025]
-connected_videos: [rethinking-ai-in-education]
-connected_podcasts: [say-why-framing-ai-use]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -71,6 +71,8 @@ Como la mera conciencia de las reglas no cambia la conducta, un encuadre eficaz 
 
 La palanca de encuadre más directa es dar la *razón* de cada límite tarea por tarea, redactada como si se hablara al estudiantado («usted…», «nosotros…»). El caso de diseño de [[mccorkle-aligned-genai-course-policy-2025|McCorkle (2025)]] documenta el mecanismo: después de que las conversaciones de tutoría revelaran que el estudiantado que había leído una prohibición no creía que se le aplicara, reconstruyó la política de modo que cada uso permitido o no permitido de la IA generativa quedara justificado por la [[assessment|evaluación]] concreta que protege. Un ejemplo: la ayuda de IA generativa con los objetivos de aprendizaje no se permite porque «estoy evaluando su capacidad de redactar objetivos de aprendizaje específicos, medibles y de un nivel apropiado». Entregó ese razonamiento tanto en el programa de la asignatura como en recordatorios oportunos dentro de las instrucciones de las tareas. Enmarcar por razonamiento es una medida de [[equity-in-ai-education|equidad]] tanto como de persuasión: presupone menos conocimiento compartido sobre autoría, originalidad y atribución, y convierte la política en un diálogo y no en un veredicto ([[academic-integrity|integridad académica]]).
 
+El estudiantado trata el precedente como la norma. A lo largo de siete entrevistas y 331 comentarios de texto libre en una universidad, la norma vinculante se describía como la del departamento y la de cada docente, con la [[educational-policy-ai|orientación universitaria]] como telón de fondo, y los autores describen la comprensión que las personas participantes tenían de su contenido como superficial: muchas la hojeaban o la daban por supuesta, y varias confundían las normas sobre IA generativa con las normas generales de integridad. La pregunta operativa pasó a ser «¿esto está permitido aquí?», respondida desde lo que un evaluador ya había aceptado, y el estudiantado pedía casos más que prosa: «necesitan ejemplos para que el estudiantado sepa. Vale. ¿Qué es justo y qué no?». Los [[worked-examples|ejemplos resueltos]] por tarea son, por tanto, los que portan el encuadre ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
+
 ### Reencuadrar la ansiedad y la incertidumbre como competencia evaluativa
 
 Un estudio de [[mixed-methods-research|métodos mixtos]] sobre la [[writing-education|escritura académica]] encontró que la [[anxiety-and-stress|ansiedad ante la IA]] no es simplemente una barrera: el estudiantado que se preocupaba por la exactitud y el plagio era *más* propenso a verificar, contrastar y revisar la salida de la IA en lugar de tomarla al pie de la letra. El estudio enmarca la [[ai-literacy|alfabetización en IA]] menos como aceptación y más como **competencia regulatoria**, es decir, la capacidad de cuestionar las salidas, revisarlas de forma selectiva y mantener la responsabilidad de autoría.([[ai-anxiety-strategic-regulation-writing-2026|Kim, 2026]]) Enmarcar el uso de la IA para el estudiantado significa canalizar la ansiedad productiva hacia la evaluación y no suprimirla.
@@ -78,6 +80,10 @@ Un estudio de [[mixed-methods-research|métodos mixtos]] sobre la [[writing-educ
 ### Usar mensajes específicos para moldear conductas concretas
 
 Los mensajes pequeños y bien diseñados pueden cambiar la conducta. Un **mensaje de inoculación** sobre la falibilidad de ChatGPT aumentó la intención del estudiantado de verificar la información que le da la IA y su conducta real de verificación.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Del mismo modo, el simple hecho de advertir al estudiantado sobre la falibilidad de la IA aumentó la [[help-seeking|búsqueda de ayuda]] en un sistema de [[intelligent-tutoring|tutoría inteligente]], un encuadre de *cautela calibrada* en lugar de desconfianza generalizada.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Esto apunta a un principio general: enmarque honestamente los límites de la herramienta y el estudiantado calibrará su conducta en consecuencia en lugar de confiar en exceso o de rechazarla.
+
+Un recordatorio de dos frases basta para cambiar lo que el estudiantado pide, y el cambio sobrevive al curso. En un ensayo aleatorizado de un semestre con 1.024 estudiantes de primer año de programación, leer solo que la IA generativa debía actuar como tutora y no como fuente de respuestas (sin práctica, sin retroalimentación y sin sesión de refuerzo) elevó el prompting orientado al aprendizaje en 8 puntos porcentuales de inmediato y en 6 en el examen de fin de semestre, seis semanas después. La ganancia se situó exactamente en los componentes que nombra el mensaje: los guardarraíles subieron 21,7 puntos y el protocolo de tutoría 22,3, mientras que los otros cuatro componentes apenas se movieron ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
+
+El estudio también acota la afirmación. Enseñar explícitamente los seis componentes aportó de 39 a 51 puntos, y ninguna de las cuatro condiciones difirió en las puntuaciones del examen final, así que un mensaje de encuadre es un suelo duradero para cómo el estudiantado consulta la herramienta y no una vía al rendimiento. Lo que cambia es la interpretación por defecto, la herramienta como fuente de respuestas o como tutora, y por eso la versión más pequeña del mensaje sigue funcionando.
 
 ### Asegurar el compromiso y la adopción, no solo el acceso
 
@@ -100,6 +106,7 @@ El encuadre también pone precio a la credencial más adelante: con unos 1.750 p
 - **Canalizar la ansiedad hacia la evaluación.** Enmarque la incertidumbre sobre la exactitud como una razón para verificar y revisar, no como una razón para evitarla o hacer trampas.
 - **Usar mensajes honestos y específicos** (por ejemplo, inoculación y advertencias de falibilidad) que construyan una cautela calibrada en lugar de confianza o desconfianza generalizadas.
 - **Vender el propósito.** Conecte el uso de la IA con el aprendizaje duradero y con la [[agency|agencia]] de quien aprende, y acompañe los mensajes con el apoyo que convierte la intención en adopción.
+- **Hacer del propio orden el encuadre.** Situar la autorización en el paso 1 de una guía de 16 pasos enmarca el uso de la IA como algo que el estudiantado pide permiso para hacer antes de empezar, y no como una [[ai-use-disclosure|declaración]] hecha en el momento de entregar, y emparejar cada oportunidad con su riesgo dentro de un único documento de seis secciones evita que cualquiera de las dos listas se convierta en el mensaje. La secuencia se revisó a partir de la confusión del estudiantado en lugar de redactarse de una vez: los documentos de un minuto que informaban de incertidumbre sobre cuánta verificación de la salida se exigía produjeron los pasos de verificación y de consideración ética, y 22 asistentes a una conferencia que pedían algo rápido que consultar en mitad de una tarea produjeron una infografía que condensa los pasos 1 a 8 y 9 a 16 ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
 - **Secuencia la herramienta según la fase de aprendizaje.** La afirmación práctica central del informe de consenso de 30 personas expertas es un orden: adquirir las ideas primero sin IA generativa, luego usarla para reforzar y consolidar lo aprendido, y después priorizar el pensamiento propio al aplicar esas ideas en contextos nuevos ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Su consejo al estudiantado es más directo: las ganancias de rendimiento a corto plazo toman atajos que sacrifican el aprendizaje necesario para el éxito a largo plazo.
 
 ## Concepciones erróneas

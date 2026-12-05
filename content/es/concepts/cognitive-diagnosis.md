@@ -1,13 +1,15 @@
 ---
 title: Diagnóstico cognitivo
 created: "2026-09-28T18:17:50-04:00"
-updated: "2026-11-15T10:15:00-05:00"
+updated: "2026-11-30T06:37:31-05:00"
 type: concept
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, student-modeling]
 assessment: [assessment, educational-measurement, psychometrically-aware-ai]
 confidence: high
+connected_concepts: [knowledge-tracing, knowledge-graph, student-modeling, educational-measurement, item-response-theory, assessment, intelligent-tutoring, adaptive-learning, personalized-learning, automated-assessment, learning-analytics]
+connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-trap-misconceptions, llm-misconception-difficulty-easy-trap, llm-student-misconception-identification, student-math-competence-clustering, moon-cognitive-agent-compilation-problem-solver-modeling-2026, educlaw-bench-pedagogical-llm-agents-2026, huang-interpretable-knowledge-tracing-2026, xie-hillm-cd-2026, yasir-llm-tutoring-agents-2026, zhang-ct-ai-training-test-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, personalized-neural-cognitive-architecture-search-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, llm-common-modeling-mistakes-formalisms-2026, mechanics-cognitive-diagnostic-physics-2026, exrec-exercise-recommendation-knowledge-tracing-2025, llm-distractor-generation-student-reasoning-2026, misconception-acquisition-dynamics-llms-2026, pivot-generative-video-tutors-stem-2026, colearn-agentic-tutor-co-learning-loop-2026, omniedu-open-educational-foundation-models-2026, culturally-embedded-ai-diagnostic-assessment-2026]
 translation_of: concepts/cognitive-diagnosis
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:37:31-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -19,8 +21,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [knowledge-tracing, knowledge-graph, student-modeling, educational-measurement, item-response-theory, assessment, intelligent-tutoring, adaptive-learning, personalized-learning, automated-assessment, learning-analytics]
-connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-trap-misconceptions, llm-misconception-difficulty-easy-trap, llm-student-misconception-identification, student-math-competence-clustering, moon-cognitive-agent-compilation-problem-solver-modeling-2026, educlaw-bench-pedagogical-llm-agents-2026, huang-interpretable-knowledge-tracing-2026, xie-hillm-cd-2026, yasir-llm-tutoring-agents-2026, zhang-ct-ai-training-test-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, personalized-neural-cognitive-architecture-search-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, llm-common-modeling-mistakes-formalisms-2026, mechanics-cognitive-diagnostic-physics-2026, exrec-exercise-recommendation-knowledge-tracing-2025, llm-distractor-generation-student-reasoning-2026, misconception-acquisition-dynamics-llms-2026, pivot-generative-video-tutors-stem-2026, colearn-agentic-tutor-co-learning-loop-2026, omniedu-open-educational-foundation-models-2026, culturally-embedded-ai-diagnostic-assessment-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -53,6 +53,7 @@ Mientras que el seguimiento del conocimiento suele estimar un dominio escalar a 
 - **Diagnóstico anclado en el lenguaje en lugar de incrustaciones de identificadores.** [[process-grounded-language-cognitive-diagnosis-2026|Liu et al. (2026)]] sustituyen los identificadores discretos de estudiante, ejercicio y concepto por esquemas de conceptos construidos con LLM y evidencia anclada en procesos, y calibran el estado posterior de cada estudiante a partir de sus registros de respuesta. En tres conjuntos de datos de [[math-education|educación matemática]] de [[online-teaching-and-learning|plataformas de enseñanza en línea]], el marco alcanza 83,51% de ACC y 85,37% de AUC en XES3G5M, y 87,16% de ACC en MOOC, con la mejora concentrada exactamente donde se degradan los modelos clásicos de diagnóstico cognitivo: conceptos nuevos (+4,60 de ACC frente a KCD) y entradas ausentes en la matriz Q (+4,52). Al ablacionar la evidencia estructurada, la exactitud en MOOC cae del 87,16% al 78,95%, así que la mejora proviene de la estructura derivada del lenguaje y no de la escala del modelo. ([[process-grounded-language-cognitive-diagnosis-2026|Liu et al., 2026]])
 - **Las tareas culturalmente situadas pueden preceder al análisis con IA.** [[culturally-embedded-ai-diagnostic-assessment-2026|Anggara et al. (2026)]] hicieron que 178 estudiantes de secundaria en Indonesia completaran tareas abiertas con contexto cultural antes del análisis de respuestas con IA; los diagnósticos de la IA coincidieron con la evaluación de expertos (ICC = 0,81), mientras que la contextualización cultural se asoció con el desempeño matemático simbólico (β = 0,42) y con la implicación (β = 0,37).
 - **La configuración de estrategias puede diagnosticarse, no solo el estado de conocimiento.** Cinco dimensiones estimadas a partir de 36.234 acciones de un juego de gramática predijeron el éxito siguiente con un AUC de 0,826 excluyendo los recuentos de errores actuales, y variaron dentro de los estudiantes (ICC = 0,14) y no entre ellos ([[configuration-aware-diagnostic-adaptive-scaffolding-2026|Geoffre et al. (2026)]]).
+- **Un diagnóstico se mantiene, no solo se ajusta.** Los modelos diagnósticos de grafo pasan mensajes entre estudiantes, ejercicios y conceptos, de modo que añadir un estudiante perturba las incrustaciones de vecinos a varios saltos de distancia y los perfiles de dominio consolidados se desplazan sin nueva evidencia sobre esos estudiantes. Un envoltorio de [[machine-learning|aprendizaje continuo]] que divide la incrustación de cada nodo en una mitad única de etapa y otra genérica de etapa, actualizando con la etapa más reciente y no con todo el historial, supera al ajuste fino ingenuo en AUC (0,7108 frente a 0,7046 en ASSIST-17), mientras que el reentrenamiento completo sigue liderando en calidad de ranking (0,6950 frente a 0,6702) ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Por qué importa
 

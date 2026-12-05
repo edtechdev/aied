@@ -1,8 +1,10 @@
 ---
 title: Interpretar y aplicar la investigación en AIED
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-30T07:52:09-05:00"
 type: concept
+connected_podcasts: [performance-illusion]
+connected_videos: [applying-aied-research]
 foundations: [limitations-in-aied-research]
 research_method: [literature review]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied, meta-analysis-systematic-review, quantitative-research]
@@ -12,8 +14,10 @@ audience: [instructors, administrators, instructional designers, software develo
 page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
+connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
+connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
 translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -29,10 +33,6 @@ ai_assist:
     role: translation
     date: "2026-10-09"
     agent: hermes-agent
-connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
-connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
-connected_videos: [applying-aied-research]
-connected_podcasts: [performance-illusion]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -118,6 +118,7 @@ Traducciones llanas, para que pueda hojear un estudio o la página de un proveed
 - **Se da por resuelta la calificación automatizada.** Una alta concordancia con evaluadores humanos es fiabilidad, no calidad. En un estudio de calificación, los evaluadores humanos coincidieron con el consenso de varios evaluadores en torno a r = 0,88, de modo que las puntuaciones automatizadas cercanas a r = 0,85 ya estaban en el propio techo de medición de la tarea ([[know-when-to-trust-ai-scoring-reliability-2026|Cuándo confiar en la calificación con IA]]).
 - **La lista de referencias hace un trabajo pesado.** Se confirmaron treinta entradas de referencia con información bibliográfica verificablemente fabricada en 14 artículos de [[cs-education|educación en informática]], todos de 2025 y 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]]). Si una afirmación se apoya en una cita, compruebe la cita.
 - **Nadie midió la conducta de la que depende su política.** En 493 registros deduplicados y 14 estudios prioritarios, ningún estudio midió si la verificación tuvo éxito *y* qué hizo después quien aprendía con ella, juzgado contra un estándar independiente de calidad del resultado ([[verification-quality-reliance-calibration-genai-2026|verificación y calibración de la dependencia]]). Las políticas de curso dependen exactamente de esa conducta.
+- **La afirmación es sobre dónde está la atención, no sobre qué funciona.** Un hallazgo de que el [[language-learning|aprendizaje de lenguas]] es el área de más rápido crecimiento de la IA en la educación proviene de un modelo de temas sobre 5.821 resúmenes de un solo índice, solo en inglés, de 2016 a 2025, ordenados en diez temas. Pregunte por cada uno de ellos y por cómo se asignaron las etiquetas, porque el tamaño de un tema cuenta los resúmenes que usan su vocabulario. Cuando cada resumen va a su tema de mayor probabilidad, una proporción que baja puede significar reclasificación y no menos trabajo, así que la línea de tendencia describe la escritura y no el aprendizaje ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Si está construyendo o comprando una herramienta
 

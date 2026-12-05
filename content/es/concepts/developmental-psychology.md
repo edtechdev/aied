@@ -1,22 +1,26 @@
 ---
 title: Psicología del desarrollo
 created: "2026-11-12T22:30:00-05:00"
-updated: "2026-11-15T10:10:18-05:00"
+updated: "2026-12-04T12:18:03-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [research-methods-aied]
 contributors: [editor]
-translation_of: concepts/developmental-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, executive-function, self-regulated-learning, scaffolding, cognitive-offloading, well-being, creativity, ai-literacy, longitudinal-research, research-methods-aied]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-development-2026, clara-developmental-appropriateness-children-stories-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, genai-reliance-executive-functioning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, adolescent-chatbot-self-disclosure-help-seeking-2026, ai-connectedness-adolescent-mental-health-2026, ai-play-framework-early-childhood-2026, age-tiered-ai-literacy-guidebooks-2026, preservice-early-childhood-genai-magnetism-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sharma-chatgpt-dependency-executive-dysfunction-stress-2026]
+translation_of: concepts/developmental-psychology
+source_updated: "2026-12-04T12:18:03-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -36,7 +40,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-dev
 
 La psicología del desarrollo está debajo de varias páginas de este corpus sin ser ninguna de ellas. La [[cognitive-psychology|psicología cognitiva]] explica los mecanismos —memoria de trabajo, carga, sesgo, recuperación— pero no dice nada sobre cómo cambian esos mecanismos con la edad. [[early-childhood-elementary-ai-education|Educación infantil]] es una página de nivel: cubre la educación infantil y primaria como contextos, y su nota de alcance dice explícitamente que sus preocupaciones son específicas del desarrollo sin ofrecer la explicación evolutiva. [[parents-and-families|Madres, padres]] cubre el hogar como contexto. Lo que ninguna hace es tratar el desarrollo mismo como marco explicativo: la razón por la que un diseño que sirve a una franja de edad falla en otra, y la razón por la que las afirmaciones sobre efectos a largo plazo en una mente en desarrollo son tan difíciles de sostener.
 
-Ese marco importa más en la educación con IA que en la mayoría de los campos, porque las herramientas de IA suelen evaluarse con adultos y después desplegarse hacia abajo. Un chatbot probado con estudiantes de grado llega a un niño de 12 años mediante una licencia escolar; una aplicación de generación de cuentos diseñada para primeros lectores llega a las aulas; los juguetes de IA entran en el juego antes de que nadie haya preguntado qué le hacen al juego. Las revisiones del corpus llegan una y otra vez a la misma conclusión desde direcciones distintas: la evidencia evolutiva es escasa, los mecanismos son plausibles y las orientaciones se escriben por delante de la investigación.
+Ese marco importa más en la educación con IA que en la mayoría de los campos, porque las herramientas de IA suelen evaluarse con adultos y después desplegarse hacia abajo. Un chatbot probado con [[undergraduate-education|estudiantes de grado]] llega a un niño de 12 años mediante una licencia escolar; una aplicación de generación de cuentos diseñada para primeros lectores llega a las aulas; los juguetes de IA entran en el juego antes de que nadie haya preguntado qué le hacen al juego. Las revisiones del corpus llegan una y otra vez a la misma conclusión desde direcciones distintas: la evidencia evolutiva es escasa, los mecanismos son plausibles y las orientaciones se escriben por delante de la investigación.
 
 ## Etapas y capacidades como restricciones de diseño
 
@@ -49,6 +53,8 @@ El riesgo de todos esos esquemas es que las franjas se conviertan en proxies gro
 ## La función ejecutiva como constructo operativo
 
 Cuando el corpus se vuelve específico sobre el mecanismo, suele aterrizar en la función ejecutiva: los procesos que planifican, inhiben, cambian y mantienen información el tiempo suficiente para usarla. La pregunta evolutiva es cuál de ellos apoya una herramienta dada, y si el apoyo sobrevive a la herramienta. La separación que hacen Vasileiou y colaboradores entre compensación, andamiaje y desarrollo es la formulación más nítida de la distinción, y la explicación de Klarin sobre la dependencia adolescente nombra el modo de fallo: las capacidades que se desplazan todavía se están formando. El constructo, su medición y la evidencia sobre la dependencia tienen ahora su propia página, [[executive-function|función ejecutiva]].
+
+Que un chatbot desarrolle una capacidad o solo la andamie está en gran medida sin resolver: de los estudios que una revisión retuvo sobre entrenamiento de la función ejecutiva con chatbots, casi todos midieron ganancias inmediatas o en la tarea entrenada, y el seguimiento más largo que realizó cualquiera de ellos fue de un mes ([[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis et al. (2025)]]). Una ganancia medida al final del entrenamiento no puede separar una capacidad desarrollada de un desempeño bien andamiado.
 
 ## La adolescencia como caso distinto
 

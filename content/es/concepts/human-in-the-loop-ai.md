@@ -1,8 +1,10 @@
 ---
 title: IA con intervención humana (HITL)
 created: "2026-09-25T04:31:15-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
+connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
 type: concept
 foundations: [ai-education]
 technology: [generative-ai, human-in-the-loop-ai, learning-analytics, llm]
@@ -11,10 +13,6 @@ level: [higher ed, k 12]
 confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
-translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-11-29T08:55:00-05:00"
-translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -44,8 +42,16 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, automation-bias, guardrails, formative-assessment, automated-assessment, scaffolding, teacher-role, ai-literacy, intelligent-tutoring, feedback, student-experience, self-regulated-learning, metacognition, educational-development, generative-ai, agency, pedagogical-safety, trust-calibration, agentic-ai, cognitive-offloading, cognitive-surrender, student-support-and-success]
 connected_articles: [shi-human-ai-complementarity-safety-2026, zhai-science-literacy-generative-ai-coherence-2026, fonteles-embodied-learning-human-in-the-loop-multimodal-2026, lee-learner-question-types-ai-education-2026, ilieva-agentic-genai-higher-education-2026, ko-hughes-vsd-student-centered-its-2026, human-in-the-loop-ai-scoring-national-assessment-2026, ai-teammate-task-distribution-medical-training-2026, agentic-ai-education-scoping-review, becerra-aicofe-feedback-2026, calibrating-trustworthiness-llm-education-2026, code-gen, cong-confidence-asag-2026, chen-teacharena-language-agents-realistic-teaching-2026, llm-difficulty-calibration-programming-exams-2026, llms-do-not-grade-essays-like-humans-2026, kim-ai-andragogy-2026, scaffolding-systematic-reviews-2026, ai-assisted-instructor-supervised-grading-feedback, lopez-pernas-llm-appropriate-student-support-2026, breideband-community-builder-cobi-2026, cvengros-grading-handwritten-chemistry-ai-2026, falahat-chatgpt-grading-pharmacy-exams-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, ai-standardized-patient-scaffolding-medical-2026, tripartite-feedback-framework-ai-assessment-2026, adapted-stories-social-story-intervention-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, llm-grading-assistants-public-health-2026, when-students-prefer-ai-scoring-feedback-2026, student-query-demand-hybrid-ai-support-2026, in-the-loop-educational-ai-learning-sciences-2026, tuo-armada-multi-agent-debate-overreliance-2026, capodieci-humanities-hil-2026, teeni-control-ai-by-design-human-learning-2026, liu-teachers-detect-ai-factual-errors-2026]
+translation_of: concepts/human-in-the-loop-ai
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
@@ -116,7 +122,7 @@ El diseño con intervención humana se ha vuelto central en los debates sobre la
 - **Reformulado como socio analítico de apoyo.** [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone et al. (2026)]] reformulan la IA con intervención humana, de puerta de aprobación a socio analítico de apoyo cuyas clasificaciones erróneas y casos límite se convierten en insumos para la negociación humana de significado, no en defectos que filtrar. En su codificación a nivel de oración de 18.883 muestras etiquetadas, el modelo detectó la presencia de constructos con una exactitud global del 81,94%, pero nunca juzgó la calidad ni la relevancia, de modo que los casos en disputa se devolvían al refinamiento humano del libro de códigos.
 - **Agencia de quien aprende.** Mantener a una persona en el bucle preserva la [[agency|agencia de quien aprende]] y sostiene el [[self-regulated-learning|aprendizaje autorregulado]], contrarrestando la [[cognitive-offloading|dependencia excesiva]] que puede inducir una asistencia plenamente autónoma.
 
-- **El propio estudiantado sitúa a la persona en el extremo de altas consecuencias.** Entre 93 estudiantes de grado, el 81,7% prefirió la calificación humana para un trabajo final que valía el 40% de la nota, 75 de 93 querían que la IA asistiera en lugar de reemplazar a quienes califican, y 69 querían que la calificación con IA fuera siempre revisada por una persona ([[when-students-prefer-ai-scoring-feedback-2026|Yildirim-Erbasli et al. (2026)]]).
+- **El propio estudiantado sitúa a la persona en el extremo de altas consecuencias.** Entre 93 [[undergraduate-education|estudiantes de grado]], el 81,7% prefirió la calificación humana para un trabajo final que valía el 40% de la nota, 75 de 93 querían que la IA asistiera en lugar de reemplazar a quienes califican, y 69 querían que la calificación con IA fuera siempre revisada por una persona ([[when-students-prefer-ai-scoring-feedback-2026|Yildirim-Erbasli et al. (2026)]]).
 - **Confianza y calibración.** La supervisión humana transparente sostiene la [[trust-calibration|calibración de la confianza]]: quienes aprenden y quienes enseñan saben que una persona cualificada respalda el sistema.
 - **Los criterios visibles antes de la revisión elevan la concordancia.** [[calibrating-trustworthiness-llm-education-2026|Coscia et al. (2026)]] hallaron que mostrar las métricas de fiabilidad a quienes revisaban mientras comparaban respuestas de LLM elevaba la concordancia entre evaluadores de un alfa de Krippendorff de 0,3987 a 0,4931, mientras que añadir más medidas añadía carga cognitiva sin contrapartida.
 - **La agencia acotada como arquitectura, no como advertencia.** El marco AGAI-HE de [[ilieva-agentic-genai-higher-education-2026|Ilieva et al. (2026)]] para el apoyo al aprendizaje [[agentic-ai|agéntico]] integra la supervisión en el propio modelo, como una tercera capa junto a las capas de flujo de trabajo pedagógico y de apoyo agéntico: define el uso aceptable de la IA, los límites pedagógicos, las reglas de [[privacy|privacidad]], los [[ai-use-disclosure|requisitos de divulgación]], la verificación de fuentes, los puntos de control del profesorado, los mecanismos de [[academic-integrity|integridad]] y la responsabilidad humana final, y exige que cada función agéntica se remita a un requisito de aprendizaje, a un propósito de evaluación o a un control de gobernanza. Es una concreción del principio de que la HITL es una propiedad del diseño de sistemas y no una declaración de política, y el estudio de percepción de los autores con 130 estudiantes recuerda que añadir orquestación agéntica bajo esa supervisión no se registró, por sí solo, como un mejor apoyo al aprendizaje que un chatbot.
@@ -129,6 +135,8 @@ El diseño con intervención humana se ha vuelto central en los debates sobre la
 - **Evaluación y calificación automatizadas:** los sistemas HITL combinan la generación y la puntuación con IA con la validación humana en la calificación de respuestas cortas ([[cong-confidence-asag-2026|Cong, 2026]]), la evaluación de autoexplicaciones ([[llm-automated-assessment-student-self-explanations|Lekshmi-Narayanan, 2026]]) y la [[automated-essay-scoring|calificación de ensayos]] ([[psyscore-essay-scoring-zpd-feedback|Xia, 2026]]). [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros y Kortemeyer]] hacen concreta esta idea en la calificación manuscrita de [[chemistry-education|química]] general, con altas consecuencias: como la fiabilidad de un LLM [[multimodal|IA multimodal]] varía según el formato de la respuesta (las respuestas textuales y de reacciones químicas son fiables, mientras que el dibujo y las gráficas puntúan peor que el azar) y los falsos positivos pasan inadvertidos para el estudiantado, convierten las puntuaciones brutas de la IA en una política selectiva de aceptación o aplazamiento mediante filtros de confianza — umbrales de crédito parcial, un umbral de riesgo basado en la [[item-response-theory|teoría de respuesta al ítem]] y la exclusión por tipo de problema — que remite a las personas los ítems inciertos y gráficos, un enfoque que los autores vinculan a los marcos de [[regulation|regulación]] que designan la IA en la [[assessment|evaluación educativa]] como de alto riesgo y exigen una supervisión humana documentada.
 - **Sistemas de retroalimentación:** se exige una supervisión humana documentada.
 - **Calificación HITL operativa en una evaluación nacional (2026):** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] hacen concreta la HITL a escala institucional en el examen Acredita EB de Uruguay. Como los errores del calificador LLM son sistemáticamente conservadores (califican por debajo), el flujo de trabajo emplea una lógica de puntos de decisión que dirige la revisión humana exactamente a los candidatos cuyo resultado de apto o no apto depende de la sección de escritura: las respuestas marcadas como aptas por la IA se aceptan con confianza, mientras que las marcadas como no aptas (15,3%–16,5% de los casos) las verifican evaluadores expertos, lo que reduce la carga de calificación completa en al menos un 50% con un riesgo residual de aprobar por un error de la IA de solo 0,2%–0,6%. Esto es la HITL como estrategia de asignación de recursos: las personas dirimen precisamente allí donde el sesgo conservador de la IA alteraría de otro modo resultados de altas consecuencias.
+
+- **La persona revisora puede ser la única evidencia de validez disponible.** [[kondo-ai-workplace-based-assessment-scoping-review-2026|Kondo et al., 2026]] encuentran que en la evaluación en el lugar de trabajo una persona supervisora que lee la salida absorbe la inestabilidad que, de otro modo, expondría la falta de evidencia de validez. Retirar a esa persona revisora retira la evidencia con ella, y por eso la ganancia de carga de trabajo en el campo sigue siendo pequeña.
 
 - **Derivar el umbral de aplazamiento de la propia resolución de la rúbrica (2026).** [[ai-assisted-instructor-supervised-grading-feedback|Cruz et al. (2026)]] fijan la tolerancia entre la IA y el docente en 0,5 puntos — la mayor discrepancia que no puede mover una entrega a través de una banda de anclaje — y escalan los valores atípicos a 0,8 puntos, enviando 11 de 362 entregas (3,0%) a revisión humana antes de liberar la retroalimentación.
 
@@ -145,6 +153,8 @@ El diseño con intervención humana se ha vuelto central en los debates sobre la
 - **La HITL como arquitectura de toda una disciplina, no de un solo flujo de trabajo.** [[zhai-science-literacy-generative-ai-coherence-2026|Zhai et al. (2026)]] especifican cuatro capas interconectadas, infraestructura de datos, desarrollo de modelos, interfaz pedagógica y gobernanza humana, sostenidas por tres principios: supervisión y agencia humanas, inteligencia coadaptativa y capacidad de respuesta al contexto.
 
 Una comprobación colocada después de la generación no es un proceso diseñado por una persona: cuando es quien aprende quien diseña las indicaciones y verifica la salida, el bucle gobierna la sustitución; cuando lo hace el sistema, la misma etiqueta describe la revisión del plan de una máquina ([[capodieci-humanities-hil-2026|Capodieci et al., 2026]]).
+
+Antes de ese proceso hay una pregunta previa: si la herramienta puede entrar siquiera en la actividad. Un marco de 2026 para la educación al aire libre propone cinco pruebas de admisión para cada uso (necesidad, proporcionalidad, inteligibilidad, reversibilidad y verificabilidad) que responde el diseño de la lección y no su salida. La reversibilidad es la prueba que muerde, porque una actividad que se derrumba cuando se agota la batería no se diseñó para ser comprobada. Con la admisibilidad resuelta de antemano, la versión de la lección sin la herramienta ya está escrita, que es lo que un paso de revisión no puede aportar una vez que la herramienta está dentro de la actividad ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
 
 ## Síntesis
 

@@ -1,13 +1,15 @@
 ---
 title: Teoría de respuesta al ítem
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-30T09:35:00-05:00"
 type: concept
 technology: [knowledge-tracing, student-modeling]
 assessment: [assessment-validity, educational-measurement, psychometrically-aware-ai]
 confidence: medium
+connected_concepts: [educational-measurement, assessment-validity, knowledge-tracing, student-modeling, psychometrically-aware-ai, adaptive-learning, automated-assessment, intelligent-tutoring]
+connected_articles: [unified-irt-framework-question-tutoring-dialogue-2026, explaining-question-difficulty-natural-language-2026, item-writing-flaws-irt-difficulty-2026, causal-modeling-competency-assessment-2026, assessment-latent-structure-human-llm-2026, assessing-quality-ai-generated-exams-field-2025, jin-glat-genai-literacy-assessment, llm-item-difficulty-prediction, llm-psychometric-calibration-cdp, llm-difficulty-calibration-programming-exams-2026, multimodal-item-parameter-estimation-2026, huang-interpretable-knowledge-tracing-2026, irt-human-genai-mcq-responses, razavi-powers-item-difficulty-llm-2026, cvengros-grading-handwritten-chemistry-ai-2026, process-grounded-language-cognitive-diagnosis-2026, bayesian-consensus-irt-item-banks-2026, assessing-teachers-ai-literacy-measurement-tools-2026, studentbench-ai-human-tutoring-gre-2026, llm-benchmark-secondary-science-topics-2026]
 translation_of: concepts/item-response-theory
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-30T09:35:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -23,8 +25,6 @@ ai_assist:
     role: translation
     date: "2026-10-09"
     agent: hermes-agent
-connected_concepts: [educational-measurement, assessment-validity, knowledge-tracing, student-modeling, psychometrically-aware-ai, adaptive-learning, automated-assessment, intelligent-tutoring]
-connected_articles: [unified-irt-framework-question-tutoring-dialogue-2026, explaining-question-difficulty-natural-language-2026, item-writing-flaws-irt-difficulty-2026, causal-modeling-competency-assessment-2026, assessment-latent-structure-human-llm-2026, assessing-quality-ai-generated-exams-field-2025, jin-glat-genai-literacy-assessment, llm-item-difficulty-prediction, llm-psychometric-calibration-cdp, llm-difficulty-calibration-programming-exams-2026, multimodal-item-parameter-estimation-2026, huang-interpretable-knowledge-tracing-2026, irt-human-genai-mcq-responses, razavi-powers-item-difficulty-llm-2026, cvengros-grading-handwritten-chemistry-ai-2026, process-grounded-language-cognitive-diagnosis-2026, bayesian-consensus-irt-item-banks-2026, assessing-teachers-ai-literacy-measurement-tools-2026, studentbench-ai-human-tutoring-gre-2026, llm-benchmark-secondary-science-topics-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -67,6 +67,7 @@ La TRT trata la habilidad (θ) y los parámetros de los ítems (dificultad, disc
 - **Filtrado de riesgo basado en TRT para la calificación selectiva con IA:** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros y Kortemeyer]] ajustan un modelo de TRT logístico de dos parámetros a datos de química manuscrita calificados por IA y definen el «riesgo» de aceptar un juicio de la IA como la desviación absoluta entre la puntuación normalizada de la IA y la probabilidad de crédito esperada por la TRT (Riesgo = |s−p|); aceptar solo los ítems dentro de una tolerancia elegida respecto a esta expectativa bayesiana marca las puntuaciones de IA «sorprendentes» para [[human-in-the-loop-ai|revisión humana]], lo que convierte la TRT de una herramienta pura de agregación de puntuaciones en un mecanismo operativo de aceptación o aplazamiento para la [[automated-assessment|evaluación automatizada]], uno que logró una alineación con la calificación humana similar a la de umbrales de crédito parcial más simples, pero con menor carga humana, aunque su lógica es menos transparente para audiencias no técnicas.
 
 - **La TRT como capa de calibración dentro de un modelo diagnóstico:** PLCD añade una cabeza de adivinación y deslizamiento inspirada en la TRT sobre las respuestas a nivel de ejercicio, mejorando la calidad de la probabilidad más que la precisión —el error de calibración esperado cayó de 0,071 a 0,037 en XES3G5M—, lo que convierte la TRT en una corrección interna del ruido de respuesta y no solo en un modelo de puntuación ([[process-grounded-language-cognitive-diagnosis-2026|Liu et al. (2026)]]).
+- **Un suelo de IA sustituye a la asíntota de adivinación cuando se permite la IA.** Cuando pegar la tarea en un asistente en vivo es la estrategia barata más potente, la asíntota inferior es igual a la tasa de éxito de esa estrategia, y un suelo de 0,50 conserva 0,33 de la información del ítem ([[peh-ai-floor-work-sample-tests-2026|Peh et al. (2026)]]).
 
 - **Calibración de divide y vencerás para bancos en evolución continua:** [[bayesian-consensus-irt-item-banks-2026|Jewsbury et al. (2026)]] tratan la recalibración de la TRT como un problema de escalado y no de ajuste. Cuando la generación de ítems con IA y la predicción de parámetros basada en características hacen que un banco sea más grande, más disperso y se actualice de forma continua, reajustar todo el historial de respuestas en cada actualización se vuelve cada vez más costoso; su *calibración por consenso* calibra en cambio cada periodo una sola vez y combina un periodo nuevo con las posteriores anteriores ya calculadas. Dos rasgos la separan del trabajo previo de divide y vencerás en TRT: los periodos no comparten una métrica latente, así que cada uno se vincula a una métrica de referencia mediante un criterio robusto de Haebara resuelto *por separado para cada extracción posterior* (lo que arrastra el error de enlace a las posteriores enlazadas), y cada periodo es su propio ajuste jerárquico que aporta una prior estimada, de modo que al producto ingenuo de posteriores hay que dividirle esa prior y reinstaurar una prior de consenso — lo que se reduce a la regla de la máquina de comité bayesiana cuando las priors son fijas. Frente a una referencia agrupada en cuatro periodos trimestrales del Duolingo English Test, las medias posteriores coincidieron en r = 0,998 (dificultad) y 0,991 (log-discriminación) con desviaciones estándar posteriores de r = 0,970 y 0,920, lo que deja una leve subdispersión (razón de desviaciones estándar 0,91–0,98) que fue mayor en el tercil de menor exposición por periodo. Es calibración de TRT rediseñada para las condiciones de aplicación que crean los bancos de ítems generados por IA.
 

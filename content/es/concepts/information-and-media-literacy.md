@@ -1,6 +1,7 @@
 ---
 title: "Alfabetización informacional y mediática"
 created: "2026-11-05T05:20:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking, academic-integrity]
 pedagogy: [critical-pedagogy]
@@ -10,10 +11,6 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
-translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -24,8 +21,15 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
+translation_of: "concepts/information-and-media-literacy"
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -67,6 +71,8 @@ La tercera es la capacidad. En una encuesta a 412 bibliotecarios académicos de 
 
 Las preguntas fundacionales de la alfabetización mediática suponían un creador con un propósito. Los deepfakes, la clonación de voz y los bots automatizados rompen ese supuesto de tres maneras: el artefacto puede no tener autor humano, la audiencia puede ser sintética y la intención puede ser la optimización para la implicación en lugar de la persuasión por parte de alguien.
 
+Una cuarta ruptura es más silenciosa: la persona que aparece en el encuadre puede no ser elección de nadie. En un seminario de posgrado sobre medios, las indicaciones despojadas de género seguían devolviendo a un profesor blanco y varón con traje ante una petición genérica de clase, y una petición sobre una persona dedicada a la investigación en medios devolvió a un hombre asiático. Nombrar el tema lo empeoró: al añadir «sobre feminismo», la investigadora desaparecía y la imagen se convertía en un cartel de consignas. La alfabetización mediática tiene por tanto un objeto representacional junto al de la procedencia, porque una indicación sin marcar se rellena desde la distribución de entrenamiento y el borrado llega como una imagen plausible en lugar de como un rechazo, lo que sitúa la lectura de esos valores por defecto dentro de la [[ai-literacy|alfabetización en IA]] ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
 **El argumento personalizado es el modelo actual de amenaza persuasiva.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] aleatorizaron a 900 adultos estadounidenses a debates en línea de diez minutos contra una persona o contra GPT-4, con o sin seis campos demográficos corrientes. El GPT-4 no personalizado era estadísticamente indistinguible de un oponente humano, mientras que el GPT-4 personalizado elevó un 81,2% las probabilidades de acuerdo posterior al debate y fue más persuasivo el 64,4% de las veces. Los participantes identificaron a un oponente de IA en aproximadamente tres de cada cuatro debates y aun así se desplazaron más cuando creían que el oponente era IA, de modo que la detección de la fuente no funcionó como inoculación. La manipulación era invisible en la prosa: las medidas de estilo apenas diferían entre condiciones, lo que sitúa la ventaja en qué argumentos se eligieron y no en cómo se escribieron.
 
 La evidencia curricular sugiere que las escuelas no se han puesto al día. Las entrevistas a expertos describen la [[teacher-education|formación docente]] como la restricción vinculante y no la resistencia estudiantil, y abogan por un encuadre de [[critical-pedagogy|pedagogía crítica]] que trate la evaluación como práctica ética y participativa en lugar de capacitación en herramientas. Un informe encargado para medios de servicio público encontró que la oferta para jóvenes de 14 a 19 años se inclinaba hacia habilidades funcionales de IA y se alejaba de la evaluación crítica, pese a revisar más de 40 marcos y entrevistar a 35 expertos ([[ai-literacies-young-adults-2025|el informe sobre alfabetizaciones en IA, 2025]]).
@@ -93,7 +99,7 @@ El profesorado puede tratar la salida de un detector como evidencia y no como ve
 
 Quienes diseñan currículos pueden mantener la producción en el curso. Crear medios es lo que hizo concreta la crítica en los estudios revisados aquí, y generar con IA la apoya solo cuando el estudiantado examina las elecciones que la herramienta hizo por él.
 
-Puntuar el constructo como desempeño y no como actitud pone en evidencia el punto débil. En un ensayo de ocho semanas de Code Craft con 28 estudiantes de grado tailandeses, la alfabetización digital subió de 1,51 a 2,82 en una [[rubrics|rúbrica]] de tres puntos, pero la gestión de la información promedió 1,92 y la creación de información 2,05 frente a 2,36 en comunicación y trabajo con otras personas ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij y Khlaisang, 2026]]). Las puntuaciones más bajas se situaron en el lado productivo del constructo, allí donde un curso que se detiene en la búsqueda y la evaluación nunca llega.
+Puntuar el constructo como desempeño y no como actitud pone en evidencia el punto débil. En un ensayo de ocho semanas de Code Craft con 28 [[undergraduate-education|estudiantes de grado]] tailandeses, la alfabetización digital subió de 1,51 a 2,82 en una [[rubrics|rúbrica]] de tres puntos, pero la gestión de la información promedió 1,92 y la creación de información 2,05 frente a 2,36 en comunicación y trabajo con otras personas ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij y Khlaisang, 2026]]). Las puntuaciones más bajas se situaron en el lado productivo del constructo, allí donde un curso que se detiene en la búsqueda y la evaluación nunca llega.
 
 Quienes dirigen programas pueden integrar a un bibliotecario o especialista en medios en el flujo de trabajo. El resultado instruccional más sólido de esta literatura proviene de un diseño en el que la consulta humana estaba integrada y no se ofrecía después.
 

@@ -1,7 +1,7 @@
 ---
 title: Educación musical
 created: "2026-11-17T15:00:00-05:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -10,17 +10,21 @@ discipline: [music education]
 audience: [instructors, curriculum designers, faculty developers]
 level: [k 12, higher ed]
 confidence: medium
-translation_of: concepts/music-education
-source_updated: "2026-11-16T20:55:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [arts-and-media-education, creativity, embodied-learning, assessment-validity, ai-feedback-quality, inclusive-learning, self-regulated-learning]
 connected_articles: [musical-education-ai-digital-transformation-2026, ai-feedback-violin-intonation-2026, ai-vocal-pedagogy-2026, embodied-string-learning-blindness-low-vision-musicians, gpt4o-mini-music-analysis-scoring, lee-ai-music-quiz-disciplinary-thinking-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, chatgpt-music-education-junior-high-2026, middle-school-genai-steam-interactions-2026]
+translation_of: concepts/music-education
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -59,7 +63,9 @@ Los sistemas adaptativos prometen el bucle que la práctica individual no puede 
 
 ## Implicación, motivación y el aula
 
-Los estudios de aula se agrupan en torno a la motivación más que al rendimiento. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang y Tang (2026)]] encuestaron cinco veces a lo largo de un semestre a 850 estudiantes universitarios de música de cuatro universidades chinas y modelaron la implicación en el aula, el flow y la inteligencia emocional musical autopercibida como procesos de crecimiento paralelos, que es el diseño más sólido del conjunto y aun así autoinformado. [[chatgpt-music-education-junior-high-2026|Weng y Chiang (2026)]] preguntaron a 508 estudiantes taiwaneses de secundaria básica qué moldeó su actitud hacia ChatGPT para el aprendizaje de letras, enlazando los módulos del marketing experiencial —Sentir, Experimentar, Pensar, Actuar y Relacionarse— con el [[technology-acceptance-model|modelo de aceptación de la tecnología]]. [[middle-school-genai-steam-interactions-2026|Zhao y Li (2026)]] observaron a doce estudiantes de octavo grado en seis grupos colaborativos a lo largo de dos módulos STEAM, uno de matemáticas e ingeniería y otro de matemáticas y música, y reúnen la muestra más pequeña y la única observación directa del uso.
+Los estudios de aula se agrupan en torno a la motivación más que al rendimiento. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang y Tang (2026)]] encuestaron cinco veces a lo largo de un semestre a 850 [[undergraduate-education|estudiantes universitarios]] de música de cuatro universidades chinas y modelaron la implicación en el aula, el flow y la inteligencia emocional musical autopercibida como procesos de crecimiento paralelos, que es el diseño más sólido del conjunto y aun así autoinformado. [[chatgpt-music-education-junior-high-2026|Weng y Chiang (2026)]] preguntaron a 508 estudiantes taiwaneses de secundaria básica qué moldeó su actitud hacia ChatGPT para el aprendizaje de letras, enlazando los módulos del marketing experiencial —Sentir, Experimentar, Pensar, Actuar y Relacionarse— con el [[technology-acceptance-model|modelo de aceptación de la tecnología]]. [[middle-school-genai-steam-interactions-2026|Zhao y Li (2026)]] observaron a doce estudiantes de octavo grado en seis grupos colaborativos a lo largo de dos módulos STEAM, uno de matemáticas e ingeniería y otro de matemáticas y música, y reúnen la muestra más pequeña y la única observación directa del uso.
+
+**La base de evidencia es más pequeña y más estrecha de lo que sugiere el volumen de afirmaciones.** Una revisión sistemática del campo retuvo diez estudios empíricos publicados entre 2020 y 2025, nueve de ellos valorados como altos en la MMAT, concentrados en universidades chinas y repartidos entre dos preguntas que rara vez se plantean juntas: si la IA cambia el aprendizaje y si el estudiantado la acepta ([[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]). Casi todos los resultados son autoinformados, y la conclusión de la revisión es condicional: las mejoras aparecen donde la herramienta se ajusta a una tarea que la necesita. La aceptación dependió de la autoeficacia y de la preparación más que del beneficio medido.
 
 ## Implicaciones para el profesorado de música
 

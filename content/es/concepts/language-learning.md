@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Aprendizaje de lenguas
 created: "2026-09-28T20:12:29-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,10 +10,6 @@ ethics: [equity-in-ai-education]
 discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
-translation_of: concepts/language-learning
-source_updated: "2026-11-26T12:50:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -35,9 +31,17 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_faqs: [ai-support-reading-comprehension]
 connected_concepts: [eportfolio, writing-education, reading-education, ai-literacy, equity-in-ai-education, assessment-validity, bias-mitigation, inclusive-learning, special-education, intelligent-tutoring, generative-ai, student-experience, higher-ed, k-12, discipline-specific-aied, english-education, speech-and-voice-technologies]
 connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai-interaction-consecutive-interpreting-2026, wu-psychological-adaptation-ai-japanese-learning-2026, llm-agents-5e-esl-grammar-2026, gpt-item-generation-l2-listening-2026, bert-discourse-english-teaching-2026, ai-vs-human-assessment-efl-tpck-2026, governing-unseen-ai-literacy-language-teachers-2026, ai-guided-learning-audiovideo-2026, ai-interlocutor-l2-spoken-dialogue, robot-assisted-language-learning-meta-analysis-2026, self-referential-l2-writing-llm-assessment, ai-scoring-language-bias-physics, genai-linguistic-diversity-academic-writing, dyslexlens-dyslexic-learners-ai, tact-pedagogically-adaptive-esl-tutoring, ai-tools-arab-english-classrooms, structural-silence-underrepresented-language-ai-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, lukesova-clue-before-correction-2026, chatgpt-english-language-learning-malaysia, liu-emerging-tech-tefl-review-2026, wang-goal-setting-ai-engagement-2026, li-language-educators-genai-review-2026, asr-english-speaking-feedback-metacognition-2026, genai-writing-program-primary-l2-motivation-engagement, llmersion-local-first-language-learning-2026, ai-ethics-tensions-online-pedagogy-2026, ai-speaking-practice-communicative-readiness-2026, genai-social-annotation-epistemic-network-analysis-2026, acoustic-lexical-native-language-identification-learners-2026, xian-process-visualization-feedback-news-translation-2026, wordofa-genai-grammar-instruction-efl-2026, zhang-genai-l2-learning-meta-analysis-2026, wiboolyasarin-ai-chatbots-l2-literacy-2026, monteros-contreras-hybrid-feedback-efl-ecuador-2026]
+translation_of: concepts/language-learning
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -55,7 +59,9 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai
 
 ## Introducción
 
-El aprendizaje de lenguas ha surgido como un dominio significativo de la IA en la educación porque la lengua es intrínsecamente interactiva —lo que la hace idónea para la IA conversacional— y porque las capacidades lingüísticas de la IA plantean tanto oportunidades ([[personalized-learning|práctica personalizada de la lengua]] a escala) como riesgos (sesgo sistemático contra patrones lingüísticos no nativos). La literatura explora ambos lados de esa ecuación. Cuando la lengua meta es **el inglés en concreto** —especialmente el [[english-education|inglés con fines académicos (EAP)]] y la [[teacher-role|enseñanza]] de inglés como lengua extranjera, como segunda lengua o como L2—, véase la página conceptual dedicada al [[english-education|inglés]], que distingue la investigación específica del inglés de la adquisición general de L2 y de la escritura general.
+El aprendizaje de lenguas ha surgido como un dominio significativo de la IA en la educación porque la lengua es intrínsecamente interactiva —lo que la hace idónea para la IA conversacional— y porque las capacidades lingüísticas de la IA plantean tanto oportunidades ([[personalized-learning|práctica personalizada de la lengua]] a escala) como riesgos (sesgo sistemático contra patrones lingüísticos no nativos). La literatura explora ambos lados de esa ecuación. **El contenido culturalmente arraigado cambia el problema de la tutoría.** En cuatro clases de inglés como lengua extranjera de noveno grado en Kazajistán, la verificación docente de las afirmaciones culturales generadas (comprobar hechos, matizar generalizaciones, comparar con el uso local) fue el proceso que convirtió la salida del modelo en material utilizable, y el contenido cultural inexacto u homogeneizado fue el coste recurrente ([[sharipzhanova-teacher-guided-ai-linguacultural-kazakhstan-2026|Sharipzhanova y Seidaliyeva (2026)]]).
+
+Cuando la lengua meta es **el inglés en concreto** —especialmente el [[english-education|inglés con fines académicos (EAP)]] y la [[teacher-role|enseñanza]] de inglés como lengua extranjera, como segunda lengua o como L2—, véase la página conceptual dedicada al [[english-education|inglés]], que distingue la investigación específica del inglés de la adquisición general de L2 y de la escritura general.
 
 **La IA como tutor e interlocutor de lenguas** es el tema más desarrollado. **[[ai-interlocutor-l2-spoken-dialogue|¿Qué cambia cuando el interlocutor es una IA?]]** examina la fluidez interactiva y la incorporación lingüística cuando quienes aprenden L2 conversan con una IA frente a con humanos. **[[tact-pedagogically-adaptive-esl-tutoring|TACT]]** ofrece tutoría de inglés como segunda lengua pedagógicamente adaptativa. **[[llm-children-reading-story-generation|La generación de cuentos para la lectura infantil]]** explora cuentos generados por IA para el desarrollo lector de los niños. Todo ello se conecta con la [[intelligent-tutoring|tutoría inteligente]] y la [[generative-ai|IA generativa]]. **[[llm-agents-5e-esl-grammar-2026|Yang, Weng y Yang (2026)]]** diseñaron dos agentes basados en [[llm|LLM]]: una profesora de inglés con IA convencional y otra que usa el **marco 5E** (enganchar, explorar, explicar, elaborar, evaluar) para el aprendizaje de la gramática por indagación. En una comparación aleatorizada con **37 estudiantes de inglés como segunda lengua**, **el estudiantado de alto rendimiento respondió positivamente a la profesora de IA**, mientras que el de bajo rendimiento mostró actitudes mixtas, y las condiciones difirieron en motivación intrínseca, cambio cognitivo y rendimiento, lo que indica que el diseño de agentes LLM debe ajustarse al nivel de competencia de quien aprende.
 
@@ -75,7 +81,9 @@ Un sistema a nivel de discurso va más allá y nombra el defecto en lugar de pun
 
 **Los mecanismos motivacionales en el aprendizaje de lenguas asistido por IA** examinan por qué quienes aprenden se implican con la IA para practicar la lengua. **[[wang-goal-setting-ai-engagement-2026|Wang y Wang (2026)]]** usaron la teoría del establecimiento de metas con 758 estudiantes universitarios chinos [[multilingual-learning|que aprenden inglés]] para mostrar que **el apoyo del profesorado** aumenta la implicación en el aprendizaje asistido por IA a través de las metas de aproximación al dominio y de aproximación al rendimiento del estudiantado (no de las metas de evitación): evidencia de que el contexto pedagógico y social, y no solo la herramienta de IA, determina si el estudiantado sigue implicado en la práctica de lenguas asistida por IA. Esto conecta el aprendizaje de lenguas con la [[motivation|motivación]] y la [[student-engagement|implicación del estudiantado]].
 
-[[chatgpt-english-language-learning-malaysia|Annamalai et al. (2026)]] añaden un caso [[qualitative-research|cualitativo]] de autodeterminación: en entrevistas con 25 estudiantes universitarios malasios, ChatGPT apoyó la competencia y la autonomía, y su capacidad de respuesta conversacional produjo una sensación de ser escuchado —una «ecología motivacional mediada por IA» en la que la relación se satisface en parte mediante la herramienta, aunque las referencias inexactas exigían verificación y complemento humano.
+Que quien aprende siga practicando con una máquina no es siempre un juicio sobre la máquina. Entre 245 estudiantes internacionales chinos en el Reino Unido, la intención de continuar con un sistema de práctica oral con IA dependió de la satisfacción y la utilidad percibida, pero también del [[anxiety-and-stress|estrés académico]], la insuficiencia lingüística y el aislamiento social, y las entrevistas describieron una dependencia que retrocedía a medida que volvía el contacto en el aula. La tensión aportaba un segundo motor de implicación, independiente de cómo se juzgara la herramienta, así que la práctica privada intensa en esta población mide tanto una necesidad insatisfecha como la motivación ([[zou-continuance-intention-speaking-practice-ai-2026|Zou et al., 2026]]).
+
+[[chatgpt-english-language-learning-malaysia|Annamalai et al. (2026)]] añaden un caso [[qualitative-research|cualitativo]] de autodeterminación: en entrevistas con 25 [[undergraduate-education|estudiantes universitarios]] malasios, ChatGPT apoyó la competencia y la autonomía, y su capacidad de respuesta conversacional produjo una sensación de ser escuchado —una «ecología motivacional mediada por IA» en la que la relación se satisface en parte mediante la herramienta, aunque las referencias inexactas exigían verificación y complemento humano.
 
 La calidad del diseño, y no la frecuencia de uso, fue lo que sostuvo el efecto motivacional en un tutor creado por el profesorado: en 74 estudiantes universitarios que usaban un GPT de japonés acotado al curso, la frecuencia de uso fuera de clase no mostró correlación significativa con la autonomía, la competencia ni la relación, mientras que el estudiantado valoró muy bien al tutor para el [[self-directed-learning|aprendizaje autodirigido]] (M = 4,39) y citó la seguridad afectiva (60,8%) ([[instructor-designed-ai-tutors-foreign-language-sdt-2026|Lee y Kwon, 2026]]).
 
@@ -114,6 +122,8 @@ La síntesis de Zhang, Aubrey, Wu y Chiu de 48 estudios controlados (N = 5196) e
 Lo que hace pedagógicamente valioso a un chatbot se juzga de forma holística. Una evaluación psicométrica con 533 futuros docentes tailandeses, docentes en ejercicio y profesores universitarios desarrolló un conjunto de 47 ítems de características de diseño para chatbots gamificados de lectura y escritura en L2 construidos a propósito, y lo depuró hasta 39 ítems provisionales ([[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin et al., 2026]]). Una estructura interpretable de tres componentes (apoyo adaptativo e integrado en el aula, motivación gamificada y seguimiento del progreso, y contenido pedagógicamente rico y culturalmente relevante) convivió con correlaciones factoriales muy altas (0,883–0,926) y no superó las pruebas de validez discriminante. Un modelo bifactorial ajustó mejor: el profesorado valora una percepción general amplia de la calidad del diseño pedagógico con componentes más pequeños específicos del dominio, de modo que los tres dominios organizan las prioridades de diseño pero no son subescalas validadas. El instrumento es provisional y necesita validación independiente antes de usarse con fines evaluativos.
 
 En cuanto a la exactitud escrita, [[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues y Contreras-Falcones (2026)]] no encontraron ninguna ventaja detectable de la retroalimentación con ChatGPT más la del docente frente a la retroalimentación solo del docente a lo largo de seis semanas con 41 escritores de nivel A2. Ambos grupos recibieron mediación docente y los intervalos fueron amplios, así que el resultado no establece ni la equivalencia ni la ausencia de un beneficio.
+
+**El apoyo es desigual entre lenguas, y la brecha se paga con el tiempo del profesorado.** Dieciocho docentes universitarios de lenguas distintas del inglés en el delta del río Yangtsé, en China, repartidos por igual entre lenguas de altos recursos y de bajos recursos, describieron el mismo patrón: donde las herramientas eran maduras, la implicación era rutina conductual, y donde eran débiles se convertía en un esfuerzo cognitivo y afectivo sostenido. [[wang-lote-teachers-generative-ai-engagement-2026|Wang, Ding y Liu (2026)]] nombran cuatro formas de trabajo adaptativo (adaptar los prompts, corregir la lengua del modelo, contextualizar la cultura y cambiar de herramienta), trabajo fuera de escena que las instituciones ni reconocían ni recompensaban. Incluso el profesorado de francés, portugués y japonés describió un apoyo más débil que el que disfruta el inglés, y la jerarquía se daba entre variedades de una misma lengua. Seis condiciones moldearon la implicación y ninguna era necesaria, con cuatro configuraciones de alta implicación que formaban una familia de facilidad de uso y una familia anclada en las creencias.
 
 ## Concepciones erróneas
 

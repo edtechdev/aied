@@ -1,17 +1,15 @@
 ---
 title: El vídeo en la educación
 created: "2026-09-28T21:04:13-04:00"
-updated: "2026-11-15T10:24:18-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning, student-engagement, video-education]
 technology: [adaptive-learning, generative-ai, learning-analytics, llm, multimodal, personalized-learning]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12]
 confidence: high
-translation_of: concepts/video-education
-source_updated: "2026-11-14T08:32:58-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+connected_concepts: [online-teaching-and-learning, generative-ai, personalized-learning, adaptive-learning, multimodal, learning-analytics, student-engagement, pedagogical-agent, llm, trust]
+connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026, christensen-reveal-ai-educational-video-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -21,8 +19,14 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [online-teaching-and-learning, generative-ai, personalized-learning, adaptive-learning, multimodal, learning-analytics, student-engagement, pedagogical-agent, llm, trust]
-connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+translation_of: concepts/video-education
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -45,7 +49,7 @@ El vídeo es una piedra angular de la educación contemporánea —especialmente
 
 - **Vídeo didáctico generado por IA y personalizado.** Un hilo central pregunta si el estudiantado acepta el vídeo producido por IA y cómo se compara con el contenido grabado por personas. [[ai-generated-instructional-videos-computing-ed|Las encuestas al estudiantado en la enseñanza de la informática]] exploran las percepciones y preferencias sobre el vídeo didáctico generado por IA. En un gran despliegue de campo, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] encontraron que el estudiantado prefería los vídeos *personalizados* generados por IA frente a clases grabadas por personas y no personalizadas, una preferencia en la que el efecto de personalización superó el valor otorgado a un presentador humano. [[ai-video-dual-gatekeeping-2026|La investigación sobre la doble supervisión]] muestra cómo el control docente («gatekeeping») en dos etapas de la producción de vídeo con IA produce una salida con más fundamento pedagógico, lo que conecta con el diseño con [[human-in-the-loop-ai|persona en el bucle]].
 - **Generación adaptativa y estructurada de vídeo.** [[courseblueprint-adaptive-video-generation|CourseBlueprint]] ofrece una canalización estructurada que genera vídeo pedagógico adaptativo a partir de materiales del curso, y muestra que una estructura pedagógica explícita —y no solo la [[ai-literacy|fluidez con la IA]]— impulsa un vídeo con IA eficaz. [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]] aplica la misma lógica a escala de clase completa: a partir de 31 clases de posgrado generó 209 vídeos para los sectores sanitario, financiero y energético y para un público genérico. Veinticinco especialistas del dominio correspondiente valoraron después 92 de ellos y situaron el 87% en el punto medio o por encima de la descripción «la calidad de una clase estándar de MOOC» (media 3,42 sobre 5), con un coste de API de unos \$0,22 por minuto, con la voz, la sincronización de diapositivas y la maquetación como defectos recurrentes.
-- **Un bucle de aprendizaje vence a un mejor render.** [[pivot-generative-video-tutors-stem-2026|Ma et al. (2026)]] planifican cada vídeo como un guion gráfico de objetivos, activación de prerrequisitos, ejemplos resueltos y sondeos diagnósticos, emparejado con un cuestionario que evita los ejemplos del vídeo y una remediación para cada opción incorrecta; el 96,9% de 32 docentes juzgó el bucle más eficaz que un vídeo aislado.
+- **Un bucle de aprendizaje vence a un mejor render.** [[pivot-generative-video-tutors-stem-2026|Ma et al. (2026)]] planifican cada vídeo como un guion gráfico de objetivos, activación de prerrequisitos, [[worked-examples|ejemplos resueltos]] y sondeos diagnósticos, emparejado con un cuestionario que evita los ejemplos del vídeo y una remediación para cada opción incorrecta; el 96,9% de 32 docentes juzgó el bucle más eficaz que un vídeo aislado.
 - **Analítica del aprendizaje con vídeo y atención.** Instrumentar el vídeo revela cómo se implica quien aprende. [[engagement-assessment-video|La evaluación de la implicación en el aprendizaje con vídeo]] y [[savvy-student-attention-video-learning|SAVVY]] visualizan la atención del estudiantado durante el aprendizaje basado en vídeo, y apoyan la [[learning-analytics|analítica del aprendizaje]], la [[self-regulated-learning|autorregulación]] y la alerta temprana de desvinculación. El trabajo sobre segmentación (por ejemplo, la [[adhd-video-segmentation-computing-education|segmentación temporal de vídeo]]) adapta el vídeo a las diferencias individuales.
 - [[zhou-gaiva-human-ai-video-analysis-2026|Zhou, Kang y Nguyen (2026)]] combinan una etapa de transcripción con MLLM y una etapa de codificación con un LLM solo de texto en GAIVA para llevar una fiabilidad comparable a la humana al análisis de vídeo de aula. Los prompts de asignación de roles produjeron las transcripciones más equilibradas (precisión M = 3,24, exhaustividad M = 3,86), la doble codificación entre evaluadores alcanzó ICC de 0,89 a 0,99 y la codificación basada en transcripciones de GPT-4o alcanzó κ = 0,91 en Colaboración Coordinada, por encima del κ = 0,83 entre personas.
 - **Una lectura neural de la codificación del vídeo.** Las reconstrucciones [[sensor-and-gaze-analytics|EEG]] de fotogramas de vídeo vistos fueron semánticamente más similares en las preguntas respondidas correctamente (M = 71,43) que en las incorrectas (M = 62,30, p < 0,001), y el desalineamiento temporal sistemático —reconstrucciones que se parecían a fotogramas anteriores— pudo cuantificarse como una medida de dispersión asociada al rendimiento ([[seeing-cognitive-representations-eeg-reconstruction|Su et al. (2026)]]).
@@ -62,6 +66,8 @@ Una tensión recurrente es si el valor de la [[personalized-learning|personaliza
 ## Diseño, ética y medición
 
 Producir vídeo con IA eficaz exige estructura pedagógica y supervisión humana, y plantea preocupaciones distintas: los presentadores de IA pueden provocar incomodidad o desconfianza (el «valle inquietante»); el vídeo generativo corre el riesgo de inexactitudes fácticas que quien aprende puede no detectar; escalar la personalización exige recoger o inferir atributos de quien aprende, con las consiguientes preocupaciones de [[privacy|privacidad]], sesgo y [[governance|gobernanza]]; y una parte del estudiantado se opone a la instrucción generada por IA por motivos de principio (impacto ambiental, trabajo, automatización, [[academic-integrity|integridad académica]]). La medición también está en flujo: gran parte de la evidencia se apoya en preferencias declaradas y valor percibido y no en resultados de aprendizaje objetivos, así que los datos de preferencia deben leerse junto a los datos de resultados (a menudo todavía pendientes).
+
+Una herramienta orientada al profesorado puede empezar siendo una herramienta orientada al estudiantado y cambiar por quién la probó. [[christensen-reveal-ai-educational-video-2026|Christensen y sus colegas]] se propusieron construir un recomendador que pusiera vídeos seleccionados delante del alumnado, y seis grupos focales de educadores, un consejo asesor y dos rondas de prototipos lo desplazaron hacia la búsqueda dirigida por el docente más la discusión de toda la clase. Esos mismos educadores valoraron las puntuaciones de calidad generadas por el sistema por debajo del juicio de un colega, que es la restricción que hereda cualquier diseño de recomendación de vídeo: el profesorado que selecciona un clip necesita saber por qué encaja con la clase, y la puntuación de un modelo no aporta esa razón.
 
 ## Implicaciones para la práctica
 

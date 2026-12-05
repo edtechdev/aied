@@ -1,14 +1,16 @@
 ---
 title: Investigación cuantitativa
 created: "2026-09-28T19:11:02-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-02T19:05:00-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
 confidence: high
 methods: [quantitative-research, research-methods-aied]
+connected_concepts: [longitudinal-research, research-methods-aied, qualitative-research, mixed-methods-research, educational-measurement, item-response-theory, rct, learning-gains, student-engagement, self-efficacy, technology-acceptance-model, self-report-measures]
+connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, acceptance-ai-english-tools-2026, tian-genai-learning-adoption-pathways-2026, teacher-education-ai-literacy-sdt-2026, jin-glat-genai-literacy-assessment, ai-lms-middle-school-longitudinal, adaptive-pretesting-retention, synthetic-educational-data-structural-fidelity-2026, liu-course-integrated-ai-tutoring-rct-2026, sriram-ethical-ai-medical-education-bibliometric-2026, li-nursing-genai-interaction-self-regulated-learning-2026, wang-ai-disruption-design-innovation-competence-2026]
 translation_of: concepts/quantitative-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-02T19:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -20,8 +22,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [longitudinal-research, research-methods-aied, qualitative-research, mixed-methods-research, educational-measurement, item-response-theory, rct, learning-gains, student-engagement, self-efficacy, technology-acceptance-model, self-report-measures]
-connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, acceptance-ai-english-tools-2026, tian-genai-learning-adoption-pathways-2026, teacher-education-ai-literacy-sdt-2026, jin-glat-genai-literacy-assessment, ai-lms-middle-school-longitudinal, adaptive-pretesting-retention, synthetic-educational-data-structural-fidelity-2026, liu-course-integrated-ai-tutoring-rct-2026, sriram-ethical-ai-medical-education-bibliometric-2026, li-nursing-genai-interaction-self-regulated-learning-2026, wang-ai-disruption-design-innovation-competence-2026]
 ---
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
@@ -76,10 +76,10 @@ El análisis bibliométrico es otra familia cuantitativa: [[sriram-ethical-ai-me
 
 ## Cómo aparece la investigación cuantitativa en la IA en la educación
 
-- **Afirmaciones de eficacia y causales.** Los ECA y los cuasiexperimentos prueban si las herramientas de IA mejoran el aprendizaje ([[access-not-enough-ai-tutoring-2026|un estudio de campo aleatorizado sobre apoyo humano más tutoría con IA]], [[genai-can-harm-teaching-rct-2026|un ECA sobre la IA generativa en la enseñanza]], [[adaptive-pretesting-retention|preprueba adaptativa y retención]]).
+- **Afirmaciones de eficacia y causales.** Los ECA y los cuasiexperimentos prueban si las herramientas de IA mejoran el aprendizaje ([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]], [[genai-can-harm-teaching-rct-2026]], [[adaptive-pretesting-retention|Akgun et al. (2026)]]).
 
 - **Preregistro y replicación.** [[chatbot-outreach-course-performance-2026|Meyer et al. (2026)]] declaran sus hipótesis y su plan de análisis antes del ensayo y agrupan la comparación aleatorizada a lo largo de dos semestres y dos cursos asíncronos grandes, de modo que la estimación se apoya en un plan fijo y una replicación en lugar de en una única muestra.
-- **Modelado de mecanismos.** El SEM/PLS-SEM prueba mediadores y moderadores de la adopción de la IA y del aprendizaje ([[tian-genai-learning-adoption-pathways-2026|las vías de adopción de la IA generativa]], [[acceptance-ai-english-tools-2026|la aceptación de herramientas de inglés asistidas por IA]], [[teacher-education-ai-literacy-sdt-2026|la alfabetización en IA del profesorado]]).
+- **Modelado de mecanismos.** El SEM/PLS-SEM prueba mediadores y moderadores de la adopción de la IA y del aprendizaje ([[tian-genai-learning-adoption-pathways-2026|Tian et al. (2026)]], [[acceptance-ai-english-tools-2026|Wu et al. (2026)]], [[teacher-education-ai-literacy-sdt-2026|Chiu et al. (2026)]]).
 
 - **Modelos de panel que separan los efectos intrapersonales de los interpersonales.** [[genai-reliance-human-agency-collaborative-learning-2026|Wu y Lu (2026)]] estiman un modelo de panel con intercepto aleatorio y retardo cruzado sobre tres oleadas de datos de escritura colaborativa, que separa las diferencias estables entre estudiantes del orden temporal intrapersonal: la distinción que autoriza a leer una mayor dependencia como algo que precede a una caída en la agencia percibida y no que simplemente la acompaña.
 - **Medición y desarrollo de escalas.** El desarrollo y la validación de instrumentos cuantitativos están bien documentados ([[jin-glat-genai-literacy-assessment|GLAT]], [[educational-measurement|medición educativa]]).

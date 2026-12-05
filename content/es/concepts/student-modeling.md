@@ -1,13 +1,15 @@
 ---
 title: Modelado del estudiantado e instrucción adaptativa
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-11-15T10:14:32-05:00"
-connected_faqs: [making-simulated-students-behave-like-learners]
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
+connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
+connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
+connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
 translation_of: concepts/student-modeling
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -19,8 +21,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [learners, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
-connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -98,7 +98,9 @@ Las señales fisiológicas y de mirada amplían la base del modelado: el seguimi
 Las concepciones erróneas ocultas muestran el mismo fallo desde el otro lado: [[correct-answer-trap-misconceptions|Imran y Bulathwela (2026)]] encontraron que un clasificador ajustado detectó el 57,4% de las respuestas correctas alcanzadas mediante un razonamiento defectuoso, y con una prevalencia del 1,6% incluso un modelo de razonamiento con un 83,6% de exactitud dejó 8 falsas alarmas por detección, así que las señales de dominio basadas en la corrección son a la vez incompletas y caras de reparar.
 
 **Cómo se valida un modelo es en sí mismo una cuestión de validez.** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan y Carvalho (2025)]] muestran que los modelos del estudiantado populares (BKT, BKT con olvido, AFM) parecen capturar el aprendizaje humano solo cuando se ajustan retroactivamente a un conjunto de datos completo de varias sesiones; bajo una validación cruzada temporal (hacia delante), que predice una sesión futura a partir de las anteriores —es decir, como se despliegan realmente estos modelos—, sobreestiman el rendimiento, no captan el [[retrieval-spacing-interleaving|efecto de espaciamiento]] y ordenan mal las condiciones de práctica. Como los modelos con olvido y sin olvido rindieron de forma parecida entre sesiones, los autores concluyen que el olvido suele absorberse en los parámetros del estudiantado en lugar de representarse de verdad. La lección para la familia es que una representación fiel de quien aprende debe validarse tal como se usa, y que confundir el rendimiento del momento con la retención a largo plazo produce modelos que parecen exactos pero representan mal a quien aprende.
-[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi y Robb (2026)]] muestran el mismo fallo desde el lado del clasificador: inferir dimensiones de estilo de aprendizaje a partir de los diálogos de [[problem-solving|resolución de problemas]] de 153 estudiantes de grado parecía moderado en exactitud hasta que el recuerdo por clase reveló una predicción dominada por la etiqueta mayoritaria, con quienes aprenden de forma intuitiva y global sistemáticamente infrarrepresentados y con ejemplos de pocas muestras que a veces amplificaban el sesgo de la clase mayoritaria.
+[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi y Robb (2026)]] muestran el mismo fallo desde el lado del clasificador: inferir dimensiones de estilo de aprendizaje a partir de los diálogos de [[problem-solving|resolución de problemas]] de 153 [[undergraduate-education|estudiantes de grado]] parecía moderado en exactitud hasta que el recuerdo por clase reveló una predicción dominada por la etiqueta mayoritaria, con quienes aprenden de forma intuitiva y global sistemáticamente infrarrepresentados y con ejemplos de pocas muestras que a veces amplificaban el sesgo de la clase mayoritaria.
+
+**Una actualización puede revisar a un estudiante sobre el que no se aprendió nada nuevo.** Cuando estudiantes, ejercicios y conceptos comparten un mismo grafo de paso de mensajes, matricular a un estudiante en el siguiente refresco perturba las incrustaciones de vecinos a varios saltos de distancia, de modo que el perfil de un estudiante que regresa se mueve sin nueva evidencia sobre él. Un envoltorio de aprendizaje continuo sobre tres bases de [[cognitive-diagnosis|diagnóstico cognitivo]] basadas en grafos supera al ajuste fino ingenuo en la mayoría de los ajustes, pero el olvido sigue siendo negativo en todos los pares y en ASSIST-17 con SeGCD el envoltorio olvidó más que el ajuste fino (AF-ACC -0,2093 frente a -0,1654), así que solo el informe por cohorte muestra qué estudiantes se movieron ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## El modelado en la era de los LLM
 
@@ -112,11 +114,17 @@ Las puntuaciones de riesgo pueden ser exactas pero no estar respaldadas: [[at-ri
 
 Un modelo del estudiantado que solo predice el riesgo no basta para el apoyo a la decisión: acoplar un modelo de riesgo calibrado con una recurrencia de programación entera sobre acciones discretas —validada frente a restricciones de tiempo, presupuesto, inmutabilidad y disponibilidad— produjo planes de intervención compactos allí donde la optimización por sí sola aceptaba otros inejecutables ([[sc2r-counterfactual-recourse-educational-2026|Le, Abel y Laforge (2026)]]).
 
-Un estimador de caja negra también puede destilarse en un modelo pequeño que se autoexplica: un flujo de dos etapas convierte un estimador ajustado y su interpretación a posteriori en un «aprendiz» de 2B parámetros que devuelve una estimación junto a una narración, auditada por su fidelidad y no por su fluidez ([[distilling-self-explaining-lm-learning-analytics-2026|Pan, 2026]]).
+Un estimador de caja negra también puede destilarse en un modelo pequeño que se autoexplica: un flujo de dos etapas convierte un estimador ajustado y su interpretación a posteriori en un «aprendiz» de 2B parámetros que devuelve una estimación junto a una narración, auditada por su fidelidad y no por su fluidez ([[distilling-self-explaining-lm-learning-analytics-2026|Pan et al., 2026]]).
 
 ## Conexiones con otros conceptos
 
 El modelado del estudiantado y la instrucción adaptativa alimentan la [[learning-analytics|analítica del aprendizaje]] ([[visualization|paneles]] e intervenciones), la [[formative-assessment|evaluación formativa]] (evaluación guiada por analítica) y la [[feedback|retroalimentación]] (lo que el sistema dice a quien aprende). Se conecta con la [[ai-education|IA en la educación]] como línea central de la IA para la educación.
+
+## El vocabulario del gemelo digital
+
+Llamar **gemelo digital** a un modelo del estudiantado se ha vuelto común, y la metáfora lleva una idea útil y una falsa. Útil: un modelo puede mantenerse actualizado con datos en vivo y ejecutarse hacia adelante, que es lo que necesitan los [[simulating-students|estudiantes simulados]] para comportarse como un estudiante concreto y no como uno medio. Falsa: un gemelo de un banco de laboratorio refleja exactamente el estado de un sistema físico, y ningún modelo del estudiantado hace eso: infiere, con error, a partir de evidencia escasa.
+
+Así que el término merece conservarse para los equipos y para los [[virtual-labs|laboratorios virtuales y remotos]], y merece sustituirse por «modelo» cuando el sujeto es una persona. El gemelo de quien aprende no puede calibrarse contra una verdad de referencia como el de una máquina.
 
 ## Concepciones erróneas comunes
 

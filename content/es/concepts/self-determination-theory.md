@@ -1,17 +1,13 @@
 ---
 title: Teoría de la autodeterminación
 created: "2026-09-28T18:17:50-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
 technology: [affective-computing]
 audience: [learners]
 confidence: high
-translation_of: concepts/self-determination-theory
-source_updated: "2026-11-24T07:20:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
@@ -21,8 +17,16 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
 connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+translation_of: concepts/self-determination-theory
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -52,11 +56,15 @@ Un resultado de aula que contrasta muestra que las necesidades no se mueven junt
 
 - **La disponibilidad no es uso.** Con 406 estudiantes de 5.º a 8.º grado que escribieron dos veces, una sin herramientas digitales y otra con IA generativa opcional, la satisfacción de la autonomía cayó (Δ = −0,28) mientras que la regulación media se mantuvo estable y el grado de uso de IA no predijo la pertenencia a ningún perfil ([[schweder-motivational-organization-ai-writing-sdt-2026|Schweder y Grahl (2026)]]).
 
+Un estudio de entrevistas en un solo centro con quince personas de una universidad del Reino Unido, ocho miembros del personal y siete estudiantes, gira en torno a una condición que estos estudios mantienen constante: si una calificación recae sobre la tarea. Las personas participantes describieron las mismas herramientas como favorables a las necesidades durante la ideación de bajo riesgo, el código de uso más frecuente con 11 menciones, y como frustrantes para las necesidades una vez que había notas de por medio, donde evitar una [[ai-detection|señal de detección]] sustituyó a implicarse con el material como motivo. Los autores leen la competencia como satisfecha y frustrada en el mismo acto (colmada al completar, que es lo que permite saltarse la interiorización que la competencia exige) y lo llaman la paradoja de eficiencia y erosión. La lectura es interpretativa y no medida ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 Aquí la ganancia motivacional la aportó la autonomía, no la facilidad. Un [[rct|ECA]] de tres brazos encontró que un tutor que retenía las pistas y mantenía al estudiantado construyendo su propia solución fue el único brazo que elevó la motivación intrínseca (2,82 frente a 2,42), mientras que un ChatGPT sin restricciones, que entrega la respuesta, no lo logró (2,64, p = 0,076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
 
-Una prueba configuracional afina el argumento: entre 498 estudiantes universitarios de medicina, el uso de IA generativa solo se asoció débilmente con la satisfacción de las necesidades (β = 0,155) y resultó innecesario para una implicación alta, mientras que la satisfacción de la necesidad de competencia fue la condición central en la configuración más fuerte ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
+Una prueba configuracional afina el argumento: entre 498 [[undergraduate-education|estudiantes de grado]] de medicina, el uso de IA generativa solo se asoció débilmente con la satisfacción de las necesidades (β = 0,155) y resultó innecesario para una implicación alta, mientras que la satisfacción de la necesidad de competencia fue la condición central en la configuración más fuerte ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 
 En el plano colectivo, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya y Yildiz Durak (2026)]] clasificaron 18 actividades de modelización matemática mediadas por ChatGPT-4o frente a la autonomía, la competencia y la relación con los demás colectivas, junto con rasgos de [[sociocultural-learning|regulación socialmente compartida]]. ChatGPT-4o se juzgó eficaz para la competencia y la autonomía pero limitado en la relación con los demás, y pocas actividades la abordaban de forma directa.
+
+La palanca de la autonomía es el significado que el estudiantado atribuye a la herramienta, no el margen para elegir por sí mismo. Entre 333 estudiantes de grado de diseño, la autonomía percibida predijo la ética de la IA (beta = 0,584), la IA para el bien social (0,558) y la actitud positiva hacia la IA (0,533) con más fuerza que cualquier otra cosa del modelo. Su vía indirecta hacia el [[self-regulated-learning|aprendizaje autorregulado]] (0,287) resultó mayor que su vía directa (0,203), mientras que el [[critical-thinking|pensamiento crítico]] alimentaba esas mismas percepciones con mucha menos fuerza (de 0,180 a 0,287). El apoyo a la autonomía llega por tanto al estudio regulado con IA a través de lo que el estudiantado cree que vale la herramienta, una ruta representacional que los relatos de satisfacción de necesidades dejan sin especificar ([[xia-autonomy-critical-thinking-srl-ai-2026|Xia et al., 2026]]).
 
 **Dos trayectorias desde el clima de aprendizaje hasta el uso de la IA.** [[dual-ai-learning-pathways-sdt-2026|Shen y Arunrugstichai (2026)]] integran la SDT con el modelo Hook de implicación conductual para explicar por qué el uso de IA generativa va del apoyo constructivo a la dependencia compulsiva. En datos de encuesta transversal de **508 estudiantes universitarios** con distintos antecedentes de secundaria y contextos actuales (China y Tailandia), los informes retrospectivos de **presión frente a apoyo a la autonomía en la secundaria** predijeron de forma diferencial cuál de las dos trayectorias seguían los estudiantes al llegar a la universidad —una hacia un uso constructivo y autónomo de la IA generativa y otra hacia la dependencia compulsiva—, con resultados consistentes en los análisis multigrupo entre contextos. El modelo vincula los procesos motivacionales de la SDT con la calidad percibida del aprendizaje apoyado por IA, y enmarca el apoyo a la autonomía como una palanca que orienta al estudiantado hacia un uso productivo y no dependiente de la IA.
 
@@ -65,6 +73,8 @@ En el plano colectivo, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya y
 **La SDT aplicada a la propia práctica de los formadores mediada por IA.** [[claassen-learning-analytics-genai-learning-design-2026|Claassen et al. (2026)]] usaron la SDT como lente interpretativa sobre cómo los formadores integran la [[learning-analytics|analítica del aprendizaje]] y la IA generativa en el [[learning-design|diseño del aprendizaje]], encontrando que apoyar las necesidades básicas de los formadores (autonomía, competencia, relación con los demás) fomenta la [[problem-solving|resolución de problemas]] creativa que exige su trabajo de diseño. En su análisis ENA, el uso de IA generativa se asoció con diseñar para la autodeterminación del estudiantado (por ejemplo, cocrear con los estudiantes las [[rubrics|rúbricas]] de evaluación), lo que extiende la SDT de quienes aprenden a los educadores que construyen entornos mediados por IA que apoyan las necesidades.
 
 Para el propio profesorado, la colaboración con la IA corta en ambos sentidos: un estudio de tres oleadas con 468 docentes universitarios encontró que elevaba la implicación laboral a través de la disponibilidad psicológica y a la vez la reducía a través de la alienación laboral, y que la [[teacher-ai-competency|competencia digital]] reforzaba la primera vía y debilitaba la segunda ([[teacher-ai-collaboration-work-engagement-2026|Sun et al. (2026)]]).
+
+En 31 estudios sobre docentes universitarios de inglés, los factores contextuales que rodean a un docente se ordenan de forma desigual por necesidad y no por cantidad de apoyo. El apoyo del estudiantado reúne 61 referencias codificadas de satisfacción de la competencia, frente a 23 del apoyo institucional y 15 de los pares. Las carencias institucionales producen 68 referencias de frustración de la competencia, frente a 51 del estudiantado y ninguna de los pares. La revisión no informa de evidencia clara de que ningún factor satisficiera la autonomía, aunque la política institucional aporta las cinco referencias de frustración de la autonomía, de modo que una celda de satisfacción vacía convive con la frustración declarada; la satisfacción y la frustración se codifican por separado, y los recuentos ponderan cuánto discute un estudio un factor ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 Un marco de coagencia acota el alcance de la SDT en la educación mediada por IA: cambia las circunstancias en las que surgen la autonomía, la competencia y la relación con los demás, pero deja sin abordar la [[equity-in-ai-education|equidad]] de poder, la propiedad de los datos y la rendición de cuentas; por eso sus autores fijan la responsabilidad epistémica humana como una condición no negociable ajena a la teoría ([[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]).
 

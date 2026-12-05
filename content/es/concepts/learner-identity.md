@@ -1,7 +1,7 @@
 ---
 title: Identidad de quien aprende
 created: "2026-09-28T19:13:48-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-30T08:22:14-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -9,8 +9,10 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
+connected_concepts: [learners, agency, self-efficacy, motivation, self-determination-theory, student-experience, student-engagement, stem-education, situated-learning, critical-pedagogy, authentic-assessment, teacher-role, generative-ai, higher-ed, k-12]
+connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T08:22:14-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -18,8 +20,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [learners, agency, self-efficacy, motivation, self-determination-theory, student-experience, student-engagement, stem-education, situated-learning, critical-pedagogy, authentic-assessment, teacher-role, generative-ai, higher-ed, k-12]
-connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -39,6 +39,8 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 La identidad de quien aprende tiene que ver con quién entiende una persona que es, y en quién se está convirtiendo, dentro de un dominio: un constructo motivacional y de desarrollo distinto de las creencias sobre la propia capacidad, como la [[self-efficacy|autoeficacia]], que responden a la pregunta más estrecha *¿puedo hacer esto?* La identidad se forma mediante la participación, el reconocimiento y la autoría: verse reflejado en un campo y que esa visión de uno mismo sea validada por los demás. La IA transforma las tres condiciones, porque cambia quién hace el trabajo, qué cuenta como contribución propia y si se reconoce a quien aprende como autor de su propio aprendizaje ([[agency|agencia]], [[metacognition|metacognición]]).
 
 Las calificaciones son una relación además de un símbolo: el estudiantado llega a verse a sí mismo a través de ellas, así que una reforma que deje intacto el expediente académico deja intacta también esa relación ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
+
+La identidad también puede verse amenazada desde el lado de la institución sin que haya ninguna pregunta sobre quién escribió el trabajo. En un estudio de quince entrevistas en una universidad del Reino Unido, las personas participantes describieron las [[educational-policy-ai|reglas imprecisas sobre la IA]] como una devaluación del propio título: un papel que certifica una nota alta no dice nada sobre si quien lo posee hizo el trabajo. Los autores leen la pérdida como la identidad que el título debía conferir y no como una queja procedimental. La devaluación del título se codificó 7 veces. Esta amenaza pasa por el reconocimiento y no por la autoría: el esfuerzo de quien aprende sigue intacto mientras la garantía institucional para reclamarlo se adelgaza, lo que es un fallo distinto de la paradoja de la competencia anterior ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al. (2026)]]).
 
 ## Por qué la identidad importa para la IA en la educación
 

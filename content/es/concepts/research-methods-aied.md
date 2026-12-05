@@ -1,7 +1,7 @@
 ---
 title: Métodos de investigación en AIED
 created: "2026-09-25T03:54:15-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-30T13:51:58-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -9,12 +9,6 @@ research_method: [experiment]
 level: [higher ed]
 page_kind: [evaluation]
 confidence: high
-connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
-methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
-translation_of: concepts/research-methods-aied
-source_updated: "2026-11-23T12:00:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
@@ -28,8 +22,18 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
+methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 connected_concepts: [longitudinal-research, interpreting-and-applying-aied-research, ai-ed-evaluation, rct, benchmark, meta-analysis-systematic-review, ai-assisted-educational-research, educational-measurement, assessment-validity, simulation, ai-education, higher-ed, limitations-in-aied-research, learning-gains, theory-development-aied, qualitative-research, quantitative-research, mixed-methods-research, design-based-research, usability-research, self-report-measures, learning-sciences]
 connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026]
+translation_of: concepts/research-methods-aied
+source_updated: "2026-11-30T13:51:58-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -204,6 +208,8 @@ Una rama metodológica distinta, la [[usability-research|investigación sobre us
 En la práctica, la investigación sobre IA en la educación rara vez encaja limpiamente en una sola tradición. La evidencia más sólida triangula: una evaluación computacional o de usabilidad establece que un sistema funciona, un experimento establece que causa aprendizaje, los instrumentos cuantitativos miden los constructos y el trabajo cualitativo revela los mecanismos y los significados, respondiendo en conjunto tanto *si* una herramienta ayuda a aprender como *cómo y por qué*.
 
 [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]] añade una línea bibliométrica que se sitúa aparte de estas cuatro: mapea 407 registros mediante redes de co-palabras y co-autoría para trazar el desarrollo conceptual de un campo. El autor explicita que la lectura DAFO construida sobre ello es un dispositivo interpretativo y no una técnica analítica independiente, lo que marca la frontera entre síntesis y análisis en esta tradición.
+
+El modelado de temas extiende esa línea bibliométrica a todo el corpus y añade un eje temporal. Un LDA de diez temas ajustado a 5.821 resúmenes publicados entre 2016 y 2025 asigna cada resumen a su tema de mayor probabilidad y después lee el cambio a partir de las proporciones año a año de ese único ajuste estático. El diseño conlleva límites que los datos no tienen. La proporción decreciente de un tema registra una reclasificación con la misma facilidad que una actividad reducida, porque un resumen se mueve entre etiquetas vecinas por pequeñas diferencias de vocabulario, y las diez etiquetas las leyó el autor del modelo, sin un segundo codificador y sin un valor de coherencia informado. A diferencia de una [[meta-analysis-systematic-review|revisión sistemática]], nada criba ni valora los resúmenes ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 - **«Una estadística puede confiarse en cuanto se calcula.»** El punto de referencia somete a prueba primero su propia comprobación. Cada sonda y cada veredicto, salvo seis conjuntos de estadísticas con nombre, se ejecutó sobre calificadores simulados con un efecto implantado y sin él, y una medida cuya comprobación no detectó el efecto implantado se informó como no medida en lugar de como resultado. Sus informes se generan a partir de su propio markdown y su propio código, de modo que cada número impreso enlaza con el archivo y el campo de los que procede y se recalcula en la compilación. [[porcaro-ai-grading-benchmark-2026|Un veredicto es una decisión de diseño que se puede poner a prueba]] antes de leer cualquier resultado real.
 

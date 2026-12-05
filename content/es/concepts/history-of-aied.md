@@ -1,14 +1,16 @@
 ---
 title: Historia de la IA en la educación
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-11-17T16:45:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
+connected_concepts: [ai-education, intelligent-tutoring, constructivist, agency, personalized-learning, generative-ai, learning-theories, adaptive-learning, ai-literacy, creativity, teacher-role, ethics]
+connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-centered-ai-aided-learning, cognitive-commons-ai-expertise-regeneration, programming-its, lak2026-hint-button-unproductive-use, socrates-students-instructors-llms-lbt-2025, rismanchian-ai-education-four-decades-aixed-2026, wu-fifty-years-ai-reach-computers-education-2026]
 translation_of: concepts/history-of-aied
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -20,8 +22,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [ai-education, intelligent-tutoring, constructivist, agency, personalized-learning, generative-ai, learning-theories, adaptive-learning, ai-literacy, creativity, teacher-role, ethics]
-connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-centered-ai-aided-learning, cognitive-commons-ai-expertise-regeneration, programming-its, lak2026-hint-button-unproductive-use, socrates-students-instructors-llms-lbt-2025, rismanchian-ai-education-four-decades-aixed-2026, wu-fifty-years-ai-reach-computers-education-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -63,7 +63,7 @@ La llegada de la [[generative-ai|IA generativa]] —una familia amplia que inclu
 
 **Un nuevo tipo de capacidad.** Los sistemas de IAED anteriores modelaban la cognición y ofrecían instrucción estructurada (la tradición de Anderson). Los LLM realizan generación abierta —producen ensayos, explicaciones, código y diálogo—, lo que pone en primer plano la agencia y la creatividad de quien aprende (la tradición de Papert) de formas que los ITS anteriores no podían. Por eso el momento actual reaviva con tanta fuerza la tensión entre control y agencia: la misma herramienta puede desplegarse como un tutor inteligente de nueva generación (controlando los resultados) o como un coautor creativo y socio de pensamiento (amplificando la agencia).
 
-**Una inversión de la ecuación de acceso.** Históricamente, la tutoría personalizada era escasa y cara; la IA generativa hizo que el apoyo adaptativo individual fuera casi gratuito y universal, reduciendo drásticamente las barreras de accesibilidad y de coste que dieron forma a la IAED anterior. Pero también introdujo nuevos riesgos: [[bias-mitigation|sesgo algorítmico]], [[hallucination-risk|alucinación]], vigilancia, recogida de datos y pérdida de destrezas del profesorado.
+**Una inversión de la ecuación de acceso.** Históricamente, la tutoría personalizada era escasa y cara; la IA generativa hizo que el apoyo adaptativo individual fuera casi gratuito y universal, reduciendo drásticamente las barreras de accesibilidad y de coste que dieron forma a la IAED anterior. Pero también introdujo nuevos riesgos: [[bias-mitigation|sesgo algorítmico]], [[hallucination-risk|alucinación]], vigilancia, recogida de datos y [[deskilling|pérdida de destrezas]] del profesorado.
 
 **Preocupación renovada por la alfabetización en IA y el mal uso.** La era de la IA generativa hizo urgente la [[ai-literacy|alfabetización en IA]] y reencuadró los debates sobre [[academic-integrity|integridad académica]] (detección frente a diálogo), a la vez que revivió preocupaciones de larga data sobre la automatización, la estandarización y la dependencia epistémica. Estas son las expresiones modernas de las tensiones originales del campo.
 

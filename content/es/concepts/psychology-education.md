@@ -1,7 +1,7 @@
 ---
 title: Educación en psicología
 created: "2026-11-17T15:00:00-05:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -10,9 +10,7 @@ assessment: [assessment-validity]
 level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
-translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+connected_resources: [integrating-generative-ai-in-psychology-courses]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -23,9 +21,15 @@ ai_assist:
     role: translation
     date: "2026-11-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
-connected_resources: [integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
+translation_of: concepts/psychology-education
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -48,7 +52,7 @@ Separar ambas cosas es todo el problema de IA de la disciplina. Lo que se sabe s
 
 ## Por qué la psicología domina la literatura
 
-Tres condiciones explican el volumen. Los departamentos de psicología gestionan bancos de participantes, así que reclutar a unos cientos de estudiantes de grado para responder una encuesta casi no cuesta nada. La investigación sobre docencia y aprendizaje está bien establecida en la disciplina, lo que da al profesorado una vía para publicar trabajo a nivel de curso que medicina y derecho canalizan principalmente a través de la acreditación. Y los constructos que el campo estudia —motivación, autoeficacia, retroalimentación, [[critical-thinking|pensamiento crítico]]— son los mismos que la literatura sobre IA quiere medir, lo que convierte a la psicología en el lugar natural para desarrollar y validar instrumentos.
+Tres condiciones explican el volumen. Los departamentos de psicología gestionan bancos de participantes, así que reclutar a unos cientos de [[undergraduate-education|estudiantes de grado]] para responder una encuesta casi no cuesta nada. La investigación sobre docencia y aprendizaje está bien establecida en la disciplina, lo que da al profesorado una vía para publicar trabajo a nivel de curso que medicina y derecho canalizan principalmente a través de la acreditación. Y los constructos que el campo estudia —motivación, autoeficacia, retroalimentación, [[critical-thinking|pensamiento crítico]]— son los mismos que la literatura sobre IA quiere medir, lo que convierte a la psicología en el lugar natural para desarrollar y validar instrumentos.
 
 El resultado es una literatura en la que la disciplina es el escenario y no el tema. Una encuesta a 991 estudiantes de grado de cinco universidades, 300 de ellos con especialidad en psicología, le dice cómo usa la IA el estudiantado en general; no le dice si un título de psicología debería exigir un curso de estadística en el que la herramienta esté prohibida. Vale la pena hacer ambas preguntas, y la segunda es aquella para la que sirve la distinción.
 
@@ -69,6 +73,8 @@ La psicología clínica es donde la IA entra como pregunta profesional y no como
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya y Brown]] usaron GPT-4o como cliente simulado para personas en formación de consejería. Nueve transcripciones y un grupo focal de cuatro personas es evidencia escasa, pero el patrón es específico: el [[simulation|simulador]] redujo la ansiedad por el desempeño y aumentó la confianza, mientras que el cliente aceptaba con demasiada facilidad, no tenía matiz emocional y se mantenía culturalmente neutro, eliminando justamente la resistencia y las dinámicas identitarias que la formación en consejería existe para practicar.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] modeló a 286 estudiantes de psicología y personas en formación de psicoterapia en seis dominios y encontró de tres a cuatro clases latentes en cada uno. No existe la persona en formación media: el escepticismo, la ansiedad de aprendizaje, la ansiedad laboral y la preocupación por el riesgo forman perfiles separados, y los perfiles difieren según si la herramienta es una ayuda de retroalimentación o un recomendador de tratamiento.
+
+Un segundo estudio de cliente simulado pasa de la ansiedad a la evaluación. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez y González-Martín (2026)]] hicieron que 21 estudiantes de último año entrevistaran a un paciente simulado con LLM y puntuaran el cribado de Columbia: la confianza subió, pero el 38,1% situó al paciente por debajo de la categoría de alto riesgo, y la codificación de las transcripciones repartió los errores entre preguntas que nunca se hicieron y revelaciones que después se retractaron.
 
 ## Qué saben, creen y hacen los estudiantes de psicología
 

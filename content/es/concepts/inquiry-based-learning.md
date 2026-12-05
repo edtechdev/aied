@@ -1,15 +1,17 @@
 ---
 title: Aprendizaje basado en la indagación
 created: "2026-09-28T21:10:00-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
 technology: [generative-ai]
 discipline: [stem education]
 confidence: high
+connected_concepts: [problem-based-learning, project-based-learning, active-learning, critical-thinking, metacognition, self-regulated-learning, scaffolding, cognitive-offloading, generative-ai, llm, stem-education, collaborative-learning, higher-ed, k-12, productive-failure]
+connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-problem-posing-primary-2026, luo-ibl-patterns-llm-bloom-2026, mujib-ai-ibl-creative-math-2026, zhao-genai-higher-order-thinking-meta-2026, niri-steam-ai-literacy-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, lukesova-clue-before-correction-2026, ai-supported-inquiry-photosynthesis-respiration-2026, ai-information-extraction-undergraduate-thesis-2026, ai-assisted-inquiry-ssi-climate, geoscience-field-learning-genai-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026, yahya-generative-ai-inquiry-based-learning-review-2026]
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -25,8 +27,6 @@ ai_assist:
     role: translation
     date: "2026-10-09"
     agent: hermes-agent
-connected_concepts: [problem-based-learning, project-based-learning, active-learning, critical-thinking, metacognition, self-regulated-learning, scaffolding, cognitive-offloading, generative-ai, llm, stem-education, collaborative-learning, higher-ed, k-12, productive-failure]
-connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-problem-posing-primary-2026, luo-ibl-patterns-llm-bloom-2026, mujib-ai-ibl-creative-math-2026, zhao-genai-higher-order-thinking-meta-2026, niri-steam-ai-literacy-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, lukesova-clue-before-correction-2026, ai-supported-inquiry-photosynthesis-respiration-2026, ai-information-extraction-undergraduate-thesis-2026, ai-assisted-inquiry-ssi-climate, geoscience-field-learning-genai-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026, yahya-generative-ai-inquiry-based-learning-review-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -60,7 +60,7 @@ El aprendizaje basado en la indagación se centra en las preguntas que plantea e
 
 **[[equity-in-ai-education|Equidad]] y contexto.** Un marco conceptual conecta el codiseño con IA generativa y las [[open-education|prácticas educativas abiertas]] para apoyar la enseñanza STEM guiada por la indagación en contextos con pocos recursos, usando [[simulation|simulaciones]] generadas por IA, [[multilingual-learning|multilingües]] y contextualmente relevantes.
 
-**Comparación de evidencia andamiada por IA.** [[ai-information-extraction-undergraduate-thesis-2026|An y sus colegas (2026)]] muestran cómo un sistema de extracción de información impulsado por IA desplaza la revisión de literatura de grado desde el resumen hacia la **organización y comparación de evidencia**: el estudiantado pasa de la lectura aislada a la comparación entre estudios y a la justificación basada en evidencia en apoyo del aprendizaje basado en la investigación y de la finalización de la tesis. Esto concretiza cómo la [[generative-ai|IA]] puede andamiar procesos de indagación en la investigación de grado en [[stem-education|STEM]].
+**Comparación de evidencia andamiada por IA.** [[ai-information-extraction-undergraduate-thesis-2026|An y sus colegas (2026)]] muestran cómo un sistema de extracción de información impulsado por IA desplaza la [[undergraduate-education|revisión de literatura de grado]] desde el resumen hacia la **organización y comparación de evidencia**: el estudiantado pasa de la lectura aislada a la comparación entre estudios y a la justificación basada en evidencia en apoyo del aprendizaje basado en la investigación y de la finalización de la tesis. Esto concretiza cómo la [[generative-ai|IA]] puede andamiar procesos de indagación en la investigación de grado en [[stem-education|STEM]].
 
 ## Por qué el aprendizaje basado en la indagación importa para la integración de la IA
 
@@ -71,6 +71,8 @@ Un estudio sustituye a quien facilita en lugar de añadir una herramienta a su l
 ### Fracaso productivo e indagación
 
 El [[productive-failure|fracaso productivo (FP)]] es el pariente más estructurado del aprendizaje basado en la indagación: quienes aprenden exploran problemas y generan soluciones *antes* de la instrucción directa, y después consolidan. Ambos comparten la premisa de que los intentos generados por quien aprende (incluso los fallidos) [[prior-knowledge|activan el conocimiento previo]] y lo preparan para aprender de la instrucción. La [[research-methods-aied|investigación]] sobre FP en la era de la IA afina cómo debería la IA andamiar la indagación sin cortocircuitarla: [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] derivan principios de diseño de IA para preservar el esfuerzo a través de la exploración del problema y la generación de soluciones; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] muestran que los tutores basados en LLM pueden dirigirse para retener respuestas y provocar múltiples intentos; las tareas de [[lukesova-clue-before-correction-2026|pista antes de la corrección]] ejemplifican un andamiaje basado en pistas (frente al directo) que mantiene al estudiantado haciendo el razonamiento. Esto conecta la indagación y el FP con el imperativo más amplio de que la IA no debe eliminar el [[desirable-difficulties|esfuerzo productivo]] mediante el cual se forma un aprendizaje duradero.
+
+El ensayo traza una distinción que la secuencia del [[productive-failure|fracaso productivo]] deja abierta: entre retener el mapa y retener la instrucción. Bauschard concede a Kirschner, Sweller y Clark en el caso de los novatos (un estudiante que va a juzgar la respuesta de química de una máquina tiene que aprender química primero), así que el conocimiento establecido no es lo que la indagación aplaza. Lo que la persona adulta retiene es el marco de supuestos heredados, incluida cualquier predicción sobre cuánto valdrá el trabajo, mientras que el conocimiento necesario para intentar la pregunta se enseña abiertamente. Retener el mapa se convierte entonces en una decisión sobre qué marco retirar y no en una decisión de enseñar menos ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
 
 En entornos de campo al aire libre el mismo imperativo se vuelve espacial: la IA generativa puede preestructurar lo que quienes aprenden advierten antes de que se encuentren con la evidencia, así que una secuencia que pone el campo primero y retiene la explicación generada hasta que se registran las observaciones e interpretaciones iniciales protege la indagación ([[geoscience-field-learning-genai-2026|Choi, 2026]]).
 

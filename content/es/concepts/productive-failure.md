@@ -1,15 +1,17 @@
 ---
 title: Fracaso productivo
 created: "2026-09-28T20:10:47-04:00"
-updated: "2026-11-15T10:14:15-05:00"
+updated: "2026-11-30T08:26:04-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
 technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
+connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
 translation_of: concepts/productive-failure
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -21,8 +23,6 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -81,6 +81,7 @@ Esto convierte el fracaso productivo en una lente central para [[ai-ed-evaluatio
 
 ## Implicaciones para el profesorado y el diseño instruccional
 
+- **Poner el uso de herramientas detrás del primer intento.** Griffin y James proponen aplicar el orden de intentar antes de la instrucción dentro de una única [[assessment|tarea de evaluación]]: el estudiantado redacta desde su conocimiento sin ayuda, luego elige una herramienta, después juzga qué recomendaciones implementar y por último confirma la propiedad. Convertir el borrador en una puerta con fecha hace que el orden sea algo que el profesorado puede inspeccionar y no una disposición que se espera. Los autores también sitúan los ejemplos modelo y las respuestas modelo en la misma lista que los chatbots, y sostienen que liberar cualquiera de los dos antes de que el estudiantado intente la tarea elimina el esfuerzo de redacción ([[griffin-silver-platter-productive-struggle-2025|Griffin y James, 2025]]).
 - **Diseñar para el esfuerzo antes de la instrucción.** Secuenciar el aprendizaje para que el estudiantado intente los problemas antes de la enseñanza directa y consolide después, en lugar del enfoque tradicional que instruye primero.
 - **Retener las soluciones de forma estratégica.** Andamiar con pistas, indicios y preguntas guía ([[socratic-method|método socrático]]) que mantengan a quienes aprenden cognitivamente implicados, en lugar de entregarles las respuestas.
 - **Usar la IA para andamiar, no para sustituir.** Elegir y configurar herramientas de IA que den apoyo no directivo, preserven el esfuerzo productivo y hagan aflorar los errores para reflexionar sobre ellos, no que den respuestas. Esto se aplica tanto al diseño de tutores (orientar los LLM) como a la práctica en el aula.

@@ -1,15 +1,17 @@
 ---
 title: Brecha digital
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-30T08:22:50-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
+connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
+connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 translation_of: concepts/digital-divide
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-11-30T08:22:50-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -25,8 +27,6 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
-connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -93,6 +93,7 @@ La instrucción escolar estructurada sobre IA es un catalizador psicológico per
 
 - **Esta brecha puede ser más superficial que la de internet.** Al emparejar el uso de IA generativa de 2025 de cada país con el año de internet con un uso global comparable, la brecha educativa era menor en 13 de los 16 países que pudieron emparejarse, de 35 ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **Un nivel de capacidad anida dentro del acceso.** El profesorado que pagaba de su bolsillo una suscripción mensual de \$20 informó de más errores y de una funcionalidad restringida que sus colegas con cuentas institucionales de pago, una brecha en lo que la herramienta puede hacer y no en si es accesible ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+- Un nivel de pago compra una mejor respuesta, no un veredicto distinto, y un servidor de chat del curso puede compartir la diferencia. En los conjuntos de problemas de opción múltiple de un curso de filosofía, ChatGPT-3.5, gratuito todo el tiempo, obtuvo de C- a C+, mientras que ChatGPT-4 obtuvo de A- a A a lo largo de tres trimestres, una brecha de 16,25 puntos en el trimestre más estrecho. Como una respuesta publicada sirve a todo el estudiantado matriculado desde una sola suscripción, la brecha del acceso de pago acota lo que un estudiante puede producir por su cuenta y no lo que una cohorte puede entregar ([[summative-assessment|evaluación sumativa]]) ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
 
 [[kreutz-media-repertoires-2026|Kreutz (2026)]] reformula el tercer nivel como una propiedad de la estructura del repertorio: la brecha de IA es la oportunidad desigual de construir un repertorio mediático vinculado al aprendizaje en el que la IA generativa se combine con libros de texto, fuentes especializadas y apoyo social para la verificación, y no solo el acceso o la competencia.
 
