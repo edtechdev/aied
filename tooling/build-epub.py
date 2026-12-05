@@ -849,14 +849,24 @@ def built_chapter_intro(stem, default_h1):
 
 
 def built_group_headings(stem):
-    """The resource group labels, in page order, from this locale's built page."""
+    """The resource group labels for this locale, keyed by resource_type slug.
+
+    Keyed rather than positional: the built page carries the type in each
+    heading's id (``anchor(type)``), so a group can be matched to its label
+    even when the edition's chapter order and the page's order ever diverged.
+    Pairing them by index silently mislabels every group after the first
+    difference, and a length check only catches the case where the counts differ.
+    """
     region = _export_region(os.path.join(WORK_DIR, LOCALE, stem, 'index.html'))
     if not region:
-        return []
-    out = []
-    for raw in re.findall(r'<h2[^>]*class="[^"]*group-heading[^"]*"[^>]*>(.*?)</h2>',
-                          region, re.S):
-        out.append(re.sub(r'\s+', ' ', _html.unescape(re.sub(r'<[^>]+>', '', raw))).strip())
+        return {}
+    out = {}
+    for raw_id, raw in re.findall(
+            r'<h2[^>]*id="([^"]*)"[^>]*class="[^"]*group-heading[^"]*"[^>]*>(.*?)</h2>',
+            region, re.S):
+        label = re.sub(r'\s+', ' ', _html.unescape(re.sub(r'<[^>]+>', '', raw))).strip()
+        if label:
+            out[raw_id.replace('-', ' ').strip()] = label
     return out
 
 
@@ -1087,11 +1097,11 @@ else:
     parts.append(f"# {_res_h1} {{#free-tools-and-resources}}\n\n{_res_intro or ''}\n")
 
 RESOURCE_GROUP_ORDER = [
-    'application', 'ai tutor', 'agent skill', 'developer tool',
-    'prompt or gem library',
-    'collection of tools', 'collection of activities', 'assessment instrument',
-    'open format or specification', 'ebook or guide', 'case study collection',
-    'dataset or benchmark',
+    'ai tutor', 'custom app builder', 'app gallery', 'agent skill',
+    'assessment instrument', 'prompt or gem library',
+    'collection of tools', 'collection of activities', 'application',
+    'developer tool', 'open format or specification', 'ebook or guide',
+    'case study collection', 'dataset or benchmark',
 ]
 
 
@@ -1138,10 +1148,7 @@ _groups_present = [
     if any((resource_fields[os.path.basename(p)[:-3]]['type'] or [''])[0] == g
            for p in resource_paths)
 ]
-_group_labels = [] if IS_DEFAULT else built_group_headings('resources')
-if len(_group_labels) != len(_groups_present):
-    _group_labels = []
-_group_label_for = dict(zip(_groups_present, _group_labels))
+_group_label_for = {} if IS_DEFAULT else built_group_headings('resources')
 
 for group_type in RESOURCE_GROUP_ORDER:
     members = [os.path.basename(p)[:-3] for p in resource_paths
