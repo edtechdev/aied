@@ -1,7 +1,7 @@
 ---
 title: "የትምህርት ክፍል የAI ፖሊሲ እንዴት ጽፌ ለተማሪዎች ላስተላልፍ?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/course-ai-policy"
 source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 

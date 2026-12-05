@@ -9,15 +9,19 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-11-15T16:00:47-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -61,7 +65,7 @@ Ba kết quả nhỏ hơn cho thấy một công cụ đơn lẻ làm được g
 
 Về sự chú ý, [[adhd-video-segmentation-computing-education|Pimenova, Begel và các cộng sự (2026)]] chia nhỏ các [[video-education|video giảng dạy]] sau khi đã ghi thành những đoạn chỉ chứa một chỉ dẫn, với các khoảng dừng cố định. Với 17 người học có ADHD và 10 người không có, cách này cải thiện kết quả của tất cả mọi người và đưa số lỗi cùng số lần ngập ngừng của nhóm ADHD về ngang bằng. Hiệu ứng san bằng đến từ một thay đổi nhẹ nhàng đối với học liệu.
 
-Về khả năng tiếp cận ngôn ngữ, [[llm-question-generation-deaf-hard-of-hearing-2026|Chen và các cộng sự (2026)]] thêm câu hỏi Visual (các mốc thời gian mà thông tin hình ảnh dễ bị hiểu sai) và câu hỏi Emotion (các mốc thời gian mà người học Điếc và Khiếm thính trước đó báo cáo cảm giác bực bội) vào một bộ cơ sở [[llm]], tạo ra 30 câu hỏi, mười câu cho mỗi chiến lược. Với 16 người học, [[self-efficacy|cảm nhận năng lực bản thân]] đạt trung bình 5.70 (SD = 1.12) trên thang bảy điểm, và câu hỏi hình ảnh được người Điếc chọn thường xuyên hơn người khiếm thính.
+Về khả năng tiếp cận ngôn ngữ, [[llm-question-generation-deaf-hard-of-hearing-2026|Chen và các cộng sự (2026)]] thêm câu hỏi Visual (các mốc thời gian mà thông tin hình ảnh dễ bị hiểu sai) và câu hỏi Emotion (các mốc thời gian mà người học Điếc và Khiếm thính trước đó báo cáo cảm giác bực bội) vào một bộ cơ sở [[llm|LLM]], tạo ra 30 câu hỏi, mười câu cho mỗi chiến lược. Với 16 người học, [[self-efficacy|cảm nhận năng lực bản thân]] đạt trung bình 5.70 (SD = 1.12) trên thang bảy điểm, và câu hỏi hình ảnh được người Điếc chọn thường xuyên hơn người khiếm thính.
 
 Về đọc và viết, [[dyslexlens-dyslexic-learners-ai|Rezazadegan và các cộng sự (2026)]] khai thác chính các thảo luận trên diễn đàn của người học mắc chứng khó đọc. Những người học này đánh giá cao AI cho việc hỗ trợ đọc viết, đồng thời báo cáo chất lượng đầu ra không đồng đều và thiếu những điều chỉnh hỗ trợ [[equity-in-ai-education|công bằng]]. Sự thiếu nhất quán tự nó là một rào cản: một công cụ không thể tin cậy sẽ thêm việc chứ không bớt việc.
 
@@ -74,6 +78,8 @@ Lớp học tiểu học giờ đã có tổng quan phạm vi riêng. [[gibson-n
 Thiết kế phổ quát loại bỏ nhu cầu sinh viên phải tự nhận mình là người cần hỗ trợ đặc biệt. Điều chỉnh hỗ trợ đòi hỏi đúng điều đó, và sự kỳ thị là một phần của cái giá phải trả. Vì vậy khi một rào cản hoá ra là chung, thay đổi thiết kế là lựa chọn tốt hơn: nó chạm tới những sinh viên không bao giờ tự khai báo.
 
 Kết quả chia nhỏ video là trường hợp rõ nhất. Một video được cắt thành các đoạn chỉ chứa một chỉ dẫn với khoảng dừng cố định đã cải thiện mọi người học trong nghiên cứu, không chỉ những người có ADHD, và đưa số lỗi cùng số lần ngập ngừng của nhóm ADHD về ngang bằng. Đó là kết cục của thiết kế phổ quát, đạt được bằng một lần cắt dựng chứ không bằng một sản phẩm.
+
+Sự phân đôi ấy cũng chạy xuyên qua việc dùng AI sinh tạo, và nó có thể lộ ra ngay trong một công cụ. Trong [[le-cunff-neurodivergent-students-genai-higher-ed-2027|một nghiên cứu nói thành tiếng năm 2027 với 24 sinh viên]], những người tham gia thần kinh đa dạng mô tả việc dùng Copilot để tiết kiệm sức khi đọc bài, tức một điều chỉnh hỗ trợ khoác lốt một thói quen học tập, và mô tả việc mất chỗ trong các mạch hội thoại như việc giao diện bắt họ trả giá cho kiến trúc của nền tảng, đó là lỗi thiết kế chứ không phải khiếm khuyết. Một cách dùng rơi về phía nào là quyết định về sản phẩm, không phải sự thật về sinh viên.
 
 Giới hạn trung thực: đó là 17 người học có ADHD và 10 người không có, trong một nghiên cứu, và không gì trong tài liệu này cho bạn biết nên khái quát từ một kết quả ở một lớp học đến đâu, hay khi nào nhu cầu của một sinh viên đủ riêng biệt để cần một thoả thuận cá nhân. Phán đoán đó vẫn thuộc về bạn và văn phòng hỗ trợ tiếp cận.
 
@@ -157,4 +163,4 @@ Công cụ mang theo sự hỗ trợ, còn việc dạy chỉ là phần thêm. 
 
 ## Đi tiếp từ đây
 
-[[universal-design-for-learning|Thiết kế phổ quát cho học tập]] bao quát cách tiếp cận thiết kế ngăn rào cản trước khi chúng xuất hiện, [[assistive-technology|công nghệ hỗ trợ]] là lớp công cụ mà sinh viên dùng, [[accessibility|khả năng tiếp cận]] hỏi liệu một định dạng có thể được cảm nhận và vận hành hay không, và [[neurodiversity]] là lăng kính coi khác biệt là sự đa dạng chứ không phải khiếm khuyết, tất cả nằm trong ô chung của [[inclusive-learning]]. [[reducing-over-reliance|Làm sao để sinh viên không phụ thuộc quá mức vào AI?]] đề cập những hiệu ứng phụ thuộc quá mức và hiệu ứng đảo ngược quyết định liệu một công cụ còn tiếp tục giúp ích hay không, còn [[equity-ethics-pedagogical-safety-research|đưa công bằng, khả năng tiếp cận, quyền riêng tư, đạo đức và an toàn sư phạm vào nghiên cứu AIED]] đề cập những nghĩa vụ phía nghiên cứu.
+[[universal-design-for-learning|Thiết kế phổ quát cho học tập]] bao quát cách tiếp cận thiết kế ngăn rào cản trước khi chúng xuất hiện, [[assistive-technology|công nghệ hỗ trợ]] là lớp công cụ mà sinh viên dùng, [[accessibility|khả năng tiếp cận]] hỏi liệu một định dạng có thể được cảm nhận và vận hành hay không, và [[neurodiversity|đa dạng thần kinh]] là lăng kính coi khác biệt là sự đa dạng chứ không phải khiếm khuyết, tất cả nằm trong ô chung của [[inclusive-learning|học tập hòa nhập]]. [[reducing-over-reliance|Làm sao để sinh viên không phụ thuộc quá mức vào AI?]] đề cập những hiệu ứng phụ thuộc quá mức và hiệu ứng đảo ngược quyết định liệu một công cụ còn tiếp tục giúp ích hay không, còn [[equity-ethics-pedagogical-safety-research|đưa công bằng, khả năng tiếp cận, quyền riêng tư, đạo đức và an toàn sư phạm vào nghiên cứu AIED]] đề cập những nghĩa vụ phía nghiên cứu.

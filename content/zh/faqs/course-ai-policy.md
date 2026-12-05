@@ -1,7 +1,7 @@
 ---
 title: "我如何撰写课程人工智能政策并向学生说明？"
 created: "2026-09-22T19:42:07-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -14,7 +14,7 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -30,6 +30,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -118,6 +122,8 @@ Chirikov 发现的学科与任务层面的巨大差异，支持这样一种框�
 > **本课程中的 AI 使用。** 我希望你离开这门课时能自己做到 X，所以我直接评 X。你可以在[任务清单]上把 AI 用于[允许的用法]；你不可以把它用于[受限的用法]，因为那些正是我在评的东西。如果你在作品中的任何地方使用了 AI，请在[单一指定位置，例如每份提交上的声明行]告诉我你用它做了什么，并粘贴提示词。申报永远不会降低你的分数。不申报一次使用，才是会带来后果的事。如果你不确定某种用法是否被允许，在提交之前问我，不要等到之后。
 
 最后一句把决定点移到工作之前，那是这个问题唯一能便宜地回答的时刻。
+
+那句话里有一行在做的事比看上去多。一句两句的提醒，即 GenAI 应当充当导师而不是答案来源，就已经足够：在一项为期一学期、涉及 1,024 名一年级编程学生的随机试验中，它在没有任何练习、反馈或强化环节的情况下，把面向学习的提示行为立即提高了 8 个百分点，六周后的期末考试上又提高了 6 个百分点（[[xiao-brief-instruction-prompting-skills-2026|Xiao 等人，2026]]）。增益落在句子点名的那两个成分上，即护栏与一套辅导流程，而不是分摊到该研究评分的六个成分上。随之而来的是两个边界：这句话没有提高考试分数，而明确教授六个成分的教学则带来了 39 到 51 分的提升。所以把这句话当作地板加进去，而不是当作整个干预。它只花一行字，却能触达教室里的每一位学生，包括那些永远不会问“为了学习”是什么意思的人。
 
 ## 在四场对话发生之前就为它们做好准备
 

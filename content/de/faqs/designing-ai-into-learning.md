@@ -1,7 +1,7 @@
 ---
 title: "Wie sollte KI in die Lernerfahrung designed werden?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_videos: [ai-adapted-learning-designer]
@@ -11,7 +11,7 @@ foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
 audience: [instructional designers, instructors]
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -62,6 +66,10 @@ Das Standardmuster, das den Kontakt mit einer echten Klasse übersteht: **Lernen
 In der Praxis heißt das, eine erste Vermutung oder Lösung zu verlangen, bevor irgendeine Unterstützung erscheint, und Fragen, Hinweise, Beispiele, Gegenargumente und [[feedback|Feedback]] gegenüber sofortiger Komplettierung zu bevorzugen. Erhalten Sie [[productive-failure|produktives Scheitern]], wo es dem Lernen dient. Verlangen Sie die Verifikation folgenreicher Aussagen, bauen Sie Erklärung und [[learning-by-teaching|Rückerklären]] ein, und blenden Sie die Unterstützung aus, während die Kompetenz wächst. Halten Sie etwas Arbeit ohne KI bereit, damit Lernende kalibrieren können, was sie allein können.
 
 Die Synthese [[reducing-ai-misuse|Reducing AI Misuse]] empfiehlt dieselbe Form als Sequenz aus erst denken, dann KI, dann reflektieren, mit bewussten Evaluationsprüfpunkten.
+
+## Gestalten Sie für die Frage, die Studierende stellen
+
+Ein Tutor, der antwortet, ist noch kein Tutor, der gefragt wird. In 112 spontanen Fragen von 18 Studierenden, die mit einem LLM-Tutor in der Thermodynamik arbeiteten, waren die Fragen, die den tiefsten Dialog begleiteten, Überwachungszüge, also Prüfungen des eigenen Verständnisses mitten in der Lösung, und sie machten 11 der 13 Antworten auf der höchsten Übernahmestufe aus, während Fragen der retrospektiven Bewertung selten waren (7 von 112) und diese Stufe nie erreichten ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho (2026)]]). Daraus folgen zwei Designlektionen. Die häufigste Frage betraf die Bedingungen der Aufgabe und nicht ihre Ausführung (32,1%), sodass eine Aufgabe, die Studierende auf Annahmen festlegt, der Überwachung einen Ort gibt. Und weil 318 von 648 protokollierten Interaktionen überhaupt keine Frage der Studierenden enthielten, während drei Studierende 58% der aufgabenbezogenen produzierten, erreicht das bloße Erlauben von Nachfragen nur die bereits engagierte Minderheit: Der Tutor muss dazu einladen, an einem Entscheidungspunkt vor dem Lösungsweg oder nach einem falschen Versuch.
 
 ## Benennen Sie den Modus, für den Sie gestalten
 

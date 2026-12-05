@@ -3,7 +3,7 @@ title: "Kursumda Engelli ve Nöroçeşitli Öğrenenleri YZ Nasıl Destekleyebil
 created: "2026-10-14T22:15:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 type: faq
 methods: [meta-analysis-systematic-review]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning, neurodiversity, universal-design-for-learning]
@@ -11,7 +11,7 @@ research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Okuma ve yazma için [[dyslexlens-dyslexic-learners-ai|Rezazadegan ve arkadaşla
 Evrensel tasarım, bir öğrencinin özel düzenlemeye ihtiyaç duyduğunu beyan etmesi gerekliliğini ortadan kaldırır. Uyarlama tam olarak bunu gerektirir ve damgalama maliyetin bir parçasıdır. Dolayısıyla bir engelin ortaklaşa yaşandığı ortaya çıktığında daha iyi satın alma tasarım değişikliğidir: hiç açıklamayan öğrencilere de ulaşır.
 
 Parçalama sonucu en açık örnektir. Sabit duraklamalarla tek yönergeli parçalara ayrılmış bir video, çalışmadaki tüm öğrencileri iyileştirdi, yalnızca DEHB'lileri değil, ve DEHB'li katılımcıların hatalarını ve tereddütlerini eşit düzeye getirdi. Bu, bir ürünle değil bir kurgu düzenlemesiyle elde edilmiş evrensel tasarım sonucudur.
+
+Aynı ayrım üretici YZ kullanımında da işliyor ve tek bir aracın içinde ortaya çıkabiliyor. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|24 öğrenciyle yapılan 2027 tarihli sesli düşünme çalışmasında]], nöroçeşitli katılımcılar okumalarda enerji tasarrufu yapmak için Copilot kullandıklarını, yani bir çalışma alışkanlığı kostümü giymiş bir uyarlamayı, ve konuşma dizileri arasında yerlerini kaybetmelerini arayüzün platformun mimarisi karşılığında onlardan bedel alması olarak tarif etti; bu bir eksiklik değil, bir tasarım hatası. Bir kullanımın hangi tarafa düştüğü öğrenci hakkında bir olgu değil, ürün hakkında verilmiş bir karardır.
 
 Dürüst sınır şu: bu, tek bir çalışmada DEHB'li 17 ve DEHB'siz 10 öğrencidir ve bu literatürde tek bir sınıf sonucundan ne kadar genelleme yapılacağını ya da bir öğrencinin ihtiyacının bireysel bir düzenleme gerektirecek kadar ne zaman farklılaştığını size söyleyen hiçbir şey yok. Bu yargı sizde ve erişilebilirlik ofisinde kalır.
 
@@ -137,7 +143,7 @@ Desteği araç taşır, öğretim ise ekstra bir şeydir. İçtihat hukuku öğr
 
 ## Size geri dönecek itirazlar
 
-**"Herkes için bir araç zorunlu kılamayız."** Aracın bir tasarım özelliği olduğu yerde zorunlu kılmak işin özüdür. Sabit duraklamalı video parçalama tüm öğrencileri iyileştirdi ve DEHB'li katılımcıların hatalarını ve tereddütlerini eşit düzeye getirdi; bu da kendini açıklama gereğini ortadan kaldıran evrensel tasarım sonucudur. Erişilebilir varsayılanlar aynı mantığı taşır: sesli okuma, OCR ve metin düzeyini ayarlayan araçlar Shin ve arkadaşlarının doğrulanmış politika maddelerinde yinelenir. Onların derlemi politikanın ne kadar yol alması gerektiğini de gösteriyor: 12 belgenin yalnızca 2'si özgül öğrenme güçlüğünü özel olarak ele alıyor, oysa genel YZ veya diğer yetersizlik politikalarında bulunan 18 konu — aralarında [[privacy|veri koruma]], hukuki risk yönetimi ve etik kılavuzlar da var — özgül öğrenme güçlüğü politikasında eksik.
+**"Herkes için bir araç zorunlu kılamayız."** Aracın bir tasarım özelliği olduğu yerde zorunlu kılmak işin özüdür. Sabit duraklamalı video parçalama tüm öğrencileri iyileştirdi ve DEHB'li katılımcıların hatalarını ve tereddütlerini eşit düzeye getirdi; bu da kendini açıklama gereğini ortadan kaldıran evrensel tasarım sonucudur. Erişilebilir varsayılanlar aynı mantığı taşır: sesli okuma, OCR ve metin düzeyini ayarlayan araçlar Shin ve arkadaşlarının doğrulanmış politika maddelerinde yinelenir. Belge setleri de politikanın ne kadar yol alması gerektiğini gösteriyor: 12 belgenin yalnızca 2'si özgül öğrenme güçlüğünü özel olarak ele alıyor, oysa genel YZ veya diğer yetersizlik politikalarında bulunan 18 konu — aralarında [[privacy|veri koruma]], hukuki risk yönetimi ve etik kılavuzlar da var — özgül öğrenme güçlüğü politikasında eksik.
 
 **"Alt yazı ve çeviri [[student-support-and-success|akademik destek]] değildir."** Alt yazı bir başlangıçtır, dil erişiminin tamamı değil. Chen ve arkadaşlarının Görsel ve Duygu soruları, yalnızca bir dökümün sağır bir öğrenciyi videonun hiç söylemediği bağlamı yeniden kurmak zorunda bırakması yüzünden var. Politika uzmanlarının sıralaması da itiraza katılmıyor. Doğrulanmış 36 maddeleri beş temaya yayılıyor: en büyüğü 11 maddeyle (%30,56) kapsayıcı ve [[personalized-learning|kişiselleştirilmiş öğrenme]], ardından 9 maddeyle (%25,00) [[ethics|etik]], eşitlik ve kapsayıcılık ve 4 maddeyle (%11,11) eğitimci hazırlığı geliyor; yine de uzmanlar beş tema içinde öğrenci güçlendirme ve YZ okuryazarlığını 6 maddeyle (%16,67) en temel olarak sıraladı ve bu, değerlendirme ve araştırmayla aynı düzeyde.
 

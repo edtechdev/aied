@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo puede la IA apoyar al estudiantado con discapacidad y neurodivergente en mi curso?"
 created: "2026-09-22T18:32:58-04:00"
-updated: "2026-11-07T13:00:00-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
 type: faq
@@ -10,7 +10,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -82,6 +86,8 @@ Las aulas de primaria cuentan ahora con su propia revisión de alcance. [[gibson
 El diseño universal elimina la necesidad de que un estudiante se identifique como alguien que necesita una provisión especial. El ajuste exige exactamente eso, y el estigma forma parte del costo. Así que cuando una barrera resulta ser compartida, el cambio de diseño es la mejor compra: llega a los estudiantes que nunca se declaran.
 
 El resultado de la segmentación es el caso más claro. Un vídeo cortado en fragmentos de una sola instrucción con pausas fijas mejoró a todos los estudiantes del estudio, no solo a los que tenían TDAH, y llevó los errores y las vacilaciones de los participantes con TDAH a la paridad. Ese es el resultado del diseño universal, logrado con una edición y no con un producto.
+
+La misma división atraviesa el uso de IA generativa y puede aparecer dentro de una sola herramienta. En [[le-cunff-neurodivergent-students-genai-higher-ed-2027|un estudio de pensamiento en voz alta de 2027 con 24 estudiantes]], los participantes neurodivergentes describieron usar Copilot para ahorrar energía en las lecturas, un ajuste que lleva el disfraz de un hábito de estudio, y describieron perder el hilo entre hilos de conversación como la interfaz cobrándoles la arquitectura de la plataforma, que es un fallo de diseño y no un déficit. De qué lado cae un uso es una decisión sobre el producto, no un hecho sobre el estudiante.
 
 El límite honesto: son 17 estudiantes con TDAH y 10 sin él, en un solo estudio, y nada en esta literatura le dice hasta dónde generalizar a partir del resultado de un aula, ni cuándo la necesidad de un estudiante es lo bastante distinta como para requerir un arreglo individual. Ese juicio sigue siendo suyo y de la oficina de accesibilidad.
 

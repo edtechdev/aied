@@ -1,7 +1,7 @@
 ---
 title: "Paano Dapat Idisenyo ang AI sa Karanasan sa Pagkatuto?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_podcasts: [friction-is-your-friend]
@@ -16,8 +16,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 translation_of: "faqs/designing-ai-into-learning"
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -54,6 +58,10 @@ Ang default na pattern na nananatili kahit makipagtagpo sa totoong klase: **nagt
 Sa pagsasagawa, nangangahulugan itong humingi ng paunang prediksiyon o solusyon bago lumitaw ang anumang tulong, at mas piliin ang mga tanong, hint, halimbawa, kontra-argumento at [[feedback|feedback]] kaysa agarang pagbibigay ng sagot. Panatilihin ang [[productive-failure|produktibong pagkabigo]] kung saan nakakatulong ito sa pagkatuto. Kailanganin ang beripikasyon ng mahahalagang pahayag, isama ang paliwanag at [[learning-by-teaching|teach-back]], at dahan-dahang alisin ang suporta habang lumalaki ang kakayahan. Magtira ng ilang gawaing walang AI upang matimbang ng mga mag-aaral kung ano ang kaya nilang gawin nang mag-isa.
 
 Inirerekomenda ng sintesis na [[reducing-ai-misuse|Pagbabawas ng Maling Paggamit ng AI]] ang parehong hugis: mag-isip muna, AI ang sumunod, at pagkatapos ay magnilay, kasama ang sadyang mga checkpoint ng pagsusuri.
+
+## Idisenyo para sa tanong na itinatanong ng mag-aaral
+
+Ang tutor na sumasagot ay hindi pa tutor na tinatanong. Sa 112 kusang tanong mula sa 18 undergraduate na nagtatrabaho kasama ang isang LLM tutor sa thermodynamics, ang mga tanong na sumama sa pinakamalalim na diyalogo ay mga monitoring move, mga pagsusuri sa sariling pag-unawa sa gitna ng solusyon, at sila ang bumubuo ng 11 sa 13 tugon sa pinakamataas na antas ng uptake, samantalang bihira ang mga retrospektibong tanong sa ebalwasyon (7 sa 112) at hindi kailanman umabot doon ([[kim-student-questioning-physics-tutoring-2026|Kim at Jho, 2026]]). May dalawang aral sa disenyo na sumusunod. Ang pinakakaraniwang tanong ay tungkol sa mga kondisyon ng problema kaysa sa pagpapatupad nito (32.1%), kaya ang gawaing nagpipilit sa mga mag-aaral na magpasyahan ang mga palagay ay nagbibigay ng lugar para mangyari ang monitoring. At dahil 318 sa 648 na naitalang interaksyon ay walang anumang tanong ng mag-aaral, at tatlong mag-aaral ang gumawa ng 58% ng mga tanong na may kaugnayan sa problema, ang basta pagpapahintulot ng pagtatanong ay umaabot lamang sa minoryang nakikibahagi na: kailangang anyayahan ito ng tutor, sa isang punto ng desisyon bago ang landas ng solusyon o pagkatapos ng maling pagtatangka.
 
 ## Pangalanan ang mode na idinidesenyo mo
 

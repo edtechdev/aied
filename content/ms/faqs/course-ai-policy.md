@@ -1,9 +1,9 @@
 ---
 title: "Bagaimanakah Saya Menulis Dasar AI Kursus dan Menyampaikannya kepada Pelajar?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/course-ai-policy"
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ Satu kenyataan yang boleh anda sesuaikan:
 > **Penggunaan AI dalam kursus ini.** Saya mahu anda meninggalkan kursus ini dengan keupayaan melakukan X sendiri, jadi saya menaksir X secara langsung. Anda boleh menggunakan AI untuk [penggunaan yang dibenarkan] pada [senarai tugasan]; anda tidak boleh menggunakannya untuk [penggunaan yang disekat], kerana itulah yang saya gred. Jika anda menggunakan AI di mana-mana dalam kerja anda, beritahu saya di [satu tempat yang dinamakan, seperti baris pendedahan pada setiap penyerahan] untuk apa anda menggunakannya dan tampalkan promptnya. Menyatakannya tidak akan pernah menurunkan gred anda. Gagal menyatakan sesuatu penggunaan itulah yang membawa akibat. Jika anda tidak pasti sama ada sesuatu penggunaan dibenarkan, tanyalah saya sebelum anda menyerahkan, bukan selepasnya.
 
 Ayat terakhir itu memindahkan titik keputusan ke sebelum kerja bermula, iaitu satu-satunya titik di mana soalan itu murah untuk dijawab.
+
+Satu baris dalam pernyataan itu melakukan lebih banyak kerja daripada yang kelihatan. Peringatan dua ayat bahawa GenAI sepatutnya bertindak sebagai tutor dan bukan sumber jawapan sudah mencukupi, dalam percubaan rawak sepanjang semester dengan 1,024 pelajar pengaturcaraan tahun pertama, untuk menaikkan pemberian prompt berorientasikan pembelajaran sebanyak 8 mata peratusan serta-merta dan sebanyak 6 pada peperiksaan akhir semester enam minggu kemudian, tanpa latihan, maklum balas atau sesi pengukuhan ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Keuntungan itu mendarat pada dua komponen yang dinamakan oleh ayat tersebut, iaitu pagar keselamatan dan protokol tutorial, dan bukan tersebar merentas enam komponen yang dinilai oleh kajian. Dua had datang bersamanya: pernyataan itu tidak menaikkan skor peperiksaan, dan pengajaran yang mengajar enam komponen itu secara eksplisit memperoleh 39 hingga 51 mata. Jadi tambahkan ayat itu sebagai lantai, bukan sebagai keseluruhan intervensi. Ia berharga satu baris dan menjangkau setiap pelajar dalam bilik itu, termasuk mereka yang tidak akan pernah bertanya apa maksud "untuk pembelajaran".
 
 ## Rancang empat perbualan itu sebelum ia berlaku
 

@@ -1,7 +1,7 @@
 ---
 title: "Como escrevo uma política de IA para o curso e a comunico aos estudantes?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
 weight: 70
@@ -15,7 +15,7 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -114,6 +118,8 @@ Uma declaração que você pode adaptar:
 > **Uso de IA neste curso.** Quero que você saia deste curso capaz de fazer X sozinho, então avalio X diretamente. Você pode usar IA para [usos permitidos] em [lista de tarefas]; não pode usá-la para [usos restritos], porque é isso que estou avaliando. Se você usar IA em qualquer ponto do seu trabalho, diga-me em [único lugar nomeado, como uma linha de declaração em cada entrega] para que a usou e cole os prompts. Declarar nunca vai baixar a sua nota. Deixar de declarar um uso é o que traz consequência. Se você não tem certeza se um uso é permitido, pergunte antes de entregar, não depois.
 
 Essa última frase desloca o ponto de decisão para antes do trabalho, que é o único ponto em que a pergunta é barata de responder.
+
+Uma linha nessa declaração faz mais trabalho do que parece. Um lembrete de duas frases de que a GenAI deve agir como tutora e não como fonte de respostas bastou, em um ensaio randomizado de um semestre com 1.024 estudantes de programação do primeiro ano, para elevar o prompting orientado à aprendizagem em 8 pontos percentuais imediatamente e em 6 no exame de fim de semestre, seis semanas depois, sem prática, feedback ou sessão de reforço ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). O ganho recaiu sobre os dois componentes que a frase nomeia, as barreiras de proteção e um protocolo de tutoria, e não se espalhou pelos seis que o estudo pontua. Duas limitações vêm junto: a declaração não elevou as notas do exame, e a instrução que ensinava os seis componentes explicitamente ganhou de 39 a 51 pontos. Então acrescente a frase como um piso, não como a intervenção inteira. Ela custa uma linha e alcança todos os estudantes da sala, inclusive os que nunca perguntariam o que significa "para aprender".
 
 ## Planeje as quatro conversas antes que elas aconteçam
 

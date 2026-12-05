@@ -1,7 +1,7 @@
 ---
 title: "AI를 학습 경험에 어떻게 설계해야 합니까?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_videos: [ai-adapted-learning-designer]
@@ -10,7 +10,7 @@ weight: 72
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -61,6 +65,10 @@ ai_assist:
 실제로 그것은 어떤 도움도 나타나기 전에 초기 예측이나 해법을 요구하고, 즉각적인 완성보다 질문, 힌트, 예시, 반론, [[feedback|피드백]]을 선호한다는 뜻입니다. 학습에 도움이 되는 곳에서는 [[productive-failure|생산적 실패]]를 보존하십시오. 중대한 주장에 대해서는 검증을 요구하고, 설명과 [[learning-by-teaching|가르쳐 되돌려 주기]]를 설계에 넣고, 역량이 자라면서 지원을 줄이십시오. 학습자가 혼자 할 수 있는 것을 스스로 가늠할 수 있도록 AI 없는 작업도 일부 남기십시오.
 
 [[reducing-ai-misuse|AI 오용 줄이기]] 종합은 의도적 평가 점검 지점을 둔 먼저 생각하고, 그다음 AI, 그다음 성찰의 순서로 같은 형태를 권고합니다.
+
+## 학생이 던지는 질문에 맞추어 설계하십시오
+
+답하는 튜터는 아직 질문받는 튜터가 아닙니다. 열역학에서 LLM 튜터와 함께 작업한 학부생 18명의 자발적 질문 112개 가운데 가장 깊은 대화를 동반한 질문은 모니터링 행동, 즉 문제 풀이 도중 자신의 이해를 점검하는 것이었고, 가장 높은 수용 수준의 응답 13개 중 11개를 차지했습니다. 반면 회고적 평가 질문은 드물었고(112개 중 7개) 그 수준에 이른 적이 없습니다([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). 여기서 두 가지 설계 교훈이 나옵니다. 가장 흔한 질문은 문제의 실행이 아니라 조건에 관한 것이었으므로(32.1%), 학생이 가정에 확약하게 만드는 과제는 모니터링이 일어날 자리를 줍니다. 그리고 기록된 648개 상호작용 중 318개에 학생 질문이 전혀 없었고 세 명의 학생이 문제 관련 질문의 58%를 만들어 냈으므로, 질문을 허용하는 것만으로는 이미 참여한 소수에게만 닿습니다. 튜터가 질문을 초대해야 하며, 해법 경로 전이나 오답 시도 후의 결정 지점에서 그렇게 해야 합니다.
 
 ## 여러분이 설계하는 모드를 지목하십시오
 

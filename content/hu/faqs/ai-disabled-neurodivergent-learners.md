@@ -9,15 +9,19 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-11-15T16:18:18-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Az általános iskolai tantermeknek most saját scoping review-juk van. [[gibson
 Az egyetemes tervezés megszünteti annak szükségét, hogy a diák maga jelezze, különleges ellátásra van szüksége. A méltányossági megoldás pontosan ezt kívánja meg, és a stigma része a költségnek. Ezért amikor egy akadályról kiderül, hogy közös, a tervezési változtatás a jobb vétel: eléri azokat a diákokat is, akik soha nem vallják be.
 
 A szakaszolási eredmény a legvilágosabb eset. Az egyetlen instrukciót tartalmazó szakaszokra vágott, rögzített szünetekkel ellátott videó a kutatás minden tanulójánál javult, nem csak az ADHD-soknál, és az ADHD-s résztvevők hibáit és hezitálásait a többiek szintjére hozta. Ez az egyetemes tervezési eredmény, amelyet vágással értek el, nem termékkel.
+
+Ugyanez a kettősség végigvonul a generatív MI használatán is, és egyetlen eszközön belül is felszínre kerülhet. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Egy 2027-es, 24 diák részvételével készült hangos gondolkodásos vizsgálatban]] a neurodivergens résztvevők arról számoltak be, hogy a Copilotot az olvasmányok energiaigényének csökkentésére használják, ez a tanulási szokás jelmezébe bújtatott akadálymentesítés, és arról is, hogy elveszítik a helyüket a beszélgetésszálak között, mert a felület a platform architektúrájának árát számítja fel nekik, ami tervezési hiba, nem hiány. Hogy egy használat melyik oldalra esik, a termékre vonatkozó döntés, nem a diákra vonatkozó tény.
 
 Az őszinte korlát: ez 17 ADHD-s és 10 ADHD nélküli tanuló egyetlen kutatásban, és ebben a szakirodalomban semmi nem mondja meg, meddig lehet általánosítani egyetlen osztálytermi eredményből, vagy mikor elég különleges egy diák igénye ahhoz, hogy egyéni megoldást kívánjon. Ez az ítélet Önnél és az akadálymentesítési irodánál marad.
 

@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Predvolený vzorec, ktorý prežije kontakt s reálnou triedou: **študent sa po
 V praxi to znamená žiadať počiatočnú predpoveď alebo riešenie predtým, než sa objaví akákoľvek pomoc, a uprednostňovať otázky, náznaky, príklady, protiargumenty a [[feedback|spätnú väzbu]] pred okamžitým dokončením. Zachovajte [[productive-failure|produktívne zlyhanie]] tam, kde slúži učeniu. Vyžadujte overovanie závažných tvrdení, zabudujte vysvetľovanie a [[learning-by-teaching|učenie sa vyučovaním]] a podporu postupne utlmujte, ako rastie kompetencia. Ponechajte časť práce bez AI, aby študenti dokázali kalibrovať, čo zvládnu sami.
 
 Syntéza [[reducing-ai-misuse|Redukovanie zneužívania AI]] odporúča ten istý tvar ako postup najprv myslieť, potom AI, potom reflektovať, s úmyselnými kontrolnými bodmi hodnotenia.
+
+## Navrhujte pre otázku, ktorú študent položí
+
+Tútor, ktorý odpovedá, ešte nie je tútor, ktorého sa niekto pýta. V 112 spontánnych otázkach od 18 študentov bakalárskeho štúdia, ktorí pracovali s tútorom na báze LLM v termodynamike, otázky sprevádzajúce najhlbší dialóg boli monitorovacie kroky, teda kontroly vlastného porozumenia uprostred riešenia, a tvorili 11 z 13 odpovedí na najvyššej úrovni prijatia, kým otázky retrospektívneho hodnotenia boli zriedkavé (7 zo 112) a nikdy ju nedosiahli ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). Z toho plynú dve dizajnové lekcie. Najčastejšia otázka sa týkala podmienok úlohy, nie jej vykonávania (32,1 %), takže zadanie, ktoré núti študentov zaviazať sa k predpokladom, dáva monitorovaniu miesto, kde sa môže odohrať. A keďže 318 zo 648 zaznamenaných interakcií neobsahovalo žiadnu študentskú otázku a traja študenti vytvorili 58 % otázok súvisiacich s úlohou, samotné povolenie pýtať sa zasiahne len už angažovanú menšinu: tútor musí o otázku požiadať, v rozhodovacom bode pred cestou k riešeniu alebo po nesprávnom pokuse.
 
 ## Pomenujte režim, pre ktorý navrhujete
 

@@ -9,15 +9,19 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-11-15T16:19:53-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Klasserom på barnetrinnet har nå sin egen kartleggende oversikt. [[gibson-neur
 Universell utforming fjerner behovet for at en student må identifisere seg som en som trenger særskilt tilrettelegging. Tilrettelegging krever nettopp det, og stigmatiseringen er en del av prisen. Når en barriere viser seg å være delt, er derfor designendringen det bedre kjøpet: den når studentene som aldri oppgir behovet sitt.
 
 Segmenteringsresultatet er det klareste tilfellet. En video kuttet i biter med én instruksjon og faste pauser forbedret alle studentene i studien, ikke bare dem med ADHD, og brakte feilene og nølingen til ADHD-deltakerne opp på samme nivå som de andre. Det er universell utforming som utfall, oppnådd med en klippejobb snarere enn med et produkt.
+
+Den samme delingen går gjennom bruk av generativ AI, og den kan dukke opp inne i ett verktøy. I [[le-cunff-neurodivergent-students-genai-higher-ed-2027|en tenke-høyt-studie fra 2027 med 24 studenter]] beskrev nevrodivergente deltakere at de brukte Copilot for å spare energi på lesing, altså tilrettelegging kledd som en studievanem, og de beskrev at de mistet stedet sitt mellom samtaletråder som at grensesnittet belastet dem for plattformens arkitektur, noe som er en designfeil og ikke en mangel. Hvilken side en bruk faller på, er en beslutning om produktet, ikke et faktum om studenten.
 
 Den ærlige begrensningen: det er 17 studenter med ADHD og 10 uten, i én studie, og ingenting i denne litteraturen sier hvor langt du kan generalisere fra ett klasseromsresultat, eller når en students behov er så særegent at det krever en individuell ordning. Den vurderingen blir liggende hos deg og tilgjengelighetskontoret.
 
@@ -133,7 +139,7 @@ Verktøyet bærer støtten, og undervisning er et tillegg. Rettspraksis behandle
 
 ## Hva som kommer tilbake på deg
 
-**«Vi kan ikke kreve et verktøy for alle.»** Der verktøyet er en designegenskap, er kravet selve poenget. Videosegmentering med faste pauser forbedret alle studentene og brakte feilene og nølingen til ADHD-deltakerne opp på samme nivå som de andre, og det er universell utforming som utfall, som fjerner behovet for å oppgi noe. Tilgjengelige standardvalg bærer samme logikk: opplesing, OCR og verktøy for tekstnivå går igjen i Shin et al.s validerte policyelementer. Korpuset deres viser også hvor langt policyen har å reise, siden bare 2 av de 12 dokumentene spesifikt tar opp lærevansker, mens 18 temaer som finnes i generell AI-policy eller policy for andre funksjonsnedsettelser, blant dem [[privacy|databeskyttelse]], håndtering av juridisk risiko og etiske retningslinjer, mangler i policyen for spesifikke lærevansker.
+**«Vi kan ikke kreve et verktøy for alle.»** Der verktøyet er en designegenskap, er kravet selve poenget. Videosegmentering med faste pauser forbedret alle studentene og brakte feilene og nølingen til ADHD-deltakerne opp på samme nivå som de andre, og det er universell utforming som utfall, som fjerner behovet for å oppgi noe. Tilgjengelige standardvalg bærer samme logikk: opplesing, OCR og verktøy for tekstnivå går igjen i Shin et al.s validerte policyelementer. Dokumentsettet deres viser også hvor langt policyen har å reise, siden bare 2 av de 12 dokumentene spesifikt tar opp lærevansker, mens 18 temaer som finnes i generell AI-policy eller policy for andre funksjonsnedsettelser, blant dem [[privacy|databeskyttelse]], håndtering av juridisk risiko og etiske retningslinjer, mangler i policyen for spesifikke lærevansker.
 
 **«Teksting og oversettelse er ikke [[student-support-and-success|faglig støtte]].»** Teksting er en begynnelse, ikke hele språktilgangen. De visuelle spørsmålene og følelsesspørsmålene til Chen et al. finnes fordi en utskrift alene lar en døv student rekonstruere kontekst videoen aldri uttalte. Rangereringen fra policyekspertene er også uenig med innvendingen. Deres 36 validerte elementer fordeler seg på fem temaer, med inkluderende og [[personalized-learning|personalisert læring]] størst med 11 (30,56 %) og [[ethics|etikk]], likestilling og inkludering med 9 (25,00 %), og utdanning av pedagogen med 4 (11,11 %), men ekspertene rangerte studentmedvirkning og AI-kompetanse som det mest essensielle av de fem, med 6 elementer (16,67 %), på nivå med vurdering og forskning.
 

@@ -1,7 +1,7 @@
 ---
 title: "Come dovrebbe essere progettata l'IA nell'esperienza di apprendimento?"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_videos: [ai-adapted-learning-designer]
@@ -11,7 +11,7 @@ foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
 contributors: [editor]
 translation_of: "faqs/designing-ai-into-learning"
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -29,6 +29,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -65,6 +69,10 @@ Il pattern predefinito che sopravvive al contatto con una classe reale: **lo stu
 In pratica significa chiedere una previsione o una soluzione iniziale prima che compaia qualsiasi assistenza, e preferire domande, suggerimenti, esempi, controargomentazioni e [[feedback]] al completamento immediato. Preserva il [[productive-failure|fallimento produttivo]] dove serve all'apprendimento. Richiedi la verifica delle affermazioni consequenziali, incorpora la spiegazione e il [[learning-by-teaching|teach-back]], e ritira progressivamente il supporto man mano che la competenza cresce. Mantieni un po' di lavoro senza IA così che gli studenti possano calibrare cosa sanno fare da soli.
 
 La sintesi [[reducing-ai-misuse|Reducing AI Misuse]] raccomanda la stessa forma come sequenza pensa prima, IA dopo, rifletti, con checkpoint di valutazione deliberati.
+
+## Progetta per la domanda che lo studente pone
+
+Un tutor che risponde non è ancora un tutor a cui si chiede. In 112 domande spontanee di 18 studenti universitari che lavoravano con un tutor LLM in termodinamica, le domande che accompagnavano il dialogo più profondo erano mosse di monitoraggio, controlli sulla propria comprensione a metà soluzione, che hanno rappresentato 11 delle 13 risposte al livello di uptake più alto, mentre le domande di valutazione retrospettiva erano rare (7 su 112) e non lo hanno mai raggiunto ([[kim-student-questioning-physics-tutoring-2026|Kim e Jho, 2026]]). Ne seguono due lezioni di progettazione. La domanda più comune riguardava le condizioni del problema e non la sua esecuzione (32,1%), quindi un compito che fa impegnare gli studenti su assunzioni dà al monitoraggio un luogo in cui accadere. E poiché 318 delle 648 interazioni registrate non contenevano alcuna domanda dello studente, con tre studenti che producevano il 58% di quelle relative al problema, il solo permettere l'indagine raggiunge la minoranza già coinvolta: il tutor deve invitarla, in un punto di decisione prima del percorso di soluzione o dopo un tentativo errato.
 
 ## Nomina la modalità per cui stai progettando
 

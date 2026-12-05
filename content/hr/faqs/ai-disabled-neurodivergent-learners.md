@@ -9,15 +9,19 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-11-15T16:25:09-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Osnovnoškolske učionice sada imaju vlastiti pregled opsega. [[gibson-neuro-inc
 Univerzalni dizajn uklanja potrebu da se student izjasni kao onaj kome je potrebna posebna prilagodba. Prilagodba zahtijeva upravo to, a stigma je dio cijene. Stoga, kad se pokaže da je prepreka zajednička, promjena dizajna je bolja kupnja: doseže studente koji se nikada ne izjasne.
 
 Rezultat sa segmentacijom najjasniji je slučaj. Videozapis razrezan na odsječke s jednom uputom i fiksnim stankama poboljšao je sve učenike u studiji, ne samo one s ADHD-om, i doveo pogreške i oklijevanja sudionika s ADHD-om na razinu ostalih. To je ishod univerzalnog dizajna, postignut montažom, a ne proizvodom.
+
+Ista se podjela provlači i kroz upotrebu generativne umjetne inteligencije i može se pojaviti unutar jednog alata. U [[le-cunff-neurodivergent-students-genai-higher-ed-2027|studiji glasnog razmišljanja iz 2027. s 24 studenta]] neurodivergentni sudionici opisali su kako rabe Copilot da bi štedjeli energiju na čitanju, što je prilagodba u odjeći studijske navike, i kako gube mjesto kroz razgovorne nizove jer im sučelje naplaćuje arhitekturu platforme, što je dizajnerska pogreška, a ne manjak. Na koju stranu neka upotreba pada odluka je o proizvodu, a ne činjenica o studentu.
 
 Iskreno ograničenje: to je 17 učenika s ADHD-om i 10 bez njega, u jednoj studiji, i ništa u ovoj literaturi ne kaže dokle generalizirati rezultat iz jedne učionice ni kada je potreba studenta dovoljno posebna da zahtijeva individualni aranžman. Ta prosudba ostaje na vama i na uredu za pristupačnost.
 
@@ -133,7 +139,7 @@ Alat nosi potporu, a poduka je dodatak. Sudska praksa neuspjehom smatra nepodou�
 
 ## Što će vam se vratiti kao prigovor
 
-**„Ne možemo zahtijevati alat za svakoga.“** Gdje je alat značajka dizajna, zahtijevati ga je poanta. Segmentacija videozapisa s fiksnim stankama poboljšala je sve učenike i dovela pogreške i oklijevanja sudionika s ADHD-om na razinu ostalih, što je ishod univerzalnog dizajna koji uklanja potrebu za otkrivanjem. Pristupačne zadane postavke nose istu logiku: čitanje naglas, OCR i alati za prilagodbu razine teksta ponavljaju se među potvrđenim česticama politike Shina i suradnika. Njihov korpus pokazuje i koliko politika mora prijeći, jer se samo 2 od 12 dokumenata posebno bave teškoćama u učenju, dok 18 tema prisutnih u općoj politici o umjetnoj inteligenciji ili politici drugih invaliditeta, među njima [[privacy|zaštita podataka]], upravljanje pravnim rizicima i etičke smjernice, nedostaje u politici specifičnih teškoća u učenju.
+**„Ne možemo zahtijevati alat za svakoga.“** Gdje je alat značajka dizajna, zahtijevati ga je poanta. Segmentacija videozapisa s fiksnim stankama poboljšala je sve učenike i dovela pogreške i oklijevanja sudionika s ADHD-om na razinu ostalih, što je ishod univerzalnog dizajna koji uklanja potrebu za otkrivanjem. Pristupačne zadane postavke nose istu logiku: čitanje naglas, OCR i alati za prilagodbu razine teksta ponavljaju se među potvrđenim česticama politike Shina i suradnika. Njihov skup dokumenata pokazuje i koliko politika mora prijeći, jer se samo 2 od 12 dokumenata posebno bave teškoćama u učenju, dok 18 tema prisutnih u općoj politici o umjetnoj inteligenciji ili politici drugih invaliditeta, među njima [[privacy|zaštita podataka]], upravljanje pravnim rizicima i etičke smjernice, nedostaje u politici specifičnih teškoća u učenju.
 
 **„Titlovanje i prevođenje nisu [[student-support-and-success|akademska potpora]].“** Titlovanje je početak, a ne cjelina jezičnog pristupa. Vizualna i emocionalna pitanja Chena i suradnika postoje zato što sam transkript gluhom učeniku ostavlja rekonstrukciju konteksta koji videozapis nikada nije izgovorio. Rangiranje stručnjaka za politiku također se ne slaže s tim prigovorom. Njihovih 36 potvrđenih čestica raspoređeno je na pet tema, pri čemu je uključivo i [[personalized-learning|personalizirano učenje]] najveće s 11 (30,56%), [[ethics|etika]], pravednost i uključenost s 9 (25,00%), a priprema edukatora s 4 (11,11%), no stručnjaci su osnaživanje učenika i pismenost u području umjetne inteligencije ocijenili najbitnijima od pet, sa 6 čestica (16,67%), na razini s ocjenjivanjem i istraživanjem.
 

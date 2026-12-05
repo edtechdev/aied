@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ En erklæring du kan tilpasse:
 > **AI-bruk i dette emnet.** Jeg vil at du skal gå ut av dette emnet med å kunne gjøre X selv, så jeg vurderer X direkte. Du kan bruke AI til [tillatt bruk] på [oppgaveliste]; du kan ikke bruke det til [begrenset bruk], fordi det er det jeg vurderer. Hvis du bruker AI noe sted i arbeidet ditt, si meg i [ett navngitt sted, for eksempel en erklæringslinje på hver innlevering] hva du brukte det til, og lim inn promptene. Å erklære det vil aldri senke karakteren din. Det er å la være å erklære en bruk som får en konsekvens. Er du usikker på om en bruk er tillatt, spør meg før du leverer, ikke etter.
 
 Den siste setningen flytter beslutningspunktet til før arbeidet, og det er det eneste punktet der spørsmålet er billig å svare på.
+
+Én linje i den erklæringen gjør mer arbeid enn den ser ut til. En påminnelse på to setninger om at GenAI skal opptre som en veileder og ikke som en svarkilde var nok, i en semesterlang randomisert studie med 1 024 førsteårsstudenter i programmering, til å øke læringsorientert prompting med 8 prosentpoeng umiddelbart og med 6 ved semestereksamen seks uker senere, uten øvelse, tilbakemelding eller oppfriskningsøkt ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Gevinsten landet i de to komponentene setningen nevner, henholdsvis verneregler og en veiledningsprotokoll, og spredte seg ikke over de seks som studien måler. To grenser følger med: erklæringen hevet ikke eksamensresultatene, og undervisning som lærte de seks komponentene eksplisitt, ga 39 til 51 poeng. Legg derfor til setningen som et gulv, ikke som hele intervensjonen. Den koster én linje og når hver student i rommet, også de som aldri ville ha spurt hva «for læring» betyr.
 
 ## Planlegg de fire samtalene før de skjer
 

@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo se debería diseñar la IA dentro de la experiencia de aprendizaje?"
 created: "2026-09-22T12:00:00-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_videos: [ai-adapted-learning-designer]
@@ -10,7 +10,7 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/designing-ai-into-learning
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
@@ -34,6 +34,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -70,6 +74,10 @@ El patrón por defecto que sobrevive al contacto con una clase real: **el estudi
 En la práctica, eso significa pedir una predicción o una solución inicial antes de que aparezca cualquier asistencia, y preferir preguntas, pistas, ejemplos, contraargumentos y [[feedback|retroalimentación]] frente a la resolución inmediata. Conserve el [[productive-failure|fracaso productivo]] allí donde sirve al aprendizaje. Exija la verificación de las afirmaciones con consecuencias, incorpore la explicación y el [[learning-by-teaching|enseñar de vuelta]], y difumine el apoyo a medida que crece la competencia. Deje algo de trabajo sin IA para que los estudiantes calibren lo que pueden hacer solos.
 
 La síntesis [[reducing-ai-misuse|Reducir el mal uso de la IA]] recomienda la misma forma: una secuencia de pensar primero, IA después y reflexionar, con puntos de control de evaluación deliberados.
+
+## Diseñe para la pregunta que hace el estudiante
+
+Un tutor que responde todavía no es un tutor al que se le pregunta. En 112 preguntas espontáneas de 18 estudiantes de grado que trabajaban con un tutor de IA en termodinámica, las preguntas que acompañaban el diálogo más profundo fueron movimientos de seguimiento, es decir, comprobaciones de la propia comprensión en mitad de la solución, y concentraron 11 de las 13 respuestas del nivel más alto de aprovechamiento, mientras que las preguntas de evaluación retrospectiva fueron raras (7 de 112) y nunca llegaron a ese nivel ([[kim-student-questioning-physics-tutoring-2026|Kim y Jho, 2026]]). Se siguen dos lecciones de diseño. La pregunta más frecuente se refería a las condiciones del problema y no a su ejecución (32,1%), así que una tarea que obliga al estudiante a comprometerse con supuestos da al seguimiento un lugar donde ocurrir. Y como 318 de las 648 interacciones registradas no contenían ninguna pregunta del estudiante, con tres estudiantes produciendo el 58% de las relacionadas con el problema, permitir la indagación llega solo a la minoría ya implicada: el tutor tiene que invitarla, en un punto de decisión antes de la ruta de solución o después de un intento incorrecto.
 
 ## Nombre el modo para el que diseña
 

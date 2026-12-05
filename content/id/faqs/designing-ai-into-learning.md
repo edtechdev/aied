@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-15T15:58:33-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Pola bawaan yang bertahan saat berhadapan dengan kelas nyata: **pembelajar menco
 Dalam praktiknya itu berarti meminta prediksi atau solusi awal sebelum bantuan apa pun muncul, dan mengutamakan pertanyaan, petunjuk, contoh, kontraargumen, dan [[feedback|umpan balik]] daripada penyelesaian instan. Pertahankan [[productive-failure|kegagalan produktif]] di tempat ia melayani pembelajaran. Tuntut verifikasi atas klaim yang berkonsekuensi, bangun penjelasan dan [[learning-by-teaching|belajar dengan mengajar]], serta padamkan dukungan itu seiring tumbuhnya kompetensi. Sisakan sebagian pekerjaan tanpa AI agar pembelajar dapat mengkalibrasi apa yang bisa mereka lakukan sendiri.
 
 Sintesis [[reducing-ai-misuse|Mengurangi Penyalahgunaan AI]] menganjurkan bentuk yang sama sebagai urutan berpikir dulu, AI kedua, lalu refleksi, dengan titik pemeriksaan evaluasi yang disengaja.
+
+## Rancang untuk pertanyaan yang diajukan mahasiswa
+
+Tutor yang menjawab belum menjadi tutor yang ditanyai. Dalam 112 pertanyaan spontan dari 18 mahasiswa yang bekerja dengan tutor LLM dalam termodinamika, pertanyaan yang menyertai dialog terdalam adalah gerakan pemantauan, pemeriksaan atas pemahaman sendiri di tengah penyelesaian, yang menyumbang 11 dari 13 respons pada tingkat pengambilan tertinggi, sementara pertanyaan evaluasi retrospektif jarang (7 dari 112) dan tidak pernah mencapainya ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). Dua pelajaran desain mengikutinya. Pertanyaan paling umum menyangkut kondisi soal, bukan pelaksanaannya (32,1%), sehingga tugas yang membuat mahasiswa berkomitmen pada asumsi memberi pemantauan tempat untuk terjadi. Dan karena 318 dari 648 interaksi tercatat tidak memuat pertanyaan mahasiswa sama sekali, dengan tiga mahasiswa menghasilkan 58% pertanyaan terkait soal, sekadar mengizinkan penyelidikan hanya menjangkau minoritas yang sudah terlibat: tutor harus mengundangnya, pada titik keputusan sebelum jalur solusi atau setelah percobaan yang salah.
 
 ## Sebutkan mode yang Anda rancang
 

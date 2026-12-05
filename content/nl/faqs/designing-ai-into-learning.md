@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Het standaardpatroon dat een echte klas overleeft: **leerling probeert, AI onder
 In de praktijk betekent dat vragen om een eerste voorspelling of oplossing voordat er enige hulp verschijnt, en de voorkeur geven aan vragen, hints, voorbeelden, tegenargumenten en [[feedback]] boven onmiddellijke voltooiing. Behoud [[productive-failure|productief falen]] waar het het leren dient. Eis verificatie van ingrijpende beweringen, bouw uitleg en [[learning-by-teaching|terugonderwijzen]] in, en bouw de ondersteuning af naarmate de bekwaamheid groeit. Houd wat AI-vrij werk zodat leerlingen kunnen kalibreren wat ze alleen kunnen.
 
 De synthese [[reducing-ai-misuse|Reducing AI Misuse]] beveelt dezelfde vorm aan: eerst denken, dan AI, dan reflecteren, met bewuste evaluatiecontrolepunten.
+
+## Ontwerp voor de vraag die de student stelt
+
+Een tutor die antwoordt is nog geen tutor die wordt gevraagd. In 112 spontane vragen van 18 bachelorstudenten die met een LLM-tutor aan thermodynamica werkten, waren de vragen die de diepste dialoog begeleidden monitoringsbewegingen, controles van het eigen begrip midden in een oplossing, die 11 van de 13 reacties op het hoogste opnameniveau uitmaakten, terwijl retrospectieve evaluatievragen zeldzaam waren (7 van 112) en dat niveau nooit bereikten ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). Daaruit volgen twee ontwerplessen. De meest voorkomende vraag ging over de voorwaarden van het probleem en niet over de uitvoering ervan (32,1%), dus een taak die studenten aannames laat vastleggen geeft monitoring ergens om te gebeuren. En omdat 318 van de 648 gelogde interacties helemaal geen studentenvraag bevatten, waarbij drie studenten 58% van de probleemgerelateerde vragen produceerden, bereikt alleen al het toestaan van navraag de al betrokken minderheid: de tutor moet erom vragen, op een beslismoment voor het oplossingstraject of na een onjuiste poging.
 
 ## Benoem de modus waarvoor u ontwerpt
 

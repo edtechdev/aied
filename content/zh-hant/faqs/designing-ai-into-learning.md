@@ -1,9 +1,9 @@
 ---
 title: "AI 該怎麼被設計進學習經驗裡？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/designing-ai-into-learning"
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -54,6 +58,10 @@ ai_assist:
 實務上，這意味著在任何協助出現之前，先要求一個初步的預測或解法，並偏好提問、提示、例子、反駁與[[feedback|回饋]]，而不是直接給完成品。在[[productive-failure|生產性失敗]]有助於學習的地方保留它。要求對有後果的主張進行驗證，內建解釋與[[learning-by-teaching|回教]]，並隨著能力成長而淡出支援。保留一些不用 AI 的工作，讓學習者能校準自己獨自能做到什麼。
 
 [[reducing-ai-misuse|減少 AI 誤用]]這份綜合分析建議同樣的形狀：先想、再用 AI、然後反思的序列，並加上刻意的評估檢查點。
+
+## 為學生會提出的問題而設計
+
+會回答的導師，還不是會被提問的導師。在 18 位大學生與一個 LLM 導師一起學習熱力學時提出的 112 個自發問題中，伴隨最深對話的問題都是監控動作，也就是解題中途對自身理解的檢查，它們在最高採納水準的 13 個回應中占 11 個，而回顧性評量問題很少（112 個中 7 個），且從未達到那個水準（[[kim-student-questioning-physics-tutoring-2026|Kim 與 Jho，2026]]）。由此得出兩條設計經驗。最常見的問題針對的是題目的條件而不是執行（32.1%），所以讓學生對假設作出承諾的任務，能為監控提供發生的位置。又因為 648 次記錄的互動中有 318 次完全沒有學生提問，而三位學生產出了 58% 與題目相關的問題，僅僅允許提問只能觸達本就投入的少數：導師必須主動邀請，在解題路徑之前或一次錯誤嘗試之後的某個決策點上發出邀請。
 
 ## 說出你在設計哪一種模式
 

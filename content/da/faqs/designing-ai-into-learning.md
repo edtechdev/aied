@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Det standardmønster, der overlever mødet med en rigtig klasse: **den lærende 
 I praksis betyder det at bede om en indledende forudsigelse eller løsning, før nogen form for assistance vises, og at foretrække spørgsmål, hints, eksempler, modargumenter og [[feedback]] frem for øjeblikkelig færdiggørelse. Bevar [[productive-failure|produktivt nederlag]], hvor det tjener læringen. Kræv verifikation af konsekvensrige påstande, indbyg forklaring og [[learning-by-teaching|undervisning tilbage]], og udfas støtten i takt med, at kompetencen vokser. Behold noget AI-frit arbejde, så de lærende kan kalibrere, hvad de kan alene.
 
 [[reducing-ai-misuse|Syntesen om at reducere AI-misbrug]] anbefaler samme form som et forløb med tænk først, AI derefter, reflektér, med bevidste evalueringskontrolpunkter.
+
+## Design til det spørgsmål, den studerende stiller
+
+En tutor, der svarer, er endnu ikke en tutor, der bliver spurgt. I 112 spontane spørgsmål fra 18 studerende, der arbejdede med en LLM-tutor i termodynamik, var de spørgsmål, der ledsagede den dybeste dialog, monitoreringsgreb, altså tjek af egen forståelse midt i løsningen, og de udgjorde 11 af de 13 svar på det højeste overtagelsesniveau, mens spørgsmål om retrospektiv evaluering var sjældne (7 af 112) og aldrig nåede dertil ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho (2026)]]). Der følger to designlektioner. Det mest almindelige spørgsmål handlede om opgavens betingelser snarere end dens udførelse (32,1 %), så en opgave, der får studerende til at forpligte sig på antagelser, giver monitoreringen et sted at foregå. Og fordi 318 af 648 loggede interaktioner slet ikke indeholdt et spørgsmål fra den studerende, mens tre studerende producerede 58 % af de opgaverelaterede, når blot tilladelse til at spørge kun den allerede engagerede minoritet: tutoren skal invitere til det, på et beslutningspunkt før løsningsvejen eller efter et forkert forsøg.
 
 ## Navngiv den tilstand, du designer til
 

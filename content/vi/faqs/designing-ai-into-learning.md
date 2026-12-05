@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Mẫu mặc định chịu được tiếp xúc với một lớp học thật: 
 Trong thực tế, điều đó có nghĩa là yêu cầu một dự đoán hoặc một lời giải ban đầu trước khi bất kỳ trợ giúp nào xuất hiện, và ưu tiên câu hỏi, gợi ý, ví dụ, phản biện và [[feedback|phản hồi]] hơn là hoàn thành ngay. Hãy giữ [[productive-failure|thất bại có ích]] ở những chỗ nó phục vụ việc học. Yêu cầu kiểm chứng các khẳng định có hệ quả, đưa vào phần giải thích và [[learning-by-teaching|dạy lại]], và giảm dần hỗ trợ khi năng lực lớn lên. Giữ một số việc không có AI để người học tự cân được mình làm được gì khi làm một mình.
 
 Bản tổng hợp [[reducing-ai-misuse|Giảm lạm dụng AI]] khuyến nghị đúng hình dạng đó: một chuỗi nghĩ trước, AI sau, phản tư, với những điểm kiểm tra đánh giá có chủ đích.
+
+## Thiết kế cho câu hỏi mà sinh viên đặt ra
+
+Một gia sư biết trả lời chưa phải là gia sư được đặt câu hỏi. Trong 112 câu hỏi tự phát của 18 sinh viên đại học làm việc với một gia sư LLM ở môn nhiệt động lực học, những câu hỏi đi kèm cuộc đối thoại sâu nhất là các động tác giám sát, tức những lần tự kiểm tra hiểu biết giữa lúc giải, và chúng chiếm 11 trong 13 phản hồi ở mức tiếp nhận cao nhất, trong khi câu hỏi đánh giá hồi cố thì hiếm (7 trong 112) và không bao giờ đạt tới mức đó ([[kim-student-questioning-physics-tutoring-2026|Kim và Jho, 2026]]). Từ đó rút ra hai bài học thiết kế. Câu hỏi phổ biến nhất liên quan đến các điều kiện của bài toán hơn là cách thực hiện nó (32,1%), nên một nhiệm vụ buộc sinh viên cam kết với các giả định sẽ cho việc giám sát một chỗ để xảy ra. Và vì 318 trong 648 tương tác được ghi lại không có câu hỏi nào của sinh viên, với ba sinh viên tạo ra 58% số câu hỏi liên quan đến bài toán, việc chỉ cho phép đặt câu hỏi chỉ chạm tới nhóm thiểu số vốn đã tham gia: gia sư phải mời gọi nó, tại một điểm quyết định trước lối giải hoặc sau một lần thử sai.
 
 ## Gọi tên chế độ bạn đang thiết kế
 

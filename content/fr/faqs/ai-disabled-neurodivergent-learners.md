@@ -1,7 +1,7 @@
 ---
 title: "Comment l'IA peut-elle soutenir les apprenants en situation de handicap et neurodivergents dans mon cours ?"
 created: "2026-09-22T19:14:45-04:00"
-updated: "2026-11-13T19:05:00-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]
@@ -9,7 +9,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 ---
@@ -82,6 +86,8 @@ Les classes du primaire disposent désormais de leur propre examen de portée. [
 La conception universelle supprime le besoin pour un étudiant de se déclarer comme ayant besoin de dispositions particulières. L'aménagement exige exactement cela, et la stigmatisation fait partie du coût. Ainsi, quand une barrière se révèle partagée, le changement de conception est le meilleur achat : il atteint les étudiants qui ne se déclarent jamais.
 
 Le résultat sur la segmentation en est le cas le plus clair. Une vidéo découpée en blocs correspondant à une seule consigne, avec des pauses fixes, a amélioré tous les apprenants de l'étude, pas seulement ceux ayant un TDAH, et a ramené les erreurs et les hésitations des participants ayant un TDAH à parité. C'est le résultat de conception universelle, obtenu par un montage plutôt que par un produit.
+
+La même ligne de partage traverse l'usage de l'IA générative, et elle peut apparaître à l'intérieur d'un seul outil. Dans [[le-cunff-neurodivergent-students-genai-higher-ed-2027|une étude de pensée à voix haute de 2027 portant sur 24 étudiants]], des participants neurodivergents ont décrit l'usage de Copilot pour économiser leur énergie sur les lectures, un aménagement déguisé en habitude de travail, et ont décrit la perte de leur fil entre les fils de conversation comme l'interface qui leur facture l'architecture de la plateforme, soit un défaut de conception et non un déficit. Le côté où tombe un usage est une décision sur le produit, pas un fait sur l'étudiant.
 
 La limite honnête : cela représente 17 apprenants ayant un TDAH et 10 sans, dans une seule étude, et rien dans cette littérature ne vous dit jusqu'où généraliser à partir d'un résultat de classe, ni quand le besoin d'un étudiant est assez particulier pour exiger un arrangement individuel. Ce jugement vous revient, à vous et au bureau de l'accessibilité.
 

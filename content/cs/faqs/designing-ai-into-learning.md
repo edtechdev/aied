@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Výchozí vzorec, který přežije střet se skutečnou třídou: **studující 
 V praxi to znamená žádat první předpověď nebo řešení dřív, než se objeví jakákoli pomoc, a dávat přednost otázkám, nápovědám, příkladům, protiargumentům a [[feedback|zpětné vazbě]] před okamžitým dokončením. Zachovejte [[productive-failure|produktivní selhání]] tam, kde slouží učení. Vyžadujte ověřování závažných tvrzení, zabudujte vysvětlování a [[learning-by-teaching|učení vyučováním]] a podporu postupně stahujte, jak kompetence roste. Ponechte část práce bez AI, aby studující dokázali kalibrovat, co zvládnou sami.
 
 Syntéza [[reducing-ai-misuse|Omezování zneužívání AI]] doporučuje stejný tvar: nejdřív přemýšlet, potom AI, potom reflexe, s vědomými kontrolními body hodnocení.
+
+## Navrhněte pro otázku, kterou student pokládá
+
+Tutor, který odpovídá, ještě není tutor, na kterého se ptají. Ve 112 spontánních otázkách od 18 vysokoškoláků pracujících s LLM tutorem v termodynamice byly otázky, které provázely nejhlubší dialog, monitorovací tahy, tedy kontroly vlastního porozumění uprostřed řešení, a tvořily 11 z 13 odpovědí na nejvyšší úrovni převzetí, zatímco otázky retrospektivního hodnocení byly vzácné (7 ze 112) a této úrovně nikdy nedosáhly ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho (2026)]]). Plyne z toho dvě designová poučení. Nejčastější otázka se týkala podmínek úlohy, ne jejího provedení (32,1 %), takže úloha, která nutí studenty zavázat se k předpokladům, dává monitorování místo, kde se může dít. A protože 318 z 648 zaznamenaných interakcí neobsahovalo žádnou otázku studenta, přičemž tři studenti vytvořili 58 % otázek souvisejících s úlohou, pouhé povolení dotazovat se zasáhne už angažovanou menšinu: tutor musí vyzvat, v rozhodovacím bodě před cestou řešení nebo po nesprávném pokusu.
 
 ## Pojmenujte režim, pro který navrhujete
 

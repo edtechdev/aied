@@ -1,9 +1,9 @@
 ---
 title: "Ta Yaya AI Za Ta Taimaka wa Ɗalibai Nakasassu da Masu Bambancin Ƙwaƙwalwa a Kwas ɗina?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: "faqs/ai-disabled-neurodivergent-learners"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: faq
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
@@ -19,7 +19,12 @@ ai_assist:
     role: translation
     date: "2026-12-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 ---
+
 *Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna.*
 
 Wasikar daidaitawa tana ambaton ɗalibi, kwas da kuma wani kayan aiki da ba ka taɓa jin labarinsa ba. Ko kuma ɗalibi ya tambaya, bisa hankali, ko zai iya ci gaba da amfani da manhajarsa ta murya-zuwa-rubutu a jarrabawar da aka ƙayyade waʼadi, alhali kaʼidar AI ta kwas ɗinka ta ce babu AI ko kaɗan. Ko kuma ofishin damar shiga yana son amsa kafin Jumaʼa kan ko za a ba da lasisin kayan aikin karatu, kuma hujjar mai sayarwa ita ce shaidar wani a wata harabar.
@@ -73,6 +78,8 @@ Halin [[higher-ed|manyan makarantu]] shi ne mafi rauni a cikin hujjojin kuma shi
 Ƙirar gama-gari tana kawar da buƙatar ɗalibi ya bayyana kansa a matsayin wanda yake buƙatar tanadi na musamman. Daidaitawa tana buƙatar haka daidai, kuma wulakanci yana cikin farashin. Don haka idan shingen ya zama na kowa, canjin ƙira shi ne mafi kyawun saye: yana isa ga ɗaliban da ba sa taɓa bayyanawa.
 
 Sakamakon rabuwar bidiyo shi ne mafi bayyanan misali. Bidiyon da aka yanka zuwa guntu-guntu na umarni ɗaya tare da tsayawa da aka ƙayyade ya inganta duk ɗalibai a binciken, ba waɗanda suke da ADHD kaɗai ba, kuma ya kawo kuskure da jinkirin mahalartan ADHD daidai da sauran. Wannan shi ne sakamakon ƙirar gama-gari, wanda aka samu da gyara maimakon samfur.
+
+Wannan rarrabuwa ɗaya tana gudana cikin amfani da AI mai ƙirƙira, kuma tana iya bayyana cikin kayan aiki ɗaya. A [[le-cunff-neurodivergent-students-genai-higher-ed-2027|wani nazari na tunani-da-baki na 2027 da ɗalibai 24]], mahalarta masu bambancin ƙwaƙwalwa sun bayyana yin amfani da Copilot don adana kuzari a kan karatu, wato daidaitawa sanye da rigar ɗabi'ar karatu, kuma sun bayyana rasa wurinsu tsakanin zaren tattaunawa a matsayin fuskar da ke cajin su saboda gine-ginen dandali, wanda kuskuren ƙira ne ba rashi ba. Wace gefe amfani ya faɗa shawara ce game da samfur, ba gaskiya ba game da ɗalibin.
 
 Iyaka ta gaskiya: waɗannan ɗalibai 17 ne masu ADHD da 10 marasa shi, a cikin bincike ɗaya, kuma babu wani abu a cikin wannan wallafe-wallafen da zai gaya maka yadda za a faɗaɗa daga sakamakon aji ɗaya, ko kuma yaushe buƙatar ɗalibi ta bambanta sosai har ta buƙaci tsari na mutum ɗaya. Wannan hukuncin ya rage tare da kai da ofishin damar shiga.
 

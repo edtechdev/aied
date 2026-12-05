@@ -1,9 +1,9 @@
 ---
 title: "我該怎麼寫一門課的 AI 政策，並讓學生知道？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/course-ai-policy"
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ Chirikov 發現學科與任務差異很大，這支持一種讓講師在自己�
 > **本課程的 AI 使用。** 我希望你離開這門課時，自己就會做 X，所以我直接評 X。你可以在[任務清單]上為[允許的用途]使用 AI；不可以在[受限的用途]上使用，因為那些正是我在評的東西。如果你在工作中的任何地方用了 AI，請在[單一指定位置，例如每次繳交作業時的揭露欄]告訴我你用它做了什麼，並貼上提示。揭露永遠不會讓你的分數變低。沒有揭露使用，才是會帶來後果的事。如果你不確定某種使用是否被允許，請在繳交前問我，而不是繳交後。
 
 最後那一句把決策點移到工作之前，而那是這個問題唯一能便宜回答的時點。
+
+那句話裡有一行在做的事比看上去多。一句兩句的提醒，即 GenAI 應當充當導師而不是答案來源，就已經足夠：在一項為期一學期、涉及 1,024 名一年級程式設計學生的隨機試驗中，它在沒有任何練習、回饋或強化環節的情況下，把面向學習的提示行為立即提高了 8 個百分點，六週後的期末考試上又提高了 6 個百分點（[[xiao-brief-instruction-prompting-skills-2026|Xiao 等人，2026]]）。增益落在句子點名的那兩個成分上，即護欄與一套輔導流程，而不是分攤到該研究評分的六個成分上。隨之而來的是兩個邊界：這句話沒有提高考試分數，而明確教授六個成分的教學則帶來了 39 到 51 分的提升。所以把這句話當作地板加進去，而不是當作整個干預。它只花一行字，卻能觸達教室裡的每一位學生，包括那些永遠不會問「為了學習」是什麼意思的人。
 
 ## 先把四場對話想好再發生
 

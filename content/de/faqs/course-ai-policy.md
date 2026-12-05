@@ -1,7 +1,7 @@
 ---
 title: "Wie schreibe ich eine Kurs-KI-Richtlinie und kommuniziere sie an Studierende?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
 weight: 70
@@ -15,7 +15,7 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -114,6 +118,8 @@ Eine Formulierung, die Sie anpassen können:
 > **KI-Nutzung in diesem Kurs.** Ich möchte, dass Sie diesen Kurs verlassen und X selbst können, deshalb bewerte ich X direkt. Sie dürfen KI für [erlaubte Nutzungen] bei [Aufgabenliste] verwenden; Sie dürfen sie nicht für [untersagte Nutzungen] verwenden, weil genau das ist, was ich benote. Wenn Sie KI irgendwo in Ihrer Arbeit nutzen, sagen Sie mir an [ein einziger benannter Ort, etwa eine Offenlegungszeile bei jeder Abgabe], wofür Sie sie genutzt haben, und fügen Sie die Prompts ein. Es zu erklären wird Ihre Note nie senken. Eine Nutzung nicht zu erklären ist das, was eine Folge nach sich zieht. Wenn Sie unsicher sind, ob eine Nutzung erlaubt ist, fragen Sie mich vor der Abgabe, nicht danach.
 
 Dieser letzte Satz verschiebt den Entscheidungspunkt vor die Arbeit – den einzigen Punkt, an dem die Frage billig zu beantworten ist.
+
+Eine Zeile in dieser Formulierung leistet mehr, als es scheint. Ein Hinweis aus zwei Sätzen, dass generative KI als Tutor und nicht als Antwortquelle wirken soll, genügte in einer semesterlangen randomisierten Studie mit 1.024 Erstsemesterstudierenden der Programmierung, um lernorientiertes Prompting sofort um 8 Prozentpunkte und sechs Wochen später in der Prüfung am Semesterende um 6 Prozentpunkte zu erhöhen, ohne Übung, Feedback oder Auffrischungseinheit ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al. (2026)]]). Der Zugewinn landete in den beiden Komponenten, die der Satz nennt, nämlich Leitplanken und einem Tutoring-Protokoll, statt sich über die sechs zu verteilen, die die Studie bewertet. Zwei Grenzen kommen mit: Die Formulierung erhöhte die Prüfungsergebnisse nicht, und Unterricht, der die sechs Komponenten ausdrücklich lehrte, gewann 39 bis 51 Punkte. Fügen Sie den Satz also als Untergrenze hinzu, nicht als die ganze Intervention. Er kostet eine Zeile und erreicht jede studierende Person im Raum, auch diejenigen, die nie gefragt hätten, was „für das Lernen“ bedeutet.
 
 ## Planen Sie die vier Gespräche, bevor sie stattfinden
 

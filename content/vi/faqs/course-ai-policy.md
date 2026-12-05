@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ Một tuyên bố bạn có thể điều chỉnh theo:
 > **Việc dùng AI trong khóa học này.** Tôi muốn bạn rời khóa học này với khả năng tự làm X, nên tôi đánh giá X một cách trực tiếp. Bạn được dùng AI cho [những cách dùng được phép] trong [danh sách nhiệm vụ]; bạn không được dùng nó cho [những cách dùng bị hạn chế], vì đó chính là thứ tôi đang chấm. Nếu bạn dùng AI ở bất kỳ đâu trong bài làm, hãy cho tôi biết ở [một địa điểm được nêu tên, ví dụ một dòng khai báo trên mỗi bài nộp] rằng bạn đã dùng nó để làm gì và dán các prompt vào. Khai báo sẽ không bao giờ làm giảm điểm của bạn. Không khai báo một lần sử dụng mới là điều mang theo hậu quả. Nếu bạn không chắc một cách dùng có được phép hay không, hãy hỏi tôi trước khi nộp, đừng hỏi sau.
 
 Câu cuối đó dời điểm quyết định lên trước khi làm bài, và đó là thời điểm duy nhất mà câu hỏi có thể được trả lời với giá rẻ.
+
+Một câu trong bản tuyên bố đó đang làm nhiều việc hơn vẻ ngoài của nó. Một lời nhắc hai câu rằng GenAI nên đóng vai gia sư chứ không phải nguồn đáp án đã đủ, trong một thử nghiệm ngẫu nhiên kéo dài một học kỳ với 1.024 sinh viên lập trình năm nhất, để nâng cách đặt câu lệnh hướng tới học tập thêm 8 điểm phần trăm ngay lập tức và 6 điểm vào bài thi cuối kỳ sáu tuần sau đó, mà không cần luyện tập, phản hồi hay buổi củng cố nào ([[xiao-brief-instruction-prompting-skills-2026|Xiao và các cộng sự, 2026]]). Mức tăng rơi vào hai thành phần mà câu đó nêu tên, tức các rào chắn và một quy trình gia sư, chứ không trải ra sáu thành phần mà nghiên cứu chấm điểm. Đi kèm là hai giới hạn: bản tuyên bố không nâng điểm thi, và việc giảng dạy dạy rõ sáu thành phần đã đạt thêm 39 đến 51 điểm. Vậy hãy thêm câu đó như một mức sàn, không phải toàn bộ can thiệp. Nó tốn một dòng và đến được với mọi sinh viên trong lớp, kể cả những người sẽ không bao giờ hỏi “học tập” nghĩa là gì.
 
 ## Chuẩn bị cho bốn cuộc trò chuyện trước khi chúng xảy ra
 

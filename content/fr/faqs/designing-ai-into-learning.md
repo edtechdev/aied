@@ -1,13 +1,13 @@
 ---
 title: "Comment l'IA doit-elle être conçue dans l'expérience d'apprentissage ?"
 created: "2026-09-22T12:00:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/designing-ai-into-learning
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -31,6 +31,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_videos: [ai-adapted-learning-designer]
@@ -70,6 +74,10 @@ Le schéma par défaut qui résiste au contact d'une classe réelle : **l'appren
 En pratique, cela signifie demander une prédiction ou une solution initiale avant que toute assistance apparaisse, et privilégier les questions, les indices, les exemples, les contre-arguments et la [[feedback|rétroaction]] plutôt que l'achèvement immédiat. Préservez l'[[productive-failure|échec productif]] là où il sert l'apprentissage. Exigez la vérification des affirmations lourdes de conséquences, intégrez l'explication et le [[learning-by-teaching|rappel par l'enseignement]], et estompez l'aide à mesure que la compétence grandit. Conservez du travail sans IA pour que les apprenants puissent calibrer ce qu'ils savent faire seuls.
 
 La synthèse [[reducing-ai-misuse|Reducing AI Misuse]] recommande la même forme : une séquence réflexion d'abord, IA ensuite, puis retour réflexif, avec des points de contrôle délibérés pour l'évaluation.
+
+## Concevoir pour la question que l'étudiant pose
+
+Un tuteur qui répond n'est pas encore un tuteur à qui l'on pose des questions. Dans 112 questions spontanées de 18 étudiants de licence travaillant avec un tuteur IA en thermodynamique, les questions qui accompagnaient le dialogue le plus profond étaient des gestes de contrôle, c'est-à-dire des vérifications de sa propre compréhension en cours de solution, et elles représentaient 11 des 13 réponses au plus haut niveau d'appropriation, tandis que les questions d'évaluation rétrospective étaient rares (7 sur 112) et n'y sont jamais parvenues ([[kim-student-questioning-physics-tutoring-2026|Kim et Jho, 2026]]). Deux leçons de conception en découlent. La question la plus fréquente portait sur les conditions du problème plutôt que sur son exécution (32,1%), donc une tâche qui oblige les étudiants à s'engager sur des hypothèses donne au contrôle un endroit où se produire. Et comme 318 des 648 interactions enregistrées ne contenaient aucune question d'étudiant, trois étudiants produisant 58% de celles liées au problème, le simple fait de permettre l'interrogation ne touche que la minorité déjà engagée : le tuteur doit l'inviter, à un point de décision avant le chemin de solution ou après une tentative incorrecte.
 
 ## Nommer le mode pour lequel vous concevez
 

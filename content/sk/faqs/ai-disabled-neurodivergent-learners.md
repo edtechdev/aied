@@ -9,15 +9,19 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Základné školy majú teraz vlastný prehľad rozsahu. [[gibson-neuro-inclusiv
 Univerzálny dizajn odstraňuje potrebu, aby sa študent sám prihlásil ako ten, kto potrebuje osobitné podmienky. Akomodácia si vyžaduje presne to a stigma je súčasťou jej ceny. Keď sa teda ukáže, že bariéra je spoločná, lepšou kúpou je zmena dizajnu: zasiahne aj študentov, ktorí sa nikdy nepriznajú.
 
 Výsledok segmentácie je najjasnejší prípad. Video rozrezané na bloky s jediným pokynom a s pevnými pauzami zlepšilo v štúdii všetkých študentov, nielen tých s ADHD, a chyby a zaváhania účastníkov s ADHD dostalo na rovnakú úroveň. To je výsledok univerzálneho dizajnu, dosiahnutý strihom, nie produktom.
+
+Rovnaké delenie prechádza aj používaním generatívnej AI a môže sa objaviť vnútri jedného nástroja. V [[le-cunff-neurodivergent-students-genai-higher-ed-2027|štúdii z roku 2027 s 24 študentmi metódou hlasitého myslenia]] neurodivergentní účastníci opisovali používanie Copilota na šetrenie energie pri čítaní, teda akomodáciu v kostýme študijného návyku, a opisovali stratu miesta medzi vláknami rozhovoru ako cenu, ktorú im rozhranie účtuje za architektúru platformy, čo je chyba dizajnu, nie deficit. Na ktorú stranu použitie padne, je rozhodnutie o produkte, nie fakt o študentovi.
 
 Úprimný limit: je to 17 študentov s ADHD a 10 bez ADHD, v jednej štúdii, a nič v tejto literatúre vám nepovie, ako ďaleko zovšeobecňovať z jedného výsledku z jednej triedy ani kedy je potreba študenta natoľko špecifická, že si vyžaduje individuálnu úpravu. To rozhodnutie zostáva na vás a na oddelení pre dostupnosť.
 
@@ -133,7 +139,7 @@ Podporu nesie nástroj a výučba je navyše. Súdna prax považuje nezaúčaný
 
 ## S čím sa na vás vrátia
 
-**„Nemôžeme vyžadovať nástroj pre všetkých.“** Tam, kde je nástroj prvkom dizajnu, práve vyžadovanie je pointa. Segmentácia videa s pevnými pauzami zlepšila všetkých študentov a chyby a zaváhania účastníkov s ADHD dostala na rovnakú úroveň, čo je výsledok univerzálneho dizajnu, ktorý odstraňuje potrebu zverejnenia. Prístupné defaulty nesú rovnakú logiku: nástroje na čítanie nahlas, OCR a úpravu náročnosti textu sa opakujú medzi validovanými položkami politiky u Shina a kolegov. Ich korpus zároveň ukazuje, akú dlhú cestu politika má, lebo len 2 z 12 dokumentov sa špecificky venujú poruchám učenia, kým 18 tém prítomných vo všeobecnej politike AI alebo v politike iných postihnutí, medzi nimi [[privacy|ochrana údajov]], riadenie právnych rizík a etické usmernenia, v politike špecifických porúch učenia chýba.
+**„Nemôžeme vyžadovať nástroj pre všetkých.“** Tam, kde je nástroj prvkom dizajnu, práve vyžadovanie je pointa. Segmentácia videa s pevnými pauzami zlepšila všetkých študentov a chyby a zaváhania účastníkov s ADHD dostala na rovnakú úroveň, čo je výsledok univerzálneho dizajnu, ktorý odstraňuje potrebu zverejnenia. Prístupné defaulty nesú rovnakú logiku: nástroje na čítanie nahlas, OCR a úpravu náročnosti textu sa opakujú medzi validovanými položkami politiky u Shina a kolegov. Ich súbor dokumentov zároveň ukazuje, akú dlhú cestu politika má, lebo len 2 z 12 dokumentov sa špecificky venujú poruchám učenia, kým 18 tém prítomných vo všeobecnej politike AI alebo v politike iných postihnutí, medzi nimi [[privacy|ochrana údajov]], riadenie právnych rizík a etické usmernenia, v politike špecifických porúch učenia chýba.
 
 **„Titulky a preklad nie sú [[student-support-and-success|akademická podpora]].“** Titulky sú začiatok, nie celý prístup k jazyku. Vizuálne a emočné otázky u Chena a kolegov existujú preto, lebo samotný prepis necháva nepočujúceho študenta rekonštruovať kontext, ktorý video nikdy nevyslovilo. Poradie odborníkov na politiku s touto námietkou nesúhlasí. Ich 36 validovaných položiek sa delí medzi päť tém, pričom inkluzívne a [[personalized-learning|personalizované učenie]] je najväčšie s 11 (30,56 %) a [[ethics|etika]], rovnosť a inklúzia s 9 (25,00 %) a príprava pedagógov so 4 (11,11 %), no odborníci zaradili posilnenie študenta a AI gramotnosť ako najpodstatnejšie z piatich, so 6 položkami (16,67 %), na rovnakej úrovni ako hodnotenie a výskum.
 

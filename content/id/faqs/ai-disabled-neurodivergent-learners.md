@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-11-15T16:05:39-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -19,13 +19,17 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
 Surat akomodasi menyebut seorang mahasiswa, sebuah mata kuliah, dan sebuah alat yang belum pernah Anda dengar. Atau seorang mahasiswa bertanya, dengan wajar, apakah ia boleh tetap memakai perangkat lunak pengubah ucapan menjadi teks dalam ujian bertenggat waktu, sementara aturan AI mata kuliah Anda menyatakan tidak ada AI dalam bentuk apa pun. Atau kantor aksesibilitas ingin jawaban pada hari Jumat tentang apakah akan melisensikan alat baca, dan bukti dari vendor hanyalah testimoni dari kampus lain.
 
-Jawaban yang bertahan pada ketiga kasus itu: mulailah dari hambatan yang diciptakan tugas, gunakan alat yang benar-benar diukur, dan ajarkan apa pun yang Anda adopsi. Dua aturan lebih penting daripada pilihan produk mana pun. Sebutkan transkripsi dan OCR dalam kebijakan AI Anda sebagai akomodasi tersendiri, dan berikan struktur tugas alih-alih meminta mahasiswa menyimpulkannya. Bersikap jernih terhadap buktinya: angka terkuat di halaman ini berasal dari lingkungan pendidikan khusus PK-12 yang sebagian besar memakai AI pra-generatif, dan literatur pendidikan tinggi adalah peta tentang apa yang pernah dicoba.
+Jawaban yang bertahan pada ketiga kasus itu: mulailah dari hambatan yang diciptakan tugas, gunakan alat yang benar-benar diukur, dan ajarkan apa pun yang Anda adopsi. Dua aturan lebih penting daripada pilihan produk mana pun. Sebutkan transkripsi dan OCR dalam kebijakan AI Anda sebagai akomodasi tersendiri, dan berikan struktur tugas alih-alih meminta mahasiswa menyimpulkannya. Bersikap jernih terhadap buktinya: angka terkuat berasal dari lingkungan pendidikan khusus PK-12 yang sebagian besar memakai AI pra-generatif, dan literatur pendidikan tinggi adalah peta tentang apa yang pernah dicoba.
 
 ## Versi singkat
 
@@ -51,11 +55,11 @@ Kewaspadaan yang sama berlaku bagi statistik kelompok. [[differential-effects-ac
 
 ## Gunakan apa yang sudah diukur, dan bacalah labelnya
 
-Hasil [[quantitative-research|kuantitatif]] terkuat di halaman ini juga yang paling umum, dan ia datang dengan batasan yang sebaiknya Anda bawa ke dalam keputusan pembelian.
+Hasil [[quantitative-research|kuantitatif]] terkuat juga yang paling umum, dan ia datang dengan batasan yang sebaiknya Anda bawa ke dalam keputusan pembelian.
 
 [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu dan Peng (2024)]] menyintesis 29 studi (kuasi-)eksperimental tentang intervensi berbasis AI bagi [[inclusive-learning|siswa disabilitas]]: 239 ukuran efek dari 41 sampel independen, efek keseluruhan berukuran sedang yang signifikan secara statistik terhadap hasil belajar sebesar g Hedges = 0,588 (95% CI [0,349, 0,826], p < .01), dan heterogenitas antarstudi yang tinggi. Kinerja akademik adalah subkelompok hasil terbesar (k = 80, g = 0,929) dan keterampilan sosial-emosional yang terkecil (k = 144, g = 0,382). Perangkat lunak komputer, yakni [[speech-and-voice-technologies|pengenalan ucapan]], sistem pakar, dan [[intelligent-tutoring|sistem tutor cerdas]], berkinerja kuat (k = 74, g = 0,959) dan [[educational-robotics|robot]] berkinerja sedang (k = 144, g = 0,509), sementara VR cerdas (g = 0,528) tidak signifikan. Bias publikasi hadir (β Egger = 2,837, p < .001); trim-and-fill menurunkan estimasi menjadi g = 0,269, yang masih signifikan.
 
-Setiap studi berlangsung di PK-12. 96,6% menggunakan instruksi berbasis langkah di lingkungan pendidikan khusus atau klinis, dan sebagian besar memakai AI berbasis aturan yang lebih tua alih-alih [[generative-ai|AI generatif]]. Itu mendukung adopsi hati-hati atas perangkat lunak instruksional terstruktur. Itu tidak dapat dipindahkan ke chatbot serba guna, dan memperlakukannya seolah-olah bisa adalah kesalahan termahal yang tersedia di halaman ini.
+Setiap studi berlangsung di PK-12. 96,6% menggunakan instruksi berbasis langkah di lingkungan pendidikan khusus atau klinis, dan sebagian besar memakai AI berbasis aturan yang lebih tua alih-alih [[generative-ai|AI generatif]]. Itu mendukung adopsi hati-hati atas perangkat lunak instruksional terstruktur. Itu tidak dapat dipindahkan ke chatbot serba guna, dan memperlakukannya seolah-olah bisa adalah kesalahan termahal yang tersedia.
 
 Tiga hasil yang lebih kecil menunjukkan apa yang bisa dilakukan satu alat ketika hambatannya sempit. Masing-masing diuji pada segelintir pembelajar, jadi perlakukan itu sebagai eksperimen berbiaya rendah yang dapat dibalik, bukan sebagai infrastruktur.
 
@@ -75,6 +79,8 @@ Desain universal menghapus kebutuhan mahasiswa untuk menyatakan diri sebagai pih
 
 Hasil segmentasi adalah kasus paling jelas. Video yang dipotong menjadi potongan satu-instruksi dengan jeda tetap memperbaiki semua pembelajar dalam studi itu, bukan hanya mereka dengan ADHD, dan membawa kesalahan serta keraguan partisipan ADHD ke tingkat setara. Itu adalah hasil desain universal, yang dicapai melalui sebuah penyuntingan, bukan melalui sebuah produk.
 
+Pemisahan yang sama juga berjalan melalui penggunaan AI generatif, dan bisa muncul di dalam satu alat. Dalam [[le-cunff-neurodivergent-students-genai-higher-ed-2027|studi think-aloud tahun 2027 terhadap 24 mahasiswa]] partisipan neurodivergen menggambarkan penggunaan Copilot untuk menghemat energi pada bacaan, akomodasi yang memakai kostum kebiasaan belajar, dan menggambarkan hilangnya tempat di antara utas percakapan sebagai antarmuka yang membebankan arsitektur platform kepada mereka, yang merupakan cacat desain, bukan defisit. Ke sisi mana suatu penggunaan jatuh adalah keputusan tentang produk, bukan fakta tentang mahasiswa.
+
 Batasnya secara jujur: itu 17 pembelajar dengan ADHD dan 10 tanpa ADHD, dalam satu studi, dan tidak ada dalam literatur ini yang memberi tahu Anda seberapa jauh boleh menggeneralisasi dari satu hasil kelas, atau kapan kebutuhan seorang mahasiswa cukup khas sehingga menuntut pengaturan individual. Penilaian itu tetap ada pada Anda dan kantor aksesibilitas.
 
 ## Ajarkan alatnya, dan cantumkan nama seseorang untuk pengajaran itu
@@ -83,7 +89,7 @@ Kegagalan yang terdokumentasi adalah akomodasi yang diberikan tanpa instruksi. D
 
 Dua hal membuat kegagalan itu mungkin terjadi, dan keduanya bersifat kelembagaan. [[shin-ai-policies-sld-2026|Shin et al. (2026)]] menggunakan pemodelan topik berbasis LLM dan dua putaran survei Delphi dengan 17 pakar pada 12 dokumen [[educational-policy-ai|kebijakan pendidikan AI]] di Amerika Serikat dari 2015 hingga 2025. Persiapan pendidik adalah salah satu dari lima tema tervalidasi mereka, memuat 4 dari 36 butir, dan para pakar memberi peringkat pemberdayaan siswa serta [[ai-literacy|literasi AI]] sebagai yang paling esensial: siswa-siswa ini harus belajar menggunakan AI secara bertanggung jawab dan mandiri, dengan penjagaan terhadap ketergantungan berlebih diajarkan sebagai bagian dari keterampilan yang sama. Penulis [[ludia-udl-ai-thought-partner-2026|LUDIA]] menyebut hambatannya sebagai “jurang antara tahu dan bisa”: panduan ada berlimpah, ditulis dalam istilah umum, sementara sebuah hambatan selalu khas untuk ruangan ini, minggu ini.
 
-Yang tidak dapat diberikan halaman ini adalah protokol pelatihan. Tidak ada pedoman formal berbasis bukti yang membantu pendidik atau keluarga menerapkan AI bagi pembelajar ini, sehingga jumlah instruksi, urutannya, dan siapa yang menyampaikannya adalah keputusan penilaian. Yurisprudensi menetapkan batas bawah, bukan standar: pada akhirnya siswa harus mampu melakukan hal itu, dan seseorang harus bertanggung jawab untuk membawanya ke sana.
+Yang tidak dapat diberikan oleh bukti adalah protokol pelatihan. Tidak ada pedoman formal berbasis bukti yang membantu pendidik atau keluarga menerapkan AI bagi pembelajar ini, sehingga jumlah instruksi, urutannya, dan siapa yang menyampaikannya adalah keputusan penilaian. Yurisprudensi menetapkan batas bawah, bukan standar: pada akhirnya siswa harus mampu melakukan hal itu, dan seseorang harus bertanggung jawab untuk membawanya ke sana.
 
 ## Tuliskan transkripsi dan OCR ke dalam aturan AI secara eksplisit
 
@@ -91,7 +97,7 @@ Yang tidak dapat diberikan halaman ini adalah protokol pelatihan. Tidak ada pedo
 
 Aturan yang ditulis sebagai “tanpa AI” karena itu dapat mencabut sarana utama mahasiswa untuk menghasilkan karya yang terbaca. Belum ada yang mengukur skala pergeseran itu, dan justru itulah alasan untuk bersikap eksplisit alih-alih menunggu angkanya. Sebutkan transkripsi dan OCR sebagai akomodasi dalam kebijakan, bersebelahan dengan larangan penyusunan, agar kedua pertanyaan itu diputuskan secara terpisah. Keterpaparan yang diciptakan hal ini bagi institusi menjadi bahasan [[legal-issues-and-risks|isu dan risiko hukum]].
 
-Ini perbaikan satu baris dalam sebagian besar dokumen, dan itu baris dengan konsekuensi tertinggi di halaman ini.
+Ini perbaikan satu baris dalam sebagian besar dokumen, dan itu baris dengan konsekuensi tertinggi dalam kebijakan.
 
 ## Berikan struktur di tempat tugas mengandaikannya
 
@@ -105,7 +111,7 @@ Efek agregat memberi Anda sebuah arah. Efek itu tidak memberi tahu apakah alat t
 
 Tiga peringatan sebaiknya membentuk ukuran itu. Yang pertama, urutan subkelompok bersifat sugestif, bukan mapan: tidak ada moderator jenis apa pun yang mencapai signifikansi dalam meta-analisis 2024 itu, sehingga peringkat seperti [[learning-by-teaching|agen yang dapat mengajar]] (g = 1,100) di atas pelatih sosial-emosional (g = 0,336), atau interaksi diadik di atas triadik (g = 0,973 versus g = 0,385), tidak boleh dianggap sudah pasti. Arah efeknya didukung; besarnya, desain optimalnya, dan daya tahan perolehannya tidak.
 
-Yang kedua, korpus ini lebih banyak menggambarkan penerapan dan persepsi daripada pembelajaran yang terukur. Perhatian (n = 4) dan komunikasi sosial (n = 5) adalah hambatan yang paling sedikit diteliti, dan kelangkaan desain (kuasi-)eksperimental serta longitudinal itulah sebabnya karya pendidikan tinggi berbentuk tinjauan cakupan, bukan meta-analisis. Cakupannya miring ke jenjang sarjana dan Belahan Bumi Utara, pencariannya terbatas pada karya berbahasa Inggris yang ditelaah sejawat, dan mahasiswa pascasarjana kurang terwakili. Keterlibatan dan kepuasan adalah indikator yang lemah.
+Yang kedua, literatur lebih banyak menggambarkan penerapan dan persepsi daripada pembelajaran yang terukur. Perhatian (n = 4) dan komunikasi sosial (n = 5) adalah hambatan yang paling sedikit diteliti, dan kelangkaan desain (kuasi-)eksperimental serta longitudinal itulah sebabnya karya pendidikan tinggi berbentuk tinjauan cakupan, bukan meta-analisis. Cakupannya miring ke jenjang sarjana dan Belahan Bumi Utara, pencariannya terbatas pada karya berbahasa Inggris yang ditelaah sejawat, dan mahasiswa pascasarjana kurang terwakili. Keterlibatan dan kepuasan adalah indikator yang lemah.
 
 Yang ketiga, alat yang memperbaiki satu hambatan bisa meninggalkan hambatan lain. Periksa alat itu terhadap kesulitan spesifik yang dilaporkan mahasiswa, apakah membaca dan menulis, manajemen belajar, perhatian, atau komunikasi sosial, dan evaluasi terhadap kesulitan itu alih-alih terhadap bagaimana perasaan mahasiswa tentang produknya. Tanyakan kepada mahasiswa apa yang harus dihitung. Partisipan Zastudil et al. dan para penulis forum Rezazadegan et al. sama-sama menggambarkan kebutuhan mereka lebih tepat daripada produk yang dibuat untuk mereka.
 
@@ -127,13 +133,13 @@ Sebuah diagnosis memberi tahu saya alat mana yang harus dibeli. Hambatan melinta
 
 Akomodasi adalah pengaturan personal, jadi perbaikannya menjadi urusan mahasiswa. Sebagian memang demikian, dan yang layak digeneralisasi adalah yang toh akan Anda rancang sejak awal. Segmentasi membantu setiap pembelajar dalam studinya. Perubahan desain menghapus langkah pengungkapan diri, dan bersamanya, stigma.
 
-Keterlibatan dan kepuasan menunjukkan alatnya bekerja. Keduanya menunjukkan mahasiswa menyukainya. Korpus ini sebagian besar berisi penerapan dan persepsi, dan hanya 6 dari 40 studi pendidikan tinggi melayani lebih dari satu hambatan, sehingga mahasiswa yang puas belum menjadi bukti bahwa sebuah hambatan sudah turun.
+Keterlibatan dan kepuasan menunjukkan alatnya bekerja. Keduanya menunjukkan mahasiswa menyukainya. Literatur ini sebagian besar berisi penerapan dan persepsi, dan hanya 6 dari 40 studi pendidikan tinggi melayani lebih dari satu hambatan, sehingga mahasiswa yang puas belum menjadi bukti bahwa sebuah hambatan sudah turun.
 
 Alatnya yang membawa dukungan, dan pengajaran hanyalah tambahan. Yurisprudensi memperlakukan alat yang tidak diajarkan sebagai kegagalan, dan para pakar kebijakan memberi peringkat pemberdayaan siswa serta literasi AI sebagai tema paling esensial. Anggarkan waktu pengajaran bersama lisensinya.
 
 ## Apa yang akan kembali kepada Anda
 
-**“Kami tidak bisa mewajibkan satu alat untuk semua orang.”** Ketika alat itu merupakan fitur desain, mewajibkannya justru intinya. Segmentasi video dengan jeda tetap memperbaiki semua pembelajar dan membawa kesalahan serta keraguan partisipan ADHD ke tingkat setara, yang merupakan hasil desain universal yang menghapus kebutuhan akan pengungkapan diri. Default yang aksesibel membawa logika yang sama: alat baca-keras, OCR, dan penjajaran tingkat teks berulang dalam butir kebijakan tervalidasi Shin et al. Korpus mereka juga menunjukkan seberapa jauh kebijakan harus berjalan, karena hanya 2 dari 12 dokumen secara khusus membahas ketidakmampuan belajar, sementara 18 topik yang hadir dalam kebijakan AI umum atau disabilitas lain, termasuk [[privacy|perlindungan data]], manajemen risiko hukum, dan pedoman etika, tidak ada dalam kebijakan ketidakmampuan belajar spesifik.
+**“Kami tidak bisa mewajibkan satu alat untuk semua orang.”** Ketika alat itu merupakan fitur desain, mewajibkannya justru intinya. Segmentasi video dengan jeda tetap memperbaiki semua pembelajar dan membawa kesalahan serta keraguan partisipan ADHD ke tingkat setara, yang merupakan hasil desain universal yang menghapus kebutuhan akan pengungkapan diri. Default yang aksesibel membawa logika yang sama: alat baca-keras, OCR, dan penjajaran tingkat teks berulang dalam butir kebijakan tervalidasi Shin et al. Kumpulan dokumen mereka juga menunjukkan seberapa jauh kebijakan harus berjalan, karena hanya 2 dari 12 dokumen secara khusus membahas ketidakmampuan belajar, sementara 18 topik yang hadir dalam kebijakan AI umum atau disabilitas lain, termasuk [[privacy|perlindungan data]], manajemen risiko hukum, dan pedoman etika, tidak ada dalam kebijakan ketidakmampuan belajar spesifik.
 
 **“Teks takarir dan terjemahan bukan [[student-support-and-success|dukungan akademik]].”** Takarir adalah awal, bukan keseluruhan akses bahasa. Pertanyaan Visual dan Emosi dari Chen et al. ada karena transkrip saja membuat pembelajar Tuli merekonstruksi konteks yang tidak pernah dinyatakan videonya. Peringkat para pakar kebijakan juga tidak sependapat dengan bantahan itu. Ke-36 butir tervalidasi mereka tersebar dalam lima tema, dengan pembelajaran inklusif dan [[personalized-learning|personalisasi]] sebagai yang terbesar, 11 butir (30,56%), [[ethics|etika]], kesetaraan dan inklusi 9 butir (25,00%), serta persiapan pendidik 4 butir (11,11%), namun para pakar memberi peringkat pemberdayaan siswa dan literasi AI sebagai yang paling esensial dari kelima tema, dengan 6 butir (16,67%), setara dengan penilaian dan penelitian.
 

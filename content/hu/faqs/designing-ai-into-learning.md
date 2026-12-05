@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Az az alapminta, amely kibírja a valódi osztállyal való találkozást: **a t
 A gyakorlatban ez azt jelenti, hogy kezdeti jóslatot vagy megoldást kér, mielőtt bármilyen segítség megjelenik, és a kérdéseket, tippeket, példákat, ellenérveket és a [[feedback|visszajelzést]] részesíti előnyben az azonnali befejezéssel szemben. Őrizze meg a [[productive-failure|produktív kudarcot]] ott, ahol a tanulást szolgálja. Követelje meg a lényeges állítások ellenőrzését, építsen be magyarázatot és [[learning-by-teaching|visszatanítást]], és halványítsa a támogatást, ahogy a kompetencia nő. Tartson meg némi MI nélküli munkát, hogy a tanulók kalibrálhassák, mit tudnak egyedül.
 
 A [[reducing-ai-misuse|MI-visszaélés csökkentése]] szintézis ugyanezt az alakot ajánlja: az „először gondolkodj, aztán MI, majd reflektálj” sorrendet, szándékos értékelő ellenőrzőpontokkal.
+
+## Arra a kérdésre tervezzen, amelyet a diák feltesz
+
+Az a tutor, aki válaszol, még nem az a tutor, akitől kérdeznek. 18 egyetemi hallgató 112 spontán kérdésében, akik egy nagy nyelvi modell tutorral dolgoztak termodinamikából, a legmélyebb párbeszédet kísérő kérdések monitorozó lépések voltak, saját megértésük ellenőrzése a megoldás közben, amelyek a legmagasabb átvételi szinten a 13 válaszból 11-et adtak, míg a visszatekintő értékelő kérdések ritkák voltak (112-ből 7), és soha nem érték el ezt a szintet ([[kim-student-questioning-physics-tutoring-2026|Kim és Jho, 2026]]). Ebből két tervezési tanulság következik. A leggyakoribb kérdés a feladat feltételeire vonatkozott, nem a végrehajtására (32,1%), ezért az a feladat, amely feltételezések melletti elköteleződést kér a diákoktól, helyet ad a monitorozásnak. És mivel a 648 naplózott interakció közül 318-ban egyáltalán nem volt diákkérdés, miközben három diák adta a feladathoz kapcsolódó kérdések 58%-át, a kérdezés puszta engedélyezése csak a már elkötelezett kisebbséget éri el: a tutornak meg kell hívnia rá, a megoldási útvonal előtti vagy egy hibás kísérlet utáni döntési ponton.
 
 ## Nevezze meg a módot, amelyre tervez
 

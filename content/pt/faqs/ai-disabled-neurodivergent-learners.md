@@ -1,7 +1,7 @@
 ---
 title: "Como a IA pode apoiar estudantes com deficiência e neurodivergentes no meu curso?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -23,13 +23,17 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 ---
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
 A carta de acomodação nomeia um estudante, um curso e uma ferramenta da qual você nunca ouviu falar. Ou um estudante perguntou, razoavelmente, se pode continuar usando o software de transcrição de fala numa prova cronometrada, e a regra de IA do seu curso diz que nenhuma IA, de nenhum tipo, é permitida. Ou o setor de acessibilidade quer uma resposta até sexta-feira sobre licenciar uma ferramenta de leitura, e a evidência do fornecedor é o depoimento de outro campus.
 
-A resposta que resiste aos três casos: comece pela barreira que a tarefa cria, use as ferramentas que foram efetivamente medidas e ensine tudo o que você adotar. Duas regras importam mais do que qualquer escolha de produto. Nomeie a transcrição e o OCR na sua política de IA como acomodações por direito próprio, e dê estrutura à tarefa em vez de pedir aos estudantes que a deduzam. Seja lúcido quanto à evidência: o número mais forte desta página vem de contextos de educação especial da PK-12 que usam majoritariamente IA anterior à generativa, e a literatura do ensino superior é um mapa do que já foi tentado.
+A resposta que resiste aos três casos: comece pela barreira que a tarefa cria, use as ferramentas que foram efetivamente medidas e ensine tudo o que você adotar. Duas regras importam mais do que qualquer escolha de produto. Nomeie a transcrição e o OCR na sua política de IA como acomodações por direito próprio, e dê estrutura à tarefa em vez de pedir aos estudantes que a deduzam. Seja lúcido quanto à evidência: o número mais forte vem de contextos de educação especial da PK-12 que usam majoritariamente IA anterior à generativa, e a literatura do ensino superior é um mapa do que já foi tentado.
 
 ## A versão curta
 
@@ -55,11 +59,11 @@ A mesma cautela vale para estatísticas de grupo. [[differential-effects-across-
 
 ## Use o que foi medido, e leia o rótulo
 
-O resultado [[quantitative-research|quantitativo]] mais forte desta página é também o mais geral, e vem com limites que você deveria levar para a decisão de compra.
+O resultado [[quantitative-research|quantitativo]] mais forte é também o mais geral, e vem com limites que você deveria levar para a decisão de compra.
 
 [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu e Peng (2024)]] sintetizaram 29 estudos (quase)experimentais de intervenções baseadas em IA para [[inclusive-learning|estudantes com deficiência]]: 239 tamanhos de efeito de 41 amostras independentes, um efeito geral médio estatisticamente significativo sobre resultados de aprendizagem de g de Hedges = 0,588 (IC 95% [0,349; 0,826], p < 0,01) e alta heterogeneidade entre estudos. O desempenho acadêmico foi o maior subgrupo de desfecho (k = 80, g = 0,929) e as habilidades socioemocionais o menor (k = 144, g = 0,382). Software de computador, ou seja, [[speech-and-voice-technologies|reconhecimento de fala]], sistemas especialistas e [[intelligent-tutoring|sistemas de tutoria inteligente]], teve desempenho forte (k = 74, g = 0,959) e [[educational-robotics|robôs]] desempenho moderado (k = 144, g = 0,509), enquanto a RV inteligente (g = 0,528) não foi significativa. Havia viés de publicação (β de Egger = 2,837, p < 0,001); o trim-and-fill reduziu a estimativa para g = 0,269, ainda significativa.
 
-Todos os estudos eram da PK-12. 96,6% usavam instrução baseada em passos em contextos de educação especial ou clínicos, e a maioria usava IA antiga, baseada em regras, e não [[generative-ai|IA generativa]]. Isso sustenta a adoção cautelosa de software instrucional estruturado. Não se transfere para um chatbot de uso geral, e tratá-lo como se transferisse é o erro mais caro disponível nesta página.
+Todos os estudos eram da PK-12. 96,6% usavam instrução baseada em passos em contextos de educação especial ou clínicos, e a maioria usava IA antiga, baseada em regras, e não [[generative-ai|IA generativa]]. Isso sustenta a adoção cautelosa de software instrucional estruturado. Não se transfere para um chatbot de uso geral, e tratá-lo como se transferisse é o erro mais caro que se pode cometer.
 
 Três resultados menores mostram o que uma única ferramenta pode fazer quando a barreira é estreita. Cada um foi testado com um punhado de estudantes, então trate-os como experimentos baratos e reversíveis, não como infraestrutura.
 
@@ -79,6 +83,8 @@ O design universal elimina a necessidade de o estudante se identificar como algu
 
 O resultado da segmentação é o caso mais claro. Um vídeo cortado em blocos de instrução única com pausas fixas melhorou todos os estudantes do estudo, não só os com TDAH, e levou os erros e hesitações dos participantes com TDAH à paridade. Esse é o desfecho de design universal, obtido com uma edição e não com um produto.
 
+A mesma divisão atravessa o uso de IA generativa, e pode surgir dentro de uma única ferramenta. Em [[le-cunff-neurodivergent-students-genai-higher-ed-2027|um estudo think-aloud de 2027 com 24 estudantes]], participantes neurodivergentes descreveram usar o Copilot para poupar energia nas leituras, uma acomodação vestida de hábito de estudo, e descreveram perder o fio entre linhas de conversa como a interface cobrando deles a arquitetura da plataforma, o que é uma falha de design e não um déficit. De que lado um uso cai é uma decisão sobre o produto, não um fato sobre o estudante.
+
 O limite honesto: são 17 estudantes com TDAH e 10 sem, num único estudo, e nada nesta literatura lhe diz até onde generalizar a partir de um resultado de sala de aula, ou quando a necessidade de um estudante é distinta o bastante para exigir um arranjo individual. Esse julgamento fica com você e com o setor de acessibilidade.
 
 ## Ensine a ferramenta, e ponha o nome de alguém ao lado do ensino
@@ -87,7 +93,7 @@ A falha documentada é uma acomodação fornecida sem instrução. Em *W.A. v. C
 
 Duas coisas tornam essa falha provável, e ambas são institucionais. [[shin-ai-policies-sld-2026|Shin et al. (2026)]] usaram modelagem de tópicos baseada em LLM e duas rodadas de pesquisas Delphi com 17 especialistas, em 12 documentos de [[educational-policy-ai|política de IA na educação]] dos EUA de 2015 a 2025. A preparação de educadores é um dos seus cinco temas validados, com 4 dos 36 itens, e os especialistas classificaram o empoderamento do estudante e o [[ai-literacy|letramento em IA]] como os mais essenciais: esses estudantes devem aprender a usar IA com responsabilidade e independência, com a proteção contra a dependência excessiva ensinada como parte da mesma habilidade. Os autores do [[ludia-udl-ai-thought-partner-2026|LUDIA]] nomeiam o obstáculo como o "abismo entre saber e fazer": a orientação existe em abundância, está escrita em termos gerais, e uma barreira é sempre particular a esta sala, nesta semana.
 
-O que a página não pode lhe dar é um protocolo de formação. Não existem diretrizes formais baseadas em evidências para ajudar educadores ou famílias a implementar IA para esses estudantes, então a quantidade de instrução, a sua sequência e quem a oferece são decisões de julgamento. A jurisprudência estabelece o piso, não o padrão: o estudante precisa terminar capaz de fazer a coisa, e alguém precisa responder por levá-lo até lá.
+O que a evidência não pode lhe dar é um protocolo de formação. Não existem diretrizes formais baseadas em evidências para ajudar educadores ou famílias a implementar IA para esses estudantes, então a quantidade de instrução, a sua sequência e quem a oferece são decisões de julgamento. A jurisprudência estabelece o piso, não o padrão: o estudante precisa terminar capaz de fazer a coisa, e alguém precisa responder por levá-lo até lá.
 
 ## Escreva transcrição e OCR na regra de IA pelo nome
 
@@ -95,7 +101,7 @@ O que a página não pode lhe dar é um protocolo de formação. Não existem di
 
 Uma regra escrita como "sem IA" pode, portanto, retirar do estudante o principal meio de produzir trabalho legível. Ninguém mediu ainda a escala dessa substituição, o que é uma razão para ser explícito em vez de esperar pelo número. Nomeie a transcrição e o OCR como acomodações na política, ao lado das proibições de redação generativa, para que as duas questões sejam decididas em separado. A exposição que isso cria para a instituição pertence a [[legal-issues-and-risks|Questões e Riscos Legais]].
 
-Este é um ajuste de uma linha na maioria dos documentos e é a linha de maior consequência da página.
+Este é um ajuste de uma linha na maioria dos documentos e é a linha de maior consequência da política.
 
 ## Dê estrutura onde a tarefa a pressupõe
 
@@ -109,7 +115,7 @@ Efeitos agregados dão uma direção. Não dizem se a ferramenta funciona para o
 
 Três cautelas devem moldar essa medida. A primeira é que a ordenação de subgrupos é sugestiva e não estabelecida: nenhum moderador de qualquer tipo alcançou significância na meta-análise de 2024, então rankings como [[learning-by-teaching|agentes ensináveis]] (g = 1,100) à frente de coaches socioemocionais (g = 0,336), ou interação diádica à frente da triádica (g = 0,973 contra g = 0,385), não devem ser tratados como resolvidos. A direção do efeito está sustentada; o tamanho, o desenho ótimo e a durabilidade de qualquer ganho não estão.
 
-A segunda é que este corpus descreve implantações e percepções mais do que aprendizagem medida. Atenção (n = 4) e comunicação social (n = 5) são as barreiras menos estudadas, e a escassez de desenhos (quase)experimentais e longitudinais é a razão de o trabalho no ensino superior ser uma revisão de escopo e não uma meta-análise. A cobertura se inclina para a graduação e para o Norte Global, a busca foi de trabalhos revisados por pares em inglês, e estudantes de pós-graduação estão sub-representados. Engajamento e satisfação são indicadores fracos.
+A segunda é que a literatura descreve implantações e percepções mais do que aprendizagem medida. Atenção (n = 4) e comunicação social (n = 5) são as barreiras menos estudadas, e a escassez de desenhos (quase)experimentais e longitudinais é a razão de o trabalho no ensino superior ser uma revisão de escopo e não uma meta-análise. A cobertura se inclina para a graduação e para o Norte Global, a busca foi de trabalhos revisados por pares em inglês, e estudantes de pós-graduação estão sub-representados. Engajamento e satisfação são indicadores fracos.
 
 A terceira é que uma ferramenta que resolve uma barreira pode deixar outra. Confira a ferramenta contra a dificuldade específica que o estudante relata, seja leitura e escrita, gestão dos estudos, atenção ou comunicação social, e avalie contra essa dificuldade e não contra o que o estudante sentiu a respeito do produto. Pergunte ao estudante o que contar. Os participantes de Zastudil et al. e os frequentadores de fórum de Rezazadegan et al. descrevem suas necessidades com mais precisão do que os produtos feitos para eles.
 
@@ -131,13 +137,13 @@ Um diagnóstico me diz qual ferramenta comprar. As barreiras atravessam diagnós
 
 Uma acomodação é um arranjo pessoal, então a solução pertence ao estudante. Algumas são, e as que valem generalizar são as que você teria desenhado de qualquer forma. A segmentação ajudou todos os estudantes do seu estudo. Mudanças de design eliminam a etapa de revelação e, com ela, o estigma.
 
-Engajamento e satisfação mostram que a ferramenta funcionou. Mostram que o estudante gostou dela. Este corpus é majoritariamente de implantações e percepções, e apenas 6 dos 40 estudos do ensino superior atendiam a mais de uma barreira, então um estudante satisfeito ainda não é evidência de que uma barreira caiu.
+Engajamento e satisfação mostram que a ferramenta funcionou. Mostram que o estudante gostou dela. A literatura é majoritariamente de implantações e percepções, e apenas 6 dos 40 estudos do ensino superior atendiam a mais de uma barreira, então um estudante satisfeito ainda não é evidência de que uma barreira caiu.
 
 A ferramenta carrega o apoio, e o ensino é um extra. A jurisprudência trata uma ferramenta não ensinada como a falha, e os especialistas em política classificaram o empoderamento do estudante e o letramento em IA como seu tema mais essencial. Orce o tempo de ensino junto com a licença.
 
 ## O que vai voltar contra você
 
-**"Não podemos exigir uma ferramenta de todos."** Onde a ferramenta é um recurso de design, exigi-la é o ponto. A segmentação de vídeo com pausas fixas melhorou todos os estudantes e levou os erros e hesitações dos participantes com TDAH à paridade, que é o desfecho de design universal que elimina a necessidade de revelação. Padrões acessíveis carregam a mesma lógica: ferramentas de leitura em voz alta, OCR e nivelamento de texto aparecem repetidamente nos itens de política validados por Shin et al. O corpus deles mostra também o quanto a política precisa caminhar, já que apenas 2 dos 12 documentos tratam especificamente de transtornos específicos de aprendizagem, enquanto 18 tópicos presentes em políticas gerais de IA ou sobre outras deficiências, entre eles [[privacy|proteção de dados]], gestão de risco legal e diretrizes éticas, estão ausentes das políticas específicas para transtornos de aprendizagem.
+**"Não podemos exigir uma ferramenta de todos."** Onde a ferramenta é um recurso de design, exigi-la é o ponto. A segmentação de vídeo com pausas fixas melhorou todos os estudantes e levou os erros e hesitações dos participantes com TDAH à paridade, que é o desfecho de design universal que elimina a necessidade de revelação. Padrões acessíveis carregam a mesma lógica: ferramentas de leitura em voz alta, OCR e nivelamento de texto aparecem repetidamente nos itens de política validados por Shin et al. O conjunto de documentos deles mostra também o quanto a política precisa caminhar, já que apenas 2 dos 12 documentos tratam especificamente de transtornos específicos de aprendizagem, enquanto 18 tópicos presentes em políticas gerais de IA ou sobre outras deficiências, entre eles [[privacy|proteção de dados]], gestão de risco legal e diretrizes éticas, estão ausentes das políticas específicas para transtornos de aprendizagem.
 
 **"Legendas e tradução não são [[student-support-and-success|apoio acadêmico]]."** Legendas são um começo, não o todo do acesso à linguagem. As perguntas Visuais e de Emoção de Chen et al. existem porque uma transcrição sozinha deixa o estudante Surdo reconstruindo um contexto que o vídeo nunca declarou. A classificação dos especialistas em política também discorda da objeção. Seus 36 itens validados se distribuem em cinco temas, com aprendizagem inclusiva e [[personalized-learning|personalizada]] o maior, com 11 (30,56%), e [[ethics|ética]], equidade e inclusão com 9 (25,00%), e preparação de educadores com 4 (11,11%), mas os especialistas classificaram empoderamento do estudante e letramento em IA como os mais essenciais dos cinco, com 6 itens (16,67%), no mesmo nível de avaliação e pesquisa.
 

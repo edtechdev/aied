@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ O formulare pe care o poți adapta:
 > **Utilizarea IA la acest curs.** Vreau să pleci din acest curs capabil să faci X singur, așa că evaluez X direct. Poți folosi IA pentru [utilizările permise] la [lista de sarcini]; nu o poți folosi pentru [utilizările restricționate], pentru că acelea sunt ceea ce notez. Dacă folosești IA oriunde în munca ta, spune-mi în [singurul loc numit, de exemplu o linie de divulgare la fiecare lucrare] la ce ai folosit-o și lipește prompturile. A declara nu îți va scădea niciodată nota. Nedivulgarea unei utilizări este lucrul care atrage o consecință. Dacă nu ești sigur dacă o utilizare este permisă, întreabă-mă înainte să predai, nu după.
 
 Această ultimă frază mută punctul de decizie înainte de muncă, care este singurul punct în care întrebarea este ieftin de răspuns.
+
+O singură linie din acea declarație face mai multă muncă decât pare. Un memento de două propoziții că GenAI ar trebui să acționeze ca tutore și nu ca sursă de răspunsuri a fost suficient, într-un studiu randomizat de un semestru cu 1.024 studenți de programare din primul an, pentru a crește promptingul orientat spre învățare cu 8 puncte procentuale imediat și cu 6 la examenul de final de semestru, șase săptămâni mai târziu, fără practică, feedback sau sesiune de consolidare ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Câștigul a ajuns în cele două componente pe care le numește propoziția, respectiv barierele de protecție și un protocol de tutorat, și nu s-a răspândit pe cele șase pe care le punctează studiul. Vin cu ea două limite: declarația nu a ridicat notele la examen, iar instruirea care preda explicit cele șase componente a câștigat 39 până la 51 de puncte. Așadar adaugă propoziția ca prag minim, nu ca întreaga intervenție. Costă o linie și ajunge la fiecare student din sală, inclusiv la cei care nu ar fi întrebat niciodată ce înseamnă „pentru învățare”.
 
 ## Planifică cele patru conversații înainte să aibă loc
 

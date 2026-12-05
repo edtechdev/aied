@@ -1,7 +1,7 @@
 ---
 title: "강좌 AI 정책을 어떻게 작성하고 학생들에게 어떻게 전달합니까?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
 weight: 70
@@ -15,7 +15,7 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -114,6 +118,8 @@ Chirikov가 발견한 상당한 학문 분야별·과제별 차이는 모든 사
 > **이 강좌에서의 AI 사용.** 저는 여러분이 이 강좌를 떠날 때 X를 스스로 할 수 있기를 바라며, 그래서 X를 직접 평가합니다. [과제 목록]에서 [허용되는 용도]로 AI를 사용해도 됩니다. [제한되는 용도]로는 사용할 수 없습니다. 제가 채점하는 것이 바로 그것이기 때문입니다. 작업 어디에서든 AI를 사용했다면, [각 제출물의 공개 줄처럼 이름 붙인 한 곳]에 무엇에 사용했는지 알리고 프롬프트를 붙여 넣으십시오. 공개하는 것이 성적을 낮추는 일은 결코 없습니다. 사용을 공개하지 않는 것이 결과를 낳는 일입니다. 어떤 사용이 허용되는지 확실하지 않다면, 제출한 뒤가 아니라 제출하기 전에 저에게 물으십시오.
 
 그 마지막 문장은 결정 지점을 작업 이전으로 옮기며, 질문에 답하는 비용이 싼 유일한 지점입니다.
+
+그 선언문의 한 줄은 보이는 것보다 더 많은 일을 합니다. 생성형 AI가 답의 원천이 아니라 튜터로 행동해야 한다는 두 문장짜리 알림만으로, 1,024명의 1학년 프로그래밍 학생을 대상으로 한 한 학기 무작위 대조 시험에서 학습 지향 프롬프트가 즉시 8퍼센트포인트, 6주 뒤 학기말 시험에서 6퍼센트포인트 늘었습니다. 연습도, 피드백도, 보강 세션도 없이 말입니다([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). 이득은 그 문장이 명명한 두 요소, 즉 가드레일과 튜터링 프로토콜에 나타났고, 연구가 채점하는 여섯 요소 전체로 퍼지지는 않았습니다. 두 가지 한계가 따릅니다. 그 선언문은 시험 점수를 올리지 못했고, 여섯 요소를 명시적으로 가르친 수업은 39에서 51점을 얻었습니다. 그러니 그 문장은 전체 개입이 아니라 하한선으로 추가하십시오. 한 줄의 비용으로 교실의 모든 학생에게 닿으며, "학습을 위해"가 무슨 뜻인지 결코 묻지 않았을 학생에게도 닿습니다.
 
 ## 네 가지 대화를 일어나기 전에 계획하십시오
 

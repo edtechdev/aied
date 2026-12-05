@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ Prohlášení, které můžete převzít:
 > **Používání AI v tomto kurzu.** Chci, abyste z tohoto kurzu odcházeli schopni udělat X sami, a proto X hodnotím přímo. AI smíte použít pro [povolená použití] u [seznam úloh]; nesmíte ji použít pro [omezená použití], protože právě to známkuji. Pokud AI použijete kdekoli ve své práci, řekněte mi na [jedno určené místo, například řádek pro prohlášení u každé odevzdané práce], k čemu jste ji použili, a vložte prompty. Deklarování vám nikdy nesníží známku. Důsledek nese to, když použití nedeklarujete. Pokud si nejste jisti, zda je použití povoleno, zeptejte se mě před odevzdáním, ne po něm.
 
 Ta poslední věta přesouvá rozhodovací bod před práci, což je jediný bod, kdy je otázka levná na zodpovězení.
+
+Jeden řádek v tom prohlášení dělá víc práce, než se zdá. Připomínka o dvou větách, že generativní AI má působit jako tutor, a ne jako zdroj odpovědí, stačila v semestrální randomizované studii s 1 024 studenty prvního ročníku programování ke zvýšení promptování zaměřeného na učení o 8 procentních bodů okamžitě a o 6 u zkoušky na konci semestru o šest týdnů později, bez cvičení, zpětné vazby nebo posilovacího sezení ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al. (2026)]]). Zisk se projevil ve dvou složkách, které ta věta jmenuje, tedy v mantinelech a v protokolu doučování, místo aby se rozprostřel do šesti, které studie skóruje. Přicházejí s tím dvě meze: prohlášení nezvýšilo skóre u zkoušky a výuka, která šest složek učila výslovně, získala 39 až 51 bodů. Přidejte tedy větu jako spodní hranici, ne jako celou intervenci. Stojí jeden řádek a dosáhne na každého studenta v učebně, včetně těch, kteří by se nikdy nezeptali, co znamená „pro učení“.
 
 ## Naplánujte si čtyři rozhovory dřív, než nastanou
 

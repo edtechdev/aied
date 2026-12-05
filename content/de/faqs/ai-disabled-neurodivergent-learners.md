@@ -1,7 +1,7 @@
 ---
 title: "Wie kann KI behinderte und neurodivergente Lernende in meinem Kurs unterstützen?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:45:14-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -23,13 +23,17 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
 Im Nachteilsausgleich stehen ein Studierender, ein Kurs und ein Werkzeug, von dem Sie noch nie gehört haben. Oder eine Studierende hat vernünftigerweise gefragt, ob sie ihre Sprach-zu-Text-Software in einer Klausur weiter nutzen darf, und Ihre KI-Regel für den Kurs verbietet jegliche KI. Oder das Büro für Barrierefreiheit will bis Freitag wissen, ob eine Lesesoftware lizenziert werden soll, und die Belege des Anbieters bestehen aus einer Referenz von einem anderen Campus.
 
-Die Antwort, die alle drei Fälle übersteht: Beginnen Sie bei der Barriere, die die Aufgabe erzeugt, nutzen Sie die Werkzeuge, die tatsächlich gemessen wurden, und unterweisen Sie alles, was Sie übernehmen. Zwei Regeln sind wichtiger als jede Produktentscheidung. Nennen Sie Transkription und OCR in Ihrer KI-Richtlinie als Nachteilsausgleich eigener Art, und geben Sie der Aufgabe Struktur, statt von Studierenden zu verlangen, sie zu erschließen. Seien Sie nüchtern gegenüber der Beleglage: Die stärkste Zahl auf dieser Seite stammt aus PK-12-Sonderbildungssettings mit überwiegend prä-generativer KI, und die Hochschulliteratur ist eine Karte dessen, was versucht wurde.
+Die Antwort, die alle drei Fälle übersteht: Beginnen Sie bei der Barriere, die die Aufgabe erzeugt, nutzen Sie die Werkzeuge, die tatsächlich gemessen wurden, und unterweisen Sie alles, was Sie übernehmen. Zwei Regeln sind wichtiger als jede Produktentscheidung. Nennen Sie Transkription und OCR in Ihrer KI-Richtlinie als Nachteilsausgleich eigener Art, und geben Sie der Aufgabe Struktur, statt von Studierenden zu verlangen, sie zu erschließen. Seien Sie nüchtern gegenüber der Beleglage: Die stärkste Zahl stammt aus PK-12-Sonderbildungssettings mit überwiegend prä-generativer KI, und die Hochschulliteratur ist eine Karte dessen, was versucht wurde.
 
 ## Die kurze Fassung
 
@@ -59,7 +63,7 @@ Das stärkste [[quantitative-research|quantitative]] Ergebnis ist zugleich das a
 
 [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu und Peng (2024)]] synthetisierten 29 (quasi-)experimentelle Studien zu KI-basierten Interventionen für [[inclusive-learning|Studierende mit Behinderungen]]: 239 Effektstärken aus 41 unabhängigen Stichproben, einen statistisch signifikanten mittleren Gesamteffekt auf die Lernergebnisse von Hedges' g = 0.588 (95%-KI [0.349, 0.826], p < .01) und eine hohe Heterogenität zwischen den Studien. Akademische Leistung war die größte Ergebnisteilgruppe (k = 80, g = 0.929) und sozioemotionale Fähigkeiten die kleinste (k = 144, g = 0.382). Computersoftware, also [[speech-and-voice-technologies|Spracherkennung]], Expertensysteme und [[intelligent-tutoring|intelligente Tutorsysteme]], schnitt stark ab (k = 74, g = 0.959) und [[educational-robotics|Roboter]] mittelmäßig (k = 144, g = 0.509), während intelligente VR (g = 0.528) nicht signifikant war. Publikationsbias lag vor (Egger's β = 2.837, p < .001); Trim-and-fill reduzierte die Schätzung auf g = 0.269, weiterhin signifikant.
 
-Jede Studie war PK-12. 96.6% nutzten schrittbasierte Unterweisung in Sonderbildungs- oder klinischen Settings, und die meisten nutzten ältere regelbasierte KI statt [[generative-ai|generativer KI]]. Das stützt eine vorsichtige Übernahme strukturierter Lernsoftware. Auf einen Allzweck-Chatbot lässt es sich nicht übertragen, und es zu behandeln, als wäre es so, ist der teuerste Fehler, der hier möglich ist.
+Jede Studie war PK-12. 96.6% nutzten schrittbasierte Unterweisung in Sonderbildungs- oder klinischen Settings, und die meisten nutzten ältere regelbasierte KI statt [[generative-ai|generativer KI]]. Das stützt eine vorsichtige Übernahme strukturierter Lernsoftware. Auf einen Allzweck-Chatbot lässt es sich nicht übertragen, und es zu behandeln, als wäre es so, ist der teuerste Fehler, der möglich ist.
 
 Drei kleinere Ergebnisse zeigen, was ein einzelnes Werkzeug leisten kann, wenn die Barriere eng ist. Jedes wurde an einer Handvoll Lernender getestet; behandeln Sie sie daher als kostengünstige, umkehrbare Experimente und nicht als Infrastruktur.
 
@@ -78,6 +82,8 @@ Grundschulklassenzimmer haben jetzt ihren eigenen Scoping-Review. [[gibson-neuro
 Universal Design nimmt einem Studierenden die Notwendigkeit ab, sich als auf besondere Regelungen angewiesen zu erkennen zu geben. Der Nachteilsausgleich verlangt genau das, und das Stigma ist Teil der Kosten. Wenn sich also zeigt, dass eine Barriere geteilt ist, ist die Designänderung der bessere Kauf: Sie erreicht die Studierenden, die sich nie offenbaren.
 
 Das Ergebnis zur Segmentierung ist der klarste Fall. Ein Video, das in Abschnitte mit je einer Anweisung und festen Pausen geschnitten ist, verbesserte in der Studie alle Lernenden, nicht nur die mit ADHS, und brachte die Fehler und Zögerlichkeiten der ADHS-Teilnehmenden auf Parität. Das ist das Ergebnis von Universal Design, erreicht mit einem Schnitt statt mit einem Produkt.
+
+Dieselbe Trennung zieht sich durch die Nutzung generativer KI und kann innerhalb eines einzigen Werkzeugs auftreten. In [[le-cunff-neurodivergent-students-genai-higher-ed-2027|einer Think-Aloud-Studie von 2027 mit 24 Studierenden]] beschrieben neurodivergente Teilnehmende, dass sie Copilot nutzen, um beim Lesen Energie zu sparen (ein Nachteilsausgleich im Kostüm einer Lerngewohnheit), und beschrieben, dass sie zwischen Gesprächssträngen den Faden verlieren, als eine Gebühr, die ihnen die Oberfläche für die Architektur der Plattform auferlegt, was ein Designfehler und kein Defizit ist. Auf welche Seite eine Nutzung fällt, ist eine Entscheidung über das Produkt, keine Tatsache über die studierende Person.
 
 Die ehrliche Grenze: Das sind 17 Lernende mit ADHS und 10 ohne in einer einzigen Studie, und nichts in dieser Literatur sagt Ihnen, wie weit Sie von einem einzelnen Unterrichtsergebnis verallgemeinern dürfen oder wann der Bedarf eines Studierenden so eigen ist, dass er eine individuelle Regelung verlangt. Dieses Urteil bleibt bei Ihnen und dem Büro für Barrierefreiheit.
 

@@ -1,7 +1,7 @@
 ---
 title: "AI は学習体験にどう設計されるべきか？"
 created: "2026-10-10T22:54:48-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_videos: [ai-adapted-learning-designer]
@@ -10,7 +10,7 @@ weight: 72
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -61,6 +65,10 @@ ai_assist:
 実践的には、援助が現れる前に最初の予測や解答を求め、即座の完成よりも質問、ヒント、例、反論、[[feedback|フィードバック]]を優先するということです。学習に資する場面では[[productive-failure|生産的失敗]]を保ってください。重要な主張には検証を求め、説明と[[learning-by-teaching|教え返し]]を組み込み、力量が育つにつれて支援を減らしてください。自分が独力で何をできるかを校正できるよう、AIを使わない作業もいくらか残してください。
 
 [[reducing-ai-misuse|AIの誤用を減らす]]の統合も、まず考える、次にAI、そして省察という配列に、意図的な評価のチェックポイントを添えた同じ形を勧めています。
+
+## 学生が尋ねる問いに合わせて設計する
+
+答えるチューターは、まだ問いかけられるチューターではありません。熱力学のLLMチューターと取り組んだ学部生18名による112件の自発的な質問のうち、最も深い対話を伴った質問はモニタリングの動き、つまり解法の途中で自分の理解を確かめるもので、最も高い取り込み水準にあった13件の応答のうち11件を占めました。一方、回顧的な評価の質問はまれで（112件中7件）、その水準には決して達しませんでした（[[kim-student-questioning-physics-tutoring-2026|Kim & Jho、2026]]）。そこから2つの設計上の教訓が導かれます。最も多い質問は問題の実行ではなく条件に関するもので（32.1%）、したがって学生に前提へのコミットを求める課題は、モニタリングが起きる場所を与えます。また、記録された648件のやり取りのうち318件には学生の質問がまったくなく、3名の学生が問題関連の質問の58%を生み出していたため、問いを許すだけではすでに関与している少数派にしか届きません。チューターは、解法の道筋の前か誤答の後の判断点で、問いを招きかける必要があります。
 
 ## どのモードのために設計しているかを名指しする
 

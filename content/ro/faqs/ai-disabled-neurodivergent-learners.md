@@ -9,15 +9,19 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-11-15T16:26:07-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -51,11 +55,11 @@ Aceeași precauție se aplică statisticilor de grup. [[differential-effects-acr
 
 ## Folosește ce a fost măsurat și citește eticheta
 
-Cel mai puternic rezultat [[quantitative-research|cantitativ]] de pe această pagină este și cel mai general, iar el vine cu limite pe care ar trebui să le duci cu tine în decizia de cumpărare.
+Cel mai puternic rezultat [[quantitative-research|cantitativ]] este și cel mai general, iar el vine cu limite pe care ar trebui să le duci cu tine în decizia de cumpărare.
 
 [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu și Peng (2024)]] au sintetizat 29 de studii (cvasi)experimentale despre intervenții bazate pe IA pentru [[inclusive-learning|studenții cu dizabilități]]: 239 de mărimi ale efectului din 41 de eșantioane independente, un efect mediu general semnificativ statistic asupra rezultatelor învățării, Hedges g = 0,588 (IC 95% [0,349, 0,826], p < 0,01), și o heterogenitate mare între studii. Performanța academică a fost cel mai mare subgrup de rezultate (k = 80, g = 0,929), iar abilitățile social-emoționale cel mai mic (k = 144, g = 0,382). Software-ul de calculator, adică [[speech-and-voice-technologies|recunoașterea vocală]], sistemele expert și [[intelligent-tutoring|sistemele de tutorat inteligent]], a avut performanțe puternice (k = 74, g = 0,959), iar [[educational-robotics|roboții]] performanțe moderate (k = 144, g = 0,509), în timp ce RV inteligentă (g = 0,528) nu a fost semnificativă. Părtinirea de publicare a fost prezentă (β Egger = 2,837, p < 0,001); trim-and-fill a redus estimarea la g = 0,269, încă semnificativă.
 
-Toate studiile au fost PK-12. 96,6% au folosit instruire pas cu pas în contexte de educație specială sau clinice, iar majoritatea au folosit IA mai veche, bazată pe reguli, nu [[generative-ai|IA generativă]]. Asta susține adoptarea prudentă a software-ului didactic structurat. Nu se transferă la un chatbot de uz general, iar a te comporta ca și cum s-ar transfera este cea mai costisitoare greșeală disponibilă pe această pagină.
+Toate studiile au fost PK-12. 96,6% au folosit instruire pas cu pas în contexte de educație specială sau clinice, iar majoritatea au folosit IA mai veche, bazată pe reguli, nu [[generative-ai|IA generativă]]. Asta susține adoptarea prudentă a software-ului didactic structurat. Nu se transferă la un chatbot de uz general, iar a te comporta ca și cum s-ar transfera este cea mai costisitoare greșeală posibilă.
 
 Trei rezultate mai mici arată ce poate face un singur instrument atunci când bariera este îngustă. Fiecare a fost testat pe un număr mic de cursanți, așa că tratează-le ca experimente ieftine și reversibile, nu ca infrastructură.
 
@@ -75,6 +79,8 @@ Designul universal elimină nevoia ca un student să se declare drept cineva car
 
 Rezultatul segmentării este cazul cel mai clar. Un video tăiat în fragmente cu o singură instrucțiune și pauze fixe a îmbunătățit performanța tuturor cursanților din studiu, nu doar a celor cu ADHD, și a adus erorile și ezitările participanților cu ADHD la paritate. Acesta este rezultatul de design universal, obținut printr-o montare, nu printr-un produs.
 
+Aceeași diviziune străbate utilizarea IA generative și poate apărea în interiorul unui singur instrument. Într-un [[le-cunff-neurodivergent-students-genai-higher-ed-2027|studiu think-aloud din 2027 cu 24 de studenți]], participanții neurodivergenți au descris folosirea Copilot pentru a economisi energie la lecturi, o acomodare îmbrăcată în costumul unui obicei de studiu, și au descris pierderea locului între firele conversației ca interfața care le facturează arhitectura platformei, ceea ce este un defect de design și nu un deficit. De ce parte cade o utilizare este o decizie despre produs, nu un fapt despre student.
+
 Limita onestă: este vorba de 17 cursanți cu ADHD și 10 fără, într-un singur studiu, iar nimic din această literatură nu îți spune cât de departe să generalizezi de la un rezultat dintr-o singură sală de clasă sau când nevoia unui student este suficient de distinctă pentru a cere o soluție individuală. Judecata aceea rămâne la tine și la biroul de accesibilitate.
 
 ## Predă instrumentul și pune numele cuiva pe predare
@@ -83,7 +89,7 @@ Eșecul documentat este o acomodare oferită fără instruire. În *W.A. v. Clar
 
 Două lucruri fac acest eșec probabil, iar amândouă sunt instituționale. [[shin-ai-policies-sld-2026|Shin et al. (2026)]] au folosit modelarea de subiecte bazată pe LLM și două runde de anchete Delphi cu 17 experți, pe 12 documente de [[educational-policy-ai|politică educațională]] privind IA din SUA, din 2015 până în 2025. Pregătirea cadrelor didactice este una dintre cele cinci teme validate, cu 4 din 36 de itemi, iar experții au clasat emanciparea studenților și [[ai-literacy|alfabetizarea în IA]] ca fiind cele mai esențiale: acești studenți ar trebui să învețe să folosească IA responsabil și independent, iar protecția împotriva supra-dependenței predată ca parte a aceleiași competențe. Autorii [[ludia-udl-ai-thought-partner-2026|LUDIA]] numesc obstacolul „decalajul dintre a ști și a face”: orientări există din belșug, sunt scrise în termeni generali, iar o barieră este întotdeauna particulară pentru această sală, această săptămână.
 
-Ce nu îți poate da pagina este un protocol de instruire. Nu există orientări formale bazate pe dovezi care să îi ajute pe educatori sau pe familii să implementeze IA pentru acești cursanți, așa că volumul instruirii, ordinea ei și cine o livrează sunt decizii de judecată. Jurisprudența stabilește pragul minim, nu standardul: studentul trebuie să ajungă să poată face lucrul respectiv, iar cineva trebuie să răspundă pentru a-l duce acolo.
+Ce nu îți pot da dovezile este un protocol de instruire. Nu există orientări formale bazate pe dovezi care să îi ajute pe educatori sau pe familii să implementeze IA pentru acești cursanți, așa că volumul instruirii, ordinea ei și cine o livrează sunt decizii de judecată. Jurisprudența stabilește pragul minim, nu standardul: studentul trebuie să ajungă să poată face lucrul respectiv, iar cineva trebuie să răspundă pentru a-l duce acolo.
 
 ## Scrie transcrierea și OCR în regula de IA, pe nume
 
@@ -133,7 +139,7 @@ Instrumentul cară sprijinul, iar predarea este un plus. Jurisprudența trateaz�
 
 ## Ce se va întoarce împotriva ta
 
-**„Nu putem cere un instrument pentru toată lumea.”** Acolo unde instrumentul este o caracteristică de design, a-l cere este chiar scopul. Segmentarea video cu pauze fixe a îmbunătățit performanța tuturor cursanților și a adus erorile și ezitările participanților cu ADHD la paritate, ceea ce este rezultatul de design universal care elimină nevoia de divulgare. Valorile implicite accesibile poartă aceeași logică: citirea cu voce tare, OCR și instrumentele de nivelare a textului apar repetat între itemii de politică validați de Shin et al. Corpusul lor arată și cât de departe are de mers politica, pentru că doar 2 din cele 12 documente abordează specific tulburările de învățare, în timp ce 18 subiecte prezente în politica generală privind IA sau în politicile despre alte dizabilități, între care [[privacy|protecția datelor]], gestionarea riscului juridic și orientările etice, lipsesc din politica specifică tulburărilor de învățare.
+**„Nu putem cere un instrument pentru toată lumea.”** Acolo unde instrumentul este o caracteristică de design, a-l cere este chiar scopul. Segmentarea video cu pauze fixe a îmbunătățit performanța tuturor cursanților și a adus erorile și ezitările participanților cu ADHD la paritate, ceea ce este rezultatul de design universal care elimină nevoia de divulgare. Valorile implicite accesibile poartă aceeași logică: citirea cu voce tare, OCR și instrumentele de nivelare a textului apar repetat între itemii de politică validați de Shin et al. Setul lor de documente arată și cât de departe are de mers politica, pentru că doar 2 din cele 12 documente abordează specific tulburările de învățare, în timp ce 18 subiecte prezente în politica generală privind IA sau în politicile despre alte dizabilități, între care [[privacy|protecția datelor]], gestionarea riscului juridic și orientările etice, lipsesc din politica specifică tulburărilor de învățare.
 
 **„Subtitrarea și traducerea nu sunt [[student-support-and-success|sprijin academic]].”** Subtitrarea este un început, nu tot accesul la limbaj. Întrebările vizuale și emoționale ale lui Chen et al. există pentru că o transcriere singură îl lasă pe un cursant surd să reconstruiască un context pe care videoclipul nu l-a enunțat niciodată. Ierarhizarea experților în politică nu este de acord nici ea cu obiecția. Cei 36 de itemi validați ai lor se împart în cinci teme, cu învățarea incluzivă și [[personalized-learning|personalizată]] cea mai mare, la 11 (30,56%), [[ethics|etica]], echitatea și incluziunea la 9 (25,00%) și pregătirea cadrelor didactice la 4 (11,11%), iar totuși experții au clasat emanciparea studenților și alfabetizarea în IA ca fiind cele mai esențiale dintre cele cinci, cu 6 itemi (16,67%), la egalitate cu evaluarea și cercetarea.
 

@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Standardmønsteret som overlever kontakt med en ekte klasse: **den lærende fors
 I praksis betyr det å be om en første forutsigelse eller løsning før noen hjelp dukker opp, og å foretrekke spørsmål, hint, eksempler, motargumenter og [[feedback|tilbakemelding]] framfor umiddelbar fullføring. Bevar [[productive-failure|produktiv feiling]] der den tjener læringen. Krev verifisering av påstander med konsekvenser, bygg inn forklaring og [[learning-by-teaching|tilbakelæring]], og trapp ned støtten etter hvert som kompetansen vokser. Behold noe AI-fritt arbeid så de lærende kan kalibrere hva de klarer alene.
 
 Syntesen [[reducing-ai-misuse|Redusere AI-misbruk]] anbefaler samme form som en sekvens med tenk først, AI etterpå, reflekter, med bevisste evalueringspunkter.
+
+## Design for spørsmålet studenten stiller
+
+En veileder som svarer er ennå ikke en veileder som blir spurt. I 112 spontane spørsmål fra 18 bachelorstudenter som arbeidet med en LLM-veileder i termodynamikk, var spørsmålene som ledsaget den dypeste dialogen overvåkingsgrep, altså sjekker av egen forståelse midt i en løsning, og de sto for 11 av de 13 responsene på det høyeste opptaksnivået, mens retrospektive evalueringsspørsmål var sjeldne (7 av 112) og aldri nådde det ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). To designleksjoner følger. Det vanligste spørsmålet gjaldt problemets betingelser snarere enn utførelsen (32,1 %), så en oppgave som får studentene til å binde seg til forutsetninger gir overvåking et sted å skje. Og fordi 318 av 648 loggede interaksjoner ikke inneholdt noe studentspørsmål i det hele tatt, mens tre studenter produserte 58 % av de problemrelaterte, når det å bare tillate undersøkelse den allerede engasjerte minoriteten: veilederen må invitere til det, på et beslutningspunkt før løsningsveien eller etter et feil forsøk.
 
 ## Navngi modusen du designer for
 

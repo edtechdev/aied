@@ -1,7 +1,7 @@
 ---
 title: "应当如何把人工智能设计进学习体验之中？"
 created: "2026-09-22T12:00:00-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 weight: 72
 audience: [instructional designers, instructors]
@@ -10,7 +10,7 @@ connected_podcasts: [friction-is-your-friend]
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/designing-ai-into-learning
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -30,6 +30,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -66,6 +70,10 @@ ai_assist:
 在实践中，这意味着在任何协助出现之前先要求一个初步预测或解法，并偏好提问、提示、示例、反驳和[[feedback|反馈]]而不是直接给完成品。在学习受益之处保住[[productive-failure|有益失败]]。要求对重要主张进行核实，内置解释和[[learning-by-teaching|反向讲授]]，并随着能力增长逐步淡出支持。保留一些无 AI 的工作，让学习者能校准自己独自能做什么。
 
 [[reducing-ai-misuse|减少 AI 误用]]的综合梳理推荐同样的形状：先想、再用 AI、然后反思的顺序，配上有意的评估检查点。
+
+## 为学生会提出的问题而设计
+
+会回答的导师，还不是会被提问的导师。在 18 名本科生与一个 LLM 导师一起学习热力学时提出的 112 个自发问题中，伴随最深对话的问题都是监控动作，即解题中途对自身理解的检查，它们在最高采纳水平上的 13 个回应中占 11 个，而回顾性评价问题很少（112 个中 7 个），且从未达到那个水平（[[kim-student-questioning-physics-tutoring-2026|Kim 与 Jho，2026]]）。由此得出两条设计经验。最常见的问题针对的是题目的条件而不是执行（32.1%），所以让学生对假设作出承诺的任务，能为监控提供发生的位置。又因为 648 次记录的互动中有 318 次完全没有学生提问，而三名学生产出了 58% 与题目相关的问题，仅仅允许提问只能触达本就投入的少数：导师必须主动邀请，在解题路径之前或一次错误尝试之后的某个决策点上发出邀请。
 
 ## 点名你在设计的模式
 

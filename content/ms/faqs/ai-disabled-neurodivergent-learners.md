@@ -1,9 +1,9 @@
 ---
 title: "Bagaimanakah AI Boleh Menyokong Pelajar Kurang Upaya dan Neurodivergen dalam Kursus Saya?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: "faqs/ai-disabled-neurodivergent-learners"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Bilik darjah rendah kini mempunyai tinjauan skop sendiri. [[gibson-neuro-inclusi
 Reka bentuk universal menghapuskan keperluan bagi pelajar mengenal pasti dirinya sebagai memerlukan peruntukan khas. Akomodasi memerlukan tepat perkara itu, dan stigma ialah sebahagian daripada kosnya. Jadi apabila sesuatu halangan ternyata dikongsi bersama, perubahan reka bentuk ialah pembelian yang lebih baik: ia sampai kepada pelajar yang tidak pernah mendedahkan diri.
 
 Hasil pembahagian video ialah kes yang paling jelas. Video yang dipotong kepada ketulan satu arahan dengan jeda tetap memperbaiki semua pelajar dalam kajian itu, bukan hanya mereka yang mempunyai ADHD, dan membawa ralat serta keraguan peserta ADHD ke tahap pariti. Itulah hasil reka bentuk universal, dicapai dengan satu suntingan dan bukan satu produk.
+
+Perpecahan yang sama merentasi penggunaan AI generatif, dan ia boleh muncul di dalam satu alat. Dalam [[le-cunff-neurodivergent-students-genai-higher-ed-2027|kajian think-aloud 2027 terhadap 24 pelajar]], peserta neurodivergen menggambarkan penggunaan Copilot untuk menjimatkan tenaga pada bacaan, iaitu akomodasi yang memakai kostum tabiat belajar, dan menggambarkan kehilangan tempat mereka merentas benang perbualan sebagai antara muka yang mengenakan bayaran kepada mereka untuk seni bina platform, yang merupakan kecacatan reka bentuk dan bukan kekurangan. Ke sisi mana sesuatu penggunaan jatuh ialah keputusan tentang produk, bukan fakta tentang pelajar.
 
 Had yang jujur: itu 17 pelajar dengan ADHD dan 10 tanpa, dalam satu kajian, dan tiada apa dalam literatur ini memberitahu anda sejauh mana untuk menggeneralisasi daripada satu hasil bilik darjah, atau bila keperluan seseorang pelajar cukup berbeza untuk memerlukan susunan individu. Pertimbangan itu kekal dengan anda dan pejabat kebolehcapaian.
 

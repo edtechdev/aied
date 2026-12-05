@@ -1,9 +1,9 @@
 ---
 title: "AI 如何支持我課程中的身心障礙與神經多樣學習者？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: "faqs/ai-disabled-neurodivergent-learners"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -55,7 +59,7 @@ ai_assist:
 
 [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang、Carter、Liu 與 Peng（2024）]]統合了 29 項針對[[inclusive-learning|身心障礙學生]]的 AI 介入（準）實驗研究：來自 41 個獨立樣本的 239 個效果量，學習成果的整體效果為統計顯著的中等效果，Hedges' g = 0.588（95% CI [0.349, 0.826], p < .01），研究間異質性高。學業表現是最大的成果子群（k = 80, g = 0.929），社會情緒技能最小（k = 144, g = 0.382）。電腦軟體，也就是[[speech-and-voice-technologies|語音辨識]]、專家系統與[[intelligent-tutoring|智慧家教系統]]，表現強勁（k = 74, g = 0.959），[[educational-robotics|機器人]]中等（k = 144, g = 0.509），而智慧 VR（g = 0.528）不顯著。出版偏誤存在（Egger's β = 2.837, p < .001）；剪補法把估計值降到 g = 0.269，仍然顯著。
 
-每一項研究都是 PK-12。96.6% 在特殊教育或臨床情境使用步驟式教學，且多數使用較早的規則式 AI，而不是[[generative-ai|生成式 AI]]。這支持審慎採用結構化教學軟體。它不能轉移到通用聊天機器人上，而把它當成可以，是這裡代價最高的錯誤。
+每一項研究都是 PK-12。96.6% 在特殊教育或臨床情境使用步驟式教學，且多數使用較早的規則式 AI，而不是[[generative-ai|生成式 AI]]。這支持審慎採用結構化教學軟體。它不能轉移到通用聊天機器人上，而把它當成可以，是代價最高的錯誤。
 
 三個較小的結果顯示，當障礙很窄時，單一工具能做到什麼。每一項都只在少數學習者身上測試過，所以把它們當成低成本、可逆的實驗，而不是基礎建設。
 
@@ -74,6 +78,8 @@ ai_assist:
 通用設計讓學生不必表明自己需要特別安排。調整措施恰恰要求這麼做，而污名是成本的一部分。所以當障礙被發現是共通的，改設計是更好的投資：它會觸及那些從不揭露的學生。
 
 影片切分的結果是最清楚的案例。把影片切成單一指令片段並加上固定停頓，改善了研究中所有學習者，不只是 ADHD 學習者，並讓 ADHD 參與者的錯誤與猶豫達到持平。那就是通用設計的成果，靠一次剪輯達成，而不是一個產品。
+
+同一種分野也貫穿生成式 AI 的使用，而且可能出現在同一個工具內部。在[[le-cunff-neurodivergent-students-genai-higher-ed-2027|一項 2027 年針對 24 名學生的出聲思考研究]]中，神經多樣參與者描述自己用 Copilot 節省閱讀時的精力，那是披著學習習慣外衣的調整措施，也把在對話串之間丟失位置描述成介面在為平台的架構向他們收費，那是設計上的毛病而不是學生自身的缺陷。一種用法落在哪一邊，是對產品的判斷，不是關於學生的事實。
 
 誠實的限制：那是同一項研究裡的 17 位 ADHD 學習者與 10 位非 ADHD 學習者，而這份文獻沒有任何東西告訴你，一個教室的結果能外推到多遠，或一位學生的需求何時特殊到需要個別安排。那個判斷留給你與無障礙辦公室。
 

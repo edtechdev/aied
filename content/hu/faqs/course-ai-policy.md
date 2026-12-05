@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ Egy kijelentés, amelyet átalakíthat:
 > **MI-használat ebben a kurzusban.** Szeretném, ha úgy hagyná el ezt a kurzust, hogy X-et maga is meg tudja csinálni, ezért X-et közvetlenül értékelem. A MI-t használhatja [engedélyezett használatok] céljára [feladatlista] esetében; nem használhatja [korlátozott használatok] céljára, mert azokat értékelem. Ha a munkája bármely pontján MI-t használ, mondja meg nekem [az egyetlen megnevezett hely, például egy bevallási sor minden beadásnál], mire használta, és illessze be a promptokat. A bevallás soha nem rontja a jegyét. A használat be nem vallása az, aminek következménye van. Ha bizonytalan, hogy egy használat megengedett-e, kérdezzen a beadás előtt, ne utána.
 
 Az utolsó mondat a döntési pontot a munka elé helyezi, és ez az egyetlen pont, ahol a kérdésre olcsó válaszolni.
+
+Az a mondat egyetlen sora többet tesz, mint amennyinek látszik. Egy kétsoros emlékeztető arról, hogy a generatív MI tutorálisan, ne válaszforrásként működjön, elég volt ahhoz, hogy egy féléves randomizált kísérletben 1 024 elsőéves programozó diák körében a tanulásorientált promptolást azonnal 8 százalékponttal, hat héttel később, a félév végi vizsgán pedig 6 százalékponttal növelje, gyakorlás, visszajelzés vagy ismétlő alkalom nélkül ([[xiao-brief-instruction-prompting-skills-2026|Xiao és mtsai., 2026]]). A nyereség abba a két összetevőbe esett, amelyet a mondat megnevez, a védőkorlátokba és a tutorálási protokollba, nem pedig szétoszlott a hat között, amelyet a vizsgálat pontoz. Két korlát jár vele: a mondat nem emelte a vizsgapontszámokat, és a hat összetevőt kifejezetten tanító útmutatás 39 és 51 pont között nyert. Tehát ezt a mondatot alsó szintként adja hozzá, nem a teljes beavatkozásként. Egy sort igényel, és eléri a teremben minden diákot, azokat is, akik soha nem kérdeznék meg, mit jelent a „tanulásért”.
 
 ## Tervezze meg a négy beszélgetést, mielőtt megtörténnek
 

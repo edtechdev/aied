@@ -10,7 +10,7 @@ research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,11 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+updated: "2026-12-04T18:40:00-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -78,6 +82,8 @@ Madarasa ya msingi sasa yana mapitio yake ya mawanda. [[gibson-neuro-inclusive-e
 Ubuni wa kijumla huondoa haja ya mwanafunzi kujitambulisha kama anayehitaji mpango maalum. Marekebisho yanahitaji hasa hilo, na unyanyapaa ni sehemu ya gharama. Kwa hivyo pale kizuizi kinapogundulika kuwa cha kushirikiwa, mabadiliko ya muundo ni ununuzi bora: yanawafikia wanafunzi wasiojitangaza kamwe.
 
 Tokeo la ugawaji ni mfano ulio wazi zaidi. Video iliyokatwa kuwa vipande vya maelekezo moja moja vyenye mapumziko yasiyobadilika iliboresha wanafunzi wote katika utafiti, si wale wenye ADHD pekee, na ikaweka makosa na kusitasita kwa washiriki wenye ADHD katika usawa. Hilo ni tokeo la ubuni wa kijumla, lililofikiwa kwa uhariri badala ya bidhaa.
+
+Mgawanyiko huo huo unapita katika matumizi ya AI ya kizazi, na unaweza kujitokeza ndani ya chombo kimoja. Katika [[le-cunff-neurodivergent-students-genai-higher-ed-2027|utafiti wa 2027 wa kufikiri kwa sauti na wanafunzi 24]] washiriki wenye utofauti wa neva walieleza kutumia Copilot ili kuokoa nguvu kwenye usomaji, yaani marekebisho yaliyovaa mavazi ya tabia ya kusoma, na walieleza kupoteza mahali pao kati ya nyuzi za mazungumzo kama jinsi kiolesura kinavyowatoza kwa usanifu wa jukwaa, ambayo ni hitilafu ya ubunifu, si upungufu. Upande ambao matumizi huangukia ni uamuzi kuhusu bidhaa, si ukweli kuhusu mwanafunzi.
 
 Mpaka wa uaminifu: hao ni wanafunzi 17 wenye ADHD na 10 wasio nao, katika utafiti mmoja, na hakuna chochote katika maandiko haya kinachokuambia jinsi ya kujumlisha kutoka tokeo la darasa moja, au ni lini hitaji la mwanafunzi linatofautiana vya kutosha kuhitaji mpango wa mtu mmoja. Uamuzi huo unabaki kwako na kwa ofisi ya ufikivu.
 

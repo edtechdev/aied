@@ -14,9 +14,9 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 contributors: [editor]
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -30,6 +30,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -118,6 +122,8 @@ Una dichiarazione che puoi adattare:
 > **L'uso dell'IA in questo corso.** Voglio che tu esca da questo corso capace di fare X da solo, quindi valuto X direttamente. Puoi usare l'IA per [usi permessi] su [elenco dei compiti]; non puoi usarla per [usi limitati], perché è quello che sto valutando. Se usi l'IA in qualsiasi punto del tuo lavoro, dimmi in [un unico posto indicato, per esempio una riga di dichiarazione su ogni elaborato] per cosa l'hai usata e incolla i prompt. Dichiararlo non abbasserà mai il tuo voto. Non dichiarare un uso è la cosa che comporta una conseguenza. Se non sei sicuro che un uso sia permesso, chiedimelo prima di consegnare, non dopo.
 
 Quell'ultima frase sposta il punto di decisione prima del lavoro, che è l'unico punto in cui la domanda è economica da rispondere.
+
+Una riga di quella dichiarazione fa più lavoro di quanto sembri. Un promemoria di due frasi sul fatto che l'IA generativa dovrebbe agire come tutor e non come fonte di risposte è bastato, in una sperimentazione randomizzata lunga un semestre con 1.024 studenti del primo anno di programmazione, ad aumentare il prompting orientato all'apprendimento di 8 punti percentuali subito e di 6 all'esame di fine semestre sei settimane dopo, senza pratica, feedback o sessione di rinforzo ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Il guadagno è caduto nelle due componenti che la frase nomina, guardrail e un protocollo di tutoring, invece di diffondersi sulle sei che lo studio valuta. Due limiti lo accompagnano: la dichiarazione non ha alzato i punteggi d'esame, e un'istruzione che insegnava esplicitamente le sei componenti ha guadagnato da 39 a 51 punti. Quindi aggiungi la frase come base, non come l'intero intervento. Costa una riga e raggiunge ogni studente in aula, compresi quelli che non chiederebbero mai cosa significa "per l'apprendimento".
 
 ## Pianifica le quattro conversazioni prima che accadano
 

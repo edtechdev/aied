@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Zadani obrazac koji preživljava susret sa stvarnim razredom: **učenik pokušav
 U praksi to znači tražiti početnu predikciju ili rješenje prije nego se pojavi ikakva pomoć i davati prednost pitanjima, naputcima, primjerima, protuargumentima i [[feedback|povratnim informacijama]] pred trenutačnim dovršavanjem. Sačuvajte [[productive-failure|produktivni neuspjeh]] ondje gdje služi učenju. Zahtijevajte provjeru tvrdnji koje nose posljedice, ugradite objašnjenje i [[learning-by-teaching|poučavanje unatrag]], te postupno povlačite potporu kako kompetencija raste. Zadržite dio rada bez AI-a kako bi učenici mogli kalibrirati što mogu sami.
 
 [[reducing-ai-misuse|Smanjenje zloupotrebe umjetne inteligencije]] preporučuje isti oblik: slijed „prvo misli, zatim AI, pa promisli“, s namjernim kontrolnim točkama procjene.
+
+## Oblikujte za pitanje koje student postavlja
+
+Tutor koji odgovara još nije tutor kojemu se postavljaju pitanja. U 112 spontanih pitanja 18 studenata koji su radili s LLM tutorom iz termodinamike, pitanja koja su pratila najdublji dijalog bila su potezi praćenja, provjere vlastitog razumijevanja usred rješavanja, koja su činila 11 od 13 odgovora na najvišoj razini prihvaćanja, dok su retrospektivna evaluacijska pitanja bila rijetka (7 od 112) i nikada nisu dosegnula tu razinu ([[kim-student-questioning-physics-tutoring-2026|Kim i Jho, 2026.]]). Iz toga slijede dvije dizajnerske lekcije. Najčešće pitanje odnosilo se na uvjete zadatka, a ne na njegovo izvođenje (32,1%), pa zadatak koji studente obvezuje na pretpostavke daje praćenju mjesto na kojem se može dogoditi. I budući da 318 od 648 zabilježenih interakcija nije sadržavalo nijedno studentsko pitanje, a tri studenta proizvela su 58% pitanja vezanih uz zadatak, samo dopuštanje pitanja doseže već angažiranu manjinu: tutor ga mora pozvati, na mjestu odluke prije puta rješenja ili nakon netočnog pokušaja.
 
 ## Imenujte način rada za koji oblikujete
 

@@ -1,7 +1,7 @@
 ---
 title: "Yaya Zan Rubuta Manufar AI ta Kwas kuma in Sanar da Ɗalibai?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/course-ai-policy"
 source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
@@ -23,7 +23,12 @@ ai_assist:
     role: translation
     date: "2026-12-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 ---
+
 *Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna.*
 
 Makonni uku kafin fara zango, samfurin manhajar karatu yana da layi don "manufar AI" kuma a halin yanzu yana cewa: duba dokokin ingancin ilimi na jamiʼa. Ko kuma kwas na wani abokin aikinka ya dawo da jerin ayyukan da babu wanda yake tunanin an rubuta su a cikin ɗakin, sannan taron shirin ranar Alhamis ya ƙare da buƙatar kowane kwas ya bayyana matsayinsa a rubuce. Ko kuma an riga an rubuta manufar kuma lokacin yin alama yana nuna maka waɗanne jumloli ne za ka iya aiwatarwa da gaske.

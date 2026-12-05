@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ Lausuma, jota voit soveltaa:
 > **Tekoälyn käyttö tällä kurssilla.** Haluan, että lähdet tältä kurssilta osaten tehdä X:n itse, joten arvioin X:ää suoraan. Saat käyttää tekoälyä [sallitut käytöt] tehtävissä [tehtävälista]; et saa käyttää sitä [rajoitetut käytöt], koska juuri niitä arvioin. Jos käytät tekoälyä missä tahansa työsi vaiheessa, kerro minulle [yksi nimetty paikka, esimerkiksi ilmoitusrivi jokaisessa palautuksessa], mihin käytit sitä, ja liitä kehotteet mukaan. Ilmoittaminen ei koskaan laske arvosanaasi. Käytön ilmoittamatta jättäminen on se, josta seuraa seuraus. Jos olet epävarma, onko jokin käyttö sallittua, kysy minulta ennen palauttamista, ei jälkeen.
 
 Tuon viimeisen lauseen ansiosta päätöskohta siirtyy ennen työtä, ja vain siinä kohdassa kysymykseen on halpa vastata.
+
+Yksi lause tuossa kannanotossa tekee enemmän työtä kuin miltä näyttää. Kahden lauseen muistutus siitä, että generatiivisen tekoälyn pitäisi toimia ohjaajana eikä vastauslähteenä, riitti lukukauden mittaiseen satunnaistettuun kokeeseen 1 024 ensimmäisen vuoden ohjelmointiopiskelijan kanssa nostamaan oppimissuuntautunutta kehottamista 8 prosenttiyksikköä heti ja 6 prosenttiyksikköä lukukauden lopun kokeessa kuusi viikkoa myöhemmin, ilman harjoitusta, palautetta tai tehostusistuntoa ([[xiao-brief-instruction-prompting-skills-2026|Xiao ym., 2026]]). Hyöty osui kahteen komponenttiin, jotka lause nimeää, suojakaiteisiin ja ohjausprotokollaan, eikä levittäytynyt niihin kuuteen, joita tutkimus pisteyttää. Mukana tulee kaksi rajaa: kannanotto ei nostanut koearvosanoja, ja opetus, joka opetti kuusi komponenttia nimenomaisesti, tuotti 39:stä 51:een pistettä. Lisää siis lause lattiana, ei koko interventiona. Se maksaa yhden rivin ja tavoittaa jokaisen luokassa olevan opiskelijan, myös ne, jotka eivät koskaan olisi kysyneet, mitä "oppimista varten" tarkoittaa.
 
 ## Suunnittele neljä keskustelua ennen kuin ne tapahtuvat
 

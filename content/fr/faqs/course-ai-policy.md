@@ -1,7 +1,7 @@
 ---
 title: "Comment rédiger une politique d'usage de l'IA pour un cours et la communiquer aux étudiants ?"
 created: "2026-09-22T19:16:30-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -12,7 +12,7 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -32,6 +32,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
@@ -122,6 +126,8 @@ Une déclaration que vous pouvez adapter :
 > **L'usage de l'IA dans ce cours.** Je veux que vous quittiez ce cours capables de faire X vous-mêmes, c'est pourquoi j'évalue X directement. Vous pouvez utiliser l'IA pour [usages permis] sur [liste des tâches] ; vous ne pouvez pas l'utiliser pour [usages restreints], parce que c'est ce que je note. Si vous utilisez l'IA quelque part dans votre travail, dites-moi dans [lieu unique nommé, par exemple une ligne de divulgation sur chaque travail remis] à quoi vous l'avez utilisée et collez les prompts. Le déclarer ne baissera jamais votre note. C'est de ne pas déclarer un usage qui entraîne une conséquence. Si vous ne savez pas si un usage est permis, demandez-moi avant de remettre, pas après.
 
 Cette dernière phrase déplace le point de décision avant le travail, qui est le seul moment où la question est peu coûteuse à trancher.
+
+Une ligne de cette déclaration fait plus de travail qu'il n'y paraît. Un rappel de deux phrases indiquant que l'IA générative doit servir de tuteur plutôt que de source de réponses a suffi, dans un essai randomisé d'un semestre auprès de 1 024 étudiants de première année en programmation, à augmenter de 8 points de pourcentage la sollicitation orientée vers l'apprentissage immédiatement et de 6 points à l'examen de fin de semestre six semaines plus tard, sans exercice, rétroaction ni séance de renforcement ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Le gain s'est logé dans les deux composantes que la phrase nomme, les garde-fous et un protocole de tutorat, plutôt que de se répartir sur les six que l'étude évalue. Deux limites l'accompagnent : la déclaration n'a pas augmenté les notes d'examen, et un enseignement qui portait explicitement sur les six composantes a gagné de 39 à 51 points. Ajoutez donc la phrase comme un plancher, non comme l'intervention entière. Elle coûte une ligne et atteint chaque étudiant de la salle, y compris ceux qui n'auraient jamais demandé ce que signifie "pour apprendre".
 
 ## Prévoyez les quatre conversations avant qu'elles n'aient lieu
 

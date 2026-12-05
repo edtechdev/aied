@@ -1,7 +1,7 @@
 ---
 title: "コース AI 方針をどう書き、どう学生に伝えるか？"
 created: "2026-10-10T22:54:48-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
 weight: 70
@@ -15,7 +15,7 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -114,6 +118,8 @@ Chirikovが見出した学問分野と課題による実質的なばらつきは
 > **この科目でのAI利用。** 私はあなたがこの科目を終えるときにXを自分でできるようになっていてほしいので、Xを直接評価します。AIは[許可される利用]を[課題リスト]で使ってかまいません。[制限される利用]には使えません。そこが私の評価するところだからです。作業のどこかでAIを使ったら、[申告のための単一の場所、たとえば各提出物の申告欄]で、何に使ったかとプロンプトを貼って教えてください。申告することが成績を下げることは決してありません。申告しないことが結果を伴うことです。ある利用が許されるか分からないときは、提出した後ではなく前に私に聞いてください。
 
 その最後の一文は、判断の時点を作業の前に移します。質問に安く答えられるのは、そこだけです。
+
+その声明の1行は、見た目以上の働きをしています。生成AIは答えの供給源ではなくチューターとして振る舞うべきだという2文の注意書きだけで、1,024名の初年次プログラミング学生を対象とした半期にわたるランダム化比較試験において、学習志向のプロンプトが直後に8パーセントポイント、6週間後の学期末試験では6パーセントポイント増えました。しかも練習もフィードバックも追加セッションもありません（[[xiao-brief-instruction-prompting-skills-2026|Xiao ら、2026]]）。利得は、その文が名指しする2つの要素、ガードレールとチュータリング・プロトコルに現れ、研究が採点する6つの要素全体には広がりませんでした。2つの限界が伴います。声明は試験の得点を上げませんでしたし、6つの要素を明示的に教えた指導は39から51ポイントを得ました。ですから、その文は介入の全体ではなく下限として加えてください。1行のコストで、教室のすべての学生に届きます。「学習のため」とは何かを決して尋ねない学生にも。
 
 ## 4つの会話を事前に計画する
 

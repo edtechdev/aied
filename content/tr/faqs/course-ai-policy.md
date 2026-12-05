@@ -1,7 +1,7 @@
 ---
 title: "Bir Kurs YZ Politikası Nasıl Yazılır ve Öğrencilere Nasıl Duyurulur?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
 weight: 70
@@ -15,7 +15,7 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -30,6 +30,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -118,6 +122,8 @@ Uyarlayabileceğiniz bir ifade:
 > **Bu derste YZ kullanımı.** Bu dersten X'i kendi başınıza yapabilir olarak çıkmanızı istiyorum, bu yüzden X'i doğrudan değerlendiriyorum. [görev listesi] üzerinde [izin verilen kullanımlar] için YZ kullanabilirsiniz; [kısıtlı kullanımlar] için kullanamazsınız, çünkü notlandırdığım şey onlar. Çalışmanızın herhangi bir yerinde YZ kullanırsanız, [her teslimde bir beyan satırı gibi tek bir adlandırılmış yer] bana ne için kullandığınızı söyleyin ve istemleri yapıştırın. Beyan etmek notunuzu asla düşürmez. Bir kullanımı beyan etmemek, sonuç doğuran şeydir. Bir kullanımın izinli olup olmadığından emin değilseniz, teslim ettikten sonra değil önce bana sorun.
 
 Bu son cümle karar noktasını işten önceye taşır; sorunun yanıtlanmasının ucuz olduğu tek nokta orasıdır.
+
+Bu ifadedeki bir satır, göründüğünden fazla iş yapıyor. GenAI'nin cevap kaynağı değil özel ders veren bir öğretmen gibi davranması gerektiğini söyleyen iki cümlelik bir hatırlatma, 1.024 birinci sınıf programlama öğrencisiyle dönem boyu süren rastgele bir denemede, hiçbir alıştırma, geri bildirim ya da pekiştirme oturumu olmadan, öğrenmeye yönelik istem kullanımını hemen 8 puan, altı hafta sonraki dönem sonu sınavında ise 6 puan artırmaya yetti ([[xiao-brief-instruction-prompting-skills-2026|Xiao ve arkadaşları, 2026]]). Kazanç, çalışmanın puanladığı altı bileşene yayılmak yerine cümlenin adlandırdığı iki bileşene, yani koruma kurallarına ve bir özel ders protokolüne yerleşti. Bununla birlikte iki sınır var: ifade sınav puanlarını artırmadı ve altı bileşeni açıkça öğreten eğitim 39 ila 51 puan kazandırdı. Öyleyse cümleyi müdahalenin tamamı olarak değil bir taban olarak ekleyin. Bir satıra mal olur ve sınıftaki her öğrenciye ulaşır, "öğrenme için" ne demek diye hiç sormayacak olanlara bile.
 
 ## Dört konuşmayı olmadan önce planlayın
 

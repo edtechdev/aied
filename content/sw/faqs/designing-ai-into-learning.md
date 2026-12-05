@@ -1,7 +1,7 @@
 ---
 title: "AI Inapaswa Kubuniwa Je Katika Uzoefu wa Kujifunza?"
 created: "2026-10-13T10:05:00-04:00"
-updated: "2026-11-29T03:40:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_videos: [ai-adapted-learning-designer]
@@ -11,7 +11,7 @@ audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -30,6 +30,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -66,6 +70,10 @@ Mpango chaguo-msingi unaostahimili kukutana na darasa halisi: **mwanafunzi anaja
 Kivitendo hiyo inamaanisha kuomba utabiri au suluhisho la awali kabla msaada wowote haujatokea, na kupendelea maswali, vidokezo, mifano, hoja pinzani na [[feedback|maoni]] badala ya kukamilisha papo hapo. Hifadhi [[productive-failure|kushindwa kwa tija]] pale kunaposaidia kujifunza. Hitaji uthibitishaji wa madai yenye matokeo makubwa, jenga maelezo na [[learning-by-teaching|kufundisha-kurudia]], na punguza msaada uwezo unapokua. Hifadhi kazi isiyo na AI ili wanafunzi waweze kusawazisha kile wanachoweza kufanya peke yao.
 
 Muhtasari wa [[reducing-ai-misuse|Kupunguza Matumizi Mabaya ya AI]] unapendekeza umbo hilo hilo kama mfululizo wa fikiri kwanza, AI baadaye, tafakari, pamoja na vituo vya ukaguzi vya tathmini kwa makusudi.
+
+## Buni kwa ajili ya swali ambalo mwanafunzi anauliza
+
+Mwalimu wa ziada anayejibu bado si mwalimu wa ziada anayeulizwa. Katika maswali 112 ya hiari kutoka kwa wanafunzi 18 wa shahada ya kwanza waliokuwa wakifanya kazi na mwalimu wa ziada wa LLM katika termodinamika, maswali yaliyoambatana na mazungumzo ya kina zaidi yalikuwa hatua za ufuatiliaji, yaani ukaguzi wa uelewa wa mtu mwenyewe katikati ya suluhisho, na yalichangia majibu 11 kati ya 13 katika kiwango cha juu zaidi cha upokeaji, wakati maswali ya tathmini ya nyuma yalikuwa machache (7 kati ya 112) na hayakuwahi kufikia kiwango hicho ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). Masomo mawili ya ubunifu yanafuata. Swali la kawaida zaidi lilihusu masharti ya tatizo badala ya utekelezaji wake (32.1%), kwa hivyo kazi inayowafanya wanafunzi wajitolee kwa mawazo husaidia ufuatiliaji kupata mahali pa kutokea. Na kwa sababu mwingiliano 318 kati ya 648 uliorekodiwa haukuwa na swali lolote la mwanafunzi, huku wanafunzi watatu wakitoa 58% ya yale yanayohusiana na tatizo, kuruhusu tu kuuliza kunafikia wachache waliokwisha jishughulisha: mwalimu wa ziada anapaswa kuialika, katika hatua ya uamuzi kabla ya njia ya suluhisho au baada ya jaribio lisilo sahihi.
 
 ## Taja hali unayoiunda kwa ajili yake
 

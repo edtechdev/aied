@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
-created: "2026-12-04T16:30:00-05:00"
-updated: "2026-12-04T16:30:00-05:00"
+created: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-04T10:43:15-05:00"
 translation_of: "resources/skillnet"
 source_updated: "2026-12-04T10:43:15-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
@@ -24,7 +24,7 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
-    date: "2026-12-04"
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 *Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna.*

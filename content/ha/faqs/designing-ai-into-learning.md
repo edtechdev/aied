@@ -1,7 +1,7 @@
 ---
 title: "Yaya Ya Kamata a Tsara AI Cikin Ƙwarewar Koyo?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/designing-ai-into-learning"
 source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
@@ -19,7 +19,12 @@ ai_assist:
     role: translation
     date: "2026-12-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 ---
+
 *Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna.*
 
 A cikin shacin modul ɗin kwas akwai layi da ke cewa “aikin AI” kuma babu wanda zai iya faɗin abin da yake maye gurbinsa. Ko kuma wani malami ya nemi a ƙara [[conversational-ai|chatbot]] a wani kwas da ke aiki tuni, kuma aikinka shi ne ka sanya shi ba tare da ka lalata ɓangaren da ya sa kwas ɗin yin aiki ba.

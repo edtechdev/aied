@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ Oświadczenie do adaptacji:
 > **Korzystanie z SI na tym kursie.** Celem jest, by po ukończeniu kursu student potrafił X samodzielnie, dlatego X jest oceniane bezpośrednio. SI można wykorzystać do [dozwolone użycia] przy [lista zadań]; nie można jej wykorzystać do [ograniczone użycia], bo to jest oceniane. Jeśli SI zostanie użyta w jakimkolwiek miejscu pracy, należy wskazać w [jedno nazwane miejsce, np. wiersz ujawnienia przy każdej pracy], do czego jej użyto, i wkleić prompty. Ujawnienie nigdy nie obniży oceny. Konsekwencję niesie brak ujawnienia użycia. W razie wątpliwości, czy użycie jest dozwolone, należy zapytać przed oddaniem pracy, a nie po.
 
 To ostatnie zdanie przenosi punkt decyzyjny przed wykonanie pracy, czyli w jedyne miejsce, w którym pytanie jest tanie w odpowiedzi.
+
+Jedno zdanie w tym oświadczeniu robi więcej, niż się wydaje. Dwuzdaniowe przypomnienie, że generatywna SI ma działać jak tutor, a nie jak źródło odpowiedzi, wystarczyło w trwającym semestr randomizowanym badaniu z 1024 studentami pierwszego roku programowania, by natychmiast podnieść promptowanie zorientowane na uczenie się o 8 punktów procentowych, a o 6 na egzaminie końcowym sześć tygodni później, bez ćwiczeń, informacji zwrotnej ani sesji utrwalającej ([[xiao-brief-instruction-prompting-skills-2026|Xiao i in., 2026]]). Zysk trafił do dwóch składników wymienionych w zdaniu, czyli barier ochronnych i protokołu tutorskiego, a nie rozłożył się na sześć, które punktuje badanie. Towarzyszą temu dwie granice: oświadczenie nie podniosło wyników egzaminu, a instrukcja, która uczyła sześciu składników wprost, dała 39 do 51 punktów. Dodaj więc to zdanie jako dolną granicę, a nie jako całą interwencję. Kosztuje jedną linijkę i dociera do każdego studenta w sali, także do tych, którzy nigdy nie zapytaliby, co znaczy „dla uczenia się”.
 
 ## Zaplanować cztery rozmowy, zanim się zdarzą
 

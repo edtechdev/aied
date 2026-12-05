@@ -1,9 +1,9 @@
 ---
 title: "Bagaimanakah AI Patut Direka Bentuk ke Dalam Pengalaman Pembelajaran?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/designing-ai-into-learning"
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -54,6 +58,10 @@ Corak lalai yang bertahan apabila berhadapan dengan kelas sebenar: **pelajar men
 Dalam amalan, itu bermakna meminta ramalan atau penyelesaian awal sebelum sebarang bantuan muncul, dan mengutamakan soalan, petunjuk, contoh, hujah balas dan [[feedback|maklum balas]] berbanding penyelesaian segera. Kekalkan [[productive-failure|kegagalan produktif]] di tempat ia menyumbang kepada pembelajaran. Wajibkan pengesahan bagi dakwaan yang penting akibatnya, bina penjelasan dan [[learning-by-teaching|pengajaran semula]], dan pudarkan sokongan itu apabila kecekapan bertambah. Kekalkan sedikit kerja tanpa AI supaya pelajar dapat mengkalibrasi apa yang boleh mereka lakukan seorang diri.
 
 Sintesis [[reducing-ai-misuse|Mengurangkan Penyalahgunaan AI]] mengesyorkan bentuk yang sama sebagai urutan fikir dahulu, AI kedua, renung kemudian dengan titik semak penilaian yang disengajakan.
+
+## Reka bentuk untuk soalan yang ditanya oleh pelajar
+
+Tutor yang menjawab belum lagi tutor yang ditanya. Dalam 112 soalan spontan daripada 18 pelajar sarjana muda yang bekerja dengan tutor LLM dalam termodinamik, soalan yang mengiringi dialog paling mendalam ialah gerakan pemantauan, iaitu semakan terhadap kefahaman sendiri di tengah-tengah penyelesaian, yang menyumbang 11 daripada 13 respons pada tahap pengambilan tertinggi, manakala soalan penilaian retrospektif jarang berlaku (7 daripada 112) dan tidak pernah mencapai tahap itu ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). Dua pelajaran reka bentuk menyusul. Soalan paling biasa menyentuh syarat masalah dan bukan pelaksanaannya (32.1%), jadi tugasan yang memaksa pelajar komited kepada andaian memberi ruang untuk pemantauan berlaku. Dan kerana 318 daripada 648 interaksi yang direkodkan tidak mengandungi soalan pelajar langsung, dengan tiga pelajar menghasilkan 58% daripada soalan berkaitan masalah, membenarkan penyiasatan sahaja hanya sampai kepada minoriti yang sudah terlibat: tutor mesti menjemputnya, pada titik keputusan sebelum laluan penyelesaian atau selepas percubaan yang salah.
 
 ## Namakan mod yang anda reka bentuk
 

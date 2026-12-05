@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ Izjava koju možete prilagoditi:
 > **Upotreba umjetne inteligencije na ovom kolegiju.** Želim da s ovog kolegija izađete sposobni sami učiniti X, zato X ocjenjujem izravno. Umjetnu inteligenciju smijete rabiti za [dopuštene upotrebe] na [popis zadataka]; ne smijete ju rabiti za [ograničene upotrebe], jer upravo to ocjenjujem. Ako umjetnu inteligenciju rabite bilo gdje u svojem radu, recite mi na [jedno imenovano mjesto, poput retka za izjavu uz svaki predani rad] za što ste ju rabili i zalijepite upite. Prijava nikada neće sniziti vašu ocjenu. Neprijavljivanje upotrebe ono je što nosi posljedicu. Ako niste sigurni je li neka upotreba dopuštena, pitajte me prije predaje, a ne poslije.
 
 Ta posljednja rečenica pomiče točku odluke prije rada, a to je jedina točka na kojoj je na pitanje jeftino odgovoriti.
+
+Jedan redak u toj izjavi radi više nego što se čini. Podsjetnik od dvije rečenice da generativna umjetna inteligencija treba djelovati kao tutor, a ne kao izvor odgovora, bio je dovoljan da u semestralnom randomiziranom pokusu s 1.024 studenta prve godine programiranja odmah podigne promptanje usmjereno na učenje za 8 postotnih bodova, a na ispitu na kraju semestra šest tjedana kasnije za 6, bez ikakve vježbe, povratne informacije ili dodatnog susreta ([[xiao-brief-instruction-prompting-skills-2026|Xiao i suradnici, 2026.]]). Dobitak je pao na dvije sastavnice koje rečenica imenuje, zaštitne ograde i protokol podučavanja, a ne raširio se na šest koje studija boduje. Uz to idu dvije granice: izjava nije podigla rezultate ispita, a pouka koja je izričito poučavala šest sastavnica dobila je 39 do 51 bod. Zato tu rečenicu dodajte kao donju granicu, a ne kao cijelu intervenciju. Košta jedan redak i doseže svakog studenta u sobi, uključujući one koji nikada ne bi pitali što znači „za učenje“.
 
 ## Ispišite četiri razgovora prije nego se dogode
 

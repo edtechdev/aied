@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Oletuskuvio, joka kestää kosketuksen todellisen luokan kanssa: **oppija yritt�
 Käytännössä se tarkoittaa alustavan ennustuksen tai ratkaisun pyytämistä ennen kuin apua ilmaantuu, ja kysymysten, vihjeiden, esimerkkien, vasta-argumenttien ja [[feedback|palautteen]] suosimista välitöntä valmiiksi saattamista vastaan. Säilytä [[productive-failure|tuottava epäonnistuminen]] siellä, missä se palvelee oppimista. Vaadi seurauksellisten väitteiden varmistaminen, rakenna sisään selitys ja [[learning-by-teaching|opettamalla oppiminen]] -vaihe ja häivytä tuki osaamisen kasvaessa. Pidä osa työstä tekoälyvapaana, jotta oppijat voivat kalibroida, mitä he osaavat yksin.
 
 [[reducing-ai-misuse|Reducing AI Misuse]] -synteesi suosittaa samaa muotoa: ajattele ensin, tekoäly toiseksi, reflektoi, tarkoituksellisine arviointitarkistuspisteineen.
+
+## Suunnittele sitä kysymystä varten, jonka opiskelija esittää
+
+Vastaava ohjaaja ei ole vielä ohjaaja, jolta kysytään. 112:ssa spontaanissa kysymyksessä 18 kandiopiskelijalta, jotka työskentelivät tekoälyohjaajan kanssa termodynamiikassa, syvintä vuoropuhelua seurasivat seurantaliikkeet, eli oman ymmärryksen tarkistukset kesken ratkaisun, ja ne kattoivat 11 niistä 13 vastauksesta korkeimmalla omaksumisen tasolla, kun taas taannehtivat arviointikysymykset olivat harvinaisia (7 kysymystä 112:sta) eivätkä koskaan yltäneet sille ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). Siitä seuraa kaksi suunnittelun opetusta. Yleisin kysymys koski ongelman ehtoja eikä sen suorittamista (32,1%), joten tehtävä, joka saa opiskelijat sitoutumaan oletuksiin, antaa seurannalle paikan tapahtua. Ja koska 318:ssa 648 kirjatusta vuorovaikutuksesta ei ollut lainkaan opiskelijan kysymystä, ja kolme opiskelijaa tuotti 58% ongelmaan liittyvistä kysymyksistä, pelkkä kysymisen salliminen tavoittaa jo sitoutuneen vähemmistön: ohjaajan on kutsuttava se esiin päätöskohdassa ennen ratkaisupolkua tai väärän yrityksen jälkeen.
 
 ## Nimeä tila, jota varten suunnittelet
 

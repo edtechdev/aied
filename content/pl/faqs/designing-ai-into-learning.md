@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Domyślny wzorzec, który wytrzymuje kontakt z realnymi zajęciami: **próba ucz
 W praktyce oznacza to proszenie o wstępną prognozę lub rozwiązanie, zanim pojawi się jakakolwiek pomoc, i przedkładanie pytań, podpowiedzi, przykładów, kontrargumentów i [[feedback|informacji zwrotnej]] nad natychmiastowe wykonanie zadania. Warto zachować [[productive-failure|produktywną porażkę]] tam, gdzie służy ona uczeniu się. Trzeba wymagać weryfikacji twierdzeń, które mają konsekwencje, wbudować wyjaśnianie i [[learning-by-teaching|uczenie przez nauczanie]], a wsparcie wycofywać w miarę wzrostu kompetencji. Warto też zostawić trochę pracy bez SI, żeby uczący się mogli skalibrować to, co potrafią sami.
 
 Synteza [[reducing-ai-misuse|Ograniczanie niewłaściwego użycia SI]] zaleca ten sam kształt: najpierw myślenie, potem SI, potem refleksja, z celowymi punktami kontrolnymi oceny.
+
+## Projektuj pod pytanie, które zadaje student
+
+Tutor, który odpowiada, nie jest jeszcze tutorem, o którego się pyta. W 112 spontanicznych pytaniach od 18 studentów studiów licencjackich pracujących z tutorem opartym na LLM na termodynamice pytania towarzyszące najgłębszemu dialogowi były ruchami monitorowania, czyli sprawdzaniem własnego rozumienia w trakcie rozwiązania, i stanowiły 11 z 13 odpowiedzi na najwyższym poziomie przejęcia, podczas gdy pytania o retrospektywną ocenę były rzadkie (7 z 112) i nigdy tego poziomu nie osiągnęły ([[kim-student-questioning-physics-tutoring-2026|Kim i Jho, 2026]]). Wynikają z tego dwie lekcje projektowe. Najczęstsze pytanie dotyczyło warunków zadania, a nie jego wykonania (32,1%), więc zadanie, które zmusza studentów do zadeklarowania założeń, daje monitorowaniu miejsce, by się wydarzyło. A ponieważ 318 z 648 zalogowanych interakcji nie zawierało żadnego pytania studenta, przy czym trzej studenci wytworzyli 58% pytań związanych z problemem, samo pozwolenie na dociekanie dociera do już zaangażowanej mniejszości: tutor musi zapraszać do niego w punkcie decyzyjnym przed ścieżką rozwiązania albo po błędnej próbie.
 
 ## Nazwać tryb, dla którego się projektuje
 

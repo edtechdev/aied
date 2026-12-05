@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -19,13 +19,17 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 ---
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
 De voorzieningenbrief noemt een student, een cursus en een hulpmiddel waarvan u nog nooit hebt gehoord. Of een student heeft redelijkerwijs gevraagd of hij zijn spraak-naar-tekstsoftware mag blijven gebruiken in een tentamen met tijdslimiet, en uw AI-regel voor de cursus zegt: geen AI van welke aard dan ook. Of het bureau voor toegankelijkheid wil vrijdag een antwoord op de vraag of er een leeshulpmiddel moet worden gelicentieerd, en het bewijs van de leverancier is een testimonial van een andere campus.
 
-Het antwoord dat alle drie overleeft: begin bij de drempel die de taak opwerpt, gebruik de hulpmiddelen die werkelijk zijn gemeten, en onderwijs alles wat u invoert. Twee regels wegen zwaarder dan elke productkeuze. Benoem transcriptie en OCR in uw AI-beleid als voorzieningen op zichzelf, en geef de opdracht structuur in plaats van studenten te vragen die af te leiden. Wees nuchter over het bewijs: het sterkste cijfer op deze pagina komt uit settings in het speciaal onderwijs van primair en voortgezet onderwijs, met grotendeels AI van vóór het generatieve tijdperk, en de literatuur over hoger onderwijs is een kaart van wat er is geprobeerd.
+Het antwoord dat alle drie overleeft: begin bij de drempel die de taak opwerpt, gebruik de hulpmiddelen die werkelijk zijn gemeten, en onderwijs alles wat u invoert. Twee regels wegen zwaarder dan elke productkeuze. Benoem transcriptie en OCR in uw AI-beleid als voorzieningen op zichzelf, en geef de opdracht structuur in plaats van studenten te vragen die af te leiden. Wees nuchter over het bewijs: het sterkste cijfer komt uit settings in het speciaal onderwijs van primair en voortgezet onderwijs, met grotendeels AI van vóór het generatieve tijdperk, en de literatuur over hoger onderwijs is een kaart van wat er is geprobeerd.
 
 ## De korte versie
 
@@ -51,11 +55,11 @@ Dezelfde waarschuwing geldt voor groepsstatistieken. [[differential-effects-acro
 
 ## Gebruik wat is gemeten, en lees het label
 
-Het sterkste [[quantitative-research|kwantitatieve]] resultaat op deze pagina is ook het meest algemene, en het komt met beperkingen die u in de aankoopbeslissing moet meenemen.
+Het sterkste [[quantitative-research|kwantitatieve]] resultaat is ook het meest algemene, en het komt met beperkingen die u in de aankoopbeslissing moet meenemen.
 
 [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu en Peng (2024)]] synthetiseerden 29 (quasi-)experimentele studies naar AI-gebaseerde interventies voor [[inclusive-learning|studenten met een beperking]]: 239 effectgroottes uit 41 onafhankelijke samples, een statistisch significant middelgroot algemeen effect op leeruitkomsten van Hedges' g = 0,588 (95% CI [0,349, 0,826], p < 0,01), en grote heterogeniteit tussen studies. Academische prestatie was de grootste subgroep van uitkomsten (k = 80, g = 0,929) en sociaal-emotionele vaardigheden de kleinste (k = 144, g = 0,382). Computersoftware, dat wil zeggen [[speech-and-voice-technologies|spraakherkenning]], expertsystemen en [[intelligent-tutoring|intelligente tutorsystemen]], presteerde sterk (k = 74, g = 0,959) en [[educational-robotics|robots]] matig (k = 144, g = 0,509), terwijl intelligente VR (g = 0,528) niet significant was. Er was publicatiebias (Egger's β = 2,837, p < 0,001); trim-and-fill bracht de schatting terug tot g = 0,269, nog steeds significant.
 
-Elke studie betrof primair of voortgezet onderwijs. 96,6% gebruikte stapsgewijze instructie in settings van speciaal onderwijs of klinische settings, en de meeste gebruikten oudere regelgebaseerde AI in plaats van [[generative-ai|generatieve AI]]. Dat ondersteunt voorzichtig gebruik van gestructureerde onderwijssoftware. Het is niet overdraagbaar naar een algemene chatbot, en doen alsof dat wel zo is, is de duurste fout die op deze pagina te maken is.
+Elke studie betrof primair of voortgezet onderwijs. 96,6% gebruikte stapsgewijze instructie in settings van speciaal onderwijs of klinische settings, en de meeste gebruikten oudere regelgebaseerde AI in plaats van [[generative-ai|generatieve AI]]. Dat ondersteunt voorzichtig gebruik van gestructureerde onderwijssoftware. Het is niet overdraagbaar naar een algemene chatbot, en doen alsof dat wel zo is, is de duurste fout die te maken is.
 
 Drie kleinere resultaten laten zien wat één hulpmiddel kan doen wanneer de drempel smal is. Elk werd getest bij een handvol lerenden, dus behandel ze als goedkope, omkeerbare experimenten in plaats van als infrastructuur.
 
@@ -75,6 +79,8 @@ Universeel ontwerp haalt de noodzaak weg dat een student zichzelf moet identific
 
 Het segmenteringsresultaat is het duidelijkste geval. Een video in brokken met één instructie en vaste pauzes verbeterde alle lerenden in de studie, niet alleen degenen met ADHD, en bracht de fouten en aarzelingen van de ADHD-deelnemers op hetzelfde niveau. Dat is de uitkomst van universeel ontwerp, bereikt met een montage in plaats van een product.
 
+Diezelfde splitsing loopt door generatief AI-gebruik, en ze kan binnen één hulpmiddel opduiken. In [[le-cunff-neurodivergent-students-genai-higher-ed-2027|een think-aloudonderzoek uit 2027 onder 24 studenten]] beschreven neurodivergente deelnemers dat ze Copilot gebruikten om energie te sparen bij het lezen, een voorziening in het kostuum van een studeergewoonte, en beschreven ze dat ze hun plaats kwijtraakten tussen gespreksdraden als de interface die hun de architectuur van het platform in rekening brengt, wat een ontwerpdefect is en geen tekort. Aan welke kant een gebruik valt, is een beslissing over het product, niet een feit over de student.
+
 De eerlijke grens: dat zijn 17 lerenden met ADHD en 10 zonder, in één studie, en niets in deze literatuur vertelt u hoe ver u van één klasresultaat mag generaliseren, of wanneer de behoefte van een student zo afwijkend is dat een individuele regeling nodig is. Dat oordeel blijft bij u en bij het bureau voor toegankelijkheid.
 
 ## Onderwijs het hulpmiddel, en zet iemands naam bij dat onderwijs
@@ -83,7 +89,7 @@ Het gedocumenteerde falen is een voorziening die zonder instructie wordt verstre
 
 Twee dingen maken dat falen waarschijnlijk, en beide zijn institutioneel. [[shin-ai-policies-sld-2026|Shin et al. (2026)]] gebruikten LLM-gebaseerde topicmodellering en twee rondes Delphi-enquêtes met 17 experts over 12 Amerikaanse [[educational-policy-ai|beleidsdocumenten]] over AI in het onderwijs uit 2015 tot 2025. De opleiding van onderwijsprofessionals is één van hun vijf gevalideerde thema's, met 4 van de 36 items, en de experts rangschikten de versterking van studenten en [[ai-literacy|AI-geletterdheid]] als meest essentieel: deze studenten moeten leren AI verantwoord en zelfstandig te gebruiken, waarbij het waken tegen overmatige afhankelijkheid als deel van dezelfde vaardigheid wordt onderwezen. De auteurs van [[ludia-udl-ai-thought-partner-2026|LUDIA]] noemen de belemmering de “kloof tussen weten en doen”: begeleiding bestaat in overvloed, is in algemene termen geschreven, en een drempel is altijd specifiek voor dit lokaal, deze week.
 
-Wat deze pagina u niet kan geven, is een trainingsprotocol. Er bestaan geen formele evidence-based richtlijnen om docenten of gezinnen te helpen AI voor deze lerenden te implementeren, dus de hoeveelheid instructie, de volgorde ervan en wie die geeft, zijn oordeelsvragen. De rechtspraak legt de ondergrens vast in plaats van de standaard: de student moet uiteindelijk het ding kunnen, en iemand moet verantwoordelijk zijn om hem daar te krijgen.
+Wat het bewijs u niet kan geven, is een trainingsprotocol. Er bestaan geen formele evidence-based richtlijnen om docenten of gezinnen te helpen AI voor deze lerenden te implementeren, dus de hoeveelheid instructie, de volgorde ervan en wie die geeft, zijn oordeelsvragen. De rechtspraak legt de ondergrens vast in plaats van de standaard: de student moet uiteindelijk het ding kunnen, en iemand moet verantwoordelijk zijn om hem daar te krijgen.
 
 ## Schrijf transcriptie en OCR met naam in de AI-regel
 
@@ -91,7 +97,7 @@ Wat deze pagina u niet kan geven, is een trainingsprotocol. Er bestaan geen form
 
 Een regel die als “geen AI” is geschreven, kan daardoor het belangrijkste middel van de student wegnemen om leesbaar werk te produceren. Niemand heeft de omvang van die verdringing nog gemeten, en dat is een reden om expliciet te zijn in plaats van op het cijfer te wachten. Benoem transcriptie en OCR als voorzieningen in het beleid, naast de verboden op generatief schrijven, zodat de twee vragen apart worden beslist. Het risico dat dit voor de instelling oplevert, hoort bij [[legal-issues-and-risks|juridische kwesties en risico's]].
 
-Dit is in de meeste documenten een correctie van één regel, en het is de regel met de grootste gevolgen op deze pagina.
+Dit is in de meeste documenten een correctie van één regel, en het is de regel met de grootste gevolgen in het beleid.
 
 ## Geef structuur waar de opdracht die veronderstelt
 
@@ -105,7 +111,7 @@ Geaggregeerde effecten geven u een richting. Ze vertellen u niet of het hulpmidd
 
 Drie waarschuwingen moeten die maat vormgeven. De eerste is dat de ordening van subgroepen suggestief is en niet vastgesteld: geen enkele moderator van welke aard dan ook bereikte significantie in de meta-analyse van 2024, dus rangordes zoals [[learning-by-teaching|leerbare agenten]] (g = 1,100) vóór sociaal-emotionele coaches (g = 0,336), of dyadische interactie vóór triadische (g = 0,973 tegenover g = 0,385), moeten niet als beslecht worden behandeld. De richting van het effect is ondersteund; de grootte, het optimale ontwerp en de duurzaamheid van welke winst dan ook niet.
 
-De tweede is dat dit corpus implementaties en percepties beschrijft, meer dan gemeten leren. Aandacht (n = 4) en sociale communicatie (n = 5) zijn de minst bestudeerde drempels, en de schaarste aan (quasi-)experimentele en longitudinale ontwerpen is de reden dat het werk over hoger onderwijs een scoping review is in plaats van een meta-analyse. De dekking helpt naar bachelor en het mondiale Noorden, de zoekopdracht betrof Engelstalig peer-reviewed werk, en postgraduaten zijn ondervertegenwoordigd. Betrokkenheid en tevredenheid zijn zwakke indicatoren.
+De tweede is dat de literatuur implementaties en percepties beschrijft, meer dan gemeten leren. Aandacht (n = 4) en sociale communicatie (n = 5) zijn de minst bestudeerde drempels, en de schaarste aan (quasi-)experimentele en longitudinale ontwerpen is de reden dat het werk over hoger onderwijs een scoping review is in plaats van een meta-analyse. De dekking helpt naar bachelor en het mondiale Noorden, de zoekopdracht betrof Engelstalig peer-reviewed werk, en postgraduaten zijn ondervertegenwoordigd. Betrokkenheid en tevredenheid zijn zwakke indicatoren.
 
 De derde is dat een hulpmiddel dat één drempel oplost, een andere kan laten staan. Toets het hulpmiddel aan de specifieke moeilijkheid die de student meldt, of dat nu lezen en schrijven, studievaardigheid, aandacht of sociale communicatie is, en evalueer aan die moeilijkheid in plaats van aan hoe de student het product vond. Vraag de student wat u moet tellen. De deelnemers van Zastudil et al. en de forumdeelnemers van Rezazadegan et al. beschrijven hun behoeften beide preciezer dan de producten die voor hen zijn gebouwd.
 
@@ -127,13 +133,13 @@ Een diagnose vertelt me welk hulpmiddel ik moet kopen. De drempels lopen dwars d
 
 Een voorziening is een persoonlijke regeling, dus de oplossing hoort bij de student. Sommige zijn dat, en degene die het waard zijn te generaliseren, zijn degene die u toch al zou hebben ontworpen. Segmentering hielp elke lerende in de studie. Ontwerpwijzigingen halen de stap van het melden weg, en daarmee de stigmatisering.
 
-Betrokkenheid en tevredenheid laten zien dat het hulpmiddel werkte. Ze laten zien dat de student het leuk vond. Dit corpus bestaat grotendeels uit implementaties en percepties, en slechts 6 van de 40 studies over hoger onderwijs dienden meer dan één drempel, dus een tevreden student is nog geen bewijs dat een drempel is weggenomen.
+Betrokkenheid en tevredenheid laten zien dat het hulpmiddel werkte. Ze laten zien dat de student het leuk vond. De literatuur bestaat grotendeels uit implementaties en percepties, en slechts 6 van de 40 studies over hoger onderwijs dienden meer dan één drempel, dus een tevreden student is nog geen bewijs dat een drempel is weggenomen.
 
 Het hulpmiddel draagt de ondersteuning, en onderwijs is extra. De rechtspraak behandelt een ononderwezen hulpmiddel als het falen, en de beleidsexperts rangschikten de versterking van studenten en AI-geletterdheid als hun meest essentiële thema. Begroot de onderwijstijd samen met de licentie.
 
 ## Wat er op u afkomt
 
-**“We kunnen een hulpmiddel niet voor iedereen verplicht stellen.”** Waar het hulpmiddel een ontwerpkenmerk is, is verplicht stellen juist de bedoeling. Videosegmentering met vaste pauzes verbeterde alle lerenden en bracht de fouten en aarzelingen van de ADHD-deelnemers op hetzelfde niveau, en dat is de uitkomst van universeel ontwerp die de noodzaak van melden wegneemt. Toegankelijke standaardinstellingen volgen dezelfde logica: voorlezen, OCR en hulpmiddelen die tekstniveau aanpassen komen terug in de gevalideerde beleidsitems van Shin et al. Hun corpus laat ook zien hoeveel afstand beleid nog moet afleggen, want slechts 2 van de 12 documenten gaan specifiek in op leerstoornissen, terwijl 18 onderwerpen die in algemeen AI-beleid of beleid over andere beperkingen voorkomen, waaronder [[privacy|gegevensbescherming]], juridisch risicobeheer en ethische richtlijnen, ontbreken in beleid over specifieke leerstoornissen.
+**“We kunnen een hulpmiddel niet voor iedereen verplicht stellen.”** Waar het hulpmiddel een ontwerpkenmerk is, is verplicht stellen juist de bedoeling. Videosegmentering met vaste pauzes verbeterde alle lerenden en bracht de fouten en aarzelingen van de ADHD-deelnemers op hetzelfde niveau, en dat is de uitkomst van universeel ontwerp die de noodzaak van melden wegneemt. Toegankelijke standaardinstellingen volgen dezelfde logica: voorlezen, OCR en hulpmiddelen die tekstniveau aanpassen komen terug in de gevalideerde beleidsitems van Shin et al. Hun documentenset laat ook zien hoeveel afstand beleid nog moet afleggen, want slechts 2 van de 12 documenten gaan specifiek in op leerstoornissen, terwijl 18 onderwerpen die in algemeen AI-beleid of beleid over andere beperkingen voorkomen, waaronder [[privacy|gegevensbescherming]], juridisch risicobeheer en ethische richtlijnen, ontbreken in beleid over specifieke leerstoornissen.
 
 **“Ondertiteling en vertaling zijn geen [[student-support-and-success|academische ondersteuning]].”** Ondertiteling is een begin, niet het geheel van taaltoegang. De Visuele en Emotievragen van Chen et al. bestaan omdat een transcript alleen een dove lerende achterlaat met de reconstructie van context die de video nooit heeft uitgesproken. De rangschikking door de beleidsexperts is het ook oneens met het bezwaar. Hun 36 gevalideerde items verdeelden zich over vijf thema's, met inclusief en [[personalized-learning|gepersonaliseerd leren]] als grootste met 11 (30,56%) en [[ethics|ethiek]], rechtvaardigheid en inclusie met 9 (25,00%), en de opleiding van onderwijsprofessionals met 4 (11,11%), toch rangschikten de experts de versterking van studenten en AI-geletterdheid als meest essentieel van de vijf, met 6 items (16,67%), gelijk met toetsing en onderzoek.
 

@@ -1,7 +1,7 @@
 ---
 title: "Paano Ako Magsusulat ng Patakaran sa AI para sa Kurso at Ipaaalam Ito sa mga Mag-aaral?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
 weight: 70
@@ -20,8 +20,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 translation_of: "faqs/course-ai-policy"
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -110,6 +114,8 @@ Isang pahayag na kayang iangkop:
 > **Paggamit ng AI sa kursong ito.** Nais kong umalis ka sa kursong ito na kayang gawin ang X nang sarili mo, kaya direktang tinatasa ko ang X. Maaari kang gumamit ng AI para sa [mga pinapayagang gamit] sa [listahan ng gawain]; hindi mo maaaring gamitin ito para sa [mga nililimitahang gamit], dahil iyon ang aking minamarkahan. Kung gumamit ka ng AI saanman sa iyong trabaho, sabihin sa akin sa [isang pinangalanang lugar, tulad ng linyang deklarasyon sa bawat isinumite] kung ano ang ginamit mo ito at i-paste ang mga prompt. Ang pagdedeklara nito ay hindi kailanman magpapababa ng iyong marka. Ang hindi pagdedeklara ng isang gamit ang bagay na may kahihinatnan. Kung hindi ka sigurado kung pinapayagan ang isang gamit, tanungin mo ako bago ka magsumite, hindi pagkatapos.
 
 Inililipat ng huling pangungusap na iyon ang punto ng desisyon sa bago ang gawain, na siyang nag-iisang punto kung saan mura ang sagutin ang tanong.
+
+Isang linya sa pahayag na iyon ang gumagawa ng mas maraming trabaho kaysa sa lumilitaw. Sapat na ang isang paalala na dalawang pangungusap, na dapat kumilos ang GenAI bilang isang tutor kaysa pinagmumulan ng sagot, sa isang randomisadong pagsubok na tumagal ng isang semestre sa 1,024 na mag-aaral sa unang taon ng programming, upang itaas ang pag-uudyok na nakatuon sa pagkatuto nang 8 porsiyentong punto agad at nang 6 sa pagsusulit sa dulo ng semestre makalipas ang anim na linggo, na walang pagsasanay, feedback o booster session ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Napunta ang pakinabang sa dalawang bahaging pinangalanan ng pangungusap, ang mga guardrail at isang protocol sa pagtuturo, kaysa kumalat sa anim na isiniskor ng pag-aaral. May kasama itong dalawang hangganan: hindi itinaas ng pahayag ang mga iskor sa pagsusulit, at ang pagtuturong nagturo nang tahasan sa anim na bahagi ay nakakuha ng 39 hanggang 51 puntos. Kaya idagdag ang pangungusap bilang isang sahig, hindi bilang buong interbensyon. Isang linya ang halaga nito at umaabot ito sa bawat mag-aaral sa silid, kasama ang mga hindi kailanman magtatanong kung ano ang ibig sabihin ng "para sa pagkatuto."
 
 ## Magplano para sa apat na usapan bago pa mangyari ang mga ito
 

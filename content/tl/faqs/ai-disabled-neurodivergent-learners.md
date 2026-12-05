@@ -1,7 +1,7 @@
 ---
 title: "Paano Matutulungan ng AI ang mga Mag-aaral na May Kapansanan at Neurodivergent sa Aking Kurso?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
 type: faq
@@ -16,8 +16,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 translation_of: "faqs/ai-disabled-neurodivergent-learners"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -74,6 +78,8 @@ May sariling scoping review na ngayon ang mga silid-aralan sa elementarya. Sinur
 Inaalis ng universal design ang pangangailangan ng mag-aaral na ipakilala ang sarili bilang nangangailangan ng espesyal na probisyon. Kailangan ito ng akomodasyon, at bahagi ng gastos ang stigma. Kaya kapag lumalabas na pinagsasaluhan ang isang hadlang, ang pagbabago sa disenyo ang mas mabuting bilhin: umaabot ito sa mga mag-aaral na hindi kailanman nagsisiwalat.
 
 Ang resulta sa segmentation ang pinakamalinaw na kaso. Napabuti ng bidyong hinati sa mga chunk na isang instruksyon bawat isa na may takdang paghinto ang lahat ng mag-aaral sa pag-aaral, hindi lamang ang mga may ADHD, at naabot nito ang parity sa mga error at pag-aatubili ng mga kalahok na may ADHD. Iyon ang kinalabasan ng universal design, na nakamit sa pamamagitan ng isang edit kaysa ng isang produkto.
+
+Tumatagos din ang parehong hati sa paggamit ng generative AI, at maaaring lumitaw ito sa loob ng isang kasangkapan. Sa [[le-cunff-neurodivergent-students-genai-higher-ed-2027|isang 2027 think-aloud na pag-aaral sa 24 mag-aaral]], inilarawan ng mga kalahok na neurodivergent ang paggamit ng Copilot upang makatipid ng enerhiya sa mga babasahin, isang akomodasyong nakasuot ng kasuutan ng gawi sa pag-aaral, at inilarawan ang pagkawala ng lugar sa mga thread ng usapan bilang ang interface na naniningil sa kanila para sa arkitektura ng plataporma, na isang depekto sa disenyo kaysa kakulangan. Kung saang panig nahuhulog ang isang paggamit ay desisyon tungkol sa produkto, hindi katotohanan tungkol sa mag-aaral.
 
 Ang tapat na limitasyon: 17 mag-aaral na may ADHD at 10 na wala iyon, sa isang pag-aaral lamang, at walang anuman sa literaturang ito ang nagsasabi kung gaano kalayo ang paglalahat mula sa isang resulta sa isang silid-aralan, o kung kailan sapat na natatangi ang pangangailangan ng isang mag-aaral upang kailanganin ang indibidwal na kaayusan. Nasa iyo at sa tanggapan ng accessibility ang paghuhusgang iyon.
 

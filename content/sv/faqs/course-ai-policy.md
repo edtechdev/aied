@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ Ett uttalande du kan anpassa:
 > **AI-användning i den här kursen.** Jag vill att du ska lämna kursen med förmågan att göra X själv, så jag bedömer X direkt. Du får använda AI för [tillåtna användningar] på [uppgiftslista]; du får inte använda det för [begränsade användningar], eftersom det är det jag betygssätter. Om du använder AI någonstans i ditt arbete ska du berätta i [ett enda namngivet ställe, till exempel en deklarationsrad i varje inlämning] vad du använde det till och klistra in prompterna. Att deklarera sänker aldrig ditt betyg. Att inte deklarera en användning är det som får konsekvenser. Om du är osäker på om en användning är tillåten ska du fråga mig innan du lämnar in, inte efter.
 
 Den sista meningen flyttar beslutspunkten till före arbetet, vilket är den enda punkt där frågan är billig att svara på.
+
+En rad i det där uttalandet gör mer arbete än den ser ut att göra. En påminnelse på två meningar om att GenAI ska fungera som handledare i stället för som svarskälla räckte, i en terminslång randomiserad studie med 1 024 förstaårsstudenter i programmering, för att omedelbart höja lärandeorienterad prompting med 8 procentenheter och med 6 procentenheter på sluttentamen sex veckor senare, utan övning, återkoppling eller extra session ([[xiao-brief-instruction-prompting-skills-2026|Xiao m.fl., 2026]]). Vinsten landade i de två komponenter som meningen namnger, skyddsräcken och ett handledningsprotokoll, i stället för att spridas över de sex som studien mäter. Två gränser följer med: uttalandet höjde inte tentamensresultaten, och undervisning som explicit lärde ut alla sex komponenterna gav 39 till 51 poäng. Lägg därför till meningen som en golvyta, inte som hela insatsen. Den kostar en rad och når varje student i rummet, även de som aldrig skulle ha frågat vad ”för lärande” betyder.
 
 ## Planera för de fyra samtalen innan de händer
 

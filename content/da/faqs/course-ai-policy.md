@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ En erklæring, du kan tilpasse:
 > **AI-brug i dette kursus.** Jeg vil have, at du forlader dette kursus i stand til at gøre X selv, så jeg bedømmer X direkte. Du må bruge AI til [tilladte anvendelser] på [opgaveliste]; du må ikke bruge den til [begrænsede anvendelser], fordi det er dem, jeg bedømmer. Hvis du bruger AI nogen steder i dit arbejde, så fortæl mig i [enkelt navngivet sted, fx en deklarationslinje på hver aflevering], hvad du brugte den til, og indsæt prompterne. Det at deklarere det vil aldrig sænke din karakter. Det er undladelsen af at deklarere en brug, der får en konsekvens. Hvis du er i tvivl om, hvorvidt en anvendelse er tilladt, så spørg mig, før du afleverer, ikke efter.
 
 Den sidste sætning flytter beslutningspunktet til før arbejdet, og det er det eneste punkt, hvor spørgsmålet er billigt at svare på.
+
+Én linje i den erklæring gør mere arbejde, end den ser ud til. En påmindelse på to sætninger om, at generativ AI skal virke som tutor og ikke som svarkilde, var nok i et semesterlangt randomiseret forsøg med 1.024 førsteårsstuderende i programmering til at hæve læringsorienteret prompting med 8 procentpoint med det samme og med 6 ved eksamen i semesterets slutning seks uger senere, uden øvelse, feedback eller boostersession ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al. (2026)]]). Gevinsten landede i de to komponenter, som sætningen nævner, nemlig guardrails og en tutorprotokol, i stedet for at sprede sig over de seks, som studiet scorer. Der følger to grænser med: erklæringen hævede ikke eksamenskaraktererne, og undervisning, der lærte de seks komponenter eksplicit, gav 39 til 51 point. Føj derfor sætningen til som et gulv, ikke som hele interventionen. Den koster en linje og når hver studerende i lokalet, også dem, der aldrig ville have spurgt, hvad »for læring« betyder.
 
 ## Planlæg de fire samtaler, før de sker
 

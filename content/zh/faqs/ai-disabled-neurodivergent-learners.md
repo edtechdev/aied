@@ -1,7 +1,7 @@
 ---
 title: "人工智能如何在我的课程中支持残障学习者与神经多样性学习者？"
 created: "2026-09-22T19:41:09-04:00"
-updated: "2026-11-15T15:41:35-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]
@@ -10,7 +10,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -82,6 +86,8 @@ ai_assist:
 通用设计免除了学生“必须表明自己需要特殊安排”这一步。便利措施恰恰要求这一步，而污名是成本的一部分。所以当一道障碍原来是共有的，改设计是更划算的买法：它能到达那些从不披露的学生。
 
 视频切分的结果是最清楚的例子。把视频切成带固定停顿的单条指令块，改善了研究中的每一位学习者，不只是 ADHD 学习者，并把 ADHD 参与者的错误和犹豫降到同等水平。这就是通用设计的结果，靠一次剪辑实现，而不是靠一个产品。
+
+同一种分野也贯穿生成式 AI 的使用，而且可能出现在同一个工具内部。在[[le-cunff-neurodivergent-students-genai-higher-ed-2027|一项 2027 年针对 24 名学生的出声思维研究]]中，神经多样性参与者描述自己用 Copilot 节省阅读时的精力，那是披着学习习惯外衣的便利措施，也把在对话线程之间丢失位置描述成界面在为平台的架构向他们收钱，那是设计上的毛病而不是学生自身的缺陷。一种用法落在哪一边，是对产品的判断，不是关于学生的事实。
 
 诚实的限制是：那是 17 名 ADHD 学习者和 10 名非 ADHD 学习者，一项研究，而这份文献里没有任何东西告诉你从一个课堂结果能外推到多远，或者什么时候某位学生的需要特殊到需要个别安排。那个判断留给你和无障碍办公室。
 

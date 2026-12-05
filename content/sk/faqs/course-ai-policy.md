@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ Vyhlásenie, ktoré môžete prispôsobiť:
 > **Používanie AI v tomto predmete.** Chcem, aby ste z tohto predmetu odišli schopní urobiť X sami, preto hodnotím X priamo. AI môžete použiť na [povolené použitia] pri [zoznam úloh]; nesmiete ju použiť na [obmedzené použitia], lebo práve tie hodnotím. Ak AI použijete kdekoľvek vo svojej práci, povedzte mi na [jedno určené miesto, napríklad riadok o zverejnení pri každom odovzdaní], na čo ste ju použili, a vložte prompty. Zverejnenie nikdy nezníži vašu známku. Dôsledok nesie to, že používanie nezverejníte. Ak si nie ste istí, či je použitie povolené, spýtajte sa ma pred odovzdaním, nie po ňom.
 
 Tá posledná veta presúva rozhodovací bod pred prácu, čo je jediný bod, v ktorom je otázka lacná na zodpovedanie.
+
+Jeden riadok v tomto vyhlásení robí viac práce, než sa zdá. Dvojvetová pripomienka, že GenAI má pôsobiť ako tútor a nie ako zdroj odpovedí, stačila v semestrálnej randomizovanej štúdii s 1 024 študentmi prvého ročníka programovania na to, aby okamžite zvýšila prompting zameraný na učenie o 8 percentuálnych bodov a o 6 percentuálnych bodov na koncoročnej skúške o šesť týždňov neskôr, bez akéhokoľvek nácviku, spätnej väzby alebo posilňujúceho sedenia ([[xiao-brief-instruction-prompting-skills-2026|Xiao a kolegovia, 2026]]). Zisk sa prejavil v dvoch zložkách, ktoré tá veta pomenúva, v zábranách a v tutorskom protokole, a nerozšíril sa na šesť zložiek, ktoré štúdia hodnotí. Prichádzajú s ním dve obmedzenia: vyhlásenie nezvýšilo skúšobné skóre a výučba, ktorá explicitne učila všetkých šesť zložiek, získala 39 až 51 bodov. Preto tú vetu pridajte ako spodnú hranicu, nie ako celý zásah. Stojí jeden riadok a zasiahne každého študenta v miestnosti, vrátane tých, ktorí by sa nikdy neopýtali, čo znamená „na učenie“.
 
 ## Naplánujte štyri rozhovory skôr, než nastanú
 

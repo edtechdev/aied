@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Tiparul implicit care supraviețuiește contactului cu o clasă reală: **învă
 În practică, asta înseamnă să ceri o predicție sau o soluție inițială înainte să apară orice asistență și să preferi întrebările, indiciile, exemplele, contraargumentele și [[feedback|feedbackul]] în locul finalizării imediate. Păstrează [[productive-failure|eșecul productiv]] acolo unde servește învățării. Cere verificarea afirmațiilor cu consecințe, include explicația și [[learning-by-teaching|predarea înapoi]], și retrage treptat sprijinul pe măsură ce competența crește. Păstrează o parte din munca fără IA, ca învățăceii să își poată calibra ce pot face singuri.
 
 Sinteza [[reducing-ai-misuse|Reducerea utilizării abuzive a IA]] recomandă aceeași formă: o secvență de gândire întâi, IA al doilea, reflecție, cu puncte de control deliberat pentru evaluare.
+
+## Proiectează pentru întrebarea pe care o pune studentul
+
+Un tutor care răspunde nu este încă un tutor căruia i se pune o întrebare. În 112 întrebări spontane de la 18 studenți de licență care lucrau cu un tutor LLM la termodinamică, întrebările care au însoțit cel mai profund dialog au fost mișcări de monitorizare, adică verificări ale propriei înțelegeri în mijlocul unei soluții, și au reprezentat 11 din 13 răspunsuri la cel mai înalt nivel de preluare, în timp ce întrebările de evaluare retrospectivă au fost rare (7 din 112) și nu au atins niciodată acel nivel ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). Urmează două lecții de design. Cea mai frecventă întrebare privea condițiile problemei și nu execuția ei (32,1%), așa că o sarcină care îi face pe studenți să se angajeze la ipoteze îi dă monitorizării un loc unde să se întâmple. Și pentru că 318 din 648 de interacțiuni înregistrate nu conțineau nicio întrebare a studentului, iar trei studenți au produs 58% dintre cele legate de problemă, doar permiterea investigației ajunge la minoritatea deja implicată: tutorul trebuie să o invite, într-un punct de decizie înainte de calea soluției sau după o încercare greșită.
 
 ## Numește modul pentru care proiectezi
 

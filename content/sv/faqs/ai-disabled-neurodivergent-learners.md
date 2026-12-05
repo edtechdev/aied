@@ -9,15 +9,19 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Grundskolans klassrum har nu sin egen scoping-översikt. [[gibson-neuro-inclusiv
 Universell design tar bort behovet för en student att identifiera sig som i behov av särskilda villkor. En anpassning kräver precis det, och stigmat är en del av kostnaden. Så när ett hinder visar sig vara delat är designändringen det bättre köpet: den når de studenter som aldrig avslöjar sig.
 
 Segmenteringsresultatet är det tydligaste fallet. En video uppdelad i stycken med en enda instruktion och fasta pauser förbättrade alla studenter i studien, inte bara de med ADHD, och förde deltagarnas med ADHD fel och tvekan ned till samma nivå som de andras. Det är universell design som utfall, uppnått med en redigering i stället för en produkt.
+
+Samma delning går genom användningen av generativ AI och kan dyka upp inne i ett enda verktyg. I [[le-cunff-neurodivergent-students-genai-higher-ed-2027|en tänka-högt-studie från 2027 med 24 studenter]] beskrev neurodivergenta deltagare att de använde Copilot för att spara energi på läsning, en anpassning i studiedvanans kostym, och beskrev att de tappade sin plats mellan samtalstrådar som att gränssnittet tar betalt av dem för plattformens arkitektur, vilket är ett designfel och inte en brist. Vilken sida en användning hamnar på är ett beslut om produkten, inte ett faktum om studenten.
 
 Den ärliga gränsen: det är 17 studenter med ADHD och 10 utan, i en enda studie, och ingenting i den här litteraturen säger dig hur långt du kan generalisera från ett klassrumsresultat, eller när en students behov är så särpräglat att det kräver en individuell ordning. Den bedömningen stannar hos dig och tillgänglighetskontoret.
 

@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ Een verklaring die u kunt overnemen:
 > **AI-gebruik in deze cursus.** Ik wil dat u deze cursus verlaat met de vaardigheid om X zelf te doen, dus beoordeel ik X rechtstreeks. U mag AI gebruiken voor [toegestane toepassingen] bij [takenlijst]; u mag het niet gebruiken voor [beperkte toepassingen], want dat is wat ik beoordeel. Als u ergens in uw werk AI gebruikt, vertel mij dan in [één vaste plek, bijvoorbeeld een verklaringsregel bij elke inzending] waarvoor u het gebruikte en plak de prompts erbij. Het melden zal uw cijfer nooit verlagen. Het niet melden van gebruik is wat een gevolg heeft. Als u twijfelt of een gebruik is toegestaan, vraag het mij dan voordat u inlevert, niet erna.
 
 Die laatste zin verschuift het beslismoment naar vóór het werk, en dat is het enige moment waarop de vraag goedkoop te beantwoorden is.
+
+Eén regel in die verklaring doet meer werk dan hij lijkt te doen. Een herinnering van twee zinnen dat GenAI als tutor moet optreden en niet als antwoordbron was genoeg, in een semesterlange gerandomiseerde trial met 1.024 eerstejaars programmeerstudenten, om prompting gericht op leren met 8 procentpunten te verhogen, onmiddellijk, en met 6 op het tentamen aan het einde van het semester, zes weken later, zonder oefening, feedback of opfrissessie ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). De winst landde in de twee componenten die de zin noemt, richtlijnen en een tutorprotocol, en niet verspreid over de zes die het onderzoek meet. Twee grenzen horen erbij: de verklaring verhoogde de tentamencijfers niet, en instructie die de zes componenten expliciet onderwees, won 39 tot 51 punten. Voeg de zin dus toe als ondergrens, niet als de hele interventie. Hij kost één regel en bereikt elke student in het lokaal, ook degenen die nooit zouden hebben gevraagd wat “om te leren” betekent.
 
 ## Regel de vier gesprekken voordat ze gebeuren
 

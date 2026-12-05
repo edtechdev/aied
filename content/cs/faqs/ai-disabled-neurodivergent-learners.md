@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-11-15T16:21:59-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -19,13 +19,17 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 ---
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
 V dopise o přiměřených úpravách je jméno studenta, kurz a nástroj, o kterém jste nikdy neslyšeli. Nebo se student rozumně zeptal, zda může v časově omezené zkoušce dál používat svůj software pro přepis řeči na text, a pravidlo vašeho kurzu říká, že žádná AI není povolena. Nebo chce oddělení pro dostupnost do pátku odpověď, zda licencovat čtečku, a důkazem dodavatele je reference z jiného kampusu.
 
-Odpověď, která obstojí ve všech třech případech: začněte u bariéry, kterou vytváří úloha, používejte nástroje, které byly skutečně měřeny, a učte to, co zavádíte. Dvě pravidla platí víc než jakákoli volba produktu. Pojmenujte přepis řeči na text a OCR v politice AI jako přiměřené úpravy samy o sobě a dejte zadání strukturu, místo abyste po studentech chtěli, aby si ji odvodili. Buďte střízliví ohledně důkazů: nejsilnější číslo na této stránce pochází z prostředí speciálního vzdělávání PK-12 s převážně předgenerativní AI a literatura o vysokoškolském vzdělávání je mapou toho, co se zkoušelo.
+Odpověď, která obstojí ve všech třech případech: začněte u bariéry, kterou vytváří úloha, používejte nástroje, které byly skutečně měřeny, a učte to, co zavádíte. Dvě pravidla platí víc než jakákoli volba produktu. Pojmenujte přepis řeči na text a OCR v politice AI jako přiměřené úpravy samy o sobě a dejte zadání strukturu, místo abyste po studentech chtěli, aby si ji odvodili. Buďte střízliví ohledně důkazů: nejsilnější číslo pochází z prostředí speciálního vzdělávání PK-12 s převážně předgenerativní AI a literatura o vysokoškolském vzdělávání je mapou toho, co se zkoušelo.
 
 ## Stručně
 
@@ -55,7 +59,7 @@ Nejsilnější [[quantitative-research|kvantitativní]] výsledek je zároveň n
 
 [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu a Peng (2024)]] syntetizovali 29 (kvazi)experimentálních studií intervencí založených na AI pro [[inclusive-learning|studenty s postižením]]: 239 velikostí účinku ze 41 nezávislých vzorků, statisticky významný středně velký celkový účinek na výsledky učení podle Hedgesova g = 0,588 (95 % CI [0,349; 0,826], p < 0,01) a vysokou heterogenitu mezi studiemi. Akademický výkon byl největší podskupinou výsledků (k = 80, g = 0,929) a socioemocionální dovednosti nejmenší (k = 144, g = 0,382). Počítačový software, tedy [[speech-and-voice-technologies|rozpoznávání řeči]], expertní systémy a [[intelligent-tutoring|inteligentní tutoriální systémy]], si vedl silně (k = 74, g = 0,959) a [[educational-robotics|roboti]] středně (k = 144, g = 0,509), zatímco inteligentní VR (g = 0,528) nebylo významné. Publikační zkreslení bylo přítomno (Eggerovo β = 2,837, p < 0,001); trim-and-fill snížil odhad na g = 0,269, stále významný.
 
-Všechny studie byly z PK-12. 96,6 % použilo výuku po krocích ve speciálněpedagogickém nebo klinickém prostředí a většina použila starší AI založenou na pravidlech, a ne [[generative-ai|generativní AI]]. To podporuje opatrné zavádění strukturovaného výukového softwaru. Nepřenáší se to na chatbot pro obecné použití a zacházet s tím, jako by se to přenášelo, je nejdražší chyba, kterou na této stránce můžete udělat.
+Všechny studie byly z PK-12. 96,6 % použilo výuku po krocích ve speciálněpedagogickém nebo klinickém prostředí a většina použila starší AI založenou na pravidlech, a ne [[generative-ai|generativní AI]]. To podporuje opatrné zavádění strukturovaného výukového softwaru. Nepřenáší se to na chatbot pro obecné použití a zacházet s tím, jako by se to přenášelo, je nejdražší chyba, kterou můžete udělat.
 
 Tři menší výsledky ukazují, co umí jediný nástroj, když je bariéra úzká. Každý byl testován na hrstce studentů, takže je berte jako levné a vratné experimenty, a ne jako infrastrukturu.
 
@@ -74,6 +78,8 @@ Primární výuka má teď vlastní scoping review. [[gibson-neuro-inclusive-edt
 Univerzální design odstraňuje potřebu, aby se student sám identifikoval jako někdo, kdo potřebuje zvláštní opatření. Přiměřená úprava vyžaduje právě to a stigma je součástí nákladů. Když se tedy bariéra ukáže jako společná, změna designu je lepší koupě: zasáhne studenty, kteří se nikdy nepřihlásí.
 
 Výsledek se segmentací je nejjasnějším případem. Video rozdělené na bloky s jedním pokynem a pevnými pauzami zlepšilo v té studii všechny studenty, ne jen ty s ADHD, a chyby a zaváhání účastníků s ADHD dostalo na stejnou úroveň. To je výsledek univerzálního designu, dosažený úpravou, a ne produktem.
+
+Stejné rozdělení prochází i používáním generativní AI a může se objevit uvnitř jediného nástroje. Ve [[le-cunff-neurodivergent-students-genai-higher-ed-2027|studii nahlas vyslovovaného myšlení z roku 2027 s 24 studenty]] neurodivergentní účastníci popsali, že Copilot používají k šetření energie při čtení (úprava oblečená jako studijní návyk), a ztrátu místa mezi vlákny konverzace popsali jako poplatek, který jim rozhraní účtuje za architekturu platformy, což je chyba designu, ne deficit. Na kterou stranu použití spadne, je rozhodnutí o produktu, ne fakt o studentovi.
 
 Poctivá mez: to je 17 studentů s ADHD a 10 bez něj v jedné studii a nic v této literatuře vám neřekne, jak daleko zevšeobecňovat z jednoho výsledku z jedné třídy ani kdy je potřeba konkrétního studenta natolik specifická, že vyžaduje individuální uspořádání. Ten úsudek zůstává na vás a na oddělení pro dostupnost.
 

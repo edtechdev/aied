@@ -9,15 +9,19 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-11-15T16:01:30-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -61,7 +65,7 @@ Tre mindre resultater viser, hvad et enkelt værktøj kan gøre, når barrieren 
 
 For opmærksomhed segmenterede [[adhd-video-segmentation-computing-education|Pimenova, Begel og kolleger (2026)]] [[video-education|undervisningsvideoer]] bagefter i bidder med én instruktion og faste pauser. Med 17 lærende med ADHD og 10 uden forbedrede det alle og bragte ADHD-deltagernes fejl og tøven på niveau. Den udlignende effekt kom fra en letvægts transformation af materialet.
 
-For sproglig adgang tilføjede [[llm-question-generation-deaf-hard-of-hearing-2026|Chen et al. (2026)]] Visuelle spørgsmål (tidsstempler, hvor visuel information sandsynligvis læses forkert) og Følelsesmæssige spørgsmål (tidsstempler, hvor tidligere døve og hørehæmmede lærende rapporterede frustration) til et [[llm]]-basissæt, hvilket gav 30 spørgsmål, ti per strategi. Med 16 lærende lå [[self-efficacy|self-efficacy]] i gennemsnit på 5,70 (SD = 1,12) på en syvpunktskala, og visuelle spørgsmål blev valgt oftere af døve end af hørehæmmede deltagere.
+For sproglig adgang tilføjede [[llm-question-generation-deaf-hard-of-hearing-2026|Chen et al. (2026)]] Visuelle spørgsmål (tidsstempler, hvor visuel information sandsynligvis læses forkert) og Følelsesmæssige spørgsmål (tidsstempler, hvor tidligere døve og hørehæmmede lærende rapporterede frustration) til et [[llm|LLM]]-basissæt, hvilket gav 30 spørgsmål, ti per strategi. Med 16 lærende lå [[self-efficacy|self-efficacy]] i gennemsnit på 5,70 (SD = 1,12) på en syvpunktskala, og visuelle spørgsmål blev valgt oftere af døve end af hørehæmmede deltagere.
 
 For læsning og skrivning mined [[dyslexlens-dyslexic-learners-ai|Rezazadegan et al. (2026)]] ordblinde lærendes egne forumdiskussioner. De lærende værdsatte AI til støtte for læse- og skrivefærdigheder og rapporterede ujævn outputkvalitet og mangel på [[equity-in-ai-education|rimelige tilpasninger]]. Inkonsistensen er i sig selv en barriere: et værktøj, man ikke kan stole på, tilføjer arbejde i stedet for at fjerne det.
 
@@ -74,6 +78,8 @@ Billedet fra [[higher-ed|videregående uddannelse]] er den svageste del af belæ
 Universelt design fjerner behovet for, at en studerende identificerer sig som havende behov for særlige forhold. Tilpasning kræver netop det, og stigmaet er en del af prisen. Så når en barriere viser sig at være delt, er designændringen det bedre køb: den når de studerende, der aldrig deklarerer.
 
 Segmenteringsresultatet er det klareste tilfælde. En video skåret i bidder med én instruktion og faste pauser forbedrede alle lærende i studiet, ikke kun dem med ADHD, og bragte ADHD-deltagernes fejl og tøven på niveau. Det er universelt design-resultatet, opnået med en klipning frem for et produkt.
+
+Den samme opdeling går igen i brugen af generativ AI, og den kan vise sig inde i et enkelt værktøj. I [[le-cunff-neurodivergent-students-genai-higher-ed-2027|et tænke-højt-studie fra 2027 med 24 studerende]] beskrev neurodivergente deltagere, at de brugte Copilot til at spare energi på læsning (en tilpasning klædt ud som en studievan), og beskrev det at miste tråden mellem samtaler som en afgift, grænsefladen opkræver dem for platformens arkitektur, hvilket er en designfejl og ikke et underskud. Hvilken side en brug falder på, er en beslutning om produktet, ikke et faktum om den studerende.
 
 Den ærlige grænse: det er 17 lærende med ADHD og 10 uden, i ét studium, og intet i denne litteratur fortæller, hvor langt man kan generalisere fra et enkelt klasserumsresultat, eller hvornår en studerendes behov er så særligt, at det kræver en individuel ordning. Den vurdering bliver hos dig og tilgængelighedskontoret.
 

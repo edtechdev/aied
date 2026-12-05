@@ -9,15 +9,19 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-11-15T16:18:01-05:00"
+updated: "2026-12-04T18:40:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-04T18:40:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -75,6 +79,8 @@ Universaali suunnittelu poistaa tarpeen, että opiskelijan on ilmoittauduttava e
 
 Segmentointitulos on selkein tapaus. Video, joka leikattiin yhden ohjeen pätkiin kiintein tauoin, paransi kaikkia tutkimuksen oppijoita eikä vain niitä, joilla oli ADHD, ja toi ADHD-osallistujien virheet ja epäröinnit samalle tasolle. Se on universaalin suunnittelun tulos, saavutettu leikkauksella eikä tuotteella.
 
+Sama jakolinja kulkee generatiivisen tekoälyn käytössä, ja se voi tulla esiin yhden työkalun sisällä. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Vuoden 2027 ääneenajattelututkimuksessa, jossa oli 24 opiskelijaa]], neurodivergentit osallistujat kuvasivat käyttäneensä Copilotia säästääkseen energiaa lukemisessa, eli mukautus opiskelutottumuksen asussa, ja kuvasivat menettävänsä paikkansa keskusteluketjujen välillä käyttöliittymän veloittaessa heitä alustan arkkitehtuurista, mikä on suunnitteluvirhe eikä puute. Se, kummalle puolelle käyttö jää, on päätös tuotteesta eikä opiskelijaa koskeva tosiasia.
+
 Rehellinen raja: kyse on 17 oppijasta, joilla oli ADHD, ja 10:stä ilman, yhdessä tutkimuksessa, eikä tämä kirjallisuus kerro, miten pitkälle yhdestä luokkahuonetuloksesta voi yleistää tai milloin opiskelijan tarve on niin erityinen, että se vaatii henkilökohtaisen järjestelyn. Se harkinta jää sinulle ja saavutettavuustoimistolle.
 
 ## Opeta työkalun käyttö ja laita jonkun nimi opetuksen taakse
@@ -83,7 +89,7 @@ Dokumentoitu epäonnistuminen on mukautus, joka annetaan ilman opetusta. Tapauks
 
 Kaksi asiaa tekee tuon epäonnistumisen todennäköiseksi, ja molemmat ovat institutionaalisia. [[shin-ai-policies-sld-2026|Shin ym. (2026)]] käyttivät LLM-pohjaista aihemallinnusta ja kahta Delphi-kyselykierrosta 17 asiantuntijan kanssa 12 yhdysvaltalaisesta tekoälyä koulutuksessa koskevasta [[educational-policy-ai|käytäntöasiakirjasta]] vuosilta 2015-2025. Opettajien valmennus on yksi heidän viidestä validoidusta teemastaan, ja siihen kuuluu 4 kohtaa 36:sta, ja asiantuntijat arvioivat opiskelijoiden voimaantumisen ja [[ai-literacy|tekoälylukutaidon]] kaikkein olennaisimmiksi: näiden opiskelijoiden pitäisi oppia käyttämään tekoälyä vastuullisesti ja itsenäisesti, ja liialliselta nojautumiselta suojautuminen opetetaan osana samaa taitoa. [[ludia-udl-ai-thought-partner-2026|LUDIA]]n kirjoittajat nimeävät esteeksi ”tietämisen ja tekemisen kuilun”: ohjausta on runsaasti, se on kirjoitettu yleisellä tasolla, ja este on aina erityinen juuri tälle luokalle, juuri tällä viikolla.
 
-Sitä, mitä sivu ei voi antaa, on koulutusprotokolla. Ei ole olemassa virallisia näyttöön perustuvia ohjeita, jotka auttaisivat kasvattajia tai perheitä ottamaan tekoälyn käyttöön näille oppijoille, joten opetuksen määrä, sen järjestys ja se, kuka sen antaa, ovat harkintakysymyksiä. Oikeuskäytäntö asettaa lattian eikä standardia: opiskelijan on lopulta kyettävä tekemään se asia, ja jonkun on oltava vastuussa siitä, että hän pääsee sinne.
+Sitä, mitä näyttö ei voi antaa, on koulutusprotokolla. Ei ole olemassa virallisia näyttöön perustuvia ohjeita, jotka auttaisivat kasvattajia tai perheitä ottamaan tekoälyn käyttöön näille oppijoille, joten opetuksen määrä, sen järjestys ja se, kuka sen antaa, ovat harkintakysymyksiä. Oikeuskäytäntö asettaa lattian eikä standardia: opiskelijan on lopulta kyettävä tekemään se asia, ja jonkun on oltava vastuussa siitä, että hän pääsee sinne.
 
 ## Kirjoita litterointi ja OCR tekoälysääntöön nimeltä
 
@@ -105,7 +111,7 @@ Kokonaisvaikutukset antavat suunnan. Ne eivät kerro, toimiiko työkalu ensi vii
 
 Kolme varoitusta pitäisi muovata sitä mittaria. Ensimmäinen on, että alaryhmien järjestys on viitteellinen eikä vakiintunut: mikään moderaattori ei saavuttanut merkitsevyyttä vuoden 2024 meta-analyysissa, joten järjestyksiä kuten [[learning-by-teaching|opetettavat agentit]] (g = 1,100) sosioemotionaalisten valmentajien edellä (g = 0,336) tai dyadinen vuorovaikutus triadisen edellä (g = 0,973 vastaan g = 0,385) ei pidä pitää ratkaistuina. Vaikutuksen suunta on tuettu; kokoa, suunnittelun optimia ja hyödyn kestävyyttä ei.
 
-Toinen on, että tämä aineisto kuvaa käyttöönottoja ja käsityksiä enemmän kuin mitattua oppimista. Tarkkaavaisuus (n = 4) ja sosiaalinen viestintä (n = 5) ovat vähiten tutkitut esteet, ja kvasikokeellisten ja pitkittäisasetelmien niukkuus on syy siihen, miksi korkeakoulutyö on kartoittava katsaus eikä meta-analyysi. Kattavuus painottuu perustutkinto-opiskelijoihin ja globaaliin pohjoiseen, haku rajattiin englanninkieliseen vertaisarvioituun työhön, ja jatko-opiskelijat ovat aliedustettuina. Sitoutuminen ja tyytyväisyys ovat heikkoja indikaattoreita.
+Toinen on, että kirjallisuus kuvaa käyttöönottoja ja käsityksiä enemmän kuin mitattua oppimista. Tarkkaavaisuus (n = 4) ja sosiaalinen viestintä (n = 5) ovat vähiten tutkitut esteet, ja kvasikokeellisten ja pitkittäisasetelmien niukkuus on syy siihen, miksi korkeakoulutyö on kartoittava katsaus eikä meta-analyysi. Kattavuus painottuu perustutkinto-opiskelijoihin ja globaaliin pohjoiseen, haku rajattiin englanninkieliseen vertaisarvioituun työhön, ja jatko-opiskelijat ovat aliedustettuina. Sitoutuminen ja tyytyväisyys ovat heikkoja indikaattoreita.
 
 Kolmas on, että työkalu, joka korjaa yhden esteen, voi jättää toisen. Tarkista työkalu sitä vasten, mitä erityistä vaikeutta opiskelija raportoi, oli se sitten lukeminen ja kirjoittaminen, opiskelun hallinta, tarkkaavaisuus tai sosiaalinen viestintä, ja arvioi sitä vaikeutta vasten eikä sitä vasten, miltä tuote opiskelijasta tuntui. Kysy opiskelijalta, mitä pitäisi laskea. Zastudilin ym. osallistujat ja Rezazadeganin ym. foorumikirjoittajat kuvaavat molemmat tarpeensa tarkemmin kuin heille rakennetut tuotteet.
 
@@ -127,7 +133,7 @@ Diagnoosi kertoo, minkä työkalun ostaa. Esteet leikkaavat diagnoosien yli, ja 
 
 Mukautus on henkilökohtainen järjestely, joten korjaus kuuluu opiskelijalle. Osa on, ja ne, jotka kannattaa yleistää, ovat niitä, jotka olisit suunnitellut joka tapauksessa. Segmentointi auttoi jokaista oppijaa omassa tutkimuksessaan. Suunnittelun muutokset poistavat tarpeen kertoa itsestään ja sen mukana leiman.
 
-Sitoutuminen ja tyytyväisyys osoittavat, että työkalu toimi. Ne osoittavat, että opiskelija piti siitä. Tämä aineisto on pääosin käyttöönottoja ja käsityksiä, ja vain 6 korkeakoulututkimusta 40:stä palveli useampaa kuin yhtä estettä, joten tyytyväinen opiskelija ei vielä ole näyttöä siitä, että este on kaatunut.
+Sitoutuminen ja tyytyväisyys osoittavat, että työkalu toimi. Ne osoittavat, että opiskelija piti siitä. Kirjallisuus on pääosin käyttöönottoja ja käsityksiä, ja vain 6 korkeakoulututkimusta 40:stä palveli useampaa kuin yhtä estettä, joten tyytyväinen opiskelija ei vielä ole näyttöä siitä, että este on kaatunut.
 
 Työkalu kantaa tuen, ja opetus on ylimääräistä. Oikeuskäytäntö pitää opettamatonta työkalua epäonnistumisena, ja käytäntöasiantuntijat arvioivat opiskelijoiden voimaantumisen ja tekoälylukutaidon olennaisimmaksi teemakseen. Budjetoi opetusaika lisenssin mukana.
 

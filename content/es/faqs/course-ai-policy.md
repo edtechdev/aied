@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo redacto una política de IA para un curso y la comunico al estudiantado?"
 created: "2026-09-22T18:29:10-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
 weight: 70
@@ -14,7 +14,7 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -30,6 +30,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -118,6 +122,8 @@ Una declaración que puede adaptar:
 > **El uso de IA en este curso.** Quiero que usted salga de este curso capaz de hacer X por su cuenta, así que evalúo X directamente. Puede usar IA para [usos permitidos] en [lista de tareas]; no puede usarla para [usos restringidos], porque eso es lo que estoy calificando. Si usa IA en cualquier parte de su trabajo, dígame en [el único lugar nombrado, por ejemplo una línea de declaración en cada entrega] para qué la usó y pegue los prompts. Declararlo nunca bajará su nota. No declarar un uso es lo que conlleva una consecuencia. Si no está seguro de si un uso está permitido, pregúnteme antes de entregar, no después.
 
 Esa última frase traslada el punto de decisión a antes del trabajo, que es el único momento en que la pregunta es barata de responder.
+
+Una línea de esa declaración hace más trabajo de lo que parece. Un recordatorio de dos frases de que la IA generativa debe actuar como tutor y no como fuente de respuestas bastó, en un ensayo aleatorizado de un semestre con 1.024 estudiantes de programación de primer año, para elevar la formulación de preguntas orientadas al aprendizaje en 8 puntos porcentuales de inmediato y en 6 en el examen de fin de semestre seis semanas después, sin práctica, retroalimentación ni sesión de refuerzo ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). La ganancia se concentró en los dos componentes que la frase nombra, las barreras de seguridad y un protocolo de tutoría, en lugar de repartirse entre los seis que puntúa el estudio. Dos límites la acompañan: la declaración no elevó las calificaciones de los exámenes, y la instrucción que enseñaba explícitamente los seis componentes ganó de 39 a 51 puntos. Así que añada la frase como un suelo, no como la intervención completa. Cuesta una línea y llega a cada estudiante del aula, incluidos los que nunca habrían preguntado qué significa "para aprender".
 
 ## Planifique las cuatro conversaciones antes de que ocurran
 

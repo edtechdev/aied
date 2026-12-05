@@ -1,7 +1,7 @@
 ---
 title: "YZ Öğrenme Deneyiminin İçine Nasıl Tasarınmalıdır?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_videos: [ai-adapted-learning-designer]
@@ -11,7 +11,7 @@ audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -34,6 +34,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -72,6 +76,10 @@ Gerçek bir sınıfla temas ettikten sonra ayakta kalan varsayılan örüntü ş
 Pratikte bu, herhangi bir yardım görünmeden önce ilk tahmini ya da çözümü istemek ve anında tamamlama yerine soruları, ipuçlarını, örnekleri, karşı argümanları ve [[feedback|geri bildirimi]] yeğlemek demektir. [[productive-failure|Üretken başarısızlığı]] öğrenmeye hizmet ettiği yerde koruyun. Sonuç doğuran iddiaların doğrulanmasını isteyin, açıklamayı ve [[learning-by-teaching|geri anlatımı]] işin içine kurun ve yetkinlik arttıkça desteği azaltın. Öğrenenlerin tek başına neler yapabildiğini kalibre edebilmesi için YZ'siz çalışmalar bırakın.
 
 [[reducing-ai-misuse|YZ Kötüye Kullanımını Azaltma]] sentezi de aynı biçimi önerir: önce düşün, sonra YZ, sonra yansıt dizisi ve bilinçli değerlendirme denetim noktaları.
+
+## Öğrencinin sorduğu soru için tasarlayın
+
+Yanıt veren bir özel ders öğretmeni, henüz kendisine soru sorulan bir öğretmen değildir. Termodinamikte bir LLM öğretmeniyle çalışan 18 lisans öğrencisinin 112 kendiliğinden sorusunda, en derin diyaloğa eşlik eden sorular izleme hamleleriydi, yani çözümün ortasında kişinin kendi anlayışını denetlemesiydi, ve en yüksek benimseme düzeyindeki 13 yanıtın 11'ini bunlar oluşturdu; geriye dönük değerlendirme soruları ise nadirdi (112'nin 7'si) ve o düzeye hiç ulaşmadı ([[kim-student-questioning-physics-tutoring-2026|Kim ve Jho, 2026]]). Bundan iki tasarım dersi çıkar. En sık sorulan soru, problemin yürütülmesinden çok koşullarına ilişkindi (%32,1), bu yüzden öğrencileri varsayımlara bağlayan bir görev, izlemeye olacak yer sağlar. Ve 648 kayıtlı etkileşimin 318'inde hiç öğrenci sorusu yoktu, problemle ilgili soruların %58'ini ise üç öğrenci üretti; bu yüzden sorgulamaya yalnızca izin vermek, zaten katılımcı olan azınlığa ulaşır: öğretmenin bunu, çözüm yolundan önce ya da yanlış bir denemeden sonra bir karar noktasında davet etmesi gerekir.
 
 ## Hangi mod için tasarladığınızı adlandırın
 

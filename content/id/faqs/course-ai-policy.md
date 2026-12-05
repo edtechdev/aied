@@ -13,15 +13,19 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-15T16:01:18-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -110,6 +114,8 @@ Pernyataan yang dapat Anda adaptasi:
 > **Penggunaan AI dalam mata kuliah ini.** Saya ingin Anda meninggalkan mata kuliah ini dengan kemampuan melakukan X sendiri, jadi saya menilai X secara langsung. Anda boleh memakai AI untuk [penggunaan yang diizinkan] pada [daftar tugas]; Anda tidak boleh memakainya untuk [penggunaan yang dibatasi], karena itulah yang saya nilai. Jika Anda memakai AI di mana pun dalam pekerjaan Anda, beri tahu saya di [satu tempat yang disebutkan namanya, misalnya baris deklarasi pada setiap pengumpulan] untuk apa Anda memakainya dan tempelkan prompt-nya. Menyatakan penggunaan tidak akan pernah menurunkan nilai Anda. Tidak menyatakan penggunaan adalah hal yang membawa konsekuensi. Jika Anda tidak yakin apakah suatu penggunaan diizinkan, tanyakan kepada saya sebelum mengumpulkan, bukan sesudahnya.
 
 Kalimat terakhir itu memindahkan titik keputusan ke sebelum pekerjaan dimulai, yang merupakan satu-satunya titik ketika pertanyaannya murah untuk dijawab.
+
+Satu baris dalam pernyataan itu bekerja lebih dari yang terlihat. Pengingat dua kalimat bahwa GenAI harus bertindak sebagai tutor, bukan sumber jawaban, cukup untuk, dalam uji acak sepanjang semester dengan 1.024 mahasiswa pemrograman tahun pertama, menaikkan prompt berorientasi belajar sebesar 8 poin persentase segera dan 6 poin pada ujian akhir semester enam minggu kemudian, tanpa latihan, umpan balik, atau sesi penguat ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Keuntungannya mendarat pada dua komponen yang disebut kalimat itu, pagar pengaman dan protokol tutor, bukan menyebar ke enam komponen yang dinilai studi. Dua batas menyertainya: pernyataan itu tidak menaikkan skor ujian, dan pengajaran yang mengajarkan keenam komponen secara eksplisit memperoleh 39 hingga 51 poin. Jadi tambahkan kalimat itu sebagai lantai, bukan sebagai keseluruhan intervensi. Biayanya satu baris dan menjangkau setiap mahasiswa di ruangan, termasuk yang tidak akan pernah bertanya apa arti "untuk belajar".
 
 ## Rencanakan keempat percakapan itu sebelum terjadi
 

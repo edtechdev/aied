@@ -8,10 +8,10 @@ weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-03T01:45:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,10 @@ Det standardmönster som klarar mötet med en verklig klass: **studenten försö
 I praktiken betyder det att be om en inledande förutsägelse eller lösning innan någon hjälp dyker upp, och att föredra frågor, ledtrådar, exempel, motargument och [[feedback|återkoppling]] framför omedelbart färdigställande. Bevara [[productive-failure|produktivt misslyckande]] där det tjänar lärandet. Kräv verifiering av konsekvensbärande påståenden, bygg in förklaring och [[learning-by-teaching|undervisa tillbaka]], och trappa ner stödet i takt med att kompetensen växer. Behåll en del AI-fritt arbete så att studenterna kan kalibrera vad de klarar själva.
 
 Sammanställningen [[reducing-ai-misuse|Minska AI-missbruk]] rekommenderar samma form som en sekvens av tänka först, AI sedan, reflektera, med avsiktliga utvärderingskontrollpunkter.
+
+## Forma för frågan studenten ställer
+
+En handledare som svarar är ännu inte en handledare som blir tillfrågad. I 112 spontana frågor från 18 studenter på grundnivå som arbetade med en LLM-handledare i termodynamik var frågorna som följde den djupaste dialogen monitoreringsdrag, det vill säga kontroller av den egna förståelsen mitt i lösningen, och de stod för 11 av de 13 svaren på den högsta upptagningsnivån, medan retrospektiva utvärderingsfrågor var sällsynta (7 av 112) och aldrig nådde den ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). Två designlärdomar följer. Den vanligaste frågan gällde problemets villkor snarare än dess utförande (32,1 %), så en uppgift som tvingar studenterna att binda sig till antaganden ger monitoreringen en plats att ske på. Och eftersom 318 av 648 loggade interaktioner inte innehöll någon studentfråga alls, samtidigt som tre studenter stod för 58 % av de problemrelaterade frågorna, når enbart tillåtande av frågor den redan engagerade minoriteten: handledaren måste bjuda in frågan, vid en beslutspunkt före lösningsvägen eller efter ett felaktigt försök.
 
 ## Namnge det läge du designar för
 

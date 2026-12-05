@@ -14,7 +14,7 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,11 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-29T03:40:00-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
+updated: "2026-12-03T01:45:00-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -114,6 +118,8 @@ Tamko unaloweza kubadilisha:
 > **Matumizi ya AI katika kozi hii.** Nataka utoke katika kozi hii ukiweza kufanya X mwenyewe, kwa hivyo natathmini X moja kwa moja. Unaweza kutumia AI kwa [matumizi yanayoruhusiwa] kwenye [orodha ya kazi]; huwezi kuitumia kwa [matumizi yaliyozuiwa], kwa sababu hayo ndiyo ninayotia alama. Ukitumia AI mahali popote katika kazi yako, niambie katika [mahali pamoja palipotajwa, kama mstari wa kutamka kwenye kila kazi] uliitumia kwa nini na ubandike maagizo. Kutamka hakutapunguza alama zako kamwe. Kukosa kutamka matumizi ndicho kitu kinachobeba matokeo. Ikiwa huna uhakika kama matumizi yanaruhusiwa, niulize kabla ya kuwasilisha, si baadaye.
 
 Sentensi hiyo ya mwisho inahamisha hatua ya uamuzi hadi kabla ya kazi, na hiyo ndiyo hatua pekee ambapo swali ni la bei ndogo kujibiwa.
+
+Sentensi moja katika tamko hilo inafanya kazi zaidi kuliko inavyoonekana. Ukumbusho wa sentensi mbili kwamba GenAI inapaswa kufanya kazi kama mwalimu wa ziada badala ya chanzo cha majibu ulitosha, katika jaribio la bahati nasibu la muda wa muhula mmoja lenye wanafunzi 1,024 wa mwaka wa kwanza wa programu, kuongeza maagizo yanayoelekezwa kwenye kujifunza kwa asilimia 8 mara moja na kwa asilimia 6 kwenye mtihani wa mwisho wa muhula wiki sita baadaye, bila mazoezi, maoni au kipindi cha kuongeza nguvu ([[xiao-brief-instruction-prompting-skills-2026|Xiao na wenzake, 2026]]). Faida ilianguka katika vipengele viwili ambavyo sentensi hiyo inavitaja, ulinzi na itifaki ya ufundishaji, badala ya kuenea kwenye sita ambavyo utafiti unavipima. Vikomo viwili vinakuja navyo: tamko hilo halikuongeza alama za mtihani, na mafunzo yaliyofundisha vipengele sita waziwazi yalipata pointi 39 hadi 51. Kwa hivyo ongeza sentensi hiyo kama sakafu, si kama uingiliaji mzima. Inagharimu mstari mmoja na inamfikia kila mwanafunzi darasani, ikiwemo wale ambao hawangeuliza kamwe "kwa ajili ya kujifunza" inamaanisha nini.
 
 ## Panga mazungumzo manne kabla hayajatokea
 
