@@ -1,7 +1,7 @@
 ---
 title: Teacher AI Competency
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-04T09:55:00-05:00"
+updated: "2026-12-05T03:52:00-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -81,7 +81,7 @@ Practice level tracks what a teacher can afford to show. Across 31 studies of un
 
 Mastery reports do not discriminate practice. Across three interviews over two years, 87% of the 74 [[k-12|K-12]] teachers described growing mastery and 70% goal achievement, yet practice split — 39 still used AI only to substitute for routine tasks, 35 reached student-centered use — and 82% separately described AI output overriding their professional judgment. A faculty can therefore score high on competence while the tool has taken judgment out of the work. The accounts of the 35 who changed describe room to adapt the tool to their own approach; the accounts of those who did not describe mandates and restricted choice ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
 
-Frameworks specify what a teacher should know and stay silent about the conditions under which that knowledge is exercised. [[ji-judgment-space-dialogic-inquiry-2027|Ji and Mercer (2026)]] read UNESCO's teacher framework, the OECD teaching compass, DigCompEdu and the BEME review as one genre of list, and note that the OECD's insistence that AI must not replace human judgment arrives without an account of what would make the claim true. Competency models that add another dimension therefore miss the gap the paper names.
+Frameworks specify what a teacher should know and stay silent about the conditions under which that knowledge is exercised. [[ji-judgement-space-dialogic-inquiry-2027|Ji and Mercer (2026)]] read UNESCO's teacher framework, the OECD teaching compass, DigCompEdu and the BEME review as one genre of list, and note that the OECD's insistence that AI must not replace human judgment arrives without an account of what would make the claim true. Competency models that add another dimension therefore miss the gap the paper names.
 
 ## The competency gap
 

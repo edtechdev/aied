@@ -3,7 +3,7 @@ title: "Ƙwarewar Malamai kan AI (Teacher AI Competency)"
 created: "2026-12-04T14:55:00-05:00"
 updated: "2026-12-04T14:55:00-05:00"
 translation_of: "concepts/teacher-ai-competency"
-source_updated: "2026-12-04T09:55:00-05:00"
+source_updated: "2026-12-05T03:52:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
@@ -78,7 +78,7 @@ Matakin aiki yana bin abin da malami zai iya nuna. A cikin nazari 31 kan malaman
 
 Rahoton ƙwarewa ba ya bambanta aiki. A cikin tattaunawa uku a tsawon shekaru biyu, 87% daga cikin malamai 74 na [[k-12|K-12]] sun bayyana ƙwarewa da ke ƙaruwa kuma 70% sun bayyana cimma manufa, duk da haka aiki ya rabu — 39 har yanzu suna amfani da AI don maye gurbin ayyukan yau da kullum kawai, 35 sun kai ga amfani da ke tsakiya kan ɗalibi — kuma 82% a daban sun bayyana cewa fitowar AI ta wuce hukuncinsu na sanaʼa. Don haka sashen ilimi zai iya samun maki mai yawa kan ƙwarewa alhali kayan aikin ya cire hukunci daga aikin. Labaran 35 ɗin da suka canja sun bayyana fili don daidaita kayan aikin da hanyarsu; labaran waɗanda ba su canja sun bayyana umarni da ƙuntatawar zaɓi ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
 
-Tsare-tsare suna bayyana abin da malami ya kamata ya sani kuma suna yin shiru kan yanayin da ake amfani da wannan ilimin. [[ji-judgment-space-dialogic-inquiry-2027|Ji da Mercer (2026)]] sun karanta tsarin malamai na UNESCO, kamfas ɗin koyarwa na OECD, DigCompEdu da nazarin BEME a matsayin nauʼi ɗaya na jeri, kuma sun lura cewa nacewar OECD cewa AI ba za ta maye gurbin hukuncin ɗan Adam ba ya zo ba tare da bayanin abin da zai sa wannan daʼawar ta zama gaskiya ba. Don haka tsarin ƙwarewa da ke ƙara wani ɓangare yana rasa giɓin da takardar ta ambata.
+Tsare-tsare suna bayyana abin da malami ya kamata ya sani kuma suna yin shiru kan yanayin da ake amfani da wannan ilimin. [[ji-judgement-space-dialogic-inquiry-2027|Ji da Mercer (2026)]] sun karanta tsarin malamai na UNESCO, kamfas ɗin koyarwa na OECD, DigCompEdu da nazarin BEME a matsayin nauʼi ɗaya na jeri, kuma sun lura cewa nacewar OECD cewa AI ba za ta maye gurbin hukuncin ɗan Adam ba ya zo ba tare da bayanin abin da zai sa wannan daʼawar ta zama gaskiya ba. Don haka tsarin ƙwarewa da ke ƙara wani ɓangare yana rasa giɓin da takardar ta ambata.
 
 ## Gibar ƙwarewa
 
