@@ -1,7 +1,7 @@
 ---
 title: Usability Research
 created: "2026-08-24T02:15:00-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-05T05:43:16-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -10,7 +10,7 @@ confidence: high
 methods: [usability-research]
 reviewed_by: [editor]
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
-connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026]
+connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
 ---
 
 > **Usability research** — the empirical study of how users interact with a software system, and of its usability, usefulness, and user experience (UX). Drawn from human–computer interaction (HCI), usability research evaluates whether an AI educational tool is usable, learnable, efficient, and satisfying — the qualities that determine whether learners actually adopt and benefit from it. It is distinct from, but complementary to, [[qualitative-research|qualitative inquiry]] into learning phenomena and [[quantitative-research|quantitative efficacy]]: usability research focuses on the *interaction between person and system*, not on learning outcomes per se.
@@ -40,6 +40,7 @@ Usability and UX research answer questions like: Can students figure out how to 
 - **AI learning tool evaluation.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]], and [[anvil-ai-educational-animations|educational animations]] are evaluated for usability and UX.
 - **Human–robot and [[conversational-ai|conversational AI]] interaction.** [[icub-humanoid-storytelling-llm-hri-2025|The humanoid storytelling study]] is an explicit usability study of [[llm|LLM]]-powered interaction; [[conversational-ai-agents-umbrella-review-2026|an umbrella review of conversational AI agents]] identifies usability and interaction quality as a recurring theme.
 - **Design and refinement.** Usability findings feed iterative design (see [[design-thinking|design thinking]] and [[learning-design|learning design]]), improving tools before or alongside efficacy testing.
+- **Usability attributes as a diagnosis of design failure.** [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]] retargets Nielsen's five attributes, learnability, efficiency, memorability, error and satisfaction, at educational AI agents. Her argument is that a gap on any of them is a learning failure built into the artifact, not a student's misuse of it. The typology is conceptual and offers no measures.
 - **One instrument across contexts, and the ceiling that limits it.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]] held domain, task, and instrument constant while educational level varied, so 144 students' ratings of 893 feedback answers and 237 reports compare contexts rather than disciplines — and only perceived accuracy differed across levels. The study also names the limit of this kind of user evaluation: 72.2 to 86.4 percent of students averaged at least 4 of 5, and the authors state that their non-significant differences do not establish equivalence because no margin was set in advance.
 - **Rater design reported as part of the finding.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] had 25 domain-matched experts judge 92 regenerated lectures against a [[rubrics|rubric]] anchored at "a standard [[online-teaching-and-learning|MOOC]] lecture's quality," assigning each video to a single reviewer (k = 1) to spread the panel across more of the lecture set instead of collecting repeat ratings. The trade-off is modeled rather than hidden: a random-intercept model attributes about 35 percent of residual variance to the reviewer (ICC = 0.35) and intervals are reviewer-clustered, which is how an expert panel can report "87 percent at or above the bar" with an honest range.
 
