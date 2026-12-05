@@ -4,10 +4,10 @@ created: "2026-12-04T10:43:15-05:00"
 updated: "2026-12-04T10:43:15-05:00"
 type: resource
 summary: "開源、可自架的課程建構器，把一個主題或上傳的文件變成課節、練習、有來源依據的導師，以及用 OpenUI 即時生成的介面。"
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

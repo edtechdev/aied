@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:43:15-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 type: resource
 summary: "Créateur de cours auto-hébergé et open source qui transforme un sujet ou des documents téléversés en leçons, exercices, tuteur ancré dans les sources et interfaces générées à la volée avec OpenUI."
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

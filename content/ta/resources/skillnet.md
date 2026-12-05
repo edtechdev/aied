@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:43:15-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 type: resource
 summary: "ஒரு தலைப்பையோ பதிவேற்றிய ஆவணங்களையோ பாடங்கள், பயிற்சிகள், மூலங்களைத் தாங்கி நிற்கும் ஆசிரியர் மற்றும் OpenUI மூலம் அப்போதே உருவாக்கப்படும் இடைமுகங்களாக மாற்றும் திறந்த மூல, சுய-வழங்கல் பாடநெறி உருவாக்கி."
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

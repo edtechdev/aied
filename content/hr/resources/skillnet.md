@@ -4,10 +4,10 @@ created: "2026-12-04T10:43:15-05:00"
 updated: "2026-12-04T10:43:15-05:00"
 type: resource
 summary: "Alat za izradu kolegija otvorenog koda koji se samostalno hosta i od teme ili učitanih dokumenata gradi lekcije, vježbe, tutora utemeljenog na izvorima i sučelja koja se u hodu generiraju s OpenUI."
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

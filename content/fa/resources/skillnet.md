@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:43:15-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: resource
 summary: "سازندهٔ کورس خودمیزبان و متن‌باز که یک موضوع یا سندهای بارگذاری‌شده را به درس‌ها، تمرین‌ها، آموزشیاری دارای منبع و رابط‌هایی که با OpenUI در جا ساخته می‌شوند تبدیل می‌کند."
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

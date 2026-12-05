@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:43:15-05:00"
 translation_note: "Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή."
 type: resource
 summary: "Αυτοφιλοξενούμενος κατασκευαστής μαθημάτων ανοιχτού κώδικα που μετατρέπει ένα θέμα ή ανεβασμένα έγγραφα σε ενότητες, ασκήσεις, έναν δάσκαλο με τεκμηρίωση και διεπαφές που παράγονται επιτόπου με το OpenUI."
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

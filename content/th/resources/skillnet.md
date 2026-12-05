@@ -4,10 +4,10 @@ created: "2026-12-04T10:43:15-05:00"
 updated: "2026-12-04T10:43:15-05:00"
 type: resource
 summary: "ตัวสร้างรายวิชาโอเพนซอร์สที่โฮสต์เอง ซึ่งเปลี่ยนหัวข้อหรือเอกสารที่อัปโหลดให้เป็นบทเรียน แบบฝึกหัด ผู้ติวที่อ้างอิงแหล่งที่มา และส่วนต่อประสานที่สร้างขึ้นทันทีด้วย OpenUI"
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

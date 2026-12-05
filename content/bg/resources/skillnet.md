@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:43:15-05:00"
 translation_note: "Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика."
 type: resource
 summary: "Самостоятелно хостван конструктор на курсове с отворен код, който превръща тема или качени документи в уроци, упражнения, преподавател, опрян на източниците, и интерфейси, генерирани в движение с OpenUI."
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:43:15-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 type: resource
 summary: "Itsenäisesti ylläpidettävä avoimen lähdekoodin kurssinrakentaja, joka muuttaa aiheen tai ladatut asiakirjat tunneiksi, harjoituksiksi, lähteisiin nojaavaksi ohjaajaksi ja OpenUI:lla lennossa tuotetuiksi käyttöliittymiksi."
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

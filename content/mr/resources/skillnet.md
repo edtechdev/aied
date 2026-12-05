@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:43:15-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: resource
 summary: "मुक्त-स्रोत, स्व-होस्ट केलेला अभ्यासक्रम-रचनाकार जो एखादा विषय किंवा अपलोड केलेली कागदपत्रे धडे, सराव, स्रोत-आधारित ट्यूटर आणि OpenUI सह तत्काळ तयार होणाऱ्या इंटरफेसांमध्ये रूपांतरित करतो."
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

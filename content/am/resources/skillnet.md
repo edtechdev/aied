@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:43:15-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: resource
 summary: "ክፍት ምንጭ፣ በራስ የሚስተናገድ የትምህርት ክፍል ገንቢ፤ አንድን ርዕስ ወይም የተጫኑ ሰነዶችን ወደ ትምህርቶች፣ መልመጃዎች፣ በምንጮች ላይ የተመሠረተ አስተማሪና በOpenUI በቅጽበት የሚመነጩ ገጽታዎች ይለውጣል።"
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

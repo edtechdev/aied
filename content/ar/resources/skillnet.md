@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:43:15-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 type: resource
 summary: "باني مقررات مفتوح المصدر ويُستضاف ذاتيًا، يحوّل موضوعًا أو مستندات مرفوعة إلى دروس وتمارين ومدرّس قائم على المصادر وواجهات تُولَّد فورًا عبر OpenUI."
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

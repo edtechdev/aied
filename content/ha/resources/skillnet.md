@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:43:15-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Buɗaɗɗen mai gina kwas wanda kai ke ɗaukar nauyinsa, wanda ke mai da wani batu ko takardun da ka loda su zama darussa, ayyukan motsa jiki, malami mai tushe, da fuskokin muʼamala da ake ƙirƙira kai tsaye da OpenUI."
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

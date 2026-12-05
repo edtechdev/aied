@@ -4,10 +4,10 @@ created: "2026-12-04T10:43:15-05:00"
 updated: "2026-12-04T10:43:15-05:00"
 type: resource
 summary: "Конструктор курсів із відкритим кодом для самостійного розміщення, що перетворює тему або завантажені документи на уроки, вправи, репетитора з опорою на джерела та інтерфейси, згенеровані на льоту за допомогою OpenUI."
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

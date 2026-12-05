@@ -4,10 +4,10 @@ created: "2026-12-04T10:43:15-05:00"
 updated: "2026-12-04T10:43:15-05:00"
 type: resource
 summary: "Bir konuyu ya da yüklenen belgeleri derslere, alıştırmalara, kaynağa bağlı bir öğretmene ve OpenUI ile anında üretilen arayüzlere dönüştüren açık kaynak, kendi barındırılan kurs oluşturucu."
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

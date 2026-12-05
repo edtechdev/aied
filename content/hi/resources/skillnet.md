@@ -4,10 +4,10 @@ created: "2026-12-04T10:43:15-05:00"
 updated: "2026-12-04T10:43:15-05:00"
 type: resource
 summary: "ओपन सोर्स, स्व-होस्टेड कोर्स बिल्डर जो किसी विषय या अपलोड किए गए दस्तावेज़ों को पाठ, अभ्यास, एक स्रोत-आधारित ट्यूटर और OpenUI के साथ तुरंत बनने वाले इंटरफ़ेस में बदल देता है।"
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"

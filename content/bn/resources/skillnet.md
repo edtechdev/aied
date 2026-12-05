@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:43:15-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 type: resource
 summary: "ওপেন সোর্স, স্ব-হোস্টেড কোর্স নির্মাতা, যা একটি বিষয় বা আপলোড করা নথিকে পাঠ, অনুশীলন, উৎসভিত্তিক টিউটর এবং OpenUI দিয়ে তাৎক্ষণিকভাবে তৈরি ইন্টারফেসে রূপান্তরিত করে।"
-url: https://skillnet.es/en/
+url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
-author_url: https://skillnet.es/en/
+author_url: https://skillnet.es/
 resource_type: [application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"
