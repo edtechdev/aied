@@ -1,7 +1,7 @@
 ---
 title: Well-Being
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-02T13:30:00-05:00"
+updated: "2026-12-05T09:55:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -89,6 +89,8 @@ A structural equation model of 502 university faculty found AI literacy predicte
 **For teachers, competence reaches well-being only through job satisfaction.** [[kayali-ai-literacy-tpack-wellbeing-2026|Kayalı et al. (2026)]] modeled 350 in-service teachers and found [[ai-literacy|AI literacy]] fed every AI-[[tpack]] component strongly (β = 0.65 to 0.73), but the components split on satisfaction: AI technological content knowledge raised it (β = 0.41) while technical knowledge alone lowered it (β = −0.30). Satisfaction then carried the effect to emotional, psychological and social well-being (β = 0.42, 0.68 and 0.57) with no direct paths surviving — though the model explains only 11 percent of satisfaction.
 
 The clearest prevalence figure in a single institution comes from a survey at one large UK university, where a quarter of 2,020 respondents reported using generative AI for mental health support in the previous six months. [[lambert-genai-mental-health-support-students-2026|Lambert and colleagues (2026)]] found use concentrated among students with lower well-being on a validated positive-wellbeing scale, students with a declared disability, students aged 26 to 29, and students identifying as Asian — and 2.7% said they had turned to the tool while experiencing thoughts of self-harm. That is a support route operating outside counseling services, which is why the authors argue universities should anticipate it rather than treat it as a novelty. The limits are steep: one institution, a 9.1% response rate, and self-reported use.
+
+A youth mental-health review supplies the design side of the same picture. A PRISMA review of 57 studies of AI-enabled digital mental health interventions for adolescents and young adults in Malaysia reports that acceptance rose from 8.3% to 36.8% after use in one study and fell from 53.19 to 44.62 in another. It reads that divergence as interaction design rather than exposure deciding uptake, and organizes the rest around engagement, therapeutic alliance, effectiveness and ethics (Mohd Shah & Mohd Zaharim, 2026, [*AI-enabled digital mental health interventions for youth: A systematic review of AI readiness, user engagement, and wellbeing*](https://doi.org/10.1016/j.chbah.2026.100403)). Two cautions apply before it is used to justify a campus service. The review examines no educational setting and no learning outcome, so it speaks to the support students reach for rather than to instruction, and its six-item appraisal scored all 57 included studies at 100%, so it cannot separate stronger evidence from weaker.
 
 A scoping review of 28 studies of conversational AI in higher education found that digital well-being was rarely considered an explicit design objective, with most studies evaluating learning performance, usability, satisfaction, or technology acceptance instead. That is the evaluation gap the evidence leaves open, and the review's fourth principle, responsible AI use and digital well-being, exists only because the reviewed designs did not supply it ([[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]]).
 

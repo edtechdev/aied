@@ -5,6 +5,7 @@ updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/pradubwate-illusion-ai-competence-miscalibration-2026.md']
+source_url: "https://doi.org/10.1016/j.chbah.2026.100407"
 confidence: low
 page_kind: [framework]
 research_method: [literature review]

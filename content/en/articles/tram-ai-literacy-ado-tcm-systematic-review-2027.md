@@ -13,6 +13,7 @@ audience: [instructors, curriculum designers, researchers]
 page_kind: [synthesis]
 published: "2027"
 sources: ['raw/papers/tram-ai-literacy-ado-tcm-systematic-review-2027.md']
+source_url: "https://doi.org/10.1002/jcal.70378"
 confidence: medium
 evidence_context: educational
 contributors: [editor]

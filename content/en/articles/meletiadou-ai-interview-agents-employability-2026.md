@@ -5,6 +5,7 @@ updated: "2026-12-04T09:48:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/meletiadou-ai-interview-agents-employability-2026.md']
+source_url: "https://doi.org/10.3390/educsci16122052"
 confidence: medium
 evidence_context: educational
 page_kind: [evaluation]

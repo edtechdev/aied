@@ -12,6 +12,7 @@ level: [higher ed, adult learning]
 audience: [researchers, instructors, instructional designers]
 page_kind: [framework]
 sources: ['raw/papers/ai-mindset-psychological-framework-2026.md', 'raw/papers/ai-mindset-chbah-2026-100402.md']
+source_url: \"https://doi.org/10.1016/j.chbah.2026.100402\"
 confidence: high
 ---
 

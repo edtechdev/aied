@@ -7,6 +7,7 @@ pedagogy: [motivation, self-efficacy]
 technology: [conversational-ai, intelligent-tutoring]
 ethics: [equity-in-ai-education]
 sources: ['raw/papers/ada-female-coded-chatbot-gender-stereotypes-2026.md']
+source_url: \"https://doi.org/10.1016/j.chbah.2026.100392\"
 confidence: high
 research_method: [quasi-experiment, system development]
 page_kind: [evaluation]
