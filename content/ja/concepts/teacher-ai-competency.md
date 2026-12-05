@@ -1,7 +1,7 @@
 ---
 title: 教師の AI リテラシー
 created: "2026-10-10T22:55:24-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-05T03:52:00-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -12,7 +12,7 @@ audience: [faculty developers, learners, instructors]
 level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-05T03:52:00-05:00"
 translation_of: concepts/teacher-ai-competency
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -33,8 +33,12 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-05"
+    agent: hermes-agent
 connected_concepts: [ai-literacy, educational-development, teacher-role, prompt-engineering, learning-design, scaffolding, metacognition, assessment-validity, equity-in-ai-education, ethics, self-efficacy, human-in-the-loop-ai, agency, cognitive-offloading, educational-policy-ai, ai-education, tpack, teacher-education, pedagogy]
-connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-ai-literacy-psychological-dimensions-2026, ding-genai-colleague-teacher-depletion-2026, cerioli-human-centered-ai-literacy-schools-2026, wilcoxen-steiner-bell-ai-lesson-planning-2026, ussenbay-chemistry-teachers-ai-professional-development-2026, walkington-teacher-in-loop-personalized-tasks-2026, roy-aila-lesson-planning-teacher-choices-2026, ai-misconceptions-indonesian-k12-teachers-2026, manto-ai-integration-mathematics-education-systematic-review-2026, multimodal-assessment-literacy-l2-teachers-genai-2026, teacher-ai-literacy-professional-development-meta-2026, intelligent-tpack-pd-intervention-hongkong-2025, ailithub-ai-literacy-case-infrastructure-2026, typology-generative-ai-tools-education-2026, generative-ai-k12-teaching-learning-systematic-review-2026, pedagogy-first-technology-second-teacher-knowledge-2026, choi-teacher-ai-interaction-lesson-design-2026, preservice-teachers-responsible-genai-2026, melo-llm-classroom-observation-teach-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, genai-pd-ai-pck-learning-gain-2026, ai-tpack-teacher-multi-agent-workflow, teacher-ai-teaming-five-levels, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, teacher-ai-adoption-confidence, ai-pedagogical-orientation, ai-literacy-assessment-misalignment, quest-ai-inquiry-preservice-teachers, sangwa-epiq-ai-faculty-readiness-2026, llm-cultural-relevance-k12, institutional-change-framework-ai, teachingcoach-chatbot-instructor-guidance, laidlaw-genai-identity-crisis-faculty-2026, raffaghelli-situated-ai-ethics-2026, guillen-curriculum-genai-teacher-competence-2026, stenalt-good-education-teacher-ai-conceptions-2026, ukraine-ai-literacy-secondary-framework-2026, wang-teacher-ai-co-design-review-2026, talebzadeh-ai-group-activity-roles-2026, xai-teachers-trust-edtech-recommendations-2026, teacher-ai-literacy-prompt-feedback-quality-2026, vassallo-ai-guilt-complex-faculty-2026, mesenhoeller-teachers-ai-differentiation-acceptance-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, watson-rainie-ai-challenge-faculty-survey-2026, ai-integration-instructional-design-collaboratory-2026, assessing-teachers-ai-literacy-measurement-tools-2026, adaptive-ai-model-teacher-educators-2025, physics-faculty-learning-community-ai-2026, authentic-assessments-generative-ai-pilot-2026, teachers-configure-educational-chatbots-2026, capability-decision-model-teacher-readiness-2026, k12-teachers-genai-beliefs-five-countries-2026, teachers-ai-belief-profiles-talis-2024-2026, microlearning-ai-modules-vocational-teacher-education-2026, eduwild-teacher-configured-chatbots-failures-2026, chen-ai-visualization-teaching-competency-scale-2026, bursic-ai-residency-education-curriculum-2026, yuan-teacher-need-satisfaction-genai-2026, white-scandinavian-teachers-genai-attitudes-2026, moreira-choez-explainable-ml-faculty-digital-competence-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, chen-future-faculty-development-ai-2027, ji-judgement-space-dialogic-inquiry-2027, zhou-school-support-teacher-ai-competence-2026, khayitov-preservice-teacher-ai-competence-quasi-experiment-2026, wu-yi-wang-genai-readiness-scale-teachers-2026]
+connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-ai-literacy-psychological-dimensions-2026, ding-genai-colleague-teacher-depletion-2026, cerioli-human-centered-ai-literacy-schools-2026, wilcoxen-steiner-bell-ai-lesson-planning-2026, ussenbay-chemistry-teachers-ai-professional-development-2026, walkington-teacher-in-loop-personalized-tasks-2026, roy-aila-lesson-planning-teacher-choices-2026, ai-misconceptions-indonesian-k12-teachers-2026, manto-ai-integration-mathematics-education-systematic-review-2026, multimodal-assessment-literacy-l2-teachers-genai-2026, teacher-ai-literacy-professional-development-meta-2026, intelligent-tpack-pd-intervention-hongkong-2025, ailithub-ai-literacy-case-infrastructure-2026, typology-generative-ai-tools-education-2026, generative-ai-k12-teaching-learning-systematic-review-2026, pedagogy-first-technology-second-teacher-knowledge-2026, choi-teacher-ai-interaction-lesson-design-2026, preservice-teachers-responsible-genai-2026, melo-llm-classroom-observation-teach-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, genai-pd-ai-pck-learning-gain-2026, ai-tpack-teacher-multi-agent-workflow, teacher-ai-teaming-five-levels, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, teacher-ai-adoption-confidence, ai-pedagogical-orientation, ai-literacy-assessment-misalignment, quest-ai-inquiry-preservice-teachers, sangwa-epiq-ai-faculty-readiness-2026, llm-cultural-relevance-k12, institutional-change-framework-ai, teachingcoach-chatbot-instructor-guidance, laidlaw-genai-identity-crisis-faculty-2026, raffaghelli-situated-ai-ethics-2026, guillen-curriculum-genai-teacher-competence-2026, stenalt-good-education-teacher-ai-conceptions-2026, ukraine-ai-literacy-secondary-framework-2026, wang-teacher-ai-co-design-review-2026, talebzadeh-ai-group-activity-roles-2026, xai-teachers-trust-edtech-recommendations-2026, teacher-ai-literacy-prompt-feedback-quality-2026, vassallo-ai-guilt-complex-faculty-2026, mesenhoeller-teachers-ai-differentiation-acceptance-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, watson-rainie-ai-challenge-faculty-survey-2026, ai-integration-instructional-design-collaboratory-2026, assessing-teachers-ai-literacy-measurement-tools-2026, adaptive-ai-model-teacher-educators-2025, physics-faculty-learning-community-ai-2026, authentic-assessments-generative-ai-pilot-2026, teachers-configure-educational-chatbots-2026, capability-decision-model-teacher-readiness-2026, k12-teachers-genai-beliefs-five-countries-2026, teachers-ai-belief-profiles-talis-2024-2026, microlearning-ai-modules-vocational-teacher-education-2026, eduwild-teacher-configured-chatbots-failures-2026, chen-ai-visualization-teaching-competency-scale-2026, bursic-ai-residency-education-curriculum-2026, yuan-teacher-need-satisfaction-genai-2026, white-scandinavian-teachers-genai-attitudes-2026, moreira-choez-explainable-ml-faculty-digital-competence-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, chen-future-faculty-development-ai-2027, zhou-school-support-teacher-ai-competence-2026, khayitov-preservice-teacher-ai-competence-quasi-experiment-2026, wu-yi-wang-genai-readiness-scale-teachers-2026, zhang-teacher-self-efficacy-ai-mediated-reconstruction-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -87,6 +91,10 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 
 **力量の構築は、枯渇の経路に答えません。**同じ436人の大学のデザイン専攻の教師への調査で、[[ding-genai-colleague-teacher-depletion-2026|Dingら(2026)]]は、生成的AIの利用が教授の[[self-efficacy|自己効力感]](β = 0.322)とAI不安(β = 0.268)を同時に高め、その不安がより少ない革新的な教授とより多い仕事からの撤退を予測することを見出しました(β = −0.152 と β = 0.264)。技能だけを築く専門性開発のプログラムは、2つ目の経路に手をつけないままです。調整変数は組織的な支援と心理的契約の違反であり、能力ではありませんでした。
 
+実践の水準は、教師が示す余裕のある範囲を反映します。大学の英語教師を対象とした31の研究では、41件のコード化された言及が教師中心の統合を記述し、学生中心の実践が27件、抵抗が16件でした。レビューは、教師中心の水準を、高度なAIコンピテンシーも[[educational-policy-ai|機関の承認]]も必要としない水準として読みます。コンピテンシーを問われている教師にとっては安全な選択肢です。抵抗はより完全な撤退であり、コンピテンシーへの挫折に特異的に結びつきます。教師たちは、道具を専門職としてのコンピテンシーと、書くことを教える目的への脅威として描写します。数は教師の数ではなく言及の数です([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]])。
+
+習得の報告は実践を区別しません。2年間にわたる3回のインタビューで、74人の[[k-12|K-12]]教師の87%が習得の伸びを、70%が目標達成を述べましたが、実践は分かれました。39人は依然としてAIを定型業務の代替にのみ使い、35人が学生中心の利用に達し、82%が別に、AIの出力が自分の専門的判断を上書きすると述べました。したがって、教員組織は高いコンピテンシーの点数を得ながら、道具が仕事から判断を奪っていることがありえます。変化した35人の語りは、道具を自分のアプローチに合わせる余地を述べ、変化しなかった人々の語りは指示と制限された選択を述べます([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]])。
+
 フレームワークは教師が何を知るべきかを特定し、その知識が行使される条件については沈黙します。[[ji-judgement-space-dialogic-inquiry-2027|Ji and Mercer (2026)]]は、ユネスコの教師フレームワーク、OECDのteaching compass、DigCompEdu、そしてBEMEのレビューをひとつの種類の一覧として読み、AIが人間の判断を代替してはならないというOECDの主張が、それを真にするものの説明を欠いたまま届くことを指摘します。したがって、もうひとつの次元を付け加える能力モデルは、この論文が名指す隔たりを見逃します。
 
 ## リテラシーの乖離
@@ -118,9 +126,13 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 - **七つのコンピテンシーのクラスターと、最も弱い環としての倫理。** 78研究の主題統合は、プロンプトエンジニアリング、AI出力の[[critical-thinking|批判的評価]]、倫理的意識とバイアス検出、教授内容の整合、概念的なAIリテラシー、人間による監督と省察のクラスターを導きます。プロンプトエンジニアリングは最も一貫して記録され、単一の技能ではなく**発達的なスペクトル**として振る舞うため、レビューアはそれを新しい媒体を通じて行われる教授学的推論、すなわち外部化された設計上の決定としてのプロンプトと理解するのが最善だと論じました。倫理的意識は、養成前段階の研究で**最も弱く記録されたコンピテンシー**でした([[spyropoulou-genai-instructional-design-systematic-review-2026|Spyropoulou & Kameas, 2026]])。
 - **教師は自分の評価技能を過大評価する。** **AIが生成した学習目標のうち、改訂なしですべての質基準を満たしたのは38.3%だけ**という発見に加えて、養成前段階の教師は**チャットボットの出力を評価する自分の能力を体系的に過大評価**しており、レビューアはこれを宣言的な欠如ではなく知覚上の欠如の可能性として読みました。だからこそ彼らは、コンピテンシーは自己申告ではなくパフォーマンスの成果物(授業計画、決定のログ、マイクロティーチング)を通じて評価されるべきだと論じるのです。自己評価の信頼性の低さは、訓練が対処しようとしているまさにその文献で示されているからです。
 
+自信を高める訓練は、自動的にコンピテンシーを高める訓練ではありません。[[zhang-teacher-self-efficacy-ai-mediated-reconstruction-2026|Zhangら]]は教師を対象とした105の研究をレビューし、AIは効力感に付け加わるのではなく、効力感の条件を再構築すると論じます。AIに支えられた成功を道具に帰する教師は、道具がなくなれば消える自信を育てますが、自分が修正し説明できる授業に帰する教師は、転移する効力感を育てます。彼らの枠組みは、操作的・教授学的・批判的な効力感を分け、倫理と人間の判断を独自の筋に置きます。道具のコースに折り込むことが、彼らが報告する比較では倫理的コンピテンシーの伸びを生まなかったからです。
+
 ## 効果的な専門能力開発
 
 ナレッジベースの PD に関する文献は、効果的なアプローチを次のように特定しています。
+
+- **コンピテンシーとの関連を担うのは採用ではなく能力です:** 中国の教師719人の間で、GenAIの統合は主に認知的な適応性(0.42)と学習の機敏さ(0.35)を通じて知覚されたコンピテンシーと関連し、直接の経路はわずかでした([[duan-genai-cognitive-adaptability-teacher-competence-2026|Duan and Zhang (2026)]])。
 
 - **集中的で理論に基づくプログラム:** 163人の教師・養成課程の学生を対象とした[[genai-pd-ai-pck-learning-gain-2026|集中的な GenAI PD プログラム]]は、AI-PCK の全構成要素で顕著な伸びを生み、養成前の学生が最も大きな利益を得ました。[[teacher-education-ai-literacy-sdt-2026|自己決定理論に基づく PD]]は、欲求を支える訓練が教師の AI リテラシー、態度、[[student-engagement|関与]]を改善し、不安を減らすことを示しています。
 - **[[design-based-research|デザインベース]]で統合的なアプローチ:** [[genai-literacy-training-teacher-education-dbr-2026|DBR に基づく GenAI リテラシー訓練]]は、技術的な知識と GenAI 以前のツールへの過度の偏重に対処します。[[rail-ed-genai-literacy-teacher-education|統合的で発達的な枠組み]]と[[sec-ai-literacy-narrative-review-2026|社会情緒的な力量との統合]]は、リテラシーを純粋な技法を超えて広げます。
@@ -155,6 +167,8 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 
 時間割上の時間なしの訓練は学生に届きません。iRAISEの2026年の4カ国レビューはこの点を構造的に述べます。カリキュラム、教師の訓練、教材は、学校がデジタル・AIリテラシーを教える時間を確保しない限り——専用の授業や教科を横断するプロジェクトを通じて——限られた影響しか持ちません。そしてそれは、既存のどの内容や活動が削減され、置き換えられるかについての決定を強います([[cerioli-human-centered-ai-literacy-schools-2026|Cerioli, 2026]])。このレビューはまた、訓練を報酬のある労働時間の内側に置き、初任の教師教育から始めてキャリアを通じて続け、教科と役割によって差別化します。能力を個人の達成ではなく労働条件として扱う条件です。その4つの事例研究のすべてで、何かが使われたかどうかを決めたのは、道具の入手可能性ではなく教師の自信でした。
 
+- **テクノストレスは自信とは別の制約です。** 中国の大学教師904人の間で、生成的AIに関わるテクノストレスは、テクノ効力感の正の関連とほぼ同じ大きさで教授学的な革新と負に関連し、認知的クラフティングが両方の経路を部分的に媒介しました([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie and Zhao, 2026]])。
+
 ## 教師のAIリテラシーの測定
 
 [[guillen-curriculum-genai-teacher-competence-2026|Guillén-Gámez (2026)]]は、434人の現職教師を対象に、TAMに基づく診断的な測定器具を検証しました。カリキュラム計画における生成的AI利用のデジタル・コンピテンシーについては、行動の意図が主要な予測変数であり、自己効力感が根本的な駆動因でした。
@@ -170,6 +184,8 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 測定は個人を正しい単位と想定しますが、役割の分配はその想定を弱めます。[[chen-future-faculty-development-ai-2027|Chenら(2026)]]は、7つの教師の役割のうち5つを教授チームに分配しながら、基礎的な技術的・倫理的な能力は全員に共通に保ちます。したがって個人のスコアが記述するのは、コースが実際に動いている能力ではなく、一人の貢献分なのです。個人だけを測定するプログラムは、十分な人員のチームを、部分的な教師の集まりとして読むことになります。
 
 比較の課題は、その判断を決着させることなく可視化できます。[[yip-preservice-lesson-planning-genai-judgement-2026|Yip ら (2027)]]は、18人の養成課程の学生に授業を計画させ、生成 AI に同じ授業の下書きを作らせ、そのうえで何を残し、変え、退けたかを説明させました。3つのパターンが現れました——教師中心の伝統主義者、選択的な協働者、そして新興の戦略家です——そしてその違いは、プロンプトの流暢さではなく、以前の経験と、授業が誰の責任かについての信念を反映していました。この手順はコンピテンシーの課題として使えます。評価的な推論の証拠を生み出しますが、よい判断とは何かについての共有された基準は生み出しません。
+
+**設計上の決定は、目的、判断、結果によって採点できます。** 小学校教員養成課程の4人の学生が8週間かけてGeminiのエージェントを構築し、選んだものをRaspberry Pi 5のロボットに移して、学びの遅い学生と英語を練習します。著者らは、述べられた教授学的な目的とモデルの出力についての評価的な判断が、結果を伴う変更に先行する場合にのみ編集として数え、単なる改訂は数えません。この規則は、設計上の決定が採点されるあらゆる場面に移せます。動く成果物と、変更を正当化できる成果物を分けるからです。[[vibe-coding|バイブコーディング]]は、目的とは別のことをしながら動くエージェントを生みました。8回の回顧的なインタビューは判断を描写しますが、それが育ったことを示すことはできません([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee and Kim, 2026]])。
 
 ## 教師の AI リテラシーと変容する教師の役割
 
