@@ -1,15 +1,6 @@
----
-name: newsletter-educator-editorial-pass
-description: "Use when doing a final educator-facing newsletter edit."
-version: 1.0.0
-author: AI agent
-license: MIT
-category: research
-metadata:
-  <AGENT_KEY>:
-    tags: [newsletter, editing, educators, links, publishing]
-    related_skills: [newsletter-issue-drafting, newsletter-publishing, humanizer]
----
+# Absorbed: newsletter-educator-editorial-pass
+
+Original description: Use when doing a final educator-facing newsletter edit.
 
 # Educator-facing newsletter editorial pass
 

@@ -8,7 +8,7 @@ category: research
 metadata:
   <AGENT_KEY>:
     tags: [translation, i18n, build, verification, astro]
-    related_skills: [translation-batch-fanout, locale-parity-audit, newsletter-locale-closeout]
+    related_skills: [translation-batch-fanout, locale-parity-audit, newsletter-localization]
 ---
 
 # Localized build verification

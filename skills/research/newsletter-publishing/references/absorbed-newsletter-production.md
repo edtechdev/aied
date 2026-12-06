@@ -1,15 +1,6 @@
----
-name: newsletter-production
-description: "Use when finalizing or publishing a newsletter issue."
-version: 1.0.0
-author: AI agent
-license: MIT
-category: research
-metadata:
-  <AGENT_KEY>:
-    tags: [newsletter, links, publishing, verification]
-    related_skills: [newsletter-issue-drafting, newsletter-publishing, newsletter-educator-editorial-pass, humanizer]
----
+# Absorbed: newsletter-production
+
+Original description: Use when finalizing or publishing a newsletter issue.
 
 # Newsletter production gate
 

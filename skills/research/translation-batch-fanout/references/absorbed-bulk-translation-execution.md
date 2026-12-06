@@ -1,14 +1,6 @@
----
-name: bulk-translation-execution
-description: "Use when running a large bulk translation job."
-version: 1.0.0
-author: hermes-agent
-license: MIT
-metadata:
-  <AGENT_KEY>:
-    tags: [translations, subagents, providers, concurrency]
-    related_skills: [locale-coverage-catchup, translation-batch-fanout, delegated-batch-drafting, unattended-wave-pipeline]
----
+# Absorbed: bulk-translation-execution
+
+Original description: Use when running a large bulk translation job.
 
 # Executing a bulk translation job
 

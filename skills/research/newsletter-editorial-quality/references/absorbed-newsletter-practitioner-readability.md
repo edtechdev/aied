@@ -1,15 +1,6 @@
----
-name: newsletter-practitioner-readability
-description: "Use when newsletter summaries read abstract or number-heavy."
-version: 1.0.0
-author: AI agent
-license: MIT
-category: research
-metadata:
-  <AGENT_KEY>:
-    tags: [newsletter, editing, readability, practitioners]
-    related_skills: [newsletter-editorial-humanizer, newsletter-highlight-selection, newsletter-editorial-quality]
----
+# Absorbed: newsletter-practitioner-readability
+
+Original description: Use when newsletter summaries read abstract or number-heavy.
 
 # Newsletter practitioner readability
 

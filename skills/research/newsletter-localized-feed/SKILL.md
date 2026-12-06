@@ -8,7 +8,7 @@ category: research
 metadata:
   <AGENT_KEY>:
     tags: [newsletter, rss, i18n, astro, localization]
-    related_skills: [newsletter-localized-routing, newsletter-localization, newsletter-production]
+    related_skills: [newsletter-localization, newsletter-publishing]
 ---
 
 # Localized newsletter feeds

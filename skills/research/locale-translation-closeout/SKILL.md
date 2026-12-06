@@ -8,13 +8,13 @@ category: research
 metadata:
   <AGENT_KEY>:
     tags: [translation, parity, repair, offline-editions]
-    related_skills: [bulk-translation-execution, translation-batch-fanout, translated-twin-repair, offline-edition-locale-rebuild, gate-rule-adjudication]
+    related_skills: [translation-batch-fanout, translation-batch-fanout, translated-twin-repair, offline-edition-locale-rebuild, gate-rule-adjudication]
 ---
 
 # Closing out a locale translation wave
 
 Use after a bulk fan-out has produced the pages: the locale has all its twins but the parity gate is not
-clean, or the locale needs its first offline edition. The execution layer is `bulk-translation-execution`;
+clean, or the locale needs its first offline edition. The execution layer is `translation-batch-fanout`;
 per-page repair is `translated-twin-repair`; the edition build is `offline-edition-locale-rebuild`. This
 skill is the closeout order and the defects that survive a green-looking wave.
 

@@ -1,14 +1,6 @@
----
-name: newsletter-locale-backfill
-description: "Use when one newsletter series spans many locales."
-version: 1.0.0
-license: MIT
-category: research
-metadata:
-  <AGENT_KEY>:
-    tags: [newsletter, translation, i18n, fan-out]
-    related_skills: [newsletter-localization, newsletter-locale-closeout, content-page-locale-refresh]
----
+# Absorbed: newsletter-locale-backfill
+
+Original description: Use when one newsletter series spans many locales.
 
 # Backfilling a newsletter series across locales
 

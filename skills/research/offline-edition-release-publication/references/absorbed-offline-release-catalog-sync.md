@@ -1,15 +1,6 @@
----
-name: offline-release-catalog-sync
-description: "Use when publishing rebuilt EPUB/PDF assets; sync catalog."
-version: 1.0.0
-author: hermes-agent
-license: MIT
-category: research
-metadata:
-  <AGENT_KEY>:
-    tags: [offline-editions, releases, ci-gates, build]
-    related_skills: [offline-edition-release-publication, offline-edition-locale-rebuild, artifact-release-verification, ci-build-artifact-reuse]
----
+# Absorbed: offline-release-catalog-sync
+
+Original description: Use when publishing rebuilt EPUB/PDF assets; sync catalog.
 
 # After a release is published, the tracked bookkeeping still has to catch up
 

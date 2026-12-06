@@ -1,15 +1,6 @@
----
-name: wiki-translated-facet-parity
-description: "Use when editing wiki frontmatter facets across locales."
-category: research
-version: 1.0.0
-author: hermes-agent
-license: MIT
-metadata:
-  <AGENT_KEY>:
-    tags: [wiki, frontmatter, parity, locales, connected-lists]
-    related_skills: [connected-list-facet-migration, locale-parity-audit, parity-mechanical-repair, wiki-ingest-verification]
----
+# Absorbed: wiki-translated-facet-parity
+
+Original description: Use when editing wiki frontmatter facets across locales.
 
 # Syncing a frontmatter facet across translated twins
 

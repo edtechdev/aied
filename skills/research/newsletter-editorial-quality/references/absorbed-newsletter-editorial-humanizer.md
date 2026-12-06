@@ -1,15 +1,6 @@
----
-name: newsletter-editorial-humanizer
-description: "Use when humanizing or proofreading newsletter prose."
-version: 1.0.0
-author: AI agent
-license: MIT
-category: research
-metadata:
-  <AGENT_KEY>:
-    tags: [newsletter, editing, humanizer, provenance]
-    related_skills: [newsletter-educator-editorial-pass, humanizer, newsletter-issue-drafting]
----
+# Absorbed: newsletter-editorial-humanizer
+
+Original description: Use when humanizing or proofreading newsletter prose.
 
 # Newsletter editorial humanizer
 

@@ -1,6 +1,6 @@
 ---
 name: translation-batch-fanout
-description: "Use when fanning one source file out to many locales."
+description: "Use when translating one source into many locales or bulk."
 version: 1.0.0
 author: AI agent
 license: MIT
@@ -8,7 +8,7 @@ category: research
 metadata:
   <AGENT_KEY>:
     tags: [translation, i18n, subagents, verification]
-    related_skills: [newsletter-localization, newsletter-locale-closeout, delegated-batch-drafting, locale-parity-audit]
+    related_skills: [newsletter-localization, delegated-batch-drafting, locale-parity-audit]
 ---
 
 # Translation batch fan-out
@@ -113,3 +113,9 @@ borrow the notice from, say so rather than inventing wording.
   paragraph rather than failing the locale.
 - **Added-studies titles translated** in the long list that links English article pages. Keep them
   English and say so in the report; only the surrounding prose and headings are translated.
+
+## Absorbed skills
+
+These were separate skills; their full procedures are preserved here so the catalog stays one entry per job.
+
+- `bulk-translation-execution` — Use when running a large bulk translation job; full procedure: `references/absorbed-bulk-translation-execution.md`.

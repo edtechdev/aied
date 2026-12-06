@@ -1,15 +1,6 @@
----
-name: astro-newsletter-publishing
-description: "Use when adding a new page family to the Astro site."
-version: 1.0.0
-author: AI agent
-license: MIT
-category: research
-metadata:
-  <AGENT_KEY>:
-    tags: [astro, content-collections, routes, rss, i18n, newsletter]
-    related_skills: [newsletter-publishing, newsletter-issue-drafting, wiki-site-quality]
----
+# Absorbed: astro-newsletter-publishing
+
+Original description: Use when adding a new page family to the Astro site.
 
 # Wiring a new page family into the Astro knowledge-base site
 

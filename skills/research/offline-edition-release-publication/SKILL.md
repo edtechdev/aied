@@ -1,6 +1,6 @@
 ---
 name: offline-edition-release-publication
-description: "Use when publishing EPUB/PDF/llms release assets."
+description: "Use when publishing EPUB/PDF/llms assets and catalog."
 category: research
 version: 1.0.0
 metadata:
@@ -85,3 +85,10 @@ Give sizes, SHA-256 prefixes, page counts, and the stable release URLs. Do not a
 chat. If the edition was not published, say the site still serves the previous file rather than implying
 it is live. EPUB/PDF are rebuild-on-demand: never fold them into a routine content commit or a translation
 loop.
+
+## Absorbed skills
+
+These were separate skills; their full procedures are preserved here so the catalog stays one entry per job.
+
+- `artifact-release-verification` — Use when publishing rebuilt binaries to a release or CDN; full procedure: `references/absorbed-artifact-release-verification.md`.
+- `offline-release-catalog-sync` — Use when publishing rebuilt EPUB/PDF assets; sync catalog; full procedure: `references/absorbed-offline-release-catalog-sync.md`.

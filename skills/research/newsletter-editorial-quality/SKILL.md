@@ -1,6 +1,6 @@
 ---
 name: newsletter-editorial-quality
-description: "Use when finalizing newsletter edits and locale chrome."
+description: "Use when finalizing or humanizing newsletter prose."
 version: 1.0.0
 author: AI agent
 license: MIT
@@ -8,7 +8,7 @@ category: research
 metadata:
   <AGENT_KEY>:
     tags: [newsletter, editing, provenance, localization, astro]
-    related_skills: [newsletter-editorial-humanizer, newsletter-localized-routing, newsletter-production]
+    related_skills: [newsletter-issue-drafting, newsletter-publishing, humanizer]
 ---
 
 # Newsletter editorial quality
@@ -108,3 +108,11 @@ the arrow direction from the existing `viewAllPages` string; a hard-coded `→` 
 - **Globe hidden on a translated issue.** The route can be correct while `showSwitcher` is false and the
   translation map lacks the issue route.
 - **A wrapper exit reported as build success.** Check the log's actual exit and the built routes.
+
+## Absorbed skills
+
+These were separate skills; their full procedures are preserved here so the catalog stays one entry per job.
+
+- `newsletter-practitioner-readability` — Use when newsletter summaries read abstract or number-heavy; full procedure: `references/absorbed-newsletter-practitioner-readability.md`.
+- `newsletter-educator-editorial-pass` — Use when doing a final educator-facing newsletter edit; full procedure: `references/absorbed-newsletter-educator-editorial-pass.md`.
+- `newsletter-editorial-humanizer` — Use when humanizing or proofreading newsletter prose; full procedure: `references/absorbed-newsletter-editorial-humanizer.md`.

@@ -6,7 +6,7 @@ version: 1.0.0
 metadata:
   <AGENT_KEY>:
     tags: [llms, exports, attachment-size, split, release]
-    related_skills: [offline-edition-release-publication, wiki-epub-export, offline-release-catalog-sync]
+    related_skills: [offline-edition-release-publication, wiki-epub-export, offline-edition-release-publication]
 ---
 
 # The llms text exports

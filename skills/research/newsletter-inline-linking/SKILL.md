@@ -8,7 +8,7 @@ category: research
 metadata:
   <AGENT_KEY>:
     tags: [newsletter, editing, links, concepts, readability]
-    related_skills: [newsletter-practitioner-readability, newsletter-editorial-humanizer, wiki-inline-links]
+    related_skills: [newsletter-editorial-quality, newsletter-editorial-quality, wiki-inline-links]
 ---
 
 # Newsletter inline linking
@@ -118,7 +118,7 @@ what the thing is, because the URL is the only other context the reader gets.
 
 - A humanization-only pass preserves the digit multiset. A readability pass may delete a number that
   does not change the decision; every surviving number keeps its value. The number rules live in
-  `newsletter-practitioner-readability`.
+  `newsletter-editorial-quality`.
 - Removing a statistic must not remove the surrounding concept link. The link is part of the
   explanation; the number is the part being trimmed.
 - Report the number policy used: preserved, or removed with a list of what went. Do not claim "numbers

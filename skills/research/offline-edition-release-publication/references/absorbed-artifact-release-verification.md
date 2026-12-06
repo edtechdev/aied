@@ -1,9 +1,6 @@
----
-name: artifact-release-verification
-description: "Use when publishing rebuilt binaries to a release or CDN."
-category: research
-version: 1.0.0
----
+# Absorbed: artifact-release-verification
+
+Original description: Use when publishing rebuilt binaries to a release or CDN.
 
 # Publishing and Verifying Rebuilt Artifacts
 

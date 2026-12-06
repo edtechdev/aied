@@ -1,6 +1,6 @@
 ---
 name: newsletter-publishing
-description: "Use when publishing a newsletter page family on a site."
+description: "Use when publishing a newsletter page or final issue."
 version: 1.0.0
 author: AI agent
 license: MIT
@@ -18,7 +18,7 @@ site is another. This skill is the second: where the files live, what the routes
 carries, and which consumers have to learn about the new page type before it looks native.
 
 The wire-level recipe (field names, paths, the collection block, the routes, the feed module, the icon
-tables, the verification commands) is in `references/astro-newsletter-publishing.md`. Read it before
+tables, the verification commands) is in `references/absorbed-astro-newsletter-publishing.md`. Read it before
 touching code.
 
 ## When to Use
@@ -134,3 +134,10 @@ feed is unchanged**. Then fetch the pages over the site's own preview server and
 - **Dropping the in-page contents list.** An issue written for email keeps its own `## Contents`; on the
   site the right rail already builds a TOC from the headings, so the body list is a duplicate. Ask which
   one to keep rather than silently deleting either.
+
+## Absorbed skills
+
+These were separate skills; their full procedures are preserved here so the catalog stays one entry per job.
+
+- `astro-newsletter-publishing` — Use when adding a new page family to the Astro site; full procedure: `references/absorbed-astro-newsletter-publishing.md`.
+- `newsletter-production` — Use when finalizing or publishing a newsletter issue; full procedure: `references/absorbed-newsletter-production.md`.

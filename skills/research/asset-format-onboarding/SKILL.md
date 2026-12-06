@@ -8,7 +8,7 @@ license: MIT
 metadata:
   <AGENT_KEY>:
     tags: [release-assets, catalog, manifest, copy-modules, gates]
-    related_skills: [llms-text-exports, offline-edition-release-publication, offline-release-catalog-sync]
+    related_skills: [llms-text-exports, offline-edition-release-publication]
 ---
 
 # Onboarding a new asset format

@@ -8,7 +8,7 @@ category: research
 metadata:
   <AGENT_KEY>:
     tags: [newsletter, site-notes, editing, locales, publishing]
-    related_skills: [newsletter-editorial-quality, newsletter-production, newsletter-practitioner-readability]
+    related_skills: [newsletter-editorial-quality, newsletter-publishing, newsletter-editorial-quality]
 ---
 
 # Newsletter site notes

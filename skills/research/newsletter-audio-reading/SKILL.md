@@ -8,7 +8,7 @@ category: research
 metadata:
   <AGENT_KEY>:
     tags: [newsletter, audio, tts, release, publishing]
-    related_skills: [newsletter-production, podcast-episode-publishing, newsletter-issue-release]
+    related_skills: [newsletter-publishing, podcast-episode-publishing, newsletter-issue-release]
 ---
 
 # Newsletter audio reading

@@ -8,7 +8,7 @@ category: research
 metadata:
   <AGENT_KEY>:
     tags: [newsletter, translation, i18n, astro, routing]
-    related_skills: [newsletter-production, newsletter-publishing, new-page-translation]
+    related_skills: [newsletter-issue-drafting, newsletter-publishing, new-page-translation]
 ---
 
 # Localizing a newsletter issue
@@ -120,3 +120,11 @@ Check the built output, not just the source:
   isolated; the translation collection is a separate consumer.
 - **A full-corpus build assumed to be quick.** The build runs several minutes; use the larger heap and
   verify `page(s) built`, the exit status, and the generated route before reporting success.
+
+## Absorbed skills
+
+These were separate skills; their full procedures are preserved here so the catalog stays one entry per job.
+
+- `newsletter-localized-routing` — Use when a newsletter needs a translated locale route.; full procedure: `references/absorbed-newsletter-localized-routing.md`.
+- `newsletter-locale-closeout` — Use when finishing a batch of translated newsletter issues.; full procedure: `references/absorbed-newsletter-locale-closeout.md`.
+- `newsletter-locale-backfill` — Use when one newsletter series spans many locales.; full procedure: `references/absorbed-newsletter-locale-backfill.md`.

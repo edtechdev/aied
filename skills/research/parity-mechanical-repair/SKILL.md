@@ -87,3 +87,9 @@ After the mechanical pass, stamp `source_updated` to the English `updated` and `
 whose content now matches, then run strict parity per page family and the full gate suite. A family is
 done at `0 failing, 0 warnings` for every locale, or when the only remainder is a word-count ratio you
 can name.
+
+## Absorbed skills
+
+These were separate skills; their full procedures are preserved here so the catalog stays one entry per job.
+
+- `wiki-translated-facet-parity` — Use when editing wiki frontmatter facets across locales.; full procedure: `references/absorbed-wiki-translated-facet-parity.md`.

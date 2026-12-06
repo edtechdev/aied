@@ -1,15 +1,6 @@
----
-name: newsletter-locale-closeout
-description: "Use when finishing a batch of translated newsletter issues."
-version: 1.0.0
-author: AI agent
-license: MIT
-category: research
-metadata:
-  <AGENT_KEY>:
-    tags: [newsletter, translation, localization, astro, closeout]
-    related_skills: [newsletter-localization, newsletter-localized-routing, newsletter-editorial-quality]
----
+# Absorbed: newsletter-locale-closeout
+
+Original description: Use when finishing a batch of translated newsletter issues.
 
 # Newsletter locale closeout
 

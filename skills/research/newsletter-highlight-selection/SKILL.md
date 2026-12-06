@@ -8,7 +8,7 @@ category: research
 metadata:
   <AGENT_KEY>:
     tags: [newsletter, curation, editing, prioritization]
-    related_skills: [newsletter-issue-drafting, newsletter-educator-editorial-pass, humanizer]
+    related_skills: [newsletter-issue-drafting, newsletter-editorial-quality, humanizer]
 ---
 
 # Choosing, ordering and phrasing the studies in an issue
@@ -19,7 +19,7 @@ goout, and apply it again when the user says an issue reads as repetitive or abs
 
 ## Priorities
 
-- **The audience sections are written to the shape in `newsletter-practitioner-readability`, and that skill
+- **The audience sections are written to the shape in `newsletter-editorial-quality`, and that skill
   is loaded before drafting rather than after review.** Readers are practitioners: instructors, faculty
   developers, software developers and administrators. Depth follows consequence, and a study that does not
   change a decision gets one tail line whatever its quality.

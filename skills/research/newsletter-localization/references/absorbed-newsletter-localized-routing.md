@@ -1,15 +1,6 @@
----
-name: newsletter-localized-routing
-description: "Use when a newsletter needs a translated locale route."
-version: 1.0.0
-author: AI agent
-license: MIT
-category: research
-metadata:
-  <AGENT_KEY>:
-    tags: [newsletter, translation, astro, routing, i18n]
-    related_skills: [newsletter-localization, newsletter-publishing, newsletter-production]
----
+# Absorbed: newsletter-localized-routing
+
+Original description: Use when a newsletter needs a translated locale route.
 
 # Routing a translated newsletter issue
 
