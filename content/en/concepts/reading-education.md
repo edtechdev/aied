@@ -1,7 +1,7 @@
 ---
 title: "Reading Education"
 created: "2026-11-05T02:16:00-05:00"
-updated: "2026-12-05T09:40:00-05:00"
+updated: "2026-12-06T01:53:31-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -18,8 +18,12 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-06"
+    agent: hermes-agent
 connected_concepts: [ai-education, language-learning, writing-education, english-education, educational-nlp, assessment, motivation, scaffolding, neurodiversity, accessibility, generative-ai]
-connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026]
+connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026, robledo-ai-tutoring-foundational-literacy-2026]
 ---
 
 > **Reading education** — the teaching and assessment of reading: comprehension, fluency, vocabulary and the motivation to read, together with the design of texts at the right difficulty for a reader. In [[ai-education|AI in education]] the literature runs along four lines: tools that support readers while they read, tools that assess reading, tools that adapt or generate text for a reader's level, and the measurement question underneath all three — what makes a text hard, and whether **readability** captures it. Reading is a domain in its own right, distinct from [[language-learning|language learning]] (acquiring another language), [[english-education|English education]] (EAP/EFL/ESL, which carries its own reading-and-readability strand) and [[writing-education|writing education]] (composing text): it is about the reader's encounter with text. The evidence is promising but uneven — several pilots, a handful of validated instruments, and few controlled comparisons. Where only a small study exists, the evidence is reported as such.
@@ -90,6 +94,8 @@ Early-elementary fluency is the exception so far: in one school, first and secon
 The largest test of an AI reading tutor so far is a dose-response, not a trial. In Northern Ireland, 5,004 pupils in P3, P5, P7 and Year 8 used Amira Learning across 114 schools. Improvement on the platform's own reading measure rose from an effect size of 0.06 below 10 minutes a week to 0.45 at 30 minutes or more. A matched comparison of 778 pairs put the top-tier difference at 0.25. Only 7.03% of pupils reached the intended dose, and every measure came from inside the platform, so the curve describes practice on Amira's tasks as much as reading growth ([[afonso-reading-with-ai-northern-ireland-2026|Afonso and Alexander, 2026]]).
 
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes and colleagues (2026)]] tested whether a chatbot helps readers in a pre-registered experiment with 344 Year 10 students across seven English secondary schools. Each student read two history passages with an LLM, with note-taking, or with both; three days later, note-taking alone beat the LLM on literal retention (d = 0.44), comprehension (d = 0.38) and free recall (d = 0.21). LLM + Notes recovered some ground on the first two but not on free recall (beta = -0.08, p = .854). Students rated the LLM easier, more helpful and more enjoyable while scoring lower, and 25.63% of those in the combined condition copied more than 70% of its wording into their notes.
+
+**Early foundational literacy is a different design problem.** A 2026 Fab AI guide argues that an AI reading tutor must know the target language's sound–symbol mapping, introduce sounds in a validated sequence and supply decodable text — capabilities that general reading tools and existing AI tutoring benchmarks largely do not test ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo and Davidson, 2026]]).
 
 ## Common Misconceptions
 
