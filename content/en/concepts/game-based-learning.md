@@ -1,14 +1,14 @@
 ---
 title: Game-Based Learning
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-16T05:36:00-05:00"
+updated: "2026-12-06T08:55:00-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
 ---
 
 > **Game-based learning (GBL)** — the use of games themselves (digital or physical) as the medium and context for learning, where the game's mechanics, challenges, and progression carry educational content. Learners learn *through* playing. Relatedly, **gamification** applies game-design elements (points, badges, levels, leaderboards) to non-game learning activities without turning them into full games. In AI and [[educational-robotics|robotics]] education, both approaches are used to make technical content engaging and motivating.
@@ -31,6 +31,7 @@ GBL is grounded in [[motivation|motivation]], [[student-engagement|student engag
 - **AI [[conversational-ai|conversational agents]] in simulation games:** Wenzel, Geiger, and Liening (2026) derive the CAIS-GBL framework — four design principles and fifteen design features for AI conversational agents in digital game-based learning — from theory-driven meta-requirements spanning cognitive, motivational, [[affective-computing|affective]], and [[sociocultural-learning|socio-cultural]] engagement, with an [[equity-in-ai-education|equity]]-by-design stance. Their instantiated agent (Lara) in a business simulation game was positively received for cognitive and [[community-of-inquiry|social presence]] and [[self-regulated-learning|self-regulated learning]] support, addressing the common gap of limited [[formative-assessment|formative]] feedback and structured reflection in simulation games.
 
 - **AI-GBL effectiveness:** A [[meta-analysis-systematic-review|meta-analysis]] covering 55 studies of AI-supported game-based learning reports gains in knowledge, intrinsic motivation and affective engagement, though just 4 studies (7%) cleared its High-quality bar and only 4 (7%) were [[rct|RCTs]] ([[ai-game-based-learning-systematic-review-2026|Kaşarcı & Yurt, 2026]]). Effectiveness turned on aligning the AI mechanism with a stated [[learning-theories|learning theory]].
+- **Learned models rarely close the loop, and the clean trial was null.** A PRISMA review of 49 ML-in-games studies found most models only predict play — five of 31 validated at the learner level, two used a learned policy — and its largest randomized trial raised game progress (5.60 vs. 4.49 levels) without raising learning gains (6.60 vs. 6.87 points, p = 0.67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda et al., 2026]]).
 
 - **[[generative-ai|GenAI]] as the game's author, not its player:** [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] had a model draft seven characters and narrative material for an offline mystery role-play game, and the game then beat the same instructor's lecture in a 42-per-arm randomized trial (partial *η*² = 0.566). Students never used the AI, so the effect belongs to the format.
 

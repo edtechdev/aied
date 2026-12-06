@@ -6,12 +6,19 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-04
-**Total backlog:** 0 articles awaiting a full text · 8 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-06
+**Total backlog:** 3 articles awaiting a full text · 10 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
-Nothing is awaiting a full text as of 2026-12-04. **Resolved 2026-12-04:** the MDPI PDF for Meletiadou, *When AI Acts, How Do Students Experience Interview Practice?* (DOI 10.3390/educsci16122052) was retrieved in full (128,945 characters) and ingested as `meletiadou-ai-interview-agents-employability-2026`. Previously resolved by ingestion on 2026-12-03: `samat-dq-friend-chatbot-digital-intelligence-primary-2026` (previously listed here; page exists in the corpus). Previously resolved 2026-11-29:
+Three items from the 2026-12-06 run could not be retrieved in full and are waiting on a PDF
+(screened in scope, worth ingesting):
+
+- [Assessment Professionals’ Journey to Owning GenAI Adoption](https://aalhe.scholasticahq.com/article/172641-assessment-professionals-journey-to-owning-genai-adoption) — DOI: 10.61669/001c.172641 (the Scholastica page renders only navigation chrome; no PDF galley was reachable)
+- [What Did the Control Group Actually Receive? A Systematic Review of How Generative AI Trials in Education Report Their Comparison Conditions](https://doi.org/10.17605/osf.io/7jzyr) — DOI: 10.17605/osf.io/7jzyr (OSF overview page carries the abstract only; the download endpoint returned HTTP 500)
+- [A meta-analysis of generative AI tools’ effects on learning outcomes in online learning environments](https://doi.org/10.24059/olj.v30i4.5280) — DOI: 10.24059/olj.v30i4.5280 (the OJS page serves the abstract and references; no galley link was exposed)
+
+Nothing else is awaiting a full text as of 2026-12-06. **Resolved 2026-12-04:** the MDPI PDF for Meletiadou, *When AI Acts, How Do Students Experience Interview Practice?* (DOI 10.3390/educsci16122052) was retrieved in full (128,945 characters) and ingested as `meletiadou-ai-interview-agents-employability-2026`. Previously resolved by ingestion on 2026-12-03: `samat-dq-friend-chatbot-digital-intelligence-primary-2026` (previously listed here; page exists in the corpus). Previously resolved 2026-11-29:
 `krebs-educator-roles-higher-education-interviews-2026`,
 `bellingham-novelty-assessment-ai-literacy-2026`,
 `conrad-dyad-triad-human-ai-collaboration-2026`,
@@ -42,6 +49,8 @@ Open-access candidates screened in scope and ranked worth ingesting, held back b
 - [When answers end inquiry: epistemic emotions and the epistemic delegation boundary in generative AI-supported learning](https://doi.org/10.3389/fpsyg.2026.1961265) — DOI: 10.3389/fpsyg.2026.1961265
 - [Supervising AI-mediated research: the SAGE-R framework for accountable research ownership](https://doi.org/10.3389/feduc.2026.2030368) — DOI: 10.3389/feduc.2026.2030368
 - [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](https://arxiv.org/abs/2612.06141)
+- [A pilot educational framework for AI-enhanced digital manufacturing and reflective skill development](https://doi.org/10.1016/j.caeo.2026.100342) — DOI: 10.1016/j.caeo.2026.100342
+- [Abstraction, embodiment and cognitive delegation to language models](https://doi.org/10.3389/fpsyg.2026.2038980) — DOI: 10.3389/fpsyg.2026.2038980
 
 ## Ingested pages whose source text is truncated (PDF needed)
 

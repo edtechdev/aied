@@ -1,7 +1,7 @@
 ---
 title: "Legal Education"
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-06T08:55:00-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -16,7 +16,7 @@ page_kind: [synthesis]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [academic-integrity, assessment-validity, authentic-assessment, ai-use-disclosure, governance, educational-policy-ai, critical-thinking, case-based-learning, socratic-method, experiential-learning, professional-training, career-development-and-readiness, ai-literacy, hallucination-risk, legal-issues-and-risks]
-connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026]
+connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026, hargreaves-vibe-coding-simulated-legal-client-2026]
 ---
 
 > **Legal Education** — the professional preparation of lawyers, and the discipline in which [[generative-ai|generative AI]] raises the strongest version of the question every program faces: whether assisted performance on law-school tasks is evidence of the analysis the license depends on. Its structure is unusual. In the United States, [[governance|governance]] of the [[curriculum-design|curriculum]] runs through ABA accreditation and a licensure [[summative-assessment|examination]] rather than a ministry syllabus; teaching leans on the case method and [[socratic-method|Socratic]] dialogue, which depend on students arriving having done the preparatory reading themselves; clinics and legal writing courses carry the [[experiential-learning|experiential]] weight; and the professional conduct rules students will be bound by already apply to the tools they are being taught to use. AI enters through legal research platforms, drafting support, hypothetical generation, and bar preparation, and its signature failure is not a wrong grade but a fabricated citation.
@@ -44,6 +44,7 @@ Experimental evidence is beginning to arrive: [[xie-genai-mystery-game-legal-edu
 - **Task-specific profiles, not a leaderboard.** Under a blind protocol, the same out-of-the-box models that reached human bar-exam levels (cumulative scores 26–79 of 100) all failed the notary exam, which requires goal-directed legal planning under strict formal constraints — and were misled by deliberate traps embedded in it ([[llm-turing-test-italian-legal-exams-2026|Bertoli et al. (2026)]]).
 - **Journals, moot court and advising.** Screening submissions, preparing advocacy, and [[student-support-and-success|academic support]] programs using custom models trained on past exams, model answers and course materials.
 - **Assessment and integrity.** The recurring problem cases: undisclosed drafting, citation to non-existent authority, and exams that no longer measure unaided analysis.
+- **Simulated clients a single academic can build.** A first-year constitutional law tutorial swapped actor-based client interviews for a voice agent a legal academic with no programming experience built from AI coding tools for about 500 USD; 18 of 23 respondents said it helped them apply the proportionality test, and transcripts showed the factual–legal division holding unevenly ([[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]).
 
 - **An 82-work scoping review, mostly non-empirical.** [[lorteau-sarro-ai-legal-education-2025|Lorteau and Sarro (2025)]] map 82 works from 26 countries; 74% appeared after 2023 and only 22 were empirical. Unaided models pass law-school assessments but rank below students, and performance improves with detailed instructions and supplied authority without becoming reliable. The review's practical uses are generated materials, simulations, writing coaching and AI-skills instruction; its central risk is passive reliance, with [[assessment-validity|assessment]] as the pressure point.
 
