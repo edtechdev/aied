@@ -1,7 +1,7 @@
 ---
 title: "Reading with AI: Final Project Report"
 created: "2026-12-05T09:20:00-05:00"
-updated: "2026-12-05T09:20:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -23,7 +23,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Oxford Brookes University evaluated Amira Learning, a US reading tutor built on [[speech-and-voice-technologies|speech recognition]], across 114 Northern Ireland schools in the 2025/26 year for the Department of Education. Among the 5,004 pupils assessed at both ends, improvement on the platform's own reading measure rose with recorded use: an effect size of 0.06 below 10 minutes a week, 0.30 at 10 to 29 minutes, and 0.45 at 30 or more. Only 352 pupils (7.03%) reached the intended 30 minutes, and the more tightly matched comparison puts the top-tier difference at 0.25 rather than 0.45. The report states plainly that its outcomes were collected inside Amira, that pupils were grouped by recorded use rather than randomly allocated, and that improvement at Amira's tasks cannot be separated from improvement in reading, which makes it the largest [[assessment-validity|validity-limited]] evaluation of an [[intelligent-tutoring|AI tutor]] available so far rather than a demonstration that the tool raises reading attainment.
+> **Synthesis:** Oxford Brookes University evaluated Amira Learning, a US [[reading-education|reading]] tutor built on [[speech-and-voice-technologies|speech recognition]], across 114 Northern Ireland [[k-12|schools]] in the 2025/26 year for the Department of Education. Among the 5,004 pupils assessed at both ends, improvement on the platform's own reading measure rose with recorded use: an effect size of 0.06 below 10 minutes a week, 0.30 at 10 to 29 minutes, and 0.45 at 30 or more. Only 352 pupils (7.03%) reached the intended 30 minutes, and the more tightly matched comparison puts the top-tier difference at 0.25 rather than 0.45. The report states plainly that its outcomes were collected inside Amira, that pupils were grouped by recorded use rather than randomly allocated, and that improvement at Amira's tasks cannot be separated from improvement in reading, which makes it the largest [[assessment-validity|validity-limited]] evaluation of an [[intelligent-tutoring|AI tutor]] available so far rather than a demonstration that the tool raises reading attainment.
 
 ## Key Findings
 

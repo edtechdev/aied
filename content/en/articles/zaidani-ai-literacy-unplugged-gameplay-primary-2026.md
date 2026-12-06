@@ -1,7 +1,7 @@
 ---
 title: "AI Literacy in Learning from Data: A Quasi-Experimental Study of Embodied Gameplay within Unplugged Activities in Primary School"
 created: "2026-12-05T10:24:00-05:00"
-updated: "2026-12-05T10:24:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -23,7 +23,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Zaidani and colleagues (2026) tested whether [[embodied-learning|embodied]] play teaches the "learning from data" competency of [[ai-literacy|AI literacy]] better than the same content handled as desk work. Sixty sixth-graders in two intact classes at one Bandung primary school completed a modified DataBites activity: the experimental class enacted supervised-learning stages through whole-body games, the comparison class used worksheets and cards. After adjusting for pretest scores, the embodied class scored 11.68 points higher on a 16-item test, with normalized gains of 68.18% against 44.12%. The design is the paper's weak point and the authors say so at length, since one class per condition means classroom membership cannot be separated from the intervention, but it is a useful existence proof that AI literacy can be taught without devices in a school that lacks them.
+> **Synthesis:** Zaidani and colleagues (2026) tested whether [[embodied-learning|embodied]] play teaches the "learning from data" competency of [[ai-literacy|AI literacy]] better than the same content handled as desk work. Sixty sixth-graders in two intact classes at one Bandung [[primary-education|primary school]] completed a modified DataBites activity: the experimental class enacted supervised-learning stages through whole-body [[game-based-learning|games]], the comparison class used worksheets and cards. After adjusting for pretest scores, the embodied class scored 11.68 points higher on a 16-item test, with normalized gains of 68.18% against 44.12%. The design is the paper's weak point and the authors say so at length, since one class per condition means classroom membership cannot be separated from the intervention, but it is a useful existence proof that AI literacy can be taught without devices in a school that lacks them.
 
 ## Key Findings
 

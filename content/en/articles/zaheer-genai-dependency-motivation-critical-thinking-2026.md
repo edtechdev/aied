@@ -1,7 +1,7 @@
 ---
 title: "The Dark Side of Generative AI in Higher Education: Students' Perceived Experiences of GenAI Dependency, Academic Motivation, and Critical Thinking"
 created: "2026-12-05T09:50:00-05:00"
-updated: "2026-12-05T09:50:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -25,7 +25,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Zaheer and Hassan (2026) interviewed 22 undergraduate and graduate students at one Pakistani university and asked them to narrate how their use of [[generative-ai|generative AI]] developed. Their contribution is a definition rather than an estimate: [[cognitive-offloading|GenAI dependency]] is described as turning to the tool before making an independent attempt, progressively delegating tasks, displacing effortful generation and evaluation, and feeling less capable without it, which the authors separate from frequent use or legitimate assistance. Six themes organize the accounts: drift from assistance into automatic reliance, erosion of [[desirable-difficulties|productive struggle]], a shift from mastery toward completion, a perceived retreat of [[critical-thinking|critical thinking]], ambivalence and rationalization, and conditions the students said reduced their reliance. The authors are explicit that this is not evidence of decline: nothing was measured, the accounts are retrospective, and the sample is one institution, so the paper reports how students narrate dependency rather than that dependency caused anything.
+> **Synthesis:** Zaheer and Hassan (2026) interviewed 22 [[undergraduate-education|undergraduate]] and graduate students at one Pakistani [[higher-ed|university]] and asked them to narrate how their use of [[generative-ai|generative AI]] developed. Their contribution is a definition rather than an estimate: [[cognitive-offloading|GenAI dependency]] is described as turning to the tool before making an independent attempt, progressively delegating tasks, displacing effortful generation and evaluation, and feeling less capable without it, which the authors separate from frequent use or legitimate assistance. Six themes organize the accounts: drift from assistance into automatic reliance, erosion of [[desirable-difficulties|productive struggle]], a shift from mastery toward completion, a perceived retreat of [[critical-thinking|critical thinking]], ambivalence and rationalization, and conditions the students said reduced their reliance. The authors are explicit that this is not evidence of decline: nothing was measured, the accounts are retrospective, and the sample is one institution, so the paper reports how students narrate dependency rather than that dependency caused anything.
 
 ## Key Findings
 

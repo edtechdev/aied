@@ -1,7 +1,7 @@
 ---
 title: "When AI Acts, How Do Students Experience Interview Practice? AI Interview Agents and Graduate Employability in Higher Education"
 created: "2026-12-04T09:13:27-05:00"
-updated: "2026-12-04T09:48:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/meletiadou-ai-interview-agents-employability-2026.md']
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Meletiadou examined a six-week [[career-development-and-readiness|employability]] intervention in which 136 first-year Business Management students in Vietnam (n = 64) and Türkiye (n = 72) rehearsed interviews with a purpose-built Microsoft Copilot Studio agent before a simulated assessment center and an interview with a careers professional. Reflexive thematic analysis of 952 reflective diary entries produced five themes: repeated practice, confidence and perceived preparedness, [[feedback]] and self-awareness, the limits of AI simulation, and recommendations. Students valued flexible rehearsal and repeated attempts, while 98 diaries (72.1%) also named what the agent could not reproduce, positioning [[conversational-ai|AI interview practice]] as preparation for human interaction rather than a replacement for it.
+> **Synthesis:** Meletiadou examined a six-week [[career-development-and-readiness|employability]] intervention in which 136 first-year Business Management students in Vietnam (n = 64) and Türkiye (n = 72) rehearsed interviews with a purpose-built Microsoft Copilot Studio agent before a simulated assessment center and an interview with a careers professional. Reflexive thematic analysis of 952 reflective diary entries produced five themes: repeated practice, confidence and perceived preparedness, [[feedback]] and self-awareness, the limits of AI [[simulation|simulation]], and recommendations. Students valued flexible rehearsal and repeated attempts, while 98 diaries (72.1%) also named what the agent could not reproduce, positioning [[conversational-ai|AI interview practice]] as preparation for human interaction rather than a replacement for it.
 
 ## Key Findings
 

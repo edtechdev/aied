@@ -1,7 +1,7 @@
 ---
 title: "MarlenAI: An Agentic Development Environment for Extended Reality and Creative Coding in Higher Education"
 created: "2026-12-05T10:40:00-05:00"
-updated: "2026-12-05T10:40:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [design case]
@@ -23,7 +23,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Palazuelos-Alvarado and colleagues (2026) describe MarlenAI, a browser-based development environment for [[virtual-and-augmented-reality|extended reality]] and creative coding that bundles a code editor, live graphics preview and a Copilot-style chat agent into one page that runs client-side. Their field study followed 40 undergraduate computer science students through ten weeks of a computer graphics course, using a combined technology-acceptance and usability questionnaire. Perceived usefulness averaged 4.42 out of 5, ease of use 4.55 and intention to use 4.39, and the system scored 81.44 on the System Usability Scale, an A on the Sauro-Lewis curved scale. The authors are direct that this measures perception rather than learning: no outcome data were collected, the students were theirs, and the ratings arrived after grades were known.
+> **Synthesis:** Palazuelos-Alvarado and colleagues (2026) describe MarlenAI, a browser-based development environment for [[virtual-and-augmented-reality|extended reality]] and creative coding that bundles a code editor, live graphics preview and a Copilot-style chat agent into one page that runs client-side. Their field study followed 40 [[undergraduate-education|undergraduate]] [[cs-education|computer science]] students through ten weeks of a computer graphics course, using a combined technology-acceptance and [[usability-research|usability]] questionnaire. [[technology-acceptance-model|Perceived usefulness]] averaged 4.42 out of 5, ease of use 4.55 and intention to use 4.39, and the system scored 81.44 on the System Usability Scale, an A on the Sauro-Lewis curved scale. The authors are direct that this measures perception rather than learning: no outcome data were collected, the students were theirs, and the ratings arrived after grades were known.
 
 ## Key Findings
 

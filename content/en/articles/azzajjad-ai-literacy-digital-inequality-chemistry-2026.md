@@ -1,7 +1,7 @@
 ---
 title: "Digital inequality and AI literacy among chemistry students: The role of student agency in rural-center, semi-remote, and remote schools"
 created: "2026-12-05T10:16:00-05:00"
-updated: "2026-12-05T10:16:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -24,7 +24,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Azzajjad and Ahmar (2026) surveyed 236 chemistry students in grades 10 to 12 across eight schools in Donggala Regency, Central Sulawesi, sorted by how far each school sits from central education services. In a partial least squares model, perceived [[equity-in-ai-education|digital inequality]] predicted lower AI-assisted learning and lower critical [[ai-literacy|AI literacy]], and both of those predicted more [[agency|student agency]], which in turn predicted a higher perceived learning benefit. The indirect chain is the paper's argument: inequality does not only remove access, it works through the literacy and agency a student brings to the tool. The authors are careful about the ceiling on that claim, since every construct is a five-point self-report and the instrument is domain-general, so the "chemistry students" framing describes the sample rather than the subject matter.
+> **Synthesis:** Azzajjad and Ahmar (2026) surveyed 236 [[chemistry-education|chemistry students]] in grades 10 to 12 across eight [[k-12|schools]] in Donggala Regency, Central Sulawesi, sorted by how far each school sits from central education services. In a partial least squares model, perceived [[equity-in-ai-education|digital inequality]] predicted lower AI-assisted learning and lower critical [[ai-literacy|AI literacy]], and both of those predicted more [[agency|student agency]], which in turn predicted a higher perceived learning benefit. The indirect chain is the paper's argument: inequality does not only remove access, it works through the literacy and agency a student brings to the tool. The authors are careful about the ceiling on that claim, since every construct is a five-point self-report and the instrument is domain-general, so the "chemistry students" framing describes the sample rather than the subject matter.
 
 ## Key Findings
 

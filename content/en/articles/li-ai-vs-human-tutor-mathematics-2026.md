@@ -1,7 +1,7 @@
 ---
 title: "AI vs Human Tutor: Beyond Correct Answers to Pedagogical Interaction and Learner Understanding"
 created: "2026-12-05T09:26:00-05:00"
-updated: "2026-12-05T09:26:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -24,7 +24,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Li and Johnson (2026) compare a "Socratic style" AI mathematics tutor with an experienced human teacher across 48 sessions with 24 secondary students at one Cambridge school, coding every AI output twice: once for whether the mathematics was right, and once for whether its judgment of the student's work was right. The distinction matters because the two rates diverge: 405 of 434 mathematical outputs were correct (93.32%), but only 272 of 307 [[feedback|feedback]] or evaluation outputs were (88.60%), with 13 outright errors and 22 outputs the coders could not classify. Human sessions were also more than twice as long in dialogue turns, 47 against 19, and students spoke roughly three times as many words to the human. The authors are careful about what this shows: it is a case study of [[socratic-method|Socratic tutoring]] as interaction, not a test of [[learning-gains|learning]], and they read the results as evidence that mathematical correctness and pedagogical judgment are separate capabilities.
+> **Synthesis:** Li and Johnson (2026) compare a "Socratic style" AI [[math-education|mathematics]] tutor with an experienced human [[teacher-role|teacher]] across 48 sessions with 24 [[secondary-education|secondary]] students at one Cambridge school, coding every AI output twice: once for whether the mathematics was right, and once for whether its judgment of the student's work was right. The distinction matters because the two rates diverge: 405 of 434 mathematical outputs were correct (93.32%), but only 272 of 307 [[feedback|feedback]] or evaluation outputs were (88.60%), with 13 outright errors and 22 outputs the coders could not classify. Human sessions were also more than twice as long in dialogue turns, 47 against 19, and students spoke roughly three times as many words to the human. The authors are careful about what this shows: it is a case study of [[socratic-method|Socratic tutoring]] as interaction, not a test of [[learning-gains|learning]], and they read the results as evidence that mathematical correctness and [[pedagogy|pedagogical]] judgment are separate capabilities.
 
 ## Key Findings
 

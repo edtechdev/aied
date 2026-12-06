@@ -1,7 +1,7 @@
 ---
 title: "Agentic Regulated Learning: A Bounded, Deterministic Governance Architecture for Process-Level Explainability in Adaptive Learning Systems"
 created: "2026-12-05T10:48:00-05:00"
-updated: "2026-12-05T10:48:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 evidence_context: educational
 foundations: [agentic-ai]
@@ -25,7 +25,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** West, Yang and Liu (2026) argue that explainable AI in education has answered the wrong question: systems explain their predictions, while a learner needs to know why an intervention happened, what comes next, and what would change the system's mind. Their Agentic Regulated Learning architecture splits the job, with machine-learning models proposing actions and a bounded, deterministic controller deciding among them using teacher-authored, versioned routines, and recording every decision in a trace a learner can replay. They prove the controller cannot oscillate or intervene without limit, and a simulation supports it: 6.7 stance changes per hour against 18.6 for a direct machine-learning policy, and next-stance predictability rising from 0.01 to 0.42 at about 28 microseconds per decision. The reference implementation produced 349 replayable traces in a three-arm feasibility study, and the authors state plainly that effects on learners remain untested.
+> **Synthesis:** West, Yang and Liu (2026) argue that [[explainable-ai|explainable AI]] in education has answered the wrong question: systems explain their predictions, while a learner needs to know why an intervention happened, what comes next, and what would change the system's mind. Their Agentic Regulated Learning architecture splits the job, with [[machine-learning|machine-learning]] models proposing actions and a bounded, deterministic controller deciding among them using teacher-authored, versioned routines, and recording every decision in a trace a learner can replay. They prove the controller cannot oscillate or intervene without limit, and a simulation supports it: 6.7 stance changes per hour against 18.6 for a direct machine-learning policy, and next-stance predictability rising from 0.01 to 0.42 at about 28 microseconds per decision. The reference implementation produced 349 replayable traces in a three-arm feasibility study, and the authors state plainly that effects on [[learners|learners]] remain untested.
 
 ## Key Findings
 

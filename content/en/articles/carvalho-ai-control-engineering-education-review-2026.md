@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Control Engineering Education: A Critical Review of Learning Support, Assessment, and Intelligent Control Competence"
-created: "2026-12-05T11:00:00-05:00"
-updated: "2026-12-05T11:00:00-05:00"
+created: "2026-12-05T10:40:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [synthesis]
@@ -24,7 +24,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Carvalho and colleagues (2026) review what AI has been shown to do for control engineering education, sorting 24 empirical reports by mechanism rather than by tool: symbolic tutors that make controller-design reasoning visible, [[adaptive-learning|adaptive systems]] that adjust practice, and generative tools that explain and write code. Eleven of the 24 compared assessed performance across groups or assistance conditions, three measured change within a cohort, one described graded assisted work and nine examined learner experience. The review's headline is a negative: no included report documented individual, unaided performance on a meaningfully changed control task after a stated delay, so almost nothing in the corpus shows that assistance transferred into competence. The authors turn that gap into a proposed [[assessment|assessment]] pathway linking prediction, engineering verification and justified revision to independent explanation and transfer.
+> **Synthesis:** Carvalho and colleagues (2026) review what AI has been shown to do for control [[engineering-education|engineering education]], sorting 24 empirical reports by mechanism rather than by tool: symbolic [[intelligent-tutoring|tutors]] that make controller-design reasoning visible, [[adaptive-learning|adaptive systems]] that adjust practice, and generative tools that explain and write code. Eleven of the 24 compared assessed performance across groups or assistance conditions, three measured change within a cohort, one described graded assisted work and nine examined [[student-experience|learner experience]]. The review's headline is a negative: no included report documented individual, unaided performance on a meaningfully changed control task after a stated delay, so almost nothing in the corpus shows that assistance transferred into competence. The authors turn that gap into a proposed [[assessment|assessment]] pathway linking prediction, engineering verification and justified revision to independent explanation and [[transfer-of-learning|transfer]].
 
 ## Key Findings
 

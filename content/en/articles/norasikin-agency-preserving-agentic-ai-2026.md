@@ -1,7 +1,7 @@
 ---
 title: "Agency-Preserving Agentic AI: A Conceptual Framework for Integrating Student Agency and Equity in Higher Education"
-created: "2026-12-05T10:54:00-05:00"
-updated: "2026-12-05T10:54:00-05:00"
+created: "2026-12-05T10:45:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 evidence_context: educational
 assessment: [peer-assessment, self-assessment]
@@ -26,7 +26,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Norasikin and Maksom (2026) argue that [[agentic-ai|agentic AI]] creates a [[governance|governance]] problem before it creates a pedagogy problem: an agent that can initiate multi-step actions, call tools and change a learning environment under delegated permission may expand what students can do while displacing the judgments through which [[agency|agency]] develops. Their A²E framework governs individual agent actions rather than assigning one autonomy level to a whole system, and it derives the permitted level from a pedagogical-consequence test that distinguishes informing, recommending, drafting, staging for approval and bounded execution. Four higher-education practices carry the argument, student voice, co-creation, [[self-assessment|self assessment]] and [[peer-assessment|peer assessment]], with principal-agent theory, Fraser's justice dimensions, Sen's capability approach and activity theory supplying the constructs. The paper is a proposal with a hypothetical worked case, and the authors say so: no expert validation and no empirical test.
+> **Synthesis:** Norasikin and Maksom (2026) argue that [[agentic-ai|agentic AI]] creates a [[governance|governance]] problem before it creates a [[pedagogy|pedagogy]] problem: an agent that can initiate multi-step actions, call tools and change a learning environment under delegated permission may expand what students can do while displacing the judgments through which [[agency|agency]] develops. Their A²E framework governs individual agent actions rather than assigning one autonomy level to a whole system, and it derives the permitted level from a pedagogical-consequence test that distinguishes informing, recommending, drafting, staging for approval and bounded execution. Four higher-education practices carry the argument, student voice, co-creation, [[self-assessment|self assessment]] and [[peer-assessment|peer assessment]], with principal-agent theory, Fraser's justice dimensions, Sen's capability approach and [[activity-theory-aied|activity theory]] supplying the constructs. The paper is a proposal with a hypothetical worked case, and the authors say so: no expert [[assessment-validity|validation]] and no empirical test.
 
 ## Key Findings
 

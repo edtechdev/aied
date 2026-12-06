@@ -1,7 +1,7 @@
 ---
 title: "Designed to Fail: A Sociotechnical Usability Typology of Educational AI Agent Failure in Higher Education"
 created: "2026-12-05T05:40:09-05:00"
-updated: "2026-12-05T05:40:09-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 page_kind: [framework]
 research_method: [position paper]
@@ -26,7 +26,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers, links]
 ---
-> **Synthesis:** Aref (2026) argues that the documented failures of [[generative-ai|generative AI]] in higher education, disengagement, [[cognitive-offloading|offloading]], [[automation-bias|over-trust]] and declining exam performance, are usually explained by student behavior or instructor pedagogy, and that a third site is being ignored: the design of the agent itself. The paper offers a seven-type typology of design failure, five adapted from Nielsen's usability attributes (learnability, efficiency, memorability, error and satisfaction) and two added from [[self-regulated-learning|self-regulated learning]] theory and traceability concerns (metacognitive bypass and ethical failure). Each type names a design condition that makes a learning-defeating behavior the path of least resistance. The claim is analytic rather than empirical: the typology is offered as a diagnostic vocabulary, and its evidence comes from studies the author cites, not from a study of her own.
+> **Synthesis:** Aref (2026) argues that the documented failures of [[generative-ai|generative AI]] in [[higher-ed|higher education]], disengagement, [[cognitive-offloading|offloading]], [[automation-bias|over-trust]] and declining exam performance, are usually explained by student behavior or [[teacher-role|instructor]] [[pedagogy|pedagogy]], and that a third site is being ignored: the design of the agent itself. The paper offers a seven-type typology of design failure, five adapted from Nielsen's [[usability-research|usability]] attributes (learnability, efficiency, memorability, error and satisfaction) and two added from [[self-regulated-learning|self-regulated learning]] theory and traceability concerns ([[metacognition|metacognitive]] bypass and [[ethics|ethical]] failure). Each type names a design condition that makes a learning-defeating behavior the path of least resistance. The claim is analytic rather than empirical: the typology is offered as a diagnostic vocabulary, and its evidence comes from studies the author cites, not from a study of her own.
 
 *This page summarizes a conceptual paper. It reports no primary data: there is no sample, instrument or analysis, and every empirical figure in it is borrowed from other work.*
 

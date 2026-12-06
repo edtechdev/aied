@@ -1,7 +1,7 @@
 ---
 title: "Fostering Self-Regulation, Critical AI Literacy, and Feedback Literacy Among Adult ESL Learners Through Peer and AI Review + Reflection"
 created: "2026-12-05T10:32:00-05:00"
-updated: "2026-12-05T10:32:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -25,7 +25,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Minnillo (2026) tested PAIRR, a hybrid feedback routine that puts peer response, AI [[feedback|feedback]] from a writing tool, and structured written reflection into one revision cycle, in six adult ESL classes at a California community college. The intervention group of 116 students was compared with 191 students in ten sections taught as usual. A linear mixed model found the intervention students' appreciation of AI feedback rose relative to the control group, with a significant time-by-group interaction, and the qualitative coding found students making judgments about AI comments and acting on them. The paper is honest about the ceiling: the quantitative analysis found no significant change in self-reported knowledge of AI, and managing affect barely appeared in the reflections at all, so [[ai-literacy|critical AI literacy]] in the fuller sense did not visibly develop. The contribution is a workable design for [[feedback-literacy|feedback literacy]] in a population the literature mostly skips.
+> **Synthesis:** Minnillo (2026) tested PAIRR, a hybrid feedback routine that puts peer response, AI [[feedback|feedback]] from a [[writing-education|writing]] tool, and structured written [[reflection|reflection]] into one revision cycle, in six adult ESL classes at a California [[higher-ed|community college]]. The intervention group of 116 students was compared with 191 students in ten sections taught as usual. A linear mixed model found the intervention students' appreciation of AI feedback rose relative to the control group, with a significant time-by-group interaction, and the [[qualitative-research|qualitative]] coding found students making judgments about AI comments and acting on them. The paper is honest about the ceiling: the [[quantitative-research|quantitative]] analysis found no significant change in [[self-report-measures|self-reported]] knowledge of AI, and managing affect barely appeared in the reflections at all, so [[ai-literacy|critical AI literacy]] in the fuller sense did not visibly develop. The contribution is a workable design for [[feedback-literacy|feedback literacy]] in a population the literature mostly skips.
 
 ## Key Findings
 

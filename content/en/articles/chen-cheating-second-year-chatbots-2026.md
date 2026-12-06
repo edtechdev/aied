@@ -1,7 +1,7 @@
 ---
 title: "Cheating in the second year of generative AI chatbots: a follow-up study on high school student cheating behaviors"
 created: "2026-12-05T09:32:00-05:00"
-updated: "2026-12-05T09:32:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -24,7 +24,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Chen and colleagues (2026) resurveyed 4,354 students across six US high schools in the 2023–24 year, one and a half years after ChatGPT's release, using the same instrument as their first post-ChatGPT study. Overall self-reported cheating was 72.06%, inside both the historical baseline of roughly 60% to 75% and the 59.9% and 69.5% their prior study found, which is the paper's headline: access to [[generative-ai|generative AI]] did not move the prevalence of [[academic-integrity|academic dishonesty]] at these schools. What moved was composition. The share reporting AI or another digital device as an unauthorized aid rose to 24.27% from 6.44% and 15.20% at the two schools that asked the question the year before, while students drew a sharp line at the other end, with 82.73% saying a chatbot should never be allowed to complete an entire assignment. The design is descriptive by the authors' own choice, since different schools were surveyed each year, so the trend is a comparison of snapshots rather than a measured change.
+> **Synthesis:** Chen and colleagues (2026) resurveyed 4,354 students across six US [[secondary-education|high schools]] in the 2023–24 year, one and a half years after ChatGPT's release, using the same instrument as their first post-ChatGPT study. Overall self-reported cheating was 72.06%, inside both the historical baseline of roughly 60% to 75% and the 59.9% and 69.5% their prior study found, which is the paper's headline: access to [[generative-ai|generative AI]] did not move the prevalence of [[academic-integrity|academic dishonesty]] at these schools. What moved was composition. The share reporting AI or another digital device as an unauthorized aid rose to 24.27% from 6.44% and 15.20% at the two schools that asked the question the year before, while students drew a sharp line at the other end, with 82.73% saying a [[conversational-ai|chatbot]] should never be allowed to complete an entire assignment. The design is descriptive by the authors' own choice, since different schools were surveyed each year, so the trend is a comparison of snapshots rather than a measured change.
 
 ## Key Findings
 

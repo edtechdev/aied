@@ -1,7 +1,7 @@
 ---
 title: "Programming task performance and perceived cognitive engagement across three LLM support configurations"
 created: "2026-12-05T10:10:00-05:00"
-updated: "2026-12-05T10:10:00-05:00"
+updated: "2026-12-05T20:30:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -24,7 +24,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Giannakos and colleagues (2026) randomly assigned 45 university students with introductory programming experience to one of three configurations for a single Python task: no AI, a code-feedback assistant built to withhold direct solutions, or unrestricted chat. The unrestricted group scored highest, 9.43 out of 10 against 6.20 for restricted feedback and 4.80 for no AI, and both AI groups rated their support as more useful than the plain environment. The interviews invert the ranking. Six of the eight restricted-feedback interviewees said the tool helped them think more critically, while five of the seven unrestricted interviewees said it did the thinking for them. The authors read this as the familiar [[desirable-difficulties|performance-learning]] split and are careful about it: no unassisted post-test was administered, so the study measures assisted performance and reported experience, not what students retained.
+> **Synthesis:** Giannakos and colleagues (2026) randomly assigned 45 [[higher-ed|university]] students with [[cs-education|introductory programming]] experience to one of three configurations for a single Python task: no AI, a [[feedback|code-feedback]] assistant built to withhold direct solutions, or unrestricted chat. The unrestricted group scored highest, 9.43 out of 10 against 6.20 for restricted feedback and 4.80 for no AI, and both AI groups rated their support as more useful than the plain environment. The interviews invert the ranking. Six of the eight restricted-feedback interviewees said the tool helped them think more critically, while five of the seven unrestricted interviewees said it did the thinking for them. The authors read this as the familiar [[desirable-difficulties|performance-learning]] split and are careful about it: no unassisted post-test was administered, so the study measures assisted performance and reported experience, not what students retained.
 
 ## Key Findings
 
