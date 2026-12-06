@@ -1,7 +1,7 @@
 ---
 title: "Agency-Preserving Agentic AI: A Conceptual Framework for Integrating Student Agency and Equity in Higher Education"
 created: "2026-12-05T10:45:00-05:00"
-updated: "2026-12-05T20:30:00-05:00"
+updated: "2026-12-06T03:15:18-05:00"
 type: article
 evidence_context: educational
 assessment: [peer-assessment, self-assessment]
@@ -32,11 +32,11 @@ verified: [citation, numbers, links]
 
 1. **Autonomy is the wrong unit of analysis.** Assigning a system-level autonomy score hides the fact that different agent actions carry different consequences, so the framework governs the action instead.
 2. **A consequence test sets the level.** Informing, recommending, drafting, staging for approval and bounded execution form a ladder, and the permissible rung depends on what the action does to a learning-critical judgment.
-3. **Some acts are nondelegable by design.** Forming, defending and revising a student's own choices, and making evaluative judgments that carry performance or influence, are treated as learning activities that an agent may support but not perform.
-4. **Equity is a separate axis, not a downstream concern.** Fraser's redistribution, recognition and representation are used because an agent can remove judgment from a group and remove its voice at the same time.
+3. **Some acts are nondelegable by design.** Forming, defending and revising a student's own choices, and making [[evaluative-judgment|evaluative judgments]] that carry performance or influence, are treated as learning activities that an agent may support but not perform.
+4. **[[equity-in-ai-education|Equity]] is a separate axis, not a downstream concern.** Fraser's redistribution, recognition and representation are used because an agent can remove judgment from a group and remove its voice at the same time.
 5. **Four practices organize the framework.** Student voice, co-creation, self-assessment and peer assessment each get an analysis of which actions may be delegated and which must stay with the student.
 6. **Six propositions make it testable.** They separate perceived decision authority, exercised agency, independent evaluative competence and equitable consequential participation, with execution integrity kept as a distinct process indicator.
-7. **Policy levers are specified per jurisdiction.** Oversight, procurement, privacy, accessibility, accountability and redress are named as government-level levers, without assuming identical law or administrative capacity across countries.
+7. **Policy levers are specified per jurisdiction.** Oversight, procurement, [[privacy|privacy]], [[accessibility|accessibility]], accountability and redress are named as government-level levers, without assuming identical law or administrative capacity across countries.
 
 ## What the framework does
 
@@ -58,7 +58,7 @@ For a field that ingests a lot of frameworks, that matters. The contribution her
 
 ## What this means for practice
 
-- **Administrators.** Write agent policy at the level of actions, not products: a single "AI allowed" clause cannot distinguish a suggestion from a submission.
+- **Administrators.** Write [[educational-policy-ai|agent policy]] at the level of actions, not products: a single "AI allowed" clause cannot distinguish a suggestion from a submission.
 - **Instructional designers.** Use the consequence ladder when specifying an agent's permissions, and keep approval points where the student's judgment is the thing being assessed.
 - **Policymakers.** Pair procurement rules with redress: an agent that acts for a student needs a route to contest what it did.
 - **Researchers.** Test inter-rater reliability of the consequence classification before claiming the framework governs anything.
