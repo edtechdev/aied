@@ -1,7 +1,7 @@
 ---
 title: "Machine Learning in Educational and Serious Games: A Systematic Review of Techniques, Reported Outcomes, and Open Challenges"
-created: "2026-12-06T08:44:00-05:00"
-updated: "2026-12-06T08:44:00-05:00"
+created: "2026-12-06T08:17:00-05:00"
+updated: "2026-12-06T09:36:13-05:00"
 type: article
 sources: ['raw/papers/flor-unda-machine-learning-serious-games-review-2026.md']
 confidence: high
@@ -26,12 +26,13 @@ source_depth: full text
 > **Synthesis:** Adaptive educational games are usually sold on a loop that runs from gameplay data to a model to a change in the game, and Flor-Unda and colleagues ask whether that loop has ever been shown to improve learning. Following [[meta-analysis-systematic-review|PRISMA 2020]] across Scopus, Web of Science, IEEE Xplore and ScienceDirect for 2008–2025, they screened 595 records and included 49 studies, coding each by what the learned model does, where it sits in the game loop, and what was measured. Most of the corpus is prediction: of the 31 studies reporting model accuracy, only five validated their model at the learner level, and in-game adaptation usually meant fixed rules applied to model outputs rather than a learned policy. Only four studies measured learning against a control condition, all published in 2025, and in the largest [[rct|randomized trial]] the ML-selected feedback increased game progress (5.60 vs. 4.49 levels) without improving learning gains. The review's verdict is that [[game-based-learning|game-based learning]] research has produced a substantial body of models and very little evidence that those models raise [[learning-gains|learning]].
 
 ## Key Findings
-- **Prediction dominates the field.** Of 49 included studies, 19 built learner or player models, and most analytic chains end at model performance with no learner outcome measured.
-- **Learner-level validation is rare.** Thirty-one studies reported model accuracy, but only five validated their models at the level of the learner rather than on a record-level split.
-- **Adaptation was mostly rule-based.** Of the 13 systems used in play with learners, 11 adapted game state or content, but nearly all applied fixed rules to model outputs and only two used a learned policy.
-- **The largest randomized trial found no learning gain.** ML-selected feedback moved players through more levels than a non-adaptive control, yet post-test scores did not differ, which separates engagement from learning.
-- **The evidence is recent and thin.** Most included studies appeared in the last six years, and all four learning comparisons were published in 2025.
-- **School students are the most studied population.** Secondary and primary students formed the largest group, followed by university students, while a sizeable minority of studies did not report the educational level at all.
+1. **Prediction dominates the field.** Of 49 included studies, 19 built learner or player models, and most analytic chains end at model performance with no learner outcome measured.
+2. **Learner-level validation is rare.** Thirty-one studies reported model accuracy, but only five validated their models at the level of the learner rather than on a record-level split.
+3. **Adaptation was mostly rule-based.** Of the 13 systems used in play with learners, 11 adapted game state or content, but nearly all applied fixed rules to model outputs and only two used a learned policy.
+4. **The largest randomized trial found no learning gain.** ML-selected feedback moved players through more levels than a non-adaptive control, yet post-test scores did not differ, which separates engagement from learning.
+5. **The evidence is recent and thin.** Most included studies appeared in the last six years, and all four learning comparisons were published in 2025.
+6. **School students are the most studied population.** Secondary and primary students formed the largest group, followed by university students, while a sizeable minority of studies did not report the educational level at all.
+
 ## What the corpus actually contains
 The review's strength is its coding scheme rather than its search. Each study is classified by the function of the learned component (learner model, evaluator, policy, generative model), its integration level (offline, evaluation only, in play) and its most informative outcome, which produces a flow diagram in which most studies begin with a model and end with model performance. That framing makes an otherwise familiar literature legible: [[machine-learning|machine learning]] in [[game-based-learning|educational games]] has mostly been used to describe players, not to adapt to them, and the step from prediction to pedagogical action is where the evidence thins out. Classifiers and neural networks dominate the techniques (19 and 15 studies respectively), with [[reinforcement-learning|reinforcement learning]] in four studies and language models in eight.
 

@@ -1,7 +1,7 @@
 ---
 title: "Critical Thinking in the GenAI Classroom Transformative Practice beyond Skill-Sets"
-created: "2026-12-06T08:24:00-05:00"
-updated: "2026-12-06T08:24:00-05:00"
+created: "2026-12-06T08:17:00-05:00"
+updated: "2026-12-06T09:36:13-05:00"
 type: article
 sources: ['raw/papers/dillig-bohmer-isse-critical-thinking-genai-classroom-2026.md']
 confidence: high
@@ -32,7 +32,7 @@ source_depth: full text
 3. **Coaching tasks elicited conscious engagement and judgment.** When students assessed the quality of GenAI's coaching, they monitored their own interaction with the tool, compared alternative suggestions and judged the appropriateness of AI-generated feedback, which the authors read as metacognitive monitoring rather than critique of the model's reasoning.
 4. **Transformative categories were task-dependent.** Cognitive transcendence, applied transcendence and ownership of learning concentrated in the international group-work reflections, the one task that explicitly asked students to consider broader professional and epistemic implications of GenAI use.
 5. **There was no consistent pattern of co-occurrence.** Transformative categories did not reliably appear together or track particular tasks, which the authors take as evidence that transformative engagement was individual rather than a systematic product of any task design.
-6. **The study population was small and course-bound.** The dataset is the complete set of available reflections from 33 students in one teacher professionalization program, and the authors describe it as a complete set rather than a representative sample.
+6. **The study population was small and course-bound.** The dataset is the complete set of available reflections from 33 students in one [[teacher-education|teacher professionalization]] program, and the authors describe it as a complete set rather than a representative sample.
 
 ## A framework that separates capacity from practice
 The paper's contribution is conceptual as much as empirical. Critical thinking is split into a skill-set dimension — analysis, evaluation, inference, metacognitive monitoring — and a transformative dimension borrowed from critical pedagogy, where thinking means questioning the framing of a problem and one's own position within it. Coding reflections against both at once makes visible a pattern that single-dimension studies cannot see: students can be demonstrably skillful with GenAI and still never treat the tool's framing as an object of critique. For instructors this reframes the familiar worry about [[cognitive-offloading|cognitive offloading]]: the risk is less that students stop thinking than that they think fluently inside a frame they never inspect.

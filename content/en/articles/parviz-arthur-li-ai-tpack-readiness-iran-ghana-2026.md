@@ -1,7 +1,7 @@
 ---
 title: "Iranian and Ghanaian Secondary School Teachers’ Self-Reported AI-TPACK Readiness"
-created: "2026-12-06T08:20:00-05:00"
-updated: "2026-12-06T08:20:00-05:00"
+created: "2026-12-06T08:17:00-05:00"
+updated: "2026-12-06T09:36:13-05:00"
 type: article
 sources: ['raw/papers/parviz-arthur-li-ai-tpack-readiness-iran-ghana-2026.md']
 confidence: high
@@ -29,12 +29,13 @@ source_depth: full text
 > **Synthesis:** Teachers' [[tpack|AI-TPACK]] readiness — the mix of technological, pedagogical, content, integrated and ethical competences needed to teach with AI — is ordinarily reported one country at a time, which leaves any national score with nothing to sit beside. Parviz, Arthur and Li surveyed 749 in-service [[secondary-education|secondary school]] teachers in Iran (n = 402) and Ghana (n = 347) with an adapted AI-TPACK questionnaire, confirmed a five-factor structure in the combined sample, and compared the two national groups with Mann–Whitney tests. Ghanaian teachers reported higher readiness on all five dimensions, with medium effect sizes, while gender differences were negligible and mostly disappeared within countries. The authors are explicit that the gap describes two samples' [[self-report-measures|self-ratings]] rather than two education systems: [[educational-measurement|measurement invariance]] was never established, and country was confounded with the language of the questionnaire.
 
 ## Key Findings
-- **Ghanaian teachers reported higher readiness on every dimension.** The two samples differed on AI technological, pedagogical and content knowledge, integrated AI-TPACK and ethical competence, with Ghana's 347 teachers ranking above Iran's 402 on all five.
-- **The national gap was medium-sized and remarkably uniform.** Effect sizes clustered tightly across the dimensions, and the ethical dimension showed the narrowest gap of the five rather than standing apart from the rest.
-- **The instrument held together internally, but its five factors overlap heavily.** Reliability and convergent validity were strong, yet the discriminant-validity ratios pressed against the conventional ceiling, which means teachers who feel competent with AI tools also report feeling competent teaching with them.
-- **Model fit was mixed.** Two of the four fit indices met the stated criteria and one fell just short, a pattern the authors report rather than adjust away.
-- **Gender differences were small and mostly disappeared within countries.** The pooled comparison favored men slightly, but no dimension differed by gender among Iranian teachers and only one did among Ghanaian teachers.
-- **The authors refuse to attribute the gap to national systems.** Country was confounded with questionnaire language and with differing sample characteristics, and measurement invariance was never established.
+1. **Ghanaian teachers reported higher readiness on every dimension.** The two samples differed on AI technological, pedagogical and content knowledge, integrated AI-TPACK and ethical competence, with Ghana's 347 teachers ranking above Iran's 402 on all five.
+2. **The national gap was medium-sized and remarkably uniform.** Effect sizes clustered tightly across the dimensions, and the ethical dimension showed the narrowest gap of the five rather than standing apart from the rest.
+3. **The instrument held together internally, but its five factors overlap heavily.** Reliability and convergent validity were strong, yet the discriminant-validity ratios pressed against the conventional ceiling, which means teachers who feel competent with AI tools also report feeling competent teaching with them.
+4. **Model fit was mixed.** Two of the four fit indices met the stated criteria and one fell just short, a pattern the authors report rather than adjust away.
+5. **Gender differences were small and mostly disappeared within countries.** The pooled comparison favored men slightly, but no dimension differed by gender among Iranian teachers and only one did among Ghanaian teachers.
+6. **The authors refuse to attribute the gap to national systems.** Country was confounded with questionnaire language and with differing sample characteristics, and measurement invariance was never established.
+
 ## What the comparison measures, and what it does not
 The design is a comparative cross-sectional survey, not an evaluation of competence. Both samples completed the same adapted instrument, and the analysis rests on rank comparisons because the distributions failed formal normality tests (Shapiro–Wilk and Kolmogorov–Smirnov, p < .001 for every construct) even though skewness and kurtosis stayed inside ±1. That choice is defensible, and the paper says plainly what it does not buy: rank differences in self-report cannot show differences in demonstrated classroom capability, and without [[educational-measurement|measurement invariance]] testing the instrument may mean different things in Tehran and in Accra. The framing matters for readers of [[teacher-ai-competency|teacher AI competency]] research generally, because a large share of it is built from surveys of exactly this shape.
 
