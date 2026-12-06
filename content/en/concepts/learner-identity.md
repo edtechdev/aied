@@ -1,7 +1,7 @@
 ---
 title: Learner Identity
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-11-30T08:22:14-05:00"
+updated: "2026-12-06T09:17:55-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -11,7 +11,12 @@ connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 reviewed_by: [editor]
 connected_concepts: [learners, agency, self-efficacy, motivation, self-determination-theory, student-experience, student-engagement, stem-education, situated-learning, critical-pedagogy, authentic-assessment, teacher-role, generative-ai, higher-ed, k-12]
-connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026]
+connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026, cheung-science-identity-ai-chatbots-systematic-review-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-06"
+    agent: hermes-agent
 ---
 
 > **Learner identity** — the evolving sense of who one is (and who one is becoming) as a learner, encompassing disciplinary, professional, creative, and academic identities. In [[ai-education|AI in education]], [[generative-ai|generative AI]] presses on learner identity in two directions at once: it can *support* identity formation ([[scaffolding|scaffolding]] disciplinary belonging and confidence) while also *threatening* it (undermining perceived authorship, competence, and authentic learning). Understanding learner identity is central to designing AI that affirms rather than erodes learners' sense of self.
@@ -45,6 +50,7 @@ A distinct authorship condition, not only a threat to authorship: when self-form
 ## Identity in the research
 
 - **Creative identity:** **[[t2i-competence-paradox-2026|the T2I competence paradox]]** captures how ease-of-use can undermine the craft-based identity of art and design students.
+- **Science identity is domain-specific — and the tool itself can be a recognizer.** A systematic review of 19 empirical studies of AI chatbots in [[science-education|science education]] found that most designs targeted students' interest in science, while the field's refined science-identity model adds disciplinary epistemic affect, competence in scientific practices, and recognition as a "science person" by peers and chatbots. No reviewed study trained a chatbot to recognize students that way, although recognition is the component that makes the tool a participant in identity formation rather than only a source of content ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Felt authorship can decouple from actual originality.** Design students building websites with AI rated their authorship highly (67/100, satisfaction 6.4/7, perceived quality 6.1/7), yet those ratings tracked nothing measurable: their designs were more homogeneous than without AI, and felt authorship correlated with measured originality at r ≤ +0.13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **Professional identity:** multiple studies treat AI's impact on **professional identity** — for example, **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]** argue that graduates need *adaptive capabilities* ([[ai-literacy|AI literacy]], [[distributed-cognition|distributed cognition]], [[metacognition|metacognition]]) precisely so they can sustain a viable professional identity in an AI-integrated future, rather than being defined by — or defined out by — their tools. GenAI judgments can split by temporal context as well as authorship: interviewees judged AI use inappropriate for learning yet legitimate or expected in future professional work — "As a student I must learn, as a professional I must produce" ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 - **Post-human and hybrid identity:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** theorize the **post-human learner**, whose cognition is genuinely hybrid and distributed across [[biology-education|biological]] and artificial systems — a reframing of identity formation itself in the age of cognitive AI.

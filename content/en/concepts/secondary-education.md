@@ -1,7 +1,7 @@
 ---
 title: Secondary Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-15T06:35:09-05:00"
+updated: "2026-12-06T09:17:55-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -14,8 +14,13 @@ ai_assist:
     role: drafting
     date: "2026-11-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-06"
+    agent: hermes-agent
+
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
-connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025]
+connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027]
 ---
 
 > **Synthesis:** Secondary education is the band where [[generative-ai|generative AI]] use is ordinary and measured [[learning-gains|learning gains]] are smaller than the claims made for it. A two-year trial in ordinary middle schools produced about 0.06–0.08 SD a year, and the K-12 [[intelligent-tutoring|intelligent tutoring]] [[meta-analysis-systematic-review|meta-analysis]] about g = 0.27, because [[student-engagement|engagement]] and [[help-seeking|help-seeking]] bound the effect rather than model capability. Students prefer the tool that does more of the cognitive work, and [[ai-detection|detectors]] separate whole essays but not sentences. The evidence runs from exam revision through [[writing-education|writing]] and authorship to marking, detection, and the middle-school years where use outruns skepticism.
@@ -76,9 +81,11 @@ Use at this tier is near-universal; the evidence is mostly a description of it. 
 
 What the review does establish is conditional. Feedback was the strongest application, with tailored vocabulary feedback nearly doubling scores in one included study, while full delegation narrowed learning and comparing or rejecting output deepened it. Accuracy tracked task difficulty rather than subject: BingChat and Bard reached 92.11% on basic biology questions, every tool fell below 20% on higher-order items, and automated grading reached 50.8% agreement with human evaluators. Survey work points at depth rather than dosage, since [[wu-genai-secondary-innovation-digital-literacy-2026|Wu and Zhang (2025)]] found depth of use tracked self-rated innovation capability while frequency did not, in a cross-sectional design where the paths restate the correlations.
 
+**Use is structured by offloading, not by adoption intention.** In a survey of 3,415 secondary students, cognitive offloading had the strongest associations with content creation and problem solving (β = 0.615), creative production (β = 0.412) and prompting (β = 0.407), while operational GenAI knowledge was most strongly associated with critical evaluation (β = 0.340). The model explained 37.9% of the variance in content creation and 17.9% in critical evaluation, and the authors treat the paths as directional specifications rather than causal effects ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
+
 Adoption follows intention; anxiety acts afterward. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang and An (2026)]] found [[anxiety-and-stress|AI anxiety]] unrelated to intention (β = 0.056, p = 0.123) yet negative for all three behaviors, most strongly applying output (β = −0.247), in a model where usefulness led and adult expectations outranked capability. Measurement is also pilot-grade: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi and Taibi (2026)]] retained three factors from a 19-item attitudes scale on 93 students, with no confirmatory model.
 
-That is why the assessment question becomes what a completed product still certifies. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] found perceived learning nearly unrelated to an engagement index of reading, modifying, and adding to output (pooled correlation 0.052), and [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] reviewed GPA associations of 0.31 in writing and 0.18 in mathematics that are mostly user-versus-non-user comparisons. Collect the prompt, the draft response, and the revisions, and grade the process rather than the page.
+That is why the assessment question becomes what a completed product still certifies. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] found perceived learning nearly unrelated to an engagement index of reading, modifying, and adding to output (pooled correlation 0.052), and [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] reviewed GPA associations of 0.31 in writing and 0.18 in mathematics that are mostly user-versus-non-user comparisons. Collect the prompt, the draft response, and the revisions, and grade the process rather than the finished product.
 
 ## Middle school and early adolescence
 
