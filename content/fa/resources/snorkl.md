@@ -7,7 +7,7 @@ summary: "ابزاری کلاسی که به دانشجویان بازخورد ف
 url: https://snorkl.app/
 author: "Snorkl"
 author_url: https://snorkl.app/about
-resource_type: [application, collection of activities]
+resource_type: [assessment instrument, application, collection of activities]
 access: [free with account, freemium]
 last_verified: "2026-10-07"
 technology: [multimodal, speech-and-voice-technologies, learning-analytics, generative-ai]

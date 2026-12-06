@@ -1822,37 +1822,37 @@
       "STEM": "STEM",
       "Social sciences": "Științe sociale"
     },
-    "offlineTitle": "Baza de cunoștințe despre inteligența artificială în educație",
-    "offlineDescription": "Aceasta este o traducere automată a bazei de cunoștințe în limba engleză, neverificată încă de vorbitori nativi. Conține paginile de concepte și paginile FAQ; paginile de articole rămân în engleză.",
+    "offlineTitle": "Bază de cunoștințe despre IA în educație",
+    "offlineDescription": "Aceasta este o traducere automată a bazei de cunoștințe în limba engleză și nu a fost încă verificată de vorbitori nativi. Include paginile de concepte și de întrebări frecvente; paginile de articole rămân în engleză.",
     "offlineNotice": {
       "publicDomain": "Domeniu public",
-      "noticeLabel": "Notificare",
+      "noticeLabel": "Notă",
       "coverLabel": "Copertă",
       "tocLabel": "Cuprins",
-      "editedBy": "Redacție: {editors}.",
-      "produced": "Această carte electronică a fost produsă de un <strong>agent AI</strong> care lucrează pentru un redactor uman și este dedicată domeniului public sub licența <strong>{license}</strong>: nicio drept nu este rezervat. Poți copia, modifica, redistribui și folosi conținutul în orice scop, fără a cere permisiune.",
+      "editedBy": "Editat de {editors}.",
+      "produced": "Această carte electronică a fost produsă de un <strong>agent IA</strong> care lucrează pentru un editor uman și este dedicată domeniului public sub licența <strong>{license}</strong>: fără drepturi rezervate. Poți copia, modifica, distribui și folosi conținutul în orice scop fără a cere permisiunea.",
       "generated": "Generat",
-      "disclaimerLabel": "Avertisment",
-      "disclaimerText": "rezultatele generate de AI pot conține inexactități sau erori.",
+      "disclaimerLabel": "Notă",
+      "disclaimerText": "conținutul generat de IA poate conține inexactități sau erori.",
       "howMadeLabel": "Cum a fost realizat acest text",
-      "howMadeText": "Paginile au fost scrise cu ajutorul unui model lingvistic mare, apoi verificate, corectate și publicate de un redactor. Declarația completă privind utilizarea AI se află în fișierul <code>{policy}</code> din depozitul sursă.",
-      "contains": "Acest document conține paginile de concepte și paginile FAQ, dar nu cele câteva sute de sinteze de articole disponibile pe site-ul {name} (<a href=\"{url}/\">{url}/</a>).",
+      "howMadeText": "Paginile au fost redactate cu ajutorul unui model lingvistic mare și au fost revizuite, corectate și publicate de editor. Declarația completă privind utilizarea IA se află în <code>{policy}</code> în depozitul sursă.",
+      "contains": "Acest document conține paginile de concepte și de întrebări frecvente, dar nu sutele de rezumate de articole disponibile pe site-ul {name} (<a href=\"{url}/\">{url}/</a>).",
       "sourceCode": "Codul sursă al site-ului și al acestor documente este disponibil în <a href=\"{repo}\">depozitul GitHub</a>.",
       "foundIssue": "Ai găsit o problemă în conținut? <a href=\"{issues}\">Raporteaz-o pe GitHub</a> sau contactează dezvoltatorul site-ului, <a href=\"{editorUrl}\">{editor}</a>.",
-      "latestEdition": "Cea mai recentă ediție a {name} este disponibilă online la {url}/.",
-      "coverAlt": "Coperta resursei deschise „Baza de cunoștințe despre inteligența artificială în educație”: fundal alb minimalist cu dungi albastre sus și jos; titlul cu caractere serif închise, de dimensiune mare; o hartă radială a conceptelor care arată întinderea resursei, cu un nod central „Inteligența artificială în educație” conectat la douăsprezece noduri tematice așezate în cerc (modelare, învățare, echitate, feedback, cultură despre AI, evaluare, discipline, pedagogie, etică, tehnologii, evaluare AIEd, cercetare); în partea de jos, simbolul domeniului public (CC0)."
+      "latestEdition": "Ultima ediție a {name} este disponibilă online la {url}/.",
+      "coverAlt": "Coperta resursei deschise Bază de cunoștințe despre IA în educație: fundal alb minimalist cu bare albastre strălucitoare sus și jos; titlul într-o mare tipografie serif închisă; o hartă conceptuală radială care arată aria resursei, cu nodul central „IA în educație” conectat la douăsprezece noduri tematice din jur (Modelare, Învățare, Echitate, Feedback, Alfabetizare IA, Evaluare, Discipline, Pedagogie, Etică, Tehnologii, Evaluare AIED, Cercetare); marcaj de domeniu public (CC0) în partea de jos."
     },
     "offlineResourceLabels": {
       "open": "Deschide",
-      "madeBy": "Realizat de",
+      "madeBy": "Creat de",
       "sourceCode": "Cod sursă",
       "type": "Tip",
       "access": "Acces",
       "license": "Licență",
       "linkChecked": "Link verificat"
     },
-    "llmsNotice": "Fiecare pagină de mai jos este legată de adresa sa pe site, așa că un asistent care poate naviga poate prefera să urmeze linkul; textul este atașat pentru ca un asistent care nu poate naviga să poată totuși răspunde pe baza lui. Lucrările de cercetare individuale pe care se bazează aceste sinteze sunt legate de fiecare pagină și nu sunt duplicate aici.",
-    "llmsTruncated": "Acest fișier include primele {included} din cele {total} de pagini de concepte, pentru a rămâne sub limita de 500.000 de cuvinte impusă de produsele de chat și ingestere; paginile rămase sunt publicate pe site."
+    "llmsNotice": "Fiecare pagină de mai jos este legată la adresa ei din site, astfel încât un asistent care poate naviga poate prefera să urmeze linkul; textul este inclus pentru ca un asistent care nu poate naviga să poată răspunde și pe baza lui. Articolele de cercetare individuale pe care se bazează aceste sinteze sunt legate din fiecare pagină și nu sunt reproduse aici.",
+    "llmsTruncated": "Acest fișier include primele {included} din {total} pagini de concepte pentru a rămâne sub limita de 500.000 de cuvinte aplicată de produsele de chat și de ingerare; paginile rămase sunt publicate pe site."
   },
   "hu": {
     "style": "Standard Hungarian; keep the AI and AIEd acronyms untranslated",
@@ -2811,6 +2811,8 @@
   },
   "fa": {
     "style": "فارسی رسمی و راست‌به‌چپ; اصطلاحات لاتین مانند AI و LLM ترجمه نشوند",
+    "offlineDescription": "این یک ترجمه خودکار از پایگاه دانش انگلیسی است و هنوز توسط گویشوران بومی بررسی نشده است. شامل صفحات مفاهیم و سوالات متداول است. صفحات مقالات هنوز به زبان انگلیسی هستند.",
+    "llmsNotice": "هر صفحه زیر به آدرس سایت خود لینک شده است، بنابراین یک دستیار که می‌تواند پیمایش کند ممکن است ترجیح دهد از لینک پیروی کند. متن برای این است که یک دستیار که نمی‌تواند پیمایش کند نیز بتواند از روی آن پاسخ دهد. مقالات تحقیقاتی فردی که این خلاصه‌ها بر اساس آن‌ها هستند از هر صفحه لینک شده‌اند و در اینجا تکرار نشده‌اند.",
     "taxonomyHeadings": {
       "Foundations of AI in education": "مبانی هوش مصنوعی در آموزش",
       "Learning and instruction": "یادگیری و آموزش",
@@ -2850,7 +2852,36 @@
       "Professions": "حرفه‌ها",
       "STEM": "علوم، فناوری، مهندسی و ریاضی",
       "Social sciences": "علوم اجتماعی"
-    }
+    },
+    "offlineTitle": "پایگاه دانش هوش مصنوعی در آموزش",
+    "offlineNotice": {
+      "publicDomain": "مالکیت عمومی",
+      "noticeLabel": "هشدار",
+      "coverLabel": "صفحه اول",
+      "tocLabel": "فهرست مطالب",
+      "editedBy": "ویرایش شده توسط {editors}.",
+      "produced": "این کتاب الکترونیکی توسط یک <strong>عامل هوش مصنوعی</strong> تولید شده است که برای یک ناشر انسانی کار می‌کند و تحت مجوز <strong>{license}</strong> به حوزه عمومی اختصاص داده شده است: بدون حق نسخه‌برداری. می‌توانید محتوا را برای هر منظوری کپی، اصلاح، توزیع و استفاده کنید بدون اینکه نیازی به اجازه داشته باشید.",
+      "generated": "تولید شده",
+      "disclaimerLabel": "هشدار",
+      "disclaimerText": "محتوای تولید شده توسط هوش مصنوعی ممکن است حاوی نارسایی‌ها یا خطاهایی باشد.",
+      "howMadeLabel": "این متن چگونه تهیه شده است",
+      "howMadeText": "صفحات با کمک یک مدل زبان بزرگ نوشته شده و توسط ناشر بررسی، اصلاح و منتشر شده‌اند. بیانیه کامل استفاده از هوش مصنوعی در <code>{policy}</code> در مخزن منبع موجود است.",
+      "contains": "این سند شامل صفحات مفاهیم و سوالات متداول است، اما صدها خلاصه مقاله موجود در وب‌سایت {name} (<a href=\"{url}/\">{url}/</a>) را شامل نمی‌شود.",
+      "sourceCode": "کد منبع وب‌سایت و این اسناد در <a href=\"{repo}\">مخزن گیت‌هاب</a> موجود است.",
+      "foundIssue": "اگر مشکلی در محتوا پیدا کردید، آن را <a href=\"{issues}\">در گیت‌هاب گزارش دهید</a> یا با توسعه‌دهنده سایت، <a href=\"{editorUrl}\">{editor}</a>، تماس بگیرید.",
+      "latestEdition": "آخرین نسخه {name} به صورت آنلاین در {url}/ در دسترس است.",
+      "coverAlt": "صفحه اول منبع باز پایگاه دانش هوش مصنوعی در آموزش: پس‌زمینه سفید مینیمال با نوارهای آبی روشن در بالا و پایین؛ عنوانی در فونت serif تیره بزرگ؛ یک نقشه مفهومی شعاعی که دامنه منبع را نشان می‌دهد، با گره مرکزی «هوش مصنوعی در آموزش» که به دوازده گره موضوعی اطراف آن متصل است (مدل‌سازی، یادگیری، برابری، بازخورد، سواد هوش مصنوعی، ارزیابی، رشته‌ها، آموزش، اخلاق، فناوری‌ها، ارزیابی IAED، پژوهش)؛ علامت مالکیت عمومی (CC0) در قسمت پایین."
+    },
+    "offlineResourceLabels": {
+      "open": "باز کردن",
+      "madeBy": "ساخته شده توسط",
+      "sourceCode": "کد منبع",
+      "type": "نوع",
+      "access": "دسترسی",
+      "license": "مجوز",
+      "linkChecked": "لینک بررسی شده"
+    },
+    "llmsTruncated": "این فایل شامل {included} از {total} صفحه اول مفاهیم است تا از محدودیت ۵۰۰ هزار کلمه‌ای که برای محصولات چت و دریافت‌کننده‌ها اعمال می‌شود، فراتر نرود. صفحات باقی‌مانده در سایت منتشر شده‌اند."
   },
   "sr": {
     "style": "Стандардни српски, ћирилично писмо; скраћенице AI, AIEd, LLM и prompt оставити на латиници",

@@ -4,10 +4,10 @@ created: "2026-11-30T15:47:39-05:00"
 updated: "2026-11-30T15:47:39-05:00"
 type: resource
 summary: "ابزار مرورگری رایگانی که نسخه‌ای نوشتاری و زمان‌دار از دفاع شفاهی کد را برای هر دانشجوی یک درس برنامه‌نویسی اجرا می‌کند و امتیازهایی با شواهد نقل‌شده برای تأیید مدرس پیشنهاد می‌دهد."
-url: https://code-viva.pisan.me/
+url: https://code-viva.hintwise.org/
 author: "Code Viva"
 author_url: https://code-viva.pisan.me/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-11-04"
 foundations: [academic-integrity]

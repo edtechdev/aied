@@ -45,7 +45,7 @@ Lucrarea din spatele lui este un preprint pe OSF, legat de aceeași pagină, și
 
 ## Pentru cine este
 
-Responsabili de programe și de module din învățământul superior care vor în continuare ca scrierea extinsă să conteze, dar nu mai au încredere într-un eseu final ca dovadă a raționamentului: drept, științe ale sănătății, științe umaniste și orice disciplină în care sarcina este divergentă, nu are un singur răspuns corect. Specialiștii în proiectarea evaluării care caută o alternativă la [[ai-detection|detectare]] vor găsi argumentul expus explicit. Nu se potrivește acolo unde rezultatul învățării este stăpânirea limbii engleze scrise, performanța retorică sau controlul genului, fiindcă acestea trebuie evaluate direct și în condiții securizate.
+Responsabili de programe și de module din [[higher-ed|învățământul superior]] care vor în continuare ca scrierea extinsă să conteze, dar nu mai au încredere într-un eseu final ca dovadă a raționamentului: drept, științe ale sănătății, științe umaniste și orice disciplină în care sarcina este divergentă, nu are un singur răspuns corect. Specialiștii în proiectarea evaluării care caută o alternativă la [[ai-detection|detectare]] vor găsi argumentul expus explicit. Nu se potrivește acolo unde rezultatul învățării este stăpânirea limbii engleze scrise, performanța retorică sau controlul genului, fiindcă acestea trebuie evaluate direct și în condiții securizate.
 
 ## Note și precauții
 

@@ -1,4 +1,5 @@
 ---
+
 title: "Luddy AI Teaching Gallery"
 type: resource
 summary: "Indexul Akeshei Horton cu instrumente IA pentru predare la Luddy School, Indiana University: un consultant de audit al cursului, o activitate structurată cu răspunsuri IA, unsprezece pluginuri Canvas, un program de șase luni pentru cadre didactice și ghiduri, fiecare cu pagină activă și majoritatea cu cod sursă."
@@ -6,7 +7,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -37,7 +38,7 @@ ai_assist:
 
 ## Ce poți face cu ea
 
-Cel mai puternic element pentru proiectarea unui curs este **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), un consultant IA care auditează un curs în aproximativ 45 de minute. El sortează fiecare element notat în *Bedrock* — munca pe care studenții trebuie să o facă fără ajutor — și *Signature* — munca în care IA este colaborator —, apoi notează fiecare pentru riscul de substituire de către IA. Supune testelor de rezistență proiectele mari în fața unei IA leneșe și a unui student isteț și se încheie cu un Strategic Audit Report care conține formulări gata de lipit despre statutul IA pentru fiecare temă. Pagina afirmă că un om validează fiecare notă, că nu se folosește niciun detector de IA și că instrumentul funcționează în limitele regulilor de date ale IU.
+Cel mai puternic element pentru [[learning-design|proiectarea unui curs]] este **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), un consultant IA care auditează un curs în aproximativ 45 de minute. El sortează fiecare element notat în *Bedrock* — munca pe care studenții trebuie să o facă fără ajutor — și *Signature* — munca în care IA este colaborator —, apoi notează fiecare pentru riscul de substituire de către IA. Supune testelor de rezistență proiectele mari în fața unei IA leneșe și a unui student isteț și se încheie cu un Strategic Audit Report care conține formulări gata de lipit despre statutul IA pentru fiecare temă. Pagina afirmă că un om validează fiecare notă, că nu se folosește niciun detector de IA și că instrumentul funcționează în limitele regulilor de date ale IU.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) este omologul pentru studenți: un audit structurat al unui singur răspuns IA, în care cursantul își enunță mai întâi propriul răspuns, construiește un [[prompt-engineering|prompt]] deliberat, marchează ce nimerește și ce ratează rezultatul, îl punctează și îl revizuiește. Exportă o „AI Use Note” care consemnează ce a acceptat și ce a respins cursantul, ceea ce îl face o înregistrare de [[process-oriented-assessment|proces]], nu o notă, și o rută concretă către [[ai-literacy|alfabetizarea în IA]].
 

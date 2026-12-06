@@ -1,4 +1,5 @@
 ---
+
 title: "Vibe-Coding Center"
 created: "2026-11-13T08:43:40-05:00"
 type: resource
@@ -6,7 +7,7 @@ summary: "Un ghid de teren pentru educatori despre construirea unui site educaț
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -35,7 +36,7 @@ updated: "2026-11-29T11:46:59-05:00"
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-**The Vibe-Coding Center** este ghidul de teren gratuit al lui Miguel Guhlin pentru un profesor care vrea să construiască în stil [[vibe-coding|vibe coding]] un site educațional static mic cu un asistent de programare IA — un bilet de ieșire, un quiz, un portofoliu de clasă — fără a livra odată cu el o cheie API expusă sau date ale studenților.
+**The Vibe-Coding Center** este ghidul de teren gratuit al lui Miguel Guhlin pentru un [[teacher-role|profesor]] care vrea să construiască în stil [[vibe-coding|vibe coding]] un site educațional static mic cu un asistent de programare IA — un bilet de ieșire, un quiz, un portofoliu de clasă — fără a livra odată cu el o cheie API expusă sau date ale studenților.
 
 ## Ce poți face cu el
 
@@ -47,7 +48,7 @@ Pagina însoțitoare [exemple EduSynth Hub](https://mguhlin.github.io/funquiz/ex
 
 ## Pentru cine este
 
-Profesori și [[learning-design|designeri instrucționali]] din K-12 și învățământul superior care pot descrie instrumentul pe care îl vor și sunt dispuși să verifice ce a produs asistentul. Se potrivește și unui departament care vrea o singură listă de verificare comună înainte ca cineva să publice un instrument destinat studenților, și instructorilor care predau [[ai-literacy|alfabetizarea în IA]] prin construcție, nu prin critică.
+Profesori și [[learning-design|designeri instrucționali]] din [[k-12|K-12]] și [[higher-ed|învățământul superior]] care pot descrie instrumentul pe care îl vor și sunt dispuși să verifice ce a produs asistentul. Se potrivește și unui departament care vrea o singură listă de verificare comună înainte ca cineva să publice un instrument destinat studenților, și instructorilor care predau [[ai-literacy|alfabetizarea în IA]] prin construcție, nu prin critică.
 
 ## Note și precauții
 

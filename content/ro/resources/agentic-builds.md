@@ -1,4 +1,5 @@
 ---
+
 title: "Agentic Builds"
 created: "2026-11-13T09:14:20-05:00"
 type: resource
@@ -7,7 +8,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -34,7 +35,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Ce poți face cu el
 
-Șase trasee organizează colecția. Aplicațiile de învățare de sine stătătoare sunt o singură activitate focalizată pe care un student o deschide, o parcurge și o exportă — *Pause Before You Prompt* cere surse critice și întrebările care contează înainte de utilizarea IA, iar *Sentence Sound Lab* face lungimea propoziției audibilă. Aplicațiile gamificate și simulările merg de la *Career Futures*, un joc decizional despre expunerea la IA și locurile de muncă, alimentat de date live, la *The AI Midway*, un carnaval al răspunsurilor improvizate și contradictorii ale învățământului superior la IA. Construcțiile de cercetare și cu date externe trag din API-uri și arhive: *The Complaint Atlas* citește relatările de plângeri privind creditele studențești din CFPB prin modelul Jev al TypeSafe AI, iar *Body of Evidence* întreabă „de unde știi asta?” în nouă sisteme ale corpului. [[desirable-difficulties|Dificultățile dezirabile]] adună construcții care încetinesc deliberat studenții — *Omelas: The Classroom Walk*, *The Focus Classroom*, o ediție de teren a nuvelei *Big Two-Hearted River* de Hemingway. Instrumentele pentru cadre didactice și proiectarea cursurilor includ un constructor de linii directoare pentru teme care produce HTML gata de Blackboard. [Galeria](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) adaugă căutare, etichete „aproape de ideea mea” și un formular de cerere de construcție, așa că colecția funcționează și ca un punct de primire pentru cereri de proiectare.
+Șase trasee organizează colecția. Aplicațiile de învățare de sine stătătoare sunt o singură activitate focalizată pe care un student o deschide, o parcurge și o exportă — *Pause Before You Prompt* cere surse critice și întrebările care contează înainte de utilizarea IA, iar *Sentence Sound Lab* face lungimea propoziției audibilă. Aplicațiile gamificate și [[simulation|simulările]] merg de la *Career Futures*, un joc decizional despre expunerea la IA și locurile de muncă, alimentat de date live, la *The AI Midway*, un carnaval al răspunsurilor improvizate și contradictorii ale [[higher-ed|învățământului superior]] la IA. Construcțiile de cercetare și cu date externe trag din API-uri și arhive: *The Complaint Atlas* citește relatările de plângeri privind creditele studențești din CFPB prin modelul Jev al TypeSafe AI, iar *Body of Evidence* întreabă „de unde știi asta?” în nouă sisteme ale corpului. [[desirable-difficulties|Dificultățile dezirabile]] adună construcții care încetinesc deliberat studenții — *Omelas: The Classroom Walk*, *The Focus Classroom*, o ediție de teren a nuvelei *Big Two-Hearted River* de Hemingway. Instrumentele pentru cadre didactice și proiectarea cursurilor includ un constructor de linii directoare pentru teme care produce HTML gata de Blackboard. [Galeria](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) adaugă căutare, etichete „aproape de ideea mea” și un formular de cerere de construcție, așa că colecția funcționează și ca un punct de primire pentru cereri de proiectare.
 
 ## Pentru cine este
 

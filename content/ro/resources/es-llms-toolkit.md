@@ -31,7 +31,7 @@ ai_assist:
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-**ES-LLMs Research Toolkit** este depozitul oficial de reproductibilitate pentru arhitectura de [[intelligent-tutoring|tutorat inteligent]] descrisă în [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], care separă deciziile pedagogice de formularea unui răspuns. Codul este licențiat MIT și organizat ca trusă de cercetare, nu ca tutor gata de implementat: conține orchestratorul bazat pe reguli și agenții specializați, un benchmark de siguranță pedagogică cu 24 de scenarii, un simulator Monte Carlo cu patru arhetipuri de studenți sintetici, un judecător multi-LLM cu o grilă pe șapte dimensiuni și materialele de evaluare umană folosite în articol.
+**ES-LLMs Research Toolkit** este depozitul oficial de reproductibilitate pentru arhitectura de [[intelligent-tutoring|tutorat inteligent]] descrisă în [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], care separă deciziile [[pedagogy|pedagogice]] de formularea unui răspuns. Codul este licențiat MIT și organizat ca trusă de cercetare, nu ca tutor gata de implementat: conține orchestratorul bazat pe reguli și agenții specializați, un benchmark de [[pedagogical-safety|siguranță pedagogică]] cu 24 de scenarii, un [[simulation|simulator]] Monte Carlo cu patru arhetipuri de studenți sintetici, un judecător multi-LLM cu o grilă pe șapte dimensiuni și materialele de evaluare umană folosite în articol.
 
 ## Ce poți face cu el
 
@@ -39,7 +39,7 @@ Folderul `benchmark` conține setul de siguranță cu 24 de scenarii, inclusiv c
 
 ## Pentru cine este
 
-Cercetători care vor să reproducă sau să conteste comparațiile din articol și dezvoltatori care construiesc un tutor [[llm|LLM]] cu multe constrângeri și vor un exemplu lucrat de orchestrator determinist cu un singur pas de randare. Designerii instrucționali pot citi regulile și grilele pentru a vedea cum arată o politică de tutorat [[agentic-ai|multi-agent]] auditabilă, dar depozitul nu este o aplicație gata pentru un curs.
+Cercetători care vor să reproducă sau să conteste comparațiile din articol și dezvoltatori care construiesc un tutor [[llm|LLM]] cu multe constrângeri și vor un exemplu lucrat de orchestrator determinist cu un singur pas de randare. Designerii instrucționali pot citi regulile și [[rubrics|grilele]] pentru a vedea cum arată o politică de tutorat [[agentic-ai|multi-agent]] auditabilă, dar depozitul nu este o aplicație gata pentru un curs.
 
 ## Note și precauții
 

@@ -3,10 +3,10 @@ title: "Code Viva"
 created: "2026-10-24T05:33:18-04:00"
 type: resource
 summary: "Instrument gratuit de browser care rulează o versiune scrisă și cronometrată a unei susțineri orale de cod pentru fiecare student, propunând note cu dovezi citate, spre aprobare."
-url: https://code-viva.pisan.me/
+url: https://code-viva.hintwise.org/
 author: "Code Viva"
 author_url: https://code-viva.pisan.me/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-11-04"
 foundations: [academic-integrity]

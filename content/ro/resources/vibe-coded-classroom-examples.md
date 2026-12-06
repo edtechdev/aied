@@ -1,4 +1,5 @@
 ---
+
 title: "Exemple de clasă create prin vibe coding"
 created: "2026-11-16T20:05:00-05:00"
 type: resource
@@ -6,7 +7,7 @@ summary: "Galeria lui José Antonio Bowen cu puțin peste treizeci de simulări,
 url: https://weteachwithai.com/vibe-coding/
 author: "José Antonio Bowen"
 author_url: https://teachingnaked.com/
-resource_type: [collection of tools, ebook or guide]
+resource_type: [app gallery, ebook or guide]
 access: [free]
 last_verified: "2026-11-16"
 foundations: [ai-literacy, learning-design]
@@ -28,11 +29,11 @@ connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learni
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-**Exemple de clasă create prin vibe coding** este galeria lui José Antonio Bowen cu puțin peste treizeci de simulări, jocuri și vizualizări pe care profesorii le-au construit promptând un model de IA, grupată pe discipline și cu fiecare intrare care deschide instrumentul în funcțiune, nu o captură de ecran. Se află pe site-ul Teaching with AI care însoțește cartea lui Bowen și a lui C. Edward Watson și este cel mai concret răspuns pe care l-a găsit acest corpus la întrebarea ce produce [[vibe-coding|vibe coding]] într-o sală de clasă.
+**Exemple de clasă create prin vibe coding** este galeria lui José Antonio Bowen cu puțin peste treizeci de [[simulation|simulări]], jocuri și [[visualization|vizualizări]] pe care profesorii le-au construit [[prompt-engineering|promptând]] un model de IA, grupată pe discipline și cu fiecare intrare care deschide instrumentul în funcțiune, nu o captură de ecran. Se află pe site-ul Teaching with AI care însoțește cartea lui Bowen și a lui C. Edward Watson și este cel mai concret răspuns pe care l-a găsit acest corpus la întrebarea ce produce [[vibe-coding|vibe coding]] într-o sală de clasă.
 
 ## Ce poți face cu el
 
-Parcurge șase grupări: științe și inginerie, sănătate și medicină, științe sociale și comportamentale, afaceri, economie și drept, arte și științe umaniste, și IA și alfabetizare informațională. Fiecare intrare își numește autorul și modelul care a construit-o, iar amplitudinea este miza: de la un exercițiu de chiralitate pe ibuprofen și o simulare a transportului de electroni mitocondrial la o tură de asistență medicală în care pacientul se deteriorează, o ședință a Rezervei Federale din 1979 și o cameră Ames a cărei geometrie este calculată în timp real.
+Parcurge șase grupări: științe și inginerie, sănătate și medicină, științe sociale și comportamentale, afaceri, economie și drept, arte și științe umaniste, și IA și [[information-and-media-literacy|alfabetizare informațională]]. Fiecare intrare își numește autorul și modelul care a construit-o, iar amplitudinea este miza: de la un exercițiu de chiralitate pe ibuprofen și o simulare a transportului de electroni mitocondrial la o tură de asistență medicală în care pacientul se deteriorează, o ședință a Rezervei Federale din 1979 și o cameră Ames a cărei geometrie este calculată în timp real.
 
 A doua jumătate este o procedură de construcție. Primul prompt al lui Bowen cere cinci idei, fiecare cu obiectivul ei de învățare, acțiunea pe care o repetă studentul și modul în care instrumentul va ști dacă studentul a reușit; al doilea prompt o construiește pe cea aleasă, cerând un tabel obiectiv-ecran, o listă verificată de surse, o misiune cu niveluri notate, feedback care explică fiecare răspuns greșit, un buton „arată-mi”, etichete pentru ce este real și ce este simplificat și un singur fișier HTML care poate fi implementat pe GitHub Pages. Urmează o listă de verificare înainte de partajare: joacă-l, răspunde greșit intenționat, verifică fiecare număr, testează-l pe un telefon și pe un proiector. Secțiunea de cercetare documentează apoi proiecte agentice mai mari de baze de date.
 

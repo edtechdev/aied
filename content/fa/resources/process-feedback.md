@@ -6,7 +6,7 @@ type: resource
 summary: "جانشینی رایگان و فرایندمحور برای تشخیص AI: ثبت می‌کند که یک نوشته چگونه تولید شده و آن را به گزارشی برای گفت‌وگو دربارهٔ یادگیری بدل می‌کند نه به یک حکم."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]

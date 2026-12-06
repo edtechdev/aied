@@ -1,4 +1,5 @@
 ---
+
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
 updated: "2026-11-16T19:27:34-05:00"
@@ -7,7 +8,7 @@ summary: "Platforma gratuită de găzduire a lui Tony Vincent, unde profesorii p
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -47,4 +48,4 @@ Profesorii din K–12 care au folosit [[generative-ai|IA generativă]] ca să co
 
 Member și Builder sunt gratuite (Builder: 50 de aplicații, 50 MB); Pro costă \$10 pe lună sau \$60 pe an pentru 500 de aplicații. Accesul este freemium.
 
-Confidențialitatea este afirmația mai puternică, dar mută responsabilitatea asupra profesorilor. Teacher Hive nu creează conturi de elev, nu le cere elevilor informații personale și nu rulează scripturi de analiză sau publicitate în aplicațiile publicate. Pentru că aplicațiile sunt publice prin link, termenii îi fac pe profesori responsabili să se asigure că aplicațiile lor nu colectează nume, e-mailuri, identificatori de elev sau locație. Acoperirea accesibilității (WCAG 2.2 AA) se aplică paginilor proprii ale Teacher Hive, nu aplicațiilor făcute de profesori, care nu sunt testate. Nu este declarată nicio licență open-source, iar disponibilitatea și păstrarea datelor nu sunt garantate.
+Confidențialitatea este afirmația mai puternică, dar mută responsabilitatea asupra profesorilor. Teacher Hive nu creează conturi de elev, nu le cere elevilor informații personale și nu rulează scripturi de [[learning-analytics|analiză]] sau publicitate în aplicațiile publicate. Pentru că aplicațiile sunt publice prin link, termenii îi fac pe profesori responsabili să se asigure că aplicațiile lor nu colectează nume, e-mailuri, identificatori de elev sau locație. Acoperirea accesibilității (WCAG 2.2 AA) se aplică paginilor proprii ale Teacher Hive, nu aplicațiilor făcute de profesori, care nu sunt testate. Nu este declarată nicio licență [[open-source|open-source]], iar disponibilitatea și păstrarea datelor nu sunt garantate.

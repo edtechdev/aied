@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "managed_release_tag": "offline-latest",
-  "catalog_verified_at": "2026-12-05T10:17:13Z",
+  "catalog_verified_at": "2026-12-06T00:49:28Z",
   "editions": [
     {
       "locale": "en",
@@ -1155,6 +1155,66 @@
       "provenance": "Built from the Vietnamese parity translation commit"
     },
     {
+      "locale": "ro",
+      "format": "epub",
+      "filename": "aied.ro.epub",
+      "bytes": 3896336,
+      "sha256": "05f7bee34c9fca92933277aacd428641d7e18694d2a7fb35266f2dc794f20377",
+      "source_commit": null,
+      "built_at": null,
+      "published_at": "2026-12-06T00:47:58Z",
+      "verified_at": "2026-12-06T00:47:58Z",
+      "asset_id": 838877894,
+      "build_id": "20261206T004747Z-2474895",
+      "imported_from_commit": null,
+      "provenance": "Built from the Romanian/Persian locale translation wave on 2026-12-05."
+    },
+    {
+      "locale": "ro",
+      "format": "pdf",
+      "filename": "aied.ro.pdf",
+      "bytes": 10000134,
+      "sha256": "034b0e58c5dd6e99c7d6a2a9531875ba8c91762c7f9d9f0c53d1b870798e57bc",
+      "source_commit": null,
+      "built_at": null,
+      "published_at": "2026-12-06T00:48:14Z",
+      "verified_at": "2026-12-06T00:48:14Z",
+      "asset_id": 838878373,
+      "build_id": "20261206T004747Z-2474895",
+      "imported_from_commit": null,
+      "provenance": "Built from the Romanian/Persian locale translation wave on 2026-12-05."
+    },
+    {
+      "locale": "ro",
+      "format": "llms",
+      "filename": "llms.ro.txt",
+      "bytes": 62396,
+      "sha256": "bd0f8fa584cf278c880435a078dd5a40b12402b8b70e26754fc9c42e6b3ce691",
+      "source_commit": null,
+      "built_at": null,
+      "published_at": "2026-12-06T00:48:22Z",
+      "verified_at": "2026-12-06T00:48:22Z",
+      "asset_id": 838879152,
+      "build_id": "20261206T004747Z-2474895",
+      "imported_from_commit": null,
+      "provenance": "Built from the Romanian/Persian locale translation wave on 2026-12-05."
+    },
+    {
+      "locale": "ro",
+      "format": "llmsConcepts",
+      "filename": "llms.ro-concepts.txt",
+      "bytes": 6149943,
+      "sha256": "602ba41cf16be1648576b6f80ae86dce3ee494eea515875f1f02165d9d3bf661",
+      "source_commit": null,
+      "built_at": null,
+      "published_at": "2026-12-06T00:48:34Z",
+      "verified_at": "2026-12-06T00:48:34Z",
+      "asset_id": 838879584,
+      "build_id": "20261206T004747Z-2474895",
+      "imported_from_commit": null,
+      "provenance": "Built from the Romanian/Persian locale translation wave on 2026-12-05."
+    },
+    {
       "locale": "pl",
       "format": "epub",
       "filename": "aied.pl.epub",
@@ -1385,6 +1445,66 @@
       "asset_id": 822324377,
       "build_id": "20261202T131424Z-1822473",
       "provenance": "First edition: built from the working tree on 2026-12-02 and registered before its first publication."
+    },
+    {
+      "locale": "fa",
+      "format": "epub",
+      "filename": "aied.fa.epub",
+      "bytes": 4139257,
+      "sha256": "cfd87dd4af12d44ac075dd029d2ddc7cf52ac46aed551bf8f70baece7bb8dff9",
+      "source_commit": null,
+      "built_at": null,
+      "published_at": "2026-12-06T00:48:45Z",
+      "verified_at": "2026-12-06T00:48:45Z",
+      "asset_id": 838880167,
+      "build_id": "20261206T004747Z-2474895",
+      "imported_from_commit": null,
+      "provenance": "Built from the Romanian/Persian locale translation wave on 2026-12-05."
+    },
+    {
+      "locale": "fa",
+      "format": "pdf",
+      "filename": "aied.fa.pdf",
+      "bytes": 11108356,
+      "sha256": "ae08b6a0252039bd7861a47b8957fc1d2999b9ffe9c2a8dad47d2126c8ad4094",
+      "source_commit": null,
+      "built_at": null,
+      "published_at": "2026-12-06T00:49:02Z",
+      "verified_at": "2026-12-06T00:49:02Z",
+      "asset_id": 838880768,
+      "build_id": "20261206T004747Z-2474895",
+      "imported_from_commit": null,
+      "provenance": "Built from the Romanian/Persian locale translation wave on 2026-12-05."
+    },
+    {
+      "locale": "fa",
+      "format": "llms",
+      "filename": "llms.fa.txt",
+      "bytes": 93597,
+      "sha256": "ae071a06b7fecc76c3942bdc48efc506162a06308167023eb69d2afc71e92f74",
+      "source_commit": null,
+      "built_at": null,
+      "published_at": "2026-12-06T00:49:12Z",
+      "verified_at": "2026-12-06T00:49:12Z",
+      "asset_id": 838881544,
+      "build_id": "20261206T004747Z-2474895",
+      "imported_from_commit": null,
+      "provenance": "Built from the Romanian/Persian locale translation wave on 2026-12-05."
+    },
+    {
+      "locale": "fa",
+      "format": "llmsConcepts",
+      "filename": "llms.fa-concepts.txt",
+      "bytes": 8749657,
+      "sha256": "241fdc724912857f8b50968068793d243a49a35aebe0c4ef9eb48300aa0e0ca9",
+      "source_commit": null,
+      "built_at": null,
+      "published_at": "2026-12-06T00:49:28Z",
+      "verified_at": "2026-12-06T00:49:28Z",
+      "asset_id": 838882024,
+      "build_id": "20261206T004747Z-2474895",
+      "imported_from_commit": null,
+      "provenance": "Built from the Romanian/Persian locale translation wave on 2026-12-05."
     }
   ]
 }

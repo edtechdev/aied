@@ -6,7 +6,7 @@ type: resource
 summary: "نسخهٔ متن‌باز چارچوب آموزش خصوصی عاملی DeepTutor: یک فضای کاری برای آموزش خصوصی، تولید پرسش، تمرین تسلط، پژوهش و مصورسازی، با حافظهٔ یادگیرندهٔ بازرسی‌پذیر."
 url: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
-resource_type: [developer tool, collection of tools]
+resource_type: [ai tutor, developer tool, collection of tools]
 access: [free]
 license: "Apache 2.0"
 last_verified: "2026-09-20"

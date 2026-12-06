@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Punctează ieșirea generată înainte ca studenții să o vadă.** **Evaluators** măsoară atribute ale [[llm|ieșirii LLM]] — complexitatea textului, [[feedback]], alinierea la standarde și competențe durabile — și sunt livrate ca SDK-uri Python și TypeScript pe npm și PyPI. În practică funcționează ca o verificare de regresie când se schimbă un prompt sau un model, ca o comparație între modele candidate sau ca un filtru pe elemente și explicații generate.
 
-**Împachetează un flux de lucru al profesorului.** **Agent Skills** grupează instrucțiuni, referințe și gărzi de siguranță într-un format deschis, independent de model: o verificare a înțelegerii, diferențierea lecțiilor pe niveluri, un plan de lecție aliniat la standarde și pregătirea lecțiilor. Ele pot fi introduse într-un framework de agenți sau citite ca șabloane lucrate pentru câtă structură are nevoie un flux de lucru școlar de încredere.
+**Împachetează un flux de lucru al profesorului.** **Agent Skills** grupează instrucțiuni, referințe și [[guardrails|gărzi de siguranță]] într-un format deschis, independent de model: o verificare a înțelegerii, diferențierea lecțiilor pe niveluri, un plan de lecție aliniat la standarde și pregătirea lecțiilor. Ele pot fi introduse într-un framework de agenți sau citite ca șabloane lucrate pentru câtă structură are nevoie un flux de lucru școlar de încredere.
 
 **Mută un program școlar într-un sistem de management al învățării.** Curriculum Sync este pasul de platformă care transformă o hartă a standardelor în ceva ce un curs poate folosi efectiv în LMS.
 

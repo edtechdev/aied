@@ -1,7 +1,10 @@
 ---
 title: "تدریس (Teaching)"
-created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+created: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-05T12:00:00-05:00"
+translation_of: "concepts/teacher-role"
+source_updated: "2026-12-04T12:19:03-05:00"
+translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,18 +14,15 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 connected_podcasts: [teacher-role-curator-of-learning]
 connected_videos: [redefining-educator-roles]
-translation_of: "concepts/teacher-role"
-source_updated: "2026-11-30T16:45:42-05:00"
-translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
+confidence: high
+connected_concepts: [pedagogical-partnerships, learner-identity, business-education, educational-development, teacher-ai-competency, ai-literacy, k-12, higher-ed, scaffolding, learning-design, intelligent-tutoring, llm, professional-training, distributed-cognition, situated-learning, critical-pedagogy, teacher-education, learning-sciences, academic-integrity, pedagogy, stakeholders, reflection]
+connected_articles: [ai-changing-teaching-workflows, ai-emotional-alerts-teachers-mathematics-classroom-2026, ai-integrated-teaching-identity-tensions, ai-supported-lecturer-decision-making-2026, ai-teaching-innovation-ai-tpack-2026, ai-use-teacher-performance-north-sumatra-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bozkurt-ghost-students-agentic-ai-2026, breideband-community-builder-cobi-2026, caeo-navigating-ai-educational-future-scenarios-2026, canonigo-teacher-mediation-generative-ai-mathematics-2026, charles-teacher-readiness-by-design-ai-rich-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, chen-future-faculty-development-ai-2027, chirikov-regulate-ai-syllabi-2026, dai-genai-frenemy-teaching-autonomy-2026, dyer-social-presence-literacy-ai-2026, edustories-classroom-case-studies-2026, etq-ai-conversational-teacher-training-2026, fagerlund-competency-agency-purposes-ai-education-2026, falhs-teacher-expertise-reflection-2025, farazouli-navigating-uncertainty-teachers-genai-2026, gnadlinger-educator-perspectives-its-design-2026, heutagogical-teaching-ai-enhanced-education-2026, instructional-governance-design-computing-education-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kibar-ilgaz-ai-instructional-design-review-2026, kuhail-great-debaters-ai-facilitators-2026, laidlaw-genai-identity-crisis-faculty-2026, li-instructor-designed-ai-rct-2026, li-language-educators-genai-review-2026, lim-llm-summaries-teachers-rct-2026, lodge-loble-cognitive-offloading-2026, lopez-pernas-llm-appropriate-student-support-2026, luo-dawson-value-judgments-grading-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pang-epistemic-authority-ai-lesson-planning-2026, reding-discussion-boards-tam-ai-analytics-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, rodrigues-aied-unplugged-numeracy-2026, roy-chatgpt-lesson-preparation-nfer-2024, sessional-academics-contract-cheating-digital-misconduct-2026, socorro-philosophical-leadership-ai-2026, teacher-ai-teaming-five-levels, teacher-authored-prompts-student-ai-dialogue, teacher-intervention-k12-ai-based-instruction-2026, teacher-student-agency-orchestration, teachers-configure-educational-chatbots-2026, teachers-instrumental-orchestration-ai-math-2026, wang-teacher-ai-co-design-review-2026, where-ai-enters-teacher-work-2026, xai-teachers-trust-edtech-recommendations-2026, yalcin-genai-programming-education-systematic-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, farooq-standard-anchored-delegation-teachers-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
-    date: "2026-11-30"
+    date: "2026-12-05"
     agent: hermes-agent
-confidence: high
-connected_concepts: [pedagogical-partnerships, learner-identity, business-education, educational-development, teacher-ai-competency, ai-literacy, k-12, higher-ed, scaffolding, learning-design, intelligent-tutoring, llm, professional-training, distributed-cognition, situated-learning, critical-pedagogy, teacher-education, learning-sciences, academic-integrity, pedagogy, stakeholders, reflection]
-connected_articles: [ai-changing-teaching-workflows, ai-emotional-alerts-teachers-mathematics-classroom-2026, ai-integrated-teaching-identity-tensions, ai-supported-lecturer-decision-making-2026, ai-teaching-innovation-ai-tpack-2026, ai-use-teacher-performance-north-sumatra-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bozkurt-ghost-students-agentic-ai-2026, breideband-community-builder-cobi-2026, caeo-navigating-ai-educational-future-scenarios-2026, canonigo-teacher-mediation-generative-ai-mathematics-2026, charles-teacher-readiness-by-design-ai-rich-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, chen-future-faculty-development-ai-2027, chirikov-regulate-ai-syllabi-2026, dai-genai-frenemy-teaching-autonomy-2026, dyer-social-presence-literacy-ai-2026, edustories-classroom-case-studies-2026, etq-ai-conversational-teacher-training-2026, fagerlund-competency-agency-purposes-ai-education-2026, falhs-teacher-expertise-reflection-2025, farazouli-navigating-uncertainty-teachers-genai-2026, gnadlinger-educator-perspectives-its-design-2026, heutagogical-teaching-ai-enhanced-education-2026, instructional-governance-design-computing-education-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kibar-ilgaz-ai-instructional-design-review-2026, kuhail-great-debaters-ai-facilitators-2026, laidlaw-genai-identity-crisis-faculty-2026, li-instructor-designed-ai-rct-2026, li-language-educators-genai-review-2026, lim-llm-summaries-teachers-rct-2026, lodge-loble-cognitive-offloading-2026, lopez-pernas-llm-appropriate-student-support-2026, luo-dawson-value-judgments-grading-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pang-epistemic-authority-ai-lesson-planning-2026, reding-discussion-boards-tam-ai-analytics-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, rodrigues-aied-unplugged-numeracy-2026, roy-chatgpt-lesson-preparation-nfer-2024, sessional-academics-contract-cheating-digital-misconduct-2026, socorro-philosophical-leadership-ai-2026, teacher-ai-teaming-five-levels, teacher-authored-prompts-student-ai-dialogue, teacher-intervention-k12-ai-based-instruction-2026, teacher-student-agency-orchestration, teachers-configure-educational-chatbots-2026, teachers-instrumental-orchestration-ai-math-2026, wang-teacher-ai-co-design-review-2026, where-ai-enters-teacher-work-2026, xai-teachers-trust-edtech-recommendations-2026, yalcin-genai-programming-education-systematic-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, farooq-standard-anchored-delegation-teachers-2026]
 ---
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
@@ -78,6 +78,8 @@ connected_articles: [ai-changing-teaching-workflows, ai-emotional-alerts-teacher
 
 رهبر ارکستر تصویر دقیق‌تری از نوازندهٔ تکنواز است. [[chen-future-faculty-development-ai-2027|Chen و همکاران (2026)]] مدرسی را توصیف می‌کنند که تخصص را هماهنگ می‌کند نه اینکه همهٔ آن را فراهم کند، زیرا در یک درس بزرگ چندبخشی، یکی دو همکار می‌توانند تکالیف و [[rubrics|rubricها]] را بازطراحی کنند در حالی که دیگران معماری یادگیری، ارزیابی ابزار یا گردآوری شواهد را بر عهده می‌گیرند. این توزیع یک کف هم دارد: هر عضو تیم شایستگی فنی و اخلاقی پایه را حفظ می‌کند، پس نقش رهبری ارکستر می‌شود نه برون‌سپاری.
 
+نقش نیابتی گاهی تحت‌اللفظی است. در 19 کلاس ابتدایی در برزیل، دانش‌آموزان کاغذ و قلم را نگه داشتند در حالی که مدرس از کارشان برای یک سامانهٔ AI عکس می‌گرفت، و افزایش یادگیری به یک جلسهٔ آموزشی واحد نسبت داده شد نه به سامانه ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues و همکاران، 2026]]).
+
 ### نقش‌های در حال تحول و انتقادی مدرس
 
 پژوهش‌های اخیر استعارهٔ هماهنگ‌سازی را به مفهوم‌سازی‌های غنی‌تری از نقش گسترش می‌دهند:
@@ -113,6 +115,10 @@ connected_articles: [ai-changing-teaching-workflows, ai-emotional-alerts-teacher
 
 دو سال پیگیری 74 مدرس [[k-12|K-12]] در یک جامعهٔ یادگیری حرفه‌ای متمرکز بر AI حدود جابه‌جایی نقش را تعیین می‌کند: 67 نفر در مصاحبهٔ نخست AI را یکپارچه نکرده بودند، و تا مصاحبهٔ سوم 39 نفر هنوز آن را فقط برای خودکارسازی کارهای روزمره به کار می‌بردند در برابر 35 نفر که در سطح کیفیت بالا کار می‌کردند. آنچه فرسوده شد قضاوت و رابطهٔ پیرامون آن بود. 82% گفتند خروجی AI قضاوت حرفه‌ای آنان را کنار می‌زند یا زیر پرسش می‌برد، و 82% توصیف کردند که دانش‌آموزان نخست از AI می‌پرسند و مدرس به پشتیبان تبدیل می‌شود — تنزلی که داوطلبان یک جامعهٔ متمرکز بر AI گزارش کردند، نه نمونه‌ای مقاومتی ([[chiu-k12-sdt-longitudinal-2026|Chiu، 2026]]).
 
+- **مدرسان با یک موضع واحد وارد نمی‌شوند:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook و Han (2027)]] با 30 مدرس در یک دانشگاه استرالیایی مصاحبه کردند و دیدند جهت‌گیری‌هایشان تقریباً دو به یک به سوی استفاده‌های مدرس‌محور از GenAI در ارزیابی تقسیم می‌شود: محافظت از آن در برابر سوءاستفاده، صرفه‌جویی در زمان آماده‌سازی، یا پرهیز از آن. توصیه‌ای دربارهٔ پذیرش که یک موضع پذیرای واحد را مفروض بگیرد، تنها حدود یک‌سوم حاضران را مخاطب می‌گیرد.
+
+یک ابزار تشخیصی را می‌توان چنان ساخت که اعتراض مدرس را از پیش در نظر بگیرد: ETQ-AI هر یک از 50 گویهٔ تصور نادرست خود را با لایه‌ای گفت‌وگویی همراه می‌کند که شواهد فراتحلیلی را حمل می‌کند، پس قضاوت مدرس است که گویه را فیصله می‌دهد، نه حکم AI ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani، 2026]]).
+
 ## مدرسان چگونه باید عمل آموزشی خود را با AI سازگار کنند
 
 شواهد بر مجموعه‌ای از سازگاری‌های مشخص هم‌گرا می‌شوند:
@@ -129,7 +135,7 @@ connected_articles: [ai-changing-teaching-workflows, ai-emotional-alerts-teacher
 
 **برای رسانهٔ ارائه برنامه‌ریزی کنید.** سازگاری نسبت به رسانه بی‌طرف نیست: [[online-teaching-and-learning|آموزش برخط]] با AI هم فرصت‌ها را چند برابر می‌کند ([[personalized-learning|شخصی‌سازی]] مقیاس‌پذیر، پشتیبانی همیشه‌روشن) و هم خطرها را (صداقت علمی، برون‌سپاری). پوشش AI را در بافت برخط همان‌قدر عامدانه طراحی کنید که در بافت حضوری.([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas و همکاران، 2026]])
 
-**به رشتهٔ گفت‌وگو پاسخ دهید، نه به هر پست.** حضور دیدنی بیرونی‌ترین عاملی بود که دانشجویان در چهار گروه کانونی با 26 دانشجوی کارشناسی STEM بیشترین اعتبار را به آن دادند، و الگویی که توصیف کردند مدرسی بود که بحث را پیش می‌برد، از دانشجویان می‌خواهد به یکدیگر پاسخ دهند، و بعداً در همان هفته پاسخ می‌دهد ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner و Nugent، 2026]]). حضور محدود در سطح رشتهٔ گفت‌وگو کافی بود؛ پاسخ به هر پست چیزی نبود که این اعتبار را به دست آورد.
+**به رشتهٔ گفت‌وگو پاسخ دهید، نه به هر پست.** حضور دیدنی بیرونی‌ترین عاملی بود که دانشجویان در چهار گروه کانونی با 26 دانشجوی [[undergraduate-education|کارشناسی]] STEM بیشترین اعتبار را به آن دادند، و الگویی که توصیف کردند مدرسی بود که بحث را پیش می‌برد، از دانشجویان می‌خواهد به یکدیگر پاسخ دهند، و بعداً در همان هفته پاسخ می‌دهد ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner و Nugent، 2026]]). حضور محدود در سطح رشتهٔ گفت‌وگو کافی بود؛ پاسخ به هر پست چیزی نبود که این اعتبار را به دست آورد.
 
 **تصمیم بگیرید چه چیزی خودکار شود و چه چیزی انسانی بماند.** یک چارچوب برای آموزش برخط با میانجیگری AI حضور اجتماعی را معیار طراحی می‌داند نه پیامد: سه خطر — جایگزینی مشارکت با خودکارسازی تکلیف، کاهش همدلی، و رانش به سوی تصمیم‌های کارایی‌محور — یکدیگر را تقویت می‌کنند، و چرخهٔ پنج‌گامی ارزیابی–شناسایی–تنظیم–آزمون–پالایش این را به رویهٔ عادی تبدیل می‌کند. مسئولیت افزودهٔ مدرس سنجش این است که کدام کار رابطه‌ای را ابزار می‌تواند بر عهده بگیرد و کدام نیازمند انسان است ([[dyer-social-presence-literacy-ai-2026|Dyer و همکاران، 2026]]).
 

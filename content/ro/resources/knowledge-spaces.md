@@ -34,7 +34,7 @@ ai_assist:
 
 ## Ce poți face cu el
 
-Patru faze organizează abilitățile. Analiza domeniului extrage elemente și descompune obiectivele de învățare; construcția structurii construiește relația de prerechizit și enumeră stările fezabile, marginile și traseele de învățare; aplicarea acoperă evaluarea adaptativă cu BLIM sau PoLIM, generarea personalizată de materiale și planificarea cursurilor just-in-time; întreținerea actualizează structura când curriculumul se schimbă. O abilitate de validare verifică proprietățile matematice și educaționale înainte ca structura să fie folosită. Proiectul ancorează conducta în Teoria spațiilor de cunoaștere, KST bazată pe competențe, Analiza formală a conceptelor și Designul centrat pe dovezi, cu o bibliografie de peste 60 de referințe.
+Patru faze organizează abilitățile. Analiza domeniului extrage elemente și descompune obiectivele de învățare; construcția structurii construiește relația de prerechizit și enumeră stările fezabile, marginile și traseele de învățare; aplicarea acoperă evaluarea adaptativă cu BLIM sau PoLIM, generarea personalizată de materiale și planificarea cursurilor just-in-time; întreținerea actualizează structura când [[curriculum-design|curriculumul]] se schimbă. O abilitate de validare verifică proprietățile matematice și educaționale înainte ca structura să fie folosită. Proiectul ancorează conducta în Teoria spațiilor de cunoaștere, KST bazată pe competențe, Analiza formală a conceptelor și Designul centrat pe dovezi, cu o bibliografie de peste 60 de referințe.
 
 ## Pentru cine este
 

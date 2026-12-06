@@ -38,9 +38,9 @@ Majoritatea îndrumărilor despre IA pentru educație sunt scrise pentru o singu
 
 ## Ce poți face cu el
 
-Alegi un rol — îngrijitor, educator K–12 sau din învățământul superior, administrator, educator în formarea forței de muncă, student, cercetător sau factor de decizie —, apoi un domeniu de dezvoltare și o bandă de vârstă, iar ghidul returnează o singură intrare. Domeniile merg de la fundamente cognitive, cunoaștere și înțelegere, raționament și metacogniție, la limbă și alfabetizare, competențe numerice, creativitate, agentivitate și motivație, emoție, înțelegere socială și interacțiune, până la relații. Benzile merg de la 0–2 la 26–40.
+Alegi un rol — îngrijitor, educator [[k-12|K–12]] sau din învățământul superior, [[administrator|administrator]], educator în formarea forței de muncă, student, cercetător sau factor de decizie —, apoi un domeniu de dezvoltare și o bandă de vârstă, iar ghidul returnează o singură intrare. Domeniile merg de la fundamente cognitive, cunoaștere și înțelegere, raționament și [[metacognition|metacogniție]], la limbă și alfabetizare, competențe numerice, [[creativity|creativitate]], agentivitate și motivație, emoție, înțelegere socială și interacțiune, până la relații. Benzile merg de la 0–2 la 26–40.
 
-Fiecare intrare are aceeași formă: o privire rapidă, un set numerotat de recomandări, procesele de dezvoltare și reperele pe care cercetarea le stabilește deja pentru acea vârstă, apoi cele două secțiuni speculative — cum ar putea IA să împiedice și cum ar putea să ajute —, urmate de lecturi suplimentare. Un exemplu lucrat la 15–17 ani pentru raționament și metacogniție recomandă să i se ceară adolescentului o primă încercare și un nivel de încredere declarat înainte de a-i permite IA, apoi să folosească feedbackul IA pe propria schiță pentru a găsi dovezi lipsă sau argumente slabe. Intrările pot fi descărcate ca PDF.
+Fiecare intrare are aceeași formă: o privire rapidă, un set numerotat de recomandări, procesele de dezvoltare și reperele pe care cercetarea le stabilește deja pentru acea vârstă, apoi cele două secțiuni speculative — cum ar putea IA să împiedice și cum ar putea să ajute —, urmate de lecturi suplimentare. Un exemplu lucrat la 15–17 ani pentru raționament și metacogniție recomandă să i se ceară adolescentului o primă încercare și un nivel de încredere declarat înainte de a-i permite IA, apoi să folosească [[ai-feedback-quality|feedbackul IA]] pe propria schiță pentru a găsi dovezi lipsă sau argumente slabe. Intrările pot fi descărcate ca PDF.
 
 ## Pentru cine este
 
@@ -48,7 +48,7 @@ Educatori din [[early-childhood-elementary-ai-education|educația timpurie]] și
 
 ## Note și precauții
 
-Îndrumarea este onestă cu privire la propriul statut. Autorii ei numesc intrările ipoteze construite prin raționament abductiv din știința dezvoltării deja consacrată, plus cercetare timpurie despre IA, adesea de mică amploare — nu îndrumare concludentă, fiindcă dovezi sistematice despre felul în care IA modelează o minte în dezvoltare pot dura un deceniu. Instrumentul modelează o deliberare atentă, nu raportează efecte.
+Îndrumarea este onestă cu privire la propriul statut. Autorii ei numesc intrările ipoteze construite prin raționament abductiv din [[developmental-psychology|știința dezvoltării]] deja consacrată, plus cercetare timpurie despre IA, adesea de mică amploare — nu îndrumare concludentă, fiindcă dovezi sistematice despre felul în care IA modelează o minte în dezvoltare pot dura un deceniu. Instrumentul modelează o deliberare atentă, nu raportează efecte.
 
 Alte două limite contează pentru predare. Recomandările sunt îndemnuri de proiectare, nu intervenții testate; nimic de pe site nu raportează un rezultat. Iar structura pe benzi de vârstă impune o grilă grosieră unei dezvoltări care variază în interiorul benzilor, între culturi și între contexte, ceea ce ghidul însuși recunoaște.
 

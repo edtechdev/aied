@@ -1,4 +1,5 @@
 ---
+
 title: "Agentic Builds"
 created: "2026-11-30T15:47:39-05:00"
 updated: "2026-11-30T15:47:39-05:00"
@@ -8,7 +9,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -35,7 +36,7 @@ translation_note: "این ترجمه به‌صورت ماشینی از صفحه�
 
 ## با آن چه می‌توان کرد
 
-شش مسیر این مجموعه را سازمان می‌دهد. برنامه‌های یادگیری مستقل یک فعالیت متمرکزند که دانشجو آن را باز می‌کند، از آن می‌گذرد و خروجی می‌گیرد — *Pause Before You Prompt* پیش از استفاده از AI منابع انتقادی و پرسش‌های مهم را می‌طلبد، و *Sentence Sound Lab* طول جمله را شنیدنی می‌کند. برنامه‌های بازی‌وار و شبیه‌سازی‌ها از *Career Futures* — یک بازی تصمیم دربارهٔ مواجههٔ شغلی با AI و کار که از داده‌های زنده تغذیه می‌شود — تا *The AI Midway*، کارناوالی از پاسخ‌های بداهه و متناقض آموزش عالی به AI، گسترده‌اند. برنامه‌های پژوهش و دادهٔ بیرونی از APIها و آرشیوها داده می‌کشند: *The Complaint Atlas* روایت‌های شکایت وام دانشجویی CFPB را با مدل Jev از TypeSafe AI می‌خواند، و *Body of Evidence* در نه دستگاه بدن می‌پرسد «از کجا می‌دانی؟». [[desirable-difficulties|اصطکاک مولد]] برنامه‌هایی را گرد می‌آورد که آگاهانه دانشجو را کند می‌کنند — *Omelas: The Classroom Walk*، *The Focus Classroom*، و نسخه‌ای میدانی از *Big Two-Hearted River* نوشتهٔ Hemingway. ابزارهای طراحی درس و هیئت علمی شامل سازندهٔ راهنمای تکلیف است که HTML آمادهٔ Blackboard بیرون می‌دهد. [گالری](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) جست‌وجو، برچسب‌های «نزدیک به ایدهٔ من» و فرم درخواست ساخت را می‌افزاید، پس مجموعه هم‌زمان به‌عنوان یک ورودی طراحی عمل می‌کند.
+شش مسیر این مجموعه را سازمان می‌دهد. برنامه‌های یادگیری مستقل یک فعالیت متمرکزند که دانشجو آن را باز می‌کند، از آن می‌گذرد و خروجی می‌گیرد — *Pause Before You Prompt* پیش از استفاده از AI منابع انتقادی و پرسش‌های مهم را می‌طلبد، و *Sentence Sound Lab* طول جمله را شنیدنی می‌کند. برنامه‌های بازی‌وار و [[simulation|شبیه‌سازی‌ها]] از *Career Futures* — یک بازی تصمیم دربارهٔ مواجههٔ شغلی با AI و کار که از داده‌های زنده تغذیه می‌شود — تا *The AI Midway*، کارناوالی از پاسخ‌های بداهه و متناقض [[higher-ed|آموزش عالی]] به AI، گسترده‌اند. برنامه‌های پژوهش و دادهٔ بیرونی از APIها و آرشیوها داده می‌کشند: *The Complaint Atlas* روایت‌های شکایت وام دانشجویی CFPB را با مدل Jev از TypeSafe AI می‌خواند، و *Body of Evidence* در نه دستگاه بدن می‌پرسد «از کجا می‌دانی؟». [[desirable-difficulties|اصطکاک مولد]] برنامه‌هایی را گرد می‌آورد که آگاهانه دانشجو را کند می‌کنند — *Omelas: The Classroom Walk*، *The Focus Classroom*، و نسخه‌ای میدانی از *Big Two-Hearted River* نوشتهٔ Hemingway. ابزارهای طراحی درس و هیئت علمی شامل سازندهٔ راهنمای تکلیف است که HTML آمادهٔ Blackboard بیرون می‌دهد. [گالری](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) جست‌وجو، برچسب‌های «نزدیک به ایدهٔ من» و فرم درخواست ساخت را می‌افزاید، پس مجموعه هم‌زمان به‌عنوان یک ورودی طراحی عمل می‌کند.
 
 ## برای چه کسانی است
 

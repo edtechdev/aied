@@ -1,4 +1,5 @@
 ---
+
 title: "Biblioteca de prompturi pentru eLearning și ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
 updated: "2026-11-28T17:46:00-05:00"
@@ -8,10 +9,10 @@ url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
-license: "MIT"
-last_verified: "2026-11-23"
+license: "MIT (the prompt library; the studio states none)"
+last_verified: "2026-11-28"
 foundations: [ai-literacy, learning-design]
 pedagogy: [learning-theories]
 technology: [generative-ai, prompt-engineering]
@@ -31,9 +32,9 @@ connected_concepts: [prompt-engineering, learning-design, learning-theories, gen
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-**Biblioteca de prompturi pentru eLearning** este un depozit GitHub al lui Sunil Iyer care adună [[prompt-engineering|prompturi IA]] scrise pentru designeri instrucționali, dezvoltatori eLearning și manageri de proiecte L&D. 22 de fișiere de prompturi stau în 7 foldere de categorii — proiectare instrucțională, dezvoltare de conținut, Articulate Storyline și Rise, evaluare, management de proiect, QA și revizuire, și media generată de IA. Fiecare fișier este un bloc de copiat și lipit cu substituenți între paranteze drepte, iar fiecare indică teoria de învățare pe care o aplică; un document de referință însoțitor listează 60 de teorii în 6 familii. Poziția autorului este că prompturile generice produc conținut care arată ca instrucțional fără a fi întemeiat pe modul în care oamenii învață și că etichetarea fiecărui prompt cu o teorie numită este ceea ce face setul utilizabil.
+**Biblioteca de prompturi pentru eLearning** este un depozit GitHub al lui Sunil Iyer care adună [[prompt-engineering|prompturi IA]] scrise pentru designeri instrucționali, dezvoltatori eLearning și manageri de proiecte L&D. 22 de fișiere de prompturi stau în 7 foldere de categorii — [[learning-design|proiectare instrucțională]], dezvoltare de conținut, Articulate Storyline și Rise, evaluare, management de proiect, QA și revizuire, și media generată de IA. Fiecare fișier este un bloc de copiat și lipit cu substituenți între paranteze drepte, iar fiecare indică [[learning-theories|teoria de învățare]] pe care o aplică; un document de referință însoțitor listează 60 de teorii în 6 familii. Poziția autorului este că prompturile generice produc conținut care arată ca instrucțional fără a fi întemeiat pe modul în care oamenii învață și că etichetarea fiecărui prompt cu o teorie numită este ceea ce face setul utilizabil.
 
-**ActionMap Prompt Studio** este companionul pentru browser al aceluiași autor, la [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Preia un obiectiv de performanță și o procedură sursă, selectează o teorie primară și una secundară din același set de 60 de teorii și asamblează un prompt principal a cărui ieșire este restricționată la JSON. Promptul este copiat manual în Gemini, Claude sau ChatGPT; răspunsul este lipit înapoi; iar o carcasă fixă de curs îl transformă într-un singur fișier `.html` autonom. Nimic nu rulează pe un server și nu este implicată nicio cheie API.
+**ActionMap Prompt Studio** este companionul pentru browser al aceluiași autor, la [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Preia un obiectiv de performanță și o procedură sursă, selectează o teorie primară și una secundară din același set de 60 de teorii și asamblează un prompt principal a cărui ieșire este restricționată la JSON. Promptul este copiat manual în Gemini, Claude sau [[generative-ai|ChatGPT]]; răspunsul este lipit înapoi; iar o carcasă fixă de curs îl transformă într-un singur fișier `.html` autonom. Nimic nu rulează pe un server și nu este implicată nicio cheie API.
 
 ## Ce poți face cu el
 
@@ -49,7 +50,7 @@ Ieșirea este un singur fișier HTML, despre care README-ul spune că se potrive
 
 ## Pentru cine este
 
-Designerii instrukcionali și dezvoltatorii de tehnologie educațională care vor un punct de plecare etichetat cu o teorie în loc de o casetă de prompt goală, și echipele L&D care construiesc cursuri Articulate Rise sau Storyline. Se potrivește cuiva care știe deja ce teorie se potrivește unui proiect și vrea schela promptului. Este un set de producție profesională adresat învățării adulților și la locul de muncă, nu un instrument de clasă pentru elevi.
+Designerii instrukcionali și dezvoltatorii de tehnologie educațională care vor un punct de plecare etichetat cu o teorie în loc de o casetă de prompt goală, și echipele L&D care construiesc cursuri Articulate Rise sau Storyline. Se potrivește cuiva care știe deja ce teorie se potrivește unui proiect și vrea schela promptului. Este un set de producție profesională adresat învățării adulților și [[professional-training|la locul de muncă]], nu un instrument de clasă pentru elevi.
 
 Studio se potrivește aceleiași persoane într-o etapă ulterioară, când livrabilul este un scenariu și nu un document. Cere o procedură sursă, așa că este un instrument pentru locul de muncă sau conformitate înainte de a fi unul de predare.
 

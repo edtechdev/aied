@@ -1,4 +1,5 @@
 ---
+
 title: "conText"
 created: "2026-11-12T19:40:00-05:00"
 updated: "2026-11-16T19:27:34-05:00"
@@ -7,7 +8,7 @@ summary: "Un tutor gratuit în browser care citește fotografia unui caiet, un P
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -39,11 +40,11 @@ conText este cea mai curată demonstrație mică a unei direcții despre care [[
 
 Bucla este intenționat scurtă. Materialul intră (până la 10 MB, opt pagini PDF sau 15.000 de caractere de text), tutorul îl recitește, iar conversația este vocală — site-ul spune că tutorul nu notează și nu scrie pentru student. Graficul este artefactul care face sesiunea utilă după aceea: arată ce idei a pus studentul efectiv în relație și care au rămas libere, ceea ce este un lucru mult mai specific de revizuit decât o transcriere de chat. Sesiunea poate fi exportată ca fișier XML de grafic și reîncărcată altă dată pentru a continua, iar butonul de ștergere o șterge imediat; altfel, serverul o elimină după o oră.
 
-Această combinație — un tutor care reține răspunsul, plus o înregistrare vizuală a raționamentului — se află exact în ce încearcă să realizeze [[scaffolding|schelarea]] și reflecția [[metacognition|metacognitivă]], și îi dă profesorului ceva concret despre care să întrebe, în loc de un eseu finalizat sau un număr corect. Formularea site-ului este că un rezultat corect nu mai dovedește înțelegerea odată ce IA generativă îl poate produce, așa că procesul trebuie să fie vizibil.
+Această combinație — un tutor care reține răspunsul, plus o înregistrare vizuală a raționamentului — se află exact în ce încearcă să realizeze [[scaffolding|schelarea]] și reflecția [[metacognition|metacognitivă]], și îi dă [[teacher-role|profesorului]] ceva concret despre care să întrebe, în loc de un eseu finalizat sau un număr corect. Formularea site-ului este că un rezultat corect nu mai dovedește înțelegerea odată ce [[generative-ai|IA generativă]] îl poate produce, așa că procesul trebuie să fie vizibil.
 
 ## Pentru cine este
 
-Studenți care lucrează la o lectură sau o fișă de probleme și vor să fie întrebați, nu să li se răspundă în loc; profesori care vor o verificare cu miză mică a faptului dacă un student poate conecta idei; și dezvoltatori de programe didactice care caută un exemplu concret de dovadă a procesului. Profesorii au un ghid aliniat la curriculum în engleză, spaniolă, portugheză și franceză; instrumentul în sine rulează în engleză și spaniolă, iar videoclipul demonstrativ este în spaniolă.
+Studenți care lucrează la o lectură sau o fișă de probleme și vor să fie întrebați, nu să li se răspundă în loc; profesori care vor o verificare cu miză mică a faptului dacă un student poate conecta idei; și dezvoltatori de programe didactice care caută un exemplu concret de dovadă a procesului. Profesorii au un ghid aliniat la [[curriculum-design|curriculum]] în engleză, spaniolă, portugheză și franceză; instrumentul în sine rulează în engleză și spaniolă, iar videoclipul demonstrativ este în spaniolă.
 
 ## Note și precauții
 
