@@ -38,7 +38,7 @@ python3 tooling/scripts/validate-facets.py
 python3 tooling/scripts/check-citation-attribution.py
 ```
 
-- **Body 750–1,750 words, `## What this means for practice` 3–5 bullets, `## Limitations` 2–6.** Read the limits from `wiki.config.yaml` → `article:` rather than quoting them. A page can pass every content review and still fail on seven limitation bullets — merge two that share a threat to validity instead of dropping one.
+- **Body 750–2,000 words, `## What this means for practice` 3–5 bullets, `## Limitations` 2–6.** Read the limits from `wiki.config.yaml` → `article:` rather than quoting them. A page can pass every content review and still fail on seven limitation bullets — merge two that share a threat to validity instead of dropping one.
 - **US spelling in body prose only.** British forms arrive with source terminology (`behavioural`, `programme`, `licence`) and must be respelled in prose, while the Citation, quoted titles and quoted participant text reproduce the published record verbatim.
 - **`ai_assist` must name the currently registered model id, version suffix included.** A superseded id fails the disclosure gate even though `site.config.json` lists it; read `aiDisclosure.models` for the id in force.
 - **The gate suite is permission-gated.** `python3 tooling/scripts/run-gates.py` and `npm run verify` are not run on your own judgment: name the gates and what each checks, then wait for approval on that run. The scoped scripts above are the part you run yourself.

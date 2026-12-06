@@ -1,6 +1,6 @@
 ---
 name: wiki-recent-article-audit
-description: "Audit recent wiki articles for shape, titles and links."
+description: "Use when double-checking recently added wiki articles."
 version: 1.0.0
 author: hermes-agent
 license: MIT
@@ -25,15 +25,18 @@ not one page: the point is to find defects that a per-page ingest gate lets thro
 2. **Run the official section auditor first.** `audit-article-sections.py --since <date>` catches
    missing/misordered headings and bad practice/limitations counts. Fix those before interpreting
    anything else.
-3. **Run the shape probe for the three blind spots the auditor does not see:** bullet-style Key
-   Findings, findings counts outside 5-7, and `title:` that differs from `raw/papers/<slug>.md` only
-   by capitalization. Convert bullets to one contiguous numbered block; trim or split findings
-   without adding a claim; restore the raw title's capitalization and subtitle punctuation.
+3. **Run the shape probe for the blind spots the auditor does not see:** bullet-style Key
+   Findings, findings counts outside 5-7, leading H1, redundant identity pipes (label equals the
+   target's title; lowercase-preserving `[[slug|slug]]` is intentional), broken slugs, and body
+   links that exist only inside the synthesis blockquote. Convert bullets to one contiguous
+   numbered block; trim or split findings without adding a claim; restore the raw title's
+   capitalization and subtitle punctuation.
 4. **Audit links from the written page, not from the scanner summary.** Check no self-links, no
-   links in headings, balanced brackets, every target resolves to a concept/article, and no
-   audience label carries a wikilink. Then run the scanner in report mode over the same slugs and
-   add only high-confidence missing concepts, preferring multiword phrases (`item generation`,
-   `high school`, `distance learning`) over generic single words.
+   links in headings, balanced brackets, every target resolves to a concept/article, at least two
+   links in the prose outside the synthesis, and no audience label carries a wikilink. Then run the
+   scanner in report mode over the same slugs and add only high-confidence missing concepts,
+   preferring multiword phrases (`item generation`, `high school`, `distance learning`) over
+   generic single words.
 5. **Fix in named batches and re-run the gates.** A shape repair is not done until
    `check_list_formatting.py --all`, the first-mention gate, and `run-gates.py --changed --cold`
    pass; a link repair can create new concept-screen candidates, so expect a second screen pass.
@@ -69,5 +72,5 @@ not one page: the point is to find defects that a per-page ingest gate lets thro
 ## Support files
 
 - `scripts/audit_recent_articles.py` — deterministic probe for the date window: key-findings style
-  and count, exact-title mismatch, body length, and link integrity. Run with `--since YYYY-MM-DD`
-  from the wiki root.
+  and count, exact-title mismatch, body length, link integrity, and links outside the synthesis
+  blockquote. Run with `--since YYYY-MM-DD` from the wiki root; exit 1 means a hard defect.

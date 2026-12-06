@@ -42,6 +42,12 @@ anchor silently lands the passage in the wrong section, and the prose gates cann
    check-concept-first-mentions.py --changed
    ```
 
+4b. **Sync the facet and close the weave.** Append the article slug to `connected_articles`, add or
+   refresh the concept's `ai_assist` record, bump `updated`, then copy the English
+   `connected_articles` line byte-for-byte into every `content/*/concepts/<slug>.md` twin. Run
+   `python3 tooling/scripts/check-translation-parity.py --page <slug>` and require `0 failing`.
+   Skipping this step leaves 20–40 translated pages failing even when the English weave is perfect.
+
 5. **Split, do not trim to fragments, when the prose gate rejects a length.** An inserted passage plus
    its citation link is routinely 1–5 words over 55; the fix is to cut the second clause into its own
    sentence, or to drop a redundant mid-sentence qualifier, not to delete the finding. A 90-word

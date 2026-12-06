@@ -52,8 +52,7 @@ prompt. The brief must state:
 
 - One child per locale. Give each child its locale code, language, the three derived constants, and
   the shared brief path.
-- Run eight children per wave. When a child finishes early, use the free slot for the next locale
-  rather than waiting for the whole wave; keep the total at the concurrency ceiling.
+- Run ten children per wave on the paid tier; two on the free tier. When a child finishes early, use the free slot for the next locale rather than waiting for the whole wave; keep the total at the concurrency ceiling.
 - Do not ask children to report progress. Watch the output directory for finished files and run the
   parent audit over whatever exists; a file can be complete before the batch summary arrives.
 - Put the real model id in every `ai_assist` entry. If the user asks for the model in the commit

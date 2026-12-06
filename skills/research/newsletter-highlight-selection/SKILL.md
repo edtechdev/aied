@@ -19,6 +19,11 @@ goout, and apply it again when the user says an issue reads as repetitive or abs
 
 ## Priorities
 
+- **The audience sections are written to the shape in `newsletter-practitioner-readability`, and that skill
+  is loaded before drafting rather than after review.** Readers are practitioners: instructors, faculty
+  developers, software developers and administrators. Depth follows consequence, and a study that does not
+  change a decision gets one tail line whatever its quality.
+
 - **Order by potential impact on educational practice and beliefs**, not by novelty or ingest date. A finding
   that changes what a teacher does on Monday outranks one that is merely surprising; a finding that changes
   what a department believes about assessment outranks a tool detail. Within every audience section, the

@@ -72,3 +72,8 @@ four defects ship green:
   recommendations in practice bullets as proposals, not findings.
 - **A practitioner summary answers "what would I do differently on Monday?"** If no bullet answers that,
   the page is a literature note, not a summary.
+
+- **The checker only reads `- ` bullet lines under `## Key Findings`.** A findings list written
+  as `1.` `2.` `3.`, or a page with a lowercase `## Key findings` heading, passes the gate while
+  still carrying β, p, χ², fit indices and M/SD. Grep for `^[0-9]+\.` after the heading when
+  auditing a page; a 665-page sweep found this on dozens of pages the gate called green.

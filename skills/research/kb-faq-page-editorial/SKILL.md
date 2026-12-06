@@ -70,7 +70,7 @@ print('related', len(re.findall(r'^\S[^\[]*\[\[[^\]]+\]\]\s*$', s, re.M)))
 print('links', len(re.findall(r'\[\[', s)))
 PY
 python3 tooling/scripts/validate-facets.py
-python3 tooling/scripts/check_list_formatting.py . --all
+python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py . --all
 ```
 
 Then read the rendered page: the entry count, the related lines and the first two paragraphs are what

@@ -41,7 +41,7 @@ coefficients. Each of those shipped and had to be rewritten:
 - **Practice bullets open with the audience.** `- **Instructors:** ...`, `- **Instructional
   designers:** ...`, `- **Administrators:** ...`. A bullet that starts with a verb and no actor could
   have been written for anyone, which is how a practice section becomes advice nobody owns.
-- **Budget 750-1,000 words, not 1,750.** The soft cap in the gate is what an outlier may reach, not
+- **Budget 750-1,000 words target; the gate ceiling is 2,000.** The soft cap is what an outlier may reach, not
   the target. A page over about 1,100 words is usually two pages or a page with a restated method
   section; cut before adding.
 
@@ -61,7 +61,7 @@ Frontmatter, then the `> **Synthesis:**` blockquote, then these headings with th
   reads correctly. Put the framing in the prose under the canonical heading.
 - No H1 in the body (the title lives in frontmatter), no wikilinks inside headings, one blank line
   between bullet items and around blockquotes.
-- Body budget is 750-1,750 words, frontmatter end to `## Citation`; the breakdown lives in
+- Body budget is 750-2,000 words, frontmatter end to `## Citation`; the breakdown lives in
   `wiki-article-quality`.
 
 ## Facets are enums, not descriptors

@@ -1,6 +1,6 @@
 ---
 name: paper-batch-ingestion
-description: "Use when a batch of PDFs arrives to ingest into the wiki."
+description: "Use when PDFs arrive to ingest, singly or as a batch."
 category: research
 ---
 
@@ -75,6 +75,11 @@ declarations, so a record written from frontmatter alone comes back short.
 
 ## The concept screen: expect to skip most pairs
 
+After any weave, close it before moving on: add the article to `connected_articles`, add/refresh the
+concept's `ai_assist`, bump `updated`, copy the English `connected_articles` line into every locale
+twin, and run `check-translation-parity.py --page <concept>` until it prints `0 failing`. A weave that
+skips the twins leaves 20–40 translated pages failing parity even though the English page is perfect.
+
 - Candidate set = every typed facet the article declares (slugified) plus every inline wikilink. Enumerate
   both in one pass; a screen built from its own reading of the article misses pairs the gate counts.
 - Acceptance runs near 10 percent. A batch that integrates most of its candidates is padding.
@@ -141,6 +146,17 @@ One or two FAQs per batch is normal; four plausible candidates yielding one edit
   appended INSIDE the list.
 
 ## Gates that matter for a batch
+
+Before the gate run, stage the pages and concepts you wrote, then run the recent-article probe:
+
+```bash
+python3 skills/research/wiki-recent-article-audit/scripts/audit_recent_articles.py \
+  --since "$(date +%F)"
+```
+
+It catches the four defects the ordinary gate suite lets through: bullet-style Key Findings,
+fewer than two links in the prose outside the synthesis, same-text pipes, and leading H1s.
+Fix those before running the full scoped suite.
 
 ```bash
 tooling/scripts/validate-facets.py                       # facet placement, names the correct section

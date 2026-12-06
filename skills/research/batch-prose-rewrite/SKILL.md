@@ -77,5 +77,5 @@ rewrite and every page passes trivially.
 - **Second-wave scoring matters.** After the first batch the worst pages are gone and the rest look
   acceptable by comparison. Re-score the whole collection with the long-form detector rather than
   assuming the first ranking exhausted the problem.
-- **Word budgets differ from house style.** The gate's ceiling (often 1,750) is not the reading target
+- **Word budgets differ from house style.** The gate's ceiling (often 2,000) is not the reading target
   (900-1,300). Write to the target; use the ceiling only to avoid failing the build.

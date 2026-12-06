@@ -56,7 +56,7 @@ import wiki_config
 # the number, change it in the config, not here.
 _wiki_cfg = wiki_config.load_config()
 WORD_BUDGET_MIN = int(wiki_config.get(_wiki_cfg, 'article.min_words', 750) or 750)
-WORD_BUDGET_MAX = int(wiki_config.get(_wiki_cfg, 'article.max_words', 1750) or 1750)
+WORD_BUDGET_MAX = int(wiki_config.get(_wiki_cfg, 'article.max_words', 2000) or 2000)
 
 # Bullet-count range for `## Limitations`, read from the same config block so the
 # auditor, the briefs and the scan prompts stay in step. The ceiling was raised

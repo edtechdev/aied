@@ -20,6 +20,17 @@ study's parameter table.
 
 ## Every summary, not just the leads
 
+**Write the section items in this shape, and count numerals when you finish.** Each item is
+`### [The takeaway, as an instruction or a claim](article)`, then a paragraph on what the work did and found
+in plain words, then a short paragraph that starts with the action or the question the reader should carry
+into the week, then `See related: [FAQ](...)`. An item that opens by stating the sample size is written for
+a different reader even if the number is small, because the reader learns the setting before the point.
+
+Measured ceiling: strip link targets, table cells and frontmatter, count numerals in the prose of the
+highlights and the four audience sections, and expect zero to two for the whole issue. Anything above that
+is a parameter table with paragraphs around it, whatever the prose sounds like.
+
+
 - Run the number test on every item in the issue: main highlights, instructor, developer, researcher and
   administrator sections, plus FAQ, concept and resource announcements.
 - Keep a number only when the number itself changes the decision. `Under ten minutes a week` explains an
@@ -33,6 +44,21 @@ study's parameter table.
   but participant counts in every section are usually noise.
 
 ## Write for a busy practitioner
+
+- **Say what happened in plain words, with the subject in the sentence.** "The general tool left learning
+  where it was" is a euphemism a reader has to decode; "the general chatbot did not improve learning" is the
+  claim. Name who did what to whom and in which direction, and keep the study's null results as plain as its
+  positives.
+- **Leave out the setting unless the reader needs it to act.** The country, the university's name, the
+  discipline's pedigree and the participants' demographics are rarely load-bearing. "High school students in
+  the trial" carries what matters; "Flemish secondary students" spends the reader's attention on a detail
+  that changes nothing they will do. Keep a setting only when the result depends on it, as when a policy
+  finding is specific to one country's system.
+- **One simple percentage is welcome when it shows the size of the effect.** A share a reader can picture
+  ("nearly nine in ten comments were positive", "27.5% of students revised, against 12.1%") does more work
+  than an effect size and is allowed. The ban is on parameter dumps, not on arithmetic the reader can follow.
+- **Design the pause for them: a first attempt before the tool is allowed.** An action a reader can put in
+  next week's assignment beats an implication they have to derive.
 
 - Every item ends with a concrete action, question or consequence. A paraphrase of the finding is not an
   implication.

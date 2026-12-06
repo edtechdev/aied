@@ -109,6 +109,13 @@ Fix the window (the seven days ending on the issue date) and count both sides of
 
 ## Style: the house prose rules apply here too
 
+**Load `newsletter-practitioner-readability` and `humanizer` before drafting the prose, not after it.**
+The first carries the number test and the audience rules, the second carries the AI tells. Drafting first
+and cleaning afterwards is how an issue reaches the user with a statistics table in it, which has happened
+repeatedly. The reader is an instructor, faculty developer, software developer or administrator, so a
+result that does not change what they do next is not an item.
+
+
 Run the `humanizer` tells over the issue before delivering. For a newsletter the recurring ones are:
 
 - No em dashes or en dashes anywhere, headings in sentence case, no bold used as decoration.

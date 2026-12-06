@@ -23,7 +23,7 @@ Use when several sources are ingested together and the cluster may justify a new
 
 - `methods:` takes a concept slug such as `qualitative-research`; the design term belongs in `research_method:` such as `theoretical analysis`.
 - `confidence:` is `low`, `medium`, or `high`. `moderate` fails `validate-facets.py` even though it reads naturally.
-- Article pages over 1,750 words cannot absorb a reciprocal link by appending a sentence. Replace an existing noun with the wikilink instead.
+- Article pages over 2,000 words cannot absorb a reciprocal link by appending a sentence. Replace an existing noun with the wikilink instead.
 
 ## Relationship to existing skills
 

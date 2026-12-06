@@ -12,11 +12,11 @@ Use when the user asks to **repair, enrich, or fix defects in an existing articl
 
 1. **Read the article page** (`content/en/articles/<slug>.md`) to find defects and gauge thickness. Also check the raw source path in its `sources:` frontmatter.
 2. **If the raw source is missing or abstract-only**, retrieve the full text before enriching (see Full-text retrieval below). Tell the user whether the full text was found; an abstract-only page can only be enriched to the depth the source allows.
-3. **Fix structural defects** (see Pitfalls): escaped character codes, ordered-list numbering, same-text pipes, frontmatter integrity (see Pitfall #11 for the frontmatter checklist; it is the typed-metadata model, with no `tags` field).
+3. **Fix structural defects** (see Pitfalls): escaped character codes, ordered-list numbering, redundant identity pipes, frontmatter integrity (see Pitfall #11 for the frontmatter checklist; it is the typed-metadata model, with no `tags` field).
 4. **Enrich from the full text**: add a Synthesis blockquote, a `Key Findings` numbered list (CONTIGUOUS — see Pitfall #1), body sections, and connect to wiki concepts.
 5. **Add inline `[[slug]]` links** for every concept mentioned in the narrative body (aggressive per the maintainer's standing rule — including conceptually-similar phrases). Use the `wiki-inline-links` scanner (user-owned but its script still runs): `python3 <AGENT>/research/wiki-inline-links/scripts/inline_link_scan.py <WIKI> <slug>`. Verify every suggested concept slug exists first.
 6. **Add back-links** from connected concept pages (reciprocal Connected Articles entry + optionally a research bullet).
-7. **Verify** — link integrity must PASS: no same-text pipes `[[x|x]]`, no heading links, balanced `[[`/`]]`, no broken slugs (check against `content/en/concepts/` + `content/en/articles/` filenames + `conceptRedirects.ts`), no escape sequences. Then run the typed-metadata gate: `python3 tooling/scripts/validate-facets.py` (or `python3 tooling/scripts/run-gates.py` to run every gate — that suite is permission-gated, so propose it and wait). It is a hard gate, not a suggestion, and it lives in `wiki.config.yaml` under `build.gates`.
+7. **Verify** — link integrity must PASS: no heading links, balanced `[[`/`]]`, no broken slugs (check against `content/en/concepts/` + `content/en/articles/` filenames + `conceptRedirects.ts`), no escape sequences, and no *redundant* identity pipes (label equals target title) — identity pipes that preserve lowercase are intentional, not defects. Then run the typed-metadata gate: `python3 tooling/scripts/validate-facets.py` (or `python3 tooling/scripts/run-gates.py` to run every gate — that suite is permission-gated, so propose it and wait). It is a hard gate, not a suggestion, and it lives in `wiki.config.yaml` under `build.gates`.
 8. **Deploy** per the wiki pipeline: bump `updated` timestamp → regen `llms*.txt` (explicit request only) → `npm run build` → `log.md` → commit+push → **verify deploy via `gh run list`** (green build ≠ deployed) and curl the live URL for HTTP 200.
 
 ### Scheduled section sweep
@@ -62,8 +62,8 @@ In CommonMark, a blank line between ordered-list items splits the list, so every
 ### 2. Literal escape-sequence corruption from PDF extraction
 Article bodies sometimes contain literal `\u2014` (em-dash), `\n` / `\n\n` (paragraph breaks), `\u00e1` (accented char) — the escape codes written literally instead of rendered, from text-extraction that preserved escapes. **Scan** the whole wiki: `grep -rlP '\\u[0-9a-fA-F]{4}|\\n|\\t|\\r' content/en/articles/ content/en/concepts/`. **Fix:** replace `\u2014`→em-dash, `\n\n`→real paragraph break, `\u00e1`→á, etc. Check authors/names in the Citation too (e.g. `Hern\u00e1ndez-Leo`→`Hernández-Leo`). Always re-scan after fixing to confirm clean.
 
-### 3. Same-text pipes introduced while adding inline links
-When the scanner suggests a link and you write `[[slug|slug]]` (e.g. `[[feedback|feedback]]`, `[[assessment|assessment]]`, `[[learning-gains|learning-gains]]`), the verifier flags it. **Fix:** if display text equals the slug, use bare `[[slug]]`; only pipe when the visible text differs (e.g. `[[cognitive-offloading|over-reliance]]`). Double-check after every patch round.
+### 3. Identity pipes are usually correct — do not bulk-collapse them
+`[[slug|slug]]` is what keeps a mid-sentence word lowercase; a bare `[[slug]]` renders the target's Title Case title. Keep identity pipes unless the display text already equals the target's title. Use `python3 tooling/scripts/check-same-text-pipes.py` as a **report-only** check; its 799 hits are mostly redundant-but-harmless, not defects. The 2026-11-05 maintainer correction supersedes the old "collapse every same-text pipe" rule.
 
 ### 4. Link-target specificity — don't over-match to umbrella concepts (the maintainer corrected this)
 When adding inline links, the scanner dictionary and aggressive matching will happily link a **concept-specific phrase to a broad umbrella concept**. Confirmed instances (2026-08-23) of the SAME class on multiple articles:
@@ -78,7 +78,7 @@ When adding inline links, the scanner dictionary and aggressive matching will ha
 When a `delegate_task` fan-out does inline-link enrichment on many articles in parallel and one subagent **times out mid-write**, it can leave files with **truncated frontmatter**: missing the closing `---`, and cut-off field lines (`confidence:` → `confi`, or a facet field cut off mid-value). The enriched body below is usually intact. **Repair pattern (proven this session, 9 files):**
 - Detect: for each modified `content/en/articles/*.md`, check the first ~40 lines for a closing `---` and for each required field (`title:`, `created:`, `updated:`, `type:`, `sources:`, `confidence:`). Restore the page's typed fields too (`pedagogy`, `technology`, `assessment`, `methods`, `institutions`, `ethics`, `foundations`, plus `research_method`, `discipline`, `level`, `audience`, `page_kind`). There is no `tags:` line any more: the field is retired and the schema no longer accepts it (see Pitfall #11).
 - Repair: `git show HEAD:articles/<slug>.md` to get the intact frontmatter, then rebuild = HEAD frontmatter (with the new `updated` timestamp) + the current file's body from the `# title` heading onward. If the file has no `# title` heading, instead just fix the truncated tail (replace `confi\n` → `confidence: high\n---\n`).
-- Always re-verify ALL touched files afterward (frontmatter fields, broken slugs, same-text pipes, balanced `[[`/`]]`), because a timed-out subagent may also have left same-text pipes like `[[assessment|assessment]]` that its own verify step never ran.
+- Always re-verify ALL touched files afterward (frontmatter fields, broken slugs, balanced `[[`/`]]`, *redundant* identity pipes where the label equals the target title, not lowercase-preserving pipes), because a timed-out subagent may also have left broken links that its own verify step never ran.
 
 ### 5. Full text may be missing from raw source
 The `raw/papers/*.md` file may hold only the abstract (the page is then thin and can't be deeply enriched). **HARD RULE (maintainer, 2026-08-24) — never enrich or retain an abstract-only page.** Retrieve the real PDF before enriching (see Full-text retrieval below); a page whose raw source is abstract-only must NOT be passed off as enriched, and an article should not be in the wiki at all unless its full text is permanently saved to `raw/papers/`. If full text cannot be retrieved (paywall/CAPTCHA block), do NOT enrich from the abstract — move the article to `<WIKI>/AIED-BACKLOG.md` under its journal section, list it in the report's FULL_TEXT_PENDING, and ask the maintainer to send the PDF. Also: an abstract-only page that just repeats the abstract as "Key Findings" is a signal the full text wasn't ingested.
@@ -109,7 +109,7 @@ In the `## Citation` section, **only the article title is hyperlinked** to the s
 The maintainer asked why some article summaries are "so very long", naming the faculty-development case study (1,520 words with a 363-word Key Findings block) as an example, and said much of the detail was not necessary even though the paper mattered. Measured across 1,315 articles: **median body ~556 words, 75th percentile ~929, 90th ~1,525**. Long pages are therefore outliers produced by the template, not the house style. Nothing in any brief, skill or cron prompt had ever stated a length, so writers defaulted to comprehensive and restated every statistic the source offered.
 
 **Budget for `content/en/articles/<slug>.md` — body = frontmatter end to `## Citation`:**
-- Whole body: **750-1,750 words** (raised 2026-09-27, again 2026-09-30, and to 1,750 on 2026-10-04; a page within about 5% of the ceiling is not worth a trim). The numbers live in `wiki.config.yaml` under `article:` (`min_words` / `max_words`), which `tooling/scripts/audit-article-sections.py` reads at runtime, so raise the ceiling there rather than editing the tool — and read it from the config rather than quoting a figure from memory. `AGENTS.md` and the scan job prompts state the same figures and must be kept in step. Because the corpus median is ~556 words (most pages predate the budget), the auditor REPORTS over-budget pages instead of failing the build — a green gate exit is therefore not a pass on length.
+- Whole body: **750-2,000 words** (raised 2026-09-27, again 2026-09-30, and to 2,000 on 2026-10-04; a page within about 5% of the ceiling is not worth a trim). The numbers live in `wiki.config.yaml` under `article:` (`min_words` / `max_words`), which `tooling/scripts/audit-article-sections.py` reads at runtime, so raise the ceiling there rather than editing the tool — and read it from the config rather than quoting a figure from memory. `AGENTS.md` and the scan job prompts state the same figures and must be kept in step. Because the corpus median is ~556 words (most pages predate the budget), the auditor REPORTS over-budget pages instead of failing the build — a green gate exit is therefore not a pass on length.
 - `> **Synthesis:**` 150-220 words — unchanged.
 - `## Key Findings`: **5-7 items, each ~25-35 words** — one claim plus the one or two numbers that decide it, not every statistic, method detail or participant quote. A 50-70-word item is a paragraph in disguise; split it into prose or cut it.
 - Prose sections: **3-4 `##` sections of ~120-180 words**, not 5-6 of ~200. Merge related ones (framing + method; themes + framework; barriers + limits).
@@ -129,20 +129,24 @@ print(len(body.split()), 'body words')
 
 Full detail belongs in `raw/papers/<slug>.md`, which is local, complete, and never has to be short. An article is a wayfinding page, not a replacement for the source.
 
-### 13. Article `title:` must be the paper's REAL title, truncated at ~120 characters (maintainer, 2026-09-18)
+### 13. Article `title:` must be the paper's REAL title, verbatim — no truncation (corrected 2026-12-06)
 
-The maintainer asked for article page titles to match the actual article titles, "although sometimes it should be truncated". Measured across the corpus: 1,189 of 1,308 pages (91%) already carried the exact paper title, 95 carried a shortened version and 86 a reworded one — 105 pages were retitled in that pass.
+The earlier version of this pitfall allowed truncation at ~120 characters. That is retired: truncating
+the title breaks the one link a reader has between the page and the source, and it caused title drift
+against the citation. Copy the publisher/PDF title byte-for-byte, including subtitle and capitalization.
+If the raw record has no title, use the first `[..](https://…)` text in `## Citation`.
 
-Rules for picking the title:
-- **A published record beats the page's own Citation string**, because it carries the publisher's casing and subtitle: Crossref (`https://api.crossref.org/works/<doi>`, title + subtitle) for a DOI, arXiv (`http://export.arxiv.org/api/query?id_list=<id>`) for a preprint id, both falling back to the Citation title when they do not resolve.
-- **Truncate at ~120 characters on a word boundary.** Prefer dropping the subtitle at a colon when only a fragment of it would survive, or when the main title alone is already ≥90 characters; otherwise keep the subtitle as far as it fits. Strip a dangling `, x` fragment and trailing function words after cutting.
-- **Never shorten a title that already carries more of the paper's title than the parsed citation string** (the citation abbreviation is the weaker source).
-- **Compare on words, not characters:** a page whose title differs from the paper's only in capitalisation or punctuation is not a mismatch, and should keep its own capitalisation.
-- The `## Citation` block stays untouched — it keeps the full title and the source link.
+- **A published record beats the page's own Citation string**, because it carries the publisher's casing
+  and subtitle: Crossref (`https://api.crossref.org/works/<doi>`, title + subtitle) for a DOI, arXiv
+  (`http://export.arxiv.org/api/query?id_list=<id>`) for a preprint id, both falling back to the
+  Citation title when they do not resolve.
+- **Never shorten a title**, even a long one. The page title, the `<h1>`, the RSS item and the citation
+  must agree; the full title is the source's identity.
+- **Never strip a subtitle or normalize punctuation.** Curly quotes and en dashes in the source stay.
+- The `## Citation` block keeps the same full title and the source link.
 
-Full paper titles are long (median 101 characters, 314 over 120, 78 over 150), so truncation is the normal case, not the exception.
 
-### 14. Standard article page structure — fixed order, two optional sections (maintainer, 2026-09-19)
+### 14. Standard article page structure — fixed order, practice and limitations required
 
 Every `content/en/articles/<slug>.md` body follows this order:
 
@@ -164,11 +168,11 @@ Why: a census of the corpus found Citation 1,308 / Connected Concepts 1,307 / Co
 
 **`## Limitations`**
 - 2-6 bullets, each carrying a concrete fact from the paper: the sample (n=10, purposive volunteers), the site (one institution), the incentive (stipends), the measure (self-report), the role conflict (researcher-as-facilitator), the horizon (six weeks, no follow-up, students never consulted).
-- **Boilerplate is a defect.** "Small sample, single institution, results may not generalise" with no numbers adds nothing — either make it specific or drop the section. If the paper states no limitations and none is self-evident, omit the heading entirely.
+- **Boilerplate is a defect.** "Small sample, single institution, results may not generalise" with no numbers adds nothing — either make it specific or replace it with a design-bound limit. The heading is required by `audit-article-sections.py`; if the paper lists no limitations, name the design's own constraints (single site, short horizon, no comparison) rather than inventing a threat the source does not support.
 - When the limitation is the measurement, link `[[self-report-measures]]` and let the concept page carry the explanation rather than restating it.
 - Do **not** backfill the ~1,050 pages that lack the section. Write it when ingesting, deepening or otherwise editing a page.
 
-**Length budget (revised 2026-09-27, raised again 2026-09-30 and to 1,750 on 2026-10-04): 750-1,750 words** for the body (frontmatter end → `## Citation`; article pages carry no `## Connected …` section), up from 600-900 in Pitfall 12. The two new sections are paid for out of the existing body, never bolted on top — trim the detail sections when you add them. Measure before committing (`len(re.split(r'^## (?:Citation|Connected)', body, flags=re.M)[0].split())`) and never drop a distinct `[[wikilink]]` target to make the cut.
+**Length budget (revised 2026-09-27, raised again 2026-09-30 and to 2,000 on 2026-10-04): 750-2,000 words** for the body (frontmatter end → `## Citation`; article pages carry no `## Connected …` section), up from 600-900 in Pitfall 12. The two new sections are paid for out of the existing body, never bolted on top — trim the detail sections when you add them. Measure before committing (`len(re.split(r'^## (?:Citation|Connected)', body, flags=re.M)[0].split())`) and never drop a distinct `[[wikilink]]` target to make the cut.
 
 Worked example: `chick-faculty-development-ethical-ai-2026` (faculty-development case study) — 997-word body, four body sections plus practice and limitations, all prior link targets preserved.
 

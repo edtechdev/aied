@@ -55,7 +55,7 @@ python3 tooling/scripts/validate-facets.py
 
 ## 4. House prose rules
 
-- Body target 750–1750 words, `## Key Findings` with 5–7 numbered items, 3–5 practice items, 2–6 limitations.
+- Body target 750–2,000 words, `## Key Findings` with 5–7 numbered items, 3–5 practice items, 2–6 limitations.
 - `check-us-english.py` has no `--changed`; pass the explicit paths. Respell the body and never the Citation.
   Repeated offenders in drafted prose: artifact, personalization, organizing, program, behavior, favored,
   optimization, signaling, generalize, organized.

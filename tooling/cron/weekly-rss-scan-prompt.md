@@ -111,9 +111,9 @@ Create `content/en/articles/<slug>.md` with:
 ```yaml
 ---
 title: "Full Paper Title"
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
-published: YYYY-MM-DD        # the PAPER's publication date (YYYY-MM-DD, YYYY-MM or YYYY); omit if unknown
+created: "[ISO_TIMESTAMP]"   # quoted full timestamp from `date -Iseconds`
+updated: "[ISO_TIMESTAMP]"   # same value on creation; bump on edits
+published: "YYYY-MM-DD"      # the PAPER's publication date, quoted; omit if unknown
 type: article
 technology: [llm]           # typed facet fields: concept slugs from one registry section
 pedagogy: [scaffolding]
@@ -130,10 +130,11 @@ page_kind: [framework]  # optional: framework, synthesis, evaluation
 **Structure — FIXED order:** synthesis blockquote → `## Key Findings` → 3-4 `##` prose sections → `## What this means for practice` → `## Limitations` → `## Citation` (LAST). (Article pages carry NO `## Connected …` section — rule change 2026-09-27; their cross-links are inline `[[slug]]` wikilinks.) Nothing goes after `## Citation`.
 - **`published`:** the article's own publication date, which is NOT `created` (the ingestion date — Recent Articles and the journal sort by that). Use the feed's or publisher's date at whatever precision it gives (`YYYY-MM-DD`, `YYYY-MM` or `YYYY`), never an invented day, and omit the field when the feed carries no date. It renders as `published … · added …` in the page header.
 - **Synthesis blockquote:** 3-5 sentences covering what was studied, method, key findings, significance (from the full abstract, not the RSS snippet)
-- **Key Findings section:** 3-5 contiguous bullets with the most important results (do NOT duplicate the synthesis text)
+- **Key Findings section:** 5-7 contiguous **numbered** items (`1.` … `7.`), ~25-35 words each, each a claim rather than a coefficient. Do not use bullet points and do not duplicate the synthesis text.
+- **Timestamps:** run `date -Iseconds` before writing. `created` and `updated` must be quoted full timestamps, and `created` must not be later than the commit that adds the page. Before commit run `python3 tooling/scripts/check-created-dates.py --changed`; if it flags a page, stamp it at the repository-entry time.
 - **What this means for practice:** lead with **Instructors**, then a labeled bullet for faculty developers/designers, administrators/institutions, researchers or developers only when the paper supports a genuinely distinct implication (match the page's `audience:` facet). 3-5 bullets, imperative and derived from this page's findings — no hedging.
 - **Limitations:** 2-6 bullets, each with a concrete fact from the paper (sample and recruitment, one site, incentives, self-report measures, researcher role conflict, no follow-up). Generic "small sample, single institution" boilerplate is a defect; omit the section if the paper gives no basis. Link `[[self-report-measures]]` when the limitation is the measure.
-- **Length budget: 750-1,750 words** for the body (the current numbers live in `wiki.config.yaml` under `article:`, which is authoritative — read them there) (frontmatter end → `## Citation`) — the two sections above come out of the body, not on top of it.
+- **Length budget: 750-2,000 words** for the body (the current numbers live in `wiki.config.yaml` under `article:`, which is authoritative — read them there) (frontmatter end → `## Citation`) — the two sections above come out of the body, not on top of it.
 - **House style: US English.** Write US English (behavior, program, modeling, judgment, organization, center, artifact, and -ize verbs); never respell the `## Citation` section or a quoted paper title. Verify with `python3 tooling/scripts/check-us-english.py` (a build gate).
 - **Cross-links are INLINE (article pages carry no `## Connected Concepts` / `## Connected Articles` sections, rule change 2026-09-27).** Link related concepts and articles as inline `[[slug]]` wikilinks inside the prose, verifying each target exists. The curated Connected lists live on the concept, resource and FAQ pages.
 - **Citation:** APA format with hyperlinked title (DOI link)
@@ -143,8 +144,21 @@ page_kind: [framework]  # optional: framework, synthesis, evaluation
 ### 4b. Update/create relevant concept pages — REQUIRED "Questions to Consider" section
 For referenced concepts: enrich thin ones and add backlinks to the new article. **Every concept page must include a `## Questions to Consider` pre-reading section** placed immediately after the synthesis blockquote intro: a single contiguous bulleted list (no blank lines between items) of 2-7 open, reflective questions (target 3-6) for the reader to consider BEFORE reading the page. The audience may be instructors, learning designers, students, researchers, administrators, and/or software developers. The questions should surface or challenge potential misconceptions about the concept (refutation technique), activate prior knowledge, relate the concept to the reader's own experiences or goals, connect the concept to other concepts, assess prior knowledge or beliefs, and raise further considerations (e.g., equity, ethics). Ground every question in the page's actual content; do not invent research findings. When enriching an existing concept page, ensure/refresh this section if its content changed substantially. **Immediately after the Questions list, add a `## Introduction` heading** to label the start of the narrative body.
 
+### 4b-ii. Close the concept weave before linking (HARD)
+
+For every concept page you touched:
+
+- Add the article slug to that page's `connected_articles` facet.
+- Add or refresh its `ai_assist` record (model / role: revision / date / agent), keeping one `agent:` per entry.
+- Bump the page's `updated` timestamp.
+- Copy the English `connected_articles` line byte-for-byte into **every** locale twin (`content/*/concepts/<slug>.md`). A concept edit that skips the twins fails parity even when the English page is perfect.
+- Verify with `python3 tooling/scripts/check-translation-parity.py --page <concept>` — require `0 failing` before linking or committing.
+- Record the screen in `concept-screen.yaml`: every integrated slug needs a `was missing …` reason; every rejected candidate needs a page-count dismissal.
+
 ### 4c. Run the inline-link pass (mandatory, HARD GATE)
 After creating/enriching all article and concept pages, load the `wiki-inline-links` skill and run the full linking pass on every page: aggressively link every concept mention in the narrative body (including conceptually-similar phrases — e.g. "critical analysis"→`[[critical-thinking]]`, "AI tutors"→`[[intelligent-tutoring]]`, "human oversight"→`[[human-in-the-loop-ai]]`, "teachers"/"educators"→`[[teacher-role]]`) to the matching concept page, and clean up self-links, links inside `##` headings, and same-text links `[[slug|slug]]`. Verify 0 self-links, 0 heading links, balanced brackets, and 0 broken links before proceeding to build. **This is a BLOCKING PREREQUISITE — do NOT build/commit/push/deploy until the linking pass is run AND verified on every newly created/enriched page. A green build does NOT substitute for this editorial step.**
+
+**Count body links, not all links.** A page whose only wikilinks sit in the synthesis blockquote is still a zero-body-link page and the maintainer will flag it. Strip the `> **Synthesis:**` blockquote and require at least three `[[...]]` links in the remaining prose before accepting the page; the scanner's total-link count hides this defect.
 
 ### 4d. Run the list-formatting check (mandatory, HARD GATE)
 Run `python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py <WIKI> --all` and fix every reported page by removing the blank line between consecutive ordered-list items (blank-line-separated items render each as `1.`). Verify 0 defects before proceeding to build. A green build does NOT catch this.
@@ -161,14 +175,30 @@ It asks a narrower question than the scanner: for every concept the page DECLARE
 
 
 ### 5. Gates, build and commit
+
+Stage only the files this run wrote — never `git add -A`, which sweeps unrelated dirty work — then run the scoped gate suite:
+
 ```
 cd [YOUR_WIKI_PATH]
-python3 tooling/scripts/run-gates.py     # concept registry + inline-link + list-formatting gates
-npm run build
-git add -A
-git commit -m "Weekly journal RSS ingestion: X new articles"
+git add content/en/articles content/en/concepts content/en/faqs content/en/resources
+# add any locale twins touched by a concept weave
+python3 tooling/scripts/run-gates.py --changed
+python3 tooling/scripts/check-created-dates.py --changed
 ```
-**Do NOT rebuild `public/aied.epub` / `public/aied.pdf` here** — they are local committed artifacts, rebuilt only on explicit request (they are slow and CI does not build them). **`public/llms.txt`, `llms-concepts.txt` and `llms-full.txt` are opt-in on the same terms** (maintainer rule, 2026-09-16): leave them alone during a weekly ingest and regenerate them only when the maintainer asks, since they are large committed artifacts whose churn should not ride along with an ingestion batch. **Do NOT push**: a push needs explicit per-occurrence approval from the maintainer; commit locally and say the commit is ready to push.
+
+Require `OK — all gate(s) passed`. A green scoped run is the commit gate; do not substitute a full build for it. Build only when the run changed Astro-visible templates or when the maintainer asks:
+
+```
+npm run build
+```
+
+Commit with the repository wrapper, from a message file or `-m` (the wrapper handles trailers); never bare `git commit -m`:
+
+```
+tooling/ai-commit.sh -F /tmp/weekly-scan-message.txt --role drafting
+```
+
+The message must name the number of articles and concept weaves. **Do NOT push**: a push needs explicit per-occurrence approval from the maintainer; commit locally and say the commit is ready to push. **Do NOT rebuild `public/aied.epub` / `public/aied.pdf` here** — they are local committed artifacts, rebuilt only on explicit request. **`public/llms.txt`, `llms-concepts.txt` and `llms-full.txt` are opt-in on the same terms** — leave them alone during a weekly ingest.
 
 ### 6. Refresh the live preview
 ```
