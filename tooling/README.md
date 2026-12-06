@@ -144,7 +144,7 @@ wiki/
 
 Inter-page links use `[[wikilink]]` syntax, rendered as hyperlinks by the Astro templates.
 
-**Inline hyperlink rule (HARD GATE):** after creating/enriching any article or concept page, run the inline-link pass (see `wiki-inline-links` skill) — hyperlink every concept mentioned in the page body narrative to its concept page (aggressive, including conceptually-similar phrases), and fix self-links, links in `##` headings, same-text links `[[slug|slug]]`, and broken links. Verify 0 self-links, 0 heading links, balanced brackets, and 0 broken links **before** `npm run build`. A green build does NOT substitute for this editorial pass.
+**Inline hyperlink rule (HARD GATE):** after creating/enriching any article or concept page, run the inline-link pass (see `wiki-inline-links` skill) — hyperlink every concept mentioned in the page body narrative to its concept page (aggressive, including conceptually-similar phrases), and fix self-links, links in `##` headings, *redundant* identity pipes whose label equals the target title, and broken links. A lowercase-preserving `[[slug|slug]]` is intentional, not a defect. Verify 0 self-links, 0 heading links, balanced brackets, and 0 broken links **before** `npm run build`. A green build does NOT substitute for this editorial pass.
 
 **Number-grounding rule (HARD GATE):** every numeric token in an article body must appear in that page's raw source. `python3 tooling/scripts/verify-number-grounding.py --changed` (or a list of slugs) reports the tokens it cannot locate; `commit-if-green.sh` runs it over the article pages being committed. A reported token means *investigate*: leading-dot p-values (`.001`), digits broken across PDF lines and values duplicated by an HTML conversion (`0.6950.695`) are extraction artifacts, and the fix is to confirm the number in the raw, not to rewrite the claim to match a broken extraction. A statistic that genuinely is not in the source gets deleted or requalified.
 
@@ -365,9 +365,10 @@ keeps the repo's `skills/` mirrors in step with the agent's installed copies.
 
 ### The installed skill tree can be emptied without warning
 
-The skills in `skills/research/` are the authoritative, redacted copies; the agent
-runs installed copies in its own tree, and the research category is its own
-directory (`agent.skills_research_dir`, not inferred from `skills_dir`). An
+The skills in `skills/research/` are public-safe mirrors; the agent runs installed
+copies in its own tree, and the research category is its own directory
+(`agent.skills_research_dir`, not inferred from `skills_dir`). The installed copy is
+authoritative for behavior; the repo copy is redacted for publication. An
 agent-side curator or hub sync can delete that directory's contents, and the loss
 is silent in the worst way: the skill index still lists the names at session
 start, `skill_view` then fails because the file is gone, and no build or gate
@@ -461,7 +462,7 @@ your own automated research wiki. Those three files are the only place site
 identity, scan sources and concept vocabulary live.
 
 To fully reproduce the ingestion workflow (including the inline-link HARD GATE and the list-formatting check), install the AI agent skills in the `research` category, all mirrored under `skills/research/` (each with a "Repository mirror" note pointing back here):
-- **`research-wiki`** — the full ingestion + export pipeline (mirrored in `tooling/SKILL.md`)
+- **`research-wiki`** — the router and hard rules for the ingestion and export pipeline; it points to the focused skills rather than carrying the whole guide (mirrored in `tooling/SKILL.md`)
 - **`wiki-inline-links`** — the aggressive inline-link + list-formatting pass that runs on every new/enriched page before build (mirrored in `skills/research/wiki-inline-links/`)
 - **`wiki-epub-export`** — EPUB/PDF regeneration (`skills/research/wiki-epub-export/`)
 - **`wiki-site-quality`** — static-site bug fixes: dup H1, broken links, dead metadata chips, markdown tables, journal date quoting, public-repo privacy checks (`skills/research/wiki-site-quality/`)
