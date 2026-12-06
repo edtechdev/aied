@@ -1,14 +1,6 @@
----
-name: wiki-connected-gloss-translation
-description: "Use when translating connected-list glosses to a locale."
-version: 1.0.0
-author: hermes-agent
-license: MIT
-metadata:
-  <AGENT_KEY>:
-    tags: [i18n, translation, gloss, wiki, parity]
-    related_skills: [locale-parity-audit, content-page-locale-refresh, new-page-translation]
----
+# Absorbed: wiki-connected-gloss-translation
+
+Original description: Use when translating connected-list glosses to a locale.
 
 # Translating connected-list glosses on locale concept pages
 

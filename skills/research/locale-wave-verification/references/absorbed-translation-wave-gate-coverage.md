@@ -1,15 +1,6 @@
----
-name: translation-wave-gate-coverage
-description: "Use when a translated wave needs coverage proof."
-version: 1.0.0
-author: AI agent
-license: MIT
-category: research
-metadata:
-  <AGENT_KEY>:
-    tags: [translation, gates, verification, i18n, git]
-    related_skills: [translation-batch-fanout, newsletter-localization, locale-wave-verification, locale-parity-audit]
----
+# Absorbed: translation-wave-gate-coverage
+
+Original description: Use when a translated wave needs coverage proof.
 
 # Proving a translated wave actually covered what it claims
 

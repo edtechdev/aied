@@ -1,6 +1,6 @@
 ---
 name: wiki-page-prose-gates
-description: "Use when prose passes review but a gate rejects formatting."
+description: "Use when an article gate rejects prose, shape or labels."
 version: 1.0.0
 author: hermes-agent
 license: MIT
@@ -79,3 +79,9 @@ and you need the real answer.
   page.
 - **Do not "clean up" a list by adding blank lines for readability.** Tight lists are the house form
   here, and blank lines inside a list are exactly what the formatter gates exist to catch.
+
+## Absorbed skills
+
+These were separate skills; their full procedures are preserved here so the catalog stays one entry per job.
+
+- `article-page-gate-shapes` — Use when article gates reject section shape or labels; full procedure: `references/absorbed-article-page-gate-shapes.md`.

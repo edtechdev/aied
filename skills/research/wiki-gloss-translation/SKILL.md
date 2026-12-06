@@ -63,3 +63,10 @@ not "no English word appears".
   Pitfall 0). Make the script re-entrant: entries already carrying the new gloss are
   verified, not re-matched against the old gloss, so a re-run finishes the remaining pages.
 - Do not restamp `updated`/`source_updated`; the parent handles stamps. No git/npm/astro.
+
+## Absorbed skills
+
+These were separate skills; their full procedures are preserved here so the catalog stays one entry per job.
+
+- `wiki-gloss-translation-buckets` — Use when translating wiki gloss buckets in a locale; full procedure: `references/absorbed-wiki-gloss-translation-buckets.md`.
+- `wiki-connected-gloss-translation` — Use when translating connected-list glosses to a locale; full procedure: `references/absorbed-wiki-connected-gloss-translation.md`.

@@ -1,15 +1,6 @@
----
-name: wiki-gloss-translation-buckets
-description: "Use when translating wiki gloss buckets in a locale."
-category: research
-version: 1.0.0
-author: hermes-agent
-license: MIT
-metadata:
-  <AGENT_KEY>:
-    tags: [i18n, translation, gloss, parity, wiki]
-    related_skills: [locale-parity-audit, wiki-link-display-text, scripted-file-editing]
----
+# Absorbed: wiki-gloss-translation-buckets
+
+Original description: Use when translating wiki gloss buckets in a locale.
 
 # Translating gloss-translation buckets
 

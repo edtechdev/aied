@@ -33,7 +33,7 @@ to reconstruct a historical decision.
 | Inline links | `wiki-inline-links`, `screened-link-sweep`, `wiki-link-display-text` | scanner, then first-mention check, then manual review |
 | Concept screen / weave | `concept-weave-screening`, `wiki-concept-narrative`, `concept-weave-application`, `concept-screen-record-authoring` | `check-concept-screen.py --changed` |
 | Article QA by date | `wiki-recent-article-audit` | `python3 skills/research/wiki-recent-article-audit/scripts/audit_recent_articles.py --since YYYY-MM-DD` |
-| Gate failure | `wiki-gate-suite-triage`, `gate-rule-adjudication`, `article-page-gate-shapes` | read the gate's own regex/message before editing |
+| Gate failure | `wiki-gate-suite-triage`, `gate-rule-adjudication`, `wiki-page-prose-gates` | read the gate's own regex/message before editing |
 | Locale facet parity | `parity-mechanical-repair`, `locale-parity-audit` | `check-translation-parity.py --page <slug>` |
 | Commit | `wiki-change-closeout` | stage explicit paths; `tooling/ai-commit.sh` |
 | EPUB/PDF/llms release | `wiki-epub-export`, `offline-edition-release-publication` | only on explicit request |

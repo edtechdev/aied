@@ -73,4 +73,4 @@ exists keeps the gate comparing against a page that is gone.
 ## Related
 
 Choosing which pages qualify: `concept-weave-screening`. Applying the decisions to prose:
-`concept-weave-application`. Other gate wording shapes: `gate-record-formatting`, `article-page-gate-shapes`.
+`concept-weave-application`. Other gate wording shapes: `gate-record-formatting`, `wiki-page-prose-gates`.

@@ -8,7 +8,7 @@ category: research
 metadata:
   <AGENT_KEY>:
     tags: [wiki, ingest, reviews, synthesis, facets]
-    related_skills: [paper-batch-ingestion, article-page-gate-shapes, wiki-article-page-skeleton, concept-screen-record-authoring]
+    related_skills: [paper-batch-ingestion, wiki-page-prose-gates, wiki-article-page-skeleton, concept-screen-record-authoring]
 ---
 
 # Ingesting a review instead of a study
@@ -71,5 +71,5 @@ they are not measuring the same thing.
 
 ## Related
 
-Section shapes and bullet labels: `article-page-gate-shapes`. Facets and title: `wiki-article-page-skeleton`.
+Section shapes and bullet labels: `wiki-page-prose-gates`. Facets and title: `wiki-article-page-skeleton`.
 Screen record wording: `concept-screen-record-authoring`. Batch procedure: `paper-batch-ingestion`.

@@ -1,15 +1,6 @@
----
-name: article-page-gate-shapes
-description: "Use when article gates reject section shape or labels."
-category: research
-version: 1.0.0
-author: AI agent-Agent
-license: MIT
-metadata:
-  <AGENT_KEY>:
-    tags: [wiki, articles, gates, prose]
-    related_skills: [wiki-article-page-skeleton, wiki-page-prose-gates, paper-batch-ingestion]
----
+# Absorbed: article-page-gate-shapes
+
+Original description: Use when article gates reject section shape or labels.
 
 # Article section shapes the gates enforce
 

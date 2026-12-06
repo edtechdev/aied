@@ -94,3 +94,9 @@ gh run view <id> --log-failed 2>/dev/null | grep -E "FAIL|error" | head -20
 
 A failed build skips the deploy, so the live site still serves the previous content: say that explicitly
 instead of reporting the push as published.
+
+## Absorbed skills
+
+These were separate skills; their full procedures are preserved here so the catalog stays one entry per job.
+
+- `translation-wave-gate-coverage` — Use when a translated wave needs coverage proof; full procedure: `references/absorbed-translation-wave-gate-coverage.md`.

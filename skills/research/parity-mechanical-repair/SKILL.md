@@ -92,4 +92,4 @@ can name.
 
 These were separate skills; their full procedures are preserved here so the catalog stays one entry per job.
 
-- `wiki-translated-facet-parity` — Use when editing wiki frontmatter facets across locales.; full procedure: `references/absorbed-wiki-translated-facet-parity.md`.
+- `wiki-translated-facet-parity` — Use when editing wiki frontmatter facets across locales; full procedure: `references/absorbed-wiki-translated-facet-parity.md`.
