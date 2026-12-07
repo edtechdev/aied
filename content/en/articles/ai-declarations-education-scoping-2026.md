@@ -1,7 +1,7 @@
 ---
-title: "AUTHOR DECLARATIONS AND GENERATIVE AI A scoping paper on AI Declarations in education"
+title: "Author Declarations and Generative AI: A Scoping Paper on AI Declarations in Education"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-07T09:10:00-05:00"
+updated: "2026-12-07T10:58:50-05:00"
 type: article
 authors: ["Bellamy, C.", "Ross, B.", "Harris, J. O."]
 published: "2026-12-05"
@@ -67,4 +67,4 @@ The AI Assessment Scale context matters here. The scale assigns levels of permit
 
 ## Citation
 
-Bellamy, C., Ross, B., & Harris, J. O. (2026). [*AUTHOR DECLARATIONS AND GENERATIVE AI A scoping paper on AI Declarations in education*](https://doi.org/10.35542/osf.io/stpr9_v1). EdArXiv preprint.
+Bellamy, C., Ross, B., & Harris, J. O. (2026). [*Author Declarations and Generative AI: A Scoping Paper on AI Declarations in Education*](https://doi.org/10.35542/osf.io/stpr9_v1). EdArXiv preprint.
