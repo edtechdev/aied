@@ -183,7 +183,26 @@ def strip_degrees_of_freedom(body: str) -> str:
 
 
 def bullets(body: str) -> list[str]:
-    return [line for line in body.split("\n") if line.strip().startswith("- ")]
+    """Return list items, including wrapped lines and numbered findings.
+
+    Key Findings is authored as one contiguous numbered list. Treating only
+    ``- `` lines as items made the whole list one block, so the statistics
+    heuristic counted every coefficient as one unreadable item.
+    """
+    items: list[str] = []
+    current: str | None = None
+    item_re = re.compile(r"^\s*(?:- |\d+\.\s+)(.*)$")
+    for line in body.splitlines():
+        m = item_re.match(line)
+        if m:
+            if current is not None:
+                items.append(current.strip())
+            current = m.group(1)
+        elif current is not None and line.strip():
+            current += " " + line.strip()
+    if current is not None:
+        items.append(current.strip())
+    return [item for item in items if item]
 
 
 def full_text(page_text: str) -> str:

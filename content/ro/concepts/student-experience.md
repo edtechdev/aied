@@ -4,6 +4,7 @@ created: "2026-12-05T12:00:00-05:00"
 updated: "2026-12-05T12:00:00-05:00"
 translation_of: "concepts/student-experience"
 source_updated: "2026-12-02T15:00:00-05:00"
+contributors: [editor]
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-literacy, cognitive-offloading]

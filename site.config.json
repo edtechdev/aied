@@ -259,6 +259,11 @@
         "id": "deepseek/deepseek-v4-flash-0731",
         "since": "2026-11-06",
         "note": "harness model for the daily scan cron (drafting and revision of ingest pages); registered 2026-11-06 when the disclosure gate reported it unregistered"
+      },
+      {
+        "id": "mistralai/mistral-small-2603",
+        "since": "2026-12-05",
+        "note": "translation model named by the Romanian concept pages translated on 2026-12-05"
       }
     ]
   },

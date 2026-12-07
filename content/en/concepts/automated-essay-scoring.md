@@ -1,7 +1,7 @@
 ---
 title: Automated Essay Scoring
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-02T10:05:00-05:00"
+updated: "2026-12-07T03:33:51-05:00"
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
 connected_resources: [moodle-qtype-aitext]
@@ -14,7 +14,13 @@ level: [higher ed, k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [bias-mitigation, equity-in-ai-education, automated-assessment, language-learning, educational-measurement, k-12, prompt-engineering, writing-education, ai-literacy, assessment-validity]
-connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-automated-essay-scoring-2026, reflection-level-classification-hungarian-essays-2026, wraft-automated-writing-evaluation-argumentative-2026, automated-essay-scoring-critical-thinking-physics-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, zhang-races-consistent-essay-scoring-llms-2026, ai-scoring-language-bias-physics, choi-anchor-aes-prompting-2025, icle-plus-plus-essay-scoring, llms-do-not-grade-essays-like-humans-2026, psyscore-essay-scoring-zpd-feedback, self-referential-l2-writing-llm-assessment, aiawe-automated-writing-evaluation, automated-scoring-learning-diagnosis-mechanism-2026, llm-essay-scoring-feature-weighting-2026, llm-essay-assessment-framework-reliability-2026, falahat-chatgpt-grading-pharmacy-exams-2026, know-when-to-trust-ai-scoring-reliability-2026, swim-student-writing-simulation-2026, porcaro-ai-grading-benchmark-2026, ribeiro-teachers-writing-analytics-adoption-2026, llm-automated-essay-scoring-prompt-engineering-2026]
+connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-automated-essay-scoring-2026, reflection-level-classification-hungarian-essays-2026, wraft-automated-writing-evaluation-argumentative-2026, automated-essay-scoring-critical-thinking-physics-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, zhang-races-consistent-essay-scoring-llms-2026, ai-scoring-language-bias-physics, choi-anchor-aes-prompting-2025, icle-plus-plus-essay-scoring, llms-do-not-grade-essays-like-humans-2026, psyscore-essay-scoring-zpd-feedback, self-referential-l2-writing-llm-assessment, aiawe-automated-writing-evaluation, automated-scoring-learning-diagnosis-mechanism-2026, llm-essay-scoring-feature-weighting-2026, llm-essay-assessment-framework-reliability-2026, falahat-chatgpt-grading-pharmacy-exams-2026, know-when-to-trust-ai-scoring-reliability-2026, swim-student-writing-simulation-2026, porcaro-ai-grading-benchmark-2026, ribeiro-teachers-writing-analytics-adoption-2026, llm-automated-essay-scoring-prompt-engineering-2026, liu-copilot-essay-rater-ethical-reasoning-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
+
 ---
 
 > **Automated Essay Scoring (AES)** — the use of AI to evaluate and score written essays, spanning traditional statistical approaches, fine-tuned language models, and increasingly accessible [[llm|LLM]]-based prompting strategies. AES [[research-methods-aied|research]] covers scoring accuracy, fairness and bias, psychometric validity, and practical [[accessibility|accessibility]] for educators.
@@ -82,6 +88,11 @@ AES sits at the intersection of [[automated-assessment|automated assessment]], [
 Open systems are part of this picture too: AiAWE scores argumentative essays with a LoRA-adapted Gemma-3-27B-it, reaching QWK 0.828 and agreement within ±0.5 of the human score on 90.56% of 360 evaluation essays — and reports that model scale did not reliably predict downstream performance under LoRA adaptation ([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 
 - **"The prompted model that agrees best is the strongest essay scorer."** On ASAP 2.0 the published agreement between the two expert raters is **κ 0.745**, and no prompted model's point estimate reached it: the 22 ran from **0.155** to **0.727**, and for **18** the whole interval lay below. A fine-tuned DeBERTa scorer reached **0.809** and a rule that counts only essay length reached **0.636**, above **16 of 22** models, though every model kept agreement beyond length. [[porcaro-ai-grading-benchmark-2026|The baseline to beat is the trained scorer, not the model down the road]].
+
+
+## Recent evidence
+
+A 2026 measurement study entered Microsoft Copilot as a rater alongside ten humans on 100 ethical-reasoning essays. Copilot's severity (+0.73 logits) fell inside the human range and its rating scale was ordered, but exact agreement with human pairs collapsed on analytic criteria (B = .15, C = .19, D = .28) even while coefficient alpha rose on those criteria (e.g., .85 to .90). The criterion-level split supports supplemental use for structured rubric dimensions and human judgment for interpretive ones. See [[liu-copilot-essay-rater-ethical-reasoning-2026]].
 
 ## Common Misconceptions
 
