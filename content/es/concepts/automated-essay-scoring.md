@@ -1,7 +1,7 @@
 ---
 title: Evaluación automatizada de ensayos
 created: "2026-09-28T21:09:18-04:00"
-updated: "2026-12-02T10:05:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
 connected_resources: [moodle-qtype-aitext]
@@ -15,7 +15,7 @@ confidence: high
 connected_concepts: [bias-mitigation, equity-in-ai-education, automated-assessment, language-learning, educational-measurement, k-12, prompt-engineering, writing-education, ai-literacy, assessment-validity]
 connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-automated-essay-scoring-2026, reflection-level-classification-hungarian-essays-2026, wraft-automated-writing-evaluation-argumentative-2026, automated-essay-scoring-critical-thinking-physics-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, zhang-races-consistent-essay-scoring-llms-2026, ai-scoring-language-bias-physics, choi-anchor-aes-prompting-2025, icle-plus-plus-essay-scoring, llms-do-not-grade-essays-like-humans-2026, psyscore-essay-scoring-zpd-feedback, self-referential-l2-writing-llm-assessment, aiawe-automated-writing-evaluation, automated-scoring-learning-diagnosis-mechanism-2026, llm-essay-scoring-feature-weighting-2026, llm-essay-assessment-framework-reliability-2026, falahat-chatgpt-grading-pharmacy-exams-2026, know-when-to-trust-ai-scoring-reliability-2026, swim-student-writing-simulation-2026, porcaro-ai-grading-benchmark-2026, ribeiro-teachers-writing-analytics-adoption-2026, llm-automated-essay-scoring-prompt-engineering-2026, liu-copilot-essay-rater-ethical-reasoning-2026]
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-12-02T10:05:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -30,6 +30,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 ---
 
@@ -101,6 +105,11 @@ Los sistemas abiertos también forman parte de este panorama: AiAWE puntúa ensa
 **El prompt, y no la rúbrica, concentra la mayor parte de la ganancia.** [[llm-automated-essay-scoring-prompt-engineering-2026|Tao y Min (2026)]] elevaron la concordancia con las etiquetas del MCER de un kappa de 0,488 a 0,829 añadiendo ejemplos de calibración puntuados y una justificación obligatoria, mientras que una rúbrica detallada por sí sola la hizo caer a 0,460.
 
 - **Acuerdo, error y lo que aporta un evaluador híbrido.** En un pequeño corpus abierto de escritura de marketing, el LLM superó tanto a reglas deterministas como a un híbrido de igual ponderación en la concordancia absoluta con evaluadores humanos (ICC(2,1) 0,435 frente a 0,266 y 0,091), y el híbrido fue significativamente peor que el LLM solo, mientras que la dispersión de las puntuaciones y una única respuesta casi vacía mostraron hasta qué punto esas estimaciones dependen de la composición del corpus ([[automated-scoring-marketing-posts-agreement-2026|Li, 2026]]).
+
+
+## Evidencia reciente
+
+Un estudio de medición de 2026 incorporó Microsoft Copilot como evaluador junto a diez personas en 100 ensayos de razonamiento ético. La severidad de Copilot (+0,73 logits) cayó dentro del rango humano y su escala de calificación estaba ordenada, pero el acuerdo exacto con las parejas humanas se desplomó en los criterios analíticos (B = 0,15; C = 0,19; D = 0,28) incluso mientras el coeficiente alfa subía en esos criterios (por ejemplo, de 0,85 a 0,90). La escisión por criterio respalda un uso complementario para las dimensiones estructuradas de la rúbrica y el juicio humano para las interpretativas. Véase [[liu-copilot-essay-rater-ethical-reasoning-2026]].
 
 ## Concepciones erróneas
 

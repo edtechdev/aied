@@ -7,7 +7,7 @@ summary: "Un constructor sin código que permite al profesorado crear aplicacion
 url: https://onmicro.ai/
 source_code: https://github.com/onmicroai/micro_ai
 author: "The OnMicro.AI project"
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [freemium]
 license: "AGPL-3.0"
 last_verified: "2026-09-23"
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, learning-design, open-source, intelligent-tutoring, scaffolding, ai-literacy, edtech-platform]
 ---

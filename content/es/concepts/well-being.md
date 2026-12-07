@@ -1,7 +1,7 @@
 ---
 title: Bienestar
 created: "2026-09-28T20:10:26-04:00"
-updated: "2026-12-02T13:30:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -22,6 +22,10 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 ethics: [ethics]
 audience: [learners]
 level: [higher ed]
@@ -30,7 +34,7 @@ connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
 connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
 translation_of: concepts/well-being
-source_updated: "2026-12-02T13:30:00-05:00"
+source_updated: "2026-12-05T09:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -89,6 +93,8 @@ Un modelo de ecuaciones estructurales con 502 docentes universitarios encontró 
 Una revisión de alcance de 28 estudios sobre IA conversacional en educación superior encontró que el bienestar digital rara vez se consideraba un objetivo de diseño explícito, y que la mayoría de los estudios evaluaba en cambio el rendimiento de aprendizaje, la usabilidad, la satisfacción o la aceptación tecnológica. Esa es la laguna de evaluación que la evidencia deja abierta, y el cuarto principio de la revisión —uso responsable de la IA y bienestar digital— existe solo porque los diseños revisados no lo aportaban ([[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]]).
 
 La cifra de prevalencia más clara en una sola institución procede de una encuesta en una gran universidad británica, donde una cuarta parte de 2.020 personas encuestadas declaró haber usado IA generativa para apoyo en salud mental en los seis meses anteriores. [[lambert-genai-mental-health-support-students-2026|Lambert y sus colegas (2026)]] encontraron que el uso se concentraba en estudiantado con menor bienestar en una escala validada de bienestar positivo, estudiantado con una discapacidad declarada, estudiantado de 26 a 29 años y estudiantado que se identifica como asiático, y el 2,7% dijo haber recurrido a la herramienta mientras experimentaba pensamientos de autolesión. Es una vía de apoyo que opera fuera de los servicios de orientación, y por eso los autores sostienen que las universidades deberían anticiparla en lugar de tratarla como una novedad. Los límites son severos: una sola institución, una tasa de respuesta del 9,1% y uso autoinformado.
+
+Una revisión sobre salud mental juvenil aporta el lado del diseño del mismo cuadro. Una revisión PRISMA de 57 estudios sobre intervenciones digitales de salud mental habilitadas por IA para adolescentes y adultos jóvenes en Malasia informa de que la aceptación subió del 8,3% al 36,8% tras el uso en un estudio y cayó de 53,19 a 44,62 en otro. Lee esa divergencia como un efecto del diseño de la interacción y no de la exposición sobre la adopción, y organiza el resto en torno a la implicación, la alianza terapéutica, la eficacia y la ética (Mohd Shah y Mohd Zaharim, 2026, [*AI-enabled digital mental health interventions for youth: A systematic review of AI readiness, user engagement, and wellbeing*](https://doi.org/10.1016/j.chbah.2026.100403)). Antes de usarla para justificar un servicio en el campus, se aplican dos cautelas. La revisión no examina ningún entorno educativo ni ningún resultado de aprendizaje, así que habla del apoyo al que recurre el estudiantado y no de la instrucción, y su evaluación de seis ítems puntuó los 57 estudios incluidos al 100%, por lo que no puede separar la evidencia más sólida de la más débil.
 
 Bajo el colapso de la infraestructura, la pregunta sobre el bienestar pasa a ser si el potencial puede activarse siquiera. [[al-hroub-gaza-faculty-ai-trauma-underachievement-2026|Al-Hroub y Shuayb]] entrevistaron a nueve miembros del profesorado en Gaza y encontraron que leían las notas descendentes del estudiantado de alto potencial como trayectorias bloqueadas y no como pérdida de capacidad, y aceptaban el aprendizaje apoyado por IA solo como aumento guiado y condicionado a la electricidad, los dispositivos, la conectividad y la tutoría. La literatura sobre bienestar se ocupa del estrés y la pertenencia dentro de instituciones que funcionan. Este relato añade el caso en el que la propia institución ha sido dañada y una herramienta que necesita energía y ancho de banda no puede ser la intervención.
 

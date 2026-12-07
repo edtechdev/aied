@@ -1,19 +1,23 @@
 ---
 title: "Educación secundaria"
 created: "2026-11-15T10:10:19-05:00"
-updated: "2026-11-15T10:10:19-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 contributors: [editor]
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
@@ -79,6 +83,8 @@ Los mismos estudiantes son los que más rápido adoptan. En Suiza, el 84 % de lo
 El uso en este nivel es casi universal; la evidencia es en gran medida una descripción de ese uso. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]] sintetizaron 33 estudios: 26 describían cómo se usaba la tecnología frente a 7 que examinaban algún cambio en el alumnado, y solo 21 recogieron datos de aula originales. Casi todos eran iniciados por docentes y ejecutados de forma aislada, que es el patrón que la cifra del 84 % de adopción oculta: docentes individuales experimentando, no departamentos rediseñando.
 
 Lo que la revisión sí establece es condicional. La retroalimentación fue la aplicación más sólida, con retroalimentación de vocabulario adaptada que casi duplicó las puntuaciones en uno de los estudios incluidos, mientras que la delegación completa estrechó el aprendizaje y comparar o rechazar la salida lo profundizó. La precisión siguió la dificultad de la tarea más que la asignatura: BingChat y Bard alcanzaron el 92.11 % en preguntas básicas de biología, todas las herramientas cayeron por debajo del 20 % en ítems de orden superior, y la corrección automatizada alcanzó un 50.8 % de concordancia con evaluadores humanos. El trabajo con encuestas apunta a la profundidad y no a la dosis, ya que [[wu-genai-secondary-innovation-digital-literacy-2026|Wu y Zhang (2025)]] encontraron que la profundidad de uso seguía la capacidad de innovación autoevaluada mientras que la frecuencia no, en un diseño transversal en el que las rutas reformulan las correlaciones.
+
+**El uso se estructura por la descarga cognitiva, no por la intención de adopción.** En una encuesta con 3,415 estudiantes de secundaria, la descarga cognitiva mostró las asociaciones más fuertes con la creación de contenido y la resolución de problemas (β = 0.615), la producción creativa (β = 0.412) y la formulación de prompts (β = 0.407), mientras que el conocimiento operativo de la IA generativa se asoció con más fuerza con la evaluación crítica (β = 0.340). El modelo explicó el 37.9 % de la varianza en la creación de contenido y el 17.9 % en la evaluación crítica, y los autores tratan las rutas como especificaciones direccionales y no como efectos causales ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
 
 La adopción sigue a la intención; la ansiedad actúa después. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang y An (2026)]] encontraron que la [[anxiety-and-stress|ansiedad ante la IA]] no se relacionaba con la intención (β = 0.056, p = 0.123) pero era negativa para las tres conductas, con la más fuerte al aplicar la salida (β = −0.247), en un modelo donde la utilidad lideraba y las expectativas adultas superaban a la capacidad. La medición también es de nivel piloto: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi y Taibi (2026)]] retuvieron tres factores de una escala de actitudes de 19 ítems en 93 estudiantes, sin modelo confirmatorio.
 

@@ -2,7 +2,7 @@
 connected_resources: [process-feedback]
 title: Detección de IA
 created: "2026-09-28T20:16:26-04:00"
-updated: "2026-12-04T08:28:38-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]
@@ -16,7 +16,7 @@ institutions: [educational-policy-ai]
 connected_concepts: [academic-integrity, llm, generative-ai, assessment, assessment-validity, authentic-assessment, ai-literacy, cognitive-offloading, equity-in-ai-education, bias-mitigation, higher-ed, ai-education, legal-issues-and-risks]
 connected_articles: [roe-ai-humanizers-legitimacy-assessment-2026, hashem-cheating-habitus-ai-governance-discourse-2026, lieske-ai-proposals-counter-ai-cheating-2026, sessional-academics-contract-cheating-digital-misconduct-2026, tench-ai-policy-isnt-a-playbook-2026, evaluation-age-ai-output-evidence-2026, best-response-student-ai-dialog-2026, detecting-llm-generated-text-latent-prompt, ivory-psychology-assessment-integrity-2026, llm-detecting-llm-generated-content-education, beyond-detection-authentic-assessment-ai-2025, responsible-assessment-ai-era-stanford-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, student-rationalization-ai-writing, socially-fluent-ai-identity-detection, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, hadra-ai-detector-accuracy-efl-2026, van-vlasselaer-ai-detector-reliability-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, ai-written-admissions-essays-penalized-2026, detecting-gpt-assisted-writing-stylometric-2026, angelier-ai-detection-pitfalls-inclusive-assessment-2026, argus-academic-integrity-genai-2026, student-llm-code-detection-cs1-2026, kazakh-ai-text-detectors-2026, making-ai-work-for-students-ofs-2026, qureshi-better-writing-greater-suspicion-ai-authorship-2026]
 translation_of: concepts/ai-detection
-source_updated: "2026-12-04T08:28:38-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -27,6 +27,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 ---
 
@@ -141,6 +145,10 @@ La pregunta constructiva se desplaza de «¿cómo impedimos que los estudiantes 
 - **La confianza sobrepasa a la convicción, a costa de la docencia.** En una encuesta a 20 profesionales de la educación superior, 15 informaron de una fuerte dependencia institucional del software de detección de IA, mientras que solo 4 expresaron confianza en él, y las personas encuestadas describieron un «agotamiento [[pedagogy|pedagógico]]» derivado de la vigilancia que desplazaba el [[learning-design|diseño de la enseñanza]] y la tutoría del estudiantado ([[evaluation-age-ai-output-evidence-2026|Chowdhury y Khan (2026)]]).
 
 **El caso técnico más sólido a favor de la detección sigue midiendo lo equivocado.** AIDetx2 abordó tres tareas en una sola canalización sobre 923.162 muestras: clasificación de humano frente a IA, atribución al modelo productor y localización de segmentos híbridos. BERT ajustado alcanzó un AUPRC de 0,948 frente a 0,931 de los modelos ligeros ([[silva-aidetx2-explainable-ai-text-detection-2026|Silva et al., 2026]]). Todo el texto de IA procedía de cinco modelos de pesos abiertos, así que la verdad de referencia del punto de referencia es de origen sintético, y la época actuó como variable de confusión. Son las condiciones controladas que la objeción anterior dice que no se trasladan a las entregas reales: un detector validado con procedencia conocida no se ha validado en el caso que importa.
+
+## Evidencia reciente
+
+Los juicios del profesorado sobre la autoría de la IA se comportaron como un cribado de alta sensibilidad y baja especificidad en un estudio de calificación de 2026: en el punto de corte más sensible, 41 de 66 alertas positivas correspondían a escritura de autoría humana, lo que arroja una tasa de falsos descubrimientos del 62,1%. Los autores concluyen que una sospecha formada durante la calificación no es una base probatoria admisible para una conclusión de conducta indebida y no debería sustituir a la detección de IA en las decisiones consecuentes. Véase [[qureshi-better-writing-greater-suspicion-ai-authorship-2026]].
 
 ## Concepciones erróneas
 

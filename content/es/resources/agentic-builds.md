@@ -1,14 +1,14 @@
 ---
 title: "Agentic Builds"
 created: "2026-11-13T14:13:00-05:00"
-updated: "2026-11-13T14:13:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "Un estante abierto de aplicaciones de aula creadas pidiendo a un agente de programación que las construya, organizadas en seis itinerarios didácticos con una galería más amplia de 35 creaciones detrás: cada aplicación parte de un problema de enseñanza y se publica con su propia declaración de uso de IA."
 url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,6 +26,10 @@ ai_assist:
     role: translation
     date: "2026-11-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
 ---
 
@@ -35,7 +39,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Qué puede hacer con él
 
-Seis itinerarios organizan la colección. Las aplicaciones de aprendizaje autónomas son una actividad concreta que el estudiantado abre, realiza y exporta: *Pause Before You Prompt* pide fuentes críticas y las preguntas que importan antes de usar la IA, y *Sentence Sound Lab* hace audible la longitud de las frases. Las aplicaciones gamificadas y las simulaciones van de *Career Futures*, un juego de decisiones sobre la exposición a la IA y el empleo alimentado con datos en vivo, a *The AI Midway*, una feria de las respuestas improvisadas y contradictorias de la educación superior a la IA. Las creaciones de investigación y datos externos se nutren de API y archivos: *The Complaint Atlas* lee relatos de reclamaciones de préstamos estudiantiles del CFPB mediante el modelo Jev de TypeSafe AI, y *Body of Evidence* pregunta «¿cómo lo sabes?» en nueve sistemas del cuerpo. [[desirable-difficulties|Las dificultades deseables]] reúne creaciones que frenan deliberadamente al estudiantado: *Omelas: The Classroom Walk*, *The Focus Classroom*, una edición de campo de *Big Two-Hearted River* de Hemingway. Las herramientas para el profesorado y el diseño de cursos incluyen un generador de directrices de tareas que produce HTML listo para Blackboard. La [galería](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) añade búsqueda, etiquetas de «cercano a mi idea» y un formulario de solicitud de creación, de modo que la colección funciona también como recepción de ideas de diseño.
+Seis itinerarios organizan la colección. Las aplicaciones de aprendizaje autónomas son una actividad concreta que el estudiantado abre, realiza y exporta: *Pause Before You Prompt* pide fuentes críticas y las preguntas que importan antes de usar la IA, y *Sentence Sound Lab* hace audible la longitud de las frases. Las aplicaciones gamificadas y las [[simulation|simulaciones]] van de *Career Futures*, un juego de decisiones sobre la exposición a la IA y el empleo alimentado con datos en vivo, a *The AI Midway*, una feria de las respuestas improvisadas y contradictorias de la [[higher-ed|educación superior]] a la IA. Las creaciones de investigación y datos externos se nutren de API y archivos: *The Complaint Atlas* lee relatos de reclamaciones de préstamos estudiantiles del CFPB mediante el modelo Jev de TypeSafe AI, y *Body of Evidence* pregunta «¿cómo lo sabes?» en nueve sistemas del cuerpo. [[desirable-difficulties|Las dificultades deseables]] reúne creaciones que frenan deliberadamente al estudiantado: *Omelas: The Classroom Walk*, *The Focus Classroom*, una edición de campo de *Big Two-Hearted River* de Hemingway. Las herramientas para el profesorado y el diseño de cursos incluyen un generador de directrices de tareas que produce HTML listo para Blackboard. La [galería](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) añade búsqueda, etiquetas de «cercano a mi idea» y un formulario de solicitud de creación, de modo que la colección funciona también como recepción de ideas de diseño.
 
 ## Para quién es
 

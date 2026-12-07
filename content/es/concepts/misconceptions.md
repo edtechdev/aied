@@ -1,7 +1,7 @@
 ---
 title: Ideas erróneas sobre la IA
 created: "2026-09-28T19:11:07-04:00"
-updated: "2026-12-02T12:30:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -13,7 +13,7 @@ connected_faqs: [addressing-common-misconceptions-ai-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
@@ -31,8 +31,12 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 translation_of: concepts/misconceptions
-source_updated: "2026-12-02T12:30:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -56,7 +60,7 @@ Las ideas erróneas sobre la IA importan porque son el precursor cognitivo de la
 
 ## Qué son las ideas erróneas sobre la IA
 
-Una idea errónea aquí no es mera ignorancia sobre cómo funciona un modelo, sino una creencia sostenida activamente y a menudo autorreforzada que produce errores sistemáticos en la forma en que el estudiantado interactúa con la IA. Son directamente análogas a las ideas erróneas de dominio que estudia la [[learning-sciences|ciencia del aprendizaje]]: estables, verosímiles y resistentes a la corrección hasta que se las confronta. Corregirlas es un objetivo central de la educación en [[ai-literacy|alfabetización en IA]] y [[trust-calibration|calibración de la confianza]].
+Una idea errónea aquí no es mera ignorancia sobre cómo funciona un modelo, sino una creencia sostenida activamente y a menudo autorreforzada que produce errores sistemáticos en la forma en que el estudiantado interactúa con la IA. Son directamente análogas a las ideas erróneas de dominio que estudia la [[learning-sciences|ciencia del aprendizaje]]: estables, verosímiles y resistentes a la corrección hasta que se las confronta. Corregirlas es un objetivo central de la educación en [[ai-literacy|alfabetización en IA]] y [[trust-calibration|calibración de la confianza]]. En las aulas donde se enseña informática adoptan formas concretas: de 145 estudiantes de informática, el 56,6% sostenía una creencia equivocada sobre por qué falla la autocompletación de código, y 29 creían que la herramienta recupera código almacenado de otras personas usuarias ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Ideas erróneas comunes en contextos académicos
 

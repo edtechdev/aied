@@ -6,7 +6,7 @@ summary: "La galería de José Antonio Bowen con algo más de treinta simulacion
 url: https://weteachwithai.com/vibe-coding/
 author: "José Antonio Bowen"
 author_url: https://teachingnaked.com/
-resource_type: [collection of tools, ebook or guide]
+resource_type: [app gallery, ebook or guide]
 access: [free]
 last_verified: "2026-11-16"
 foundations: [ai-literacy, learning-design]
@@ -23,16 +23,20 @@ ai_assist:
     role: translation
     date: "2026-11-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-**Ejemplos de aula creados con vibe coding** es la galería de José Antonio Bowen con algo más de treinta simulaciones, juegos y visualizaciones que docentes construyeron pidiendo a un modelo de IA que las hiciera, agrupadas por disciplina y con cada entrada abriendo la herramienta en funcionamiento en lugar de una captura de pantalla. Está en el sitio Teaching with AI que acompaña al libro de Bowen y C. Edward Watson, y es la respuesta más concreta que este corpus ha encontrado a la pregunta de qué produce el [[vibe-coding|vibe coding]] en un aula.
+**Ejemplos de aula creados con vibe coding** es la galería de José Antonio Bowen con algo más de treinta [[simulation|simulaciones]], juegos y [[visualization|visualizaciones]] que docentes construyeron [[prompt-engineering|pidiendo]] a un modelo de IA que las hiciera, agrupadas por disciplina y con cada entrada abriendo la herramienta en funcionamiento en lugar de una captura de pantalla. Está en el sitio Teaching with AI que acompaña al libro de Bowen y C. Edward Watson, y es la respuesta más concreta que este corpus ha encontrado a la pregunta de qué produce el [[vibe-coding|vibe coding]] en un aula.
 
 ## Qué puede hacer con él
 
-Recorra seis agrupaciones: ciencias e ingeniería, salud y medicina, ciencias sociales y del comportamiento, empresa, economía y derecho, artes y humanidades, e IA y alfabetización informacional. Cada entrada nombra a su autor y el modelo que la construyó, y la variedad es el punto: desde un ejercicio de quiralidad con ibuprofeno y una simulación del transporte de electrones mitocondrial hasta un turno de enfermería en el que la paciente empeora, una reunión de la Reserva Federal de 1979 y una habitación de Ames cuya geometría se calcula en vivo.
+Recorra seis agrupaciones: ciencias e ingeniería, salud y medicina, ciencias sociales y del comportamiento, empresa, economía y derecho, artes y humanidades, e IA y [[information-and-media-literacy|alfabetización informacional]]. Cada entrada nombra a su autor y el modelo que la construyó, y la variedad es el punto: desde un ejercicio de quiralidad con ibuprofeno y una simulación del transporte de electrones mitocondrial hasta un turno de enfermería en el que la paciente empeora, una reunión de la Reserva Federal de 1979 y una habitación de Ames cuya geometría se calcula en vivo.
 
 La segunda mitad es un procedimiento de construcción. El primer mensaje de Bowen pide cinco ideas, cada una con su objetivo de aprendizaje, la acción que el estudiantado repite y cómo sabrá la herramienta si acertó; el segundo mensaje construye la elegida y exige una tabla de objetivo a pantalla, una lista de fuentes verificadas, una misión con niveles calificados, retroalimentación que explique cada respuesta incorrecta, un botón «muéstrame», etiquetas de lo que es real y lo que está simplificado y un único archivo HTML que pueda desplegarse en GitHub Pages. A continuación viene una lista de comprobación previa a compartir: jugarlo, responder algo mal a propósito, comprobar cada cifra y probarlo en un teléfono y en un proyector. La sección de investigación documenta después proyectos de bases de datos agénticos de mayor escala.
 

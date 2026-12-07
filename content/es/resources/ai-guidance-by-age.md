@@ -1,7 +1,7 @@
 ---
 title: "Orientación sobre IA por edad"
 created: "2026-11-12T13:44:00-05:00"
-updated: "2026-11-13T14:15:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "Una guía interactiva de Compass Collaborative, de la Harvard Graduate School of Education, que combina nueve franjas de edad, de 0–2 a 26–40, con diez dominios del desarrollo y, en cada intersección, pregunta qué se está desarrollando, qué investigación sobre IA existe y cómo la IA podría ayudar u obstaculizar, explícitamente como hipótesis y no como hallazgos."
 url: https://compass.gse.harvard.edu/explore/
@@ -24,6 +24,10 @@ ai_assist:
     role: translation
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 verified: [citation]
 connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
 ---
@@ -34,9 +38,9 @@ La mayor parte de la orientación sobre IA para la educación está escrita para
 
 ## Qué se puede hacer con ella
 
-Elija un rol (persona cuidadora, docente de infantil, primaria, secundaria o educación superior, administración, formador del ámbito laboral, estudiante, investigador o responsable de políticas), después un dominio del desarrollo y una franja de edad, y la guía devuelve una entrada. Los dominios van de los fundamentos cognitivos, el conocimiento y la comprensión, y el razonamiento y la metacognición, a la lengua y la alfabetización, la numeración, la creatividad, la agencia y la motivación, la emoción, la comprensión social y la interacción, hasta las relaciones. Las franjas van de 0–2 a 26–40.
+Elija un rol (persona cuidadora, docente de [[k-12|infantil, primaria, secundaria]] o educación superior, [[administrator|administración]], formador del ámbito laboral, estudiante, investigador o responsable de políticas), después un dominio del desarrollo y una franja de edad, y la guía devuelve una entrada. Los dominios van de los fundamentos cognitivos, el conocimiento y la comprensión, y el razonamiento y la [[metacognition|metacognición]], a la lengua y la alfabetización, la numeración, la [[creativity|creatividad]], la agencia y la motivación, la emoción, la comprensión social y la interacción, hasta las relaciones. Las franjas van de 0–2 a 26–40.
 
-Cada entrada tiene la misma forma: una valoración rápida, un conjunto numerado de recomendaciones, los procesos y hitos del desarrollo que la investigación ya establece para esa edad, después las dos secciones especulativas sobre cómo podría obstaculizar la IA y cómo podría ayudar, seguidas de lecturas adicionales. Un ejemplo desarrollado para 15–17 años en razonamiento y metacognición recomienda pedir al adolescente un primer intento y un nivel de confianza declarado antes de permitir la IA, y luego hacer que use sus comentarios sobre su propio borrador para encontrar pruebas faltantes o argumentos débiles. Las entradas se pueden descargar en PDF.
+Cada entrada tiene la misma forma: una valoración rápida, un conjunto numerado de recomendaciones, los procesos y hitos del desarrollo que la investigación ya establece para esa edad, después las dos secciones especulativas sobre cómo podría obstaculizar la IA y cómo podría ayudar, seguidas de lecturas adicionales. Un ejemplo desarrollado para 15–17 años en razonamiento y metacognición recomienda pedir al adolescente un primer intento y un nivel de confianza declarado antes de permitir la IA, y luego hacer que use [[ai-feedback-quality|comentarios de IA]] sobre su propio borrador para encontrar pruebas faltantes o argumentos débiles. Las entradas se pueden descargar en PDF.
 
 ## Para quién es
 
@@ -44,7 +48,7 @@ Para el profesorado de [[early-childhood-elementary-ai-education|infantil y prim
 
 ## Notas y advertencias
 
-La guía es explícita sobre su propio estatus. Sus autoras y autores llaman a las entradas hipótesis construidas por razonamiento abductivo a partir de la ciencia del desarrollo consolidada y de investigación temprana, a menudo pequeña, sobre IA. No son orientación concluyente, porque la evidencia sistemática sobre cómo la IA moldea una mente en desarrollo puede tardar una década. La herramienta modela una deliberación cuidadosa en lugar de informar de efectos.
+La guía es explícita sobre su propio estatus. Sus autoras y autores llaman a las entradas hipótesis construidas por razonamiento abductivo a partir de la [[developmental-psychology|ciencia del desarrollo]] consolidada y de investigación temprana, a menudo pequeña, sobre IA. No son orientación concluyente, porque la evidencia sistemática sobre cómo la IA moldea una mente en desarrollo puede tardar una década. La herramienta modela una deliberación cuidadosa en lugar de informar de efectos.
 
 Otras dos limitaciones importan para la enseñanza. Las recomendaciones son indicaciones de diseño, no intervenciones probadas; nada en el sitio informa de un resultado. Y la estructura por franjas de edad impone una rejilla gruesa a un desarrollo que varía dentro de las franjas, entre culturas y entre contextos, algo que la propia guía reconoce.
 

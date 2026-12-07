@@ -7,7 +7,7 @@ summary: "Una herramienta de navegador gratuita que aplica una versión escrita 
 url: https://code-viva.pisan.me/
 author: "Code Viva"
 author_url: https://code-viva.pisan.me/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-11-04"
 foundations: [academic-integrity]
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 connected_concepts: [oral-assessment, process-oriented-assessment, academic-integrity, cs-education]
 ---

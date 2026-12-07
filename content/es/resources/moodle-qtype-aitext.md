@@ -1,7 +1,7 @@
 ---
 title: "Tipo de pregunta de texto con IA para Moodle"
 created: "2026-11-12T20:15:00-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "Un tipo de pregunta de Moodle de código abierto (GPL v3) que califica respuestas de texto libre con un modelo de lenguaje grande contra una instrucción por pregunta y un esquema de calificación opcional, usando OpenAI, Azure o un modelo Ollama autoalojado y mostrando la retroalimentación de la IA a una persona que califica."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -29,6 +29,10 @@ ai_assist:
     role: translation
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-assessment, assessment-validity, open-source, academic-integrity]
 ---
 
@@ -48,4 +52,4 @@ Administraciones y desarrolladores de Moodle que ya operan el sitio, profesorado
 
 ## Notas y advertencias
 
-Código abierto bajo GPL v3 o posterior, pero gratis no significa gratis de ejecutar: alguien paga la API del modelo, y la calidad de la calificación depende de la elección del modelo y del diseño de la instrucción. Las respuestas de texto libre salen del servidor de Moodle cuando se usa un proveedor remoto, así que el acuerdo de datos de la institución rige lo que se puede enviar; la vía Ollama autoalojada existe para sitios que no pueden enviar el trabajo del estudiantado fuera. El repositorio no declara ningún estudio publicado de precisión o concordancia, así que el plugin no debería adoptarse suponiendo que la calificación por LLM equivale a la calificación humana. La [[assessment-validity|validez]] tiene que establecerse localmente frente a puntuaciones humanas antes de que cualquier nota tenga peso. Los comportamientos complementarios son una dependencia dura: instalar el tipo de pregunta solo deja las preguntas sin calificar.
+[[open-source|Código abierto]] bajo GPL v3 o posterior, pero gratis no significa gratis de ejecutar: alguien paga la API del modelo, y la calidad de la calificación depende de la elección del modelo y del [[prompt-engineering|diseño de la instrucción]]. Las respuestas de texto libre salen del servidor de Moodle cuando se usa un proveedor remoto, así que el acuerdo de datos de la institución rige lo que se puede enviar; la vía Ollama autoalojada existe para sitios que no pueden enviar el trabajo del estudiantado fuera. El repositorio no declara ningún estudio publicado de precisión o concordancia, así que el plugin no debería adoptarse suponiendo que la calificación por [[llm|LLM]] equivale a la calificación humana. La [[assessment-validity|validez]] tiene que establecerse localmente frente a puntuaciones humanas antes de que cualquier nota tenga peso. Los comportamientos complementarios son una dependencia dura: instalar el tipo de pregunta solo deja las preguntas sin calificar.

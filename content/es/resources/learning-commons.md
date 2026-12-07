@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-05T16:05:16-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "Infraestructura de IA abierta de la iniciativa educativa de Mark Zuckerberg y Priscilla Chan: un grafo de conocimiento de estándares, currículos y datos de la ciencia del aprendizaje, evaluadores para juzgar la salida de los LLM y agent skills agnósticas del modelo para los flujos de trabajo docentes."
 url: https://learningcommons.org/
@@ -26,6 +26,10 @@ ai_assist:
     role: translation
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
 
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Puntúe la salida generada antes de que el estudiantado la vea.** Los **Evaluators** miden atributos de la [[llm|salida de un LLM]] —complejidad del texto, [[feedback|retroalimentación]], alineación con estándares y habilidades duraderas— y se distribuyen como SDK de Python y TypeScript en npm y PyPI. En la práctica funcionan como una comprobación de regresión cuando cambia un prompt o un modelo, como una comparación entre modelos candidatos o como un filtro sobre ítems y explicaciones generados.
 
-**Empaquete un flujo de trabajo docente.** **Agent Skills** agrupa instrucciones, referencias y barandillas en un formato abierto y agnóstico del modelo: una comprobación de comprensión, diferenciación de lecciones por niveles, un plan de lección alineado con estándares y preparación de clases. Pueden incorporarse a un marco de agentes o leerse como plantillas resueltas sobre cuánta estructura necesita un flujo de trabajo de aula fiable.
+**Empaquete un flujo de trabajo docente.** **Agent Skills** agrupa instrucciones, referencias y [[guardrails|barandillas]] en un formato abierto y agnóstico del modelo: una comprobación de comprensión, diferenciación de lecciones por niveles, un plan de lección alineado con estándares y preparación de clases. Pueden incorporarse a un marco de agentes o leerse como plantillas resueltas sobre cuánta estructura necesita un flujo de trabajo de aula fiable.
 
 **Lleve un currículo a un sistema de gestión del aprendizaje.** Curriculum Sync es el paso de plataforma que convierte un mapa de estándares en algo que un curso puede usar realmente en el LMS.
 

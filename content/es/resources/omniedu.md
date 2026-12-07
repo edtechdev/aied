@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:25:59-05:00"
-updated: "2026-11-29T11:25:59-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "Modelos fundacionales abiertos de K–12 en 4B, 9B y 27B, publicados con la mezcla de instrucciones, la canalización de datos, la configuración de ajuste fino y un conjunto de herramientas de evaluación."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -29,6 +29,10 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -45,4 +49,4 @@ Para docentes e investigadores que quieren una línea base de K–12 reproducibl
 
 ## Notas y advertencias
 
-El código es Apache-2.0; los pesos y todos los conjuntos de datos y puntos de referencia de terceros conservan sus propias licencias, así que el despliegue comercial necesita su propia revisión. Una descarga FP8 más pequeña no garantiza menos memoria de servicio: Transformers puede descomprimir los pesos FP8 por bloques al cargarlos, y por eso el repositorio remite a vLLM para ese formato, mientras que la torre de visión sigue sin cuantizar. Los autores afirman que las puntuaciones de los [[benchmark|puntos de referencia]] no establecen ganancias de aprendizaje en el aula y que las salidas necesitan revisión docente antes de cualquier uso con consecuencias. Sus propios resultados son desiguales: un modelo propietario sigue liderando la tasa de victoria en andamiaje, y el diagnóstico del estado de conocimiento se queda cerca del 54%.
+El código es Apache-2.0; los pesos y todos los conjuntos de datos y puntos de referencia de terceros conservan sus propias licencias, así que el despliegue comercial necesita su propia revisión. Una descarga FP8 más pequeña no garantiza menos memoria de servicio: Transformers puede descomprimir los pesos FP8 por bloques al cargarlos, y por eso el repositorio remite a vLLM para ese formato, mientras que la torre de visión sigue sin cuantizar. Los autores afirman que las puntuaciones de los [[benchmark|puntos de referencia]] no establecen [[learning-gains|ganancias de aprendizaje]] en el aula y que las salidas necesitan revisión docente antes de cualquier uso con consecuencias. Sus propios resultados son desiguales: un modelo propietario sigue liderando la tasa de victoria en andamiaje, y el diagnóstico del estado de conocimiento se queda cerca del 54%.

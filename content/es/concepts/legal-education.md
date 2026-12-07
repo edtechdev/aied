@@ -1,7 +1,7 @@
 ---
 title: "Educación jurídica"
 created: "2026-09-28T20:10:03-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -17,7 +17,7 @@ confidence: medium
 connected_concepts: [academic-integrity, assessment-validity, authentic-assessment, ai-use-disclosure, governance, educational-policy-ai, critical-thinking, case-based-learning, socratic-method, experiential-learning, professional-training, career-development-and-readiness, ai-literacy, hallucination-risk, legal-issues-and-risks]
 connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026, hargreaves-vibe-coding-simulated-legal-client-2026]
 translation_of: concepts/legal-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -32,6 +32,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 ---
 
@@ -61,6 +65,7 @@ Está empezando a llegar evidencia experimental: [[xie-genai-mystery-game-legal-
 - **Perfiles específicos de tarea, no una tabla de clasificación.** Bajo un protocolo ciego, los mismos modelos listos para usar que alcanzaron niveles humanos en el examen de habilitación (puntuaciones acumuladas de 26 a 79 sobre 100) fallaron todos el examen de notaría, que exige una planificación jurídica orientada a objetivos bajo estrictas restricciones formales, y fueron engañados por trampas deliberadas insertadas en él ([[llm-turing-test-italian-legal-exams-2026|Bertoli et al. (2026)]]).
 - **Revistas jurídicas, juicios simulados y asesoría académica.** Cribado de envíos, preparación de la argumentación y programas de [[student-support-and-success|apoyo académico]] que usan modelos personalizados entrenados con exámenes anteriores, respuestas modelo y materiales del curso.
 - **Evaluación e integridad.** Los casos problemáticos recurrentes: redacción no declarada, citas de autoridades inexistentes y exámenes que ya no miden el análisis sin ayuda.
+- **Clientes simulados que una sola persona académica puede construir.** Un tutorial de derecho constitucional de primer año sustituyó las entrevistas de clientes con actores por un agente de voz que una persona académica de Derecho sin experiencia en programación construyó con herramientas de programación asistida por IA por unos 500 USD; 18 de 23 personas encuestadas dijeron que les ayudó a aplicar el test de proporcionalidad, y las transcripciones mostraron que la división entre hechos y derecho se sostenía de forma desigual ([[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]).
 - **Una revisión de alcance de 82 trabajos, en su mayoría no empíricos.** [[lorteau-sarro-ai-legal-education-2025|Lorteau y Sarro (2025)]] cartografían 82 trabajos de 26 países; el 74% apareció después de 2023 y solo 22 eran empíricos. Los modelos sin ayuda aprueban las evaluaciones de las facultades de derecho pero se sitúan por debajo del estudiantado, y el rendimiento mejora con instrucciones detalladas y autoridades proporcionadas sin llegar a ser fiable. Los usos prácticos que señala la revisión son materiales generados, simulaciones, acompañamiento en la escritura y enseñanza de habilidades de IA; su riesgo central es la dependencia pasiva, con la [[assessment-validity|evaluación]] como punto de presión.
 
 ## Qué muestra la evidencia sobre políticas

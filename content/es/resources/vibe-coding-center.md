@@ -1,13 +1,13 @@
 ---
 title: "Vibe-Coding Center"
 created: "2026-11-13T14:12:00-05:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "Una guía de campo para docentes que quieren construir un sitio educativo estático con un asistente de programación con IA: cuatro archivos Markdown de instrucciones para el diseño, la seguridad, la privacidad del estudiantado y la reparación, además de una biblioteca de habilidades listas para agentes y un paquete descargable."
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -26,12 +26,16 @@ ai_assist:
     role: translation
     date: "2026-11-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-**Vibe-Coding Center** es la guía de campo gratuita de Miguel Guhlin para un docente que quiera [[vibe-coding|construir con vibe-coding]] un pequeño sitio educativo estático con un asistente de programación con IA —una tarjeta de salida, un cuestionario, un portafolio de clase— sin publicar junto a él una clave de API expuesta o datos del estudiantado.
+**Vibe-Coding Center** es la guía de campo gratuita de Miguel Guhlin para un [[teacher-role|docente]] que quiera [[vibe-coding|construir con vibe-coding]] un pequeño sitio educativo estático con un asistente de programación con IA —una tarjeta de salida, un cuestionario, un portafolio de clase— sin publicar junto a él una clave de API expuesta o datos del estudiantado.
 
 ## Qué puede hacer con él
 
@@ -43,7 +47,7 @@ La página complementaria de [ejemplos de EduSynth Hub](https://mguhlin.github.i
 
 ## Para quién es
 
-Docentes y [[learning-design|diseñadores instruccionales]] de K-12 y educación superior que saben describir la herramienta que quieren y están dispuestos a comprobar lo que produjo el asistente. También encaja en un departamento que quiere una lista de verificación compartida antes de que alguien publique una herramienta dirigida al estudiantado, y en el profesorado que enseña [[ai-literacy|alfabetización en IA]] construyendo en lugar de criticando.
+Docentes y [[learning-design|diseñadores instruccionales]] de [[k-12|K-12]] y [[higher-ed|educación superior]] que saben describir la herramienta que quieren y están dispuestos a comprobar lo que produjo el asistente. También encaja en un departamento que quiere una lista de verificación compartida antes de que alguien publique una herramienta dirigida al estudiantado, y en el profesorado que enseña [[ai-literacy|alfabetización en IA]] construyendo en lugar de criticando.
 
 ## Notas y advertencias
 

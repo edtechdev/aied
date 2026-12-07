@@ -11,7 +11,7 @@ author_url: https://orcid.org/0000-0002-1101-3793
 foundations: [cognitive-offloading, critical-thinking, ai-literacy]
 pedagogy: [self-regulated-learning, metacognition]
 ethics: [privacy]
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-09-20"
 level: [higher ed]
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, critical-thinking, ai-literacy, self-regulated-learning, metacognition, privacy, cognitive-surrender]
 ---

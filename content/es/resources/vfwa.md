@@ -1,7 +1,7 @@
 ---
 title: "Evaluación escrita a partir de la voz"
 created: "2026-11-12T13:41:00-05:00"
-updated: "2026-11-13T14:15:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "Un modelo de evaluación en dos etapas y una guía de implementación: una captura observada y no calificada del razonamiento de un estudiante ante un enunciado inédito, seguida de una entrega escrita calificada que se completa en casa con herramientas de IA sin restricciones, vinculada a la primera etapa mediante un juicio probatorio, con una defensa oral condicional para los casos en que ese vínculo no está claro."
 url: https://kellywebbdavies.com/vfwa/
@@ -25,6 +25,10 @@ ai_assist:
     role: translation
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 verified: [citation]
 connected_concepts: [process-oriented-assessment, assessment-validity, oral-assessment, evaluative-judgment, accessibility]
 ---
@@ -41,7 +45,7 @@ El artículo que lo sustenta es una prepublicación en OSF, enlazada desde la mi
 
 ## Para quién es
 
-Para responsables de programas y módulos en educación superior que todavía quieren que la escritura extensa cuente, pero ya no confían en un ensayo final como prueba de razonamiento: Derecho, ciencias de la salud, humanidades y cualquier disciplina en la que la tarea sea divergente y no una única respuesta correcta. Quienes diseñan evaluaciones y buscan una alternativa a la [[ai-detection|detección]] encontrarán el argumento expuesto de forma explícita. No encaja cuando el resultado de aprendizaje es el dominio del inglés escrito, el desempeño retórico o el control de un género discursivo, ya que estos deben evaluarse de forma directa y segura.
+Para responsables de programas y módulos en [[higher-ed|educación superior]] que todavía quieren que la escritura extensa cuente, pero ya no confían en un ensayo final como prueba de razonamiento: Derecho, ciencias de la salud, humanidades y cualquier disciplina en la que la tarea sea divergente y no una única respuesta correcta. Quienes diseñan evaluaciones y buscan una alternativa a la [[ai-detection|detección]] encontrarán el argumento expuesto de forma explícita. No encaja cuando el resultado de aprendizaje es el dominio del inglés escrito, el desempeño retórico o el control de un género discursivo, ya que estos deben evaluarse de forma directa y segura.
 
 ## Notas y advertencias
 

@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: Enseñanza de la informática
 created: "2026-09-28T19:11:56-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,9 +11,9 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 connected_concepts: [computational-thinking, vibe-coding, stem-education, information-technology, automated-assessment, prompt-engineering, ai-literacy, agentic-ai, curriculum-design, human-ai-collaboration, higher-ed, k-12, educational-robotics, game-based-learning, generative-ai, intelligent-tutoring, cognitive-offloading, teacher-education, professional-training, ai-education, collaborative-learning, prior-knowledge, scaffolding, assessment-validity]
-connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-feedback-live-programming-course-2026, kumar-genai-computing-education-systematic-review-2026, vibe-coding-writing-cs-achievement-2026, tutortrace-learner-behavioral-states-2026, code-review-genai-cs1, dura-llm-cs2, reshaping-cs-education-genai, ase-26-agentic-software-engineering-curriculum, test-driven-ai-assisted-learning, genai-oop-programming-assessments-2026, trust-reliance-ai-education-2026, constructing-epistemic-ai-literacy-student-ai-co-programming, chatgpt-teachable-agent-programming-lbt-2024, llm-programming-support-governance-cs-education, conversational-agents-novice-programmers-scoping-2025, debugtracker-classroom-debugging, llm-automated-grading-programming-comparison-2026, ai-generated-traces-novice-programmers, student-misconceptions-conditionals-loops-taxonomy, jost-llm-programming-education-learning-outcomes, genai-meta-analysis-programming-learning, golrang-propact-pair-programming-2026, critical-engagement-code-completion, suacode-african-students-motivations, cross-cultural-student-perceptions-genai-computing, neurodivergent-computing-students, microbit-robotics-machine-learning-teacher-training-2026, computational-thinking-educational-robotics-secondary-2026, roboblockly-conversational-block-robotics-ct-2026, edusim-llm-robotic-simulation-education-2026, llm-computational-thinking-physics-2026, student-ai-inquiry-types-cs2-2026, chatgpt-qiskit-homework-autogradable-2026, llm-adaptive-programming-error-explanations-2026, soft-barriers-copying-ai-programming-2026, zhang-ml-student-progress-programming-2026, spec-driven-development-ai-agents-sdpbl-2026, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, algorag-rag-theoretical-cs-education-2026, llms-unplugged-teaching-resources-2026, instructional-governance-design-computing-education-2026, judgment-centred-software-engineering-education-2026, llm-graders-computer-science-exams-2026, student-llm-use-cs-subfields-2026, educator-guided-llm-pedagogical-agent-2026, socraticrepair-program-debugging-2026, browser-sized-agents-slm-webllm-tutor-2026, novice-se-students-oversight-genai-2026, porcaro-ai-grading-benchmark-2026, porcaro-ai-grader-reliability-2026, yalwa-genai-programming-education-sustained-use-2026]
+connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-feedback-live-programming-course-2026, kumar-genai-computing-education-systematic-review-2026, vibe-coding-writing-cs-achievement-2026, tutortrace-learner-behavioral-states-2026, code-review-genai-cs1, dura-llm-cs2, reshaping-cs-education-genai, ase-26-agentic-software-engineering-curriculum, test-driven-ai-assisted-learning, genai-oop-programming-assessments-2026, trust-reliance-ai-education-2026, constructing-epistemic-ai-literacy-student-ai-co-programming, chatgpt-teachable-agent-programming-lbt-2024, llm-programming-support-governance-cs-education, conversational-agents-novice-programmers-scoping-2025, debugtracker-classroom-debugging, llm-automated-grading-programming-comparison-2026, ai-generated-traces-novice-programmers, student-misconceptions-conditionals-loops-taxonomy, jost-llm-programming-education-learning-outcomes, genai-meta-analysis-programming-learning, golrang-propact-pair-programming-2026, critical-engagement-code-completion, suacode-african-students-motivations, cross-cultural-student-perceptions-genai-computing, neurodivergent-computing-students, microbit-robotics-machine-learning-teacher-training-2026, computational-thinking-educational-robotics-secondary-2026, roboblockly-conversational-block-robotics-ct-2026, edusim-llm-robotic-simulation-education-2026, llm-computational-thinking-physics-2026, student-ai-inquiry-types-cs2-2026, chatgpt-qiskit-homework-autogradable-2026, llm-adaptive-programming-error-explanations-2026, soft-barriers-copying-ai-programming-2026, zhang-ml-student-progress-programming-2026, spec-driven-development-ai-agents-sdpbl-2026, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, algorag-rag-theoretical-cs-education-2026, llms-unplugged-teaching-resources-2026, instructional-governance-design-computing-education-2026, judgment-centred-software-engineering-education-2026, llm-graders-computer-science-exams-2026, student-llm-use-cs-subfields-2026, educator-guided-llm-pedagogical-agent-2026, socraticrepair-program-debugging-2026, browser-sized-agents-slm-webllm-tutor-2026, novice-se-students-oversight-genai-2026, porcaro-ai-grading-benchmark-2026, porcaro-ai-grader-reliability-2026, yalwa-genai-programming-education-sustained-use-2026, database-education-tools-genai-era-2026, misconceptions-cs-mental-models-code-completion-2026]
 translation_of: concepts/cs-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -36,6 +36,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 ---
 
@@ -92,6 +96,8 @@ La enseñanza de la programación abarca desde la programación introductoria ba
 
 ### Transformación curricular en la era de la IA
 
+- **La brecha de herramientas en los cursos de bases de datos.** Una revisión de seis herramientas públicas de aprendizaje de SQL encontró solo una con un asistente de IA generativa integrado y solo una que cubriera la manipulación de datos, la definición de esquemas y el diseño, así que la mayoría de los sitios de práctica enseñan a consultar y se detienen ahí ([[database-education-tools-genai-era-2026|Zahorodko, 2026]]).
+
 La pregunta "¿qué deberían seguir aprendiendo los estudiantes a mano?" reconfigura hoy los programas de informática.
 
 - **De la implementación a la verificación:** [[reshaping-cs-education-genai|Reshaping Undergraduate CS Education]] sostiene que, a medida que la IA generativa automatiza la programación a nivel de implementación, la depuración y las pruebas, los currículos deben desplazarse hacia *la comprensión y verificación de artefactos generados por IA*, preservando el diseño de sistemas, la abstracción y la [[critical-thinking|evaluación crítica]] y restando peso a los detalles de implementación de bajo nivel. Esto se alinea con los marcos de [[ai-literacy|alfabetización en IA]] que valoran la evaluación por encima de la generación.
@@ -107,6 +113,7 @@ La pregunta "¿qué deberían seguir aprendiendo los estudiantes a mano?" reconf
 
 Como la programación es donde la asistencia de la IA es más potente, es también donde los modos de fallo son más visibles.
 
+- **Concepciones erróneas sobre la propia herramienta.** De 145 estudiantes de un curso introductorio de Python y otro de diseño de nivel superior, el 56,6% tenía una creencia equivocada sobre por qué fallan las sugerencias de autocompletado, y 29 creían que la herramienta recupera código almacenado de otras personas usuarias, un modelo que hace que aceptar una sugerencia se sienta como consultar a un colega ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 - **Confianza ≠ dependencia apropiada:** [[trust-reliance-ai-education-2026|Trust and reliance on AI (Pitts et al.)]] encuentran que una mayor confianza en un asistente de IA predecía una *peor* discriminación entre sugerencias correctas y engañosas durante la [[problem-solving|resolución de problemas]] en Python, moderada por la [[ai-literacy|alfabetización en IA]] y la necesidad de cognición. La calibración, y no la confianza, es el objetivo.
 - **Computación sin conexión centrada en el mecanismo:** cinco actividades con papel y fracciones llevaron a 19 adolescentes a calcular probabilidades del siguiente token y a construir cadenas de Markov con sus propios datos, y algunos describieron después la generación como elegir palabras por probabilidad en lugar de buscar en la web ([[noh-markov-chains-unplugged-teens-2026|Noh, Morales-Navarro y Kafai (2026)]]).
 - **Alfabetización epistémica en IA:** [[constructing-epistemic-ai-literacy-student-ai-co-programming|Wu (2026)]] muestra que en la coprogramación entre estudiantes e IA, el 78,8% de las interacciones se apoyaba en fines no orientados al dominio y en estrategias poco fiables (externalizar, buscar verificación), y solo el 11,1% mostraba un compromiso epistémico alto: el aprendizaje genuino rara vez emerge sin un apoyo de diseño deliberado.

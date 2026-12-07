@@ -2,7 +2,7 @@
 connected_resources: [idstack, lesson-md, master-instructional-design, designing-university-assessment-ai-2027]
 title: Evaluación
 created: "2026-09-25T03:53:48-04:00"
-updated: "2026-12-04T08:28:38-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 connected_faqs: [redesign-assessment-ai-era, reduce-ai-cheating, course-ai-policy, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -15,7 +15,7 @@ methods: [ai-ed-evaluation]
 connected_concepts: [learners, pedagogical-partnerships, formative-assessment, automated-assessment, authentic-assessment, assessment-validity, educational-measurement, automated-essay-scoring, automated-question-generation, oral-assessment, summative-assessment, item-response-theory, psychometrically-aware-ai, learning-analytics, feedback, feedback-literacy, academic-integrity, ai-detection, ai-ed-evaluation, eportfolio, speech-and-voice-technologies, peer-assessment]
 connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-agents-joyful-assessment-third-space-2026, mccorkle-aligned-genai-course-policy-2025, usher-faraon-who-grades-best-2026, responsible-assessment-ai-era-stanford-2026, beyond-detection-authentic-assessment-ai-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, competency-based-education-genai-production-2026, genai-assessment-governance, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, aivaluate-anxiety-assessment-2026, graph-its-adaptive-algorithms-2026, asynchronous-oral-assessment-2026, assessing-student-drive-framework-2025, walton-bearman-assessment-judgment-2025, stamatoulis-genai-use-patterns-2026, luo-dawson-value-judgments-grading-2026, razavi-powers-item-difficulty-llm-2026, pecuchova-automated-grading-open-ended-genai-2026, mesny-innovative-assessment-grading-management-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, computing-assessment-genai-workshop-report-2026, koretsky-genai-stem-assessment-2026, rubrics-genai-process-based-assessment-2026, nerantzi-traffic-light-assessment-genai-2026, zhang-teachers-judge-creativity-genai-2026, foster-ai-assessment-leadership-community-practice-2026]
 translation_of: concepts/assessment
-source_updated: "2026-12-04T08:28:38-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -38,6 +38,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 ---
 
@@ -125,6 +129,10 @@ Una línea de esta literatura sostiene que el problema mismo no puede estabiliza
 - **Las prácticas innovadoras pueden abordar varios problemas a la vez.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais y Galy (2026)]] sostienen que un conjunto de cinco prácticas que se refuerzan entre sí (la [[authentic-assessment|evaluación auténtica]], la autoevaluación y la [[peer-assessment|evaluación entre pares]], la reevaluación, la [[mastery-learning|calificación basada en estándares]] y el ungrading, es decir, la evaluación sin calificaciones) alineadas con el paradigma de la «evaluación para el aprendizaje» pueden contrarrestar los daños de la calificación tradicional, con mucho peso sumativo y referida a normas (aprendizaje superficial, [[motivation|motivación intrínseca]] erosionada, estrés y ansiedad, inequidad e [[academic-integrity|integridad]] comprometida) en la era de la IA generativa. Encuentran que la adopción es desigual entre campos (dominan la autoevaluación y la evaluación entre pares, mientras que las innovaciones centradas en la calificación siguen siendo marginales) e instan al profesorado a implicarse de forma más activa y recíproca con la innovación en evaluación y calificación, respaldado por la experimentación incremental y el apoyo [[governance|institucional]].
 
 - **La evaluación mediada por IA se está diversificando.** [[aivaluate-anxiety-assessment-2026|AIvaluate]] muestra que un [[conversational-ai|agente conversacional]] aumentado con LLM redujo la [[anxiety-and-stress|ansiedad del estudiantado]] durante evaluaciones basadas en el desempeño; [[asynchronous-oral-assessment-2026|Pentland (2026)]] encuentra que las evaluaciones orales asíncronas ofrecieron una mayor implicación y se percibieron como profesionalmente pertinentes; [[graph-its-adaptive-algorithms-2026|los ITS basados en grafos]] usan un seguimiento adaptativo del estado de conocimiento para informar la evaluación.
+
+## Evidencia reciente
+
+Un relato de profesionales de 2026 sobre una comunidad de práctica de IA y evaluación de cinco miembros y dos años de duración sostiene que la IA no crea un sexto rol de evaluación. En cambio, comprime los cinco roles existentes en un bucle más ajustado: un proyecto de escritura con 25 docentes no logró la rúbrica prevista pero produjo recursos para el profesorado, un chatbot se redujo a un asistente para el informe anual, y una designación de alfabetización digital del senado académico perdió 53–33 antes de reformularse como un marco voluntario. El caso respalda la creación de capacidades mediada por pares en lugar de esperar a la política institucional. Véase [[foster-ai-assessment-leadership-community-practice-2026]].
 
 ## Concepciones erróneas
 

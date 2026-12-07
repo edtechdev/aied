@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: Pensamiento crítico
 created: "2026-09-25T04:31:09-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -13,7 +13,7 @@ confidence: medium
 connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection]
 connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, ayres-critical-ai-literacies-media-literacy-2026, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, illmann-gen-cor-log-data-indicators-2026, joung-math-error-genai-literacy-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, lau-critical-thinking-ai-use-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, ma-ai-literacy-critical-thinking-design-education-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, dillig-bohmer-isse-critical-thinking-genai-classroom-2026]
 translation_of: concepts/critical-thinking
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -32,6 +32,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 ---
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -61,6 +65,8 @@ La disposición también va por delante del uso de la IA, y no solo por detrás.
 El vínculo entre el uso de IA generativa y el pensamiento crítico autoinformado pasó casi por completo por la [[feedback-literacy|alfabetización en retroalimentación]] con IA generativa: en 421 estudiantes universitarios chinos, la alfabetización en retroalimentación medió el 71,98% de la asociación total (β=0,185), y la vía directa residual fue positiva solo para el estudiantado menos reflexivo (β=0,177) y no significativa para el más reflexivo ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 
 [[abao-genai-critical-thinking-stem-review-2026|Abao et al. (2026)]] reformulan la pregunta como una cuestión de responsabilidad cognitiva en su revisión de 17 estudios STEM: lo que importa es qué razonamiento consecuente conserva, comparte o delega quien aprende, y no cuánto ni con cuánta sofisticación escribe sus prompts. Un prompt técnicamente sólido puede aun así entregar el razonamiento, mientras que uno corriente puede iniciar un intercambio evaluativo.
+
+El tipo de tarea, y no el acceso al modelo, decidió el registro en un curso de formación inicial del profesorado: a lo largo de 82 reflexiones de 33 estudiantes, las tareas de coaching y de ingeniería de prompts produjeron juicio y flexibilidad, mientras que la apropiación del aprendizaje apareció solo cuando una tarea preguntaba por las implicaciones profesionales y epistémicas ([[dillig-bohmer-isse-critical-thinking-genai-classroom-2026|Dillig, Böhmer e Isso, 2026]]). Un resultado limitado al conjunto de habilidades puede, por tanto, describir la tarea y no al estudiante.
 
 La literatura también recoge la lectura pesimista como argumento y no como medición. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz y Castro Samayoa (2026)]] sostienen que el patrón de uso dominante erosiona el pensamiento crítico, y no el acceso a un modelo. Lo fundamentan en la afirmación de Dewey de que el pensamiento solo mejora con el ejercicio, y en tres mecanismos: la eliminación de la fricción, el [[automation-bias|sesgo de automatización]] y un marco de eficiencia. La tensión con Zhao et al. es real y no está resuelta en la literatura. Su ganancia metaanalítica de g = 0,609 describe intervenciones diseñadas, mientras que Muñiz y Castro Samayoa describen el uso típico. Leídos juntos, ambos coinciden en que la variable de diseño es lo que importa, y discrepan sobre cómo es el valor por defecto sin gestión.
 
@@ -143,7 +149,7 @@ El pensamiento crítico se cruza con el [[scaffolding|andamiaje]] (diseñar apoy
 
 ## Dos vías, un efecto neto
 
-Que el uso de la IA ayude o perjudique al [[critical-thinking|pensamiento crítico]] depende del mecanismo que se mida. Un modelo de ecuaciones estructurales metaanalítico de 2026 que agrupó 31 estudios y 16.357 personas aprendices encontró **dos vías indirectas de tamaño casi igual que discurren en direcciones opuestas**: el uso de IA elevaba la dependencia, que reducía el pensamiento crítico (β = −0,212), y elevaba la [[motivation|motivación para aprender]], que lo incrementaba (β = +0,217). Las vías se cancelaron casi exactamente —β indirecto total = 0,004—, dejando un pequeño efecto directo positivo (β = 0,149) y un 40% de varianza explicada. ([[motivational-gain-trumping-cognitive-offloading-2026|Wang et al., 2026]])
+Que el uso de la IA ayude o perjudique al pensamiento crítico depende del mecanismo que se mida. Un modelo de ecuaciones estructurales metaanalítico de 2026 que agrupó 31 estudios y 16.357 personas aprendices encontró **dos vías indirectas de tamaño casi igual que discurren en direcciones opuestas**: el uso de IA elevaba la dependencia, que reducía el pensamiento crítico (β = −0,212), y elevaba la [[motivation|motivación para aprender]], que lo incrementaba (β = +0,217). Las vías se cancelaron casi exactamente —β indirecto total = 0,004—, dejando un pequeño efecto directo positivo (β = 0,149) y un 40% de varianza explicada. ([[motivational-gain-trumping-cognitive-offloading-2026|Wang et al., 2026]])
 
 La correlación de orden cero en esa literatura no es significativa (r = 0,156, IC del 95% [−0,040, 0,353]), que es el aspecto que tiene una cancelación cuando un estudio mide solo el resultado. La implicación de diseño es que la [[cognitive-offloading|descarga cognitiva]] no es una propiedad de la herramienta, sino de cómo se plantea la tarea: las herramientas que retienen las respuestas de extremo a extremo y los puntos de control metacognitivos que obligan a evaluar inclinan el equilibrio hacia la vía motivacional.
 

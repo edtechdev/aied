@@ -1,7 +1,7 @@
 ---
 title: Calidad de la retroalimentación de la IA
 created: "2026-09-28T21:02:41-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [correct-answer-trap]
@@ -38,8 +38,12 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -174,6 +178,10 @@ Una respuesta correcta en el primer turno puede ser errónea en el tercero: en 1
 - **Las ganancias de calidad provienen del apoyo a quien revisa, no de la salida bruta.** Los ayudantes que usaron FeedbackWriter adoptaron el 51,3% de las sugerencias de IA y corrigieron el 11,3% de los juicios de la rúbrica de la IA, y después entregaron comentarios más largos y con una cobertura de rúbrica más amplia; la calidad de la revisión subió d = 0,50 sin ganancia en la prueba posterior ([[lu-ai-mediated-feedback-feedbackwriter-rct-2026|Lu et al., 2026]]).
 
 **Una herramienta puede puntuar bien en exactitud y seguir siendo el lugar equivocado para sentirse reconocido.** Rasooli y sus colegas hicieron que 29 estudiantes de secundaria de Singapur trabajaran con escenarios de retroalimentación del docente, de los pares y de la IA, y la regulación de los comentarios de la IA se apoyó casi por completo en motivos informativos (exactitud, competencia, utilidad), mientras que esos mismos estudiantes trataban los comentarios del docente y de los pares mediante la confianza, la relación, el miedo a la vergüenza y la intención percibida ([[rasooli-emotional-regulation-feedback-teachers-peers-ai-2026|Rasooli et al., 2026]]). Donde querían reconocimiento, ocultaban información a la herramienta y preguntaban a una persona. Una rúbrica de calidad que puntúa la claridad y la especificidad mide, por tanto, la mitad de lo que hace un comentario cuando lo da una persona; la mitad relacional no tiene canal en la herramienta y tiene que aportarse alrededor de ella.
+
+## Evidencia reciente
+
+Un modelo práctico de 2026 define la calidad de la retroalimentación de IA para los planes de las unidades administrativas mediante una estructura de cuatro partes: nombrar el criterio de la rúbrica, señalar la evidencia presentada o la carencia, explicar por qué importa y ofrecer una acción siguiente viable. El modelo separa un agente de revisión y retroalimentación de un agente de acompañamiento opcional, mantiene al agente fuera del sistema de gestión y exige aprobación humana antes de cualquier comunicación con la unidad. Los autores no informan de ninguna estadística de fiabilidad entre evaluadores ni de repetibilidad, de modo que la estructura es una definición de calidad y no evidencia de acuerdo. Véase [[wells-ai-assessment-partner-administrative-services-2026]].
 
 ## Concepciones erróneas comunes
 

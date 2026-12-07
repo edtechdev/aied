@@ -1,7 +1,7 @@
 ---
 title: Limitaciones de la investigación en AIEd
 created: "2026-09-28T20:10:35-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -14,9 +14,9 @@ connected_podcasts: [clapping-for-the-car]
 connected_videos: [reality-of-ai-in-ed-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 connected_concepts: [interpreting-and-applying-aied-research, research-methods-aied, ai-ed-evaluation, educational-measurement, assessment-validity, benchmark, rct, meta-analysis-systematic-review, ai-education, icap-framework, learning-design, llm, generative-ai, cognitive-offloading, theory-development-aied, critiques-of-ai-in-education]
-connected_articles: [thoeni-ai-chatbots-higher-education-expectations-evidence-2026, ground-truth-reliability-aied, ai-literacy-assessment-misalignment, machines-misread-pedagogical-quality, favero-critical-ai-tutors-empower-enslave-2025, cross-dataset-bloom-question-classification, eeg-familiarity-automated-assessment-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, prisma-llm-ai-assisted-systematic-reviews-2026, frontier-models-physics-benchmark-audit-2026, ai-supported-instruction-stem-meta-analysis-2026, domain-specific-chatbot-stem-enthusiasm-2025, studentbench-ai-human-tutoring-gre-2026, llm-feedback-focus-adaptivity-student-writing-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, synthetic-educational-data-structural-fidelity-2026, digital-competence-ai-responsive-pedagogy-2026, k12-teachers-genai-beliefs-five-countries-2026, hawi-genai-higher-ed-uses-outcomes-risks-2026, automated-essay-scoring-critical-thinking-physics-2026, tischkau-ai-simulated-patient-formats-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [thoeni-ai-chatbots-higher-education-expectations-evidence-2026, ground-truth-reliability-aied, ai-literacy-assessment-misalignment, machines-misread-pedagogical-quality, favero-critical-ai-tutors-empower-enslave-2025, cross-dataset-bloom-question-classification, eeg-familiarity-automated-assessment-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, prisma-llm-ai-assisted-systematic-reviews-2026, frontier-models-physics-benchmark-audit-2026, ai-supported-instruction-stem-meta-analysis-2026, domain-specific-chatbot-stem-enthusiasm-2025, studentbench-ai-human-tutoring-gre-2026, llm-feedback-focus-adaptivity-student-writing-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, synthetic-educational-data-structural-fidelity-2026, digital-competence-ai-responsive-pedagogy-2026, k12-teachers-genai-beliefs-five-countries-2026, hawi-genai-higher-ed-uses-outcomes-risks-2026, automated-essay-scoring-critical-thinking-physics-2026, tischkau-ai-simulated-patient-formats-2026, ma-ai-medical-education-lmic-2026, afonso-reading-with-ai-northern-ireland-2026]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-05T09:41:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -31,6 +31,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 ---
 
@@ -64,6 +68,7 @@ La literatura sobre [[research-methods-aied|métodos de investigación]] detalla
 - **La codificación descriptiva no puede sostener afirmaciones de efecto.** Una revisión de alcance sobre la IA en la educación médica codificó cada estudio como favorable, desfavorable, mixto o insuficiente en siete dimensiones y declaró explícitamente que los símbolos eran descriptivos y nada más, no una evaluación de la calidad ni del riesgo de sesgo ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). La mayoría de los estudios incluidos eran transversales u observacionales, y la sintaxis de búsqueda estrecha, solo en inglés, en PubMed y Web of Science es otra razón por la que sus cuatro estudios de países de bajos ingresos pueden describir la búsqueda tanto como el campo.
 - **Tamaños de muestra pequeños.** Muchos estudios de AIEd tienen potencia insuficiente: demasiado pocos participantes para detectar de forma fiable efectos significativos o para sostener las afirmaciones fuertes que a veces se extraen de ellos.
 - **El aumento de datos puede fabricar la métrica estrella.** En un corrector automático de ensayos cuya partición de entrenamiento contenía el trabajo de 83 estudiantes, las respuestas generadas de nivel 1 —plantillas, truncamiento, eliminación de palabras clave— elevaron el acuerdo en Foco en +0,346 de kappa cuadrática ponderada partiendo de una base de 0,028, de modo que la señal ordinal más fuerte descansaba en texto que ningún estudiante escribió ([[automated-essay-scoring-critical-thinking-physics-2026|Firdausi et al. (2026)]]).
+- **Las medidas de resultado internas al proveedor hacen inseparables el efecto y la práctica.** En la evaluación de Amira en Irlanda del Norte, las siete medidas de lectura se recogieron dentro de la plataforma de tutoría, de modo que la mejora en las tareas de Amira no podía separarse de la mejora en lectura ([[afonso-reading-with-ai-northern-ireland-2026|Afonso y Alexander, 2026]]). Los autores afirman que el estudio no puede decir si el patrón se reproduciría en evaluaciones estandarizadas independientes, y que parte de la ganancia puede ser familiaridad con la plataforma. Un resultado que genera la propia intervención no es una prueba independiente de la intervención.
 - **Las puntuaciones finales pueden ocultar aquello que se estudia.** En una revisión PRISMA de 103 estudios de [[higher-ed|educación superior]], el 56% informó de ganancias condicionadas al andamiaje o a la verificación, y las diferencias nulas en las notas acompañaron a menudo a cambios reales en el proceso —más depuración, más ciclos de comprobación—, de modo que las notas por sí solas no pueden indicar si la [[generative-ai|IA generativa]] fortaleció o vació la práctica ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi y Samaha (2026)]]).
 
 - **El diseño de la validación puede fabricar la cifra estrella.** [[eeg-familiarity-automated-assessment-2026|Nanayakkara y Halloluwa (2026)]] comparan quince modelos en familiaridad basada en EEG y muestran que la validación cruzada estratificada estándar permite fuga temporal e informa de hasta 0,9853 de F1, mientras que la validación Group K-Fold independiente del ensayo rebaja el pico a 0,6038 de F1 —todavía por encima del azar, pero lejos del resultado citado.

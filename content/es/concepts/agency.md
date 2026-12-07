@@ -1,7 +1,7 @@
 ---
 title: Agencia de quien aprende
 created: "2026-09-25T03:54:08-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -38,8 +38,12 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 translation_of: concepts/agency
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -164,6 +168,11 @@ Un encuadre estrechamente relacionado es el de la **agencia epistémica relacion
 - **La agencia delegada como mecanismo, no solo como riesgo.** [[yan-agentivism-learning-theory-ai-2026|Yan y Gašević (2026)]] tratan la delegación del trabajo cognitivo en la IA como parte de cómo ocurre el aprendizaje, y no solo como una amenaza para él: en su planteamiento, el desempeño asistido se convierte en capacidad duradera solo cuando quien aprende conserva la responsabilidad de enmarcar el problema, fijar los criterios y justificar las respuestas, una división del trabajo que llaman agencia delegada. Eso convierte la propia asignación en la variable de diseño, ya que una misma herramienta puede preservar o disolver la agencia de quien aprende según qué responsabilidades absorba.
 
 **Una puntuación que baja puede ser un juicio que sube.** Chen y Leung impartieron un currículo de diez semanas sobre cuestiones sociocientíficas mediado por IA a 45 estudiantes de décimo grado y midieron la orientación sociocientífica antes y después: las cuatro dimensiones cayeron, la visión ecológica del mundo sobre todo, de 5,53 a 4,94 ([[chen-leung-ai-ssi-intellectual-humility-2026|Chen y Leung, 2026]]). Las entrevistas con seis estudiantes sugieren que el movimiento no fue desvinculación. Sus relatos pasaron de veredictos absolutistas a veredictos condicionales que sopesan la evidencia, lo que los autores leen como humildad intelectual y no como pérdida de agencia. Las escalas de autoinforme registran la confianza, no el razonamiento que hay detrás.
+
+
+## Evidencia reciente
+
+Un estudio cualitativo de 2026 con 30 docentes chinos de inglés como lengua extranjera añade un relato a nivel de episodio: la agencia se conservaba cuando el profesorado mantenía la autoridad evaluativa y decisoria mientras delegaba el trabajo generativo, y se erosionaba cuando aceptaba salidas cuya justificación no podía explicar. La frecuencia de uso no predecía el patrón; quienes la usaban a diario describieron ambas trayectorias. El estudio distingue las decisiones asistidas por IA (el docente puede explicar la elección) de las decisiones dirigidas por la IA (la justificación sigue la salida del modelo), lo que afina la concepción de la agencia como autoridad y no como independencia. Véase [[zu-teacher-autonomy-human-ai-efl-2026]].
 
 ## Concepciones erróneas
 

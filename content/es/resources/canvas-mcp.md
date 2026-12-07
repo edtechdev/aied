@@ -25,20 +25,24 @@ ai_assist:
     role: translation
     date: "2026-11-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [agentic-ai, institutional-ai-infrastructure]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-**Canvas MCP** es un servidor de Model Context Protocol de código abierto de Vishal Sachdev que conecta un cliente de IA con una instancia de Canvas LMS: el agente puede enumerar el trabajo próximo de un estudiante, leer las tareas y entregas de un curso, enviar mensajes a una clase o auditar la accesibilidad de un curso, todo mediante herramientas que expone el servidor y no mediante la extracción improvisada de datos de la pantalla.
+**Canvas MCP** es un servidor de Model Context Protocol [[open-source|de código abierto]] de Vishal Sachdev que conecta un cliente de IA con una instancia de Canvas LMS: el agente puede enumerar el trabajo próximo de un estudiante, leer las tareas y entregas de un curso, enviar mensajes a una clase o auditar la accesibilidad de un curso, todo mediante herramientas que expone el servidor y no mediante la extracción improvisada de datos de la pantalla.
 
 ## Qué puede hacer con él
 
-El servidor incluye tres familias de herramientas. Las herramientas para estudiantes responden a «qué vence esta semana», «he entregado todo», «cuántos intentos de cuestionario me quedan» contra los propios endpoints `self` de Canvas. Las herramientas para docentes permiten listar y crear tareas, leer entregas, calificar en bloque, enviar conversaciones y obtener analíticas de tareas. Las herramientas para diseñadores de aprendizaje cubren controles de calidad de cursos y escaneos de accesibilidad WCAG. Hay hasta 128 herramientas disponibles en total, aunque el perfil predeterminado registra menos y las herramientas condicionadas por funciones opcionales elevan la cifra. Además de las herramientas, ocho habilidades de agente empaquetan recetas de varios pasos —un plan semanal, una revisión matinal de la salud del curso, un árbol de decisión para calificar en bloque, un flujo de revisión por pares, una auditoría del curso antes del semestre— instalables en más de 40 agentes mediante `skills.sh`.
+El servidor incluye tres familias de herramientas. Las herramientas para estudiantes responden a «qué vence esta semana», «he entregado todo», «cuántos intentos de cuestionario me quedan» contra los propios endpoints `self` de Canvas. Las herramientas para docentes permiten listar y crear tareas, leer entregas, calificar en bloque, enviar conversaciones y obtener [[learning-analytics|analíticas]] de tareas. Las herramientas para diseñadores de aprendizaje cubren controles de calidad de cursos y escaneos de accesibilidad WCAG. Hay hasta 128 herramientas disponibles en total, aunque el perfil predeterminado registra menos y las herramientas condicionadas por funciones opcionales elevan la cifra. Además de las herramientas, ocho habilidades de agente empaquetan recetas de varios pasos —un plan semanal, una revisión matinal de la salud del curso, un árbol de decisión para calificar en bloque, un flujo de revisión por pares, una auditoría del curso antes del semestre— instalables en más de 40 agentes mediante `skills.sh`.
 
 ## Para quién es
 
-Profesorado que quiere que un agente se encargue de la lectura y la mensajería rutinarias en torno a un curso, y [[institutional-ai-infrastructure|equipos institucionales]] que evalúan a qué puede llegar realmente un agente conectado al LMS. Los diseñadores de aprendizaje obtienen aquí lo más cercano a una revisión de curso automatizada. El proyecto es un ejemplo trabajado de [[agentic-ai|herramientas agénticas]] al nivel del LMS de una institución y no de un chatbot genérico.
+Profesorado que quiere que un agente se encargue de la lectura y la mensajería rutinarias en torno a un curso, y [[institutional-ai-infrastructure|equipos institucionales]] que evalúan a qué puede llegar realmente un agente conectado al LMS. Los diseñadores de aprendizaje obtienen aquí lo más cercano a una revisión de curso automatizada. El proyecto es un ejemplo trabajado de [[agentic-ai|herramientas agénticas]] al nivel del LMS de una institución y no de un [[conversational-ai|chatbot]] genérico.
 
 ## Notas y advertencias
 

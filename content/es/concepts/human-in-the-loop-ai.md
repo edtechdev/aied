@@ -1,7 +1,7 @@
 ---
 title: IA con intervención humana (HITL)
 created: "2026-09-25T04:31:15-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
@@ -46,10 +46,14 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, automation-bias, guardrails, formative-assessment, automated-assessment, scaffolding, teacher-role, ai-literacy, intelligent-tutoring, feedback, student-experience, self-regulated-learning, metacognition, educational-development, generative-ai, agency, pedagogical-safety, trust-calibration, agentic-ai, cognitive-offloading, cognitive-surrender, student-support-and-success]
 connected_articles: [shi-human-ai-complementarity-safety-2026, zhai-science-literacy-generative-ai-coherence-2026, fonteles-embodied-learning-human-in-the-loop-multimodal-2026, lee-learner-question-types-ai-education-2026, ilieva-agentic-genai-higher-education-2026, ko-hughes-vsd-student-centered-its-2026, human-in-the-loop-ai-scoring-national-assessment-2026, ai-teammate-task-distribution-medical-training-2026, agentic-ai-education-scoping-review, becerra-aicofe-feedback-2026, calibrating-trustworthiness-llm-education-2026, code-gen, cong-confidence-asag-2026, chen-teacharena-language-agents-realistic-teaching-2026, llm-difficulty-calibration-programming-exams-2026, llms-do-not-grade-essays-like-humans-2026, kim-ai-andragogy-2026, scaffolding-systematic-reviews-2026, ai-assisted-instructor-supervised-grading-feedback, lopez-pernas-llm-appropriate-student-support-2026, breideband-community-builder-cobi-2026, cvengros-grading-handwritten-chemistry-ai-2026, falahat-chatgpt-grading-pharmacy-exams-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, ai-standardized-patient-scaffolding-medical-2026, tripartite-feedback-framework-ai-assessment-2026, adapted-stories-social-story-intervention-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, llm-grading-assistants-public-health-2026, when-students-prefer-ai-scoring-feedback-2026, student-query-demand-hybrid-ai-support-2026, in-the-loop-educational-ai-learning-sciences-2026, tuo-armada-multi-agent-debate-overreliance-2026, capodieci-humanities-hil-2026, teeni-control-ai-by-design-human-learning-2026, liu-teachers-detect-ai-factual-errors-2026, perez-human-in-loop-ai-assessment-review-2026]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -169,6 +173,10 @@ El diseño con intervención humana no es meramente una medida de seguridad: es 
 [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] midieron esa comprobación en 303 docentes de primaria que revisaban doce respuestas de IA con errores plantados: el 49,2% no señaló nada, y el análisis de detección de señales (d′ = 0,287, c = 1,105) sitúa el fallo en la reticencia a señalar y no en la incapacidad de discriminar.
 
 La fuerza de esa salvaguarda depende del [[automation-bias|sesgo de automatización]]. Una oportunidad meramente formal de aceptar o rechazar no sitúa a la persona dentro de la producción del juicio si esta se pliega a la salida, y ninguna comparación ciega ha mostrado con qué frecuencia lo hace.
+
+## Evidencia reciente
+
+Un caso de práctica evaluativa de 2026 incorporó un GPT personalizado a la revisión de primera instancia de 1.226 informes institucionales en una universidad. El ciclo observado de primera instancia se redujo de cinco meses a dos, y quienes revisaban estimaron que el tiempo por informe bajaba de 30-60 minutos a unos 15, pero solo porque cada elemento de evidencia, puntuación y comentario seleccionado por la IA fue verificado por una persona, y la revisión de segunda instancia no cambió. El caso reencuadra la IA con intervención humana como un multiplicador de capacidad que cambia la composición de la tarea —de localizar evidencia y redactar retroalimentación a verificar y juzgar— y no solo como un coste de seguridad. Véase [[perez-human-in-loop-ai-assessment-review-2026]].
 
 ## Concepciones erróneas
 

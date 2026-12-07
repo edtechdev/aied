@@ -1,19 +1,23 @@
 ---
 title: Aprendizaje basado en juegos
 created: "2026-09-28T18:19:10-04:00"
-updated: "2026-11-17T16:30:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/game-based-learning
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
 connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
@@ -41,6 +45,8 @@ El GBL se fundamenta en las teorías de la [[motivation|motivación]], la [[stud
 - **[[conversational-ai|Agentes conversacionales]] de IA en juegos de simulación:** Wenzel, Geiger y Liening (2026) derivan el marco CAIS-GBL —cuatro principios de diseño y quince características de diseño para agentes conversacionales de IA en el aprendizaje digital basado en juegos— a partir de metarrequisitos guiados por la teoría que abarcan la implicación cognitiva, motivacional, [[affective-computing|afectiva]] y [[sociocultural-learning|sociocultural]], con una postura de [[equity-in-ai-education|equidad]] por diseño. Su agente instanciado (Lara) en un juego de simulación empresarial tuvo una acogida positiva por su apoyo cognitivo, su [[community-of-inquiry|presencia social]] y su apoyo al [[self-regulated-learning|aprendizaje autorregulado]], y aborda la brecha habitual de retroalimentación [[formative-assessment|formativa]] limitada y reflexión estructurada en los juegos de simulación.
 
 - **Eficacia del AI-GBL:** un [[meta-analysis-systematic-review|metaanálisis]] que abarca 55 estudios sobre aprendizaje basado en juegos apoyado por IA informa de ganancias en conocimiento, motivación intrínseca e implicación afectiva, aunque solo 4 estudios (7%) superaron su listón de alta calidad y solo 4 (7%) eran [[rct|ECA]] ([[ai-game-based-learning-systematic-review-2026|Kaşarcı y Yurt, 2026]]). La eficacia dependía de alinear el mecanismo de IA con una [[learning-theories|teoría del aprendizaje]] declarada.
+
+- **Los modelos aprendidos rara vez cierran el bucle, y el ensayo limpio fue nulo.** Una revisión PRISMA de 49 estudios sobre aprendizaje automático en juegos encontró que la mayoría de los modelos solo predicen el juego —cinco de 31 se validaron a nivel de quien aprende, dos usaron una política aprendida— y su ensayo aleatorizado más grande elevó el progreso en el juego (5,60 frente a 4,49 niveles) sin elevar las ganancias de aprendizaje (6,60 frente a 6,87 puntos, p = 0,67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda et al., 2026]]).
 
 - **[[generative-ai|La IA generativa]] como autora del juego y no como jugadora:** [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] hicieron que un modelo redactara siete personajes y material narrativo para un juego de rol de misterio sin conexión, y el juego superó después a la clase del mismo docente en un ensayo aleatorizado de 42 por brazo (η² parcial = 0,566). El estudiantado nunca usó la IA, así que el efecto pertenece al formato.
 

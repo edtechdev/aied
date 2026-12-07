@@ -1,7 +1,7 @@
 ---
 title: Identidad de quien aprende
 created: "2026-09-28T19:13:48-04:00"
-updated: "2026-11-30T08:22:14-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -12,13 +12,17 @@ level: [adult learning]
 connected_concepts: [learners, agency, self-efficacy, motivation, self-determination-theory, student-experience, student-engagement, stem-education, situated-learning, critical-pedagogy, authentic-assessment, teacher-role, generative-ai, higher-ed, k-12]
 connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026, cheung-science-identity-ai-chatbots-systematic-review-2026]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,7 @@ Una condición de autoría distinta, y no solo una amenaza para la autoría: cua
 ## La identidad en la investigación
 
 - **Identidad creativa:** **[[t2i-competence-paradox-2026|la paradoja de la competencia en IA de texto a imagen]]** capta cómo la facilidad de uso puede socavar la identidad basada en el oficio del estudiantado de arte y diseño.
+- **La identidad científica es específica del dominio, y la propia herramienta puede ser un reconocedor.** Una revisión sistemática de 19 estudios empíricos sobre chatbots de IA en la [[science-education|educación científica]] encontró que la mayoría de los diseños se dirigía al interés del estudiantado por la ciencia, mientras que el modelo refinado de identidad científica del campo añade el afecto epistémico disciplinar, la competencia en prácticas científicas y el reconocimiento como «persona de ciencia» por parte de pares y chatbots. Ningún estudio revisado entrenó a un chatbot para reconocer al estudiantado de ese modo, aunque el reconocimiento es el componente que convierte a la herramienta en participante de la formación de la identidad y no solo en una fuente de contenido ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **La autoría sentida puede desacoplarse de la originalidad real.** El estudiantado de diseño que construía sitios web con IA valoró su autoría como alta (67/100, satisfacción 6,4/7, calidad percibida 6,1/7), pero esas valoraciones no siguieron nada medible: sus diseños eran más homogéneos que sin IA, y la autoría sentida se correlacionó con la originalidad medida en r ≤ +0,13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **Identidad profesional:** varios estudios abordan el impacto de la IA en la **identidad profesional**; por ejemplo, **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]** sostienen que quienes se gradúan necesitan *capacidades adaptativas* ([[ai-literacy|alfabetización en IA]], [[distributed-cognition|cognición distribuida]], [[metacognition|metacognición]]) precisamente para poder sostener una identidad profesional viable en un futuro integrado con la IA, en lugar de quedar definidos por sus herramientas, o definidos fuera de ellas. Los juicios sobre la IA generativa pueden dividirse también según el contexto temporal, además de según la autoría: las personas entrevistadas juzgaban el uso de la IA inapropiado para aprender pero legítimo o esperado en el trabajo profesional futuro —«Como estudiante tengo que aprender, como profesional tengo que producir» ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 - **Identidad poshumana e híbrida:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** teoriza al **aprendiz poshumano**, cuya cognición es genuinamente híbrida y está distribuida entre sistemas [[biology-education|biológicos]] y artificiales, una reformulación de la propia formación de la identidad en la era de la IA cognitiva.

@@ -1,7 +1,7 @@
 ---
 title: Creatividad
 created: "2026-09-28T18:23:55-04:00"
-updated: "2026-12-02T15:00:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -10,9 +10,9 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026]
 translation_of: concepts/creativity
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -31,6 +31,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 ---
 
@@ -54,6 +58,7 @@ La creatividad abarca el extremo del pensamiento divergente del espectro cogniti
 
 - **Amplificación:** la IA puede actuar como compañera de pensamiento divergente —generar alternativas en una lluvia de ideas, producir contraargumentos y ofrecer perspectivas que quien aprende quizá no considere. Las configuraciones [[agentic-ai|multiagente]] con roles especializados pueden restaurar la diversidad de ideas.
 - **El planteamiento de problemas como tarea creativa.** Entre 154 estudiantes y docentes de Chile, México y Perú, solo del 4,0% al 10,1% de los problemas creados alcanzó el máximo de seis pistas necesarias, y los evaluadores LLM coincidieron con las personas con un kappa ponderado cuadrático superior a 0,30 ([[araya-chain-of-thought-critical-thinking-problem-posing-2026|Araya et al. (2026)]]).
+- **El flujo de trabajo decide la propiedad.** En un experimento aleatorizado de composición de canciones con 380 participantes, quienes conservaron las decisiones emocionales y líricas declararon una mayor propiedad psicológica y autenticidad expresiva, y sus propias explicaciones escritas de las canciones fueron más profundas ([[genai-songwriting-ownership-emotional-disclosure-2026|Zhang, 2026]]).
 - **La modalidad se ajusta a la fase creativa.** En un experimento 2 × 2 con 120 estudiantes de arte y diseño, la IA basada en texto durante la divergencia superó a la IA generativa de imágenes en el rendimiento creativo divergente (diferencia de medias 0,823; p ajustada por Holm < 0,001) ([[wei-genai-configurations-creative-phases-2026|Wei y Li (2026)]]). La ventaja de la generación de imágenes en la convergencia no sobrevivió a la corrección de Holm (p ajustada = 0,052), y ninguna secuencia, incluida la de texto a imagen, superó a las alternativas en el rendimiento creativo final. Las ganancias a nivel de fase no sumaron un producto superior.
 - **Riesgo de homogeneización:** la asistencia de un solo modelo puede reducir la diversidad de ideas entre el estudiantado, de modo que el mismo modelo produce resultados convergentes. Es una amenaza directa para la creatividad en la [[writing-education|educación en escritura]] y la [[design-education|educación en diseño]].
 - **La homogeneización es una propiedad del despliegue, no de la asistencia de IA como tal.** En un experimento de escritura con 247 participantes, la asistencia con un solo modelo y con dos modelos elevó por igual la calidad de los ensayos (Δ = 0,332 y 0,234 frente al control), pero solo la condición de dos modelos restauró la diversidad de ideas entre participantes hasta la línea base ([[multi-agent-llm-social-learning|Kumar et al. (2026)]]). Los resultados convergentes en cuestión los produce *un* modelo usado por todo el mundo, de modo que la palanca de diseño es el número y la diferenciación de los asistentes, no la presencia de la IA.

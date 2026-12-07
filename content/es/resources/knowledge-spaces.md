@@ -1,7 +1,7 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-11-28T10:30:00-05:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "Un conjunto gratuito y con licencia MIT de diez habilidades de agente para Claude Code que convierte los materiales de un curso en un grafo de conocimiento de la Teoría de los Espacios de Conocimiento, en evaluaciones adaptativas y en planes de enseñanza personalizados."
 url: https://github.com/vanderbilt-data-science/knowledge-spaces
@@ -26,6 +26,10 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 ---
 
@@ -35,7 +39,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 
 ## Qué puede hacer con él
 
-Cuatro fases organizan las habilidades. El análisis de dominio extrae ítems y descompone objetivos de aprendizaje; la construcción de la estructura arma la relación de prerrequisito y enumera estados factibles, franjas y rutas de aprendizaje; la aplicación cubre la evaluación adaptativa con BLIM o PoLIM, la generación personalizada de materiales y la planificación de clases justo a tiempo; y el mantenimiento actualiza la estructura cuando cambia un currículo. Una habilidad de validación comprueba propiedades matemáticas y educativas antes de que se use la estructura. El proyecto fundamenta el pipeline en la Teoría de los Espacios de Conocimiento, la KST basada en competencias, el Análisis Formal de Conceptos y el Diseño Centrado en la Evidencia, con una bibliografía de más de 60 referencias.
+Cuatro fases organizan las habilidades. El análisis de dominio extrae ítems y descompone objetivos de aprendizaje; la construcción de la estructura arma la relación de prerrequisito y enumera estados factibles, franjas y rutas de aprendizaje; la aplicación cubre la evaluación adaptativa con BLIM o PoLIM, la generación personalizada de materiales y la planificación de clases justo a tiempo; y el mantenimiento actualiza la estructura cuando cambia un [[curriculum-design|currículo]]. Una habilidad de validación comprueba propiedades matemáticas y educativas antes de que se use la estructura. El proyecto fundamenta el pipeline en la Teoría de los Espacios de Conocimiento, la KST basada en competencias, el Análisis Formal de Conceptos y el Diseño Centrado en la Evidencia, con una bibliografía de más de 60 referencias.
 
 ## Para quién es
 

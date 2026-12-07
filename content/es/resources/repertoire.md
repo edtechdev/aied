@@ -1,13 +1,13 @@
 ---
 title: "Repertoire"
 created: "2026-11-19T10:52:00-05:00"
-updated: "2026-11-19T10:52:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "Una aplicación web para crear tareas de IA paso a paso en las que el docente define el rol del modelo y las puertas sobre el uso del estudiante, y la identidad del estudiante se mantiene fuera del contexto del modelo."
 url: https://repertoirebuilder.org/
 author: "Joseph Slade"
 author_url: https://repertoirebuilder.org/overview
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account]
 last_verified: "2026-11-19"
 foundations: [learning-design]
@@ -25,26 +25,30 @@ ai_assist:
     role: translation
     date: "2026-11-19"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [learning-design, guardrails, ai-use-disclosure]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-Un constructor de tareas con IA integrada, creado por Joseph Slade en Oregon State University y operado por AI Education Labs, Inc. La premisa es que la alternativa a un chatbot sin reglas no es la prohibición sino la estructura: el docente define los pasos que recorre el estudiante, decide qué rol juega el modelo en cada paso y establece hasta qué punto el estudiante puede apoyarse en él. La tarea se publica después como un enlace de acceso en lugar de distribuirse como un documento de prompts.
+Un constructor de tareas con IA integrada, creado por Joseph Slade en Oregon State University y operado por AI Education Labs, Inc. La premisa es que la alternativa a un [[conversational-ai|chatbot]] sin reglas no es la prohibición sino la estructura: el docente define los pasos que recorre el estudiante, decide qué rol juega el modelo en cada paso y establece hasta qué punto el estudiante puede apoyarse en él. La tarea se publica después como un enlace de acceso en lugar de distribuirse como un documento de prompts.
 
 ## Qué puede hacer con ella
 
-- **Defina el rol del modelo por tarea.** El constructor ofrece ajustes predefinidos de tutor, interrogador socrático, proveedor de retroalimentación y asistente de investigación, además de un prompt personalizado, para que el asistente se comporte como exige la tarea.
+- **Defina el rol del modelo por tarea.** El constructor ofrece ajustes predefinidos de tutor, [[socratic-method|interrogador socrático]], proveedor de retroalimentación y asistente de investigación, además de un prompt personalizado, para que el asistente se comporte como exige la tarea.
 - **Ponga puertas entre los pasos.** Un paso puede exigir que el estudiante explique su razonamiento antes de avanzar, y la ayuda de IA puede limitarse por paso — la interfaz muestra un contador de usos restantes en lugar de acceso ilimitado.
 - **Elija la superficie de trabajo.** Los estudiantes escriben en una página de documento con comentarios al margen, con diseños de chat y de cuaderno disponibles cuando encajan mejor en la tarea que una página.
 - **Publique y observe el razonamiento, no solo el resultado.** Un enlace de acceso inscribe a los estudiantes, el progreso se guarda a medida que avanzan, y el docente puede leer la transcripción de cada estudiante y exportarla como CSV o Markdown.
 - **Redacte un borrador con IA y luego refínelo.** La configuración puede partir de unas pocas preguntas, de una tarea existente subida o de una anterior, con un asistente del lado del docente que completa un primer borrador.
 
-Los ejemplos publicados sugieren el alcance previsto: una tarea de física sobre evidencia y testimonio, un ejercicio de biología que diagnostica el error de razonamiento en la explicación de un pasante de IA, y una tarea de psicología que comprueba si una noticia describe el diseño de un estudio.
+Los ejemplos publicados sugieren el alcance previsto: una tarea de física sobre evidencia y testimonio, un ejercicio de [[biology-education|biología]] que diagnostica el error de razonamiento en la explicación de un pasante de IA, y una tarea de psicología que comprueba si una noticia describe el diseño de un estudio.
 
 ## Para quién es
 
-Docentes de educación superior que quieren que el [[learning-design|diseño del aprendizaje]] sostenga la política de IA — es decir, que prefieren restringir cómo puede usarse un modelo dentro de una tarea a vigilar si se usó. Las puertas y los ajustes de rol son una expresión en tiempo de diseño de las [[guardrails|salvaguardas]], y la aplicación está orientada al trabajo de curso y no al despliegue institucional de chat.
+Docentes de [[higher-ed|educación superior]] que quieren que el [[learning-design|diseño del aprendizaje]] sostenga la [[educational-policy-ai|política de IA]] — es decir, que prefieren restringir cómo puede usarse un modelo dentro de una tarea a vigilar si se usó. Las puertas y los ajustes de rol son una expresión en tiempo de diseño de las [[guardrails|salvaguardas]], y la aplicación está orientada al trabajo de curso y no al despliegue institucional de chat.
 
 ## Notas y advertencias
 

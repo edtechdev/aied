@@ -1,7 +1,7 @@
 ---
 title: "Kit de herramientas de investigación ES-LLMs"
 created: "2026-11-28T10:30:00-05:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "El kit de reproducibilidad con licencia MIT de la arquitectura de tutoría ES-LLMs: reglas pedagógicas, un banco de pruebas de seguridad de 24 escenarios, un simulador de estudiantado sintético, rúbricas de evaluación y un juez multi-LLM."
 url: https://github.com/nizamkadirteach/aied2026-es-llms
@@ -27,12 +27,16 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-**ES-LLMs Research Toolkit** es el repositorio oficial de reproducibilidad de la arquitectura de [[intelligent-tutoring|tutoría inteligente]] descrita en [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], que separa las decisiones pedagógicas de la redacción de una respuesta. El código tiene licencia MIT y está organizado como un kit de investigación y no como un tutor desplegable: contiene el orquestador basado en reglas y los agentes especializados, un banco de pruebas de seguridad pedagógica de 24 escenarios, un simulador de Monte Carlo con cuatro arquetipos de estudiantado sintético, un juez multi-LLM con una rúbrica de siete dimensiones y los materiales de evaluación humana empleados en el artículo.
+**ES-LLMs Research Toolkit** es el repositorio oficial de reproducibilidad de la arquitectura de [[intelligent-tutoring|tutoría inteligente]] descrita en [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], que separa las decisiones [[pedagogy|pedagógicas]] de la redacción de una respuesta. El código tiene licencia MIT y está organizado como un kit de investigación y no como un tutor desplegable: contiene el orquestador basado en reglas y los agentes especializados, un banco de pruebas de [[pedagogical-safety|seguridad pedagógica]] de 24 escenarios, un [[simulation|simulador]] de Monte Carlo con cuatro arquetipos de estudiantado sintético, un juez multi-LLM con una rúbrica de siete dimensiones y los materiales de evaluación humana empleados en el artículo.
 
 ## Qué puede hacer con él
 
@@ -40,7 +44,7 @@ La carpeta `benchmark` contiene el conjunto de seguridad de 24 escenarios, inclu
 
 ## Para quién es
 
-Personal investigador que quiera reproducir o impugnar las comparaciones del artículo, y desarrolladores que construyen un tutor de [[llm|LLM]] con muchas restricciones y buscan un ejemplo desarrollado de un orquestador determinista con un único paso de renderizado. El personal de diseño instruccional puede leer las reglas y las rúbricas para ver cómo es una política de tutoría [[agentic-ai|multiagente]] auditable, pero el repositorio no es una aplicación lista para un curso.
+Personal investigador que quiera reproducir o impugnar las comparaciones del artículo, y desarrolladores que construyen un tutor de [[llm|LLM]] con muchas restricciones y buscan un ejemplo desarrollado de un orquestador determinista con un único paso de renderizado. El personal de diseño instruccional puede leer las reglas y las [[rubrics|rúbricas]] para ver cómo es una política de tutoría [[agentic-ai|multiagente]] auditable, pero el repositorio no es una aplicación lista para un curso.
 
 ## Notas y advertencias
 

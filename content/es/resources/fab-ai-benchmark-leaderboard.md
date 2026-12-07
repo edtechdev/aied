@@ -1,7 +1,7 @@
 ---
 title: "Clasificación de Fab AI benchmark"
 created: "2026-11-17T15:00:00-05:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "Una clasificación de modelos para conjuntos de referencia educativos orientados a países de renta baja y media, que abarca pedagogía, alfabetización inicial, educación especial, matemáticas visuales y rendimiento multilingüe, con columnas de precio y de pesos abiertos."
 url: https://www.fab-ai.org/benchmarks
@@ -21,18 +21,22 @@ ai_assist:
     role: translation
     date: "2026-11-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [benchmark, digital-divide, equity-in-ai-education]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-Fab AI evalúa modelos en tareas educativas que importan donde los presupuestos, el ancho de banda y la cobertura lingüística están limitados en los [[global-south|países de renta baja y media]] para los que se construyó el conjunto de referencia, y publica los resultados como una clasificación ordenable en lugar de un artículo. La tabla principal puntúa un conjunto de referencia de pedagogía junto con educación especial, matemáticas visuales y razonamiento visual, con pestañas separadas para pedagogía multilingüe, alfabetización inicial y evaluación de lectura en voz alta.
+Fab AI evalúa modelos en tareas educativas que importan donde los presupuestos, el ancho de banda y la cobertura lingüística están limitados en los [[global-south|países de renta baja y media]] para los que se construyó el conjunto de referencia, y publica los resultados como una clasificación ordenable en lugar de un artículo. La tabla principal puntúa un conjunto de referencia de [[pedagogy|pedagogía]] junto con educación especial, matemáticas visuales y razonamiento visual, con pestañas separadas para pedagogía multilingüe, alfabetización inicial y evaluación de lectura en voz alta.
 
 ## Qué puede hacer con él
 
-Compare unos 300 modelos en puntuaciones de pedagogía que actualmente van desde los noventa y pocos hasta el 21%, y luego ordene por lo que un ministerio de educación tiene realmente que sopesar: precio por millón de tokens, número de parámetros, pesos abiertos y fecha de publicación. La dispersión en la parte baja es lo útil. Los modelos abiertos de menos de 2B se sitúan entre el 21% y el 43% en el conjunto de referencia de pedagogía, mientras que los modelos frontera están en los noventa y pocos, lo que convierte «¿podemos ejecutar esto sin conexión en hardware barato?» en una disyuntiva cuantificada en lugar de una conjetura.
+Compare unos 300 modelos en puntuaciones de pedagogía que actualmente van desde los noventa y pocos hasta el 21%, y luego ordene por lo que un ministerio de educación tiene realmente que sopesar: precio por millón de tokens, número de parámetros, [[open-source|pesos abiertos]] y fecha de publicación. La dispersión en la parte baja es lo útil. Los modelos abiertos de menos de 2B se sitúan entre el 21% y el 43% en el conjunto de referencia de pedagogía, mientras que los modelos frontera están en los noventa y pocos, lo que convierte «¿podemos ejecutar esto sin conexión en hardware barato?» en una disyuntiva cuantificada en lugar de una conjetura.
 
-La pestaña de pedagogía [[multilingual-learning|multilingüe]] es la razón para guardar la página en marcadores. La mayoría de los conjuntos de referencia educativos son solo en inglés, y la cuestión de si la pedagogía de un modelo sobrevive a la traducción es exactamente la pregunta que un ministerio de un sistema multilingüe necesita responder. Los datos se pueden descargar en CSV, de modo que las comparaciones pueden repetirse localmente.
+La pestaña de pedagogía [[multilingual-learning|multilingüe]] es la razón para guardar la página en marcadores. La mayoría de los [[benchmark|conjuntos de referencia]] educativos son solo en inglés, y la cuestión de si la pedagogía de un modelo sobrevive a la traducción es exactamente la pregunta que un ministerio de un sistema multilingüe necesita responder. Los datos se pueden descargar en CSV, de modo que las comparaciones pueden repetirse localmente.
 
 ## Para quién es
 

@@ -1,14 +1,14 @@
 ---
 title: "Biblioteca de prompts de eLearning y ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "Los dos repositorios de diseño instruccional de Sunil Iyer: una biblioteca de 22 prompts de IA listos para copiar y pegar, cada uno etiquetado con la teoría del aprendizaje que aplica, y ActionMap Prompt Studio, un generador que funciona solo en el navegador y convierte un objetivo de desempeño y un SOP en un prompt JSON y presenta la respuesta del modelo en una estructura accesible fija."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -26,14 +26,18 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-La **Biblioteca de prompts de eLearning** es un repositorio de GitHub de Sunil Iyer que reúne [[prompt-engineering|prompts de IA]] escritos para diseñadores instruccionales, desarrolladores de eLearning y gestores de proyectos de L&D. Veintidós archivos de prompts se distribuyen en siete carpetas de categoría — diseño instruccional, desarrollo de contenido, Articulate Storyline y Rise, evaluación, gestión de proyectos, control de calidad y revisión, y medios de IA. Cada archivo es un bloque para copiar y pegar con marcadores de posición entre corchetes, y cada uno nombra la teoría del aprendizaje que aplica; un documento de referencia complementario enumera sesenta teorías en seis familias. El planteamiento del autor es que los prompts genéricos producen contenido que parece instruccional sin estar fundamentado en cómo aprenden las personas, y que etiquetar cada prompt con una teoría con nombre es lo que hace utilizable el conjunto.
+La **Biblioteca de prompts de eLearning** es un repositorio de GitHub de Sunil Iyer que reúne [[prompt-engineering|prompts de IA]] escritos para diseñadores instruccionales, desarrolladores de eLearning y gestores de proyectos de L&D. Veintidós archivos de prompts se distribuyen en siete carpetas de categoría — [[learning-design|diseño instruccional]], desarrollo de contenido, Articulate Storyline y Rise, evaluación, gestión de proyectos, control de calidad y revisión, y medios de IA. Cada archivo es un bloque para copiar y pegar con marcadores de posición entre corchetes, y cada uno nombra la [[learning-theories|teoría del aprendizaje]] que aplica; un documento de referencia complementario enumera sesenta teorías en seis familias. El planteamiento del autor es que los prompts genéricos producen contenido que parece instruccional sin estar fundamentado en cómo aprenden las personas, y que etiquetar cada prompt con una teoría con nombre es lo que hace utilizable el conjunto.
 
-**ActionMap Prompt Studio** es el compañero del mismo autor que funciona solo en el navegador, en [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Toma un objetivo de desempeño y un procedimiento de origen, selecciona una teoría primaria y otra secundaria del mismo conjunto de sesenta teorías, y ensambla un prompt maestro cuya salida está restringida a JSON. El prompt se copia a mano en Gemini, Claude o ChatGPT; la respuesta se vuelve a pegar; y una estructura de curso fija la convierte en un único archivo `.html` autocontenido. Nada se ejecuta en un servidor y no interviene ninguna clave de API.
+**ActionMap Prompt Studio** es el compañero del mismo autor que funciona solo en el navegador, en [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Toma un objetivo de desempeño y un procedimiento de origen, selecciona una teoría primaria y otra secundaria del mismo conjunto de sesenta teorías, y ensambla un prompt maestro cuya salida está restringida a JSON. El prompt se copia a mano en Gemini, Claude o [[generative-ai|ChatGPT]]; la respuesta se vuelve a pegar; y una estructura de curso fija la convierte en un único archivo `.html` autocontenido. Nada se ejecuta en un servidor y no interviene ninguna clave de API.
 
 ## Qué puede hacer con ello
 
@@ -49,7 +53,7 @@ La salida es un único archivo HTML, que según el README sirve para el alojamie
 
 ## Para quién es
 
-Para diseñadores instruccionales y desarrolladores de tecnología educativa que quieren un punto de partida etiquetado con una teoría en lugar de una caja de prompts vacía, y para equipos de L&D que construyen cursos en Articulate Rise o Storyline. Encaja con quien ya sabe qué teoría se ajusta a un proyecto y quiere el andamiaje del prompt. Es un conjunto de producción profesional orientado al aprendizaje de adultos y en el lugar de trabajo, no una herramienta de aula para estudiantes.
+Para diseñadores instruccionales y desarrolladores de tecnología educativa que quieren un punto de partida etiquetado con una teoría en lugar de una caja de prompts vacía, y para equipos de L&D que construyen cursos en Articulate Rise o Storyline. Encaja con quien ya sabe qué teoría se ajusta a un proyecto y quiere el andamiaje del prompt. Es un conjunto de producción profesional orientado al aprendizaje de adultos y al [[professional-training|aprendizaje en el lugar de trabajo]], no una herramienta de aula para estudiantes.
 
 El estudio encaja con la misma persona en una etapa posterior, cuando el entregable es un escenario y no un documento. Pide un procedimiento de origen, así que es una herramienta de trabajo o de cumplimiento normativo antes que una herramienta de enseñanza.
 

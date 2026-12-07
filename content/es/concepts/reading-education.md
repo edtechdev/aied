@@ -1,7 +1,7 @@
 ---
 title: "Enseñanza de la lectura"
 created: "2026-11-05T02:16:00-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [ai-education, language-learning, writing-education, english-education, educational-nlp, assessment, motivation, scaffolding, neurodiversity, accessibility, generative-ai]
 connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026, robledo-ai-tutoring-foundational-literacy-2026]
 translation_of: "concepts/reading-education"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-06T01:53:31-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -96,11 +100,15 @@ Para estudiantes con dislexia, una revisión guiada por [[meta-analysis-systemat
 
 ## Qué muestra y qué no muestra la evidencia
 
-La vertiente es rica en medición y pobre en resultados. Hay instrumentos validados (AIR), modelos de dificultad validados (CLARA, Bird) y un conjunto creciente de herramientas de generación y simplificación. Hay muy pocos estudios controlados que conecten una intervención de lectura con ganancias de comprensión, y varios de los estudios de evaluación confunden la fuente del pasaje con la modalidad de aplicación o la vigilancia. Los tamaños de muestra son pequeños: 53 estudiantes en el caso de evaluación de la lectura, 24 en el estudio de lecturas a medida, 200 estudiantes de séptimo grado en el cuasiexperimento más grande. La evidencia documenta un espacio de diseño, no un efecto establecido.
+La vertiente es rica en medición y pobre en resultados. Hay instrumentos validados (AIR), modelos de dificultad validados (CLARA, Bird) y un conjunto creciente de herramientas de generación y simplificación. Hay muy pocos estudios controlados que conecten una intervención de lectura con ganancias de comprensión, y varios de los estudios de evaluación confunden la fuente del pasaje con la modalidad de aplicación o la vigilancia. Los tamaños de muestra son pequeños: 53 estudiantes en el caso de evaluación de la lectura, 24 en el estudio de lecturas a medida, 200 estudiantes de séptimo grado en el cuasiexperimento más grande fuera de la evaluación de Irlanda del Norte de 2026. La evidencia documenta un espacio de diseño, no un efecto establecido.
 
 La fluidez en los primeros cursos de primaria es la excepción hasta ahora: en una escuela, el estudiantado de primero y segundo grado que registró al menos 10 minutos semanales durante 6 semanas superó a sus pares de baja dosis (g = 0.56), un contraste de dosis y no un ensayo ([[burns-ai-tutor-reading-growth-2026|Burns y Morton (2026)]]).
 
+La prueba más grande de un tutor de lectura con IA hasta la fecha es un estudio de dosis-respuesta, no un ensayo. En Irlanda del Norte, 5.004 estudiantes de P3, P5, P7 y Year 8 usaron Amira Learning en 114 escuelas. La mejora en la propia medida de lectura de la plataforma pasó de un tamaño del efecto de 0,06 por debajo de 10 minutos semanales a 0,45 con 30 minutos o más. Una comparación emparejada de 778 pares situó la diferencia del nivel superior en 0,25. Solo el 7,03% del estudiantado alcanzó la dosis prevista, y todas las medidas procedían del interior de la plataforma, así que la curva describe la práctica con las tareas de Amira tanto como el crecimiento lector ([[afonso-reading-with-ai-northern-ireland-2026|Afonso y Alexander, 2026]]).
+
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes y sus colegas (2026)]] probaron si un chatbot ayuda a quienes leen en un experimento preregistrado con 344 estudiantes de Year 10 en siete escuelas secundarias inglesas. Cada estudiante leyó dos pasajes de historia con un LLM, con toma de notas o con ambos; tres días después, la toma de notas por sí sola superó al LLM en retención literal (d = 0.44), comprensión (d = 0.38) y recuerdo libre (d = 0.21). LLM + notas recuperó parte del terreno en las dos primeras pero no en el recuerdo libre (beta = -0.08, p = .854). El estudiantado valoró el LLM como más fácil, más útil y más agradable mientras obtenía puntuaciones más bajas, y el 25.63% de quienes estaban en la condición combinada copió más del 70% de su redacción en sus notas.
+
+**La alfabetización fundacional temprana es un problema de diseño distinto.** Una guía Fab AI de 2026 sostiene que un tutor de lectura con IA debe conocer la correspondencia sonido–símbolo de la lengua meta, introducir los sonidos en una secuencia validada y ofrecer texto decodificable, capacidades que las herramientas generales de lectura y los puntos de referencia existentes sobre tutoría con IA en gran medida no evalúan ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo y Davidson, 2026]]).
 
 ## Concepciones erróneas
 

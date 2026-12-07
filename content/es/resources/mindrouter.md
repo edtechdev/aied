@@ -1,7 +1,7 @@
 ---
 title: "MindRouter"
 created: "2026-11-12T20:15:00-05:00"
-updated: "2026-11-13T14:15:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: resource
 summary: "Una pasarela de inferencia con licencia Apache-2.0 de la Universidad de Idaho que pone una única API compatible con OpenAI delante de un clúster universitario de nodos GPU con vLLM y Ollama, y añade planificación de reparto justo, cuotas de tokens por usuario, SSO, registro de auditoría y monitorización en vivo de GPU y energía."
 url: https://github.com/ui-insight/MindRouter
@@ -24,6 +24,10 @@ ai_assist:
     role: translation
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 connected_concepts: [llm, open-source, edtech-platform]
 ---
 
@@ -33,7 +37,7 @@ La mayoría de las conversaciones sobre IA en el campus empiezan por qué modelo
 
 ## Qué puede hacer con ella
 
-Apunte una herramienta a la pasarela en lugar de a un endpoint de proveedor. Detrás, MindRouter se ocupa de las partes que necesita un despliegue compartido: planificación de reparto justo con deficit round robin ponderado, cuotas de tokens y peticiones por usuario, acceso basado en roles con SSO opcional mediante Azure AD/Entra, Google, cualquier proveedor OIDC o SAML 2.0, y registro de auditoría completo de instrucciones, respuestas y artefactos. Un agente sidecar de GPU informa de la utilización, la memoria, la temperatura y la potencia por nodo, de modo que la administración puede ver el costo energético por petición y drenar un backend con cuidado cuando toca mantenimiento. Cubre más que chat: embeddings, visión, generación de imágenes y vídeo, texto a voz y voz a texto, OCR de documentos. También distribuye servidores MCP y habilidades de agente para asistentes de programación.
+Apunte una herramienta a la pasarela en lugar de a un endpoint de proveedor. Detrás, MindRouter se ocupa de las partes que necesita un despliegue compartido: planificación de reparto justo con deficit round robin ponderado, cuotas de tokens y peticiones por usuario, acceso basado en roles con SSO opcional mediante Azure AD/Entra, Google, cualquier proveedor OIDC o SAML 2.0, y registro de auditoría completo de instrucciones, respuestas y artefactos. Un agente sidecar de GPU informa de la utilización, la memoria, la temperatura y la potencia por nodo, de modo que la [[administrator|administración]] puede ver el costo energético por petición y drenar un backend con cuidado cuando toca mantenimiento. Cubre más que chat: embeddings, visión, generación de imágenes y vídeo, [[speech-and-voice-technologies|texto a voz]] y voz a texto, OCR de documentos. También distribuye servidores MCP y habilidades de agente para asistentes de programación.
 
 El argumento para una universidad es el que el proyecto nombra: [[institutional-ai-infrastructure|soberanía institucional de la IA]]. Las instrucciones y los documentos se quedan en infraestructura que la institución opera en lugar de pasar por una nube de terceros, lo que es más fácil de defender ante un senado académico o una oficina de [[privacy|privacidad]] que un acuerdo de tratamiento de datos con un proveedor. Que ese argumento se sostenga depende de si la institución tiene las GPU, la energía y el personal. La pasarela hace que el alojamiento local sea manejable, no barato.
 
@@ -43,4 +47,4 @@ Grupos de computación para la investigación y de TI central con capacidad de G
 
 ## Notas y advertencias
 
-Gratis y de código abierto bajo Apache-2.0, pero el costo se desplaza en lugar de desaparecer: hardware, electricidad y el tiempo del personal para operar un clúster. El software es joven para los estándares de la infraestructura, con tres contribuyentes, una sola institución de origen y versiones numeradas en cientos de etiquetas, así que una universidad debería pilotarlo junto a un servicio existente y no como única vía hacia un modelo. En el repositorio no hay una evaluación publicada del comportamiento de la planificación y las cuotas bajo carga real de campus; el artículo de PEARC es el lugar donde buscar el relato de los propios autores.
+Gratis y de [[open-source|código abierto]] bajo Apache-2.0, pero el costo se desplaza en lugar de desaparecer: hardware, electricidad y el tiempo del personal para operar un clúster. El software es joven para los estándares de la infraestructura, con tres contribuyentes, una sola institución de origen y versiones numeradas en cientos de etiquetas, así que una universidad debería pilotarlo junto a un servicio existente y no como única vía hacia un modelo. En el repositorio no hay una evaluación publicada del comportamiento de la planificación y las cuotas bajo carga real de campus; el artículo de PEARC es el lugar donde buscar el relato de los propios autores.

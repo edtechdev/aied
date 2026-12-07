@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, teacherserver]
 title: Educación superior
 created: "2026-09-25T03:07:36-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -24,6 +24,10 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 type: concept
 foundations: [academic-integrity, ai-education, educational-development]
 technology: [generative-ai]
@@ -34,7 +38,7 @@ confidence: high
 connected_concepts: [undergraduate-education, graduate-education, pedagogical-patterns, online-teaching-and-learning, generative-ai, llm, student-experience, educational-development, academic-integrity, ai-literacy, assessment-validity, educational-policy-ai, regulation, remote-proctoring, self-directed-learning, problem-based-learning, teacher-role, stakeholders, arts-and-media-education, student-support-and-success]
 connected_articles: [chan-ai-institutionalization-index-global-universities-2026, sangwa-epiq-ai-faculty-readiness-2026, ai-in-the-wild-college, institutional-change-framework-ai, genai-availability-grades-satisfaction, ai-assessment-scale-reform, universities-ai-era-rethinking, teacher-ai-adoption-confidence, enright-staff-perspectives-genai-2026, alrahmi-org-drivers-ai-adoption-he-2026, luo-eaton-ai-student-feedback-ethics-2026, beyond-detection-authentic-assessment-ai-2025, genai-student-experiences-uk-he-survey-2026, ithaka-sr-ai-skills-college-graduates-2026, generative-ai-reduced-study-time-math, ai-uk-higher-education-policy-2026, ai-tools-academic-work-cheating-2026, assessing-quality-ai-generated-exams-field-2025, fenton-oral-exams-ai-authentic-assessment-2025, roe-assessment-twins-2026, student-perceptions-ai-study-productivity-2026, stenalt-good-education-teacher-ai-conceptions-2026, ai-digital-transformation-liberal-arts-lingnan-2026, alsheikh-mapping-ai-integration-higher-education-2026, farazouli-navigating-uncertainty-teachers-genai-2026, gpt4-feedback-student-activation-2026, pecuchova-automated-grading-open-ended-genai-2026, mesny-innovative-assessment-grading-management-2026, dai-chan-responsible-genai-research-ai-literacy-2026, engagement-intensity-learner-modeling, ai-assisted-writing-research-teams, studentbench-ai-human-tutoring-gre-2026, sun-student-genai-entanglement-literacy-demands-2026, students-at-stake-ai-deployment-risks-2026, airri-machine-resistant-reading-interface-2026, corbin-ai-glasses-wearable-ai-assessment-2026, ranieri-biagini-ai-higher-education-taxonomy-review-2026, ai-ethics-tensions-online-pedagogy-2026, ai-literacy-determinants-university-students-2026, faculty-ai-well-being-social-supports-2026, zaripova-genai-self-regulation-neuroai-competence-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, jacome-vasconez-chatgpt-adoption-xai-2026, kong-ai-employability-cognitive-engagement-2026, klapproth-constructive-alignment-genai-2026, meng-synthetic-credentialism-framework-2026, aslam-ai-literacy-frameworks-university-curricula-2026]
 translation_of: concepts/higher-ed
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-06T01:14:29-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -65,6 +69,8 @@ Los [[institutional-change-framework-ai|marcos de cambio institucional]] analiza
 Un índice comparativo global mide la brecha entre el discurso y la estructura. [[chan-ai-institutionalization-index-global-universities-2026|Chan (2026)]] codificó los sitios web oficiales de las 100 universidades del ranking Times Higher Education 2026 según un índice de institucionalización de la IA de 20 indicadores. La capa simbólica está saturada mientras la capa estructural es delgada: el 100 % cuenta con un grupo de trabajo sobre IA y un máster en IA, pero solo el 12 % tiene un liderazgo ejecutivo en IA, el 5 % exige un curso introductorio de IA para el estudiantado de grado y el 0 % publica una política de accesibilidad de la IA pese a que el 93 % despliega servicios de IA en el campus.
 
 La institucionalización resultó además independiente del prestigio (correlación de rango r ≈ 0,04), con una variación regional significativa (ANOVA F = 5,86, p < ,001; Norteamérica M = 0,63 frente a Europa 0,51 y Asia 0,50) y una tipología de seis modelos en la que solo un pequeño subconjunto, formado en su mayoría por grandes universidades públicas estadounidenses, alcanza la «institucionalización profunda». El autor advierte que el índice es una medida de primera generación, no validada y basada únicamente en el sitio web del centenar de universidades de élite: un mapa comparativo, no una tabla de puntuaciones.
+
+La orientación política es descentralizada y no curricular. La revisión de Aslam (2026) de 22 fuentes no encontró ninguna prohibición integral en las 100 universidades estadounidenses mejor clasificadas, y halló que el 94% de las orientaciones de las 50 primeras se dirigía al profesorado, de modo que la alfabetización en IA del estudiantado depende de qué cursos elija ([[aslam-ai-literacy-frameworks-university-curricula-2026|Aslam, 2026]]).
 
 Qué formas de uso de la IA generativa ha legitimado una institución es en sí mismo medible. [[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn y Rehm (2026)]] ordenaron 102 estudios empíricos de educación superior según cómo se distribuye el trabajo epistémico entre el estudiantado y el sistema: dominaban las aplicaciones de tipo Asistente (42,16 %) y Habilitador (42,16 %), mientras que las de tipo Generador, Reimaginador y Sintetizador sumaban menos de una quinta parte. Esa brecha no se debe a que los modelos no puedan hacer el resto, sino a que las formas marginales distribuyen la autoría de maneras que la lógica de competencia individual de la universidad todavía no reconoce. En su lectura, la restricción vinculante de la IA generativa en la educación superior es la legitimidad institucional y no la capacidad técnica, lo que sitúa la cuestión en el mismo terreno de política y rediseño de la evaluación que la reforma de la [[academic-integrity|integridad]] y la [[assessment|evaluación]].
 

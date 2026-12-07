@@ -1,7 +1,7 @@
 ---
 title: Gobernanza de la IA
 created: "2026-09-25T04:32:03-04:00"
-updated: "2026-12-03T09:17:00-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -45,8 +45,12 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
+    agent: hermes-agent
 translation_of: concepts/governance
-source_updated: "2026-12-03T09:17:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -122,7 +126,7 @@ La evidencia que [[ai-refusal-higher-education-diagnostic-non-use-2026|Zagami (2
 
 La IA agéntica desplaza de nuevo la pregunta de gobierno: [[wong-sun-agentic-ai-assessment-governance-2026|Wong y Sun (2026)]] comparan la orientación de 12 universidades y sitúan el trabajo nuevo en qué responsabilidades puede delegar un estudiante y si un agente puede actuar con sus credenciales, una cuestión de acceso que una norma sobre uso y no uso no puede expresar.
 
-**La política de evaluación escribe las restricciones en el texto.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] lee la política de [[assessment|evaluación]] publicada por cinco universidades británicas mediante el análisis crítico del discurso de Fairclough y encuentra cuatro temas recurrentes: eficiencia, vigilancia, estandarización y poder pastoral. La eficiencia aparece como plazos fijos, reevaluación limitada y prórrogas restringidas; la vigilancia, como detección de plagio, sistemas de entrega obligatorios y propiedad institucional de los trabajos; la estandarización, como límites de calificación uniformes y moderación centralizada. Son decisiones de [[governance|gobernanza]] escritas en los documentos y no procedimientos neutros, así que la reforma implica descentralizar la autoridad, incorporar al personal académico en la formación de la política y escribir la flexibilidad en el propio texto de la política.
+**La política de evaluación escribe las restricciones en el texto.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] lee la política de [[assessment|evaluación]] publicada por cinco universidades británicas mediante el análisis crítico del discurso de Fairclough y encuentra cuatro temas recurrentes: eficiencia, vigilancia, estandarización y poder pastoral. La eficiencia aparece como plazos fijos, reevaluación limitada y prórrogas restringidas; la vigilancia, como detección de plagio, sistemas de entrega obligatorios y propiedad institucional de los trabajos; la estandarización, como límites de calificación uniformes y moderación centralizada. Son decisiones de gobernanza escritas en los documentos y no procedimientos neutros, así que la reforma implica descentralizar la autoridad, incorporar al personal académico en la formación de la política y escribir la flexibilidad en el propio texto de la política.
 
 ### Gobernanza entre niveles
 
@@ -178,6 +182,10 @@ El mapa más completo de un tipo de institución proviene de las [[libraries|bib
 La encuesta del IESALC de la UNESCO a 200 instituciones de educación superior de 19 países de América Latina y el Caribe encontró que el 87% informaba de IA en uso frente al 26% con una estrategia formal de IA, el 8% con un presupuesto dedicado y el 9% con algún mecanismo de evaluación ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
 
 **La opción de no participar es lo que una institución ofrece cuando la decisión ya está tomada.** Una encuesta de 2026 entre miembros de la AAUP encontró al profesorado enterándose de los despliegues después de firmados los contratos: funciones introducidas en plataformas que ya usaban, analítica y escaneo de programas que se lanzaron sin consulta, y un permiso para negarse individualmente ofrecido en lugar de una decisión sobre si la herramienta pertenece ahí ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). El relato del informe sobre el consentimiento fabricado es la parte que la investigación sobre gobernanza rara vez nombra: comités convocados para ratificar una elección y no para tomarla, lo que convierte la participación en una formalidad que protege a la institución. Su remedio es el contrato de negociación colectiva, donde la contratación y los flujos de datos pasan a ser exigibles en lugar de consultivos.
+
+## Evidencia reciente
+
+Un marco conceptual de 2026 redefine la gobernanza de datos en la evaluación como infraestructura de decisión —estructuras, políticas, roles, derechos de decisión y rendición de cuentas— y no como una función de cumplimiento informático. Distingue las familias de IA predictiva, de calificación automatizada y generativa, y aplica después cinco prácticas: claridad de propósito, participación de los actores implicados, transparencia y documentación, proporcionalidad y evaluación de riesgos, y revisión continua. El marco se propone y no se pilota, pero convierte los principios éticos en preguntas que una institución puede plantear a un uso propuesto. Véase [[thompson-ethics-ai-assessment-data-governance-2026]].
 
 ## Concepciones erróneas
 

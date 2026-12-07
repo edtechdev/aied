@@ -1,7 +1,7 @@
 ---
 title: Enseñanza y aprendizaje en línea
 created: "2026-09-28T18:18:41-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-07T17:59:55-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -13,7 +13,7 @@ connected_faqs: [asynchronous-online-courses-ai]
 connected_concepts: [pedagogical-patterns, assessment-validity, agentic-ai, community-of-inquiry, pedagogy, learning-design, active-learning, collaborative-learning, scaffolding, self-regulated-learning, cognitive-offloading, academic-integrity, ai-misuse-learning-harm, ai-literacy, intelligent-tutoring, personalized-learning, adaptive-learning, student-engagement, digital-divide, governance, teacher-role, human-in-the-loop-ai, authentic-assessment, guardrails, ai-detection]
 connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidelines-dis2026, ai-agents-complete-lms-assessment-validity-2026, ai-training-science-teacher-tpack-distance-2026, asynchronous-oral-assessment-2026, brcic-effortless-trap-productive-struggle-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, conversational-ai-tutors-framework, decreasing-digital-distraction-college-online-learning-2026, dyer-social-presence-literacy-ai-2026, elevate-genai-virtual-tutors, genai-marketing-education-roles-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learnmate2-llm-adaptive-learning, llm-facilitation-timing-online-discussions, lock-integrating-ai-online-learning-higher-ed-2025, mejia-domenzain-ml-findings-teachers-blended-2026, metacognitively-discordant-completion-genai-2026, mooc-to-maic, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, packard-thinking-partner-framework-adult-learners-2026, personalized-ai-generated-videos-preference-2026, reconceptualizing-community-inquiry-generative-ai, roe-assessment-twins-2026, song-genai-learning-partner-srl-over-time-2026, zhang-ml-student-progress-programming-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, riyana-generative-ai-online-learning-meta-analysis-2026]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,6 +28,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-07"
     agent: hermes-agent
 ---
 
@@ -64,6 +68,8 @@ La enseñanza y el aprendizaje en línea adoptan varias formas relacionadas que 
 - **Educación a distancia.** Programas diseñados para estudiantes que estudian de forma remota, a menudo a gran escala y en distintas regiones (por ejemplo, los más de 200K estudiantes de la Open University). La educación a distancia es donde resultan más evidentes el apoyo de IA disponible 24/7 e integrado en el contexto y la imposibilidad de vigilar presencialmente. La evidencia comparativa de la formación docente sudafricana muestra que el medio en sí se asocia con la preparación: [[ai-training-science-teacher-tpack-distance-2026|Mnguni et al. (2026)]] informaron de una brecha en el TPACK [[self-report-measures|autoinformado]] para la [[science-education|enseñanza de las ciencias]] integrada con IA de 64,0% frente a 47,4% entre el estudiantado de último año de programas presenciales y a distancia, con el conocimiento pedagógico como el más débil en ambas instituciones. El patrón advierte de que los programas a distancia no pueden dar por supuesto que la misma formación en IA produce la misma preparación, y que lo que difiere es el diseño de la formación, no su presencia.
 
 Dos campus matriculados conjuntamente en un mismo curso asíncrono no produjeron ninguna interacción entre campus para al menos uno de 19 estudiantes, de modo que la matriculación conjunta es un hecho de programación y no un diseño que cree el contexto de pares que un curso en línea supone ([[aggarwal-genai-cybersecurity-2026|Aggarwal, 2026]]).
+
+**El efecto agrupado es pequeño y heterogéneo.** Un metaanálisis de 17 estudios (22 tamaños de efecto) sobre aprendizaje en línea encontró una g de Hedges agrupada de 0,357 (IC del 95% [0,148; 0,566], p = 0,006) con I² = 74,945%. Las estimaciones por subgrupo fueron descriptivamente mayores para los formatos mixtos (g = 0,480) que para los cursos totalmente en línea (g = 0,242), y para las intervenciones de 4 a 8 semanas (g = 0,548), pero los autores califican estos patrones de exploratorios porque algunos subgrupos se apoyan en pocos estudios ([[riyana-generative-ai-online-learning-meta-analysis-2026|Riyana, Rullyana y Susilana, 2026]]). La estimación respalda un beneficio medio modesto y no uno uniforme; la estimación para los cursos totalmente en línea es la que se aplica a cursos sin componente presencial.
 
 ## Oportunidades y beneficios de la IA para la enseñanza y el aprendizaje en línea
 
