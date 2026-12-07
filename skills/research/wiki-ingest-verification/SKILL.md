@@ -66,6 +66,33 @@ sequence where a mapping key was expected, or the next gate ignores the page).
 After editing, parse every touched page with a duplicate-key-rejecting YAML loader before running
 the suite.
 
+## 5. New pages need evidence context, disclosure and a real timestamp
+
+A new article created after 2026-11-08 must carry `evidence_context` (`educational`,
+`non_educational` or `mixed`). A new page must also carry `contributors` and an `ai_assist`
+record. These are not optional metadata: the corpus gates fail without them, and the article
+template does not infer them from the topic.
+
+`created` must be the time drafting actually began, not a rounded-forward estimate. Run
+`date -Iseconds` before writing the first page and copy that value; a page stamped after its
+own commit fails `check-created-dates.py` even when the clock was close.
+
+`> **Synthesis:**` and Key Findings state findings in words. Coefficients, beta values and
+`p` notation belong in the body; `check-summary-plain-language.py` rejects them in the reader-
+facing summary.
+
+## 6. Commit with AI-use trailers
+
+Use the wrapper, not bare `git commit`:
+
+```bash
+tooling/ai-commit.sh -m "Ingest three studies" --role drafting
+```
+
+Bare commits from the daily cron job lack `AI-Model`/`AI-Role`/`AI-Agent` trailers and fail
+`check-push-safety.py` when the batch is later pushed. The wrapper reads the model from the
+pages or `AI_MODEL` and refuses rather than inventing one.
+
 ## Check order
 
 ```bash
@@ -73,7 +100,13 @@ python3 tooling/scripts/check-concept-prose.py --changed
 python3 tooling/scripts/check-self-reference.py --changed
 python3 tooling/scripts/check-concept-first-mentions.py --changed
 python3 tooling/scripts/check-concept-screen.py --changed
-python3 tooling/scripts/check-us-english.py <article> <every woven concept page>
+python3 tooling/scripts/check-evidence-context.py
+python3 tooling/scripts/check-created-dates.py <new article paths>
+python3 tooling/scripts/check-ai-disclosure.py
+python3 tooling/scripts/audit-article-sections.py --slugs-file <slugs-file>
+python3 tooling/scripts/check-summary-plain-language.py <slugs>
+python3 tooling/scripts/check-citation-attribution.py <slugs>
+python3 tooling/scripts/check-us-english.py <article and woven concept pages>
 python3 tooling/scripts/verify-number-grounding.py <slug>
 python3 tooling/scripts/run-gates.py --changed
 ```
