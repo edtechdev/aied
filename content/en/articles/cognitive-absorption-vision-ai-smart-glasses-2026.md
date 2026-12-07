@@ -1,7 +1,7 @@
 ---
 title: "Understanding Cognitive Absorption and Perceived Learning in a Vision-Enabled AI-Assisted Wearable Learning Environment"
-created: "2026-12-07T09:25:00-05:00"
-updated: "2026-12-07T09:25:00-05:00"
+created: "2026-12-07T09:10:00-05:00"
+updated: "2026-12-07T09:10:00-05:00"
 type: article
 authors: ["Zhao, F.", "Gui, Y."]
 published: "2026-12-04"
@@ -17,6 +17,7 @@ audience: [instructors, software developers, administrators]
 page_kind: [evaluation]
 sources: ['raw/papers/cognitive-absorption-vision-ai-smart-glasses-2026.md']
 confidence: medium
+evidence_context: educational
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -25,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Camera-equipped smart glasses let a student ask about the component in front of them without putting down the component. This study surveyed 231 undergraduate information systems students after instructor-led hardware and networking activities with Ray-Ban Meta (Gen 2) Wayfarer glasses, and modeled the relationships among learner characteristics, [[motivation|motivation]], [[student-experience|cognitive absorption]] and perceived learning. Playfulness (β = .286) and intrinsic motivation (β = .337) were associated with cognitive absorption; intrinsic motivation (β = .242) and cognitive absorption (β = .354) were associated with perceived learning; extrinsic motivation was not (β = .091, p = .078). The model explained 35.4% of the variance in absorption and 32.7% in perceived learning. The contribution is a distinction between why a learner engages and how deeply they engage, but the outcome is a self-report judgment: [[self-report-measures|perceived learning]] was not checked against any objective measure.
+> **Synthesis:** Camera-equipped smart glasses let a student ask about the component in front of them without putting down the component. This study surveyed 231 undergraduate information systems students after instructor-led hardware and networking activities with Ray-Ban Meta (Gen 2) Wayfarer glasses, and modeled the relationships among learner characteristics, [[motivation|motivation]], [[student-experience|cognitive absorption]] and perceived learning. Playfulness and intrinsic motivation were positively associated with cognitive absorption; intrinsic motivation and absorption were associated with perceived learning, while extrinsic motivation was not. The model explained about a third of the variance in each outcome. The contribution is a distinction between why a learner engages and how deeply they engage, but the outcome is a self-report judgment: [[self-report-measures|perceived learning]] was not checked against any objective measure.
 
 ## Key Findings
 

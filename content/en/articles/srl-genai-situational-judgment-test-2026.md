@@ -1,7 +1,7 @@
 ---
 title: "Students’ knowledge about self-regulated learning with generative AI – Development and validation of a situational judgment test"
-created: "2026-12-07T09:20:00-05:00"
-updated: "2026-12-07T09:20:00-05:00"
+created: "2026-12-07T09:10:00-05:00"
+updated: "2026-12-07T09:10:00-05:00"
 type: article
 authors: ["Naujoks, N.", "Händel, M."]
 published: "2026-12-04"
@@ -19,6 +19,7 @@ audience: [researchers, instructors, administrators]
 page_kind: [evaluation]
 sources: ['raw/papers/srl-genai-situational-judgment-test-2026.md']
 confidence: high
+evidence_context: educational
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

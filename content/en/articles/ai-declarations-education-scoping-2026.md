@@ -1,7 +1,7 @@
 ---
 title: "AUTHOR DECLARATIONS AND GENERATIVE AI A scoping paper on AI Declarations in education"
-created: "2026-12-07T09:40:00-05:00"
-updated: "2026-12-07T09:40:00-05:00"
+created: "2026-12-07T09:10:00-05:00"
+updated: "2026-12-07T09:10:00-05:00"
 type: article
 authors: ["Bellamy, C.", "Ross, B.", "Harris, J. O."]
 published: "2026-12-05"
@@ -18,6 +18,7 @@ audience: [instructors, administrators, curriculum designers]
 page_kind: [framework]
 sources: ['raw/papers/ai-declarations-education-scoping-2026.md']
 confidence: medium
+evidence_context: educational
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

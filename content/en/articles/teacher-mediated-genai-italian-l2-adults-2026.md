@@ -1,7 +1,7 @@
 ---
 title: "Teacher-mediated generative AI in Italian L2 Literacy for adults: an exploratory documentary case study in CPIA"
-created: "2026-12-07T09:30:00-05:00"
-updated: "2026-12-07T09:30:00-05:00"
+created: "2026-12-07T09:10:00-05:00"
+updated: "2026-12-07T09:10:00-05:00"
 type: article
 authors: ["Marzano, D.", "Fioravanti, A.", "Medaglia, C. M.", "Senese, A.", "Mucciarone, L.", "Messina, M."]
 published: "2026-12-04"
@@ -19,6 +19,7 @@ audience: [instructors, faculty developers, curriculum designers]
 page_kind: [design case]
 sources: ['raw/papers/teacher-mediated-genai-italian-l2-adults-2026.md']
 confidence: medium
+evidence_context: educational
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

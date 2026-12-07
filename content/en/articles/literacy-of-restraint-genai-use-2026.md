@@ -1,7 +1,7 @@
 ---
 title: "A Literacy of Restraint: Knowing When to Wait, When to Stop and When the Cost Is Too High in Generative AI Use"
-created: "2026-12-07T09:35:00-05:00"
-updated: "2026-12-07T09:35:00-05:00"
+created: "2026-12-07T09:10:00-05:00"
+updated: "2026-12-07T09:10:00-05:00"
 type: article
 authors: ["McTaggart, V."]
 published: "2026-12-06"
@@ -18,6 +18,7 @@ audience: [instructors, curriculum designers, administrators]
 page_kind: [framework]
 sources: ['raw/papers/literacy-of-restraint-genai-use-2026.md']
 confidence: medium
+evidence_context: educational
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

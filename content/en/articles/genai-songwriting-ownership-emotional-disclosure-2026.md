@@ -1,7 +1,7 @@
 ---
 title: "From prompt to personal voice: workflow design, psychological ownership, and emotional disclosure in Generative-AI-assisted songwriting among young adults high in alexithymic traits"
-created: "2026-12-07T09:25:00-05:00"
-updated: "2026-12-07T09:25:00-05:00"
+created: "2026-12-07T09:10:00-05:00"
+updated: "2026-12-07T09:10:00-05:00"
 type: article
 authors: ["Zhang, S."]
 published: "2026-12-04"
@@ -17,6 +17,7 @@ audience: [instructors, researchers, software developers]
 page_kind: [evaluation]
 sources: ['raw/papers/genai-songwriting-ownership-emotional-disclosure-2026.md']
 confidence: high
+evidence_context: non_educational
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -25,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** A [[generative-ai|generative model]] can produce an emotionally fluent song from a few words of input, which is not the same as helping the user express an emotion. In a two-arm randomized online experiment with 380 Chinese-speaking young adults high in alexithymic traits, user-directed co-creation — where participants kept the emotional, lyrical and musical decisions — outperformed AI-directed generation on every personal-ownership outcome: [[agency|psychological ownership]] (b = 1.042), expressive authenticity (b = 0.648), emotional-expression [[self-efficacy|self-efficacy]] (b = 0.568), the depth of participants' own written disclosure (b = 1.589), and their later unaided articulation of a different event (b = 1.218), all p < .001. Negative affect and expression difficulty fell in both workflows, with no detectable difference between them, so the benefit of co-creation was not feeling better during the task but being able to speak in one's own voice afterwards. The study is evidence about [[creativity|creative]] task design rather than about therapy, and it locates the difference in workflow rather than in model capability.
+> **Synthesis:** A [[generative-ai|generative model]] can produce an emotionally fluent song from a few words of input, which is not the same as helping the user express an emotion. In a two-arm randomized online experiment with 380 Chinese-speaking young adults high in alexithymic traits, user-directed co-creation — where participants kept the emotional, lyrical and musical decisions — outperformed AI-directed generation on every personal-ownership outcome: [[agency|psychological ownership]], expressive authenticity, emotional-expression [[self-efficacy|self-efficacy]], the depth of participants' own written disclosure, and their later unaided articulation of a different event. Negative affect and expression difficulty fell in both workflows, with no detectable difference between them, so the benefit of co-creation was not feeling better during the task but being able to speak in one's own voice afterwards. The study is evidence about [[creativity|creative]] task design rather than about therapy, and it locates the difference in workflow rather than in model capability.
 
 ## Key Findings
 
@@ -53,7 +54,7 @@ The practical reading is that the mechanism is rehearsal. Deciding which line fi
 
 - **Instructors.** In creative assignments, require at least one decision point where the student chooses among generated options and justifies the choice. The experiment's co-creation arm is essentially that requirement, implemented in a workflow.
 - **Tool designers.** Put the expressive decisions in the interface rather than behind it. A "regenerate" button is AI-directed; a lyric editor with line-level accept, reject and rewrite is co-creation, and the outcomes differ.
-- **[[student-support-and-success|Student support]] staff.** Do not present generative songwriting as therapy. This study used a mild-event task with non-clinical participants and found no differential change in distress; its outcomes concern expression, not clinical improvement.
+- **Student support staff.** Do not present generative songwriting as therapy. This study used a mild-event task with non-clinical participants and found no differential change in distress; its outcomes concern expression, not clinical improvement.
 
 ## Limitations
 

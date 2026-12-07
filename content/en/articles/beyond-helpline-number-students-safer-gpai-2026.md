@@ -1,7 +1,7 @@
 ---
 title: "Beyond the Helpline Number: How College Students Envision Safer Use of General-Purpose AI Chatbots in Mental Health Contexts"
-created: "2026-12-07T09:30:00-05:00"
-updated: "2026-12-07T09:30:00-05:00"
+created: "2026-12-07T09:10:00-05:00"
+updated: "2026-12-07T09:10:00-05:00"
 type: article
 authors: ["Dash, S. P.", "Peddi, J.", "Kamath, S.", "Wang, P.", "Duong, A.", "Onesti, N. S.", "Saha, K.", "Yoo, D. W."]
 published: "2026-12-04"
@@ -17,6 +17,7 @@ audience: [administrators, instructors, software developers]
 page_kind: [framework]
 sources: ['raw/papers/beyond-helpline-number-students-safer-gpai-2026.md']
 confidence: high
+evidence_context: educational
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

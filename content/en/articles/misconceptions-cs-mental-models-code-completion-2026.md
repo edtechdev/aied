@@ -1,7 +1,7 @@
 ---
 title: "Misconceptions in CS Students’ Mental Models of AI Code Completion Tools"
-created: "2026-12-07T09:20:00-05:00"
-updated: "2026-12-07T09:20:00-05:00"
+created: "2026-12-07T09:10:00-05:00"
+updated: "2026-12-07T09:10:00-05:00"
 type: article
 authors: ["Nabid, R. A.", "Hospet, M. R.", "MacNeil, S."]
 published: "2026-12-04"
@@ -18,6 +18,7 @@ audience: [instructors, researchers, software developers]
 page_kind: [evaluation]
 sources: ['raw/papers/misconceptions-cs-mental-models-code-completion-2026.md']
 confidence: high
+evidence_context: educational
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

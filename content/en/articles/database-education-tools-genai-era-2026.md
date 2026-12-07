@@ -1,7 +1,7 @@
 ---
 title: "Database education tools in the generative AI era: integration and interactivity"
-created: "2026-12-07T09:35:00-05:00"
-updated: "2026-12-07T09:35:00-05:00"
+created: "2026-12-07T09:10:00-05:00"
+updated: "2026-12-07T09:10:00-05:00"
 type: article
 authors: ["Zahorodko, P."]
 published: "2026-12-06"
@@ -18,6 +18,7 @@ audience: [instructors, software developers, curriculum designers]
 page_kind: [evaluation]
 sources: ['raw/papers/database-education-tools-genai-era-2026.md']
 confidence: medium
+evidence_context: educational
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
