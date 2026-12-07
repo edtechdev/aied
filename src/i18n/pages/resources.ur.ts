@@ -31,7 +31,7 @@ const ur: ResourcesStrings = {
     'custom app builder': 'حسب ضرورت چیٹ بوٹس اور ایپس (RAG معاونت کے ساتھ)',
     'agent skill': 'ایجنٹ مہارتیں',
     'developer tool': 'ڈویلپر اور سرور ٹولز',
-    'prompt or gem library': 'پرامپٹ اور Gem کے کتب خانے',
+    'prompt or gem library': 'پرامپٹ کے کتب خانے',
     'collection of tools': 'اوزار کے مجموعے',
     'app gallery': 'کلاس روم ایپ گیلریاں',
     'collection of activities': 'سرگرمیوں کے مجموعے',

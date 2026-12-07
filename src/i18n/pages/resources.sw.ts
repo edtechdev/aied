@@ -31,7 +31,7 @@ const sw: ResourcesStrings = {
     'custom app builder': 'Chatbot na programu maalum (na RAG)',
     'agent skill': 'Ujuzi wa wakala',
     'developer tool': 'Zana za watengenezaji na seva',
-    'prompt or gem library': 'Maktaba za prompts na gems',
+    'prompt or gem library': 'Maktaba za prompts',
     'collection of tools': 'Makusanyo ya zana',
     'app gallery': 'Matunzio ya programu za darasa',
     'collection of activities': 'Makusanyo ya shughuli',

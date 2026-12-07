@@ -31,7 +31,7 @@ const am: ResourcesStrings = {
     'custom app builder': 'ብጁ ቻትቦትና መተግበሪያ ገንቢዎች (በ RAG)',
     'agent skill': 'የወኪል ክህሎቶች',
     'developer tool': 'የገንቢና የአገልጋይ መሣሪያዎች',
-    'prompt or gem library': 'የ prompt እና gem ቤተ-መጽሐፍት',
+    'prompt or gem library': 'የ prompt ቤተ-መጽሐፍት',
     'collection of tools': 'የመሣሪያዎች ስብስቦች',
     'app gallery': 'የክፍል መተግበሪያ ጋለሪዎች',
     'collection of activities': 'የእንቅስቃሴዎች ስብስቦች',

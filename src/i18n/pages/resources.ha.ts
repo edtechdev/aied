@@ -31,7 +31,7 @@ const ha: ResourcesStrings = {
     'custom app builder': 'Masu gina chatbot da manhaja na musamman (da RAG)',
     'agent skill': 'Ƙwarewar wakili',
     'developer tool': 'Kayan aikin mai haɓakawa da uwar garke',
-    'prompt or gem library': 'Ɗakunan ajiya na prompt da gem',
+    'prompt or gem library': 'Ɗakunan ajiya na prompt',
     'collection of tools': 'Tarin kayan aiki',
     'app gallery': 'Gidajen manhajoji na aji',
     'collection of activities': 'Tarin ayyuka',

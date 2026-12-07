@@ -31,7 +31,7 @@ const el: ResourcesStrings = {
     'custom app builder': 'Προσαρμοσμένα chatbots και εφαρμογές (με RAG)',
     'agent skill': 'Δεξιότητες πράκτορα',
     'developer tool': 'Εργαλεία για προγραμματιστές και διακομιστές',
-    'prompt or gem library': 'Βιβλιοθήκες prompt και gems',
+    'prompt or gem library': 'Βιβλιοθήκες prompt',
     'collection of tools': 'Συλλογές εργαλείων',
     'app gallery': 'Συλλογές εφαρμογών τάξης',
     'collection of activities': 'Συλλογές δραστηριοτήτων',

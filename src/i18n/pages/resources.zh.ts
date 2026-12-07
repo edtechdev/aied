@@ -31,7 +31,7 @@ const zh: ResourcesStrings = {
     'custom app builder': '自定义聊天机器人与应用（支持 RAG）',
     'agent skill': '智能体技能',
     'developer tool': '开发者与服务器工具',
-    'prompt or gem library': '提示词与 gem 资源库',
+    'prompt or gem library': '提示词资源库',
     'collection of tools': '工具合集',
     'app gallery': '课堂应用画廊',
     'collection of activities': '活动合集',

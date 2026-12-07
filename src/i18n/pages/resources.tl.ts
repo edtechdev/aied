@@ -31,7 +31,7 @@ const tl: ResourcesStrings = {
     'custom app builder': 'Mga custom na chatbot at app (may RAG)',
     'agent skill': 'Mga kasanayan ng agent',
     'developer tool': 'Mga tool para sa developer at server',
-    'prompt or gem library': 'Mga aklatan ng prompt at gem',
+    'prompt or gem library': 'Mga aklatan ng prompt',
     'collection of tools': 'Mga koleksyon ng tool',
     'app gallery': 'Mga gallery ng app sa klase',
     'collection of activities': 'Mga koleksyon ng gawain',

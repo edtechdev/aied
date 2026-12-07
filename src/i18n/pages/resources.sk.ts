@@ -31,7 +31,7 @@ const sk: ResourcesStrings = {
     'custom app builder': 'Vlastné chatboty a aplikácie (s RAG)',
     'agent skill': 'Zručnosti agentov',
     'developer tool': 'Nástroje pre vývojárov a servery',
-    'prompt or gem library': 'Knižnice výziev a gemov',
+    'prompt or gem library': 'Knižnice výziev',
     'collection of tools': 'Kolekcie nástrojov',
     'app gallery': 'Galérie učebných aplikácií',
     'collection of activities': 'Kolekcie aktivít',

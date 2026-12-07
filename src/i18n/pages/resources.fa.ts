@@ -31,7 +31,7 @@ const fa: ResourcesStrings = {
     'custom app builder': 'چت‌بات‌ها و برنامه‌های سفارشی (با پشتیبانی RAG)',
     'agent skill': 'مهارت‌های عامل',
     'developer tool': 'ابزارهای توسعه و سرور',
-    'prompt or gem library': 'کتابخانه‌های پرسمان و Gem',
+    'prompt or gem library': 'کتابخانه‌های پرسمان',
     'collection of tools': 'مجموعه‌های ابزار',
     'app gallery': 'گالری‌های برنامه‌های کلاسی',
     'collection of activities': 'مجموعه‌های فعالیت',

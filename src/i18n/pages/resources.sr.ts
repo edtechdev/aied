@@ -31,7 +31,7 @@ const sr: ResourcesStrings = {
     'custom app builder': 'Сопствени четботови и апликације (са RAG)',
     'agent skill': 'Вештине агената',
     'developer tool': 'Програмерске и серверске алатке',
-    'prompt or gem library': 'Библиотеке prompt-ова и gem-ова',
+    'prompt or gem library': 'Библиотеке prompt-ова',
     'collection of tools': 'Збирке алатки',
     'app gallery': 'Галерије учионичких апликација',
     'collection of activities': 'Збирке активности',

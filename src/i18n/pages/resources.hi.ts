@@ -31,7 +31,7 @@ const hi: ResourcesStrings = {
     'custom app builder': 'कस्टम चैटबॉट और ऐप (RAG समर्थन के साथ)',
     'agent skill': 'एजेंट कौशल',
     'developer tool': 'डेवलपर और सर्वर टूल्स',
-    'prompt or gem library': 'प्रॉम्प्ट और जेम संग्रह',
+    'prompt or gem library': 'प्रॉम्प्ट संग्रह',
     'collection of tools': 'उपकरणों के संग्रह',
     'app gallery': 'कक्षा ऐप गैलरी',
     'collection of activities': 'गतिविधियों के संग्रह',

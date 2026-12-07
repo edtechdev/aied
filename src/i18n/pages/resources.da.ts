@@ -31,7 +31,7 @@ const da: ResourcesStrings = {
     'custom app builder': 'Egne chatbots og apps (med RAG)',
     'agent skill': 'Agentfærdigheder',
     'developer tool': 'Udvikler- og serverværktøjer',
-    'prompt or gem library': 'Prompt- og gem-biblioteker',
+    'prompt or gem library': 'Promptbiblioteker',
     'collection of tools': 'Værktøjssamlinger',
     'app gallery': 'Gallerier med undervisningsapps',
     'collection of activities': 'Aktivitetssamlinger',

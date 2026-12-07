@@ -31,7 +31,7 @@ const ta: ResourcesStrings = {
     'custom app builder': 'தனிப்பயன் சாட்பாட் மற்றும் செயலி உருவாக்கிகள் (RAG உடன்)',
     'agent skill': 'முகவர் திறன்கள்',
     'developer tool': 'உருவாக்குநர் மற்றும் சேவையகக் கருவிகள்',
-    'prompt or gem library': 'prompt மற்றும் gem நூலகங்கள்',
+    'prompt or gem library': 'prompt நூலகங்கள்',
     'collection of tools': 'கருவித் தொகுப்புகள்',
     'app gallery': 'வகுப்பறை செயலி காட்சியகங்கள்',
     'collection of activities': 'செயல்பாட்டுத் தொகுப்புகள்',

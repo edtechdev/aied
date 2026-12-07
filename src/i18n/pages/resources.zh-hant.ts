@@ -31,7 +31,7 @@ const zhHant: ResourcesStrings = {
     'custom app builder': '自訂聊天機器人與應用（支援 RAG）',
     'agent skill': '代理技能',
     'developer tool': '開發者與伺服器工具',
-    'prompt or gem library': 'prompt 與 gem 資源庫',
+    'prompt or gem library': 'prompt 資源庫',
     'collection of tools': '工具合集',
     'app gallery': '課堂應用展示',
     'collection of activities': '活動合集',

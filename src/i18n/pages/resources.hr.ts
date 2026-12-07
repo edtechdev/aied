@@ -31,7 +31,7 @@ const hr: ResourcesStrings = {
     'custom app builder': 'Vlastiti chatbotovi i aplikacije (s RAG-om)',
     'agent skill': 'Vještine agenta',
     'developer tool': 'Alati za razvijatelje i poslužitelje',
-    'prompt or gem library': 'Knjižnice prompta i dragulja',
+    'prompt or gem library': 'Knjižnice prompta',
     'collection of tools': 'Zbirke alata',
     'app gallery': 'Galerije razrednih aplikacija',
     'collection of activities': 'Zbirke aktivnosti',

@@ -31,7 +31,7 @@ const pl: ResourcesStrings = {
     'custom app builder': 'Własne chatboty i aplikacje (z RAG)',
     'agent skill': 'Umiejętności agentów',
     'developer tool': 'Narzędzia dla deweloperów i serwerów',
-    'prompt or gem library': 'Biblioteki poleceń i gemów',
+    'prompt or gem library': 'Biblioteki poleceń',
     'collection of tools': 'Zbiory narzędzi',
     'app gallery': 'Galerie aplikacji lekcyjnych',
     'collection of activities': 'Zbiory zajęć',

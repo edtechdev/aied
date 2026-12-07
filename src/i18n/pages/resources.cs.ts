@@ -31,7 +31,7 @@ const cs: ResourcesStrings = {
     'custom app builder': 'Vlastní chatboti a aplikace (s RAG)',
     'agent skill': 'Dovednosti agentů',
     'developer tool': 'Nástroje pro vývojáře a servery',
-    'prompt or gem library': 'Knihovny výzev a gemů',
+    'prompt or gem library': 'Knihovny výzev',
     'collection of tools': 'Sbírky nástrojů',
     'app gallery': 'Galerie aplikací do výuky',
     'collection of activities': 'Sbírky aktivit',

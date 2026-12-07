@@ -31,7 +31,7 @@ const vi: ResourcesStrings = {
     'custom app builder': 'Chatbot và ứng dụng tùy chỉnh (có RAG)',
     'agent skill': 'Kỹ năng cho tác nhân',
     'developer tool': 'Công cụ cho nhà phát triển và máy chủ',
-    'prompt or gem library': 'Thư viện prompt và gem',
+    'prompt or gem library': 'Thư viện prompt',
     'collection of tools': 'Bộ sưu tập công cụ',
     'app gallery': 'Thư viện ứng dụng lớp học',
     'collection of activities': 'Bộ sưu tập hoạt động',

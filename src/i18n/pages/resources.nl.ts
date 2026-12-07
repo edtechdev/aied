@@ -31,7 +31,7 @@ const nl: ResourcesStrings = {
     'custom app builder': 'Eigen chatbots en apps (met RAG)',
     'agent skill': 'Agentvaardigheden',
     'developer tool': 'Ontwikkelaars- en servertools',
-    'prompt or gem library': 'Prompt- en gem-bibliotheken',
+    'prompt or gem library': 'Promptbibliotheken',
     'collection of tools': 'Collecties met tools',
     'app gallery': 'Galerijen met klasapplicaties',
     'collection of activities': 'Collecties met activiteiten',

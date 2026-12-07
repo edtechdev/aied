@@ -31,7 +31,7 @@ const hu: ResourcesStrings = {
     'custom app builder': 'Saját chatbotok és alkalmazások (RAG-támogatással)',
     'agent skill': 'Ügynök-készségek',
     'developer tool': 'Fejlesztői és szervereszközök',
-    'prompt or gem library': 'Prompt- és gyöngyszem-könyvtárak',
+    'prompt or gem library': 'Promptkönyvtárak',
     'collection of tools': 'Eszközgyűjtemények',
     'app gallery': 'Tantermi alkalmazásgalériák',
     'collection of activities': 'Tevékenység-gyűjtemények',

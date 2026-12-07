@@ -31,7 +31,7 @@ const ja: ResourcesStrings = {
     'custom app builder': 'カスタムチャットボットとアプリ（RAG対応）',
     'agent skill': 'エージェントスキル',
     'developer tool': '開発者・サーバー向けツール',
-    'prompt or gem library': 'プロンプトとGemのライブラリ',
+    'prompt or gem library': 'プロンプトライブラリ',
     'collection of tools': 'ツールのコレクション',
     'app gallery': '授業用アプリのギャラリー',
     'collection of activities': '活動のコレクション',

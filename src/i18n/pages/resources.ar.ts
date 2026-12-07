@@ -31,7 +31,7 @@ const ar: ResourcesStrings = {
     'custom app builder': 'روبوتات محادثة وتطبيقات مخصصة (بدعم RAG)',
     'agent skill': 'مهارات للوكلاء الأذكياء',
     'developer tool': 'أدوات للمطورين والخوادم',
-    'prompt or gem library': 'مكتبات المطالبات والأدوات الجاهزة',
+    'prompt or gem library': 'مكتبات المطالبات',
     'collection of tools': 'مجموعات أدوات',
     'app gallery': 'معارض تطبيقات الصفوف',
     'collection of activities': 'مجموعات أنشطة',

@@ -31,7 +31,7 @@ const ms: ResourcesStrings = {
     'custom app builder': 'Pembina chatbot dan aplikasi tersuai (dengan RAG)',
     'agent skill': 'Kemahiran ejen',
     'developer tool': 'Alat pembangun dan pelayan',
-    'prompt or gem library': 'Pustaka prompt dan gem',
+    'prompt or gem library': 'Pustaka prompt',
     'collection of tools': 'Koleksi alat',
     'app gallery': 'Galeri aplikasi bilik darjah',
     'collection of activities': 'Koleksi aktiviti',

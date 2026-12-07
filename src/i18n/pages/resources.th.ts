@@ -31,7 +31,7 @@ const th: ResourcesStrings = {
     'custom app builder': 'แชตบอตและแอปที่สร้างเอง (รองรับ RAG)',
     'agent skill': 'ทักษะของเอเจนต์',
     'developer tool': 'เครื่องมือสำหรับนักพัฒนาและเซิร์ฟเวอร์',
-    'prompt or gem library': 'คลัง prompt และ gem',
+    'prompt or gem library': 'คลัง prompt',
     'collection of tools': 'คอลเลกชันเครื่องมือ',
     'app gallery': 'แกลเลอรีแอปสำหรับห้องเรียน',
     'collection of activities': 'คอลเลกชันกิจกรรม',

@@ -31,7 +31,7 @@ const fi: ResourcesStrings = {
     'custom app builder': 'Omat chatbott ja sovellukset (RAG-tuki)',
     'agent skill': 'Agentin taidot',
     'developer tool': 'Kehittäjä- ja palvelintyökalut',
-    'prompt or gem library': 'Kehote- ja gemikirjastot',
+    'prompt or gem library': 'Kehotekirjastot',
     'collection of tools': 'Työkalukokoelmat',
     'app gallery': 'Luokkahuoneen sovellusgalleria',
     'collection of activities': 'Aktiviteettikokoelmat',

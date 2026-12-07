@@ -20,7 +20,7 @@ const tr: ResourcesStrings = {
     'custom app builder': 'Kendi sohbet botları ve uygulamaları (RAG destekli)',
     'agent skill': 'Aracı Yetenekleri',
     'developer tool': 'Geliştirici ve sunucu araçları',
-    'prompt or gem library': 'İstek Metni ve Gem Kütüphaneleri',
+    'prompt or gem library': 'İstek Metni Kütüphaneleri',
     'collection of tools': 'Araç Koleksiyonları',
     'app gallery': 'Sınıf uygulamaları galerileri',
     'collection of activities': 'Etkinlik Koleksiyonları',

@@ -31,7 +31,7 @@ const ro: ResourcesStrings = {
     'custom app builder': 'Chatboți și aplicații proprii (cu RAG)',
     'agent skill': 'Competențe pentru agenți',
     'developer tool': 'Instrumente pentru dezvoltatori și servere',
-    'prompt or gem library': 'Biblioteci de prompturi și gem-uri',
+    'prompt or gem library': 'Biblioteci de prompturi',
     'collection of tools': 'Colecții de instrumente',
     'app gallery': 'Galerii de aplicații pentru clasă',
     'collection of activities': 'Colecții de activități',

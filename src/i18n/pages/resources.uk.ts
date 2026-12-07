@@ -31,7 +31,7 @@ const uk: ResourcesStrings = {
     'custom app builder': 'Власні чат-боти та застосунки (з RAG)',
     'agent skill': 'Навички агентів',
     'developer tool': 'Інструменти для розробників і серверів',
-    'prompt or gem library': 'Бібліотеки підказок і елементів gem',
+    'prompt or gem library': 'Бібліотеки підказок',
     'collection of tools': 'Збірки інструментів',
     'app gallery': 'Галереї класних застосунків',
     'collection of activities': 'Збірки занять',

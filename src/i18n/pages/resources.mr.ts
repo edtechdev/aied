@@ -31,7 +31,7 @@ const mr: ResourcesStrings = {
     'custom app builder': 'सानुकूल चॅटबॉट व अनुप्रयोग बांधणारे (RAG सह)',
     'agent skill': 'एजंट कौशल्ये',
     'developer tool': 'विकसक व सर्व्हर साधने',
-    'prompt or gem library': 'prompt व gem संग्रह',
+    'prompt or gem library': 'prompt संग्रह',
     'collection of tools': 'साधनांचे संग्रह',
     'app gallery': 'वर्गातील अनुप्रयोग दालने',
     'collection of activities': 'उपक्रमांचे संग्रह',

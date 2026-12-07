@@ -20,7 +20,7 @@ const he: ResourcesStrings = {
     'custom app builder': 'צ׳אטבוטים ויישומים מותאמים אישית (עם RAG)',
     'agent skill': 'כישורי סוכן (Agent Skills)',
     'developer tool': 'כלים למפתחים ולשרתים',
-    'prompt or gem library': 'ספריות הנחיות וג׳מים',
+    'prompt or gem library': 'ספריות הנחיות',
     'collection of tools': 'אוספי כלים',
     'app gallery': 'גלריות אפליקציות כיתתיות',
     'collection of activities': 'אוספי פעילויות',
