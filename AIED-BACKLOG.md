@@ -6,8 +6,8 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-06
-**Total backlog:** 3 articles awaiting a full text · 10 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-07
+**Total backlog:** 5 articles awaiting a full text · 18 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -17,6 +17,11 @@ Three items from the 2026-12-06 run could not be retrieved in full and are waiti
 - [Assessment Professionals’ Journey to Owning GenAI Adoption](https://aalhe.scholasticahq.com/article/172641-assessment-professionals-journey-to-owning-genai-adoption) — DOI: 10.61669/001c.172641 (the Scholastica page renders only navigation chrome; no PDF galley was reachable)
 - [What Did the Control Group Actually Receive? A Systematic Review of How Generative AI Trials in Education Report Their Comparison Conditions](https://doi.org/10.17605/osf.io/7jzyr) — DOI: 10.17605/osf.io/7jzyr (OSF overview page carries the abstract only; the download endpoint returned HTTP 500)
 - [A meta-analysis of generative AI tools’ effects on learning outcomes in online learning environments](https://doi.org/10.24059/olj.v30i4.5280) — DOI: 10.24059/olj.v30i4.5280 (the OJS page serves the abstract and references; no galley link was exposed)
+
+Two items from the 2026-12-07 run were screened in scope but the publisher blocked retrieval:
+
+- [Navigating the UME-GME transition: a mixed-methods evaluation of an AI-empowered “Faculty-Student Co-Learning” model in infectious disease education](https://doi.org/10.1186/s12909-026-11011-1) — DOI: 10.1186/s12909-026-11011-1 (the Springer page serves the abstract and back matter; both PDF endpoints returned a block page)
+- [Perceptions and use of ChatGPT among English language instructors at Bahir Dar University](https://doi.org/10.1007/s44217-026-02540-4) — DOI: 10.1007/s44217-026-02540-4 (Springer Nature Link returned HTTP 406, IP blocked)
 
 Nothing else is awaiting a full text as of 2026-12-06. **Resolved 2026-12-04:** the MDPI PDF for Meletiadou, *When AI Acts, How Do Students Experience Interview Practice?* (DOI 10.3390/educsci16122052) was retrieved in full (128,945 characters) and ingested as `meletiadou-ai-interview-agents-employability-2026`. Previously resolved by ingestion on 2026-12-03: `samat-dq-friend-chatbot-digital-intelligence-primary-2026` (previously listed here; page exists in the corpus). Previously resolved 2026-11-29:
 `krebs-educator-roles-higher-education-interviews-2026`,
@@ -51,6 +56,18 @@ Open-access candidates screened in scope and ranked worth ingesting, held back b
 - [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](https://arxiv.org/abs/2612.06141)
 - [A pilot educational framework for AI-enhanced digital manufacturing and reflective skill development](https://doi.org/10.1016/j.caeo.2026.100342) — DOI: 10.1016/j.caeo.2026.100342
 - [Abstraction, embodiment and cognitive delegation to language models](https://doi.org/10.3389/fpsyg.2026.2038980) — DOI: 10.3389/fpsyg.2026.2038980
+
+## Ranked for a later run — 2026-12-07
+
+Open-access candidates screened in scope and ranked worth ingesting, held back by the per-run cap rather than by any defect. Full texts are retrievable.
+
+- [Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences](https://arxiv.org/abs/2612.06930)
+- [Student Insights of Limiting Artificial Intelligence in Graduate Computer Science Courses: Phenomenology Machine Learning Model](https://doi.org/10.53761/ep1rfk81) — DOI: 10.53761/ep1rfk81
+- [Lecturer competence and self-perceived teaching effectiveness in higher education: the indirect association via AI adoption](https://doi.org/10.3389/feduc.2026.1972124) — DOI: 10.3389/feduc.2026.1972124
+- [Artificial Intelligence and the Changing Structure of Academic Anti-Intellectualism](https://osf.io/preprints/edarxiv/snvr4_v1/) — DOI: 10.35542/osf.io/snvr4_v1
+- [Atmospheric Regulation in the Age of Generative AI: The Sovereign Hive and the Tutor-in-the-Loop (TITL) Framework for Equity in Further Education](https://osf.io/preprints/edarxiv/jqaxz_v6/) — DOI: 10.35542/osf.io/jqaxz_v6
+- [Development of IFTAR learning model integrated with ethno-religious values and assisted by artificial intelligence to improve spiritual intelligence and society 5.0 competencies of prospective physics teachers](https://doi.org/10.3389/feduc.2026.1942746) — DOI: 10.3389/feduc.2026.1942746
+- [Reconceptualizing human–AI interaction in localization: a systematic review of AI-mediated translation workflows and pedagogical competence frameworks](https://doi.org/10.1080/2331186x.2026.2762412) — DOI: 10.1080/2331186x.2026.2762412
 
 ## Ingested pages whose source text is truncated (PDF needed)
 

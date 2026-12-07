@@ -1,7 +1,7 @@
 ---
 title: AI Use and Disclosure Statements
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-12-03T02:40:00-05:00"
+updated: "2026-12-07T09:50:00-05:00"
 type: concept
 foundations: [academic-integrity]
 technology: [generative-ai]
@@ -13,7 +13,7 @@ confidence: high
 institutions: [educational-policy-ai]
 reviewed_by: [editor]
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
 ---
 
 > **AI use and disclosure statements** — the policies, declarations, and practices through which learners are asked (or choose) to disclose their use of [[generative-ai|generative AI]] in academic work. Also known as AI use declarations, AI disclosure statements, or [[explainable-ai|transparency]] statements, these mechanisms sit at the intersection of [[academic-integrity|academic integrity]], [[ethics|ethics]], [[trust|trust]], and [[assessment|assessment]] in the AI era. The [[research-methods-aied|research]] shows that disclosure is far from a neutral administrative formality: it is shaped by fear of penalties, ambiguous policies, inconsistent enforcement, peer norms, stigma, and the psychological costs of self-incrimination — and it is deeply entangled with [[self-regulated-learning|self-regulated learning]] and [[help-seeking|help-seeking]].
@@ -43,6 +43,7 @@ A different axis comes from language teacher education, where the question is no
 
 ## What the research shows
 
+- **Value and under-reporting coexist.** In a La Trobe survey, 64% of 50 respondents saw value in declaring AI use and 60% of 55 said it prompted reflection, yet 38% of 50 admitted under-reporting it ([[ai-declarations-education-scoping-2026|Bellamy, Ross & Harris, 2026]]).
 - **Disclosure is rare and anxiety-driven.** Across studies, most students do not disclose AI use to instructors. [[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov et al. (2026)]] found only ~34% of economics students admitted AI use and disclosure was rarer, driven by "penalty anxiety." [[vetter-hidden-cost-disclosure-genai-2026|Vetter et al. (2026)]] found 66% of students never or rarely disclosed, with fear of academic penalty the top reason. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]] documented **74% non-compliance** with a mandatory declaration at King's [[business-education|Business School]].
 - **Ambiguous and punitive policies drive concealment.** When AI-use policies are unclear, unenforced, or bans, students hide use rather than engage. "Limited use in certain situations" policies best predict disclosure; "not allowed" or "not aware" policies predict concealment. Clear, consistent, collaborative policies are repeatedly called for.
 - **The obligation, not only the sanction.** Two rules with the same intent split disclosure from concealment: [[mehreen-genai-policy-wording-2026|Mehreen et al. (2026)]] found dishonesty framing tracked with students hiding their use, while making students accountable for inaccurate output tracked with ownership and transparency.
