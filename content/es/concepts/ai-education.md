@@ -1,7 +1,7 @@
 ---
 title: IA en la educación
 created: "2026-09-22T14:35:34-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-08T05:40:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -14,10 +14,14 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -67,7 +71,7 @@ Una perspectiva [[history-of-aied|histórica]] de referencia, la de **[[mishra-c
 La cobertura de conceptos se articula en torno a varias **páginas generales** que agrupan conceptos relacionados en líneas temáticas navegables. Son buenos puntos de entrada para explorar el campo:
 
 - **La IA en la educación**: la visión general del campo y el mapa de toda la cobertura.
-- **[[ai-literacy|Alfabetización en IA]]**: la página general sobre comprender, usar y evaluar críticamente la IA, que abarca la [[prompt-engineering|ingeniería de prompts]], el [[critical-thinking|pensamiento crítico]], la [[ethics|ética de la IA]] y el [[reducing-ai-misuse|uso responsable]]. Junto a ella, la [[human-ai-collaboration|colaboración entre personas y IA]] y la [[agentic-ai|IA agéntica]] enmarcan cómo trabajan juntas las personas y la IA.
+- **[[ai-literacy|Alfabetización en IA]]**: la página general sobre comprender, usar y evaluar críticamente la IA, que abarca la [[prompt-engineering|ingeniería de prompts]], el [[critical-thinking|pensamiento crítico]], la [[ethics|ética de la IA]] y el [[reducing-ai-misuse|uso responsable]]. Junto a ella, la [[human-ai-collaboration|colaboración entre personas y IA]] y la [[agentic-ai|IA agéntica]] enmarcan cómo trabajan juntas las personas y la IA. Su corriente de poder y resistencia es la [[critical-ai-literacy|alfabetización crítica en IA]].
 - **[[pedagogy|Pedagogías y estrategias de enseñanza]]**: la página general sobre cómo se enseña, es decir, los métodos y las estrategias didácticas en los que opera la IA ([[active-learning|aprendizaje activo]], [[collaborative-learning|aprendizaje colaborativo]], [[project-based-learning|aprendizaje basado en proyectos]], [[problem-based-learning|aprendizaje basado en problemas]], [[experiential-learning|aprendizaje experiencial]], [[game-based-learning|aprendizaje basado en juegos]], [[worked-examples|ejemplos resueltos]], [[socratic-method|método socrático]], [[scaffolding|andamiaje]] y muchos más), incluido el contexto diferenciado de la [[online-teaching-and-learning|enseñanza y el aprendizaje en línea]].
 - **[[learning-theories|Teorías del aprendizaje]]**: la página general sobre cómo se aprende, es decir, los marcos teóricos ([[behaviorism|conductismo]], [[cognitive-psychology|cognitivismo]], [[constructivist|constructivismo]], [[sociocultural-learning|sociocultural]], cognitivo, [[motivation|motivacional]]) que dan forma al diseño y a la evaluación de la IA.
 - **[[ai-technologies|Tecnologías]]**: la página general de la capa técnica, es decir, los sistemas de IA ([[llm|LLM]], [[generative-ai|IA generativa]], [[multimodal|modelos multimodales]], [[educational-robotics|robótica]]) y las técnicas ([[rag|RAG]], [[prompt-engineering|ingeniería de prompts]], [[reinforcement-learning|aprendizaje por refuerzo]], [[llm-training-and-fine-tuning|entrenamiento de modelos]], [[agentic-ai|orquestación agéntica]]) que impulsan la AIED. La familia del modelado de quien aprende ([[knowledge-tracing|seguimiento del conocimiento]], [[cognitive-diagnosis|diagnóstico cognitivo]], [[simulating-students|simulación del estudiantado]] y los sistemas que los aprovechan: [[intelligent-tutoring|tutoría inteligente]], [[adaptive-learning|aprendizaje adaptativo]] y [[personalized-learning|aprendizaje personalizado]]) se agrupa bajo la página general de [[student-modeling|modelado del estudiantado e instrucción adaptativa]], dentro de esta línea técnica.
@@ -123,7 +127,9 @@ El clúster en el que cae una materia también decide qué página es dueña de 
 
 ## Niveles y contextos
 
-Una misma herramienta de IA se encuentra con entornos muy distintos, y el nivel educativo se mantiene separado de la pedagogía para que los hallazgos no se trasladen en silencio de uno a otro: [[k-12|centros de K-12]], que ahora se divide en [[early-childhood-elementary-ai-education|educación infantil]], [[primary-education|educación primaria]] y [[secondary-education|educación secundaria]]; la [[higher-ed|educación superior]], que se divide en estudios de [[undergraduate-education|grado]] y de [[graduate-education|posgrado]]; y los entornos situados fuera de esas escalas, el [[adult-learning|aprendizaje de personas adultas]], la [[vocational-education|formación profesional y vocacional]], la [[special-education|educación especial]] y la [[teacher-education|formación del profesorado]]. [[education-levels|Los niveles educativos]] los compara. Entre los conceptos próximos al dominio que cruzan niveles están el [[universal-design-for-learning|diseño universal para el aprendizaje]], la [[neurodiversity|neurodiversidad]], el [[multilingual-learning|aprendizaje multilingüe]] y el [[social-emotional-learning|aprendizaje socioemocional]].
+Una misma herramienta de IA se encuentra con entornos muy distintos. El nivel educativo se mantiene separado de la pedagogía para que los hallazgos no se trasladen en silencio de uno a otro: [[k-12|centros de K-12]], que ahora se divide en [[early-childhood-elementary-ai-education|educación infantil]], [[primary-education|educación primaria]] y [[secondary-education|educación secundaria]]; la [[higher-ed|educación superior]], que se divide en estudios de [[undergraduate-education|grado]] y de [[graduate-education|posgrado]]; y los entornos situados fuera de esas escalas, el [[adult-learning|aprendizaje de personas adultas]], la [[vocational-education|formación profesional y vocacional]], la [[special-education|educación especial]] y la [[teacher-education|formación del profesorado]]. [[education-levels|Los niveles educativos]] los compara.
+
+La [[rural-education|educación rural]] es un entorno que cruza esos niveles, con sus propias limitaciones de acceso, personal y comunidad. Entre los conceptos próximos al dominio que cruzan niveles están el [[universal-design-for-learning|diseño universal para el aprendizaje]], la [[neurodiversity|neurodiversidad]], el [[multilingual-learning|aprendizaje multilingüe]] y el [[social-emotional-learning|aprendizaje socioemocional]].
 
 ## El mismo instrumento, decisiones de diseño opuestas
 
@@ -167,7 +173,7 @@ La capa institucional es donde de verdad se toman y se defienden las decisiones 
 
 La justicia, el acceso y la responsabilidad son centrales en la IA en la educación:
 
-- **Equidad y acceso:** la [[equity-in-ai-education|equidad]], los [[differential-effects-across-learner-groups|efectos diferenciales entre grupos de estudiantes]] (la pregunta de para quién se cumple un hallazgo), la [[digital-divide|brecha digital]], la [[bias-mitigation|mitigación de sesgos]], la [[culturally-relevant-pedagogy|pedagogía culturalmente relevante]], el [[multilingual-learning|aprendizaje multilingüe]], el [[inclusive-learning|aprendizaje inclusivo]], la [[accessibility|accesibilidad]], la [[assistive-technology|tecnología de asistencia]], la [[neurodiversity|neurodiversidad]], el [[universal-design-for-learning|diseño universal para el aprendizaje]] y los estudios sobre el [[global-south|Sur global]].
+- **Equidad y acceso:** la [[equity-in-ai-education|equidad]], los [[differential-effects-across-learner-groups|efectos diferenciales entre grupos de estudiantes]] (la pregunta de para quién se cumple un hallazgo), la [[digital-divide|brecha digital]], la [[bias-mitigation|mitigación de sesgos]], la [[culturally-relevant-pedagogy|pedagogía culturalmente relevante]], el [[multilingual-learning|aprendizaje multilingüe]], el [[inclusive-learning|aprendizaje inclusivo]], la [[accessibility|accesibilidad]], la [[assistive-technology|tecnología de asistencia]], la [[neurodiversity|neurodiversidad]], el [[universal-design-for-learning|diseño universal para el aprendizaje]] y los estudios sobre el [[global-south|Sur global]]. La [[rural-education|educación rural]] es un entorno relacionado.
 - **Ética y responsabilidad:** la [[ethics|ética de la IA]], el [[ai-misuse-learning-harm|mal uso de la IA y el daño al aprendizaje]], las [[legal-issues-and-risks|cuestiones legales y los riesgos]], la [[ai-use-disclosure|declaración del uso de IA]], las [[guardrails|barreras de seguridad]], la [[privacy|privacidad]], el [[hallucination-risk|riesgo de alucinación]], la [[ai-sycophancy|adulación de la IA]], la [[trust|confianza]], la [[trust-calibration|calibración de la confianza]], el [[automation-bias|sesgo de automatización]], el [[reducing-ai-misuse|modo de reducir el mal uso de la IA]], [[framing-ai-use-for-students|cómo se enmarca el uso de la IA ante el estudiantado]], la [[pedagogical-safety|seguridad pedagógica]], la [[sustainability|sostenibilidad]] y la [[cognitive-offloading|descarga cognitiva]].
 
 Una [[meta-analysis-systematic-review|revisión sistemática]] de la literatura sobre ética del campo ([[agarwal-ethical-values-norms-aied-2026|Agarwal et al. 2026]], 25 artículos) consolida la ética de la AIED en seis valores éticos principales (no discriminación, custodia de los datos, supervisión humana, buena voluntad, explicabilidad e idoneidad educativa) y sitúa las normas éticas en una matriz de actores por valores. Concluye que los usuarios finales son en gran medida pasivos en la literatura ética (las voces del estudiantado están prácticamente ausentes) y pide integrar la ética en el diseño de la AIED y prestar más atención a la dimensión educativa (pedagógica) de la ética de la AIED.

@@ -1,7 +1,7 @@
 ---
 title: Pedagogía crítica
 created: "2026-09-28T20:10:38-04:00"
-updated: "2026-12-02T10:20:00-05:00"
+updated: "2026-12-08T05:40:00-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -10,13 +10,17 @@ pedagogy: [critical-pedagogy]
 ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-12-02T10:20:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -95,6 +99,8 @@ Bajo la pedagogía crítica, los educadores no son transmisores neutrales de des
 **Para quienes investigan**
 
 - Informe de la distribución de los modos de implicación en las aulas, no solo del uso medio, ya que la media oculta si existe alguna práctica crítica.
+
+La alfabetización crítica en IA aplica esta postura pedagógica a los sistemas de IA en concreto; véase [[critical-ai-literacy|alfabetización crítica en IA]] para las prácticas de aula y la evidencia.
 
 ## Concepciones erróneas
 

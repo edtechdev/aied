@@ -15,7 +15,7 @@
 
 export const FACET_VOCAB = {
 
-  // Foundations of AI in education (29 concepts) — registry section: Foundations of AI in education
+  // Foundations of AI in education (30 concepts) — registry section: Foundations of AI in education
   foundations: [
     'academic-integrity',
     'agency',
@@ -25,6 +25,7 @@ export const FACET_VOCAB = {
     'cognitive-offloading',
     'cognitive-surrender',
     'computational-thinking',
+    'critical-ai-literacy',
     'critical-thinking',
     'critiques-of-ai-in-education',
     'curriculum-design',

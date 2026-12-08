@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 256
+**Total concepts:** 258
 
 ## Foundations of AI in education
 
@@ -15,6 +15,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`ai-literacy`** — AI Literacy — phrases: ai competence; ai competency; AI fluency; ai literacy; ai literacy activities; AI skills; artificial intelligence literacy; conscious ai use; digital literacy; responsible ai use; teaching ai literacy
 - **`cognitive-offloading`** — Cognitive Offloading — phrases: chatgpt overreliance; cognitive delegation; cognitive load; cognitive offloading; cognitive outsourcing; cognitive-load theory; mental offloading; offloading cognition; over reliance; over-reliance; overreliance; over-reliance on chatgpt; students rely on chatgpt; students rely too much on chatgpt
 - **`cognitive-surrender`** — Cognitive Surrender — phrases: ai surrender; cognitive surrender; surrender; surrender of judgment; surrender of judgement; surrender to ai
+- **`critical-ai-literacy`** — Critical AI Literacy — phrases: critical ai literacy; critical ai literacies; critical genai literacy; critical generative ai literacy; critical digital literacy
 - **`educational-development`** — Educational Development — phrases: academic development; academic developer; academic developers; educator development; faculty development; professional development; staff development; teacher development
 - **`framing-ai-use-for-students`** — Framing AI Use for Students — phrases: ai use framing; communicating AI policy; convincing students of AI; framing ai; framing AI for students; framing AI use; persuading students about AI; student buy-in
 - **`learning-design`** — Learning Design — phrases: course design; course design decisions; instructional design; instructional development; learning design
@@ -239,6 +240,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`higher-ed`** — Higher Education — phrases: college; college students; higher education; higher-ed; post-secondary; postsecondary; tertiary; universities; university
 - **`k-12`** — K-12 — phrases: K-12 education; k-12; school; schools
 - **`primary-education`** — Primary Education — phrases: elementary; elementary education; elementary school; grade school; primary education; primary school
+- **`rural-education`** — Rural Education — phrases: rural education; rural schooling; rural schools; rural students; rural teachers; rural and remote education; rurality
 - **`secondary-education`** — Secondary Education — phrases: high school; junior high; middle school; secondary; secondary education; secondary school
 - **`special-education`** — Special Education — phrases: disabled learners; disabled students; exceptional learners; learners with disabilities; special education; special needs; special needs education; students with disabilities
 - **`undergraduate-education`** — Undergraduate Education — phrases: bachelor; bachelors; undergraduate; undergraduate education; undergraduates

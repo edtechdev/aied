@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: Pensamiento crítico
 created: "2026-09-25T04:31:09-04:00"
-updated: "2026-12-08T02:20:00-05:00"
+updated: "2026-12-08T05:40:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -10,13 +10,17 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection]
+connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection, critical-ai-literacy]
 connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, ayres-critical-ai-literacies-media-literacy-2026, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, illmann-gen-cor-log-data-indicators-2026, joung-math-error-genai-literacy-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, lau-critical-thinking-ai-use-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, ma-ai-literacy-critical-thinking-design-education-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, dillig-bohmer-isse-critical-thinking-genai-classroom-2026, li-academic-stress-ai-dependence-2026]
 translation_of: concepts/critical-thinking
-source_updated: "2026-12-08T02:20:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-08"
@@ -120,7 +124,7 @@ El problema de la medición se ataca de forma directa y no mediante pruebas de p
 
 ## Conexiones con otros conceptos
 
-El pensamiento crítico se cruza con el [[scaffolding|andamiaje]] (diseñar apoyo con IA que mantenga la exigencia cognitiva), la [[prompt-engineering|ingeniería de prompts]] (formular preguntas que susciten análisis crítico) y la [[cognitive-offloading|dependencia excesiva]] (saber cuándo confiar en la IA y cuándo cuestionarla). Es fundacional para la [[academic-integrity|integridad académica]] y constituye una dimensión clave de los marcos de [[ai-literacy|alfabetización en IA]] tanto en contextos de [[k-12|K-12]] como de [[higher-ed|educación superior]].
+El pensamiento crítico se cruza con el [[scaffolding|andamiaje]] (diseñar apoyo con IA que mantenga la exigencia cognitiva), la [[prompt-engineering|ingeniería de prompts]] (formular preguntas que susciten análisis crítico) y la [[cognitive-offloading|dependencia excesiva]] (saber cuándo confiar en la IA y cuándo cuestionarla). Es fundacional para la [[academic-integrity|integridad académica]] y constituye una dimensión clave de los marcos de [[ai-literacy|alfabetización en IA]] tanto en contextos de [[k-12|K-12]] como de [[higher-ed|educación superior]]. La versión de poder y epistémica de esa crítica se desarrolla en [[critical-ai-literacy|alfabetización crítica en IA]].
 
 - **Los errores de la IA como provocaciones para el pensamiento de orden superior:** [[pedagogy-ai-mistakes|Hosseini (2026)]] operacionaliza los niveles de orden superior de Bloom (Analizar, Evaluar, Crear) haciendo que el estudiantado interrogue errores generados por IA en un curso de bases de datos, con mejoras significativas antes/después (*d* de Cohen = 1,49) en la competencia en la materia.
 

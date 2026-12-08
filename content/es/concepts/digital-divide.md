@@ -1,20 +1,24 @@
 ---
 title: Brecha digital
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-11-30T08:22:50-05:00"
+updated: "2026-12-08T05:40:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
-connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
+connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 translation_of: concepts/digital-divide
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
@@ -99,7 +103,7 @@ La instrucción escolar estructurada sobre IA es un catalizador psicológico per
 
 ## Conexiones con conceptos relacionados
 
-La brecha digital es una preocupación central de la investigación sobre [[equity-in-ai-education|equidad en la educación con IA]], estrechamente ligada a la [[ai-literacy|alfabetización en IA]] (que se plantea como un mecanismo central para abordar las barreras estructurales) y a la [[ethics|ética]] y la [[bias-mitigation|mitigación de sesgos]] (dado que el sesgo algorítmico afecta de forma desproporcionada a los grupos marginados). Se conecta con la [[ai-education|educación con IA]] y la [[higher-ed|educación superior]] como los entornos donde se manifiestan las brechas de acceso y capacidad, y se relaciona con la [[student-experience|experiencia del estudiante]] en la medida en que configura quién puede participar de forma significativa en un aprendizaje moldeado por la IA.
+La brecha digital es una preocupación central de la investigación sobre [[equity-in-ai-education|equidad en la educación con IA]], estrechamente ligada a la [[ai-literacy|alfabetización en IA]] (que se plantea como un mecanismo central para abordar las barreras estructurales) y a la [[ethics|ética]] y la [[bias-mitigation|mitigación de sesgos]] (dado que el sesgo algorítmico afecta de forma desproporcionada a los grupos marginados). Se conecta con la [[ai-education|educación con IA]] y la [[higher-ed|educación superior]] como los entornos donde se manifiestan las brechas de acceso y capacidad, y se relaciona con la [[student-experience|experiencia del estudiante]] en la medida en que configura quién puede participar de forma significativa en un aprendizaje moldeado por la IA. La escolarización rural y remota es uno de esos entornos donde las brechas se agravan; véase [[rural-education|educación rural]].
 
 ## Implicaciones para la práctica
 

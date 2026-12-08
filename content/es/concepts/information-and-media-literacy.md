@@ -1,7 +1,7 @@
 ---
 title: "Alfabetización informacional y mediática"
 created: "2026-11-05T05:20:00-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-08T05:40:00-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking, academic-integrity]
 pedagogy: [critical-pedagogy]
@@ -14,6 +14,10 @@ confidence: high
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-08"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-05"
     agent: hermes-agent
@@ -25,10 +29,10 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -106,7 +110,7 @@ Quienes dirigen programas pueden integrar a un bibliotecario o especialista en m
 Quienes desarrollan al profesorado pueden evaluar la capacidad del personal antes de que un departamento escriba su programa. El déficit medido está en el diseño de objetivos y la evaluación de resultados, no en el uso de herramientas.
 
 ## Dónde la evidencia es escasa
-La mayoría de los estudios aquí son pequeños, [[self-report-measures|autoinformados]] o ambas cosas: 236 estudiantes en una encuesta, 36 niños en una intervención, 412 bibliotecarios calificándose a sí mismos. La visibilidad bibliométrica no es práctica, y los autores del estudio cienciométrico lo dicen explícitamente. Ningún estudio revisado aquí evalúa un plan de estudios combinado de alfabetización informacional y mediática, y los detectores y herramientas de verificación de hechos que recomienda la literatura práctica están en gran medida sin medir en estas fuentes. La afirmación de que la verificación impulsada por IA mejora los resultados debe tratarse como una hipótesis de diseño hasta que alguien la pruebe contra un control.
+La mayoría de los estudios aquí son pequeños, [[self-report-measures|autoinformados]] o ambas cosas: 236 estudiantes en una encuesta, 36 niños en una intervención, 412 bibliotecarios calificándose a sí mismos. La visibilidad bibliométrica no es práctica, y los autores del estudio cienciométrico lo dicen explícitamente. Ningún estudio revisado aquí evalúa un plan de estudios combinado de alfabetización informacional y mediática, y los detectores y herramientas de verificación de hechos que recomienda la literatura práctica están en gran medida sin medir en estas fuentes. La afirmación de que la verificación impulsada por IA mejora los resultados debe tratarse como una hipótesis de diseño hasta que alguien la pruebe contra un control. La corriente adyacente de poder y resistencia se desarrolla en [[critical-ai-literacy|alfabetización crítica en IA]].
 
 ## Concepciones erróneas
 

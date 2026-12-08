@@ -578,6 +578,14 @@ concepts:
     - critical educational theory
     - critical pedagogy
     - critical theory
+  critical-ai-literacy:
+    title: Critical AI Literacy
+    aliases:
+    - critical ai literacy
+    - critical ai literacies
+    - critical genai literacy
+    - critical generative ai literacy
+    - critical digital literacy
   critical-thinking:
     title: Critical Thinking
     aliases:
@@ -1829,6 +1837,16 @@ concepts:
     - randomized trial
     - rct
     - rcts
+  rural-education:
+    title: Rural Education
+    aliases:
+    - rural education
+    - rural schooling
+    - rural schools
+    - rural students
+    - rural teachers
+    - rural and remote education
+    - rurality
   reading-education:
     title: Reading Education
     aliases:
@@ -2469,6 +2487,7 @@ sections:
     items:
     - ai-education
     - ai-literacy
+    - critical-ai-literacy
     - agentic-ai
     - cognitive-offloading
     - cognitive-surrender
@@ -2690,6 +2709,7 @@ sections:
     - secondary-education
     - undergraduate-education
     - graduate-education
+    - rural-education
   - label: Bands and comparisons
     items: []
 
