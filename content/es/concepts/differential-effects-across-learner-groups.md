@@ -1,7 +1,7 @@
 ---
 title: Efectos diferenciales entre grupos de estudiantes
 created: "2026-09-28T20:12:29-04:00"
-updated: "2026-12-04T18:30:00-05:00"
+updated: "2026-12-08T09:45:00-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -15,10 +15,14 @@ connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, 
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
 connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-12-04T18:30:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -105,6 +109,8 @@ La investigación sobre género se divide aquí entre si las herramientas tratan
 - **Un arreglo de un solo eje puede dejar a un grupo peor:** los estudiantes de género diverso agrupados en una categoría «Unknown Gender» tuvieron las tasas más bajas de verdaderos positivos bajo todos los métodos de equidad, y ningún método de un solo eje mejoró su trato: la variación de las etiquetas de grupo señalada antes, dentro de un modelo predictivo de alerta temprana en lugar de un tutor ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
 
 Un semestre de actividades de alfabetización en IA de bajo riesgo puede mover la confianza de forma distinta según el grupo. [[petricini-ai-literacy-communication-equity-2026|Petricini y Cruz (2026)]] integraron diez actividades entre las semanas 2 y 11 de un curso asincrónico de oratoria y analizaron 133 respuestas utilizables de 200 estudiantes matriculados; la competencia percibida cayó en el conjunto, de 5,63 a 5,12 en una escala de 1 a 7, y el descenso fue desigual. Las estudiantes que se identificaron como mujeres registraron descensos significativos de antes a después en dos ítems de competencia, mientras que los estudiantes que se identificaron como hombres bajaron en uno y ganaron en el valor del curso, y estos últimos se puntuaron más alto en el postest en el uso de cualquier herramienta nueva del curso (p = 0,02). La misma intervención produjo en el estudiantado que se identificó como blanco una caída significativa en los tres ítems de presión y tensión, incluida la preocupación por el rendimiento, de 2,67 a 1,90, mientras que el estudiantado de otras identidades raciales, étnicas o de herencia no mostró cambios significativos en ninguno de ellos.
+
+- **La retroalimentación posiciona al escritor, no solo al texto.** Una auditoría a nivel de span de 250.368 pares de retroalimentación ([[gender-agentic-writer-llm-feedback-2026|Du y Cukurova, 2026]]) encontró que el perfil femenino recibió más juicio de tarea y menos orientación de proceso de GPT-4o-mini, un cambio invisible en las puntuaciones de respuesta completa que se invirtió al mantener constante el módulo de retroalimentación.
 
 ## Raza, etnia y estudiantes minorizados
 

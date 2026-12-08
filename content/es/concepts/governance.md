@@ -1,7 +1,7 @@
 ---
 title: Gobernanza de la IA
 created: "2026-09-25T04:32:03-04:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-08T09:45:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -13,6 +13,10 @@ connected_resources: [institutional-ai-readiness-pack, campus-ai-framework, camp
 connected_concepts: [pedagogical-partnerships, ai-use-disclosure, remote-proctoring, ethics, higher-ed, privacy, bias-mitigation, academic-integrity, ai-literacy, learning-analytics, student-experience, educational-policy-ai, regulation, summative-assessment, ai-misuse-learning-harm, trust-calibration, generative-ai, stakeholders, student-support-and-success]
 connected_articles: [jabeen-trust-but-verify-ai-governance-libraries-2026, chew-ai-content-governance-medical-education-2026, kaze-ai-management-higher-ed-2026, jones-care-ethics-ai-governance-higher-education-2026, generative-ai-governance-education-scoping-review-2026, ai-literacy-sdg-governance-framework-2026, tan-aigem-ai-educational-management-2026, institutional-ai-policy-health-informatics-2026, guided-inquiry-genai-course-policy-2026, learning-analytics-to-educational-interventions-2026, gonsalves-student-non-compliance-ai-declarations-2025, vetter-hidden-cost-disclosure-genai-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, weidlich-inference-at-risk-assessment-validity-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, ai-refusal-higher-education-diagnostic-non-use-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, leveraging-complex-systems-leading-for-transformative-change, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, beyond-detection-authentic-assessment-ai-2025, genai-policies-higher-ed-computing, genai-declaration-frameworks-higher-education, genai-assessment-governance, ai-uk-higher-education-policy-2026, raza-farooq-aied-review-2020-2025, cognitive-commons-ai-expertise-regeneration, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, genai-higher-ed-agency-responsibility-discourse-2026, instructional-governance-design-computing-education-2026, genai-governance-australian-higher-ed-2026, wong-sun-agentic-ai-assessment-governance-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, li-su-teacher-genai-decision-making-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, kaziya-learner-data-privacy-governance-2026, tian-transnational-faculty-development-governance-2027, rodafinos-llm-curriculum-audit-2026, isaifan-ai-governance-quality-assurance-accreditation-2026, sigalapalli-childai-gov-edtech-policy-2026, yarwood-assessment-policy-power-cda-2026, wu-governance-course-policy-2026, tarabasz-missing-middle-ai-governance-2026, thompson-ethics-ai-assessment-data-governance-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -50,7 +54,7 @@ ai_assist:
     date: "2026-12-07"
     agent: hermes-agent
 translation_of: concepts/governance
-source_updated: "2026-12-07T03:33:51-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -176,6 +180,8 @@ Un argumento de 2026 extiende la gobernanza más allá del uso por parte del est
 La acreditación es la otra vía operativa: [[isaifan-ai-governance-quality-assurance-accreditation-2026|Isaifan y Hasna (2026)]] mapean un ciclo de revisión de diez etapas sobre cuatro niveles de permiso de IA, reservando para las personas las conclusiones de cumplimiento, las calificaciones y la decisión misma.
 
 [[wu-governance-course-policy-2026|Wu (2026)]] siguió la orientación institucional hasta 35 programas de curso y encontró que el silencio y la prohibición categórica eran igual de frecuentes (11 en cada caso), sin que ningún programa contradijera una regla concreta: la brecha era una articulación desigual y no un conflicto abierto.
+
+**La gobernanza a nivel de curso cicla en lugar de asentarse.** Un estudio de entrevistas de cuatro años con 21 docentes universitarios ([[student-judgment-instructor-student-governance-2026|Meng et al., 2026]]) encontró que 12 de 18 participantes que completaron las cuatro olas pasaron de la prohibición a la acomodación selectiva y a una nueva preocupación, con prohibiciones generales reemplazadas por permisos escalonados y registros de proceso. La acomodación descansaba en un pacto condicional de que el estudiantado seguiría verificando y revisando; cuando también delegaron esa supervisión, las entregas sin errores dejaron de contar como evidencia.
 
 El mapa más completo de un tipo de institución proviene de las [[libraries|bibliotecas académicas]]. [[jabeen-trust-but-verify-ai-governance-libraries-2026|Jabeen, Lux y Encheva (2026)]] revisan 43 estudios de Web of Science y Scopus y ordenan la literatura en seis conglomerados de gobernanza a través de niveles conceptuales, institucionales, operativos y estructurales. Lo que el campo sabe nombrar, lo nombra bien: dominan la privacidad, el sesgo y la transparencia. Lo que le cuesta especificar es la rendición de cuentas operativa: quién responde cuando un sistema causa un daño, y con qué procedimiento. La capacidad institucional aparece en 33 de los 43 estudios frente a la dependencia de proveedores en 8, que es la diferencia entre adoptar una herramienta y gobernarla.
 

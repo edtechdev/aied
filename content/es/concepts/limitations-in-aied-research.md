@@ -1,7 +1,7 @@
 ---
 title: Limitaciones de la investigación en AIEd
 created: "2026-09-28T20:10:35-04:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-08T09:45:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -16,10 +16,14 @@ methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 connected_concepts: [interpreting-and-applying-aied-research, research-methods-aied, ai-ed-evaluation, educational-measurement, assessment-validity, benchmark, rct, meta-analysis-systematic-review, ai-education, icap-framework, learning-design, llm, generative-ai, cognitive-offloading, theory-development-aied, critiques-of-ai-in-education]
 connected_articles: [thoeni-ai-chatbots-higher-education-expectations-evidence-2026, ground-truth-reliability-aied, ai-literacy-assessment-misalignment, machines-misread-pedagogical-quality, favero-critical-ai-tutors-empower-enslave-2025, cross-dataset-bloom-question-classification, eeg-familiarity-automated-assessment-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, prisma-llm-ai-assisted-systematic-reviews-2026, frontier-models-physics-benchmark-audit-2026, ai-supported-instruction-stem-meta-analysis-2026, domain-specific-chatbot-stem-enthusiasm-2025, studentbench-ai-human-tutoring-gre-2026, llm-feedback-focus-adaptivity-student-writing-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, synthetic-educational-data-structural-fidelity-2026, digital-competence-ai-responsive-pedagogy-2026, k12-teachers-genai-beliefs-five-countries-2026, hawi-genai-higher-ed-uses-outcomes-risks-2026, automated-essay-scoring-critical-thinking-physics-2026, tischkau-ai-simulated-patient-formats-2026, ma-ai-medical-education-lmic-2026, afonso-reading-with-ai-northern-ireland-2026]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-12-05T09:41:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -99,6 +103,8 @@ Varias limitaciones se refieren a la realización y la infraestructura de la pro
 - **Falta de reproducibilidad.** Los estudios a menudo no informan de suficientes detalles (prompts, versiones de modelo, hiperparámetros, datos, código de análisis) para que otros reproduzcan o verifiquen los resultados, un problema particular dada la sensibilidad de la salida de los LLM a los prompts y a la configuración.
 - **Prácticas de investigación FAIR.** La práctica abierta y reproducible —datos y código **F**indables, **A**ccesibles, **I**nteroperables y **R**eutilizables, preregistro y puntos de referencia compartidos— se adopta de forma desigual en AIEd. El débil cumplimiento de los principios FAIR dificulta reutilizar, comparar y construir sobre los estudios.
 - **Herramientas y modelos propietarios.** Mucha investigación depende de [[ai-technologies|sistemas de IA]] cerrados y propietarios cuyo comportamiento interno, datos de entrenamiento y actualizaciones son opacos y pueden cambiar sin aviso. Esto limita la reproducibilidad, hace imposible la replicación exacta y puede atar los hallazgos a la hoja de ruta de un proveedor. También plantea dudas sobre la independencia de la evaluación (véase [[ai-ed-evaluation|evaluación]]).
+
+- **La precisión no es acción.** Un mapa sistemático de evidencia de 71 estudios predictivos y adaptativos ([[pedagogical-actionability-ai-education-evidence-map-2026|Harshvardhan et al., 2026]]) encontró que el 60,6% terminó en predicción y solo el 19,7% llegó a uso operativo, así que una cifra de precisión rara vez especifica qué actor actúa sobre ella o qué respuesta permite el sistema.
 
 ## Uso débil o limitado de la teoría
 

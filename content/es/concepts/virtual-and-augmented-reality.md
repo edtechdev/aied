@@ -1,7 +1,7 @@
 ---
 title: Realidad virtual y aumentada
 created: "2026-09-28T21:04:13-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-08T09:45:00-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -11,10 +11,14 @@ discipline: [medical education, stem education]
 connected_concepts: [simulation, embodied-learning, multimodal, situated-learning, experiential-learning, game-based-learning, professional-training, generative-ai, prompt-engineering, agentic-ai, pedagogical-agent, rag, intelligent-tutoring, visualization, medical-education, accessibility, inclusive-learning, trust-calibration, cognitive-offloading, edtech-platform, arts-and-media-education, ai-avatars-and-synthetic-instructors]
 connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -76,6 +80,8 @@ La contraevidencia es igual de informativa. En el primer metaanálisis de interv
 El resultado negativo más claro procede de un despliegue en un [[design-education|estudio de diseño]] y no de una comparación de modalidades. En un estudio de diseño arquitectónico de 27 estudiantes, los equipos que usaron una canalización de IA generativa más XR multiusuario redujeron más su confianza en la [[self-efficacy|autoeficacia]] de diseño (β = −1,675) y su expectativa de resultado (β = −2,088) que los equipos que trabajaron con el flujo de curso habitual, sin diferencias significativas en las valoraciones de un panel experto sobre sus presentaciones ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]). Los autores lo explican como una complementariedad dependiente de la fase con fricción real —IA generativa para externalizar ideas tentativas, XR para la evaluación espacial y de escala— junto a problemas de control, fidelidad dimensional, atención compartida y comodidad de movimiento: un recordatorio de que las herramientas inmersivas añaden costes de interacción además de capacidad.
 
 **La literatura es joven y dispersa.** Un mapeo bibliométrico de la educación STEM con RV habilitada por IA encontró 241 publicaciones en Dimensions entre 2005 y 2025, pero el 84,6% de ellas aparecieron en 2023-2025, con la inflexión del crecimiento en 2023 y no en la pandemia ([[ajimotokan-ai-vr-stem-bibliometric-2026|Ajimotokan et al., 2026]]). El desempeño en citas fue sólido: 92 de 127 publicaciones con puntuaciones normalizadas por campo se situaron en o por encima de la media global. La estructura social del campo era, sin embargo, delgada: 774 de 789 autores figuraban en un solo artículo y 185 de 209 sedes aparecían una vez. Para quien sopesa los estudios de efectos anteriores, esa estructura es la advertencia: la mayor parte de la evidencia es reciente y pocos grupos de investigación han acumulado un programa sostenido.
+
+**La puesta en práctica en el aula, no la modalidad, es la variable organizadora.** Una revisión sistemática de 72 estudios de AR/VR mejorada con IA en educación superior ([[ai-enhanced-ar-vr-learning-higher-ed-review-2026|Gil y Santiago, 2026]]) encontró efectos concentrados en resultados a corto plazo y autoinformados, con experiencias favorables pero sin diferencias medibles entre condiciones en varios estudios; la preparación se puso en práctica en el diseño de tareas y la facilitación, no se predijo por las actitudes.
 
 ## Fidelidad, presencia y la brecha de autenticidad
 
