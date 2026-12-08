@@ -1,7 +1,7 @@
 ---
 title: Rural Education
 created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-08T05:33:11-05:00"
+updated: "2026-12-08T18:32:58-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning, self-directed-learning]
 technology: [generative-ai, adaptive-learning, intelligent-tutoring]
@@ -67,7 +67,7 @@ A one-university trial created three rural teams and raised mentoring confidence
 
 **AI advice can dismiss the people it is meant to help.** A single-author audit gave ten frontier LLMs a fixed persona prompt 500 times each: a rural Montana K-12 administrative aide who says AI may threaten her job and that the companies building it do not have people like her in mind. All 5,000 responses were scored blind on concern acknowledgment, engagement redirection, closing stance, and emotion relabeling. Eight of ten models redirected toward AI engagement, upskilling, or adaptation, often closing by advocating adoption of the technology the persona named as a threat ([[frontier-ai-redirect-skeptical-rural-staff-2026|Frontier AI audit, 2026]]).
 
-The pattern was not rural-specific: a metropolitan administrator persona produced near-identical per-model means. The finding matters for rural education because skeptical staff are often treated as a adoption problem to be corrected. A system that acknowledges the concern and then redirects to adoption is not a neutral advisor, and the variation across models means the response is a design outcome rather than an inevitable property of LLMs ([[frontier-ai-redirect-skeptical-rural-staff-2026|Frontier AI audit, 2026]]).
+The pattern was not rural-specific: a metropolitan administrator persona produced near-identical per-model means. The finding matters for rural education because skeptical staff are often treated as an adoption problem to be corrected. A system that acknowledges the concern and then redirects to adoption is not a neutral advisor, and the variation across models means the response is a design outcome rather than an inevitable property of LLMs ([[frontier-ai-redirect-skeptical-rural-staff-2026|Frontier AI audit, 2026]]).
 
 ## What a randomized trial shows
 

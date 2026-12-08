@@ -1,7 +1,7 @@
 ---
 title: Virtual and Remote Labs
 created: "2026-12-01T17:45:00-05:00"
-updated: "2026-12-05T05:55:00-05:00"
+updated: "2026-12-08T18:32:58-05:00"
 type: concept
 pedagogy: [experiential-learning, active-learning]
 technology: [simulation, virtual-and-augmented-reality, llm]
@@ -43,7 +43,7 @@ Laboratory work is where science education keeps its claim to be about the world
 
 The distinction is not pedantic. In a remote laboratory the measurement is real, the sample is consumed, and the equipment can jam; what the student lacks is physical presence. In a virtual laboratory nothing can jam, which removes both the frustration and the lesson. Reading the evidence as if "online lab" were one treatment is how a curriculum decision goes wrong.
 
-## Three arrangements, and where digital twins fit
+## Three arrangements, two variants, and where digital twins fit
 
 The physical laboratory gives unmediated contact with material, and its teaching value is bound up with that contact: calibration, contamination, a reading that will not settle. The remote laboratory keeps the apparatus and removes the room, which is why the same rig can serve a rural school, a second campus and a student who cannot travel. The virtual laboratory keeps neither, and in exchange becomes infinitely repeatable, inspectable and cheap.
 

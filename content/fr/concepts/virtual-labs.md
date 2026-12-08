@@ -1,7 +1,7 @@
 ---
 title: "Laboratoires virtuels et à distance"
 created: "2026-12-08T16:20:12-05:00"
-updated: "2026-12-08T16:20:12-05:00"
+updated: "2026-12-08T18:32:58-05:00"
 type: concept
 pedagogy: [experiential-learning, active-learning]
 technology: [simulation, virtual-and-augmented-reality, llm]
@@ -10,7 +10,7 @@ audience: [instructors, curriculum designers]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/virtual-labs
-source_updated: "2026-12-05T05:55:00-05:00"
+source_updated: "2026-12-08T18:32:58-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Le travail de laboratoire est le lieu où l'enseignement des sciences maintient 
 
 La distinction n'est pas pédante. Dans un laboratoire à distance la mesure est réelle, l'échantillon est consommé et l'équipement peut se bloquer ; ce qui manque à l'étudiant, c'est la présence physique. Dans un laboratoire virtuel rien ne peut se bloquer, ce qui supprime à la fois la frustration et la leçon. Lire les données comme si « laboratoire en ligne » était un seul traitement, c'est ainsi qu'une décision curriculaire tourne mal.
 
-## Trois dispositifs, et où s'inscrivent les jumeaux numériques
+## Trois dispositifs, deux variantes, et où s'inscrivent les jumeaux numériques
 
 Le laboratoire physique donne un contact non médiatisé avec la matière, et sa valeur pédagogique est liée à ce contact : l'étalonnage, la contamination, une lecture qui ne se stabilise pas. Le laboratoire à distance conserve l'appareil et supprime la salle, ce qui explique qu'un même montage puisse servir une école rurale, un second campus et un étudiant qui ne peut pas se déplacer. Le laboratoire virtuel ne conserve ni l'un ni l'autre, et devient en échange infiniment répétable, inspectable et bon marché.
 

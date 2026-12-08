@@ -1,7 +1,7 @@
 ---
 title: Critical AI Literacy
 created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-08T05:33:11-05:00"
+updated: "2026-12-08T18:32:58-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -78,7 +78,7 @@ This is not generic [[critical-thinking|critical thinking]] applied to a new obj
 ## Limits
 
 - Much of the strand is conceptual. Boison, Hosseini, Li and Mroziak, and Favero offer frameworks or position arguments rather than tested interventions.
-- The empirical studies are small and often single-site: three students in Zou, 22 eleventh graders in Burriss, 14 teacher educators in Baran, one community college in Minnillo.
+- The empirical studies are small and often single-site: three students in Zou, 22 eleventh graders in Burriss, seven teacher educators in Baran, one community college in Minnillo.
 - Measurement is thin. The Chaaban instrument is self-report with weaker absolute fit, and no study here demonstrates that a critical literacy intervention improves later transfer.
 - The policy analysis codes strategy documents, not classroom practice, and its absolute scores depend on whether profiles or full documents are coded.
 - The critical literature risks treating resistance as an outcome without specifying what learners should be able to do differently. That is a design question the field has not settled.

@@ -1,7 +1,7 @@
 ---
 title: "Littératie critique en IA"
 created: "2026-12-08T16:20:12-05:00"
-updated: "2026-12-08T16:20:12-05:00"
+updated: "2026-12-08T18:32:58-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: concepts/critical-ai-literacy
-source_updated: "2026-12-08T05:33:11-05:00"
+source_updated: "2026-12-08T18:32:58-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -83,7 +83,7 @@ Ce n'est pas de la [[critical-thinking|pensée critique]] générique appliquée
 ## Limites
 
 - Une grande partie du courant est conceptuelle. Boison, Hosseini, Li et Mroziak, et Favero proposent des cadres ou des argumentaires de position plutôt que des interventions testées.
-- Les études empiriques sont petites et souvent menées sur un seul site : trois étudiants chez Zou, 22 élèves de onzième année chez Burriss, 14 formateurs d'enseignants chez Baran, un seul collège communautaire chez Minnillo.
+- Les études empiriques sont petites et souvent menées sur un seul site : trois étudiants chez Zou, 22 élèves de onzième année chez Burriss, sept formateurs d'enseignants chez Baran, un seul collège communautaire chez Minnillo.
 - La mesure est mince. L'instrument de Chaaban est une auto-déclaration à l'ajustement absolu plus faible, et aucune étude ici ne démontre qu'une intervention de littératie critique améliore un transfert ultérieur.
 - L'analyse de politique code des documents stratégiques, non des pratiques de classe, et ses scores absolus dépendent du fait que l'on code des profils ou des documents complets.
 - La littérature critique risque de traiter la résistance comme un résultat sans préciser ce que les apprenants devraient être capables de faire différemment. C'est une question de conception que le champ n'a pas tranchée.
