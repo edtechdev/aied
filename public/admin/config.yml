@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms@0.266.0/schema/sveltia-cms.json
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms@^5/schema/sveltia-cms.json
 
 # Sveltia CMS configuration for the AI in Education knowledge base.
 # Site: Astro (static), GitHub Pages at https://edtechdev.github.io/aied/
@@ -14,6 +14,10 @@
 # [[slug|label]] as inline chips in rich-text mode, while raw mode preserves the
 # wiki's strict markdown conventions (single-block ordered lists, ## heading
 # structure, blockquotes). created/updated are hidden but retained.
+#
+# Connected lists that are curated by tooling rather than by hand (podcasts,
+# videos, notebooks, legacy DOI) are declared as hidden fields. A key with no
+# field is silently dropped on the next CMS save; hidden keeps it intact.
 
 # OPEN AUTHORING: visitors with no write access sign in with GitHub, are offered
 # a fork of edtechdev/aied in their own account, edit there, and submit a pull
@@ -158,6 +162,7 @@ collections:
           - biology education
           - business education
           - chemistry education
+          - civic and political education
           - cs education
           - design education
           - engineering education
@@ -174,7 +179,11 @@ collections:
           - music education
           - nursing education
           - physics education
+          - professions education
+          - psychology education
+          - reading education
           - science education
+          - social sciences education
           - statistics and data science education
           - stem education
           - teacher education
@@ -268,6 +277,33 @@ collections:
         display_fields: [title]
         search_fields: [title]
         required: false
+      - name: connected_concepts
+        label: Connected concepts
+        widget: relation
+        collection: concepts
+        multiple: true
+        value_field: "{{slug}}"
+        display_fields: [title]
+        search_fields: [title]
+        required: false
+      - name: connected_articles
+        label: Connected articles
+        widget: relation
+        collection: articles
+        multiple: true
+        value_field: "{{slug}}"
+        display_fields: [title]
+        search_fields: [title]
+        required: false
+      - name: connected_notebooks
+        label: Connected notebooks
+        widget: hidden
+      - name: connected_videos
+        label: Connected videos
+        widget: hidden
+      - name: doi
+        label: DOI
+        widget: hidden
       - name: contributors
         label: Contributors
         widget: list
@@ -439,6 +475,7 @@ collections:
           - biology education
           - business education
           - chemistry education
+          - civic and political education
           - cs education
           - design education
           - engineering education
@@ -455,7 +492,11 @@ collections:
           - music education
           - nursing education
           - physics education
+          - professions education
+          - psychology education
+          - reading education
           - science education
+          - social sciences education
           - statistics and data science education
           - stem education
           - teacher education
@@ -549,6 +590,33 @@ collections:
         display_fields: [title]
         search_fields: [title]
         required: false
+      - name: connected_concepts
+        label: Connected concepts
+        widget: relation
+        collection: concepts
+        multiple: true
+        value_field: "{{slug}}"
+        display_fields: [title]
+        search_fields: [title]
+        required: false
+      - name: connected_articles
+        label: Connected articles
+        widget: relation
+        collection: articles
+        multiple: true
+        value_field: "{{slug}}"
+        display_fields: [title]
+        search_fields: [title]
+        required: false
+      - name: connected_podcasts
+        label: Connected podcasts
+        widget: hidden
+      - name: connected_videos
+        label: Connected videos
+        widget: hidden
+      - name: connected_notebooks
+        label: Connected notebooks
+        widget: hidden
       - name: contributors
         label: Contributors
         widget: list
@@ -697,6 +765,7 @@ collections:
           - biology education
           - business education
           - chemistry education
+          - civic and political education
           - cs education
           - design education
           - engineering education
@@ -713,7 +782,11 @@ collections:
           - music education
           - nursing education
           - physics education
+          - professions education
+          - psychology education
+          - reading education
           - science education
+          - social sciences education
           - statistics and data science education
           - stem education
           - teacher education
@@ -807,6 +880,12 @@ collections:
         display_fields: [title]
         search_fields: [title]
         required: false
+      - name: connected_podcasts
+        label: Connected podcasts
+        widget: hidden
+      - name: connected_videos
+        label: Connected videos
+        widget: hidden
       - name: contributors
         label: Contributors
         widget: list
@@ -863,11 +942,14 @@ collections:
         multiple: true
         required: false
         options:
-          - software
+          - application
           - ai tutor
           - agent skill
+          - developer tool
+          - custom app builder
           - prompt or gem library
           - collection of tools
+          - app gallery
           - collection of activities
           - assessment instrument
           - open format or specification
@@ -941,6 +1023,7 @@ collections:
           - biology education
           - business education
           - chemistry education
+          - civic and political education
           - cs education
           - design education
           - engineering education
@@ -957,7 +1040,11 @@ collections:
           - music education
           - nursing education
           - physics education
+          - professions education
+          - psychology education
+          - reading education
           - science education
+          - social sciences education
           - statistics and data science education
           - stem education
           - teacher education
@@ -1042,6 +1129,36 @@ collections:
         display_fields: [title]
         search_fields: [title]
         required: false
+      - name: connected_concepts
+        label: Connected concepts
+        widget: relation
+        collection: concepts
+        multiple: true
+        value_field: "{{slug}}"
+        display_fields: [title]
+        search_fields: [title]
+        required: false
+      - name: connected_articles
+        label: Connected articles
+        widget: relation
+        collection: articles
+        multiple: true
+        value_field: "{{slug}}"
+        display_fields: [title]
+        search_fields: [title]
+        required: false
+      - name: connected_faqs
+        label: Connected FAQs
+        widget: relation
+        collection: faqs
+        multiple: true
+        value_field: "{{slug}}"
+        display_fields: [title]
+        search_fields: [title]
+        required: false
+      - name: connected_videos
+        label: Connected videos
+        widget: hidden
       - name: contributors
         label: Contributors
         widget: list
