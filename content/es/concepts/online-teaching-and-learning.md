@@ -1,7 +1,7 @@
 ---
 title: Enseñanza y aprendizaje en línea
 created: "2026-09-28T18:18:41-04:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-08T03:20:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,12 +11,16 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 connected_concepts: [pedagogical-patterns, assessment-validity, agentic-ai, community-of-inquiry, pedagogy, learning-design, active-learning, collaborative-learning, scaffolding, self-regulated-learning, cognitive-offloading, academic-integrity, ai-misuse-learning-harm, ai-literacy, intelligent-tutoring, personalized-learning, adaptive-learning, student-engagement, digital-divide, governance, teacher-role, human-in-the-loop-ai, authentic-assessment, guardrails, ai-detection]
-connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidelines-dis2026, ai-agents-complete-lms-assessment-validity-2026, ai-training-science-teacher-tpack-distance-2026, asynchronous-oral-assessment-2026, brcic-effortless-trap-productive-struggle-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, conversational-ai-tutors-framework, decreasing-digital-distraction-college-online-learning-2026, dyer-social-presence-literacy-ai-2026, elevate-genai-virtual-tutors, genai-marketing-education-roles-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learnmate2-llm-adaptive-learning, llm-facilitation-timing-online-discussions, lock-integrating-ai-online-learning-higher-ed-2025, mejia-domenzain-ml-findings-teachers-blended-2026, metacognitively-discordant-completion-genai-2026, mooc-to-maic, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, packard-thinking-partner-framework-adult-learners-2026, personalized-ai-generated-videos-preference-2026, reconceptualizing-community-inquiry-generative-ai, roe-assessment-twins-2026, song-genai-learning-partner-srl-over-time-2026, zhang-ml-student-progress-programming-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, riyana-generative-ai-online-learning-meta-analysis-2026]
+connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidelines-dis2026, ai-agents-complete-lms-assessment-validity-2026, ai-training-science-teacher-tpack-distance-2026, asynchronous-oral-assessment-2026, brcic-effortless-trap-productive-struggle-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, conversational-ai-tutors-framework, decreasing-digital-distraction-college-online-learning-2026, dyer-social-presence-literacy-ai-2026, elevate-genai-virtual-tutors, genai-marketing-education-roles-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learnmate2-llm-adaptive-learning, llm-facilitation-timing-online-discussions, lock-integrating-ai-online-learning-higher-ed-2025, mejia-domenzain-ml-findings-teachers-blended-2026, metacognitively-discordant-completion-genai-2026, mooc-to-maic, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, packard-thinking-partner-framework-adult-learners-2026, personalized-ai-generated-videos-preference-2026, reconceptualizing-community-inquiry-generative-ai, roe-assessment-twins-2026, song-genai-learning-partner-srl-over-time-2026, zhang-ml-student-progress-programming-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, riyana-generative-ai-online-learning-meta-analysis-2026, shen-psychological-barriers-ai-online-learning-2026]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -125,6 +129,9 @@ Cualquiera que sea la combinación que elija el profesorado, una restricción de
 
 - **Aprendizaje activo e interactivo.** Preferir estrategias que mantengan al estudiantado haciendo y pensando en lugar de recibiendo pasivamente: [[active-learning|aprendizaje activo]], ejercicios interactivos y diálogo [[socratic-method|socrático]]. La IA que incita al razonamiento (en lugar de suministrar respuestas) preserva la lucha productiva y las [[desirable-difficulties|dificultades deseables]] que construyen un aprendizaje duradero.
 - **Apoyo andamiado y guiado.** Usar [[scaffolding|andamiaje]] que se desvanece a medida que el estudiantado avanza, y diseñar apoyos para el [[self-regulated-learning|aprendizaje autorregulado]] de modo que quien aprende dirija su propio aprendizaje en lugar de depender de la herramienta.
+
+
+- **Diseñar para la interrupción, no solo para la implicación.** Un estudiante que vuelve tras una llamada de trabajo debe reconstruir dónde estaba antes de continuar. Un marco conceptual relaciona esta y otras cuatro necesidades del estudiantado con el diseño apoyado por IA y propone una breve nota de reanudación, la pregunta sin resolver y un siguiente paso manejable ([[shen-psychological-barriers-ai-online-learning-2026|Shen et al., 2026]]). El mismo marco advierte de que las indicaciones frecuentes y las recomendaciones opacas pueden convertirse en una nueva carga, así que el apoyo para reanudar debería ser opcional y silencioso durante el trabajo sostenido.
 - **Aprendizaje colaborativo y basado en la discusión.** Estructurar deliberadamente las discusiones en línea y el [[group-work|trabajo en grupo]]; usar actividades de [[collaborative-learning|aprendizaje colaborativo]] y, cuando la IA participe, calibrar su facilitación y su rol como par.
 - **El diseño de roles es la intervención, no la herramienta.** En un curso de posgrado en línea, asignar roles rotativos de moderador, analista y argumentador a [[learners|quienes aprenden]] y a una pareja de IA generativa elevó las puntuaciones de contenido de los mapas mentales grupales de M = 3,65 a M = 4,59 en una escala SOLO de 1 a 5 (z = 3,771, p < 0,001), mientras que el número de nodos y de ramas se mantuvo estadísticamente plano ([[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]]).
 - **Evaluación auténtica que revela el proceso.** Desplazarse hacia la [[authentic-assessment|evaluación auténtica]] y hacia evaluaciones que capturen el proceso —borradores, defensas orales, autoexplicación, [[eportfolio|portafolios]] reflexivos—, que son más resistentes a la IA y revelan una comprensión genuina.

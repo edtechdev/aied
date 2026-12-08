@@ -4,7 +4,7 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: IA agéntica
 created: "2026-09-28T18:19:10-04:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-08T03:20:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -15,12 +15,16 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026]
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-06T09:42:00-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -83,6 +87,10 @@ Las afirmaciones de autonomía de esta literatura superan tanto su teoría como 
 Donde [[agentic-ai-education-scoping-review|la revisión de alcance de 474 estudios]] y [[kostopoulos-agentic-ai-education-2025|la encuesta conceptual de Kostopoulos et al.]] mapean la amplitud y la capacidad de la investigación, [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] organiza la IA agéntica por el **rol que desempeña**: un encuadre [[governance|institucional]] para decidir dónde desplegar y gobernar estos sistemas. En 48 estudios de educación superior emergen seis roles, por orden de peso probatorio: aprendizaje personalizado y tutoría adaptativa (18/48), [[automated-assessment|evaluación automatizada]] y retroalimentación (12), asistencia y aumento de la enseñanza (11), apoyo administrativo y [[student-support-and-success|al estudiantado]] (8), diseño curricular y alineación con el mercado laboral (5), y apoyo a la investigación y operaciones académicas (4). La lente de los roles pone en primer plano una decisión de diseño que reaparece en cada despliegue: cuánto control momento a momento conserva la persona (una relación de «copiloto») frente a cuánto asume el agente (una relación de «piloto automático»), el eje de autonomía que determina si un agente da andamiaje al aprendizaje o lo suplanta.
 
 **Una escalera de responsabilidad es más útil que una lista de capacidades.** Un artículo de ciencia del diseño establece cinco niveles de agencia de IA en la educación superior a distancia, desde una herramienta que el estudiantado consulta hasta un sistema que actúa a lo largo de varios pasos, y limita cada una de las nueve tareas docentes según las consecuencias en juego, la verificabilidad del trabajo y si un error puede deshacerse ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). La calificación, la supervisión de exámenes, la admisión y la progresión permanecen en manos de personas en todos los niveles, la delegación está condicionada a un punto de control sin asistencia, y ninguna tarea se sitúa en el nivel superior. El esquema responde dónde puede actuar un agente, no qué puede hacer un agente.
+
+
+
+**El mismo comportamiento agéntico no se percibe igual según el rol o la cultura.** Un marco conceptual sostiene que la interactividad, la autonomía acotada y la adaptabilidad se leen de forma distinta por docentes y estudiantes: el profesorado sopesa la iniciativa frente a la autoridad profesional y la centralidad relacional, mientras que el estudiantado la sopesa frente a la autonomía y la dependencia ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj y Gupta, 2026]]). Propone que la distancia al poder y las normas de autoridad epistémica amplían esa brecha, y genera ocho proposiciones sin ponerlas a prueba. Para el despliegue, un comportamiento que se lee como colaboración para un estudiante puede leerse como desplazamiento para un docente, y el respaldo de una política no resuelve ninguna de las dos percepciones.
 
 ## Diseño y evaluación de sistemas agénticos
 
