@@ -1,7 +1,7 @@
 ---
 title: "Communauté d'enquête"
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -65,7 +65,7 @@ L'IA générative déstabilise le postulat que les indicateurs de présence peuv
 
 Une revue de portée de 21 études a constaté des données probantes inégales entre les trois présences : la présence sociale était examinée dans 13 études, la présence cognitive dans 10 et la présence enseignante dans 5 seulement, et chaque étude sur la présence enseignante l'examinait aux côtés d'une autre présence. La présence cognitive se concentrait sur l'exploration et l'intégration, la résolution était la moins évidente, et les conceptions fondées sur la discussion ou sur la tâche étaient associées à la présence cognitive, tandis que les agents pédagogiques et les conceptions à expression sociale étaient associés à la présence sociale ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo et Park, 2026]]).
 
-Des données probantes empiriques fondées sur les réseaux reposent désormais sous ces affirmations : dans une quasi-expérience où 63 étudiants chinois de premier cycle (33 avec, 30 sans chatbot GPT-4o mini) ont annoté des lectures partagées sur CollaboRead au fil de cinq tâches hebdomadaires. L'[[network-analysis|analyse de réseaux épistémiques]] a montré que la classe assistée liait la présence sociale à l'intégration et à la résolution alors que la classe témoin la liait au déclenchement et à l'exploration (axe X U = 25.00, p = 0.01, r = 1.00 ; axe Y U = 13.00, p = 1.00, r = 0.04). L'engagement cognitif et émotionnel [[self-report-measures|auto-déclaré]] était plus élevé dans la classe assistée. Les présences se séparent alors à l'intérieur de la condition plutôt qu'entre elles : les groupes à haut niveau ont initié 1407 demandes de rétroaction sur 2319 annotations (60.7%) contre 737 sur 2167 (34.0%) dans le groupe à bas niveau, qui restait dans une boucle auto-référentielle et exploitait faiblement l'étayage. ([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
+Des données probantes empiriques fondées sur les réseaux reposent désormais sous ces affirmations : dans une quasi-expérience où 63 [[undergraduate-education|étudiants chinois de premier cycle]] (33 avec, 30 sans chatbot GPT-4o mini) ont annoté des lectures partagées sur CollaboRead au fil de cinq tâches hebdomadaires. L'[[network-analysis|analyse de réseaux épistémiques]] a montré que la classe assistée liait la présence sociale à l'intégration et à la résolution alors que la classe témoin la liait au déclenchement et à l'exploration (axe X U = 25.00, p = 0.01, r = 1.00 ; axe Y U = 13.00, p = 1.00, r = 0.04). L'engagement cognitif et émotionnel [[self-report-measures|auto-déclaré]] était plus élevé dans la classe assistée. Les présences se séparent alors à l'intérieur de la condition plutôt qu'entre elles : les groupes à haut niveau ont initié 1407 demandes de rétroaction sur 2319 annotations (60.7%) contre 737 sur 2167 (34.0%) dans le groupe à bas niveau, qui restait dans une boucle auto-référentielle et exploitait faiblement l'étayage. ([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
 
 Plutôt qu'un outil, un partenaire dialogique, ou une « quatrième présence » spéculative, l'IA générative est mieux comprise comme une **condition épistémique** — une influence pervasive qui reconfigure la manière dont les présences sont mises en œuvre, interprétées, documentées et gouvernées, à travers à la fois des productions visibles et des logiques invisibles de données d'entraînement, d'algorithmes et de plateformes.
 

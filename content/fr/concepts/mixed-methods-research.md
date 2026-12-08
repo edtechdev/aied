@@ -1,13 +1,13 @@
 ---
 title: "Recherche à méthodes mixtes"
 created: "2026-08-24T02:10:00-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
 translation_of: concepts/mixed-methods-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:22:50-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -56,8 +56,9 @@ Sur 394 études de [[generative-ai|GenAI]] dans l'enseignement supérieur, 213 (
 - **Intégration sans regroupement.** [[wang-reflective-ai-use-engagement-programming-2026|Wang et Zhao (2026)]] coordonnent une enquête (N = 131), un codage humain de 66 textes d'engagement critique, et des journaux de programmation (N = 1 423) issus d'échantillons différents et jamais fusionnés, en attribuant à la branche des traces sans IA un rôle de test de frontière plutôt qu'un rôle confirmatoire — chaque fil reçoit une tâche inférentielle distincte au lieu d'être rapporté côte à côte.
 - **Conception et évaluation.** [[genai-feedback-design-multisite-experiment|Une expérience multisites sur la conception de la rétroaction par l'IA générative]] combine la mesure expérimentale des résultats à une rétroaction qualitative des apprenants, intégrant l'estimation quantitative de l'effet à des orientations de conception.
 - **Preuves de processus au sein d'un grand essai.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]] associent l'observation du système et des discussions avec des administrateurs à une évaluation randomisée de quatre ans portant sur 8 708 étudiants sur huit semestres, dotée de la puissance nécessaire pour détecter des effets de 0,05 écart-type, si bien que la même étude explique les conditions organisationnelles qui ont soutenu un programme d'[[conversational-ai|agent conversationnel]] et rapporte des nuls étroitement bornés sur la moyenne générale et la persévérance.
+- Un fil peut aussi perdre la comparaison pour laquelle il avait été recueilli. Dans une enquête appariée menée sur trois campus, 34 membres du personnel et 234 ou 235 étudiants ont répondu à dix items parallèles, puis le texte libre de 33 membres du personnel et de 121 étudiants a été réuni dans une seule analyse thématique. Les notes pouvaient être comparées par rôle ; les récits, non. La divergence entre les deux — le personnel jugeant les détecteurs plus fiables que les étudiants alors qu'aucun des deux rôles n'endossait ces détecteurs dans son texte libre — est restée ininterprétable. L'intégration exige que le [[qualitative-research|fil qualitatif]] porte la variable de regroupement que le fil quantitatif compare ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]).
 
-- **Trianguler un phénomène de politique publique.** Une étude sur l'ajournement de la vie privée des étudiants dans les technologies éducatives associe douze entretiens semidirectifs à un audit documentaire de 48 plateformes noté par deux codeurs pour la fiabilité inter-juges (κ de Cohen moyen = 0,781), utilisant les entretiens pour expliquer pourquoi la vie privée est ajournée et l'audit pour montrer le schéma de divulgation que cet ajournement produit — un dispositif convergent dans lequel aucun fil seul ne pouvait étayer l'affirmation ([[edtech-privacy-deferral-2026|Nair et Greenstadt, 2026)]]).
+- **Trianguler un phénomène de politique publique.** Une étude sur l'ajournement de la vie privée des étudiants dans les technologies éducatives associe douze entretiens semidirectifs à un audit documentaire de 48 plateformes noté par deux codeurs pour la fiabilité inter-juges (κ de Cohen moyen = 0,781), utilisant les entretiens pour expliquer pourquoi la vie privée est ajournée et l'audit pour montrer le schéma de divulgation que cet ajournement produit — un dispositif convergent dans lequel aucun fil seul ne pouvait étayer l'affirmation ([[edtech-privacy-deferral-2026|Nair et Greenstadt, 2026]]).
 
 ## Forces et limites
 

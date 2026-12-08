@@ -1,7 +1,7 @@
 ---
 title: "Éducation musicale"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -11,7 +11,7 @@ audience: [instructors, curriculum designers, faculty developers]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/music-education
-source_updated: "2026-11-16T20:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,9 @@ Les systèmes adaptatifs promettent la boucle que la pratique individuelle ne pe
 
 ## Engagement, motivation et classe
 
-Les études en classe se regroupent autour de la motivation plutôt que de la réussite. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang et Tang (2026)]] ont interrogé 850 étudiants de premier cycle en musique de quatre universités chinoises cinq fois au cours d'un semestre et modélisé l'engagement en classe, le flux et l'intelligence émotionnelle musicale auto-perçue comme des processus de croissance parallèles, ce qui constitue la conception la plus solide du groupe tout en restant auto-déclarée. [[chatgpt-music-education-junior-high-2026|Weng et Chiang (2026)]] ont demandé à 508 élèves taïwanais de collège ce qui façonnait leur attitude envers ChatGPT pour l'apprentissage des paroles, en articulant le Sens, le Sentir, la Pensée, l'Action et le Relationnel du marketing expérientiel avec le [[technology-acceptance-model|modèle d'acceptation de la technologie]]. [[middle-school-genai-steam-interactions-2026|Zhao et Li (2026)]] ont observé douze élèves de troisième dans six groupes collaboratifs au sein de deux modules STIAM, l'un mathématiques et ingénierie, l'autre mathématiques et musique, avec le plus petit échantillon et la seule observation directe de l'usage.
+Les études en classe se regroupent autour de la motivation plutôt que de la réussite. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang et Tang (2026)]] ont interrogé 850 [[undergraduate-education|étudiants de premier cycle]] en musique de quatre universités chinoises cinq fois au cours d'un semestre et modélisé l'engagement en classe, le flux et l'intelligence émotionnelle musicale auto-perçue comme des processus de croissance parallèles, ce qui constitue la conception la plus solide du groupe tout en restant auto-déclarée. [[chatgpt-music-education-junior-high-2026|Weng et Chiang (2026)]] ont demandé à 508 élèves taïwanais de collège ce qui façonnait leur attitude envers ChatGPT pour l'apprentissage des paroles, en articulant le Sens, le Sentir, la Pensée, l'Action et le Relationnel du marketing expérientiel avec le [[technology-acceptance-model|modèle d'acceptation de la technologie]]. [[middle-school-genai-steam-interactions-2026|Zhao et Li (2026)]] ont observé douze élèves de troisième dans six groupes collaboratifs au sein de deux modules STIAM, l'un mathématiques et ingénierie, l'autre mathématiques et musique, avec le plus petit échantillon et la seule observation directe de l'usage.
+
+**Le corpus de preuves est plus petit et plus étroit que le volume des affirmations ne le suggère.** Une revue systématique du domaine a retenu dix études empiriques publiées entre 2020 et 2025, dont neuf jugées de haute qualité au MMAT, concentrées dans des universités chinoises et réparties entre deux questions rarement posées ensemble : l'IA modifie-t-elle l'apprentissage, et les étudiants l'acceptent-ils ([[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]). Presque tous les résultats sont auto-déclarés, et la conclusion de la revue est conditionnelle : des gains apparaissent là où l'outil est apparié à une tâche qui en a besoin. L'acceptation tenait à l'auto-efficacité et à la préparation plutôt qu'à un bénéfice mesuré.
 
 ## Implications pour les éducateurs musicaux
 

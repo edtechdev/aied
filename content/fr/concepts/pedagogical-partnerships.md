@@ -1,7 +1,7 @@
 ---
 title: "Partenariats pédagogiques"
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ L'intersection du partenariat pédagogique et de l'IA est l'un des fils à la cr
 - **Les jeunes comme co-concepteurs de systèmes d'IA.** Des approches de conception participative engagent des étudiants historiquement minorisés comme partenaires de la conception des systèmes d'IA qui affecteront leurs salles de classe, faisant émerger leurs valeurs et leurs engagements [[ethics|éthiques]] ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang, 2025]]).
 - **Les réalités vécues des étudiants comme entrée de conception.** Des cadres comme la pédagogie enchevêtrée éclairent les réalités complexes et « désordonnées » que les étudiants traversent avec l'IA, soutenant que les politiques et les conseils devraient être co-conçus avec les étudiants à la lumière de leurs expériences vécues plutôt qu'imposés d'en haut ([[fawns-entangled-pedagogy-genai-students-2026|Fawns, 2026]]).
 
+- La limite d'un partenariat tient à l'endroit où siège l'autorité d'interprétation, et non à la quantité de voix qu'il admet. Dans l'étude d'une université britannique sur l'IA générative, deux ambassadeurs étudiants formés ont aidé à fixer les objectifs et produit les premiers codes ouverts, ce qui explique pourquoi la frontière de l'évaluation a émergé dans les termes mêmes des étudiants ; le personnel universitaire senior a ensuite mené la passe déductive qui a projeté ces codes sur la [[self-determination-theory|théorie de l'autodétermination]], et c'est cette passe qui a décidé du résultat principal. Le rapport ne donne aucun indice d'accord entre codeurs et aucun cas négatif. Le partenariat a apporté des catégories ancrées et a laissé le cadre au personnel, ce qui est une affirmation plus étroite que la fermeture d'un déficit de voix ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 Ces fils partagent une affirmation centrale : les personnes qui vivront avec l'[[ai-education|IA en éducation]] — les étudiants — doivent être engagées de manière significative dans sa conformation, sous peine que les outils, les politiques et les pratiques qui en résultent ne risquent d'être indignes de confiance, inéquitables ou inefficaces.
 
 ## Relations avec les concepts liés
@@ -93,7 +95,7 @@ Le partenariat pédagogique est apparenté à, mais distinct de, plusieurs conce
 
 ## Thèmes clés de la recherche
 
-- Si et comment le partenariat améliore les [[learning-gains|résultats d'apprentissage]], l'[[student-engagement|engagement étudiant]], la [[motivation|motivation]] et un sentiment d'appartenance.
+- Si et comment le partenariat améliore les [[learning-gains|résultats d'apprentissage]], l'[[student-engagement|engagement étudiant]], la [[motivation|motivation]] et un [[belonging|sentiment d'appartenance]].
 - Les conditions relationnelles — confiance, sécurité psychologique, dialogue, responsabilité partagée — requises pour faire advenir des partenariats et les soutenir.
 - Comment l'IA à la fois permet et complique le partenariat : alors que les étudiants co-conçoivent des outils et des politiques d'IA, et alors que les récits déficitaires autour de l'IA menacent la confiance dont le partenariat dépend.
 - L'équité dans le partenariat : quels étudiants ont le droit de participer, quelles voix sont centrées, et comment les formes à l'échelle de la classe entière ou sélectives répartissent le bénéfice.

@@ -2,7 +2,7 @@
 title: "Notation automatisée de dissertations"
 connected_resources: [moodle-qtype-aitext]
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,7 +11,7 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -29,6 +29,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [bias-mitigation, equity-in-ai-education, automated-assessment, language-learning, educational-measurement, k-12, prompt-engineering, writing-education, ai-literacy, assessment-validity]
 connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-automated-essay-scoring-2026, reflection-level-classification-hungarian-essays-2026, wraft-automated-writing-evaluation-argumentative-2026, automated-essay-scoring-critical-thinking-physics-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, zhang-races-consistent-essay-scoring-llms-2026, ai-scoring-language-bias-physics, choi-anchor-aes-prompting-2025, icle-plus-plus-essay-scoring, llms-do-not-grade-essays-like-humans-2026, psyscore-essay-scoring-zpd-feedback, self-referential-l2-writing-llm-assessment, aiawe-automated-writing-evaluation, automated-scoring-learning-diagnosis-mechanism-2026, llm-essay-scoring-feature-weighting-2026, llm-essay-assessment-framework-reliability-2026, falahat-chatgpt-grading-pharmacy-exams-2026, know-when-to-trust-ai-scoring-reliability-2026, swim-student-writing-simulation-2026, porcaro-ai-grading-benchmark-2026, ribeiro-teachers-writing-analytics-adoption-2026, llm-automated-essay-scoring-prompt-engineering-2026, liu-copilot-essay-rater-ethical-reasoning-2026]
+connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -97,6 +99,10 @@ L'AES se situe à l'intersection de l'[[automated-assessment|évaluation automat
 Les systèmes ouverts font aussi partie de ce tableau : AiAWE note des dissertations argumentatives avec un Gemma-3-27B-it adapté par LoRA, atteignant un QWK de 0.828 et un accord à ±0.5 près de la note humaine sur 90.56% de 360 dissertations d'évaluation — et rapporte que l'échelle du modèle ne prédisait pas de façon fiable la performance en aval sous adaptation LoRA ([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 
 - **« Le modèle interrogé qui s'accorde le mieux est le meilleur notateur de dissertations. »** Sur ASAP 2.0, l'accord publié entre les deux évaluateurs experts est de **κ 0.745**, et aucun estimateur ponctuel d'un modèle interrogé ne l'atteint : les 22 modèles vont de **0.155** à **0.727**, et pour **18** d'entre eux l'intervalle entier se situe en dessous. Un notateur DeBERTa affiné atteint **0.809** et une règle qui compte seulement la longueur de la dissertation atteint **0.636**, au-dessus de **16 des 22** modèles, même si tous les modèles conservaient un accord au-delà de la longueur. [[porcaro-ai-grading-benchmark-2026|La référence à battre est le notateur entraîné, pas le modèle du marché]].
+
+## Preuves récentes
+
+Une étude de mesure de 2026 a inscrit Microsoft Copilot comme évaluateur aux côtés de dix humains sur 100 dissertations de raisonnement éthique. La sévérité de Copilot (+0,73 logit) tombait dans la plage humaine et son échelle de notation était ordonnée, mais l'accord exact avec les paires humaines s'effondrait sur les critères analytiques (B = 0,15, C = 0,19, D = 0,28), alors même que le coefficient alpha augmentait sur ces critères (par exemple de 0,85 à 0,90). Cette scission au niveau des critères plaide pour un usage complémentaire sur les dimensions structurées d'une grille et pour le jugement humain sur les dimensions interprétatives. Voir [[liu-copilot-essay-rater-ethical-reasoning-2026]].
 
 ## Idées fausses courantes
 

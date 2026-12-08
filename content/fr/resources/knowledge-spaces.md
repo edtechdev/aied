@@ -34,7 +34,7 @@ ai_assist:
 
 ## Ce que vous pouvez en faire
 
-Quatre phases organisent les compétences. L'analyse de domaine extrait les items et décompose les objectifs d'apprentissage ; la construction de la structure bâtit la relation de prérequis et énumère les états réalisables, les franges et les parcours d'apprentissage ; l'application couvre l'évaluation adaptative avec BLIM ou PoLIM, la génération de supports personnalisés et la planification de cours juste-à-temps ; la maintenance met la structure à jour quand un programme change. Une compétence de validation vérifie les propriétés mathématiques et pédagogiques avant que la structure soit utilisée. Le projet ancre le pipeline dans la Knowledge Space Theory, la KST fondée sur les compétences, l'analyse formelle de concepts et l'Evidence-Centered Design, avec une bibliographie de plus de 60 références.
+Quatre phases organisent les compétences. L'analyse de domaine extrait les items et décompose les objectifs d'apprentissage ; la construction de la structure bâtit la relation de prérequis et énumère les états réalisables, les franges et les parcours d'apprentissage ; l'application couvre l'évaluation adaptative avec BLIM ou PoLIM, la génération de supports personnalisés et la planification de cours juste-à-temps ; la maintenance met la structure à jour quand un [[curriculum-design|programme]] change. Une compétence de validation vérifie les propriétés mathématiques et pédagogiques avant que la structure soit utilisée. Le projet ancre le pipeline dans la Knowledge Space Theory, la KST fondée sur les compétences, l'analyse formelle de concepts et l'Evidence-Centered Design, avec une bibliographie de plus de 60 références.
 
 ## À qui cela s'adresse
 

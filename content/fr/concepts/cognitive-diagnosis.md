@@ -1,13 +1,13 @@
 ---
 title: "Diagnostic cognitif"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, student-modeling]
 assessment: [assessment, educational-measurement, psychometrically-aware-ai]
 confidence: high
 translation_of: concepts/cognitive-diagnosis
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:37:31-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,7 @@ Alors que le traçage des connaissances estime généralement une maîtrise scal
 - **Un diagnostic ancré dans le langage en lieu et place des plongements d'identifiants.** [[process-grounded-language-cognitive-diagnosis-2026|Liu et al. (2026)]] remplacent les identifiants discrets d'étudiants, d'exercices et de concepts par des schémas de concepts construits par LLM et des preuves ancrées dans le processus, calibrant l'état postérieur de chaque étudiant à partir des registres de réponses. Sur trois jeux de données de [[math-education|mathématiques]] issues de [[online-teaching-and-learning|plateformes]], le cadre atteint 83.51% ACC / 85.37% AUC sur XES3G5M et 87.16% ACC sur MOOC, le gain se concentrant exactement là où les modèles classiques de diagnostic cognitif se dégradent : les nouveaux concepts (+4.60 ACC par rapport à KCD) et les entrées manquantes de la matrice Q (+4.52). Retirer les preuves structurées fait s'effondrer l'exactitude sur MOOC de 87.16% à 78.95%, si bien que l'amélioration vient de la structure dérivée du langage plutôt que de l'échelle du modèle. ([[process-grounded-language-cognitive-diagnosis-2026|Liu et al., 2026]])
 - **Les tâches culturellement contextualisées peuvent précéder l'analyse par l'IA.** [[culturally-embedded-ai-diagnostic-assessment-2026|Anggara et al. (2026)]] ont demandé à 178 collégiens indonésiens de réaliser des tâches ouvertes culturellement contextualisées avant l'analyse des réponses par l'IA ; les diagnostics de l'IA concordaient avec l'évaluation d'experts (ICC = 0,81), tandis que l'ancrage culturel était associé à la performance symbolique en mathématiques (β = 0,42) et à l'engagement (β = 0,37).
 - **La configuration de stratégie peut être diagnostiquée, pas seulement l'état de connaissances.** Cinq dimensions estimées à partir de 36,234 actions dans un jeu de grammaire prédisaient la réussite suivante avec une AUC de 0.826 tout en excluant les comptes d'erreurs courants, et variaient à l'intérieur des étudiants (ICC = 0.14) plutôt qu'entre eux ([[configuration-aware-diagnostic-adaptive-scaffolding-2026|Geoffre et coll. (2026)]]).
+- **Un diagnostic s'entretient, il ne fait pas que s'ajuster.** Les modèles de diagnostic à graphe échangent des messages entre étudiants, exercices et concepts, si bien qu'ajouter un étudiant perturbe les plongements de voisins situés à plusieurs sauts et que des profils de maîtrise établis depuis longtemps dérivent sans aucune nouvelle preuve sur ces étudiants. Un habillage d'[[machine-learning|apprentissage continu]] qui scinde le plongement de chaque nœud en une moitié propre à l'étape et une moitié générique à l'étape, et met à jour sur l'étape la plus récente plutôt que sur tout l'historique, dépasse l'ajustement fin naïf sur l'AUC (0.7108 contre 0.7046 sur ASSIST-17), tandis que le réentraînement complet garde l'avantage sur la qualité du classement (0.6950 contre 0.6702) ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Why it matters
 

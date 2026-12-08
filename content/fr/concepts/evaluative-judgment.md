@@ -1,7 +1,7 @@
 ---
 title: "Jugement évaluatif"
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -28,6 +28,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, ai-education, assessment-validity, feedback, feedback-literacy, formative-assessment, self-assessment, authentic-assessment, academic-integrity, self-regulated-learning, metacognition, critical-thinking, assessment, ai-detection, agency, higher-ed]
 connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026]
+connected_podcasts: [photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -79,7 +81,7 @@ Une couche supplémentaire concerne la *source* d'un jugement, et pas seulement 
 Les travaux sur l'apprentissage [[collaborative-learning|collaboratif]] et sur l'évaluation fournissent des données convergentes montrant que le jugement évaluatif est *apprenable*, *déplaçable* et *concevable* — et que l'IA agit dans les deux sens.
 
 - **L'entraînement par la comparaison le développe de manière mesurable.** Dans une étude de 14 semaines menée auprès de 28 [[teacher-role|enseignants]] en formation initiale, [[ai-internal-feedback-evaluative-judgments|des exemples types forts, moyens et faibles générés par l'IA]] ont servi d'ancrage à une comparaison itérative des brouillons des étudiants avec des points de référence ; le focus d'évaluation s'est étendu des traits superficiels du langage au contenu, à l'organisation et à la cohérence — mais le raisonnement est resté mince, la justification fondée sur les exemples ayant doublé tandis que le raisonnement comparatif le plus sophistiqué demeurait rare. Le jugement peut être étayé jusqu'à exister ; il n'apparaît pas sur commande, et la qualité des points de référence compte.
-- **La conception de la rétroaction décide si l'autonomie survit.** Une expérience de terrain multisite, randomisée par grappes, menée auprès de 1 176 étudiants de première année répartis sur 48 sections, [[genai-feedback-design-multisite-experiment|a comparé quatre conditions de rétroaction]] pour l'argumentation scientifique : pairs seuls, IA générative directe, IA générative réflexive (s'autoévaluer puis critiquer), et hybride (s'autoévaluer + pairs + IA générative). **La condition hybride a produit le plus grand gain en qualité d'argumentation** ; la rétroaction directe par IA générative risquait une appropriation passive — les étudiants externalisant leur jugement évaluatif vers le système — tandis que les conceptions réflexives et hybrides préservaient l'[[agency|autonomie épistémique]] en forçant l'étudiant à évaluer d'abord son propre travail. La conclusion centrale des auteurs est que la valeur éducative de l'IA générative dépend moins de l'accès à l'IA que de la capacité de l'environnement de rétroaction à préserver l'autonomie, le jugement et la propriété du travail pendant la révision.
+- **La conception de la rétroaction décide si l'autonomie survit.** Une expérience de terrain multisite, randomisée par grappes, menée auprès de 1 176 [[undergraduate-education|étudiants de première année]] répartis sur 48 sections, [[genai-feedback-design-multisite-experiment|a comparé quatre conditions de rétroaction]] pour l'argumentation scientifique : pairs seuls, IA générative directe, IA générative réflexive (s'autoévaluer puis critiquer), et hybride (s'autoévaluer + pairs + IA générative). **La condition hybride a produit le plus grand gain en qualité d'argumentation** ; la rétroaction directe par IA générative risquait une appropriation passive — les étudiants externalisant leur jugement évaluatif vers le système — tandis que les conceptions réflexives et hybrides préservaient l'[[agency|autonomie épistémique]] en forçant l'étudiant à évaluer d'abord son propre travail. La conclusion centrale des auteurs est que la valeur éducative de l'IA générative dépend moins de l'accès à l'IA que de la capacité de l'environnement de rétroaction à préserver l'autonomie, le jugement et la propriété du travail pendant la révision.
 
 - **Un outil de rétroaction peut étayer le jugement pendant que les enseignants gardent la part relationnelle.** Avec 21 enseignants du supérieur utilisant PolyFeed, le modèle a mis en évidence des composantes omises (20 des 21 avaient sauté « Atteinte de l'objectif d'apprentissage ») et 12 ont réécrit le texte de ChatGPT, se regroupant autour de la dimension de la relation étudiant-enseignant ([[learner-centered-feedback-ai|Aldino et al. (2026)]]).
 

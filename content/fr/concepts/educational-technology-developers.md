@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "Les développeurs de technologie éducative"
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 translation_of: concepts/educational-technology-developers
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ Le rôle se distingue aussi de ses voisins. Le [[learning-design|conception péd
 
 **Des laboratoires de recherche bâtissant une infrastructure publique.** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] a été construit à l'UC Berkeley comme le premier système de tutorat adaptatif entièrement à code ouvert fondé sur des principes de [[intelligent-tutoring|STI]] : une base de code sous licence MIT assortie d'une bibliothèque d'algèbre sous licence Creative Commons, d'une estimation de maîtrise par [[knowledge-tracing|traçage bayésien des connaissances]], d'une infrastructure de tests A/B et d'une prise en charge de LTI. Sa raison d'exister est une décision de conception — des plates-formes propriétaires avaient cantonné la recherche sur l'[[adaptive-learning|apprentissage adaptatif]] à des systèmes fermés — et sa voie d'élaboration en est une autre : 16 créateurs ont produit un cours d'algèbre de niveau collège en six mois, après 2.27 heures de formation.
 
-**Les bâtisseurs de modèles.** [[learnlm-improving-gemini-learning|Team (2025)]] reformule l'amélioration d'un modèle pour l'apprentissage comme un [[prompt-engineering|suivi d'instructions pédagogiques]] : le comportement est fixé par application au moyen d'instructions système, plutôt que par une définition unique de la [[pedagogy|pédagogie]], et des experts relecteurs l'ont préféré de +31% à GPT-4o et de +13% à Gemini de base. Le point pratique est que la pédagogie est trop dépendante du contexte pour être définie globalement ; la capacité utile est l'adhésion aux instructions qu'un développeur écrit, mesurée par des scénarios au niveau de la conversation plutôt que par des [[benchmark|repères]] à tour unique.
+**Les bâtisseurs de modèles.** [[learnlm-improving-gemini-learning|LearnLM Team (2025)]] reformule l'amélioration d'un modèle pour l'apprentissage comme un [[prompt-engineering|suivi d'instructions pédagogiques]] : le comportement est fixé par application au moyen d'instructions système, plutôt que par une définition unique de la [[pedagogy|pédagogie]], et des experts relecteurs l'ont préféré de +31% à GPT-4o et de +13% à Gemini de base. Le point pratique est que la pédagogie est trop dépendante du contexte pour être définie globalement ; la capacité utile est l'adhésion aux instructions qu'un développeur écrit, mesurée par des scénarios au niveau de la conversation plutôt que par des [[benchmark|repères]] à tour unique.
 
 **Les architectes de modèles de connaissances.** [[ontology-layered-hybrid-knowledge-model-personalized-elearning-2026|Ivanova (2026)]] soutient que l'[[personalized-learning|apprentissage personnalisé]] a besoin de plus qu'une ontologie statique, et propose des systèmes d'ontologies cartographiées, accompagnés de règles et d'analytiques, à la place de l'architecture classique à quatre modèles des STI, ainsi qu'un cadre de réutilisation en huit classes de métadonnées visant à réduire le coût de chaque nouvelle construction.
 
@@ -62,6 +62,8 @@ Le rôle se distingue aussi de ses voisins. Le [[learning-design|conception péd
 **Le socle de données probantes est plus faible qu'il n'y paraît.** [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]] a audité 14 méta-analyses affirmant que l'IA améliore l'éducation et n'a trouvé aucune dont les affirmations étaient justifiées : toutes sauf deux définissaient le traitement comme un outil plutôt que comme une intervention pédagogique, 61% des 59 études primaires examinées présentaient des problèmes de validité, l'hétérogénéité était élevée partout où elle était rapportée, les analyses de modérateurs manquaient de puissance, et le biais de publication n'était jamais évalué de façon valable. Une [[meta-analysis-systematic-review|méta-analyse]] rétractée était encore citée comme faisant autorité par 60% des articles ultérieurs échantillonnés. Pour un développeur, « l'IA améliore l'apprentissage » est une affirmation de catégorie de produit, non un intrant de conception.
 
 **Rapportez l'incertitude et le coût total, et pas seulement l'exactitude.** Pour [[stanbkt-bayesian-knowledge-tracing|StanBKT]], l'inférence bayésienne n'achète rien en prédiction et tout en capacité à dire quels effets étaient crédibles. [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]] rapporte les ablations de recherche documentaire, l'[[llm-training-and-fine-tuning|ajustement]] conscient de la quantification, la VRAM, l'énergie par requête et l'[[hallucination-risk|hallucination]] mesurées au regard de ressources ouvertes retrouvées — avec la mise en garde des auteurs eux-mêmes selon laquelle le système n'est pas un tuteur validé. C'est la discipline d'[[ai-ed-evaluation|évaluation]] qui rend une affirmation de déploiement vérifiable.
+
+**Une moyenne globale peut masquer l'étape où un modèle s'est dégradé.** GRACE enveloppe un socle existant de [[cognitive-diagnosis|diagnostic cognitif]] fondé sur un graphe dans une mise à jour continue : chaque plongement de nœud de 128 dimensions se scinde en une moitié propre à l'étape et une moitié générique, de sorte que le nombre de paramètres et le stockage d'[[learning-analytics|analytique de l'apprentissage]] par entité restent fixes à mesure que de nouveaux étudiants et exercices arrivent. Il a battu l'ajustement fin naïf sur la plupart des paires jeu de données–socle (AUC 0.7108 contre 0.7046 sur ASSIST-17), mais le réentraînement complet l'emportait encore sur la qualité du classement dans la plupart des configurations, et l'oubli moyen signé était négatif partout — GRACE perdait plus d'exactitude sur les étapes antérieures que l'ajustement fin sur ASSIST-17 (AF-ACC −0.2093 contre −0.1654). Livrez des métriques par étape ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## La co-conception avec les enseignants et les apprenants
 

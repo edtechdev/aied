@@ -31,7 +31,7 @@ ai_assist:
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-**Boîte à outils de recherche ES-LLMs** est le dépôt officiel de reproductibilité de l'architecture de [[intelligent-tutoring|tutorat intelligent]] décrite dans [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], qui sépare les décisions pédagogiques de la formulation d'une réponse. Le code est sous licence MIT et organisé comme une boîte à outils de recherche plutôt que comme un tuteur déployable : il contient l'orchestrateur à base de règles et les agents spécialisés, un banc d'essai de sécurité pédagogique à 24 scénarios, un simulateur Monte Carlo avec quatre archétypes d'étudiants synthétiques, un juge multi-LLM doté d'une grille à sept dimensions, et les supports d'évaluation humaine utilisés dans l'article.
+**Boîte à outils de recherche ES-LLMs** est le dépôt officiel de reproductibilité de l'architecture de [[intelligent-tutoring|tutorat intelligent]] décrite dans [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], qui sépare les [[pedagogy|décisions pédagogiques]] de la formulation d'une réponse. Le code est sous licence MIT et organisé comme une boîte à outils de recherche plutôt que comme un tuteur déployable : il contient l'orchestrateur à base de règles et les agents spécialisés, un banc d'essai de [[pedagogical-safety|sécurité pédagogique]] à 24 scénarios, un [[simulation|simulateur]] Monte Carlo avec quatre archétypes d'étudiants synthétiques, un juge multi-LLM doté d'une grille à sept dimensions, et les supports d'évaluation humaine utilisés dans l'article.
 
 ## Ce que vous pouvez en faire
 
@@ -39,7 +39,7 @@ Le dossier `benchmark` contient l'ensemble de sécurité à 24 scénarios, y com
 
 ## À qui cela s'adresse
 
-Aux chercheurs qui veulent reproduire ou contester les comparaisons de l'article, et aux développeurs qui construisent un tuteur [[llm|LLM]] fortement contraint et veulent un exemple concret d'orchestrateur déterministe à une seule étape de rendu. Les concepteurs pédagogiques peuvent lire les règles et les grilles pour voir à quoi ressemble une politique de tutorat [[agentic-ai|multi-agents]] auditable, mais le dépôt n'est pas une application prête pour un cours.
+Aux chercheurs qui veulent reproduire ou contester les comparaisons de l'article, et aux développeurs qui construisent un tuteur [[llm|LLM]] fortement contraint et veulent un exemple concret d'orchestrateur déterministe à une seule étape de rendu. Les concepteurs pédagogiques peuvent lire les règles et les [[rubrics|grilles]] pour voir à quoi ressemble une politique de tutorat [[agentic-ai|multi-agents]] auditable, mais le dépôt n'est pas une application prête pour un cours.
 
 ## Remarques et réserves
 

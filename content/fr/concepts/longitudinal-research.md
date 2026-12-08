@@ -1,14 +1,14 @@
 ---
 title: Recherche longitudinale
 created: "2026-11-12T14:28:00-05:00"
-updated: "2026-11-15T11:54:18-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [longitudinal-research, research-methods-aied, quantitative-research]
 contributors: [editor]
 translation_of: concepts/longitudinal-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -42,7 +42,7 @@ Les études les plus solides établissent moins que leurs étiquettes ne le sugg
 
 ## Changement intra-individuel et différence inter-individuelle
 
-La distinction qui fait le plus de travail est celle entre un trait stable et un état propre à l'occasion. Xu (2026) a mesuré la [[feedback-literacy|littératie de la rétroaction par l'IA]] et l'[[student-engagement|engagement agentique]] chez 480 étudiants de premier cycle chinois à trois reprises, à six semaines d'intervalle, et a utilisé un modèle de panel croisé à intercept aléatoire pour séparer les deux niveaux. La corrélation des traits stables était de r = 0.315 (p < 0.001) ; les chemins croisés intra-individuels racontaient une autre histoire sur le construit qui bougeait en premier. Sans cette séparation, une corrélation transversale entre les deux aurait été rapportée comme preuve d'une relation, et elle aurait été ambiguë : les personnes globalement plus littératiées en rétroaction peuvent aussi être globalement plus engagées, sans que l'une change l'autre.
+La distinction qui fait le plus de travail est celle entre un trait stable et un état propre à l'occasion. Xu (2026) a mesuré la [[feedback-literacy|littératie de la rétroaction par l'IA]] et l'[[student-engagement|engagement agentique]] chez 480 [[undergraduate-education|étudiants de premier cycle]] chinois à trois reprises, à six semaines d'intervalle, et a utilisé un modèle de panel croisé à intercept aléatoire pour séparer les deux niveaux. La corrélation des traits stables était de r = 0.315 (p < 0.001) ; les chemins croisés intra-individuels racontaient une autre histoire sur le construit qui bougeait en premier. Sans cette séparation, une corrélation transversale entre les deux aurait été rapportée comme preuve d'une relation, et elle aurait été ambiguë : les personnes globalement plus littératiées en rétroaction peuvent aussi être globalement plus engagées, sans que l'une change l'autre.
 
 C'est la contribution centrale de la conception. La plupart des questions de cette littérature — la rétroaction par l'IA construit-elle l'engagement, la dépendance érode-t-elle l'autorégulation, l'usage prédit-il le bien-être — sont des questions sur le changement, et une mesure unique ne peut répondre à une question sur le changement, quelle que soit la taille de l'échantillon.
 
@@ -72,6 +72,8 @@ La lecture pratique est qu'un trait mesuré une seule fois aurait masqué le dé
 - **Modèle de courbe de croissance.** Trois vagues ou plus modélisant l'ordonnée à l'origine et la pente. Établit la forme et le rythme du changement, ainsi que la covariation entre processus.
 - **Quasi-expérience longitudinale.** Conditions comparées sur des mesures répétées, comme dans l'étude de neuf semaines de Melanou et coll. auprès de 87 étudiants dans trois conditions d'IA, où les connaissances ont progressé dans tous les groupes (F(1, 50) = 29.8) et où le niveau antérieur modérait le bénéfice. Établit si une condition modifie une trajectoire ; toujours pas d'assignation aléatoire.
 - **Échantillonnage d'expériences et panels de journaux.** Mesures fréquentes in situ ou données de traces. Établit des dynamiques fines ; faible pour les construits exigeant de la réflexion.
+- **Panel d'entretiens répétés, stratifié selon le changement mesuré.** Trois entretiens semi-structurés avec les mêmes 74 enseignants du [[k-12|primaire et du secondaire]] sur deux ans, à 93 % de rétention, avec la qualité d'intégration classée à chaque tour, ont orienté les 104 entretiens des enseignants dont le niveau de pratique avait changé vers l'analyse des besoins satisfaits et les 44 de ceux dont le niveau n'avait pas changé vers les besoins frustrés. Le discours sur les besoins est indexé sur un changement de pratique mesuré plutôt que traité comme une attitude stable, bien que la comparaison porte sur deux ensembles d'entretiens et non sur un test de ce qui a causé quoi. L'auto-déclaration classe l'échantillon plutôt que de servir de résultat, et c'est ce qui rend un panel scolaire de deux ans faisable à cette taille ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+- L'espacement doit être symétrique autant qu'adéquat. Une étude à trois vagues auprès de 54 étudiants de Foundation Year a noté l'argumentation orale à la semaine 1, à la semaine 4 et à la fin d'une intervention de quinze semaines, si bien que la première fenêtre dure trois semaines et la seconde l'essentiel du semestre. Un domaine qui ne bouge qu'entre les notes intermédiaire et finale — la qualité de la réfutation, de 2,25 à 2,58 — ne peut être porté au crédit de la fenêtre plus longue qu'il couvre : le dispositif ne peut pas séparer une compétence qui émerge tard d'une mesure prise tard. Un point médian nominal dans le premier quart d'un semestre construit cette ambiguïté ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ## Les menaces qui mordent dans les études sur l'IA
 

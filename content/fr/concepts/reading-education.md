@@ -11,9 +11,9 @@ audience: [instructors, curriculum designers, researchers]
 level: [primary education, k 12, higher ed]
 confidence: medium
 connected_faqs: [ai-support-reading-comprehension]
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 translation_of: "concepts/reading-education"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-06T01:53:31-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ C'est un résultat de mesure, pas une étude de résultats, et la distinction im
 
 ## Évaluer la lecture
 
-L'évaluation de la lecture est l'endroit où l'IA apparaît le plus souvent comme un outil d'économie de travail. L'étude de cas pratique d'Almirabi a construit l'évaluation motivationnelle de la lecture médiée par l'IA autour de six quiz à choix multiples avec 53 étudiants d'EFL arabophones de premier cycle, passant d'un passage de manuel à des passages générés par l'IA, et d'une passation en ligne non surveillée à un papier surveillé ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Les scores sont passés de 69.4 % au quiz de manuel à une moyenne de cycle de 76.5 %, l'agrégat d'IA étant 4.2 points au-dessus du quiz de manuel une fois les quiz non surveillés exclus. L'auteur est explicite sur le fait que la source du passage, la passation, la surveillance et la séquence n'ont pas été isolées et que la [[motivation|la motivation]] n'a jamais été mesurée, si bien que les données sont compatibles avec un bénéfice motivationnel plutôt qu'une preuve de celui-ci.
+L'évaluation de la lecture est l'endroit où l'IA apparaît le plus souvent comme un outil d'économie de travail. L'étude de cas pratique d'Almirabi a construit l'évaluation motivationnelle de la lecture médiée par l'IA autour de six quiz à choix multiples avec 53 [[undergraduate-education|étudiants d'EFL arabophones de premier cycle]], passant d'un passage de manuel à des passages générés par l'IA, et d'une passation en ligne non surveillée à un papier surveillé ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Les scores sont passés de 69.4 % au quiz de manuel à une moyenne de cycle de 76.5 %, l'agrégat d'IA étant 4.2 points au-dessus du quiz de manuel une fois les quiz non surveillés exclus. L'auteur est explicite sur le fait que la source du passage, la passation, la surveillance et la séquence n'ont pas été isolées et que la [[motivation|la motivation]] n'a jamais été mesurée, si bien que les données sont compatibles avec un bénéfice motivationnel plutôt qu'une preuve de celui-ci.
 
 Une deuxième étude va dans l'autre direction, traitant le retour d'information de l'IA comme un processus centré sur l'étudiant plutôt que comme une commodité de notation. Dans une quasi-expérience de deux mois avec 200 élèves de septième année à Shenzhen, un [[feedback|retour d'information]] soutenu par ChatGPT sur la lecture en chinois a produit un gain de 30.40 points sur une mesure de retour d'information et de 17.95 sur l'orientation vers le retour d'information, contre des baisses dans la classe de retour d'information conventionnel ([[chatgpt-feedback-orientation-chinese-reading-2026|Chen et al., 2026]]). Le mécanisme revendiqué est la [[feedback-literacy|littératie du retour d'information]], pas la compréhension, et la question de l'[[assessment|évaluation]] — si les scores signifient la même chose selon les conditions — reste ouverte.
 
@@ -92,7 +92,11 @@ La veine est riche en mesures et pauvre en résultats. Il existe des instruments
 
 La fluidité au début du primaire est l'exception jusqu'ici : dans une école, les élèves de première et deuxième année qui consignaient au moins 10 minutes par semaine pendant 6 semaines ont surpassé leurs pairs à faible dose (g = 0.56), un contraste de dosage plutôt qu'un essai ([[burns-ai-tutor-reading-growth-2026|Burns et Morton (2026)]]).
 
+Le plus vaste test d'un tuteur de lecture par IA à ce jour est une relation dose-réponse, non un essai contrôlé. En Irlande du Nord, 5 004 élèves de P3, P5, P7 et Year 8 ont utilisé Amira Learning dans 114 écoles. La progression sur la mesure de lecture propre à la plateforme est passée d'une taille d'effet de 0,06 en dessous de 10 minutes par semaine à 0,45 à 30 minutes ou plus. Une comparaison appariée de 778 paires situe l'écart du groupe le plus assidu à 0,25. Seuls 7,03 % des élèves ont atteint la dose prévue, et toutes les mesures provenaient de l'intérieur de la plateforme, si bien que la courbe décrit autant la pratique sur les tâches d'Amira que la progression en lecture ([[afonso-reading-with-ai-northern-ireland-2026|Afonso et Alexander, 2026]]).
+
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes et ses collègues (2026)]] ont testé si un chatbot aide les lecteurs dans une expérience préenregistrée auprès de 344 élèves de Year 10 dans sept écoles secondaires anglaises. Chaque élève lisait deux passages d'histoire avec un LLM, avec la prise de notes, ou avec les deux ; trois jours plus tard, la prise de notes seule dépassait le LLM en rétention littérale (d = 0.44), en compréhension (d = 0.38) et en rappel libre (d = 0.21). LLM + notes regagnait du terrain sur les deux premiers mais pas sur le rappel libre (beta = -0.08, p = .854). Les élèves jugeaient le LLM plus facile, plus utile et plus agréable tout en obtenant des scores plus faibles, et 25,63 % de ceux de la condition combinée copiaient plus de 70 % de sa formulation dans leurs notes.
+
+**La littératie fondamentale précoce est un problème de conception différent.** Un guide Fab AI de 2026 soutient qu'un tuteur de lecture par IA doit connaître la correspondance son-symbole de la langue cible, introduire les sons dans une séquence validée et fournir du texte décodable — des capacités que les outils de lecture généraux et les référentiels existants d'évaluation du tutorat par IA ne testent en grande partie pas ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo et Davidson, 2026]]).
 
 ## Idées fausses courantes
 

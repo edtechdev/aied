@@ -1,7 +1,7 @@
 ---
 title: "Éducation de la petite enfance"
 created: "2026-08-25T13:30:00-04:00"
-updated: "2026-11-15T11:54:54-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, computational-thinking]
 pedagogy: [well-being]
@@ -10,7 +10,7 @@ level: [k 12, preschool]
 confidence: high
 translation_of: concepts/early-childhood-elementary-ai-education
 connected_resources: [ai-guidance-by-age]
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T09:40:58-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -88,6 +88,8 @@ Parce que les jeunes apprenants sont plus vulnérables et moins capables d'autor
 Une comparaison de quatre pays aiguise l'écart curriculaire : les directives nationales de la petite enfance du Japon, de la Corée du Sud et de la Chine ne contiennent aucune référence explicite à la littératie en IA (le plan d'action au niveau de la ville de Shanghai constituant la seule exception, sans spécifier de progressions d'apprentissage), tandis que l'Australie ne montre qu'un alignement limité et inégal — le plus fort pour l'interaction avec les agents d'IA, absent pour la compréhension des relations humain-IA — laissant la littératie en IA à la charge du foyer ([[ai-literacy-ecec-curricula-four-country-2026|Cohrssen et al. (2026)]]).
 
 Une première fenêtre neuro-imagériale sur cette question arrive avec une mise en garde : des enfants de 6–7 ans tenant une conversation parlée de cinq minutes avec ChatGPT dans un scanner IRM ont montré une connectivité au sein des réseaux plus faible que chez les adultes dans les réseaux de contrôle frontopariétal, de saillance et d'attention dorsale, à scores de créativité appariés, et n'ont pas présenté le couplage créativité-connectivité qu'ont montré les adultes. Parce que ces fonctions exécutives sont encore immatures en première année du primaire, les auteurs lisent ce résultat comme pertinent pour le débat sur l'âge minimal — tout en signalant un artefact de cadrage et l'absence d'un groupe témoin sans ChatGPT comme limites à ce qu'il établit ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]).
+
+**Dans les contextes de la petite enfance, l'IA générative est arrivée comme un logiciel de bureau.** Soixante-quinze éducateurs australiens ont décrit un usage de l'[[generative-ai|IA générative]] pour l'administration, la planification et l'évaluation, la communication avec les familles et le développement professionnel, et aucun pendant le temps de contact avec les enfants ([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani et al., 2027]]). Le bénéfice est du temps et un étayage analytique pour la documentation ; le coût s'accumule avec l'étendue, de la vie privée des enfants et d'un ton inauthentique pour un usage à l'aliénation professionnelle et aux inquiétudes de gouvernance des données pour quatre. Une politique sectorielle qui présume un usage en classe viserait la mauvaise porte.
 
 ## Idées fausses courantes
 

@@ -2,7 +2,7 @@
 
 title: "La fracture numérique"
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 connected_resources: [public-ai-libraries]
@@ -10,7 +10,7 @@ foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -30,7 +30,7 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
+connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 ---
 
@@ -96,12 +96,13 @@ L'enseignement scolaire structuré de l'IA est un catalyseur psychologique mais 
 
 - **Cette fracture est peut-être moins profonde que celle de l'internet.** En appariant l'usage d'IA générative de 2025 de chaque pays à l'année internet où l'usage global était comparable, l'écart éducatif était plus faible dans 13 des 16 pays appariables sur 35 ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **Un palier de capacité se niche à l'intérieur de l'accès.** Les enseignants qui payaient eux-mêmes un abonnement mensuel de 20 dollars rapportaient plus d'erreurs et des fonctionnalités restreintes que leurs collègues dotés de comptes institutionnels payants — une fracture dans ce que l'outil peut faire, plutôt que dans sa disponibilité ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+- **Un palier payant achète une meilleure réponse, pas un verdict différent, et un serveur de discussion de cours peut en partager la différence.** Sur les exercices à choix multiples d'un cours de philosophie, ChatGPT-3.5, gratuit tout du long, a obtenu de C- à C+, tandis que ChatGPT-4 a obtenu de A- à A sur trois trimestres, un écart de 16.25 points dans le trimestre le plus resserré. Parce qu'une réponse publiée sert tous les inscrits à partir d'un seul abonnement, la fracture de l'accès payant borne ce qu'un étudiant peut produire seul plutôt que ce qu'une cohorte peut remettre ([[summative-assessment|évaluation sommative]]) ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
 
 [[kreutz-media-repertoires-2026|Kreutz (2026)]] reformule le troisième niveau comme une propriété de la structure du répertoire : la fracture liée à l'IA est l'inégalité des possibilités de construire un répertoire médiatique lié à l'apprentissage, dans lequel l'IA générative se combine à des manuels, à des sources spécialisées et à un soutien social pour la vérification, plutôt qu'une affaire d'accès ou de compétence seule.
 
 ## Connexions aux concepts associés
 
-La fracture numérique est une préoccupation centrale de la recherche sur l'[[equity-in-ai-education|équité en IA]], étroitement liée à l'[[ai-literacy|littératie en IA]] (positionnée comme un mécanisme central pour traiter les barrières structurelles), à l'[[ethics|éthique]] et à l'[[bias-mitigation|atténuation des biais]] (puisque le biais algorithmique affecte de manière disproportionnée les groupes marginalisés). Elle se rattache à l'[[ai-education|IA en éducation]] et à l'[[higher-ed|enseignement supérieur]] comme cadres où se manifestent les écarts d'accès et de capacité, et se rapporte à l'[[student-experience|expérience étudiante]] en ce qu'elle détermine qui peut participer de manière significative à un apprentissage façonné par l'IA.
+La fracture numérique est une préoccupation centrale de la recherche sur l'[[equity-in-ai-education|équité en IA]], étroitement liée à l'[[ai-literacy|littératie en IA]] (positionnée comme un mécanisme central pour traiter les barrières structurelles), à l'[[ethics|éthique]] et à l'[[bias-mitigation|atténuation des biais]] (puisque le biais algorithmique affecte de manière disproportionnée les groupes marginalisés). Elle se rattache à l'[[ai-education|IA en éducation]] et à l'[[higher-ed|enseignement supérieur]] comme cadres où se manifestent les écarts d'accès et de capacité, et se rapporte à l'[[student-experience|expérience étudiante]] en ce qu'elle détermine qui peut participer de manière significative à un apprentissage façonné par l'IA. La scolarisation rurale et éloignée est un contexte où ces écarts se cumulent ; voir l'[[rural-education|éducation rurale]].
 
 ## Implications pour la pratique
 

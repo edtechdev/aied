@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ Trois niveaux distincts de perte reviennent dans ces études, et ils sont souven
 **Individuel.** La personne ne peut plus faire sans aide ce qu'elle savait faire auparavant, ou ne l'a jamais appris. Les preuves directes ici sont expérimentales et récentes.
 
 **Rôle.** Un emploi est reclassé de sorte que les parties exigeant du jugement passent à la machine et que la personne garde le résidu. Dans la [[professional-training|formation professionnelle]] et l'[[vocational-education|enseignement professionnel]], la perte n'est pas un oubli mais un changement de ce que le rôle pratique au quotidien.
+
+Les universitaires décrivent le niveau du rôle de l'intérieur. Dans une enquête à questions ouvertes auprès des 205 membres du personnel d'une école de gestion britannique, 43 répondants conservaient l'interprétation, la contextualisation et la paternité finale de leurs propres cas tout en déléguant la rédaction, le résumé et l'écriture des questions. Ils nommaient la perte comme cognitive plutôt que rédactionnelle : résumer supprime la lecture par laquelle le jugement disciplinaire se maintient, et un usage habituel découragerait la réflexion dont le travail dépend ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang et Christopoulou, 2026]]). Il s'agit d'un auto-rapport d'une perte crainte plutôt qu'observée, ce qui localise la pratique que les répondants s'attendent à cesser de pratiquer. Au niveau du rôle, la perte peut aussi apparaître comme un aplatissement : dans une enquête auprès de 904 enseignants universitaires chinois, l'usage fréquent de l'IA générative affaiblissait le lien entre la techno-efficacité et le façonnage cognitif qui prédisait l'innovation pédagogique ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie et Zhao, 2026]]).
 
 **Profession.** Les juniors sautent la lutte qui produisait autrefois l'expertise senior, si bien que le stock de personnes capables de vérifier la machine s'amincit dans le champ. C'est un problème d'action collective, pas une défaillance personnelle.
 
@@ -93,7 +95,7 @@ L'outil ne fixe pas la direction ; le mode d'interaction le fait. Dans une enqu�
 
 Deux mécanismes sont testables plutôt qu'aspirationnels. Rendre la conséquence visible avant chaque choix a réduit le délestage et élevé la réussite ultérieure sans aide, ce qui transforme la décision elle-même en leçon. Exiger une demande spécifique est l'autre : [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] n'intervient que lorsqu'une question est trop vague, et définit la [[help-seeking|recherche d'aide]] ciblée par la composante de connaissance dont un étudiant a besoin et le type d'étayage qu'il souhaite.
 
-Une mise en garde a sa place ici. [[hahn-ai-worked-examples-physics-undergraduate-2026|Un exemple travaillé intelligent fourni par agent conversationnel]] dans un cours de premier cycle en électrodynamique n'a produit aucun avantage d'apprentissage sur un exemple statique ; seule l'utilisabilité a augmenté. « Soutenu par l'IA » n'est pas en soi l'ingrédient actif.
+Une mise en garde a sa place ici. [[hahn-ai-worked-examples-physics-undergraduate-2026|Un exemple travaillé intelligent fourni par agent conversationnel]] dans un cours d'[[undergraduate-education|premier cycle]] en électrodynamique n'a produit aucun avantage d'apprentissage sur un exemple statique ; seule l'utilisabilité a augmenté. « Soutenu par l'IA » n'est pas en soi l'ingrédient actif.
 
 ## Bien utiliser l'IA est une compétence qui doit s'enseigner
 

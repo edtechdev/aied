@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 translation_of: "concepts/metaphors-and-analogies"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ Les étudiants montrent une amplitude semblable. [[genai-professionalization-met
 
 Le constat transversal est que la métaphore est un diagnostic de l'attente. Un étudiant qui appelle un LLM un oracle n'emploie pas simplement un mot coloré. L'étiquette prédit ce que l'étudiant fera lorsque le modèle se trompe, et ce que l'étudiant croira au sujet de la vérification. Un membre du corps professoral qui l'appelle un moteur de recherche n'est pas simplement imprécis. L'étiquette prédit ce qu'il demandera aux étudiants d'en faire. C'est pourquoi les programmes de [[educational-development|développement pédagogique]] peuvent recourir à l'élicitation de métaphores avant de redessiner une politique ou une évaluation, et pourquoi l'[[engineering-education|formation en ingénierie]] et l'[[cs-education|enseignement de l'informatique]] ont besoin de [[discipline-specific-aied|conversations propres à chaque discipline]] plutôt que d'une définition unique à l'échelle de l'établissement.
 
-[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] a poussé la métaphore de l'assistant jusqu'au plan de cours : 72 étudiants de premier cycle ont engagé un assistant nommé, rédigé sa fiche de poste et son périmètre de travail. Ce cadrage a changé la question que se posaient les étudiants, passant du point de savoir si l'usage de l'IA était permis à celui de savoir si une tâche entrait dans le travail qu'ils avaient défini. Chaque liste de périmètre excluait le copier-coller non divulgué et les devoirs déjà complétés, tandis que 81 % des étudiants engageaient l'assistant pour des questions d'entraînement et de la relecture.
+[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] a poussé la métaphore de l'assistant jusqu'au plan de cours : 72 [[undergraduate-education|étudiants de premier cycle]] ont engagé un assistant nommé, rédigé sa fiche de poste et son périmètre de travail. Ce cadrage a changé la question que se posaient les étudiants, passant du point de savoir si l'usage de l'IA était permis à celui de savoir si une tâche entrait dans le travail qu'ils avaient défini. Chaque liste de périmètre excluait le copier-coller non divulgué et les devoirs déjà complétés, tandis que 81 % des étudiants engageaient l'assistant pour des questions d'entraînement et de la relecture.
 
 Un courant [[philosophy-of-ai-in-education|philosophique]] pousse la métaphore dans une autre direction : [[daoism-ai-education-philosophy-2026|Xie (2026)]] propose « Zhenren » comme contre-idéal de l'apprenant géré par algorithme, et traite cette image comme un moyen de débattre des finalités éducatives plutôt que d'expliquer un processus technique.
 

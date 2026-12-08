@@ -1,7 +1,7 @@
 ---
 title: "Évaluation de l'IA en éducation"
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [benchmark]
 translation_of: concepts/ai-ed-evaluation
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -122,6 +122,7 @@ Des référentiels conditionnés au contexte sont nécessaires : [[zhang-tutormo
 - **Ancrer les suites d'évaluation sur l'apprentissage mesuré, et non sur des substituts.** Les référentiels de capacité d'enseignement, les barèmes de pédagogie conversationnelle et la latence des tuteurs devraient être validés par rapport aux gains d'apprentissage réels plutôt que traités comme des substituts, et la latence est elle-même un axe d'évaluation car elle détermine si les étudiants s'engagent ou non ([[studentbench-ai-human-tutoring-gre-2026|Northcutt et al. (2026)]]).
 - **Une cartographie bibliométrique peut révéler ce qu'une culture d'évaluation récompense.** Sur 1,403 publications en éducation médicale, les travaux les plus cités mesuraient la capacité des modèles, surtout la performance de ChatGPT aux examens d'autorisation d'exercice, tandis que la recherche sur la [[governance|gouvernance]] restait en retrait ; les auteurs appellent donc à une évaluation empirique des cadres de gouvernance plutôt qu'à davantage de tests de capacité ([[sriram-ethical-ai-medical-education-bibliometric-2026|Sriram et al. (2026)]]).
 - **Les évaluations fondées sur le jugement d'experts ont besoin de leur propre comptabilité de fiabilité.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] ont fait noter par 25 experts appariés au domaine 92 [[video-education|vidéos de cours]] générées, selon un barème ancré sur « la qualité d'un cours [[online-teaching-and-learning|MOOC]] standard », jugeant 87% au niveau ou au-dessus du seuil (moyenne 3.42 sur 5). Chaque vidéo n'a été notée qu'une seule fois par un seul évaluateur (k = 1) ; la conception répartit donc le panel sur l'ensemble des vidéos au prix d'une statistique d'accord inter-évaluateurs. Un modèle à intercepts aléatoires a attribué environ 35% de la variance résiduelle à l'évaluateur (ICC = 0.35), et l'article rapporte des intervalles groupés par évaluateur plutôt qu'un chiffre de précision unique. Une évaluation fondée sur le jugement d'experts n'est aussi solide que l'analyse de fiabilité qu'elle publie.
+- Un panel peut aussi s'accorder en refusant de juger. Trois membres du personnel académique d'un établissement tertiaire néo-zélandais ont noté huit classifications de tâches d'enseignement pour un cadre, produisant un accord global de 83,33 % et un kappa de Fleiss de 0,73. Le calcul à marges fixes a compté leur « ni d'accord ni pas d'accord » partagé sur les échelons communs du cadre comme un consensus, si bien que le point de jonction non résolu a relevé la statistique au lieu de l'abaisser. Avec trois évaluateurs, l'intervalle à 95 % va de 0,41 à 1,00, couvrant un accord modéré à quasi parfait ; le chiffre établit donc que les catégories étaient lisibles, non que la classification est correcte ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
 
 ## Idées fausses courantes
 

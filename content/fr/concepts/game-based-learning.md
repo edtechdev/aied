@@ -1,13 +1,13 @@
 ---
 title: "Apprentissage par le jeu"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/game-based-learning
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,7 @@ Le GBL s'appuie sur les théories de la [[motivation|la motivation]], de l'[[stu
 - **Agents [[conversational-ai|conversationnels]] d'IA dans les jeux de simulation :** Wenzel, Geiger et Liening (2026) dérivent le cadre CAIS-GBL — quatre principes de conception et quinze caractéristiques de conception pour les agents conversationnels d'IA dans l'apprentissage par le jeu numérique — de méta-exigences théoriques couvrant l'engagement cognitif, motivationnel, [[affective-computing|affectif]] et [[sociocultural-learning|socioculturel]], avec une posture d'[[equity-in-ai-education|équité]] dès la conception. Leur agent instancié (Lara), dans un jeu de simulation d'entreprise, a été positivement accueilli pour la présence cognitive et [[community-of-inquiry|sociale]] et pour le soutien à l'[[self-regulated-learning|apprentissage autorégulé]], comblant le manque fréquent de rétroaction [[formative-assessment|formatif]] et de réflexion structurée dans les jeux de simulation.
 
 - **Efficacité de l'IA appliquée au GBL :** une [[meta-analysis-systematic-review|méta-analyse]] portant sur 55 études d'apprentissage par le jeu assisté par IA fait état de gains en connaissances, en motivation intrinsèque et en engagement affectif, mais seulement 4 études (7%) franchissaient sa barre de haute qualité et seulement 4 (7%) étaient des [[rct|ECR]] ([[ai-game-based-learning-systematic-review-2026|Kaşarcı et Yurt, 2026]]). L'efficacité tenait à l'alignement du mécanisme d'IA sur une [[learning-theories|théorie de l'apprentissage]] explicite.
+- **Les modèles appris bouclent rarement la boucle, et l'essai propre était nul.** Une revue PRISMA de 49 études sur l'apprentissage automatique dans les jeux a constaté que la plupart des modèles ne font que prédire le jeu — cinq sur 31 étaient validés au niveau de l'apprenant, deux employaient une politique apprise — et son plus grand essai randomisé a fait progresser l'avancement dans le jeu (5,60 contre 4,49 niveaux) sans améliorer les gains d'apprentissage (6,60 contre 6,87 points, p = 0,67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda et al., 2026]]).
 - **L'[[generative-ai|IAG]] comme auteur du jeu, non comme joueur :** [[xie-genai-mystery-game-legal-education-2026|Xie et coll. (2026)]] ont fait rédiger par un modèle sept personnages et le matériau narratif d'un jeu de rôle d'enquête hors ligne, et le jeu a ensuite battu le cours magistral du même enseignant dans un essai randomisé de 42 participants par bras (*η*² partiel = 0.566). Les étudiants n'ont jamais utilisé l'IA : l'effet appartient donc au format.
 
 - **Les étudiants comme concepteurs de jeux plutôt que comme joueurs :** [[karampa-students-game-designers-ai-literacy-2026|Karampa et coll. (2026)]] ont fait concevoir à 22 élèves du primaire de 8 à 12 ans un jeu de plateau d'évasion augmenté sur la désinformation, en empilant l'[[project-based-learning|apprentissage par projet]], la [[design-thinking|pensée design]] et le cadre d'escape room Room2Educ8. La [[ai-literacy|littératie en IA]] composite sur un questionnaire DigComp 3.0 de 20 items est passée de 3.684 à 4.309 sur une échelle en 5 points, t(21) = −21.086, p < .001, les cinq domaines de compétence progressant. La classe a produit 11 propositions avec des invites d'IA et les a fusionnées en un seul jeu constructible. [[self-report-measures|Auto-déclaration]], une seule classe, et aucun groupe témoin.

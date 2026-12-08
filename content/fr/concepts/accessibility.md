@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Accessibilité
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]
 type: concept
 foundations: [learning-design]
@@ -10,7 +10,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 level: [special education]
 confidence: high
 translation_of: concepts/accessibility
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -90,4 +90,4 @@ Une vidéo dotée de sous-titres exacts et d'une transcription correctement bali
 - **« Une fonctionnalité d'accessibilité qui a l'air moins bonne est moins bonne. »** Les superpositions de Stripe **dégradaient le plus l'extraction (+35,9 % d'erreurs de caractères, +38,3 % d'erreurs de mots)**, alors que **quatre experts en typographie et en design jugeaient les rayures verticales lisibles**, tandis que les motifs diagonaux échouaient. La lisibilité machine et la lisibilité humaine sont des mesures distinctes, et optimiser l'une peut nuire à l'autre. Les affirmations d'accessibilité doivent préciser à quel lecteur elles s'adressent.
 - **« Accessibilité signifie aménagement. »** Une revue de cadrage de **40 études** sur les technologies d'assistance numériques pour les étudiants neurodivergents a trouvé que **28 faisaient d'un diagnostic formel une condition de participation**. C'est un modèle conditionné au diagnostic, qui exclut tout apprenant ayant des besoins sans étiquette — l'inverse de la conception universelle.
 - **« Des effets moyens tranchent la question. »** [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]] méta-analysent **29 études** et trouvent un effet positif moyen, réel et qui ne dit rien sur quel outil pour quel besoin. La moyenne d'interventions hétérogènes n'est pas une recommandation.
-- **« La rapidité et l'immédiateté sont des commodités. »** Dans une étude de cas qualitative portant sur **21 étudiants de premier cycle malvoyants** de trois universités palestiniennes, les apprenants ont présenté l'immédiateté comme une **exigence d'accessibilité fondamentale plutôt qu'une commodité**. Ce qui ressemble de l'extérieur à un agrément est une condition préalable à la participation.
+- **« La rapidité et l'immédiateté sont des commodités. »** Dans une étude de cas qualitative portant sur **21 [[undergraduate-education|étudiants de premier cycle]] malvoyants** de trois universités palestiniennes, les apprenants ont présenté l'immédiateté comme une **exigence d'accessibilité fondamentale plutôt qu'une commodité**. Ce qui ressemble de l'extérieur à un agrément est une condition préalable à la participation.

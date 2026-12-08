@@ -1,7 +1,7 @@
 ---
 title: "Enseignement des professions"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: medium
 audience: [instructors, administrators, curriculum designers]
 translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ C'est cette structure qui détermine comment l'IA générative arrive. Dans une 
 Chaque profession ici certifie un jugement qui ne peut être externalisé, et chacune doit désormais prouver que le jugement a été exercé. Trois réponses reviennent. La première consiste à rapprocher la preuve de la pratique : stations OSCE, validation clinique, critique de studio, séances d'enseignement. La seconde consiste à surveiller le candidat plutôt que l'artefact, ce à quoi servent la surveillance à distance et l'invigilation, et ce que la littérature infirmière chiffre en surveillance et en équité. La troisième consiste à changer ce que demande le seuil, suivant l'argument de [[assessment-validity|validité]] selon lequel un test du mauvais construit est pire qu'un test difficile du bon.
 
 Les professions ont un avantage qui manque aux disciplines : un organe externe à qui demander de redéfinir le seuil. Elles ont aussi le risque correspondant, que le seuil bouge plus lentement que l'outil. L'étude italienne sur les examens juridiques est le cas le plus clair d'une profession mesurant son propre seuil contre un modèle plutôt que d'en débattre.
+
+**Dans certaines professions, le rapport est la pièce à conviction.** La formation en sciences forensiques porte une contrainte probatoire que la plupart des disciplines ne connaissent pas : le compte rendu écrit d'une reconstruction est lui-même le produit du travail, de sorte qu'un document fluide est une affirmation sur les preuves plutôt qu'un brouillon ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall et Preece, 2026]]). Les auteurs soutiennent que cela rend les faiblesses de l'IA générative plus aiguës et ses usages plus étroits dans les programmes forensiques que dans l'enseignement supérieur général, et que la justification de la méthode et la détection des failles sont les compétences qui survivent à un système capable de produire une prose acceptable. L'article est une revue, non un essai contrôlé.
 
 ## Implications pour les programmes professionnels
 

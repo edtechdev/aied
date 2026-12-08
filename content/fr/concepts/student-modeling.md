@@ -1,13 +1,13 @@
 ---
 title: "La modélisation de l'apprenant et l'enseignement adaptatif"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
-connected_concepts: [learners, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
+connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
 ---
 
@@ -98,7 +98,9 @@ Les signaux physiologiques et oculaires élargissent la base de modélisation : 
 Les idées fausses cachées révèlent le même échec par l'autre versant : [[correct-answer-trap-misconceptions|Imran et Bulathwela (2026)]] ont constaté qu'un classificateur affiné repérait 57.4% des réponses correctes obtenues par un raisonnement erroné, et qu'à une prévalence de 1.6%, même un modèle de raisonnement précis à 83.6% laissait 8 fausses alertes par détection — ainsi, les signaux de maîtrise fondés sur l'exactitude sont à la fois incomplets et coûteux à réparer.
 
 **La manière dont un modèle est validé est elle-même une question de validité.** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan et Carvalho (2025)]] montrent que des modèles de l'apprenant populaires (BKT, BKT avec oubli, AFM) semblent capter l'apprentissage humain seulement lorsqu'ils sont ajustés rétroactivement sur un jeu de données complet couvrant plusieurs sessions ; sous une validation croisée fondée sur le temps (en avance) — prédisant une session future à partir des sessions antérieures, comme ces modèles sont réellement déployés — ils surestiment la performance, manquent l'[[retrieval-spacing-interleaving|effet d'espacement]] et classent mal les conditions de pratique. Les modèles augmentés de l'oubli et ceux sans oubli ayant performé à peu près également d'une session à l'autre, les auteurs concluent que l'oubli est souvent absorbé dans les paramètres de l'apprenant plutôt que véritablement représenté. La leçon pour la famille est qu'une représentation fidèle de l'apprenant doit être validée de la manière dont elle est utilisée — et que confondre la performance du moment avec la rétention à long terme produit des modèles qui semblent exacts tout en dénaturant les apprenants.
-[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi et Robb (2026)]] montrent le même échec du côté du classificateur : inférer des dimensions de style d'apprentissage à partir des dialogues de résolution de [[problem-solving|problèmes]] de 153 étudiants de premier cycle paraissait modérément exact jusqu'à ce que le rappel par classe révèle une prédiction de l'étiquette dominante, les apprenants de type Intuitif et Global étant systématiquement sous-identifiés et les exemples few-shot amplifiant parfois le biais de la classe majoritaire.
+[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi et Robb (2026)]] montrent le même échec du côté du classificateur : inférer des dimensions de style d'apprentissage à partir des dialogues de résolution de [[problem-solving|problèmes]] de 153 [[undergraduate-education|étudiants de premier cycle]] paraissait modérément exact jusqu'à ce que le rappel par classe révèle une prédiction de l'étiquette dominante, les apprenants de type Intuitif et Global étant systématiquement sous-identifiés et les exemples few-shot amplifiant parfois le biais de la classe majoritaire.
+
+**Une mise à jour peut réviser un apprenant sur lequel rien de nouveau n'a été appris.** Lorsque les étudiants, les exercices et les concepts partagent un même graphe à passage de messages, l'inscription d'un étudiant au rafraîchissement suivant perturbe les plongements de voisins situés plusieurs sauts plus loin, si bien que le profil d'un étudiant qui revient change sans nouvelle preuve le concernant. Une enveloppe d'apprentissage continu autour de trois modèles de base de [[cognitive-diagnosis|diagnostic cognitif]] sur graphe bat l'ajustement fin naïf dans la plupart des configurations, et pourtant l'oubli reste négatif pour chaque paire et, sur ASSIST-17 avec SeGCD, l'enveloppe oubliait plus que l'ajustement fin (AF-ACC −0,2093 contre −0,1654), si bien que seule une restitution par cohorte montre quels apprenants ont bougé ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et coll., 2026]]).
 
 ## La modélisation à l'ère des LLM
 
@@ -117,6 +119,12 @@ Un estimateur en boîte noire peut aussi être distillé en un petit modèle aut
 ## Connexions avec d'autres concepts
 
 La modélisation de l'apprenant et l'enseignement adaptatif alimentent les [[learning-analytics|analytiques de l'apprentissage]] ([[visualization|tableaux de bord]] et interventions), l'[[formative-assessment|évaluation formative]] (évaluation fondée sur les analytiques) et la [[feedback|rétroaction]] (ce que le système dit à l'apprenant). Ils se relient à l'[[ai-education|IA en éducation]] comme fil central de l'IA pour l'éducation.
+
+## Le vocabulaire du jumeau numérique
+
+Appeler un modèle d'étudiant un **jumeau numérique** est devenu courant, et la métaphore porte une idée utile et une fausse. Utile : un modèle peut être maintenu à jour à partir de données vivantes et exécuté vers l'avant, ce dont les [[simulating-students|étudiants simulés]] ont besoin pour se comporter comme un apprenant particulier plutôt que comme un apprenant moyen. Fausse : le jumeau d'un banc de laboratoire reflète exactement l'état d'un système physique, et aucun modèle d'étudiant ne le fait — il infère, avec erreur, à partir de preuves éparses.
+
+Le terme vaut donc d'être conservé pour l'équipement et pour les [[virtual-labs|laboratoires virtuels et distants]], et d'être remplacé par « modèle » lorsque le sujet est une personne. Le jumeau d'un apprenant ne peut pas être calibré contre une vérité terrain comme celui d'une machine.
 
 ## Idées fausses courantes
 

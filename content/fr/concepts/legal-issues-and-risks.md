@@ -1,7 +1,7 @@
 ---
 title: "Questions juridiques et risques"
 created: "2026-09-18T05:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [academic-integrity, reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring]
@@ -14,7 +14,7 @@ audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-issues-and-risks
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Le droit d'auteur est l'autre question juridique de ce territoire, et elle va da
 
 ### Au-delà de la porte du campus
 
-Pour les programmes professionnels, l'exposition ne s'arrête pas à l'obtention du diplôme. Gutowski et Hurley rapportent que les règles de déontologie professionnelle liant les juristes en exercice — le devoir de compétence technologique, la confidentialité, la supervision des personnes utilisant les outils, la franchise envers le tribunal — s'attachent déjà à l'usage de l'IA, et qu'une autorité [[hallucination-risk|hallucinée]] a entraîné des sanctions pour des praticiens ayant déposé des affaires fabriquées. La même logique de transfert s'applique partout où une licence, un enregistrement ou un devoir légal suit le diplômé, ce qui explique pourquoi les pages disciplinaires de l'[[legal-education|enseignement du droit]] et des [[medical-education|professions de santé]] se situent à côté de celle-ci.
+Pour les [[professions-education|programmes professionnels]], l'exposition ne s'arrête pas à l'obtention du diplôme. Gutowski et Hurley rapportent que les règles de déontologie professionnelle liant les juristes en exercice — le devoir de compétence technologique, la confidentialité, la supervision des personnes utilisant les outils, la franchise envers le tribunal — s'attachent déjà à l'usage de l'IA, et qu'une autorité [[hallucination-risk|hallucinée]] a entraîné des sanctions pour des praticiens ayant déposé des affaires fabriquées. La même logique de transfert s'applique partout où une licence, un enregistrement ou un devoir légal suit le diplômé, ce qui explique pourquoi les pages disciplinaires de l'[[legal-education|enseignement du droit]] et des [[medical-education|professions de santé]] se situent à côté de celle-ci.
 
 ## Questions ouvertes
 

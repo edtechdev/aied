@@ -1,7 +1,7 @@
 ---
 title: "La manière dont l'usage de l'IA est présenté aux étudiants"
 created: "2026-08-19T08:05:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-18T16:50:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -67,6 +67,8 @@ Parce que la seule conscience des règles ne modifie pas le comportement, un cad
 
 Le levier de cadrage le plus direct est de fournir la *raison* d'une limite, tâche par tâche, rédigée comme si l'on s'adressait aux étudiants (« vous devrez… », « nous… »). L'étude de cas de conception de [[mccorkle-aligned-genai-course-policy-2025|McCorkle (2025)]] documente le mécanisme : après que des conversations tenues pendant les heures de bureau eurent révélé que les étudiants qui avaient lu une interdiction ne croyaient pas qu'elle s'appliquait à eux, elle a reconstruit la politique de sorte que chaque usage autorisé ou non de l'IA générative fût justifié par l'[[assessment|évaluation]] précise qu'il protège — par exemple, l'aide de l'IA générative pour les objectifs d'apprentissage n'est pas autorisée parce que « j'évalue votre capacité à rédiger des objectifs d'apprentissage spécifiques, mesurables et à un niveau approprié » — et a délivré cette justification à la fois dans le plan de cours et sous forme de rappels au moment opportun, à l'intérieur des consignes de travaux. Un cadrage par la justification est un geste d'[[equity-in-ai-education|équité]] autant qu'un geste de persuasion : il présuppose moins de connaissances partagées sur la paternité de l'œuvre, l'originalité et l'attribution, et il transforme la politique en un dialogue plutôt qu'en un verdict ([[academic-integrity|intégrité académique]]).
 
+Les étudiants traitent le précédent comme la règle. Sur sept entretiens et 331 commentaires libres recueillis dans une université, la règle contraignante était décrite comme celle du département et de l'enseignant individuel, la [[educational-policy-ai|consigne universitaire]] ne servant que de contexte, et les auteurs qualifient de superficielle la maîtrise qu'en ont les participants : beaucoup la survolaient ou la supposaient, et plusieurs confondaient les règles sur l'IA générative avec les règles générales d'intégrité. La question opératoire devenait « est-ce autorisé ici », à laquelle on répondait à partir de ce qu'un correcteur avait déjà accepté, et les étudiants demandaient des cas plutôt que de la prose — « il leur faut juste des exemples pour qu'ils sachent. Bon. Genre, qu'est-ce qui est juste et qu'est-ce qui ne l'est pas ? » Des [[worked-examples|exemples travaillés]] par devoir portent donc le cadrage ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
+
 ### Transformer l'anxiété et l'incertitude en compétence évaluative
 
 Une étude [[mixed-methods-research|à méthodes mixtes]] sur l'[[writing-education|écriture]] académique a montré que l'[[anxiety-and-stress|anxiété liée à l'IA]] n'est pas simplement un obstacle : les étudiants qui s'inquiétaient de l'exactitude et du plagiat étaient *plus* susceptibles de vérifier, recouper et réviser les productions de l'IA que de les accepter sans examen critique. L'étude conçoit la [[ai-literacy|littératie en IA]] moins comme une acceptation que comme une **compétence régulatrice** — la capacité de questionner les productions, de réviser de manière sélective et de maintenir la responsabilité de la paternité de l'œuvre.([[ai-anxiety-strategic-regulation-writing-2026|Kim, 2026]]) Présenter l'usage de l'IA aux étudiants consiste donc à canaliser l'anxiété productive vers l'évaluation, et non à la réprimer.
@@ -74,6 +76,10 @@ Une étude [[mixed-methods-research|à méthodes mixtes]] sur l'[[writing-educat
 ### Employer des messages ciblés pour façonner des comportements spécifiques
 
 Des messages courts et bien conçus peuvent changer le comportement. Un **message d'inoculation** au sujet de la faillibilité de ChatGPT a accru les intentions des étudiants de vérifier les informations fournies par l'IA ainsi que leur comportement de vérification effectif.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) De même, le simple fait d'avertir les étudiants de la faillibilité de l'IA a accru la [[help-seeking|recherche d'aide]] dans un système d'[[intelligent-tutoring|tutorat intelligent]] — un cadrage de *prudence calibrée* plutôt que de méfiance généralisée.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Ces travaux pointent vers un principe général : présenter honnêtement les limites de l'outil, et les étudiants calibrent leur comportement en conséquence, au lieu de trop s'y fier ou de le rejeter.
+
+Un rappel de deux phrases suffit à changer ce que les étudiants demandent, et le changement survit au cours. Dans un essai randomisé d'un semestre auprès de 1 024 étudiants de première année en programmation, le seul fait de lire que l'IA générative devait agir comme un tuteur plutôt que comme une source de réponses — sans exercice, sans rétroaction, sans séance de renforcement — a relevé les sollicitations orientées vers l'apprentissage de 8 points de pourcentage immédiatement et de 6 à l'examen de fin de semestre, six semaines plus tard. Le gain se situait exactement dans les composantes que le message nomme : les garde-fous ont progressé de 21,7 points et le protocole de tutorat de 22,3, tandis que les quatre autres composantes n'ont guère bougé ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
+
+L'étude borne aussi son affirmation. Enseigner explicitement les six composantes a rapporté 39 à 51 points, et aucune des quatre conditions ne différait sur les scores de l'examen final : un message de cadrage est donc un plancher durable pour la manière dont les étudiants interrogent l'outil, et non une voie vers la réussite. Ce qu'il change est la lecture par défaut — l'outil comme source de réponses ou comme tuteur —, ce qui explique pourquoi la plus petite version du message fonctionne encore.
 
 ### Assurer l'adhésion et l'usage effectif, pas seulement l'accès
 
@@ -97,6 +103,7 @@ Le cadrage fixe aussi le prix du diplôme en aval : auprès d'environ 1,750 prof
 - **Employer des messages honnêtes et ciblés** (par exemple des messages d'inoculation et des avertissements sur la faillibilité) qui construisent une prudence calibrée plutôt qu'une confiance ou une méfiance généralisée.
 - **Séquencer l'outil selon la phase d'apprentissage.** La revendication pratique centrale du rapport de consensus de 30 experts est un ordre : acquérir d'abord les idées sans IA générative, puis l'employer pour renforcer et consolider ce qui a été appris, puis privilégier sa propre pensée lors de l'application de ces idées à de nouveaux contextes ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et coll., 2026]]). Son conseil aux étudiants est plus direct : les gains de performance à court terme court-circuitent l'apprentissage nécessaire à la réussite à long terme.
 - **Vendre la finalité.** Relier l'usage de l'IA à un apprentissage durable et à l'[[agency|autonomie]] de l'apprenant, et associer les messages au soutien qui convertit l'intention en usage effectif.
+- **Faire de l'ordre lui-même le cadre.** Placer l'autorisation à l'étape 1 d'un guide en 16 étapes présente l'usage de l'IA comme une permission que l'étudiant demande avant de commencer, plutôt que comme une [[ai-use-disclosure|divulgation]] faite au moment du rendu, et apparier chaque possibilité à son risque à l'intérieur d'un même document en six sections empêche que l'une ou l'autre liste ne devienne le message. La séquence a été révisée à partir de la confusion des apprenants plutôt que rédigée en une fois : des billets-minute signalant une incertitude sur la quantité de vérification des productions attendue ont produit les étapes de vérification et de considération éthique, et 22 participants à une conférence demandant quelque chose de rapide à consulter en cours de tâche ont produit une infographie condensant les étapes 1 à 8 et 9 à 16 ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
 
 ## Idées fausses courantes
 

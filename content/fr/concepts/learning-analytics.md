@@ -1,7 +1,7 @@
 ---
 title: "Analytique de l'apprentissage"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Deux agents de codage dotés des mêmes données de cours et de trois spécifica
 
 Un tableau de bord tourné vers l'apprenant ne vaut que par sa portée : dans une étude d'écriture menée à Hong Kong en 9e année, un classificateur d'invites a atteint un F1 macro de 0.757, environ un tiers des 46 élèves ont ouvert les trois tableaux de bord d'usage de l'IA générative, et les différences entre groupes en matière de copiage et d'[[prompt-engineering|invites]] orientées vers l'apprentissage n'étaient pas fiables ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
-L'analytique peut auditer le devoir avant qu'un étudiant ne s'y colle. Dans quatre groupes de discussion avec 26 étudiants de premier cycle en STIM, l'utilité perçue d'un forum de discussion suivait la demande cognitive de l'invite plutôt que la plateforme, et c'est pourquoi la réponse de conception est un tableau de bord pour l'enseignant qui classe une invite au brouillon et suggère des révisions ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner et Nugent, 2026]]). La détection présente l'angle mort symétrique : la confrontation de plus de 5 000 invites à une banque de 572 questions a franchi le seuil de similarité de 75 pour 121 d'entre elles, et la revue manuelle en a confirmé 74 comme relevant de la recherche de solutions, si bien que la copie textuelle était visible et que la paraphrase ne l'était pas ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry et Dosse, 2026]]).
+L'analytique peut auditer le devoir avant qu'un étudiant ne s'y colle. Dans quatre groupes de discussion avec 26 [[undergraduate-education|étudiants de premier cycle]] en STIM, l'utilité perçue d'un forum de discussion suivait la demande cognitive de l'invite plutôt que la plateforme, et c'est pourquoi la réponse de conception est un tableau de bord pour l'enseignant qui classe une invite au brouillon et suggère des révisions ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner et Nugent, 2026]]). La détection présente l'angle mort symétrique : la confrontation de plus de 5 000 invites à une banque de 572 questions a franchi le seuil de similarité de 75 pour 121 d'entre elles, et la revue manuelle en a confirmé 74 comme relevant de la recherche de solutions, si bien que la copie textuelle était visible et que la paraphrase ne l'était pas ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry et Dosse, 2026]]).
 
 Un encodage fréquentiel des [[qualitative-research|données qualitatives]] est un point d'entrée, non un verdict : dans une étude réunissant dix participants, certains enseignants lisaient les encodages fréquentiels comme une manière productive d'entrer dans les données, tandis que d'autres avertissaient qu'ils occultent des réponses rares mais critiques ; aussi la conception garde-t-elle chaque vue agrégée reliée au texte littéral des élèves ([[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]).
 
@@ -163,6 +163,8 @@ Les tableaux de bord et les systèmes d'alerte précoce concentrent le risque de
 
 En maintenant constants les indicateurs multimodaux et en ajoutant seulement une explication narrative, l'interprétation des enseignants en formation initiale s'est améliorée (η² = 0.166) ainsi que la construction de sens (η² = 0.220), tandis que la transformation actionnable ne bougeait pas — le goulot d'étranglement était la couche d'interprétation, non les données ([[liu-teaching-analytics-dashboard-2026|Liu et al., 2026]]).
 
+
+**Un tableau de bord change la pratique quand l'enseignant peut modifier le travail de l'élève.** Trois enseignants de mathématiques du secondaire ont utilisé le même tableau de bord interactif sur la même tâche et suivi chaque fois la même séquence — observer une soumission, intervenir, susciter la réflexion — mais vers des fins différentes : vérification collective, mise à l'épreuve dirigée par l'élève et validation dirigée par l'enseignant ([[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma & Olsher, 2027]]). Ce qui séparait leur pratique d'une analytique ordinaire était la capacité d'édition. L'enseignant pouvait modifier la soumission d'un élève, ajouter un rectangle à un dessin censé montrer la perpendicularité, le projeter et transformer un affichage du raisonnement de l'élève en contre-exemple que la classe devait traiter. Une couche d'analytique qui ne fait que visualiser le raisonnement laisse l'intervention à ce que l'enseignant peut improviser.
 ## Idées fausses courantes
 
 - **« Une estimation de l'état des connaissances hérite sa validité des données. »** **La matrice Q qui relie les items aux attributs est une hypothèse, pas une donnée** : des entrées rejetées pour **14 des 918 items analysés** signifient que la correspondance elle-même a exigé un arbitrage. Valider la correspondance est une étape, pas une formalité.

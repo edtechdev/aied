@@ -7,7 +7,7 @@ summary: "Plateforme d'hébergement gratuite de Tony Vincent où les enseignants
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -43,4 +43,4 @@ Les enseignants K–12 qui ont utilisé l'[[generative-ai|IA générative]] pour
 
 Membre et Builder sont gratuits (Builder : 50 applications, 50 Mo) ; Pro coûte \$10 par mois ou \$60 par an pour 500 applications. L'accès est freemium.
 
-La confidentialité est l'argument le plus fort, mais elle déplace la responsabilité vers les enseignants. Teacher Hive ne crée aucun compte élève, ne demande aux élèves aucune information personnelle et n'exécute aucun script d'analytique ou de publicité dans les applications publiées. Parce que les applications sont publiques par lien, les conditions rendent les enseignants responsables de veiller à ce que leurs applications ne collectent ni noms, ni courriels, ni identifiants élèves, ni localisation. La couverture d'accessibilité (WCAG 2.2 AA) s'applique aux propres pages de Teacher Hive, pas aux applications faites par les enseignants, qui ne sont pas testées. Aucune licence open source n'est indiquée, et la disponibilité et la conservation des données ne sont pas garanties.
+La confidentialité est l'argument le plus fort, mais elle déplace la responsabilité vers les enseignants. Teacher Hive ne crée aucun compte élève, ne demande aux élèves aucune information personnelle et n'exécute aucun script d'[[learning-analytics|analytique]] ou de publicité dans les applications publiées. Parce que les applications sont publiques par lien, les conditions rendent les enseignants responsables de veiller à ce que leurs applications ne collectent ni noms, ni courriels, ni identifiants élèves, ni localisation. La couverture d'accessibilité (WCAG 2.2 AA) s'applique aux propres pages de Teacher Hive, pas aux applications faites par les enseignants, qui ne sont pas testées. Aucune licence [[open-source|open source]] n'est indiquée, et la disponibilité et la conservation des données ne sont pas garanties.

@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: "Conception par le design"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: low
 translation_of: concepts/design-thinking
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ Le design thinking se situe à l'intersection de la créativité, de l'artisanat
 
 - **L'IA dans la pédagogie du design et les cadres destinés aux éducateurs.** Le design thinking structure aussi la manière dont les éducateurs construisent des apprentissages soutenus par l'IA. [[gaide-vibe-coding-k12-teachers|GAIDE]] propose un cadre fondé sur le design thinking pour les enseignants du primaire et du secondaire qui créent des outils pédagogiques alimentés par l'IA par le [[vibe-coding|vibe coding]], en élevant leur littératie en IA et en soutenant l'apprentissage par la création comme [[educational-development|le développement éducatif]] et [[professional-training|formation professionnelle]]. L'enquête [[dot-framework-survey-2026|DOT Framework]] (n=72) ancre le design thinking dans la théorie des systèmes ouverts et a montré que les praticiens utilisent fréquemment la formulation itérative d'invites et la génération de contenu, mais sous-utilisent l'évaluation des besoins et les boucles de rétroaction — un écart entre pratique et théorie qui opérationnalise l'IA comme collaborateur co-intelligent faillible sous la supervision [[human-in-the-loop-ai|humaine]]. Même la [[social-robot-study-companions|co-création de robots sociaux ouverts]] avec des étudiants a appliqué le Double Diamond (une variante du design thinking), en reconcevant la construction autour de l'accessibilité, de sorte que la réparabilité et les principes [[open-source|libres]] deviennent des lieux d'apprentissage continu.
 
-**L'état d'esprit lui-même est mesurable, et il se déplace à travers un programme.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] ont validé cinq dimensions de l'état d'esprit de design thinking chez 409 étudiants en films de mode utilisant l'IAG et ont constaté que les étudiants de troisième année étaient plus élevés sur les cinq, le raisonnement abductif (0.865) et la confiance créative (0.760) présentant les plus grandes différences standardisées — un résultat d'[[design-education|enseignement du design]] que la simple génération d'alternatives ne démontre pas à elle seule.
+**L'[[mindset|état d'esprit]] lui-même est mesurable, et il se déplace à travers un programme.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] ont validé cinq dimensions de l'état d'esprit de design thinking chez 409 étudiants en films de mode utilisant l'IAG et ont constaté que les étudiants de troisième année étaient plus élevés sur les cinq, le raisonnement abductif (0.865) et la confiance créative (0.760) présentant les plus grandes différences standardisées — un résultat d'[[design-education|enseignement du design]] que la simple génération d'alternatives ne démontre pas à elle seule.
 
 ## Conseils pratiques
 

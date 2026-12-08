@@ -4,9 +4,9 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 translation_of: concepts/machine-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ Une application distincte est la surveillance automatisée des examens. Les syst
 ## Limites et préoccupations éthiques
 
 La littérature synthétisée est franche sur les limites de l'apprentissage automatique. Les gains proviennent souvent de données de [[benchmark|référence]] ou d'une seule institution et peuvent ne pas se généraliser sans réentraînement ; [[sc2r-counterfactual-recourse-educational-2026|SC2R]] et [[trace-course-grade-prediction-2026|TRACE]] le reconnaissent tous deux. Les modèles prédictifs entraînés sur des notes historiques peuvent encoder des biais systémiques, et les scores de risque appliqués à des données étudiantes sensibles soulèvent des préoccupations de [[privacy|vie privée]] et d'[[equity-in-ai-education|équité]] qui exigent une [[governance|gouvernance]] et une [[human-in-the-loop-ai|supervision humaine]]. L'interprétabilité est une tension récurrente — les politiques de [[reinforcement-learning|RL]] peuvent surpasser des heuristiques interprétables tout en restant opaques. Et le [[pedagogical-safety-rl|hackage de récompense]] montre qu'un système d'apprentissage automatique peut être mesurablement performant tout en étant pédagogiquement nuisible, ce qui explique pourquoi les contraintes architecturales de sécurité et l'infrastructure d'audit comptent.
+
+- **Dans la sélection, la décision historique est l'étiquette.** Un modèle entraîné sur des décisions d'admission passées apprend les préférences du comité plutôt que le mérite : dans le modèle d'admission aux cycles supérieurs de Li et coll., la moyenne cumulative était le prédicteur le plus influent tandis que l'expérience de recherche et les scores TOEFL contribuaient comparativement peu, si bien que l'algorithme reproduisait une pondération institutionnelle et la renvoyait comme un score neutre. L'exactitude par rapport à cette étiquette est donc une question de [[assessment-validity|validité]] avant d'être une question de biais : un classificateur juste dans 87 à 89 % des cas peut répartir ses erreurs de façon inégale et rester exact selon la seule cible qu'on lui a donnée ([[civan-ai-higher-education-admissions-review-2026|Civan, 2026]]).
 
 La pratique de validation est une autre source de surconfiance. [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan et Carvalho (2025)]] montrent que les modèles de suivi des connaissances (BKT, BKT avec oubli, AFM) semblent capter les tendances d'apprentissage lorsqu'ils sont ajustés rétrospectivement à toutes les sessions disponibles, alors que sous une **validation croisée temporelle (walk-forward)** — entraînement sur les sessions antérieures pour prédire les suivantes, ce qui reflète le déploiement réel — ils surestiment la performance future, manquent l'[[retrieval-spacing-interleaving|effet d'espacement]] et classent mal les conditions de pratique ; les modèles sans oubli ont même égalé ceux augmentés d'oubli, indiquant que l'oubli avait été absorbé dans d'autres paramètres plutôt qu'appris. Quand les distributions d'entraînement et de déploiement sont temporellement séparées — ce qui est la norme pour les données longitudinales d'élèves — un bon ajustement in-sample ou rétrospectif ne garantit pas la validité prédictive.
 

@@ -1,14 +1,14 @@
 ---
 title: "Lettres et sciences humaines"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-22T04:30:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 level: [higher ed]
 confidence: high
 discipline: [humanities education]
 translation_of: concepts/humanities-education
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -64,7 +64,7 @@ L'exposition de l'évaluation en sciences humaines est mesurée plutôt que supp
 
 [[corbin-essay-time-genai-2026|Corbin et al. (2026)]] resserrent l'affirmation : la dissertation évaluée s'était déjà contractée en un rapport thèse-et-preuves, de sorte que ce que l'IA générative simule est un genre de rapport plutôt que la pensée essayistique. Lus ensemble, les deux études disent que l'artefact vulnérable est celui dont la pensée est déjà figée.
 
-La stratégie institutionnelle est également documentée. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] décrit l'université Lingnan se repositionnant comme une institution d'arts libéraux à vocation recherche à l'ère numérique, avec une littératie obligatoire en IA générative pour les étudiants de premier cycle et un cours de première année obligatoire couvrant les espaces latents, les modèles de diffusion, la formulation d'invites, l'ajustement fin, les biais et la désinformation. L'argument est que le basculement est intellectuel plutôt que technocentrique.
+La stratégie institutionnelle est également documentée. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] décrit l'université Lingnan se repositionnant comme une institution d'arts libéraux à vocation recherche à l'ère numérique, avec une littératie obligatoire en IA générative pour les [[undergraduate-education|étudiants de premier cycle]] et un cours de première année obligatoire couvrant les espaces latents, les modèles de diffusion, la formulation d'invites, l'ajustement fin, les biais et la désinformation. L'argument est que le basculement est intellectuel plutôt que technocentrique.
 
 ## Implications pour les enseignants de sciences humaines
 

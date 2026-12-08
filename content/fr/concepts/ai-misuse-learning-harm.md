@@ -1,7 +1,7 @@
 ---
 title: "Usages abusifs de l'IA et préjudices pour l'apprentissage"
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ Le concept central, articulé dans [[genai-performance-vs-learning|Yan (2025)]],
 
 ## La dépendance comme voie vers l'épuisement professionnel
 
-L'usage abusif nuit à plus qu'à la réussite. Une enquête menée auprès de 276 étudiants de premier cycle chinois
+L'usage abusif nuit à plus qu'à la réussite. Une enquête menée auprès de 276 [[undergraduate-education|étudiants de premier cycle]] chinois
 ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) a modélisé la dépendance à l'IA comme le médiateur entre
 les ressources protectrices de l'apprenant et l'épuisement lié à l'apprentissage, et a constaté qu'elle portait l'effet entier : le [[self-efficacy|sentiment d'efficacité personnelle]] académique
 et, plus faiblement, le soutien de l'[[teacher-role|enseignant]] réduisaient tous deux la dépendance à l'IA, laquelle prédisait à son tour l'épuisement. Les deux chemins indirects

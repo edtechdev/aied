@@ -28,6 +28,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [learning-design, open-source, online-teaching-and-learning, active-learning, cs-education, edtech-platform]
+connected_videos: [liascript-hello]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*

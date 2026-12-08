@@ -1,7 +1,7 @@
 ---
 title: "Apprentissage par la recherche (Inquiry-Based Learning)"
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ L'apprentissage par la recherche est centré sur les questions portées par l'é
 
 **[[equity-in-ai-education|Équité]] et contexte.** Un cadre conceptuel relie la conception participative d'IA générative aux [[open-education|pratiques éducatives ouvertes]] pour soutenir l'enseignement des STIM guidé par la recherche dans des contextes sous-dotés, en utilisant des [[simulation|simulations]] générées par IA, [[multilingual-learning|multilingues]] et contextuellement pertinentes.
 
-**Comparaison de données probantes étayée par l'IA.** [[ai-information-extraction-undergraduate-thesis-2026|An et ses collègues (2026)]] montrent comment un système d'extraction d'informations alimenté par l'IA fait passer la revue de littérature de premier cycle de la synthèse à l'**organisation et à la comparaison des données probantes** — les étudiants passant d'une lecture isolée à la comparaison inter-études et à la justification fondée sur les données probantes, au service de l'apprentissage par la recherche et de la rédaction du mémoire. Cela concrétise la manière dont l'[[generative-ai|IA]] peut étayer les processus de recherche dans la recherche de premier cycle en [[stem-education|STIM]].
+**Comparaison de données probantes étayée par l'IA.** [[ai-information-extraction-undergraduate-thesis-2026|An et ses collègues (2026)]] montrent comment un système d'extraction d'informations alimenté par l'IA fait passer la [[undergraduate-education|revue de littérature de premier cycle]] de la synthèse à l'**organisation et à la comparaison des données probantes** — les étudiants passant d'une lecture isolée à la comparaison inter-études et à la justification fondée sur les données probantes, au service de l'apprentissage par la recherche et de la rédaction du mémoire. Cela concrétise la manière dont l'[[generative-ai|IA]] peut étayer les processus de recherche dans la recherche de premier cycle en [[stem-education|STIM]].
 
 ## Pourquoi l'apprentissage par la recherche importe pour l'intégration de l'IA
 
@@ -71,6 +71,8 @@ Une étude remplace le facilitateur plutôt que d'ajouter un outil à côté de 
 ### L'échec productif et la recherche
 
 [[productive-failure|L'échec productif (productive failure, PF)]] est le cousin le plus structuré de l'apprentissage par la recherche : les apprenants explorent des problèmes et génèrent des solutions *avant* l'enseignement direct, puis consolident. Les deux partent du principe que les tentatives générées par l'apprenant (même ratées) [[prior-knowledge|activent les connaissances antérieures]] et préparent les apprenants à apprendre de l'enseignement. La [[research-methods-aied|recherche]] sur l'échec productif à l'ère de l'IA précise comment l'IA devrait étayer la recherche sans la court-circuiter : [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] dérivent des principes de conception de l'IA pour préserver la difficulté à travers l'exploration de problèmes et la génération de solutions ; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] montrent que les tuteurs LLM peuvent être pilotés pour retenir leurs réponses et solliciter de multiples tentatives ; les tâches [[lukesova-clue-before-correction-2026|clue-before-correction]] illustrent un étayage fondé sur les indices (plutôt que direct) qui maintient l'apprenant dans le raisonnement. Ces travaux relient la recherche et l'échec productif à l'impératif plus large selon lequel l'IA ne doit pas supprimer les [[desirable-difficulties|difficultés souhaitables]] par lesquelles se forme l'apprentissage durable.
+
+L'essai établit une distinction que la séquence de l'[[productive-failure|échec productif]] laisse ouverte : entre retenir la carte et retenir l'instruction. Bauschard concède à Kirschner, Sweller et Clark le point qui concerne les novices — un étudiant qui doit juger la réponse d'une machine en chimie doit d'abord apprendre la chimie —, de sorte que les connaissances établies ne sont pas ce que la recherche diffère. Ce que l'adulte retient est le cadre des présupposés hérités, y compris toute prédiction sur ce que le travail vaudra, tandis que les connaissances nécessaires pour tenter la question sont enseignées explicitement. Retenir la carte devient alors une décision sur le cadre à retirer plutôt qu'une décision d'enseigner moins ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
 
 Dans les contextes d'apprentissage sur le terrain, le même impératif devient spatial : l'IA générative peut pré-structurer ce que les apprenants remarquent avant qu'ils ne rencontrent les données, de sorte qu'une séquence « terrain d'abord » qui retient l'explication générée jusqu'à ce que les observations et les interprétations initiales soient consignées protège la recherche ([[geoscience-field-learning-genai-2026|Choi, 2026]]).
 

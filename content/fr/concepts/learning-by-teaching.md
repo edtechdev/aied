@@ -1,7 +1,7 @@
 ---
 title: "Apprendre en enseignant"
 created: "2026-08-14T10:45:34-04:00"
-updated: "2026-11-15T11:53:56-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-01"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -81,6 +81,8 @@ Deux affordances supplémentaires reviennent à travers les données probantes :
 
 Apprendre en enseignant est le contrepoint constructif et [[active-learning|actif]] au schéma dominant du grand modèle de langue comme tuteur. Là où un tuteur donne des réponses (et risque la [[cognitive-offloading|dépendance excessive]]), un dispositif de LbT fait de l'étudiant l'enseignant, forçant l'explication, la détection des lacunes et la construction de connaissances. Cela positionne le LbT comme une stratégie clé pour transformer l'[[generative-ai|IA générative]] d'une béquille en un outil d'apprentissage plus profond, et le relie aux [[desirable-difficulties|difficultés souhaitables]], à l'[[active-learning|apprentissage actif]] et à la [[pedagogy|pédagogie]] [[constructivist|constructionniste]].
 
+
+**Le tutoré n'est pas forcément à l'écran.** Une petite étude utilisateur a constaté que de jeunes adultes neurodivergents présentant une déficience intellectuelle et développementale enseignaient à un chien robot alimenté par un LLM en testant ses capacités, en décomposant les commandes en étapes et en désignant des indices de l'environnement ; les participants neurotypiques émettaient surtout des commandes cibles ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et coll., 2026]]). Le cadre était un domicile simulé et non une salle de classe, si bien que le résultat constitue une hypothèse de conception pour des agents tutorés incarnés, et non une preuve de gains d'apprentissage.
 ## Mettre l'apprentissage en enseignant en pratique
 
 ### Les patrons de conception d'un tutoré par IA

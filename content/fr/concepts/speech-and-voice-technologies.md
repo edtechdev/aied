@@ -1,7 +1,7 @@
 ---
 title: "Les technologies de la parole et de la voix"
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -11,7 +11,7 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 translation_of: concepts/speech-and-voice-technologies
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -37,7 +37,7 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-base
 
 ## Questions à examiner
 
-- La rétroaction de l'ASR aide davantage les apprenants forts que les faibles : dans une enquête portant sur 325 étudiants chinois de premier cycle, le bénéfice du comportement réflexif et de la motivation était faible et non significatif à faible niveau de maîtrise, et devenait nettement plus fort aux niveaux moyen et élevé. Si un outil élève la moyenne tout en creusant l'écart, est-ce un succès ?
+- La rétroaction de l'ASR aide davantage les apprenants forts que les faibles : dans une enquête portant sur 325 [[undergraduate-education|étudiants chinois de premier cycle]], le bénéfice du comportement réflexif et de la motivation était faible et non significatif à faible niveau de maîtrise, et devenait nettement plus fort aux niveaux moyen et élevé. Si un outil élève la moyenne tout en creusant l'écart, est-ce un succès ?
 - La narration par TTS égalait la voix même de l'enseignant sur la compréhension, la concentration et l'évaluation globale — mais la narration au format dialogue battait la narration à locuteur unique sur la compréhension et l'engagement cognitif, tout en paraissant *moins naturelle*. Laquelle choisiriez-vous pour une première introduction à un concept, et laquelle pour un déroulé procédural dense ?
 - Deux constats vont à l'encontre de l'intuition : les étudiants qui lisaient le plus intensément la production de l'IA durant les tâches d'interprétation avaient la fluidité d'élocution la plus faible, et un apprenant qui a répondu en deux mots a été jugé correct tandis qu'une réponse parlée plus complète a été signalée. Dans quelle mesure une interface vocale mesure-t-elle la fluidité verbale plutôt que la compréhension ?
 - Un agent vocal à accent britannique était traité comme un outil, tandis que des agents à accent indien et afro-américain étaient anthropomorphisés et traités comme des pairs dans des travaux de [[group-work|groupe]] au [[k-12|primaire et secondaire]]. Si l'accent change la manière dont un apprenant se relie à un agent, qui devrait décider de la voix avec laquelle un produit éducatif est livré ?

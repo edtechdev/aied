@@ -41,7 +41,7 @@ L'article qui sous-tend le modèle est une prépublication sur OSF, liée depuis
 
 ## À qui cela s'adresse
 
-Aux responsables de programmes et de modules dans l'enseignement supérieur qui veulent encore que l'écrit long compte, mais ne font plus confiance à un essai final comme preuve du raisonnement : droit, sciences de la santé, sciences humaines et toute discipline où la tâche est divergente plutôt qu'à réponse unique. Les concepteurs d'évaluation cherchant une alternative à la [[ai-detection|détection]] trouveront l'argument exposé explicitement. Ce n'est pas adapté lorsque le résultat d'apprentissage est la maîtrise de l'anglais écrit, la performance rhétorique ou la maîtrise d'un genre, car ceux-ci doivent être évalués directement et de manière sécurisée.
+Aux responsables de programmes et de modules dans l'[[higher-ed|enseignement supérieur]] qui veulent encore que l'écrit long compte, mais ne font plus confiance à un essai final comme preuve du raisonnement : droit, sciences de la santé, sciences humaines et toute discipline où la tâche est divergente plutôt qu'à réponse unique. Les concepteurs d'évaluation cherchant une alternative à la [[ai-detection|détection]] trouveront l'argument exposé explicitement. Ce n'est pas adapté lorsque le résultat d'apprentissage est la maîtrise de l'anglais écrit, la performance rhétorique ou la maîtrise d'un genre, car ceux-ci doivent être évalués directement et de manière sécurisée.
 
 ## Notes et réserves
 

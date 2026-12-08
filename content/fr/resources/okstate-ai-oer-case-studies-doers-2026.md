@@ -7,7 +7,7 @@ summary: "Une anthologie ouverte de onze études de cas sur la rencontre entre l
 url: https://open.library.okstate.edu/ai-oercasestudies/
 author: "Kathy Essmiller (éditrice), avec 22 auteurs contributeurs"
 author_url: https://open.library.okstate.edu/ai-oercasestudies/front-matter/about-doers/
-resource_type: [ebook or guide, case study collection]
+resource_type: [case study collection, ebook or guide]
 access: [free]
 license: "CC BY 4.0 pour le recueil, avec une licence Creative Commons distincte choisie par chaque auteur"
 last_verified: "2026-10-28"

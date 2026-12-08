@@ -1,13 +1,13 @@
 ---
 title: L'apprentissage expérientiel
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 - Le cycle de Kolb décrit l'apprentissage par la pratique : expérience concrète, réflexion, observation, conceptualisation, puis expérimentation active. Pensez à une compétence que vous avez réellement acquise. A-t-elle suivi cette boucle — et un cours magistral seul aurait-il pu produire la même profondeur ?
 - L'apprentissage expérientiel est souvent la démarche par défaut dans l'enseignement de l'IA, de la cybersécurité et de la robotique, où les étudiants apprennent en travaillant avec de vrais outils. Quel est l'argument selon lequel la pratique concrète et appliquée comble l'écart théorie-pratique que laissent ouverts les cours magistraux ?
-- Certaines approches expérientielles utilisent aujourd'hui des assistants d'IA dans des laboratoires virtuels et des robots simulés. Lorsque « l'expérience » elle-même est simulée ou assistée par l'IA, est-elle encore véritablement expérientielle — ou l'absence de conséquences réelles change-t-elle ce qui est appris ?
+- Certaines approches expérientielles utilisent aujourd'hui des assistants d'IA dans des [[virtual-labs|laboratoires virtuels]] et des robots simulés. Lorsque « l'expérience » elle-même est simulée ou assistée par l'IA, est-elle encore véritablement expérientielle — ou l'absence de conséquences réelles change-t-elle ce qui est appris ?
 - Quand avez-vous vu « apprendre en faisant » échouer à produire de l'apprentissage ? Quelles conditions — réflexion, rétroaction, un problème réel — semblent nécessaires pour que l'expérience enseigne effectivement ?
 
 ## Introduction
@@ -58,6 +58,8 @@ L'apprentissage expérientiel est étroitement lié à l'[[active-learning|appre
 ## Deux formes d'apprentissage concret dans un curriculum soutenu par l'IA
 
 Une revue thématique de 32 études évaluées par les pairs portant sur l'apprentissage concret dans la formation au [[design-education|design]] soutenue par l'IA ([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu & Zhu, 2026]]) soutient que l'IA réorganise plutôt qu'elle ne remplace l'apprentissage expérientiel, et établit une distinction que les autres sources tendent à gommer : *Embodied Hands-on* (concret incarné), qui dépend de l'action corporelle, des outils et des matériaux, et *Cognitive Hands-on* (concret cognitif), qui se développe par l'opération continue, le jugement et l'ajustement des productions générées par l'IA. Les deux suivent le même cycle action–rétroaction–réflexion–affinage, mais ils tirent leur rétroaction de sources différentes — la résistance matérielle du monde réel dans le premier cas, les résultats langagiers et visuels dans le second — aussi ne doivent-ils pas être traités comme équivalents ni comme substituables. La mise en garde de la revue est que l'efficacité de la génération peut comprimer la phase exploratoire : plusieurs études incluses rapportent une réduction de l'esquisse exploratoire et de l'essai-erreur progressif, si bien qu'un plus grand nombre d'itérations rendues possibles par l'IA ne signifie pas nécessairement une plus grande profondeur itérative, et les étudiants peuvent manquer les rencontres avec l'échec et les contraintes matérielles qui rendent le travail concret formateur. Conformément à cela, le [[prompt-engineering|incitation]] seul n'a pas accru la [[creativity|créativité]] dans les travaux examinés, tandis que les opérations en plusieurs étapes (générer, modifier, sélectionner) l'ont fait — situant à nouveau l'apprentissage dans le jugement de l'apprenant plutôt que dans la génération.
+
+Cet ordre se vérifie lorsque le construit est l'empathie : sur trois manières de l'enseigner à des étudiants de master, le jeu de rôle réel avec des fauteuils roulants et des combinaisons de vieillissement a produit le plus grand gain pré–post, la réalité virtuelle venait ensuite, et un exercice de persona ChatGPT purement dialogique arrivait en dernier ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński et al. (2026)]]). Le temps d'exposition baissait dans le même ordre, ce que les auteurs concèdent laisser la comparaison confondue.
 
 L'apprentissage expérientiel se rattache à l'[[active-learning|apprentissage actif]], à l'[[project-based-learning|apprentissage par projet]], à l'[[embodied-learning|apprentissage incarné]], à la [[simulation|simulation]], à l'[[educational-robotics|robotique éducative]] et à la préparation professionnelle dans l'[[higher-ed|enseignement supérieur]].
 

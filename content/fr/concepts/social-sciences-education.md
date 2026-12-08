@@ -1,7 +1,7 @@
 ---
 title: "Enseignement des sciences sociales"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ La lecture honnête est que ce groupe en sait plus sur la manière dont l'IA est
 
 ## Où le groupe est mince
 
-**Psychologie : plus échantillonnée qu'étudiée.** La discipline a désormais sa propre page, l'[[psychology-education|enseignement de la psychologie]], parce qu'elle porte plus de preuves au niveau du cours que le reste du groupe réuni. Ce qui suit est le résumé au niveau du groupe et la raison de son existence. L'essentiel des preuves de psychologie provient d'études qui recrutent des étudiants en psychologie comme participants commodes plutôt que d'examiner le curriculum de psychologie. Quatre exceptions regardent le cours lui-même. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond et Nicholls]] ont remplacé l'évaluation par les pairs dans un « Media Assignment » de psychologie de deuxième année par ChatGPT, dans une tâche qui transforme un article publié en communiqué de presse et en vidéo. [[ai-tutor-statistical-programming-adoption-2026|Préau et coll.]] ont déployé « R-Tutor » dans un cours de programmation R d'un semestre pour des étudiants de premier cycle en psychologie à Tübingen, préenregistré et longitudinal.
+**Psychologie : plus échantillonnée qu'étudiée.** La discipline a désormais sa propre page, l'[[psychology-education|enseignement de la psychologie]], parce qu'elle porte plus de preuves au niveau du cours que le reste du groupe réuni. Ce qui suit est le résumé au niveau du groupe et la raison de son existence. L'essentiel des preuves de psychologie provient d'études qui recrutent des étudiants en psychologie comme participants commodes plutôt que d'examiner le curriculum de psychologie. Quatre exceptions regardent le cours lui-même. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond et Nicholls]] ont remplacé l'évaluation par les pairs dans un « Media Assignment » de psychologie de deuxième année par ChatGPT, dans une tâche qui transforme un article publié en communiqué de presse et en vidéo. [[ai-tutor-statistical-programming-adoption-2026|Préau et coll.]] ont déployé « R-Tutor » dans un cours de programmation R d'un semestre pour des [[undergraduate-education|étudiants de premier cycle]] en psychologie à Tübingen, préenregistré et longitudinal.
 
 Deux autres testent ce que savent les étudiants en psychologie et comment ils jugent. [[mental-health-literacy-students-llms-2026|Richter et coll.]] ont soumis 30 énoncés de santé mentale à 150 étudiants en psychologie, et à quatre LLM sur 80 exécutions chacun. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed et coll.]] ont testé si la littératie en IA prédit le jugement éthique appliqué chez 531 étudiants de premier cycle, au moyen de six vignettes.
 

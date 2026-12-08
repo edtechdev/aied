@@ -1,7 +1,7 @@
 ---
 title: "Cadre ICAP"
 created: "2026-08-14T04:33:38-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
@@ -9,7 +9,7 @@ pedagogy: [active-learning, cognitive-psychology, collaborative-learning, learni
 technology: [educational-nlp, learning-analytics]
 confidence: high
 translation_of: concepts/icap-framework
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,8 @@ Bien qu'ICAP décrive une hiérarchie, le déplacement le plus lourd de conséqu
 
 La partie « gains les plus forts » de cette affirmation est une inférence tirée du cadre plutôt qu'une comparaison menée par la revue. La revue de neuf études qui la sous-tend (2015–2023) compte combien d'interventions *incluaient* chaque mode (9 passives, 5 actives, 7 constructives, 8 interactives), ne rapporte aucune taille d'effet par mode et note qu'aucune étude incluse ne reposait sur un mode unique, de sorte que rien n'y isole le saut Actif→Constructif ([[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]). L'ordonnancement est celui de Chi ; ce que la revue ajoute, c'est que les praticiens combinent les modes plutôt qu'ils n'en choisissent un.
 
+Une étude de 24 semaines auprès de 347 candidats à l'IELTS sur une plateforme d'écriture à base d'IA générative a codé 2 077 épisodes de rétroaction-révision et trouvé un seuil où la hiérarchie prédit un gradient. Le mode passif était le plus fréquent, à 48,68 %, et l'interactif le plus rare, à 4,62 %, mais les profils contenant une construction produite par l'apprenant gagnaient 0,107 point de bande par semaine contre 0,02 pour la référence dominée par le passif, tandis que les profils High Interactive (0,152) et Active-Constructive (0,131) étaient statistiquement indistinguables (Δ = 0,021, p ajustée de Holm = .85). Au-dessus de Constructif, le mode cessait de prédire la progression : ce qui séparait les profils était qui produisait le nouvel argument ([[zhang-genai-feedback-l2-writing-icap-2027|Zhang et coll., 2027]]).
+
 ### ICAP comme signal d'étayage adaptatif dans les tuteurs intelligents
 
 Les modes d'ICAP peuvent être opérationnalisés comme des *états cibles* parmi lesquels un [[intelligent-tutoring|tuteur adaptatif]] choisit pour étayer l'engagement cognitif, sur la base d'un [[student-modeling|modèle d'étudiant]] évolutif. Dans un tuteur intelligent fondé sur la logique, [[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi et al.]] choisissaient dynamiquement entre un mode d'exemple résolu « Guidé » *Actif* et un mode d'exemple « Buggy » *Constructif*. En comparant le traçage bayésien des connaissances (BKT) à l'apprentissage profond par [[reinforcement-learning|renforcement]] (DRL) et à une référence non adaptative sur 113 étudiants, les deux politiques adaptatives amélioraient la performance au post-test — mais de manière différenciée : le BKT donnait les gains les plus importants aux étudiants à connaissances antérieures faibles (les aidant à rattraper leur retard), tandis que le DRL produisait les scores de post-test les plus élevés parmi les étudiants à connaissances antérieures fortes. Cela démontre concrètement que *personnaliser* efficacement le mode ICAP d'un tuteur intelligent dépend de la modélisation des connaissances actuelles de l'apprenant — et qu'aucun mode unique ni aucune méthode adaptative unique ne convient à chaque apprenant. Cela relie directement la hiérarchie ICAP à la conception de l'[[adaptive-learning|apprentissage adaptatif]] et du [[knowledge-tracing|traçage des connaissances]].
@@ -86,6 +88,12 @@ Au-delà de la sélection des modes de tâche, ICAP a été intégré directemen
 ### ICAP comme ancrage de l'évaluation de l'interaction réflexive avec l'IA générative
 
 L'accent mis par ICAP sur l'engagement génératif et processuel a été repris par des cadres d'évaluation qui évaluent *la manière dont* les étudiants apprennent avec l'IA générative. [[assessing-student-drive-framework-2025|Le cadre DRIVE]] aligne explicitement son construit central — l'interaction réflexive profonde avec les sorties de l'IA générative — sur le type d'engagement génératif qu'ICAP identifie comme menant à un apprentissage plus profond, et l'utilise pour distinguer la consommation superficielle du retravail efforté et réflexif des contenus générés par l'IA. Cela positionne ICAP comme un ancrage théorique pour concevoir et mesurer des interactions d'apprentissage significatives avec l'[[generative-ai|IA générative]], plutôt que pour se contenter de suivre l'usage.
+
+### ICAP comme menu ordonné d'options pédagogiques
+
+ICAP peut aussi ordonner l'*enseignement* plutôt que l'activité d'apprentissage. Dans un essai randomisé d'un semestre dans un cours de programmation de première année, quatre approches pour enseigner l'invite d'IA générative orientée vers l'apprentissage ont été construites à des niveaux ICAP croissants : un rappel passif de deux phrases, des lectures de scénarios passives avec des [[worked-examples|exemples travaillés]], une sélection active de chaque composante de l'invite parmi trois options, et une sélection-puis-rédaction constructive avec rétroaction automatisée. Les 1 024 étudiants répartis entre ces conditions ont montré des gains immédiats de qualité des invites qui augmentaient de façon monotone avec le niveau conçu, de 8 points de pourcentage après le rappel à 39, 45 et 51. Le même ordre tenait à un post-test de fin de semestre, six semaines plus tard (6, 15, 17 et 24 points) ([[xiao-brief-instruction-prompting-skills-2026|Xiao et coll., 2026]]). Les conditions 3 et 4 ne différaient pas, si bien que l'étape constructive achetait la durabilité plutôt qu'un gain immédiat plus grand.
+
+Les auteurs sont prudents sur l'inférence, et la prudence est la partie utile. Les conditions différaient aussi par la durée, d'une médiane de 0,89 à 36,92 minutes, et par la part du cadre à six composantes que les étudiants voyaient ; le contrôle du temps passé sur la tâche laissait les différences essentiellement inchangées et le temps ne prédisait pas les gains différés, mais aucune vérification directe de la manipulation n'a été recueillie. Les quatre conditions se lisent donc mieux comme des options pédagogiques complètes à des coûts réalistes — le choix auquel un enseignant fait réellement face — que comme quatre niveaux isolés d'une variable psychologique. C'est une affirmation plus étroite que l'hypothèse d'ordonnancement d'ICAP, et plus utilisable.
 
 ## Implications pour la conception et la recherche
 

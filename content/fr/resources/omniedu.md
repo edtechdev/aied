@@ -7,7 +7,7 @@ summary: "Modèles de fondation ouverts K–12 à 4B, 9B et 27B, publiés avec l
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -29,6 +29,7 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+connected_videos: [omniedu-explained]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -45,4 +46,4 @@ Aux enseignants et aux chercheurs qui veulent une base de référence K–12 rep
 
 ## Remarques et réserves
 
-Le code est sous Apache-2.0 ; les poids ainsi que chaque jeu de données et chaque référentiel tiers conservent leurs propres licences, si bien qu'un déploiement commercial demande sa propre revue. Un téléchargement FP8 plus petit ne garantit pas une mémoire de service plus faible — Transformers peut décompresser les poids FP8 par blocs au chargement, ce qui explique que le dépôt renvoie à vLLM pour ce format, et la tour de vision reste non quantifiée. Les auteurs affirment que les scores de [[benchmark|référentiel]] n'établissent pas de gains d'apprentissage en classe et que les sorties exigent une revue par un enseignant avant tout usage lourd de conséquences. Leurs propres résultats sont inégaux : un modèle propriétaire mène encore le taux de victoire à l'étayage, et le diagnostic de l'état des connaissances plafonne près de 54%.
+Le code est sous Apache-2.0 ; les poids ainsi que chaque jeu de données et chaque référentiel tiers conservent leurs propres licences, si bien qu'un déploiement commercial demande sa propre revue. Un téléchargement FP8 plus petit ne garantit pas une mémoire de service plus faible — Transformers peut décompresser les poids FP8 par blocs au chargement, ce qui explique que le dépôt renvoie à vLLM pour ce format, et la tour de vision reste non quantifiée. Les auteurs affirment que les scores de [[benchmark|référentiel]] n'établissent pas de [[learning-gains|gains d'apprentissage]] en classe et que les sorties exigent une revue par un enseignant avant tout usage lourd de conséquences. Leurs propres résultats sont inégaux : un modèle propriétaire mène encore le taux de victoire à l'étayage, et le diagnostic de l'état des connaissances plafonne près de 54%.

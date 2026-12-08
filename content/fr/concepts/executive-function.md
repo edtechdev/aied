@@ -1,14 +1,14 @@
 ---
 title: Fonction exécutive
 created: "2026-11-12T18:40:00-05:00"
-updated: "2026-11-15T11:51:14-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [research-methods-aied]
 contributors: [editor]
 translation_of: concepts/executive-function
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T18:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -74,11 +74,15 @@ L'étude de [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder et Stratchan]] a
 
 Le résultat appelle à la prudence quant au traitement de la fonction exécutive comme une seule chose. Le changement de tâche prédisait la performance dans une situation sociale exigeante. L'inhibition et la régulation auto-déclarée ne la prédisaient pas. L'échantillon était petit et l'analyse par palier regroupait trois niveaux, aussi s'agit-il d'un signal plutôt que d'un effet établi.
 
+Des enfants et des adultes soumis à une tâche ChatGPT identique différaient dans la manière dont leurs réseaux de contrôle étaient engagés — le couplage frontopariétal–saillance était plus fort chez les adultes et ne suivait la créativité que là, alors que la créativité mesurée hors du scanner était semblable dans les deux groupes ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]). Un score à une tâche peut se situer au même niveau d'un âge à l'autre alors que la machinerie exécutive qui le sous-tend est encore en cours d'assemblage.
+
 ## Soutien, aménagement et cadre éthique
 
 La revue de [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep, Ghosh et Natoli]] sur 28 études consacrées à l'IA pour les étudiants universitaires présentant un TDAH traite la technologie comme une lacune de soutien plutôt que comme une question diagnostique. Les outils vont des classificateurs explicables aux planificateurs adaptatifs et aux agents conversationnels. La revue rapporte à la fois des promesses et une limite : un modèle pupillométrique atteignait un AUROC de 0.856, tandis qu'un classificateur SVM atteignait 66,1 à 68,8 pour cent d'exactitude, en dessous de ce qu'un usage clinique exigerait.
 
 Leur discussion éthique se généralise au-delà du TDAH. L'aménagement, la vie privée, le consentement et la dépendance excessive relèvent de la même question. Un outil qui compense bien peut supprimer la pratique qui aurait construit la capacité, et l'apprenant le moins capable de juger cet arbitrage est souvent celui qui a le plus besoin de la compensation. C'est un argument pour associer le soutien à un travail périodique sans outil, non pour le refuser.
+
+Le cadre de l'aménagement atteint rarement l'interface, alors que c'est l'interface qui fixe l'exigence. Des étudiants neurodivergents résumant dans Copilot ont décrit de longues séances comme « un cauchemar de défilement » et perdu le fil de ce que contenait chaque fil de conversation, une friction qu'ils nommaient comme une défaillance de conception qui les pénalisait, plutôt que comme un déficit personnel ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett et Compton (2027)]]). Tenir sa place d'un fil à l'autre sollicite la mémoire de travail, et une interface qui le laisse à l'apprenant lui facture l'architecture de la plateforme.
 
 ## Où va le construit
 

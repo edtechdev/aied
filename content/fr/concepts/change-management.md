@@ -1,7 +1,7 @@
 ---
 title: "Conduite du changement"
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -10,7 +10,7 @@ confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 translation_of: concepts/change-management
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ Une réponse publiée à une étude en sciences infirmières rend explicite l'un
 Les travaux académiques convergent vers plusieurs leviers de conduite du changement. **Les cadres de gouvernance** fournissent des modèles fondés sur le consensus : l'[[crompton-governing-genai-higher-ed-delphi-2026|étude Delphi mondiale]] propose un cadre de gouvernance de l'IA générative en huit domaines (intégrité académique, usage éthique, [[privacy|vie privée]], accès équitable, littératie, intégration, [[human-in-the-loop-ai|supervision humaine]], soutien institutionnel) ainsi qu'un mécanisme de réexamen en six parties pour maintenir la politique à jour, positionnant les politiques comme des structures habilitantes au sein d'un écosystème institutionnel interconnecté. **Le leadership anticipateur** est le volet complémentaire : l'[[baroudi-anticipatory-governance-ai-higher-ed-2026|examen de cadrage]] constate que les établissements doivent passer d'une gouvernance réactive à une gouvernance fondée sur la prospective, le leadership habilitant et distributif augmentant l'adoption — or seuls 7% des établissements ont créé des postes de direction de l'IA de haut niveau alors que 49% considèrent l'IA comme une priorité stratégique.
 
 **Les moteurs de l'adoption** révèlent pourquoi le changement s'enlise ou réussit. L'[[alrahmi-org-drivers-ai-adoption-he-2026|étude des moteurs organisationnels]] montre que la culture organisationnelle interne et les attributs technologiques (compatibilité, avantage relatif, faible complexité) catalysent l'adoption de l'IA, la [[regulation|réglementation]] gouvernementale agissant comme un facilitateur externe — des dynamiques sensibles au contexte que les modèles de [[technology-acceptance-model|technologie acceptée]] au niveau individuel ne saisissent pas. À l'inverse, l'[[ai-pedagogical-orientation|étude sur l'orientation des enseignants]] constate que l'interprétation épistémique qu'un enseignant fait de l'IA — son orientation pédagogique quant à ce que l'IA signifie pour le savoir disciplinaire — est le plus fort prédicteur de l'adoption, alors que les initiatives institutionnelles et les données démographiques sont d'étonnamment faibles prédicteurs. Cela invite à la prudence : les plans stratégiques descendants ont un impact limité s'ils n'engagent pas les croyances du corps enseignant, et les réseaux entre pairs ascendants (les collègues de département constituaient la principale source d'information) comptent plus que les initiatives centrales.
+
+L'appropriation est le mécanisme que le paragraphe ci-dessus nomme sans le mesurer. Une communauté de pratique inter-établissements de plus de 150 membres, dont quinze construisaient effectivement, a produit une ressource d'[[ai-literacy|littératie en IA]] destinée aux étudiants, puis l'a portée dans les cours, où les premiers adoptants l'ont intégrée et ont réécrit le cadrage pour leur discipline ; elle a attiré 2 596 vues de 582 utilisateurs lors de son premier trimestre. Les auteurs situent la limite dans ce même mécanisme. La participation volontaire rend les adoptants auto-sélectionnés, et un cours dont le coordinateur n'était jamais présent hérite d'une icône sans le cadrage, ce qui peut se lire comme de la conformité. L'article nomme ce risque et ne peut pas le mesurer ([[lindsay-ai-power-up-ai-literacy-resource-2025|Lindsay et al., 2025]]).
 
 **Les études de cas de transformation institutionnelle** montrent comment ces leviers se déploient dans la pratique. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] analyse le changement stratégique de l'université Lingnan selon quatre dimensions — la montée en gamme de l'enseignement par l'IA, la priorisation des compétences humaines irremplaçables, le renouvellement des programmes et la préservation des valeurs éthiques et culturelles — illustrant comment un établissement de longue date peut conduire un changement [[generative-ai|sous l'effet de l'IA générative]] sans renoncer à son identité. Il formule la transformation comme intellectuelle plutôt que technocentrique, offrant aux dirigeants institutionnels un modèle par étapes pour imposer la littératie en IA tout en préservant la mission humaniste.
 

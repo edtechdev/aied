@@ -1,7 +1,7 @@
 ---
 title: "Les environnements d'apprentissage comme systèmes"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,8 @@ La posture est un bricolage, et il vaut la peine de dire explicitement à quelle
 **Théorie de l'activité.** La [[activity-theory-aied|théorie de l'activité]] (CHAT) analyse l'apprentissage et le travail comme des systèmes d'activité collectifs, médiés par des outils et orientés vers un objet, composés de sujet, d'objet, d'outils, de communauté, de règles et de division du travail. Sa contribution distinctive est que **les contradictions internes au système d'activité sont le moteur du développement**, et non des défauts à éliminer — ce qui en fait un instrument de diagnostic pour repérer où un outil d'IA a déplacé la division du travail sans que quiconque n'ait accepté ce déplacement.
 
 **Théorie de l'acteur-réseau.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] traite les artefacts non humains comme des participants constitutifs du réseau plutôt que comme des outils utilisés par des humains, et modélise la créativité comme un effet émergent des réseaux socio-techniques — une interaction triadique de stabilisation, de déstabilisation et de re-stabilisation tracée à travers la problématisation, l'intéressement, l'enrôlement et la mobilisation. Sa contribution ici est l'insistance sur le fait qu'un agent d'IA est un acteur du réseau, non l'instrument d'un acteur, et que ses effets apparaissent par la re-stabilisation du réseau plutôt que par ses caractéristiques.
+
+Un espace d'apprentissage est produit, et non donné, et sa production traverse les niveaux. En lisant 16 séances avec 22 jeunes gens à travers la triade de Lefebvre, Dyer et ses collègues placent les valeurs par défaut d'entraînement d'un modèle et ses présupposés sur le handicap dans l'espace conçu, le souhait d'un apprenant de se voir dans l'image dans l'espace vécu, et son clic sur « recréer » dans la pratique spatiale. L'exclusion apparaît dans la collision des trois, si bien que rien ne change au niveau du cours ni de l'institution avant qu'un outil d'image construit à cette fin n'efface l'enfant qui avait demandé à se voir lui-même et son ami. Les valeurs par défaut de représentation sont une propriété de l'environnement, testable dans la [[learning-design|conception pédagogique]] plutôt que par le seul [[bias-mitigation|audit des biais]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et coll., 2026]]).
 
 **Connectivisme.** Le connectivisme est la tradition qui autorise le plus directement à traiter un environnement d'apprentissage comme un réseau de nœuds et de liens plutôt que comme un contenant pour esprits individuels.
 

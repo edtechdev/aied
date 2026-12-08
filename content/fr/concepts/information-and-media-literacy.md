@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
@@ -71,6 +71,8 @@ La troisième est la capacité. Dans une enquête auprès de 412 bibliothécaire
 
 Les questions fondatrices de la littératie médiatique supposaient un créateur avec une intention. Les deepfakes, le clonage vocal et les bots automatisés brisent cette hypothèse de trois manières : l'artefact peut n'avoir aucun auteur humain, le public peut être synthétique, et l'intention peut être une optimisation de l'engagement plutôt qu'une persuasion par quelqu'un.
 
+Une quatrième rupture est plus discrète : la personne représentée peut n'être le choix de personne. Des invites sans mention de genre renvoyaient encore un professeur blanc en costume pour une demande générique de cours magistral dans un séminaire de troisième cycle en médias, et une demande portant sur une chercheuse travaillant sur les médias renvoyait un homme asiatique. Nommer le sujet aggravait les choses : avec « sur le féminisme » ajouté, la chercheuse disparaissait et l'image devenait une affiche de slogans. La littératie médiatique a donc un objet représentationnel à côté de la provenance, parce qu'une invite non marquée est remplie à partir de la distribution d'entraînement et que l'effacement arrive sous la forme d'une image plausible plutôt que d'un refus, ce qui place la lecture de ces valeurs par défaut à l'intérieur de la [[ai-literacy|littératie en IA]] ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
 **L'argument personnalisé est le modèle de menace de persuasion actuel.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] ont randomisé 900 adultes américains dans des débats en ligne de dix minutes contre un humain ou GPT-4, avec ou sans six champs démographiques ordinaires. GPT-4 non personnalisé était statistiquement indiscernable d'un adversaire humain, tandis que GPT-4 personnalisé augmentait de 81,2 % les chances d'accord après le débat et était plus persuasif dans 64,4 % des cas. Les participants ont identifié un adversaire IA dans environ trois débats sur quatre, mais se sont déplacés davantage lorsqu'ils croyaient que l'adversaire était une IA, si bien que la détection de la source n'a pas fonctionné comme une inoculation. La manipulation était invisible dans la prose : les mesures de style différaient peu entre les conditions, ce qui situe l'avantage dans les arguments choisis plutôt que dans la manière dont ils étaient écrits.
 
 Les preuves du curriculum suggèrent que les écoles n'ont pas rattrapé leur retard. Les entretiens d'experts décrivent la [[teacher-education|formation des enseignants]] comme la contrainte déterminante plutôt que la résistance des étudiants, et plaident pour un cadrage de [[critical-pedagogy|pédagogie critique]] qui traite l'évaluation comme une pratique éthique et participative au lieu d'une formation aux outils. Un rapport commandé pour les médias de service public a constaté que l'offre pour les 14-19 ans penchait vers des compétences fonctionnelles en IA et s'éloignait de l'évaluation critique, malgré l'examen de plus de 40 cadres et des entretiens avec 35 experts ([[ai-literacies-young-adults-2025|le rapport sur les littératies en IA, 2025]]).
@@ -96,7 +98,7 @@ Les enseignants peuvent traiter la sortie d'un détecteur comme une preuve plut�
 
 Les concepteurs de programmes peuvent garder la production dans le cours. Faire des médias est ce qui rendait la critique concrète dans les études examinées ici, et générer avec l'IA ne la soutient que lorsque les étudiants examinent les choix que l'outil a faits pour eux.
 
-Noter le construit comme une performance plutôt qu'une attitude déplace le point faible dans la lumière. Dans un essai Code Craft de huit semaines mené auprès de 28 étudiants thaïlandais de premier cycle, la littératie numérique est passée de 1,51 à 2,82 sur une [[rubrics|grille d'évaluation]] à trois points, mais la gestion de l'information s'établissait en moyenne à 1,92 et la création d'information à 2,05, contre 2,36 pour la communication et le travail avec autrui ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij et Khlaisang, 2026]]). Les scores les plus faibles siégeaient du côté de la production du construit, là où un cours qui s'arrête à la recherche et à l'évaluation n'arrive jamais.
+Noter le construit comme une performance plutôt qu'une attitude déplace le point faible dans la lumière. Dans un essai Code Craft de huit semaines mené auprès de 28 [[undergraduate-education|étudiants thaïlandais de premier cycle]], la littératie numérique est passée de 1,51 à 2,82 sur une [[rubrics|grille d'évaluation]] à trois points, mais la gestion de l'information s'établissait en moyenne à 1,92 et la création d'information à 2,05, contre 2,36 pour la communication et le travail avec autrui ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij et Khlaisang, 2026]]). Les scores les plus faibles siégeaient du côté de la production du construit, là où un cours qui s'arrête à la recherche et à l'évaluation n'arrive jamais.
 
 Les responsables de programme peuvent placer un bibliothécaire ou un spécialiste des médias dans le flux de travail. Le résultat d'enseignement le plus fort de cette littérature vient d'une conception où la consultation humaine était intégrée plutôt que proposée après coup.
 
@@ -104,7 +106,7 @@ Les formateurs d'enseignants peuvent évaluer la capacité du personnel avant qu
 
 ## Limites des preuves
 
-La plupart des études ici sont petites, [[self-report-measures|auto-déclarées]] ou les deux : 236 étudiants dans une enquête, 36 enfants dans une intervention, 412 bibliothécaires s'auto-évaluant. La visibilité bibliométrique n'est pas la pratique, et les auteurs scientométriques le disent explicitement. Aucune étude examinée ici n'évalue un programme combiné de littératie informationnelle et médiatique, et les outils de détection et de vérification des faits que la littérature de pratique recommande sont largement non mesurés dans ces sources. L'affirmation selon laquelle la vérification alimentée par l'IA améliore les résultats doit être traitée comme une hypothèse de conception jusqu'à ce que quelqu'un la teste contre un groupe témoin.
+La plupart des études ici sont petites, [[self-report-measures|auto-déclarées]] ou les deux : 236 étudiants dans une enquête, 36 enfants dans une intervention, 412 bibliothécaires s'auto-évaluant. La visibilité bibliométrique n'est pas la pratique, et les auteurs scientométriques le disent explicitement. Aucune étude examinée ici n'évalue un programme combiné de littératie informationnelle et médiatique, et les outils de détection et de vérification des faits que la littérature de pratique recommande sont largement non mesurés dans ces sources. L'affirmation selon laquelle la vérification alimentée par l'IA améliore les résultats doit être traitée comme une hypothèse de conception jusqu'à ce que quelqu'un la teste contre un groupe témoin. Le courant adjacent du pouvoir et de la résistance est développé sur la [[critical-ai-literacy|littératie critique en IA]].
 
 ## Idées fausses courantes
 

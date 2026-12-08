@@ -1,7 +1,7 @@
 ---
 title: Infrastructure institutionnelle d'IA
 created: "2026-11-12T12:35:00-05:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -12,7 +12,7 @@ discipline: [information technology]
 confidence: high
 contributors: [editor]
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T02:58:58-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -45,6 +45,8 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 Les établissements ont passé les premières années de l'[[generative-ai|IA générative]] à acheter de l'accès : une licence d'[[conversational-ai|agent conversationnel]] ici, un assistant de rédaction là, chacun avec ses propres conditions et son propre chemin de données. Le résultat est un portefeuille que personne ne peut décrire en une phrase, et un ensemble de questions — où est partie cette invite, qui a approuvé ce modèle, combien avons-nous dépensé — auxquelles aucun bureau unique ne peut répondre. L'argument selon lequel cette couche médiatise le sens plutôt qu'elle ne se contente de livrer des outils est développé dans la page [[critiques-of-ai-in-education|Critiques de l'IA en éducation]].
 
 Traiter l'IA comme une infrastructure est la réponse. Cela signifie une couche de service partagée, une passerelle qui applique les règles de l'établissement à chaque requête, et assez de télémétrie pour voir le coût, la charge et les défaillances. L'affirmation de la littérature n'est pas que cela coûte moins cher. Elle est que cela fait de l'établissement la partie qui décide, ce qui est un type d'affirmation différent et plus difficile à tester.
+
+Du côté de l'enseignement, la couche institutionnelle se manifeste surtout comme une obstruction. Sur 31 études consacrées à des enseignants d'anglais à l'université, les lacunes institutionnelles ont produit 68 références codées à une frustration de compétence, contre 51 pour les étudiants. Le soutien institutionnel totalise 23 références à la satisfaction de compétence et 5 à l'affiliation ; une [[educational-policy-ai|politique]] floue ou absente est l'une des quatre contraintes que nomme la revue, aux côtés d'une formation qui s'arrêtait aux fonctions des outils et d'un soutien entre pairs ténu. Un établissement qui n'a pas tranché est vécu comme une menace pour la compétence plutôt que comme une permission retenue, ce qui est le versant coût de l'affirmation selon laquelle l'infrastructure fait de l'institution la partie qui décide. Les décomptes pondèrent l'attention dans la littérature, et non les enseignants ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 Les articles rassemblés ici élargissent aussi ce qui compte comme infrastructure. Deux concernent l'inférence pour le dialogue et l'enseignement, un concerne le bureau du registraire, et un concerne les dossiers d'évaluation. Une fois que l'articulation des cours, l'[[learning-analytics|analyse]] de la charge de travail et l'accumulation de preuves dépendent d'embeddings et d'appels de modèles, l'arrière-bureau fait autant partie de la pile que la baie de GPU. L'argument est que l'infrastructure est partout où un établissement a discrètement délégué une décision à un modèle.
 

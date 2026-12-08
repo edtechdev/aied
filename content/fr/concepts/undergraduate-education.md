@@ -1,7 +1,7 @@
 ---
 title: "Premier cycle universitaire"
 created: "2026-11-15T11:52:55-05:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -9,7 +9,7 @@ technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -115,7 +115,7 @@ Les étudiants de première année arrivent avec des habitudes formées à l'éc
 
 ## Connexions
 
-Le premier cycle se situe entre deux cycles étudiés avec des méthodes différentes. L'[[secondary-education|enseignement secondaire]] suppose une fréquentation obligatoire, un adulte qui médiatise l'outil et la classe comme unité de déploiement. L'enseignement au premier cycle suppose des apprenants qui fixent leurs propres horaires et traite le cours comme unité. L'[[higher-ed|enseignement supérieur]] est le cadre plus large — [[governance|gouvernance]], [[educational-development|développement pédagogique]], achats et programmes professionnels — et l'essentiel des données sur l'exactitude de la notation et la [[educational-policy-ai|politique institutionnelle]] s'y trouve. Les [[graduate-education|études de cycle supérieur]] déplacent l'unité de travail du cours vers la recherche supervisée, où la question devient le jugement. L'[[education-levels|ensemble des cycles]] présente la série complète.
+Le premier cycle se situe entre deux cycles étudiés avec des méthodes différentes. L'[[secondary-education|enseignement secondaire]] suppose une fréquentation obligatoire, un adulte qui médiatise l'outil et la classe comme unité de déploiement. L'enseignement au premier cycle suppose des apprenants qui fixent leurs propres horaires et traite le cours comme unité. L'[[higher-ed|enseignement supérieur]] est le cadre plus large — [[governance|gouvernance]], [[educational-development|développement pédagogique]], achats et [[professions-education|programmes professionnels]] — et l'essentiel des données sur l'exactitude de la notation et la [[educational-policy-ai|politique institutionnelle]] s'y trouve. Les [[graduate-education|études de cycle supérieur]] déplacent l'unité de travail du cours vers la recherche supervisée, où la question devient le jugement. L'[[education-levels|ensemble des cycles]] présente la série complète.
 
 ## Implications pour la pratique
 

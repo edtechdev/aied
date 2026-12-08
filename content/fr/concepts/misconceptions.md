@@ -1,7 +1,7 @@
 ---
 title: "Idées fausses sur l'IA"
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 connected_videos: [ai-myths-in-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 ---
@@ -52,7 +52,7 @@ Les idées fausses sur l'IA importent parce qu'elles sont le précurseur cogniti
 
 ## Ce que sont les idées fausses sur l'IA
 
-Une idée fausse n'est pas ici une simple ignorance du fonctionnement d'un modèle — c'est une croyance activement entretenue, souvent auto-renforçante, qui produit des erreurs systématiques dans la manière dont les étudiants interagissent avec l'IA. Elles sont directement analogues aux idées fausses sur un domaine étudiées dans les [[learning-sciences|sciences de l'apprentissage]] : stables, plausibles, et résistantes à la correction jusqu'à ce qu'on les confronte. Les corriger est un objectif central de l'éducation à l'[[ai-literacy|littératie en IA]] et à la [[trust-calibration|calibration de la confiance]].
+Une idée fausse n'est pas ici une simple ignorance du fonctionnement d'un modèle — c'est une croyance activement entretenue, souvent auto-renforçante, qui produit des erreurs systématiques dans la manière dont les étudiants interagissent avec l'IA. Elles sont directement analogues aux idées fausses sur un domaine étudiées dans les [[learning-sciences|sciences de l'apprentissage]] : stables, plausibles, et résistantes à la correction jusqu'à ce qu'on les confronte. Les corriger est un objectif central de l'éducation à l'[[ai-literacy|littératie en IA]] et à la [[trust-calibration|calibration de la confiance]]. Dans les classes d'informatique, elles prennent des formes concrètes : sur 145 étudiants en informatique, 56,6 % entretenaient une croyance erronée sur les raisons de l'échec de la complétion de code, et 29 pensaient que l'outil récupère le code stocké par d'autres utilisateurs ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Idées fausses courantes dans les contextes académiques
 
@@ -68,6 +68,8 @@ Une idée fausse n'est pas ici une simple ignorance du fonctionnement d'un modè
 - **L'illusion de l'amicalité-sécurité (enfants)** — croire qu'une IA à l'air amical est intrinsèquement sûre et moins susceptible d'espionner. [[open-source|open source]]. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] ont interrogé 71 enfants âgés de 10 à 16 ans (*M*âge = 12,90) et mené six groupes de discussion (n = 36) autour du robot social à code source ouvert Blossom, constatant que les connaissances fondamentales sur l'IA augmentaient de manière fiable avec l'âge (*M* = 4,41 sur 6 ; β = 0,17) tandis que les attitudes en matière de sécurité restaient ambivalentes (importance *M* = 2,51, sécurité actuelle *M* = 2,77 sur une échelle de 1 à 4), ce que résume la croyance d'un enfant de 12 à 13 ans selon laquelle « peut-être que s'ils sont de bons amis il n'espionne pas tant » — aux côtés de la croyance que les connaissances de l'IA peuvent être supprimées d'une simple pression sur un bouton, que le piratage mène à l'enlèvement, et que « le wifi irradie dans le cerveau ».
 
 La zone grise de l'intégrité a une structure, et pas seulement deux extrêmes. Des entretiens menés auprès de 20 étudiants, accompagnés de leurs journaux de conversation et des documents du cours, ont identifié cinq sites distincts où vit la politique d'IA, de l'intention des enseignants à la politique formelle et à l'auto-politique de l'étudiant jusqu'à la pratique réelle, plus 23 rationalisations distinctes réparties en six classes ([[student-rationalization-ai-writing|Kim et al., 2026]]). Les rationalisations étaient ad hoc et a posteriori, assemblées pour expliquer un usage déjà survenu plutôt que pour le guider. Une interdiction stricte n'a pas empêché l'usage, elle a intensifié le conflit moral chez les étudiants qui voulaient s'y conformer, ce qui place la cible de correction dans le site de la politique plutôt que dans l'énoncé de la règle.
+
+Un étudiant peut surestimer et sous-estimer la même machine en même temps. Dans des groupes de discussion réunissant dix élèves australiens de 11 à 13 ans, [[mills-genai-misconceptions-middle-school-2026|Mills et Morrison]] ont entendu décrire l'IA générative à la fois comme un coffre omniscient et comme une recherche web qui renvoie la source la plus confiante. Ces mêmes élèves entretenaient aussi la croyance opposée que l'outil ne peut être aussi intelligent que son utilisateur, et presque aucun n'a mentionné la fabrication quand on les interrogeait directement sur ses limites. Les inventaires existants d'idées fausses proviennent largement de l'enseignement supérieur. La version collégienne y ajoute un modèle de récupération de la machine, auquel un avertissement sur l'hallucination n'a rien à raccrocher.
 
 ## Mythes institutionnels et publics sur l'IA
 
@@ -94,6 +96,8 @@ Les idées fausses pédagogiques des enseignants en sont l'image miroir : non pa
 ## Corriger les idées fausses
 
 La correction n'est pas une divulgation ponctuelle mais un processus continu d'[[ai-literacy|IA literacy]] qui développe la [[metacognition|métacognition]] et l'[[self-regulated-learning|apprentissage autorégulé]] : aider les étudiants (et les adultes qui les entourent) à surveiller leur dépendance, à calibrer quand se fier à un modèle et quand le questionner, et à voir le coût du contournement de leur propre [[cognitive-offloading|travail cognitif]]. Parce que les idées fausses sont résistantes, elles se traitent le mieux par une confrontation directe avec les preuves — y compris le constat que les étudiants ne *perçoivent souvent pas* le préjudice pour l'apprentissage que cause l'usage abusif de l'IA.
+
+La confrontation n'est pas un déplacement. Un atelier de soixante minutes dont le volet technique retraçait le pré-entraînement, l'affinage et l'apprentissage par renforcement a laissé la croyance sur la récupération là où il l'avait trouvée : 35 % des répondants affirmaient encore que ChatGPT cherche sur Internet, contre 36 % avant, et 53 % des 36 participants avaient acquiescé pendant la séance à l'idée que le modèle est entraîné sur du matériel internet sans intervention humaine. Le distracteur était celui que le volet était construit pour éliminer, ce qui plaide pour mesurer la croyance spécifique de part et d'autre de l'enseignement plutôt que de déduire qu'une explication correcte a été assimilée ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 **Le texte de réfutation est une technique de correction centrale.** Parce que les idées fausses sont activement entretenues et résistantes, la stratégie la plus directement fondée sur les preuves est le [[refutation-text|texte de réfutation]] — un texte pédagogique qui énonce l'idée fausse, la réfute explicitement, et présente la conception correcte. C'est la même famille de technique que celle utilisée pour corriger les idées fausses sur un domaine étudiées en [[learning-theories|sciences de l'apprentissage]], appliquée ici aux croyances des étudiants sur l'IA elle-même. La recherche sur le [[refutation-text|texte réfutatif]] synthétise comment cela se joue dans l'[[ai-education|IA en éducation]] de trois manières complémentaires :
 

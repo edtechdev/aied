@@ -8,7 +8,7 @@ url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -39,7 +39,7 @@ Primer est un [[open-source|système open source]] pour construire une [[simulat
 
 ## Ce que vous pouvez en faire
 
-L'entretien pose une question à la fois : la leçon, le niveau et les connaissances préalables des étudiants, les idées fausses courantes, l'approche de l'enseignant et la manière dont la réussite sera évaluée. Les enseignants peuvent parler ou écrire, et téléverser des programmes, des plans de cours ou des [[rubrics|grilles d'évaluation]]. En retour vient un document de conception qui couvre les objectifs, le déroulé du scénario, les personnages, les enjeux et la logique d'adaptation ; l'enseignant le révise et l'approuve comme un plan de cours. Cinq agents le construisent ensuite : Intake, Design, Casting Director, Image Generation et Experience Builder, qui assemble le résultat pour un seul étudiant ou une classe entière.
+L'entretien pose une question à la fois : la leçon, le niveau et les [[prior-knowledge|connaissances préalables]] des étudiants, les [[misconceptions|idées fausses]] courantes, l'approche de l'enseignant et la manière dont la réussite sera évaluée. Les enseignants peuvent parler ou écrire, et téléverser des programmes, des plans de cours ou des [[rubrics|grilles d'évaluation]]. En retour vient un document de conception qui couvre les objectifs, le déroulé du scénario, les personnages, les enjeux et la logique d'adaptation ; l'enseignant le révise et l'approuve comme un plan de cours. Cinq agents le construisent ensuite : Intake, Design, Casting Director, Image Generation et Experience Builder, qui assemble le résultat pour un seul étudiant ou une classe entière.
 
 À l'exécution, trois agents font face à l'étudiant. Un mentor active les connaissances préalables et fait émerger les idées fausses. Un agent d'entraînement joue un interlocuteur de jeu de rôle ou un élève en teachback, où l'étudiant explique un concept et révise son explication lorsqu'on le questionne. Un agent de rétroaction travaille à partir de la transcription, en discutant de moments précis et de la façon dont l'apprentissage se prolonge au-delà du scénario. Chaque agent a un personnage dans l'univers et une couche pédagogique qui suit les objectifs et recueille des preuves, et l'enseignant reçoit des rapports individuels et agrégés.
 

@@ -1,7 +1,7 @@
 ---
 title: Auto-évaluation
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -12,7 +12,7 @@ level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
 translation_of: concepts/self-assessment
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -54,7 +54,7 @@ Les deux importent dans la conception de l'[[assessment|évaluation]] à l'ère 
 
 Les pratiques qui relèvent de cette rubrique sont familières : l'auto-notation contre une grille, la révision par soi d'un brouillon avant remise, l'autocontrôle des solutions de problèmes, les [[reflection|invites réflexives]] demandant ce qu'un apprenant ferait différemment, et les tâches de prédiction où un étudiant estime sa performance puis la compare. Leur visée est développementale. Un étudiant qui révise son propre brouillon au regard de critères répète l'appréciation que forment aussi la révision par les pairs et le retour d'information de l'enseignant, et bâtit la norme interne qu'il utilisera lorsque personne ne regarde.
 
-Les preuves que la technique fonctionne, et sur la version qui fonctionne, viennent surtout de l'écriture et des recherches sur l'apprentissage autorégulé. Dans une étude comparative de la littératie du retour d'information, des étudiants de première année de premier cycle (N = 118 en Chine, 56 dans un groupe IA générative et 62 dans un groupe pairs) ont effectué trois cycles d'auto-évaluation sur un semestre. L'avantage du groupe IA générative sur le groupe pairs était faible, seulement 0,17 point d'échelle (eta carré partiel = 0,03), et la conclusion pratique de l'étude est celle qui revient : l'auto-évaluation a besoin d'étayage. Ce sont les grilles pré-entraînées, les lignes directrices sur les prompts et les fiches de travail qui séparent un cycle d'auto-évaluation qui bâtit la [[feedback-literacy|littératie du retour d'information]] d'un cycle qui produit de la [[cognitive-offloading|décharge]].
+Les preuves que la technique fonctionne, et sur la version qui fonctionne, viennent surtout de l'écriture et des recherches sur l'apprentissage autorégulé. Dans une étude comparative de la littératie du retour d'information, des [[undergraduate-education|étudiants de première année de premier cycle]] (N = 118 en Chine, 56 dans un groupe IA générative et 62 dans un groupe pairs) ont effectué trois cycles d'auto-évaluation sur un semestre. L'avantage du groupe IA générative sur le groupe pairs était faible, seulement 0,17 point d'échelle (eta carré partiel = 0,03), et la conclusion pratique de l'étude est celle qui revient : l'auto-évaluation a besoin d'étayage. Ce sont les grilles pré-entraînées, les lignes directrices sur les prompts et les fiches de travail qui séparent un cycle d'auto-évaluation qui bâtit la [[feedback-literacy|littératie du retour d'information]] d'un cycle qui produit de la [[cognitive-offloading|décharge]].
 
 L'auto-évaluation est aussi le lieu où le cycle de l'[[self-regulated-learning|apprentissage autorégulé]] devient visible comme une compétence plutôt que comme une disposition. Dans une étude de statistiques de premier cycle, les étudiants qui avaient reçu une formation explicite à un étayage axé sur le raisonnement (indices progressifs et invites de vérification) ont mieux performé sur une tâche ultérieure tentée sans aucune assistance du modèle et ont montré un meilleur calibrage de l'auto-évaluation que les étudiants qui s'appuyaient sur le modèle de manière acritique. La partie intéressante est la seconde mesure : les estimations, par le groupe formé, de sa propre compréhension s'alignaient mieux sur ce qu'il pouvait réellement faire. Une technique visant la réflexion a changé une propriété de mesure de l'apprenant.
 

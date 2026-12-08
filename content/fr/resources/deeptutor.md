@@ -6,7 +6,7 @@ type: resource
 summary: "La publication open source du cadre de tutorat agentique DeepTutor : un espace de travail unique pour le tutorat, la génération de questions, la pratique vers la maîtrise, la recherche et la visualisation, avec une mémoire d'apprenant inspectable."
 url: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
-resource_type: [developer tool, collection of tools]
+resource_type: [ai tutor, developer tool, collection of tools]
 access: [free]
 license: "Apache 2.0"
 last_verified: "2026-09-20"
@@ -28,6 +28,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
+connected_videos: [deeptutor-ollama-lifelong-tutoring]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*

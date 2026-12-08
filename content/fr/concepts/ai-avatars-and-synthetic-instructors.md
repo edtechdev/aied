@@ -1,7 +1,7 @@
 ---
 title: "Avatars IA et instructeurs synthétiques"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ Le propos est organisé par rôle : quel rôle l'humain synthétique occupe, que
 
 ## Six rôles qu'un humain synthétique peut occuper
 
-**Enseignant à l'écran.** Un présentateur cloné délivre une vidéo enregistrée. Dans un grand cours universitaire en ligne, [[personalized-ai-generated-videos-preference-2026|Tomlinson et coll. (2026)]] ont produit trois variantes adaptées au domaine de chaque sujet avec un avatar HeyGen cloné à partir de l'enseignant, relues avant publication et poussées vers le LMS.
+**Enseignant à l'écran.** Un présentateur cloné délivre une vidéo enregistrée. Dans un grand [[undergraduate-education|cours de premier cycle]] en ligne, [[personalized-ai-generated-videos-preference-2026|Tomlinson et coll. (2026)]] ont produit trois variantes adaptées au domaine de chaque sujet avec un avatar HeyGen cloné à partir de l'enseignant, relues avant publication et poussées vers le LMS.
 
 **Tuteur ou agent pédagogique.** [[elevate-genai-virtual-tutors|ELEVATE]] construit un tuteur avatar en 3D qui tourne entièrement sur du matériel local, avec une couche destinée à l'enseignant contrôlant la persona, la voix, la posture et le rythme. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] décrit le même rôle dans les médias immersifs : un agent qui guide, questionne et explique.
 

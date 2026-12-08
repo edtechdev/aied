@@ -1,14 +1,14 @@
 ---
 title: "Histoire de l'IA en éducation"
 created: "2026-08-23T13:00:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
 translation_of: concepts/history-of-aied
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -67,7 +67,7 @@ L'arrivée de l'[[generative-ai|IA générative]] — une large famille qui incl
 
 **Un nouveau type de capacité.** Les systèmes d'AIED antérieurs modélisaient la cognition et délivraient une instruction structurée (la tradition d'Anderson). Les grands modèles de langue accomplissent une génération ouverte — produisant dissertations, explications, code et dialogues — ce qui met au premier plan l'autonomie et la créativité de l'apprenant (la tradition de Papert) d'une manière dont les systèmes de tutorat intelligent antérieurs étaient incapables. C'est pourquoi le moment présent ravive si fortement la tension contrôle-autonomie : le même outil peut être déployé comme un tuteur intelligent de nouvelle génération (contrôlant les résultats) ou comme un co-rédacteur créatif et un partenaire de réflexion (amplifiant l'autonomie).
 
-**Une inversion de l'équation d'accès.** Historiquement, le tutorat personnalisé était rare et coûteux ; l'IA générative a rendu le soutien individuel adaptatif presque gratuit et universel — abaissant fortement les barrières d'accessibilité et de coût qui structuraient l'AIED antérieure. Mais elle a aussi introduit de nouveaux risques : [[bias-mitigation|biais algorithmiques]], [[hallucination-risk|hallucination]], surveillance, collecte de données, et déqualification des éducateurs.
+**Une inversion de l'équation d'accès.** Historiquement, le tutorat personnalisé était rare et coûteux ; l'IA générative a rendu le soutien individuel adaptatif presque gratuit et universel — abaissant fortement les barrières d'accessibilité et de coût qui structuraient l'AIED antérieure. Mais elle a aussi introduit de nouveaux risques : [[bias-mitigation|biais algorithmiques]], [[hallucination-risk|hallucination]], surveillance, collecte de données, et [[deskilling|déqualification]] des éducateurs.
 
 **Un regain d'intérêt pour la littératie en IA et les usages abusifs.** L'ère de l'IA générative a rendu la [[ai-literacy|littératie en IA]] urgente et recadré les débats sur l'[[academic-integrity|intégrité académique]] (détection contre dialogue), tout en ranimant des préoccupations de longue date sur l'automatisation, la standardisation et la dépendance épistémique. Ce sont là les expressions modernes des tensions originelles du domaine.
 

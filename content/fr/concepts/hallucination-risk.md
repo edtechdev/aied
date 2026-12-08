@@ -1,7 +1,7 @@
 ---
 title: "Risque d'hallucination"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 ---
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
@@ -46,6 +46,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 ## Introduction
 
 L'hallucination dans l'IA éducative prend plusieurs formes : des preuves fabriquées dans l'[[assessment|évaluation des étudiants]], un mauvais diagnostic trop sûr des connaissances de l'apprenant, et des explications au ton plausible mais incorrectes que les étudiants acceptent comme vraies. Le risque est amplifié en éducation parce que l'asymétrie de savoirs entre l'IA et l'apprenant place ce dernier en mauvaise posture pour vérifier les productions de l'IA. Un contexte supplémentaire est celui des lectures de cours générées par l'IA qui se substituent à un manuel : dans un cours de deuxième cycle qui a ainsi remplacé son manuel commercial, seulement environ 0.80% des 4 487 pages journalisées portaient une citation dans le texte de style APA et les chaînes DOI étaient pratiquement absentes, de sorte que la plupart des affirmations ne pouvaient être auditées de l'intérieur de l'artefact ([[sidorkin-ai-generated-course-readings-2026|Sidorkin, 2026]]). Ce déficit de traçabilité est distinct d'une réponse fausse, parce que le texte se lit comme faisant autorité tout en offrant des moyens internes de confirmation limités.
+
+**Certaines fabrications échouent bruyamment, et cette scission compte.** Là où la production est exécutable, une classe d'erreurs est attrapée par la chaîne d'outils plutôt que par le lecteur : dans un cours de développement logiciel de 96 heures, les assistants citaient des bibliothèques absentes, inventaient des méthodes et employaient des points d'accès obsolètes dans du code syntaxiquement correct, et les erreurs apparaissaient à la compilation ou à l'exécution. Les équipes les ont contenues par l'intégration continue, des vérifications dans la documentation officielle et des tests indépendants de chaque point d'accès suggéré. Ce qui échappait à ces contrôles était plus subtil — des erreurs de logique et des cas limites mal traités à l'intérieur de productions convaincantes —, ce qui est le mode de défaillance que la [[human-in-the-loop-ai|relecture humaine]] doit encore attraper ([[fontela-schenone-ai-tools-software-development-management-2026|Fontela et Schenone, 2026]]).
 
 Le risque dépend aussi de la langue : [[genai-l2-written-feedback-scoping-review-2026|Crosthwaite et Sun (2026)]] ont constaté une détection des erreurs forte en anglais mais plus faible en grec et en chinois, avec des hallucinations et des lectures erronées de l'intention de l'auteur dans la rétroaction écrite en L2.
 
@@ -85,3 +87,5 @@ Détecter est une chose ; la disposition à regarder en est une autre. [[lau-cri
 - **« Les erreurs sont évidentes quand elles apparaissent. »** Une IA diagnostiquant des mathématiques manuscrites pouvait **fabriquer des citations de preuves inexistantes tout en affirmant sa confiance**. La défaillance n'était pas une réponse plausible mais fausse ; c'était un étayage inventé présenté avec certitude, la variété la plus difficile à attraper parce qu'elle se lit précisément comme la preuve qu'un lecteur attentif souhaiterait.
 - **« Une production sans citation est un problème de mise en forme. »** Dans un cours de troisième cycle qui avait remplacé son manuel commercial par des lectures générées par l'IA, seules **environ 0,80 % des 4 487 pages journalisées portaient une citation intratextuelle de style APA**. C'est une absence de provenance sur l'ensemble, et non une omission occasionnelle, ce qui signifie que la vérification n'a aucun point de départ.
 - **« L'hallucination est un problème de génération de modèle que les modèles plus récents résolvent. »** La plage de taux va de 10 à 40 % sur 125 études, ce qui est une propriété de la tâche et du déploiement autant que du modèle. Réduire les taux est un progrès réel et ne change rien au fait qu'un lecteur doit pouvoir vérifier.
+
+Les taux d'erreur ne sont pas un seul chiffre. Une revue systématique de 53 études empiriques sur l'IA générative dans l'enseignement supérieur, menée par [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva et ses collègues]], rapporte des taux de fabrication propres au domaine situés entre 12 et 28 pour cent, seulement 16 pour cent des contenus de cours générés satisfaisant les critères de qualité de la revue, et une exactitude quasi parfaite sur les tâches à ensemble fermé, qui s'effondrait dès que les items sortaient de la distribution d'entraînement. Ce schéma compte pour quiconque fixe une règle de vérification : un modèle fiable sur les questions que vous avez déjà posées n'est pas pour autant fiable sur celles que vous n'avez pas posées.

@@ -1,7 +1,7 @@
 ---
 title: "Conception universelle de l'apprentissage"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [special education]
 confidence: high
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-11-20T09:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ L'UDL repose sur l'idée que la variabilité des apprenants est la norme, et non
 
 L'[[generative-ai|IA générative]] crée de nouvelles opportunités et de nouveaux risques pour l'UDL. L'IA peut personnaliser la représentation et offrir des voies alternatives, au service de l'[[personalized-learning|apprentissage personnalisé]] et de l'accessibilité. Mais elle peut aussi encoder des biais, présupposer des styles de communication dominants et — si elle réduit l'autonomie de l'apprenant — saper le principe d'engagement. La [[research-methods-aied|recherche]] sur l'[[ai-misuse-learning-harm|usage néfaste de l'IA]] et l'équité montre que les outils d'IA doivent être conçus selon des principes inclusifs, sans quoi ils reconduisent les écarts d'[[equity-in-ai-education|équité]]. L'UDL éclaire donc à la fois la manière dont l'IA est déployée et la façon dont la littératie en IA et l'évaluation sont conçues pour être équitables face à la variabilité des apprenants.
 
+**Le rythme est une propriété de l'accessibilité, et non un détail de livraison.** Quatre enseignants en formation initiale ont placé des agents Gemini sur un [[educational-robotics|robot Raspberry Pi 5]] pour la pratique de l'anglais avec des apprenants lents, et constatent que la cadence décide de la participation avant le contenu : une réponse trop rapide, ou une relance déclenchée immédiatement, met fin à l'échange. Ils mettent aussi en œuvre l'UDL à l'intérieur d'un cadre fourni plutôt qu'en l'inventant, à partir d'une référence de prompt système orientée UDL couvrant un vocabulaire simple, des réponses courtes, la répétition, une rétroaction encourageante et des options de voix, ce qui étaye une thèse d'adaptation contextuelle plutôt que de conception indépendante ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee et Kim, 2026]]).
+
 L'équité par la conception est une manière concrète d'opérationnaliser cette position. Wenzel, Geiger et Liening (2026) fondent leur cadre CAIS-GBL pour les [[conversational-ai|agents conversationnels]] d'IA dans des jeux de [[simulation]] en gestion sur une approche explicite d'**équité par la conception** alignée sur la conception universelle de l'apprentissage, et en dérivent des méta-exigences couvrant l'engagement cognitif, [[motivation|motivationnel]], [[affective-computing|affectif]] et [[sociocultural-learning|socioculturel]]. Leurs principes et fonctionnalités de conception visent à prendre en charge les différences individuelles de forces, de difficultés et d'intérêts — une application concrète des principes de l'UDL à la conception d'un [[game-based-learning|apprentissage par le jeu]] adaptatif et assisté par l'IA.
 Un outil peut servir les trois principes de la CUA et néanmoins restreindre ce qu'un enseignant décide. [[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi (2026)]] soutient pour cette raison que rattacher un outil à un principe de la CUA est nécessaire mais non suffisant, et propose un audit annuel de déprofessionnalisation ainsi qu'un registre de dépendance aux fournisseurs parmi ses contrôles.
 
@@ -73,7 +75,7 @@ L'UDL transforme « réparer l'apprenant » en « réparer la conception ». Pou
 **Engagement — offrir de multiples façons de susciter et de soutenir la motivation.**
 - Laissez les apprenants choisir leur mode d'engagement : options par problème, par le jeu, par la discussion ou en autonomie.
 - Utilisez l'IA pour faire apparaître la pertinence — exemples personnalisés, liens avec le monde réel, choix du sujet — plutôt qu'une tâche générique unique.
-- *Exemple :* un cours utilise l'IA pour générer des exemples travaillés variés rattachés à différents intérêts d'apprenants (gestion, santé, arts), permettant aux élèves de choisir le contexte qui les motive.
+- *Exemple :* un cours utilise l'IA pour générer des [[worked-examples|exemples travaillés]] variés rattachés à différents intérêts d'apprenants (gestion, santé, arts), permettant aux élèves de choisir le contexte qui les motive.
 
 **Représentation — présenter l'information dans de multiples formats.**
 - Proposez le même contenu en texte, en audio, en vidéo et en version interactive — l'IA peut générer automatiquement des sous-titres, des transcriptions, des résumés et des explications alternatives à différents niveaux de lecture.

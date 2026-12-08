@@ -1,7 +1,7 @@
 ---
 title: "Le récit en éducation"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -9,7 +9,7 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T07:23:40-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,7 @@ Le récit prend appui sur la [[motivation|motivation]], l'[[student-engagement|e
 - **Le récit et la créativité :** le récit soutient la [[creativity|créativité]] et le développement de la [[language-learning|langue]], et sert à renforcer la motivation et l'engagement dans les contextes de [[k-12|primaire et secondaire]].
 - **Le récit numérique comme contrepoint à l'IA :** à mesure que l'[[generative-ai|IA générative]] progresse, le récit numérique est requalifié comme un véhicule des capacités émotionnelles, culturelles et narratives qui manquent à l'IA. Dans un modèle d'[[project-based-learning|apprentissage par projets]] pour l'enseignement de l'art et du [[design-education|design]], les étudiants ont traduit le patrimoine culturel local en récits [[multimodal|multimodaux]] répartis sur 92 œuvres de récit numérique, montrant comment le récit préserve la créativité humaine à l'ère de l'IA.
 - **Un récit généré est facile à produire et difficile à garder cohérent.** Avec 22 étudiants en STIM, la fiction interactive générée par l'IA était bien notée sur la clarté narrative (M = 4.11) et la longueur (M = 4.14), mais l'engagement se tenait au point neutre médian (M = 3.08) et la cohérence du contenu de l'histoire était la plus faible (M = 2.92) ([[ai-generated-interactive-fiction-education-2026|Rogosch and Schrader, 2026]]). La co-création hérite de cette faiblesse à la couche où l'histoire est censée faire son travail.
+- **Le coût de la co-création porte sur la structure, pas sur la qualité d'auteur.** Sur deux ateliers de quatre jours, 19 enfants de 8 à 14 ans ont écrit avec un bouton de suggestion (10) ou des invites fixes (9). Le groupe avec suggestions a modifié 73% de ce qu'il acceptait, accepté les détails de cadre 78% du temps et les rebondissements seulement 48%, et déclaré une [[agency|appropriation]] de 72.00 contre 75.56. Leurs histoires ont néanmoins obtenu 55.00 de narrativité contre 70.22, une différence descriptive dans une comparaison de cohortes. La qualité d'auteur au niveau de la phrase a survécu ; la structure qui porte une histoire, non ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).
 
 - **Le récit est le cadre évaluatif, et pas seulement la destination de la production.** Dans une école maternelle turque, 22 enfants ont construit des albums illustrés avec une enseignante qui rédigeait chaque invite d'image. Leurs jugements sur les images générées portaient sur leur adéquation au récit — laquelle des quatre candidates la classe garderait, si un objet supplémentaire « comme un pilote » y avait sa place, si une image était laide parce qu'une fleur demandée manquait — et s'accompagnaient de jugements de plausibilité tels que « un papillon avec des lunettes, ça ne peut pas être » ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). La narration a donné à la classe une raison d'inspecter les productions trait par trait, ce qui est précisément ce qui a rendu visible leur raisonnement sur l'outil.
 

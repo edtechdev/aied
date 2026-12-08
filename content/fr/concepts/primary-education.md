@@ -1,14 +1,14 @@
 ---
 title: "Enseignement primaire"
 created: "2026-11-15T11:52:55-05:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
 translation_of: concepts/primary-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ Le système n'est jamais tout le traitement. Un enseignant décide qui l'utilise
 
 - **La rétroaction adaptative a battu des consignes génériques bien faites.** Dans une expérience intra-sujet préenregistrée, 155 élèves allemands de cinquième et sixième année ont révisé six plans courts, trois avec une rétroaction de LLM sur leur propre texte et trois avec des consignes rédigées par des experts, appariées sur la structure, le ton et la longueur. La qualité médiane des plans est passée de 2 à 3 avec les consignes génériques et de 2 à 5 avec la rétroaction adaptative ([[ai-feedback-adaptivity-children-plans-2026|Sukjaitham et al., 2026]]).
 
-- **Un programme d'écriture de neuf semaines avec l'[[generative-ai|IA générative]] a modifié l'affect, pas la profondeur.** Avec 301 élèves de 5e et 6e année dans l'est de la Chine répartis par classe, le programme a élevé le soi idéal d'écriture en langue seconde et la résilience académique et amélioré l'usage de la langue. Il n'a pas modifié l'état d'esprit de croissance, l'engagement cognitif ou métacognitif, ni l'organisation, et les effets étaient faibles : êta-carré partiel de .030 pour la [[motivation|la motivation]] et de .014 pour l'usage de la langue ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
+- **Un programme d'écriture de neuf semaines avec l'[[generative-ai|IA générative]] a modifié l'affect, pas la profondeur.** Avec 301 élèves de 5e et 6e année dans l'est de la Chine répartis par classe, le programme a élevé le soi idéal d'écriture en langue seconde et la résilience académique et amélioré l'usage de la langue. Il n'a pas modifié l'[[mindset|état d'esprit de croissance]], l'engagement cognitif ou métacognitif, ni l'organisation, et les effets étaient faibles : êta-carré partiel de .030 pour la [[motivation|la motivation]] et de .014 pour l'usage de la langue ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
 
 - **Dépister l'écriture par comparaisons de modèles a battu la notation par grille à grande échelle.** Sept LLM ont jugé en comparaison par paires des textes informatifs de la 3e à la 6e année plutôt que de les noter sur des scores absolus de grille ; les notes convergeaient avec les notations des chercheurs (r = .59–.73), les notes moyennées sur trois vagues classaient la compétence en ELA avec un AUC de .82–.86, et les modèles plus coûteux n'ajoutaient guère de validité ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed, 2026]]).
 
@@ -85,7 +85,7 @@ Une rétroaction contingente sur la tentative propre de l'enfant fait ce que des
 
 - **La connaissance de l'IA croît avec l'âge ; le jugement de sécurité non.** Chez 71 enfants de 10 à 16 ans, les connaissances fondamentales sur l'IA augmentaient avec l'âge, β = 0.17. Les notes sur l'importance de la sécurité de l'IA (M = 2.51) et sur la sûreté actuelle de l'IA (M = 2.77) se regroupaient près du milieu d'une échelle en quatre points, sans effet de l'âge. Un enfant de 12 ans raisonnait ainsi : « s'ils sont de bons amis, il n'espionne pas tant » ([[children-ai-safety-misconceptions-2026|Leisten et al., 2026]]).
 
-- **Enseigner l'IA produit de grands gains [[self-report-measures|auto-déclarés]].** Une méta-analyse de 16 études qui enseignaient l'IA elle-même a regroupé 57 tailles d'effet issues de 3,837 élèves de la maternelle à la 12e année à g = 0.892, avec une hétérogénéité de I² = 94.68 %.
+- **Enseigner l'IA produit de grands gains mesurés.** Une méta-analyse de 16 études qui enseignaient l'IA elle-même a regroupé 57 tailles d'effet issues de 3,837 élèves de la maternelle à la 12e année à g = 0.892, avec une hétérogénéité de I² = 94.68 %. Chacun de ses effets était positif, et un ajustement pour les résultats nuls manquants laissait l'estimation regroupée significative ([[yu-k12-ai-education-ai-literacy-meta-analysis-2026|Yu et al., 2026]]).
 
 - **Une échelle auto-déclarée validée existe pour la fin du primaire.** Le questionnaire de [[self-assessment|auto-évaluation]] de littératie en IA, en 15 items, couvre l'apprentissage de l'IA, son fonctionnement et la vie avec l'IA pour les classes de 4e à 6e, avec CFI = .994 et alpha = .934. Ses auteurs précisent qu'il mesure une compétence perçue, non démontrée ([[ai-literacy-self-assessment-questionnaire-primary-2025|Thianwan et Srikoon, 2025]]).
 
@@ -93,11 +93,15 @@ La littératie en IA ici n'est pas un [[curriculum-design|programme]] rendu plus
 
 Les années du primaire portent le moins de preuves de toutes les bandes : cinq des 118 études examinées couvrent la petite enfance jusqu'au début du primaire, contre vingt-sept pour la fin du primaire, et aucun des neuf instruments validés ne consigne le processus de travail avec l'IA ([[guo-ai-literacy-developmental-paces-2026|Guo et al., 2026]]).
 
+L'âge change ce qu'un enfant retire de la même conversation : quinze enfants de six et sept ans soumis à une tâche ChatGPT identique de cinq minutes ont produit moins de divergence créative que seize adultes, et leurs réseaux de contrôle et de saillance se sont engagés moins fortement ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]).
+
 ## Ce que contient la littératie en IA, et ce que les études mesurent
 
 Une revue de 2025 de 25 études empiriques au primaire précise le contenu de cette affirmation : le construit qu'elle cartographie comporte quatre fils, enseignés en proportions très inégales. [[yim-ai-literacy-primary-schools-review-2025|Yim et Su (2025)]] ont trouvé la littératie numérique pour interagir avec l'IA dans 19 des 25 études, la pensée computationnelle dans 10, l'éthique de l'IA dans 10, et la littératie critique des données dans seulement 5.
 
 Une unité de programmation n'atteint donc qu'un fil sur quatre. Le fil qui permettrait à un enfant de neuf ans de voir comment les données d'entraînement façonnent ce que dit un classifieur est celui que la littérature omet le plus souvent. Yim et Su lisent ce schéma comme un cadrage technique qui relègue les implications sociétales à un rôle secondaire.
+
+Une conception qui atteint plusieurs fils à la fois est possible. Des enfants de huit à douze ans ont construit un jeu d'évasion sur la désinformation, en utilisant l'IA pour rédiger des propositions et en plaçant un chatbot peu fiable à l'intérieur du jeu, et la littératie en IA moyenne a progressé d'environ 0,6 point sur une échelle en cinq points, les cinq domaines DigComp s'améliorant ([[karampa-students-game-designers-ai-literacy-2026|Karampa et al., 2026]]).
 
 L'enseignement suit une logique constructionniste, mais avec des agents plutôt qu'avec du papier. Les agents apparaissaient dans 15 des 25 études, les dispositifs centrés sur logiciel dans 8, et les activités débranchées dans 3 ; Teachable Machine, Jibo, Cozmo et Alexa permettaient aux enfants d'entraîner un modèle sans écrire de code. Sur les 16 études nommant un cadre, 8 utilisaient le constructionnisme ou le constructivisme et 6 le modèle ARCS. Les auteurs questionnent la séquence courante qui enseigne la programmation fondée sur des règles avant l'apprentissage fondé sur les données, puisque l'apprentissage automatique demande à l'enfant de sélectionner des exemples plutôt que d'écrire des règles.
 
@@ -106,6 +110,8 @@ Ce qui compte comme preuve est plus mince que ce qui est enseigné. Les enquête
 Une carte systématique de la recherche en sciences à l'élémentaire arrive au même problème depuis un autre corpus. Sur 103 publications indexées dans Scopus de 2023 au début de 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita et Putra (2026)]] ont trouvé des résultats qui s'élargissent vers le territoire affectif et régulateur tandis que les résultats épistémiques restent minces. Peu d'études demandaient si les enfants pouvaient séparer l'observation de l'inférence ou juger les limites d'une affirmation produite par l'IA. Leur avertissement sur l'évaluation est propre à ce cycle : les tâches de performance de la fin du primaire produisent des explications partielles, des dessins et des gestes, et un correcteur qui marque comme fausse une réponse développementalement productive supprime la valeur formative. Les contributeurs des deux littératures se concentrent en Chine, aux États-Unis et à Hong Kong, et la revue au primaire ajoute un écart de genre, les garçons déclarant plus de confiance et de préparation (Dai et al., 2020, cité dans Yim et Su).
 
 ## Décisions de conception qui comptent à ce niveau
+
+Les idées d'élèves simulées sont une aide à la planification avec un biais connu : sur 49 leçons de sciences, les idées générées par LLM dépassaient plus souvent le périmètre de connaissances et le niveau de lecture du niveau visé dans les leçons du primaire et du collège, et une invite explicite indiquant le niveau scolaire corrigeait la plupart des modèles ([[llm-simulating-student-scientific-thinking-2026|Nguyen et Cao, 2026]]).
 
 - **Déployer à l'échelle de la classe, non de l'appareil.** Un écran partagé avec un enseignant qui saisit les invites garde les productions sous relecture adulte, et un flux médié par l'enseignant peut atteindre des élèves qui ne touchent jamais l'outil. Le dispositif brésilien débranché en est le cas le plus clair : papier et crayon pour les enfants, un appareil photo et un serveur pour l'enseignant.
 
@@ -123,6 +129,8 @@ Une carte systématique de la recherche en sciences à l'élémentaire arrive au
 
 - **Traiter les compétences, non l'accès, comme le levier d'[[equity-in-ai-education|équité]].** Chez 4,497 élèves de 6e année aux Pays-Bas, la littératie numérique plutôt que l'intensité de l'usage de l'IA médiatisait le lien entre l'origine et les [[learning-gains|résultats]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
 - Huit enseignants du primaire en Corée du Sud, peu formés en informatique, se sont réunis toutes les deux semaines pendant six mois et sont passés de la sélection d'outils à la construction de leurs propres générateurs de quiz, applications de collecte de données et partenaires de conversation ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Ils décrivaient les formations technologiques ponctuelles comme quelque chose vers quoi ils ne revenaient pas ensuite, et attribuaient ce changement à de petites expériences réussies et à un lieu permanent où apporter un travail inachevé.
+
+**La formulation des invites est le déficit de littératie qui apparaît en premier.** Des enfants de sept à douze ans, dans un atelier en ligne de cinq jours, ont entraîné des modèles dans Teachable Machine, créé des médias avec des outils génératifs et discuté des implications sociales de l'IA, et la difficulté récurrente était la spécification : ils ne pouvaient pas dire ce qu'ils voulaient assez précisément pour qu'un outil agisse dessus ([[famaye-children-ai-literacy-online-workshop-2026|Famaye, Abimbade et Adisa, 2026]]). Les auteurs lisent cette difficulté comme la substance de la littératie en IA à cet âge plutôt que comme un problème d'utilisabilité. Leurs séances sur les biais n'ont produit aucun résultat sur les biais, ce qu'il vaut la peine de savoir avant de citer l'atelier pour un tel résultat.
 
 ## Connexions
 

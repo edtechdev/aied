@@ -1,13 +1,13 @@
 ---
 title: "Cognition distribuée"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -72,7 +72,7 @@ La cognition distribuée côtoie des traditions théoriques voisines, qui se rec
 
 La cognition distribuée fournit à la fois une lentille de conception et une lentille d'évaluation. Pour la conception, elle demande comment répartir le travail cognitif entre apprenants et IA de manière à préserver (et non à éroder) l'agence, la [[metacognition|métacognition]] et l'autorégulation de l'apprenant humain. Pour l'évaluation, elle reformule les mesures de succès : au lieu de demander seulement « la performance s'est-elle améliorée ? », la DCog demande si la distribution de la cognition soutient un apprentissage durable, l'agence épistémique et la justice éducative — une perspective qui rejoint les préoccupations de l'[[ai-ed-evaluation|évaluation d'une intervention d'IA en éducation]] et des [[learning-theories|théories de l'apprentissage]].
 
-Fowlin et al. (2026) opérationnalisent cette répartition comme une séquence en deux phases : construire d'abord les compétences fondamentales sans IA, puis introduire l'IA comme partenaire cognitif dont les suggestions sont évaluées de manière critique par les étudiants, afin de prévenir la perte de compétences liée à l'automatisation ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
+Fowlin et al. (2026) opérationnalisent cette répartition comme une séquence en deux phases : construire d'abord les compétences fondamentales sans IA, puis introduire l'IA comme partenaire cognitif dont les suggestions sont évaluées de manière critique par les étudiants, afin de prévenir la [[deskilling|perte de compétences]] liée à l'automatisation ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
 
 **Maîtrise intériorisée contre maîtrise distribuée.** Le cadre du Cognitive Commons ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) distingue la maîtrise intériorisée (connaissance profonde du domaine dans les esprits individuels) de la maîtrise distribuée (orchestration de systèmes humain-IA) et soutient que la seconde dépend de la première par une « attache de validation » : une supervision efficace des systèmes distribués ou d'IA présuppose l'expertise intériorisée que ces systèmes peuvent saper. Cela aiguise la question de conception de la DCog — la distribution de la cognition ne doit pas se payer du prix de l'expertise qui la valide.
 

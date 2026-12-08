@@ -1,7 +1,7 @@
 ---
 title: "Conception pédagogique"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -33,7 +33,7 @@ ai_assist:
     date: "2026-11-17"
     agent: hermes-agent
 translation_of: concepts/learning-design
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 connected_concepts: [interpreting-and-applying-aied-research, pedagogical-partnerships, online-teaching-and-learning, curriculum-design, scaffolding, educational-development, teacher-role, ai-literacy, generative-ai, intelligent-tutoring, personalized-learning, adaptive-learning, formative-assessment, higher-ed, k-12, agentic-ai, inclusive-learning, universal-design-for-learning, learning-theories, learning-sciences, learning-gains, behaviorism, educational-technology-developers, pedagogy, stakeholders]
@@ -96,6 +96,8 @@ La co-conception est la partie de la pratique de conception où le travail relat
 
 Une série de trois MOOC fait du propre flux de travail du concepteur l'objet de l'enseignement, en séparant les démonstrations propres à un outil des principes de conception durables, afin que le matériel survive aux nouvelles versions des modèles ([[quintana-generative-ai-learning-design-partner-2025|Quintana et al. (2025)]]).
 
+**Le soin et la justice sont des engagements pris au moment de la conception, non un module de clôture.** Trois spécialistes du développement pédagogique travaillant en Égypte et en Afrique du Sud décrivent un modèle de conception d'apprentissage bienveillante fondé sur la participation, la justice, le soin et la praxis, et s'en servent pour soutenir que les cours de littératie en IA devraient établir une conscience critique avant d'introduire les outils ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt et Gachago, 2026]]). Dans leur compte rendu, une semaine d'éthique à la fin d'un cours arrive après que les étudiants ont déjà formé des habitudes avec les outils. La conséquence pour la conception est que qui parle, quels savoirs sont représentés et qui porte le coût doivent être tranchés au moment du choix des activités, et non lors de l'audit du syllabus.
+
 ## Comment la conception pédagogique détermine les gains d'apprentissage
 
 La conception pédagogique est le levier qui décide si l'IA produit des [[learning-gains|gains d'apprentissage]] ou seulement une performance gonflée par l'IA. Les données probantes sont constantes sur ce point : **le même outil d'IA produit de grands gains ou un préjudice net selon la manière dont l'expérience d'apprentissage est conçue autour de lui.** [[instructional-guidance-genai-learning|Hou et al.]] ont montré qu'un cadre d'ingénierie d'invites en cinq étapes fondé sur la théorie de l'apprentissage améliorait significativement les résultats cognitifs d'ordre supérieur, alors que l'accès seul à l'IA ne le faisait pas ; les cadres [[genai-mindtool-generative-learning|mindtool]] et [[airis-cognitively-activated-ai-physics-2026|AIRIS]] préservent le travail cognitif de l'apprenant de sorte que ce sont des gains durables (plutôt qu'une efficacité de tâche) qui en résultent. Les choix de conception qui protègent les [[learning-gains|gains d'apprentissage]] — un étayage qui exige une tentative de l'étudiant, une [[formative-assessment|évaluation formative]] avec des mesures de résultats non assistées, et une structure pédagogique qui garde l'apprenant comme agent — rejoignent le constat du champ (voir [[learning-gains|gains d'apprentissage]]) selon lequel l'IA est un gain fort lorsqu'elle entraîne et un préjudice lorsqu'elle répond. À l'inverse, les leçons mal conçues intégrant l'IA tombent dans le [[cognitive-offloading|fossé performance-apprentissage]], où le succès apparent masque une absence d'apprentissage.
@@ -114,6 +116,8 @@ Le modèle est aussi une liste de ce qu'il laisse de côté. En examinant les ci
 
 **Adopter un cadre au niveau des principes en plus d'un modèle pédagogique.** Un modèle au niveau du cours structure une conception ; un cadre publié fixe les critères que de nombreuses conceptions devraient satisfaire. Un exemple qui mérite d'être lu intégralement est *Powerful Learning with Emerging Technology* de Digital Promise, qui organise ses recommandations sous trois principes — fondé sur les données probantes, centré sur l'apprenant, développement des compétences — chacun déployé en pratiques et stratégies, et attache la [[privacy|vie privée]], l'[[explainable-ai|explicabilité]] et l'équité à des pratiques particulières comme des obligations de sécurité plutôt que des extras optionnels.([[powerful-learning-with-emerging-technology-2025|Mills et al., 2025]])
 **Faire correspondre la configuration de l'IA à la tâche, non à la sophistication.** [[pchl-he-framework-genai-content-creation-2026|Nalyvaiko (2026)]] distingue quatre couches — invite, contexte, harnais et boucle vérifiée — et applique un principe de couche minimalement suffisante : employer la configuration la moins complexe capable d'un résultat vérifiable, puisque une orchestration accrue apporte des coûts de coordination, de vérification, de vie privée et de compréhension.
+
+**Le placement est une seconde décision : dans quel environnement le modèle s'insère.** Un module d'art computationnel de 3e année a fait tourner un composant [[generative-ai|Stable Diffusion]] préconstruit à l'intérieur de TouchDesigner, l'environnement de programmation visuelle par nœuds que les étudiants utilisaient déjà, si bien que l'intégration locale et le mélange de données textuelles et visuelles étaient réglés avant que les étudiants ne touchent au modèle. Leur effort portait sur ce que le modèle faisait à leur matériau plutôt que sur l'assemblage d'une pile d'inférence, et 13 % se déclaraient tout à fait d'accord et 45 % d'accord pour dire que la version intégrée était plus intuitive que les systèmes génératifs qu'ils connaissaient déjà, tandis que 38 % étaient neutres ([[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]).
 
 **Employer des flux de travail multi-agents fondés sur les rôles pour la production de contenus.** Au lieu d'une invite générique unique, orchestrez des agents/rôles distincts (enseignant, concepteur pédagogique, coordinateur de cours) qui collaborent à travers un pipeline défini — cela reflète la manière dont travaillent les véritables équipes de cours et produit des matériels plus complets qu'une invite unique.([[instructional-agents-multi-agent-course-gen|Yao, 2026]])([[wang-multi-agent-systems-learning-designers-2025|Wang et al. (2025)]])
 

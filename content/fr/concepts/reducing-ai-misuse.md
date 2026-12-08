@@ -1,7 +1,7 @@
 ---
 title: Réduire les mésusages de l'IA
 created: "2026-08-12T19:13:02-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -10,7 +10,7 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 Le concept repose sur la preuve que le mésusage de l'IA nuit activement à l'apprentissage durable — l'écart entre performance et apprentissage documenté dans [[ai-misuse-learning-harm|usages abusifs de l'IA]] — tout en gonflant la performance immédiate. Les interventions visent donc les mécanismes de ce préjudice : la copie de réponses, la [[cognitive-offloading|décharge cognitive]], l'érosion de la motivation et le déplacement de l'apprentissage. Elles ne s'excluent pas mutuellement ; une approche robuste combine un plancher structurel à une construction de capacités éducatives.
 
-Le mécanisme par lequel le mésusage se forme a désormais une chaîne mesurée derrière lui. [[guo-overreliance-genai-feedback-2026|Guo et Dong (2026)]] ont interrogé 600 étudiants de premier cycle et constaté que la charge cognitive perçue prédisait le délestage cognitif à β = 0.844 dans le groupe à faible surveillance et à β = 0.840 dans le groupe à surveillance élevée. Le délestage prédisait ensuite la dépendance excessive aux retours de l'IA à β = 0.396 et β = 0.506 respectivement, avec des effets indirects de 0.335 [0.069, 0.611] et 0.426 [0.149, 0.648]. La charge prédisait aussi la dépendance directement (β = 0.560 et 0.419), si bien que le délestage est un médiateur partiel, et l'antécédent qu'un levier structurel peut attaquer est la charge elle-même.
+Le mécanisme par lequel le mésusage se forme a désormais une chaîne mesurée derrière lui. [[guo-overreliance-genai-feedback-2026|Guo et Dong (2026)]] ont interrogé 600 [[undergraduate-education|étudiants de premier cycle]] et constaté que la charge cognitive perçue prédisait le délestage cognitif à β = 0.844 dans le groupe à faible surveillance et à β = 0.840 dans le groupe à surveillance élevée. Le délestage prédisait ensuite la dépendance excessive aux retours de l'IA à β = 0.396 et β = 0.506 respectivement, avec des effets indirects de 0.335 [0.069, 0.611] et 0.426 [0.149, 0.648]. La charge prédisait aussi la dépendance directement (β = 0.560 et 0.419), si bien que le délestage est un médiateur partiel, et l'antécédent qu'un levier structurel peut attaquer est la charge elle-même.
 
 ## Pourquoi les leviers structurels comptent le plus
 

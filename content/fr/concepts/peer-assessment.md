@@ -1,7 +1,7 @@
 ---
 title: Évaluation par les pairs
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ C'est l'adoption, et non la qualité, qui constituait la contrainte déterminant
 
 ## L'IA générative comme soutien au sein du retour entre pairs et de l'évaluation de groupe
 
-Le test le plus rigoureux de l'importance de la conception est une expérience randomisée en grappes multisites. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] a randomisé 48 sections réparties sur 4 universités — 1 176 étudiants de première année de [[biology-education|biologie]], [[chemistry-education|chimie]] et [[physics-education|physique]] — selon quatre conditions pour l'argumentation scientifique : retour entre pairs seul, retour direct de l'IA générative, retour réflexif de l'IA générative (auto-évaluation puis critique par l'IA), et un hybride d'auto-évaluation → retour entre pairs → critique par l'IA générative. L'IA générative directe a battu le retour entre pairs sur la qualité immédiate de l'argumentation mais a montré un [[transfer-of-learning|transfert]] plus faible ; les conceptions réflexives et hybrides ont produit une appropriation plus forte du retour et un apprentissage autorégulé ; la conception hybride a montré l'avantage le plus net sur l'apprentissage conceptuel ; les deux ont surpassé l'IA générative directe sur le transfert différé sans IA. La valeur de l'IA générative, concluent les auteurs, dépend moins de l'accès que de la question de savoir si l'environnement préserve l'agence et l'appropriation par l'étudiant durant la révision.
+Le test le plus rigoureux de l'importance de la conception est une expérience randomisée en grappes multisites. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] a randomisé 48 sections réparties sur 4 universités — 1 176 [[undergraduate-education|étudiants de première année]] de [[biology-education|biologie]], [[chemistry-education|chimie]] et [[physics-education|physique]] — selon quatre conditions pour l'argumentation scientifique : retour entre pairs seul, retour direct de l'IA générative, retour réflexif de l'IA générative (auto-évaluation puis critique par l'IA), et un hybride d'auto-évaluation → retour entre pairs → critique par l'IA générative. L'IA générative directe a battu le retour entre pairs sur la qualité immédiate de l'argumentation mais a montré un [[transfer-of-learning|transfert]] plus faible ; les conceptions réflexives et hybrides ont produit une appropriation plus forte du retour et un apprentissage autorégulé ; la conception hybride a montré l'avantage le plus net sur l'apprentissage conceptuel ; les deux ont surpassé l'IA générative directe sur le transfert différé sans IA. La valeur de l'IA générative, concluent les auteurs, dépend moins de l'accès que de la question de savoir si l'environnement préserve l'agence et l'appropriation par l'étudiant durant la révision.
 
 Séquencer le retour de l'IA avant la discussion entre pairs, plutôt qu'après, a également élevé les résultats : par rapport au retour entre pairs seul, 122 étudiants chinois d'EFL ayant reçu un retour intégré IA-plus-pairs ont rapporté un engagement affectif, comportemental et cognitif plus élevé (η² partiel = 0,29, 0,28, 0,32) et ont surpassé les autres sur les quatre dimensions d'écriture de l'IELTS, le plus largement pour la réalisation de la tâche (d = 1,41) ([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]).
 

@@ -1,7 +1,7 @@
 ---
 title: "Grilles d'évaluation"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -11,7 +11,7 @@ ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/rubrics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ La prémisse qu'une grille centrée sur le produit suppose silencieusement est q
 
 [[guo-sophistication-without-clarity-genai-delegation-2026|Guo et collègues (2026)]] situent la perte dans un seul critère : la rédaction de leurs étudiants a gagné 14,9 points Flesch de lisibilité en deux semestres sans aucune IA, tandis que des réponses de modèle zéro-tir appariées en longueur aux mêmes invites obtenaient 22,9 points de moins que les textes étudiants. Une case de grille qui récompense un vocabulaire sophistiqué paie donc ce qu'une délégation non éditée fournit gratuitement et pénalise la clarté que le cours construisait, ce qui fait de ce critère un commutateur de délégation plutôt qu'un signal de qualité.
 
+L'endroit où se situent les pondérations d'une grille décide de ce qu'un modèle peut obtenir à peu de frais, de sorte que les pondérations sont une propriété d'intégrité plutôt qu'une échelle neutre. La refonte de High en études cinématographiques les a déplacées : la grille de dissertation retirée pondérait le résumé à 20 % et la discussion à 25 %, et la grille de remplacement met 10 % sur un titre, 25 % sur un synopsis et 15 % sur une affiche. Elle ajoute aussi la [[creativity|nouveauté]] du titre, du synopsis et de l'affiche comme critère dont la fonction est de séparer un travail supérieur à la moyenne d'un travail moyen plutôt que de récompenser la qualité, ce qui fait d'un critère un discriminateur entre bandes au lieu d'un signal de qualité ([[david-high-film-studies-assessment-genai-2026|High, 2026]]).
+
 Cet argument a été repris, avec des variations, à travers la littérature de recherche. [[human-ai-collaboration-design-education-rubric-2026|Le Merit Report]] étend le [[tpack|TPACK]] avec une quatrième compétence, la connaissance de la validation de l'IA, au motif qu'une grille centrée sur le processus ne vaut que par la capacité de l'enseignant à juger une production probabiliste. [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan (2026)]] et [[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]] font tous deux de la visibilité du jugement le problème de conception : une grille doit rendre la piste de raisonnement lisible, pas seulement l'affirmation finale. Le fil commun est que la grille n'est plus seulement une aide à la notation mais une spécification de ce qui compte comme le travail propre de l'étudiant.
 
 ## Concevoir des grilles pour un travail visiblement fait avec l'IA
@@ -63,6 +65,8 @@ Une partie de ce travail de conception est désormais confiée à des modèles. 
 
 Une étude qualitative d'éducateurs passant à une grille analytique tenant compte de l'IA rapporte une notation plus défendable lorsque les critères nommaient le processus, la participation et l'usage éthique de l'IA, tandis que l'usage dissimulé de l'IA restait indétectable ([[estaphan-ai-aware-rubric-transition-2026|Estaphan et coll. (2026)]]).
 
+Les critères de processus peuvent aussi ne renvoyer aucun signal. Sur une grille CREATE appliquée à 21 invites soumises, le critère de [[prompt-engineering|bricolage]] atteignait en moyenne 1,00 et les 21 ont été classées « Débutant », tandis que le critère d'évaluation n'a pas été noté ; il avait seulement été demandé aux étudiants de tester leur invite « s'ils étaient à l'aise », si bien que le devoir n'exigeait jamais la seconde version que le critère était censé détecter. Un seul auteur a noté les fiches de travail et la fiabilité inter-juges n'a jamais été testée, ce qui fait du plancher une propriété de la tâche et de l'instrument plutôt que des étudiants ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et coll., 2025]]).
+
 ## Grilles et notation automatisée
 
 Dès qu'une grille est lisible par machine, elle devient l'interface entre un modèle et une note. [[zhao-ai-supported-grading-rubric-refinement-2026|Zhao et coll. (2026)]] ont piloté un pipeline de notation par LLM dans deux cours d'informatique qui prenait sur chaque item de grille la même décision binaire présent/absent qu'un correcteur humain, en récupérant jusqu'à cinq soumissions antérieures notées à la main comme exemples en few-shot. L'accord IA-humain atteignait 89 à 100 %, et les désaccords devenaient un instrument pour affiner la grille plutôt qu'une raison de se méfier du modèle. [[rubric-aware-grading-rec-cbm|REC-CBM]] fait de la grille la représentation interne du modèle, de sorte que le raisonnement derrière un score peut être inspecté — une réponse à l'objection selon laquelle un correcteur boîte noire précis est inutilisable parce qu'un enseignant ne peut le vérifier.
@@ -72,6 +76,10 @@ Les chiffres de fiabilité dans cette littérature sont conditionnels, et la con
 [[yasar-llms-iterative-pedagogical-design-2026|La co-affinage itérative de grilles]] avec GPT-4 a relevé l'accord LLM-humain sur 80 affiches de design de 54,75 % à 81,25 %, traitant la grille comme une interface révisable entre intention pédagogique et inférence machine plutôt qu'un instrument fixe.
 
 La granularité de la grille elle-même fixe le plafond : sur 39 500 dissertations et 144 grilles, l'accord exact atteignait 89 % avec des grilles à deux bandes, tombait à 46 % avec des grilles à cinq bandes, et remontait à 83 % là où le modèle était confiant ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Les grilles fines sont donc la frontière de ce qu'un modèle peut noter exactement, si bien que les niveaux supplémentaires achètent une discrimination qu'un correcteur humain peut utiliser plutôt qu'un accord qu'une machine peut reproduire.
+
+L'accord entre correcteurs certifie l'utilisabilité de la grille, non son équivalence à l'instrument qu'elle a remplacé. Cinq enseignants d'une réunion de standardisation en anglais académique (EAP) ont noté les mêmes cinq copies avec une grille rédigée par ChatGPT que leur équipe avait [[human-in-the-loop-ai|réécrite]], rapportant une corrélation intraclasse de 0,935 ; les copies avaient été choisies pour couvrir l'éventail des notes, et aucun enseignant n'a utilisé la grille que le module aurait autrement fixée. L'échec propre au brouillon était une échelle de bandes séparées par la quantité plutôt que par la qualité, si bien qu'une copie développant bien deux idées obtenait la note d'une copie en développant six de façon superficielle — c'est la révision, et non le modèle, que l'accord mesure ([[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang et Wang, 2026]]).
+
+La structure analytique n'est pas une garantie de fiabilité. Dans une comparaison à cinq dimensions de vingt dissertations d'ingénierie de [[undergraduate-education|premier cycle]], deux évaluateurs formés travaillant avec la même grille et la même calibration s'accordaient à 0,471 sur la pensée critique et à 0,706 sur la maîtrise de l'information, tandis que la corrélation intraclasse poolée lisait 0,784, un bon accord global reposant sur une dimension qui tombait sous le seuil fixé par les auteurs. La dimension que les correcteurs ne pouvaient pas partager portait la différence de cohorte que l'article traite comme un résultat. Découper une grille en dimensions achète le diagnostic et coûte la comparabilité, de sorte que le coefficient au niveau de la cellule appartient à côté du score au niveau de la cellule comme [[assessment-validity|preuve de validité]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang et coll., 2025]]).
 
 ## Exemplaires, textes de référence et calibration
 

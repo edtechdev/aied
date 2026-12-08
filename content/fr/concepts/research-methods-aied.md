@@ -1,7 +1,7 @@
 ---
 title: "Les méthodes de recherche en AIED"
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-30T13:51:58-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -202,6 +202,8 @@ Un volet méthodologique distinct — la [[usability-research|recherche d'utilis
 Dans la pratique, la recherche sur l'IA en éducation tombe rarement proprement dans une seule tradition. Les données probantes les plus solides triangulent : une évaluation computationnelle ou d'utilisabilité établit qu'un système fonctionne, une expérience établit qu'il cause l'apprentissage, les instruments quantitatifs mesurent les construits, et le travail qualitatif révèle les mécanismes et les significations — répondant ensemble à la fois à *si* un outil aide l'apprentissage et à *comment et pourquoi*.
 
 [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]] ajoute une veine bibliométrique distincte de ces quatre traditions : cartographier 407 enregistrements par réseaux de co-mots et de co-autorat pour retracer le développement conceptuel d'un champ. L'auteur précise que la lecture SWOT construite par-dessus est un dispositif interprétatif plutôt qu'une technique analytique indépendante, ce qui marque la frontière entre synthèse et analyse dans cette tradition.
+
+La modélisation de sujets étend cette veine bibliométrique à l'ensemble du corpus et ajoute un axe temporel. Une LDA à dix sujets ajustée sur 5 821 résumés publiés entre 2016 et 2025 attribue chaque résumé au sujet de plus haute probabilité, puis lit le changement à partir des parts annuelles de cet unique ajustement statique. Le dispositif porte des limites que les données ne portent pas. La baisse de la part d'un sujet enregistre aussi bien une reclassification qu'une activité réduite, parce qu'un résumé se déplace entre étiquettes voisines pour de petites différences de vocabulaire, et les dix étiquettes ont été lues sur le modèle par l'auteur, sans second codeur et sans valeur de cohérence rapportée. Contrairement à une [[meta-analysis-systematic-review|revue systématique]], rien ne filtre ni n'évalue les résumés ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 - **« Une statistique est fiable dès qu'elle est calculée. »** Le banc d'essai vérifie d'abord le contrôle. Chaque sonde et chaque verdict, à l'exception de six ensembles de statistiques nommés, ont été passés sur des correcteurs simulés avec un effet implanté et sans effet, et une mesure dont le contrôle n'a pas retrouvé l'effet implanté a été rapportée comme non mesurée plutôt que comme un résultat. Ses rapports sont générés à partir de leur propre markdown et de leur code, si bien que chaque nombre imprimé renvoie au fichier et au champ dont il provient et est recalculé à la compilation. [[porcaro-ai-grading-benchmark-2026|Un verdict est une décision de conception qui peut être testée]] avant qu'un résultat réel ne soit lu.
 

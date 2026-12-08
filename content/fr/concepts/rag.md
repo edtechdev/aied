@@ -1,7 +1,7 @@
 ---
 title: RAG (génération augmentée par récupération)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:50:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-29T14:21:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -59,8 +59,9 @@ Une variante locale du schéma est documentée pour l'[[physics-education|enseig
 - **L'ancrage ne vaut que ce que vaut l'inspection des sources :** seul 1 participant sur 12 a remarqué une carte de source délibérément inadaptée, de sorte qu'une étiquette de provenance peut agir comme un sceau d'autorité plutôt que comme une invitation à vérifier le matériau récupéré ([[veriforge-narrative-drafting-scaffolding-2026|Sun et coll. (2026)]]).
 - **L'ancrage a amélioré la manière dont la rétroaction était jugée, pas ce que les étudiants en ont fait.** L'ajout de la récupération à un outil de relecture par IA a élevé la qualité perçue (d = 0,45) et l'utilité (d = 0,67) dans deux cohortes de rédaction de [[graduate-education|niveau master]], tandis que le caractère actionnable perçu n'a pas bougé (d = −0,06) ([[hughes-rag-ai-feedback-implementation-2026|Hughes et al. (2026)]]).
 - **Tutorat ancré dans le curriculum :** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] récupère les matériaux pédagogiques pertinents pour éclairer ses réponses de tutorat, assurant l'alignement sur les contenus du cours.
+- **Une réponse correcte peut sortir du périmètre.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu et Lee, 2026]] nomment la *dispersion des réponses* : des construits au-delà du curriculum couvert au moment de la requête, indépendamment de l'exactitude factuelle. Dans un essai randomisé portant sur 106 étudiants en programmation, une configuration ancrée dans le curriculum a ramené les construits hors périmètre de 38 % à 7 % de ceux qu'elle présentait, tandis que l'exactitude notée par des experts bougeait le moins et l'alignement sur le curriculum le plus.
 - **Récupération sur un graphe de connaissances du cours :** au-delà de la récupération sur un index de documents comme celle de [[retrieval-augmented-tutoring-algorithm-kite|KITE]], la récupération peut aussi porter sur un [[knowledge-graph|graphe de connaissances]] du cours : dans un module de laboratoire de virologie, l'assistant n'a répondu qu'à partir de ce graphe, et la classe enseignée avec l'assistant, le routage adaptatif et la simulation a surpassé une classe inchangée ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
-- **Déploiement sur site pour un contrôle institutionnel :** CourseChat fait tourner un tuteur RAG multi-cours pour la [[business-education|formation en gestion]] de premier cycle sur des hôtes edge locaux, avec une base de données vectorielle locale et un modèle 8B servi par Ollama, ce qui garde les matériaux de cours et le dialogue des étudiants sur l'infrastructure du campus ; le choix du modèle est devenu une décision conjointe de matériel et de service lorsque des candidats plus volumineux ont échoué à un critère de latence ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
+- **Déploiement sur site pour un contrôle institutionnel :** CourseChat fait tourner un tuteur RAG multi-cours pour la [[business-education|formation en gestion]] de [[undergraduate-education|premier cycle]] sur des hôtes edge locaux, avec une base de données vectorielle locale et un modèle 8B servi par Ollama, ce qui garde les matériaux de cours et le dialogue des étudiants sur l'infrastructure du campus ; le choix du modèle est devenu une décision conjointe de matériel et de service lorsque des candidats plus volumineux ont échoué à un critère de latence ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 - **La récupération ancrée dans le curriculum ne s'est pas distinguée sur le temps.** Aila récupère dans les plans de curriculum contrôlés qualité d'Oak National Academy, et les enseignants de son essai ont passé 0,76 du temps de préparation de leçon du groupe de comparaison ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). Le rapport y voit un résultat proche du 0,69 de l'essai général sur [[generative-ai|ChatGPT]], si bien que l'ancrage dans des contenus de curriculum vérifiés n'est pas ce qui les séparait.
 - **Indexation des manuels et des matériaux :** l'[[book-level-synthetic-textbook-organization|organisation synthétique de manuels]] indexe les contenus éducatifs pour la récupération. [[structrag-diagram-reasoning-ai-tutoring|StructRAG]] étend la récupération aux diagrammes structurés.
 - **Intégration à la chaîne d'entraînement :** l'[[llm-training-and-fine-tuning|entraînement des LLM pédagogiques]] utilise la RAG pour ancrer la formation des tuteurs dans les meilleures pratiques éducatives.
@@ -73,6 +74,8 @@ Une variante locale du schéma est documentée pour l'[[physics-education|enseig
 La récupération sert aussi des domaines où la réponse s'argumente par étapes plutôt qu'elle ne se cite : [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] récupère sur des questions soignées de sciences informatiques théoriques et est noté sur l'apparition des étapes de raisonnement, non sur la correspondance d'une phrase clé.
 
 [[henriksen-rucai-local-first-teaching-assistant-2026|Henriksen (2026)]] décrit une RAG de cours fonctionnant d'abord en local qui fige un corpus et une invite choisis par l'[[teacher-role|enseignant]] dans des instances destinées aux étudiants, de sorte que les contextes publiés restent fixes pendant que l'enseignant continue de travailler sur le cours vivant.
+
+**Aucun système évalué ne réunit récupération, autonomie et mémoire.** Une synthèse de quinze études publiées entre 2024 et 2026 a trouvé six sans aucune récupération, seulement trois associant un élément agentique à la récupération, et aucune ajoutant un profil d'apprenant qui se met à jour à partir du résultat de ses propres actions ([[sahithi-agentic-rag-personalized-learning-2026|Sahithi, 2026]]). L'article propose l'architecture en quatre parties et un protocole d'évaluation plutôt que de rapporter une expérimentation. Lu comme une enquête plutôt que comme un résultat, il marque l'endroit où les systèmes de personnalisation s'arrêtent habituellement : ancrer la réponse, puis se souvenir de ce que l'apprenant en a fait.
 
 ## RAG et affinage
 

@@ -1,7 +1,7 @@
 ---
 title: "Éducation à l'environnement"
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -61,11 +61,13 @@ Au niveau du [[curriculum-design|programme]], le cadre AI-SEE intègre l'IA dans
 
 Deux études plus modestes portent sur le volet conception. Une [[learning-design|conception pédagogique]] assistée par IA sous contraintes de pédagogie du développement durable a amélioré les plans de cours d'enseignants en formation initiale avec un effet invraisemblablement élevé (d = 2.80, 28 équipes, pas de groupe témoin). Par ailleurs, une étude par équations structurelles portant sur 122 enseignants en poste a montré que l'usage *pratique* de l'IA sur des tâches scientifiques et d'énergie verte, ainsi que la participation à l'élaboration de matériels alignés sur l'EDD, prédisaient la capacité d'intégration de l'IA, tandis que les connaissances abstraites sur l'IA et les attitudes ne le faisaient pas — bien qu'un [[self-report-measures|questionnaire]] dichotomique et un construit de connaissance faible limitent la portée de ces résultats.([[talebzadeh-ai-green-education-2026|Talebzadeh, 2026]])([[riandi-teacher-ai-green-energy-education-2026|Riandi, 2026]])
 
+Les contextes de plein air et de terrain constituent un axe à part, et le plus mince. Une revue préliminaire a recensé 60 enregistrements, évalué 24 textes intégraux et retenu 12 études sur l'IA en éducation en plein air ; les applications se regroupaient autour de la classification assistée, de la qualité des données, de la documentation et de la génération d'hypothèses, presque toutes en contexte secondaire ou de recherche, et les auteurs n'ont trouvé aucune donnée probante solide d'une amélioration des résultats d'apprentissage. Leur cycle en six phases place l'[[inquiry-based-learning|enquête]] en premier : l'IA n'apparaît qu'à la quatrième phase, après que les étudiants ont formulé des hypothèses sans elle, et chaque production est vérifiée au regard de l'observation, des guides de terrain et de l'éducateur ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
+
 ## L'empreinte environnementale de l'IA dans l'éducation
 
 C'est ici que les données probantes sont les plus minces. Une revue de l'ensemble des 396 articles des actes de l'AIED 2025 a mis au jour une « adoption des grands modèles de langue sans déclaration » : la plupart des projets utilisent des [[llm|grands modèles de langue]], 85 articles ont déclaré un coût de calcul, et seulement 57 ont mentionné un impact environnemental — en employant des métriques incompatibles, de sorte que le domaine ne peut pas agréger ses propres données probantes. Les auteurs soutiennent que le fait de ne pas déclarer le coût environnemental constitue en soi une préoccupation [[ethics|éthique]], et proposent une méthode [[open-source|open source]] (CodeCarbon associée à une estimation des FLOPs à deux paramètres pour les modèles propriétaires).([[aied-carbon-footprint-reporting|Eimler, 2026]])
 
-Du côté de l'apprenant, une interface de rétroaction écologique exposant le compromis latence-carbone pendant l'usage en direct d'un grand modèle de langue a été étudiée auprès de 89 étudiants de premier cycle en informatique dans un cours d'éthique du calcul : les étudiants ont choisi le mode le moins carboné dans environ 45% des interactions à faible latence, mais dans moins de 5% des cas à latence élevée, et la conscience du développement durable a augmenté significativement ce choix. L'échantillon est petit et inhabituellement bien informé sur le plan technique, mais c'est la seule donnée probante directe montrant que l'information sur l'empreinte fait bouger les apprenants — et elle suggère que la contrainte déterminante est la patience, non les valeurs.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
+Du côté de l'apprenant, une interface de rétroaction écologique exposant le compromis latence-carbone pendant l'usage en direct d'un grand modèle de langue a été étudiée auprès de 89 [[undergraduate-education|étudiants de premier cycle]] en informatique dans un cours d'éthique du calcul : les étudiants ont choisi le mode le moins carboné dans environ 45% des interactions à faible latence, mais dans moins de 5% des cas à latence élevée, et la conscience du développement durable a augmenté significativement ce choix. L'échantillon est petit et inhabituellement bien informé sur le plan technique, mais c'est la seule donnée probante directe montrant que l'information sur l'empreinte fait bouger les apprenants — et elle suggère que la contrainte déterminante est la patience, non les valeurs.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
 
 Les données probantes sur l'atténuation proviennent d'un assistant de base de connaissances en [[cs-education|informatique]] déployé sur site, sur un seul GPU grand public (12 Go de VRAM), avec des contenus sous licence ouverte : 1.8 mWh par requête au mieux — environ 0.54 Wh pour une classe de 30 étudiants soumettant dix requêtes chacun — avec un [[llm-training-and-fine-tuning|ajustement fin]] conscient de la quantification qui contient à la fois la perte de précision et l'augmentation de l'[[hallucination-risk|hallucination]] que la seule compression avait provoquée. C'est un repère de référence d'ingénierie, non une étude d'apprentissage, mais il montre que la question de l'empreinte a des leviers de conception (ancrage, quantification, lieu de déploiement), et pas seulement des leviers de discipline d'usage.([[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen, 2026]])
 

@@ -1,7 +1,7 @@
 ---
 title: "Critiques de l'IA en éducation"
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [philosophy-of-ai-in-education, critical-pedagogy, limitations-in-aied-research, theory-development-aied, misconceptions, ai-literacy, agency, cognitive-offloading, equity-in-ai-education, digital-divide, institutional-ai-infrastructure, educational-policy-ai, governance, sustainability, teacher-role, educational-development, higher-ed, trust, automation-bias, critical-thinking]
 connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026, komodromos-generative-ai-pedagogical-sustainability-2026, videla-why-education-cannot-be-automated-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, tlili-double-edged-sword-oer-generative-ai-2026, fajardo-ramos-teacher-education-ai-agenda-2026, li-mroziak-reorienting-critical-ai-literacy, ai-literacy-power-knowledge, caeai-ai-companions-learning-over-performance-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, beyond-agent-label-agentic-ai-governance-2026, ma-ai-cal-rct-rural-china-2026]
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -61,6 +63,8 @@ Un second ensemble s'attaque au vocabulaire plutôt qu'à la machinerie. Wang et
 ## Infrastructure, transduction et méconnaissance
 
 Un troisième ensemble déplace l'attention de l'outil vers l'infrastructure qui l'entoure. Watson, Morgner et Brezovec traitent l'IA générative comme une infrastructure médiatrice de sens et nomment son mécanisme la *transduction sémantique* : le reformatage d'une demande éducative — une invite, un brief, une [[rubrics|grille]], une question d'examen, un genre ou une politique — en une forme plausible sur le plan communicationnel ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner et Brezovec, 2026]]). Parce que la transduction est sélective, elle peut inclure ou exclure. Trois sites reviennent : les fractures d'accès et de capacité, la méconnaissance par des modèles de ce que doit sonner une bonne réponse ou un bon étudiant, et la dérive normative de ce que la pédagogie est censée signifier. L'exclusion est souvent une tenaille plutôt qu'une interdiction — les institutions élèvent les attentes de rythme, de soin et de fluidité idiomatique tout en resserrant parallèlement les régimes d'authenticité.
+
+La critique vise aussi une cible matérielle que la liste ci-dessus omet. Interrogés sur ce qui était en jeu dans leurs espaces d'apprentissage, 22 jeunes de trois sites britanniques ont nommé l'énergie et les données que les systèmes consomment, l'usage non autorisé de travaux créatifs dans l'entraînement, et la perte d'emplois et d'avenirs créatifs. Ils traitaient ces trois éléments comme des coûts éducatifs plutôt que comme des [[sustainability|externalités]], demandant « de la transparence, une compréhension complète de ce qu'ils utilisent ». Ils comptabilisaient aussi le travail que les outils ajoutent : le temps passé à établir d'où venait une production et à formuler l'invite voulue, mis en balance avec la promesse d'efficience. Les cibles sont les entrées des systèmes, et pas seulement leur pédagogie ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 ## Ce que dit la preuve sur la logique de conception
 

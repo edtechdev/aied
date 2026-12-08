@@ -7,7 +7,7 @@ summary: "Une application web pour construire des tâches d'IA étape par étape
 url: https://repertoirebuilder.org/
 author: "Joseph Slade"
 author_url: https://repertoirebuilder.org/overview
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account]
 last_verified: "2026-11-19"
 foundations: [learning-design]
@@ -30,21 +30,21 @@ connected_concepts: [learning-design, guardrails, ai-use-disclosure]
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-Un constructeur de tâches intégrant l'IA, créé par Joseph Slade à Oregon State University et exploité par AI Education Labs, Inc. Le postulat est que l'alternative à un chatbot sans règles n'est pas l'interdiction mais la structure : l'enseignant définit les étapes que l'étudiant traverse, décide quel rôle le modèle joue à chaque étape et fixe jusqu'où l'étudiant peut s'appuyer sur lui. La tâche est ensuite publiée sous forme de lien d'accès plutôt que distribuée comme un document de prompts.
+Un constructeur de tâches intégrant l'IA, créé par Joseph Slade à Oregon State University et exploité par AI Education Labs, Inc. Le postulat est que l'alternative à un [[conversational-ai|chatbot]] sans règles n'est pas l'interdiction mais la structure : l'enseignant définit les étapes que l'étudiant traverse, décide quel rôle le modèle joue à chaque étape et fixe jusqu'où l'étudiant peut s'appuyer sur lui. La tâche est ensuite publiée sous forme de lien d'accès plutôt que distribuée comme un document de prompts.
 
 ## Ce que vous pouvez en faire
 
-- **Définissez le rôle du modèle par tâche.** Le constructeur propose des préréglages tuteur, questionneur socratique, fournisseur de feedback et assistant de recherche, plus un prompt personnalisé, pour que l'assistant se comporte comme la tâche l'exige.
+- **Définissez le rôle du modèle par tâche.** Le constructeur propose des préréglages tuteur, [[socratic-method|questionneur socratique]], fournisseur de feedback et assistant de recherche, plus un prompt personnalisé, pour que l'assistant se comporte comme la tâche l'exige.
 - **Placez des verrous entre les étapes.** Une étape peut exiger que l'étudiant explique son raisonnement avant d'avancer, et l'aide de l'IA peut être plafonnée par étape — l'interface affiche un compteur d'utilisations restantes plutôt qu'un accès illimité.
 - **Choisissez la surface de travail.** Les étudiants écrivent sur une page de document avec des commentaires en marge, des agencements chat et carnet disponibles lorsqu'elles conviennent mieux à la tâche qu'une page.
 - **Publiez et observez le raisonnement, pas seulement le résultat.** Un lien d'accès inscrit les étudiants, la progression s'enregistre au fur et à mesure, et l'enseignant peut lire la transcription de chaque étudiant et l'exporter en CSV ou Markdown.
 - **Ébauchez avec l'IA, puis affinez.** La configuration peut partir de quelques questions, d'une tâche existante téléversée ou d'une tâche précédente, avec un assistant côté enseignant qui remplit une première ébauche.
 
-Les exemples publiés suggèrent l'étendue visée : une tâche de physique portant sur preuves et témoignages, un exercice de biologie diagnostiquant l'erreur de raisonnement dans l'explication d'un stagiaire IA, et une tâche de psychologie vérifiant si un article de presse décrit la conception d'une étude.
+Les exemples publiés suggèrent l'étendue visée : une tâche de physique portant sur preuves et témoignages, un exercice de [[biology-education|biologie]] diagnostiquant l'erreur de raisonnement dans l'explication d'un stagiaire IA, et une tâche de psychologie vérifiant si un article de presse décrit la conception d'une étude.
 
 ## À qui cela s'adresse
 
-Les enseignants de l'enseignement supérieur qui veulent que la [[learning-design|conception pédagogique]] porte la politique d'IA — c'est-à-dire qui préfèrent contraindre la manière dont un modèle peut être utilisé dans une tâche plutôt que de surveiller s'il a été utilisé. Les verrous et les réglages de rôle sont une expression au moment de la conception des [[guardrails|garde-fous]], et l'application vise le travail de cours plutôt qu'un déploiement institutionnel de chat.
+Les enseignants de l'[[higher-ed|enseignement supérieur]] qui veulent que la [[learning-design|conception pédagogique]] porte la [[educational-policy-ai|politique d'IA]] — c'est-à-dire qui préfèrent contraindre la manière dont un modèle peut être utilisé dans une tâche plutôt que de surveiller s'il a été utilisé. Les verrous et les réglages de rôle sont une expression au moment de la conception des [[guardrails|garde-fous]], et l'application vise le travail de cours plutôt qu'un déploiement institutionnel de chat.
 
 ## Remarques et réserves
 

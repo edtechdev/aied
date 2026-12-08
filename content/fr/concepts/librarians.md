@@ -1,7 +1,7 @@
 ---
 title: "Bibliothécaires"
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, academic-integrity, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
@@ -12,7 +12,7 @@ audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/librarians
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -31,6 +31,8 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
 > **Bibliothécaires (Librarians)** — les professionnelles et professionnels de la bibliothèque et de l'information qui enseignent la littératie informationnelle, tiennent les consultations de recherche, construisent les collections et les systèmes de découverte, et siègent de plus en plus comme la contrepartie humaine des outils d'IA de recherche et de recommandation. Dans la recherche, ils apparaissent comme les personnes qui traitent la question de crédibilité qu'un modèle ne peut trancher — si un brevet, une norme technique ou un rapport sectoriel mérite d'être cru — et comme partenaires de la co-conception des cours et des politiques. Leur place dans l'[[ai-education|IA en éducation]] est donc double : comme éducateurs qui enseignent l'évaluation des sources et la stratégie de recherche, et comme la [[human-in-the-loop-ai|couche humaine]] à l'intérieur des systèmes construits autour de la recherche documentaire par l'IA.
+
+La sélection de textes est l'un des aspects de ce travail pour lesquels un outil existe désormais. L'interface sans code de Bird fusionne un transformer affiné avec des caractéristiques de linguistique computationnelle pour renvoyer le Key Stage, l'âge de lecture et un vocabulaire classé d'un texte collé, atteignant un F1 de 0.996 là où aucune famille de modèles ne s'en approchait ([[bird-multimodal-educational-literature-2026|Bird, 2026]]).
 
 ## Questions à examiner
 
@@ -59,9 +61,11 @@ La tension joue dans les deux sens. Les cas que l'IA traitait le plus mal étaie
 
 ## Co-conception, partenariat, et qui paie la vérification
 
-Les bibliothécaires apparaissent aussi comme co-concepteurs plutôt que comme fournisseurs de services. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand et Fundator]] documentent Partners for Algorithmic Literacy à Purdue — une communauté d'apprentissage de six semaines réunissant étudiants et corps professoral, animée par des bibliothécaires universitaires, où étudiants de premier cycle et corps professoral coproduisent des [[educational-policy-ai|politiques]] de cours relatives à l'IA et des [[group-work|projets de groupe]] intégrant l'IA. Les auteurs la présentent comme une alternative aux récits déficitaires sur l'[[ai-misuse-learning-harm|usage abusif de l'IA]] par les étudiants, et les réflexions des étudiants du programme SPIRaL montrent que la littératie informationnelle est réapprise : les participants l'assimilaient initialement à l'évaluation des sources, puis se sont déplacés vers une lecture qui en fait une pratique savante stratifiée liée à l'[[agency|autonomie]]. Ce déplacement — de la vérification des sources au jugement sur la production du savoir — est celui que le bibliothécaire est positionné pour produire.
+Les bibliothécaires apparaissent aussi comme co-concepteurs plutôt que comme fournisseurs de services. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand et Fundator]] documentent Partners for Algorithmic Literacy à Purdue — une communauté d'apprentissage de six semaines réunissant étudiants et corps professoral, animée par des bibliothécaires universitaires, où les [[undergraduate-education|étudiants de premier cycle]] et le corps professoral coproduisent des [[educational-policy-ai|politiques]] de cours relatives à l'IA et des [[group-work|projets de groupe]] intégrant l'IA. Les auteurs la présentent comme une alternative aux récits déficitaires sur l'[[ai-misuse-learning-harm|usage abusif de l'IA]] par les étudiants, et les réflexions des étudiants du programme SPIRaL montrent que la littératie informationnelle est réapprise : les participants l'assimilaient initialement à l'évaluation des sources, puis se sont déplacés vers une lecture qui en fait une pratique savante stratifiée liée à l'[[agency|autonomie]]. Ce déplacement — de la vérification des sources au jugement sur la production du savoir — est celui que le bibliothécaire est positionné pour produire.
 
 Deux autres fils fixent les limites du rôle. [[pearls-epistemic-verification-2026|Le cadre PEARLS]] nomme l'Accès, la Légitimité et la Source parmi ses six dimensions de vérification et relève que la vérification consomme de l'accès aux bases de données, du langage disciplinaire, et parfois des outils payants — si bien que les apprenants disposant de moins de ressources portent une charge plus lourde pour prouver un usage responsable, et les bibliothécaires sont nommés parmi les parties dont la co-conception a besoin. [[aarc-ai-research-competency-2026|Le cadre AARC]] rend l'objectif pédagogique explicite : vérifier, citer et réfléchir comme engagements récurrents, évalués à travers le processus de recherche — y compris la détection de la fabrication et des biais — plutôt qu'à travers le produit. [[hingle-collaborative-ai-literacy-2025|La revue de Hingle et Johri]] montre que les mêmes dispositifs que les bibliothèques utilisent déjà se transfèrent : les bénéfices du travail de groupe pour la littératie informationnelle se généralisent à l'apprentissage de l'[[ai-literacy|littératie en IA]], y compris avec des [[agentic-ai|agents d'IA]] comme partenaires.
+
+Le rôle a aussi un versant « main-d'œuvre » que les études ci-dessus ne mesurent pas. Murph soutient que la réponse de la profession à l'IA générative s'est presque entièrement tournée vers les étudiants — des ateliers d'invites ponctuels, des diapositives sur l'éthique pour les étudiants de première année — tandis que ce que les outils font aux tâches du bibliothécaire lui-même n'a jamais été demandé. Cette exposition se concentre sous la ligne professionnelle : du personnel de soutien à qui l'on dit d'essayer Copilot, et des étudiants salariés dont les heures font vivre la bibliothèque. Les parties du métier qui construisent le jugement sont aussi les plus faciles à céder, un risque de [[deskilling|déqualification]] qui précède toute décision de dotation. La bibliothéconomie est à 82,5 % féminine, ce qui fait de la couche que la profession a laissée sans formation une question de répartition plutôt qu'une question de planning ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## Implications pour l'IA en éducation
 

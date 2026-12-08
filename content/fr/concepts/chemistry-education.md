@@ -2,7 +2,7 @@
 
 title: "Enseignement de la chimie"
 created: "2026-08-19T12:55:00-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 connected_resources: [teacher-dev]
 foundations: [ai-literacy, philosophy-of-ai-in-education]
@@ -12,7 +12,7 @@ discipline: [chemistry education, stem education, teacher education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/chemistry-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ L'enseignement de la chimie est devenu un domaine fertile pour la recherche sur 
 **L'IA au service du laboratoire et de la conception d'expériences** constitue une force distinctive de la recherche sur l'enseignement de la chimie. **[[ai-supported-experimental-design-chemistry-2026|Yim et Lui]]** ont intégré des [[conversational-ai|agents conversationnels]] d'IA à un laboratoire de chimie analytique de deuxième cycle : les étudiants ont utilisé l'IA pour **concevoir des protocoles de travaux pratiques**, les ont mis en œuvre concrètement et les ont fait valider par des professionnels de la certification — améliorant significativement la confiance expérimentale et les compétences de [[critical-thinking|pensée critique]] et de [[problem-solving|résolution de problèmes]] tout en faisant évoluer le rôle du personnel de la démonstration « livre de recettes » vers l'accompagnement. Le volet de la [[philosophy-experimentation-ai-chemistry-2026|philosophie de l'expérimentation]] examine comment l'IA redessine l'épistémologie, l'ontologie (les prédictions de l'IA dans un espace « liminal ») et la méthodologie des expériences de chimie, et avertit d'un **[[agency|déplacement de l'autonomie]]** et d'une dépendance excessive.
 
 **L'enseignement contextualisé et fondé sur l'enquête** utilise l'IA au sein de [[pedagogy|pédagogies]] structurées. **[[context-based-ai-secondary-chemistry-2026|Abdikayumova et Madybekova]]** ont combiné le **modèle d'enseignement 7E** avec les simulations PhET et le tutorat par ChatGPT pour la chimie de 10e année, constatant une réussite et un engagement significativement plus élevés qu'avec l'enquête seule ou l'enseignement conventionnel — démontrant la synergie de la contextualisation, de l'enquête structurée et de l'IA adaptative. Cela rejoint les cadres [[constructivist|constructivistes]] et d'[[personalized-learning|apprentissage personnalisé]].
+
+**Ce que l'examen pratique certifie.** L'évaluation emblématique de la chimie analytique est le travail pratique de laboratoire, et Luzyanin soutient qu'il note le mauvais construit : un étudiant qui reproduit une méthode imprimée jusqu'à un rendement et une pureté cibles a montré sa conformité à une recette, tandis que la conduite des instruments, le diagnostic des pannes et le jugement en matière de sécurité — ce pour quoi un laboratoire analytique recrute — ne sont pas consignés. Le remède proposé est de rendre le travail pratique à livre ouvert, de le situer dans un [[inquiry-based-learning|travail de laboratoire fondé sur l'enquête]] où les étudiants adaptent et défendent une méthode, et d'y ajouter une [[oral-assessment|soutenance orale]]. Le dossier est assemblé à partir d'études citées et de l'enseignement de l'auteur ; la refonte n'est pas évaluée ([[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin, 2026]]).
 
 **L'évaluation formative médiatisée par l'IA et la collaboration humain–IA.** **[[instructor-ai-roles-chatgpt-formative-assessment-2026|Ratniyom et al.]]** ont constaté que les [[teacher-role|enseignants]] de sciences en formation perçoivent des rôles distincts, fondés sur le niveau de réussite : l'enseignant humain comme expert adaptatif (Simplificateur/Approfondisseur), et ChatGPT comme outil personnalisé d'apprentissage autorégulé passant du *Patient [[intelligent-tutoring|tuteur]]* (élèves faibles) au *Coach Personnel* (intermédiaires) puis au *Partenaire de Discussion Intellectuelle* (forts) — proposant un **écosystème d'apprentissage synergique enseignant–IA**. Cela fait progresser la recherche sur la [[human-ai-collaboration|collaboration humain-IA]], l'[[formative-assessment|évaluation formative]] et l'[[self-regulated-learning|apprentissage autorégulé]].
 

@@ -1,7 +1,7 @@
 ---
 title: "Enseignement de la psychologie"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -11,7 +11,7 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 ---
 
@@ -48,7 +48,7 @@ Séparer les deux représente tout le problème de l'IA pour la discipline. Ce q
 
 ## Pourquoi la psychologie domine la littérature
 
-Trois conditions expliquent le volume. Les départements de psychologie tiennent des banques de participants, si bien que recruter quelques centaines d'étudiants de premier cycle pour un sondage ne coûte presque rien. La scholarship of teaching and learning est bien établie dans la discipline, ce qui offre aux enseignants une voie pour publier des travaux au niveau du cours que la médecine et le droit canalisent surtout par l'agrément. Et les construits que le champ étudie — motivation, auto-efficacité, rétroaction, [[critical-thinking|pensée critique]] — sont les mêmes que la littérature sur l'IA veut mesurer, ce qui fait de la psychologie le lieu naturel pour développer et valider des instruments.
+Trois conditions expliquent le volume. Les départements de psychologie tiennent des banques de participants, si bien que recruter quelques centaines d'[[undergraduate-education|étudiants de premier cycle]] pour un sondage ne coûte presque rien. La scholarship of teaching and learning est bien établie dans la discipline, ce qui offre aux enseignants une voie pour publier des travaux au niveau du cours que la médecine et le droit canalisent surtout par l'agrément. Et les construits que le champ étudie — motivation, auto-efficacité, rétroaction, [[critical-thinking|pensée critique]] — sont les mêmes que la littérature sur l'IA veut mesurer, ce qui fait de la psychologie le lieu naturel pour développer et valider des instruments.
 
 Le résultat est une littérature où la discipline est le décor plutôt que le sujet. Une enquête menée auprès de 991 étudiants de premier cycle de cinq universités, dont 300 en psychologie, vous dit comment les étudiants en général utilisent l'IA ; elle ne vous dit pas si un diplôme de psychologie devrait exiger un cours de statistique dans lequel l'outil est interdit. Ces deux questions méritent d'être posées, et c'est à la seconde que sert la distinction.
 
@@ -69,6 +69,8 @@ La psychologie clinique est le lieu où l'IA intervient comme une question profe
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya et Brown]] ont utilisé GPT-4o comme client simulé pour des stagiaires en counseling. Neuf transcriptions et un groupe de discussion de quatre personnes constituent une preuve mince, mais le schéma est spécifique : le [[simulation|simulateur]] abaissait l'anxiété de performance et construisait la confiance, tandis que le client acquiesçait trop facilement, ne portait aucune nuance émotionnelle et demeurait culturellement neutre — retirant précisément la résistance et les dynamiques identitaires que la formation au counseling existe pour exercer.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] a modélisé 286 étudiants en psychologie et stagiaires en psychothérapie sur six domaines et trouvé trois à quatre classes latentes dans chacun. Il n'y a pas de stagiaire moyen : scepticisme, anxiété d'apprentissage, anxiété d'emploi et préoccupation du risque forment des profils distincts, et les profils diffèrent selon que l'outil sert d'aide à la rétroaction ou de recommandateur de traitement.
+
+Une seconde étude de client simulé passe de l'anxiété à l'évaluation. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez et González-Martín (2026)]] ont fait interroger un patient LLM par 21 étudiants de dernière année et noter le dépistage de Columbia : la confiance a augmenté, mais 38,1 % ont classé le patient sous la catégorie à haut risque, et le codage des transcriptions répartissait les erreurs entre des questions jamais posées et des révélations ensuite rétractées.
 
 ## Ce que les étudiants en psychologie savent, croient et font
 

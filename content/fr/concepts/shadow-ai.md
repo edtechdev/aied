@@ -1,7 +1,7 @@
 ---
 title: IA fantôme
 created: "2026-11-12T14:45:00-05:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -11,7 +11,7 @@ discipline: [information technology]
 confidence: high
 contributors: [editor]
 translation_of: concepts/shadow-ai
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -90,7 +90,7 @@ Le quatrième est de traiter la [[ai-literacy|littératie de l'IA]] comme un con
 
 ## Implications pour la pratique
 
-Les développeurs pédagogiques peuvent publier la voie autorisée avec des exemples concrets, dans le langage de l'enseignement plutôt que de l'approvisionnement. Les enseignants de l'étude de district demandaient des règles, une liste validée, des exemples et du temps ; rien de tout cela n'exige une nouvelle plateforme. Un circuit d'approbation qui prend une semaine laisse assez de temps pour qu'un nouveau modèle sorte, si bien que la cible utile se compte en jours.
+Les développeurs pédagogiques peuvent publier la voie autorisée avec des [[worked-examples|exemples concrets]], dans le langage de l'enseignement plutôt que de l'approvisionnement. Les enseignants de l'étude de district demandaient des règles, une liste validée, des exemples et du temps ; rien de tout cela n'exige une nouvelle plateforme. Un circuit d'approbation qui prend une semaine laisse assez de temps pour qu'un nouveau modèle sorte, si bien que la cible utile se compte en jours.
 
 Les enseignants peuvent adopter les habitudes que les utilisateurs prudents de cette étude avaient déjà. Caviarder les noms d'étudiants avant de coller quoi que ce soit, utiliser un compte institutionnel afin que la trace puisse être auditée, et traiter le texte généré comme un brouillon à vérifier plutôt que comme une autorité à citer.
 
@@ -107,6 +107,8 @@ Les chefs de département peuvent bâtir le soutien collégial qui a permis à c
 **« Une interdiction y mettra fin. »** Dans l'enquête de l'ASU, 30,3 % des éducateurs du primaire et du secondaire connaissaient une politique et 22 ont admis en avoir enfreint une. La prohibition sans alternative autorisée change l'endroit où l'usage se produit, pas s'il se produit.
 
 **« C'est un problème d'étudiants. »** Chaque étude ici porte sur des éducateurs : préparation, notation, communication, traduction. L'histoire des étudiants est réelle, mais ce n'est pas celle qui comporte des identifiants administratifs.
+
+**Les étudiants y arrivent autrement.** Grammarly a été nommé par les étudiants des entretiens de Liverpool comme un outil de grammaire et de polissage plutôt que comme un [[generative-ai|outil d'IA]], et le rapport note que beaucoup d'étudiants ignorent peut-être que ce type de logiciel intègre de l'IA : un usage qui déclenche une obligation d'[[ai-use-disclosure|divulgation]] peut donc se produire sans que personne ne le reconnaisse comme un usage de l'IA. Sept entretiens et 331 commentaires libres ne peuvent pas dimensionner le problème ; ils en situent le mécanisme, qui est un écart définitionnel plutôt qu'une dissimulation. L'outil n'a jamais été autorisé, et personne n'a décidé de le cacher ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et coll., 2026]]).
 
 **« Une formation de sensibilisation résout le problème. »** 94 % utilisaient les outils et 54 % connaissaient la politique, et l'écart de 40 points ne s'est pas refermé quand on l'a signalé aux gens. Ce qui le referme est une alternative utilisable avec un chemin court vers l'approbation.
 

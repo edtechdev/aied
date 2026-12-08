@@ -8,9 +8,9 @@ technology: [generative-ai, simulation, intelligent-tutoring]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 translation_of: "concepts/case-based-learning"
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ La troisième distinction est entre les formats de cas. Un cas narratif complet 
 
 ## Pourquoi les cas fonctionnent
 
-Les cas sont un pont entre le savoir abstrait et le jugement situé. Ils donnent aux apprenants un contexte dans lequel les concepts ont des conséquences, et ils rendent visibles les [[prior-knowledge|connaissances antérieures]] : les étudiants doivent remarquer ce que le cas permet, ce qu'il laisse ambigu, et quels principes s'appliquent. En formation professionnelle, c'est précisément l'intérêt. L'[[legal-education|enseignement du droit]] utilise les cas et le dialogue socratique pour apprendre aux étudiants à lire une autorité, à distinguer les motifs de décision et à raisonner à partir de la jurisprudence. L'[[business-education|enseignement de la gestion]] utilise les cas pour exercer l'analyse sous incertitude, souvent avec une décision qui n'a pas de bonne réponse unique. La formation aux professions de santé utilise les cas cliniques pour répéter le diagnostic, la prise en charge et la communication avant que de vrais patients ne soient en danger.
+Les cas sont un pont entre le savoir abstrait et le jugement situé. Ils donnent aux apprenants un contexte dans lequel les concepts ont des conséquences, et ils rendent visibles les [[prior-knowledge|connaissances antérieures]] : les étudiants doivent remarquer ce que le cas permet, ce qu'il laisse ambigu, et quels principes s'appliquent. En formation professionnelle, c'est précisément l'intérêt. L'[[legal-education|enseignement du droit]] utilise les cas et le dialogue socratique pour apprendre aux étudiants à lire une autorité, à distinguer les motifs de décision et à raisonner à partir de la jurisprudence. L'[[business-education|enseignement de la gestion]] utilise les cas pour exercer l'analyse sous incertitude, souvent avec une décision qui n'a pas de bonne réponse unique. La formation aux [[professions-education|professions de santé]] utilise les cas cliniques pour répéter le diagnostic, la prise en charge et la communication avant que de vrais patients ne soient en danger.
 
 Le mécanisme n'est pas simplement « des exemples du monde réel ». Un cas peut être réaliste et n'enseigner que très peu si la discussion ne demande jamais aux étudiants de discriminer, de justifier ou de comparer. Les conceptions les plus solides utilisent les cas pour créer un espace de problème avant l'explication, ce qui est le lien avec l'[[productive-failure|échec productif]] : les étudiants tentent un cas, rencontrent les limites de leur modèle actuel, puis reçoivent un enseignement qui comble l'écart. Les cas contrastés affinent cela davantage. Quand deux cas diffèrent sur une caractéristique qui compte, les apprenants peuvent voir la caractéristique plutôt que l'histoire de surface. L'étude existante d'un cours d'IA générative de trois semaines destiné à 78 étudiants d'un programme préparatoire issus de minorités ethniques a utilisé le [[teacher-role|modelage par l'enseignant]] avec des cas contrastés pour faire passer les étudiants de la copie efficace vers la cocréation critique ([[scaffolding-critical-engagement-genai-minority-students|Wang and Bian, 2026]]). C'est une conception de comparaison de cas, et non un test de l'apprentissage par cas en droit ou en gestion, mais elle montre le mécanisme dans une vraie classe.
 

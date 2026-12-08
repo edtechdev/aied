@@ -1,7 +1,7 @@
 ---
 title: "Les modèles d'adoption des technologies"
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-11-29T15:39:13-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -62,7 +62,7 @@ La **Unified Theory of Acceptance and Use of Technology** consolide le TAM avec 
 
 **Dans un échantillon déjà adoptant, l'habitude porte le modèle et les attentes se taisent.** [[pinedo-genai-adoption-marketing-students-2026|Pinedo et al. (2026)]] ont testé l'UTAUT2 auprès de 310 [[business-education|étudiants en marketing]] de deux universités latino-américaines : l'habitude prédisait l'intention à β = 0.426 et l'usage à β = 0.412, et l'intention prédisait l'usage à 0.324. L'attente de performance (0.037), l'attente d'effort (0.054) et l'influence sociale (0.048) n'étaient pas significatives, dans un modèle expliquant R² = 0.665 de l'intention et 0.707 de l'usage. Les auteurs lisent les chemins nuls comme une restriction de variance dans une population qui avait déjà adopté l'outil ; le résultat est un usage [[self-report-measures|auto-déclaré]], et non un comportement consigné.
 
-**L'anxiété, et non l'influence sociale, portait le chemin affectif dans un contexte aux ressources limitées.** Une extension de l'UTAUT auprès de 350 étudiants de premier cycle en sciences humaines au Ghana a trouvé que l'attente de performance était le plus fort prédicteur de l'intention (β = 0.377), l'attente d'effort venant en second (β = 0.281), l'influence sociale nulle (β = −0.038), et l'anxiété d'apprentissage numérique à β = −0.281 ([[davor-digital-learning-anxiety-utaut-genai-ghana-2026|Davor et al., 2026]]). L'attente d'effort réduisait aussi l'anxiété (β = −0.126), si bien que la facilité d'usage agissait en partie en la diminuant.
+**L'anxiété, et non l'influence sociale, portait le chemin affectif dans un contexte aux ressources limitées.** Une extension de l'UTAUT auprès de 350 [[undergraduate-education|étudiants de premier cycle]] en sciences humaines au Ghana a trouvé que l'attente de performance était le plus fort prédicteur de l'intention (β = 0.377), l'attente d'effort venant en second (β = 0.281), l'influence sociale nulle (β = −0.038), et l'anxiété d'apprentissage numérique à β = −0.281 ([[davor-digital-learning-anxiety-utaut-genai-ghana-2026|Davor et al., 2026]]). L'attente d'effort réduisait aussi l'anxiété (β = −0.126), si bien que la facilité d'usage agissait en partie en la diminuant.
 
 ### La théorie du comportement planifié (TPB)
 La TPB explique l'intention par l'attitude, les normes subjectives et le contrôle comportemental perçu. Elle est fréquemment associée au TAM/UTAUT dans les études sur l'adoption de l'IA — par exemple, [[genai-chatgpt-adoption-ethics-students-2026|Rizun et al.]] intègrent le TAM, la TPB, l'UTAUT et le cadre FATE ([[bias-mitigation|équité]], responsabilité, transparence, éthique) pour modéliser les déterminants comportementaux et [[ethics|éthiques]] de l'adoption de ChatGPT par les étudiants.
@@ -128,6 +128,14 @@ Le lien entre risque et usage dépend aussi du système : sur les 49 systèmes d
 **L'attente de performance peut porter une relation que la recherche sur l'acceptation lit comme une intention d'usage.** Dans [[kim-overtrust-ai-literacy-2026|Kim, Kim et Zhang (2026)]], l'attente de performance prédisait la confiance excessive envers l'IA à B = 0,6107 et constituait le premier médiateur par lequel l'auto-efficacité, la motivation intrinsèque et la [[motivation|motivation extrinsèque]] atteignaient cette confiance excessive. Le chemin indirect passant par la seule attente était positif pour les trois prédicteurs, 0,1355 (IC à 95 % [0,0542 ; 0,2330]) pour l'auto-efficacité, si bien que l'attente ne prédisait pas seulement si les étudiants utiliseraient l'outil.
 
 Dans une enquête auprès de 521 étudiants de premier cycle en commerce en Égypte, [[emadeldeen-ai-intention-business-tam-2026|EmadEldeen et al. (2026)]] ont trouvé que l'attitude était le chemin le plus fort vers l'intention et que l'anxiété était associée positivement à la facilité d'usage perçue — ce que les auteurs lisent comme contextuel, et non comme une inversion générale.
+
+Une extension de 2026 ajoute un prédicteur pour lequel la famille de modèles n'a pas de case : l'environnement d'accueil. Parmi 245 étudiants internationaux chinois au Royaume-Uni, l'intention de poursuite était prédite par la satisfaction et l'utilité perçue, comme le modèle s'y attend, mais aussi directement par le [[anxiety-and-stress|stress académique]], l'insuffisance linguistique et l'isolement social, saisis comme des chemins indépendants sans médiation par la confirmation. La tension et la satisfaction sont des termes distincts, si bien que l'intention peut croître alors que l'outil n'est pas jugé meilleur ([[zou-continuance-intention-speaking-practice-ai-2026|Zou et al., 2026]]).
+
+Une mesure d'adoption peut être bien ajustée et vide du résultat qu'elle semble expliquer. Dans une enquête auprès de 1 828 étudiants universitaires chinois, [[liu-genai-learning-satisfaction-chain-mediation-2026|Liu et ses collègues]] ont constaté que l'orientation vers l'adoption de l'IA générative n'avait aucun chemin direct vers la satisfaction d'apprentissage, un chemin estimé à 0,039 et non significatif, contre un effet total de 0,834. L'association passait par l'évitement du risque lié à l'IA et par l'apprentissage autorégulé, et par une chaîne sérielle entre les deux. Pour la recherche sur l'acceptation, la conséquence est qu'un instrument validé peut prédire l'adoption d'une technologie tout en ne disant rien de ce que cette technologie apporte à l'apprentissage, parce que les médiateurs portent tout l'effet et que le construit d'acceptation n'en porte rien.
+
+**L'auto-efficacité et la confiance peuvent dépasser les prédicteurs classiques de l'UTAUT.** Dans une enquête à deux cohortes auprès de 349 étudiants universitaires de la génération Z en Malaisie, Rosli et ses collègues ont ajouté l'[[self-efficacy|auto-efficacité]] et la [[trust|confiance]] perçue à l'UTAUT. L'auto-efficacité était le plus fort prédicteur de l'intention comportementale (β = 0.362), devant l'attente de performance (0.292) et la confiance (0.141), tandis que l'influence sociale (0.041) et l'attente d'effort (0.163) n'étaient pas significatives ([[rosli-genz-ai-adoption-self-efficacy-trust-2026|Rosli et al., 2026]]). L'intention prédisait l'usage à 0.739, et le modèle expliquait 75.1 % de l'intention et 54.5 % de l'usage. Le genre ne modérait aucun des chemins testés ; la discipline suivie modérait l'attente de performance et la confiance, toutes deux plus fortes chez les étudiants hors ingénierie.
+
+L'affirmation du papier sur la modération par l'expérience est plus faible que son récit — plusieurs valeurs p de différences entre groupes dans son propre tableau dépassent les seuils conventionnels — et le plan transversal ne permet pas de dire si l'efficacité et la confiance produisent l'usage ou si l'usage les produit. Pour la famille de modèles, l'ajout utile n'est pas un coefficient de chemin de plus, mais un rappel que l'adoption peut être portée par la confiance de l'apprenant et les pratiques de données de l'institution, et pas seulement par l'utilité perçue.
 
 ## Idées fausses courantes
 

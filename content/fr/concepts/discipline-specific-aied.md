@@ -1,13 +1,13 @@
 ---
 title: "L'IA en éducation dans les disciplines"
 created: "2026-08-16T09:41:18-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 confidence: high
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-11-17T07:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -36,7 +36,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - Un tuteur de mathématiques qui excelle dans la rétroaction juste/faux peut échouer en sciences humaines, où l'interprétation et la paternité de l'œuvre importent plus que l'exactitude. Comment votre propre discipline définit-elle ce qui compte comme une « bonne rétroaction » ?
 - Une recherche menée auprès de 560 étudiants a montré que l'appartenance disciplinaire prédit la fréquence et l'ouverture avec lesquelles les étudiants utilisent l'[[generative-ai|IA générative]]. Pourquoi une discipline pourrait-elle agir comme un « système d'activité » entier façonnant l'usage de l'IA — plutôt que l'IA étant un outil neutre partout ?
 - L'« acte cognitif » délesté sur l'IA est propre à la discipline : le calcul en mathématiques, le code en informatique, la composition en écriture. Si la sur-dépendance prend une forme différente dans chaque champ, comment la détecteriez-vous dans le vôtre ?
-- Que signifie l'IA pour une discipline dont la pédagogie caractéristique est le travail de laboratoire pratique, ou la fabrication de sens interprétative, plutôt que la [[problem-solving|résolution de problèmes]] ? Y a-t-il une matière où l'IA devrait jouer un faible rôle ?
+- Que signifie l'IA pour une discipline dont la pédagogie caractéristique est le [[virtual-labs|travail de laboratoire]] pratique, ou la fabrication de sens interprétative, plutôt que la [[problem-solving|résolution de problèmes]] ? Y a-t-il une matière où l'IA devrait jouer un faible rôle ?
 - Plusieurs disciplines — le droit, l'histoire, les arts — restent peu couvertes dans la recherche sur l'IA en éducation. L'usage de l'IA dans quelle discipline mérite le plus d'attention, et que devrait honorer une bonne IA dans ce domaine que les outils génériques n'honorent pas ?
 
 ## Introduction
@@ -73,7 +73,7 @@ Plusieurs domaines disposent de pages de concepts dédiées :
 
 Plusieurs fils traversent toutes les disciplines, tout en se déployant différemment dans chacune :
 
-- **La discipline comme système d'activité.** [[jiang-genai-activity-theory-disciplines-2026|Jiang et al. (2026)]] montrent, auprès de 560 étudiants de premier cycle dans cinq domaines académiques, que l'appartenance disciplinaire est significativement associée à la **fréquence d'usage et aux pratiques de divulgation** de l'IA générative par les étudiants — les disciplines fonctionnent comme des [[activity-theory-aied|systèmes d'activité]] dont les normes, les politiques et les attentes de rôle façonnent la manière dont les étudiants s'engagent avec l'IA générative et la divulguent. C'est une preuve directe que l'IA en éducation n'est pas neutre du point de vue des disciplines.
+- **La discipline comme système d'activité.** [[jiang-genai-activity-theory-disciplines-2026|Jiang et al. (2026)]] montrent, auprès de 560 [[undergraduate-education|étudiants de premier cycle]] dans cinq domaines académiques, que l'appartenance disciplinaire est significativement associée à la **fréquence d'usage et aux pratiques de divulgation** de l'IA générative par les étudiants — les disciplines fonctionnent comme des [[activity-theory-aied|systèmes d'activité]] dont les normes, les politiques et les attentes de rôle façonnent la manière dont les étudiants s'engagent avec l'IA générative et la divulguent. C'est une preuve directe que l'IA en éducation n'est pas neutre du point de vue des disciplines.
 - **La forme même de « l'interdisciplinarité » est déterminée par la discipline.** La revue [[meta-analysis-systematic-review|PRISMA]] de [[xia-ai-interdisciplinary-higher-education-review-2026|Xia et al. (2026)]] portant sur 59 études répertorie six formes d'éducation interdisciplinaire dans lesquelles figure l'IA : intégration des STIM (n = 26), cohortes aux origines disciplinaires mixtes (n = 14), domaines non-STIM (n = 10), contenus d'apprentissage transdisciplinaires (n = 10), intégration inter-STIM (n = 8) et STEAM (n = 2). La distribution est un constat au niveau de la discipline, et non au niveau de l'outil : l'interdisciplinarité soutenue par l'IA est massivement hébergée par les STIM, et les cohortes aux origines disciplinaires mixtes sont étudiées plus souvent que les domaines non-STIM que ces cohortes sont censées relier. La revue montre en outre que les mêmes fonctions de l'IA reviennent dans ces contextes — assistant (n = 43), évaluateur (n = 22), agent (n = 14), moniteur (n = 9) — tandis que leurs effets cognitifs, comportementaux et affectifs diffèrent selon la discipline et la partie prenante, les étudiants étant de loin les plus étudiés (n = 57), les enseignants ensuite (n = 26) et le personnel administratif à peine examiné (n = 4).
 - **Tutorat et rétroaction.** Les systèmes de tutorat par l'IA ([[intelligent-tutoring|Tutorat par l'IA]], [[intelligent-tutoring|tutorat intelligent]], [[feedback|la rétroaction]], [[ai-feedback-quality|qualité de la rétroaction par IA]]) apparaissent dans presque toutes les disciplines, des tuteurs de [[math-education|mathématiques]] et de [[physics-education|physique]] à la rétroaction en [[writing-education|écriture]] et en [[language-learning|langue]]. La discipline façonne ce qui compte comme bonne rétroaction — juste/faux en mathématiques, qualité de l'argument en écriture, aisance dans la langue.
 - **Évaluation.** L'[[automated-assessment|évaluation automatisée]], la [[automated-assessment|notation automatisée]], la [[automated-essay-scoring|notation automatisée des essais]] et l'[[formative-assessment|évaluation formative]] sont réinventées par l'IA dans toutes les disciplines, mais les construits évalués diffèrent (exactitude procédurale contre profondeur interprétative contre compétence communicative).

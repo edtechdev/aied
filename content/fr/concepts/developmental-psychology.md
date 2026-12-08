@@ -1,14 +1,14 @@
 ---
 title: Psychologie du développement
 created: "2026-11-12T14:20:00-05:00"
-updated: "2026-11-15T11:51:14-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [research-methods-aied]
 contributors: [editor]
 translation_of: concepts/developmental-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -36,7 +36,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-dev
 
 La psychologie du développement se trouve sous plusieurs concepts voisins sans être aucun d'entre eux. La [[cognitive-psychology|psychologie cognitive]] explique les mécanismes (mémoire de travail, charge, biais, récupération) mais ne dit rien de la manière dont ces mécanismes changent avec l'âge. L'[[early-childhood-elementary-ai-education|éducation de la petite enfance et du primaire]] est une page de niveau : elle couvre le préscolaire et l'école primaire comme contextes, et sa note de périmètre dit explicitement que ses préoccupations sont propres au développement sans fournir le compte rendu développemental. Les [[parents-and-families|parents et les familles]] couvrent le foyer comme contexte. Ce qu'aucune ne fait, c'est traiter le développement lui-même comme cadre explicatif : la raison pour laquelle une conception adaptée à une tranche d'âge échoue dans une autre, et la raison pour laquelle les affirmations sur les effets à long terme sur un esprit en développement sont si difficiles à établir.
 
-Ce cadre compte davantage en éducation avec l'IA que dans la plupart des domaines, parce que les outils d'IA sont généralement évalués sur des adultes puis déployés vers le bas. Un agent conversationnel testé avec des étudiants de premier cycle atteint un enfant de 12 ans par une licence scolaire ; une application de génération d'histoires conçue pour les premiers lecteurs arrive dans les classes ; les jouets dotés d'IA entrent dans le jeu avant que quiconque ait demandé ce qu'ils font au jeu. Les revues arrivent sans cesse à la même conclusion par des chemins différents : les preuves développementales sont minces, les mécanismes sont plausibles, et les recommandations s'écrivent avant la recherche.
+Ce cadre compte davantage en éducation avec l'IA que dans la plupart des domaines, parce que les outils d'IA sont généralement évalués sur des adultes puis déployés vers le bas. Un agent conversationnel testé avec des [[undergraduate-education|étudiants de premier cycle]] atteint un enfant de 12 ans par une licence scolaire ; une application de génération d'histoires conçue pour les premiers lecteurs arrive dans les classes ; les jouets dotés d'IA entrent dans le jeu avant que quiconque ait demandé ce qu'ils font au jeu. Les revues arrivent sans cesse à la même conclusion par des chemins différents : les preuves développementales sont minces, les mécanismes sont plausibles, et les recommandations s'écrivent avant la recherche.
 
 ## Les stades et les capacités comme contraintes de conception
 
@@ -49,6 +49,8 @@ Le risque, dans tous ces dispositifs, est que les tranches deviennent des proxys
 ## La fonction exécutive comme construit opératoire
 
 Là où les preuves deviennent précises sur le mécanisme, il aboutit généralement à la fonction exécutive : les processus qui planifient, inhibent, déplacent et gardent l'information assez longtemps pour l'utiliser. La question développementale est de savoir lequel de ces processus un outil donné soutient, et si le soutien survit à l'outil. La séparation par Vasileiou et coll. entre compensation, étayage et développement est l'énoncé le plus net de la distinction, et le compte rendu de Klarin sur la dépendance des adolescents nomme le mode d'échec : les capacités déplacées sont encore en formation. Le construit, sa mesure et les preuves de dépendance ont désormais leur propre page, [[executive-function|fonction exécutive]].
+
+Qu'un agent conversationnel développe une capacité ou ne fasse que l'étayer reste largement non résolu : parmi les études qu'une revue a retenues sur l'entraînement des fonctions exécutives par agent conversationnel, presque toutes mesuraient des gains immédiats ou sur la tâche entraînée, et le suivi le plus long mené par l'une d'elles était d'un mois ([[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis et al. (2025)]]). Un gain mesuré à la fin de l'entraînement ne peut pas séparer une capacité développée d'une performance bien étayée.
 
 ## L'adolescence comme cas distinct
 

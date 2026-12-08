@@ -6,7 +6,7 @@ type: resource
 summary: "Une alternative gratuite, fondée sur le processus, à la détection d'IA : elle enregistre comment un texte a été produit et le transforme en rapport pour une conversation sur l'apprentissage plutôt qu'en verdict."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]

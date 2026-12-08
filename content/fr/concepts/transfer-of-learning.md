@@ -1,7 +1,7 @@
 ---
 title: "Transfert des apprentissages"
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,7 +9,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,10 @@ Cela rejoint la recherche sur l'[[intelligent-tutoring|tutorat par IA]] montrant
 4. **Remédiation des compétences :** des séances de pratique explicitement « sans IA » peuvent-elles inverser la dépendance à l'outil ?
 
 La question de l'échelle de temps dispose désormais d'une formalisation. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nomme *lessivage cognitif* l'intervalle qui suit le retrait de l'outil et lui donne quatre issues candidates : rebond élastique, plateau partiel, étayage latent et sur-récupération. La réversibilité, soutient l'article, est ce qui détermine la gravité, et il propose un protocole préenregistrable à trois bras sur vingt-deux semaines pour la mesurer. Les études ci-dessus ont testé le transfert quelques heures après la fin de l'assistance, de sorte que les semaines suivantes constituent la part de la première question ouverte qui reste véritablement non mesurée.
+
+Le vide ne se limite pas non plus aux études mentionnées plus haut. Une revue de 41 études ESL/EFL sur la rédaction académique assistée par IA générative n'en a trouvé qu'une, celle de Tekir, qui recoure à un post-test différé pour vérifier si les gains réflexifs persistaient, et aucune qui démontre que ces gains survivent au retrait de l'outil. Aucune autre étude incluse ne revient vers les mêmes scripteurs une fois le modèle retiré ; dans ce domaine, l'intervalle qui suit le retrait n'est donc pas faiblement mesuré, mais non mesuré ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo et Ithindi, 2026]]).
+
+Le transfert entre langues est la forme la plus ténue du corpus. Dans une étude [[english-education|EAP]] de quinze semaines menée en Arabie saoudite, l'affirmation selon laquelle des stratégies argumentatives se reportaient en arabe reposait sur 18 segments auto-déclarés sur 330 réflexions codées, et aucune tâche d'argumentation n'a été menée dans la langue première pour le vérifier ; les mêmes journaux qui fournissaient les données fournissaient aussi la consigne de réflexion. Le transfert auto-déclaré est un énoncé sur ce que les apprenants croient avoir fait, et il ne permet pas de distinguer une généralisation d'un étudiant qui apprend ce que doit contenir une réflexion ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ### Connexions avec les concepts liés
 

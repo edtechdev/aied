@@ -1,7 +1,7 @@
 ---
 title: Apprentissage personnalisé
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-23T09:46:14-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -112,7 +112,11 @@ Un quatrième axe est l'*audience* plutôt que l'apprenant individuel : [[bespok
 
 La personnalisation peut l'emporter sur un présentateur humain : dans un grand cours en ligne (493 répondants), les étudiants ont classé les vidéos personnalisées générées par IA au-dessus des vidéos humaines non personnalisées (rang moyen 2,26 contre 2,69) et 88,4 % ont classé une vidéo personnalisée en première position, contre 73,8 % pour les vidéos humaines ([[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]]).
 
-La personnalisation peut aussi assembler les trois variables de l'apprenant en un seul pipeline sur une plateforme de langue seconde : [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi et coll. (2026)]] combinent modèles de préférence, de compétence et d'engagement sur les journaux NedBox de 7 346 apprenants. Ils classent les matériaux avec le système de recommandation léger EASE (AUROC 0,955), reclassent le top 10 par les estimations de compétence DeepIRT (meilleur MCC 0,34) et filtrent les items qu'une forêt de survie signale comme à risque élevé d'abandon (C-index 0,662). La difficulté d'entrée de chaque apprenant est fixée au niveau dont la probabilité prédite de réponse correcte est la plus proche de 0,75.
+La personnalisation peut aussi assembler les trois variables de l'apprenant en un seul pipeline sur une plateforme de langue seconde : [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi et coll. (2026)]] combinent modèles de préférence, de compétence et d'engagement sur les journaux NedBox de 7 346 apprenants.
+Ils classent les matériaux avec le système de recommandation léger EASE (AUROC 0,955), reclassent le top 10 par les estimations de compétence DeepIRT (meilleur MCC 0,34) et filtrent les items qu'une forêt de survie signale comme à risque élevé d'abandon (C-index 0,662).
+La difficulté d'entrée de chaque apprenant est fixée au niveau dont la probabilité prédite de réponse correcte est la plus proche de 0,75.
+
+La préférence que lit un système de personnalisation peut être une préférence qu'il a produite. Dans deux expériences en laboratoire portant sur 61 étudiants en ingénierie, la préférence pour des recommandations similaires suivait ce qui avait été servi aux participants : médiane de 4,5 dans la cohorte sans exactitude contre 6,0 dans les deux cohortes correctement classées. Poser la question de préférence avant plutôt qu'après la tâche la déplaçait aussi, de 3,0 à 6,0 dans des cohortes de 15 et 16. Un [[recommender-systems-and-learning-paths|système de recommandation]] qui s'adapte à la préférence déclarée ajuste donc en partie l'exposition qu'il a lui-même créée ([[songer-choice-diversity-educational-recommender-systems-2024|Songer et Yamamoto, 2024]]).
 
 **L'IA générative rouvre la question des styles d'apprentissage sans la trancher.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela et Kodagoda (2026)]] ont passé en revue 41 études associant l'IA générative à VARK, Kolb, Felder-Silverman et Honey & Mumford, et ont constaté que la valeur réside dans la flexibilité multimodale — le même contenu sous plusieurs formats à la fois — plutôt que dans l'appariement à une préférence de style fixe. La revue enregistre aussi la critique ancienne selon laquelle les théories des styles d'apprentissage manquent de données empiriques robustes.
 

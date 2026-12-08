@@ -1,7 +1,7 @@
 ---
 title: "Le développement théorique en IA éducative"
 created: "2026-08-22T07:08:19-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ La position synthétique ajoute une offre rivale qui, elle, énonce des proposit
 
 - **L'agentivisme.** [[yan-agentivism-learning-theory-ai-2026|Yan et Gašević (2026)]] proposent l'agentivisme comme une théorie de l'apprentissage de portée intermédiaire pour l'[[human-ai-collaboration|interaction humain-IA]], définissant l'apprentissage comme une croissance durable de la capacité humaine plutôt que comme l'achèvement réussi d'une tâche avec l'IA, et spécifiant quatre mécanismes : l'agentivité déléguée, la surveillance et la vérification épistémiques, l'internalisation reconstructive, et le transfert sous soutien réduit. Ce qui le sépare des autres offres actuelles est la falsifiabilité : il énonce six propositions, notamment que l'apprentissage est plus fort lorsque l'IA préserve la responsabilité de l'apprenant dans la formulation du problème, la fixation des critères et la justification que lorsqu'elle fournit les réponses, et que l'exigence de vérification devrait améliorer la performance différée, tandis qu'une délégation répétée à faible friction, sans reconstruction, devrait affaiblir le calibrage par les apprenants de leur propre compétence.
 
-La théorisation du côté enseignant fait désormais le même engagement en faveur de la testabilité : le modèle Capacité–Décision ordonne la capacité en [[tpack|AI-TPACK]] en amont de l'attitude et du contrôle comportemental perçu, et nomme quatre conditions de désaveu — échec de la médiation, effondrement discriminant, nullité de la modération et redondance contextuelle — bien que le modèle demeure non testé ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
+La théorisation du côté enseignant fait désormais le même engagement en faveur de la testabilité : le modèle Capacité–Décision ordonne la capacité en [[tpack|AI-TPACK]] en amont de l'attitude et du [[theory-of-planned-behavior|contrôle comportemental perçu]], et nomme quatre conditions de désaveu — échec de la médiation, effondrement discriminant, nullité de la modération et redondance contextuelle — bien que le modèle demeure non testé ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 
 - **La co-agency épistémique.** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Learning with Machines]] construit « vers une théorie de la co-agency épistémique », un modèle informé par la théorie de la manière dont les apprenants et les systèmes d'IA générative produisent conjointement des connaissances et de la compréhension.
 - **Le cycle de partenariat cognitif.** [[page-cognitive-partnership-cycle-human-ai-2026|Page (2026)]] propose le Cycle de partenariat cognitif, un modèle récursif à six phases (question humaine, expansion par l'IA, réflexion humaine, intégration, révision et nouvelle question) qui situe l'apprentissage dans un changement de position cognitive de l'apprenant plutôt que dans la sophistication de l'invite, et nomme quatre modes d'échec où la même récursion se substitue à la pensée ou la déforme.
@@ -99,6 +99,8 @@ Une contribution supplémentaire en matière de cadre est la [[rismanchian-ai-ed
 ## Le problème de l'usage de la théorie en AIEd
 
 La théorisation du champ est inégale. Les [[limitations-in-aied-research|limites de la recherche en AIEd]] documentent le fait que les études en AIEd utilisent fréquemment la théorie de manière faible ou non critique — une faiblesse méthodologique récurrente, aux côtés des lacunes de reproductibilité et de mesure. Les revues constatent que de nombreux articles d'AIEd appliquent la théorie superficiellement ou pas du tout (par exemple des [[llm-critical-thinking-teamwork-review|revues de littérature]] notant que peu d'études fondent leurs interventions dans une théorie de l'apprentissage). Cela fait du développement *de la théorie* — et de son *usage* — une préoccupation de qualité autant qu'un produit académique, en lien avec les [[research-methods-aied|méthodes de recherche]] et l'[[ai-ed-evaluation|évaluation de l'IA en éducation]].
+
+Le développement de cadres comporte une étape antérieure à la falsification : celle de savoir si les personnes qui appliqueraient une taxonomie lisent ses catégories de la même manière. Trois membres du personnel académique d'un établissement néo-zélandais d'enseignement professionnel et supérieur ont classé huit catégories du spectre des tâches d'enseignement de l'IA et obtenu un kappa de Fleiss de 0,73, lu comme substantiel et proposé comme premier pas d'un programme itératif d'[[ai-ed-evaluation|évaluation de cadres]]. Le contrôle a un plafond — le panel a validé les échelons procéduraux, refusé de juger les échelons d'application partagée et évaluatif, et s'est divisé sur le travail créatif et inspirant — si bien que la lisibilité pour trois lecteurs est établie tandis que l'allocation centrale du cadre reste non testée ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
 
 ## Relation avec la philosophie de l'IA en éducation
 

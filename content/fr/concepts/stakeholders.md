@@ -1,14 +1,14 @@
 ---
 title: "Parties prenantes"
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ L'[[ai-education|IA en éducation]] est fondamentalement une affaire de personne
 
 ## L'identité à travers les publics
 
-Un fil commun traverse ces parties prenantes : l'**identité** — le sentiment de qui l'on est et de qui l'on devient en relation avec l'IA et avec le domaine. L'identité est distribuée à travers les publics plutôt que d'appartenir à un groupe unique.
+Un fil commun traverse ces parties prenantes : l'**identité** — le sentiment de qui l'on est et de qui l'on devient en relation avec l'IA et avec le domaine. L'identité est distribuée à travers les publics plutôt que d'[[belonging|appartenir]] à un groupe unique.
 
 - **L'identité de l'apprenant** — l'identité disciplinaire, professionnelle, créative et académique en évolution des étudiants ([[learner-identity|identité de l'apprenant]]). Elle est distincte de l'[[agency|autonomie]], mais causalement liée à elle : l'autonomie est la capacité [[situated-learning|située]] d'agir, tandis que l'identité est le sens durable de soi qui s'accumule à partir des actes d'autonomie et qui est menacé par la perte de qualité d'auteur et le doute sur ses compétences sous l'effet de l'IA.
 - **L'identité enseignante** — la compréhension professionnelle de soi des éducateurs ([[teacher-role|rôle enseignant]]), remodelée par l'IA comme une question de finalité et de rôle plutôt que de seules compétences (voir [[laidlaw-genai-identity-crisis-faculty-2026|L'IA générative comme crise d'identité]]).

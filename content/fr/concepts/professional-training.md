@@ -2,7 +2,7 @@
 connected_resources: [master-instructional-design]
 title: Apprentissage en milieu professionnel
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:20:12-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 technology: [generative-ai, llm, simulation]
@@ -11,7 +11,7 @@ audience: [instructors, administrators, learners]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/professional-training
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:

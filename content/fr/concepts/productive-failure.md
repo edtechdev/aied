@@ -1,7 +1,7 @@
 ---
 title: Échec productif
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -84,6 +84,8 @@ Un thème majeur de la [[research-methods-aied|recherche]] est la tension entre 
 Cela fait de l'échec productif une lentille centrale pour l'[[ai-ed-evaluation|évaluation de l'IA dans l'éducation]] : la question n'est pas de savoir si l'IA aide, mais si elle aide d'une manière qui **préserve la lutte par laquelle s'édifie l'apprentissage durable**.
 
 ## Implications pour les enseignants et la conception pédagogique
+
+- **Conditionnez l'usage d'un outil à la première tentative.** Griffin et James proposent d'appliquer l'ordre tentative-avant-enseignement à l'intérieur d'une seule [[assessment|tâche d'évaluation]] : l'étudiant rédige d'abord à partir de ses connaissances non assistées, puis choisit un outil, puis juge quelles recommandations mettre en œuvre, puis confirme l'appropriation. Faire de ce brouillon un jalon daté transforme l'ordonnancement en quelque chose qu'un enseignant peut inspecter plutôt qu'en une disposition à espérer. Les auteurs placent aussi les exemplaires et les corrigés types dans la même liste que les chatbots, en soutenant que diffuser l'un ou l'autre avant que les étudiants s'attaquent à la tâche supprime la lutte de rédaction ([[griffin-silver-platter-productive-struggle-2025|Griffin et James, 2025]]).
 
 - **Concevoir pour la lutte avant l'enseignement.** Séquencez l'apprentissage de sorte que les étudiants affrontent les problèmes avant l'enseignement direct, puis consolident — plutôt que dans l'approche traditionnelle qui place l'enseignement en premier.
 - **Retenir stratégiquement les solutions.** Étayez par des indices, des pistes et des questions directrices ([[socratic-method|méthode socratique]]) qui maintiennent les apprenants cognitivement engagés plutôt que de leur remettre les réponses.

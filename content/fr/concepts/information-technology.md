@@ -1,7 +1,7 @@
 ---
 title: "Technologies de l'information"
 created: "2026-09-17T14:06:00-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -12,7 +12,7 @@ level: [higher ed, adult learning]
 confidence: high
 institutions: [governance]
 translation_of: concepts/information-technology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ Ce qui est distinctif au sujet de l'IA dans ce domaine, c'est que la même techn
 ## L'évaluation et le versant apprenant de l'usage de l'IA en technologies de l'information
 
 - **Les questions des apprenants comme signaux diagnostiques.** Lee, Atif et Kang ont classé 434 requêtes authentiques d'étudiants issues de 12 cours de technologies de l'information selon trois rôles pédagogiques [[constructivist|constructivistes]] — transmetteur de savoir, facilitateur et co-apprenant — atteignant un étiquetage consensuel avec une revue [[human-in-the-loop-ai|humaine dans la boucle]] (kappa de Fleiss 0,60 montant à 0,83) et augmentant l'ensemble à 582 questions équilibrées ([[lee-learner-question-types-ai-education-2026|Lee, 2026]]). DeBERTa est arrivé en tête avec 86,36% d'exactitude et 96,67% de précision sur les questions factuelles, mais la précision sur les questions de facilitateur est tombée à 78,79%, et BERT ajusté a atteint 92,00% de rappel sur les items de co-apprenant pour seulement 74,19% de précision. Les erreurs provenaient de la similarité conceptuelle entre les rôles, de l'intention ambiguë de l'apprenant, et de formulations disciplinaires mal lues comme une profondeur cognitive ; les auteurs avertissent que l'augmentation a pu introduire des raccourcis lexicaux, et que l'échantillon de 11 étudiants, propre aux seules technologies de l'information, ne peut pas encore se généraliser à d'autres domaines.
-- **Des modèles mentaux larges mais superficiels.** À partir de 64 cartes conceptuelles utilisables dessinées par 86 étudiants de premier cycle dans un cours obligatoire d'éthique des technologies, cinq catégories de modèles mentaux ont émergé : fondées sur le processus technique, fondées sur l'outil éducatif, transitionnelles, conscientes des conséquences et intégrées ([[student-mental-models-genai|Ganguly, 2026]]). Chaque carte montrait des connaissances déclaratives, 25 des connaissances procédurales, 17 des connaissances conditionnelles, et seulement 9 intégraient les trois. Les grappes technique et socio-réglementaire étaient très éloignées, ce que les auteurs lisent comme le développement séparé de la [[ai-literacy|littératie en IA]] et de la conscience [[ethics|éthique]] ; les lignes directrices centrées sur l'intégrité, soutiennent-ils, ne traitent qu'une seule dimension de la manière dont les étudiants conceptualisent l'outil.
+- **Des modèles mentaux larges mais superficiels.** À partir de 64 cartes conceptuelles utilisables dessinées par 86 [[undergraduate-education|étudiants de premier cycle]] dans un cours obligatoire d'éthique des technologies, cinq catégories de modèles mentaux ont émergé : fondées sur le processus technique, fondées sur l'outil éducatif, transitionnelles, conscientes des conséquences et intégrées ([[student-mental-models-genai|Ganguly, 2026]]). Chaque carte montrait des connaissances déclaratives, 25 des connaissances procédurales, 17 des connaissances conditionnelles, et seulement 9 intégraient les trois. Les grappes technique et socio-réglementaire étaient très éloignées, ce que les auteurs lisent comme le développement séparé de la [[ai-literacy|littératie en IA]] et de la conscience [[ethics|éthique]] ; les lignes directrices centrées sur l'intégrité, soutiennent-ils, ne traitent qu'une seule dimension de la manière dont les étudiants conceptualisent l'outil.
 - **Des règles connues, une conformité incertaine.** Une enquête menée auprès de 151 étudiants de premier cycle en systèmes d'information d'entreprise et en programmes d'administration en ligne a montré que la plupart des étudiants employaient activement l'IA générative, mais que plus de la moitié ne savaient pas si leur usage était conforme à la réglementation institutionnelle, avec seulement des associations faibles à modérées entre la conscience [[regulation|réglementaire]] et le comportement réel, et une dépendance portant surtout sur des outils accédés de manière privée plutôt que sur des outils institutionnels ([[student-regulatory-awareness-genai|Bischof, 2026]]). Connaître les règles ne prédisait pas fortement ce que faisaient les étudiants.
 
 ## La politique institutionnelle et le déficit de gouvernance

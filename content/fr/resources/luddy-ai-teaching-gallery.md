@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -37,7 +37,7 @@ ai_assist:
 
 ## Ce que vous pouvez en faire
 
-L'élément le plus solide pour la conception de cours est **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), un consultant IA qui audite un cours en 45 minutes environ. Il classe chaque élément noté en *Bedrock*, le travail que les étudiants doivent réaliser sans aide, et en *Signature*, le travail où l'IA est collaboratrice, puis évalue chacun selon le risque de substitution par l'IA. Il met les grands projets à l'épreuve face à une IA paresseuse et à un étudiant avisé, et se termine par un Strategic Audit Report contenant une formulation prête à coller sur le statut de l'IA pour chaque devoir. La page affirme qu'un humain valide chaque note, qu'aucun détecteur d'IA n'est utilisé et que l'outil respecte les règles de données de l'IU.
+L'élément le plus solide pour la [[learning-design|conception de cours]] est **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), un consultant IA qui audite un cours en 45 minutes environ. Il classe chaque élément noté en *Bedrock*, le travail que les étudiants doivent réaliser sans aide, et en *Signature*, le travail où l'IA est collaboratrice, puis évalue chacun selon le risque de substitution par l'IA. Il met les grands projets à l'épreuve face à une IA paresseuse et à un étudiant avisé, et se termine par un Strategic Audit Report contenant une formulation prête à coller sur le statut de l'IA pour chaque devoir. La page affirme qu'un humain valide chaque note, qu'aucun détecteur d'IA n'est utilisé et que l'outil respecte les règles de données de l'IU.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) en est la contrepartie destinée aux étudiants : un audit structuré d'une réponse d'IA dans lequel l'apprenant énonce d'abord sa propre réponse, construit une [[prompt-engineering|invite]] délibérée, étiquette ce que la sortie a de juste et de faux, la note et la révise. Il exporte une « AI Use Note » consignant ce que l'apprenant a accepté et rejeté, ce qui en fait une trace de [[process-oriented-assessment|processus]] plutôt qu'une note, et une voie concrète vers la [[ai-literacy|littératie en IA]].
 

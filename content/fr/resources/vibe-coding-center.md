@@ -7,7 +7,7 @@ summary: "Un guide de terrain pour les éducateurs qui veulent construire un sit
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -35,7 +35,7 @@ connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, d
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-**The Vibe-Coding Center** est le guide de terrain gratuit de Miguel Guhlin pour un enseignant qui veut [[vibe-coding|vibe-coder]] un petit site éducatif statique avec un assistant de codage IA — un ticket de sortie, un quiz, un portfolio de classe — sans y joindre une clé d'API exposée ni des données d'étudiants.
+**The Vibe-Coding Center** est le guide de terrain gratuit de Miguel Guhlin pour un [[teacher-role|enseignant]] qui veut [[vibe-coding|vibe-coder]] un petit site éducatif statique avec un assistant de codage IA — un ticket de sortie, un quiz, un portfolio de classe — sans y joindre une clé d'API exposée ni des données d'étudiants.
 
 ## Ce que vous pouvez en faire
 
@@ -47,7 +47,7 @@ La page complémentaire d'[exemples de l'EduSynth Hub](https://mguhlin.github.io
 
 ## À qui cela s'adresse
 
-Aux enseignants et aux [[learning-design|concepteurs pédagogiques]] qui travaillent de la maternelle au secondaire ou dans l'enseignement supérieur et qui peuvent décrire l'outil qu'ils veulent et acceptent de vérifier ce que l'assistant a produit. Cela convient aussi à un département qui veut une liste de contrôle commune avant que quiconque publie un outil destiné aux étudiants, et aux enseignants qui enseignent la [[ai-literacy|littératie en IA]] par la construction plutôt que par la critique.
+Aux enseignants et aux [[learning-design|concepteurs pédagogiques]] qui travaillent [[k-12|de la maternelle au secondaire]] ou dans l'[[higher-ed|enseignement supérieur]] et qui peuvent décrire l'outil qu'ils veulent et acceptent de vérifier ce que l'assistant a produit. Cela convient aussi à un département qui veut une liste de contrôle commune avant que quiconque publie un outil destiné aux étudiants, et aux enseignants qui enseignent la [[ai-literacy|littératie en IA]] par la construction plutôt que par la critique.
 
 ## Remarques et réserves
 

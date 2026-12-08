@@ -1,7 +1,7 @@
 ---
 title: "L'engagement des étudiants"
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/student-engagement
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -119,6 +119,8 @@ Une synthèse systématique de l'[[higher-ed|IA dans l'enseignement supérieur]]
 Un compte rendu en deux dimensions fait le même point depuis le versant pédagogique. Le cadre d'alignement rigueur-engagement d'Al Nafjan traite l'engagement sous l'IA générative comme déterminé conjointement par la difficulté de la tâche et par l'engagement de l'enseignant envers l'apprentissage des étudiants, et il prédit quatre configurations ([[al-nafjan-genai-eap-writing-engagement-2026|Nafjan, 2026]]). Une faible rigueur avec un faible engagement (Négligent) et une faible rigueur avec un fort engagement (Complaisant) débouchent toutes deux sur un usage superficiel, puisque rien n'oblige l'étudiant à évaluer ou à justifier ce que l'outil a produit. Une forte rigueur avec un soutien mince (Punitive) pousserait les étudiants vers la dissimulation plutôt que vers un usage responsable, et seule une forte rigueur avec un fort soutien produirait un engagement profond et agentique.
 
 L'affirmation porteuse du cadre est celle de l'amplification plutôt que de la causalité. Les différences entre les quatre configurations devraient se creuser à mesure que l'IA générative devient largement disponible, que l'évaluation récompense le produit final et que les processus de composition restent invisibles : l'outil amplifie donc les conditions que la tâche et l'enseignant ont déjà posées, au lieu de créer lui-même des schémas d'engagement. Al Nafjan déclare que le cadre est propositionnel et non testé, ce qui fait des quatre profils des attentes en attente de test empirique plutôt que des effets observés.
+
+**Les questions que les étudiants posent à un tuteur relèvent de la régulation, non de la demande d'information.** Le codage de 112 questions spontanées adressées par 18 [[undergraduate-education|étudiants de premier cycle]] à un tuteur de physique GPT-4o a produit 131 codes de fonction métacognitive : le suivi dans 87 questions, la planification dans 37, l'évaluation dans 7 seulement ([[kim-student-questioning-physics-tutoring-2026|Kim et Jho, 2026]]). Le suivi accompagnait la reprise dialogique la plus profonde, et les questions d'évaluation ne produisaient aucune des réponses de plus haut niveau. La formulation du problème était l'intention la plus fréquente, à 32.1% des questions, devant les demandes de solution à 23.2%. L'engagement envers un tuteur se lit dans ce que les étudiants demandent avant de demander des réponses.
 
 ## Connexions avec les concepts liés
 

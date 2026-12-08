@@ -8,7 +8,7 @@ url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -31,9 +31,9 @@ connected_concepts: [prompt-engineering, learning-design, learning-theories, gen
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
 
-La **Bibliothèque de prompts eLearning** est un dépôt GitHub de Sunil Iyer qui rassemble des [[prompt-engineering|invites d'IA]] écrites pour des concepteurs pédagogiques, des développeurs eLearning et des chefs de projet L&D. Vingt-deux fichiers d'invites se répartissent dans sept dossiers de catégorie — conception pédagogique, développement de contenu, Articulate Storyline et Rise, évaluation, gestion de projet, assurance qualité et relecture, et médias générés par l'IA. Chaque fichier est un bloc à copier-coller avec des espaces réservés entre crochets, et chacun nomme la théorie de l'apprentissage qu'il applique ; un document de référence associé recense soixante théories en six familles. La position de l'auteur est que les invites génériques produisent un contenu qui a l'air pédagogique sans s'ancrer dans la manière dont les gens apprennent, et que l'étiquetage de chaque invite avec une théorie nommée est ce qui rend l'ensemble utilisable.
+La **Bibliothèque de prompts eLearning** est un dépôt GitHub de Sunil Iyer qui rassemble des [[prompt-engineering|invites d'IA]] écrites pour des concepteurs pédagogiques, des développeurs eLearning et des chefs de projet L&D. Vingt-deux fichiers d'invites se répartissent dans sept dossiers de catégorie — [[learning-design|conception pédagogique]], développement de contenu, Articulate Storyline et Rise, évaluation, gestion de projet, assurance qualité et relecture, et médias générés par l'IA. Chaque fichier est un bloc à copier-coller avec des espaces réservés entre crochets, et chacun nomme la [[learning-theories|théorie de l'apprentissage]] qu'il applique ; un document de référence associé recense soixante théories en six familles. La position de l'auteur est que les invites génériques produisent un contenu qui a l'air pédagogique sans s'ancrer dans la manière dont les gens apprennent, et que l'étiquetage de chaque invite avec une théorie nommée est ce qui rend l'ensemble utilisable.
 
-**ActionMap Prompt Studio** est le compagnon du même auteur, qui fonctionne uniquement dans le navigateur, à l'adresse [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Il prend un objectif de performance et une procédure source, choisit une théorie principale et une théorie secondaire dans le même ensemble de soixante théories, et assemble une invite maîtresse dont la sortie est limitée à du JSON. L'invite est copiée à la main dans Gemini, Claude ou ChatGPT ; la réponse est recollée ; et une enveloppe de cours fixe la restitue dans un seul fichier `.html` autonome. Rien ne tourne sur un serveur, et aucune clé d'API n'est impliquée.
+**ActionMap Prompt Studio** est le compagnon du même auteur, qui fonctionne uniquement dans le navigateur, à l'adresse [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Il prend un objectif de performance et une procédure source, choisit une théorie principale et une théorie secondaire dans le même ensemble de soixante théories, et assemble une invite maîtresse dont la sortie est limitée à du JSON. L'invite est copiée à la main dans Gemini, Claude ou [[generative-ai|ChatGPT]] ; la réponse est recollée ; et une enveloppe de cours fixe la restitue dans un seul fichier `.html` autonome. Rien ne tourne sur un serveur, et aucune clé d'API n'est impliquée.
 
 ## Ce que vous pouvez en faire
 
@@ -49,7 +49,7 @@ La sortie est un seul fichier HTML, ce qui, selon le README, convient à un héb
 
 ## À qui cela s'adresse
 
-Aux concepteurs pédagogiques et aux développeurs de technologies éducatives qui veulent un point de départ étiqueté par une théorie plutôt qu'une boîte d'invite vide, et aux équipes L&D qui construisent des cours Articulate Rise ou Storyline. Il convient à quelqu'un qui sait déjà quelle théorie convient à un projet et veut l'échafaudage de l'invite. C'est un ensemble de production professionnelle destiné à l'apprentissage des adultes et en milieu de travail, et non un outil de classe pour des élèves.
+Aux concepteurs pédagogiques et aux développeurs de technologies éducatives qui veulent un point de départ étiqueté par une théorie plutôt qu'une boîte d'invite vide, et aux équipes L&D qui construisent des cours Articulate Rise ou Storyline. Il convient à quelqu'un qui sait déjà quelle théorie convient à un projet et veut l'échafaudage de l'invite. C'est un ensemble de production professionnelle destiné à l'apprentissage des adultes et en [[professional-training|milieu de travail]], et non un outil de classe pour des élèves.
 
 Le studio convient à la même personne à un stade ultérieur, lorsque le livrable est un scénario plutôt qu'un document. Il demande une procédure source, il est donc d'abord un outil de travail ou de conformité avant d'être un outil d'enseignement.
 

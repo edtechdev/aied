@@ -1,7 +1,7 @@
 ---
 title: "Enseignement du droit"
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,7 +15,7 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -51,7 +51,7 @@ L'enseignement du droit prépare les étudiants à une profession réglementée 
 
 Le corpus de données probantes est actuellement mince et dominé par les politiques. Un article substantiel porte l'essentiel : [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski et Hurley (2025)]] ont enquêté sur les politiques institutionnelles en matière d'IA générative dans les écoles de droit américaines agréées par l'ABA et les ont comparées, puis ont proposé un cadre de gouvernance. Ce déséquilibre est en soi un résultat, et il est énoncé clairement plutôt que dissimulé.
 
-Des données probantes expérimentales commencent à arriver : [[xie-genai-mystery-game-legal-education-2026|Xie et coll. (2026)]] ont randomisé 84 étudiants de premier cycle en droit entre un jeu de rôle policier rédigé par IA générative et le cours magistral du même enseignant, et le groupe du jeu a obtenu des scores bien plus élevés à un post-test de connaissances et de raisonnement (*η*² partiel = 0.566).
+Des données probantes expérimentales commencent à arriver : [[xie-genai-mystery-game-legal-education-2026|Xie et coll. (2026)]] ont randomisé 84 [[undergraduate-education|étudiants de premier cycle]] en droit entre un jeu de rôle policier rédigé par IA générative et le cours magistral du même enseignant, et le groupe du jeu a obtenu des scores bien plus élevés à un post-test de connaissances et de raisonnement (*η*² partiel = 0.566).
 
 ## Comment l'IA apparaît dans l'enseignement du droit
 
@@ -61,6 +61,7 @@ Des données probantes expérimentales commencent à arriver : [[xie-genai-myste
 - **Profils propres à chaque tâche, plutôt qu'un classement général.** Dans le cadre d'un protocole en aveugle, les mêmes modèles prêts à l'emploi qui avaient atteint le niveau humain à l'examen du barreau (scores cumulés de 26–79 sur 100) ont tous échoué à l'examen de notaire, qui exige une planification juridique orientée vers un objectif sous des contraintes formelles strictes — et ont été trompés par les pièges délibérés qui y étaient dissimulés ([[llm-turing-test-italian-legal-exams-2026|Bertoli et al. (2026)]]).
 - **Revues, plaidoirie simulée et accompagnement.** Tri des soumissions, préparation de la plaidoirie et programmes de [[student-support-and-success|soutien académique]] utilisant des modèles personnalisés entraînés sur des examens antérieurs, des réponses modèles et des supports de cours.
 - **Évaluation et intégrité.** Les cas problématiques récurrents : rédaction non divulguée, citation d'une autorité inexistante, et examens qui ne mesurent plus l'analyse sans aide.
+- **Des clients simulés qu'un universitaire seul peut construire.** Une séance de travaux dirigés de droit constitutionnel de première année a remplacé des entretiens clients menés par des acteurs par un agent vocal qu'un universitaire juriste sans expérience de la programmation a construit avec des outils de codage assisté par IA pour environ 500 USD ; 18 des 23 répondants ont déclaré qu'il les avait aidés à appliquer le test de proportionnalité, et les transcriptions ont montré que la séparation entre les faits et le droit ne tenait que de façon inégale ([[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]).
 
 - **Une revue de portée de 82 travaux, majoritairement non empirique.** [[lorteau-sarro-ai-legal-education-2025|Lorteau et Sarro (2025)]] cartographient 82 travaux issus de 26 pays ; 74% sont parus après 2023 et seuls 22 étaient empiriques. Les modèles non assistés réussissent les évaluations de l'école de droit mais se classent en dessous des étudiants, et la performance s'améliore avec des consignes détaillées et des sources de droit fournies sans devenir fiable. Les usages pratiques de la revue sont les supports générés, les simulations, l'accompagnement à la rédaction et l'enseignement des compétences en IA ; son risque central est la dépendance passive, l'[[assessment-validity|validité de l'évaluation]] en étant le point de pression.
 

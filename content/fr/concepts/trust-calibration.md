@@ -1,7 +1,7 @@
 ---
 title: "Le calibrage de la confiance"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-11-30T08:22:14-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,7 @@ L'ordre du jugement compte autant que l'habitude. Dans une expérience de superv
 - **La conscience du contexte :** reconnaître que la [[trust|crédibilité]] varie selon la tâche — un sujet très fréquenté, que le modèle a beaucoup vu, est plus sûr qu'un sujet obscur, à fort enjeu ou en évolution rapide.
 - **L'ajustement aux enjeux :** appliquer davantage de scrutin là où les erreurs coûtent cher (travaux remis, affirmations médicales ou juridiques) et moins là où elles sont bénignes.
 - **La surveillance métacognitive :** suivre quand et pourquoi l'on fait excessivement confiance, ce qui relie le calibrage à la [[metacognition|métacognition]] et à l'[[self-regulated-learning|apprentissage autorégulé]].
+- Le calibrage a aussi un budget. Dans sept entretiens et 331 commentaires libres, les étudiants intégraient le coût de la vérification à la tâche plutôt que de juger les enjeux de l'erreur une fois la production arrivée. L'IA gagnait sa place là où le résultat pouvait être vérifié rapidement : un format de référence, une correction grammaticale, une erreur de compilation. Une étudiante a abandonné l'outil, disant qu'elle ne pouvait pas savoir si ses informations étaient vraies. Lorsque la vérification coûtait autant que la tâche, le temps gagné s'annulait et l'outil restait inutilisé. Ce que les étudiants évaluaient était le coût de la vérification, non celui de l'erreur, si bien que décliner l'outil est un verdict de calibrage plutôt qu'un manque de cran ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 ### Où se situe réellement la limite de la dépendance
 

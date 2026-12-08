@@ -1,7 +1,7 @@
 ---
 title: Enseignement et apprentissage en ligne
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,7 +11,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ L'enseignement et l'apprentissage en ligne prennent plusieurs formes apparentée
 - **Enseignement à distance.** Des programmes conçus pour des apprenants qui étudient à distance, souvent à grande échelle et à travers les régions (par ex., plus de 200 000 apprenants pour l'Open University). L'apprentissage à distance est le lieu où le soutien IA continu et contextualisé et l'impossibilité d'une surveillance en présence sont les plus manifestes. Les données comparatives issues de la formation des enseignants en Afrique du Sud montrent que le médium lui-même est associé au degré de préparation. [[ai-training-science-teacher-tpack-distance-2026|Mnguni et al. (2026)]] ont rapporté un écart de TPACK [[self-report-measures|auto-déclaré]] pour l'[[science-education|enseignement scientifique]] intégrant l'IA de 64,0 % contre 47,4 % entre les étudiants enseignants en dernière année des programmes sur campus et à distance, la connaissance pédagogique étant la plus faible dans les deux établissements. Cette configuration avertit que les programmes à distance ne peuvent pas supposer que la même formation à l'IA produit le même degré de préparation, et que c'est la conception de la formation, et non sa seule présence, qui diffère.
 
 Deux campus co-inscrits à un même cours asynchrone n'ont produit aucune interaction entre campus pour au moins un étudiant sur 19, si bien que la co-inscription est un fait d'emploi du temps plutôt qu'une conception qui crée le contexte de pairs qu'un cours en ligne présuppose ([[aggarwal-genai-cybersecurity-2026|Aggarwal, 2026]]).
+
+**L'effet regroupé est faible et hétérogène.** Une méta-analyse de 17 études (22 tailles d'effet) en apprentissage en ligne a trouvé un g de Hedges regroupé = 0,357 (IC à 95 % [0,148, 0,566], p = 0,006) avec un I² = 74,945 %. Les estimations par sous-groupe étaient descriptivement plus élevées pour les formats mixtes (g = 0,480) que pour les cours entièrement en ligne (g = 0,242), et pour les interventions de 4 à 8 semaines (g = 0,548), mais les auteurs qualifient ces schémas d'exploratoires parce que certains sous-groupes reposent sur peu d'études ([[riyana-generative-ai-online-learning-meta-analysis-2026|Riyana, Rullyana & Susilana, 2026]]). L'estimation étaye un bénéfice moyen modeste, et non uniforme ; c'est l'estimation pour les cours entièrement en ligne qui s'applique aux cours sans composante en présence.
 
 ## Opportunités et bénéfices de l'IA pour l'enseignement et l'apprentissage en ligne
 
@@ -118,6 +120,7 @@ Quelle que soit la combinaison choisie par un enseignant, une contrainte devrait
 
 - **Apprentissage actif et interactif.** Privilégier les stratégies qui maintiennent les étudiants dans l'action et la réflexion plutôt que dans la réception passive — [[active-learning|l'apprentissage actif]], exercices interactifs et dialogue [[socratic-method|socratique]]. Une IA qui incite au raisonnement (plutôt qu'elle ne fournit les réponses) préserve la lutte productive et les [[desirable-difficulties|les difficultés souhaitables]] qui construisent un apprentissage durable.
 - **Soutien guidé et progressif.** Utiliser un [[scaffolding|l'étayage]] qui s'estompe à mesure que les apprenants progressent, et concevoir des soutiens à l'[[self-regulated-learning|l'apprentissage autorégulé]] afin que les apprenants pilotent leur propre apprentissage plutôt que de dépendre de l'outil.
+- **Concevoir pour l'interruption, et pas seulement pour l'engagement.** Un apprenant qui revient après un appel de travail doit reconstruire où il en était avant de pouvoir continuer. Un cadre conceptuel associe ce besoin et quatre autres besoins des apprenants à une conception soutenue par l'IA et propose une courte note de reprise, la question non résolue et une prochaine étape gérable ([[shen-psychological-barriers-ai-online-learning-2026|Shen et al., 2026]]). Le même cadre avertit que des invites fréquentes et des recommandations opaques peuvent devenir une nouvelle charge : le soutien à la reprise devrait donc être facultatif et discret pendant un travail soutenu.
 - **Apprentissage collaboratif et fondé sur la discussion.** Structurer délibérément les discussions en ligne et le [[group-work|travail de groupe]] ; utiliser des activités d'[[collaborative-learning|apprentissage collaboratif]] et, lorsque l'IA y participe, calibrer son animation et son rôle de pair.
 - **La conception des rôles est l'intervention, pas l'outil.** Dans un cours de cycle supérieur en ligne, l'attribution de rôles tournants d'animateur, d'analyste et d'argumentateur aux [[learners|apprenants]] et à un partenaire d'IA générative a élevé les scores de contenu des cartes mentales de groupe de M = 3.65 à M = 4.59 sur une échelle SOLO de 1 à 5 (z = 3.771, p < 0.001), tandis que le nombre de nœuds et de branches est resté statistiquement stable ([[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]]).
 - **Évaluation authentique et révélatrice du processus.** Se tourner vers l'[[authentic-assessment|évaluation authentique]] et des évaluations qui capturent le processus — brouillons, soutenances orales, auto-explications, [[eportfolio|portfolios]] réflexifs — plus résistantes à l'IA et révélatrices d'une compréhension réelle.

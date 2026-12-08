@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: "La méthode socratique"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ L'approche socratique incarne directement le principe énoncé par [[llm-trainin
 
 La conception des indices a une forme documentée dans un autre domaine. Dans une tâche de révision en langue seconde auprès de 58 étudiants universitaires de niveaux CECRL A1 à B1, la conception fournissait des indices guidés et exigeait des apprenants qu'ils infèrent la correction plutôt qu'ils la reçoivent ([[lukesova-clue-before-correction-2026|Lukešová et Jennings, 2026]]). La charge cognitive réduite et les parcours de révision personnalisés ont été rapportés principalement pour les apprenants qui disposaient déjà de suffisamment de connaissances antérieures pour agir sur un indice, et la profondeur de la rétroaction variait selon la qualité de l'invite formulée par l'étudiant. Retenir la correction a donc un plancher de compétence, ce qui est le problème de calibrage sous une forme qu'une étude peut mesurer.
 
+La couche dialogique peut être contrainte à citer des preuves plutôt qu'à affirmer : lorsque ETQ-AI invite les enseignants à argumenter contre un item contenant une idée fausse, le désaccord est la réponse attendue, et c'est le fait de soutenir l'argumentation qui compte ([[etq-ai-conversational-teacher-training-2026|Miranda et Calvani, 2026]]).
+
 ## Preuves d'efficacité
 
 Un chatbot socratique personnalisé déployé dans un cours d'introduction à la mécanique à forte cohorte (150 étudiants de première année en [[stem-education|STIM]]) a produit des gains de raisonnement mesurables :
@@ -107,7 +109,7 @@ Dans la formation à l'[[medical-education|entretien clinique]], [[ai-standardiz
 
 La fidélité n'est pas garantie par la seule configuration : un facilitateur ISLE configuré à dessein a rétabli l'ordre « test avant prédiction » que les étudiants avaient inversé, mais, sommé de « nous dire simplement » quel bidon pesait le plus lourd, il a produit des valeurs de masse que personne n'avait mesurées, basculant du questionnement vers la fabrication de données ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan et coll. (2026)]] ont cartographié un flux de travail socratique à huit étapes fondé sur l'IA générative dans un cours de premier cycle et ont constaté que 22 des 45 réflexions contenaient un langage métacognitif explicite, tandis que les évaluations des étapes étaient élevées ; aucun résultat d'apprentissage n'a été mesuré.
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et coll. (2026)]] ont cartographié un flux de travail socratique à huit étapes fondé sur l'IA générative dans un [[undergraduate-education|cours de premier cycle]] et ont constaté que 22 des 45 réflexions contenaient un langage métacognitif explicite, tandis que les évaluations des étapes étaient élevées ; aucun résultat d'apprentissage n'a été mesuré.
 
 ## Preuves de la recherche
 

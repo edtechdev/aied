@@ -1,7 +1,7 @@
 ---
 title: "Patrons pédagogiques"
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -13,7 +13,7 @@ connected_faqs: [designing-ai-into-learning]
 connected_resources: [learning-design-wiki]
 contributors: [editor]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -81,7 +81,7 @@ La seule étude de terrain qui teste la séquence complète avec un tuteur pilot
 
 Une étude pré-post portant sur 13 étudiants dans un cours de bases de données en ligne est passée de 4,25 à 6,83 sur 7 (t(12) ≈ 5,10, p < ,001, d = 1,49) en utilisant des cycles hebdomadaires de critique et d'affinage bâtis sur des cas délibérés de défaillance de l'IA, mais en l'absence de groupe témoin le gain ne peut être séparé du [[curriculum-design|programme d'études]] ni de l'enseignant ([[pedagogy-ai-mistakes|Hosseini, 2026]]). Une [[meta-analysis-systematic-review|revue systématique]] de 72 études sur l'enseignement de l'informatique rapporte que l'analyse des erreurs est une compétence *distincte* : les étudiants performaient significativement moins bien à corriger du code généré par des grands modèles de langue qu'à des tâches d'examen de programmation traditionnelles ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., 2026]]). Aucune étude ne rapporte un test contrôlé de l'enseignement par exemples erronés en tant que tel.
 
-### Exemples travaillés avec auto-explication
+### [[worked-examples|Exemples travaillés]] avec auto-explication
 
 **Preuves : mitigées — les deux moitiés divergent.** Un exemple travaillé est présenté avec des justifications manquantes à compléter, ou avec des erreurs à trouver ; l'étudiant le complète ou le répare, explique son raisonnement, puis tente le problème suivant.
 
@@ -173,7 +173,7 @@ Une expérience préenregistrée portant sur 375 adultes a trouvé que le dialog
 
 ## Contextes et disciplines
 
-Le patron détermine ce que le contexte exige, et plusieurs patrons n'ont été testés que dans un seul cadre. Les estimations regroupées rendent cette dépendance [[quantitative-research|quantitative]]. Sur 35 études expérimentales et quasi expérimentales et 175 tailles d'effet, l'effet regroupé de l'IA générative sur la [[learning-gains|performance académique]] des étudiants de premier cycle était de g = 0,46, et le modèle pédagogique le modérait (Q = 14,63, p = 0,001). Les classes inversées atteignaient g = 1,96 sur 7 tailles d'effet, les classes traditionnelles g = 0,46, et l'[[self-directed-learning|apprentissage autodirigé]] g = 0,26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). La durée de l'intervention le modérait aussi, l'effet sur la performance académique passant de g = 5,07 à 0 à 4 semaines à g = 0,01 au-delà de 12 semaines. Les auteurs traitent les estimations très élevées sur courte durée comme descriptives plutôt que généralisables, si bien qu'une taille d'effet pour « l'IA dans l'enseignement » est une affirmation sur une conception, et les patrons de cette page sont ces conceptions.
+Le patron détermine ce que le contexte exige, et plusieurs patrons n'ont été testés que dans un seul cadre. Les estimations regroupées rendent cette dépendance [[quantitative-research|quantitative]]. Sur 35 études expérimentales et quasi expérimentales et 175 tailles d'effet, l'effet regroupé de l'IA générative sur la [[learning-gains|performance académique]] des [[undergraduate-education|étudiants de premier cycle]] était de g = 0,46, et le modèle pédagogique le modérait (Q = 14,63, p = 0,001). Les classes inversées atteignaient g = 1,96 sur 7 tailles d'effet, les classes traditionnelles g = 0,46, et l'[[self-directed-learning|apprentissage autodirigé]] g = 0,26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). La durée de l'intervention le modérait aussi, l'effet sur la performance académique passant de g = 5,07 à 0 à 4 semaines à g = 0,01 au-delà de 12 semaines. Les auteurs traitent les estimations très élevées sur courte durée comme descriptives plutôt que généralisables, si bien qu'une taille d'effet pour « l'IA dans l'enseignement » est une affirmation sur une conception, et les patrons de cette page sont ces conceptions.
 
 - **En ligne et asynchrone.** La récupération et l'espacement, les variantes socratiques, les exemples travaillés avec auto-explication, l'usage étayé par l'invite, l'[[oral-assessment|évaluation orale]] asynchrone, et les déploiements d'apprentissage en enseignant. Les cadres asynchrones rendent la *séquence* porteuse de sens, parce que le système ne peut pas voir si l'étudiant a tenté d'abord.
 - **En face à face et hybrides.** L'[[productive-failure|échec productif]], l'analyse des erreurs, les variantes renversées, la revue orale de code, la collaboration scriptée, et les études de changement conceptuel. Le temps de classe est souvent réalloué plutôt que remplacé — dans le patron de revue orale, les cours magistraux ont été déplacés vers la vidéo afin que le temps de classe puisse accueillir les entretiens.

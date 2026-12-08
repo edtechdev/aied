@@ -1,7 +1,7 @@
 ---
 title: "Interpréter et appliquer la recherche sur l'IA en éducation"
 created: "2026-09-19T05:41:27-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [limitations-in-aied-research]
 research_method: [literature review]
@@ -13,7 +13,7 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -118,6 +118,7 @@ Des traductions en langage clair, afin que vous puissiez parcourir une étude ou
 - **La notation automatisée est traitée comme un problème résolu.** Une forte concordance avec des évaluateurs humains est de la fiabilité, non de la qualité. Dans une étude de notation, les évaluateurs humains s'accordaient avec le consensus multi-évaluateurs à environ r = 0.88, de sorte que des scores automatisés proches de r = 0.85 atteignaient déjà le plafond de mesure propre à la tâche ([[know-when-to-trust-ai-scoring-reliability-2026|Quand faire confiance à la notation par IA]]).
 - **La liste de références fait un travail trop lourd.** Trente entrées de référence contenant des informations bibliographiques vérifiablement fabriquées ont été confirmées dans 14 articles d'[[cs-education|enseignement de l'informatique]], tous de 2025 et 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny et coll., 2026]]). Si une affirmation repose sur une citation, vérifiez la citation.
 - **Personne n'a mesuré le comportement dont dépend votre politique.** Sur 493 fiches dédupliquées et 14 études prioritaires, aucune étude n'a mesuré si la vérification réussissait *et* ce que l'apprenant faisait ensuite de son résultat, jugé au regard d'une norme indépendante de qualité des productions ([[verification-quality-reliance-calibration-genai-2026|vérification et calibration de la dépendance]]). Les politiques de cours dépendent exactement de ce comportement.
+- **L'affirmation porte sur l'endroit où se porte l'attention, non sur ce qui fonctionne.** Le constat que l'[[language-learning|apprentissage des langues]] est le domaine de l'IA en éducation qui croît le plus vite provient d'un modèle thématique de 5 821 résumés tirés d'un seul index, en anglais uniquement, couvrant 2016-2025 et répartis en dix thèmes. Demandez, pour chacun d'eux, comment les étiquettes ont été attribuées, car la taille d'un thème compte les résumés qui emploient son vocabulaire. Lorsque chaque résumé est affecté au thème de plus haute probabilité, une part qui baisse peut signifier une reclassification plutôt que moins de travail, si bien que la courbe de tendance décrit l'écriture plutôt que l'apprentissage ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Si vous construisez ou achetez un outil
 

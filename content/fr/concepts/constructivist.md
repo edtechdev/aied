@@ -2,14 +2,14 @@
 connected_resources: [vibes-diy]
 title: "Le constructivisme"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -124,4 +124,4 @@ Le constructivisme façonne aussi la manière dont la littératie en IA elle-mê
 
 - **« On peut détecter un enseignement constructiviste à partir des questions posées. »** Un classifieur DeBERTa **a classé les questions de transmission de connaissances factuelles avec 96,67 % de précision, mais les questions de facilitateur avec seulement 78,79 %**, et **tous les modèles confondaient les deux rôles d'ordre supérieur**. Le construit qui compte le plus est celui que la détection automatisée traite le plus mal.
 - **« Les traits de surface d'une leçon révèlent sa pédagogie. »** L'échec du classifieur n'est pas un détail d'implémentation. Les rôles de facilitateur et de constructiviste sont les cas difficiles précisément parce qu'ils se définissent par ce que l'enseignant fait de la pensée de l'apprenant, et cette relation n'est pas récupérable à partir du seul texte des questions.
-- **« Le constructivisme signifie que l'enseignant n'explique pas. »** La théorie situe l'apprentissage dans la construction que l'apprenant fait à partir de l'expérience, ce qui est compatible avec l'enseignement direct. La traiter comme une interdiction de dire méconnaît à la fois la théorie et les données sur les exemples travaillés.
+- **« Le constructivisme signifie que l'enseignant n'explique pas. »** La théorie situe l'apprentissage dans la construction que l'apprenant fait à partir de l'expérience, ce qui est compatible avec l'enseignement direct. La traiter comme une interdiction de dire méconnaît à la fois la théorie et les données sur les [[worked-examples|exemples travaillés]].

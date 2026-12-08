@@ -12,9 +12,9 @@ level: [higher ed, adult learning]
 page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 translation_of: "concepts/libraries"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ Les bibliothèques portent l'enseignement de l'IA avant d'avoir un [[curriculum-
 La capacité du personnel est la contrainte récurrente dans les travaux d'enquête : 412 bibliothécaires universitaires de 38 institutions nigérianes ont été étudiés pour leurs stratégies d'[[student-engagement|engagement des étudiants]] dans l'enseignement de la littératie informationnelle et de l'IA, et le développement du personnel revient dans les revues comme l'intervention que les bibliothèques demandent ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). La question opérationnelle n'est pas de savoir s'il faut former le personnel, mais si la formation est liée à un service que la bibliothèque a décidé de faire fonctionner.
 
 C'est sur la dotation en personnel que les revues s'écartent du récit du remplacement. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole et Osuagwu (2026)]] ont mené une recherche PRISMA qui a ramené 1 684 enregistrements à 42 études et ont trouvé une transformation des rôles plutôt qu'un remplacement : des postes dédiés de bibliothécaire IA, des tâches d'IA absorbées dans le travail de référence, d'enseignement, de métadonnées et de gestion, et cinq grappes de compétences récurrentes menées par l'IA et la [[statistics-and-data-science-education|littératie des données]] et l'[[critical-thinking|évaluation critique]] des sorties machines. Leur constat sur la formation est le plus pratique : la littérature attend une [[professional-training|reconversion]] tout en rapportant peu de soutien structuré pour elle.
+
+Cette littérature compte la reconversion comme disponible ou absente ; un commentaire portant sur un seul établissement demande qui se trouve à l'intérieur. Murph soutient que les programmes destinés au personnel des bibliothèques désignent les administrateurs et les [[librarians|bibliothécaires]], tandis que le personnel de soutien et les étudiants salariés en travail-études qui assurent une grande part du travail que les outils atteignent désormais restent à l'extérieur — des étudiants qui sont des salariés au titre du Fair Labor Standards Act de 1938 tel qu'amendé, et sur les heures faiblement rémunérées desquels la bibliothèque repose. Les superviseurs qui demandent à ceux qui sont le moins en mesure de refuser d'essayer un outil d'IA transforment l'adoption en un essai mené sur les personnes les moins bien établies, ce qui fait de la lacune de formation une question de qui compte comme personnel avant d'être une question d'heures ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## L'accès public comme question d'IA
 

@@ -7,7 +7,7 @@ summary: "Un tuteur gratuit dans le navigateur qui lit la photo d'un cahier, un 
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -35,11 +35,11 @@ conText est la plus nette des petites démonstrations d'une direction dont le [[
 
 La boucle est délibérément courte. Le matériel entre (jusqu'à 10 Mo, huit pages PDF ou 15 000 caractères de texte), le tuteur le relit, et la conversation se fait par la voix — le site indique que le tuteur ne note pas et n'écrit pas à la place de l'étudiant. Le graphe est l'artefact qui donne sa valeur à la séance après coup : il montre quelles idées l'étudiant a réellement mises en relation et lesquelles sont restées flottantes, ce qui est bien plus précis à examiner qu'une transcription de conversation. La séance peut être exportée en fichier XML de graphe et rechargée un autre jour pour continuer, et le bouton de suppression l'efface immédiatement ; sinon, le serveur la supprime au bout d'une heure.
 
-Cette combinaison — un tuteur qui retient la réponse, plus une trace visuelle du raisonnement — relève pleinement de ce que l'[[scaffolding|étayage]] et la réflexion [[metacognition|métacognitive]] cherchent à obtenir, et elle donne à l'enseignant quelque chose de concret à interroger plutôt qu'une dissertation finie ou un nombre correct. La formulation du site est qu'un résultat correct ne prouve plus la compréhension dès lors que l'IA générative peut le produire, si bien que le processus doit être visible.
+Cette combinaison — un tuteur qui retient la réponse, plus une trace visuelle du raisonnement — relève pleinement de ce que l'[[scaffolding|étayage]] et la réflexion [[metacognition|métacognitive]] cherchent à obtenir, et elle donne à l'[[teacher-role|enseignant]] quelque chose de concret à interroger plutôt qu'une dissertation finie ou un nombre correct. La formulation du site est qu'un résultat correct ne prouve plus la compréhension dès lors que l'[[generative-ai|IA générative]] peut le produire, si bien que le processus doit être visible.
 
 ## À qui cela s'adresse
 
-Les étudiants qui travaillent sur une lecture ou une série d'exercices et veulent qu'on les interroge plutôt qu'on réponde à leur place, les enseignants qui veulent une vérification à faible enjeu de la capacité d'un étudiant à relier des idées, et les développeurs pédagogiques qui cherchent un exemple concret de preuve du processus. Les enseignants disposent d'un guide aligné sur le programme en anglais, espagnol, portugais et français ; l'outil lui-même fonctionne en anglais et en espagnol, et la vidéo de démonstration est en espagnol.
+Les étudiants qui travaillent sur une lecture ou une série d'exercices et veulent qu'on les interroge plutôt qu'on réponde à leur place, les enseignants qui veulent une vérification à faible enjeu de la capacité d'un étudiant à relier des idées, et les développeurs pédagogiques qui cherchent un exemple concret de preuve du processus. Les enseignants disposent d'un guide aligné sur le [[curriculum-design|programme]] en anglais, espagnol, portugais et français ; l'outil lui-même fonctionne en anglais et en espagnol, et la vidéo de démonstration est en espagnol.
 
 ## Remarques et réserves
 

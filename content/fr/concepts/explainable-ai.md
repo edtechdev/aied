@@ -1,7 +1,7 @@
 ---
 title: "IA explicable"
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -105,6 +105,8 @@ Kainth (2026) soutient que la possibilité de contester une décision est tranch
 **Ce qu'un modèle dit avoir utilisé dépend autant de la famille que des données.** Sur sept modèles appliqués à une même cohorte, [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar et coll. (2026)]] ont constaté que les approches symboliques s'appuyaient sur des facteurs cognitifs et [[motivation|motivationnels]], les modèles sous-symboliques sur des aspects cognitifs, les connaissances apprises et le genre, et que les deux négligeaient largement les facteurs métacognitifs, tandis que le modèle neuro-symbolique en utilisait un ensemble plus intégré. Les mêmes étudiants et les mêmes indicateurs produisaient des comptes rendus différents de ce qui importait, si bien que l'alignement avec la [[learning-theories|théorie de l'apprentissage]] devient une affirmation sur les attributions plutôt que sur la précision.
 
 Les métriques employées pour certifier la qualité d'une explication ne mesurent pas l'adéquation. Dans une étude préenregistrée portant sur 166 participants et comparant trois méthodes de saillance (LIME, Grad-CAM, Guided Backpropagation), les notes de satisfaction et de confiance étaient stables entre conditions, une mesure de tâche favorisait Grad-CAM et les métriques mathématiques de fidélité favorisaient Guided Backpropagation — trois familles de preuves pointant vers trois méthodes différentes ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Certaines relations entre métriques et performance allaient dans le sens opposé à celui que les métriques sont censées certifier. Un score de fidélité est une preuve sur le modèle, non sur la capacité d'un utilisateur à agir à partir de l'explication.
+
+Un système de recommandation peut porter des explications et échouer néanmoins à l'affirmation qu'elles étaient censées étayer : sur des journaux Moodle d'un seul cours, les explications fondées sur les parcours et les explications contrefactuelles ont maintenu une qualité de classement élevée tandis qu'un biais de popularité au niveau du catalogue persistait après un entraînement à l'équité et un reclassement par diversité, et la stabilité contrefactuelle ne se maintenait que modérément ([[fair-explainable-edu-recommendations|Evangelista et Bukhari (2026)]]). Nommer les variables derrière une recommandation ne dit rien de l'équité du vivier dans lequel elle a puisé.
 
 ## Enseigner l'explicabilité comme pratique de reddition de comptes
 

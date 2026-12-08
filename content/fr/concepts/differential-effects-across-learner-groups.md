@@ -1,7 +1,7 @@
 ---
 title: "Effets différentiels selon les groupes d'apprenants"
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-25T09:35:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ Elle n'est délibérément pas un doublon de ses voisines. L'[[equity-in-ai-educ
 
 **Une moyenne peut s'améliorer alors que la distribution se scinde.** [[li-visual-ai-equity-tension-2026|Li et al. (2026)]] ont constaté qu'un tuteur visuel structuré par l'IA était mieux noté sur l'utilisabilité et l'efficacité perçue qu'un agent conversationnel textuel, mais les mêmes données montraient des notes plus faibles de la part des apprenants dont l'expérience antérieure des agents conversationnels était inconfortable et de ceux qui travaillaient sur une tablette ou un téléphone plutôt que sur un ordinateur portable.
 
+La taille d'un écart entre groupes d'apprenants dépend de la dimension d'engagement mesurée. Trois profils de personnalité latents tirés de 412 étudiants s'ordonnaient identiquement sur l'[[student-engagement|engagement]] cognitif, comportemental et affectif, mais la distance entre les extrêmes était la plus grande sur le comportement (−1.32 à 0.39 en moyennes standardisées, χ² omnibus = 211.70) et la plus faible sur la cognition (−0.91 à 0.29, χ² = 75.99). Un contraste de sous-groupe paraît donc important ou modéré selon l'instrument choisi, ce qui rend les tailles d'écart incomparables entre études ayant opérationnalisé l'engagement différemment, et fait de la dimension une partie de l'affirmation plutôt qu'un détail de l'analyse ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
+
 **Les attributs démographiques sont généralement simulés.** Les données démographiques réelles des apprenants sont rarement jointes aux entrées des modèles, aussi les audits fournissent-ils des personas à la place. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto et Hovy (2026)]] ont fait fonctionner six modèles ajustés par instructions sur trois tâches éducatives, dans des conditions de paramètre par défaut, de persona explicite et d'historique implicite — 192,480 appels d'inférence — et ont constaté que tant les personas explicites que les historiques de conversation *implicites* modifient le comportement du modèle. Leur distinction mérite d'être retenue : la conscience des différences entre apprenants peut être souhaitable (ajuster la rétroaction à la langue première d'un apprenant), alors que cette même sensibilité est un tort lorsqu'elle déplace le jugement porté sur des travaux identiques.
 
 **Des audits d'apprenants réels existent, et peuvent étayer des affirmations intersectionnelles.** [[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al. (2026)]] ont analysé deux ans de journaux MATHia de 8,549 étudiants et trouvé ce que les audits à personas simulés ne peuvent fournir : un écart de taux de base de .1007 chez les étudiantes lectrices émergentes en 2021-2022, des écarts atteignant .0926 chez les étudiants hispaniques en 2022-2023, et 8 des 12 statistiques race-groupe de lecture significatives chez les non-émergents contre 1 seule des 12 chez les émergents.
@@ -105,6 +107,8 @@ La recherche sur le genre se divise ici entre la question de savoir si les outil
 
 Un semestre d'activités de littératie en IA à faibles enjeux peut déplacer la confiance différemment selon les groupes. [[petricini-ai-literacy-communication-equity-2026|Petricini et Cruz (2026)]] ont intégré dix activités aux semaines 2 à 11 d'un cours asynchrone de prise de parole en public et analysé 133 réponses exploitables issues de 200 étudiants inscrits ; la compétence perçue a globalement baissé, de 5.63 à 5.12 sur une échelle de 1 à 7, et cette baisse a été inégale. Les étudiants s'identifiant comme femmes ont enregistré des baisses significatives avant-après sur deux items de compétence, tandis que les étudiants s'identifiant comme hommes n'ont baissé que sur un item et ont gagné sur la valeur du cours, et qu'ils se sont jugés plus capables en post-test d'utiliser tout nouvel outil du cours (p = .02). La même intervention a fait baisser significativement les étudiants s'identifiant comme blancs sur les trois items de pression et de tension, y compris l'inquiétude de performance de 2.67 à 1.90, tandis que les étudiants d'autres identités raciales, ethniques ou patrimoniales ne présentaient aucun changement significatif sur ces items.
 
+- **La rétroaction positionne l'auteur, et pas seulement le texte.** Un audit au niveau des segments portant sur 250,368 paires de segments de rétroaction ([[gender-agentic-writer-llm-feedback-2026|Du et Cukurova, 2026]]) a constaté que le profil féminin recevait davantage de jugements au niveau de la tâche et moins d'orientations au niveau du processus de la part de GPT-4o-mini, un décalage invisible dans les scores de réponse entière qui s'inversait lorsque le module de rétroaction était maintenu constant.
+
 ## Race, ethnicité et élèves minorisés
 
 Ce fil est faible en nombre d'articles et fort en mécanisme, parce que les données probantes portent sur ce que l'IA fait *avec* un attribut démographique une fois qu'elle en dispose.
@@ -120,12 +124,15 @@ Ce fil est faible en nombre d'articles et fort en mécanisme, parce que les donn
 - **La géographie peut être la contrainte déterminante.** Le récit d'[[arc-hubs-k12-ai-robotics-rural-2026|ARC]] sur la robotique et l'éducation à l'IA dans le [[k-12|primaire et secondaire]] rapporte que la participation rurale à la FIRST LEGO League a chuté pendant la saison 2020 en distanciel et ne s'est jamais rétablie, tandis que la participation urbaine s'est progressivement rétablie, et identifie le mentorat technique local et soutenu — et non les kits ni le [[curriculum-design|programme]] — comme la contrainte distribuée géographiquement.
 - **Les apprenants adultes constituent un cas de conception distinct,** traité par l'[[adult-learning|Apprentissage des adultes]] et par la littérature sur l'andragogie plutôt que par des études portant sur la maternelle à la terminale.
 - **L'accès continue de conditionner tout le reste :** voir [[digital-divide|Fracture numérique]] et le constat que l'[[access-not-enough-ai-tutoring-2026|accès au tutorat par l'IA ne suffit pas]] sans intégration [[pedagogy|pédagogique]].
+- Le niveau d'études est un axe différentiel que cette carte ne porte pas encore. Les échantillons universitaires de la recherche sur l'écriture avec l'IAG rapportent généralement des gains, alors qu'un essai de deux mois mené auprès de 100 élèves de Secondary One à Hong Kong trouve un agent conversationnel aligné sur le niveau qui égale, et sur le premier essai reste derrière, un contrôle par instruction de processus recourant à des exemples travaillés et au travail de groupe à sa place (15.93 contre 16.23, et 13.87 contre 16.61). Les auteurs lisent ce contraste comme une maturité dans l'[[self-regulated-learning|apprentissage autorégulé]] et dans l'usage de l'outil, ce qui fait du niveau une hypothèse sur la capacité de régulation, testable apprenant par apprenant, plutôt qu'une catégorie démographique qui prédit le résultat d'un étudiant ([[lau-genai-secondary-writing-cognitive-processes-2026|Lau et al., 2026]]).
 
 ## Contexte disciplinaire
 
 Le contexte disciplinaire est un axe d'effets différentiels supplémentaire : un même outil peut répartir son bénéfice de manière inégale selon les domaines plutôt que selon les données démographiques des étudiants.
 
-- **Un outil peut engager une discipline et en désengager une autre.** Dans une quasi-expérience de deux semaines menée auprès de 130 étudiants de premier cycle répartis en équipes pluridisciplinaires, [[generative-ai|ChatGPT]] a accru l'[[student-engagement|engagement]] physique des étudiants en STIM tout en le réduisant chez les étudiants hors STIM (Q = 9.87, p < .05), et les notes rédigées sans ChatGPT ont obtenu de meilleures notes sur la diversité et l'intégration des idées disciplinaires ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
+- **Un outil peut engager une discipline et en désengager une autre.** Dans une quasi-expérience de deux semaines menée auprès de 130 [[undergraduate-education|étudiants de premier cycle]] répartis en équipes pluridisciplinaires, [[generative-ai|ChatGPT]] a accru l'[[student-engagement|engagement]] physique des étudiants en STIM tout en le réduisant chez les étudiants hors STIM (Q = 9.87, p < .05), et les notes rédigées sans ChatGPT ont obtenu de meilleures notes sur la diversité et l'intégration des idées disciplinaires ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
+
+- **La filière, pas l'aptitude.** Dans un échantillon de 1,025 élèves de l'[[secondary-education|enseignement secondaire]] répartis en trois filières, la voie allant des attitudes envers l'IA à la compétence perçue était la plus forte en sciences sociales (β = 0.611, IC à 95% de 0.518 à 0.697, R² = 0.374) et la plus faible en technologie (β = 0.463, IC à 95% de 0.358 à 0.644, R² = 0.214). Les sciences générales se situaient entre les deux (β = 0.488, IC à 95% de 0.410 à 0.564, R² = 0.238). Seul l'écart sciences sociales–sciences générales était significatif (0.123, p = 0.041) ; les auteurs lisent cet ordre comme une exposition curriculaire plutôt qu'une aptitude ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana et al. (2027)]]).
 
 ## Là où les données probantes manquent
 

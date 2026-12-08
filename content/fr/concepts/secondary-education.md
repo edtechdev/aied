@@ -1,14 +1,14 @@
 ---
 title: "Enseignement secondaire"
 created: "2026-11-15T11:52:55-05:00"
-updated: "2026-11-15T11:52:55-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Les mêmes élèves adoptent le plus vite. En Suisse, 84 % des 14–19 ans décl
 L'usage à ce niveau est quasi universel ; les données probantes en sont surtout une description. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]] ont synthétisé 33 études : 26 décrivaient comment la technologie était utilisée contre 7 qui examinaient un changement chez les élèves, et seulement 21 recueillaient des données de classe originales. Presque toutes étaient initiées par des enseignants et menées isolément, ce que le chiffre de 84 % d'adoption masque : des enseignants individuels qui expérimentent, non des départements qui reconçoivent.
 
 Ce que la revue établit est conditionnel. La rétroaction était l'application la plus solide, une rétroaction lexicale ciblée doublant presque les scores dans une étude incluse, tandis que la délégation complète rétrécissait l'apprentissage et que comparer ou rejeter la production l'approfondissait. L'exactitude suivait la difficulté de la tâche plutôt que la matière : BingChat et Bard atteignaient 92.11 % sur des questions de biologie de base, tous les outils tombaient sous 20 % sur les items d'ordre supérieur, et la notation automatisée atteignait 50.8 % d'accord avec des évaluateurs humains. Les enquêtes pointent la profondeur plutôt que le dosage, puisque [[wu-genai-secondary-innovation-digital-literacy-2026|Wu et Zhang (2025)]] ont trouvé que la profondeur d'usage suivait la capacité d'innovation auto-évaluée alors que la fréquence non, dans un plan transversal où les chemins ne font que reformuler les corrélations.
+
+**L'usage est structuré par le délestage, non par l'intention d'adoption.** Dans une enquête auprès de 3 415 élèves du secondaire, le délestage cognitif présentait les associations les plus fortes avec la création de contenu et la résolution de problèmes (β = 0.615), la production créative (β = 0.412) et la formulation d'invites (β = 0.407), tandis que les connaissances opérationnelles de la GenAI étaient le plus fortement associées à l'évaluation critique (β = 0.340). Le modèle expliquait 37.9 % de la variance de la création de contenu et 17.9 % de l'évaluation critique, et les auteurs traitent les chemins comme des spécifications directionnelles plutôt que comme des effets causaux ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et coll., 2027]]).
 
 L'adoption suit l'intention ; l'anxiété agit ensuite. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang et An (2026)]] ont trouvé l'[[anxiety-and-stress|anxiété liée à l'IA]] sans lien avec l'intention (β = 0.056, p = 0.123) mais négative pour les trois comportements, le plus fortement pour l'application des productions (β = −0.247), dans un modèle où l'utilité menait et où les attentes des adultes primaient sur la capacité. La mesure est aussi de qualité pilote : [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi et Taibi (2026)]] ont retenu trois facteurs d'une échelle d'attitudes de 19 items sur 93 élèves, sans modèle confirmatoire.
 

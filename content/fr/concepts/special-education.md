@@ -2,7 +2,7 @@
 
 title: "Éducation spécialisée"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 connected_resources: [teacherserver]
 foundations: [ai-education]
@@ -11,7 +11,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-01"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -75,6 +75,10 @@ L'éducation spécialisée est un domaine où la capacité de l'IA à personnali
 - **Se prémunir contre la marginalisation épistémique.** Les [[genai-minoritized-knowledges-disability|perspectives critiques]] avertissent que des données d'entraînement à dominance occidentale peuvent marginaliser les savoirs centrés sur le handicap — auditez les contenus et outils d'IA au regard de la justice épistémique, en lien avec l'[[equity-in-ai-education|équité]].
 
 [[randolph-ai-special-education-replication-2026|Randolph et coll. (2026)]] ont répliqué l'étude sur les objectifs des IEP rédigés par l'IA et ont constaté que l'avantage moyen ne survivait pas à un modèle intra-participant, avec un faible accord entre ChatGPT et les évaluations humaines, ce qui invite à ne pas traiter des objectifs rédigés par l'IA comme équivalents à des objectifs rédigés par des humains.
+
+**L'engagement est la première chose qu'un agent modifie, et parfois la seule.** Huit étudiants neurodivergents d'une classe d'éducation spécialisée danoise ont utilisé un agent génératif lors d'une séance de mathématiques, consigné les événements dans l'application et répondu à un questionnaire de douze items, sans condition de contrôle ni mesure d'apprentissage ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca et Khalid, 2026]]). Les étudiants sont restés plus longtemps sur la tâche et ont demandé de l'aide plus souvent. Le point de conception à retenir est que, pour un groupe hétérogène, la fragilité de l'agent en cas de panne réseau ou de problème de format est une propriété d'accessibilité et non une simple contrariété d'ingénierie.
+
+**Enseigner à l'IA, et pas seulement recevoir son aide.** Dans une petite étude hors classe, dix jeunes adultes présentant une déficience intellectuelle et développementale (IDD) inscrits dans un programme postsecondaire inclusif ont traité un robot doté d'un LLM comme un partenaire à qui enseigner, en ajustant leurs consignes et en recourant à des indices environnementaux lorsqu'il échouait ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). L'implication de conception pour les programmes de transition et d'éducation spécialisée est de tester des rôles qui préservent l'agentivité de l'apprenant, tout en mesurant des résultats que l'étude n'a pas recueillis.
 
 ## Idées fausses courantes
 

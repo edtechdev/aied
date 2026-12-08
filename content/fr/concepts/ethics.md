@@ -1,7 +1,7 @@
 ---
 title: L'éthique
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,7 +9,7 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -74,7 +74,7 @@ L'usage éthique de l'IA n'est pas seulement une affaire de principes mais aussi
 
 **L'éthique est centrale pour le domaine mais rarement un résultat mesuré.** Sur 394 études sur l'IAG dans l'enseignement supérieur, l'éthique et l'intégrité académique figuraient parmi les résultats les moins ciblés, et les pratiques de gouvernance étaient sous-déclarées ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]).
 
-- **Les cadres normatifs ne sont pas interchangeables.** Parmi 151 étudiants de premier cycle espagnols, l'équité morale était une condition nécessaire de l'intention d'utiliser des LLM pour la préparation aux examens (d = 0.338) mais pas un prédicteur suffisant, tandis que les jugements conséquentialiste (β = 0.350) et déontologique (β = 0.329) l'étaient — les étudiants appliquent plusieurs cadres normatifs ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al. (2026)]]).
+- **Les cadres normatifs ne sont pas interchangeables.** Parmi 151 [[undergraduate-education|étudiants de premier cycle]] espagnols, l'équité morale était une condition nécessaire de l'intention d'utiliser des LLM pour la préparation aux examens (d = 0.338) mais pas un prédicteur suffisant, tandis que les jugements conséquentialiste (β = 0.350) et déontologique (β = 0.329) l'étaient — les étudiants appliquent plusieurs cadres normatifs ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al. (2026)]]).
 - **Une structure multidimensionnelle partagée.** Les six thèmes de [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]] — couvrant l'éthique des données, l'éthique des algorithmes et l'éthique pédagogique — forment une chaîne causale interconnectée allant des principes fondamentaux (transparence, responsabilité, équité, autonomie) aux résultats comportementaux, soulignant que l'usage responsable de l'IA dépend autant de feuilles de route institutionnelles claires que de la conscience individuelle.
 
 - **La saillance éthique augmente avec le niveau de formation.** [[licardo-students-ethical-challenges-genai-2026|Licardo et Šindić (2026)]] ont interrogé 1 299 étudiants slovènes de l'enseignement primaire, secondaire et supérieur et ont constaté que l'importance perçue des défis éthiques de l'IA générative augmentait de manière monotone avec le niveau. Les connaissances autoévaluées en IA et la familiarité n'ajoutaient rien de détectable, si bien que c'est l'axe du niveau plutôt que les connaissances préalables qui organisait la préoccupation éthique.
@@ -101,7 +101,7 @@ Le cadrage civique pose une question différente de l'intégrité. L'[[civic-and
 
 Un glissement théorique majeur est la critique de l'éthique universaliste « à liste de contrôle » fondée sur les principes, en faveur de conceptions situées, écologiques et transformatrices :
 
-- **L'éthique située de l'IA.** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al. (2026)]] fusionnent la théorie des systèmes écologiques de Bronfenbrenner avec la [[activity-theory-aied|théorie de l'activité]] historico-culturelle pour concevoir l'IA comme un assemblage socio-technique non neutre dont les implications éthiques sont produites historiquement et négociées localement. Sur sept cas nationaux, les enseignants sont positionnés comme gardiens moraux de l'usage de l'IA tout en manquant de soutien structurel, institutionnel et épistémique — et le cadre étend la [[ai-literacy|littératie en IA]] au-delà des compétences techniques vers une agentivité critique, politique et écologique, incluant la résistance au capitalisme de surveillance et au préjudice environnemental.
+- **L'éthique située de l'IA.** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al. (2026)]] fusionnent la [[learning-environments-as-systems|théorie des systèmes]] écologiques de Bronfenbrenner avec la [[activity-theory-aied|théorie de l'activité]] historico-culturelle pour concevoir l'IA comme un assemblage socio-technique non neutre dont les implications éthiques sont produites historiquement et négociées localement. Sur sept cas nationaux, les enseignants sont positionnés comme gardiens moraux de l'usage de l'IA tout en manquant de soutien structurel, institutionnel et épistémique — et le cadre étend la [[ai-literacy|littératie en IA]] au-delà des compétences techniques vers une agentivité critique, politique et écologique, incluant la résistance au capitalisme de surveillance et au préjudice environnemental.
 - **Le glissement vers la pratique située.** [[ai-ethics-bibliometric-2026|Une analyse bibliométrique de 282 articles]] montre que le discours sur l'éthique de l'IA après 2021 cadre de plus en plus l'éthique autour du jugement professionnel, de la confiance, de la [[human-ai-collaboration|collaboration humain-IA]] et de la pratique interprétative plutôt que de la seule conformité technique — l'éducation constituant un contexte conceptuellement important.
 - **L'éthique de partenariat.** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] s'appuient sur l'éthicienne de l'environnement Carolyn Merchant pour proposer une éthique de partenariat — interdépendance mutuelle, respect de la diversité, inclusivité, responsabilité et durabilité de long terme — comme alternative dialogique, et rapportent des données suédoises d'enquête et de groupes de discussion où 31 % des participants ont soulevé la question éthique spontanément.
 - **Un compte rendu historico-culturel de la responsabilité.** Ce recadrage rattache l'éthique aux [[learning-theories|théories de l'apprentissage]] et à la [[teacher-ai-competency|compétence en IA des enseignants]] : l'usage responsable de l'IA est traité comme une agentivité sensible au contexte, collective et transformatrice plutôt que comme une conformité individuelle à des listes de contrôle. Une enquête menée auprès de 454 enseignants universitaires étaye ce cadrage : la connaissance éthique de l'IA a médiatisé le chemin allant de la connaissance technique de l'IA à la compétence pédagogique intégrée (β = 0.186) et l'a canalisée plus loin à travers les connaissances pédagogiques et disciplinaires ([[ethically-mediated-ai-tpack-china-2026|Chen et al. (2026)]]).

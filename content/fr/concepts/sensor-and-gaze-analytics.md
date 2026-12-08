@@ -1,7 +1,7 @@
 ---
 title: "Analyse par capteurs et suivi du regard"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,7 +12,7 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -86,6 +86,8 @@ Chaque usage ci-dessus dépend d'une chaîne : un événement physiologique ou c
 L'étiquette est souvent le maillon le plus faible. E3Sense prédisait les évaluations de segments des apprenants eux-mêmes, et 63 % de ces évaluations se situaient aux deux niveaux d'engagement. Un modèle peut obtenir un bon score en apprenant la distribution plutôt que l'état. Lorsque les chercheurs ont ajouté les définitions de l'engagement données par les apprenants, l'exactitude est passée de 64.6 % à 71.5 %, ce qui suggère que les étiquettes et les signaux mesuraient en partie des choses différentes ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et coll., 2026]]).
 
 La [[assessment-validity|validation]] peut gonfler le modèle. Un banc d'essai de quinze modèles pour la prédiction de la familiarité à partir de l'EEG a atteint 0.9853 de F1 en validation croisée stratifiée. Le Group K-Fold indépendant des essais, qui respecte la structure temporelle, a fait chuter le pic à 0.6038 de F1 contre 25 % de hasard ([[eeg-familiarity-automated-assessment-2026|Nanayakkara et Halloluwa, 2026]]). Le premier chiffre décrit une fuite ; le second décrit un apprentissage.
+
+**L'inflation est systématique, et non l'erreur d'un seul laboratoire.** En réexécutant 14 jeux de données sous un protocole unique indépendant de la personne, on a ramené la précision rapportée par le champ vers le hasard. Sur le jeu de données EEG chinois, une AUC de 87,6 % issue de l'évaluation d'origine dépendante de l'utilisateur est devenue 59,1 % une fois les apprenants de test inédits, et aucune modalité — EEG, vidéo faciale, oculométrie ou signaux physiologiques — ne dépassait nettement le hasard ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et coll., 2027]]). Des classificateurs plus simples égalisaient ou battaient les modèles profonds et fédérés, ce à quoi ressemble un signal ténu. La rêverie est le cas de test ; le protocole est l'argument, car toute affirmation selon laquelle un capteur lit un état mental est une affirmation sur la généralisation à un apprenant que le modèle n'a jamais vu.
 
 Un corrélat neuronal n'est pas une note. Des images reconstruites à partir de l'EEG corrélaient avec la performance au test à R² = 0.79 sur 55 observations participant-vidéo. Les items correctement répondus montraient aussi une similarité sémantique plus élevée que les items incorrects. Pourtant, un participant a produit des reconstructions de haute qualité et répondu incorrectement, si bien que la qualité de reconstruction ne peut être lue comme une exactitude ([[seeing-cognitive-representations-eeg-reconstruction|Su et coll., 2026]]).
 

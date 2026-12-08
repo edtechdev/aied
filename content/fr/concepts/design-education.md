@@ -1,7 +1,7 @@
 ---
 title: "Enseignement du design"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:28:35-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T09:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -70,6 +70,9 @@ Il se distingue aussi du [[design-thinking|conception par le design]], une méth
 - **L'IAG peut assister un flux de travail tout en affaiblissant la confiance créative en soi.** Dans une expérience d'enseignement du design architectural menée avec 36 étudiants, un flux de travail DALL-E 3 égalait la recherche de précédents sur la performance évaluée et sur la charge cognitive, mais l'[[self-efficacy|auto-efficacité]] créative générale baissait (DiD = −0.543) tandis que la confiance propre à la tâche se maintenait ([[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao et al., 2026]]).
 - **La critique par l'IA peut être liée à l'artefact plutôt qu'à l'invite.** [[critsly-design-education-ai-critique-2026|Kadir (2026)]] achemine la rétroaction d'atelier à travers un tableau partagé de designs, de notes et d'épinglages, et cinq activités bornées ; l'étude rend compte d'une préparation simulée (78% des 109 labels au niveau Analyzing ou au-delà), et non de [[learning-gains|gains d'apprentissage]].
 - **Une grille de processus peut faire de la vérification par l'IA l'objet évalué.** [[human-ai-collaboration-design-education-rubric-2026|Orhon et al. (2026)]] proposent le Merit Report, une grille à quatre critères (volonté curatoriale documentée 20%, traduction tectonique 20%, validation technique fondée sur des règles 40%, audit par les pairs 20%) qui note le processus de vérification de l'IA documenté par l'étudiant plutôt que le poli de l'artefact, adossée à une extension du [[tpack|TPACK]] qu'ils nomment AI-Validation Knowledge.
+- **Une séquence en deux phases pèse ses phases contre sa propre justification.** Un module de communication en design de dix semaines au premier cycle a consacré six semaines à l'exploration individuelle comptant pour 70 % de la note du module, puis quatre semaines à l'intégration en équipe comptant pour 30 %, chaque phase se clôturant par une [[reflection|réflexion]] écrite ; 48 étudiants y ont participé. L'usage auto-déclaré de la génération d'images est passé de 74 % de nouveaux utilisateurs à la semaine 1 à 41 % d'utilisateurs réguliers à la semaine 10. Aucune compétence en design, note de projet ni groupe de comparaison n'a été mesuré, si bien que la question de la [[assessment-validity|validité de l'évaluation]] se situe là où tombent les notes : la phase collaborative et critique sur laquelle le cadre est bâti est la moitié mineure ([[huang-dual-phase-design-learning-generative-ai-2026|Huang et al., 2026]]).
+
+- **Lier l'analyse culturelle à l'invite a élevé la qualité jugée.** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang et Leong (2026)]] ont comparé un flux de travail par cartes Matière–Comportement–Esprit à une formulation d'invites libre dans un même cours ; des juges en aveugle ont noté les soumissions étayées 0.73 point plus haut sur une échelle de sept points, bien que le dispositif n'ait pas été décomposé.
 
 ## L'atelier et la critique à l'heure de l'IA générative
 
@@ -78,6 +81,8 @@ Les outils génératifs atteignent ces disciplines par un rituel existant : un t
 L'outillage était malaisé aux deux extrémités du processus. Au début, les équipes n'avaient pas encore d'idées à encoder dans une invite ; plus tard, des concepts plus riches facilitaient la [[prompt-engineering|formulation d'invites]] mais élevaient les attentes de respect des contraintes, et lorsque la précision comptait, les étudiants revenaient à SketchUp et Revit. Ils rapportaient une défaillance de fidélité dimensionnelle — « je lui ai demandé de faire un mur de 10 pieds en modèle 3D, il ne faisait pas 10 pieds » — une latence des ressources de quelques secondes à quelques minutes, et une attention partagée qui se dispersait lorsque les membres de l'équipe regardaient des parties différentes d'un modèle. Doter chaque participant d'un casque ne produisait pas à lui seul une [[collaborative-learning|collaboration coordonnée]].
 
 Les responsabilités de l'atelier ont toutefois changé. Dans une étude longitudinale des modèles génératifs dans les ateliers de design, [[genai-architectural-design-studios|Gül et al. (2026)]] distinguent l'usage de la GenAI comme stimulus visuel dans l'idéation précoce d'un usage combinatoire qui élargit l'espace des solutions pendant le développement, et situent le problème [[pedagogy|pédagogique]] dans la compétence plutôt que dans l'accès : sans le discernement nécessaire pour différencier les modèles et les utiliser délibérément, une production abondante engendre une [[design-thinking|fixation de conception]] et un enfermement esthétique. Leur conclusion déplace le rôle de l'[[teacher-role|enseignant]], qui passe de la transmission de l'artisanat à l'accompagnement du moment, de la manière et des raisons de déléguer l'exploration créative.
+
+Un concours est un instrument différent d'un atelier, et la différence tient à ce qu'il peut démontrer. En janvier 2025, 20 étudiants de la Liverpool School of Architecture ont traité trois énoncés de 45, 75 et 90 minutes, de la première invite à un travail classé et exposé, en trois jours, et les auteurs attribuent la difficulté à l'horloge et à l'énoncé plutôt qu'au modèle. Un prix, un outil inédit, trois journées intensives et une cohorte auto-sélectionnée expliquent chacun à soi seul l'enthousiasme, si bien que le format soulève une question de [[assessment-validity|validité de l'évaluation]] autant que d'enseignement : il produit un travail sous contrainte sans montrer que la contrainte ait enseigné quoi que ce soit ([[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera et Britton, 2026]]).
 
 ## Formation professionnelle et réglementation
 

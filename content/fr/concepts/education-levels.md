@@ -1,7 +1,7 @@
 ---
 title: "Niveaux d'éducation"
 created: "2026-09-20T13:08:39-04:00"
-updated: "2026-11-15T11:55:39-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: concepts/education-levels
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -46,7 +46,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 Le champ de métadonnées `level` nomme la bande d'éducation dont traite une source — des bandes, et non des âges : **preschool**, **primary education**, **middle school**, **secondary**, **K-12**, **higher ed**, **undergraduate**, **graduate**, **adult learning**, **special education**. Certaines nomment un stade de la scolarité, deux nomment les moitiés très différentes des études universitaires, et deux nomment une [[learners|population d'apprenants]] plutôt qu'un stade. Une source peut porter plusieurs bandes à la fois. La formation des enseignants n'est pas une bande : c'est un champ professionnel, étiqueté sous [[discipline-specific-aied|discipline]], parce qu'il traverse les études de premier et de troisième cycle (formation initiale) ainsi que le K-12 et l'apprentissage des adultes (formation continue).
 
-Les pages de bande font le travail approfondi et accompagnent toute lecture du champ. À l'intérieur des années scolaires : l'[[early-childhood-elementary-ai-education|éducation de la petite enfance]] (l'école maternelle et les premières années), l'[[primary-education|enseignement primaire]] (environ 5 à 11 ans) et l'[[secondary-education|enseignement secondaire]] (collège et lycée réunis), la page [[k-12|primaire]] rassemblant les constats transversaux. À l'intérieur des études universitaires : l'[[higher-ed|enseignement supérieur]] comme parapluie, l'[[undergraduate-education|premier cycle]] pour les travaux évalués de l'extérieur, et l'[[graduate-education|troisième cycle]] pour l'encadrement, la formation à la recherche et les programmes professionnels. Hors des deux échelles : l'[[adult-learning|apprentissage des adultes]], l'[[vocational-education|enseignement professionnel]], l'[[special-education|éducation spécialisée]] et la [[teacher-education|formation des enseignants]].
+Les pages de bande font le travail approfondi et accompagnent toute lecture du champ. À l'intérieur des années scolaires : l'[[early-childhood-elementary-ai-education|éducation de la petite enfance]] (l'école maternelle et les premières années), l'[[primary-education|enseignement primaire]] (environ 5 à 11 ans) et l'[[secondary-education|enseignement secondaire]] (collège et lycée réunis), la page [[k-12|primaire]] rassemblant les constats transversaux. À l'intérieur des études universitaires : l'[[higher-ed|enseignement supérieur]] comme parapluie, l'[[undergraduate-education|premier cycle]] pour les travaux évalués de l'extérieur, et l'[[graduate-education|troisième cycle]] pour l'encadrement, la formation à la recherche et les [[professions-education|programmes professionnels]]. Hors des deux échelles : l'[[adult-learning|apprentissage des adultes]], l'[[vocational-education|enseignement professionnel]], l'[[special-education|éducation spécialisée]] et la [[teacher-education|formation des enseignants]].
 
 ## Ce qui distingue une bande d'une autre
 

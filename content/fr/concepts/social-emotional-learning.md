@@ -1,7 +1,7 @@
 ---
 title: "L'apprentissage socioémotionnel"
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-11-15T11:55:58-05:00"
+updated: "2026-12-08T16:40:12-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -72,7 +72,7 @@ La régulation émotionnelle est une compétence clé du SEL aux conséquences d
 ### La honte, la culpabilité et les réponses émotionnelles à l'usage de l'IA
 Les émotions régulent la *manière* dont les élèves rendent visible leur usage de l'IA. [[shame-guilt-ai-regulation-computing-education|« Stuck in a Spiral »]] (19 étudiants en informatique) a montré que la honte et la culpabilité agissent comme des régulateurs sociaux de l'usage de l'IA, en provoquant des comportements de dissimulation et une divulgation sélective, et en créant des cycles de réduction de l'agentivité. [[ai-anxiety-strategic-regulation-writing-2026|L'anxiété liée à l'IA]] peut être transformée en régulation stratégique de l'IA comme ressource d'apprentissage. Ces travaux relient la conscience sociale et la gestion de soi du SEL à l'[[academic-integrity|intégrité académique]] et à l'usage responsable de l'IA.
 
-### La confiance et le sentiment d'appartenance
+### La confiance et le sentiment d'[[belonging|appartenance]]
 Le SEL soutient l'apprentissage relationnel et la cohésion sociale. [[finkelstein-principled-ai-education-2025|L'éducation à l'IA fondée sur des principes]] et les [[ai-chatbot-collective-efficacy-collaborative-learning|agents conversationnels d'IA pour l'apprentissage collaboratif]] se relient au **sentiment d'appartenance** (belonging) et à l'efficacité collective — la croyance partagée en la capacité d'une équipe à accomplir des tâches. La prémortem de Brookings souligne que la dépendance excessive à l'IA menace le bien-être socioémotionnel, les relations entre enseignants et pairs, ainsi que la [[privacy|vie privée]] et la sécurité des élèves — des dimensions du sentiment d'appartenance et de la connexion. La [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|confiance entre enseignants et élèves]] est centrale pour déterminer si l'IA est perçue comme soutenante.
 
 Il y a un tranchant plus net à l'appartenance : l'empathie sollicitée de l'IA peut être pénalisée. [[shastry-gray-empathy-offloading-2026|Shastry et Gray (2026)]] ont fait lire aux participants le cas d'un étudiant en détresse qui s'adressait à un [[conversational-ai|agent conversationnel]], à un ami, à un thérapeute, ou à personne. Dans la condition « agent conversationnel », les participants déclaraient en privé la plus faible disposition au délestage, puis employaient le plus de mots d'indifférence à propos de cet étudiant et le jugeaient plus étranger et plus désespéré. Le jugement des pairs sur la voie de l'IA aggrave la dissimulation documentée plus haut, et c'est pourquoi les normes de divulgation relèvent de la conception SEL et pas seulement de la politique d'intégrité.

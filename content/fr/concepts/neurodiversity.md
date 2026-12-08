@@ -1,7 +1,7 @@
 ---
 title: "Neurodiversité"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-01"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -57,6 +57,8 @@ Deux revues définissent la forme du champ, et toutes deux décrivent une fragme
 - **Les classes du primaire montrent la même concentration.** Une revue de cadrage sur les technologies éducatives destinées à des classes primaires neuro-inclusives (3 340 références examinées, 93 études) a trouvé des données probantes concentrées sur les apprenants autistes et sur un soutien académique et cognitif individualisé, les résultats sociaux, communicationnels et d'interaction entre pairs étant négligés et la valeur éducative étant validée principalement par les chercheurs plutôt que par les usagers des classes ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola & Goodacre (2026)]]).
 
 [[dabaghi-ai-dyslexia-education-review-2026|La revue interdisciplinaire sur l'IA et la dyslexie (Dabaghi, D'Urso et Sciarrone, 2026)]] couvre la période 2018–2024 sur 72 études et montre que l'IA est employée pour la détection, le soutien à l'assistance et la [[personalized-learning|personnalisation]], ces trois volets évoluant en parallèle plutôt qu'en intégration, et le champ étant davantage mû par l'opportunité technologique que par une théorie éducative consolidée. Ses travaux de détection ([[sensor-and-gaze-analytics|EEG]], oculométrie, modèles de [[machine-learning|apprentissage automatique]]) montrent une promesse diagnostique pour l'intervention précoce mais nécessitent souvent un équipement spécialisé et des conditions contrôlées, ce qui limite l'emploi dans les classes ordinaires. C'est le test pratique que ce pan entier ne cesse d'échouer : le soutien doit être intégré au cours que l'étudiant suit réellement.
+
+Une étude primaire observe l'usage lui-même plutôt que de l'enquêter après coup. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett et Compton (2027)]] ont demandé à 24 étudiants, 12 neurodivergents et 12 neurotypiques, de résumer des sources dans Microsoft Copilot et de commenter la rediffusion de leur propre session. Les deux groupes résumaient, sourçaient, reformulaient et vérifiaient ; les raisons différaient. Les participants neurodivergents nommaient leurs besoins de traitement, utilisaient l'outil pour conserver de l'énergie et gérer les demandes exécutives, le décrivaient comme un étai du travail universitaire, et certains humanisaient l'interaction, tandis que les récits neurotypiques reposaient sur la rapidité et la commodité.
 
 ## Autisme et TDAH dans la classe
 
@@ -90,6 +92,8 @@ Le versant du risque a sa propre littérature. [[seung-basham-cognitive-offloadi
 - **Les propres évaluateurs du champ le décrivent comme mû par la technologie,** ce qui signifie que les données probantes d'intervention sont minces précisément là où les recommandations de conception sont les plus solides.
 
 - **Une étude comparative existe désormais pour l'usage de l'IA générative.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al. (2026)]] ont interrogé 477 étudiants japonais d'université et de cycles supérieurs, avec et sans troubles neurodéveloppementaux, et n'ont trouvé aucune différence significative entre les groupes sur l'usage hebdomadaire, les compétences autoévaluées, les bénéfices perçus ou les besoins de soutien. Seules les interactions vocales et visuelles apparaissaient légèrement plus élevées dans le groupe DD, si bien que l'écart à groupe unique décrit plus haut dispose désormais d'un comparateur direct.
+
+**Une posture d'enseignement peut être la cible de conception.** Une petite étude d'usagers portant sur 21 jeunes adultes, dont 10 avec une déficience intellectuelle et développementale, a constaté que les participants ND traitaient un robot propulsé par un LLM comme un partenaire à instruire, lui donnant plus de rétroaction et plus d'orientations sur l'environnement que les participants NT ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). L'étude se déroulait dans un logement simulé, et non dans une classe, mais elle suggère que l'autonomie, et pas seulement le soutien à la tâche, appartient au cahier des charges de conception pour les apprenants neurodivergents.
 
 ## Connexions
 

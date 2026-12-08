@@ -1,7 +1,7 @@
 ---
 title: "Les mesures auto-déclarées"
 created: "2026-09-12T11:05:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -14,7 +14,7 @@ connected_faqs: [evaluating-ai-interventions-methods, does-ai-help-students-lear
 confidence: high
 methods: [quantitative-research, research-methods-aied, qualitative-research]
 translation_of: concepts/self-report-measures
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -84,6 +84,7 @@ Les profils dérivés de l'auto-déclaration se comportent de la même manière.
 Les traces comportementales peuvent séparer des apprenants qu'une échelle d'auto-déclaration ne sépare pas : [[cognitive-offloading-llm-synthesis-writing|Poquet et al. (2026)]] ont constaté que la charge cognitive auto-déclarée ne différait pas significativement entre des profils de délestage allant de 80 % à 2 % de rédaction des dissertations, alors même que les étudiants au délestage le plus fort rapportaient la demande mentale la plus élevée.
 
 Deux items peuvent fabriquer cet écart. Dans [[martinez-genai-accessibility-minnesota-educators-2026|une enquête menée auprès d'éducateurs du Minnesota]], 83,1 % approuvaient l'affirmation selon laquelle l'IA générative profite à l'accessibilité tandis que 31,9 % rapportaient l'utiliser à cette fin. Le second item était à sélection multiple, si bien qu'une non-sélection confond « ne pas utiliser » avec « ne pas avoir vu l'option » — un artefact de formulation de l'item plutôt qu'un résultat sur les éducateurs.
+
 [[ai-literacy-assessment-misalignment|Une étude qui a construit des mesures parallèles auto-déclarées et objectives de la littératie en IA des enseignants]] a trouvé un **faible accord entre les facteurs auto-déclarés et objectifs (r = 0,07 à r = 0,24)** dans un échantillon de 288 enseignants. L'analyse factorielle confirmatoire étayait la validité de construit des deux mesures tout en montrant une **faible corrélation entre les facteurs auto-déclarés et objectifs**. Les deux instruments étaient crédibles ; ils mesuraient simplement des choses différentes. Dans l'échantillon complet de 288 enseignants, les corrélations entre facteurs objectifs et auto-déclarés allaient de r = 0,07 à r = 0,24, et l'[[latent-profile-analysis|analyse de profils latents]] a trouvé 43 enseignants qui se sont notés haut tout en obtenant moins à la mesure objective, contre 59 montrant le schéma inverse.
 
 [[jin-glat-genai-literacy-assessment|GLAT]] parvient à la même conclusion dans la direction opposée : son test de performance de 20 items prédisait la performance aux tâches d'apprentissage soutenues par l'[[generative-ai|IA générative]] dans une étude intra-sujet portant sur 83 étudiants, **tandis que la littératie à ChatGPT auto-déclarée ne le faisait pas**. Le cadrage des auteurs est abrupt — les instruments de ce domaine s'appuient massivement sur des sondages auto-déclarés, « qui captent la compétence perçue plutôt que réelle et sont sujets aux biais et à la surestimation ».
@@ -133,11 +134,15 @@ Quatre propriétés séparent un sondage qui peut étayer une affirmation d'un q
 - **L'invariance, lorsque des groupes sont comparés.** Une échelle qui se comporte différemment selon les populations ne peut étayer une comparaison. Le [[same-ai-different-pathways|travail par équations structurelles multigroupes]] rapporte des tests d'invariance de mesure (configurationnelle, métrique, scalaire) aux côtés de ses effets indirects, et une [[genai-thoughtless-use-self-directed-learning-2026|comparaison Suisse–Chine]] n'a trouvé que la valeur intrinsèque atteignant l'invariance métrique et non l'invariance scalaire — une limitation énoncée plutôt que cachée, et qui contraint ce que ses différences entre pays peuvent signifier.
 - **Une alternative de performance lorsque la compétence est le construit.** Les 20 items à choix multiples de GLAT existent précisément parce que l'auto-déclaration ne peut porter une affirmation de compétence.
 
+- **Une échelle validée a encore besoin de répondants qui ne peuvent pas voir le traitement.** Une échelle de pensée profonde de 26 items conçue sur mesure (α = 0,899, KMO = 0,848, quatre dimensions, pilotée auprès de 166 étudiants) était le seul résultat d'un essai entre classes où les étudiants savaient quelle classe avait l'agent : sa comparaison de 86,50 à 77,80 est donc une différence d'auto-déclaration entre des groupes informés ([[wang-teaching-agents-deep-thinking-junior-secondary-2026|Wang et coll., 2026]]).
+
 **La plupart des instruments de ce domaine rapportent la fiabilité et presque aucun ne rapporte la validité.** [[kharbach-k12-ai-literacy-frameworks-scoping-review-2026|Kharbach et al. (2026)]] citent la revue de Su et al. portant sur 36 études de littératie en IA, qui a trouvé que 63,8 % des outils rapportaient des preuves de fiabilité et moins de 20 % des preuves de validité. La même revue ne trouvait qu'un seul instrument propre à l'IA générative, le GAIAS à 27 items, parmi 50 cadres destinés au [[k-12|K-12]]. Qu'une échelle soit cohérente en interne ne dit rien sur la question de savoir si elle mesure le construit nommé dans son titre.
 
 Une enquête récente auprès du corps professoral montre l'échec sous sa forme extrême. [[moreira-choez-explainable-ml-faculty-digital-competence-2026|Moreira-Choez et al. (2026)]] ont administré 300 items à 315 enseignants universitaires, rapporté α = 0,997 pour l'échelle totale et n'ont réalisé aucune analyse factorielle, alors qu'un modèle Naive Bayes classait correctement 314 des 315 répondants (précision 0,9968) en bandes de compétence faible, moyenne et élevée. Un instrument dont les items se comportent comme des quasi-doublons peut être prédit presque parfaitement à partir de quelques variables démographiques et institutionnelles parce qu'il porte peu d'information indépendante : les auteurs ont trouvé que l'affiliation était le plus grand contributeur global dans leur analyse SHAP, et les points de coupure définissant les trois bandes n'ont pas été conservés.
 
 Le libellé pré-post peut fabriquer le changement qu'il rapporte. Dans un pilote à deux cohortes d'un patient simulé par IA, [[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]] ont formulé les items pré-rencontre comme des attentes et les items post-rencontre comme de l'expérience, si bien que les scores de différence comparaient une attente à un souvenir. Leur BSLS-P provisoire a retourné des alphas de sous-échelle allant de −0,39 à 0,87 selon les passations, et des ensembles d'items qui ne variaient pas ensemble portaient néanmoins une affirmation de sécurité psychologique.
+
+Un libellé constant ne supprime pas l'inflation. Lorsqu'un atelier de bibliothèque de soixante minutes a sondé 43 étudiants de première année avant et après avec les mêmes items en cinq points, l'accord avec l'affirmation selon laquelle ils comprenaient le fonctionnement de ChatGPT est passé de 38 % à 85 %, et la confiance dans la rédaction d'invites de 51 % à 79 %. Le seul item à choix multiple sur la façon dont le modèle génère sa sortie est passé de 33 % à 44 %. Un gain de confiance de cette taille à côté d'un gain de connaissance aussi faible, en une seule séance, marque l'item de confiance comme une réponse à la session plutôt que comme un [[learning-gains|gain d'apprentissage]] ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et coll., 2025]]).
 
 ## Échantillonnage, réponse et non-réponse
 
@@ -148,6 +153,7 @@ Parce que les sondages sont peu coûteux à administrer, c'est généralement da
 - [[ai-pedagogical-orientation|Une étude sur le corps professoral]] s'appuie sur 90 membres du corps professoral des [[stem-education|STIM]] issus de 572 lauréats invités — 16%.
 - [[student-genai-use-views-writing|Un sondage en sociologie]] a obtenu 504 répondants issus de 844 invités, et les auteurs notent que les taux de réponse variaient selon la question.
 - [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|Une étude Delphi]] a achevé sa première vague avec 17 répondants, une limitation qu'elle énonce sans fard.
+- Des vagues non appariées sont un défaut distinct d'un faible taux de réponse. Dans un module de conception de premier cycle de dix semaines, 47 étudiants ont répondu au questionnaire d'attitude en semaine 1 et 37 en semaine 10, et le rapport n'indique jamais combien ont répondu aux deux moments : un changement au niveau de la cohorte est donc décrit sans échantillon apparié. Aucun test, taille d'effet ni intervalle de confiance n'apparaît, pourtant le mouvement de l'usage auto-déclaré de la génération d'images, de 74 % de nouveaux utilisateurs à 41 % d'utilisateurs réguliers, est attribué à la conception du cours (Huang et coll., 2026). C'est un problème de [[assessment-validity|validité de l'évaluation]] avant d'être un problème statistique : attrition et changement sont confondus, et la différence appariée ne peut pas être calculée à partir de ce qui a été imprimé ([[huang-dual-phase-design-learning-generative-ai-2026|Huang et coll., 2026]]).
 
 L'auto-sélection aggrave cela. [[chatgpt-inoculation-training-verification-2026|Une étude d'inoculation]] a recruté 782 participants et n'a retenu que 100 cas valides issus d'un échantillon de commodité d'utilisateurs auto-déclarés de ChatGPT ; [[genai-assisted-problem-posing-physics-2026|une étude en physique]] a fait s'auto-sélectionner des étudiants dans une tâche à crédit supplémentaire, ce qui incline plausiblement les points de vue vers les accommodants et exclut les sceptiques.
 
@@ -175,6 +181,7 @@ Les réponses constructives sont constantes, et aucune n'exige d'abandonner les 
 - Soyez attentif aux dispositifs à source unique. Si les prédicteurs et les résultats proviennent tous deux du même questionnaire au même point temporel, les associations sont compatibles avec la variance de méthode commune aussi bien qu'avec la théorie proposée.
 - Traitez la satisfaction comme un signal de conception, non comme un résultat d'apprentissage. Une satisfaction élevée plus un apprentissage non testé est la configuration standard dans l'évaluation d'outils d'IA, et les données probantes montrent les deux divergeant.
 - Préférez les études qui montrent leur travail : taux de réponse énoncés, limitations énoncées, et au moins une source de données probantes qui ne vient pas du fait de demander.
+- **Vérifiez quelle direction compte comme une amélioration.** Une unité de dix semaines sur des enjeux socio-scientifiques de l'IA a baissé sur les quatre dimensions d'une échelle d'orientation en 1–7 (vision écologique du monde de 5,53 à 4,94), et les auteurs lisent cette baisse comme une croissance à partir de données d'entretien ; là où l'humilité est la cible, un score plus bas est le résultat prédit de l'apprentissage ([[chen-leung-ai-ssi-intellectual-humility-2026|Chen et Leung, 2026]]).
 
 ## Idées fausses courantes
 

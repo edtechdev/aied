@@ -28,6 +28,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [agentic-ai, generative-ai, llm, open-source, project-based-learning, online-teaching-and-learning, personalized-learning, teacher-role, intelligent-tutoring, simulation]
+connected_videos: [openmaic-one-click-classroom]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*

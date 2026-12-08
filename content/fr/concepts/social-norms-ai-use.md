@@ -1,7 +1,7 @@
 ---
 title: Normes sociales de l'usage de l'IA
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-08T16:37:24-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
@@ -13,7 +13,7 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -61,11 +61,13 @@ Si les pairs ne peuvent pas percevoir exactement l'usage de l'IA, alors les règ
 
 Ce schéma déplace la norme de « utiliser ou ne pas utiliser » vers « admettre ou ne pas admettre ». Une classe peut avoir une forte norme anti-IA sur le papier, un usage répandu dans la pratique, et un équilibre de silence entre les deux, sans que personne ne soit confus sur ce que dit la règle. Cela prédit aussi où le coût atterrit : sur les apprenants les moins capables de gérer le risque social, et sur les [[equity-in-ai-education|apprenants dont l'usage visible porte des conséquences différentes]].
 
+Une réponse n'exige aucune divulgation, et la norme qui se forme autour de sa publication ne porte pas sur l'aveu d'usage. Là où une classe se réunit anonymement dans un serveur de discussion et publie ses réponses au fil du travail, Wood soutient qu'un ou deux participants suffisent à fixer le plafond d'une classe, parce que l'artefact se transmet plutôt que l'habitude. Le partage de réponses avec des étudiants inscrits au même moment était « la façon la plus courante » de tricher chez les répondants de Costley (2019), fait « sans trop y penser », et Malik et coll. (2023) rapportent que 63,1 % des étudiants qu'ils ont interrogés partageaient des réponses d'examen avec des amis « la plupart du temps » ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
+
 Le côté enseignant de la même émotion est mesurable. [[vassallo-ai-guilt-complex-faculty-2026|Une enquête auprès du corps professoral]] utilisant un AI Guilt Index à quatre items (alpha de Cronbach = 0,88) a constaté une culpabilité anticipatoire supérieure au remords éprouvé : le score moyen de l'indice était de 2,39 (ET = 1,01), 22,9% des participants se situant au-dessus du point médian. Les non-utilisateurs d'IA ont rendu compte d'une culpabilité *plus élevée* (M = 3,25, ET = 1,04, n = 8) que les utilisateurs (n = 101, M = 2,32, ET = 0,97), t(8,39) = 2,00, p = 0,078, et l'item de remords a séparé les groupes plus nettement, t(7,79) = 2,44, p = 0,041. L'analyse par grappes a produit quatre profils : Comfortable Adopters (26,6%), Guilty Non-Users (29,4%), Cautious Users (28,4%) et Morally Distressed Avoiders (15,6%), avec des différences confirmées sur la culpabilité, F(3, 105) = 22,13, p < 0,001, eta carré = 0,39.
 
 Une norme qui fait se sentir coupables des gens qui n'ont pas agi accomplit son travail par l'anticipation. C'est un véritable mécanisme régulateur, et il est invisible à tout audit de politique qui ne regarde que ce que font le corps professoral et les étudiants.
 
-Une enquête auprès de 409 étudiants de premier cycle inscrit le même mécanisme dans une régression : la divulgation perçue chez les pairs et le confort avec les enseignants étaient les prédicteurs les plus forts de la divulgation d'un étudiant lui-même, devant le désengagement moral ([[qu-wang-disclose-or-not-genai-2026|Qu et Wang (2026)]]). Ce qu'un étudiant tient pour la norme est ce qu'il croit que ses pairs font, c'est-à-dire précisément l'impression que l'étude de perception ci-dessus montre systématiquement grossière. La divulgation, selon ces données, est une réponse à une norme crue plutôt qu'à une règle écrite ou à un standard éthique personnel.
+Une enquête auprès de 409 [[undergraduate-education|étudiants de premier cycle]] inscrit le même mécanisme dans une régression : la divulgation perçue chez les pairs et le confort avec les enseignants étaient les prédicteurs les plus forts de la divulgation d'un étudiant lui-même, devant le désengagement moral ([[qu-wang-disclose-or-not-genai-2026|Qu et Wang (2026)]]). Ce qu'un étudiant tient pour la norme est ce qu'il croit que ses pairs font, c'est-à-dire précisément l'impression que l'étude de perception ci-dessus montre systématiquement grossière. La divulgation, selon ces données, est une réponse à une norme crue plutôt qu'à une règle écrite ou à un standard éthique personnel.
 
 ## Le livre de règles local : disciplines et classes
 
