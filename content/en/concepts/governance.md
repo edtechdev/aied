@@ -1,7 +1,7 @@
 ---
 title: AI Governance
 created: "2026-08-13T18:17:22-04:00"
-updated: "2026-12-07T03:33:51-05:00"
+updated: "2026-12-08T09:19:12-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -148,6 +148,8 @@ One 2026 argument extends governance past learner use to the production of teach
 Accreditation is the other operational route: [[isaifan-ai-governance-quality-assurance-accreditation-2026|Isaifan and Hasna (2026)]] map a ten-stage review cycle onto four AI permission levels, reserving compliance findings, ratings and the decision itself for humans.
 
 [[wu-governance-course-policy-2026|Wu (2026)]] traced institutional guidance into 35 course syllabi and found silence and categorical prohibition equally common (11 each), with no syllabus contradicting a specific rule — the gap was uneven articulation, not overt conflict.
+
+**Course-level governance cycles rather than settling.** A four-year interview study of 21 university faculty ([[student-judgment-instructor-student-governance-2026|Meng et al., 2026]]) found 12 of 18 four-wave completers moving from prohibition to selective accommodation to renewed concern, with blanket bans replaced by tiered permissions and process logs. The accommodation rested on a conditional bargain that students would keep the verifying and revising themselves; when they delegated that oversight too, error-free submissions stopped counting as evidence.
 
 The most complete map of one institution type comes from [[libraries|academic libraries]]. [[jabeen-trust-but-verify-ai-governance-libraries-2026|Jabeen, Lux and Encheva (2026)]] review 43 studies from Web of Science and Scopus and sort the literature into six governance clusters across conceptual, institutional, operational and structural levels. What the field can name, it can name well: privacy, bias and transparency dominate. What it struggles to specify is operational accountability — who responds when a system causes harm, and with what procedure. Institutional capacity appears in 33 of the 43 studies against vendor dependence in 8, which is the difference between adopting a tool and governing one.
 

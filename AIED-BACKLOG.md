@@ -6,8 +6,8 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-07
-**Total backlog:** 5 articles awaiting a full text · 18 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-08
+**Total backlog:** 5 articles awaiting a full text · 21 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -68,6 +68,14 @@ Open-access candidates screened in scope and ranked worth ingesting, held back b
 - [Atmospheric Regulation in the Age of Generative AI: The Sovereign Hive and the Tutor-in-the-Loop (TITL) Framework for Equity in Further Education](https://osf.io/preprints/edarxiv/jqaxz_v6/) — DOI: 10.35542/osf.io/jqaxz_v6
 - [Development of IFTAR learning model integrated with ethno-religious values and assisted by artificial intelligence to improve spiritual intelligence and society 5.0 competencies of prospective physics teachers](https://doi.org/10.3389/feduc.2026.1942746) — DOI: 10.3389/feduc.2026.1942746
 - [Reconceptualizing human–AI interaction in localization: a systematic review of AI-mediated translation workflows and pedagogical competence frameworks](https://doi.org/10.1080/2331186x.2026.2762412) — DOI: 10.1080/2331186x.2026.2762412
+
+## Ranked for a later run — 2026-12-08
+
+Open-access candidates screened in scope and ranked worth ingesting, held back by the per-run cap rather than by any defect. Full texts are retrievable.
+
+- ["The Robot Was Listening to Me": Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration](https://arxiv.org/abs/2612.09151)
+- [UDGames v1: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource Language-Learning Games](https://arxiv.org/abs/2612.08544)
+- [Different Students, Different Physics: Teacher-Student Comparisons on Physics-IQ Verified](https://arxiv.org/abs/2612.09119)
 
 ## Ingested pages whose source text is truncated (PDF needed)
 

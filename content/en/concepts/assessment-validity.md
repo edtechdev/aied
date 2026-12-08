@@ -1,7 +1,7 @@
 ---
 title: Assessment Validity
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-08T04:55:00-05:00"
+updated: "2026-12-08T09:19:12-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
@@ -201,6 +201,8 @@ A year-on-year comparison can fail its equivalence check before any post-test is
 ## Recent evidence
 
 Perceived AI authorship acted as an artifact-specific source of construct-irrelevant variance in a 2026 rater study: quality and suspicion correlated r = .33, and at an authorship cutoff of 4 faculty flags produced 41 false positives out of 66 positives (false-discovery rate 62.1%). The study argues that validity arguments for rubric-scored writing must model the rater's authorship inference, not only rater severity or leniency. See [[qureshi-better-writing-greater-suspicion-ai-authorship-2026]].
+
+**Agreement is scoring consistency, not validity.** A systematic review of generative AI in mathematics assessment ([[genai-mathematics-assessment-systematic-review-2026|Mensah et al., 2026]]) found high agreement figures obtained under narrow conditions alongside wrong calculations and misread notation in 13 of 28 studies; human verification was the most consistent condition, but mostly as a precaution rather than a demonstrated necessity.
 
 **Similarity to an AI conversation is not a competence score.** A longitudinal study of an undergraduate AI course linked 16,851 chat interactions from 203 students to 921 programming submissions from 156 students ([[du-code-similarity-ai-programming-2026|Du, 2026]]). Students' own code overlapped their own assistant conversations more than assignment-matched peers' code — a mean difference of 21.5 percentage points on a lexical measure and 20.1 on a structural measure — so a student-specific relationship was observable. But the extent of similarity did not reliably predict coursework marks: the pooled association was negative (−0.106), while the within-student estimate was −0.047 with a confidence interval spanning zero. The fully adjusted association with the subsequent examination was 0.034 (95% CI [−0.084, 0.151]), and adding similarity to a student-grouped prediction model did not improve held-out R² (0.359 versus 0.356).
 

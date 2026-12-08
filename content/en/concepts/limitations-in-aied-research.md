@@ -1,7 +1,7 @@
 ---
 title: Limitations in AIEd Research
 created: "2026-08-15T09:18:04-04:00"
-updated: "2026-12-05T09:41:00-05:00"
+updated: "2026-12-08T09:19:12-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -78,6 +78,7 @@ Several limitations concern the conduct and infrastructure of the research itsel
 - **Lack of reproducibility.** Studies often do not report enough detail (prompts, model versions, hyperparameters, data, analysis code) for others to reproduce or verify results — a particular problem given how sensitive LLM output is to prompts and settings.
 - **FAIR research practices.** Open and reproducible practice — **F**indable, **A**ccessible, **I**nteroperable, **R**eusable data and code, pre-registration, and shared benchmarks — is unevenly adopted in AIED. Weak adherence to FAIR principles makes it harder to reuse, compare, and build on studies.
 - **Proprietary tools and models.** Much research depends on closed, proprietary [[ai-technologies|AI systems]] whose internal behavior, training data, and model updates are opaque and may change without notice. This limits reproducibility, makes exact replication impossible, and can tie findings to a vendor's roadmap. It also raises questions about evaluation independence (see [[ai-ed-evaluation|AI ed evaluation]]).
+- **Accuracy is not actionability.** A systematic evidence map of 71 predictive and adaptive studies ([[pedagogical-actionability-ai-education-evidence-map-2026|Harshvardhan et al., 2026]]) found 60.6% ended at prediction and only 19.7% reached operational use, so a reported accuracy figure rarely specifies which actor acts on it or what response the system supports.
 
 ## Weak or limited theory use
 

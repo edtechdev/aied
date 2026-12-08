@@ -1,7 +1,7 @@
 ---
 title: Virtual and Augmented Reality
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-08T09:19:12-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -62,6 +62,8 @@ The counter-evidence is just as informative. In the first meta-analysis of AI-ba
 The clearest negative result comes from a studio deployment rather than a comparison of modalities. In a 27-student architectural design studio, teams using a GenAI plus multi-user XR pipeline declined more in design [[self-efficacy|self-efficacy]] confidence (β = −1.675) and outcome expectancy (β = −2.088) than teams working the normal course workflow, with no significant difference in expert panel ratings of their presentations ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]). The authors explain it as phase-dependent complementarity with real friction — GenAI for externalizing tentative ideas, XR for spatial and scale evaluation — alongside control, dimensional-fidelity, shared-attention and motion-comfort problems, a reminder that immersive tooling adds interaction costs as well as capability.
 
 **The literature is young and dispersed.** A bibliometric mapping of AI-enabled VR STEM education found 241 publications in Dimensions between 2005 and 2025, but 84.6% of them appeared in 2023-2025, with the growth inflection in 2023 rather than at the pandemic ([[ajimotokan-ai-vr-stem-bibliometric-2026|Ajimotokan et al., 2026]]). Citation performance was strong: 92 of 127 publications with field-normalized scores sat at or above the global average. The field's social structure was thin, however, with 774 of 789 authors credited on a single paper and 185 of 209 venues appearing once. For a reader weighing the effect studies above, that structure is the caveat: most of the evidence is recent, and few research groups have accumulated a sustained program.
+
+**Classroom enactment, not modality, is the organizing variable.** A systematic review of 72 AI-enhanced AR/VR studies in higher education ([[ai-enhanced-ar-vr-learning-higher-ed-review-2026|Gil and Santiago, 2026]]) found effects concentrated in short-term, self-reported outcomes, with favorable experiences but no measurable difference between conditions in several studies; readiness was enacted in task design and facilitation, not predicted by attitudes.
 
 ## Fidelity, presence and the authenticity gap
 

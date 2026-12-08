@@ -1,7 +1,7 @@
 ---
 title: Differential Effects Across Learner Groups
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-12-04T18:30:00-05:00"
+updated: "2026-12-08T09:19:12-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -85,6 +85,8 @@ Gender research here divides into whether tools treat learners differently, and 
 - **A single-axis fix can leave a group worse off:** gender-diverse students collapsed into an “Unknown Gender” category had the lowest true positive rates under every fairness method, and no single-axis method improved their treatment — the group-label variation noted above, inside a predictive early-warning model rather than a tutor ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
 
 A semester of low-stakes AI literacy activities can move confidence differently for different groups. [[petricini-ai-literacy-communication-equity-2026|Petricini and Cruz (2026)]] embedded ten activities across weeks 2 to 11 of an asynchronous public speaking course and analyzed 133 usable responses from 200 enrolled students; perceived competence fell overall, from 5.63 to 5.12 on a 1–7 scale, and the decline was uneven. Female-identifying students registered significant pre-to-post declines on two competence items, while male-identifying students declined on one and gained on the value of the course, and male-identifying students rated themselves higher at posttest on using any new tool in the course (p = .02). The same intervention gave White-identifying students a significant drop on all three pressure-and-tension items, including worry about performance from 2.67 to 1.90, while students of other racial, ethnic or heritage identities showed no significant change on any of them.
+
+- **Feedback positions the writer, not just the text.** A span-level audit of 250,368 feedback span pairs ([[gender-agentic-writer-llm-feedback-2026|Du and Cukurova, 2026]]) found the female profile drew more task-level judgment and less process-level guidance from GPT-4o-mini, a shift invisible in whole-response scores that reversed when the feedback module was held constant.
 
 ## Race, ethnicity, and minoritized students
 
