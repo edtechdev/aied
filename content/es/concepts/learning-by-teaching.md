@@ -1,7 +1,7 @@
 ---
 title: Aprender enseñando
 created: "2026-09-28T19:11:16-04:00"
-updated: "2026-11-15T10:19:45-05:00"
+updated: "2026-12-08T15:00:00-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,16 +9,20 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -76,6 +80,8 @@ Dos prestaciones más se repiten en toda la evidencia:
 ## Por qué importa en la educación con IA
 
 Aprender enseñando es la contraparte constructiva y de [[active-learning|aprendizaje activo]] del patrón dominante del LLM como tutor. Donde un tutor da respuestas (y arriesga una [[cognitive-offloading|dependencia excesiva]]), una configuración de LbT convierte al estudiante en docente, forzando la explicación, la detección de lagunas y la construcción de conocimiento. Esto sitúa el LbT como una estrategia clave para convertir la [[generative-ai|IA generativa]] de una muleta en una herramienta para un aprendizaje más profundo, y lo conecta con las [[desirable-difficulties|dificultades deseables]], el [[active-learning|aprendizaje activo]] y la [[pedagogy|pedagogía]] [[constructivist|constructivista]].
+
+**La persona tutorada no tiene que estar en una pantalla.** Un pequeño estudio encontró que adultos jóvenes neurodivergentes con discapacidad intelectual y del desarrollo enseñaban a un perro robot impulsado por LLM probando sus capacidades y dividiendo las órdenes en pasos ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). También señalaban claves del entorno; los participantes neurotípicos daban sobre todo órdenes directas sobre el objetivo. El entorno era un hogar simulado, no un aula, así que el resultado es una hipótesis de diseño para agentes enseñables corporizados, no evidencia de ganancias de aprendizaje.
 
 ## Poner en práctica el aprender enseñando
 

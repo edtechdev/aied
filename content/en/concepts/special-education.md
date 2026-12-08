@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Special Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-03T06:45:00-05:00"
+updated: "2026-12-08T14:58:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -11,7 +11,7 @@ level: [special education, k 12, higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 > **Special Education** — the design and delivery of instruction for learners with disabilities, spanning cognitive, physical, sensory, and neurodevelopmental differences. [[ai-education|AI in education]] [[research-methods-aied|research]] explores how AI tools can support diverse learner needs through [[personalized-learning|personalization]], [[scaffolding|adaptive scaffolding]], and accessible interfaces — while also examining the risks of [[ai-technologies|AI systems]] that overlook or marginalize disabled learners.
@@ -58,6 +58,8 @@ Special education is a domain where AI's capacity for personalization and adapta
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] repeated the IEP-goal AI study and found the mean advantage did not survive a within-participant model, with poor agreement between ChatGPT and human ratings, which cautions against treating AI-drafted goals as equivalent to human-written ones.
 
 **Engagement is the first thing an agent changes, and it can be the only thing.** Eight neurodivergent students in a Danish special-education classroom used a generative agent for one mathematics session, logged in-app events, and answered a twelve-item questionnaire, with no control condition and no learning measure ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca and Khalid, 2026]]). Students stayed on task longer and asked for help more often. The design note worth keeping is that, for a heterogeneous group, the agent's fragility under network or format failure is an accessibility property rather than an engineering annoyance.
+
+**Teach the AI, do not only receive help from it.** In a small non-classroom study, ten young adults with IDD in an inclusive postsecondary program treated an LLM-powered robot as a teachable partner, adjusting instructions and using environmental cues when it failed ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). The design implication for transition and special-education programs is to test roles that preserve learner agency, while measuring outcomes the study did not collect.
 
 ## Common Misconceptions
 

@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Educación especial
 created: "2026-09-28T19:11:16-04:00"
-updated: "2026-12-03T06:45:00-05:00"
+updated: "2026-12-08T15:00:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,12 +10,16 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026]
 translation_of: concepts/special-education
-source_updated: "2026-12-03T06:45:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -69,6 +73,8 @@ La educación especial es un ámbito en el que la capacidad de personalización 
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] repitieron el estudio sobre metas de IEP y encontraron que la ventaja media no se mantenía en un modelo intraparticipante, con una concordancia pobre entre ChatGPT y las valoraciones humanas, lo que advierte contra tratar las metas redactadas por IA como equivalentes a las escritas por personas.
 
 **La implicación es lo primero que cambia un agente, y puede ser lo único.** Ocho estudiantes neurodivergentes de un aula danesa de educación especial usaron un agente generativo durante una sesión de matemáticas, se registraron los eventos dentro de la aplicación y respondieron a un cuestionario de doce ítems, sin condición de control y sin medida de aprendizaje ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca y Khalid, 2026]]). El estudiantado permaneció más tiempo en la tarea y pidió ayuda con más frecuencia. La nota de diseño que vale la pena conservar es que, para un grupo heterogéneo, la fragilidad del agente ante fallos de red o de formato es una propiedad de accesibilidad y no una molestia de ingeniería.
+
+**Enseñar a la IA, no solo recibir ayuda de ella.** En un pequeño estudio fuera del aula, diez adultos jóvenes con discapacidad intelectual y del desarrollo de un programa postsecundario inclusivo trataron un robot impulsado por LLM como un compañero al que podían enseñar ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Ajustaban instrucciones y usaban señales del entorno cuando fallaba. La implicación para los programas de transición y educación especial es probar roles que preserven la agencia del estudiante y medir resultados que el estudio no recogió.
 
 ## Concepciones erróneas
 
