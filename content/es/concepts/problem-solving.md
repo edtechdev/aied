@@ -1,19 +1,23 @@
 ---
 title: Resolución de problemas
 created: "2026-09-28T19:10:59-04:00"
-updated: "2026-11-30T07:07:31-05:00"
+updated: "2026-12-08T04:55:00-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 connected_concepts: [critical-thinking, computational-thinking, collaborative-learning, problem-based-learning, inquiry-based-learning, creativity, scaffolding, self-regulated-learning, cognitive-psychology]
-connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026]
+connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026, das-genai-mechanical-engineering-problem-generation-2026]
 translation_of: concepts/problem-solving
-source_updated: "2026-11-30T07:07:31-05:00"
+source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -54,6 +58,10 @@ Sin embargo, las mismas herramientas pueden erosionar la habilidad que dicen apo
 ### La resolución de problemas en la investigación sobre IA y educación
 
 La literatura aborda la resolución de problemas desde lentes distintas pero convergentes. [[llm-critical-thinking-teamwork-review|Una revisión sistemática PRISMA]] encuentra que los LLM producen a menudo respuestas incompletas o incorrectas, lo que lleva al estudiantado a cuestionar, verificar y mejorar la información, convirtiendo las imperfecciones del modelo en ciclos de validación y corrección que fortalecen el [[critical-thinking|pensamiento crítico]] y la independencia mental. En lugar de dar los problemas por sentados, otros trabajos ponen en primer plano el *planteamiento de problemas*: [[genai-assisted-problem-posing-physics-2026|entrenar al estudiantado para generar sus propios problemas de física]] apoya la [[transfer-of-learning|transferencia]] y el estudio autónomo, y [[dai-chatbots-problem-posing-primary-2026|los chatbots de IA generativa]] mejoraron la calidad del planteamiento de problemas en primaria y redujeron la carga cognitiva en el [[inquiry-based-learning|aprendizaje por indagación]].
+
+La *generación* de problemas es una decisión de diseño distinta de la resolución y puede cambiar tanto el rendimiento como la preferencia. En un estudio intra-sujeto con 14 estudiantes de ingeniería mecánica, Das y sus colegas compararon problemas originales de libro de texto con versiones reescritas por [[generative-ai|IA generativa]] y versiones que combinaban contenido del libro con un encuadre de IA ([[das-genai-mechanical-engineering-problem-generation-2026|Das et al., 2026]]). El estudiantado obtuvo puntuaciones más altas en los problemas generados por IA (6,62) que en los de libro más IA (4,44) o los de libro (3,31), pero prefirió las versiones de libro (0,92) frente a las combinadas (0,13) y las de IA (−0,23). La demanda mental no difirió por fuente; difirió por tema, con forja en 15,13 en la escala de 20 frente a flexión en 7,11. 
+
+Las autorías leen el resultado de rendimiento como un posible efecto de una representación más rica del problema, no como evidencia de aprendizaje más profundo, y advierten que la muestra de 14 personas, el orden fijo, los problemas de respuesta única y una sola versión del modelo hacen exploratorio el hallazgo. La implicación práctica es acompañar los problemas generados con andamiajes que ayuden a interpretar el escenario, en lugar de sustituir por completo los problemas de libro.
 
 El andamiaje y la evaluación también son centrales. Los [[adaptive-ai-scaffold-collaborative-problem-solving-2026|andamiajes adaptativos de IA]] derivados de la minería de secuencias de los patrones de proceso de cada estudiante mejoran el rendimiento en la tarea en la resolución colaborativa de problemas de [[math-education|matemáticas]], aunque el andamiaje máximo también aumentó la conducta de seguir un guion. La estructura dentro del andamiaje, y no solo su presencia, es lo que impide que colapse en dar respuestas. Un tutor LLM guiado por reglas, construido como diagnóstico, selección de intención y generación de respuestas restringida, mantuvo al tutor y al estudiantado dentro del guion de turnos previsto en 36 de 40 sesiones reales (90%) de quinto grado, y sus compuertas contra el adelanto de respuestas y de solo finalización redujeron el suministro prematuro de respuestas ([[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu y Sun, 2026]]). La afirmación de diseño más fuerte de los autores es sustractiva: la aritmética quedó fuera del papel del tutor y volvió al estudiantado, después de que el tutor produjera aritmética incorrecta en 4 de 40 sesiones.
 

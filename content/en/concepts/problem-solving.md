@@ -1,7 +1,7 @@
 ---
 title: Problem Solving
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-30T07:07:31-05:00"
+updated: "2026-12-08T04:55:00-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [critical-thinking, computational-thinking, collaborative-learning, problem-based-learning, inquiry-based-learning, creativity, scaffolding, self-regulated-learning, cognitive-psychology]
-connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026]
+connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026, das-genai-mechanical-engineering-problem-generation-2026]
 ---
 
 > **Problem solving** — the process of formulating, analyzing, and resolving novel or complex challenges — is a core 21st-century competency that AI tools both amplify and threaten. Across the studies reviewed here, generative AI functions as a scaffold, a dialogic partner, and an answer engine, and its educational value hinges on whether learners remain the primary decision-makers or outsource their reasoning to the machine. This tension between efficiency and deeper cognitive and regulatory [[student-engagement|engagement]] defines current [[research-methods-aied|research]] on AI and problem solving.
@@ -32,6 +32,10 @@ Yet the same tools can erode the very skill they claim to support. Research on [
 ### Problem solving in AI education research
 
 The literature approaches problem solving through distinct but converging lenses. [[llm-critical-thinking-teamwork-review|A PRISMA systematic review]] finds that LLMs often produce incomplete or incorrect responses, prompting students to question, verify, and improve information — turning model imperfections into validation-and-correction cycles that strengthen [[critical-thinking|critical thinking]] and mental independence. Rather than treating problems as given, other work foregrounds *problem posing*: [[genai-assisted-problem-posing-physics-2026|training students to generate their own physics problems]] supports [[transfer-of-learning|transfer]] and self-study, and [[dai-chatbots-problem-posing-primary-2026|GenAI chatbots]] improved primary students' problem-posing quality and reduced cognitive load in [[inquiry-based-learning|inquiry-based learning]].
+
+Problem *generation* is a separate design decision from problem solving, and it can change both performance and preference. In a within-subject study of 14 mechanical engineering students, Das and colleagues compared original textbook problems with versions rewritten by [[generative-ai|generative AI]] and versions combining textbook content with AI framing ([[das-genai-mechanical-engineering-problem-generation-2026|Das et al., 2026]]). Students scored higher on AI-generated problems (6.62) than on textbook-plus-AI (4.44) or textbook problems (3.31), but they preferred the textbook versions (0.92) over the combined (0.13) and AI versions (−0.23). Mental demand did not differ by problem source; it differed by topic, with forging at 15.13 on the 20-point scale against bending at 7.11.
+
+The authors read the performance result as a possible effect of richer problem representation, not as evidence of deeper learning, and they caution that the 14-person sample, fixed order, single-answer problems, and one model version make the finding exploratory. The practical implication is to pair generated problems with scaffolds that help students parse the scenario rather than to replace textbook problems wholesale.
 
 Scaffolding and assessment are also central. [[adaptive-ai-scaffold-collaborative-problem-solving-2026|Adaptive AI scaffolds]] derived from sequence-mining individual students' process patterns boost on-task performance in collaborative [[math-education|mathematics]] problem solving — though maximal scaffolding also increased scripting behavior. Structure inside the scaffold, not only its presence, is what keeps it from collapsing into answer-giving. A rule-guided LLM tutor built as diagnosis, intent selection and constrained response generation held tutor and students to the intended turn-taking script in 36 of 40 (90%) real Grade 5 sessions, and its anti-spoiler and completion-only gates cut premature answer-giving ([[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu and Sun, 2026]]). The authors' strongest design claim is subtractive: arithmetic stayed outside the tutor's role and was returned to the student, after the tutor produced incorrect arithmetic in 4 of 40 sessions.
 

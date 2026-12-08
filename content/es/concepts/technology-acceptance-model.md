@@ -1,7 +1,7 @@
 ---
 title: Modelos de adopción tecnológica
 created: "2026-09-28T20:10:39-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-08T04:55:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,8 +10,12 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-08"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -29,7 +33,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -134,6 +138,10 @@ En una encuesta con 521 estudiantes de grado de empresariales en Egipto, [[emade
 Una extensión de 2026 añade un predictor para el que la familia de modelos no tiene hueco: el entorno de acogida. Entre 245 estudiantes internacionales chinos en el Reino Unido, la intención de continuidad se predijo por la satisfacción y la utilidad percibida, como el modelo espera, y también directamente por el [[anxiety-and-stress|estrés académico]], la insuficiencia lingüística y el aislamiento social, introducidos como vías independientes y sin mediación a través de la confirmación. La tensión y la satisfacción son sumandos separados, así que la intención puede subir sin que la herramienta se juzgue mejor ([[zou-continuance-intention-speaking-practice-ai-2026|Zou et al., 2026]]).
 
 Un instrumento de adopción puede ajustar bien y estar vacío del resultado que parece explicar. En una encuesta con 1.828 estudiantes universitarios chinos, [[liu-genai-learning-satisfaction-chain-mediation-2026|Liu y sus colegas]] encontraron que la orientación a la adopción de IA generativa no tenía una vía directa hacia la satisfacción con el aprendizaje, una vía estimada en 0,039 y no significativa, frente a un efecto total de 0,834. La asociación pasó por la evitación del riesgo de la IA y el aprendizaje autorregulado, y por una cadena serial entre ambos. Para la investigación sobre aceptación, la consecuencia es que un instrumento validado puede predecir la adopción de una tecnología y no decir nada sobre lo que la tecnología hace por el aprendizaje, porque los mediadores cargan todo el efecto y el constructo de aceptación no carga nada de él.
+
+**La autoeficacia y la confianza pueden superar a los predictores clásicos de UTAUT.** En una encuesta de dos cohortes con 349 estudiantes universitarios de la Generación Z en Malasia, Rosli y sus colegas añadieron la [[self-efficacy|autoeficacia]] y la [[trust|confianza]] percibida a UTAUT. La autoeficacia fue el predictor más fuerte de la intención conductual (β = 0,362), por delante de la expectativa de rendimiento (0,292) y la confianza (0,141), mientras que la influencia social (0,041) y la expectativa de esfuerzo (0,163) no fueron significativas ([[rosli-genz-ai-adoption-self-efficacy-trust-2026|Rosli et al., 2026]]). La intención predijo el uso en 0,739, y el modelo explicó el 75,1% de la intención y el 54,5% del uso. El género no moderó ninguna vía probada; la carrera moderó la expectativa de rendimiento y la confianza, ambas más fuertes entre estudiantes de carreras no ingenieriles.
+
+La afirmación de moderación por experiencia es más débil que la narrativa: varios valores p de diferencias entre grupos en su propia tabla superan los umbrales convencionales, y el diseño transversal no puede decir si la autoeficacia y la confianza producen el uso o si el uso las produce. Para la familia de modelos, la adición útil no es otro coeficiente de vía sino un recordatorio de que la adopción puede depender de la confianza del estudiantado y de las prácticas de datos de la institución, no solo de la utilidad percibida.
 
 ## Concepciones erróneas comunes
 
