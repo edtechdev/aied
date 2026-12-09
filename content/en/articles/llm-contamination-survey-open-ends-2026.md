@@ -1,7 +1,7 @@
 ---
 title: "Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-08T09:15:00-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 authors: ["Li, M."]
 published: "2026"
@@ -52,7 +52,7 @@ Because the separating signal is punctuation and capitalization rather than prov
 
 ## The quality-detectability frontier
 
-An offender trained with reinforcement learning under a strong KL penalty tries to evade a frozen defender, the defender is retrained on the offender's outputs each round, and a held-out judge scores informativeness: how specifically and substantively an answer addresses its question, independent of length. Human text is length-matched to model text so no detector wins on length alone.
+An offender trained with [[reinforcement-learning|reinforcement learning]] under a strong KL penalty tries to evade a frozen defender, the defender is retrained on the offender's outputs each round, and a held-out judge scores informativeness: how specifically and substantively an answer addresses its question, independent of length. Human text is length-matched to model text so no detector wins on length alone.
 
 The result is a tradeoff rather than an arms race. Vanilla generators score 0.91 on informativeness, real humans 0.60, and the evading offender 0.63, falling toward the human level as it evades; across 88 round points only one met both cutoffs. The tradeoff held with length partialled out (partial r of −0.73), under a cross-family judge (r of −0.67), and on a detector the offender never trained against. Prompting large models to satisfice raised evasion to 0.30 on average only by collapsing informativeness to 0.71, and the largest models were the least evasive, so untargeted scale does not buy the corner. A side experiment found a larger offender evading worse than a smaller one, since polished prose sits further from imperfect human writing.
 

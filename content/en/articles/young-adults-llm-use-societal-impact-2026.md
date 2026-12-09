@@ -1,7 +1,7 @@
 ---
 title: "Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-08T09:15:00-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 authors: ["Spiro, E.", "Kapasi, S.", "Connell, A.", "Block, A. E."]
 published: "2026"
@@ -34,7 +34,7 @@ source_depth: full text
 ## Key Findings
 
 1. **Use was routine, brief, and multi-purpose, not specialized.** Users reported 2.76 sessions per day on 3.89 days per week, a mean session of 1.3 hours against a median of 0.5, and means of 2.2 services, 2.2 device interfaces, and 4.4 purposes.
-2. **Two purpose dimensions emerged from thirteen reported use cases.** Personal-oriented use (emotional support, mental health support, entertainment, health and wellness, social help, creative exploration) and task-oriented use (academic help, writing, decision-making, planning) accounted for 68.3% and 13.7% of variance.
+2. **Two purpose dimensions emerged from thirteen reported use cases.** Personal-oriented use (emotional support, [[well-being|mental health]] support, entertainment, health and wellness, social help, creative exploration) and task-oriented use (academic help, writing, decision-making, planning) accounted for 68.3% and 13.7% of variance.
 3. **Task and personal purposes usually shared the same user.** Nearly half of users, 48.1% (111/231), selected at least one purpose from each dimension; 40.7% (94/231) reported task-only use, and just 5.6% (13/231) reported personal-oriented use alone.
 4. **Personal-oriented users engaged more intensively and broadly.** Intensity, number of services, and number of device-interface combinations all differed significantly across purpose profiles, with higher personal-oriented users exceeding higher task-oriented and comparable users on each.
 5. **Users judged the technology more favorably than non-users, without endorsing it.** Users' impact ratings were more favorable (r = 0.43), but 45.0% (104/231) still rated LLMs as harming society, against 49.21% of non-users selecting "strongly harm."
@@ -43,7 +43,7 @@ source_depth: full text
 
 ## What the survey measured and what it found
 
-The contribution is measurement as much as description. Rather than asking how often young adults open a chatbot, the authors built a relative intensity index from three self-reported components — sessions per day, days per week, and session duration — and paired it with counts of services, device-interface combinations, and purposes. That design exposes what frequency hides: the 1.3-hour mean session sits above the 0.5-hour median, so a few very long sessions inflate the average. Students were heavy users, with 94.6% (123/130) reporting academic purposes and attributing a mean of 61% of their use to coursework, but student status did not predict which purpose dimension a person occupied. Being a student meant using LLMs more, not using them only for school — a corrective to [[framing-ai-use-for-students|framings that treat student AI use as an academic story]], since most reported use in this [[higher-ed|higher-education]]-age sample fell outside coursework.
+The contribution is measurement as much as description. Rather than asking how often young adults open a [[conversational-ai|chatbot]], the authors built a relative intensity index from three self-reported components — sessions per day, days per week, and session duration — and paired it with counts of services, device-interface combinations, and purposes. That design exposes what frequency hides: the 1.3-hour mean session sits above the 0.5-hour median, so a few very long sessions inflate the average. Students were heavy users, with 94.6% (123/130) reporting academic purposes and attributing a mean of 61% of their use to coursework, but student status did not predict which purpose dimension a person occupied. Being a student meant using LLMs more, not using them only for school — a corrective to [[framing-ai-use-for-students|framings that treat student AI use as an academic story]], since most reported use in this [[higher-ed|higher-education]]-age sample fell outside coursework.
 
 ## Two repertoires inside one practice
 
@@ -62,7 +62,7 @@ The sharpest methodological argument concerns the outcome variable itself. A sin
 - **Instructors.** Ask students to separate what a tool does for their own work from what they believe it does to the field, the environment, and the institutions building it; treat "useful to me, harmful to society" as a reasoned position, not confusion.
 - **Instructors.** Assume personal and academic use share one conversation. With 33.77% of users reporting emotional, mental health, or social support purposes, do not build support routing that requires a student to announce a mental health context before receiving it.
 - **Administrators.** Measure adoption with intensity, breadth, and purpose together; a single frequency figure would have misdescribed this sample, where the median session lasted 0.5 hours against a mean of 1.3.
-- **Faculty developers.** Build AI literacy around verification, not blanket warning; the most common concern in the reflections was that overreliance erodes the practice of checking.
+- **Faculty developers.** Build [[ai-literacy|AI literacy]] around verification, not blanket warning; the most common concern in the reflections was that overreliance erodes the practice of checking.
 - **Researchers.** Field separate items for personal usefulness and societal impact; a one-item rating cannot distinguish a judgment about study habits from a judgment about data-center water use.
 
 ## Limitations

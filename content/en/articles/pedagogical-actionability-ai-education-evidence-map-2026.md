@@ -1,7 +1,7 @@
 ---
 title: "Beyond Accuracy: A Systematic Evidence Map of Pedagogical Actionability in Predictive and Adaptive AI for Education"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-08T09:15:00-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 authors: ["Harshvardhan, M.", "Al-Ahmad, B.", "Ahmad, N.", "Liu, C.", "Aydeniz, M."]
 published: "2026-12-06"
@@ -29,7 +29,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Harshvardhan and colleagues (2026) map 83 papers — 71 primary empirical reports and 12 secondary syntheses — published between 2016 and 2025 on predictive and adaptive AI in education, and ask not how accurate those systems are but how far the reported evidence travels from a model output toward a learner. Each report is sorted against a six-level scale from description through prediction, recommendation, human decision support and closed-loop adaptation to educational outcome evaluation. Most of the literature stops early: 43 of the 71 reports do no more than predict, and only seven evaluate an educational or behavioral outcome. The shortfall follows a system's educational function rather than the recency of its methods, with every risk-prediction and knowledge-tracing report ending at estimation while recommendation, adaptation and [[feedback|feedback]] reach the upper levels.
+> **Synthesis:** Harshvardhan and colleagues (2026) map 83 papers — 71 primary empirical reports and 12 secondary syntheses — published between 2016 and 2025 on predictive and adaptive [[ai-education|AI in education]], and ask not how accurate those systems are but how far the reported evidence travels from a model output toward a learner. Each report is sorted against a six-level scale from description through prediction, recommendation, human decision support and closed-loop adaptation to educational outcome evaluation. Most of the literature stops early: 43 of the 71 reports do no more than predict, and only seven evaluate an educational or behavioral outcome. The shortfall follows a system's educational function rather than the recency of its methods, with every risk-prediction and knowledge-tracing report ending at estimation while recommendation, adaptation and [[feedback|feedback]] reach the upper levels.
 
 ## Key Findings
 1. **Prediction dominates the corpus.** Forty-three of 71 primary reports (60.6%) end at prediction, and a further 14 (19.7%) produce recommendations without evidence of operational use, leaving 80.3% below any stakeholder workflow.
@@ -46,7 +46,7 @@ Four Scopus exports produced 13,287 rows and 12,626 records after cross-query de
 
 The A0–A5 framework draws on [[formative-assessment]] research and closed-loop [[learning-analytics]], and it asks what a [[benchmark|benchmark score]] cannot answer: does the output reach an actor, and does anything change? It is separated from causal strength — an A5 code records that an outcome was measured, not that the intervention caused it, so each outcome report was appraised separately for assignment, comparator and sample.
 
-Coding was done by a large language model applying the rubric to full texts, with a written evidence statement for each decision and nine low-confidence records verified by hand. Two co-authors independently coded all 71 reports: exact agreement on 47 (66.2%), agreement within one level on 63 (88.7%), and Krippendorff's ordinal alpha of 0.59 among the three human raters, 0.62 with the model added as a fourth coder.
+Coding was done by a large language model applying the [[rubrics|rubric]] to full texts, with a written evidence statement for each decision and nine low-confidence records verified by hand. Two co-authors independently coded all 71 reports: exact agreement on 47 (66.2%), agreement within one level on 63 (88.7%), and Krippendorff's ordinal alpha of 0.59 among the three human raters, 0.62 with the model added as a fourth coder.
 
 ## The prediction-to-action gap
 
@@ -62,7 +62,7 @@ Actionability tracks the educational function of a system more closely than the 
 
 [[adaptive-learning|Adaptive learning]] and recommendation come closer to action because they must specify a response, yet their evaluations often substitute offline ranking metrics or simulated rewards for outcomes. Learning analytics and decision support sits in the middle, with six recommendation-level reports, two at decision support and one outcome evaluation among ten: access to data and use of data must be distinguished. Assessment and [[feedback]] is the smallest family at six reports yet shows the widest spread, including the only studies that delivered learner-facing feedback inside a live [[intelligent-tutoring|intelligent tutoring system]] and measured [[learning-gains]].
 
-The pedagogical reading is constrained on purpose. Timing support to what a learner cannot yet do alone draws on [[scaffolding]] theory, and the depth of the learner's response can be judged with the [[icap-framework|ICAP framework]], but neither accuracy nor an adaptive loop establishes that the support reached the learner.
+The [[pedagogy|pedagogical]] reading is constrained on purpose. Timing support to what a learner cannot yet do alone draws on [[scaffolding]] theory, and the depth of the learner's response can be judged with the [[icap-framework|ICAP framework]], but neither accuracy nor an adaptive loop establishes that the support reached the learner.
 
 ## Actionability debt and what a paper should declare
 
@@ -84,7 +84,7 @@ The framework also argues for keeping a human in the decision path where stakes 
 - Only seven of the 71 primary reports reach outcome evaluation, and that count is unstable across codings: three under the lower human codes, eleven under the higher ones.
 - Human agreement was moderate — 66.2% exact, Krippendorff's alpha 0.59, lower than the authors expected — and some papers straddled the boundaries between prediction, recommendation and deployment.
 - The search favored indexed English-language work, applied a ten-citation cutoff and venue tiers, and did not query LAK or EDM as separate venues.
-- Generative AI was excluded by design: the Scopus blocks held no terms for large language models, so the map describes the predictive and adaptive literature that preceded widespread LLM use.
+- Generative AI was excluded by design: the Scopus blocks held no terms for [[llm|large language models]], so the map describes the predictive and adaptive literature that preceded widespread LLM use.
 - Counting publications rather than systems may overstate the gap when a companion paper supplies the missing evidence.
 
 ## Citation

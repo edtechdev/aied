@@ -1,7 +1,7 @@
 ---
 title: "Towards a Cross-cultural Framework for Asymmetric Perceptions of Agentic AI in Education"
 created: "2026-12-08T03:13:53-05:00"
-updated: "2026-12-08T03:13:53-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 foundations: [agentic-ai, teacher-role]
 pedagogy: [student-ai-interaction]
@@ -27,7 +27,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Gupta, Raj, and Gupta argue that the same [[agentic-ai|agentic AI]] behavior can look like support to a learner and like an intrusion to a teacher. Their Cross-Cultural Asymmetric Perception Framework links three properties of artificial agency — interactivity, bounded autonomy, and adaptability — to role-specific perceptions, then places those perceptions inside cultural expectations about authority and self-regulation. The framework generates eight propositions but reports no data.
+> **Synthesis:** Gupta, Raj, and Gupta argue that the same [[agentic-ai|agentic AI]] behavior can look like support to a learner and like an intrusion to a [[teacher-role|teacher]]. Their Cross-Cultural Asymmetric Perception Framework links three properties of artificial agency — interactivity, bounded autonomy, and adaptability — to role-specific perceptions, then places those perceptions inside cultural expectations about authority and [[self-regulated-learning|self-regulation]]. The framework generates eight propositions but reports no data.
 
 ## Key Findings
 
@@ -48,9 +48,9 @@ The authors treat these as social properties as well as technical ones. Interact
 
 For a learner, interactivity can feel like personalized attention, especially when timely teacher feedback is scarce. A system that asks questions and sustains engagement may be experienced as a participant in the learning dialogue. For a teacher, the same behavior can occupy relational space the teacher has historically held, raising concern about losing the interpersonal centrality of the role.
 
-Bounded autonomy is the property most directly tied to authority. When an AI initiates an intervention, it makes an implicit claim that it has the standing to redirect or evaluate learning. Teachers may resist recommendations that appear to second-guess their pedagogical judgment even when the recommendation is technically accurate, because the act of initiative challenges professional standing. Learners' responses are proposed to vary with regulatory capacity: a learner with strong self-regulation may experience the same initiative as an autonomy threat, while a learner with weaker regulation may welcome it as scaffolding.
+Bounded autonomy is the property most directly tied to authority. When an AI initiates an intervention, it makes an implicit claim that it has the standing to redirect or evaluate learning. Teachers may resist recommendations that appear to second-guess their [[pedagogy|pedagogical]] judgment even when the recommendation is technically accurate, because the act of initiative challenges professional standing. Learners' responses are proposed to vary with regulatory capacity: a learner with strong self-regulation may experience the same initiative as an autonomy threat, while a learner with weaker regulation may welcome it as [[scaffolding]].
 
-Adaptability raises trust and dependency. A system that becomes progressively tailored to a learner may earn relational trust that exceeds its computational nature. That trust can support engagement, but it can also produce epistemic dependence. For teachers, adaptability can look like unpredictability: the system changes in ways the teacher cannot fully anticipate, and its interventions may interact with instruction without the teacher's guidance.
+Adaptability raises trust and dependency. A system that becomes progressively tailored to a learner may earn relational [[trust|trust]] that exceeds its computational nature. That trust can support engagement, but it can also produce epistemic dependence. For teachers, adaptability can look like unpredictability: the system changes in ways the teacher cannot fully anticipate, and its interventions may interact with instruction without the teacher's guidance.
 
 ## Culture as a second layer
 
@@ -62,11 +62,11 @@ Culturally variable regulatory orientations concern whether self-regulation is u
 
 ## The illustrative case and the propositions
 
-Indian higher education is used to hold the two layers together. The authors describe a system with elite institutions alongside resource-constrained colleges, and a cultural emphasis on teacher authority alongside the learner-centered aims of the National Education Policy 2020. The tension is presented as theoretically productive: a teacher may read agentic AI as support for the policy's inquiry-oriented vision or as a further erosion of the authority their formation and institution have conferred.
+Indian [[higher-ed|higher education]] is used to hold the two layers together. The authors describe a system with elite institutions alongside resource-constrained colleges, and a cultural emphasis on teacher authority alongside the learner-centered aims of the National Education Policy 2020. The tension is presented as theoretically productive: a teacher may read agentic AI as support for the policy's inquiry-oriented vision or as a further erosion of the authority their formation and institution have conferred.
 
-The framework yields four perceptual outcome categories: perceived partnership, perceived displacement, perceived autonomy support, and perceived dependency. It then states eight propositions relating role, agentic property, cultural context, and outcome. For example, teachers are predicted to perceive AI interactivity as erosion of relational centrality while learners perceive it as personalized social presence; the asymmetry in perceptions of bounded autonomy is predicted to be greater in high power distance contexts.
+The framework yields four perceptual outcome categories: perceived partnership, perceived displacement, perceived autonomy support, and perceived dependency. It then states eight propositions relating role, agentic property, cultural context, and outcome. For example, teachers are predicted to perceive AI interactivity as erosion of relational centrality while learners perceive it as personalized [[community-of-inquiry|social presence]]; the asymmetry in perceptions of bounded autonomy is predicted to be greater in high power distance contexts.
 
-None of the propositions is tested. The paper reports no survey, experiment, or comparative case data. Its contribution is the framework and the research agenda: longitudinal designs to capture how perceptions change with familiarity, cross-cultural comparisons that sample high and low power distance contexts, process-level measures such as interaction logs and think-aloud protocols, and designs that distinguish agentic participation from reactive assistance.
+None of the propositions is tested. The paper reports no survey, experiment, or comparative case data. Its contribution is the framework and the research agenda: [[longitudinal-research|longitudinal]] designs to capture how perceptions change with familiarity, cross-cultural comparisons that sample high and low power distance contexts, process-level measures such as interaction logs and think-aloud protocols, and designs that distinguish agentic participation from reactive assistance.
 
 ## What this means for practice
 

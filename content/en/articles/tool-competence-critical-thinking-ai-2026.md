@@ -1,7 +1,7 @@
 ---
 title: "Tool Competence and Judgement -- Critical Thinking as an Educational Goal in the Age of AI"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-08T09:15:00-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 authors: ["Kunkel, J."]
 published: "2026-11"
@@ -36,9 +36,9 @@ source_depth: full text
 1. **The thesis is a contrast between two educational aims.** Isolated application training produces consumers, while questioning competence, critical thinking, judgment, common sense, and responsibility produce shapers who can judge whether a result is worth anything.
 2. **Technology shifts competences rather than deleting them.** Navigation replaced map reading with route checking, calculators replaced arithmetic with estimation, and text tools replace formulation with source checking and authorship, each carrying a new failure mode.
 3. **Four capacities are defined separately and used separately.** Judgment decides under uncertainty, critical thinking examines assumptions methodically, questioning competence makes a problem workable, and common sense tests orders of magnitude and consequences.
-4. **The sharpest delegation risk runs through experimental design.** When a model proposes designs, doctoral researchers and postdocs see less of the reasoning they must learn, and human-in-the-loop oversight becomes a formality.
+4. **The sharpest delegation risk runs through experimental design.** When a model proposes designs, doctoral researchers and postdocs see less of the reasoning they must learn, and [[human-in-the-loop-ai|human-in-the-loop]] oversight becomes a formality.
 5. **Assessment should separate the outcome from its evidence format.** Product evidence is paired with drafts, defense, reproduction audits, and portfolios, and accessibility becomes a design principle rather than a retrospective adjustment.
-6. **Institutions lag behind their students.** Only 15% of surveyed teaching-support units reported an institutional AI strategy and 43% an adapted examination regulation, while economics and law students used AI daily and rated the offerings at 3.3 out of 5.
+6. **Institutions lag behind their students.** Only 15% of surveyed teaching-support units reported an institutional AI strategy and 43% an adapted examination regulation, while economics and [[legal-education|law students]] used AI daily and rated the offerings at 3.3 out of 5.
 
 ## Competence shifts, it does not vanish
 
@@ -54,21 +54,21 @@ The teaching consequences are worked out through constructive alignment. A learn
 
 ## The institution and the cost of inaction
 
-Practice lags use. In a CHE survey of 28,584 students at 194 German and eight Austrian institutions, 47% of economics and law students used AI daily, four out of five at least weekly, and they rated their institutions' AI competence offerings at 3.3 out of 5; 70% wanted clear rules. The HFD KI Monitor, drawing on 93 teaching-support units, found 15% reporting an institutional AI strategy, 97% engaged with examinations, and 43% with an adapted examination regulation. A chatbot license is not a policy: [[governance|governance]] has to connect curricula, examination law, [[academic-integrity|integrity rules]], staff development, and infrastructure, and the AI Act treats systems that assess learning outcomes as high-risk. Against provider dependence he sets technological sovereignty: operating, adapting, and if necessary replacing a service. Against prohibition, which only pushes use into [[shadow-ai|unreported practice]], he sets a code of conduct and a regulation with consequences. Three scenarios frame the choice -- minimal adaptation, transformation, disappearance -- and he judges transformation most plausible over a five-to-ten-year horizon, with provider dependence as a cross-cutting risk. The critical objections get room: Purser's charge that partnerships carry budget cuts and recast teaching as an efficiency problem; the unreliability of [[ai-detection|AI detectors]], tested on twelve public and two commercial tools; and Richardson's point that blaming AI for the loss of critical thinking is a weak defense for institutions that never measured it.
+Practice lags use. In a CHE survey of 28,584 students at 194 German and eight Austrian institutions, 47% of economics and law students used AI daily, four out of five at least weekly, and they rated their institutions' AI competence offerings at 3.3 out of 5; 70% wanted clear rules. The HFD KI Monitor, drawing on 93 teaching-support units, found 15% reporting an institutional AI strategy, 97% engaged with examinations, and 43% with an adapted examination regulation. A [[conversational-ai|chatbot]] license is not a policy: [[governance|governance]] has to connect curricula, examination law, [[academic-integrity|integrity rules]], [[educational-development|staff development]], and infrastructure, and the AI Act treats systems that assess learning outcomes as high-risk. Against provider dependence he sets technological sovereignty: operating, adapting, and if necessary replacing a service. Against prohibition, which only pushes use into [[shadow-ai|unreported practice]], he sets a code of conduct and a regulation with consequences. Three scenarios frame the choice -- minimal adaptation, transformation, disappearance -- and he judges transformation most plausible over a five-to-ten-year horizon, with provider dependence as a cross-cutting risk. The critical objections get room: Purser's charge that partnerships carry budget cuts and recast teaching as an efficiency problem; the unreliability of [[ai-detection|AI detectors]], tested on twelve public and two commercial tools; and Richardson's point that blaming AI for the loss of critical thinking is a weak defense for institutions that never measured it.
 
 ## What this means for practice
 
 - **Instructors.** Write the learning outcome as what a student can do with a source, dataset, or design, then choose the evidence format afterwards; do not let an examination format quietly become the outcome.
 - **Instructors.** Require students to document tool choice -- model, version, assumptions -- and to defend one discarded alternative, so that checking leaves a trace.
 - **Administrators.** Put permitted tools, disclosure rules, standard alternatives, and appeal routes into the examination regulation, and budget the assessment load that process evidence creates.
-- **Faculty developers.** Build [[ai-literacy|AI literacy]] -- data literacy, model limits, copyright, bias -- into existing modules through disciplinary cases, and credit coaching and portfolio assessment against teaching load.
+- **Faculty developers.** Build [[ai-literacy|AI literacy]] -- data literacy, model limits, copyright, bias -- into existing modules through disciplinary cases, and credit coaching and [[eportfolio|portfolio assessment]] against teaching load.
 - **Researchers.** Protect the design conversation where judgment forms: have doctoral researchers document and defend design decisions even when a model proposed them.
 
 ## Limitations
 
-- This is a single-author position paper: the empirical base is selective rather than a systematic review, and the recommendations are normative and untested.
+- This is a single-author position paper: the empirical base is selective rather than a [[meta-analysis-systematic-review|systematic review]], and the recommendations are normative and untested.
 - The figures come from heterogeneous sources the paper itself qualifies: the monitor of 93 teaching-support units is not representative of institutions, and the student survey covers only economics and law students.
-- The perspective is German public, research-intensive higher education; the author coordinates an AI service center whose infrastructure model the paper recommends.
+- The perspective is German public, research-intensive [[higher-ed|higher education]]; the author coordinates an AI service center whose infrastructure model the paper recommends.
 - Judgment is only indirectly measurable, and the proposed formats -- reproduction audits, defense, portfolios -- come without validation or inter-rater data.
 - The three scenarios and the five-to-ten-year forecast are explicitly figures of thought bound to three stated assumptions; the paper reports no indicator data.
 - Drafting was assisted by DeepSeek V4.1, as the acknowledgments disclose; selection and responsibility remain with the author.

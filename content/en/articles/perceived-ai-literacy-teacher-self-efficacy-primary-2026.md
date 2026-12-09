@@ -1,7 +1,7 @@
 ---
 title: "Beyond Acceptance: Perceived AI Literacy and Teacher Self-Efficacy—Toward Developmentally Responsible AI Integration in Primary Education"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-08T09:15:00-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 authors: ["Stifano, C.", "Torre, S.", "Ligorio, M. B.", "Centrone, M.", "Lillo, L. S.", "Silletti, F.", "Semeraro, C.", "Cassibba, R.", "Coppola, G.", "Musso, P."]
 published: "2026-12-05"
@@ -43,7 +43,7 @@ source_depth: full text
 
 ## What the study measured
 
-The study ran in May 2026 across six primary schools in Apulia, southern Italy, recruited through master's students on teaching placement there. The [[mixed-methods-research|mixed-methods design]] kept the two strands independent: an online questionnaire drew 104 responses, of which 11 were dropped for missing scale scores, leaving 93 teachers, while nine teachers were purposively selected from 27 volunteers for roughly 30-minute interviews. The quantitative sample was 98.9% women, averaged 48.09 years old, and split into classroom teachers (66.7%) and special education support teachers (33.3%). Interviews were analyzed with reflexive thematic analysis, yielding seven themes; no intercoder reliability was computed, by design.
+The study ran in May 2026 across six primary schools in Apulia, southern Italy, recruited through master's students on teaching placement there. The [[mixed-methods-research|mixed-methods design]] kept the two strands independent: an online questionnaire drew 104 responses, of which 11 were dropped for missing scale scores, leaving 93 teachers, while nine teachers were purposively selected from 27 volunteers for roughly 30-minute interviews. The [[quantitative-research|quantitative]] sample was 98.9% women, averaged 48.09 years old, and split into classroom teachers (66.7%) and special education support teachers (33.3%). Interviews were analyzed with reflexive thematic analysis, yielding seven themes; no intercoder reliability was computed, by design.
 
 All quantitative measures were [[self-report-measures|self-report]]: the GAAIS for attitudes, the TAAI for acceptance, the short Meta AI Literacy Scale rated 0–10, and an Italian teacher self-efficacy scale (10 items, four-point). Because the ten-item literacy composite contains AI self-efficacy items that sit conceptually next to teacher self-efficacy, the authors used the four-item AI literacy subscale as the primary predictor and treated the composite as supplementary. The focal correlation is therefore not inflated by an efficacy component, but it is still a perception measured by questionnaire. Structural validity of the Italian adaptations was not independently examined in this sample.
 
@@ -61,14 +61,14 @@ Teachers described that mediation as work they could not hand over. They named t
 
 ## Developmentally responsible integration as a lens
 
-The authors' framing contribution is a claim about what primary education adds to the usual competence story. At this stage children are still learning to monitor their own understanding, weigh the credibility of sources, and sit with uncertainty, and generative output arrives fluent and apparently authoritative. The proposed lens therefore treats output verification, contextual adaptation, preservation of children's [[agency|cognitive participation]], and relational attunement as the conditions under which AI can support development rather than bypass it.
+The authors' framing contribution is a claim about what [[primary-education|primary education]] adds to the usual competence story. At this stage children are still learning to monitor their own understanding, weigh the credibility of sources, and sit with uncertainty, and generative output arrives fluent and apparently authoritative. The proposed lens therefore treats output verification, contextual adaptation, preservation of children's cognitive participation, and relational attunement as the conditions under which AI can support development rather than bypass it.
 
 The status of that framework matters. The authors present it as an interpretive lens, not a validated construct, and state that its operationalization and empirical testing remain future work. It works here as vocabulary for the interview themes, not as a finding. Whether the four conditions predict better practice or fewer delegation harms is untested here, and the survey could not observe classrooms at all.
 
 ## What this means for practice
 
 - **Instructors.** Judge your own AI use by what it leaves you deciding, not by how much time it saves. The teachers in this sample kept selection, adaptation, and verification for themselves, and that is the posture the evidence supports.
-- **Faculty developers.** Build professional learning around pedagogical judgment — when a use is warranted, for which children, under what conditions it should be avoided — rather than around tool tours. Raising perceived literacy without raising critical scrutiny would miss the point.
+- **Faculty developers.** Build professional learning around [[pedagogy|pedagogical]] judgment — when a use is warranted, for which children, under what conditions it should be avoided — rather than around tool tours. Raising perceived literacy without raising critical scrutiny would miss the point.
 - **Administrators.** Write guidance that distinguishes teacher-facing uses from child-facing ones. Nearly half of these teachers reported no school rules and another third did not know whether rules existed, leaving responsibility to default to individuals.
 - **Researchers.** Replace perceived literacy with performance tasks and follow teachers longitudinally. Until someone shows that literacy gains precede efficacy gains, the causal story in this paper is a hypothesis.
 
@@ -77,7 +77,7 @@ The status of that framework matters. The authors present it as an interpretive 
 - The quantitative sample is 93 volunteers from six schools in one southern Italian region, 98.9% women, with no nonresponse information, so the response rate could not be calculated and nonresponse bias could not be assessed.
 - Both strands were collected at a single time point, and the literacy–efficacy association is nondirectional; the authors state plainly that it may partly reflect shared method variance.
 - Perceived AI literacy was self-reported on the MAILS-short adaptation, which was not independently validated structurally in this sample and is not a measure of demonstrated competence.
-- The survey gave no definition of AI and did not distinguish generative AI from other applications, so respondents may have interpreted the term differently.
+- The survey gave no definition of AI and did not distinguish [[generative-ai|generative AI]] from other applications, so respondents may have interpreted the term differently.
 - The nine interviewees were purposively selected for contrasting profiles, so themes describe patterned meanings in that corpus, not the prevalence of views among primary teachers.
 - Interview and survey data were never linked at the individual level; integration stayed at the aggregate level.
 

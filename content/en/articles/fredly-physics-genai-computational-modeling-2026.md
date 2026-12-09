@@ -1,7 +1,7 @@
 ---
 title: "How undergraduate physics students use generative AI for computational modeling"
 created: "2026-12-08T23:10:00-05:00"
-updated: "2026-12-08T23:10:00-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 published: "2026-12-07"
 authors: ["Karl Henrik Fredly", "Benjamin M. Zwickl", "Tor Ole B. Odden"]
@@ -35,7 +35,7 @@ verified: [citation, numbers]
 ## Key Findings
 
 1. **GenAI reached every stage of the modeling cycle, but not evenly.** Students commonly used it for planning, implementing, optimizing and debugging code, and inspection of AI-generated code became a practice of its own; validating results and collecting data were left to the students as before.
-2. **Debugging was the most common use of all.** Every student who used genAI debugged with it, and about half routinely pasted the code and an error into the chatbot and asked for a fix.
+2. **Debugging was the most common use of all.** Every student who used genAI debugged with it, and about half routinely pasted the code and an error into the [[conversational-ai|chatbot]] and asked for a fix.
 3. **Small, well-understood steps worked; wholesale delegation did not.** The nine students who felt they used genAI most effectively used it on specific parts of a model they already understood. The seven who offloaded large coding tasks got code with major errors, and three of them never understood it.
 4. **Code inspection was mostly visual.** All students who generated code inspected it, but the usual test was whether it "looked right" rather than close reading, and five students shipped code they did not fully understand.
 5. **Debugging shortcuts were widespread.** Twelve of the 19 students described using genAI to skip the work of diagnosing an error themselves, a trade-off several of them named as a lost chance to learn.
@@ -44,7 +44,7 @@ verified: [citation, numbers]
 
 ## The course, the assignment, and who was interviewed
 
-The site is a third-semester electromagnetism course at the University of Oslo, where programming is woven through the physics bachelor's program from the first semester. The assignment that generated the data was a computational essay: a notebook document that interleaves narrative, equations and executable code to make one argument about a physical system. It is open-ended — students choose the system and must use modeling relevant to electromagnetism — and the course supplies example essays, many of which simulate phenomena outside the taught curriculum. Students could work alone or in pairs and presented their results to peers and instructors. The assignment was mandatory, graded pass or fail, and did not count toward the final grade; the course's two summative examinations were closed-book and in person, one of them programming-heavy.
+The site is a third-semester electromagnetism course at the University of Oslo, where programming is woven through the physics [[undergraduate-education|bachelor]]'s program from the first semester. The assignment that generated the data was a computational essay: a notebook document that interleaves narrative, equations and executable code to make one argument about a physical system. It is open-ended — students choose the system and must use modeling relevant to electromagnetism — and the course supplies example essays, many of which simulate phenomena outside the taught [[curriculum-design|curriculum]]. Students could work alone or in pairs and presented their results to peers and instructors. The assignment was mandatory, graded pass or fail, and did not count toward the final grade; the course's two summative examinations were closed-book and in person, one of them programming-heavy.
 
 The authors collected 40 essays, anonymized them, and recruited 19 students across 13 groups for interviews of roughly an hour, of whom 4 were women and 15 men. Twelve of the 13 groups reported using genAI, and all of those used the university-licensed ChatGPT-4o; three also used Claude, and individual students mentioned Perplexity and GitHub Copilot. Seven groups supplied chat logs, which the authors used to check self-reports against actual conversations. Data were collected in the fall semester of 2024. The assignment description encouraged genAI use but asked students to take a critical view of the output and to discuss how the model had influenced their work, so use was permitted rather than hidden.
 
@@ -52,7 +52,7 @@ The authors collected 40 essays, anonymized them, and recruited 19 students acro
 
 Planning changed first, and mixedly. Only three students asked genAI to generate ideas, and all discarded them, but ten turned to it once they had an idea and needed to make it numerically tractable at the right level of complexity. Students generally found this helpful for getting started, including when the suggestion was wrong: one described a wrong answer as a useful starting point because it "makes me think of something." Students who leaned on it too hard at this stage tended to end up with models they could not explain, and one described building up a model with the chatbot until "I couldn't even explain the code that I had now created."
 
-Implementation split cleanly along the line of understanding. Students who kept requests to specific, already-understood pieces — finding a list value closest to a target, converting a loop, adding a dimension to a working simulation, producing a particular plot — got usable code. Students who handed over a thousand-line translation or a 3D visualization got code with major errors. Two groups used genAI to optimize a deliberately inefficient Poisson solver supplied by the course, and the model produced vectorization and just-in-time compilation that a third-semester student would not normally reach. One of those students judged it acceptable because the model was not writing the model for them, only making it faster.
+Implementation split cleanly along the line of understanding. Students who kept requests to specific, already-understood pieces — finding a list value closest to a target, converting a loop, adding a dimension to a working simulation, producing a particular plot — got usable code. Students who handed over a thousand-line translation or a 3D [[visualization]] got code with major errors. Two groups used genAI to optimize a deliberately inefficient Poisson solver supplied by the course, and the model produced vectorization and just-in-time compilation that a third-semester student would not normally reach. One of those students judged it acceptable because the model was not writing the model for them, only making it faster.
 
 [[cognitive-offloading|Offloading]] was most visible in [[problem-solving|problem solving]] under time pressure. Debugging was the single most common use: around half of the students routinely handed over code and error message for a fix. When the fault was physical — a missing field, a wrong method — the chatbot often did not resolve it and instead added more, which one student described as brute-forcing the code into working. Students who debugged best had a hypothesis before they asked. Those who did not learned less: the authors count 12 of 19 taking shortcuts, and note that even students who valued learning spent only a handful of minutes on a problem before turning to the model.
 
@@ -73,10 +73,10 @@ The constructive conclusion is about [[agency|agency]]. The assignment still pro
 
 ## Limitations
 
-- **Retrospective self-report.** The data are interviews about work already finished, with chat logs available for only seven groups, so moment-to-moment decisions are reconstructed rather than observed.
+- **Retrospective [[self-report-measures|self-report]].** The data are interviews about work already finished, with chat logs available for only seven groups, so moment-to-moment decisions are reconstructed rather than observed.
 - **Tool vintage.** Data were collected in fall 2024 with ChatGPT-4o, before the agentic tooling that followed, so the division of labor students described may already be dated.
 - **Selected sample.** Nineteen students from one course who knew the interviews concerned genAI, and 4 of them were women; students who avoided the tool or leaned on it heavily may be underrepresented.
-- **No outcome measures.** The study documents reported use and practice, not learning gains, and its claims about lost learning rest on students' own retrospective judgments.
+- **No outcome measures.** The study documents reported use and practice, not [[learning-gains|learning gains]], and its claims about lost learning rest on students' own retrospective judgments.
 - **Favorable local conditions.** Pass-fail grading, low tuition and little stigma around retaking courses in Norway may have supported the moderation students described, and those conditions are not universal.
 
 ## Citation

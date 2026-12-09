@@ -1,7 +1,7 @@
 ---
 title: "DeepEdu-F: A Framework for Efficient and Scalable Agentic LLMs in Vietnamese Education"
 created: "2026-12-08T03:13:53-05:00"
-updated: "2026-12-08T03:13:53-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 foundations: [agentic-ai]
 technology: [intelligent-tutoring, llm]
@@ -23,11 +23,11 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Nguyen and colleagues describe DeepEdu-F, a two-part framework for running a Vietnamese [[intelligent-tutoring|AI tutor]] on local hardware. One part makes long tutoring sessions faster by selecting a small set of cached context entries once per turn; the other improves an agent's guidance by curating a verified playbook instead of retraining the model. The benchmarks show speed and task-accuracy gains, but the paper does not report student learning outcomes or a classroom deployment.
+> **Synthesis:** Nguyen and colleagues describe DeepEdu-F, a two-part framework for running a Vietnamese [[intelligent-tutoring|AI tutor]] on local hardware. One part makes long tutoring sessions faster by selecting a small set of cached context entries once per turn; the other improves an agent's guidance by curating a verified playbook instead of retraining the model. The [[benchmark|benchmarks]] show speed and task-accuracy gains, but the paper does not report student learning outcomes or a classroom deployment.
 
 ## Key Findings
 
-1. **Data sovereignty and curriculum grounding rule out a generic cloud assistant.** Student records sent to foreign servers conflict with Vietnam's data-localization rules, and models trained mainly on English and Western material are not organized around the Vietnamese textbook curriculum.
+1. **Data sovereignty and [[curriculum-design|curriculum]] grounding rule out a generic cloud assistant.** Student records sent to foreign servers conflict with Vietnam's data-localization rules, and models trained mainly on English and Western material are not organized around the Vietnamese textbook curriculum.
 2. **Long tutoring sessions are dominated by decoding, not prefill.** Once prefix caching removes the cost of reprocessing the prompt, reading a growing key-value cache becomes the bottleneck.
 3. **Selecting cache entries once per turn preserves the full context for later questions.** The LastSet method keeps the complete cache in memory, chooses a small set for the current turn, and selects again when the next question arrives.
 4. **The speed gain grows with context length.** LastSet decoded up to 3.1 times faster than dense decoding at a 256k-token context and stayed within about two accuracy points of full attention on the reported benchmarks.
@@ -38,7 +38,7 @@ source_depth: full text
 
 The paper starts from two constraints. First, educational records contain sensitive personal information, and sending them to foreign servers conflicts with data-localization requirements such as Vietnam's Decree 53. A university or school may therefore need to self-host an open model on its own infrastructure. Second, a general model is not grounded in the Vietnamese textbook curriculum, so it can hallucinate on local content or answer from a different curriculum altogether.
 
-Self-hosting creates two costs that quantization alone does not remove. A tutoring session revisits the same long material every turn, so once prefix caching removes the prefill cost, decoding over a growing key-value cache dominates response time. And grounding the tutor in local knowledge by fine-tuning is expensive to repeat whenever that knowledge changes.
+Self-hosting creates two costs that quantization alone does not remove. A tutoring session revisits the same long material every turn, so once prefix caching removes the prefill cost, decoding over a growing key-value cache dominates response time. And grounding the tutor in local knowledge by [[llm-training-and-fine-tuning|fine-tuning]] is expensive to repeat whenever that knowledge changes.
 
 ## LastSet: choosing context once per turn
 
@@ -56,7 +56,7 @@ The evaluation is an ablation on agentic reasoning benchmarks. On Formula, REPAI
 
 ## What the evaluation does and does not show
 
-The benchmarks are standard long-context and agentic-reasoning tests, not Vietnamese classroom tasks. Formula and FiNER are financial and numerical reasoning datasets; AppWorld is an interactive agent benchmark. The paper does not report a study with Vietnamese students, teachers, or textbook materials, and it does not measure learning gains, motivation, or trust.
+The benchmarks are standard long-context and agentic-reasoning tests, not Vietnamese classroom tasks. Formula and FiNER are financial and numerical reasoning datasets; AppWorld is an interactive agent benchmark. The paper does not report a study with Vietnamese students, teachers, or textbook materials, and it does not measure [[learning-gains|learning gains]], motivation, or trust.
 
 The efficiency results are also hardware-specific: one H100 80 GB GPU, one model family, and a particular serving engine. The authors compare against sparse-decoding baselines at the same token budget, which is the right comparison for the method, but the results do not establish that the same speedup holds on consumer hardware or across languages. The data-sovereignty argument is a design rationale, not an evaluation of a deployment.
 
@@ -66,7 +66,7 @@ The curriculum-grounding claim is similarly architectural. REPAIR curates a play
 
 - **Software developers.** Treat the context cache as a first-class serving constraint. If a tutoring session revisits long material, selecting a small set once per turn can be more useful than scoring the cache at every decode step.
 - **Instructional designers.** Ask what the tutor is grounded in before asking how fluent it is. A model that answers in Vietnamese is not necessarily aligned to the national curriculum.
-- **Administrators.** Data localization is a procurement requirement, not only a technical preference. A self-hosted model changes the infrastructure and privacy conversation.
+- **Administrators.** Data localization is a procurement requirement, not only a technical preference. A self-hosted model changes the infrastructure and [[privacy|privacy]] conversation.
 - **Researchers.** The next evaluation should use local curriculum content and student outcomes. Benchmark accuracy on financial reasoning or agent tasks is evidence about the serving stack, not about learning.
 
 ## Limitations

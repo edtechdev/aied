@@ -1,7 +1,7 @@
 ---
 title: "Exploring the Factors Influencing Artificial Intelligence Adoption among Gen Z University Students: the Role of Self-Efficacy and Perceived Trust"
 created: "2026-12-08T04:41:49-05:00"
-updated: "2026-12-08T04:41:49-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 pedagogy: [self-efficacy]
 technology: [technology-acceptance-model, generative-ai]
@@ -33,11 +33,11 @@ source_depth: full text
 4. **Gender did not moderate the model.** Multigroup comparisons found no differences between male and female students on the tested paths.
 5. **Course major moderated two paths.** Performance expectancy and trust predicted intention more strongly for non-engineering students than for engineering students; the difference for self-efficacy was not statistically reliable.
 6. **Experience-group differences were reported but inconsistently tested.** The paper describes experience as moderating every tested relationship, yet several group-difference p-values in its own table are above conventional thresholds, so that claim should be read cautiously.
-7. **The authors recommend reducing the efficacy burden and building trust.** Their implications focus on data security, privacy, inclusive support, and a usable experience rather than on persuasion through peers.
+7. **The authors recommend reducing the efficacy burden and building trust.** Their implications focus on data security, [[privacy|privacy]], [[inclusive-learning|inclusive support]], and a usable experience rather than on persuasion through peers.
 
 ## What the study did
 
-The sample was 349 students from Malaysian universities, recruited through purposive sampling in two cohorts: 203 in the fourth quarter of 2024 and 146 in the second quarter of 2025. All had prior experience using AI; students with no experience were excluded. The group was 59.0% male, 53.6% engineering, and 60.5% had used AI for more than a year.
+The sample was 349 students from Malaysian [[higher-ed|universities]], recruited through purposive sampling in two cohorts: 203 in the fourth quarter of 2024 and 146 in the second quarter of 2025. All had prior experience using AI; students with no experience were excluded. The group was 59.0% male, 53.6% engineering, and 60.5% had used AI for more than a year.
 
 The instrument adapted 28 items across eight constructs: performance expectancy, effort expectancy, social influence, behavioral intention, use behavior, self-efficacy, and perceived trust. The authors used covariance-based structural equation modeling and multigroup analysis for gender, course major, and experience. Facilitating conditions were dropped because they did not fit the model, leaving an extended UTAUT rather than the full four-construct version.
 
@@ -60,7 +60,7 @@ The multigroup results were mixed. Gender produced no significant differences on
 
 - The design is cross-sectional, so the paths are associations, not causal effects; the authors cannot rule out reverse causation or unmeasured confounding.
 - The sample is purposive, limited to Malaysian university students with prior AI experience, and overrepresents engineering students and men; the findings may not generalize to beginners or other countries.
-- All measures are self-report, and the model leaves 24.9% of the variance in intention unexplained; facilitating conditions were omitted after fit problems.
+- All measures are [[self-report-measures|self-report]], and the model leaves 24.9% of the variance in intention unexplained; facilitating conditions were omitted after fit problems.
 - The experience moderation claim is weaker than the narrative: the reported group-difference p-values do not all reach conventional significance.
 
 ## Citation

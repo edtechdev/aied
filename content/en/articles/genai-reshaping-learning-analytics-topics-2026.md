@@ -1,7 +1,7 @@
 ---
 title: "Is Generative AI Reshaping Research Topics? Evidence from Fifteen Years of Learning Analytics"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-08T09:15:00-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 authors: ["Harish, A.", "Borchers, C."]
 published: "2026"
@@ -38,7 +38,7 @@ source_depth: full text
 
 ## Fifteen years of rising AI vocabulary
 
-AI entered learning analytics well before chatbots did, through prediction, [[automated-assessment|automated assessment]], and [[adaptive-learning|adaptive systems]]. The measure of that presence is deliberately literal: the standalone token “AI” and the exact phrase “artificial intelligence,” counted across the full text of 935 LAK papers, 6,937,091 words in all. That yields 4,006 explicit mentions in 475 papers, 50.8% of the LAK corpus.
+AI entered learning analytics well before [[conversational-ai|chatbots]] did, through prediction, [[automated-assessment|automated assessment]], and [[adaptive-learning|adaptive systems]]. The measure of that presence is deliberately literal: the standalone token “AI” and the exact phrase “artificial intelligence,” counted across the full text of 935 LAK papers, 6,937,091 words in all. That yields 4,006 explicit mentions in 475 papers, 50.8% of the LAK corpus.
 
 Density was 0.61 mentions per 10,000 words in 2011, stayed below 1.0 through 2018, and then rose to 1.76 in 2019 and 3.11 in 2021. It reached 8.49 in 2022, fell to 3.55 in 2023, then climbed to 12.55 in 2024 and 20.35 in 2025, roughly 33.4 times its 2011 level. Raw mentions rose from 8 to 1,751 across the same span, and because both measures are normalized by yearly word volume, the increase is not an artifact of more or longer papers.
 

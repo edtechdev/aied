@@ -1,7 +1,7 @@
 ---
 title: "Assessment of Pre-Service Teachers in Higher Education: Process-Product Evidence Under Generative AI"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-08T09:15:00-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 authors: ["Sun, S.", "Bai, S."]
 published: "2026"
@@ -27,7 +27,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Sun and Bai ask a validity question rather than a cheating question: when [[generative-ai|generative AI]] can produce a competent-looking lesson plan, does an instructor's score on the final plan still support a claim about a pre-service teacher's planning competence? In one postgraduate teacher-education course, they built a two-stage agent that scaffolded problem analysis and evaluated plans through guidance instead of complete outputs, then compared instructor scores with the worksheets and reflections the agent left behind. Most of the 60 students produced no complete process trail, and among four cases that solved the same problem, similar and even high scores rested on very different levels of documented reasoning. The study is a pilot with one course and four compared cases, so it demonstrates an evidentiary problem and a workable analytic lens rather than an effect.
+> **Synthesis:** Sun and Bai ask a validity question rather than a cheating question: when [[generative-ai|generative AI]] can produce a competent-looking lesson plan, does an instructor's score on the final plan still support a claim about a pre-service [[teacher-role|teacher]]'s planning competence? In one [[graduate-education|postgraduate]] teacher-education course, they built a two-stage agent that scaffolded problem analysis and evaluated plans through guidance instead of complete outputs, then compared instructor scores with the worksheets and reflections the agent left behind. Most of the 60 students produced no complete process trail, and among four cases that solved the same problem, similar and even high scores rested on very different levels of documented reasoning. The study is a pilot with one course and four compared cases, so it demonstrates an evidentiary problem and a workable analytic lens rather than an effect.
 
 ## Key Findings
 
@@ -36,11 +36,11 @@ source_depth: full text
 3. **The highest score had the largest gap.** The 97 case left a short process trail whose reflection asserted independent thinking without naming the decisions that improved the plan; the authors read this as missing corroboration, not misconduct.
 4. **A polished product can hide a weak analysis.** One case described decomposition broadly, omitted decision conditions from its algorithm, and introduced unrelated game mechanics at the evaluation stage, yet still received a score of 72.
 5. **Agent uptake fell sharply between stages.** Stage 1 drew 54 students across 133 recorded dialogue sessions and Stage 2 only 17 across 53, so voluntary use produced a thin, self-selected evidence base.
-6. **Several students worked tool-first.** Only six of the 17 two-stage students chose problems that clearly required the intended computational thinking practices; others selected a Scratch activity first and attached the vocabulary afterward.
+6. **Several students worked tool-first.** Only six of the 17 two-stage students chose problems that clearly required the intended [[computational-thinking|computational thinking]] practices; others selected a Scratch activity first and attached the vocabulary afterward.
 
 ## Why a polished lesson plan is not evidence of planning
 
-GenAI unsettles a familiar assumption in [[ai-education|AI education]]: that a polished submission represents the capability being judged. [[llm|Large language models]] can produce coherent, rubric-responsive lesson plans, so the difficulty is not confined to plagiarism or authorship. Under a [[assessment-validity|validity]] argument, a score supports an interpretation only when the observations behind it do, and if [[academic-integrity|academic integrity]] is treated as the whole problem, an [[assessment|assessment]] can be clean and still uninterpretable. Frameworks such as the Artificial Intelligence Assessment Scale set five levels of permitted AI use, but permission is not evidence. Planning is a chain of connected decisions about content, learners, strategies, sequencing, and evaluation, and pre-service teachers may not notice weak or incorrect suggestions without [[critical-ai-literacy|careful evaluation]]. A polished plan can therefore conceal exactly the reasoning a [[teacher-ai-competency|teacher AI competency]] course exists to build.
+GenAI unsettles a familiar assumption in [[ai-education|AI education]]: that a polished submission represents the capability being judged. [[llm|Large language models]] can produce coherent, rubric-responsive lesson plans, so the difficulty is not confined to plagiarism or authorship. Under a [[assessment-validity|validity]] argument, a score supports an interpretation only when the observations behind it do, and if [[academic-integrity|academic integrity]] is treated as the whole problem, an [[assessment|assessment]] can be clean and still uninterpretable. Frameworks such as the Artificial Intelligence Assessment Scale set five levels of permitted AI use, but permission is not evidence. Planning is a chain of connected decisions about content, learners, strategies, sequencing, and evaluation, and pre-service teachers may not notice weak or incorrect suggestions without careful evaluation. A polished plan can therefore conceal exactly the reasoning a [[teacher-ai-competency|teacher AI competency]] course exists to build.
 
 ## A two-stage agent built to leave a trace
 

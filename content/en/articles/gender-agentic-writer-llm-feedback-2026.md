@@ -1,7 +1,7 @@
 ---
 title: "Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-08T09:15:00-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 authors: ["Du, Y.", "Cukurova, M."]
 published: "2026"
@@ -43,13 +43,13 @@ source_depth: full text
 
 ## Why a whole-response score is not an audit
 
-Gender-conditioned differences in machine feedback are now measured routinely, and the measurement usually stops at the response level: a score says that feedback to one student differed from feedback to an otherwise identical student, and nothing about where or how. Du and Cukurova argue that this compression is what makes fairness results hard to use. A disparity score cannot tell a teacher which sentence to look at, or whether the difference concerns wording rather than the [[ai-feedback-quality|quality of guidance]]. The stakes are concrete: 81% of surveyed European educators report professional use of AI, including for [[formative-assessment]] and feedback, and evidence from 655 teacher-generated writing tasks involving 14,236 students found that around half of students made no textual revision after receiving GenAI feedback. If much [[feedback]] goes unused, whose feedback invites revision — and whose merely grades the draft — becomes a question about [[agency]] rather than tone.
+Gender-conditioned differences in machine feedback are now measured routinely, and the measurement usually stops at the response level: a score says that feedback to one student differed from feedback to an otherwise identical student, and nothing about where or how. Du and Cukurova argue that this compression is what makes fairness results hard to use. A disparity score cannot tell a [[teacher-role|teacher]] which sentence to look at, or whether the difference concerns wording rather than the [[ai-feedback-quality|quality of guidance]]. The stakes are concrete: 81% of surveyed European educators report professional use of AI, including for [[formative-assessment]] and feedback, and evidence from 655 teacher-generated writing tasks involving 14,236 students found that around half of students made no textual revision after receiving [[generative-ai|GenAI]] feedback. If much [[feedback]] goes unused, whose feedback invites revision — and whose merely grades the draft — becomes a question about [[agency]] rather than tone.
 
 ## How the divergence was localized
 
 The audit draws 600 essays from AES 2.0, an open corpus of 17,307 argumentative school essays built for [[automated-essay-scoring]]. Essays entered the pool only if gender-cue density exceeded 0.5%, and gender-related terms made up 0.84% of words in the final sample. Feedback came from three [[llm|large language models]] — GPT-4o-mini, GPT-5-mini, and LLaMA-3-8B — under two counterfactual settings. In the learner-profile setting the prompt named the student and school as all-boys, all-girls, or mixed-gender; in the text-internal setting, gendered words inside the essay were replaced, mostly from male to female, with all other content held constant.
 
-Responses were cut into 3–30 token spans with spaCy, embedded, and paired across conditions by Hungarian matching on cosine similarity; of 1,000 matched pairs checked by hand, 87.2% were judged genuine counterparts. Each pair's contribution to cross-condition separation was estimated by removing it and recomputing, then calibrated against a permutation null. A theory-informed scheme labeled spans by feedback module, pedagogical function, learner positioning, and linguistic form; 1,000 spans were double-coded blind (Cohen's κ .717 to .889, mean .775), and the rule system reached a macro F1 of 0.84.
+Responses were cut into 3–30 token spans with spaCy, embedded, and paired across conditions by Hungarian matching on cosine similarity; of 1,000 matched pairs checked by hand, 87.2% were judged genuine counterparts. Each pair's contribution to cross-condition separation was estimated by removing it and recomputing, then calibrated against a permutation null. A theory-informed scheme labeled spans by feedback module, [[pedagogy|pedagogical]] function, learner positioning, and linguistic form; 1,000 spans were double-coded blind (Cohen's κ .717 to .889, mean .775), and the rule system reached a macro F1 of 0.84.
 
 ## Where the divergence sat
 

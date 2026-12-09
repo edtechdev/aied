@@ -1,7 +1,7 @@
 ---
 title: "Psychological barriers and learner-centered design of AI-supported online learning"
 created: "2026-12-08T03:13:53-05:00"
-updated: "2026-12-08T03:13:53-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 pedagogy: [online-teaching-and-learning, self-regulated-learning]
 technology: [generative-ai, adaptive-learning]
@@ -27,16 +27,16 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Online learning transfers structure to the learner.** Without a timetable, a physically present teacher, and informal peer contact, learners must organize pacing, recover attention after interruptions, and interpret feedback with less immediate support.
-2. **The paper groups the difficulties into five areas.** They are motivation and self-regulation, cognition and attention, social relationships, feedback and self-efficacy, and contextual demands and perceived value.
-3. **Each barrier is paired with a design direction.** The proposals are adaptive guidance, support for resuming interrupted work, social-presence and collaboration support, intelligent formative feedback, and context-sensitive learning pathways.
+1. **Online learning transfers structure to the learner.** Without a timetable, a physically present [[teacher-role|teacher]], and informal peer contact, learners must organize pacing, recover attention after interruptions, and interpret feedback with less immediate support.
+2. **The paper groups the difficulties into five areas.** They are motivation and self-regulation, cognition and attention, social relationships, feedback and [[self-efficacy]], and contextual demands and perceived value.
+3. **Each barrier is paired with a design direction.** The proposals are adaptive guidance, support for resuming interrupted work, social-presence and collaboration support, intelligent formative feedback, and context-sensitive [[recommender-systems-and-learning-paths|learning pathways]].
 4. **Resumption support is the least developed idea in most online courses.** A short recap of the last point, the unresolved question, and the next step could reduce the cost of returning after an interruption, especially for adults studying around work and family.
 5. **The same support can become a burden.** Frequent prompts, opaque recommendations, automated replies that displace human contact, and data collection beyond what a task needs can undermine the autonomy the design is meant to support.
-6. **The framework has no outcome evidence.** It is a synthesis of existing theory and research, not a systematic review or an empirical test, and the authors present its relationships as proposals for later study.
+6. **The framework has no outcome evidence.** It is a synthesis of existing theory and research, not a [[meta-analysis-systematic-review|systematic review]] or an empirical test, and the authors present its relationships as proposals for later study.
 
 ## Five barriers in online study
 
-The first barrier is motivational and self-regulatory. Online learners decide when to return to a recorded lesson, how to allocate time, and whether their progress is adequate. Learners with established study strategies may use that freedom well, while others can fall behind through small postponements that accumulate. The authors connect this to [[self-regulated-learning|self-regulated learning]]: goal setting, time management, monitoring, effort regulation, and strategy adjustment.
+The first barrier is [[motivation|motivational]] and self-regulatory. Online learners decide when to return to a recorded lesson, how to allocate time, and whether their progress is adequate. Learners with established study strategies may use that freedom well, while others can fall behind through small postponements that accumulate. The authors connect this to [[self-regulated-learning|self-regulated learning]]: goal setting, time management, monitoring, effort regulation, and strategy adjustment.
 
 The second is cognitive and attentional. Working memory is limited, interfaces can add unnecessary load, and study interrupted by messages, household tasks, or work obligations requires the learner to reconstruct where they were. Replaying a video may reflect an attempt to recover a lost train of thought rather than unfamiliarity with the material.
 
@@ -56,11 +56,11 @@ Social-presence support would help learners find collaborators, prompt a stalled
 
 Intelligent formative feedback would identify recurring errors, offer graduated hints, and connect an activity to earlier work. Routine errors may be suitable for immediate automated explanation, while ambiguous reasoning or persistent frustration may require teacher involvement. The level of assistance should be adjustable so that detailed hints do not arrive before the learner has had a chance to think.
 
-Context-sensitive pathways would adjust task length and emphasis to the time and goals a learner has available, while keeping the required objectives clear. A ten-minute block might support a short review; a longer block might support problem solving. Progress records could connect completed work with the skills or goals the learner is pursuing.
+Context-sensitive pathways would adjust task length and emphasis to the time and goals a learner has available, while keeping the required objectives clear. A ten-minute block might support a short review; a longer block might support [[problem-solving|problem solving]]. Progress records could connect completed work with the skills or goals the learner is pursuing.
 
 ## Conditions that decide whether support helps
 
-The framework's proposals depend on learner control, teacher judgment, and responsible data use. Learners need to be able to question a recommendation, choose another strategy, or turn an assistance feature off. Teachers need enough information to interpret a signal: a missed assignment may reflect misunderstanding, competing responsibilities, or difficulty navigating the course, and the appropriate response differs.
+The framework's proposals depend on [[agency|learner control]], teacher judgment, and responsible data use. Learners need to be able to question a recommendation, choose another strategy, or turn an assistance feature off. Teachers need enough information to interpret a signal: a missed assignment may reflect misunderstanding, competing responsibilities, or difficulty navigating the course, and the appropriate response differs.
 
 The data question is part of the design, not a compliance add-on. Personalized guidance may draw on schedules, performance, preferences, and study behavior. The authors argue for collecting only what an intervention needs, explaining how recommendations are generated, and giving learners a way to understand and influence the use of their records. They also warn that activity metrics can be mistaken for learning, and that evaluation should include confidence, autonomy, trust, and regulation rather than only completion.
 
@@ -68,7 +68,7 @@ The data question is part of the design, not a compliance add-on. Personalized g
 
 This is a conceptual paper. The authors describe it as a synthesis of theory and research rather than a systematic review, and they did not collect learner data or test any of the design proposals. The five barrier categories and five design directions are analytical distinctions; real difficulties overlap, and a single intervention may affect several at once.
 
-The framework also concentrates on higher education, adult learning, and vocational training. Younger learners, different disciplines, and different cultural settings may need different forms of support. The next step is empirical: compare returning to an interrupted lesson with and without a resumption prompt, examine how learners use adaptive recommendations, and test whether feedback changes subsequent performance and confidence.
+The framework also concentrates on [[higher-ed|higher education]], [[adult-learning|adult learning]], and [[professional-training|vocational training]]. Younger learners, different disciplines, and different cultural settings may need different forms of support. The next step is empirical: compare returning to an interrupted lesson with and without a resumption prompt, examine how learners use adaptive recommendations, and test whether feedback changes subsequent performance and confidence.
 
 ## What this means for practice
 

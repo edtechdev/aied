@@ -1,7 +1,7 @@
 ---
 title: "AI Feedback Literacy Behavior Scale (AI-FLBS): Mapping Item-Level Network Structures Among University Students in Generative AI-Supported Learning"
 created: "2026-12-08T23:15:00-05:00"
-updated: "2026-12-08T23:15:00-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 published: "2026"
 authors: ["Gwo-Jen Hwang", "Zhiqiang Ma", "Yun-Fang Tu"]
@@ -65,9 +65,9 @@ The practical translation is narrow, and the authors keep it narrow. Credibility
 ## What this means for practice
 
 - **Instructors.** Make judgment and probing explicit tasks rather than assumed habits: require students to check a specific AI claim against a named source, then bring the disagreement back to the model and report what changed.
-- **Curriculum designers.** Separate the four behaviors in assignment design and in rubrics, so that asking, judging, using and questioning are each visible and each can be practiced; a task that only rewards a revised draft measures use and hides judgment.
+- **Curriculum designers.** Separate the four behaviors in assignment design and in [[rubrics]], so that asking, judging, using and questioning are each visible and each can be practiced; a task that only rewards a revised draft measures use and hides judgment.
 - **Assessment designers.** Treat the AI-FLBS as a diagnostic of reported tendency, not as a proficiency test. It can show which behaviors a course elicits, but a self-report cannot certify that a student judges credibility well.
-- **Researchers.** The directed results are hypotheses, and the male subsample is underpowered for network inference. Longitudinal or task-embedded designs are what would turn these edges into claims about development.
+- **Researchers.** The directed results are hypotheses, and the male subsample is underpowered for network inference. [[longitudinal-research|Longitudinal]] or task-embedded designs are what would turn these edges into claims about development.
 
 ## Limitations
 

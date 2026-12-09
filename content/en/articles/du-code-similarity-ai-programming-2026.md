@@ -1,7 +1,7 @@
 ---
 title: "Code similarity does not establish incompetence: longitudinal evidence from generative AI-assisted programming"
 created: "2026-12-08T04:41:49-05:00"
-updated: "2026-12-08T04:41:49-05:00"
+updated: "2026-12-09T04:00:05-05:00"
 type: article
 foundations: [academic-integrity]
 assessment: [assessment-validity]
@@ -37,7 +37,7 @@ source_depth: full text
 
 ## What the study did
 
-The data came from StudyChat, a public dataset of conversations with a ChatGPT-based assistant in an undergraduate artificial-intelligence course across Fall 2024 and Spring 2025. The archive contained 16,851 interaction records from 203 students in 2,214 conversations, plus 921 final programming submissions from 156 students. The deployed assistant was GPT-4o mini.
+The data came from StudyChat, a public dataset of conversations with a [[generative-ai|ChatGPT]]-based assistant in an undergraduate artificial-intelligence course across Fall 2024 and Spring 2025. The archive contained 16,851 interaction records from 203 students in 2,214 conversations, plus 921 final programming submissions from 156 students. The deployed assistant was GPT-4o mini.
 
 Du extracted Python from final files and notebook cells, tokenized it into five-token shingles, and removed starter code and code that appeared in at least 20% of same-semester, same-assignment submissions. The remaining submission code was compared with assistant-introduced code, defined as code in assistant responses that was absent from the current prompt, earlier turns, starter code, and task-common material. A parallel structural measure used normalized abstract syntax tree fingerprints. The comparison baseline was the mean overlap with every other eligible submission for the same assignment and semester.
 
@@ -55,17 +55,17 @@ Prediction added little. Across 50 paired repetitions of nested student-grouped 
 
 ## What this means for practice
 
-- **Instructors.** Do not treat a similarity score as proof of misconduct or incompetence. Use a match to decide what to ask next: an explanation of assumptions, a live modification, a test the student designs, or an oral defense.
+- **Instructors.** Do not treat a similarity score as proof of misconduct or incompetence. Use a match to decide what to ask next: an explanation of assumptions, a live modification, a test the student designs, or an [[oral-assessment|oral defense]].
 - **Administrators.** Separate the claim that a student can produce a working solution with AI from the claim that the student can implement, evaluate, and transfer the solution without it. Those are different constructs and need different evidence.
 - **Assessment designers.** Build process evidence into AI-permitted work: version histories, test suites, short explanations, or in-class modifications. A final artifact alone cannot carry an individual-competence claim.
 - **Researchers.** Replicate with timestamped code histories and independent measures of explanation, testing, and transfer. Similarity is a behavioral trace, not a learning outcome.
 
 ## Limitations
 
-- The design is observational; students chose when and how to use the assistant, and time-varying confounders such as prior knowledge, confidence, and task demands remain.
+- The design is observational; students chose when and how to use the assistant, and time-varying confounders such as [[prior-knowledge|prior knowledge]], confidence, and task demands remain.
 - The archive lacks authenticated submission timestamps and version histories, so the temporal direction of a match cannot be verified; lexical and structural measures also miss rewriting and semantic equivalence.
 - The study covers one AI course, one model, and one institution; examination items were not aligned at the item level, and score reliability was unavailable.
-- Neither computational thinking nor AI literacy was directly assessed, and the study did not observe verification, epistemic engagement, or transfer.
+- Neither [[computational-thinking|computational thinking]] nor [[ai-literacy|AI literacy]] was directly assessed, and the study did not observe verification, epistemic engagement, or transfer.
 - The negative pooled coursework association should not be read as evidence that AI assistance lowers learning; the within-student estimates are too uncertain for that claim.
 
 ## Citation
