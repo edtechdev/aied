@@ -7,7 +7,7 @@ summary: "开源的 K–12 基础模型，规模为 4B、9B 和 27B，随指令�
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -18,6 +18,7 @@ methods: [benchmark, ai-ed-evaluation]
 level: [k 12]
 audience: [instructors, researchers, software developers]
 confidence: high
+connected_videos: [omniedu-explained]
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
 contributors: [editor]

@@ -1,7 +1,7 @@
 ---
 title: 人工智能教育评价
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [benchmark]
 translation_of: concepts/ai-ed-evaluation
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -113,6 +113,8 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 - **把评价套件锚定于测得的学习，而非替代物。** 教学能力基准、对话教学评分规则与导师延迟应针对实际学习增益验证，而非被当作它们的替代物；而延迟本身是一条评价轴，因为它塑造学生是否根本参与（[[studentbench-ai-human-tutoring-gre-2026|Northcutt 等人（2026）]]）。
 - **一幅文献计量地图可以揭示一种评价文化所奖励的东西。** 在 1,403 篇医学教育出版物中，被引用最多的作品测量的是模型能力，尤其是 ChatGPT 在执业考试上的表现，而[[governance|治理]]研究滞后，因此作者呼吁对治理框架做实证评价，而非更多能力测试（[[sriram-ethical-ai-medical-education-bibliometric-2026|Sriram 等（2026）]]）。
 - **专家判断评价需要自己的可靠性核算。** [[bespoke-industry-personalized-lecture-videos-2026|Puech 等人（2026）]]让 25 位领域匹配的专家对照锚定于“一堂标准[[online-teaching-and-learning|慕课]]质量”的评分规则为 92 段生成的[[video-education|讲座视频]]评分，判定 87% 达到或高于门槛（均值 3.42/5）。每段视频由一位评审者评分一次（k = 1），因此该设计以牺牲一个评分者间一致性统计为代价把评审组铺开在语料上；一个随机截距模型把约 35% 的残差方差归于评审者（ICC = 0.35），论文报告的是以评审者聚类的区间而非单一精确度数字。建立在专家判断上的评价，其强度只相当于它所发表的可靠性分析。
+
+- 一组评审者也可以靠拒绝判断来达成一致。一所新西兰三级机构的三个学术人员为一个框架评定了八项教学任务分类，总体一致率为 83.33%，Fleiss' kappa 为 0.73。固定边际的计算把他们在该框架共同的阶梯上共享的“既不同意也不反对”算作共识，因此这个未解决的铰链抬高了统计量，而不是压低它。在三位评分者的情况下，95% 区间从 0.41 到 1.00，跨越中等一致到近乎完美一致，因此这个数字确立的是这些类别可被读懂，而不是该分类正确（[[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh 等，2025]]）。
 
 ## 常见误解
 

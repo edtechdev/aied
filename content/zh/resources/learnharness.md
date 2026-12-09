@@ -8,7 +8,7 @@ url: https://learnharness.ai
 source_code: https://github.com/amosblomqvist/learnharness
 author: "Amos Blomqvist"
 author_url: https://github.com/amosblomqvist
-resource_type: [application, ai tutor]
+resource_type: [ai tutor, application]
 access: [free]
 license: "AGPL-3.0"
 last_verified: "2026-11-02"
@@ -27,6 +27,7 @@ ai_assist:
     role: translation
     date: "2026-11-02"
     agent: hermes-agent
+connected_videos: [learnharness-agent-harness]
 connected_concepts: [agentic-ai, intelligent-tutoring, mastery-learning, scaffolding]
 ---
 

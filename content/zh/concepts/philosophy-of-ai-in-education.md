@@ -2,6 +2,8 @@
 title: 教育中的 AI 哲学
 created: "2026-08-16T09:22:41-04:00"
 updated: "2026-11-23T17:44:00-05:00"
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 type: concept
 foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]

@@ -1,7 +1,7 @@
 ---
 title: AI 误用与学习损害
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -51,7 +51,7 @@ AI 误用与 AI 使用是两回事。使用指的是把 AI 当作学习的补充
 
 ## 表现—学习缺口
 
-核心概念在[[genai-performance-vs-learning|Yan (2025)]]中被阐明：生成式 AI 轻易提升了**表现**——即时的效率与产出质量——却常常绕过了**学习**所需的深度认知与[[metacognition|元认知]]加工。因此，一个为表现优化的工具可能损害学习。该缺口如今已在现场规模上得到因果证明：一项[[rct|随机对照试验]]发现，无护栏的 AI 辅助提高了练习表现，却降低了后来无辅助考试的分数。
+核心概念在[[genai-performance-vs-learning|Yan 等（2025）]]中被阐明：生成式 AI 轻易提升了**表现**——即时的效率与产出质量——却常常绕过了**学习**所需的深度认知与[[metacognition|元认知]]加工。因此，一个为表现优化的工具可能损害学习。该缺口如今已在现场规模上得到因果证明：一项[[rct|随机对照试验]]发现，无护栏的 AI 辅助提高了练习表现，却降低了后来无辅助考试的分数。
 
 ## 损害的机制
 
@@ -69,7 +69,7 @@ AI 误用与 AI 使用是两回事。使用指的是把 AI 当作学习的补充
 
 ## 依赖作为通往倦怠的路径
 
-误用损害的不只是成绩。一项针对 276 名中国本科生的调查（[[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang 等人，2026]]）把 AI 依赖建模为保护性学习者资源与学习倦怠之间的中介，并发现它承载了全部效应：[[self-efficacy|学业自我效能]]以及（较弱的）[[teacher-role|教师]]支持都降低了 AI 依赖，而 AI 依赖又预测了倦怠。两条间接路径都显著且为完全中介——一旦依赖进入模型，直接效应就不再显著——其中自我效能那条路径更强。与上文的表现—学习缺口并读，该结果把误用的代价从持久知识受损扩展到学习者精疲力竭与疏离，并把机制定位在依赖本身而非笼统的"使用 AI"：那些对抗误用的保护性资源，似乎是通过阻止依赖来起作用的，而不是在事后抵消其影响。作者提出了一个测量上的告诫——他们的 AI 依赖量表改编自网络成瘾测验，其对 AI 的内容效度尚未确立——因此该路径更适合被视为一个建模良好的假设，而非已定的效应量。
+误用损害的不只是成绩。一项针对 276 名中国[[undergraduate-education|本科生]]的调查（[[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang 等人，2026]]）把 AI 依赖建模为保护性学习者资源与学习倦怠之间的中介，并发现它承载了全部效应：[[self-efficacy|学业自我效能]]以及（较弱的）[[teacher-role|教师]]支持都降低了 AI 依赖，而 AI 依赖又预测了倦怠。两条间接路径都显著且为完全中介——一旦依赖进入模型，直接效应就不再显著——其中自我效能那条路径更强。与上文的表现—学习缺口并读，该结果把误用的代价从持久知识受损扩展到学习者精疲力竭与疏离，并把机制定位在依赖本身而非笼统的"使用 AI"：那些对抗误用的保护性资源，似乎是通过阻止依赖来起作用的，而不是在事后抵消其影响。作者提出了一个测量上的告诫——他们的 AI 依赖量表改编自网络成瘾测验，其对 AI 的内容效度尚未确立——因此该路径更适合被视为一个建模良好的假设，而非已定的效应量。
 
 ## 损害依评估而定的性质
 
@@ -79,7 +79,7 @@ AI 误用与 AI 使用是两回事。使用指的是把 AI 当作学习的补充
 
 ## 启示与补救
 
-- **[[guardrails|护栏]]而非放任的访问权：** 给提示不给答案的[[prompt-engineering|提示]]方式与教师编写的[[scaffolding|脚手架]]中和了拐杖效应（见[[generative-ai-guardrails-harm-learning|Bastani (2025)]]）。
+- **[[guardrails|护栏]]而非放任的访问权：** 给提示不给答案的[[prompt-engineering|提示]]方式与教师编写的[[scaffolding|脚手架]]中和了拐杖效应（见[[generative-ai-guardrails-harm-learning|Bastani 等（2025）]]）。
 - **[[assessment|评估设计]]：** 需要抗 AI 且受监控/无辅助的评估，以暴露并抑制误用。
 - **读写素养与元认知：** [[ai-literacy|AI 素养]]与[[self-regulated-learning|自我调节学习]]训练，帮助学生识别依赖模式，以及绕过自身认知工作的代价。
 

@@ -1,7 +1,7 @@
 ---
 title: AI 化身与合成教师
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026]
@@ -53,7 +53,7 @@ AI 化身是由模型驱动的、渲染或动画化的人类表征；合成教�
 
 ## 合成的人可以占据的六种角色
 
-**屏幕上的讲师。** 一个克隆的主讲人交付录制视频。在一门大型在线本科课程中，[[personalized-ai-generated-videos-preference-2026|Tomlinson 等人（2026）]]为每个主题渲染了三个领域定制版本，使用由该教师克隆的 HeyGen 化身，发布前经审阅，并推送到 LMS。
+**屏幕上的讲师。** 一个克隆的主讲人交付录制视频。在一门大型在线[[undergraduate-education|本科]]课程中，[[personalized-ai-generated-videos-preference-2026|Tomlinson 等人（2026）]]为每个主题渲染了三个领域定制版本，使用由该教师克隆的 HeyGen 化身，发布前经审阅，并推送到 LMS。
 
 **导师或教学智能体。** [[elevate-genai-virtual-tutors|ELEVATE]]构建了一个完全在本地硬件上运行的 3D 化身导师，并配有一个面向教师的层来控制人格、声音、立场与节奏。[[aclime-pedagogical-agents-extended-reality-2026|ACLIME]]在沉浸式媒介中描述了同一角色：一个引导、提问并解释的智能体。
 

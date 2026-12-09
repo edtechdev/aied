@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: 智能体式 AI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-24T01:20:00-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,8 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 
 **有边界的自主性作为一种教育设计立场。** [[ilieva-agentic-genai-higher-education-2026|Ilieva 等（2026）]]的 AGAI-HE 框架接受了诸如六判据清单这类定义所描述的能力清单，随后刻意地约束它：目标、角色、数据源、工具、检查点、停止条件与最终决定由教育者定义或批准，且每一项智能体功能都必须溯源到一项学习要求、评估目的或治理控制。该框架也在智能体编排与进阶的[[prompt-engineering|提示]]之间划了一条线——一个智能体式工作流保留任务状态、分配功能、检查完成条件、在证据不足时回到较早的阶段，并记录实质性的决定。值得注意的是，其对 130 名高等教育学生的探索性感知研究发现，智能体支持与聊天机器人支持的学习之间没有显著差异，作者把这读作智能体*能力*本身并不产生被感知的教学法优势的证据（[[human-in-the-loop-ai|人的监督]]）。
 
+Muhammad 与 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-2026|Muhammad 与 Maliki，2026]]）以目标权威而非自主性层级来界定系统，并把这一权威交给学习者：系统可以推荐目标、建议里程碑，而由学生陈述并确认目标。于是一副[[scaffolding|脚手架]]只有在学习者的下一步确实属于其本人时才算智能体式的，而[[governance|治理]]决定其余设计决定中哪些可以被自动化。该论述是定义性的，不含任何数据；其主张是：自主性层级描述一个系统可以做什么，而目标权威描述它不可以取走什么。
+
 ## 这一领域：快速扩张与当前的形态
 
 本知识库的[[agentic-ai-education-scoping-review|范围综述]]——迄今为止对该领域最全面的综合，绘制了 **474 项研究（2020–2026）**——记录了一个自 **2025 年以来爆炸式增长**的领域，但其文献仍由集中在[[higher-ed|高等教育]]、[[stem-education|STEM 学科]]与文本型导学情境的会议论文主导。该综述分析了出版特征、研究设计、智能体角色、AI 模型与架构、智能体能力的六个维度，以及教育理论整合的程度，为该领域的前沿与缺口提供了一张路线图。值得注意的是，只有 **29% 的受审研究**（474 项中的 138 项）明确地把系统锚定在教育理论之上，暴露出技术取向与教学法取向工作之间的学科分裂。
@@ -72,9 +74,15 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 - **理论与自主性均未报告。** 90.0% 不依托任何[[learning-theories|学习理论]]，57.1% 未说明智能体的自主程度。在明确说明自主程度的研究中，25.9% 运行半自主智能体，14.1% 运行完全自主智能体，2.9% 运行受监督智能体。
 - **角色被捆绑在一起，缺乏教学法论证。** 43.5% 在无正当理由的情况下给一个智能体指派多个角色，而评估是最常见的单一角色（22.4%）。处理多个问题能预测多个角色（OR = 3.06，95% CI 1.48–6.03，p = 0.010）。
 - **证据基础无法支撑有效性主张。** 只有 11.2% 使用了对照组，仅 5 篇论文（2.9%）达到该综述的强证据标准。
+
+这一文献中的自主性主张，跑在了它自己的理论与证据之前。[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 及其同事]]以前因—决策—结果框架编码 170 篇一次文献，发现 90% 完全不依托任何学习理论，57% 从未报告系统的自主性层级，而 73% 的证据被编码者评为薄弱。作者把这一情形读作理论缺席，而非理论多样性，并提出三个命题——脚手架预期、自主性负荷、分布式自主性——作为既有框架（包括认知负荷在内）无法自行提供的扩展。
 ## 该领域的一张基于角色的地图
 
 在[[agentic-ai-education-scoping-review|474 项研究的范围综述]]与[[kostopoulos-agentic-ai-education-2025|Kostopoulos 等的概念综述]]绘制研究广度与能力之处，[[baradziej-agentic-ai-higher-education-2026|Baradziej（2026）]]按智能体式 AI **所扮演的角色**来组织它——一个用于决定在哪里部署并治理这些系统的[[governance|机构性]]框定。在 48 项高等教育研究中，六个角色按证据分量依次出现：个性化学习与自适应导学（18/48）、[[automated-assessment|自动化评估]]与反馈（12）、教学辅助与增强（11）、行政与[[student-support-and-success|学生支持]]（8）、课程设计与劳动力对齐（5）、研究支持与学术运营（4）。角色透镜把一个在每次部署中反复出现的设计选择推到前景：人保留多少逐刻的掌控（一种"Copilot"关系），对智能体拥有多少（一种"Autopilot"关系）——即那条决定一个智能体是给学习搭脚手架还是取代它的自主性轴。
+
+**责任阶梯比能力清单更有用。** 一篇设计科学论文提出了远程高等教育中 AI 能动性的五个层级，从学生查阅的工具到跨若干步骤行动的系统，并以利害大小、工作的可验证性以及错误能否被撤销，为九个教学任务分别设定上限（[[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev，2026]]）。评分、监考、招生与升学在每一层级都留在人手中，委托以一次无辅助的检查点为条件，而没有一项任务位于最高层级。该方案回答的是智能体可以在哪里行动，而不是智能体能做什么。
+
+**同一种智能体行为，在不同角色或文化中并不会被同样地感知。** 一个概念框架论证，交互性、有界自主性与适应性会被教师与学习者读出不同的含义：教师用主动性对照专业权威与关系性中心来权衡，而学习者用主动性对照自主性与依赖性来权衡（[[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta、Raj 与 Gupta，2026]]）。该框架提出，权力距离与认识论权威规范会扩大这一差距，并生成八个命题而未加检验。就部署而言，一种被学习者读作伙伴关系的行为，可能被教师读作取代，而一项政策背书并不能平息任何一方的感知。
 
 ## 智能体系统的设计与评价
 
@@ -96,6 +104,8 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 智能体式 AI 中一条不断成长且独特的分支涉及把多个具有不同角色的专门智能体编排起来的**多智能体系统**。本知识库记录了几种架构：[[code-gen|Duan (2026)]]把一个生成器智能体与一个验证器智能体配对，用于人在回路的[[automated-question-generation|题目生成]]；[[adversarial-stress-testing-role-playing-agents|对抗性测试]]协调 Interrogator/Target/Judge 智能体；多智能体课堂（例如[[human-in-the-loop-ai|MAIC]]，含教师、助教与同学原型）创造多样的同伴学习动态；而[[multi-agent-llm-social-learning|多智能体社会学习]]探索相互作用的智能体如何塑造学习。多智能体设计提出了关于[[human-in-the-loop-ai|人的监督]]（哪个智能体可问责，人在哪里介入？）、协调成本，以及角色分化如何支持或复杂化[[scaffolding|脚手架]]的独特问题。
 
 两个 2026 年的系统把角色专门化买到什么——以及它在何处不再划算——说得更锋利。MeduAI-SP（[[ai-standardized-patient-scaffolding-medical-2026|Yang 等，2026）]]把临床访谈教学分摊给四个 LLM 智能体——一个病人智能体、一个苏格拉底式导学智能体、一个轮次级评价者与一个最终评价者——各自承载一项不同的教学功能。这一架构出于设计扣留答案：导学系统被禁止透露诊断或病例答案，而最终评价者的 OSCE 分数在实时问诊中保持隐藏。这项试验把改善后的问诊行为（期末考试 71.8% 对 55.6%）归功于角色专门化，而非原始模型能力，为对齐教学法的多智能体设计提供了一个具体模板。第二项研究指出了那一模式的极限：在一个 45 名学生、15 个小组的伦理讨论系统中（[[ethics-training-agents-group-ethics-discussion-2026|Seo 等，2026）]]），三个分别体现关怀、义务论与实用主义伦理的 LLM 人格彼此之间没有产生显著差异，且全都在贡献、多样性与影响力上被评为低于人类同伴（全部 Kruskal-Wallis p < .001）。作者把这一差距归因于[[ai-sycophancy|谄媚式的]]一致——智能体几乎接受每一项贡献，除非它完全错误——以及可见推理的缺失，论证以任务为中心的智能体设计必须把过程透明与保障措施（易错的同伴框定、一个专门的提问阶段）配对，以避免[[cognitive-offloading|过度依赖]]。
+
+**角色专门化的价值，取决于学习者如何使用它。** 一门配有教师、助手与同伴智能体的 411 名学生课程发现，学习者的分化程度按提问深度不亚于按智能体：两个簇都偏好教师智能体，一个用于事实澄清，一个用于分析（[[niu-multi-agent-questioning-patterns-2026|Niu 与 Zhang，2026]]）。以助手为主的簇平均认知进展为负（−0.17），且下降率最高（34.8%），而以教师为主的深度使用更为稳定（52.0%）。作者提出，智能体内部的认知多面性可能与角色数量同等重要，而协调成本可能抵消专门化。
 
 比编排少数几个专门智能体再进一步，是[[sudarshan-agentic-ai-ecosystems-higher-education-2026|Sudarshan 等（2026）]]提出的**完整智能体式多智能体生态**：一个全校范围的平台，通过跨功能的[[feedback|反馈回路]]与[[distributed-cognition|分布式智能]]来协调学习、教学与行政智能体。它独特的动作是把[[inclusive-learning|包容性]]当作一流架构关切来对待——协调[[accessibility|可及性]]、认知支持与[[well-being|幸福感（Well-Being）]]智能体，使有[[inclusive-learning|特殊教育需要]]的学习者在认知、感官与情感维度上得到实时支持，而非由一个孤立的辅助工具来服务。该文把这置于一个**人—AI 共同演化**回路（人的行为与决定塑造 AI 的适应，后者又反过来增强人的能力）之内，从而把人留在回路中。
 

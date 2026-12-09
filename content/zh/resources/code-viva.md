@@ -4,12 +4,12 @@ created: "2026-10-24T13:40:00-04:00"
 updated: "2026-11-07T17:28:35-05:00"
 type: resource
 summary: "一个免费的浏览器工具，为编程课的每位学生运行一场书面的、计时版的口头代码答辩，并附带逐句引证的评分建议，交由教师确认。"
-url: https://code-viva.netlify.app/
+url: https://code-viva.hintwise.org/
 author: "Code Viva"
-author_url: https://code-viva.netlify.app/
-resource_type: [application]
+author_url: https://code-viva.pisan.me/
+resource_type: [assessment instrument, application]
 access: [free]
-last_verified: "2026-10-24"
+last_verified: "2026-11-04"
 foundations: [academic-integrity]
 assessment: [oral-assessment, process-oriented-assessment]
 discipline: [cs education]

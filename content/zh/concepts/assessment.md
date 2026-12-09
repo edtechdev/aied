@@ -1,7 +1,7 @@
 ---
 title: 评估
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T03:10:20-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 connected_faqs: [redesign-assessment-ai-era, reduce-ai-cheating, course-ai-policy, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -13,7 +13,7 @@ confidence: high
 methods: [ai-ed-evaluation]
 connected_resources: [idstack, lesson-md, master-instructional-design, designing-university-assessment-ai-2027]
 translation_of: concepts/assessment
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-a
 - **开放式评分的可靠性依模型而异：**[[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova、Benko 与 Drlik（2025）]]把 11 个生成式人工智能与句子嵌入模型与两位专家评分者在 1,885 个开放式软件工程回答上做了对照：只有 GPTo1 达到几乎完美的一致（Fleiss' Kappa 0.82），而基于参照的模型惩罚了正确但措辞不同的回答。由于 GPTo1 是唯一被认为无需监督即可部署的模型，却带有专有 API 成本，作者建议把先进模型与可负担的选项或[[human-in-the-loop-ai|人工监督]]配对的混合策略，用于资源受限的情境。一项遵循 PRISMA 的[[meta-analysis-systematic-review|系统综述]]覆盖 42 项实证研究（2023–2025），在整个评分领域印证了这一条件可靠性图景：LLM 在封闭式与简答任务上与人类评分者相当，但在复杂、开放式或主观的工作上无法完全取代人类判断，且没有出现统一的评分偏差——模型有时更宽松，有时更严格，且常常回避极端分数（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa (2026)]]）。迭代的量表精炼可以把 LLM 的开放式评分推向高风险[[medical-education|医学]]情境中接近人类的可靠性：[[olvet-genai-scoring-open-ended-medical-2026|Olvet 等（2026）]]发现，一旦教师基于错误模式分析反复修订分析型与整体型量表，GPT-4 在四个临床前期问题中的三个上与教师评分者达到实质性到近乎完美的一致（加权 kappa 最高 0.94），而残余的整体型量表那一题仍只停留在中等一致（κw = 0.54）——这既显示了人在回路的量表工程的回报，也显示了它在综合性、整体性任务上的限度。
 - **人工智能支持的口语与表现评估。**一项[[vocational-education|职业技术教育]]设计研究把评估从重文本的格式转向由 LLM 支持的交互式[[oral-assessment|口语]]：在四期学员中，21/33 的学习者认为语音任务真实，没有人不同意实时说比书面档案袋更好地反映了胜任力，而同一问题的字数在不同期次间相差五到八倍，九名学习者用两到十三个词作答且全部正确。该系统离线运行于单台笔记本，服务最多 12 名同时学习的使用者，使用 Mistral 7B 与 faster-whisper，90 天后删除录音，并把评分判断留给评估者——这是[[human-in-the-loop-ai|人在回路]]评估设计的一个实例，用于面向职场的资格认证。（[[ai-supported-oral-assessment-tvet-2026|Adams (2026)]]）
 
+**教师们在 GenAI 究竟是被用来评估的对象，还是要防范的对象上存在分歧。** 对 30 位澳大利亚大学教师的现象图析访谈在评估领域得出五个类别：把 GenAI 输出作为刺激物加以批判（7 位教师）、批判其准确性（3 位）、保障评估以防误用（8 位）、提升备课效率（8 位），以及回避（4 位）——33% 面向学生，67% 面向教师（[[ellis-university-teacher-orientations-genai-2027|Ellis 等，2027]]）。同样的分化在项目设计与毕业生素质中再次出现，作者把这读成一种取向，而不是三项彼此独立的决定。
+
 ## 效度与测量挑战
 
 人工智能提出根本的[[assessment-validity|效度]]问题：人工智能评分的评估测量的是学生的学习还是[[prompt-engineering|人工智能提示技能]]？学生对人工智能的使用是否使传统评估失效？关键挑战包括：
@@ -80,6 +82,8 @@ connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-a
 ## 人工智能时代的评估重构
 
 本知识库评估文献中的建设性问题不是“我们如何阻止学生使用人工智能？”，而是“我们如何让他们在镜像其未来工作的情境中深思熟虑地使用它？”这把评估重新框定于：
+
+Griffin 与 James 提出了同一规则的时序版本：与其决定某项工具在一项任务中是否被允许，不如让作业先安排学生无辅助的草稿——把[[productive-failure|先尝试后指导]]的次序用于工具使用而非教学——然后是工具选择，再是对哪些建议付诸实施的判断，最后是归属确认。他们的分析单位是一次*使用*而非一件*工具*，这把范例与标准答案放进了与聊天机器人相同的类别，因为一份公布的范例提供的正是学生本该自己构建的回应；他们会把范例移到初稿之后。该框架是被提出的，而非经过试验的（[[griffin-silver-platter-productive-struggle-2025|Griffin 与 James，2025]]）。
 
 - **真实且基于过程的任务**，使人工智能的使用可见并被评估。[[authentic-assessment|真实性评估]]——检视学生在有价值的、真实的任务上的表现——是对人工智能挑战的主要回应：任何[[llm|LLM]]能可信地模拟的任务都会失去其效度，因此真实性必须围绕实时的[[collaborative-learning|协作]]、数字与社会贡献以及个人意义建构来重新设计。这与[[zhan-boud-du-authentic-assessment-scoping-review-2025|真实性评估的设计框架]]、[[authentic-products-authenticated-processes-2026|真实制品与被认证的过程]]，以及[[tool-invariant-framework-agentic-ai|过程的工具不变性评估]]相关联。
 - **扎根于效度证据的负责任评估设计**（[[responsible-assessment-ai-era-stanford-2026|负责任评估]]）
@@ -109,6 +113,10 @@ connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-a
 - **创新实践可以同时应对多个问题。**[[mesny-innovative-assessment-grading-management-2026|Mesny、Roberge-Maltais 与 Galy（2026）]]主张，一套五项相互强化的实践——[[authentic-assessment|真实性评估]]、自我与[[peer-assessment|同伴评估]]、重评、[[mastery-learning|基于标准的给分]]与不给分——若与“为了学习的评估”范式对齐，就能对抗传统、重终结性、常模参照给分的伤害（表层学习、被侵蚀的[[motivation|内在动机]]、压力与焦虑、不公平，以及被损害的[[academic-integrity|诚信]]）。他们发现采用在不同领域不均衡——自我与同伴评估占主导，而聚焦给分的创新仍处边缘——并敦促教育者更主动、更互惠地投入评估与给分创新，辅以渐进式的试验与[[governance|机构]]支持。
 
 - **人工智能中介的评估正在多样化。**[[aivaluate-anxiety-assessment-2026|AIvaluate]]表明，一个 LLM 增强的[[conversational-ai|对话智能体]]降低了学生在基于表现的评估中的[[anxiety-and-stress|焦虑]]；[[asynchronous-oral-assessment-2026|Pentland（2026）]]发现异步口试提供了更高的参与，并被感知为与专业相关；[[graph-its-adaptive-algorithms-2026|基于图的智能导学系统]]用自适应的知识状态追踪为评估提供信息。
+
+## 近期证据
+
+一份 2026 年的实践者记述描述了一个由五人组成、为期两年的 AI 与评估实践共同体，它主张 AI 并未创造出第六种评估角色。相反，它把现有的五种角色压缩进一个更紧的回路：一个 25 名教师的写作项目未能产出计划中的量规，却产出了教师资源；一个聊天机器人被缩减为年度报告助手；一项教师参议会的数字素养认定以 53 比 33 落败，随后被重新框定为自愿性框架。该案例支持以同伴中介的能力建设，而不是等待机构政策。见 [[foster-ai-assessment-leadership-community-practice-2026]]。
 
 ## 常见误解
 

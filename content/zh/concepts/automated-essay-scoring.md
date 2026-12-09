@@ -2,6 +2,8 @@
 title: 自动作文评分
 created: "2026-08-09T07:47:05-04:00"
 updated: "2026-11-29T14:08:06-05:00"
+connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
 connected_resources: [moodle-qtype-aitext]
 type: concept
 foundations: [ai-literacy]

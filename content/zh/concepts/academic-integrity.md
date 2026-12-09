@@ -1,7 +1,7 @@
 ---
 title: 学术诚信
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy]
@@ -11,7 +11,7 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,7 @@ connected_podcasts: [integrity-designed-not-enforced]
 
 ## 从检测到重新设计的演进
 
+- **普遍率是稳定的；移动的是作弊的构成。** 一项对美国六所高中 4,354 名学生的调查发现，72.06% 的人报告在过去一个月内至少有过一次学术不诚实行为，落在同一团队早前那项 ChatGPT 之后的研究 59.9% 至 69.5% 的区间之内（[[chen-cheating-second-year-chatbots-2026|Chen 等，2026]]）。在一年前问过这一题目的两所学校，把 AI 或数字设备列为未授权协助的条目从 6.44% 与 15.20% 升至 24.27%。学生划的界线在替代而非帮助：82.73% 表示聊天机器人绝不应完成整份作业。
 - **对检测的怀疑：** [[ai-detection|人工智能检测]] 研究与 [[governance|机构]]层面的分析越来越多地发现，AI 检测工具不可靠且程序上不公平。[[detecting-llm-generated-text-latent-prompt|LLM 文本检测]]面临根本性局限。完全由 AI 生成的提交物可以在考试监控系统中基本不被察觉地通过，而有经验的阅卷人也无法可靠地识别出 GenAI 撰写的作品。检测至多是一种有限的、情境性的工具——不是首选策略。然而它被要求处理的体量远非边缘：对一门大规模注册的 CS2 课程长达六年的分析发现，45.7% 的 2026 年春季学生因与 LLM 辅助编程一致的模式而被标记（[[argus-academic-integrity-genai-2026|Racovan et al.（2026）]]）。
 - **检测的狭窄余量，以及作为计划行为的作弊：** [[leaton-gray-ai-digital-cheating-ethical-pedagogies-2025|Leaton Gray、Edsall 与 Parapadakis（2025）]]汇集证据指出，AI 放大了这个行业本就存在的脆弱性。AI 生成文本在高达 80% 的案例中被当作人写作的文本通过，而他们引用的证据显示机器检测率约为 80%，人工审阅为 78.4%，余量过于狭窄，不足以支撑一项不当行为的认定。他们更具独特性的贡献是动机分析：以 Ajzen 的[[technology-acceptance-model|计划行为理论]]和 Bandura 的自我效能理论为出发点，他们报告 Krou 等（2021）的元分析发现，[[self-efficacy|自我效能]] 与作弊负相关，而实际能力与之完全不相关。因此一个有能力、有信心的学生，如果认为某项考核不公平，就可能通过作弊来夺回控制权。结论遵循了本页在别处记录的同一个反转——一份模型能有说服力回答的考核，是一份智力上毫无分量的考核，失败属于考核，而不属于学生。
 - **考核重新设计：** [[authentic-assessment|真实性评估]]、[[beyond-detection-authentic-assessment-ai-2025|超越检测的方法]]与 [[ai-assessment-scale-reform|AI 评估量表]]把焦点从抓住 AI 使用，转移到设计出使 AI 使用变得无关紧要、透明、或为展示某项特定能力而必需的考核。
@@ -116,17 +117,20 @@ Benau（2026）从相反的方向抵达同一边界。关于 AI 在学术工作�
 
 - **诚信政策的规范性程度，并不能揭示考核暴露的程度。** 在审计 15,587 条单元记录后，[[villanueva-ai-vulnerability-assessment-audit-2026|Villanueva（2026）]]发现，持有全机构改革授权的高校与采用宽泛框架的高校，落在同一区间的考核暴露上——这是协调博弈关于"宣示为何很少改变行为"之解释的经验对应物。
 
+同一情境对教师可能是作弊，对学生却是日常实践。在一所计算学院，[[payne-dishonesty-perceptions-computing-education-2026|Payne 及其同事]]请学生、助教与教师对十三个情境评分。各组在生成式 AI 案例上分歧最大：用聊天机器人调试自己的代码，对半数教师而言是严重作弊，对五分之一的学生如此，而助教中几乎无人这样看；并且每一组都把作弊的成因放在了不同的位置。一条规则若在执法者与遵循者那里得不到同样的解读，就无法协调任何事。
+
 ## 社会情感维度
 
 诚信执行有一项被忽视的情感代价。[[shame-guilt-ai-regulation-computing-education|羞耻与内疚研究]]与学生一起显示，这些情绪调节着 AI 使用何时以及如何变得可见，产出**隐藏行为与选择性披露**——并且它们与持续使用共存，形成能动性降低与道德紧张加剧的循环，而非行为改变。这就是为何 [[social-norms-ai-use|围绕 AI 使用的规范]]调节可见性的效果好过调节使用。学生甚至用成瘾的语言描述自己的 AI 使用。其含义是：以检测为重、以监控为导向的政策，有把 [[ai-misuse-learning-harm|滥用]]推向地下的风险，而非解决它，从而破坏生产性使用所必需的坦诚协商。
 
 隐藏的反面是拒绝，而拒绝自带情感代价。在 [[zou-is-this-a-trap-student-teachers-genai-2026|Zou et al.（2026）]]调查的 85 名师范生中——他们面对的考核政策明确允许生成式 AI——62.4%（53 人）选择完全不用，而使用者的使用是浅层且纠正性的：校对（43.8%）与清晰度检查（34.4%）远多于文本生成（18.8%）与头脑风暴（12.5%）。对 [[legal-issues-and-risks|错误指控]]的恐惧，而非技术困难，做了大量工作：41.5% 的非使用者点名它，而 13.2% 提到知识或技能缺失，同时 77.4% 把不使用简单框定为偏好独自工作。当一份宽松政策被读作陷阱时，安全的回应是拒绝这份邀请——而这让机构付出它本想邀请的那种 AI 整合工作。
+作者身份追踪带来的是另一种代价，而且它是一种误分类的担忧，而非监控带来的不适。在一门记录了按键级回放的 158 名学生 CS1 课程中，一半学生担心该工具会把普通的编码习惯读作可疑，而只有 18% 经常想到自己被监控，且他们的反应取决于他们认为该工具记录了什么（[[tran-provena-authorship-tracking-cs1-2026|Tran、Brown 与 Price（2026）]]）。
 
 ## AI 使用披露声明
 
 [[ai-use-disclosure|AI 使用与披露声明]]是把诚信预期落到操作层面的具体机制——而研究显示，当它被当作中立的合规表格对待时，它经常失效。[[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves（2025）]]发现 74% 的学生在强制性的课程作业封面页上未声明 AI 使用，驱动力是对处罚的恐惧、指南的模糊、执法的不一致以及同伴规范。[[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov et al.（2026）]]与 [[vetter-hidden-cost-disclosure-genai-2026|Vetter et al.（2026）]]确认，对报复的恐惧与政策不清冷却了披露——而坦诚的学生甚至可能引来怀疑。[[chang-should-i-tell-my-teacher-ai-disclosure-2026|Chang et al.（2026）]]把披露重新框定为一种 [[help-seeking|求助行为（Help-Seeking）]]/[[self-regulated-learning|自我调节]]行为，[[anxiety-and-stress|焦虑]]把它重定向到同伴身上。集体教训是：披露政策必须处理 [[affective-computing|情感]]与社会障碍，必须清晰且一致，并把披露当作 [[formative-assessment|形成性]]教学而非监控。**[[luo-dawson-value-judgments-grading-2026|Luo & Dawson（2026）]]**补上了教师这一侧：教师对 GenAI 辅助作业的评分，由关于学生诚实、勤勉与信任的价值判断驱动，许多教师惩罚（或想惩罚）披露了 GenAI 使用的学生——即使作业质量很高。这就是"双向 [[explainable-ai|透明度]]"问题：学生被期望声明使用，但教师很少澄清该声明将如何影响成绩，于是诚实的披露可能带来一项未言明的评分惩罚。该研究把披露问题锚定在教师评分充满价值判断的现实之中，并论证透明度必须双向运行。
 
-学生自己的报告量化了这一信息传达到底有多差。在一项对 504 名社会学本科生的调查中，81% 的人说其教师或助教给过 AI 使用指导，但只有 46% 的人称这些指示非常清晰；19% 报告说完全没有收到指导，其余则描述为至多还算清楚（[[student-genai-use-views-writing|Kuznetsov、Sheely & Baker，2026]]）。对犯下学术过失的恐惧是学生提出的第二常见关切（28%）——这项代价由模糊性而非执法施加，因为只有 3% 报告用 GenAI 生成作业文本、2% 生成完整草稿。其实际含义是：沟通的清晰性本身就是一项诚信机制，而一个无法分辨什么被允许的学生，承担着机构从未打算施加的风险。
+学生自己的报告量化了这一信息传达到底有多差。在一项对 504 名社会学[[undergraduate-education|本科生]]的调查中，81% 的人说其教师或助教给过 AI 使用指导，但只有 46% 的人称这些指示非常清晰；19% 报告说完全没有收到指导，其余则描述为至多还算清楚（[[student-genai-use-views-writing|Kuznetsov、Sheely & Baker，2026]]）。对犯下学术过失的恐惧是学生提出的第二常见关切（28%）——这项代价由模糊性而非执法施加，因为只有 3% 报告用 GenAI 生成作业文本、2% 生成完整草稿。其实际含义是：沟通的清晰性本身就是一项诚信机制，而一个无法分辨什么被允许的学生，承担着机构从未打算施加的风险。
 
 课程层面的许可同样不解决披露困境。在 [[zou-is-this-a-trap-student-teachers-genai-2026|Zou et al.（2026）]]对 85 名师范生的研究中——他们的考核明确允许生成式 AI——自我声明总计 28 位使用者，匿名调查中为 32 位，且两个来源按课程朝相反方向分歧：课程 A 记录了 14 位调查使用者但仅 8 项声明，而课程 C 反转了这一模式（调查 8，声明 12）。作者把这种分歧读作计分后果塑造了学生愿意让什么可见，为"声明系统测量披露行为，其程度不亚于测量使用"增添了师范生证据。
 
@@ -139,6 +143,8 @@ Benau（2026）从相反的方向抵达同一边界。关于 AI 在学术工作�
 ## 从管治到教学
 
 知识库记录了一次范式转变：从把 AI 当作要被 policed 的诚信威胁，转向把 AI 当作一种工具，其恰当使用必须被教授。这是 [[ai-literacy|AI 素养]] 的伦理维度，并在实践设计中 [[embodied-learning|具身]]：
+
+政策可以撤掉检测器，却不提供替代它的东西。在 2025 年 1 月收集的、来自全部 15 所 U15 大学的 60 份文件中，每所机构都要求或鼓励合乎伦理且透明的使用，而未授权使用在 Queen's 与不列颠哥伦比亚大学仍属诚信违规，按其他不当行为处理。没有任何机构正式认可生成式 AI 的[[ai-detection|检测工具]]；滑铁卢大学订阅 Turnitin 用于文本匹配与检测（并承认其局限）是例外。多伦多大学以可靠性、以及让学生作业经由检测服务运行的同意问题为由拒绝，麦吉尔大学则警告假阳性会导致学生被错误指控。禁令比本应用来为它提供证据的那件工具活得更久（[[acharya-genai-policy-canadian-universities-professors-2025|Acharya 等，2025]]）。
 
 - **任务特定的 AI 使用声明：** [[genai-declaration-frameworks-higher-education|领域特定的声明框架]]以结构化声明取代"我用了 AI"式通用复选框，把使用映射到认知阶段（例如结构规划与内容生成），强制反思，把焦点从 policing 移向专业实践。
 - **过程透明的考核：** [[credential-cognitive-stewardship-ai-assessment|cognitive stewardship]]、分阶段提交、口头答辩，以及 [[coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene|AI Viva]]（一个探查学生是否理解其提交物的 [[conversational-ai|对话式智能体]]）等架构，使 [[human-in-the-loop-ai|人的判断]]、验证与责任可见。[[miles-prompt-literacy-human-centered-genai-framework-2026|Miles、Haber-Curran 与 Arar（2026）]]把同一逻辑推到提示本身：他们的样例评分量表评估迭代精炼、对产出的批判性解读与反思性修订，于是被评估的是学生与工具的互动，而非它产出的制品，并论证只教学生优化产出，会让使用的伦理与认识论维度 untouched。
@@ -182,6 +188,7 @@ Benau（2026）从相反的方向抵达同一边界。关于 AI 在学术工作�
 
 一波近期研究锐化了生成式 AI 时代学术诚信的图景：
 
+- **代码相似度是作出不当行为裁定的一项薄弱单独依据。** 一项对一门本科 AI 课程的纵向研究发现，学生自己的编程提交物与自己助手对话的重叠，多于与作业匹配的同伴代码；但相似程度并不能可靠预测课程作业或后来考试的表现（[[du-code-similarity-ai-programming-2026|Du，2026]]）。在 921 份被关联的提交物中，64.8% 达到暴露标准，40.0% 达到 5% 的词面相似度；然而学生内课程作业估计值为 −0.047，置信区间跨越零，考试估计值为 0.034（95% CI [−0.084, 0.151]），且加入相似度并未改善样本外预测。一次匹配可能反映核验与改编、不加批判的接受、独立收敛，或来自记录对话之外的来源。可辩护的用法是触发进一步考核 —— 解释、现场修改、测试、口头答辩 —— 而不是把学生归类为无能或不诚实。
 - **中学生对 AI 抄袭的推理是情境性的，而非固定规则。** [[chan-rethinking-aigiarism-secondary-integrity-2026|Chan（2026）]]显示，中学生对"AI 抄袭"的伦理推理是细致且依赖情境的——许多人认为 AI 辅助的工作在支持理解时可接受，在替代自己的努力时有问题——挑战了"学生只是缺乏诚信"或"单一政策能覆盖其伦理"的假设。
 - **学生自己关心的是学习损失，而这是不当行为框架所遗漏的。** [[ting-ai-learning-ownership-purpose-2026|Ting 等人（2026）]]访谈了 14 名本科生，发现他们划的界线不在于使用 AI，而在于 AI 产出了他们并未做过的工作；他们会追问工具在哪里提供了帮助，又在哪里替他们做了本需自己学会去做的事。作者论证，师生对话被过于狭窄地框定在 不当行为周围，因为在他们记述中，学生担心的是丧失 [[transfer-of-learning|技能]]，以及作品是否仍属于自己——这些关切与他们的教师相近。他们守住这条界线的理由也各不相同（技能丧失、所有权与自豪感、道德上的反对），而在个别情形中，截止日期、工作量与成绩的压力压过了这些理由。
 - **作者身份的模糊而非使用频率，预测被削弱的问责。** 在一项对 586 名中国高中生的三波面板中，更大的人—AI 共同作者身份模糊预测了更低的心理所有权与更大的责任稀释，而这又预测了更频繁的自陈 GenAI 相关学术行为，均 p < 0.001（[[chen-authorship-blurs-responsibility-dilutes-2026|Chen 与 Cheng，2026]]）。

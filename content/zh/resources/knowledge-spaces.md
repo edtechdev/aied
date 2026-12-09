@@ -8,6 +8,7 @@ author: "Vanderbilt Data Science Institute"
 author_url: https://www.vanderbilt.edu/datascience/
 resource_type: [agent skill]
 access: [free]
+license: "MIT"
 last_verified: "2026-11-27"
 foundations: [learning-design, curriculum-design]
 technology: [adaptive-learning, knowledge-graph, intelligent-tutoring, personalized-learning, learning-analytics]

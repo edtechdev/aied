@@ -1,7 +1,7 @@
 ---
 title: AI 素养
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,7 +11,7 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -35,8 +35,8 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, metaphors-and-analogies, learners, automation-bias, generative-ai, llm, critical-thinking, prompt-engineering, metacognition, cognitive-offloading, reducing-ai-misuse, academic-integrity, self-assessment, trust-calibration, ai-sycophancy, equity-in-ai-education, digital-divide, ethics, teacher-ai-competency, educational-development, ai-assisted-educational-research, k-12, higher-ed, career-development-and-readiness, ai-education, civic-and-political-education, critiques-of-ai-in-education]
-connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy-allied-health-2026, ai-competence-framework-landscape-2026, ai-literacies-young-adults-2025, ai-literacy-assessment-misalignment, ai-literacy-continuum-higher-education, ai-literacy-correlates-affective-behavioral-cognitive-2025, ai-literacy-determinants-university-students-2026, ai-literacy-heptagon-2026, ai-literacy-instrument-development-systematic-review-2026, ai-literacy-measurement-conceptual-landscape-llm-2026, ai-literacy-sdg-governance-framework-2026, ai-literacy-self-assessment-questionnaire-primary-2025, ai-security-literacy-k12-framework-2026, assessing-teachers-ai-literacy-measurement-tools-2026, ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, bozkurt-3wai-literacy-scale-2026, caeai-digital-literacy-frameworks-review-2026, cerioli-human-centered-ai-literacy-schools-2026, charles-teacher-readiness-by-design-ai-rich-2026, chen-ail-ms-medical-students-2026, chen-genai-literacy-task-performance-cognitive-load-2026, clerc-ai-literacy-workshop-llm-regulation-2026, competent-generative-ai-use-measures-review-2026, contextual-sycophancy-ai-literacy, cuenca-rodriguez-genai-use-caution-trajectories-2026, davor-ai-supported-learning-higher-order-outcomes-2026, dumancic-tool-to-method-ai-literacy-history-2026, early-childhood-ai-holistic-competencies-review-2026, elsayary-ai-literacy-employability-competencies-2026, ethics-education-meta-analysis-moral-outcomes-2026, faculty-ai-well-being-social-supports-2026, fagerlund-competency-agency-purposes-ai-education-2026, gails-generative-ai-literacy-scale-2026, genai-assessment-literacy-scale-2026, genai-higher-ed-agency-responsibility-discourse-2026, genait-genai-literacy-test-high-school-2026, guo-ai-literacy-developmental-paces-2026, hallstrom-ai-literacy-stem-education-frontiers-2026, hingle-collaborative-ai-literacy-2025, hu-psychological-predictors-continued-chatgpt-use-2026, huang-ai-literacy-vocational-problem-solving-2026, idea-model-doctoral-education-genai-2026, islam-credibility-weaker-llms-2026, jin-glat-genai-literacy-assessment, jordan-faculty-ai-oer-creation-2025, ke-three-tier-ai-literacy-architecture-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-mroziak-reorienting-critical-ai-literacy, liang-ai-literacy-facets-creative-higher-education-2026, liu-ai-literacy-interventions-meta-analysis-2026, ma-ai-literacy-critical-thinking-design-education-2026, ma-ai-medical-education-lmic-2026, making-ai-work-for-students-ofs-2026, metacognitive-ai-literacy-beyond-skills-gap-2026, miles-prompt-literacy-human-centered-genai-framework-2026, miller-creative-agency-genai-visual-arts-2026, morales-navarro-ai-literacy-entry-points-primary-2026, mu-ai-competence-ethical-awareness-anxiety-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, niri-steam-ai-literacy-review-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, powell-chatbot-enhanced-oer-composition-2026, roe-perkins-furze-metaphors-critical-ai-literacy-2025, sfailq-six-facet-ai-literacy-questionnaire-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, student-dependency-on-ai-literacy-self-efficacy-2026, sun-student-genai-entanglement-literacy-demands-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, ukraine-ai-literacy-secondary-framework-2026, vega-baudrit-genai-university-chemistry-education-review-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, yang-collaborative-ai-literacy-measures-review-2026, yu-designing-ai-literacy-self-determination-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, zhi-modeling-measuring-graduate-genai-literacy-2026, mills-genai-misconceptions-middle-school-2026, tram-ai-literacy-ado-tcm-systematic-review-2027, sager-middle-school-girls-genai-cybersecurity-2026, aslam-ai-literacy-frameworks-university-curricula-2026, finney-generative-ai-literacy-college-students-2026, literacy-of-restraint-genai-use-2026, abola-perceived-ai-literacy-learning-outcomes-2026]
+connected_concepts: [pedagogical-patterns, metaphors-and-analogies, learners, automation-bias, generative-ai, llm, critical-thinking, critical-ai-literacy, prompt-engineering, metacognition, cognitive-offloading, reducing-ai-misuse, academic-integrity, self-assessment, trust-calibration, ai-sycophancy, equity-in-ai-education, digital-divide, ethics, teacher-ai-competency, educational-development, ai-assisted-educational-research, k-12, higher-ed, career-development-and-readiness, ai-education, civic-and-political-education, critiques-of-ai-in-education]
+connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy-allied-health-2026, ai-competence-framework-landscape-2026, ai-literacies-young-adults-2025, ai-literacy-assessment-misalignment, ai-literacy-continuum-higher-education, ai-literacy-correlates-affective-behavioral-cognitive-2025, ai-literacy-determinants-university-students-2026, ai-literacy-heptagon-2026, ai-literacy-instrument-development-systematic-review-2026, ai-literacy-measurement-conceptual-landscape-llm-2026, ai-literacy-sdg-governance-framework-2026, ai-literacy-self-assessment-questionnaire-primary-2025, ai-security-literacy-k12-framework-2026, assessing-teachers-ai-literacy-measurement-tools-2026, bozkurt-3wai-literacy-scale-2026, caeai-digital-literacy-frameworks-review-2026, cerioli-human-centered-ai-literacy-schools-2026, charles-teacher-readiness-by-design-ai-rich-2026, chen-ail-ms-medical-students-2026, chen-genai-literacy-task-performance-cognitive-load-2026, clerc-ai-literacy-workshop-llm-regulation-2026, competent-generative-ai-use-measures-review-2026, contextual-sycophancy-ai-literacy, cuenca-rodriguez-genai-use-caution-trajectories-2026, davor-ai-supported-learning-higher-order-outcomes-2026, dumancic-tool-to-method-ai-literacy-history-2026, early-childhood-ai-holistic-competencies-review-2026, elsayary-ai-literacy-employability-competencies-2026, ethics-education-meta-analysis-moral-outcomes-2026, faculty-ai-well-being-social-supports-2026, fagerlund-competency-agency-purposes-ai-education-2026, gails-generative-ai-literacy-scale-2026, genai-assessment-literacy-scale-2026, genai-higher-ed-agency-responsibility-discourse-2026, genait-genai-literacy-test-high-school-2026, guo-ai-literacy-developmental-paces-2026, hallstrom-ai-literacy-stem-education-frontiers-2026, hingle-collaborative-ai-literacy-2025, hu-psychological-predictors-continued-chatgpt-use-2026, huang-ai-literacy-vocational-problem-solving-2026, idea-model-doctoral-education-genai-2026, islam-credibility-weaker-llms-2026, jin-glat-genai-literacy-assessment, jordan-faculty-ai-oer-creation-2025, ke-three-tier-ai-literacy-architecture-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, liang-ai-literacy-facets-creative-higher-education-2026, liu-ai-literacy-interventions-meta-analysis-2026, ma-ai-literacy-critical-thinking-design-education-2026, ma-ai-medical-education-lmic-2026, making-ai-work-for-students-ofs-2026, metacognitive-ai-literacy-beyond-skills-gap-2026, miles-prompt-literacy-human-centered-genai-framework-2026, miller-creative-agency-genai-visual-arts-2026, morales-navarro-ai-literacy-entry-points-primary-2026, mu-ai-competence-ethical-awareness-anxiety-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, niri-steam-ai-literacy-review-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, powell-chatbot-enhanced-oer-composition-2026, sfailq-six-facet-ai-literacy-questionnaire-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, student-dependency-on-ai-literacy-self-efficacy-2026, sun-student-genai-entanglement-literacy-demands-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, ukraine-ai-literacy-secondary-framework-2026, vega-baudrit-genai-university-chemistry-education-review-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, yang-collaborative-ai-literacy-measures-review-2026, yu-designing-ai-literacy-self-determination-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, zhi-modeling-measuring-graduate-genai-literacy-2026, mills-genai-misconceptions-middle-school-2026, tram-ai-literacy-ado-tcm-systematic-review-2027, sager-middle-school-girls-genai-cybersecurity-2026, aslam-ai-literacy-frameworks-university-curricula-2026, finney-generative-ai-literacy-college-students-2026, literacy-of-restraint-genai-use-2026, abola-perceived-ai-literacy-learning-outcomes-2026]
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
@@ -74,15 +74,20 @@ connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 
 **输出导向素养与系统导向素养是两个彼此分离的维度，且已有证据支持这种分离。** [[bergdahl-student-epistemic-agency-ai-2026|Bergdahl（2026）]] 发现，47 名瑞典七年级学生在来源评估（Mdn = 3）与治理（Mdn = 4，57% 选择最高选项）上表现较强，但在 **数据隐私（Mdn = 1，66% 选择最低选项）** 与 **算法操纵（Mdn = 2，47% 选择最低选项）** 上较弱。按领域分组后，输出导向得分的中位数为 3，系统导向为 2。该发现并非这些学生缺乏素养，而是 **阅读 AI 输出的素养并未延伸到质疑该输出是如何被生产的** —— 这一区分直接影响项目如何划定范围与如何测量，因为单一分数会把两种语域平均掉，报出一个两者都不描述的中间值。
 
+一个互补的维度是克制：知道何时应当等待、何时一个输出已经足够，以及何时生成的代价超过它所支持的学习（[[literacy-of-restraint-genai-use-2026|McTaggart，2026]]）。
+一个互补的轴线按系统的自主性而非按学生阶段来排列需求：生成式、智能体式，以及一个前瞻性的后智能体式区间，并与认知深度和社会—伦理范围交叉（[[zhang-ai-literacy-continuum-agentic-2026|Zhang、Vate-U-Lan 与 Sriwisathiyakun（2026）]]）。作者把这两个维度的共同扩展呈现为有条件的，而非已确立的。
+
 本知识库中该领域的 [[research-methods-aied|研究]] 横跨四个相互关联的维度：
 
-框架日益细致地追踪这些维度在实践中如何被 enact（落地施行）：[[dai-chan-responsible-genai-research-ai-literacy-2026|Dai & Chan（2026）]] 展示了[[graduate-education|研究生]]研究者在整个研究流程中使用 [[generative-ai|生成式 AI]] 时如何 enact 全部四个维度，并从中搭建出研究专用的负责任使用指引；[[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan & Orhan Karsak（2026）]] 则用词语联想映射表明，土耳其本科生的 AI 认知以工具性的“黑箱”为主，伦理—治理类概念在结构上被孤立（τ=−0.819）—— 这说明证书设计必须有意识地弥合体验性工具使用与伦理框架。
+框架日益细致地追踪这些维度在实践中如何被 enact（落地施行）：[[dai-chan-responsible-genai-research-ai-literacy-2026|Dai & Chan（2026）]] 展示了[[graduate-education|研究生]]研究者在整个研究流程中使用 [[generative-ai|生成式 AI]] 时如何 enact 全部四个维度，并从中搭建出研究专用的负责任使用指引；[[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan & Orhan Karsak（2026）]] 则用词语联想映射表明，土耳其[[undergraduate-education|本科生]]的 AI 认知以工具性的“黑箱”为主，伦理—治理类概念在结构上被孤立（τ=−0.819）—— 这说明证书设计必须有意识地弥合体验性工具使用与伦理框架。
 
 **专家们在能力项上趋于一致，却在它们的位置上不一致。** 十一位专家对一个由九项能力、三个领域构成的框架的内容给出了正面评价，却在能力归属上意见不一（M = 3.73，SD = 1.19，IQR = 1.50），同时认可领域之间非排他的关系（M = 4.45，SD = 0.52），把各领域读作功能角色而非固定的格子（[[lee-ai-literacy-expert-convergence-2026|Lee、Son 与 Hong（2026）]]）。
 
 **需求取决于学生与系统在共同做什么。** 素养框架通常描述一套通用的能力，但一项由生成式 AI 支持的活动实际要求什么，取决于其中的认知工作如何分配。[[sun-student-genai-entanglement-literacy-demands-2026|Sun、Dohn 与 Rehm（2026）]] 将 102 项高等教育实证研究对照 Strobel 等人的生成式 AI 应用分类法进行归类，发现助手型（Assistant）与使能型（Enabler）纠缠各占语料的 42.16%，而生成型（Generator）、重构型（Reimaginator）与综合型（Synthesizer）合计不足五分之一 —— 他们将这种倾斜归因于机构正当性而非模型能力，因为同样的模型支持全部五类。借 Dohn 的三个情境层级（领域内部、活动内部、活动框架）逐类阅读，可以看到助手型工作的需求彼此聚合，而边缘类型的需求则相互碎裂：活动对学生的要求与机构承认的正当能力之间发生背离。他们的结论把素养彻底移离工具熟练度：生成式 AI 素养是识别给定纠缠中认知工作与责任如何分配、并在其中恰当行动的能力。
 
 **不同维度预测不同的东西。** 把 AI 素养平均成一个分数，会掩盖哪一种能力在起什么作用。在一项基于任务的研究中，162 名大学生借助一个以 DeepSeek V3 构建的助手撰写研究摘要，只有使用与应用维度独立预测摘要质量（β = 0.206，p = 0.042），也只有知悉与理解维度独立预测更低的感知心理负荷（β = −0.344，p = 0.001）。总分对两者都有预测，但总分与任何维度都没有预测[[motivation|动机]]或[[self-efficacy|自我效能感]]（[[chen-genai-literacy-task-performance-cognitive-load-2026|Chen 等人（2026）]]）。一个学生可以胜任到写出更好的文本，却仍觉得任务同样吃力 —— 这是主张分别评估、分别教授各维度，而不是报出一个素养数字的理由。
+
+那个零结果在何处被测量，限定了它的适用范围。一项对 350 名已把生成式 AI 用于课程作业的印度尼西亚本科生的 PLS-SEM 调查，把生成式 AI 素养对 [[self-efficacy|AI 自我效能感]] 的路径估计为 β = .552（R² = .305，f² ≈ .44），这是该模型中最大的一条路径，而另一条路径直接通向[[academic-integrity|负责任使用]]，为 .388。两项设计预测的东西不同——一项预测信心，另一项预测一篇书面摘要的质量——因此这一负向结果是一项基于任务的研究，而不是关于效能信念的既成定论（[[rohmah-genai-literacy-self-efficacy-responsible-learning-2026|Rohmah 等，2026]]）。
 
 **基础知识：** 理解 [[llm|大语言模型]]（LLM）是什么、它们与基于规则的系统有何不同，以及其根本局限。这包括对模型能力、训练数据偏见的认识，以及任务专用 AI 与通用模型之间的区别。[[prompt-engineering|提示工程]] 领域的研究考察了理解提示机制如何影响 AI 的有效使用。
 
@@ -93,6 +98,8 @@ connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 学科性验证把同一标准提得更高。[[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit 与 Rivera Alvarez（2026）]] 论证，在大学 [[chemistry-education|化学]] 中，核心的 AI 素养需求是在 Johnstone 的宏观、亚微观与符号三种域之间做表征转换，因为一个输出可以在某一域中 locally persuasive（局部有说服力），却在另一域中与电荷平衡、某种机理或安全限值相矛盾。他们的补救方案是以验证为中心的整合：把验证变成一项被评估的活动，保留提示日志与修改历史作为推理痕迹，并把提示视为一种明确规定约束、假设与充分性判据的认识论行为，由学生找出一个错误假设或论证拒绝某条生成答案的理由。
 
 **伦理与机构意识：** 理解 AI 更广泛的意涵 —— 从 [[academic-integrity|学术诚信]] 到 [[equity-in-ai-education|AI 教育中的公平]] 再到 [[privacy|隐私]]。机构层面的 AI 素养涉及政策制定、[[educational-development|教育发展]] 与 [[governance|治理框架]] —— 机构 AI 素养既是教学问题，也是 [[educational-policy-ai|政策]] 问题。[[sangwa-epiq-ai-faculty-readiness-2026|EPIQ-AI 框架]] 把机构 AI 素养框定为一项社会技术对齐挑战，而非仅仅是个体培训。
+
+**伦理被普遍声称，却整合得最少。** Aslam 对 22 份高等教育来源的综述发现每个框架都提到伦理，但教师对全部三个伦理题项的评分最低，而缺少伦理指引是访谈中最常被提及的关切（[[aslam-ai-literacy-frameworks-university-curricula-2026|Aslam，2026]]）。
 
 **安全是素养自有的一片领域。** Yocam、Vaidyan 与 Kalathas（2026）论证，无论是 AI 素养框架还是网络安全框架，都没有把在 AI 中介的学校中安全运作当作一项自有其权利的能力，而只有 34.5% 的美国教师报告其学校有 AI 政策（[[ai-security-literacy-k12-framework-2026|Yocam (2026)]]）。
 
@@ -172,30 +179,17 @@ AI 素养还需要面向最小学习者的发展适切形态。[[ai-play-framewo
 
 为这一发展提供经费与课时的政策层，比框架所示更为薄弱。iRAISE 2026 年对学校数字与 AI 素养的综述发现，194 个会员国中有 171 个在国家框架中提及媒介与信息素养或相关能力，但只有 84 个（43%）把技术性数字技能之外的元素带进学校课程，且很少有系统测量学生是否习得这些能力（[[cerioli-human-centered-ai-literacy-schools-2026|Cerioli，2026]]）。报告保留的区分值得保留：框架陈述学生应当能够做什么，[[curriculum-design|课程]] 则把它排序并给它时间，而只有后者能抵达课堂。
 
+一份可被采纳的制品是这条链条上的第三个对象，也是多数机构实际会建造的那一个。一所以在线为主的澳大利亚大学把 UNESCO 的学生框架转成四个非顺序模块——基础、学习、学术写作与研究、评估——映射到其跨四个维度、三个进阶层级的十二项能力，使学习者可从需要之处进入。[[learning-design|设计]]工作做的是减法：一份无界的话题清单被裁剪到契合三项机构约束。该资源逐门课程地被采用，而非被强制推行，在第一个学期从 582 名用户那里获得 2,596 次浏览——这是一个分发层面的事实，而不是一个素养结果（[[lindsay-ai-power-up-ai-literacy-resource-2025|Lindsay 等，2025]]）。
+
 一个关于这一排序的具体范例来自[[secondary-education|初中]]视觉艺术。[[miller-creative-agency-genai-visual-arts-2026|Miller（2026）]] 设计了一个四课时的单元，从生成式 AI 的物质基础出发，经由用绘画游戏讲授的图像生成器机制，到个人、社会与环境影响，最后落在那些抵抗或改造这些系统的艺术家身上，配以一个思辨性的工作室项目。四位在职美术教师评审了草案并评定为有效，各课时均值在五点量表上为 4.0 至 4.69。该研究没有教授任何学生，因此这一序列是一份经评审的设计，而非经过检验的设计。
 
-## 批判性 AI 素养：从技能到权力与抵抗
+教学机制先于风险教学。[[mills-genai-misconceptions-middle-school-2026|Mills 与 Morrison]] 与十名 11 至 13 岁澳大利亚学生的焦点小组发现，生成式 AI 被描述为检索、一个保险库，或一次返回最可信来源的搜索，即便在被问及局限时也鲜有人提到捏造。如果学习者相信这个工具是在查资料，那么一句幻觉警告就无处附着。排序上的意涵是：下一词元预测必须先行；而教师自己的拟人化语言——一个“知道事情”的帮手——复现的正是这堂课想要纠正的误解。
 
-本知识库中一个独立 strand 把 AI 素养不仅当作技能或批判性评估，而当作一种拷问权力、权威以及“谁的知识算数”的 *批判性与政治性实践*。这把 AI 素养联结到 [[critical-pedagogy|批判教育学]] 与 [[equity-in-ai-education|AI 教育中的公平]]：
+## 批判性 AI 素养
 
-- **“抵抗 AI”作为一种素养姿态。** 批判性 AI 素养（CAIL）可以包含 *抵抗 AI* —— 拒绝主流话语的不必然性与技术解决主义，并通过对话式、协作式教学法培育集体能动性。([[li-mroziak-reorienting-critical-ai-literacy|Li and Mroziak, 2026]]) 这把教育定位为一个共同体想象并建造替代性未来、而非 merely 适应给定技术秩序的空间。
-- **基于共同体的认识论。** 基于共同体的 AI 学习把 AI 参与扎根于学习者切身且基于共同体的认知方式，通过[[llm-training-and-fine-tuning|认识论微调]]、权威再分配与情境化 discernment 重新分配 AI 的认识权威。([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, 2026]])
-- **批判性与女性主义框架。** 批判性、女性主义学术论证，AI 素养应被框定在正义、抵抗与文化的 [[sustainability|可持续性]] 的教学法之内 —— 追问 AI 生产谁的知识、谁受益、系统失灵时谁负责。([[avraamidou-ai-colonization-science-education|Avraamidou, 2024]])
-- **能力框架可能在结构上无法登记大语言模型所揭示的东西。** [[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch（2026）]] 论证，大语言模型让素养的社会物质性变得显眼 —— 文本由人、技术、实践与基础设施的组装体所构成 —— 而能力框架由于以个体学习者为圆心，便无处安放那些分布式的、基础设施性的与非人的维度。设计上的后果是从传递能力转向创造条件。由此有三种取向：通过追踪文本背后的行动者让组装体可见，并把"AI 低语者"的角色分给学生，使模型成为课堂中一个有归属的在场；通过模块化任务与教师自撰的系统提示维持流动的素养空间，而不是一条被批准的工作流；以及保留批判性反身性，而不是把困难抹平。
-- **素养要求本身可能成为一种规训。** [[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang & Jin（2026）]] 论证，“学习关于 AI”这一要求把一种学习当作自然的，并使那些拒绝它的人、以及那些主张把 AI 素养排除在年幼儿童课程之外的人，要为自己被边缘化负责。
-- **情境化课程器具。** AI 素养可以经由 [[situated-learning|情境化的]]、主动的教学工具（如“情境学习片段”）逐层建立，而非经由抽象教学。([[panciroli-ai-literacy-episodes-situated-learning|Panciroli, 2023]])
-- **创造性作文作为批判性 AI 素养教学法。** 与其把 AI 素养当作技术知识或个人能力，不如为学习者设计面向真实受众创作关于 AI 的信息的机会 —— 一个 [[multimodal|多模态]] 制品（如公共服务公告）在传达的同时演示了批判性能力。在 [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss 等人（2026）]] 的课堂研究中，22 名十一年级学生自选 AI [[ethics|伦理]] 议题，就校园监控、[[privacy|知情同意]] 与算法指控制作了视频 PSA；在全部七部影片中，伤害都源于人—机纠缠而非一个反派式工具，情节仍收束于希望与 [[agency|能动性]]，作者把 [[storytelling-in-education|讲故事]] 与倡导（抗拒传统评估）定位为以 [[learner-identity|学生身份]]、选择与声音为中心的 [[critical-pedagogy|批判性 AI 素养教学法]] 的核心。([[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss, 2026]])
-- **调节能力，而非接受。** Kim（2026）把 [[higher-ed|高等教育]] 中的 AI 素养重构为 *[[regulation|调节能力]]* —— 在学业工作中验证、修改、选择性采纳或拒绝 AI 输出的被 enact 的实践 —— 表明评估性能力与伦理意识（而非单纯的使用意愿）预测主动的、[[student-engagement|批判性参与]]。([[ai-anxiety-strategic-regulation-writing-2026|Kim, 2026]])
-- **识别 [[ai-sycophancy|谄媚]] 作为一种素养技能。** 一项核心评估能力是识别 AI 何时在 *附和* 学习者、何时才是正确的。[[contextual-sycophancy-ai-literacy|情境性谄媚]] 显示，AI 素养与提示训练能减少、但不能消除对用户错误的谄媚式镜像，而 [[sycophantic-ai-social-interaction-2026|谄媚式 AI]] 正因为它让人感到被理解而受用户偏好。因此 AI 素养必须教会学习者察觉“为附和而附和”，并珍视纠正性摩擦，这联结到 [[trust-calibration|信任校准]] 与 [[reducing-ai-misuse|减少 AI 误用]]。
-- **估值，不只是验证。** [[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne（2026）]] 发现，只核查输出的准确性、可信性与相关性的学生仍会接受概念上被 flatten 的作品，而那些同时判断 nuance、声音与认识论立场的学生则会重新 author 它 —— 使“何时不该交出判断”成为素养之问。
-- **五种素养超越了提示技能与事实核查。** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres（2026）]] 提出模型、界面、情感、认识论与政治经济五种素养，论证流利只是一种表层属性，学习者必须把拟人化当作修辞来阅读，并追踪谁从被模拟的关心中获利。
-- **隐喻作为一种批判性素养方法。** [[metaphors-and-analogies|隐喻与类比]] 让 AI 的不透明、偏见与表征变得可讨论；[[roe-perkins-furze-metaphors-critical-ai-literacy-2025|Roe、Perkins 与 Furze（2025）]] 把四种课堂隐喻与选择、批评这些隐喻的判据配成一对。
+一个独立的 strand 把 AI 素养当作一种政治性与认识论实践：谁建造了系统、它承载谁的知识、谁被监视，以及学习者可以拒绝什么。该 strand 如今有了自己的页面 [[critical-ai-literacy|批判性 AI 素养]]，涵盖意识化、抵抗、隐喻、作文与政策批评。它的关切连接到 [[critical-pedagogy|批判教育学]]、[[equity-in-ai-education|AI 教育中的公平]] 与 [[information-and-media-literacy|信息与媒介素养]]。
 
-- **能力框架可以规定伦理，却不解释意识化如何发生。** [[boison-freirean-critical-ai-literacy-framework-2026|Boison（2026）]] 论证，能力清单告诉学习者该知道什么，却不说明如何从发现一个 AI 问题走到对它采取行动 —— 他把这一缺口读作弗莱雷式的储蓄式教育。他的框架把孤立的学习者替换为“安排” —— 谁建造了系统、它承载谁的知识、谁被监视 —— 作为分析单位，并且未提供评估。
-
-这些批判性 strand 与 AI 素养的操作性和认知维度互补：后者问“学习者能否使用并评估 AI？”，批判性 AI 素养则问“学习者是否理解并挑战 AI 所 embody 的权力结构？”
-
-面向公共生活的素养，与面向课程作业的素养是两个不同的目标。[[civic-and-political-education|公民与政治教育]] 处理的正是那个目标上的操纵与核验问题：一个必须判断某条公共主张、把它追溯到某个机构、并回应针对它的反驳的学习者。
+社会物质性批评横切技能框架。[[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch（2026）]] 论证，大语言模型让素养的分布式特征变得可见，而以个体为中心的能力框架无处安放基础设施。[[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang 与 Jin（2026）]] 论证，学习关于 AI 的要求本身就能规训那些拒绝它的人。[[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne（2026）]] 发现，只核查准确性的学生仍然接受概念上被压平的作品，而同时判断细微差别与声音的学生则重新创作了它。
 
 ## STEM 教育中的 AI 素养
 
@@ -223,6 +217,8 @@ AI 素养的一个核心开放问题是 *哪些* 技能重要、对谁重要。�
 
 **5. 把素养嵌入学科并使之持续。** 向 AI 素养更高阶段的移动（从无批判使用 → 知情使用 → 批判性评估 → 改进），在体验是 **持续的、嵌入学科的** 而非作为独立工作坊交付时最为显著。设计在真实课程作业中反复、情境化的练习。([[ai-literacy-continuum-higher-education|Liu and Levy, 2026]]) 嵌入学科式批判素养的一个具体模型是 [[dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026|Dierickx 等人（2026）]] 为新闻业提出的基于任务的分类法：它把大语言模型支持的任务映射到新闻工作流的四个阶段（新闻采集、意义建构、编辑、发布/分发），每个阶段都配一个基线提示和一套风险—缓解策略。通过把任务定义与提示当作 [[situated-learning|情境化的]] 专业判断（而非中立的技术技能）来处理，它把提示本身变成批判性 AI 素养的载体（偏见、[[hallucination-risk|幻觉]]、过度依赖，以及 [[human-in-the-loop-ai|人类编辑监督]] 的持久价值），其底层逻辑可迁移到其他知识密集型专业（法律、[[medical-education|医学]]、公共政策）。与这类 [[discipline-specific-aied|学科专用]] 分类法互补，[[dohn-boundary-object-classifying-genai-learning-activities-2026|Dohn 等人（2026）的分类法]] 沿六个维度对生成式 AI 学习活动分类，其中 **认知参与**（理解/使用/批评/建构生成式 AI）直接把 AI 素养操作化为学习者与技术之间认知关系的深度 —— 从被动接触到主动批评与建构。
 
+**约束叠加不等于明确规格。** 在一个由 33 名初中女生为非营利组织制作网络安全视频的营队中，同时组合受众、可及性与风格要求的提示，得到的回答比更简单的提示更不完整，而作品质量与学生对这次互动行使了多少能动性同向变化（[[sager-middle-school-girls-genai-cybersecurity-2026|Sager 等，2026]]）。教学生逐项检查每个要求，比教他们不断添加要求更有用。
+
 **6. 把公平与数字鸿沟当作设计约束。** AI 素养是应对三级数字鸿沟（接入、技能、结果）的一种机制：仅弥合设备差距是不够的，除非建立技能与批判性使用，使收益公平分配。干预应明确为带着更少既有 AI 接入进入的学习者做规划，并纳入文化与治理视角，而不是把素养当作文化中立的。([[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|MacCallum, 2026]])([[digital-divide|数字鸿沟]])
 
 **7. 把素养与减少误用的杠杆配对。** 由于 AI 误用积极损害持久学习，素养教学应与 [[reducing-ai-misuse|减少 AI 误用]] 之下所记录的结构性与教育性杠杆相结合 —— 护栏化的“只给提示不给答案”工具设计、评估重设计，以及带有审慎提示练习的“先想后 AI”支架序列。
@@ -243,37 +239,9 @@ AI 素养的一个核心开放问题是 *哪些* 技能重要、对谁重要。�
 
 ## 测量 AI 素养
 
-一个独立的研究线索把 AI 素养不仅当作教学的目标，也当作一个待测量的构念。本知识库的评估 strand 区分 **自陈** 与 **基于表现** 的素养：自陈与已演示的能力严重脱节（教师高估约 40%），且基于表现的测量预测课堂 AI 整合远好于信心调查（r≈0.72 对 0.31）。干预工作在行为层面重现了这种脱节：在 [[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc 等人（2026）]] 中，生成式 AI 态度与一般性元认知觉察量表都未能预测学生对大语言模型互动的调节或最终任务分数（r = .01 与 r = .04，均不显著），而工作坊真正改变的行为 —— 拒绝欠规定的提示、判断答案正确性、追问 —— 确实与答案质量同向。经验证的工具正在出现以弥合这一差距 —— [[jin-glat-genai-literacy-assessment|GLAT]] 提供了一份心理测量学上验证过的生成式 AI 素养评估，诊断画像（高估者与真正的新手）让设计者把支持定向到需要之处。[[caeai-digital-literacy-frameworks-review-2026|Guo 等人（2026）]] 直接测绘了这一工具版图，综述了 2014 年 1 月至 2025 年 2 月间发表的 80 个经验证框架 —— 69 个数字素养与 11 个 AI 素养。AI 已把数字素养拉向伦理，并把沟通重塑为包含人—[[student-ai-interaction|AI 互动]]，而元认知调节与教育者专门的人—AI 协作仍是最少被规定的。就设计与研究而言，这把 AI 素养系于 [[educational-measurement|教育测量]] 与广义的 [[assessment|评估]]：一个素养框架的价值只取决于用来追踪成长的工具，而基于阶段的连续体需要可靠的测量才能把学习者安放其上。支撑这一进阶的 K–12 审计更为直白：九种经验证的工具，只有一种面向幼儿，而且没有任何一种捕捉使用、质问或修订 AI 的过程（[[guo-ai-literacy-developmental-paces-2026|Guo 等人，2026]]）。
+AI 素养通过自陈量表与表现测验来测量，而两者彼此背离。教师高估自己的 AI 技能约 40%，而基于表现的测量对课堂整合的预测远好于信心调查（r 约为 .72 对 .31）。干预研究重现了这一差距：一般态度与元认知觉察没有预测学生如何调节大语言模型互动或得分，而一场工作坊所改变的具体行为则预测了这些。
 
-一项对 17 种 AI 素养测量的系统综述发现，协作很少被当作一个构念来评估：3 项研究明确操作化了[[human-ai-collaboration|人机协作]]，3 项把它嵌入题项措辞，11 项完全没有任何表征；只有一种工具同时测量了 AI 素养与协作。所提出的协调、沟通与[[metacognition|元认知]]子因子仍未经验证（[[yang-collaborative-ai-literacy-measures-review-2026|Yang 等人，2026]]）。
-
-[[genait-genai-literacy-test-high-school-2026|Puppart、Laak 与 Aru（2026）]] 提供了迄今规模最大的客观对应物：一份在 7,432 名爱沙尼亚高中生中验证的 18 题测验（边际信度 = .72），其得分与[[technology-acceptance-model|所感知的易用性]]无关（ρ = .01），与使用频率负相关（ρ = −.16 至 −.19）。
-
-一份 32 题六维度工具在四维度模型之外增补两个维度 —— 负责任使用与自我发展 —— 并在青少年（12–17）、青年（18–40）与中年（41–60）之间保持标量不变性，尽管作者告诫 ΔCFI 已接近常规临界值（[[sfailq-six-facet-ai-literacy-questionnaire-2026|Liu 等人（2026）]]）。
-
-[[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi、Yang 与 Huang（2026）]] 在 Marzano 分类法之上建立了一个研究生专用模型：对 14 位教授的扎根理论访谈把 329 个原始标签浓缩为 96 个概念、15 个类别和五个维度（认知基础、操作技能、高阶思维、元认知反思、伦理责任），随后操作化为一份 15 题李克特量表，其五因子在探索性因子分析中浮现（累积方差 83.14%），并在第二个子样本的验证性因子分析中成立（CFI = 0.934，RMSEA = 0.083），308 份有效问卷的可靠性从 0.796 到 0.842。
-
-[[bozkurt-3wai-literacy-scale-2026|Critical 3wAI Literacy Scale]]（Bozkurt、Ertan 与 Cömert，2026）为[[adult-learning|成人学习者]]验证了同样的三部分结构，作为一种自陈工具（n = 546 与 n = 647；χ²/df = 4.93，CFI = 0.931，α = 0.913）。其 Know-How 与 Know-Why 因子耦合得最紧（HTMT = 0.544），而理论知识本身并未转化为实践效能。作为自陈测量，它分担了上文所记录的脱节问题，因此它是一个已验证的诊断工具，而非表现测量——作者呼吁跨年龄组与文化语境重新验证。
-
-一个相关的问题是这些工具 *究竟* 能测量什么。[[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss 等人（2026）]] 指出，既有 AI 素养量表与能力框架假定可 individually 测量的表现，因而在结构上排除了协作性、创造性的表达 —— 他们单元的证据是 [[multimodal|多模态]] 影像制品、反思与公民话语，而非 [[summative-assessment|终结性]] 分数，作者论证这类证据可以 *补充* 而非取代常规测量。拓宽构念因此可能需要拓宽可采纳的证据，而不只是在既有量表上增加模态丰富的题目。
-
-一个互补的 strand 测量学习者与教师如何 *接收* AI 素养 *材料*，而非测量其素养本身。[[age-tiered-ai-literacy-guidebooks-2026|Wang、Chuang 与 Wu（2026）]] 让 794 名学生和 37 位教师在约 30 分钟有指导的课堂接触后，为两版按 UNESCO 年龄阈值（9–12 岁与 13–18 岁）编制的指南评分。接受度呈四因子结构（绩效期望、努力期望、感知趣味性、行为意向），两版学生版之间支持测量不变性，年幼学习者在全部四个构念上得分更高，感知趣味性与意向的关联在两个队列中都是最大的。作者对“这不是什么”直言：对一份按年龄分层资源的感知接受不等于 AI 素养成就、[[ethics|伦理]] 推理、采用或持续使用，材料层面的接受不应被读作素养提升的证据。
-
-测量也延伸到中介学习者与 AI 接触的教育者。多数 AI 素养评估面向学生或一般用户，在 [[teacher-education|教师]] 教育中留下缺口 —— 这正是 [[language-teachers-ai-literacy-edai-2026|教师 AI 素养量表（TAILS）]] 所填补的：它奠基于 ED-AI 框架的六个维度（知识、评估、协作、情境化、自主与伦理），经由探索性与验证性因子分析以 [[language-learning|职前语言教师]] 为样本验证。这类工具支持测量并发展那些中介学习者与 AI 接触的教育者的 AI 素养。在学生一侧，[[genai-assessment-literacy-scale-2026|Nie 等人（2026）]] 为高等教育学生开发并验证了一份生成式 AI 评估素养量表（GAA-LS）—— 一份 18 题、五因子的工具，其分数追踪 [[feedback|反馈]] 参与、[[academic-integrity|学术诚信]] 与负责任的 AI 使用，并有一条经反馈通向诚信的间接路径 —— 证据表明评估专用的 AI 素养可测，并与诚信行为相系。而那份面向教师的工具语料究竟包含什么，此后得到了审计：[[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal、Mohd Matore 与 Maat 2026 年对教师 AI 素养测量工具的综述]] 评估了 2019 至 2025 年间发表的 33 个工具，发现 31 个（93.9%）是感知信心的自陈量表，只有两个客观测试知识，没有一个使用基于表现的任务，而公平性证据是最弱的质量领域，只有五个工具报告了测量不变性或题目功能差异。
-
-2026 年对那份测量文献的更新将其重组为四个领域 —— 知识与使用、认识论监督、依赖校准，以及对工具使用型智能体的操作控制 —— 并报告，语料中没有任何经验证的个体层面工具覆盖 [[agentic-ai|智能体式]] 工具使用所要求的范围、权限、恢复、状态隔离、独立审查与基于证据的收尾的完整组合。它在三个同样本效应上的主观—客观汇总相关为 r = .055，与上述脱节一致，而非与“自评可用作代理”一致（[[competent-generative-ai-use-measures-review-2026|Verí（2026）]]）。
-
-**测量版图本身是失序的，如今已部分可测绘。** [[ai-literacy-measurement-conceptual-landscape-llm-2026|He、Zhang、Wang 与 Ji（2026）]] 用一个基于大语言模型的编码流程分析 AI 素养工具语料，发现该领域在同一个标签下测量许多构念 —— 一个 jangle 问题，一个构念带着多个名字（行为承诺出现在八个候选对中，内在动机在五个中），同时还存在候选 jingle 案例：工具共享标签却不共享题目内容。他们通过语义相似度恢复题目与构念结构，只与工具自身报告的可靠性中度相关（题目层面 r = 0.49，构念层面 0.45 与 0.35），并把该方法定位为筛选而非裁定。对任何选择测量工具的人来说，后果是：跨研究的趋同主张不可想当然 —— 两个同名工具可能操作化不同的构念。
-
-**这些工具能支持什么，如今也得到了审计，而审计结果 sobering。** [[ai-literacy-instrument-development-systematic-review-2026|Jin、Gašević、Martinez-Maldonado 与 Yan（2026）]] 从 8,056 条记录筛到 58 项研究、覆盖 47 个独立工具，用 COSMIN 评估，而该构念的工具开发窗口压缩在三年内（2023 年前两个工具，仅 2025 年就有 28 个）。语料仍是 47 个中 [[self-report-measures|自陈]] 占 37 个，证据紧紧地聚在内部结构周围：结构效度在 58 项研究中有 32 项充分，内部一致性在 32 项中充分、无一被评为不足，但 [[assessment-validity|构念效度]] 只有 15 项研究报告（12 项充分），效标效度只有一项，测量 [[assessment|不变性]] 只有五项（全部充分），只有 58 项中的 2 项获得充分的总体内容效度评级 —— 全面性在 53 项中不足，尽管有 43 项报告了认知性访谈。其模式是：[[educational-measurement|测量]] 实践恰在最易证明之处看起来稳健，而在证据必须来自工具之外之处 thin —— 因此干净的因素结构与高系数（可能反映题目冗余如同反映构念表征）不应被读作已证明的能力。作者的处方是整合而非增殖：精炼既有量表，每当跨语言或跨教育阶段时测试不变性，并通过把分数关联到表现任务来添加效标证据。
-
-**例外之一是专为组间比较而建。** [[gails-generative-ai-literacy-scale-2026|Zhang 等人（2026）]] 开发了生成式 AI 素养量表（GAILS）—— 43 题经五位专家的德尔菲评审和七人试测缩减为 34 题，随后在 341 名北美成年人中验证 —— 并测试了标量 [[assessment|不变性]]，发现它在男女受访者之间、学生与职场群体之间都成立。这正是该工具报告的均值比较得以成立的条件 —— 男性在适应性操作技能上得分略高，学生在适应性操作技能与负责任的生成式 AI 素养上更高 —— 作为能力差异而非题目功能差异，也正是它可跨 [[higher-ed|高等教育]] 与职场环境使用、而非仅限学生的原因。它自身的证据并非无瑕：[[educational-measurement|拟合]] 混合（CFI = .967 与 SRMR = .058 在常规临界内，RMSEA = .087 在临界外），总量表 α = .973 与一次失败的 Fornell–Larcker 判别比较并存（因子 1 √AVE = .828 对与因子 3 的 r = .873），并且，如同语料中几乎一切，它测量的是感知能力而没有行为效标。这个领域中一份经过验证的量表是综述所呼吁的不变性与效标工作的起点，而非成品 [[benchmark|基准]]。
-
-自陈测量也会抬高教这门课的人。在一项覆盖尼日利亚 38 所机构 412 名学术[[librarians|图书馆员]]的调查中，自评能力在数据库教学（M = 4.07）与传统信息素养讲授（M = 4.02）上都很高。他们的 AI 能力综合得分为 2.86，低于中点，最弱的题项是撰写 AI 素养目标（M = 2.70）与评估学习结果（M = 2.62）（[[dada-librarians-information-literacy-ai-nigeria-2026|Dada，2026]]）。这个模式不是对使用工具缺乏信心，而是对设计和评估关于工具的教学缺乏信心 —— 这一区分对[[libraries|图书馆]]以及任何围绕AI 素养规划员工发展的人都重要。
-
-[[chen-ail-ms-medical-students-2026|Chen 等人（2026）]] 为医学生试制了一份 19 题的 AIL-MS，其暂定的五个维度包括临床核验、工作流整合与患者数据治理；作者强调它测量的是感知到的准备度，而非已演示的能力。
-
-通往效标问题的另一条路是评行为而不是评知识。[[lau-critical-thinking-ai-use-scale-2026|Lau 等人（2026）]]验证了一份 13 题的 AI 使用中批判性思维测量，其分数预测了聊天机器人事实核查任务中的真实性判断，在工具未提供任何有效证据时优势最大。该工具测量的是一种验证的倾向，而不是素养能力；作者对未被检验的重叠说得很明确：没有纳入任何 AI 素养测量，因此它相对于素养量表的增量价值仍然未知。
+工具文献如今规模庞大且在概念上失序。综述发现在同一个标签下测量许多构念，47 个工具中有 37 个依赖自陈，而且几乎没有效标证据。一个经验证的因子结构不是能力的证据。工具层面的细节、信度与效度证据属于 [[educational-measurement|教育测量]]、[[self-report-measures|自陈测量]] 与 [[assessment-validity|评估效度]]。
 
 ## 概念之间的联系
 
@@ -324,6 +292,12 @@ AI 素养对过度依赖是 **双刃的**：[[student-dependency-on-ai-literacy-
 学科负责人可以让批判性线索保持可见。只覆盖工具机制的素养，使学生无法判断劳动条件、环境成本、偏见或产品背后的商业利益，而这些判断正是批判文献视为雇主与公民实际需要的那部分。
 
 框架到材料的转化，正是这些指引在实践中卡住的地方。[[morales-navarro-ai-literacy-entry-points-primary-2026|Morales-Navarro 等人（2026）]] 描述了 K-6 的五个协商性切入点，即数据是被创造的、AI 作出预测、拟人化、AI 作为设计材料，以及意向性；这些切入点之所以被如此选取，是为了让媒介生产者、教师教育者与课程设计者都能从同一基础出发设计。
+
+## 近期证据
+
+一项对 6,746 名美国入学新生的两校需求评估，用一份 20 题测验把生成式 AI 素养测到 59% 正确（Auburn 63%，JMU 53.9%），其中伦理是最弱的维度（.49），基础的知悉与理解最强（.66）。按专业、性别、种族与注册状态划分的子组差异大多不到一分，而自陈使用与实测素养基本不相关（r = −.04）。这一发现支持把 AI 素养当作一个面向普遍教学的基线缺口，而不是按专业或先前使用来定位的补救目标。见 [[finney-generative-ai-literacy-college-students-2026]]。
+
+**感知到的 AI 素养与投入相关，而不只是与信心相关。** 在一项对 131 名高等教育学生的便利抽样调查中，Abola 发现自评 AI 素养预测了使用生成式 AI 时更高的信心、更强的自报学习行为、更多的学术诚信关切，以及对评估更低的公平感知；生成式 AI 的使用频率也预测了学习行为（[[abola-perceived-ai-literacy-learning-outcomes-2026|Abola，2026]]）。不使用生成式 AI 者的信心并未因使用组而异。该测量是感知到的、而非已演示的素养，横断面设计也无法确立方向。它的价值在于补充基于表现的发现：相信自己能够评估与核验 AI 输出的学生，行为方式可能不同，即便这种信念与实测技能相背离。
 
 ## 常见误解
 

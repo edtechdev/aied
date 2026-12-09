@@ -1,16 +1,18 @@
 ---
 title: 学习者自主性
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
 ethics: [ethics]
 connected_faqs: [group-work-ai]
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 audience: [learners]
 confidence: high
 translation_of: concepts/agency
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -49,6 +51,8 @@ connected_articles: [tench-ai-policy-isnt-a-playbook-2026, genai-reliance-human-
 
 **[[mishra-control-vs-agency-history-2025|Mishra 等]]**把"控制 vs. 自主性"框定为教育 AI 中根本的、反复出现的张力——从早期的 ITS 直到今天的[[generative-ai|生成式 AI]]——使学习者自主性成为该领域争论的持久轴线。
 
+Bauschard 论证，在 AI 时代，自主性是错误的目标，因为这一构念所测量的东西——选择、规划、坚持——是表现，而任何可以被规定的表现都可以由机器复制。模型无法拥有的是地位（standing），即当一个社群能够定位责任并把后果附着于某个人时，它所授予的那种身份。因此，保护学习者对一项任务的控制，并不能说明是否有人对结果负责；而一种移除利害却保留选择的教学法，产出的只是表面上胜任的表现，其背后没有人为之负责。设计问题于是从把多少控制权交给学习者，转向学习者必须为什么、向谁作出交代（[[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard，2026]]）。
+
 **对智能体式工具而言的零和自主性观：** [[emancipatory-ai-learner-flourishing-2026|Prieto 与 Dimitriadis（2026）]]论证，教育 AI 工具被赋予的自主性越多，学习者保留的就越少——自主性实际上是一场零和博弈，而当下的以人为中心的设计路径（如价值敏感设计）并不充分，因为过度依赖与孤立是由更宽的系统性因素以及人倾向于走最容易的路所驱动的。他们的解放性设计愿景朝向复杂系统中的学习者繁盛，把保全与培育学习者自主性当作生成式 AI 设计的核心目标，而非事后之想。
 
 **自主性是一种目的，不只是一种能力：** 上述框架问的是学习者保留了多少自主性，而[[fagerlund-competency-agency-purposes-ai-education-2026|Fagerlund 等（2026）]]问的是[[ai-education|AI 教育]]是*为了什么*。他们访谈了十三位从学前到九年级的芬兰教师，了解其用 AI 教学与教 AI 的目的，并通过 Biesta 的教育目的三域（资格化、社会化、主体化）来解读这些叙述，发现能力是最清晰、最具体的终点：教师希望学生把 AI 理解为一种社会技术现象并使用其工具。主体化，即与 AI 之间自决的、个人意义化的投入，被确认为重要，却未被给出具体的教学策略，教师只是诉诸泛泛的讨论与沉思，而非设计好的活动。作者提出**有据的 AI 自主性**作为一条启发式，把主体化置于中心，同时把[[ai-literacy|各项能力]]当作其解释性基础，帮助学生看到有哪些选项存在并选择要追求什么。实际的后果是直接的：一种技能优先的[[curriculum-design|课程]]可能挤掉它本应服务的能动性目的，而补救办法是让 AI 教育之"为何"显明，而不是往清单上再添一项能力。
@@ -70,7 +74,7 @@ connected_articles: [tench-ai-policy-isnt-a-playbook-2026, genai-reliance-human-
 
 代价取决于被委派的是哪一层：在一项为期八周的写作研究中，委派推理——论据、反论、证据解读——与独立表现的负向关联最强（ab = −0.34），而自我调节的写作削弱了它却从未逆转它（[[layer-sensitive-cognitive-offloading-writing-2026|Chen（2026）]]）。
 
-一项对 85 个固定写作小组中 342 名本科生的三波面板研究给了这一关切一个时间方向：在随机截距交叉滞后面板模型中分离出稳定的个体间差异之后，高于平常的[[generative-ai|GenAI]]依赖预测了随后更低的感知自主性，而自主性到依赖的路径更弱且无统计支持。置信区间与蒙特卡洛敏感性分析留下了小幅反向效应的可能。它的日志数据也警示不要把使用量读成自主性丧失——自报的依赖确实与 AI 使用强度对应，但日志无法区分策略性咨询与[[cognitive-offloading|卸载]]或顺从，因此[[visualization|仪表板]]应当在阅读强度的同时，也看话语、反思与修订的证据。（[[genai-reliance-human-agency-collaborative-learning-2026|Wu 与 Lu，2026]]）
+一项对 85 个固定写作小组中 342 名[[undergraduate-education|本科生]]的三波面板研究给了这一关切一个时间方向：在随机截距交叉滞后面板模型中分离出稳定的个体间差异之后，高于平常的[[generative-ai|GenAI]]依赖预测了随后更低的感知自主性，而自主性到依赖的路径更弱且无统计支持。置信区间与蒙特卡洛敏感性分析留下了小幅反向效应的可能。它的日志数据也警示不要把使用量读成自主性丧失——自报的依赖确实与 AI 使用强度对应，但日志无法区分策略性咨询与[[cognitive-offloading|卸载]]或顺从，因此[[visualization|仪表板]]应当在阅读强度的同时，也看话语、反思与修订的证据。（[[genai-reliance-human-agency-collaborative-learning-2026|Wu 与 Lu，2026]]）
 一个互补的叙述拓宽了 SRL 而非取代它：[[de-barba-srl-genai-2026|de Barba（2026）]]区分了调节（管理自己的过程）、整合（在时间与语境中组织自我）与定位（批判地解读环境所测量的东西），并论证面向自主性的设计必须把学习者从"条件之内的自主性"带到"对条件的自主性"，而不是优化行为代理指标。
 
 - **为自主性而设计：** 面向[[educational-robotics|生成式社交机器人]]的基于知识的设计（[[teachy-mini-generative-social-robot-higher-ed-2026|Teachy Mini]]）应对了诸如过度依赖这类侵蚀学习者自主性的风险。
@@ -92,6 +96,8 @@ connected_articles: [tench-ai-policy-isnt-a-playbook-2026, genai-reliance-human-
 持续的边界工作，而非工具技能，才把自主性与委派区分开来： 用同一个检索锚定工具的学生，无论约束并重写它的输出、还是早早让出解读，都产出了打磨程度相当的工件，因此差别只出现在提示、延迟、纠正与拒绝之中（[[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne，2026]]）。
 - **行动、知道与回答不是同一件事。** 一项对 366 篇[[generative-ai|GenAI]]高等教育摘要的语料库辅助话语分析，把 AI 命名为主体 2,050 次，却从未让它成为可问责的，而评判输出与验证断言的责任被放在学生身上：语法上的激活、功能上的能动、认识论上的权威与规范上的问责彼此分离（[[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal，2026]]）。
 - **自主性有三种模式，而第三种由政策供给。** 只有 18% 的教师与 24% 的校长报告学校有[[educational-policy-ai|AI 政策]]，多数教育者在没有代理性自主性为其行事的情况下行使个体自主性——即 Bandura 的第三种模式，由机构规则供给（[[tench-ai-policy-isnt-a-playbook-2026|Tench、Weinstein 与 James，2026]]）。
+
+移除教师的指导，本身并不会把决定权交给孩子。[[dibane-human-centred-ai-pedagogy-primary-math-2026|Dibane]]在一个框架而非一项研究中论证，一堂 AI 中介的课可能把一项决定移向系统，而不是移向孩子，并命名了这一区别。自主性交接（agency handover）是把策略选择、表征、论证与求助可逆地转移给孩子，而决定漂移（decision drift）是同一项决定落在模型上，因为没有人规划由谁来持有它。该框架还补充了一个具有实际力量的边界条件：无论交接到何种程度，教师都保留保护与教学问责。
 
 ## 自主性作为一种涌现的、交互的现象
 
@@ -119,7 +125,7 @@ connected_articles: [tench-ai-policy-isnt-a-playbook-2026, genai-reliance-human-
 [[learner-identity|学习者身份]]与学习者自主性容易混淆，然而它们命名不同的东西——而两者都被 AI 重塑。
 
 - **自主性是施行的；身份是被栖居的。** 自主性是*当下*有意地行动并主导自身学习的[[situated-learning|情境性]]能力——一种可变的、交互的属性。身份是更持久的、叙事性的"自己是*谁*、正在*成为*谁"的感觉。自主性是一个*过程*；身份是一种*存在状态*，从它累积而来。
-- **身份是被内化的自主性。** 反复的能动行为——选择、创作、坚持——正是一个学习者把自己看作一个能动的、有胜任力的人的方式。身份是自主性跨时间的沉淀，由承认与归属感强化。
+- **身份是被内化的自主性。** 反复的能动行为——选择、创作、坚持——正是一个学习者把自己看作一个能动的、有胜任力的人的方式。身份是自主性跨时间的沉淀，由承认与[[belonging|归属感]]强化。
 - **不同的失效模式。** 自主性被[[cognitive-offloading|过度依赖]]与被动接受所侵蚀（学习者停止主导推理）；身份被作者身份的丧失与胜任力威胁所侵蚀（学习者不再觉得产出是自己的，或不再觉得自己属于这个领域）。[[jin-emergent-learner-agency-implicit-hai-2026|AI 对认识劳动的隐含重新分配]]主要是一个自主性关切；创意领域的[[t2i-competence-paradox-2026|胜任力悖论]]主要是一个身份关切。
 - **两者都必须被设计。** 面向自主性的设计保全控制与选择（有边界的[[desirable-difficulties|摩擦]]、[[human-in-the-loop-ai|人在回路]]的监督、[[explainable-ai|透明]]）；面向身份的设计保护作者身份与承认（[[authentic-assessment|真实性评估]]、对 AI 与人贡献的清晰归属、让学习者主张一个领域的任务）。只保护自主性而不保护作者身份，保住了控制却保不住自我价值——反之亦然。
 
@@ -142,6 +148,12 @@ connected_articles: [tench-ai-policy-isnt-a-playbook-2026, genai-reliance-human-
 [[wang-consequential-human-agency-higher-education-2026|Wang（2026）]]论证，若没有使判断产生后果的制度条件——通知、可理解的理由、人工复核、申诉与覆盖，以及有记录的问责——AI 能力本身并不充分；他并把自主性重新框定为在与制度权威的互动中达成的东西，而不是个体所持的东西。大学作为采购者、评估权威与监控使用者，既可以促成也可以约束自主性，从而把问题从仅仅学习者的能力，转向判断得以改变 AI 中介之决定的权利与程序。
 
 - **被委派的自主性作为一种机制，不只是一种风险。** [[yan-agentivism-learning-theory-ai-2026|Yan 与 Gašević（2026）]]把认知工作向 AI 的委派当作学习发生方式的一部分，而非仅仅对它的威胁：在他们的叙述中，受协助的表现只有在学习者保持对问题设定、标准设定与答案论证的责任时，才成为持久的能力——他们称这种劳动分工为被委派的自主性。这使分配本身成为设计变量，因为同一个工具可以保全也可以消解学习者自主性，取决于它吸收了哪些责任。
+
+**分数下降可能是判断力的上升。** Chen 与 Leung 为 45 名十年级学生教授了为期十周的 AI—社会性科学议题课程，并在前后测量了社会性科学取向：四个维度全部下降，其中生态世界观降幅最大，从 5.53 降至 4.94（[[chen-leung-ai-ssi-intellectual-humility-2026|Chen 与 Leung，2026]]）。对六名学生的访谈表明，这一变化并非脱离投入。他们的叙述从绝对化的判断转向有条件的、权衡证据的判断，作者把这解读为智识谦逊，而非自主性的丧失。自评量表记录的是信心，而不是信心背后的推理。
+
+## 近期证据
+
+一项 2026 年针对 30 名中国英语外语（EFL）教师的质性研究补充了一种事件层面的叙述：当教师在委派生成性工作的同时保留评价与决定的权威时，自主性得以保全；而当他们接受了自己无法论证其理由的输出时，自主性便被侵蚀。使用频率并不能预测这一模式；每日使用者描述了两条路径。该研究区分了 AI 辅助的决定（教师能够解释这一选择）与 AI 主导的决定（理由追随模型的输出），这使"自主性作为权威而非独立"的叙述更为锋利。参见 [[zu-teacher-autonomy-human-ai-efl-2026]]。
 
 ## 常见误解
 

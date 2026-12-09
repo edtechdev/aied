@@ -1,7 +1,7 @@
 ---
 title: AI 教育
 created: "2026-09-22T14:35:06-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -70,7 +70,7 @@ connected_notebooks:
 本领域的概念覆盖由若干 **总括页面** 锚定，它们把相关概念组织成可导航的脉络。这些是探索该领域的好入口：
 
 - **AI 教育** —— 本领域的总览与全部内容的导图。
-- **[[ai-literacy|AI 素养]]** —— 理解、使用与批判性评估 AI 的总括页面，横跨 [[prompt-engineering|提示工程]]、[[critical-thinking|批判性思维]]、[[ethics|AI 伦理]] 与 [[reducing-ai-misuse|负责任使用]]。与它并列，[[human-ai-collaboration|人—AI 协作]] 与 [[agentic-ai|智能体式 AI]] 框定了人与 AI 如何共同工作。
+- **[[ai-literacy|AI 素养]]** —— 理解、使用与批判性评估 AI 的总括页面，横跨 [[prompt-engineering|提示工程]]、[[critical-thinking|批判性思维]]、[[ethics|AI 伦理]] 与 [[reducing-ai-misuse|负责任使用]]。与它并列，[[human-ai-collaboration|人—AI 协作]] 与 [[agentic-ai|智能体式 AI]] 框定了人与 AI 如何共同工作。其权力与抵抗这一脉络是 [[critical-ai-literacy|批判性 AI 素养]]。
 - **[[pedagogy|教学法与教学策略]]** —— 教学如何发生的总括页面：AI 所运行于其中的教学方法与策略（[[active-learning|主动]]、[[collaborative-learning|协作]]、[[project-based-learning|项目式]]、[[problem-based-learning|问题式]]、[[experiential-learning|体验式]]、[[game-based-learning|游戏式]]、[[socratic-method|苏格拉底式]]、[[scaffolding|支架]] 等等），并包括 [[online-teaching-and-learning|在线教与学]] 这一独立情境。
 - **[[learning-theories|学习理论]]** —— 学习如何发生的总括页面：塑造 AI 设计与评价的理论框架（[[behaviorism|行为主义]]、[[cognitive-psychology|认知主义]]、[[constructivist|建构主义]]、[[sociocultural-learning|社会文化]]、认知的、[[motivation|动机的]]）。
 - **[[ai-technologies|技术]]** —— 技术层的总括页面：驱动 AIED 的 AI 系统（[[llm|大语言模型]]、[[generative-ai|生成式 AI]]、[[multimodal|多模态]]、[[educational-robotics|机器人]]）与方法（[[rag|RAG]]、[[prompt-engineering|提示工程]]、[[reinforcement-learning|强化学习]]、[[llm-training-and-fine-tuning|模型训练]]、[[agentic-ai|智能体式编排]]）。学习者建模这一族 —— [[knowledge-tracing|知识追踪]]、[[cognitive-diagnosis|认知诊断]]、[[simulating-students|模拟学生]]，以及消费它们的系统（[[intelligent-tutoring|智能导学]]、[[adaptive-learning|自适应学习]]、[[personalized-learning|个性化学习]]）—— 在这一技术脉络内归入 [[student-modeling|学习者建模与自适应教学]] 总括页面。
@@ -126,7 +126,9 @@ AI 如何支持教与学，是这一领域的核心。关键概念包括：
 
 ## 层次与情境
 
-同一件 AI 工具面对的是差异极大的情境，因此本知识库把教育层次与教学法分开处理，以免研究结论在两者之间悄然迁移：[[k-12|K-12 学校]]，如今又分为[[early-childhood-elementary-ai-education|幼儿教育]]、[[primary-education|小学教育]]与[[secondary-education|中学教育]]；[[higher-ed|高等教育]]，分为[[undergraduate-education|本科]]与[[graduate-education|研究生]]学习；以及这些阶梯之外的场景 —— [[adult-learning|成人学习]]、[[vocational-education|职业教育与培训]]、[[special-education|特殊教育]]与[[teacher-education|教师教育]]。[[education-levels|教育层次]]对它们作比较。跨层次的领域相关概念包括[[universal-design-for-learning|通用学习设计]]、[[neurodiversity|神经多样性]]、[[multilingual-learning|多语言学习]]与[[social-emotional-learning|社会情感学习]]。
+同一件 AI 工具面对的是差异极大的情境，因此本知识库把教育层次与教学法分开处理，以免研究结论在两者之间悄然迁移：[[k-12|K-12 学校]]，如今又分为[[early-childhood-elementary-ai-education|幼儿教育]]、[[primary-education|小学教育]]与[[secondary-education|中学教育]]；[[higher-ed|高等教育]]，分为[[undergraduate-education|本科]]与[[graduate-education|研究生]]学习；以及这些阶梯之外的场景 —— [[adult-learning|成人学习]]、[[vocational-education|职业教育与培训]]、[[special-education|特殊教育]]与[[teacher-education|教师教育]]。[[education-levels|教育层次]]对它们作比较。
+
+[[rural-education|乡村教育]]是一个横跨这些层次的情境，有其自身的接入、师资与社区约束。跨层次的领域相关概念包括[[universal-design-for-learning|通用学习设计]]、[[neurodiversity|神经多样性]]、[[multilingual-learning|多语言学习]]与[[social-emotional-learning|社会情感学习]]。
 
 ## 同一件工具，相反的设计选择
 
@@ -170,7 +172,7 @@ AI 既改变了我们评价学习者的方式，也改变了我们评价 AI 系�
 
 公正、可及性与责任是教育中的人工智能的核心议题：
 
-- **公平与可及性：**[[equity-in-ai-education|公平]]、[[differential-effects-across-learner-groups|不同学习者群体间的差异性效应]]（即一项研究结论对谁成立的问题）、[[digital-divide|数字鸿沟]]、[[bias-mitigation|偏见缓解]]、[[culturally-relevant-pedagogy|文化相关教学法]]、[[multilingual-learning|多语言学习]]、[[inclusive-learning|包容性学习]]、[[accessibility|无障碍]]、[[assistive-technology|辅助技术]]、[[neurodiversity|神经多样性]]、[[universal-design-for-learning|通用学习设计]]与[[global-south|全球南方]]研究。
+- **公平与可及性：**[[equity-in-ai-education|公平]]、[[differential-effects-across-learner-groups|不同学习者群体间的差异性效应]]（即一项研究结论对谁成立的问题）、[[digital-divide|数字鸿沟]]、[[bias-mitigation|偏见缓解]]、[[culturally-relevant-pedagogy|文化相关教学法]]、[[multilingual-learning|多语言学习]]、[[inclusive-learning|包容性学习]]、[[accessibility|无障碍]]、[[assistive-technology|辅助技术]]、[[neurodiversity|神经多样性]]、[[universal-design-for-learning|通用学习设计]]与[[global-south|全球南方]]研究。[[rural-education|乡村教育]]是一个相关情境。
 - **伦理与责任：**[[ethics|人工智能伦理]]、[[ai-misuse-learning-harm|人工智能误用与学习损害]]、[[legal-issues-and-risks|法律问题与风险]]、[[ai-use-disclosure|人工智能使用披露]]、[[guardrails|护栏]]、[[privacy|隐私]]、[[hallucination-risk|幻觉风险]]、[[ai-sycophancy|人工智能谄媚]]、[[trust|信任]]、[[trust-calibration|信任校准]]、[[automation-bias|自动化偏见]]、[[reducing-ai-misuse|减少人工智能误用]]、[[framing-ai-use-for-students|如何向学生界定人工智能的使用]]、[[pedagogical-safety|教学安全]]、[[sustainability|可持续性]]与[[cognitive-offloading|认知卸载]]。
 
 一篇关于这一领域伦理文献的[[meta-analysis-systematic-review|系统综述]]（[[agarwal-ethical-values-norms-aied-2026|Agarwal et al. 2026]]，25 篇文章）把 AIED 伦理归纳为六项主要伦理价值：非歧视、数据管理、人类监督、善意、可解释性与教育适切性，并把伦理规范映射到一张“相关人群乘价值”的矩阵上。它发现终端用户在伦理文献中基本处于被动地位（学生的声音几乎缺席），并呼吁把伦理整合进 AIED 的设计，以及更多关注 AIED 伦理中教育的（教学的）维度。

@@ -1,7 +1,7 @@
 ---
 title: 全球南方
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     role: translation
     date: "2026-11-18"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark]
+connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark, rural-education]
 connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026]
 ---
 
@@ -64,13 +64,15 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 - **机构整合与结构性不平等：** [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye 等（2026）]]对 45 所尼日利亚大学（联邦/州/私立）的比较内容分析发现，AI 整合由机构年龄与地理位置预测——而非治理类型——且国际与产业网络联系相互强化（r = 0.74），因而连接良好的机构优势累加，其他机构则更加落后。研究把 [[digital-divide|数字不平等]]不只定位于学习者层面，而是定位于 [[higher-ed|高等教育]]机构自身的结构能力之中。
 - **结构约束下的 [[educational-development|学术发展]]作为数字中介：** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole（2026）]]访谈了南非两所历史上处于不利地位的机构中的十二位学术发展者与学习设计者，划出了全球南方文献常常模糊的一条分析界线：**数字不平等**是分配性的，原则上可以通过再分配与访问得到回应，而**算法殖民性**是认识论的，即便在完全访问的条件下依然存在，因为它内在于系统所编码的内容以及它们以谁的知识为中心。二者相互缠绕，却需要不同的回应，而机构处于双重位置——被基础设施稀缺排斥，而一旦纳入，又被编码了其他知识与规范的进口系统所从属。机构的 AI 修辞（"谈绩效多于谈实践"）抵达时与教学的物质现实松散耦合，于是发展者把全球数字化转型话语转译为情境可行的实践：在同侪空间中测试并刻意"破坏"工具、坚持判断优于技能、并承担投影自己仍在习得的专业能力的情感代价。
 - **认识论边缘化：** [[genai-minoritized-knowledges-disability|Tali-Otmani]]论证，以西方为中心的训练数据把非西方与以残障为中心的知识边缘化——把全球南方的关切与 [[equity-in-ai-education|公平性]] 和 [[culturally-relevant-pedagogy|文化相关教学法]] 联系起来。
-- **全球南方的残障与 [[inclusive-learning|包容]]：** [[khlaif-assistive-genai-visually-impaired-2026|Khlaif 等（2026）]]——一项对三所巴勒斯坦大学 21 名视障本科生的 [[qualitative-research|质性]]案例研究——发现 GenAI 为[[inclusive-learning|残障学习者]]弥合了数字、地理与社会经济鸿沟，把 [[technology-acceptance-model|技术接受]]研究扩展到残障情境，其中 [[usability-research|可用性]]、可负担性与 [[accessibility|可及性]] 相互强化。
+- **全球南方的残障与 [[inclusive-learning|包容]]：** [[khlaif-assistive-genai-visually-impaired-2026|Khlaif 等（2026）]]——一项对三所巴勒斯坦大学 21 名视障[[undergraduate-education|本科生]]的 [[qualitative-research|质性]]案例研究——发现 GenAI 为[[inclusive-learning|残障学习者]]弥合了数字、地理与社会经济鸿沟，把 [[technology-acceptance-model|技术接受]]研究扩展到残障情境，其中 [[usability-research|可用性]]、可负担性与 [[accessibility|可及性]] 相互强化。
 - **在资源约束下为当地压力源设计：** Bashir 与 Afzal（2026）构建了 [[culturally-aware-student-stress-chatbot-2026|Sukoon]]，作为对一项已记录错配的全球南方设计回应——心理健康 [[conversational-ai|聊天机器人]]的训练数据大多来自西方且以英语为主，而巴基斯坦学生同时面对学业、经济、家庭与关系压力，且往往因污名无法向 [[parents-and-families|家长]]、[[teacher-role|教师]]或同侪倾诉情绪困难。作者的实践约束与其模型同样有教益：通过托管 API 提供免费访问的 [[open-source|开源]] [[llm|大语言模型（LLM）]]，资源需求低；为地区大学提供的轻量 Flask 部署；把"工具可得但往往昂贵"列为障碍；并把对付费模型的不平等访问标注为普遍依赖风险。他们还指出分类器是在一个不具巴基斯坦学生代表性的公开数据集上训练的，并承诺在得出总体结论之前收集本地的 DASS-21 数据。
 - **非洲高等教育中稀薄且工具特定的评估证据：** [[genai-assessment-african-higher-education-review-2026|一项 PRISMA 2020 系统综述]]检索了 2023 至 2025 年间发表的实证研究，只找到十项，集中在尼日利亚和南非，且几乎全部在 ChatGPT 上进行，因此关于在非洲高等教育中为生成式 AI 重新设计评估的已知，立足于小样本、单一机构、[[self-report-measures|自报]]的研究，而非测得的[[learning-gains|学习增益]]——综述作者把自己的建议框定为方向而非定论。
 
 - **公平是该地区研究最少的维度。** 一项对 75 项全球南方研究（2022–2025）的 PRISMA-ScR [[meta-analysis-systematic-review|范围综述]]发现，尽管公平对包容教育至关重要，它却是五个领域中考察最少的，并报告了学生所申明的伦理立场与其行为之间的差距（[[nguyen-genai-global-south-review-2026|Nguyen 与 Perkins（2026）]]）。
 
 - **医学教育的证据基础集中在两个国家。** 一项针对中低收入国家医学教育中 AI 的范围综述从 8,136 条记录筛到 33 项研究，其中只有四项来自低收入国家，中国与印度贡献了最多的数量（[[ma-ai-medical-education-lmic-2026|Ma 等人（2026）]]）。作者把以英语为限的[[research-methods-aied|检索设计]]列为这种失衡的可能原因，并拒绝按国家 AI 采用程度给国家排名，因为政策环境与公共投入未被一致评估。
+
+- **跨区域的乡村性：** [[rural-education|乡村教育]]涵盖全球南方与全球北方乡村学校中反复出现的就学机会、师资配置与复式教学约束，而不是把乡村性当作其中任何一方的同义词。
 
 ## 启示
 

@@ -1,13 +1,13 @@
 ---
 title: 自适应学习
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/adaptive-learning
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 
 本知识库记录的证据是混合的：当适应建立在可靠的[[student-modeling|学生模型]]上时，自适应系统改善结果，但校准不良的适应可能损害学习。[[personalized-learning|个性化研究]]区分有效的适应与表面的定制。[[khalifeh-redefining-personalized-learning-ai-2026|系统综述]]发现，“自适应”“个性化”“个体化”与“定制化”学习的使用并不一致——因此效应量在很大程度上取决于适应如何被操作化，而该领域呼吁一个统一的框架。
 
+对状态感知式适应性的综述也应当以同样的方式去读。在工程教育中 17 个直接的生成式 AI 加数字孪生系统中，有 11 个达到了状态感知的耦合，然而可行性与感知类结果远远多于关于学业成就、保持或迁移的证据（[[xu-simulation-adaptive-tutoring-digital-twins-2026|Xu 等（2026）]]）。
+
 一项遵循 PRISMA 2020 的综述把 959 条记录筛到 22 项高等教育干预，把自适应路径与[[recommender-systems-and-learning-paths|推荐系统]]算作主要的人工智能应用，但多数研究改善的是既有实践而非变革它（[[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh 等（2026）]]）。
 
 **驱动适应的是教学法基础，而非技术能力。**一项对 127 项智能导学研究的 15 年综述发现，多数系统围绕技术能做什么而非一个明示的教学原则构建，并给出智能导学系统的平均增益约为 20%，而人类导学最高达 98%（[[zerkouk-comprehensive-review-its-2025|Zerkouk 等（2025）]]）。
@@ -69,6 +71,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 ## 人工智能时代：基于 LLM 的适应及其风险
 
 [[generative-ai|生成式人工智能]]扩展了自适应系统能做的事——对话式[[agentic-ai|智能体式]]导学系统、基于[[rag|RAG（检索增强生成）]]锚定的内容，以及由[[llm|大语言模型（LLM）]]驱动的[[intelligent-tutoring|导学]]——它们适应的不只是题目难度，还有语言与解释风格（如[[learnmate2-llm-adaptive-learning|LearnMate-2]]、[[deeptutor|DeepTutor]]、[[chudziak-ai-math-tutoring-platform|多智能体自适应导学]]）。然而，基于 LLM 的适应引入新的风险：没有可靠的[[student-modeling|学生模型]]，适应可能建立在浅层信号上；过度适应可能减少学生所需的生产性挣扎（见[[desirable-difficulties|合意困难]]、[[cognitive-offloading|认知卸载]]）；而个性化与保全学习者[[agency|能动性]]之间的平衡是一个开放的设计问题（见[[agentic-ai|智能体式人工智能]]）。有一种由学习者请求的适应变体完全不需要任何[[student-modeling|学生模型]]：在 Sidorkin（2026）的研究生课程中，阅读材料只在学生提出追问、要求重构、深化、简化或本地化时才调整，而面向理解的请求可靠地产出更密集的[[scaffolding|脚手架]]（比基线文本多 3.4 到 8.7 倍的定义性标记），这就是为什么要求每个阅读至少三个追问，把材料变成了交互。它也把适应的负担移回学习者身上：这里的适应只在学生知道自己该要求什么时才发生。
+
+一个互补的关切是协调。[[gutierrez-aid-cif-agent-mediated-curriculum-2026|Gutiérrez（2026）]]论证，当智能体在一门多班次课程中于使用当下组装内容时，个性化必须封闭在课程的可容许路径集合之内，而生成的内容必须满足事实、逻辑、规范与格式上的容差。这把生成式媒介的可靠性重新表述为一种课程属性，而非模型属性。
 
 ## 与个性化学习和智能导学的关系
 
@@ -86,7 +90,7 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 
 - **掌握的一连串答对并不是持久的学习。**在一项有 6,000 名中学生的实地实验中，一个人工智能支持的“三连对”掌握规则把平台定义的达成度提高了约 28.7 个百分点，却没有改善一周后的延迟测验，因此掌握指标需要对照延迟学习来验证，而不能代替它（[[making-ai-tutoring-productive-mastery-math-2026|Oreopoulos 等（2026）]]）。
 
-- **适应认知参与的*类型*，而不只是难度。**[[adaptive-scaffolding-cognitive-engagement-its|Tithi 等（2026）]]发现，BKT 与深度强化学习策略分配引导式（主动）或含错（建构）样例，在一个 113 名学生的逻辑导学系统中都胜过随机分配（后测 72.3 与 72.5 对 65.7），其中 BKT 对低[[prior-knowledge|先前知识]]的学生最有利，而深度强化学习对高的最有利。
+- **适应认知参与的*类型*，而不只是难度。**[[adaptive-scaffolding-cognitive-engagement-its|Tithi 等（2026）]]发现，BKT 与深度强化学习策略分配引导式（主动）或含错（建构）[[worked-examples|样例]]，在一个 113 名学生的逻辑导学系统中都胜过随机分配（后测 72.3 与 72.5 对 65.7），其中 BKT 对低[[prior-knowledge|先前知识]]的学生最有利，而深度强化学习对高的最有利。
 
 - **更多反馈不是更好的反馈。**在一门为期八周、有 194 名学生的自适应随机过程课程中，指令性、信息性与变革性反馈被吸收的方式不同，而变革性反馈与认知过载相关，而非与更好的调节相关——适应必须匹配学习者的阶段与需要，而不是把反馈密度最大化（[[mejeh-fromm-srl-adaptive-learning-feedback-2026|Mejeh 与 Fromm（2026）]]）。
 

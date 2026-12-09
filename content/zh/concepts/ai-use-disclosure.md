@@ -1,7 +1,7 @@
 ---
 title: AI 使用与披露声明
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 type: concept
 foundations: [academic-integrity]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -57,8 +57,11 @@ AI 使用声明要求或邀请学生陈述是否以及如何在某次作业中�
 
 披露是使 AI 辅助工作*可见*从而可治理的机制——它是 [[academic-integrity|学术诚信]] 的对位面，也是师生之间 [[trust|信任]] 的前提。没有关于 AI 使用的透明度，教育者无法区分正当支持与不当行为、校准 [[feedback|反馈]]、或察觉公平缺口。但研究表明，披露同时也是一个**[[affective-computing|情感]]与社会过程**，而不只是政策过程。
 
+另一条轴线来自语言教师教育：那里要问的不是使用是否被声明，而是生成的形式是否被置于可供检验的位置。Tafazoli 与 Stockwell（2026）区分了公开生成性（public generativity）——一项贡献保持可见、对修订开放——与隐性生成性（hidden generativity）——生成的形式在没有可问责披露的情况下，悄然替代了学习者具有后果的推理（[[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli 与 Stockwell，2026]]）。他们有意把它与隐私和许可分开：私下的起草可以是发展性的，而当输出未经质询就被接受时，一间课堂同样可以容纳隐性生成性。按这种读法，声明是可问责性的证据，而不是可问责性本身。
+
 ## 研究显示了什么
 
+- **价值与低报并存。** 在一项 La Trobe 的调查中，50 名受访者中有 64% 认为申报 AI 使用有价值，55 人中有 60% 表示它促使了反思，然而 50 人中有 38% 承认自己低报了使用（[[ai-declarations-education-scoping-2026|Bellamy、Ross 与 Harris，2026]]）。
 - **披露罕见且由焦虑驱动。** 跨研究来看，多数学生不向教师披露 AI 使用。[[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov et al. (2026)]] 发现只有约 34% 的经济学学生承认使用 AI，披露更为罕见，由"惩罚焦虑"驱动。[[vetter-hidden-cost-disclosure-genai-2026|Vetter et al. (2026)]] 发现 66% 的学生从不或很少披露，首要原因是学业受罚的恐惧。[[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]] 记录了国王学院 [[business-education|商学院]]对强制性声明的 **74% 不遵从**。
 - **模糊与惩罚性政策驱动隐瞒。** 当 AI 使用政策不清、无执行或为禁令时，学生隐藏使用而非参与。"特定情境下有限使用"的政策最能预测披露；"不允许"或"不知道有政策"的政策预测隐瞒。研究反复呼吁清晰、一致、协作共建的政策。
 - **重要之处是义务，而不只是罚则。**两条意图相同的规则把披露与隐瞒分开：[[mehreen-genai-policy-wording-2026|Mehreen 等（2026）]]发现，以"不诚实"作框定的措辞与学生隐藏其使用相关，而让学生对不准确的输出负责，则与所有权和透明相关。
@@ -75,6 +78,8 @@ AI 使用声明要求或邀请学生陈述是否以及如何在某次作业中�
 其规模有据可查：在一个美国公共政策硕士项目的 7,462 份申请中，一份签署的无 AI 声明并未阻止 56.1% 的 2025 年申请者提交被商用检测器归为"主要由 AI 写成"的一篇论文，且每一篇被标记的论文与 1.5 到 2.6 个百分点的更低录取概率相关（[[ai-written-admissions-essays-penalized-2026|Isley, Gaebler and Goel (2026)]]）。
 
 [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mohamed and Temimi (2026)]] 的建模工作给出了披露成立的条件，它被表达为一个设计阈值而非期望：只有当 [[academic-integrity|诚实的代价]]低于它买到的威慑时，披露的使用才胜过隐藏的使用。由于这一界限随检测可信度上升，检测与披露安全相互强化——但前提是被标记的误报风险同等落在诚实与不诚实的回应上，此时诚实仍保有相对保护。他们的设计启示很直接：把一次申报的 AI 使用当作情境而非认罪，这恰好在监控最强的场景中压低诚实的代价，并把披露读作 [[evaluative-judgment|评价性判断]]的展示而非认领。许可与披露是两把独立的杠杆——许可改变可接受使用的形式边界，披露改变可见性——在一方面的成功对另一方面毫无说明。
+
+次序是两杠杆论述遗漏的第三把杠杆。Khan 及其同事在数个教学学期中打磨的学生指南把授权放在第一位：第 1 步是“与教师协商”，只有在教师明确批准时生成式 AI 才被允许，因此事后作出的声明记录的是一个已获批准的计划，而不是对未获批准之举的招认。在使用之前询问，在学生仍可选择的时刻压低了诚实的代价——这正是使披露比隐瞒更有价值的那一阈值的事前形式——并排除了“先用 AI 工作、再读政策、然后决定是否披露”这一序列（[[khan-student-guide-responsible-genai-2026|Khan 等，2026]]）。
 
 [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]] 对披露效应本身提供了一个暗示性的检验。同一门课程进行了一项盲法研究（AlGhamdi 2024）与一项透明研究，只有透明组明确限定了 AI 的角色并质疑评价权威。由于组别与年份不同，作者称这一对照是暗示性的而非因果的，但论证披露充当了教学提示而非免责声明——它把反馈从理所当然的行为转变为反思的对象，且没有脱离或抗拒的迹象。
 
@@ -94,6 +99,7 @@ AI 使用声明要求或邀请学生陈述是否以及如何在某次作业中�
 - **培训教师建立信任，而非依赖检测。** 披露绝不应随之以指控；教师应学会建立信任的对话，而非倚赖不可靠的 AI 检测器。
 - **为公平而设计。** 关注跨学科、语言身份与学生背景的披露差异，避免把不均等负担压在已处边缘的学习者身上的机制。
 - **披露也有反向的一面。** 这里的每一页都把披露当作学生的义务，而 [[wu-lam-genai-writing-assessment-professors-2026|Wu and Lam (2026)]] 采访的写作教授要求的恰是它的镜像：应当告知学生何时以及如何用工具评估他们的作业，并在上传作业之前征得他们的同意。使学生的 AI 使用变得可读的那种透明，同样使机构的评估实践对学生可读。
+- 第二面镜子位于稿件层面，那里的披露者是作者，而规则的守护者是发表场所。一篇 2026 年微生物学教育评论的三位作者通过一个分阶段的序列提示 ChatGPT（GPT-5.5），并发表了一份声明，指明平台与版本、它所承担的三项角色——文献综合、起草、语言润色——并声明全部内容均由作者审阅、核验与批准，作者承担全部责任。角色层面的颗粒度让读者得以判断协助的程度，而上限属于发表场所：作者能走多远取决于期刊或出版方的政策，因此同一份稿件在一个渠道可以被接受，在另一个则不能（[[academic-integrity|学术诚信]]）（[[ling-human-authors-reflections-scholarly-writing-ai-2026|Ling 等，2026]]）。
 
 ## 关联
 

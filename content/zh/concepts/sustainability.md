@@ -1,7 +1,9 @@
 ---
 title: 可持续性
 created: "2026-08-28T14:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-09T03:41:37-05:00"
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +13,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/sustainability
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -63,6 +65,8 @@ AIED 中的可持续性横跨三种相互重叠的框定：**可持续教育**�
 - **培养可持续性意识的 AI 整合课程。** [[liu-ai-sustainable-engineering-education-2026|Liu 等（2026）]]提出 AI-SEE 框架（智能驱动、绿色赋能、责任引领、实践融合），把 AI 整合进 [[curriculum-design|课程]]，作为认知 [[scaffolding|支架]]与系统性可持续性分析的资源。在一个 144 名工科学生的案例中，它增强了可持续性意识，并在个人、学术、职业与社会层面产生了行为上的 [[student-engagement|参与]]，还带来了课堂之外的社会扩散。
 - **AI 与绿色及可持续教育。** [[talebzadeh-ai-green-education-2026|Talebzadeh（2026）]]发现，在可持续发展教学法约束下，AI 辅助的 [[learning-design|教学设计]]改善了教师工作流与 [[pedagogy|教学法]]设计。[[riandi-teacher-ai-green-energy-education-2026|Riandi 等（2026）]]发现，教师对 AI 在科学/绿色能源中的实际使用，以及他们参与开发与 ESD 对齐的材料——比抽象的 AI 知识或态度更能预测他们把 AI 整合进 [[k-12|绿色能源教育]]的能力。
 - **可持续性作为以价值为基础的事业。** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami 与 Atallah（2026）]]论证，AI 对可持续教育的贡献是有条件的、由治理中介的：只有当采纳服从于明确的教育价值与以人为本的目的，而非服从于技术化与商品化时，它才支持可持续性。这把可持续性与 [[ethics|伦理]] 及 [[critical-pedagogy|批判教育学]] 联系起来。
+
+情感路径的证据比这一框定所暗示的要薄弱。在一项小型演示中，经过生成式填充的受污染景观图像所引发的皮肤电唤醒约为真实照片的两倍，而共情与守护意识并未被测量（[[lim-ai-wearables-environmental-empathy-2024|Lim 等，2024]]）。
 
 ## 使 AI 本身可持续
 

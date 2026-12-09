@@ -2,6 +2,8 @@
 title: 过程导向评估
 created: "2026-09-26T06:54:53-04:00"
 updated: "2026-12-02T19:52:00-05:00"
+connected_podcasts: [photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai]
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]

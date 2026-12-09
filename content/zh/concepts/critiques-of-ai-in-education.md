@@ -2,6 +2,8 @@
 title: 对教育中 AI 的批判
 created: "2026-11-21T15:40:00-05:00"
 updated: "2026-11-29T02:40:00-05:00"
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 type: concept
 research_method: [literature review]
 confidence: high

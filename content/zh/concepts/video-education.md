@@ -1,7 +1,7 @@
 ---
 title: 教育中的视频
 created: "2026-09-05T01:05:00-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning, student-engagement, video-education]
 technology: [adaptive-learning, generative-ai, learning-analytics, llm, multimodal, personalized-learning]
@@ -9,7 +9,7 @@ audience: [instructors, instructional designers]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/video-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [online-teaching-and-learning, generative-ai, personalized-learning, adaptive-learning, multimodal, learning-analytics, student-engagement, pedagogical-agent, llm, trust]
-connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026]
+connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026, christensen-reveal-ai-educational-video-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -45,7 +45,7 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 
 - **AI 生成与个性化的教学视频。** 一条核心线索追问学生是否接受 AI 产出的视频，以及它与人类录制内容相比如何。[[ai-generated-instructional-videos-computing-ed|计算教育中的学生调查]]探查了对 AI 生成教学视频的认知与偏好。在一项大规模实地部署中，[[personalized-ai-generated-videos-preference-2026|Tomlinson 等（2026）]]发现学生偏好 AI 生成的*个性化*视频，胜过未个性化的人类录制讲座——在这一偏好中，个性化效应压过了对真人主讲者的重视。[[ai-video-dual-gatekeeping-2026|双重把关研究]]展示了教师监督（"把关"）横跨 AI 视频制作的两个阶段如何产出更有教学基础的输出，这与[[human-in-the-loop-ai|人在环中]]设计相联结。
 - **自适应与结构化视频生成。** [[courseblueprint-adaptive-video-generation|CourseBlueprint]]提供一条结构化流水线，基于课程材料生成有自适应教学性的视频，表明驱动有效 AI 视频的是明确的教学结构——而不只是[[ai-literacy|AI 流畅度]]。[[bespoke-industry-personalized-lecture-videos-2026|Bespoke]]把同一逻辑应用于整场讲座的规模：从 31 场研究生讲座生成 209 个视频，面向医疗、金融、能源与通用受众，25 位领域匹配的专家对其中的 92 个评分，把 87% 放在或高于"一堂标准 MOOC 讲座的质量"这一中点之上（5 分制均值 3.42），每分钟 API 成本约 \$0.22——语音、幻灯片时机与版式是反复出现的缺陷。
-- **一个学习闭环胜过更好的渲染。** [[pivot-generative-video-tutors-stem-2026|Ma 等（2026）]]把每个视频规划为一张故事板：目标、先修激活、讲解示例与诊断性探针，配一个刻意避开视频示例的测验和每个错误选项的补救；32 位教师中有 96.9% 判断该闭环比单个视频更有效。
+- **一个学习闭环胜过更好的渲染。** [[pivot-generative-video-tutors-stem-2026|Ma 等（2026）]]把每个视频规划为一张故事板：目标、先修激活、[[worked-examples|讲解示例]]与诊断性探针，配一个刻意避开视频示例的测验和每个错误选项的补救；32 位教师中有 96.9% 判断该闭环比单个视频更有效。
 - **视频学习分析与注意力。** 对视频加以仪器化，能揭示学习者如何投入。[[engagement-assessment-video|视频学习中的参与度评估]]与[[savvy-student-attention-video-learning|SAVVY]]可视化学生在视频学习期间的注意力，支持[[learning-analytics|学习分析]]、[[self-regulated-learning|自我调节]]与脱离投入的早期预警。分段工作（例如[[adhd-video-segmentation-computing-education|时序视频分段]]）把视频裁剪到个体差异。
 - [[zhou-gaiva-human-ai-video-analysis-2026|Zhou、Kang 与 Nguyen（2026）]]把 MLLM 转写阶段与纯文本 LLM 编码阶段配对成 GAIVA，为课堂视频分析带来人类水平的信度。角色分配提示产出最平衡的转写（准确率 M = 3.24，完整性 M = 3.86），评分者双编码的 ICC 达到 0.89 至 0.99，而 GPT-4o 基于转写的编码在“协同协作”上达到 κ = 0.91——高于人类与人类之间的 κ = 0.83。
 
@@ -63,6 +63,8 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 ## 设计、伦理与测量
 
 制作有效的 AI 视频需要教学结构与人类监督，它也带来独特的关切：AI 主讲者可能引发不适或不信任（"恐怖谷"）；生成式视频有事实不准的风险，而学习者可能察觉不到；规模化个性化需要收集或推断学习者属性，随之带来[[privacy|隐私]]、偏置与[[governance|治理]]关切；且一部分学习者出于原则反对 AI 生成的教学（环境影响、劳动、自动化、[[academic-integrity|学术诚信]]）。测量同样处于变动之中——许多证据依赖陈述的偏好与感知价值，而非客观学习结果，因此偏好数据必须与（往往尚未到来的）结果数据并读。
+
+一个面向教师的工具，可能起初是面向学生的，并因为由谁来测试它而改变。[[christensen-reveal-ai-educational-video-2026|Christensen 及其同事]]原本要构建一个把筛选好的视频推送给学生的推荐系统，而六场教育者焦点小组、一个顾问委员会与两轮原型，把它转变为由教师主导的检索加上全班讨论。同一批教育者对系统生成的质量分数评价低于同事的判断，而这正是任何视频推荐设计都要继承的约束：教师筛选一个片段时需要知道它为何契合这堂课，而模型的评分并不提供这一理由。
 
 ## 实践启示
 

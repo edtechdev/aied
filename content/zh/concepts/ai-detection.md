@@ -2,7 +2,7 @@
 connected_resources: [process-feedback]
 title: 人工智能检测
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-18T03:06:14-05:00"
+updated: "2026-12-09T03:41:37-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]
@@ -14,7 +14,7 @@ confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reduce-ai-cheating, ai-guidance-children-under-13]
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-detection
-source_updated: "2026-11-16T20:30:23-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ connected_articles: [roe-ai-humanizers-legitimacy-assessment-2026, hashem-cheati
 - **执法可能按学术资本而非按行为筛选学生（属提议，未经测量）。**[[hashem-cheating-habitus-ai-governance-discourse-2026|Hashem（2026）]]依据四份 UNESCO 与 OECD 出版物论证，更强的学科知识与[[prompt-engineering|提示]]素养使学生能把 AI 输出改写为被接受的学术语体。若果真如此，AI 协助的可见性追踪的是[[equity-in-ai-education|学术资本]]而非所获帮助的多少，而以检测为主导的执法就变成了对这种资本的筛选。该文是一篇没有标记或处分结果数据的话语分析，并把这一主张表述为需要就 AI 使用模式、检测结果与不当行为决定作比较证据的假设。
 
 - **一次文字编辑就能改变判定，这把文体与作者身份区分开来。** 在 135,389 对经过编辑的手稿中保持作者、主题与内容不变，同样的编辑却把 13 个检测器在人类文本上推向相反方向：MAGE 的假阳性下降 10.7 个百分点，RADAR 下降 4.7，而 Fast-DetectGPT 上升 4.6（[[park-style-confound-ai-detection-non-native-writing-2026|Park、Jeong 与 Kim（2026）]]）。基线率在 0.0% 到 100.0% 之间，并随编辑强度变化。
+
+- **检测也被读作关于错误对象的证据。** 在来自 33 名教职员与 121 名学生的开放文本中，受访者把该工具描述为在审计观点：一名学生用“观点是原创的”来解释 0% 的分数，同时承认 ChatGPT 修正过语法；另一些人则以为其机构禁止生成式 AI，而机构已发布的政策并非如此。在七点量表上，教职员的评分把检测器放在 5.382，学生为 4.885，且未做差异检验；两个角色都没有任何自由文本回答支持检测器。把一个标记读作对观点的裁断、而非对文本特征的裁断，是任何阈值都修不好的错误（[[roe-genai-future-feedback-student-staff-perspectives-2024|Roe 等，2024]]）。
 
 最新的实证评估把这些错误率变得具体而非笼统。[[hadra-ai-detector-accuracy-efl-2026|Hadra、Cambridge 与 Mesbah（2026）]]在一个由真实 EFL 课程作业、专业写作、人工智能输出与 50/50 混合文本组成的、经平衡的 192 篇语料上运行 Turnitin 与 Originality：宏平均准确率分别只有 0.69 与 0.61，两者都低于 0.55 的宏平均 F1，且对混合文本实际上毫无用处（Originality 的灵敏度为 0.02），随文本变长准确率显著下降，在科学写作上再次下降，并对正当的 EFL 学生作业表现出接近显著的误分类倾向。[[van-vlasselaer-ai-detector-reliability-2026|Van Vlasselaer、Van Droogenbroeck 与 Spruyt（2026）]]用一个有基准真相对照的 160 篇硕士论文语料测试了四款商业工具：其中三款（Turnitin、GPTZero、Copyleaks）对完全由人工智能生成的论文几乎完全失效，只有 Pangram 表现令人信服——而当它被用于 1,163 篇真实提交的论文时，标记了其中 45.5%，作者坚称这不是一个发生率，因为真实提交没有基准真相。两项研究得出同一个程序性结论：检测器分数可以提示更仔细的审查，但它不是一个发现。校准问题也反向成立：由于 GPTZero 的高置信标签在 2020–2022 年带有 0.7%、0.5% 与 1.4% 的申请人级别假阳性率，[[ai-written-admissions-essays-penalized-2026|Isley、Gaebler 与 Goel（2026）]]把它的标记解读为一个美国公共政策硕士项目六轮招生周期中的保守发生率序列——至少提交一篇被标记论文的申请人比例，在签署禁令的情况下仍从 2023 年的 21.8% 升至 2024 年的 45.1%、2025 年的 56.1%，国际申请人达 69.3%，本国申请人为 38.6%。人类审读者是更弱的工具：五位招生官区分 50 篇人类论文与 50 篇人工智能论文，达到 AUC 0.70（95% CI [0.65, 0.75]），高于随机但远低于商业检测器。
 
@@ -140,6 +142,12 @@ Bassett 等得出结论：人工智能检测是一个无法成立的问题的一
 - **检测可靠性的告诫。**一项关于人工智能与学术诚信的[[meta-analysis-systematic-review|系统综述]]得出结论：抄袭/人工智能检测工具不能靠它们来识别人工智能生成的内容，应与多种评估方法和人工审查配合使用——这再次确认检测是一种有限的、依情境而用的工具。（[[ssaho-ai-academic-integrity-review-2025|Balalle and Pannilage (2025)]]）
 - **超越检测：对话胜过监控。**一份关于 Grand Canyon University 学习验证框架的实践者叙述（[[best-response-student-ai-dialog-2026|Mandernach，2026]]）论证，对[[student-ai-interaction|学生的人工智能使用]]最好的回应是对话而非检测。由于检测器不可靠（且对非母语写作者有偏见），GCU 不再问"学生是否用了人工智能"，而是请学生在一段简短对话中展示理解——这是[[authentic-assessment|评估重构]]的延伸，它把检测当作死胡同、把验证当作好的教学。
 - **依赖跑在信心前面，代价是教学。**在一项对 20 位高等教育专业人士的调查中，15 人报告其机构重度依赖人工智能检测软件，而只有 4 人对它表示信心；受访者描述了来自"监管"的"[[pedagogy|教学]]倦怠"（pedagogical burnout），它挤占了[[learning-design|教学设计]]与学生辅导（[[evaluation-age-ai-output-evidence-2026|Chowdhury 与 Khan（2026）]]）。
+
+**检测最强的技术论证，仍然测错了对象。** AIDetx2 在一条流水线里处理三个任务，覆盖 923,162 个样本：人—AI 分类、归属到产出该文本的模型，以及混合片段的定位。微调后的 BERT 达到 AUPRC 0.948，轻量模型为 0.931（[[silva-aidetx2-explainable-ai-text-detection-2026|Silva 等，2026]]）。所有 AI 文本都来自五个开放权重模型，因此该基准的基准真值在来源上是合成的，时代也构成一个混杂因素。这些正是上文反对意见所说的、无法迁移到真实提交物的受控条件：一个在已知来源上验证过的检测器，并未在要紧的那个案例上得到验证。
+
+## 近期证据
+
+在 2026 年的一项评分者研究中，教师对 AI 作者身份的判断表现得像一个高灵敏度、低特异性的筛子：在最灵敏的截断点上，66 个阳性标记中有 41 个涉及人类撰写的文本，假发现率 62.1%。作者得出结论：评分过程中形成的怀疑不是不当行为认定的可采证据基础，在后果性决定中不应取代 AI 检测。见 [[qureshi-better-writing-greater-suspicion-ai-authorship-2026]]。
 
 ## 常见误解
 
