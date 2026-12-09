@@ -31,7 +31,7 @@ connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, d
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-**Vibe-Coding Center** 是 Miguel Guhlin 的免費實用指南，寫給想用 AI 編碼助理[[vibe-coding|氛圍編程]]一個小型靜態教育網站的教師——出口票、測驗、班級作品集——而且不會順便把暴露的 API 金鑰或學生資料一起送上線。
+**Vibe-Coding Center** 是 Miguel Guhlin 的免費實用指南，寫給想用 AI 編碼助理[[vibe-coding|氛圍編程]]一個小型靜態教育網站的[[teacher-role|教師]]——出口票、測驗、班級作品集——而且不會順便把暴露的 API 金鑰或學生資料一起送上線。
 
 ## 你可以用它做什麼
 
@@ -43,7 +43,7 @@ connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, d
 
 ## 適用對象
 
-K-12 與高等教育中，能說清楚自己想要什麼工具、也願意檢查助理產出結果的教師與[[learning-design|教學設計師]]。它也適合想在任何人發布面向學生的工具之前，先有一套共同檢查清單的系所，以及以動手建置、而非以批判來教[[ai-literacy|AI 素養]]的教師。
+[[k-12|K-12]] 與[[higher-ed|高等教育]]中，能說清楚自己想要什麼工具、也願意檢查助理產出結果的教師與[[learning-design|教學設計師]]。它也適合想在任何人發布面向學生的工具之前，先有一套共同檢查清單的系所，以及以動手建置、而非以批判來教[[ai-literacy|AI 素養]]的教師。
 
 ## 注意事項與限制
 

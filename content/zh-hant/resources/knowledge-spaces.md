@@ -31,7 +31,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-**Knowledge Spaces**（知識空間）是 Vanderbilt 大學資料科學研究院（Vanderbilt Data Science Institute）的一套十個 Claude Code Agent Skills，能在課程自身的教材上執行完整的知識空間理論（Knowledge Space Theory）流程。給它一份教學大綱、教科書或課程標準文件，這些技能就會擷取原子知識項、提出先修關係、建構可行的知識狀態，再以這個結構進行適性評量與教學規劃。輸出是一份 JSON 的[[knowledge-graph|知識圖譜]]。
+**Knowledge Spaces**（知識空間）是 Vanderbilt 大學資料科學研究院（Vanderbilt Data Science Institute）的一套十個 Claude Code Agent Skills，能在[[curriculum-design|課程]]自身的教材上執行完整的知識空間理論（Knowledge Space Theory）流程。給它一份教學大綱、教科書或課程標準文件，這些技能就會擷取原子知識項、提出先修關係、建構可行的知識狀態，再以這個結構進行適性評量與教學規劃。輸出是一份 JSON 的[[knowledge-graph|知識圖譜]]。
 
 ## 你可以用它做什麼
 

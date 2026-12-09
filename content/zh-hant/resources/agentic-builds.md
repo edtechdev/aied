@@ -35,7 +35,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## 你可以用它做什麼
 
-六條路徑組織起這個合集。獨立學習應用是學生開啟、完成並匯出的一項聚焦活動——*Pause Before You Prompt* 在使用 AI 之前先要求提出關鍵來源與真正重要的問題，*Sentence Sound Lab* 則讓句子長短變得可以聽見。遊戲化應用與模擬從 *Career Futures*——一個由即時資料驅動、關於 AI 暴露與勞動的決策遊戲——延伸到 *The AI Midway*——一場由高等教育對 AI 臨時拼湊而相互矛盾的反應所組成的嘉年華。研究與外部資料類的建置從 API 與檔案庫取材：*The Complaint Atlas* 透過 TypeSafe AI 的 Jev 模型閱讀 CFPB 的學生貸款申訴敘述，*Body of Evidence* 則在九大身體系統中追問「你怎麼知道？」。[[desirable-difficulties|合意困難]]彙整了刻意讓學生慢下來的建置——*Omelas: The Classroom Walk*、*The Focus Classroom*，以及海明威〈大二心河〉的野外版。教師與課程設計工具包括一個作業指引產生器，可輸出能直接用於 Blackboard 的 HTML。[藝廊](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) 增加了搜尋、「接近我的想法」標籤與建置請求表單，因此這個合集同時也是設計需求的入口。
+六條路徑組織起這個合集。獨立學習應用是學生開啟、完成並匯出的一項聚焦活動——*Pause Before You Prompt* 在使用 AI 之前先要求提出關鍵來源與真正重要的問題，*Sentence Sound Lab* 則讓句子長短變得可以聽見。遊戲化應用與[[simulation|模擬]]從 *Career Futures*——一個由即時資料驅動、關於 AI 暴露與勞動的決策遊戲——延伸到 *The AI Midway*——一場由[[higher-ed|高等教育]]對 AI 臨時拼湊而相互矛盾的反應所組成的嘉年華。研究與外部資料類的建置從 API 與檔案庫取材：*The Complaint Atlas* 透過 TypeSafe AI 的 Jev 模型閱讀 CFPB 的學生貸款申訴敘述，*Body of Evidence* 則在九大身體系統中追問「你怎麼知道？」。[[desirable-difficulties|合意困難]]彙整了刻意讓學生慢下來的建置——*Omelas: The Classroom Walk*、*The Focus Classroom*，以及海明威〈大二心河〉的野外版。教師與課程設計工具包括一個作業指引產生器，可輸出能直接用於 Blackboard 的 HTML。[藝廊](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) 增加了搜尋、「接近我的想法」標籤與建置請求表單，因此這個合集同時也是設計需求的入口。
 
 ## 適用對象
 

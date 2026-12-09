@@ -4,7 +4,7 @@ created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 type: resource
 summary: "一個免費的瀏覽器工具，能為程式設計課程的每位學生進行書面、限時版的程式碼口試，提出分數並附上引用的證據，供教師核可。"
-url: https://code-viva.pisan.me/
+url: https://code-viva.hintwise.org/
 author: "Code Viva"
 author_url: https://code-viva.pisan.me/
 resource_type: [assessment instrument, application]

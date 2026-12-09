@@ -32,7 +32,7 @@ connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, a
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-**ES-LLMs 研究工具包**（ES-LLMs Research Toolkit）是 [[intelligent-tutoring|智慧個別指導]]架構的官方可重現儲存庫；該架構見於 [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]]，把教學決策與回覆的措辭分開。程式碼採 MIT 授權，並按研究工具包而非可部署的輔導系統來組織：內含以規則為基礎的編排程式與專門化代理程式、一套 24 個情境的教學安全基準、一個帶四種合成學生原型的蒙地卡羅模擬器、一個採七個維度評分規準的多 LLM 評審，以及論文中使用的真人評量材料。
+**ES-LLMs 研究工具包**（ES-LLMs Research Toolkit）是 [[intelligent-tutoring|智慧個別指導]]架構的官方可重現儲存庫；該架構見於 [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]]，把[[pedagogy|教學]]決策與回覆的措辭分開。程式碼採 MIT 授權，並按研究工具包而非可部署的輔導系統來組織：內含以規則為基礎的編排程式與專門化代理程式、一套 24 個情境的[[pedagogical-safety|教學安全]]基準、一個帶四種合成學生原型的蒙地卡羅[[simulation|模擬]]器、一個採七個維度[[rubrics|評分規準]]的多 LLM 評審，以及論文中使用的真人評量材料。
 
 ## 你可以用它做什麼
 

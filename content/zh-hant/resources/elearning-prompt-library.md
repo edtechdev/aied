@@ -31,9 +31,9 @@ connected_concepts: [prompt-engineering, learning-design, learning-theories, gen
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-**eLearning Prompt Library** 是 Sunil Iyer 的 GitHub 儲存庫，蒐集為教學設計師、eLearning 開發者與 L&D 專案經理撰寫的[[prompt-engineering|AI 提示]]。22 個提示檔案分置於七個類別資料夾——教學設計、內容開發、Articulate Storyline 與 Rise、評量、專案管理、QA 與審閱，以及 AI 媒體。每個檔案都是一個含方括號佔位符的可複製貼上區塊，並標明所應用的學習理論；另有一份搭配的參考文件列出六大族群的六十種理論。作者的說法是：通用提示產出的內容看起來像教材，卻沒有扎根於人們如何學習；而為每則提示標註具名理論，正是讓這套集合可用的關鍵。
+**eLearning Prompt Library** 是 Sunil Iyer 的 GitHub 儲存庫，蒐集為[[learning-design|教學設計]]師、eLearning 開發者與 L&D 專案經理撰寫的[[prompt-engineering|AI 提示]]。22 個提示檔案分置於七個類別資料夾——教學設計、內容開發、Articulate Storyline 與 Rise、評量、專案管理、QA 與審閱，以及 AI 媒體。每個檔案都是一個含方括號佔位符的可複製貼上區塊，並標明所應用的[[learning-theories|學習理論]]；另有一份搭配的參考文件列出六大族群的六十種理論。作者的說法是：通用提示產出的內容看起來像教材，卻沒有扎根於人們如何學習；而為每則提示標註具名理論，正是讓這套集合可用的關鍵。
 
-**ActionMap Prompt Studio** 是同一位作者的純瀏覽器搭檔，位於 [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio)。它接收一個績效目標與一份來源流程，從同一套六十種理論中選出主、輔理論，組裝出一則輸出限定為 JSON 的主提示。提示需手動複製到 Gemini、Claude 或 ChatGPT，回覆再貼回來，由一個固定的課程外殼渲染成單一自足的 `.html` 檔。整個過程不在伺服器上執行，也不涉及 API 金鑰。
+**ActionMap Prompt Studio** 是同一位作者的純瀏覽器搭檔，位於 [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio)。它接收一個績效目標與一份來源流程，從同一套六十種理論中選出主、輔理論，組裝出一則輸出限定為 JSON 的主提示。提示需手動複製到 Gemini、Claude 或 [[generative-ai|ChatGPT]]，回覆再貼回來，由一個固定的課程外殼渲染成單一自足的 `.html` 檔。整個過程不在伺服器上執行，也不涉及 API 金鑰。
 
 ## 你可以用它做什麼
 
@@ -49,7 +49,7 @@ connected_concepts: [prompt-engineering, learning-design, learning-theories, gen
 
 ## 適用對象
 
-想要一個標註理論的起點、而不是空白提示框的教學設計師與教育科技開發者，以及正在製作 Articulate Rise 或 Storyline 課程的 L&D 團隊。它適合已經知道哪種理論適用於某個專案、只想要提示鷹架的人。這是一套面向成人與職場學習的專業製作工具組，而不是給學生用的課堂工具。
+想要一個標註理論的起點、而不是空白提示框的教學設計師與教育科技開發者，以及正在製作 Articulate Rise 或 Storyline 課程的 L&D 團隊。它適合已經知道哪種理論適用於某個專案、只想要提示鷹架的人。這是一套面向成人與[[professional-training|職場學習]]的專業製作工具組，而不是給學生用的課堂工具。
 
 工作室適合同一個人在較後面的階段使用，也就是交付物是情境模擬而非文件的時候。它要求提供來源流程，因此與其說是教學工具，不如說先是職場或法遵工具。
 
