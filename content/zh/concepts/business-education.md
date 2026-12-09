@@ -1,7 +1,7 @@
 ---
 title: 商科教育
 created: "2026-08-20T09:05:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-09T17:35:00-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ discipline: [business education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/business-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T17:35:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [ai-education, discipline-specific-aied, generative-ai, ai-literacy, case-based-learning, curriculum-design, assessment, ethics, academic-integrity, technology-acceptance-model, teacher-role, higher-ed, stem-education]
-connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026]
+connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026, alrashed-socio-technical-educational-excellence-validation-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -65,6 +65,8 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 - **商科教育的一种替代方案给过程打分，而非给主题打分。** 在一年级商业分析学位学徒制中，评分要求有记录的迭代与同伴[[collaborative-learning|协作]]，而使用 GenAI 的学生质疑它的反面论证，而不是把它们提交上去（[[alam-process-oriented-collaborative-essays-2026|Alam & Jackson, 2026]]）。
 - **把 AI 教学作为一流的过程设计元素。** [[ai-decision-checkpoints-bpm-education-2026|Jalali（2026）]]在一门 152 名学生的课程的六个模块中，于每个 BPM 生命周期阶段放置一个 AI 决策检查点，让学生先构建一个可运行的 LLM 受理智能体，然后在某个检查点发现真正的瓶颈是一个两人的欺诈调查队列。
 - **商科课程中的评价效度是可测量的，而不只是被标记为缺口。** 在八个一年级金融课程的队列中（75,404 条题目评分），ChatGPT 出现后，无人监督的测验相对于监考期末考试的分数优势翻了一倍，而监考分数没有变动；作者估计可利用的余量已有 60% 被实现，到 2024 年为 70%（[[rodriguez-longarela-genai-unsupervised-assessment-finance-2026|Rodríguez Longarela 与 McGrath，2026]]）。这种扭曲落在概念性题目而非计算题上，因此课程层面的分数权重是商学院最先能看到它的地方。
+
+- **会计教育有自己的采用曲线，而且是以实践为标尺来衡量的。** 在 345 名科威特受访者中，审计从业者对毕业生技术能力的评价远低于会计教育者的自评（d = 0.91），而学生对自身 AI 准备度的信心也远低于其教师（2.78 对 3.42）；同一项 2021 年调查的结构方程模型显示，AI 与感知教育质量之间的关联经由机构技术准备度传导，而非直接作用（[[alrashed-socio-technical-educational-excellence-validation-2026|Alrashed 与 Alrashed（2026）]]）。文中 Jidoka 式质量关卡带来的 31.4% 评估准确性提升来自模型估计，而非对照实验。
 
 ## 经济与管理教育
 

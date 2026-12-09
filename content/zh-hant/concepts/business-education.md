@@ -1,9 +1,9 @@
 ---
 title: 商業教育
 created: "2026-12-09T04:20:46-05:00"
-updated: "2026-12-09T04:20:46-05:00"
+updated: "2026-12-09T17:35:00-05:00"
 translation_of: "concepts/business-education"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T17:35:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -18,7 +18,7 @@ discipline: [business education]
 level: [higher ed]
 confidence: high
 connected_concepts: [ai-education, discipline-specific-aied, generative-ai, ai-literacy, case-based-learning, curriculum-design, assessment, ethics, academic-integrity, technology-acceptance-model, teacher-role, higher-ed, stem-education]
-connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026]
+connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026, alrashed-socio-technical-educational-excellence-validation-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -55,6 +55,8 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 - **商業課程作業的[[automated-assessment|自動評分]]需要在目標文本上驗證。** 針對 BrandSim 模擬產出的 60 篇學生行銷貼文，[[automated-scoring-marketing-posts-agreement-2026|Li（2026）]]發現[[llm|LLM]]與人類平均分的 ICC(2,1) 僅為 .435——決定性規則為 .091，等權重混合法為 .266——而在加入研究者撰寫的錨點後，LLM 提升到 .846，且未改變任何學生的分數。
 - **商業教育的一種替代做法評的是過程，而不是題目。** 在一項大一的商業分析師學位學徒制中，評分要求有紀錄的迭代與同儕[[collaborative-learning|協作]]，而使用生成式 AI 的學生必須反駁它提出的反面論證，而不是直接提交（[[alam-process-oriented-collaborative-essays-2026|Alam 與 Jackson，2026]]）。
 - **把 AI 當作一等的流程設計元素來教。** [[ai-decision-checkpoints-bpm-education-2026|Jalali（2026）]]在一門 152 位學生、六個模組的課程中，於 BPM 生命週期的每個階段設置一個 AI 決策檢查點，讓學生建出一個可運作的 LLM 受理代理，然後在某個檢查點發現真正的瓶頸是一條只有兩人的詐欺調查佇列。
+
+- **會計教育有自己的採用曲線，而且是以實務為尺規衡量。** 在 345 名科威特受訪者中，審計從業者對畢業生技術能力的評價遠低於會計教育者的自評（d = 0.91），而學生對自身 AI 準備度的信心也遠低於其教師（2.78 對 3.42）；同一項 2021 年調查的結構方程模型顯示，AI 與感知教育品質之間的關聯是經由機構技術準備度傳導，而非直接作用（[[alrashed-socio-technical-educational-excellence-validation-2026|Alrashed 與 Alrashed（2026）]]）。文中 Jidoka 式品質關卡帶來的 31.4% 評估準確性提升來自模型估計，而非對照實驗。
 
 ## 經濟學與管理教育
 
