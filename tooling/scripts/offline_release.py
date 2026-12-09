@@ -94,11 +94,11 @@ def parse_filename(filename: str, site: dict[str, Any]) -> tuple[str, str]:
         return default, 'llmsFaqs'
 
     patterns = (
-        ('epub', re.compile(r'^aied\.([a-z]{2,3})\.epub$')),
-        ('pdf', re.compile(r'^aied\.([a-z]{2,3})\.pdf$')),
-        ('llms', re.compile(r'^llms\.([a-z]{2,3})\.txt$')),
-        ('llmsConcepts', re.compile(r'^llms\.([a-z]{2,3})-concepts\.txt$')),
-        ('llmsFull', re.compile(r'^llms\.([a-z]{2,3})-full\.txt$')),
+        ('epub', re.compile(r'^aied\.([a-z]{2,3}(?:-[a-z]{2,4})?)\.epub$')),
+        ('pdf', re.compile(r'^aied\.([a-z]{2,3}(?:-[a-z]{2,4})?)\.pdf$')),
+        ('llms', re.compile(r'^llms\.([a-z]{2,3}(?:-[a-z]{2,4})?)\.txt$')),
+        ('llmsConcepts', re.compile(r'^llms\.([a-z]{2,3}(?:-[a-z]{2,4})?)-concepts\.txt$')),
+        ('llmsFull', re.compile(r'^llms\.([a-z]{2,3}(?:-[a-z]{2,4})?)-full\.txt$')),
     )
     for fmt, pattern in patterns:
         match = pattern.fullmatch(filename)
