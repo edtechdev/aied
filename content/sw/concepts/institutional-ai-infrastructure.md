@@ -1,7 +1,7 @@
 ---
 title: "Miundombinu ya AI ya Taasisi"
 created: "2026-11-29T03:20:00-05:00"
-updated: "2026-11-29T03:20:00-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 translation_of: concepts/institutional-ai-infrastructure
 source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
@@ -102,7 +102,7 @@ Ugunduzi wa matumizi ndio ambao wapanga miundombinu wanapaswa kuuhifadhi. Katika
 
 ## Tathmini kama tatizo la mabomba
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] inadai kwamba ushahidi unaohitajika kufasiri kujifunza tayari upo lakini umegawanyika katika mifumo isiyoweza kusoma mmoja kutoka mwingine. Mfumo wake una tabaka sita za kazi, mipaka mitatu ya uelekezaji inayozuia kile picha ya muda mmoja inaweza kuunga mkono, na mahitaji saba ya utawala yakiwemo ukaguzi, ukadiriaji wa kutokuwa na uhakika na ubatilishaji wa binadamu. Ni mfumo badala ya utekelezaji, na waandishi wanasema hivyo.
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] inadai kwamba ushahidi unaohitajika kufasiri kujifunza tayari upo lakini umegawanyika katika mifumo isiyoweza kusoma mmoja kutoka mwingine. Mfumo wake una tabaka sita za kazi, mipaka mitatu ya uelekezaji inayozuia kile picha ya muda mmoja inaweza kuunga mkono, na mahitaji saba ya utawala yakiwemo ukaguzi, ukadiriaji wa kutokuwa na uhakika na ubatilishaji wa binadamu. Ni mfumo badala ya utekelezaji, na waandishi wanasema hivyo.
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] inatoa kesi nyembamba zaidi: modeli ya hoja ya ndani inayoondoa swali la [[privacy|FERPA]] kuhusu kutuma kazi za wanafunzi kwa mtoa huduma badala ya kulisimamia. Kwa pamoja wanapendekeza kwamba miundombinu ya tathmini si kipengele cha jukwaa la kujifunza bali tatizo tofauti lenye muundo wake wa data na mifumo yake ya kushindwa. Hii ni kiwango cha miundombinu cha [[learning-environments-as-systems|mazingira ya kujifunza kama mifumo]]: tabaka linaloamua iwapo zana ya kiwango cha kozi inaweza kudumishwa kabisa.
 

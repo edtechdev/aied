@@ -8,9 +8,9 @@ audience: [administrators, educational technology developers, faculty developers
 level: [higher ed, k 12]
 confidence: high
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 created: "2026-11-28T19:35:00-05:00"
-updated: "2026-11-28T19:35:00-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 translation_of: concepts/institutional-ai-infrastructure
 source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
@@ -101,7 +101,7 @@ ai_assist:
 
 ## Оценивание как проблема сантехники
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] утверждает, что свидетельства, необходимые для интерпретации обучения, уже существуют, но раздроблены по системам, которые не умеют читать друг друга. Их рамка имеет шесть функциональных слоёв, три границы вывода, ограничивающие то, что может поддержать снимок состояния, и семь требований управления, включая аудируемость, оценку неопределённости и человеческое вмешательство. Это рамка, а не развёртывание, и авторы так и говорят.
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] утверждает, что свидетельства, необходимые для интерпретации обучения, уже существуют, но раздроблены по системам, которые не умеют читать друг друга. Их рамка имеет шесть функциональных слоёв, три границы вывода, ограничивающие то, что может поддержать снимок состояния, и семь требований управления, включая аудируемость, оценку неопределённости и человеческое вмешательство. Это рамка, а не развёртывание, и авторы так и говорят.
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] даёт более узкий случай: локальная рассуждающая модель, которая снимает вопрос [[privacy|FERPA]] об отправке студенческих работ поставщику, вместо того чтобы управлять им. Вместе они предполагают, что инфраструктура оценивания — не функция учебной платформы, а отдельная задача со своей моделью данных и своими режимами отказа. Это инфраструктурный уровень [[learning-environments-as-systems|учебных сред как систем]]: слой, который решает, можно ли вообще поддерживать инструмент уровня курса.
 

@@ -1,7 +1,7 @@
 ---
 title: "機関のAIインフラストラクチャ"
 created: "2026-11-19T04:10:00-05:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ---
 
 *これは英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -106,7 +106,7 @@ SPINの負荷試験は、もう半分の像を与える。モック化したエ�
 
 ## 配管問題としてのアセスメント
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]]は、学習を解釈するために必要な証拠はすでに存在するが、互いを読み取れないシステムに断片化して散らばっていると論じる。そのフレームワークは6つの機能層、スナップショットが支持できる範囲を限る3つの推論境界、そして監査可能性、不確実性の推定、人間によるオーバーライドを含む7つのガバナンス要件からなる。これは実装ではなくフレームワークであり、著者たちもそう述べている。
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]]は、学習を解釈するために必要な証拠はすでに存在するが、互いを読み取れないシステムに断片化して散らばっていると論じる。そのフレームワークは6つの機能層、スナップショットが支持できる範囲を限る3つの推論境界、そして監査可能性、不確実性の推定、人間によるオーバーライドを含む7つのガバナンス要件からなる。これは実装ではなくフレームワークであり、著者たちもそう述べている。
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]]は、より狭い事例を提供する。学生の成果物をベンダーに送ることに関する[[privacy|FERPA]]の問題を、管理するのではなく取り除くローカルの推論モデルである。両者を合わせると、アセスメントのインフラは学習プラットフォームの一機能ではなく、独自のデータモデルと独自の故障モードを持つ別個の問題であることが示唆される。これは[[learning-environments-as-systems|システムとしての学習環境]]のインフラの水準である。コースレベルの道具をそもそも維持できるかどうかを決める層だ。
 

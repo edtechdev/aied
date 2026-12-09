@@ -1,7 +1,7 @@
 ---
 title: Infrastructure institutionnelle d'IA
 created: "2026-11-12T12:35:00-05:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -108,7 +108,7 @@ Le résultat d'adoption est celui que les planificateurs d'infrastructure devrai
 
 ## L'évaluation comme problème de plomberie
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] soutient que les preuves nécessaires pour interpréter l'apprentissage existent déjà mais sont fragmentées entre des systèmes incapables de se lire mutuellement. Son cadre comporte six couches fonctionnelles, trois frontières inférentielles qui limitent ce qu'un instantané peut soutenir, et sept exigences de gouvernance dont l'auditabilité, l'estimation de l'incertitude et la reprise humaine. C'est un cadre plutôt qu'un déploiement, et les auteurs le disent.
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] soutient que les preuves nécessaires pour interpréter l'apprentissage existent déjà mais sont fragmentées entre des systèmes incapables de se lire mutuellement. Son cadre comporte six couches fonctionnelles, trois frontières inférentielles qui limitent ce qu'un instantané peut soutenir, et sept exigences de gouvernance dont l'auditabilité, l'estimation de l'incertitude et la reprise humaine. C'est un cadre plutôt qu'un déploiement, et les auteurs le disent.
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] fournit le cas plus étroit : un modèle de raisonnement local qui supprime la question [[privacy|FERPA]] liée à l'envoi de travaux étudiants à un fournisseur plutôt que de la gérer. Ensemble, ils suggèrent que l'infrastructure d'évaluation n'est pas une fonctionnalité d'une plateforme d'apprentissage mais un problème distinct avec son propre modèle de données et ses propres modes de défaillance. C'est le niveau infrastructure des [[learning-environments-as-systems|environnements d'apprentissage considérés comme des systèmes]] : la couche qui décide si un outil de niveau cours peut être soutenu du tout.
 

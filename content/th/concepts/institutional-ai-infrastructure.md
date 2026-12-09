@@ -10,7 +10,7 @@ discipline: [information technology]
 confidence: high
 contributors: [editor]
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 translation_of: concepts/institutional-ai-infrastructure
 source_updated: "2026-11-30T02:58:58-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
@@ -20,7 +20,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-01T21:17:12-05:00"
-updated: "2026-12-01T21:17:12-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -103,7 +103,7 @@ updated: "2026-12-01T21:17:12-05:00"
 
 ## การประเมินในฐานะปัญหาท่อประปา
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] โต้แย้งว่าหลักฐานที่จำเป็นต่อการตีความการเรียนรู้มีอยู่แล้ว แต่กระจัดกระจายอยู่ในระบบที่ไม่สามารถอ่านข้อมูลของกันและกันได้ กรอบของมันมีหกชั้นเชิงหน้าที่ ขอบเขตเชิงอนุมานสามขอบเขตที่จำกัดสิ่งที่ภาพรวม ณ จุดหนึ่งจะรองรับได้ และข้อกำหนดด้านธรรมาภิบาลเจ็ดข้อ รวมถึงความสามารถในการตรวจสอบ การประมาณความไม่แน่นอน และการแทนที่โดยมนุษย์ มันเป็นกรอบมิใช่การติดตั้ง และผู้เขียนก็บอกเช่นนั้นเอง
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] โต้แย้งว่าหลักฐานที่จำเป็นต่อการตีความการเรียนรู้มีอยู่แล้ว แต่กระจัดกระจายอยู่ในระบบที่ไม่สามารถอ่านข้อมูลของกันและกันได้ กรอบของมันมีหกชั้นเชิงหน้าที่ ขอบเขตเชิงอนุมานสามขอบเขตที่จำกัดสิ่งที่ภาพรวม ณ จุดหนึ่งจะรองรับได้ และข้อกำหนดด้านธรรมาภิบาลเจ็ดข้อ รวมถึงความสามารถในการตรวจสอบ การประมาณความไม่แน่นอน และการแทนที่โดยมนุษย์ มันเป็นกรอบมิใช่การติดตั้ง และผู้เขียนก็บอกเช่นนั้นเอง
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] ให้กรณีที่แคบกว่า: โมเดลให้เหตุผลในเครื่องที่ขจัดคำถามเรื่อง[[privacy|FERPA]]เกี่ยวกับการส่งงานของผู้เรียนให้ผู้ขาย แทนที่จะต้องบริหารจัดการมัน ทั้งสองชี้ว่าโครงสร้างพื้นฐานการประเมินไม่ใช่คุณสมบัติของแพลตฟอร์มการเรียนรู้ แต่เป็นปัญหาต่างหากที่มีแบบจำลองข้อมูลของตัวเองและโหมดความล้มเหลวของตัวเอง นี่คือระดับโครงสร้างพื้นฐานของ[[learning-environments-as-systems|สภาพแวดล้อมการเรียนรู้ในฐานะระบบ]]: ชั้นที่ตัดสินว่าเครื่องมือระดับรายวิชาจะยังคงอยู่ได้หรือไม่
 

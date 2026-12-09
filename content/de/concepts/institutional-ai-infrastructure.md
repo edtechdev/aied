@@ -1,7 +1,7 @@
 ---
 title: "Institutionelle KI-Infrastruktur"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -106,7 +106,7 @@ Der Adoptionsbefund ist derjenige, den Infrastrukturplaner behalten sollten. In 
 
 ## Assessment als Problem der Datenleitungen
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] argumentiert, dass die Evidenz, die zur Interpretation des Lernens nötig ist, bereits existiert, aber über Systeme fragmentiert ist, die einander nicht lesen können. Sein Rahmenwerk hat sechs funktionale Schichten, drei inferenzielle Grenzen, die begrenzen, was eine Momentaufnahme tragen kann, und sieben Governance-Anforderungen, darunter Auditierbarkeit, Unsicherheitsschätzung und menschliche Übersteuerung. Es ist ein Rahmenwerk und kein Deployment, und die Autoren sagen das auch.
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] argumentiert, dass die Evidenz, die zur Interpretation des Lernens nötig ist, bereits existiert, aber über Systeme fragmentiert ist, die einander nicht lesen können. Sein Rahmenwerk hat sechs funktionale Schichten, drei inferenzielle Grenzen, die begrenzen, was eine Momentaufnahme tragen kann, und sieben Governance-Anforderungen, darunter Auditierbarkeit, Unsicherheitsschätzung und menschliche Übersteuerung. Es ist ein Rahmenwerk und kein Deployment, und die Autoren sagen das auch.
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] liefert den engeren Fall: ein lokales Reasoning-Modell, das die [[privacy|FERPA]]-Frage, Studierendenarbeiten an einen Anbieter zu senden, beseitigt, statt sie zu verwalten. Zusammen legen sie nahe, dass Assessment-Infrastruktur kein Feature einer Lernplattform ist, sondern ein eigenes Problem mit eigenem Datenmodell und eigenen Fehlermodi. Das ist die Infrastrukturebene von [[learning-environments-as-systems|Lernumgebungen als Systemen]]: jene Schicht, die entscheidet, ob ein Werkzeug auf Kursebene überhaupt dauerhaft tragfähig ist.
 

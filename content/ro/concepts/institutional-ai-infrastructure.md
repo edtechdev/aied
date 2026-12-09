@@ -1,7 +1,7 @@
 ---
 title: Infrastructura instituțională de IA
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 translation_of: "concepts/institutional-ai-infrastructure"
 source_updated: "2026-11-30T02:58:58-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
@@ -15,7 +15,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -104,7 +104,7 @@ Constatarea privind adoptarea este cea pe care planificatorii de infrastructură
 
 ## Evaluarea ca problemă de instalații
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] susține că dovezile necesare pentru a interpreta învățarea există deja, dar sunt fragmentate între sisteme care nu se pot citi reciproc. Cadrul său are șase straturi funcționale, trei granițe inferențiale care limitează ce poate susține o instantanee și șapte cerințe de guvernanță, inclusiv auditabilitatea, estimarea incertitudinii și posibilitatea de intervenție umană. Este un cadru, nu o implementare, și autorii o spun.
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] susține că dovezile necesare pentru a interpreta învățarea există deja, dar sunt fragmentate între sisteme care nu se pot citi reciproc. Cadrul său are șase straturi funcționale, trei granițe inferențiale care limitează ce poate susține o instantanee și șapte cerințe de guvernanță, inclusiv auditabilitatea, estimarea incertitudinii și posibilitatea de intervenție umană. Este un cadru, nu o implementare, și autorii o spun.
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] oferă cazul mai restrâns: un model de raționament local care elimină întrebarea [[privacy|FERPA]] privind trimiterea lucrărilor studenților către un furnizor, în loc să o gestioneze. Împreună, ele sugerează că infrastructura de evaluare nu este o funcție a unei platforme de învățare, ci o problemă separată, cu propriul model de date și propriile moduri de eșec. Acesta este nivelul de infrastructură al [[learning-environments-as-systems|mediilor de învățare ca sisteme]]: stratul care decide dacă un instrument la nivel de curs poate fi susținut deloc.
 

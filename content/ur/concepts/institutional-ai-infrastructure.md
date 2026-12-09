@@ -9,7 +9,7 @@ audience: [administrators, educational technology developers, faculty developers
 level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
-updated: "2026-11-24T19:40:00-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 translation_of: concepts/institutional-ai-infrastructure
 source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -102,7 +102,7 @@ SPIN کا لوڈ ٹیسٹ تصویر کا دوسرا حصہ دیتا ہے۔ 1000
 
 ## جانچ ایک پلمبنگ کا مسئلہ
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] کہتا ہے کہ سیکھنے کی تشریح کے لیے درکار شواهد پہلے سے موجود ہیں مگر ایسی نظاموں میں منتشر ہیں جو ایک دوسرے کو پڑھ نہیں سکتے۔ اس کے فریم ورک میں چھ فنکشنل تھیں، تین استنتاجی حدود جو ایک فوری تصویر کی سہارا دینے کی گنجائش کو محدود کرتی ہیں، اور سات گورننس تقاضے جن میں auditability، عدم یقین کی پیمائش اور انسانی override شامل ہیں۔ یہ ایک فریم ورک ہے، تعیناتی نہیں، اور مصنفین ایسا ہی کہتے ہیں۔
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] کہتا ہے کہ سیکھنے کی تشریح کے لیے درکار شواهد پہلے سے موجود ہیں مگر ایسی نظاموں میں منتشر ہیں جو ایک دوسرے کو پڑھ نہیں سکتے۔ اس کے فریم ورک میں چھ فنکشنل تھیں، تین استنتاجی حدود جو ایک فوری تصویر کی سہارا دینے کی گنجائش کو محدود کرتی ہیں، اور سات گورننس تقاضے جن میں auditability، عدم یقین کی پیمائش اور انسانی override شامل ہیں۔ یہ ایک فریم ورک ہے، تعیناتی نہیں، اور مصنفین ایسا ہی کہتے ہیں۔
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] زیادہ تنگ کیس کو فراہم کرتا ہے: ایک مقامی reasoning ماڈل جو [[privacy|FERPA]] کا سوال ہٹاتا ہے کہ طالب علم کا کام وینڈر کو بھیجا جائے، اس کے مقابلے میں اسے سنبھالا جائے۔ مل کر وہ اس بات کا اشارہ دیتے ہیں کہ جانچ کا بنیادی ڈھانچہ سیکھنے کے پلیٹ فارم کی خصوصیت نہیں بلکہ اپنے ڈیٹا ماڈل اور اپنی ناکامی کے اندازوں والا الگ مسئلہ ہے۔ یہ [[learning-environments-as-systems|سیکھنے کے ماحول بطور نظام]] کی بنیادی ڈھانچہ کی تہ ہے: وہ تہ جو فیصلہ کرتی ہے کہ کیا کورس سطح کا ٹول اصل روپ میں برقرار رکھا جا سکتا ہے۔
 

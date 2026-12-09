@@ -1,7 +1,7 @@
 ---
 title: Kurumsal YZ Altyapısı
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -106,7 +106,7 @@ Yaygınlaşma bulgusu, altyapı planlayıcılarının akılda tutması gereken b
 
 ## Değerlendirme bir tesisat sorunudur
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]], öğrenmeyi yorumlamak için gerekli kanıtın zaten var olduğunu ancak birbirini okuyamayan sistemler arasında parçalanmış olduğunu savunur. Çerçevesinin altı işlevsel katmanı, bir anlık görüntünün destekleyebileceğini sınırlayan üç çıkarımsal sınırı ve denetlenebilirlik, belirsizlik tahmini ve insan üzerine yazma dahil yedi yönetişim gereksinimi vardır. Bu bir çerçevedir, bir kurulum değil ve yazarlar bunu söyler.
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]], öğrenmeyi yorumlamak için gerekli kanıtın zaten var olduğunu ancak birbirini okuyamayan sistemler arasında parçalanmış olduğunu savunur. Çerçevesinin altı işlevsel katmanı, bir anlık görüntünün destekleyebileceğini sınırlayan üç çıkarımsal sınırı ve denetlenebilirlik, belirsizlik tahmini ve insan üzerine yazma dahil yedi yönetişim gereksinimi vardır. Bu bir çerçevedir, bir kurulum değil ve yazarlar bunu söyler.
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] daha dar örneği sağlar: öğrenci çalışmalarının bir satıcıya gönderilmesi yerine kurumda yürütülmesi yönündeki [[privacy|FERPA]] sorununu ortadan kaldıran yerel bir akıl yürütme modeli. Birlikte, değerlendirme altyapısının bir öğrenme platformunun özelliği değil, kendi veri modeli ve kendi arıza biçimleriyle ayrı bir sorun olduğunu öne sürerler. Bu, [[learning-environments-as-systems|öğrenme ortamları olarak sistemlerin]] altyapı düzeyidir: bir ders düzeyindeki aracın sürdürülebilir olup olmadığına karar veren katman.
 

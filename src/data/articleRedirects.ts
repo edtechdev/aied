@@ -10,6 +10,9 @@
 // ingested twice), so there is no registry block to generate this from.
 
 export const ARTICLE_REDIRECTS: Record<string, string> = {
+  // Duplicate page for McNamara & Hasnine, 10.3390/info17080806; merged 2026-12-09 into the
+  // older slug, which now carries the fuller body and the raw full text.
+  'mcnamara-aimcai-continuous-assessment-infrastructure-2026': 'mcnamara-aim-cai-continuous-assessment-2026',
   // Duplicate ingestion of the same DOI (Yuan et al., 10.3389/fpsyg.2026.1981507); merged 2026-11-12.
   'teachers-bpns-genai-intentions-2026': 'yuan-teacher-need-satisfaction-genai-2026',
   // Duplicate ingestion of the same study as automated-scoring-learning-diagnosis-mechanism-2026 (Yao & Fan); withdrawn.

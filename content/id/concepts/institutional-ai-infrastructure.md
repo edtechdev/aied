@@ -10,8 +10,8 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
-updated: "2026-11-24T14:04:29-05:00"
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+updated: "2026-12-09T18:25:00-05:00"
 translation_of: "concepts/institutional-ai-infrastructure"
 source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -102,7 +102,7 @@ Temuan adopsi itulah yang seharusnya diingat perencana infrastruktur. Dalam eksp
 
 ## Penilaian sebagai masalah infrastruktur
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] berargumen bahwa bukti yang dibutuhkan untuk menafsirkan pembelajaran sudah ada, tetapi terpecah di sistem-sistem yang tidak dapat saling membaca. Kerangkanya memiliki enam lapisan fungsional, tiga batas inferensial yang membatasi apa yang dapat ditopang sebuah potret, dan tujuh persyaratan tata kelola, termasuk keterauditan, estimasi ketidakpastian, dan override manusia. Itu adalah kerangka, bukan penerapan, dan para penulis menyatakannya.
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] berargumen bahwa bukti yang dibutuhkan untuk menafsirkan pembelajaran sudah ada, tetapi terpecah di sistem-sistem yang tidak dapat saling membaca. Kerangkanya memiliki enam lapisan fungsional, tiga batas inferensial yang membatasi apa yang dapat ditopang sebuah potret, dan tujuh persyaratan tata kelola, termasuk keterauditan, estimasi ketidakpastian, dan override manusia. Itu adalah kerangka, bukan penerapan, dan para penulis menyatakannya.
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] menyediakan kasus yang lebih sempit: model penalaran lokal yang menghilangkan pertanyaan [[privacy|FERPA]] tentang mengirim pekerjaan siswa ke vendor, alih-alih mengelolanya. Bersama-sama, keduanya menyiratkan bahwa infrastruktur penilaian bukan fitur platform pembelajaran, melainkan masalah terpisah dengan model datanya sendiri dan mode kegagalannya sendiri. Ini adalah tingkat infrastruktur dari [[learning-environments-as-systems|lingkungan pembelajaran sebagai sistem]]: lapisan yang memutuskan apakah alat tingkat mata kuliah dapat ditopang sama sekali.
 

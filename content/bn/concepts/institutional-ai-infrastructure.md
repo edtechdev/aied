@@ -1,7 +1,7 @@
 ---
 title: "প্রাতিষ্ঠানিক এআই অবকাঠামো"
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-25T06:16:02-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -12,7 +12,7 @@ discipline: [information technology]
 confidence: high
 contributors: [editor]
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 translation_of: concepts/institutional-ai-infrastructure
 source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
@@ -101,7 +101,7 @@ SPIN-এর লোড পরীক্ষা চিত্রের অন্য �
 
 ## মূল্যায়ন হলো পাইপের সমস্যা
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] যুক্তি দেয় যে শিখন ব্যাখ্যা করার জন্য প্রয়োজনীয় প্রমাণ আগেই রয়েছে, কিন্তু এমন ব্যবস্থায় ছড়িয়ে আছে যারা একে অপরকে পড়তে পারে না। এর কাঠামোতে রয়েছে ছয়টি কার্যকরী স্তর, একটি ঝলক কী সমর্থন করতে পারে তা সীমিত করে এমন তিনটি অনুমান-সীমান্ত, এবং অডিটযোগ্যতা, অনিশ্চয়তা অনুমান ও মানবীয় ওভাররাইড সহ সাতটি শাসন প্রয়োজনীয়তা। এটি একটি কাঠামো, স্থাপনা নয়, এবং লেখকেরা তা বলেই জানিয়েছেন।
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] যুক্তি দেয় যে শিখন ব্যাখ্যা করার জন্য প্রয়োজনীয় প্রমাণ আগেই রয়েছে, কিন্তু এমন ব্যবস্থায় ছড়িয়ে আছে যারা একে অপরকে পড়তে পারে না। এর কাঠামোতে রয়েছে ছয়টি কার্যকরী স্তর, একটি ঝলক কী সমর্থন করতে পারে তা সীমিত করে এমন তিনটি অনুমান-সীমান্ত, এবং অডিটযোগ্যতা, অনিশ্চয়তা অনুমান ও মানবীয় ওভাররাইড সহ সাতটি শাসন প্রয়োজনীয়তা। এটি একটি কাঠামো, স্থাপনা নয়, এবং লেখকেরা তা বলেই জানিয়েছেন।
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] সংকীর্ণ উদাহরণটি সরবরাহ করে: একটি স্থানীয় যুক্তি মডেল যা শিক্ষার্থীর কাজ বিক্রেতার কাছে পাঠানোর [[privacy|FERPA]] প্রশ্নটিকে পরিচালনা না করে দূর করে। একসাথে তারা ইঙ্গিত করেন যে মূল্যায়ন অবকাঠামো কোনো শিখন প্ল্যাটফর্মের বৈশিষ্ট্য নয়, বরং একটি পৃথক সমস্যা যার নিজস্ব ডেটা মডেল ও নিজস্ব ব্যর্থতার ধরন রয়েছে। এটি [[learning-environments-as-systems|ব্যবস্থা হিসেবে শিখন পরিবেশ]]-এর অবকাঠামো স্তর: সেই স্তর যা সিদ্ধান্ত নেয় যে কোর্স-স্তরের কোনো সরঞ্জাম সাধ্যমতো টিকে থাকতে পারে কিনা।
 

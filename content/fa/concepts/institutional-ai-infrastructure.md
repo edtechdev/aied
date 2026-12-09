@@ -1,7 +1,7 @@
 ---
 title: "زیرساخت AI نهادی (Institutional AI Infrastructure)"
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-30T02:58:58-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 translation_of: "concepts/institutional-ai-infrastructure"
 source_updated: "2026-11-30T02:58:58-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ---
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
@@ -104,7 +104,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 
 ## ارزیابی به‌مثابه مسئلهٔ لوله‌کشی
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] استدلال می‌کند شواهد لازم برای تفسیر یادگیری پیش‌تر وجود دارد اما در سامانه‌هایی پراکنده است که نمی‌توانند یکدیگر را بخوانند. چارچوب آن شش لایهٔ کارکردی، سه مرز استنباطی که آنچه یک تصویر لحظه‌ای می‌تواند پشتیبانی کند را محدود می‌کند، و هفت الزام حکمرانی دارد، از جمله ممیزی‌پذیری، برآورد نبود قطعیت و بازنویسی انسانی. این چارچوب است و نه استقرار، و نویسندگان خود چنین می‌گویند.
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] استدلال می‌کند شواهد لازم برای تفسیر یادگیری پیش‌تر وجود دارد اما در سامانه‌هایی پراکنده است که نمی‌توانند یکدیگر را بخوانند. چارچوب آن شش لایهٔ کارکردی، سه مرز استنباطی که آنچه یک تصویر لحظه‌ای می‌تواند پشتیبانی کند را محدود می‌کند، و هفت الزام حکمرانی دارد، از جمله ممیزی‌پذیری، برآورد نبود قطعیت و بازنویسی انسانی. این چارچوب است و نه استقرار، و نویسندگان خود چنین می‌گویند.
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] مورد باریک‌تر را فراهم می‌کند: مدلی استدلالی و محلی که پرسش [[privacy|FERPA]] دربارهٔ فرستادن کار دانشجو به یک تأمین‌کننده را برمی‌دارد و نه آن را مدیریت می‌کند. این دو با هم پیشنهاد می‌کنند که زیرساخت ارزیابی ویژگی یک سکوی یادگیری نیست، بلکه مسئله‌ای جدا با مدل دادهٔ خودش و شیوه‌های شکست خودش است. این سطح زیرساخت [[learning-environments-as-systems|محیط‌های یادگیری به‌مثابه سامانه]] است: لایه‌ای که تعیین می‌کند آیا ابزار سطح درس اصلاً می‌تواند پایدار بماند.
 

@@ -1,7 +1,7 @@
 ---
 title: "机构 AI 基础设施"
 created: "2026-11-18T03:23:01-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -24,7 +24,7 @@ translation_of: concepts/institutional-ai-infrastructure
 source_updated: "2026-11-30T02:58:58-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -108,7 +108,7 @@ SPIN 的负载测试给出图景的另一半。针对模拟引擎、每秒 1000 
 
 ## 评估是一个管道问题
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] 论证，解释学习所需的证据已经存在，只是分散在彼此无法读取的系统之中。其框架有六个功能层、三条限制快照所能支持之推断的推断边界，以及七项治理要求，包括可审计性、不确定性估计与人工覆写。这是一个框架而非一次部署，作者也如此说明。
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] 论证，解释学习所需的证据已经存在，只是分散在彼此无法读取的系统之中。其框架有六个功能层、三条限制快照所能支持之推断的推断边界，以及七项治理要求，包括可审计性、不确定性估计与人工覆写。这是一个框架而非一次部署，作者也如此说明。
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] 提供了更窄的案例：一个本地推理模型，把向供应商发送学生作业所带来的 [[privacy|FERPA]] 问题取消掉，而不是去管理它。两者合起来暗示，评估基础设施不是学习平台的一个功能，而是一个有自身数据模型与自身失效模式的独立问题。这是 [[learning-environments-as-systems|作为系统的学习环境]] 的基础设施层面：决定一个课程级工具究竟能否被维持的那一层。
 

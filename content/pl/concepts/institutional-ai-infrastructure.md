@@ -10,7 +10,7 @@ discipline: [information technology]
 confidence: high
 contributors: [editor]
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 translation_of: concepts/institutional-ai-infrastructure
 source_updated: "2026-11-30T02:58:58-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
@@ -20,7 +20,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-01T21:17:13-05:00"
-updated: "2026-12-01T21:17:13-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -104,7 +104,7 @@ Ustalenie dotyczące adopcji jest tym, które planiści infrastruktury powinni z
 
 ## Ocenianie jako problem hydrauliczny
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] twierdzi, że dowody potrzebne do interpretacji uczenia się już istnieją, ale są rozproszone w systemach, które nie potrafią się nawzajem czytać. Ich ramy mają sześć warstw funkcjonalnych, trzy granice inferencyjne ograniczające to, co może uzasadnić pojedyncza migawka, oraz siedem wymagań ładu, w tym audytowalność, szacowanie niepewności i nadpisanie przez człowieka. To ramy, a nie wdrożenie, i autorzy tak mówią.
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] twierdzi, że dowody potrzebne do interpretacji uczenia się już istnieją, ale są rozproszone w systemach, które nie potrafią się nawzajem czytać. Ich ramy mają sześć warstw funkcjonalnych, trzy granice inferencyjne ograniczające to, co może uzasadnić pojedyncza migawka, oraz siedem wymagań ładu, w tym audytowalność, szacowanie niepewności i nadpisanie przez człowieka. To ramy, a nie wdrożenie, i autorzy tak mówią.
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] dostarcza węższego przypadku: lokalny model rozumujący, który usuwa pytanie o [[privacy|FERPA]] dotyczące wysyłania pracy uczniów do dostawcy, zamiast nim zarządzać. Razem sugerują, że infrastruktura oceniania nie jest funkcją platformy uczenia się, lecz osobnym problemem z własnym modelem danych i własnymi trybami awarii. To poziom infrastruktury [[learning-environments-as-systems|środowisk uczenia się jako systemów]]: warstwa decydująca o tym, czy narzędzie na poziomie kursu da się w ogóle utrzymać.
 

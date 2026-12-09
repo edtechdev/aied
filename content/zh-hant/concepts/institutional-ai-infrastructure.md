@@ -1,7 +1,7 @@
 ---
 title: 機構 AI 基礎設施
 created: "2026-12-09T03:18:34-05:00"
-updated: "2026-12-09T03:18:34-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 translation_of: "concepts/institutional-ai-infrastructure"
 source_updated: "2026-11-30T02:58:58-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -20,7 +20,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ---
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
@@ -104,7 +104,7 @@ SPIN 的負載測試給出圖像的另一半。面對一個模擬引擎、每秒
 
 ## 評量作為一個管線問題
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] 主張，解讀學習所需的證據早已存在，卻碎裂在無法彼此讀取的系統中。其架構有六個功能層、三個限制單一快照能支持什麼的推論界線，以及七項治理要求，包括可稽核性、不確定性估計與人類覆寫。它是架構而不是部署，作者也這麼說。
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] 主張，解讀學習所需的證據早已存在，卻碎裂在無法彼此讀取的系統中。其架構有六個功能層、三個限制單一快照能支持什麼的推論界線，以及七項治理要求，包括可稽核性、不確定性估計與人類覆寫。它是架構而不是部署，作者也這麼說。
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] 提供較窄的案例：一個本地推理模型，把「將學生作品送交供應商」的 [[privacy|FERPA]] 問題移除，而不是加以管理。兩者合起來暗示，評量基礎設施不是學習平台的一項功能，而是一個有自己資料模型與自己失敗模式的獨立問題。這是 [[learning-environments-as-systems|學習環境作為系統]] 的基礎設施層次：決定一項課程層級工具究竟能否維持的那一層。
 

@@ -1,7 +1,7 @@
 ---
 title: 기관 AI 인프라
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -106,7 +106,7 @@ SPIN의 부하 테스트는 그림의 나머지 절반을 제공합니다. 초�
 
 ## 배관 문제로서의 평가
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]]는 학습을 해석하는 데 필요한 증거가 이미 존재하지만 서로 읽을 수 없는 시스템들에 파편화되어 있다고 주장합니다. 그 프레임워크는 여섯 개의 기능 계층, 스냅샷이 지지할 수 있는 것을 제한하는 세 개의 추론 경계, 감사 가능성, 불확실성 추정, 인간 개입을 포함한 일곱 개의 거버넌스 요구사항을 갖습니다. 배포가 아니라 프레임워크이며, 저자들도 그렇게 말합니다.
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]]는 학습을 해석하는 데 필요한 증거가 이미 존재하지만 서로 읽을 수 없는 시스템들에 파편화되어 있다고 주장합니다. 그 프레임워크는 여섯 개의 기능 계층, 스냅샷이 지지할 수 있는 것을 제한하는 세 개의 추론 경계, 감사 가능성, 불확실성 추정, 인간 개입을 포함한 일곱 개의 거버넌스 요구사항을 갖습니다. 배포가 아니라 프레임워크이며, 저자들도 그렇게 말합니다.
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]]는 더 좁은 사례를 제공합니다. 학생 과제를 벤더에 보내는 것에 관한 [[privacy|FERPA]] 질문을 관리하는 대신 제거하는 로컬 추론 모델입니다. 둘은 함께 평가 인프라가 학습 플랫폼의 기능이 아니라 자체 데이터 모델과 자체 장애 양식을 가진 별개의 문제임을 시사합니다. 이것은 [[learning-environments-as-systems|학습 환경을 시스템으로 보기]]의 인프라 수준입니다. 교과 수준의 도구가 애초에 유지될 수 있는지를 결정하는 계층입니다.
 

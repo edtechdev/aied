@@ -1,7 +1,7 @@
 ---
 title: "Hạ tầng AI thể chế (Institutional AI Infrastructure)"
 created: "2026-11-30T10:18:40-05:00"
-updated: "2026-11-30T10:18:40-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -20,7 +20,7 @@ translation_of: "concepts/institutional-ai-infrastructure"
 source_updated: "2026-11-30T02:58:58-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -104,7 +104,7 @@ Phát hiện về việc tiếp nhận là điều các nhà hoạch định h�
 
 ## Đánh giá như một bài toán đường ống
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] lập luận rằng bằng chứng cần thiết để diễn giải việc học đã tồn tại nhưng bị phân mảnh trên các hệ thống không đọc được lẫn nhau. Khuôn khổ của nó có sáu tầng chức năng, ba ranh giới suy luận giới hạn điều mà một ảnh chụp trạng thái có thể hỗ trợ, và bảy yêu cầu quản trị bao gồm khả năng kiểm toán, ước lượng độ bất định và quyền ghi đè của con người. Đó là một khuôn khổ chứ không phải một triển khai, và chính các tác giả nói như vậy.
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] lập luận rằng bằng chứng cần thiết để diễn giải việc học đã tồn tại nhưng bị phân mảnh trên các hệ thống không đọc được lẫn nhau. Khuôn khổ của nó có sáu tầng chức năng, ba ranh giới suy luận giới hạn điều mà một ảnh chụp trạng thái có thể hỗ trợ, và bảy yêu cầu quản trị bao gồm khả năng kiểm toán, ước lượng độ bất định và quyền ghi đè của con người. Đó là một khuôn khổ chứ không phải một triển khai, và chính các tác giả nói như vậy.
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] cung cấp trường hợp hẹp hơn: một mô hình suy luận nội bộ loại bỏ câu hỏi [[privacy|FERPA]] về việc gửi bài làm của sinh viên cho nhà cung cấp thay vì quản lý nó. Đọc cùng nhau, chúng gợi ý rằng hạ tầng đánh giá không phải một tính năng của nền tảng học tập mà là một bài toán riêng với mô hình dữ liệu riêng và các chế độ thất bại riêng. Đây là mức hạ tầng của [[learning-environments-as-systems|môi trường học tập như những hệ thống]]: tầng quyết định liệu một công cụ ở cấp khóa học có thể được duy trì nổi hay không.
 

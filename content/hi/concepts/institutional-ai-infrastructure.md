@@ -1,7 +1,7 @@
 ---
 title: संस्थागत AI अवसंरचना
 created: "2026-11-20T18:49:23-05:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-09T18:25:00-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -106,7 +106,7 @@ SPIN का लोड परीक्षण तस्वीर का दूस�
 
 ## मूल्यांकन एक प्लंबिंग समस्या
 
-[[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] तर्क देता है कि सीख की व्याख्या के लिए आवश्यक साक्ष्य पहले से मौजूद है, लेकिन वह ऐसी प्रणालियों में खंडित है जो एक-दूसरे को नहीं पढ़ सकतीं। इसके ढाँचे में छह कार्यात्मक परतें, तीन निष्कर्षात्मक सीमाएँ जो किसी स्नैपशॉट को समर्थन देने की सीमा तय करती हैं, और सात शासन-आवश्यकताएँ शामिल हैं जिनमें ऑडिटेबिलिटी, अनिश्चितता-अनुमान और मानव ओवरराइड शामिल हैं। यह एक कार्यान्वयन नहीं, ढाँचा है, और लेखक खुद ऐसा कहते हैं।
+[[mcnamara-aim-cai-continuous-assessment-2026|AIM-CAI]] तर्क देता है कि सीख की व्याख्या के लिए आवश्यक साक्ष्य पहले से मौजूद है, लेकिन वह ऐसी प्रणालियों में खंडित है जो एक-दूसरे को नहीं पढ़ सकतीं। इसके ढाँचे में छह कार्यात्मक परतें, तीन निष्कर्षात्मक सीमाएँ जो किसी स्नैपशॉट को समर्थन देने की सीमा तय करती हैं, और सात शासन-आवश्यकताएँ शामिल हैं जिनमें ऑडिटेबिलिटी, अनिश्चितता-अनुमान और मानव ओवरराइड शामिल हैं। यह एक कार्यान्वयन नहीं, ढाँचा है, और लेखक खुद ऐसा कहते हैं।
 
 [[lata-ferpa-compliant-local-llm-autograder|LaTA]] अधिक संकीर्ण मामला प्रस्तुत करता है: एक स्थानीय तर्क मॉडल जो छात्र के काम को विक्रेता को भेजने के बजाय उसे प्रबंधित करने के [[privacy|FERPA]] प्रश्न को हटा देता है। मिलकर वे सुझाव देते हैं कि मूल्यांकन अवसंरचना किसी सीखने वाले प्लेटफ़ॉर्म की विशेषता नहीं, बल्कि अपने डेटा मॉडल और अपनी विफलता-रूपों वाली अलग समस्या है। यह [[learning-environments-as-systems|सीखने के वातावरण एक प्रणाली के रूप में]] का अवसंरचना-स्तर है: वह परत जो तय करती है कि कोई पाठ्यक्रम-स्तरीय उपकरण टिक भी सकता है या नहीं।
 
