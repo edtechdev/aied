@@ -7,6 +7,7 @@ authors: ["Correnti, R.", "Matsumura, L. C.", "Wang, E. L.", "Litman, D.", "Liu,
 published: "2026"
 venue: "Assessing Writing"
 source_url: https://doi.org/10.1016/j.asw.2026.101095
+doi: "10.1016/j.asw.2026.101095"
 foundations: [ai-education, theories-and-frameworks, interpreting-and-applying-aied-research]
 pedagogy: [metacognition, self-regulated-learning, sociocultural-learning, student-ai-interaction]
 technology: [educational-nlp, machine-learning, human-in-the-loop-ai]

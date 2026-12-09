@@ -1,5 +1,6 @@
 ---
 title: "Conceptualising local AI infrastructure using small language models (SLMs) for primary education"
+doi: "10.3389/friot.2026.1886609"
 created: "2026-11-12T07:36:15-05:00"
 updated: "2026-11-12T13:20:00-05:00"
 type: article

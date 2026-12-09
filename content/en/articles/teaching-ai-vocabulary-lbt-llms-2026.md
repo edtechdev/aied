@@ -1,5 +1,6 @@
 ---
 title: "Empowering Vocabulary Learning Through Teaching AI: Using LLMs as a Student to Perform Learning by Teaching in Vocabulary Acquisition"
+doi: "10.1145/3795011.3797361"
 created: "2026-08-14T10:45:34-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

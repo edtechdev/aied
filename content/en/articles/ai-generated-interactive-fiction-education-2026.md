@@ -1,5 +1,6 @@
 ---
 title: "AI-Generated Interactive Fiction for Educational Use: A Pilot Study of Perceived Comprehensibility, Coherence, and Engagement"
+doi: "10.21125/edulearn.2026.1075"
 created: "2026-08-12T12:37:38-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

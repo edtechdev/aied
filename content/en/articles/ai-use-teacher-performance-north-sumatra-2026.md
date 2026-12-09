@@ -4,6 +4,7 @@ created: "2026-10-26T10:37:00-04:00"
 updated: "2026-10-26T10:37:00-04:00"
 type: article
 published: "2026"
+doi: "10.12973/eu-jer.16.1.1"
 sources: ['raw/papers/ai-use-teacher-performance-north-sumatra-2026.md']
 confidence: medium
 page_kind: [evaluation]

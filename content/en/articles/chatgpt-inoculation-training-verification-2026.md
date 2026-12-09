@@ -1,5 +1,6 @@
 ---
 title: "Student engagement with ChatGPT for educational tasks: Effects of inoculation training on verification intentions and behavior"
+doi: "10.1016/j.caeo.2026.100335"
 created: "2026-08-16T10:55:19-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

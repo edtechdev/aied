@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/kestin-ai-tutoring-outperforms-active-learning-rct-2025.md']
 confidence: high
 published: "2025"
+doi: "10.1038/s41598-025-97652-6"
 page_kind: [evaluation]
 research_method: [experiment]
 discipline: [physics education, stem education]

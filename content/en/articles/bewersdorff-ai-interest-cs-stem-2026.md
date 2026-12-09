@@ -7,6 +7,7 @@ authors: ["Bewersdorff, A.", "Zhai, X.", "Hornberger, M.", "Nerdel, C."]
 published: "2026"
 venue: "International Journal of STEM Education, 13, Article 70"
 source_url: https://doi.org/10.1186/s40594-026-00656-5
+doi: "10.1186/s40594-026-00656-5"
 sources: ['raw/papers/bewersdorff-ai-interest-cs-stem-2026.md']
 source_depth: full text
 confidence: high

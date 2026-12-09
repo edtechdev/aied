@@ -1,5 +1,6 @@
 ---
 title: "AI Personas: Can LLMs Replace Fieldwork in Experiential Learning?"
+doi: "10.3390/aieduc2030030"
 created: "2026-09-16T08:12:20-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

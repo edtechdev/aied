@@ -6,6 +6,7 @@ type: article
 published: "2026-11-23"
 sources: ['raw/papers/zeng-ai-adoption-wellbeing-higher-ed-management-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1931597"
+doi: "10.3389/fpsyg.2026.1931597"
 confidence: high
 evidence_context: educational
 page_kind: [evaluation]

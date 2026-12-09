@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/critical-review-critical-thinking-hci-research-ai-2026.md']
 confidence: high
 published: "2026-09-21"
+doi: "10.1080/10447318.2026.2722522"
 page_kind: [synthesis]
 research_method: [literature review]
 audience: [researchers, instructors]

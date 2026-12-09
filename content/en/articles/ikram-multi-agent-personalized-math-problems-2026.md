@@ -1,5 +1,6 @@
 ---
 title: "A Multi-Agent Approach to Validate and Refine LLM-Generated Personalized Math Problems"
+doi: "10.48550/arXiv.2604.05160"
 created: "2026-09-24T02:19:48-04:00"
 updated: "2026-09-24T02:19:48-04:00"
 type: article

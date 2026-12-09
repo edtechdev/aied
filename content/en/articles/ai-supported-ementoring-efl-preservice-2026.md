@@ -1,5 +1,6 @@
 ---
 title: "An AI-supported E-mentoring model to develop EFL pre-service teachers' self-efficacy and emotional intelligence"
+doi: "10.3389/fpsyg.2026.1853510"
 created: "2026-09-16T11:00:00-04:00"
 updated: "2026-09-19T09:08:46-04:00"
 type: article

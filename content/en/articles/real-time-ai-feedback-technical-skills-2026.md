@@ -1,5 +1,6 @@
 ---
 title: "Impact of real-time AI feedback on the technical skill acquisition of STEM students in Colleges of Education in Kwara State"
+doi: "10.64726/ve5g5r44"
 created: "2026-09-25T11:42:33-04:00"
 updated: "2026-09-25T12:56:00-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "The Socratic trap: Benchmarking the capacity of large language models to generate strategic misconceptions in computer science education"
+doi: "10.3390/info17070706"
 created: "2026-09-18T05:09:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article

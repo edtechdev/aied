@@ -8,6 +8,7 @@ authors: ["Petricini, T.", "Cruz, L."]
 published: "2026-01-09"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41702
+doi: "10.14434/jotlt.v12i1.41702"
 foundations: [ai-literacy, theories-and-frameworks, curriculum-design]
 pedagogy: [motivation, anxiety-and-stress, scaffolding, self-determination-theory, student-experience]
 technology: [generative-ai, conversational-ai]

@@ -16,6 +16,7 @@ level: [higher ed]
 confidence: high
 sources: ['raw/papers/hauk-student-avatars-dialogue-teacher-education-2026.md']
 source_url: https://doi.org/10.1111/bjet.70087
+doi: "10.1111/bjet.70087"
 reviewed_by: [editor]
 ---
 

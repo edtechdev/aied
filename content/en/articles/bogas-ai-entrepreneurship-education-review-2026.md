@@ -4,6 +4,7 @@ created: "2026-11-27T07:46:00-05:00"
 updated: "2026-11-27T07:46:00-05:00"
 type: article
 published: "2026-11-25"
+doi: "10.3389/feduc.2026.1985942"
 sources: ['raw/papers/bogas-ai-entrepreneurship-education-review-2026.md']
 confidence: medium
 evidence_context: educational

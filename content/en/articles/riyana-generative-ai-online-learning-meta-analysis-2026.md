@@ -13,6 +13,7 @@ page_kind: [synthesis]
 published: "2026"
 sources: ['raw/papers/riyana-generative-ai-online-learning-meta-analysis-2026.md']
 source_url: "https://doi.org/10.24059/olj.v30i4.5280"
+doi: "10.24059/olj.v30i4.5280"
 confidence: medium
 evidence_context: educational
 contributors: [editor]

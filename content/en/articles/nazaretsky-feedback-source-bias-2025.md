@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/nazaretsky-feedback-source-bias-2025.md']
 confidence: high
 published: "2025-12-02"
+doi: "10.1111/jcal.70153"
 page_kind: [evaluation]
 research_method: [experiment]
 level: [higher ed]

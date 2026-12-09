@@ -7,6 +7,7 @@ authors: ["Mejía González, R.", "Castro Inostroza, A.", "Gallardo Córdova, K.
 published: "2026"
 venue: "Frontiers in Education, 11, 2042027"
 source_url: "https://doi.org/10.3389/feduc.2026.2042027"
+doi: "10.3389/feduc.2026.2042027"
 technology: [generative-ai, llm]
 foundations: [teacher-role]
 assessment: [assessment, evaluative-judgment, self-report-measures]

@@ -4,6 +4,7 @@ created: "2026-12-02T13:05:00-05:00"
 updated: "2026-12-02T13:05:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/fpsyg.2026.2002882"
 sources: ['raw/papers/li-faculty-readiness-responsible-ai-integration-2026.md']
 confidence: medium
 evidence_context: educational

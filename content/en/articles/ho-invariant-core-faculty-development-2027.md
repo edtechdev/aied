@@ -7,6 +7,7 @@ authors: ["Ho, S. Y."]
 published: "2026-10-31"
 venue: "Frontiers of Digital Education 4(1), article 7"
 source_url: https://doi.org/10.1007/s44366-027-0116-4
+doi: "10.1007/s44366-027-0116-4"
 foundations: [cognitive-offloading, educational-development, teacher-role]
 pedagogy: [desirable-difficulties, scaffolding, transfer-of-learning, embodied-learning]
 technology: [generative-ai, vibe-coding]

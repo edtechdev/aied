@@ -7,6 +7,7 @@ authors: ["Benau, E. M."]
 published: "2026-11-12"
 venue: "Frontiers in Education"
 source_url: https://doi.org/10.3389/feduc.2026.1980861
+doi: "10.3389/feduc.2026.1980861"
 sources: ['raw/papers/benau-effort-legitimate-academic-work-genai-2026.md']
 source_depth: full text
 confidence: medium

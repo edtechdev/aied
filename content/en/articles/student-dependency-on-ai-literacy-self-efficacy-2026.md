@@ -1,5 +1,6 @@
 ---
 title: "Understanding Student Dependency on AI: The Role of AI Literacy, Academic Self-Efficacy, and Resource Management Strategies"
+doi: "10.3390/educsci16071123"
 created: "2026-08-21T13:05:00-04:00"
 updated: "2026-09-21T14:13:55-04:00"
 type: article

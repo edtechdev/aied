@@ -1,5 +1,6 @@
 ---
 title: "Agentic AI Ecosystems in Higher Education: A Perspective on AI Agents to Emerging Inclusive, Agentic Multi-Agent AI Framework for Learning, Teaching and Institutional Intelligence"
+doi: "10.48550/arXiv.2605.14266"
 created: "2026-09-04T15:37:39-04:00"
 updated: "2026-09-24T02:29:30-04:00"
 type: article

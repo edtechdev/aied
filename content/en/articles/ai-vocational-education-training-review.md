@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence in vocational education and training: A systematic review of educational purposes, theoretical conceptualizations, and empirical effectiveness"
+doi: "10.1016/j.caeai.2026.100628"
 created: "2026-08-01T04:33:04-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

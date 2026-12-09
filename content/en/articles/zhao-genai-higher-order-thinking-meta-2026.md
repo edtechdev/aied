@@ -1,5 +1,6 @@
 ---
 title: "Does generative artificial intelligence improve students' higher-order thinking? A meta-analysis based on 29 experiments and quasi-experiments"
+doi: "10.3390/jintelligence13120160"
 created: "2026-08-22T05:55:16-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

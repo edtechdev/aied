@@ -1,5 +1,6 @@
 ---
 title: "(Vibe) coding a simulated legal client using generative AI"
+doi: "10.1186/s41239-026-00635-4"
 created: "2026-12-06T08:17:00-05:00"
 updated: "2026-12-06T09:36:13-05:00"
 type: article

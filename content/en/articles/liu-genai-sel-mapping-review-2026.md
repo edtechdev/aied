@@ -10,6 +10,7 @@ level: [higher ed]
 page_kind: [synthesis]
 sources: ['raw/papers/liu-genai-sel-mapping-review-2026.md']
 source_url: "https://doi.org/10.1002/rev3.70141"
+doi: "10.1002/rev3.70141"
 confidence: high
 contributors: [editor]
 ai_assist:

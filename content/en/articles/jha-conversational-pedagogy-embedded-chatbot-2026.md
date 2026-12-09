@@ -7,6 +7,7 @@ authors: ["Jha, M.", "Colbran, S.", "Schiavone, C."]
 published: "2026"
 venue: "Proceedings of ASCILITE 2026"
 source_url: https://doi.org/10.65106/apubs.2026.3109
+doi: "10.65106/apubs.2026.3109"
 sources: ['raw/papers/jha-conversational-pedagogy-embedded-chatbot-2026.md']
 source_depth: full text
 confidence: medium

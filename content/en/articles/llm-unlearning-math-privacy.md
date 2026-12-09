@@ -1,5 +1,6 @@
 ---
 title: "Balancing AI responsibility with privacy, safety, and utility: Unlearning in large language models for mathematics education"
+doi: "10.1016/j.caeai.2026.100642"
 created: "2026-06-03T04:33:04-04:00"
 updated: "2026-10-02T07:31:21-04:00"
 type: article

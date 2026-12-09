@@ -1,5 +1,6 @@
 ---
 title: "Knowing its name, not its nature: Word association mapping of student AI cognition and evidence-based micro-credential design in Turkish higher education"
+doi: "10.1186/s41239-026-00621-w"
 created: "2026-09-06T08:10:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

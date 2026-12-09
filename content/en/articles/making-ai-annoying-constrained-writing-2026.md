@@ -1,5 +1,6 @@
 ---
 title: "Making AI annoying on purpose: when helpful tools don't always help"
+doi: "10.1016/j.caeo.2026.100343"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

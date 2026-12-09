@@ -1,5 +1,6 @@
 ---
 title: "Zero-shot governance"
+doi: "10.1080/02680939.2026.2730191"
 created: "2026-09-09T19:18:07-04:00"
 updated: "2026-10-16T13:17:33-04:00"
 type: article

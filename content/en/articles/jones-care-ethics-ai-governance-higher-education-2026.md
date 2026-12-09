@@ -7,6 +7,7 @@ authors: ["Jones, M. S."]
 published: "2026"
 venue: "International Journal of AI in Pedagogy, Innovation, and Learning Futures"
 source_url: https://doi.org/10.46787/ijaipil.v1i4.7758
+doi: "10.46787/ijaipil.v1i4.7758"
 sources: ['raw/papers/10.46787_ijaipil.v1i4.7758.md']
 confidence: high
 contributors: [editor]

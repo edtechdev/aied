@@ -4,6 +4,7 @@ created: "2026-09-29T20:05:00-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article
 published: "2026-08-07"
+doi: "10.19173/irrodl.v27i3.9516"
 page_kind: [synthesis]
 research_method: [bibliometric]
 audience: [researchers, instructors]

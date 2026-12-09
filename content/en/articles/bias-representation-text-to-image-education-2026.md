@@ -1,5 +1,6 @@
 ---
 title: "Bias and representation in AI generated text-to-image in education: A systematic review"
+doi: "10.1016/j.caeai.2026.100587"
 created: "2026-09-01T09:45:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Governing generative AI in higher education: Emerging policy approaches and support ecosystems at innovative U.S. universities"
+doi: "10.1007/s40979-026-00233-x"
 created: "2026-09-18T05:10:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article

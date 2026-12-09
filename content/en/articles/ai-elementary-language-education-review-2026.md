@@ -1,5 +1,6 @@
 ---
 title: "Artificial Intelligence (AI) in elementary language education: A systematic review"
+doi: "10.1016/j.caeo.2026.100424"
 created: "2026-10-04T09:06:19-04:00"
 updated: "2026-10-04T09:20:00-04:00"
 type: article

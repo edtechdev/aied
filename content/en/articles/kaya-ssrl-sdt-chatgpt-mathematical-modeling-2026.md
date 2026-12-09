@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Deniz Kaya", "Hatice Yildiz Durak"]
 venue: "European Journal of Psychology of Education"
+doi: "10.1007/s10212-026-01085-2"
 evidence_context: educational
 foundations: [agentic-ai, learning-design]
 pedagogy: [metacognition, motivation, self-determination-theory, sociocultural-learning, collaborative-learning, scaffolding]

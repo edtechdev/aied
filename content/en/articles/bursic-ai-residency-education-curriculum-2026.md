@@ -6,6 +6,7 @@ updated: "2026-11-12T18:40:00-05:00"
 type: article
 sources: ['raw/papers/bursic-ai-residency-education-curriculum-2026.md']
 source_url: "https://doi.org/10.1186/s12909-026-10684-y"
+doi: "10.1186/s12909-026-10684-y"
 confidence: high
 page_kind: [synthesis]
 research_method: [interviews, thematic analysis]

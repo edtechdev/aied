@@ -1,5 +1,6 @@
 ---
 title: "Modeling high school students' acceptance of GenAI for physics learning via an extended technology acceptance model: Disciplinary beliefs as a distal antecedent"
+doi: "10.1103/62m6-lkh7"
 created: "2026-10-23T08:02:36-04:00"
 updated: "2026-10-23T08:02:36-04:00"
 type: article

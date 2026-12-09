@@ -1,5 +1,6 @@
 ---
 title: "Analyzing Artificial Intelligence in Education Discourse on Bluesky: A Computational Social Media Analysis"
+doi: "10.21203/rs.3.rs-11013514/v1"
 created: "2026-10-16T07:00:00-04:00"
 updated: "2026-10-16T07:00:00-04:00"
 type: article

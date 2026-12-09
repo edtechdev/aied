@@ -4,6 +4,7 @@ created: "2026-10-25T08:30:00-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026-10-23"
+doi: "10.1186/s41239-026-00632-7"
 sources: ['raw/papers/question-chain-prompting-srl-metacognition-2026.md']
 confidence: high
 page_kind: [evaluation]

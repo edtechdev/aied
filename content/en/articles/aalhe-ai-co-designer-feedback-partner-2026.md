@@ -4,6 +4,7 @@ created: "2026-10-25T08:30:00-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026"
+doi: "10.61669/001c.172636"
 sources: ['raw/papers/aalhe-ai-co-designer-feedback-partner-2026.md']
 confidence: high
 page_kind: [commentary]

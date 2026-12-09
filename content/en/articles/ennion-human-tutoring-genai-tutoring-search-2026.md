@@ -5,6 +5,7 @@ updated: "2026-11-14T05:45:00-05:00"
 type: article
 sources: ['raw/papers/ennion-human-tutoring-genai-tutoring-search-2026.md']
 source_url: "https://doi.org/10.1111/bjet.70100"
+doi: "10.1111/bjet.70100"
 source_depth: full text
 confidence: high
 evidence_context: educational

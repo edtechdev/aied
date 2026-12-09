@@ -7,6 +7,7 @@ authors: ["Ding, X."]
 published: "2026"
 venue: "Frontiers in Psychology, 17, 1960853"
 source_url: "https://doi.org/10.3389/fpsyg.2026.1960853"
+doi: "10.3389/fpsyg.2026.1960853"
 technology: [adaptive-learning, personalized-learning]
 methods: [quantitative-research]
 level: [secondary]

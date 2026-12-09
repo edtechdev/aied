@@ -21,6 +21,7 @@ confidence: medium
 evidence_context: educational
 source_depth: full text
 source_url: "https://doi.org/10.3390/educsci16111913"
+doi: "10.3390/educsci16111913"
 contributors: [editor]
 ai_assist:
   - model: meituan/longcat-2.5:free

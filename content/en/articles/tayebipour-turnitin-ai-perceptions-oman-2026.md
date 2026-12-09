@@ -4,6 +4,7 @@ created: "2026-11-27T05:48:40-05:00"
 updated: "2026-11-27T05:55:00-05:00"
 type: article
 published: "2026-07-24"
+doi: "10.3389/feduc.2026.1864395"
 sources: ['raw/papers/tayebipour-turnitin-ai-perceptions-oman-2026.md']
 confidence: low
 evidence_context: educational

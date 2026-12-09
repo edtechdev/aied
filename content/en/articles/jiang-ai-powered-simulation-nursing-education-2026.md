@@ -1,5 +1,6 @@
 ---
 title: "AI-Powered Simulation for Nursing Education: Mixed Methods Systematic Review"
+doi: "10.2196/95167"
 created: "2026-09-05T12:30:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

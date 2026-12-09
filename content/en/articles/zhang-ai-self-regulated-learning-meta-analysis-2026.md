@@ -15,6 +15,7 @@ level: [higher ed, secondary, primary education]
 page_kind: [synthesis]
 sources: ['raw/papers/zhang-ai-self-regulated-learning-meta-analysis-2026.md']
 source_url: "https://doi.org/10.24059/olj.v30iSI2.5691"
+doi: "10.24059/olj.v30iSI2.5691"
 source_depth: full text
 confidence: high
 contributors: [editor]

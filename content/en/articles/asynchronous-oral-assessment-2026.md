@@ -1,5 +1,6 @@
 ---
 title: "Asynchronous oral assessments: Enhancing integrity, engagement, and communication in the AI era"
+doi: "10.1007/s11423-026-10677-0"
 created: "2026-08-23T10:00:00-04:00"
 updated: "2026-09-23T08:37:10-04:00"
 type: article

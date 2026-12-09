@@ -1,5 +1,6 @@
 ---
 title: "The Role of Artificial Intelligence Anxiety and Attitudes Toward Artificial Intelligence in University Students' Job Finding Anxiety"
+doi: "10.17275/per.26.23.13.2"
 created: "2026-08-25T07:46:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

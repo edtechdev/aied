@@ -1,5 +1,6 @@
 ---
 title: "Generative artificial intelligence as an enabler of student feedback engagement: a framework"
+doi: "10.1080/07294360.2025.2476513"
 created: "2026-08-15T19:02:13-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

@@ -4,6 +4,7 @@ created: "2026-11-21T09:45:00-05:00"
 updated: "2026-11-21T09:45:00-05:00"
 type: article
 published: "2027"
+doi: "10.66053/aillce.v2i1.98"
 discipline: [learning sciences]
 foundations: [teacher-ai-competency]
 pedagogy: []

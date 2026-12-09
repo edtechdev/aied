@@ -6,6 +6,7 @@ published: "2026"
 type: article
 authors: ["Hongli Gao", "Bing Zhao", "Xing Hu", "Chang Liu", "Dongjun Zhang", "Hongxing Zhang"]
 venue: "BMC Medical Education"
+doi: "10.1186/s12909-026-10901-8"
 evidence_context: educational
 foundations: [human-ai-collaboration]
 pedagogy: [case-based-learning, experiential-learning, motivation]

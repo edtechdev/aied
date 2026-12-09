@@ -1,5 +1,6 @@
 ---
 title: "Explaining ChatGPT Adoption in Higher Education: Insights for AI Literacy, Educational Practice, and Responsible AI"
+doi: "10.3390/educsci16091432"
 created: "2026-09-03T14:20:00-04:00"
 updated: "2026-10-16T13:52:21-04:00"
 type: article

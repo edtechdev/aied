@@ -15,6 +15,7 @@ audience: [faculty developers, administrators]
 page_kind: [evaluation]
 sources: ['raw/papers/chen-ai-visualization-teaching-competency-scale-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1994352"
+doi: "10.3389/fpsyg.2026.1994352"
 confidence: high
 contributors: [editor]
 ai_assist:

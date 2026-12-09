@@ -13,6 +13,7 @@ audience: [administrators, policymakers, institutions]
 page_kind: [framework]
 sources: ['raw/papers/alenezi-ai-universal-design-learning-kuwait-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1934276"
+doi: "10.3389/feduc.2026.1934276"
 confidence: high
 contributors: [editor]
 ai_assist:

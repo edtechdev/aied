@@ -1,5 +1,6 @@
 ---
 title: "Harnessing generative artificial intelligence in computer science education: Pedagogical innovation, ethical responsibility, and the future of assessment"
+doi: "10.53761/wakxak53"
 created: "2026-08-20T08:50:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

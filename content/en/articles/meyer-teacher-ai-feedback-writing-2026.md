@@ -18,6 +18,7 @@ methods: [quantitative-research]
 confidence: high
 sources: ['raw/papers/meyer-teacher-ai-feedback-writing-2026.md']
 source_url: "https://doi.org/10.1145/3774398.3811602"
+doi: "10.1145/3774398.3811602"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -1,5 +1,6 @@
 ---
 title: "Fifty years of topic development, thematic combination, and AI's evolving reach in Computers & Education"
+doi: "10.1016/j.compedu.2026.105755"
 created: "2026-11-05T15:30:00-05:00"
 updated: "2026-11-05T15:30:00-05:00"
 type: article

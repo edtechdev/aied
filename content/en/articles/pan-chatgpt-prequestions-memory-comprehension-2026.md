@@ -5,6 +5,7 @@ updated: "2026-11-13T00:45:00-05:00"
 type: article
 sources: ['raw/papers/pan-chatgpt-prequestions-memory-comprehension-2026.md']
 source_url: "https://doi.org/10.1037/mac0000254"
+doi: "10.1037/mac0000254"
 source_depth: full text
 confidence: high
 evidence_context: educational

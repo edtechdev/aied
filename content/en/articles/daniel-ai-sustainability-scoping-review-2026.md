@@ -1,5 +1,6 @@
 ---
 title: "A Scoping Review of AI for Sustainability and Sustainable AI in Higher Education"
+doi: "10.1007/s10791-025-09861-2"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

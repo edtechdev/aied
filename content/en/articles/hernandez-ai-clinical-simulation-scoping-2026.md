@@ -8,6 +8,7 @@ technology: [simulating-students, simulation, conversational-ai, virtual-and-aug
 methods: [meta-analysis-systematic-review]
 sources: ['raw/papers/hernandez-ai-clinical-simulation-scoping-2026.md']
 source_url: "https://doi.org/10.1186/s12909-026-10793-8"
+doi: "10.1186/s12909-026-10793-8"
 source_depth: full text
 confidence: medium
 evidence_context: educational

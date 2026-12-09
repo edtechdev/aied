@@ -7,6 +7,7 @@ authors: ["Tang, Y.", "Leong, W. Y."]
 published: "2026"
 venue: "Frontiers in Education, 11, 2037549"
 source_url: "https://doi.org/10.3389/feduc.2026.2037549"
+doi: "10.3389/feduc.2026.2037549"
 technology: [generative-ai, prompt-engineering]
 pedagogy: [scaffolding, creativity]
 foundations: [design-thinking, learning-design]

@@ -1,5 +1,6 @@
 ---
 title: "AI-interaction literacy: reflections on how generative AI might be used to support self-regulated learning in higher education"
+doi: "10.1080/02602938.2026.2731261"
 created: "2026-09-11T06:10:00-04:00"
 updated: "2026-09-26T07:13:32-04:00"
 type: article

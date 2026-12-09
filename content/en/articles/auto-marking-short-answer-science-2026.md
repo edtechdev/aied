@@ -1,5 +1,6 @@
 ---
 title: "Auto-marking short answer questions in science: The foundational years of transformer-based models from BERT to GPT-4"
+doi: "10.1016/j.ijaied.2026.100005"
 created: "2026-09-03T12:00:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

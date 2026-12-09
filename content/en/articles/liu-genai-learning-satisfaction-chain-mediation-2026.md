@@ -6,6 +6,7 @@ type: article
 published: "2026-11-26"
 authors: ["Ruidi Liu", "Yongqing Liu", "Yong Niu"]
 venue: "Frontiers in Psychology, 17"
+doi: "10.3389/fpsyg.2026.1985583"
 pedagogy: [self-regulated-learning, motivation, student-ai-interaction]
 technology: [generative-ai, technology-acceptance-model, llm]
 assessment: [self-report-measures]

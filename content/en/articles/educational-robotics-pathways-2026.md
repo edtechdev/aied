@@ -1,5 +1,6 @@
 ---
 title: "Pathways to Learning: Exploring High School Students' Learning of AI-Powered Educational Robotics"
+doi: "10.1007/s11423-026-10651-w"
 created: "2026-08-23T10:00:00-04:00"
 updated: "2026-09-19T08:49:57-04:00"
 type: article

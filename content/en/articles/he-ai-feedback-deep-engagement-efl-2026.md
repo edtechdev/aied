@@ -11,6 +11,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, researchers]
 sources: ['raw/papers/he-ai-feedback-deep-engagement-efl-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2006519"
+doi: "10.3389/fpsyg.2026.2006519"
 source_depth: full text
 confidence: high
 contributors: [editor]

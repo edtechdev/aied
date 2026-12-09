@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/mata-sustaining-ai-enabled-student-support-2026.md']
 confidence: high
 published: "2026"
+doi: "10.26300/b0dp-sn77"
 page_kind: [evaluation]
 research_method: [experiment, longitudinal study]
 level: [higher ed, undergraduate]

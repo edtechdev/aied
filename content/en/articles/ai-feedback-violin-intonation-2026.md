@@ -1,5 +1,6 @@
 ---
 title: "AI AI Tell Me: A Model Study on the Effect of Artificial Intelligence-Assisted Feedback on Intonation in Violin Education"
+doi: "10.31811/ojomus.1897062"
 created: "2026-10-04T05:10:00-04:00"
 updated: "2026-10-04T05:10:00-04:00"
 type: article

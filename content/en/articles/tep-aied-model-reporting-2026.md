@@ -1,5 +1,6 @@
 ---
 title: "Presenting your AI in education research with rigor: The TEP-AIED model"
+doi: "10.1016/j.caeai.2026.100598"
 created: "2026-09-01T09:45:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

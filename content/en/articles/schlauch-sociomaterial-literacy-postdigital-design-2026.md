@@ -1,5 +1,6 @@
 ---
 title: "Foregrounded by AI: What a sociomaterial account of literacy implies for postdigital design orientations"
+doi: "10.1007/s42438-026-00716-7"
 created: "2026-11-02T03:55:38-05:00"
 updated: "2026-11-02T05:05:00-05:00"
 type: article

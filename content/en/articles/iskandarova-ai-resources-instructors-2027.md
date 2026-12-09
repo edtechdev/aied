@@ -7,6 +7,7 @@ authors: ["Iskandarova, S.", "Yi, F.", "Taggart, J.", "Mickel, B.", "Bayraktar, 
 published: "2026-10-27"
 venue: "Frontiers of Digital Education 4(1), article 1"
 source_url: https://doi.org/10.1007/s44366-026-0106-y
+doi: "10.1007/s44366-026-0106-y"
 foundations: [ai-literacy, educational-development, teacher-ai-competency, curriculum-design, teacher-role]
 pedagogy: [professional-training, online-teaching-and-learning, student-ai-interaction]
 technology: [open-education, generative-ai]

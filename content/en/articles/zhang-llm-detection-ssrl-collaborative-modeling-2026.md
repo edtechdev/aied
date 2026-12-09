@@ -7,6 +7,7 @@ authors: ["Zhang, J.", "Borchers, C.", "Cohn, C.", "Srivastava, N.", "Snyder, C.
 published: "2026-04-27"
 venue: "LAK26: 16th International Learning Analytics and Knowledge Conference"
 source_url: https://doi.org/10.1145/3785022.3785083
+doi: "10.1145/3785022.3785083"
 foundations: [human-ai-collaboration]
 pedagogy: [collaborative-learning, self-regulated-learning, metacognition]
 technology: [learning-analytics, llm, multimodal, educational-nlp]

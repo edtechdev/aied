@@ -1,5 +1,6 @@
 ---
 title: "AI-based digital cheating at university, and the case for new ethical pedagogies"
+doi: "10.1007/s10805-025-09642-y"
 created: "2026-09-18T05:12:00-04:00"
 updated: "2026-09-19T07:16:01-04:00"
 type: article

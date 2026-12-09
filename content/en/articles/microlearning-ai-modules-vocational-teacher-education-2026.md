@@ -1,5 +1,6 @@
 ---
 title: "Designing Microlearning Modules on AI for University Teachers in Vocational Teacher Education: A Design-Based Research Study"
+doi: "10.21240/vetcon/2026/ecer/61"
 created: "2026-10-15T09:15:00-04:00"
 updated: "2026-10-15T09:15:00-04:00"
 type: article

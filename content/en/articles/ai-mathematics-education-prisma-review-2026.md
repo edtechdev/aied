@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/ai-mathematics-education-prisma-review-2026.md']
 confidence: high
 published: "2026"
+doi: "10.20897/ejsteme/19221"
 page_kind: [synthesis]
 research_method: [literature review]
 discipline: [math education]

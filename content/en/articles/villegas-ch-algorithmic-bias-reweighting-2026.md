@@ -4,6 +4,7 @@ created: "2026-11-27T01:14:00-05:00"
 updated: "2026-11-27T01:14:00-05:00"
 type: article
 published: "2026-07-30"
+doi: "10.3389/feduc.2026.1841724"
 sources: ['raw/papers/villegas-ch-algorithmic-bias-reweighting-2026.md']
 confidence: low
 evidence_context: educational

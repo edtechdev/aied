@@ -4,6 +4,7 @@ created: "2026-11-27T07:05:00-05:00"
 updated: "2026-11-27T07:05:00-05:00"
 type: article
 published: "2026-11-25"
+doi: "10.3389/feduc.2026.1981419"
 sources: ['raw/papers/hosseini-critical-ai-engagement-framework-2026.md']
 confidence: low
 evidence_context: educational

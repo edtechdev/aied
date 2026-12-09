@@ -1,5 +1,6 @@
 ---
 title: "To disclose or not to disclose: Peer influence and psychological factors in students' use of generative artificial intelligence"
+doi: "10.1111/bjep.70086"
 created: "2026-08-25T09:50:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

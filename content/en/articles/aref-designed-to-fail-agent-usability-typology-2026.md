@@ -17,6 +17,7 @@ institutions: [governance]
 confidence: low
 sources: ['raw/papers/aref-designed-to-fail-agent-usability-typology-2026.md']
 source_url: "https://doi.org/10.35542/osf.io/re9qc_v1"
+doi: "10.35542/osf.io/re9qc_v1"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

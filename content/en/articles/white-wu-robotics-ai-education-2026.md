@@ -1,5 +1,6 @@
 ---
 title: "Robotics and Artificial Intelligence in Education: Transformations, Challenges, and Future Directions"
+doi: "10.35542/osf.io/ebyhj_v1"
 created: "2026-08-09T08:44:33-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

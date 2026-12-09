@@ -1,5 +1,6 @@
 ---
 title: "Instructor-Designed AI Tutors in University Foreign Language Education: A Mixed-Methods Study of Learner Motivation and Reflective Learning Experience Based on Self-Determination Theory"
+doi: "10.3390/higheredu5030078"
 created: "2026-08-14T09:42:37-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

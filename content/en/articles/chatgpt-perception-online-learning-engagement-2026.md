@@ -1,5 +1,6 @@
 ---
 title: "How does students' perception of ChatGPT shape online learning engagement and performance?"
+doi: "10.1016/j.caeai.2025.100459"
 created: "2026-08-20T04:40:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

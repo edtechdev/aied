@@ -1,5 +1,6 @@
 ---
 title: "How colleges and universities are adopting AI in higher education: a global comparative analysis"
+doi: "10.26300/jhxw-rg10"
 created: "2026-10-13T11:30:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article

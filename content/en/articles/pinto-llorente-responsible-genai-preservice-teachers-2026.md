@@ -7,6 +7,7 @@ authors: ["Pinto-Llorente, A. M.", "Martín-Sánchez, Ó. J.", "Del Moral-Marcos
 published: "2026"
 venue: "International Journal of Educational Technology in Higher Education, 23, Article 66"
 source_url: https://doi.org/10.1186/s41239-026-00643-4
+doi: "10.1186/s41239-026-00643-4"
 sources: ['raw/papers/pinto-llorente-responsible-genai-preservice-teachers-2026.md']
 source_depth: full text
 confidence: medium

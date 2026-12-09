@@ -6,6 +6,7 @@ updated: "2026-11-02T09:22:00-05:00"
 type: article
 sources: ['raw/papers/wordofa-genai-grammar-instruction-efl-2026.md']
 source_url: "https://doi.org/10.1007/s44217-026-02369-x"
+doi: "10.1007/s44217-026-02369-x"
 confidence: high
 page_kind: [evaluation]
 research_method: [quasi-experiment]

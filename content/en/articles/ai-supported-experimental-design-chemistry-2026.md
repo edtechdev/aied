@@ -1,5 +1,6 @@
 ---
 title: "Supporting undergraduate students' learning in practical chemistry courses through AI-supported experimental design"
+doi: "10.1021/acs.jchemed.5c01311"
 created: "2026-08-19T12:46:00-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

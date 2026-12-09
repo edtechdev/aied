@@ -1,5 +1,6 @@
 ---
 title: "Beyond a single role: Justifying a role-adaptive framework for AI companions through a comparative study in elementary book talk"
+doi: "10.1007/s10639-026-13958-6"
 created: "2026-09-02T09:45:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

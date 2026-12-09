@@ -5,6 +5,7 @@ updated: "2026-11-12T18:00:00-05:00"
 type: article
 sources: ['raw/papers/deep-adhd-ai-cognitive-emotional-ethical-2026.md']
 source_url: "https://doi.org/10.46328/ijonses.5915"
+doi: "10.46328/ijonses.5915"
 source_depth: full text
 confidence: high
 evidence_context: educational

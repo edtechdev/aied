@@ -6,6 +6,7 @@ published: "2026"
 type: article
 authors: ["Mohsen Nouri", "Sirous Panahi", "Hossein Ghalavand"]
 venue: "BMC Medical Education"
+doi: "10.1186/s12909-026-10914-3"
 evidence_context: educational
 foundations: [academic-integrity]
 pedagogy: [scaffolding, self-directed-learning]

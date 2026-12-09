@@ -4,6 +4,7 @@ created: "2026-09-29T09:20:31-04:00"
 updated: "2026-09-29T09:26:59-04:00"
 type: article
 published: "2026"
+doi: "10.1186/s40561-026-00465-x"
 foundations: [ai-education, teacher-role, limitations-in-aied-research]
 pedagogy: [professional-training, student-engagement]
 technology: [intelligent-tutoring, knowledge-tracing, student-modeling, human-in-the-loop-ai]

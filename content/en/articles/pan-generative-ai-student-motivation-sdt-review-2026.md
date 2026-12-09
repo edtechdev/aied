@@ -1,5 +1,6 @@
 ---
 title: "Generative AI and student motivation: an SDT-guided systematic review of learning activities, motivational regulation, and measurement"
+doi: "10.3389/fpsyg.2026.1984018"
 created: "2026-11-01T09:08:54-05:00"
 updated: "2026-11-02T06:35:00-05:00"
 type: article

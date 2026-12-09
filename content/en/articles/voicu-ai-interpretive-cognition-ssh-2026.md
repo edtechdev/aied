@@ -1,5 +1,6 @@
 ---
 title: "AI-Mediated Learning and the Restructuring of Interpretive Cognition: A Developmental-Critical Model for Social Sciences and Humanities Education"
+doi: "10.61071/JDP.2665"
 created: "2026-08-16T09:22:41-04:00"
 updated: "2026-09-19T12:04:28-04:00"
 type: article

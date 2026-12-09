@@ -1,5 +1,6 @@
 ---
 title: "Retrieval-augmented lesson generation with large language models for scenario-based tutor training"
+doi: "10.1002/jcal.70343"
 created: "2026-10-12T11:05:00-04:00"
 updated: "2026-10-28T01:06:31-04:00"
 type: article

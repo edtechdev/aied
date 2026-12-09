@@ -7,6 +7,7 @@ authors: ["Han, A.", "Huang, J.", "Cai, Z.", "Han, S.", "Peppler, K."]
 published: "2026"
 venue: "Journal of the Learning Sciences"
 source_url: https://doi.org/10.1080/10508406.2026.2750127
+doi: "10.1080/10508406.2026.2750127"
 sources: ['raw/papers/han-ai-story-suggestions-childrens-writing-2026.md']
 source_depth: full text
 confidence: high

@@ -7,6 +7,7 @@ authors: ["Koraneekij, P.", "Khlaisang, J."]
 published: "2026"
 venue: "Smart Learning Environments"
 source_url: https://doi.org/10.1186/s40561-026-00476-8
+doi: "10.1186/s40561-026-00476-8"
 evidence_context: educational
 foundations: [computational-thinking, design-thinking, information-and-media-literacy]
 pedagogy: [scaffolding, self-determination-theory, collaborative-learning, motivation, student-engagement]

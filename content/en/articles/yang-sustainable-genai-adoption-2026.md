@@ -4,6 +4,7 @@ created: "2026-11-27T01:31:00-05:00"
 updated: "2026-11-27T01:31:00-05:00"
 type: article
 published: "2026-09-04"
+doi: "10.3389/feduc.2026.1920168"
 sources: ['raw/papers/yang-sustainable-genai-adoption-2026.md']
 confidence: low
 evidence_context: educational

@@ -1,5 +1,6 @@
 ---
 title: "Neuro-symbolic pedagogical alignment (NSPA) for long-horizon classroom discourse analysis: Mitigating dialect bias via counterfactual preference optimization"
+doi: "10.1016/j.caeai.2026.100664"
 created: "2026-08-16T10:19:32-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

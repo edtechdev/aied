@@ -1,5 +1,6 @@
 ---
 title: "Five guiding principles for navigating artificial intelligence in students as partners practice to preserve pedagogical trust"
+doi: "10.15173/ijsap.v9i2.6871"
 created: "2026-08-31T09:45:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

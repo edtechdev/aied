@@ -15,6 +15,7 @@ audience: [instructors]
 page_kind: [synthesis]
 sources: ['raw/papers/li-zhou-ai-tools-primary-english-scoping-review-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1968516"
+doi: "10.3389/feduc.2026.1968516"
 confidence: high
 contributors: [editor]
 ai_assist:

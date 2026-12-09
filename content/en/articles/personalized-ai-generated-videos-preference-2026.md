@@ -1,5 +1,6 @@
 ---
 title: "Students prefer personalized, AI-generated educational videos over non-personalized, human-recorded videos"
+doi: "10.1038/s41598-026-52798-9"
 created: "2026-09-05T00:55:00-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article

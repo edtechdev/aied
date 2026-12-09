@@ -13,6 +13,7 @@ page_kind: [evaluation]
 evidence_context: educational
 sources: ['raw/papers/du-code-similarity-ai-programming-2026.md']
 source_url: "https://doi.org/10.1186/s40594-026-00667-2"
+doi: "10.1186/s40594-026-00667-2"
 confidence: high
 contributors: [editor]
 ai_assist:

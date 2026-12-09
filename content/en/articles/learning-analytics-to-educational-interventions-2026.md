@@ -1,5 +1,6 @@
 ---
 title: "From learning analytics to educational interventions: Enhancing decision-making and learning design"
+doi: "10.1186/s41239-026-00620-x"
 created: "2026-08-30T16:45:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article
@@ -17,7 +18,7 @@ page_kind: [framework]
 institutions: [governance]
 ---
 
-> **Synthesis:** Svetec, Divjak, and Kadoić (2026) address the persistent gap between [[learning-analytics|learning analytics]] (LA) and actual educational interventions — the challenge of "closing the loop" between data collection and educational change. Using a group decision-making methodology (Delphi validation, Analytic Hierarchy Process, and the [[network-analysis|Social Network Analysis]] Process / SNAP), an international expert panel identified, validated, and prioritized **seven enablers of trustworthy LA-based educational interventions**: [[governance|institutional]] strategic orientation, [[pedagogy|pedagogical]] & other [[research-methods-aied|research]] foundations, available resources, pedagogical support, ethics & data governance, stakeholder [[student-engagement|engagement]], and quality assurance. Institutional strategic orientation emerged as the most important enabler overall, followed by available resources, with the study positioning [[trust|trustworthiness]] as a prerequisite without which LA-based interventions are not meaningful.
+> **Synthesis:** Svetec, Divjak, and Kadoić (2026) address the persistent gap between [[learning-analytics|learning analytics]] (LA) and actual educational interventions — the challenge of "closing the loop" between data collection and educational change. Using a group decision-making methodology (Delphi validation, Analytic Hierarchy Process, and the [[network-analysis|Social Network Analysis]] Process / SNAP), an international expert panel identified, validated, and prioritized **seven enablers of trustworthy LA-based educational interventions**: [[governance|institutional]] strategic orientation, [[pedagogy|pedagogical]] & other [[research-methods-aied|research]] foundations, available resources, pedagogical support, [[ethics|ethics]] & data governance, stakeholder [[student-engagement|engagement]], and quality assurance. Institutional strategic orientation emerged as the most important enabler overall, followed by available resources, with the study positioning [[trust|trustworthiness]] as a prerequisite without which LA-based interventions are not meaningful.
 
 ## Key Findings
 

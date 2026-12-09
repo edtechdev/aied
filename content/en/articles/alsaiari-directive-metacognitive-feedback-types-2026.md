@@ -7,6 +7,7 @@ authors: ["Alsaiari, O.", "Baghaei, N.", "Lodge, J. M.", "Noroozi, O.", "Gaševi
 published: "2026"
 venue: "Computers and Education: Artificial Intelligence, 10, Article 100553"
 source_url: https://doi.org/10.1016/j.caeai.2026.100553
+doi: "10.1016/j.caeai.2026.100553"
 sources: ['raw/papers/alsaiari-directive-metacognitive-feedback-types-2026.md']
 source_depth: full text
 confidence: medium

@@ -13,6 +13,7 @@ pedagogy: [creativity, project-based-learning]
 confidence: medium
 sources: ['raw/papers/palazuelos-marlenai-xr-creative-coding-2026.md']
 source_url: "https://doi.org/10.3390/mti10120130"
+doi: "10.3390/mti10120130"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

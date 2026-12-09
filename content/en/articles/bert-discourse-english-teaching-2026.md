@@ -1,5 +1,6 @@
 ---
 title: "Automatic discourse relation classification and feedback optimization in English teaching based on transformer BERT model"
+doi: "10.1016/j.caeai.2026.100662"
 created: "2026-08-23T15:00:00-04:00"
 updated: "2026-10-02T07:31:21-04:00"
 type: article

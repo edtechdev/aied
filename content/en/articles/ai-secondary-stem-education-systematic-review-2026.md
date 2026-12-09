@@ -7,6 +7,7 @@ authors: ["Osorio-Alfaro, C. P.", "Campos Mera, G.", "Ramírez-Segado, A.", "Ben
 published: "2026-12-08"
 venue: "Education Sciences, 16(12), 2108"
 source_url: "https://doi.org/10.3390/educsci16122108"
+doi: "10.3390/educsci16122108"
 foundations: [ai-literacy]
 pedagogy: [pedagogy, student-engagement, motivation]
 technology: [conversational-ai, intelligent-tutoring, generative-ai, educational-robotics, machine-learning]

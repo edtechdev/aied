@@ -1,5 +1,6 @@
 ---
 title: "Implementing large language models to support misconception-based collaborative learning in health care education"
+doi: "10.2196/81875"
 created: "2026-08-26T10:07:00-04:00"
 updated: "2026-09-19T08:58:00-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Investigating Secondary School Students' Shared Epistemic Agency with GAI in Online Scientific Explanation Writing"
+doi: "10.1016/j.compedu.2026.105769"
 created: "2026-10-16T07:00:00-04:00"
 updated: "2026-10-16T13:16:04-04:00"
 type: article

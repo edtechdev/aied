@@ -1,5 +1,6 @@
 ---
 title: "Exploring the impact of a GenAI-supported writing program on primary students' writing motivation, engagement, and performance: A mixed methods study"
+doi: "10.1016/j.learninstruc.2026.102451"
 created: "2026-09-12T08:35:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

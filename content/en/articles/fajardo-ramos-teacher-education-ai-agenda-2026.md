@@ -13,6 +13,7 @@ audience: [faculty developers, curriculum designers]
 page_kind: [framework]
 sources: ['raw/papers/fajardo-ramos-teacher-education-ai-agenda-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1897627"
+doi: "10.3389/feduc.2026.1897627"
 confidence: high
 contributors: [editor]
 ai_assist:

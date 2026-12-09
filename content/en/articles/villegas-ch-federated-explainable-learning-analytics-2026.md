@@ -1,5 +1,6 @@
 ---
 title: "Federated and explainable learning analytics for privacy-preserving academic risk modeling across heterogeneous educational institutions"
+doi: "10.1016/j.caeai.2026.100629"
 created: "2026-09-07T08:25:00-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article

@@ -7,6 +7,7 @@ authors: ["Durrani, U.", "Akpinar, M.", "Al Naymat, G."]
 published: "2026"
 venue: "Proceedings of ASCILITE 2026"
 source_url: https://doi.org/10.65106/apubs.2026.3202
+doi: "10.65106/apubs.2026.3202"
 sources: ['raw/papers/durrani-gamified-pbl-unesco-assessment-2026.md']
 source_depth: full text
 confidence: medium

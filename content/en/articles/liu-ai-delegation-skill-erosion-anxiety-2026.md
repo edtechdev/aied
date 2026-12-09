@@ -7,6 +7,7 @@ authors: ["Liu, Q.", "Zhao, S.", "Wang, Z.", "Gao, H."]
 published: "2026"
 venue: "Frontiers in Psychology, 17, 2010622"
 source_url: "https://doi.org/10.3389/fpsyg.2026.2010622"
+doi: "10.3389/fpsyg.2026.2010622"
 technology: [generative-ai]
 methods: [quantitative-research]
 level: [higher ed]

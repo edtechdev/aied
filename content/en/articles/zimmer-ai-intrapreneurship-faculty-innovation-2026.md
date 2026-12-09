@@ -1,5 +1,6 @@
 ---
 title: "AI Intrapreneurship: Educators as Frontline Innovators in the Age of Generative AI"
+doi: "10.65201/QTEB9779"
 created: "2026-09-20T16:21:36-04:00"
 updated: "2026-09-20T16:21:36-04:00"
 type: article

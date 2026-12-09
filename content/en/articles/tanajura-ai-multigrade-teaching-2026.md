@@ -4,6 +4,7 @@ created: "2026-11-27T10:05:00-05:00"
 updated: "2026-11-27T14:10:00-05:00"
 type: article
 published: "2026-11-24"
+doi: "10.67903/ijroms0635"
 sources: ['raw/papers/tanajura-ai-multigrade-teaching-2026.md']
 confidence: low
 evidence_context: educational

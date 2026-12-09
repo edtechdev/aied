@@ -1,5 +1,6 @@
 ---
 title: "Designing for Virtuous AI Use: The AI-Use Ethics Matrix in AI-Mediated Classrooms"
+doi: "10.65201/KQJB3018"
 created: "2026-09-20T16:21:35-04:00"
 updated: "2026-09-20T16:21:35-04:00"
 type: article

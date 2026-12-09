@@ -17,6 +17,7 @@ assessment: [assessment-validity]
 confidence: high
 sources: ['raw/papers/chew-ai-content-governance-medical-education-2026.md']
 source_url: "https://doi.org/10.2196/115991"
+doi: "10.2196/115991"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

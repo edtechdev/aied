@@ -1,5 +1,6 @@
 ---
 title: "AI-assisted automated short answer grading of handwritten university-level mathematics exam"
+doi: "10.1093/teamat/hrag010"
 created: "2026-09-19T21:07:40-04:00"
 updated: "2026-09-19T22:08:08-04:00"
 type: article

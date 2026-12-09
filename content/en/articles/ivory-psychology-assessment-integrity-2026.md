@@ -1,5 +1,6 @@
 ---
 title: "The Integrity of Psychology Assessments in the AI Age: A Critical Examination"
+doi: "10.1007/s10805-026-09729-0"
 created: "2026-09-17T20:55:00-04:00"
 updated: "2026-09-19T07:16:01-04:00"
 type: article
@@ -47,7 +48,7 @@ The four failures fell into a coherent pattern: an in-person presentation (prese
 
 ## Convincing errors as a learning hazard
 
-The paper's most uncomfortable evidence is about [[hallucination-risk|hallucination]] that survives marking. Fabricated citations and DOIs sit in the reference list, an area current marking criteria read quickly for formatting rather than accuracy, and the authors point to prior work finding that only 7% of ChatGPT-supplied references were both real and relevant. The argument is not only about marks: a student using the same tool to revise learns the fabricated content, and confidently wrong explanations were most convincing precisely where the researchers themselves lacked domain expertise. Detecting this requires a marker who is expert on that specific topic and time to check the accuracy of the reference list — time the authors argue does not currently exist, with 23,900 students starting psychology degrees in the UK each year and academic-integrity casework rising from 1.6 to 5.1 proven Gen-AI misconduct cases per 1,000 students between 2022/23 and 2023/24.
+The paper's most uncomfortable evidence is about [[hallucination-risk|hallucination]] that survives marking. Fabricated citations and DOIs sit in the reference list, an area current marking criteria read quickly for formatting rather than accuracy, and the authors point to prior work finding that only 7% of ChatGPT-supplied references were both real and relevant. The argument is not only about marks: a student using the same tool to revise learns the fabricated content, and confidently wrong explanations were most convincing precisely where the researchers themselves lacked domain expertise. Detecting this requires a marker who is expert on that specific topic and time to check the accuracy of the reference list — time the authors argue does not currently exist, while academic-integrity casework rises from 1.6 to 5.1 proven Gen-AI misconduct cases per 1,000 students between 2022/23 and 2023/24.
 
 On the student side, the paper cites the HEPI 2025 survey's jump in [[self-report-measures|self-reported]] AI use in assessments from 53% to 88% in one year, with unaided submission of AI text rising from 5% to 8%. Where [[prior-knowledge|prior knowledge]] is adequate, AI supports learning; where it is not, students are being misinformed by a tool that is right often enough to be trusted. Both halves of that finding are load-bearing.
 

@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/ai-integrated-math-argumentation-teacher-noticing-2026.md']
 confidence: high
 published: "2026-10-19"
+doi: "10.1007/s10649-026-10572-8"
 page_kind: [framework]
 research_method: [case study]
 discipline: [math education]

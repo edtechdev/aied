@@ -5,6 +5,7 @@ updated: "2026-11-14T11:30:00-05:00"
 type: article
 sources: ['raw/papers/sharma-chatgpt-dependency-executive-dysfunction-stress-2026.md']
 source_url: "https://doi.org/10.4103/aip.aip_242_25"
+doi: "10.4103/aip.aip_242_25"
 source_depth: full text
 confidence: high
 evidence_context: educational

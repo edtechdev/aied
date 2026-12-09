@@ -4,6 +4,7 @@ created: "2026-12-03T06:15:57-05:00"
 updated: "2026-12-03T06:15:57-05:00"
 type: article
 published: "2027"
+doi: "10.1111/ejed.70959"
 sources: ['raw/papers/you-ai-higher-music-education-systematic-review-2027.md']
 confidence: medium
 evidence_context: educational

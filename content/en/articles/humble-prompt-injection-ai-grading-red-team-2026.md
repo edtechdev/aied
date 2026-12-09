@@ -1,5 +1,6 @@
 ---
 title: "Ethical implications of prompt injection in AI-mediated grading: An adversarial red-team evaluation"
+doi: "10.1007/s10805-026-09758-9"
 created: "2026-09-18T04:30:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article

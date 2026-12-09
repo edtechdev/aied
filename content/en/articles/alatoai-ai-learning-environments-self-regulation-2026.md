@@ -4,6 +4,7 @@ created: "2026-09-25T20:37:23-04:00"
 updated: "2026-09-25T21:52:24-04:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70297"
 foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, transfer-of-learning]
 technology: [adaptive-learning]

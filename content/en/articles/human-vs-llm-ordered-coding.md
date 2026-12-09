@@ -1,5 +1,6 @@
 ---
 title: "Comparing human and LLM ordered coding of qualitative data: How coding differences cascade through temporal analysis"
+doi: "10.1016/j.caeai.2026.100649"
 created: "2026-08-01T04:33:04-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

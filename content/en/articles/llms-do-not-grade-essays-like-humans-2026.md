@@ -1,5 +1,6 @@
 ---
 title: "LLMs Do Not Grade Essays Like Humans"
+doi: "10.1016/j.caeai.2026.100666"
 created: "2026-08-14T23:36:44-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

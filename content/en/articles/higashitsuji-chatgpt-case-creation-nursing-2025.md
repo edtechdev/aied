@@ -5,6 +5,7 @@ updated: "2026-11-14T10:00:00-05:00"
 type: article
 published: "2025"
 source_url: "https://doi.org/10.1016/j.teln.2024.10.002"
+doi: "10.1016/j.teln.2024.10.002"
 sources: ['raw/papers/higashitsuji-chatgpt-case-creation-nursing-2025.md']
 confidence: medium
 page_kind: [synthesis]

@@ -5,6 +5,7 @@ updated: "2026-11-07T12:30:00-05:00"
 type: article
 published: "2026"
 source_url: "https://doi.org/10.1007/s11191-025-00660-1"
+doi: "10.1007/s11191-025-00660-1"
 sources: ['raw/papers/rivera-novoa-genai-extended-cognition-2026.md']
 confidence: medium
 page_kind: [framework]

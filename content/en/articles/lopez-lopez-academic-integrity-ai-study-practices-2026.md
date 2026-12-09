@@ -1,5 +1,6 @@
 ---
 title: "Academic integrity in the age of AI: University students' study practices and ethical judgments"
+doi: "10.3390/higheredu5020049"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-26T07:13:32-04:00"
 type: article

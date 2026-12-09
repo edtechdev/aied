@@ -7,6 +7,7 @@ authors: ["Shao, J.", "Tang, S.", "Ju, J."]
 published: "2026"
 venue: "Scientific Reports"
 source_url: https://doi.org/10.1038/s41598-026-58444-8
+doi: "10.1038/s41598-026-58444-8"
 foundations: [ai-education, learning-design, theories-and-frameworks, limitations-in-aied-research]
 pedagogy: [active-learning, experiential-learning, metacognition, motivation, scaffolding, self-determination-theory, self-regulated-learning, situated-learning]
 technology: [educational-nlp, multimodal, pedagogical-agent, prompt-engineering, simulation, virtual-and-augmented-reality, visualization]

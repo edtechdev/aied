@@ -4,6 +4,7 @@ created: "2026-11-27T09:35:00-05:00"
 updated: "2026-11-27T09:35:00-05:00"
 type: article
 published: "2026-11"
+doi: "10.3386/w36021"
 sources: ['raw/papers/sacerdote-panel-survey-ai-higher-ed-2026.md']
 confidence: medium
 evidence_context: educational

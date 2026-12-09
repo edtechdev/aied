@@ -7,6 +7,7 @@ authors: ["Khan, Z. R.", "Krasnican, V.", "Hemnani, N."]
 published: "2026"
 venue: "International Journal for Educational Integrity, 22, Article 29"
 source_url: https://doi.org/10.1007/s40979-026-00237-7
+doi: "10.1007/s40979-026-00237-7"
 sources: ['raw/papers/khan-student-guide-responsible-genai-2026.md']
 source_depth: full text
 confidence: medium

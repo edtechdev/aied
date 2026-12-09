@@ -1,5 +1,6 @@
 ---
 title: "Ethical conditions for university students' adoption of large language models in exam preparation contexts"
+doi: "10.1016/j.caeo.2026.100323"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

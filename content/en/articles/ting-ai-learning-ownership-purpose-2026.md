@@ -1,5 +1,6 @@
 ---
 title: "\"What Am I Really Doing with My Own Brain?\": College students on learning, ownership, and AI"
+doi: "10.3390/jintelligence14110273"
 created: "2026-11-02T03:05:00-05:00"
 updated: "2026-11-02T03:05:00-05:00"
 type: article

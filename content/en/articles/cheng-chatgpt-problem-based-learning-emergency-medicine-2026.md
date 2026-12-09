@@ -7,6 +7,7 @@ authors: ["Cheng, B.", "Wang, W.", "Liu, Y.", "Hu, Y."]
 published: "2026"
 venue: "BMC Medical Education"
 source_url: https://doi.org/10.1186/s12909-026-10911-6
+doi: "10.1186/s12909-026-10911-6"
 sources: ['raw/papers/cheng-chatgpt-problem-based-learning-emergency-medicine-2026.md']
 source_depth: full text
 confidence: medium

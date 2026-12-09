@@ -4,6 +4,7 @@ created: "2026-09-25T21:10:33-04:00"
 updated: "2026-09-25T21:52:24-04:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70308"
 foundations: [ai-education, ai-literacy, interpreting-and-applying-aied-research, limitations-in-aied-research]
 assessment: [learning-gains]
 methods: [meta-analysis-systematic-review, quantitative-research]

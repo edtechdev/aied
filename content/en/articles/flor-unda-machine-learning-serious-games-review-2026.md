@@ -1,5 +1,6 @@
 ---
 title: "Machine Learning in Educational and Serious Games: A Systematic Review of Techniques, Reported Outcomes, and Open Challenges"
+doi: "10.3390/informatics13120212"
 created: "2026-12-06T08:17:00-05:00"
 updated: "2026-12-06T09:36:13-05:00"
 type: article

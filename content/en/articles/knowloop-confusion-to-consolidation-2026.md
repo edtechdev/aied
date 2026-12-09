@@ -1,5 +1,6 @@
 ---
 title: "From Confusion to Consolidation: A Staged Conversational Workflow for Post-Lecture Review"
+doi: "10.1145/3816046.3816288"
 created: "2026-08-06T04:33:04-04:00"
 updated: "2026-10-28T00:58:26-04:00"
 type: article

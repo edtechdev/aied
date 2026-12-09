@@ -1,5 +1,6 @@
 ---
 title: "Customizing AI for writing pedagogy: a systematic review of pedagogical goals, theoretical principles, and technical design"
+doi: "10.1007/s11423-026-10697-w"
 created: "2026-09-25T11:42:33-04:00"
 updated: "2026-09-25T12:56:00-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "AI literacy and scenario-based ethical judgment about generative AI among undergraduate students"
+doi: "10.1007/s10805-026-09757-w"
 created: "2026-09-18T05:09:07-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article

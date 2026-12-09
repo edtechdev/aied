@@ -6,6 +6,7 @@ type: article
 authors: ["Klapproth, F."]
 published: "2026"
 venue: "Education Sciences 16(1507)"
+doi: "10.3390/educsci16091507"
 foundations: [ai-literacy]
 pedagogy: [scaffolding, student-ai-interaction]
 technology: [generative-ai]

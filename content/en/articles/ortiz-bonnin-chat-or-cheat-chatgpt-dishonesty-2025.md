@@ -1,5 +1,6 @@
 ---
 title: "Chat or cheat? Academic dishonesty, risk perceptions, and ChatGPT usage in higher education students"
+doi: "10.1007/s11218-025-10080-2"
 created: "2026-08-25T09:50:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

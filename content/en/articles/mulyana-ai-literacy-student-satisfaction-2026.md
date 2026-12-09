@@ -10,6 +10,7 @@ assessment: [self-report-measures]
 methods: [quantitative-research]
 sources: ['raw/papers/mulyana-ai-literacy-student-satisfaction-2026.md']
 source_url: "https://doi.org/10.17977/um031v13i32026p222"
+doi: "10.17977/um031v13i32026p222"
 source_depth: full text
 confidence: high
 evidence_context: educational

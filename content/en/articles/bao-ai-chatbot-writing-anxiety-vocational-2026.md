@@ -9,6 +9,7 @@ assessment: [self-report-measures]
 methods: [quantitative-research, mixed-methods-research]
 sources: ['raw/papers/bao-ai-chatbot-writing-anxiety-vocational-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1962253"
+doi: "10.3389/fpsyg.2026.1962253"
 source_depth: full text
 confidence: high
 evidence_context: educational

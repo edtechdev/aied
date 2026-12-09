@@ -5,6 +5,7 @@ updated: "2026-11-15T06:40:00-05:00"
 type: article
 sources: ['raw/papers/cho-chatgpt-high-school-gpa-2025.md']
 source_url: "https://doi.org/10.35745/eiet2025v05.02.0008"
+doi: "10.35745/eiet2025v05.02.0008"
 published: "2025-06-30"
 confidence: medium
 evidence_context: educational

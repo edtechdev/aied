@@ -1,5 +1,6 @@
 ---
 title: "Perceptions and Acceptance of Artificial Intelligence in Science Education Programmes: Voices of Pre-Service Science Teachers"
+doi: "10.31014/aior.1993.09.03.724"
 created: "2026-08-25T09:52:34-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

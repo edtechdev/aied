@@ -4,6 +4,7 @@ created: "2026-11-13T16:24:05-05:00"
 updated: "2026-11-13T16:30:00-05:00"
 type: article
 published: 2026-08-11
+doi: "10.1080/02602938.2026.2710688"
 sources: ['raw/papers/kay-genai-mimic-human-markers-2026.md']
 source_depth: full text
 confidence: high

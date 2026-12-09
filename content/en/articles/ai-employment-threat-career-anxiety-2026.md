@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3389_fpsyg.2026.1933842.md']
 confidence: high
 published: "2026"
+doi: "10.3389/fpsyg.2026.1933842"
 page_kind: [evaluation]
 research_method: [survey]
 discipline: [vocational education]

@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT for interdisciplinary learning: Does it equally benefit STEM and non-STEM students"
+doi: "10.1016/j.caeai.2026.100681"
 created: "2026-10-11T08:05:00-04:00"
 updated: "2026-10-11T08:05:00-04:00"
 type: article

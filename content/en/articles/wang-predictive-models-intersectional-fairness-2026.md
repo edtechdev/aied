@@ -6,6 +6,7 @@ published: "2026-11-26"
 type: article
 authors: ["Kelei Wang", "Haoran Chen"]
 venue: "Frontiers in Psychology, 17, 1988925"
+doi: "10.3389/fpsyg.2026.1988925"
 evidence_context: educational
 foundations: [ai-education]
 technology: [learning-analytics, machine-learning, student-modeling]

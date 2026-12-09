@@ -7,6 +7,7 @@ authors: ["Ren, B.", "Yu, G.", "Bai, J.", "Li, J.", "Cao, C.", "Li, J.", "Cha, S
 published: "2026"
 venue: "BMC Medical Education"
 source_url: https://doi.org/10.1186/s12909-026-10927-y
+doi: "10.1186/s12909-026-10927-y"
 sources: ['raw/papers/ren-generative-ai-regional-anatomy-framework-2026.md']
 source_depth: full text
 confidence: medium

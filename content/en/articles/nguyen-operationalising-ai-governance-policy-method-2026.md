@@ -6,6 +6,7 @@ published: "2026"
 type: article
 authors: ["Nguyen, H. N."]
 venue: "MethodsX"
+doi: "10.1016/j.mex.2026.104063"
 evidence_context: educational
 foundations: [ai-education, academic-integrity]
 technology: [generative-ai]

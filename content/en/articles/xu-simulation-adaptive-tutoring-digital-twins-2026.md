@@ -4,6 +4,7 @@ created: "2026-11-30T09:15:00-05:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/feduc.2026.1922389"
 sources: ['raw/papers/xu-simulation-adaptive-tutoring-digital-twins-2026.md']
 confidence: medium
 evidence_context: educational

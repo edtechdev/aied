@@ -9,6 +9,7 @@ research_method: [survey]
 audience: [researchers, instructors, administrators]
 sources: ['raw/papers/thulin-chatbot-mental-health-students-2026.md']
 source_url: "https://doi.org/10.1016/j.chb.2026.109221"
+doi: "10.1016/j.chb.2026.109221"
 source_depth: full text
 confidence: high
 foundations: [ai-literacy]

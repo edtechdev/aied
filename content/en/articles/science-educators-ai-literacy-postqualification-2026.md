@@ -1,5 +1,6 @@
 ---
 title: "Science educators' AI literacy and AI usage in teaching: Implications for post-qualification programs"
+doi: "10.1016/j.caeo.2026.100376"
 created: "2026-08-16T10:55:19-04:00"
 updated: "2026-09-19T12:04:28-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Peer and AI review + reflection (PAIRR): A human-centered approach to formative assessment"
+doi: "10.1016/j.compcom.2025.102921"
 created: "2026-08-13T17:54:24-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

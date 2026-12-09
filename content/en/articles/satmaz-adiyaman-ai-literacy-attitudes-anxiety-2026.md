@@ -16,6 +16,7 @@ audience: [faculty developers, instructors]
 page_kind: [evaluation]
 sources: ['raw/papers/satmaz-adiyaman-ai-literacy-attitudes-anxiety-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1946898"
+doi: "10.3389/fpsyg.2026.1946898"
 confidence: high
 contributors: [editor]
 ai_assist:

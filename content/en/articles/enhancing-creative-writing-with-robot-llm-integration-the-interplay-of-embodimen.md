@@ -1,5 +1,6 @@
 ---
 title: "Enhancing creative writing with robot-LLM integration: The interplay of embodiment, AI creativity and user engagement"
+doi: "10.1111/bjet.70071"
 created: "2026-08-10T17:08:30-04:00"
 updated: "2026-09-19T10:43:18-04:00"
 type: article

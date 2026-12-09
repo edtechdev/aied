@@ -1,5 +1,6 @@
 ---
 title: "Analyzing embodied learning in classroom settings: A human-in-the-loop AI approach for multimodal learning analytics"
+doi: "10.1016/j.learninstruc.2025.102274"
 created: "2026-10-23T22:28:31-04:00"
 updated: "2026-10-23T22:28:31-04:00"
 type: article

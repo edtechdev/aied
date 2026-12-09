@@ -1,5 +1,6 @@
 ---
 title: "From flipped classroom to AI-enhanced assessment: Sustained pedagogical innovations in undergraduate mathematics education"
+doi: "10.33422/worldte.v5i1.2059"
 created: "2026-10-09T09:30:00-04:00"
 updated: "2026-10-09T09:30:00-04:00"
 type: article

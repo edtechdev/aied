@@ -1,5 +1,6 @@
 ---
 title: "AcademiClaw: When Students Set Challenges for AI Agents"
+doi: "10.48550/arXiv.2605.02661"
 created: "2026-09-24T02:26:28-04:00"
 updated: "2026-09-24T05:18:25-04:00"
 type: article

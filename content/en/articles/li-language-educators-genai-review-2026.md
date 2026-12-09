@@ -1,5 +1,6 @@
 ---
 title: "A systematic review of language educators' practices and development with GenAI"
+doi: "10.1016/j.ijaied.2026.100010"
 created: "2026-09-03T13:40:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

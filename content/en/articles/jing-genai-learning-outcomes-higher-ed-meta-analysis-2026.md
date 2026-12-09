@@ -4,6 +4,7 @@ created: "2026-09-25T20:37:50-04:00"
 updated: "2026-09-25T21:52:24-04:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70329"
 foundations: [ai-education, critical-thinking]
 pedagogy: [problem-solving, student-engagement]
 technology: [generative-ai]

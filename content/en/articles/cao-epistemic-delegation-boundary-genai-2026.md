@@ -7,6 +7,7 @@ authors: ["Cao, Y."]
 published: "2026"
 venue: "Frontiers in Psychology, 17, 1961265"
 source_url: "https://doi.org/10.3389/fpsyg.2026.1961265"
+doi: "10.3389/fpsyg.2026.1961265"
 technology: [generative-ai, llm]
 foundations: [cognitive-offloading, cognitive-surrender, agency]
 level: [secondary, higher ed, adult learning]

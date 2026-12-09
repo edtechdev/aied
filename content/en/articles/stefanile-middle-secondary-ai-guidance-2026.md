@@ -9,6 +9,7 @@ foundations: [ai-literacy, academic-integrity, framing-ai-use-for-students]
 assessment: [formative-assessment, authentic-assessment]
 sources: ['raw/papers/stefanile-middle-secondary-ai-guidance-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111953"
+doi: "10.3390/educsci16111953"
 source_depth: full text
 confidence: low
 evidence_context: educational

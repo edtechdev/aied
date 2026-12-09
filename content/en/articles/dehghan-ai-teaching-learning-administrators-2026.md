@@ -5,6 +5,7 @@ updated: "2026-11-23T11:30:00-05:00"
 type: article
 authors: ["Vahid Dehghan"]
 venue: "International Journal of Applied Research in Management, Economics and Accounting"
+doi: "10.63053/ijmea.105"
 published: "2026"
 evidence_context: educational
 foundations: [ai-education, teacher-role, human-ai-collaboration, critiques-of-ai-in-education]

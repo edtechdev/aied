@@ -1,5 +1,6 @@
 ---
 title: "The dark side of AI in education: AI dependency as a mediator linking academic self-efficacy and teacher support to learning burnout among university students"
+doi: "10.3389/fpsyg.2026.1889053"
 created: "2026-09-16T12:25:00-04:00"
 updated: "2026-09-19T09:19:18-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Pioneering Teacher Educators Navigating AI Integration in Pre-Service Teacher Preparation: Strategies and Challenges"
+doi: "10.3390/aieduc2030029"
 created: "2026-09-16T08:12:19-04:00"
 updated: "2026-09-26T07:13:32-04:00"
 type: article

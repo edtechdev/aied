@@ -1,5 +1,6 @@
 ---
 title: "Capturing Session-to-Session Dynamics of Learning and Forgetting: Testing the Limits of Knowledge Tracing Models"
+doi: "10.1007/s40593-025-00508-3"
 created: "2026-09-03T15:00:00-04:00"
 updated: "2026-10-28T00:58:16-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "VARIA: Benchmarking Frontier LLMs on Construct-Equivalent Assessment Variant Generation"
+doi: "10.35542/osf.io/u6xef_v2"
 created: "2026-09-07T09:09:07-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article

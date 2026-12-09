@@ -1,5 +1,6 @@
 ---
 title: "Technology, education and critical media literacy: potential, challenges, and opportunities"
+doi: "10.3389/fhumd.2025.1608911"
 created: "2026-08-12T12:37:38-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article

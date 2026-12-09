@@ -1,5 +1,6 @@
 ---
 title: "Generative AI and L2 Written Feedback Studies: A Scoping Review"
+doi: "10.1177/00336882251386530"
 created: "2026-10-23T09:48:00-04:00"
 updated: "2026-10-23T09:48:00-04:00"
 type: article

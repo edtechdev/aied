@@ -1,5 +1,6 @@
 ---
 title: Towards breaking the learning system wall using multimodal tutoring transcriptions
+doi: "10.1177/9781734048929"
 created: "2026-10-10T18:38:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article

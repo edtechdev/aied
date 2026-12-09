@@ -1,5 +1,6 @@
 ---
 title: "Effectiveness of adaptive versus non-adaptive intelligent tutoring systems in early primary mathematics"
+doi: "10.1016/j.caeo.2026.100420"
 created: "2026-09-20T09:23:31-04:00"
 updated: "2026-09-20T09:23:31-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "A decade of reflection and thematic review on artificial intelligence's impact on educational measurement"
+doi: "10.1016/j.edurev.2026.100789"
 created: "2026-08-24T12:32:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

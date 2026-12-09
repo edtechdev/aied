@@ -4,6 +4,7 @@ created: "2026-11-13T16:24:05-05:00"
 updated: "2026-11-13T16:30:00-05:00"
 type: article
 published: 2026-02-25
+doi: "10.1080/13562517.2026.2633634"
 sources: ['raw/papers/corbin-recognition-feedback-2026.md']
 source_depth: full text
 confidence: high

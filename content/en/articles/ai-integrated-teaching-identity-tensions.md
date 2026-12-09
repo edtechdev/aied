@@ -1,5 +1,6 @@
 ---
 title: "‘Resistance is futile?’: identity tensions and principled selectivity in AI-integrated teaching"
+doi: "10.1080/13562517.2026.2731578"
 created: "2026-09-12T07:45:00-04:00"
 updated: "2026-09-19T07:32:15-04:00"
 type: article

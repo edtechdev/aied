@@ -1,5 +1,6 @@
 ---
 title: "From memorization to experiential learning: Reconfiguring classroom pedagogy in management education through generative AI"
+doi: "10.65170/jtip.v2i1.53"
 created: "2026-09-22T21:26:39-04:00"
 updated: "2026-09-22T21:26:39-04:00"
 type: article

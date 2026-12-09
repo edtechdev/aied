@@ -1,5 +1,6 @@
 ---
 title: "Building AI Companions that Prioritize Learning over Performance"
+doi: "10.1016/j.caeai.2026.100680"
 created: "2026-09-19T21:07:40-04:00"
 updated: "2026-09-19T22:08:08-04:00"
 type: article

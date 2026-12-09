@@ -1,5 +1,6 @@
 ---
 title: "AI Teaching Innovation Behavior Among College Teachers: A Structural Equation Modeling Analysis Based on the AI-TPACK Framework, Teaching Self-Efficacy, Professional Identity, and AI Literacy"
+doi: "10.3389/fpsyg.2026.1834827"
 created: "2026-09-16T11:00:00-04:00"
 updated: "2026-09-19T09:19:18-04:00"
 type: article

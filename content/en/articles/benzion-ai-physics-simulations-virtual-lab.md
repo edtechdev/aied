@@ -1,5 +1,6 @@
 ---
 title: "Leveraging AI for Rapid Generation of Physics Simulations in Education: Building Your Own Virtual Lab"
+doi: "10.1119/5.0252343"
 created: "2026-08-15T16:09:27-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

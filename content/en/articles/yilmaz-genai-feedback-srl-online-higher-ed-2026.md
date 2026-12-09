@@ -1,5 +1,6 @@
 ---
 title: "Supporting self-regulated learning through generative AI feedback in online higher education: the importance of student perceptions of the source of feedback"
+doi: "10.1186/s41239-026-00592-y"
 created: "2026-08-23T14:00:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence and student engagement in online learning: a literature review"
+doi: "10.1080/08923647.2025.2594282"
 created: "2026-08-20T05:30:00-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Capturing Elusive Technology: Designing a Course on AI for Learning and Development Practitioners"
+doi: "10.14434/ijdl.v16i2.42150"
 created: "2026-11-14T21:39:00-05:00"
 updated: "2026-11-14T21:39:00-05:00"
 type: article

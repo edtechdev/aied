@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/automated-scoring-economics-math-items-nigeria-2026.md']
 confidence: high
 published: "2026"
+doi: "10.3389/feduc.2026.1669504"
 page_kind: [evaluation]
 research_method: [instrument development]
 level: [secondary]

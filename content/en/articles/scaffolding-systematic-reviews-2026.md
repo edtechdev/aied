@@ -1,5 +1,6 @@
 ---
 title: "Scaffolding systematic reviews in learning design and technology through mentoring and AI integration"
+doi: "10.1007/s11423-026-10629-8"
 created: "2026-08-23T10:00:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

@@ -5,6 +5,7 @@ updated: "2026-11-15T06:40:00-05:00"
 type: article
 sources: ['raw/papers/yim-ai-literacy-primary-schools-review-2025.md']
 source_url: "https://doi.org/10.1007/s10798-025-09979-w"
+doi: "10.1007/s10798-025-09979-w"
 published: "2025"
 confidence: high
 evidence_context: educational

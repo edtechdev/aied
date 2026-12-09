@@ -1,5 +1,6 @@
 ---
 title: "Reconceptualizing community of inquiry in the age of generative artificial intelligence"
+doi: "10.1016/j.caeai.2026.100671"
 created: "2026-08-23T08:07:04-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

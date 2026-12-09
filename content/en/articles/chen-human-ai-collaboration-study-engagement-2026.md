@@ -7,6 +7,7 @@ authors: ["Chen, Y."]
 published: "2026"
 venue: "Frontiers in Psychology, 17, 1999386"
 source_url: "https://doi.org/10.3389/fpsyg.2026.1999386"
+doi: "10.3389/fpsyg.2026.1999386"
 technology: [generative-ai, llm]
 foundations: [human-ai-collaboration, agency]
 pedagogy: [student-engagement, self-regulated-learning]

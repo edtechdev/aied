@@ -1,5 +1,6 @@
 ---
 title: "Empowering teachers to use AI for differentiation: changes in teachers’ acceptance of AI-based technologies following participation in a short professional development training session"
+doi: "10.3389/feduc.2026.1875856"
 created: "2026-09-23T12:30:00-04:00"
 updated: "2026-11-12T18:40:00-05:00"
 type: article

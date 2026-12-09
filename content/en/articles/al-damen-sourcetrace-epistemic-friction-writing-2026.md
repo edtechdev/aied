@@ -5,6 +5,7 @@ updated: "2026-11-15T06:40:00-05:00"
 type: article
 sources: ['raw/papers/al-damen-sourcetrace-epistemic-friction-writing-2026.md']
 source_url: "https://doi.org/10.1016/j.caeo.2026.100434"
+doi: "10.1016/j.caeo.2026.100434"
 published: "2026"
 confidence: high
 evidence_context: educational

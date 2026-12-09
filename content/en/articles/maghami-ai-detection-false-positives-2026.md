@@ -4,6 +4,7 @@ created: "2026-10-31T09:25:00-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026"
+doi: "10.1007/s44217-026-02307-x"
 sources: ['raw/papers/maghami-ai-detection-false-positives-2026.md']
 confidence: high
 page_kind: [synthesis]

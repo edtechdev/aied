@@ -11,6 +11,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, curriculum designers]
 sources: ['raw/papers/spichkova-genai-agile-requirements-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111923"
+doi: "10.3390/educsci16111923"
 source_depth: full text
 confidence: high
 contributors: [editor]

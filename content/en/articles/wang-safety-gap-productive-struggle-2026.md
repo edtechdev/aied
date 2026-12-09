@@ -1,5 +1,6 @@
 ---
 title: "The safety gap: restoring productive struggle through pedagogically aligned generative AI"
+doi: "10.3389/feduc.2026.1757622"
 created: "2026-08-23T08:15:00-04:00"
 updated: "2026-09-26T07:13:32-04:00"
 type: article

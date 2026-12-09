@@ -1,5 +1,6 @@
 ---
 title: "Relief or displacement? How teachers are negotiating generative AI's role in their professional practice"
+doi: "10.1145/3772318.3791904"
 created: "2026-11-12T07:49:43-05:00"
 updated: "2026-11-12T14:25:00-05:00"
 type: article

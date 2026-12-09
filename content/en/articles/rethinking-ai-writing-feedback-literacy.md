@@ -1,5 +1,6 @@
 ---
 title: "Rethinking AI-assisted writing instruction: feedback literacy scripts, calibration training, and student writing development"
+doi: "10.3389/fpsyg.2026.1829268"
 created: "2026-08-15T19:02:13-04:00"
 updated: "2026-09-21T12:05:47-04:00"
 type: article

@@ -9,6 +9,7 @@ research_method: [design and evaluation study]
 audience: [researchers, instructors]
 sources: ['raw/papers/qi-teaching-agents-presence-engagement-2026.md']
 source_url: "https://doi.org/10.1002/jcal.70369"
+doi: "10.1002/jcal.70369"
 source_depth: full text
 confidence: high
 foundations: []

@@ -18,6 +18,7 @@ research_method: [instrument development, network analysis, survey]
 page_kind: [framework]
 sources: ["raw/papers/hwang-ai-feedback-literacy-behavior-scale-2026.md"]
 source_url: "https://doi.org/10.1016/j.caeai.2026.100703"
+doi: "10.1016/j.caeai.2026.100703"
 confidence: medium
 evidence_context: educational
 contributors: [editor]

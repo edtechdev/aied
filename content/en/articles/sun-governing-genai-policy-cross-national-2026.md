@@ -1,5 +1,6 @@
 ---
 title: "Governing Generative AI in Higher Education: A Cross-National Analysis of Policy Framing and Student Maneuvering"
+doi: "10.3390/educsci16101704"
 created: "2026-10-18T09:07:53-04:00"
 updated: "2026-10-18T09:07:53-04:00"
 type: article

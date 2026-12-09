@@ -4,6 +4,7 @@ created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T16:30:00-05:00"
 type: article
 published: "2026-11-08"
+doi: "10.3390/info17111117"
 sources: ['raw/papers/tian-conversational-agents-heritage-games-2026.md']
 confidence: low
 evidence_context: educational

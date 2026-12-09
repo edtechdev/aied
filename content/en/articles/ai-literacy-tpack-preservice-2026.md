@@ -6,6 +6,7 @@ updated: "2026-11-03T09:20:00-05:00"
 type: article
 sources: ['raw/papers/ai-literacy-tpack-preservice-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1984940"
+doi: "10.3389/fpsyg.2026.1984940"
 confidence: high
 page_kind: [evaluation]
 research_method: [survey]

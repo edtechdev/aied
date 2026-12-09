@@ -6,6 +6,7 @@ type: article
 published: "2026-11-24"
 authors: ["Tengfei Wang"]
 venue: "Frontiers in Psychology, 17"
+doi: "10.3389/fpsyg.2026.1964482"
 pedagogy: [creativity, motivation, self-efficacy, well-being]
 technology: [generative-ai]
 assessment: [self-report-measures]

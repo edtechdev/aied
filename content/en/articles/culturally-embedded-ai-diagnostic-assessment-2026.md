@@ -1,5 +1,6 @@
 ---
 title: Rethinking Diagnostic Assessment Through Culturally Embedded AI for Meaningful Learning
+doi: "10.11114/jets.v15i1.9159"
 created: "2026-10-15T09:15:00-04:00"
 updated: "2026-10-15T09:15:00-04:00"
 type: article

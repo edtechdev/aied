@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence agents in computer-supported collaborative learning: a systematic literature review"
+doi: "10.1016/j.caeai.2026.100579"
 created: "2026-08-22T05:55:16-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

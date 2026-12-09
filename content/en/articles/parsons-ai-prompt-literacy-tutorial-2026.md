@@ -7,6 +7,7 @@ authors: ["Parsons, B. N.", "Murray, K.", "Gundersen, G.", "Maslin, A.", "Johnst
 published: "2026-09"
 venue: "Journal of Learning Development in Higher Education, 41, 2005"
 source_url: "https://doi.org/10.47408/jldhe.vi41.2005"
+doi: "10.47408/jldhe.vi41.2005"
 foundations: [ai-literacy]
 pedagogy: [self-regulated-learning]
 technology: [generative-ai, llm]

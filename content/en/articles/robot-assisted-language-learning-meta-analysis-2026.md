@@ -1,5 +1,6 @@
 ---
 title: "Multimodality and Social Interactions in AI-Enhanced Embodied Robot-Assisted Language Learning: A Meta-Analysis"
+doi: "10.1016/j.edurev.2026.100833"
 created: "2026-08-14T11:06:48-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

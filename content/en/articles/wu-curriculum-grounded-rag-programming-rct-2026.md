@@ -7,6 +7,7 @@ authors: ["Wu, T.-T.", "Lee, H.-Y."]
 published: "2026"
 venue: "International Journal of STEM Education"
 source_url: https://doi.org/10.1186/s40594-026-00664-5
+doi: "10.1186/s40594-026-00664-5"
 sources: ['raw/papers/wu-curriculum-grounded-rag-programming-rct-2026.md']
 source_depth: full text
 confidence: high

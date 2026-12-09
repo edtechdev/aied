@@ -5,6 +5,7 @@ updated: "2026-11-15T06:40:00-05:00"
 type: article
 sources: ['raw/papers/kumar-chatgpt-academic-assignments-2025.md']
 source_url: "https://doi.org/10.1108/JRIT-08-2025-0202"
+doi: "10.1108/JRIT-08-2025-0202"
 published: "2025"
 confidence: high
 evidence_context: educational

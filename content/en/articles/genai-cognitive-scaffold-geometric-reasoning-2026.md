@@ -1,5 +1,6 @@
 ---
 title: "Generative AI-supported instruction as a cognitive scaffold: Effects on senior high school students' geometric reasoning and proof construction"
+doi: "10.3389/feduc.2026.1869961"
 created: "2026-09-25T11:42:33-04:00"
 updated: "2026-09-25T12:56:00-04:00"
 type: article

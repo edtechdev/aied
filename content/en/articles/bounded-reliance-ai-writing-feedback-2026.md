@@ -16,6 +16,7 @@ research_method: [case study, thematic analysis, interviews]
 discipline: [language learning, writing education]
 page_kind: [evaluation]
 source_url: https://doi.org/10.5281/zenodo.22828386
+doi: "10.5281/zenodo.22828386"
 sources: ['raw/papers/bounded-reliance-ai-writing-feedback-2026.md']
 confidence: high
 contributors: [editor]

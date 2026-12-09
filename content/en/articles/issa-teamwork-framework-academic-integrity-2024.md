@@ -6,6 +6,7 @@ updated: "2026-11-04T11:05:00-05:00"
 type: article
 sources: ['raw/papers/issa-teamwork-framework-academic-integrity-2024.md']
 source_url: "https://doi.org/10.1016/j.heliyon.2024.e38759"
+doi: "10.1016/j.heliyon.2024.e38759"
 confidence: medium
 page_kind: [evaluation]
 research_method: [case study]

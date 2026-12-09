@@ -1,5 +1,6 @@
 ---
 title: "Evaluation of primary school teachers’ use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study"
+doi: "10.3389/fpsyg.2026.1741116"
 created: "2026-09-23T12:50:00-04:00"
 updated: "2026-09-23T13:40:00-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "OpenLearnLM Benchmark: A Unified Framework for Evaluating Knowledge, Skill, and Attitude in Educational Large Language Models"
+doi: "10.48550/arXiv.2601.13882"
 created: "2026-09-24T02:19:48-04:00"
 updated: "2026-09-24T02:19:48-04:00"
 type: article

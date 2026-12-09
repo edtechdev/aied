@@ -14,6 +14,7 @@ audience: [instructors, researchers]
 page_kind: [framework]
 sources: ['raw/papers/wang-motivational-meaning-model-ai-feedback-pe-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1951652"
+doi: "10.3389/fpsyg.2026.1951652"
 confidence: high
 contributors: [editor]
 ai_assist:

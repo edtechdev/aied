@@ -9,6 +9,7 @@ evidence_context: educational
 audience: [instructional designers, instructors, educational technology developers]
 sources: ['raw/papers/adaptive-learning-challenges-professionals-2026.md']
 source_url: "https://doi.org/10.1007/s44217-026-02232-z"
+doi: "10.1007/s44217-026-02232-z"
 source_depth: full text
 confidence: high
 contributors: [editor]

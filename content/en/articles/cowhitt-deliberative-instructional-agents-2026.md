@@ -5,6 +5,7 @@ updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026"
 source_url: https://doi.org/10.1080/19415257.2026.2751225
+doi: "10.1080/19415257.2026.2751225"
 sources: ['raw/papers/cowhitt-deliberative-instructional-agents-2026.md']
 confidence: high
 page_kind: [framework]

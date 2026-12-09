@@ -7,6 +7,7 @@ authors: ["Ledezma, C.", "Valderrama, N.", "Díez-Palomar, J."]
 published: "2026-10-26"
 venue: "Research Square preprint"
 source_url: https://doi.org/10.21203/rs.3.rs-11391444/v1
+doi: "10.21203/rs.3.rs-11391444/v1"
 foundations: [teacher-ai-competency, ai-literacy]
 pedagogy: [problem-solving, scaffolding, prior-knowledge, collaborative-learning]
 technology: [generative-ai, prompt-engineering]

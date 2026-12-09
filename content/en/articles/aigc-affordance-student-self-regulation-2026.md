@@ -1,5 +1,6 @@
 ---
 title: "AIGC affordance and student self-regulation in private undergraduate education: a serial mediation model of self-efficacy and learning motivation"
+doi: "10.3389/fpsyg.2026.1800950"
 type: article
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
 technology: [generative-ai]

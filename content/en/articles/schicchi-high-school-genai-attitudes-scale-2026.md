@@ -5,6 +5,7 @@ updated: "2026-11-15T06:40:00-05:00"
 type: article
 sources: ['raw/papers/schicchi-high-school-genai-attitudes-scale-2026.md']
 source_url: "https://doi.org/10.3390/info17060612"
+doi: "10.3390/info17060612"
 published: "2026-06-22"
 confidence: high
 evidence_context: educational

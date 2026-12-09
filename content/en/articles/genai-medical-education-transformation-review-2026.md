@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3389_feduc.2026.1907589.md']
 confidence: high
 published: "2026"
+doi: "10.3389/feduc.2026.1907589"
 page_kind: [synthesis]
 research_method: [literature review]
 discipline: [medical education]

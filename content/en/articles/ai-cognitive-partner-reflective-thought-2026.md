@@ -1,5 +1,6 @@
 ---
 title: "AI as a cognitive partner in learning: Emerging epistemic practices of reflective thought"
+doi: "10.1080/15391523.2026.2695013"
 created: "2026-10-01T19:35:00-04:00"
 updated: "2026-10-01T19:35:00-04:00"
 type: article

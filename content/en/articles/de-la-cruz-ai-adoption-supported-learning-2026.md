@@ -7,6 +7,7 @@ authors: ["De La Cruz Mendoza, F. A.", "Talledo Monroy, B.", "Berrios Fernandez,
 published: "2026"
 venue: "Frontiers in Psychology, 17, 2008666"
 source_url: "https://doi.org/10.3389/fpsyg.2026.2008666"
+doi: "10.3389/fpsyg.2026.2008666"
 technology: [generative-ai, technology-acceptance-model]
 pedagogy: [student-engagement]
 assessment: [self-report-measures]

@@ -1,5 +1,6 @@
 ---
 title: "The impact of risk perception on perceived benefits of generative artificial intelligence users—an empirical study based on university students"
+doi: "10.3389/fpsyg.2026.1866428"
 created: "2026-09-16T12:25:00-04:00"
 updated: "2026-09-19T09:19:18-04:00"
 type: article

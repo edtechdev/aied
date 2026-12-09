@@ -4,6 +4,7 @@ created: "2026-11-27T01:18:00-05:00"
 updated: "2026-11-27T01:18:00-05:00"
 type: article
 published: "2026-10-08"
+doi: "10.3389/feduc.2026.1860024"
 sources: ['raw/papers/dauyen-genai-literacy-resilience-2026.md']
 confidence: low
 evidence_context: educational

@@ -16,6 +16,7 @@ assessment: [automated-assessment, assessment-validity]
 confidence: medium
 sources: ['raw/papers/zammel-mllm-kinematics-graph-grading-2026.md']
 source_url: "https://arxiv.org/abs/2611.22726"
+doi: "10.48550/arXiv.2611.22726"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

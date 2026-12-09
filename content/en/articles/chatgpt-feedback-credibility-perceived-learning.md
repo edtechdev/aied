@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT's feedback credibility and students' perceived learning: the role of agent-related social perceptions"
+doi: "10.1186/s41239-026-00629-2"
 created: "2026-10-18T08:28:00-04:00"
 updated: "2026-10-18T10:37:53-04:00"
 type: article

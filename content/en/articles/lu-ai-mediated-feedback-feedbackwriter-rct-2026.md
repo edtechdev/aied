@@ -5,6 +5,7 @@ updated: "2026-11-14T11:30:00-05:00"
 type: article
 sources: ['raw/papers/lu-ai-mediated-feedback-feedbackwriter-rct-2026.md']
 source_url: "https://doi.org/10.1145/3772318.3791121"
+doi: "10.1145/3772318.3791121"
 source_depth: full text
 confidence: high
 evidence_context: educational

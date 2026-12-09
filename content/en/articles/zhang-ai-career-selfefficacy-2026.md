@@ -11,6 +11,7 @@ level: [higher ed, undergraduate]
 audience: [researchers, administrators, instructors]
 sources: ['raw/papers/zhang-ai-career-selfefficacy-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1939461"
+doi: "10.3389/fpsyg.2026.1939461"
 source_depth: full text
 confidence: medium
 pedagogy: [self-efficacy, career-development-and-readiness, anxiety-and-stress]

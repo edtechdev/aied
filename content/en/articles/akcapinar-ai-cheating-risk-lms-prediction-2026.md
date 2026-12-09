@@ -1,5 +1,6 @@
 ---
 title: "Early Prediction of AI-Assisted Cheating Risk in Online Exams Through Learning Analytics"
+doi: "10.48550/arXiv.2609.37280"
 created: "2026-10-03T01:37:41-04:00"
 updated: "2026-10-03T01:37:41-04:00"
 type: article

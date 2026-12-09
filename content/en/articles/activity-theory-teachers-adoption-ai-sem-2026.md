@@ -1,5 +1,6 @@
 ---
 title: "Activity theory as a lens on teachers' adoption of AI technologies: A structural equation modeling"
+doi: "10.1016/j.caeo.2026.100349"
 created: "2026-08-26T08:12:00-04:00"
 updated: "2026-09-19T07:42:07-04:00"
 type: article

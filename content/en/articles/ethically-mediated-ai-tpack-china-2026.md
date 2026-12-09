@@ -1,5 +1,6 @@
 ---
 title: "Towards a New AI-TPACK Framework: Evidence from China"
+doi: "10.1016/j.caeai.2026.100686"
 created: "2026-10-06T17:12:00-04:00"
 updated: "2026-10-06T17:12:00-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Acceptance of AI-assisted English language learning tools in higher education: Psychological correlates across disciplinary and proficiency groups"
+doi: "10.3389/fpsyg.2026.1806457"
 created: "2026-08-13T05:23:56-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

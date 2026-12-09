@@ -7,6 +7,7 @@ authors: ["Baudin, J. S. P."]
 published: "2025"
 venue: "Journal of Pedagogical Sociology and Psychology 7(3)"
 source_url: https://doi.org/10.33902/jpsp.202536891
+doi: "10.33902/jpsp.202536891"
 assessment: [assessment-validity, automated-assessment]
 technology: [generative-ai]
 methods: [mixed-methods-research, quantitative-research]

@@ -1,5 +1,6 @@
 ---
 title: "Leveraging generative AI to facilitate peer feedback in collaborative argumentation learning"
+doi: "10.1186/s41239-026-00586-w"
 created: "2026-08-23T14:00:00-04:00"
 updated: "2026-09-19T08:49:57-04:00"
 type: article

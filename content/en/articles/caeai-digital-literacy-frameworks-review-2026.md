@@ -1,5 +1,6 @@
 ---
 title: "Reconceptualizing digital literacy in the AI era: A systematic review of validated frameworks from an ecological perspective"
+doi: "10.1016/j.caeai.2026.100679"
 created: "2026-10-04T10:38:51-04:00"
 updated: "2026-10-04T10:38:51-04:00"
 type: article

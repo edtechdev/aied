@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3390_bs16101715.md']
 confidence: high
 published: "2026"
+doi: "10.3390/bs16101715"
 page_kind: [evaluation]
 research_method: [survey, experiment, structural equation modeling]
 discipline: [medical education]

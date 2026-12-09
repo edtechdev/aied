@@ -1,5 +1,6 @@
 ---
 title: "Analysing Mathematical Communication between Pre-Service Mathematics Teachers and GenAI: A Case Study in Abstract Algebra Course"
+doi: "10.12688/f1000research.190994.1"
 created: "2026-10-22T09:23:20-04:00"
 updated: "2026-10-22T09:29:00-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "The Absent Cognitive Baseline: Theorizing a Structural Gap in AI-Native College Students' Academic Self-Assessment"
+doi: "10.35542/osf.io/4cr8j_v5"
 created: "2026-08-10T09:10:02-04:00"
 updated: "2026-09-21T11:27:24-04:00"
 type: article

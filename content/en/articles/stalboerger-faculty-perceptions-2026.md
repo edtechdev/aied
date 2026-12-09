@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [instructors, faculty developers, administrators]
 sources: ['raw/papers/stalboerger-faculty-perceptions-2026.md']
 source_url: "https://doi.org/10.3390/aieduc2040036"
+doi: "10.3390/aieduc2040036"
 source_depth: full text
 confidence: high
 contributors: [editor]

@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3390_bs15070884.md']
 confidence: high
 published: "2025"
+doi: "10.3390/bs15070884"
 page_kind: [evaluation]
 research_method: [case study, interviews, thematic analysis]
 discipline: [language learning]

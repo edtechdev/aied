@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT as a virtual laboratory teaching assistant in undergraduate biology"
+doi: "10.1007/s11165-025-10271-z"
 created: "2026-08-19T13:04:00-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

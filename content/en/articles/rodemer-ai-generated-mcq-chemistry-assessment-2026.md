@@ -10,6 +10,7 @@ level: [secondary, k 12]
 audience: [instructors, assessment designers, researchers]
 sources: ['raw/papers/rodemer-ai-generated-mcq-chemistry-assessment-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1939585"
+doi: "10.3389/feduc.2026.1939585"
 source_depth: full text
 confidence: medium
 contributors: [editor]

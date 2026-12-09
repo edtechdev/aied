@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3390_bs16101770.md']
 confidence: high
 published: "2026"
+doi: "10.3390/bs16101770"
 page_kind: [evaluation]
 research_method: [survey]
 discipline: [language learning, english education]

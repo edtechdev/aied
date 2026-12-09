@@ -1,5 +1,6 @@
 ---
 title: "Towards sustainable AI knowledge-base assistants in computer science education: on-premise deployment and optimization with open educational resources"
+doi: "10.3389/fpsyg.2026.1843444"
 created: "2026-08-15T09:23:09-04:00"
 updated: "2026-10-02T07:31:21-04:00"
 type: article

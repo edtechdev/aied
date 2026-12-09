@@ -1,5 +1,6 @@
 ---
 title: "\"If You Can't Dance Your Program, You Can't Write It\": Challenges and Implications for AI in Education"
+doi: "10.1145/3759257"
 created: "2026-08-16T09:22:41-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

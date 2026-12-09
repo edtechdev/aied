@@ -4,6 +4,7 @@ created: "2026-11-26T09:18:38-05:00"
 updated: "2026-11-27T14:10:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/fpsyg.2026.2021768"
 sources: ['raw/papers/cao-writing-self-efficacy-ai-dependency-2026.md']
 confidence: medium
 evidence_context: educational

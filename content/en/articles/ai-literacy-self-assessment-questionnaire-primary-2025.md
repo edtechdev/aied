@@ -1,5 +1,6 @@
 ---
 title: "Development of an AI literacy self-assessment questionnaire in upper primary school students"
+doi: "10.1016/j.ssaho.2025.102424"
 created: "2026-09-21T12:17:00-04:00"
 updated: "2026-09-21T12:17:00-04:00"
 type: article

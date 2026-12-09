@@ -5,6 +5,7 @@ updated: "2026-11-23T11:30:00-05:00"
 type: article
 authors: ["Viktor Wang"]
 venue: "IJAIPIL"
+doi: "10.46787/ijaipil.v1i3.8277"
 evidence_context: educational
 foundations: [agency, ai-literacy, theories-and-frameworks, philosophy-of-ai-in-education]
 pedagogy: [critical-pedagogy]

@@ -1,5 +1,6 @@
 ---
 title: "Understanding what good education is: a phenomenographic investigation of university teachers' understandings of AI"
+doi: "10.1080/13562517.2026.2722337"
 created: "2026-08-25T07:58:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

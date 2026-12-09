@@ -12,6 +12,7 @@ audience: [policymakers, instructors]
 page_kind: [framework]
 sources: ['raw/papers/patino-ai-international-cooperation-open-education-2026.md']
 source_url: "https://doi.org/10.5334/jime.1047"
+doi: "10.5334/jime.1047"
 confidence: high
 contributors: [editor]
 ai_assist:

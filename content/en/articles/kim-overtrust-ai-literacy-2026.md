@@ -1,5 +1,6 @@
 ---
 title: "Trusting AI too much? Psychological correlates of overtrust and the role of AI literacy"
+doi: "10.1186/s40359-026-05797-4"
 created: "2026-11-01T09:08:37-05:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article

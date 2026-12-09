@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/genai-assessment-african-higher-education-review-2026.md']
 confidence: high
 published: "2026"
+doi: "10.1016/j.ssaho.2026.103332"
 page_kind: [synthesis]
 research_method: [literature review]
 level: [higher ed]

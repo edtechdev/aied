@@ -7,6 +7,7 @@ authors: ["Wang, M.", "Jiao, F.", "Zhang, H.", "Zhang, E.", "Chen, J."]
 published: "2026-11-12"
 venue: "Frontiers in Education"
 source_url: https://doi.org/10.3389/feduc.2026.1886385
+doi: "10.3389/feduc.2026.1886385"
 sources: ['raw/papers/wang-ai-assisted-blended-teaching-crop-breeding-2026.md']
 source_depth: full text
 confidence: medium

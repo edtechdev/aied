@@ -4,6 +4,7 @@ created: "2026-09-25T20:37:53-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70325"
 foundations: [ai-education]
 pedagogy: [online-teaching-and-learning, self-regulated-learning]
 technology: [ai-technologies, conversational-ai, intelligent-tutoring]

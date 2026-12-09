@@ -12,6 +12,7 @@ level: [primary education, higher ed]
 audience: [researchers, learning analytics designers, educational technology developers]
 page_kind: [synthesis]
 published: "2026-10"
+doi: "10.1002/jcal.70359"
 sources: ['raw/papers/kim-ai-embodied-learning-review-2026.md']
 confidence: high
 contributors: [editor]

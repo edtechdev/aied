@@ -1,5 +1,6 @@
 ---
 title: "Service-Oriented Architecture for an On-Premises AI Gateway Without an On-Premises Cloud"
+doi: "10.1145/3785462.3815802"
 created: "2026-11-12T07:36:15-05:00"
 updated: "2026-11-12T13:10:00-05:00"
 type: article

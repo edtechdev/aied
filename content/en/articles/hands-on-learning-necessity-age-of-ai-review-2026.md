@@ -1,5 +1,6 @@
 ---
 title: "Is hands-on learning still necessary in the age of AI? A thematic review"
+doi: "10.3389/fpsyg.2026.1897168"
 created: "2026-09-16T12:25:00-04:00"
 updated: "2026-09-19T07:16:01-04:00"
 type: article

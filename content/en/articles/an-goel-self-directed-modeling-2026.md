@@ -1,5 +1,6 @@
 ---
 title: "How Online Learners Engage in Self-Directed Modeling: A Behavioral Analysis"
+doi: "10.1007/s40593-025-00506-5"
 created: "2026-09-03T14:02:49-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

@@ -10,6 +10,7 @@ level: [secondary, undergraduate]
 audience: [instructors, researchers, administrators]
 sources: ['raw/papers/cuenca-rodriguez-genai-use-caution-trajectories-2026.md']
 source_url: "https://osf.io/preprints/edarxiv/cm438_v1/"
+doi: "10.35542/osf.io/cm438_v1"
 source_depth: full text
 confidence: high
 contributors: [editor]

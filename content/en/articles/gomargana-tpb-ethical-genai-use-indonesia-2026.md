@@ -5,6 +5,7 @@ updated: "2026-11-28T18:10:00-05:00"
 type: article
 sources: ['raw/papers/gomargana-tpb-ethical-genai-use-indonesia-2026.md']
 source_url: "https://doi.org/10.1051/shsconf/202624601063"
+doi: "10.1051/shsconf/202624601063"
 published: "2026"
 confidence: high
 evidence_context: educational

@@ -3,6 +3,7 @@ title: "Exploring EFL students’ critical AI literacy in generative AI-assisted
 created: "2026-11-23T11:30:00-05:00"
 updated: "2026-11-23T11:30:00-05:00"
 published: "2026-11-19"
+doi: "10.1515/iral-2026-0202"
 type: article
 evidence_context: educational
 foundations: [ai-literacy, critical-thinking, agency, learner-identity, academic-integrity]

@@ -1,5 +1,6 @@
 ---
 title: "Anthropocentrism and learnification: resisting the dominant discourse of human-centred Artificial Intelligence in Education"
+doi: "10.1093/jopedu/qhag054"
 created: "2026-10-16T07:00:00-04:00"
 updated: "2026-10-16T07:00:00-04:00"
 type: article

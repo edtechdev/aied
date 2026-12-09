@@ -11,6 +11,7 @@ audience: [administrators, instructional designers, researchers]
 page_kind: [framework]
 sources: ['raw/papers/ke-three-tier-ai-literacy-architecture-2026.md']
 source_url: "https://doi.org/10.46787/ijaipil.v1i5.8291"
+doi: "10.46787/ijaipil.v1i5.8291"
 source_depth: full text
 confidence: low
 evidence_context: non_educational

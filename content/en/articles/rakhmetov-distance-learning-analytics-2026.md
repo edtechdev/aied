@@ -4,6 +4,7 @@ created: "2026-11-27T01:33:12-05:00"
 updated: "2026-11-27T14:10:00-05:00"
 type: article
 published: "2026-07-08"
+doi: "10.3389/feduc.2026.1856574"
 sources: ['raw/papers/rakhmetov-distance-learning-analytics-2026.md']
 confidence: low
 evidence_context: educational

@@ -11,6 +11,7 @@ audience: [instructors, learners, researchers]
 discipline: [language learning]
 sources: ['raw/papers/lasekan-chatbot-language-learning-partner-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1995850"
+doi: "10.3389/fpsyg.2026.1995850"
 source_depth: full text
 confidence: medium
 contributors: [editor]

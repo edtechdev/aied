@@ -1,5 +1,6 @@
 ---
 title: "Students' agency in GenAI-mediated group assessment: An ecological-emergent perspective"
+doi: "10.1080/02602938.2026.2730644"
 created: "2026-09-10T05:34:38-04:00"
 updated: "2026-09-23T09:52:53-04:00"
 type: article

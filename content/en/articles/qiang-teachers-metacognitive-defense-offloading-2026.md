@@ -9,6 +9,7 @@ research_method: [interviews]
 audience: [researchers, instructors]
 sources: ['raw/papers/qiang-teachers-metacognitive-defense-offloading-2026.md']
 source_url: "https://doi.org/10.3390/jintelligence14100254"
+doi: "10.3390/jintelligence14100254"
 source_depth: full text
 confidence: high
 foundations: [teacher-role, cognitive-offloading, ai-literacy]

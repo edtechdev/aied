@@ -4,6 +4,7 @@ created: "2026-11-19T09:28:26-05:00"
 updated: "2026-12-02T14:10:00-05:00"
 type: article
 published: "2026-11-17"
+doi: "10.3389/feduc.2026.1998715"
 sources: ["raw/papers/gutierrez-genai-pedagogical-agent-esd-scoping-review-2026.md"]
 confidence: medium
 evidence_context: educational

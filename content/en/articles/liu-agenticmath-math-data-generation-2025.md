@@ -1,5 +1,6 @@
 ---
 title: "AgenticMath: Enhancing LLM Reasoning via Agentic-based Math Data Generation"
+doi: "10.48550/arXiv.2510.19361"
 created: "2026-09-24T02:19:54-04:00"
 updated: "2026-09-24T02:19:54-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "An Empirical Study to Understand How Students Use ChatGPT for Writing Essays"
+doi: "10.1145/3772318.3791056"
 created: "2026-11-01T06:47:19-05:00"
 updated: "2026-11-01T13:00:00-05:00"
 type: article

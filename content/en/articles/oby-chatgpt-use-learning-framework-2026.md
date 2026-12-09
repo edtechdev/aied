@@ -1,5 +1,6 @@
 ---
 title: "Beyond task completion: A theoretical integration and framework for guiding students' ChatGPT use for learning"
+doi: "10.53761/5apqd333"
 created: "2026-08-20T08:10:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

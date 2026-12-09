@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3389_fpsyg.2026.1832451.md']
 confidence: high
 published: "2026"
+doi: "10.3389/fpsyg.2026.1832451"
 page_kind: [synthesis]
 research_method: [literature review]
 discipline: [language learning, math education, science education, information technology]

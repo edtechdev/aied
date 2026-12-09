@@ -14,6 +14,7 @@ audience: [researchers, instructors]
 page_kind: [synthesis]
 sources: ['raw/papers/khodjaev-genai-outcomes-meta-analysis-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1971476"
+doi: "10.3389/feduc.2026.1971476"
 confidence: high
 contributors: [editor]
 ai_assist:

@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/ai-refusal-higher-education-diagnostic-non-use-2026.md']
 confidence: medium
 published: "2026-06-30"
+doi: "10.1080/07294360.2026.2694409"
 page_kind: [commentary]
 research_method: [position paper]
 level: [higher ed]

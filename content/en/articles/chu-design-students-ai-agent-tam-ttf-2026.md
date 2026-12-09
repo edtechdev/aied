@@ -6,6 +6,7 @@ updated: "2026-11-04T09:20:00-05:00"
 type: article
 sources: ['raw/papers/chu-design-students-ai-agent-tam-ttf-2026.md']
 source_url: "https://doi.org/10.1057/s41599-026-09565-y"
+doi: "10.1057/s41599-026-09565-y"
 confidence: medium
 page_kind: [evaluation]
 research_method: [survey]

@@ -4,6 +4,7 @@ created: "2026-11-27T01:25:00-05:00"
 updated: "2026-11-27T01:25:00-05:00"
 type: article
 published: "2026-11-12"
+doi: "10.3389/feduc.2026.2000554"
 sources: ['raw/papers/boranbay-research-competence-preservice-2026.md']
 confidence: low
 evidence_context: educational

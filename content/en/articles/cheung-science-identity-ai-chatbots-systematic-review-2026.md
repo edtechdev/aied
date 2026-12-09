@@ -14,6 +14,7 @@ page_kind: [synthesis]
 published: "2026"
 sources: ['raw/papers/cheung-science-identity-ai-chatbots-systematic-review-2026.md']
 source_url: "https://doi.org/10.1007/s10956-026-10295-8"
+doi: "10.1007/s10956-026-10295-8"
 confidence: medium
 evidence_context: educational
 contributors: [editor]

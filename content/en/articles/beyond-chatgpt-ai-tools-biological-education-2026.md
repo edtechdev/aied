@@ -1,5 +1,6 @@
 ---
 title: "Beyond ChatGPT: A review of the use of AI tools in biological education"
+doi: "10.1080/00219266.2026.2628797"
 created: "2026-08-19T13:06:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

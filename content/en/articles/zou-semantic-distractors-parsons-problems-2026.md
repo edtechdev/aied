@@ -7,6 +7,7 @@ authors: ["Zou, L.", "Oliveira, E.", "Chee, G. V. F."]
 published: "2026"
 venue: "Proceedings of ASCILITE 2026"
 source_url: https://doi.org/10.65106/apubs.2026.3251
+doi: "10.65106/apubs.2026.3251"
 sources: ['raw/papers/zou-semantic-distractors-parsons-problems-2026.md']
 source_depth: full text
 confidence: medium

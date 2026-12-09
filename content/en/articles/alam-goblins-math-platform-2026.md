@@ -1,5 +1,6 @@
 ---
 title: "Teacher-mediated multimodal platform and math achievement: Evidence from Goblins' yearlong district implementation"
+doi: "10.26300/vcdh-yc23"
 created: "2026-10-12T10:33:55-04:00"
 updated: "2026-10-12T10:33:55-04:00"
 type: article

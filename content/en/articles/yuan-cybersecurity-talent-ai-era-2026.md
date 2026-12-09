@@ -4,6 +4,7 @@ created: "2026-11-27T13:14:50-05:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article
 published: "2026-11-17"
+doi: "10.3390/info17111159"
 sources: ['raw/papers/yuan-cybersecurity-talent-ai-era-2026.md']
 confidence: low
 evidence_context: educational

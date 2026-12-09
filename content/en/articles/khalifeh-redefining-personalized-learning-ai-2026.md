@@ -1,5 +1,6 @@
 ---
 title: "Redefining personalized learning in the artificial intelligence era: an updated systematic review from 2019 to 2025"
+doi: "10.1186/s40561-026-00440-6"
 created: "2026-08-15T09:23:09-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

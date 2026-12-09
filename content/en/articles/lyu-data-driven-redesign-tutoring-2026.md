@@ -1,5 +1,6 @@
 ---
 title: Evaluating a data-driven redesign process for intelligent tutoring systems
+doi: "10.48550/arXiv.2603.29094"
 created: "2026-10-10T18:30:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article

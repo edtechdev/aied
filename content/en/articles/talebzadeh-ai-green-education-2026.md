@@ -1,5 +1,6 @@
 ---
 title: "The Role of Artificial Intelligence in Green Education: Optimizing Teacher Workflow and Enhancing Pedagogical Design under Sustainable Development Pedagogy (SDP) Constraints"
+doi: "10.35542/osf.io/x6qzy_v1"
 created: "2026-08-09T08:35:52-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

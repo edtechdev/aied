@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Rosiebel A. Abao", "Evelyn B. Ballenas", "Vicente A. Pitogo", "Junrie B. Matias"]
 venue: "Education Sciences, 16(12), 2013"
+doi: "10.3390/educsci16122013"
 evidence_context: educational
 foundations: [critical-thinking, ai-literacy]
 pedagogy: [student-ai-interaction, self-regulated-learning, metacognition]

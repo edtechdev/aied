@@ -4,6 +4,7 @@ created: "2026-09-22T21:26:59-04:00"
 updated: "2026-09-22T21:26:59-04:00"
 type: article
 published: "2026"
+doi: "10.1177/23813377261476996"
 sources: ['raw/papers/obyrne-co-constructing-ai-boundaries-agency-judgment-2026.md']
 confidence: medium
 page_kind: [evaluation, framework]

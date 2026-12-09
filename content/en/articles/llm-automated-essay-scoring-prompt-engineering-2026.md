@@ -11,6 +11,7 @@ level: [higher ed, adult learning]
 audience: [assessment designers, researchers, instructors]
 sources: ['raw/papers/llm-automated-essay-scoring-prompt-engineering-2026.md']
 source_url: "https://doi.org/10.1016/j.asw.2026.101145"
+doi: "10.1016/j.asw.2026.101145"
 source_depth: full text
 confidence: medium
 contributors: [editor]

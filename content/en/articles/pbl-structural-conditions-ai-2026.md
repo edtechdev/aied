@@ -1,5 +1,6 @@
 ---
 title: "Problem-based learning and the structural conditions for productive AI integration"
+doi: "10.35542/osf.io/haet3_v1"
 created: "2026-08-20T06:50:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

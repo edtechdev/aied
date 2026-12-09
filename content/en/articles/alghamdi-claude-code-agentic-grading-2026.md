@@ -12,6 +12,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, assessment designers, assessment professionals]
 sources: ['raw/papers/alghamdi-claude-code-agentic-grading-2026.md']
 source_url: "https://arxiv.org/abs/2611.13217"
+doi: "10.48550/arXiv.2611.13217"
 source_depth: full text
 confidence: high
 assessment: [automated-assessment, assessment-validity, feedback, evaluative-judgment]

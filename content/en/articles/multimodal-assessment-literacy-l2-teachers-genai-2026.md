@@ -1,5 +1,6 @@
 ---
 title: "Conceptualizing and developing second language teachers' multimodal assessment literacy in the GenAI era"
+doi: "10.1016/j.tate.2026.105790"
 created: "2026-10-09T08:40:48-04:00"
 updated: "2026-10-09T08:41:43-04:00"
 type: article

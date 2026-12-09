@@ -1,5 +1,6 @@
 ---
 title: "Modelling generative AI's influence on students' perceived decision capability: A cognitive load and decision augmentation approach"
+doi: "10.1016/j.caeai.2026.100596"
 created: "2026-09-01T09:45:00-04:00"
 updated: "2026-09-19T08:23:28-04:00"
 type: article

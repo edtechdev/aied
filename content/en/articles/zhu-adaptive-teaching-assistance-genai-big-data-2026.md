@@ -1,5 +1,6 @@
 ---
 title: "Adaptive teaching assistance model combining generative AI and big data analytics"
+doi: "10.3389/fpsyg.2026.1844703"
 created: "2026-09-23T13:20:00-04:00"
 updated: "2026-09-23T13:20:00-04:00"
 type: article

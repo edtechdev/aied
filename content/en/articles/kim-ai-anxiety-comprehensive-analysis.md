@@ -1,5 +1,6 @@
 ---
 title: "AI Anxiety: A Comprehensive Analysis of Psychological Factors and Interventions"
+doi: "10.1007/s43681-025-00686-9"
 created: "2026-08-25T07:45:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

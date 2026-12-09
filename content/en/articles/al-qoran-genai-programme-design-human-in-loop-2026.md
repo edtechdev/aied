@@ -6,6 +6,7 @@ published: "2026-11-25"
 type: article
 authors: ["Lamis F. Al-Qora'n", "Amro Al-Said Ahmad", "Neil A. Gordon", "Ed de Quincey"]
 venue: "Frontiers in Education, 11, 1961190"
+doi: "10.3389/feduc.2026.1961190"
 evidence_context: educational
 foundations: [curriculum-design, learning-design, human-ai-collaboration]
 pedagogy: [pedagogy, professional-training]

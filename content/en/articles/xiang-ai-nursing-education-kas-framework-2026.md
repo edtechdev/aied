@@ -5,6 +5,7 @@ updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026"
 source_url: https://doi.org/10.1186/s12909-026-09209-4
+doi: "10.1186/s12909-026-09209-4"
 sources: ['raw/papers/xiang-ai-nursing-education-kas-framework-2026.md']
 confidence: high
 page_kind: [framework]

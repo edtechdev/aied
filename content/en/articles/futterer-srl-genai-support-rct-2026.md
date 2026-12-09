@@ -9,6 +9,7 @@ research_method: [experiment]
 audience: [researchers, instructors]
 sources: ['raw/papers/futterer-srl-genai-support-rct-2026.md']
 source_url: "https://doi.org/10.1007/s10648-026-10133-8"
+doi: "10.1007/s10648-026-10133-8"
 source_depth: full text
 confidence: high
 foundations: []

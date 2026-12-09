@@ -1,5 +1,6 @@
 ---
 title: "Generative artificial intelligence and creativity in K–12 education: A systematic scoping review"
+doi: "10.31234/osf.io/npd9f_v1"
 created: "2026-09-18T13:40:00-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

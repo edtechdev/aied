@@ -1,5 +1,6 @@
 ---
 title: "A Hybrid Collaborative Filtering and Knowledge Graph-Based Cross-Domain Recommendation Method for Multimodal Teaching Resources"
+doi: "10.1016/j.caeai.2026.100678"
 created: "2026-09-16T10:56:19-04:00"
 updated: "2026-09-19T07:16:01-04:00"
 type: article

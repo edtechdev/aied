@@ -6,6 +6,7 @@ updated: "2026-11-02T10:15:00-05:00"
 type: article
 sources: ['raw/papers/liang-ai-literacy-facets-creative-higher-education-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1959457"
+doi: "10.3389/feduc.2026.1959457"
 confidence: high
 page_kind: [evaluation]
 research_method: [survey]

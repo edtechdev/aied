@@ -14,6 +14,7 @@ level: [higher ed]
 audience: [instructors, researchers]
 sources: ['raw/papers/zhang-usefulness-dependence-genai-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1914910"
+doi: "10.3389/fpsyg.2026.1914910"
 confidence: high
 page_kind: [evaluation]
 contributors: [editor]

@@ -10,6 +10,7 @@ assessment: [self-report-measures, learning-gains]
 methods: [quantitative-research]
 sources: ['raw/papers/zhang-teacher-regulated-genai-structured-group-tasks-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2007654"
+doi: "10.3389/fpsyg.2026.2007654"
 source_depth: full text
 confidence: high
 evidence_context: educational

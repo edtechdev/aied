@@ -15,6 +15,7 @@ institutions: [governance]
 confidence: medium
 sources: ['raw/papers/west-agentic-regulated-learning-governance-2026.md']
 source_url: "https://doi.org/10.3390/computers15120885"
+doi: "10.3390/computers15120885"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -1,5 +1,6 @@
 ---
 title: "Human-centered design of LLM-powered educational chatbots: A study with secondary teachers"
+doi: "10.1007/978-3-032-31048-4_32"
 created: "2026-09-14T06:10:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

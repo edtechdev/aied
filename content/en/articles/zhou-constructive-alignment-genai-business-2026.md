@@ -1,5 +1,6 @@
 ---
 title: "From Experimentation to Integration: Embedding GenAI in Business Higher Education through the Lens of Constructive Alignment"
+doi: "10.53761/pc04tp05"
 created: "2026-08-20T08:20:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

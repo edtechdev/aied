@@ -7,6 +7,7 @@ technology: [adaptive-learning, intelligent-tutoring, learning-analytics, llm, p
 methods: [usability-research]
 sources: ['raw/papers/okorie-ai-personalized-learning-platform-2026.md']
 source_url: "https://doi.org/10.70112/ajeat-2026.15.2.4387"
+doi: "10.70112/ajeat-2026.15.2.4387"
 source_depth: full text
 confidence: medium
 evidence_context: educational

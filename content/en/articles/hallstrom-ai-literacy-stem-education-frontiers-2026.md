@@ -1,5 +1,6 @@
 ---
 title: "AI Literacy and STEM Education: Emerging Frontiers and Research Priorities"
+doi: "10.1186/s40594-026-00653-8"
 created: "2026-10-15T08:15:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article

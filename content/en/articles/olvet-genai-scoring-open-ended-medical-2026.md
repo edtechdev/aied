@@ -1,5 +1,6 @@
 ---
 title: Can Generative Artificial Intelligence Reliably Score Open-Ended Question Assessments in Undergraduate Medical Education?
+doi: "10.1007/s40670-026-02638-2"
 created: "2026-09-03T15:00:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

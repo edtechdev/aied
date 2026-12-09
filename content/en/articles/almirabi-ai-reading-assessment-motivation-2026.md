@@ -14,6 +14,7 @@ audience: [instructors]
 page_kind: [evaluation]
 sources: ['raw/papers/almirabi-ai-reading-assessment-motivation-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1908499"
+doi: "10.3389/feduc.2026.1908499"
 confidence: high
 contributors: [editor]
 ai_assist:

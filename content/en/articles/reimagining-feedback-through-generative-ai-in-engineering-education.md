@@ -1,5 +1,6 @@
 ---
 title: "Reimagining feedback through generative AI in engineering education"
+doi: "10.1016/j.caeai.2026.100574"
 created: "2026-08-10T17:08:30-04:00"
 updated: "2026-09-19T10:43:18-04:00"
 type: article

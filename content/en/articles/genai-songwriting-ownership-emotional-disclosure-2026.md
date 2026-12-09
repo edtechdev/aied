@@ -7,6 +7,7 @@ authors: ["Zhang, S."]
 published: "2026-12-04"
 venue: "Frontiers in Psychology"
 source_url: "https://doi.org/10.3389/fpsyg.2026.1987055"
+doi: "10.3389/fpsyg.2026.1987055"
 pedagogy: [creativity, self-efficacy, well-being]
 foundations: [agency]
 technology: [generative-ai]

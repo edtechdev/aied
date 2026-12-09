@@ -1,5 +1,6 @@
 ---
 title: "Identifying the ethical values and norms for artificial intelligence in education: A systematic literature review"
+doi: "10.1016/j.ijaied.2026.100004"
 created: "2026-09-03T14:00:00-04:00"
 updated: "2026-09-23T09:52:53-04:00"
 type: article

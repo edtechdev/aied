@@ -5,6 +5,7 @@ updated: "2026-11-07T13:25:00-05:00"
 type: article
 published: "2025"
 source_url: "https://doi.org/10.1016/j.identj.2025.100858"
+doi: "10.1016/j.identj.2025.100858"
 sources: ['raw/papers/wei-ai-pbl-cbl-medical-dental-meta-analysis-2025.md']
 confidence: high
 page_kind: [synthesis]

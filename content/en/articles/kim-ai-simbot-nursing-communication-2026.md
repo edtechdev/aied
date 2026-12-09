@@ -8,6 +8,7 @@ authors: ["Kim, T.", "Pankhania, Y. G."]
 published: "2026-01-09"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41694
+doi: "10.14434/jotlt.v12i1.41694"
 foundations: [theories-and-frameworks, ai-education, human-ai-collaboration]
 pedagogy: [self-efficacy, experiential-learning, reflection]
 technology: [generative-ai, simulation, conversational-ai]

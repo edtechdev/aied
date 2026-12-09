@@ -1,5 +1,6 @@
 ---
 title: "Declared, Not Detected: A Blockchain-Anchored, Agentic Framework for Academic Integrity in the Generative AI Era"
+doi: "10.3390/info17111094"
 created: "2026-11-05T15:30:00-05:00"
 updated: "2026-11-05T15:30:00-05:00"
 type: article

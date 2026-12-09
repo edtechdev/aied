@@ -7,6 +7,7 @@ authors: ["Leng, T."]
 published: "2026"
 venue: "Developing Academic Practice, April 2026"
 source_url: https://doi.org/10.3828/dap.2026.12
+doi: "10.3828/dap.2026.12"
 sources: ['raw/papers/leng-digital-art-education-computational-art-module-2026.md']
 source_depth: full text
 confidence: high

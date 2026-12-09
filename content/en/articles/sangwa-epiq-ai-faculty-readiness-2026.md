@@ -1,5 +1,6 @@
 ---
 title: "Faculty Readiness for AI-Supported Teaching and Scalable Online Program Delivery in Higher Education: The EPIQ-AI Framework for Epistemic Integrity"
+doi: "10.35542/osf.io/kj4vt_v1"
 created: "2026-04-02T08:44:33-04:00"
 updated: "2026-09-17T02:26:00-04:00"
 type: article

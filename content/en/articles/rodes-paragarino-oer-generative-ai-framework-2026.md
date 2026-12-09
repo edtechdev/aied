@@ -13,6 +13,7 @@ audience: [policymakers, administrators, instructors]
 page_kind: [framework]
 sources: ['raw/papers/rodes-paragarino-oer-generative-ai-framework-2026.md']
 source_url: "https://doi.org/10.55982/openpraxis.18.4.1267"
+doi: "10.55982/openpraxis.18.4.1267"
 confidence: high
 contributors: [editor]
 ai_assist:

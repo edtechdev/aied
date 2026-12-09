@@ -384,6 +384,11 @@ const articles = defineCollection({
     // classified", never "educational".
     evidence_context: z.enum(['educational', 'non_educational', 'mixed']).optional(),
     source_url: z.string().optional(),
+    // The paper's own DOI, bare (no https://doi.org/ prefix), when the source has one.
+    // Backfilled from each page's `## Citation`; absent means the source prints no DOI
+    // (arXiv preprints, agency reports), never "unknown". Dedupe reads this field, so a
+    // batch of re-sent PDFs can be checked with one exact-match query.
+    doi: z.string().optional(),
     connected_faqs: connectedFaqs,
     connected_resources: connectedResources,
     connected_concepts: connectedConcepts,

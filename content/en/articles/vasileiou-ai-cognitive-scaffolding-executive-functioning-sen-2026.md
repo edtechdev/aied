@@ -1,5 +1,6 @@
 ---
 title: "Artificial Intelligence as Cognitive Scaffolding for Executive Functioning in Students with Special Educational Needs"
+doi: "10.54536/jeteli.v2i2.8642"
 created: "2026-10-13T10:55:00-04:00"
 updated: "2026-11-12T19:20:00-05:00"
 type: article

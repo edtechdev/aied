@@ -1,5 +1,6 @@
 ---
 title: "How university students work on assessment tasks with generative AI: matters of judgement"
+doi: "10.1080/02602938.2025.2570328"
 created: "2026-08-25T14:00:00-04:00"
 updated: "2026-09-20T06:30:22-04:00"
 type: article

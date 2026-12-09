@@ -1,5 +1,6 @@
 ---
 title: "Symmetrical and asymmetrical insights into student adoption of AI-enhanced digital educational systems"
+doi: "10.3389/fpsyg.2026.1970854"
 created: "2026-11-04T13:24:11-05:00"
 updated: "2026-11-04T15:00:00-05:00"
 type: article

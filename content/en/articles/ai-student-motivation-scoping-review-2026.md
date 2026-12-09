@@ -1,5 +1,6 @@
 ---
 title: "AI and student motivation: A scoping review"
+doi: "10.1080/15391523.2026.2672515"
 created: "2026-10-01T19:33:00-04:00"
 updated: "2026-10-01T19:33:00-04:00"
 type: article

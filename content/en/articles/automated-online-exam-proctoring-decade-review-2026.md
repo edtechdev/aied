@@ -1,5 +1,6 @@
 ---
 title: "Ensuring academic integrity through automated online exam proctoring: a decade long systematic review"
+doi: "10.1007/s44217-026-01224-3"
 created: "2026-08-20T04:45:00-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article

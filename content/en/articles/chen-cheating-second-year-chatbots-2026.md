@@ -14,6 +14,7 @@ foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 confidence: medium
 sources: ['raw/papers/chen-cheating-second-year-chatbots-2026.md']
 source_url: "https://doi.org/10.1007/s11423-026-10587-1"
+doi: "10.1007/s11423-026-10587-1"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

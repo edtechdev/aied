@@ -1,5 +1,6 @@
 ---
 title: "Guarded adoption of generative AI in higher education: high-achieving students, successful-student identity, and epistemic agency in a single-university mixed-methods survey"
+doi: "10.1186/s41239-026-00625-6"
 type: article
 foundations: [agency, cognitive-offloading, critical-thinking, learner-identity]
 technology: [generative-ai]

@@ -1,5 +1,6 @@
 ---
 title: "From One-Size Texts to Tailored Readings: Student Experiences with AI-Generated Course Materials"
+doi: "10.55982/openpraxis.18.3.1141"
 created: "2026-09-14T11:10:12-04:00"
 updated: "2026-10-28T01:06:31-04:00"
 type: article

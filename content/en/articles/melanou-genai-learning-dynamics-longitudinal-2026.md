@@ -4,6 +4,7 @@ created: "2026-09-25T21:06:54-04:00"
 updated: "2026-09-25T21:52:24-04:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70322"
 page_kind: [evaluation]
 research_method: [quasi-experiment, longitudinal study]
 level: [higher ed, undergraduate]

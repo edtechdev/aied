@@ -7,6 +7,7 @@ authors: ["Tischkau, S.", "Lynch, J.", "McGinity, S.", "Primous, A.", "Meldrim, 
 published: "2026-11-13"
 venue: "BMC Medical Education"
 source_url: "https://doi.org/10.1186/s12909-026-10812-8"
+doi: "10.1186/s12909-026-10812-8"
 sources: ['raw/papers/tischkau-ai-simulated-patient-formats-2026.md']
 confidence: high
 page_kind: [evaluation]

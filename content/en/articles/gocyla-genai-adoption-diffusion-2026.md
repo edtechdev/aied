@@ -10,6 +10,7 @@ level: [higher ed, undergraduate, graduate]
 audience: [instructors, researchers, administrators]
 sources: ['raw/papers/gocyla-genai-adoption-diffusion-2026.md']
 source_url: "https://link.springer.com/article/10.1007/s44217-026-02296-x"
+doi: "10.1007/s44217-026-02296-x"
 source_depth: full text
 confidence: high
 contributors: [editor]

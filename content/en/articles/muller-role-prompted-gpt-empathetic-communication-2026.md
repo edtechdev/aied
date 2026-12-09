@@ -8,6 +8,7 @@ technology: [generative-ai, llm, conversational-ai, simulating-students, simulat
 assessment: [self-assessment, self-report-measures, feedback]
 sources: ['raw/papers/muller-role-prompted-gpt-empathetic-communication-2026.md']
 source_url: "https://doi.org/10.2196/88092"
+doi: "10.2196/88092"
 source_depth: full text
 confidence: medium
 evidence_context: educational

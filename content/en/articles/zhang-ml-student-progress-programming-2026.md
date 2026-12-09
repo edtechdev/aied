@@ -1,5 +1,6 @@
 ---
 title: A Machine Learning Approach for Predicting Student Progress in Online Programming Education
+doi: "10.1007/s40593-025-00510-9"
 created: "2026-09-03T13:50:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

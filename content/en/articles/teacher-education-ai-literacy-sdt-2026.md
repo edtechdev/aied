@@ -1,5 +1,6 @@
 ---
 title: "Teacher education for artificial intelligence literacy through a self-determination theory perspective"
+doi: "10.1080/02619768.2026.2621848"
 created: "2026-08-10T17:33:14-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

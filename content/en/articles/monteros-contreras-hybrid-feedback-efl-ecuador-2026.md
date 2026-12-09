@@ -4,6 +4,7 @@ created: "2026-11-26T12:35:00-05:00"
 updated: "2026-11-26T12:35:00-05:00"
 type: article
 published: "2026-10-08"
+doi: "10.3389/feduc.2026.1978336"
 sources: ['raw/papers/monteros-contreras-hybrid-feedback-efl-ecuador-2026.md']
 confidence: low
 evidence_context: educational

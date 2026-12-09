@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3390_bs16071050.md']
 confidence: high
 published: "2026"
+doi: "10.3390/bs16071050"
 page_kind: [synthesis]
 research_method: [literature review, thematic analysis]
 discipline: [language learning, science education, math education, stem education]

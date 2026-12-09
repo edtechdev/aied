@@ -8,6 +8,7 @@ authors: ["Pal, P. R.", "Jones, S. J.", "Hoover, J. D."]
 published: "2026-01-09"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41697
+doi: "10.14434/jotlt.v12i1.41697"
 foundations: [ai-literacy, academic-integrity, critical-thinking, human-ai-collaboration]
 pedagogy: [experiential-learning, case-based-learning, reflection, student-ai-interaction]
 technology: [generative-ai, llm]

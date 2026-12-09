@@ -1,5 +1,6 @@
 ---
 title: "Can AI deliver appropriate support for diverse student profiles? A large-scale evaluation"
+doi: "10.1016/j.chbah.2026.100357"
 created: "2026-08-27T04:34:11-04:00"
 updated: "2026-10-01T20:35:19-04:00"
 type: article

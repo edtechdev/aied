@@ -1,5 +1,6 @@
 ---
 title: "Trade-offs in assessment and feedback design: a trilemma-based model"
+doi: "10.1080/02602938.2026.2734350"
 created: "2026-10-17T03:41:52-04:00"
 updated: "2026-10-17T07:09:05-04:00"
 type: article

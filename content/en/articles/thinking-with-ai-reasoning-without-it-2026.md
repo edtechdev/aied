@@ -1,5 +1,6 @@
 ---
 title: "Thinking with AI, reasoning without it: Cognitive offloading to generative AI weakens effort regulation"
+doi: "10.31234/osf.io/83jum_v1"
 created: "2026-09-18T15:20:00-04:00"
 updated: "2026-09-21T03:40:00-04:00"
 type: article

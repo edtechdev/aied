@@ -1,5 +1,6 @@
 ---
 title: "Standardized Assessment of LLM English Proficiency"
+doi: "10.21203/rs.3.rs-8820245/v1"
 created: "2026-10-04T05:14:00-04:00"
 updated: "2026-10-04T05:14:00-04:00"
 type: article

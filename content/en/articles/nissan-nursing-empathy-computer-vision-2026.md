@@ -8,6 +8,7 @@ technology: [machine-learning, sensor-and-gaze-analytics, simulation]
 assessment: [educational-measurement, assessment-validity, self-report-measures]
 sources: ['raw/papers/nissan-nursing-empathy-computer-vision-2026.md']
 source_url: "https://doi.org/10.1016/j.ecns.2025.101876"
+doi: "10.1016/j.ecns.2025.101876"
 source_depth: full text
 confidence: medium
 evidence_context: educational

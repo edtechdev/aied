@@ -5,6 +5,7 @@ updated: "2026-11-15T06:40:00-05:00"
 type: article
 sources: ['raw/papers/chen-genai-self-directed-learning-graduate-seminar-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.2008734"
+doi: "10.3389/feduc.2026.2008734"
 published: "2026"
 confidence: high
 evidence_context: educational

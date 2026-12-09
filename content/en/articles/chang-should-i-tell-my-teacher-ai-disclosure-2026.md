@@ -11,6 +11,7 @@ research_method: [survey]
 level: [higher ed]
 sources: ['raw/papers/chang-should-i-tell-my-teacher-ai-disclosure-2026.md']
 source_url: 'https://doi.org/10.3389/feduc.2026.1826174'
+doi: "10.3389/feduc.2026.1826174"
 published: "2026-08-18"
 evidence_context: educational
 page_kind: [evaluation]

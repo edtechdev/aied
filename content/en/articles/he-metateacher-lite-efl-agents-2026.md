@@ -4,6 +4,7 @@ created: "2026-11-27T10:00:00-05:00"
 updated: "2026-11-27T10:00:00-05:00"
 type: article
 published: "2026"
+doi: "10.3233/FAIA261338"
 sources: ['raw/papers/he-metateacher-lite-efl-agents-2026.md']
 confidence: low
 evidence_context: educational

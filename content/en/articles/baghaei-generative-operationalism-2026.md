@@ -10,6 +10,7 @@ research_method: [position paper]
 audience: [researchers, assessment designers, assessment professionals]
 sources: ['raw/papers/baghaei-generative-operationalism-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1986571"
+doi: "10.3389/fpsyg.2026.1986571"
 source_depth: full text
 confidence: high
 assessment: [assessment-validity, automated-question-generation, educational-measurement]

@@ -1,5 +1,6 @@
 ---
 title: "Beyond operational skills: Teachers' AI knowledge and interactions with generative AI in lesson planning"
+doi: "10.1016/j.caeo.2026.100371"
 created: "2026-08-16T10:55:19-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

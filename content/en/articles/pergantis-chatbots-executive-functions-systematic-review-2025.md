@@ -5,6 +5,7 @@ updated: "2026-11-12T18:00:00-05:00"
 type: article
 sources: ['raw/papers/pergantis-chatbots-executive-functions-systematic-review-2025.md']
 source_url: "https://doi.org/10.3390/brainsci15010047"
+doi: "10.3390/brainsci15010047"
 source_depth: full text
 confidence: high
 evidence_context: educational

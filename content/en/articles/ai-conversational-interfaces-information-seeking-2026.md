@@ -5,6 +5,7 @@ updated: "2026-11-19T10:16:00-05:00"
 type: article
 evidence_context: educational
 source_url: "https://doi.org/10.3390/educsci16111966"
+doi: "10.3390/educsci16111966"
 source_depth: full text
 contributors: [editor]
 ai_assist:

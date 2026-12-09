@@ -1,5 +1,6 @@
 ---
 title: "Suitability of Artificial Intelligence Supported Lesson Plans from the Perspective of Science Education Experts"
+doi: "10.1007/s10956-026-10342-4"
 created: "2026-09-03T14:30:55-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

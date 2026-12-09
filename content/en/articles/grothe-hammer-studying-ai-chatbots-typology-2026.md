@@ -6,6 +6,7 @@ published: "2026-11-14"
 type: article
 authors: ["Michael Grothe-Hammer", "Svenja Hammer", "Lisa Berkel-Otto"]
 venue: "Computers and Education Open"
+doi: "10.1016/j.caeo.2026.100433"
 evidence_context: educational
 foundations: [academic-integrity, learner-identity]
 pedagogy: [student-ai-interaction, self-regulated-learning]

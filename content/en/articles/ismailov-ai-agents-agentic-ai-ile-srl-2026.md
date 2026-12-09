@@ -1,6 +1,6 @@
 ---
 title: "AI agents and agentic AI in interactive learning environments: a systematic review of AI autonomy and human self-regulated learning"
-created: "2026-12-05T07:05:00-05:00"
+created: "2026-12-05T06:25:46-05:00"
 updated: "2026-12-05T07:05:00-05:00"
 type: article
 page_kind: [synthesis]
@@ -16,6 +16,7 @@ institutions: [governance]
 confidence: medium
 sources: ['raw/papers/ismailov-ai-agents-agentic-ai-ile-srl-2026.md']
 source_url: "https://doi.org/10.1080/10494820.2026.2767862"
+doi: "10.1080/10494820.2026.2767862"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -4,6 +4,7 @@ created: "2026-09-29T20:05:00-04:00"
 updated: "2026-09-29T20:05:00-04:00"
 type: article
 published: "2026-05-06"
+doi: "10.19173/irrodl.v27i2.9189"
 page_kind: [evaluation]
 research_method: [quasi-experiment, interviews]
 level: [higher ed, graduate]

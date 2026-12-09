@@ -7,6 +7,7 @@ authors: ["Bellamy, C.", "Ross, B.", "Harris, J. O."]
 published: "2026-12-05"
 venue: "EdArXiv preprint"
 source_url: "https://doi.org/10.35542/osf.io/stpr9_v1"
+doi: "10.35542/osf.io/stpr9_v1"
 foundations: [academic-integrity, ai-literacy]
 ethics: [ai-use-disclosure]
 assessment: [assessment, evaluative-judgment, assessment-validity]

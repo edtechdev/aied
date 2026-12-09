@@ -7,6 +7,7 @@ authors: ["Yang, X.", "Xia, S.", "Liu, X.", "Zhang, Z.", "Huang, L.", "Wang, L."
 published: "2026-11-09"
 venue: "Frontiers of Digital Education 4(1), article 4"
 source_url: https://doi.org/10.1007/s44366-026-0109-8
+doi: "10.1007/s44366-026-0109-8"
 foundations: [teacher-role, teacher-ai-competency, human-ai-collaboration, educational-development, learning-design]
 pedagogy: [professional-training, student-ai-interaction]
 technology: [generative-ai, learning-analytics]

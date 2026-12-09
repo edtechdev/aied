@@ -6,6 +6,7 @@ published: "2026-11-26"
 type: article
 authors: ["Xiaoxia Chen", "Xiaolin Liu"]
 venue: "Frontiers in Psychology, 17, 1906181"
+doi: "10.3389/fpsyg.2026.1906181"
 evidence_context: educational
 foundations: [teacher-ai-competency, teacher-role, human-ai-collaboration]
 pedagogy: [self-efficacy, motivation, professional-training]

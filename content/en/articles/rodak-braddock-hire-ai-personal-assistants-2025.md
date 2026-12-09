@@ -1,5 +1,6 @@
 ---
 title: "Hire AI: Teaching College Students AI Literacy by Managing Personal AI Assistants"
+doi: "10.14434/ijdl.v16i2.42010"
 created: "2026-11-14T21:31:00-05:00"
 updated: "2026-11-14T21:31:00-05:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "The intersection of artificial intelligence and instructional design practice: A systematic review"
+doi: "10.1007/s11423-026-10624-z"
 created: "2026-08-23T10:00:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

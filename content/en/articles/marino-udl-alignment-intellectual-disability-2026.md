@@ -7,6 +7,7 @@ authors: ["Marino, M. T.", "Fudge Coleman, O.", "Casabianca, D.", "Best, J. L.",
 published: "2026"
 venue: "Frontiers in Education, 11, 1934433"
 source_url: "https://doi.org/10.3389/feduc.2026.1934433"
+doi: "10.3389/feduc.2026.1934433"
 technology: [generative-ai]
 methods: [quantitative-research]
 assessment: [assessment-validity, rubrics, educational-measurement]

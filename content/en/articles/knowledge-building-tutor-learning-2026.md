@@ -1,5 +1,6 @@
 ---
 title: "Beyond prior knowledge: the predictive role of knowledge-building in tutor learning"
+doi: "10.1007/s41237-026-00294-9"
 created: "2026-10-01T18:48:43-04:00"
 updated: "2026-10-01T18:48:43-04:00"
 type: article

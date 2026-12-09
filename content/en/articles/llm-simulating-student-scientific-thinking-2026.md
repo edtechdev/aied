@@ -1,5 +1,6 @@
 ---
 title: "Exploring the Capacity of Large Language Models to Simulate Students' Scientific Thinking: Insights for Responsive Teaching"
+doi: "10.1007/s10956-026-10333-5"
 created: "2026-09-25T11:42:30-04:00"
 updated: "2026-09-25T12:56:00-04:00"
 type: article

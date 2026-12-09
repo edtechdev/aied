@@ -1,5 +1,6 @@
 ---
 title: "Same AI, different pathways: Unpacking mechanisms of AI-mediated learning across discipline-institution contexts"
+doi: "10.1016/j.caeai.2026.100601"
 created: "2026-06-03T04:33:04-04:00"
 updated: "2026-09-16T17:22:20-04:00"
 type: article

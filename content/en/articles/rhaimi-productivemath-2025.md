@@ -1,5 +1,6 @@
 ---
 title: "ProductiveMath: A Generative-AI-Powered App to Support Productive Failure Teaching"
+doi: "10.1007/978-3-031-99264-3_43"
 created: "2026-08-23T08:20:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

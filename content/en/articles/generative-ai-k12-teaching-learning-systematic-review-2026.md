@@ -1,5 +1,6 @@
 ---
 title: "Generative Artificial Intelligence (GAI) in Teaching and Learning Processes at the K-12 Level: A Systematic Review"
+doi: "10.1007/s10758-025-09853-7"
 created: "2026-09-01T16:00:00-04:00"
 updated: "2026-09-19T08:23:28-04:00"
 type: article

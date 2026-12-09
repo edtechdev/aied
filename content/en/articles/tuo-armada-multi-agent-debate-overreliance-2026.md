@@ -1,5 +1,6 @@
 ---
 title: "Countering the Risks of AI Overreliance: Leveraging Multi-Agent Debate for Complementary Human–AI Decision-Making in Legal Contexts"
+doi: "10.1145/3848504"
 created: "2026-10-16T04:08:00-04:00"
 updated: "2026-10-16T13:16:04-04:00"
 type: article

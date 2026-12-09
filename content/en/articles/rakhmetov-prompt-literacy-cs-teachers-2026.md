@@ -4,6 +4,7 @@ created: "2026-12-02T13:40:00-05:00"
 updated: "2026-12-02T14:40:00-05:00"
 type: article
 published: "2026-11-17"
+doi: "10.3389/feduc.2026.1894455"
 sources: ['raw/papers/rakhmetov-prompt-literacy-cs-teachers-2026.md']
 confidence: medium
 evidence_context: educational

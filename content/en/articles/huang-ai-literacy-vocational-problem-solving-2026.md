@@ -1,5 +1,6 @@
 ---
 title: "AI literacy and vocational students’ complex problem-solving skills: a moderated mediation model of systematic thinking, cognitive load, and perceived school ICT support"
+doi: "10.3389/fpsyg.2026.1971672"
 created: "2026-11-04T14:09:25-05:00"
 updated: "2026-11-04T16:20:00-05:00"
 type: article

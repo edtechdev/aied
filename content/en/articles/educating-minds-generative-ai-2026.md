@@ -1,5 +1,6 @@
 ---
 title: "Educating minds with generative AI"
+doi: "10.1038/s44271-026-00522-8"
 created: "2026-09-18T14:40:00-04:00"
 updated: "2026-09-24T12:05:18-04:00"
 type: article

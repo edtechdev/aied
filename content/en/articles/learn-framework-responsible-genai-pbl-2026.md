@@ -1,5 +1,6 @@
 ---
 title: "The LEARN framework for responsible use of generative AI in education: a neuroscience-informed model for problem-based learning"
+doi: "10.1007/s40692-026-00398-x"
 created: "2026-08-20T06:50:00-04:00"
 updated: "2026-09-26T07:13:32-04:00"
 type: article

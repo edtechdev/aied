@@ -7,6 +7,7 @@ authors: ["Wu, J.", "Yi, H.", "Wang, Z."]
 published: "2026"
 venue: "Frontiers in Psychology, 17, Article 1998250"
 source_url: https://doi.org/10.3389/fpsyg.2026.1998250
+doi: "10.3389/fpsyg.2026.1998250"
 sources: ['raw/papers/wu-yi-wang-genai-readiness-scale-teachers-2026.md']
 source_depth: full text
 confidence: medium

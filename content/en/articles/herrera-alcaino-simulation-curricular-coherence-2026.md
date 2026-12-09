@@ -14,6 +14,7 @@ level: [higher ed]
 audience: [curriculum designers, instructors, faculty developers]
 sources: ['raw/papers/herrera-alcaino-simulation-curricular-coherence-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1928902"
+doi: "10.3389/feduc.2026.1928902"
 confidence: high
 page_kind: [framework]
 contributors: [editor]

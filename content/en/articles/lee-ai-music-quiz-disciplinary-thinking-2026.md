@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers, researchers]
 sources: ['raw/papers/lee-ai-music-quiz-disciplinary-thinking-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1968048"
+doi: "10.3389/feduc.2026.1968048"
 source_depth: full text
 confidence: medium
 contributors: [editor]

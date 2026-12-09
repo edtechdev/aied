@@ -1,5 +1,6 @@
 ---
 title: "Assessing AI-TPACK readiness in mathematics teacher education: The role of self-efficacy and teaching beliefs"
+doi: "10.1016/j.caeo.2026.100375"
 created: "2026-08-16T10:55:19-04:00"
 updated: "2026-10-02T07:32:04-04:00"
 type: article

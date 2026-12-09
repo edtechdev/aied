@@ -6,6 +6,7 @@ updated: "2026-11-06T09:05:00-05:00"
 type: article
 sources: ['raw/papers/smyrnova-trybulska-ai-competencies-primary-cs-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111877"
+doi: "10.3390/educsci16111877"
 confidence: high
 page_kind: [evaluation]
 research_method: [survey]

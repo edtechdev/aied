@@ -1,5 +1,6 @@
 ---
 title: "Value-sensitive design in action: Designing student-centered intelligent tutoring systems with community college students and instructors"
+doi: "10.1016/j.caeai.2026.100560"
 created: "2026-09-08T13:29:19-04:00"
 updated: "2026-09-19T07:12:05-04:00"
 type: article

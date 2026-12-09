@@ -4,6 +4,7 @@ created: "2026-10-31T10:29:56-04:00"
 updated: "2026-10-31T10:45:00-04:00"
 type: article
 published: "2026"
+doi: "10.1080/0144929X.2026.2740744"
 sources: ['raw/papers/horvers-hybrid-intelligence-automation-augmentation-2026.md']
 confidence: high
 page_kind: [framework]

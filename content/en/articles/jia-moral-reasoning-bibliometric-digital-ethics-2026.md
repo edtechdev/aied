@@ -6,6 +6,7 @@ updated: "2026-11-02T09:24:00-05:00"
 type: article
 sources: ['raw/papers/jia-moral-reasoning-bibliometric-digital-ethics-2026.md']
 source_url: "https://doi.org/10.1080/2331186X.2026.2728452"
+doi: "10.1080/2331186X.2026.2728452"
 confidence: high
 page_kind: [synthesis]
 research_method: [bibliometric]

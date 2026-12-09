@@ -7,6 +7,7 @@ authors: ["Wang, H.", "Guo, K."]
 published: "2026-07-21"
 venue: "Assessing Writing"
 source_url: https://doi.org/10.1016/j.asw.2026.101100
+doi: "10.1016/j.asw.2026.101100"
 foundations: [human-ai-collaboration, ai-literacy, agency, cognitive-offloading]
 pedagogy: [collaborative-learning, scaffolding, student-ai-interaction, student-engagement, motivation, self-determination-theory, anxiety-and-stress]
 technology: [generative-ai, conversational-ai, human-in-the-loop-ai, prompt-engineering]

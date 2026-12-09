@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.1186_s12909-026-10410-8.md']
 confidence: high
 published: "2026"
+doi: "10.1186/s12909-026-10410-8"
 page_kind: [evaluation]
 research_method: [survey]
 discipline: [medical education]

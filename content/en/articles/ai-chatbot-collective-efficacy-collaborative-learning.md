@@ -1,5 +1,6 @@
 ---
 title: "AI chatbot design principles to enhance the collective efficacy in collaborative learning"
+doi: "10.1007/s12564-025-10080-z"
 created: "2026-08-11T06:15:03-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

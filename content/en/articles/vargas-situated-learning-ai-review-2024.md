@@ -1,5 +1,6 @@
 ---
 title: "Reshaping education in the era of artificial intelligence: insights from Situated Learning related literature"
+doi: "10.58863/20.500.12424/4293074"
 created: "2026-08-16T09:22:41-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.26300_y3f8-vh05.md']
 confidence: high
 published: "2026"
+doi: "10.26300/y3f8-vh05"
 page_kind: [evaluation]
 research_method: [experiment]
 level: [higher ed, undergraduate]

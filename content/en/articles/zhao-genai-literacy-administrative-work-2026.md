@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [administrators, faculty developers]
 sources: ['raw/papers/zhao-genai-literacy-administrative-work-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1891298"
+doi: "10.3389/feduc.2026.1891298"
 source_depth: full text
 confidence: high
 contributors: [editor]

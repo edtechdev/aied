@@ -1,5 +1,6 @@
 ---
 title: "Unravelling undergraduates' development of evaluative judgments through AI-supported internal feedback"
+doi: "10.1080/02602938.2026.2711099"
 created: "2026-08-11T06:10:03-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

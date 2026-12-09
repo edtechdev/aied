@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3390_bs16101717.md']
 confidence: high
 published: "2026"
+doi: "10.3390/bs16101717"
 page_kind: [evaluation]
 research_method: [instrument development, survey]
 discipline: [learning sciences, teacher education]

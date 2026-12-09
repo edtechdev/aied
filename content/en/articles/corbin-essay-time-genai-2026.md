@@ -4,6 +4,7 @@ created: "2026-11-13T16:24:05-05:00"
 updated: "2026-11-13T16:30:00-05:00"
 type: article
 published: 2026-10-16
+doi: "10.1080/00131857.2025.2572802"
 sources: ['raw/papers/corbin-essay-time-genai-2026.md']
 source_depth: full text
 confidence: high

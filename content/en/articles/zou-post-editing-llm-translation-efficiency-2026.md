@@ -6,6 +6,7 @@ published: "2026-11-20"
 type: article
 authors: ["Longhui Zou", "Michael Carl", "Jia Feng"]
 venue: "Frontiers in Psychology"
+doi: "10.3389/fpsyg.2026.1848312"
 evidence_context: educational
 foundations: [human-ai-collaboration, theories-and-frameworks]
 pedagogy: [metacognition, professional-training]

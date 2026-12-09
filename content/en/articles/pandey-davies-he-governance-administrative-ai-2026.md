@@ -1,5 +1,6 @@
 ---
 title: "Higher education governance under AI and geopolitical disruption: a socio-technical framework for administrative artificial intelligence"
+doi: "10.3389/feduc.2026.1997227"
 created: "2026-11-04T15:12:40-05:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article

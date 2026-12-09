@@ -1,5 +1,6 @@
 ---
 title: "LLMs Unplugged: Teaching Resources for a ChatGPT World"
+doi: "10.1145/3786228.3786237"
 created: "2026-09-15T10:30:00-04:00"
 updated: "2026-09-19T07:04:04-04:00"
 type: article

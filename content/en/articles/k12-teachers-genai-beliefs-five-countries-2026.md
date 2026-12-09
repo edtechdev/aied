@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3389_feduc.2026.1929017.md']
 confidence: high
 published: "2026"
+doi: "10.3389/feduc.2026.1929017"
 page_kind: [evaluation]
 research_method: [survey]
 level: [k 12, primary education]

@@ -1,5 +1,6 @@
 ---
 title: "Is It Ethical for Teachers to Use AI for Student Feedback?"
+doi: "10.53761/887m5346"
 created: "2026-08-20T08:20:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

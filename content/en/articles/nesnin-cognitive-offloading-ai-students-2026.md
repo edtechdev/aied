@@ -10,6 +10,7 @@ research_method: [literature review, theoretical analysis]
 audience: [learners]
 sources: ['raw/papers/nesnin-cognitive-offloading-ai-students-2026.md']
 source_url: 'https://doi.org/10.64823/ijter.2621031'
+doi: "10.64823/ijter.2621031"
 confidence: medium
 ---
 

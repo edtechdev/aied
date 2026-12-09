@@ -1,5 +1,6 @@
 ---
 title: "Longitudinal insights into AI in education: Usage, ethics, and policy development in higher education"
+doi: "10.1016/j.caeo.2026.100329"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

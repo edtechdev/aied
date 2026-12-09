@@ -1,5 +1,6 @@
 ---
 title: "Vicious or Virtuous? Designing Generative AI-Powered Learning Experiences to Foster Rather than Undermine Critical Thinking in K-12 Education"
+doi: "10.31234/osf.io/8d96p_v1"
 created: "2026-09-18T14:40:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article

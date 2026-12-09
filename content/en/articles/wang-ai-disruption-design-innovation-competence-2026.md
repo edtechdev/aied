@@ -15,6 +15,7 @@ audience: [instructors, curriculum designers]
 page_kind: [evaluation]
 sources: ['raw/papers/wang-ai-disruption-design-innovation-competence-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1883577"
+doi: "10.3389/fpsyg.2026.1883577"
 confidence: high
 contributors: [editor]
 ai_assist:

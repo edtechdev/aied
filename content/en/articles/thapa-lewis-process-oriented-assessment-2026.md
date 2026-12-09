@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/thapa-lewis-process-oriented-assessment-2026.md']
 confidence: high
 published: "2026-09-25"
+doi: "10.1080/02602938.2026.2736679"
 page_kind: [framework]
 research_method: [position paper]
 discipline: [learning sciences]

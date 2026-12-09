@@ -1,5 +1,6 @@
 ---
 title: An Interpretable Closed-Loop Intelligent Tutoring System for Multimodal Affective Feedback in Asynchronous Presentation Training
+doi: "10.1109/TLT.2026.3693864"
 created: "2026-05-19T04:33:04-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article

@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [instructors, researchers, administrators]
 sources: ['raw/papers/yusuf-service-learning-mapping-2026.md']
 source_url: "https://doi.org/10.1002/rev3.70251"
+doi: "10.1002/rev3.70251"
 source_depth: full text
 confidence: high
 contributors: [editor]

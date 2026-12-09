@@ -1,5 +1,6 @@
 ---
 title: "Learning paths and patterns in learning design: Insights from 500+ courses"
+doi: "10.1016/j.caeo.2026.100412"
 created: "2026-09-13T11:05:00-04:00"
 updated: "2026-09-19T07:04:04-04:00"
 type: article

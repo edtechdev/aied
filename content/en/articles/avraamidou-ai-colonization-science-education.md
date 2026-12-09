@@ -1,5 +1,6 @@
 ---
 title: "Can we disrupt the momentum of the AI colonization of science education?"
+doi: "10.1002/tea.21961"
 created: "2026-08-16T09:22:41-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article

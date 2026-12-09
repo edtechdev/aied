@@ -11,6 +11,7 @@ level: [adult learning]
 audience: [instructors, assessment designers]
 sources: ['raw/papers/zheng-ai-evaluative-judgement-vocational-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1977173"
+doi: "10.3389/feduc.2026.1977173"
 source_depth: full text
 confidence: high
 contributors: [editor]

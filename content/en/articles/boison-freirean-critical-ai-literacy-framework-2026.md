@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers, administrators, policymakers, researchers]
 sources: ['raw/papers/boison-freirean-critical-ai-literacy-framework-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1988044"
+doi: "10.3389/feduc.2026.1988044"
 source_depth: full text
 confidence: high
 contributors: [editor]

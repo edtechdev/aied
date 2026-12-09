@@ -6,6 +6,7 @@ type: article
 published: "2025"
 sources: ['raw/papers/el-arab-ai-nursing-education-practice-umbrella-review-2025.md']
 source_url: "https://doi.org/10.2196/69881"
+doi: "10.2196/69881"
 confidence: medium
 page_kind: [synthesis]
 research_method: [literature review]

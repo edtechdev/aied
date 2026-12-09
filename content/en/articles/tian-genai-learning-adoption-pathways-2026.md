@@ -1,5 +1,6 @@
 ---
 title: "Decoding symmetric and asymmetric pathways in generative AI learning adoption: a multi-method study"
+doi: "10.1186/s41239-026-00613-w"
 created: "2026-08-23T14:00:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

@@ -4,6 +4,7 @@ created: "2026-11-26T09:18:38-05:00"
 updated: "2026-11-26T09:55:00-05:00"
 type: article
 published: "2026"
+doi: "10.1080/2331186x.2026.2765581"
 sources: ['raw/papers/huang-journalism-genai-dependency-grounded-theory-2026.md']
 confidence: medium
 evidence_context: educational

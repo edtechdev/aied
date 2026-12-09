@@ -1,5 +1,6 @@
 ---
 title: "Generative Artificial Intelligence Policy: A Qualitative UNESCO Framework Analysis"
+doi: "10.53761/801ryw41"
 created: "2026-08-20T08:20:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article

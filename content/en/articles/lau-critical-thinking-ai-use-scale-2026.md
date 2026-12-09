@@ -1,5 +1,6 @@
 ---
 title: "Understanding critical thinking in generative artificial intelligence use: Development, validation, and correlates of the critical thinking in AI use scale"
+doi: "10.1016/j.chbr.2026.101103"
 created: "2026-11-28T20:30:41-05:00"
 updated: "2026-11-28T21:40:00-05:00"
 type: article

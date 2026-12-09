@@ -10,6 +10,7 @@ audience: [researchers, instructors]
 page_kind: [synthesis]
 sources: ['raw/papers/duan-open-educational-practices-evolution-2026.md']
 source_url: "https://doi.org/10.1186/s40561-026-00438-0"
+doi: "10.1186/s40561-026-00438-0"
 confidence: high
 contributors: [editor]
 ai_assist:

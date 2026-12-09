@@ -1,5 +1,6 @@
 ---
 title: "The impact of career adapt-abilities on AI anxiety among English majors: a dual perspective analysis based on core self-evaluations at the person- and variable-centered"
+doi: "10.3389/fpsyg.2026.1767791"
 created: "2026-08-25T07:45:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

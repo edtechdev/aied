@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence in professionally oriented physics education: patterns of use and perceived learning support among future engineers"
+doi: "10.3389/feduc.2026.1989485"
 created: "2026-11-04T14:09:25-05:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

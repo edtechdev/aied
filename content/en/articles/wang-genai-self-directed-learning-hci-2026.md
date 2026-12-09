@@ -7,6 +7,7 @@ authors: ["Wang, B."]
 published: "2026"
 venue: "Computers and Artificial Intelligence, 3(7), 37-49"
 source_url: "https://doi.org/10.70267/cai.v3n7.3749"
+doi: "10.70267/cai.v3n7.3749"
 technology: [generative-ai, llm]
 methods: [qualitative-research]
 foundations: [agency, human-ai-collaboration, cognitive-offloading]

@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [instructors, faculty developers, administrators, policymakers]
 sources: ['raw/papers/xiong-teachers-ai-attitudes-chinese-higher-ed-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1968803"
+doi: "10.3389/fpsyg.2026.1968803"
 source_depth: full text
 confidence: high
 contributors: [editor]

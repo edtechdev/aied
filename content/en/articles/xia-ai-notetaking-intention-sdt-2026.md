@@ -4,6 +4,7 @@ created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T13:50:00-05:00"
 type: article
 published: "2026-11-11"
+doi: "10.3390/bs16112142"
 sources: ['raw/papers/xia-ai-notetaking-intention-sdt-2026.md']
 confidence: low
 evidence_context: educational

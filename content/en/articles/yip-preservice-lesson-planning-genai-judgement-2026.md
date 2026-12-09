@@ -11,6 +11,7 @@ audience: [researchers, faculty developers, instructors]
 discipline: [teacher education]
 sources: ['raw/papers/yip-preservice-lesson-planning-genai-judgement-2026.md']
 source_url: "https://doi.org/10.1007/s13384-026-01039-z"
+doi: "10.1007/s13384-026-01039-z"
 published: "2027"
 source_depth: full text
 confidence: high

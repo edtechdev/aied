@@ -7,6 +7,7 @@ authors: ["Suartama, I. K.", "Sukmana, A. I. W. I. Y.", "Triwahyuni, E."]
 published: "2026-04-09"
 venue: "Cogent Education"
 source_url: https://doi.org/10.1080/2331186X.2026.2647508
+doi: "10.1080/2331186X.2026.2647508"
 foundations: [ai-literacy, ai-education, learning-design, theories-and-frameworks, teacher-role, teacher-ai-competency]
 pedagogy: [active-learning, collaborative-learning, online-teaching-and-learning, scaffolding, self-efficacy, student-ai-interaction, motivation]
 technology: [adaptive-learning, affective-computing, ai-technologies, conversational-ai, edtech-platform, generative-ai, personalized-learning]

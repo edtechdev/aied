@@ -1,5 +1,6 @@
 ---
 title: "Designing faculty standards for technology integration in higher education institutions: a design-based research study"
+doi: "10.1186/s41239-026-00584-y"
 created: "2026-08-23T14:00:00-04:00"
 updated: "2026-09-19T08:49:57-04:00"
 type: article

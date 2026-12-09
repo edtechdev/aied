@@ -1,5 +1,6 @@
 ---
 title: "A five-study design-based research approach to co-design an institutional AI digital assistant"
+doi: "10.1016/j.compedu.2026.105746"
 created: "2026-11-05T15:30:00-05:00"
 updated: "2026-11-05T15:30:00-05:00"
 type: article

@@ -9,6 +9,7 @@ research_method: [experiment]
 audience: [researchers, instructors]
 sources: ['raw/papers/ohlms-chatbot-coaching-goal-attainment-2026.md']
 source_url: "https://doi.org/10.1016/j.chb.2026.109184"
+doi: "10.1016/j.chb.2026.109184"
 source_depth: full text
 confidence: high
 pedagogy: [self-efficacy, self-regulated-learning, motivation]

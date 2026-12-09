@@ -6,6 +6,7 @@ published: "2026-11-20"
 type: article
 authors: ["Huimei Gao", "Feng Yang", "Qiang Liu", "Zhuo Wang", "Zishu Meng"]
 venue: "Frontiers in Psychology"
+doi: "10.3389/fpsyg.2026.1941348"
 evidence_context: educational
 foundations: [cognitive-offloading, agency]
 pedagogy: [self-regulated-learning, motivation, self-efficacy]

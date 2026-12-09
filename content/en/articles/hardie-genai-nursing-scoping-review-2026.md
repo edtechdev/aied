@@ -9,6 +9,7 @@ level: [higher ed]
 discipline: [nursing education]
 page_kind: [synthesis]
 source_url: "https://doi.org/10.1186/s12912-025-04253-9"
+doi: "10.1186/s12912-025-04253-9"
 sources: ['raw/papers/hardie-genai-nursing-scoping-review-2026.md']
 confidence: high
 contributors: [editor]

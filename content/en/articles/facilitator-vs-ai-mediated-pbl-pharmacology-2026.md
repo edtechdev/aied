@@ -1,5 +1,6 @@
 ---
 title: "Facilitator-Mediated Versus AI-Mediated Problem-Based Learning in Pharmacology Education: A Quasi-Experimental Study Among Second Year Medical Students"
+doi: "10.21203/rs.3.rs-10843600/v1"
 created: "2026-10-15T09:15:00-04:00"
 updated: "2026-10-15T09:15:00-04:00"
 type: article

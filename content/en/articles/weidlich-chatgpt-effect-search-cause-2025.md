@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT in Education: An Effect in Search of a Cause"
+doi: "10.1111/jcal.70105"
 created: "2026-09-05T12:00:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

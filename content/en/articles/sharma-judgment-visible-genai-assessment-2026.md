@@ -1,5 +1,6 @@
 ---
 title: "Educational integrity in GenAI-augmented assessment: making judgment visible"
+doi: "10.1007/s40979-026-00216-y"
 created: "2026-09-18T04:12:00-04:00"
 updated: "2026-09-20T06:30:22-04:00"
 type: article

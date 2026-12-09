@@ -1,5 +1,6 @@
 ---
 title: "A framework for evaluation of large language models in essay assessment: Reliability, alignment, and causal reasoning"
+doi: "10.1016/j.caeai.2026.100565"
 created: "2026-09-01T09:45:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

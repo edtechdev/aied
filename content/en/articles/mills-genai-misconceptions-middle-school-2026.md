@@ -6,6 +6,7 @@ type: article
 published: "2026-12-01"
 authors: ["Kathy A. Mills", "Renee Morrison"]
 venue: "Journal of Research on Technology in Education"
+doi: "10.1080/15391523.2026.2761387"
 foundations: [ai-literacy, misconceptions, information-and-media-literacy]
 pedagogy: [metaphors-and-analogies]
 technology: [generative-ai, llm]

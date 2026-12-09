@@ -1,5 +1,6 @@
 ---
 title: "Efficiency at what cost? Salvaging constructive alignment from the GenAI hype"
+doi: "10.14742/ajet.11466"
 created: "2026-09-14T05:10:00-04:00"
 updated: "2026-09-19T10:40:23-04:00"
 type: article

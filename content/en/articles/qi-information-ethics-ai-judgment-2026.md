@@ -12,6 +12,7 @@ level: [higher ed]
 audience: [instructors, administrators, researchers]
 sources: ['raw/papers/qi-information-ethics-ai-judgment-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2022209"
+doi: "10.3389/fpsyg.2026.2022209"
 confidence: high
 page_kind: [evaluation]
 contributors: [editor]

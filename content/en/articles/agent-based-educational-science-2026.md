@@ -1,5 +1,6 @@
 ---
 title: "Toward agent-based educational science: Rethinking educational research in the age of AI"
+doi: "10.1007/s10648-026-10209-5"
 created: "2026-09-18T12:35:00-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

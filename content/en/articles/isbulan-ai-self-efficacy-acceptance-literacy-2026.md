@@ -6,6 +6,7 @@ updated: "2026-11-03T10:40:00-05:00"
 type: article
 sources: ['raw/papers/isbulan-ai-self-efficacy-acceptance-literacy-2026.md']
 source_url: "https://doi.org/10.1057/s41599-026-09615-5"
+doi: "10.1057/s41599-026-09615-5"
 confidence: high
 page_kind: [evaluation]
 research_method: [survey]

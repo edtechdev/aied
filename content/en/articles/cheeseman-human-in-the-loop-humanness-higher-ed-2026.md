@@ -7,6 +7,7 @@ authors: ["Cheeseman, V. H.", "Ndorley, J. S.", "Cai, B."]
 published: "2026-11-13"
 venue: "Frontiers in Education"
 source_url: https://doi.org/10.3389/feduc.2026.2000245
+doi: "10.3389/feduc.2026.2000245"
 sources: ['raw/papers/cheeseman-human-in-the-loop-humanness-higher-ed-2026.md']
 source_depth: full text
 confidence: medium

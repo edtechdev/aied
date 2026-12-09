@@ -11,6 +11,7 @@ level: [undergraduate, higher ed]
 audience: [instructors, curriculum designers, software developers]
 sources: ['raw/papers/tseng-ai4design-digital-system-design-2026.md']
 source_url: "https://osf.io/preprints/edarxiv/mqknj_v1/"
+doi: "10.35542/osf.io/mqknj_v1"
 source_depth: full text
 confidence: high
 contributors: [editor]

@@ -4,6 +4,7 @@ created: "2026-11-27T05:37:00-05:00"
 updated: "2026-11-27T05:37:00-05:00"
 type: article
 published: "2026-07-09"
+doi: "10.3389/feduc.2026.1851969"
 sources: ['raw/papers/orsava-undergraduate-ai-use-mapping-2026.md']
 confidence: low
 evidence_context: educational

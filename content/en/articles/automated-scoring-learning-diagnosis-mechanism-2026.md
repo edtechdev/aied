@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/automated-scoring-learning-diagnosis-mechanism-2026.md']
 confidence: high
 published: "2026"
+doi: "10.3389/fpsyg.2026.1905455"
 page_kind: [evaluation]
 research_method: [quasi-experiment, process-outcome modeling]
 discipline: [language learning, writing education]

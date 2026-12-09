@@ -1,5 +1,6 @@
 ---
 title: "Clarifying the conceptual landscape in AI literacy measurement: A large language model based approach"
+doi: "10.31234/osf.io/hz4ak_v2"
 created: "2026-09-18T12:05:00-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

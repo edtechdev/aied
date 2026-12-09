@@ -1,5 +1,6 @@
 ---
 title: "The nature of science in the age of generative artificial intelligence: Epistemic authority, materiality, and a synergetic response"
+doi: "10.29333/ejmste/19481"
 created: "2026-10-05T09:50:49-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Owning what one did not make: psychological ownership, agency, and the authorship legitimation deficit in human–AI co-creation"
+doi: "10.3389/fpsyg.2026.1928186"
 created: "2026-11-04T14:09:25-05:00"
 updated: "2026-11-04T16:20:00-05:00"
 type: article

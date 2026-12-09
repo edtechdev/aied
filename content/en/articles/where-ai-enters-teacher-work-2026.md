@@ -1,5 +1,6 @@
 ---
 title: Where Artificial Intelligence Enters Teacher Work
+doi: "10.35542/osf.io/a39rp_v1"
 created: "2026-09-21T09:24:09-04:00"
 updated: "2026-09-21T09:24:09-04:00"
 type: article

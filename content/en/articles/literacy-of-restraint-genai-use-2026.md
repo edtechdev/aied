@@ -7,6 +7,7 @@ authors: ["McTaggart, V."]
 published: "2026-12-06"
 venue: "EdArXiv preprint"
 source_url: "https://doi.org/10.35542/osf.io/bj546_v1"
+doi: "10.35542/osf.io/bj546_v1"
 foundations: [ai-literacy, agency, critical-thinking]
 pedagogy: [self-regulated-learning, metacognition, desirable-difficulties]
 technology: [generative-ai]

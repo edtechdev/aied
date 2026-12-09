@@ -1,5 +1,6 @@
 ---
 title: "Navigating the moral panic: encouraging appropriate use of GenAI in the classroom rather than condemning innovation as disruption"
+doi: "10.1080/02602938.2026.2686727"
 created: "2026-07-19T04:33:04-04:00"
 updated: "2026-09-20T03:44:50-04:00"
 type: article

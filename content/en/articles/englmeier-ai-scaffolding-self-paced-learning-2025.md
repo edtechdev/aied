@@ -5,6 +5,7 @@ updated: "2026-10-31T14:20:00-04:00"
 type: article
 published: "2025"
 source_url: https://doi.org/10.54941/ahfe1006774
+doi: "10.54941/ahfe1006774"
 sources: ['raw/papers/englmeier-ai-scaffolding-self-paced-learning-2025.md']
 confidence: medium
 page_kind: [framework, evaluation]

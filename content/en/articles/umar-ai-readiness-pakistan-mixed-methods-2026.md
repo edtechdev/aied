@@ -6,6 +6,7 @@ published: "2026-11-25"
 type: article
 authors: ["Hazrat Umar", "Jian Li"]
 venue: "Education Sciences, 16(12), 2024"
+doi: "10.3390/educsci16122024"
 evidence_context: educational
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, motivation, student-ai-interaction]

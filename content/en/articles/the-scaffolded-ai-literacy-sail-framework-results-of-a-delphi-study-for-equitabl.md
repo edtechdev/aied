@@ -1,5 +1,6 @@
 ---
 title: "The Scaffolded AI literacy (SAIL) framework: Results of a Delphi study for equitable AI literacy framework design in education"
+doi: "10.1016/j.caeai.2026.100584"
 created: "2026-08-10T17:08:30-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

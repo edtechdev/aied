@@ -4,6 +4,7 @@ created: "2026-09-29T20:05:00-04:00"
 updated: "2026-09-29T20:05:00-04:00"
 type: article
 published: "2026-05-06"
+doi: "10.19173/irrodl.v27i2.9140"
 sources: ['raw/papers/sung-ai-literacy-unplugged-ml-k12-pd-2026.md']
 confidence: medium
 page_kind: [evaluation]

@@ -1,5 +1,6 @@
 ---
 title: "Fostering machine learning literacy in senior primary education: Evaluating a structured pedagogical course design"
+doi: "10.1016/j.caeai.2026.100631"
 created: "2026-06-03T04:33:04-04:00"
 updated: "2026-09-17T02:26:00-04:00"
 type: article

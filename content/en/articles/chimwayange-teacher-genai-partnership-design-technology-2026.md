@@ -7,6 +7,7 @@ authors: ["Chimwayange, C."]
 published: "2026"
 venue: "Proceedings of ASCILITE 2026"
 source_url: "https://doi.org/10.65106/apubs.2026.3417"
+doi: "10.65106/apubs.2026.3417"
 sources: ['raw/papers/chimwayange-teacher-genai-partnership-design-technology-2026.md']
 source_depth: full text
 confidence: medium

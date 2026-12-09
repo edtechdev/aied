@@ -9,6 +9,7 @@ research_method: [experiment]
 audience: [researchers, instructors]
 sources: ['raw/papers/liptrot-educators-ai-app-choices-2026.md']
 source_url: "https://doi.org/10.1016/j.chb.2026.109219"
+doi: "10.1016/j.chb.2026.109219"
 source_depth: full text
 confidence: high
 foundations: [ai-literacy, teacher-role]

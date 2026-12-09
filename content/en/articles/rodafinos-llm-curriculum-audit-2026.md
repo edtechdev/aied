@@ -7,6 +7,7 @@ authors: ["Rodafinos, A."]
 published: "2026-09-10"
 venue: "Open Scholarship of Teaching and Learning"
 source_url: https://doi.org/10.56230/osotl.177
+doi: "10.56230/osotl.177"
 foundations: [curriculum-design, human-ai-collaboration]
 pedagogy: [scaffolding, self-regulated-learning]
 technology: [generative-ai, llm, prompt-engineering]

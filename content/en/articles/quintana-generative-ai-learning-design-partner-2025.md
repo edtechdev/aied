@@ -1,5 +1,6 @@
 ---
 title: "Generative AI as a Learning Design Partner: Building a Three-Course MOOC Series"
+doi: "10.14434/ijdl.v16i2.42086"
 created: "2026-11-14T21:35:00-05:00"
 updated: "2026-11-14T21:35:00-05:00"
 type: article

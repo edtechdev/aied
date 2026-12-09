@@ -11,6 +11,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, researchers, instructional designers]
 sources: ['raw/papers/liu-teaching-analytics-dashboard-2026.md']
 source_url: "https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.70098"
+doi: "10.1111/bjet.70098"
 source_depth: full text
 confidence: high
 contributors: [editor]

@@ -4,6 +4,7 @@ created: "2026-11-26T09:18:38-05:00"
 updated: "2026-11-26T09:48:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/feduc.2026.1946408"
 sources: ['raw/papers/navarro-rubio-national-ai-strategies-critical-literacy-2026.md']
 confidence: medium
 evidence_context: educational

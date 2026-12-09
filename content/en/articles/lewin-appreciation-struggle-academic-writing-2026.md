@@ -5,6 +5,7 @@ updated: "2026-11-23T11:30:00-05:00"
 type: article
 authors: ["Jennifer Lewin", "Roseanne Kheir Farraj"]
 venue: "Computers and Education Open"
+doi: "10.1016/j.caeo.2026.100435"
 published: "2026-11-15"
 evidence_context: educational
 foundations: [ai-literacy, learner-identity, agency, academic-integrity, human-ai-collaboration]

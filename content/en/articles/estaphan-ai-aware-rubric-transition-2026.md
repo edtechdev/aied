@@ -4,6 +4,7 @@ created: "2026-11-27T05:49:00-05:00"
 updated: "2026-11-27T05:49:00-05:00"
 type: article
 published: "2026-07-21"
+doi: "10.3389/feduc.2026.1885050"
 sources: ['raw/papers/estaphan-ai-aware-rubric-transition-2026.md']
 confidence: low
 evidence_context: educational

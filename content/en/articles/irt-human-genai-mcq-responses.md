@@ -1,5 +1,6 @@
 ---
 title: "Applying psychometric methods to distinguish between human and generative AI responses to multiple-choice assessments"
+doi: "10.1016/j.caeai.2026.100668"
 created: "2026-08-23T08:07:04-04:00"
 updated: "2026-10-04T10:40:37-04:00"
 type: article

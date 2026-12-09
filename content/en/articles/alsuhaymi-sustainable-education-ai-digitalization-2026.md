@@ -1,5 +1,6 @@
 ---
 title: "Sustainable Education in the Age of Artificial Intelligence and Digitalization: A Value-Critical Approach"
+doi: "10.3390/su18031257"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

@@ -11,6 +11,7 @@ audience: [policymakers, administrators]
 page_kind: [framework]
 sources: ['raw/papers/deimann-rethinking-openness-ai-2026.md']
 source_url: "https://doi.org/10.5334/jime.1050"
+doi: "10.5334/jime.1050"
 confidence: high
 contributors: [editor]
 ai_assist:

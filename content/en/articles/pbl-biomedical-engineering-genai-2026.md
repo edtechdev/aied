@@ -1,5 +1,6 @@
 ---
 title: "Advancing problem-based learning in biomedical engineering in the era of generative AI"
+doi: "10.1109/TE.2026.3658007"
 created: "2026-08-20T06:50:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

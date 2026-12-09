@@ -19,6 +19,7 @@ confidence: high
 evidence_context: educational
 source_depth: full text
 source_url: "https://doi.org/10.1103/xrw4-t58t"
+doi: "10.1103/xrw4-t58t"
 contributors: [editor]
 ai_assist:
   - model: meituan/longcat-2.5:free

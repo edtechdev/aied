@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3390_bs16101762.md']
 confidence: high
 published: "2026"
+doi: "10.3390/bs16101762"
 page_kind: [evaluation]
 research_method: [latent profile analysis, survey, secondary analysis]
 level: [secondary]

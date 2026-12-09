@@ -12,6 +12,7 @@ audience: [instructors, administrators, researchers]
 page_kind: [framework]
 sources: ['raw/papers/lasekan-making-learning-visible-genai-assessment-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2022639"
+doi: "10.3389/fpsyg.2026.2022639"
 source_depth: full text
 confidence: medium
 evidence_context: educational

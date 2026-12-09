@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3390_bs16091626.md']
 confidence: high
 published: "2026"
+doi: "10.3390/bs16091626"
 page_kind: [evaluation]
 research_method: [case study, interviews, thematic analysis]
 discipline: [stem education, math education, engineering education, music education, arts education]

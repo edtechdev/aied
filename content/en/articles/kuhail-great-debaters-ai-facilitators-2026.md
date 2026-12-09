@@ -4,6 +4,7 @@ created: "2026-09-25T21:11:56-04:00"
 updated: "2026-09-25T21:52:24-04:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70319"
 foundations: [human-ai-collaboration, teacher-role]
 pedagogy: [collaborative-learning, student-engagement]
 technology: [conversational-ai, llm]

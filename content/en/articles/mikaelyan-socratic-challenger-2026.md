@@ -4,6 +4,7 @@ created: "2026-11-26T13:15:00-05:00"
 updated: "2026-11-26T13:15:00-05:00"
 type: article
 published: "2026-08-18"
+doi: "10.3389/feduc.2026.1913451"
 sources: ['raw/papers/mikaelyan-socratic-challenger-2026.md']
 confidence: low
 evidence_context: educational

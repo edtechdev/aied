@@ -18,6 +18,7 @@ methods: [rct, quantitative-research]
 confidence: high
 sources: ['raw/papers/lim-llm-summaries-teachers-rct-2026.md']
 source_url: "https://doi.org/10.1145/3774398.3811606"
+doi: "10.1145/3774398.3811606"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

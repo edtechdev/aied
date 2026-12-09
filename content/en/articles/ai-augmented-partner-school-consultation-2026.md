@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence as an augmented partner in school consultation: Applications across the problem-solving process"
+doi: "10.1080/10474412.2026.2704776"
 created: "2026-09-18T14:40:00-04:00"
 updated: "2026-09-19T07:16:01-04:00"
 type: article

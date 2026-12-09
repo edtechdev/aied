@@ -1,5 +1,6 @@
 ---
 title: "Between perceived competence and artificial intelligence: academic self-efficacy profiles in university students with motor disabilities"
+doi: "10.3389/feduc.2026.1956192"
 created: "2026-09-23T12:30:00-04:00"
 updated: "2026-09-23T13:15:00-04:00"
 type: article

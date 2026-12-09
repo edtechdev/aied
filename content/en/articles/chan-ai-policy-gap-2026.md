@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [policymakers, administrators, researchers]
 sources: ['raw/papers/chan-ai-policy-gap-2026.md']
 source_url: "https://doi.org/10.1186/s41239-026-00637-2"
+doi: "10.1186/s41239-026-00637-2"
 source_depth: full text
 confidence: high
 contributors: [editor]

@@ -1,5 +1,6 @@
 ---
 title: "Exploring basic school leaders' AI readiness: The role of professional development"
+doi: "10.1016/j.caeo.2026.100409"
 created: "2026-09-20T09:23:31-04:00"
 updated: "2026-09-20T09:23:31-04:00"
 type: article

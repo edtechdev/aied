@@ -1,5 +1,6 @@
 ---
 title: "Exploring AI perceptions in education: unveiling the role of student and teacher motivation and self-efficacy"
+doi: "10.1016/j.caeo.2026.100346"
 created: "2026-08-16T10:55:19-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Integrating AI in Online Learning in Higher Education: A Literature Review"
+doi: "10.1615/IntJInnovOnlineEdu.2026060433"
 created: "2026-09-05T14:00:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

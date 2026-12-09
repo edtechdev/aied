@@ -15,6 +15,7 @@ audience: [instructors, faculty developers, administrators]
 page_kind: [evaluation]
 sources: ['raw/papers/alshahrani-health-sciences-ai-use-2026.md']
 source_url: "https://doi.org/10.1186/s12909-026-10645-5"
+doi: "10.1186/s12909-026-10645-5"
 confidence: high
 contributors: [editor]
 ai_assist:

@@ -5,6 +5,7 @@ updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2025"
 source_url: https://doi.org/10.1016/j.nepr.2025.104330
+doi: "10.1016/j.nepr.2025.104330"
 sources: ['raw/papers/ghimire-nursing-students-ai-pedagogy-2025.md']
 confidence: medium
 page_kind: [synthesis]

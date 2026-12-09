@@ -5,6 +5,7 @@ updated: "2026-11-23T11:30:00-05:00"
 type: article
 authors: ["M. Birkenkrahe"]
 venue: "ICERI 2026 proceedings"
+doi: "10.21125/iceri.2026"
 evidence_context: educational
 foundations: [agentic-ai, computational-thinking, learning-design]
 pedagogy: [project-based-learning, experiential-learning, scaffolding]

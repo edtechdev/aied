@@ -6,6 +6,7 @@ updated: "2026-11-05T09:20:00-05:00"
 type: article
 sources: ['raw/papers/qiu-ai-literacy-employability-career-boundaries-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1974803"
+doi: "10.3389/fpsyg.2026.1974803"
 confidence: medium
 page_kind: [evaluation]
 research_method: [survey]

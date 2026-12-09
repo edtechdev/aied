@@ -1,5 +1,6 @@
 ---
 title: "From fear to innovation: A case study of transformative faculty development for ethical AI integration in higher education"
+doi: "10.1007/s40979-026-00225-x"
 created: "2026-09-18T10:15:00-04:00"
 updated: "2026-09-19T02:35:00-04:00"
 type: article

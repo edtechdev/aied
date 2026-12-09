@@ -4,6 +4,7 @@ created: "2026-11-27T01:34:00-05:00"
 updated: "2026-11-27T01:34:00-05:00"
 type: article
 published: "2026-08-17"
+doi: "10.3389/feduc.2026.1896839"
 sources: ['raw/papers/adenuga-rag-pedagogical-ai-2026.md']
 confidence: low
 evidence_context: educational

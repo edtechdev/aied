@@ -8,6 +8,7 @@ technology: [generative-ai, adaptive-learning]
 ethics: [equity-in-ai-education]
 sources: ['raw/papers/pliogou-algorithmic-sociality-intercultural-competence-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1906935"
+doi: "10.3389/fpsyg.2026.1906935"
 source_depth: full text
 confidence: medium
 evidence_context: educational

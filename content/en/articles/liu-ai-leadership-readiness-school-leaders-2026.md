@@ -6,6 +6,7 @@ published: "2026-11-20"
 type: article
 authors: ["Yang Liu", "Kozhamkulova Nazgul Seifullinqyzy"]
 venue: "Frontiers in Psychology"
+doi: "10.3389/fpsyg.2026.1973288"
 evidence_context: educational
 foundations: [teacher-role, educational-development, ai-literacy]
 pedagogy: [professional-training, self-efficacy]

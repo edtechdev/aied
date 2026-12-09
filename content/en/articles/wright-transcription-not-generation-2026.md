@@ -1,5 +1,6 @@
 ---
 title: "Transcription is not generation: Distinguishing non-generative AI tool use from academic misconduct in higher education assessment"
+doi: "10.1007/s40979-026-00234-w"
 created: "2026-09-18T04:13:24-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article
@@ -53,12 +54,11 @@ The accessibility case runs alongside it. Students with conditions affecting fin
 ## What this means for practice
 The recommendations are normative proposals, not tested interventions, and each follows from an earlier step in the argument.
 
-1. Define "generative AI use" by reference to function, not platform identity, so non-generative use is not captured by definitional accident.
+1. Define "generative AI use" by reference to function, not platform identity, so non-generative use is not captured by definitional accident, and acknowledge that multi-functional platforms can serve non-generative purposes.
 2. Distinguish content generation (Category A) from format conversion (Category C) explicitly, and give decision-makers direction on the gray zone rather than leaving the boundary to be drawn ad hoc.
-3. Acknowledge that multi-functional platforms can be used for non-generative purposes.
-4. Adopt the four operational criteria as the structured pathway for borderline cases, since without them the function-not-platform principle is procedurally unusable.
-5. Address the [[accessibility|accessibility]] dimension openly, including where AI transcription replaces discontinued assistive software.
-6. Require decision-makers to engage with contemporaneous evidence on its merits when handwritten originals, logs and prompt histories are available.
+3. Adopt the four operational criteria as the structured pathway for borderline cases, since without them the function-not-platform principle is procedurally unusable.
+4. Address the [[accessibility|accessibility]] dimension openly, including where AI transcription replaces discontinued assistive software.
+5. Require decision-makers to engage with contemporaneous evidence on its merits when handwritten originals, logs and prompt histories are available.
 
 A historical parallel is offered for the drafting problem rather than the outcome. Handheld calculators entered US classrooms in the mid-1970s under platform-level bans that did not distinguish arithmetic from graphing or symbolic computation; those bans proved unworkable and were replaced by functional specification of what was permitted. Generative AI overlaps with the intellectual operations [[assessment|assessments]] exist to test in a way the calculator never did, so the paper treats the precedent as supporting the drafting claim only.
 

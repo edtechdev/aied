@@ -1,5 +1,6 @@
 ---
 title: "The StudyChat Dataset: Analyzing Student Dialogues With ChatGPT in an Artificial Intelligence Course"
+doi: "10.48550/arXiv.2503.07928"
 created: "2026-08-16T18:05:58-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

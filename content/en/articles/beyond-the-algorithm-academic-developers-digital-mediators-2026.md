@@ -1,5 +1,6 @@
 ---
 title: "Beyond the algorithm: academic developers as digital mediators in Global South higher education"
+doi: "10.1080/1360144X.2026.2726310"
 created: "2026-09-18T11:12:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article

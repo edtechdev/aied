@@ -9,6 +9,7 @@ research_method: [position paper]
 audience: [researchers, instructors]
 sources: ['raw/papers/bennett-ctam-curriculum-readiness-2026.md']
 source_url: "https://doi.org/10.63808/acde.v2i4.391"
+doi: "10.63808/acde.v2i4.391"
 source_depth: full text
 confidence: high
 foundations: [ai-literacy, curriculum-design, academic-integrity]

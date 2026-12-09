@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3390_bs16081393.md']
 confidence: high
 published: "2026"
+doi: "10.3390/bs16081393"
 page_kind: [framework]
 research_method: [position paper]
 discipline: [learning sciences]

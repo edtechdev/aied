@@ -1,5 +1,6 @@
 ---
 title: "Learning by Making With Generative AI: A Faculty Development Design Case"
+doi: "10.14434/ijdl.v17i1.41648"
 created: "2026-11-14T21:27:00-05:00"
 updated: "2026-11-14T21:27:00-05:00"
 type: article

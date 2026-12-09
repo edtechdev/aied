@@ -1,5 +1,6 @@
 ---
 title: "Outcome-based knowledge tracing with affinity mapping and memory augmented outcome impact"
+doi: "10.1016/j.ijaied.2026.100006"
 created: "2026-09-03T13:40:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

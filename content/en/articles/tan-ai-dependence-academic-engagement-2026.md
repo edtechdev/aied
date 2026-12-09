@@ -9,6 +9,7 @@ methods: [longitudinal-research]
 foundations: [cognitive-offloading]
 sources: ['raw/papers/tan-ai-dependence-academic-engagement-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1870626"
+doi: "10.3389/fpsyg.2026.1870626"
 source_depth: full text
 confidence: medium
 evidence_context: educational

@@ -1,5 +1,6 @@
 ---
 title: "Control vs. Agency: Exploring the History of AI in Education"
+doi: "10.1007/s11528-025-01064-2"
 created: "2026-08-23T13:00:00-04:00"
 updated: "2026-09-19T10:40:23-04:00"
 type: article

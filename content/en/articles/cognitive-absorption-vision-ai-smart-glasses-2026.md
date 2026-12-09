@@ -7,6 +7,7 @@ authors: ["Zhao, F.", "Gui, Y."]
 published: "2026-12-04"
 venue: "Education Sciences"
 source_url: "https://doi.org/10.3390/educsci16122086"
+doi: "10.3390/educsci16122086"
 pedagogy: [motivation, self-determination-theory, student-experience, situated-learning]
 technology: [virtual-and-augmented-reality, multimodal, ai-technologies]
 assessment: [self-report-measures]

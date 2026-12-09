@@ -7,6 +7,7 @@ authors: ["Hughes, C.", "Saini, A. K.", "Cope, B.", "Kalantzis, M."]
 published: "2026-11-14"
 venue: "Journal of University Teaching & Learning Practice"
 source_url: https://doi.org/10.53761/9vprqq24
+doi: "10.53761/9vprqq24"
 sources: ['raw/papers/hughes-rag-ai-feedback-implementation-2026.md']
 source_depth: full text
 confidence: medium

@@ -1,5 +1,6 @@
 ---
 title: "AI-supported problem-based learning for enhancing computational thinking"
+doi: "10.1016/j.chbah.2026.100263"
 created: "2026-08-20T06:50:00-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

@@ -9,6 +9,7 @@ research_method: [experiment]
 audience: [researchers, instructors]
 sources: ['raw/papers/henze-data-analysis-motivation-stress-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1719670"
+doi: "10.3389/feduc.2026.1719670"
 source_depth: full text
 confidence: high
 foundations: [ai-literacy]

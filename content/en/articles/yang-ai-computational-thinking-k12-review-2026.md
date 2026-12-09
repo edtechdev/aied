@@ -4,6 +4,7 @@ created: "2026-11-27T12:00:00-05:00"
 updated: "2026-11-27T14:10:00-05:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70365"
 sources: ['raw/papers/yang-ai-computational-thinking-k12-review-2026.md']
 confidence: low
 evidence_context: educational

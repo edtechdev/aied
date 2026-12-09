@@ -4,6 +4,7 @@ created: "2026-11-11T15:51:59-05:00"
 updated: "2026-11-14T10:00:00-05:00"
 type: article
 published: "2026"
+doi: "10.1177/09567976261427747"
 evidence_context: non_educational
 sources: ['raw/papers/folk-dunn-chatbot-companionship-loneliness-2026.md']
 confidence: high

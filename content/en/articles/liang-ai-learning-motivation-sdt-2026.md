@@ -1,5 +1,6 @@
 ---
 title: "From disengaged to self-determined: a latent transition analysis of students' AI learning motivation"
+doi: "10.1007/s10639-026-13998-y"
 created: "2026-08-25T12:20:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

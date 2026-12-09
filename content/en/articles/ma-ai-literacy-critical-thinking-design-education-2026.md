@@ -4,6 +4,7 @@ created: "2026-12-01T12:31:22-05:00"
 updated: "2026-12-01T12:31:22-05:00"
 type: article
 published: "2026"
+doi: "10.1057/s41599-026-09808-y"
 sources: ['raw/papers/ma-ai-literacy-critical-thinking-design-education-2026.md']
 confidence: low
 evidence_context: educational

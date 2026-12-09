@@ -1,5 +1,6 @@
 ---
 title: "Developing Effective GenAI Users: The Missing Motivational System and Why It Matters for Equity"
+doi: "10.31234/osf.io/uxh89_v2"
 created: "2026-09-18T15:50:00-04:00"
 updated: "2026-09-19T10:43:18-04:00"
 type: article

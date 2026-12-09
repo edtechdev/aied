@@ -7,6 +7,7 @@ authors: ["Amihere, A.", "Fute, A. Z."]
 published: "2026-12-08"
 venue: "Discover Education, 5, 1463"
 source_url: "https://doi.org/10.1007/s44217-026-02555-x"
+doi: "10.1007/s44217-026-02555-x"
 foundations: [academic-integrity, ai-literacy, critical-thinking]
 pedagogy: [student-engagement]
 technology: [generative-ai, machine-learning, personalized-learning]

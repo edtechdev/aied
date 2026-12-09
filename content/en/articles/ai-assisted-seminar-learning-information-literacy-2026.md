@@ -1,5 +1,6 @@
 ---
 title: "Developing an AI-Assisted Seminar-Based Learning Platform With Embedded Librarian Support: Enhancing Information Literacy of Engineering Research Teams"
+doi: "10.1002/cae.70268"
 created: "2026-09-20T11:39:21-04:00"
 updated: "2026-09-20T11:39:21-04:00"
 type: article

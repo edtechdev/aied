@@ -9,6 +9,7 @@ evidence_context: educational
 audience: [researchers, instructors, curriculum designers]
 sources: ['raw/papers/saranya-pedagogical-practices-genai-learning-theories-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1947867"
+doi: "10.3389/feduc.2026.1947867"
 source_depth: full text
 confidence: high
 contributors: [editor]

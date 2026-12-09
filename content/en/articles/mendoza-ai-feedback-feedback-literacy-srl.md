@@ -1,5 +1,6 @@
 ---
 title: "Making sense of AI feedback: how students' feedback literacy moderates the link between ChatGPT acceptance and self-regulated learning"
+doi: "10.1080/01443410.2026.2641521"
 created: "2026-08-15T19:02:13-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

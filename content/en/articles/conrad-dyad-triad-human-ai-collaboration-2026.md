@@ -7,6 +7,7 @@ authors: ["Conrad, M."]
 published: "2026"
 venue: "Frontiers in Education 11, 2009337"
 source_url: https://doi.org/10.3389/feduc.2026.2009337
+doi: "10.3389/feduc.2026.2009337"
 sources: ['raw/papers/conrad-dyad-triad-human-ai-collaboration-2026.md']
 source_depth: full text
 confidence: medium

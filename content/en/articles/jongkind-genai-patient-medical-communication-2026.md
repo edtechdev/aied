@@ -15,6 +15,7 @@ audience: [medical educators, instructors]
 page_kind: [evaluation]
 sources: ['raw/papers/jongkind-genai-patient-medical-communication-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1933319"
+doi: "10.3389/feduc.2026.1933319"
 confidence: high
 contributors: [editor]
 ai_assist:

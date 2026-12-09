@@ -17,6 +17,7 @@ methods: [qualitative-research]
 confidence: high
 sources: ['raw/papers/preschool-genai-ai-literacy-storytelling-2026.md']
 source_url: "https://doi.org/10.1080/10494820.2026.2762001"
+doi: "10.1080/10494820.2026.2762001"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -19,6 +19,7 @@ confidence: medium
 evidence_context: educational
 source_depth: full text
 source_url: "https://doi.org/10.1007/s42438-026-00721-w"
+doi: "10.1007/s42438-026-00721-w"
 contributors: [editor]
 ai_assist:
   - model: meituan/longcat-2.5:free

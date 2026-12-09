@@ -11,6 +11,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, researchers, administrators]
 sources: ['raw/papers/yuan-ai-assisted-learning-engagement-performance-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1849243"
+doi: "10.3389/fpsyg.2026.1849243"
 source_depth: full text
 confidence: high
 contributors: [editor]

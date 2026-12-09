@@ -1,5 +1,6 @@
 ---
 title: "Anticipatory governance and leadership for AI implementation in higher education: A scoping review"
+doi: "10.1186/s41239-026-00616-7"
 created: "2026-08-23T14:00:00-04:00"
 updated: "2026-09-19T08:49:57-04:00"
 type: article

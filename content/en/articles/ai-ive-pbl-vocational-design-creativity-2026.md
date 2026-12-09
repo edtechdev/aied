@@ -1,5 +1,6 @@
 ---
 title: "Cultivating design creativity of vocational students: A model of project-based learning in AI-enabled immersive virtual environments"
+doi: "10.58459/rptel.2027.22029"
 created: "2026-09-16T00:58:00-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article

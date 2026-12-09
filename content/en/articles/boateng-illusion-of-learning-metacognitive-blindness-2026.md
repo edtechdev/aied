@@ -4,6 +4,7 @@ created: "2026-12-03T06:15:57-05:00"
 updated: "2026-12-03T06:15:57-05:00"
 type: article
 published: "2026"
+doi: "10.56557/jogress/2026/v20i411447"
 sources: ['raw/papers/boateng-illusion-of-learning-metacognitive-blindness-2026.md']
 confidence: low
 evidence_context: educational

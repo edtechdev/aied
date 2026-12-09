@@ -4,6 +4,7 @@ created: "2026-11-26T09:20:00-05:00"
 updated: "2026-11-26T09:20:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/feduc.2026.1903205"
 sources: ['raw/papers/almashour-algorithmic-fluency-illusion-l2-writing-2026.md']
 confidence: medium
 evidence_context: educational

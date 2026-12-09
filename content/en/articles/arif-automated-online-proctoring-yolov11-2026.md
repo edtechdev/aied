@@ -4,6 +4,7 @@ created: "2026-10-25T09:59:50-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article
 published: "2026"
+doi: "10.1016/j.caeai.2026.100688"
 page_kind: [evaluation]
 research_method: [system development]
 discipline: []

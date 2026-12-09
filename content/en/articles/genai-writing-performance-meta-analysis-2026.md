@@ -1,5 +1,6 @@
 ---
 title: "Effectiveness of GenAI in enhancing writing performance: a meta-analysis"
+doi: "10.1186/s40862-026-00444-2"
 created: "2026-09-25T11:42:38-04:00"
 updated: "2026-09-25T12:56:00-04:00"
 type: article

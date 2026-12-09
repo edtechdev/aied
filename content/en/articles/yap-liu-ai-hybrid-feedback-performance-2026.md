@@ -4,6 +4,7 @@ created: "2026-11-26T04:40:00-05:00"
 updated: "2026-11-26T04:40:00-05:00"
 type: article
 published: "2026"
+doi: "10.1016/j.caeai.2026.100698"
 sources: ['raw/papers/yap-liu-ai-hybrid-feedback-performance-2026.md']
 confidence: low
 evidence_context: educational

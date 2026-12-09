@@ -4,6 +4,7 @@ created: "2026-12-01T09:25:09-05:00"
 updated: "2026-12-01T09:25:09-05:00"
 type: article
 published: "2026"
+doi: "10.3389/feduc.2026.2002860"
 sources: ['raw/papers/orynbekova-llm-mcq-kazakh-evaluation-2026.md']
 confidence: medium
 evidence_context: educational

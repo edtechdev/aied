@@ -7,6 +7,7 @@ authors: ["Wang, A.", "Wang, J."]
 published: "2026"
 venue: "Developing Academic Practice, April 2026"
 source_url: https://doi.org/10.3828/dap.2026.14
+doi: "10.3828/dap.2026.14"
 sources: ['raw/papers/wang-wang-ai-generated-rubrics-eap-assessments-2026.md']
 source_depth: full text
 confidence: high

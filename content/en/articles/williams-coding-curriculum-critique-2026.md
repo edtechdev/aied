@@ -8,6 +8,7 @@ authors: ["Williams, F. W.", "Prishtina, N. K."]
 published: "2026-01-09"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41129
+doi: "10.14434/jotlt.v12i1.41129"
 foundations: [curriculum-design, learning-design, theories-and-frameworks]
 pedagogy: [professional-training]
 technology: [generative-ai, adaptive-learning, personalized-learning]

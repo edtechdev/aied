@@ -9,6 +9,7 @@ research_method: [survey]
 audience: [researchers, instructors]
 sources: ['raw/papers/liu-ai-feedback-motivational-pathways-2026.md']
 source_url: "https://doi.org/10.1016/j.caeai.2026.100691"
+doi: "10.1016/j.caeai.2026.100691"
 source_depth: full text
 confidence: high
 foundations: []

@@ -7,6 +7,7 @@ authors: ["Gao, Y.", "Quan, Q."]
 published: "2026"
 venue: "Behavioral Sciences, 16(11), 2137"
 source_url: "https://doi.org/10.3390/bs16112137"
+doi: "10.3390/bs16112137"
 technology: [generative-ai, llm]
 methods: [quantitative-research]
 level: [higher ed]

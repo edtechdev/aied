@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/ai-emotional-alerts-teachers-mathematics-classroom-2026.md']
 confidence: high
 published: "2026"
+doi: "10.1007/s11858-026-01810-7"
 page_kind: [evaluation]
 research_method: [case study]
 discipline: [math education]

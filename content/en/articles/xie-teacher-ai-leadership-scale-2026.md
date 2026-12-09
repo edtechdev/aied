@@ -15,6 +15,7 @@ page_kind: [evaluation]
 evidence_context: educational
 sources: ['raw/papers/xie-teacher-ai-leadership-scale-2026.md']
 source_url: "https://doi.org/10.21203/rs.3.rs-11208358/v1"
+doi: "10.21203/rs.3.rs-11208358/v1"
 confidence: medium
 contributors: [editor]
 ai_assist:

@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.1007_s42438-026-00697-7.md']
 confidence: high
 published: "2026"
+doi: "10.1007/s42438-026-00697-7"
 page_kind: [framework]
 research_method: [literature review]
 discipline: [learning sciences]

@@ -4,6 +4,7 @@ created: "2026-12-02T09:17:35-05:00"
 updated: "2026-12-02T09:17:35-05:00"
 type: article
 published: "2026"
+doi: "10.1186/s40561-026-00479-5"
 sources: ['raw/papers/samat-dq-friend-chatbot-digital-intelligence-primary-2026.md']
 confidence: medium
 evidence_context: educational

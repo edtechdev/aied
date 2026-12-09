@@ -7,6 +7,7 @@ authors: ["Chen, Y.", "Leung, J. S. C."]
 published: "2026"
 venue: "Disciplinary and Interdisciplinary Science Education Research, 8:33"
 source_url: https://doi.org/10.1186/s43031-026-00181-z
+doi: "10.1186/s43031-026-00181-z"
 sources: ['raw/papers/chen-leung-ai-ssi-intellectual-humility-2026.md']
 source_depth: full text
 confidence: high

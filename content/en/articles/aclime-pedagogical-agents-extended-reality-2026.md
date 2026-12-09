@@ -1,5 +1,6 @@
 ---
 title: "Learning with pedagogical agents in extended reality: A conceptual research-based framework of agent-centered learning in immersive media environments (ACLIME)"
+doi: "10.31234/osf.io/e6smh_v1"
 created: "2026-09-18T12:35:00-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article

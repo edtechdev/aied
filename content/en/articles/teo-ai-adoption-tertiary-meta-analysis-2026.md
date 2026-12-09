@@ -1,5 +1,6 @@
 ---
 title: "Factors associated with students' adoption of artificial intelligence technology in tertiary education: A meta-analytic review"
+doi: "10.1016/j.edurev.2026.100804"
 created: "2026-08-24T12:33:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

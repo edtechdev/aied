@@ -1,5 +1,6 @@
 ---
 title: "Revisiting the Hint Button: Consistent Negative Associations Between Unproductive Hint Use and Learning Outcomes in Intelligent Tutoring Systems"
+doi: "10.1145/3785022.3785040"
 created: "2026-08-06T04:33:04-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article

@@ -4,6 +4,7 @@ created: "2026-11-30T09:15:00-05:00"
 updated: "2026-11-30T09:39:18-05:00"
 type: article
 published: "2026"
+doi: "10.1007/s44217-026-02389-7"
 sources: ['raw/papers/ornek-math-science-teachers-ai-tam-bahrain-2026.md']
 confidence: high
 evidence_context: educational

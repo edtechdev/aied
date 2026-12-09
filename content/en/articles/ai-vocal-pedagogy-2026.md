@@ -1,5 +1,6 @@
 ---
 title: "Beyond output metrics: Reframing AI-assisted vocal pedagogy through human learning and educational value"
+doi: "10.3389/fpsyg.2026.1844841"
 created: "2026-08-13T05:23:56-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Exploring Organisational Drivers and Innovation Attributes of Artificial Intelligence Adoption in Higher Education"
+doi: "10.53761/fskfah39"
 created: "2026-08-20T08:20:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

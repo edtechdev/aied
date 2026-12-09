@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Dongxing Yu"]
 venue: "Frontiers in Education, 11"
+doi: "10.3389/feduc.2026.2016555"
 evidence_context: educational
 foundations: [cognitive-offloading, ai-education, theories-and-frameworks]
 pedagogy: [cognitive-psychology]

@@ -4,6 +4,7 @@ created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T14:30:00-05:00"
 type: article
 published: "2026-11-01"
+doi: "10.3390/bs16112038"
 sources: ['raw/papers/chen-ai-literacy-historical-inquiry-2026.md']
 confidence: low
 evidence_context: educational

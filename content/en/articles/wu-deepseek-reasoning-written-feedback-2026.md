@@ -7,6 +7,7 @@ authors: ["Wu, C.", "Li, A. W.", "Moorhouse, B. L."]
 published: "2026-06-02"
 venue: "Assessing Writing"
 source_url: https://doi.org/10.1016/j.asw.2026.101077
+doi: "10.1016/j.asw.2026.101077"
 foundations: [ai-education, critical-thinking, learner-identity, limitations-in-aied-research]
 pedagogy: [metacognition, scaffolding, self-efficacy, student-ai-interaction]
 technology: [generative-ai, llm, open-source, prompt-engineering]

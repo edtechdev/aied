@@ -11,6 +11,7 @@ level: [higher ed]
 audience: [faculty developers, researchers, administrators]
 sources: ['raw/papers/early-childhood-teacher-digital-media-literacy-bibliometric-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1986795"
+doi: "10.3389/feduc.2026.1986795"
 source_depth: full text
 confidence: medium
 contributors: [editor]

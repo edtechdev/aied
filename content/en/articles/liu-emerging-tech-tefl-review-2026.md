@@ -1,5 +1,6 @@
 ---
 title: "A systematic review of emerging technology applications for teaching English as a foreign language across different educational levels"
+doi: "10.1016/j.edurev.2026.100795"
 created: "2026-08-24T12:36:00-04:00"
 updated: "2026-09-19T08:49:57-04:00"
 type: article

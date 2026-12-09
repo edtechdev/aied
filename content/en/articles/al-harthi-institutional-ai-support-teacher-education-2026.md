@@ -6,6 +6,7 @@ published: "2026-11-20"
 type: article
 authors: ["Khalsa Salim Hamad Al-Harthi", "Yasser F. Hendawy Al-Mahdy", "Muna Khamis Al-Alawi", "Fayrouz Ramadan Elwakil"]
 venue: "Frontiers in Education"
+doi: "10.3389/feduc.2026.1944932"
 evidence_context: educational
 foundations: [ai-literacy, teacher-role, educational-development]
 pedagogy: [self-efficacy]

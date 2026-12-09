@@ -7,6 +7,7 @@ authors: ["Bakharia, A.", "Corrin, L."]
 published: "2026"
 venue: "Proceedings of ASCILITE 2026"
 source_url: https://doi.org/10.65106/apubs.2026.3335
+doi: "10.65106/apubs.2026.3335"
 sources: ['raw/papers/bakharia-hidden-inference-agentic-dashboards-2026.md']
 source_depth: full text
 confidence: medium

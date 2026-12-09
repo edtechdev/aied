@@ -1,5 +1,6 @@
 ---
 title: "Can Machines Perform Emotional Labor in Education? Tracing Debates in Early Philosophy of Artificial Intelligence"
+doi: "10.1111/edth.70110"
 created: "2026-11-05T15:30:00-05:00"
 updated: "2026-11-05T15:30:00-05:00"
 type: article

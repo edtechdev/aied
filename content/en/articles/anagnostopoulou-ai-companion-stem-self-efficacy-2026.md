@@ -11,6 +11,7 @@ level: [secondary]
 audience: [instructors, researchers, educational technology developers]
 sources: ['raw/papers/anagnostopoulou-ai-companion-stem-self-efficacy-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1977754"
+doi: "10.3389/feduc.2026.1977754"
 source_depth: full text
 confidence: high
 contributors: [editor]

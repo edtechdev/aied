@@ -1,5 +1,6 @@
 ---
 title: "Toward socially accountable data science education: A conceptual framework for integrating explainable AI and accountability principles"
+doi: "10.3390/aieduc2030032"
 created: "2026-09-17T04:10:00-04:00"
 updated: "2026-09-24T16:43:35-04:00"
 type: article

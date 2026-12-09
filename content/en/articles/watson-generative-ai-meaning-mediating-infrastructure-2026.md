@@ -7,6 +7,7 @@ type: article
 authors: ["Steven Watson", "Christian Morgner", "Erik Brezovec"]
 venue: "AI & SOCIETY 41:10159–10173"
 source_url: https://doi.org/10.1007/s00146-026-03221-4
+doi: "10.1007/s00146-026-03221-4"
 evidence_context: educational
 foundations: [ai-literacy]
 pedagogy: [scaffolding]

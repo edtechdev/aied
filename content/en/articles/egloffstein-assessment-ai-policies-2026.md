@@ -7,6 +7,7 @@ authors: ["Egloffstein, M.", "Heil, J."]
 published: "2026"
 venue: "Assessment in Education: Principles, Policy & Practice"
 source_url: https://doi.org/10.1080/0969594X.2026.2740061
+doi: "10.1080/0969594X.2026.2740061"
 sources: ['raw/papers/egloffstein-assessment-ai-policies-2026.md']
 source_depth: full text
 confidence: high

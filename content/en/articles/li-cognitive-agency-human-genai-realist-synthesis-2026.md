@@ -6,6 +6,7 @@ published: "2026-11-18"
 type: article
 authors: ["Chaogang Li", "Mohd Fadzil Abdul Hanid", "Mengjie Zhang"]
 venue: "International Journal of Educational Technology in Higher Education"
+doi: "10.1186/s41239-026-00644-3"
 evidence_context: educational
 foundations: [cognitive-offloading, agency, human-ai-collaboration]
 pedagogy: [self-regulated-learning, distributed-cognition, metacognition]

@@ -4,6 +4,7 @@ created: "2026-11-27T09:15:00-05:00"
 updated: "2026-11-27T09:15:00-05:00"
 type: article
 published: "2026"
+doi: "10.1186/s12909-026-10936-x"
 sources: ['raw/papers/chen-ail-ms-medical-students-2026.md']
 confidence: medium
 evidence_context: educational

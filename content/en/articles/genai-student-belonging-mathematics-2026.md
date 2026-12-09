@@ -1,5 +1,6 @@
 ---
 title: "Using Generative AI to Foster Student Sense of Belonging in Mathematics"
+doi: "10.1007/978-3-031-98465-5_24"
 created: "2026-09-18T15:20:00-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

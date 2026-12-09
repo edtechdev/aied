@@ -7,6 +7,7 @@ authors: ["Hands, C.", "Barton, C.", "Coulby, C.", "Saw, Q. Q.", "Farrell, A.", 
 published: "2026"
 venue: "Developing Academic Practice, April 2026"
 source_url: https://doi.org/10.3828/dap.2026.16
+doi: "10.3828/dap.2026.16"
 sources: ['raw/papers/hands-ai-or-nay-student-benefits-limitations-2026.md']
 source_depth: full text
 confidence: high

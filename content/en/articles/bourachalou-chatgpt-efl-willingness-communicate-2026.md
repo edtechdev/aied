@@ -4,6 +4,7 @@ created: "2026-11-27T07:55:00-05:00"
 updated: "2026-11-27T07:55:00-05:00"
 type: article
 published: "2026"
+doi: "10.1007/s44217-026-02481-y"
 sources: ['raw/papers/bourachalou-chatgpt-efl-willingness-communicate-2026.md']
 confidence: low
 evidence_context: educational

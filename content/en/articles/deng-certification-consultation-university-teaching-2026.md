@@ -10,6 +10,7 @@ level: [undergraduate, higher ed]
 audience: [instructors, administrators, policymakers]
 sources: ['raw/papers/deng-certification-consultation-university-teaching-2026.md']
 source_url: "https://osf.io/preprints/edarxiv/q9gry_v1/"
+doi: "10.35542/osf.io/q9gry_v1"
 source_depth: full text
 confidence: high
 contributors: [editor]

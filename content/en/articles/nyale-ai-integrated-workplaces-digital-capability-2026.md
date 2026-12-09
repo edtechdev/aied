@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [curriculum designers, administrators, policymakers]
 sources: ['raw/papers/nyale-ai-integrated-workplaces-digital-capability-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1907800"
+doi: "10.3389/feduc.2026.1907800"
 source_depth: full text
 confidence: high
 contributors: [editor]

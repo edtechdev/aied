@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/parlant-emotional-micro-interventions-2026.md']
 confidence: high
 published: "2026-01-08"
+doi: "10.35542/osf.io/bmh7k_v1"
 page_kind: [framework]
 research_method: [position paper]
 level: [higher ed]

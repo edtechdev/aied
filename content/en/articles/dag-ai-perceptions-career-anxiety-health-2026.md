@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence perceptions and career anxiety among health sciences students"
+doi: "10.1038/s41598-026-42030-z"
 created: "2026-08-25T07:48:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

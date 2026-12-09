@@ -1,5 +1,6 @@
 ---
 title: "The AI guilt complex: Moral emotions and ethical dilemmas in academic technology adoption"
+doi: "10.1007/s10805-026-09726-3"
 created: "2026-09-18T05:10:00-04:00"
 updated: "2026-09-23T10:28:34-04:00"
 type: article

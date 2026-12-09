@@ -8,6 +8,7 @@ authors: ["Dumančič, M.", "Stickle, T."]
 published: "2026"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41669
+doi: "10.14434/jotlt.v12i1.41669"
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration, academic-integrity]
 pedagogy: [metacognition, reflection, scaffolding, student-ai-interaction]
 technology: [generative-ai, llm, prompt-engineering]

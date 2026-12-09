@@ -1,5 +1,6 @@
 ---
 title: "Enhancing PISA-aligned argumentation skills of prospective biology teachers through generative artificial intelligence"
+doi: "10.3389/feduc.2026.1862623"
 created: "2026-10-13T09:08:48-04:00"
 updated: "2026-10-13T09:08:48-04:00"
 type: article

@@ -13,6 +13,7 @@ audience: [instructors, learning analytics designers, educational technology dev
 ethics: [digital-divide, equity-in-ai-education]
 page_kind: [evaluation]
 published: "2026-10"
+doi: "10.1002/jcal.70362"
 sources: ['raw/papers/ribeiro-teachers-writing-analytics-adoption-2026.md']
 confidence: high
 contributors: [editor]

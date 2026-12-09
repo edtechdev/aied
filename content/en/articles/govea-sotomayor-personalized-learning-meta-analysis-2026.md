@@ -1,5 +1,6 @@
 ---
 title: "AI-based personalized learning and academic performance in computing and engineering higher education: a systematic review and meta-analysis of controlled studies"
+doi: "10.3389/feduc.2026.1970736"
 created: "2026-11-04T14:09:25-05:00"
 updated: "2026-11-04T16:20:00-05:00"
 type: article

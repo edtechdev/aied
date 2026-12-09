@@ -4,6 +4,7 @@ created: "2026-12-04T09:13:00-05:00"
 updated: "2026-12-04T09:36:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/fpsyg.2026.1945994"
 sources: ['raw/papers/zhao-genai-techno-efficacy-stress-cognitive-crafting-2026.md']
 confidence: medium
 evidence_context: educational

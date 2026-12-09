@@ -4,6 +4,7 @@ created: "2026-11-26T13:05:00-05:00"
 updated: "2026-11-26T13:05:00-05:00"
 type: article
 published: "2026-08-12"
+doi: "10.3389/feduc.2026.1902833"
 sources: ['raw/papers/salah-regulation-paradox-agentic-ai-2026.md']
 confidence: low
 evidence_context: educational

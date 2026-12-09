@@ -1,5 +1,6 @@
 ---
 title: "You've Got AI Friend in Me: LLMs as Collaborative Learning Partners"
+doi: "10.1007/s40593-025-00521-6"
 created: "2026-09-03T14:12:57-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

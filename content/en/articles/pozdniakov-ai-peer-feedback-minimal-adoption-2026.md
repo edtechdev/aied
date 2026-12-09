@@ -7,6 +7,7 @@ authors: ["Pozdniakov, S.", "Brazil, J.", "Banihashem, S. K.", "Noroozi, O.", "G
 published: "2026"
 venue: "Computers & Education, 248 (2026), Article 105591"
 source_url: https://doi.org/10.1016/j.compedu.2026.105591
+doi: "10.1016/j.compedu.2026.105591"
 sources: ['raw/papers/pozdniakov-ai-peer-feedback-minimal-adoption-2026.md']
 source_depth: full text
 confidence: medium

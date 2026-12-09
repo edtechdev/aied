@@ -1,5 +1,6 @@
 ---
 title: "Design of a science integrated secondary school AI literacy curriculum: A youth & AI expert guided design-based research approach"
+doi: "10.1016/j.caeai.2026.100552"
 created: "2026-09-01T09:45:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

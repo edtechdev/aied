@@ -1,5 +1,6 @@
 ---
 title: "It's Not the Tool, It's the Task: A Framework for Cognitively Activated AI Augmentation in Physics Instruction"
+doi: "10.48550/arXiv.2601.13812"
 created: "2026-08-17T09:55:00-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

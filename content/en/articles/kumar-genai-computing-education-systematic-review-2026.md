@@ -1,5 +1,6 @@
 ---
 title: "Generative AI in computing education: A systematic review and a framework for responsible integration"
+doi: "10.1016/j.caeai.2026.100677"
 created: "2026-09-11T11:35:00-04:00"
 updated: "2026-09-19T07:32:15-04:00"
 type: article

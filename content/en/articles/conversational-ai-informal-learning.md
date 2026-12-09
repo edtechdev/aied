@@ -1,5 +1,6 @@
 ---
 title: "Conversational AI as a catalyst for informal learning: An empirical large-scale study on LLM use in everyday learning"
+doi: "10.1016/j.caeai.2026.100634"
 created: "2026-06-03T04:33:04-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

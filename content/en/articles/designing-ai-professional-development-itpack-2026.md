@@ -1,5 +1,6 @@
 ---
 title: "Designing effective AI professional development: A framework grounded in intelligent-TPACK"
+doi: "10.1016/j.caeo.2026.100337"
 created: "2026-08-16T10:55:19-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

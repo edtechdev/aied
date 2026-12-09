@@ -1,5 +1,6 @@
 ---
 title: "Impacts of artificial intelligence on willingness to communicate and its key antecedents in EFL contexts: a systematic review (2015–2026)"
+doi: "10.3389/feduc.2026.1927432"
 created: "2026-09-23T12:50:00-04:00"
 updated: "2026-09-23T12:50:00-04:00"
 type: article

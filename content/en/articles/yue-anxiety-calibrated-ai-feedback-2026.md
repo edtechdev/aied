@@ -4,6 +4,7 @@ created: "2026-11-27T07:43:00-05:00"
 updated: "2026-11-27T07:43:00-05:00"
 type: article
 published: "2026-11-25"
+doi: "10.3389/fpsyg.2026.2001499"
 sources: ['raw/papers/yue-anxiety-calibrated-ai-feedback-2026.md']
 confidence: low
 evidence_context: educational

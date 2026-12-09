@@ -14,6 +14,7 @@ level: [primary education, secondary, higher ed]
 research_method: [survey]
 page_kind: [framework]
 source_url: https://osf.io/preprints/edarxiv/4eqrk_v1/
+doi: "10.35542/osf.io/4eqrk_v1"
 sources: ['raw/papers/typology-generative-ai-tools-education-2026.md']
 confidence: high
 contributors: [editor]

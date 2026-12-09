@@ -7,6 +7,7 @@ authors: ["Nunez-Canal, M.", "de Obesso Arias, M. de las M.", "Perez-Rivero, C. 
 published: "2025-12-19"
 venue: "Journal of Innovation & Knowledge"
 source_url: https://doi.org/10.1016/j.jik.2025.100920
+doi: "10.1016/j.jik.2025.100920"
 foundations: [teacher-ai-competency, teacher-role, theories-and-frameworks, educational-development, limitations-in-aied-research]
 pedagogy: [professional-training, pedagogy, student-experience, motivation, career-development-and-readiness, self-efficacy, student-engagement]
 technology: [generative-ai, ai-technologies]

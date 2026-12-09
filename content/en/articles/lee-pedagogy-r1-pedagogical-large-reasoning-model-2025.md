@@ -1,5 +1,6 @@
 ---
 title: "Pedagogy-R1: Pedagogical Large Reasoning Model and Well-balanced Educational Benchmark"
+doi: "10.1145/3746252.3761133"
 created: "2026-09-24T03:04:26-04:00"
 updated: "2026-09-24T03:04:26-04:00"
 type: article

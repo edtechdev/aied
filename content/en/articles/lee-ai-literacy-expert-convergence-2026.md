@@ -4,6 +4,7 @@ created: "2026-10-31T09:25:00-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026"
+doi: "10.3390/systems14101231"
 sources: ['raw/papers/lee-ai-literacy-expert-convergence-2026.md']
 confidence: high
 page_kind: [framework]

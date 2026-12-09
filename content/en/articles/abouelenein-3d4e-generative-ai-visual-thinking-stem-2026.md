@@ -4,6 +4,7 @@ created: "2026-12-03T21:51:41-05:00"
 updated: "2026-12-03T21:51:41-05:00"
 type: article
 published: "2026"
+doi: "10.1007/s10639-026-14093-y"
 sources: ['raw/papers/abouelenein-3d4e-generative-ai-visual-thinking-stem-2026.md']
 confidence: low
 evidence_context: educational

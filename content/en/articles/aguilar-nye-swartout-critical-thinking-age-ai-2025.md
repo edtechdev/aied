@@ -4,6 +4,7 @@ created: "2026-09-23T08:10:09-04:00"
 updated: "2026-09-23T08:10:09-04:00"
 type: article
 published: "2025-08"
+doi: "10.35542/osf.io/wr6n3_v2"
 foundations: [critical-thinking, ai-literacy]
 pedagogy: [help-seeking, metacognition]
 technology: [generative-ai, llm]

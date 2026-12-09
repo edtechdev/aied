@@ -1,5 +1,6 @@
 ---
 title: "Interactive learning dashboards: rethinking learning visualisations as engagement tools"
+doi: "10.1007/s10639-026-14082-1"
 created: "2026-08-08T04:33:04-04:00"
 updated: "2026-09-21T11:30:46-04:00"
 type: article

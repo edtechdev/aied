@@ -7,6 +7,7 @@ authors: ["Huang, J.", "Wei, Y.", "Zhang, L.", "Ba, S.", "Tian, J.", "Zheng, Y."
 published: "2026"
 venue: "Frontiers in Psychology, 17, 2013477"
 source_url: "https://doi.org/10.3389/fpsyg.2026.2013477"
+doi: "10.3389/fpsyg.2026.2013477"
 foundations: [ai-literacy]
 pedagogy: [prior-knowledge]
 assessment: [assessment, rubrics]

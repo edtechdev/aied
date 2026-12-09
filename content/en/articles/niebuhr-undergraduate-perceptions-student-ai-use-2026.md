@@ -1,5 +1,6 @@
 ---
 title: "What Do They Think? Undergraduate Perceptions of Student-AI Use"
+doi: "10.55982/openpraxis.18.4.1322"
 created: "2026-11-05T15:30:00-05:00"
 updated: "2026-11-05T15:30:00-05:00"
 type: article

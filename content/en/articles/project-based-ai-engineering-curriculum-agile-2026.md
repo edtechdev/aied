@@ -7,6 +7,7 @@ authors: ["Rausch, A."]
 published: "2026"
 venue: "Agile Processes in Software Engineering and Extreme Programming – Workshops (XP 2026)"
 source_url: https://doi.org/10.1007/978-3-032-39205-3_16
+doi: "10.1007/978-3-032-39205-3_16"
 sources: ['raw/papers/project-based-ai-engineering-curriculum-agile-2026.md']
 confidence: high
 contributors: [editor]

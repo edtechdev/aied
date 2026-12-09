@@ -20,6 +20,7 @@ confidence: high
 evidence_context: educational
 source_depth: full text
 source_url: "https://doi.org/10.3390/su182211812"
+doi: "10.3390/su182211812"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

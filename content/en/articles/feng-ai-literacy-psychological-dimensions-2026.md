@@ -4,6 +4,7 @@ created: "2026-11-13T07:30:00-05:00"
 updated: "2026-11-13T10:45:00-05:00"
 type: article
 published: 2026-01-21
+doi: "10.1016/j.caeai.2026.100551"
 sources: ['raw/papers/feng-ai-literacy-psychological-dimensions-2026.md']
 source_depth: full text
 confidence: medium

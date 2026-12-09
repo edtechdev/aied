@@ -1,5 +1,6 @@
 ---
 title: "Students' engagement with generative AI in academic learning: A self-determination theory and epistemic network analysis study"
+doi: "10.1016/j.caeai.2026.100606"
 created: "2026-08-10T17:08:30-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

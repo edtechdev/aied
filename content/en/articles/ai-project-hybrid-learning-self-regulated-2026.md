@@ -1,5 +1,6 @@
 ---
 title: A Project-Based Hybrid Learning Model Using Artificial Intelligence to Enhance Students' Self-Regulated Learning
+doi: "10.59395/jitp.v6i2.221"
 created: "2026-10-15T09:15:00-04:00"
 updated: "2026-10-15T09:15:00-04:00"
 type: article

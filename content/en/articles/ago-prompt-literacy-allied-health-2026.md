@@ -7,6 +7,7 @@ authors: ["Ago, J. L.", "Kwao, R. K.", "Quranchie, D."]
 published: "2026-11-13"
 venue: "BMC Medical Education"
 source_url: https://doi.org/10.1186/s12909-026-10829-z
+doi: "10.1186/s12909-026-10829-z"
 sources: ['raw/papers/ago-prompt-literacy-allied-health-2026.md']
 source_depth: full text
 confidence: high

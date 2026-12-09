@@ -4,6 +4,7 @@ created: "2026-10-26T13:35:09-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70360"
 foundations: [theories-and-frameworks, limitations-in-aied-research, educational-development]
 pedagogy: [constructivist, sociocultural-learning, self-regulated-learning, metacognition]
 technology: [learning-analytics, generative-ai, adaptive-learning]

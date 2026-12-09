@@ -9,6 +9,7 @@ technology: [generative-ai]
 research_method: [experiment]
 sources: ['raw/papers/jin-emergent-learner-agency-implicit-hai-2026.md']
 source_url: 'https://doi.org/10.1002/jcal.70310'
+doi: "10.1002/jcal.70310"
 confidence: high
 audience: [instructors, instructional designers, researchers]
 level: [higher ed]

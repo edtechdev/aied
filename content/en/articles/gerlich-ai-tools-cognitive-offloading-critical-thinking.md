@@ -1,5 +1,6 @@
 ---
 title: "AI Tools in Society: Impacts on Cognitive Offloading and the Future of Critical Thinking"
+doi: "10.3390/soc15060006"
 created: "2026-08-15T16:09:27-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

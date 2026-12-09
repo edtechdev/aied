@@ -7,6 +7,7 @@ authors: ["Nkrumah, S. K.", "Tucker, S. M.", "Boyle, F.", "Walsh, J."]
 published: "2026-08-31"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B4B8-9A-80426
+doi: "10.18260/B4B8-9A-80426"
 foundations: [agentic-ai]
 pedagogy: [career-development-and-readiness]
 technology: [educational-nlp, llm, machine-learning]

@@ -1,5 +1,6 @@
 ---
 title: "The impact of artificial intelligence literacy on learning engagement among university students: the mediating role of psychological capital and the moderating role of professional identity"
+doi: "10.3389/fpsyg.2026.1892204"
 created: "2026-09-16T12:25:00-04:00"
 updated: "2026-09-19T07:16:01-04:00"
 type: article

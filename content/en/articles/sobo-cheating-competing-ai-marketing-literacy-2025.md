@@ -1,5 +1,6 @@
 ---
 title: "Cheating or competing? University students' experience of AI marketing and what it means for AI literacy programming"
+doi: "10.1111/napa.70029"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-23T09:52:53-04:00"
 type: article

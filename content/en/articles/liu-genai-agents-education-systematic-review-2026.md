@@ -1,6 +1,6 @@
 ---
 title: "GenAI-agents in education: a systematic review of macro-level trends, educational roles, theoretical foundations and future agendas"
-created: "2026-12-05T06:20:00-05:00"
+created: "2026-12-05T06:12:03-05:00"
 updated: "2026-12-05T06:20:00-05:00"
 type: article
 page_kind: [synthesis]
@@ -17,6 +17,7 @@ institutions: [governance]
 confidence: medium
 sources: ['raw/papers/liu-genai-agents-education-systematic-review-2026.md']
 source_url: "https://doi.org/10.1080/10494820.2026.2672562"
+doi: "10.1080/10494820.2026.2672562"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

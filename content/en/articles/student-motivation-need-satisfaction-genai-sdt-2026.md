@@ -1,5 +1,6 @@
 ---
 title: "Student motivation and need satisfaction in GenAI-supported classrooms: A self-determination theory perspective"
+doi: "10.1016/j.caeo.2026.100348"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

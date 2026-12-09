@@ -4,6 +4,7 @@ created: "2026-10-25T08:30:00-04:00"
 updated: "2026-10-25T08:30:00-04:00"
 type: article
 published: "2026"
+doi: "10.61669/001c.172639"
 sources: ['raw/papers/aalhe-genai-assessment-continuous-improvement-2026.md']
 confidence: high
 page_kind: [commentary]

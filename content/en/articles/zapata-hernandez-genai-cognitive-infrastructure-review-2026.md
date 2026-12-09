@@ -1,5 +1,6 @@
 ---
 title: "Generative AI and Cognitive Processes in Education: A Narrative Review and Conceptual Framework"
+doi: "10.20944/preprints202611.0452.v1"
 created: "2026-11-05T08:55:00-05:00"
 updated: "2026-11-05T08:55:00-05:00"
 type: article

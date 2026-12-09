@@ -1,5 +1,6 @@
 ---
 title: "A framework for institutional change in the age of AI"
+doi: "10.1186/s40594-026-00649-4"
 created: "2026-05-14T04:33:04-04:00"
 updated: "2026-10-01T15:03:14-04:00"
 type: article

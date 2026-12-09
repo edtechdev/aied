@@ -1,5 +1,6 @@
 ---
 title: "Tools facilitate cheating, or partner supports learning? GenAI and academic integrity issues from students' perspectives"
+doi: "10.1007/s40979-026-00231-z"
 created: "2026-09-18T04:12:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article

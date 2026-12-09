@@ -7,6 +7,7 @@ authors: ["Donnelly, R.", "Kennelly, I."]
 published: "2026-09"
 venue: "Journal of Learning Development in Higher Education, 41, 1920"
 source_url: "https://doi.org/10.47408/jldhe.vi41.1920"
+doi: "10.47408/jldhe.vi41.1920"
 foundations: [ai-literacy, academic-integrity]
 pedagogy: [inquiry-based-learning, experiential-learning]
 technology: [generative-ai, llm]

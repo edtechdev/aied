@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3389_feduc.2026.1904852.md']
 confidence: high
 published: "2026"
+doi: "10.3389/feduc.2026.1904852"
 page_kind: [evaluation]
 discipline: [writing education, english education, language learning]
 level: [higher ed, undergraduate]

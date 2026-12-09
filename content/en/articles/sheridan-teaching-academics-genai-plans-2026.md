@@ -16,6 +16,7 @@ ethics: [ethics]
 confidence: medium
 sources: ['raw/papers/sheridan-teaching-academics-genai-plans-2026.md']
 source_url: "https://doi.org/10.53761/2gwdn219"
+doi: "10.53761/2gwdn219"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

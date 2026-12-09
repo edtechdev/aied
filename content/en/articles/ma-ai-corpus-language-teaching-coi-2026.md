@@ -1,5 +1,6 @@
 ---
 title: "Combining AI and corpus technology in language teaching: Professional development and knowledge co-construction using the CoI framework"
+doi: "10.1016/j.compedu.2026.105728"
 created: "2026-11-05T15:30:00-05:00"
 updated: "2026-11-05T15:30:00-05:00"
 type: article

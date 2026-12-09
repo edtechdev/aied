@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.1186_s12245-026-01389-6.md']
 confidence: medium
 published: "2026"
+doi: "10.1186/s12245-026-01389-6"
 page_kind: [synthesis]
 research_method: [bibliometric]
 discipline: [medical education]

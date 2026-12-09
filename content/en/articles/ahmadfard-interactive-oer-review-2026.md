@@ -12,6 +12,7 @@ audience: [instructors, instructional designers]
 page_kind: [synthesis]
 sources: ['raw/papers/ahmadfard-interactive-oer-review-2026.md']
 source_url: "https://doi.org/10.1007/s44217-026-01236-z"
+doi: "10.1007/s44217-026-01236-z"
 confidence: high
 contributors: [editor]
 ai_assist:

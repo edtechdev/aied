@@ -1,5 +1,6 @@
 ---
 title: "Agentic AI in educational environments and its association with social and motivational pathways to learning performance"
+doi: "10.1007/s44217-026-02168-4"
 created: "2026-09-19T04:05:00-04:00"
 updated: "2026-09-19T04:05:00-04:00"
 type: article

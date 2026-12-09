@@ -1,5 +1,6 @@
 ---
 title: "Language teachers’ AI literacy: A psychometric study based on the ED-AI framework"
+doi: "10.1016/j.caeai.2026.100583"
 created: "2026-09-01T14:00:00-04:00"
 updated: "2026-09-19T08:23:28-04:00"
 type: article

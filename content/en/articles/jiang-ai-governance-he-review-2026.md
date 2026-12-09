@@ -4,6 +4,7 @@ created: "2026-11-27T05:32:00-05:00"
 updated: "2026-11-27T05:32:00-05:00"
 type: article
 published: "2026-07-22"
+doi: "10.3389/feduc.2026.1856440"
 sources: ['raw/papers/jiang-ai-governance-he-review-2026.md']
 confidence: medium
 evidence_context: educational

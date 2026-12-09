@@ -13,6 +13,7 @@ audience: [instructors]
 page_kind: [framework]
 sources: ['raw/papers/gonzalez-miy-active-learning-mentoring-ai-oer-2026.md']
 source_url: "https://doi.org/10.5334/jime.1033"
+doi: "10.5334/jime.1033"
 confidence: high
 contributors: [editor]
 ai_assist:

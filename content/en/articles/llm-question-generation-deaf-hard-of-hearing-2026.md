@@ -1,5 +1,6 @@
 ---
 title: "Exploring the design of LLM-powered question generation for deaf and hard of hearing learners"
+doi: "10.1016/j.caeai.2026.100615"
 created: "2026-08-18T14:55:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

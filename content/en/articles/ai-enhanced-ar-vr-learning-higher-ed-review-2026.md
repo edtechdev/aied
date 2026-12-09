@@ -7,6 +7,7 @@ authors: ["Gil, M.", "Santiago, T."]
 published: "2026-12-07"
 venue: "Smart Learning Environments"
 source_url: "https://doi.org/10.1186/s40561-026-00480-y"
+doi: "10.1186/s40561-026-00480-y"
 foundations: [learning-design, interpreting-and-applying-aied-research, limitations-in-aied-research, teacher-role]
 pedagogy: [experiential-learning, transfer-of-learning]
 technology: [virtual-and-augmented-reality, adaptive-learning, simulation]

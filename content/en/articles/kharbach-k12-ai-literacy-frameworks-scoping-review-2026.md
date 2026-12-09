@@ -3,6 +3,7 @@ title: "K-12 AI literacy frameworks after generative AI: A scoping review"
 created: "2026-11-01T09:09:38-05:00"
 updated: "2026-11-02T06:45:00-05:00"
 published: "2026"
+doi: "10.30935/ijpdll/19665"
 type: article
 sources: ['raw/papers/kharbach-k12-ai-literacy-frameworks-scoping-review-2026.md']
 confidence: medium

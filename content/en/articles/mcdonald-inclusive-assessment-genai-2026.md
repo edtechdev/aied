@@ -7,6 +7,7 @@ authors: ["McDonald, S.", "Saunders, G.", "Kennedy, E.", "Tansell, A."]
 published: "2026-09-10"
 venue: "Open Scholarship of Teaching and Learning"
 source_url: https://doi.org/10.56230/osotl.182
+doi: "10.56230/osotl.182"
 foundations: [agency, ai-literacy]
 pedagogy: [constructivist, motivation, student-engagement]
 technology: [generative-ai]

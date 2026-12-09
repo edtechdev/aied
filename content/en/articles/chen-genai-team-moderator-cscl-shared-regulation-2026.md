@@ -4,6 +4,7 @@ created: "2026-10-25T09:59:50-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026"
+doi: "10.1111/bjet.70096"
 page_kind: [evaluation]
 research_method: [quasi-experiment]
 discipline: [learning sciences]

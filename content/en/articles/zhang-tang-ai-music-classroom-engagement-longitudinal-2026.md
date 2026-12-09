@@ -6,6 +6,7 @@ updated: "2026-11-05T09:05:00-05:00"
 type: article
 sources: ['raw/papers/zhang-tang-ai-music-classroom-engagement-longitudinal-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2017882"
+doi: "10.3389/fpsyg.2026.2017882"
 confidence: medium
 page_kind: [evaluation]
 research_method: [longitudinal study]

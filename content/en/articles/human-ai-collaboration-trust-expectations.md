@@ -1,5 +1,6 @@
 ---
 title: "Human-AI collaboration in higher education: Exploring the impact of technology expectations and distrust"
+doi: "10.1016/j.caeai.2026.100625"
 created: "2026-06-03T04:33:04-04:00"
 updated: "2026-09-19T11:24:16-04:00"
 type: article

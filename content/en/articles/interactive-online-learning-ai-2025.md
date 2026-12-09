@@ -1,5 +1,6 @@
 ---
 title: "Interactive online learning method for students based on artificial intelligence"
+doi: "10.1007/s44163-025-00401-x"
 created: "2026-08-20T04:40:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

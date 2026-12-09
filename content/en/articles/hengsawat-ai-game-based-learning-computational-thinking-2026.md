@@ -6,6 +6,7 @@ updated: "2026-11-02T10:15:00-05:00"
 type: article
 sources: ['raw/papers/hengsawat-ai-game-based-learning-computational-thinking-2026.md']
 source_url: "https://doi.org/10.1007/s44217-026-02362-4"
+doi: "10.1007/s44217-026-02362-4"
 confidence: high
 page_kind: [evaluation]
 research_method: [design and evaluation study]

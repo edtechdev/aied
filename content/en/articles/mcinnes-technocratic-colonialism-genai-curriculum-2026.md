@@ -6,6 +6,7 @@ published: "2026-05-18"
 type: article
 authors: ["Richard McInnes"]
 venue: "Critical Education"
+doi: "10.14288/ce.v17i2.187244"
 evidence_context: educational
 foundations: [ai-education]
 pedagogy: [critical-pedagogy]

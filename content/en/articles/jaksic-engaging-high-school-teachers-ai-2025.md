@@ -7,6 +7,7 @@ authors: ["Jaksic, N.", "Ansaf, B.", "Massey, M."]
 published: "2025-03-31"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B2B3-8F-68210
+doi: "10.18260/B2B3-8F-68210"
 evidence_context: educational
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [professional-training, experiential-learning, project-based-learning, active-learning]

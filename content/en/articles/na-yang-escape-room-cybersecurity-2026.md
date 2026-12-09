@@ -1,5 +1,6 @@
 ---
 title: "Rapidly Prototyping a Generative AI Escape Room for K-12 Cybersecurity Training"
+doi: "10.14434/ijdl.v17i1.40912"
 created: "2026-11-14T21:44:00-05:00"
 updated: "2026-11-14T21:44:00-05:00"
 type: article

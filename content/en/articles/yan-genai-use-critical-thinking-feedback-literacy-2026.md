@@ -7,6 +7,7 @@ sources: ['raw/papers/10.3389_fpsyg.2026.1939286.md']
 confidence: high
 evidence_context: educational
 published: "2026"
+doi: "10.3389/fpsyg.2026.1939286"
 page_kind: [evaluation]
 research_method: [survey, structural equation modeling]
 level: [higher ed, undergraduate]

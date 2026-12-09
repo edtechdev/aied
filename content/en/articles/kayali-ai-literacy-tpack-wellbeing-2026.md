@@ -4,6 +4,7 @@ created: "2026-11-13T07:50:21-05:00"
 updated: "2026-11-13T10:45:00-05:00"
 type: article
 published: 2026-06-24
+doi: "10.1016/j.actpsy.2026.107297"
 sources: ['raw/papers/kayali-ai-literacy-tpack-wellbeing-2026.md']
 source_depth: full text
 confidence: medium

@@ -1,5 +1,6 @@
 ---
 title: "Associations between generative AI–based pronunciation feedback and willingness to communicate in English: The mediating role of English pronunciation self-efficacy"
+doi: "10.3389/fpsyg.2026.1918980"
 created: "2026-08-13T05:14:23-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

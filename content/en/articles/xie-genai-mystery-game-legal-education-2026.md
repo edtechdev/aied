@@ -1,5 +1,6 @@
 ---
 title: "GenAI-enabled educational game development: the effects of a scripted mystery role-playing game on students’ learning experience and learning outcomes in legal education"
+doi: "10.1186/s41239-026-00634-5"
 created: "2026-11-01T08:06:18-05:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article

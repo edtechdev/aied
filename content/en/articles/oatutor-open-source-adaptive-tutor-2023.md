@@ -1,5 +1,6 @@
 ---
 title: "OATutor: An open-source adaptive tutoring system and curated content library for learning sciences research"
+doi: "10.1145/3544548.3581574"
 created: "2026-08-12T21:26:01-04:00"
 updated: "2026-09-19T10:43:18-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "New systems of learning for distance learning institutions? A six-study review of implementing AIDA"
+doi: "10.1016/j.caeai.2026.100607"
 created: "2026-08-10T17:08:30-04:00"
 updated: "2026-09-19T10:43:18-04:00"
 type: article

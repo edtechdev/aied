@@ -5,6 +5,7 @@ updated: "2026-11-13T00:50:00-05:00"
 type: article
 sources: ['raw/papers/papasideri-cognitive-offloading-genai-narrative-review-2026.md']
 source_url: "https://doi.org/10.59657/2993-0227.brs.26.041"
+doi: "10.59657/2993-0227.brs.26.041"
 source_depth: full text
 confidence: high
 evidence_context: educational

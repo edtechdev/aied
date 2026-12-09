@@ -18,6 +18,7 @@ research_method: [interviews, thematic analysis]
 page_kind: [evaluation]
 sources: ["raw/papers/fredly-physics-genai-computational-modeling-2026.md"]
 source_url: "https://doi.org/10.1103/vg1v-dkrh"
+doi: "10.1103/vg1v-dkrh"
 confidence: medium
 evidence_context: educational
 contributors: [editor]

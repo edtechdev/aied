@@ -1,5 +1,6 @@
 ---
 title: "Student-AI interaction in computer-assisted consecutive interpreting: patterns and performance"
+doi: "10.3389/fpsyg.2026.1890808"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [metacognition, student-engagement]

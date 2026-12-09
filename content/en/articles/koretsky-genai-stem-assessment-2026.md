@@ -5,6 +5,7 @@ updated: "2026-09-29T09:26:59-04:00"
 type: article
 sources: ['raw/papers/koretsky-genai-stem-assessment-2026.md']
 source_url: 'https://doi.org/10.1186/s40594-026-00648-5'
+doi: "10.1186/s40594-026-00648-5"
 confidence: high
 foundations: [academic-integrity, ai-literacy, human-ai-collaboration]
 pedagogy: [pedagogy, situated-learning]

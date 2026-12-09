@@ -4,6 +4,7 @@ created: "2026-10-25T09:59:50-04:00"
 updated: "2026-10-25T10:05:00-04:00"
 type: article
 published: "2026"
+doi: "10.1016/j.caeo.2026.100427"
 page_kind: [evaluation]
 research_method: [experiment]
 discipline: []

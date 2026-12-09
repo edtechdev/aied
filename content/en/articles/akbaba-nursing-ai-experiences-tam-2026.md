@@ -1,5 +1,6 @@
 ---
 title: "Nursing Students' and Faculty Experiences with Artificial Intelligence in Education: A Qualitative Study Using the Technology Acceptance Model"
+doi: "10.1186/s12912-026-04986-1"
 created: "2026-09-08T02:39:31-04:00"
 updated: "2026-09-19T07:12:05-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Epistemic dependence in AI-mediated learning"
+doi: "10.1007/s00146-026-03294-1"
 created: "2026-09-03T09:10:00-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article

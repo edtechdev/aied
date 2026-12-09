@@ -4,6 +4,7 @@ created: "2026-11-27T01:21:00-05:00"
 updated: "2026-11-27T01:21:00-05:00"
 type: article
 published: "2026-07-16"
+doi: "10.3389/feduc.2026.1913278"
 sources: ['raw/papers/lluch-learning-analytics-self-regulation-2026.md']
 confidence: low
 evidence_context: educational

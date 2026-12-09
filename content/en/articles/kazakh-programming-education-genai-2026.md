@@ -7,6 +7,7 @@ authors: ["Tukeyev, U.", "Rysbek, B.", "Мансурова, М."]
 published: "2026-12-08"
 venue: "Education Sciences, 16(12), 2107"
 source_url: "https://doi.org/10.3390/educsci16122107"
+doi: "10.3390/educsci16122107"
 pedagogy: [scaffolding, problem-solving]
 foundations: [critical-thinking]
 technology: [generative-ai, llm, educational-nlp]

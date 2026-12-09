@@ -6,6 +6,7 @@ updated: "2026-11-03T09:20:00-05:00"
 type: article
 sources: ['raw/papers/academic-integrity-chatbot-2026.md']
 source_url: "https://doi.org/10.1007/s44217-026-02381-1"
+doi: "10.1007/s44217-026-02381-1"
 confidence: medium
 page_kind: [evaluation]
 research_method: [design and evaluation study]

@@ -4,6 +4,7 @@ created: "2026-11-27T05:43:00-05:00"
 updated: "2026-11-27T05:43:00-05:00"
 type: article
 published: "2026-10-07"
+doi: "10.3389/feduc.2026.1824854"
 sources: ['raw/papers/alhosni-chatgpt-assessment-library-science-2026.md']
 confidence: low
 evidence_context: educational

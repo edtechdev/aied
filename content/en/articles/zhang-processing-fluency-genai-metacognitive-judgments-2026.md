@@ -8,6 +8,7 @@ technology: [generative-ai]
 foundations: [cognitive-offloading]
 sources: ['raw/papers/zhang-processing-fluency-genai-metacognitive-judgments-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2003031"
+doi: "10.3389/fpsyg.2026.2003031"
 source_depth: full text
 confidence: medium
 evidence_context: educational

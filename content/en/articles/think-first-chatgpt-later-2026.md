@@ -1,5 +1,6 @@
 ---
 title: "Think First, ChatGPT Later: Guiding Human–AI Collaboration for Learning Gains in Independent Human Creativity"
+doi: "10.1007/s10648-026-10118-7"
 created: "2026-08-17T06:45:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

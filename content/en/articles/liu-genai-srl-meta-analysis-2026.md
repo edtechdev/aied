@@ -6,6 +6,7 @@ published: "2026-11-26"
 type: article
 authors: ["Xing Liu", "Yumeng Yang"]
 venue: "Frontiers in Psychology, 17, 1968882"
+doi: "10.3389/fpsyg.2026.1968882"
 evidence_context: educational
 foundations: [cognitive-offloading]
 pedagogy: [self-regulated-learning, metacognition, motivation, scaffolding]

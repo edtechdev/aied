@@ -1,5 +1,6 @@
 ---
 title: "How trust prospectively predicts perceived fairness and learning motivation toward AI teaching assistants: a three-wave within-person longitudinal study"
+doi: "10.3389/fpsyg.2026.1900061"
 created: "2026-09-16T12:25:00-04:00"
 updated: "2026-09-19T09:08:46-04:00"
 type: article

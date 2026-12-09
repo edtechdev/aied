@@ -1,5 +1,6 @@
 ---
 title: "Preparing Learners and Teachers for an AI-Driven Future: Emerging Trends, Pedagogical Challenges, and Critical Perspectives in Pre-University AI Education: A Systematic Literature Review"
+doi: "10.3390/su18178827"
 created: "2026-08-28T09:15:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Artificial Intelligence in Science Learning within the Framework of Situated Learning Theory: A Qualitative Investigation of Teachers' Perspectives"
+doi: "10.4236/ce.2025.1611114"
 created: "2026-08-16T09:22:41-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

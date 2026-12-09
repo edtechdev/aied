@@ -1,5 +1,6 @@
 ---
 title: "Metacognitive training facilitates optimal cognitive offloading"
+doi: "10.1186/s41235-026-00714-0"
 created: "2026-08-16T21:20:00-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

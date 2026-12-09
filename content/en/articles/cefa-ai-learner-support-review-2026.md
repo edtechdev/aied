@@ -10,6 +10,7 @@ audience: [instructors, researchers, administrators]
 level: [higher ed]
 sources: ['raw/papers/cefa-ai-learner-support-review-2026.md']
 source_url: "https://doi.org/10.24059/olj.v30iSI2.5641"
+doi: "10.24059/olj.v30iSI2.5641"
 source_depth: full text
 confidence: high
 contributors: [editor]

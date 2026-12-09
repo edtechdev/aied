@@ -1,5 +1,6 @@
 ---
 title: "Lower engagement of cognitive control in children on ChatGPT"
+doi: "10.1093/cercor/bhag167"
 created: "2026-10-13T04:41:00-04:00"
 updated: "2026-11-12T19:20:00-05:00"
 type: article

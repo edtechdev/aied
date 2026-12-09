@@ -1,5 +1,6 @@
 ---
 title: "A systematic mapping review at the intersection of artificial intelligence and self-regulated learning"
+doi: "10.1186/s41239-025-00548-8"
 created: "2026-08-24T17:00:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

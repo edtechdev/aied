@@ -4,6 +4,7 @@ created: "2026-12-01T09:15:00-05:00"
 updated: "2026-12-01T09:15:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/feduc.2026.2032788"
 sources: ['raw/papers/sharipzhanova-teacher-guided-ai-linguacultural-kazakhstan-2026.md']
 confidence: high
 evidence_context: educational

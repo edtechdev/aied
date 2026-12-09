@@ -1,5 +1,6 @@
 ---
 title: "Pedagogical Symbiosis: conceptualizing the Post-Human Learner in the age of cognitive AI"
+doi: "10.1080/2331186X.2026.2699020"
 created: "2026-08-16T09:22:41-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

@@ -10,6 +10,7 @@ audience: [software developers, instructional designers]
 page_kind: [evaluation]
 sources: ['raw/papers/peng-personalized-recommendation-oer-2026.md']
 source_url: "https://doi.org/10.1007/s43926-026-00431-6"
+doi: "10.1007/s43926-026-00431-6"
 confidence: high
 contributors: [editor]
 ai_assist:

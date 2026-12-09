@@ -5,6 +5,7 @@ updated: "2026-11-14T10:00:00-05:00"
 type: article
 sources: ['raw/papers/wang-ai-avatars-tam-doi-adoption-2026.md']
 source_url: "https://doi.org/10.1057/s41599-026-08991-2"
+doi: "10.1057/s41599-026-08991-2"
 source_depth: full text
 confidence: medium
 evidence_context: educational

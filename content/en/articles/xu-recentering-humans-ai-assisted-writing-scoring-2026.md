@@ -7,6 +7,7 @@ authors: ["Xu, J.", "Lu, X.", "Abdi, N. M."]
 published: "2026-08-10"
 venue: "Assessing Writing"
 source_url: https://doi.org/10.1016/j.asw.2026.101102
+doi: "10.1016/j.asw.2026.101102"
 foundations: [ai-education, agency, human-ai-collaboration, limitations-in-aied-research, philosophy-of-ai-in-education, teacher-role]
 pedagogy: [critical-pedagogy, professional-training, sociocultural-learning]
 technology: [educational-nlp, generative-ai, llm]

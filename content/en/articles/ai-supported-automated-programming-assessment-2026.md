@@ -1,5 +1,6 @@
 ---
 title: "Design and Evaluation of an AI-Supported Automated Programming Assessment Environment for Concept-Aligned Reinforcement in Engineering and Computing Education"
+doi: "10.1002/cae.70271"
 created: "2026-09-20T11:52:19-04:00"
 updated: "2026-09-20T11:52:19-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence in higher education: a systematic review of its impact on student engagement and the mediating role of teaching methods"
+doi: "10.3389/feduc.2025.1648661"
 created: "2026-08-15T09:33:47-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/chen-pbl-pjbl-genai-meta-analysis-2026.md']
 confidence: high
 published: "2026"
+doi: "10.1016/j.actpsy.2026.107734"
 page_kind: [synthesis]
 research_method: [literature review]
 audience: [instructors, researchers]

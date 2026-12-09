@@ -1,5 +1,6 @@
 ---
 title: "Differential engagement with generative artificial intelligence in higher education: Gender, motivation, and achievement trajectories"
+doi: "10.1186/s41239-026-00615-8"
 created: "2026-08-23T14:00:00-04:00"
 updated: "2026-10-28T00:58:16-04:00"
 type: article

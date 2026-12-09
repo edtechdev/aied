@@ -7,6 +7,7 @@ authors: ["Dixon, J. C.", "Buchmann, H."]
 published: "2026"
 venue: "Teaching Sociology, 1–12"
 source_url: https://doi.org/10.1177/0092055X261422474
+doi: "10.1177/0092055X261422474"
 foundations: [critical-thinking]
 technology: [generative-ai]
 assessment: [assessment-validity]

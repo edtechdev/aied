@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT-generated help produces learning gains equivalent to human tutor-authored help on mathematics skills"
+doi: "10.1371/journal.pone.0304013"
 created: "2026-08-12T21:26:01-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

@@ -16,6 +16,7 @@ research_method: [thematic analysis, interviews, user study]
 discipline: [learning sciences, design education]
 page_kind: [evaluation]
 source_url: https://doi.org/10.14742/ajet.11467
+doi: "10.14742/ajet.11467"
 sources: ['raw/papers/peer-group-vs-ai-feedback-2026.md']
 confidence: high
 contributors: [editor]

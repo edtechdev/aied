@@ -7,6 +7,7 @@ authors: ["Mihaylova, T.", "Hellas, A.", "Akram, B.", "Norouzi, N.", "Brusilovsk
 published: "2026-10-18"
 venue: "26th Koli Calling International Conference on Computing Education Research"
 source_url: https://doi.org/10.1145/3856208.3856234
+doi: "10.1145/3856208.3856234"
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [help-seeking, scaffolding]
 technology: [generative-ai, learning-analytics, llm]

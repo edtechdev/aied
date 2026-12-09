@@ -1,5 +1,6 @@
 ---
 title: "Co-creating custom GPTs: An autoethnographic study of undergraduate students as partners in generative AI innovation"
+doi: "10.3389/feduc.2026.1818781"
 created: "2026-08-31T09:45:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

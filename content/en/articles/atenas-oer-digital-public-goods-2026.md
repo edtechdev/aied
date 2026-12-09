@@ -12,6 +12,7 @@ audience: [policymakers, administrators]
 page_kind: [framework]
 sources: ['raw/papers/atenas-oer-digital-public-goods-2026.md']
 source_url: "https://doi.org/10.1007/s11159-026-10229-x"
+doi: "10.1007/s11159-026-10229-x"
 confidence: high
 contributors: [editor]
 ai_assist:

@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/evidence-grounded-framework-ai-generated-educational-feedback-2026.md']
 confidence: high
 published: "2026-10-20"
+doi: "10.54254/2755-2721/2026.LD37946"
 page_kind: [synthesis]
 research_method: [literature review]
 discipline: [learning sciences]

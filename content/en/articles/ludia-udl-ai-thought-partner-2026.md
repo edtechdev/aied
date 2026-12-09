@@ -1,5 +1,6 @@
 ---
 title: "LUDIA: A Design and Evidence Statement"
+doi: "10.35542/osf.io/3nmgp_v1"
 created: "2026-08-10T09:10:02-04:00"
 updated: "2026-09-19T10:43:18-04:00"
 type: article

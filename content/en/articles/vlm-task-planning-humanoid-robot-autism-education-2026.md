@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/vlm-task-planning-humanoid-robot-autism-education-2026.md']
 confidence: high
 published: "2026-10-19"
+doi: "10.1109/AICCONF69182.2026.11600719"
 page_kind: [evaluation]
 research_method: [system development]
 discipline: [cs education]

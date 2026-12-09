@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3390_bs16081365.md']
 confidence: high
 published: "2026"
+doi: "10.3390/bs16081365"
 page_kind: [evaluation]
 research_method: [user study]
 discipline: [learning sciences]

@@ -6,6 +6,7 @@ published: "2026-11-23"
 type: article
 authors: ["Yunfei Du", "Barry Lee Reynolds", "Jiajun Li", "Chaoyu Guo", "Jiao Xiong"]
 venue: "Frontiers in Psychology, 17"
+doi: "10.3389/fpsyg.2026.1999726"
 evidence_context: educational
 pedagogy: [community-of-inquiry, self-regulated-learning, metacognition, student-engagement, self-efficacy]
 technology: [generative-ai, llm]

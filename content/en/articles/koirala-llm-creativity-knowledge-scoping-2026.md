@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Diwakar Koirala", "Sinjin Ghimire", "Bivek Mishra", "Ramesh Sapkota", "Sahil Niraula", "Kushal Bastola", "Nirman Khatiwada", "Neha Koirala", "Saurav Wagle"]
 venue: "Computers in Human Behavior: Artificial Humans (article in press)"
+doi: "10.1016/j.chbah.2026.100431"
 evidence_context: educational
 foundations: [academic-integrity, human-ai-collaboration, ai-literacy]
 pedagogy: [creativity, active-learning, professional-training]

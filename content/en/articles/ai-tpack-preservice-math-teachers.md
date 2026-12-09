@@ -1,5 +1,6 @@
 ---
 title: "AI literacy-related domains and AI-TPACK readiness among preservice mathematics teachers: A factor-informed structural equation modelling study"
+doi: "10.1016/j.caeai.2026.100650"
 created: "2026-06-03T04:33:04-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

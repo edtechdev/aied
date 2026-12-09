@@ -9,6 +9,7 @@ assessment: [learning-gains]
 methods: [quantitative-research]
 sources: ['raw/papers/zheng-emotional-agent-emotion-regulation-sdt-2026.md']
 source_url: "https://doi.org/10.1111/bjet.70083"
+doi: "10.1111/bjet.70083"
 source_depth: full text
 confidence: high
 evidence_context: educational

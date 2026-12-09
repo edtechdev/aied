@@ -1,5 +1,6 @@
 ---
 title: "Seeing what students learn: assessing cognitive representations and academic outcomes via EEG image reconstruction"
+doi: "10.1186/s41239-026-00626-5"
 created: "2026-10-18T08:31:00-04:00"
 updated: "2026-10-18T10:37:53-04:00"
 type: article

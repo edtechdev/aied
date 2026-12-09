@@ -7,6 +7,7 @@ authors: ["Salameh, W."]
 published: "2026-10-27"
 venue: "Frontiers in Education"
 source_url: https://doi.org/10.3389/feduc.2026.1981900
+doi: "10.3389/feduc.2026.1981900"
 foundations: [critical-thinking, ai-literacy, cognitive-offloading, framing-ai-use-for-students, academic-integrity]
 pedagogy: [self-regulated-learning, scaffolding, metacognition, desirable-difficulties]
 technology: [generative-ai, llm]

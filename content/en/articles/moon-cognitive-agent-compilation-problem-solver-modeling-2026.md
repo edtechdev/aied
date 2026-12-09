@@ -1,5 +1,6 @@
 ---
 title: "Cognitive Agent Compilation for Explicit Problem Solver Modeling"
+doi: "10.48550/arXiv.2605.07040"
 created: "2026-09-24T02:29:10-04:00"
 updated: "2026-09-24T03:04:28-04:00"
 type: article

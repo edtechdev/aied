@@ -4,6 +4,7 @@ created: "2026-11-27T12:50:00-05:00"
 updated: "2026-11-27T12:50:00-05:00"
 type: article
 published: "2026-11-22"
+doi: "10.3390/buildings16234661"
 sources: ['raw/papers/akbar-ai-architectural-education-scoping-2026.md']
 confidence: low
 evidence_context: educational

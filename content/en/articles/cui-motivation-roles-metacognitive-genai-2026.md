@@ -7,6 +7,7 @@ authors: ["Cui, Y.", "Yan, W.", "Chiu, T. K. F.", "Nakajima, T."]
 published: "2026"
 venue: "International Journal of Educational Technology in Higher Education, 23:34"
 source_url: https://doi.org/10.1186/s41239-026-00610-z
+doi: "10.1186/s41239-026-00610-z"
 sources: ['raw/papers/cui-motivation-roles-metacognitive-genai-2026.md']
 source_depth: full text
 confidence: high

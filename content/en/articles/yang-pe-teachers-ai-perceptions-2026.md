@@ -4,6 +4,7 @@ created: "2026-11-13T07:50:21-05:00"
 updated: "2026-11-13T10:45:00-05:00"
 type: article
 published: "2026"
+doi: "10.1186/s40359-026-04295-x"
 sources: ['raw/papers/yang-pe-teachers-ai-perceptions-2026.md']
 source_depth: full text
 confidence: medium

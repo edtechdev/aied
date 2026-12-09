@@ -1,5 +1,6 @@
 ---
 title: "Reimagining Success and Failure: Equitable Assessment Practices in an Age of Artificial Intelligence"
+doi: "10.53761/20z06b11"
 created: "2026-08-20T08:20:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

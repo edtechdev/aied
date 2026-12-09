@@ -1,5 +1,6 @@
 ---
 title: Students' multimodal prompting practices as epistemic work in AI literacy development
+doi: "10.1016/j.caeai.2026.100635"
 created: "2026-06-03T04:33:04-04:00"
 updated: "2026-09-16T17:22:20-04:00"
 type: article

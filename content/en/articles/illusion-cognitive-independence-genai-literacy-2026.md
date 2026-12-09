@@ -1,5 +1,6 @@
 ---
 title: "The Illusion of Cognitive Independence in the Age of Generative AI: Unpacking GenAI Literacy and Learner Profiles"
+doi: "10.3389/feduc.2026.1861548"
 created: "2026-09-16T11:00:00-04:00"
 updated: "2026-09-19T07:16:01-04:00"
 type: article

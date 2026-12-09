@@ -1,5 +1,6 @@
 ---
 title: "Vibe Coding for Simulation Development in Engineering Education"
+doi: "10.1002/cae.70284"
 created: "2026-10-04T15:44:48-04:00"
 updated: "2026-10-04T15:44:48-04:00"
 type: article

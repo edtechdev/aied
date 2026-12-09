@@ -4,6 +4,7 @@ created: "2026-10-26T09:30:00-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026"
+doi: "10.70088/1e1ya973"
 sources: ['raw/papers/genai-values-education-affordances-risks-2026.md']
 confidence: medium
 page_kind: [framework]

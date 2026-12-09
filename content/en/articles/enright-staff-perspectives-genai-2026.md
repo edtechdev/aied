@@ -1,5 +1,6 @@
 ---
 title: "\"AI should help them learn, not learn for them\": University staff perspectives on the role of Generative AI in education"
+doi: "10.53761/d5n2yh02"
 created: "2026-08-20T08:20:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

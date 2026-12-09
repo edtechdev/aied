@@ -10,6 +10,7 @@ level: [k 12, primary education, secondary]
 audience: [instructors, researchers, faculty developers]
 sources: ['raw/papers/webb-pck-genai-2026.md']
 source_url: "https://doi.org/10.1016/j.caeo.2026.100428"
+doi: "10.1016/j.caeo.2026.100428"
 source_depth: full text
 confidence: high
 contributors: [editor]

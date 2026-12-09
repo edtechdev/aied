@@ -6,6 +6,7 @@ updated: "2026-11-03T09:50:00-05:00"
 type: article
 sources: ['raw/papers/walkington-teacher-in-loop-personalized-tasks-2026.md']
 source_url: "https://doi.org/10.1007/s11423-026-10756-2"
+doi: "10.1007/s11423-026-10756-2"
 confidence: high
 page_kind: [evaluation]
 research_method: [thematic analysis]

@@ -1,5 +1,6 @@
 ---
 title: "Beyond agreement: a benchmark of how language models grade student work, and how they fail"
+doi: "10.5281/zenodo.23825875"
 created: "2026-11-01T06:33:01-05:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article

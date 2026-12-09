@@ -6,6 +6,7 @@ published: "2026-11-20"
 type: article
 authors: ["Jessa B. Manulat"]
 venue: "Frontiers in Education"
+doi: "10.3389/feduc.2026.1873775"
 evidence_context: educational
 foundations: [ai-literacy, critical-thinking, cognitive-offloading]
 pedagogy: [collaborative-learning, scaffolding, self-regulated-learning]

@@ -5,6 +5,7 @@ updated: "2026-11-04T16:20:00-05:00"
 type: article
 published: "2026"
 source_url: "https://doi.org/10.3389/feduc.2026.1961346"
+doi: "10.3389/feduc.2026.1961346"
 sources: ['raw/papers/alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026.md']
 confidence: high
 page_kind: [framework]

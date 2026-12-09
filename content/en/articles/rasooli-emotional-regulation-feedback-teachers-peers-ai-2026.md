@@ -4,6 +4,7 @@ created: "2026-12-03T16:22:32-05:00"
 updated: "2026-12-03T16:22:32-05:00"
 type: article
 published: "2026"
+doi: "10.1080/0969594X.2026.2738711"
 sources: ['raw/papers/rasooli-emotional-regulation-feedback-teachers-peers-ai-2026.md']
 confidence: low
 evidence_context: educational

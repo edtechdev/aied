@@ -4,6 +4,7 @@ created: "2026-09-25T20:37:17-04:00"
 updated: "2026-09-25T21:56:00-04:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70307"
 foundations: [teacher-role, agency]
 pedagogy: [scaffolding, critical-pedagogy]
 technology: [generative-ai]

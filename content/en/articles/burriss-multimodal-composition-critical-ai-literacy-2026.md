@@ -1,5 +1,6 @@
 ---
 title: "\"Young Scholar[s] on the Beat\": Multimodal composition as a form of critical AI literacy pedagogy"
+doi: "10.1002/jaal.70064"
 created: "2026-09-14T06:10:00-04:00"
 updated: "2026-10-23T22:25:56-04:00"
 type: article

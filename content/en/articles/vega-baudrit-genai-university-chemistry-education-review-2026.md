@@ -1,5 +1,6 @@
 ---
 title: "Generative artificial intelligence in university chemistry education: a critical review using Johnstone’s chemistry triplet and Biggs’ 3P model"
+doi: "10.3389/feduc.2026.1918707"
 created: "2026-09-23T12:30:00-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

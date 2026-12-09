@@ -1,5 +1,6 @@
 ---
 title: "Developing and assessing second language listening and speaking: Does AI make it better?"
+doi: "10.1017/S0267190525100111"
 created: "2026-10-23T09:40:33-04:00"
 updated: "2026-10-23T09:40:33-04:00"
 type: article

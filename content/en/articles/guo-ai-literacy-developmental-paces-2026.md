@@ -1,5 +1,6 @@
 ---
 title: "Demystifying AI Literacy Across Developmental Stages: An Integrative Review and the PACES Framework"
+doi: "10.1016/j.caeai.2026.100693"
 created: "2026-11-13T00:45:00-05:00"
 updated: "2026-11-13T10:45:00-05:00"
 type: article

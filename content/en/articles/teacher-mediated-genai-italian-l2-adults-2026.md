@@ -7,6 +7,7 @@ authors: ["Marzano, D.", "Fioravanti, A.", "Medaglia, C. M.", "Senese, A.", "Muc
 published: "2026-12-04"
 venue: "Frontiers in Education"
 source_url: "https://doi.org/10.3389/feduc.2026.1974400"
+doi: "10.3389/feduc.2026.1974400"
 foundations: [teacher-ai-competency, teacher-role]
 pedagogy: [scaffolding, online-teaching-and-learning]
 technology: [generative-ai, multimodal]

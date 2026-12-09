@@ -1,5 +1,6 @@
 ---
 title: "VETTING: A dual-LLM framework for in-loop safety verification via policy isolation in educational AI"
+doi: "10.1016/j.caeai.2026.100646"
 created: "2026-06-03T04:33:04-04:00"
 updated: "2026-09-20T08:16:03-04:00"
 type: article

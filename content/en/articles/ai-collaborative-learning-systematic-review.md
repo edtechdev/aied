@@ -1,5 +1,6 @@
 ---
 title: "A systematic review of AI-powered collaborative learning in higher education: Trends and outcomes from the last decade"
+doi: "10.1016/j.ssaho.2025.101335"
 created: "2026-08-11T06:15:03-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

@@ -10,6 +10,7 @@ level: [higher ed, undergraduate, secondary]
 audience: [instructors, administrators, researchers]
 sources: ['raw/papers/pham-genai-tutor-or-shortcut-2026.md']
 source_url: "https://osf.io/preprints/edarxiv/879sp_v1/"
+doi: "10.35542/osf.io/879sp_v1"
 source_depth: full text
 confidence: high
 contributors: [editor]

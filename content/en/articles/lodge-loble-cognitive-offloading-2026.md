@@ -1,5 +1,6 @@
 ---
 title: Artificial intelligence, cognitive offloading and implications for education
+doi: "10.71741/4pyxmbnjaq.31302475"
 created: "2026-08-07T04:33:04-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article

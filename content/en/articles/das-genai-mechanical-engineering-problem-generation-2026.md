@@ -12,6 +12,7 @@ page_kind: [evaluation]
 evidence_context: educational
 sources: ['raw/papers/das-genai-mechanical-engineering-problem-generation-2026.md']
 source_url: "https://doi.org/10.1007/s41979-026-00189-0"
+doi: "10.1007/s41979-026-00189-0"
 confidence: medium
 contributors: [editor]
 ai_assist:

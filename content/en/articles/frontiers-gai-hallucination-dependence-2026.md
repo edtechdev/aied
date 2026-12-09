@@ -1,5 +1,6 @@
 ---
 title: "GAI hallucinations and user dependence: cognitive-affective responses and individual differences"
+doi: "10.3389/fpsyg.2026.1939367"
 created: "2026-10-11T08:05:00-04:00"
 updated: "2026-10-11T08:05:00-04:00"
 type: article

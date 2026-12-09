@@ -11,6 +11,7 @@ level: [higher ed]
 audience: [instructors, faculty developers, administrators]
 sources: ['raw/papers/genai-lecturers-resource-constrained-he-2026.md']
 source_url: "https://doi.org/10.1007/s44217-026-02416-7"
+doi: "10.1007/s44217-026-02416-7"
 source_depth: full text
 confidence: high
 contributors: [editor]

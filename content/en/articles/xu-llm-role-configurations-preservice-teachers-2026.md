@@ -13,6 +13,7 @@ audience: [instructors, researchers]
 page_kind: [evaluation]
 sources: ['raw/papers/xu-llm-role-configurations-preservice-teachers-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111981"
+doi: "10.3390/educsci16111981"
 source_depth: full text
 confidence: medium
 evidence_context: educational

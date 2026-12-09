@@ -1,5 +1,6 @@
 ---
 title: "“AI is reducing options I had used”: exploring faculty perceptions of accessible course design in a ChatGPT world"
+doi: "10.35542/osf.io/e4hmv_v1"
 created: "2026-09-21T09:24:09-04:00"
 updated: "2026-09-21T09:24:09-04:00"
 type: article

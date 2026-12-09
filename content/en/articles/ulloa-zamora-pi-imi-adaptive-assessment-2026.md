@@ -7,6 +7,7 @@ authors: ["Ulloa-Zamora, M.", "Burbano Gonz√°lez, D. C.", "Galeazzi, L.", "Barr√
 published: "2026"
 venue: "Frontiers in Education, 11, 1956524"
 source_url: "https://doi.org/10.3389/feduc.2026.1956524"
+doi: "10.3389/feduc.2026.1956524"
 technology: [adaptive-learning, personalized-learning, learning-analytics]
 methods: [quantitative-research]
 assessment: [assessment-validity, educational-measurement]

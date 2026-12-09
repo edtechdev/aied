@@ -1,5 +1,6 @@
 ---
 title: "Navigating the challenges of Gen-AI in Chinese higher education: Balancing technological innovation with academic integrity and intellectual engagement"
+doi: "10.1016/j.caeo.2026.100397"
 created: "2026-08-16T10:19:32-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

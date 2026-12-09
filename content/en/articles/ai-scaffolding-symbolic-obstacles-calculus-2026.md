@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.29333_pr_19631.md']
 confidence: high
 published: "2026-10-16"
+doi: "10.29333/pr/19631"
 page_kind: [evaluation]
 research_method: [case study, thematic analysis]
 discipline: [math education]

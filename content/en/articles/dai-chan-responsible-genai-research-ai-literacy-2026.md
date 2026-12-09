@@ -1,5 +1,6 @@
 ---
 title: "Shaping responsible GenAI use in research through AI literacy-oriented guidelines: Insights from postgraduate students"
+doi: "10.1186/s41239-026-00609-6"
 created: "2026-09-06T08:12:00-04:00"
 updated: "2026-09-19T10:14:00-04:00"
 type: article

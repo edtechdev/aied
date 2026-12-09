@@ -4,6 +4,7 @@ created: "2026-11-04T17:21:00-05:00"
 updated: "2026-11-04T18:11:18-05:00"
 type: article
 published: "2026"
+doi: "10.1215/2834703X-12689873"
 sources: ['raw/papers/stillman-dear-gemini-pairr-critical-ai-literacies-2026.md']
 confidence: high
 page_kind: [framework, evaluation]

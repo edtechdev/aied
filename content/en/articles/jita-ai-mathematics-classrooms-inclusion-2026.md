@@ -6,6 +6,7 @@ updated: "2026-11-02T10:15:00-05:00"
 type: article
 sources: ['raw/papers/jita-ai-mathematics-classrooms-inclusion-2026.md']
 source_url: "https://doi.org/10.1080/2331186X.2026.2751871"
+doi: "10.1080/2331186X.2026.2751871"
 confidence: high
 page_kind: [synthesis]
 research_method: [literature review]

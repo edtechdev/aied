@@ -5,6 +5,7 @@ updated: "2026-11-28T19:20:00-05:00"
 type: article
 sources: ['raw/papers/lambert-genai-mental-health-support-students-2026.md']
 source_url: "https://doi.org/10.2196/96196"
+doi: "10.2196/96196"
 published: "2026"
 confidence: high
 evidence_context: educational

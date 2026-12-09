@@ -1,5 +1,6 @@
 ---
 title: "Integrating generative Artificial Intelligence into student learning: A systematic review from a TPACK perspective"
+doi: "10.1016/j.edurev.2025.100741"
 created: "2026-08-14T10:37:25-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

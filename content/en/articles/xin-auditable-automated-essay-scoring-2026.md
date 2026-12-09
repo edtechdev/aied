@@ -5,6 +5,7 @@ updated: "2026-11-10T20:50:00-05:00"
 type: article
 sources: ['raw/papers/xin-auditable-automated-essay-scoring-2026.md']
 source_url: "https://doi.org/10.66053/jaaie.v2i1.348"
+doi: "10.66053/jaaie.v2i1.348"
 source_depth: full text
 confidence: medium
 evidence_context: educational

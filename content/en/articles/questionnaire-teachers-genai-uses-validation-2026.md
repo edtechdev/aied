@@ -1,5 +1,6 @@
 ---
 title: "Design and validation of a questionnaire on teachers' uses of generative artificial intelligence"
+doi: "10.1016/j.caeo.2026.100332"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

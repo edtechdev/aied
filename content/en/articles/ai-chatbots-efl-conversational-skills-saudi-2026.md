@@ -7,6 +7,7 @@ authors: ["Hameed, A.", "Savaram, P."]
 published: "2026-12-08"
 venue: "Education Sciences, 16(12), 2104"
 source_url: "https://doi.org/10.3390/educsci16122104"
+doi: "10.3390/educsci16122104"
 pedagogy: [student-engagement, self-efficacy, anxiety-and-stress]
 technology: [conversational-ai, speech-and-voice-technologies, generative-ai]
 assessment: [oral-assessment, assessment]

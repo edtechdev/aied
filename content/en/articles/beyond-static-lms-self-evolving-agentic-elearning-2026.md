@@ -1,5 +1,6 @@
 ---
 title: "Beyond the Static LMS: A Conceptual Framework for Self-Evolving Agentic E-Learning Systems"
+doi: "10.35542/osf.io/27upe_v1"
 created: "2026-09-24T03:02:00-04:00"
 updated: "2026-09-24T03:02:00-04:00"
 type: article

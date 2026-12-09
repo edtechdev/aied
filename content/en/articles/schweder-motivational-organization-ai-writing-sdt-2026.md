@@ -1,5 +1,6 @@
 ---
 title: "Motivational organization in AI-supported writing: A self-determination perspective"
+doi: "10.1016/j.caeo.2026.100430"
 created: "2026-11-01T08:06:18-05:00"
 updated: "2026-11-01T08:06:18-05:00"
 type: article

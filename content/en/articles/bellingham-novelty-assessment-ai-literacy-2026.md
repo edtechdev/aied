@@ -7,6 +7,7 @@ authors: ["Bellingham, J.", "Alrofiai, F."]
 published: "2026"
 venue: "Frontiers in Education 11, 2015782"
 source_url: https://doi.org/10.3389/feduc.2026.2015782
+doi: "10.3389/feduc.2026.2015782"
 sources: ['raw/papers/bellingham-novelty-assessment-ai-literacy-2026.md']
 source_depth: full text
 confidence: medium

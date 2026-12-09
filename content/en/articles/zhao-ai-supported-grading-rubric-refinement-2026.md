@@ -5,6 +5,7 @@ updated: "2026-11-10T20:35:00-05:00"
 type: article
 sources: ['raw/papers/zhao-ai-supported-grading-rubric-refinement-2026.md']
 source_url: "https://doi.org/10.1145/3770762.3772545"
+doi: "10.1145/3770762.3772545"
 source_depth: full text
 confidence: medium
 evidence_context: educational

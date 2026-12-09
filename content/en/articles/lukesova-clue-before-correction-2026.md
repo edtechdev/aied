@@ -1,5 +1,6 @@
 ---
 title: "Clue before correction: ChatGPT-enhanced strategy for promoting autonomous and reflective language learning"
+doi: "10.1080/17501229.2025.2612532"
 created: "2026-08-23T08:10:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

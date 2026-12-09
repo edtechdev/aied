@@ -13,6 +13,7 @@ page_kind: [synthesis]
 published: "2026"
 sources: ['raw/papers/aslam-ai-literacy-frameworks-university-curricula-2026.md']
 source_url: "https://doi.org/10.5590/JERAP.2026.16.2354"
+doi: "10.5590/JERAP.2026.16.2354"
 confidence: medium
 evidence_context: educational
 contributors: [editor]

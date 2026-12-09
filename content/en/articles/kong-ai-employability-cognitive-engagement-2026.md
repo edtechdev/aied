@@ -4,6 +4,7 @@ created: "2026-11-04T13:24:11-05:00"
 updated: "2026-11-04T15:00:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/fpsyg.2026.1987347"
 confidence: medium
 page_kind: [synthesis]
 research_method: [literature review]

@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3390_bs16081431.md']
 confidence: high
 published: "2026"
+doi: "10.3390/bs16081431"
 page_kind: [synthesis]
 research_method: [literature review]
 level: [adult learning, higher ed, secondary]

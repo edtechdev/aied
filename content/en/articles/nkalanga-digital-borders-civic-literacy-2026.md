@@ -15,6 +15,7 @@ audience: [instructors, policymakers, researchers]
 page_kind: [synthesis]
 sources: ['raw/papers/nkalanga-digital-borders-civic-literacy-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1929612"
+doi: "10.3389/feduc.2026.1929612"
 confidence: high
 contributors: [editor]
 ai_assist:

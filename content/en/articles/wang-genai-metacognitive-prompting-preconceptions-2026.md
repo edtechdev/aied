@@ -1,5 +1,6 @@
 ---
 title: "GenAI-based metacognitive prompting in collaborative inquiry: A comparison across diverse preconception groups"
+doi: "10.1111/bjet.70095"
 created: "2026-11-01T05:44:32-05:00"
 updated: "2026-11-01T06:30:00-05:00"
 type: article

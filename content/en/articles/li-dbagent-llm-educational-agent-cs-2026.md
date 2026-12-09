@@ -1,5 +1,6 @@
 ---
 title: "The impact of an LLM-based educational agent on learning achievement, cognitive dynamics, and student perceptions in computer science education"
+doi: "10.1186/s40594-026-00641-y"
 created: "2026-08-22T05:20:54-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

@@ -4,6 +4,7 @@ created: "2026-10-26T04:10:00-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026-10-22"
+doi: "10.3390/computers15110745"
 page_kind: [synthesis]
 research_method: [literature review, thematic analysis]
 discipline: [teacher education]

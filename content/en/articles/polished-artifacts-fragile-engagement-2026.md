@@ -1,5 +1,6 @@
 ---
 title: "Polished Artifacts, Fragile Engagement? Tackling the Challenge of Reduced Epistemic Effort in Human-AI Knowledge Construction"
+doi: "10.35542/osf.io/b8zjk_v1"
 created: "2026-08-10T09:10:02-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

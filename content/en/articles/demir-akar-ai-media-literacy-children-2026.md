@@ -1,5 +1,6 @@
 ---
 title: "Transforming clicks into critical thinking: An AI-based media literacy program for children"
+doi: "10.1016/j.ijaied.2026.100002"
 created: "2026-09-03T13:40:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

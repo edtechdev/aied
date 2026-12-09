@@ -1,5 +1,6 @@
 ---
 title: "Delegation Is Not Assistance: Agentic AI and Assessment Governance in Higher Education — A Comparative Documentary Analysis of 12 Universities"
+doi: "10.53797/ujssh.v5i2.19.2026"
 created: "2026-10-16T07:00:00-04:00"
 updated: "2026-10-16T07:00:00-04:00"
 type: article

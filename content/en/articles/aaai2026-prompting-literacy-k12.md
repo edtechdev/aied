@@ -1,5 +1,6 @@
 ---
 title: "Learning to Use AI for Learning: Teaching Responsible Use of AI Chatbot to K-12 Students Through an AI Literacy Module"
+doi: "10.1609/aaai.v40i28.36924"
 created: "2026-08-06T04:33:04-04:00"
 updated: "2026-09-19T07:42:07-04:00"
 type: article

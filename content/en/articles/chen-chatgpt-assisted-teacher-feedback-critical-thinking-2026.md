@@ -4,6 +4,7 @@ created: "2026-09-25T20:37:37-04:00"
 updated: "2026-09-25T21:52:24-04:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70315"
 foundations: [critical-thinking, teacher-role]
 pedagogy: [scaffolding]
 technology: [generative-ai, human-in-the-loop-ai]

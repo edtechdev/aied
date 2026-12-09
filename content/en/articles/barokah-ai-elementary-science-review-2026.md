@@ -5,6 +5,7 @@ updated: "2026-11-15T06:40:00-05:00"
 type: article
 sources: ['raw/papers/barokah-ai-elementary-science-review-2026.md']
 source_url: "https://doi.org/10.64268/jsee.v2i1.137"
+doi: "10.64268/jsee.v2i1.137"
 published: "2026-05-20"
 confidence: high
 evidence_context: educational

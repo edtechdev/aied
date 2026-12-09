@@ -1,5 +1,6 @@
 ---
 title: "Reimagining teacher-AI co-design in learning task design: trends and perspectives"
+doi: "10.1057/s41599-026-06981-y"
 created: "2026-09-02T09:50:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

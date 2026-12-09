@@ -1,5 +1,6 @@
 ---
 title: "AI literacy and graduate employability in the age of artificial intelligence: The mediating role of career adaptability and the moderating role of growth mindset"
+doi: "10.1016/j.ssaho.2026.103551"
 created: "2026-10-04T05:35:00-04:00"
 updated: "2026-10-04T05:35:00-04:00"
 type: article

@@ -7,6 +7,7 @@ authors: ["Zu, Y."]
 published: "2026-12-07"
 venue: "Frontiers in Psychology, 17, 2014568"
 source_url: "https://doi.org/10.3389/fpsyg.2026.2014568"
+doi: "10.3389/fpsyg.2026.2014568"
 foundations: [agency, teacher-role, ai-literacy]
 pedagogy: [self-regulated-learning, metacognition]
 technology: [generative-ai, llm]

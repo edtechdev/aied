@@ -4,6 +4,7 @@ created: "2026-10-31T09:25:00-04:00"
 updated: "2026-10-31T09:25:00-04:00"
 type: article
 published: "2025"
+doi: "10.1186/s41077-025-00396-6"
 sources: ['raw/papers/cheng-ai-detection-tools-humans-2025.md']
 confidence: high
 page_kind: [evaluation]

@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence ethical awareness of university students in Ghana: A network and latent profile analyses"
+doi: "10.1016/j.caeai.2026.100652"
 created: "2026-09-20T08:15:50-04:00"
 updated: "2026-09-20T09:23:48-04:00"
 type: article

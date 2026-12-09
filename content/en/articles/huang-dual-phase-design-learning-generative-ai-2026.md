@@ -7,6 +7,7 @@ authors: ["Huang, M.", "Liu, J.", "Yang, R.", "Lo, C.-H."]
 published: "2026"
 venue: "Developing Academic Practice, April 2026, pp. 99–114"
 source_url: https://doi.org/10.3828/dap.2026.15
+doi: "10.3828/dap.2026.15"
 sources: ['raw/papers/huang-dual-phase-design-learning-generative-ai-2026.md']
 source_depth: full text
 confidence: high

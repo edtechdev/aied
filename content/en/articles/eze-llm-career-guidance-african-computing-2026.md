@@ -9,6 +9,7 @@ ethics: [global-south, equity-in-ai-education, bias-mitigation, ethics]
 methods: [qualitative-research]
 sources: ['raw/papers/eze-llm-career-guidance-african-computing-2026.md']
 source_url: "https://doi.org/10.1016/j.caeo.2026.100425"
+doi: "10.1016/j.caeo.2026.100425"
 source_depth: full text
 confidence: high
 evidence_context: educational

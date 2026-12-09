@@ -7,6 +7,7 @@ authors: ["Jin, X.", "Li, L."]
 published: "2026"
 venue: "Frontiers in Psychology, 17, 1851452"
 source_url: "https://doi.org/10.3389/fpsyg.2026.1851452"
+doi: "10.3389/fpsyg.2026.1851452"
 technology: [generative-ai, llm]
 foundations: [human-ai-collaboration]
 pedagogy: [self-regulated-learning, student-engagement, creativity]

@@ -7,6 +7,7 @@ authors: ["Zahorodko, P."]
 published: "2026-12-06"
 venue: "EdArXiv preprint"
 source_url: "https://doi.org/10.35542/osf.io/dw6nm_v1"
+doi: "10.35542/osf.io/dw6nm_v1"
 pedagogy: [scaffolding, problem-solving]
 assessment: [feedback]
 technology: [generative-ai, llm, intelligent-tutoring]

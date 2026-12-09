@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence in distance education: a systematic review of emerging pedagogical, cognitive and institutional dynamics"
+doi: "10.1108/QRDE-12-2025-0027"
 created: "2026-08-20T04:40:00-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Trust and interaction design in AI-enabled systems: a systematic literature review"
+doi: "10.3389/fpsyg.2026.1932655"
 created: "2026-09-23T12:50:00-04:00"
 updated: "2026-09-23T13:40:00-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "From AI intuition to AI literacy: A dual framework for K-12 education"
+doi: "10.52358/mm.vi25.576"
 created: "2026-09-08T09:07:05-04:00"
 updated: "2026-09-19T07:12:05-04:00"
 type: article

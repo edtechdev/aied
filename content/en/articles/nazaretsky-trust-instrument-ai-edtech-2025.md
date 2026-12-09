@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/nazaretsky-trust-instrument-ai-edtech-2025.md']
 confidence: high
 published: "2025-06"
+doi: "10.1016/j.caeai.2025.100368"
 page_kind: [evaluation]
 research_method: [instrument development, survey]
 level: [higher ed]

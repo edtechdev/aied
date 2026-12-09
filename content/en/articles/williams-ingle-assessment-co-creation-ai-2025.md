@@ -1,5 +1,6 @@
 ---
 title: "Assessment design through co-creation: Student-staff partnership in evaluating the impact of artificial intelligence"
+doi: "10.15173/ijsap.v9i1.5802"
 created: "2026-08-31T09:45:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

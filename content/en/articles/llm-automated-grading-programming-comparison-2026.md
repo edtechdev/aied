@@ -1,5 +1,6 @@
 ---
 title: "A systematic comparison of Large Language Models for automated assignment assessment in programming education: Exploring the importance of architecture and vendor"
+doi: "10.1016/j.caeo.2026.100364"
 created: "2026-08-16T10:55:19-04:00"
 updated: "2026-09-19T12:04:28-04:00"
 type: article

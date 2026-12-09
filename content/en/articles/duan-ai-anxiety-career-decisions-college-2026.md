@@ -1,5 +1,6 @@
 ---
 title: "The impact of AI anxiety on career decisions of college students"
+doi: "10.1038/s41598-026-37648-y"
 created: "2026-08-25T07:46:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

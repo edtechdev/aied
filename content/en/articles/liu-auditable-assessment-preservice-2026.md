@@ -11,6 +11,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, curriculum designers, assessment designers, administrators]
 sources: ['raw/papers/liu-auditable-assessment-preservice-2026.md']
 source_url: "https://link.springer.com/article/10.1007/s44217-026-02403-y"
+doi: "10.1007/s44217-026-02403-y"
 source_depth: full text
 confidence: high
 contributors: [editor]

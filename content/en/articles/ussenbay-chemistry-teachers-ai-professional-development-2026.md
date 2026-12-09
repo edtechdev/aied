@@ -6,6 +6,7 @@ updated: "2026-11-12T18:40:00-05:00"
 type: article
 sources: ['raw/papers/ussenbay-chemistry-teachers-ai-professional-development-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1961742"
+doi: "10.3389/feduc.2026.1961742"
 confidence: high
 page_kind: [evaluation]
 research_method: [quasi-experiment]

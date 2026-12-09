@@ -1,5 +1,6 @@
 ---
 title: "From AI anxiety to strategic regulation: How university students transform generative AI into a strategic learning resource"
+doi: "10.1016/j.caeai.2026.100622"
 created: "2026-08-18T14:55:00-04:00"
 updated: "2026-09-19T07:42:07-04:00"
 type: article

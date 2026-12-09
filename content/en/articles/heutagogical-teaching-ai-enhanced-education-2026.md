@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/heutagogical-teaching-ai-enhanced-education-2026.md']
 confidence: high
 published: "2026"
+doi: "10.3389/feduc.2026.1905833"
 page_kind: [framework]
 research_method: [survey, thematic analysis]
 discipline: [teacher education]

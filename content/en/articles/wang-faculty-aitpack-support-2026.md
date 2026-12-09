@@ -4,6 +4,7 @@ created: "2026-11-27T01:33:12-05:00"
 updated: "2026-11-27T01:38:00-05:00"
 type: article
 published: "2026-09-03"
+doi: "10.3389/feduc.2026.1923624"
 sources: ['raw/papers/wang-faculty-aitpack-support-2026.md']
 confidence: low
 evidence_context: educational

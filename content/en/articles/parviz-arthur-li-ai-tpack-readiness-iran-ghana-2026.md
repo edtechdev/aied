@@ -1,5 +1,6 @@
 ---
 title: "Iranian and Ghanaian Secondary School Teachers’ Self-Reported AI-TPACK Readiness"
+doi: "10.1016/j.caeo.2026.100437"
 created: "2026-12-06T08:17:00-05:00"
 updated: "2026-12-06T09:36:13-05:00"
 type: article

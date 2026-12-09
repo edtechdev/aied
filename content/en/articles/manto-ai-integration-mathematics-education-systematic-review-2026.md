@@ -1,5 +1,6 @@
 ---
 title: "AI integration in mathematics education: A systematic review of implementation challenges and pedagogical implications (2017-2025)"
+doi: "10.1016/j.ssaho.2026.103147"
 created: "2026-10-15T21:15:00-04:00"
 updated: "2026-10-15T21:15:00-04:00"
 type: article

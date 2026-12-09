@@ -13,6 +13,7 @@ page_kind: [evaluation]
 evidence_context: mixed
 sources: ['raw/papers/nguyen-deepe-f-vietnamese-agentic-llm-2026.md']
 source_url: "https://doi.org/10.48550/arXiv.2609.31568"
+doi: "10.48550/arXiv.2609.31568"
 confidence: medium
 contributors: [editor]
 ai_assist:

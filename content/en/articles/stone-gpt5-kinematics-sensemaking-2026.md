@@ -17,6 +17,7 @@ methods: [qualitative-research, quantitative-research]
 confidence: high
 sources: ['raw/papers/stone-gpt5-kinematics-sensemaking-2026.md']
 source_url: "https://arxiv.org/abs/2611.13404"
+doi: "10.48550/arXiv.2611.13404"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

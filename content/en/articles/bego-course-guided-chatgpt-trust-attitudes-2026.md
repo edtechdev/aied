@@ -7,6 +7,7 @@ authors: ["Bego, C. R.", "Thompson, A. K.", "Danovitch, J.", "Hicks, T."]
 published: "2026-07-31"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B49A-99-43338
+doi: "10.18260/B49A-99-43338"
 foundations: [ai-literacy, human-ai-collaboration, misconceptions]
 pedagogy: [experiential-learning, prior-knowledge, student-ai-interaction]
 technology: [generative-ai, llm, conversational-ai]

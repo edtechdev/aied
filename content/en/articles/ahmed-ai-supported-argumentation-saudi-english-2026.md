@@ -7,6 +7,7 @@ authors: ["Ahmed, S. N.", "Rehman, S. u.", "Hamid, S."]
 published: "2026"
 venue: "Assessment in Education: Principles, Policy & Practice"
 source_url: https://doi.org/10.1080/0969594X.2026.2736621
+doi: "10.1080/0969594X.2026.2736621"
 sources: ['raw/papers/ahmed-ai-supported-argumentation-saudi-english-2026.md']
 source_depth: full text
 confidence: high

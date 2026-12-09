@@ -1,5 +1,6 @@
 ---
 title: "Changes in pre-service physics teachers' TPACK and collaborative problem solving associated with an AI-supported CTD-PBL module: A quasi-experimental study"
+doi: "10.3390/info17070688"
 created: "2026-09-18T05:10:00-04:00"
 updated: "2026-09-19T10:43:18-04:00"
 type: article

@@ -5,6 +5,7 @@ updated: "2026-11-13T00:40:00-05:00"
 type: article
 sources: ['raw/papers/kreijkes-llm-note-taking-reading-comprehension-2026.md']
 source_url: "https://doi.org/10.1016/j.compedu.2025.105514"
+doi: "10.1016/j.compedu.2025.105514"
 source_depth: full text
 confidence: high
 evidence_context: educational

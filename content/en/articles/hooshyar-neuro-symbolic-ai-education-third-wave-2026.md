@@ -7,6 +7,7 @@ authors: ["Hooshyar, D.", "Ghosh, A.", "Schneider, B.", "Šír, G.", "Cukurova, 
 published: "2026-12-03"
 venue: "Preprints.org"
 source_url: "https://doi.org/10.20944/preprints202612.0428.v1"
+doi: "10.20944/preprints202612.0428.v1"
 foundations: [ai-literacy]
 pedagogy: [scaffolding, productive-failure]
 technology: [generative-ai, llm, knowledge-graph, intelligent-tutoring]

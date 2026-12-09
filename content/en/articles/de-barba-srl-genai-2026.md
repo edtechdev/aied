@@ -9,6 +9,7 @@ technology: [generative-ai, learning-analytics]
 research_method: [theoretical analysis]
 sources: ['raw/papers/de-barba-srl-genai-2026.md']
 source_url: 'https://doi.org/10.20851/ll.v7.75'
+doi: "10.20851/ll.v7.75"
 confidence: high
 audience: [researchers, learning analytics designers, instructional designers]
 page_kind: [framework]

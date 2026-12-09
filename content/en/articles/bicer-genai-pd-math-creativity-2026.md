@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/bicer-genai-pd-math-creativity-2026.md']
 confidence: high
 published: "2026"
+doi: "10.1007/s11858-026-01816-1"
 page_kind: [evaluation]
 research_method: [case study]
 discipline: [math education, teacher education]

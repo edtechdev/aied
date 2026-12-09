@@ -7,6 +7,7 @@ authors: ["Rohmah, M.", "Rahmadani, R.", "Afifah, S.", "Ismail, K.", "Juliana, F
 published: "2026"
 venue: "Nexural, Vol. 1, No. 2, pp. 124–130"
 source_url: https://doi.org/10.71200/nexural.v1.i2.345
+doi: "10.71200/nexural.v1.i2.345"
 sources: ['raw/papers/rohmah-genai-literacy-self-efficacy-responsible-learning-2026.md']
 source_depth: full text
 confidence: high

@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [instructors, administrators, researchers]
 sources: ['raw/papers/gouroubera-genai-benin-2026.md']
 source_url: "https://doi.org/10.1016/j.caeo.2026.100431"
+doi: "10.1016/j.caeo.2026.100431"
 source_depth: full text
 confidence: high
 contributors: [editor]

@@ -1,5 +1,6 @@
 ---
 title: "LLM-generated formative feedback in education: A qualitative systematic literature review"
+doi: "10.1016/j.caeo.2026.100374"
 created: "2026-08-16T10:55:19-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

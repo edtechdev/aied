@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence as a cognitive partner: a developmental framework for human-AI co-regulation in learning"
+doi: "10.3389/fdpys.2026.1835258"
 created: "2026-08-16T04:26:01-04:00"
 updated: "2026-11-12T19:20:00-05:00"
 type: article

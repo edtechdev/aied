@@ -9,6 +9,7 @@ venue: "ASCILITE 2026: The Future is Connection, 73-83"
 sources: ['raw/papers/bryant-university-of-trust-generative-distrust-2026.md']
 source_depth: full text
 source_url: "https://doi.org/10.65106/apubs.2026.3341"
+doi: "10.65106/apubs.2026.3341"
 confidence: medium
 evidence_context: educational
 research_method: [theoretical analysis]

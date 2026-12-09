@@ -7,6 +7,7 @@ authors: ["Hashem, R."]
 published: "2026-10-29"
 venue: "Frontiers in Education"
 source_url: https://doi.org/10.3389/feduc.2026.1953305
+doi: "10.3389/feduc.2026.1953305"
 foundations: [academic-integrity, ai-literacy, theories-and-frameworks]
 pedagogy: [student-engagement, critical-pedagogy]
 technology: [generative-ai]

@@ -1,5 +1,6 @@
 ---
 title: "Institutional approaches to artificial intelligence policy and guidance in health informatics and information management education: emerging trends and inconsistencies"
+doi: "10.1093/jamia/ocag150"
 created: "2026-09-15T17:05:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

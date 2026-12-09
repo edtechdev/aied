@@ -7,6 +7,7 @@ type: article
 authors: ["Te'eni, D.", "Yahav, I.", "Schwartz, D."]
 venue: "AI & SOCIETY 41:237-250"
 source_url: https://doi.org/10.1007/s00146-025-02401-y
+doi: "10.1007/s00146-025-02401-y"
 evidence_context: non_educational
 pedagogy: [lifelong-learning]
 technology: [human-in-the-loop-ai, machine-learning]

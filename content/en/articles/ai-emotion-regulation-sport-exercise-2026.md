@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3390_bs16071173.md']
 confidence: high
 published: "2026"
+doi: "10.3390/bs16071173"
 page_kind: [framework]
 research_method: [position paper]
 level: [higher ed, undergraduate]

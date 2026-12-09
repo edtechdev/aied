@@ -4,6 +4,7 @@ created: "2026-11-27T05:31:00-05:00"
 updated: "2026-11-27T14:10:00-05:00"
 type: article
 published: "2026-10-06"
+doi: "10.3389/feduc.2026.1893582"
 sources: ['raw/papers/ren-ai-constructivist-scaffold-anaesthesia-2026.md']
 confidence: low
 evidence_context: educational

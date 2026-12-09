@@ -6,6 +6,7 @@ type: article
 published: "2026-11-27"
 authors: [Claire Christensen, Jennifer Nakamura, Gullnar Syed, Mallory Scott, Madeline Cincebeaux, Anirban Roy, Ramneet Kaur]
 venue: "Frontiers in Education, 11"
+doi: "10.3389/feduc.2026.2020573"
 foundations: [design-thinking, learning-design]
 pedagogy: [active-learning, student-engagement]
 technology: [generative-ai, llm]

@@ -7,6 +7,7 @@ authors: ["High, M. D."]
 published: "2026"
 venue: "Developing Academic Practice, April 2026"
 source_url: https://doi.org/10.3828/dap.2026.13
+doi: "10.3828/dap.2026.13"
 sources: ['raw/papers/david-high-film-studies-assessment-genai-2026.md']
 source_depth: full text
 confidence: medium

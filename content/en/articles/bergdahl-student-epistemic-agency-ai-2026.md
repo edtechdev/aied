@@ -4,6 +4,7 @@ created: "2026-10-26T10:15:31-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026-10-26"
+doi: "10.1186/s40561-026-00464-y"
 page_kind: [evaluation]
 research_method: [survey, case study]
 discipline: []

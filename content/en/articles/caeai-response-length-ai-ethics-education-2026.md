@@ -1,5 +1,6 @@
 ---
 title: "Response-Length Confounding in Participant–Morpheme Networks: A Length-Controlled Test in AI Ethics Education"
+doi: "10.1016/j.caeai.2026.100685"
 created: "2026-10-04T10:39:01-04:00"
 updated: "2026-10-04T10:39:01-04:00"
 type: article

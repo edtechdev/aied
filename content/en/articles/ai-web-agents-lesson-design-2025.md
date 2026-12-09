@@ -1,5 +1,6 @@
 ---
 title: "AI Web Agents Can Effectively Guide Lesson Design and Predict Student Outcomes"
+doi: "10.1007/978-3-031-98417-4_21"
 created: "2026-09-05T00:10:31-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

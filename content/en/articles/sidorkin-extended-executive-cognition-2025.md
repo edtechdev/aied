@@ -5,6 +5,7 @@ updated: "2026-11-12T18:00:00-05:00"
 type: article
 sources: ['raw/papers/sidorkin-extended-executive-cognition-2025.md']
 source_url: "https://doi.org/10.1016/j.caeo.2025.100294"
+doi: "10.1016/j.caeo.2025.100294"
 source_depth: full text
 confidence: high
 evidence_context: educational

@@ -1,5 +1,6 @@
 ---
 title: "Exploring the implementation of the Pepper social robot in formal education: A scoping review"
+doi: "10.1007/s44322-026-00072-1"
 created: "2026-08-13T19:01:35-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

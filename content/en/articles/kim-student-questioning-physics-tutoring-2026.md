@@ -5,6 +5,7 @@ updated: "2026-12-03T01:38:00-05:00"
 type: article
 authors: ["Eunhye Kim", "Hunkoog Jho"]
 venue: "Journal of Science Education and Technology"
+doi: "10.1007/s10956-026-10369-7"
 published: "2026"
 evidence_context: educational
 foundations: [agency]

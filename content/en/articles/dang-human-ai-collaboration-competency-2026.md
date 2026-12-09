@@ -4,6 +4,7 @@ created: "2026-09-29T09:21:42-04:00"
 updated: "2026-09-29T09:26:59-04:00"
 type: article
 published: "2026"
+doi: "10.1080/03075079.2026.2740136"
 foundations: [human-ai-collaboration]
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]

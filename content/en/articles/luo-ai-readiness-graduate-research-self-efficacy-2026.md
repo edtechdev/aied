@@ -5,6 +5,7 @@ updated: "2026-11-15T06:40:00-05:00"
 type: article
 sources: ['raw/papers/luo-ai-readiness-graduate-research-self-efficacy-2026.md']
 source_url: "https://doi.org/10.3390/bs16081313"
+doi: "10.3390/bs16081313"
 published: "2026"
 confidence: high
 evidence_context: educational

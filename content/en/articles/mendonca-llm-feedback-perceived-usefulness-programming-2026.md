@@ -1,5 +1,6 @@
 ---
 title: "Perceived usefulness and intention to use large language model-generated feedback across three educational levels: a user-centred study in programming"
+doi: "10.3389/feduc.2026.1934069"
 created: "2026-09-23T12:30:00-04:00"
 updated: "2026-10-28T01:06:31-04:00"
 type: article

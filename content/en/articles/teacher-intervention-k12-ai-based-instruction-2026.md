@@ -1,5 +1,6 @@
 ---
 title: "Teacher intervention in K-12 AI-based instruction: a systematic review of processes, strategies, and effects"
+doi: "10.1186/s40561-026-00461-1"
 created: "2026-09-12T13:10:00-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article

@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["David Yarwood"]
 venue: "Journal of Learning Development in Higher Education 40"
+doi: "10.47408/jldhe.vi40.1667"
 evidence_context: educational
 foundations: [critiques-of-ai-in-education, teacher-role]
 pedagogy: [critical-pedagogy, active-learning]

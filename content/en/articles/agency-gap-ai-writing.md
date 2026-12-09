@@ -1,5 +1,6 @@
 ---
 title: "The agency gap in AI-supported writing: How reactive and proactive agent designs shape multimodal reasoning"
+doi: "10.1016/j.caeai.2026.100655"
 created: "2026-08-03T04:33:04-04:00"
 updated: "2026-10-31T15:37:04-04:00"
 type: article

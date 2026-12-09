@@ -14,6 +14,7 @@ foundations: [cognitive-offloading, critical-thinking]
 confidence: medium
 sources: ['raw/papers/giannakos-llm-support-programming-engagement-2026.md']
 source_url: "https://doi.org/10.1016/j.chbah.2026.100421"
+doi: "10.1016/j.chbah.2026.100421"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -1,5 +1,6 @@
 ---
 title: "Arthur: An artificial intelligence powered teaching assistant system for Engineering Economics class"
+doi: "10.1016/j.ijaied.2026.100003"
 created: "2026-09-03T14:00:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

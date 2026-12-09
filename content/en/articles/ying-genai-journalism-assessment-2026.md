@@ -1,5 +1,6 @@
 ---
 title: "From Classroom Design to Newsroom Practice: Assessment Intervention Designing GenAI"
+doi: "10.53761/4281ht04"
 created: "2026-08-20T08:40:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

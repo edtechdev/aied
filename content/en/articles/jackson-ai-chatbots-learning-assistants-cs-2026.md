@@ -7,6 +7,7 @@ authors: ["Jackson, T.", "Mware, N.", "Jiang, H."]
 published: "2026-09-30"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B4D7-9A-56086
+doi: "10.18260/B4D7-9A-56086"
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [scaffolding, socratic-method, active-learning, student-ai-interaction]
 technology: [conversational-ai, intelligent-tutoring, generative-ai, llm, prompt-engineering]

@@ -4,6 +4,7 @@ created: "2026-11-13T07:21:57-05:00"
 updated: "2026-11-13T10:45:00-05:00"
 type: article
 published: 2026-03-20
+doi: "10.1016/j.ssaho.2026.102699"
 sources: ['raw/papers/socorro-philosophical-leadership-ai-2026.md']
 source_depth: full text
 confidence: medium

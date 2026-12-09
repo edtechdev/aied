@@ -1,5 +1,6 @@
 ---
 title: "Feedback futures: beyond the limits of human and GenAI capacities"
+doi: "10.1080/02602938.2026.2672830"
 created: "2026-08-03T04:33:04-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

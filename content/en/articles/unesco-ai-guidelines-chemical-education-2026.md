@@ -1,5 +1,6 @@
 ---
 title: "Translating UNESCO artificial intelligence guidelines to chemical education and its intersection with sustainable development goals"
+doi: "10.1021/acs.jchemed.5c00819"
 created: "2026-08-19T12:42:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

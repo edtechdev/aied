@@ -7,6 +7,7 @@ authors: ["Liu, H.", "Wang, T.", "Shen, J."]
 published: "2027"
 venue: "The Asia-Pacific Education Researcher, 36:13"
 source_url: https://doi.org/10.1007/s40299-026-01159-1
+doi: "10.1007/s40299-026-01159-1"
 sources: ['raw/papers/liu-instructional-problem-solving-llm-review-2027.md']
 source_depth: full text
 confidence: high

@@ -7,6 +7,7 @@ authors: ["Zhang, M.", "Vate-U-Lan, P.", "Sriwisathiyakun, K."]
 published: "2026"
 venue: "Frontiers in Education, 11, 1984024"
 source_url: "https://doi.org/10.3389/feduc.2026.1984024"
+doi: "10.3389/feduc.2026.1984024"
 technology: [generative-ai, llm]
 methods: [qualitative-research]
 foundations: [ai-literacy, agentic-ai, theories-and-frameworks, theory-development-aied]

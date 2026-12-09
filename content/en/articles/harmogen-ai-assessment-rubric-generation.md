@@ -1,5 +1,6 @@
 ---
 title: "A hybrid reasoning framework for artificial intelligence assessment rubric generation in human and automated contexts: Evidence from an undergraduate programming course"
+doi: "10.1016/j.caeai.2026.100663"
 created: "2026-08-23T08:07:04-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

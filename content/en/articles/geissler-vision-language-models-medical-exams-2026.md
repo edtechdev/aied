@@ -4,6 +4,7 @@ created: "2026-12-01T09:25:09-05:00"
 updated: "2026-12-01T10:10:00-05:00"
 type: article
 published: "2026"
+doi: "10.1186/s12909-026-10929-w"
 sources: ['raw/papers/geissler-vision-language-models-medical-exams-2026.md']
 confidence: medium
 evidence_context: educational

@@ -6,6 +6,7 @@ type: article
 authors: ["Woodworth, J.", "Kharbach, M."]
 published: "2026"
 venue: "International Journal of AI in Pedagogy, Innovation, and Learning Futures, 2(1)"
+doi: "10.46787/ijaipil.v2i1.7728"
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [metacognition, scaffolding]
 technology: [generative-ai, llm]

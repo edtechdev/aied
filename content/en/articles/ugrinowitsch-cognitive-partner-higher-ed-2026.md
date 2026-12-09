@@ -4,6 +4,7 @@ created: "2026-11-27T01:33:00-05:00"
 updated: "2026-11-27T01:33:00-05:00"
 type: article
 published: "2026-07-17"
+doi: "10.3389/feduc.2026.1880704"
 sources: ['raw/papers/ugrinowitsch-cognitive-partner-higher-ed-2026.md']
 confidence: low
 evidence_context: educational

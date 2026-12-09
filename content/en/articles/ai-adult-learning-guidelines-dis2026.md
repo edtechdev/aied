@@ -1,5 +1,6 @@
 ---
 title: Guidelines for Designing AI Technologies to Support Adult Learning
+doi: "10.1145/3800645.3813102"
 created: "2026-08-06T04:33:04-04:00"
 updated: "2026-09-19T07:42:07-04:00"
 type: article

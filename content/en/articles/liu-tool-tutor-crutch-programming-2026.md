@@ -1,5 +1,6 @@
 ---
 title: "Tool, tutor, or crutch?: a grounded theory of cognitive scaffolding and offloading in AI-assisted programming education"
+doi: "10.1186/s40594-025-00592-w"
 created: "2026-08-22T05:12:36-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

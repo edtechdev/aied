@@ -9,6 +9,7 @@ assessment: [assessment]
 methods: [qualitative-research]
 sources: ['raw/papers/ellis-university-teacher-orientations-genai-2027.md']
 source_url: "https://doi.org/10.1016/j.tate.2026.105932"
+doi: "10.1016/j.tate.2026.105932"
 source_depth: full text
 confidence: medium
 evidence_context: educational

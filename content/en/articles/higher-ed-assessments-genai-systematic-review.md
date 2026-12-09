@@ -1,5 +1,6 @@
 ---
 title: "Higher education assessments in the age of GenAI: a systematic review"
+doi: "10.1186/s41239-026-00627-4"
 created: "2026-10-18T08:22:00-04:00"
 updated: "2026-10-18T10:37:53-04:00"
 type: article

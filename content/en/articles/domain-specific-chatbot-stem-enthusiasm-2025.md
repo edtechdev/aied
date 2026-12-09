@@ -1,5 +1,6 @@
 ---
 title: "Enhancing Enthusiasm for STEM Education with AI: Domain-Specific Chatbot as Personalized Learning Assistant"
+doi: "10.1016/j.caeo.2025.100315"
 created: "2026-09-16T09:14:31-04:00"
 updated: "2026-09-19T10:40:23-04:00"
 type: article

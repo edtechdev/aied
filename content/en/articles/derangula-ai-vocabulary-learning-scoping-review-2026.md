@@ -4,6 +4,7 @@ created: "2026-12-03T09:16:00-05:00"
 updated: "2026-12-03T09:16:00-05:00"
 type: article
 published: "2026-12-02"
+doi: "10.3389/feduc.2026.1913011"
 sources: ['raw/papers/derangula-ai-vocabulary-learning-scoping-review-2026.md']
 confidence: medium
 evidence_context: educational

@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/friction-paradox-generative-ai-education-abroad-2026.md']
 confidence: medium
 published: "2026"
+doi: "10.21203/rs.3.rs-10609387/v1"
 page_kind: [framework]
 research_method: [theoretical analysis]
 level: [higher ed, undergraduate]

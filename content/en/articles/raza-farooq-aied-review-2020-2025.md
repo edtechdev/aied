@@ -1,5 +1,6 @@
 ---
 title: "Review of Artificial Intelligence in Education from 2020 to 2025"
+doi: "10.35542/osf.io/6bnez_v1"
 created: "2026-08-09T08:44:33-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article

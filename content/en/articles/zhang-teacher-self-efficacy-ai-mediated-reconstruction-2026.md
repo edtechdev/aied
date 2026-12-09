@@ -5,6 +5,7 @@ updated: "2026-12-02T13:05:00-05:00"
 type: article
 published: "2026-11-17"
 venue: "Frontiers in Psychology, 17"
+doi: "10.3389/fpsyg.2026.1966320"
 sources: ['raw/papers/zhang-teacher-self-efficacy-ai-mediated-reconstruction-2026.md']
 confidence: medium
 evidence_context: educational

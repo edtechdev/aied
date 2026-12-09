@@ -1,5 +1,6 @@
 ---
 title: "A systematic review of student engagement research in adaptive learning platforms"
+doi: "10.1016/j.caeo.2026.100360"
 created: "2026-08-23T15:00:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

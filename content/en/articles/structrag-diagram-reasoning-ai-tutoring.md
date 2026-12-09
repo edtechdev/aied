@@ -1,5 +1,6 @@
 ---
 title: "Advancing diagram-based reasoning in AI tutoring systems: A structural approach for STEM education"
+doi: "10.1186/s40561-026-00459-9"
 created: "2026-08-03T04:33:04-04:00"
 updated: "2026-09-19T12:59:12-04:00"
 type: article

@@ -5,6 +5,7 @@ updated: "2026-11-14T10:00:00-05:00"
 type: article
 sources: ['raw/papers/wilder-adhd-ai-interview-eye-tracking-2025.md']
 source_url: "https://doi.org/10.3390/educsci15020165"
+doi: "10.3390/educsci15020165"
 source_depth: full text
 confidence: high
 evidence_context: educational

@@ -1,5 +1,6 @@
 ---
 title: "Less stress, better scores, same learning: The dissociation of performance and learning in AI-supported programming education"
+doi: "10.1016/j.caeai.2025.100537"
 created: "2026-10-17T07:22:26-04:00"
 updated: "2026-10-17T07:22:26-04:00"
 type: article

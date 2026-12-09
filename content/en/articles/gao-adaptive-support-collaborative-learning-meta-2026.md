@@ -5,6 +5,7 @@ updated: "2026-11-24T07:40:00-05:00"
 type: article
 sources: ['raw/papers/gao-adaptive-support-collaborative-learning-meta-2026.md']
 source_url: "https://doi.org/10.3102/00346543261488039"
+doi: "10.3102/00346543261488039"
 source_depth: full text
 confidence: high
 evidence_context: educational

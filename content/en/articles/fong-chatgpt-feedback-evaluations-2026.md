@@ -4,6 +4,7 @@ created: "2026-10-31T09:25:00-04:00"
 updated: "2026-10-31T09:25:00-04:00"
 type: article
 published: "2026"
+doi: "10.1016/j.caeo.2026.100429"
 sources: ['raw/papers/fong-chatgpt-feedback-evaluations-2026.md']
 confidence: high
 page_kind: [evaluation]

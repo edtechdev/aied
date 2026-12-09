@@ -9,6 +9,7 @@ research_method: [experiment]
 audience: [researchers, instructors]
 sources: ['raw/papers/kao-socratic-ai-k12-science-2025.md']
 source_url: "https://doi.org/10.21203/rs.3.rs-8118546/v1"
+doi: "10.21203/rs.3.rs-8118546/v1"
 source_depth: full text
 confidence: high
 foundations: [ai-literacy]

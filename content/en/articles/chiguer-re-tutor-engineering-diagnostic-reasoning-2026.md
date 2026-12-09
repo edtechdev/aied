@@ -4,6 +4,7 @@ created: "2026-12-03T09:16:00-05:00"
 updated: "2026-12-03T09:16:00-05:00"
 type: article
 published: "2026-12-01"
+doi: "10.1007/s44217-026-02525-3"
 sources: ['raw/papers/chiguer-re-tutor-engineering-diagnostic-reasoning-2026.md']
 confidence: medium
 evidence_context: educational

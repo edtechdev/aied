@@ -9,6 +9,7 @@ research_method: [survey]
 level: [higher ed]
 sources: ['raw/papers/song-genai-learning-partner-srl-over-time-2026.md']
 source_url: 'https://doi.org/10.20851/ll.v8.73'
+doi: "10.20851/ll.v8.73"
 confidence: high
 audience: [instructors, instructional designers]
 ---

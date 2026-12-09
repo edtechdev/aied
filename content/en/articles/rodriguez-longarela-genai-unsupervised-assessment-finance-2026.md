@@ -20,6 +20,7 @@ ethics: []
 confidence: high
 sources: ['raw/papers/rodriguez-longarela-genai-unsupervised-assessment-finance-2026.md']
 source_url: https://doi.org/10.1080/21568235.2026.2764711
+doi: "10.1080/21568235.2026.2764711"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

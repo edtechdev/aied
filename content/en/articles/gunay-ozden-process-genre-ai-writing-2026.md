@@ -7,6 +7,7 @@ authors: ["Günay, G.", "Özden, M."]
 published: "2026-10-27"
 venue: "Journal of Mother Tongue Education"
 source_url: https://doi.org/10.16916/aded.1990331
+doi: "10.16916/aded.1990331"
 foundations: [ai-literacy]
 pedagogy: [pedagogy, scaffolding, creativity, motivation]
 technology: [generative-ai, multimodal]

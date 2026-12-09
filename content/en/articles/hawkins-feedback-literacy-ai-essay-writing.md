@@ -1,5 +1,6 @@
 ---
 title: "Summarise, elaborate, try again: exploring the effect of feedback literacy on AI-enhanced essay writing"
+doi: "10.1080/02602938.2025.2492070"
 created: "2026-08-15T19:02:13-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

@@ -6,6 +6,7 @@ published: "2026-11-21"
 type: article
 authors: ["Maryam Al Washahi"]
 venue: "Discover Education"
+doi: "10.1007/s44217-026-02436-3"
 evidence_context: educational
 foundations: [ai-education]
 pedagogy: [scaffolding, self-regulated-learning]

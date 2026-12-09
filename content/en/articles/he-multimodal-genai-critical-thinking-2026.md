@@ -4,6 +4,7 @@ created: "2026-11-27T01:32:00-05:00"
 updated: "2026-11-27T14:10:00-05:00"
 type: article
 published: "2026-08-28"
+doi: "10.3389/feduc.2026.1926173"
 sources: ['raw/papers/he-multimodal-genai-critical-thinking-2026.md']
 confidence: low
 evidence_context: educational

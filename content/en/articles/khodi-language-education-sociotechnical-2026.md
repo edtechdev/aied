@@ -4,6 +4,7 @@ created: "2026-11-27T01:28:00-05:00"
 updated: "2026-11-27T01:28:00-05:00"
 type: article
 published: "2026-07-08"
+doi: "10.3389/feduc.2026.1806184"
 sources: ['raw/papers/khodi-language-education-sociotechnical-2026.md']
 confidence: low
 evidence_context: educational

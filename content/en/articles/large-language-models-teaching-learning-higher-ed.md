@@ -1,5 +1,6 @@
 ---
 title: "Large language models for teaching and learning in higher education: opportunities, challenges, and future directions"
+doi: "10.1186/s41239-026-00624-7"
 created: "2026-10-18T08:38:00-04:00"
 updated: "2026-10-18T10:37:53-04:00"
 type: article

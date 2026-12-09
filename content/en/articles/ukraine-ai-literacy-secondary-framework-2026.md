@@ -1,5 +1,6 @@
 ---
 title: "AI literacy in secondary education: Framework, assessment, and professional development in the Ukrainian context"
+doi: "10.1016/j.caeai.2026.100605"
 created: "2026-09-01T09:45:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Assessing faculty self-perceived knowledge in using generative AI to teach 21st-century skills"
+doi: "10.3389/feduc.2026.1913310"
 created: "2026-09-09T02:58:00-04:00"
 updated: "2026-09-19T07:12:05-04:00"
 type: article

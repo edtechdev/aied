@@ -7,6 +7,7 @@ authors: ["Wu, Z.", "Yang, R.", "He, S.", "Yang, Z.", "Lu, H."]
 published: "2026"
 venue: "Journal of Intelligence, 14(11), Article 309"
 source_url: https://doi.org/10.3390/jintelligence14110309
+doi: "10.3390/jintelligence14110309"
 sources: ['raw/papers/wu-genai-use-patterns-knowledge-organization-2026.md']
 source_depth: full text
 confidence: high

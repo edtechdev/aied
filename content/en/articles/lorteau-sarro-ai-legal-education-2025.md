@@ -5,6 +5,7 @@ updated: "2026-11-07T12:30:00-05:00"
 type: article
 published: "2025"
 source_url: "https://doi.org/10.1080/03069400.2025.2592440"
+doi: "10.1080/03069400.2025.2592440"
 sources: ['raw/papers/lorteau-sarro-ai-legal-education-2025.md']
 confidence: high
 page_kind: [synthesis]

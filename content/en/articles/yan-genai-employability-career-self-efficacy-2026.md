@@ -10,6 +10,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, administrators, researchers]
 sources: ['raw/papers/yan-genai-employability-career-self-efficacy-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1985156"
+doi: "10.3389/fpsyg.2026.1985156"
 source_depth: full text
 confidence: high
 contributors: [editor]

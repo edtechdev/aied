@@ -4,6 +4,7 @@ created: "2026-11-27T01:16:00-05:00"
 updated: "2026-11-27T01:16:00-05:00"
 type: article
 published: "2026-10-05"
+doi: "10.3389/feduc.2026.1939666"
 sources: ['raw/papers/latha-gamification-srl-systematic-review-2026.md']
 confidence: medium
 evidence_context: educational

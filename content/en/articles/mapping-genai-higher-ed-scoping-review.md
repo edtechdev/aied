@@ -1,5 +1,6 @@
 ---
 title: "Mapping generative AI in higher education teaching and learning: a scoping review"
+doi: "10.1186/s41239-026-00630-9"
 created: "2026-10-18T08:25:00-04:00"
 updated: "2026-10-18T10:37:53-04:00"
 type: article

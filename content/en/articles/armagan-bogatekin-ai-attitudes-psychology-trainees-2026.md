@@ -7,6 +7,7 @@ authors: ["Armagan-Bogatekin, M."]
 published: "2026"
 venue: "Frontiers in Psychology 17:1859806"
 source_url: https://doi.org/10.3389/fpsyg.2026.1859806
+doi: "10.3389/fpsyg.2026.1859806"
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
 methods: [quantitative-research]

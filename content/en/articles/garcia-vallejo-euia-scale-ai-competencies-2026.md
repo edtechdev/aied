@@ -7,6 +7,7 @@ authors: ["García Vallejo, M. C."]
 published: "2026-03"
 venue: "Journal of Learning Development in Higher Education, 39, 1664"
 source_url: "https://doi.org/10.47408/jldhe.vi39.1664"
+doi: "10.47408/jldhe.vi39.1664"
 foundations: [ai-literacy]
 technology: [generative-ai, llm]
 assessment: [assessment, authentic-assessment, self-assessment]

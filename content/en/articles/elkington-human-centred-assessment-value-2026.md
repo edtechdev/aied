@@ -7,6 +7,7 @@ authors: ["Elkington, S."]
 published: "2026"
 venue: "Teaching in Higher Education"
 source_url: https://doi.org/10.1080/13562517.2026.2680077
+doi: "10.1080/13562517.2026.2680077"
 sources: ['raw/papers/10.1080_13562517.2026.2680077.md']
 confidence: high
 contributors: [editor]

@@ -14,6 +14,7 @@ level: [higher ed, adult learning]
 page_kind: [evaluation, framework]
 sources: ['raw/papers/shastry-gray-empathy-offloading-2026.md']
 source_url: "https://doi.org/10.1016/j.chb.2026.109240"
+doi: "10.1016/j.chb.2026.109240"
 confidence: high
 contributors: [editor]
 ai_assist:

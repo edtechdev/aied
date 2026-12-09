@@ -1,5 +1,6 @@
 ---
 title: "Context-aware prompting for collaborative problem solving skill identification"
+doi: "10.1016/j.caeai.2026.100567"
 created: "2026-09-01T14:00:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

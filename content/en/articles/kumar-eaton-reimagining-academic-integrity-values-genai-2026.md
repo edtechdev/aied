@@ -6,6 +6,7 @@ published: "2026-11-18"
 type: article
 authors: ["Rahul Kumar", "Sarah Elaine Eaton"]
 venue: "Critical Education"
+doi: "10.14288/ce.v17i4.187309"
 evidence_context: educational
 foundations: [academic-integrity, ai-education]
 pedagogy: [critical-pedagogy]

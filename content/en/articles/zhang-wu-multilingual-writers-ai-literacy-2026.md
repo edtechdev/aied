@@ -9,6 +9,7 @@ methods: [qualitative-research]
 ethics: [multilingual-learning]
 sources: ['raw/papers/zhang-wu-multilingual-writers-ai-literacy-2026.md']
 source_url: "https://doi.org/10.1515/dsll-2026-0030"
+doi: "10.1515/dsll-2026-0030"
 source_depth: full text
 confidence: high
 evidence_context: educational

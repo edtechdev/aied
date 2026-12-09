@@ -7,6 +7,7 @@ authors: ["Kumar, P.", "Lim, P.", "Sotelo, A.", "Driscoll, P."]
 published: "2026-09-30"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B4B8-9A-60472
+doi: "10.18260/B4B8-9A-60472"
 foundations: [ai-literacy, information-and-media-literacy]
 pedagogy: [game-based-learning, collaborative-learning, creativity]
 technology: [generative-ai, prompt-engineering, multimodal]

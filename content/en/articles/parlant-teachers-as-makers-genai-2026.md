@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["François Parlant"]
 venue: "EdArXiv preprint"
+doi: "10.35542/osf.io/tcdhp_v1"
 evidence_context: educational
 foundations: [human-ai-collaboration, design-thinking]
 pedagogy: [constructivist, creativity, experiential-learning, productive-failure]

@@ -1,5 +1,6 @@
 ---
 title: "Human-Centred Engineering Education for Industry 5.0 With Generative AI"
+doi: "10.1002/cae.70293"
 created: "2026-11-14T12:12:00-05:00"
 updated: "2026-11-14T12:12:00-05:00"
 type: article

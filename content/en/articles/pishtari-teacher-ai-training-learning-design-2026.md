@@ -1,5 +1,6 @@
 ---
 title: "When Teachers Use AI Chatbots and Are Trained for It: Impact on Learning Design Quality and Cognitive Effort"
+doi: "10.1007/978-3-032-29770-9_28"
 created: "2026-09-08T02:38:58-04:00"
 updated: "2026-09-19T07:12:05-04:00"
 type: article

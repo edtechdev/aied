@@ -1,5 +1,6 @@
 ---
 title: "From enhancement to over-reliance: A mixed-method study of generative AI and sustainable learning performance"
+doi: "10.3389/fpsyg.2026.1847369"
 created: "2026-08-13T05:23:56-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article
@@ -14,7 +15,7 @@ sources: ['raw/papers/10.3389_fpsyg.2026.1847369.md']
 confidence: high
 ---
 
-> **Synthesis:** Gao, Sun, and Khan (2026) developed a dual-pathway model examining both the positive and negative effects of [[generative-ai|generative AI]] use on sustainable learning performance, integrating AI literacy, self-regulated learning, [[cognitive-offloading|cognitive offloading]], and individual differences. Using a mixed-method design with three-wave time-lagged survey data from 623 Chinese university students plus educator interviews, they found that AI literacy significantly enhances critical [[ai-ed-evaluation|AI evaluation]], which — along with self-regulated learning — promotes effective AI use. Effective AI use positively influences sustainable learning performance but also increases AI over-reliance, which negatively affects [[learning-gains|learning outcomes]], with polychronicity moderating key relationships.
+> **Synthesis:** Gao, Sun, and Khan (2026) developed a dual-pathway model examining both the positive and negative effects of [[generative-ai|generative AI]] use on sustainable learning performance, integrating [[ai-literacy|AI literacy]], [[self-regulated-learning|self-regulated learning]], [[cognitive-offloading|cognitive offloading]], and individual differences. Using a mixed-method design with three-wave time-lagged survey data from 623 Chinese university students plus educator interviews, they found that AI literacy significantly enhances critical [[ai-ed-evaluation|AI evaluation]], which — along with self-regulated learning — promotes effective AI use. Effective AI use positively influences sustainable learning performance but also increases AI over-reliance, which negatively affects [[learning-gains|learning outcomes]], with polychronicity moderating key relationships.
 
 ## Key Findings
 

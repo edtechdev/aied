@@ -6,6 +6,7 @@ type: article
 published: "2026"
 sources: ['raw/papers/yang-collaborative-ai-literacy-measures-review-2026.md']
 source_url: "https://doi.org/10.24059/olj.v30iSI2.5816"
+doi: "10.24059/olj.v30iSI2.5816"
 source_depth: full text
 confidence: high
 page_kind: [synthesis]

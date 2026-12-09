@@ -1,5 +1,6 @@
 ---
 title: "Acceptance of AI-Gamified Adaptive Learning in EFL: Bifactor Evidence for Essential Unidimensionality and the Limits of Subscale Scoring"
+doi: "10.3389/feduc.2026.1929123"
 created: "2026-09-16T11:00:00-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

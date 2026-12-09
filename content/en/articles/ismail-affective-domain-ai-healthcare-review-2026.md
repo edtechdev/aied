@@ -8,6 +8,7 @@ technology: [generative-ai, conversational-ai, virtual-and-augmented-reality, si
 assessment: [self-report-measures, feedback]
 sources: ['raw/papers/ismail-affective-domain-ai-healthcare-review-2026.md']
 source_url: "https://doi.org/10.3389/fmed.2026.1894820"
+doi: "10.3389/fmed.2026.1894820"
 source_depth: full text
 confidence: medium
 evidence_context: educational

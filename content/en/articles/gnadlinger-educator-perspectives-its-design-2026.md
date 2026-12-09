@@ -7,6 +7,7 @@ authors: ["Gnadlinger, F.", "Kriglstein, S."]
 published: "2026"
 venue: "Smart Learning Environments"
 source_url: https://doi.org/10.1186/s40561-026-00473-x
+doi: "10.1186/s40561-026-00473-x"
 evidence_context: educational
 foundations: [human-ai-collaboration, learning-design, teacher-role, limitations-in-aied-research]
 pedagogy: [pedagogical-patterns]

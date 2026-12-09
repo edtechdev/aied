@@ -5,6 +5,7 @@ updated: "2026-11-07T13:25:00-05:00"
 type: article
 published: "2026"
 source_url: "https://doi.org/10.1177/17504589251346634"
+doi: "10.1177/17504589251346634"
 sources: ['raw/papers/trewren-ai-perioperative-case-based-learning-2026.md']
 confidence: medium
 page_kind: [synthesis]

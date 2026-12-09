@@ -1,5 +1,6 @@
 ---
 title: "Institutional structures, digital inequality, and AI integration in higher education"
+doi: "10.1016/j.caeo.2026.100400"
 created: "2026-09-07T08:45:00-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

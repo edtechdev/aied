@@ -1,5 +1,6 @@
 ---
 title: "Student GenAI use under changing institutional policies: a mixed-methods case study in undergraduate physics"
+doi: "10.1186/s40594-026-00651-w"
 created: "2026-10-06T18:05:00-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

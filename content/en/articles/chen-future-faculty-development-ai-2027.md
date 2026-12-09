@@ -7,6 +7,7 @@ authors: ["Chen, J.", "Gordon, C.", "Kadili, A.", "Khlaisang, J.", "Milrad, M.",
 published: "2026-11-03"
 venue: "Frontiers of Digital Education 4(1), article 8"
 source_url: https://doi.org/10.1007/s44366-027-0117-3
+doi: "10.1007/s44366-027-0117-3"
 foundations: [teacher-role, ai-literacy, curriculum-design, learning-design, teacher-ai-competency]
 pedagogy: [case-based-learning, experiential-learning, career-development-and-readiness, student-ai-interaction, professional-training]
 technology: [generative-ai, ai-technologies]

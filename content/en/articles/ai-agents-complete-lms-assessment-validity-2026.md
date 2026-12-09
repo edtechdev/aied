@@ -1,5 +1,6 @@
 ---
 title: "AI agents can now navigate and complete LMS tasks: A call for pedagogical innovation"
+doi: "10.61669/001c.169225"
 created: "2026-09-05T01:20:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

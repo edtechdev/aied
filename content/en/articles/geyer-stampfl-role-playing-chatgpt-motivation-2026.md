@@ -1,5 +1,6 @@
 ---
 title: "Motivational Dimensions, Satisfaction, and Preferences for Future ChatGPT-Supported Role-Playing in Higher Education"
+doi: "10.1016/j.caeo.2026.100439"
 created: "2026-12-06T08:17:00-05:00"
 updated: "2026-12-06T09:36:13-05:00"
 type: article

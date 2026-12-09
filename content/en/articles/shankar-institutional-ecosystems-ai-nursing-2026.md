@@ -5,6 +5,7 @@ updated: "2026-10-31T15:05:00-04:00"
 type: article
 published: "2026"
 source_url: "https://doi.org/10.1177/23779608261476555"
+doi: "10.1177/23779608261476555"
 sources: ['raw/papers/shankar-institutional-ecosystems-ai-nursing-2026.md']
 confidence: high
 page_kind: [commentary]

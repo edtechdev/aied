@@ -1,5 +1,6 @@
 ---
 title: "What students ask matters: LLM interaction depth, task quality, and immediate recall in higher education"
+doi: "10.1186/s41239-026-00617-6"
 created: "2026-08-30T16:50:00-04:00"
 updated: "2026-10-28T00:58:16-04:00"
 type: article

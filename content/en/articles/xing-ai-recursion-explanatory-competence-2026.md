@@ -10,6 +10,7 @@ level: [higher ed, undergraduate]
 audience: [instructors]
 sources: ['raw/papers/xing-ai-recursion-explanatory-competence-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111885"
+doi: "10.3390/educsci16111885"
 source_depth: full text
 confidence: high
 contributors: [editor]

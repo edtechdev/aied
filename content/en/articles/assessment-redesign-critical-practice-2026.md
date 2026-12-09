@@ -1,5 +1,6 @@
 ---
 title: "Supporting assessment redesign in the age of AI: a critical practice-based framework for equitable change"
+doi: "10.1080/13562517.2026.2670362"
 created: "2026-10-10T14:05:00-04:00"
 updated: "2026-10-10T14:05:00-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence-supported learning and higher-order cognitive outcomes: the mediating role of metacognitive self-regulation"
+doi: "10.3389/feduc.2026.1855869"
 created: "2026-09-23T12:30:00-04:00"
 updated: "2026-09-23T13:15:00-04:00"
 type: article

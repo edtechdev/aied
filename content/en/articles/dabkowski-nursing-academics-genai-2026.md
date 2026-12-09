@@ -1,5 +1,6 @@
 ---
 title: "'Co-pilot won't teach you to be a nurse': Nursing academics' perspectives on GenAI use in undergraduate education"
+doi: "10.1007/s40979-026-00220-2"
 created: "2026-09-18T04:11:08-04:00"
 updated: "2026-09-19T10:43:18-04:00"
 type: article

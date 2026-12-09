@@ -1,5 +1,6 @@
 ---
 title: "Shaping early childhood in the age of AI: holistic competencies, pedagogical practices, and ecological support"
+doi: "10.3389/fpsyg.2026.1995020"
 created: "2026-10-23T09:21:12-04:00"
 updated: "2026-11-12T19:20:00-05:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "From Student Risk Prediction to SC2R: Semantics-Constrained Counterfactual Recourse for Educational Decision Support"
+doi: "10.48550/arXiv.2608.17618"
 created: "2026-08-19T09:35:00-04:00"
 updated: "2026-10-01T20:35:19-04:00"
 type: article

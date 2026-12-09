@@ -1,5 +1,6 @@
 ---
 title: "Amid an Epistemic Iteration: How AI Methodologies May Transform the Nature of Science Education Research"
+doi: "10.1007/s11191-026-00789-7"
 created: "2026-10-05T10:22:00-04:00"
 updated: "2026-10-05T10:22:00-04:00"
 type: article

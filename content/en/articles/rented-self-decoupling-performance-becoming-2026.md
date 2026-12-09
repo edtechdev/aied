@@ -1,5 +1,6 @@
 ---
 title: "The rented self: How AI-enabled tools decouple performance from becoming"
+doi: "10.5281/zenodo.23163753"
 created: "2026-10-07T13:49:29-04:00"
 updated: "2026-10-09T00:49:28-04:00"
 type: article

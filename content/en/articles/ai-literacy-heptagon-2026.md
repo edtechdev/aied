@@ -1,5 +1,6 @@
 ---
 title: "The AI literacy heptagon: A structured approach to AI literacy in higher education"
+doi: "10.1016/j.caeai.2026.100540"
 created: "2026-08-13T11:50:33-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

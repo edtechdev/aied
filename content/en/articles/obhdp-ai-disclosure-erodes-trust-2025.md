@@ -1,5 +1,6 @@
 ---
 title: "The transparency dilemma: How AI disclosure erodes trust"
+doi: "10.1016/j.obhdp.2025.104405"
 created: "2026-10-04T16:20:00-04:00"
 updated: "2026-10-04T16:20:00-04:00"
 type: article

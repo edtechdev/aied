@@ -15,6 +15,7 @@ research_method: [secondary analysis]
 discipline: [writing education]
 page_kind: [evaluation]
 source_url: https://doi.org/10.1080/02602938.2026.2734796
+doi: "10.1080/02602938.2026.2734796"
 sources: ['raw/papers/llm-grade-bands-calibration-bias-2026.md']
 confidence: high
 contributors: [editor]

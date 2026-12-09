@@ -7,6 +7,7 @@ authors: ["Wang, J.", "Ma, X.", "Wang, T."]
 published: "2026"
 venue: "Open Journal of Social Sciences, 14(11), 704-730"
 source_url: https://doi.org/10.4236/jss.2026.1411039
+doi: "10.4236/jss.2026.1411039"
 sources: ['raw/papers/wang-teaching-agents-deep-thinking-junior-secondary-2026.md']
 source_depth: full text
 confidence: high

@@ -1,5 +1,6 @@
 ---
 title: "Generative AI in higher education: A systematic review of empirical uses, outcomes, and risks"
+doi: "10.1016/j.ijedro.2026.100584"
 created: "2026-10-07T07:00:00-04:00"
 updated: "2026-10-07T07:00:00-04:00"
 type: article

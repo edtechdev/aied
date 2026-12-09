@@ -10,6 +10,7 @@ ethics: [equity-in-ai-education, digital-divide]
 methods: [quantitative-research]
 sources: ['raw/papers/jiang-genai-governance-authentic-assessment-equity-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1939243"
+doi: "10.3389/fpsyg.2026.1939243"
 source_depth: full text
 confidence: high
 evidence_context: educational

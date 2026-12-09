@@ -4,6 +4,7 @@ created: "2026-11-27T07:48:00-05:00"
 updated: "2026-11-27T07:48:00-05:00"
 type: article
 published: "2026"
+doi: "10.1186/s12909-026-10781-y"
 sources: ['raw/papers/li-medical-students-ai-adoption-utaut2-2026.md']
 confidence: low
 evidence_context: educational

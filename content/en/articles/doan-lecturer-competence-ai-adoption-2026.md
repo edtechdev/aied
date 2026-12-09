@@ -7,6 +7,7 @@ authors: ["Doan, C. T.", "Tran, L. T.", "Vu, T. V."]
 published: "2026"
 venue: "Frontiers in Education, 11, 1972124"
 source_url: "https://doi.org/10.3389/feduc.2026.1972124"
+doi: "10.3389/feduc.2026.1972124"
 technology: [generative-ai]
 methods: [mixed-methods-research, quantitative-research]
 assessment: [self-report-measures, feedback]

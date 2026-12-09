@@ -7,6 +7,7 @@ authors: ["Valova, I.", "Kaneva, T.", "Kanev, G.", "Todorova, N."]
 published: "2026"
 venue: "TEM Journal"
 source_url: https://doi.org/10.18421/TEM154-90
+doi: "10.18421/TEM154-90"
 sources: ['raw/papers/valova-ai-agents-university-benefit-obstacle-2026.md']
 source_depth: full text
 confidence: medium

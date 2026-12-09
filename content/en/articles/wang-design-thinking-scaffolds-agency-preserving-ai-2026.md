@@ -10,6 +10,7 @@ assessment: [self-report-measures]
 methods: [quantitative-research]
 sources: ['raw/papers/wang-design-thinking-scaffolds-agency-preserving-ai-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1948254"
+doi: "10.3389/fpsyg.2026.1948254"
 source_depth: full text
 confidence: high
 evidence_context: educational

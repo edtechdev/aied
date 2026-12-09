@@ -4,6 +4,7 @@ created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T13:30:00-05:00"
 type: article
 published: "2026-10-27"
+doi: "10.3390/bs16112017"
 sources: ['raw/papers/nan-k12-ai-literacy-heterogeneity-2026.md']
 confidence: low
 evidence_context: educational

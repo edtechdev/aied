@@ -1,5 +1,6 @@
 ---
 title: "AI-mediated cognitive divergence in built-environment education: Evidence from a mixed-methods study"
+doi: "10.1016/j.caeai.2026.100665"
 created: "2026-08-23T15:00:00-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

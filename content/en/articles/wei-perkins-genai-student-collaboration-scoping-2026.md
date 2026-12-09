@@ -1,5 +1,6 @@
 ---
 title: "Generative AI and student collaboration: A scoping review of group work processes, outcomes, and risks"
+doi: "10.1007/s40979-026-00217-x"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

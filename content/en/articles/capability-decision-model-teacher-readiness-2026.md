@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3389_feduc.2026.1897632.md']
 confidence: high
 published: "2026"
+doi: "10.3389/feduc.2026.1897632"
 page_kind: [framework]
 research_method: [position paper]
 discipline: [teacher education]

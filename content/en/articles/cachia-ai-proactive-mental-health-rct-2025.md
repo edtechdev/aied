@@ -9,6 +9,7 @@ research_method: [experiment]
 audience: [researchers, instructors, administrators]
 sources: ['raw/papers/cachia-ai-proactive-mental-health-rct-2025.md']
 source_url: "https://doi.org/10.1056/AIoa2501293"
+doi: "10.1056/AIoa2501293"
 source_depth: full text
 confidence: high
 technology: [generative-ai, conversational-ai, llm]

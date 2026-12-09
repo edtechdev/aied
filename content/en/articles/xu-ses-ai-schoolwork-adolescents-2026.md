@@ -4,6 +4,7 @@ created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T15:30:00-05:00"
 type: article
 published: "2026-11-19"
+doi: "10.3390/bs16112202"
 sources: ['raw/papers/xu-ses-ai-schoolwork-adolescents-2026.md']
 confidence: low
 evidence_context: educational

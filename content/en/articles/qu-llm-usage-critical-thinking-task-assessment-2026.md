@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Tao Qu", "Ruizhe Chen"]
 venue: "Frontiers in Psychology, 17"
+doi: "10.3389/fpsyg.2026.1993114"
 evidence_context: educational
 foundations: [critical-thinking, cognitive-offloading]
 pedagogy: [self-regulated-learning, motivation, student-ai-interaction]

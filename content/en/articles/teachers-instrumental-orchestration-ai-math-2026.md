@@ -1,5 +1,6 @@
 ---
 title: "Exploring Teachers' Instrumental Orchestration and Roles in High School Mathematics Classes Using AI-Based Digital Tools"
+doi: "10.63311/mathedu.26.6525"
 created: "2026-10-04T05:12:00-04:00"
 updated: "2026-10-04T05:12:00-04:00"
 type: article

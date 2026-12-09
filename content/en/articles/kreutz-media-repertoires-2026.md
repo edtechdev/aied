@@ -4,6 +4,7 @@ created: "2026-11-25T20:25:00-05:00"
 updated: "2026-11-25T20:25:00-05:00"
 type: article
 published: "2026-11-25"
+doi: "10.3390/soc16120425"
 sources: ['raw/papers/kreutz-media-repertoires-2026.md']
 confidence: medium
 evidence_context: educational

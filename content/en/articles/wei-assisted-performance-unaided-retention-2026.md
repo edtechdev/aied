@@ -9,6 +9,7 @@ evidence_context: educational
 audience: [instructors, assessment designers, researchers]
 sources: ['raw/papers/wei-assisted-performance-unaided-retention-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2029407"
+doi: "10.3389/fpsyg.2026.2029407"
 source_depth: full text
 confidence: high
 contributors: [editor]

@@ -7,6 +7,7 @@ authors: ["Washbourn, G."]
 published: "2026"
 venue: "Developing Academic Practice, November 2026"
 source_url: https://doi.org/10.3828/dap.2026.18
+doi: "10.3828/dap.2026.18"
 sources: ['raw/papers/washbourn-avoiding-ai-authentic-assessment-anxiety-2026.md']
 source_depth: full text
 confidence: medium

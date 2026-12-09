@@ -1,5 +1,6 @@
 ---
 title: "Students' Perceptions of Generative AI-Powered Learning Analytics in the Feedback Process: A Feedback Literacy Perspective"
+doi: "10.18608/jla.2025.8609"
 created: "2026-08-15T19:02:13-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

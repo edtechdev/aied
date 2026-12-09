@@ -11,6 +11,7 @@ audience: [instructors, learners, faculty developers]
 research_method: [position paper, theoretical analysis]
 sources: ['raw/papers/haiml-human-centered-ai-metacognitive-model-2026.md', 'raw/papers/mcclellan-haiml-metacognitive-learning-2026.md']
 source_url: "https://osf.io/preprints/edarxiv/qhjgs_v2/"
+doi: "10.35542/osf.io/qhjgs_v2"
 source_depth: full text
 confidence: high
 level: [higher ed]

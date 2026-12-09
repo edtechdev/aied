@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/ai-powered-writing-feedback-awe-review-2026.md']
 confidence: high
 published: "2026"
+doi: "10.31943/wej.v10i2.572"
 page_kind: [synthesis]
 research_method: [literature review]
 discipline: [writing education, language learning]

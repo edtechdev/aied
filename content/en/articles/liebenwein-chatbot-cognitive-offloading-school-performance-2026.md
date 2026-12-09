@@ -7,6 +7,7 @@ authors: ["Liebenwein, C.", "Wölfle, A.", "Schmuck, D."]
 published: "2026"
 venue: "Telematics and Informatics, Article 102491"
 source_url: https://doi.org/10.1016/j.tele.2026.102491
+doi: "10.1016/j.tele.2026.102491"
 sources: ['raw/papers/liebenwein-chatbot-cognitive-offloading-school-performance-2026.md']
 source_depth: full text
 confidence: high

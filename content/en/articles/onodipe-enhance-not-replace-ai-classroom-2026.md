@@ -11,6 +11,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, faculty developers, researchers, instructional designers]
 sources: ['raw/papers/onodipe-enhance-not-replace-ai-classroom-2026.md']
 source_url: "https://doi.org/10.14434/jotlt.v14i1.41782"
+doi: "10.14434/jotlt.v14i1.41782"
 source_depth: full text
 confidence: high
 contributors: [editor]

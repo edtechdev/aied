@@ -1,5 +1,6 @@
 ---
 title: "Experimental futuring: AI prototyping and pilot testing as anticipatory governance in education"
+doi: "10.1080/14767724.2026.2720476"
 created: "2026-10-16T07:00:00-04:00"
 updated: "2026-10-16T07:00:00-04:00"
 type: article

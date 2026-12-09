@@ -1,5 +1,6 @@
 ---
 title: "AI literacy alone is not enough: Student AI readiness and career adaptability in business and management education"
+doi: "10.1016/j.ijme.2026.101394"
 created: "2026-08-10T17:33:14-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

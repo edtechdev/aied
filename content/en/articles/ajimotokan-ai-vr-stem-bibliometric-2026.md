@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [researchers, administrators]
 sources: ['raw/papers/ajimotokan-ai-vr-stem-bibliometric-2026.md']
 source_url: "https://doi.org/10.1007/s44217-026-02206-1"
+doi: "10.1007/s44217-026-02206-1"
 source_depth: full text
 confidence: high
 contributors: [editor]

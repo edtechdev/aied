@@ -10,6 +10,7 @@ level: [k 12]
 audience: [instructors, administrators, policymakers]
 sources: ['raw/papers/song-calibrated-ai-readiness-k12-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1946896"
+doi: "10.3389/feduc.2026.1946896"
 source_depth: full text
 confidence: high
 contributors: [editor]

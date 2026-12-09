@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence in university physics education: a systematic review of empirical studies"
+doi: "10.3389/feduc.2026.1964629"
 created: "2026-10-05T09:50:49-04:00"
 updated: "2026-10-05T10:00:00-04:00"
 type: article

@@ -6,6 +6,7 @@ type: article
 published: "2026-11-25"
 authors: ["Anies M. Al-Hroub", "Itab A. Shuayb"]
 venue: "Frontiers in Psychology, 17"
+doi: "10.3389/fpsyg.2026.1952607"
 pedagogy: [well-being]
 technology: [generative-ai]
 methods: [qualitative-research]

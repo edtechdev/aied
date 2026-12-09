@@ -6,6 +6,7 @@ updated: "2026-11-03T09:20:00-05:00"
 type: article
 sources: ['raw/papers/kaze-ai-management-higher-ed-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111839"
+doi: "10.3390/educsci16111839"
 confidence: high
 page_kind: [framework]
 research_method: [survey]

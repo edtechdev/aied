@@ -7,6 +7,7 @@ authors: ["Huang, J.-Y.", "Park, S. M.", "Lin, M. P.-C.", "Chang, D.", "Janartha
 published: "2026-09-30"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B4B8-9A-40638
+doi: "10.18260/B4B8-9A-40638"
 foundations: [human-ai-collaboration]
 pedagogy: [self-regulated-learning, help-seeking, metacognition, scaffolding, constructivist]
 technology: [generative-ai, llm, intelligent-tutoring, learning-analytics, pedagogical-agent, prompt-engineering]

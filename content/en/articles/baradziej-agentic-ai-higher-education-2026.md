@@ -1,5 +1,6 @@
 ---
 title: "A systematic review of the roles of agentic AI in higher education"
+doi: "10.1016/j.ssaho.2026.103418"
 created: "2026-09-04T14:13:20-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/gai-advocacy-practice-art-education-2026.md']
 confidence: high
 published: "2026"
+doi: "10.3389/fpsyg.2026.1955192"
 page_kind: [evaluation]
 research_method: [experiment, survey]
 discipline: [arts education]

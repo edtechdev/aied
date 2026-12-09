@@ -1,5 +1,6 @@
 ---
 title: "Augmenting knowledge tracing through modeling dynamic higher-order concept interactions: A temporal hypergraph memory network"
+doi: "10.1016/j.caeai.2026.100616"
 created: "2026-08-18T14:55:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Evaluating the accuracy and reliability of AI content detectors in academic contexts"
+doi: "10.1007/s40979-026-00213-1"
 created: "2026-09-18T04:13:00-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

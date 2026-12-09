@@ -7,6 +7,7 @@ authors: ["Islam, M. M.", "Datta, S.", "Chowdhury, S."]
 published: "2026"
 venue: "Education Sciences 16(12), 2007"
 source_url: https://doi.org/10.3390/educsci16122007
+doi: "10.3390/educsci16122007"
 sources: ['raw/papers/islam-personalized-viva-questions-blooms-taxonomy-2026.md']
 source_depth: full text
 confidence: medium

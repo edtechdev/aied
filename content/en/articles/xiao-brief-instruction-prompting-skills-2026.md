@@ -5,6 +5,7 @@ updated: "2026-12-03T01:38:00-05:00"
 type: article
 authors: ["Ruiwei Xiao", "Runlong Ye", "Xinying Hou", "Jessica Wen", "Harsh Kumar", "Michael Liut", "John Stamper"]
 venue: "Scientific Reports"
+doi: "10.1038/s41598-026-81859-2"
 published: "2026"
 evidence_context: educational
 foundations: [ai-literacy, framing-ai-use-for-students]

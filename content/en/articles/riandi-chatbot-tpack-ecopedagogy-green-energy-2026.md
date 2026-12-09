@@ -11,6 +11,7 @@ audience: [instructors, instructional designers, faculty developers, researchers
 discipline: [science education]
 sources: ['raw/papers/riandi-chatbot-tpack-ecopedagogy-green-energy-2026.md']
 source_url: "https://doi.org/10.1007/s44217-026-02451-4"
+doi: "10.1007/s44217-026-02451-4"
 published: "2026"
 source_depth: full text
 confidence: medium

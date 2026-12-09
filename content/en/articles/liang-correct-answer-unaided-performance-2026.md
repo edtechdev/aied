@@ -7,6 +7,7 @@ authors: ["Liang, M."]
 published: "2026"
 venue: "Frontiers in Psychology, 17, 2024512"
 source_url: "https://doi.org/10.3389/fpsyg.2026.2024512"
+doi: "10.3389/fpsyg.2026.2024512"
 technology: [generative-ai, llm]
 methods: [quantitative-research]
 assessment: [assessment-validity, formative-assessment]

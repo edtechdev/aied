@@ -8,6 +8,7 @@ technology: [learning-analytics]
 methods: [meta-analysis-systematic-review]
 sources: ['raw/papers/rako-prompts-cues-nudges-systematic-review-2026.md']
 source_url: "https://doi.org/10.1186/s41239-026-00636-3"
+doi: "10.1186/s41239-026-00636-3"
 source_depth: full text
 confidence: high
 evidence_context: educational

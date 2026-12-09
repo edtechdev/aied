@@ -6,6 +6,7 @@ updated: "2026-12-01T18:15:00-05:00"
 type: article
 sources: ['raw/papers/beyond-chatgpt-stem-ai-tool-mapping-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111834"
+doi: "10.3390/educsci16111834"
 confidence: high
 page_kind: [synthesis]
 research_method: [literature review]

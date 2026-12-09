@@ -14,6 +14,7 @@ assessment: [assessment, assessment-validity]
 confidence: medium
 sources: ['raw/papers/carvalho-ai-control-engineering-education-review-2026.md']
 source_url: "https://doi.org/10.3390/mti10120132"
+doi: "10.3390/mti10120132"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

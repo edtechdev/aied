@@ -4,6 +4,7 @@ created: "2026-11-27T02:15:00-05:00"
 updated: "2026-11-27T15:45:00-05:00"
 type: article
 published: "2026-06-09"
+doi: "10.1017/chr.2026.10038"
 sources: ['raw/papers/henriksen-rucai-local-first-teaching-assistant-2026.md']
 confidence: medium
 evidence_context: educational

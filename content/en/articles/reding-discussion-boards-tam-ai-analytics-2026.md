@@ -7,6 +7,7 @@ authors: ["Reding, T.", "Gartner, A.", "Nugent, C."]
 published: "2026-05-31"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B45D-98-54781
+doi: "10.18260/B45D-98-54781"
 foundations: [human-ai-collaboration, theories-and-frameworks, critical-thinking]
 pedagogy: [online-teaching-and-learning, student-engagement, student-experience, social-norms-ai-use]
 technology: [technology-acceptance-model, learning-analytics, edtech-platform, generative-ai]

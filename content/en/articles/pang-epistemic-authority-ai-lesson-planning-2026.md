@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [instructors, faculty developers, researchers]
 sources: ['raw/papers/pang-epistemic-authority-ai-lesson-planning-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2015390"
+doi: "10.3389/fpsyg.2026.2015390"
 source_depth: full text
 confidence: high
 contributors: [editor]

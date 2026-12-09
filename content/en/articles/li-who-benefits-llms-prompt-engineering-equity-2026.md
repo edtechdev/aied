@@ -1,5 +1,6 @@
 ---
 title: "Who benefits from LLMs? Prompt engineering competence and equity in higher education"
+doi: "10.1186/s41239-026-00633-6"
 created: "2026-11-01T08:06:18-05:00"
 updated: "2026-11-01T08:06:18-05:00"
 type: article

@@ -4,6 +4,7 @@ created: "2026-12-02T13:05:00-05:00"
 updated: "2026-12-02T13:05:00-05:00"
 type: article
 published: "2026-11-19"
+doi: "10.3389/fpsyg.2026.1988409"
 sources: ['raw/papers/liu-psychological-needs-knowledge-practices-vocational-2026.md']
 confidence: medium
 evidence_context: educational

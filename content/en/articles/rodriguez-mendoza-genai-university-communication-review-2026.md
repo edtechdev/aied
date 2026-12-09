@@ -4,6 +4,7 @@ created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T16:00:00-05:00"
 type: article
 published: "2026-11-16"
+doi: "10.3390/info17111156"
 sources: ['raw/papers/rodriguez-mendoza-genai-university-communication-review-2026.md']
 confidence: low
 evidence_context: educational

@@ -1,5 +1,6 @@
 ---
 title: "Agentivism: a learning theory for the age of artificial intelligence"
+doi: "10.1016/j.caeai.2026.100684"
 created: "2026-09-23T14:45:00-04:00"
 updated: "2026-09-23T14:45:00-04:00"
 type: article

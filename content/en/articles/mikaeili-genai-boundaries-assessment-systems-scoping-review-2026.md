@@ -6,6 +6,7 @@ published: "2026-09-01"
 type: article
 authors: ["Ali Mikaeili", "Reyhaneh Bastani", "Soroush Sabbaghan"]
 venue: "Canadian Journal of Learning and Technology"
+doi: "10.21432/cjlt29380"
 evidence_context: educational
 foundations: [ai-education, academic-integrity, limitations-in-aied-research]
 technology: [generative-ai, llm, human-in-the-loop-ai, prompt-engineering]

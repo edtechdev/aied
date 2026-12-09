@@ -1,5 +1,6 @@
 ---
 title: "Cheating or not cheating? Rethinking AI-giarism and academic integrity through secondary students' ethical reasoning"
+doi: "10.1016/j.compedu.2026.105698"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

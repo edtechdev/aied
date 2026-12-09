@@ -10,6 +10,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, administrators, researchers, instructional designers]
 sources: ['raw/papers/crisol-moya-integrity-assessment-2026.md']
 source_url: "https://doi.org/10.32043/gsd.v1i4.1771"
+doi: "10.32043/gsd.v1i4.1771"
 source_depth: full text
 confidence: high
 contributors: [editor]

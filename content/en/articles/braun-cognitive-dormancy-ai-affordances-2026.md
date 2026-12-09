@@ -14,6 +14,7 @@ level: [higher ed, adult learning]
 page_kind: [evaluation, framework]
 sources: ['raw/papers/braun-cognitive-dormancy-ai-affordances-2026.md']
 source_url: "https://doi.org/10.1016/j.chbah.2026.100406"
+doi: "10.1016/j.chbah.2026.100406"
 confidence: high
 contributors: [editor]
 ai_assist:

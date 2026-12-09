@@ -5,6 +5,7 @@ updated: "2026-11-10T20:40:00-05:00"
 type: article
 sources: ['raw/papers/xu-explainable-ai-essay-scoring-cot-2026.md']
 source_url: "https://doi.org/10.1142/S0129183125420136"
+doi: "10.1142/S0129183125420136"
 source_depth: full text
 confidence: medium
 evidence_context: educational

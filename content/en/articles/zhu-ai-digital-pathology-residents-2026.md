@@ -6,6 +6,7 @@ updated: "2026-11-06T09:05:00-05:00"
 type: article
 sources: ['raw/papers/zhu-ai-digital-pathology-residents-2026.md']
 source_url: "https://doi.org/10.1186/s12909-026-10742-5"
+doi: "10.1186/s12909-026-10742-5"
 confidence: high
 page_kind: [evaluation]
 research_method: [experiment]

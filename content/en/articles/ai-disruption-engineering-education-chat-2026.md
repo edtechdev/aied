@@ -1,5 +1,6 @@
 ---
 title: "The AI disruption in engineering education: An analysis of changing student norms through cultural historical activity theory"
+doi: "10.1007/s12528-025-09488-8"
 created: "2026-08-26T08:13:00-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

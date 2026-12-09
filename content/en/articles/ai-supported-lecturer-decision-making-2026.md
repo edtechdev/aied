@@ -1,5 +1,6 @@
 ---
 title: "AI-Supported lecturer decision-making in higher education: a socio-technical perspective"
+doi: "10.1186/s41239-026-00623-8"
 type: article
 foundations: [learning-design, teacher-role]
 technology: [learning-analytics]

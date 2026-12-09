@@ -1,5 +1,6 @@
 ---
 title: "Governing generative AI in higher education: a global Delphi study on policy and practice"
+doi: "10.1186/s41239-026-00602-z"
 created: "2026-08-23T14:00:00-04:00"
 updated: "2026-09-19T08:49:57-04:00"
 type: article

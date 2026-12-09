@@ -1,5 +1,6 @@
 ---
 title: 'Using Generative AI to Simulate Patient History-Taking in a Problem-Based Learning Tutorial: A Mixed-Methods Study'
+doi: "10.1007/s10758-025-09929-4"
 created: "2026-08-20T06:50:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

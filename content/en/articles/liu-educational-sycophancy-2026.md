@@ -11,6 +11,7 @@ discipline: [math education]
 audience: [instructors, researchers, educational technology developers]
 sources: ['raw/papers/liu-educational-sycophancy-2026.md']
 source_url: "https://doi.org/10.1145/3846167.3848605"
+doi: "10.1145/3846167.3848605"
 source_depth: full text
 confidence: high
 contributors: [editor]

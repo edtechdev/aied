@@ -1,5 +1,6 @@
 ---
 title: "AI in inclusive education: teachers’ visions of future-oriented practices"
+doi: "10.3389/feduc.2026.1890925"
 created: "2026-09-23T12:30:00-04:00"
 updated: "2026-09-23T13:20:00-04:00"
 type: article

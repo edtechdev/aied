@@ -12,6 +12,7 @@ level: [k 12, higher ed]
 audience: [instructors, researchers, software developers]
 sources: ['raw/papers/shekarchi-lgbtq-youth-ai-immersive-review-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2002054"
+doi: "10.3389/fpsyg.2026.2002054"
 confidence: high
 page_kind: [synthesis]
 contributors: [editor]

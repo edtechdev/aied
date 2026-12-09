@@ -8,6 +8,7 @@ technology: [generative-ai, llm, virtual-and-augmented-reality]
 assessment: [self-report-measures]
 sources: ['raw/papers/zwolinski-teaching-empathy-real-virtual-ai-2026.md']
 source_url: "https://doi.org/10.1080/10494820.2025.2563090"
+doi: "10.1080/10494820.2025.2563090"
 source_depth: full text
 confidence: medium
 evidence_context: educational

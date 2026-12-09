@@ -13,6 +13,7 @@ foundations: [ai-literacy]
 confidence: medium
 sources: ['raw/papers/zaidani-ai-literacy-unplugged-gameplay-primary-2026.md']
 source_url: "https://doi.org/10.17509/mimbar-sd.v13i4.198"
+doi: "10.17509/mimbar-sd.v13i4.198"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -4,6 +4,7 @@ created: "2026-12-03T06:15:57-05:00"
 updated: "2026-12-03T06:15:57-05:00"
 type: article
 published: "2026"
+doi: "10.4324/9781003427001-42"
 sources: ['raw/papers/bali-compassionate-learning-design-critical-ai-literacies-2026.md']
 confidence: low
 evidence_context: educational

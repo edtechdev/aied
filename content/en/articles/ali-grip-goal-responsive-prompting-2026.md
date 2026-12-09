@@ -8,6 +8,7 @@ methods: [meta-analysis-systematic-review]
 foundations: [ai-literacy]
 sources: ['raw/papers/ali-grip-goal-responsive-prompting-2026.md']
 source_url: "https://doi.org/10.1016/j.caeai.2026.100699"
+doi: "10.1016/j.caeai.2026.100699"
 source_depth: full text
 confidence: medium
 evidence_context: educational

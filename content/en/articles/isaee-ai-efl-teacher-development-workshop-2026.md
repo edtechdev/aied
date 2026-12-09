@@ -16,6 +16,7 @@ audience: [instructors, faculty developers]
 page_kind: [design case]
 sources: ['raw/papers/isaee-ai-efl-teacher-development-workshop-2026.md']
 source_url: "https://doi.org/10.1007/s44217-026-02427-4"
+doi: "10.1007/s44217-026-02427-4"
 source_depth: full text
 confidence: low
 evidence_context: educational

@@ -7,6 +7,7 @@ authors: ["Naujoks, N.", "Händel, M."]
 published: "2026-12-04"
 venue: "EdArXiv preprint"
 source_url: "https://doi.org/10.35542/osf.io/pg2jc_v1"
+doi: "10.35542/osf.io/pg2jc_v1"
 foundations: [ai-literacy]
 pedagogy: [self-regulated-learning, metacognition, motivation]
 technology: [generative-ai, llm, conversational-ai]

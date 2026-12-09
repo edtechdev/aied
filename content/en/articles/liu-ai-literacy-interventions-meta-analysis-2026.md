@@ -1,5 +1,6 @@
 ---
 title: "AI literacy interventions in education: A meta-analysis of effects and moderators"
+doi: "10.1016/j.edurev.2026.100813"
 created: "2026-08-24T12:34:00-04:00"
 updated: "2026-09-19T08:49:57-04:00"
 type: article

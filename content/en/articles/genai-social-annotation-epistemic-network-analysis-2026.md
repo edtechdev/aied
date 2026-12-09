@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/genai-social-annotation-epistemic-network-analysis-2026.md']
 confidence: high
 published: "2026"
+doi: "10.1111/bjet.70088"
 page_kind: [evaluation]
 research_method: [quasi-experiment]
 discipline: [language learning]

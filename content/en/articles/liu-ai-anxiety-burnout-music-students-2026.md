@@ -6,6 +6,7 @@ type: article
 published: "2026-11-18"
 authors: ["Yuye Liu"]
 venue: "Frontiers in Psychology, 17"
+doi: "10.3389/fpsyg.2026.1985498"
 pedagogy: [anxiety-and-stress, student-engagement, well-being, motivation]
 technology: [generative-ai]
 assessment: [self-report-measures]

@@ -7,6 +7,7 @@ authors: ["Wu, C.", "Lam, R."]
 published: "2026-09-29"
 venue: "Assessing Writing"
 source_url: https://doi.org/10.1016/j.asw.2026.101125
+doi: "10.1016/j.asw.2026.101125"
 foundations: [ai-literacy, human-ai-collaboration, teacher-ai-competency]
 pedagogy: [professional-training]
 technology: [generative-ai]
@@ -28,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Wu and Lam (2026) interviewed 24 university professors who teach and assess [[writing-education|second-language writing]] across the Chinese Mainland, Hong Kong, Macau and Singapore, and ran a stimulated recall task with 14 of them while they worked on marking with a [[generative-ai|generative AI]] tool. The professors are not skeptics: 16 of 24 said the feedback was specific, detailed, relevant and accurate, and 21 of 24 described workload benefits, with one teaching nearly 200 students saying sentence-level feedback was otherwise impossible. Their reservations are about grading rather than drafting. Seven had watched the same essay receive different scores on repeated prompts, four doubted it could judge content, argumentation or coherence, two found scores bunched in the middle so that they no longer separated strong work from weak, and two noticed the tool sweetening its comments unless instructed otherwise. The authors turn this into seven recommendations for policy and practice, built on Mills et al.'s three-dimensional [[ai-literacy|GenAI literacy framework]], and give [[evaluative-judgment|teacher judgment]] the deciding role in every one of them.
+> **Synthesis:** Wu and Lam (2026) interviewed 24 university professors who teach and assess [[writing-education|second-language writing]] across the Chinese Mainland, Hong Kong, Macau and Singapore, and ran a stimulated recall task with 14 of them while they worked on marking with a [[generative-ai|generative AI]] tool. The professors are not skeptics: 16 of 24 said the [[feedback|feedback]] was specific, detailed, relevant and accurate, and 21 of 24 described workload benefits, with one teaching nearly 200 students saying sentence-level feedback was otherwise impossible. Their reservations are about grading rather than drafting. Seven had watched the same essay receive different scores on repeated prompts, four doubted it could judge content, argumentation or coherence, two found scores bunched in the middle so that they no longer separated strong work from weak, and two noticed the tool sweetening its comments unless instructed otherwise. The authors turn this into seven recommendations for policy and practice, built on Mills et al.'s three-dimensional [[ai-literacy|GenAI literacy framework]], and give [[evaluative-judgment|teacher judgment]] the deciding role in every one of them.
 
 ## Key Findings
 

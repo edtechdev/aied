@@ -1,5 +1,6 @@
 ---
 title: "Teacher Involvement in Developing Sustainable Education Materials for AI Integration in Green Energy Education"
+doi: "10.1038/s41598-025-34422-4"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

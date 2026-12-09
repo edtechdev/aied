@@ -1,5 +1,6 @@
 ---
 title: "Generative AI without guardrails can harm learning: Evidence from high school mathematics"
+doi: "10.1073/pnas.2422633122"
 created: "2026-07-19T04:33:04-04:00"
 updated: "2026-09-20T03:44:50-04:00"
 type: article

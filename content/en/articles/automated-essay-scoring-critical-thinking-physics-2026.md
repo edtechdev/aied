@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/automated-essay-scoring-critical-thinking-physics-2026.md']
 confidence: high
 published: "2026"
+doi: "10.22266/ijies2026.0831.09"
 page_kind: [evaluation]
 research_method: [design and evaluation study]
 discipline: [physics education]

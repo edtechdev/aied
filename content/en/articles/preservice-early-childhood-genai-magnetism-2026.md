@@ -1,5 +1,6 @@
 ---
 title: "Preservice Early Childhood Educators' Engagement with Generative AI in Science Activity Design: The Case of Magnetism"
+doi: "10.35542/osf.io/m5erf_v1"
 created: "2026-10-07T09:30:00-04:00"
 updated: "2026-10-07T09:30:00-04:00"
 type: article

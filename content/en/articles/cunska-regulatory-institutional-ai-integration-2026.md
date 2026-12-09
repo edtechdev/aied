@@ -1,12 +1,13 @@
 ---
 title: "Regulatory-Driven Institutional AI Integration Framework for Higher Education"
-created: "2026-12-09T14:50:00-05:00"
+created: "2026-12-09T12:43:11-05:00"
 updated: "2026-12-09T14:50:00-05:00"
 type: article
 authors: ["Cunska, A.", "Java, O.", "Jurāne-Brēmane, A."]
 published: "2026"
 venue: "Education Sciences, 16(12), 2046"
 source_url: "https://doi.org/10.3390/educsci16122046"
+doi: "10.3390/educsci16122046"
 technology: [llm, generative-ai]
 methods: [mixed-methods-research, qualitative-research]
 foundations: [academic-integrity, educational-development, reducing-ai-misuse]

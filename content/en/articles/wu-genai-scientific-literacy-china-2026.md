@@ -11,6 +11,7 @@ level: [secondary]
 audience: [instructors, researchers, administrators]
 sources: ['raw/papers/wu-genai-scientific-literacy-china-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2013021"
+doi: "10.3389/fpsyg.2026.2013021"
 source_depth: full text
 confidence: high
 contributors: [editor]

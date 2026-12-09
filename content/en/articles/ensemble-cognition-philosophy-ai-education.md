@@ -1,5 +1,6 @@
 ---
 title: "Towards a philosophy of ensemble cognition: Reconceptualising agency and mind in AI-mediated educational environments"
+doi: "10.1080/00131857.2026.2654678"
 created: "2026-08-16T04:26:01-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

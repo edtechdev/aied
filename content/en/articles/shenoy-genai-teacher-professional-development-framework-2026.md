@@ -7,6 +7,7 @@ authors: ["Shenoy, P.", "Saarela, M."]
 published: "2026"
 venue: "Discover Education 5:570"
 source_url: https://doi.org/10.1007/s44217-026-01579-7
+doi: "10.1007/s44217-026-01579-7"
 evidence_context: educational
 foundations: [academic-integrity, teacher-ai-competency, ai-literacy, theories-and-frameworks, limitations-in-aied-research, human-ai-collaboration]
 pedagogy: [tpack, constructivist, reflection, professional-training, self-efficacy, collaborative-learning]

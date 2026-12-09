@@ -7,6 +7,7 @@ authors: ["Xia, Q.", "Jiang, R.", "Weng, X.", "Chiu, T. K. F."]
 published: "2026"
 venue: "Educational and Developmental Psychologist"
 source_url: https://doi.org/10.1080/20590776.2026.2708689
+doi: "10.1080/20590776.2026.2708689"
 sources: ['raw/papers/xia-personality-profiles-ai-engagement-2026.md']
 source_depth: full text
 confidence: high

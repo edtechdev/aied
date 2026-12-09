@@ -1,5 +1,6 @@
 ---
 title: "RAISE the Standard: A Framework for Transparent Reporting of Artificial Intelligence Studies in Education"
+doi: "10.1177/07356331251377430"
 created: "2026-09-16T01:46:00-04:00"
 updated: "2026-09-19T07:04:04-04:00"
 type: article

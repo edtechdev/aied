@@ -1,5 +1,6 @@
 ---
 title: "OECD Digital Education Outlook 2026: Exploring Effective Uses of Generative AI in Education"
+doi: "10.1787/062a7394-en"
 created: "2026-08-04T04:33:04-04:00"
 updated: "2026-11-09T07:16:33-05:00"
 type: article

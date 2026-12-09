@@ -1,5 +1,6 @@
 ---
 title: "AI tutors vs. tenacious myths: Evidence from personalised dialogue interventions in education"
+doi: "10.1016/j.chb.2025.108828"
 created: "2026-08-26T10:05:00-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

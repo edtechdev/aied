@@ -12,6 +12,7 @@ audience: [administrators, researchers]
 page_kind: [framework]
 sources: ['raw/papers/isaifan-ai-governance-quality-assurance-accreditation-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111976"
+doi: "10.3390/educsci16111976"
 source_depth: full text
 confidence: medium
 evidence_context: educational

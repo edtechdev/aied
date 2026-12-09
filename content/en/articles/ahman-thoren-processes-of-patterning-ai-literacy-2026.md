@@ -1,5 +1,6 @@
 ---
 title: "Processes of patterning: AI, literacy, and the epistemological challenge"
+doi: "10.1007/s42438-026-00699-5"
 created: "2026-11-02T03:55:38-05:00"
 updated: "2026-11-02T04:25:00-05:00"
 type: article

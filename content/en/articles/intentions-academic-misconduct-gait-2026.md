@@ -1,5 +1,6 @@
 ---
 title: A preliminary investigation of intentions to engage in academic misconduct using generative artificial intelligence tools
+doi: "10.1080/13562517.2026.2663440"
 created: "2026-10-10T14:10:00-04:00"
 updated: "2026-10-10T14:10:00-04:00"
 type: article

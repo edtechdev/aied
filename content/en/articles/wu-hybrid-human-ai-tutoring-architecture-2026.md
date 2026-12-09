@@ -10,6 +10,7 @@ level: [k 12]
 audience: [researchers, administrators, policymakers, instructional designers]
 sources: ['raw/papers/wu-hybrid-human-ai-tutoring-architecture-2026.md']
 source_url: "https://doi.org/10.26300/bph4-wr91"
+doi: "10.26300/bph4-wr91"
 source_depth: full text
 confidence: high
 contributors: [editor]

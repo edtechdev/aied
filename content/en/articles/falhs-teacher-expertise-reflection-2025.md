@@ -1,5 +1,6 @@
 ---
 title: How expertise levels shape preferences and reflection needs — towards AI reflection systems for teacher empowerment
+doi: "10.1007/978-3-032-03873-9_11"
 created: "2026-10-10T19:42:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article

@@ -4,6 +4,7 @@ created: "2026-11-27T01:17:00-05:00"
 updated: "2026-11-27T01:17:00-05:00"
 type: article
 published: "2026-08-19"
+doi: "10.3389/feduc.2026.1886876"
 sources: ['raw/papers/wu-governance-course-policy-2026.md']
 confidence: low
 evidence_context: educational

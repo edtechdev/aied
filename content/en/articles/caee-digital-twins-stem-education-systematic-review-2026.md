@@ -1,5 +1,6 @@
 ---
 title: "Digital Twins in STEM Education: A Systematic Review"
+doi: "10.1002/cae.70280"
 created: "2026-10-04T16:10:00-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

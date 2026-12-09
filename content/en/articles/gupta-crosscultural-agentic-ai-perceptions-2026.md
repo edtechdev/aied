@@ -13,6 +13,7 @@ page_kind: [framework]
 evidence_context: educational
 sources: ['raw/papers/gupta-crosscultural-agentic-ai-perceptions-2026.md']
 source_url: "https://doi.org/10.14738/assrj.1312.12851"
+doi: "10.14738/assrj.1312.12851"
 confidence: medium
 contributors: [editor]
 ai_assist:

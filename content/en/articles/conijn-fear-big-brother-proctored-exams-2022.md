@@ -1,5 +1,6 @@
 ---
 title: "The fear of Big Brother: The potential negative side-effects of proctored exams"
+doi: "10.1111/jcal.12651"
 created: "2026-08-25T07:42:00-04:00"
 updated: "2026-09-23T09:52:53-04:00"
 type: article

@@ -9,6 +9,7 @@ methods: [quantitative-research]
 foundations: [cognitive-offloading]
 sources: ['raw/papers/su-genai-dependence-academic-performance-adolescents-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1993658"
+doi: "10.3389/fpsyg.2026.1993658"
 source_depth: full text
 confidence: medium
 evidence_context: educational

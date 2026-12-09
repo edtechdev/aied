@@ -14,6 +14,7 @@ audience: [instructors, researchers]
 page_kind: [evaluation]
 sources: ['raw/papers/chen-human-ai-conversation-l2-willingness-to-communicate-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1948405"
+doi: "10.3389/fpsyg.2026.1948405"
 source_depth: full text
 confidence: medium
 evidence_context: educational

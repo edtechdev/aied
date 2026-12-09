@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Umidjon Khayitov"]
 venue: "Frontiers in Education, 11"
+doi: "10.3389/feduc.2026.2016883"
 evidence_context: educational
 foundations: [teacher-ai-competency, ai-literacy]
 pedagogy: [tpack, professional-training]

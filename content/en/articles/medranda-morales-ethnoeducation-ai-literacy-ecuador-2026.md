@@ -6,6 +6,7 @@ type: article
 published: "2026"
 sources: ['raw/papers/medranda-morales-ethnoeducation-ai-literacy-ecuador-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1910214"
+doi: "10.3389/feduc.2026.1910214"
 source_depth: full text
 confidence: medium
 evidence_context: educational

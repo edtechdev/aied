@@ -5,6 +5,7 @@ updated: "2026-11-15T06:40:00-05:00"
 type: article
 sources: ['raw/papers/perez-montesdeoca-genai-secondary-systematic-review-2026.md']
 source_url: "https://doi.org/10.30935/cedtech/18746"
+doi: "10.30935/cedtech/18746"
 published: "2026"
 confidence: high
 evidence_context: educational

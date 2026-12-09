@@ -6,6 +6,7 @@ updated: "2026-11-02T10:15:00-05:00"
 type: article
 sources: ['raw/papers/arthi-chatgpt-l2-writing-engagement-review-2026.md']
 source_url: "https://www.frontiersin.org/articles/10.3389/feduc.2026.1946127"
+doi: "10.3389/feduc.2026.1946127"
 confidence: high
 page_kind: [synthesis]
 research_method: [literature review]

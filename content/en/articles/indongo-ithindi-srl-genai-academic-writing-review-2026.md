@@ -7,6 +7,7 @@ authors: ["Indongo, J.", "Ithindi, S."]
 published: "2026"
 venue: "International Journal of Social Sciences, Language and Linguistics, 6(9), 381-395"
 source_url: https://doi.org/10.55640/ijssll-06-09-05
+doi: "10.55640/ijssll-06-09-05"
 sources: ['raw/papers/indongo-ithindi-srl-genai-academic-writing-review-2026.md']
 source_depth: full text
 confidence: high

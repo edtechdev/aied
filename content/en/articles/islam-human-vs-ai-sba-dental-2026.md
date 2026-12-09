@@ -6,6 +6,7 @@ updated: "2026-11-16T10:20:00-05:00"
 type: article
 sources: ['raw/papers/islam-human-vs-ai-sba-dental-2026.md']
 source_url: "https://doi.org/10.1186/s12909-026-10745-2"
+doi: "10.1186/s12909-026-10745-2"
 confidence: high
 page_kind: [evaluation]
 research_method: [experiment]

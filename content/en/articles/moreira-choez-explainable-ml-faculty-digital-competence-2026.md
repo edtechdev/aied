@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [instructors, administrators, faculty developers, researchers]
 sources: ['raw/papers/moreira-choez-explainable-ml-faculty-digital-competence-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1877791"
+doi: "10.3389/feduc.2026.1877791"
 source_depth: full text
 confidence: medium
 contributors: [editor]

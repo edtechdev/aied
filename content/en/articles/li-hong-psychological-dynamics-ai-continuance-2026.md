@@ -7,6 +7,7 @@ authors: ["Li, X.-R.", "Hong, P.-T."]
 published: "2026-11-13"
 venue: "Frontiers in Psychology"
 source_url: https://doi.org/10.3389/fpsyg.2026.1939632
+doi: "10.3389/fpsyg.2026.1939632"
 sources: ['raw/papers/li-hong-psychological-dynamics-ai-continuance-2026.md']
 source_depth: full text
 confidence: medium

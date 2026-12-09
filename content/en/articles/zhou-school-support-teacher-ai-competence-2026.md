@@ -8,6 +8,7 @@ methods: [quantitative-research]
 foundations: [teacher-ai-competency, ai-literacy]
 sources: ['raw/papers/zhou-school-support-teacher-ai-competence-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1997903"
+doi: "10.3389/fpsyg.2026.1997903"
 source_depth: full text
 confidence: medium
 evidence_context: educational

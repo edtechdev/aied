@@ -1,5 +1,6 @@
 ---
 title: "GenAI chatbots in language learning: A systematic review of emerging affordances"
+doi: "10.64152/10125/73700"
 created: "2026-10-23T09:40:33-04:00"
 updated: "2026-10-23T09:40:33-04:00"
 type: article

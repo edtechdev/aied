@@ -4,6 +4,7 @@ created: "2026-12-02T13:46:44-05:00"
 updated: "2026-12-02T14:10:00-05:00"
 type: article
 published: "2026-11-19"
+doi: "10.3389/feduc.2026.2043389"
 sources: ['raw/papers/dibane-human-centred-ai-pedagogy-primary-math-2026.md']
 confidence: low
 evidence_context: educational

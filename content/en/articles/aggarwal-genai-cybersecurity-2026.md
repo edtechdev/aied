@@ -10,6 +10,7 @@ level: [graduate, higher ed]
 audience: [instructors, instructional designers, administrators]
 sources: ['raw/papers/aggarwal-genai-cybersecurity-2026.md']
 source_url: "https://doi.org/10.1186/s41239-026-00639-0"
+doi: "10.1186/s41239-026-00639-0"
 source_depth: full text
 confidence: high
 contributors: [editor]

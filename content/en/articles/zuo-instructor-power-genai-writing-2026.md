@@ -1,5 +1,6 @@
 ---
 title: "\"Will AI steal my glory?\": Power relations perceived by college instructors when grappling with Generative AI"
+doi: "10.37074/jalt.2026.9.1.8"
 created: "2026-08-22T17:45:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

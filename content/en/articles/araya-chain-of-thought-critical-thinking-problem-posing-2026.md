@@ -4,6 +4,7 @@ created: "2026-11-30T09:15:00-05:00"
 updated: "2026-11-30T09:15:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/feduc.2026.1964084"
 sources: ['raw/papers/araya-chain-of-thought-critical-thinking-problem-posing-2026.md']
 confidence: high
 evidence_context: educational

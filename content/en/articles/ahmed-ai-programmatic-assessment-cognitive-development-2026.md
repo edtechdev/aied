@@ -7,6 +7,7 @@ authors: ["Ahmed, S. A.", "Shehata, M. H."]
 published: "2026-11-13"
 venue: "Frontiers in Education"
 source_url: https://doi.org/10.3389/feduc.2026.1939042
+doi: "10.3389/feduc.2026.1939042"
 sources: ['raw/papers/ahmed-ai-programmatic-assessment-cognitive-development-2026.md']
 source_depth: full text
 confidence: medium

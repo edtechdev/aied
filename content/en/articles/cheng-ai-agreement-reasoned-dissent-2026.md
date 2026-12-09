@@ -6,6 +6,7 @@ published: "2026-11-20"
 type: article
 authors: ["Yan Cheng", "Haibo Liu"]
 venue: "Frontiers in Psychology"
+doi: "10.3389/fpsyg.2026.2025160"
 evidence_context: educational
 foundations: [critical-thinking]
 pedagogy: [metacognition]

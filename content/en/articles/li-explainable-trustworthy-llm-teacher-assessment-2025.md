@@ -1,5 +1,6 @@
 ---
 title: "Towards trustworthy and explainable-by-design large language models for automated teacher assessment"
+doi: "10.3390/info16100882"
 created: "2026-09-18T05:10:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article

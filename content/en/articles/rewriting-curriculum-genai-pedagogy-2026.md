@@ -1,5 +1,6 @@
 ---
 title: "Rewriting the Curriculum: A Systematic Review of Generative AI-Driven Pedagogical Change and Emerging Systems of Learning in Higher Education"
+doi: "10.1016/j.caeai.2026.100667"
 created: "2026-08-16T10:19:32-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

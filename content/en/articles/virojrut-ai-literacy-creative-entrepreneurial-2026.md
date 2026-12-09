@@ -4,6 +4,7 @@ created: "2026-11-27T05:45:00-05:00"
 updated: "2026-11-27T05:45:00-05:00"
 type: article
 published: "2026-07-23"
+doi: "10.3389/feduc.2026.1907121"
 sources: ['raw/papers/virojrut-ai-literacy-creative-entrepreneurial-2026.md']
 confidence: low
 evidence_context: educational

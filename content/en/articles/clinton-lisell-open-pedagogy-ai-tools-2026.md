@@ -14,6 +14,7 @@ audience: [instructors]
 page_kind: [evaluation]
 sources: ['raw/papers/clinton-lisell-open-pedagogy-ai-tools-2026.md']
 source_url: "https://doi.org/10.3390/su18178684"
+doi: "10.3390/su18178684"
 confidence: high
 contributors: [editor]
 ai_assist:

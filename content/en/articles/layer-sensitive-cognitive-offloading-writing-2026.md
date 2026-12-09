@@ -1,5 +1,6 @@
 ---
 title: "Layer-sensitive cognitive offloading in generative AI-assisted writing: Supported performance and independent no-AI outcomes"
+doi: "10.3389/fpsyg.2026.1906199"
 created: "2026-08-30T16:30:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

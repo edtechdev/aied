@@ -11,6 +11,7 @@ audience: [faculty developers, instructors, administrators]
 page_kind: [design case]
 sources: ['raw/papers/jordan-faculty-ai-oer-creation-2025.md']
 source_url: "https://doi.org/10.31274/joerhe.20115"
+doi: "10.31274/joerhe.20115"
 confidence: medium
 evidence_context: educational
 contributors: [editor]

@@ -11,6 +11,7 @@ discipline: [information technology, engineering education]
 level: [higher ed]
 sources: ['raw/papers/atif-dickson-deane-scaffold-shortcut-genai-srl-2026.md']
 source_url: 'https://doi.org/10.20851/ll.v8.63'
+doi: "10.20851/ll.v8.63"
 confidence: high
 methods: [mixed-methods-research]
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Rethinking data privacy for AI adoption in African higher education: A meta-synthesis of stakeholder perceptions and policy implications"
+doi: "10.1016/j.caeo.2026.100408"
 created: "2026-09-20T09:23:32-04:00"
 updated: "2026-09-20T09:23:32-04:00"
 type: article

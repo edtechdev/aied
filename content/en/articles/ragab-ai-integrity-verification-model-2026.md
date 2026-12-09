@@ -10,6 +10,7 @@ level: [higher ed, undergraduate]
 audience: [administrators, instructors, policymakers]
 sources: ['raw/papers/ragab-ai-integrity-verification-model-2026.md']
 source_url: "https://osf.io/preprints/edarxiv/c6n2z_v1/"
+doi: "10.35542/osf.io/c6n2z_v1"
 source_depth: full text
 confidence: high
 contributors: [editor]

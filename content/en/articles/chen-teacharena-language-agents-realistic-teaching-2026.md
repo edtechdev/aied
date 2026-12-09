@@ -1,5 +1,6 @@
 ---
 title: "TeachArena: Are language agents ready for realistic teaching work?"
+doi: "10.48550/arXiv.2605.14322"
 created: "2026-09-24T02:29:46-04:00"
 updated: "2026-11-17T08:40:00-05:00"
 type: article

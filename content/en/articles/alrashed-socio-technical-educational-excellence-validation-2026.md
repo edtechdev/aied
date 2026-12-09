@@ -7,6 +7,7 @@ authors: ["Alrashed, Wael", "Alrashed, Mosab"]
 published: "2026"
 venue: "Computers and Education: Artificial Intelligence"
 source_url: "https://doi.org/10.1016/j.caeai.2026.100647"
+doi: "10.1016/j.caeai.2026.100647"
 technology: [ai-technologies, learning-analytics, human-in-the-loop-ai]
 methods: [quantitative-research]
 pedagogy: [constructivist]

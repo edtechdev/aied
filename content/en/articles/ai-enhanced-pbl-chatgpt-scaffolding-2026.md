@@ -1,5 +1,6 @@
 ---
 title: "AI-enhanced problem-based learning framework: integrating ChatGPT as adaptive scaffolding to improve critical thinking and personalized learning"
+doi: "10.30762/jeels.v13i2.7039"
 created: "2026-08-20T06:50:00-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Designing assessments in the generative AI era: A tailored assessment framework for ICT tertiary education"
+doi: "10.1186/s41239-026-00582-0"
 created: "2026-09-23T13:20:00-04:00"
 updated: "2026-09-23T13:20:00-04:00"
 type: article

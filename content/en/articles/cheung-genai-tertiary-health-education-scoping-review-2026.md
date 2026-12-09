@@ -5,6 +5,7 @@ updated: "2026-11-07T14:15:00-05:00"
 type: article
 published: "2026"
 source_url: "https://doi.org/10.24059/olj.v30iSI2.5747"
+doi: "10.24059/olj.v30iSI2.5747"
 sources: ['raw/papers/cheung-genai-tertiary-health-education-scoping-review-2026.md']
 confidence: high
 page_kind: [synthesis]

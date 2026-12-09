@@ -1,5 +1,6 @@
 ---
 title: "Collaborative Making of a Boundary Object for Classifying Generative AI Learning Activities"
+doi: "10.1007/s42438-026-00671-3"
 created: "2026-08-26T18:05:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

@@ -7,6 +7,7 @@ authors: ["Lin, Y. C.", "Li, Y.", "Zhang, Z.", "Chiu, T. K. F."]
 published: "2026"
 venue: "SAGE Open, 16(4), 1-19"
 source_url: https://doi.org/10.1177/21582440261507776
+doi: "10.1177/21582440261507776"
 sources: ['raw/papers/lin-contextual-factors-language-teachers-genai-2026.md']
 source_depth: full text
 confidence: high

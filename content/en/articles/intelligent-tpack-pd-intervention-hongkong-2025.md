@@ -1,5 +1,6 @@
 ---
 title: "Enhancing teachers' AI competency: A professional development intervention study based on intelligent-TPACK framework"
+doi: "10.1016/j.caeai.2025.100521"
 created: "2026-10-07T13:20:00-04:00"
 updated: "2026-10-09T00:49:28-04:00"
 type: article

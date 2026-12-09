@@ -12,6 +12,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, researchers]
 sources: ['raw/papers/wardat-chatgpt-efl-writing-rct-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111922"
+doi: "10.3390/educsci16111922"
 source_depth: full text
 confidence: high
 foundations: [critical-thinking]

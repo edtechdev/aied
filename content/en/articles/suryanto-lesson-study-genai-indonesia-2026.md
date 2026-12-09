@@ -7,6 +7,7 @@ authors: ["Suryanto, H.", "Zaman, A. Q.", "Juwariah, S."]
 published: "2026"
 venue: "Journal of General Education and Humanities, 5(6), 8497-8513"
 source_url: "https://doi.org/10.58421/gehu.v5i6.2196"
+doi: "10.58421/gehu.v5i6.2196"
 technology: [generative-ai]
 methods: [quantitative-research]
 assessment: [self-report-measures]

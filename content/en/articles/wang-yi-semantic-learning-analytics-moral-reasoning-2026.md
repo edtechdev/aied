@@ -12,6 +12,7 @@ level: [graduate, higher ed]
 audience: [instructors, assessment designers, learning analytics designers, researchers]
 sources: ['raw/papers/wang-yi-semantic-learning-analytics-moral-reasoning-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1951847"
+doi: "10.3389/fpsyg.2026.1951847"
 source_depth: full text
 confidence: high
 contributors: [editor]

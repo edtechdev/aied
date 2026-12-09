@@ -1,5 +1,6 @@
 ---
 title: "The Devil is in the Details: AI agents, ghost students, and the crisis of verified presence in an agentic AI world"
+doi: "10.55982/openpraxis.18.1.1145"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

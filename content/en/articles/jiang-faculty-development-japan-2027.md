@@ -7,6 +7,7 @@ authors: ["Jiang, Y.", "Wang, L.", "Taguchi, M."]
 published: "2026-10-31"
 venue: "Frontiers of Digital Education 4(1), article 6"
 source_url: https://doi.org/10.1007/s44366-027-0115-5
+doi: "10.1007/s44366-027-0115-5"
 foundations: [educational-development, teacher-ai-competency, teacher-role]
 pedagogy: [collaborative-learning, reflection, career-development-and-readiness, pedagogical-partnerships]
 technology: [generative-ai]

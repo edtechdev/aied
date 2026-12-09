@@ -4,6 +4,7 @@ created: "2026-11-27T12:10:00-05:00"
 updated: "2026-11-27T14:10:00-05:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70356"
 sources: ['raw/papers/duong-writing-motivation-chatbot-efl-2026.md']
 confidence: low
 evidence_context: educational

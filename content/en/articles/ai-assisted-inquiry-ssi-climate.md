@@ -1,5 +1,6 @@
 ---
 title: "Can AI-Assisted Inquiry Enhance Students' Decision-Making Skills in Socio-Scientific Issues? A Three-Group Experimental Study on Climate Change"
+doi: "10.62225/2583049X.2026.6.3.6516"
 created: "2026-09-02T09:00:00-04:00"
 updated: "2026-09-19T07:42:07-04:00"
 type: article

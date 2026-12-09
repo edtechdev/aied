@@ -4,6 +4,7 @@ created: "2026-12-03T06:18:50-05:00"
 updated: "2026-12-03T06:18:50-05:00"
 type: article
 published: "2026"
+doi: "10.22318/icls2026.497466"
 sources: ['raw/papers/famaye-children-ai-literacy-online-workshop-2026.md']
 confidence: medium
 evidence_context: educational

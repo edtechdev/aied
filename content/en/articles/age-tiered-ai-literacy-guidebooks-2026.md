@@ -1,5 +1,6 @@
 ---
 title: "Measuring Acceptance of Age-Tiered AI Literacy Guidebooks: A Developmentally Informed Study of K-12 Students and Teachers"
+doi: "10.1016/j.caeai.2026.100661"
 created: "2026-09-13T11:05:00-04:00"
 updated: "2026-09-19T06:55:23-04:00"
 type: article

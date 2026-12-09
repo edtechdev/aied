@@ -1,5 +1,6 @@
 ---
 title: "Empowering Educators: Operationalizing Age-Old Learning Principles Using AI"
+doi: "10.3390/educsci15030393"
 created: "2026-08-16T09:22:41-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

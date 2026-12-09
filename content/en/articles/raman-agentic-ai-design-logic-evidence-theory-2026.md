@@ -5,6 +5,7 @@ updated: "2026-12-02T14:10:00-05:00"
 type: article
 published: "2026"
 venue: "Frontiers in Education, 11"
+doi: "10.3389/feduc.2026.1948156"
 sources: ["raw/papers/raman-agentic-ai-design-logic-evidence-theory-2026.md"]
 confidence: medium
 evidence_context: educational

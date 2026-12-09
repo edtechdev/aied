@@ -7,6 +7,7 @@ authors: ["Akkurt, M.", "Maurya, R.", "Brown, T."]
 published: "2025"
 venue: "Behavioral Sciences 15(1660)"
 source_url: https://doi.org/10.3390/bs15121660
+doi: "10.3390/bs15121660"
 pedagogy: [student-ai-interaction]
 technology: [generative-ai, simulation]
 methods: [qualitative-research]

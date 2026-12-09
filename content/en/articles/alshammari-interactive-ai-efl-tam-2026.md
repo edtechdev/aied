@@ -11,6 +11,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, researchers]
 sources: ['raw/papers/alshammari-interactive-ai-efl-tam-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1923377"
+doi: "10.3389/feduc.2026.1923377"
 source_depth: full text
 confidence: high
 contributors: [editor]

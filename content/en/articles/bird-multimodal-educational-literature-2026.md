@@ -1,5 +1,6 @@
 ---
 title: What differentiates educational literature? A multimodal fusion approach of transformers and computational linguistics
+doi: "10.1016/j.ijaied.2026.100007"
 created: "2026-09-03T13:40:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

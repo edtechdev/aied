@@ -1,5 +1,6 @@
 ---
 title: "Tailoring AI agents for early learning: The Creative Project Approach"
+doi: "10.1016/j.caeai.2025.100473"
 created: "2026-09-05T00:20:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

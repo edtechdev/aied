@@ -6,6 +6,7 @@ updated: "2026-11-03T09:20:00-05:00"
 type: article
 sources: ['raw/papers/fan-metacognitive-human-ai-interaction-2026.md']
 source_url: "https://doi.org/10.1038/s44271-026-00548-y"
+doi: "10.1038/s44271-026-00548-y"
 confidence: high
 page_kind: [framework]
 research_method: [theoretical analysis]

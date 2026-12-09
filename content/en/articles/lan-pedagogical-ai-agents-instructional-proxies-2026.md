@@ -5,6 +5,7 @@ updated: "2026-11-14T05:49:00-05:00"
 type: article
 sources: ['raw/papers/lan-pedagogical-ai-agents-instructional-proxies-2026.md']
 source_url: "https://doi.org/10.1016/j.caeai.2026.100692"
+doi: "10.1016/j.caeai.2026.100692"
 source_depth: full text
 confidence: high
 evidence_context: educational

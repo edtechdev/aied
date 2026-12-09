@@ -1,5 +1,6 @@
 ---
 title: "College students’ metacognitive awareness of generative-AI reliance: an experimental study of decision confidence and attribution bias"
+doi: "10.3389/fpsyg.2026.1926110"
 created: "2026-09-23T13:05:00-04:00"
 updated: "2026-09-23T13:05:00-04:00"
 type: article

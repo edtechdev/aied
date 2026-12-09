@@ -15,6 +15,7 @@ foundations: [ai-literacy]
 confidence: medium
 sources: ['raw/papers/minnillo-pairr-adult-esl-self-regulation-2026.md']
 source_url: "https://doi.org/10.1515/dsll-2026-0065"
+doi: "10.1515/dsll-2026-0065"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

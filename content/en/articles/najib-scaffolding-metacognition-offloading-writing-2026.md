@@ -5,6 +5,7 @@ updated: "2026-11-28T20:40:00-05:00"
 type: article
 sources: ['raw/papers/najib-scaffolding-metacognition-offloading-writing-2026.md']
 source_url: "https://doi.org/10.58765/sei.v1i2.470"
+doi: "10.58765/sei.v1i2.470"
 published: "2026"
 confidence: medium
 evidence_context: educational

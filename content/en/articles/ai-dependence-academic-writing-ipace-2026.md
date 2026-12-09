@@ -1,5 +1,6 @@
 ---
 title: "Are Students Dependent on AI in Writing Courses? Analyzing Factors Influencing Dependence on Generative AI Through the I-PACE Model"
+doi: "10.3389/fpsyg.2026.1905037"
 created: "2026-09-16T11:00:00-04:00"
 updated: "2026-09-19T07:16:01-04:00"
 type: article

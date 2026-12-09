@@ -6,6 +6,7 @@ type: article
 published: "2026-11-18"
 authors: ["Panzhen Zhao", "Long Shi", "Yan Zhang", "Caisheng Liao"]
 venue: "Frontiers in Psychology, 17"
+doi: "10.3389/fpsyg.2026.1996333"
 pedagogy: [help-seeking, self-regulated-learning, belonging]
 technology: [generative-ai, conversational-ai]
 assessment: [self-report-measures]

@@ -15,6 +15,7 @@ research_method: [experiment, thematic analysis]
 discipline: [cs education, learning sciences]
 page_kind: [evaluation]
 source_url: https://doi.org/10.1080/03075079.2026.2733930
+doi: "10.1080/03075079.2026.2733930"
 sources: ['raw/papers/learner-agency-ai-simulation-2026.md']
 confidence: high
 contributors: [editor]

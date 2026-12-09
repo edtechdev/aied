@@ -1,5 +1,6 @@
 ---
 title: "From AI use to critical thinking among medical students: A moderated mediation perspective on cognitive load and self-regulated learning"
+doi: "10.3389/fpsyg.2026.1883053"
 created: "2026-08-13T05:14:23-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

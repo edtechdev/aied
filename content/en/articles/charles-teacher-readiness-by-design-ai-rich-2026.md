@@ -4,6 +4,7 @@ created: "2026-09-25T20:37:57-04:00"
 updated: "2026-09-25T21:52:24-04:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70316"
 page_kind: [framework]
 research_method: [literature review]
 level: [k 12, higher ed]

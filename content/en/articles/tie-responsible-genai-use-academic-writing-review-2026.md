@@ -15,6 +15,7 @@ audience: [instructors, administrators]
 page_kind: [synthesis]
 sources: ['raw/papers/tie-responsible-genai-use-academic-writing-review-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1998449"
+doi: "10.3389/feduc.2026.1998449"
 confidence: high
 contributors: [editor]
 ai_assist:

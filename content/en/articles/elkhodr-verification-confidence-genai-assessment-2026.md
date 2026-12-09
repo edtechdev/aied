@@ -4,6 +4,7 @@ created: "2026-12-01T09:25:09-05:00"
 updated: "2026-12-01T09:30:00-05:00"
 type: article
 published: "2026"
+doi: "10.1007/s44217-026-02277-0"
 sources: ['raw/papers/elkhodr-verification-confidence-genai-assessment-2026.md']
 confidence: medium
 evidence_context: educational

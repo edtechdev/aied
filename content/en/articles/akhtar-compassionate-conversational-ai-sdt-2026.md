@@ -7,6 +7,7 @@ authors: ["Akhtar, M. H.", "Cochrane, T."]
 published: "2026"
 venue: "Proceedings of ASCILITE 2026"
 source_url: https://doi.org/10.65106/apubs.2026.3413
+doi: "10.65106/apubs.2026.3413"
 sources: ['raw/papers/akhtar-compassionate-conversational-ai-sdt-2026.md']
 source_depth: full text
 confidence: medium

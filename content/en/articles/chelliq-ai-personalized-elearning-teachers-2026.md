@@ -6,6 +6,7 @@ type: article
 published: "2026-11-23"
 sources: ['raw/papers/chelliq-ai-personalized-elearning-teachers-2026.md']
 source_url: "https://doi.org/10.61166/bgn.v4i2.120"
+doi: "10.61166/bgn.v4i2.120"
 confidence: medium
 evidence_context: educational
 page_kind: [framework]

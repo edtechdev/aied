@@ -1,5 +1,6 @@
 ---
 title: "From cognitive outsourcing to reallocation: A 3P analysis of student–generative AI engagement in unsupervised assessments"
+doi: "10.14742/ajet.11725"
 created: "2026-09-14T05:10:00-04:00"
 updated: "2026-09-19T07:32:15-04:00"
 type: article

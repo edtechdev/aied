@@ -1,5 +1,6 @@
 ---
 title: "Transforming nursing education with artificial intelligence: A systematic review (2010–2025)"
+doi: "10.1177/23779608261424597"
 created: "2026-08-15T09:23:09-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

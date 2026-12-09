@@ -1,5 +1,6 @@
 ---
 title: "Reconnecting relationships through technology: Developing feedback literacy capabilities through an AI automated feedback tool"
+doi: "10.14742/apubs.2022.39"
 created: "2026-08-15T19:02:13-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

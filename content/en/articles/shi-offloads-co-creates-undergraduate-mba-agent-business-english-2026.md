@@ -4,6 +4,7 @@ created: "2026-12-03T06:15:57-05:00"
 updated: "2026-12-03T06:15:57-05:00"
 type: article
 published: "2026"
+doi: "10.5539/hes.v16n4p185"
 sources: ['raw/papers/shi-offloads-co-creates-undergraduate-mba-agent-business-english-2026.md']
 confidence: medium
 evidence_context: educational

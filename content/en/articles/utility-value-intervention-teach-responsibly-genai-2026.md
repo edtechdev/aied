@@ -1,5 +1,6 @@
 ---
 title: "Perceived utility moderates motivational intervention effects in learning to teach responsibly with GenAI"
+doi: "10.1016/j.caeo.2026.100324"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

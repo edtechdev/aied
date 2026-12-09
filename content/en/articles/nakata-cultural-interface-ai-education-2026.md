@@ -11,6 +11,7 @@ audience: [administrators, policymakers, curriculum designers, researchers]
 discipline: [professions education, environmental education]
 sources: ['raw/papers/nakata-cultural-interface-ai-education-2026.md']
 source_url: "https://doi.org/10.1007/s13384-026-00956-3"
+doi: "10.1007/s13384-026-00956-3"
 published: "2026"
 source_depth: full text
 confidence: medium

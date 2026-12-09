@@ -13,6 +13,7 @@ audience: [instructors, administrators]
 page_kind: [commentary]
 sources: ['raw/papers/panda-editorial-digital-transformation-open-education-2026.md']
 source_url: "https://doi.org/10.56059/9wnfzc93"
+doi: "10.56059/9wnfzc93"
 confidence: high
 contributors: [editor]
 ai_assist:

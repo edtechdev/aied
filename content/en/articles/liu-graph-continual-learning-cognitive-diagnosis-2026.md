@@ -7,6 +7,7 @@ authors: ["Liu, F.", "Xie, T.", "Xia, C.", "Zhou, H.", "Ji, S.", "Yang, Y.", "Li
 published: "2026"
 venue: "ACM Transactions on Intelligent Systems and Technology"
 source_url: https://doi.org/10.1145/3864050
+doi: "10.1145/3864050"
 sources: ['raw/papers/liu-graph-continual-learning-cognitive-diagnosis-2026.md']
 source_depth: full text
 confidence: high

@@ -1,5 +1,6 @@
 ---
 title: "On AI glasses and wearable AI in assessment"
+doi: "10.1080/02602938.2026.2661367"
 created: "2026-10-15T21:30:00-04:00"
 updated: "2026-11-04T15:58:10-05:00"
 type: article

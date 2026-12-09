@@ -4,6 +4,7 @@ created: "2026-11-27T05:34:00-05:00"
 updated: "2026-11-27T05:34:00-05:00"
 type: article
 published: "2026-11-19"
+doi: "10.21203/rs.3.rs-11417031/v1"
 sources: ['raw/papers/fan-human-first-scaffolding-diagnostic-2026.md']
 confidence: low
 evidence_context: educational

@@ -1,5 +1,6 @@
 ---
 title: "Teacher feedback vs. AI-assisted peer feedback in L2 writing: A quasi-experimental study in a Chinese university"
+doi: "10.1371/journal.pone.0345976"
 created: "2026-09-25T11:42:33-04:00"
 updated: "2026-09-25T12:56:00-04:00"
 type: article

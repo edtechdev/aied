@@ -6,6 +6,7 @@ published: "2026-11-26"
 type: article
 authors: ["Bahati Shabani Nzeyimana", "Emad K. Hussein"]
 venue: "Discover Education, 5, 1400"
+doi: "10.1007/s44217-026-02465-y"
 evidence_context: educational
 foundations: [ai-education]
 technology: [educational-robotics, adaptive-learning]

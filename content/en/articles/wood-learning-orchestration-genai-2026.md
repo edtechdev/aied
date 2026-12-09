@@ -1,12 +1,13 @@
 ---
 title: "Learning Orchestration: how students coordinate intellectual work across people, texts and generative AI"
-created: "2026-12-09T14:40:00-05:00"
+created: "2026-12-09T12:43:11-05:00"
 updated: "2026-12-09T14:40:00-05:00"
 type: article
 authors: ["Wood, J."]
 published: "2026"
 venue: "Assessment & Evaluation in Higher Education"
 source_url: "https://doi.org/10.1080/02602938.2026.2772352"
+doi: "10.1080/02602938.2026.2772352"
 technology: [llm, generative-ai]
 methods: [qualitative-research]
 pedagogy: [metacognition, self-regulated-learning, reflection, help-seeking]

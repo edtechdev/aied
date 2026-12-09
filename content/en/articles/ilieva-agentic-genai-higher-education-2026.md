@@ -1,5 +1,6 @@
 ---
 title: "Agentic Generative AI in Higher Education: Perceived Benefits, Risks, and Implications for Learning"
+doi: "10.20944/preprints202609.0580.v1"
 created: "2026-09-11T02:52:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

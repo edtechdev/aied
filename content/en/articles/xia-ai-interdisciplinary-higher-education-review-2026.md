@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence in interdisciplinary higher education: A systematic review on opportunities, challenges and future directions"
+doi: "10.14742/ajet.11934"
 created: "2026-09-14T05:10:00-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article

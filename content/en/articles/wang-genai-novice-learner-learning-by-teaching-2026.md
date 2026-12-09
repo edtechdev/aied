@@ -4,6 +4,7 @@ created: "2026-09-25T21:06:17-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70299"
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [learning-by-teaching, self-efficacy, metacognition]
 technology: [generative-ai]

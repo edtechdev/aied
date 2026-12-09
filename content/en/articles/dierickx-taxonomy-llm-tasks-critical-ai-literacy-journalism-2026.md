@@ -1,5 +1,6 @@
 ---
 title: "A Taxonomy of LLM-Supported Tasks for Critical AI Literacy in Journalism"
+doi: "10.1007/s42438-026-00690-0"
 created: "2026-08-26T17:52:26-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

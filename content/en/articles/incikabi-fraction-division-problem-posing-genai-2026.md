@@ -6,6 +6,7 @@ updated: "2026-11-05T09:05:00-05:00"
 type: article
 sources: ['raw/papers/incikabi-fraction-division-problem-posing-genai-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1946583"
+doi: "10.3389/fpsyg.2026.1946583"
 confidence: medium
 page_kind: [evaluation]
 research_method: [user study]

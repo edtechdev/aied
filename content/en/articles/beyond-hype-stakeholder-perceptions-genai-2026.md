@@ -1,5 +1,6 @@
 ---
 title: "Beyond the hype – How higher education stakeholders view the benefits and concerns of generative AI for teaching, research, and administration"
+doi: "10.1016/j.caeo.2026.100381"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

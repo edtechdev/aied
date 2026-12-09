@@ -7,6 +7,7 @@ authors: ["Ng'ambi, D.", "van der Merwe, J."]
 published: "2026-01-01"
 venue: "South African Journal of Higher Education"
 source_url: https://dx.doi.org/10.20853/40-6-8438
+doi: "10.20853/40-6-8438"
 foundations: [ai-literacy, ai-education, curriculum-design, learning-design, teacher-role, teacher-ai-competency, theories-and-frameworks, critical-thinking, human-ai-collaboration]
 pedagogy: [problem-based-learning, scaffolding, sociocultural-learning, critical-pedagogy, socratic-method, metacognition, professional-training, student-ai-interaction, collaborative-learning, problem-solving]
 technology: [generative-ai, llm, conversational-ai, intelligent-tutoring, pedagogical-agent, prompt-engineering]

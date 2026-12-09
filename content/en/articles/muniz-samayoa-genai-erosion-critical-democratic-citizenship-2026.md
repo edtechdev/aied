@@ -4,6 +4,7 @@ created: "2026-11-04T17:17:13-05:00"
 updated: "2026-11-04T18:11:18-05:00"
 type: article
 published: "2026"
+doi: "10.1215/2834703X-12689855"
 sources: ['raw/papers/muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026.md']
 confidence: high
 page_kind: [commentary]

@@ -7,6 +7,7 @@ authors: ["Tararina, L. I.", "Tumilevich, E. N.", "Egorova, L. A.", "Budkevich, 
 published: "2026-11-12"
 venue: "Frontiers in Education"
 source_url: https://doi.org/10.3389/feduc.2026.1890067
+doi: "10.3389/feduc.2026.1890067"
 sources: ['raw/papers/tararina-its-educational-achievement-systematic-review-2026.md']
 source_depth: full text
 confidence: high

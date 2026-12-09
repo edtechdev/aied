@@ -9,6 +9,7 @@ research_method: [experiment]
 audience: [researchers, software developers, instructional designers]
 sources: ['raw/papers/kares-xai-evaluation-alignment-2027.md']
 source_url: "https://doi.org/10.1016/j.chb.2026.109163"
+doi: "10.1016/j.chb.2026.109163"
 source_depth: full text
 confidence: high
 ethics: [explainable-ai, trust, trust-calibration]

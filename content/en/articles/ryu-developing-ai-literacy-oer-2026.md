@@ -11,6 +11,7 @@ audience: [instructors, curriculum designers]
 page_kind: [framework]
 sources: ['raw/papers/ryu-developing-ai-literacy-oer-2026.md']
 source_url: "https://doi.org/10.31274/joerhe.25468"
+doi: "10.31274/joerhe.25468"
 confidence: high
 contributors: [editor]
 ai_assist:

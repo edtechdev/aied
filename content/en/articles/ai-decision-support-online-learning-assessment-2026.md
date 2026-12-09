@@ -1,5 +1,6 @@
 ---
 title: "Architecting an AI-Driven Decision Support System for Enhanced Online Learning and Assessment"
+doi: "10.3390/fi17090383"
 created: "2026-08-20T04:40:00-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

@@ -7,6 +7,7 @@ authors: ["Zhang, Z.", "Guo, Z.", "Liu, Y.", "Chiu, T. K. F."]
 published: "2027"
 venue: "System, 144, 104201"
 source_url: https://doi.org/10.1016/j.system.2026.104201
+doi: "10.1016/j.system.2026.104201"
 sources: ['raw/papers/zhang-genai-feedback-l2-writing-icap-2027.md']
 source_depth: full text
 confidence: high

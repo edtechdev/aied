@@ -4,6 +4,7 @@ created: "2026-10-26T09:30:00-04:00"
 updated: "2026-10-26T09:30:00-04:00"
 type: article
 published: "2026"
+doi: "10.1007/s10676-026-09928-8"
 sources: ['raw/papers/authorial-warrant-ai-supported-scholarship-2026.md']
 confidence: high
 page_kind: [framework]

@@ -11,6 +11,7 @@ audience: [instructors, educational technology developers]
 page_kind: [design case]
 sources: ['raw/papers/beznosko-local-ai-rag-physics-oer-2026.md']
 source_url: "https://doi.org/10.31274/joerhe.26107"
+doi: "10.31274/joerhe.26107"
 confidence: low
 evidence_context: educational
 contributors: [editor]

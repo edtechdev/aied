@@ -1,5 +1,6 @@
 ---
 title: "Towards responsible and trustworthy educational data mining: Comparing symbolic, sub-symbolic, and neural-symbolic AI methods"
+doi: "10.1016/j.ijaied.2026.100016"
 created: "2026-11-01T09:08:04-05:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article

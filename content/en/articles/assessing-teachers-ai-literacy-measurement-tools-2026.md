@@ -1,5 +1,6 @@
 ---
 title: "Assessing teachers' AI literacy: a systematic review of measurement tools"
+doi: "10.1080/10494820.2026.2668793"
 created: "2026-09-21T12:17:00-04:00"
 updated: "2026-09-21T12:17:00-04:00"
 type: article

@@ -9,6 +9,7 @@ research_method: [survey]
 audience: [researchers, instructors]
 sources: ['raw/papers/luo-cognitive-conflicts-markov-2026.md']
 source_url: "https://doi.org/10.1002/jcal.70366"
+doi: "10.1002/jcal.70366"
 source_depth: full text
 confidence: high
 foundations: []

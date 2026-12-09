@@ -1,5 +1,6 @@
 ---
 title: "Turn to chatbots for sharing feelings or seeking solutions? Differential associations of preferences for chatbot-mediated self-disclosure and instrumental help-seeking with adolescent interpersonal behaviors in the United States and Hong Kong"
+doi: "10.31234/osf.io/qm6bg_v1"
 created: "2026-09-18T13:40:00-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

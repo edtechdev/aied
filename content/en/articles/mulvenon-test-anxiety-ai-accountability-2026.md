@@ -1,5 +1,6 @@
 ---
 title: "Test Anxiety in the Age of AI: Revisiting Mulvenon's Multi-Stakeholder Framework Under Algorithmic Accountability"
+doi: "10.46787/ijaipil.v2i1.7290"
 created: "2026-09-29T14:39:22-04:00"
 updated: "2026-10-16T14:32:42-04:00"
 type: article

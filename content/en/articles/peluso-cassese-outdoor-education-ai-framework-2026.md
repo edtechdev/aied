@@ -7,6 +7,7 @@ authors: ["Peluso Cassese, G.", "Savarese, W.", "Morsanuto, S."]
 published: "2026"
 venue: "Giornale Italiano di Educazione alla Salute, Sport e Didattica Inclusiva, 10(3)"
 source_url: https://doi.org/10.32043/gsd.v10i3.2010
+doi: "10.32043/gsd.v10i3.2010"
 sources: ['raw/papers/peluso-cassese-outdoor-education-ai-framework-2026.md']
 source_depth: full text
 confidence: medium

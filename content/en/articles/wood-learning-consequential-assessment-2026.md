@@ -8,6 +8,7 @@ technology: [generative-ai]
 foundations: [academic-integrity]
 sources: ['raw/papers/wood-learning-consequential-assessment-2026.md']
 source_url: "https://doi.org/10.35542/osf.io/jt5uf_v2"
+doi: "10.35542/osf.io/jt5uf_v2"
 source_depth: full text
 confidence: medium
 evidence_context: educational

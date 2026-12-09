@@ -1,5 +1,6 @@
 ---
 title: "AI Agents, Joyful Assessment, and Third Space: Rethinking Assessment in the GenAI Era"
+doi: "10.22329/jtl.v20i4.11850"
 created: "2026-09-12T19:15:00-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article

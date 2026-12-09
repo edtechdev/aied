@@ -11,6 +11,7 @@ audience: [instructors, curriculum designers]
 page_kind: [implementation]
 sources: ['raw/papers/powell-chatbot-enhanced-oer-composition-2026.md']
 source_url: "https://doi.org/10.31274/joerhe.25458"
+doi: "10.31274/joerhe.25458"
 confidence: medium
 evidence_context: educational
 contributors: [editor]

@@ -1,5 +1,6 @@
 ---
 title: "AI training and science student teachers’ TPACK in campus-based and distance education: a comparative study"
+doi: "10.1016/j.caeo.2026.100410"
 created: "2026-09-13T11:05:00-04:00"
 updated: "2026-09-24T12:05:00-04:00"
 type: article

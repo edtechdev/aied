@@ -13,6 +13,7 @@ audience: [instructors, researchers]
 page_kind: [evaluation]
 sources: ['raw/papers/yuan-genai-feedback-writing-self-regulation-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2024870"
+doi: "10.3389/fpsyg.2026.2024870"
 source_depth: full text
 confidence: medium
 evidence_context: educational

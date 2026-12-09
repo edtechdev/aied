@@ -1,5 +1,6 @@
 ---
 title: "Generating a student-informed teaching and learning conceptual framework for GenAI in business schools: a case study"
+doi: "10.53761/6jvtax83"
 created: "2026-08-20T08:10:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

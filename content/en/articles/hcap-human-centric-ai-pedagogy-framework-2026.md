@@ -1,5 +1,6 @@
 ---
 title: "Human-Centric Artificial Intelligence Pedagogy (HCAP) framework developed from TPACK through integration of artificial intelligence literacy and competency"
+doi: "10.1080/10494820.2026.2615818"
 created: "2026-08-10T17:33:14-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

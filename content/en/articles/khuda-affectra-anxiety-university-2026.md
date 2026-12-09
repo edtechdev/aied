@@ -4,6 +4,7 @@ created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T16:10:00-05:00"
 type: article
 published: "2026-11-13"
+doi: "10.3390/info17111149"
 sources: ['raw/papers/khuda-affectra-anxiety-university-2026.md']
 confidence: low
 evidence_context: educational

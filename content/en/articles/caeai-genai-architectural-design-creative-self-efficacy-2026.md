@@ -1,5 +1,6 @@
 ---
 title: "Generative AI-assisted workflows in architectural conceptual design: Performance, creative self-efficacy, and cognitive load"
+doi: "10.1016/j.caeai.2026.100682"
 created: "2026-10-11T08:05:00-04:00"
 updated: "2026-10-11T08:05:00-04:00"
 type: article

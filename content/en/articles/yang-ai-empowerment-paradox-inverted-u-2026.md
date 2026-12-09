@@ -4,6 +4,7 @@ created: "2026-12-02T13:05:00-05:00"
 updated: "2026-12-02T13:05:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/feduc.2026.2001810"
 sources: ['raw/papers/yang-ai-empowerment-paradox-inverted-u-2026.md']
 confidence: low
 evidence_context: educational

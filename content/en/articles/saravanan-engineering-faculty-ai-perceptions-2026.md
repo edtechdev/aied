@@ -4,6 +4,7 @@ created: "2026-11-27T05:38:00-05:00"
 updated: "2026-11-27T05:38:00-05:00"
 type: article
 published: "2026-08-27"
+doi: "10.3389/feduc.2026.1880863"
 sources: ['raw/papers/saravanan-engineering-faculty-ai-perceptions-2026.md']
 confidence: low
 evidence_context: educational

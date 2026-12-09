@@ -7,6 +7,7 @@ authors: ["Pitts, G.", "Mamidala, A.", "Pandya, A.", "Akram, B."]
 published: "2027"
 venue: "SIGCSE TS 2027 (ACM Technical Symposium on Computer Science Education)"
 source_url: "https://arxiv.org/abs/2612.12297"
+doi: "10.1145/3857223.3863170"
 technology: [knowledge-tracing, student-modeling, learning-analytics]
 discipline: [cs education]
 level: [higher ed]

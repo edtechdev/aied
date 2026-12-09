@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/thoeni-ai-chatbots-higher-education-expectations-evidence-2026.md']
 confidence: high
 published: "2026"
+doi: "10.1016/j.chbr.2026.101061"
 page_kind: [evaluation]
 research_method: [experiment]
 discipline: [business education]

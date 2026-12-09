@@ -6,6 +6,7 @@ updated: "2026-11-06T09:05:00-05:00"
 type: article
 sources: ['raw/papers/wei-genai-configurations-creative-phases-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1971021"
+doi: "10.3389/fpsyg.2026.1971021"
 confidence: high
 page_kind: [evaluation]
 research_method: [experiment]

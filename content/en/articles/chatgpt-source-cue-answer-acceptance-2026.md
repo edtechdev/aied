@@ -4,6 +4,7 @@ created: "2026-10-25T08:30:00-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/fpsyg.2026.1923236"
 page_kind: [evaluation]
 research_method: [experiment]
 discipline: [learning sciences]

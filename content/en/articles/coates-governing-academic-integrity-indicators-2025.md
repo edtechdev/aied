@@ -1,5 +1,6 @@
 ---
 title: "Governing academic integrity: Ensuring the authenticity of higher thinking in the era of generative artificial intelligence"
+doi: "10.1007/s10805-025-09639-7"
 created: "2026-09-18T05:08:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Integrating ChatGPT in Mathematics Teacher Education: AI-Based Simulation Role-Playing to Support Practice-based Teaching"
+doi: "10.1007/s40593-025-00519-0"
 created: "2026-09-03T15:00:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

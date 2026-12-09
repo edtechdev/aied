@@ -10,6 +10,7 @@ level: [undergraduate, higher ed]
 audience: [instructors, administrators, researchers]
 sources: ['raw/papers/dai-genai-academic-dishonesty-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1954618"
+doi: "10.3389/fpsyg.2026.1954618"
 source_depth: full text
 confidence: high
 contributors: [editor]

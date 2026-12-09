@@ -10,6 +10,7 @@ audience: [researchers, instructors, administrators]
 level: [higher ed]
 sources: ['raw/papers/mcclanahan-ai-cheating-policies-cultural-lag-2026.md']
 source_url: "https://doi.org/10.1016/j.chb.2026.109164"
+doi: "10.1016/j.chb.2026.109164"
 source_depth: full text
 confidence: high
 foundations: [academic-integrity]

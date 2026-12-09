@@ -1,5 +1,6 @@
 ---
 title: "Designing an Aligned Generative AI Course Policy: An Equitable and Transparent Learner-Centered Approach"
+doi: "10.14434/ijdl.v16i2.41058"
 created: "2026-09-10T15:08:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article

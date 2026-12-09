@@ -4,6 +4,7 @@ created: "2026-11-27T01:26:00-05:00"
 updated: "2026-11-27T01:26:00-05:00"
 type: article
 published: "2026-10-06"
+doi: "10.3389/feduc.2026.1959997"
 sources: ['raw/papers/kondrashev-educator-ai-agent-communication-2026.md']
 confidence: low
 evidence_context: educational

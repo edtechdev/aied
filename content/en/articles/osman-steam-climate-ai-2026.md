@@ -4,6 +4,7 @@ created: "2026-11-27T05:48:40-05:00"
 updated: "2026-11-27T05:52:00-05:00"
 type: article
 published: "2026-10-05"
+doi: "10.3389/feduc.2026.1955487"
 sources: ['raw/papers/osman-steam-climate-ai-2026.md']
 confidence: low
 evidence_context: educational

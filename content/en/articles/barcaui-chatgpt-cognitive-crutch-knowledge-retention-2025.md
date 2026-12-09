@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025.md']
 confidence: high
 published: "2025"
+doi: "10.1016/j.ssaho.2025.102287"
 page_kind: [evaluation]
 research_method: [experiment]
 discipline: [information technology]

@@ -5,6 +5,7 @@ updated: "2026-11-07T12:30:00-05:00"
 type: article
 published: "2026"
 source_url: "https://doi.org/10.1177/14761270251385484"
+doi: "10.1177/14761270251385484"
 sources: ['raw/papers/csaszar-ai-management-education-2026.md']
 confidence: high
 page_kind: [framework]

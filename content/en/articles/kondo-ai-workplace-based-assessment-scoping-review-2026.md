@@ -7,6 +7,7 @@ authors: ["Kondo, T.", "Miura, S.", "Kataoka, Y.", "Yakura, H.", "Nishigori, H."
 published: "2026"
 venue: "Assessment in Education: Principles, Policy & Practice"
 source_url: https://doi.org/10.1080/0969594X.2026.2736631
+doi: "10.1080/0969594X.2026.2736631"
 sources: ['raw/papers/kondo-ai-workplace-based-assessment-scoping-review-2026.md']
 source_depth: full text
 confidence: high

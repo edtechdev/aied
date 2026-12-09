@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/ai-feedback-literacy-assessment-as-learning-2026.md']
 confidence: medium
 published: "2026-10-19"
+doi: "10.61669/001c.172637"
 page_kind: [framework]
 research_method: [position paper]
 discipline: []

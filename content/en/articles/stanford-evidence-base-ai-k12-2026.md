@@ -11,6 +11,7 @@ audience: [instructors, administrators, researchers]
 level: [k 12]
 sources: ['raw/papers/stanford-evidence-base-ai-k12-2026-nov-update.md', 'raw/papers/stanford-evidence-base-ai-k12-2026.md']
 source_url: "https://doi.org/10.26300/80wn-ca81"
+doi: "10.26300/80wn-ca81"
 source_depth: full text
 confidence: high
 page_kind: [synthesis, evaluation]

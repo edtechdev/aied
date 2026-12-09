@@ -4,6 +4,7 @@ created: "2026-11-18T09:00:00-05:00"
 updated: "2026-12-02T14:10:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/feduc.2026.1929156"
 sources: ['raw/papers/yan-accountable-judgement-language-assessment-2026.md']
 confidence: low
 evidence_context: educational

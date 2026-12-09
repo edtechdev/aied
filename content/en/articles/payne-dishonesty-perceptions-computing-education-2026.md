@@ -5,6 +5,7 @@ updated: "2026-12-02T13:05:00-05:00"
 type: article
 published: "2026-11-25"
 venue: "Frontiers in Education, 11"
+doi: "10.3389/feduc.2026.1979398"
 sources: ['raw/papers/payne-dishonesty-perceptions-computing-education-2026.md']
 confidence: medium
 evidence_context: educational

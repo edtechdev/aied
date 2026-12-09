@@ -5,6 +5,7 @@ updated: "2026-12-03T02:32:47-05:00"
 type: article
 authors: ["Dara Tafazoli", "Glenn Stockwell"]
 venue: "ReCALL"
+doi: "10.1017/S0958344026100640"
 published: "2026"
 evidence_context: educational
 foundations: [ai-literacy, human-ai-collaboration]

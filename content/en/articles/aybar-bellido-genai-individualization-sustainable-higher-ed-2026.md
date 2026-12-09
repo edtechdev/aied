@@ -17,6 +17,7 @@ assessment: [assessment]
 confidence: high
 sources: ['raw/papers/aybar-bellido-genai-individualization-sustainable-higher-ed-2026.md']
 source_url: "https://doi.org/10.3390/su182211469"
+doi: "10.3390/su182211469"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

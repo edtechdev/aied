@@ -7,6 +7,7 @@ authors: ["Wu, X."]
 published: "2026-09-10"
 venue: "Open Scholarship of Teaching and Learning"
 source_url: https://doi.org/10.56230/osotl.176
+doi: "10.56230/osotl.176"
 foundations: [curriculum-design, learning-design]
 pedagogy: [motivation, student-engagement, video-education]
 technology: [ai-avatars-and-synthetic-instructors, generative-ai, multimodal]

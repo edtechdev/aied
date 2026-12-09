@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/educational-organizations-ai-era-leadership-review-2026.md']
 confidence: high
 published: "2026"
+doi: "10.62225/2583049X.2026.6.3.6209"
 page_kind: [synthesis]
 research_method: [literature review]
 level: [k 12, higher ed]

@@ -1,5 +1,6 @@
 ---
 title: "How human-centered is AI-aided learning in education?"
+doi: "10.1007/978-3-032-26816-7_21"
 created: "2026-08-16T09:22:41-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

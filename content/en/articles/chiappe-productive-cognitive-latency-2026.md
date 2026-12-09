@@ -4,6 +4,7 @@ created: "2026-11-27T07:45:00-05:00"
 updated: "2026-11-28T20:25:00-05:00"
 type: article
 published: "2026-11-24"
+doi: "10.3390/educsci16122016"
 sources: ['raw/papers/chiappe-productive-cognitive-latency-2026.md']
 confidence: low
 evidence_context: educational

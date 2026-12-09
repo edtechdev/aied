@@ -7,6 +7,7 @@ authors: ["Elizalde Ordoñez, H.", "López Loján, C. V.", "Andino Guamanzara, X
 published: "2026"
 venue: "Frontiers in Education, 11, 1955869"
 source_url: "https://doi.org/10.3389/feduc.2026.1955869"
+doi: "10.3389/feduc.2026.1955869"
 technology: [generative-ai]
 pedagogy: [self-regulated-learning]
 foundations: [academic-integrity, teacher-ai-competency]

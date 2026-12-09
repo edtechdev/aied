@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT and employability in higher education: exploring creativity, critical thinking, and problem-solving"
+doi: "10.3846/cs.2026.23543"
 created: "2026-11-05T14:28:00-05:00"
 updated: "2026-11-05T14:28:00-05:00"
 type: article

@@ -10,6 +10,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, administrators, assessment designers, policymakers, researchers]
 sources: ['raw/papers/liu-genai-truthful-declaration-tpb-deterrence-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1986227"
+doi: "10.3389/fpsyg.2026.1986227"
 source_depth: full text
 confidence: high
 contributors: [editor]

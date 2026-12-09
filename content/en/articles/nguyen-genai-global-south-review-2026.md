@@ -1,5 +1,6 @@
 ---
 title: "Perceptions of Generative AI in the Global South: A Scoping Review"
+doi: "10.53761/f22j6648"
 created: "2026-08-20T08:20:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

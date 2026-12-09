@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Peisen Xia", "Senrong Liao", "Geng Li", "Jiang Qiu", "Chengzhen Liu"]
 venue: "Frontiers in Psychology, 17"
+doi: "10.3389/fpsyg.2026.2012567"
 evidence_context: educational
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction, motivation]

@@ -8,6 +8,7 @@ authors: ["BenMessaoud, F.", "Brewer, R.", "Buchenot, A.", "Jones, K.", "Longtin
 published: "2026-01-09"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41840
+doi: "10.14434/jotlt.v12i1.41840"
 foundations: [academic-integrity, teacher-ai-competency, curriculum-design]
 pedagogy: [professional-training]
 technology: [generative-ai]

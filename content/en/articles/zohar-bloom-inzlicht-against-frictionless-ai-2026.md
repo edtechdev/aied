@@ -1,5 +1,6 @@
 ---
 title: "Against frictionless AI"
+doi: "10.1038/s44271-026-00402-1"
 created: "2026-09-11T12:20:00-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article

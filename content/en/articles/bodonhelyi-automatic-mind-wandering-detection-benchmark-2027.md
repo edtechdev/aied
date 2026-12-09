@@ -4,6 +4,7 @@ created: "2026-12-04T08:02:18-05:00"
 updated: "2026-12-04T08:02:18-05:00"
 type: article
 published: "2027"
+doi: "10.1016/j.compedu.2026.105781"
 sources: ['raw/papers/bodonhelyi-automatic-mind-wandering-detection-benchmark-2027.md']
 confidence: medium
 evidence_context: educational

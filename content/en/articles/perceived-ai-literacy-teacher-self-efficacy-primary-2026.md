@@ -7,6 +7,7 @@ authors: ["Stifano, C.", "Torre, S.", "Ligorio, M. B.", "Centrone, M.", "Lillo, 
 published: "2026-12-05"
 venue: "Education Sciences (MDPI)"
 source_url: "https://doi.org/10.3390/educsci16122094"
+doi: "10.3390/educsci16122094"
 foundations: [ai-literacy, teacher-ai-competency, teacher-role]
 pedagogy: [self-efficacy, sociocultural-learning]
 technology: [generative-ai]

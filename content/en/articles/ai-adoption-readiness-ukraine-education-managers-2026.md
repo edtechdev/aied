@@ -1,5 +1,6 @@
 ---
 title: "AI adoption readiness among Ukrainian education managers: Barriers, typologies, and policy implications"
+doi: "10.1016/j.caeai.2026.100648"
 created: "2026-09-20T08:15:50-04:00"
 updated: "2026-09-20T09:20:51-04:00"
 type: article

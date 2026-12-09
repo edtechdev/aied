@@ -1,5 +1,6 @@
 ---
 title: "Generative AI as a cognitive partner: personalised GPTs and differentiated learning in undergraduate teacher education"
+doi: "10.1007/s11423-026-10746-4"
 created: "2026-10-18T21:25:57-04:00"
 updated: "2026-10-18T21:25:57-04:00"
 type: article

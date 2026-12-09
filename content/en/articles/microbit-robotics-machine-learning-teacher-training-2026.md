@@ -1,5 +1,6 @@
 ---
 title: "Coding, robots, computational concepts, and machine learning using the microbit card and the Maqueen and Nezha kits. A study in initial teacher training"
+doi: "10.1016/j.caeo.2026.100366"
 created: "2026-08-16T10:55:19-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

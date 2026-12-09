@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Sean Cho Ayres"]
 venue: "Critical AI 4(2)"
+doi: "10.1215/2834703X-12689864"
 evidence_context: educational
 foundations: [ai-literacy, information-and-media-literacy, critical-thinking]
 pedagogy: [critical-pedagogy, case-based-learning, professional-training]

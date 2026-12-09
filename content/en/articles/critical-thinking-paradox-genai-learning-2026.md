@@ -1,5 +1,6 @@
 ---
 title: "The critical-thinking paradox in generative AI-integrated learning: distinguishing efficiency from cognitive depth — a differentiated framework and testable propositions"
+doi: "10.3389/fpsyg.2026.1906070"
 created: "2026-08-16T10:19:32-04:00"
 updated: "2026-09-19T14:23:47-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Ethical generative AI use in higher education: An action research study using the Think Aloud method"
+doi: "10.1002/jcal.70352"
 created: "2026-10-12T11:05:00-04:00"
 updated: "2026-10-12T11:05:00-04:00"
 type: article

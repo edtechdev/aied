@@ -1,5 +1,6 @@
 ---
 title: "Agentic AI in education: State of the art and future directions"
+doi: "10.1109/ACCESS.2025.3620473"
 created: "2026-09-04T14:03:07-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article
@@ -47,7 +48,7 @@ The survey charts [[research-methods-aied|research]] and policy directions: (1) 
 
 ## Significance to the Knowledge Base
 
-This survey offers the field a much-needed **definitional and taxonomic anchor** that complements the knowledge base's empirical [[agentic-ai-education-scoping-review|scoping review]]: where Wang et al. map the research landscape and capability levels across 474 studies, Kostopoulos et al. supply the conceptual apparatus (operational checklist + role/autonomy/embodiment taxonomy) for classifying and designing agentic systems, and a systematic statement of the design tensions between automation and learning.
+This survey offers the field a much-needed **definitional and taxonomic anchor** that complements the knowledge base's empirical [[agentic-ai-education-scoping-review|scoping review]]: where Wang et al. map the research landscape and capability levels, Kostopoulos et al. supply the conceptual apparatus (operational checklist + role/autonomy/embodiment taxonomy) for classifying and designing agentic systems, and a systematic statement of the design tensions between automation and learning.
 
 ## What this means for practice
 

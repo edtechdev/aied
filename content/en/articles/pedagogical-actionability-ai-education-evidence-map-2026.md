@@ -7,6 +7,7 @@ authors: ["Harshvardhan, M.", "Al-Ahmad, B.", "Ahmad, N.", "Liu, C.", "Aydeniz, 
 published: "2026-12-06"
 venue: "Education Sciences (MDPI)"
 source_url: "https://doi.org/10.3390/educsci16122095"
+doi: "10.3390/educsci16122095"
 foundations: [interpreting-and-applying-aied-research, limitations-in-aied-research, human-ai-collaboration]
 pedagogy: [scaffolding, icap-framework]
 technology: [adaptive-learning, student-modeling, learning-analytics, knowledge-tracing, intelligent-tutoring, generative-ai]

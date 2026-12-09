@@ -13,6 +13,7 @@ audience: [faculty developers, instructors, researchers]
 page_kind: [evaluation]
 sources: ['raw/papers/khalil-tpack-preservice-genai-attitudes-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111855"
+doi: "10.3390/educsci16111855"
 confidence: high
 contributors: [editor]
 ai_assist:

@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/jansen-argumentative-writing-feedback-receptivity-2026.md']
 confidence: high
 published: "2026"
+doi: "10.1016/j.lindif.2026.102969"
 page_kind: [evaluation]
 research_method: [survey]
 discipline: [writing education]

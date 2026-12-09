@@ -7,6 +7,7 @@ authors: ["Chiu, T. K. F."]
 published: "2026"
 venue: "Interactive Learning Environments"
 source_url: https://doi.org/10.1080/10494820.2026.2744403
+doi: "10.1080/10494820.2026.2744403"
 sources: ['raw/papers/chiu-k12-sdt-longitudinal-2026.md']
 source_depth: full text
 confidence: high

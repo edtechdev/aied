@@ -5,6 +5,7 @@ updated: "2026-12-02T14:10:00-05:00"
 type: article
 published: "2026-11-16"
 venue: "Frontiers in Education, 11"
+doi: "10.3389/feduc.2026.1949276"
 sources: ['raw/papers/rojas-estrada-zmet-student-perceptions-genai-2026.md']
 confidence: medium
 evidence_context: educational

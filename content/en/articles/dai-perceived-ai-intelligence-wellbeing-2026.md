@@ -7,6 +7,7 @@ authors: ["Dai, Y."]
 published: "2026"
 venue: "Frontiers in Psychology, 17, 2014648"
 source_url: "https://doi.org/10.3389/fpsyg.2026.2014648"
+doi: "10.3389/fpsyg.2026.2014648"
 technology: [conversational-ai, generative-ai]
 methods: [quantitative-research]
 pedagogy: [well-being, self-efficacy]

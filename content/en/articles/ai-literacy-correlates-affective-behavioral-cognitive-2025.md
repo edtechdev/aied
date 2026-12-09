@@ -1,5 +1,6 @@
 ---
 title: "How AI literacy correlates with affective, behavioral, cognitive and contextual variables: A systematic review"
+doi: "10.1016/j.caeai.2025.100493"
 created: "2026-09-21T12:17:00-04:00"
 updated: "2026-09-21T12:17:00-04:00"
 type: article

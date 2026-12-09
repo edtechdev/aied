@@ -1,5 +1,6 @@
 ---
 title: "Face value: How avatar identity shapes epistemic trust in AI-mediated learning"
+doi: "10.1016/j.caeai.2026.100610"
 created: "2026-08-10T17:08:30-04:00"
 updated: "2026-11-04T15:58:10-05:00"
 type: article

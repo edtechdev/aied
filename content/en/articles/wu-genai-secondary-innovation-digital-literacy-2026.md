@@ -5,6 +5,7 @@ updated: "2026-11-15T06:40:00-05:00"
 type: article
 sources: ['raw/papers/wu-genai-secondary-innovation-digital-literacy-2026.md']
 source_url: "https://doi.org/10.1371/journal.pone.0323349"
+doi: "10.1371/journal.pone.0323349"
 published: "2025-05-09"
 confidence: medium
 evidence_context: educational

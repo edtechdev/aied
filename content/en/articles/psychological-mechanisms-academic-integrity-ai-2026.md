@@ -1,5 +1,6 @@
 ---
 title: "The psychological mechanisms and behavioral determinants of academic integrity in the age of artificial intelligence"
+doi: "10.3389/fpsyg.2026.1853790"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

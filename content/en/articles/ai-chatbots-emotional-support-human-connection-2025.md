@@ -1,5 +1,6 @@
 ---
 title: "Exploring the Impact of Artificial Intelligence Chatbots on Human Connection and Emotional Support Among Higher Education Students"
+doi: "10.1177/21582440251340615"
 created: "2026-10-23T09:40:33-04:00"
 updated: "2026-10-23T09:40:33-04:00"
 type: article

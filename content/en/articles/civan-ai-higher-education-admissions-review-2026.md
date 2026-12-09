@@ -7,6 +7,7 @@ authors: ["Civan, B. S."]
 published: "2026"
 venue: "Assessment in Education: Principles, Policy & Practice"
 source_url: https://doi.org/10.1080/0969594X.2026.2717193
+doi: "10.1080/0969594X.2026.2717193"
 sources: ['raw/papers/civan-ai-higher-education-admissions-review-2026.md']
 source_depth: full text
 confidence: high

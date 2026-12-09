@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Ying Ma", "Jiamin Zhang", "Zhongjin An", "Hong Liang", "Jiaxin Li", "Zhengyu Li", "Jin Zhu", "Xuefeng Huang", "Meijie Wu", "Xinyu Pang", "Junyang Wang", "Ying Yang", "Yubin Ju", "Hao Zhang", "Yuanyuan Zhang", "Xiaoyu Ji"]
 venue: "BMC Medical Education (article in press)"
+doi: "10.1186/s12909-026-10899-z"
 evidence_context: educational
 foundations: [ai-literacy, curriculum-design, limitations-in-aied-research]
 pedagogy: [self-directed-learning, active-learning, case-based-learning, professional-training]

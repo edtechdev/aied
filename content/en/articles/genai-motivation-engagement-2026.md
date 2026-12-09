@@ -1,5 +1,6 @@
 ---
 title: "Examining the impact of generative AI on student motivation and engagement: The mediating role of autonomy-support and autonomous motivation in education"
+doi: "10.3389/fpsyg.2026.1852265"
 created: "2026-08-13T05:23:56-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

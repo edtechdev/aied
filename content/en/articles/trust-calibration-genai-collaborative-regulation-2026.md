@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/trust-calibration-genai-collaborative-regulation-2026.md']
 confidence: high
 published: "2026"
+doi: "10.3389/fpsyg.2026.1861072"
 page_kind: [evaluation]
 research_method: [interviews, structural equation modeling]
 discipline: [learning sciences]

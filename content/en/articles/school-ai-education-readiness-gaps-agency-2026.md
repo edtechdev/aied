@@ -1,5 +1,6 @@
 ---
 title: "Does school-based AI education narrow readiness gaps? The role of prior agency-related learning"
+doi: "10.1016/j.compedu.2026.105745"
 created: "2026-08-30T03:27:22-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article
@@ -13,7 +14,7 @@ sources: ['raw/papers/school-ai-education-readiness-gaps-agency-2026.md']
 confidence: high
 ---
 
-> **Synthesis:** Liang, Yau, Meng, Chiu, King, Yam & Chai (2026) followed 752 Hong Kong junior-secondary students across a year of school-based [[ai-education|AI instruction]] and found that structured curricula **narrowed psychological AI-readiness gaps (confidence, motivation, [[ethics|ethical]] awareness) but not cognitive ones** — objective [[ai-literacy|AI-literacy]] gaps between high-agency learners and their peers persisted. Guided by [[agency|Social Cognitive Theory]], prior **self-initiated AI learning** predicted who benefited most, so school AI education acts as a psychological catalyst but not a full cognitive equalizer.
+> **Synthesis:** Liang, Yau, Meng, Chiu, King, Yam & Chai (2026) followed 752 Hong Kong junior-secondary students across a year of school-based [[ai-education|AI instruction]] and found that structured curricula **narrowed psychological AI-readiness gaps (confidence, [[motivation|motivation]], [[ethics|ethical]] awareness) but not cognitive ones** — objective [[ai-literacy|AI-literacy]] gaps between high-agency learners and their peers persisted. Guided by [[agency|Social Cognitive Theory]], prior **self-initiated AI learning** predicted who benefited most, so school AI education acts as a psychological catalyst but not a full cognitive equalizer.
 
 ## The study
 

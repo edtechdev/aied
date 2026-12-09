@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.3389_feduc.2026.1943906.md']
 confidence: high
 published: "2026"
+doi: "10.3389/feduc.2026.1943906"
 page_kind: [synthesis]
 research_method: [literature review]
 discipline: [math education, stem education]

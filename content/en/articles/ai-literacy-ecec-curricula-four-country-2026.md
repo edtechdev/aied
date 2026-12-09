@@ -1,5 +1,6 @@
 ---
 title: "AI literacy for AI natives? A four-country comparison"
+doi: "10.1007/s44436-026-00045-3"
 created: "2026-10-15T09:15:00-04:00"
 updated: "2026-10-15T09:15:00-04:00"
 type: article

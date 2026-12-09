@@ -4,6 +4,7 @@ created: "2026-11-27T01:15:00-05:00"
 updated: "2026-11-27T01:15:00-05:00"
 type: article
 published: "2026-11-13"
+doi: "10.3389/feduc.2026.1994161"
 sources: ['raw/papers/wang-vocational-ai-literacy-2026.md']
 confidence: low
 evidence_context: educational

@@ -16,6 +16,7 @@ institutions: [institutional-ai-infrastructure]
 confidence: medium
 sources: ['raw/papers/liao-english-teachers-ai-self-efficacy-instructional-design-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1966651"
+doi: "10.3389/fpsyg.2026.1966651"
 source_depth: full text
 contributors: [editor]
 ai_assist:

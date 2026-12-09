@@ -4,6 +4,7 @@ created: "2026-11-11T15:51:59-05:00"
 updated: "2026-11-14T11:30:00-05:00"
 type: article
 published: "2025"
+doi: "10.1038/s41562-025-02194-6"
 evidence_context: non_educational
 sources: ['raw/papers/salvi-conversational-persuasiveness-gpt4-2025.md']
 confidence: high

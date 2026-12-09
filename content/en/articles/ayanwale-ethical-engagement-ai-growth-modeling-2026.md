@@ -1,5 +1,6 @@
 ---
 title: "Cohort-level growth modeling of ethical engagement with artificial intelligence in education"
+doi: "10.1007/s44163-026-02298-6"
 created: "2026-10-16T07:00:00-04:00"
 updated: "2026-10-16T07:00:00-04:00"
 type: article

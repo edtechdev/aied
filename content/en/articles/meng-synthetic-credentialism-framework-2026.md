@@ -15,6 +15,7 @@ institutions: [educational-policy-ai, regulation]
 confidence: medium
 sources: ['raw/papers/meng-synthetic-credentialism-framework-2026.md']
 source_url: "https://doi.org/10.1007/s10734-026-01773-4"
+doi: "10.1007/s10734-026-01773-4"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

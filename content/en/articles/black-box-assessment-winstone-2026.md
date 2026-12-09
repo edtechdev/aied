@@ -5,6 +5,7 @@ updated: "2026-11-12T15:05:00-05:00"
 type: article
 sources: ['raw/papers/black-box-assessment-winstone-2026.md']
 source_url: "https://doi.org/10.1080/02602938.2026.2661365"
+doi: "10.1080/02602938.2026.2661365"
 source_depth: full text
 confidence: medium
 evidence_context: educational

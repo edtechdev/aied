@@ -4,6 +4,7 @@ created: "2026-11-05T03:32:52-05:00"
 updated: "2026-11-05T04:05:00-05:00"
 type: article
 published: "2026-03-18"
+doi: "10.1016/j.acalib.2026.103221"
 discipline: [library and information science]
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm]
@@ -22,7 +23,7 @@ ai_assist:
 connected_concepts: [information-and-media-literacy, libraries, ai-literacy, librarians, meta-analysis-systematic-review, generative-ai]
 ---
 
-> **Synthesis:** Jabeen and Lux map the literature that joins AI and [[information-and-media-literacy|information literacy]] in academic libraries, drawing 1,669 publications from five databases covering 2020 to 2025 and analyzing them with CiteSpace and VOSviewer. The map shows a field anchored on information literacy rather than displaced by it — 811 keyword occurrences against 413 for libraries and 301 for librarians — with AI, ChatGPT and generative AI layered on as the fast-rising terms. Output is concentrated in a small set of library journals and dominated by the United States, with 179 publications against 30 for Australia, 21 for Pakistan and 20 for China. Author co-citation resolves into three discourses with no unified model, and the authors are explicit that citation visibility is not evidence of changed library practice.
+> **Synthesis:** Jabeen and Lux map the literature that joins AI and [[information-and-media-literacy|information literacy]] in academic libraries, drawing 1,669 publications from five databases covering 2020 to 2025 and analyzing them with CiteSpace and VOSviewer. The map shows a field anchored on information literacy rather than displaced by it — 811 keyword occurrences against 413 for libraries and 301 for librarians — with AI, ChatGPT and [[generative-ai|generative AI]] layered on as the fast-rising terms. Output is concentrated in a small set of library journals and dominated by the United States, with 179 publications against 30 for Australia, 21 for Pakistan and 20 for China. Author co-citation resolves into three discourses with no unified model, and the authors are explicit that citation visibility is not evidence of changed library practice.
 
 ## Key Findings
 

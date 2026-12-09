@@ -13,6 +13,7 @@ page_kind: [framework]
 evidence_context: educational
 sources: ['raw/papers/shen-psychological-barriers-ai-online-learning-2026.md']
 source_url: "https://doi.org/10.17148/IMRJR.2026.031101"
+doi: "10.17148/IMRJR.2026.031101"
 confidence: low
 contributors: [editor]
 ai_assist:

@@ -1,5 +1,6 @@
 ---
 title: "A Tripartite Feedback Framework for AI-Assisted Assessment of Complex Reports in Higher Education"
+doi: "10.3390/aieduc2030026"
 created: "2026-09-16T06:55:00-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

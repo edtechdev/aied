@@ -1,5 +1,6 @@
 ---
 title: "Learning engagement and creative self-beliefs in generative AI-supported design education: self-reported prompt literacy and dimensions of AI dependence"
+doi: "10.3389/fpsyg.2026.1957097"
 created: "2026-11-04T13:24:11-05:00"
 updated: "2026-11-04T15:00:00-05:00"
 type: article

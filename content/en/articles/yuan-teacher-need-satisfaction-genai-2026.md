@@ -14,6 +14,7 @@ level: [k 12]
 audience: [faculty developers, instructors, administrators]
 sources: ['raw/papers/yuan-teacher-need-satisfaction-genai-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1981507"
+doi: "10.3389/fpsyg.2026.1981507"
 confidence: high
 page_kind: [evaluation]
 contributors: [editor]

@@ -4,6 +4,7 @@ created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T15:00:00-05:00"
 type: article
 published: "2026-10-27"
+doi: "10.3390/bs16112014"
 sources: ['raw/papers/zhang-engagement-profiles-ai-esap-2026.md']
 confidence: low
 evidence_context: educational

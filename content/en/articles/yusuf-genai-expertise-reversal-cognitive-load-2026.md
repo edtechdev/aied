@@ -5,6 +5,7 @@ updated: "2026-11-23T11:30:00-05:00"
 type: article
 authors: ["Abdullahi Yusuf", "Mohammad Hamad Al-Khresheh", "Marcos Román-González", "Mayez Almayez", "Suheyla Demirkol Orak", "Hamida Riahi"]
 venue: "Smart Learning Environments"
+doi: "10.1186/s40561-026-00478-6"
 evidence_context: educational
 foundations: [ai-education]
 pedagogy: [cognitive-psychology, scaffolding, prior-knowledge]

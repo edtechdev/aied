@@ -1,5 +1,6 @@
 ---
 title: "Reflective AI use and student engagement in AI-supported programming: technology acceptance, programming self-efficacy, and behavioral trace evidence"
+doi: "10.3389/fpsyg.2026.1929887"
 created: "2026-09-23T12:50:00-04:00"
 updated: "2026-09-23T13:40:00-04:00"
 type: article

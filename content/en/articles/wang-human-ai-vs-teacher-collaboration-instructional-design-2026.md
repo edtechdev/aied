@@ -9,6 +9,7 @@ assessment: [feedback]
 methods: [rct, quantitative-research]
 sources: ['raw/papers/wang-human-ai-vs-teacher-collaboration-instructional-design-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1869502"
+doi: "10.3389/fpsyg.2026.1869502"
 source_depth: full text
 confidence: medium
 evidence_context: educational

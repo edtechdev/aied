@@ -1,5 +1,6 @@
 ---
 title: "AI-mediated research agency formation in higher education: Autonomy, self-efficacy and innovation in early-career scientific training"
+doi: "10.1016/j.caeai.2026.100674"
 created: "2026-09-20T08:15:50-04:00"
 updated: "2026-09-20T09:21:50-04:00"
 type: article

@@ -7,6 +7,7 @@ authors: ["Colclasure, B. C.", "Greig, J.", "Ruth, T. K.", "Beasley, V."]
 published: "2026"
 venue: "International Journal for the Scholarship of Teaching & Learning"
 source_url: https://doi.org/10.20429/ijsotl.2026.200105
+doi: "10.20429/ijsotl.2026.200105"
 sources: ['raw/papers/colclasure-student-experience-ai-discussion-boards-2026.md']
 source_depth: full text
 confidence: medium

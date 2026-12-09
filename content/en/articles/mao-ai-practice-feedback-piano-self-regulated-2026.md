@@ -6,6 +6,7 @@ published: "2026-11-23"
 type: article
 authors: ["Lan Mao"]
 venue: "Frontiers in Psychology, 17"
+doi: "10.3389/fpsyg.2026.2044083"
 evidence_context: educational
 foundations: [cognitive-offloading, ai-education]
 pedagogy: [self-regulated-learning, metacognition]

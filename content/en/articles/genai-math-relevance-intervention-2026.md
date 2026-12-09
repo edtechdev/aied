@@ -1,5 +1,6 @@
 ---
 title: "Utilizing generative AI to promote high school students' personal relevance to math and interest in the math class: An intervention"
+doi: "10.31234/osf.io/srxga_v1"
 created: "2026-09-18T12:35:00-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

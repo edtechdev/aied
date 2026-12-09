@@ -1,5 +1,6 @@
 ---
 title: "From answer machine to collaborative partner: impact of structured generative AI training on scientific problem solving in STEM education"
+doi: "10.1186/s40594-026-00652-9"
 created: "2026-10-06T18:12:00-04:00"
 updated: "2026-10-06T18:12:00-04:00"
 type: article

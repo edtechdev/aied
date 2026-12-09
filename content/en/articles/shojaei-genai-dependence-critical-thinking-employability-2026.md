@@ -1,5 +1,6 @@
 ---
 title: "Helpful or harmful? Generative AI dependence, self-reported critical thinking disposition, and self-perceived employability among business students"
+doi: "10.3389/feduc.2026.1885990"
 created: "2026-09-23T12:30:00-04:00"
 updated: "2026-09-23T12:30:00-04:00"
 type: article

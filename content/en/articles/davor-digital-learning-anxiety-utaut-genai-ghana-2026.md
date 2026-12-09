@@ -6,6 +6,7 @@ updated: "2026-11-05T09:05:00-05:00"
 type: article
 sources: ['raw/papers/davor-digital-learning-anxiety-utaut-genai-ghana-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1929091"
+doi: "10.3389/feduc.2026.1929091"
 confidence: medium
 page_kind: [evaluation]
 research_method: [survey]

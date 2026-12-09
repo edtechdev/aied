@@ -1,5 +1,6 @@
 ---
 title: "Reconceptualizing learning sciences in the era of artificial intelligence: Toward hybrid intelligence and adaptive learning systems"
+doi: "10.1016/j.actpsy.2026.107977"
 created: "2026-10-13T10:58:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article

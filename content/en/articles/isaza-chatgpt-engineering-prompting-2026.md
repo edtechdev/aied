@@ -1,5 +1,6 @@
 ---
 title: "An empirical study of ChatGPT use in engineering education: Prompting and performance"
+doi: "10.1016/j.iheduc.2026.101105"
 created: "2026-08-24T12:35:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

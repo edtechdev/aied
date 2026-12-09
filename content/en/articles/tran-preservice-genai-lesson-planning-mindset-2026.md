@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Phuong Thi Hanh Tran", "Luna Huynh", "Thuy-An Bien", "Belle Dang", "Andy Nguyen"]
 venue: "Journal of Digital Learning in Teacher Education 42(1), 16-32"
+doi: "10.1080/21532974.2025.2583516"
 evidence_context: educational
 foundations: [ai-literacy, teacher-role]
 pedagogy: [metacognition, professional-training, scaffolding]

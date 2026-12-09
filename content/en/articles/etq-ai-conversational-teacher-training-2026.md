@@ -1,5 +1,6 @@
 ---
 title: "A Conversational AI Framework for Teacher Training"
+doi: "10.3390/info17101023"
 created: "2026-10-15T08:20:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article

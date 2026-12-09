@@ -1,5 +1,6 @@
 ---
 title: "Process visualization feedback in news translation: a controlled intervention study of human-AI interaction using multimodal process data"
+doi: "10.3389/fpsyg.2026.1893830"
 created: "2026-11-01T09:05:46-05:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article

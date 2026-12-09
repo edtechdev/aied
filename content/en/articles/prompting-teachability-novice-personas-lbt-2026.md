@@ -1,5 +1,6 @@
 ---
 title: "Prompting for Teachability: Designing Novice Personas in LLMs for Learning by Teaching Contexts"
+doi: "10.1145/3785022.3785067"
 created: "2026-08-14T10:45:34-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "AI Literacy and Academic Performance among Non-STEM Students in KNUST: The Roles of LMS Quality and Blended-Learning Satisfaction"
+doi: "10.21203/rs.3.rs-11239563/v1"
 created: "2026-10-07T09:30:00-04:00"
 updated: "2026-10-07T09:30:00-04:00"
 type: article

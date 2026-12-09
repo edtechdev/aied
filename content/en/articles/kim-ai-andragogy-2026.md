@@ -1,5 +1,6 @@
 ---
 title: "Adult learners' perspectives of AI applications in supporting andragogy"
+doi: "10.1007/s11423-026-10621-2"
 created: "2026-08-23T10:00:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

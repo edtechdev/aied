@@ -9,6 +9,7 @@ research_method: [experiment]
 audience: [researchers, instructors, administrators, software developers]
 sources: ['raw/papers/shi-human-ai-complementarity-safety-2026.md']
 source_url: "https://arxiv.org/abs/2610.24969"
+doi: "10.48550/arXiv.2610.24969"
 source_depth: full text
 confidence: high
 foundations: [ai-literacy]

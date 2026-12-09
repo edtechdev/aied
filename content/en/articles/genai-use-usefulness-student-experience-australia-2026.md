@@ -1,5 +1,6 @@
 ---
 title: "The use and usefulness of GenAI in higher education: Student experience and perspectives"
+doi: "10.1016/j.caeo.2026.100347"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:23:28-04:00"
 type: article

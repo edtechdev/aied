@@ -7,6 +7,7 @@ authors: ["Xu, X.", "Majid, F.", "Lai, E.", "Zhang, S.", "Fukui, N.", "Ravishank
 published: "2026"
 venue: "Computers and Education: Artificial Intelligence, 100695"
 source_url: https://doi.org/10.1016/j.caeai.2026.100695
+doi: "10.1016/j.caeai.2026.100695"
 assessment: [assessment-validity]
 technology: [machine-learning, generative-ai]
 methods: [quantitative-research]

@@ -1,5 +1,6 @@
 ---
 title: Evidence and Theory for why the Best Example-Problem Ratio To Optimize Learning Gain Depends on Knowledge Content
+doi: "10.1007/s40593-025-00511-8"
 created: "2026-09-03T14:03:50-04:00"
 updated: "2026-10-28T01:09:26-04:00"
 type: article

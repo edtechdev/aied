@@ -1,5 +1,6 @@
 ---
 title: "Domain-Grounded versus General-Purpose AI Chatbots: User Experience and Perceived Heritage Learning in Heritage Interpretation"
+doi: "10.1016/j.chbah.2026.100436"
 created: "2026-11-28T03:19:26-05:00"
 updated: "2026-11-28T03:19:26-05:00"
 type: article

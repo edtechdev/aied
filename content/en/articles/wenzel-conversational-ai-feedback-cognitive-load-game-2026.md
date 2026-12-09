@@ -4,6 +4,7 @@ created: "2026-10-26T10:15:31-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026-10-11"
+doi: "10.1016/j.chb.2026.109217"
 page_kind: [evaluation]
 research_method: [experiment, longitudinal study]
 discipline: [business education]

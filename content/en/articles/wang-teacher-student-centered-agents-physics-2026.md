@@ -1,5 +1,6 @@
 ---
 title: "Comparing teacher-centered and student-centered agents based on prompt engineering: Effects on learning performance, cognitive load, flow experience, and empathy perception in physics learning"
+doi: "10.1103/9t5b-twsb"
 created: "2026-09-11T00:40:00-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article

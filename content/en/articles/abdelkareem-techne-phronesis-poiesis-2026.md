@@ -10,6 +10,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers]
 sources: ['raw/papers/abdelkareem-techne-phronesis-poiesis-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1993147"
+doi: "10.3389/feduc.2026.1993147"
 source_depth: full text
 confidence: high
 contributors: [editor]

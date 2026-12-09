@@ -7,6 +7,7 @@ authors: ["Ji, Y.", "Mercer, N."]
 published: "2026-10-26"
 venue: "Frontiers of Digital Education 4(1), article 2"
 source_url: https://doi.org/10.1007/s44366-026-0107-x
+doi: "10.1007/s44366-026-0107-x"
 foundations: [teacher-role, teacher-ai-competency, educational-development, theories-and-frameworks]
 pedagogy: [inquiry-based-learning, collaborative-learning, productive-failure, student-ai-interaction]
 technology: [generative-ai]

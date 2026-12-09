@@ -1,5 +1,6 @@
 ---
 title: "Designing for Reach: Seven Levers and the Student Alone with AI"
+doi: "10.35542/osf.io/t4cd2_v1"
 created: "2026-08-14T03:41:48-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

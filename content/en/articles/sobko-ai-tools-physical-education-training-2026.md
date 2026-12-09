@@ -7,6 +7,7 @@ authors: ["Sobko, I.", "Kravchuk, E."]
 published: "2026"
 venue: "Health Technologies, 4(4), 24-35"
 source_url: "https://doi.org/10.58962/HT.329"
+doi: "10.58962/HT.329"
 technology: [generative-ai]
 methods: [quantitative-research]
 assessment: [self-report-measures]

@@ -1,5 +1,6 @@
 ---
 title: "Automated Grading of Open-Ended Questions in Higher Education Using GenAI Models"
+doi: "10.1007/s40593-025-00517-2"
 created: "2026-09-03T14:12:59-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

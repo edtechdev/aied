@@ -4,6 +4,7 @@ created: "2026-11-05T03:32:52-05:00"
 updated: "2026-11-05T04:15:00-05:00"
 type: article
 published: "2026-07-02"
+doi: "10.58418/ijeqqr.v5i1.224"
 discipline: [library and information science]
 foundations: [information-and-media-literacy, ai-literacy]
 methods: [quantitative-research]

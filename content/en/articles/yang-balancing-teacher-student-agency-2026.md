@@ -1,5 +1,6 @@
 ---
 title: "Balancing Teacher and Student Agency: Co-Orchestration Tool Design Supporting Real-Time Dynamic Pairing"
+doi: "10.1145/3816902"
 created: "2026-10-10T18:36:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article

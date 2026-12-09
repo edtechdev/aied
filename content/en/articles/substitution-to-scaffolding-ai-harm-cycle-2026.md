@@ -1,5 +1,6 @@
 ---
 title: "From Substitution to Scaffolding: Breaking the Self-Reinforcing Harm Cycle of AI in Education (and Beyond)"
+doi: "10.48550/arXiv.2608.17451"
 created: "2026-08-19T09:30:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

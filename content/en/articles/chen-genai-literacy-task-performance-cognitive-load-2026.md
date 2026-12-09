@@ -13,6 +13,7 @@ level: [higher ed]
 audience: [researchers, instructional designers]
 page_kind: [evaluation]
 published: "2026-10"
+doi: "10.1002/jcal.70367"
 sources: ['raw/papers/chen-genai-literacy-task-performance-cognitive-load-2026.md']
 confidence: high
 contributors: [editor]

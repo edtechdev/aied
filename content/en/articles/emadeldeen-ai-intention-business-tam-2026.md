@@ -4,6 +4,7 @@ created: "2026-11-26T12:55:00-05:00"
 updated: "2026-11-26T12:55:00-05:00"
 type: article
 published: "2026-07-08"
+doi: "10.3389/feduc.2026.1893741"
 sources: ['raw/papers/emadeldeen-ai-intention-business-tam-2026.md']
 confidence: low
 evidence_context: educational

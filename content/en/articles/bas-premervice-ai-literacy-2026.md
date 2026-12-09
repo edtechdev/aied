@@ -4,6 +4,7 @@ created: "2026-11-27T01:12:00-05:00"
 updated: "2026-11-27T01:12:00-05:00"
 type: article
 published: "2026-09-07"
+doi: "10.3389/feduc.2026.1854669"
 sources: ['raw/papers/bas-premervice-ai-literacy-2026.md']
 confidence: low
 evidence_context: educational

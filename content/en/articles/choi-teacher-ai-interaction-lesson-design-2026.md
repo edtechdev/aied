@@ -1,5 +1,6 @@
 ---
 title: "Analyzing teacher-AI interaction patterns across teacher experience and AI proficiency in student-centered lesson design"
+doi: "10.1016/j.tate.2025.105266"
 created: "2026-09-02T09:00:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

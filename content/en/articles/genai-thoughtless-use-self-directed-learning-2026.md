@@ -1,5 +1,6 @@
 ---
 title: "Thoughtless use of generative artificial intelligence and college students' self-directed learning: a multi-group SEM analysis of gender differences"
+doi: "10.1038/s41598-026-54337-y"
 created: "2026-08-20T06:30:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

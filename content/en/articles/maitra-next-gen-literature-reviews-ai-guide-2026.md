@@ -7,6 +7,7 @@ authors: ["Maitra, D.", "Gong, J."]
 published: "2026-08-21"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B49A-99-29312
+doi: "10.18260/B49A-99-29312"
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration, academic-integrity]
 pedagogy: [scaffolding, inquiry-based-learning, self-directed-learning, project-based-learning]
 technology: [generative-ai, llm, rag, visualization, prompt-engineering]

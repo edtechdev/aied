@@ -1,5 +1,6 @@
 ---
 title: Designing a mobile chatbot-based learning journaling system for intrinsic motivation and engagement
+doi: "10.1186/s41239-026-00589-7"
 created: "2026-07-29T04:33:04-04:00"
 updated: "2026-09-20T06:30:22-04:00"
 type: article

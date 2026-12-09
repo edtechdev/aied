@@ -1,5 +1,6 @@
 ---
 title: "Multidimensional perceived school support and AI learning anxiety among university students: the mediating roles of control-value appraisals"
+doi: "10.3389/fpsyg.2026.1951992"
 created: "2026-09-16T12:25:00-04:00"
 updated: "2026-09-19T07:16:01-04:00"
 type: article

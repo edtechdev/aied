@@ -1,5 +1,6 @@
 ---
 title: "An Exploratory Machine Learning Approach to Understanding Determinants of Future ChatGPT Use in Higher Education"
+doi: "10.1016/j.caeai.2026.100613"
 created: "2026-09-01T14:00:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

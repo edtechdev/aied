@@ -7,6 +7,7 @@ authors: ["Lee, S.", "Kim, S."]
 published: "2026"
 venue: "International Journal of TESOL Studies, 261101"
 source_url: https://doi.org/10.58304/ijts.261101
+doi: "10.58304/ijts.261101"
 sources: ['raw/papers/lee-kim-vibe-coding-agents-educational-robot-2026.md']
 source_depth: full text
 confidence: high

@@ -1,5 +1,6 @@
 ---
 title: "Fostering Generative AI Literacy in Economics: A Hands-on Approach"
+doi: "10.58311/jeconteach"
 created: "2026-08-15T16:09:27-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

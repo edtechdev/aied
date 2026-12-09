@@ -5,6 +5,7 @@ updated: "2026-12-02T14:10:00-05:00"
 type: article
 published: "2026-11-16"
 venue: "Frontiers in Education, 11"
+doi: "10.3389/feduc.2026.1983044"
 sources: ["raw/papers/al-muhtadi-ai-reflective-visuals-assessments-2026.md"]
 confidence: medium
 evidence_context: educational

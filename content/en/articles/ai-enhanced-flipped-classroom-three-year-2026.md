@@ -1,5 +1,6 @@
 ---
 title: "From traditional classroom to AI-enhanced flipped classroom: a three-year pedagogical evolution for international students in pharmacology"
+doi: "10.1186/s12909-026-09608-7"
 created: "2026-09-25T11:42:33-04:00"
 updated: "2026-09-25T12:56:00-04:00"
 type: article

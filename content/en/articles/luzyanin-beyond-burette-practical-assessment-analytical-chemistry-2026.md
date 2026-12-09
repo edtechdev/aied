@@ -7,6 +7,7 @@ authors: ["Luzyanin, K. V."]
 published: "2026"
 venue: "Developing Academic Practice, November 2026"
 source_url: https://doi.org/10.3828/dap.2026.19
+doi: "10.3828/dap.2026.19"
 sources: ['raw/papers/luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026.md']
 source_depth: full text
 confidence: medium

@@ -1,5 +1,6 @@
 ---
 title: "Access is Not Enough: Human Support Improves Engagement with AI Tutoring"
+doi: "10.26300/pz7p-p388"
 created: "2026-08-03T04:33:04-04:00"
 updated: "2026-09-19T07:42:07-04:00"
 type: article

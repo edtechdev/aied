@@ -1,5 +1,6 @@
 ---
 title: "Providing On-Prem GenAI Inference Services to a Campus Community"
+doi: "10.1145/3708035.3736039"
 created: "2026-11-12T07:36:15-05:00"
 updated: "2026-11-12T11:50:00-05:00"
 type: article

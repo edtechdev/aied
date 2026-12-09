@@ -14,6 +14,7 @@ ethics: [equity-in-ai-education]
 confidence: medium
 sources: ['raw/papers/azzajjad-ai-literacy-digital-inequality-chemistry-2026.md']
 source_url: "https://doi.org/10.30862/accej.v9i2.1378"
+doi: "10.30862/accej.v9i2.1378"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -7,6 +7,7 @@ authors: ["Cruz, A.", "Yatawara, A.", "Mishra, M.", "Wang, J."]
 published: "2026-09-30"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B4B8-9A-58685
+doi: "10.18260/B4B8-9A-58685"
 foundations: [cognitive-offloading, human-ai-collaboration, teacher-ai-competency]
 pedagogy: [scaffolding, active-learning, student-ai-interaction]
 technology: [generative-ai, conversational-ai, intelligent-tutoring]

@@ -4,6 +4,7 @@ created: "2026-11-27T05:39:00-05:00"
 updated: "2026-11-27T05:39:00-05:00"
 type: article
 published: "2026-10-08"
+doi: "10.3389/feduc.2026.1948937"
 sources: ['raw/papers/osifo-genai-cultural-localization-teaching-2026.md']
 confidence: low
 evidence_context: educational

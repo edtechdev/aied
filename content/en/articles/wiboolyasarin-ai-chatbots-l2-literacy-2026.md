@@ -16,6 +16,7 @@ methods: [quantitative-research]
 confidence: medium
 sources: ['raw/papers/wiboolyasarin-ai-chatbots-l2-literacy-2026.md']
 source_url: "https://doi.org/10.1016/j.caeo.2026.100436"
+doi: "10.1016/j.caeo.2026.100436"
 source_depth: full text
 contributors: [editor]
 verified: [citation, numbers, links]

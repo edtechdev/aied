@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.1007_s44217-026-02181-7.md']
 confidence: medium
 published: "2026"
+doi: "10.1007/s44217-026-02181-7"
 page_kind: [framework]
 research_method: [secondary analysis]
 discipline: [learning sciences]

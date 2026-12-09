@@ -7,6 +7,7 @@ authors: ["Yang, J.", "Qiu, H.", "Feng, X.", "Wang, Z."]
 published: "2026-12-06"
 venue: "Frontiers in Psychology"
 source_url: "https://doi.org/10.3389/fpsyg.2026.2011456"
+doi: "10.3389/fpsyg.2026.2011456"
 foundations: [ai-literacy, agency, human-ai-collaboration, critical-thinking, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning, student-ai-interaction]
 technology: [generative-ai]

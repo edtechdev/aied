@@ -1,5 +1,6 @@
 ---
 title: "Artificial Intelligence in Higher Education (2019–2026): A Systematic Review of Applications and an Evidence-Derived Multi-Axial Taxonomy"
+doi: "10.1016/j.compedu.2026.105761"
 created: "2026-10-15T21:21:00-04:00"
 updated: "2026-10-15T21:21:00-04:00"
 type: article

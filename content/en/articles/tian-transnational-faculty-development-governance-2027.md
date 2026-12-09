@@ -7,6 +7,7 @@ authors: ["Tian, M.", "Sun, H.", "Wang, X."]
 published: "2026-10-31"
 venue: "Frontiers of Digital Education 4(1), article 10"
 source_url: https://doi.org/10.1007/s44366-027-0119-1
+doi: "10.1007/s44366-027-0119-1"
 foundations: [educational-development, teacher-ai-competency, ai-literacy]
 pedagogy: [professional-training, online-teaching-and-learning, collaborative-learning]
 technology: [generative-ai]

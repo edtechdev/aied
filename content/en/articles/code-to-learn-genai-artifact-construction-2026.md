@@ -1,5 +1,6 @@
 ---
 title: "Code to Learn with Generative AI: A Theoretically Grounded Framework for Artifact Construction in Upper-Secondary Education"
+doi: "10.20944/preprints202606.1139.v1"
 created: "2026-08-24T05:36:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

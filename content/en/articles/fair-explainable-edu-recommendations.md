@@ -1,5 +1,6 @@
 ---
 title: Fair and explainable educational recommendations with a hybrid Graph-GRU framework
+doi: "10.1016/j.caeai.2026.100643"
 created: "2026-06-03T04:33:04-04:00"
 updated: "2026-09-20T08:08:49-04:00"
 type: article

@@ -10,6 +10,7 @@ level: [secondary, primary education]
 audience: [instructors, administrators, faculty developers, researchers]
 sources: ['raw/papers/white-scandinavian-teachers-genai-attitudes-2026.md']
 source_url: "https://osf.io/preprints/edarxiv/72vry_v1/"
+doi: "10.35542/osf.io/72vry_v1"
 source_depth: full text
 confidence: high
 contributors: [editor]

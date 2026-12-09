@@ -1,5 +1,6 @@
 ---
 title: "Learning-to-learn in the age of generative AI: A scoping review and conceptual framework"
+doi: "10.1016/j.caeai.2026.100575"
 created: "2026-08-10T17:08:30-04:00"
 updated: "2026-10-28T00:51:33-04:00"
 type: article

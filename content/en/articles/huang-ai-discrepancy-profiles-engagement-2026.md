@@ -7,6 +7,7 @@ authors: ["Huang, L.", "Guo, Y.", "Xiao, Y.", "Luo, Y.", "Long, L.", "Chen, M."]
 published: "2026"
 venue: "Frontiers in Psychology, 17, 2022953"
 source_url: "https://doi.org/10.3389/fpsyg.2026.2022953"
+doi: "10.3389/fpsyg.2026.2022953"
 technology: [generative-ai, llm]
 pedagogy: [student-engagement, self-efficacy, metacognition]
 ethics: [hallucination-risk, trust-calibration]

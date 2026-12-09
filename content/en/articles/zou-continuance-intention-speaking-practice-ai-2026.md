@@ -7,6 +7,7 @@ authors: ["Zou, B.", "Zhao, M.", "Shen, H.", "Zhang, W.", "Wang, C.", "Du, Y."]
 published: "2026"
 venue: "The Asia-Pacific Education Researcher, 35, 1629-1638"
 source_url: https://doi.org/10.1007/s40299-026-01134-w
+doi: "10.1007/s40299-026-01134-w"
 sources: ['raw/papers/zou-continuance-intention-speaking-practice-ai-2026.md']
 source_depth: full text
 confidence: high

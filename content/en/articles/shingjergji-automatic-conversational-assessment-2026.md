@@ -7,6 +7,7 @@ authors: ["Shingjergji, K.", "Bauer, J.", "Härmä, A.", "Verstegen, D.", "Arts,
 published: "2026"
 venue: "Assessment in Education: Principles, Policy & Practice"
 source_url: https://doi.org/10.1080/0969594X.2026.2736624
+doi: "10.1080/0969594X.2026.2736624"
 sources: ['raw/papers/shingjergji-automatic-conversational-assessment-2026.md']
 source_depth: full text
 confidence: high

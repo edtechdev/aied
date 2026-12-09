@@ -47,6 +47,24 @@ def raw_files():
     return sorted(glob.glob(os.path.join(RAW, '*.md')))
 
 
+ARTICLES = os.path.join(ROOT, 'content', 'en', 'articles')
+
+
+def find_page(doi, files=None):
+    """Return (slug, 'frontmatter') for the article whose `doi:` field matches, or None.
+
+    Since December 2026 article frontmatter carries the paper's own DOI, so this
+    exact match is the authoritative check and costs one grep. Raw-file position
+    matching stays as the fallback for pages backfilled too early to have the field.
+    """
+    for path in glob.glob(os.path.join(ARTICLES, '*.md')):
+        with open(path, encoding='utf-8', errors='replace') as fh:
+            head = fh.read(1200)
+        if f'doi: "{doi}"' in head:
+            return (os.path.basename(path)[:-3], 'frontmatter')
+    return None
+
+
 def find_owner(doi, files=None):
     """Return the raw filename that IS this DOI's paper, or None."""
     pat = re.compile(re.escape(doi) + r'(?![0-9])')
@@ -93,10 +111,14 @@ def main(argv=None):
 
     already = 0
     for doi in dois:
+        page = find_page(doi)
         owner = find_owner(doi, files)
-        if owner:
+        if page:
             already += 1
-            print(f'{doi:34s} ALREADY INGESTED -> {owner}')
+            print(f'{doi:34s} ALREADY INGESTED -> {page[0]} (frontmatter doi)')
+        elif owner:
+            already += 1
+            print(f'{doi:34s} ALREADY INGESTED -> {owner} (raw header; page lacks the doi field)')
         else:
             cites = count_citations(doi, files)
             note = f' (cited by {cites} raw source(s), not itself ingested)' if cites else ''

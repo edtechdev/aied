@@ -6,6 +6,7 @@ type: article
 published: "2026"
 sources: ['raw/papers/doo-genai-community-of-inquiry-scoping-review-2026.md']
 source_url: https://doi.org/10.24059/olj.v30iSI2.5880
+doi: "10.24059/olj.v30iSI2.5880"
 confidence: high
 page_kind: [synthesis]
 research_method: [literature review]

@@ -14,6 +14,7 @@ assessment: [group-work, self-report-measures]
 confidence: medium
 sources: ['raw/papers/rothwell-ai-interpersonal-skills-undergraduate-teams-2026.md']
 source_url: "https://doi.org/10.46787/ijaipil.v1i5.8299"
+doi: "10.46787/ijaipil.v1i5.8299"
 source_depth: full text
 contributors: [editor]
 verified: [citation, numbers, links]

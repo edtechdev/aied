@@ -9,6 +9,7 @@ research_method: [experiment]
 audience: [researchers, instructors]
 sources: ['raw/papers/heldreth-learn-your-way-platform-2026.md']
 source_url: "https://doi.org/10.3389/frai.2026.1783117"
+doi: "10.3389/frai.2026.1783117"
 source_depth: full text
 confidence: high
 foundations: [ai-literacy]

@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Giacomo Cassano", "Daniel Ebbert", "Negin Mirriahi", "Nicoletta Di Blas"]
 venue: "Education Tech Research Dev 74:3005–3025"
+doi: "10.1007/s11423-026-10646-7"
 evidence_context: educational
 foundations: [learning-design]
 pedagogy: [active-learning]

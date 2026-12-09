@@ -4,6 +4,7 @@ created: "2026-12-04T09:13:27-05:00"
 updated: "2026-12-04T09:44:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/fpsyg.2026.1973816"
 sources: ['raw/papers/bernal-suarez-virtual-patient-suicide-risk-assessment-2026.md']
 confidence: medium
 evidence_context: educational

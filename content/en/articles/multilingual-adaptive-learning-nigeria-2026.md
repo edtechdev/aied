@@ -1,5 +1,6 @@
 ---
 title: "An AI-Based Adaptive Learning Platform for Multilingual and Low-Resource Educational Contexts: A Case Study on Nigeria"
+doi: "10.48550/arXiv.2608.15738"
 created: "2026-08-19T09:50:00-04:00"
 updated: "2026-09-19T08:49:57-04:00"
 type: article

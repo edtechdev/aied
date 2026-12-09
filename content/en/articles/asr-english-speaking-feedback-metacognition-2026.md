@@ -1,5 +1,6 @@
 ---
 title: "ASR Technology in College English Speaking Instruction: The Role of Feedback Internalization and Metacognitive Strategies"
+doi: "10.3389/fpsyg.2026.1847238"
 created: "2026-09-16T11:00:00-04:00"
 updated: "2026-09-19T07:16:01-04:00"
 type: article

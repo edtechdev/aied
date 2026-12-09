@@ -1,5 +1,6 @@
 ---
 title: "Assessment of teacher performance and learner behavior using artificial intelligence in higher education: an integrative review of literature"
+doi: "10.3389/feduc.2026.1949516"
 created: "2026-11-04T15:12:40-05:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article

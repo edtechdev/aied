@@ -3,6 +3,7 @@ title: "Making sense of generative AI: a comparative study of students’ approp
 created: "2026-11-23T11:30:00-05:00"
 updated: "2026-11-23T11:30:00-05:00"
 published: "2026-11-05"
+doi: "10.1080/17439884.2026.2755455"
 type: article
 evidence_context: educational
 foundations: [ai-education, ai-literacy, critical-thinking, agency, academic-integrity]

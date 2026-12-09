@@ -1,5 +1,6 @@
 ---
 title: "From evaluation to emulation: LLMs as agents of iterative pedagogical design"
+doi: "10.1016/j.ijaied.2026.100013"
 created: "2026-09-03T13:40:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

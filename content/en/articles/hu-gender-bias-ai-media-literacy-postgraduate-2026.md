@@ -7,6 +7,7 @@ authors: ["Hu, T."]
 published: "2026"
 venue: "Developing Academic Practice, April 2026"
 source_url: https://doi.org/10.3828/dap.2026.7
+doi: "10.3828/dap.2026.7"
 sources: ['raw/papers/hu-gender-bias-ai-media-literacy-postgraduate-2026.md']
 source_depth: full text
 confidence: medium

@@ -1,5 +1,6 @@
 ---
 title: "From unified to differentiated materials: Generative AI–supported adaptation of EAP reading materials"
+doi: "10.3389/fpsyg.2026.1887565"
 created: "2026-08-13T05:14:23-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article

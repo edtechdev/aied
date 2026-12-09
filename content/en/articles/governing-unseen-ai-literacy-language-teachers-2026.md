@@ -1,5 +1,6 @@
 ---
 title: "Governing the Unseen: A Systematic Review of AI Literacy among Language Teachers in Higher Education"
+doi: "10.1016/j.caeai.2026.100658"
 created: "2026-08-16T10:19:32-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

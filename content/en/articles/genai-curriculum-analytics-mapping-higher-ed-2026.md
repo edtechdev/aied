@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.1016_j.caeai.2026.100689.md']
 confidence: high
 published: "2026-10-20"
+doi: "10.1016/j.caeai.2026.100689"
 page_kind: [evaluation]
 research_method: [design and evaluation study]
 discipline: [business education]

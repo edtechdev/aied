@@ -1,5 +1,6 @@
 ---
 title: "Know when to trust: Making AI scoring more reliable for educational assessment"
+doi: "10.3758/s13428-026-03058-1"
 created: "2026-09-18T12:05:00-04:00"
 updated: "2026-10-02T07:31:21-04:00"
 type: article

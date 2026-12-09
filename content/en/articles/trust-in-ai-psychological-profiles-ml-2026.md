@@ -1,5 +1,6 @@
 ---
 title: "Psychological Profiles Associated with Trust in Artificial Intelligence Among University Students: A Machine Learning Clustering Approach"
+doi: "10.3390/aieduc2030031"
 created: "2026-09-16T08:12:19-04:00"
 updated: "2026-09-19T09:08:46-04:00"
 type: article

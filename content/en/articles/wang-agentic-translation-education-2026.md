@@ -1,5 +1,6 @@
 ---
 title: "Beyond agentic translation: A design-based framework for human-AI collaboration in translator education"
+doi: "10.3390/educsci16101668"
 created: "2026-10-12T10:33:55-04:00"
 updated: "2026-10-12T10:33:55-04:00"
 type: article

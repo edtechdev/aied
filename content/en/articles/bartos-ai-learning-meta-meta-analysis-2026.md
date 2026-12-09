@@ -1,5 +1,6 @@
 ---
 title: "Effect of Artificial Intelligence on Learning: A Meta-Meta-Analysis"
+doi: "10.31234/osf.io/h529e"
 created: "2026-09-05T12:00:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Reconceptualizing outdoor geoscience learning for the generative AI era: a human-centered instructional model"
+doi: "10.3389/feduc.2026.1963429"
 created: "2026-10-09T09:30:00-04:00"
 updated: "2026-10-09T09:30:00-04:00"
 type: article

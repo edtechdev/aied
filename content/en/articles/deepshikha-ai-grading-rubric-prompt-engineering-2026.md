@@ -4,6 +4,7 @@ created: "2026-11-20T09:15:00-05:00"
 updated: "2026-12-02T14:10:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/feduc.2026.1968847"
 sources: ['raw/papers/deepshikha-ai-grading-rubric-prompt-engineering-2026.md']
 confidence: medium
 evidence_context: educational

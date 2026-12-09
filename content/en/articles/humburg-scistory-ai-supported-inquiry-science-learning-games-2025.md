@@ -1,5 +1,6 @@
 ---
 title: "SciStory: Designing AI-Supported Inquiry in Science Learning Games"
+doi: "10.14434/ijdl.v16i2.42049"
 created: "2026-10-23T22:52:00-04:00"
 updated: "2026-10-23T22:52:00-04:00"
 type: article

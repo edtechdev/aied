@@ -7,6 +7,7 @@ authors: ["Woodworth, J.", "Kharbach, M.", "Doe, C."]
 published: "2026-06"
 venue: "Intersection: A Journal at the Intersection of Assessment and Learning, 7(3), 164–191"
 source_url: "https://doi.org/10.61669/001c.164280"
+doi: "10.61669/001c.164280"
 technology: [generative-ai]
 assessment: [assessment, assessment-validity, educational-measurement, automated-assessment]
 research_method: [theoretical analysis]

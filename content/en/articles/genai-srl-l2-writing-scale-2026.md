@@ -1,5 +1,6 @@
 ---
 title: "Generative artificial intelligence-supported self-regulated learning (GenAI-SRL) in L2 writing: scale development, validation, and short-form construction"
+doi: "10.1007/s11409-026-09481-1"
 created: "2026-10-06T01:53:34-04:00"
 updated: "2026-10-06T01:53:34-04:00"
 type: article

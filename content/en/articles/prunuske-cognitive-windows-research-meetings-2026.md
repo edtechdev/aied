@@ -15,6 +15,7 @@ page_kind: [framework]
 research_method: [position paper]
 sources: ['raw/papers/prunuske-cognitive-windows-research-meetings-2026.md']
 source_url: "https://doi.org/10.1187/cbe.26-03-0053"
+doi: "10.1187/cbe.26-03-0053"
 confidence: high
 contributors: [editor]
 ai_assist:

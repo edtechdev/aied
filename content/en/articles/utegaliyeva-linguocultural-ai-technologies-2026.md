@@ -4,6 +4,7 @@ created: "2026-11-27T05:48:00-05:00"
 updated: "2026-11-27T05:48:00-05:00"
 type: article
 published: "2026-08-13"
+doi: "10.3389/feduc.2026.1910005"
 sources: ['raw/papers/utegaliyeva-linguocultural-ai-technologies-2026.md']
 confidence: low
 evidence_context: educational

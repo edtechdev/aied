@@ -1,5 +1,6 @@
 ---
 title: "Self-reported learning-oriented GenAI use under perceived teacher-referenced normative tension in Chinese higher education"
+doi: "10.3389/fpsyg.2026.1969743"
 created: "2026-10-04T09:05:00-04:00"
 updated: "2026-10-04T09:05:00-04:00"
 type: article

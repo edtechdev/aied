@@ -5,6 +5,7 @@ updated: "2026-11-12T15:45:00-05:00"
 type: article
 sources: ['raw/papers/zhang-genai-l2-learning-meta-analysis-2026.md']
 source_url: "https://doi.org/10.1002/rev3.70252"
+doi: "10.1002/rev3.70252"
 source_depth: full text
 confidence: high
 evidence_context: educational

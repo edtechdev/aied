@@ -1,5 +1,6 @@
 ---
 title: "AI-Mediated Continuous Assessment Infrastructure (AIM-CAI): Connecting Learning Evidence Across Contexts and Time"
+doi: "10.3390/info17080806"
 created: "2026-10-10T19:38:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article

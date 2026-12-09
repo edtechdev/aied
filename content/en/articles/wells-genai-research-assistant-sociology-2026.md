@@ -8,6 +8,7 @@ authors: ["Wells, M. J."]
 published: "2026-01-09"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41671
+doi: "10.14434/jotlt.v12i1.41671"
 foundations: [academic-integrity, ai-literacy, human-ai-collaboration, theories-and-frameworks]
 pedagogy: [scaffolding, student-ai-interaction]
 technology: [generative-ai, llm]

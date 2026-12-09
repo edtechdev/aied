@@ -1,5 +1,6 @@
 ---
 title: "Towards an adaptive AI scaffold for developing student collaborative problem solving"
+doi: "10.1016/j.learninstruc.2026.102418"
 created: "2026-08-24T21:30:00-04:00"
 updated: "2026-09-19T07:42:07-04:00"
 type: article

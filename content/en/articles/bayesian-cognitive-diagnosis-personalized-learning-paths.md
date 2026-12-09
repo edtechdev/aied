@@ -1,5 +1,6 @@
 ---
 title: "Bayesian cognitive diagnosis optimizes personalized learning paths via mediation of cognitive load and Hidden Markov Model state transitions"
+doi: "10.3389/fpsyg.2026.1879982"
 created: "2026-08-23T08:07:04-04:00"
 updated: "2026-09-19T08:49:57-04:00"
 type: article

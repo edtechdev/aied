@@ -5,6 +5,7 @@ updated: "2026-11-12T18:40:00-05:00"
 type: article
 sources: ['raw/papers/bodek-prompted-to-explore-microlearning-2026.md']
 source_url: "https://doi.org/10.14434/jotlt.v12i1.41614"
+doi: "10.14434/jotlt.v12i1.41614"
 source_depth: full text
 confidence: medium
 evidence_context: educational

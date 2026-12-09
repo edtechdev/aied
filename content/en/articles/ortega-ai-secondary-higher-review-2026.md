@@ -4,6 +4,7 @@ created: "2026-11-27T12:40:00-05:00"
 updated: "2026-11-27T14:10:00-05:00"
 type: article
 published: "2026"
+doi: "10.12973/ijem.12.4.271"
 sources: ['raw/papers/ortega-ai-secondary-higher-review-2026.md']
 confidence: low
 evidence_context: educational

@@ -12,6 +12,7 @@ audience: [instructors, administrators]
 page_kind: [evaluation]
 sources: ['raw/papers/guo-teachers-ai-literacy-open-education-practices-2026.md']
 source_url: "https://doi.org/10.1177/21582440261491441"
+doi: "10.1177/21582440261491441"
 confidence: high
 contributors: [editor]
 ai_assist:

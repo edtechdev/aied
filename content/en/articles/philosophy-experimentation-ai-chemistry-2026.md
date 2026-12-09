@@ -1,5 +1,6 @@
 ---
 title: "Reimagining the philosophy of experimentation in chemistry education: Embracing AI as a tool for scientific inquiry"
+doi: "10.1007/s11191-025-00667-8"
 created: "2026-08-19T12:50:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

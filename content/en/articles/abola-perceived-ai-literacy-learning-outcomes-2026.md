@@ -11,6 +11,7 @@ page_kind: [evaluation]
 evidence_context: educational
 sources: ['raw/papers/abola-perceived-ai-literacy-learning-outcomes-2026.md']
 source_url: "https://doi.org/10.47408/jldhe.vi41.1931"
+doi: "10.47408/jldhe.vi41.1931"
 confidence: medium
 contributors: [editor]
 ai_assist:

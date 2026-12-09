@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/10.1007_s43681-026-01376-w.md']
 confidence: high
 published: "2026"
+doi: "10.1007/s43681-026-01376-w"
 page_kind: [synthesis]
 research_method: [literature review]
 discipline: [writing education]

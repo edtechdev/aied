@@ -9,6 +9,7 @@ discipline: [stem education]
 level: [higher ed]
 sources: ['raw/papers/viberg-efficiency-effectiveness-srl-llm-help-seeking-2026.md']
 source_url: 'https://doi.org/10.20851/ll.v8.60'
+doi: "10.20851/ll.v8.60"
 confidence: high
 audience: [instructors, instructional designers, researchers]
 page_kind: [framework]

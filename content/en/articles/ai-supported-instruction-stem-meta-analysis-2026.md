@@ -1,5 +1,6 @@
 ---
 title: "The Impact of Artificial Intelligence-Supported Instruction on Student Learning in STEM: A Systematic Review and Meta-Analysis"
+doi: "10.3390/jintelligence14060109"
 created: "2026-09-16T09:14:31-04:00"
 updated: "2026-09-19T07:32:15-04:00"
 type: article

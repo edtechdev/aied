@@ -15,6 +15,7 @@ audience: [instructors, instructional designers]
 page_kind: [evaluation]
 sources: ['raw/papers/li-ahmad-ai-virtual-lab-flipped-physics-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1939220"
+doi: "10.3389/fpsyg.2026.1939220"
 confidence: high
 contributors: [editor]
 ai_assist:

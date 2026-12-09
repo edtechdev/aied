@@ -4,6 +4,7 @@ created: "2026-12-01T09:20:00-05:00"
 updated: "2026-12-01T09:20:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/fpsyg.2026.1865231"
 sources: ['raw/papers/sun-aigc-heritage-design-flow-2026.md']
 confidence: high
 evidence_context: educational

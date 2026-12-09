@@ -1,5 +1,6 @@
 ---
 title: "Rethinking artificial-intelligence literacy through the lens of teacher educators: The adaptive AI model"
+doi: "10.1016/j.caeo.2025.100291"
 created: "2026-09-21T12:17:00-04:00"
 updated: "2026-09-21T12:17:00-04:00"
 type: article

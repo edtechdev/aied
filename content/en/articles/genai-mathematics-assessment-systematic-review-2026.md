@@ -7,6 +7,7 @@ authors: ["Mensah, F. S.", "Enu, J.", "Acheampong, P. A."]
 published: "2026-12-07"
 venue: "Frontiers in Education"
 source_url: "https://doi.org/10.3389/feduc.2026.2025713"
+doi: "10.3389/feduc.2026.2025713"
 foundations: [ai-education, interpreting-and-applying-aied-research, limitations-in-aied-research, human-ai-collaboration, academic-integrity]
 pedagogy: [metacognition]
 technology: [generative-ai, llm]

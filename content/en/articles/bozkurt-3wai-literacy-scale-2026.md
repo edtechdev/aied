@@ -1,5 +1,6 @@
 ---
 title: "What does it mean to be AI literate? Psychometric validation of the Critical 3wAI Literacy Scale"
+doi: "10.55982/openpraxis.18.4.1451"
 created: "2026-10-12T10:22:19-04:00"
 updated: "2026-10-12T10:22:19-04:00"
 type: article

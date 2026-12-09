@@ -7,6 +7,7 @@ authors: ["Zhang, S.", "Zheng, H."]
 published: "2026-10-27"
 venue: "Frontiers in Psychology 17, article 1867329"
 source_url: https://doi.org/10.3389/fpsyg.2026.1867329
+doi: "10.3389/fpsyg.2026.1867329"
 foundations: [ai-education]
 pedagogy: [anxiety-and-stress, career-development-and-readiness, self-efficacy]
 technology: [generative-ai]

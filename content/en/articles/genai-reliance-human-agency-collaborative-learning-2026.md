@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/genai-reliance-human-agency-collaborative-learning-2026.md']
 confidence: high
 published: "2026"
+doi: "10.1111/bjet.70090"
 page_kind: [evaluation]
 research_method: [longitudinal study]
 discipline: [learning sciences]

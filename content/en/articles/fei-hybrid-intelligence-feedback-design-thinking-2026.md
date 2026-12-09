@@ -10,6 +10,7 @@ assessment: [feedback, feedback-literacy]
 methods: [quantitative-research]
 sources: ['raw/papers/fei-hybrid-intelligence-feedback-design-thinking-2026.md']
 source_url: "https://doi.org/10.1111/bjet.70080"
+doi: "10.1111/bjet.70080"
 source_depth: full text
 confidence: high
 evidence_context: educational

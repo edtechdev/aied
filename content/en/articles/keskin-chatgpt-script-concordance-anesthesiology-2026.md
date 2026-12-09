@@ -4,6 +4,7 @@ created: "2026-11-30T09:15:00-05:00"
 updated: "2026-11-30T09:15:00-05:00"
 type: article
 published: "2026"
+doi: "10.1186/s12909-026-10903-6"
 sources: ['raw/papers/keskin-chatgpt-script-concordance-anesthesiology-2026.md']
 confidence: high
 evidence_context: educational

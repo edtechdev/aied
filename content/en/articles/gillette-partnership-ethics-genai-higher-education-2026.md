@@ -7,6 +7,7 @@ authors: ["Gillette, M.", "Wackenhut, A.", "Olsson, E."]
 published: "2026-03-16"
 venue: "Journal of University Teaching and Learning Practice"
 source_url: https://doi.org/10.53761/yf2gt848
+doi: "10.53761/yf2gt848"
 foundations: [academic-integrity, philosophy-of-ai-in-education]
 ethics: [ethics, ai-misuse-learning-harm, trust]
 technology: [generative-ai, conversational-ai]

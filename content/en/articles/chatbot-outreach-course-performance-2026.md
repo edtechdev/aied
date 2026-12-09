@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/chatbot-outreach-course-performance-2026.md']
 confidence: high
 published: "2026"
+doi: "10.26300/es6b-sm82"
 page_kind: [evaluation]
 research_method: [experiment]
 level: [undergraduate, higher ed]

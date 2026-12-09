@@ -1,5 +1,6 @@
 ---
 title: "Framing human-AI dynamics: An epistemological perspective on generative AI practices"
+doi: "10.37074/jalt.2026.9.2.11"
 created: "2026-08-22T17:10:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "An experimental study exploring human–AI complementarity in early social-emotional learning"
+doi: "10.1016/j.caeo.2026.100331"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:23:28-04:00"
 type: article

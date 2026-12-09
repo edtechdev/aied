@@ -1,5 +1,6 @@
 ---
 title: "Adaptivity makes feedback effective: Evidence from AI-generated feedback on children's plans"
+doi: "10.31234/osf.io/t2eac_v1"
 created: "2026-09-18T13:20:00-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Early evidence on employer responses to college student use of generative AI"
+doi: "10.26300/13ds-ed72"
 created: "2026-10-12T10:33:55-04:00"
 updated: "2026-10-12T10:33:55-04:00"
 type: article

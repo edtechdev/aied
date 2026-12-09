@@ -4,6 +4,7 @@ created: "2026-12-01T09:25:09-05:00"
 updated: "2026-12-09T12:00:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/fpsyg.2026.1954986"
 sources: ['raw/papers/duan-genai-cognitive-adaptability-teacher-competence-2026.md']
 confidence: medium
 evidence_context: educational

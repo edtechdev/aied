@@ -15,6 +15,7 @@ page_kind: [evaluation]
 evidence_context: educational
 sources: ['raw/papers/li-academic-stress-ai-dependence-2026.md']
 source_url: "https://doi.org/10.1038/s41598-026-82906-8"
+doi: "10.1038/s41598-026-82906-8"
 confidence: medium
 contributors: [editor]
 ai_assist:

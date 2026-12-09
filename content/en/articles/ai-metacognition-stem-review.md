@@ -1,5 +1,6 @@
 ---
 title: "Mapping the Scaffolding of Metacognition and Learning by AI Tools in STEM Classrooms: A Bibliometric–Systematic Review Approach (2005–2025)"
+doi: "10.3390/jintelligence13110148"
 created: "2026-05-08T04:33:04-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "The IDEA Framework for Metacognitively Regulated GenAI Use in Higher Education: Development and Exploratory Pilot Evidence"
+doi: "10.1016/j.caeai.2026.100657"
 created: "2026-08-16T10:19:32-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

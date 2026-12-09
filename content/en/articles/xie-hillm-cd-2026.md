@@ -1,5 +1,6 @@
 ---
 title: "HiLLM-CD: LLM-Enhanced Hierarchical Cognitive Diagnosis"
+doi: "10.1145/3770855.3817769"
 created: "2026-08-09T10:38:47-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article

@@ -1,5 +1,6 @@
 ---
 title: "Fostering collaborative futures: Multidisciplinary approaches to AI integration in educational ecosystems"
+doi: "10.1016/j.caeo.2026.100405"
 created: "2026-08-23T15:00:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

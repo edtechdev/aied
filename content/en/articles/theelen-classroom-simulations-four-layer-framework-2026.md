@@ -5,6 +5,7 @@ updated: "2026-11-04T16:51:25-05:00"
 type: article
 published: "2026"
 source_url: "https://doi.org/10.3390/educsci16111813"
+doi: "10.3390/educsci16111813"
 sources: ['raw/papers/theelen-classroom-simulations-four-layer-framework-2026.md']
 confidence: high
 page_kind: [framework]

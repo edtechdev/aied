@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence and feedback in university education: effectiveness and student perceptions"
+doi: "10.1080/02602938.2026.2697962"
 created: "2026-07-19T04:33:04-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article

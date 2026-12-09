@@ -5,6 +5,7 @@ updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2025"
 source_url: "https://doi.org/10.1177/23779608251342931"
+doi: "10.1177/23779608251342931"
 sources: ['raw/papers/rony-nursing-educators-ai-tpack-2025.md']
 confidence: medium
 page_kind: [evaluation]

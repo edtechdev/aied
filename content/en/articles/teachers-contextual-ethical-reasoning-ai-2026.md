@@ -1,5 +1,6 @@
 ---
 title: "Ethical principles of AI in education: Exploring teachers' contextual ethical reasoning through an STS lens"
+doi: "10.1016/j.caeo.2026.100423"
 created: "2026-09-20T08:15:50-04:00"
 updated: "2026-09-20T09:22:41-04:00"
 type: article
@@ -12,7 +13,7 @@ confidence: high
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Adelana, Ebubedike, Crabb, and Rienties (2026) examined how in-service secondary [[teacher-role|STEAM teachers]] in a low-resource Nigerian context understand the Ethical Principles of AI in Education (EPAI-Ed). Under a Socio-Technical Systems (STS) lens they ran a two-stage [[qualitative-research|qualitative]] design: a 21-item think-aloud protocol (n = 30) and follow-up interviews (n = 10). Despite lacking formal AI ethics training, teachers are not "ethics empty" — they reason from common sense and professional experience, shaped by professional identity, classroom realities, cultural norms, and contextual vulnerabilities. They converged on transparency, [[human-in-the-loop-ai|human oversight]], and co-designed governance but split over context-specific training data, and the authors argue for aligning their context-based beliefs with global frameworks.
+> **Synthesis:** Adelana, Ebubedike, Crabb, and Rienties (2026) examined how in-service secondary [[teacher-role|STEAM teachers]] in a low-resource Nigerian context understand the Ethical Principles of AI in Education (EPAI-Ed). Under a Socio-Technical Systems (STS) lens they ran a two-stage [[qualitative-research|qualitative]] design: a 21-item think-aloud protocol (n = 30) and follow-up interviews (n = 10). Despite lacking formal [[ethics|AI ethics]] training, teachers are not "ethics empty" — they reason from common sense and professional experience, shaped by professional identity, classroom realities, cultural norms, and contextual vulnerabilities. They converged on transparency, [[human-in-the-loop-ai|human oversight]], and co-designed governance but split over context-specific training data, and the authors argue for aligning their context-based beliefs with global frameworks.
 
 ## Key Findings
 1. **Teachers are not "ethics empty."** Thirty in-service secondary STEAM teachers in a Southwest state of Nigeria (20 male, 10 female) reasoned substantively about AI ethics without formal training, and seven of the ten interviewed reported minimal-to-no prior exposure to formal AI ethics principles.

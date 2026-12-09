@@ -1,5 +1,6 @@
 ---
 title: "Community-Based AI Learning: Redistributing Artificial Intelligence's Epistemic Authority in Education"
+doi: "10.1145/3796496.3811760"
 created: "2026-08-16T09:22:41-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

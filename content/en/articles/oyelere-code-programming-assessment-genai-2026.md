@@ -11,6 +11,7 @@ level: [higher ed]
 discipline: [cs education]
 sources: ['raw/papers/oyelere-code-programming-assessment-genai-2026.md']
 source_url: "https://doi.org/10.1145/3856208.3856209"
+doi: "10.1145/3856208.3856209"
 source_depth: full text
 confidence: high
 pedagogy: [transfer-of-learning]

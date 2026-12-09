@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Elsayed Issa"]
 venue: "Education Sciences, 16(12), 2014"
+doi: "10.3390/educsci16122014"
 evidence_context: educational
 foundations: [ai-education]
 pedagogy: [student-ai-interaction, motivation]

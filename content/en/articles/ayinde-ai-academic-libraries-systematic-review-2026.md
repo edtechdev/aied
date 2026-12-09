@@ -4,6 +4,7 @@ created: "2026-11-05T03:32:52-05:00"
 updated: "2026-11-05T03:55:00-05:00"
 type: article
 published: "2025-12-11"
+doi: "10.1016/j.acalib.2025.103185"
 discipline: [library and information science]
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm]

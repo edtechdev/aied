@@ -4,6 +4,7 @@ created: "2026-12-03T09:16:00-05:00"
 updated: "2026-12-03T09:16:00-05:00"
 type: article
 published: "2026-12-01"
+doi: "10.3389/feduc.2026.2015813"
 sources: ['raw/papers/tarabasz-missing-middle-ai-governance-2026.md']
 confidence: medium
 evidence_context: educational

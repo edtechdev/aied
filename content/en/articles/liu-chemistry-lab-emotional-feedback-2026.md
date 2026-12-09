@@ -11,6 +11,7 @@ level: [secondary, middle school]
 audience: [instructors, researchers]
 sources: ['raw/papers/teacher-student-interaction-emotional-feedback-ai-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1893180"
+doi: "10.3389/feduc.2026.1893180"
 source_depth: full text
 confidence: high
 contributors: [editor]

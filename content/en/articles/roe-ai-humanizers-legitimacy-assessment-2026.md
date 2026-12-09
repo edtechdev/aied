@@ -1,5 +1,6 @@
 ---
 title: "AI humanizers and the political economy of academic integrity in higher education"
+doi: "10.1007/s40979-026-00238-6"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-11-02T02:42:18-05:00"
 type: article

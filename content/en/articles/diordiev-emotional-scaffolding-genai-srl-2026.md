@@ -7,6 +7,7 @@ authors: ["Diordiev, E. A.", "Stenberdt, V. A.", "Makransky, G."]
 published: "2026-10-18"
 venue: "British Journal of Educational Technology"
 source_url: https://doi.org/10.1111/bjet.70094
+doi: "10.1111/bjet.70094"
 foundations: [agency, human-ai-collaboration]
 pedagogy: [self-regulated-learning, motivation, metacognition]
 technology: [generative-ai, conversational-ai, pedagogical-agent]

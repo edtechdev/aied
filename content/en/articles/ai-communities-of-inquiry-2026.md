@@ -1,5 +1,6 @@
 ---
 title: "Artificial Intelligence and Communities of Inquiry: Reimagining Educational Experiences"
+doi: "10.19173/irrodl.v27i2.9314"
 created: "2026-08-20T04:40:00-04:00"
 updated: "2026-09-24T06:37:39-04:00"
 type: article

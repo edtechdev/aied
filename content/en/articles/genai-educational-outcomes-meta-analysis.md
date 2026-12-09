@@ -1,5 +1,6 @@
 ---
 title: "Generative AI technologies and educational outcomes: a comprehensive meta-analysis comparing traditional and AI-driven approaches"
+doi: "10.1057/s41599-026-06903-y"
 created: "2026-08-16T04:26:01-04:00"
 updated: "2026-09-19T08:59:45-04:00"
 type: article

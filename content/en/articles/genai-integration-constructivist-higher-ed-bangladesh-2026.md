@@ -1,5 +1,6 @@
 ---
 title: "Generative Artificial Intelligence integration in higher education: A constructivist learning theory approach"
+doi: "10.1016/j.caeo.2026.100378"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:23:28-04:00"
 type: article

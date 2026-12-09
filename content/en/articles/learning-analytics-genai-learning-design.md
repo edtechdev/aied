@@ -1,5 +1,6 @@
 ---
 title: "From insight to intervention: learning analytics and generative AI support for learning design and educational decision-making"
+doi: "10.1186/s41239-026-00622-9"
 created: "2026-10-18T08:42:00-04:00"
 updated: "2026-10-18T10:37:53-04:00"
 type: article

@@ -6,6 +6,7 @@ published: "2026"
 type: article
 sources: ['raw/papers/zhou-genai-contextual-games-computational-thinking-2026.md']
 source_url: "https://doi.org/10.1111/bjet.70101"
+doi: "10.1111/bjet.70101"
 source_depth: full text
 confidence: high
 evidence_context: educational

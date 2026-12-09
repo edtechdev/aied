@@ -7,6 +7,7 @@ authors: ["Xia, Q.", "Aldharman, N. S.", "Chiu, T. K. F."]
 published: "2026"
 venue: "TechTrends, 70, 902-911"
 source_url: https://doi.org/10.1007/s11528-026-01203-3
+doi: "10.1007/s11528-026-01203-3"
 sources: ['raw/papers/xia-autonomy-critical-thinking-srl-ai-2026.md']
 source_depth: full text
 confidence: high

@@ -1,5 +1,6 @@
 ---
 title: "Junior high school student perspectives on the use of ChatGPT in music education"
+doi: "10.1016/j.caeo.2026.100387"
 created: "2026-09-20T09:24:24-04:00"
 updated: "2026-09-20T09:24:24-04:00"
 type: article

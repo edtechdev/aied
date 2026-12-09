@@ -1,5 +1,6 @@
 ---
 title: "Turning 500+ Students into Teachers: A Semester-Long Study of an AI Teachable Agent in an Undergraduate Algorithms Course"
+doi: "10.1145/3774398.3811623"
 created: "2026-08-14T10:45:34-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

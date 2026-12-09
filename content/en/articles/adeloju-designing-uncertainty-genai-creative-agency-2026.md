@@ -10,6 +10,7 @@ level: [graduate, higher ed]
 audience: [instructors, instructional designers, curriculum designers, faculty developers]
 sources: ['raw/papers/adeloju-designing-uncertainty-genai-creative-agency-2026.md']
 source_url: "https://doi.org/10.65201/RKHM9093"
+doi: "10.65201/RKHM9093"
 source_depth: full text
 confidence: medium
 contributors: [editor]

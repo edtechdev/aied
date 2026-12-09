@@ -7,6 +7,7 @@ authors: ["Ling, G. C.", "Zhang, L.", "Vanniasinkam, T."]
 published: "2026"
 venue: "Microbiology Australia, 47(4), 372–377"
 source_url: https://doi.org/10.1071/MA26045
+doi: "10.1071/MA26045"
 sources: ['raw/papers/ling-human-authors-reflections-scholarly-writing-ai-2026.md']
 source_depth: full text
 confidence: medium

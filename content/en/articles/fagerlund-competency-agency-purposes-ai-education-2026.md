@@ -4,6 +4,7 @@ created: "2026-09-25T20:37:06-04:00"
 updated: "2026-11-04T15:58:10-05:00"
 type: article
 published: "2026"
+doi: "10.1002/jcal.70302"
 foundations: [ai-education, ai-literacy, teacher-role, agency]
 ethics: [ethics]
 research_method: [interviews, thematic analysis]

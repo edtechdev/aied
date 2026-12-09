@@ -7,6 +7,7 @@ authors: ["Liu, C.", "Xin, T.", "Cai, Z."]
 published: "2026"
 venue: "International Journal of Educational Technology in Higher Education, 23, Article 67"
 source_url: https://doi.org/10.1186/s41239-026-00645-2
+doi: "10.1186/s41239-026-00645-2"
 sources: ['raw/papers/liu-xin-cai-genai-self-explanation-2026.md']
 source_depth: full text
 confidence: high

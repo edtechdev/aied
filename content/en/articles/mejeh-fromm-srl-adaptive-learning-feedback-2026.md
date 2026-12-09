@@ -1,5 +1,6 @@
 ---
 title: "Fostering self-regulated learning through adaptive learning technology: A differentiated perspective on the role of feedback"
+doi: "10.1016/j.learninstruc.2026.102394"
 created: "2026-08-24T17:00:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article

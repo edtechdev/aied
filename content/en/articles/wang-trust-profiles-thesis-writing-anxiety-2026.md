@@ -7,6 +7,7 @@ authors: ["Wang, X.", "Ni, J.", "Shi, X."]
 published: "2026"
 venue: "Frontiers in Psychology, 17, 1883038"
 source_url: "https://doi.org/10.3389/fpsyg.2026.1883038"
+doi: "10.3389/fpsyg.2026.1883038"
 technology: [generative-ai]
 pedagogy: [student-engagement, anxiety-and-stress, self-efficacy]
 ethics: [trust, trust-calibration]

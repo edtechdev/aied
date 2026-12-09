@@ -1,5 +1,6 @@
 ---
 title: "RACES: reward-aligned consistent essay scoring with large language models"
+doi: "10.1186/s41239-026-00607-8"
 created: "2026-08-23T14:00:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

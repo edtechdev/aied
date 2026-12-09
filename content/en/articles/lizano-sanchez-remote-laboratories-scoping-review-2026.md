@@ -8,6 +8,7 @@ technology: [simulation, virtual-and-augmented-reality, llm]
 methods: [meta-analysis-systematic-review]
 sources: ['raw/papers/lizano-sanchez-remote-laboratories-scoping-review-2026.md']
 source_url: "https://doi.org/10.3390/laboratories3030021"
+doi: "10.3390/laboratories3030021"
 source_depth: full text
 confidence: medium
 evidence_context: educational

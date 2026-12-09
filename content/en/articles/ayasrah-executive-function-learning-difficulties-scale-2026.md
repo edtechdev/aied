@@ -5,6 +5,7 @@ updated: "2026-11-12T20:20:00-05:00"
 type: article
 sources: ['raw/papers/ayasrah-executive-function-learning-difficulties-scale-2026.md']
 source_url: "https://doi.org/10.1007/s12144-026-09404-y"
+doi: "10.1007/s12144-026-09404-y"
 source_depth: full text
 confidence: high
 evidence_context: educational

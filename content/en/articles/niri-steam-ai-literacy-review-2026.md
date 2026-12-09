@@ -1,5 +1,6 @@
 ---
 title: "STEAM education for AI literacy: a systematic literature review"
+doi: "10.1186/s40594-026-00629-8"
 created: "2026-08-22T05:12:36-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

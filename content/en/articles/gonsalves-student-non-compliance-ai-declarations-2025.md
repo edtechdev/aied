@@ -10,6 +10,7 @@ ethics: [ai-use-disclosure]
 level: [higher ed]
 sources: ['raw/papers/gonsalves-student-non-compliance-ai-declarations-2025.md']
 source_url: 'https://doi.org/10.1080/02602938.2024.2415654'
+doi: "10.1080/02602938.2024.2415654"
 confidence: high
 discipline: [business education]
 audience: [instructors, administrators, assessment designers]

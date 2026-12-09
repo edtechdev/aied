@@ -1,5 +1,6 @@
 ---
 title: "Development and validation of the AI cognitive offloading scale for Chinese college students"
+doi: "10.3389/fpsyg.2026.1884676"
 created: "2026-11-04T13:24:11-05:00"
 updated: "2026-11-04T15:00:00-05:00"
 type: article

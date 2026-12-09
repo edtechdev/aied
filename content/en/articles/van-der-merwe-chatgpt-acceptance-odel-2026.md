@@ -10,6 +10,7 @@ level: [higher ed, adult learning]
 audience: [administrators, researchers]
 sources: ['raw/papers/van-der-merwe-chatgpt-acceptance-odel-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1949509"
+doi: "10.3389/feduc.2026.1949509"
 source_depth: full text
 confidence: high
 contributors: [editor]

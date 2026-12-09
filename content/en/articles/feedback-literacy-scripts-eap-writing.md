@@ -1,5 +1,6 @@
 ---
 title: "Effects of feedback literacy scripts and a second-rater mechanism on EAP writing revision in generative AI-supported contexts"
+doi: "10.3389/fpsyg.2026.1835593"
 created: "2026-08-15T19:02:13-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

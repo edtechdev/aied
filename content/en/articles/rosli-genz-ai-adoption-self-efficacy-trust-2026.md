@@ -13,6 +13,7 @@ page_kind: [evaluation, framework]
 evidence_context: educational
 sources: ['raw/papers/rosli-genz-ai-adoption-self-efficacy-trust-2026.md']
 source_url: "https://doi.org/10.1007/s41979-025-00171-2"
+doi: "10.1007/s41979-025-00171-2"
 confidence: high
 contributors: [editor]
 ai_assist:

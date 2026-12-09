@@ -1,5 +1,6 @@
 ---
 title: "GLAT: The generative AI literacy assessment test"
+doi: "10.1016/j.caeai.2025.100436"
 created: "2026-08-15T16:09:27-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

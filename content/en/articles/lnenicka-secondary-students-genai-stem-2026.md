@@ -1,5 +1,6 @@
 ---
 title: "Navigating AI in STEM: what secondary students actually do with generative AI-driven tools"
+doi: "10.1186/s40594-026-00637-8"
 created: "2026-08-22T05:12:36-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

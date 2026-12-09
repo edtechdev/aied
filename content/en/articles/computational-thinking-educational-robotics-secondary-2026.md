@@ -1,5 +1,6 @@
 ---
 title: "Computational thinking to enhance educational robotics in secondary school's curriculum"
+doi: "10.35542/osf.io/puakj_v1"
 created: "2026-08-13T18:49:42-04:00"
 updated: "2026-10-16T14:32:42-04:00"
 type: article

@@ -4,6 +4,7 @@ created: "2026-10-30T06:07:00-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
 published: "2026"
+doi: "10.1080/02602938.2026.2751526"
 sources: ['raw/papers/lieske-ai-proposals-counter-ai-cheating-2026.md']
 confidence: low
 page_kind: [framework]

@@ -1,5 +1,6 @@
 ---
 title: "Is using artificial intelligence tools for academic work cheating? Student perceptions, ethics, and the impact on academic performance and critical thinking"
+doi: "10.70593/deepsci.0202038"
 created: "2026-08-20T04:40:00-04:00"
 updated: "2026-10-16T13:17:33-04:00"
 type: article

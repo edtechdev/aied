@@ -1,5 +1,6 @@
 ---
 title: Computer Science Achievement and Writing Skills Predict Vibe Coding Proficiency
+doi: "10.1145/3772318.3791666"
 created: "2026-09-08T01:30:00-04:00"
 updated: "2026-09-19T07:12:05-04:00"
 type: article

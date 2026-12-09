@@ -1,5 +1,6 @@
 ---
 title: "Constructing selves in AI-mediated apprenticeship learning: Students of colour's narratives of agency, recognition and negotiation"
+doi: "10.1002/jcal.70351"
 created: "2026-10-12T11:05:00-04:00"
 updated: "2026-10-12T11:05:00-04:00"
 type: article
@@ -21,7 +22,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Gyekye (2026) conducted a 9-month [[qualitative-research|qualitative]] narrative inquiry with five secondary-school apprentices of color in an online [[sociocultural-learning|apprenticeship]] program, examining how they constructed narratives of agency, recognition, and negotiation while engaging with [[generative-ai|generative AI]] (ChatGPT). Students authored themselves through AI in three moves: **refusal** (non-use as alignment with institutional rules or epistemic values), **negotiation** (repairing institutional mismatches; treating privacy as a "distant abstraction"), and **recognition** (equating fairness with the absence of visible bias — a "cultural flatness" in which identity-specific experiences go unrepresented in AI responses). The study introduces two interpretive concepts — **Institutional [[ai-literacy|AI Literacy]]** (the capacity to make AI use institutionally legible) and **Recognition Bandwidth** (the room learners have to see themselves recognized in AI outputs) — arguing that effective AI-mediated learning extends beyond technical proficiency to include agency, legitimate authorship, and meaningful recognition. A five-student single-program qualitative study: its contribution is showing that AI use, limitation, and refusal are bound up with how learners understand themselves as authors and emerging professionals.
+> **Synthesis:** Gyekye (2026) conducted a 9-month [[qualitative-research|qualitative]] narrative inquiry with five secondary-school apprentices of color in an online [[sociocultural-learning|apprenticeship]] program, examining how they constructed narratives of [[agency|agency]], recognition, and negotiation while engaging with [[generative-ai|generative AI]] (ChatGPT). Students authored themselves through AI in three moves: **refusal** (non-use as alignment with institutional rules or epistemic values), **negotiation** (repairing institutional mismatches; treating [[privacy|privacy]] as a "distant abstraction"), and **recognition** (equating fairness with the absence of visible bias — a "cultural flatness" in which identity-specific experiences go unrepresented in AI responses). The study introduces two interpretive concepts — **Institutional [[ai-literacy|AI Literacy]]** (the capacity to make AI use institutionally legible) and **Recognition Bandwidth** (the room learners have to see themselves recognized in AI outputs) — arguing that effective AI-mediated learning extends beyond technical proficiency to include agency, legitimate authorship, and meaningful recognition. A five-student single-program qualitative study: its contribution is showing that AI use, limitation, and refusal are bound up with how learners understand themselves as authors and emerging professionals.
 
 ## Summary
 

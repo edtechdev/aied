@@ -1,5 +1,6 @@
 ---
 title: "Family-school autonomy support for children's responsible use of generative artificial intelligence: a self-determination theory synthesis and developmental research agenda"
+doi: "10.3389/fpsyg.2026.1969217"
 type: article
 foundations: [academic-integrity, cognitive-offloading]
 pedagogy: [motivation, self-determination-theory]

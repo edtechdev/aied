@@ -15,6 +15,7 @@ audience: [instructors, faculty developers]
 page_kind: [evaluation]
 sources: ['raw/papers/yang-ai-advice-agreement-trust-self-efficacy-pe-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1972538"
+doi: "10.3389/fpsyg.2026.1972538"
 confidence: high
 contributors: [editor]
 ai_assist:

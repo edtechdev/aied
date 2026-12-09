@@ -4,6 +4,7 @@ created: "2026-12-03T21:51:41-05:00"
 updated: "2026-12-03T21:51:41-05:00"
 type: article
 published: "2026"
+doi: "10.3389/feduc.2026.1799346"
 sources: ['raw/papers/lipnevich-ai-driven-feedback-scoping-review-2026.md']
 confidence: medium
 evidence_context: educational

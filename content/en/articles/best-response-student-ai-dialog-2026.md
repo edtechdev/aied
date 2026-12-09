@@ -1,5 +1,6 @@
 ---
 title: "The best response to student AI use is not detection, it is dialog"
+doi: "10.1080/00091383.2026.2706428"
 created: "2026-08-20T05:40:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article

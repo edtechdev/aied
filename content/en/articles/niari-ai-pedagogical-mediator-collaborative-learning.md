@@ -1,5 +1,6 @@
 ---
 title: "Beyond Automation: AI as a Pedagogical Mediator in Collaborative Learning"
+doi: "10.60923/issn.2532-8816/24266"
 created: "2026-08-16T09:22:41-04:00"
 updated: "2026-09-19T12:04:28-04:00"
 type: article

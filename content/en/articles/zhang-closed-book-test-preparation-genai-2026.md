@@ -7,6 +7,7 @@ authors: ["Zhang, L.", "Ling, G. C.", "Liu, F."]
 published: "2026"
 venue: "Microbiology Australia, 47(4), 351–357"
 source_url: https://doi.org/10.1071/MA26042
+doi: "10.1071/MA26042"
 sources: ['raw/papers/zhang-closed-book-test-preparation-genai-2026.md']
 source_depth: full text
 confidence: high

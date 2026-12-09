@@ -10,6 +10,7 @@ level: [higher ed, k 12]
 audience: [instructors, administrators, policymakers]
 sources: ['raw/papers/kaziya-learner-data-privacy-governance-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1999453"
+doi: "10.3389/feduc.2026.1999453"
 source_depth: full text
 confidence: high
 contributors: [editor]

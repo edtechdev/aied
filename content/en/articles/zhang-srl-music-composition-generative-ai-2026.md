@@ -4,6 +4,7 @@ created: "2026-11-26T09:18:38-05:00"
 updated: "2026-11-26T10:18:00-05:00"
 type: article
 published: "2026"
+doi: "10.3389/fpsyg.2026.1908871"
 sources: ['raw/papers/zhang-srl-music-composition-generative-ai-2026.md']
 confidence: low
 evidence_context: educational

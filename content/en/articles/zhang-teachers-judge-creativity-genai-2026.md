@@ -20,6 +20,7 @@ confidence: high
 evidence_context: educational
 source_depth: full text
 source_url: "https://doi.org/10.1016/j.caeai.2026.100694"
+doi: "10.1016/j.caeai.2026.100694"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

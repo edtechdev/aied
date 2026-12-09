@@ -7,6 +7,7 @@ authors: ["García-Alonso, E. M.", "León-Mejía, A. C.", "Sánchez-Cabrero, R."
 published: "2024"
 venue: "Behavioral Sciences 14(612)"
 source_url: https://doi.org/10.3390/bs14070612
+doi: "10.3390/bs14070612"
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
 pedagogy: [student-ai-interaction]

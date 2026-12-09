@@ -6,6 +6,7 @@ type: article
 sources: ['raw/papers/weidlich-inference-at-risk-assessment-validity-2026.md']
 confidence: medium
 published: "2026-09-20"
+doi: "10.1080/02602938.2026.2734795"
 page_kind: [framework]
 research_method: [theoretical analysis]
 level: [higher ed]

@@ -13,6 +13,7 @@ page_kind: [evaluation]
 published: "2027"
 sources: ['raw/papers/donate-beby-ai-literacy-academic-ai-use-secondary-2027.md']
 source_url: "https://doi.org/10.1016/j.actpsy.2026.108229"
+doi: "10.1016/j.actpsy.2026.108229"
 confidence: medium
 evidence_context: educational
 contributors: [editor]

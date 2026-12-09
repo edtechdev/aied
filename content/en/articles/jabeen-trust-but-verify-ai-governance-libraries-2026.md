@@ -17,6 +17,7 @@ research_method: [literature review]
 evidence_context: educational
 sources: ["raw/papers/jabeen-trust-but-verify-ai-governance-libraries-2026.md"]
 source_url: "https://doi.org/10.1177/09610006261498433"
+doi: "10.1177/09610006261498433"
 source_depth: full text
 confidence: high
 contributors: [editor]

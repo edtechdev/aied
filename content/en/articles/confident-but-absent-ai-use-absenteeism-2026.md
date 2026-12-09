@@ -1,5 +1,6 @@
 ---
 title: "Confident but absent: AI use, self-efficacy for independent learning, and student absenteeism in higher education"
+doi: "10.1016/j.jjimei.2026.100449"
 created: "2026-10-05T10:22:00-04:00"
 updated: "2026-10-05T10:22:00-04:00"
 type: article

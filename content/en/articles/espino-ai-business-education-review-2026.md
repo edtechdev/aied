@@ -1,5 +1,6 @@
 ---
 title: "Mapping the integration of AI into business education: Insights from a decade of research"
+doi: "10.53761/5yhdnk13"
 created: "2026-08-20T08:10:00-04:00"
 updated: "2026-09-26T07:13:32-04:00"
 type: article

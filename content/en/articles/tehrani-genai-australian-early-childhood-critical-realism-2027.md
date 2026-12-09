@@ -4,6 +4,7 @@ created: "2026-12-04T08:02:18-05:00"
 updated: "2026-12-04T08:02:18-05:00"
 type: article
 published: "2027"
+doi: "10.1016/j.compedu.2026.105791"
 sources: ['raw/papers/tehrani-genai-australian-early-childhood-critical-realism-2027.md']
 confidence: low
 evidence_context: educational

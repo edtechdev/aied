@@ -1,5 +1,6 @@
 ---
 title: "Artificial intelligence in science and chemistry education: A systematic review"
+doi: "10.1007/s44217-025-00622-3"
 created: "2026-08-19T12:40:00-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article

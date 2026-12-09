@@ -4,6 +4,7 @@ created: "2026-11-27T12:20:00-05:00"
 updated: "2026-11-27T12:20:00-05:00"
 type: article
 published: "2026"
+doi: "10.1108/RESEP-04-2026-0009"
 sources: ['raw/papers/abhishek-ai-education-trends-cognitive-disengagement-2026.md']
 confidence: low
 evidence_context: educational

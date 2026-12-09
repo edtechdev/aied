@@ -1,5 +1,6 @@
 ---
 title: "Human-centered AI for teacher educators: Designing professional learning for critical AI literacy"
+doi: "10.1016/j.caeo.2026.100399"
 created: "2026-08-16T10:55:19-04:00"
 updated: "2026-09-26T07:13:32-04:00"
 type: article

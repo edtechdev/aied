@@ -7,6 +7,7 @@ authors: ["Pardue, S.", "Beach, K. D."]
 published: "2026-12-08"
 venue: "Education Sciences, 16(12), 2112"
 source_url: "https://doi.org/10.3390/educsci16122112"
+doi: "10.3390/educsci16122112"
 pedagogy: [self-regulated-learning, scaffolding]
 technology: [generative-ai, llm]
 assessment: [formative-assessment, rubrics, assessment]

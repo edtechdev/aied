@@ -7,6 +7,7 @@ authors: ["Liu, X.", "Nawaz, S.", "Southgate, E.", "De Laat, M.", "Gašević, D.
 published: "2026"
 venue: "Computers and Education: Artificial Intelligence, Article 100700"
 source_url: https://doi.org/10.1016/j.caeai.2026.100700
+doi: "10.1016/j.caeai.2026.100700"
 sources: ['raw/papers/liu-teachers-detect-ai-factual-errors-2026.md']
 source_depth: full text
 confidence: high

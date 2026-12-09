@@ -1,5 +1,6 @@
 ---
 title: "How does generative AI support inquiry-based learning? A systematic review"
+doi: "10.12688/f1000research.192825.1"
 created: "2026-11-01T09:08:21-05:00"
 updated: "2026-11-01T09:08:21-05:00"
 type: article

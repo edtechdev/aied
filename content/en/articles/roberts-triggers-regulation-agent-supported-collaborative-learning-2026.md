@@ -6,6 +6,7 @@ published: "2026-11-24"
 type: article
 authors: ["Anni-Sofia Roberts", "Joni Lämsä", "Justin Edwards", "Sanna Järvelä"]
 venue: "Technology, Knowledge and Learning"
+doi: "10.1007/s10758-026-10060-1"
 evidence_context: educational
 foundations: [agentic-ai, human-ai-collaboration, critiques-of-ai-in-education]
 pedagogy: [metacognition, collaborative-learning, self-regulated-learning, scaffolding, social-emotional-learning]

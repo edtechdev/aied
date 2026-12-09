@@ -1,5 +1,6 @@
 ---
 title: "Teaching the teachers: A systematic review of genAI-specific technological pedagogical knowledge (TPK) in teacher education"
+doi: "10.1016/j.caeo.2026.100367"
 created: "2026-08-16T10:55:19-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article

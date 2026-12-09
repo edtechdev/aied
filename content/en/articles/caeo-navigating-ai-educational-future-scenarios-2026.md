@@ -1,5 +1,6 @@
 ---
 title: "Navigating AI's educational future: expert scenarios and implications for teaching and teacher preparation"
+doi: "10.1016/j.caeo.2026.100422"
 created: "2026-10-04T10:39:14-04:00"
 updated: "2026-10-04T10:39:14-04:00"
 type: article

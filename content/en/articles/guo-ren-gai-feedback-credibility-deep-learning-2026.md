@@ -15,6 +15,7 @@ audience: [instructors, assessment designers]
 page_kind: [evaluation]
 sources: ['raw/papers/guo-ren-gai-feedback-credibility-deep-learning-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1986129"
+doi: "10.3389/fpsyg.2026.1986129"
 confidence: high
 contributors: [editor]
 ai_assist:

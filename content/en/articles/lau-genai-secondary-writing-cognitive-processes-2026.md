@@ -7,6 +7,7 @@ authors: ["Lau, K. L.", "Wong, Y. K.", "Chiu, T. K. F."]
 published: "2026"
 venue: "International Journal of Applied Linguistics, 1–15"
 source_url: https://doi.org/10.1111/ijal.70320
+doi: "10.1111/ijal.70320"
 sources: ['raw/papers/lau-genai-secondary-writing-cognitive-processes-2026.md']
 source_depth: full text
 confidence: high

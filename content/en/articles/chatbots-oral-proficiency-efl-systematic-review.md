@@ -1,5 +1,6 @@
 ---
 title: "Chatbots for oral proficiency in English language learning: A systematic review"
+doi: "10.1016/j.teler.2026.100346"
 created: "2026-10-23T09:12:33-04:00"
 updated: "2026-10-23T09:12:33-04:00"
 type: article

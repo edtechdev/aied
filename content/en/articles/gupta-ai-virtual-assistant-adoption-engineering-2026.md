@@ -7,6 +7,7 @@ authors: ["Gupta, D.", "Camba, J. D.", "Fuerst, T.", "Zhou, J."]
 published: "2026-09-30"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B4D7-9A-19836
+doi: "10.18260/B4D7-9A-19836"
 foundations: [ai-literacy, academic-integrity]
 pedagogy: [student-support-and-success, help-seeking]
 technology: [rag, conversational-ai, llm, technology-acceptance-model]

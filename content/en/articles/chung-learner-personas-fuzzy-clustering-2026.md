@@ -4,6 +4,7 @@ created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T15:40:00-05:00"
 type: article
 published: "2026-10-20"
+doi: "10.3390/info17101046"
 sources: ['raw/papers/chung-learner-personas-fuzzy-clustering-2026.md']
 confidence: low
 evidence_context: educational

@@ -1,5 +1,6 @@
 ---
 title: "Fear and awe: Making sense of generative AI through metaphor"
+doi: "10.5334/jime.972"
 created: "2026-08-26T05:58:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article

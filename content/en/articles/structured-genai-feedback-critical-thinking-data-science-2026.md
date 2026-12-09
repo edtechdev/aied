@@ -10,6 +10,7 @@ level: [higher ed, undergraduate]
 audience: [instructors, researchers]
 sources: ['raw/papers/structured-genai-feedback-critical-thinking-data-science-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1924393"
+doi: "10.3389/fpsyg.2026.1924393"
 source_depth: full text
 confidence: high
 contributors: [editor]

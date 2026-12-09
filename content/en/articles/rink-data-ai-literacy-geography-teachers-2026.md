@@ -1,5 +1,6 @@
 ---
 title: "Data and AI Literacy in Geography Education: A Needs Assessment of Pre-Service Geography Teachers"
+doi: "10.3390/educsci16111824"
 created: "2026-11-05T15:30:00-05:00"
 updated: "2026-11-05T15:30:00-05:00"
 type: article

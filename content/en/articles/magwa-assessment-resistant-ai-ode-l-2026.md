@@ -4,6 +4,7 @@ created: "2026-11-27T05:40:00-05:00"
 updated: "2026-11-27T05:40:00-05:00"
 type: article
 published: "2026-08-26"
+doi: "10.3389/feduc.2026.1897890"
 sources: ['raw/papers/magwa-assessment-resistant-ai-ode-l-2026.md']
 confidence: low
 evidence_context: educational

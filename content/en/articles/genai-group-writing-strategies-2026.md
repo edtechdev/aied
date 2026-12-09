@@ -1,5 +1,6 @@
 ---
 title: "AI writes, we collaborate—or vice versa? Group strategies for using generative AI in collaborative writing assignments"
+doi: "10.1016/j.caeo.2026.100390"
 created: "2026-08-16T10:55:19-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article

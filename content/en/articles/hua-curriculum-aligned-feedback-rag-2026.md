@@ -6,6 +6,7 @@ published: "2026-11-16"
 type: article
 authors: ["Linxin Hua", "Jia Xu", "Lirui Guo", "Nan Zheng", "Qingtan Shen", "Dilang Tan", "Ye Lu"]
 venue: "International Journal of Educational Technology in Higher Education"
+doi: "10.1186/s41239-026-00640-7"
 evidence_context: educational
 foundations: [curriculum-design]
 technology: [rag, llm, learning-analytics]

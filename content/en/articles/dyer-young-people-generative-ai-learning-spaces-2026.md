@@ -7,6 +7,7 @@ authors: ["Dyer, H. T.", "Wilson, C.", "Atabey, A.", "Botta, C.", "Priyadharshin
 published: "2026"
 venue: "Learning, Media and Technology"
 source_url: https://doi.org/10.1080/17439884.2026.2766566
+doi: "10.1080/17439884.2026.2766566"
 sources: ['raw/papers/dyer-young-people-generative-ai-learning-spaces-2026.md']
 source_depth: full text
 confidence: high

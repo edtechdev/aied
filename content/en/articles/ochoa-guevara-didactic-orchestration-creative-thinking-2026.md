@@ -4,6 +4,7 @@ created: "2026-12-02T13:46:44-05:00"
 updated: "2026-12-02T14:10:00-05:00"
 type: article
 published: "2026-11-19"
+doi: "10.3389/feduc.2026.1999678"
 sources: ['raw/papers/ochoa-guevara-didactic-orchestration-creative-thinking-2026.md']
 confidence: medium
 evidence_context: educational

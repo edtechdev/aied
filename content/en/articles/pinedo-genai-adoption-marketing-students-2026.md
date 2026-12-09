@@ -1,5 +1,6 @@
 ---
 title: "Adoption of generative artificial intelligence by university marketing students"
+doi: "10.3389/feduc.2026.1892057"
 created: "2026-11-04T15:12:40-05:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article
