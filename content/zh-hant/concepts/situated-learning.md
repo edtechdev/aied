@@ -1,0 +1,62 @@
+---
+title: 情境學習
+created: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-09T03:55:14-05:00"
+translation_of: "concepts/situated-learning"
+source_updated: "2026-12-04T10:35:49-05:00"
+translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
+contributors: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-09"
+    agent: hermes-agent
+type: concept
+foundations: [ai-education, learning-design]
+pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
+confidence: high
+connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+---
+*此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
+
+> **情境學習** —— 源自 Lave 與 Wenger（1991）在 1990 年代初的研究，主張學習並不是孤立、去脈絡化的行為，而是透過參與真實的活動、情境與文化而發生。知識由學習者與同儕在[[collaborative-learning|實踐社群]]中共同建構，新手則透過合法的周邊參與（legitimate peripheral participation）學習——在從社群邊緣走向中心的過程中，吸收資深成員的文化、語言與實務。其重點在於在真實世界情境中做中學，[[assessment|評量]]也從任務本身浮現，而不是與任務分離。
+
+## 值得思考的問題
+
+- 想一件你真正擅長的事——一項技能、一門手藝、一種工藝。你主要是從抽象的講授中學會它，還是從參與一個真正在做這件事的社群中學會它？這對「知識究竟存在於何處」說明了什麼？
+- Lave 與 Wenger 描述新手是透過「合法的周邊參與」學習——從實踐社群的邊緣起步，逐步往內移動。你在哪裡看過（或自己當過）這樣的生手？是什麼讓他們得以從邊緣走向中心？
+- 如果知識是「情境化」於真實脈絡之中，這對刻意把學習與真實世界情境分離的傳統教室意味著什麼？對那些設計來傳遞去脈絡化內容的 AI 工具又意味著什麼？
+- 一套適性系統或模擬，如何才能讓學習扎根於真實實務，而不是把它抽離脈絡？
+- [[research-methods-aied|研究]]指出哪些障礙會阻撓把 AI 驅動的學習安置在真實情境中？其中哪些是你在自己的機構裡看過的？
+
+## 引言
+
+情境學習是[[learning-theories|學習理論]]中屬於活動與情境取向的理論之一。它承接 Vygotsky 式的社會建構主題，但更強烈強調「做」與「學」的緊密整合，以及實踐社群的重要性。作為一種教育立場，它把學習者的[[sociocultural-learning|社會文化]]脈絡置於前景——視之為習得技能、涵化與自身現實相關之知識的關鍵要素——以此對抗傳統、標準化的學校教育。
+
+在[[ai-education|教育中的 AI]] 文獻裡，情境學習之所以重要，是因為它為 AI 提供了一種設計視角：[[adaptive-learning|適性系統]]、置於真實情境中的[[intelligent-tutoring|智慧型家教]]，以及[[virtual-and-augmented-reality|沉浸式]][[simulation|模擬]]，都能讓 AI 驅動的教育扎根於真實世界脈絡；而情境學習反過來也為 AI 提供了扎根於真實實務與複雜性的意義錨點。兩者普遍被視為互補，而人類引導對於[[ethics|倫理]]基礎仍不可或缺。
+- **把素材本身情境化，就是一種情境學習的做法。** DagFlow-AI 會圍繞學生自己陳述的興趣，生成一套統計資料集——其中一個案例研究採用某位學生對氣候變遷與健康的關切——同時固定學習目標與技能水準（[[arthur-dagflow-agentic-synthetic-data-statistics-2026|Arthur et al., 2026]]）。把*資料*與學習者配對，而不是把解釋與學習者配對，等於把實務的脈絡當成真正需要被情境化的東西。作者也承認其限制：合成資料無法教導資料蒐集、測量或研究設計，因此這個脈絡對學習者而言是真實的，對世界而言則不然。
+
+## 情境學習作為 AI 的設計視角
+
+研究並不只把情境學習當成抽象理論，而是當成 AI 在教育中的具體設計與評估框架：
+
+- **機會與障礙。** 一項涵蓋 60 篇文章（橫跨三十年）的 PRISMA [[meta-analysis-systematic-review|系統性回顧]]發現，AI 可以強化情境學習——透過貼合學生演變需求的適性系統、置於真實情境中的智慧型家教、行政任務的自動化，以及資料驅動的教師支持；而主要障礙在於傳統學校的單向被動學習、過度強調預先設定的成果，以及教師有限的脈絡知識。人類引導對於倫理基礎仍不可或缺。（[[vargas-situated-learning-ai-review-2024|Vargas et al., 2024]]）
+- **AI 作為連結教育與現實的觸媒。** AI 可以扮演情境學習的*觸媒*，把教育與現實及真實脈絡連結起來，使學習得以扎根於真實世界情境。（[[vargas-ai-catalyst-situated-learning-2026|Vargas et al., 2026]]）
+- **真實探究中的中介性人造物。** 在[[science-education|科學學習]]中，AI 工具（[[virtual-labs|虛擬實驗室]]、模擬、智慧型家教）扮演「中介性人造物」（mediational artifacts）的角色，透過促成數位實踐社群，以及學校、真實世界與跨學科脈絡之間的跨界，延伸了情境學習——把學生從「知識的學習者」轉變為「科學實作者」。（[[li-ai-science-situated-learning-teachers-2025|Li, 2025]]）
+- **情境化的[[curriculum-design|課程]]設計裝置。** [[ai-literacy|AI 素養]]可以透過「情境學習事件」（Episodes of Situated Learning）來發展——這是一種主動的[[teacher-role|教學]]工具（預期、產出、反思），透過真實世界的[[problem-solving|問題解決]]而非抽象講授來建立 AI 能力。（[[panciroli-ai-literacy-episodes-situated-learning|Panciroli et al., 2023]]）
+- **[[design-based-research|設計本位]]學習中的情境化評量。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等人（2026）]]將其研究扎根於情境學習理論與迭代設計[[pedagogy|教學法]]，以教師、同儕評閱者與補助審查者三種角色，評閱 80 份學生設計海報。具角色意識的[[prompt-engineering|提示]]產生質性上截然不同的評價回饋——教師鼓勵且偏重過程，同儕支持且對話式，補助審查者正式且偏重成果——這些差異是知識論上的，而不只是風格上的，凸顯了設計實務的不同面向。這顯示，[[llm|LLM]] 在以語意精確的[[rubrics|評分規準]]加以鷹架時，可以模擬情境化、具角色特異性的評量；也顯示設計本位學習中的評量如何從真實任務及其角色中浮現，而不是與之分離。
+- **情境化的 AI 倫理。** 關於 AI 的倫理推理本身，最好也視為*情境化的*——扎根於文化歷史與生態脈絡，而非抽象原則。（[[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al., 2026]]）
+
+情境學習與[[embodied-learning|具身學習]]（兩者都強調認知扎根於脈絡與行動）、[[distributed-cognition|分散式認知]]（學習分散於人、工具與脈絡之間）、[[experiential-learning|經驗學習]]以及[[constructivist|建構主義]]理論密切相關。在教育中的 AI 裡，它為對去脈絡化、去身體化學習的批判提供了基礎：讓學習者持續扎根於真實實務的 AI 設計，才能保住持久學習所需的情境性。
+
+- **以情境與可重用資產作為基礎設施。** [[ai-cosmos-agentic-infrastructure-situated-learning-2026|AI Cosmos（2026）]]把情境學習操作化為一種情境（scenario）——包含目標、角色特化的代理、可查詢的知識，以及具狀態的工作台——再加上一套資產記憶，連同來源脈絡一併保存過程紀錄與經驗軌跡，讓後續情境得以取用先前的實務。兩項預先註冊的三臂隨機試驗發現，在法律推理上相較於一般助理有 7.0 分的學習增益優勢（d = 0.56），在競賽程式設計中達到精熟標準的比例也更高（68% 對 45%）；而提示同一個模型扮演教師，則未產生可偵測的效益。這是對「情境與工作空間比對話式解說承載更多學習」這一主張的罕見檢驗。
+
+- **把地方知識作為對話式導覽的情境層。** 一個以虎尾糖廠工業遺產策展資料庫（地標特徵、歷史摘要與訪談素材）為基礎的 GPT-4o 聊天機器人，在 186 位大學生的評分中高於 ChatGPT 行動應用程式。它在文化扎根與可信度（ΔM = 0.65, dz = 0.78）、地方詮釋（ΔM = 0.56, dz = 0.77）與感知到的遺產學習（ΔM = 0.51, dz = 0.66）上勝過通用系統，可用性則無顯著差異（[[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]）。這個情境層所換得的，是在一個意義存於工廠、窄軌鐵道與鎮上住宅街區之間關係的地方，那種詮釋上的連結感。不過，該研究測量的是感知而非學習，且比較的是兩個已部署的應用程式，並未把扎根效果本身單獨分離出來。
+
+## 常見誤解
+
+- **「情境學習就是在抽象課程上加一個逼真的情境。」** 這個理論的主張比情境包裝更強：學習是由參與實踐社群所構成的，而所學到的就是那種參與所提供的東西。附上職場框架的範例演練，教的仍然是那個範例，而不是實務。
+- **「真實性是任務本身的屬性。」** 真實性是活動與真實社群之合法工作之間的關係。一項任務可以很繁複，卻仍然是學校形狀的——由教師評分、為了成績、在它聲稱代表的世界上毫無後果。
+- **「評量從任務中浮現，就等於沒有評量。」** 它的意思是判準屬於社群，而不屬於教室：這件工作對真正在做這份工作的人而言是否可以接受。那是與評分規準不同、而且通常更嚴格的標準。
+- **「學徒制需要實體場域。」** 其機制是合法的周邊參與——帶著真實責任，從實務的邊緣走向中心。線上與模擬環境可以支持它，也可以模擬出周邊卻從不真正賦予參與；差別在於學習者的貢獻是否真的被採用。
