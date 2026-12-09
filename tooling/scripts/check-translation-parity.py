@@ -107,6 +107,7 @@ def h2_sections(body):
 
 CITATION_HEADING = re.compile(
     r'^\s*(?:citation|kutipan|cita|zitation|citazione|citacao|citação|цитирование|цитування|ציטוט|引用|인용|'
+    r'参考文献|參考文獻|參考書目|'
     r'उद्धरण|الاستشهاد|atıf|atıflar|marejeleo|nukuu|nukta|citace|citiranje|citare|citácia|cytowanie|cytau|тын|nimewo|bron|'
     r'kaynakça|উদ্ধৃতি|حوالہ جات|حوالہ|مراجع|trích dẫn|tài liệu tham khảo|การอ้างอิง|sanggunian|استناد|цитирање|референце|மேற்கோள்|மேற்கோள்கள்|ማጣቀሻ|ambato|referințe|referinte)\s*$', re.I)
 

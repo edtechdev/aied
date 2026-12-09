@@ -125,6 +125,12 @@ BOOK_LANG = LOCALE
 # leading punctuation landing at the wrong end of the line.
 RTL_LOCALES = {'ar', 'he', 'ur', 'fa', 'yi', 'dv', 'ps', 'sd'}
 IS_RTL = LOCALE in RTL_LOCALES
+# Which regional Noto CJK face carries this locale's glyph shapes. Traditional
+# Chinese is not Simplified with different characters: the same code point draws
+# a different glyph, so a zh-hant book set in the SC face reads as mainland
+# typography. The .ttc face indices follow the same order as the codes below.
+CJK_FACE_CODE = {'zh': 'SC', 'zh-hant': 'TC', 'ja': 'JP', 'ko': 'KR'}.get(LOCALE, 'SC')
+CJK_FACE_INDEX = {'zh': 2, 'zh-hant': 3, 'ja': 0, 'ko': 1}.get(LOCALE, 0)
 # The Notice page's own <style>. A translated edition names a fallback so its
 # script does not resolve per-platform: a CJK stack for the CJK locales, and a
 # Hebrew/Arabic stack for the right-to-left ones, whose scripts the CJK faces do
@@ -134,7 +140,8 @@ if IS_RTL:
     NOTICE_FONT = ("Georgia, 'Noto Naskh Arabic', 'Noto Serif Hebrew', 'FreeSans', "
                    "'Arial Hebrew', serif")
 elif not IS_DEFAULT:
-    NOTICE_FONT = "Georgia, 'Noto Serif CJK SC', 'Noto Sans CJK SC', serif"
+    NOTICE_FONT = (f"Georgia, 'Noto Serif CJK {CJK_FACE_CODE}', "
+                   f"'Noto Sans CJK {CJK_FACE_CODE}', serif")
 else:
     NOTICE_FONT = "Georgia, serif"
 
@@ -1375,8 +1382,7 @@ def _locale_cover_path():
     # A .ttc bundles JP/KR/SC/TC/HK as faces 0-4. Simplified Chinese, Japanese and
     # Korean share a Han set but disagree on glyph shapes, so each locale picks its own
     # face rather than accepting the JP default, which renders SC in Japanese forms.
-    # A single-face .ttf (Devanagari) passes index=0, so CJK_FACE_INDEX stays 0 there.
-    CJK_FACE_INDEX = {'zh': 2, 'ja': 0, 'ko': 1}.get(LOCALE, 0)
+    CJK_FACE_INDEX = {'zh': 2, 'zh-hant': 3, 'ja': 0, 'ko': 1}.get(LOCALE, 0)
     # Pillow draws text strictly left-to-right, so an RTL cover drawn from the logical
     # string would print every line backwards (and Arabic unjoined, each letter in
     # isolated form). Both are fixed by preprocessing each line through the bidi
@@ -1571,12 +1577,14 @@ html, body, div, span, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, li, td, th
 /* ===== Script font stack (translated editions) ===== */
 
 /* Latin keeps Georgia; Han glyphs resolve to Noto CJK, which every mainstream reader
-   bundles or can resolve from the system. */
+   bundles or can resolve from the system. The locale's own regional face comes first:
+   a zh-hant book in the SC face draws mainland glyph shapes for the same characters. */
 html, body, div, span, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, li, td, th {
-  font-family: Georgia, 'Noto Serif CJK SC', 'Noto Serif CJK JP', 'Noto Serif CJK KR',
-               'Noto Sans CJK SC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', serif;
+  font-family: Georgia, 'Noto Serif CJK __CJK__', 'Noto Serif CJK SC',
+               'Noto Serif CJK TC', 'Noto Serif CJK JP', 'Noto Serif CJK KR',
+               'Noto Sans CJK __CJK__', 'Noto Sans CJK TC', serif;
 }
-"""
+""".replace('__CJK__', CJK_FACE_CODE)
     css_rule = script_rule + """
 /* ===== EPUB table of contents styling ===== */
 
