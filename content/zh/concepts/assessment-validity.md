@@ -1,7 +1,7 @@
 ---
 title: 评估效度
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-09T03:41:37-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
@@ -13,7 +13,7 @@ ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
 translation_of: concepts/assessment-validity
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,7 @@ connected_articles: [le-cognitive-offloading-competence-assessment-2026, ai-agen
 - **人机协同人工智能评分中的低评偏差是一项效度特性，而非缺陷：** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi 等人（2026）]]表明，在一项大规模国家级写作评估中，大语言模型评分者系统性的保守（低评）偏差虽然作为最终决定是有问题的，却恰恰是安全委派得以实现的原因：被人工智能标记为“通过”的回答可以有信心地接受，而被标记为“不通过”的回答（占 15.3–16.5% 的案例）则被转交专家复核 — 从而把人工智能错误的效度威胁挡在最终结果之外。他们的[[item-response-theory|IRT]]—Bookmark 流水线使人工智能评分对[[educational-measurement|能力水平]]的影响变得可读，而不是把原始分数一致性当作唯一的效度信号。
 - **人工智能驱动的分数膨胀是一项效度威胁：** [[chirikov-ai-grade-inflation-2026|Chirikov（2026）]]提出了一种新颖的、技术驱动的[[summative-assessment|分数]]膨胀机制，它运行在评分*上游* — 作用于受评分作业的产出。在一项覆盖 319 门课程（2018–2025）、50 万+ 个分数的双重差分研究中，人工智能暴露任务（写作、编程）更多的课程在 ChatGPT 发布后 A 等比例上升了 13 个百分点，并伴随分数分布压缩。三重差分分析显示该效应集中在作业繁重的课程 — 证据表明人工智能的**任务替代**（人工智能在教师观察到之前就完成了受评分任务）在没有相应技能提升的情况下推高了分数。这降低了跨课程分数的可比性，并侵蚀了成绩单的信息价值，而这些难以仅从分数分布中察觉。
 - **无法迁移的无监督增益是工具的效度失败，而不只是诚信失败。** 在八个队列、75,404 个题目评分中，[[rodriguez-longarela-genai-unsupervised-assessment-finance-2026|Rodríguez Longarela 与 McGrath（2026）]]发现 ChatGPT 之后测验与考试的差距翻倍 — 这是在 0.090 的前生成式人工智能优势上产生的 0.089 交互效应 — 而受监督题目维持在 −0.002，没有学习的证据。相对于剩余的空间，无监督化实现了其可能实现的 60%，2024 年队列升至 70%，且增益集中于理论题（25.1 分）而非计算题（4.9 分）。作者给由此产生的测验分数的名称是“虚荣指标”（vanity metrics）。
+- **在有助手在场时，练习中的正确答案对下一道无辅助题目的预测力大幅下降。**[[liang-correct-answer-unaided-performance-2026|Liang（2026）]]重新分析了来自 839 名高中生的 11,596 对匹配的练习—测验配对。在保留部分给分的条件下，正确（而非错误）的练习在教科书与笔记支持下与高出 18.83 分的无辅助成绩相关，但在通用型人工智能下只高出 5.89 分，相差 −12.94 分（95% CI −16.90 至 −8.97）。面向辅导的人工智能把正确的练习回答提高到 67.0%，却未在正确性所揭示的内容上确立优势（21.6% 对 16.2%，区间跨零）。一个正确答案所证明的东西是其产生条件的属性，因此练习分数可以上升，同时携带的关于无辅助能力的证据却更少。
 - **项目层面及格/不及格的易感性，以及决定它的评分标准：** [[ivory-psychology-assessment-integrity-2026|Ivory 等人（2026）]]用二元的及格/不及格 — 即评分者第一眼实际作出的决定 — 评判了一个三年制心理学学位的每项课程作业评估（40 项评估、16 种类型）中 ChatGPT 的输出：40 项中有 36 项通过。由此得出两点效度含义。第一，起作用的变量是及格线而非检测 — 奖励结构流畅性和正确选择分析方法却容忍错误数值的评分标准，会让伪造的统计数据和幻觉出的参考文献通过及格，因此该评估因其评分方式（而非因为有人被骗）就把工具的输出认证为学生的理解。第二，选择题泄漏了自己的答案：ChatGPT 在不向学生展示数字或输出表的情况下正确回答了统计题，因为题干和选项暗示了答案 — 这使得选项设计成为题目本身的一项效度属性，而不是人工智能的属性。
 - **准确性与一致性是两种不同的效度信号：** [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat、Das、Bhaumik 与 Thambi（2026）]]用 ChatGPT-5 评阅了一份 21 题药学考试，发现中等百分比的准确率常常与低的一致性—相关系数并存 — 这是*评分准确性*与*一致性*之间的方法论区分，即便原始准确率看起来尚可，它也限制了人工智能作为评分替代物的可靠性。在客观题上一致性很强（CCC 0.935–1.000），但在简答题上几乎为零、在论文题上也只是中等（0.341–0.854），而提供评分规则并未一致地缩小这一差距。
 - **一致可以与可被利用并存。** [[roy-premise-rubrics-llm-judges-2026|Roy 等人（2026）]]审计了四个偏好数据集上的六种评分规则来源，发现没有一种同时做到可靠、能预测偏好且对对抗扰动稳健：评分者可以在一份有缺陷的解读上达成一致，而评分规则的措辞容许那些靠违反构念获得高分的回答（经核实的可利用案例占 46.4%，经改进后降至 36.0%）。

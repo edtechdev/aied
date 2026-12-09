@@ -1,7 +1,7 @@
 ---
 title: 评估
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T03:41:37-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, reduce-ai-cheating, course-ai-policy, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -13,7 +13,7 @@ confidence: high
 methods: [ai-ed-evaluation]
 connected_resources: [idstack, lesson-md, master-instructional-design, designing-university-assessment-ai-2027]
 translation_of: concepts/assessment
-source_updated: "2026-12-07T03:33:51-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, formative-assessment, automated-assessment, authentic-assessment, assessment-validity, educational-measurement, automated-essay-scoring, automated-question-generation, oral-assessment, summative-assessment, item-response-theory, psychometrically-aware-ai, learning-analytics, feedback, feedback-literacy, academic-integrity, ai-detection, ai-ed-evaluation, eportfolio, speech-and-voice-technologies, peer-assessment]
-connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-agents-joyful-assessment-third-space-2026, mccorkle-aligned-genai-course-policy-2025, usher-faraon-who-grades-best-2026, responsible-assessment-ai-era-stanford-2026, beyond-detection-authentic-assessment-ai-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, competency-based-education-genai-production-2026, genai-assessment-governance, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, aivaluate-anxiety-assessment-2026, graph-its-adaptive-algorithms-2026, asynchronous-oral-assessment-2026, assessing-student-drive-framework-2025, walton-bearman-assessment-judgment-2025, stamatoulis-genai-use-patterns-2026, luo-dawson-value-judgments-grading-2026, razavi-powers-item-difficulty-llm-2026, pecuchova-automated-grading-open-ended-genai-2026, mesny-innovative-assessment-grading-management-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, computing-assessment-genai-workshop-report-2026, koretsky-genai-stem-assessment-2026, rubrics-genai-process-based-assessment-2026, nerantzi-traffic-light-assessment-genai-2026, zhang-teachers-judge-creativity-genai-2026, foster-ai-assessment-leadership-community-practice-2026]
+connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-agents-joyful-assessment-third-space-2026, mccorkle-aligned-genai-course-policy-2025, usher-faraon-who-grades-best-2026, responsible-assessment-ai-era-stanford-2026, beyond-detection-authentic-assessment-ai-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, competency-based-education-genai-production-2026, genai-assessment-governance, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, aivaluate-anxiety-assessment-2026, graph-its-adaptive-algorithms-2026, asynchronous-oral-assessment-2026, assessing-student-drive-framework-2025, walton-bearman-assessment-judgment-2025, stamatoulis-genai-use-patterns-2026, luo-dawson-value-judgments-grading-2026, razavi-powers-item-difficulty-llm-2026, pecuchova-automated-grading-open-ended-genai-2026, mesny-innovative-assessment-grading-management-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, computing-assessment-genai-workshop-report-2026, koretsky-genai-stem-assessment-2026, rubrics-genai-process-based-assessment-2026, nerantzi-traffic-light-assessment-genai-2026, zhang-teachers-judge-creativity-genai-2026, foster-ai-assessment-leadership-community-practice-2026, mejia-faculty-ai-use-assessment-tasks-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -52,6 +52,7 @@ connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-a
 - **形成性评估：**[[ai-technologies|人工智能系统]]大规模生成、验证并调适形成性评估题目，为持续的教学提供信息，而不只服务于[[summative-assessment|终结性]]评价。
 - **学习分析与测量：**[[learning-analytics|学习分析]]与[[educational-measurement|教育测量]]把评估数据连接到学习过程，用[[item-response-theory|项目反应理论]]、[[knowledge-tracing|知识追踪]]与[[student-modeling|学生建模]]解释表现。[[razavi-powers-item-difficulty-llm-2026|Razavi 与 Powers（2026）]]演示了把基于 LLM 的题目难度估计作为测量输入：在 5,170 个按 Rasch IRT 模型校准的 K-5 数学与阅读题目上，GPT-4o 的零样本评分与真实难度呈中到强相关（数学 r = 0.83，阅读 r = 0.81），但随年级而变，而一个基于特征的方法（把 LLM 抽取的特征输入树模型）达到最高 r = 0.87 的相关性。该研究为测试专业人员提供了一套实用的七步工作流，同时告诫其向 K-5 数学与阅读之外的可推广性尚不清楚。
 - **反馈回路：**人工智能评估日益汇入[[feedback|反馈回路]]，闭合从评估到学习的循环。
+- **报告的使用集中在设计一端，在分析一端变薄。**在墨西哥与智利五所大学 25 名教师的探索性调查中，18 人报告在评估中使用人工智能：15 人用于规划或设计活动，15 人用于开发工具，而分析学生回答的只有 5 人（[[mejia-faculty-ai-use-assessment-tasks-2026|Mejía González 等（2026）]]）。资源开发（12）是最常见的原因，审阅或反馈（5）远远落后；在 14 名至少在一个领域排除人工智能的使用者中，有七人提到专业判断或情境。这些计数描述的是一个非概率样本，不能当作流行率，但它们限定了“使用遍及整个评估周期”这一主张，因为解读学生回答正是这一群体使用下降之处。
 - **量规使标准可复现：**[[rubrics|量规]]写明把一份作业的解读变成站得住脚的判断所需的维度与水平描述，也是模型评分时读取的规格。分析型量规把维度分开，使分歧可被诊断；整体型量规通读全篇，速度更快，却可能掩盖决定性的弱点。由于生成式人工智能可以按需产出流利文本，近期的量规研究把对象从成品转向过程（[[rubrics-genai-process-based-assessment-2026|Oviedo 与 Díaz，2026]]），并把打磨量规视为[[automated-assessment|自动化评估]]可靠性的一部分（[[zhao-ai-supported-grading-rubric-refinement-2026|Zhao 等，2026]]）。
 - **电子档案评估：**[[eportfolio|电子档案]]把学生长期的作品与反思汇集为一种基于过程的、抗人工智能的评估形式。生成式人工智能可以协助档案袋的*过程*——生成反馈、[[scaffolding|脚手架化]]反思，以及（在恰当的[[rubrics|量表]]设计下）支持评价——而档案袋对推理痕迹与草稿的强调能抵御人工智能的编造。[[ni-lam-multiliteracies-ai-portfolio-2026|人工智能辅助的档案袋评估]]与[[sutama-chatgpt-eportfolio-speaking-2026|ChatGPT 加电子档案用于 EFL 口语]]表明，人工智能能同时提升档案袋的体验与学习者的[[feedback-literacy|反馈素养]]。
 - **开放式评分的可靠性依模型而异：**[[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova、Benko 与 Drlik（2025）]]把 11 个生成式人工智能与句子嵌入模型与两位专家评分者在 1,885 个开放式软件工程回答上做了对照：只有 GPTo1 达到几乎完美的一致（Fleiss' Kappa 0.82），而基于参照的模型惩罚了正确但措辞不同的回答。由于 GPTo1 是唯一被认为无需监督即可部署的模型，却带有专有 API 成本，作者建议把先进模型与可负担的选项或[[human-in-the-loop-ai|人工监督]]配对的混合策略，用于资源受限的情境。一项遵循 PRISMA 的[[meta-analysis-systematic-review|系统综述]]覆盖 42 项实证研究（2023–2025），在整个评分领域印证了这一条件可靠性图景：LLM 在封闭式与简答任务上与人类评分者相当，但在复杂、开放式或主观的工作上无法完全取代人类判断，且没有出现统一的评分偏差——模型有时更宽松，有时更严格，且常常回避极端分数（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa (2026)]]）。迭代的量表精炼可以把 LLM 的开放式评分推向高风险[[medical-education|医学]]情境中接近人类的可靠性：[[olvet-genai-scoring-open-ended-medical-2026|Olvet 等（2026）]]发现，一旦教师基于错误模式分析反复修订分析型与整体型量表，GPT-4 在四个临床前期问题中的三个上与教师评分者达到实质性到近乎完美的一致（加权 kappa 最高 0.94），而残余的整体型量表那一题仍只停留在中等一致（κw = 0.54）——这既显示了人在回路的量表工程的回报，也显示了它在综合性、整体性任务上的限度。

@@ -1,7 +1,7 @@
 ---
 title: 脚手架
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-09T13:50:00-05:00"
 connected_resources: [onmicro-ai]
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
@@ -11,7 +11,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: concepts/scaffolding
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, problem-based-learning, learning-by-teaching, sociocultural-learning, cognitive-offloading, feedback, ai-literacy, intelligent-tutoring, socratic-method, metacognition, adaptive-learning, learning-design, help-seeking, teacher-role, pedagogy, agentic-ai, productive-failure]
-connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-instructional-design-collaboratory-2026, ai-literacy-tool-design-programming-education-2026, ai-standardized-patient-scaffolding-medical-2026, ai-supported-experimental-design-chemistry-2026, assistance-dilemma-rl-tutoring-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, brcic-effortless-trap-productive-struggle-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, concept-catalyst-engineering-scaffolds, correct-answer-trap-ai-tutor, critical-thinking-genai-scaffolding, cruz-structured-ai-tutoring-computer-architecture-2026, englmeier-ai-scaffolding-self-paced-learning-2025, etq-ai-conversational-teacher-training-2026, genai-cognitive-scaffold-geometric-reasoning-2026, guided-ai-tutor-impasse-resolution-2026, guided-llm-scaffolding-independent-learning, kim-ai-productive-failure-adult-2026, kozachek-orchestrating-scaffolding-agents-2026, kumar-genai-computing-education-systematic-review-2026, making-ai-tutoring-productive-mastery-math-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, preferred-scaffolding-ai-mathematical-modeling, preservice-teacher-agency-genai-design-learning-2026, puech-pedagogical-steering-llm-productive-failure-2025, rethinking-scaffolding-llm-tutors, scaffolding-critical-engagement-genai-minority-students, scaffolding-systematic-reviews-2026, scan-framework-task-assignment-generative-ai-2025, stone-gpt5-kinematics-sensemaking-2026, structured-genai-training-physics-problem-solving-rct-2026, substitution-to-scaffolding-ai-harm-cycle-2026, vega-baudrit-genai-university-chemistry-education-review-2026, veriforge-narrative-drafting-scaffolding-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, yu-verification-without-criteria-2026, zhang-tutormoments-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, fan-human-first-scaffolding-diagnostic-2026, liu-xin-cai-genai-self-explanation-2026]
+connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-instructional-design-collaboratory-2026, ai-literacy-tool-design-programming-education-2026, ai-standardized-patient-scaffolding-medical-2026, ai-supported-experimental-design-chemistry-2026, assistance-dilemma-rl-tutoring-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, brcic-effortless-trap-productive-struggle-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, concept-catalyst-engineering-scaffolds, correct-answer-trap-ai-tutor, critical-thinking-genai-scaffolding, cruz-structured-ai-tutoring-computer-architecture-2026, englmeier-ai-scaffolding-self-paced-learning-2025, etq-ai-conversational-teacher-training-2026, genai-cognitive-scaffold-geometric-reasoning-2026, guided-ai-tutor-impasse-resolution-2026, guided-llm-scaffolding-independent-learning, kim-ai-productive-failure-adult-2026, kozachek-orchestrating-scaffolding-agents-2026, kumar-genai-computing-education-systematic-review-2026, making-ai-tutoring-productive-mastery-math-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, preferred-scaffolding-ai-mathematical-modeling, preservice-teacher-agency-genai-design-learning-2026, puech-pedagogical-steering-llm-productive-failure-2025, rethinking-scaffolding-llm-tutors, scaffolding-critical-engagement-genai-minority-students, scaffolding-systematic-reviews-2026, scan-framework-task-assignment-generative-ai-2025, stone-gpt5-kinematics-sensemaking-2026, structured-genai-training-physics-problem-solving-rct-2026, substitution-to-scaffolding-ai-harm-cycle-2026, vega-baudrit-genai-university-chemistry-education-review-2026, veriforge-narrative-drafting-scaffolding-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, yu-verification-without-criteria-2026, zhang-tutormoments-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, fan-human-first-scaffolding-diagnostic-2026, liu-xin-cai-genai-self-explanation-2026, saxena-scaffolding-questioning-mathematics-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -134,6 +134,8 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-i
 **交付顺序是设计变量，而非细节。** 两个编排式 AI 系统向 192 名学生交付了相同的概念性、程序性、策略性与元认知脚手架；唯一的差别是元认知排在最先还是最后，而只有元认知优先的一组相对通用智能体产生了增益（[[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek 等人，2027]]）。脚手架的强度保持不变，因此效应归属于顺序：先规划方法再接收内容的学习者，与先接收内容再事后反思的学习者，对同一内容的处理并不相同。排序应当与渐隐和按需触发同属一套设计语汇。
 
 一项对话式诊断可以让规则引导的形态变得可见：ETQ-AI 在回应教师的反对时会点明该题目所依据的元分析证据，这正是可辩护的脚手架与自信的断言之间的差别（[[etq-ai-conversational-teacher-training-2026|Miranda 与 Calvani，2026]]）。
+
+- **比较本身就是脚手架。** Saxena（2026）让四位在职数学教师先独立为一个代数任务设计高阶问题，再用 ChatGPT 生成并修改问题（[[saxena-scaffolding-questioning-mathematics-2026|Saxena（2026）]]）。以认知学徒制解读，AI 那一组示范了教师题组中缺少的子类型——迁移性问题与结构性比较——而修改循环（从笼统提示，到指定年级，再到指定策略）正是他们的教学意图变得清晰之处。教师指出模型对其具体学生一无所知，这标出了此类脚手架所能提供的边界。
 
 ## 常见误解
 

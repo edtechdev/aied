@@ -1,7 +1,7 @@
 ---
 title: AI 治理
 created: "2026-08-13T18:17:22-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-09T15:10:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -11,7 +11,7 @@ confidence: high
 institutions: [change-management, educational-policy-ai, regulation]
 connected_resources: [institutional-ai-readiness-pack, campus-ai-framework, campus-ai-development]
 translation_of: concepts/governance
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-09T15:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [pedagogical-partnerships, ai-use-disclosure, remote-proctoring, ethics, higher-ed, privacy, bias-mitigation, academic-integrity, ai-literacy, learning-analytics, student-experience, educational-policy-ai, regulation, summative-assessment, ai-misuse-learning-harm, trust-calibration, generative-ai, stakeholders, student-support-and-success]
-connected_articles: [jabeen-trust-but-verify-ai-governance-libraries-2026, chew-ai-content-governance-medical-education-2026, kaze-ai-management-higher-ed-2026, jones-care-ethics-ai-governance-higher-education-2026, generative-ai-governance-education-scoping-review-2026, ai-literacy-sdg-governance-framework-2026, tan-aigem-ai-educational-management-2026, institutional-ai-policy-health-informatics-2026, guided-inquiry-genai-course-policy-2026, learning-analytics-to-educational-interventions-2026, gonsalves-student-non-compliance-ai-declarations-2025, vetter-hidden-cost-disclosure-genai-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, weidlich-inference-at-risk-assessment-validity-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, ai-refusal-higher-education-diagnostic-non-use-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, leveraging-complex-systems-leading-for-transformative-change, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, beyond-detection-authentic-assessment-ai-2025, genai-policies-higher-ed-computing, genai-declaration-frameworks-higher-education, genai-assessment-governance, ai-uk-higher-education-policy-2026, raza-farooq-aied-review-2020-2025, cognitive-commons-ai-expertise-regeneration, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, genai-higher-ed-agency-responsibility-discourse-2026, instructional-governance-design-computing-education-2026, genai-governance-australian-higher-ed-2026, wong-sun-agentic-ai-assessment-governance-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, li-su-teacher-genai-decision-making-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, kaziya-learner-data-privacy-governance-2026, tian-transnational-faculty-development-governance-2027, rodafinos-llm-curriculum-audit-2026, isaifan-ai-governance-quality-assurance-accreditation-2026, sigalapalli-childai-gov-edtech-policy-2026, yarwood-assessment-policy-power-cda-2026, wu-governance-course-policy-2026, tarabasz-missing-middle-ai-governance-2026, thompson-ethics-ai-assessment-data-governance-2026]
+connected_articles: [jabeen-trust-but-verify-ai-governance-libraries-2026, chew-ai-content-governance-medical-education-2026, kaze-ai-management-higher-ed-2026, jones-care-ethics-ai-governance-higher-education-2026, generative-ai-governance-education-scoping-review-2026, ai-literacy-sdg-governance-framework-2026, tan-aigem-ai-educational-management-2026, institutional-ai-policy-health-informatics-2026, guided-inquiry-genai-course-policy-2026, learning-analytics-to-educational-interventions-2026, gonsalves-student-non-compliance-ai-declarations-2025, vetter-hidden-cost-disclosure-genai-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, weidlich-inference-at-risk-assessment-validity-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, ai-refusal-higher-education-diagnostic-non-use-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, leveraging-complex-systems-leading-for-transformative-change, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, beyond-detection-authentic-assessment-ai-2025, genai-policies-higher-ed-computing, genai-declaration-frameworks-higher-education, genai-assessment-governance, ai-uk-higher-education-policy-2026, raza-farooq-aied-review-2020-2025, cognitive-commons-ai-expertise-regeneration, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, genai-higher-ed-agency-responsibility-discourse-2026, instructional-governance-design-computing-education-2026, genai-governance-australian-higher-ed-2026, wong-sun-agentic-ai-assessment-governance-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, li-su-teacher-genai-decision-making-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, kaziya-learner-data-privacy-governance-2026, tian-transnational-faculty-development-governance-2027, rodafinos-llm-curriculum-audit-2026, isaifan-ai-governance-quality-assurance-accreditation-2026, sigalapalli-childai-gov-edtech-policy-2026, yarwood-assessment-policy-power-cda-2026, wu-governance-course-policy-2026, tarabasz-missing-middle-ai-governance-2026, thompson-ethics-ai-assessment-data-governance-2026, cunska-regulatory-institutional-ai-integration-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -159,6 +159,8 @@ UNESCO IESALC 对拉丁美洲与加勒比地区 19 个国家 200 所高等教育
 ## 近期证据
 
 一个 2026 年的概念框架把评估中的数据治理重新界定为决策基础设施——结构、政策、角色、决策权与可问责性——而非一项 IT 合规职能。它区分预测型、自动评分型与生成型三类 AI，随后应用五项实践：目的清晰、利益相关者参与、透明与记录、相称性与风险评估，以及持续复审。该框架是提出而非经过试点，但它把伦理原则转变成机构可以向一项拟议用途提出的问题。参见 [[thompson-ethics-ai-assessment-data-governance-2026]]。
+
+- **把法规落差量化。** 在拉脱维亚，116 名受访者中有 97 人（83.6%）曾用生成式 AI 准备学习材料，44 人（37.9%）不知道本校是否存在相关制度，46 人（39.7%）表示机构没有提供任何工具，只有 5 人（4.3%）报告学校给出了关于哪些工具可用的详细指引（[[cunska-regulatory-institutional-ai-integration-2026|Cunska、Java 与 Jurāne-Brēmane（2026）]]）。作者提出的四步序列——机构审查、风险敏感的工具治理、教学与指导、监测与评估——把《欧盟人工智能法案》与国内法当作需要转化为具名职责的义务，而不是需要转发的文本。
 
 ## 常见误解
 

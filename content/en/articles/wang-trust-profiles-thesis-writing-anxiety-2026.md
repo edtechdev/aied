@@ -1,72 +1,85 @@
 ---
 title: "Profiles of trust in generative AI and undergraduate thesis-writing anxiety: the mediating role of learner engagement"
 created: "2026-12-01T09:25:00-05:00"
-updated: "2026-12-01T09:25:00-05:00"
+updated: "2026-12-09T12:20:00-05:00"
 type: article
+authors: ["Wang, X.", "Ni, J.", "Shi, X."]
 published: "2026"
+venue: "Frontiers in Psychology, 17, 1883038"
+source_url: "https://doi.org/10.3389/fpsyg.2026.1883038"
+technology: [generative-ai]
+pedagogy: [student-engagement, anxiety-and-stress, self-efficacy]
+ethics: [trust, trust-calibration]
+methods: [latent-profile-analysis, quantitative-research]
+assessment: [self-report-measures]
+level: [undergraduate, higher ed]
+discipline: [writing education]
+audience: [researchers, instructors]
+research_method: [survey, latent profile analysis]
+page_kind: [evaluation]
 sources: ['raw/papers/wang-trust-profiles-thesis-writing-anxiety-2026.md']
 confidence: medium
 evidence_context: educational
-page_kind: [evaluation]
-research_method: [latent profile analysis]
-discipline: [writing education]
-level: [undergraduate]
-audience: [instructors, researchers]
-pedagogy: [student-engagement]
-technology: [generative-ai]
-assessment: [self-report-measures]
-methods: [latent-profile-analysis, quantitative-research]
-institutions: []
-ethics: [trust]
-foundations: []
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
-    date: "2026-12-01"
+    date: "2026-12-09"
     agent: hermes-agent
 source_depth: full text
-verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wang, Ni and Shi asked whether students' [[trust|trust]] in [[generative-ai|generative AI]] for thesis [[writing-education|writing]] takes different forms, and whether those ways sort with writing anxiety. [[latent-profile-analysis|Latent profile analysis]] on 502 Chinese seniors produced three groups — low trust, high trust intention with moderate trust belief, and moderate trust intention with high trust belief — and anxiety tracked them in an order that reverses the intuitive expectation: the low-trust group reported the lowest writing anxiety and the high-belief group the highest. [[student-engagement|Engagement]] carried part of the association, but not uniformly: emotional, cognitive and behavioral engagement were positively associated with anxiety while social engagement was negatively associated, so the mediating path through behavioral engagement was not significant. The authors read the high-belief result through cognitive dissonance and [[self-efficacy|writing self-efficacy]] — students who believe the tool is capable but will not lean on it feel caught between a solution they trust and work they doubt. All measures were [[self-report-measures|self-reported]] at one time point, which the paper states plainly.
+> **Synthesis:** Wang, Ni and Shi (2026) ask whether [[trust|trust in generative AI]] sorts undergraduates into groups that differ in [[anxiety-and-stress|thesis-writing anxiety]], and whether engagement with the tool carries part of that difference. A [[latent-profile-analysis|latent profile analysis]] of 502 senior students at five universities in Gansu Province, surveyed in the second month of their final spring semester, resolved three profiles: low trust (18.9 percent), high trust intention with moderate trust belief (53.0 percent), and moderate trust intention with high trust belief (28.1 percent), at an entropy of 0.964. Writing anxiety rose across those profiles from a mean of 2.636 to 2.931 to 3.237, so the group that believed most strongly in GenAI's capabilities while remaining least willing to depend on them reported the most anxiety. A parallel mediation model found indirect associations through emotional and cognitive [[student-engagement|engagement]] in the same direction and through social engagement in the opposite direction, while behavioral engagement carried none. The design is cross-sectional, so the pathways are associations rather than established mechanisms.
 
 ## Key Findings
-1. **Three trust profiles fit best.** The three-class solution had entropy of 0.964, AIC 7346.27 and BIC 7439.08, with classes of 18.9%, 53.0% and 28.1%; four- and five-class solutions failed the likelihood-ratio tests.
-2. **Low trust went with the least writing anxiety.** The low-trust profile reported the lowest anxiety of the three, not the highest.
-3. **High trust belief with moderate trust intention went with the most.** The profile that found GenAI capable but hesitated to rely on it carried the highest writing anxiety.
-4. **Engagement dimensions split by direction.** Cognitive engagement predicted anxiety most strongly (0.530 standardized), followed by behavioral (0.482) and emotional (0.327) engagement, while social engagement predicted less anxiety (−0.209).
-5. **Behavioral engagement did not mediate.** Indirect paths through emotional, cognitive and social engagement were significant; the path through behavioral engagement was not.
-6. **Trust was measured as belief and intention, not as one score.** The adapted scale dropped competence and kindness as anthropomorphic, keeping functionality, helpfulness, reliability and trustworthiness (CFA: CFI = 0.978, RMSEA = 0.060).
-7. **Profiles, not levels, were the unit of analysis.** The study compares configurations of trust rather than a single trust score, which is what lets belief and intention diverge.
 
-## Three ways of trusting GenAI
+1. **Three trust profiles fit the sample better than two or four.** The selected solution held 18.9 percent, 53.0 percent, and 28.1 percent of the sample, with entropy of 0.964, and the four- and five-profile alternatives each contained a class at or below 3 percent and failed the likelihood-ratio test.
+2. **The most trusting profile was not the most anxious.** Mean writing anxiety was 2.636 in the low trust profile, 2.931 in the high intention-moderate belief profile, and 3.237 in the moderate intention-high belief profile (F = 61.987, η² = 0.199).
+3. **Every engagement dimension rose with trust belief.** Emotional engagement averaged 2.684, 3.081, and 3.675 across the three profiles; cognitive engagement 2.328, 2.757, and 3.130; social engagement 2.844, 3.243, and 3.645; behavioral engagement 2.872, 3.020, and 3.140.
+4. **Cognitive and emotional engagement tracked higher anxiety, social engagement lower.** In the structural model, cognitive engagement predicted writing anxiety at β = 0.530 and emotional engagement at β = 0.327, behavioral engagement at β = 0.482, and social engagement at β = −0.209.
+5. **Cognitive engagement carried the largest share of the low-trust difference.** Relative to the high intention-moderate belief reference group, the low trust profile's total association with anxiety decomposed into 35.49 percent through cognitive engagement, 19.18 percent through emotional engagement, and 15.38 percent through social engagement in the opposite direction.
+6. **Behavioral engagement did not transmit the profile difference.** Its indirect path from the low trust profile was −0.049 with a confidence interval spanning zero, and its share of the other contrast was 9.13 percent with an interval that only touched the boundary.
+7. **A weighted sensitivity analysis reproduced the pattern.** Re-estimating the model with BCH weights for classification uncertainty kept the direction and significance of the direct and substantive indirect associations, with slightly attenuated magnitudes.
 
-The sample was 502 seniors from five universities in Gansu Province, surveyed in the second month of their final spring semester — the period when Chinese undergraduates write their graduation theses — for a 5-yuan stipend, after an attention check removed 53 of 555 respondents. Trust was measured with an adaptation of McKnight's trust intention and trust belief scales: three items on willingness to rely on GenAI, and subscales for functionality, helpfulness, reliability and trustworthiness on seven-point scales. Competence and kindness were deliberately dropped as attributions that make sense for a social actor rather than a task-oriented writing aid. The three profiles that emerged differ mainly in where belief and intention sit relative to each other, which is the feature a single mean score would hide.
+## How trust intention and trust belief came apart
 
-## Why the most confident-belief profile is the most anxious
+The instrument separates two things that surveys often merge. Trust intention is willingness to rely on GenAI for the thesis; trust belief is the appraisal of functionality, helpfulness, reliability, and trustworthiness. The authors adapted the McKnight measures to five subscales and dropped the competence and kindness subscales before the main survey on the argument that a task-oriented writing aid is not experienced as an anthropomorphic social actor. Confirmatory factor analysis supported the five-factor structure, with chi-square of 222.912 on 80 degrees of freedom, CFI of 0.978, and RMSEA of 0.060.
 
-The counterintuitive ordering is the paper's interpretive center. Two candidate explanations are offered. The first is cognitive dissonance: a student who sees that GenAI writes well but declines to use it holds a capable solution at arm's length while facing a deadline, and the gap between available help and used help is itself uncomfortable. The second is [[self-efficacy|writing self-efficacy]]: students who doubt their own writing but believe the tool could compensate may feel the comparison more sharply than students who dismiss the tool. Both readings treat trust as a configuration rather than a quantity, and both imply that raising trust is not automatically good — a point that matters for [[ai-literacy|AI literacy]] instruction built around adoption. The low-trust group, by contrast, looks like students who have settled the question by not relying on the tool.
+That separation is what makes the profiles interpretable. The largest group, 53.0 percent of the sample, was willing to lean on GenAI while holding only moderate beliefs about its quality, a configuration the authors read as intention running ahead of evaluation. The smallest group trusted neither. The third group inverted the largest one: strong belief in the tool's capability, moderate willingness to act on it. Because the labels come from the pattern of scores rather than a cut score, they describe configurations within this sample, not fixed student types.
 
-## Engagement cuts both ways
+Both the 22-item writing anxiety scale and the 20-item engagement questionnaire were self-reported on the same occasion, which matters for how the mediation results should be read.
 
-The engagement results resist a simple "more engagement is better" reading. Emotional and cognitive engagement predicted more anxiety, which fits control-value theory: investment plus uncertainty about outcomes raises anxiety, especially when the source of help is distrusted. Social engagement predicted less, consistent with peers and instructors buffering the pressure of solitary thesis writing. Behavioral engagement — the frequency of actual tool use — predicted more anxiety without mediating the profile difference, so using the tool more and feeling worse about the thesis can co-occur without one explaining the other. Because everything was measured at once, the authors are explicit that these are indirect associations: engagement could be cause, correlate or consequence of anxiety.
+## Why the high-belief, moderate-intention profile reported the most anxiety
+
+The authors organize the result with the control-value theory of achievement emotions: anxiety follows appraisals of control and value, and a mismatch between believing a tool is capable and being unwilling to rely on it can produce conflicting control appraisals rather than reassurance. They then offer three candidate explanations and label all three as untested. The first is cognitive dissonance, where students recognize an effective aid they will not use. The second is writing self-efficacy, where students who doubt their own capacity to match GenAI's output feel the gap acutely. The third is contextual pressure, where institutions or peers discourage the tool and students who rate it highly feel the prohibition more, including the worry about being judged for [[academic-integrity|academic misconduct]].
+
+None of those constructs was measured, so the paper presents them as hypotheses for later work. The same caution applies to its account of the low trust profile, which reported the least anxiety and the least engagement, and which the authors describe as a possible loop of low investment, low expectation, and low anxiety.
+
+[[self-efficacy]] enters the argument only as a proposed explanation, not as a measured moderator.
+
+## Engagement that amplifies and engagement that buffers
+
+The dimension-level results are the paper's most portable contribution. Cognitive engagement, which in this context means mental effort, [[self-regulated-learning|self-regulation]] and deciding how to respond to GenAI [[feedback]], was the strongest positive correlate of writing anxiety, and the authors connect it to cognitive load and attentional control accounts in which worry consumes working memory and anxious students compensate with more effort. Emotional engagement behaved similarly: strong affective investment in a high-stakes task accompanied more apprehension. Social engagement ran the other way, which the authors attribute to peer collaboration and feedback exchange buffering stress.
+
+Behavioral engagement is the instructive exception. It had one of the strongest direct associations with anxiety in the structural model, yet almost no indirect association, because the profiles barely differed on it: 2.872, 3.020, and 3.140 on a five-point scale. The authors explain this with the obligatory nature of the undergraduate thesis, which compresses behavioral effort across groups, and they concede that the direction could run either way, with anxious students working harder rather than harder work producing anxiety.
+
+The distinction is a useful corrective to engagement measures that collapse the construct into time on task: the students who spent the most visible effort were not the ones whose trust configuration predicted the most worry.
 
 ## What this means for practice
 
-- **Thesis supervisors.** Ask about the pattern, not the level: a student who believes GenAI is capable but avoids it is a different support problem from one who uses it freely.
-- **Writing support staff.** Target the belief–intention gap directly — clarify what the tool is permitted to do, and rehearse using it for the tasks the student actually faces, rather than arguing about its quality.
-- **Instructors designing AI policy.** Permissive policy without guidance can leave hesitant students in the most anxious configuration; a stated, practiced boundary is likelier to move them than reassurance about capability.
-- **Advisors.** Watch social isolation as a separate risk: social engagement was the one dimension associated with lower [[anxiety-and-stress|writing anxiety]].
+- **Instructors.** Treat a student who praises GenAI's capability but avoids using it as a distinct case, and ask about the gap rather than assuming low interest or low skill.
+- **Administrators.** Write thesis-stage AI guidance that resolves the ambiguity between permitted assistance and encouraged reliance, and route anxious writers to [[student-support-and-success|writing support]].
+- **Educational technology developers.** Report capability honestly and design for calibrated reliance, because inflating perceived capability without supporting willingness to use it maps onto the profile with the worst anxiety in this study.
+- **Researchers.** Test the proposed explanations for the belief-intention gap with measured constructs and longitudinal data before treating the profiles as intervention targets.
 
 ## Limitations
 
-- **Cross-sectional, single time point.** All constructs were self-reported at once, so direction of association and common-method variance cannot be resolved.
-- **One province, one stage.** The 502 students came from five universities in Gansu, 67.7% male, all writing theses in the same semester.
-- **Trust scale adapted, not validated here.** Competence and kindness subscales were dropped on theoretical grounds before administration.
-- **No behavioral or performance data.** Thesis quality, actual prompt use and grades were not collected, so the anxiety findings rest entirely on self-report.
-- **Profile labels are descriptive.** Class naming follows relative levels within this sample and should not be treated as a typology for other populations.
+- The design is cross-sectional, so the indirect associations cannot establish temporal order or causal mediation, and the authors recommend random-intercept cross-lagged panel models.
+- The sample is 502 senior students from five universities in one Chinese province, and the authors note that cultural norms and age may shape both trust and writing anxiety.
+- All constructs were self-reported by the same participants at one time point, and the authors concede that Harman's single-factor test has limited diagnostic power against common method variance.
+- The profiles are statistical summaries within one sample, and the authors state that their stability, replicability, and generalizability remain to be established.
+- The competence and kindness subscales of the trust instrument were not administered, so the measured construct covers technical attributes only.
 
 ## Citation
 
-Wang, X., Ni, J., & Shi, X. (2026). [*Profiles of trust in generative AI and undergraduate thesis-writing anxiety: the mediating role of learner engagement*](https://doi.org/10.3389/fpsyg.2026.1883038). Frontiers in Psychology, 17. https://doi.org/10.3389/fpsyg.2026.1883038
+Wang, X., Ni, J., & Shi, X. (2026). [Profiles of trust in generative AI and undergraduate thesis-writing anxiety: the mediating role of learner engagement](https://doi.org/10.3389/fpsyg.2026.1883038). Frontiers in Psychology, 17, 1883038.

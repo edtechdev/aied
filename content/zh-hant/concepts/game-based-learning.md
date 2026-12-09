@@ -1,9 +1,9 @@
 ---
 title: 遊戲式學習
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-09T12:50:00-05:00"
 translation_of: "concepts/game-based-learning"
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-09T12:50:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -16,7 +16,7 @@ pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -49,6 +49,8 @@ GBL 立足於[[motivation|動機]]、[[student-engagement|學生投入]]與[[act
 - **把 AI 拆成對話教練與難度引擎。** 一套為高中運算思維設計的 AI 強化 Roblox 環境，把一個上限兩到三句、且被禁止給出答案的 GPT-4 非玩家角色，與一個依解題時間與錯誤率設定難度的規則式引擎配在一起（[[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat、Junruang 與 Kanjug，2026]]）。
 
 - **帶有遊戲內聊天機器人的逃脫房。** 一項為期兩個月的建置產出了一間供 K-12 網路安全教學使用的瀏覽器 3D 逃脫房，內嵌一個 GPT-4o 面板作為學生可以提問的機器人；教師加入了第二次迭代，並封住了解謎鏈中的一條捷徑（[[na-yang-escape-room-cybersecurity-2026|Na 與 Yang（2026）]]）。
+
+- **生成單位可以是課標本身，而不是遊戲。** Ashley（2026）提出「標準到模擬」（S2S）框架：Perplexity AI 讀取某州的教師資格考試備考手冊，產出按能力項與知識深度（DOK）層級標註的初稿題目；Gemini Notebook 再把經審核的題組重建為學習筆記、雙聲部播客與影片腳本，並匯出到 Kahoot、Genially 或混合實境情境中（[[ashley-standards-to-simulation-genai-game-design-2026|Ashley（2026）]]）。此主張針對的是生產環節而非遊戲玩法——教師的時間從撰寫題目轉向審核題目，每道題都可追溯至一份資格認證大綱。這是一個概念性框架，沒有樣本，也沒有結果測量，因此並未說明由此生成的遊戲是否比靜態備考手冊更能促進學習。
 
 一輪猜測可以教會那些只寫提示所教不了的事。[[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar、Lim、Sotelo 與 Driscoll（2026）]]建置了 PicPrompt：一位玩家寫下提示、由文字轉圖像模型渲染，同桌其餘人則在投票選出最接近的嘗試之前，先猜原始提示；他們在一處非正式學習場域，與橫跨 2 到 9 年級的 22 位學生一起進行。寫下提示並看到圖像，教的是因果關係；但從圖像猜別人的提示，才是觀看者的解讀被證明並非寫作者意圖的地方，而這正是用詞與具體性之所以重要的原因。自評的提示書寫知識在四點量表上從 2.23 移到 2.73（p = .118，d = 0.35），而從未寫過提示的比例從 22 人中的 8 人降到 1 人。
 

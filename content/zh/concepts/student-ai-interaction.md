@@ -1,7 +1,7 @@
 ---
 title: 学生—人工智能交互
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -82,6 +82,8 @@ connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-co
 密度不是机制：让学生在语音与文本之间交替，几乎把每分钟对话轮次翻了一倍（1.34 对 0.75），却没有改变每周掌握度，作者把打字渠道在第一次击键前 26 秒的中位迟疑读作编码行为本身（[[ai-tutor-modality-randomized-field-experiment-2026|Yang、Van Alstyne 与 Dellarocas（2026）]]）。
 
 一个核验循环仍可能停留在浅层：对一门本科数据库课程中为期四周的 LLM 智能体部署做滞后序列分析，发现了显著的“查询—评价—查询”循环，但低阶状态内部有很强的自我转移循环，且只有 3.92% 的交互达到高阶认知（[[li-dbagent-llm-educational-agent-cs-2026|Li 等（2026）]]）。
+
+- **核验行为追踪的是错误有多明显，而不是交流有多有成效。** [[huang-ai-discrepancy-profiles-engagement-2026|Huang 等（2026）]]开展了一项被试内实验，240 名本科生各自在一个 DeepSeek 辅导者面前完成三项任务，分别处于准确、细微错误与明显错误的条件下，产生 720 条任务层面的观察。对目标主张的明确质疑在三种条件下从 10.3% 上升到 49.6%，再上升到 83.2%，然而明显错误最不令人享受（七点量表上 4.24 对 5.35），细微错误引发的展开最多（33.2% 对 18.0%）。该研究没有测量保持或迁移，因此提出反驳标记的是一个明显错误的答案，而不是一次更好的交流。
 
 对话式的脱离有自己的类型学——嘲弄、断联、镜像、缄默、假作答——而在 246 段初中数学对话中，只有“缄默”持续而未自行消解，因此有害的模式是无法恢复（[[rho-disengaged-conversational-behaviors-2026|Rho 等（2026）]]）。
 

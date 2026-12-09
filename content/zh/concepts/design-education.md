@@ -1,7 +1,7 @@
 ---
 title: "设计教育"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-12-04T09:55:00-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -83,7 +83,7 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 - **一个过程评分标准可以把 AI 核验变成被评分的对象。** [[human-ai-collaboration-design-education-rubric-2026|Orhon 等（2026）]]提出 Merit Report，一个四项判据的评分标准（有记录的策展意志 20%、建构转译 20%、基于规则的技术验证 40%、同伴审计 20%），它评分的是学生有记录的 AI 核验过程，而非成果物的精饰，并由一个他们称之为 AI-Validation Knowledge 的[[tpack|TPACK]]扩展提供支撑。
 - **一个两阶段序列使其各阶段的权重与自身理据相悖。** 一个为期十周的本科设计传达模块用六周做个人探索，占模块成绩的 70%，再用四周做团队整合，占 30%，每个阶段以一份书面[[reflection|反思]]收尾；48 名学生参与。自报的图像生成使用从第 1 周的 74% 新用户变为第 10 周的 41% 常规用户。未测量任何设计技能、项目成绩或对照组，因此[[assessment-validity|评估效度]]问题正落在分数所在之处：该框架所围绕的协作性、批判反思性阶段只是较小的那一半（[[huang-dual-phase-design-learning-generative-ai-2026|Huang 等，2026]]）。
 
-- **把文化分析耦合到提示上，提高了被评判的质量。** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang 与 Leong（2026）]]在一门课程中比较了 Material–Behavior–Spirit 卡片工作流与自由提示；盲评选出的评分者在七点量表上给有支持方案的评价高出 0.73 分，尽管该组合包未被分解。
+- **把文化分析耦合到提示上，提高了被评判的质量，但组合包与来源限制了这一主张。** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang 与 Leong（2026）]]在一门文化创意设计课程中比较了 Material–Behavior–Spirit 卡片工作流与自由提示；八位盲评评审依据十一项标准评定了来自 170 名学生的 199 份提交，共 1,082 次评分，有支持方案的作品在七点量表上平均为 4.37，对照为 3.64。0.73 分的差距（CR1 95% CI [0.34, 1.12]）出现在全部十项次要标准上，但该量规表现为单一维度：各项标准的相关为 r = .77，一个成分承载了 79.0% 的方差，因此评审记录的是总体印象。分配按完整班级进行，且只有 42.9% 的有支持方案提交能够追溯到有记录的生成会话，因此这支持的是作为整体组合包的工作流，而未把效应定位在提示耦合上。
 
 ## 生成式 AI 下的工作室与评图
 

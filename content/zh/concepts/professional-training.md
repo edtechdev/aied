@@ -2,7 +2,7 @@
 connected_resources: [master-instructional-design]
 title: 职场学习
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 technology: [generative-ai, llm, simulation]
@@ -11,7 +11,7 @@ audience: [instructors, administrators, learners]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/professional-training
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [lifelong-learning, adult-learning, vocational-education, educational-development, ai-literacy, simulation, higher-ed, generative-ai, llm, adaptive-learning, personalized-learning, virtual-and-augmented-reality]
-connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ismail-affective-domain-ai-healthcare-review-2026, bodek-prompted-to-explore-microlearning-2026, prunuske-cognitive-windows-research-meetings-2026, ai-engineering-computing-workforce-grey-literature-2026, workforce-readiness-smart-manufacturing-wrl-2026, crewscaler-ai-upskilling-framework, ai-coaching-rl-skill-development, adaptive-virtual-patient-psychotherapy-training, astra-atco-training-simulator, ai-adoption-training-public-sector, ithaka-sr-ai-skills-college-graduates-2026, cognitive-commons-ai-expertise-regeneration, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, faculty-development-centers-genai-training-optimization-2026, adaptive-ai-model-teacher-educators-2025, assessing-teachers-ai-literacy-measurement-tools-2026, mesenhoeller-teachers-ai-differentiation-acceptance-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, cigerci-primary-teachers-perceptions-ai-mathematics-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, skill-sustaining-reliance-reflective-ai-engagement-2026, jongkind-genai-patient-medical-communication-2026, cowhitt-deliberative-instructional-agents-2026, morales-cevallos-ai-forensic-science-education-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026]
+connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ismail-affective-domain-ai-healthcare-review-2026, bodek-prompted-to-explore-microlearning-2026, prunuske-cognitive-windows-research-meetings-2026, ai-engineering-computing-workforce-grey-literature-2026, workforce-readiness-smart-manufacturing-wrl-2026, crewscaler-ai-upskilling-framework, ai-coaching-rl-skill-development, adaptive-virtual-patient-psychotherapy-training, astra-atco-training-simulator, ai-adoption-training-public-sector, ithaka-sr-ai-skills-college-graduates-2026, cognitive-commons-ai-expertise-regeneration, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, faculty-development-centers-genai-training-optimization-2026, adaptive-ai-model-teacher-educators-2025, assessing-teachers-ai-literacy-measurement-tools-2026, mesenhoeller-teachers-ai-differentiation-acceptance-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, cigerci-primary-teachers-perceptions-ai-mathematics-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, skill-sustaining-reliance-reflective-ai-engagement-2026, jongkind-genai-patient-medical-communication-2026, cowhitt-deliberative-instructional-agents-2026, morales-cevallos-ai-forensic-science-education-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, li-resistance-feedback-counselor-training-2026, sobko-ai-tools-physical-education-training-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -54,6 +54,7 @@ connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ism
 - **共情演练的迁移并不均衡。** 一次由角色提示的 GPT-4o 对话使 162 名医学生的自评沟通胜任力提高 d = 0.58，但没有对照组（[[muller-role-prompted-gpt-empathetic-communication-2026|Müller 等（2026）]]）；而一项对 17 项研究的综述发现，信心的增益远比共情本身的证据更常见（[[ismail-affective-domain-ai-healthcare-review-2026|Ismail 与 Zafira（2026）]]）。[[empathy|共情]]页汇集了这些证据以及其背后的测量难题。
 - **一次受限的一次性工作坊显示了限制在哪里。** 伊朗的教师与研究生在一个为期两天的工作坊中构建语法练习、IELTS 提示词与角色扮演的人工智能对话，并把受制裁限制的平台、城乡连通差距与考试驱动的评估列为约束性条件（[[isaee-ai-efl-teacher-development-workshop-2026|Isaee 等，2026]]）。
 
+- **结构化反馈能训练咨询师，单是分数则不能。** 在一项有 110 名执业咨询师参与的随机试验中，五个模块的督导式反馈使督导评定的回应质量在五点量表上提高 0.40 至 0.51 分，而只给分数、不给评语则不产生可测量的变化（[[li-resistance-feedback-counselor-training-2026|Li、Xie 与 Lan（2026）]]）。
 - **终身学习整合：** [[lifelong-learning|终身学习]]与[[adult-learning|成人学习者]][[research-methods-aied|研究]]把专业培训连接到持续教育。
 - **被设计来商议而非作答的智能体。** [[cowhitt-deliberative-instructional-agents-2026|Cowhitt 与 Gibson（2026）]]为教师专业学习设计教学智能体，它们扣住答案，逼教师为自己的决定给出理由，取材于 8 个聚类中的 33 个商议编码。
 - **公共部门：** [[ai-adoption-training-public-sector|公共部门人工智能采用]]考察政府情境中的培训。
@@ -61,6 +62,7 @@ connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ism
 - **教师与雇主优先事项分歧。** 一项对 500 名美国教师与一个雇主评审组的调查，在 26 项人工智能技能中只就一项的重要性达成一致 — 为人工智能增强的工作设定现实预期 — 而 26 项中只有三项由半数或以上教师讲授（[[ithaka-sr-ai-skills-college-graduates-2026|Fried（2026）]]）。
 一项面向 105 名化学教师的六周人工智能支持项目，瞄准的是专业专长的研究面向，而非工具熟练度。研究胜任力与社会情感监测相关（r = .664，p < .01），也与使用人工智能的准备度相关（r = .622，p < .01）。所有测量维度从前测到后测均有提升，Cohen's dz 介于 0.47 与 0.63 之间。教师的叙述从把人工智能视为信息检索工具，转向视为从属于自身判断的支架工具。该设计是单组两次测量，因此这些增益不能归因于项目本身，而非时间、新奇感或重复测验（[[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay 等，2026]]）。
 
+- **一学期的 AI 任务改变的是享受度，而非自评能力。** [[sobko-ai-tools-physical-education-training-2026|Sobko 与 Kravchuk（2026）]]把生成式人工智能任务嵌入一个教练学位的五门课程，并用边际齐性检验在学期前后调查了 31 名学生。对享受核心理论课与实践课的正面回应从 21.9% 上升到 74.2%（p < 0.001），认为人工智能辅助课程比传统课程更有趣的比例从 31.3% 上升到 71.0%（p = 0.05）。十项中有六项没有变化，包括人工智能生成的内容是否需要批判性评估与核验这一项。单组设计且没有对照条件，使这些增益无法与重新设计的课程或其新奇感分开。
 - **[[discipline-specific-aied|领域特定]]的专业发展证据稀薄。** 一项对语言教育者的[[li-language-educators-genai-review-2026|系统综述]]（Li 等人 2026）发现 23 项研究中只有三项报告了结构化的[[educational-development|专业发展]]，而那些报告了的则在知识、信心与身份上汇于增益 — 证据表明结构化的、领域特定的培训（把技术技能与实践智慧配对）既稀缺又有效，且专业发展应从提升觉察与伦理，经动手掌握工具，走向人工智能增强课程的协同设计。
 - **教师教育者专业发展作为模型建构：** [[adaptive-ai-model-teacher-educators-2025|Eyal（2025）]]开办了一个为期一年、180 小时的课程，22 名高等教育教师教育者在其中共同设计了适应性人工智能素养模型，以三个相互关联的轴（情境契合、专业需求、动态发展）取代固定的能力阶梯，并配一个 20 项的反思性[[self-assessment|自评]]问卷。设计前提是人工智能素养是情境化的：资源受限环境中的职前教师、学科教师与校长需要不同的能力，因此专业发展应瞄准特定角色的判断而非标准化的[[rubrics|量规]]。
 - **一个技术专业的 AI 实践可能跑在它的教学路径之前。** 在一项 560 条记录的综述中（Scopus 426、PubMed 1、IEEE 133），[[morales-cevallos-ai-forensic-science-education-2026|Morales-Cevallos 等（2026）]]找到 21 项实证研究，其中 18 项是技术性的，只有 3 项是教育性的。他们的[[curriculum-design|课程]]论证建立在学徒模型的局限、作为基础要求的[[ai-literacy|算法素养]]，以及交叉询问之下的[[explainable-ai|可解释性]]之上；然而他们的六支柱框架既未预先规定也未经验证，而唯一的学生样本——韩国的一个 K-12 项目——没有测试任何面向法医专业人员的培训干预。

@@ -1,9 +1,9 @@
 ---
 title: 學生與 AI 互動
 created: "2026-12-09T04:51:19-05:00"
-updated: "2026-12-09T04:51:19-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 translation_of: "concepts/student-ai-interaction"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
@@ -14,7 +14,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -73,6 +73,8 @@ ai_assist:
 密度不是機制：讓學生在語音與文字之間交替，幾乎使每分鐘的對話回合數加倍（1.34 對 0.75），每週精熟度卻沒有改變；作者把打字管道在第一次敲鍵前中位數 26 秒的斟酌，解讀為編碼行為本身（[[ai-tutor-modality-randomized-field-experiment-2026|Yang、Van Alstyne 與 Dellarocas（2026）]]）。
 
 驗證迴圈仍可能停留在淺層：對一門大學資料庫課程中為期四週的 LLM 代理部署進行滯後序列分析，發現存在顯著的「查詢—評價—查詢」循環，但低階狀態之間有強烈的自我轉移迴圈，且僅有 3.92% 的互動達到高階認知（[[li-dbagent-llm-educational-agent-cs-2026|Li et al.（2026）]]）。
+
+- **核驗行為追蹤的是錯誤有多明顯，而不是交流有多有成效。** [[huang-ai-discrepancy-profiles-engagement-2026|Huang 等人（2026）]] 進行了一項參與者內實驗，240 位大學生各自在一個 DeepSeek 家教面前完成三項任務，分別處於準確、細微錯誤與明顯錯誤的情境，產生 720 筆任務層次的觀察。對目標主張的明確質疑在三種情境下從 10.3% 升至 49.6%，再升至 83.2%，然而明顯錯誤最不令人享受（七點量表上 4.24 對 5.35），細微錯誤引發的闡述最多（33.2% 對 18.0%）。該研究並未測量保留或遷移，因此提出反駁標記的是一個明顯錯誤的答案，而不是一次更好的交流。
 
 對話式脫離有其自身的分類——嘲弄、已讀不回、鏡像、保留、假回應——而在 246 段國中數學對話中，只有「保留」會持續存在而非自行化解，因此真正具破壞性的模式是無法回復（[[rho-disengaged-conversational-behaviors-2026|Rho et al.（2026）]]）。
 

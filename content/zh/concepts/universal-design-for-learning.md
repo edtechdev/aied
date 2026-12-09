@@ -1,7 +1,7 @@
 ---
 title: 通用学习设计
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [special education]
 confidence: high
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -52,6 +52,7 @@ UDL立足于一个洞见：学习者差异是常态而非例外。UDL不是设�
 - **参与的多种手段** — 学习的"为什么"：多样的方式来激发与维持兴趣、连接到相关性，并支持[[self-regulated-learning|自我调节]]。
 - **表征的多种手段** — 学习的"什么"：以多样的格式（文本、音频、视觉、互动）呈现信息，使所有学习者都能感知并理解它。
 - **行动与表达的多种手段** — 学习的"如何"：提供多样的方式让学习者展示所知（写作、说话、建造、表演）。
+- **三种手段的落实程度并不相同，而落实得最少的那一种最难评判。** 六名评分者依据改编自 UDL 指南的 26 项指标，为一个面向智力障碍学生的两年制高等教育项目打分。表征平均在 5 项指标中有 4.50 项完全落实（90.0%），而行动与表达为 11 项中的 6.50 项（59.1%），后者的评分中有 19.7% 被标记，机会校正一致性从 .78 降到 .38（[[marino-udl-alignment-intellectual-disability-2026|Marino 等，2026]]）。得分最低的指标是学生自主设定目标、自我监控进展与支架淡出。那些评分测量的是对齐程度而非效果，而且六名评分者都是项目内部人员，其中三人是共同作者。
 
 ### AI时代的UDL
 

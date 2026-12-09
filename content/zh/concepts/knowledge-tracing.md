@@ -1,14 +1,14 @@
 ---
 title: 知识追踪
 created: "2026-06-23T10:44:35-04:00"
-updated: "2026-11-18T03:15:00-05:00"
+updated: "2026-12-09T15:10:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 audience: [learners]
 confidence: medium
 translation_of: concepts/knowledge-tracing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-09T15:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [learners, student-modeling, knowledge-graph, adaptive-learning, personalized-learning, intelligent-tutoring, learning-analytics, formative-assessment, ai-education, ai-ed-evaluation, multimodal, teacher-role, cognitive-offloading, llm, simulating-students, recommender-systems-and-learning-paths, student-support-and-success]
-connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-interpretable-knowledge-tracing-2026, thymen-temporal-hypergraph-knowledge-tracing-2026, skill-acquisition-without-temporal-info, xie-hillm-cd-2026, zerkouk-comprehensive-review-its-2025, graph-its-adaptive-algorithms-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, schuetze-knowledge-tracing-forgetting-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, crediting-assisted-work-inflates-mastery-2026, system-one-llm-knowledge-tracing-2026, knowledge-tracing-compression-math-2026]
+connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-interpretable-knowledge-tracing-2026, thymen-temporal-hypergraph-knowledge-tracing-2026, skill-acquisition-without-temporal-info, xie-hillm-cd-2026, zerkouk-comprehensive-review-its-2025, graph-its-adaptive-algorithms-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, schuetze-knowledge-tracing-forgetting-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, crediting-assisted-work-inflates-mastery-2026, system-one-llm-knowledge-tracing-2026, knowledge-tracing-compression-math-2026, pitts-behavior-informed-student-modeling-programming-2026, zhou-knowledge-tracing-conversational-assessment-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -69,6 +69,9 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-
 
 - **知识成分的粒度本身就是一个建模决定。**[[elhefny-knowledge-component-granularity-language-tutoring-2026|El Hefny 与 Meurers（2026）]]在一个语言辅导层级体系的 11 个层级上比较了 19 个知识成分模型，数据为来自 1,059 名七年级学生的 153,819 条首次作答。胜出者取决于预测目标：细粒度的 Actionable Element ID 在学生分块预测上领先（RMSE 0.4083），而语义上更有依据的 Property ID + Exercise Type 在题目分块预测上领先（RMSE 0.4243）。细粒度标识符还显示出接近零的平均学习率（Actionable Element ID 0.000）。
 
+- **开放式对话成了新的检验场景。** Zhou 等人（2026）标注了一门数据科学研究生课程（两个学期分别为 43 人与 22 人）的 398 个对话轮对，并在四级部分得分上比较 BKT、PFA、DKT、DKT-Sem 与基于 LLM 的模型（[[zhou-knowledge-tracing-conversational-assessment-2026|Zhou 等（2026）]]）。部分得分 LLM-KT 模型在多数指标上领先——RMSE 0.296、AUC 0.656、QWK 0.217——而二元 LLM-KT 的 AUC 为 0.603；但 RMSE 始终落在 0.296–0.313，与恒定预测基线 0.305 相差无几，求助行为没有带来增益。承载信号的是学生话语的语义内容，而不是他们是否求助这一事实。
+
+- **编程行为只在恰当的时点提供信号。** 在 912 名 CS1 学生的 Java 作业中，编译错误、代码编辑与提交时间等尝试层面的特征使跨学期的 AUC 从 82.14 提升到 83.51，而挖掘出的提交模式只有在预测首次可编译提交时才有帮助，在后续提交上反而损失准确率（[[pitts-behavior-informed-student-modeling-programming-2026|Pitts 等（2027）]]）。
 ## 与其他概念的关系
 
 知识追踪与[[student-modeling|学习者建模与自适应教学]]密切相关——知识追踪专门建模随时间变化的认知知识，而学生建模是表征学习者一切侧面（[[affective-computing|情感]]状态、[[student-engagement|投入]]、偏好）的更宽实践。知识追踪供料给需要知道下一步教什么的[[adaptive-learning|自适应学习]]与[[personalized-learning|个性化学习]]系统，以及用掌握估计来选择恰当问题的[[intelligent-tutoring|智能辅导]]平台。它连接到[[learning-analytics|学习分析]]（用于仪表盘与干预设计）与[[cognitive-diagnosis|认知诊断]]（用于细粒度的技能[[assessment|评估]]）。知识追踪的构念也为[[simulating-students|模拟学生]]提供信息——一个模拟学习者的认知状态常以知识追踪所建模的同一套掌握/衰退动态来形式化，因此[[simulation|模拟]]是一种*生成*知识追踪通常从真实作答数据中*推断*的那些状态的方法。

@@ -1,7 +1,8 @@
 ---
 title: Universal Design for Learning
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -11,7 +12,7 @@ level: [special education]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
 ---
 
 > **Universal Design for Learning (UDL)** — an educational framework that designs instruction to be accessible and effective for the widest range of learners by proactively building in flexible means of [[student-engagement|engagement]], representation, and action/expression, rather than retrofitting accommodations for individuals.
@@ -34,6 +35,7 @@ UDL rests on the insight that learner variability is the norm, not the exception
 - **Multiple means of engagement** — the "why" of learning: varied ways to motivate and sustain interest, connect to relevance, and support [[self-regulated-learning|self-regulation]].
 - **Multiple means of representation** — the "what" of learning: presenting information in varied formats (text, audio, visual, interactive) so all learners can perceive and comprehend it.
 - **Multiple means of action and expression** — the "how" of learning: offering varied ways for learners to demonstrate what they know (writing, speaking, building, performing).
+- **The three means are not realized at the same rate, and the least realized is the hardest to judge.** Six raters scored a two-year postsecondary program for students with an intellectual disability against 26 indicators adapted from the UDL Guidelines. Representation averaged 4.50 of 5 indicators fully met (90.0 percent), against 6.50 of 11 for action and expression (59.1 percent), where 19.7 percent of ratings were flagged and chance-corrected agreement fell to .38 from .78 ([[marino-udl-alignment-intellectual-disability-2026|Marino et al., 2026]]). The lowest-rated indicators were student-driven goal setting, self-monitoring of progress, and support fading. Those ratings measure alignment rather than effect, and all six raters were program insiders, three of them co-authors.
 
 ### UDL in the AI era
 

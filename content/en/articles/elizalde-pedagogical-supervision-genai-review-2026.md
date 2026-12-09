@@ -1,76 +1,81 @@
 ---
-title: "Pedagogical supervision of generative artificial intelligence in higher education: teacher competencies, academic integrity, and self-regulated learning in Latin American evidence"
+title: "Pedagogical supervision of generative artificial intelligence in higher education: teacher competencies, academic integrity, and self-regulated learning in Latin American universities"
 created: "2026-12-03T09:16:00-05:00"
-updated: "2026-12-03T09:16:00-05:00"
+updated: "2026-12-09T12:20:00-05:00"
 type: article
-published: "2026-12-02"
+authors: ["Elizalde Ordoñez, H.", "López Loján, C. V.", "Andino Guamanzara, X. del P.", "Peñafiel Pozo, F. G."]
+published: "2026"
+venue: "Frontiers in Education, 11, 1955869"
+source_url: "https://doi.org/10.3389/feduc.2026.1955869"
+technology: [generative-ai]
+pedagogy: [self-regulated-learning]
+foundations: [academic-integrity, teacher-ai-competency]
+assessment: [assessment, feedback]
+methods: [meta-analysis-systematic-review, qualitative-research]
+institutions: [governance]
+ethics: [ai-use-disclosure]
+level: [higher ed]
+audience: [researchers, faculty developers, administrators]
+research_method: [literature review]
+page_kind: [synthesis]
 sources: ['raw/papers/elizalde-pedagogical-supervision-genai-review-2026.md']
 confidence: medium
 evidence_context: educational
-page_kind: [synthesis]
-research_method: [literature review]
-discipline: [teacher education]
-level: [higher ed]
-audience: [researchers, faculty developers]
-pedagogy: [self-regulated-learning]
-technology: [generative-ai]
-assessment: [assessment]
-institutions: [governance]
-methods: [meta-analysis-systematic-review, qualitative-research]
-ethics: []
-foundations: [academic-integrity, teacher-role]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
-    date: "2026-12-03"
+    date: "2026-12-09"
     agent: hermes-agent
 source_depth: full text
-verified: [citation, numbers]
 ---
 
-> **Synthesis:** Elizalde Ordoñez and colleagues synthesize 49 studies on how [[higher-ed|higher education]] supervises [[generative-ai|generative AI]] in Latin America, organizing the evidence around [[teacher-role|teacher competencies]], [[academic-integrity|academic integrity]] and [[self-regulated-learning|self-regulated learning]]. The reviewed studies are recent and narrow: 87.76% of the articles appeared in 2025 or 2026, and five countries account for 83.67% of the included work. The review finds consistent calls for training in technological, [[pedagogy|pedagogical]], disciplinary, ethical and [[assessment|assessment]] competencies, alongside [[governance|governance]] and process-monitoring proposals, but the underlying studies are heterogeneous and mostly non-randomized. It therefore reports a field's agenda rather than an effect, and it says so plainly: the evidence cannot attribute a general causal benefit to supervision or to the tools it examines.
+> **Synthesis:** Elizalde Ordoñez and colleagues (2026) ask how pedagogical supervision of [[generative-ai|generative AI]] is structured in Latin American universities, and what teacher competencies, integrity mechanisms and self-regulation strategies the literature reports. Their systematic review searched Scopus for 2022–2026 articles and moved from 2,664 records to 49 included studies through year, document-type, language and open-access filters, then synthesized them narratively around three dimensions because designs and outcomes were too heterogeneous for [[meta-analysis-systematic-review|meta-analysis]]. The 49 studies are recent and narrow: 87.76 percent of articles appeared in 2025 or 2026, and Peru (26.53 percent) and Ecuador (20.41 percent) dominate, with five countries accounting for 83.67 percent of assignments. The authors describe supervision as multilevel mediation — planning, permitted uses, verification, process documentation and student responsibility — rather than detection, and they conclude that technological knowledge alone does not produce pedagogically sound integration. For [[academic-integrity]] and [[self-regulated-learning]], the review's contribution is an integrated account of rules, teacher judgment and [[assessment|assessment]] design, with explicit warnings that the evidence supports associations and perceptions, not a regional causal effect.
 
 ## Key Findings
-1. **The literature is very recent and geographically concentrated.** Of 49 included articles, 87.76% were published in 2025-2026; Peru (26.53%), Ecuador (20.41%), Brazil (14.29%), Chile (12.24%) and Colombia (10.20%) supply 83.67% of the included work.
-2. **Most evidence is non-randomized or descriptive.** [[quantitative-research|Quantitative]] non-randomized studies make up 53.06%, descriptive quantitative studies 24.49% and [[qualitative-research|qualitative]] studies 22.45%; no randomized designs appear in the included set.
-3. **Students dominate the samples.** University students, including [[teacher-education|preservice teachers]], are the population in 65.31% of studies, while teachers or teacher-education participants appear in 14.29%.
-4. **Competence demands converge across studies.** The synthesis identifies training needs in technological, pedagogical, disciplinary, ethical and assessment competencies, with repeated proposals for institutional governance and monitoring of the learning process.
-5. **The literature describes changes but cannot attribute them.** Intervention studies report outcomes specific to their own designs and samples, and the authors state that methodological heterogeneity precludes a general causal claim.
-6. **Coverage limits the geography, not only the design.** The authors caution that the 49 studies do not represent Latin American universities as a whole.
 
-## What the review asked
+1. **The review retained 49 of 2,664 records.** Scopus filters for 2022–2026, article type and the three eligible languages left 1,506; the open-access filter left 1,128; 50 full texts were assessed and 49 articles were included.
+2. **The evidence is recent and geographically concentrated.** Of the 49 articles, 87.76 percent were published in 2025 and 2026, Peru accounted for 26.53 percent and Ecuador for 20.41 percent, and Peru, Ecuador, Brazil, Chile and Colombia together accounted for 41 articles (83.67 percent).
+3. **Most studies could not support causal claims.** The preliminary classification comprised 26 quantitative non-randomized studies (53.06 percent), 12 quantitative descriptive studies (24.49 percent) and 11 qualitative studies (22.45 percent), and 29 assignments were described as approximate.
+4. **Students, not teachers, are the main unit of analysis.** University students including preservice teachers made up 32 of the 49 articles (65.31 percent), faculty or teacher-education participants 7 (14.29 percent), and ChatGPT was the named tool in 23 articles (46.94 percent).
+5. **Technological knowledge was the strongest teacher dimension and still insufficient.** In a Colombian sample of 240 teachers, technological knowledge was the most developed TPACK dimension, yet the authors concluded that it does not guarantee pedagogically and ethically appropriate integration.
+6. **Integrity rules are ambiguous in practice.** An analysis of documents from six Brazilian public universities found that "responsible use" concealed different obligations and oversight mechanisms, while a Colombian survey found that 46.7 percent of students had used ChatGPT in assessment, 60.4 percent allowed it to complete parts of assignments, and 7.6 percent had received training.
+7. **Assisted performance did not reliably transfer.** A Mexican comparison found that students who used ChatGPT produced better assisted assignments but that the group using conventional resources performed better on the final examination without technological assistance.
 
-The study is a [[meta-analysis-systematic-review|systematic review]] with narrative synthesis built from Scopus with an open-access filter for 2022-2026. From 2,664 initial records, year and document-type filters left 1,506, the open-access filter left 1,128, 50 full texts were assessed and 49 were included. The authors used this funnel to keep the review reproducible rather than to claim exhaustiveness, and they describe the result as the retrievable evidence rather than the field.
+## How the review defines pedagogical supervision
 
-Three themes organize the synthesis: the competencies teachers need to supervise AI-mediated work, the integrity and governance arrangements that surround it, and the self-regulation and feedback practices that supervision is meant to protect. That structure is itself an argument: supervision is treated as a teaching capability with institutional conditions, not as a compliance check.
+The organizing concept is deliberately broader than policing. Supervision is defined as the decisions, instructional mediation practices and monitoring mechanisms through which teachers plan, authorize, guide, document and assess GenAI use in an educational experience. That includes setting purposes, writing instructions, supporting students during the process, requiring transparency about tool use and judging the reasoning behind a submission. The authors contrast this with technological surveillance and with detection for punitive purposes, and they argue that both are weak substitutes for pedagogical design.
 
-## What the evidence supports
+The definition does analytical work across the three results sections. [[teacher-ai-competency|Teacher competence]] is decomposed into technological, pedagogical, disciplinary, ethical and assessment knowledge, with the added capacity to govern cognitive delegation: deciding which tasks a tool may perform, which processes must remain with the student, and what evidence can establish that learning occurred. Integrity becomes a question of authorship, [[ai-use-disclosure|disclosure]], citation and review procedures rather than a binary of permitted and prohibited tools. [[assessment|Assessment]] becomes the setting where supervision is enacted, through instructions, criteria, drafts, oral defense and verification of sources. Their framing of [[feedback]] and [[process-oriented-assessment|process evidence]] follows from that, although they present the recommendation as an interpretation of the 49 studies rather than a tested intervention.
 
-The competency theme is the best populated. Studies converge on a demand for technological fluency, pedagogical judgment, disciplinary expertise, ethical awareness and assessment literacy, which maps closely onto [[teacher-role|teacher role]] frameworks and onto the [[academic-integrity|integrity]] concerns that motivate supervision in the first place. The governance theme is thinner and more proposal-driven: institutions are urged to write rules, monitor process and train staff, but few studies evaluate whether those arrangements work.
+## What the evidence can and cannot say about effectiveness
 
-The self-regulation theme carries the review's most useful framing for practice. Supervision is presented as [[scaffolding|scaffolding]] that should build students' capacity to plan, monitor and evaluate their own AI-assisted work, with [[feedback|feedback]] as the mechanism. That aim is plausible and widely endorsed; it is not demonstrated by a body of controlled evidence, and the authors do not pretend otherwise.
+Elizalde Ordoñez and colleagues are careful about the inferential limits of their material, and that care is the study's most useful methodological feature. It separates perception-based studies, correlational studies and intervention studies, and refuses to pool them. A Peruvian correlation between academic ChatGPT use and autonomous learning (r = 0.838) is reported as an association, not as evidence that the tool builds autonomy. A Peruvian quasi-experiment with 240 participants reported differences favoring the intervention group in critical-thinking dimensions, but non-random assignment and baseline differences limit causal attribution. An Ecuadorian project-based learning study saw changes in writing and more selective AI use, but had no control group and a short duration.
 
-## Why the claim is an agenda
+The same pattern appears in the negative findings. Greater dependence on AI was negatively related to critical thinking among first-year Peruvian students, and a Chilean comparison found that a group receiving instructional videos outperformed a Copilot-assisted group in initial knowledge gains. The authors read these alongside Zimmerman's account of self-regulation to argue that GenAI can support learning when it accompanies planning, monitoring and self-assessment, and can displace learning when it replaces those operations. That is a plausible mechanism, but the review explicitly states that heterogeneity prevents attributing a general causal effect to supervision or to the tools themselves. Readers looking for an effect size will not find one, and the paper says why.
 
-The methodological profile explains the caution. With no randomized studies and a majority of non-randomized quantitative designs, the reviewed studies can show that supervision is associated with outcomes in particular settings, not that it causes them. The concentration in five countries and in the last two years means the field is still forming, and the narrative synthesis preserves that uncertainty instead of averaging it away.
+## The regional pattern behind the numbers
 
-The practical conclusion is a design recommendation rather than an effect size. Integrating teacher training, institutional rules and process assessment is proposed as a package, with attention to what the available evidence can and cannot support. For a reader deciding what to do, that is honest but thin: the review tells you what the field is trying to build, not what has been shown to work.
+The distribution is not incidental. The studies are concentrated in five countries, and the authors note that Argentina, Bolivia, Cuba, Guatemala, Haiti, Honduras, Nicaragua, Panama, the Dominican Republic, Uruguay and Venezuela do not appear among the country assignments at all. The authors are careful to say that absence from the matrix does not prove absence of research, only that the search and indexing did not surface it. They also flag that the search string did not explicitly include El Salvador, Cuba or Haiti, even though two El Salvador articles appear among the 49, which limits reproducibility and geographical sensitivity.
+
+Within the countries that are represented, the findings point to infrastructure and governance as conditions for supervision rather than background variables. A Salvadoran study found socioeconomic differences in access to devices and premium features, with lower-income students relying on phones and free versions. Institutional analyses in Brazil, Ecuador, Chile and Costa Rica described uneven adoption and fragmented rules. That matters for [[digital-divide]] and [[global-south]] arguments: a policy that mandates a particular kind of AI use without ensuring equivalent conditions can reproduce inequality and undermine the validity of the assessment it is meant to protect.
 
 ## What this means for practice
 
-- **Faculty developers.** Treat AI supervision as a competency set spanning pedagogy, discipline, [[ethics]] and assessment, and train it explicitly rather than assuming it follows from tool familiarity.
-- **Institutional leaders.** Pair any [[educational-policy-ai|AI policy]] with process monitoring and staff capability-building, because the review finds rules proposed far more often than evaluated.
-- **Instructors.** Aim supervision at students' self-regulation: planning, monitoring and judging their own AI-assisted work, with feedback as the lever.
-- **Researchers.** The field needs randomized and quasi-experimental designs and evidence from outside the five countries that dominate the reviewed literature.
+- **Instructors.** Treat supervision as design work: specify permitted uses by activity, require disclosure of assistance, keep drafts and prompt records, and assess the reasoning behind a submission rather than only its surface.
+- **Administrators.** Replace blanket permission or prohibition with [[governance|differentiated rules]], defined responsibilities for students, teachers and authorities, and review and appeal procedures that do not depend on detector outputs.
+- **Educational technology developers.** Build process traceability into assessment tools — version history, disclosure fields and prompt logs — because the review's recommendations assume such evidence exists and is reviewable.
+- **Researchers.** Report design-specific claims, separate perceptions from associations and intervention effects, and extend the evidence base beyond the five countries that dominate the current corpus.
 
 ## Limitations
 
-- Forty-nine included studies, with no randomized designs and heterogeneous measures; no causal synthesis is possible.
-- The included studies are 87.76% from 2025-2026 and concentrated in five Latin American countries, so it does not represent the region.
-- Open-access filtering excluded paywalled work, which may bias the included set toward particular journals and countries.
-- The synthesis is narrative rather than statistical, so thematic emphasis reflects the authors' judgment.
+- The review searched only Scopus, so relevant regional work in other databases, books, theses and gray literature is missing.
+- The open-access filter removed 378 records and may have introduced availability bias, since closed access does not imply lower relevance or quality.
+- Coverage is geographically concentrated, and the authors state that the findings do not represent Latin American universities as a whole.
+- Designs, participants, instruments and outcomes were too heterogeneous for meta-analysis, and participant numbers were not pooled as independent samples.
+- Self-report surveys are susceptible to confounding and social desirability bias, and 29 methodological assignments were described as approximate.
+- Results for 2026 concern a year still in progress, and the search string's subject terms were expressed primarily in English.
 
 ## Citation
 
-Elizalde Ordoñez, H., López Lojan, C. V., Andino Guamanzara, X. del P., & Peñafiel Pozo, F. G. (2026). [*Pedagogical supervision of generative artificial intelligence in higher education: teacher competencies, academic integrity, and self-regulated learning*](https://doi.org/10.3389/feduc.2026.1955869). *Frontiers in Education, 11*.
+Elizalde Ordoñez, H., López Loján, C. V., Andino Guamanzara, X. del P., & Peñafiel Pozo, F. G. (2026). [Pedagogical supervision of generative artificial intelligence in higher education: teacher competencies, academic integrity, and self-regulated learning in Latin American universities](https://doi.org/10.3389/feduc.2026.1955869). Frontiers in Education, 11, 1955869.

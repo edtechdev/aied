@@ -1,9 +1,9 @@
 ---
 title: 認知投降
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 translation_of: "concepts/cognitive-surrender"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -18,7 +18,7 @@ connected_videos: [cognitive-offloading-vs-surrender]
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
-connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -96,6 +96,7 @@ ai_assist:
 ## 設計與教學上如何對抗投降
 
 - **讓查核成為作業，而不是建議。** 要求在諮詢 AI 之前先提出書面初答，並要求學生指出他們在哪些點上推翻了它。這把一個看不見的判斷步驟，變成了可評分的成品。
+- **Cao 的模型把邊界放在停止規則易手之處。**認知委派邊界模型（[[cao-epistemic-delegation-boundary-genai-2026|Cao，2026]]）提出，學習者對問題框定、證據選擇、理據評價與結論收束各自持有獨立的門檻，並把決定性的越界定位在最後兩者的聯合移轉上：只要保留其中任何一個，答案成為停止理由之前就仍有一道內部檢查。該模型提出九項命題與一項四研究計畫，背後並無資料，因此這條邊界是一項待檢驗的規格，而不是一條被觀測到的界線。這為查核作業給出了目標——必須留在學生手上的不是答案，而是授權結束該問題的標準。
 - **獎勵推翻，而不是使用。** 在實驗中，與正確率掛鉤的誘因把卸載推向 37%，卻沒有消除投降；誘因之所以有用，是因為它們讓查核產生後果——這也正是[[brcic-effortless-trap-productive-struggle-2026|「毫不費力陷阱」]]配置規則背後的發現：一個無人看管的助手使學生在無輔助考試中差了約 17%，而一個會扣住答案的重建模型消除了這個傷害。
 - **教辨別，而不只是教不信任。** 因為認知需求與流體智力預測了抵抗，而自陳信任預測了易感，可訓練的目標是在特定任務上分辨好輸出與壞輸出。以預測加回饋的試驗進行的[[metacognitive-training-optimal-cognitive-offloading-2026|校準訓練]]是已完成的原型：一項簡短介入在過度依賴的實驗室模擬中減少了提醒偏誤。
 - **呈現分歧，而不是呈現信心。** 因為取用權即使在錯誤答案上也膨脹了信心，有用的設計動作是提出相互衝突的證據、不確定性或反論的摩擦，讓學習者有東西可評價，而不是有東西可接受。帶有查核提示的[[human-in-the-loop-ai|人在迴路中]]設計，以及[[ai-use-disclosure|揭露要求]]，是其在機構端的對應做法。

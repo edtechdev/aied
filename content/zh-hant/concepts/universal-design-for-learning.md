@@ -1,9 +1,9 @@
 ---
 title: 通用設計學習
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 translation_of: "concepts/universal-design-for-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ audience: [learners]
 level: [special education]
 confidence: high
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -43,6 +43,7 @@ UDL 立足於一個洞見：學習者變異是常態，不是例外。與其設�
 - **多元的投入方式** —— 學習的「為什麼」：以多樣的方式激發動機並維持興趣、連結到相關性，並支持[[self-regulated-learning|自我調節]]。
 - **多元的表徵方式** —— 學習的「什麼」：以多樣格式（文字、音訊、視覺、互動）呈現資訊，讓所有學習者都能感知與理解。
 - **多元的行動與表達方式** —— 學習的「如何」：提供多樣的途徑讓學習者展現自己所知（書寫、口說、動手做、展演）。
+- **三種手段的落實程度並不相同，而落實得最少的那一種最難評判。** 六名評分者依據改編自 UDL 指南的 26 項指標，為一個面向智能障礙學生的兩年制高等教育方案打分。表徵平均在 5 項指標中有 4.50 項完全落實（90.0%），而行動與表達為 11 項中的 6.50 項（59.1%），後者的評分中有 19.7% 被標記，機會校正一致性從 .78 降到 .38（[[marino-udl-alignment-intellectual-disability-2026|Marino 等人，2026]]）。得分最低的指標是學生自主設定目標、自我監控進展與支架淡出。那些評分測量的是對齊程度而非效果，而且六名評分者都是方案內部人員，其中三人是共同作者。
 
 ### AI 時代的 UDL
 

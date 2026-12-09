@@ -2,9 +2,9 @@
 connected_resources: [matt-pocock-skills]
 title: 自我導向學習
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 translation_of: "concepts/self-directed-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -47,6 +47,8 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 - **委派目標選擇不等於支持目標選擇。** 設定目標是學習者的核心行動，而標竿證據顯示模型的做法不同。相對於 175 位人類，GPT-5、Claude Sonnet 4.5 與 Qwen3 32B 在 0.93、0.93 與 0.94 的試驗比例上重新選用了先前的目標，而人類為 0.54 ± 0.18。目標熵為 0.12 至 0.20，人類則為 1.67 ± 0.14，而思維鏈與角色設定提示都無法縮小差距。一個會建議「下一步學什麼」的系統，複製的是比它所替代的學習者更狹窄的搜尋（[[llm-goal-selection-self-directed-learning-2026|Molinaro 等人，2026]]）。
 
 - **不加思索的使用會削弱 SDL。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao 與 Gu（2026）]]顯示，使用 GenAI 而不評估其回傳內容，會在兩個方向上造成傷害：它直接降低了[[undergraduate-education|大學部學生]]的 SDL，也侵蝕了[[self-efficacy|自我效能]]與[[motivation|動機]]（該模型解釋了 SDL 變異的 75.3%；TUGA β = −0.42）。對動機的負向效果在男學生身上較強，對自我效能則在女學生身上較強。這與更廣泛的[[cognitive-offloading|過度依賴]]風險相關。
+
+- **回答與核驗之間的成本落差，被視為那種漂移背後的機制。** Wang（2026）主張，介面讓取得答案幾乎免費，而核驗始終昂貴，並把這項差異命名為互動成本不對稱——在同一任務內比較時間、操作與主觀努力（[[wang-genai-self-directed-learning-hci-2026|Wang（2026）]]）。該論文是一項涵蓋 31 份來源的敘事性回顧，本身沒有資料，並提出三項可證偽的命題：預期核驗成本越高，未經核驗的採用越多；介面內建的出處查找能改善日後無 AI 輔助的表現；評量規則會調節這項選擇。對本頁而言，其後果是侵蝕位於介面與評分規則之中，而不只取決於學習者是否願意核驗。
 
 - **大規模的無引導使用。** 在 136 所德國中學的 4,062 名學生中，以完成任務為導向與以學習為導向的 GenAI 使用在一個學年內雙雙上升（d = 0.35 與 0.33），只有 5% 的學生從未使用這些工具；先備成就較低者在全部六個科目中都預測了後續更多的使用，然而兩種使用形式都未預測後續成就（[[scherer-self-directed-genai-use-secondary-2026|Scherer 等人（2026）]]）。
 

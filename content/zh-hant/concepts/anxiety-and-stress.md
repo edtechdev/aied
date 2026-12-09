@@ -1,9 +1,9 @@
 ---
 title: 焦慮與壓力
 created: "2026-12-09T04:44:03-05:00"
-updated: "2026-12-09T04:44:03-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 translation_of: "concepts/anxiety-and-stress"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 level: [adult learning]
 connected_concepts: [career-development-and-readiness, well-being, remote-proctoring, social-emotional-learning, affective-computing, affective-tutoring, academic-integrity, privacy, student-experience, motivation, self-regulated-learning, ai-literacy, equity-in-ai-education, ethics, teacher-role, assessment, social-norms-ai-use]
-connected_articles: [academic-dishonesty-automated-proctoring-ai-2026, acceptance-ai-english-tools-2026, affective-text-wearable-student-health, ai-anxiety-strategic-regulation-writing-2026, ai-attitude-latent-profiles-career-development-2026, ai-campus-wellbeing-tools, ai-employment-threat-career-anxiety-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-speaking-practice-communicative-readiness-2026, aivaluate-anxiety-assessment-2026, automated-online-exam-proctoring-decade-review-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, chatbots-oral-proficiency-efl-systematic-review, chick-faculty-development-ethical-ai-2026, culturally-aware-student-stress-chatbot-2026, dag-ai-perceptions-career-anxiety-health-2026, duan-ai-anxiety-career-decisions-college-2026, farazouli-navigating-uncertainty-teachers-genai-2026, kim-ai-anxiety-comprehensive-analysis, moral-panic-genai-classroom, mu-ai-competence-ethical-awareness-anxiety-2026, parlant-emotional-micro-interventions-2026, perceived-ai-intelligence-medical-students-mental-health-2026, petricini-ai-literacy-communication-equity-2026, qu-wang-disclose-or-not-genai-2026, school-support-ai-learning-anxiety-control-value-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, tischkau-ai-simulated-patient-formats-2026, ustun-ai-anxiety-job-finding-anxiety-2026, vassallo-ai-guilt-complex-faculty-2026, wang-career-adapt-abilities-ai-anxiety-english-2026, watson-rainie-ai-challenge-faculty-survey-2026, zhao-genai-stress-scale-k12-teachers-2026, liu-ai-anxiety-burnout-music-students-2026]
+connected_articles: [academic-dishonesty-automated-proctoring-ai-2026, acceptance-ai-english-tools-2026, affective-text-wearable-student-health, ai-anxiety-strategic-regulation-writing-2026, ai-attitude-latent-profiles-career-development-2026, ai-campus-wellbeing-tools, ai-employment-threat-career-anxiety-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-speaking-practice-communicative-readiness-2026, aivaluate-anxiety-assessment-2026, automated-online-exam-proctoring-decade-review-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, chatbots-oral-proficiency-efl-systematic-review, chick-faculty-development-ethical-ai-2026, culturally-aware-student-stress-chatbot-2026, dag-ai-perceptions-career-anxiety-health-2026, duan-ai-anxiety-career-decisions-college-2026, farazouli-navigating-uncertainty-teachers-genai-2026, kim-ai-anxiety-comprehensive-analysis, moral-panic-genai-classroom, mu-ai-competence-ethical-awareness-anxiety-2026, parlant-emotional-micro-interventions-2026, perceived-ai-intelligence-medical-students-mental-health-2026, petricini-ai-literacy-communication-equity-2026, qu-wang-disclose-or-not-genai-2026, school-support-ai-learning-anxiety-control-value-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, tischkau-ai-simulated-patient-formats-2026, ustun-ai-anxiety-job-finding-anxiety-2026, vassallo-ai-guilt-complex-faculty-2026, wang-career-adapt-abilities-ai-anxiety-english-2026, watson-rainie-ai-challenge-faculty-survey-2026, zhao-genai-stress-scale-k12-teachers-2026, liu-ai-anxiety-burnout-music-students-2026, liu-ai-delegation-skill-erosion-anxiety-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -57,6 +57,7 @@ AI 所引發的壓力中，最清楚、也研究得最透徹的來源是[[remote
 
 除了監考之外，AI 的使用本身也會產生焦慮——關於被取代、關於自己的工作是否「真的是自己的」、關於能力。關鍵在於，這種焦慮**並非全然負面**：
 - [[ai-anxiety-strategic-regulation-writing-2026|Kim（2026）]]發現**AI 焦慮可以是具生產性的**：較高的 AI 焦慮與查證及修改行為呈正相關（β = .24, p < .01），而評價能力預測了主動的[[student-engagement|投入]]（β = .46, p < .001）。Kim 的四種調節類型（不加批判的依賴 18.7%、選擇性整合 34.6%、評價性轉化 31.8%、策略性拒用 14.9%）顯示，由焦慮驅動的審視可以把學生變成更審慎、更自我調節的[[generative-ai|生成式 AI]]使用者，而不是被動的採用者。這把 AI 焦慮從障礙重新定框為一種可能有用、促使人更仔細審視的訊號。
+- **對技能流失的恐懼相當普遍，且取決於知覺到的能力。** Liu 等人（2026）調查了 266 名中國職業院校外語專業學生，發現 75.2% 的人高於技能流失焦慮量表的中點，同時 86.1% 的人把翻譯委派出去、74.1% 的人把潤飾與修改委派出去（[[liu-ai-delegation-skill-erosion-anxiety-2026|Liu 等人，2026]]）。委派與這種恐懼整體上沒有關聯（β = 0.074）；關聯出現在懷疑自己無輔助能力的學習者身上，在低於均值一個標準差處斜率為 0.314，而在均值附近趨於平坦。該調查是橫斷面的，因此這只是關聯，而且焦慮的學習者也可能改變了自己所委派的內容。
 
 這種重新定框在口說上有其邊界：在 708 位[[multilingual-learning|英語學習者]]中，口說焦慮與意願的關聯在低口說自我效能時為 −0.371，在高自我效能時為 +0.137，而只有 55 位參與者（7.8%）位於 Johnson–Neyman 上界之上（[[ai-speaking-practice-communicative-readiness-2026|Wang & Li（2026）]]）。
 

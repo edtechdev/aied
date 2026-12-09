@@ -1,9 +1,9 @@
 ---
 title: 設計教育
 created: "2026-12-09T04:35:19-05:00"
-updated: "2026-12-09T04:35:19-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 translation_of: "concepts/design-education"
-source_updated: "2026-12-04T09:55:00-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -72,7 +72,7 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 - **流程規準可以讓 AI 驗證成為被評分的對象。** [[human-ai-collaboration-design-education-rubric-2026|Orhon 等人（2026）]] 提出 Merit Report，一套四項規準的評分規準（有紀錄的策展意志 20%、構築轉譯 20%、規則式技術驗證 40%、同儕稽核 20%），評的是學生有紀錄的 AI 驗證流程，而不是成品的打磨程度，並由他們稱為 AI-Validation Knowledge 的[[tpack|TPACK]]延伸所支撐。
 - **兩階段的配分與其自身理據相左。** 一門十週的大學部設計溝通模組，用六週進行佔模組成績 70% 的個人探索，接著用四週進行佔 30% 的團隊整合，每個階段都以一份書面[[reflection|反思]]收尾；48 位學生參與。自陳的圖像生成使用率從第 1 週 74% 的新使用者，變為第 10 週 41% 的固定使用者。沒有測量任何設計技能、專案成績或對照組，因此[[assessment-validity|評量效度]]的問題就在分數落在哪裡：這個架構所圍繞的協作、批判反思階段，只佔較小的一半（[[huang-dual-phase-design-learning-generative-ai-2026|Huang 等人，2026]]）。
 
-- **把文化分析耦合到提示，提升了被評定的品質。** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang 與 Leong（2026）]] 在一門課程中比較 Material–Behavior–Spirit 卡片流程與自由提示；盲評評審給有支持提交的作品高出 0.73 分（七分量表），不過這整套做法並未被拆解。
+- **把文化分析耦合到提示，提升了被評定的品質，但整套做法與來源限制了這項主張。** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang 與 Leong（2026）]]在一門文化創意設計課程中比較 Material–Behavior–Spirit 卡片流程與自由提示；八位盲評評審依十一項規準評定來自 170 位學生的 199 份提交，共 1,082 次評分，有支持提交的作品在七分量表上平均為 4.37，對照為 3.64。0.73 分的差距（CR1 95% CI [0.34, 1.12]）出現在全部十項次要規準上，但該規準表現為單一構面：各規準的相關為 r = .77，一個成分承載了 79.0% 的變異量，因此評審記錄的是整體印象。分配以原班級為單位，且只有 42.9% 的有支持提交能追溯到有紀錄的生成工作階段，因此這支持的是作為整體做法的流程，而未把效果定位在提示耦合上。
 
 ## 生成式 AI 下的工作室與評論
 

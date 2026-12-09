@@ -37,5 +37,8 @@ export const ARTICLE_REDIRECTS: Record<string, string> = {
   // Duplicate ingestion of the same EDM 2026 study as gurung-hybrid-human-ai-tutoring-2026; consolidated 2026-11-09.
   'hybrid-human-ai-tutoring-differentiated': 'gurung-hybrid-human-ai-tutoring-2026',
   // Second ingestion of Reardon's HAIML white paper (v2) as a separate page; merged into the v1-named canonical 2026-11-10.
-  'mcclellan-haiml-metacognitive-learning-2026': 'haiml-human-centered-ai-metacognitive-model-2026',
+  // Second ingestion of the same DOI under a new slug (2026-12-09 batch); the older slug had no inbound links.
+  'dai-perceived-ai-assistant-intelligence-wellbeing-2026': 'dai-perceived-ai-intelligence-wellbeing-2026',
+  'ding-adaptive-learning-engagement-literacy-self-efficacy-2026': 'ding-adaptive-learning-engagement-career-2026',
+  'gao-classroom-climate-ai-literacy-english-2026': 'gao-classroom-climate-ai-literacy-engagement-2026',
 };

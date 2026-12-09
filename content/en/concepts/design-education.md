@@ -1,7 +1,8 @@
 ---
 title: "Design Education"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-12-04T09:55:00-05:00"
+updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -63,7 +64,7 @@ It is also distinct from [[design-thinking|design thinking]], a human-centered [
 - **A process rubric can make AI verification the graded object.** [[human-ai-collaboration-design-education-rubric-2026|Orhon et al. (2026)]] propose the Merit Report, a four-criterion rubric (documented curatorial will 20%, tectonic translation 20%, rule-based technical validation 40%, peer audit 20%) that grades a student's documented AI-verification process rather than the artifact's polish, underwritten by a [[tpack|TPACK]] extension they call AI-Validation Knowledge.
 - **A two-phase sequence weights its phases against its own rationale.** One ten-week undergraduate design communication module spent six weeks on individual exploration worth 70% of the module mark, then four weeks on team integration worth 30%, closing each phase with a written [[reflection|reflection]]; 48 students took part. Self-reported image-generation use moved from 74% new users at week 1 to 41% regular users at week 10. No design skill, project grade, or comparison group was measured, so the [[assessment-validity|assessment validity]] question is where the marks sit: the collaborative, critically reflective phase the framework is built around is the minor half ([[huang-dual-phase-design-learning-generative-ai-2026|Huang et al., 2026]]).
 
-- **Coupling cultural analysis to the prompt raised judged quality.** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang and Leong (2026)]] compared a Material–Behavior–Spirit card workflow with free-form prompting in one course; blinded judges rated supported submissions 0.73 points higher on a seven-point scale, though the package was not decomposed.
+- **Coupling cultural analysis to the prompt raised judged quality, but the package and the provenance limit the claim.** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang and Leong (2026)]] compared a Material–Behavior–Spirit card workflow with free-form prompting in one cultural-creative design course; eight blinded judges rated 199 submissions from 170 students on eleven criteria, 1,082 ratings in all, and supported work averaged 4.37 against 3.64 on a seven-point scale. The 0.73-point gap (CR1 95% CI [0.34, 1.12]) ran across all ten secondary criteria, but the rubric behaved as one dimension: criteria correlated at r = .77 and one component carried 79.0 percent of the variance, so judges registered an overall impression. Allocation was by intact class, and only 42.9 percent of supported submissions could be traced to a documented generation session, so this supports the workflow as a package without locating the effect in prompt coupling.
 
 ## The studio and the critique under generative AI
 

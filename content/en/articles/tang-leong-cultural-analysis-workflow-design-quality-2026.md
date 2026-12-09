@@ -1,77 +1,80 @@
 ---
 title: "AI-supported cultural-analysis workflows and expert-rated student design quality: a classroom comparison"
 created: "2026-12-04T09:13:27-05:00"
-updated: "2026-12-04T09:28:00-05:00"
+updated: "2026-12-09T12:20:00-05:00"
 type: article
+authors: ["Tang, Y.", "Leong, W. Y."]
 published: "2026"
+venue: "Frontiers in Education, 11, 2037549"
+source_url: "https://doi.org/10.3389/feduc.2026.2037549"
+technology: [generative-ai, prompt-engineering]
+pedagogy: [scaffolding, creativity]
+foundations: [design-thinking, learning-design]
+assessment: [rubrics, educational-measurement]
+methods: [quantitative-research]
+level: [undergraduate]
+discipline: [design education]
+audience: [instructors, researchers, curriculum designers]
+research_method: [quasi-experiment]
+page_kind: [evaluation]
 sources: ['raw/papers/tang-leong-cultural-analysis-workflow-design-quality-2026.md']
 confidence: medium
 evidence_context: educational
-page_kind: [evaluation]
-research_method: [quasi-experiment]
-discipline: [design education]
-level: [undergraduate, higher ed]
-audience: [instructors, instructional designers, researchers]
-pedagogy: [scaffolding, creativity]
-technology: [generative-ai]
-assessment: [assessment, evaluative-judgment]
-methods: [quantitative-research]
-institutions: []
-ethics: []
-foundations: []
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
-    date: "2026-12-04"
+    date: "2026-12-09"
     agent: hermes-agent
 source_depth: full text
-verified: [citation, numbers]
 ---
 
-> **Synthesis:** Tang and Leong compared two versions of a text-to-image design workflow in an undergraduate cultural-creative design course in southern China. Classes using a structured Material–Behavior–Spirit workflow, which records cultural analysis in cards that can feed image-generation requests, submitted work that eight blinded judges rated 0.73 points higher on a seven-point scale than work from classes using a basic workflow on the same platform (4.37 versus 3.64; 95% CI 0.34 to 1.12). The difference held across all ten secondary criteria and widened to 0.98 points across every rated submission, but intact classes, retrospective allocation, and uneven image provenance mean the study supports the [[scaffolding|scaffolded]] package as a whole rather than any single component.
+> **Synthesis:** Tang and Leong (2026) compare two ways of teaching an undergraduate [[design-education|cultural-creative design course]] on the same platform and image-model family. In the supported workflow, students analyzed a cultural object with Material–Behavior–Spirit cards, could assemble card text into an [[generative-ai|image-generation request]], and followed a stage tracker, a dialogue mentor and a reflection sequence. In the basic workflow they kept free-form notes and wrote their own requests, which a general-purpose agent rewrote and expanded. Eight judges rated 199 submissions from 170 students blind to condition on an eleven-criterion rubric, producing 1,082 ratings; the primary analytic sample was 119 submissions from 106 students whose images were all traceable to documented generation sessions. Overall quality averaged 4.37 in the supported condition and 3.64 in the basic condition on a seven-point scale, a difference of 0.73 points on the rating scale, with a confidence interval clear of zero, or 0.98 points across all rated work. The design is a quasi-experiment with intact classes, so the result is an association rather than a causal claim.
 
 ## Key Findings
 
-1. **The structured workflow was rated higher.** In the fully linked sample of 106 students and 119 submissions, overall quality averaged 4.37 in the supported condition and 3.64 in the basic condition, a 0.73-point difference on the seven-point scale.
-2. **The difference was not confined to one criterion.** All ten secondary criteria moved in the same direction, by 0.60 to 0.87 points, including intangible cultural meaning and visual-formal quality.
-3. **The full rated set showed a larger gap.** Across 170 students and 199 submissions, supported work averaged 4.59 and basic work 3.61, a difference of 0.98 points.
-4. **Judges rated a single common factor.** The eleven criteria correlated at r = .77 on average, Cronbach's alpha was .97, and the first principal component explained 79.0% of rating variance, so criterion-level differences are not independent evidence.
-5. **Provenance was uneven between conditions.** Every image could be traced to a documented generation session in 42 of 98 supported submissions (42.9%) but 77 of 101 basic submissions (76.2%), a difference the authors analyze rather than dismiss.
+1. **The supported workflow was rated higher on overall quality.** In the fully linked sample, means were 4.37 (SD 0.65) and 3.64 (SD 0.66), a difference of 0.73 points (CR1 95 percent interval 0.34 to 1.12); across all 199 rated submissions the difference was 0.98 points (0.53 to 1.42).
+2. **The difference ran across the whole rubric.** All ten secondary criteria favored the supported workflow, by 0.60 to 0.87 points in the fully linked sample (BH q < .05) and by 0.84 to 1.17 points across all rated work (BH q < .01).
+3. **No criterion group gained disproportionately.** The exploratory composites differed by 0.78 points for intangible cultural meaning, 0.79 for concrete cultural content and 0.64 for visual-formal quality, and the intangible-minus-concrete gap was 0.00 points [−0.17, 0.16].
+4. **The top-up comparison was imprecise.** Among top-up visual-communication-design classes the fully linked difference was 0.77 points (CR1 95 percent interval −0.24 to 1.78); restricting to visual-communication-design students gave 0.84 (0.06 to 1.62) under CR1, but the CR2 interval included zero (−0.50 to 2.19).
+5. **Traceability differed sharply by condition.** Every image was linked to a documented generation session in 42 of 98 supported submissions (42.9 percent) and 77 of 101 basic submissions (76.2 percent), and unlinked supported submissions were rated higher than linked ones (4.73 versus 4.29).
+6. **Students used the two interfaces very differently.** Exported MBS completeness averaged 77.9 percent for supported users and 1.7 percent for basic users, and supported users logged 202 versus 63 minutes of canvas editing (difference 139.00 min, CR1 95 percent interval 0.90 to 277.11).
+7. **Perceived outcomes were similar even though judged quality was not.** Second-questionnaire means were 5.32 versus 4.91 for satisfaction, 5.48 versus 5.30 for perceived cultural translation depth, and 5.54 versus 5.53 for [[creativity|creative agency]], with only creative agency meeting the equivalence criterion.
 
-## What the supported workflow added
+## What the comparison can and cannot attribute to the workflow
 
-The platform, the MBS Cultural Analytics Assistant, gave both conditions the same canvas, image models, and dialogue mentor. The supported condition added three card types for material, behavior, and spirit analysis; a deterministic function that assembled card text into an editable generation request; a stage tracker organizing work as decode, translate, and realize; and a [[reflection]] sequence asking students to judge whether an image carried the intended spirit and to revise it.
+The [[learning-design|intervention]] was a package, and no component can be isolated. [[prompt-engineering|Prompt coupling]] — the reuse of recorded cultural analysis as generation text — is the most theoretically interesting candidate, but the logs give it limited support. Card wording appeared in 17.4 percent of supported generation requests, and only 13 of 932 supported session records (1.4 percent) combined earlier card wording with a strict traceable path to a rated image. Other components could carry the difference: the [[scaffolding|stage tracker]], the [[reflection|reflection sequence]], heavier use of the [[student-ai-interaction|dialogue mentor]], the structured generation specification that quoted student text and added fixed constraints, and different request processing by the general-purpose agent in the basic condition.
 
-That combination is best understood as [[scaffolding]] built around disciplinary representation. Students in the basic condition wrote free-form requests that a general-purpose agent rewrote and expanded, which could add scene and cultural detail but also detached the request from the student's analysis. The supported pipeline quoted card text verbatim and added fixed technical constraints, keeping the analysis and the prompt in the same representation.
+Image-model version is a second confound. Version 5.0 accounted for 95 percent of the average basic student's generation sessions but 44 percent of the average supported student's sessions, and across the 1,482 requests for 90 percent of basic and 46 percent of supported requests. Restricting to model 5.0 left a positive point estimate of 0.75 points in the fully linked sample, but its uncertainty depended on the inference method (Webb p = .070, CR2 p = .137). The authors also note that allocation was reconstructed from the instructor's retrospective account, with no contemporaneous record of the class lottery, so they analyze the study as a comparison of nonequivalent intact groups.
 
-## How the work was judged
+## Why the rating difference is one impression rather than a profile
 
-Eight judges rated 199 submissions on an eleven-criterion [[rubrics|rubric]], seeing image series and titles but not condition labels, student names, or written interpretations. They produced 1,082 valid ratings. The strong common factor means the rubrics behaved more like a global quality judgment than like eleven separable skills, and the authors report composite differences for intangible cultural meaning (0.78), concrete cultural content (0.79), and visual-formal quality (0.64) to show where the shift sat.
+The [[rubrics|rubric]] behaved as a single dimension. Across 1,055 individual ratings carrying all eleven criteria, criteria correlated at r = .77 on average, Cronbach's alpha was 0.97, and the first principal component explained 79.0 percent of the variance; for student means the average correlation was .88 and the first component explained 89.5 percent. The structure was similar within each condition, so the common factor is not an artifact of the condition difference. The authors read the result as a change in the overall impression the series made on judges, not in a narrow band of cultural criteria.
 
-The rating design has an important check: each of the four supported class means exceeded each of the three basic class means, and the observed unit-level difference was the largest of the 35 possible assignments of four units to the supported condition (p = 1/35 = .029). That is a small-unit permutation argument, not a substitute for random assignment, but it makes a chance ordering less plausible.
+Reliability data and visible cues qualify that interpretation. Single-rating agreement on overall quality was low (ICC(2,1) = .335), the six-judge mean reached ICC(2,6) = .75, and the projected agreement for the mean of 5.44 ratings was .73. Judge-specific differences on identical works ranged from 0.14 to 1.77 points, and the spread of those differences was larger than under any other assignment of unit labels. Judges did not see condition labels, names or written interpretations, but they did see student-entered titles, and supported images were more often in portrait format (75.2 percent versus 46.7 percent). The rubric also shares vocabulary with the MBS scaffold, which the authors name as a halo risk rather than dismiss.
 
-## Why allocation and provenance limit the claim
+## What the provenance audit reveals about AI-assisted studio work
 
-Classes were allocated by a lottery the instructor described retrospectively, on 6 November 2026, after ratings had been collected; no contemporaneous record of the draw existed, so the authors analyze the study as a quasi-experiment with nonequivalent intact groups. Prior grades were unavailable in a form that could be linked to individual students, so the comparison is unadjusted for [[learning-gains|prior achievement]].
+The provenance audit is the design's most transferable element. An image counted as linked only when the rated resource matched, exactly and for the same student, the output of an artwork record created no later than the submission, and that record named an eligible generation session with the same owner and canvas. The result was that fewer than half of supported submissions could be traced image by image, against about three quarters of basic submissions. Of the 164 unlinked images, 163 matched no earlier artwork record of the same student, and most had storage paths of the kind used for ordinary file uploads; the records cannot show whether they were platform outputs saved and re-uploaded, images made with other tools, or edited versions.
 
-The provenance gap is a second threat. Fully linked submissions were a minority in both conditions and a much smaller share of supported work, so the primary sample is selected on whether images could be traced. Sensitivity checks kept point estimates positive, but among top-up visual-communication-design students the fully linked difference was 0.77 points with an interval spanning zero (95% CI −0.24 to 1.78), and inference varied by the clustering method used.
+For rubrics and [[assessment|studio assessment]], this is a warning about what judges are actually rating. In the supported condition, unlinked submissions scored higher than linked ones, so the all-rated difference may include work produced or edited outside the documented sessions. The authors therefore treat the fully linked comparison as primary and report a trimming range of 0.22 to 1.25 points to show how far that estimate could move if linkage were selective with respect to quality. An [[edtech-platform|assessment platform]] that records each submitted image's origin would let assessors know what kind of work they are judging, a modest requirement with direct consequences for [[educational-measurement]].
 
 ## What this means for practice
 
-- **Design instructors.** Require students to record their cultural analysis before generating images, and let that record feed the prompt, so the thinking is not re-encoded loosely at the generation step.
-- **Instructional designers.** Treat provenance as part of the assignment: ask students to keep a traceable generation history, both for assessment and for their own revision work.
-- **Program leaders.** Judge such workflows by the quality of submitted work, not by how polished individual images look, since the two conditions differed on judged quality while both used generative models.
-- **Researchers.** Randomize allocation prospectively, hold the task constant, and strip titles from the rating display; the present design cannot separate prompt coupling from the other workflow components.
+- **Instructors.** Ask students to document the practice and meaning behind an object, not only its visible features, and require the analysis, the request text and the image to be kept together so the contribution of the tool is visible.
+- **Curriculum designers.** Pilot the supported workflow as a package; the study did not identify which component produced the difference.
+- **Educational technology developers.** Preserve provenance: log generation sessions, keep the model-directed text alongside the student's request, and expose both to instructors at submission.
+separate workflow effects from model-version effects, and record allocation prospectively if causal language is intended.
 
 ## Limitations
 
-- One course, one cultural theme, and supported classes all in visual-communication design; replication across briefs and disciplines is untested.
-- Allocation was reported retrospectively and could not be verified, so the comparison is quasi-experimental and unadjusted for prior achievement.
-- The primary sample retained only submissions whose images could all be traced, and linkage rates differed sharply by condition (42.9% versus 76.2%).
-- Judges saw submission titles and were not asked to guess the condition, leaving room for title-driven impressions.
-- No task without the platform was administered, so the study cannot show whether students carried the workflow's choices into independent design work.
+- The study covered one course and one cultural theme, and all supported classes studied visual-communication design.
+- Allocation was reported retrospectively, with no contemporaneous record of the draw, so departures cannot be ruled out.
+- The primary sample depends on which images could be traced, and linkage rates varied widely between units (23.8 to 67.9 percent among supported units).
+- Prior grades could not be linked to individual students, so the comparison cannot show how much of the difference predated the course.
+- Judges saw titles and were not asked to guess conditions, and the image-model versions used differed between conditions.
+- Submission rates differed (68.3 percent supported, 82.1 percent basic), and assigning extreme scores to non-submitters moved the estimate from 0.22 points to −0.77.
 
 ## Citation
 
-Tang, Y., & Leong, W. Y. (2026). [*AI-supported cultural-analysis workflows and expert-rated student design quality: a classroom comparison*](https://doi.org/10.3389/feduc.2026.2037549). Frontiers in Education, 11, 2037549.
+Tang, Y., & Leong, W. Y. (2026). [AI-supported cultural-analysis workflows and expert-rated student design quality: a classroom comparison](https://doi.org/10.3389/feduc.2026.2037549). Frontiers in Education, 11, 2037549.

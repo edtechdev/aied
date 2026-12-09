@@ -1,9 +1,9 @@
 ---
 title: 科技採用模式
 created: "2026-12-09T04:44:03-05:00"
-updated: "2026-12-09T04:44:03-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 translation_of: "concepts/technology-acceptance-model"
-source_updated: "2026-12-08T04:55:00-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
@@ -14,7 +14,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -75,6 +75,7 @@ TOE 將採用置於科技、組織與環境脈絡的形塑之下——是研究�
 - **與期望中介並列的一條知識中介：** [[isbulan-ai-self-efficacy-acceptance-literacy-2026|İşbulan 等人（2026）]]在土耳其 622 位大學部學生中，把[[ai-literacy|AI 素養]]置於[[self-efficacy|AI 自我效能]]與接受之間。間接路徑顯著（B = 0.15，95% CI [0.12, 0.19]），並保留了一條直接路徑（B = 0.43，R² = 0.29）；接受也與[[anxiety-and-stress|AI 焦慮]]呈微弱負相關（B = -0.34，R² = 0.05）。下文關於[[trust-calibration|過度信任]]的研究是把信心導經績效期望，這項研究則是導經學生對這項科技的所知。
 - **心理相關因素：** [[acceptance-ai-english-tools-2026|Wu 等人]]延伸 TAM，將動機、[[self-efficacy|自我效能]]、焦慮與風險知覺連結到對 AI 輔助英語學習的接受。
 - **[[regulation|調節]]能力的批評：** [[ai-anxiety-strategic-regulation-writing-2026|Kim]]主張，以採用為中心的 TAM 模式把使用當成一個穩定的決定，然而有效的 AI 使用是持續判斷、修正與選擇性採用的過程——從而把[[ai-literacy|AI 素養]]重新框定為調節能力與[[critical-thinking|批判性思考]]，而不是接受。
+- **採用之後，接受序列可以反向運行，但結果仍然是知覺性的。** 在一項對 467 名工程大學生的橫斷面調查中，以共變異數結構方程模型分析，[[de-la-cruz-ai-adoption-supported-learning-2026|De La Cruz Mendoza 等人，2026]] 發現既有的 AI 使用與知覺有用性相關（0.935），有用性與投入相關（0.521），投入與知覺學業表現相關（0.257），序列間接關聯為 0.093。使用頻率與知覺表現的總關聯最大（0.558），而被解釋的 91.7% 變異量，是一個同一場次一次性收集的三題自評的變異量。0.935 這條路徑也是論文自己提出的警告：異質—同質特質比（HTMT）為 0.908，意味著這兩個構念幾乎無法區分，因此該模型讀起來是評價如何圍繞學生已在使用的工具彼此聚合，而不是使用為成就帶來了什麼。
 
 把[[tpack|TPACK]]家族的能力與計畫行為理論等信念架構並列為平行預測因子，會招致構念重疊，並讓能力、態度與控制的因果次序懸而未決；能力—決策模式則改將 AI-TPACK 能力置於態度與知覺行為控制的上游（[[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]）。
 

@@ -1,9 +1,9 @@
 ---
 title: 適性學習
 created: "2026-12-09T04:58:19-05:00"
-updated: "2026-12-09T04:58:19-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 translation_of: "concepts/adaptive-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -16,7 +16,7 @@ pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 connected_concepts: [online-teaching-and-learning, knowledge-tracing, personalized-learning, intelligent-tutoring, student-modeling, scaffolding, cognitive-diagnosis, llm, learning-analytics, higher-ed, k-12, formative-assessment, behaviorism, ai-technologies, recommender-systems-and-learning-paths]
-connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffold-collaborative-problem-solving-2026, adaptive-pretesting-retention, adaptive-scaffolding-cognitive-engagement-its, ai-enhanced-pbl-chatgpt-scaffolding-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-student-engagement-online-learning-review-2025, alsheikh-mapping-ai-integration-higher-education-2026, an-goel-self-directed-modeling-2026, ayasrah-adaptive-assessment-conceptual-mastery-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, bin-bakheet-adaptive-ai-stem-deep-learning-2026, burneo-can-edtech-close-learning-gaps-2026, chudziak-ai-math-tutoring-platform, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, colearn-agentic-tutor-co-learning-loop-2026, configuration-aware-diagnostic-adaptive-scaffolding-2026, context-based-ai-secondary-chemistry-2026, deceptive-overgeneralization-adaptive-learning-2026, graph-its-adaptive-algorithms-2026, khalifeh-redefining-personalized-learning-ai-2026, making-ai-tutoring-productive-mastery-math-2026, mars-momentum-aware-adaptive-rating-assessment-2026, mejeh-fromm-srl-adaptive-learning-feedback-2026, riedmann-reinforcement-learning-education-review-2026, simon-student-engagement-adaptive-learning-2026, stanford-evidence-base-ai-k12-2026, turano-ai-tutoring-not-a-monolith-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, zerkouk-comprehensive-review-its-2025, zhao-deeptutor-agentic-personalized-tutoring-2026, ma-ai-cal-rct-rural-china-2026]
+connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffold-collaborative-problem-solving-2026, adaptive-pretesting-retention, adaptive-scaffolding-cognitive-engagement-its, ai-enhanced-pbl-chatgpt-scaffolding-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-student-engagement-online-learning-review-2025, alsheikh-mapping-ai-integration-higher-education-2026, an-goel-self-directed-modeling-2026, ayasrah-adaptive-assessment-conceptual-mastery-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, bin-bakheet-adaptive-ai-stem-deep-learning-2026, burneo-can-edtech-close-learning-gaps-2026, chudziak-ai-math-tutoring-platform, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, colearn-agentic-tutor-co-learning-loop-2026, configuration-aware-diagnostic-adaptive-scaffolding-2026, context-based-ai-secondary-chemistry-2026, deceptive-overgeneralization-adaptive-learning-2026, graph-its-adaptive-algorithms-2026, khalifeh-redefining-personalized-learning-ai-2026, making-ai-tutoring-productive-mastery-math-2026, mars-momentum-aware-adaptive-rating-assessment-2026, mejeh-fromm-srl-adaptive-learning-feedback-2026, riedmann-reinforcement-learning-education-review-2026, simon-student-engagement-adaptive-learning-2026, stanford-evidence-base-ai-k12-2026, turano-ai-tutoring-not-a-monolith-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, zerkouk-comprehensive-review-its-2025, zhao-deeptutor-agentic-personalized-tutoring-2026, ma-ai-cal-rct-rural-china-2026, ding-adaptive-learning-engagement-career-2026, ulloa-zamora-pi-imi-adaptive-assessment-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -59,6 +59,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 
 一份依 PRISMA 指引、涵蓋 44 項研究的回顧發現，投入文獻偏向[[student-engagement|行為投入]]，在能動性投入上最為單薄，並報告了新奇效應——在針對 ALEKS 與 W-Pal 的縱貫研究中，一旦工具的新奇感消退，投入便隨時間下降（[[simon-student-engagement-adaptive-learning-2026|Simon、Zeng & Fryer（2026）]]）。
 
+- **投入量追蹤了增益，但這個設計無法說明箭頭指向哪一邊。** Ding（2026）對 312 名高中學生進行了一項為期八週的單組前後測研究，學生每週三次、每次 30 分鐘，在監督下使用一個 AI 適性素養平台。素養從 68.4 升至 76.9，[[self-efficacy|學業自我效能]]從 4.43 升至 5.15，職業選擇信心從 3.38 升至 3.76。平台記錄的投入與素養增益相關，β = 0.53；在納入共變項後，與自我效能為 0.37、與職業信心為 0.43，但由於沒有對照組、平行版本也未做等值化，這些只是關聯而非效果（[[ding-adaptive-learning-engagement-career-2026|Ding，2026]]）。這個複合指標計算的是活躍時間與完成的任務數，而不是學生有多專注地學習；論文延伸之處在於把動機與職業構念視為適性練習的結果，而不只是學業成就。
+
 ## AI 時代：以 LLM 為基礎的適性調整及其風險
 
 [[generative-ai|生成式 AI]]擴大了適性系統的能力範圍——對話式[[agentic-ai|代理式]]家教、以[[rag|RAG]] 為基礎的內容，以及由[[llm|LLM]] 驅動的[[intelligent-tutoring|教學]]，不只調整題目難度，也調整語言與解釋風格（例如 [[learnmate2-llm-adaptive-learning|LearnMate-2]]、[[deeptutor]]、[[chudziak-ai-math-tutoring-platform|多代理適性家教]]）。然而，以 LLM 為基礎的適性也帶來新的風險：少了可靠的[[student-modeling|學生模型]]，適性可能建立在淺薄的訊號上；過度適性會削減學生所需的生產性掙扎（見[[desirable-difficulties|合意困難]]、[[cognitive-offloading|認知卸載]]）；而如何在個人化與保住學習者的[[agency|能動性]]之間取得平衡，仍是未定的設計問題（見[[agentic-ai|代理式 AI]]）。還有一種由學習者主動要求的適性變體，完全不需要任何[[student-modeling|學生模型]]。在 Sidorkin（2026）的研究所課程裡，閱讀材料只在學生提出追問、要求重新框定、深化、簡化或在地化時才調整；而以理解為導向的請求，穩定地產生更密集的[[scaffolding|鷹架]]（定義性標記是基線文本的 3.4 到 8.7 倍）。要求每份閱讀至少三個追問，把材料變成了一場互動。但這也把適性的負擔轉移到學習者身上：在這裡，唯有學生知道該要求什麼，適性才會發生。
@@ -80,6 +82,7 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 - **以答對為基礎的適性可能太早停止練習。** [[deceptive-overgeneralization-adaptive-learning-2026|An、McLaren 與 Stamper（2026）]]發現，從答對與否推論精熟的適性系統，有在學習者遇到「該收手」的情境之前就終止練習的風險——使欺瞞性過度類化無法被偵測。他們建議在精熟停止規則觸發之前，加入「不要行動」的偵測任務，讓適性檢驗的是條件式理解（知道何時該保留行動），而不只是答對。
 
 - **精熟連勝不等於持久的學習。** 在一項 6,000 名學生的國中現場實驗中，一套 AI 支援的「連續答對三次」精熟規則，把平台定義的達成度提高了約 28.7 個百分點，卻沒有改善一週後的延宕測驗；因此精熟指標需要以延宕學習來驗證，而不能取而代之（[[making-ai-tutoring-productive-mastery-math-2026|Oreopoulos 等人（2026）]]）。
+- **由後測計算出來的指數，測的就是後測。** Ulloa-Zamora 等人（2026）提出 Pi–IMI，一套用於評估 AI 支持之適性環境的六項標準評分規準，並把其算術應用於哥倫比亞一個線上碩士課程的 185 筆紀錄。複合 IMI 與它所依據的後測相關為 0.9197 與 0.9504，而在 44 種權重配置下，適性組的均值只在 0.307948 與 0.315847 之間變動。作者明確指出，這次應用沒有檢驗任何東西：兩個條件使用了不同且未做等值化的題庫，基線差距約為 44 分，而專家審查涵蓋的是學生從未作答的 24 條知覺陳述（[[ulloa-zamora-pi-imi-adaptive-assessment-2026|Ulloa-Zamora 等人，2026]]）。這篇論文的貢獻在於一份權重明確、可複現的規格，外加一次示範：由學習量數建構的複合指標不能充當獨立的[[assessment-validity|效度]]證據。
 - **要調整的是認知投入的*型態*，而不只是難度。** [[adaptive-scaffolding-cognitive-engagement-its|Tithi 等人（2026）]]發現，BKT 與深度 RL 策略分別指派引導式（主動）或含錯（建構式）[[worked-examples|範例]]，兩者都優於隨機指派（在 113 名學生的邏輯家教中，後測 72.3 與 72.5 對 65.7），其中 BKT 對低[[prior-knowledge|先備知識]]學生最有效，DRL 則對高先備知識學生最有效。
 
 - **更多回饋不等於更好的回饋。** 在一門為期八週、有 194 名學生的適性隨機過程課程中，指導式、資訊式與轉化式回饋被採用的情況各不相同，而轉化式回饋與認知超載相關，而非與更好的調節相關——適性必須配合學習者所處的階段與需求，而不是把回饋密度最大化（[[mejeh-fromm-srl-adaptive-learning-feedback-2026|Mejeh & Fromm（2026）]]）。

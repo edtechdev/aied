@@ -1,14 +1,15 @@
 ---
 title: Game-Based Learning
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-06T08:55:00-05:00"
+updated: "2026-12-09T12:45:00-05:00"
+source_updated: "2026-12-09T12:40:00-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -45,6 +46,8 @@ GBL is grounded in [[motivation|motivation]], [[student-engagement|student engag
 - **Split the AI into a dialogue coach and a difficulty engine.** An AI-enhanced Roblox environment for upper-secondary computational thinking paired a GPT-4 non-player character, capped at two to three sentences and barred from giving answers, with a rule-based engine that set difficulty from time-to-solution and error rate ([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat, Junruang & Kanjug, 2026]]).
 
 - **Escape rooms with an in-game chatbot.** A two-month build produced a browser-based 3D escape room for K-12 cybersecurity, with a GPT-4o panel embedded as a robot students can question; teachers joined the second iteration and closed a shortcut in the puzzle chain ([[na-yang-escape-room-cybersecurity-2026|Na & Yang (2026)]]).
+
+- **The standard, not the game, can be the generative unit.** Ashley (2026) proposes the Standards-to-Simulation framework: Perplexity AI ingests a state certification preparation manual and emits draft items tagged to competencies and depth-of-knowledge levels, Gemini Notebook rebuilds the validated set as study notes, two-voice podcasts and video scripts, and the assets are exported into Kahoot, Genially or a mixed-reality scenario ([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]]). The claim is about production rather than play — faculty time moves from authoring items to validating them, with each item kept traceable to a licensure blueprint. It is a conceptual framework with no cohort and no outcome measure, so it says nothing about whether the resulting games teach better than a static review manual.
 
 A guessing round can teach what writing a prompt alone does not. [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo and Driscoll (2026)]] built PicPrompt, in which one player writes a prompt that a text-to-image model renders and the rest of the table guesses the original prompt before voting on the closest attempt, and ran it with 22 students across grades 2 to 9 at an informal learning site. Writing a prompt and seeing the image teaches cause and effect, but guessing someone else's prompt from the image is where a viewer's reading turns out not to be the writer's intention, which is what makes word choice and specificity matter. Self-rated prompt-writing knowledge moved from 2.23 to 2.73 on a four-point scale (p = .118, d = 0.35), and the share who had never written a prompt fell from 8 of 22 to 1.
 

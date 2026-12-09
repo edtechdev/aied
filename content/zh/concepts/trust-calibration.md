@@ -1,7 +1,7 @@
 ---
 title: 信任校准
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
-connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026]
+connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, dai-perceived-ai-intelligence-wellbeing-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-trust-profiles-thesis-writing-anxiety-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026]
 ---
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
@@ -73,6 +73,8 @@ connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review
 
 [[du-yuan-epistemic-dependence-2026|Du 与 Yuan（2026）]] 用六个诊断标准——可争辩性、可恢复性、可迁移性、可追溯性、分布式责任与认识多元性——把*生产性依赖*与*有害依赖*区分开来，并把工具性协助（帮助产出输出）与承载判断的协助（提供据以评判输出的标准）区分开来，后者正是依赖变得具有教育后果的地方。
 
+- **信任信念与依赖意愿分离为不同画像，而错配承担了代价。** 一项对 502 名撰写毕业论文的高年级学生的潜在剖面分析得出三组：53.0% 愿意依赖 GenAI，但对其质量的信念仅处于中等水平；28.1% 持有强信念，但意图仅处于中等水平（[[wang-trust-profiles-thesis-writing-anxiety-2026|Wang 等，2026]]）。写作焦虑在各画像间从 2.636 升至 2.931 再升至 3.237，在高信念组最高，而认知参与承载了低信任对比的 35.49%，行为参与则没有承载任何部分。该设计是横断面的，但这些画像排除了用单一信任分数来读出校准的可能：哪一项信念高，与它有多高同样重要。
+
 - **学生可能把同伴智能体刻意的可错性读成故障。** 在 Copa 研究中，学生被告知该智能体可能出错，并被要求评估它的建议。当某条建议使他们的模型变差时，有几位学生断定智能体给出了错误信息，转而采用试错法，而不是重新审视推理。因此，一种通过扣住答案来保护认识能动性的设计，假定了这些学生在研究中尚不具备的校准技能，这对同伴智能体设计的约束强于对辅导智能体的约束（[[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn 等，2025]]）。
 
 - **校准需要的是核查，而非接触。** [[trust-ai-assistants-consistently-wrong-2026|Jones 等（2026）]]发现，一个在先前的每一次对话中都答错的模型，在没有反馈时仍说服了 48% 的参与者，而一旦反馈出现，对始终准确的模型的依赖为 21%。
@@ -86,6 +88,7 @@ connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review
 AI 自身的概率输出也能教会这项技能。在 300 名新手判断图像的任务中，一个所显示的概率与其自身准确率校准很差的模型，改善了人类后续的校准（从 .063 到 .041），而重新校准后的显示与仅给类别则没有改变任何东西（[[hegeman-miscalibrated-ai-human-calibration-2026|Hegeman et al.，2026]]）。
 
 - **理由可以吸收矛盾的刺痛，却不使信任更校准。** 在四项情境实验中（N = 859），一条与体育教育者判断相冲突的 AI 推荐，把机器信任从 5.42 降到 4.31（d = 1.061）；提供理由把这一惩罚从 -0.811 缩小到 -0.182，尽管建议的准确率从未被确立（[[yang-ai-advice-agreement-trust-self-efficacy-pe-2026|Yang（2026）]]）。
+- **一个能力标签会改变评价，却不改变回应本身。** 在一项被试间情境研究中（[[dai-perceived-ai-intelligence-wellbeing-2026|Dai，2026]]），884 名大学生在高智能或低智能的画像标签下看到同一个人工智能回答：高智能组对感知个性化的评分为 3.46 对 2.65，学业自我效能为 3.35 对 2.86，学业幸福感为 3.33 对 2.89，经由个性化与自我效能的序列关联为 0.089。由于回答从未改变，这一结果是标签效应，而不是关于更强系统的证据，它把画像文字与流畅度、来源标签并列，成为学习者据以校准的东西。
 
 第三个杠杆作用于互动结构本身：把单一推荐替换为一场[[tuo-armada-multi-agent-debate-overreliance-2026|隐瞒其总体立场的多智能体辩论（Tuo 等，2026）]]，把 186 名参与者转向错误 AI 立场的损害性切换从 42–60.5% 降到 5.7–8.2%。这一杠杆是保护性的，而非纠正性的：一开始判断错误的参与者在只有 30.6% 和 24.7% 的试验中恢复了正确决策，低于二选一情境下的随机水平。
 

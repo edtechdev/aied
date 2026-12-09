@@ -1,9 +1,9 @@
 ---
 title: 自我效能
 created: "2026-12-09T04:51:19-05:00"
-updated: "2026-12-09T04:51:19-05:00"
+updated: "2026-12-09T13:50:00-05:00"
 translation_of: "concepts/self-efficacy"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
-connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026, wang-ai-painting-tools-adolescent-art-motivation-2026]
+connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026, wang-ai-painting-tools-adolescent-art-motivation-2026, paganelli-ai-chatbot-gamification-teachers-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -91,6 +91,8 @@ AI 輔助練習與意願之間的焦慮路徑，會隨信心反轉而非消退�
 - **支持可能提高它原欲降低的焦慮。** 在 1,012 位中國學生中，[[cao-writing-self-efficacy-ai-dependency-2026|Cao 與 Park（2026）]]發現教師情緒支持在低寫作自我效能時與較低學業焦慮相關，但在高自我效能時與較高焦慮相關，而通往 AI 依賴的保護性間接路徑在支持高時較弱。
 
 創造性自我效能可以上升，而創造性產品始終未被測量。[[wang-ai-painting-tools-adolescent-art-motivation-2026|Wang]] 對 342 位中國青少年的回溯性比較發現，每週使用 AI 繪畫工具至少兩小時的美術學生，回報的創造性自我效能高於使用傳統媒材的同儕，內在動機也較高，美術學習倦怠較低。他們創作的任何作品都未被蒐集或評分。此處的自我效能是關於自己創作能力的信念；一項降低技術門檻的工具會提高它，無論最後是否創作出不同的東西——當關注的成果是創造性成就而非創造性信心時，這項區別值得保留。
+- **為一門資格考備考輔導機器人設計 AI 自我效能。** Paganelli 與 Logsdon（2026）在四個設計研究循環中、與 16 位參與者一起，為準備 Praxis 5312 的在職教育者建置了一個遊戲化聊天機器人（[[paganelli-ai-chatbot-gamification-teachers-2026|Paganelli 與 Logsdon（2026）]]）。其 17 項生成式 AI 自我效能問卷顯示，參與者在報告易用性與信心的同時，也報告了殘餘的困惑、對教學支持的依賴以及難以得到想要的結果；最終設計以低風險練習、非懲罰性回饋，以及對照精選材料核查 AI 輸出的固定要求回應這項不對稱。研究沒有前後測，因此得到的是一份設計記述，而非信心曾經改變的證據。
+
 ## 常見誤解
 
 - **「缺乏信心的學生會迴避 AI。」** 出現的是相反的模式：在一門 **153 人的證明課程**中，基線自我效能每高一分，預測**少 39% 的聊天機器人訊息**。低信心導向**更重**的 AI 使用——最需要練習的學生，最可能把它外包。

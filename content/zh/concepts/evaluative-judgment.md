@@ -1,7 +1,7 @@
 ---
 title: 评价性判断力
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-09T15:10:00-05:00"
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
@@ -12,7 +12,7 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T15:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, ai-education, assessment-validity, feedback, feedback-literacy, formative-assessment, self-assessment, authentic-assessment, academic-integrity, self-regulated-learning, metacognition, critical-thinking, assessment, ai-detection, agency, higher-ed]
-connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026]
+connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026, wood-learning-orchestration-genai-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -100,6 +100,8 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 - **当判断力与修改相连，而不仅是存在时，它才显现。**在 67 名用 GenAI 设计教案的职前教师中，低质量组几乎没有显式评价（0.67 对 0.00）；区分质量的是评价与修改之间双向的循环（CE→RE Z = 2.80，RE→CE Z = 2.50）以及一个修改自循环（RE→RE Z = 4.24）（[[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang 等人（2026）]]）。
 - **教师的评价标准可以通过修改 AI 输出而外在化。**[[valiassist-programming-feedback-validation-by-demonstration-2026|Tang 等人（2026）]]从 16 名教师对 LLM 生成的编程反馈的编辑中推断出可复用的验证规则，并把与其教学意图的一致度从 57% 提高到 91%，使默会的标准变得可检视，而不是任其不被言明。
 - **环路，而非清单。** AI 评价性判断是递归运行的：对照职业标准评价，接受、修改或拒绝并重新提示，然后核验并说明理由，在制品仍不合格时回到评价（[[zheng-ai-evaluative-judgement-vocational-2026|Zheng 与 Tang（2026）]]）。
+
+- **被记录下来的协调并非判断力的证据。** Wood（2026）让 15 名教育硕士生在有真人支持与 AI 支持的条件下完成一份分阶段的作品集，然后把 15 份最终封面说明与五次刺激回忆访谈、以及两份深入对照的作品集放在一起分析（[[wood-learning-orchestration-genai-2026|Wood（2026）]]）。十五份封面说明中有十四份报告了接受、修改或拒绝的决定，十二份描述了对 AI 的条件性信任；但两份对照作品集表明，真正思考过一条建议的学生与直接粘贴的学生可以写出几乎相同的说明。分析由此提出「学习编排」这一构念：学习者对向谁、依何种理由委托哪些智力工作的有目的的组织，涵盖认知—元认知、认识论与伦理三个层面。
 
 ## 误用如何取代判断
 

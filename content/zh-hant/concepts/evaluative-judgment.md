@@ -1,9 +1,9 @@
 ---
 title: 評價判斷
 created: "2026-12-09T04:51:19-05:00"
-updated: "2026-12-09T04:51:19-05:00"
+updated: "2026-12-09T15:10:00-05:00"
 translation_of: "concepts/evaluative-judgment"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T15:10:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 connected_concepts: [pedagogical-patterns, ai-education, assessment-validity, feedback, feedback-literacy, formative-assessment, self-assessment, authentic-assessment, academic-integrity, self-regulated-learning, metacognition, critical-thinking, assessment, ai-detection, agency, higher-ed]
-connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026]
+connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026, wood-learning-orchestration-genai-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -90,6 +90,8 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 - **判斷只有在接上修改時才會留下痕跡，光是存在不夠。** 在 67 位以 GenAI 設計教案的職前教師中，低品質組幾乎沒有明確評價（0.67 對 0.00）；區辨品質的是雙向的評價—修改循環（CE→RE Z = 2.80，RE→CE Z = 2.50）與修改自迴圈（RE→RE Z = 4.24）（[[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang 等（2026）]]）。
 - **教師的標準可以透過修改 AI 輸出來外化。** [[valiassist-programming-feedback-validation-by-demonstration-2026|Tang 等（2026）]]從 16 位教師對 LLM 生成程式設計回饋的編輯中，推導出可重複使用的驗證規則，並把與其教學意圖的對齊度從 57% 提高到 91%，使隱性標準可被檢視，而不是任其未言明。
 - **重點是迴圈，不是檢查清單。** AI 評價判斷是遞迴進行的：依職業標準評價，接受、修改或拒絕並重新提示，然後驗證與辯護，當成品仍不合格時回到評價（[[zheng-ai-evaluative-judgement-vocational-2026|Zheng 與 Tang（2026）]]）。
+
+- **被記錄下來的協調並非判斷力的證據。** Wood（2026）讓 15 位教育碩士生在有真人支持與 AI 支持的條件下完成一份分階段作品集，再把 15 份最終封面說明與五次刺激回憶訪談、以及兩份深入對照的作品集放在一起分析（[[wood-learning-orchestration-genai-2026|Wood（2026）]]）。十五份封面說明中有十四份報告了接受、修改或拒絕的決定，十二份描述對 AI 的條件性信任；但兩份對照作品集顯示，真正思考過一項建議的學生與直接貼上的學生可以寫出幾乎相同的說明。分析由此提出「學習編排」這個構念：學習者對向誰、依何種理由委託哪些智性工作的有目的組織，涵蓋認知—後設認知、知識論與倫理三個層面。
 
 ## 誤用如何取代判斷
 

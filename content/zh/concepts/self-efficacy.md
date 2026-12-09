@@ -1,7 +1,7 @@
 ---
 title: 自我效能
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-09T13:50:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-efficacy
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
-connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026, wang-ai-painting-tools-adolescent-art-motivation-2026]
+connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026, wang-ai-painting-tools-adolescent-art-motivation-2026, paganelli-ai-chatbot-gamification-teachers-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -106,6 +106,8 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 - **AI 的职业意涵分成两条路径。**在 415 名中国高校学生中，[[zhang-ai-career-selfefficacy-2026|Zhang（2026）]]发现正面感知经由职业规划抵达职业决策自我效能，而负面感知只经由职业焦虑抵达（间接 β = −0.184）。
 
 创造性自我效能可以在创造性产出未被测量的情况下上升。[[wang-ai-painting-tools-adolescent-art-motivation-2026|Wang]] 对 342 名中国青少年的回溯性比较发现，每周至少两小时使用 AI 绘画工具的美术生，报告的创造性自我效能高于在传统媒材中工作的同侪，同时内在动机更高、美术学习倦怠更低。他们创作的作品既未被收集，也未被评分。此处的自我效能是一种关于自己制作能力的信念，而一件降低了技术门槛的工具会提高这份信念，无论是否真的做出了不同的东西——当所关注的结果是创造性成就而非创造信心时，这一区分值得保留。
+- **为一门资格证备考辅导机器人设计 AI 自我效能。** Paganelli 与 Logsdon（2026）在四个设计研究循环中、与 16 名参与者一起，为准备 Praxis 5312 的在职教育者构建了一个游戏化聊天机器人（[[paganelli-ai-chatbot-gamification-teachers-2026|Paganelli 与 Logsdon（2026）]]）。其 17 项生成式 AI 自我效能问卷显示，参与者在报告易用性与信心的同时，也报告了残余的困惑、对教学支持的依赖以及难以得到想要的结果；最终设计以低风险练习、非惩罚性反馈，以及对照精选材料核查 AI 输出的固定要求回应这一不对称。研究没有前后测，因此得到的是一份设计记述，而非信心发生过变化的证据。
+
 ## 常见误解
 
 - **"缺乏信心的学生会回避 AI。"** 出现的是相反的模式：在一门 **153 名学生的证明课程**中，基线自我效能每高一分，预示**聊天机器人消息少 39%**。低信心被导入**更重的** AI 使用，最需要练习的学生反而最可能把它卸载掉。

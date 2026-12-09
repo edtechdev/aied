@@ -1,9 +1,9 @@
 ---
 title: 情境學習
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 translation_of: "concepts/situated-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -16,7 +16,7 @@ foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -47,6 +47,7 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 - **情境化的[[curriculum-design|課程]]設計裝置。** [[ai-literacy|AI 素養]]可以透過「情境學習事件」（Episodes of Situated Learning）來發展——這是一種主動的[[teacher-role|教學]]工具（預期、產出、反思），透過真實世界的[[problem-solving|問題解決]]而非抽象講授來建立 AI 能力。（[[panciroli-ai-literacy-episodes-situated-learning|Panciroli et al., 2023]]）
 - **[[design-based-research|設計本位]]學習中的情境化評量。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等人（2026）]]將其研究扎根於情境學習理論與迭代設計[[pedagogy|教學法]]，以教師、同儕評閱者與補助審查者三種角色，評閱 80 份學生設計海報。具角色意識的[[prompt-engineering|提示]]產生質性上截然不同的評價回饋——教師鼓勵且偏重過程，同儕支持且對話式，補助審查者正式且偏重成果——這些差異是知識論上的，而不只是風格上的，凸顯了設計實務的不同面向。這顯示，[[llm|LLM]] 在以語意精確的[[rubrics|評分規準]]加以鷹架時，可以模擬情境化、具角色特異性的評量；也顯示設計本位學習中的評量如何從真實任務及其角色中浮現，而不是與之分離。
 - **情境化的 AI 倫理。** 關於 AI 的倫理推理本身，最好也視為*情境化的*——扎根於文化歷史與生態脈絡，而非抽象原則。（[[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al., 2026]]）
+- **專業判斷表現得像一種情境化行動，而不是一種穩定特質。** Sun（2026）讓 487 位 K-12 教師就四個 GenAI 教學情境判斷其專業適切性，再判斷行動意圖，產生 1,948 組配對觀察。在該樣本中，453 位教師（93.0%）至少改變過一次判斷，教師之間的變異為 0.693，教師內部的變異為 0.628（[[sun-responsibility-orientations-professional-judgment-2026|Sun（2026）]]）。一般性的問責取向未能預測個案層次的判斷（b = −0.033），而專業誠信則能預測（b = 0.289），這支持透過案例而非透過傾向來教判斷。
 
 情境學習與[[embodied-learning|具身學習]]（兩者都強調認知扎根於脈絡與行動）、[[distributed-cognition|分散式認知]]（學習分散於人、工具與脈絡之間）、[[experiential-learning|經驗學習]]以及[[constructivist|建構主義]]理論密切相關。在教育中的 AI 裡，它為對去脈絡化、去身體化學習的批判提供了基礎：讓學習者持續扎根於真實實務的 AI 設計，才能保住持久學習所需的情境性。
 

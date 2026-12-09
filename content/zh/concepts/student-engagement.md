@@ -1,7 +1,7 @@
 ---
 title: 学生参与
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-09T14:05:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/student-engagement
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T14:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, community-of-inquiry, eportfolio, online-teaching-and-learning, motivation, self-determination-theory, student-experience, learning-analytics, educational-measurement, self-regulated-learning, cognitive-offloading, metacognition, student-modeling, adaptive-learning, research-methods-aied, higher-ed, framing-ai-use-for-students, stakeholders, self-report-measures, productive-failure, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-disengaged-conversational-behaviors-2026, assigned-ai-preclass-student-engagement-2026, confident-but-absent-ai-use-absenteeism-2026, gai-advocacy-practice-art-education-2026, e3sense-multimodal-learner-engagement-sensing-2026, student-attention-estimation-fairness-2026, ai-student-engagement-online-learning-review-2025, long-ai-higher-ed-engagement-teaching-methods-2026, genai-motivation-engagement-2026, critical-engagement-code-completion, icap-cognitive-engagement-llm-agents, genai-tutor-engagement-patterns, polished-artifacts-fragile-engagement-2026, ai-availability-student-motivation, genai-performance-vs-learning, scaffolding-critical-engagement-genai-minority-students, engagement-intensity-learner-modeling, learning-engagement-assistant-lea, engagement-assessment-video, engagement-forecasting-its, interactive-learning-dashboards-engagement, tts-dialogue-lessons-learner-characteristics-2026, wang-goal-setting-ai-engagement-2026, chatbot-engagement-genai-competency-emotion-2026, student-ai-conversations-cognitive-engagement-2026, gpt4-feedback-student-activation-2026, genai-writing-program-primary-l2-motivation-engagement, ai-ive-pbl-vocational-design-creativity-2026, domain-specific-chatbot-stem-enthusiasm-2025, ai-literacy-learning-engagement-psych-capital-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, eight-mode-ai-engagement-typology-2026, al-nafjan-genai-eap-writing-engagement-2026, reding-discussion-boards-tam-ai-analytics-2026, polanco-dewitte-curriculum-tailoring-premium-2025]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-disengaged-conversational-behaviors-2026, assigned-ai-preclass-student-engagement-2026, confident-but-absent-ai-use-absenteeism-2026, gai-advocacy-practice-art-education-2026, e3sense-multimodal-learner-engagement-sensing-2026, student-attention-estimation-fairness-2026, ai-student-engagement-online-learning-review-2025, long-ai-higher-ed-engagement-teaching-methods-2026, genai-motivation-engagement-2026, critical-engagement-code-completion, icap-cognitive-engagement-llm-agents, genai-tutor-engagement-patterns, polished-artifacts-fragile-engagement-2026, ai-availability-student-motivation, genai-performance-vs-learning, scaffolding-critical-engagement-genai-minority-students, engagement-intensity-learner-modeling, learning-engagement-assistant-lea, engagement-assessment-video, engagement-forecasting-its, interactive-learning-dashboards-engagement, tts-dialogue-lessons-learner-characteristics-2026, wang-goal-setting-ai-engagement-2026, chatbot-engagement-genai-competency-emotion-2026, student-ai-conversations-cognitive-engagement-2026, gpt4-feedback-student-activation-2026, genai-writing-program-primary-l2-motivation-engagement, ai-ive-pbl-vocational-design-creativity-2026, domain-specific-chatbot-stem-enthusiasm-2025, ai-literacy-learning-engagement-psych-capital-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, eight-mode-ai-engagement-typology-2026, al-nafjan-genai-eap-writing-engagement-2026, reding-discussion-boards-tam-ai-analytics-2026, polanco-dewitte-curriculum-tailoring-premium-2025, gao-classroom-climate-ai-literacy-engagement-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -55,6 +55,8 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-dis
 - **主体性参与与人工智能[[feedback-literacy|反馈素养]]共同发展。** 在 399 名[[undergraduate-education|本科生]]身上、相隔六周的三波数据，显示了两个方向上的个体内路径（β = 0.222 与 β = 0.263），因此参与不仅是设计的结果，也是建立使用反馈之能力的一部分（[[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]]）。
 - **脆弱且依赖情境：** [[polished-artifacts-fragile-engagement-2026|打磨的制品，脆弱的参与]] 与 [[genai-tutor-engagement-patterns|多机构的参与模式]] 发现参与随任务、情境与学习者变化 —— 一件让一名学生深度投入的人工智能工具，可能在另一名学生身上产出浅层的、追逐输出的行为。
 - **动机前因：** [[ai-availability-student-motivation|人工智能可得性与动机]] 表明，知道人工智能可用会降低努力型参与的被感知价值，对新手学习者尤其如此 —— 参与由期望、价值与感知胜任塑造的程度，不亚于由工具特性。**[[wang-goal-setting-ai-engagement-2026|Wang & Wang (2026)]]** 用目标设定理论的解释扩展了这一点，研究 **758 名大学 [[multilingual-learning|英语学习者]]** 在人工智能辅助学习中的情况，表明 **教师支持** 直接增强参与，并通过学生的**掌握趋近与表现趋近目标**（而非回避目标）起作用。因此，人工智能情境中的参与不只是个人或设计的结果 —— 它也被教师与学习者被鼓励采纳的目标取向**社会性地支架化**。
+
+- **课堂氛围与 AI 素养是通往参与的两条各自独立、可相互替代的路径。** [[gao-classroom-climate-ai-literacy-engagement-2026|Gao 等（2026）]] 调查了中国一所大学的 570 名英语作为外语的学习者，并把感知到的课堂社会氛围、[[ai-literacy|AI 素养]]、韧性与自我效能对参与建模。标准化系数为氛围 0.284、素养 0.158，模型解释了参与方差的 44.6%。一项模糊集分析发现四种组合足以实现高参与，而在 0.90 阈值上没有任何条件构成必要，因此学习者可以通过不同的路径达到高参与。该设计是横断面的、单次施测的，所以这些只是关联，而且间接路径在加入共同方法因子后失去了自举置信区间。
 
 那 [[scaffolding|脚手架]] 有一个具有双重路径的制度对应物。[[gai-advocacy-practice-art-education-2026|Chen 的 (2026)]] 两项研究设计（160 名艺术学生的情境实验、425 人受调查）发现，一所大学对生成式人工智能的倡导与其实际教学与评估实践之间被感知的不一致，通过两种相反的评价预测创造性过程参与 —— 经由阻碍为负（β = −0.060, p = 0.004），经由挑战为正（β = 0.217, p < 0.001） —— 而路径思维只强化正路，因此同一种制度条件使一些学生投入而使另一些学生疏离。
 

@@ -1,7 +1,7 @@
 ---
 title: "Generative artificial intelligence integration, cognitive adaptability, and teacher perceived professional competence in digital learning"
 created: "2026-12-01T09:25:09-05:00"
-updated: "2026-12-01T09:25:09-05:00"
+updated: "2026-12-09T12:00:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/duan-genai-cognitive-adaptability-teacher-competence-2026.md']
@@ -65,4 +65,4 @@ The paper is more careful than most in this genre about what its numbers can car
 
 ## Citation
 
-Duan, H., & Zhang, Z. (2026). [*Generative artificial intelligence integration, cognitive adaptability, and teacher perceived professional competence in digital learning*](https://doi.org/10.3389/fpsyg.2026.1954986). Frontiers in Psychology, 17. https://doi.org/10.3389/fpsyg.2026.1954986
+Duan, H., & Zhang, Z. (2026). [Generative artificial intelligence integration, cognitive adaptability, and teacher perceived professional competence in digital learning](https://doi.org/10.3389/fpsyg.2026.1954986). Frontiers in Psychology, 17, 1954986.
