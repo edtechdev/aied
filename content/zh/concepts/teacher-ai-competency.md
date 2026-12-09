@@ -1,7 +1,7 @@
 ---
 title: 教师 AI 素养
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-05T03:52:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,7 +13,7 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-12-05T03:52:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,7 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 
 本知识库的研究在若干相互关联的维度上趋于一致：
 
+- **中介先于生成。** 在一项面向成人的意大利语二语（L2）读写案例中，教师的教学工作出现在提示本身之中——指明语言熟练程度、可读性与适合成人的语体——而不只是出现在对产出的编辑之中（[[teacher-mediated-genai-italian-l2-adults-2026|Marzano 等（2026）]]）。
 - **技术熟练度：** 针对教育目标设计有效的[[prompt-engineering|提示]]，从教学适配性与安全性角度[[ai-ed-evaluation|评估AI]]工具，并实时排查故障。[[genai-pd-ai-pck-learning-gain-2026|一项密集的GenAI专业发展项目]]记录了全部五个AI-PCK成分上的显著增益（总体 *d* = 2.36），表明技术—教学技能是可训练的。
 - **规定智能体工作流：**当教师用自然语言配置聊天机器人时，主导的失败是意图丢失而非事实错误——机器人在53.8%的终端用户对话中跳过了必需的工作流步骤，并在33.4%的对话中省略了期望设置（[[eduwild-teacher-configured-chatbots-failures-2026|Liu 等（2026）]]），因此把有序、明确的步骤写出来本身就是一项可训练的素养维度。
 - **教学知识是决定性的一层。** 一项针对[[k-12|中学]][[ai-education|AI教育]]的跨层次研究（[[pedagogy-first-technology-second-teacher-knowledge-2026|46名教师，2,832名学生]]）发现，单纯的技术性AI知识并不足够——甚至可能略微削弱学生对"AI向善"的认知——而教学性AI知识则驱动了学生的认知及其学习AI的意愿。因此，素养框架应把教学性AI知识作为枢纽维度来赋权，而不是当作可有可无的软性附加项。

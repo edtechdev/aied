@@ -1,7 +1,7 @@
 ---
 title: 教育发展
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
@@ -11,7 +11,7 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -158,6 +158,9 @@ connected_podcasts: [orchestrators-not-sages]
 教育者会绕开那些被他们读作"工具更新"的专业发展。在同样那些对教育者、学生与教育发展者的访谈中，引发抗拒的 AI 培训是技术操作演示。参与者认为可用的，是与自己的学科、与他们本已在做的决定相绑定的支持；而采用受限于工作量，也受限于一种把教学发展视为可选项的科研奖励文化（[[krebs-educator-roles-higher-education-interviews-2026|Krebs 等（2026）]]）。这把采用问题从技能赤字移到了激励问题——再多的工坊内容也修不好它。
 
 队列模型的一个实例来自一所大学图书馆。[[jordan-faculty-ai-oer-creation-2025|Jordan 等人（2025）]] 为七位教师支付津贴，开展一个八周项目，把四周教学、独立项目开发与同侪反馈结合起来，扎根于 Knowles 的成人学习原则与 CLEAR 提示框架。AI 熟悉度上的增益有限，OER 熟悉度上的增益更大，作者把津贴以及允许兼职教师获得报酬的工会协议视为干预的一部分，而非行政事务。
+
+教师如何看待机构政策，塑造着他们是否改变实践。[[li-faculty-readiness-responsible-ai-integration-2026|Li 及其同事]]调查了 18 所机构的 374 名教师，发现感知到的政策支持与心理准备度相关，而准备度又与参与、创新和负责任实践相关；从感知到的政策直接通往参与的路径并不显著，但一条直接通往负责任实践的路径虽然很小，却保留了下来。对教学中心而言，实际的含义是：发布一项政策并不是干预本身——教师必须先体验到政策是一种支持，它才会抵达他们在课堂上所做的事。
+**实践判断是目标，而且它不能被委托。** 一个商科教育的论证认为，生成式人工智能暴露了一种既有的习惯：把打磨精致的信息生产当作理解的证据，并转而提出以实践智慧（phronesis）——在具体情境中审慎判断何为善、何为合宜的能力——作为组织性的目标（[[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron 与 Meekins，2026]]）。诠释学提供了方法：理解是处境化的、对话性的、可修正的，因此课程通过解释一个案例来推进，而不是复现一套程序。专业判断依赖于检视自己的前见，而一个只生成选项却不承担责任的系统无法做到这一点。
 
 ## 常见误解
 

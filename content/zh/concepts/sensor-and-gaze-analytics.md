@@ -1,7 +1,7 @@
 ---
 title: 传感器与注视分析
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
 connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
@@ -90,6 +90,8 @@ connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-202
 标签往往是最弱的一环。E3Sense 预测的是学习者自己的片段评分，而其中 63% 的评分落在两个“投入”层级上。模型可以通过学习分布而非状态来取得好成绩。当研究者加入学习者自己对参与的定义后，准确率从 64.6% 升至 71.5%，这说明标签与信号部分测量的是不同的东西（[[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan 等人，2026]]）。
 
 [[assessment-validity|效度验证]]可以把模型抬高。一项针对 EEG 熟悉度预测的十五个模型的基准，在分层交叉验证下达到 0.9853 F1。而尊重时间结构的、与试次无关的 Group K-Fold 把峰值降至 0.6038 F1，对照的是 25% 的机会水平（[[eeg-familiarity-automated-assessment-2026|Nanayakkara 与 Halloluwa，2026]]）。第一个数字描述的是泄漏；第二个描述的是学习。
+
+**这种膨胀是系统性的，而不是某个实验室的失误。** 把 14 个数据集放在同一个与个体无关的协议下重新运行，把该领域报告的准确率压向机会水平。在中国 EEG 数据集上，原始的用户相关评估给出的 87.6% AUC，在测试学习者变为未见过的之后变成 59.1%，而没有任何一种模态——EEG、面部视频、眼动追踪或生理信号——明显超过机会水平（[[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi 等人，2027]]）。更简单的分类器匹配或胜过了深度模型与联邦模型，这正是信号单薄时的样子。走神是这一测试案例；协议才是论证本身，因为每一项主张传感器读取了某种心理状态的说法，都是关于泛化到模型从未见过的学习者这一主张。
 
 神经相关物不是分数。由 EEG 重建的图像在 55 个参与者—视频观测上与测验成绩相关，R² = 0.79。正确作答的项目也比错误项目表现出更高的语义相似度。然而有一名参与者产出了高质量的重建却作答错误，因此重建质量不能被读作正确性（[[seeing-cognitive-representations-eeg-reconstruction|Su 等人，2026]]）。
 

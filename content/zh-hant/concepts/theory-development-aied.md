@@ -1,9 +1,9 @@
 ---
 title: 教育中 AI 的理論發展
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
@@ -51,7 +51,7 @@ AIEd 中的理論發展位於兩個地帶的交界：一是這個領域所援用
 合成立場則加入一個確實陳述命題的競爭提案：它命名了*合成式提升*與*作者性懸置*——一個聲音濃密卻無作者的自我——並預測一種交叉交互作用，其中某段人生決策敘事的作者性評分與連貫性評分會朝相反方向移動（[[synthetic-position-self-authorship-2026|Du 等人（2026）]]）。
 - **能動主義。** [[yan-agentivism-learning-theory-ai-2026|Yan 與 Gašević（2026）]]提出能動主義，作為[[human-ai-collaboration|人機互動]]的中程學習理論，把學習界定為人類能力的持久成長，而非與 AI 成功完成任務，並指明四項機制：讓渡能動性、知識論監控與查證、重建式內化，以及降低支持下的移轉。使它有別於當前其他提案的是可否證性：它陳述六項命題，包括當 AI 保留學習者對問題界定、標準設定與證成的責任時，學習會強於 AI 直接提供答案的情況。它同時主張，要求查證應能改善延後表現，而未經重建的反覆低摩擦讓渡，則應削弱學習者對自身能力的校準。
 
-教師端的理論化如今也做出同樣的可檢驗性承諾：能力—決策模型把 [[tpack|AI-TPACK]] 能力置於態度與知覺行為控制的上游，並指明四項否證條件——中介失效、區辨崩解、調節虛無與情境冗餘——儘管該模型仍未經檢驗（[[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]）。
+教師端的理論化如今也做出同樣的可檢驗性承諾：能力—決策模型把 [[tpack|AI-TPACK]] 能力置於態度與[[theory-of-planned-behavior|知覺行為控制]]的上游，並指明四項否證條件——中介失效、區辨崩解、調節虛無與情境冗餘——儘管該模型仍未經檢驗（[[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]）。
 
 - **知識共能動性。** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|與機器一同學習]]建構「邁向知識共能動性的理論」，一個以理論為基礎的模型，說明學習者與生成式 AI 系統如何共同生產知識與理解。
 - **認知夥伴循環。** [[page-cognitive-partnership-cycle-human-ai-2026|Page（2026）]]提出認知夥伴循環，一個六階段的遞迴模型——人類提問、AI 擴展、人類反思、整合、修訂與新問題——把學習定位於學習者認知位置的改變，而非提示詞的精緻程度，並指出同一遞迴可能替代或扭曲思考的四種失敗模式。

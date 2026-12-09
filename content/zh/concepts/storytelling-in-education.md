@@ -1,7 +1,7 @@
 ---
 title: 教育中的讲故事
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-18T03:15:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -9,7 +9,7 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T07:23:40-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 - **作为 AI 之制衡的数字讲故事：** 随着 [[generative-ai|生成式 AI]] 崛起，数字讲故事被重新框定为承载 AI 所缺失的情感、文化与叙事能力的载体。在一个面向艺术与[[design-education|设计教育]]的 [[project-based-learning|project-based learning]] 模型中，学生把本地文化遗产转译为跨越 92 件数字讲故事作品的 [[multimodal|多模态人工智能]] 叙事，展示了讲故事如何在 AI 时代维系人的创造力。
 
 - **生成的叙事易于产出，却难以保持连贯。** 在 22 名 STEM 学生中，AI 生成的交互式小说在叙事清晰度（M = 4.11）与篇幅（M = 4.14）上评分良好，但投入停留在中立的中间点（M = 3.08），故事内容的连贯性最弱（M = 2.92）（[[ai-generated-interactive-fiction-education-2026|Rogosch and Schrader (2026)]]）。共创在故事本该发挥作用的那一层继承了这一弱点。
+
+- **共创的代价落在结构上，而不在作者身份上。** 在两场为期四天的工作坊中，19 名 8–14 岁的儿童分别用建议按钮（10 人）或固定提示（9 人）写作。建议组修改了它所接受内容的 73%，接受场景细节的比例为 78%，而接受情节转折的仅 48%，其报告的 [[agency|归属感]] 为 72.00，而另一组为 75.56。尽管如此，他们的故事在叙事性上得分为 55.00，而另一组为 70.22，这是队列比较中的一个描述性差异。句子层面的作者身份得以保留；承载一个故事的结构则没有（[[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]）。
 
 - **故事是评价的框架，而不只是输出的归宿。**在一所土耳其幼儿园，22 名儿童与一位替他们写下每一条图像提示的教师一起制作图画书。他们对生成图像的判断关乎故事契合——四张候选里班级要留下哪一张、"像飞行员"这样的额外物件是否该有、某张图是否因为缺少所要求的某朵花而难看——这些判断与"戴眼镜的蝴蝶不可能存在"这类合理性判断并列（[[konca-preschool-genai-storytelling-ai-literacy-2026|Konca 与 Yigit-Gencten，2026]]）。讲故事给了这个班级逐个特征检视输出的理由，也正是这一点，让他们的推理对工具变得可见。
 

@@ -1,7 +1,7 @@
 ---
 title: 教育中的 AI 哲学
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -10,7 +10,7 @@ pedagogy: [learning-theories]
 ethics: [ethics]
 confidence: high
 translation_of: concepts/philosophy-of-ai-in-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:

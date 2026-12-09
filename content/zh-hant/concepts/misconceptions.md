@@ -1,9 +1,9 @@
 ---
 title: 關於 AI 的誤解
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/misconceptions"
-source_updated: "2026-12-02T12:30:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
@@ -44,7 +44,7 @@ ai_assist:
 
 ## 什麼是 AI 誤解
 
-這裡所說的誤解，並不是對模型如何運作單純的無知——而是一種主動持有、往往自我強化的信念，會在學生與 AI 互動的方式中產生系統性錯誤。它們與[[learning-sciences|學習科學]]中所研究的領域誤解直接類比：穩定、貌似合理，且在受到直面之前抗拒糾正。糾正它們是[[ai-literacy|AI 素養]]與[[trust-calibration|信任校準]]教育的核心目標。
+這裡所說的誤解，並不是對模型如何運作單純的無知——而是一種主動持有、往往自我強化的信念，會在學生與 AI 互動的方式中產生系統性錯誤。它們與[[learning-sciences|學習科學]]中所研究的領域誤解直接類比：穩定、貌似合理，且在受到直面之前抗拒糾正。糾正它們是[[ai-literacy|AI 素養]]與[[trust-calibration|信任校準]]教育的核心目標。在資訊科學的課堂裡，它們會以具體形式出現：145 位資訊科學學生中，56.6% 對程式碼補全為何失敗持有錯誤信念，另有 29 位相信工具會取用其他使用者儲存的程式碼（[[misconceptions-cs-mental-models-code-completion-2026|Nabid 等人，2026]]）。
 
 ## 學術情境中的常見誤解
 

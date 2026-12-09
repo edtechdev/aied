@@ -1,7 +1,7 @@
 ---
 title: AI 使用的社会规范
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
@@ -13,7 +13,7 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -61,11 +61,13 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 这种模式把规范从"用还是不用"迁移到"承认还是不承认"。一个课堂可以纸面上有强大的反 AI 规范、实践中广泛使用、中间夹着一个沉默的均衡，而没有人对规则说的是什么感到困惑。它还能预测代价落在哪里：落在最无力管理社会风险的学习者身上，以及 [[equity-in-ai-education|可见使用带来不同后果的学习者]]身上。
 
+一个答案不需要披露，而围绕张贴答案形成的规范并不关乎承认使用。当一个班级匿名聚集在一个聊天服务器里、边做边贴出答案时，Wood 论证说一两名参与者就足以设定一个班级的上限，因为迁移的是产物而不是习惯。与同期修课的学生分享答案，是 Costley（2019）的受访者作弊“最常见的方式”，而且是“没怎么想”就做的，Malik 等（2023）则报告，他们访谈的学生中有 63.1% 与朋友分享考试答案“大多数时候”（[[wood-genai-online-summative-assessment-discord-2025|Wood，2025]]）。
+
 同一种情绪的教师一侧是可以测量的。[[vassallo-ai-guilt-complex-faculty-2026|一项对教师的调查]] 使用四项 AI 内疚指数（Cronbach's alpha = 0.88），发现预期内疚超过实际悔恨：指数均值为 2.39（SD = 1.01），22.9% 的参与者在中点以上。AI 的非使用者报告*更高*的内疚（M = 3.25，SD = 1.04，n = 8）高于使用者（n = 101，M = 2.32，SD = 0.97），t(8.39) = 2.00，p = .078，而悔恨项把两组分得更开，t(7.79) = 2.44，p = .041。聚类分析产生四个画像：自在采用者（26.6%）、内疚的非使用者（29.4%）、谨慎使用者（28.4%）与道德困扰的回避者（15.6%），在内疚上的差异得到确认，F(3, 105) = 22.13，p < .001，eta-squared = 0.39。
 
 一个让没有行动的人也感到内疚的规范，是通过预期在做它的工作的。这是一个真实的调节机制，而任何只盯着教师和学生做了什么的政策审计都看不见它。
 
-一项对 409 名本科生的调查把同一机制放进回归：感知到的同伴披露与对教师的舒适感是学生自身披露的最强预测因子，排在道德推脱之前（[[qu-wang-disclose-or-not-genai-2026|Qu 与 Wang（2026）]]）。学生当作规范的东西，正是他们相信同伴所做的事，而上面那项感知研究显示这种印象系统性地粗糙。按这一证据，披露是对一种被相信的规范的反应，而不是对成文规则或个人伦理标准的反应。
+一项对 409 名[[undergraduate-education|本科生]]的调查把同一机制放进回归：感知到的同伴披露与对教师的舒适感是学生自身披露的最强预测因子，排在道德推脱之前（[[qu-wang-disclose-or-not-genai-2026|Qu 与 Wang（2026）]]）。学生当作规范的东西，正是他们相信同伴所做的事，而上面那项感知研究显示这种印象系统性地粗糙。按这一证据，披露是对一种被相信的规范的反应，而不是对成文规则或个人伦理标准的反应。
 
 ## 本地规则手册：学科与课堂
 

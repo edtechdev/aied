@@ -1,7 +1,7 @@
 ---
 title: 关于 AI 的误解
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -52,7 +52,7 @@ connected_podcasts: [confident-and-wrong-misconceptions]
 
 ## AI 误解是什么
 
-这里的误解不只是对模型如何工作的无知——它是一种被主动持守、常常自我强化的信念，在学生与 AI 的互动中产生系统性错误。它们与 [[learning-sciences|学习科学]]中研究的领域误解直接类似：稳定、看似可信，且在被正面遭遇之前抗拒纠正。纠正它们是 [[ai-literacy|AI 素养]] 与 [[trust-calibration|信任校准]] 教育的核心目标。
+这里的误解不只是对模型如何工作的无知——它是一种被主动持守、常常自我强化的信念，在学生与 AI 的互动中产生系统性错误。它们与 [[learning-sciences|学习科学]]中研究的领域误解直接类似：稳定、看似可信，且在被正面遭遇之前抗拒纠正。纠正它们是 [[ai-literacy|AI 素养]] 与 [[trust-calibration|信任校准]] 教育的核心目标。在计算机课堂中，它们会呈现为具体形态：145 名 CS 学生中，56.6% 对代码补全为何失败持有错误信念，另有 29 人相信该工具会检索其他用户存储的代码（[[misconceptions-cs-mental-models-code-completion-2026|Nabid et al.（2026）]]）。
 
 ## 学术情境中的常见误解
 
@@ -69,6 +69,8 @@ connected_podcasts: [confident-and-wrong-misconceptions]
 
 诚信灰色地带有一种结构，而不只是两个极端。对 20 名学生的访谈，连同他们的聊天日志与课程文件，发现了 AI 政策栖居的五个彼此分离的位置：从教师意图，经由正式政策与学生自我政策，直到实际实践，另有分布在六个类别中的 23 种不同的合理化（[[student-rationalization-ai-writing|Kim 等，2026]]）。这些合理化是临时的、事后的，是为了解释已经发生的使用而拼装起来的，而不是用来指导它。严格的禁令并未阻止使用，反而加剧了那些本想遵守的学生的道德冲突——这把纠正的目标放在政策所在的位置，而不是放在规则条文里。
 
+
+一名学生可以同时高估和低估同一台机器。在与十名 11 至 13 岁澳大利亚学生的焦点小组中，[[mills-genai-misconceptions-middle-school-2026|Mills 与 Morrison]] 记录到生成式 AI 被描述为一座无所不知的保险库，也被描述为一次返回最可信来源的搜索。同一批学生还持有相反的信念，认为该工具只能和它的使用者一样聪明，而在被直接问及其局限时，鲜有人提到捏造。现有的误解清单记述大多取自高等教育。中学阶段的版本增添了一种关于机器的检索模型，而针对幻觉的警告在这上面无处附着。
 ## 机构与公共 AI 迷思
 
 误解不局限于学生——它们浸透在学生所继承的关于 AI 的机构与公共话语之中。[[rudolph-ai-myths-critical-higher-ed|Rudolph et al.（2025）]]拆解了塑造高等教育政策与教学的八个根深蒂固的"迷思"：AI 真正是"人工的"（而非由被剥削的人类劳动建构）；它真正"智能"且 [[agentic-ai|具能动性]]；它将毫无问题地"让世界更美好"；它"客观无偏"；美国独享超级大国垄断；它不会扰乱就业市场；它"变革了 [[higher-ed|高等教育]]"；以及教师能可靠地检测 AI 生成的工作。这些机构迷思是上文所记许多学生误解的上游来源——最直接的是 [[trust|中立幻觉]]（"AI 客观"）与 [[trust-calibration|权威谬误]]（"AI 智能"），以及那种使学生假定"不可检测、不可验证的使用是安全的"的检测校准失误。在学生吸收并行动于被机构反复复述的迷思之处，纠正它们不仅要求直面学习者的信念，也要求直面喂养它的话语。
@@ -94,6 +96,8 @@ AI 误解不局限于学习者——它们在塑造教育的成年人中同样�
 ## 纠正误解
 
 纠正不是一次性的告知，而是一个持续发展 [[ai-literacy|AI 素养]] 与 [[metacognition|元认知]] 和 [[self-regulated-learning|自我调节学习]] 的过程：帮助学生（以及他们周围的成年人）监控自己的依赖、校准何时信任何时质疑一个模型，并看见绕过自己 [[cognitive-offloading|认知工作]]的代价。因为误解抗拒纠正，最好用与证据的直接对峙来处理——包括"学生常常*察觉不到* AI 滥用的学习伤害"这一发现。
+
+对峙并不等于替换。一场六十分钟的工作坊，其技术环节讲解了预训练、微调与强化学习，却把那种检索信念留在了原处：35% 的受访者仍说 ChatGPT 会搜索互联网，而此前为 36%；36 人中的 53% 曾在课程期间同意，该模型是在没有人类参与的情况下用互联网材料训练的。那个干扰项恰恰是该环节本打算移除的东西——这正是为什么要在教学前后分别测量那一具体信念，而不是推断一个正确的解释已经落地（[[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al.（2025）]]）。
 
 **驳斥文本是一项核心纠正技术。** 因为误解是被主动持守且抗拒纠正的，最直接的循证策略是 [[refutation-text|驳斥文本]]——一种陈述误解、明确反驳它，并给出正确概念的教学文本。这与纠正[[learning-theories|学习科学]]中所研究领域误解所用的是同一族技术，只是此处应用于学生对 AI 本身的信念。知识库的 [[refutation-text|驳论文本]] 概念页综合了这在 [[ai-education|AI 教育]]中以三种互补方式展开：
 

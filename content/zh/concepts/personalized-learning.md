@@ -1,7 +1,7 @@
 ---
 title: 个性化学习
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-23T09:46:14-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,8 @@ Bernstein 与 Sibia（2026）锐化了兴趣个性化与专长个性化之间的
 个性化可以胜过一个人类主讲者：在一门大型在线课程中（493 名受访者），学生把 AI 生成的个性化视频排在非个性化的人类录制视频之上（平均排名 2.26 对 2.69），而 88.4% 的人把某个个性化视频排在第一，人类录制视频为 73.8%（[[personalized-ai-generated-videos-preference-2026|Tomlinson 等（2026）]]）。
 
 个性化还可以在一个真实的第二语言平台上把全部三类学习者变量汇入同一条流水线：[[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi 等（2026）]]在 NedBox 来自 7,346 名学习者的日志上，结合了偏好、熟练度与参与度模型。他们用轻量的 EASE 推荐器对材料排序（AUROC 0.955），再用 DeepIRT 熟练度估计对前 10 项重新排序（最佳 MCC 0.34），并过滤掉生存森林标为高流失风险的条目（C-index 0.662）。每个学习者的入口难度被设为预测正确作答概率最接近 0.75 的那一级。
+
+个性化系统读到的偏好，可能是它自己制造出来的。在两项共 61 名工程专业学生的实验室实验中，对相似推荐的偏好与参与者此前被推送的内容同步：在未按准确性排序的队列中中位数为 4.5，而在两个按准确性排序的队列中均为 6.0。把偏好问题放在任务之前而非之后询问也会改变它，在 15 人与 16 人的两个队列中分别为 3.0 对 6.0。一个适配陈述偏好的[[recommender-systems-and-learning-paths|推荐系统]]，部分是在拟合它自己创造的曝光（[[songer-choice-diversity-educational-recommender-systems-2024|Songer 与 Yamamoto，2024]]）。
 
 **生成式 AI 重新打开了学习风格的问题，却没有给出答案。** [[nawarathne-genai-learning-styles-2026|Nawarathne、Haddela 与 Kodagoda（2026）]]综述了 41 项把生成式 AI 映射到 VARK、Kolb、Felder-Silverman 与 Honey & Mumford 的研究，发现价值在于多模态的灵活性——同一内容同时以多种形式呈现——而非匹配某种固定的风格偏好。该综述也记录了长期存在的批评：学习风格理论缺乏稳健的实证证据。
 

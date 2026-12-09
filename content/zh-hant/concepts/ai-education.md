@@ -1,9 +1,9 @@
 ---
 title: 教育中的 AI
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/ai-education"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
@@ -54,7 +54,7 @@ ai_assist:
 這個領域的概念覆蓋由幾個**傘狀頁面**錨定，它們把相關概念編組為可導覽的支線。這些是探索這個領域的良好起點：
 
 - **教育中的 AI** —— 這個領域的總覽，以及通往所有內容的地圖。
-- **[[ai-literacy|AI 素養]]** —— 理解、使用與批判性評估 AI 的傘狀概念，涵蓋[[prompt-engineering|提示工程]]、[[critical-thinking|批判性思考]]、[[ethics|AI 倫理]]與[[reducing-ai-misuse|負責任使用]]。與它並列的是，[[human-ai-collaboration|人機協作]]與[[agentic-ai|代理式 AI]]界定了人與 AI 如何一起工作。
+- **[[ai-literacy|AI 素養]]** —— 理解、使用與批判性評估 AI 的傘狀概念，涵蓋[[prompt-engineering|提示工程]]、[[critical-thinking|批判性思考]]、[[ethics|AI 倫理]]與[[reducing-ai-misuse|負責任使用]]。與它並列的是，[[human-ai-collaboration|人機協作]]與[[agentic-ai|代理式 AI]]界定了人與 AI 如何一起工作。它的權力與抵抗支線是[[critical-ai-literacy|批判性 AI 素養]]。
 - **[[pedagogy|教學法與教學策略]]** —— 教學如何發生的傘狀概念：AI 所運作於其中的教學方法與策略（[[active-learning|主動學習]]、[[collaborative-learning|協作學習]]、[[project-based-learning|專案式學習]]、[[problem-based-learning|問題導向學習]]、[[experiential-learning|體驗式學習]]、[[game-based-learning|遊戲式學習]]、[[socratic-method|蘇格拉底法]]、[[scaffolding|鷹架]]等），包括[[online-teaching-and-learning|線上教學與學習]]這個獨特情境。
 - **[[learning-theories|學習理論]]** —— 學習如何發生的傘狀概念：形塑 AI 設計與評估的理論架構（[[behaviorism|行為主義]]、[[cognitive-psychology|認知主義]]、[[constructivist|建構主義]]、[[sociocultural-learning|社會文化]]、認知、[[motivation|動機]]）。
 - **[[ai-technologies|技術]]** —— 技術層的傘狀概念：驅動 AIED 的 AI 系統（[[llm|LLM]]、[[generative-ai|生成式 AI]]、[[multimodal|多模態]]、[[educational-robotics|機器人]]）與技術（[[rag|RAG]]、[[prompt-engineering|提示工程]]、[[reinforcement-learning|強化學習]]、[[llm-training-and-fine-tuning|模型訓練]]、[[agentic-ai|代理式編排]]）。學習者建模這個家族——[[knowledge-tracing|知識追蹤]]、[[cognitive-diagnosis|認知診斷]]、[[simulating-students|模擬學生]]，以及消費它們的系統（[[intelligent-tutoring|智慧家教]]、[[adaptive-learning|適性學習]]、[[personalized-learning|個人化學習]]）——歸在技術支線下[[student-modeling|學習者建模與適性教學]]的傘狀頁面。
@@ -110,7 +110,9 @@ AI 如何支持教學與學習，是這個領域的核心。關鍵概念包括�
 
 ## 層級與情境
 
-同一個 AI 工具會遇到非常不同的情境，而教育層級被與教學法分開保存，以免研究發現無聲地跨層轉移：[[k-12|K-12 學校]]，如今分為[[early-childhood-elementary-ai-education|幼兒園]]、[[primary-education|小學教育]]與[[secondary-education|中等教育]]；[[higher-ed|高等教育]]，分為[[undergraduate-education|大學部]]與[[graduate-education|研究所]]；以及這些階梯之外的情境，[[adult-learning|成人學習]]、[[vocational-education|職業教育與訓練]]、[[special-education|特殊教育]]與[[teacher-education|教師教育]]。[[education-levels|教育層級]]比較它們。跨層級的領域鄰近概念包括[[universal-design-for-learning|通用學習設計]]、[[neurodiversity|神經多樣性]]、[[multilingual-learning|多語學習]]與[[social-emotional-learning|社會情緒學習]]。
+同一個 AI 工具會遇到非常不同的情境。教育層級被與教學法分開保存，以免研究發現無聲地跨層轉移：[[k-12|K-12 學校]]，如今分為[[early-childhood-elementary-ai-education|幼兒園]]、[[primary-education|小學教育]]與[[secondary-education|中等教育]]；[[higher-ed|高等教育]]，分為[[undergraduate-education|大學部]]與[[graduate-education|研究所]]；以及這些階梯之外的情境，[[adult-learning|成人學習]]、[[vocational-education|職業教育與訓練]]、[[special-education|特殊教育]]與[[teacher-education|教師教育]]。[[education-levels|教育層級]]比較它們。
+
+[[rural-education|偏鄉教育]]是橫跨這些層級的一種情境，有其自身的近用、人力配置與社群限制。跨層級的領域鄰近概念包括[[universal-design-for-learning|通用學習設計]]、[[neurodiversity|神經多樣性]]、[[multilingual-learning|多語學習]]與[[social-emotional-learning|社會情緒學習]]。
 
 ## 同一個工具，相反的設計選擇
 
@@ -154,7 +156,7 @@ AI 同時轉化我們如何評量學習者，以及我們如何評估 AI 系統�
 
 公平、近用與責任是教育中 AI 的核心：
 
-- **公平與近用：** [[equity-in-ai-education|公平]]、[[differential-effects-across-learner-groups|跨學習者群體的差異效果]]（一項發現究竟對誰成立的問題）、[[digital-divide|數位落差]]、[[bias-mitigation|偏誤緩解]]、[[culturally-relevant-pedagogy|文化相關教學法]]、[[multilingual-learning|多語學習]]、[[inclusive-learning|融合學習]]、[[accessibility|無障礙]]、[[assistive-technology|輔助科技]]、[[neurodiversity|神經多樣性]]、[[universal-design-for-learning|通用學習設計]]與[[global-south|全球南方]]研究。
+- **公平與近用：** [[equity-in-ai-education|公平]]、[[differential-effects-across-learner-groups|跨學習者群體的差異效果]]（一項發現究竟對誰成立的問題）、[[digital-divide|數位落差]]、[[bias-mitigation|偏誤緩解]]、[[culturally-relevant-pedagogy|文化相關教學法]]、[[multilingual-learning|多語學習]]、[[inclusive-learning|融合學習]]、[[accessibility|無障礙]]、[[assistive-technology|輔助科技]]、[[neurodiversity|神經多樣性]]、[[universal-design-for-learning|通用學習設計]]與[[global-south|全球南方]]研究。[[rural-education|偏鄉教育]]是相關的情境。
 - **倫理與責任：** [[ethics|AI 倫理]]、[[ai-misuse-learning-harm|AI 誤用與學習傷害]]、[[legal-issues-and-risks|法律問題與風險]]、[[ai-use-disclosure|AI 使用揭露]]、[[guardrails|護欄]]、[[privacy|隱私]]、[[hallucination-risk|幻覺風險]]、[[ai-sycophancy|AI 諂媚]]、[[trust|信任]]、[[trust-calibration|信任校準]]、[[automation-bias|自動化偏誤]]、[[reducing-ai-misuse|減少 AI 誤用]]、[[framing-ai-use-for-students|AI 使用如何向學生呈現]]、[[pedagogical-safety|教學安全]]、[[sustainability|永續性]]與[[cognitive-offloading|認知卸載]]。
 
 一份對這個領域倫理文獻的[[meta-analysis-systematic-review|系統性回顧]]（[[agarwal-ethical-values-norms-aied-2026|Agarwal 等人 2026]]，25 篇文章）把 AIED 倫理整合為六項主要倫理價值——不歧視、資料治理、人類監督、善意、可解釋性與教育適切性——並把倫理規範映射到一張「利害關係人 × 價值」矩陣上。它發現終端使用者在倫理文獻中大致是被動的（學生的聲音基本上缺席），並呼籲把倫理整合進 AIED 設計，以及更關注 AIED 倫理的教育（教學）面向。

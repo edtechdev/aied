@@ -1,14 +1,14 @@
 ---
 title: 利益相关者
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## 跨受众的身份
 
-贯穿这些利益相关者的一条共同线索是**身份**——对"相对于 AI 及本领域，自己是谁、正成为谁"的感知。本知识库把身份视为分布于各受众，而非属于任何单一群体。
+贯穿这些利益相关者的一条共同线索是**身份**——对"相对于 AI 及本领域，自己是谁、正成为谁"的感知。本知识库把身份视为分布于各受众，而非[[belonging|归属]]于任何单一群体。
 
 - **学习者身份** —— 学生不断演进的学科性、专业性、创造性与学术性身份（[[learner-identity|学习者身份]]）。它与[[agency|学习者自主性]]有别但因果相连：能动性是在[[situated-learning|情境中]]行动的能力，而身份是从能动性行动中累积起来的持久自我感，它在 AI 下受到作者权丧失与能力怀疑的威胁。
 - **教师身份** —— 教育者的专业自我理解（[[teacher-role|教师角色]]），被 AI 重塑为目的与角色的问题，而不只是技能问题（参见[[laidlaw-genai-identity-crisis-faculty-2026|GenAI 作为身份危机]]）。

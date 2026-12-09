@@ -11,9 +11,9 @@ audience: [instructors, curriculum designers, researchers]
 level: [primary education, k 12, higher ed]
 connected_faqs: [ai-support-reading-comprehension]
 confidence: medium
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/reading-education"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-06T01:53:31-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-
 
 ## 评估阅读
 
-阅读评估是 AI 最常作为省力装置出现的地方。Almirabi 的实践者案例研究围绕六次多项选择测验构建了 AI 中介的动机性阅读评估（AI-Mediated Motivational Reading Assessment），被试为 53 名阿拉伯语母语的 EFL 本科生，从教材课文推进到 AI 生成的段落，从未监考的在线施测推进到有人监考的纸笔施测（[[almirabi-ai-reading-assessment-motivation-2026|Almirabi，2026]]）。分数从教材测验的 69.4% 上升到轮次均值 76.5%，在排除未监考测验后，AI 汇总分数比教材测验高 4.2 分。作者明确指出，段落来源、施测方式、监考与顺序都未被分离，且 [[motivation|动机]] 从未被测量，因此这些数据与一种动机性收益相符，而不是它的证据。
+阅读评估是 AI 最常作为省力装置出现的地方。Almirabi 的实践者案例研究围绕六次多项选择测验构建了 AI 中介的动机性阅读评估（AI-Mediated Motivational Reading Assessment），被试为 53 名阿拉伯语母语的 EFL [[undergraduate-education|本科生]]，从教材课文推进到 AI 生成的段落，从未监考的在线施测推进到有人监考的纸笔施测（[[almirabi-ai-reading-assessment-motivation-2026|Almirabi，2026]]）。分数从教材测验的 69.4% 上升到轮次均值 76.5%，在排除未监考测验后，AI 汇总分数比教材测验高 4.2 分。作者明确指出，段落来源、施测方式、监考与顺序都未被分离，且 [[motivation|动机]] 从未被测量，因此这些数据与一种动机性收益相符，而不是它的证据。
 
 第二项研究朝另一个方向走，把 AI 反馈当作一个以学生为中心的过程，而不是评分的便利。在一项为期两个月、涉及深圳 200 名七年级学生的准实验中，ChatGPT 支持的 [[feedback|反馈]] 在中文阅读上产生了反馈测量 30.40 分的增益与反馈取向 17.95 分的增益，而常规反馈班则出现下降（[[chatgpt-feedback-orientation-chinese-reading-2026|Chen 等，2026]]）。所声称的机制是 [[feedback-literacy|反馈素养]]，而非理解，而 [[assessment|评估]] 问题 —— 分数在不同条件下是否意味着同一件事 —— 仍未回答。
 
@@ -92,11 +92,15 @@ connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-
 
 ## 证据显示了什么、又没有显示什么
 
-这一脉络测量丰富而结果贫乏。有经验证的工具（AIR）、经验证的难度模型（CLARA、Bird），以及一组日益增长的生成与简化工具。很少有对照研究把阅读干预与理解增益联系起来，而若干评估研究把段落来源与施测方式或监考混在一起。样本量很小：阅读评估案例中 53 名学生，定制读物研究中 24 名，最大的准实验中 200 名七年级学生。证据记录的是一个设计空间，而不是一个已确立的效应。
+这一脉络测量丰富而结果贫乏。有经验证的工具（AIR）、经验证的难度模型（CLARA、Bird），以及一组日益增长的生成与简化工具。很少有对照研究把阅读干预与理解增益联系起来，而若干评估研究把段落来源与施测方式或监考混在一起。样本量很小：阅读评估案例中 53 名学生，定制读物研究中 24 名，以及 2026 年北爱尔兰评估之外最大的准实验中的 200 名七年级学生。证据记录的是一个设计空间，而不是一个已确立的效应。
 
 初小阶段的流畅性是目前唯一的例外：在一所学校里，每周至少记录 10 分钟、持续 6 周的一、二年级学生，其增益超过低剂量同侪（g = 0.56），这是一次剂量对比而非一项试验（[[burns-ai-tutor-reading-growth-2026|Burns 与 Morton（2026）]]）。
 
+迄今对 AI 阅读导师最大的一次检验是一项剂量–反应研究，而不是一项试验。在北爱尔兰，114 所学校的 5,004 名 P3、P5、P7 与八年级学生使用了 Amira Learning。在该平台自身的阅读测量上，改进从每周不足 10 分钟时的效应量 0.06，上升到 30 分钟及以上时的 0.45。一项 778 对的匹配比较把最高一档的差异定为 0.25。只有 7.03% 的学生达到了预期剂量，而每一项测量都来自平台内部，因此这条曲线所描述的，是学生在 Amira 任务上的练习，其程度不亚于它描述阅读增长（[[afonso-reading-with-ai-northern-ireland-2026|Afonso 与 Alexander，2026]]）。
+
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes 及其同事（2026）]]在一项预注册实验中检验聊天机器人是否帮助读者，被试为七所英国中学的 344 名十年级学生。每名学生用 LLM、用记笔记、或两者并用阅读两篇历史文本；三天后，单用记笔记在字面保持（d = 0.44）、理解（d = 0.38）与自由回忆（d = 0.21）上都胜过 LLM。LLM + 笔记在前两项上挽回了一些，但在自由回忆上没有（beta = -0.08，p = .854）。学生认为 LLM 更轻松、更有帮助也更愉快，而得分更低；合并条件下的学生中有 25.63% 把超过 70% 的措辞抄进了笔记。
+
+**早期基础读写是一个不同的设计问题。** 一份 2026 年的 Fab AI 指南论证，AI 阅读导师必须了解目标语言的音–形对应、按经过验证的顺序引入语音，并提供可解码的文本——这些能力是一般阅读工具与现有 AI 辅导基准基本不检验的（[[robledo-ai-tutoring-foundational-literacy-2026|Robledo 与 Davidson，2026]]）。
 
 ## 常见误解
 

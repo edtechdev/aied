@@ -1,7 +1,7 @@
 ---
 title: 教育人工智能的研究方法
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-30T13:51:58-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -205,6 +205,8 @@ DBR 用[[rct|实验]]的因果控制换取生态真实性与迭代精炼：它�
 在实践中，人工智能教育研究很少干净地落入某一传统。最强的证据做三角互证：一次计算或可用性评价确立一个系统能工作，一个实验确立它导致学习，量化工具测量构念，质性工作揭示机制与意义——共同回答一个工具*是否*帮助学习，以及*如何与为何*。
 
 [[bulut-technology-supported-formative-assessment-2026|Bulut（2026）]]加入了一条与这四条并行的书目计量线索：按共词与共同作者网络映射 407 条记录，以追踪一个领域的概念发展。作者明确指出，建立在其上的 SWOT 解读是一种解释性装置，而不是独立的分析技术，这标出了该传统中综合与分析的边界。
+
+主题建模把这条书目计量线索扩展到整个语料，并加上一条时间轴。一个拟合于 2016 至 2025 年间发表的 5,821 篇摘要的十主题 LDA，把每篇摘要分配给其概率最高的主题，再从这一单次静态拟合的逐年份额中读出变化。这一设计的限度，数据本身显示不出来。一个主题份额的下降，同样可能反映重新分类而非活动减少，因为摘要会因微小的词汇差异在相邻标签之间移动；而这十个标签是作者自己从模型中读出来的，既没有第二位编码者，也没有报告主题连贯性数值。与[[meta-analysis-systematic-review|系统综述]]不同，这里没有任何环节对摘要做筛选或评估（[[askarnia-aied-topic-modeling-2026|Askarnia，2026]]）。
 
 - **“一个统计量一旦算出来就可以信任。”** 基准先检查检查本身。除了六组具名的统计量之外，每一次探针与每一项判定都在植入了效应与未植入效应的模拟评分者上运行，而一项检查未能发现植入效应的测量，会被报告为未测量，而不是作为一个结果。它的报告由自身的 markdown 与代码生成，因此每一个印出的数字都链接到它来自的文件与字段，并在构建时重新计算。[[porcaro-ai-grading-benchmark-2026|判定是一个可以被检验的设计决定]]，要在读到任何真实结果之前作出。
 

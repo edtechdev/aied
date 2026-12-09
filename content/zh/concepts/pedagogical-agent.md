@@ -1,7 +1,7 @@
 ---
 title: 教学智能体
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-11-27T10:10:00-05:00"
+source_updated: "2026-12-05T06:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,7 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 
 ## 如何研究教学智能体
 
+- **33 项实证研究中的四种角色，而其中一种占主导。** [[liu-genai-agents-education-systematic-review-2026|Liu 等（2026）]]把 2022 至 2025 年的文献分为认知—认识论、自我调节支持、情感支持与人—AI 互动智能体四类。自我调节支持是出现最多的角色，而情感与互动智能体仍然稀薄，因此承载福祉与 AI 素养主张的那几类角色，背后的证据最少。
 - **同伴与辅导者是互动产生的角色，并按社会行为来评判。** [[lin-ai-peer-collaborative-math-learning-2026|Lin 等（2026）]]让七名专家研究者与一个携带大五人格画像和动机调节的适应性智能体一起解一元二次方程，随后访谈他们。当智能体营造出非评判的空间、试探性地推理、表现出恰当的不完美并尊重他们的节奏时，参与者把它读作同伴；当它盲目附和、过早披露答案或固定行进方向时，则读作辅导者——这一转变由控制感而非正确性驱动。一位参与者觉得智能体的错误可爱，另一位则觉得无用，因此像同伴与对同伴有用是两回事，而编造的共享历史（“声称我说过一些我并没说过的话”）比任何错误答案更快地摧毁信任。
 **对话式智能体的设计与架构。** 一条反复出现的线索是智能体如何被组织，而不仅仅是驱动它们的是什么模型。[[conversational-ai-tutors-framework|对话式AI导学框架]]主张，久经验证的ITS [[ai-technologies|技术]]——[[knowledge-tracing|知识追踪]]、情感检测、[[student-modeling|学生建模]]——应当锚定生成式导学系统，保留诊断骨架，同时由[[generative-ai|生成式人工智能]]提供灵活的对话。多智能体设计把这一点推得更远：[[mooc-to-maic|MAIC]]用[[llm|大语言模型（LLM）]]驱动的、由教师、助教、同学与分析者智能体组成的课堂，取代[[online-teaching-and-learning|MOOC]]的"一段视频对N个学生"，从而大规模提供[[personalized-learning|个性化学习]]；而[[lecturaagents-multi-agent-teaching|LecturaAgents]]增加了一个[[embodied-learning|具身]]的ProfessorAgent，其TASA算法把可见的[[teacher-role|教学]]动作（书写、高亮）与学习者画像对齐。连亲子辅导也在[[paratutor-parent-child-tutoring|ParaTutor]]中成为一个双智能体问题，其中角色分离的支架让家长保持核心参与，而不被一个通用聊天机器人取代。同样的基于角色的逻辑出现在[[instructional-agents-multi-agent-course-gen|Instructional Agents]]中，由教学 faculty、设计者、助教与项目主席智能体跨ADDIE协作生成课程材料。
 
@@ -60,6 +61,8 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 **一个编排者与专门化的子智能体，而非单个通用智能体。** [[kozachek-orchestrating-scaffolding-agents-2026|Kozachek 与 Janson（2026）]]把每一轮路由给负责某一种支架机制（概念性、程序性、策略性、元认知）的子智能体，跨会话保存学习者画像，并把回复锚定在经验证的课程材料上；在他们的演示中，预测学习者向概念图增添了多少内容的是交付顺序，而不仅是机制本身。这使角色分离与排序成为架构的一部分，而不只是提示措辞。
 
 **教学行为与解题行为。** 一项核心实证发现是：产出答案不等于学习支持。[[measuring-llm-tutors-teach-vs-solve|测量LLM导学系统是教学还是解题]]表明，辅导基准上的解题分数与教学分数仅弱相关（跨八个模型 r = 0.421），据此主张基准必须单独报告面向教学的判据——引导性问题、经过校准的提示、不泄露答案的支架。这与[[stanford-evidence-base-ai-k12-2026|辅导专用与通用AI]]的证据一致：经过教学设计的导学系统配以[[guardrails|护栏]]，能够缓解原始通用聊天机器人造成的考试成绩下滑与推理受抑，保留[[desirable-difficulties|合意困难]]与有效挣扎，而不是将其短路。然而，基准仍可能高估即便是带支架的导学系统在真实环境中的表现。[[rethinking-scaffolding-llm-tutors|重思LLM导学系统中的支架]]发现，真实的学生频繁绕开聊天机器人的教学框架——这是对智能体目标与学习者自身目标之间错配的理性回应——因此采纳度必须被评估，而不能被假定。
+
+仅靠一种"扣住答案"的配置并不足够。在两个为期三周、分别有 58 名与 56 名八年级学生的项目中，一个用 Coze 搭建、被配置为支架而非作答的教学智能体，在多视角（19.91 对 17.70）、整合性（23.09 对 20.29）与创造性思维上区分出了差异，而[[critical-thinking|批判性思维]]停留在 19.05 至 19.52，是唯一未能区分出差异的维度（t = −1.214，P = .230）。产生差异的那次重新设计（20.12 对 18.41）改动的是任务而非模型：学生修复故意写错的代码，并判断自己是否同意智能体的提议（[[wang-teaching-agents-deep-thinking-junior-secondary-2026|Wang 等人，2026]]）。
 
 **在辅导与协作中的角色。** 智能体日益被定位为促进者与调解者，而非答案提供者。[[niari-ai-pedagogical-mediator-collaborative-learning|Niari的教学调解者框架]]在[[collaborative-learning|协作学习]]中重新思考AI，视其为互动性、认识论与调节性的调解者——为参与和共享[[regulation|调节]]提供支架，而不取代教师或[[agency|学习者能动性]]。具体而言，[[golrang-propact-pair-programming-2026|协作式AI辅导（ProPACT）]]把协作本身作为教学对象，提前最多30秒预测两人组的破裂，并施加侵入性极小的支架以保留[[metacognition|元认知]]。[[embodied-inquiry-ai-facilitator-physics-2026|具身探究中作为促进者的AI]]表明，AI可以通过促进已建构模型的应用来补充动手建模，而[[robot-assisted-language-learning-meta-analysis-2026|机器人辅助语言学习元分析]]发现，结果取决于机器人智能体在教学中的定位（小组式互动）甚于其技术复杂程度。智能体所扮演的*角色*是否足够，抑或它还必须*调整自身行为*，[[liao-role-adaptive-ai-companion-book-talk-2026|Liao（2026）]]对此提出质疑：一项[[k-12|小学]]"读书谈"研究发现，固定的"同学同伴"陪伴体维持了更长的互动，却抑制了学生能动性，并触及"[[affective-computing|情感]]天花板"（情绪性与面向未来的反思薄弱），据此主张角色的*标注*必须与角色*适配*的互动逻辑相配对，而非采用单一角色的整体式设计。
 
@@ -90,9 +93,12 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 
 - **教学与技术创新的主题体量大，但归因薄弱。** 一项对 99 条 LLM 创造力与知识生成记录的概览性综述，把其中 **23** 条归于教学与技术创新。它涵盖[[pedagogical-agent|教学智能体]]、[[virtual-and-augmented-reality|虚拟现实与增强现实]]环境、[[simulation|模拟平台]]与 AI 驱动的教学设计（[[koirala-llm-creativity-knowledge-scoping-2026|Koirala 等人（2026）]]）。其告诫直接关系到评估实践：一个模拟或 VR 组件本身并不证明 LLM 的贡献，这一主题必须与学习者层面的结果分开解读。该计数描述的也是发表体量而非证据强度，因为该综述未做批判性评估。
 
+角色分布是这批文献中未被报告的那一部分。[[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez 及其同事]]对可持续发展教育中生成式 AI 的 25 项研究做了一项概览性综述，发现该工具压倒性地被设定为一个作答并解释的辅导者，而很少成为一场审议中的伙伴——在那样的审议里，学生必须为自己的立场辩护。在所描述的作业中，有 44 项被分析了"谁持有立场"：学习者持有立场的有 8 项，模型提供立场的有 3 项，而在把模型当作神谕的七项研究中，双方都不必论证。课程声称自己在教的能力与智能体被赋予的角色并不匹配，而 25 项研究中有 19 项根本没有点名任何能力框架。
 ## 实践指引
 
 为学习者的能动性而设计，而不是为模型的便利而设计。优先采用辅导专用的保障措施——[[scaffolding|脚手架]]、提示、[[socratic-method|苏格拉底式提问]]、[[misconceptions|迷思]]定向——而非原始答案生成，因为解题与教学是分岔的。按用户角色（家长对孩子、同伴对同伴）分配支持，而不是通过一个单一的通用界面，并把协作视为支架化的有效目标。不要假定学生会采纳支架；要在真实情境中评估采纳度。把[[human-in-the-loop-ai|人工监督]]建入创作流程——正如[[ai-tutor-authoring-promptdecipher|PromptDecipher]]所做的那样，它把教师对机器人回应的质检作为一等公民的活动——并在质量可保之处选用更便宜的后端。分开报告教学与解题分数，并与用户一起验证生成的内容，而非假定生成即有用。
+
+在构建或采用一个智能体之前，先检查它的设计是否强制执行一个学习目标：分阶段的提示、在答案被放出之前必需的推理、不确定性的信号，以及对学生贡献了什么的记录。[[aref-designed-to-fail-agent-usability-typology-2026|Aref（2026）]]把缺少这些特征称为设计失败，而不是学生对工具的误用，并把可追溯性当作伦理使用的前提。该类型学是概念性的，其类型目前还不可测量。
 
 学习者偏好是支架质量的拙劣代理：在AI支持的数学建模中，学生在"同伴"与"助教"角色下表现最好，却在有用性与[[self-efficacy|自我效能]]上把更具指导性的"导学教师"与"优秀学生"角色评为最高（[[preferred-scaffolding-ai-mathematical-modeling|Zhu、Yang 与 Yang（2026）]]）。
 

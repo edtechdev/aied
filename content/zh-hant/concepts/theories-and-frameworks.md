@@ -1,9 +1,9 @@
 ---
 title: 理論與架構
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
@@ -71,7 +71,7 @@ ai_assist:
 - **[[tpack|TPACK]]** —— 融合科技、教學與內容的教師知識；以教師為對象的 AI 研究的預設架構。
 - **[[bloom-taxonomy|布魯姆分類法]]** —— 關於任務認知要求的共享詞彙，既用來編碼題項也用來排序題項；在教育中的 AI 裡，它已同時成為測量問題與設計問題。
 - **[[technology-acceptance-model|採納模型]]** —— 意圖作為知覺有用性與易用性的函數。被使用得如此廣泛，以致這個領域依賴意圖而非行為，本身成為一項長期批判。[[theory-of-planned-behavior|計畫行為理論]] 是這個家族的另一半：它保留了採納模型所丟棄的社會期待，也解釋了單憑知覺有用性無法解釋的意圖—行為落差。
-- **期望確認模型（ECM）** —— 滿意度作為先前期望的確認，而結果變項是持續使用而非初次採納。在一項 24 位大學部學生參與、為期一學期的社會學方法試行中，87% 認為 Copilot 良好或優秀，91% 會推薦它，但只有 57% 打算繼續使用（[[wells-genai-research-assistant-sociology-2026|Wells，2026]]）。這個落差正是該模型的重點：滿意的使用者仍可能選擇不再回來，因此滿意度與持續使用需要分開測量。
+- **期望確認模型（ECM）** —— 滿意度作為先前期望的確認，而結果變項是持續使用而非初次採納。在一項 24 位[[undergraduate-education|大學部學生]]參與、為期一學期的社會學方法試行中，87% 認為 Copilot 良好或優秀，91% 會推薦它，但只有 57% 打算繼續使用（[[wells-genai-research-assistant-sociology-2026|Wells，2026]]）。這個落差正是該模型的重點：滿意的使用者仍可能選擇不再回來，因此滿意度與持續使用需要分開測量。
 - **[[icap-framework|ICAP]]** —— 把投入排序為被動、主動、建構、互動；用來追問一段 [[student-ai-interaction|AI 互動]] 實際上能供什麼模式。
 - **[[samr-model|SAMR]]** —— 從替代到重新定義。作為成熟度敘事很受歡迎，作為測量工具則很弱。
 - **[[universal-design-for-learning|通用學習設計]]**、**[[inclusive-learning|融合學習]]** 與 **[[accessibility|可及性]]** —— 關於誰被服務到的設計架構，也是在身心障礙與 [[equity-in-ai-education|AI 教育中的公平]] 工作中最常被援引的架構。

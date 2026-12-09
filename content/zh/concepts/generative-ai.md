@@ -1,7 +1,7 @@
 ---
 title: 生成式人工智能
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T16:15:12-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 technology: [intelligent-tutoring, llm, prompt-engineering, rag]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk]
 confidence: high
 connected_resources: [skillnet]
 translation_of: concepts/generative-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:43:28-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:

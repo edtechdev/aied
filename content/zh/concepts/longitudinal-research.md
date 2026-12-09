@@ -1,7 +1,7 @@
 ---
 title: "纵向研究"
 created: "2026-11-18T03:22:52-05:00"
-updated: "2026-11-18T03:22:52-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/longitudinal-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [research-methods-aied, quantitative-research, qualitative-research, mixed-methods-research, rct, design-based-research, learning-analytics, self-report-measures, limitations-in-aied-research, interpreting-and-applying-aied-research, developmental-psychology, self-regulated-learning, student-engagement]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, song-genai-learning-partner-srl-over-time-2026, melanou-genai-learning-dynamics-longitudinal-2026, ai-lms-middle-school-longitudinal]
@@ -42,7 +42,7 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, zhang-t
 
 ## 个体内变化与个体间差异
 
-最能起作用的是稳定特质与特定场合状态之间的区分。Xu（2026）在 480 名中国本科生中每隔六周测量三次 [[feedback-literacy|AI 反馈素养]] 与 [[student-engagement|能动性参与]]，并用随机截距交叉滞后面板模型把两个层次分开。稳定特质的相关系数为 r = 0.315（p < 0.001）；个体内的交叉滞后路径则讲述了另一个关于哪个构念先动的故事。若没有这种分离，两者之间的横断面相关就会被报告为存在关系的证据，而它其实是模糊的：总体上反馈素养更高的人可能总体上参与度也更高，而两者并不互相改变。
+最能起作用的是稳定特质与特定场合状态之间的区分。Xu（2026）在 480 名中国[[undergraduate-education|本科生]]中每隔六周测量三次 [[feedback-literacy|AI 反馈素养]] 与 [[student-engagement|能动性参与]]，并用随机截距交叉滞后面板模型把两个层次分开。稳定特质的相关系数为 r = 0.315（p < 0.001）；个体内的交叉滞后路径则讲述了另一个关于哪个构念先动的故事。若没有这种分离，两者之间的横断面相关就会被报告为存在关系的证据，而它其实是模糊的：总体上反馈素养更高的人可能总体上参与度也更高，而两者并不互相改变。
 
 这正是该设计的核心贡献。这一文献中的大多数问题（AI 反馈是否建立参与、依赖是否侵蚀自我调节、使用是否预测幸福感）都是关于变化的问题，而单次测量无论样本多大都无法回答关于变化的问题。
 
@@ -72,6 +72,8 @@ Song 及其同事对 75 名大学一年级学生为期一个学期的研究，�
 - **增长曲线模型。** 三波及以上，对截距与斜率建模。确立变化的形状与速率，以及过程之间的协变。
 - **纵向准实验。** 在重复测量中比较条件，如 Melanou 及其同事对三种 AI 条件下 87 名学生为期九周的研究，各组知识都有提升（F(1, 50) = 29.8），且先前成绩调节了收益。确立某个条件是否改变一条轨迹；仍不是随机分配。
 - **经验取样与日志面板。** 高频的现场测量或痕迹数据。确立细粒度的动态；在需要反思的构念上较弱。
+- **重复访谈面板，按测得的变化分层。** 在两年间对同一批 74 名 [[k-12|K-12]] 教师做了三次半结构化访谈，保留率 93%，并在每一轮对整合质量进行分类：把实践水平发生变化的那部分教师的 104 次访谈送入需求满足分析，把水平未变化的 44 次送入需求受挫分析。需求谈话以一项测得的实践变化为索引，而不被当作一种稳定的态度，尽管这里比较的是两组访谈，而不是对什么导致了什么的检验。自陈用于对样本分类，而不是充当结果，这正是两年期、学校层面的面板在这一规模上可行的原因（[[chiu-k12-sdt-longitudinal-2026|Chiu，2026]]）。
+- **间隔不仅要足够，还要对称。** 一项对 54 名预科学生的三波研究在第 1 周、第 4 周与一项为期十五周的干预结束时评定口语论证，于是第一个窗口只有三周长，第二个窗口占了学期的大部分。一个只在中间与最后一次评定之间才移动的领域——反驳质量正是如此，从 2.25 升到 2.58——不能被归到它所跨越的那个更长的窗口上；该设计无法把一个晚出现的技能与一次做得晚的测量区分开来。把名义上的中点放在学期的前四分之一，等于把这种含混预先写进了设计（[[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed 等，2026]]）。
 
 ## 在 AI 研究中真正会咬人的威胁
 

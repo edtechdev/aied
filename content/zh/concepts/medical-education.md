@@ -1,7 +1,7 @@
 ---
 title: 医学与卫生专业教育
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-29T16:15:39-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -33,7 +33,7 @@ connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-di
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **医学与卫生专业教育（Medical and Health Professions Education, HPE）** — 对医学、护理、药学及联合健康专业人员的教学与培训。AI 正通过临床 [[simulation|模拟]]、[[reinforcement-learning|强化学习]] 训练器、[[adaptive-learning|自适应学习]]，以及在卫生专业情境中对基础学习原理（经验式、情境式与分布式认知）的应用，重塑这一领域。由于 HPE 具有高风险、以能力为基础且嵌入临床的特点，它提出了关于 AI 在技能习得、患者安全与教育者判断中的角色的独特问题。护理学是 HPE 中研究最充分的专业，在 [[nursing-education|护理教育]] 下有完整的覆盖，那里展开了本页仅以纲要形式出现的能力边界、身份形成与劳动力证据。
+> **医学与卫生[[professions-education|专业教育]]（Medical and Health Professions Education, HPE）** — 对医学、护理、药学及联合健康专业人员的教学与培训。AI 正通过临床 [[simulation|模拟]]、[[reinforcement-learning|强化学习]] 训练器、[[adaptive-learning|自适应学习]]，以及在卫生专业情境中对基础学习原理（经验式、情境式与分布式认知）的应用，重塑这一领域。由于 HPE 具有高风险、以能力为基础且嵌入临床的特点，它提出了关于 AI 在技能习得、患者安全与教育者判断中的角色的独特问题。护理学是 HPE 中研究最充分的专业，在 [[nursing-education|护理教育]] 下有完整的覆盖，那里展开了本页仅以纲要形式出现的能力边界、身份形成与劳动力证据。
 
 ## 值得思考的问题
 
@@ -52,6 +52,7 @@ AI 在医学与卫生专业教育中，是 AI 教育研究中日益增长的一�
 - **落实基础学习原理。** [[fowlin-operationalizing-learning-principles-ai|Fowlin 等人]]（在 Medical University of South Carolina 发展）主张，AI 应当被用来落实古老的学习原理——Dewey 的 [[experiential-learning|经验学习]]、[[situated-learning|情境认知]] 与 [[distributed-cognition|分布式认知]]——而非取代教育者的引导角色。AI 增强 [[personalized-learning|个性化]] 与 [[adaptive-learning|自适应]] 学习，而教师仍是 [[student-engagement|学生投入]] 与成果的核心。
 - **临床技能与强化学习。** [[residencyrl-clinical-rl-training-2026|ResidencyRL]] 用强化学习训练住院医师的临床推理与操作技能，展示了 AI 作为真实临床工作流中的技能训练伙伴。
 - **模拟与智能体 AI。** [[hdr-brachytherapy-agentic-ai-simulation-2026|近距离放射治疗中的智能体 AI 模拟]] 展示了 AI 智能体如何支持医学专业中的动手操作训练。
+- **工作场所评估是效度证据最少的 AI 应用场景。** [[kondo-ai-workplace-based-assessment-scoping-review-2026|Kondo 等人（2026）]] 梳理了 13 项将生成式 AI 应用于 Mini-CEX、DOPS 与可信赖专业活动的研究，并按 Downing 的五种效度来源归类。内容、反应过程以及与其他变量的关系得到充分覆盖，而内部结构只出现在两项研究中，后果出现在四项中。
 - **医学学习的游戏化。** [[medgame-llm-medical-education-gamification|MedGame]] 将 [[game-based-learning|游戏化]] 与 LLM 用于吸引医学生。
 - **护理与跨学科教育。** [[alrazeeni-transforming-nursing-education-ai-2026|护理教育的 AI 转型]] 记录了 AI 如何重塑护理课程与教学。本页把护理保留为医学、药学、牙科与联合健康之间的一个专业，围绕可扩展的临床能力这一共同问题来组织；护理专属的记述——一个 AI 已证实的好处止步之处的能力边界、一种明确的专业身份框架，以及学生的劳动力 [[anxiety-and-stress|焦虑]]——属于 [[nursing-education|护理教育]]，此处仅交叉引用而不复述。
 - **护理中的 AI 驱动模拟。** [[jiang-ai-powered-simulation-nursing-education-2026|Jiang 等人（2026）]] 对 19 项研究（N = 1,253）的 [[mixed-methods-research|混合方法]] [[meta-analysis-systematic-review|系统综述]]发现，AI 驱动的 [[simulation|模拟]]（GenAI/LLM、虚拟患者/模拟人、AI 增强的 VR/MR，以及 [[conversational-ai|聊天机器人]]）在最强的设计中显著改善认知知识与 [[affective-computing|情感性]] 结果（[[self-efficacy|自我效能]]、沟通信心），但对复杂的心理运动技能效果不一致——一项 [[rct|随机对照试验]] 发现 AI 辅助的模拟*劣于* 标准化患者。他们的**「真实性差距（authenticity gap）」** 概念——学习者在情感共鸣、非语言线索与触觉检查上感知到的欠缺——解释了为什么 AI 最适合高度结构化的目标（基础沟通、病史采集），并应当处在一个**阶梯式模拟连续谱**中，与人类标准化患者和临床实习并行而非替代它们。这是对该领域 [[simulation|模拟]] 线索的一种独特、以证据为锚的精炼，并与学习者偏爱被视为「善意」的人类反馈而非仅仅「胜任」的 AI 这一接受-信任发现相平行。
@@ -72,6 +73,8 @@ AI 在医学与卫生专业教育中，是 AI 教育研究中日益增长的一�
 
 - **任务分配与 SCAN 框架。** [[ai-teammate-task-distribution-medical-training-2026|Tsim 等人]] 把 AI 融入从学习者的「误用」重构为*误分类*——实时 [[metacognition|元认知]] 评估的失败。他们的 SCAN 框架（Substitute, Complement, Aid, Non-Negotiable）以 Vygotsky 的 [[sociocultural-learning|最近发展区]] 为基础，按个体学习者的发展状态分配 [[generative-ai|生成式 AI]] 任务，并把 AI 脚手架任务中的被动投入识别为一条通向技能错配的隐藏路径，它需要被从 AI 重新识别为专家协助，并配以人类 [[human-in-the-loop-ai|认识论审计者]]。
 - **人类在环的教学资产生成。** [[gen-mentor-dental-radiography-2026|Gen-Mentor]]（Dong 等人，2026）把一个视觉-语言模型骨干整合进牙科影像工作流：Faster R-CNN 定位四个目标发现（Filling, Implant, Impacted Tooth, Cavity），一个条件扩散模型生成类别特定的合成 ROI 候选，一个 VLM 产出与证据相连的说明文字，再由一个 [[llm|大语言模型（LLM）]] 重排成病例描述、对比与测验提示——这一切都在结构化专家审查之前完成。以 45 名牙科学生评估（mean SUS 72.7），它展示了 [[human-in-the-loop-ai|人类在环]] 对 AI 生成教学资产的审查，如何在保留专家对学生所见内容的监督的同时，扩展病例多样性与即时反馈支持。
+- **聊天机器人在指南知识上能追平高年级学生，但胜不过他们。** 在 30 题的牙外伤评估中，四个界面的得分在 77.1% 至 90.6% 之间，而五年级学生得分为 75.0%；在 15 组两两比较上做校正后，没有任何界面优于他们（[[davutluoglu-dental-trauma-ai-chatbot-knowledge-2026|Davutluoglu 等人（2026）]]）。
+
 - **[[automated-assessment|AI 评分]] 药学考试。** [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat, Das, Bhaumik 与 Thambi（2026）]] 把 ChatGPT-5 与人类教师对一份 21 题药学考试的评分做了比较（16 名学生），题型涵盖选择题、多选全对题、填空题、列举题、简答题与论述题。该模型在客观题上与教师高度一致（CCC 0.935–1.000），但对列举、简答（CCC ≈0）与论述（0.341–0.854）回答不可靠，而结构化[[rubrics|评分标准]]并未一致地提升一致性——这表明在卫生专业的高风险、以能力为基础的 [[assessment|评估]] 中，AI 适合规定明确的题目，而对主观的、开放式的临床推理仍需要 [[human-in-the-loop-ai|人工复核]]。
 - **一个经验证的临床沟通 LLM 评判器。** [[sophie-clinical-communication-ai-assessment-2026|Hasan 等人（2026）]] 仅从转录文本就对 3E 沟通技能打分，其评判器对人类评定者共识达到 Pearson 0.759 与 ICC(A,1) 0.746，落在单个人类评定者的散布范围之内，尽管其最弱的维度（Be Explicit）并未随问诊次数改善。这两条工作线索测量的都是沟通行为而非自我报告；[[empathy|共情]] 汇集了关于它们所服务的这一构念之教学与测评的已知内容。
 - **基于情境的卫生教育中的 GenAI。** [[genai-scenario-based-healthcare-education-2026|Neto 与同事（2026）]] 系统综述了卫生教育中跨基于情境、案例、问题与模拟的学习里 GenAI 的 23 项研究（PRISMA 2020）。其核心发现是 **[[prompt-engineering|提示设计]] 充当教学规约**——把专家编写中隐含的认知目标与质量标准编码出来——但只有 34.8% 的研究让生成内容与教学框架对齐，也只有 34.8% 的研究报告了足以复现的提示细节。GPT-4 主导了实现（44.4%），混合式 [[human-ai-collaboration|人机协作]] 胜过全自动方法，而证据对高阶认知技能最强、在其他地方则不一致。这为医学教育中的 [[simulation|情境/模拟式]] 与 [[problem-based-learning|问题式]] [[pedagogy|教学法与教学策略]] 提供了验证与整合质量上的 [[benchmark|基准]]。
@@ -88,7 +91,7 @@ AI 在医学与卫生专业教育中，是 AI 教育研究中日益增长的一�
 
 - **卫生专业的创造力文献大多不是实验研究。** 一项 PRISMA-ScR 范围综述专门考察医学与卫生研究与教育中 LLM 在创造力与知识生成上的应用，于 2025 年 5 月 7 日检索 PubMed、Google Scholar 与 Dimensions，共编入 **99** 条记录（[[koirala-llm-creativity-knowledge-scoping-2026|Koirala 等（2026）]]）。其设计构成为 38 篇综述、20 项调查、18 篇概念论文、16 项实验研究与 7 篇理论论文，因此 99 条中有 63 条属非实验研究；纳入标准要求具备医学或卫生应用，这使它成为一幅学科层面的地图，而非通识教育的地图。
 
-- **护理就绪度不是护理结果。** 在该综述的“创造力在教育中”主题（**23** 条记录）内，最清晰的内部区分是 AI 系统能产出什么与学习者随后能在无辅助时做什么。作者特别指出的[[nursing-education|护理]]条目测量的是构念之间的关联，例如 AI 能力自我效能、态度与创新心态，并不评估使用 LLM 的效果（[[koirala-llm-creativity-knowledge-scoping-2026|Koirala 等（2026）]]）。与该学科自身的证据缺口并读，实用的检验不变：辅助下的表现必须先经受住一项无辅助任务，才算得上学习。
+- **护理就绪度不是护理结果。** 在该综述的“创造力在教育中”主题（**23** 条记录）内，最清晰的内部区分是 AI 系统能产出什么与学习者随后能在无辅助时做什么。作者特别指出的[[nursing-education|护理]]条目测量的是构念之间的关联，例如 AI 能力自我效能、态度与创新[[mindset|心态]]，并不评估使用 LLM 的效果（[[koirala-llm-creativity-knowledge-scoping-2026|Koirala 等（2026）]]）。与该学科自身的证据缺口并读，实用的检验不变：辅助下的表现必须先经受住一项无辅助任务，才算得上学习。
 
 ### 为什么它重要
 
@@ -99,7 +102,7 @@ HPE 是一个高风险、以能力为基础的领域，AI 的好处（可扩展�
 - **课程究竟教了什么关于数据来源的东西。** [[giancotti-data-provenance-health-ai-curricula-2026|Giancotti 等（2026）]]对 36 个美国卫生 AI 项目的公开宣传课程编码，发现伦理在 29 个（80.6%）中被覆盖，但数据来源在结构或数据集局限层面只有 8 个（22.2%），没有任何项目涉及计算的环境成本，七个硕士学位项目也无一达到数据来源的门槛。在 92 位具名教师中，76.1% 来自计算学科，3.3% 来自社会科学或人文学科。这一缺口具有临床后果：论文开篇所述的部署失败是在上游引入的，即训练数据如何被生成或标注，而这是一项可教的胜任力，课程似乎并未承载它。
 - **使用已经跑在教学前面。** 在 310 名卫生科学学生中，90% 用过 ChatGPT，而 82.6% 没有接受过正式的 AI 教学；使用频率与更高的 GPA 相关，61% 报告了[[ethics|伦理]]关切（[[alshahrani-health-sciences-ai-use-2026|Alshahrani 等，2026]]）。
 
-撒哈拉以南非洲的证据使这一缺口在物质受限的条件下变得具体。在一所加纳公立大学六个联合健康专业中调查 417 名本科生时，[[ago-prompt-literacy-allied-health-2026|Ago 等（2026）]]发现 76.3%（n = 318）此前未接受过关于负责任使用 AI 的任何教学，而学生把付费订阅与网络连通性列为使用上的限制之一。他们要求的是课程而非禁令：AI 素养与能力建设获得 185 个编码，占所建议支持策略的四分之三以上。
+撒哈拉以南非洲的证据使这一缺口在物质受限的条件下变得具体。在一所加纳公立大学六个联合健康专业中调查 417 名[[undergraduate-education|本科生]]时，[[ago-prompt-literacy-allied-health-2026|Ago 等（2026）]]发现 76.3%（n = 318）此前未接受过关于负责任使用 AI 的任何教学，而学生把付费订阅与网络连通性列为使用上的限制之一。他们要求的是课程而非禁令：AI 素养与能力建设获得 185 个编码，占所建议支持策略的四分之三以上。
 
 ## 对卫生专业教育者的启示
 
@@ -120,6 +123,6 @@ HPE 是一个高风险、以能力为基础的领域，AI 的好处（可扩展�
 
 ## 实验室课程中的图谱式教学
 
-中国一门病毒学实验课上的 2026 年准实验，围绕课程知识图谱、有图谱依据的检索助手、带已发表阈值的自适应路由以及虚拟模拟重建了整个模块，然后把 30 名学生与未改动课程中的 30 名学生做了比较。实验班在期末理论考试上高出 11.4 分（d = 1.39），在实验室操作检查表上高出 13.3 分（d = 1.61）。（[[ai-multifactorial-virology-lab-teaching-2026|Liu 等，2026]]）
+中国一门病毒学[[virtual-labs|实验]]课上的 2026 年准实验，围绕课程知识图谱、有图谱依据的检索助手、带已发表阈值的自适应路由以及虚拟模拟重建了整个模块，然后把 30 名学生与未改动课程中的 30 名学生做了比较。实验班在期末理论考试上高出 11.4 分（d = 1.39），在实验室操作检查表上高出 13.3 分（d = 1.61）。（[[ai-multifactorial-virology-lab-teaching-2026|Liu 等，2026]]）
 
 这些数字附带两点告诫：分配是按整个班级进行的，因此聚类未被建模、区间很可能过窄；而且四个组成部分是一起引入的，因此效应属于整个组合，而不属于知识图谱或那个助手。

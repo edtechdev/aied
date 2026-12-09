@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "教育技术开发者"
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-11-18T03:24:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 translation_of: concepts/educational-technology-developers
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -62,6 +62,8 @@ connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring
 **证据基础比它看起来更弱。** [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]] 审计了 14 项声称 AI 改善教育的元分析，发现没有一项能支撑其主张：除两项之外，所有分析都把干预定义为一个工具而非一种教学干预，59 项经审原始研究中有 61% 存在效度问题，凡有报告处异质性都很高，调节效应分析功效不足，而发表偏倚从未得到有效评估。一项被撤稿的[[meta-analysis-systematic-review|元分析]]仍被 60% 的抽样后续论文当作权威引用。对开发者而言，"AI 改善学习"是一个产品类别主张，而不是设计输入。
 
 **报告不确定性与全部成本，而不只是准确率。** 对 [[stanbkt-bayesian-knowledge-tracing|StanBKT]] 而言，贝叶斯推断在预测上买不到任何东西，却在能说清哪些效应可信上买到一切。[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]] 报告了检索消融、量化感知[[llm-training-and-fine-tuning|微调]]、VRAM、每次查询能耗，以及对照检索到的开放资源测量的[[hallucination-risk|幻觉]]——并附作者自己的告诫：该系统不是一个经过验证的辅导系统。这正是使一项部署主张可被检验的 [[ai-ed-evaluation|evaluation]] 纪律。
+
+**一个总体的平均指标可以掩盖模型变差的那个阶段。** GRACE 把一个已有的图[[cognitive-diagnosis|认知诊断]]骨干网络包进持续更新之中：每个 128 维节点嵌入被拆成阶段专属的一半与阶段通用的一半，因此当新学生与新练习到来时，参数数量与每实体的 [[learning-analytics|学习分析]] 存储都保持不变。它在多数数据集—骨干网络组合上胜过朴素微调（在 ASSIST-17 上 AUC 0.7108 对 0.7046），但在多数设定下，完全重训练仍在排序质量上胜出，而且带符号的平均遗忘处处为负 —— 在 ASSIST-17 上，GRACE 比微调丢失了更多早期阶段的准确率（AF-ACC −0.2093 对 −0.1654）。按阶段分别报告指标（[[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu 等（2026）]]）。
 
 ## 与教师和学习者共同设计
 

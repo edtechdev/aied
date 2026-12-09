@@ -1,7 +1,7 @@
 ---
 title: "法律教育"
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-11-29T14:05:37-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,7 +15,7 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -51,7 +51,7 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 
 证据基础目前薄弱且以政策为主。有一篇实质性的文章支撑本页：[[gutowski-hurley-genai-policy-legal-education-2025|Gutowski 与 Hurley（2025）]]调查并比较了 ABA 认可的美国法学院的机构性生成式 AI 政策，并提出了一个治理框架。这种不平衡本身就是一个发现，本页如实指出它，而不是粉饰。
 
-实验证据正开始出现：[[xie-genai-mystery-game-legal-education-2026|Xie 等（2026）]]把 84 名法学本科生随机分配到由生成式 AI 创作的推理角色扮演游戏，或同一位教师的讲授，结果游戏组在知识与推理后测上的得分远高（partial *η*² = 0.566）。
+实验证据正开始出现：[[xie-genai-mystery-game-legal-education-2026|Xie 等（2026）]]把 84 名法学[[undergraduate-education|本科生]]随机分配到由生成式 AI 创作的推理角色扮演游戏，或同一位教师的讲授，结果游戏组在知识与推理后测上的得分远高（partial *η*² = 0.566）。
 
 ## AI 如何出现在法律教育中
 
@@ -61,6 +61,7 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 - **任务特定的画像，而非排行榜。** 在盲测协议下，同一批开箱即用的模型虽达到了人类律师考试水平（累计 26–79 分，满分 100），却在公证人考试上全部失败——该考试要求在严格的形式约束下进行目标导向的法律规划——且被其中刻意设置的陷阱所误导（[[llm-turing-test-italian-legal-exams-2026|Bertoli 等人（2026）]]）。
 - **期刊、模拟法庭与咨询。** 筛选投稿、准备辩护，以及使用基于历年试题、参考答案与课程材料训练的自定义模型来支持[[student-support-and-success|学业支持]]项目。
 - **评价与诚信。** 反复出现的问题案例：未披露的起草、引用不存在的权威，以及不再测量无辅助分析的考试。
+- **单个学者就能搭建的模拟客户。**一个一年级宪法学辅导课把由演员扮演的客户访谈，换成了一个语音智能体——由一位没有编程经验的法律学者借助 AI 编程工具、花费约 500 美元搭建而成；23 名受访者中有 18 名表示它帮助自己应用了比例原则，而转录记录显示事实与法律的区分只是不均等地得以维持（[[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves（2026）]]）。
 
 - **一项覆盖 82 项作品的综述，多数为非实证。** [[lorteau-sarro-ai-legal-education-2025|Lorteau 与 Sarro（2025）]]绘制了来自 26 个国家的 82 项作品；74% 出现在 2023 年之后，只有 22 项是实证研究。无辅助的模型能通过法学院评估，但排名低于学生，而详细的指令与提供的权威材料能改善表现，却未使其可靠。该综述的实际用途是生成材料、模拟、写作辅导与 AI 技能教学；其核心风险是被动依赖，而[[assessment-validity|评估]]是压力点。
 

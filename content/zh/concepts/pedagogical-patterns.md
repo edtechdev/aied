@@ -1,7 +1,7 @@
 ---
 title: 教学法模式
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [designing-ai-into-learning]
 connected_resources: [learning-design-wiki]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -81,7 +81,7 @@ connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2
 
 一项针对 13 名学生的在线数据库课程前后测研究，使用基于刻意 AI 失败案例的每周"批判—精炼"循环，成绩从 7 分制中的 4.25 升到 6.83（t(12) ≈ 5.10, p < .001, d = 1.49），但由于没有对照组，增益无法与 [[curriculum-design|课程]]或教师分离（[[pedagogy-ai-mistakes|Hosseini, 2026]]）。一项对 72 项计算教育研究的 [[meta-analysis-systematic-review|系统综述]]报告，错误分析是一种*独立的胜任力*：学生在纠正 LLM 生成的代码上显著差于传统编程考试任务（[[kumar-genai-computing-education-systematic-review-2026|Kumar et al., 2026]]）。本知识库中没有文章报告对错误示例教学本身的受控检验。
 
-### 带自我解释的样例
+### 带自我解释的[[worked-examples|样例]]
 
 **证据：混杂——两半结果背离。** 样例以缺失待补的理由或待找的错误呈现；学生补全或修复它，解释自己的推理，然后尝试下一题。
 
@@ -173,7 +173,7 @@ connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2
 
 ## 情境与学科
 
-模式决定情境需要什么，而若干模式只在一种环境中被检验。合并估计使这种依赖成为[[quantitative-research|定量的]]：在 35 项实验与准实验研究、175 个效应量中，生成式 AI 对本科生[[learning-gains|学业表现]]的合并效应为 g = 0.46，而教学模式对其有调节作用（Q = 14.63, p = 0.001）。翻转课堂在 7 个效应量上达到 g = 1.96，传统课堂为 g = 0.46，[[self-directed-learning|自主学习]]为 g = 0.26（[[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing 等，2026]]）。干预时长也有调节作用，学业表现效应从 0 至 4 周的 g = 5.07 降到 12 周以上的 g = 0.01。作者把极大的短时长估计当作描述性的，而非可推广的，因此"教学中的 AI"的效应量是关于一种设计的主张，而本页的模式正是那些设计。
+模式决定情境需要什么，而若干模式只在一种环境中被检验。合并估计使这种依赖成为[[quantitative-research|定量的]]：在 35 项实验与准实验研究、175 个效应量中，生成式 AI 对[[undergraduate-education|本科生]][[learning-gains|学业表现]]的合并效应为 g = 0.46，而教学模式对其有调节作用（Q = 14.63, p = 0.001）。翻转课堂在 7 个效应量上达到 g = 1.96，传统课堂为 g = 0.46，[[self-directed-learning|自主学习]]为 g = 0.26（[[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing 等，2026]]）。干预时长也有调节作用，学业表现效应从 0 至 4 周的 g = 5.07 降到 12 周以上的 g = 0.01。作者把极大的短时长估计当作描述性的，而非可推广的，因此"教学中的 AI"的效应量是关于一种设计的主张，而本页的模式正是那些设计。
 
 - **线上与异步。** 回忆与间隔、苏格拉底式变体、带自我解释的样例、提示支架的使用、异步 [[oral-assessment|口头评估]]，以及向 AI 传授的部署。异步环境使*排序*成为承重结构，因为系统无法看到学生是否先尝试过。
 - **面对面与混合。** [[productive-failure|生产性失败]]、错误分析、翻转变体、口头代码评审、有脚本的协作，以及概念转变研究。课堂时间往往被重新分配而非被取代——在口头评审模式中，讲座改为视频，从而让课堂时间容纳访谈。

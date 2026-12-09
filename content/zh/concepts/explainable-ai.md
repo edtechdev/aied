@@ -1,7 +1,7 @@
 ---
 title: 可解释 AI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -106,6 +106,8 @@ Kainth（2026）主张，一项决定能否被质疑，在任何解释被写出�
 **模型说自己用了什么，既取决于数据，也取决于模型家族。** 在同一批学生上比较七个模型，[[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar 等（2026）]]发现符号方法倚重认知与[[motivation|动机]]因素，子符号模型倚重认知层面、习得知识与性别，而两者都大体忽略了元认知因素，神经符号模型则使用了更为整合的一组因素。同样的学生、同样的指标，产生了关于"什么重要"的不同说法，因此与[[learning-theories|学习理论]]的一致性，成为一个关于归因的主张，而不是关于准确率的主张。
 
 用来认证解释质量的指标并不测量契合度。在一项有 166 名参与者、比较三种显著性方法（LIME、Grad-CAM、Guided Backpropagation）的预注册研究中，满意度与信任评分在各条件间持平，一项任务测量偏好 Grad-CAM，而数学忠实性指标偏好 Guided Backpropagation——三类证据分别指向三种不同的方法（[[kares-xai-evaluation-alignment-2027|Kares 等，2027]]）。有些指标—表现关系甚至朝着与指标本欲认证的方向相反的方向运行。忠实性分数是关于模型的证据，而不是关于用户能否据此行动的证据。
+
+一个推荐器可以携带解释，却仍然无法支撑那些解释本应支持的主张：在单门课程的 Moodle 日志上，基于路径的解释与反事实解释使排序质量保持在高位，而目录层面的流行度偏差在公平性训练与多样性重排之后依然存在，反事实稳定性也只是中等程度地成立（[[fair-explainable-edu-recommendations|Evangelista 与 Bukhari（2026）]]）。指出一次推荐背后的特征，并不能说明它所取材的那个池子是否公平。
 
 ## 把可解释性作为问责实践来教
 

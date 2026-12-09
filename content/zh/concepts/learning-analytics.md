@@ -1,7 +1,7 @@
 ---
 title: 学习分析
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:05:37-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -84,7 +84,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 面向学习者的仪表盘的好坏只取决于其触达：在一项香港九年级写作研究中，一个提示分类器达到宏 F1 0.757，46 名学生中约三分之一打开了三个生成式 AI 使用仪表盘，而抄袭与学习导向[[prompt-engineering|提示]]上的组差不显著（[[learning-analytics-genai-secondary-writing-2026|Fong 等人（2026）]]）。
 
-分析可以在学生接触作业之前就审计作业本身。在四个聚焦小组、26 名 STEM 本科生的研究中，讨论板被感知的有用性跟随的是提示的认知要求而非平台，因此设计回应是一个能对草稿提示分类并提出修改建议的教师仪表盘（[[reding-discussion-boards-tam-ai-analytics-2026|Reding、Gartner 与 Nugent，2026]]）。检测有着镜像的盲区：把 5,000 多条提示与一个 572 题的题库比对，有 121 条越过了 75 的相似度阈值，人工复核确认其中 74 条为寻求解答，因此逐字抄袭可见，而改写不可见（[[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski、Barry 与 Dosse，2026]]）。
+分析可以在学生接触作业之前就审计作业本身。在四个聚焦小组、26 名 STEM [[undergraduate-education|本科生]]的研究中，讨论板被感知的有用性跟随的是提示的认知要求而非平台，因此设计回应是一个能对草稿提示分类并提出修改建议的教师仪表盘（[[reding-discussion-boards-tam-ai-analytics-2026|Reding、Gartner 与 Nugent，2026]]）。检测有着镜像的盲区：把 5,000 多条提示与一个 572 题的题库比对，有 121 条越过了 75 的相似度阈值，人工复核确认其中 74 条为寻求解答，因此逐字抄袭可见，而改写不可见（[[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski、Barry 与 Dosse，2026]]）。
 
 [[qualitative-research|质性]]数据的频率编码是入口而非裁决：在一项有十名参与者的研究中，有些教师把频率编码读作一种有成效的进入方式，另一些则警告它们掩盖了稀有但关键的回应，因此该设计把每个聚合视图都链接回逐字学生文本（[[wordstream-glass-learning-analytics|Nguyen 等人（2026）]]）。
 
@@ -150,6 +150,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 仪表盘与早期预警系统集中了[[automation-bias|自动化偏见]]的风险：一个标记断言了一项判断，而人可能因为该标记存在而接受它，而不是因为它被核查过。
 
 在多模态指标保持不变、仅加入叙事性解释的情况下，职前教师的解读（η² = 0.166）与意义建构（η² = 0.220）都有提升，而可行动的转化没有变化——瓶颈在解释层，而不在数据（[[liu-teaching-analytics-dashboard-2026|Liu 等，2026]]）。
+
+**当教师能改动学生的作业时，仪表盘才改变实践。** 三位中学数学教师在同一任务上使用同一个交互式仪表盘，且每次都遵循同样的顺序——查看提交、干预、提示反思——却朝向不同的目的：集体核实、学生主导的检验，以及教师主导的验证（[[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma 与 Olsher（2027）]]）。把他们的实践与寻常分析区分开的是可编辑性。教师可以改动学生的提交——在一幅意在显示方正性的图上加一个矩形——再把它投射回去，从而把一次学生推理的展示变成全班必须回答的反例。一个只可视化推理的分析层，把干预留给教师能即兴发挥的任何东西。
 
 ## 常见误解
 

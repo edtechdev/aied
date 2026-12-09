@@ -1,7 +1,7 @@
 ---
 title: "影子 AI"
 created: "2026-11-18T03:22:59-05:00"
-updated: "2026-11-18T03:22:59-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -16,7 +16,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/shadow-ai
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
@@ -24,7 +24,7 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **影子 AI** —— 机构内部人员使用机构尚未批准、审查、甚至未曾登记在册的 AI 工具。这个词来自影子 IT，但对象不同：影子 IT 是用未经批准的系统替换已批准的系统，主要发生在信息处理领域；而影子 AI 涵盖的是生成内容、支持决策、执行知识工作的工具。因此，控制的重心从管理访问权限转向规范使用行为，而使用工具的人通常正是做出判断的那一位。
+> **影子 [[generative-ai|AI]]** —— 机构内部人员使用机构尚未批准、审查、甚至未曾登记在册的 AI 工具。这个词来自影子 IT，但对象不同：影子 IT 是用未经批准的系统替换已批准的系统，主要发生在信息处理领域；而影子 AI 涵盖的是生成内容、支持决策、执行知识工作的工具。因此，控制的重心从管理访问权限转向规范使用行为，而使用工具的人通常正是做出判断的那一位。
 
 ## 值得思考的问题
 
@@ -54,7 +54,7 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 
 ## 教育者如何为其辩护
 
-德国研究的贡献在于一个序列，而非一个计数。教育者首先按某种使用是否契合专业角色来分类：准备材料、组织内容与生成示例被视为角色支持性的；撰写邮件措辞落在角色之外；产出取代学生思考的作品则是有问题的。随后他们援引效率，把节省时间本身当作充足的理由。再往后他们加上价值主张，即材料更好或更多样，而不仅仅是更快。最后以一个责任转移收尾：工具是中立的，决定由教育者做出，而教育者仍对送到学生面前的东西负责。
+德国研究的贡献在于一个序列，而非一个计数。教育者首先按某种使用是否契合专业角色来分类：准备材料、组织内容与生成[[worked-examples|示例]]被视为角色支持性的；撰写邮件措辞落在角色之外；产出取代学生思考的作品则是有问题的。随后他们援引效率，把节省时间本身当作充足的理由。再往后他们加上价值主张，即材料更好或更多样，而不仅仅是更快。最后以一个责任转移收尾：工具是中立的，决定由教育者做出，而教育者仍对送到学生面前的东西负责。
 
 最后这一步正是机构应当研究的。它也正是让禁令显得不相干的那一步，因为实施禁令的人已经相信自己行使了判断。该论文把它读作道德正当化而非规避，这比简单的违规是更令人不安的发现。
 
@@ -103,6 +103,8 @@ IT 与政策人员可以把批准变成一项路由决定。一个列出获准�
 **"一纸禁令就能终结它。"** 在 ASU 调查中，30.3% 的 K-12 教育者知道有政策，22 人承认违反了其中一项。没有获准替代方案的禁止改变的是使用发生的地点，而不是它是否发生。
 
 **"这是学生的问题。"** 这里的每一项研究都关于教育者：备课、评分、沟通、翻译。学生的故事是真实的，但它并不是附带管理权限的那一个。
+
+**学生从另一条路径抵达它。** 在利物浦的访谈中，学生把 Grammarly 称为语法与润色工具，而不是一种 AI 工具；报告指出，许多学生可能根本不知道这类软件内含 AI，因此一项会触发 [[ai-use-disclosure|披露]] 义务的使用，可能在无人将其认作 AI 使用的情况下发生。七次访谈与 331 条自由文本评论无法估量问题的规模；它们定位的是机制，而这是一个定义上的缺口，而非隐瞒。该工具从未获得批准，也没有任何人决定要把它藏起来（[[hands-ai-or-nay-student-benefits-limitations-2026|Hands 等，2026]]）。
 
 **"意识培训就能解决。"** 94% 使用过这些工具，54% 知道政策，而当人们被告知时，这 40 个百分点的差距并没有缩小。缩小它的是一个可用的替代方案，以及一条通往批准的短路径。
 

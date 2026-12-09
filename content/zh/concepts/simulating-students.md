@@ -1,7 +1,7 @@
 ---
 title: 模拟学生
 created: "2026-08-12T22:10:30-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 connected_faqs: [checking-whether-educational-ai-works, making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 foundations: [agentic-ai, teacher-role]
@@ -9,7 +9,7 @@ technology: [cognitive-diagnosis, generative-ai, intelligent-tutoring, knowledge
 audience: [instructors]
 confidence: high
 translation_of: concepts/simulating-students
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -91,6 +91,8 @@ CogEvolution 建模认知动态而非静态人格——一个[[icap-framework|IC
 
 **模拟来访者移除了澄清阶段，受训者的行为也随之改变。** [[rudolph-llm-simulated-counselling-clients-2026|Rudolph 等（2026）]]在 GeCCo 类别系统下比较了 64 段人—人聊天咨询角色扮演与 74 段人—LLM 对话（Mixtral 8x7B，4-bit），发现 LLM 来访者直接披露其提示中嵌入的问题，而不是绕着它转。咨询者因此在 17.63% 的编码行为中到达问题解决，而人类来访者条件下为 10.67%，更多依赖事实性反映而非促进性引导，并更常以客套收尾（11.95% 对 5.95%）。设计后果是：主要建立在模拟来访者之上的课程，训练的是会谈的后半段；引出对方不情愿的叙述恰恰是模拟来访者跳过的那一步，因此让来访者有所保留的提示可以把它恢复。
 
+模拟病人可以产生一种「感觉得到的」增益，却没有行为改变的证据。一次角色提示的 GPT-4o 对话把医学生的自评沟通胜任力提高了 0.94 分，而他们对这次反馈有用性的评定与增益无关，也没有对照组把练习与新鲜感区分开来（[[muller-role-prompted-gpt-empathetic-communication-2026|Müller 等，2026]]）。
+
 ## 与其他概念的关联
 
 模拟学生处于 [[simulation|模拟]]、[[student-modeling|学习者建模与自适应教学]] 与 [[knowledge-tracing|知识追踪]] 的交汇处。它是 [[generative-ai|生成式人工智能]] 在教育中的一种独特用途（建模学习者而非辅导他们），也是 [[agentic-ai|智能体式 AI]] 多智能体系统的一个应用。它支撑 [[intelligent-tutoring|智能辅导]]、[[adaptive-learning|自适应学习]]、[[personalized-learning|个性化学习]] 与 [[teacher-role|教师角色]] 的发展，并与 [[professional-training|专业培训]] 中的患者模拟（如 [[special-education|特殊教育]] 与 [[medical-education|医学教育]] 场景）相重叠。在范式层面，[[agent-based-educational-science-2026|Zhang, Jiang 与 Tang（2026）]] 将其推向评估之外：他们的立场论文认为教育科学在理论与数据、方法工具之间存在结构性错配，并提出基于智能体的教育科学（agent-based educational science）——由智能体建模学习者、教师、[[parents-and-families|家长]] 与同伴，而模拟装置本身（而非单个智能体）充任研究仪器，生成时间上延展的发展轨迹与反事实设计，这些在课堂中运行则缓慢、昂贵或伦理上不可行，经验数据被重新定位为校准、验证与边界条件。该论文报告了没有任何此方面的实证验证：学生发展智能体仅在概念上被规定，作者自己的综述也承认 [[llm|LLM]] 仍然缺失个体间变异，而验证生成式社会模拟仍是该领域未解的挑战，因此「模拟将改变证据与复制如何运作」这一主张只是一个提案而非已证明的结果。
@@ -102,6 +104,8 @@ CogEvolution 建模认知动态而非静态人格——一个[[icap-framework|IC
 关键区分在于**表征一个真实学习者**与**生成一个合成学习者**。[[student-modeling|学习者建模与自适应教学]] 是为一个实际学生构建计算表征的实践——他们知道什么、感受如何、需要什么——使自适应系统能为*那个*学习者个性化教学。而模拟学生则按需*创造*虚构学习者，目的不是服务某个真实个体，而是代表一个队列，使教学法与 [[ai-technologies|AI 系统]] 能离线接受测试。
 
 两者是互补而非竞争的。一个高保真的模拟学生通常*包含*一个学生模型（一个认识状态、一套错误概念、一份 [[student-engagement|投入]]画像），并依赖 [[student-modeling|学习者建模与自适应教学]] 与 [[knowledge-tracing|知识追踪]] 所形式化的同样构念。两者共享的效度挑战也是同一个：表征必须忠实反映学习者的真实状态，而非系统的默认行为。但*目的*不同——学生建模诊断真实学习者以便对其行动；模拟制造学习者以便测试或训练。这就是为什么模拟学生研究日益被用于审计 AI（见下文），而学生建模研究仍面向在线 [[adaptive-learning|自适应学习]] 与 [[personalized-learning|个性化学习]]。
+
+**数字孪生**一词被同时用在这两侧，但它不该如此。实验台架的孪生镜像的是设备状态，属于[[virtual-labs|虚拟与远程实验室]]；而学习者的孪生则是一个被维护得足够新、可以向前推演的学生模型——这正是模拟学生之所需，也是模拟学生借用其数据模型、却不借用这个隐喻的原因。
 
 镜像问题则朝相反方向运行。[[ai-avatars-and-synthetic-instructors|AI 化身与合成教师]]模拟的是教书的人而不是学习的人，因此模拟学生让一种方法接受审视，而合成教师站在学习者面前，学习者既是受益者也是评判者。
 

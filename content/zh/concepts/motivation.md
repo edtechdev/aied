@@ -1,7 +1,7 @@
 ---
 title: 动机
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -10,7 +10,7 @@ connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/motivation
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 
 一项 42 项研究的元分析（56 个效应量，6,059 名学生）发现，GenAI 支持的学习使动机提高 Hedges' g = 0.764（95% CI [0.566, 0.962]）—— 但 I² = 93.7%、95% 预测区间为 [−0.689, 2.217]，该均值掩盖了效应近乎为零或为负的情境（[[genai-learning-motivation-meta-analysis-2026|Fang 等（2026）]]）。
 
-- **不加反思的使用侵蚀动机 —— 对男性尤甚。**不加思考地使用 GenAI（未经检验地接受答案）预测了 487 名本科生中更低的动机（β = −0.54）与更低的[[self-efficacy|自我效能]]（β = −0.37），且动机效应在男性学生中显著更强，自我效能效应在女性学生中更强（[[genai-thoughtless-use-self-directed-learning-2026|Zhao 与 Gu，2026]]）。
+- **不加反思的使用侵蚀动机 —— 对男性尤甚。**不加思考地使用 GenAI（未经检验地接受答案）预测了 487 名[[undergraduate-education|本科生]]中更低的动机（β = −0.54）与更低的[[self-efficacy|自我效能]]（β = −0.37），且动机效应在男性学生中显著更强，自我效能效应在女性学生中更强（[[genai-thoughtless-use-self-directed-learning-2026|Zhao 与 Gu，2026]]）。
 
 - **削减挫折不等于维持动机。**一项三臂[[rct|RCT]]发现，有脚手架的导学系统与无限制的 ChatGPT 同等地削减了挫折（3.21 与 3.13 对 4.09），但只有有脚手架的导学系统提高了内在动机（2.82 对 2.42，p < .001）；ChatGPT 没有（2.64，p = .076）（[[bassner-performance-learning-dissociation-ai-programming-2026|Bassner 等（2026）]]）。
 
@@ -75,11 +75,15 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 
 一种对话格式可以在不改善总体评价的情况下提高动机：在 222 名高一学生中，教师–教师对话比教师–学生格式更能提高具体经验高的学习者的 ARCS 动机（b = 0.162，p < .001），却在总体评价上显著更低（b = -0.126，p = .005）（[[tts-dialogue-lessons-learner-characteristics-2026|Watanabe 等（2026）]]）。
 
-动机塑造学生如何框定工具，而框定承载了[[metacognition|元认知]]的回报：**[[cui-motivation-roles-metacognitive-genai-2026|Cui 等（2026）]]**发现，协作者角色 —— 占日志的 7.5% —— 是唯一产生完整元认知链条的，而外在驱动的学生在 64.6% 的日志中把 GenAI 当作替代工具，且未产生高阶连接。
+动机塑造学生如何框定工具，而框定承载了元认知的回报：**[[cui-motivation-roles-metacognitive-genai-2026|Cui 等（2026）]]**发现，协作者角色 —— 占日志的 7.5% —— 是唯一产生完整[[metacognition|元认知]]链条的，而外在驱动的学生在 64.6% 的日志中把 GenAI 当作替代工具，且未产生高阶连接。
+
+这两种预测因子不能互换。动机取向区分了高阶[[metacognition|元认知]]编码的占比 —— 评价与精加工在内在动机的消息中占 25.2%，在外在动机的消息中占 9.4% —— 但共现网络在两个轴上都没有差异（ENA1 U = 1740.00，p = 0.26；ENA2 U = 1272.00，p = 0.08）。类别上的差距属于角色：替代工具日志完全不含评价或精加工，而协作者日志有 82.4% 属于监控、评价与精加工。动机预测的是一段对话中有多少部分是评价性的，而不是评价是否跟随在监控之后（[[cui-motivation-roles-metacognitive-genai-2026|Cui 等（2026）]]）。
 
 **动机增益是构念特定的，而非一般的。****[[genai-writing-program-primary-l2-motivation-engagement|Lu 等（2026）]]**发现，一个为期九周、面向 301 名五、六年级学习者的 GenAI 支持的[[writing-education|写作]]项目，提高了他们理想的 L2 写作自我与学业韧性 —— 动机的抱负成分与复原力成分 —— 而成长型思维未变；唯一的成长型思维增益出现在对照组，且未通过多重比较校正。学生把这一转变归因于看到流利的文本由他们已知的词汇建构而成，这使成功的写作感觉可达。因此动机不是一个可由 AI 统一调大的旋钮：改善的是“一个人*能够*写好”的信念，而非“能力随努力增长”的信念。当 GenAI 本身就是相关性干预时，也出现同样的构念特定性。**[[genai-math-relevance-intervention-2026|Guo、Fryer 与 Shum（2026）]]**让**218 名高中生**花一小时与一个[[conversational-ai|聊天机器人]]进行半结构化对话，话题是针对[[math-education|数学]]的个人相关性；集体、班级层面的版本提高了作为认同的相关性（F = 4.35，p = .014，η² = 0.04；对对照组 F = 11.11，p = .001，η² = 0.073 —— 中等效应），并在结构方程模型中预示了一周后对某一具体课的相关性（β = 0.18，p < .01），而对数学课的兴趣没有变化（F = 0.29，p = .75，η² = 0.003）。作者把这一脱钩归因于剂量：单一一小时课程太短，相关性增益无法固化为对课程的兴趣。
 
 一个效用价值干预并非一致有益：一个有脚手架的版本在职前教师的知识整合上未产生总体增益，且*损害了*入门时感知效用价值高的学习者，这是一种主张把动机支持与学习者起点相匹配的能力–处理交互（[[utility-value-intervention-teach-responsibly-genai-2026|Boos、Eder 与 Lachner（2026）]]）。
+**兴趣有其对象，而 AI 本身就可以是其中之一。****[[bewersdorff-ai-interest-cs-stem-2026|Bewersdorff 等（2026）]]**用平行的五题量表在 397 名德国与美国大学生中测量了对 AI、计算机科学与 STEM 的兴趣，三因子模型胜过所有合并的替代方案（CFI = .964，单因子模型为 .564）。相关性上，AI 更接近 CS（r = .55）而非 STEM（r = .44），但三者都低于 .85 的区分效度阈值，因此 AI 兴趣分数并不是技术兴趣分数的伪装。AI 在动机意义上的独特之处在于其更弱的人口学足迹：年龄、性别与学科解释了 AI 兴趣的 12%，而 CS 兴趣为 25%；来自父母、同伴与教师的期望感知只增加了 .05 的方差，而 CS 为 .11。
+
 **一条反馈信息经由其[[technology-acceptance-model|被感知的有用性]]（而非学习者的性情）改变兴趣。****[[jansen-argumentative-writing-feedback-receptivity-2026|Jansen 等（2026）]]**在 1,507 名中学生完成一篇论辩文本初稿后，给他们一条标准化的[[ai-feedback-quality|自动反馈]]信息：总体接受度是唯一与情境兴趣变化相关的接受度维度（观测量表上约 0.11 分，大致为第 54 对第 46 百分位），而该效应被感知到的有用性完全中介（间接 β = 0.09，95% CI [0.06, 0.13]），且未留下显著的直接路径（β = 0.06，95% CI [−0.07, 0.16]），因此改变兴趣的是信息被感到的价值，而非学习者对反馈的总体立场。
 
 [[motivational-gain-trumping-cognitive-offloading-2026|Wang、Guo 与 Gong，2026]]把这一循环的两侧放在一起权衡，发现两者近乎相当：当 AI 使用提升了学生的学习动机时，[[critical-thinking|批判性思维]]随之改善；当它成为思考的替代品时，批判性思维下降的幅度也大致相当。这使动机增益成为一项真实的好处——依赖可以将其抵消——而不是一个对过度依赖可以宽心的理由。

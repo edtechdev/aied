@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: 設計思考
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T22:05:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: low
 translation_of: "concepts/design-thinking"
-source_updated: "2026-12-02T22:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-
 
 - **設計教學法與教育者架構中的 AI。** 它也形塑教師如何建構 AI 支持的學習經驗。[[gaide-vibe-coding-k12-teachers|GAIDE]] 為 K-12 教師提供一個以設計思考為基礎的架構，透過 [[vibe-coding|氛圍編程]] 打造 AI 驅動的工具，提升教師的 AI 素養，並支持「從創造中學習」作為 [[educational-development|教育發展]] 與 [[professional-training|專業訓練]]。[[dot-framework-survey-2026|DOT 架構調查]]（n=72）把設計思考扎根於開放系統理論，發現實務工作者經常使用迭代式提示與內容生成，卻較少使用需求評估與回饋迴路——這是一個實務與理論之間的落差，把 AI 操作化為在 [[human-in-the-loop-ai|人類在迴路中]] 監督下的一個易錯的共智協作者。甚至與學生 [[social-robot-study-companions|共創開放式社交機器人]] 也應用了雙鑽石（設計思考的一種變體），圍繞可及性重新設計建置流程，使可維修性與 [[open-source|開源]] 原則成為持續學習的場域。
 
-**心態本身是可測量的，而且會隨學程推移。** [[design-thinking-aigc-fashion-film-2026|Liu 等人（2026）]] 在 409 位使用 AIGC 的時尚影片系學生中驗證了五個設計思考心態構面，發現三年級學生在全部五個構面上都較高，其中溯因推理（0.865）與創意自信（0.760）的標準化差異最大——這是僅靠生成替代方案無法證實的一項 [[design-education|設計教育]] 成果。
+**[[mindset|心態]]本身是可測量的，而且會隨學程推移。** [[design-thinking-aigc-fashion-film-2026|Liu 等人（2026）]] 在 409 位使用 AIGC 的時尚影片系學生中驗證了五個設計思考心態構面，發現三年級學生在全部五個構面上都較高，其中溯因推理（0.865）與創意自信（0.760）的標準化差異最大——這是僅靠生成替代方案無法證實的一項 [[design-education|設計教育]] 成果。
 
 ## 實務指引
 

@@ -1,7 +1,7 @@
 ---
 title: 教师教育
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,7 +10,7 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -91,6 +91,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 - **没有一项职前研究测量了学生的学习。** 一项只能纳入七份来源的综述发现，伦理虽被承认，却很少被教授或评估，而职前教师对批判 AI 过于自信（[[shukla-ai-teacher-education-frameworks-review-2026|Shukla（2026）]]）。
 
 - **机构支持会产生复合效应。** 在阿曼对 618 名职前教师的一项调查中，感知到的机构对 AI 的支持，既直接地、也通过 AI 自我效能间接地预测了数字公民行为（[[al-harthi-institutional-ai-support-teacher-education-2026|Al-Harthi 等（2026）]]）。同时提供支持与信心的项目，比只提供其中一方更能推动实践。
+
 ### 在职专业发展
 
 在职专业发展支持实践中的教师整合 AI。这里的 AI 研究包括：
@@ -112,6 +113,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 本知识库中面向数学的框架驱动型 GenAI 专业发展最清晰的实例，是对来自乡村与资源不足学区、完成了基于 Rhodes 4P 框架的十个互动模块的八名在职教师的一项研究（[[bicer-genai-pd-math-creativity-2026|Bicer (2026)]]）。它提供了在职专业发展设计在此处所缺的两个设计机制：有意淡出的脚手架（早期明确指导，随后要求论证、归纳与设计任务）与横跨模块 6-10 的模拟学生推理，同时发现 MC、CK 与 PCK 一同变动 —— 而只测量了参与度，未测量教师知识或学生学习。
 
 - **资格后项目。**在职科学教育者的 AI 素养与使用为 AI 相关资格后项目的设计提供依据。([[science-educators-ai-literacy-postqualification-2026|Maurer, 2026]])
+- **督导是一套能力组合，而非一套规则。** 一项对拉丁美洲高等教育的 49 项研究综述发现，培训需求横跨技术、教学法、学科、伦理与评价五类能力，并提出把治理与过程监测作为其外围条件；纳入的研究大多为非随机设计（[[elizalde-pedagogical-supervision-genai-review-2026|Elizalde Ordoñez 等（2026）]]）。
 
 - **教师设计工作中的 AI 支持与指导。****[[pishtari-teacher-ai-training-learning-design-2026|Pishtari、Gnadlinger 与 Ley（2026）]]**让 13 名高校教师在为期半天的项目中，分别于无 AI、AI 聊天机器人与 AI 加培训三种条件下设计活动。AI 接触提高了高阶（布鲁姆）任务的达成度、降低了感知认知努力，而随后的交互培训环节使质量趋平、却使努力略升（相关负荷与外在负荷之分未解）。它把面向 AI 时代教学的专业发展框定为既需要以教学法为基础的设计框架（布鲁姆、[[icap-framework|ICAP]]），也需要结构化的聊天机器人交互策略，同时告诫质量增益可能掩盖了把教学决策[[cognitive-offloading|外包]]给 AI。
 
@@ -122,6 +124,8 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 ### 模拟教学实践
 
 除内容与信念之外，教师培养日益使用**模拟课堂**来提供可规模化的动手实践。[[educasim-cs1-instructional-practice|EducaSim]]使用生成式学生智能体（带有人设、以课程为依据的记忆，以及一个[[llm|大语言模型]]作评判的言语 oracle）为一门支持约 20,000 名学生的 CS1 课程中受训教师模拟一个小班。作为一个可选的准备工具，在 254 个会话中部署（平均约 16 分钟），它提供低成本（\$0.05–\$0.10/会话）的角色扮演练习，附带结构化的会后反馈（发言时长统计、LLM 识别的教学行为）与自我反思提示。它补充了[[simulating-students|模拟学生]]范式：模拟学习者不只服务于评价，也服务于体验式的、高频的教师准备，尤其在直播教练无法规模化的超大规模在线课程中。一个学科特定实例是**Student GPT**（[[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang 与 Zhang，2025]]），一个扮演持有常见比例推理迷思的初中生的定制 ChatGPT 聊天机器人；职前中学数学教师在方法课程内、在低风险且个性化的交互中练习诊断与补救这些迷思，展示了轻量级的[[generative-ai|GenAI]]角色扮演如何支持实践取向的教学。
+
+37 名职前中学数学与科学教师在多人虚拟世界中、分两次约两小时的会话，与[[simulating-students|模拟学生智能体]]进行了演练，这些智能体可以从学生角色切换到共同分析者角色。在一项 10 题的情境化知识与技能测验上，他们取得了小幅增益，t(35) = 2.40，d = 0.40；在教学[[self-efficacy|自我效能]]上，增益为 d = 0.74。该研究没有对照条件。更大的那个数值属于信心，因此一个把它读作培养成效的项目，计入的是更容易的那个结果（[[ke-role-fluid-ai-partnership-skills-2026|Ke 等（2026）]]）。
 
 ## 对教师教育者的意涵
 
@@ -141,7 +145,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 
 - **把 GenAI[[assessment|评价设计]]纳入专业课程工作。**[[zou-is-this-a-trap-student-teachers-genai-2026|Zou 等（2026）]]**中的师范生几乎没有重新设计自己未来学校评价以回应生成式 AI 的意愿，而[[early-childhood-elementary-ai-education|幼儿园]]与中学参与者大多认为该技术与自己教学情境无关 —— 这是评价素养的一个欠发达维度，而非知识缺口。因此教师教育项目应把合乎伦理的 GenAI 使用嵌入评价设计，作为专业[[curriculum-design|课程]]的一部分，把[[educational-policy-ai|项目层面的政策]]一致性与可接受与不可接受使用的具体范例、以及对学生实际 AI 使用的及时[[feedback|反馈]]相配对。
 
-- **区分可委派与不可委派的工作。****[[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne（2026）]]**发现，23 名本科生（多为职前教师）无论坚持还是早早移交边界工作，都产出了相当的成果，而对作者身份的“作弊张力”在做最多边界工作的那些人中最强 —— 因此教学目标在于判断哪些解释性工作不可移交。
+- **区分可委派与不可委派的工作。****[[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne（2026）]]**发现，23 名[[undergraduate-education|本科生]]（多为职前教师）无论坚持还是早早移交边界工作，都产出了相当的成果，而对作者身份的“作弊张力”在做最多边界工作的那些人中最强 —— 因此教学目标在于判断哪些解释性工作不可移交。
 
 - **把课堂政策写作作为核心的教师教育活动，并把模糊性视为政策缺陷。**[[nash-preservice-teachers-classroom-ai-policies-2026|Nash 与 Burriss（2026）]]**发现，请职前教师写下自己的课堂 AI 政策，起着关于“写作为何而存在”的修辞世界建构的作用 —— 一扇抽象讨论无法开启的、通向新兴信念的窗口。由于 AI 把作为产品的写作与作为过程的写作分离开来，项目应帮助教师弄清思考、学习与价值在头脑风暴、起草、修改与编辑中究竟栖于何处，而非只把思考定位于最终文本；并应支持他们把信念转化为可操作、无歧义的规则，并配以[[ai-literacy|AI 素养]]教学：诸如禁止 AI 生成文本、却仍要学生对所提交的 AI 生成内容负责之类的自相矛盾，使学生无法合规。
 

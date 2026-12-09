@@ -1,7 +1,7 @@
 ---
 title: 探究式学习
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-probl
 
 **[[equity-in-ai-education|公平]]与情境。** 一个概念框架把生成式 AI 的共同设计与[[open-education|开放教育实践]]桥接起来，以在资源不足的情境中支持探究引领的 STEM 教学，使用 AI 生成的、[[multilingual-learning|多语言的]]、情境上相关的[[simulation|模拟]]。
 
-**AI 搭建脚手架的证据比较。** [[ai-information-extraction-undergraduate-thesis-2026|An 及同事（2026）]]展示了一个 AI 驱动的信息抽取系统如何把本科生的文献综述从摘要转向**证据组织与比较**——学生从孤立阅读转向跨研究比较与基于证据的论证，以支持研究型学习与论文完成。这具体说明了[[generative-ai|AI]]如何在[[stem-education|STEM]]本科研究中为探究过程搭建脚手架。
+**AI 搭建脚手架的证据比较。** [[ai-information-extraction-undergraduate-thesis-2026|An 及同事（2026）]]展示了一个 AI 驱动的信息抽取系统如何把[[undergraduate-education|本科生]]的文献综述从摘要转向**证据组织与比较**——学生从孤立阅读转向跨研究比较与基于证据的论证，以支持研究型学习与论文完成。这具体说明了[[generative-ai|AI]]如何在[[stem-education|STEM]]本科研究中为探究过程搭建脚手架。
 
 ## 为何探究式学习对 AI 整合重要
 
@@ -71,6 +71,8 @@ IBL 由问题驱动、聚焦过程的结构，是富有成效的 AI 使用的天
 ### 生产性失败与探究
 
 [[productive-failure|生产性失败（PF）]]是探究式学习结构最完整的近亲：学习者在直接指导*之前*探索问题并生成解法，然后巩固。两者共享同一前提——学习者生成的尝试（即便是失败的）[[prior-knowledge|激活先备知识]]并让学习者为从指导中学习做好准备。AI 时代的 PF[[research-methods-aied|研究]]厘清了 AI 应当如何为探究搭建脚手架而不短路它：[[kim-ai-productive-failure-adult-2026|Kim 等（2026）]]推导出通过问题探索与解法生成保全挣扎的 AI 设计原则；[[puech-pedagogical-steering-llm-productive-failure-2025|Puech 等（2025）]]显示大语言模型辅导系统可以被引导去保留答案并诱发多次尝试；[[lukesova-clue-before-correction-2026|线索先于纠正]]的任务示范了让学习者持续进行推理的基于线索（而非直接）的脚手架。这些把探究与 PF 连到一条更宽的律令上：AI 不得消除持久学习赖以形成的[[desirable-difficulties|生产性挣扎]]。
+
+这篇文章划出了[[productive-failure|生产性失败]]序列留下未决的一个区分：是保留地图，还是保留指导。Bauschard 在新手问题上向 Kirschner、Sweller 与 Clark 让步——一个将要评判机器给出的化学答案的学生，必须先被教过化学——因此既有知识并不是探究所推迟的东西。成人所保留的，是那套承袭而来的假设框架，包括任何关于这项工作将有多大价值的预判，而尝试该问题所需的知识则被直接教授。于是，保留地图就变成了一个决定要移除哪一个框架的问题，而不是一个少教一点的决定（[[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard，2026]]）。
 
 在户外田野情境中，同一律令变成空间性的：生成式 AI 可以在学习者遇到证据之前预先建构他们注意到什么，于是一个把生成式解释保留到观察与初始解释被记录之后的"田野优先"序列，就保护了探究（[[geoscience-field-learning-genai-2026|Choi, 2026]]）。
 

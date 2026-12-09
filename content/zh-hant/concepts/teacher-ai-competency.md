@@ -1,9 +1,9 @@
 ---
 title: 教師 AI 能力
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/teacher-ai-competency"
-source_updated: "2026-12-05T03:52:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
@@ -49,6 +49,7 @@ ai_assist:
 
 研究在幾個相互關聯的面向上交會：
 
+- **中介先於生成。** 在一個成人義大利語 L2 讀寫案例中，教師的教學工作出現在提示本身——指明熟練程度、可讀性與成人適切的風格——而不只是在編輯產出（[[teacher-mediated-genai-italian-l2-adults-2026|Marzano 等人（2026）]]）。
 - **技術熟練度：** 為教育目標設計有效的[[prompt-engineering|提示]]，[[ai-ed-evaluation|評估 AI]] 工具在教學上的適切性與安全性，並即時排解故障。[[genai-pd-ai-pck-learning-gain-2026|一項密集的 GenAI 專業發展方案]] 記錄了五個 AI-PCK 構面均有顯著進展（整體 *d* = 2.36），顯示技術—教學技能是可訓練的。
 - **指定代理工作流程：** 當教師以自然語言設定聊天機器人時，主要的失敗是意圖流失，而非事實錯誤——機器人在 53.8% 的終端使用者對話中跳過必要的工作流程步驟，並在 33.4% 中省略了期望設定（[[eduwild-teacher-configured-chatbots-failures-2026|Liu 等人（2026）]]），因此撰寫有序、明確的步驟本身即是一項可訓練的能力面向。
 - **教學知識是決定性層次。** 一項針對[[k-12|中學]][[ai-education|AI 教育]]的跨層級研究（[[pedagogy-first-technology-second-teacher-knowledge-2026|46 位教師、2,832 名學生]]）發現，單靠技術性 AI 知識並不足夠——甚至可能略微降低學生對 AI 促進社會公益的知覺——而教學性 AI 知識則驅動了學生的知覺及其學習 AI 的意圖。因此，能力架構應將教學性 AI 知識視為關鍵面向，而非軟性的附加項。

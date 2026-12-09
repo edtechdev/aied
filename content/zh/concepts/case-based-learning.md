@@ -8,9 +8,9 @@ technology: [generative-ai, simulation, intelligent-tutoring]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/case-based-learning"
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -61,7 +61,7 @@ connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashit
 
 ## 案例为何有效
 
-案例是从抽象知识通往情境化判断的桥梁。它们给学习者一个概念会产生后果的情境，并让[[prior-knowledge|先备知识]]变得可见：学生必须注意到案例提供了什么、在哪里留下模糊、哪些原则适用。在专业教育中，这正是要点。[[legal-education|法律教育]]用案例与苏格拉底式对话教学生阅读权威、区分判决要旨并从先例推理。商业教育用案例练习在不确定中分析，往往配一个没有唯一正确答案的决定。健康专业教育用临床案例，在真实病人承担风险之前排练诊断、管理与沟通。
+案例是从抽象知识通往情境化判断的桥梁。它们给学习者一个概念会产生后果的情境，并让[[prior-knowledge|先备知识]]变得可见：学生必须注意到案例提供了什么、在哪里留下模糊、哪些原则适用。在专业教育中，这正是要点。[[legal-education|法律教育]]用案例与苏格拉底式对话教学生阅读权威、区分判决要旨并从先例推理。商业教育用案例练习在不确定中分析，往往配一个没有唯一正确答案的决定。健康[[professions-education|专业教育]]用临床案例，在真实病人承担风险之前排练诊断、管理与沟通。
 
 机制并不只是“真实世界的例子”。一个案例可以很真实，却教得很少，如果讨论从不要求学生辨别、辩护或比较。更强的设计用案例在讲解之前创造一个问题空间，这就是通往 [[productive-failure|生产性失败]] 的连结：学生先尝试一个案例，撞上现有模型的极限，然后得到针对这一缺口的教学。对照案例进一步强化这一点。当两个案例在某个重要特征上不同，学习者能看见那个特征，而不是表层故事。现有的一项研究考察了一门为期三周、面向 78 名少数族裔预科学生的[[generative-ai|生成式 AI]] 课程，其中教师示范配以对照案例，把学生从高效复制推向批判性共创（[[scaffolding-critical-engagement-genai-minority-students|Wang and Bian (2026)]]）。那是一个案例比较设计，不是对法律或商业中案例式学习的检验，但它在一个真实课堂中显示了这一机制。
 

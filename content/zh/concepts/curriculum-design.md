@@ -1,7 +1,7 @@
 ---
 title: 课程设计
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -62,13 +62,17 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 
 **课程映射与分析**用 AI 来理解既有课程。**[[ai-assisted-se-curriculum-syllabus-analysis-2026|Geng et al.]]** 分析了 23 份来自 AI 辅助软件工程课程的教学大纲，识别出共同主题——[[prompt-engineering|提示工程]]、与 AI 一同做代码评审、[[ethics|伦理考量]]——并推导出强调"平衡工具熟练度与基础知识"的设计指引。**[[coursegraph-cs-course-comparison-2026|CourseGraph]]** 用计算方法比较各机构的计算机课程结构。
 
+**范围可以是工具输出的一种属性，而不只是教学大纲的属性。** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu 与 Lee（2026）]] 测量响应离散度——AI 回应中课程尚未讲授的构念所占的比例——并通过把检索与提示限定在课程材料上，把它占所呈现构念的比例从 38% 降到 7%。因此课程设计也包括设定一个助手所受的边界，而不只是学生所遵循的序列。
+
 权重分配会改变一份课程分析报告所报告的内容：[[genai-curriculum-analytics-mapping-higher-ed-2026|Jayalath 等（2026）]] 让 GPT-o3-mini 为 48 项评估中的每一项把 100% 分配到七项企业技能上，与专家权重相比得到 Krippendorff's alpha 0.81，但对于那些描述中从未明确陈述的技能，一致性转为负值（-0.19）。
 
 审计本身可以是一个独立阶段，而不只是重新设计的前半段。[[rodafinos-llm-curriculum-audit-2026|Rodafinos（2026）]]把项目评审排成四次可以在一次会议内完成的审计提示——课程健康检查、使命契合测试、课程—能力对照表与成果标注——然后再从职位公告与学科标准做能力映射，而修订被保留为可选的第三阶段。没有任何一项能力能在缺少至少两个支持信号的情况下成为核心优先项，这使劳动力市场扫描无法决定课程。让这种分离奏效的是治理层：一份在各次运行间保持不变的课程证据包、一份记录版本、操作者与模型的提示日志、重复运行核查，以及一份与审批机构相连的决策日志，于是一份 [[llm|LLM]] 输出进入委员会审议时是一个带时间戳的制品，而不是一项发现。
 
+[[chen-genai-competence-framework-engineering-curriculum-2025|Chen 等（2025）]] 提出以修订层级作为课程变革的单位：一次项目评审之后，每个既有模块被归入高、中、低修订三档，由此确定教职员是重写内容、在技术内容中加入生成式 AI 应用，还是保持内容不动、只重新设计 [[assessment|评估]]。正是这一分类把一份胜任力陈述变成一份工作计划与一份成本估算，并使低修订模块成为常态情形而非例外。这是一项提案；尚无项目运行过它，论文也没有报告任何结果。
+
 **模块化结构比当前内容活得更久。** 一个模式反复出现：该领域跑得比评审周期快——一个稳定的核心（[[ai-literacy|AI 素养]]、批判性评估、偏见检测与[[ethics|伦理]]），加上作为模块附加、每六到十二个月重访的专业性与本地可得工具内容（[[bursic-ai-residency-education-curriculum-2026|Bursic 等（2026）]]）。研究生[[medical-education|医学教育]]是所述的案例，但这一原则可以推广：项目承诺的是能挺过工具更替的能力，并把工具特定层排入替换日程。
 
-**伦理内容需要应对框架，而不只是意识。** 在 584 名没有 AI 课程的本科生中，胜任力提升了伦理意识（β = 0.644），而这又提升了焦虑（β = 0.439）；只指出问题而不教它们如何被治理，会让意识本身成为压力源（[[mu-ai-competence-ethical-awareness-anxiety-2026|Mu 等（2026）]]）。
+**伦理内容需要应对框架，而不只是意识。** 在 584 名没有 AI 课程的[[undergraduate-education|本科生]]中，胜任力提升了伦理意识（β = 0.644），而这又提升了焦虑（β = 0.439）；只指出问题而不教它们如何被治理，会让意识本身成为压力源（[[mu-ai-competence-ethical-awareness-anxiety-2026|Mu 等（2026）]]）。
 
 **AI 素养整合**把 AI 胜任力嵌入各学科。**[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]** 提供一个可适用于所有年龄与教育阶段的支架式 AI 素养框架，处理第二层与第三层的 [[digital-divide|数字鸿沟]]。**[[tracing-genai-literacy-interaction-patterns|Chen and Jia (2026)]]** 考察 AI 素养如何通过互动模式而发展。**[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]** 探索协作式的 AI 素养课程开发路径，并与 [[collaborative-learning|协作学习]] 相连。
 
@@ -105,6 +109,8 @@ K-12 机器学习活动的设计停留在表层：一项 ICE-T 框架背后的�
 **课程整合是干预本身，而不是包装。** 一项预注册的佛兰德[[rct|试验]]在班级内将 2,440 名中学生随机分配到传统教学、通用[[conversational-ai|聊天机器人]]，或基于同一基础模型、为金融素养模块专门构建的聊天机器人。通用工具与传统教学持平（−0.004 SD），而为该模块定制的工具则将即时学习提高了 0.126 SD。它之所以做到这一点，是因为把模块完成率提高了 13.2 个百分点，而通用工具则毫无变化（[[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez 与 De Witte，2025]]）。对课程设计者而言，这一结果重新框定了“自建还是购买”的问题：收益来自让练习、反馈与范围对齐于所教的顺序，而不是来自基础模型。同一项研究还使完成率成为一个值得关注的课程设计结果，因为样本中的大多数人从未完成该模块，而学习效应的估计取决于如何处理这些缺失的分数。
 
 **区分整合模式的是对齐的深度，而非使用的频率。** 在 17 个商科模块案例中，六个把 GenAI 系统地嵌进教学、学习与评估（建构式），九个做得不一致（混合式），两个是零星地做（临时式）；建构式案例报告了最强的投入度、能力与课程相关性结果（[[zhou-constructive-alignment-genai-business-2026|Zhou et al.（2026）]]）。
+
+Schofield 与 Zhou（2025）提出一套面向模块而非项目的五步对齐序列：把 AI 的使用以带宾语与标准的动词形式写进预期学习成果，设计能够证明它的 [[assessment|评估]]，选择工具，构建活动，然后监测。第一步承载论证，因为建构式对齐只提供结构，别的什么也不提供：它对 [[ai-literacy|AI 素养]] 由什么构成保持沉默，因此一个列出了许可工具的模块记录下的是一项许可，而不是一项成果。监测被作为一步提出，而非事后补想，而一个模块无法对齐到尚不存在的项目成果（[[schofield-rethinking-ai-integration-higher-education-2025|Schofield 与 Zhou，2025]]）。
 
 **批判审视下的建构式对齐建议。** 在上文来源报告实践中对齐之处，[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes et al.（2026）]] 把这份指引本身读作一种话语。他们对 2022 年 11 月至 2025 年 4 月间发表的 14 篇灰色文献做的 [[qualitative-research|批判话语分析]]——多为机构页面与处于中心位置的 [[educational-development|学习与教学单位]]的章节——发现建构式对齐被呈现为一个效率问题：生成式 AI 是"一种起草[[rubrics|评分标准]]的有效而高效的方式"，可以"简化流程"，被拟人化为"一位教育专家与助手"、"陪练伙伴"或"教学设计中的智能助手"，而学术人员只提供"学科内容专长"，由工具承担"制定学习目标、组织课程内容……并对齐课程各组成部分的重活"。复制粘贴式的提示配方与编号模板，把建构式对齐框定为一个可标准化的产品，产出三种失效模式：表演性（只是看起来对齐的对齐）、情境性与批判性语境的抹除，以及把对齐与建构维度混为一谈的浅层建构式对齐。他们的补救把课程设计的工作流重新排序——教育者必须把建构式对齐理解得足够好，才能指挥、评估并拒绝 AI 的输出，然后才把任何一部分委派出去——并把任何工具限定在一个以本地政策、评分标准与毕业生素质为依据的机构 [[rag|检索增强]]智能体上，配以"阈限辅导者"的角色，延伸而非取代 [[educational-development|开发者]]关系。
 

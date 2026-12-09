@@ -1,7 +1,7 @@
 ---
 title: "音乐教育"
 created: "2026-11-18T03:22:52-05:00"
-updated: "2026-11-18T03:22:52-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -17,7 +17,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/music-education
-source_updated: "2026-11-16T20:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [arts-and-media-education, creativity, embodied-learning, assessment-validity, ai-feedback-quality, inclusive-learning, self-regulated-learning]
 connected_articles: [musical-education-ai-digital-transformation-2026, ai-feedback-violin-intonation-2026, ai-vocal-pedagogy-2026, embodied-string-learning-blindness-low-vision-musicians, gpt4o-mini-music-analysis-scoring, lee-ai-music-quiz-disciplinary-thinking-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, chatgpt-music-education-junior-high-2026, middle-school-genai-steam-interactions-2026]
@@ -59,7 +59,9 @@ connected_articles: [musical-education-ai-digital-transformation-2026, ai-feedba
 
 ## 参与、动机与课堂
 
-课堂研究多围绕动机而非成就。[[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang 与 Tang（2026）]] 在一个学期内对四所中国大学的 850 名音乐专业本科生施测五次，把课堂参与、心流与自评音乐情绪智力建模为平行的增长过程 —— 这是该组研究中最强的设计，且仍是自陈。[[chatgpt-music-education-junior-high-2026|Weng 与 Chiang（2026）]] 询问 508 名台湾初中生是什么塑造了他们对用 ChatGPT 学歌词的态度，把体验营销的感官、情感、思考、行动与关联，与 [[technology-acceptance-model|技术接受模型]] 结合起来。[[middle-school-genai-steam-interactions-2026|Zhao 与 Li（2026）]] 在两个 STEAM 模块中观察了六个协作小组里的十二名八年级学生，一个模块是数学与工程，一个是数学与音乐 —— 样本最小，也是唯一对使用进行直接观察的研究。
+课堂研究多围绕动机而非成就。[[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang 与 Tang（2026）]] 在一个学期内对四所中国大学的 850 名音乐专业[[undergraduate-education|本科生]]施测五次，把课堂参与、心流与自评音乐情绪智力建模为平行的增长过程 —— 这是该组研究中最强的设计，且仍是自陈。[[chatgpt-music-education-junior-high-2026|Weng 与 Chiang（2026）]] 询问 508 名台湾初中生是什么塑造了他们对用 ChatGPT 学歌词的态度，把体验营销的感官、情感、思考、行动与关联，与 [[technology-acceptance-model|技术接受模型]] 结合起来。[[middle-school-genai-steam-interactions-2026|Zhao 与 Li（2026）]] 在两个 STEAM 模块中观察了六个协作小组里的十二名八年级学生，一个模块是数学与工程，一个是数学与音乐 —— 样本最小，也是唯一对使用进行直接观察的研究。
+
+**证据基础比论断的数量所暗示的更小、也更窄。** 一项对该领域的系统综述保留了 2020 至 2025 年间发表的十项实证研究，其中九项在 MMAT 上被评为高质量，研究集中于中国的大学，并分属两个很少被放在一起问的问题：AI 是否改变了学习，以及学生是否接受它（[[you-ai-higher-music-education-systematic-review-2027|Zhang，2027]]）。几乎每一项结果都是自陈的，而综述的结论是有条件的：只有当工具与需要它的任务相匹配时，增益才出现。接受度取决于自我效能与准备度，而非实测的收益。
 
 ## 对音乐教育工作者的启示
 

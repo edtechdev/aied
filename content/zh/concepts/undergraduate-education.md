@@ -1,7 +1,7 @@
 ---
 title: "本科教育"
 created: "2026-11-18T03:22:56-05:00"
-updated: "2026-11-18T03:22:56-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -15,7 +15,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-15T06:35:59-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
 connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, li-who-benefits-llms-prompt-engineering-equity-2026, llm-math-homework-offloading-traces-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
@@ -23,7 +23,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **综述：** 本科教育是 AI 遭遇最大班级与最标准化[[assessment|评估]]的场域：一、二年级的基础课程里，一位教师面对数百名学生，按共同的评分量表授课。这一层级的试验按设计而非模型分野。以课程自身教学法构建的辅导系统胜过了课堂内的[[active-learning|主动学习]]；一个扎根于课程、却未做教学整合的课程助手则拉低了成绩与参与度。最强的证据关乎规模化的[[feedback|反馈]]、[[help-seeking|求助]]的[[scaffolding|支架]]、经核实的学习材料，以及能推动行政截止日期的外展联络；最弱的证据关乎"通用助手能提升学生在无辅助条件下所能做到的事"这一主张。
+> **综述：** 本科教育是 AI 遭遇最大班级与最标准化[[assessment|评估]]的场域：一、二年级的基础课程里，一位教师面对数百名学生，按共同的[[rubrics|评分量表]]授课。这一层级的试验按设计而非模型分野。以课程自身教学法构建的辅导系统胜过了课堂内的[[active-learning|主动学习]]；一个扎根于课程、却未做教学整合的课程助手则拉低了成绩与参与度。最强的证据关乎规模化的[[feedback|反馈]]、[[help-seeking|求助]]的[[scaffolding|支架]]、经核实的学习材料，以及能推动行政截止日期的外展联络；最弱的证据关乎"通用助手能提升学生在无辅助条件下所能做到的事"这一主张。
 
 ## 值得思考的问题
 
@@ -111,7 +111,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 ## 关联
 
-本科教育处在两个以不同方法研究的层级之间。[[secondary-education|中等教育]]假定义务教育出勤、有成年人中介工具，并以课堂为部署单位。本科教学假定学习者自行安排时间，并以课程为单位。[[higher-ed|高等教育]]是更宽的框架——[[governance|治理]]、[[educational-development|教师发展]]、采购与专业项目——关于评分准确性与[[educational-policy-ai|机构政策]]的大部分证据都在那里。[[graduate-education|研究生教育]]把工作单位从课程作业转为有指导的研究，问题随之变成判断力。[[education-levels|教育层级]]给出完整的层级体系。
+本科教育处在两个以不同方法研究的层级之间。[[secondary-education|中等教育]]假定义务教育出勤、有成年人中介工具，并以课堂为部署单位。本科教学假定学习者自行安排时间，并以课程为单位。[[higher-ed|高等教育]]是更宽的框架——[[governance|治理]]、[[educational-development|教师发展]]、采购与[[professions-education|专业项目]]——关于评分准确性与[[educational-policy-ai|机构政策]]的大部分证据都在那里。[[graduate-education|研究生教育]]把工作单位从课程作业转为有指导的研究，问题随之变成判断力。[[education-levels|教育层级]]给出完整的层级体系。
 
 ## 对实践的启示
 

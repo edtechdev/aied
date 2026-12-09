@@ -1,9 +1,9 @@
 ---
 title: 課程設計
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-12-02T08:02:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
@@ -59,7 +59,7 @@ ai_assist:
 
 **模組化結構比當前內容更耐久。** 當領域的變化快過檢視週期時，一個模式會反覆出現：穩定的核心是 [[ai-literacy|AI 素養]]、批判性評讀、偏誤偵測與 [[ethics|倫理]]，而特定領域與在地可得的工具內容則以模組形式附加，每六到十二個月重新檢視（[[bursic-ai-residency-education-curriculum-2026|Bursic 等人（2026）]]）。所述的案例是研究所層級的 [[medical-education|醫學教育]]，但這個原則可以推廣：學程承諾的是能挺過工具更迭的能力，並把工具特定的那一層排定替換。
 
-**倫理內容需要一套因應架構，而不只是意識。** 在 584 位未受 AI 課程洗禮的大學生中，能力提升了倫理意識（β = 0.644），而倫理意識又提升了焦慮（β = 0.439）；只指出問題、卻不教它們如何被治理，會讓意識本身成為壓力源（[[mu-ai-competence-ethical-awareness-anxiety-2026|Mu 等人（2026）]]）。
+**倫理內容需要一套因應架構，而不只是意識。** 在 584 位未受 AI 課程洗禮的[[undergraduate-education|大學生]]中，能力提升了倫理意識（β = 0.644），而倫理意識又提升了焦慮（β = 0.439）；只指出問題、卻不教它們如何被治理，會讓意識本身成為壓力源（[[mu-ai-competence-ethical-awareness-anxiety-2026|Mu 等人（2026）]]）。
 
 **AI 素養的整合** 把 AI 能力嵌入各學科。**[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]** 提供一套可跨所有年齡與教育階段套用的鷹架式 AI 素養架構，處理第二與第三層的 [[digital-divide|數位落差]]。**[[tracing-genai-literacy-interaction-patterns|Chen 等人（2026）]]** 檢視 AI 素養如何透過互動模式發展。**[[hingle-collaborative-ai-literacy-2025|Hingle 等人，2025]]** 探討協作式的 AI 素養課程發展取向，連結到 [[collaborative-learning|協作學習]]。
 

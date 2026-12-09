@@ -1,7 +1,7 @@
 ---
 title: 信息技术教育
 created: "2026-09-17T14:06:00-04:00"
-updated: "2026-11-18T03:44:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -12,7 +12,7 @@ level: [higher ed, adult learning]
 confidence: high
 institutions: [governance]
 translation_of: concepts/information-technology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ connected_articles: [ai-gamification-security-education-2026, atif-dickson-deane
 ## 评估与 IT 中 AI 使用的学习者侧
 
 - **把学习者提问当作诊断信号。**Lee、Atif 与 Kang 把来自 12 门 IT 课程的真实学生提问分类为三种[[constructivist|建构主义]]教学角色——知识传递者、促进者和共同学习者——在[[human-in-the-loop-ai|人在回路]]的复核下达成一致标注（Fleiss' kappa 从 0.60 升到 0.83），并把语料扩充到 582 个均衡的提问（[[lee-learner-question-types-ai-education-2026|Lee (2026)]]）。DeBERTa 在事实性提问上以 86.36% 的准确率和 96.67% 的精确率领先，但促进者的精确率跌到 78.79%，而微调后的 BERT 在共同学习者条目上达到 92.00% 的召回率，精确率只有 74.19%。错误来自角色间的概念相似、学习者意图的歧义，以及领域措辞被误读为认知深度；作者警告扩充可能引入了词汇捷径，且 11 名学生、仅限 IT 的语料还不能推广到其他领域。
-- **广而浅的心智模型。**从 86 名本科生在一门必修技术伦理课上绘制的 64 张可用概念图中，浮现出五类心智模型：基于技术过程、基于教育工具、过渡型、后果觉察型和整合型（[[student-mental-models-genai|Ganguly (2026)]]）。每张图都显示陈述性知识，25 张显示程序性知识，17 张显示条件性知识，只有 9 张把三者整合起来。技术簇与社会监管簇相距很远，作者将其解读为[[ai-literacy|AI 素养]]和[[ethics|伦理]]觉察在各自独立发展；他们论证，以诚信为中心的指南只触及学生如何概念化这个工具的一个维度。
+- **广而浅的心智模型。**从 86 名[[undergraduate-education|本科生]]在一门必修技术伦理课上绘制的 64 张可用概念图中，浮现出五类心智模型：基于技术过程、基于教育工具、过渡型、后果觉察型和整合型（[[student-mental-models-genai|Ganguly (2026)]]）。每张图都显示陈述性知识，25 张显示程序性知识，17 张显示条件性知识，只有 9 张把三者整合起来。技术簇与社会监管簇相距很远，作者将其解读为[[ai-literacy|AI 素养]]和[[ethics|伦理]]觉察在各自独立发展；他们论证，以诚信为中心的指南只触及学生如何概念化这个工具的一个维度。
 - **规则已知，合规未定。**一项对 151 名商业信息系统和电子政务项目本科生的调查发现，多数学生在积极使用生成式 AI，但超过半数不确定自己的使用是否符合机构规定，[[regulation|监管]]觉察与实际行为之间只有弱到中等的关联，且依赖大多在私密访问的工具而非机构提供的工具上（[[student-regulatory-awareness-genai|Bischof (2026)]]）。知道规则并不能强烈预测学生做什么。
 
 ## 制度政策与治理缺口

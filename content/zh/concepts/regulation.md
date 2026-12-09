@@ -1,7 +1,7 @@
 ---
 title: 教育中的人工智能监管
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/regulation
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed
 **这一差距既是时机的也是证据的。** [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski 与 Hurley（2025）]]把一个专业部门描述为在时间压力下、缺乏可依据的证据基础制定政策：大多数经美国律师协会（ABA）认证的美国[[legal-education|法学院]]采取总体禁止的立场，同时把裁量权留给个别教师，而作者报告在披露或引用实践上无共识，且对 ABA 2024 年政策调查只有约 15% 的回应率。他们的规范回应 — 无论立场如何都给出清晰指引、起草中有[[stakeholders|利益相关者]]参与、治理设计得灵活并定期复审 — 与[[crompton-governing-genai-higher-ed-delphi-2026|全球德尔菲共识]]一致，后者同样把政策维护当作经常性的机构机制而非一次性任务。[[coates-governing-academic-integrity-indicators-2025|Coates、Croucher 与 Calderon（2025）]]补充了反向依赖：他们的治理改革项目得出结论，机构发展若无来自监管、基准测试与跨机构竞争的外部可供性就不太可能兑现，使质量与监管机构 — 以及它们强制的机构间比较 — 成为内部治理改革得以扎根的条件。
 
 对 [[edtech-platform|EdTech 平台]]隐私政策的审计给这一依赖提供了一个具体实例。在 48 个平台上，数据收集披露得相对较好（均值 1.81/2），而人工智能披露（0.90）与问责（1.07）滞后，33% 未作有意义的人工智能披露尽管有可见的人工智能功能；美国[[k-12]]平台总体得分最高（M = 7.47，对美国[[higher-ed|高等教育]]的 5.50），却未在人工智能披露或问责上有任何增益 — 作者结论，监管只提高它点名的东西，因此必须由可执行的规则与采购标准而非自愿承诺使[[privacy|隐私]]成为部署的条件（[[edtech-privacy-deferral-2026|Nair & Greenstadt（2026）]]）。
+
+哪些原则获得了机制，取决于外部法律在何处创设了明确的义务。在来自德国、奥地利与瑞士大学的 73 份全校性人工智能政策中，五个负责任人工智能维度在可操作化程度上差异显著：透明度 74.3%、人工监督 57.1%、问责 37.1%，[[equity-in-ai-education|公平]] 32.9%。Egloffstein 与 Heil 用法律锚定来解释这一梯度——申报义务使透明度可以低成本地可操作化，GDPR 第 22 条与欧盟《人工智能法》关于自动化评估的规则为监督提供了可援引的明确义务，而问责与公平则需要角色定义、申诉程序与获得许可的工具。这是该设计无法检验的一种解释，只是提出而非证明（[[egloffstein-assessment-ai-policies-2026|Egloffstein 与 Heil（2026）]]）。
 
 ## 关联
 

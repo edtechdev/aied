@@ -1,14 +1,14 @@
 ---
 title: AI 教育史
 created: "2026-08-23T13:00:00-04:00"
-updated: "2026-11-18T03:24:30-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
 translation_of: concepts/history-of-aied
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-cent
 
 **一种新能力。** 早期 AIED 系统建模认知并传递结构化教学（Anderson 传统）。LLM 执行开放式生成——产出文章、解释、代码与对话——以前期 ITS 做不到的方式把学习者能动性与创造力（Papert 传统）置于前景。这正是当下时刻如此尖锐地重新点燃控制对能动性张力的原因：同一个工具既可以部署为下一代智能导师（控制结果），也可以部署为创造性共笔者与思考伙伴（放大能动性）。
 
-**获取方程的逆转。** 历史上，个性化辅导稀缺而昂贵；GenAI 使自适应的一对一支持近乎免费且普遍——大幅降低了塑造早期 AIED 的可及性与成本壁垒。但它也引入了新的风险：[[bias-mitigation|算法偏置]]、[[hallucination-risk|幻觉]]、监控、数据收集与教育者的技能退化。
+**获取方程的逆转。** 历史上，个性化辅导稀缺而昂贵；GenAI 使自适应的一对一支持近乎免费且普遍——大幅降低了塑造早期 AIED 的可及性与成本壁垒。但它也引入了新的风险：[[bias-mitigation|算法偏置]]、[[hallucination-risk|幻觉]]、监控、数据收集与教育者的[[deskilling|技能退化]]。
 
 **对 AI 素养与滥用的 renewed 关切。** 生成式 AI 时代使[[ai-literacy|AI 素养]]变得紧迫，并重塑了[[academic-integrity|学术诚信]]争论（检测对对话），同时复活了关于自动化、标准化与认识论依赖的长期关切。这些是该领域原始张力的现代表达。
 

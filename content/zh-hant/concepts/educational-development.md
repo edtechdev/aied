@@ -2,9 +2,9 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: 教育發展
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/educational-development"
-source_updated: "2026-12-02T13:30:00-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -146,6 +146,7 @@ connected_articles: [jordan-faculty-ai-oer-creation-2025, crompton-faculty-techn
 教育者會繞開他們讀成「工具更新」的專業發展。在同一批對教育者、學生與教育發展者的訪談中，引發抗拒的 AI 訓練是技術操作導覽。參與者描述為可用的，是連結到自己學科、連結到自己已經在做的決定的支持；而採用受到工作量、以及把教學發展視為可有可無的研究獎酬文化所限制（[[krebs-educator-roles-higher-education-interviews-2026|Krebs 等人，2026]]）。這把採用問題從技能不足移到誘因問題，而這不是任何工作坊內容能修好的。
 
 教師對機構政策的信念，形塑了他們是否改變實務。[[li-faculty-readiness-responsible-ai-integration-2026|Li 與同事]] 調查 18 所機構的 374 位教師，發現感知到的政策支持與心理準備度相關，準備度又與投入、創新及負責任的實務相關；從感知政策到投入的直接路徑並不顯著，而通往負責任實務的一條小型直接路徑則成立。對教學中心而言，實務上的解讀是：公布政策不是介入本身；教師必須把政策體驗為支持，它才會到達課堂裡他們所做的事。
+**實務判斷是目標，而且無法被委派。** 一項商業教育的論證主張，生成式 AI 揭露了一個既有的習慣：把精緻的資訊生產當成理解的證據；它因此提出以 phronesis——在特定情境中權衡什麼是好的、什麼是合宜的能力——作為組織性的目標（[[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron 與 Meekins，2026]]）。詮釋學提供了方法：理解是情境化的、對話的、可修訂的，因此課程要透過對個案的詮釋來運作，而不是透過程序的複製。專業判斷取決於檢視自己的預先成見，而一個產出選項卻不承擔問責的系統做不到這件事。
 
 ## 常見誤解
 

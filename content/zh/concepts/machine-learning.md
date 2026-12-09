@@ -4,9 +4,9 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T14:05:37-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: concepts/machine-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ connected_articles: [at-risk-students-ml-prediction, trace-course-grade-predicti
 ## 局限与伦理关切
 
 被综合的文献对机器学习的局限直言不讳。增益常来自 [[benchmark|基准]] 或单一机构的数据，若不重新训练可能无法泛化；[[sc2r-counterfactual-recourse-educational-2026|SC2R]] 与 [[trace-course-grade-prediction-2026|TRACE]] 都承认这一点。在历史评分上训练的预测模型可能编码系统性偏见，而把风险分数应用于敏感的学生数据，引发要求 [[governance|AI 治理]] 与 [[human-in-the-loop-ai|人工监督]] 的 [[privacy|隐私]] 与 [[equity-in-ai-education|公平]] 关切。可解释性是一个反复出现的张力——[[reinforcement-learning|RL]] 策略可能胜过可解释的启发式却仍不透明。而 [[pedagogical-safety-rl|奖励钻空子]] 显示一个 ML 系统可以可测地成功却在教学上有害，这就是架构安全约束与审计基础设施之所以重要。
+
+- **在选拔中，历史决定就是标签。** 一个在过往录取结果上训练的模型学到的是委员会的偏好，而非择优标准：在 Li 等人的研究生录取模型中，累计 GPA 是最有影响力的预测因子，而研究经历与 TOEFL 成绩的贡献相对微小，于是算法复制了一套机构的权重设定，并把它当作中立的分数返回。因此，对照该标签的准确率首先是一个[[assessment-validity|效度]]问题，其次才是偏见问题：一个在 87–89% 的情况下正确的分类器可以把错误不均匀地分配，而按它被给定的唯一目标衡量却仍然是准确的（[[civan-ai-higher-education-admissions-review-2026|Civan，2026]]）。
 
 验证实践是过度自信的另一来源。[[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan 与 Carvalho（2025）]] 表明，知识追踪模型（BKT、BKT-with-Forgetting、AFM）在回退式地拟合到全部可得会话时看似捕捉了学习趋势，然而在 **基于时间的（前向推进）交叉验证** 下——用较早的会话训练以预测较晚的会话，模拟真实部署——它们高估未来表现、错过[[retrieval-spacing-interleaving|间隔效应]]，并给练习条件排错次序；无遗忘模型甚至与加了遗忘的模型打平，表明遗忘被吸收进了其他参数而非被学到。当训练与部署分布在时间上分离时——纵向学生数据的常态——强的样本内或回退式拟合并不能保证预测效度。
 

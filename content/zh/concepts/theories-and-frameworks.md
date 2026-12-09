@@ -1,7 +1,7 @@
 ---
 title: 理论与框架
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -77,7 +77,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 - **[[tpack|TPACK]]** —— 融合技术、教学法与学科内容的教师知识；面向教师的 AI 研究的默认框架。
 - **[[bloom-taxonomy|Bloom 分类学]]** —— 关于任务认知需求的共同词汇，既用于给题目编码，也用于排列题目；在 AI 教育中，它已变得既是一个测量问题，也是一个设计问题。
 - **[[technology-acceptance-model|采纳模型]]** —— 意向作为感知有用性与易用性的函数。用得极广，以至于该领域依赖意向而非行为已成为一项常设批评。 [[theory-of-planned-behavior|计划行为理论]]正是这一家族的另一半：它保留了采纳模型所舍弃的社会期待，并解释了单凭感知有用性无法解释的意向—行为落差。
-- **期望确认模型（ECM）** —— 满意度作为先前期望被确认的结果，其结果变量是持续使用而非初次采纳。在一项有 24 名本科生、为期一学期的社会学方法试点中，87% 的人认为 Copilot 良好或优秀，91% 会推荐它，但只有 57% 打算继续使用（[[wells-genai-research-assistant-sociology-2026|Wells，2026]]）。这个落差正是该模型的要点：满意的用户仍可能不再回来，因此满意度与持续使用需要分开测量。
+- **期望确认模型（ECM）** —— 满意度作为先前期望被确认的结果，其结果变量是持续使用而非初次采纳。在一项有 24 名[[undergraduate-education|本科生]]、为期一学期的社会学方法试点中，87% 的人认为 Copilot 良好或优秀，91% 会推荐它，但只有 57% 打算继续使用（[[wells-genai-research-assistant-sociology-2026|Wells，2026]]）。这个落差正是该模型的要点：满意的用户仍可能不再回来，因此满意度与持续使用需要分开测量。
 - **[[icap-framework|ICAP]]** —— 把参与排序为被动、主动、建构、互动；对追问一次[[student-ai-interaction|AI 互动]]实际提供哪种模式很有用。
 - **[[samr-model|SAMR]]** —— 从替代到重定义。作为成熟度故事很流行，作为测量工具则很弱。
 - **[[universal-design-for-learning|通用学习设计]]**、**[[inclusive-learning|包容性学习]]**与**[[accessibility|无障碍]]** —— 关于谁被服务的设计框架，也是残障与[[equity-in-ai-education|公平]]工作中最常被引用的框架。

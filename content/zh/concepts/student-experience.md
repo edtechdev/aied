@@ -1,7 +1,7 @@
 ---
 title: 学生体验
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,7 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 - **动机与能动性：** [[ai-availability-student-motivation|人工智能可得性与动机]] 考察知道人工智能可用是否改变学生努力。[[aied-unfinished-mission-bypass|人工智能教育未竟的使命]] 把 [[agency|学习者自主性]] 与 [[motivation|动机]] 框定为中心挑战。
 - **感知与态度：** [[genai-usage-design-students-survey|生成式人工智能使用调查]] 与 [[student-mental-models-genai|心理模型研究]] 调查学生如何理解与信任人工智能。
 - **公平维度：** 学生体验与 [[equity-in-ai-education|公平性]] 相交 —— 人工智能的获取与效果因学生群体而异。
+- 体量与覆盖是两回事。一项 2026 年对五组友谊三人组的研究所依据的综述发现，[[academic-integrity|学术诚信]] 与表现吸收了生成式人工智能的大部分注意力，而目的、归属、参与、关系与自尊 —— 一个 [[well-being|福祉]] 框架视为大学生活实质的那些条件 —— 大多未被考察。这种失衡在实践上很重要：一门课程会去设计的那些面向恰恰被研究得最少，而证据最多的那些，是评估政策已经在作用的（[[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham 等（2026）]]）。
 
 ## 人工智能影响学生的方式
 
@@ -63,7 +64,7 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 ### 认知影响
 
 - **正向：** 人工智能可以用 [[feedback|反馈]]、提示与解释 [[scaffolding|支架]] 学习，支持理解、练习与 [[help-seeking|求助行为（Help-Seeking）]]。学生可以用人工智能来 [[ai-literacy|学会如何用好人工智能]]，而设计良好的工具让学习者持续做认知工作（见 [[does-ai-help-students-learn|人工智能真的帮助学生学习吗？]]）。
-- **负向：** 人工智能可以驱动 [[cognitive-offloading|过度依赖与认知卸载]]，即学生委托他们需要练习的推理。这就是**表现—学习差距**：学生在*有* 人工智能时表现更好，但在后来无协助的任务上更差（见 [[ai-misuse-learning-harm|人工智能误用与学习伤害]]）。过度使用还可能侵蚀 [[metacognition|元认知]] 与 [[self-regulated-learning|自我调节学习]]。
+- **负向：** 人工智能可以驱动 [[cognitive-offloading|过度依赖与认知卸载]]，即学生委托他们需要练习的推理。这就是**表现—学习差距**：学生在*有* 人工智能时表现更好，但在后来无协助的任务上更差（见 [[ai-misuse-learning-harm|人工智能误用与学习伤害]]）。过度使用还可能侵蚀 [[metacognition|元认知]] 与 [[self-regulated-learning|自我调节学习]]。在一项针对 231 名使用配备摄像头的智能眼镜的学生的单组调查中，内在动机部分通过认知吸收与感知学习相关联，而外在动机则不是（[[cognitive-absorption-vision-ai-smart-glasses-2026|Zhao 与 Gui（2026）]]）。
 
 ### 动机影响
 
@@ -108,6 +109,8 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 正向画像内部的平均值可以掩盖学生抱怨的东西。在解剖学框架的五维画像中，自主性在收益维度中得分最低，为 5 分中的 3.57，而信息过载与认知压力是学生最常提到的局限——于是把临床整合评为最高的那群人，同时也把这个形式描述为沉重（[[ren-generative-ai-regional-anatomy-framework-2026|Ren 等（2026）]]）。单一满意度数字会把这报告为认可。
 
 96 名本科生对一项必修的 AI 讨论平台在清晰性（1.52）、可靠性（1.22）与效率（1.06）上给出正向评价，但在吸引力（0.54）以及刺激（0.31）与新颖性（0.48）这两个享乐量表上持中立态度，且每个量表的标准差都接近或超过一个量表点（[[colclasure-student-experience-ai-discussion-boards-2026|Colclasure 等（2026）]]）。这种分裂比平均值承载更多信息：一个平台可以值得使用却仍不被喜欢，而单一满意度数字无法区分这两者。
+
+两名学生可以描述完全相同的人工智能使用，却指的是不同的东西。在一项于拉丁美洲四所大学进行的 [[rojas-estrada-zmet-student-perceptions-genai-2026|覆盖 20 名本科生的 ZMET 研究]] 中，学生把工具归为三种角色之一 —— 工具、对话者，或已经知道的权威 —— 而随角色而来的感受，比行为本身的差异更大。能够开始的宽慰与越过一条界线的不安并存，而两者都没有改变他们实际做的事。方法本身也值得注意：隐喻引出把角色归属浮现出来，而一个关于使用频率的 Likert 题项会把它抹平。
 
 ## 关联
 

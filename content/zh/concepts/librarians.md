@@ -1,7 +1,7 @@
 ---
 title: 图书馆员
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, academic-integrity, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
@@ -12,7 +12,7 @@ audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/librarians
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -31,6 +31,8 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
 > **图书馆员** —— 那些教授信息素养、承担研究咨询、建设馆藏与检索系统，并日益作为 AI 搜索与推荐工具的人类对应方的图书馆与信息专业人员。在研究中，他们是这样一些人：处理模型无法裁定的可信性问题——一项专利、一份技术标准或一份行业报告是否值得被依赖——并作为课程与政策共同设计的伙伴。他们在 [[ai-education|教育中的 AI]] 的位置因此是双重的：既是教授来源评价与检索策略的教育者，又是构建于 AI 检索之上的系统内部的 [[human-in-the-loop-ai|人类层]]。
+
+选文是这项工作的一部分，而如今已经有了一件工具。Bird 的无代码界面把一个微调过的 Transformer 与计算语言学特征融合，为粘贴进来的文本返回 Key Stage、阅读年龄与按难度排序的词汇，F1 达到 0.996，而没有任何单一模型族接近这一水平（[[bird-multimodal-educational-literature-2026|Bird，2026]]）。
 
 ## 值得思考的问题
 
@@ -59,9 +61,11 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 
 ## 共同设计、伙伴关系，以及谁来为验证付费
 
-图书馆员也作为共同设计者而非服务提供者出现。[[maybee-disruptive-partnerships-sap-2025|Maybee、LeGrand 与 Fundator]] 记录了普渡大学的 Algorithmic Literacy Partners——一个由学术图书馆员促成、为期六周的学生—教师学习共同体，本科生与教师在此共同产出 AI 课程 [[educational-policy-ai|政策]]和 AI 整合的 [[group-work|小组项目]]。作者把它框定为针对学生 [[ai-misuse-learning-harm|AI 滥用]]之缺陷叙事的替代方案，而 SPIRaL 项目的学生反思显示出信息素养被重新学习：参与者起初把它等同于来源评价，随后转向把它读作一种与 [[agency|主体性]]相连的分层学术实践。那个转变——从检查来源到判断知识生产——正是图书馆员被定位去促成的。
+图书馆员也作为共同设计者而非服务提供者出现。[[maybee-disruptive-partnerships-sap-2025|Maybee、LeGrand 与 Fundator]] 记录了普渡大学的 Algorithmic Literacy Partners——一个由学术图书馆员促成、为期六周的学生—教师学习共同体，[[undergraduate-education|本科生]]与教师在此共同产出 AI 课程 [[educational-policy-ai|政策]]和 AI 整合的 [[group-work|小组项目]]。作者把它框定为针对学生 [[ai-misuse-learning-harm|AI 滥用]]之缺陷叙事的替代方案，而 SPIRaL 项目的学生反思显示出信息素养被重新学习：参与者起初把它等同于来源评价，随后转向把它读作一种与 [[agency|主体性]]相连的分层学术实践。那个转变——从检查来源到判断知识生产——正是图书馆员被定位去促成的。
 
 另外两条线索设定了这个角色的边界。[[pearls-epistemic-verification-2026|PEARLS 框架]] 把获取（Access）、正当性（Legitimacy）与来源（Source）列为其六个验证维度之三，并指出验证要消耗数据库访问、学科语言，有时还有付费工具——因此资源较少的学习者要为证明负责任的使用承担更重的负担，而图书馆员被点名为共同设计所需要的各方之一。[[aarc-ai-research-competency-2026|AARC 框架]] 把教学目标讲得明确：验证、引用与反思，作为通过研究过程来评估的反复承诺——包括检出捏造与偏见——而不是通过制品。[[hingle-collaborative-ai-literacy-2025|Hingle 与 Johri]] 的综述显示，图书馆已经在用的那些设计同样可迁移：小组工作对信息素养的益处在 [[ai-literacy|AI 素养]]学习中泛化，包括与 [[agentic-ai|AI 智能体]]作为伙伴的情形。
+
+这个角色还有一个上述研究没有测量到的劳动力侧面。Murph 论证，这个行业对生成式 AI 的回应几乎全部朝向学生——一次性的提示演练、给一年级写作者看的伦理幻灯片——而工具对图书馆员自身任务做了什么，却无人过问。这种暴露集中在专业线以下：被要求试用 Copilot 的支持人员，以及图书馆的工时所依赖的学生雇员。工作中最培养判断力的那些部分，也恰恰是最容易被交出去的部分，这是一项先于任何人员编制决策的[[deskilling|去技能化]]风险。图书馆员中 82.5% 是女性，这使得行业始终未曾培训的那一层成为一个分配问题，而不是一个排班问题（[[murph-ai-labor-academic-libraries-2025|Murph，2025]]）。
 
 ## 对教育中 AI 的启示
 

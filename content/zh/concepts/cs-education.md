@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: 计算机科学教育
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,7 +11,7 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-26T10:35:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -87,6 +87,8 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 
 ### AI 时代的课程转型
 
+- **数据库课程中的工具缺口。** 一项对六款公开 SQL 学习工具的考察发现，只有一款集成了生成式 AI 助手，也只有一款覆盖数据操作、模式定义与设计，因此多数练习网站只教查询就到此为止（[[database-education-tools-genai-era-2026|Zahorodko（2026）]]）。
+
 "学生还应该手工学什么？"这一问题如今重塑着计算类专业。
 
 - **从实现到验证：** [[reshaping-cs-education-genai|重塑本科计算机科学教育]] 论证，随着生成式 AI 把实现层面的编程、调试与测试自动化，课程必须转向 *理解并验证 AI 生成的制品*，同时保留系统设计、抽象与 [[critical-thinking|批判性评估]]，并淡化低层实现细节。这与珍视评估高于生成的 [[ai-literacy|AI 素养]] 框架相一致。
@@ -102,13 +104,16 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 
 因为编程是 AI 辅助最有力之处，它也是失败模式最可见之处。
 
+- **关于工具本身的误解。** 在一门入门 Python 课程与一门高年级设计课程合计 145 名学生中，56.6% 对补全建议为何失败持有错误信念，另有 29 人认为该工具会检索其他用户存储的代码——这一心智模型让接受建议感觉像是在咨询一位同事（[[misconceptions-cs-mental-models-code-completion-2026|Nabid 等，2026]]）。
 - **信任 ≠ 恰当依赖：** [[trust-reliance-ai-education-2026|对 AI 的信任与依赖（Pitts 等人）]] 发现，在 Python [[problem-solving|问题解决]] 期间，对 AI 助手更高的信任预测了 *更差* 的区分正确与误导性建议的能力 —— 受 [[ai-literacy|AI 素养]] 与认知需求调节。目标是校准，而非信心。
+- **机理优先的不插电计算：** 五项纸笔与分数活动让 19 名青少年计算下一词元概率，并用他们自己的数据构建马尔可夫链，其中一些人事后把生成描述为按概率挑词，而不是检索网络（[[noh-markov-chains-unplugged-teens-2026|Noh、Morales-Navarro 与 Kafai（2026）]]）。
 - **认识论式 AI 素养：** [[constructing-epistemic-ai-literacy-student-ai-co-programming|Wu（2026）]] 显示，在学生—AI 协同编程中，78.8% 的互动依赖非精通取向的目标与不可靠的策略（外包、求证式），只有 11.1% 表现出高认识论参与 —— 真实学习极少自发涌现，除非有审慎的设计支持。
 
 - **AI 提问窄且呈生成模式。** 把 830 条 CS2 提示按 Graesser 分类法归类后，[[student-ai-inquiry-types-cs2-2026|Amoozadeh 与 Alipour（2026）]] 发现，断言式、求证式与工具式提示在两场中都占主导，且初代大学生提问更少、更依赖求证，而续修的同学把 AI 当作主动的问题解决伙伴。
 - **针对复制粘贴式过度依赖的结构性干预：** [[soft-barriers-copying-ai-programming-2026|AI 辅助编程中的复制软性障碍]] 评估了轻量的设计干预（如劝阻盲目复制粘贴 AI 输出的机制），发现它们能在不阻断 AI 辅助的情况下减少过度依赖 —— 证据表明计算机科学教育中的 [[cognitive-offloading|过度依赖]] 风险可经教学设计修复，而不只靠学习者教育或禁令。
 - **可教智能体与有效练习：** [[chatgpt-teachable-agent-programming-lbt-2024|与 ChatGPT 的学习即教学]] 改善了知识增益与代码质量，但因智能体过于能干而削弱了纠错练习 —— 一条设计教训：让智能体 *故意会犯错* 以保住调试。
 - **辅助的治理：** [[llm-programming-support-governance-cs-education|对 90 个系统的范围综述]] 提出 **PEA 框架**（政策、执行、权威）来界定与控制大语言模型辅助 —— 一套用于设计限制过度依赖的 [[scaffolding|支架]] 的比较词汇。
+- **思维的各维度并不同步移动。** 在一个 58 名学生的八年级信息技术班上，一个包裹在六阶段项目模型中的智能体在 26 项[[self-report-measures|自报量表]]上提升了多视角、整合与创造性得分，而[[critical-thinking|批判性思维]]保持持平，从 19.05 到 19.52。只有在把提示改写为给学生有缺陷的代码去修复、并询问他们是否同意智能体的提案之后，批判性思维才拉开差距：20.12 对对照班的 18.41，总体为 86.50 对 77.80（[[wang-teaching-agents-deep-thinking-junior-secondary-2026|Wang 等，2026]]）。
 
 - **治理的契合，而非严格。** [[instructional-governance-design-computing-education-2026|Dickey（2026）]] 提出一个六维治理画像 —— 教学性根基、AI 教学权威、人类问责、学习者能动性、情境边界与评估可见性 —— 并在七个内部工具与四个已发表编程系统上显示，同一模型可以把权威与问责分配得非常不同；预测负责任规模的是治理与教学功能的 *契合*，而非工具有多严格。
 - **自适应 AI 辅导的行为语境：** [[tutortrace-learner-behavioral-states-2026|Barron 等人（2026）]] 提出 **TutorTrace**，一个数据集与管线，可从 AI 辅助 Python 课程的 IDE 遥测（N=480）实时计算学习者的行为语境。它推导出 AI 查询之前、之间与之后的活动分类法，能判断即将到来的查询反映的是受引导还是依赖性的 [[help-seeking|求助]]（AUROC=.717）并预测即将发生的查询（AUROC=.726）；行为感知提示在一项初步评估中把"无独立工作"的查询区间从 50.0% 降到 20.7%。这展示了行为遥测如何让 [[intelligent-tutoring|AI 编程导师]] 适配学习者的实际努力，而不只是其显式请求。
@@ -137,6 +142,9 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 **一项 72 项研究的综合与 VIE 框架。** [[kumar-genai-computing-education-systematic-review-2026|Kumar、Wongsirichot 与 Nanthaamornphong（2026）]] 综述了关于计算与编程教育中生成式 AI 的实证文献（2022 年 1 月—2026 年 4 月，72 项研究，33 个发表场所），并突出恰好使该学科独特的结构性特征：AI 生成了可被评估的制品本身，于是使用工具、学习技能与被评估坍缩为一次击键。他们对 14 个主题的综合发现，该领域被重复最多的效应 —— 短期效率与完成度收益（36 项研究）—— 也正是最具误导性的：这些收益并不 [[transfer-of-learning|迁移]] 到无辅助表现（21 项研究），且 [[prior-knowledge|先备知识]] 调节着辅助成为持久技能还是拐杖。[[ai-detection|检测]] 研究稀薄（3 项研究），而课程重设计证据相对充分（25 项研究），该综述把语料整合为三个相互依赖的设计要求 —— 验证、实现与公平 —— 其中对 AI 输出的批判性参与必须是学生工作中被评分、可观察的成分，而不是留给学生自行裁量的愿望（[[scaffolding|支架]]、[[assessment-validity|评估效度]]）。
 
 - **关于代码的机构指引几乎是空白。**在 27 所加拿大机构中，[[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho 等人（2026）]]发现 12 份提及代码，几乎总是把代码列为众多输出类型之一，而没有一份点名某种编程助手、设定代码归属惯例，或提供面向编程的评估指引。
+
+
+**对 AI 的兴趣不等于对计算的兴趣。** 在德国与美国的 397 名大学生中，把 AI、计算机科学与 STEM 兴趣作为三个潜在构念来测量，三者干净地分离：单因子与双因子模型的拟合差得多，且测量不变性在两个全国样本上都成立（[[bewersdorff-ai-interest-cs-stem-2026|Bewersdorff 等，2026]]）。年龄、性别与学科对 AI 兴趣所解释的方差大约只有对 CS 兴趣的一半，而 AI 上的性别差距更小。把 AI 热情当作计算兴趣代理的招生论证，测量的是另一个构念。
 
 ## 对计算机课程教师的启示
 

@@ -1,7 +1,7 @@
 ---
 title: 减少 AI 滥用
 created: "2026-08-12T19:13:02-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -10,7 +10,7 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 这一概念建立在"AI 滥用会主动损害持久学习"的证据之上——即[[ai-misuse-learning-harm|表现—学习差距]]所记录的——即便它在即时提升表现。干预因此瞄准这一损害的机制：抄答案、[[cognitive-offloading|认知卸载]]、动机侵蚀与学习替代。这些干预并不互斥；一种稳健的做法把结构性底线与教育性的能力建设结合起来。
 
-滥用得以形成的机制，现在有了一条被测量过的链条。[[guo-overreliance-genai-feedback-2026|Guo 与 Dong（2026）]]调查了 600 名本科生，发现感知认知负荷在低监控组预测认知卸载 β = 0.844，在高监控组为 β = 0.840。卸载随后分别以 β = 0.396 与 β = 0.506 预测对 AI 反馈的过度依赖，间接效应为 0.335 [0.069, 0.611] 与 0.426 [0.149, 0.648]。负荷也直接预测过度依赖（β = 0.560 与 0.419），因此卸载是一个部分中介，而结构性杠杆可以攻击的前因是负荷本身。
+滥用得以形成的机制，现在有了一条被测量过的链条。[[guo-overreliance-genai-feedback-2026|Guo 与 Dong（2026）]]调查了 600 名[[undergraduate-education|本科生]]，发现感知认知负荷在低监控组预测认知卸载 β = 0.844，在高监控组为 β = 0.840。卸载随后分别以 β = 0.396 与 β = 0.506 预测对 AI 反馈的过度依赖，间接效应为 0.335 [0.069, 0.611] 与 0.426 [0.149, 0.648]。负荷也直接预测过度依赖（β = 0.560 与 0.419），因此卸载是一个部分中介，而结构性杠杆可以攻击的前因是负荷本身。
 
 ## 为什么结构性杠杆最重要
 

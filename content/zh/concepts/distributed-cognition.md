@@ -1,13 +1,13 @@
 ---
 title: 分布式认知
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-18T03:14:54-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -74,7 +74,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 
 分布式认知同时提供设计透镜与评估透镜。就设计而言，它追问如何在学习者与 AI 之间分配认知工作，以保全（而非侵蚀）人类学习者的能动性、[[metacognition|元认知]] 与自我调节。就评估而言，它重新框定了成功指标：DCog 不问"表现是否提升"，而问认知的分布是否支持持久的学习、认识论能动性与教育正义——这一视角与 [[ai-ed-evaluation|AI 教育评价]] 与 [[learning-theories|学习理论]] 关切相连。
 
-Fowlin 等（2026）把这种分配操作化为一个两阶段序列：先在没有 AI 的情况下建立核心能力，再把 AI 作为认知伙伴引入，让学生批判性地评估其建议，以防止与自动化相关的技能退化（[[fowlin-operationalizing-learning-principles-ai|Fowlin 等（2026）]]）。
+Fowlin 等（2026）把这种分配操作化为一个两阶段序列：先在没有 AI 的情况下建立核心能力，再把 AI 作为认知伙伴引入，让学生批判性地评估其建议，以防止与自动化相关的[[deskilling|技能退化]]（[[fowlin-operationalizing-learning-principles-ai|Fowlin 等（2026）]]）。
 
 **内化精通与分布式精通。** 认知公地框架（[[cognitive-commons-ai-expertise-regeneration|Lovett（2026）]]）区分了内化精通（个体头脑中的深层领域知识）与分布式精通（编排人—AI 系统），并论证后者通过一条"验证系绳"依赖前者：对分布式/AI 系统的有效监督，以这些系统可能正在侵蚀的内化专业知识为前提。这使 DCog 的设计问题更加锐利——认知的分布不能以牺牲验证它的专业知识为代价。
 

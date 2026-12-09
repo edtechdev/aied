@@ -1,7 +1,7 @@
 ---
 title: 建构主义
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 connected_resources: [vibes-diy]
 foundations: [learning-design]
@@ -9,7 +9,7 @@ pedagogy: [active-learning, collaborative-learning, experiential-learning, learn
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -126,4 +126,4 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 
 - **"从提问就能看出建构主义教学。"** 一个 DeBERTa 分类器**以 96.67% 的精确率识别事实性知识传递型问题，但对促进者问题的精确率只有 78.79%**，且**每一个模型都把两种高阶角色混淆**。最重要的构念，恰是自动检测处理得最差的构念。
 - **"一节课的表面特征能揭示其教学法。"** 分类器的失败不是实现细节。促进者与建构主义角色是困难案例，正因为它们由教师如何对待学习者的思考来定义，而这种关系无法仅从问题文本中还原。
-- **"建构主义意味着教师不作讲解。"** 该理论把学习定位于学习者从经验中的建构，这与直接教学是相容的。把它当作禁止讲授，既误读了理论，也误读了关于范例的证据。
+- **"建构主义意味着教师不作讲解。"** 该理论把学习定位于学习者从经验中的建构，这与直接教学是相容的。把它当作禁止讲授，既误读了理论，也误读了关于[[worked-examples|范例]]的证据。

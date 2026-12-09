@@ -1,9 +1,9 @@
 ---
 title: 學習者身分
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [agency, learner-identity]
@@ -55,6 +55,7 @@ ai_assist:
 ## 研究中的身分
 
 - **創作身分：** **[[t2i-competence-paradox-2026|文字轉圖像的能力悖論]]**捕捉了易用性如何侵蝕藝術與設計學生以工藝為基礎的身分。
+- **科學身分具領域特定性——而工具本身也能成為認可者。** 一項涵蓋 19 項 AI 聊天機器人應用於[[science-education|科學教育]]之實證研究的系統性回顧發現，多數設計以學生對科學的興趣為目標，而該領域精煉後的科學身分模型另外加入學科的認識論情意、科學實踐中的能力，以及被同儕與聊天機器人認可為「科學人」這一項。沒有任何受回顧的研究訓練聊天機器人以這種方式辨識學生，儘管認可正是使工具成為身分形塑參與者、而不只是內容來源的成分（[[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung，2026]]）。
 - **感受到的作者身分可以與實際原創性脫鉤。** 使用 AI 架設網站的設計學生把自己的作者身分評得很高（67/100，滿意度 6.4/7，自評品質 6.1/7），但這些評分沒有對應到任何可測量的東西：他們的設計比沒有 AI 時更同質，而感受到的作者身分與測得的原創性相關僅 r ≤ +0.13（[[vibe-coding-design-diversity-2026|Boussioux 等人，2026]]）。
 - **專業身分：** 多項研究處理 AI 對**專業身分**的影響——例如 **[[lodge-adaptive-capabilities-genai-future-2026|Lodge 等人（2026）]]**主張，畢業生需要*調適能力*（[[ai-literacy|AI 素養]]、[[distributed-cognition|分散式認知]]、[[metacognition|後設認知]]），正是為了在 AI 整合的未來維持可行的專業身分，而不是被自己的工具所定義——或因工具而被排除在外。對生成式 AI 的判斷會依時間脈絡分裂，正如它也會依作者身分分裂：受訪者認為 AI 用於學習並不恰當，用於未來的專業工作卻正當或屬預期——「當學生時我必須學習，當專業人士時我必須產出」（[[sun-governing-genai-policy-cross-national-2026|Sun 等人（2026）]]）。
 - **後人類與混合身分：** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed（2026）]]**理論化**後人類學習者**，其認知確實是混合的，並分散於[[biology-education|生物]]系統與人工系統之間——這是對認知 AI 時代身分形塑本身的重新框定。

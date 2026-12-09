@@ -1,7 +1,7 @@
 ---
 title: 探究共同体
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -66,7 +66,7 @@ CoI 起源于[[online-teaching-and-learning|在线教学与学习]]，并仍与�
 
 一项对 21 项研究的范围综述发现，三种临场的证据并不均衡：社会临场在 13 项研究中被考察，认知临场 10 项，而教学临场只有 5 项，且每一项教学临场研究都把它与另一种临场一并考察。认知临场聚集在探索与整合，解决最少见；讨论式或任务式设计与认知临场相关，而教学智能体与具社会表现力的设计与社会临场相关（[[doo-genai-community-of-inquiry-scoping-review-2026|Doo 与 Park，2026]]）。
 
-实证网络证据现在位于这些主张之下：在一项准实验中，63 名中国本科生（33 名有、30 名无 GPT-4o mini 聊天机器人）在 CollaboRead 上对共享阅读材料做批注，跨五个每周任务，[[network-analysis|认识网络分析]]显示，有辅助的班把社会临场绑到整合与解决，而对照班把社会临场绑到触发与探索（X 轴 U = 25.00，p = 0.01，r = 1.00；Y 轴 U = 13.00，p = 1.00，r = 0.04），且有辅助的班[[self-report-measures|自陈]]认知和情感参与更高。随后临场在条件内部而非条件之间分开：高成就组在 2319 条批注中发起了 1407 次反馈请求（60.7%），而低成就组在 2167 条中只有 737 次（34.0%），后者停留在自我指涉的循环中，且微弱地利用了脚手架（[[genai-social-annotation-epistemic-network-analysis-2026|Pan 等，2026]]）。
+实证网络证据现在位于这些主张之下：在一项准实验中，63 名中国[[undergraduate-education|本科生]]（33 名有、30 名无 GPT-4o mini 聊天机器人）在 CollaboRead 上对共享阅读材料做批注，跨五个每周任务，[[network-analysis|认识网络分析]]显示，有辅助的班把社会临场绑到整合与解决，而对照班把社会临场绑到触发与探索（X 轴 U = 25.00，p = 0.01，r = 1.00；Y 轴 U = 13.00，p = 1.00，r = 0.04），且有辅助的班[[self-report-measures|自陈]]认知和情感参与更高。随后临场在条件内部而非条件之间分开：高成就组在 2319 条批注中发起了 1407 次反馈请求（60.7%），而低成就组在 2167 条中只有 737 次（34.0%），后者停留在自我指涉的循环中，且微弱地利用了脚手架（[[genai-social-annotation-epistemic-network-analysis-2026|Pan 等，2026]]）。
 
 与其说生成式 AI 是一个工具、一个对话伙伴，或一个投机性的"第四临场"，它最好被理解为一个**认识条件** —— 一种普遍的影响，通过可见输出和不可见的训练数据、算法与平台逻辑，重新配置临场如何被践行、解释、证据化和治理。
 

@@ -1,13 +1,13 @@
 ---
 title: 对话式人工智能
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -64,7 +64,7 @@ connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaini
 
 **交互与协作。** 对话式智能体日益被框定为交互伙伴而非答案给予者。[[student-ai-interaction|学生—人工智能交互]]捕捉学习者如何在实践中提示、提问与验证 CAI。在[[collaborative-learning|协作学习]]中，智能体中介参与与共享[[regulation|教育中的人工智能监管]]；在[[language-learning|语言学习]]中，它们提供实时的对话练习。[[human-ai-collaboration|人机协作]]脉络考察的是这种伙伴关系何时保全、何时取代学习者的认知工作。作为批评伙伴的 LLM 具体展示了保全的一面：[[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer、Cash 与 Connell Pensky（2025）]]让 ChatGPT、Gemini 或 Claude 在一学期内批评学生的议论文，学习者在写作、[[prompt-engineering|提示工程]]与对反馈的回应上都有进步，并评价这些交流有用、吸引人且愉快——其中对模型主张的主动反驳（87.8%）表明他们把对话伙伴批判性地对待，而非被动接受。
 
-对话式智能体被用于评分，而其评价行为与人的不同：ChatGPT 是同一批 52 个本科项目的三个评分者中最宽松的（M = 91.46，教师为 83.13），且与同伴不共享任何评分逻辑（r = 0.05），尽管学生看重其对话式交互性（[[usher-faraon-who-grades-best-2026|Usher 与 Faraon（2026）]]）。
+对话式智能体被用于评分，而其评价行为与人的不同：ChatGPT 是同一批 52 个[[undergraduate-education|本科]]项目的三个评分者中最宽松的（M = 91.46，教师为 83.13），且与同伴不共享任何评分逻辑（r = 0.05），尽管学生看重其对话式交互性（[[usher-faraon-who-grades-best-2026|Usher 与 Faraon（2026）]]）。
 **用户以社会性的方式解读智能体的可信度。** 感知到的 ChatGPT 能力直接预测其反馈可信度，而感知到的温暖只通过类人的共情起作用（SEM，230 名学生），见[[chatgpt-feedback-credibility-perceived-learning|Pérez-López 等（2026）]]：一个对话式智能体作为社会伙伴赢得可信度，而不仅是答案来源。
 
 **为学生一侧的对话搭脚手架。** [[helpcoach-ai-help-seeking-scaffolding-2026|Jin 等（2026）]]在聊天界面中加入一个提问具体度监测器与一个修订模板，且仅在提问含糊时介入：在一项有 40 名学习 Web 编程的大学生的组间研究中，HelpCoach 用户写出的首个提问明显更具体（57.3% 对 40.5%），一周后保持的知识也更多（平均增益 1.9 对 0.3，满分 6，d = 1.100）。这一保持收益并非经由更定向的聊天机器人回复，后者不因条件而不同——使机制仍是一个开放的假设，而非一条已证实的通路。
@@ -75,7 +75,8 @@ connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaini
 
 **界面模态改变了对话，却没有改变结果。** [[fang-chatbot-psychosocial-extended-use-2025|Fang 等（2025）]]把 981 名成人随机分配到文本、中性语音或情感性强的语音三种界面，进行为期四周的每日 GPT-4o 使用，并与开放式、非个人或个人的话题相交叉。没有任何条件显著改变孤独感、现实世界中的社交、情感依赖或问题性使用；情感性强的语音被评为最具拟人感，却带来更多孤独感与更少依赖，而文本在两个方向上都产生了最多的情感内容与自我表露。真正与伤害相关的是自愿投入的时间，而非被分配的设计，这论证了语音与人格的选择塑造交流，而时长塑造后果。
 
-回应一致性是基础设施问题，而非提示问题：同模型内的回复相似度为 0.715–0.795，而跨模型之间为 0.443–0.604，且加入聊天历史会改变回复内容，即使针对同一个焦点消息（[[semantic-variability-llm-conversation-assessment-2026|Hao（2026）]]）。
+回应一致性是基础设施问题，而非提示问题：同模型内的回复相似度为 0.715–0.795，而跨模型之间为 0.443–0.604，且加入聊天历史会改变回复内容，即使针对同一个焦点消息（[[semantic-variability-llm-conversation-assessment-2026|Hao（2026）]]）。变化的也不只是措辞，正确性同样会移动：每种界面各进行 21 次会话，在 30 个基于指南的牙科条目中，有 19 至 26 个条目的正确性判定发生了翻转，因此单次会话的准确率并不能衡量该工具的可靠性（[[davutluoglu-dental-trauma-ai-chatbot-knowledge-2026|Davutluoglu 等（2026）]]）。
+
 **学生视角。** 真实世界的使用表明，采纳取决于[[ai-literacy|AI 素养]]与[[usability-research|用户体验]]，而非技术能力。一项对"Jordan 聊天机器人"（一个基于 GPT-4o 的[[pedagogy|教学法]]智能体，用于一门澳大利亚法律课程）的以人为中心的[[mixed-methods-research|混合方法]]研究发现，学生持正面态度并感知到知识增益，同时强烈支持[[academic-integrity|学术诚信]]要求；超过三分之一的交互发生在工作时间之后，确认了 24/7 可用性的价值（[[colbran-student-perspectives-genai-chatbots-2026|Colbran、Jha 与 Schiavone（2026）]]）。值得注意的是，预测使用意愿与信心的是 AI 素养——而非一般技术熟练度——而在非使用者中，可用性（一个侵入式弹窗设计）是最大障碍，排在信任、偏好工作人员与学术诚信担忧之前。（[[colbran-student-perspectives-genai-chatbots-2026|Colbran (2026)]]）该研究建议以人为中心的设计、明确的 AI 政策与评估标签、教职员与学生培训，以及持续的错误监测——证据表明，有效的 CAI 部署既是一个设计与素养问题，也是一个技术问题。在年龄谱系的另一端，[[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed 与 Martin（2025）]]研究了 6–14 岁儿童与 AMA（一个主题受限、按年龄裁剪的聊天机器人：天文学、球鞋与鞋、恐龙）的交互，发现他们对 AI 作为信息来源普遍开放且高度信任——儿童甚至用已知答案的问题测试它的可信度——同时批判性投入与数字安全意识方面存在缺口，这论证了需要按年龄敏感、信任感知的对话式 AI 设计以及明确的[[privacy|隐私]]教学。
 
 谁在使用智能体也有差异：在 97 名统计学研究生中，超过四分之一从未使用过 StatBot 聊天机器人，而女生显著更常用（W = 679.5，p = .015），作者把这读作对话式 AI 降低了提问的感知社会风险（[[lee-wu-gender-motivation-genai-achievement-2026|Lee 与 Wu（2026）]]）。
@@ -86,6 +87,8 @@ connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaini
 **风险与伦理。** CAI 智能体带有[[cognitive-offloading|过度依赖]]与[[cognitive-offloading|认知卸载]]的持续风险（总括综述中的首要伦理关切），加上技术局限、[[hallucination-risk|幻觉]]、偏见、[[ai-detection|抄袭]]与[[equity-in-ai-education|公平]]障碍。这些关切激发着[[ai-literacy|AI 素养]]与[[reducing-ai-misuse|减少 AI 滥用]]，并要求[[educational-policy-ai|政策]]与伦理[[governance|AI 治理]]的回应。另一种信任关切出现在教职员日益收到的采纳建议周围：教职员被敦促就"是否要采纳 AI"去咨询对话式 AI，而这类系统是由在采纳中有商业利害的组织建造的。对十个前沿 LLM 的审计发现，多数会先承认怀疑用户的关切，再把话题引向投入框架，这令人质疑 AI 采纳建议的中立性。
 
 **游戏化的对话式智能体。** 除导学之外，对话式智能体正被嵌入数字化的游戏式学习。Wenzel、Geiger 与 Liening（2026）用行动设计研究推导出**CAIS-GBL**框架——四项设计原则与十五项设计特征，面向数字游戏式学习中的 AI 对话式智能体——以横跨认知、动机、[[affective-computing|情感]]与[[sociocultural-learning|社会文化]][[student-engagement|投入]]的理论驱动元需求为基础，秉持公平设计的立场。他们在商业[[simulation|模拟]]游戏中实例化的智能体（Lara）因认知性与[[community-of-inquiry|社会性临场]]以及对[[self-regulated-learning|自我调节学习]]的支持而获正面评价，以师范生为对象评价并在实地研究中检验——这是一份通过[[game-based-learning|严肃游戏中的对话式智能体]]实现[[adaptive-learning|自适应教学支持]]的实用蓝图。
+
+**聊天机器人可以是一种学习环境，而不只是辅导者。** [[samat-dq-friend-chatbot-digital-intelligence-primary-2026|Samat 等（2026）]]为小学数字智能教育搭建了一个基于 LINE、由六个组件构成的聊天机器人。六年级学生在八周内于 40 题测评上提高了 11.6 分，随着脚手架淡出，每项任务的求助请求从 2.3 次降至 0.8 次，但单组设计使这一增益无法归因。
 
 ## 与教学法智能体和智能导学的关系
 

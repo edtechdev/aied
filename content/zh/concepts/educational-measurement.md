@@ -1,7 +1,7 @@
 ---
 title: 教育测量
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -102,12 +102,13 @@ AI 素养是工具覆盖最丰富的构念。存在两大族：**基于表现的
 
 [[assessing-student-drive-framework-2025|Oliveira 等（2025）]]展示了一种新过程测量的验证序列：把学生的生成式 AI 互动日志按一个 35 个子类别的分类法评分，只达到中等的评分者间一致（Cohen's κ = 0.44），却与作文分数相关 r = 0.54，从而为新测量提供了聚合效度支持。
 - **一致系数是语料属性，分数是共同产物。** 一项对 60 篇营销帖子的自动评分验证报告：LLM 的绝对一致 ICC(2,1) 为 .435，"规则 + LLM"混合为 .266，确定性规则为 .091，不确定性由 2,000 个"作者聚类"自助样本估计，MAE 为 6.28–17.22 分；加入研究者撰写的锚定样本把评分者间一致从 .338 提到 .902，显示这些估计在多大程度上依赖于参考集（[[automated-scoring-marketing-posts-agreement-2026|Li (2026)]]）。一项对[[physics-education|物理]]基准的专家重评审计在工具层面提出了互补的论点：被审计拒绝中 95.20% 是基准或评分者的错误，而非模型失败，因此一个被测分数必须被报告为题库、量规与评分者三者的共同属性（[[frontier-models-physics-benchmark-audit-2026|Ansari (2026)]]）。
+- **被选中的案例提供了信度系数所要除的那个方差。** 在一场学术英语（EAP）标准化评分会上，五位讲师用同一份[[rubrics|量规]]评阅五份作文，得到 0.935 的组内相关系数，但这五份作文是特意挑选来覆盖整个分数段的。作文均分从 36.8 到 78.4，而评分者均分落在 51.4 与 55.4 之间，评分者的平方和（49.04）相对于作文的平方和（5832.64）可以忽略不计。一个聚集在量表中段的队列，留给同样这些评分者去划分的东西要少得多，因此该系数所描述的是样本，不亚于它描述工具（[[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang 与 Wang，2026]]）。
 
 **信度部分可以从模型自身恢复。** [[know-when-to-trust-ai-scoring-reliability-2026|Organisciak 与 Acar（2026）]]在 20,000 多条"替代用途测验"的作答上评估了三种廉价的 LLM 评分升级：读取模型自身的 token 级置信度、取它前 n 个预测分数的概率加权均值而非单一最佳猜测，以及跨模型集成。每一种都改善了与人类分数的一致（相关性从 r = 0.781 升至 0.823，RMSE 在最佳配置下从 0.599 降至 0.498），而他们的诊断定位出单次评分的一个具体失败：模型表达的置信度与其准确性负相关（β = −0.602）。这是一个测量方式的结果而非模型结果——同一个模型，以不同方式评分，就是一个更可靠的工具——它与上文的语料级一致证据并列而立。
 
 一项对 33 个教师 AI 素养工具的 2026 年评估展示了工具开发在哪里成熟、在哪里不成熟。[[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal、Mohd Matore 与 Maat（2026）]]用一套改编自 COSMIN 与 Terwee 等（2007）的决策矩阵给这些工具分级，发现内部一致性是最强的领域（33 个中 28 个为 A 级，84.8%），公平性最弱，只有五个工具（15.2%）报告了测量等价性或区分度项目功能证据。结构效度很强，24 个工具（72.7%）通过 CFA、PLS-SEM 或 IRT 建模达到 A 级，而内容效度主要依赖[[qualitative-research|质性]]评审，21 个工具（63.6%）因缺乏定量的专家一致统计量而为 B 级。
 
-- **一个名义上的五维 AI 焦虑量表实质上是单维的。**在 877 名本科生中，23 项、八维的 AIAS 未能复现其结构之后，保留的 20 项版本给出双因子 ωH = .875 对 ωtotal = .954（比值 .918），各特定因子的 ωHS 仅为 .166 至 .407（[[tassilova-ai-anxiety-scale-russian-2026|Tassilova 等，2026]]）。释放一个截距使一项国别比较的符号反转，这使该对比成为不确定的，而不只是有偏的。
+- **一个名义上的五维 AI 焦虑量表实质上是单维的。**在 877 名[[undergraduate-education|本科生]]中，23 项、八维的 AIAS 未能复现其结构之后，保留的 20 项版本给出双因子 ωH = .875 对 ωtotal = .954（比值 .918），各特定因子的 ωHS 仅为 .166 至 .407（[[tassilova-ai-anxiety-scale-russian-2026|Tassilova 等，2026]]）。释放一个截距使一项国别比较的符号反转，这使该对比成为不确定的，而不只是有偏的。
 
 自动选题可以在不重塑工具的前提下缩短它：在一个合并的两波样本（N = 305、342）上做的蚁群优化产出一个 12 项简版，在各维度上与完整量表相关 r = 0.910–0.944，尽管每个维度只有两个题目覆盖的内容范围更窄（[[genai-srl-l2-writing-scale-2026|Wang、Zhang 与 Zhang（2026）]]）。
 
@@ -159,6 +160,8 @@ AI 素养是工具覆盖最丰富的构念。存在两大族：**基于表现的
 
 教育测量是[[item-response-theory|项目反应理论]]、[[assessment-validity|评估效度]]、[[knowledge-tracing|知识追踪]]与[[student-modeling|学习者建模与自适应教学]]的基础。它连接到[[learning-analytics|学习分析]]（对学习数据的测量）、[[educational-nlp|教育NLP]]（测量语言）与[[psychometrically-aware-ai|具备心理测量意识的 AI]]（与测量理论一致的 AI）。它的效度与信度关切支撑着[[ai-ed-evaluation|人工智能教育评价]]以及该领域的[[limitations-in-aied-research|测量局限]]。就它所测量的构念而言，它与[[ai-literacy|AI 素养]]、[[technology-acceptance-model|技术采纳模型]]、[[self-efficacy|自我效能]]、[[motivation|动机]]和[[student-engagement|学生参与]]相交。
 - **支持性干预的因果建模（2026）：** 一个结构因果建模方案把教育测评从关联式的项目反应理论信念更新，推向干预式与反事实推理（例如提示的效果），其结构方程由专家用纯粹逻辑的信息引出，并在义务教育阶段的算法技能任务上示例说明（[[causal-modeling-competency-assessment-2026|Mangili (2026)]]）。
+
+**量规就是测量规格，而不是围绕它的文书。** PReMISE 论证，同一个 LLM 评判者以两份量规为条件，就是两个不同的评价者；它在四个偏好语料库与六个量规来源上，按结构充分性、信度、偏好拟合与对抗鲁棒性审计量规集（[[roy-premise-rubrics-llm-judges-2026|Roy 等，2026]]）。没有一个来源在每一个轴上都领先：最好的评判者间一致为 alpha = .58，而鲁棒性数值整体上都低。因此，一个评判者报告的准确率说明不了什么，除非把它被给予的量规当作待验证的工具来对待。
 
 ## 常见误解
 

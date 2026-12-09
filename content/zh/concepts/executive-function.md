@@ -1,7 +1,7 @@
 ---
 title: 执行功能
 created: "2026-11-18T03:22:56-05:00"
-updated: "2026-11-18T03:22:56-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,12 +13,14 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/executive-function
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T18:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [metacognition, cognitive-offloading, self-regulated-learning, cognitive-psychology, developmental-psychology, special-education, neurodiversity, scaffolding, assistive-technology, conversational-ai, generative-ai, teacher-role, higher-ed, k-12, longitudinal-research]
 connected_articles: [genai-reliance-executive-functioning-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sidorkin-extended-executive-cognition-2025, wilder-adhd-ai-interview-eye-tracking-2025, ayasrah-executive-function-learning-difficulties-scale-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, sharma-chatgpt-dependency-executive-dysfunction-stress-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, papasideri-cognitive-offloading-genai-narrative-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, le-cunff-neurodivergent-students-genai-higher-ed-2027]
 connected_videos: [why-students-use-ai]
 connected_notebooks:
+  - title: "Executive function"
+    url: https://notebooklm.link.google/Q0iPRc8FGXFu
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -74,11 +76,15 @@ Ayasrah 及其同事为该构念提供了一件测量工具，它由对 18 位�
 
 这一结果提醒人们不要把执行功能当作单一的东西。任务切换预测了一场高要求社会情境中的表现。抑制与自报的调节则没有。样本很小，且等级分析把三个水平合并了，因此这是一个信号，而不是已确立的效应。
 
+给儿童与成人同样的 ChatGPT 任务，他们的控制网络参与方式并不相同——额顶—突显网络之间的耦合在成人中更强，且只在成人身上与创造力相关，尽管在扫描仪之外测得的创造力在两组间相近（[[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus 等，2026]]）。任务分数可以在不同年龄上停在同一水平，而支撑它的执行机制仍在组装之中。
+
 ## 支持、合理便利与伦理框架
 
 [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep、Ghosh 与 Natoli]]对 28 项关于 AI 用于患 ADHD 大学生的研究的综述，把这项技术当作支持上的缺口而非诊断上的缺口。工具从可解释分类器到自适应规划器与会话代理不等。该综述报告了前景，也报告了一条界限：一个瞳孔测量模型达到 AUROC 0.856，而一个 SVM 分类器达到 66.1% 至 68.8% 的准确率，低于临床使用所要求的水平。
 
 他们的伦理讨论可以推广到 ADHD 之外。合理便利、隐私、知情同意与过度依赖属于同一个问题。一个补偿得好的工具可能移除掉本会建起该能力的练习，而最没有能力判断这一取舍的学习者，往往正是最需要这种补偿的人。这支持的是把支持与定期的无辅助作业配对，而不是扣留支持。
+
+合理便利的框架很少抵及界面，而界面却在设定着要求。在 Copilot 中做摘要的神经多样性学生把漫长的会话形容为"一场滚动的噩梦"，并说不清每条对话线程里都装了什么——他们把这称为一种设计上的失败，认为它惩罚了自己，而不是把它当作自身的缺陷（[[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff、Dommett 与 Compton（2027）]]）。在多个线程之间记住自己停在哪里，属于工作记忆的工作；一个把它留给学习者的界面，是在让学习者替平台的架构付费。
 
 ## 该构念将走向何处
 

@@ -1,13 +1,13 @@
 ---
 title: 具备心理测量意识的 AI
 created: "2026-07-28T16:52:03-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 technology: [llm]
 assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
 confidence: medium
 translation_of: concepts/psychometrically-aware-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ connected_articles: [genai-reliance-scale-problem-solving-2026, human-in-the-loo
 - **一个标签可以测量得比它名字所暗示的更多，或更少。**把 12 个 [[ai-literacy|AI 素养]]工具的 55 个构念和 272 个题项嵌入后，浮现出 jangle 对（同一标签、不同测量）和 jingle 对（不同标签、措辞近乎相同），信度恢复为 r = 0.49，这是一项采集前的检验，看构念区分能否存活到题项措辞（[[ai-literacy-measurement-conceptual-landscape-llm-2026|He et al.（2026）]]）。
 - **一个拒绝结果锚定的依赖量表。**四个因子——反思性使用、谨慎使用、无思使用与协作性使用——从 800 份作答中出现，并在一项形态不同的任务上保持稳定（CFI = .91），它按每个任务时刻测量行为，而不是把行为贴上好或坏的标签（[[genai-reliance-scale-problem-solving-2026|Hou et al.（2025）]]）。
 - **潜在能力流水线与标准设定：**[[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al.（2026）]]为国家考试中具备心理测量意识的评分提供了一个具体模板：[[rubrics|量规]]各题得分从不直接相加，而是输入一个[[item-response-theory|IRT]]模型，其潜在能力估计用 Bookmark 标准设定方法切分为"达标 / 接近达标 / 不足"，且通过要求至少两节"达标"、其余一节至少"接近达标"。作者把该流水线以自动化形式复现（下切线为至少正确回答 7 道评分表题的概率 67%，上切线为至少 10 道），使 AI 与人工题项得分可以对照同一套判定标准比较，而非仅凭原始一致性。
-- **一个模型可以看起来已校准，却主要只在预测一个标签。**让 GPT-4o 与 Gemini 2.0 Flash 从 153 名本科生的对话推断学习风格维度，产生了中等准确率，而按类别的召回率显示那其实是主导标签预测：Intuitive 与 Global 学习者被识别不足，少样本[[prompt-engineering|提示]]有时反而放大了偏差而非消除它（[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard、Goudarzi 与 Robb（2026）]]）。
+- **一个模型可以看起来已校准，却主要只在预测一个标签。**让 GPT-4o 与 Gemini 2.0 Flash 从 153 名[[undergraduate-education|本科生]]的对话推断学习风格维度，产生了中等准确率，而按类别的召回率显示那其实是主导标签预测：Intuitive 与 Global 学习者被识别不足，少样本[[prompt-engineering|提示]]有时反而放大了偏差而非消除它（[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard、Goudarzi 与 Robb（2026）]]）。
 
 ## 关联
 

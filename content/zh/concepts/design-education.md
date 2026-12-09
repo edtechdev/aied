@@ -1,7 +1,7 @@
 ---
 title: "设计教育"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T09:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -81,6 +81,9 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 - **AI 评图可被绑定到成果物而非提示。** [[critsly-design-education-ai-critique-2026|Kadir（2026）]] 经由一个共享的设计、笔记与图钉看板及五项有边界的活动路由工作室反馈；该研究报告的是模拟的就绪度（109 个标签中 78% 处于分析级或以上），而非[[learning-gains|学习增益]]。
 
 - **一个过程评分标准可以把 AI 核验变成被评分的对象。** [[human-ai-collaboration-design-education-rubric-2026|Orhon 等（2026）]]提出 Merit Report，一个四项判据的评分标准（有记录的策展意志 20%、建构转译 20%、基于规则的技术验证 40%、同伴审计 20%），它评分的是学生有记录的 AI 核验过程，而非成果物的精饰，并由一个他们称之为 AI-Validation Knowledge 的[[tpack|TPACK]]扩展提供支撑。
+- **一个两阶段序列使其各阶段的权重与自身理据相悖。** 一个为期十周的本科设计传达模块用六周做个人探索，占模块成绩的 70%，再用四周做团队整合，占 30%，每个阶段以一份书面[[reflection|反思]]收尾；48 名学生参与。自报的图像生成使用从第 1 周的 74% 新用户变为第 10 周的 41% 常规用户。未测量任何设计技能、项目成绩或对照组，因此[[assessment-validity|评估效度]]问题正落在分数所在之处：该框架所围绕的协作性、批判反思性阶段只是较小的那一半（[[huang-dual-phase-design-learning-generative-ai-2026|Huang 等，2026]]）。
+
+- **把文化分析耦合到提示上，提高了被评判的质量。** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang 与 Leong（2026）]]在一门课程中比较了 Material–Behavior–Spirit 卡片工作流与自由提示；盲评选出的评分者在七点量表上给有支持方案的评价高出 0.73 分，尽管该组合包未被分解。
 
 ## 生成式 AI 下的工作室与评图
 
@@ -89,6 +92,8 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 这套工具在过程的两端都显得别扭。开始时，团队还没有想法可以编码进提示；到后来，更丰富的概念让[[prompt-engineering|提示]]更容易，却抬高了"服从约束"的预期，而当精度变得要紧时，学生又回到 SketchUp 与 Revit。他们报告了一种尺寸保真度的失败——"我让它做一个 10 英尺高的 3D 模型，它不是 10 英尺"——资产加载延迟从数秒到数分钟，以及共享注意力在团队成员看向模型不同部位时发生漂移。给每位参与者一副头显，本身并不能产生 [[collaborative-learning|协同的协作]]。
 
 工作室的问责关系确实发生了转移。在一项关于设计工作室中生成式模型的纵向研究中，[[genai-architectural-design-studios|Gül 等（2026）]]区分了把 GenAI 用作早期构思中的视觉刺激，与在开发阶段扩展解空间的组合式用法，并把[[pedagogy|教学]]问题定位在胜任力而非可及性上：若没有区分不同模型并刻意使用它们的辨识力，丰富的产出会造成 [[design-thinking|设计固着]]与审美锁定。他们的结论把[[teacher-role|教师的角色]]从传授技艺转向辅导何时、如何以及为何委派创意探索。
+
+竞赛是与工作室不同的工具，而差别在于它能提供什么证据。2025 年 1 月，利物浦建筑学院的 20 名学生领取三份分别为 45、75 与 90 分钟的简报，在三天之内从第一个提示走到被排名并展出的作品，而作者把这种困难归因于时钟与简报，而非模型。一个奖项、一件新工具、三个密集的日子与一个自选队列，各自都能单独解释那份热情，因此该形式提出的[[assessment-validity|评估效度]]问题不亚于一个教学问题：它在约束下产出作品，却没有表明约束教会了什么（[[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera 与 Britton，2026]]）。
 
 ## 专业养成与监管
 

@@ -1,7 +1,7 @@
 ---
 title: 创造力
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-29T16:15:39-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 translation_of: concepts/creativity
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 
 - **放大：**AI 可充任发散思维的伙伴——头脑风暴替代方案、生成反论证、提供学习者可能不会考虑的视角。角色特化的[[agentic-ai|多智能体]]配置能恢复想法的多样性。
 
+- **把提出问题当作创造力任务。**在智利、墨西哥与秘鲁的 154 名学生与教师中，自拟问题里只有 4.0% 至 10.1% 达到了六条必要线索的上限，而 LLM 评分者与人类评分者在二次加权 kappa 上的一致性高于 0.30（[[araya-chain-of-thought-critical-thinking-problem-posing-2026|Araya 等人（2026）]]）。
+- **工作流决定所有权。**在一项有 380 名参与者参与的随机歌曲创作实验中，保留了情感与歌词决定的参与者报告了更强的心理所有权与表达真实性，且他们自己为歌曲所写的解释也更深（[[genai-songwriting-ownership-emotional-disclosure-2026|Zhang（2026）]]）。
 - **模态要与创造阶段匹配。**在一项有 120 名艺术与设计学生的 2 × 2 实验中，发散阶段使用文本式 AI 在发散性创造表现上优于图像生成式 AI（均值差 0.823，Holm 校正后 p < 0.001）（[[wei-genai-configurations-creative-phases-2026|Wei 与 Li（2026）]]）。图像生成的收敛优势未通过 Holm 校正（校正后 p = 0.052），且没有任何序列——包括文生图——在最终创造表现上胜过其他方案。阶段层面的增益并未累加为更优的产品。
 
 - **文献所混淆的四种构念。**一项遵循 PRISMA-ScR 的[[meta-analysis-systematic-review|范围综述]]覆盖 99 项 LLM 创造力与知识生成研究，点出了该领域核心的方法论危险。通用的 AI 就绪度、自陈的创新性、受助写作质量与模型的原始表现是四种彼此不同的构念，其中没有一种测量 LLM 使用对学习者创造力的效应（[[koirala-llm-creativity-knowledge-scoping-2026|Koirala 等人（2026）]]）。研究设计的构成解释了这一警告为何必要：38 篇综述、20 项调查、18 篇概念论文、16 项实验研究与 7 篇理论文章——99 条记录中有 63 条是非实验性的。
@@ -88,6 +90,7 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 
 **教师可能因情境不同而以不同方式解读创造力。** 在一项跨国研究中，[[zhang-teachers-judge-creativity-genai-2026|Zhang 等（2026）]]请中国与美国的 654 名高等教育教师评判 GenAI 辅助的学生作品之创造力。新颖性、解决度、美学与情感构成了共享的评价核心，但两个样本对线索的权重不同——中国教师更看重多样性与可迁移性，美国教师更看重灵感与情感——作者把这一差异解读为与情境相关，而非纯粹的文化效应。实践要点在于：评判作品的创造力，并不等于把创造力归因于学生，而当作品是用 AI 做成的时候，两者会分道扬镳。
 
+自报的创造行为可以在无人评判作品的情况下上升。在一项[[ochoa-guevara-didactic-orchestration-creative-thinking-2026|为期六周、551 名学生的研究]]中，AI 工具被嵌入一个分阶段的规划序列，自报的创造性思维在全部三个维度上整体从五点量表的 3.45 升至 3.69，以生成想法的升幅最大，同时还收集了访谈与课堂观察。该研究没有对照组，也没有对学生作品的独立评分，因此这一设计可以显示学生*相信*自己更有创造力，却不能显示他们的作品确实如此。
 ## 跨领域的创造力
 
 创造力不是单一的整体官能——它在写作、视觉艺术、[[math-education|数学]]与计算中实现方式不同，生成式 AI 与每一领域的创造过程以不同方式互动。理解这些差异，对设计保护而非绕过每一领域核心创造行为的 AI 辅助学习很重要。
@@ -97,6 +100,7 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 - **数学 —— 教师创造力随内容知识与教学知识而移动。**在一项对来自农村与资源不足地区的八名在职教师的嵌入式个案研究中，一个基于 Rhodes 4P 框架的、生成式 AI 引导的十个互动模块程序，把教师对数学创造力（MC）、内容知识（CK）与教学内容知识（PCK）作为相互关联的推理形式来调动，而非分开的领域（[[bicer-genai-pd-math-creativity-2026|Bicer (2026)]]）。本页测量讨论所需的贡献是作者的主张：MC 并不独立于教师的数学知识及其关于如何使想法可及的知识而发展——且正是 AI 不带评判、非评价性的语气，使生产性挣扎感到足够安全而被尝试。
 - **创造性计算 —— 保护迭代的摩擦。**新手创造性编码者通过理解并扩展"基础范例"来学习，AI 能帮助性地支架它，也能诱人地绕过它。Flowcode 是一个 AI 驱动的创造性计算环境，把代码结构[[visualization|流程图]]与面向学习的聊天及刻意设计的摩擦配对——在两项研究中被显示能把 AI 使用引向理解与扩展代码，而非围绕它[[vibe-coding|感觉编程]]（[[flowcode-ai-creative-coding|Tseng et al. (2026)]]）。这里生产性困难是一个保存学习者生成回路的功能。
 - **文学创作 —— 主题与文本之间的单位。**[[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]]论证一部作品由*陈述的前提*而非主题组织，并在一个中间层级上建构——1,455 条公理记录横跨 149 部作品，由 472 个有类型的关系连接——在此层级上，一位在修改配置的写作者可以改变一个组织性承诺，一位读者可以为一次重构辩护，一位批评者可以比较两部作品。它自己的审计锐化了上面的测量要点：工件记录了一次策展，1,455 条公理中有 1,448 条恰好映射到一部作品，且提出的验证（五名评分者对 35 条记录的样本）尚未进行，因此该框架是一个研究纲领，而非关于创造学习的证据。
+- **把模型的失败当作材料来布置。**一个三年级[[arts-and-media-education|数字媒体艺术]]工作坊从一句否定性命题"西瓜不在这里"生成图像，要求学生把创造性的趣味定位于缺席与否定所产生的故障之中，而不是定位于文本到图像的干净转换。字面主义由此成为批评的对象，而不是通往光鲜作品的障碍，这使图像生成有了一项主题为解释的工作室练习：模型无法描绘什么，以及学生选择保留什么（[[leng-digital-art-education-computational-art-module-2026|Leng（2026）]]）。
 
 - **一个生成式 AI 设计工作流能在表现持稳时降低创造自信。**在一项 36 名学生的建筑设计比较中，生成式 AI 图像生成在设计表现、认知负荷与任务特定创造自我效能上与先例检索相当，然而*一般*创造自我效能下降（DiD = −0.543，95% CI [−1.068, −0.017]）——任务支持与对自己创造力的自信可以分道而行（[[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao 等人（2026）]]）。
 - **视觉叙事作为从模仿走向设计的桥梁。**在一门生物启发设计课程中，20 名学生使用 AI 图像工具把生物源材料转化为视觉故事；对五件作品的分析发现，承载生物学想法的是叙事而非图像的光鲜，且学生是为意义而选择视觉风格（[[malkani-paul-ai-steam-visual-storytelling-2026|Malkani 等人（2026）]]）。

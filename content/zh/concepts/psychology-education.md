@@ -1,7 +1,7 @@
 ---
 title: "心理学教育"
 created: "2026-11-18T03:22:45-05:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
@@ -48,7 +48,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 ## 为什么心理学主导了这批文献
 
-三个条件解释了这一体量。心理学系办参与者池，因此招募几百名本科生完成一份问卷几乎没有成本。教学与学习的学术在该学科中根基深厚，这给教师一条发表课程层面工作的路径，而医学与法学主要通过认证来走这条路。而该领域所研究的构念——动机、自我效能、反馈、[[critical-thinking|批判性思维]]——正是人工智能文献想要测量的构念，这使心理学成为开发与验证测量工具的自然场所。
+三个条件解释了这一体量。心理学系办参与者池，因此招募几百名[[undergraduate-education|本科生]]完成一份问卷几乎没有成本。教学与学习的学术在该学科中根基深厚，这给教师一条发表课程层面工作的路径，而医学与法学主要通过认证来走这条路。而该领域所研究的构念——动机、自我效能、反馈、[[critical-thinking|批判性思维]]——正是人工智能文献想要测量的构念，这使心理学成为开发与验证测量工具的自然场所。
 
 结果是一个学科作为场景而非主体的文献。一项对五所大学 991 名本科生的调查——其中 300 名是心理学专业——告诉你一般学生如何使用人工智能；它不告诉你心理学学位是否应当要求一门禁用该工具的统计学课程。两个问题都值得问，而第二个才是这一区分存在的理由。
 
@@ -69,6 +69,8 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt、Maurya 与 Brown]]用 GPT-4o 作为咨询受训者的模拟来访者。九份转录加一个四人焦点小组是单薄的证据，但模式很具体：[[simulation|模拟器]]降低了表现焦虑并建立了信心，而来访者过于轻易地同意、不带情绪上的细微差别、保持文化中立——恰好移除了咨询训练存在所要练习的那些抗拒与身份动态。
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]]对六个领域中的 286 名心理学专业学生与心理治疗受训者建模，在每个领域都发现了三到四个潜在类别。不存在"平均的受训者"：怀疑、学习焦虑、职业焦虑与风险担忧构成彼此不同的剖面，而这些剖面随该工具是反馈辅助还是治疗推荐器而变化。
+
+第二项模拟来访者研究从焦虑转向评估。[[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez 与 González-Martín（2026）]]让 21 名毕业年级学生访谈一位大语言模型病人，并对其做哥伦比亚筛查量表评分：信心上升了，但 38.1% 的学生把该病人置于高风险类别之下，而转录编码把错误分到两类——从未提出的问题，以及后来被撤回的披露。
 
 ## 心理学专业学生知道什么、相信什么、做了什么
 

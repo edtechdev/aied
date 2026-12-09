@@ -1,7 +1,7 @@
 ---
 title: 小组作业
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-11-29T16:15:33-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-29T15:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 ## 为什么小组作业在设计上就是困难的
 
 - **搭便车与社会性懈怠。** 部分成员减少自己的贡献，工作量被重新分摊到更投入的同伴身上。任务范围、小组规模与[[writing-education|写作]]成分会提高其可能性；问责机制与小组效能感则降低它。
-- **问责既是结构性的，也是关系性的。** 在香港，也就是其中一项小组评价研究所在地，本科生常选择*不*举报搭便车以保护人际关系，自己把活干完而不去面对问题。因此，学生的[[agency|学习者自主性]]可能采取"保住成绩、回避冲突"的形式。
+- **问责既是结构性的，也是关系性的。** 在香港，也就是其中一项小组评价研究所在地，[[undergraduate-education|本科生]]常选择*不*举报搭便车以保护人际关系，自己把活干完而不去面对问题。因此，学生的[[agency|学习者自主性]]可能采取"保住成绩、回避冲突"的形式。
 - **协作必须被设计，不能被假定。** 当任务可以被划分为相互独立的子任务时，学生会走这条路，小组就退化成一个提交格式，而非共同的智识事业。[[chen-zou-genai-group-assessment-agency-2026|Chen 与 Zou（2026）]]发现他们十五个小组中有三个正是如此——把工作分开，各自在"个人平台"上作业，即便连贯性是一项明确的评分标准，也从不汇集各自独立的 GenAI 能力。
 - **过程与产物。** 当过程与成果一同被评价时，小组作业最强，而这需要[[peer-assessment|同伴评价]]或其他可见的中间物，而非单一的最终成品。
 - **[[equity-in-ai-education|公平]]与[[inclusive-learning|包容]]。** 贡献规范、语言与信心在小组内部分布不均。[[neurodivergent-computing-students|神经多样性学生]]报告说自己需要结构清晰的作业、小而稳定的小组，以及被明确界定的角色——而 AI 协作工具往往为"平均"学习者而建，通常无法满足这些要求。

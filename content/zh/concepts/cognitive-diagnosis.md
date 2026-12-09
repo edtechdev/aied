@@ -1,13 +1,13 @@
 ---
 title: 认知诊断
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-18T03:05:42-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, student-modeling]
 assessment: [assessment, educational-measurement, psychometrically-aware-ai]
 confidence: high
 translation_of: concepts/cognitive-diagnosis
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:37:31-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,7 @@ connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-tr
 - **用语言基础替代 ID 嵌入。**[[process-grounded-language-cognitive-diagnosis-2026|Liu 等人（2026）]]用 LLM 构建的概念图式和过程基础的证据取代离散的学生、习题和概念标识符，从作答记录中校准每位学生的后验状态。在三个[[math-education|数学]][[online-teaching-and-learning|平台]]数据集上，该框架在 XES3G5M 上达到 83.51% ACC / 85.37% AUC、在 MOOC 上达到 87.16% ACC，而收益恰恰集中在经典认知诊断模型退化的地方：新概念（比 KCD 高 +4.60 ACC）和缺失的 Q-matrix 条目（+4.52）。消融掉结构化证据会把 MOOC 准确率从 87.16% 压到 78.95%，因此改进来自语言导出的结构，而非模型规模。（[[process-grounded-language-cognitive-diagnosis-2026|Liu et al. (2026)]]）
 - **文化嵌入的任务可以先于 AI 分析。**[[culturally-embedded-ai-diagnostic-assessment-2026|Anggara 等人（2026）]]让印度尼西亚 178 名初中学生在 AI 作答分析之前先完成带文化情境的开放式任务；AI 诊断与专家评估一致（ICC = 0.81），而文化嵌入与符号性数学表现（β = 0.42）及参与度（β = 0.37）相关。
 - **策略配置可以被诊断，而不只是知识状态。** 从 36,234 次语法游戏动作中估计的五个维度，在排除当前错误计数的同时以 AUC 0.826 预测下一次成功，且在学生之内变化（ICC = 0.14）而非之间变化（[[configuration-aware-diagnostic-adaptive-scaffolding-2026|Geoffre 等（2026）]]）。
+- **诊断需要持续维护，而不只是一次拟合。** 图诊断模型在学生、习题与概念之间传递消息，因此新增一名学生就会扰动数跳之外邻居的嵌入，长期建立的掌握度画像会在没有任何关于这些学生的新证据的情况下漂移。一个[[machine-learning|持续学习]]包装器把每个节点的嵌入拆成阶段独有与阶段通用的两半，只在新近阶段上更新而非在全部历史上更新，它在 AUC 上胜过朴素微调（ASSIST-17 上 0.7108 对 0.7046），而完整重训练在排序质量上仍然领先（0.6950 对 0.6702）（[[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu 等人（2026）]]）。
 
 ## 为何重要
 

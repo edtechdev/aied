@@ -1,7 +1,7 @@
 ---
 title: 语音与语音技术
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -11,7 +11,7 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 translation_of: concepts/speech-and-voice-technologies
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -37,7 +37,7 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-base
 
 ## 值得思考的问题
 
-- ASR 反馈对能力较强的学习者帮助更大：在一项针对 325 名中国本科生的调查中，反思行为与动机的回报在低水平组微弱且不显著，而在中等与高水平组显著增强。如果一个工具提高了整体平均水平却拉大了差距，它能算成功吗？
+- ASR 反馈对能力较强的学习者帮助更大：在一项针对 325 名中国[[undergraduate-education|本科生]]的调查中，反思行为与动机的回报在低水平组微弱且不显著，而在中等与高水平组显著增强。如果一个工具提高了整体平均水平却拉大了差距，它能算成功吗？
 - TTS 朗读在理解度、专注度和总体评价上与教师本人的声音相当 —— 但对话式 TTS 在理解和认知投入上优于单人 TTS，尽管听起来*不那么*自然。对于概念的初次介绍，你会选择哪一种；对于密集的程序性讲解，又会选择哪一种？
 - 有两项发现有悖直觉：在口译任务中最重度阅读 AI 输出的学生，其表达流利度最弱；而一个用两个词作答的学习者被判为正确，一段更完整的口语回答却被标记。语音界面究竟在多大程度上测量的是口头流利度而非理解？
 - 带英国口音的语音智能体被当作工具看待，而带印度口音与美国非裔口音的智能体则被拟人化，在 [[k-12]] [[group-work|小组合作]] 中被视为同伴。如果口音改变了学习者与智能体的关系，那么教育产品发布时应使用哪种声音，该由谁来决定？

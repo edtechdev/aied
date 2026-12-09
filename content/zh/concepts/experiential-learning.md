@@ -1,13 +1,13 @@
 ---
 title: 体验式学习
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 - Kolb 循环描述做中学：具体体验、反思、观察、概念化，然后主动实验。想想一项你真正学会的技能。它遵循了那个循环吗——单靠一场讲授能产生同样的深度吗？
 - 在 AI、网络安全与机器人学教育中，体验式学习常常是默认，学生在其中通过操作真实工具来学习。为什么动手的应用性练习能弥合讲授留下的理论—实践鸿沟？
-- 一些体验式方法现在在虚拟实验室与模拟机器人中使用 AI 助手。当"体验"本身被模拟或有 AI 辅助时，它还是真正的体验式吗——真实后果的缺失是否改变了学到的东西？
+- 一些体验式方法现在在[[virtual-labs|虚拟实验室]]与模拟机器人中使用 AI 助手。当"体验"本身被模拟或有 AI 辅助时，它还是真正的体验式吗——真实后果的缺失是否改变了学到的东西？
 - 你何时见过"做中学"未能产生学习？经验要真正教会东西，哪些条件——反思、反馈、一个真实的问题——看起来是必需的？
 
 ## 引言
@@ -57,6 +57,8 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 ## AI 支持的课程中两种形式的动手学习
 
 一项对 32 项 AI 支持的[[design-education|设计教育]]中动手学习的同行评议研究做的主题综述（[[hands-on-learning-necessity-age-of-ai-review-2026|Yu、Liu 与 Zhu, 2026]]）论证，AI 重组而非取代体验式学习，并划分出一个本知识库其他来源倾向于抹去的区分：*具身动手（Embodied Hands-on）*依赖身体动作、工具与材料，而*认知动手（Cognitive Hands-on）*通过对 AI 生成的输出的持续操作、判断与调整而发展。两者运行同一个行动—反馈—反思—精炼循环，但从不同来源获取反馈——前者来自真实世界的材料阻力，后者来自语言与视觉结果——因此不应被视为等价或互相替代。该综述的告诫是：生成效率会压缩探索阶段——若干纳入的研究报告探索性草图与渐进试错减少，于是 AI 带来的更多迭代未必意味着更大的迭代深度，学生可能错过那些使动手工作有教育意义的失败与材料约束的遭遇。与此一致，[[prompt-engineering|提示]]本身并未提高受评工作中的[[creativity|创造性]]，而多步操作（生成、修改、选择）做到了——再次把学习定位在学习者的判断里，而非生成里。
+
+当构念是共情时，这一顺序依然成立：在向硕士生教授共情的三种方式中，使用轮椅与老龄化模拟服的真人角色扮演产生了最大的前测—后测增益，VR 次之，而纯粹对话式的 ChatGPT 角色练习排在最后（[[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński 等（2026）]]）。接触时长也按同样的顺序递减，作者承认这使比较存在混杂。
 
 体验式学习与[[active-learning|主动学习]]、[[project-based-learning|项目式学习]]、[[embodied-learning|具身学习]]、[[simulation|模拟]]、[[educational-robotics|教育机器人学]]以及[[higher-ed|高等教育]]的专业准备相连。
 

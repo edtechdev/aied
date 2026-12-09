@@ -1,7 +1,7 @@
 ---
 title: 协作学习
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_resources: [nowcomment]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-11-24T08:15:00-05:00"
+source_updated: "2026-12-06T09:42:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborati
 **作为构念的协作对作为结构的小组作业。**协作学习是更宽的理论：知识通过共同活动与对话被共建。[[group-work|小组作业]]是其最具体的形式实现 —— 一个团队产出一份共享的成果，往往还有一份共享的成绩。两者密切相关但并不相同：一个小组可以在没有真正协作的情况下运转（任务被分割为独立部分、工作只是被拼合），而协作也可以在没有正式小组的情况下发生（两人组、全班对话，或人–[[student-ai-interaction|AI 交互]]）。AI 恰恰最用力地压在这个缝隙上 —— **[[chen-zou-genai-group-assessment-agency-2026|Chen 与 Zou（2026）]]**发现，有些小组的个人[[generative-ai|GenAI]]实践从未变成集体能力，因为任务从未要求共同工作；而在另一些小组中，共享的成绩使 GenAI 使用成为一个协调问题。[[group-work|小组作业]]页面深入考察这些动态；本页则把更宽的镜头留在协作学习整体上。
 
 **AI 作为协作伙伴**探讨 AI 在小组学习中的角色。**[[polished-artifacts-fragile-engagement-2026|Kimmerle]]**概念化了学习者用 AI 产出精致知识成果时认知努力减少的风险，主张把 AI 结构化为一个保全认知冲突的论辩性伙伴。在课堂规模上检验这一点，**[[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer、Cash 与 Connell Pensky（2025）]]**让社会科学导论学生（n = 154）撰写论辩性文章，接受来自[[llm|大语言模型]]如 ChatGPT、Gemini 或 Claude 的批评，然后加以采纳或反驳；盲编码者在 92.7% 的回应中发现反思，在 87.8% 中发现对 LLM 主张的主动反驳（评分者间 κs = 0.81–0.89），证据表明学习者表现得像[[critical-thinking|批判性]]消费者，保全而非放弃了批评的认知冲突。**[[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]]**考察情绪如何塑造与 AI 的协作[[problem-solving|问题解决]]。**[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]**探索协作式[[ai-literacy|AI 素养]]发展的路径。
+
+**角色特定的智能体并不会自动产生角色特定的协作。** 在一门 411 名学生的在线课程中，向 AI 教师、助手与伙伴提出的 224 个问题聚为三种策略：向教师提出的快速事实性问题，由助手与伙伴分担的程序性问题，以及留给教师的更深层分析性问题（[[niu-multi-agent-questioning-patterns-2026|Niu 与 Zhang，2026]]）。涉及 AI 的对话比人类同伴对话更频繁地升级（35.2% 对 20.5%），但也携带了多得多的无关内容（24.0% 对 8.2%），而人类对话更常停留在综合层面（33.0% 对 23.4%）。该研究把这一对比读作一种分工：智能体加速转换，而同伴对话维持一条探究线索。
 
 促进者的认可是学生是否接受一个唱反调的智能体的最强观测杠杆：在十二支跨专业团队中，那些教师促进者影响了其 AI 整合的团队，把 AI 评为更属于团队的一部分（M = 3.08 对 2.64）、其反馈更有帮助（M = 3.44 对 2.93）（[[genai-counter-learner-groupthink-2025|Wiss 等（2025）]]）。
 
@@ -102,7 +104,8 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborati
 ### ICAP 框架：协作作为最高的参与模式
 
 协作学习占据[[icap-framework|ICAP 框架]]（互动式–建构式–主动式–被动式）的顶端：*互动式*模式 —— 通过对话共建意义、捍卫一个立场，或协同解决 —— 在 Chi 的分类中产生最深层的知识改变。这使 ICAP 既是协作教学法的理据，也是对 AI 的设计约束。一个中介讨论的 AI（如[[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]]或[[golrang-propact-pair-programming-2026|ProPACT]]所做）恰恰在维持*互动式*参与时才有价值；一个替小组作答或抹平认知冲突的 AI，可以把协作降格为仅仅*主动式*或*被动式*。基于 ICAP 的标注（参见[[icap-cognitive-engagement-llm-agents|协作对话的扩展 ICAP 测量]]）与促进时机研究，都把互动话语的质量视为关心的结果，把协作学习奠基于[[student-engagement|学生参与]]与 ICAP 层级之上。([[icap-cognitive-engagement-llm-agents|Do, 2026]])([[llm-facilitation-timing-online-discussions|Tsirmpas, 2026]])
-- **GenAI 可以坐主持人位，而不是辅导位。** Chen 等（2026）对 64 名本科生做了为期 16 周的准实验，两个条件都配有一个 AI 智能体与一个结构化平台，唯一不同的是调节脚手架：一个自适应 SSRL 智能体对静态的数字工作表（[[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen 等，2026]]）。自适应组的参与平等性更高，但参与强度没有更高，这是重新分配而不是更多发言的特征。
+- **GenAI 可以坐主持人位，而不是辅导位。** Chen 等（2026）对 64 名[[undergraduate-education|本科生]]做了为期 16 周的准实验，两个条件都配有一个 AI 智能体与一个结构化平台，唯一不同的是调节脚手架：一个自适应 SSRL 智能体对静态的数字工作表（[[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen 等，2026]]）。自适应组的参与平等性更高，但参与强度没有更高，这是重新分配而不是更多发言的特征。
+- **重新分配偏向评价与质疑。** 在一项 71 名学生的平衡交叉设计中，GenAI 促进提高了证据使用、评价、质疑与修复的概率，同时降低了提问、解释、提议与决策（[[zhang-collaborative-knowledge-construction-genai-2026|Zhang 等，2026]]）。
 - **调节的启动跑赢策略性适应。** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts 等人（2026）]]用一个模拟的元认知智能体，在一场 60 分钟的能量主题探究中提示 14 个职前教师小组；在 58 次提示中，小组在 55% 的情况下启动了调节，却只有 16% 做了策略性适应，而关于"缺乏共同视角"的提示最不被接受，引发了公开的防御。
 
 - **互动式并不自动更深。** 在一项为期八周、有 87 名本科生参与的准实验中，使用 GenAI 多智能体系统的二人组产出了最好的设计项目（M = 89.64，而在同一系统上独自工作为 86.45）。批判性思维意识的增益却方向相反：独自工作最大（M = 0.41），同伴协作为近乎持平（M = 0.06），配对的 AI 条件则略为负值（M = -0.04）（[[bjet-many-hands-make-light-work-2026|Chu、Dai 与 Zhai（2026）]]）。配置改变的是哪种思维被激活，而不是被激活了多少。
@@ -122,6 +125,8 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborati
 - **一个独立的促进者角色减少的是支配，而非响应。**在**[[astra-multi-agent-tutoring-benchmark-2026|Oyelere（2026）]]**的模拟基准中，在导学者之外增加一个促进者智能体，降低了二人组的轮次与词语不平衡（M = 0.103 与 0.105，对 0.183 与 0.182），却没有改变互惠性参与 —— 尽管学习者是人造的 persona，而非真实的二人组。
 
 - **给 LLM 指派什么角色，改变的是协作，而不只是产出。** 在 210 名职前教师中，[[xu-llm-role-configurations-preservice-teachers-2026|Xu、Lu 与 Yang（2026）]]发现支持性角色提高了 AI 素养、降低了心理负荷，而挑战性角色在更高的心理努力下把整合密度大约提高了一倍。
+
+感到有联结并不会让学生把他们与模型共同做出的东西拿去分享。在一项对 300 名职业院校计算机学生的调查中，[[liu-psychological-needs-knowledge-practices-vocational-2026|Liu]] 发现自主与胜任同时关联于个体探究与知识分享，而关联感只与探究相关，且仅经由探究间接地与感知到的有效性相关。这一不对称解释了一个熟悉的课堂模式：喜欢这个小组的学生仍然独自准备，因为分享行为需要一个被写进任务之中的理由，而不是任务周围更温暖的气候。
 
 - **平衡效率与自我调节。**把任务效率最大化的协作 AI（委派式推理）会削弱学习者的调节性参与；设计应有意识地为协同性阐释保留空间。
 

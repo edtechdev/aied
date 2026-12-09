@@ -1,13 +1,13 @@
 ---
 title: "学科中的 AIED"
 created: "2026-08-16T09:41:18-04:00"
-updated: "2026-11-18T03:12:40-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 confidence: high
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-11-17T07:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - 一个擅长对/错反馈的数学导师可能在人文领域失败，那里解释与署名比正确性更重要。你自己的学科如何定义什么算“好反馈”？
 - 一项对 560 名学生的研究发现，学科归属预测学生使用 [[generative-ai|生成式 AI]] 的频率与开放程度。为何一个学科会作为一个整体“活动系统”塑造 AI 使用 —— 而非 AI 是一把到处中立 的工具？
 - 被卸载给 AI 的“认知行为”是学科专用的：数学中是计算，计算机科学中是代码，写作中是作文。如果过度依赖在每个领域看起来都不同，你会在你的领域如何察觉它？
-- 对一个签名教学法是动手实验室工作、或解释性意义建构（而非 [[problem-solving|问题解决]]）的学科，AI 意味着什么？有没有哪个学科 AI 应扮演很小角色？
+- 对一个签名教学法是动手[[virtual-labs|实验室]]工作、或解释性意义建构（而非 [[problem-solving|问题解决]]）的学科，AI 意味着什么？有没有哪个学科 AI 应扮演很小角色？
 - 若干学科 —— 法律、历史、艺术 —— 在 AI 教育研究中仍然稀薄。哪个学科的 AI 使用最值得关注，而该领域的好 AI 必须尊重什么通用工具所不尊重的东西？
 
 ## 引言
@@ -69,7 +69,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 
 若干线索横切所有学科，尽管它们在每个学科中表现不同：
 
-- **学科作为活动系统。** [[jiang-genai-activity-theory-disciplines-2026|Jiang 等人（2026）]] 在五个学术领域的 560 名本科生中显示，学科归属与学生的生成式 AI **使用频率与披露实践** 显著关联 —— 学科作为 [[activity-theory-aied|活动系统]] 运作，其规范、政策与角色期望塑造学生如何接触并披露生成式 AI。这是对本知识库前提（教育中的 AI 并非学科中立）的直接证据。
+- **学科作为活动系统。** [[jiang-genai-activity-theory-disciplines-2026|Jiang 等人（2026）]] 在五个学术领域的 560 名[[undergraduate-education|本科生]]中显示，学科归属与学生的生成式 AI **使用频率与披露实践** 显著关联 —— 学科作为 [[activity-theory-aied|活动系统]] 运作，其规范、政策与角色期望塑造学生如何接触并披露生成式 AI。这是对本知识库前提（教育中的 AI 并非学科中立）的直接证据。
 - **“跨学科”本身的形态由学科决定。** [[xia-ai-interdisciplinary-higher-education-review-2026|Xia 等人（2026）]] 对 59 项研究的 [[meta-analysis-systematic-review|PRISMA]] 综述编目了 AI 出现于其中的六种跨学科教育形式：STEM 整合（n = 26）、跨学科学术背景的队列（n = 14）、非 STEM 领域（n = 10）、跨学科学习内容（n = 10）、STEM 内部整合（n = 8）与 STEAM（n = 2）。这种分布是学科层面的发现，而非工具层面的：AI 支持的跨学科性压倒性地由 STEM 承载，而跨学科背景队列被研究的频率高于那些队列本应弥合的非 STEM 领域。该综述进一步显示，同样的 AI 功能在这些情境中反复出现 —— 助手（n = 43）、评估者（n = 22）、智能体（n = 14）、监控者（n = 9）—— 而其认知、行为与情感效应随学科与利益相关者而异，学生是被研究最多的（n = 57），教师次之（n = 26），行政人员几乎未被检视（n = 4）。
 - **辅导与反馈。** AI 辅导系统（[[intelligent-tutoring|AI 辅导]]、[[intelligent-tutoring|智能辅导]]、[[feedback|反馈]]、[[ai-feedback-quality|AI 反馈质量]]）几乎出现在每个学科，从 [[math-education|数学]] 与 [[physics-education|物理]] 导师到 [[writing-education|写作]] 与 [[language-learning|语言]] 反馈。学科塑造什么算好反馈 —— 数学中的对/错、写作中的论证质量、语言中的流利度。
 - **评估与评价。** [[automated-assessment|自动化评估]]、[[automated-assessment|自动评分]]、[[automated-essay-scoring|自动作文评分]] 与 [[formative-assessment|形成性评估]] 被 AI 在各学科中重新构想，但评分构念不同（程序准确性 对 解释深度 对 沟通能力）。

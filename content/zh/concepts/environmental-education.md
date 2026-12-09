@@ -1,7 +1,7 @@
 ---
 title: 环境教育
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -33,13 +33,13 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **环境教育**：关于气候、可持续性与自然世界的教学，而在 [[ai-education|AI 教育]]中，它同时成了两件事：一个 AI 可以通过 [[inquiry-based-learning|探究]]和 [[situated-learning|情境]]学习来支持的学科，以及 AI 所施加的一项成本，因为每个学生笔记本上运行的耗能巨大的 [[llm|语言模型]]自身也带着环境足迹。知识库把两半放在一起处理，因为由碳密集型工具交付的 [[sustainability|可持续性]]教育提出了一个任何单一框架都无法独自回答的问题。
+> **环境教育**：关于气候、可持续性与自然世界的教学，而在 [[ai-education|AI 教育]]中，它同时成了两件事：一个 AI 可以通过 探究和 [[situated-learning|情境]]学习来支持的学科，以及 AI 所施加的一项成本，因为每个学生笔记本上运行的耗能巨大的 [[llm|语言模型]]自身也带着环境足迹。知识库把两半放在一起处理，因为由碳密集型工具交付的 [[sustainability|可持续性]]教育提出了一个任何单一框架都无法独自回答的问题。
 
 ## 值得思考的问题
 
 - "AI 与环境教育"可以指两件非常不同的事：用 AI 来教*关于*气候与可持续性的内容，以及减少*使用 AI* 于课堂的环境成本。在你的机构里你听到的是哪一个——而哪一个有预算项目挂着？
 - 如果一所大学在每个学生笔记本上用耗能巨大的 [[llm|大语言模型]] 来教气候科学，它是推进了环境教育还是削弱了它？要让答案是"两者皆有"，需要什么条件？
-- [[ai-assisted-inquiry-ssi-climate|一项实验]] 发现 AI 辅助的探究比单纯探究更能改善气候决策，增益集中在最弱的步骤上。你会在自己的课堂里信任一个 AI 支持的气候单元吗，而你首先需要看到什么？
+- [[ai-assisted-inquiry-ssi-climate|一项实验]] 发现 AI 辅助的[[inquiry-based-learning|探究]]比单纯探究更能改善气候决策，增益集中在最弱的步骤上。你会在自己的课堂里信任一个 AI 支持的气候单元吗，而你首先需要看到什么？
 - 几乎没有 [[ai-education|AIED]] 论文报告它们的算力或碳足迹。未报告的 [[sustainability|可持续性]]影响，是一个研究问题、一个采购问题、一个教学问题，还是都不是？
 
 ## 引言
@@ -61,11 +61,13 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 
 两项较小的研究覆盖设计一侧。在可持续发展教学法约束下的 AI 辅助 [[learning-design|教学设计]]，以一个大到令人难以置信的效应改善了职前教师的教案（d = 2.80，28 个团队，无对照组）。另有一项对 122 名在职教师的结构方程研究发现，在科学与绿色能源任务上的*实践性* AI 使用，加上参与开发与 ESD 对齐的材料，能预测 AI 整合能力，而抽象的 AI 知识与态度不能——尽管一份二分式 [[self-report-measures|问卷]]与一个薄弱的知识构念限制了它能走多远。（[[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]]）（[[riandi-teacher-ai-green-energy-education-2026|Riandi (2026)]]）
 
+户外与田野情境是独立的一支，也是最薄的一支。一项初步综述识别出 60 条记录，评估了 24 篇全文，纳入 12 项关于户外教育中 AI 的研究；应用集中在辅助分类、数据质量、记录与假设生成，几乎全部处于中学或研究情境，而作者未发现学习结果改善的稳健证据。他们的六阶段循环把[[inquiry-based-learning|探究]]放在首位：AI 只在第四阶段出现，即在学生不借助 AI 已经提出假设之后，而每一份输出都要对照观察、野外指南与教育者加以核对（[[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese 等，2026]]）。
+
 ## 教育中 AI 的环境足迹
 
 这一半是语料库最薄的地方。一篇对 AIED 2025 论文集全部 396 篇论文的综述发现"采用 LLM 而不披露"：多数项目使用 [[llm|LLM]]，85 篇报告了任何计算成本，只有 57 篇提及环境影响——而且使用了互不兼容的指标，使这个领域无法汇总自己的证据。作者论证，不报告环境成本本身就是一项 [[ethics|伦理]]关切，并提出一种 [[open-source|开源]]方法（CodeCarbon，加上对专有模型的二参数 FLOPs 估计）。（[[aied-carbon-footprint-reporting|Eimler (2026)]]）
 
-在学习者一侧，一个在使用中暴露延迟—碳权衡的生态反馈界面，在一门计算伦理课上由 89 名计算机科学本科生研究过：在约 45% 的低延迟交互中学生选择了更低碳的模式，但在高延迟时不到 5%，而可持续性意识显著提高了这种选择。样本很小且技术素养异常高，但它是语料库中唯一直接表明足迹信息确实能推动学习者的证据——并且它提示约束性的因素是耐心，而非价值观。（[[llm-environmental-impact-student-usage-2026|Kim et al. (2026)]]）
+在学习者一侧，一个在使用中暴露延迟—碳权衡的生态反馈界面，在一门计算伦理课上由 89 名计算机科学[[undergraduate-education|本科生]]研究过：在约 45% 的低延迟交互中学生选择了更低碳的模式，但在高延迟时不到 5%，而可持续性意识显著提高了这种选择。样本很小且技术素养异常高，但它是语料库中唯一直接表明足迹信息确实能推动学习者的证据——并且它提示约束性的因素是耐心，而非价值观。（[[llm-environmental-impact-student-usage-2026|Kim et al. (2026)]]）
 
 缓解证据来自一个在单张消费级 GPU（12 GB VRAM）上运行、内容为开放许可的本地部署 [[cs-education|CS]] 知识库助手：每次查询最好为 1.8 mWh——一个 30 名学生的班级各提交十次查询约为 0.54 Wh——量化感知[[llm-training-and-fine-tuning|微调]]同时控制住了仅靠压缩所导致的准确率损失与 [[hallucination-risk|幻觉]]上升。它是一个工程基准而非学习研究，但它表明足迹问题有设计杠杆（落地、量化、部署位置），而不只有使用纪律的杠杆。（[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]]）
 

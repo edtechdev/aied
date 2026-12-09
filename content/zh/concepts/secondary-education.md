@@ -1,7 +1,7 @@
 ---
 title: "中等教育"
 created: "2026-11-18T03:22:45-05:00"
-updated: "2026-11-18T03:22:45-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -14,7 +14,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027]
@@ -80,9 +80,11 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 该综述确实确立的东西是有条件的。反馈是最强的应用，其中一项纳入的研究里，定制化的词汇反馈几乎使分数翻倍，而完全委托会收窄学习，比较或拒斥输出则加深学习。准确性随任务难度而非学科变化：BingChat 与 Bard 在基础生物学问题上达到 92.11%，每个工具在高阶题目上都低于 20%，自动评分与人工评估者的一致率为 50.8%。调查研究指向深度而非剂量，因为在[[wu-genai-secondary-innovation-digital-literacy-2026|Wu 与 Zhang（2025）]]的一项横断面研究里，使用的深度与自评创新能力相关而频率不相关，而该设计中的路径只是在重述这些相关。
 
+**使用由卸载结构化，而非由采用意向结构化。** 在一项对 3,415 名中等教育学生的调查中，认知卸载与内容创作和问题解决的关联最强（β = 0.615），其次是创造性产出（β = 0.412）与提示（β = 0.407），而操作性的生成式人工智能知识与批判性评价的关联最强（β = 0.340）。该模型解释了内容创作 37.9% 的方差与批判性评价 17.9% 的方差，作者把这些路径视为方向性的设定，而非因果效应（[[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby 等，2027]]）。
+
 采用追随意向；焦虑在其后起作用。[[zhang-ai-learning-tools-tpb-high-school-2026|Zhang 与 An（2026）]]发现[[anxiety-and-stress|人工智能焦虑]]与意向无关（β = 0.056，p = 0.123），却对三种行为都是负向的，其中最强烈地作用于应用输出（β = −0.247），在这个模型中有用性居首，而成年人的期望胜过能力。测量本身也是试点级别的：[[schicchi-high-school-genai-attitudes-scale-2026|Schicchi 与 Taibi（2026）]]在 93 名学生身上从一份 19 题的态度量表中保留了三个因子，且没有验证性模型。
 
-这就是为什么评估问题变成了：一个完成的产品仍然证明什么。[[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta 等（2026）]]发现感知学习与一个由阅读、修改和补充输出构成的投入指数几乎无关（合并相关 0.052），而[[cho-chatgpt-high-school-gpa-2025|Cho（2025）]]综述了写作中 0.31、数学中 0.18 的 GPA 关联，而这些大多是使用者与非使用者的比较。收集提示、初稿回应与修改，评的是过程而不是那一页纸。
+这就是为什么评估问题变成了：一个完成的产品仍然证明什么。[[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta 等（2026）]]发现感知学习与一个由阅读、修改和补充输出构成的投入指数几乎无关（合并相关 0.052），而[[cho-chatgpt-high-school-gpa-2025|Cho（2025）]]综述了写作中 0.31、数学中 0.18 的 GPA 关联，而这些大多是使用者与非使用者的比较。收集提示、初稿回应与修改，评的是过程而不是最终成品。
 
 ## 初中与青春期早期
 

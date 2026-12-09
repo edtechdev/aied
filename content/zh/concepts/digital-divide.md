@@ -1,7 +1,7 @@
 ---
 title: 数字鸿沟
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
@@ -9,7 +9,7 @@ foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -97,10 +97,11 @@ AI 为技术的公平意涵增添了新的层面。算法偏见可能对来自�
 [[kreutz-media-repertoires-2026|Kreutz（2026）]]把第三层重新框定为媒介储备结构的属性：AI 鸿沟是一种不平等的机会——去建构一种与学习相关的媒介储备，其中生成式 AI 与教科书、专业来源以及用于核验的社会支持相结合——而不只是接入或能力上的差距。
 
 - **获取之内还有能力层级。** 自掏每月 20 美元订阅的讲师，报告的错误更多、可用功能也比使用机构付费账户的同事更受限——这是一道关于工具能做什么、而非能否获得的鸿沟（[[negash-genai-lecturers-somaliland-2026|Negash（2026）]]）。
+- 付费层级买到的是更好的答案，而不是不同的裁决，而一门课程的聊天服务器可以把这个差别共享出去。在一门哲学课的多项选择题练习集上，全程免费的 ChatGPT-3.5 得分在 C- 到 C+ 之间，而 ChatGPT-4 在三个学季中都得到 A- 到 A，在最窄的那个学季相差 16.25 个百分点。由于一份张贴出来的答案通过一份订阅就能服务所有注册学生，付费获取造成的鸿沟限制的是单个学生独自能产出什么，而不是一个班级群体能提交什么（[[summative-assessment|总结性评估]]）（[[wood-genai-online-summative-assessment-discord-2025|Wood，2025]]）。
 
 ## 与相关概念的联系
 
-数字鸿沟是[[equity-in-ai-education|公平性]]研究的核心关切，与[[ai-literacy|AI 素养]]（被定位为应对结构性壁垒的核心机制）以及[[ethics|伦理]]和[[bias-mitigation|偏见缓解]]（因为算法偏见对边缘化群体影响不成比例）紧密相关。它连接到[[ai-education|AI 教育]]和[[higher-ed|高等教育]]——获取与能力差距显现的场所——并与[[student-experience|学生体验]]相关，因为它塑造了谁能切实参与被 AI 塑造的学习。
+数字鸿沟是[[equity-in-ai-education|公平性]]研究的核心关切，与[[ai-literacy|AI 素养]]（被定位为应对结构性壁垒的核心机制）以及[[ethics|伦理]]和[[bias-mitigation|偏见缓解]]（因为算法偏见对边缘化群体影响不成比例）紧密相关。它连接到[[ai-education|AI 教育]]和[[higher-ed|高等教育]]——获取与能力差距显现的场所——并与[[student-experience|学生体验]]相关，因为它塑造了谁能切实参与被 AI 塑造的学习。农村与偏远地区的学校教育正是这些差距叠加的一种情境；参见[[rural-education|乡村教育]]。
 
 ## 这对实践意味着什么
 

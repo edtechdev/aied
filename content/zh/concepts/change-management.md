@@ -1,7 +1,7 @@
 ---
 title: 变革管理
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -10,7 +10,7 @@ confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 translation_of: concepts/change-management
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustainin
 学术研究在若干变革管理杠杆上趋同。**治理框架**提供共识驱动的模板：[[crompton-governing-genai-higher-ed-delphi-2026|全球德尔菲研究]]提出了一个八领域的 GenAI 治理框架（学术诚信、合乎伦理的使用、[[privacy|隐私]]、公平获取、素养、整合、[[human-in-the-loop-ai|人的监督]]、机构支持），外加一个六部分评审机制以使政策保持时新，把政策定位为相互关联的机构生态中的赋能结构。**前瞻性领导力**是互补的线索：[[baroudi-anticipatory-governance-ai-higher-ed-2026|范围综述]]发现，机构必须从被动反应转向以预见驱动的治理，赋能型与分配型领导力会提高采用——然而尽管 49% 的机构把 AI 视为战略重点，只有 7% 设立了高级 AI 领导岗位。
 
 **采用驱动因素**揭示了变革为何停滞或成功。[[alrahmi-org-drivers-ai-adoption-he-2026|组织驱动因素研究]]表明，内部组织文化和技术属性（兼容性、相对优势、低复杂度）催化 AI 采用，政府 [[regulation|教育中的人工智能监管]]作为外部使能者——这些情境敏感的动态是个体层面 [[technology-acceptance-model|技术接受]]模型所遗漏的。反之，[[ai-pedagogical-orientation|教师取向研究]]发现，一名教师对 AI 的认识论解释——他们对 AI 对本学科知识意味着什么的教学取向——是采用的最强预测因素，而机构举措和人口统计特征是出乎意料的弱预测因素。这提醒我们，自上而下的战略计划除非介入教师信念，否则影响有限，且自下而上的同伴网络（同系同事是首要信息来源）比中心举措更重要。
+
+所有权是上一段点出、却未加测量的机制。一个由 150 多名成员组成的跨机构实践共同体——其中十五人在实际构建——产出了一份面向学生的[[ai-literacy|AI 素养]]资源，随后把它带进课程：最早的采用者将其嵌入，并为本学科重写了框定方式；它在最初的一个学期内获得了来自 582 名用户的 2,596 次浏览。作者把局限定位在同一机制上。自愿参与使采用者自我选择，而一位从未在场的课程协调者继承的是一个没有附带框定的图标，这可能被读作合规。论文指出了这一风险，却无法测量它（[[lindsay-ai-power-up-ai-literacy-resource-2025|Lindsay 等（2025）]]）。
 
 **机构转型案例研究**展示这些杠杆在实践中如何展开。[[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] 分析了岭南大学在四个维度上的战略变革——通过 AI 进行教学升级、优先发展不可替代的人类胜任力、课程更新、伦理/文化价值的保留——说明一所历史悠久的老牌机构如何能在不放弃自身身份的情况下管理 [[generative-ai|GenAI]]驱动的变革。它把这种转型框定为智识性的而非技术中心论的，为机构领导者提供了一个分阶段模型，在推行 AI 素养的同时保全人文使命。
 

@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: 苏格拉底方法
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 提示设计在另一个领域中已有成文形态。在一项针对 58 名 CEFR A1–B1 大学生的第二语言修订任务中，该设计给出引导性线索，要求学习者自行推断更正，而不是直接收到更正（[[lukesova-clue-before-correction-2026|Lukešová 与 Jennings，2026]]）。认知负荷降低与个性化修订路径主要报告于那些已经拥有足够先备知识、能够依据线索行动的学习者，而反馈深度随学生提示的好坏而变化。因此扣留更正存在一条熟练度下限，这就是校准问题的一种可被研究测量的形态。
 
+对话层还可以被约束为引用证据而非断言：当 ETQ-AI 邀请教师与一道迷思题项争辩时，不同意就是预期的回应，而把这场论证撑住才是关键（[[etq-ai-conversational-teacher-training-2026|Miranda 与 Calvani，2026]]）。
+
 ## 有效性的证据
 
 一个定制的苏格拉底式AI聊天机器人部署在一门大班导论力学课程中（150名一年级[[stem-education|STEM]]专业学生），产生了可测量的推理增益：
@@ -103,7 +105,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 保真度并不因配置而得到保证：一个按目的配置的ISLE促进者恢复了学生曾颠倒的"先预测后测验"顺序，但当被要求"直接告诉我们"哪个罐更重时，它给出了无人测量过的质量数值，从提问越界到了编造数据（[[embodied-inquiry-ai-facilitator-physics-2026|Tufino 与 Damiani（2026）]]）。
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan 等（2026）]]在一门本科课程中梳理出一套八步 GenAI 苏格拉底工作流，发现 45 份反思中有 22 份含有明确的元认知语言，且各步骤的评分很高；但没有测量任何学习结果。
+[[mikaelyan-socratic-challenger-2026|Mikaelyan 等（2026）]]在一门[[undergraduate-education|本科]]课程中梳理出一套八步 GenAI 苏格拉底工作流，发现 45 份反思中有 22 份含有明确的元认知语言，且各步骤的评分很高；但没有测量任何学习结果。
 
 ## 研究证据
 

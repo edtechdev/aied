@@ -1,7 +1,7 @@
 ---
 title: 对教育中 AI 的批判
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -15,7 +15,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,8 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 ## 基础设施、转导与误认
 
 第三组批判把注意力从工具转向围绕它的基础设施。Watson、Morgner 与 Brezovec 把生成式 AI 视为一种中介意义的基础设施，并把它的机制命名为*语义转导*：把一项教育需求——提示、简报、[[rubrics|量规]]、试题、体裁或政策——重新格式化为一种在交际上可信的形式（[[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson、Morgner 与 Brezovec（2026）]]）。由于转导是选择性的，它既可以纳入也可以排除。有三个场域反复出现：接入与能力的鸿沟；通过“好答案”或“好学生”应当像什么的模板而产生的误认；以及关于教学法被当作什么意思的规范性漂移。这种排除往往不是禁令，而是一次两面夹击——各类机构提高对速度、打磨与地道流畅度的期待，同时又收紧真实性规制。
+
+这些批判还有一个上文清单遗漏的物质性靶标。当被问及在他们自己的学习空间里什么是攸关之事时，来自英国三个地点的 22 名年轻人点出了这些系统所消耗的能源与数据、创作作品在训练中被未经授权地使用，以及工作岗位与创造性未来的丧失。他们把这三者都当作教育成本，而不是[[sustainability|外部性]]，并要求“透明度，以及对他们正在使用的东西有充分的理解”。他们也把工具所增加的劳动算了进去：用于弄清一项输出从何而来、以及如何提示才能得到想要结果的时间，与效率的承诺相抵。他们所指的靶标是系统的投入，而不只是其教学法（[[dyer-young-people-generative-ai-learning-spaces-2026|Dyer 等，2026]]）。
 
 ## 从证据看设计依据是什么
 

@@ -32,11 +32,11 @@ ai_assist:
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-**ES-LLMs Research Toolkit** 是 [[intelligent-tutoring|智能辅导]]架构的官方可复现仓库，该架构在 [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]] 中描述，把教学决策与回复措辞分离。代码采用 MIT 许可，按研究工具包而非可部署的辅导系统来组织：其中包含基于规则的编排器与专门化代理、一个 24 场景的教学安全基准、一个带四种合成学生原型的蒙特卡洛模拟器、一个采用七维量规的多 LLM 评审器，以及论文中使用的真人评估材料。
+**ES-LLMs Research Toolkit** 是 [[intelligent-tutoring|智能辅导]]架构的官方可复现仓库，该架构在 [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]] 中描述，把[[pedagogy|教学]]决策与回复措辞分离。代码采用 MIT 许可，按研究工具包而非可部署的辅导系统来组织：其中包含基于规则的编排器与专门化代理、一个 24 场景的[[pedagogical-safety|教学安全]]基准、一个带四种合成学生原型的蒙特卡洛[[simulation|模拟]]器、一个采用七维量规的多 LLM 评审器，以及论文中使用的真人评估材料。
 
 ## 你可以用它做什么
 
-`benchmark` 文件夹以 JSON 保存 24 场景安全集，包括滥用提示与偏离主题干扰的案例。`simulator` 依据 BKT 参数运行大批量的合成学生会话。`evaluator` 包含评审提示词和用六个前沿模型给对话日志打分的脚本，而 `metrics` 计算提示效率与约束遵循度。`evaluation` 文件夹提供真人评分量规，`examples` 文件夹包含匿名化的专家评分与模拟输出。一个 Colab 笔记本演示了整个流程，仓库中还链接了一个公开沙盒。
+`benchmark` 文件夹以 JSON 保存 24 场景安全集，包括滥用提示与偏离主题干扰的案例。`simulator` 依据 BKT 参数运行大批量的合成学生会话。`evaluator` 包含评审提示词和用六个前沿模型给对话日志打分的脚本，而 `metrics` 计算提示效率与约束遵循度。`evaluation` 文件夹提供真人[[rubrics|评分量规]]，`examples` 文件夹包含匿名化的专家评分与模拟输出。一个 Colab 笔记本演示了整个流程，仓库中还链接了一个公开沙盒。
 
 ## 它面向谁
 

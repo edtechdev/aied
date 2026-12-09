@@ -1,7 +1,7 @@
 ---
 title: 形式性评估
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ connected_faqs: [ai-feedback-at-scale]
 connected_resources: [snorkl, ai-infused-assignment-playbook]
 confidence: high
 translation_of: concepts/formative-assessment
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -33,7 +33,7 @@ connected_articles: [llm-multi-agent-conversation-assessment-2025, causal-modeli
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **形式性评估**——为向进行中的教学与学习提供信息而设计的评估，与[[summative-assessment|总结性]]评价相对。在 AI 教育中，形式性评估既被 AI 所改变，也对 AI 至关重要：AI 系统可以规模化地生成、验证与调整形式性的题目与反馈，而形式性反馈又是[[intelligent-tutoring|AI 导学系统]]与[[adaptive-learning|自适应系统]]支持学习的主要机制。本知识库的[[research-methods-aied|研究]]考察 AI 生成的形式性题目、AI 生成的反馈，以及这些系统的设计与评价。
+> **形式性评估**——为向进行中的教学与学习提供信息而设计的评估，与总结性评价相对。在 AI 教育中，形式性评估既被 AI 所改变，也对 AI 至关重要：AI 系统可以规模化地生成、验证与调整形式性的题目与反馈，而形式性反馈又是[[intelligent-tutoring|AI 导学系统]]与[[adaptive-learning|自适应系统]]支持学习的主要机制。本知识库的[[research-methods-aied|研究]]考察 AI 生成的形式性题目、AI 生成的反馈，以及这些系统的设计与评价。
 
 ## 值得思考的问题
 
@@ -48,6 +48,8 @@ connected_articles: [llm-multi-agent-conversation-assessment-2025, causal-modeli
 
 [[correnti-erevise-validity-argument-formative-assessment-2026|Correnti 等（2026）]]提供了证据，表明一个自动写作系统可以服务于真实的形式性目的：增长出现在修改质量上，而不只是出现在特征分数上，但只在教师把反馈纳入课堂讨论的地方出现。
 
+形式性用途也被当作一场对话、而非一项书面任务来实施。在一门为期七周的本科统计学课程中，十九名学生里有十一名在考试前一周使用了一个锚定课程内容的对话式考官进行练习，每次会话平均 53 轮。这些对话内部没有任何东西被计为学习——没有前测，没有后测，这些会话也不计分——因此唯一的结果，就是每位在册学生本来都要参加的那场纸笔[[summative-assessment|考试]]。这十一人中有六人回来进行了第二次会话，平均得分 42.57（满分 46），而另外十三人为 39.2；作者报告这一自选比较具有显著性，p 值为 0.046（[[shingjergji-automatic-conversational-assessment-2026|Shingjergji 等（2026）]]）。
+
 ## AI 生成的形式性题目
 
 AI 系统跨模态地生成形式性评估题目，可靠性因类型而异：
@@ -60,7 +62,7 @@ AI 系统跨模态地生成形式性评估题目，可靠性因类型而异：
 - **每个选项都附带反馈。** [[cassano-llm-mcq-video-transcripts-2026|Cassano 等人（2026）]]构建选择题时把题目编写缺陷清单嵌入生成提示，返回一个自足的题干、一个正确答案、三个干扰项，以及每个选项的简短反馈。
 - **精炼，而非撰写。** 在同一项研究中，七位教师评判了取自自己 MOOC 视频的 257 道题，估计准备时间最多减少 80%，并把自己的角色描述为精炼一份可用的草稿，而非从头撰写。
 
-- **游戏化的测验可以被喜欢，却不带来学习。** 三十四名音乐学本科生在与传统辅导教学的比较中，给一个自适应 AI 测验打了最低分（M = 2.74/5），在是否推荐它上以 21 比 13 分裂；而推荐与否追踪的是这个应用用起来感觉如何（未来使用 3.52 对 1.54），而非对主题的理解（3.81 对 3.62，p = 0.420）（[[lee-ai-music-quiz-disciplinary-thinking-2026|Lee 等（2026）]]）。
+- **游戏化的测验可以被喜欢，却不带来学习。** 三十四名音乐学[[undergraduate-education|本科生]]在与传统辅导教学的比较中，给一个自适应 AI 测验打了最低分（M = 2.74/5），在是否推荐它上以 21 比 13 分裂；而推荐与否追踪的是这个应用用起来感觉如何（未来使用 3.52 对 1.54），而非对主题的理解（3.81 对 3.62，p = 0.420）（[[lee-ai-music-quiz-disciplinary-thinking-2026|Lee 等（2026）]]）。
 
 ## AI 生成的反馈
 
@@ -90,6 +92,8 @@ AI 系统跨模态地生成形式性评估题目，可靠性因类型而异：
 
 [[hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026|Hoppe、Loibl 与 Leuders（2026）]]在一个工具产出自身断言而非原始观察时，把"教育者在回路"的含义说得更锋利。他们的概念分析论证，AI 生成的诊断推断是性质不同的证据，因为它们已经是算法解释的产物，所以教师需要作者所称的**元诊断**这一更深的一层：刻意地接受、拒绝或修改一个推断，并把它与自身的语境知识整合。为此规定 DiaCoM 框架，把 AI 生成的推断当作情境特征，把接受、拒绝或修改的决定当作诊断行为，同时把教师所需的个人特征扩展为包含"AI 系统实际如何运作"的知识。由于当前系统大多建立在任务正确率与完成时间这类表现数据之上，动机状态与课堂动态大体缺席，因此该文让教师而非仪表板保持负责任的反思主体，并把评判算法断言框定为[[educational-development|专业发展]]的目标。
 
+当推断关乎教师自己的误解、而非学生的工作时，这场争辩是双向的。ETQ-AI 把一份诊断问卷与一个被提示去引用[[meta-analysis-systematic-review|元分析]]证据的 Gemini 层配对，使教师可以反驳回去；其判断在 96.8% 的基准条目上与专家小组一致，而教师认为这些回复比静态的作者评语更清晰、更可行动（[[etq-ai-conversational-teacher-training-2026|Miranda 与 Calvani（2026）]]）。
+
 把 AI 的角色与成就层级匹配，是一个相关的设计动作：职前科学教师把 ChatGPT 描述为对低成就者的"耐心导学系统"、对中等成就者的"个人教练"、对高成就者的"智识陪练"，而教师保留对困难内容的最终解释（[[instructor-ai-roles-chatgpt-formative-assessment-2026|Ratniyom 等，2026]]）。
 
 ## 设计权衡
@@ -111,8 +115,9 @@ AI 教育中的形式性评估与学习过程本身相连：
 - **自动化评分触及周期的某些阶段，而非全部：** [[chen-automated-scoring-interpreting-self-regulated-learning-2026|Chen 与 Liu（2026）]]做了一项为期 14 周的准实验，46 名口译学生每周向一个自动化评分系统提交演绎作品，系统返回即时分数、转录、标注错误与一份参考演绎，而对照组只收到全班教师反馈。自动化组整体进步更多（d = 1.03），但增益留在缺陷可分解、信号可靠、量表敏感之处：语言准确性与逻辑连贯性上升，而信息保真度（与人类评分者一致度 r = 0.12）与传递流畅性没有变化。[[self-regulated-learning|自我调节学习]]以匹配的方式不均匀，执行与监控与分数增益相关（r = 0.42），而计划与情绪动机停留在量表中间附近，且若干学生在低分后推迟投入而非分析原因。该系统触及了周期的表现阶段，而非其前的计划阶段。
 - **从自动诊断到生成练习：** [[zhu-adaptive-teaching-assistance-genai-big-data-2026|Zhu、Luo 与 Li（2026）]]把音频—分数对齐、错误量化与一个近端策略优化层接入[[arts-and-media-education|音乐教育]]的单一闭环，把节奏错误信号（91.2% 召回，98.4% 特异度）转化为引导生成练习音轨的奖励。他们报告了在一项 120 名本科音乐专业学生、为期 12 周的准实验中有利于系统组的显著"组 × 时间"交互（beta = 0.52）。作者把这框定为技术可行性，而实际的读法是分诊而非评估。89.7% 的精确率意味着每十个被标记的节奏错误中约有一个是假警报，且该研究的专家评审者把对音乐表现的支持评为最弱领域，因此自动化回路适合技术性操练，而表现性判断仍留在教师那里。
 - **脚手架：** [[scaffolding|脚手架]]与形式性评估协同工作——AI 可以提供即时的提示与提示语，尽管顺序化反馈的研究警示不要过度结构化。
+任何形式性系统都不应把它的两类受众压缩成同一个裁决。在一门第一学期物理课程的部署中，课前检查、课堂投票、练习轮次与小测验都针对同一份[[misconceptions|误解]]目录报告。学生回路（依情境而变的提示、个人误解画像、考试准备视图）与教学回路保持分离，后者在下次上课前呈现全班各误解的普遍程度、自信却答错的人数和聚类后的最困惑点（[[benslama-depthstem-misconception-anchored-physics-2026|Benslama，2026]]）。课前检查按完成而非正确计分，因为它的职责是诊断；而练习数据按设计对教师不可见，好让练习保持诚实。
 
-- **评分标准质量比模型选择更能推动自动评分的一致度。** 在 1,200 份 Linux/bash 考试回答上，[[automated-grading-linux-bash-examinations-large-language-models|Alonso-Carracedo 等（2026）]]发现，加入完整评分标准加参考答案提升了每一个模型（最佳者：Gemini 3.0 Pro，ICC(3,1) = 0.888，人类上限为 0.949），而一致度随问题的认知层级上升而单调下降。
+- **评分标准质量比模型选择更能推动自动评分的一致度。** 在 1,200 份 Linux/bash [[summative-assessment|考试]]回答上，[[automated-grading-linux-bash-examinations-large-language-models|Alonso-Carracedo 等（2026）]]发现，加入完整评分标准加参考答案提升了每一个模型（最佳者：Gemini 3.0 Pro，ICC(3,1) = 0.888，人类上限为 0.949），而一致度随问题的认知层级上升而单调下降。
 
 - **AI 生成的评分标准只在一段容差内与人工评分相符。** 四份 AI 评分标准在 308 份编程回答上与人类基线达到集合等效性，容差为 ±5 分内（相关 0.948–0.973），但有五个"评分标准—作业"格子超出了它，且 GPT-4.1/4o 在结构化评分标准下系统地判得更严（−4.46 对自由式的 −0.66）（[[harmogen-ai-assessment-rubric-generation|Mendonça 等，2026）]]）。
 - **效度与质量：** AI 生成的形式性题目与反馈的[[ai-feedback-quality|质量]]与[[assessment-validity|效度]]必须被评价；[[ai-ed-evaluation|人工智能教育评价]]提供了方法。
@@ -121,6 +126,8 @@ AI 教育中的形式性评估与学习过程本身相连：
 
 - **保留脆弱的任务，并加一个孪生任务。** [[roe-assessment-twins-2026|Roe、Perkins 与 Giray（2026）]]论证，课后论文与研究课题承载着可观的形式性价值，应当为学习而保留，并配以第二个评估同样结果的、提供可靠总结性证据的任务。
 - **技术支撑的形式性评估是一种系统属性，而不是一个工具。** [[bulut-technology-supported-formative-assessment-2026|Bulut（2026）]]把它定义为技术能力、教学法调节、学习者能动性与人类判断的共同产物，并论证其价值在于维持证据、反馈、反思与行动的循环，而不在于自动化。
+
+- **把评估设计得让制品无法替代过程：** [[huda-formative-assessment-cognitive-offloading-2026|Huda 与 Syafira（2026）]]围绕三份草稿、每份五分钟的录音答辩，以及与学习者自身更早推理的比较，重建了一门本科课程的形式性评估。他们报告的是一堂课 30 名学生的可行性，而非一项测得的效果。这一原则可以迁移：当[[cognitive-offloading|认知卸载]]是风险时，学习的证据必须是一个模型无法替学生产出的过程。
 
 ## 风险：评估作为监控
 

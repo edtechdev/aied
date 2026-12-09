@@ -1,7 +1,7 @@
 ---
 title: 学生参与
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/student-engagement
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -52,7 +52,7 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-dis
 - **参与作为人工智能设计的结果：** [[genai-motivation-engagement-2026|生成式人工智能动机研究]] 表明，[[generative-ai|生成式人工智能]] 支持的学习中的参与遵循基本心理需要（[[self-determination-theory|自主、胜任、关系]]）的满足 —— 参与是动机支持的下游结果，而非仅由技术可得性产生。参与常以 [[self-report-measures|自陈]] 测量，而行为参与来自互动日志，两者不可互换。
 - **在一项整群随机课堂试验中，有参与增益而无学习增益：** [[domain-specific-chatbot-stem-enthusiasm-2025|Rücker and Becker-Genschow (2025)]] 把 195 个九年级班级（实验组 102 名学生）随机分配到一个特定领域的数学聊天机器人，或分配到传统差异化材料，上一节关于用海伦公式估计平方根的课。聊天机器人条件下的情境兴趣大幅上升（M = 2.63 对 2.43，p = 0.00005，Cohen's d = 0.63），且 [[technology-acceptance-model|技术接受模型]] 全部四个维度的接受度都很高，然而前后测表现比较未发现显著的组×时间交互（F(1194) = 2.84，p = 0.094），外在认知负荷还略高。该研究是定制聊天机器人在 [[k-12|中学]] [[math-education|数学]] 中少数几项整群随机检验之一，而它分裂的结果正是要点：兴趣与 [[learning-gains|学业]] 成就在不同的时间表上移动，因此一项参与发现不是学习的证据。
 - **质量优于数量：** [[critical-engagement-code-completion|人工智能代码补全中的批判性参与]]、[[icap-cognitive-engagement-llm-agents|认知参与的话语分析]] 与 [[scaffolding-critical-engagement-genai-minority-students|支架化批判性参与]] 表明，与人工智能的*深度*（认知）参与预测学习，而*浅层*（行为）参与预测 [[cognitive-offloading|过度依赖]] 与学习取代，后者主导了本知识库的风险文献。
-- **主体性参与与人工智能[[feedback-literacy|反馈素养]]共同发展。** 在 399 名本科生身上、相隔六周的三波数据，显示了两个方向上的个体内路径（β = 0.222 与 β = 0.263），因此参与不仅是设计的结果，也是建立使用反馈之能力的一部分（[[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]]）。
+- **主体性参与与人工智能[[feedback-literacy|反馈素养]]共同发展。** 在 399 名[[undergraduate-education|本科生]]身上、相隔六周的三波数据，显示了两个方向上的个体内路径（β = 0.222 与 β = 0.263），因此参与不仅是设计的结果，也是建立使用反馈之能力的一部分（[[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]]）。
 - **脆弱且依赖情境：** [[polished-artifacts-fragile-engagement-2026|打磨的制品，脆弱的参与]] 与 [[genai-tutor-engagement-patterns|多机构的参与模式]] 发现参与随任务、情境与学习者变化 —— 一件让一名学生深度投入的人工智能工具，可能在另一名学生身上产出浅层的、追逐输出的行为。
 - **动机前因：** [[ai-availability-student-motivation|人工智能可得性与动机]] 表明，知道人工智能可用会降低努力型参与的被感知价值，对新手学习者尤其如此 —— 参与由期望、价值与感知胜任塑造的程度，不亚于由工具特性。**[[wang-goal-setting-ai-engagement-2026|Wang & Wang (2026)]]** 用目标设定理论的解释扩展了这一点，研究 **758 名大学 [[multilingual-learning|英语学习者]]** 在人工智能辅助学习中的情况，表明 **教师支持** 直接增强参与，并通过学生的**掌握趋近与表现趋近目标**（而非回避目标）起作用。因此，人工智能情境中的参与不只是个人或设计的结果 —— 它也被教师与学习者被鼓励采纳的目标取向**社会性地支架化**。
 
@@ -101,6 +101,8 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-dis
 一个二维的解释从教学一侧说了同一件事。Al Nafjan 的严谨—承诺对齐框架把生成式 AI 之下的参与看作由任务有多难与教师对学生学习的承诺有多强共同决定，并预测四种配置（[[al-nafjan-genai-eap-writing-engagement-2026|Nafjan (2026)]]）。严谨弱而承诺弱（忽视型）与严谨弱而承诺强（放任型）都会落进表层使用，因为没有任何东西要求学生去评估或论证工具产出的东西。严谨高而支持薄（惩罚型）被预测会把学生推向隐瞒而非负责任的使用，只有严谨高且支持高才被预测会产生深层、有主体性的参与。
 
 该框架的承重主张是放大而非因果。四种配置之间的差异应当随着生成式 AI 变得随手可得、随着评估奖励最终产品、随着写作过程保持不可见而扩大，因此工具放大的是任务与教师早已设定的条件，而不是自己创造出参与模式。Al Nafjan 声明该框架是命题性的、未经检验的，这使四种画像成为等待经验检验的预期，而非观察到的效应。
+
+**学生向导师提出的问题属于调节，而不是信息请求。**对 18 名本科生向一个 GPT-4o 物理导师提出的 112 个自发问题进行编码，得到 131 个元认知功能编码：监控出现在 87 个问题中，规划在 37 个中，评价只在 7 个中（[[kim-student-questioning-physics-tutoring-2026|Kim 与 Jho（2026）]]）。监控伴随着最深的对话性采纳，而评价性问题没有产生任何最高层级的回复。界定问题是最常见的意图，占问题的 32.1%，高于占 23.2% 的求解请求。与导师的参与，体现在学生在索要答案之前问些什么。
 
 ## 与相关概念的关联
 

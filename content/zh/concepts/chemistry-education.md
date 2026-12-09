@@ -1,7 +1,7 @@
 ---
 title: 化学教育
 created: "2026-08-19T12:55:00-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [teacher-dev]
 translation_of: concepts/chemistry-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ connected_articles: [ai-science-chemistry-education-systematic-review-2025, unes
 ### 主要研究主题
 
 **AI 支持的实验与实验设计**是化学教育研究的一项独特优势。**[[ai-supported-experimental-design-chemistry-2026|Yim & Lui]]** 把 AI [[conversational-ai|聊天机器人]]整合进一门高年级本科分析化学实验课：学生用 AI **设计实验手册**、亲手实施，并由认证专业人士验证——显著提升了实验信心和[[critical-thinking|批判性思维]]/[[problem-solving|问题解决]]技能，同时把教职人员的角色从"食谱式"演示转向指导。[[philosophy-experimentation-ai-chemistry-2026|实验哲学]]这一支考察 AI 如何重塑化学实验的认识论、本体论（"阈限空间"中的 AI 预测）和方法论，并警告**[[agency|能动性转移]]**和过度依赖。
+
+**实验考试究竟认证了什么。** 分析化学最具标志性的评价是实验操作考试，而 Luzyanin 论证它评错了构念：一个学生照着印好的方法做到目标产率与纯度，只证明了对配方的遵从，而仪器操作、故障排查与安全判断——正是分析实验室雇人所看重的——却未被记录。他提出的补救是让实验操作考试开卷，把它置于[[inquiry-based-learning|探究式实验工作]]之中，让学生自己调整并论证一种方法，并增加一场[[oral-assessment|口头答辩]]。该论证由所引研究与作者的教学经验汇编而成；这一重设计并未经过评价（[[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin, 2026]]）。
 
 **情境式与探究式教学**在结构化的[[pedagogy|教学法]]内使用 AI。**[[context-based-ai-secondary-chemistry-2026|Abdikayumova & Madybekova]]** 把 **7E 教学模型**与 PhET 模拟和 ChatGPT 辅导结合用于十年级化学，发现显著高于纯探究式或传统教学的成就与投入——展示了情境化、结构化探究和适应性 AI 的协同。这连接到[[constructivist|建构主义]]和[[personalized-learning|个性化学习]]框架。
 

@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: 设计思维
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T03:14:54-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: low
 translation_of: concepts/design-thinking
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
   - model: stepfun/step-5-preview:free
@@ -52,7 +52,7 @@ connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-
 
 - **设计教学法与教育者框架中的 AI。** 它也塑造了教师如何构建 AI 支持的学习体验。[[gaide-vibe-coding-k12-teachers|GAIDE]] 为通过[[vibe-coding|vibe coding]]创建 AI 驱动工具的 K-12 教师提供了一个基于设计思维的框架，提升教师的 AI 素养并支持做中学，作为 [[educational-development|教育发展]]与 [[professional-training|专业培训]]。[[dot-framework-survey-2026|DOT 框架调查]]（n=72）把设计思维扎根于开放系统理论，发现实践者频繁使用迭代式提示与内容生成，却少用需求评估与反馈回路——一个在 [[human-in-the-loop-ai|人在环路 AI]]监督下、把 AI 运作化为易错共智协作者的实践-理论鸿沟。甚至 [[social-robot-study-companions|与学生共创开放社交机器人]]也应用了双钻模型（设计思维的一个变体），围绕可及性重新设计构建，使可修复性与 [[open-source|开源]]原则成为持续学习的场所。
 
-**这种思维模式本身是可测量的，并且会在项目进程中移动。** [[design-thinking-aigc-fashion-film-2026|Liu 等（2026）]]在 409 名使用 AIGC 的时尚电影设计学生中验证了设计思维思维模式的五个维度，发现三年级学生在全部五个维度上都更高，其中溯因推理（0.865）与创造信心（0.760）的标准化差异最大——这是仅凭生成备选方案无法证明的[[design-education|设计教育]]成果。
+**这种[[mindset|思维模式]]本身是可测量的，并且会在项目进程中移动。** [[design-thinking-aigc-fashion-film-2026|Liu 等（2026）]]在 409 名使用 AIGC 的时尚电影设计学生中验证了设计思维思维模式的五个维度，发现三年级学生在全部五个维度上都更高，其中溯因推理（0.865）与创造信心（0.760）的标准化差异最大——这是仅凭生成备选方案无法证明的[[design-education|设计教育]]成果。
 
 ## 实践指引
 

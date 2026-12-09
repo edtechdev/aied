@@ -1,7 +1,7 @@
 ---
 title: 教师角色
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-30T16:45:42-05:00"
+source_updated: "2026-12-08T02:36:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,8 @@ connected_podcasts: [teacher-role-curator-of-learning]
 
 指挥家比独奏者更准确。[[chen-future-faculty-development-ai-2027|Chen 等人（2026）]] 描述了一位协调专长、而非提供全部专长的教师：在一门大型多班课程中，一两位同事可以重设计任务与[[rubrics|量规]]，其他人承担学习架构、工具评估或证据收集。他们的分工有一条底线：团队每位成员都保留基础的技术与伦理能力，因此这一角色是被指挥的，而不是被外包的。
 
+代理性角色有时是字面意义上的。在 19 个巴西小学班级中，学生继续用纸笔，而教师把他们的作业拍照交给 AI 系统，最终学习收益可追溯到一次训练课，而不是那个系统（[[rodrigues-aied-unplugged-numeracy-2026|Rodrigues 等，2026]]）。
+
 ### 演进中与批判性的教师角色
 
 近期的工作把编排隐喻扩展为更丰富的角色概念化：
@@ -119,9 +121,15 @@ connected_podcasts: [teacher-role-curator-of-learning]
 
 - **把治理转译为课堂条件的转译者。** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez、Reyes Ortiz 与 Torrez Meruvia（2026）]] 把 137 个来源综合为一个 *哲学式领导* 角色，包含三个阶段：使用前的伦理判断、使用中的教学引导与政策转译。在这里，教师把超国家层面的指引 —— 隐私、透明度、问责 —— 转化为提示条件、评估条件以及学生可以看着被执行的拒绝。该综述的示范案例把个人可识别信息挡在提示之外，并让示范明确可见，而不是仅作宣告。这一角色是被论证的，而非被测量的：该综述没有报告哲学式领导是否改变实践的检验。
 
+- **领导同事，而不只是编排课堂活动。** 一项 2026 年的量表开发研究把大学教师的 AI 领导力界定为对学生、同事、学术团队与机构如何理解、采纳与治理 AI 的专业影响力，并验证了四个领域：战略方向、学术实践指导、能力建设与负责任治理（[[xie-teacher-ai-leadership-scale-2026|Xie、Phumpatrakom 与 Lu，2026]]）。该 30 题量表在一个独立的确证样本上拟合出一个相关的四因子模型，并显示出严格的性别不变性，但所有题目都是对感知实践的自报，且未施测任何外部效标。这一区分对该角色要紧：一位教师可以在自己的课堂上很好地编排 AI，却对同事的评估实践或机构的披露规则几乎没有影响力。
+
 被问到的每一组都拒绝替代，而可委派的部分被认为很窄。在来自教育者、学生与教育发展人员的 20 名参与者中，技术被框定为协助而非取代：参与者唯一愿意交出的角色部分是信息传递，而判断、诊断与问责被描述为在扩张而非收缩（[[krebs-educator-roles-higher-education-interviews-2026|Krebs 等（2026）]]）。这一说法内部的张力是自生的：同一批参与者既把角色描述为在扩张，又把它描述为更难划定边界——这既不符合替代叙事，也不符合简单的增强叙事。
 
 在同一个以人工智能为重点的专业学习共同体中追踪 74 名[[k-12|中学]]教师两年，为角色转变的幅度划定了界限：67 人在第一次访谈时尚未整合人工智能，到第三次访谈时仍有 39 人只用它自动化常规任务，而 35 人已在高质量水平上工作。被侵蚀的是判断，以及围绕判断的关系。82% 的人表示人工智能的输出压过或质疑了他们的专业判断，82% 的人描述学生先问人工智能、教师变成后备——这种降级是由一个以人工智能为重点的共同体中的志愿者报告的，而不是由持抵抗态度的样本报告的（[[chiu-k12-sdt-longitudinal-2026|Chiu（2026）]]）。
+
+- **教师并非带着同一种立场而来：** [[ellis-university-teacher-orientations-genai-2027|Ellis、Cook 与 Han（2027）]]访谈了澳大利亚一所大学的 30 位教师，发现其取向大致以二比一的比例偏向以教师为中心的 GenAI 评估用途：防止其被误用、节省备课时间，或者干脆回避它。假定教师持单一意愿立场的采纳建议，只覆盖了在场约三分之一的人。
+
+一项诊断工具可以被设计成预期教师会反驳：ETQ-AI 为它的 50 个迷思概念题目各自配上一层对话层，其中承载元分析证据，因此裁定一道题的是教师的判断，而不是 AI 的裁决（[[etq-ai-conversational-teacher-training-2026|Miranda 与 Calvani，2026]]）。
 
 - **人工智能支持的决定集中在有行为数据可用的地方。**[[ai-supported-lecturer-decision-making-2026|Köroğlu 等（2026）]]综述了 27 项实证研究（2016–2025），识别出八种讲师决定类型，发现人工智能的支持集中在教学类、[[feedback|反馈]]和[[assessment|评估]]决定上，而课程、学习环境、情绪、伦理与行政类决定极少得到支持。[[learning-analytics|学习分析]]仪表盘是最常见的系统，把文本与日志数据处理为表现与投入的行为指标；[[multimodal|多模态人工智能]]与基于互动的数据、能动性系统（agentic systems），以及认知、元认知、[[motivation|动机]]与情感类结果，在受综述的语料中都相对罕见。对讲师的实践解读是：人工智能工具所能打开的决定空间，受限于它所呈现的数据，因此选择工具同时也是在决定支持哪些教学决定。
 
@@ -141,7 +149,7 @@ connected_podcasts: [teacher-role-curator-of-learning]
 
 **为传递媒介做规划。**调整不是媒介中立的：[[online-teaching-and-learning|在线教学]]加上人工智能，既放大了机会（可扩展的[[personalized-learning|个性化]]、全天候支持），也放大了风险（诚信、外包）。在线环境中设计人工智能外壳，要与面对面情境同样刻意。（[[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas (2026)]]）
 
-**回复整个讨论串，而不是每一则帖子。** 在与 26 名 STEM 本科生的四场焦点小组中，可见的在场是学生最认可的外部因素，他们描述的模式是：教师推动讨论、要求学生彼此回应，然后在一周稍后回复（[[reding-discussion-boards-tam-ai-analytics-2026|Reding、Gartner 与 Nugent，2026]]）。在讨论串层面的有限在场就已足够；逐帖回复并不是赢得认可的原因。
+**回复整个讨论串，而不是每一则帖子。** 在与 26 名 STEM [[undergraduate-education|本科生]]的四场焦点小组中，可见的在场是学生最认可的外部因素，他们描述的模式是：教师推动讨论、要求学生彼此回应，然后在一周稍后回复（[[reding-discussion-boards-tam-ai-analytics-2026|Reding、Gartner 与 Nugent，2026]]）。在讨论串层面的有限在场就已足够；逐帖回复并不是赢得认可的原因。
 
 **决定什么自动化、什么保留给人。** 一个面向 AI 中介在线教学的框架把社会临场（social presence）当作设计判据而非结果：三种风险——任务自动化取代投入、共情减弱，以及向效率主导的决策漂移——相互强化，而一个五步“评估—识别—调整—测试—精炼”循环把这变成常规。教师新增的责任是判断哪种关系性工作可以由工具承担、哪种需要由人来做（[[dyer-social-presence-literacy-ai-2026|Dyer 等，2026]]）。
 

@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: 自我导向学习（Self-Directed Learning）
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 
 - **委托目标选择与支持目标选择不是一回事。** 本页把设定目标视为学习者的核心行动，而基准证据表明模型的做法不同。面对 175 名人类，GPT-5、Claude Sonnet 4.5 与 Qwen3 32B 在 0.93、0.93 与 0.94 的试验中重新选择了先前的目标，而人类为 0.54 ± 0.18。目标熵为 0.12 到 0.20，人类为 1.67 ± 0.14，思维链与人格提示都没有缩小这一差距。一个提议下一步学什么的系统，复现的是比它所代表的学习者更窄的搜索（[[llm-goal-selection-self-directed-learning-2026|Molinaro 等，2026]]）。
 
-- **不加思考的使用损害 SDL。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao 与 Gu（2026）]]表明，**不加思考地使用 GenAI**——不加批判性评估就采纳 AI 输出——直接并经由[[self-efficacy|自我效能]]和[[motivation|动机]]的侵蚀显著损害本科生的 SDL（模型解释了 75.3% 的 SDL 方差；TUGA β = −0.42）。对动机的负面影响对男生更强，对自我效能的负面影响对女生更强。这连接到知识库记录的更广泛[[cognitive-offloading|过度依赖]]风险。
+- **不加思考的使用损害 SDL。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao 与 Gu（2026）]]表明，**不加思考地使用 GenAI**——不加批判性评估就采纳 AI 输出——直接并经由[[self-efficacy|自我效能]]和[[motivation|动机]]的侵蚀显著损害[[undergraduate-education|本科生]]的 SDL（模型解释了 75.3% 的 SDL 方差；TUGA β = −0.42）。对动机的负面影响对男生更强，对自我效能的负面影响对女生更强。这连接到知识库记录的更广泛[[cognitive-offloading|过度依赖]]风险。
 
 - **通用工具充当自我导向的学习辅助。** 在一项关于低收入与中等收入国家[[medical-education|医学教育]]中 AI 的范围综述里，中低收入与中高收入环境的学习者把 ChatGPT、Google Bard 与 Perplexity 用于自我导向学习、病例情境分析、题目生成、语言任务与教育性沟通（[[ma-ai-medical-education-lmic-2026|Ma 等人（2026）]]）。低收入环境的学习者则转而使用 Snapchat AI 等易获取的对话工具来完成作业、备考与学术写作。
 

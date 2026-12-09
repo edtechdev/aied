@@ -1,7 +1,7 @@
 ---
 title: "教育层级"
 created: "2026-09-20T13:08:39-04:00"
-updated: "2026-11-18T03:10:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: concepts/education-levels
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -46,7 +46,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 `level` 元数据字段命名一个来源所关于的教育学段——是学段而非年龄：**preschool（学前）**、**primary education（小学）**、**middle school（初中）**、**secondary（中学）**、**K-12**、**higher ed（高等教育）**、**undergraduate（本科）**、**graduate（研究生）**、**adult learning（成人学习）**、**special education（特殊教育）**。有些命名学校教育的一个阶段，两个命名大学学习中截然不同的两半，两个命名的是一个 [[learners|学习者群体]]而非阶段。一个来源可以同时携带多个学段。教师教育不是一个学段：它是一个专业领域，归在[[discipline-specific-aied|学科]]之下，因为它贯穿本科与研究生学习（职前），也贯穿 K-12 与成人学习（在职）。
 
-各学段页面做深入的工作，应与本页一起阅读。在学龄期中：[[early-childhood-elementary-ai-education|早期儿童教育]]（学前与最初的几年）、[[primary-education|小学教育]]（约 5 至 11 岁）和[[secondary-education|中学教育]]（初中与高中合称），跨学段的发现则放在[[k-12]]。在大学学习中：作为总括的[[higher-ed|高等教育]]、面向外部判断下课程作业的[[undergraduate-education|本科教育]]，以及面向导师指导、研究训练与专业项目的[[graduate-education|研究生教育]]。两个阶梯之外：[[adult-learning|成人学习]]、[[vocational-education|职业教育]]、[[special-education|特殊教育]]与[[teacher-education|教师教育]]。
+各学段页面做深入的工作，应与本页一起阅读。在学龄期中：[[early-childhood-elementary-ai-education|早期儿童教育]]（学前与最初的几年）、[[primary-education|小学教育]]（约 5 至 11 岁）和[[secondary-education|中学教育]]（初中与高中合称），跨学段的发现则放在[[k-12]]。在大学学习中：作为总括的[[higher-ed|高等教育]]、面向外部判断下课程作业的[[undergraduate-education|本科教育]]，以及[[graduate-education|研究生教育]]——它面向导师指导、研究训练与[[professions-education|专业项目]]。两个阶梯之外：[[adult-learning|成人学习]]、[[vocational-education|职业教育]]、[[special-education|特殊教育]]与[[teacher-education|教师教育]]。
 
 ## 一个学段与另一个学段的区别
 

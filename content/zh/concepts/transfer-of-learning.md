@@ -1,7 +1,7 @@
 ---
 title: 学习迁移
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-11-29T14:11:12-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,7 +9,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,10 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 4. **技能补救：** 明确的"无 AI"练习时段能否反转工具依赖？
 
 时间尺度问题如今有了一种形式化。[[cognitive-washout-ai-skill-decay-2026|Yajee（2026）]]把撤回之后的这段时间命名为认知冲刷（cognitive washout），并给出四种候选结局：弹性回弹、部分平台期、潜在脚手架与过度恢复。该文论证，决定严重程度的是可逆性，并提出一个可预注册的三臂、二十周方案来测量它。上述研究测试的是协助结束后数小时内的迁移，因此之后的数周才是本页第一个开放问题中真正仍未被测量的部分。
+
+这一缺口也不限于上述研究。一项对 41 项生成式人工智能辅助学术写作的 ESL/EFL 研究的综述发现，其中只有 Tekir 一项使用了延迟后测来检验反思性增益是否持续，而没有任何一项证明增益在工具撤除后仍然存续。其余被纳入的研究都没有在模型消失之后再回到同一批写作者，因此在这一领域，撤回之后的间隔不是测量得单薄，而是根本没有被测量（[[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo 与 Ithindi，2026]]）。
+
+跨语言的迁移是记录中最薄的一种形式。在沙特阿拉伯一项为期十五周的 [[english-education|EAP]] 研究中，“论证策略迁移到了阿拉伯语”这一主张所依据的，是 330 段编码反思中的 18 段自陈片段，而且并未在母语中运行任何论证任务来检验它；提供证据的那些日志，同时也提供了要求反思的指令。自陈迁移是关于学习者认为自己做了什么的一个陈述，它无法把真正的泛化，与一个学生学会了反思该包含什么区分开来（[[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed 等（2026）]]）。
 
 ### 与相关概念的关联
 

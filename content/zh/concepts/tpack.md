@@ -1,7 +1,7 @@
 ---
 title: 技术教学内容知识（TPACK）
 created: "2026-08-14T10:37:25-04:00"
-updated: "2026-11-29T14:11:12-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ audience: [faculty developers, instructors]
 confidence: high
 pedagogy: [tpack]
 translation_of: concepts/tpack
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-11-30T14:12:33-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ TPACK 是知识库证据基础中教师侧的组织性框架。它解释了为�
 
 **中介大多经由易用性运行。** [[ai-literacy-tpack-preservice-2026|Zhao（2026）]] 在 423 名职前教师中检验了从 [[ai-literacy|AI 素养]]与 TPACK 通往深度学习的六条间接路径：经由[[technology-acceptance-model|感知易用性]]的 TPACK 路径最大（0.212），而经由有用性的 AI 素养路径最小（0.033），因此整合知识是经由[[usability-research|可用性]]而非效用起作用的。
 **在 AI 情形中，各成分的权重并不相等。** 在 988 名职前教师中，TCK（β = 0.67）与 TPK（β = 0.41）预测整合的 AI-TPACK，而单独的 TK 不能（β = −0.10，p = 0.066），且整合的 TPACK 预测对 GenAI 的态度（β = 0.75）（[[khalil-tpack-preservice-genai-attitudes-2026|Khalil 等，2026]]）。
+
+**抑制，而非简单中介。** 在 469 名中国职前教师中，TPACK 提升了感知易用性（β = 0.44），而其通往感知有用性的条件路径为负（β = −0.26），与之相对的是正的双变量相关（r = 0.34）（[[guo-tpack-tam-preservice-teachers-genai-2026|Guo 等（2026）]]）。
 
 **执行而非修订，在资源约束之下。** 一所索马里兰大学的讲师所描述的用法，受机构支持、缺位的政策以及他们自掏腰包支付的每月 20 美元订阅塑造——这是 TPACK 能够容纳而不必改变其组件的情境（[[negash-genai-lecturers-somaliland-2026|Negash（2026）]]）。
 

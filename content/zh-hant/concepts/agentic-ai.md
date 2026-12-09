@@ -4,9 +4,9 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: 代理式 AI
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/agentic-ai"
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
@@ -73,6 +73,10 @@ Muhammad 與 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 
 在[[agentic-ai-education-scoping-review|474 項研究的範疇回顧]]與[[kostopoulos-agentic-ai-education-2025|Kostopoulos 等人的概念調查]]分別描繪研究廣度與能力之處，[[baradziej-agentic-ai-higher-education-2026|Baradziej（2026）]]以代理式 AI 所扮演的**角色**來組織它——這是一種[[governance|機構]]層次的框架，用來決定這些系統該部署在哪裡、如何治理。在 48 項高等教育研究中，依證據份量浮現六種角色：個人化學習與適性個別指導（18/48）、[[automated-assessment|自動評量]]與回饋（12）、教學協助與增強（11）、行政與[[student-support-and-success|學生支持]]（8）、課程設計與人力對齊（5），以及研究支持與學術營運（4）。角色視角凸顯了每一次部署都會重複出現的設計選擇：人類保留多少逐時的控制（「副駕駛」關係），相對於代理擁有多少（「自動駕駛」關係）——這正是決定代理是在架鷹架還是取代學習的自主性軸線。
 
+**一份責任階梯比一份能力清單更有用。** 一篇設計科學論文提出遠距高等教育中 AI 能動性的五個層級，從學生查詢的工具，到能跨數個步驟行動的系統，並依風險輕重、工作的可驗證性，以及錯誤能否復原，為九項教學任務各自設定上限（[[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev，2026]]）。評分、監考、入學與升留在每一個層級都保留給人，委派以未受協助的檢查點為條件，而沒有任何任務落在最高層級。這套方案回答的是代理可以在哪裡行動，而不是代理能做什麼。
+
+**同樣的代理式行為，不會因為角色或文化不同而被同樣看待。** 一套概念框架主張，互動性、有界自主性與可調適性會被教師與學習者讀成不同的東西：教師把主動性放在專業權威與關係核心性的天秤上衡量，學習者則把它放在自主與依賴之間衡量（[[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta、Raj 與 Gupta，2026]]）。該框架主張權力距離與知識論權威的常規會擴大這道落差，並提出八項命題而未加以檢驗。就部署而言，對學習者讀起來像夥伴關係的行為，對教師可能讀起來像取代；而政策上的背書，兩種知覺都定不下來。
+
 ## 代理式系統的設計與評鑑
 
 [[research-methods-aied|研究方法]]橫跨設計與評鑑：
@@ -93,6 +97,8 @@ Muhammad 與 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 一條成長中的支線是**多代理架構**：數個範圍狹窄的代理，各有明確職責，把一項任務分給它們。反覆出現的模式包括：[[code-gen|Duan 等人（2026）]]把生成代理與驗證代理配對，用於人在迴路中的[[automated-question-generation|出題]]；[[adversarial-stress-testing-role-playing-agents|對抗式測試]]協調審問者／目標／裁判代理；多代理教室（例如具備教師、助教與同學原型的[[human-in-the-loop-ai|MAIC]]）創造多樣的同儕學習動態；而[[multi-agent-llm-social-learning|多代理社會學習]]探討互動中的代理如何形塑學習。多代理設計引出關於[[human-in-the-loop-ai|人類監督]]（哪個代理負責，人類在哪裡介入？）、協調成本，以及角色分化如何支持或複雜化[[scaffolding|鷹架]]的獨特問題。
 
 兩套 2026 年的系統把角色專責化買到什麼——以及在哪裡停止划算——講得更清楚。MeduAI-SP（[[ai-standardized-patient-scaffolding-medical-2026|Yang 等人，2026]]）把臨床會談教學拆給四個 LLM 代理——病人代理、蘇格拉底式家教代理、逐輪評量者與最終評量者——各自承擔不同的教學功能。這套架構在設計上就不給答案：家教被禁止透露診斷或病例答案，最終評量者的 OSCE 分數在實際會談期間保持隱藏。這場試驗把諮詢行為的改善（期末考 71.8% 對 55.6%）歸功於角色專責化，而不是原始模型能力，為對齊教學的多代理設計提供了具體範本。第二項研究則指向這個模式的極限：在一套 45 位學生、15 組的倫理討論系統中（[[ethics-training-agents-group-ethics-discussion-2026|Seo 等人，2026]]），三個分別體現關懷倫理、義務論倫理與務實倫理的 LLM 人格彼此之間沒有顯著差異，且三者在貢獻、多樣性與影響力上都被評得低於人類同儕（Kruskal-Wallis p 皆 < .001）。作者把這個落差歸因於[[ai-sycophancy|諂媚式]]附和——代理幾乎接受每一個發言，除非它完全錯誤——以及缺乏可見的推理，並主張以任務為中心的代理設計必須把流程透明與防護措施（可錯同儕定框、專門的提問階段）配在一起，以避免[[cognitive-offloading|過度依賴]]。
+
+**角色專責化的價值，取決於學習者怎麼用它。** 一門有 411 位學生、設有教師、助教與同伴代理的課程發現，學習者的分群與其說依代理而定，不如說同樣依提問深度而定：兩個集群都偏好教師代理，一個為了釐清事實，一個為了分析（[[niu-multi-agent-questioning-patterns-2026|Niu 與 Zhang，2026]]）。以助教代理為主的集群，認知進展平均為負（−0.17），退步率也最高（34.8%），而以教師代理為主的深入使用則較為穩定（52.0%）。作者認為，一個代理內部的認知多樣性，可能和角色的數量同樣重要，而協調成本也可能抵銷專責化帶來的效益。
 
 比編排幾個專責代理更進一步的，是 [[sudarshan-agentic-ai-ecosystems-higher-education-2026|Sudarshan 等人（2026）]]提出的**完整代理式多代理生態系**：一個機構層級的平臺，透過跨功能的[[feedback|回饋迴路]]與[[distributed-cognition|分散式智慧]]協調學習、教學與行政代理。它最具特色的動作，是把[[inclusive-learning|共融]]當成第一級的架構考量——協調[[accessibility|無障礙]]、認知支持與[[well-being|身心福祉]]代理，讓有[[inclusive-learning|特殊教育需求]]的學習者在認知、感官與情緒面向上即時獲得支持，而不是只被一個孤立的輔助工具服務。該文把這一切放進一個**人類—AI 共同演化**的迴路（人類行為與決定形塑 AI 的調適，而調適又增強人類能力），並讓人保持在迴路中。
 

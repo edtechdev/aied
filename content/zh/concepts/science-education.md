@@ -6,10 +6,10 @@ technology: [generative-ai]
 discipline: [science education, stem education]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_resources: [teacher-dev]
 translation_of: concepts/science-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, ai-meth
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **科学教育** —— 研究并实践学生如何学习科学、如何教授科学的领域，如今正被生成式 AI（LLM、模拟、虚拟实验室与 AI 评分）在[[physics-education|物理]]、化学和[[biology-education|生物]]中重塑。本知识库中的科学教育文章揭示了一个正在议价核心张力的领域：AI 明确支持探究、迷思概念纠正与规模化评价，但其价值取决于教学设计，且伴随[[cognitive-offloading|过度依赖]]、幻觉与去人化、逐利化学习的真实风险。
+> **科学教育** —— 研究并实践学生如何学习科学、如何教授科学的领域，如今正被生成式 AI（LLM、模拟、[[virtual-labs|虚拟实验室]]与 AI 评分）在[[physics-education|物理]]、化学和[[biology-education|生物]]中重塑。本知识库中的科学教育文章揭示了一个正在议价核心张力的领域：AI 明确支持探究、迷思概念纠正与规模化评价，但其价值取决于教学设计，且伴随[[cognitive-offloading|过度依赖]]、幻觉与去人化、逐利化学习的真实风险。
 
 ## 值得思考的问题
 
@@ -60,7 +60,11 @@ AI 正大幅降低创建定制化、具身的科学仪器的门槛。[[genai-ar-
 
 探究式学习是一个核心主题。[[jiang-chatgpt-inquiry-steam-review-2026|Jiang 等]]对 24 项研究的[[meta-analysis-systematic-review|系统综述]]把 ChatGPT 定位为一个"AI 驱动的共同探究者"，主要用于[[inquiry-based-learning|STEAM 探究]]的概念化、调查与讨论阶段，提升表现、[[critical-thinking|批判性思维]]与投入 —— 但当输出被当作权威时，也有过度依赖、幻觉与浅薄结论的风险。[[ai-supported-inquiry-photosynthesis-respiration-2026|Aydın]]发现八周的 AI 支持引导探究在光合作用与呼吸作用的概念理解上为职前教师带来大幅提升，而[[ai-literacy|AI 素养]]与[[computational-thinking|计算思维]]无显著变化 —— 提示即使更广的能力需要更长或更明确的教导，学科学习也能改善。[[embodied-inquiry-ai-facilitator-physics-2026|Tufino 与 Damiani]]表明 AI 可以搭建 ISLE 探究的认识论内核，同时仍局限于言语通道，但发现这种促进是脆弱的：在学生施压下，AI"发明"了无人测量过的质量值，凸显了[[hallucination-risk|幻觉风险]]与必须核验、而非假定 AI 保真度的必要。[[airis-cognitively-activated-ai-physics-2026|Kuhn 等]]提出 AIRIS 框架（Activate–Inquire–Reflect），使预测、解释与评价保持为不可委派给机器的人类任务，并呼吁做"撤除条件"实验，检验学习能否在移除 AI 后存活 —— 这是对侵蚀认识实践的"温水煮蛙问题"的直接回应。对 AI 生成课程计划的专家评判把这一设计教训延伸到与[[curriculum-design|课程]]对齐的科学：[[karaismailoglu-ai-lesson-plans-science-experts-2026|Karaismailoglu、Surmeli 与 Yildirim（2026）]]让十一位土耳其科学教育专家评估两类 AI 生成的课程计划，发现它们在"呈现解决方案"上得分最高，而在 [[design-based-research|工程式设计学习]]（EDBL）的技能上最低（通用 x̄ = 37.45；教育导向 x̄ = 41.45）—— 在模拟设计式学习所定义的迭代、过程导向阶段（原型制作、失败分析、修订、反思性重测）上存在共同弱点 —— 且 11 位专家中只有 3 位把任一计划直接判为"可应用"，有 7 位评为"经纠正后可应用"。
 
+**聊天机器人研究测的是兴趣，多于科学身份。** 在一项对 19 项实证研究的系统综述中，研究设计大多瞄准兴趣；较少涉及学科认识情感或实践胜任力，也没有一项训练聊天机器人把学习者识别为"科学人"（[[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung，2026]]）。该综述主张，科学身份应当被设计进聊天机器人的训练、教师教育与[[curriculum-design|课程]]，而不是当作投入的副产品。
+
 在一项三组的气候社会性科学议题研究中分离 AI 的贡献，结构化探究中包含 AI 伙伴的学生在决策上超过了仅有探究的同伴（d = 0.69），在监控与适应性管理上增益最大，而数据收集在各条件下改善相同（[[ai-assisted-inquiry-ssi-climate|Gousopoulos（2026）]]）。
+
+一门人工智能社会性科学议题课程，也可能让按增益逻辑预期应当上升的结果朝相反方向移动。在中国大陆对 45 名十年级学生实施十周的 ENACT 模型教学，使一份 1–7 分的社会性科学取向量表四个维度全部下降，生态世界观从 5.53 降到 4.94；六次配对访谈被解读为从绝对化的裁决转向有条件、权衡证据的判断，而非脱离投入。当目标是智识谦逊时，[[self-report-measures|自我报告]]的倾向得分并不是一个增益指标，而不加限定的前后测比较会报告出与作者结论相反的结果（[[chen-leung-ai-ssi-intellectual-humility-2026|Chen 与 Leung，2026]]）。
 
 一篇概念综述从理论上为物质通道奠基：科学是一个依据物理证据修正主张的开放系统，而语言模型在推理时对证据是操作上封闭的（[[nature-of-science-generative-ai-2026|Muminova 与 Mamatkulov，2026]]）。
 

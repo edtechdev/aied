@@ -1,7 +1,7 @@
 ---
 title: 人文教育
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-18T03:03:34-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ discipline: [humanities education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/humanities-education
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanit
 
 [[corbin-essay-time-genai-2026|Corbin 等（2026）]]把这一论断收窄：被评估的论文早已收缩为一份论点与证据报告，因此 GenAI 所模拟的是一个报告文类，而非随笔式思考。合起来读，两项研究说明，脆弱的制品正是其思考已经程式化的那一个。
 
-机构策略也有记录。[[ai-digital-transformation-liberal-arts-lingnan-2026|Qin（2026）]]描述了岭南大学如何在数字时代把自身重新定位为研究密集型博雅学府，为本科生规定必修的 GenAI 素养，并设一门必修的一年级课程，涵盖潜在空间、扩散模型、提示、微调、偏见与错误信息。其论点是，这一转变是智识性的，而非技术中心主义的。
+机构策略也有记录。[[ai-digital-transformation-liberal-arts-lingnan-2026|Qin（2026）]]描述了岭南大学如何在数字时代把自身重新定位为研究密集型博雅学府，为[[undergraduate-education|本科生]]规定必修的 GenAI 素养，并设一门必修的一年级课程，涵盖潜在空间、扩散模型、提示、微调、偏见与错误信息。其论点是，这一转变是智识性的，而非技术中心主义的。
 
 ## 对人文教师的启示
 

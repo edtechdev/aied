@@ -1,7 +1,7 @@
 ---
 title: 商科教育
 created: "2026-08-20T09:05:00-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ discipline: [business education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/business-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -51,7 +51,9 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 - **一项基于价值的战略分析，而非结果研究。** [[csaszar-ai-management-education-2026|Csaszar 等（2026）]] 把支付意愿与交付成本应用于 MBA 及相邻项目。AI 可能替代培训，也可能通过抬高判断、伦理与领导力的价值而补充培训；教学内容、方法与受众都尚未定论，而研究能力才是决定商学院被补充还是被取代的那个变量。
 - **十年的研究。** [[espino-ai-business-education-review-2026|Espino 与 Espino（2026）]]对 2015–2024 年商科教育中 AI 的 213 篇论文做了文献计量映射，识别出四个簇群：AI 驱动的商科教育转型、创新数字教学法、AI 强化的[[personalized-learning|个性化]]，以及与数字经济对齐的商科教育——并指出课程连贯性、教师准备度与评价效度上的持续缺口。
 - **建构性对齐。** [[zhou-constructive-alignment-genai-business-2026|Zhou 等人（2026）]]分析了一家英国商学院的 17 个 GenAI 采纳案例，发现教学法收益与风险之间的平衡由**课程整合的程度**塑造——建构性整合带来更好的结果。
-- **学生视角下的课程。** [[rook-plumb-genai-curricula-student-insights-2026|Rook 与 Plumb（2026）]]依托一个顶点课程单元中的 166 名商科本科生，发现对把 GenAI 整合进课程有强烈支持，并列出三个优先领域：理解与优化 GenAI 功能、探索跨情境的应用、处理伦理与法律维度。
+- **学生视角下的课程。** [[rook-plumb-genai-curricula-student-insights-2026|Rook 与 Plumb（2026）]]依托一个顶点课程单元中的 166 名商科[[undergraduate-education|本科生]]，发现对把 GenAI 整合进课程有强烈支持，并列出三个优先领域：理解与优化 GenAI 功能、探索跨情境的应用、处理伦理与法律维度。
+- 教师准备度已被计数，而非被描述。在被问及 ChatGPT 如何进入其工作时，某英国管理学院 205 名学术人员中有 43 人报告将其用于案例与讲座准备、出题、摘要与反馈。他们保留了诠释、情境化与最终产出，并把风险追溯到判断，而不是所产出内容的质量（[[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang 与 Christopoulou，2026]]）。21% 的回复率与自选样本使这成为一份关于商学院教师如何解读该工具的记述，而不是该学科教学工作有多少已被转移的测量。
+
 - **从记忆到在模糊中判断。** [[shi-genai-experiential-learning-management-education-2026|Shi、Dai 与 Zhang（2026）]]为管理课程提出三种生成式 AI 机制——把经典理论对照真实文件拆解为假设与边界条件、在教科书版本之间追踪新兴案例，以及一个由 AI 角色生成颠覆性事件与级联后果的模拟。
 - **以实践智慧为组织目标。** [[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron 与 Meekins（2026）]]论证，AI 加剧了商科教育把产出信息当作理解证据的习惯，并提出 REVEAL——研究、检视、视角、投入、对齐、学习——作为一种诠释学启发式，把判断与问责留在学习者身上，同时把 AI 当作临时的对话者。
 - **机构采纳。** [[alrahmi-org-drivers-ai-adoption-he-2026|Al-Rahmi（2026）]]考察了[[higher-ed|高等教育]]中 AI 采纳的机构与技术驱动因素（使用 TOE + Diffusion of Innovations 框架，n=300 名教职工），与商学院及其所属机构如何采纳 AI 驱动的决策支持和智慧学习平台相关。

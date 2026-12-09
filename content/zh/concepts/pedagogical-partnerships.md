@@ -1,7 +1,7 @@
 ---
 title: 教学伙伴关系
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 - **以伙伴关系守护教学信任。** 面对 AI 驱动的不确定性与"AI 羞耻"，培育*教学信任*的伙伴关系实践——一种自信、互惠、向不确定性开放并通过对话共同航行的学习关系——提供了维系教育关系核心的一种方式（[[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews (2025)]]）。
 - **青年作为 AI 系统的共同设计者。** 参与式设计方法把历史上被边缘化的学生作为伙伴，参与设计将影响他们课堂的 AI 系统，显现出学生的价值观与 [[ethics|伦理]]承诺（[[chang-co-designing-ai-youth-relational-privacy-2025|Chang (2025)]]）。
 - **学生的生活现实作为设计输入。** 像"纠缠教学法"这样的框架，照亮了学生与 AI 共处的复杂、"混乱"现实，主张政策与指引应当参照学生的生活经验与学生共同设计，而不是从上方强加（[[fawns-entangled-pedagogy-genai-students-2026|Fawns (2026)]]）。
+- 伙伴关系的限度在于解释权威落在谁手里，而不在于它容纳了多少声音。在一所英国大学关于生成式 AI 的研究中，两名受过训练的学生大使（Student Ambassadors）参与了研究目标的设定，并产出了第一批开放编码，这也是评估边界之所以能以学生自己的措辞浮现的原因；随后由资深学术人员完成演绎性编码，把这些编码映射到[[self-determination-theory|自我决定理论]]上，而正是这一环节决定了主结论。报告没有给出编码者一致性数值，也没有反例。伙伴关系换来了有根据的类别，却把框架留在了工作人员手中——这是一个比\"弥合声音缺口\"更窄的主张（[[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde 等，2026]]）。
 
 这些线索共享一个核心主张：将与 [[ai-education|教育中的 AI]] 共存的人——学生——必须有意义地参与塑造它，否则由此产生的工具、政策与实践就有可能不可信、不公平或无效。
 
@@ -94,7 +95,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 
 ## 关键研究主题
 
-- 伙伴关系是否以及如何改善 [[learning-gains|学习结果]]、[[student-engagement|学生参与]]、[[motivation|动机]]与归属感。
+- 伙伴关系是否以及如何改善 [[learning-gains|学习结果]]、[[student-engagement|学生参与]]、[[motivation|动机]]与[[belonging|归属感]]。
 - 使伙伴关系得以形成并维系所需的关系条件——信任、心理安全、对话、共同责任。
 - AI 如何既促成又复杂化伙伴关系：学生共同设计 AI 工具与政策，而围绕 AI 的缺陷叙事又威胁伙伴关系所依赖的信任。
 - 伙伴关系中的公平：哪些学生得以参与、谁的声音被置于中心，以及整班形式与选拔形式如何分配获益。

@@ -1,7 +1,7 @@
 ---
 title: 发展心理学
 created: "2026-11-18T03:22:56-05:00"
-updated: "2026-11-18T03:22:56-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/developmental-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, executive-function, self-regulated-learning, scaffolding, cognitive-offloading, well-being, creativity, ai-literacy, longitudinal-research, research-methods-aied]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-development-2026, clara-developmental-appropriateness-children-stories-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, genai-reliance-executive-functioning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, adolescent-chatbot-self-disclosure-help-seeking-2026, ai-connectedness-adolescent-mental-health-2026, ai-play-framework-early-childhood-2026, age-tiered-ai-literacy-guidebooks-2026, preservice-early-childhood-genai-magnetism-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sharma-chatgpt-dependency-executive-dysfunction-stress-2026]
@@ -36,7 +36,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-dev
 
 发展心理学垫在若干相邻概念之下，却不等同于其中任何一个。[[cognitive-psychology|认知心理学]]解释机制（工作记忆、负荷、偏差、提取），但对这些机制如何随年龄变化只字未提。[[early-childhood-elementary-ai-education|幼儿教育]]是一个学段页面：它把学前与小学当作场域来覆盖，其范围说明明确指出它关心的问题具有发展特殊性，却不提供发展性的解释。[[parents-and-families|家长与家庭]]把家庭作为一种情境来覆盖。它们都没有把发展本身当作解释框架：没有说明为什么适合某一个年龄段的设计会在另一个年龄段失灵，也没有说明为什么关于对发展中大脑的长期效应的论断如此难以成立。
 
-这个框架在 AI 教育中比在大多数领域更重要，因为 AI 工具通常先在成人身上评估，然后向下部署。在本科生身上测试过的聊天机器人，借助学校授权来到 12 岁孩子手中；为早期阅读者设计的故事生成应用进入课堂；AI 玩具在还没有人问过它对游戏做了什么之前就已进入游戏。综述从不同方向反复得出同一个结论：发展性证据单薄，机制看似合理，而指导文件跑在研究前面。
+这个框架在 AI 教育中比在大多数领域更重要，因为 AI 工具通常先在成人身上评估，然后向下部署。在[[undergraduate-education|本科生]]身上测试过的聊天机器人，借助学校授权来到 12 岁孩子手中；为早期阅读者设计的故事生成应用进入课堂；AI 玩具在还没有人问过它对游戏做了什么之前就已进入游戏。综述从不同方向反复得出同一个结论：发展性证据单薄，机制看似合理，而指导文件跑在研究前面。
 
 ## 阶段与能力作为设计约束
 
@@ -49,6 +49,8 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-dev
 ## 执行功能作为操作性的构念
 
 当证据具体到机制时，它通常落在执行功能上：负责计划、抑制、切换，并把信息保持足够久以便使用的那些过程。发展性的问题是某个工具支持的是其中哪一项，以及这种支持能否在工具之后存续。Vasileiou 及其同事对补偿、支架与发展的区分，是对这一差别最锋利的表述；Klarin 对青少年依赖的论述则点出了失败模式：被让位的那些能力仍在形成之中。这个构念、它的测量与依赖证据现在各有专页：[[executive-function|执行功能]]。
+
+聊天机器人究竟是在发展一种能力，还是只在为其提供支架，多半仍未解决：在一项综述就聊天机器人执行功能训练所保留的研究中，几乎全部都是在训练结束时或就在受训任务上测量增益，其中任何一项所做过的最长追踪也只有一个月（[[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis 等，2025]]）。在训练结束时测得的增益，无法把已发展的能力与支架良好的表现区分开来。
 
 ## 青春期作为单独的个案
 

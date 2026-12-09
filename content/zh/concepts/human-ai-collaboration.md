@@ -1,14 +1,14 @@
 ---
 title: 人机协作
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-29T16:15:33-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,8 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai
 
 - **专业项目把训练从例行生产重定向到协作胜任力（一份设计协议）：** [[wang-agentic-translation-education-2026|Wang（2026）]]提出了一份面向翻译教育的、基于设计的框架，围绕一份任务置换清单（18 个子任务按 AI 置换可能性评级，附 [E]/[P] 来源标签）与四项重定向后的胜任力：跨学科知识、AI 编排、战略判断与批判性 AI 评价。该框架是一份预注册协议，尚无经验数据；其贡献在于方法 —— 一份可审计的置换分析加上一条供课程改革用的共同设计路径 —— 它可以迁移到任何例行任务日益被智能体系统承担的专业项目。
 
+- **角色适应性有它自己的架构，而它的共同学习那一半是较弱的一半。** ALPHA 把这种切换内建到系统里，而不是写进提示：领域适配在精选转写文本上微调模型，角色与特质建模界定可供调用的立场，状态追踪则在它们之间移动伙伴，因此同一个伙伴既是被演练的[[simulating-students|模拟学生]]，也是共同分析者。失效出在共同学习上：人工智能伙伴把编码片段的长度标准化，而人类的编码从短语一直到成段文字；读过同伴的理由说明之后，它们修改自己编码的频率也更低，因此一个不会被推动的智能体保持稳定，却不与你一起学习（[[ke-role-fluid-ai-partnership-skills-2026|Ke 等（2026）]]）。
+
 - **“引导而非告知”需要自己的评判智能体的准则。**一个旨在镜像教师引导的设计案例发现，一个被限定在精选知识库上的知识智能体可以按准确性评判，而一个旨在引导学生走向自己答案的智能体则不能（[[humburg-scistory-ai-supported-inquiry-science-learning-games-2025|Humburg 等人，2025]]）。
 
 - **伙伴关系也延伸到研究过程本身，而不只是学生学习**——[[potter-participatory-design-writing-analytics-2026|Potter 等（2026）]]让 GPT-4o 在一个安全的 RAG 平台中起草编码与初步主题，同时由三位核心研究者与两位外部验证者保留解释权威，最终整合出四个主题。这种混合工作流重新分配了研究者的劳动，而不是取消它。
@@ -118,6 +120,12 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai
 - **胜任力是可问责的委托。** [[li-human-ai-professional-competence-2026|Li 与 Torrisi-Steele（2026）]] 提出“人—AI 专业胜任力”，并在 560 名学习者与 240 名教师中发现，单纯的认知委托不能预测它（β = −.041，p = .242），而认知所有与经验判断可以；教师同样把可委托的执行与不可委托的核验、判断区分开来。
 
 协作单位也可以被描述为三元组，而非二元组。在这一叙述中，系统提供对话式响应的内容，而认识责任仍留在人一方，承载它的能力是针对第三个要素的生成—评价式推理，而这个要素的贡献本身也必须被评价（[[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]）。其中指出的失效模式是互惠式委托：任务既由系统设计、也由系统完成，人只剩下阅读结果。
+
+- **协作发生在设计时，而不只在学习时：** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan 与 Kang（2026）]]跟踪一位中学科学教师，在一个协作式行星运动模拟中共同设计一个智能体的角色。这位教师关于智能体何时应当保持沉默的判断成了一次设计动作，而这正是替代式框架所遗漏的那种伙伴关系。证据来自一次两小时的工作坊、七位教师，而非课堂试验。
+
+- **追踪后续参与的是协作质量，而非使用频率。** 在一项对 492 名本科生的四波调查中，[[chen-human-ai-collaboration-study-engagement-2026|Chen（2026）]]发现协作质量预测了两周后的认知责任，后者预测了反馈采纳，后者又预测了参与；质量到参与之间剩余的直接路径不显著。
+
+**角色反转可以延伸到具身情境。** 一项针对 21 名年轻成年人（其中 10 人有智力与发展障碍）的用户研究发现，神经多样性参与者比神经典型参与者给一个由大语言模型驱动的机器人更多纠正性反馈与更多环境指引，把它当作一个可以学习的伙伴，而不是一个可以命令的工具（[[jin-neurodivergent-teachers-llm-robot-2026|Jin 等（2026）]]）。该发现来自一个模拟家居环境，但它把可教智能体的模式延伸到了屏幕对话之外。
 
 ## 关联
 

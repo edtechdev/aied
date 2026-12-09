@@ -1,7 +1,7 @@
 ---
 title: "专业教育"
 created: "2026-11-18T03:22:52-05:00"
-updated: "2026-11-18T03:22:52-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -16,7 +16,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [discipline-specific-aied, medical-education, nursing-education, legal-education, teacher-education, design-education, libraries, stem-education, social-sciences-education, assessment-validity, authentic-assessment, professional-training]
 connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026]
@@ -53,6 +53,8 @@ connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-g
 这里的每个专业认证的都是无法外包的判断，而每个专业现在都必须证明该项判断曾被行使。三种应对反复出现。第一种是把证据移近实践：OSCE 考站、临床签署、工作室评图、教学查房。第二种是观察候选人而非产物，远程监考与现场监考由此进入，而护理文献为它标上了监控与公平的价码。第三种是改变关卡所问的问题，依循 [[assessment-validity|效度]] 论证：测错构念的测验，比测对构念的难题更糟。
 
 这些专业拥有学科所缺的一项优势：有一个外部机构可以被要求重定关卡。它们也承担相应的风险，即关卡比工具移动得更慢。意大利法律考试研究是一个专业用模型来衡量自身关卡、而不是围绕它争论的最清晰案例。
+
+**在某些专业里，报告本身就是证物。** 法庭科学教育受制于一项多数学科没有的证据约束：对一次重建的书面陈述本身就是工作成果，因此一份流畅的文件是一项关于证据的主张，而不是草稿（[[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall 与 Preece，2026]]）。作者主张，这使生成式 AI 的弱点在法庭科学项目中比在一般高等教育中更尖锐、用途也更狭窄，而方法论证与缺陷检出，才是在一个能产出可接受文字的系统之下仍能存活的技能。该论文是综述，不是试验。
 
 ## 对专业项目的启示
 

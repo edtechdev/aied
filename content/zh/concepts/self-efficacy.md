@@ -1,7 +1,7 @@
 ---
 title: 自我效能
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-efficacy
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,7 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 - **在生成式 AI + XR 工作室工作中下降：**在一个 27 名学生的建筑[[arts-and-media-education|设计工作室]]中，使用[[generative-ai|生成式 AI]]与多用户 XR 管线的团队，在设计自我效能信心（β = −1.675, p = 0.021）与结果预期（β = −2.088, p = 0.002）上比继续正常工作流的团队有更大的相对前后下降，而其汇报的盲评小组评分无显著差异（[[genai-xr-architectural-design-education-2026|Xiao 等人，2026]]）。工具丰富的环境即使在工作本身被评为等值时，也可能压低效能信念。
 - **能力下降本身可能就是学习。**在一门异步公共演讲课程中，感知能力从 5.63 降至 5.12（p < .01），对自己"能做好"的信念从 6.02 降至 5.51（p = .03），[[petricini-ai-literacy-communication-equity-2026|Petricini 与 Cruz（2026）]]把这解读为重新校准：遇到边界案例磨平了最初的过度自信。
 - **AI 自我效能与职业准备度：**[[ai-literacy-career-adaptability-business-2026|关于 AI 准备度的研究]]表明，AI 自我效能调节 AI 素养与 AI 准备度之间的关系：素养只有在学习者对使用 AI 有信心时才转化为准备度，且自我效能直接预测[[career-development-and-readiness|职业适应性]]。
+- 在 350 名印度尼西亚[[undergraduate-education|本科生]]中，[[ai-literacy|GenAI 素养]]经由两条路径抵达负责任的生成式 AI 支持的学习：直接路径 β = .388，经由 AI 自我效能的间接路径为 .211（.552 × .383），约占总效应 .599 的 35%。由于效能进入后直接路径仍为正——作者读作部分中介的模式——素养无论有没有这份信心都抵达行为，这为"它只经由效能转化"的读法设了界。三个构念都来自同一份 26 题工具的自报，因此这些份额是关联（[[rohmah-genai-literacy-self-efficacy-responsible-learning-2026|Rohmah 等人（2026）]]）。
 
 - **信心并不总是杠杆。**一项对 502 名大学教师的横断面 SEM 发现，技术自我效能只是 AI [[well-being|幸福感]]的弱预测因子（β = 0.082），而 AI 素养主导（β = 0.713），这为"信心把关 AI 结果"的主张设界：对幸福感而言，知识压过了信心（[[faculty-ai-well-being-social-supports-2026|Liu 等人（2026）]]）。
 
@@ -104,6 +105,7 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 - **行为痕迹可以承载信号，但标签设定了上限。** 一条两校管线从互动痕迹中检出低自我效能；按调查时点打的标签胜过按学期中点切分，而单用 MSLQ 分量表所打的标签与完整量表一样好（[[somny-ml-self-efficacy-interaction-traces-2026|Somny、Chouati 与 Lefevre，2026]]）。
 - **AI 的职业意涵分成两条路径。**在 415 名中国高校学生中，[[zhang-ai-career-selfefficacy-2026|Zhang（2026）]]发现正面感知经由职业规划抵达职业决策自我效能，而负面感知只经由职业焦虑抵达（间接 β = −0.184）。
 
+创造性自我效能可以在创造性产出未被测量的情况下上升。[[wang-ai-painting-tools-adolescent-art-motivation-2026|Wang]] 对 342 名中国青少年的回溯性比较发现，每周至少两小时使用 AI 绘画工具的美术生，报告的创造性自我效能高于在传统媒材中工作的同侪，同时内在动机更高、美术学习倦怠更低。他们创作的作品既未被收集，也未被评分。此处的自我效能是一种关于自己制作能力的信念，而一件降低了技术门槛的工具会提高这份信念，无论是否真的做出了不同的东西——当所关注的结果是创造性成就而非创造信心时，这一区分值得保留。
 ## 常见误解
 
 - **"缺乏信心的学生会回避 AI。"** 出现的是相反的模式：在一门 **153 名学生的证明课程**中，基线自我效能每高一分，预示**聊天机器人消息少 39%**。低信心被导入**更重的** AI 使用，最需要练习的学生反而最可能把它卸载掉。

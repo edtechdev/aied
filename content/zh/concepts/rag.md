@@ -1,7 +1,7 @@
 ---
 title: RAG（检索增强生成）
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:21:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-29T14:21:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -57,8 +57,9 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 - **扎根只与来源检查一样好：** 12 名参与者中只有 1 人注意到一张故意错配的来源卡，因此来源标签可能充当权威印章，而非核验检索材料之邀（[[veriforge-narrative-drafting-scaffolding-2026|Sun 等人（2026）]]）。
 - **扎根改善的是反馈被评判的方式，而不是学生如何使用它。** 在一个 AI 评审工具中加入检索后，两个[[graduate-education|研究生]]写作队列中被感知的质量（d = 0.45）与有用性（d = 0.67）上升，而被感知的可操作性没有变化（d = −0.06）（[[hughes-rag-ai-feedback-implementation-2026|Hughes 等（2026）]]）。
+- **正确答案也可能落在范围之外。** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu 与 Lee（2026）]] 提出 *回答离散*（response dispersion）：指超出查询时课程所覆盖范围的概念，与事实准确性无关。在一项有 106 名编程学生的随机试验中，课程扎根的配置把它所呈现的超出范围的概念从 38% 降到 7%，而专家评定的准确性变化最小、课程对齐变化最大。
 - **课程扎根的辅导：** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] 检索相关课程材料来为辅导回应提供信息，确保与课程内容对齐。
-- **本地部署以求机构控制：** CourseChat 在本地边缘主机上为本科 [[business-education|商科教育]] 运行一个多课程 RAG 导师，配一个本地向量数据库与一个由 Ollama 服务的 8B 模型，把课程材料与学生对话留在校园基础设施上；当更大的候选模型未通过延迟门槛时，模型选择成了一个软硬兼施的服务决策（[[on-premises-rag-tutoring-business-education-2026|CourseChat]]）。
+- **本地部署以求机构控制：** CourseChat 在本地边缘主机上为[[undergraduate-education|本科]] [[business-education|商科教育]] 运行一个多课程 RAG 导师，配一个本地向量数据库与一个由 Ollama 服务的 8B 模型，把课程材料与学生对话留在校园基础设施上；当更大的候选模型未通过延迟门槛时，模型选择成了一个软硬兼施的服务决策（[[on-premises-rag-tutoring-business-education-2026|CourseChat]]）。
 - **课程扎根的检索在耗时上并未脱颖而出。** Aila 从 Oak National Academy 经质量保障的课程计划中检索，其试验中的教师备课耗时是对照组的 0.76（[[roy-aila-lesson-planning-teacher-choices-2026|Roy 等（2026）]]）。该报告把这一点解读为与通用 [[generative-ai|ChatGPT]] 试验的 0.69 相近，因此扎根于经核验的课程内容并不是使它们区分开来的因素。
 - **教科书与材料索引：** [[book-level-synthetic-textbook-organization|合成教科书的组织]] 为检索索引教育内容。[[structrag-diagram-reasoning-ai-tutoring|StructRAG]] 把检索延伸到结构化图示。
 - **训练管线整合：** [[llm-training-and-fine-tuning|教学性大语言模型训练]] 用 RAG 把导师训练扎根于教育最佳实践。
@@ -71,6 +72,8 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 - **在摘要而非学生原话上检索（LC-RAG）。** 协作话语常常与知识库没有语义关联：学生说"把那个位置块放在那里"，于是只基于话语的检索器返回不相关的块，作者所举的例子是从一本物理与计算教材中抽出的一段关于 1990 年代卡通的文字。日志语境化的 RAG 让大语言模型依据话语加上环境日志（正在编辑哪个模型组件）为每个工作片段生成摘要，然后在摘要上检索。在 216 个协作建模片段上、由 GPT-4o 评判、跨五个嵌入模型，它在四个模型中胜过话语基线，胜率从 0.403 到 0.620，且检索出更紧的一组块（167 个唯一，而 7,386 中有 267 个）。它在一个模型中落败，因为摘要变得比通用教材语料更贴合任务：查询范围与语料范围必须被有意地匹配（[[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn 等（2025）]]）。
 
 检索也服务于那些答案靠步骤论证、而非靠引述给出的领域：[[algorag-rag-theoretical-cs-education-2026|AlgoRAG]]在精选的理论计算机科学问题集上检索，评分看的是推理步骤是否出现，而不是某一关键句是否吻合。
+
+**没有一项经评审的系统把检索、自主性与记忆结合起来。** 一项对 2024 至 2026 年间发表的十五项研究的综合发现，其中六项完全没有检索，只有三项把智能体要素与检索配对，而没有一项加入能依据自身行动结果更新的学习者画像（[[sahithi-agentic-rag-personalized-learning-2026|Sahithi, 2026]]）。该论文提出的是一个四部分架构与一套评估协议，而非报告一次运行。若当作综述而非结果来读，它标出了个性化系统通常止步之处：先把答案扎根，然后记住学习者拿它做了什么。
 
 ## RAG 对微调
 

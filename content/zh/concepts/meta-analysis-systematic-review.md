@@ -1,7 +1,7 @@
 ---
 title: 元分析与系统综述
 created: "2026-08-14T05:24:40-04:00"
-updated: "2026-11-29T16:15:12-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, meta-analysis-systematic-review, research-methods-aied]
 translation_of: concepts/meta-analysis-systematic-review
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-03T22:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -69,6 +69,7 @@ connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-progr
 **统计记录数，而非研究数，当综述报告频次时。** 在一项从 21,720 条记录到达 31 项研究的范围综述中，五项研究提供了 192 条实践记录中的 62 条，因此百分比描述的是被提取的材料，而不是独立观察或流行率（[[tie-responsible-genai-use-academic-writing-review-2026|Tie、Gil Ortega 与 Zhao（2026）]]）。
 - **识别调节变量与条件** —— 元分析检验效应是否因 [[learners|学习者群体]]、领域、AI 系统类型或研究设计而异，从而揭示工具对谁、在何种条件下有效。但一个调节变量的可信度只取决于支撑它的研究：在 [[genai-writing-performance-meta-analysis-2026|2026 年一项关于 GenAI 支持的 L2 写作的元分析]]中，唯一在方法论控制下存活的调节变量是研究的偏倚风险分类，而一项在亚组分析中看似显著的教学模型差异，一旦把研究质量与样本量纳入就崩塌了。承载效应的是方法论质量，而非教学法——因此表面上看起来是教学法的调节变量，理应受到与合并估计同样的审视。零结果的调节变量从反面给出同样的教训。在 [[chen-digital-ai-foreign-language-skills-meta-analysis-2026|Chen 与 Wei 关于数字与 AI 技术用于外语技能的元分析]]（40 项研究、3,367 名参与者、合并 g = 0.962）中，存活的调节变量是研究设计（准实验 g = 1.019 对真实验 g = 0.474）、干预时长与工具数量，而语言技能类型、技术类型、教育阶段、情境与样本量均未显示出显著的组间差异，使作者得出结论：有效性不能归因于一个技术标签或一个技能类别。[[yu-k12-ai-education-ai-literacy-meta-analysis-2026|Yu 及同事关于 K-12 AI 教育的元分析]]（16 项研究、57 个效应量、g = 0.892）发现其检验的三个调节变量（发表来源、发表年份、学校层级）全部为零，并把残余的异质性（I2 = 94.68%）读作证据：该领域对于如何测量 [[ai-literacy|AI 素养]] 根本没有共识。当一个调节变量返回零而异质性居高不下时，综合得出的结论往往既关于结果构念与原始研究的设计，也同样关于干预本身……
 - **暴露方法论质量** —— 综述例行地发现该领域依赖功效不足的、前实验的或准实验的设计，以及即时的后测，从而为结论降温。([[ai-vocational-education-training-review|Deutscher, 2026]])([[zerkouk-comprehensive-review-its-2025|Zerkouk, 2025]]) 对实际所做之事的稀薄报告也是这幅图景的一部分，它限制了任何后续综合能说的话：[[yalcin-genai-programming-education-systematic-review-2026|Yalcin 及同事关于编程教育中 GenAI 的系统综述]]在 46 项研究中有 26 项无法识别出教学方法，且 46 项中有 32 项发表于会议论文集，因此该综述只能为不到一半的纳入研究编码教学法，并以影响证据混杂作结：一些研究显示考试与编码表现改善，另一些相对教师反馈未发现显著差异。一项综合会继承它所在领域的报告习惯。
+- 一项综述还可能未能审计自己的语料。一项关于 AI 在[[libraries|图书馆服务]]中应用的 45 项研究综合（2019—2025）按收益而非按设计或效应估计引用作者，因此同一批研究既支撑了结果改善、又支撑了基础设施障碍，而它把纳入集合报告了两次——先是 45 项研究，后是 155 项（[[giwa-ai-library-education-national-development-2026|Giwa 与 Giwa，2026]]）。
 
 筛选信度可能是依赖构念的：在一项对 123 项 GenAI 研究的 PRISMA-ScR 范围综述中，[[cognitive-offloading|外包认知负荷]]与 [[agency|学习者能动性]]方面，标题／摘要的一致性（Fleiss' κ = 0.7103）在全文阶段降到 κ = 0.4884，作者把这归因于"宽泛的 GenAI 相关性"与"对该机制有实质相关性"之间的解释性边界（[[genai-cognitive-offloading-learner-agency-review-2026|Wang et al.（2026）]]）。
 
@@ -124,6 +125,7 @@ connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-progr
 - **异质性** —— 各异的设计、结果测量与 [[ai-technologies|AI 系统]]使直接合并变得困难，并可能损害单个效应量的含义。[[genai-writing-performance-meta-analysis-2026|关于 GenAI 写作的元分析]]把这一点具体化：一个在统计上显著的大的合并优势，伴随着极端的研究间异质性，以致一次新实施的预测区间仍然跨越零，意味着一次新的部署完全可能不带来收益。平均的方向是稳健的，其量级却不然——这就是为什么应当由预测区间（而非仅由合并估计）来为采纳决策提供信息。未解决的异质性也可能来自结果一侧而非设计一侧：[[yu-k12-ai-education-ai-literacy-meta-analysis-2026|K-12 AI 素养元分析]]发现了 I2 = 94.68% 的异质性，没有任何调节变量能解释，并将其追溯到 [[ai-literacy|AI 素养]] 缺乏一致的测量，16 项研究把认知与情感结果混在一个标签之下。由"测了什么"与"做了什么"共同驱动的异质性，无法靠合并来解决。
 - **快速过时** —— AI 工具格局变化迅速，综述可能很快过时
 - **范围约束** —— 只检索单一数据库或只检索英语，可能遗漏相关工作。([[ai-collaborative-learning-systematic-review|Kovari, 2025]])([[ai-vocational-education-training-review|Deutscher, 2026]])
+- 开放获取筛选是第三种范围约束，且有其自身的代价。一项 2026 年关于 K-12 [[statistics-and-data-science-education|统计教育]]中 AI 的综述从 490 条 Scopus 记录起步，仅开放获取限制这一项就使 426 条英语记录中的 196 条丢失，未使用任何偏倚风险工具，且十二项研究中有四项来自同一个团队（[[putri-ai-k12-statistics-education-review-2026|Putri，2026]]）。
 
 一项四项研究的元分析从小样本一侧展示了同样的教训。[[govea-sotomayor-personalized-learning-meta-analysis-2026|Govea Sotomayor 与 García Ortiz（2026）]]合并了四项关于计算与工程领域 AI 个性化学习的对照研究、共 420 名学生，报告 *g* = 1.01，95% CI 0.33 至 1.68。在如此少的研究下本应采用的 Hartung-Knapp 校正把区间扩大到 −0.10 至 2.11（*p* = .063），因此合并估计不再排除零效应。当 *k* = 4 时，发表偏倚检验根本无法运行，GRADE 确定性被评为极低。合并四项研究产生的是一个无法承载采纳决定的估计，无论它看起来多大。
 
@@ -146,6 +148,7 @@ connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-progr
 - 原始研究中的**效应量报告**（例如 [[rct|RCT]]）使后续的元分析成为可能——综述依赖于研究报告可比较、可提取的效应量。
 - **评估**（[[ai-ed-evaluation|人工智能教育评价]]、[[benchmark|基准]]）评估单个系统；综述评估关于系统与干预的*文献*。
 - **教育测量**（[[educational-measurement|教育测量]]、[[assessment-validity|评估效度]]）关注综述所合并的结果测量的质量。
+- **语料图不是综述。** 对来自单一索引、2016—2025 年的 5,821 篇摘要做主题建模，在没有筛选、没有评价、也没有协议的情况下把文献分成十个主题，因此其产出描述的是摘要说了什么，而不是研究发现了什么。其中的“流行率”统计的是含有某主题词汇的摘要，而一个被报告为稀薄的主题，报告的是发表量低，而不是证据缺失。这张图定位注意力所在；它无法说明什么有效，且携带其索引与语言筛选的每一道边界（[[limitations-in-aied-research|证据基础的局限]]）（[[askarnia-aied-topic-modeling-2026|Askarnia，2026]]）。
 
 ## 对研究者的启示
 
@@ -159,6 +162,8 @@ connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-progr
 ## 医疗情境学习中的 GenAI
 
 - **医疗情境学习中 GenAI 的 PRISMA 2020 综述。** Neto 及同事（2026）于五个数据库中做了系统检索（2025 年 11 月 9 日），覆盖情境式、案例式、问题式与 [[simulation|模拟式]]医疗教育中经过同行评议的 GenAI 研究，从 1,151 条记录筛出 23 项纳入研究，并使用 [[mixed-methods-research|混合方法]]评价工具（MMAT）进行评价。他们的主题式综合浮现出六个交叉主题，均锚定于作为教学规约的 [[prompt-engineering|提示设计]]，并记录了在验证标准化、纵向／比较设计与效率量化方面的缺口——这是一份严谨的 [[medical-education|领域特异]] GenAI 系统综述的模板。
+
+**AI 反馈文献数量庞大、时间新近且高度集中。** 一项 2026 年的范围综述筛选了 32,000 余条记录，纳入 2008 至 2024 年间发表的 104 项研究：实验设计（49 项）与混合方法（44 项）占主导，55 项研究来自亚洲国家（30 项来自中国、15 项来自美国），而 ChatGPT 是其中 41 项所研究的工具（[[lipnevich-ai-driven-feedback-scoping-review-2026|Lipnevich 等，2026]]）。缺席比计数更重要。K-12 样本、低收入国家与神经多样性学习者几乎没有得到代表，因此从这批文献得出的合并估计，是关于少数几个系统中使用某一个商业模型的高等教育学生的估计。
 
 ## 常见误解
 

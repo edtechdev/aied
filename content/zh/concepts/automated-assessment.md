@@ -1,7 +1,7 @@
 ---
 title: 自动化评估
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-02T19:25:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
@@ -13,7 +13,7 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: concepts/automated-assessment
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -93,6 +93,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **大规模国家写作评估中的人在回路评分（2026）：**[[human-in-the-loop-ai-scoring-national-assessment-2026|Curi 等（2026）]]把基于提示的[[llm|大语言模型（LLM）]]评分扩展到一个真实的高风险西班牙语写作考试（每年约 5,000–6,000 份答卷），在 15 项分析型量表上达到 60–80% 的题目准确率和 90% 以上的输出一致性，并在拼写题上用一个确定性的自然语言处理检查器取代了 LLM（一致性 100%）。其独特贡献在于以决策为导向的验证，而非以模型为中心的指标：人工智能系统性压分的偏差，经[[item-response-theory|IRT]]-and-Bookmark 转换为能力水平后，在 15.3–16.5% 的个案中产生通过／不通过的出入——而这些全部由[[human-in-the-loop-ai|人在回路]]工作流转给专家复核，使需要完全人工评分的答卷至少减少一半，同时保住决策质量。这让混合评分立足于操作性评估，而非概念验证数据集。
 - **分维度一致性显示评分者无法察觉变化之处：**[[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0（Hasan 等，2026）]]把一个 LLM 评判器与全部人类评分来源——标准化病人和第三方评分者——的共识做了校验，在三维度临床沟通量表上，仅凭转录文本就达到 Pearson 0.759 与 ICC(A,1) 0.746，落在单个人类评分者的分布范围之内而非之外。其最弱的维度是 Be Explicit（各候选评判器的相关性为 0.414–0.598），而这恰恰是唯一一个分数在两次接触间没有可测量变化的维度（Δ = 0.014，p = 0.1204）——因此分维度一致性可以提前指示自动评分者无法体现改进的维度。
 
+- **仅凭转录文本的评分同样可能失败。** 与上文所报告的转录文本一致性相对，[[mo-ai-standardized-patient-agreement-anesthesiology-2026|Mo 等（2026）]]发现了相反的结果：一个 LLM 仅凭转录文本为 28 名麻醉科住院医师的术前访视评分，与专家的一致性在 PGY-1 上为组内相关系数 0.36、在 PGY-3 上为 −0.46，且一致性界限很宽。
 ### 置信感知评估
 
 自动化评估内的一个核心设计目标是**置信感知**：人工智能评估系统在给出分数的同时报告校准后的不确定性，而不是发出一个毫无限定的单一预测。置信感知的评分器不仅产出一个分数或分类，还会表明自己有多确定，使低置信度的个案可以被标记出来交由人工复核，并让用户校准他们对系统的[[trust|信任]]。这是负责任的自动化评估的核心，并与[[psychometrically-aware-ai|具备心理测量意识的 AI]]和[[trust-calibration|信任校准]]紧密相连。
@@ -177,6 +178,7 @@ LLM 能否替代人类评分者，是可以被检验的，而不是被假定的�
 - **改善的是评分系统，而不只是模型。** 用每一年的最佳工作流重新评阅同样的 252 份手写热力学试卷，一致性的提升在图形题上最大（R² 从 0.0029 升至 0.8027），在数值部分最小（斜率从 0.7601 到 0.7734），而部分给分仍属教师的判断（[[kortemeyer-ai-scoring-handwritten-physics-exam-2026|Kortemeyer（2026）]]）。
 
 量表与提示怎么写，比用哪个模型更能左右 AI 评分者。在 40 份实验报告上固定模型，[[deepshikha-ai-grading-rubric-prompt-engineering-2026|Deepshikha 与 Singh]]只改写字表与指示，就把与教师的完全一致率从 0.82 提高到 0.93，并把平均分差从 1.6 缩小到 1.0。重新评分后的那一组里，已没有任何一份答卷与人类分数相差超过十分。这一结果附带两点限制：量表与提示是一起改动的，因此该设计无从判断是哪一项起了作用；而与单一评分者的一致，是针对该评分者的信度，而非效度。
+**提示策略对编码质量的影响，不亚于模型选择。** GAIVA 把多模态模型与纯文本模型配对，用于转写、编码并解读课堂视频，研究者留在回路中，并在 50 个片段与 250 份产出上测试了五种提示策略（[[zhou-gaiva-human-ai-video-analysis-2026|Zhou 等（2026）]]）。各策略在准确性、完整性与特异性上存在显著差异；角色分配最为均衡，而零样本基线在三项上得分最低。据此，整条流水线的质量是任务框定的属性，而不只是模型的属性——这对任何把自动编码当作固定工具来报告的人都很重要。
 
 ## 常见误解
 

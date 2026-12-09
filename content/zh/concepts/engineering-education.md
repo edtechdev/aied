@@ -1,7 +1,7 @@
 ---
 title: 工程教育
 created: "2026-08-17T10:45:00-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -12,7 +12,7 @@ audience: [learners, instructors, faculty developers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/engineering-education
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engin
 
 - 工程是一门毕业生的决策影响公共安全与基础设施的职业。如果学生依赖 AI 做设计与[[problem-solving|问题解决]]工作，有什么东西是纯学术科目里不会要紧的？
 - 同一系里的工程教师往往对 AI 持有根本不同的心智模型——有人把它看作社会的"代理"，另一些人把它看作技术性的"工具"。这些分歧的框架可能如何改变学生学到要用 AI 做什么，取决于他们遇上哪位教师？
-- 动手实验与[[embodied-learning|具身学习]]长久以来定义了工程教育。如果 AI 能模拟乃至自动化设计任务，动手经验是否仍然要紧——当练习变成模拟时，是否真的失去了什么？
+- 动手[[virtual-labs|实验]]与[[embodied-learning|具身学习]]长久以来定义了工程教育。如果 AI 能模拟乃至自动化设计任务，动手经验是否仍然要紧——当练习变成模拟时，是否真的失去了什么？
 - 一条研究线通过追踪学生手势与言语来评估其工程理解，发现紧密的手势—言语耦合标志着连贯的概念理解。一个学生的双手能揭示出什么，是单凭其言语可能隐藏的？
 - 研究发现，关于工程中 AI 的伦理指引大多面向学生且以合规为导向，对教师与机构的对等问责却很薄弱。工程中 AI 的安全使用，究竟应当是谁的责任？
 
@@ -59,8 +59,9 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engin
 - **[[prompt-engineering|提示策略]]预测表现，而非使用量：** 在 128 名四年级工科学生中，AI 查询效率与 AI 驱动的问题解决是学业成功最强的预测因子，且在控制了累计 GPA 后仍然显著（[[isaza-chatgpt-engineering-prompting-2026|Isaza Dominguez 等（2026）]]）。
 
 - **学生自己的比喻超出了工具所能交付的：** [[ai-engineering-education-balancing-act|Kudina（2026）]]发现，100 名工科学生最看重 LLM 的写作支持、概念澄清与编程，却把它们框定为"神谕"与"导师"——那是一个概率性文本生成器无法供应的权威与[[personalized-learning|个性化]]，一种"残忍的乐观"，它依赖于学生仍在建立中的验证技能。
-- **把 AI 嵌入学科之中，而非置于其旁：** 一门基于项目的热工[[curriculum-design|课程]]把机器学习折入从入门、应用到进阶的既有热工主题中，而非增设计算机课程，而仅满足最低入学要求的本科生产出的项目弱于研究生同伴（[[mechanical-engineering-ai-curriculum-2026|Li 等（2026）]]）。
+- **把 AI 嵌入学科之中，而非置于其旁：** 一门基于项目的热工[[curriculum-design|课程]]把机器学习折入从入门、应用到进阶的既有热工主题中，而非增设计算机课程，而仅满足最低入学要求的[[undergraduate-education|本科生]]产出的项目弱于研究生同伴（[[mechanical-engineering-ai-curriculum-2026|Li 等（2026）]]）。
 - **面向[[quantitative-research|定量]]工程课程的[[intelligent-tutoring|AI 辅导]]与反馈：** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin 等（2026）]]引入了 Arthur，一个在本科工程经济学课程中就 Calculated Formula Questions 提供实时个性化反馈的 AI 教学助手——这是一个笔答、非结构化解答曾挡住此前 AI 支持的领域。它的全生命周期流水线（整理以往评过分的手写提交、随机遮蔽的[[machine-learning|数据增强]]、逐题的 XGBoost 诊断主干，以及一个基于对话的题库网页界面）为缺乏结构化数字数据的工程课程提供了一条可扩展的[[ai-feedback-quality|AI 反馈]]路径，且该框架被设计为可推广到其他工程学科的 CFQ。
+- **受提示约束的辅导可以把学生从修补推向机制。** 在一项单臂设计本位研究中，18 名四年级工科学生在苏格拉底式提示的助手辅助下，在可再生能源情境中转向根因解释，但没有对照组，也没有保持测验（[[chiguer-re-tutor-engineering-diagnostic-reasoning-2026|Chiguer 等，2026]]）。
 - **面向可持续性的 AI，是整合而非模块化的。** 四支柱 AI-SEE 框架（智能驱动、绿色赋能、责任引领、实践融合）把 AI 分布到工程课程作业中；在一个 144 名学生的交通工程案例中，学生报告了个人、学业、专业与社会各层面的投入，而可持续性推理被带进了家庭与同伴网络（[[liu-ai-sustainable-engineering-education-2026|Liu 等（2026）]]）。
 - **工具丰富的工作室会在不改进产物的同时压低效能。** 在一个 27 人的[[arts-and-media-education|建筑设计工作室]]中，使用生成式 AI 加[[virtual-and-augmented-reality|XR]]流水线的团队在设计[[self-efficacy|自我效能]]（β = −1.675）与结果预期（β = −2.088）上的前后降幅大于对照组，而每人一副头显并未产生协同的协作（[[genai-xr-architectural-design-education-2026|Xiao 等，2026]]）。
 

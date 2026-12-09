@@ -1,13 +1,13 @@
 ---
 title: 游戏化学习
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-18T03:06:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/game-based-learning
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,7 @@ GBL扎根于[[motivation|动机]]、[[student-engagement|学生参与]]与[[acti
 - **模拟游戏中的AI [[conversational-ai|对话智能体]]：** Wenzel、Geiger 与 Liening（2026）从横跨认知、动机、[[affective-computing|情感]]与[[sociocultural-learning|社会文化]]参与的、由理论驱动的元需求出发，推导出CAIS-GBL框架——数字游戏化学习中AI对话智能体的四条设计原则与十五项设计特性——并采取[[equity-in-ai-education|公平]]以设计求的立场。他们在商业模拟游戏中实例化的智能体（Lara）在认知与[[community-of-inquiry|社会临场感]]以及[[self-regulated-learning|自我调节学习]]支持方面获得正面评价，弥补了模拟游戏中[[formative-assessment|形成性]]反馈与结构化反思有限这一常见缺口。
 
 - **AI-GBL的有效性：** 一项覆盖 55 项 AI 支持的游戏化学习研究的[[meta-analysis-systematic-review|元分析]]报告了知识、内在动机与情感参与上的增益，但只有4项研究（7%）达到其高质量门槛，且只有4项（7%）是[[rct|RCT]]（[[ai-game-based-learning-systematic-review-2026|Kaşarcı & Yurt，2026]]）。有效性取决于把AI机制与一个明确的[[learning-theories|学习理论]]对齐。
+- **习得的模型很少闭环，而最干净的试验结果是零。** 一项覆盖 49 项游戏内机器学习研究的 PRISMA 综述发现，大多数模型只预测游玩行为——31 个模型中有 5 个在学习者层面得到验证，2 个使用了习得的策略——而其规模最大的随机试验提高了游戏进度（5.60 对 4.49 个关卡），却没有提高学习收益（6.60 对 6.87 分，p = 0.67）（[[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda 等（2026）]]）。
 
 - **[[generative-ai|GenAI]] 是游戏的作者，而非玩家：** [[xie-genai-mystery-game-legal-education-2026|Xie 等（2026）]]让模型为一款线下推理角色扮演游戏起草了七个角色与叙事材料，随后这款游戏在每组 42 人的随机试验中胜过了同一位教师的讲授（partial *η*² = 0.566）。学生从未使用 AI，因此效应属于形式本身。
 

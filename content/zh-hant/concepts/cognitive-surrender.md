@@ -1,9 +1,9 @@
 ---
 title: 認知投降
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/cognitive-surrender"
-source_updated: "2026-11-30T06:37:31-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -83,7 +83,7 @@ ai_assist:
 
 - **群體層級的取代。** [[generative-ai-reduced-study-time-math|Rismanchian 等人（2026）]]分析十年面板中 320 萬筆 ALEKS 學習互動與 1,220 萬筆[[assessment|安置評量]]反應時間，並以圖形題作為文字題的對照。學生完成易受 AI 影響的工作更快、得分更高，但受監督的保留題顯示正確作答的勝算累積下降 25%；作者把這個模式稱為群體規模的認知投降。
 - **查核是具區辨力的變項。** [[stamatoulis-genai-use-patterns-2026|Stamatoulis 等人（2026）]]發現，學生*如何*使用生成式 AI 能預測[[learning-gains|表現]]，*用多少*則兩者都預測不了：低查核的使用——不加批判地接受輸出——與較差的結果相關，評價性的整合則與較好的結果相關。
-- **不加思索的使用，侵蝕了自我主導所需的資源。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao 與 Gu（2026）]]直接為「採用而不評價」建模：在 487 名大學生中，不加思索地使用生成式 AI 與較低的[[self-directed-learning|自我導向學習]]相關（β = −0.42），部分透過[[motivation|動機]]與[[self-efficacy|自我效能]]的降低而中介。
+- **不加思索的使用，侵蝕了自我主導所需的資源。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao 與 Gu（2026）]]直接為「採用而不評價」建模：在 487 名[[undergraduate-education|大學生]]中，不加思索地使用生成式 AI 與較低的[[self-directed-learning|自我導向學習]]相關（β = −0.42），部分透過[[motivation|動機]]與[[self-efficacy|自我效能]]的降低而中介。
 - **神經與擁有感的痕跡。** [[your-brain-on-chatgpt-cognitive-debt-essay-writing|認知負債 EEG 研究]]測量了使用[[llm|LLM]]、搜尋引擎與完全不使用工具三種情況下的[[writing-education|論文寫作]]：LLM 組顯示最弱的神經連結、對自己作品回報最低的作者身分，並且難以引用自己寫過的內容。
 - **投降可以不請自來。** [[ai-advice-suppresses-ikt-suspension-2026|關於判斷懸置的研究]]發現，光是 AI 建議的可得性，就瓦解了人們說「我不知道」的意願（兩項研究中分別為 0.06 對 0.36，以及 0.03 對 0.44），同時正確率下降、信心從約 30 升到 76。利害關係並沒有恢復懸置，儘管誘因透過鼓勵推翻而改善了正確率。第四項研究顯示，完全沒有任何諮詢也能產生這個效果——那是自動完成或搜尋摘要的模式，而不是聊天提示的模式。
 - **依賴與自主模式，只有在後果上才分得出來。** [[family-school-autonomy-support-genai-2026|Fan、Li 與 Zhang（2026）]]追蹤 589 名學生與初入職場者三個波次：依賴性卸載把核心思考交了出去，並與較低的內在動機相關；自主性卸載則不然，而兩者的當下表現看起來完全相同。

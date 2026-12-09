@@ -1,7 +1,7 @@
 ---
 title: 神经多样性
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 
 [[dabaghi-ai-dyslexia-education-review-2026|对AI用于阅读障碍的跨学科综述（Dabaghi、D'Urso与Sciarrone，2026）]]涵盖2018–2024年的72项研究，发现AI被用于检测、辅助支持与[[personalized-learning|个性化]]，这些脉络平行演进而非走向整合，且该领域更多由技术机会而非整合的教育理论驱动。其检测研究（[[sensor-and-gaze-analytics|EEG]]、眼动追踪、[[machine-learning|机器学习]]模型）对早期干预显示出诊断前景，但常需要专门设备与受控条件，这限制了在普通课堂中的使用。这是整条脉络持续未通过的那个实践检验：支持必须嵌入学生实际在修的课程。
 
+一项一手研究观察的是使用本身，而不是事后调查它。[[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff、Dommett 与 Compton（2027）]]让 24 名学生（12 名神经多样性、12 名神经典型）在 Microsoft Copilot 中概括资料，并对自己会话的回放做口头叙述。两组都做了概括、溯源、改写与核查，理由却不同。神经多样性参与者说出了自己的加工需求，用这个工具节省精力、应对执行功能要求，把它描述为学业工作的脚手架，其中一些人还把人机互动拟人化；而神经典型者的叙述则围绕速度与便利展开。
+
 ## 课堂中的自闭症与ADHD
 
 [[neurodivergent-computing-students|一项对24名神经多样性计算专业学生（自闭症和/或ADHD）与20名神经典型同龄人的调查]]，含四次深入访谈，发现对缺乏清晰结构或带有模糊期望的作业有显著不适 —— 而在协作[[active-learning|主动学习]]中适合神经典型学习者的同样结构，可能把神经多样性同龄人排除在外。作者将其呈现为初步的，且是首批把神经多样性声音置于[[cs-education|计算教育]]中心的研究之一 —— 这同时也是对证据之稀少的一种度量。
@@ -89,6 +91,8 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 - **该领域自己的综述者把它描述为技术驱动的，** 这意味着干预证据在设计指导最强之处恰恰薄弱。
 
 - **现在有了一项针对生成式 AI 使用的对照研究。**[[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji 等人（2026）]]调查了 477 名有与没有神经发育障碍的日本大学生与研究生，发现两组在每周使用、自评技能、感知益处或支持需求上没有显著差异。只有语音与图像交互在 DD 组略高，因此上文那个单组差距现在有了一个直接的对照。
+
+**教学立场本身可以成为设计目标。** 一项针对 21 名年轻成年人（其中 10 人有智力与发展障碍）的小型用户研究发现，神经多样性参与者把一个由大语言模型驱动的机器人当作可教的伙伴，给它的反馈与环境指引都多于神经典型参与者（[[jin-neurodivergent-teachers-llm-robot-2026|Jin 等（2026）]]）。该研究在模拟家居中进行，而非课堂，但它提示：面向神经多样性学习者的设计任务书里，应当包含能动性，而不只是任务支持。
 
 ## 关联
 

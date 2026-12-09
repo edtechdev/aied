@@ -1,7 +1,7 @@
 ---
 title: 通用学习设计
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [special education]
 confidence: high
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-11-20T09:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ UDL立足于一个洞见：学习者差异是常态而非例外。UDL不是设�
 
 [[generative-ai|生成式AI]]为UDL带来新机会与新风险。AI能个性化表征并提供替代路径，支持[[personalized-learning|个性化学习]]与可及性。但它也会编码偏见、假定主导的沟通风格，并在削弱学习者能动性时破坏参与原则。关于[[ai-misuse-learning-harm|AI 误用与学习损害]]与公平的[[research-methods-aied|研究]]表明，AI工具必须以包容原则设计，否则只会重演[[equity-in-ai-education|公平性]]的鸿沟。因此UDL既为AI如何部署提供指导，也为AI素养与评估如何在学习者差异上保持公平提供指导。
 
+**时机是一项可及性属性，而非交付细节。** 四位职前教师把 Gemini 智能体装到一台[[educational-robotics|Raspberry Pi 5 机器人]]上，用于与学习较慢的学生练习英语，发现节奏先于内容决定参与：回应太快，或追问立刻触发，都会终结这次交流。他们也是在给定的框架内实施 UDL，而非自行发明它——依据一份面向 UDL 的系统提示参考，其中涵盖简单词汇、简短回应、重复、鼓励性反馈与语音选项，这支持的是情境化的适配，而非独立的设计主张（[[lee-kim-vibe-coding-agents-educational-robot-2026|Lee 与 Kim，2026]]）。
+
 "以设计求公平"是把这一立场落地的一种具体方式。Wenzel、Geiger 与 Liening（2026）把他们在商业[[simulation|模拟]]游戏中面向AI [[conversational-ai|对话智能体]]的CAIS-GBL框架，建立在与通用学习设计对齐的明确**以设计求公平**路径上，推导出横跨认知、[[motivation|动机]]、[[affective-computing|情感]]与[[sociocultural-learning|社会文化]]参与的元需求。他们的设计原则与特性旨在应对学习者在优势、挑战与兴趣上的个体差异——这是把UDL原则具体应用于自适应、AI支持的[[game-based-learning|游戏化学习]]设计。
 一个工具可以服务全部三条 UDL 原则，却仍然收窄一位讲师所能决定的东西。[[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi（2026）]]正因此论证，把工具映射到一条 UDL 原则是必要的但不充分的，并提出在检查项中加入年度去专业化审计与供应商依赖登记。
 
@@ -73,7 +75,7 @@ UDL把"修补学习者"变为"修补设计"。对使用AI的教师与设计者�
 **参与——提供多种激发与维持动机的方式。**
 - 让学习者选择如何参与：问题导向、游戏化、讨论或自定进度的选项。
 - 用AI呈现相关性——个性化的例子、与真实世界的连接、或话题的选择权——而非单一的通用任务。
-- *示例：* 一门课程用AI生成与不同学习者兴趣（商业、健康、艺术）绑定的多样例题，让学生选择最能激励他们的语境。
+- *示例：* 一门课程用AI生成与不同学习者兴趣（商业、健康、艺术）绑定的多样[[worked-examples|例题]]，让学生选择最能激励他们的语境。
 
 **表征——以多种格式呈现信息。**
 - 把同一内容以文本、音频、视频与互动形式提供——AI能自动生成字幕、文字稿、摘要与不同阅读水平的替代解释。

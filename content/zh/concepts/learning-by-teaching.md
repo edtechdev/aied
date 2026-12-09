@@ -1,7 +1,7 @@
 ---
 title: 通过教学学习
 created: "2026-08-14T10:45:34-04:00"
-updated: "2026-11-18T03:14:54-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -81,6 +81,8 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 ## 为什么在 AI 教育中重要
 
 通过教学学习是对主流的"LLM 作为辅导者"模式的建设性、[[active-learning|主动学习]]式回应。辅导者给出答案（并带来[[cognitive-offloading|过度依赖]]的风险），而 LbT 设置让学生成为教师，迫使解释、发现空白、建构知识。这使 LbT 成为把[[generative-ai|生成式 AI]]从拐杖变成更深学习之工具的关键策略，并与[[desirable-difficulties|有益的困难]]、[[active-learning|主动学习]]以及[[constructivist|建构主义]][[pedagogy|教学法]]相联结。
+
+**被辅导者不必在屏幕上。** 一项小型用户研究发现，有智力与发展障碍（IDD）的神经多样性青年通过测试一只由 LLM 驱动的机器狗的能力、把指令拆成步骤、并指向环境中的线索来教导它；而神经典型的参与者大多直接下达目标指令（[[jin-neurodivergent-teachers-llm-robot-2026|Jin 等人，2026]]）。场景是模拟家庭而非教室，因此这一结果是对具身可教智能体的一个设计假设，而不是学习增益的证据。
 
 ## 把通过教学学习付诸实践
 

@@ -1,7 +1,7 @@
 ---
 title: 终结性评价
 created: "2026-08-19T17:30:00-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/summative-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **终结性评价（summative assessment）** — 用于在一个单元、课程或项目结束时评价并认证学习者学到了什么的评价，相对于在教学过程中支持学习的[[formative-assessment|形成性评价]]。终结性评价通常采取高风险考试的形式——笔试、口试、监考式或闭卷——用以给分、把关进阶并认证能力。在 AI 时代，终结性评价已成为[[academic-integrity|学术诚信]]与效度的核心战场：[[generative-ai|生成式 AI]]能抬高未监考或居家任务上的表现，使终结性形式的选择——以及它如何抵抗 AI 替代——成为枢纽性的设计决策。
+> **终结性评价（summative assessment）** — 用于在一个单元、课程或项目结束时评价并认证学习者学到了什么的评价，相对于在教学过程中支持学习的[[formative-assessment|形成性评价]]。终结性评价通常采取高风险考试的形式——笔试、口试、监考式或闭卷——用以给分、把关进阶并认证能力。在 AI 时代，终结性评价已成为学术诚信与效度的核心战场：[[generative-ai|生成式 AI]]能抬高未监考或居家任务上的表现，使终结性形式的选择——以及它如何抵抗 AI 替代——成为枢纽性的设计决策。
 
 ## 值得思考的问题
 
@@ -46,7 +46,7 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 
 终结性评价的功能与形成性评价根本不同：它测量并认证成就，而不是指引下一步。它包括单元末测试、期末考试、标准化与高风险测试（如入学考试）、口头答辩和累积性表现评价。因为终结性结果带有真实后果（分数、进阶、证书、大学录取），它们在 AI 时代面临特殊压力——既作为自动评分的*对象*，又作为学生可能试图用生成式 AI 钻空子的*脆弱*测量。
 
-## AI 时代的利害：效度与诚信
+## AI 时代的利害：效度与[[academic-integrity|诚信]]
 
 本知识库的研究记录了生成式 AI 如何从根本上朝两个方向重塑了终结性评价的图景：AI 被用来大规模**给**考试**评分**，而 AI 也可能被学生用来**逃避**对其自身学习的考试式测量。
 
@@ -63,10 +63,16 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 
 本知识库的一个关键主题是**终结性形式决定抗 AI 性**——任务越要求现场的、面对面的、被逐一追问的表现，学生就越难用 AI 替代自己的学习。
 
+可传播性是答案的属性，而不是题目难度的属性。一个模型能独自答出的题目，对查阅它的那名学生是个问题；而一个答案可以被贴到班级频道里的题目，对每一名注册的学生都是问题，因为流通的是答案而不是模型，这使一名学生的捷径变成全班的[[academic-integrity|诚信]]问题。Wood 论证说，一两名参与者在课程[[social-norms-ai-use|聊天服务器]]里发帖，就足以设定一个班级的天花板，而那个免费模型已经把他的 PHIL 007 题目做到了 C- 到 C+（[[wood-genai-online-summative-assessment-discord-2025|Wood，2025]]）。
+
+闭卷考试把助手从考场上移走，而不是从备考中移走。在一门三年级免疫学课程中，一个队列被鼓励在占最终成绩 20% 的闭卷考试之前，用 Copilot 做结构化的复习题；测验二的均值在无此鼓励时为 20 分中的 14.31，有此鼓励时为 14.60，差异不显著。由于桌面上没有任何助手可用，这一比较关乎复习而非替代，而分数认证的是该场考试中无辅助的表现，并未显示其背后的学习是如何产生的（[[assessment-validity|效度]]）（[[zhang-closed-book-test-preparation-genai-2026|Zhang 等人，2026]]）。
+
 抗 AI 的形式守住的是分数，而不是重新思考分数本身：监考考试与口试稳定既有的价值与实践，因此改革止步于成绩单，而非止于分数所代表的东西（[[nieminen-grading-assessment-reform-2026|Nieminen 等（2026）]]）。
 
 - **[[oral-assessment|口试]]与口头评价。**[[fenton-oral-exams-ai-authentic-assessment-2025|Fenton（2025）]]论证口试是一种低技术、天生抗 AI 的终结性形式：它实时的、互动式的对话测试理解、[[critical-thinking|批判性思维]]和推理而非记忆，阻止学生用 AI 生成并背诵答案，并呼应专业实践。[[socratic-tests-conversational-assessment|苏格拉底式测验]]和[[code-review-genai-cs1|代码评审访谈]]把它延伸到动态、对话式和访谈式的终结性评价。
 - **闭卷、监考、无辅助的测量。**[[generative-ai-reduced-study-time-math|证据]]和[[stromberg-generative-ai-learning-penalty-secondary-2026|大规模现场数据]]显示，在学生使用 AI 时，监考的闭卷考试——而非被抬高的作业或居家作业——才是真实学习的可靠信号。[[responsible-assessment-ai-era-stanford-2026|负责任评价]]框架把这些无辅助测量嵌入以效度驱动的重新设计之中。考试留在线上时，[[remote-proctoring|远程监考]]接替这一角色，而本语料库对自动监考的两篇综述发现了隐私和[[bias-mitigation|公平]]关切与检测收益并存（[[automated-online-exam-proctoring-decade-review-2026|Malhotra and Chhabra (2026)]]、[[academic-dishonesty-automated-proctoring-ai-2026|Malhotra and Chhabra (2026)]]）。
+- 对话式考官也被尝试用于终结性角色，而运行它并不等于检验它。运行练习对话的那个扎根于课程的机器人，参加了一场十五题的模拟考试，题目从评分规则中抽取并移除了考试题，仅由六名学生在正式考试之后参加，不产生任何后果，且无论表现如何都支付 50 欧元代金券。该场次的人工评分与考试的相关为 ρ = −0.14——一个六例的零结果，无法与任一方向的中等关联区分开。那是零利害下的可行性与等级一致性，而不是正式记录的分数（[[shingjergji-automatic-conversational-assessment-2026|Shingjergji 等人，2026]]）。
+
 - **把一个脆弱任务与一个确认性孪生任务配对。**[[roe-assessment-twins-2026|Roe、Perkins 与 Giray（2026）]]保留一个 GenAI 脆弱的任务以保其学习价值，但给它配上一个评价同样结果的第二个任务，通过确认阈值或权重使分数相互依赖，让孪生任务为结果作认证。
 
 ## 高风险与标准化的终结性评价
@@ -84,7 +90,7 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 - **自动评分需要心理测量上的审视：**用 LLM 给高风险考试评分，需要评价其信度、公平和效度，而不只是准确率。
 - 评分误差还依分数段而不同：在 32 份公共卫生考试提交中，LLM 避开了量尺两端——快速模式下没有出现 E 或 F——而最好的模型在 50.0% 的提交上与人工分数完全一致，在 90.6% 上落在 ±1 个等级内（[[llm-grading-assistants-public-health-2026|Brevik 等（2026）]]）。
 - **AI 也能生成考试：**AI 辅助的考试与任务生成是一个新兴的终结性设计应用，本身也需要质量评价。
-- **重新考虑给分的目的，而不只是形式。**[[mesny-innovative-assessment-grading-management-2026|Mesny、Roberge-Maltais 与 Galy（2026）]]批评传统的、常模参照的终结性给分，认为它鼓励肤浅、碎片化的学习，给学生很少的控制与透明，损害内在[[motivation|动机]]，助长压力和[[well-being|焦虑]]，并延续不平等，同时在很大程度上只评价记忆而非真实世界应用。他们把重评、[[mastery-learning|标准本位给分]]和不给分，定位为可以软化终结性主导实践的、聚焦给分的创新，同时承认这些在[[business-education|管理教育]]中仍属边缘，因为存在规范性障碍——按曲线给分、外部信号（排名、实习、认证）和学生的工具性心态——并建议在机构支持下逐步试验。
+- **重新考虑给分的目的，而不只是形式。**[[mesny-innovative-assessment-grading-management-2026|Mesny、Roberge-Maltais 与 Galy（2026）]]批评传统的、常模参照的终结性给分，认为它鼓励肤浅、碎片化的学习，给学生很少的控制与透明，损害内在[[motivation|动机]]，助长压力和[[well-being|焦虑]]，并延续不平等，同时在很大程度上只评价记忆而非真实世界应用。他们把重评、[[mastery-learning|标准本位给分]]和不给分，定位为可以软化终结性主导实践的、聚焦给分的创新，同时承认这些在[[business-education|管理教育]]中仍属边缘，因为存在规范性障碍——按曲线给分、外部信号（排名、实习、认证）和学生的工具性[[mindset|心态]]——并建议在机构支持下逐步试验。
 
 ## 常见误解
 

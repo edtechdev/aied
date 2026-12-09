@@ -1,7 +1,7 @@
 ---
 title: 学习者身份
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -44,6 +44,8 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 
 分数既是符号也是一种关系：学生通过它们来看待自己，因此一项让成绩单保持原样的改革，也让这一关系保持原样（[[nieminen-grading-assessment-reform-2026|Nieminen 等（2026）]]）。
 
+身份也可以从机构一侧受到威胁，而完全不涉及谁写了这份工作的问题。在一所英国大学的十五次访谈研究中，参与者把[[educational-policy-ai|含糊的 AI 规则]]描述为贬低了学位本身：一张证明高分的纸，并不说明持有者是否做了那份工作。作者把这种损失读作学位凭据本应授予的身份，而非一桩程序性的不满。"学位贬值"被编码了 7 次。这一威胁经由被承认而非作者身份起作用：学习者的努力完好无损，而机构为据此主张所提供的担保却在变薄——这与上文的能力悖论是另一种失败（[[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde 等，2026]]）。
+
 ## 为什么身份对 AI 教育很重要
 
 身份是一个动机和发展性构念，不同于（但关联于）相关的能力和信念。[[self-efficacy|自我效能]]关乎*我能做到吗？*，身份关乎*我是谁 —— 以及正在成为谁？*它经由参与、被承认和作者身份构建 —— 经由在一个领域中看见自己，并且这种自我看法得到确认。AI 重塑了身份形成的条件，因为它改变了*谁做工作*、*什么算得上自己的贡献*，以及*学习者是否感到被认可为自己学习的作者*。这使身份成为一个一阶的设计关切，而不是边缘的"软"因素。
@@ -57,6 +59,7 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 ## 研究中的身份
 
 - **创造身份：** **[[t2i-competence-paradox-2026|T2I 能力悖论]]**捕捉了易用性如何侵蚀艺术与设计学生的基于技艺的身份。
+- **科学身份是领域特定的——而且工具本身可以成为承认者。** 一项对 19 项 AI 聊天机器人在[[science-education|科学教育]]中应用的实证研究的系统综述发现，多数设计针对学生对科学的兴趣，而该领域精炼后的科学身份模型还加入了学科性的认识情感、科学实践中的能力，以及被同伴与聊天机器人承认为"科学人"。所综述的研究中没有一项训练聊天机器人以这种方式承认学生，尽管承认正是使该工具成为身份形成参与者、而不只是内容来源的那个成分（[[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung，2026]]）。
 - **感知的作者身份可以与实际原创性脱钩。** 用 AI 建网站的设计学生把自己作品的作者身份评得很高（67/100，满意度 6.4/7，感知质量 6.1/7），然而这些评分与任何可测的东西都不相关：他们的设计比不用 AI 时更同质，且感知作者身份与测量的原创性的相关性仅为 r ≤ +0.13（[[vibe-coding-design-diversity-2026|Boussioux 等，2026]]）。
 - **职业身份：** 多项研究处理 AI 对**职业身份**的影响 —— 例如，**[[lodge-adaptive-capabilities-genai-future-2026|Lodge 等（2026）]]**主张，毕业生需要*自适应能力*（[[ai-literacy|AI 素养]]、[[distributed-cognition|分布式认知]]、[[metacognition|元认知]]），正是为了在 AI 融入的未来中维持一个可行的职业身份，而不是被他们的工具定义 —— 或被其排除。生成式人工智能的判断也可以依时间情境以及作者身份而分裂：受访者认为人工智能用于学习是不恰当的，却在未来职业工作中合法或可预期 —— “As a student I must learn, as a professional I must produce”（[[sun-governing-genai-policy-cross-national-2026|Sun 等（2026）]]）。
 - **后人类与混合身份：** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed（2026）]]**构想**后人类学习者**，其认知真正地混合并分布于[[biology-education|生物]]与人工系统之间 —— 在认知 AI 时代对身份形成本身的重构。

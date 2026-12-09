@@ -1,7 +1,7 @@
 ---
 title: 面向学生的 AI 使用框架
 created: "2026-08-19T08:05:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-18T16:50:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -70,6 +70,8 @@ connected_podcasts: [say-why-framing-ai-use]
 
 知识库中最直接的框架杠杆，是逐任务提供边界背后的*理由*，其写法如同对学生讲话（"你将……""我们将……"）。[[mccorkle-aligned-genai-course-policy-2025|McCorkle（2025）]]的设计案例记录了机制：在办公时间对话揭示读过禁令的学生并不相信它适用于自己之后，她重建了政策，使每一项允许或不允许的 GenAI 使用都由其所保护的特定 [[assessment|评估]]来辩护——例如，GenAI 帮助完成学习目标是不允许的，因为"我正在评估你撰写具体、可测且程度恰当的学习目标的能力"——并在教学大纲与作业说明中的即时提醒两处传达该理由。以理由框定是一项 [[equity-in-ai-education|公平性]]举措，其说服性不遑多让：它假设更少的关于作者身份、原创性与归属的共同背景知识，并把政策变成对话而非裁决（[[academic-integrity|学术诚信]]）。
 
+学生把先例当作规则。在一所大学的七次访谈与 331 条自由文本评论中，具有约束力的规则被描述为院系的规则与任课教师个人的规则，而[[educational-policy-ai|大学层面的指引]]只是背景；作者把参与者对其内容的把握描述为表面化的：许多人只是略读或想当然，还有几个人把生成式 AI 规则与一般性的诚信规则混为一谈。真正起作用的问题变成了"这里允许吗"，而答案来自评分者此前已经接受过什么；学生要的是案例而不是条文——"他们需要例子，好让学生知道。好吧。比如什么算公平、什么不算？"因此，每次作业配上一份[[worked-examples|示例]]，才真正承载这套框架（[[hands-ai-or-nay-student-benefits-limitations-2026|Hands 等，2026]]）。
+
 ### 把焦虑与不确定性重新框定为评价性胜任力
 
 一项对学术 [[writing-education|写作]]的 [[mixed-methods-research|混合方法]]研究发现，[[anxiety-and-stress|AI 焦虑]]不只是一项障碍：担忧准确性与抄袭的学生*更可能*核验、交叉检查并修订 AI 产出，而非不加批判地接受。该研究把 [[ai-literacy|AI 素养]]框定为更少是接受、更多是**监管胜任力**——质疑产出、选择性修订并维持作者责任的能力。([[ai-anxiety-strategic-regulation-writing-2026|Kim, 2026]]) 面向学生的 AI 使用框架意味着把有成效的焦虑导入评价，而非压抑它。
@@ -77,6 +79,10 @@ connected_podcasts: [say-why-framing-ai-use]
 ### 用有针对性的信息塑造特定行为
 
 小型、设计良好的信息可以改变行为。一则关于 ChatGPT 易错性的**接种信息（inoculation message）**提高了学生核验 AI 提供信息的意图及其实际核验行为。([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) 同样，仅仅警告学生 AI 的易错性，就提高了 [[help-seeking|求助行为]]在 [[intelligent-tutoring|智能导师系统]]中的出现——一种*校准的谨慎*框架，而非一概的怀疑。([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) 这些指向一个一般原则：诚实地框定工具的局限，学生便会相应地校准行为，而非要么过度信任要么拒绝。
+
+一句两句话的提醒，就足以改变学生问什么，而且这种改变比课程更持久。在一项为期一学期、涉及 1,024 名一年级编程学生的随机试验中，仅仅读到"生成式 AI 应当充当导师而非答案来源"这一说明——没有练习、反馈或强化环节——就使以学习为导向的提示在即时测量中提高了 8 个百分点，并在六周后的期末考试中也提高了 6 个百分点。增益恰好落在该信息点名的那些成分上：护栏上升了 21.7 个百分点，辅导协议上升了 22.3 个百分点，而其余四个成分几乎没有变化（[[xiao-brief-instruction-prompting-skills-2026|Xiao 等，2026]]）。
+
+这项研究也为该主张划定了边界。显式教授那六个成分带来了 39 到 51 个百分点的增益，而四种条件在期末考试成绩上并无差异，因此一条框架信息只是学生如何向工具提问的持久下限，而不是通往成绩提升的途径。它改变的是默认的理解方式——把工具当作答案来源还是当作导师——这也是该信息的最小版本依然有效的原因。
 
 ### 确保认同与采用，而不仅是可及性
 
@@ -100,6 +106,7 @@ connected_podcasts: [say-why-framing-ai-use]
 - **使用诚实的、有针对性的信息**（如接种信息与易错性警告），建立校准的谨慎，而非一概的信任或不信任。
 - **把工具按学习阶段排序。** 那份 30 位专家共识报告的核心实践主张是一个顺序：先不用 GenAI 获取想法，再用它强化与巩固已学内容，然后在新情境中应用这些想法时优先自己的思考（[[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou、Greene 与 Nixon 等，2026]]）。它对学生的建议更直白：短期表现增益会绕过长期成功所需的学习。
 - **推销目的。** 把 AI 使用与持久学习和学习者 [[agency|能动性]]联系起来，并把信息与把意图转化为采用的支持配对。
+- **把顺序本身当作框架。** 把授权放在一份 16 步指南的第 1 步，就把 AI 使用框定为学生在开始之前先请求许可的事，而不是在提交时才做出的[[ai-use-disclosure|披露]]；而在同一份六节文档中把每一项机会与它的风险配对，使任何一份清单都不至于变成信息本身。这个顺序是从学习者的困惑中修订出来的，而非一次写就：报告"不确定需要核查多少产出"的一分钟小论文催生了核查与伦理考量这两步，而 22 位会议参会者希望有可以在任务中途快速查阅的东西，催生了一张浓缩第 1–8 步与第 9–16 步的信息图（[[khan-student-guide-responsible-genai-2026|Khan 等，2026]]）。
 
 ## 常见误解
 

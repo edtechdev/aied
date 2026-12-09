@@ -1,7 +1,7 @@
 ---
 title: 不同学习者群体间的差异效应
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-25T09:35:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 **平均可以改善，而分布同时分裂。**[[li-visual-ai-equity-tension-2026|Li 等人（2026）]]发现，一个结构化视觉 AI 辅导系统在可用性与被感知有效性上的评分高于文本聊天机器人，然而同一批数据也显示，先前聊天机器人使用体验不佳的学习者、以及在平板或手机上而非笔记本电脑上工作的学习者给出了更低的评分。
 
+学习者群体差距的大小，取决于所测量的是哪一个参与维度。从 412 名学生中提取出的三个潜在人格画像在认知、行为与情感[[student-engagement|参与]]上的排序完全相同，但极值之间的距离在行为上最宽（标准化均值 −1.32 至 0.39，整体 χ² = 211.70），在认知上最窄（−0.91 至 0.29，χ² = 75.99）。因此，一个亚组对比究竟显得大还是中等，取决于所选用的测量工具；这既使对参与作了不同操作化的研究之间的差距大小无法相互比较，也使维度本身成为主张的一部分，而不是分析中的一处细节（[[xia-personality-profiles-ai-engagement-2026|Xia 等，2026]]）。
+
 **人口统计属性通常是模拟的。** 真实学习者的人口统计信息很少被附加到模型输入上，因此审计改用人设。[[demographic-signals-llm-student-assessment-2026|Rooein、Benedetto 与 Hovy（2026）]]在三个教育任务上、在模型默认、显式人设与隐式历史三种条件下运行了六个指令微调模型——共 192,480 次推理调用——发现显式人设与*隐式*对话历史都会改变模型行为。他们的区分值得保留：意识到学习者差异可能是可取的（为学习者的第一语言调整反馈），而当同样的敏感性改变了对相同作业的判断时，它就是一种伤害。
 
 **真实学习者的审计确实存在，而且能支撑交叉性主张。**[[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar 等人（2026）]]分析了来自 8,549 名学生两年的 MATHia 日志，发现了模拟人设审计无法提供的证据：2021–2022 年女生内部出现 .1007 的新兴读者基准率差距，2022–2023 年西班牙裔学生内部的差异达到 .0926，而在非新兴读者中 12 项种族×阅读组统计量有 8 项显著，新兴读者中仅 1 项显著。
@@ -105,6 +107,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 一学期的低利害 AI 素养活动，能以不同方式改变不同群体的信心。[[petricini-ai-literacy-communication-equity-2026|Petricini 与 Cruz（2026）]]在一门异步公开演讲课程的第 2 至 11 周嵌入十项活动，分析了 200 名选课学生中 133 份可用回答；感知胜任力总体下降，从 1–7 量表上的 5.63 降到 5.12，且下降并不均匀。自我认同为女性的学生在两项胜任力条目上出现显著的前后下降，自我认同为男性的学生在一项上下降、在对课程价值的评价上上升，且他们在后测中对自己使用课程中任何新工具的评价更高（p = .02）。同一项干预让自我认同为白人的学生在全部三项压力与紧张条目上显著下降，包括对表现的担忧从 2.67 降到 1.90，而其他种族、族裔或文化身份的学生在这些条目上均无显著变化。
 
+- **反馈定位的是写作者，而不只是文本。** 一项对 250,368 个反馈片段对所做的片段级审计发现，女性画像从 GPT-4o-mini 得到更多任务层面的评判、更少过程层面的指导；这一偏移在整篇回应的分数中不可见，而在反馈模块保持不变时发生了反转（[[gender-agentic-writer-llm-feedback-2026|Du 与 Cukurova，2026]]）。
+
 ## 种族、族裔与少数群体学生
 
 这条线索按文章数量很少，但在机制上很强，因为证据涉及的是 AI 在获得人口统计属性*之后*对它做了什么。
@@ -120,12 +124,15 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 - **地理可能是约束性因素。** [[arc-hubs-k12-ai-robotics-rural-2026|ARC 的记述]]关于[[k-12]]机器人与 AI 教育的报告指出，农村 FIRST LEGO League 参与率在 2020 远程赛季下降且再未恢复，而城市参与率逐步回升，并指出持续性的本地技术指导——而非器材或[[curriculum-design|课程]]——才是那个按地理分布不均的约束。
 - **成人学习者是独立的设计案例，** 由[[adult-learning|成人学习]]及知识库的成人教育工作覆盖，而非由 K-12 研究覆盖。
 - **获取仍然制约其他一切：** 见[[digital-divide|数字鸿沟]]，以及[[access-not-enough-ai-tutoring-2026|仅有 AI 辅导的获取是不够的]]——还需要[[pedagogy|教学法]]整合这一发现。
+- 学段是本页地图尚未承载的一条差异轴。生成式 AI 写作研究中的大学样本普遍报告增益，而香港一项为期两个月、100 名中一学生的试验发现：一个与学段对齐的聊天机器人整体上与对照组持平，在第一篇作文上则落后于一个以范例与小组合作取代该机器人的过程教学对照组（15.93 对 16.23，13.87 对 16.61）。作者把这一对比读作[[self-regulated-learning|自我调节学习]]与工具使用上的成熟度，这使学段成为关于调节能力的假设——可以按学习者逐一检验，而不是一个预测某个学生结果的人口统计类别（[[lau-genai-secondary-writing-cognitive-processes-2026|Lau 等，2026]]）。
 
 ## 学科背景
 
 学科背景是这条群体—群体地图尚未承载的一条差异轴：同一工具的收益可能在不同学科间而非在不同学生人口统计群体间分布不均。
 
-- **一个工具可能激发一个学科而挫伤另一个。** 在一项为期两周、130 名跨学科团队本科生的准实验中，[[generative-ai|ChatGPT]]提升了 STEM 学生的身体性[[student-engagement|参与]]，却降低了非 STEM 学生的参与（Q = 9.87，p < .05），且未使用 ChatGPT 撰写的笔记在学科观点的多样性与整合度上得分更高（[[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu 等（2026）]]）。
+- **一个工具可能激发一个学科而挫伤另一个。** 在一项为期两周、130 名跨学科团队[[undergraduate-education|本科生]]的准实验中，[[generative-ai|ChatGPT]]提升了 STEM 学生的身体性[[student-engagement|参与]]，却降低了非 STEM 学生的参与（Q = 9.87，p < .05），且未使用 ChatGPT 撰写的笔记在学科观点的多样性与整合度上得分更高（[[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu 等（2026）]]）。
+
+- **是学术轨道，不是能力。** 在一个 1,025 名[[secondary-education|中等教育]]学生的三轨样本中，从 AI 态度到感知胜任力的路径在社会科学中最强（β = 0.611，95% CI 0.518 至 0.697，R² = 0.374），在技术中最弱（β = 0.463，95% CI 0.358 至 0.644，R² = 0.214）。普通科学居于两者之间（β = 0.488，95% CI 0.410 至 0.564，R² = 0.238）。只有社会科学与普通科学之间的差距显著（0.123，p = 0.041）；作者把这个排序读作课程接触的差异，而非能力的差异（[[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana 等（2027）]]）。
 
 ## 证据缺失之处
 

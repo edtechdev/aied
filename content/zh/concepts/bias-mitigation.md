@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: 偏见缓解
 created: "2026-07-14T10:44:35-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -12,7 +12,7 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [ai-bias-fairness-education]
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-27T01:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -94,6 +94,7 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 - **全管线审计：** [[antiskillbench-persona-skills-privacy-2026|人格—技能审计]] 以及家长式过滤器这类系统审计，显示了在部署前跨身份条件审计模型的价值。
 - **在分析可规模化之处，公平性测量大体缺失。** 一项对 421 项把自然语言处理应用于教学学生评估的研究的 PRISMA-ScR 范围综述发现，只有 8 项研究（1.9%）使用了形式化的公平性指标，18 项涉及机构使用风险，而研究局限出现在 70.5%、隐私保护出现在 42.3%；作者把这种并存读作 [[llm|大语言模型]] 采用拓宽了技术 repertoire 而验证与负责任使用报告未同比例增长（[[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva（2026）]]）。
 - **组规模不是弱势的代理：** 六种事后公平性方法中有两种把修正导向了本已占优的群体，因为它们用组规模来定义弱势；按观察到的差距重新指派弱势使一种方法改变了方向，却让另一种方法的零预测依旧翻转 —— 这是对事后缓解所能宣称之限度的限制（[[fairness-theatre-early-warning-systems-2026|McConvey 等人（2026）]]）。
+- **提示词中立并不能消除图像生成中的刻板印象，只是把它挪了位置。** 在一场研究生媒体研讨课上，学生写的提示词里没有任何性别信息，而一句泛泛的「一位正在授课的教授」在三轮生成中都返回了穿西装的白人男教授，女性要到第四、第五轮才出现。空着的类别是从训练分布填进来的，而不是从措辞里填进来的。点名主题反而改变了画面：加上「论女性主义」之后，学者换成了一张口号海报。中立的提示是针对[[generative-ai|模型先验]]的诊断工具，而不是修正它的办法（[[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu，2026]]）。
 
 [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch 等人（2026）]]在两个预测数据集上比较了重加权与对抗式去偏，发现两者都不占优：对抗训练提高了 ASSISTments 上的准确率，却同时扩大了两种差距度量，而在 OULAD 中这一模式反转。
 

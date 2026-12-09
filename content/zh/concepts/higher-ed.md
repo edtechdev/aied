@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, teacherserver]
 title: 高等教育
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, educational-development]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
 confidence: high
 translation_of: concepts/higher-ed
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-06T01:14:29-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -37,7 +37,7 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **高等教育**——把人工智能整合进大学的[[teacher-role|教学]]、学习、评估与[[administrator|行政]]。高等教育是本领域文献中被研究得最多的情境，有 100 多项研究考察AI如何改变大学层级的教学、[[educational-policy-ai|机构政策]]与[[student-experience|学生体验]]。AI在高等教育中既是 [[ai-education|AIED]] [[research-methods-aied|研究]]的主导场景，也是其张力最显眼之处——一端是 [[generative-ai|生成式 AI]] 承诺的可扩展[[personalized-learning|个性化]]，另一端是它对[[academic-integrity|诚信]]、[[cognitive-offloading|学习]]、[[privacy|隐私]]与[[equity-in-ai-education|公平]]的风险。它既涵盖本科也涵盖研究生学习，包括[[medical-education|医学]]与[[business-education|商业]]等专业项目。
+> **高等教育**——把人工智能整合进大学的[[teacher-role|教学]]、学习、评估与[[administrator|行政]]。高等教育是本领域文献中被研究得最多的情境，有 100 多项研究考察AI如何改变大学层级的教学、[[educational-policy-ai|机构政策]]与[[student-experience|学生体验]]。AI在高等教育中既是 [[ai-education|AIED]] [[research-methods-aied|研究]]的主导场景，也是其张力最显眼之处——一端是 [[generative-ai|生成式 AI]] 承诺的可扩展[[personalized-learning|个性化]]，另一端是它对[[academic-integrity|诚信]]、[[cognitive-offloading|学习]]、[[privacy|隐私]]与[[equity-in-ai-education|公平]]的风险。它既涵盖本科也涵盖研究生学习，包括专业项目，如[[medical-education|医学]]与[[business-education|商业]]。
 
 ## 值得思考的问题
 
@@ -54,11 +54,15 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 
 ### 机构转型
 
+Bryant（2026）论证，大学的[[trust|信任]]危机早于生成式 AI：竞争、生产力与市场力量成为机构价值的主要驱动力，使学位成为一种交易，而 2023 年以来的 AI 放大了它并未制造的一场正当性问题。他以洪堡在 Bildung（判断力的内在养成）与 Wissenschaft（对知识的集体追求）之间的张力来解读这一机构，随后又添上三重仍在起作用的张力——研究与教学、交易性与转化性、教职员与学生。由于这种平衡是机构存在的理由，而不是一个有待解决的缺陷，它可以充当一种诊断：评估一项 AI 决策，要看它对养成做了什么，而不只是看它自动化了什么（[[bryant-university-of-trust-generative-distrust-2026|Bryant, 2026]]）。
+
 [[institutional-change-framework-ai|机构变革框架]]分析大学如何适应AI——不仅在课堂层面，而且跨越政策、治理与组织结构。[[sangwa-epiq-ai-faculty-readiness-2026|EPIQ-AI框架]]把教师准备度重新框定为一个涉及认识论、教学法、机构与质量领域的社会技术对齐挑战。[[universities-ai-era-rethinking|AI时代对大学的再思考]]考察当前机构模型能否容纳AI驱动的教育。采纳并不均匀：[[alrahmi-org-drivers-ai-adoption-he-2026|组织驱动力研究]]识别出什么使机构 uptake 成为可能或受阻，而 [[ai-uk-higher-education-policy-2026|国家政策分析]]展示系统性情境如何塑造大学的回应。一份具体的机构蓝图来自 [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]]，他记录了岭南大学把自己重新定位为"数字时代的研究型博雅大学"，要求所有本科生修读GenAI素养，并把数字素养嵌入共同核心，同时发展一个凸显[[ethics|伦理]]推理与批判性判断的人在回路模型——论证面向教育的AI转向是一场智识转型而非以技术为中心的增强。对 22 项高等教育AI整合干预的宏观层面映射（[[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al., 2026]]）强化了转型仍更多是愿景而非现实这一点：按 [[samr-model|SAMR模型]]分级，多数干预停留在替代或增强，整合集中在[[medical-education|医学]]、工程与 [[cs-education|计算机科学]]，[[humanities-education|人文]]几乎缺席，证据偏向北美与亚洲，[[global-south|全球南方]]的代表极少。
 
 一个全球比较指数测量了话语—结构落差。[[chan-ai-institutionalization-index-global-universities-2026|Chan (2026)]] 对照一个 20 项指标的AI制度化指数，为 2026 年泰晤士高等教育排名前 100 的全部大学的官方网站做了编码。象征层饱和而结构层稀薄：100% 有AI工作组和一个硕士AI学位，但仅 12% 有高管AI领导层，5% 要求本科生修AI导论课，0% 发布AI无障碍政策，尽管 93% 部署了AI校园服务。
 
 制度化也被证明与声望无关（秩相关 r ≈ 0.04），且存在显著的区域差异（ANOVA F = 5.86，p < .001；北美 M = 0.63 对欧洲 0.51、亚洲 0.50），以及一个六模型类型学，其中只有一小部分多为大型的美国公立大学达到"深度制度化"。作者把该指数标记为第一代、未经验证、仅基于网站的、精英前 100 的度量——一张比较地图而非记分卡。
+
+政策指引是分散的，而非课程化的。Aslam（2026）对 22 份来源的综述发现，美国排名前 100 的大学中没有任何一所设有全面禁令，而前 50 名中 94% 的指引面向教师，因此学生的 AI 素养取决于他们修了哪些课（[[aslam-ai-literacy-frameworks-university-curricula-2026|Aslam, 2026]]）。
 
 一个机构已经把哪些形式的GenAI使用正当化，这本身是可测量的。[[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn and Rehm (2026)]] 按认识论工作在学生与系统之间如何分布，对 102 项经验性高等教育研究做了分类，发现助手（Assistant，42.16%）与使能者（Enabler，42.16%）应用占主导，而生成者、再想象者与综合者合计不到语料的五分之一——这不是因为模型做不到其余的，而是因为边缘形式以大学个人能力逻辑尚未承认的方式分配作者身份。按他们的说法，高等教育中GenAI的约束性因素是机构正当性而非技术能力，这把问题径直放进与 [[academic-integrity|诚信]] 与 [[assessment|评估]] 改革相同的政策与评估再设计领域。
 
@@ -76,7 +80,7 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 
 在课堂之外，AI经由机构本身触达学生——咨询、外展、转介与稀缺支持的分配——这由 [[student-support-and-success|学生支持与成功]] 作为独立的一组证据收集起来。它对规模的核心告诫来自一项为期四年的随机评估（N = 8,708）：注册提醒把一个截止日期推移了 34 个百分点，而毕业、学分与GPA完全没动。
 
-### 研究生与专业教育
+### 研究生与[[professions-education|专业教育]]
 
 本知识库严重偏向本科学习，并把研究生与专业预备置于 [[discipline-specific-aied|学科特定]]页面之内（[[medical-education|医学与健康专业教育]]、[[business-education|商业教育]]、[[teacher-education|教师教育]]），而非作为一条独立的研究生线索。尽管如此，两条线索特别关系到硕士、博士与专业学生：研究训练与专业学位项目。
 

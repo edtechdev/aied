@@ -2,7 +2,7 @@
 connected_resources: [student-guide-to-ai]
 title: 元认知
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/metacognition
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 元认知与[[reflection|反思]]不是同一个构念，而两者常被混为一谈。监控是学习者对自己状态作出的判断，它可以在完全没有记录的情况下发生。反思是对一次已完成的尝试所做的、有记录的刻意检视，它产出的是一份可被审阅或评估的文本。在涉及人工智能时，把两者分开尤其重要：监控判断难以移交，而反思制品可以由模型产出。
 
 学习者实际上如何围绕人工智能部署元认知，受不止于工具本身的因素塑造：[[cui-motivation-roles-metacognitive-genai-2026|Cui 等人]]发现，学生的动机与他们所采纳的互动角色塑造了他们对[[generative-ai|GenAI]]的元认知[[student-engagement|参与]] — 这意味着人工智能的使用是否在元认知上丰富，既取决于学习者的姿态，也取决于技术。[[miles-prompt-literacy-human-centered-genai-framework-2026|Miles、Haber-Curran 与 Arar（2026）]]把[[student-ai-interaction|人工智能互动]]本身作为那种反思的对象加入进来：他们的[[prompt-engineering|提示素养]]循环的最后一步要求学习者检视这个过程揭示了提示如何运作、以及什么假设塑造了回答，并把反思与修订确立为作者身份与批判判断得以发展的阶段。
+
+动机区分的是高阶编码出现的频率，而不是它们如何连接：在来自 24 名本科生的 120 份 GenAI 日志中，评价与精细化占内在动机消息的 25.2%，而外在动机消息中为 9.4%，同时共现网络并未按动机分离（ENA1 U = 1740.00，p = 0.26）。角色则分离了，而且是分类性的——替代工具组的日志中完全没有评价或精细化，协作者组的日志把 82.4% 的消息放在监控、评价与精细化上。数出评价性消息，与把监控链接到评价，是两种不同的成就（[[cui-motivation-roles-metacognitive-genai-2026|Cui 等人（2026）]]）。
 
 当协调的落点从教师转向学习者时，元认知扮演了一个更根本的角色。[[dang-human-ai-collaboration-competency-2026|Dang、Hong、Doyle 与 Nguyen（2026）]]在他们的[[human-ai-collaboration|人机协同能力（HACC）]]框架中论证，一旦行动者是学习者，[[tpack|TPACK]] 分配给教学法的整合工作就转移给学习者自身的元认知 — 即那种使学生能引导协同、[[trust-calibration|校准]]他们对[[generative-ai|人工智能]]的依赖、并始终是自己学习的主人的能力。他们把元认知能力当作[[agency|学习者自主性]]得以施行的机制，刻意不把自主性列为独立成分，而是把它读作协调领域、人工智能与元认知能力时涌现的品质。他们对 24 名[[higher-ed|高等教育]]教育者访谈的[[network-analysis|认知网络分析]]发现，元认知言谈随角色层级上升 — 资深教育者把它与领域、人工智能及与人工智能的学习联系起来 — 作者把这解读为：承担更广泛课程责任的教育者把学生持续的困难看作调节性的而非技术性的。
 
@@ -109,7 +111,7 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 **元认知是被研究最少的结果之一。** 在一项对 394 项 GenAI 高等教育研究的范围综述中，元认知与自我调节学习是和[[ethics|伦理]]、[[creativity|创造力]]并列被针对最少的结果（[[mapping-genai-higher-ed-scoping-review|Lin 等人（2026）]]）。
 
 - **浮现出学习者看不见的互动模式。** [[student-ai-interaction-consecutive-interpreting-2026|Kuang、Li 与 Weng（2026）]]在 22 名口译学员使用语音识别与机器翻译系统时追踪了眼球运动、笔记与语音，发现学生在人工智能输出与自己的笔记之间分配[[cognitive-psychology|注意力]]的方式对他们自己不可见：58.3% 的人在任务阶段之间改变了策略，而人工智能输出读得最重者在表达流畅性与目标语言质量上得分最低。其教学后果是反思必须由外部证据来搭建支架，因为学习者的策略不是内省可及的 — 作者主张引导学生描述并评价他们在每个阶段为何以某种方式工作。
-- **过程证据依渠道而有条件。** 在 79 名使用[[generative-ai|生成式人工智能]]的本科生中，更深的监控与规划在出声思维单元中出现得更频繁，而更深的调节在互动日志中出现得更频繁，因此单一记录会低估某些过程（[[metacognitive-processes-genai-interaction-logs-2026|Li 与 Liu（2026）]]）。
+- **过程证据依渠道而有条件。** 在 79 名使用[[generative-ai|生成式人工智能]]的[[undergraduate-education|本科生]]中，更深的监控与规划在出声思维单元中出现得更频繁，而更深的调节在互动日志中出现得更频繁，因此单一记录会低估某些过程（[[metacognitive-processes-genai-interaction-logs-2026|Li 与 Liu（2026）]]）。
 - **出声思维支持早期觉察，但不支持深度评价。** [[karaki-think-aloud-ethical-genai-2026|Karaki 与 Baroudi（2026）]]开展了一项[[mixed-methods-research|混合方法]]行动研究，对象是 44 名一年级创业专业学生，他们在 AI 支持的课程学习中使用出声思维方法。出声思维使学生的提示构建、核验实践与伦理决策更加可见，但对 AI 输出的[[critical-thinking|批判性评价]]"常常停留在表面层面，特别是在需要额外支持的学生身上"——学生发现了笼统或不对齐的回应，却仍然 heavily 依赖它们。自报的元认知觉察是三个受调查构念中最高的（M = 3.79），但单一的后干预调查无法把知觉与变化区分开来。作者的结论——出声思维不是独立的解决方案，必须与 AI 素养、提示构建和核验策略的显式教学相结合——把上面的过程证据一线从*记录捕捉到什么*扩展到*仅凭发声改变了什么*。
 - **先前的元认知训练决定了 AI 反思伙伴之益处的门槛。** 在一项有 60 名职前教师的 2 × 2 实验中，[[metacognitive-training-ai-socratic-scaffolding-preservice-2026|Zhang 等（2026）]]发现了一个显著的元认知 × 工具交互作用：一个 AI [[socratic-method|苏格拉底]]伙伴只在训练之后才比传统数字工具高出 0.56 分，没有训练就没有优势（ΔM = −0.03）。
 - **反思实践可以从普通的学科使用中涌现。** 在八所丹麦高中，把[[generative-ai|生成式人工智能]]当作认知伙伴的学生发展出四种实践 — 解释、创作、灵感与改进 — 展开为十一个过程 — 其中反思同时出现在学科与过程两个语域，尽管每种实践同样可能服务于替代（[[ai-cognitive-partner-reflective-thought-2026|Dalsgaard & Prilop，2026]]）。
@@ -118,6 +120,10 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 - **反馈可以改变校准偏差的方向，而不缩小它。** [[liu-xin-cai-genai-self-explanation-2026|Liu、Xin 与 Cai（2026）]]让 119 名学生在对冲突性文本做自我解释之后获得 GenAI 反馈：绝对的监控准确率没有差异，但偏差指数从对照组的 +1.4、仅自我解释组的 +0.9 变为 −1.4，把高估转为低估。
 
 **监控改变的更多是路径，而不是阻断通路。** [[guo-overreliance-genai-feedback-2026|Guo 与 Dong（2026）]]按一个监控题项把 600 名本科生分组，分别估计：负荷预测认知外包在低监控组为 β = 0.844，高监控组为 β = 0.840，实际相同。外包预测过度依赖分别为 0.396 与 0.506，而负荷的直接路径为 0.560 与 0.419。因此监控较强者身上的依赖更多经过外包、更少走直接路径。这些是分开的模型，不是正式的多组检验。
+
+监控也是延续到与导师对话中的那项功能。在 18 名本科生向一个 GPT-4o 热力学导师提出的 112 个自发问题中，监控出现在 87 个问题里，规划出现在 37 个里，评价只出现在 7 个里。监控是与最深回复相关联的功能：它占了最高采纳层级 13 条回复中的 11 条，并与高水平采纳显著相关（OR = 5.78，p = .001）。七个评价性问题没有产生任何一条（OR = 0.00，p = 1.00），而规划没有表现出关联（OR = 0.89，p = 1.00）（[[kim-student-questioning-physics-tutoring-2026|Kim 与 Jho（2026）]]）。
+
+回溯性评价——设计通常所奖励的那种反思动作——是学生做得最少的事，作者把这读作设计的缺口，而不是学习者的缺陷。由于只有 13 条顶层回复且没有对照组，这一关联是关于机制的假设，而不是已被确认的效应。
 
 ## 当监控被跳过
 
@@ -130,6 +136,8 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 调查研究为这一跳过给出了数字。[[najib-scaffolding-metacognition-offloading-writing-2026|Najib（2026）]]对 248 名使用生成式 AI 进行学术写作的印尼大学生的问卷作答建模，发现元认知觉察是通向 AI 引发的认知外包的最强负向路径，强于教学脚手架。外包又预测了更低的独立写作能力自评，且两条间接路径都显著。所有构念都出自同一份自陈量表，因此应把这一排序读作学生自己对监控何处失效的陈述，而不是一项测量到的写作结果。
 
 在 65 项研究中，监控与评价的报告率各为 93.85%，规划为 78.46%，然而在报告了[[metacognition|元认知]]惰性的地方，规划与这一簇分离开来——作者把这种配置命名为*没有标准的核验*：一个从未完成的预先思考阶段，而不是表现的下降（[[yu-verification-without-criteria-2026|Yu 等（2026）]]）。
+
+**三种结果通常被并成一种。**一篇批判性综述论证，被感知的学习、受助时的表现与事后保持的知识被当作单一的测量，而生成式 AI 把它们彼此拉开（[[boateng-illusion-of-learning-metacognitive-blindness-2026|Boateng（2026）]]）。其框架把它们分开保留：受助练习可以上升而延迟保持下降，而两者之间的校准差距正是监控本该检测的东西。该综述承认，其证据基础中的五项研究没有一项直接测量这一差距，因此该框架组织的是应当测量什么，而不是报告发现了什么。
 
 ## 参与—动机的区分
 

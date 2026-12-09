@@ -10,9 +10,9 @@ confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
 connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ ai_assist:
 **个体。** 这个人再也无法在没有辅助的情况下做到此前能做到的事，或者从未学会它。这里的直接证据是实验性的，且是近期的。
 
 **角色。** 一项工作被重新分类，以致需要判断的部分转移到机器，而人保留残余。在[[professional-training|职场学习]]与[[vocational-education|职业教育与培训]]中，损失不是遗忘，而是角色日常所练习内容的变化。
+
+学术人员从内部描述了角色层面。在一项覆盖某英国管理学院全部 205 名教职员的开放式问卷中，43 名受访者保留了对自己案例的解读、情境化与最终署名，而把起草、摘要与题目编写交了出去。他们把这称为认知性的而非编辑性的损失：摘要移除了据以维持学科判断的那部分阅读，而习惯性使用会抑制这项工作所依赖的反思（[[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang 与 Christopoulou，2026]]）。这是对担忧中的损失而非观察到的损失的自我报告，因此它标出的是受访者预期将不再练习的实践。在角色层面，损失也可以表现为一种扁平化：在一项对 904 名中国大学教师的调查中，高频使用生成式 AI 削弱了技术效能感与预测教学创新的认知重塑之间的联系（[[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie 与 Zhao，2026]]）。
 
 **专业。** 初级成员跳过了过去用来生产资深专业能力的那种艰难历程，于是该领域中能够核查机器的人才存量变薄。这是一个集体行动问题，而非个人失败。
 
@@ -93,7 +95,7 @@ ai_assist:
 
 有两种机制是可检验的，而不只是愿景。在每次选择之前让后果可见，降低了外包并提高了之后的独立成功，这使决定本身成为一课。要求提出具体的请求是另一种：[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]只在问题过于笼统时才介入，并以学生所需的知识成分和他们想要的脚手架类型来定义有针对性的[[help-seeking|求助行为]]。
 
-这里需要一条告诫。[[hahn-ai-worked-examples-physics-undergraduate-2026|一个由聊天机器人递送的智能解题示例]]在一门本科电动力学课程中并未比静态示例带来学习优势；只有可用性上升了。“AI 支持”本身并不是有效成分。
+这里需要一条告诫。[[hahn-ai-worked-examples-physics-undergraduate-2026|一个由聊天机器人递送的智能解题示例]]在一门[[undergraduate-education|本科]]电动力学课程中并未比静态示例带来学习优势；只有可用性上升了。“AI 支持”本身并不是有效成分。
 
 ## 善用 AI 是一项必须被教授的技能
 

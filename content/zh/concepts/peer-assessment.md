@@ -1,7 +1,7 @@
 ---
 title: 同伴互评
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -82,7 +82,7 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 
 ## 生成式 AI 作为同伴反馈与小组评估内部的脚手架
 
-关于设计有多重要的最严格检验，是一项多中心整群随机实验。[[genai-feedback-design-multisite-experiment|Ateş（2026）]]把分布在 4 所大学的 48 个班级——1,176 名[[biology-education|生物学]]、[[chemistry-education|化学]]和[[physics-education|物理学]]的一年级本科生——随机分配到科学论证的四种条件：仅有同伴反馈、直接的生成式 AI 反馈、反思式生成式 AI 反馈（先自评再接受 AI 批评）、以及自评 → 同伴反馈 → 生成式 AI 批评的混合条件。直接生成式 AI 在即时论证质量上优于同伴反馈，但[[transfer-of-learning|迁移]]表现更弱；反思式与混合设计带来了更强的反馈吸收和自我调节学习；混合条件在概念学习上优势最明显；两者在延迟的、无 AI 的迁移上都优于直接生成式 AI。作者的结论是：生成式 AI 的价值不取决于能否获得，而取决于环境是否在修改过程中保全了学生的能动性与所有权。
+关于设计有多重要的最严格检验，是一项多中心整群随机实验。[[genai-feedback-design-multisite-experiment|Ateş（2026）]]把分布在 4 所大学的 48 个班级——1,176 名[[biology-education|生物学]]、[[chemistry-education|化学]]和[[physics-education|物理学]]的一年级[[undergraduate-education|本科生]]——随机分配到科学论证的四种条件：仅有同伴反馈、直接的生成式 AI 反馈、反思式生成式 AI 反馈（先自评再接受 AI 批评）、以及自评 → 同伴反馈 → 生成式 AI 批评的混合条件。直接生成式 AI 在即时论证质量上优于同伴反馈，但[[transfer-of-learning|迁移]]表现更弱；反思式与混合设计带来了更强的反馈吸收和自我调节学习；混合条件在概念学习上优势最明显；两者在延迟的、无 AI 的迁移上都优于直接生成式 AI。作者的结论是：生成式 AI 的价值不取决于能否获得，而取决于环境是否在修改过程中保全了学生的能动性与所有权。
 
 把 AI 反馈排在同伴讨论之前而非之后，也提高了结果：与仅有同伴反馈相比，122 名获得"AI 加同伴"整合式反馈的中国 EFL 学生在情感、行为与认知三个维度的投入上都更高（partial η² = 0.29、0.28、0.32），并在雅思写作全部四个维度上表现更优，其中任务完成度增幅最大（d = 1.41）（[[ai-peer-feedback-l2-writing-engagement-2026|Liu（2026）]]）。
 

@@ -1,7 +1,7 @@
 ---
 title: 在线教学与学习
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,7 +11,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 - **远程教育。** 为远程学习的学习者设计的项目，通常大规模且跨地区（例如开放大学的 20 万以上学习者）。远程教育是 24/7、情境嵌入的 AI 支持与面对面监考之不可能性最突出的地方。来自南非教师培养的比较证据表明，媒介本身与准备度相关：[[ai-training-science-teacher-tpack-distance-2026|Mnguni et al. (2026)]] 报告，校园型项目与远程项目的毕业年级师范生，在 AI 整合[[science-education|科学教学]]的[[self-report-measures|自陈]] TPACK 上为 64.0% 对 47.4%，两所机构中最弱的领域都是教学法知识。这一模式警告：远程项目不能假定同样的 AI 培训会产生同样的准备度，而且差异在于培训的设计，而非其存在。
 
 两个校区共同注册同一门异步课程，在 19 名学生中至少有 1 人未产生任何跨校区互动；因此共同注册只是一个排课事实，而不是一种能创造在线课程所假定的同伴情境的设计（[[aggarwal-genai-cybersecurity-2026|Aggarwal，2026]]）。
+
+**合并效应量小且异质。** 一项对在线学习的元分析（17 项研究、22 个效应量）得出合并 Hedges' g = 0.357（95% CI [0.148, 0.566]，p = 0.006），I² = 74.945%。亚组估计在描述性上以混合式形式（g = 0.480）高于完全在线课程（g = 0.242），持续 4–8 周的干预（g = 0.548）亦然；但作者称这些模式只是探索性的，因为部分亚组所依据的研究很少（[[riyana-generative-ai-online-learning-meta-analysis-2026|Riyana、Rullyana 与 Susilana，2026]]）。该估计支持的是适度的平均收益，而不是一致的收益；适用于没有面对面成分的课程的，正是完全在线的那个估计。
 
 ## AI 为在线教学与学习带来的机会与收益
 
@@ -118,6 +120,7 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 
 - **主动与互动学习。** 优先选择让学生做事并思考的策略，而非被动接收——[[active-learning|主动学习]]、互动练习与 [[socratic-method|苏格拉底式]]对话。促使学生推理（而非提供答案）的 AI 保留了构建持久学习的富有成效的挣扎与 [[desirable-difficulties|可取的困难]]。
 - **有支架、有引导的支持。** 使用随学习者进步而淡出的 [[scaffolding|脚手架]]，并设计 [[self-regulated-learning|自我调节学习]] 支持，使学习者主导自己的学习而非依赖工具。
+- **为中断而设计，而不只为参与而设计。** 一个因工作电话而中断的学习者回来时，必须先重建自己此前进行到哪里，才能继续。一个概念框架把这一需求与另外四项学习者需求映射到 AI 支持的设计上，并提出一条简短的重启提示、那个尚未解决的问题，以及一个可掌控的下一步（[[shen-psychological-barriers-ai-online-learning-2026|Shen 等（2026）]]）。同一框架警告说，频繁的提示与不透明的推荐本身可能成为新的负担，因此重启支持应当是可选的，并在持续工作时保持安静。
 - **协作与讨论式学习。** 有意地构建在线讨论与[[group-work|小组工作]]；使用 [[collaborative-learning|协作学习]] 活动，并在 AI 参与时校准其促进方式及其同伴角色。
 - **角色设计才是干预，而不是工具。** 在一门在线研究生课程中，把轮换的主持人、分析者与辩驳者角色指派给[[learners|学习者]]和一个生成式 AI 伙伴，使小组思维导图的内容分数在 1-5 的 SOLO 量表上从 M = 3.65 升到 M = 4.59（z = 3.771，p < 0.001），而节点与分支数在统计上保持不变（[[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng 等（2026）]]）。
 - **真实、过程揭示的评估。** 转向 [[authentic-assessment|真实性评估]] 与捕捉过程的评估——草稿、口头答辩、自我解释、反思性 [[eportfolio|档案袋]]——它们更抗 AI 且揭示真实理解。

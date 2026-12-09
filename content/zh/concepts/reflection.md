@@ -12,9 +12,9 @@ level: [higher ed, k 12]
 page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/reflection"
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -88,6 +88,7 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 
 最有用的告诫来自 [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard 与 Prilop（2026）]]：他们跨越八所丹麦高中（59 名教师、48 名学生）为期一年的研究发现，四种生成式 AI 实践 —— 解释、创造、启发、改进 —— 扩展为十一个过程，而每一个过程都既可以支持反思性思考，也可以取代它。
 
+一张生成的图像可以让缺口变得可见，而不是把它填上。在一项[[al-muhtadi-ai-reflective-visuals-assessments-2026|针对十名一年级学生的探索性研究]]中，学生用 AI 生成的图像来说明反思作业；他们报告说，价值在于提示、判断一张糟糕或不准确的图像、再加以修改的这一循环，而不在图像本身，而失败的尝试往往正是让误解浮现的东西。该研究规模小、只涉及单门课程，且依据的是学生自己的说法，因此它支持的是一种设计假设，而非关于学习的断言：当修正本身就是作业时，产物才有用。
 ## AI 反思伙伴会无声地失败
 
 一项 [[rct|随机对照试验]] 曾发现，与使用静态日志问卷的人相比，借助 GPT-4o [[conversational-ai|对话式智能体]] 反思自身职业、处于成年初显期的年轻人，最终对计划的承诺*更低*。[[reflection-agent-fidelity-career-2026|Nepal 等（2026）]] 对全部 17,930 个对话轮次逐一编码，以找出原因。

@@ -1,13 +1,13 @@
 ---
 title: 学习者建模与自适应教学
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -25,12 +25,12 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **学习者建模与自适应教学** —— 这是关于 AI 如何表征学习者（他们知道什么、感受什么、需要什么）以及如何利用这些表征来调整 [[teacher-role|教学]]的总括性概念。该家族横跨*建模*层——**学生建模**、[[knowledge-tracing|知识追踪]]、[[cognitive-diagnosis|认知诊断]] 与 [[simulating-students|模拟学生]]——以及消费这些模型的*自适应系统*——[[intelligent-tutoring|智能辅导]]、[[adaptive-learning|自适应学习]] 与 [[personalized-learning|个性化学习]]。共同的问题是：*一个系统如何知道一个学习者知道什么，以及接下来该教什么？*
+> **学习者建模与自适应教学** —— 这是关于 AI 如何表征学习者（他们知道什么、感受什么、需要什么）以及如何利用这些表征来调整 [[teacher-role|教学]]的总括性概念。该家族横跨*建模*层——**学生建模**、[[knowledge-tracing|知识追踪]]、认知诊断 与 模拟学生——以及消费这些模型的*自适应系统*——[[intelligent-tutoring|智能辅导]]、[[adaptive-learning|自适应学习]] 与 [[personalized-learning|个性化学习]]。共同的问题是：*一个系统如何知道一个学习者知道什么，以及接下来该教什么？*
 
 ## 值得思考的问题
 
 - 本页提出的总括性问题是：一个系统如何知道一个学习者知道什么，以及接下来该教什么？在继续阅读之前，你会如何在机器中开始表征"一个学习者知道什么"？
-- 学习者建模横跨知识追踪（随时间跟踪知识）、认知诊断（映射已掌握的技能）与模拟学生（合成学习者）。你认为每种方法擅长什么——又可能各自弄错什么？
+- 学习者建模横跨知识追踪（随时间跟踪知识）、[[cognitive-diagnosis|认知诊断]]（映射已掌握的技能）与[[simulating-students|模拟学生]]（合成学习者）。你认为每种方法擅长什么——又可能各自弄错什么？
 - 每一个自适应 AI 都依赖某种学习者模型。如果一个模型的好坏只取决于喂给它的证据，那么你认为 AI 系统实际上掌握着关于一个学生的哪些证据，又有哪些关于他们的重要东西仍然不可见？
 - 一个模型可能捕捉到学生答对与答错的地方，却捕捉不到为什么，也捕捉不到他们的感受。一个学习者模型可能以哪些方式误导自适应系统，从而伤害而非帮助学生？
 - 如果你在设计一个自适应辅导工具，你希望它对*你的*模型包含什么——又希望它被明确禁止假设什么？
@@ -98,7 +98,9 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 隐藏的误解从另一侧显示出同样的失效：[[correct-answer-trap-misconceptions|Imran 与 Bulathwela（2026）]] 发现，一个微调过的分类器捕捉到 57.4% 经由 flawed 推理得出的正确答案，而在 1.6% 的患病率下，即便是一个 83.6% 准确的推理模型，每次检测也会留下 8 个假警报——因此基于正确性的掌握信号既不完整，修复起来又昂贵。
 
 **一个模型如何被验证，本身就是一个效度问题。** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze、Yan 与 Carvalho（2025）]] 表明，流行的学习者模型（BKT、BKT-with-Forgetting、AFM）只有在回溯拟合于完整的多会话数据集时，才看似捕捉到了人类学习；在基于时间（前向滚动）的交叉验证下——从更早的会话预测未来的会话，也就是这类模型实际的部署方式——它们会高估表现、错失 [[retrieval-spacing-interleaving|间隔效应]]，并对练习条件给出错误排序。由于带遗忘与不带遗忘的模型在各会话间表现大致相当，作者得出结论：遗忘往往被吸收进学习者参数之中，而非被真正表征。对该家族的教训是，一个忠实的表征必须按其被使用的方式来验证——把即时表现与长期保持混为一谈，会产出看起来准确却歪曲学习者的模型。
-[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard、Goudarzi 与 Robb（2026）]] 从分类器一侧展示了同样的失效：从 153 名本科生的[[problem-solving|问题解决]]对话推断学习风格维度，在准确率上看似中等，直到按类别的召回率暴露出对主导标签的预测，其中 Intuitive 与 Global 学习者被系统性地识别不足，而少样本示例有时会放大多数类的偏差。
+[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard、Goudarzi 与 Robb（2026）]] 从分类器一侧展示了同样的失效：从 153 名[[undergraduate-education|本科生]]的[[problem-solving|问题解决]]对话推断学习风格维度，在准确率上看似中等，直到按类别的召回率暴露出对主导标签的预测，其中 Intuitive 与 Global 学习者被系统性地识别不足，而少样本示例有时会放大多数类的偏差。
+
+**一次更新可能改写一个并未获得新证据的学习者。** 当学生、练习与概念共享同一个消息传递图时，在下次刷新时录入一名学生，会扰动相隔数跳的邻居的嵌入，于是一个返校学生的画像会在没有关于该学生的新证据的情况下发生移动。围绕三个图[[cognitive-diagnosis|认知诊断]]骨干模型的持续学习包装器在多数设定下胜过朴素微调，但遗忘在每一对上都仍为负值，且在 ASSIST-17 上配合 SeGCD 时，该包装器的遗忘比微调更多（AF-ACC −0.2093 对 −0.1654），因此只有按队列报告才能显示哪些学习者发生了移动（[[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu 等，2026]]）。
 
 ## LLM 时代的建模
 
@@ -117,6 +119,12 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 ## 与其他概念的联系
 
 学习者建模与自适应教学汇入 [[learning-analytics|学习分析]]（[[visualization|仪表盘]]与干预）、[[formative-assessment|形式性评估]]（由分析驱动的评估）与 [[feedback|反馈]]（系统告知学习者的内容）。它作为 AI 教育的一个核心支流与 [[ai-education|AI 教育]] 相连。
+
+## 数字孪生这一说法
+
+把学生模型称为**数字孪生**已变得常见，而这个隐喻带有一个有用的想法和一个错误的想法。有用之处：模型可以依据实时数据保持最新并向前推演，这正是[[simulating-students|模拟学生]]要像某个特定学习者、而非平均学习者那样行事所需要的。错误之处：实验室装置的孪生精确镜像一个物理系统的状态，而没有任何学生模型做到这一点——它是从稀疏证据中带着误差进行推断。
+
+因此，这个词值得保留给设备以及[[virtual-labs|虚拟与远程实验室]]，而当对象是人时，则值得换回"模型"。学习者的孪生无法像机器的孪生那样对照真值来校准。
 
 ## 常见误解
 

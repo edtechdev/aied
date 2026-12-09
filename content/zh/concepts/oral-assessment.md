@@ -1,7 +1,7 @@
 ---
 title: 口语考评
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -14,7 +14,7 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -55,6 +55,8 @@ connected_articles: [ai-second-language-listening-speaking-assessment-2025, corb
 
 [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton（2025）]]提出了这一论证的最强形式。借助[[authentic-assessment|真实性考评]]的文献，该论文为口试所作的论证建立在其互动性之上：问题可以直到开考那一刻才公布，追问可以即兴提出，而学习者无法为一个没见过的题目排练答案。这一形式也阻挡了死记硬背，因为回忆是通过解释而非复现来检验的。该论文是《Educational Researcher》上的综述与立场文章，不是实证研究，结尾给出的是十三条编号的实施建议，而不是结果改善的证据。
 
+这些建议正是该形式效度被决定之处。Luzyanin 引用结构化口试文献，以支撑四项控制：每名考生从每个难度层级抽到数量相同的题目、强制的时间与题目分配、实时的[[rubrics|评分规则]]打分，以及事先向学生完整说明结构。其目的在于阻止外表、口音或基线[[anxiety-and-stress|焦虑]]移动分数，从而让口试成为一种过程证据工具，而不是人格测验。这些控制是借来的设计，并未提供证据表明结构化口试能对该学科作出更好的判断（[[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin，2026]]）。
+
 诚信主张的诚实版本，比它常被陈述的样子更窄。口试让替代更难隐藏；语料并未显示它们减少了 AI 的使用。在[[code-review-genai-cs1|CS1 口头代码评审研究]]中，每周 15 分钟的访谈承载每次作业 70% 的分数，而粘贴字符数与总字符数之比在三个学期中仍从 61.0% 上升到 68.1%（p < 0.0001），考试成绩只发生了统计上不显著的 2% 变动。90% 的学生说评审激励他们更好地理解自己的代码，65% 的人说评审帮助他们避免过度依赖 AI，但可测量的行为并没有跟上。口试改变了什么能被隐藏，而没有改变学生做了什么。
 
 这一保障的有限版本出现在 Webb-Davies、Ratner 与 Bassett 的考评模型中：只有当评分者无法在受观察的推理基线与最终提交物之间重建出可信的关联时，才触发一次口试。作者明确指出这不是一次例行口试：它问的是某个立场如何发展而来，或证据为何被选取，而被确认为属实的解释不受任何处罚。该设计使口语考评稀见到足以规模化，同时承认这项判断本身无法被自动化（[[webb-davies-voice-first-written-assessment-2026|Webb-Davies 等人，2026]]）。
@@ -75,6 +77,8 @@ connected_articles: [ai-second-language-listening-speaking-assessment-2025, corb
 
 **作为辩护而非考试的口头证据。** [[tool-invariant-framework-agentic-ai|一套工具无关的考评框架]]把无 AI 的课堂小测与对剥离注释的 AI 辅助作品的十分钟口头辩护配对，按代码理解、方法理解、术语、解释与验证评分，且无论总分如何，验证为必需项。该设计是论证出来的，而非验证过的；论文自己为十五名学生算出的账是每次作业 2.5 个接触小时，十一场需辩护作业合计约每学期 28 个接触小时。
 
+**全队都必须能作答的辩护。** 在一门 96 小时的软件开发管理课程中，结课口试覆盖生命周期、架构决策、风险管理与产品演进，任何成员都可能被问到任何部分，尽管每人只陈述其中一部分。这条规则在学期开始时宣布，而作者的论证是：宣布本身就在起作用——当任一成员都可能要同时为两者作答时，团队无法把架构交给一名成员、把部署交给另一名成员。归属因而成为设计的条件，而不是辩护恰好揭示出的东西（[[fontela-schenone-ai-tools-software-development-management-2026|Fontela 与 Schenone，2026]]）。
+
 **抽样探查，而非全覆盖。** Deng（2026）提议从学生自己提交的作品中随机抽取一份进行面对面考查，并附加四项可信度条件：不止一名探查者、可录制与可审计的场次、一条申诉路径，以及一位不是认证者的顾问（[[deng-certification-consultation-university-teaching-2026|Deng，2026]]）。该设计是论证出来的而非检验过的，但它通过抽样而非考查全部来绕过接触小时这堵墙。
 
 互动形式决定了一项 AI 中介的口语任务能证明什么。Duolingo English Test 的对话任务在试点中有 713 个，要求的是选择答案而非反应式交谈，评审者认为这使任务的认知要求与该测验声称测量的构念错位（[[ai-second-language-listening-speaking-assessment-2025|Goh & Aryadoust（2025）]]）。
@@ -84,6 +88,8 @@ connected_articles: [ai-second-language-listening-speaking-assessment-2025, corb
 ## 焦虑、偏见，以及这一形式让谁处于不利
 
 口试既以包容为由被推崇（口头答案比书面答案更难购买），又以同样的理由被反对。[[fenton-oral-exams-ai-authentic-assessment-2025|Fenton]]直接列出了这些挑战：排课负担、焦虑，以及沿性别、族裔、语言和作答速度的偏见，外加非匿名评分的影响。与之相对，该论文引用的证据表明，口试可以与笔试一样包容，包括对诵读困难学生而言；而且大多数被报告的焦虑由不熟悉而非形式本身驱动——一项被引研究中的学生在后来的口试中焦虑更低。
+
+Washbourn 论证说，不熟悉这一解释弄错了所涉焦虑的类型。考试焦虑关乎时间压力下的提取，并会随练习与可预期的条件而缓解；而现场辩护的[[anxiety-and-stress|焦虑]]是社会性与评价性的——被观看、当场被追问、无法排练确切的措辞。由于它跟随的是感知到的后果，而不是分数占比，一场只占模块成绩不大份额的口试仍可能读起来像一场试镜，而熟悉程度对此无能为力。对于有焦虑障碍、自闭症或其他额外学习需求的学生，她论证说这一形式增加了一道练习无法移除的障碍，而有些人会因此申请替代方案，从而放弃了这场重新设计本意要带来的可迁移技能发展（[[washbourn-avoiding-ai-authentic-assessment-anxiety-2026|Washbourn，2026]]）。
 
 在焦虑真正下降的地方，原因很要紧。在 AI 中介的口试中，[[self-report-measures|自我报告]]的平静度显著高于面对面版本（均值 6.50 对 5.86，t(34) = −1.97，p = .028），[[usability-research|可用性]]评分良好。但面对面条件在帮助学生理解自己的作品上得分显著更高（p = .004）。消除教师的现场观察让学生更平静，也——按他们自己的报告——让他们更少受到启发。
 
@@ -101,6 +107,7 @@ connected_articles: [ai-second-language-listening-speaking-assessment-2025, corb
 
 - **规模上限是设计约束。** 在一场有 73 名[[cs-education|计算机]]教育者参加的研讨会上，口头与互动式考评被报告为可获得的、关于个体理解的最强证据，也是最不可规模化的补救办法；参与者描述的缓解手段是分散与抽样——共享助教池、权重低于[[summative-assessment|期末考试]]的[[peer-assessment|同伴互评]]，以及点名轮换的学生子集（[[computing-assessment-genai-workshop-report-2026|Akbar 等人（2026）]]）。
 - **当访谈者提供脚手架时，机器评分变得宽松。** [[challen-conversational-assessment-chat-exams-2026|Challen 与 Zilles（2026）]]把对[[rubrics|量规]]无知的访谈者与一个隐藏的评估者分开；对 40 次作答的盲式重评一致率为 35%，且只两次给出最高等级，而已部署的评估者给出了 20 次。
+- 时机属于设计，而不只是形式。在一项单组、十五周的基础学年研究中，54 名处于 CEFR A2 至 B1 的学生每周进行辩论，并在第 1 周、第 4 周和学期末按一份四点的口语论证[[rubrics|评分规则]]评分。两名评分者按 Cohen's kappa 0.82 分别对四个维度评分，各 162 次观察，而各维度的走向出现分化：主张清晰度从 2.10 升至 2.78，证据使用始终未离开 2.14 至 2.20 的区间，逻辑组织则从 2.32 降至 2.05。只举行一次的口试，采样到的只是学期中那个时点恰好正在变化的那些维度（[[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed 等人，2026]]）。
 
 ## 常见误解
 

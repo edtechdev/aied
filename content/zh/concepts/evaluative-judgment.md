@@ -1,7 +1,7 @@
 ---
 title: 评价性判断力
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
@@ -12,7 +12,7 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -82,7 +82,7 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 本知识库的[[collaborative-learning|协作]]与评价文献给出一致的证据：评价性判断力是*可学的*、*可被取代的*、*可设计的*——而 AI 是双刃的。
 
 - **基于比较的训练能实质性地建立它。** 在一项为期 14 周、28 名职前[[teacher-role|教师]]的研究中，[[ai-internal-feedback-evaluative-judgments|AI 生成的强、中、弱范例]]锚定了学生草稿与参照点的迭代比较；评价焦点从表层语言特征扩展到内容、结构和连贯性——但推理仍然单薄，基于示例的论证翻了一倍，而最复杂的比较推理依然罕见。判断力可以被脚手架"搭"出来；它不会应要求自动出现，参照点的质量很要紧。
-- **反馈设计决定主体性是否幸存。** 一项跨 48 个教学班、1,176 名本科一年级学生的多点集群随机现场实验，[[genai-feedback-design-multisite-experiment|比较了四种反馈条件]]用于科学论证：仅同伴、直接 GenAI、反思式 GenAI（先自评再批评）和混合式（自评 + 同伴 + GenAI）。**混合式条件产生了最大的论证质量增益**；直接 GenAI 反馈有被动吸收的风险——学生把评价性判断力外包给系统——而反思式和混合式设计通过强迫学生先评价自己的作品，保全了[[agency|认识论主体性]]。作者的核心发现是：GenAI 的教育价值更少取决于能否用上 AI，更多取决于反馈环境是否在修改过程中保全了主体性、判断力和所有权。
+- **反馈设计决定主体性是否幸存。** 一项跨 48 个教学班、1,176 名[[undergraduate-education|本科]]一年级学生的多点集群随机现场实验，[[genai-feedback-design-multisite-experiment|比较了四种反馈条件]]用于科学论证：仅同伴、直接 GenAI、反思式 GenAI（先自评再批评）和混合式（自评 + 同伴 + GenAI）。**混合式条件产生了最大的论证质量增益**；直接 GenAI 反馈有被动吸收的风险——学生把评价性判断力外包给系统——而反思式和混合式设计通过强迫学生先评价自己的作品，保全了[[agency|认识论主体性]]。作者的核心发现是：GenAI 的教育价值更少取决于能否用上 AI，更多取决于反馈环境是否在修改过程中保全了主体性、判断力和所有权。
 
 - **反馈工具可以搭起判断的脚手架，而教师保留关系性的那一部分。** 21 名高等教育教师使用 PolyFeed，该模型指出了被遗漏的组成部分（21 人中有 20 人跳过了"符合学习目标"），12 人重写了 ChatGPT 的文本，且集中在学生—教师关系维度（[[learner-centered-feedback-ai|Aldino 等（2026）]]）。
 

@@ -1,7 +1,7 @@
 ---
 title: 信任校准
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-11-30T08:22:14-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,7 @@ connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review
 - **情境意识：** 认识到 [[trust|可信赖性]]因任务而异——一个模型大量见过的成熟话题，比一个冷门、高风险或快速变化的话题更安全。
 - **风险调整：** 在错误代价高的地方（提交的作业、医疗或法律主张）施加更多审视，在错误无害的地方少一些。
 - **元认知监控：** 追踪自己何时、为何会过度信任，这把校准与 [[metacognition|元认知]] 和 [[self-regulated-learning|自我调节学习]] 联系起来。
+- 校准也要算成本。在七次访谈与 331 条自由文本评论中，学生把核查计入任务成本，而不是在输出抵达之后才判断出错的风险。AI 在结果能被快速核查的地方赢得了位置：参考文献格式、语法修正、编译错误。一名学生完全弃用了该工具，说她无法判断它的信息是否属实。当核查的代价与任务本身相当，省下的时间就被抵消，工具也就闲置了。学生计价的是核查的成本，而非出错的成本，因此拒绝该工具是一个校准判断，而不是勇气的失败（[[hands-ai-or-nay-student-benefits-limitations-2026|Hands 等，2026]]）。
 
 ### 依赖的界限究竟在哪里
 

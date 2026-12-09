@@ -1,7 +1,7 @@
 ---
 title: 生产性失败
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-11-18T03:14:30-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ PF 框架已通过若干相关设计得到扩展，包括**替代性失败（vic
 这使生产性失败成为[[ai-ed-evaluation|评价教育中的 AI]]的一个核心透镜：问题不是 AI 是否有帮助，而是它的帮助方式是否**保全了持久学习赖以建立的那段挣扎**。
 
 ## 对教师与教学设计的意义
+
+- **把工具使用挡在首次尝试之后。** Griffin 与 James 提出在单个[[assessment|评估任务]]内部应用"尝试先于指导"的顺序：学生先凭无辅助的知识起草，然后选择一个工具，再判断要采纳哪些建议，最后确认归属。把草稿变成一个带日期的关卡，使这一顺序成为教师可以检查的东西，而不是一种只能寄望的心态。作者还把范例与标准答案与聊天机器人列入同一份清单，主张在学生尝试任务之前发布其中任何一项都会移除起草时的挣扎（[[griffin-silver-platter-productive-struggle-2025|Griffin 与 James，2025]]）。
 
 - **在指导之前为挣扎而设计。** 把学习排序成学生先尝试问题、再巩固——而非传统的先指导。
 - **有策略地保留解法。** 用提示、线索与引导性问题（[[socratic-method|苏格拉底式教学法]]）搭建脚手架，让学习者保持认知投入，而不是交出答案。

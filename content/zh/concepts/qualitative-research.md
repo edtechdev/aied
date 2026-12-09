@@ -1,13 +1,13 @@
 ---
 title: 质性研究
 created: "2026-08-24T02:00:00-04:00"
-updated: "2026-11-18T03:14:54-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 research_method: [interviews, case study]
 confidence: high
 methods: [qualitative-research, research-methods-aied]
 translation_of: concepts/qualitative-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -56,15 +56,19 @@ connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crut
 现象学路径研究一个现象的*活生生的经验*——与 AI 一起学习是什么感觉——而现象图析研究人们体验与理解一个现象的*质性上不同的方式*（产出"描述范畴"）。[[absent-cognitive-baseline-2026|《缺失的认知基线》]]借助学生在 AI 下[[self-assessment|自我评估]]的活生生经验，理论化一个结构性缺口；[[metacognitively-discordant-completion-genai-2026|一项现象学研究]]捕捉那种在明知不理解的情况下与 AI 一起完成工作的体验；[[genai-runaway-object-math-higher-ed|一项社会文化的、解释性的研究]]分析 GenAI 如何在 [[math-education|数学]]学术实践中变成一匹"失控的野马"。
 
 ### 话语分析
-话语分析考察语言使用如何建构意义、身份与权力——分析课堂话语、书面文本或互动序列。[[nspa-neuro-symbolic-pedagogical-alignment-2026|NSPA]]开展长视野的课堂*话语分析*（此处由计算辅助），以缓解理解课堂互动中的方言偏见；[[scaffolding-critical-engagement-genai-minority-students|一项关于少数族裔预科学生的研究]]分析 [[prompt-engineering|提示工程]] 任务中的协作*话语*。话语分析与 [[educational-nlp|教育NLP]] 结合时，在质性解释与计算方法之间架起桥梁。
+话语分析考察语言使用如何建构意义、身份与权力。在这一文献中，它运行在两种不同的材料上。第一种是机构文本。[[yarwood-assessment-policy-power-cda-2026|Yarwood（2026）]]以 Fairclough 的三个维度解读五所英国大学的评估政策，发现效率、监视、标准化与牧领权力在做框定工作；[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes 等人（2026）]]以同样的方式解读 14 份建设性对齐指引文件。
 
-[[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal（2026）]]展示了话语编码如何被渲染为可数规则从而可审计：在 366 篇摘要与 91,405 个 token 上，一处关联只有当某个行为者位于某个谓词之前、中间隔着不超过六个词时才算成立，名词邻近被排除，于是"[[governance|AI governance]]"永远不作为"AI 在治理"的证据——这是一种基于规则的近似，而非依存句法分析，其局限由设计本身声明。
+第二种是言谈。[[dewitt-conflicted-student-generative-ai-2026|Dewitt 等人（2026）]]记录了学生在使用这些工具的同时，如何在修辞上维持一种作者身份感，而 [[mills-genai-misconceptions-middle-school-2026|Mills 与 Morrison（2026）]]把反身性主题分析与一种 Fairclough 式的解读配对，考察学生如何谈论生成式 AI 能做什么。
+
+第三种材料对该领域来说是新的：机器生成的语料。[[nspa-neuro-symbolic-pedagogical-alignment-2026|NSPA]]让一个模型评判长段的课堂话语，而[[scaffolding-critical-engagement-genai-minority-students|一项关于少数族裔预科学生的研究]]分析 [[prompt-engineering|提示工程]] 任务中的协作话语。规模是收益，代价则是辩护依据。
+
+[[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal（2026）]]展示了话语编码如何被渲染为可数规则从而可审计：在 366 篇摘要与 91,405 个 token 上，一处关联只有当某个行为者位于某个谓词之前、中间隔着不超过六个词时才算成立，名词邻近被排除，于是"[[governance|AI governance]]"永远不作为"AI 在治理"的证据——这是一种基于规则的近似，而非依存句法分析，其局限由设计本身声明。这一权衡正是 [[educational-nlp|教育NLP]] 为话语工作提供的东西：以规模与可检验性，取代研究者通过沉浸于数据而获得的阅读。
 
 ### 观察与民族志
 观察研究在情境中观看行为；民族志把这一点延伸为对一个场景持续、沉浸式的研究，研究者常以参与式观察者身份在场。[[trio-ethnography-llm-programming-education|一项三人民族志]]追踪 LLM 支持的编程教育中学生的解释如何演化；[[zha-ai-literacy-biology-case-study|一项课堂案例研究]]观察 [[ai-literacy|AI 素养]] 在 [[biology-education|生物]]中的整合。观察方法捕捉*实际*行为（学习者拿 AI 做什么），而非被报告的行为——补充了那些主导态度的 [[educational-measurement|定量测量]]的自我报告调查。
 
 ### 案例研究
-案例研究是对一个有界个案（一门课、一所机构、单个学习者）用多种数据源所做的深入调查。[[drummond-genai-business-schools-framework-2026|一项商学院案例研究]]生成一个由学生知情的 GenAI 教与学框架；[[zha-ai-literacy-biology-case-study|一项生物案例研究]]记录 AI 素养的整合。案例研究以深度换广度，强于理论生成与可迁移洞见，而非推广。[[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al.（2026）]]提供了对三所巴勒斯坦大学 21 名视障本科生的质性案例研究，用半结构化访谈的主题分析展示 GenAI 如何充当 [[assistive-technology|辅助技术]]以支持 [[inclusive-learning|融合学习]]——这是案例研究浮现出定量测量所错过之机制（个性化适配、教师增强、教育平权）的一个例子。
+案例研究是对一个有界个案（一门课、一所机构、单个学习者）用多种数据源所做的深入调查。[[drummond-genai-business-schools-framework-2026|一项商学院案例研究]]生成一个由学生知情的 GenAI 教与学框架；[[zha-ai-literacy-biology-case-study|一项生物案例研究]]记录 AI 素养的整合。案例研究以深度换广度，强于理论生成与可迁移洞见，而非推广。[[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al.（2026）]]提供了对三所巴勒斯坦大学 21 名视障[[undergraduate-education|本科生]]的质性案例研究，用半结构化访谈的主题分析展示 GenAI 如何充当 [[assistive-technology|辅助技术]]以支持 [[inclusive-learning|融合学习]]——这是案例研究浮现出定量测量所错过之机制（个性化适配、教师增强、教育平权）的一个例子。
 
 - 被选择的变异不是被发现的变异：三名英语作为外语的学习者，从 241 名被调查学生中按不同的熟练度、性别与 GenAI 使用史选出，在三个任务中走出截然不同的情绪轨迹，然而最大变异案例无法估计任何轨迹有多常见（[[wu-efl-emotional-dynamics-genai-writing-2026|Wu、Yang 与 Lin（2026）]]）。
 
@@ -72,6 +76,8 @@ connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crut
 
 ### 访谈与焦点小组
 半结构化**访谈**与**焦点小组**是上述所有路径中最主要的数据收集工具。它们引出丰富、带情境的叙述。质性证据在很大程度上建立在访谈（例如 [[genai-expertise-pathways-sysadmin|专长路径]]）与焦点小组（例如 [[t2i-competence-paradox-2026|文生图能力悖论]]、[[ai-adult-learning-guidelines-dis2026|Reddig 等人（2026）]]）之上。质量取决于谨慎的问题设计、为变异而做的抽样，以及严谨的分析。
+
+Dyer 及其同事与 22 名年轻人开展了 12 场思辨性参与式工作坊，外加四场一对一环节，把工具放到他们面前去测试、拆解与重新想象，而不是询问他们过去用[[conversational-ai|聊天机器人]]做过什么。拼贴画、标语牌与小志承担了大部分引出工作，而在额外支持需求学校举行的场次遵循一套为极少言语的参与者构建的协同设计协议。分析是后质性的，寻求分歧、离群时刻与数据的"辉光"，而非穷尽式编码，作者既不声称一项信度统计量，也不声称饱和。这与上述标准是一种不同的辩护依据：其目标是更尖锐的分歧，而不是一个可迁移的机制（[[dyer-young-people-generative-ai-learning-spaces-2026|Dyer 等人，2026]]）。
 
 ## 质性研究在 AI 教育中如何出现
 

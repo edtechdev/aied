@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-updated: "2026-11-18T03:05:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/metaphors-and-analogies"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ connected_articles: [roe-perkins-furze-metaphors-critical-ai-literacy-2025, stud
 
 贯穿各处的发现是：隐喻是关于期待的诊断。把大语言模型称为神谕的学生，并不只是在用一个花哨的词。这个标签预示了当模型出错时该学生会怎么做，以及该学生对核验会持什么信念。把它称为搜索引擎的教师，也并不只是不够精确。这个标签预示了他们会要求学生用它做什么。正因如此，[[educational-development|教育发展]]项目可以在重新设计政策或评估之前先做隐喻引出，也正因如此，[[engineering-education|工程教育]]与[[cs-education|计算机科学教育]]需要[[discipline-specific-aied|学科特定]]的对话，而不是一个全机构统一的定义。
 
-[[rodak-hire-ai-future-focused-literacy-2026|Rodak（2026）]]把"助手"这一隐喻推进了教学大纲：72 名本科生聘用了一位有名字的助手，并为它写下职位描述与工作范围。这一框定改变了学生所问的问题，从"AI 使用是否被允许"转向"某项任务是否落在他们自己界定的工作范围之内"。每个学生的工作范围清单都排除了未披露的复制粘贴与代做作业，而 81% 的学生为练习问题与校对聘用了这位助手。
+[[rodak-hire-ai-future-focused-literacy-2026|Rodak（2026）]]把"助手"这一隐喻推进了教学大纲：72 名[[undergraduate-education|本科生]]聘用了一位有名字的助手，并为它写下职位描述与工作范围。这一框定改变了学生所问的问题，从"AI 使用是否被允许"转向"某项任务是否落在他们自己界定的工作范围之内"。每个学生的工作范围清单都排除了未披露的复制粘贴与代做作业，而 81% 的学生为练习问题与校对聘用了这位助手。
 
 还有一条[[philosophy-of-ai-in-education|哲学]]脉络把隐喻推向另一个方向：[[daoism-ai-education-philosophy-2026|Xie（2026）]]提出“真人”作为算法所管理的学习者的反向理想，把这个意象当作一种论辩教育目的的方式，而不是用来解释某个技术过程。
 

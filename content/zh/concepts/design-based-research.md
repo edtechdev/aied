@@ -1,13 +1,13 @@
 ---
 title: 基于设计的研究（Design-Based Research）
 created: "2026-08-24T02:30:00-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: concepts/design-based-research
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ DBR 不是单一设计，而是一个迭代循环，通常包括：
 4. **改进** — 分析数据、修订设计并迭代（常跨多个周期）。
 5. **理论与制品产出** — 既产出一个可用的干预，也产出可泛化的设计原则或经过验证的模型。
 
-AIEd 的典范例子是[[ai-assisted-collaborative-learning-model-dbr|AI 辅助协作学习（AACL）模型研究]]，它运行了四阶段的 DBR 周期——需求分析、模型设计、与印尼本科生为期八周的课堂实施、模型改进——迭代一个四阶段学习循环（问题识别 → AI 辅助的[[collaborative-learning|协作]]探究 → 协作[[problem-solving|问题解决]] → 反思与展示）。
+AIEd 的典范例子是[[ai-assisted-collaborative-learning-model-dbr|AI 辅助协作学习（AACL）模型研究]]，它运行了四阶段的 DBR 周期——需求分析、模型设计、与印尼[[undergraduate-education|本科生]]为期八周的课堂实施、模型改进——迭代一个四阶段学习循环（问题识别 → AI 辅助的[[collaborative-learning|协作]]探究 → 协作[[problem-solving|问题解决]] → 反思与展示）。
 
 ## DBR 在知识库中如何出现
 

@@ -1,7 +1,7 @@
 ---
 title: AIEd 研究的局限
 created: "2026-08-15T09:18:04-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,7 @@ connected_podcasts: [clapping-for-the-car]
 - **描述性编码无法承载效应主张。** 一项关于医学教育中 AI 的范围综述按七个维度把每项研究编码为有利、不利、混合或证据不足，并明确说明这些符号仅具描述性，而非质量或偏倚风险评估（[[ma-ai-medical-education-lmic-2026|Ma 等（2026）]]）。纳入的研究大多为横断面或观察性研究，而 PubMed 与 Web of Science 中狭窄的纯英文检索语法，是其四项低收入国家研究可能同样在描述检索而非描述领域的又一层原因。
 - **小样本量。** 许多 AIED 研究功效不足——参与者太少，无法可靠地检测出有意义的效应，也无法支撑有时从它们身上得出的强主张。
 - **数据增强可以制造头条指标。**在一个训练分区含 83 名学生作文的自动作文评分器中，生成的水平 1 回答（模板、截断、关键词移除）把 Focus 一致性在 0.028 的基线之上提升了 +0.346 二次加权 kappa，因此最强的顺序信号建立在没有任何学生写过的文本之上（[[automated-essay-scoring-critical-thinking-physics-2026|Firdausi 等（2026）]]）。
+- **厂商内部的成果测量使效应与实践无法分离。** 在北爱尔兰的 Amira 评估中，全部七项阅读测量都在辅导平台内部采集，因此 Amira 任务上的提升无法与阅读能力的提升区分开来（[[afonso-reading-with-ai-northern-ireland-2026|Afonso 与 Alexander（2026）]]）。作者表示，该研究无法说明这一模式能否在独立的标准化测评中重现，且部分增益可能只是对平台的熟悉。由干预本身生成的成果，并不是对干预的独立检验。
 - **终点分数可能掩盖被研究的对象。** 在一项 PRISMA 综述的 103 项[[higher-ed|高等教育]]研究中，56% 报告的增长以支架或核查为条件，而零分的成绩差异常常伴随着过程中真实的变化——更多的调试、更多的检查循环——因此单看成绩无法判断[[generative-ai|GenAI]]是强化了实践还是掏空了它（[[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi 与 Samaha（2026）]]）。
 
 - **验证设计可以制造头条数字。** [[eeg-familiarity-automated-assessment-2026|Nanayakkara 与 Halloluwa（2026）]]在基于 EEG 的熟悉度上对十五个模型做了基准测试，并显示标准分层交叉验证会允许时间泄漏、报告出高达 0.9853 的 F1，而试次独立的 Group K-Fold 验证把峰值降到 0.6038 F1——仍高于随机水平，但远非所引述的结果。
@@ -86,7 +87,7 @@ connected_podcasts: [clapping-for-the-car]
 
 AI 在持续变化，从任何给定模型或系统得出的结论都可能**很快过时**。对某一代[[llm|大语言模型（LLM）]]的研究未必能描述下一代；随着模型的改进，基准分数、辅导质量乃至某项发现的实用价值都会发生偏移。更复杂的是，**发表过程缓慢**——从研究设计到同行评审发表可能需要一年甚至更久——因此一项已发表的结果可能已经在描述一个过时的系统。审稿人与读者因此应当把 AIED 的发现当作暂时性、对时间敏感的论断，而非稳定的真理，并优先采用近期、面向复现、且明确标注版本的工作。
 
-[[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni 与 Fryer（2026）]]为一个文献领域给出了具体的后果：由于基于 [[rag|RAG]] 的系统直到 2023 年 11 月才公开可得，他们认为 2023 年之前的[[intelligent-tutoring|智能辅导]]研究结论——它们建立在与当前大语言模型几乎没有功能相似之处的、基于规则、关键词匹配或启发式 NLP 的系统之上——应当被当作历史背景而非可直接比较的证据，并报告说他们的综述未发现任何在整个学期内考察本科教育中基于 RAG 的 AI [[conversational-ai|聊天机器人]]的已发表 [[rct|随机对照试验]]。其含义是，关于生成式 AI 如何影响学习的基础问题，可能需要针对每一代新模型重新提出，而非靠合并旧结果来定论。
+[[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni 与 Fryer（2026）]]为一个文献领域给出了具体的后果：由于基于 [[rag|RAG]] 的系统直到 2023 年 11 月才公开可得，他们认为 2023 年之前的[[intelligent-tutoring|智能辅导]]研究结论——它们建立在与当前大语言模型几乎没有功能相似之处的、基于规则、关键词匹配或启发式 NLP 的系统之上——应当被当作历史背景而非可直接比较的证据，并报告说他们的综述未发现任何在整个学期内考察[[undergraduate-education|本科教育]]中基于 RAG 的 AI [[conversational-ai|聊天机器人]]的已发表 [[rct|随机对照试验]]。其含义是，关于生成式 AI 如何影响学习的基础问题，可能需要针对每一代新模型重新提出，而非靠合并旧结果来定论。
 
 ## 研究实践方面的局限
 
@@ -95,6 +96,7 @@ AI 在持续变化，从任何给定模型或系统得出的结论都可能**很
 - **缺乏可复现性。** 研究往往未报告足够的细节（提示词、模型版本、超参数、数据、分析代码），使他人无法复现或验证结果——考虑到 LLM 的输出对提示与设置有多么敏感，这尤其是个问题。
 - **FAIR 研究实践。** 开放与可复现的实践——**可查找、可访问、可互操作、可复用**的数据与代码、预注册、共享基准——在 AIED 中采用得不均衡。对 FAIR 原则的弱遵循使研究更难以复用、比较和在其上继续构建。
 - **专有工具与模型。** 大量研究依赖封闭、专有的[[ai-technologies|AI 系统]]，其内部行为、训练数据与模型更新都不透明，且可能在无通知的情况下改变。这限制了可复现性，使精确复刻成为不可能，还会把研究发现绑定在厂商的路线上图上。它同时提出了评估独立性的问题（参见 [[ai-ed-evaluation|人工智能教育评价]]）。
+- **准确率不等于可行动性。** 一项覆盖 71 项预测性与自适应性研究的系统性证据图谱（[[pedagogical-actionability-ai-education-evidence-map-2026|Harshvardhan 等（2026）]]）发现，60.6% 止步于预测，只有 19.7% 达到实际运用，因此一个被报告的准确率数字很少说明由哪个行动者据此行动、或系统支持何种响应。
 
 ## 理论使用的薄弱或局限
 

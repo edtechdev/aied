@@ -1,7 +1,7 @@
 ---
 title: 脚手架
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_resources: [onmicro-ai]
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
@@ -11,7 +11,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: concepts/scaffolding
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -74,7 +74,7 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-i
 - **结构更强的脚手架并不自动是更具能动性的：** 一个专家设计机器人相对普通 ChatGPT 提高了互动长度与自撰提示，但协作[[problem-solving|问题求解]]中的能动性在两种条件下都下降，而一致赞同而非批评是所观察到的最低能动性行为（[[preservice-teacher-agency-genai-design-learning-2026|Krushinskaia et al.（2026）]]）。
 
 - **[[automated-assessment|自动评分]]作为有意的脚手架：** [[chen-automated-scoring-interpreting-self-regulated-learning-2026|Chen 与 Liu（2026）]]把自动口译评分系统当作 [[formative-assessment|形成性]]脚手架而非测量工具，在 46 名英语翻译与口译二年级学生中做了 14 周比较。脚手架只在它所针对的缺口可分解、可可靠评分且敏感可分度之处转化为增益：语言准确性与逻辑连贯性上升，而信息保真与表达流畅度保持平缓，保真度恰是自动与人工评分分歧最大的维度（r = 0.12）。它所强化的循环也是部分的。只有练习阶段的执行与监控与分数增益相关（r = 0.42），而学前规划落在量表近中点（M = 3.01），学生据前一次分数而非面前的任务设定目标。一个脚手架可以妥帖地落在表现阶段，却让"那种若做了便会使它变得不必要"的规划原封不动。
-- **闭环脚手架对准学习者当前的边界：** [[zhu-adaptive-teaching-assistance-genai-big-data-2026|Zhu、Luo 与 Li（2026）]]构建了一个[[music-education|音乐教育]]闭环，其中对演奏音频与乐谱的 [[multimodal|多模态]]错误检测，成为引导 [[reinforcement-learning|强化]]生成练习曲目的奖励，于是难度追随学习者当前的边界而非固定大纲：生成的练习轨迹与学习者技能画像的峰值余弦相似度为 0.962，且在 120 名本科生的 12 周准实验中，组别 × 时间的交互有利于有脚手架的一组（beta = 0.52，95% CI [0.31, 0.73]）。对自动化脚手架有两条限制随之而来。检测是分诊而非判断，因为节奏错误精确度为 89.7% 意味着每十条被标记的错误中约有一条是误报，而盲法专家评审把对音乐表现的支持评为该系统最弱之处，把解释留给教师。
+- **闭环脚手架对准学习者当前的边界：** [[zhu-adaptive-teaching-assistance-genai-big-data-2026|Zhu、Luo 与 Li（2026）]]构建了一个[[music-education|音乐教育]]闭环，其中对演奏音频与乐谱的 [[multimodal|多模态]]错误检测，成为引导 [[reinforcement-learning|强化]]生成练习曲目的奖励，于是难度追随学习者当前的边界而非固定大纲：生成的练习轨迹与学习者技能画像的峰值余弦相似度为 0.962，且在 120 名[[undergraduate-education|本科生]]的 12 周准实验中，组别 × 时间的交互有利于有脚手架的一组（beta = 0.52，95% CI [0.31, 0.73]）。对自动化脚手架有两条限制随之而来。检测是分诊而非判断，因为节奏错误精确度为 89.7% 意味着每十条被标记的错误中约有一条是误报，而盲法专家评审把对音乐表现的支持评为该系统最弱之处，把解释留给教师。
 
 - **步调同样需要脚手架。** [[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier（2025）]]把内容脚手架与一个时间层配对：每周的时间额度、进度仪表盘与章节末检查；没有步调安排时，600 多名学习者中近 25% 在最后一周才开始，其中 95% 未能通过。
 
@@ -96,6 +96,8 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-i
 - **按想法所处阶段而非按课程来放置 AI。** 六步放置框架把 AI 挡在第一次艰难尝试与最终无辅助检查之外，而在这之间为提示、示例与操练发放许可；如果 AI 让任务显得毫不费力，它就放错了位置（[[brcic-effortless-trap-productive-struggle-2026|Brcic & Frljic, 2026]]）。
 
 脚手架必须情境适配，而非最大化：[[zhang-tutormoments-2026|Zhang et al.（2026）]]引入 TutorMoments，它评估 LM 导师是否只在需要支持时提供脚手架、在学生就绪时推动严谨，并避免过度脚手架（把认知需求削减到超过情境所需的程度）。最小化提示的前沿模型默认会过度脚手架，以有效挣扎为代价。
+
+**提供一个想法并不等于支持规划。** 在两场为期四天的[[writing-education|故事写作]]工作坊中，19 名 8–14 岁儿童可以按一下想法按钮取得故事构想，他们把 49.9% 的写作时间用于规划，仅提供提示词的版本为 39.8%；用于转译的时间为 47.5%，后者为 59.8%，而修订在两种条件下都低于 3%。他们的故事在词汇多样性上得分更高（69.40 对 59.22），在指称衔接（24.50 对 51.67）与叙事性（55.00 对 70.22）上得分更低——这是一项队列比较，而非效应估计。收益与代价落在同一批文本的不同维度上（[[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]）。
 
 - **为有效挣扎搭脚手架的 AI。** [[kim-ai-productive-failure-adult-2026|Kim et al.（2026）]]推导出 AI 设计原则（非指令性支持、反思性设计、[[human-in-the-loop-ai|人在环中]]），把脚手架保持在有效挣扎区间，而非坍缩为给答案；[[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al.（2025）]]显示 [[llm|LLM]] 导师可被引导为仅在严格必要时给帮助——保住了学习者自身努力的脚手架。
 
@@ -128,6 +130,10 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-i
 - **结构化提示优于通用提示，且改善的是过程而非分数。** [[liu-xin-cai-genai-self-explanation-2026|Liu、Xin 与 Cai（2026）]]让 113 名学生对自己的错误作自我解释：一个两步提示（先定位错误，再纠正概念）把解释质量提升到 1.87，通用提示为 1.40，无提示为 1.10，而理解上没有任何增益。
 
 一项[[longitudinal-research|纵向]]随机试验（预印本）把学生分配到"脚手架优先"或"答案优先"两种条件，发现只有脚手架优先的组在 AI 撤除之后仍保有优势，作者称之为"有条件的技能化"（[[fan-human-first-scaffolding-diagnostic-2026|Fan 等人（2026）]]）。
+
+**交付顺序是设计变量，而非细节。** 两个编排式 AI 系统向 192 名学生交付了相同的概念性、程序性、策略性与元认知脚手架；唯一的差别是元认知排在最先还是最后，而只有元认知优先的一组相对通用智能体产生了增益（[[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek 等人，2027]]）。脚手架的强度保持不变，因此效应归属于顺序：先规划方法再接收内容的学习者，与先接收内容再事后反思的学习者，对同一内容的处理并不相同。排序应当与渐隐和按需触发同属一套设计语汇。
+
+一项对话式诊断可以让规则引导的形态变得可见：ETQ-AI 在回应教师的反对时会点明该题目所依据的元分析证据，这正是可辩护的脚手架与自信的断言之间的差别（[[etq-ai-conversational-teacher-training-2026|Miranda 与 Calvani，2026]]）。
 
 ## 常见误解
 

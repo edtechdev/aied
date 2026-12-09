@@ -1,7 +1,7 @@
 ---
 title: 自动作文评分
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
 connected_resources: [moodle-qtype-aitext]
@@ -13,7 +13,7 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -100,6 +100,10 @@ AES 处于[[automated-assessment|自动化评估]]、[[writing-education|写作]
 开放系统也是这幅图景的一部分：AiAWE 用 LoRA 适配的 Gemma-3-27B-it 为论辩作文评分，达到 QWK 0.828，在 360 篇评估作文中有 90.56% 与人类分数的差距在 ±0.5 以内——并报告模型规模在 LoRA 适配下并不能可靠地预测下游表现（[[aiawe-automated-writing-evaluation|Gayed (2026)]]）。
 
 - **"一致性最好的提示模型就是最强的作文评分者。"** 在 ASAP 2.0 上，两位专家评分者已发表的一致性为 **κ 0.745**，而没有哪个提示模型的点估计达到它：22 个模型从 **0.155** 到 **0.727**，其中 **18** 个的整个区间都在其下。一个微调的 DeBERTa 评分器达到 **0.809**，而一条只统计作文长度的规则达到 **0.636**，高于 **22 个模型中的 16 个**，尽管每个模型在长度之外仍保有一致性。[[porcaro-ai-grading-benchmark-2026|要超越的基线是被训练过的评分器，而不是随便一个模型]]。
+
+## 近期证据
+
+一项 2026 年的测量研究把 Microsoft Copilot 作为评分者，与十位人类评分者一起评阅 100 篇伦理推理作文。Copilot 的严厉程度（+0.73 logits）落在人类区间之内，其评分量表也是有序的，但在分析性标准上，它与人类评分者两两之间的完全一致率崩塌了（B = .15，C = .19，D = .28），即便在这些标准上的系数 alpha 反而上升（例如从 .85 升至 .90）。这种标准层面的分化支持把 AI 用作结构化量表维度上的补充，而把解释性维度留给人类判断。参见 [[liu-copilot-essay-rater-ethical-reasoning-2026|Liu 等（2026）]]。
 
 ## 常见误解
 

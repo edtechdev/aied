@@ -1,7 +1,7 @@
 ---
 title: 解读与应用 AIEd 研究
 created: "2026-09-19T05:41:27-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [limitations-in-aied-research]
 research_method: [literature review]
@@ -13,7 +13,7 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -118,6 +118,7 @@ connected_podcasts: [performance-illusion]
 - **自动评分被当作已解决的问题。** 与人类评分者的高度一致是信度，不是质量。在一项评分研究中，人类评分者与多人共识的一致率约为 r = 0.88，因此接近 r = 0.85 的自动评分已经处于该任务自身的测量上限（[[know-when-to-trust-ai-scoring-reliability-2026|何时信任 AI 评分]]）。
 - **参考文献表在吃力地支撑论证。** 在 14 篇[[cs-education|计算教育]]论文中确认了 30 条含有可验证伪造的文献信息，全部发表于 2025 和 2026 年（[[citation-errors-hallucinations-computing-education-2026|Denny 等，2026]]）。如果一个论断靠一条引文支撑，就去查那条引文。
 - **没人测量你的政策所依赖的那个行为。** 跨 493 条去重记录和 14 项优先研究，没有研究测量过核验是否成功*以及*学习者随后用它做了什么，并以一个独立的输出质量标准来评判（[[verification-quality-reliance-calibration-genai-2026|核验与依赖校准]]）。课程政策恰恰依赖这种行为。
+- **这个论断关乎注意力落在哪里，而不是什么有效。** “[[language-learning|语言学习]]是 AI 教育中增长最快的领域”这一发现，来自对单一索引中 5,821 篇摘要（仅英文，2016–2025 年）的主题模型，被分为十个主题。要逐一追问那是哪些，以及标签是如何分配的，因为一个主题的规模统计的是使用了其词汇的摘要数量。当每篇摘要被归入其概率最高的主题时，份额下降可能意味着重新分类，而非工作量减少，因此这条趋势线描述的是写作，而不是学习（[[askarnia-aied-topic-modeling-2026|Askarnia（2026）]]）。
 
 ## 如果你在构建或购买一款工具
 

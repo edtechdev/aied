@@ -1,7 +1,7 @@
 ---
 title: 社会情感学习
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -77,7 +77,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 ### 羞耻、内疚与对 AI 使用的情绪反应
 情绪调节着学生*如何*让 AI 使用变得可见。[[shame-guilt-ai-regulation-computing-education|"陷入螺旋"]]（19 名计算机专业学生）发现，羞耻与内疚充当 AI 使用的社会调节器，驱动隐藏行为与选择性披露，并制造能动性递减的循环。[[ai-anxiety-strategic-regulation-writing-2026|AI 焦虑]]可以被转化为把 AI 作为学习资源的策略性调节。这些把 SEL 的社会觉察与自我管理连接到[[academic-integrity|学术诚信]]与负责任的 AI 使用。
 
-### 信任与归属
+### 信任与[[belonging|归属]]
 SEL 支持关系性学习与社会凝聚。[[finkelstein-principled-ai-education-2025|原则性的 AI 教育]]与[[ai-chatbot-collective-efficacy-collaborative-learning|用于协作学习的 AI 聊天机器人]]连接到**归属**与集体效能——对一个团队完成任务能力的共同信念。Brookings 的"事前检验"强调，对 AI 的过度依赖威胁着社会情感幸福感、教师—同伴关系以及学生的[[privacy|隐私]]/安全——这些是归属与联结的维度。[[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|师生信任]]是 AI 是否被视为支持性的关键。
 
 归属在这里有一个更锋利的边缘：向 AI 寻求的共情可能被惩罚。[[shastry-gray-empathy-offloading-2026|Shastry 与 Gray（2026）]]让参与者读到一个处于痛苦中的学生去找[[conversational-ai|聊天机器人]]、找朋友、找治疗师或谁都不找。在聊天机器人条件中，参与者私下报告了最低的外包意愿，随后对该学生使用了最多的漠然词汇，并把他们评为更陌生、更绝望。同伴对寻求 AI 这条路径的判断，与上文记录的隐瞒相互叠加，这就是为什么披露规范应当属于 SEL 设计，而不只是属于诚信政策。

@@ -31,9 +31,9 @@ connected_concepts: [prompt-engineering, learning-design, learning-theories, gen
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-**eLearning 提示库** 是 Sunil Iyer 的一个 GitHub 仓库，收录了为教学设计师、eLearning 开发者和 L&D 项目经理编写的 [[prompt-engineering|AI 提示]]。22 个提示文件分放在 7 个类别文件夹中——教学设计、内容开发、Articulate Storyline 与 Rise、评估、项目管理、QA 与审查，以及 AI 媒体。每个文件都是一个带方括号占位符的复制粘贴块，并且都标明了它所应用的学习理论；一份配套参考文档列出了 6 个族系的 60 种理论。作者的立论是：通用提示产出的内容看起来像教学，却没有扎根于人们如何学习；而给每条提示都标注一个具名理论，正是让这套合集可用的原因。
+**eLearning 提示库** 是 Sunil Iyer 的一个 GitHub 仓库，收录了为[[learning-design|教学设计]]师、eLearning 开发者和 L&D 项目经理编写的 [[prompt-engineering|AI 提示]]。22 个提示文件分放在 7 个类别文件夹中——教学设计、内容开发、Articulate Storyline 与 Rise、评估、项目管理、QA 与审查，以及 AI 媒体。每个文件都是一个带方括号占位符的复制粘贴块，并且都标明了它所应用的[[learning-theories|学习理论]]；一份配套参考文档列出了 6 个族系的 60 种理论。作者的立论是：通用提示产出的内容看起来像教学，却没有扎根于人们如何学习；而给每条提示都标注一个具名理论，正是让这套合集可用的原因。
 
-**ActionMap Prompt Studio** 是同一位作者的纯浏览器配套工具，位于 [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio)。它接收一个绩效目标和一份源流程，从同一套 60 种理论中选出主理论与副理论，并组装出一条输出被限定为 JSON 的主提示。提示由人工复制进 Gemini、Claude 或 ChatGPT；回复再粘贴回来；然后由一个固定的课程外壳把它渲染成单个自包含的 `.html` 文件。服务器上什么都不运行，也不涉及 API 密钥。
+**ActionMap Prompt Studio** 是同一位作者的纯浏览器配套工具，位于 [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio)。它接收一个绩效目标和一份源流程，从同一套 60 种理论中选出主理论与副理论，并组装出一条输出被限定为 JSON 的主提示。提示由人工复制进 Gemini、Claude 或 [[generative-ai|ChatGPT]]；回复再粘贴回来；然后由一个固定的课程外壳把它渲染成单个自包含的 `.html` 文件。服务器上什么都不运行，也不涉及 API 密钥。
 
 ## 你可以用它做什么
 
@@ -49,7 +49,7 @@ connected_concepts: [prompt-engineering, learning-design, learning-theories, gen
 
 ## 适用对象
 
-适合那些想要一个有理论标注的起点、而不是一片空白提示框的教学设计师和教育技术开发者，以及正在制作 Articulate Rise 或 Storyline 课程的 L&D 团队。它适合已经知道哪种理论适合某个项目、并且想要提示脚手架的人。这是一个面向成人学习和工作场所学习的专业制作用合集，不是面向学生的课堂工具。
+适合那些想要一个有理论标注的起点、而不是一片空白提示框的教学设计师和教育技术开发者，以及正在制作 Articulate Rise 或 Storyline 课程的 L&D 团队。它适合已经知道哪种理论适合某个项目、并且想要提示脚手架的人。这是一个面向成人学习和工作场所学习的[[professional-training|专业]]制作用合集，不是面向学生的课堂工具。
 
 工作室适合同一个人在后一阶段使用，那时交付物是情境而不是文档。它要求提供源流程，所以它首先是职场或合规工具，其次才是教学工具。
 

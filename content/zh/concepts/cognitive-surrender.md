@@ -1,7 +1,7 @@
 ---
 title: 认知投降
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -87,12 +87,13 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 
 - **人口层面的被挤走。** [[generative-ai-reduced-study-time-math|Rismanchian 等（2026）]]分析了 320 万条 ALEKS 学习交互和十年面板上 1,220 万条[[assessment|分级测试]]反应时间，以图形题作为文字题的对照。学生完成 AI 易感任务更快、得分更高，而受监考的保持项显示答对概率累计下降 25%；作者把这种模式称为人口规模上的认知投降。
 - **核验作为区分变量。** [[stamatoulis-genai-use-patterns-2026|Stamatoulis 等（2026）]]发现学生*如何*使用生成式 AI 预测[[learning-gains|表现]]，而*用多少*不预测两者：低核验式采纳 —— 不加批判地接受输出 —— 与更差的结果相关，而评估性整合与更好的结果相关。
-- **无思考的使用侵蚀了自我导向所需的资源。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao 与 Gu（2026）]]直接建模了采纳而不评估：在 487 名本科生中，生成式 AI 的无思考使用与更低的[[self-directed-learning|自主学习]]相关（β = −0.42），部分经由[[motivation|动机]]与[[self-efficacy|自我效能]]的下降传导。
+- **无思考的使用侵蚀了自我导向所需的资源。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao 与 Gu（2026）]]直接建模了采纳而不评估：在 487 名[[undergraduate-education|本科生]]中，生成式 AI 的无思考使用与更低的[[self-directed-learning|自主学习]]相关（β = −0.42），部分经由[[motivation|动机]]与[[self-efficacy|自我效能]]的下降传导。
 - **神经与所有权的痕迹。** [[your-brain-on-chatgpt-cognitive-debt-essay-writing|认知债务的 EEG 研究]]在[[llm|大语言模型（LLM）]]、搜索引擎和无工具三种条件下测量了[[writing-education|论文写作]]：LLM 组显示出最弱的神经连接，对自己作品的作者身份报告最低，并且难以复述自己写了什么。
 - **投降可以不请自来。** [[ai-advice-suppresses-ikt-suspension-2026|关于判断悬置的研究]]发现，仅仅是 AI 建议的可用性就瓦解了人们说出"我不知道"的意愿（两项研究分别为 0.06 对 0.36、0.03 对 0.44），同时正确率下降、信心从约 30 升至 76。利害关系并没有恢复悬置，尽管激励通过鼓励推翻提升了准确率。第四项研究显示了完全不需要任何咨询就出现的该效应，这是自动补全或搜索摘要而非聊天提示的模式。
 - **依赖模式和自主模式只在结果上可分。** [[family-school-autonomy-support-genai-2026|Fan、Li 与 Zhang（2026）]]在三波中跟踪了 589 名学生和职场新人：依赖式卸载把核心思考委派出去，与更低的内在动机相关，而自主式卸载不是这样，且两者的即时表现看起来相同。
 - **模型自身的贡献。** [[sycophantic-ai-social-interaction-2026|谄媚]]是投降的补集：一个赞同、朝用户的框架和稀泥、或流利地陈述主张的助手，不给学习者任何可以顶回去的东西。
 - **撤回是未解的半边。** [[cognitive-washout-ai-skill-decay-2026|关于认知消退的研究]]指出，几乎所有这类研究测量的都是 AI 使用*期间*的认知，几乎没有测量助手被移走后会发生什么 —— 而这恰好是一场考试、一次故障或一次许可复审所提出的问题。
+- **青少年阶段的田野证据带着一条测量警示。** 一项针对 909 名 14 至 21 岁奥地利学生的[[self-report-measures|自陈]]调查，把它的外包量表建立在三个题项之上，其中一个问学生是否"不太多想"就采纳工具的答案——这是把投降的行为当作习惯来问。该量表预测了更低的成绩与更低的自我评价，而一个平行的效率量表对两者都不预测；作者也承认，这个题项无法把委派一次查阅与放弃判断区分开来。因此这一估计只框定了该年龄段投降的边界，而不是测量了它（[[liebenwein-chatbot-cognitive-offloading-school-performance-2026|Liebenwein 等，2026]]）。
 
 - **“整篇论文的委派在实验室之外仍只是假设。”** 它发生在一项单次在线研究中，没有政策，也没有任何鼓励。在 **77** 名大学写作者中，**15 人（19.5%）**提交了**100%**由模型撰写的论文，而没有在编辑器里键入一个字；**20** 名参与者直接索要一整篇论文，这是该编码方案中使用频率最高的类别。使用强度最高的参与者提交了 **27** 次查询。[[jelson-students-chatgpt-essay-writing-2026|投降表现为一种请求模式]]，而不是单一可检测的行为。
 

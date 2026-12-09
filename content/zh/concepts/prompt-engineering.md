@@ -1,7 +1,7 @@
 ---
 title: 提示工程
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 
 - **提示作为认知痕迹：**[[misiejuk-cognitive-offloading-prompting-2026|Misiejuk 等]]显示，提示模式揭示[[cognitive-offloading|认知卸载]]——高质量的工作使用富含语境、礼貌且指令性的提示；低质量的工作则表现出没有领域依据的反应式反驳
 - **深度改善的是产物，而非保持。**在 22 名研究生中，寻求解释（"为什么/如何/解释一下"）类提示的比例，在基线与知识水平和提示数量之外，预测了独立评定的任务质量（β = 6.27），然而与即时回忆的相关为零（[[llm-interaction-depth-task-quality-recall-2026|Tsiligkiris（2026）]]）。
-- **胜任力才是分层的变量，而且它可以被训练。**在一项对 380 名中国本科生的调查中，提示工程胜任力与被感知的学业收获强相关（r = .793），却与被感知的教育不公平仅弱相关（r = −.131），而家庭数字资本主要是通过胜任力发挥作用，而不是与之并行。随后的一项被试内实验显示，一个五成分脚手架——角色、目标、输入、过程、输出——在四个模型家族中都把评定输出质量从 3.318 提升到 4.603。公平层面的解读比效应量更重要：如果收益是经由一项技能传导的，那么谁获得提示教学就是一个分配决定（[[li-who-benefits-llms-prompt-engineering-equity-2026|Li 等，2026]]）。
+- **胜任力才是分层的变量，而且它可以被训练。**在一项对 380 名中国[[undergraduate-education|本科生]]的调查中，提示工程胜任力与被感知的学业收获强相关（r = .793），却与被感知的教育不公平仅弱相关（r = −.131），而家庭数字资本主要是通过胜任力发挥作用，而不是与之并行。随后的一项被试内实验显示，一个五成分脚手架——角色、目标、输入、过程、输出——在四个模型家族中都把评定输出质量从 3.318 提升到 4.603。公平层面的解读比效应量更重要：如果收益是经由一项技能传导的，那么谁获得提示教学就是一个分配决定（[[li-who-benefits-llms-prompt-engineering-equity-2026|Li 等，2026]]）。
 - **提示认知追踪学科，而非学生。**[[student-ai-conversations-cognitive-engagement-2026|Chang 与 Li（2026）]]对 116 门课程的 60,087 条提示做了分类，发现 Bloom 层级画像因学科而异——STEM 以"应用"为主（20.8%），社会科学以"创造"为主（33.8%）——课程层面的方差超过学生层面的方差。
 - **提示作为素养：**[[tracing-genai-literacy-interaction-patterns|追踪生成式人工智能素养]]与[[aaai2026-prompting-literacy-k12|K-12 提示素养]]研究把提示框定为[[ai-literacy|AI 素养]]的核心组件
 - **提示素养是一种被感知的能力，却仍能预测投入。** 在 40 个完整班级的 829 名设计学生中，自陈提示素养——六个改编的自陈题项，而非观察到的提示行为——预测学习[[student-engagement|投入]]，β = 0.539，95% CI [0.473, 0.595]（[[han-prompt-literacy-ai-dependence-design-2026|Han 与 Cao，2026]]）。这一关联不受功能性依赖（p = 0.396）或情感性依赖（p = 0.941）影响。只有认知性依赖——用 AI 的判断替代自己的判断——明显稀释了它。
@@ -70,6 +70,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - **提示是入门技能，而非这门学科本身。**Gorsky（2026）把软件专业人员的[[ai-literacy|AI 素养]]框定为管理[[agentic-ai|代理]]的能力，而非给它们写提示的能力，并把框架化、规格化、语境工程、验证、多代理编排与可审计性列为课程必须评估的技能（[[ase-26-agentic-software-engineering-curriculum|Gorsky（2026）]]）。
 - **自适应提示路由：**[[learning-to-prompt-adaptive-tutoring|Learning to Prompt]]把提示选择当作辅导系统自身的一部分——在 14 个教学特征上做学科感知的提示路由，由一个随机路由器为每段对话选出最佳提示。这把提示从一种学习者技能转变为一种自适应的系统设计杠杆，改善了[[student-engagement|投入]]与效率（在真实 A/B 测试中练习转化率为 28.1% 对 19.6%）。
 - **提示模态：**[[voice-text-prompt-problems-computing-education|语音对文本输入研究]]考察提示模态是否影响[[learning-gains|学习结果]]
+- 在图像生成中，句子只是输入的一半。一张基底图像，加上一个规定它对输出约束强弱的设置，承载着提示无法传达的意图：在一场为期三天、面向 20 名学生的[[design-education|建筑竞赛]]中，第二天教授了 Midjourney 参数与基底图像，学生随后把自己手绘的草图作为种子输入。仅靠措辞，空间与功能关系只是可选项；而一张图使它们成为必需。因此，向文生图模型写提示是一种双通道的规格说明——用文字表达意图，用参考图表达约束——所以对参考图影响力的控制是一项应当教授的技能，而不是可以放任不管的默认设置（[[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera 与 Britton，2026]]）。
 - **超越文本的提示——科学插图。**提示可以快速生成分子与物理[[chemistry-education|化学]]的插图，但一份局部看来有说服力的渲染仍可能是错的，或携带表征偏见，因此学生必须依据化学原理审问人工智能生成的[[visualization|可视化]]，而非信任它们（[[unesco-ai-guidelines-chemical-education-2026|Li 等（2026）]]）。
 - **支架式提示：**[[guided-llm-scaffolding-independent-learning|引导式大语言模型支架]]与[[scaffolding-critical-engagement-genai-minority-students|批判性投入支架]]把结构化提示当作一项学习干预来教
 - **带渐退支持的教练式提示：**在 ARPG+ 中，一个实时教练跨六个维度诊断提示质量，并随胜任力增长而渐退支持，把最终提示质量提升到 7.82，而静态模板为 5.95、无辅助为 4.52（[[ye-arpg-real-time-coaching-llm-prompting-2026|Ye 等（2026）]]）。
@@ -91,6 +92,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - **注入理论的名称，而不是它的全文。** [[zambrano-llm-human-ai-codebook-development-2026|Zambrano 等（2026）]] 显示，点名理论的提示在有用性（4.40 对 3.20）与具体性（3.80 对 2.40）上胜过提供论文原文的提示，而全文只在理论对齐上占优（4.60 对 3.60）。
 - 四项经过验证的示例把生成的 Parsons 干扰项的可编译率从 0.5787 提升到 0.6417，相对增益 10.91%，同时基于逻辑的干扰项的分歧度上升（30.4% 到 34.2%），而基于方法的干扰项没有（22.1% 到 21.3%）（[[zou-semantic-distractors-parsons-problems-2026|Zou（2026）]]）。
 
+当任务是调试时，提示看起来是另一回事。在与 ChatGPT 一起解决编程问题的未来计算机科学教师中，[[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov 及其同事]]发现的提示实践，从仅仅粘贴错误信息，到说明失败的情形、预期的行为以及已经尝试过什么；而那些能说出一种调试策略的学生，也报告了更强的表现模式。他们对"好的提示意味着什么"的叙述比他们的实际做法更成熟，而这正是方法课应当瞄准的落差：有用的提示是关于这个缺陷的一个假设，而不是索要答案。
 ## 与更宽概念的关联
 
 提示工程与[[scaffolding|脚手架]]相连——设计良好的提示可以为学生的思考搭支架，而非绕过它。它与[[metacognition|元认知]]和[[ai-literacy|AI 素养]]相交，因为有效的提示要求同时理解人工智能的能力与自己的学习目标。[[cognitive-offloading|认知外包]]研究直接把提示质量与"人工智能使用是在支持还是在破坏学习"联系起来。

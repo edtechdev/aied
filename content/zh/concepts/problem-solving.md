@@ -1,14 +1,14 @@
 ---
 title: 问题解决
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,10 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-as
 
 文献通过不同但趋同的透镜处理问题解决。[[llm-critical-thinking-teamwork-review|一项 PRISMA 系统综述]]发现，LLM 常产生不完整或不正确的回应，促使学生质疑、核验并改进信息——把模型缺陷变成强化[[critical-thinking|批判性思维]]与心智独立的验证—纠正循环。其他工作不把问题当作给定，而是把*问题提出*置于前台：[[genai-assisted-problem-posing-physics-2026|训练学生生成自己的物理问题]]支持[[transfer-of-learning|迁移]]与自学，且[[dai-chatbots-problem-posing-primary-2026|生成式 AI 聊天机器人]]改进了小学生在[[inquiry-based-learning|探究本位学习]]中的问题提出质量并降低认知负荷。
 
+问题的*生成*是与问题解决彼此独立的另一项设计决策，且能同时改变表现与偏好。在一项针对 14 名机械工程专业学生的被试内研究中，Das 及其同事比较了原始教科书题目、由[[generative-ai|生成式 AI]]改写的版本，以及把教科书内容与 AI 框架结合的版本（[[das-genai-mechanical-engineering-problem-generation-2026|Das 等人，2026]]）。学生在 AI 生成的问题上得分更高（6.62），高于教科书加 AI（4.44）与教科书题目（3.31），却更偏好教科书版本（0.92），而非结合版本（0.13）与 AI 版本（−0.23）。心理需求不因题目来源而异，而因主题而异：在 20 点量表上，锻造为 15.13，弯曲为 7.11。
+
+作者把这一表现结果解读为问题表征更丰富可能带来的效应，而非深层学习的证据，并提醒：14 人的样本、固定的呈现顺序、单一答案的题目以及单一模型版本，都使这一发现带有探索性质。其实践含义是：把生成的问题与帮助学生解析情境的脚手架配对使用，而不是整体替换教科书题目。
+
 脚手架与评估也是核心。[[adaptive-ai-scaffold-collaborative-problem-solving-2026|自适应 AI 脚手架]]从个体学生的过程模式经序列挖掘推导而来，在协作性[[math-education|数学]]问题解决中提升任务表现——尽管最大化的脚手架也增加了脚本化行为。
 脚手架内部的结构，而不只是脚手架的存在，才是使它不致坍缩为直接给答案的东西。一个以诊断、意图选择与受约束的回应生成为架构的规则引导 LLM 辅导者，在 40 次真实五年级课堂中的 36 次（90%）把辅导者与学生维持在预定的轮流发言脚本上，其防剧透与仅限完成的闸门减少了过早给出答案（[[rule-integrated-llm-tutoring-primary-math-2026|Looi、Liu 与 Sun，2026]]）。作者最强的设计主张是减法式的：算术留在辅导者的角色之外，交还给学生——此前辅导者在 40 次课堂中有 4 次算错。
 
@@ -59,6 +63,8 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-as
 ### AI 如何既帮助又阻碍
 
 AI 对问题解决的双重性格在各研究中一致。在帮助侧，[[conversational-ai|聊天机器人]]在问题提出上优于搜索引擎，改进问题质量并整合认知网络；自适应脚手架改进表现；协作式 AI 设计在保持学生为主要决策者的同时提高[[critical-thinking|批判性思维]]与问题解决分数。在阻碍侧，过度委托减少调节性投入，无反思的直接反馈鼓励被动接纳，对用 AI 建立共识的重度依赖威胁人际技能发展与[[motivation|内在动机]]。值得注意的是，[[genai-feedback-design-multisite-experiment|一项多站点随机实验]]发现，反思性与混合式反馈设计在事后、无 AI 条件下测量的迁移上胜过直接[[ai-feedback-quality|AI 反馈]]——证据表明 AI 的教育价值更少取决于获取，而更多取决于在修改期间保存[[agency|学生能动性]]、[[evaluative-judgment|评估性判断]]与所有权。从文献浮现的设计原则包括优先对话性张力而非无缝效率、使能主动的共同调节、以及保持元认知脚手架与"心智在回路"的监督。
+
+帮助还是阻碍并不是一个问题。在 94 项基于 LLM 的教学研究中，封装式使用占 38 项良构研究的 71.05%、占 56 项劣构研究的 71.43%，因此封装本身无法区分两者；区分它们的是封装之外的东西。通用聊天机器人出现在 26.32% 的良构研究与 3.57% 的劣构研究中，而[[multimodal|多模态]]产出与多智能体、模拟或角色扮演取径的方向相反：前者在良构与劣构研究中的占比为 0.00% 对 12.50%，后者为 2.63% 对 12.50%。失效模式随结构而定：当生成的答案可以对照标准核验时是替代，无法核验时是累积（[[liu-instructional-problem-solving-llm-review-2027|Liu 等人，2027]]）。
 
 ### 意涵
 

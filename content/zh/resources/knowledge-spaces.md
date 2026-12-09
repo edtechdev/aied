@@ -31,7 +31,7 @@ ai_assist:
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-**Knowledge Spaces** 是 Vanderbilt 数据科学研究所的一套十个 Claude Code Agent Skill，在课程自身材料之上实现完整的 Knowledge Space Theory 流程。给它一份教学大纲、教材或标准文件，这些 skill 会抽取原子知识项、提出先修关系、构造可行的知识状态，然后用这一结构进行自适应评估与教学规划。输出是一个 JSON [[knowledge-graph|知识图谱]]。
+**Knowledge Spaces** 是 Vanderbilt 数据科学研究所的一套十个 Claude Code Agent Skill，在[[curriculum-design|课程]]自身材料之上实现完整的 Knowledge Space Theory 流程。给它一份教学大纲、教材或标准文件，这些 skill 会抽取原子知识项、提出先修关系、构造可行的知识状态，然后用这一结构进行自适应评估与教学规划。输出是一个 JSON [[knowledge-graph|知识图谱]]。
 
 ## 你可以用它做什么
 

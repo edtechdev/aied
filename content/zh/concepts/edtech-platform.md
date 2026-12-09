@@ -1,7 +1,7 @@
 ---
 title: 教育技术平台
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 - **专有平台**为研究设障：想复制或扩展[[adaptive-learning|自适应学习]]实验的研究者，往往被限制在少数封闭平台内。
 - **开放平台**降低了这道门槛。**OATutor**是第一个基于ITS原则构建的开源适应性辅导系统 —— 一个MIT许可的代码库，配Creative Commons代数内容库、[[knowledge-tracing|知识追踪]]掌握估计与内置A/B测试 —— 让研究者分叉、实验并发表完整端到端系统。([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **透明度是前置装载的。** 在同一份对48份平台政策的审计中，数据收集与第三方共享披露得相对较好，而AI专项披露与问责滞后，48家平台中有16家（33%）尽管有可见的AI功能却未作任何有意义的AI披露（[[edtech-privacy-deferral-2026|Nair与Greenstadt, 2026]]）。
+
+- **开放性体现为采用，而不只是研究的便利。** 在 43 项关于学习管理系统内 AI 的研究中，Moodle 承载了 44.4% 的实施，作者将其归因于它的 REST API 与 LTI 支持；Canvas 与 Blackboard 则主要经由企业级分析 API 接入（[[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha 等人，2026]]）。
 
 - **LMS API限定了游戏集成平台能评估什么。** 一个从Blackboard内容生成可玩世界的高度游戏化试点，无法渲染选择题或开放题，因为学生作用域的token不返回题目内容，也不存在用于提交运行时答案的端点（[[hypergamification-game-engine-lms|Yusubov等人，2026]]）。
 - **隔离与成本是平台设计变量。** VISMATIC把无根容器（与JupyterHub不同，它阻止横向移动与主机失陷）与API级进程遥测配对，在单个标称支持10至20人的Raspberry Pi 5节点上运行19名学生和1,880条记录事件（[[vismatic-secure-sandbox-cs-education|Arroyo等人（2026）]]）。

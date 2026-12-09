@@ -1,7 +1,7 @@
 ---
 title: 幼儿教育
 created: "2026-08-25T13:30:00-04:00"
-updated: "2026-11-18T03:03:32-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, ai-literacy, computational-thinking]
@@ -10,7 +10,7 @@ connected_faqs: [ai-guidance-children-under-13]
 level: [k 12, preschool]
 confidence: high
 translation_of: concepts/early-childhood-elementary-ai-education
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T09:40:58-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -45,7 +45,7 @@ connected_articles: [early-childhood-ai-holistic-competencies-review-2026, prese
 
 ## 引言
 
-本页涵盖学前与小学低年级阶段，在这一阶段，游戏是主导的学习模式，而成人中介着儿童与工具的大多数接触。小学后续年级则以学科教学与全班部署为主，见[[primary-education|小学教育]]。幼儿越来越早地与 AI 互动——通过 AI 玩具、聊天机器人、[[adaptive-learning|自适应学习]]平台与课堂机器人——然而他们在发展上不同于主导着大多数 AI 教育[[research-methods-aied|研究]]的 K-12 与高等教育学习者。这一更年幼的年龄段有其自身的证据基础。它位于更广的[[k-12|K-12]]伞形概念之内，但又有所区别，因为其关切在发展阶段上是特定的：[[game-based-learning|游戏]]作为首要学习模式、成人（家长／教师）的支架、适龄的[[ai-literacy|AI 素养]]，以及对[[well-being|幸福感]]与[[pedagogical-safety|安全]]的高度关注。这些论断背后的发展学解释——各项能力如何随年龄而变化，以及为何"适龄"是一种关系而非一个标签——见[[developmental-psychology|发展心理学]]。
+学前与小学低年级阶段，是游戏成为主导学习模式、而成人中介着儿童与工具大多数接触的阶段。小学后续年级则以学科教学与全班部署为主，见[[primary-education|小学教育]]。幼儿越来越早地与 AI 互动——通过 AI 玩具、聊天机器人、[[adaptive-learning|自适应学习]]平台与课堂机器人——然而他们在发展上不同于主导着大多数 AI 教育[[research-methods-aied|研究]]的 K-12 与高等教育学习者。这一更年幼的年龄段有其自身的证据基础。它位于更广的[[k-12|K-12]]伞形概念之内，但又有所区别，因为其关切在发展阶段上是特定的：[[game-based-learning|游戏]]作为首要学习模式、成人（家长／教师）的支架、适龄的[[ai-literacy|AI 素养]]，以及对[[well-being|幸福感]]与[[pedagogical-safety|安全]]的高度关注。这些论断背后的发展学解释——各项能力如何随年龄而变化，以及为何"适龄"是一种关系而非一个标签——见[[developmental-psychology|发展心理学]]。
 
 ## 研究如何聚类
 
@@ -89,7 +89,7 @@ connected_articles: [early-childhood-ai-holistic-competencies-review-2026, prese
 
 上述框架把不插电游戏呈现为进入 AI 概念的发展上恰当的入口。更广的小学文献则把它视为一种少数派设计。在[[yim-ai-literacy-primary-schools-review-2025|Yim 与 Su（2025）]]所综述的 25 项研究中，智能体出现在 15 项，以软件为主的设备出现在 8 项，而不插电活动出现在 3 项。此处的不插电工作更多是一项站得住的[[pedagogy|教学法]]论证，而非经过测量的论证：其依据比智能体类与设备类设计更单薄。
 
-在建构主义传统确实延续下来的地方，顺序本身是有争议的。编程路径使用 Scratch、MIT App Inventor 与 Cognimates，先教基于规则的编程，再进入数据驱动的学习；而 Yim 与 Su 质疑这一顺序，因为机器学习要求学习者筛选示例，而不是编写规则。对一个头脑中计算机只是一串命令的五岁孩子来说，这就是给机器人编程与教机器人之间的差距。该综述还把[[generative-ai|生成式 AI]]列为未来方向而非一项发现，因此本页描述的大多数讲故事与智能体工作，都晚于它本可依托的证据基础。
+在建构主义传统确实延续下来的地方，顺序本身是有争议的。编程路径使用 Scratch、MIT App Inventor 与 Cognimates，先教基于规则的编程，再进入数据驱动的学习；而 Yim 与 Su 质疑这一顺序，因为机器学习要求学习者筛选示例，而不是编写规则。对一个头脑中计算机只是一串命令的五岁孩子来说，这就是给机器人编程与教机器人之间的差距。该综述还把[[generative-ai|生成式 AI]]列为未来方向而非一项发现，因此上文描述的大多数讲故事与智能体工作，都晚于它本可依托的证据基础。
 
 投入是这类设计最常报告的结果，而投入并不等于理解。[[barokah-ai-elementary-science-review-2026|Barokah、Hermita 与 Putra（2026）]]把 2023 年至 2026 年初的 103 篇文献归入五个应用聚类，机器人是其中之一，并警告说，一个沉浸在搭建挑战中的孩子可能对其所建模的现象一无所知。他们更宽泛的发现是，价值取决于教师如何框定与中介任务；这一论证依托的是所引研究，而非他们自己的编码。
 
@@ -102,6 +102,8 @@ connected_articles: [early-childhood-ai-holistic-competencies-review-2026, prese
 一项四国比较凸显了课程缺口：日本、韩国与中国的国家幼儿指导方针不含任何明确的 AI 素养提法（上海的城市级行动计划是唯一的例外，且未规定学习进阶），而澳大利亚仅表现出有限且不均衡的对齐——在与 AI 智能体交互方面最强，在理解人机关系方面缺席——把 AI 素养留给了家庭（[[ai-literacy-ecec-curricula-four-country-2026|Cohrssen 等（2026）]]）。
 
 关于这一问题的首个神经影像学窗口带着一份告诫到来：6–7 岁儿童在 MRI 扫描仪中与 ChatGPT 进行五分钟口头对话，在创造力得分匹配的情况下，其额顶控制、突显与背侧注意网络中的网络内连接弱于成人，且缺乏成人表现出的创造力—连接耦合。由于这些执行功能在一年级时仍不成熟，作者把该结果解读为与最低年龄之争相关——同时指出框架混淆与缺少无 ChatGPT 对照组限制了它所能澄清的边界（[[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus 等（2026）]]）。
+
+**在幼儿教育场景中，生成式 AI 是以办公软件的形式到来的。** 75 名澳大利亚教育者描述了把[[generative-ai|生成式 AI]]用于行政、计划与评估、家庭沟通以及专业发展的做法，而没有一人在与儿童接触的时间里使用它（[[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani 等（2027）]]）。收益是时间，以及为记录工作提供的分析性支架；代价则随使用面的扩大而累积：只用在一个用途上时是儿童隐私与不真诚的语气，用到四个用途时则变成职业疏离与数据治理的担忧。一项假定课堂使用的行业政策，瞄准的将是错误的那扇门。
 
 ## 常见误解
 

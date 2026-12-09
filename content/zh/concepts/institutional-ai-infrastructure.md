@@ -1,7 +1,7 @@
 ---
 title: "机构 AI 基础设施"
 created: "2026-11-18T03:23:01-05:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T02:58:58-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
 connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
@@ -45,6 +45,8 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 机构在[[generative-ai|生成式 AI]]的最初几年是在购买访问权：这里一份[[conversational-ai|聊天机器人]]授权，那里一个写作助手，各自带着自己的条款与自己的数据路径。结果是一份没人能用一句话描述的资产组合，以及一组没有任何单一办公室能回答的问题（那条提示去了哪里、谁批准了这个模型、我们花了多少钱）。把这一层视为中介意义、而非仅仅交付工具的主张，在 [[critiques-of-ai-in-education|对教育中 AI 的批判]] 下展开。
 
 把 AI 当作基础设施来对待就是回应。它意味着一个共享的服务层、一个对每个请求施加机构规则的网关，以及足以看见成本、负载与故障的遥测。文献中的主张并不是这样更便宜，而是它使机构成为那个做决定的一方——这是一种不同性质的主张，也更难检验。
+
+在教学一侧，机构层主要表现为障碍。在 31 项针对大学英语教师的研究中，机构的不足产生了 68 处被编码的胜任感受挫引用，而学生一侧为 51 处。机构支持对应 23 处胜任感满足的引用，归属感为 5 处；不清晰或缺失的[[educational-policy-ai|政策]]是该综述列出的四项约束之一，其余是止步于工具功能的培训与薄弱的同伴支持。一个尚未做出决定的机构被体验为对胜任感的威胁，而不是一种被暂扣的许可——这正是"基础设施使机构成为那个做决定的一方"这一主张的成本面。这些计数衡量的是文献中的关注度，而不是教师（[[lin-contextual-factors-language-teachers-genai-2026|Lin 等，2026]]）。
 
 这里汇集的文章还拓宽了什么算作基础设施。两项关乎聊天与教学的推理，一项关乎注册办公室，一项关乎评估记录。一旦课程衔接、工作量[[learning-analytics|分析]]与证据积累依赖嵌入与模型调用，后台就与 GPU 机架一样是技术栈的一部分。其论点是：基础设施就在机构悄然把某项决定委托给模型的地方。
 

@@ -1,7 +1,7 @@
 ---
 title: 法律问题与风险
 created: "2026-09-18T05:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [academic-integrity, reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring]
@@ -14,7 +14,7 @@ audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-issues-and-risks
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ connected_articles: [munoz-misconduct-allegation-evidence-2026, hadra-ai-detecto
 
 ### 走出校门
 
-对专业项目而言，风险暴露并不在毕业时结束。Gutowski 和 Hurley 记录到，约束执业律师的职业行为规则——技术胜任义务、保密义务、对使用这些工具的他人的监督义务、对法庭的坦诚义务——已经附加于 AI 使用，而[[hallucination-risk|幻觉]]的权威依据已经给提交捏造案件的从业者带来了制裁。同样的迁移逻辑适用于任何执照、注册或法定义务随毕业生而去的地方，这就是为什么[[legal-education|法律教育]]与[[medical-education|健康专业]]的学科页面应当与本页并置。
+对[[professions-education|专业项目]]而言，风险暴露并不在毕业时结束。Gutowski 和 Hurley 记录到，约束执业律师的职业行为规则——技术胜任义务、保密义务、对使用这些工具的他人的监督义务、对法庭的坦诚义务——已经附加于 AI 使用，而[[hallucination-risk|幻觉]]的权威依据已经给提交捏造案件的从业者带来了制裁。同样的迁移逻辑适用于任何执照、注册或法定义务随毕业生而去的地方，这就是为什么[[legal-education|法律教育]]与[[medical-education|健康专业]]的学科页面应当与本页并置。
 
 ## 开放问题
 

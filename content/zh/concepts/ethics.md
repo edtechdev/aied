@@ -1,7 +1,7 @@
 ---
 title: 伦理
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T16:15:12-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,7 +9,7 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ connected_notebooks:
 
 **伦理是该领域的核心，却很少作为结果。**在一项对 394 项生成式 AI 高等教育研究的范围综述中，伦理与学术诚信是被针对得最少的结果之一，且治理实践被低报（[[mapping-genai-higher-ed-scoping-review|Lin 等人（2026）]]）。
 
-- **规范框架不可互换。** 在 151 名西班牙本科生中，道德公平是打算在备考中使用大语言模型的必要条件（d = 0.338）却不是充分预测因子，而后果主义（β = 0.350）与义务论（β = 0.329）判断则是 — 学生应用若干规范框架（[[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella 等人（2026）]]）。
+- **规范框架不可互换。** 在 151 名西班牙[[undergraduate-education|本科生]]中，道德公平是打算在备考中使用大语言模型的必要条件（d = 0.338）却不是充分预测因子，而后果主义（β = 0.350）与义务论（β = 0.329）判断则是 — 学生应用若干规范框架（[[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella 等人（2026）]]）。
 - **一个共享的多维结构。** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç 与 Sever]]的六个主题 — 横跨数据伦理、算法伦理与教学伦理 — 形成一个从基本原则（透明、问责、公平、自主）到行为结果的互联因果链，强调负责任的人工智能使用既取决于清晰的机构路线图，也取决于个人觉察。
 
 - **伦理显著性随教育层级上升。** [[licardo-students-ethical-challenges-genai-2026|Licardo 与 Šindić（2026）]]调查了 1,299 名横跨小学、中学与高等教育的斯洛文尼亚学生，发现对 GenAI 伦理挑战的感知重要性随层级单调上升。自评的 AI 知识与熟悉度没有增加任何可检测之物，因此组织伦理关切的是层级轴，而不是既有知识。
@@ -99,7 +99,7 @@ connected_notebooks:
 
 知识库中的一个重大理论转向是批判普遍主义的、基于原则的“检查表”伦理，转而支持情境化、生态化与变革性的说明：
 
-- **情境化的人工智能伦理。** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli 等人（2026）]]把 Bronfenbrenner 的生态系统理论与文化—历史[[activity-theory-aied|活动理论]]相融合，把人工智能框定为一个非中性的社会—技术装配体，其伦理含义是历史地产生、地方地协商的。在七个国别案例中，教师被定位为人工智能使用的道德守门人，却缺乏结构、机构与认识论支持 — 而该框架把[[ai-literacy|人工智能素养]]从技术技能延伸到批判性、政治性与生态性主体性，包括对监控资本主义与环境伤害的抵抗。
+- **情境化的人工智能伦理。** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli 等人（2026）]]把 Bronfenbrenner 的生态[[learning-environments-as-systems|系统理论]]与文化—历史[[activity-theory-aied|活动理论]]相融合，把人工智能框定为一个非中性的社会—技术装配体，其伦理含义是历史地产生、地方地协商的。在七个国别案例中，教师被定位为人工智能使用的道德守门人，却缺乏结构、机构与认识论支持 — 而该框架把[[ai-literacy|人工智能素养]]从技术技能延伸到批判性、政治性与生态性主体性，包括对监控资本主义与环境伤害的抵抗。
 - **向情境化实践的转向。** [[ai-ethics-bibliometric-2026|对 282 篇文章的书目计量分析]]表明，2021 年后的人工智能伦理话语日益围绕专业判断、信任、[[human-ai-collaboration|人机协同]]与解释性实践框定伦理，而不只是技术合规 — 而教育是一个概念上重要的情境。
 - **伙伴伦理。** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette 等（2026）]]借助环境伦理学家 Carolyn Merchant 提出伙伴伦理，即相互依存、尊重多样性、包容性、问责与长期可持续性，作为一种基于对话的替代方案，并报告了瑞典调查与焦点小组数据，其中 31% 的参与者主动提出伦理议题。
 - **一个文化—历史的责任说明。** 这一重新框定把伦理连接到[[learning-theories|学习理论]]与[[teacher-ai-competency|教师 AI 素养]]：负责任的人工智能使用被当作情境敏感的、集体的、变革性的主体性，而非个人对检查表的合规。一项对 454 名大学教师的调查支持了这一框定：人工智能伦理知识中介了从技术人工智能知识到整合教学能力的路径（β = 0.186），并把它经由教学与内容知识进一步传导（[[ethically-mediated-ai-tpack-china-2026|Chen 等人（2026）]]）。

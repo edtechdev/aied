@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 特殊教育
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -74,6 +74,10 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 - **防范认识论边缘化。** [[genai-minoritized-knowledges-disability|批判性视角]]警告，以西方为中心的训练数据可能边缘化以残障为中心的知识——在 [[equity-in-ai-education|公平性]] 之外并行审计 AI 内容与工具的认识论正义。
 
 [[randolph-ai-special-education-replication-2026|Randolph 等（2026）]]重复了那项关于 IEP 目标的 AI 研究，发现平均优势在被试内模型中不再成立，且 ChatGPT 与人类评分之间一致性很差，这提醒人们不要把由 AI 起草的目标当作等同于人类撰写的目标。
+
+**参与度是智能体最先改变的东西，也可能它是唯一改变的东西。** 丹麦一间特殊教育教室里的八名神经多样学生在一次数学课中使用了一个生成式智能体，记录了应用内事件，并回答了一份十二题的问卷，但没有对照条件，也没有学习测量（[[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca 与 Khalid，2026]]）。学生保持任务的时间更长，求助也更频繁。值得保留的设计要点是：对一个异质性群体而言，智能体在网络或格式故障下的脆弱性是一项无障碍属性，而不是工程上的小麻烦。
+
+**教导 AI，而不只是从它那里获得帮助。** 在一项小规模的非课堂研究中，十名处于融合型高等教育项目中的智力与发展性障碍（IDD）青年，把一个由 LLM 驱动的机器人当作可教导的伙伴，在它失败时调整指令并利用环境线索（[[jin-neurodivergent-teachers-llm-robot-2026|Jin 等，2026]]）。对转衔与特殊教育项目而言，设计上的含义是去检验那些保全学习者能动性的角色，同时测量该研究没有收集的结果。
 
 ## 常见误解
 

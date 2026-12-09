@@ -1,7 +1,7 @@
 ---
 title: 教育人工智能中的理论发展
 created: "2026-08-22T07:08:19-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, y
 
 - **行动者主义（Agentivism）。** [[yan-agentivism-learning-theory-ai-2026|Yan 与 Gašević（2026）]] 提出 Agentivism 作为一种[[human-ai-collaboration|人机交互]]的中层学习理论，把学习定义为人类能力的持久增长，而非与 AI 一同完成任务，并明确四种机制：委派式行动性、认知监督与验证、重构性内化、以及在支持减弱条件下的迁移。它区别于本页其他主张之处在于可证伪性：它陈述了六个命题，包括——当 AI 保留学习者对问题框定、标准设定与论证的责任时，学习比 AI 直接给出答案时更强。它还主张，要求验证应能提升延迟表现，而反复的低摩擦委派且缺乏重构则会削弱学习者对自身能力的校准。
 
-教师侧的理论化现在也做出了同样的可检验承诺：能力—决策模型把 [[tpack|AI-TPACK]] 能力置于态度与感知行为控制之上游，并命名四个否证条件——中介失效、判别坍塌、调节无效与情境冗余——尽管该模型尚未被检验（[[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]）。
+教师侧的理论化现在也做出了同样的可检验承诺：能力—决策模型把 [[tpack|AI-TPACK]] 能力置于态度与[[theory-of-planned-behavior|感知行为控制]]之上游，并命名四个否证条件——中介失效、判别坍塌、调节无效与情境冗余——尽管该模型尚未被检验（[[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]）。
 
 - **认知共同行动性（Epistemic co-agency）。** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Learning with Machines]] 建构了"走向认知共同行动性理论"，一个理论导向的模型，说明学习者与 GenAI 系统如何共同生产知识与理解。
 
@@ -111,6 +111,8 @@ connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, y
 ## 教育人工智能中的理论使用问题
 
 本领域的理论化参差不齐。[[limitations-in-aied-research|Limitations in AIEd research]] 记录到，AIEd 研究经常薄弱地或不加批判地使用理论——这是与可复现性和测量缺口并列的反复出现的方法论弱点。综述发现许多 AIEd 论文浅层地使用理论或完全不用理论（例如 [[llm-critical-thinking-teamwork-review|literature reviews]] 指出少有研究把干预奠基于学习理论）。这使得理论*发展*——以及理论*使用*——既是一项学术产出，也是一个质量议题，并与 [[research-methods-aied|research methods]] 和 [[ai-ed-evaluation|人工智能教育评价]] 相连。
+
+框架发展在证伪之前还有一关：将要应用某个分类法的人，是否以同样的方式理解它的类别。在一所新西兰职业与高等教育机构，三名学术人员对 AI-Teacher Teaching Tasks Spectrum 的八个分类作出评定，得到的 Fleiss' kappa 为 0.73，被视为高度一致，并作为一项迭代式[[ai-ed-evaluation|框架评估]]议程的第一步提出。这项检验有天花板——评审小组认可了程序性的层级，拒绝对共同应用与评价性的层级作出判断，并在创造性与激励性工作上出现分歧——因此，对三名读者而言的可读性已经确立，而该框架的核心分配仍未受检验（[[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh 等，2025]]）。
 
 ## 与教育人工智能哲学的关系
 

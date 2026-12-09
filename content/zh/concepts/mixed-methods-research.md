@@ -1,13 +1,13 @@
 ---
 title: 混合方法研究
 created: "2026-08-24T02:10:00-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
 translation_of: concepts/mixed-methods-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:22:50-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -25,11 +25,11 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **混合方法研究（Mixed-methods research）** — 在单一研究中有意结合[[quantitative-research|定量]]与[[qualitative-research|定性]]两条脉络的设计与实践，使它们的优势互补、弱点互抵。在[[ai-education|教育中的人工智能]]中，混合方法设计被广泛使用，因为 AI 的效应既可测量（[[learning-gains|学习增益]]、[[student-engagement|参与]]）又富含意义（信任、[[agency|能动性]]、身份）—— 而单靠一份调查或一次访谈都无法同时捕捉两者。
+> **混合方法研究（Mixed-methods research）** — 在单一研究中有意结合[[quantitative-research|定量]]与定性两条脉络的设计与实践，使它们的优势互补、弱点互抵。在[[ai-education|教育中的人工智能]]中，混合方法设计被广泛使用，因为 AI 的效应既可测量（[[learning-gains|学习增益]]、[[student-engagement|参与]]）又富含意义（信任、[[agency|能动性]]、身份）—— 而单靠一份调查或一次访谈都无法同时捕捉两者。
 
 ## 值得思考的问题
 
-- 假设一份调查显示学生对一个 AI 工具满意度高，但考试成绩没有提高。哪个数字是“对”的？本页主张，结合定量与定性脉络能让彼此解释对方 —— 一次访谈如何能解释数字单独不能解释的东西？
+- 假设一份调查显示学生对一个 AI 工具满意度高，但考试成绩没有提高。哪个数字是“对”的？本页主张，结合定量与[[qualitative-research|定性]]脉络能让彼此解释对方 —— 一次访谈如何能解释数字单独不能解释的东西？
 - 一种常见观点认为，数字是客观的、访谈是轶事的，所以定量证据更优越。本页却把两者视为互补 —— 数字带来广度与精确，词语带来深度与意义。一个缺乏情境的数字何时比一次访谈更具误导性？
 - 有一种设计模式（序贯解释式）先收集定量数据，再用访谈来解释出人意料的结果。你能想到一个教育结果，它在数值上令人困惑，直到定性叙述揭示了机制？
 - 三角互证是核心价值：当独立脉络收敛时，信心上升，而当它们分歧时，这一差异本身便是有信息量的。你可曾有过关于同一事物的两个证据来源相互矛盾 —— 你从冲突中学到了什么？
@@ -64,6 +64,8 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 - **设计与评价。**[[genai-feedback-design-multisite-experiment|一项关于 GenAI 反馈设计的多站点实验]]把实验结果测量与来自学习者的定性反馈结合，把定量效应估计与设计指引整合起来。
 
 - **大型试验内部的过程证据。****[[mata-sustaining-ai-enabled-student-support-2026|Mata 等（2026）]]**把对管理者的系统观察与讨论，与一项横跨八个学期、8,708 名学生、功效足以检测 0.05 个标准差效应的四年随机评价配对，使同一研究既解释了维持一个[[conversational-ai|聊天机器人]]项目的组织条件，又报告了关于 GPA 与坚持性的紧致有界零结果。
+
+- **一条脉络也可能失去它原本要做的比较。** 在三所校园的一项配对调查中，34 名教职员与 234 或 235 名学生回答了十个平行条目，随后 33 名教职员与 121 名学生的自由文本被合并进一次主题分析。评分可以按角色比较；叙述却不能。两者之间的分歧——教职员对检测器的评分高于学生，而两个角色的开放文本都不认可它们——被留作无法解释。整合要求[[qualitative-research|定性脉络]]承载定量脉络所比较的分组变量（[[roe-genai-future-feedback-student-staff-perspectives-2024|Roe 等，2024]]）。
 
 - **对一项政策现象作三角互证。**一项对 EdTech 中学生隐私推迟的研究，把十二次半结构化访谈与一份由两名编码者按评分者间信度（平均 Cohen's κ = 0.781）打分的 48 平台文件审计配对，用访谈解释隐私为何被推迟、用审计显示推迟所产生的披露模式 —— 这是一种收敛式设计，任一脉络单独都无法支撑该主张（[[edtech-privacy-deferral-2026|Nair 与 Greenstadt，2026]]）。
 

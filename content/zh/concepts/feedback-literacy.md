@@ -1,7 +1,7 @@
 ---
 title: 反馈素养
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -12,7 +12,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T23:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 ## 反馈素养如何出现在研究中
 
 - **反馈素养作为 AI 反馈价值的调节变量：** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza 等人（2026）]] 表明，反馈素养调节 ChatGPT 接受度与 [[self-regulated-learning|自我调节学习]] 之间的联系：素养较强的学生从 AI 反馈中感知到更大的 SRL 收益，而素养较弱的学生则显示出极小甚至负面（[[cognitive-offloading|过度依赖]]）的效果。反馈素养是学生能否「读懂」AI 反馈的边界条件。
-- **反馈素养作为从 GenAI 使用到批判性思维的路径：** 在 421 名中国本科生中，GenAI 使用与 [[self-report-measures|自陈]] 批判性思维的关联几乎完全经由 GenAI 反馈素养传递（β=0.185，占总效应的 71.98%），且该路径随反思性思维上升而增强（moderated mediation 指数 = 0.030）（[[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan 等人（2026）]]）。
+- **反馈素养作为从 GenAI 使用到批判性思维的路径：** 在 421 名中国[[undergraduate-education|本科生]]中，GenAI 使用与 [[self-report-measures|自陈]] 批判性思维的关联几乎完全经由 GenAI 反馈素养传递（β=0.185，占总效应的 71.98%），且该路径随反思性思维上升而增强（moderated mediation 指数 = 0.030）（[[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan 等人（2026）]]）。
 - **反馈素养预测从 AI 辅助写作中学习：** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins 等人（2026）]] 发现，在一项 AI 增强的写作任务中，反馈素养是作文成绩唯一显著的正向预测因子，而 [[liu-deris-ai-feedback-literacy-uptake|Liu 与 Deris（2025）]] 开发并验证了 AI 反馈素养（AIFL）量表，并显示它预测反馈的采纳。
 - **素养与投入的循环是双向的。** 一项针对 399 名中国本科生的三波随机截距面板研究发现，AI 反馈素养预测之后的能动性投入（β = 0.222），反向路径同样强（β = 0.263），Wald 检验无法区分两者的大小（[[ai-feedback-literacy-agentic-engagement-panel-2026|Xu（2026）]]）。
 
@@ -80,6 +80,8 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 - **反馈素养可以被教授，而 AI 可以提供练习材料。** 一份概念指南让教师生成一个分级的 AI 作业样本谱系：满足全部、部分和零项标准，然后带领学生经历示范批评、有引导的课堂分析与独立评价（[[ai-feedback-literacy-assessment-as-learning-2026|Pennington 与 Hock（2026）]]）。
 
 - **反馈素养是 AI 反馈通往自我调节的路径。** 在一项对 520 名中国本科生的两波研究中，[[yuan-genai-feedback-writing-self-regulation-2026|Yuan（2026）]]发现，反馈素养承载了生成式 AI 反馈使用与后续写作自我调节之间关联的 32.4%，而经由降低写作焦虑的路径为 9.1%。
+
+- **追问是一种独立的能力，而不只是更多地寻求反馈。** 一份包含 26 个条目的 AI 反馈素养行为量表在 489 名中国本科生中完成验证，它把信息寻求与*追问和互动*区分开来：追问理由、质疑某项建议，并提出反对它的证据（[[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang、Ma 与 Tu（2026）]]）。它的条目网络把可信度判断与批判性互动聚成一个密集的聚类，其中判断建议是否符合自身需要、并将其应用于当前任务，是通往其他维度的最强桥梁。
 
 ## 为什么反馈素养对教育中的 AI 重要
 
@@ -99,6 +101,6 @@ AI 在两个方向上改变反馈，两者都提高了反馈素养的赌注。�
 
 ## 常见误解
 
-- **"AI 反馈直接提升批判性思维。"** 在 **421 名中国本科生**中，GenAI 使用与[[self-report-measures|自陈]]批判性思维的关联**经由反馈素养传递**。素养是中介，因此只增加 AI 反馈而不建设阅读它的能力的干预，针对的是错误的项。
+- **"AI 反馈直接提升批判性思维。"** 数量并不是机制：只增加 AI 反馈而不建设阅读它的能力，针对的是错误的项；而[[self-report-measures|自陈]]的增益并不是经过实证的增益。
 - **"素养是前提，而不是结果。"** 一项对 **399 名中国本科生**的**三波随机截距面板**发现，AI 反馈素养预测**之后**的能动性投入（**β = 0.222**），因此这个循环是双向的。它是动态的，而不是一次通过的关卡。
 - **"可操作性才是让反馈改变写作的东西。"** 在**两个各 48 名学生的完整班级**的三个写作、反馈、修改循环中，**理解**才是承载修改收益的维度。学生无法解析的反馈，不会因为变得更可操作而改善。

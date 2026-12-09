@@ -1,9 +1,9 @@
 ---
 title: 學習設計
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 translation_of: "concepts/learning-design"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
@@ -79,6 +79,8 @@ Aila 試驗為那個型態提供了一個備課時間的數字。在其隨機分
 共創是設計實務中關係性工作最不可替代的部分。[[zeivots-postdigital-co-design-genai-2025|Zeivots 等人（2025）]]把[[generative-ai|生成式 AI]]當作不可靠的協作者，而非起草工具，並圍繞那份不可靠性建構一個三階段序列：模型挑動、複數化並促進，而團體詰問它的框架、生成反向敘事，並主持審議本身。留給人的是協商——哪些聲音缺席、團體採用哪個框架，以及共同的理解會是什麼。這篇文章是十九位作者的集體論壇，沒有實驗，因此這個序列是關於實務的提案，而非經過檢驗的方法。
 
 一個三門課的 MOOC 系列把設計者自己的工作流程當作教學對象，把工具特定的示範與長青的設計原則分開，使教材能在模型改版後存活（[[quintana-generative-ai-learning-design-partner-2025|Quintana 等人（2025）]]）。
+
+**關懷與正義是設計階段的承諾，而不是收尾的模組。** 三位在埃及與南非工作的教育發展人員描述一個以參與、正義、關懷與實踐為基礎的關懷式學習設計模型，並據此主張 AI 素養課程應在引入工具之前先建立批判意識（[[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali、Pallitt 與 Gachago，2026]]）。在他們的論述中，課程末尾的一週倫理課來得太晚——學生早已與工具形成了習慣。設計上的後果是：誰能發聲、誰的知識被再現、誰承擔成本，都必須在選擇活動時就底定，而不是在審查課程大綱時才處理。
 
 ## 學習設計如何決定學習增益
 

@@ -1,7 +1,7 @@
 ---
 title: 学习设计
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T14:05:37-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -92,6 +92,8 @@ Aila 试验为这一模式给出了一个备课时间的数字。在其随机化
 
 一个三门课程的 MOOC 系列把设计者自己的工作流当作教学内容，把特定工具的演示与长期有效的设计原则分开，使材料能经受模型版本更替（[[quintana-generative-ai-learning-design-partner-2025|Quintana 等人（2025）]]）。
 
+**关怀与公正是设计阶段的承诺，而不是收尾模块。** 三位在埃及与南非工作的教育发展工作者描述了一个以参与、公正、关怀与实践为基础的关怀性学习设计模型，并据此主张 AI 素养课程应先建立批判意识，再引入工具（[[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali、Pallitt 与 Gachago（2026）]]）。在他们看来，课程末尾的伦理周来得太晚 —— 学生此时已对这些工具形成了习惯。其设计后果是：谁发言、谁的知识被表征、谁承担代价，都必须在选择活动时就确定下来，而不是在审核教学大纲时才确定。
+
 ## 学习设计如何决定学习增益
 
 学习设计是决定人工智能产出[[learning-gains|学习增益]]还是只是人工智能抬高的表现的杠杆。知识库的证据是一致的：**同一个人工智能工具依围绕它的学习体验如何设计，可以产生巨大增益或净伤害。** [[instructional-guidance-genai-learning|Hou 等人]]表明，一个基于学习理论的五步提问框架显著改善了高阶认知结果，而单有人工智能可得性则不然；[[genai-mindtool-generative-learning|心智工具]]与[[airis-cognitively-activated-ai-physics-2026|AIRIS]]框架保全了学习者的认知工作，从而得到持久增益（而非任务效率）。保护[[learning-gains|学习收益]]的设计选择 — 要求学生先尝试的脚手架、带无辅助结局测量的[[formative-assessment|形式性评估]]、以及使学习者始终是行动者的教学结构 — 镜像了该领域的发现（见[[learning-gains|学习收益]]）：当人工智能教练时是强增益，当它作答时是伤害。反之，设计拙劣的人工智能整合课程沦为[[cognitive-offloading|表现—学习差距]]的牺牲品，表面的成功掩盖了没有学习。
@@ -110,6 +112,8 @@ Aila 试验为这一模式给出了一个备课时间的数字。在其随机化
 
 **除了教学模型，还要采纳一个原则层面的框架。** 课程层面的模型结构一个设计；一个已发表的框架设定许多设计都应满足的标准。一个值得完整阅读的例子是 Digital Promise 的*Powerful Learning with Emerging Technology*，它把指导组织在三个原则之下 — 循证的、以学习者为中心的、建设技能的 — 每个都展开为实践与策略，并把[[privacy|隐私]]、[[explainable-ai|可解释性]]与公平附加到特定实践上，作为安全义务而非可选项。（[[powerful-learning-with-emerging-technology-2025|Mills (2025)]]）
 **把人工智能配置匹配到任务，而非匹配到复杂程度。** [[pchl-he-framework-genai-content-creation-2026|Nalyvaiko（2026）]]区分四个层 — 提示、情境、载体与已验证的循环 — 并应用一个最小充分层原则：使用能给出可验证结果的最不复杂配置，因为增加编排会带来协调、核验、隐私与理解的代价。
+
+**部署位置是第二个决定：模型被放进哪个环境。** 一个三年级计算艺术模块在 TouchDesigner 中运行一个预置的[[generative-ai|Stable Diffusion]]组件 —— 那是学生已经用来创作的基于节点的可视化编程环境 —— 因此在学生接触模型之前，本地嵌入以及文本与视觉数据的混合就已处理妥当。他们的精力花在模型对其材料做了什么上，而不是花在搭建推理栈上；13% 非常同意、45% 同意嵌入式版本比他们已熟悉的生成式系统更直观，另有 38% 持中立（[[leng-digital-art-education-computational-art-module-2026|Leng（2026）]]）。
 
 **使用基于角色的多代理工作流进行内容生产。** 不用一个通用提示，而是编排不同的代理/角色（教学教师、教学设计者、课程协调者）通过一条明确的流水线协作 — 这镜像真实课程团队如何工作，并产出比单一提示更完整的材料。（[[instructional-agents-multi-agent-course-gen|Yao (2026)]]）（[[wang-multi-agent-systems-learning-designers-2025|Wang (2025)]]）
 

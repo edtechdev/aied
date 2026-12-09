@@ -1,7 +1,7 @@
 ---
 title: 作为系统的学习环境
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-cont
 
 **行动者网络理论。**[[trikonet-trivalence-co-creativity-2026|TriKoNet]]把非人制品当作构成性的网络参与者，而不是人类使用的工具，并把创造力建模为社会技术网络的一种涌现效应——通过问题化、利益赋予、招募与动员而追踪的稳定化、去稳定化与再稳定化的三元互动。它在此处的贡献是坚持认为：AI 智能体是网络中的一个行动者，而非某个行动者的工具，而其效果是通过网络的再稳定化显现的，而非通过其功能特征。
 
+一个学习空间是被生产出来的，而非给定的，而其生产横跨各个层次。Dyer 与同事以 Lefebvre 的三元辩证解读了 22 位年轻人的 16 次会谈，把模型的训练默认设置与它对残障的假设放进构想空间，把一位学习者希望自己在图像中被看见的愿望放进生活空间，把他点击“重新生成”放进空间实践。排斥出现在三者的碰撞之中，因此在某件专门打造的图像工具抹除那位要求看见自己与朋友的孩子之前，课程或机构层次上什么都不会改变。表征性的默认设置是环境的一种属性，可在[[learning-design|学习设计]]中检验，而不只是靠[[bias-mitigation|偏见审计]]（[[dyer-young-people-generative-ai-learning-spaces-2026|Dyer 等，2026]]）。
+
 **连接主义。**连接主义是最直接允许把学习环境视为节点与连接的网格、而非容纳个体心智的容器的传统。
 
 ## 在研究中使用这一立场
@@ -102,7 +104,7 @@ connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-cont
 
 ## 与相关概念的联系
 
-[[ai-education|AI 教育]]是总括性概念，而这一立场是它的分析视角之一。这一立场在课程层面上与[[learning-design|学习设计]]和[[curriculum-design|课程设计]]最接近，并与[[research-methods-aied|研究方法]]和[[ai-ed-evaluation|评价]]接近，后二者决定一项研究测量哪个层次。[[governance|治理]]、[[educational-policy-ai|政策]]与[[institutional-ai-infrastructure|机构基础设施]]拥有机构层面；[[change-management|变革管理]]是把一个机构从一个稳定状态移向另一个稳定状态的实践。
+[[ai-education|AI 教育]]是总括性概念，而这一立场是它的分析视角之一。这一立场在课程层面上与学习设计和[[curriculum-design|课程设计]]最接近，并与[[research-methods-aied|研究方法]]和[[ai-ed-evaluation|评价]]接近，后二者决定一项研究测量哪个层次。[[governance|治理]]、[[educational-policy-ai|政策]]与[[institutional-ai-infrastructure|机构基础设施]]拥有机构层面；[[change-management|变革管理]]是把一个机构从一个稳定状态移向另一个稳定状态的实践。
 
 它的理论邻页是[[learning-theories|学习理论]]与[[theories-and-frameworks|理论与框架]]；[[activity-theory-aied|活动理论]]提供了矛盾诊断；[[distributed-cognition|分布式认知]]与[[situated-learning|情境学习]]把认知定位在人与情境之间；[[network-analysis|网络分析]]则把部分与相互作用的图景操作化为一种方法。
 
@@ -111,7 +113,7 @@ connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-cont
 ## 实践启示
 
 - **教师。** 先点名一项变革瞄准的层级，再追问向上一个层级和向下一个层级各有什么在移动。
-- **课程设计者。** 在把某个结果归咎于工具之前，先检查制度规则与评价政策给课程带进了什么，因为那个结果可能是环境造成的。
+- **[[learning-design|课程设计]]者。** 在把某个结果归咎于工具之前，先检查制度规则与评价政策给课程带进了什么，因为那个结果可能是环境造成的。
 - **教师发展人员。** 寻找单向循环：只报告而不使行动成为可能的仪表盘，会让教师的判断停在原处。
 - **管理者。** 把工作量、支持与采购同试点一并规划，因为课程层面的成功变革通常正是在这里止步。
 - **研究者。** 分别陈述你测量的层级和你主张的层级，然后点明效应在两者之间跨越的机制。

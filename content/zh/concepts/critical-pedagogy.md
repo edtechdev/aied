@@ -1,7 +1,7 @@
 ---
 title: 批判教育学
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -11,7 +11,7 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -106,6 +106,8 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 **对研究者**
 
 - 报告课堂中投入模式的分布，而不只是平均使用量，因为均值会掩盖是否存在任何批判实践。
+
+批判性 AI 素养把这套教学立场具体应用于 AI 系统；其课堂实践与证据见[[critical-ai-literacy|批判性 AI 素养]]。
 
 ## 常见误解
 

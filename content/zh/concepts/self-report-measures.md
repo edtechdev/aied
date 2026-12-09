@@ -1,7 +1,7 @@
 ---
 title: 自我报告测量
 created: "2026-09-12T11:05:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -14,7 +14,7 @@ connected_faqs: [evaluating-ai-interventions-methods, does-ai-help-students-lear
 confidence: high
 methods: [quantitative-research, research-methods-aied, qualitative-research]
 translation_of: concepts/self-report-measures
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -58,7 +58,7 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 
 ## 自我报告能确立什么、不能确立什么
 
-自我报告很适合态度、信念、意图、对工具的感受、情感状态，以及自我判断的信心或难度。一项对 394 项 GenAI 高等教育研究的范围综述发现，调查量表是最常被报告的评估方法（269 项研究，68.3%），多于测验/小测/[[rubrics|评分细则]]（185，47.0%）与制品分析（167，42.4%）（[[mapping-genai-higher-ed-scoping-review|Lin 等（2026）]]）。它不适合行为，而且它完全无法测量学习：一个人相信自己学到了什么，这本身是一种感受，而本知识库把知觉到的学习当作与[[learning-gains|学习增益]]不同的量来处理。
+自我报告很适合态度、信念、意图、对工具的感受、情感状态，以及自我判断的信心或难度。一项对 394 项 GenAI 高等教育研究的范围综述发现，调查量表是最常被报告的评估方法（269 项研究，68.3%），多于测验/小测/[[rubrics|评分细则]]（185，47.0%）与制品分析（167，42.4%）（[[mapping-genai-higher-ed-scoping-review|Lin 等（2026）]]）。它不适合行为，而且它完全无法测量学习：一个人相信自己学到了什么，这本身是一种感受，而本知识库把知觉到的学习当作与学习增益不同的量来处理。
 
 其后果是一组在结果部分看起来相似、强度却不同的主张：
 
@@ -83,8 +83,9 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 
 行为轨迹能区分自我报告量表无法区分的学习者：[[cognitive-offloading-llm-synthesis-writing|Poquet 等（2026）]]发现，在论文写作授权比例从 80% 到 2% 的卸载画像之间，自我报告的认知负荷并无显著差异，而卸载最重的学习者仍报告了最高的心理需求。
 
-[[ai-literacy-assessment-misalignment|一项为教师人工智能素养建立平行的自我报告与客观测量的研究]]发现，在 288 名教师的样本中，**自我报告因子与客观因子之间只有弱一致性（r = 0.07 到 r = 0.24）**，验证性因子分析支持两种测量的构念效度，同时显示出**自我报告因子与客观因子之间的低相关**。两件工具都可信；它们只是测量了不同的东西。在 288 名教师的完整样本中，客观因子与自我报告因子之间的相关性从 r = 0.07 到 r = 0.24，而[[latent-profile-analysis|潜在剖面分析]]发现 43 名教师自评高而在客观测量上得分较低，另有 59 名呈现出相反的模式。
-两项题目就足以制造出这一差距。在一项对[[martinez-genai-accessibility-minnesota-educators-2026|明尼苏达州教育者的调查]]中，83.1% 认可“生成式人工智能有益于可及性”这一说法，而 31.9% 报告为此目的使用它。第二道题是“全选”题，因此未勾选把“不使用”与“没有看到该选项”混为一谈——这是题目措辞的产物，而非关于教育者的发现。
+[[ai-literacy-assessment-misalignment|一项为教师人工智能素养建立平行的自我报告与客观测量的研究]]发现，在 288 名教师的样本中，**自我报告因子与客观因子之间只有弱一致性（r = 0.07 到 r = 0.24）**，验证性因子分析支持两种测量的构念效度，同时显示出**自我报告因子与客观因子之间的低相关**。两件工具都可信；它们只是测量了不同的东西。
+
+两项题目就足以制造出这一差距。在一项对[[martinez-genai-accessibility-minnesota-educators-2026|明尼苏达州教育者的调查]]中，83.1% 认可“生成式人工智能有益于可及性”这一说法，而 31.9% 报告为此目的使用它。第二道题是“全选”题，因此未勾选把“不使用”与“没有看到该选项”混为一谈——这是题目措辞的产物，而非关于教育者的发现。在 288 名教师的完整样本中，客观因子与自我报告因子之间的相关性从 r = 0.07 到 r = 0.24，而[[latent-profile-analysis|潜在剖面分析]]发现 43 名教师自评高而在客观测量上得分较低，另有 59 名呈现出相反的模式。
 
 [[jin-glat-genai-literacy-assessment|GLAT]]从另一方向得出同一结论：其 20 项基于表现的测验，在一项 83 名学生的被试内研究中预测了在[[generative-ai|生成式人工智能]]支持的学习任务上的表现，**而自我报告的 ChatGPT 素养则没有**。作者的表述直白——这一领域的工具绝大多数依赖自我报告的调查，“它们捕捉到的是知觉到的而非实际的能力，并易于偏差与高估”。
 
@@ -110,7 +111,7 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 
 满意度是这份文献中最常被自我报告的结果，出现在 63 项研究中。它作为学习的代理也最弱，而研究本身含有对此的明确论证。
 
-- [[sequenced-ai-feedback-learning|关于序列化人工智能反馈的工作]]直接陈述了设计原则：用户满意度与行为参与都不是学习增益的可靠代理，因此学习必须被直接测量。
+- [[sequenced-ai-feedback-learning|关于序列化人工智能反馈的工作]]直接陈述了设计原则：用户满意度与行为参与都不是[[learning-gains|学习增益]]的可靠代理，因此学习必须被直接测量。
 - [[puech-pedagogical-steering-llm-productive-failure-2025|关于教学性引导]]指出，当前的[[llm|语言模型]]被指令调优为最大化用户满意度的有用助手，而导学者的目标是最大化学习——两个目标可能冲突，这使满意度成为一个可能误导的目标，而不只是一个弱的。
 - [[preferred-scaffolding-ai-mathematical-modeling|一项脚手架研究]]主张，知觉到的有用性、易用性与即时满意度不应被视为[[scaffolding|脚手架]]有效性的充分指标。
 - [[nie-personavlm-long-term-personalization-2026|关于人格对齐的学生建模]]观察到，为用户满意度优化与为学习结果优化不是一回事，二者可能分开。
@@ -132,12 +133,15 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 - **信度与结构。**在本语料中，因子验证过的工具反复出现，从[[teacher-education-ai-literacy-sdt-2026|扎根于自我决定理论的教师人工智能素养测量]]，到用[[technology-acceptance-model|TAM]]与 SEM 建模、见于[[acceptance-ai-english-tools-2026|人工智能辅助语言工具研究]]的接受度量表。
 - **比较群体时的不变性。**一个跨总体表现不同的量表无法支撑比较。[[same-ai-different-pathways|多组 SEM 工作]]在报告其间接效应的同时报告了测量不变性检验（结构、度量、标量），而[[genai-thoughtless-use-self-directed-learning-2026|一项瑞士—中国比较]]发现只有内在价值达到度量不变性而非标量不变性——这是一个被陈述而非隐藏的局限，它约束了其跨国差异能意味着什么。
 - **在胜任力是构念处有一个表现替代。**GLAT 的 20 道选择题存在，恰恰是因为自我报告无法承载胜任力主张。
+- **经过验证的量表仍然需要看不见处理条件的受访者。** 一份专门构建的 26 题深度思考量表（α = .899，KMO = .848，四个维度，在 166 名学生中试点）是一项班级间试验的唯一结果测量，而学生知道哪个班配了智能体，因此其 86.50 到 77.80 的比较，是知情组之间的一次自我报告差异（[[wang-teaching-agents-deep-thinking-junior-secondary-2026|Wang 等（2026）]]）。
 
 **这一领域的多数工具报告信度，几乎没有一个报告效度。** [[kharbach-k12-ai-literacy-frameworks-scoping-review-2026|Kharbach 等人（2026）]]引用 Su 等人对 36 项 AI 素养研究的综述，该综述发现 63.8% 的工具报告了信度证据，报告效度证据的不到 20%。同一综述在 50 个 [[k-12]] 框架中只找到一件生成式 AI 专用工具，即 27 个题项的 GAIAS。一个量表内部一致，并不能说明它测量了标题所称的构念。
 
 一项近期的教师调查以极端的形式展示了这种失效。[[moreira-choez-explainable-ml-faculty-digital-competence-2026|Moreira-Choez 等（2026）]]向 315 名大学教师施测了 300 个题项，报告总量表的 α = 0.997，且未做因子分析，而一个朴素贝叶斯模型却把 315 名受访者中的 314 名正确分类（准确率 0.9968）到低、中、高三个能力档。一件题项表现近乎重复的工具，可以仅凭少数人口学与机构变量就被几乎完美地预测，因为它携带的独立信息很少：作者在 SHAP 分析中发现所属机构是全球范围内的最大贡献者，而界定三个档位的切点并未保留。
 
 前测—后测的措辞可以制造出它所报告的变化。在一项 AI 模拟病人的两队列试点中，[[tischkau-ai-simulated-patient-formats-2026|Tischkau 等（2026）]]把接触前的题项表述为期望，把接触后的题项表述为体验，于是差值分数比较的是一个期望与一段记忆。他们暂定的 BSLS-P 在各次施测中返回的分量表 alpha 从 −0.39 到 0.87，而那些并不一起变动的题项集合仍然承载了一项心理安全的主张。
+
+一致的措辞并不能消除这种虚高。当一场六十分钟的图书馆工作坊用同样的五点题项，在前后两次调查了 43 名一年级学生时，同意自己了解 ChatGPT 如何工作的比例从 38% 升至 85%，提示信心从 51% 升至 79%。而那道关于模型如何生成输出的单项选择题，只从 33% 移到 44%。这样大的一次信心增益，旁边只有如此小的一次知识增益，且发生在同一次活动之中，说明信心题项回应的是这场活动本身，而不是一项[[learning-gains|学习增益]]（[[archambault-chatgpt-workshop-ai-literacy-2025|Archambault 等（2025）]]）。
 
 ## 抽样、回答与非回答
 
@@ -148,6 +152,7 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 - [[ai-pedagogical-orientation|一项教师研究]]取自 572 位受邀获奖者中的 90 位[[stem-education|STEM]]教师——16%。
 - [[student-genai-use-views-writing|一项社会学调查]]从 844 位受邀者中获得 504 位受访者，作者指出回复率因问题而异。
 - [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|一项德尔菲研究]]以 17 位受访者完成了第一轮，这是一个它直言的局限。
+- 未匹配的两次施测与低回复率是两种不同的缺陷。在一个为期十周的本科设计模块中，47 名学生在第 1 周回答了态度问卷，第 10 周为 37 名，而报告从未说明有多少人两次都回答了，于是一项队列层面的变化在缺少配对样本的情况下被描述出来。其中没有检验、效应量或置信区间，而自我报告的图像生成使用，从 74% 的新用户移到 41% 的常规用户，却被归因于课程设计（Huang 等，2026）。这首先是一个[[assessment-validity|评估效度]]问题，其次才是统计问题：流失与变化被混淆，而配对差值无法从已印出的内容计算（[[huang-dual-phase-design-learning-generative-ai-2026|Huang 等，2026]]）。
 
 自我选择使这一点复合。[[chatgpt-inoculation-training-verification-2026|一项接种研究]]招募了 782 名参与者，从一个自我报告的 ChatGPT 使用者的便利样本中保留了 100 个有效个案；[[genai-assisted-problem-posing-physics-2026|一项物理研究]]让学生自选进入一项加分任务，可能把看法向随和者倾斜并排除怀疑者。
 
@@ -176,6 +181,7 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 - 留意单一来源设计。如果预测变量与结果都来自同一份问卷、同一时间点，关联与共同方法方差以及与所提出的理论都相容。
 - 把满意度当作设计信号，而非学习结果。高满意度加未检验的学习，是人工智能工具评价中的标准配置，而本语料显示二者分开。
 - 偏好那些展示其工作过程的研究：陈述的回复率、陈述的局限，以及至少一个不来自询问的证据来源。
+- **检查哪个方向才算进步。** 一个为期十周的人工智能社会性科学议题单元在 1–7 取向量表的全部四个维度上都出现了下降（生态世界观从 5.53 降到 4.94），而作者依据访谈证据把这一下降读作成长；当谦逊本身是目标时，更低的分数正是学习所预测的结果（[[chen-leung-ai-ssi-intellectual-humility-2026|Chen 与 Leung（2026）]]）。
 
 ## 常见误解
 

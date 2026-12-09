@@ -1,7 +1,7 @@
 ---
 title: "社会科学教育"
 created: "2026-11-18T03:22:59-05:00"
-updated: "2026-11-18T03:22:59-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -17,7 +17,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [discipline-specific-aied, humanities-education, stem-education, business-education, civic-and-political-education, environmental-education, assessment-validity, research-methods-aied]
 connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, csaszar-ai-management-education-2026, espino-ai-business-education-review-2026, drummond-genai-business-schools-framework-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, daniel-ai-sustainability-scoping-review-2026, aied-carbon-footprint-reporting, ai-assisted-inquiry-ssi-climate, hawkins-feedback-literacy-ai-essay-writing, critical-genai-use-predictors, student-genai-use-views-writing, wells-genai-research-assistant-sociology-2026, farazouli-navigating-uncertainty-teachers-genai-2026, richmond-nicholls-genai-psych-feedback-ai-literacies, ai-tutor-statistical-programming-adoption-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, adaptive-virtual-patient-psychotherapy-training, burke-ai-proliferation-college-students-replication-2026, baudin-ai-generated-mcq-psychology-exams-2025, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, dixon-buchmann-llm-reliability-sociology-quiz-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, garcia-alonso-chatgpt-acceptance-social-science-students-2024]
@@ -60,7 +60,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 ## 集群的薄弱之处
 
-**心理学：被取样的次数多于被研究的次数。** 该学科现在有了自己的页面——[[psychology-education|心理学教育]]——因为它承载的课程级证据比集群其余部分的总和还多。以下是集群层面的概述以及该页面存在的原因。大多数心理学证据来自那些把心理学学生当作便利被试招募、而非考察心理学课程的研究。有四项例外考察了课程本身。[[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond 与 Nicholls]]在一门二年级心理学"媒体作业"中用 ChatGPT 替换了同伴评估，该任务要求把一篇已发表文章改写成媒体发布稿与视频。[[ai-tutor-statistical-programming-adoption-2026|Préau 及同事]]在图宾根为心理学本科生的一门为期一学期的 R 编程课部署了"R-Tutor"，研究经预注册且为纵向设计。
+**心理学：被取样的次数多于被研究的次数。** 该学科现在有了自己的页面——[[psychology-education|心理学教育]]——因为它承载的课程级证据比集群其余部分的总和还多。以下是集群层面的概述以及该页面存在的原因。大多数心理学证据来自那些把心理学学生当作便利被试招募、而非考察心理学课程的研究。有四项例外考察了课程本身。[[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond 与 Nicholls]]在一门二年级心理学"媒体作业"中用 ChatGPT 替换了同伴评估，该任务要求把一篇已发表文章改写成媒体发布稿与视频。[[ai-tutor-statistical-programming-adoption-2026|Préau 及同事]]在图宾根为心理学[[undergraduate-education|本科生]]的一门为期一学期的 R 编程课部署了"R-Tutor"，研究经预注册且为纵向设计。
 
 另有两项研究检验心理学学生知道什么、如何判断。[[mental-health-literacy-students-llms-2026|Richter 及同事]]把 30 条心理健康陈述交给 150 名心理学学生，以及四个大语言模型各 80 次运行。[[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed 及同事]]用六个情境小故事检验 AI 素养是否能预测 531 名本科生在应用情境下的伦理判断。
 

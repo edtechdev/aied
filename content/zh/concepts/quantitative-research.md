@@ -1,14 +1,14 @@
 ---
 title: 量化研究
 created: "2026-08-24T02:05:00-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
 confidence: high
 methods: [quantitative-research, research-methods-aied]
 translation_of: concepts/quantitative-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-02T19:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:

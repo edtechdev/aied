@@ -1,7 +1,7 @@
 ---
 title: 学生支持与成功
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-11-29T16:15:39-05:00"
+updated: "2026-12-09T17:00:00-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -15,7 +15,7 @@ level: [higher ed, undergraduate]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,7 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 相关研究可归为五类职能，其边界之所以重要，是因为各类职能附带的证据强度不同。
 
 一项对 AI 赋能学习者支持的 61 项研究综述发现，该领域集中于[[adaptive-learning|自适应系统]]与[[personalized-learning|个性化]]（41 次使用）以及画像与预测（30 次），聊天机器人与推荐系统承担入学与日常询问。它同样发现了缺口：没有任何干预针对学习者过渡阶段，只有两项研究指明了学生子群，因此多数系统中的“通用学习者”只是一个统计平均值（[[cefa-ai-learner-support-review-2026|Cefa 等，2026]]）。
+使用通用聊天机器人寻求情感支持的学生，要求把升级机制设计成连接，而不是转介：23 位工作坊参与者指明了维持互动、可操作的指示、可触及的去处，以及校准过的紧迫感（[[beyond-helpline-number-students-safer-gpai-2026|Dash 等，2026]]）。
 
 **外展与沟通。** 机构面向学生大规模发送消息，而最强的评估检验的是消息是否真的改变了什么。一项针对加州州立大学北岭分校非生成式短信聊天机器人 CSUNny 的四年随机研究，跟踪了两个本科生队列（N = 8,708）共八个学期（[[mata-sustaining-ai-enabled-student-support-2026|Mata、Russell 与 Page（2026）]]）。2018 年 7 月 31 日发出的一条注册提醒，使受处理学生在 8 月 16 日前注册的可能性提高了 34 个百分点，而到 9 月 15 日只提高 2 个百分点；Early Start 提醒使 6 月 7 日前的注册率提高 11 个百分点、6 月 22 日提高 20 个百分点。学生的接受度保持稳定：年度退订率从未超过 4%。佐治亚州立大学一项预注册的多学期试验，每周向两门大型异步课程的学生（N = 1,568 与 N = 915）推送两到三条定制消息，使获得 A 或 B 的几率相对于 61% 的对照组提高 4 个百分点，并使两门课程的 DFW 率各变化约 3 个百分点（[[chatbot-outreach-course-performance-2026|Meyer 等（2026）]]）。
 
