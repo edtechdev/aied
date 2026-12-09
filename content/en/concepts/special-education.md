@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Special Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-08T14:58:00-05:00"
+updated: "2026-12-09T09:07:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -11,7 +11,7 @@ level: [special education, k 12, higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 > **Special Education** — the design and delivery of instruction for learners with disabilities, spanning cognitive, physical, sensory, and neurodevelopmental differences. [[ai-education|AI in education]] [[research-methods-aied|research]] explores how AI tools can support diverse learner needs through [[personalized-learning|personalization]], [[scaffolding|adaptive scaffolding]], and accessible interfaces — while also examining the risks of [[ai-technologies|AI systems]] that overlook or marginalize disabled learners.
@@ -44,6 +44,7 @@ Special education is a domain where AI's capacity for personalization and adapta
 **AI-generated intervention content needs pre-generation controls, not only review.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] found practitioners rated the co-designed Social Story tool highly usable (SUS 86.8) yet called its images generically Western and its behavior tracker mismatched to goal-linked clinical judgment — constraints they would have set before generation.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] starts from the materials rather than from conversation: a vision-language model reads photographs of Shoebox Tasks — designed so the goal is visible in the objects — and turns them into a plan a Nao humanoid executes or demonstrates, reporting plan accuracy across six tasks and no learner data.
+- **Strategy instruction transfers to model-written passages.** Four high school students with disabilities moved from about 28 percent to above 98 percent on theme identification and evidence citation after SRSD instruction, and performance on AI-generated passages matched published ones ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue and Beach (2026)]]).
 - **Challenging behavior is where tutor [[benchmark|benchmarks]] stop.** Of 923 case-grounded dialogues drawn from special-education and educational-psychology literature, the best of 11 models satisfied a documented intervention in 55.8% of open-ended cases and 43.3% of long-term plans ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 
 ## Implications for special-education instructors
