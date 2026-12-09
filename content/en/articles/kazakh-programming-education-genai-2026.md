@@ -1,7 +1,7 @@
 ---
 title: "Transformation of Programming Education Methodology in the Context of Artificial Intelligence: A Literature Review, Conceptual Model, Kazakh-Language Pilot Study and Morphology-Aware Answer Selection"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-09T09:06:54-05:00"
+updated: "2026-12-09T10:05:23-05:00"
 type: article
 authors: ["Tukeyev, U.", "Rysbek, B.", "Мансурова, М."]
 published: "2026-12-08"
@@ -29,7 +29,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Tukeyev, Rysbek, and Mansurova (2026) combine a [[meta-analysis-systematic-review|literature review]], a conceptual model for AI-supported programming instruction, a small Kazakh-language pilot, and a technical experiment on answer selection. The model keeps three steps in order: the student reasons independently first, then verifies AI-supported responses critically, then applies the result unaided to a new task. In a Kazakh-language college pilot with 22 matched students, scores were 2.50 points higher, on a 100-point scale, in the AI-supported period than in the traditional period, and 14 of 22 students improved. The authors are unusually explicit that the design cannot attribute the gain to the method, because the periods covered different modules and the AI-supported period came later in the year. The paper is best read as a worked example of designing [[scaffolding]] around [[generative-ai]] rather than as evidence that the design raises achievement.
+> **Synthesis:** Tukeyev, Rysbek, and Mansurova (2026) combine a [[meta-analysis-systematic-review|literature review]], a conceptual model for AI-supported [[cs-education|programming]] instruction, a small Kazakh-language pilot, and a technical experiment on answer selection. The model keeps three steps in order: the student reasons independently first, then verifies AI-supported responses critically, then applies the result unaided to a new task. In a Kazakh-language college pilot with 22 matched students, scores were 2.50 points higher, on a 100-point scale, in the AI-supported period than in the traditional period, and 14 of 22 students improved. The authors are unusually explicit that the design cannot attribute the gain to the method, because the periods covered different modules and the AI-supported period came later in the year. The paper is best read as a worked example of designing [[scaffolding]] around [[generative-ai]] rather than as evidence that the design raises achievement.
 
 ## Key Findings
 
@@ -47,7 +47,7 @@ The conceptual model is the part with [[transfer-of-learning|transfer]] value. I
 
 ## The pilot, read honestly
 
-The pilot took place in a technical and vocational college because its programming modules had 108 scheduled hours and a formal, document-verified assessment system, conditions a general school could not easily reproduce. The authors report the descriptive difference on period-specific samples (84.52 versus 87.22) separately from the paired difference (2.50 points) and warn that the two should not be confused. Their own limitation section is unusually complete for a paper of this kind: different modules, a later period including a holiday interruption, no blinded re-grading, grades from non-identical assessments, unsupervised AI use not logged, and no measurement of performance at each stage of the model, so the difference cannot be attributed to the method as a whole or to any single step. Scores also sat high in both periods, which leaves compression at the ceiling as an alternative explanation for the smaller gain among the highest scorers.
+The pilot took place in a technical and [[vocational-education|vocational]] college because its programming modules had 108 scheduled hours and a formal, document-verified assessment system, conditions a general school could not easily reproduce. The authors report the descriptive difference on period-specific samples (84.52 versus 87.22) separately from the paired difference (2.50 points) and warn that the two should not be confused. Their own limitation section is unusually complete for a paper of this kind: different modules, a later period including a holiday interruption, no blinded re-grading, grades from non-identical assessments, unsupervised AI use not logged, and no measurement of performance at each stage of the model, so the difference cannot be attributed to the method as a whole or to any single step. Scores also sat high in both periods, which leaves compression at the ceiling as an alternative explanation for the smaller gain among the highest scorers.
 
 ## What the morphology experiment adds
 

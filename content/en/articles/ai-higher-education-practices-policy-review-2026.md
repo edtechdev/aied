@@ -1,7 +1,7 @@
 ---
 title: "A systematic review of the impact of artificial intelligence on educational practices and policy in higher education"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-09T09:06:54-05:00"
+updated: "2026-12-09T10:05:23-05:00"
 type: article
 authors: ["Amihere, A.", "Fute, A. Z."]
 published: "2026-12-08"
@@ -29,7 +29,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Amihere and Fute (2026) synthesize 20 studies of artificial intelligence in higher education, published between 2020 and early 2026, to ask what AI changes about teaching, learning outcomes, and policy. Four themes organize the evidence: AI-enhanced teaching and engagement, supported by 18 studies; institutional governance and readiness, 13; student adoption and acceptance, 18; and ethical, [[equity-in-ai-education|equity]], and [[academic-integrity|academic integrity]] concerns, 15. The review's conclusion is that the educational value of AI depends less on the technology than on pedagogically meaningful implementation, institutional readiness, educator capacity, responsible [[governance]], and equitable access. Because the included evidence is mostly cross-sectional surveys and qualitative case studies, that conclusion is offered as a reading of a fragmented field rather than a measured effect.
+> **Synthesis:** Amihere and Fute (2026) synthesize 20 studies of artificial intelligence in [[higher-ed|higher education]], published between 2020 and early 2026, to ask what AI changes about teaching, learning outcomes, and policy. Four themes organize the evidence: AI-enhanced teaching and engagement, supported by 18 studies; institutional governance and readiness, 13; student adoption and acceptance, 18; and ethical, [[equity-in-ai-education|equity]], and [[academic-integrity|academic integrity]] concerns, 15. The review's conclusion is that the educational value of AI depends less on the technology than on pedagogically meaningful implementation, institutional readiness, educator capacity, responsible [[governance]], and equitable access. Because the included evidence is mostly cross-sectional surveys and qualitative case studies, that conclusion is offered as a reading of a fragmented field rather than a measured effect.
 
 ## Key Findings
 

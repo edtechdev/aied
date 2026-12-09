@@ -1,7 +1,7 @@
 ---
 title: "Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-09T09:06:54-05:00"
+updated: "2026-12-09T10:05:23-05:00"
 type: article
 authors: ["Cheyne, E."]
 published: "2026"
@@ -28,14 +28,14 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Cheyne (2026) describes a deployed pipeline that turns state early learning standards, published as differently formatted PDFs, into one structured schema. The hard part is not reading the text but recovering the hierarchy: an indicator means something only under its domain, strand, and sub-strand, and the surface clues to that structure vary by state. One inexpensive model call infers each document's nesting levels and how they appear on the page, after which every element is classified by its position in that map rather than by its label. On annotated excerpts from six states the detector recalled every element, and the depth map cost 0.3 to 0.5 percent of a run. The paper is a deployment report for [[curriculum-design]] infrastructure, useful to anyone who needs standards, frameworks, or scope-and-sequence documents as data.
+> **Synthesis:** Cheyne (2026) describes a deployed pipeline that turns state [[early-childhood-elementary-ai-education|early learning]] standards, published as differently formatted PDFs, into one structured schema. The hard part is not reading the text but recovering the hierarchy: an indicator means something only under its domain, strand, and sub-strand, and the surface clues to that structure vary by state. One inexpensive model call infers each document's nesting levels and how they appear on the page, after which every element is classified by its position in that map rather than by its label. On annotated excerpts from six states the detector recalled every element, and the depth map cost 0.3 to 0.5 percent of a run. The paper is a deployment report for [[curriculum-design]] infrastructure, useful to anyone who needs standards, frameworks, or scope-and-sequence documents as data.
 
 ## Key Findings
 
 1. **Classifying by nesting position beat classifying by label.** With a per-document depth map inferred first, detector recall was 1.000 at every level in all six states, against a 95 percent lower bound of 0.973 on the 135 pooled golden elements.
 2. **Removing the depth map broke exactly the middle levels.** Domain and indicator recall stayed at 1.000, while strand recall fell to 0.920 and sub-strand recall to 0.833, because those levels are identified only by what they sit between.
 3. **The audit found one [[hallucination-risk|hallucinated]] element in 297 detections.** Pooled verified precision was 0.997, and on Kentucky, whose golden annotation is exhaustive, the precision figure is a true hallucination rate.
-4. **A single whole-document prompt failed where the pipeline held.** It lost recall on Colorado (0.429) and lost code accuracy on Kentucky, where 44 of 44 correct codes fell to 28, and California produced no parse at all because the response hit a 16,000-token output cap.
+4. **A single whole-document [[prompt-engineering|prompt]] failed where the pipeline held.** It lost recall on Colorado (0.429) and lost code accuracy on Kentucky, where 44 of 44 correct codes fell to 28, and California produced no parse at all because the response hit a 16,000-token output cap.
 5. **A deterministic rule-based extractor collapsed below the domain level.** It tied the model at domain (13 of 13) and then omitted 31 of 44 golden elements on Kentucky, missing structure rather than mislabelling it.
 6. **A complete document costs about four dollars and ten to thirteen minutes.** Kentucky's 52 pages and Colorado's 41 pages each ran in 17 to 18 detection chunks across four batches, with inference at 4.41 and 4.02 dollars respectively and OCR adding 0.60 to 0.80 dollars.
 

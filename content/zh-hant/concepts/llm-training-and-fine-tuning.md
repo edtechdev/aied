@@ -1,9 +1,9 @@
 ---
 title: 大型語言模型的訓練與微調
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-09T10:20:00-05:00"
 translation_of: "concepts/llm-training-and-fine-tuning"
-source_updated: "2026-11-29T02:35:00-05:00"
+source_updated: "2026-12-09T10:20:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 connected_concepts: [llm, ai-technologies, rag, prompt-engineering, reinforcement-learning, intelligent-tutoring, adaptive-learning, automated-assessment, automated-essay-scoring, ai-feedback-quality, educational-nlp, simulating-students, student-modeling, open-source, benchmark, assessment-validity, pedagogical-safety, ai-sycophancy, hallucination-risk, privacy, human-in-the-loop-ai, metacognition, scaffolding, ai-education]
-connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, tact-pedagogically-adaptive-esl-tutoring, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, jeon-isd-agent-bench-2026, wang-socratic-guides-heuristic-reinforcement-learning-2026, special-r1-rl-special-education, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, lee-pedagogy-r1-pedagogical-large-reasoning-model-2025, omniedu-open-educational-foundation-models-2026, garrod-edu-qurating-educational-data-curation-2026, lora-finetuned-control-systems-course-qa-2026, aiawe-automated-writing-evaluation, llm-graders-computer-science-exams-2026, iks-instruct-dataset-indian-knowledge, llm-children-reading-story-generation, bert-discourse-english-teaching-2026, nuclear-diffusion-text-to-image-learning-2026, distilling-self-explaining-lm-learning-analytics-2026, llm-unlearning-math-privacy, reflection-level-classification-hungarian-essays-2026, multimodal-item-parameter-estimation-2026, know-when-to-trust-ai-scoring-reliability-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, customizing-ai-writing-pedagogy-systematic-review-2026, gpt-item-generation-l2-listening-2026, wraft-automated-writing-evaluation-argumentative-2026, educational-llm-alignment, yasar-llms-iterative-pedagogical-design-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, hazra-safetutors-pedagogical-safety-2026, reddig-maclellan-personalized-feedback-llm-2026, simulated-students-tutoring-dialogues-2026, inside-llm-student-simulator-reasoning-2026, history-aware-student-simulation, liang-k12-kgraph-curriculum-knowledge-graph-2026]
+connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, tact-pedagogically-adaptive-esl-tutoring, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, jeon-isd-agent-bench-2026, wang-socratic-guides-heuristic-reinforcement-learning-2026, special-r1-rl-special-education, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, lee-pedagogy-r1-pedagogical-large-reasoning-model-2025, omniedu-open-educational-foundation-models-2026, garrod-edu-qurating-educational-data-curation-2026, lora-finetuned-control-systems-course-qa-2026, aiawe-automated-writing-evaluation, llm-graders-computer-science-exams-2026, iks-instruct-dataset-indian-knowledge, llm-children-reading-story-generation, bert-discourse-english-teaching-2026, nuclear-diffusion-text-to-image-learning-2026, distilling-self-explaining-lm-learning-analytics-2026, llm-unlearning-math-privacy, reflection-level-classification-hungarian-essays-2026, multimodal-item-parameter-estimation-2026, know-when-to-trust-ai-scoring-reliability-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, customizing-ai-writing-pedagogy-systematic-review-2026, gpt-item-generation-l2-listening-2026, wraft-automated-writing-evaluation-argumentative-2026, educational-llm-alignment, yasar-llms-iterative-pedagogical-design-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, hazra-safetutors-pedagogical-safety-2026, reddig-maclellan-personalized-feedback-llm-2026, simulated-students-tutoring-dialogues-2026, inside-llm-student-simulator-reasoning-2026, history-aware-student-simulation, liang-k12-kgraph-curriculum-knowledge-graph-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -80,6 +80,7 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 - **便宜地取得評量可靠性。** 單一 LoRA 適配器以約 **3,900** 個彙整的已評分範例訓練後，讓五個小型開源模型（4B–30B）在兩場電腦科學考試上達到與人類評分者相當或更好的水準，並幾乎消除人設敏感度（漂移 ≤ 0.32 MAE）（[[llm-graders-computer-science-exams-2026|Habibullah et al., 2026]]）。一個適配器、一份資料集、數個基礎模型——這就是實務部署的形狀。
 - **選擇性自動化。** 信心是評分錯誤的可靠預測因子（β = −0.602，p < .001）。把信心最低的 **20%** 回應轉給人工審查，讓一個微調後的 GPT-3.5 模型從 r = 0.781 提升到 **r = 0.822**（RMSE 0.5990 → 0.5544），同時把人工評分工作量削減約 **80%**（[[know-when-to-trust-ai-scoring-reliability-2026|Organisciak et al., 2026]]）。這裡的微調不是取代人，而是讓人的人力注意力變得可負擔。
 - **量測你原本得人工評分的構念。** 微調後的匈牙利語 transformer（hubert-base-cc、PULI-BERT-Large）在[[reflection|反思寫作]]評分上——用於[[teacher-education|師資培育]]——被拿來與 TF-IDF 特徵及 Qwen3 嵌入比較（[[reflection-level-classification-hungarian-essays-2026|Csibi et al., 2026]]）；而一個微調後的[[multimodal|多模態]]模型（基於 Qwen3.5）被證明能重建選擇題的題項特徵曲線，學到 3PL 與 MCM 曲線所編碼的回應型態，而不是被告知這些型態（[[multimodal-item-parameter-estimation-2026|Ormerod et al., 2026]]）。
+- **穩健性訓練只能買回部署落差的一部分。** 以模型自身驗證過的答案加上人工退化的視圖做自對齊訓練，在乾淨圖像與拍照圖像之間 33.9 個百分點的平均落差上收回了 7.0 到 9.0 個百分點，代價是乾淨圖像準確率下降 2 到 3 個百分點（[[gao-homework-in-the-wild-mllm-perception-2026|Gao 等，2026]]）。朝模型真正會遇到的資料分布訓練值得做，但這個取捨是明確的，不是免費的。
 
 ## 實務中的參數高效調適
 

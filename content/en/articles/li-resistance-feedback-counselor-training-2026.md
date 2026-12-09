@@ -1,7 +1,7 @@
 ---
 title: "From Supervision Scarcity to Scalable Practice: Structured LLM Feedback for Resistance-Aware Counselor Training"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-09T09:06:54-05:00"
+updated: "2026-12-09T10:05:23-05:00"
 type: article
 authors: ["Li, A.", "Xie, Y.", "Lan, Z."]
 published: "2026"
@@ -27,7 +27,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Li, Xie, and Lan (2026) build an automated supervisor for counselor training by distilling what senior clinicians do when a client resists treatment into a five-module framework: interpreting the resistance, anchoring strengths, naming counter-therapeutic moves, revising principles, and modeling an alternative response. They collect 10,100 counselor responses to real resistance scenarios with 5,010 expert-annotated ratings, fine-tune an open-source 14B model on that corpus, and then test whether the resulting feedback changes what counselors write. In a randomized three-group trial with 110 practicing counselors, those who received a score plus structured feedback improved on independent supervisor ratings, while those who received a score alone did not improve at all. The result is a clean demonstration that the information content of [[feedback]] matters more than the fact of being scored.
+> **Synthesis:** Li, Xie, and Lan (2026) build an automated supervisor for counselor training by distilling what senior clinicians do when a client resists treatment into a five-module framework: interpreting the resistance, anchoring strengths, naming counter-therapeutic moves, revising principles, and modeling an alternative response. They collect 10,100 counselor responses to real resistance scenarios with 5,010 expert-annotated ratings, fine-tune an open-source 14B model on that corpus, and then test whether the resulting feedback changes what counselors write. In a [[rct|randomized three-group trial]] with 110 practicing counselors, those who received a score plus structured feedback improved on independent supervisor ratings, while those who received a score alone did not improve at all. The result is a clean demonstration that the information content of [[feedback]] matters more than the fact of being scored.
 
 ## Key Findings
 

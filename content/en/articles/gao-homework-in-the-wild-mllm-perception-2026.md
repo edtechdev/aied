@@ -1,7 +1,7 @@
 ---
 title: "Homework in the Wild: Revealing the Perception-Reasoning Imbalance in Multimodal Foundation Models"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-09T09:06:54-05:00"
+updated: "2026-12-09T10:05:23-05:00"
 type: article
 authors: ["Gao, F.", "Liu, Y.", "Zhang, Z.", "Qi, J.", "Yang, J.", "Zhao, D.", "Shi, C.", "Yuan, C.", "Chen, C.", "Chuan, M."]
 published: "2026"
@@ -35,7 +35,7 @@ source_depth: full text
 3. **Extended reasoning helped a little and sometimes hurt.** Mean wild accuracy rose from 46.9 to 51.1 percent with extended reasoning, the best model reached 69.0 percent, the mean gap still stood at 30.9 points, and four models regressed, the largest by 13.0 points.
 4. **The failures were perceptual, not mathematical.** Of 288 audited clean-correct and wild-incorrect responses, 87.8 percent contained a perceptual error: glyph recognition in 35.1 percent, spatial relation binding in 34.4 percent, and printed-versus-handwritten separation in 28.1 percent, while mathematical reasoning appeared in 3.5 percent.
 5. **Humans read the same photographs without difficulty.** Two STEM graduate annotators transcribed every retained photograph blind to the clean version, judged all 100 problems solvable from the images, and agreed at a kappa of 0.98 on solvability and artifact labels.
-6. **Training on degraded views improved robustness modestly.** A self-alignment method that pairs a model's own verified clean-image solutions with synthetically degraded views raised wild accuracy by 7.0 to 9.0 points and cut the gap by 23.7 to 31.6 percent, at a cost of 2 to 3 points of clean-image accuracy.
+6. **Training on degraded views improved robustness modestly.** A [[llm-training-and-fine-tuning|self-alignment]] method that pairs a model's own verified clean-image solutions with synthetically degraded views raised wild accuracy by 7.0 to 9.0 points and cut the gap by 23.7 to 31.6 percent, at a cost of 2 to 3 points of clean-image accuracy.
 7. **The benchmark is not just a camera-noise test.** On published camera-captured [[benchmark|benchmarks]] the same models showed gaps of 0.15 to 6.90 percentage points, far below the 29 to 30 points they showed here, and the gap widened to 37.5 points on items where handwriting intrudes on the problem.
 
 ## A benchmark built to separate reading from reasoning
