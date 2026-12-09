@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "managed_release_tag": "offline-latest",
-  "catalog_verified_at": "2026-12-08T23:56:59Z",
+  "catalog_verified_at": "2026-12-09T12:32:00Z",
   "editions": [
     {
       "locale": "en",
@@ -262,10 +262,10 @@
       "sha256": "c79eb0a9cc1a10d9fb12cdf7bd55b2e38df9657f721bae63f150ac9050146e62",
       "source_commit": "694620b333d3af91a078e703b8b1346ab1208369",
       "built_at": null,
-      "published_at": null,
-      "verified_at": null,
-      "asset_id": 811064514,
-      "build_id": "20261209T122600Z-editions",
+      "published_at": "2026-12-09T12:30:16Z",
+      "verified_at": "2026-12-09T12:30:16Z",
+      "asset_id": 855302820,
+      "build_id": "20261209T122958Z-371105",
       "provenance": "Rebuilt from the current corpus after the Chinese twin parity pass."
     },
     {
@@ -276,10 +276,10 @@
       "sha256": "af4396cbd08233da1a4738cbdc1db9735c49b3b39196bdf0df2c5f395ef1a299",
       "source_commit": "694620b333d3af91a078e703b8b1346ab1208369",
       "built_at": null,
-      "published_at": null,
-      "verified_at": null,
-      "asset_id": 811064942,
-      "build_id": "20261209T122600Z-editions",
+      "published_at": "2026-12-09T12:30:37Z",
+      "verified_at": "2026-12-09T12:30:37Z",
+      "asset_id": 855303993,
+      "build_id": "20261209T122958Z-371105",
       "provenance": "Rebuilt from the current corpus after the Chinese twin parity pass."
     },
     {
@@ -290,10 +290,10 @@
       "sha256": "80ca8b804ed8969d850ce972c55dd8fe578a79f90ab160f5eabefd2cd16ab4b0",
       "source_commit": "694620b333d3af91a078e703b8b1346ab1208369",
       "built_at": null,
-      "published_at": null,
-      "verified_at": null,
-      "asset_id": 811065526,
-      "build_id": "20261209T122600Z-editions",
+      "published_at": "2026-12-09T12:30:50Z",
+      "verified_at": "2026-12-09T12:30:50Z",
+      "asset_id": 855305369,
+      "build_id": "20261209T122958Z-371105",
       "provenance": "Rebuilt from the current corpus after the Chinese twin parity pass."
     },
     {
@@ -304,10 +304,10 @@
       "sha256": "92ae5182d61fd9fcdbea7d5f5c25a48d085f80b23d8b364d28aa4fbf938fb196",
       "source_commit": "694620b333d3af91a078e703b8b1346ab1208369",
       "built_at": null,
-      "published_at": null,
-      "verified_at": null,
-      "asset_id": 811065849,
-      "build_id": "20261209T122600Z-editions",
+      "published_at": "2026-12-09T12:31:05Z",
+      "verified_at": "2026-12-09T12:31:05Z",
+      "asset_id": 855306132,
+      "build_id": "20261209T122958Z-371105",
       "provenance": "Rebuilt from the current corpus after the Chinese twin parity pass."
     },
     {
@@ -318,10 +318,10 @@
       "sha256": "b405510bc69f7feb8192c61cdd0fe802783680a6733757f114d7cd5983e0084b",
       "source_commit": "694620b333d3af91a078e703b8b1346ab1208369",
       "built_at": null,
-      "published_at": null,
-      "verified_at": null,
-      "asset_id": null,
-      "build_id": "20261209T122600Z-editions",
+      "published_at": "2026-12-09T12:31:19Z",
+      "verified_at": "2026-12-09T12:31:19Z",
+      "asset_id": 855307203,
+      "build_id": "20261209T122958Z-371105",
       "provenance": "First edition: the Traditional Chinese corpus was completed and brought to parity with English on 2026-12-09."
     },
     {
@@ -332,10 +332,10 @@
       "sha256": "adfab39597b50b2849257c26e343e76c1c714396d749175efc9b9447dc626551",
       "source_commit": "694620b333d3af91a078e703b8b1346ab1208369",
       "built_at": null,
-      "published_at": null,
-      "verified_at": null,
-      "asset_id": null,
-      "build_id": "20261209T122600Z-editions",
+      "published_at": "2026-12-09T12:31:35Z",
+      "verified_at": "2026-12-09T12:31:35Z",
+      "asset_id": 855308144,
+      "build_id": "20261209T122958Z-371105",
       "provenance": "First edition: the Traditional Chinese corpus was completed and brought to parity with English on 2026-12-09."
     },
     {
@@ -346,10 +346,10 @@
       "sha256": "e079042835735123dddf5f6479ca4b331d30f67f7acc1331ca3eef03f867c158",
       "source_commit": "694620b333d3af91a078e703b8b1346ab1208369",
       "built_at": null,
-      "published_at": null,
-      "verified_at": null,
-      "asset_id": null,
-      "build_id": "20261209T122600Z-editions",
+      "published_at": "2026-12-09T12:31:46Z",
+      "verified_at": "2026-12-09T12:31:46Z",
+      "asset_id": 855309227,
+      "build_id": "20261209T122958Z-371105",
       "provenance": "First edition: the Traditional Chinese corpus was completed and brought to parity with English on 2026-12-09."
     },
     {
@@ -360,10 +360,10 @@
       "sha256": "ec72459314e72c03f63ebb0dc92093234fe84db9908802b74a20cd5c612a5240",
       "source_commit": "694620b333d3af91a078e703b8b1346ab1208369",
       "built_at": null,
-      "published_at": null,
-      "verified_at": null,
-      "asset_id": null,
-      "build_id": "20261209T122600Z-editions",
+      "published_at": "2026-12-09T12:32:00Z",
+      "verified_at": "2026-12-09T12:32:00Z",
+      "asset_id": 855309839,
+      "build_id": "20261209T122958Z-371105",
       "provenance": "First edition: the Traditional Chinese corpus was completed and brought to parity with English on 2026-12-09."
     },
     {
