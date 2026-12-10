@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: Design-Thinking
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: low
 translation_of: concepts/design-thinking
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -50,7 +50,7 @@ Design Thinking liegt an der Schnittstelle von Kreativität, Handwerk und Kritik
 - **Design Thinking als zu entwickelnde Fähigkeit der Studierenden.** [[genai-usage-design-students-survey|GenAI-Nutzung von Designstudierenden]] am Politecnico di Milano berichtete sehr häufige Nutzung, konzentriert in frühen, ideationslastigen Stufen — dennoch senkte hohe Übernahme weder die wahrgenommene Eigenverantwortung am Projekt noch Kreativität, was die Debatten um [[ai-literacy|KI-Kompetenz]] und [[academic-integrity|akademische Integrität]] über Autorschaft und Prozesstransparenz direkt informiert.
 - **KI in Designpädagogik und Rahmenwerken für Bildungspersonal.** Es prägt auch, wie Lehrkräfte KI-gestützte Lernerfahrungen konstruieren. [[gaide-vibe-coding-k12-teachers|GAIDE]] bietet ein auf Design Thinking gegründetes Rahmenwerk für Lehrkräfte im K-12-Bereich, die KI-gestützte Werkzeuge durch [[vibe-coding|Vibe Coding]] erschaffen, und erhöht die KI-Kompetenz der Lehrkräfte und unterstützt Lernen durch Erschaffen als [[educational-development|Lehr- und Curriculumsentwicklung]] und [[professional-training|berufliche Weiterbildung]]. [[dot-framework-survey-2026|Die DOT-Framework-Befragung]] (n=72) verankert Design Thinking in der Open-Systems-Theorie und fand, dass Praktikerinnen und Praktiker häufig iteratives Prompting und Inhaltsgenerierung nutzen, aber Bedarfsanalyse und Feedbackschleifen zu wenig — eine Lücke zwischen Praxis und Theorie, die KI als fallible co-intelligent collaborator unter [[human-in-the-loop-ai|Human-in-the-Loop]]-Aufsicht operationalisiert. Sogar [[social-robot-study-companions|das Co-Erschaffen offener sozialer Roboter]] mit Studierenden wandte den Double Diamond an (eine Design-Thinking-Variante) und gestaltete den Bau um Barrierefreiheit herum neu, sodass Reparierbarkeit und [[open-source|Open-Source]]-Prinzipien zu Orten fortgesetzten Lernens werden.
 
-**Die Denkhaltung selbst ist messbar, und sie bewegt sich über ein Programm hinweg.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] validierten fünf Dimensionen der Design-Thinking-Denkhaltung bei 409 Studierenden der Modefilmgestaltung, die AIGC nutzten, und fanden Studierende im dritten Jahr in allen fünf höher, mit abduktivem Schlussfolgern (0,865) und kreativer Zuversicht (0,760) als größten standardisierten Unterschieden — ein Ergebnis der [[design-education|Designdidaktik]], das generierte Alternativen allein nicht belegen.
+**Die [[mindset|Denkhaltung]] selbst ist messbar, und sie bewegt sich über ein Programm hinweg.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] validierten fünf Dimensionen der Design-Thinking-Denkhaltung bei 409 Studierenden der Modefilmgestaltung, die AIGC nutzten, und fanden Studierende im dritten Jahr in allen fünf höher, mit abduktivem Schlussfolgern (0,865) und kreativer Zuversicht (0,760) als größten standardisierten Unterschieden — ein Ergebnis der [[design-education|Designdidaktik]], das generierte Alternativen allein nicht belegen.
 
 ## Praktische Orientierung
 

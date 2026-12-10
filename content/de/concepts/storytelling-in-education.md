@@ -1,7 +1,7 @@
 ---
 title: Storytelling in der Bildung
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -9,7 +9,7 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T07:23:40-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,7 @@ Storytelling gründet in [[motivation|Lernmotivation]], [[student-engagement|Stu
 - **Erzählung und Kreativität:** Storytelling stützt [[creativity|Kreativität]] und [[language-learning|Sprachentwicklung]] und wird eingesetzt, um Motivation und Engagement im [[k-12]]-Kontext zu steigern.
 - **Digitales Storytelling als Gegengewicht zur KI:** Während [[generative-ai|generative KI]] aufsteigt, wird digitales Storytelling als Träger jener emotionalen, kulturellen und erzählerischen Fähigkeiten neu gerahmt, an denen es KI mangelt. In einem Modell [[project-based-learning|projektbasierten Lernens]] für Kunst- und [[design-education|Designbildung]] übersetzten Studierende lokales kulturelles Erbe in [[multimodal|multimodale]] Erzählungen über 92 Werke digitalen Storytellings hinweg und zeigten damit, wie Storytelling menschliche Kreativität im KI-Zeitalter erhält.
 - **Erzeugte Erzählung ist leicht zu produzieren und schwer kohärent zu halten.** Mit 22 MINT-Studierenden bewertete KI-generierte interaktive Fiktion die erzählerische Klarheit (M = 4,11) und die Länge (M = 4,14) gut, doch das Engagement lag am neutralen Mittelpunkt (M = 3,08) und die Kohärenz des Story-Inhalts war am schwächsten (M = 2,92) ([[ai-generated-interactive-fiction-education-2026|Rogosch et al. (2026)]]). Mitgestaltung erbt diese Schwäche auf jener Ebene, auf der eine Geschichte ihre Wirkung entfalten soll.
+- **Die Kosten der Mitgestaltung liegen in der Struktur, nicht in der Urheberschaft.** In zwei viertägigen Workshops schrieben 19 Kinder im Alter von 8 bis 14 Jahren mit einer Vorschlagstaste (10) oder mit festen Prompts (9). Die Vorschlagsgruppe veränderte 73 % dessen, was sie übernahm, übernahm Setting-Details in 78 % der Fälle und Handlungswendungen nur in 48 % und berichtete [[agency|Eigenverantwortung]] von 72,00 gegenüber 75,56. Ihre Geschichten erreichten dennoch 55,00 Punkte für Narrativität gegenüber 70,22 — ein deskriptiver Unterschied in einem Kohortenvergleich. Die Urheberschaft auf Satzebene überlebte; die Struktur, die eine Geschichte trägt, nicht ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).
 
 - **Die Geschichte ist der Bewertungsrahmen, nicht nur der Bestimmungsort für die Ausgabe.** In einer türkischen Vorschule erstellten 22 Kinder Bilderbücher mit einer Lehrkraft, die jeden Bild-Prompt schrieb. Ihre Urteile über die generierten Bilder betrafen die Passung zur Geschichte — welche von vier Kandidaten die Klasse behalten würde, ob ein zusätzliches Objekt „wie ein Pilot" dazugehörte, ob ein Bild hässlich war, weil eine gewünschte Blume fehlte — und standen neben Plausibilitätsurteilen wie „ein Schmetterling mit Brille kann nicht sein" ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). Storytelling gab der Klasse einen Grund, Ausgaben Merkmal für Merkmal zu prüfen, und genau das machte ihr Nachdenken über das Werkzeug überhaupt erst sichtbar.
 

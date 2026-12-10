@@ -1,14 +1,14 @@
 ---
 title: Geschichte der KI in der Bildung
 created: "2026-08-23T13:00:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
 translation_of: concepts/history-of-aied
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ Das Aufkommen [[generative-ai|generativer KI]] — einer breiten Familie, die [[
 
 **Eine neue Art von Fähigkeit.** Frühere AIED-Systeme modellierten Kognition und lieferten strukturierte Instruktion (die Anderson-Tradition). LLMs performen offene Generierung — Essays, Erklärungen, Code und Dialog produzierend —, was Handlungsfähigkeit und Kreativität der Lernenden (die Papert-Tradition) auf Weisen in den Vordergrund stellt, die frühere ITS nicht konnten. Deshalb entzündet der aktuelle Moment die Spannung zwischen Kontrolle und Handlungsfähigkeit so scharf: dasselbe Werkzeug kann als intelligenter Tutor der nächsten Generation eingesetzt werden (der Ergebnisse kontrolliert) oder als kreative Co-Autorin und Denkpartnerin (die Handlungsfähigkeit verstärkt).
 
-**Eine Umkehrung der Zugangsgleichung.** Historisch war personalisiertes Tutoring knapp und teuer; GenAI machte adaptive Eins-zu-eins-Unterstützung nahezu frei und universell — und senkte die Zugangs- und Kostenbarrieren dramatisch, die frühere AIED formten. Aber sie führte auch neue Risiken ein: [[bias-mitigation|algorithmischen Bias]], [[hallucination-risk|Halluzination]], Überwachung, Datensammlung und die Dequalifizierung von Bildungsakteuren.
+**Eine Umkehrung der Zugangsgleichung.** Historisch war personalisiertes Tutoring knapp und teuer; GenAI machte adaptive Eins-zu-eins-Unterstützung nahezu frei und universell — und senkte die Zugangs- und Kostenbarrieren dramatisch, die frühere AIED formten. Aber sie führte auch neue Risiken ein: [[bias-mitigation|algorithmischen Bias]], [[hallucination-risk|Halluzination]], Überwachung, Datensammlung und die [[deskilling|Dequalifizierung]] von Bildungsakteuren.
 
 **Erneute Sorge um KI-Kompetenz und Missbrauch.** Das Zeitalter generativer KI machte [[ai-literacy|KI-Kompetenz]] dringend und rahmte Debatten über [[academic-integrity|akademische Integrität]] neu (Detektion gegenüber Dialog), während es langjährige Sorgen über Automatisierung, Standardisierung und epistemische Abhängigkeit wiederbelebte. Das sind die modernen Ausdrücke der ursprünglichen Spannungen des Felds.
 

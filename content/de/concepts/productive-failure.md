@@ -1,7 +1,7 @@
 ---
 title: Produktives Scheitern
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -82,6 +82,8 @@ Ein Hauptthema in der [[research-methods-aied|Forschung]] der Wissensbasis ist d
 Das macht produktives Scheitern zu einer zentralen Linse für die [[ai-ed-evaluation|Evaluation von KI in der Bildung]]: die Frage ist nicht, ob KI hilft, sondern ob sie auf eine Weise hilft, die **das Ringen bewahrt, durch das dauerhaftes Lernen aufgebaut wird**.
 
 ## Implikationen für Lehrende und Unterrichtsdesign
+
+- **Werkzeugnutzung hinter den ersten Versuch legen.** Griffin und James schlagen vor, die Reihenfolge Versuch-vor-Anweisung in eine einzelne [[assessment|Beurteilungsaufgabe]] zu legen: Zuerst entwirft die oder der Studierende aus ungestütztem Wissen, dann wählt sie oder er ein Werkzeug, dann beurteilt sie oder er, welche Empfehlungen umgesetzt werden, und bestätigt schließlich die Urheberschaft. Den Entwurf zu einem datierten Tor zu machen, verwandelt die Reihenfolge in etwas, das eine Lehrkraft prüfen kann, statt in eine Haltung, auf die man hofft. Die Autorinnen und Autoren setzen zudem Musterbeispiele und Modellantworten auf dieselbe Liste wie Chatbots und argumentieren, dass die Freigabe beider vor dem Versuch der Aufgabe das Ringen beim Entwerfen entfernt ([[griffin-silver-platter-productive-struggle-2025|Griffin und James, 2025]]).
 
 - **Für Ringen vor der Anweisung entwerfen.** Lernen so sequenzieren, dass Studierende Probleme versuchen, bevor direkt gelehrt wird, dann konsolidieren — statt des traditionellen Anweisung-zuerst-Ansatzes.
 - **Lösungen strategisch zurückhalten.** Mit Hinweisen, Andeutungen und leitenden Fragen ([[socratic-method|sokratische Methode]]) ummanteln, die Lernende kognitiv engagiert halten, statt Antworten auszuhändigen.

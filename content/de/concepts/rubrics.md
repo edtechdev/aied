@@ -1,7 +1,7 @@
 ---
 title: Rubrik
 created: "2026-11-22T11:02:33-05:00"
-updated: "2026-11-29T22:07:38-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -11,7 +11,7 @@ ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/rubrics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ Die Prämisse, die eine Produktrubrik still voraussetzt, ist, dass das Artefakt 
 
 [[guo-sophistication-without-clarity-genai-delegation-2026|Guo et al. (2026)]] verorten den Verlust in einem einzigen Kriterium: Die Texte ihrer Studierenden gewannen über zwei Semester ohne jede KI-Beteiligung 14,9 Flesch-Punkte Lesbarkeit, während längenangepasste Zero-Shot-Antworten der Modelle auf dieselben Prompts 22,9 Punkte unter den Texten der Studierenden lagen. Eine Rubrikzelle, die elaborierten Wortschatz belohnt, zahlt daher für das, was unredigierte Delegation gratis liefert, und bestraft die Klarheit, die der Kurs aufbaute — was dieses Kriterium zu einem Delegationsschalter statt zu einem Qualitätssignal macht.
 
+Wo die Gewichte einer Rubrik liegen, entscheidet darüber, was ein Modell billig verdienen kann; die Gewichte sind daher eine Integritätseigenschaft statt einer neutralen Skala. Highs Neugestaltung für die Filmwissenschaften hat sie verschoben: Die ausgemusterte Essay-Rubrik gewichtete Zusammenfassung mit 20 % und Diskussion mit 25 %, die Nachfolgerin setzt 10 % auf einen Titel, 25 % auf eine Synopsis und 15 % auf ein Poster. Zudem ergänzt sie die [[creativity|Originalität]] von Titel, Synopsis und Poster als Kriterium, dessen Aufgabe es ist, überdurchschnittliche von durchschnittlicher Arbeit zu trennen statt Qualität zu belohnen, was ein Kriterium zu einem Unterscheider zwischen Bändern macht statt zu einem Qualitätssignal ([[david-high-film-studies-assessment-genai-2026|High, 2026]]).
+
 Dieses Argument ist in der Forschungsliteratur mit Variationen wiederholt worden. [[human-ai-collaboration-design-education-rubric-2026|Der Merit Report]] erweitert [[tpack|TPACK]] um eine vierte Kompetenz, AI-Validation Knowledge, mit der Begründung, dass eine prozessorientierte Rubrik nur so gut ist wie die Fähigkeit der Lehrperson, probabilistische Ausgabe zu beurteilen. [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan (2026)]] und [[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]] machen beide die Sichtbarkeit des Urteils zum Designproblem: Eine Rubrik muss den Begründungspfad lesbar machen, nicht nur die abschließende Behauptung. Der gemeinsame Faden ist, dass die Rubrik nicht mehr nur eine Bewertungshilfe ist, sondern eine Spezifikation dessen, was als eigene Arbeit der lernenden Person gilt.
 
 ## Rubriken für KI-sichtbare Arbeit entwerfen
@@ -59,6 +61,8 @@ Ein Teil dieser Designarbeit wird inzwischen mit Modellen erledigt. [[harmogen-a
 
 Eine qualitative Studie zu Lehrenden, die auf eine KI-bewusste analytische Rubrik umstellten, berichtet von einer besser begründbaren Benotung, wenn die Kriterien Prozess, Beteiligung und ethische KI-Nutzung benannten, während verdeckte KI-Nutzung unentdeckt blieb [[estaphan-ai-aware-rubric-transition-2026|Estaphan et al. (2026)]].
 
+Prozesskriterien können auch gar kein Signal liefern. In einer CREATE-Rubrik, die auf 21 eingereichte Prompts angewandt wurde, erreichte das Kriterium [[prompt-engineering|Tüfteln]] im Mittel 1,00, und alle 21 wurden als *Beginning* eingestuft, während das Kriterium *evaluate* unbewertet blieb; die Studierenden waren gebeten worden, ihren Prompt nur dann zu testen, wenn sie sich damit wohlfühlten, sodass die Aufgabe den zweiten Entwurf, den das Kriterium erkennen sollte, nie verlangte. Ein einziger Autor bewertete die Arbeitsblätter, und die Interrater-Reliabilität wurde nie geprüft, was den Boden zu einer Eigenschaft der Aufgabe und des Instruments macht statt der Studierenden ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
+
 ## Rubriken und automatisierte Benotung
 
 Sobald eine Rubrik maschinenlesbar ist, wird sie zur Schnittstelle zwischen einem Modell und einer Note. [[zhao-ai-supported-grading-rubric-refinement-2026|Zhao et al. (2026)]] pilotierten in zwei Informatikkursen eine LLM-Benotungspipeline, die bei jedem Rubrikitem dieselbe binäre Entscheidung vorhanden/nicht vorhanden traf wie eine menschliche Benotungsperson, wobei sie bis zu fünf zuvor von Hand benotete Einreichungen als Few-Shot-Beispiele abrief. Die Übereinstimmung zwischen KI und Mensch erreichte 89–100%, und die Abweichungen wurden zum Instrument der Rubrikverfeinerung statt zum Grund, dem Modell zu misstrauen. [[rubric-aware-grading-rec-cbm|REC-CBM]] macht die Rubrik zur internen Repräsentation des Modells, sodass die Begründung hinter einer Note inspizierbar wird — eine Antwort auf den Einwand, ein akkurater Black-Box-Benoter sei unbrauchbar, weil eine Lehrperson ihn nicht verifizieren kann.
@@ -68,6 +72,10 @@ Reliabilitätswerte in dieser Literatur sind bedingt, und die Bedingung ist die 
 [[yasar-llms-iterative-pedagogical-design-2026|Iterative Rubrik-Mitverfeinerung]] mit GPT-4 hob die Übereinstimmung zwischen LLM und Mensch bei 80 Designpostern von 54,75% auf 81,25% und behandelte die Rubrik als revidierbare Schnittstelle zwischen pädagogischer Absicht und maschineller Inferenz statt als festes Instrument.
 
 Die Granularität der Rubrik selbst setzt die Obergrenze: Über 39.500 Essays und 144 Rubriken hinweg lag die exakte Übereinstimmung bei zweibandigen Rubriken bei 89%, fiel bei fünfbändigen auf 46% und erholte sich auf 83%, wo das Modell zuversichtlich war ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Feingliedrige Rubriken sind damit die Grenze dessen, was ein Modell exakt benoten kann, sodass die zusätzlichen Stufen Unterscheidungsfähigkeit kaufen, die eine menschliche Benotungsperson nutzen kann, statt Übereinstimmung, die eine Maschine reproduzieren kann.
+
+Übereinstimmung unter Bewertenden bescheinigt die Nutzbarkeit der Rubrik, nicht ihre Äquivalenz zu dem Instrument, das sie ersetzt hat. Fünf Lehrkräfte einer EAP-Standardisierungssitzung bewerteten dieselben fünf Skripte mit einer von ChatGPT entworfenen Rubrik, die ihr Team [[human-in-the-loop-ai|überarbeitet hatte]], und berichteten eine Intraklassenkorrelation von 0,935; die Skripte waren so gewählt, dass sie die Notenbandbreite abdecken, und keine Lehrkraft nutzte die Rubrik, die das Modul sonst gesetzt hätte. Das eigentliche Scheitern des Entwurfs war eine Bandskala, die nach Menge statt nach Qualität trennte, sodass ein Skript, das zwei Ideen gut entwickelte, wie eines bewertet wurde, das sechs dünn entwickelte — die Überarbeitung, nicht das Modell, ist das, was die Übereinstimmung misst ([[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang und Wang, 2026]]).
+
+Analytische Struktur ist keine Reliabilitätsgarantie. In einem Vergleich über fünf Dimensionen an zwanzig [[undergraduate-education|Bachelor]]-Ingenieurssays stimmten zwei geschulte Bewertende, die mit derselben Rubrik und derselben Kalibrierung arbeiteten, beim kritischen Denken mit 0,471 und bei der Informationskompetenz mit 0,706 überein, während die gepoolte Intraklassenkorrelation 0,784 betrug — eine gute Gesamtübereinstimmung, die auf einer Dimension ruht, die unter der Schwelle der Autoren selbst lag. Die Dimension, die die Bewertenden nicht teilen konnten, trug den Kohortenunterschied, den der Beitrag als Befund behandelt. Eine Rubrik in Dimensionen zu zerlegen kauft Diagnose und kostet Vergleichbarkeit, weshalb der Koeffizient auf Zellebene neben den Score auf Zellebene gehört, als [[assessment-validity|Validitätsevidenz]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang et al., 2025]]).
 
 ## Exemplare, Ankerarbeiten und Normierung
 

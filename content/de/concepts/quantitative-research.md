@@ -1,14 +1,14 @@
 ---
 title: Quantitative Forschung
 created: "2026-08-24T02:05:00-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-09T19:05:00-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
 confidence: high
 methods: [quantitative-research, research-methods-aied]
 translation_of: concepts/quantitative-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-02T19:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:

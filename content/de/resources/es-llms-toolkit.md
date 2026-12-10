@@ -31,7 +31,7 @@ ai_assist:
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-**ES-LLMs Research Toolkit** ist das offizielle Reproduzierbarkeits-Repository für die [[intelligent-tutoring|intelligente Tutoring]]-Architektur, die in [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]] beschrieben wird und pädagogische Entscheidungen von der Formulierung einer Antwort trennt. Der Code ist MIT-lizenziert und als Forschungstoolkit organisiert, nicht als einsatzfähiger Tutor: Er enthält den regelbasierten Orchestrator und spezialisierte Agenten, ein pädagogisches Sicherheitsbenchmark mit 24 Szenarien, einen Monte-Carlo-Simulator mit vier synthetischen Studierenden-Archetypen, einen Multi-LLM-Judge mit einer Rubrik aus sieben Dimensionen und die menschlichen Evaluationsmaterialien aus dem Beitrag.
+**ES-LLMs Research Toolkit** ist das offizielle Reproduzierbarkeits-Repository für die [[intelligent-tutoring|intelligente Tutoring]]-Architektur, die in [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]] beschrieben wird und [[pedagogy|pädagogische]] Entscheidungen von der Formulierung einer Antwort trennt. Der Code ist MIT-lizenziert und als Forschungstoolkit organisiert, nicht als einsatzfähiger Tutor: Er enthält den regelbasierten Orchestrator und spezialisierte Agenten, ein [[pedagogical-safety|pädagogisches Sicherheitsbenchmark]] mit 24 Szenarien, einen Monte-Carlo-[[simulation|Simulator]] mit vier synthetischen Studierenden-Archetypen, einen Multi-LLM-Judge mit einer Rubrik aus sieben Dimensionen und die menschlichen Evaluationsmaterialien aus dem Beitrag.
 
 ## Was man damit tun kann
 
@@ -39,7 +39,7 @@ Der Ordner `benchmark` enthält das Sicherheitsset mit 24 Szenarien, darunter F�
 
 ## Für wen es gedacht ist
 
-Forschende, die die Vergleiche des Beitrags reproduzieren oder bestreiten wollen, und Entwickelnde, die einen stark eingeschränkten [[llm|LLM]]-Tutor bauen und ein ausgearbeitetes Beispiel eines deterministischen Orchestrators mit einem einzigen Rendering-Schritt suchen. Instructional Designer können die Regeln und Rubriken lesen, um zu sehen, wie eine prüfbare [[agentic-ai|Multi-Agenten]]-Tutoring-Policy aussieht, aber das Repository ist keine kursfertige Anwendung.
+Forschende, die die Vergleiche des Beitrags reproduzieren oder bestreiten wollen, und Entwickelnde, die einen stark eingeschränkten [[llm|LLM]]-Tutor bauen und ein ausgearbeitetes Beispiel eines deterministischen Orchestrators mit einem einzigen Rendering-Schritt suchen. Instructional Designer können die Regeln und [[rubrics|Rubriken]] lesen, um zu sehen, wie eine prüfbare [[agentic-ai|Multi-Agenten]]-Tutoring-Policy aussieht, aber das Repository ist keine kursfertige Anwendung.
 
 ## Hinweise und Einschränkungen
 

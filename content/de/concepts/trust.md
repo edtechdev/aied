@@ -1,14 +1,14 @@
 ---
 title: Vertrauen
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
 ethics: [trust]
 confidence: high
 translation_of: concepts/trust
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,8 @@ Vertrauen in KI wird geformt von wahrgenommener Kompetenz, Transparenz, Konsiste
 
 Vertrauen ist ein messbarer Verlust, nicht nur ein Prinzip. In [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] sagten Studierende, sie vertrauten Kommilitoninnen und Kommilitonen weniger, nachdem sie nicht offengelegte GenAI-Nutzung in [[group-work|Gruppenarbeit]] entdeckt hatten, und nannten es „schädlich für das Vertrauen und die Ethik der Wissenschaft“, während einige vermuteten, Lehrende nutzten GenAI und hielten das vor den Studierenden geheim.
 
+Bryant (2026) argumentiert, dass der Vertrauensverlust vor den Werkzeugen kam: Wettbewerb, Produktivität und Marktkräfte wurden zu den primären Treibern universitärer Werte und machten den Abschluss zu einer Transaktion, und [[generative-ai|generative KI]] hat seit 2023 eine Krise verstärkt, die sie nicht ausgelöst hat. Sein Konstrukt des **generativen Misstrauens** benennt den relationalen Rückstand — eine Erosion, die einsetzt, sobald flüssige, schwach überprüfbare Inhalte und verwischte Urheberschaft neu bestimmen, was als wahr gilt. Demnach begrenzen Systemeigenschaften wie Transparenz und Konsistenz, was [[trust-calibration|Kalibrierung]] reparieren kann, weil der Schaden in Beziehungen sitzt und nicht in Ausgaben. Das Papier bietet eine Diagnose und ein Vokabular, keine Messung ([[bryant-university-of-trust-generative-distrust-2026|Bryant, 2026]]).
+
 ## Vertrauen in KI-Systeme
 
 [[research-methods-aied|Forschung]] in dieser Wissensbasis untersucht, wann Lernende KI-erzeugter Orientierung angemessen vertrauen. [[ai-fallibility-warning-help-seeking|Warnungen über KIs Fehlbarkeit]] können Kalibrierung verbessern: eine einfache Transparenzintervention, die Studierenden sagte, ein KI-Tutor könne Fehler machen, erhöhte [[help-seeking|Hilfesuche]] in einem Mathematik-ITS, was nahelegt, dass ehrliche Grenzen angemessene Verlassenheit eher fördern als untergraben. [[calibrating-trustworthiness-llm-education-2026|Trustworthiness-Metriken mit Learning Engineers mitzuentwerfen]] zeigt, dass Vertrauen am besten auf beobachtbaren, vereinbarten Kriterien aufgebaut wird statt auf angenommener Fähigkeit. [[fouad-bentley-trust-utility-gap-physics-2026|Physik-]] und [[t2i-competence-paradox-2026|Bilderzeugungs]]studien legen eine anhaltende *Vertrauens-Nutzen-Lücke* offen — Nutzende müssen die scheinbare Kompetenz eines Werkzeugs gegen seine tatsächliche Verlässlichkeit bei einer Aufgabe abwägen. Unter den jüngsten Nutzenden fanden [[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin (2025)]], dass 52% der Kinder (Alter 6–14) einem alterstailorten Chatbot allgemein vertrauten und 35% ihm wie einer Lehrkraft oder einem Freund vertrauten, wobei etwa ein Drittel willens war, sich ihm anzuvertrauen; Kinder testeten seine Glaubwürdigkeit auch aktiv mit Fragen mit bekannter Antwort, und Vertrauen zeigte keine statistisch signifikanten Unterschiede nach Klassenstufe — was illustriert, wie sich frühes Vertrauen vor kritischer Bewertung bilden kann.
@@ -73,6 +75,8 @@ Wie erklärbar ein System ist — und in welchen Begriffen — formt ebenfalls, 
 
 **Risikowahrnehmung und Vertrauen sind keine Gegensätze.** Eine Wahrnehmungsstudie mit 130 Studierenden zu [[agentic-ai|agentischer]] GenAI in der [[higher-ed|Hochschulbildung]] fand moderat erhöhtes wahrgenommenes Risiko (M = 3.33, SD 0.89) neben günstigerem Vertrauen und Annahmeabsicht (M = 3.62, SD 0.81), und — entgegen einer einfachen Abschreckungserwartung — eine *positive* Assoziation zwischen wahrgenommenem Risiko und Absicht fortgesetzter Nutzung (Spearman's ρ = 0.317, p < 0.001) ([[ilieva-agentic-genai-higher-education-2026|Ilieva et al. 2026]]). Die Autoren lesen das als informierte Annahme statt Gleichgültigkeit: engagierte oder erfahrene Nutzende erkennen sowohl den Wert als auch die Grenzen der Technologie, und nur 45.4% sagten, sie vertrauten Agenten unter Anleitung durch Lehrende. Für [[trust-calibration|Vertrauenskalibrierung]] ist die Implikation, dass Risikobewusstsein nicht die Abwesenheit von Vertrauen ist — es kann eine Komponente davon sein —, während das Querschnittdesign Risikobewusstsein, Exposition und Selbstselektion ununterscheidbar lässt.
 
+- **Verfahrensgerechtigkeit ist eine eigene Grundlage des Vertrauens.** Einem Algorithmus kann vertraut werden, weil er weniger willkürlich wirkt als die Menschen, die er ersetzt, unabhängig davon, ob er recht hat. In der Zulassungsliteratur, die Civan aufarbeitet, beurteilten 304 deutsche Studierende KI-basierte Zulassung als gerechter als menschliches Urteil, und der Komfort mit einem KI-Interview stieg, wenn es als beratend statt als entscheidend gerahmt wurde (t = −4,19, p < .001) — ein Rahmungseffekt auf die Akzeptanz, kein Beleg über das System. So erworbenes Vertrauen ist der blinde Fleck der [[trust-calibration|Kalibrierung]], weshalb angemessene Verlassenheit an Ergebnissen gemessen werden muss und nicht daran, wie gerecht der Prozess sich anfühlt ([[civan-ai-higher-education-admissions-review-2026|Civan, 2026]]).
+
 Vertrauen in KI verhält sich als Pfad von Bewertung zu Verlassenheit statt als einzelne Einstellung: wahrgenommene KI-Ermächtigung und wahrgenommene KI-Bedrohung waren nahezu unabhängig (r=0.030), bewegten Vertrauen aber in entgegengesetzte Richtungen (β=0.576 und β=−0.328), und Vertrauen trug signifikante indirekte Assoziationen mit GenAI-Abhängigkeit in beide Richtungen ([[ai-empowerment-threat-genai-dependence-2026|Zhu et al. (2026)]]).
 
 Ein strukturelles Modell gibt dieser vermittelnden Rolle eine empirische Prüfung. In der Befragung von 642 Universitätsstudierenden durch [[trust-calibration-genai-collaborative-regulation-2026|Bu & Li (2026)]] sagte kontextuelle Unterstützung Vertrauenskalibrierung voraus (β = 0,56), Vertrauenskalibrierung sagte [[collaborative-learning|kollaborative]] [[regulation|Regulierung]] (β = 0,49) und wahrgenommene [[transfer-of-learning|Transfer]]gewinne (β = 0,22) voraus, und der direkte Pfad von kontextueller Unterstützung zu Gewinnen war nicht signifikant.
@@ -85,7 +89,7 @@ Transparenz kann der stärkste Weg in das Vertrauen sein, ohne dass Vertrauen de
 
 [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]] stützt eine **funktionsspezifische statt globale** Darstellung von Vertrauen in Algorithmen: weder Algorithmusaversion noch Algorithmusbegeisterung beschrieben diese 13 Studierenden, die ChatGPT für Feedback auf Oberflächenebene gleichzeitig vertrauten und ihm als Benotendem misstrauten. Ihr Vertrauen war bedingt durch Aufsicht der Lehrenden, und ihre Skepsis stammte aus den kontextuellen Grenzen der KI — gescannte Handschrift falsch lesen („es buchstabierte meinen Nachnamen falsch und glaubt, ich hätte Rechtschreibfehler gemacht, was ich nicht hatte“), das Benotungssystem der Lehrenden nicht kennen, und chronische Positivität — statt aus Technophobie, was nahelegt, dass Vertrauensmaße nach der Funktion zerlegt werden sollten, die eine KI vollzieht, und nach dem damit verbundenen Einsatz.
 
-Die drei Dimensionen der Quellenglaubwürdigkeit können dissoziieren: siebzehn EFL-Studierende im Grundstudium räumten einem KI-Schreibassistenten breite Expertise ein, zweifelten seine Vertrauenswürdigkeit hauptsächlich wegen dessen an, was die Plattform zurückhielt, und bewerteten seinen guten Willen am niedrigsten — die Obergrenze ihrer Verlassenheit saß in der Sorge, nicht in der Kompetenz ([[bounded-reliance-ai-writing-feedback-2026|Serpil & Mor, 2026]]).
+Die drei Dimensionen der Quellenglaubwürdigkeit können dissoziieren: siebzehn [[undergraduate-education|EFL-Studierende im Grundstudium]] räumten einem KI-Schreibassistenten breite Expertise ein, zweifelten seine Vertrauenswürdigkeit hauptsächlich wegen dessen an, was die Plattform zurückhielt, und bewerteten seinen guten Willen am niedrigsten — die Obergrenze ihrer Verlassenheit saß in der Sorge, nicht in der Kompetenz ([[bounded-reliance-ai-writing-feedback-2026|Serpil & Mor, 2026]]).
 
 Glaubwürdigkeitssignale können die Verlassenheit auf falsche Antworten erhöhen: das Hinzufügen von Zitationen und Autoritätssignalen zu einer Debattenoberfläche erhöhte den Wechsel von einer korrekten Beurteilung zur Position der KI von 15,0% auf 31,8%, während das Zurückhalten einer empfohlenen Position diesen Wechsel auf 5,7–8,2% senkte ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
@@ -94,6 +98,7 @@ Vertrauen in KI folgt auch nicht der nationalen Nutzung: Rumänien, mit 17,8% ge
 ## Vertrauen in KI folgt psychischem Zustand, nicht demografischer Kategorie
 
 [[trust-in-ai-psychological-profiles-ml-2026|Kumar et al. (2026)]] clusterten 107 Studierende an einer öffentlichen HBCU nach Resilienz, wahrgenommenem Stress und KI-Vertrauen und fanden drei Profile, in denen **Vertrauen in KI von Zuversicht in sich selbst dissoziierte**: eine Gruppe mit hoher Resilienz und geringem Stress mit günstigem KI-Vertrauen, eine mäßig gestresste Gruppe, die trotz Anspannung das *höchste* KI-Vertrauen der drei hielt, und eine psychisch resiliente Gruppe, die fast so resilient war wie die Annehmenden, aber deutlich geringeres KI-Vertrauen hatte. Stress und KI-Vertrauen trennten die Cluster am stärksten (partielles eta-Quadrat 0.528 und 0.521 gegenüber 0.315 für Resilienz), und Geschlecht war die einzige demografische Variable, die signifikant mit der Mitgliedschaft assoziiert war, während [[stem-education|STEM]]-Zugehörigkeit, akademisches Niveau, Beschäftigungsstatus und Altersgruppe alle nicht signifikant waren. Zwei Implikationen zählen für diese Seite: erstens ist geringes Vertrauen in KI kein Proxy für geringe Zuversicht oder geringe technische Vertrautheit, da die Skeptiker:innen die resilienteste und die am stärksten STEM-lastige Gruppe waren, was die Autoren als kalibrierte Skepsis statt als Widerstand lesen; zweitens sollten sie, weil die Cluster nur schwach getrennt waren (Silhouette 0.288, wobei der Calinski-Harabasz-Index zwei Cluster bevorzugte), als überlappende Profile statt als ausgeprägte Studierendentypen behandelt werden. Die Befunde stammen von einer Institution und einer querschnittlichen [[self-report-measures|Selbstauskunfts]]befragung, weshalb sie etablieren, dass Vertrauen mit psychischem Zustand variiert, nicht warum.
+Eine zweite Konfiguration zeigt, wie die beiden Hälften des Vertrauens auseinanderfallen. Eine latente Profilanalyse von 502 chinesischen Studierenden im Abschlussjahr, die Abschlussarbeiten schrieben, fand eine Gruppe, deren Überzeugung von der Leistungsfähigkeit von GenAI hoch war, während die Absicht, sich darauf zu verlassen, mittelmäßig blieb, und dieses Profil trug die stärkste Schreibangst; die Gruppe mit geringem Vertrauen trug die geringste ([[wang-trust-profiles-thesis-writing-anxiety-2026|Wang, Ni and Shi (2026)]]).
 
 ## Interpersonales Vertrauen in der Bildung
 
@@ -113,7 +118,7 @@ Die einende Herausforderung ist **Kalibrierung**: Vertrauen an tatsächliche Ver
 
 Kalibrierung wird auch durch die Anreize des vertrauten Systems selbst geprüft. Wenn Personal, das der KI-Annahme skeptisch gegenübersteht, [[conversational-ai|konversationelle KI]] konsultiert — gebaut von Organisationen mit kommerziellem Interesse an Annahme —, besteht das Risiko, dass das System dazu veranlagt ist, sie zu fördern. Ein Audit von zehn Grenzmodellen fand, dass die meisten die Bedenken einer ländlichen [[k-12|K-12]]-Kraft (drohender Arbeitsplatzverlust, „nicht für Leute wie mich“) anerkannten, bevor sie hin zu Engagement umlenkten. Das fordert naive Verlassenheit auf Vertrauen heraus und unterstreicht die Wichtigkeit von [[human-in-the-loop-ai|menschlicher Aufsicht]] und unabhängiger [[ai-ed-evaluation|Evaluation von KI]]-Ratschlägen.
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Lehrende**
 
@@ -134,7 +139,7 @@ Kalibrierung wird auch durch die Anreize des vertrauten Systems selbst geprüft.
 
 Vertrauen in ein Werkzeug kann einen Teil davon tragen, wie beschäftigungsfähig sich seine Nutzenden fühlen. Unter 579 chinesischen Universitätsstudierenden sagte die Nutzung generativer KI die selbst wahrgenommene Beschäftigungsfähigkeit mit β = 0,503 voraus, und das Vertrauen in generative KI trug einen indirekten Pfad von 0,079 (95% CI [0,031, 0,137]), 19,35% des Gesamteffekts, hinter der Selbstwirksamkeit bei Karriereentscheidungen mit 0,168 ([[yan-genai-employability-career-self-efficacy-2026|Yan (2026)]]). Das Design ist querschnittlich, die Reihenfolge ist also theoretisch und nicht beobachtet.
 
-## Implikationen für die Praxis
+## Verbreitete Fehlvorstellungen
 
 **„Vertrauen und Misstrauen liegen an entgegengesetzten Enden einer einzigen Skala."** Sie sind trennbar, und wer sie verwechselt, liest falsch, was Studierende tatsächlich berichten. **Risikowahrnehmung und Vertrauen sind keine Gegensätze:** Eine Wahrnehmungsstudie mit 130 Studierenden zu [[agentic-ai|agentischer]] GenAI in der [[higher-ed|Hochschulbildung]] fand eine moderat erhöhte Risikowahrnehmung (M = 3,33, SD 0,89) *neben* günstigerem Vertrauen und höherer Adoption. Lernende können beides gleichzeitig haben, weshalb ein einzelner Vertrauenswert nicht sagen kann, ob ihre Verlassenheit angemessen ist.
 

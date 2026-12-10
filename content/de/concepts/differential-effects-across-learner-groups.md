@@ -1,7 +1,7 @@
 ---
 title: Unterschiedliche Effekte zwischen Gruppen von Lernenden
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-25T09:35:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ Sie ist absichtlich keine Dublette ihrer Nachbarseiten. [[equity-in-ai-education
 
 **Ein Durchschnitt kann sich verbessern, während sich die Verteilung aufspaltet.** [[li-visual-ai-equity-tension-2026|Li et al. (2026)]] fanden, dass ein strukturierter visueller KI-Tutor bei Usability und wahrgenommener Wirksamkeit besser bewertet wurde als ein Text-Chatbot, doch dieselben Daten zeigten niedrigere Bewertungen von Lernenden mit unangenehmen früheren Chatbot-Erfahrungen und von jenen, die an einem Tablet oder Smartphone statt an einem Laptop arbeiteten.
 
+Die Größe einer Lücke zwischen Lerngruppen hängt davon ab, welche Engagement-Dimension gemessen wurde. Drei latente Persönlichkeitsprofile aus 412 Studierenden ordneten sich auf kognitivem, verhaltensbezogenem und affektivem [[student-engagement|Engagement]] identisch, doch der Abstand zwischen den Extremen war bei Verhalten am größten (−1,32 bis 0,39 standardisierte Mittelwerte, Omnibus χ² = 211,70) und bei Kognition am schmalsten (−0,91 bis 0,29, χ² = 75,99). Ein Teilgruppenkontrast erscheint daher je nach gewähltem Instrument groß oder moderat, was Lückengrößen zwischen Studien mit unterschiedlicher Operationalisierung von Engagement unvergleichbar macht und die Dimension zu einem Teil der Aussage statt zu einem Detail der Analyse ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
+
 **Demografische Attribute werden meist simuliert.** Echte Demografien der Lernenden werden selten an Modelleingaben angehängt, daher liefern Audits stattdessen Personas. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto und Hovy (2026)]] fuhren sechs instruktionsabgestimmte Modelle über drei Bildungsaufgaben unter den Bedingungen Modell-Default, explizite Persona und implizite Historie — 192.480 Inferenzaufrufe — und fanden, dass sowohl explizite Personas als auch *implizite* Gesprächshistorien das Modellverhalten bewegen. Ihre Unterscheidung lohnt zu behalten: Bewusstsein für Unterschiede zwischen Lernenden kann wünschenswert sein (Feedback an die Erstsprache einer lernenden Person anzupassen), während dieselbe Sensitivität ein Schaden ist, wenn sie das Urteil über identische Arbeit verschiebt.
 
 **Audits an echten Lernenden existieren, und sie können intersektionale Aussagen stützen.** [[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al. (2026)]] analysierten zwei Jahre MATHia-Logs von 8.549 Studierenden und fanden Belege, die Audits mit simulierten Personas nicht liefern können: eine Basisratenlücke bei aufstrebenden Lesenden von ,1007 innerhalb weiblicher Studierender 2021–2022, Unterschiede bis ,0926 innerhalb hispanischer Studierender 2022–2023, und 8 von 12 Statistiken zu Rasse mal Lesegruppe signifikant unter nicht-aufstrebenden Lesenden gegenüber nur 1 von 12 unter aufstrebenden Lesenden.
@@ -105,6 +107,8 @@ Die Geschlechterforschung gliedert sich hier in die Frage, ob Tools Lernende unt
 
 Ein Semester mit Aktivitäten zur KI-Kompetenz von geringer Bewertungsrelevanz kann das Selbstvertrauen unterschiedlicher Gruppen unterschiedlich verändern. [[petricini-ai-literacy-communication-equity-2026|Petricini und Cruz (2026)]] betteten zehn Aktivitäten über die Wochen 2 bis 11 eines asynchronen Kurses zum öffentlichen Sprechen ein und analysierten 133 verwertbare Antworten von 200 eingeschriebenen Studierenden; die wahrgenommene Kompetenz sank insgesamt von 5,63 auf 5,12 auf einer Skala von 1–7, und der Rückgang war ungleich verteilt. Studierende, die sich als weiblich identifizieren, verzeichneten bei zwei Kompetenz-Items signifikante Rückgänge von der Vor- zur Nachbefragung, während sich Studierende, die sich als männlich identifizieren, bei einem Item verschlechterten und beim Wert des Kurses zulegten; zudem schätzten sich männlich identifizierende Studierende im Posttest bei der Nutzung eines beliebigen neuen Werkzeugs im Kurs höher ein (p = 0,02). Dieselbe Intervention führte bei Studierenden, die sich als weiß identifizieren, zu einem signifikanten Rückgang bei allen drei Items zu Druck und Anspannung, einschließlich der Sorge um die eigene Leistung von 2,67 auf 1,90, während Studierende mit anderen racialisierten, ethnischen oder herkunftsbezogenen Identitäten bei keinem dieser Items eine signifikante Veränderung zeigten.
 
+- **Feedback positioniert die schreibende Person, nicht nur den Text.** Ein Audit auf Span-Ebene von 250.368 Feedback-Span-Paaren ([[gender-agentic-writer-llm-feedback-2026|Du und Cukurova, 2026]]) fand, dass das weibliche Profil mehr Urteil auf Aufgabenebene und weniger Prozessbegleitung von GPT-4o-mini erhielt — eine Verschiebung, die in Bewertungen ganzer Antworten unsichtbar ist und sich umkehrte, wenn das Feedback-Modul konstant gehalten wurde.
+
 ## Rasse, Ethnizität und minoritisierte Studierende
 
 Dieser Strang ist klein in der Artikelzahl und stark im Mechanismus, weil die Belege davon handeln, was KI *mit* einem demografischen Attribut tut, sobald sie eines hat.
@@ -120,12 +124,15 @@ Dieser Strang ist klein in der Artikelzahl und stark im Mechanismus, weil die Be
 - **Geografie kann die bindende Einschränkung sein.** [[arc-hubs-k12-ai-robotics-rural-2026|ARCs Darstellung]] von Robotik und KI-Bildung im [[k-12|K-12]]-Bereich berichtet, dass ländliche Teilnahme an der FIRST LEGO League in der Fernsaison 2020 fiel und sich nie erholte, während urbane Teilnahme allmählich zurückkam, und identifiziert nachhaltige lokale technische Mentorschaft — nicht Bausätze oder [[curriculum-design|Curriculum]] — als die Einschränkung, die geografisch verteilt ist.
 - **Erwachsene Lernende sind ein eigener Designfall,** abgedeckt durch [[adult-learning|Erwachsenenbildung]] und die Andragogie-Arbeit der Wissensbasis statt durch K-12-Studien.
 - **Zugang bestimmt weiterhin alles andere: siehe [[digital-divide|Digitale Kluft]] und den Befund, dass [[access-not-enough-ai-tutoring-2026|Zugang zu KI-Tutoring nicht genug ist]] ohne [[pedagogy|pädagogische]] Integration.**
+- Die Bildungsebene ist eine Differenzachse, die diese Karte noch nicht trägt. Universitätsstichproben in der GenAI-Schreibforschung berichten im Allgemeinen Zuwächse, während eine zweimonatige Studie mit 100 Schülerinnen und Schülern der Stufe Secondary One in Hongkong einen stufenangepassten Chatbot gleichauf mit einer Kontrollgruppe findet, die stattdessen Prozessunterricht mit ausgearbeiteten Beispielen und Gruppenarbeit einsetzte, und beim ersten Aufsatz dahinter (15,93 gegenüber 16,23 und 13,87 gegenüber 16,61). Die Autoren lesen den Kontrast als Reife im [[self-regulated-learning|selbstregulierten Lernen]] und in der Werkzeugnutzung, was die Stufe zu einer Hypothese über regulatorische Fähigkeit macht, die pro Lernender prüfbar ist, statt zu einer demografischen Kategorie, die das Ergebnis einer Person vorhersagt ([[lau-genai-secondary-writing-cognitive-processes-2026|Lau et al., 2026]]).
 
 ## Fachlicher Hintergrund
 
 Der fachliche Hintergrund ist eine Differenzachse, die die gruppenweise Karte dieser Seite noch nicht trug: Dasselbe Werkzeug kann seinen Nutzen ungleich über Fächer hinweg verteilen, statt über demografische Merkmale der Studierenden.
 
-- **Ein Werkzeug kann ein Fach engagieren und ein anderes desengagieren.** In einem zweiwöchigen Quasi-Experiment mit 130 Studierenden in gemischtfachlichen Teams erhöhte [[generative-ai|ChatGPT]] das physische [[student-engagement|Engagement]] für MINT-Studierende und senkte es für Nicht-MINT-Studierende (Q = 9,87, p < .05), und Notizen, die ohne ChatGPT geschrieben wurden, erzielten höhere Werte bei Vielfalt und Integration disziplinärer Ideen ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
+- **Ein Werkzeug kann ein Fach engagieren und ein anderes desengagieren.** In einem zweiwöchigen Quasi-Experiment mit 130 [[undergraduate-education|Studierenden im Grundstudium]] in gemischtfachlichen Teams erhöhte [[generative-ai|ChatGPT]] das physische [[student-engagement|Engagement]] für MINT-Studierende und senkte es für Nicht-MINT-Studierende (Q = 9,87, p < .05), und Notizen, die ohne ChatGPT geschrieben wurden, erzielten höhere Werte bei Vielfalt und Integration disziplinärer Ideen ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
+
+- **Akademischer Track, nicht Fähigkeit.** In einer Stichprobe von 1.025 [[secondary-education|Sekundarschul]]-Studierenden über drei Tracks war der Pfad von KI-Einstellungen zu wahrgenommener Kompetenz in den Sozialwissenschaften am stärksten (β = 0,611, 95% CI 0,518 bis 0,697, R² = 0,374) und in der Technik am schwächsten (β = 0,463, 95% CI 0,358 bis 0,644, R² = 0,214). Die allgemeinen Naturwissenschaften lagen dazwischen (β = 0,488, 95% CI 0,410 bis 0,564, R² = 0,238). Nur die Lücke zwischen Sozial- und allgemeinen Naturwissenschaften war signifikant (0,123, p = 0,041); die Autoren lesen die Reihenfolge als curriculare Exposition statt als Fähigkeit ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana et al. (2027)]]).
 
 ## Wo die Belege fehlen
 

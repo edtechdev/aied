@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Multimodale KI
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -28,8 +28,10 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -70,12 +72,14 @@ Wenn LLM-basierte Tutoren Probleme lösen müssen, die Bedeutung in Graphen, Kra
 - Eine einfache strukturierte-Dialog-Intervention (das Modell beschreiben lassen, was es sieht, nur *beobachtbare* Fehllesungen korrigieren, ohne Physik zu verraten, dann erneut prompten) stellt Genauigkeit auf **~95%** wieder her, ohne Neutraining.([[syal-multimodal-dialogue-stem-2026|Syal, 2026]])
 - Das ist ein **Gerechtigkeitsanliegen**: Studierende, die an bildreichen Problemen arbeiten — genau die Probleme, die tiefes konzeptionelles Verstehen in STEM aufbauen —, erhalten derzeit weniger verlässliche KI-Unterstützung als jene an rein-textlichen Übungen.
 
-- **Die Obergrenze ist niedrig bei curriculumsauthentischer, abbildungsabhängiger Mathematik — und Ablehnung ist der kalibrierte Rückfall.** [[croteau-mllm-visual-math-reasoning-refusal-2025|Croteau & Heffernan (2025)]] evaluierten sechs multimodale Modelle an 376 bildpflichtigen [[math-education|Mittelstufen]]-Items, deren Abbildungen aufgabenkritische Randbedingungen tragen.
+- **Die Obergrenze ist niedrig bei curriculumsauthentischer, abbildungsabhängiger Mathematik — und Ablehnung ist der kalibrierte Rückfall.** [[croteau-mllm-visual-math-reasoning-refusal-2025|Croteau & Heffernan (2025)]] evaluierten sechs multimodale Modelle an 376 bildpflichtigen [[math-education|Mittelstufen]]-Items, deren Abbildungen aufgabenkritische Randbedingungen tragen. Mit Bildern lösten die Schlussfolgerungsmodelle o4-mini 57,7 % der Items und o3 52,4 %, gegenüber 34,0 %–42,6 % bei der nicht schlussfolgernden Familie; wurde die Abbildung zurückgehalten, lehnten die Modelle in 95,4 %–98,9 % der Läufe ab, statt zu raten — ein Enthaltungsmuster, das ein Tutor als Signal für fehlenden Kontext statt als Lernendenfehler lesen kann.
 
 - **Eine visuelle Hilfe zu konstruieren ist schwerer als eine zu lesen.** Auf GeoVAD-Bench hob das Liefern eines expertenhaften Hilfsdiagramms die Genauigkeit (+3.3 bis +7.0 Punkte), aber Modelle ihre eigene Hilfslinie konstruieren zu lassen verbreiterte die Lücke um 10.0 bis 13.5 Punkte —, zwei Modelle erzielten schlechtere Ergebnisse als ohne visuelles Schlussfolgern ([[geovad-bench-visual-chain-of-thought-geometry-2026|Dong et al., 2026]]).
 - **Die Grenze ist ein Profil, kein Niveau —, und künstlerische Bildsprache sitzt außerhalb der Region, die Modelle gut handhaben.** [[muse-vlm-artistic-image-benchmark-2026|MUSE (Zhu et al., 2026)]] evaluiert 30 offene und proprietäre VLMs auf 12 Aufgaben über 1.174 beauftragte Kunstwerke, und die Fähigkeitsstreuung über Dimensionen hinweg ist breiter als jeder aggregierte Score nahelegt: Szenenklassifikation ist fast ausgereift (23 von 30 Modellen über 75.0, Median 81.0), während [[affective-computing|Emotionserkennung]] bei 39.5 endet und die offenen Aufgaben, die von Modellen verlangen, ihren Beleg zu *artikulieren*, bei 50.90 (visuelle Hinweisidentifikation) und 49.18 (Emotionsursacheninferenz) auf semantischer Ähnlichkeit erzielen. Kompositionales und sichtpunktabhängiges Schlussfolgern versagen am härtesten —, wo die Ground Truth keine bestimmte laterale oder vertikale Relation spezifiziert, behaupten 90.0% und 73.3% der Modelle dennoch eine, nur 43.3% platzieren das Mädchen korrekt in der Tiefe, und kein Modell löst alle drei Dimensionen eines einzelnen Items. Versagen kaskadieren auch: eine falsch gegründete Figur wird dann mit einer flüssigen Begründung aus naher visueller Semantik (Schmetterlinge, Vögel) gerechtfertigt, was das im Tutoring gefährlichste Ergebnis ist, weil die Erklärung als kompetent liest. Für bildbasiertes [[language-learning|Sprachenlernen]] argumentiert das für dimensionsniveau Validierung an der Bildsprache, die ein Kurs tatsächlich nutzt, statt einen allgemeinen multimodalen Score zu importieren, und für die Ausweitung des unten beschriebenen Grounding-Checkpoints — beschreiben, was gesehen wird, und wo, bevor daraus geschlossen wird —, auf [[situated-learning|situierte]] künstlerische Inhalte ([[muse-vlm-artistic-image-benchmark-2026|Zhu, 2026]]).
 
 Die praktische Designimplikation ist ein **visueller Grounding-Checkpoint** in multimodalem Tutoring: ein bewusster Schritt, wo das System beschreibt, was es sieht, bevor es eine Lösung versucht, was der oder dem Studierenden oder einer menschlichen Aufsicht die Chance gibt, Wahrnehmungsfehler zu korrigieren.([[syal-multimodal-dialogue-stem-2026|Syal, 2026]])
+
+- **Fotografien sind ein härterer Test als gerenderte Abbildungen.** Bei 100 Hausaufgabenproblemen, die Studierende fotografierten und mit sauberen digitalen Kopien paarten, verloren 15 Frontier-Modelle 21,0 bis 60,0 Prozentpunkte Genauigkeit (Mittel 33,9), und 87,8 Prozent der geprüften Paarfehler waren perzeptuell bedingt — falsch gelesene Zeichen, vertauschte räumliche Beziehungen oder als Druck gedeutete Bleistiftspuren ([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al. (2026)]]).
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu et al. (2026)]] fügen eine vorgelagerte Bedingung hinzu: eine Gleichung, ein Graph oder eine Einheit kann in einem Bericht erscheinen und dennoch nie aus dem verarbeiteten Dokument abgerufen werden, sodass eine Uneinigkeit mit der Lehrperson ein Extraktionsversagen statt ein Schlussfolgerungsversagen sein kann —, was das Einreichungsformat Teil des Assessmentdesigns macht.
 

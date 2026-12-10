@@ -1,7 +1,7 @@
 ---
 title: Sprach- und Stimmtechnologien
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -11,7 +11,7 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 translation_of: concepts/speech-and-voice-technologies
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -37,7 +37,7 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-base
 
 ## Fragen zum Nachdenken
 
-- ASR-Feedback hilft stärkeren Lernenden mehr als schwächeren: in einer Befragung von 325 chinesischen Studierenden war die Auszahlung von Reflexionsverhalten und Motivation bei niedriger Proficiency schwach und nicht signifikant und wuchs bei durchschnittlichen und hohen Niveaus merklich stärker. Wenn ein Werkzeug den Mittelwert hebt, während es die Lücke vergrößert, ist es ein Erfolg?
+- ASR-Feedback hilft stärkeren Lernenden mehr als schwächeren: in einer Befragung von 325 chinesischen [[undergraduate-education|Studierenden]] war die Auszahlung von Reflexionsverhalten und Motivation bei niedriger Proficiency schwach und nicht signifikant und wuchs bei durchschnittlichen und hohen Niveaus merklich stärker. Wenn ein Werkzeug den Mittelwert hebt, während es die Lücke vergrößert, ist es ein Erfolg?
 - TTS-Erzählung erreichte die eigene Stimme einer Lehrkraft bei Verständnis, Konzentration und Gesamtevaluation —, aber Dialogformat-TTS besiegte Einzelsprecher-TTS bei Verständnis und kognitivem Engagement, während es *weniger natürlich* klang. Welches würden Sie für eine erste Einführung in ein Konzept wählen, und welches für eine dichte prozedurale Durchführung?
 - Zwei Befunde laufen der Intuition zuwider: Lernende, die die Ausgabe der KI während Dolmetschaufgaben am stärksten lasen, hatten die schwächste Darbietungsflüssigkeit, und eine lernende Person, die in zwei Wörtern antwortete, wurde richtig markiert, während eine vollere gesprochene Antwort markiert wurde. Wie sehr misst eine Sprachschnittstelle verbale Flüssigkeit statt Verständnis?
 - Ein Sprachagent mit britischem Akzent wurde als Werkzeug behandelt, während Agenten mit indischem und afroamerikanischem Akzent anthropomorphisiert und als Peers in der [[k-12|K-12]]-[[group-work|Gruppenarbeit]] behandelt wurden. Wenn Akzent verändert, wie sich eine lernende Person auf einen Agenten bezieht, wer sollte entscheiden, mit welcher Stimme ein Bildungsprodukt verschifft?

@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -37,7 +39,7 @@ Die **Luddy AI Teaching Gallery** ist Akesha Hortons kuratierter Index der KI-Ar
 
 ## Was man damit tun kann
 
-Der stärkste Eintrag für die Kursgestaltung ist **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), ein KI-Berater, der einen Kurs in etwa 45 Minuten prüft. Er sortiert jedes bewertete Element in *Bedrock* — Arbeit, die Studierende ohne Hilfe selbst verantworten müssen — und *Signature* — Arbeit, bei der KI als Mitwirkende fungiert — und schätzt dann für jedes Element das Risiko einer KI-Substitution ein. Er stresstestet große Projekte gegen eine faule KI und eine versierte Studierende und endet mit einem Strategic Audit Report, der für jede Aufgabe fertig einsetzbare Formulierungen zum KI-Status enthält. Die Seite erklärt, dass ein Mensch jede Note freigibt, dass kein KI-Detektor verwendet wird und dass das Werkzeug innerhalb der Datenregeln der IU arbeitet.
+Der stärkste Eintrag für die [[learning-design|Kursgestaltung]] ist **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), ein KI-Berater, der einen Kurs in etwa 45 Minuten prüft. Er sortiert jedes bewertete Element in *Bedrock* — Arbeit, die Studierende ohne Hilfe selbst verantworten müssen — und *Signature* — Arbeit, bei der KI als Mitwirkende fungiert — und schätzt dann für jedes Element das Risiko einer KI-Substitution ein. Er stresstestet große Projekte gegen eine faule KI und eine versierte Studierende und endet mit einem Strategic Audit Report, der für jede Aufgabe fertig einsetzbare Formulierungen zum KI-Status enthält. Die Seite erklärt, dass ein Mensch jede Note freigibt, dass kein KI-Detektor verwendet wird und dass das Werkzeug innerhalb der Datenregeln der IU arbeitet.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) ist das Gegenstück für Studierende: eine strukturierte Prüfung einer einzelnen KI-Antwort, bei der ein Lernender zuerst die eigene Antwort festhält, einen bewussten [[prompt-engineering|Prompt]] baut, markiert, was die Ausgabe richtig und falsch hat, sie bewertet und überarbeitet. Es exportiert eine „AI Use Note“, die festhält, was der Lernende angenommen und verworfen hat, was sie zu einem [[process-oriented-assessment|Prozess]]nachweis statt zu einer Punktzahl macht und zu einem konkreten Weg in die [[ai-literacy|KI-Kompetenz]].
 

@@ -1,14 +1,14 @@
 ---
 title: "Sekundarstufe"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Dieselben Schülerinnen und Schüler adaptieren am schnellsten. In der Schweiz b
 Die Nutzung auf dieser Stufe ist nahezu flächendeckend; die Evidenz ist überwiegend eine Beschreibung davon. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]] synthetisierten 33 Studien: 26 beschrieben, wie die Technologie eingesetzt wurde, gegenüber 7, die Veränderungen bei Schülerinnen und Schülern untersuchten, und nur 21 erhoben originale Unterrichtsdaten. Nahezu alle waren von Lehrkräften initiiert und wurden isoliert durchgeführt — genau das Muster, das die Adoptionszahl von 84% verdeckt: einzelne Lehrkräfte, die experimentieren, nicht Fachbereiche, die neu gestalten.
 
 Was der Review belegt, ist bedingt. Feedback war die stärkste Anwendung: maßgeschneidertes Vokabelfeedback verdoppelte in einer einbezogenen Studie die Punktwerte nahezu, während vollständige Delegation das Lernen verengerte und das Vergleichen oder Verwerfen von Ausgaben es vertiefte. Die Genauigkeit folgte der Aufgabenschwierigkeit und nicht dem Fach: BingChat und Bard erreichten 92,11% bei grundlegenden Biologiefragen, jedes Werkzeug fiel bei Aufgaben höherer Ordnung unter 20%, und automatisierte Bewertung erreichte 50,8% Übereinstimmung mit menschlichen Bewerterinnen und Bewertern. Umfragearbeiten deuten auf Tiefe statt auf Dosis, denn [[wu-genai-secondary-innovation-digital-literacy-2026|Wu and Zhang (2025)]] fanden, dass die Nutzungstiefe mit der selbsteingeschätzten Innovationsfähigkeit zusammenhing, die Häufigkeit jedoch nicht — in einem querschnittlichen Design, in dem die Pfade die Korrelationen nur wiedergeben.
+
+**Die Nutzung ist durch Offloading strukturiert, nicht durch Annahmeabsicht.** In einer Befragung von 3.415 Sekundarschülerinnen und -schülern wies kognitives Offloading die stärksten Assoziationen mit Inhaltserstellung und Problemlösen (β = 0,615), kreativer Produktion (β = 0,412) und Prompting (β = 0,407) auf, während operatives GenAI-Wissen am stärksten mit kritischer Bewertung zusammenhing (β = 0,340). Das Modell erklärte 37,9% der Varianz bei der Inhaltserstellung und 17,9% bei der kritischen Bewertung, und die Autoren behandeln die Pfade als Richtungsspezifikationen statt als kausale Effekte ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
 
 Adoption folgt der Intention; Angst wirkt erst danach. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang and An (2026)]] fanden [[anxiety-and-stress|KI-Angst]] ohne Zusammenhang mit der Intention (β = 0,056, p = 0,123), aber negativ für alle drei Verhaltensweisen, am stärksten beim Anwenden von Ausgaben (β = −0,247) — in einem Modell, in dem Nützlichkeit dominierte und Erwartungen Erwachsener stärker wogen als Fähigkeit. Auch die Messung hat Pilotniveau: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi and Taibi (2026)]] behielten drei Faktoren einer Einstellungsskala mit 19 Items bei 93 Schülerinnen und Schülern, ohne konfirmatorisches Modell.
 

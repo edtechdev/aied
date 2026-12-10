@@ -7,7 +7,7 @@ summary: "Eine Webanwendung zum Aufbau schrittweiser KI-Aufgaben, in denen die L
 url: https://repertoirebuilder.org/
 author: "Joseph Slade"
 author_url: https://repertoirebuilder.org/overview
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account]
 last_verified: "2026-11-19"
 foundations: [learning-design]
@@ -26,25 +26,27 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [learning-design, guardrails, ai-use-disclosure]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-Ein Baukasten für KI-integrierte Aufgaben, betrieben von AI Education Labs, Inc. Die Prämisse ist, dass die Alternative zu einem ungebremsten Chatbot nicht das Verbot ist, sondern Struktur: Die Lehrperson legt die Schritte fest, die eine studierende Person durchläuft, entscheidet, welche Rolle das Modell in jedem Schritt spielt, und bestimmt, wie weit sich jemand auf das Modell stützen darf. Die Aufgabe wird dann als Beitrittslink veröffentlicht statt als Prompt-Dokument verteilt.
+Ein Baukasten für KI-integrierte Aufgaben, betrieben von AI Education Labs, Inc. Die Prämisse ist, dass die Alternative zu einem ungebremsten [[conversational-ai|Chatbot]] nicht das Verbot ist, sondern Struktur: Die Lehrperson legt die Schritte fest, die eine studierende Person durchläuft, entscheidet, welche Rolle das Modell in jedem Schritt spielt, und bestimmt, wie weit sich jemand auf das Modell stützen darf. Die Aufgabe wird dann als Beitrittslink veröffentlicht statt als Prompt-Dokument verteilt.
 
 ## Was Sie damit tun können
 
-- **Die Rolle des Modells pro Aufgabe festlegen.** Der Baukasten bietet Voreinstellungen für Tutor, sokratischen Fragesteller, Feedbackgeber und Rechercheassistent sowie einen eigenen Prompt, damit sich der Assistent so verhält, wie es die Aufgabe verlangt.
+- **Die Rolle des Modells pro Aufgabe festlegen.** Der Baukasten bietet Voreinstellungen für Tutor, [[socratic-method|sokratischen Fragesteller]], Feedbackgeber und Rechercheassistent sowie einen eigenen Prompt, damit sich der Assistent so verhält, wie es die Aufgabe verlangt.
 - **Gates zwischen die Schritte setzen.** Ein Schritt kann verlangen, dass jemand seine Überlegung erklärt, bevor es weitergeht, und die KI-Hilfe lässt sich pro Schritt begrenzen — die Oberfläche zeigt einen Restzähler statt eines offenen Zugangs.
 - **Die Arbeitsfläche wählen.** Studierende schreiben auf einer Dokumentseite mit Randkommentaren; Chat- und Notizbuch-Layouts stehen zur Verfügung, wo sie besser zur Aufgabe passen als eine Seite.
 - **Veröffentlichen und den Denkweg sehen, nicht nur das Ergebnis.** Ein Beitrittslink schreibt Studierende ein, der Fortschritt wird laufend gespeichert, und die Lehrperson kann das Transkript jeder Person lesen und als CSV oder Markdown exportieren.
 - **Mit KI entwerfen, dann überarbeiten.** Das Setup kann mit einigen Fragen, einer hochgeladenen bestehenden Aufgabe oder einer früheren Aufgabe beginnen, wobei ein Assistent auf der Lehrendenseite einen ersten Entwurf füllt.
 
-Die veröffentlichten Beispiele deuten die Bandbreite an: eine Physikaufgabe zu Beweisen und Zeugenaussage, eine Biologieübung zur Diagnose des Denkfehlers in der Erklärung eines KI-Praktikanten und eine Psychologieaufgabe zur Prüfung, ob eine Nachrichtengeschichte das Design einer Studie korrekt beschreibt.
+Die veröffentlichten Beispiele deuten die Bandbreite an: eine Physikaufgabe zu Beweisen und Zeugenaussage, eine [[biology-education|Biologieübung]] zur Diagnose des Denkfehlers in der Erklärung eines KI-Praktikanten und eine Psychologieaufgabe zur Prüfung, ob eine Nachrichtengeschichte das Design einer Studie korrekt beschreibt.
 
 ## Für wen es gedacht ist
 
-Für Lehrpersonen in der Hochschulbildung, die [[learning-design|Lernendesign]] die KI-Politik tragen lassen wollen — also lieber einschränken, wie ein Modell innerhalb einer Aufgabe genutzt werden kann, als zu kontrollieren, ob es genutzt wurde. Die Gates und Rolleneinstellungen sind eine Ausdrucksform von [[guardrails|Guardrails]] zur Entwurfszeit, und die Anwendung zielt auf Kursarbeit statt auf einen institutionellen Chatbetrieb.
+Für Lehrpersonen in der [[higher-ed|Hochschulbildung]], die [[learning-design|Lernendesign]] die [[educational-policy-ai|KI-Politik]] tragen lassen wollen — also lieber einschränken, wie ein Modell innerhalb einer Aufgabe genutzt werden kann, als zu kontrollieren, ob es genutzt wurde. Die Gates und Rolleneinstellungen sind eine Ausdrucksform von [[guardrails|Guardrails]] zur Entwurfszeit, und die Anwendung zielt auf Kursarbeit statt auf einen institutionellen Chatbetrieb.
 
 ## Hinweise und Vorbehalte
 

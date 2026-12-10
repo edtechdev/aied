@@ -1,7 +1,7 @@
 ---
 title: KI-Missbrauch und Lernschaden
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ Das Kernkonzept, in [[genai-performance-vs-learning|Yan (2025)]] artikuliert, is
 
 ## Abhängigkeit als Weg zum Burnout
 
-Missbrauch schadet mehr als der Leistung. Eine Befragung von 276 chinesischen Studierenden
+Missbrauch schadet mehr als der Leistung. Eine Befragung von 276 chinesischen [[undergraduate-education|Studierenden]]
 ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) modellierte KI-Abhängigkeit als Mediator zwischen
 schützenden Ressourcen der Lernenden und Lern-Burnout und fand, dass sie den gesamten Effekt trug: [[self-efficacy|akademische Selbstwirksamkeit]]
 und, schwächer, Unterstützung durch [[teacher-role|Lehrende]] reduzierten beide die KI-Abhängigkeit, die wiederum Burnout vorhersagte. Beide indirekten Pfade

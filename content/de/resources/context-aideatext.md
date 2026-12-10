@@ -7,7 +7,7 @@ summary: "Ein kostenloser Browser-Tutor, der ein Foto eines Hefts, ein PDF oder 
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -39,11 +41,11 @@ conText ist die sauberste kleine Demonstration einer Richtung, über die [[intel
 
 Die Schleife ist bewusst kurz. Material hinein (bis zu 10 MB, acht PDF-Seiten oder 15.000 Zeichen Text), der Tutor liest es zurück, und das Gespräch läuft per Stimme — die Seite sagt, der Tutor benote nicht und schreibe nicht für die Schülerin. Das Diagramm ist das Artefakt, das die Sitzung im Nachhinein wertvoll macht: Es zeigt, welche Ideen die Schülerin tatsächlich in Beziehung gesetzt hat und welche lose blieben, was weit konkreter zu prüfen ist als ein Chat-Transkript. Die Sitzung lässt sich als Graph-XML-Datei exportieren und an einem anderen Tag erneut hochladen, um weiterzumachen, und die Löschtaste löscht sie sofort; andernfalls verwirft der Server sie nach einer Stunde.
 
-Diese Kombination — ein Tutor, der die Antwort zurückhält, plus eine visuelle Aufzeichnung des Denkens — liegt genau in dem, was [[scaffolding|Scaffolding]] und [[metacognition|metakognitive]] Reflexion erreichen wollen, und sie gibt einer Lehrkraft etwas Konkretes, wonach sie fragen kann, statt eines fertigen Aufsatzes oder einer richtigen Zahl. Die eigene Rahmung der Seite lautet, dass ein korrektes Ergebnis Verstehen nicht mehr beweist, seit generative KI es erzeugen kann, also muss der Prozess sichtbar sein.
+Diese Kombination — ein Tutor, der die Antwort zurückhält, plus eine visuelle Aufzeichnung des Denkens — liegt genau in dem, was [[scaffolding|Scaffolding]] und [[metacognition|metakognitive]] Reflexion erreichen wollen, und sie gibt einer [[teacher-role|Lehrkraft]] etwas Konkretes, wonach sie fragen kann, statt eines fertigen Aufsatzes oder einer richtigen Zahl. Die eigene Rahmung der Seite lautet, dass ein korrektes Ergebnis Verstehen nicht mehr beweist, seit [[generative-ai|generative KI]] es erzeugen kann, also muss der Prozess sichtbar sein.
 
 ## Für wen es gedacht ist
 
-Studierende, die eine Lektüre oder ein Übungsblatt durcharbeiten und befragt statt bevormundet werden wollen, Lehrende, die eine Prüfung mit niedrigen Einsätzen wollen, ob eine Schülerin Ideen verbinden kann, und Faculty Developer, die ein konkretes Beispiel für Prozessnachweise suchen. Lehrende haben einen curriculumnahen Leitfaden auf Englisch, Spanisch, Portugiesisch und Französisch; das Werkzeug selbst läuft auf Englisch und Spanisch, und das Erklärvideo ist auf Spanisch.
+Studierende, die eine Lektüre oder ein Übungsblatt durcharbeiten und befragt statt bevormundet werden wollen, Lehrende, die eine Prüfung mit niedrigen Einsätzen wollen, ob eine Schülerin Ideen verbinden kann, und Faculty Developer, die ein konkretes Beispiel für Prozessnachweise suchen. Lehrende haben einen [[curriculum-design|curriculumnahen]] Leitfaden auf Englisch, Spanisch, Portugiesisch und Französisch; das Werkzeug selbst läuft auf Englisch und Spanisch, und das Erklärvideo ist auf Spanisch.
 
 ## Anmerkungen und Vorbehalte
 

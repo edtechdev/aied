@@ -6,7 +6,7 @@ summary: "José Antonio Bowens Galerie mit etwas mehr als dreißig Unterrichtssi
 url: https://weteachwithai.com/vibe-coding/
 author: "José Antonio Bowen"
 author_url: https://teachingnaked.com/
-resource_type: [collection of tools, ebook or guide]
+resource_type: [app gallery, ebook or guide]
 access: [free]
 last_verified: "2026-11-16"
 foundations: [ai-literacy, learning-design]
@@ -24,15 +24,17 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-**Vibe-Codierte Unterrichtsbeispiele** ist José Antonio Bowens Galerie mit etwas mehr als dreißig Simulationen, Spielen und Visualisierungen, die Lehrende durch Prompts an ein KI-Modell gebaut haben, nach Fach geordnet, und jeder Eintrag öffnet das laufende Werkzeug statt eines Screenshots. Sie liegt auf der Teaching-with-AI-Website, die zu Bowen und C. Edward Watsons Buch gehört, und ist die konkreteste Antwort, die dieser Korpus auf die Frage gefunden hat, was [[vibe-coding|Vibe Coding]] in einem Klassenraum hervorbringt.
+**Vibe-Codierte Unterrichtsbeispiele** ist José Antonio Bowens Galerie mit etwas mehr als dreißig [[simulation|Simulationen]], Spielen und [[visualization|Visualisierungen]], die Lehrende durch [[prompt-engineering|Prompts]] an ein KI-Modell gebaut haben, nach Fach geordnet, und jeder Eintrag öffnet das laufende Werkzeug statt eines Screenshots. Sie liegt auf der Teaching-with-AI-Website, die zu Bowen und C. Edward Watsons Buch gehört, und ist die konkreteste Antwort, die dieser Korpus auf die Frage gefunden hat, was [[vibe-coding|Vibe Coding]] in einem Klassenraum hervorbringt.
 
 ## Was man damit tun kann
 
-Sechs Gruppierungen zum Durchsehen: Naturwissenschaften und Ingenieurwesen, Gesundheit und Medizin, Sozial- und Verhaltenswissenschaften, Wirtschaft, Ökonomie und Recht, Kunst und Geisteswissenschaften sowie KI und Informationskompetenz. Jeder Eintrag nennt seinen Autor und das Modell, das ihn gebaut hat, und die Bandbreite ist das Entscheidende – von einer Chiralitätsübung zu Ibuprofen und einer Simulation des mitochondrialen Elektronentransports bis zu einer Pflegeschicht, in der sich der Zustand der Patientin verschlechtert, einer Sitzung der Federal Reserve von 1979 und einem Ames-Raum, dessen Geometrie live berechnet wird.
+Sechs Gruppierungen zum Durchsehen: Naturwissenschaften und Ingenieurwesen, Gesundheit und Medizin, Sozial- und Verhaltenswissenschaften, Wirtschaft, Ökonomie und Recht, Kunst und Geisteswissenschaften sowie KI und [[information-and-media-literacy|Informationskompetenz]]. Jeder Eintrag nennt seinen Autor und das Modell, das ihn gebaut hat, und die Bandbreite ist das Entscheidende – von einer Chiralitätsübung zu Ibuprofen und einer Simulation des mitochondrialen Elektronentransports bis zu einer Pflegeschicht, in der sich der Zustand der Patientin verschlechtert, einer Sitzung der Federal Reserve von 1979 und einem Ames-Raum, dessen Geometrie live berechnet wird.
 
 Die zweite Hälfte ist ein Bauverfahren. Bowens erster Prompt fragt nach fünf Ideen, jede mit ihrem Lernziel, der Handlung, die eine Lernende wiederholt, und der Frage, woran das Werkzeug erkennt, ob die Lernende sie richtig ausgeführt hat; der zweite Prompt baut die ausgewählte Idee und verlangt eine Tabelle von Ziel zu Bildschirm, eine geprüfte Quellenliste, eine Mission mit abgestuften Stufen, Feedback, das jede falsche Antwort erklärt, eine Schaltfläche „Zeig es mir“, Beschriftungen dafür, was echt und was vereinfacht ist, und eine einzige HTML-Datei, die sich auf GitHub Pages bereitstellen lässt. Es folgt eine Checkliste vor dem Teilen: selbst spielen, absichtlich etwas falsch beantworten, jede Zahl prüfen, auf einem Telefon und einem Projektor testen. Der Forschungsabschnitt dokumentiert dann größere agentische Datenbankprojekte.
 

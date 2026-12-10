@@ -45,7 +45,7 @@ Das zugrunde liegende Paper ist ein Preprint auf OSF, verlinkt von derselben Sei
 
 ## Für wen es gedacht ist
 
-Für Programm- und Modulverantwortliche in der Hochschulbildung, die ausführliches Schreiben weiterhin zählen lassen wollen, einem abschließenden Essay als Nachweis des Denkens aber nicht mehr trauen: Recht, Gesundheitswissenschaften, Geisteswissenschaften und alle Fächer, in denen die Aufgabe divergent statt eindeutig richtig ist. Bewertungsdesigner, die eine Alternative zur [[ai-detection|Detektion]] suchen, finden die Argumentation ausdrücklich dargelegt. Ungeeignet ist es, wenn das Lernziel die Beherrschung geschriebenen Englischs, rhetorische Performanz oder Gattungskontrolle ist, denn diese müssen direkt und gesichert geprüft werden.
+Für Programm- und Modulverantwortliche in der [[higher-ed|Hochschulbildung]], die ausführliches Schreiben weiterhin zählen lassen wollen, einem abschließenden Essay als Nachweis des Denkens aber nicht mehr trauen: Recht, Gesundheitswissenschaften, Geisteswissenschaften und alle Fächer, in denen die Aufgabe divergent statt eindeutig richtig ist. Bewertungsdesigner, die eine Alternative zur [[ai-detection|Detektion]] suchen, finden die Argumentation ausdrücklich dargelegt. Ungeeignet ist es, wenn das Lernziel die Beherrschung geschriebenen Englischs, rhetorische Performanz oder Gattungskontrolle ist, denn diese müssen direkt und gesichert geprüft werden.
 
 ## Hinweise und Einschränkungen
 

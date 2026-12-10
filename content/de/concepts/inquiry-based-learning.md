@@ -1,7 +1,7 @@
 ---
 title: Erkundungsbasiertes Lernen
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ Erkundungsbasiertes Lernen zentriert sich auf studierendengesteuerte Fragen und 
 
 **[[equity-in-ai-education|Gerechtigkeit]] und Kontext.** Ein konzeptionelles Framework überbrückt generative KI-Mitgestaltung mit [[open-education|offenen Bildungspraktiken]], um erkundungsgeführte STEM-Lehre in unterversorgten Kontexten zu unterstützen, unter Nutzung KI-erzeugter, [[multilingual-learning|mehrsprachiger]], kontextuell relevanter [[simulation|Simulationen]].
 
-**KI-begleiteter Evidenzvergleich.** [[ai-information-extraction-undergraduate-thesis-2026|An und Kollegen (2026)]] zeigen, wie ein KI-gestütztes Informationsextraktionssystem die Literaturübersicht im Grundstudium von Zusammenfassung hin zu **Evidenzorganisation und -vergleich** verschiebt — Studierende bewegen sich von isoliertem Lesen zu studienübergreifendem Vergleich und evidenzbasierter Begründung zur Unterstützung forschungsbasierten Lernens und des Abschlusses der Thesis. Das konkretisiert, wie [[generative-ai|KI]] Erkundungsprozesse in der [[stem-education|STEM]]-Grundstudienforschung begleiten kann.
+**KI-begleiteter Evidenzvergleich.** [[ai-information-extraction-undergraduate-thesis-2026|An und Kollegen (2026)]] zeigen, wie ein KI-gestütztes Informationsextraktionssystem die Literaturübersicht im [[undergraduate-education|Grundstudium]] von Zusammenfassung hin zu **Evidenzorganisation und -vergleich** verschiebt — Studierende bewegen sich von isoliertem Lesen zu studienübergreifendem Vergleich und evidenzbasierter Begründung zur Unterstützung forschungsbasierten Lernens und des Abschlusses der Thesis. Das konkretisiert, wie [[generative-ai|KI]] Erkundungsprozesse in der [[stem-education|STEM]]-Grundstudienforschung begleiten kann.
 
 ## Warum erkundungsbasiertes Lernen für KI-Integration zählt
 
@@ -71,6 +71,8 @@ Eine Studie ersetzt die Facilitatorin, statt ein Werkzeug neben sie zu stellen. 
 ### Produktives Scheitern und Erkundung
 
 [[productive-failure|Produktives Scheitern (PF)]] ist der strukturierteste Vetter des erkundungsbasierten Lernens: Lernende erkunden Probleme und erzeugen Lösungen *vor* direkter Instruktion und konsolidieren dann. Beide teilen die Prämisse, dass von Lernenden erzeugte Versuche (selbst gescheiterte) [[prior-knowledge|Vorwissen aktivieren]] und Lernende darauf vorbereiten, von Instruktion zu lernen. Die KI-Zeitalter-PF-[[research-methods-aied|Forschung]] schärft, wie KI Erkundung begleiten sollte, ohne sie kurzzuschließen: [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] leiten KI-Designprinzipien ab, um den Kampf durch Problemerkundung und Lösungserzeugung zu bewahren; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] zeigen, dass LLM-Tutoren so gesteuert werden können, dass sie Antworten zurückhalten und mehrere Versuche hervorlocken; [[lukesova-clue-before-correction-2026|Hinweis-vor-Korrektur]]-Aufgaben exemplifizieren hinweisbasierte (statt direkte) Begleitung, die Lernende weiter schlussfolgern lässt. Diese verbinden Erkundung und PF mit dem übergreifenden Imperativ, dass KI den [[desirable-difficulties|produktiven Kampf]] nicht beseitigen darf, durch den dauerhaftes Lernen entsteht.
+
+Der Essay zieht eine Unterscheidung, die die [[productive-failure|Produktives-Scheitern]]-Sequenz offenlässt: zwischen dem Zurückhalten der Karte und dem Zurückhalten der Instruktion. Bauschard gibt Kirschner, Sweller und Clark bei Novizinnen und Novizen recht — wer die Chemieantwort einer Maschine beurteilen soll, muss zuerst Chemie lernen —, etabliertes Wissen ist also nicht das, was die Erkundung aufschiebt. Was die Lehrperson zurückhält, ist der Rahmen überkommener Annahmen, einschließlich jeder Prognose darüber, was die Arbeit wert sein wird, während das Wissen, das zum Versuch der Frage nötig ist, unmittelbar gelehrt wird. Das Zurückhalten der Karte wird damit zu einer Entscheidung darüber, welchen Rahmen man entfernt, statt zu einer Entscheidung, weniger zu lehren ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
 
 In Außen-Settings wird derselbe Imperativ räumlich: GenAI kann vorstrukturieren, was Lernende bemerken, bevor sie der Evidenz begegnen, daher schützt eine Feld-zuerst-Sequenz, die erzeugte Erklärung zurückhält, bis Beobachtungen und erste Interpretationen aufgezeichnet sind, die Erkundung ([[geoscience-field-learning-genai-2026|Choi, 2026]]).
 

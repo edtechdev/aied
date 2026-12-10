@@ -1,7 +1,7 @@
 ---
 title: Untersuchungsgemeinschaft
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -65,7 +65,7 @@ GenAI destabilisiert die Annahme, dass Indikatoren von Präsenz primär menschli
 
 Ein Scoping-Review von 21 Studien fand die Evidenz über die drei Präsenzen ungleich verteilt: Soziale Präsenz wurde in 13 Studien untersucht, kognitive in 10 und Lehrpräsenz in nur 5, und jede Studie zur Lehrpräsenz untersuchte sie zusammen mit einer anderen Präsenz. Kognitive Präsenz konzentrierte sich auf Erkundung und Integration, Auflösung war am wenigsten sichtbar, und Diskussions- oder aufgabenbasierte Designs waren mit kognitiver Präsenz assoziiert, während pädagogische Agenten und sozial expressive Designs mit sozialer Präsenz assoziiert waren ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo & Park, 2026]]).
 
-Empirische Netzwerk-Evidenz sitzt nun unter diesen Behauptungen: in einem Quasiexperiment, in dem 63 Studierende des Grundstudiums aus China (33 mit, 30 ohne einen GPT-4o-mini-Chatbot) geteilte Lesestücke auf CollaboRead über fünf wöchentliche Aufgaben hinweg annotierten, zeigte [[network-analysis|epistemische Netzwerkanalyse]], dass die unterstützte Klasse soziale Präsenz an Integration und Auflösung band, während die Kontrollklasse soziale Präsenz an Auslösung und Erkundung band (X-Achse U = 25,00, p = 0,01, r = 1,00; Y-Achse U = 13,00, p = 1,00, r = 0,04), mit höherem [[self-report-measures|selbstberichtetem]] kognitivem und emotionalem Engagement in der unterstützten Klasse. Die Präsenzen trennen sich dann innerhalb der Bedingung statt zwischen ihnen: leistungsstarke Gruppen initiierten 1407 Feedback-Anfragen über 2319 Annotationen (60,7 %) gegenüber 737 über 2167 (34,0 %) in der leistungsschwachen Gruppe, die in einer selbstreferenziellen Schleife blieb und das Gerüst schwach nutzte.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
+Empirische Netzwerk-Evidenz sitzt nun unter diesen Behauptungen: in einem Quasiexperiment, in dem 63 [[undergraduate-education|Studierende des Grundstudiums]] aus China (33 mit, 30 ohne einen GPT-4o-mini-Chatbot) geteilte Lesestücke auf CollaboRead über fünf wöchentliche Aufgaben hinweg annotierten, zeigte [[network-analysis|epistemische Netzwerkanalyse]], dass die unterstützte Klasse soziale Präsenz an Integration und Auflösung band, während die Kontrollklasse soziale Präsenz an Auslösung und Erkundung band (X-Achse U = 25,00, p = 0,01, r = 1,00; Y-Achse U = 13,00, p = 1,00, r = 0,04), mit höherem [[self-report-measures|selbstberichtetem]] kognitivem und emotionalem Engagement in der unterstützten Klasse. Die Präsenzen trennen sich dann innerhalb der Bedingung statt zwischen ihnen: leistungsstarke Gruppen initiierten 1407 Feedback-Anfragen über 2319 Annotationen (60,7 %) gegenüber 737 über 2167 (34,0 %) in der leistungsschwachen Gruppe, die in einer selbstreferenziellen Schleife blieb und das Gerüst schwach nutzte.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
 
 Statt als Werkzeug, dialogischer Partner oder spekulative „vierte Präsenz“ ist GenAI am besten als **epistemische Bedingung** zu verstehen — ein durchdringender Einfluss, der neu konfiguriert, wie Präsenzen durch sichtbare Ausgaben ebenso wie durch unsichtbare Trainingsdaten-, algorithmische und Plattformlogiken vollzogen, interpretiert, belegt und gesteuert werden.
 

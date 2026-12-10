@@ -8,7 +8,7 @@ url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-Die **eLearning-Prompt-Bibliothek** ist ein GitHub-Repository von Sunil Iyer, das [[prompt-engineering|KI-Prompts]] versammelt, die für Instructional Designer, eLearning-Entwickler und Projektmanager im L&D-Bereich geschrieben wurden. Zweiundzwanzig Prompt-Dateien liegen in sieben Kategoriefaltern — Instructional Design, Content-Entwicklung, Articulate Storyline und Rise, Assessment, Projektmanagement, QA und Review sowie KI-Medien. Jede Datei ist ein Kopier-und-Einfügen-Block mit Platzhaltern in eckigen Klammern, und jede nennt die Lerntheorie, die sie anwendet; ein begleitendes Referenzdokument listet sechzig Theorien in sechs Familien. Die These des Autors ist, dass generische Prompts Inhalte erzeugen, die unterrichtlich aussehen, ohne in der Art und Weise verankert zu sein, wie Menschen lernen, und dass die Kennzeichnung jedes Prompts mit einer benannten Theorie den Satz brauchbar macht.
+Die **eLearning-Prompt-Bibliothek** ist ein GitHub-Repository von Sunil Iyer, das [[prompt-engineering|KI-Prompts]] versammelt, die für Instructional Designer, eLearning-Entwickler und Projektmanager im L&D-Bereich geschrieben wurden. Zweiundzwanzig Prompt-Dateien liegen in sieben Kategoriefaltern — [[learning-design|Instructional Design]], Content-Entwicklung, Articulate Storyline und Rise, Assessment, Projektmanagement, QA und Review sowie KI-Medien. Jede Datei ist ein Kopier-und-Einfügen-Block mit Platzhaltern in eckigen Klammern, und jede nennt die [[learning-theories|Lerntheorie]], die sie anwendet; ein begleitendes Referenzdokument listet sechzig Theorien in sechs Familien. Die These des Autors ist, dass generische Prompts Inhalte erzeugen, die unterrichtlich aussehen, ohne in der Art und Weise verankert zu sein, wie Menschen lernen, und dass die Kennzeichnung jedes Prompts mit einer benannten Theorie den Satz brauchbar macht.
 
-**ActionMap Prompt Studio** ist der reine Browser-Begleiter desselben Autors unter [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Es nimmt ein Leistungsziel und eine Quellprozedur entgegen, wählt eine primäre und eine sekundäre Theorie aus demselben Satz von sechzig Theorien und setzt einen Master-Prompt zusammen, dessen Ausgabe auf JSON beschränkt ist. Der Prompt wird von Hand in Gemini, Claude oder ChatGPT kopiert, die Antwort wieder eingefügt, und eine feste Kurs-Shell rendert sie in eine einzelne, in sich geschlossene `.html`-Datei. Nichts läuft auf einem Server, und es ist kein API-Schlüssel beteiligt.
+**ActionMap Prompt Studio** ist der reine Browser-Begleiter desselben Autors unter [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Es nimmt ein Leistungsziel und eine Quellprozedur entgegen, wählt eine primäre und eine sekundäre Theorie aus demselben Satz von sechzig Theorien und setzt einen Master-Prompt zusammen, dessen Ausgabe auf JSON beschränkt ist. Der Prompt wird von Hand in Gemini, Claude oder [[generative-ai|ChatGPT]] kopiert, die Antwort wieder eingefügt, und eine feste Kurs-Shell rendert sie in eine einzelne, in sich geschlossene `.html`-Datei. Nichts läuft auf einem Server, und es ist kein API-Schlüssel beteiligt.
 
 ## Was man damit tun kann
 
@@ -49,7 +51,7 @@ Die Ausgabe ist eine einzelne HTML-Datei, die laut README für Webhosting, ein R
 
 ## Für wen es gedacht ist
 
-Für Instructional Designer und Entwicklerinnen und Entwickler von Bildungstechnologie, die einen mit einer Theorie gekennzeichneten Ausgangspunkt statt einer leeren Promptbox wollen, und für L&D-Teams, die Kurse in Articulate Rise oder Storyline bauen. Es passt zu jemandem, der bereits weiß, welche Theorie zu einem Projekt passt, und das Gerüst des Prompts will. Es ist ein Satz für professionelle Produktion, gerichtet auf Erwachsenen- und Arbeitsplatzlernen, kein Klassenzimmer-Werkzeug für Studierende.
+Für Instructional Designer und Entwicklerinnen und Entwickler von Bildungstechnologie, die einen mit einer Theorie gekennzeichneten Ausgangspunkt statt einer leeren Promptbox wollen, und für L&D-Teams, die Kurse in Articulate Rise oder Storyline bauen. Es passt zu jemandem, der bereits weiß, welche Theorie zu einem Projekt passt, und das Gerüst des Prompts will. Es ist ein Satz für professionelle Produktion, gerichtet auf Erwachsenen- und [[professional-training|Arbeitsplatzlernen]], kein Klassenzimmer-Werkzeug für Studierende.
 
 Das Studio passt zu derselben Person in einer späteren Phase, wenn das Ergebnis ein Szenario statt eines Dokuments ist. Es verlangt eine Quellprozedur, ist also ein Arbeitsplatz- oder Compliance-Werkzeug, bevor es ein Lehrwerkzeug ist.
 

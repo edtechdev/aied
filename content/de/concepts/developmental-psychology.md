@@ -1,13 +1,13 @@
 ---
 title: "Entwicklungspsychologie"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/developmental-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -36,7 +36,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-dev
 
 Die Entwicklungspsychologie liegt mehreren Nachbarkonzepten zugrunde, ohne mit einem von ihnen identisch zu sein. Die [[cognitive-psychology|Kognitive Psychologie]] erklärt die Mechanismen (Arbeitsgedächtnis, Belastung, Verzerrungen, Abruf), sagt aber nichts darüber, wie sich diese Mechanismen mit dem Alter verändern. [[early-childhood-elementary-ai-education|Frühkindliche Bildung]] ist eine Seite zu einer Bildungsstufe: Sie behandelt Vorschule und Grundschule als Settings, und ihr Hinweis zum Geltungsbereich sagt ausdrücklich, dass ihre Anliegen entwicklungsspezifisch sind, ohne die entwicklungsbezogene Erklärung selbst zu liefern. [[parents-and-families|Eltern und Familien]] behandelt das Zuhause als Kontext. Was keines von ihnen tut: die Entwicklung selbst als Erklärungsrahmen zu behandeln — als den Grund, warum ein Design, das zu einem Altersband passt, in einem anderen fehlschlägt, und als den Grund, warum Aussagen über Langzeitwirkungen auf einen sich entwickelnden Geist so schwer zu treffen sind.
 
-Dieser Rahmen ist in der KI-Bildung wichtiger als in den meisten anderen Feldern, weil KI-Tools typischerweise an Erwachsenen evaluiert und dann nach unten weitergegeben werden. Ein mit Studierenden getesteter Chatbot erreicht über eine Schullizenz ein 12-jähriges Kind; eine für Leseanfänger entwickelte App zur Geschichtengenerierung gelangt in Klassenzimmer; KI-Spielzeuge finden Eingang ins Spiel, bevor jemand gefragt hat, was sie mit dem Spiel machen. Die Übersichtsarbeiten gelangen aus unterschiedlichen Richtungen immer wieder zum selben Schluss: Die Entwicklungsevidenz ist dünn, die Mechanismen sind plausibel, und die Handlungsempfehlungen werden der Forschung vorausgeschrieben.
+Dieser Rahmen ist in der KI-Bildung wichtiger als in den meisten anderen Feldern, weil KI-Tools typischerweise an Erwachsenen evaluiert und dann nach unten weitergegeben werden. Ein mit [[undergraduate-education|Studierenden]] getesteter Chatbot erreicht über eine Schullizenz ein 12-jähriges Kind; eine für Leseanfänger entwickelte App zur Geschichtengenerierung gelangt in Klassenzimmer; KI-Spielzeuge finden Eingang ins Spiel, bevor jemand gefragt hat, was sie mit dem Spiel machen. Die Übersichtsarbeiten gelangen aus unterschiedlichen Richtungen immer wieder zum selben Schluss: Die Entwicklungsevidenz ist dünn, die Mechanismen sind plausibel, und die Handlungsempfehlungen werden der Forschung vorausgeschrieben.
 
 ## Entwicklungsstufen und Fähigkeiten als Designbeschränkungen
 
@@ -49,6 +49,8 @@ Das Risiko bei allen solchen Schemata ist, dass die Bänder zu groben Proxy-Vari
 ## Exekutivfunktionen als das maßgebliche Konstrukt
 
 Wo die Evidenz hinsichtlich der Mechanismen konkret wird, landet sie meist bei den Exekutivfunktionen: jenen Prozessen, die planen, inhibieren, wechseln und Informationen lange genug halten, um sie zu nutzen. Die Entwicklungsfrage lautet, welche davon ein gegebenes Tool unterstützt und ob die Unterstützung das Tool überdauert. Die Unterscheidung von Kompensation, Scaffolding und Entwicklung bei Vasileiou und Kolleginnen und Kollegen formuliert diese Differenz am schärfsten, und Klarins Darstellung der Abhängigkeit Jugendlicher benennt den Fehlermodus: Die verdrängten Fähigkeiten sind noch in der Entstehung. Das Konstrukt, seine Messung und die Evidenz zur Abhängigkeit haben nun eine eigene Seite: [[executive-function|Exekutivfunktionen]].
+
+Ob ein Chatbot eine Fähigkeit entwickelt oder nur eine Leistung stützt, ist weitgehend ungeklärt: Von den Studien, die eine Übersichtsarbeit zum Training exekutiver Funktionen mit Chatbots behielt, maßen fast alle Zugewinne unmittelbar oder bei der trainierten Aufgabe, und die längste Nachbeobachtung, die eine von ihnen durchführte, betrug einen Monat ([[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis et al. (2025)]]). Ein am Ende des Trainings gemessener Zugewinn kann eine entwickelte Fähigkeit nicht von einer gut gescaffoldeten Leistung trennen.
 
 ## Adoleszenz als eigener Fall
 

@@ -11,9 +11,9 @@ audience: [instructors, curriculum designers, researchers]
 level: [primary education, k 12, higher ed]
 connected_faqs: [ai-support-reading-comprehension]
 confidence: medium
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 translation_of: "concepts/reading-education"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-06T01:53:31-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ Das ist ein Messergebnis, keine Wirkungsstudie, und die Seite hält die Untersch
 
 ## Lesen bewerten
 
-Die Bewertung des Lesens ist der Bereich, in dem KI am häufigsten als arbeitssparendes Werkzeug erscheint. Almirabis Praxis-Fallstudie baute das AI-Mediated Motivational Reading Assessment auf sechs Multiple-Choice-Quizzen mit 53 arabischsprachigen EFL-Studierenden im Grundstudium auf und bewegte sich von einer Lehrbuchpassage zu KI-generierten Passagen, von nicht beaufsichtigter Online-Darbietung zu beaufsichtigter Papierform ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Die Punktewerte stiegen von 69,4 % im Lehrbuchquiz auf einen Zyklusmittelwert von 76,5 %, wobei der KI-Gesamtwert 4,2 Punkte über dem Lehrbuchquiz lag, sobald unüberwachte Quizze ausgeschlossen wurden. Der Autor stellt ausdrücklich fest, dass Textquelle, Darbietung, Aufsicht und Reihenfolge nicht isoliert wurden und [[motivation|Motivation]] nie gemessen wurde, sodass die Daten mit einem motivationalen Nutzen vereinbar sind, aber keinen belegen.
+Die Bewertung des Lesens ist der Bereich, in dem KI am häufigsten als arbeitssparendes Werkzeug erscheint. Almirabis Praxis-Fallstudie baute das AI-Mediated Motivational Reading Assessment auf sechs Multiple-Choice-Quizzen mit 53 arabischsprachigen EFL-[[undergraduate-education|Studierenden im Grundstudium]] auf und bewegte sich von einer Lehrbuchpassage zu KI-generierten Passagen, von nicht beaufsichtigter Online-Darbietung zu beaufsichtigter Papierform ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Die Punktewerte stiegen von 69,4 % im Lehrbuchquiz auf einen Zyklusmittelwert von 76,5 %, wobei der KI-Gesamtwert 4,2 Punkte über dem Lehrbuchquiz lag, sobald unüberwachte Quizze ausgeschlossen wurden. Der Autor stellt ausdrücklich fest, dass Textquelle, Darbietung, Aufsicht und Reihenfolge nicht isoliert wurden und [[motivation|Motivation]] nie gemessen wurde, sodass die Daten mit einem motivationalen Nutzen vereinbar sind, aber keinen belegen.
 
 Eine zweite Studie bewegt sich in die andere Richtung und behandelt KI-Feedback als studierendenzentrierten Prozess statt als Bewertungserleichterung. In einem zweimonatigen Quasi-Experiment mit 200 Siebtklässlerinnen und Siebtklässlern in Shenzhen erzeugte ChatGPT-gestütztes [[feedback|Feedback]] zum chinesischen Lesen einen Zuwachs von 30,40 Punkten auf einem Feedbackmaß und von 17,95 auf der Feedback-Orientierung, gegenüber Rückgängen in der Klasse mit konventionellem Feedback ([[chatgpt-feedback-orientation-chinese-reading-2026|Chen et al., 2026]]). Der behauptete Mechanismus ist [[feedback-literacy|Feedback-Kompetenz]], nicht Verständnis, und die [[assessment|Assessment]]-Frage — ob Punktewerte über Bedingungen hinweg dasselbe bedeuten — bleibt offen.
 
@@ -92,7 +92,11 @@ Der Strang ist messreich und wirkungsarm. Es gibt validierte Instrumente (AIR), 
 
 Die Leseflüssigkeit in den ersten Grundschuljahren ist bislang die Ausnahme: An einer Schule erzielten Erst- und Zweitklässlerinnen und Zweitklässler, die mindestens 10 Minuten pro Woche über 6 Wochen protokollierten, größere Zuwächse als Gleichaltrige mit niedriger Dosierung (g = 0,56) — ein Dosierungsvergleich, kein Trial ([[burns-ai-tutor-reading-growth-2026|Burns und Morton (2026)]]).
 
+Der bislang größte Test eines KI-Lesetutors ist eine Dosis-Wirkungs-Studie, kein Trial. In Nordirland nutzten 5.004 Schülerinnen und Schüler in P3, P5, P7 und Year 8 Amira Learning an 114 Schulen. Die Verbesserung auf dem eigenen Lesemaß der Plattform stieg von einer Effektstärke von 0,06 unter 10 Minuten pro Woche auf 0,45 bei 30 Minuten oder mehr. Ein gematchter Vergleich von 778 Paaren setzte den Unterschied der obersten Stufe auf 0,25. Nur 7,03% der Schülerinnen und Schüler erreichten die vorgesehene Dosis, und jedes Maß stammte aus der Plattform selbst, sodass die Kurve ebenso sehr die Übung auf Amiras Aufgaben beschreibt wie das Lesewachstum ([[afonso-reading-with-ai-northern-ireland-2026|Afonso und Alexander, 2026]]).
+
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes und Kollegen (2026)]] prüften in einem präregistrierten Experiment mit 344 Schülerinnen und Schülern der Jahrgangsstufe 10 an sieben englischen weiterführenden Schulen, ob ein Chatbot Lesenden hilft. Jede Schülerin und jeder Schüler las zwei Geschichtstexte mit einem LLM, mit Notizenmachen oder mit beidem; drei Tage später schnitt das Notizenmachen allein beim wörtlichen Behalten (d = 0,44), beim Verständnis (d = 0,38) und beim freien Abruf (d = 0,21) besser ab als das LLM. LLM + Notes holte bei den ersten beiden etwas auf, nicht aber beim freien Abruf (beta = -0,08, p = 0,854). Die Schülerinnen und Schüler bewerteten das LLM als einfacher, hilfreicher und angenehmer, während sie schlechter abschnitten, und 25,63 % derjenigen in der kombinierten Bedingung übernahmen mehr als 70 % seiner Formulierungen in ihre Notizen.
+
+**Frühe Grundbildung ist ein anderes Designproblem.** Ein Fab-AI-Leitfaden von 2026 argumentiert, dass ein KI-Lesetutor die Laut-Zeichen-Zuordnung der Zielsprache kennen, Laute in einer validierten Reihenfolge einführen und dekodierbaren Text liefern muss — Fähigkeiten, die allgemeine Lesewerkzeuge und bestehende Benchmarks für KI-Tutoring weitgehend nicht prüfen ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo und Davidson, 2026]]).
 
 ## Verbreitete Fehlvorstellungen
 

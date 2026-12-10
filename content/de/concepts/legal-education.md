@@ -1,7 +1,7 @@
 ---
 title: "Rechtswissenschaftliche Bildung"
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,7 +15,7 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -51,7 +51,7 @@ Rechtswissenschaftliche Bildung bereitet Studierende auf einen lizenzierten Beru
 
 Die Evidenzbasis ist gegenwärtig dünn und richtlinienlastig. Ein substanzieller Artikel verankert die Seite: [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski und Hurley (2025)]] befragten und verglichen institutionelle Richtlinien zu generativer KI über von der ABA zugelassene US-amerikanische Law Schools hinweg und schlugen ein Governance-Rahmenwerk vor. Dieses Ungleichgewicht ist selbst ein Befund, und die Seite markiert es, statt es zu übertünchen.
 
-Experimentelle Evidenz beginnt einzutreffen: [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] randomisierten 84 Jurastudierende im Grundstudium auf ein von GenAI verfasstes Mystery-Rollenspiel oder auf die Vorlesung derselben Lehrkraft, und die Spielgruppe erzielte deutlich höhere Werte in einem Wissens- und Schlussfolgerungs-Posttest (partielles *η*² = 0,566).
+Experimentelle Evidenz beginnt einzutreffen: [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] randomisierten 84 [[undergraduate-education|Jurastudierende im Grundstudium]] auf ein von GenAI verfasstes Mystery-Rollenspiel oder auf die Vorlesung derselben Lehrkraft, und die Spielgruppe erzielte deutlich höhere Werte in einem Wissens- und Schlussfolgerungs-Posttest (partielles *η*² = 0,566).
 
 ## Wie KI in der rechtswissenschaftlichen Bildung erscheint
 
@@ -62,6 +62,7 @@ Experimentelle Evidenz beginnt einzutreffen: [[xie-genai-mystery-game-legal-educ
 - **Aufgabenspezifische Profile, keine Rangliste.** Unter einem blinden Protokoll scheiterten dieselben Out-of-the-Box-Modelle, die menschliches Bar-Exam-Niveau erreichten (kumulative Punktewerte 26–79 von 100), alle an der Notarprüfung, die zielgerichtete Rechtsplanung unter strengen formalen Randbedingungen erfordert — und ließen sich durch absichtsvoll darin eingebettete Fallen in die Irre führen ([[llm-turing-test-italian-legal-exams-2026|Bertoli et al. (2026)]]).
 - **Zeitschriften, moot court und Beratung.** Einreichungen sichten, Advocacy vorbereiten, und Programme [[student-support-and-success|akademischer Unterstützung]] mit eigenen, auf vergangenen Prüfungen, Musterantworten und Kursmaterialien trainierten Modellen.
 - **Assessment und Integrität.** Die wiederkehrenden Problemfälle: nicht offengelegtes Entwerfen, Zitieren nicht existenter Autorität, und Prüfungen, die ununterstützte Analyse nicht mehr messen.
+- **Simulierte Mandantschaft, die eine einzelne Wissenschaftlerin bauen kann.** Ein Tutorium zum Verfassungsrecht im ersten Studienjahr ersetzte akteurbasierte Mandantengespräche durch einen Sprachagenten, den eine Rechtswissenschaftlerin ohne Programmiererfahrung mit KI-Codewerkzeugen für etwa 500 USD baute; 18 von 23 Befragten gaben an, er habe ihnen geholfen, die Verhältnismäßigkeitsprüfung anzuwenden, und die Transkripte zeigten, dass die Trennung von Tatsachen und Recht nur ungleichmäßig hielt ([[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]).
 
 - **Ein Scoping-Review über 82 Arbeiten, überwiegend nicht empirisch.** [[lorteau-sarro-ai-legal-education-2025|Lorteau und Sarro (2025)]] kartieren 82 Arbeiten aus 26 Ländern; 74 % erschienen nach 2023 und nur 22 waren empirisch. Ununterstützte Modelle bestehen Assessments der Law School, rangieren aber unter Studierenden, und die Leistung verbessert sich mit detaillierten Anweisungen und gelieferter Autorität, ohne verlässlich zu werden. Der praktische Nutzen des Reviews sind generierte Materialien, Simulationen, Schreibcoaching und Unterricht in KI-Kompetenz; sein zentrales Risiko ist passive Abhängigkeit, mit [[assessment-validity|Assessment]] als Druckpunkt.
 

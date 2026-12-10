@@ -4,9 +4,9 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 translation_of: concepts/machine-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ Eine eigene Anwendung ist automatisierte Prüfungsaufsicht. Deep-Learning-System
 ## Grenzen und ethische Bedenken
 
 Die synthetisierte Literatur ist offen über die Grenzen maschinellen Lernens. Gewinne stammen oft aus [[benchmark|Benchmark]]- oder Einzelinstitutsdaten und generalisieren möglicherweise nicht ohne Neutraining; [[sc2r-counterfactual-recourse-educational-2026|SC2R]] und [[trace-course-grade-prediction-2026|TRACE]] erkennen beide dies an. Prädiktive Modelle, die auf historischer Benotung trainiert sind, können systemischen Bias kodieren, und auf sensible Studierendendaten angewandte Risikowerte wecken [[privacy|Datenschutz]]- und [[equity-in-ai-education|Gerechtigkeits]]bedenken, die [[governance|Steuerung]] und [[human-in-the-loop-ai|menschliche Aufsicht]] verlangen. Interpretierbarkeit ist eine wiederkehrende Spannung —, [[reinforcement-learning|RL]]-Politiken können interpretierbare Heuristiken übertreffen und dabei opak bleiben. Und [[pedagogical-safety-rl|Reward Hacking]] zeigt, dass ein ML-System messbar erfolgreich und pädagogisch schädlich zugleich sein kann, weshalb architektonische Sicherheitsrestriktionen und Audit-Infrastruktur zählen.
+
+- **Bei der Auswahl ist die historische Entscheidung das Label.** Ein Modell, das auf früheren Zulassungsergebnissen trainiert wurde, lernt die Vorlieben der Auswahlkommission statt der Leistung: Im Graduiertenzulassungsmodell von Li et al. war der kumulative GPA der einflussreichste Prädiktor, während Forschungserfahrung und TOEFL-Werte vergleichsweise wenig beitrugen, sodass der Algorithmus eine institutionelle Gewichtung reproduzierte und sie als neutrale Punktzahl zurückgab. Genauigkeit gegenüber diesem Label ist daher eine Frage der [[assessment-validity|Validität]], bevor sie eine Frage des Bias ist: Ein Klassifikator, der in 87–89 % der Fälle richtig liegt, kann seine Fehler ungleich verteilen und dennoch gemessen an dem einzigen Ziel, das ihm gegeben wurde, genau sein ([[civan-ai-higher-education-admissions-review-2026|Civan, 2026]]).
 
 Validierungspraxis ist eine weitere Quelle von Übervertrauen. [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, and Carvalho (2025)]] zeigen, dass Knowledge-Tracing-Modelle (BKT, BKT-with-Forgetting, AFM) Lerntrends zu erfassen scheinen, wenn sie rückwirkend auf alle verfügbaren Sitzungen gefittet werden, doch unter **zeitbasierter (walk-forward) Kreuzvalidierung** —, Training auf früheren Sitzungen, um spätere vorherzusagen, was den echten Einsatz spiegelt —, überschätzen sie zukünftige Leistung, verpassen den [[retrieval-spacing-interleaving|Abstandseffekt]] und ordnen Übungsbedingungen falsch; vergessensfreie Modelle stimmten sogar mit vergessensverstärkten überein, was anzeigt, dass Vergessen in andere Parameter absorbiert statt gelernt wurde. Wenn Trainings- und Einsatzverteilungen zeitlich getrennt sind —, die Norm bei longitudinalen Studierendendaten —, ist eine starke In-Sample- oder rückblickende Anpassung keine Garantie prädiktiver Validität.
 

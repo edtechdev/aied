@@ -1,7 +1,7 @@
 ---
 title: "Pädagogische Partnerschaften"
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,7 @@ Die Schnittmenge von pädagogischer Partnerschaft und KI ist einer der am schnel
 - **Partnerschaft zur Bewahrung pädagogischen Vertrauens.** Angesichts KI-getriebener Unsicherheit und „KI-Scham“ bieten Partnerschaftspraktiken, die *pädagogisches Vertrauen* nähren — eine sichere, reziproke Lernbeziehung, offen für Unsicherheit und gemeinsam durch Dialog navigiert —, einen Weg, den relationalen Kern von Bildung aufrechtzuerhalten ([[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews, 2025]]).
 - **Jugend als Mit-Gestaltende von KI-Systemen.** Partizipative Designansätze binden historisch minoritisierte Studierende als Partnerinnen in der Gestaltung der KI-Systeme ein, die ihre Klassenzimmer betreffen werden, und bringen die Werte und [[ethics|ethischen]] Verpflichtungen der Studierenden an die Oberfläche ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang, 2025]]).
 - **Gelebte Realitäten der Studierenden als Designeingabe.** Frameworks wie entangled pedagogy beleuchten die komplexen, „chaotischen“ Realitäten, die Studierende mit KI navigieren, und argumentieren, Politik und Anleitung sollten mit Studierenden im Licht ihrer gelebten Erfahrung mitgestaltet werden statt von oben auferlegt ([[fawns-entangled-pedagogy-genai-students-2026|Fawns, 2026]]).
+- Die Grenze einer Partnerschaft liegt dort, wo die interpretative Autorität sitzt, nicht darin, wie viel Stimme sie zulässt. In der Studie einer britischen Hochschule zu generativer KI halfen zwei ausgebildete Student Ambassadors, die Ziele zu setzen, und erstellten die ersten offenen Codes, weshalb die Assessment-Grenze in den eigenen Begriffen der Studierenden auftauchte; anschließend führte hochrangiges akademisches Personal den deduktiven Durchgang durch, der diese Codes auf die [[self-determination-theory|Selbstbestimmungstheorie]] abbildete, und dieser Durchgang entschied den zentralen Befund. Der Bericht nennt keine Inter-Coder-Übereinstimmung und keinen Negativfall. Die Partnerschaft erkaufte geerdete Kategorien und ließ den Rahmen beim Personal, was eine engere Behauptung ist als das Schließen einer Stimmlücke ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
 
 Diese Stränge teilen eine Kernbehauptung: dass die Menschen, die mit [[ai-education|KI in der Bildung]] leben werden — Studierende — bedeutungsvoll eingebunden sein müssen, sie zu prägen, oder die resultierenden Werkzeuge, Richtlinien und Praktiken riskieren, unvertrauenswürdig, ungerecht oder unwirksam zu sein.
 
@@ -94,7 +95,7 @@ Pädagogische Partnerschaft ist verwandt mit, aber unterscheidbar von mehreren b
 
 ## Zentrale Forschungsthemen
 
-- Ob und wie Partnerschaft [[learning-gains|Lernereignisse]], [[student-engagement|Studierendenengagement]], [[motivation|Lernmotivation]] und ein Gefühl der Zugehörigkeit verbessert.
+- Ob und wie Partnerschaft [[learning-gains|Lernereignisse]], [[student-engagement|Studierendenengagement]], [[motivation|Lernmotivation]] und ein [[belonging|Gefühl der Zugehörigkeit]] verbessert.
 - Die relationalen Bedingungen — Vertrauen, psychologische Sicherheit, Dialog, geteilte Verantwortung —, die erforderlich sind, um Partnerschaften herbeizuführen und aufrechtzuerhalten.
 - Wie KI Partnerschaft sowohl ermöglicht als auch verkompliziert: während Studierende KI-Werkzeuge und -Richtlinien mitgestalten, und während Defizitnarrative um KI das Vertrauen bedrohen, von dem Partnerschaft abhängt.
 - Gerechtigkeit in Partnerschaft: welche Studierende teilhaben dürfen, wessen Stimmen zentriert werden, und wie Formen der ganzen Klasse versus selektive Formen den Nutzen verteilen.

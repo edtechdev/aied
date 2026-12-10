@@ -1,7 +1,7 @@
 ---
 title: "Entwicklerinnen und Entwickler von Bildungstechnologien"
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -11,7 +11,7 @@ confidence: high
 methods: [design-based-research]
 connected_resources: [playlab]
 translation_of: concepts/educational-technology-developers
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,8 @@ Die Rolle ist auch von ihren Nachbarinnen und Nachbarn verschieden. [[learning-d
 
 **Berichten Sie Unsicherheit und volle Kosten, nicht nur Genauigkeit.** Für [[stanbkt-bayesian-knowledge-tracing|StanBKT]] kauft bayesianische Inferenz nichts in der Vorhersage und alles in der Möglichkeit zu sagen, welche Effekte glaubwürdig waren. [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]] berichtet Retrieval-Ablationen, quantisierungsbewusste [[llm-training-and-fine-tuning|Feinabstimmung]], VRAM, Energie pro Anfrage und [[hallucination-risk|Halluzination]] gemessen gegen abgerufene offene Ressourcen –, mit dem eigenen Vorbehalt der Autoren, dass das System kein validierter Tutor sei. Das ist die [[ai-ed-evaluation|Evaluations]]disziplin, die eine Einsatzbehauptung prüfbar macht.
 
+**Ein Durchschnittswert kann die Stufe verbergen, auf der ein Modell schlechter wurde.** GRACE kleidet einen bestehenden Graphen-Backbone zur [[cognitive-diagnosis|kognitiven Diagnose]] in ein kontinuierliches Update: Jede 128-dimensionale Knoten-Einbettung teilt sich in eine stufenspezifische und eine stufengenerische Hälfte, sodass Parameterzahl und [[learning-analytics|Learning-Analytics]]-Speicher pro Entität fest bleiben, während neue Studierende und Aufgaben hinzukommen. Es schlug naive Feinabstimmung bei den meisten Datensatz-Backbone-Paaren (AUC 0,7108 gegenüber 0,7046 auf ASSIST-17), doch volles Neutraining gewann bei den meisten Einstellungen weiterhin bei der Ranking-Qualität, und das vorzeichenbehaftete durchschnittliche Vergessen war überall negativ – GRACE verlor auf ASSIST-17 mehr Genauigkeit früherer Stufen als Feinabstimmung (AF-ACC −0,2093 gegenüber −0,1654). Liefern Sie Metriken pro Stufe aus ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
+
 ## Ko-Design mit Lehrenden und Lernenden
 
 **Erklärungen müssen die Sprache der Lehrenden sprechen.** [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor (2025)]] führte ein Within-Subject-Experiment mit 41 [[chemistry-education|Chemielehrenden]] zu einem ML-Empfehlungswerkzeug durch: Verständlichkeit, [[trust|Vertrauen]] und Akzeptanz korrelierten positiv, und domänengetriebene Erklärungen in der Sprache des Curriculums erzeugten signifikant höhere Verständlichkeit, gelerntes [[trust-calibration|Vertrauen]] und Akzeptanz als Erklärungen über Merkmalswichtigkeit. Vertrauen war auch dynamisch – mehrere Lehrende sagten, nur Unterrichtserfahrung würde es entscheiden –, und Akzeptanz hing von pädagogischer Ausrichtung und Arbeitslastreduktion ab.
@@ -75,7 +77,7 @@ Die Rolle ist auch von ihren Nachbarinnen und Nachbarn verschieden. [[learning-d
 
 [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]] liefert die Inputs, die eine Beschaffungsentscheidung braucht: eine Hardware-Untergrenze von 12 GB VRAM, eine Genauigkeitsobergrenze für ein Modell der 7B-Klasse, Energie pro Anfrage und eine Reihenfolge der Entscheidungen – zuerst Retrieval (ohne es erzielte das Modell 52,3%, unter einer TF-IDF-Baseline), dann Feinabstimmung, dann quantisierungsbewusste Kompression. Offene Lizenzierung ist die Vorbedingung, ein Korpus lokal auszuliefern. [[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]] rahmt dieselbe Entscheidung als Governance: Transparenzanforderungen verwandeln Kaufen in epistemologische Governance, Anfechtbarkeit und Herkunft werden zu Bedingungen, und Bezirke mit der geringsten Kapazität stehen vor der höchsten Hürde. [[credential-cognitive-stewardship-ai-assessment|Yao (2026)]] ergänzt, dass Anbietergovernance in nur 29% von 30 auditierten Richtlinienpaketen auftauchte, die weit bereitwilliger angaben, was KI tun darf, als welche Belege des Lernens erhalten blieben. [[genai-mindtool-generative-learning|Dabbagh and Fake (2026)]] stellt die Designfrage – fördert das Produkt Lernen *mit* dem Werkzeug oder lädt es kognitive Arbeit ab –, und [[vocabulary-difficulty-prediction|Nohejl (2026)]] zeigt den Handel im Kleinen: Das am besten abschneidende [[explainable-ai|Black-Box-Modell]] (r > 0,91) war weniger erklärbar als das interpretierbare (r > 0,77).
 
-## Verbreitete Fehlvorstellungen
+## Was das für die Praxis bedeutet
 
 **Für Entwickler und Designer**
 
@@ -89,7 +91,7 @@ Die Rolle ist auch von ihren Nachbarinnen und Nachbarn verschieden. [[learning-d
 - Fragen Sie, wie das Tool für die Aufgabe evaluiert wurde, für die Sie es einsetzen möchten, und ob die Evaluation im Co-Pilot-Betrieb oder autonom erfolgte. Beides ist nicht austauschbar.
 - Fragen Sie, wann die Evaluation stattgefunden hat. Aussagen zur Leistungsfähigkeit, die an eine nicht genannte Modellversion gebunden sind, veralten schnell und beschreiben ein System, das Sie nicht betreiben werden.
 
-## Was das für die Praxis bedeutet
+## Verbreitete Fehlvorstellungen
 
 - **„Die Meta-Analysen stützen die Produktbehauptung.“** Das tun sie nicht, und der Grund ist ein spezifischer und keine Frage des Ausmaßes. Eine Überprüfung von **14 Meta-Analysen**, die behaupteten, KI verbessere Bildung, ergab, dass **keine ihre Behauptungen rechtfertigte** — alle bis auf zwei scheiterten an der Methodik —, und eine **zurückgezogene Meta-Analyse wurde weiterhin von 60% der späteren Publikationen in der Stichprobe als maßgeblich zitiert**. Der Rückzug verbreitete sich schneller als die Korrektur, was bedeutet, dass die Literatur, die eine Roadmap wahrscheinlich zitiert, Behauptungen enthält, die das Feld bereits zurückgezogen hat.
 - **„Das Hinzufügen von Quellenangaben und Provenienz macht ein System vertrauenswürdiger.“** In einem Debattenszenario mit [[agentic-ai|Multi-Agenten]] **führte das Hinzufügen von Quellenangaben und Autoritätssignalen zur Position der KI dazu, dass ein korrektes Urteil statt in 15,0 % in 31,8 % der Fälle verworfen wurde**. Provenienz war keine neutrale Information: Sie machte die falsche Antwort überzeugender. Glaubwürdigkeitssignale müssen Belege für Richtigkeit sein, nicht Dekoration um eine Behauptung herum.

@@ -1,13 +1,13 @@
 ---
 title: Kognitive Diagnose
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, student-modeling]
 assessment: [assessment, educational-measurement, psychometrically-aware-ai]
 confidence: high
 translation_of: concepts/cognitive-diagnosis
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:37:31-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,7 @@ Während Knowledge Tracing typischerweise einen skalaren Beherrschungswert über
 - **Sprachverankerte Diagnose anstelle von ID-Embeddings.** [[process-grounded-language-cognitive-diagnosis-2026|Liu et al. (2026)]] ersetzen diskrete Studierenden-, Aufgaben- und Konzeptidentifikatoren durch LLM-erstellte Konzeptschemata und prozessverankerte Belege und kalibrieren den posterioren Zustand jeder Person aus Antwortdatensätzen. Über drei [[math-education|Mathematik]]-[[online-teaching-and-learning|Plattform]]-Datensätze hinweg erreicht das Framework 83.51% ACC / 85.37% AUC auf XES3G5M und 87.16% ACC auf MOOC, wobei der Zugewinn genau dort konzentriert ist, wo klassische kognitive Diagnosemodelle degradieren: neue Konzepte (+4.60 ACC gegenüber KCD) und fehlende Q-Matrix-Einträge (+4.52). Das Abtragen der strukturierten Belege lässt die MOOC-Genauigkeit von 87.16% auf 78.95% fallen, sodass die Verbesserung von der sprachabgeleiteten Struktur kommt und nicht von der Modellskala. ([[process-grounded-language-cognitive-diagnosis-2026|Liu et al., 2026]])
 - **Kulturell eingebettete Aufgaben können der KI-Analyse vorausgehen.** [[culturally-embedded-ai-diagnostic-assessment-2026|Anggara et al. (2026)]] ließen 178 Schülerinnen und Schüler der Sekundarstufe in Indonesien kulturell kontextualisierte offene Aufgaben bearbeiten, bevor die KI-Antwortanalyse erfolgte; die KI-Diagnosen stimmten mit der Expertinnen- und Expertenbewertung überein (ICC = 0,81), während kulturelle Einbettung mit symbolischer mathematischer Leistung (β = 0,42) und Engagement (β = 0,37) assoziiert war.
 - **Strategiekonfiguration lässt sich diagnostizieren, nicht nur der Wissenszustand.** Fünf Dimensionen, geschätzt aus 36.234 Grammatikspiel-Aktionen, sagten den nächsten Erfolg mit AUC 0.826 vorher, während aktuelle Fehlerzahlen ausgeschlossen blieben, und variierten innerhalb von Studierenden (ICC = 0.14) statt zwischen ihnen ([[configuration-aware-diagnostic-adaptive-scaffolding-2026|Geoffre et al. (2026)]]).
+- **Eine Diagnose wird gepflegt, nicht nur angepasst.** Graphbasierte Diagnosemodelle geben Nachrichten zwischen Studierenden, Aufgaben und Konzepten weiter, sodass das Hinzufügen einer Person die Embeddings von Nachbarn mehrere Hops entfernt stört und lange etablierte Beherrschungsprofile ohne neue Belege über diese Personen driften. Ein [[machine-learning|Continual-Learning]]-Wrapper, der das Embedding jedes Knotens in eine stufen-eigene und eine stufen-generische Hälfte teilt und auf der neuesten Stufe statt der vollständigen Historie aktualisiert, schlägt naives Fine-Tuning bei der AUC (0.7108 gegen 0.7046 auf ASSIST-17), während vollständiges Neutraining bei der Rankingqualität weiterhin führt (0.6950 gegen 0.6702) ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Warum das wichtig ist
 
@@ -72,7 +73,7 @@ Kognitive Diagnose sitzt im Herzen der Architektur [[intelligent-tutoring|intell
 
 Kognitive Diagnose verbindet sich mit [[knowledge-tracing|Knowledge Tracing]], [[student-modeling|Modellierung von Lernenden]], [[educational-measurement|Bildungsmessung]] und [[assessment|Assessment]]. Ihre Einsichten speisen [[intelligent-tutoring|intelligentes Tutoring]] und [[adaptive-learning|adaptives Lernen]], und Arbeit in der LLM-Ära verlinkt sie mit der Identifikation von Missverständnissen im [[intelligent-tutoring|KI-Tutoring]].
 
-## Verbreitete Fehlvorstellungen
+## Was das für die Praxis bedeutet
 
 **Für Lehrende**
 
@@ -86,7 +87,7 @@ Kognitive Diagnose verbindet sich mit [[knowledge-tracing|Knowledge Tracing]], [
 - Bevorzugen Sie Discovery gegenüber einem statischen Katalog, sofern die Domänenstruktur dies zulässt, und weisen Sie die Abdeckung gegenüber einem Referenzset aus, damit der Vergleich nachvollziehbar ist.
 - Geben Sie keinen diagnostischen Score aus, ohne anzugeben, welches Konstrukt er misst und wie er unabhängig von dem Signal validiert wurde, das ihn erzeugt hat.
 
-## Was das für die Praxis bedeutet
+## Verbreitete Fehlvorstellungen
 
 - **„Diagnose ist für Modelle eine gelöste Fähigkeit.“** [[omniedu-open-educational-foundation-models-2026|OmniEdu (Liang et al., 2026)]] trainierte diagnostisches Schlussfolgern als eine von vier Fähigkeiten in einer offenen 4B/9B/27B-Modellfamilie unter Supervision, und **die Wissensstandsdiagnose blieb die schwächste** der vier. Diagnose ist die Fähigkeit, die sich dem Training widersetzte, das die anderen hervorbrachte.
 - **„Modelle können Fehler von Lernenden simulieren, also können sie diese auch diagnostizieren.“** Der Engpass liegt in der umgekehrten Richtung. Modelle konstruierten in **95,2 % der Distraktor-Traces** eine Lösung und simulierten ein bestimmtes Eedi-Missverständnis mit **einer Genauigkeit von 0,92**, doch **die Bereitstellung der korrekten Lösung** — nicht die Simulation des Fehlers — war das, was sie begrenzte. Eine plausible falsche Antwort zu erzeugen ist einfacher, als eine solche zu erkennen.

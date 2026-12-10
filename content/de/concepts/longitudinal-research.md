@@ -1,13 +1,13 @@
 ---
 title: "Längsschnittforschung"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [longitudinal-research, research-methods-aied, quantitative-research]
 translation_of: concepts/longitudinal-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Die stärkeren Studien belegen weniger, als ihre Etiketten vermuten lassen, und 
 
 ## Veränderung innerhalb von Personen versus Unterschiede zwischen Personen
 
-Die Unterscheidung, die am meisten leistet, ist die zwischen einem stabilen Trait und einem anlassspezifischen State. Xu (2026) maß [[feedback-literacy|KI-Feedback-Literacy]] und [[student-engagement|agentisches Engagement]] bei 480 chinesischen Bachelorstudierenden dreimal in Abständen von sechs Wochen und verwendete ein Random-Intercept-Cross-Lagged-Panelmodell, um die beiden Ebenen zu trennen. Die stabile Trait-Korrelation betrug r = 0,315 (p < 0,001); die Cross-Lagged-Pfade auf der Within-Person-Ebene erzählten eine andere Geschichte darüber, welches Konstrukt sich zuerst bewegte. Ohne diese Trennung wäre eine Querschnittskorrelation zwischen beiden als Beleg für einen Zusammenhang berichtet worden, und sie wäre mehrdeutig gewesen: Personen mit generell höherer Feedback-Literacy sind möglicherweise auch generell engagierter, ohne dass eines das andere verändert.
+Die Unterscheidung, die am meisten leistet, ist die zwischen einem stabilen Trait und einem anlassspezifischen State. Xu (2026) maß [[feedback-literacy|KI-Feedback-Literacy]] und [[student-engagement|agentisches Engagement]] bei 480 chinesischen [[undergraduate-education|Bachelorstudierenden]] dreimal in Abständen von sechs Wochen und verwendete ein Random-Intercept-Cross-Lagged-Panelmodell, um die beiden Ebenen zu trennen. Die stabile Trait-Korrelation betrug r = 0,315 (p < 0,001); die Cross-Lagged-Pfade auf der Within-Person-Ebene erzählten eine andere Geschichte darüber, welches Konstrukt sich zuerst bewegte. Ohne diese Trennung wäre eine Querschnittskorrelation zwischen beiden als Beleg für einen Zusammenhang berichtet worden, und sie wäre mehrdeutig gewesen: Personen mit generell höherer Feedback-Literacy sind möglicherweise auch generell engagierter, ohne dass eines das andere verändert.
 
 Das ist der Kernbeitrag des Designs. Die meisten Fragen in dieser Literatur (baut KI-Feedback Engagement auf, untergräbt das Verlassen auf KI die Selbstregulation, sagt Nutzung Wohlbefinden voraus) sind Fragen nach Veränderung, und eine einzelne Messung kann eine Frage nach Veränderung nicht beantworten, ganz gleich, wie groß die Stichprobe ist.
 
@@ -72,6 +72,8 @@ Die praktische Lesart: Ein einmal gemessener Trait hätte den Rückgang verborge
 - **Wachstumskurvenmodell.** Drei oder mehr Wellen, die Intercept und Steigung modellieren. Belegt Form und Rate der Veränderung sowie Kovariation zwischen Prozessen.
 - **Longitudinales Quasi-Experiment.** Bedingungen werden über wiederholte Messungen hinweg verglichen, wie in der neunwöchigen Studie von Melanou und Kollegen mit 87 Studierenden in drei KI-Bedingungen, in der das Wissen in allen Gruppen zunahm (F(1, 50) = 29,8) und die vorherige Leistung den Nutzen moderierte. Belegt, ob eine Bedingung einen Verlauf verändert; ist aber weiterhin keine Randomisierung.
 - **Experience Sampling und Log-Panels.** Häufige In-situ-Messungen oder Trace-Daten. Belegt feinkörnige Dynamiken; schwach bei Konstrukten, die Reflexion erfordern.
+- **Wiederholtes Interviewpanel, nach gemessener Veränderung geschichtet.** Drei halbstrukturierte Interviews mit denselben 74 [[k-12|K-12]]-Lehrkräften über zwei Jahre bei 93 % Verbleib, wobei die Integrationsqualität in jeder Runde klassifiziert wurde, führten die 104 Interviews von Lehrkräften, deren Praxisniveau sich veränderte, der Analyse der Bedürfnisbefriedigung zu und die 44 von Lehrkräften, deren Niveau unverändert blieb, der Bedürfnisfrustration. Bedürfnisrede wird an eine Veränderung der gemessenen Praxis gekoppelt statt als stabile Einstellung behandelt, obwohl der Vergleich zwei Interviewgruppen gegenüberstellt und kein Test dafür ist, was was verursachte. Der Selbstbericht klassifiziert die Stichprobe, statt als Ergebnis zu dienen, und das macht ein zweijähriges Panel auf Schulebene in dieser Größe machbar ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+- Abstände müssen symmetrisch und nicht nur angemessen sein. Eine Drei-Wellen-Studie mit 54 Studierenden im Foundation Year bewertete mündliche Argumentation in Woche 1, Woche 4 und am Ende einer fünfzehnwöchigen Intervention, sodass das erste Fenster drei Wochen und das zweite den größten Teil des Semesters umfasst. Ein Bereich, der sich nur zwischen der mittleren und der letzten Bewertung bewegt — die Qualität von Gegenargumenten tat das, 2,25 auf 2,58 —, lässt sich nicht dem längeren Fenster zuschreiben, das er überspannt; das Design kann eine spät entstehende Fähigkeit nicht von einer spät vorgenommenen Messung trennen. Ein nomineller Mittelpunkt im ersten Quartal eines Semesters baut diese Mehrdeutigkeit ein ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ## Bedrohungen, die in KI-Studien greifen
 

@@ -1,13 +1,13 @@
 ---
 title: Psychometrisch bewusste KI
 created: "2026-07-28T16:52:03-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 technology: [llm]
 assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
 confidence: medium
 translation_of: concepts/psychometrically-aware-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ Während KI-Systeme zunehmend Antworten benoten, Schwierigkeit vorhersagen und [
 - **Ein Label kann mehr oder weniger messen, als es benennt.** Das Einbetten von 55 Konstrukten und 272 Items aus 12 [[ai-literacy|KI-Kompetenz]]-Instrumenten brachte Jangle-Paare (dasselbe Label, verschiedene Messung) und Jingle-Paare (verschiedene Labels, nahezu identische Formulierung) an die Oberfläche und stellte Verlässlichkeit bei r = 0,49 wieder her, eine Vor-Erhebung-Prüfung, dass Konstruktunterscheidungen in Itemformulierungen überleben ([[ai-literacy-measurement-conceptual-landscape-llm-2026|He et al. (2026)]]).
 - **Eine Abhängigkeitsskala, die Ergebnis-Anker verweigert.** Vier Faktoren — reflektierende, vorsichtige, gedankenlose und kollaborative Nutzung — entstanden aus 800 Antworten und hielten über eine anders gestaltete Aufgabe hinweg (CFI = .91), und maßen Verhalten pro Aufgabenmoment, statt es als gut oder schlecht zu etikettieren ([[genai-reliance-scale-problem-solving-2026|Hou et al. (2025)]]).
 - **Latent-Fähigkeits-Pipelines und Standard-Setzung:** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] liefern eine konkrete Vorlage für psychometrisch bewusstes Benoten in einer nationalen Klausur: [[rubrics|Rubrik-]]Itemscores werden nie direkt summiert, sondern in ein [[item-response-theory|IRT]]-Modell gespeist, dessen Latent-Fähigkeits-Schätzungen mit der Bookmark-Standard-Setzungs-Methode in Proficient / Close to Proficiency / Insufficient geschnitten werden, wobei Bestehen mindestens zwei Proficient-Abschnitte erfordert und der verbliebene mindestens Close to Proficiency. Die Autoren reproduzierten diese Pipeline in automatisierter Form (eine 67%-Wahrscheinlichkeit, mindestens 7 Rubrik-Items korrekt zu beantworten für den unteren Cut und mindestens 10 für den oberen), was KI- und menschliche Itemscores gegen identische Entscheidungskriterien vergleichen lässt statt auf roher Übereinstimmung allein.
-- **Ein Modell kann kalibriert aussehen und doch überwiegend ein Label vorhersagen.** Die Aufforderung an GPT-4o und Gemini 2.0 Flash, Lernstildimensionen aus den Dialogen von 153 Grundstudierenden abzuleiten, erzeugte eine moderate Genauigkeit, die sich beim pro-Klasse-Recall als Mehrheitsklassen-Prädiktion erwies, wobei intuitive und globale Lernende unteridentifiziert wurden und Few-Shot-[[prompt-engineering|Prompting]] den Bias manchmal verstärkte statt beseitigte ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi und Robb (2026)]]).
+- **Ein Modell kann kalibriert aussehen und doch überwiegend ein Label vorhersagen.** Die Aufforderung an GPT-4o und Gemini 2.0 Flash, Lernstildimensionen aus den Dialogen von 153 [[undergraduate-education|Grundstudierenden]] abzuleiten, erzeugte eine moderate Genauigkeit, die sich beim pro-Klasse-Recall als Mehrheitsklassen-Prädiktion erwies, wobei intuitive und globale Lernende unteridentifiziert wurden und Few-Shot-[[prompt-engineering|Prompting]] den Bias manchmal verstärkte statt beseitigte ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi und Robb (2026)]]).
 
 ## Verbindungen
 

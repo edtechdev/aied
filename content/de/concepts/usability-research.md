@@ -1,7 +1,7 @@
 ---
 title: Usability-Forschung
 created: "2026-08-24T02:15:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -9,7 +9,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-05T05:43:16-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,8 +26,10 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
-connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026]
+connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -35,7 +37,7 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 
 ## Fragen zum Nachdenken
 
-- Erinnern Sie sich an ein Softwarewerkzeug — pädagogisch oder nicht —, das didaktisch sauber oder tatsächlich leistungsfähig war, das Sie aber nicht mehr benutzt haben, weil es verwirrend oder frustrierend war? Genau dieses Scheitern versucht Usability-Forschung zu erklären, bevor es Lernen kostet.
+- Erinnern Sie sich an ein Softwarewerkzeug — pädagogisch oder nicht — das didaktisch sauber oder tatsächlich leistungsfähig war, das Sie aber nicht mehr benutzt haben, weil es verwirrend oder frustrierend war? Genau dieses Scheitern versucht Usability-Forschung zu erklären, bevor es Lernen kostet.
 - Eine verbreitete Annahme ist, dass die pädagogische Wirksamkeit eines Werkzeugs danach beurteilt werden kann, ob sich Lernzuwächse verbessern. Die Seite argumentiert jedoch, dass ein Werkzeug unbedienbar sein und in einer Studie dennoch „funktionieren“ kann, oder bedienbar und dennoch nicht in der Lage, etwas beizubringen. Warum könnte eine Studie mit Lernzuwächsen übersehen, dass das Werkzeug in der Praxis mühsam zu nutzen ist?
 - Wie würden Sie vor der Lektüre der Methoden herausfinden, ob ein [[intelligent-tutoring|KI-Tutor]] für Lernende verwirrend, frustrierend oder fehleranfällig ist? Was würden Sie tatsächlich tun oder beobachten — und was würde die eigene Zufriedenheitsaussage einer nutzenden Person übersehen, die sorgfältige Beobachtung einfängt?
 - Lautes Denken ist eine Kernmethode: Nutzende sprechen ihre Gedanken während der Arbeit aus und legen dabei Verwirrung und mentale Modelle in Echtzeit offen. Wenn Sie als lernende Person ein KI-Werkzeug benutzen würden: Was könnten Sie über Ihre Verwirrung artikulieren, das eine einfache „Hat es Ihnen gefallen?“-Umfrage nie erfassen würde?
@@ -58,6 +60,7 @@ Usability- und UX-Forschung beantworten Fragen wie: Finden Studierende heraus, w
 - **Evaluation pädagogischer KI-Lernwerkzeuge.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]] und [[anvil-ai-educational-animations|pädagogische Animationen]] werden auf Usability und UX hin bewertet.
 - **Mensch-Roboter- und [[conversational-ai|konversationelle KI]]-Interaktion.** [[icub-humanoid-storytelling-llm-hri-2025|Die Studie zum humanoiden Erzähler]] ist eine ausdrückliche Usability-Studie zu [[llm|Große Sprachmodelle]]-gestützter Interaktion; [[conversational-ai-agents-umbrella-review-2026|ein Überblicksreview zu konversationellen KI-Agenten]] benennt Usability und Interaktionsqualität als wiederkehrendes Thema.
 - **Design und Verfeinerung.** Usability-Befunde speisen iteratives Design (siehe [[design-thinking|Design-Thinking]] und [[learning-design|Lerndesign]]) und verbessern Werkzeuge vor oder neben Wirksamkeitstests.
+- **Usability-Merkmale als Diagnose von Designversagen.** [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]] richtet Nielsens fünf Merkmale — Erlernbarkeit, Effizienz, Erinnerbarkeit, Fehler und Zufriedenheit — auf pädagogische KI-Agenten. Ihr Argument ist, dass eine Lücke bei einem von ihnen ein Lernversagen ist, das in das Artefakt eingebaut wurde, und nicht ein Fehlgebrauch durch eine studierende Person. Die Typologie ist konzeptuell und bietet keine Messinstrumente.
 - **Ein Instrument über Kontexte hinweg, und die Decke, die es begrenzt.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]] hielten Domäne, Aufgabe und Instrument konstant, während die Bildungsstufe variierte, sodass die Bewertungen von 144 Studierenden zu 893 Feedbackantworten und 237 Berichten Kontexte statt Disziplinen vergleichen — und allein die wahrgenommene Genauigkeit unterschied sich zwischen den Stufen. Die Studie benennt auch die Grenze dieser Art von Nutzungsevaluation: 72.2 bis 86.4 Prozent der Studierenden lagen im Mittel bei mindestens 4 von 5, und die Autoren stellen fest, dass ihre nicht-signifikanten Unterschiede keine Äquivalenz belegen, weil keine Marge vorab festgelegt wurde.
 - **Bewertendendesign als Teil des Befunds berichtet.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] ließen 25 domänenpassende Expertinnen und Experten 92 neu erzeugte Vorlesungen an einer [[rubrics|Rubrik]] beurteilen, die bei „der Qualität einer [[online-teaching-and-learning|Standard-MOOC-Vorlesung]]“ verankert war, und wiesen jedes Video einer einzelnen begutachtenden Person zu (k = 1), um das Panel über einen größeren Teil des Korpus zu verteilen, statt wiederholte Bewertungen zu erheben. Der Kompromiss wird modelliert statt verborgen: Ein Random-Intercept-Modell schreibt etwa 35 Prozent der Restvarianz der begutachtenden Person zu (ICC = 0.35), und die Intervalle sind nach begutachtenden Personen geclustert — so kann ein Expertinnen- und Expertenpanel „87 Prozent auf oder über der Schwelle“ mit einem ehrlichen Bereich berichten.
 

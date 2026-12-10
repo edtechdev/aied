@@ -1,7 +1,7 @@
 ---
 title: "Rechtliche Fragen und Risiken"
 created: "2026-09-18T05:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [academic-integrity, reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring]
@@ -14,7 +14,7 @@ audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-issues-and-risks
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Urheberrecht ist die andere Rechtsfrage in diesem Bereich, und sie läuft in die
 
 ### Jenseits des Campus-Tores
 
-Für berufliche Programme endet das Risiko nicht mit dem Abschluss. Gutowski und Hurley halten fest, dass die Berufsstandesregeln, die praktizierende Anwältinnen und Anwälte binden – die Pflicht technologischer Kompetenz, Vertraulichkeit, Aufsicht über andere, die die Werkzeuge nutzen, Offenheit gegenüber dem Gericht –, bereits an KI-Nutzung anknüpfen, und dass [[hallucination-risk|halluzinierte]] Autorität Sanktionen für Praktikerinnen und Praktiker erzeugt hat, die erfundene Fälle einreichten. Dieselbe Transferlogik gilt überall dort, wo eine Lizenz, Registrierung oder gesetzliche Pflicht der bzw. dem Absolventin bzw. Absolventen folgt, weshalb die Disziplinseiten zu [[legal-education|Rechtswissenschaften]] und den [[medical-education|Gesundheitsberufen]] neben dieser Seite gehören.
+Für [[professions-education|berufliche Programme]] endet das Risiko nicht mit dem Abschluss. Gutowski und Hurley halten fest, dass die Berufsstandesregeln, die praktizierende Anwältinnen und Anwälte binden – die Pflicht technologischer Kompetenz, Vertraulichkeit, Aufsicht über andere, die die Werkzeuge nutzen, Offenheit gegenüber dem Gericht –, bereits an KI-Nutzung anknüpfen, und dass [[hallucination-risk|halluzinierte]] Autorität Sanktionen für Praktikerinnen und Praktiker erzeugt hat, die erfundene Fälle einreichten. Dieselbe Transferlogik gilt überall dort, wo eine Lizenz, Registrierung oder gesetzliche Pflicht der bzw. dem Absolventin bzw. Absolventen folgt, weshalb die Disziplinseiten zu [[legal-education|Rechtswissenschaften]] und den [[medical-education|Gesundheitsberufen]] neben dieser Seite gehören.
 
 ## Offene Fragen
 

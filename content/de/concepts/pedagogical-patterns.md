@@ -1,7 +1,7 @@
 ---
 title: Pädagogische Muster
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -12,7 +12,7 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [designing-ai-into-learning]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -81,7 +81,7 @@ Die eine Feldstudie, die die volle Sequenz mit einem gesteuerten Tutor testet, n
 
 Eine Prä-Post-Studie mit 13 Studierenden in einem Online-Datenbankkurs stieg von 4.25 auf 6.83 von 7 (t(12) ≈ 5.10, p < .001, d = 1.49) mithilfe wöchentlicher Kritik-und-Verfeinerungs-Zyklen, die auf absichtlichen KI-Versagensfällen aufbauten, aber ohne Kontrollgruppe kann der Zugewinn nicht vom [[curriculum-design|Curriculum]] oder der Lehrenden getrennt werden ([[pedagogy-ai-mistakes|Hosseini, 2026]]). Ein [[meta-analysis-systematic-review|systematischer Review]] von 72 Studien der Informatikbildung berichtet, dass Fehleranalyse eine *ausgeprägte Kompetenz* ist: Studierende schnitten beim Korrigieren LLM-erzeugten Codes signifikant schlechter ab als bei traditionellen Programmierprüfungsaufgaben ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., 2026]]). Kein Artikel in der Wissensbasis berichtet einen kontrollierten Test von Unterricht mit fehlerhaften Beispielen als solchem.
 
-### Ausgearbeitete Beispiele mit Selbsterklärung
+### [[worked-examples|Ausgearbeitete Beispiele]] mit Selbsterklärung
 
 **Evidenz: gemischt — die zwei Hälften divergieren.** Ein ausgearbeitetes Beispiel wird mit fehlenden Begründungen zum Vervollständigen präsentiert, oder mit zu findenden Fehlern; die studierende Person vervollständigt oder repariert es, erklärt ihre Schlussfolgerung, und versucht dann das nächste Problem.
 
@@ -173,7 +173,7 @@ Ein vorregistriertes Experiment mit 375 Erwachsenen fand, dass personalisierter 
 
 ## Kontexte und Fächer
 
-Das Muster bestimmt, was der Kontext verlangt, und mehrere Muster wurden in nur einem Setting getestet. Gebündelte Schätzungen machen diese Abhängigkeit [[quantitative-research|quantitativ]]. Über 35 experimentelle und quasi-experimentelle Studien und 175 Effektstärken hinweg betrug der gebündelte Effekt generativer KI auf die akademische [[learning-gains|Leistung]] von Undergraduates g = 0,46, und das Unterrichtsmodell moderierte ihn (Q = 14,63, p = 0,001). Flipped Classrooms erreichten g = 1,96 aus 7 Effektstärken, traditionelle Klassenzimmer g = 0,46 und [[self-directed-learning|selbstgesteuertes Lernen]] g = 0,26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). Auch die Interventionsdauer moderierte ihn, wobei der Effekt auf die akademische Leistung von g = 5,07 bei 0 bis 4 Wochen auf g = 0,01 jenseits von 12 Wochen fiel. Die Autoren behandeln die sehr großen Kurzdauer-Schätzungen als deskriptiv statt generalisierbar, sodass eine Effektstärke für „KI im Unterricht“ eine Aussage über ein Design ist, und die Muster hier sind diese Designs.
+Das Muster bestimmt, was der Kontext verlangt, und mehrere Muster wurden in nur einem Setting getestet. Gebündelte Schätzungen machen diese Abhängigkeit [[quantitative-research|quantitativ]]. Über 35 experimentelle und quasi-experimentelle Studien und 175 Effektstärken hinweg betrug der gebündelte Effekt generativer KI auf die akademische [[learning-gains|Leistung]] von [[undergraduate-education|Undergraduates]] g = 0,46, und das Unterrichtsmodell moderierte ihn (Q = 14,63, p = 0,001). Flipped Classrooms erreichten g = 1,96 aus 7 Effektstärken, traditionelle Klassenzimmer g = 0,46 und [[self-directed-learning|selbstgesteuertes Lernen]] g = 0,26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). Auch die Interventionsdauer moderierte ihn, wobei der Effekt auf die akademische Leistung von g = 5,07 bei 0 bis 4 Wochen auf g = 0,01 jenseits von 12 Wochen fiel. Die Autoren behandeln die sehr großen Kurzdauer-Schätzungen als deskriptiv statt generalisierbar, sodass eine Effektstärke für „KI im Unterricht“ eine Aussage über ein Design ist, und die Muster hier sind diese Designs.
 
 - **Online und asynchron.** Abruf und Verteilung, die sokratischen Varianten, ausgearbeitete Beispiele mit Selbsterklärung, prompt-umhüllte Nutzung, asynchrone [[oral-assessment|mündliche Bewertung]], und die Lernen-durch-Lehren-Einführungen. Asynchrone Settings machen die *Sequenzierung* tragend, weil das System nicht sehen kann, ob die studierende Person zuerst versucht hat.
 - **Face-to-face und blended.** [[productive-failure|Produktives Scheitern]], Fehleranalyse, die Flipped-Varianten, mündliche Code-Review, skriptgesteuerte Zusammenarbeit, und die konzeptuellen-Wandel-Studien. Klassenzeit wird oft neu zugewiesen statt ersetzt — im Muster der mündlichen Review zogen Vorlesungen auf Video, damit Klassenzeit die Gespräche halten konnte.

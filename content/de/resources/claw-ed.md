@@ -8,7 +8,7 @@ url: https://sirhanmacx.github.io/Claw-ED
 source_code: https://github.com/SirhanMacx/Claw-ED
 author: "SirhanMacx (MacxLabs)"
 author_url: https://macxlabs.app/
-resource_type: [application, collection of tools]
+resource_type: [developer tool, application, collection of tools]
 access: [free]
 license: "MIT (original code; third-party components keep their own terms)"
 last_verified: "2026-09-23"
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [learning-design, online-teaching-and-learning, open-source, teacher-ai-competency]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 

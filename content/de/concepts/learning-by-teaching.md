@@ -1,7 +1,7 @@
 ---
 title: Lernen durch Lehren
 created: "2026-08-14T10:45:34-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -22,8 +22,10 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -81,6 +83,8 @@ Zwei weitere Erschwinglichkeiten (affordances) kehren über die Wissensdatenbank
 ## Warum es in der KI-Bildung zählt
 
 Lernen durch Lehren ist das konstruktive, [[active-learning|aktive]] Gegenstück zum dominanten Muster LLM-als-Tutor. Wo ein Tutor Antworten gibt (und [[cognitive-offloading|Überabhängigkeit]] riskiert), macht eine LbT-Anordnung die oder den Studierenden zur Lehrkraft und erzwingt Erklärung, Lückenerkennung und Wissenskonstruktion. Dies positioniert LbT als Schlüsselstrategie, um [[generative-ai|generative KI]] von einer Krücke in ein Werkzeug für tieferes Lernen zu verwandeln, und verbindet sich mit [[desirable-difficulties|Wünschenswerte Schwierigkeiten]], [[active-learning|Aktives Lernen]] und [[constructivist|konstruktivistischer]] [[pedagogy|Pädagogik]].
+
+**Der Unterrichtete muss nicht auf einem Bildschirm sitzen.** Eine kleine Nutzerstudie fand, dass neurodivergente junge Erwachsene mit IDD einem LLM-gesteuerten Roboterhund etwas beibrachten, indem sie seine Fähigkeiten testeten, Befehle in Schritte zerlegten und auf Hinweise in der Umgebung zeigten; neurotypische Teilnehmende gaben überwiegend Zielbefehle ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Das Setting war ein nachgebautes Zuhause statt ein Klassenzimmer, daher ist das Ergebnis eine Designhypothese für verkörperte lehrbare Agenten und kein Beleg für Lernzuwächse.
 
 ## Lernen durch Lehren in die Praxis umsetzen
 

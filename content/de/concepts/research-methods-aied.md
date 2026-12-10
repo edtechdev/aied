@@ -1,7 +1,7 @@
 ---
 title: Forschungsmethoden in der AIED
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-30T13:51:58-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -199,9 +199,12 @@ Ein eigener methodischer Strang –, [[usability-research|Usability- und HCI-For
 - **Mixed-Methods:** Nutzen –, Triangulation, Breite + Tiefe, erklärt unerwartete Ergebnisse. Grenzen –, komplex, ressourcenintensiv, Integration kann flach sein, erbt die Schwächen jedes Strangs.
 - **Usability/HCI:** Nutzen –, identifiziert Übernahmebarrieren, handlungsleitende Designanleitung, schnell und billig. Grenzen –, etabliert keine Lerneffekte, kleine Stichproben, selbstberichtete Zufriedenheit kann in die Irre führen.
 
-In der Praxis fällt Forschung zu KI in der Bildung selten saufig in eine Tradition. Die stärkste Evidenz trianguliert: Eine rechnerische oder Usability-Evaluation etabliert, dass ein System funktioniert, ein Experiment etabliert, dass es Lernen verursacht, quantitative Instrumente messen die Konstrukte, und qualitative Arbeit legt die Mechanismen und Bedeutungen offen –, und beantwortet zusammen sowohl *ob* ein Werkzeug Lernen hilft als auch *wie und warum*.
+In der Praxis fällt Forschung zu KI in der Bildung selten sauber in eine Tradition. Die stärkste Evidenz trianguliert: Eine rechnerische oder Usability-Evaluation etabliert, dass ein System funktioniert, ein Experiment etabliert, dass es Lernen verursacht, quantitative Instrumente messen die Konstrukte, und qualitative Arbeit legt die Mechanismen und Bedeutungen offen –, und beantwortet zusammen sowohl *ob* ein Werkzeug Lernen hilft als auch *wie und warum*.
 
 [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]] ergänzt einen bibliometrischen Strang, der sich von diesen vier abhebt: 407 Datensätze über Co-Word- und Co-Autorenschaftsnetzwerke zu kartieren, um die konzeptuelle Entwicklung eines Feldes nachzuzeichnen. Der Autor ist ausdrücklich, dass die darauf aufgebaute SWOT-Lesart ein interpretatives Instrument ist und keine unabhängige Analysetechnik, was die Grenze zwischen Synthese und Analyse in dieser Tradition markiert.
+
+Topic Modeling erweitert diesen bibliometrischen Strang auf den gesamten Korpus und fügt eine Zeitachse hinzu. Ein LDA mit zehn Themen, angepasst an 5.821 Abstracts, die zwischen 2016 und 2025 publiziert wurden, ordnet jedes Abstract seinem wahrscheinlichsten Thema zu und liest den Wandel dann aus den jährlichen Anteilen dieser einen statischen Anpassung ab. Das Design trägt Grenzen, die die Daten nicht tragen. Ein sinkender Anteil eines Themas registriert eine Umklassifizierung ebenso bereitwillig wie eine verringerte Aktivität, weil ein Abstract bei kleinen Vokabelunterschieden zwischen benachbarten Labels wandert, und die zehn Labels wurden vom Autor aus dem Modell abgelesen, ohne zweiten Codierer und ohne berichteten Kohärenzwert. Anders als bei einem [[meta-analysis-systematic-review|systematischen Review]] gibt es hier keine Prüfung oder Begutachtung der Abstracts ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
+
 - **„Eine Statistik ist vertrauenswürdig, sobald sie berechnet ist.“** Der Benchmark prüft zuerst die Prüfung. Jede Probe und jedes Urteil außer sechs benannten Statistik-Sets wurde an simulierten Bewertenden mit einem eingepflanzten Effekt und ohne einen solchen ausgeführt, und ein Maß, dessen Prüfung den eingepflanzten Effekt nicht fand, wurde als ungemessen statt als Ergebnis berichtet. Seine Berichte werden aus ihrem eigenen Markdown und Code erzeugt, sodass jede gedruckte Zahl mit der Datei und dem Feld verknüpft ist, aus dem sie stammt, und beim Build neu berechnet wird. [[porcaro-ai-grading-benchmark-2026|Ein Verdikt ist eine Designentscheidung, die getestet werden kann]], bevor ein echtes Ergebnis gelesen wird.
 
 ## Verbreitete Fehlvorstellungen

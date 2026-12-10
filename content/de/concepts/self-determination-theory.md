@@ -1,7 +1,7 @@
 ---
 title: Selbstbestimmungstheorie
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,7 +9,7 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-24T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -56,19 +56,25 @@ Ein gegenteiliges Kursraumergebnis zeigt, dass sich die Bedürfnisse nicht gemei
 
 - **Verfügbarkeit ist nicht Nutzung.** Mit 406 Studierenden der Klassen 5–8, die zweimal schrieben — einmal ohne digitale Werkzeuge und einmal mit optionaler GenAI —, sank die Autonomiezufriedenheit (Δ = −0,28), während die mittlere Regulation stabil blieb und der Umfang der KI-Nutzung keine Profilzugehörigkeit vorhersagte ([[schweder-motivational-organization-ai-writing-sdt-2026|Schweder & Grahl (2026)]]).
 
+Eine Interviewstudie an einem einzigen Standort an einer britischen Universität mit fünfzehn Personen — acht Beschäftigte und sieben Studierende — dreht sich um eine Bedingung, die diese Studien konstant halten: ob eine Prüfung an der Aufgabe hängt. Die Teilnehmenden beschrieben dieselben Werkzeuge als bedürfnisunterstützend beim Ideenfinden mit niedrigen Einsätzen, dem meistgenutzten Nutzungscode mit 11 Nennungen, und als bedürfnisfrustrierend, sobald Noten im Spiel waren, wo das Vermeiden einer [[ai-detection|Detektionsmarkierung]] das Auseinandersetzen mit dem Material als Motiv ersetzte. Die Autoren lesen Kompetenz im selben Akt als befriedigt und vereitelt — befriedigt im Abschließen, was gerade das Überspringen der Internalisierung erlaubt, die Kompetenz verlangt — und nennen es das Effizienz-Erosions-Paradox. Die Lesart ist interpretativ, nicht gemessen ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 Autonomie, nicht Leichtigkeit, trug hier den motivationalen Gewinn. Ein [[rct|Drei-Arm-RCT]] fand, dass ein Tutor, der Hinweise zurückhielt und Lernende ihre eigene Lösung bauen ließ, der einzige Arm war, der intrinsische Motivation erhöhte (2,82 gegenüber 2,42), während uneingeschränktes ChatGPT, das die Antwort liefert, dies nicht tat (2,64, p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
 
 Auf kollektiver Ebene ordneten [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] 18 ChatGPT-4o-vermittelte mathematische Modellierungsaktivitäten kollektiver Autonomie, Kompetenz und Verbundenheit zu, neben Merkmalen [[sociocultural-learning|sozial geteilter Regulation]]. ChatGPT-4o wurde für Kompetenz und Autonomie als wirksam beurteilt, aber als begrenzt bei Verbundenheit, und nur wenige Aktivitäten zielten direkt darauf.
 
-Ein konfigurativer Test verschärft den Punkt: Unter 498 Medizinstudierenden im Bachelor war die GAI-Nutzung nur schwach mit Bedürfniszufriedenheit assoziiert (β = 0.155) und erwies sich als unnötig für hohes Engagement, während die Zufriedenheit des Kompetenzbedürfnisses die Kernbedingung in der stärksten Konfiguration war ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
+Ein konfigurativer Test verschärft den Punkt: Unter 498 [[undergraduate-education|Medizinstudierenden im Bachelor]] war die GAI-Nutzung nur schwach mit Bedürfniszufriedenheit assoziiert (β = 0.155) und erwies sich als unnötig für hohes Engagement, während die Zufriedenheit des Kompetenzbedürfnisses die Kernbedingung in der stärksten Konfiguration war ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 
 **Zwei Pfade vom Lernklima zur KI-Nutzung.** [[dual-ai-learning-pathways-sdt-2026|Shen und Arunrugstichai (2026)]] integrieren SDT mit dem Hook-Modell des Verhaltensengagements, um zu erklären, warum GenAI-Nutzung von konstruktiver Unterstützung bis zu zwanghafter Abhängigkeit reicht. In querschnittlichen Umfragedaten von **508 Universitätsstudierenden** mit unterschiedlichen Sekundarschulhintergründen und aktuellen Kontexten (China und Thailand) sagten retrospektive Angaben zu **Druck in der Sekundarschule gegenüber Autonomieunterstützung** differenziell vorher, welchem von zwei Pfaden die Studierenden in die Universität folgten — einem hin zu konstruktiver, autonomer GenAI-Nutzung und einem hin zu zwanghafter Abhängigkeit —, mit Ergebnissen, die über kontextübergreifende Multi-Gruppen-Analysen hinweg konsistent waren. Das Modell verknüpft motivationale SDT-Prozesse mit der wahrgenommenen Qualität KI-unterstützten Lernens und rahmt Autonomieunterstützung als Hebel, der Studierende zu produktiver statt abhängiger KI-Nutzung steuert.
+
+Der Hebel der Autonomie ist die Bedeutung, die Studierende dem Werkzeug zuschreiben, nicht der Spielraum zur Wahl an sich. Unter 333 Designstudierenden im Bachelor sagte wahrgenommene Autonomie KI-Ethik (beta = .584), KI für das Gemeinwohl (.558) und eine positive Haltung zu KI (.533) stärker voraus als alles andere im Modell. Ihr indirekter Pfad zu [[self-regulated-learning|selbstreguliertem Lernen]] (.287) verlief größer als ihr direkter Pfad (.203), während [[critical-thinking|kritisches Denken]] dieselben Wahrnehmungen weit schwächer speiste (.180 bis .287). Autonomieunterstützung erreicht reguliertes KI-Lernen daher über das, was Studierende am Werkzeug für wertvoll halten — ein repräsentationaler Weg, den Erklärungen über Bedürfnisbefriedigung unspezifiziert lassen ([[xia-autonomy-critical-thinking-srl-ai-2026|Xia et al., 2026]]).
 
 - **ChatGPT und SDT-Bedürfnisse im Sprachenlernen:** [[chatgpt-english-language-learning-malaysia|Annamalai et al. (2026)]] nutzten eine SDT-Linse mit 25 malaysischen Universitätsstudierenden und fanden, dass ChatGPT Autonomie, Verbundenheit und Kompetenz im [[language-learning|Englischlernen]] unterstützt — und dabei Grammatik, Schreiben und konversationelle Aufgaben verbessert, während es [[teacher-role|Lehrende]] sich auf höherstufiges Training konzentrieren lässt.
 
 **SDT angewandt auf die eigene KI-vermittelte Praxis von Lehrenden.** [[claassen-learning-analytics-genai-learning-design-2026|Claassen et al. (2026)]] nutzten SDT als interpretative Linse darauf, wie Lehrende [[learning-analytics|Learning Analytics]] und generative KI in [[learning-design|Lerndesign]] integrieren — und fanden, dass die Unterstützung der grundlegenden Bedürfnisse von Lehrenden (Autonomie, Kompetenz, Verbundenheit) das kreative [[problem-solving|Problemlösen]] fördert, das ihre Designarbeit erfordert. In ihrer ENA-Analyse war GenAI-Nutzung mit dem Gestalten für Selbstbestimmung der Studierenden assoziiert (etwa Ko-Erstellung von Assessment-[[rubrics|Rubriken]] mit Studierenden), was SDT von Lernenden auf die Lehrenden ausdehnt, die bedürfnisunterstützende KI-vermittelte Umgebungen bauen.
 
 Für Lehrende selbst schneidet KI-Zusammenarbeit in beide Richtungen: eine Drei-Wellen-Studie mit 468 Universitätslehrenden fand, dass sie das Arbeitsengagement durch psychologische Verfügbarkeit erhöhte und durch Arbeitsentfremdung senkte, und dass [[teacher-ai-competency|digitale Kompetenz]] den ersten Pfad stärkte und den zweiten schwächte ([[teacher-ai-collaboration-work-engagement-2026|Sun et al. (2026)]]).
+
+Über 31 Studien zu Englischlehrenden an Universitäten hinweg sortieren sich die Kontextfaktoren um eine Lehrkraft ungleich nach Bedürfnis statt nach Umfang der Unterstützung. Unterstützung durch Studierende erklärt 61 kodierte Nennungen von Kompetenzzufriedenheit, gegenüber 23 für institutionelle Unterstützung und 15 für Peers. Institutionelle Mängel erzeugen 68 Nennungen von Kompetenzfrustration, gegenüber 51 durch Studierende und keiner durch Peers. Der Review berichtet keine klare Evidenz dafür, dass irgendein Faktor Autonomie befriedigte, obwohl die Institutionenpolitik die fünf Nennungen von Autonomiefrustration liefert, sodass eine leere Zufriedenheitszelle neben berichteter Vereitelung steht; Zufriedenheit und Frustration werden getrennt kodiert, und die Zahlen gewichten, wie stark eine Studie einen Faktor diskutiert ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 Ein Ko-Handlungsfähigkeits-Rahmenwerk begrenzt die Reichweite von SDT in der KI-vermittelten Bildung: Es verändert die Umstände, unter denen Autonomie, Kompetenz und Verbundenheit entstehen, lässt aber [[equity-in-ai-education|Gerechtigkeit]] der Macht, Dateneigentum und Rechenschaftspflicht unadressiert, weshalb seine Autoren menschliche epistemische Rechenschaftspflicht als nicht verhandelbare Bedingung außerhalb der Theorie setzen ([[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]).
 

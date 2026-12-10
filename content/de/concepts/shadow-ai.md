@@ -1,7 +1,7 @@
 ---
 title: "Shadow AI"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/shadow-ai
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Der vierte ist, [[ai-literacy|KI-Kompetenz]] als Kontrollinstrument zu behandeln
 
 ## Implikationen für die Praxis
 
-Hochschuldidaktische Fachleute können den genehmigten Weg mit ausgearbeiteten Beispielen veröffentlichen, in der Sprache der Lehre statt der Beschaffung. Die Lehrkräfte in der Schulbezirksstudie verlangten Regeln, eine geprüfte Liste, Beispiele und Zeit; nichts davon erfordert eine neue Plattform. Ein Genehmigungsweg, der eine Woche dauert, ist lang genug, dass ein neues Modell erscheint; das sinnvolle Ziel sind daher Tage.
+Hochschuldidaktische Fachleute können den genehmigten Weg mit [[worked-examples|ausgearbeiteten Beispielen]] veröffentlichen, in der Sprache der Lehre statt der Beschaffung. Die Lehrkräfte in der Schulbezirksstudie verlangten Regeln, eine geprüfte Liste, Beispiele und Zeit; nichts davon erfordert eine neue Plattform. Ein Genehmigungsweg, der eine Woche dauert, ist lang genug, dass ein neues Modell erscheint; das sinnvolle Ziel sind daher Tage.
 
 Lehrende können sich die Gewohnheiten aneignen, die die sorgfältigen Nutzerinnen und Nutzer in jener Studie bereits hatten. Schwärzen Sie Schülernamen, bevor Sie etwas einfügen, nutzen Sie ein institutionelles Konto, damit der Datensatz geprüft werden kann, und behandeln Sie generierten Text als Entwurf, der zu prüfen ist, nicht als Autorität, die man zitiert.
 
@@ -103,6 +103,8 @@ Fachbereichsleitungen können die kollegiale Unterstützung aufbauen, die manche
 **„Ein Verbot wird es beenden."** In der ASU-Befragung kannten 30,3 % der K-12-Lehrpersonen eine Richtlinie, und 22 gaben zu, eine gebrochen zu haben. Ein Verbot ohne genehmigte Alternative verändert, wo die Nutzung stattfindet, nicht ob sie stattfindet.
 
 **„Das ist ein Problem der Lernenden."** Jede Studie hier handelt von Lehrpersonen: Vorbereitung, Bewertung, Kommunikation, Übersetzung. Die Geschichte der Lernenden ist real, aber sie ist nicht diejenige mit administrativen Zugangsrechten.
+
+**Studierende kommen auf anderem Weg dorthin.** Grammarly wurde in den Liverpooler Interviews von Studierenden als Grammatik- und Glättungswerkzeug benannt, nicht als [[generative-ai|KI-Werkzeug]], und der Bericht merkt an, dass viele Studierende möglicherweise gar nicht wissen, dass solche Software KI enthält, sodass eine Nutzung, die eine [[ai-use-disclosure|Offenlegungs]]pflicht auslöst, geschehen kann, ohne dass sie jemand als KI-Nutzung erkennt. Sieben Interviews und 331 Freitextkommentare können das Problem nicht quantifizieren; sie verorten den Mechanismus, und der ist eine Definitionslücke statt Verbergen. Das Werkzeug war nie genehmigt, und niemand entschied sich, es zu verstecken ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **„Sensibilisierungsschulungen lösen es."** 94 % nutzten die Werkzeuge und 54 % kannten die Richtlinie, und die Lücke von 40 Punkten schloss sich nicht, als man es den Leuten sagte. Was sie schließt, ist eine brauchbare Alternative mit einem kurzen Weg zur Genehmigung.
 

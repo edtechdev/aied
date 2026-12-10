@@ -1,7 +1,7 @@
 ---
 title: Unterstützung und Erfolg von Studierenden
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -29,11 +29,13 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
-connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026]
+connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026, beyond-helpline-number-students-safer-gpai-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -58,6 +60,7 @@ Die Unterscheidung, die diese Seite organisiert, ist die zwischen **was ein Nudg
 Die Forschung clustert in fünf Funktionen, und die Clustergrenzen zählen, weil sie unterschiedliche Evidenz tragen.
 
 Ein Review von 61 Studien zu KI-gestützter Lernendenunterstützung fand das Feld konzentriert auf [[adaptive-learning|adaptive Systeme]] und [[personalized-learning|Personalisierung]] (41 Nutzungen) sowie Profiling und Vorhersage (30), wobei Chatbots und Recommender Aufnahme und Routineanfragen abdeckten. Es fand auch die Lücken: Keine Intervention adressierte die Übergangsphase der Lernenden, und nur zwei Studien nannten eine Studierendengruppe, sodass die generische lernende Person in den meisten Systemen ein statistischer Durchschnitt war ([[cefa-ai-learner-support-review-2026|Cefa et al., 2026]]).
+Studierende, die Allzweck-Chatbots für emotionale Unterstützung nutzten, verlangten eine Eskalation, die als Verbindung statt als Weitervermittlung gestaltet ist: 23 Teilnehmende eines Workshops nannten die Aufrechterhaltung des Kontakts, umsetzbare Anweisungen, erreichbare Anlaufstellen und eine kalibrierte Dringlichkeit ([[beyond-helpline-number-students-safer-gpai-2026|Dash et al., 2026]]).
 
 **Ansprache und Kommunikation.** Einrichtungen kontaktieren Studierende im großen Maßstab, und die stärksten Evaluationen testen, ob es irgendetwas verändert. Eine vierjährige randomisierte Studie von CSUNny, einem nicht-generativen SMS-Chatbot an der California State University, Northridge, begleitete zwei grundständige Kohorten (N = 8.708) über acht Semester ([[mata-sustaining-ai-enabled-student-support-2026|Mata, Russell & Page, 2026]]). Eine am 31. Juli 2018 gesendete Einschreibungserinnerung machte behandelte Studierende 34 Prozentpunkte wahrscheinlicher, bis zum 16. August einzuschreiben, und nur 2 Punkte wahrscheinlicher bis zum 15. September; Early-Start-Erinnerungen erzeugten 11 Punkte mehr Einschreibung bis zum 7. Juni und 20 Punkte bis zum 22. Juni. Aufnahmebereitschaft hielt: jährliche Opt-out-Raten überschritten nie 4%. Eine vorregistrierte Mehrsemester-Studie an der Georgia State University stieß Studierende in zwei großen asynchronen Kursen (N = 1.568 und N = 915) mit zwei bis drei angepassten Nachrichten pro Woche an und hob die Chancen, ein A oder B zu erzielen, um vier Prozentpunkte gegenüber 61% der Kontrollen und verschob DFW-Raten um etwa drei Punkte in jedem Kurs ([[chatbot-outreach-course-performance-2026|Meyer et al., 2026]]).
 

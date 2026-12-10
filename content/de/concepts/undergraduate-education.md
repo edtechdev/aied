@@ -1,7 +1,7 @@
 ---
 title: "Grundständiges Studium"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -9,7 +9,7 @@ technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-15T06:35:59-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Synthese:** Das grundständige Studium ist der Bereich, in dem KI auf die größten Kurse und die am stärksten standardisierte [[assessment|Leistungsbeurteilung]] trifft: Einführungskurse im ersten und zweiten Jahr, in denen eine Lehrperson mehrere Hundert Studierende anhand eines gemeinsamen Bewertungsrasters unterrichtet. Die Studien auf dieser Stufe scheiden sich am Design, nicht am Modell. Ein Tutor, der aus der Didaktik des eigenen Kurses entwickelt wurde, übertraf das [[active-learning|aktive Lernen]] im Präsenzunterricht, während ein gut im Kursstoff verankerter Kursassistent ohne didaktische Einbindung Noten und Beteiligung senkte. Die stärkste Evidenz betrifft [[feedback|Rückmeldung]] im großen Maßstab, [[help-seeking|Hilfesuche]]-[[scaffolding|Scaffolds]], verifiziertes Lernmaterial und aktive Ansprache, die administrative Fristen verschiebt; die schwächste betrifft die Behauptung, ein allgemeiner Assistent erhöhe das, was Studierende ohne Hilfe leisten können.
+> **Synthese:** Das grundständige Studium ist der Bereich, in dem KI auf die größten Kurse und die am stärksten standardisierte [[assessment|Leistungsbeurteilung]] trifft: Einführungskurse im ersten und zweiten Jahr, in denen eine Lehrperson mehrere Hundert Studierende anhand eines gemeinsamen [[rubrics|Bewertungsrasters]] unterrichtet. Die Studien auf dieser Stufe scheiden sich am Design, nicht am Modell. Ein Tutor, der aus der Didaktik des eigenen Kurses entwickelt wurde, übertraf das [[active-learning|aktive Lernen]] im Präsenzunterricht, während ein gut im Kursstoff verankerter Kursassistent ohne didaktische Einbindung Noten und Beteiligung senkte. Die stärkste Evidenz betrifft [[feedback|Rückmeldung]] im großen Maßstab, [[help-seeking|Hilfesuche]]-[[scaffolding|Scaffolds]], verifiziertes Lernmaterial und aktive Ansprache, die administrative Fristen verschiebt; die schwächste betrifft die Behauptung, ein allgemeiner Assistent erhöhe das, was Studierende ohne Hilfe leisten können.
 
 ## Fragen zum Nachdenken
 
@@ -99,7 +99,7 @@ Studierende im ersten Jahr kommen mit Gewohnheiten, die in der Schule geformt wu
 
 ## Verbindungen
 
-Das grundständige Studium liegt zwischen zwei Stufen, die mit unterschiedlichen Methoden untersucht werden. [[secondary-education|Sekundarstufe]] setzt Schulpflicht voraus, eine erwachsene Person, die das Werkzeug vermittelt, und die Klasse als Einsatzinheit. Grundständige Lehre setzt Lernende voraus, die ihre Zeiten selbst festlegen, und behandelt den Kurs als Einheit. [[higher-ed|Hochschulbildung]] ist der weitere Rahmen — [[governance|KI-Governance]], [[educational-development|hochschuldidaktische Weiterbildung]], Beschaffung und berufsqualifizierende Studiengänge —, und die meiste Evidenz zur Bewertungsgenauigkeit und zu [[educational-policy-ai|institutionellen Richtlinien]] liegt dort. [[graduate-education|Postgraduale Bildung]] verschiebt die Arbeitseinheit von Kursarbeit zu betreuter Forschung, wo die Frage zum Urteilsvermögen wird. [[education-levels|Bildungsstufen]] legt die vollständige Reihe der Stufen dar.
+Das grundständige Studium liegt zwischen zwei Stufen, die mit unterschiedlichen Methoden untersucht werden. [[secondary-education|Sekundarstufe]] setzt Schulpflicht voraus, eine erwachsene Person, die das Werkzeug vermittelt, und die Klasse als Einsatzinheit. Grundständige Lehre setzt Lernende voraus, die ihre Zeiten selbst festlegen, und behandelt den Kurs als Einheit. [[higher-ed|Hochschulbildung]] ist der weitere Rahmen — [[governance|KI-Governance]], [[educational-development|hochschuldidaktische Weiterbildung]], Beschaffung und [[professions-education|berufsqualifizierende Studiengänge]] —, und die meiste Evidenz zur Bewertungsgenauigkeit und zu [[educational-policy-ai|institutionellen Richtlinien]] liegt dort. [[graduate-education|Postgraduale Bildung]] verschiebt die Arbeitseinheit von Kursarbeit zu betreuter Forschung, wo die Frage zum Urteilsvermögen wird. [[education-levels|Bildungsstufen]] legt die vollständige Reihe der Stufen dar.
 
 ## Implikationen für die Praxis
 

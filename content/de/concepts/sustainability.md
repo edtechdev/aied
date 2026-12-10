@@ -1,7 +1,7 @@
 ---
 title: Nachhaltigkeit
 created: "2026-08-28T14:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/sustainability
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,11 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [ethics, governance, ai-education, higher-ed, k-12, teacher-education, teacher-role, learning-design, engineering-education, critical-thinking, cognitive-offloading, agency, open-source, critiques-of-ai-in-education]
 connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partnership-ethics-genai-higher-education-2026, daniel-ai-sustainability-scoping-review-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, llm-environmental-impact-student-usage-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, komodromos-generative-ai-pedagogical-sustainability-2026]
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -63,6 +67,8 @@ Ein wachsender Korpus von Arbeit behandelt KI als Werkzeug *für* [[environmenta
 - **KI-integrierte Curricula, die Nachhaltigkeitsbewusstsein aufbauen.** [[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]] schlagen das AI-SEE-Rahmenwerk vor (intelligenzgetrieben, grün-ermächtigt, verantwortungsführend, praxisintegriert), das KI über das [[curriculum-design|Curriculum]] hinweg als kognitives [[scaffolding|Scaffold]] und Ressource für Nachhaltigkeitsanalyse auf Systemebene integriert. In einem ingenieurbezogenen Fall mit 144 Studierenden erhöhte es Nachhaltigkeitsbewusstsein und erzeugte verhaltensbezogenes [[student-engagement|Engagement]] auf persönlicher, akademischer, professioneller und sozialer Ebene, mit sozialer Diffusion über das Klassenzimmer hinaus.
 - **KI in grüner und nachhaltiger Bildung.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]] fand, dass KI-assistiertes [[learning-design|Unterrichtsdesign]] unter den Beschränkungen der Nachhaltigkeitsentwicklungspädagogik Arbeitsabläufe der Lehrenden und [[pedagogy|pädagogisches]] Design verbesserte. [[riandi-teacher-ai-green-energy-education-2026|Riandi et al. (2026)]] fanden, dass der praktische Einsatz von KI durch Lehrende in Naturwissenschaften/grüner Energie und ihre Beteiligung an der Entwicklung BNE-ausgerichteter Materialien — mehr als abstraktes KI-Wissen oder Einstellungen — ihre Fähigkeit vorhersagten, KI in die [[k-12|Bildung zu grüner Energie]] zu integrieren.
 - **Nachhaltigkeit als wertbasiertes Projekt.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]] argumentieren, KIs Beitrag zu nachhaltiger Bildung sei bedingt und governance-vermittelt: sie unterstützt Nachhaltigkeit nur, wenn die Annahme expliziten Bildungswerten und menschenzentrierten Zwecken untergeordnet ist statt Technologisierung und Kommodifizierung. Das verbindet Nachhaltigkeit mit [[ethics|Ethik]] und [[critical-pedagogy|kritischer Pädagogik]].
+
+Die Belege für den affektiven Weg sind dünner als die Rahmung. In einer kleinen Demonstration erzeugten mit generativer KI gefüllte Bilder einer verschmutzten Landschaft etwa die doppelte elektrodermale Erregung wie ein echtes Foto, während Empathie und Fürsorge nicht gemessen wurden ([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
 
 ## KI selbst nachhaltig machen
 

@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: Minderung von Bias
 created: "2026-07-14T10:44:35-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-27T01:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -94,6 +94,8 @@ Die Forschung der Wissensbasis illustriert mehrere komplementäre Strategien:
 - **Prüfung über die gesamte Pipeline:** [[antiskillbench-persona-skills-privacy-2026|Persona-Skills-Prüfung]] und systematische Prüfungen wie die Paternalistic-Filter-Studie zeigen den Wert, Modelle vor dem Einsatz über Identitätsbedingungen hinweg zu prüfen.
 - **Fairnessmessung fehlt weitgehend dort, wo die Analyse skaliert.** Ein PRISMA-ScR-Scoping-Review von 421 Studien, die NLP auf die Evaluation von Lehre durch Studierende anwandten, fand eine formale Fairnessmetrik in nur 8 Studien (1.9%) und Risiken institutioneller Nutzung in 18, während Grenzen der Studie in 70.5% und Datenschutzmaßnahmen in 42.3% auftraten; die Autorinnen und Autoren lesen die Koexistenz als [[llm|LLM]]-Adoption, die das technische Repertoire verbreitert, ohne proportionale Zuwächse bei Validierung oder Berichterstattung zu verantwortungsvollem Einsatz ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **Gruppengröße ist kein Proxy für Benachteiligung:** zwei von sechs Post-hoc-Fairnessmethoden richteten Korrekturen auf bereits begünstigte Gruppen, weil sie Gruppengröße zur Definition von Benachteiligung nutzten; die Neuzuweisung von Benachteiligung anhand beobachteter Disparität lenkte eine Methode um, ließ die andere jedoch null Vorhersagen umdrehen – eine Grenze dessen, was Post-hoc-Minderung beanspruchen kann ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+
+- Promptneutralität entfernt das Stereotyp in der Bildgenerierung nicht; sie verlagert es. In einem Postgraduiertenseminar zu Medien, in dem Studierende Prompts ohne Geschlechtsangabe schrieben, lieferte eine generische Anfrage nach einer Professorin bzw. einem Professor, der eine Vorlesung hält, in drei Läufen weiße männliche Professoren im Anzug, und Frauen erschienen erst im vierten und fünften. Die leere Kategorie wurde aus der Trainingsverteilung gefüllt, nicht aus der Formulierung. Das Benennen des Themas veränderte das Bild dagegen: Der Zusatz „zum Feminismus“ ersetzte die Gelehrtenfigur durch ein Plakat mit Parolen. Neutrales Prompting wirkt als Diagnose des [[generative-ai|Priors eines Modells]], nicht als dessen Behebung ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
 
 [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et al. (2026)]] verglichen Reweighting mit adversarialem Debiasing in zwei Vorhersagedatensätzen und fanden, dass keines dominierte: Adversariales Training erhöhte die Genauigkeit in ASSISTments und verbreiterte zugleich zwei Disparitätsmaße, und in OULAD kehrte sich das Muster um.
 

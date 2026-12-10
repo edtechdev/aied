@@ -1,7 +1,7 @@
 ---
 title: "Umweltbildung"
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -61,11 +61,13 @@ Auf [[curriculum-design|Curriculum]]-Ebene integriert das AI-SEE-Rahmenwerk KI �
 
 Zwei kleinere Studien decken die Designseite ab. KI-gestütztes [[learning-design|Instruktionsdesign]] unter Sustainable Development Pedagogy-Bedingungen verbesserte die Unterrichtspläne von Lehramtsstudierenden mit einer unwahrscheinlich großen Wirkung (d = 2,80, 28 Teams, keine Kontrollgruppe). Getrennt fand eine Strukturgleichungsstudie mit 122 aktiven Lehrkräften, dass *praktische* KI-Nutzung bei Naturwissenschafts- und Grüne-Energie-Aufgaben plus Beteiligung an der Entwicklung ESD-abgestimmter Materialien KI-Integrationsfähigkeit vorhersagten, während abstraktes KI-Wissen und Einstellungen es nicht taten — obwohl ein dichotomer [[self-report-measures|Fragebogen]] und ein schwaches Wissenskonstrukt begrenzen, wie weit es trägt.([[talebzadeh-ai-green-education-2026|Talebzadeh, 2026]])([[riandi-teacher-ai-green-energy-education-2026|Riandi, 2026]])
 
+Outdoor- und feldbasierte Settings sind ein eigener Strang, und der dünnste. Eine vorläufige Übersichtsarbeit identifizierte 60 Datensätze, bewertete 24 Volltexte und schloss 12 Studien zu KI in der Outdoor-Bildung ein; die Anwendungen bündelten sich um assistierte Klassifikation, Datenqualität, Dokumentation und Hypothesengenerierung, fast alle in sekundären oder Forschungssettings, und die Autoren fanden keinen robusten Beleg für verbesserte Lernoutcomes. Ihr sechsphasiger Zyklus setzt [[inquiry-based-learning|Inquiry]] an die erste Stelle: KI erscheint erst in der vierten Phase, nachdem Studierende ihre Hypothesen ohne sie festgelegt haben, und jeder Output wird gegen Beobachtung, Bestimmungsbücher und die Lehrperson geprüft ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
+
 ## Der Umweltfußabdruck von KI in der Bildung
 
 Diese Hälfte ist, wo der Korpus am dünnsten ist. Ein Review aller 396 AIED-2025-Proceedings-Papers fand „LLM-Übernahme ohne Offenlegung“: die meisten Projekte nutzen [[llm|LLMs]], 85 Papers berichteten irgendeine Rechenkosten, und nur 57 erwähnten Umweltwirkungen — unter Nutzung inkompatibler Metriken, sodass das Feld seine eigene Evidenz nicht aggregieren kann. Die Autoren argumentieren, dass das Unterlassen, Umweltkosten zu berichten, selbst ein [[ethics|ethisches]] Anliegen ist, und schlagen eine [[open-source|Open-Source]]-Methode vor (CodeCarbon plus eine Zweiparameter-FLOPs-Schätzung für proprietäre Modelle).([[aied-carbon-footprint-reporting|Eimler, 2026]])
 
-Auf der Seite der Lernenden wurde ein Öko-Feedback-Interface, das den Latenz-Kohlenstoff-Trade-off während der Live-LLM-Nutzung exponiert, mit 89 Informatik-Undergraduates in einem Kurs zu Computingethik studiert: Studierende wählten den kohlenstoffärmeren Modus in etwa 45% der Interaktionen mit geringer Latenz, aber unter 5% bei hoher Latenz, und Nachhaltigkeitsbewusstsein hob diese Wahl signifikant an. Die Stichprobe ist klein und ungewöhnlich technisch informiert, aber es ist der einzige direkte Beleg im Korpus, dass Fußabdruckinformationen Lernende überhaupt bewegen — und er legt nahe, dass die bindende Bedingung Geduld ist, nicht Werte.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
+Auf der Seite der Lernenden wurde ein Öko-Feedback-Interface, das den Latenz-Kohlenstoff-Trade-off während der Live-LLM-Nutzung exponiert, mit 89 Informatik-[[undergraduate-education|Studierenden im Grundstudium]] in einem Kurs zu Computingethik studiert: Studierende wählten den kohlenstoffärmeren Modus in etwa 45% der Interaktionen mit geringer Latenz, aber unter 5% bei hoher Latenz, und Nachhaltigkeitsbewusstsein hob diese Wahl signifikant an. Die Stichprobe ist klein und ungewöhnlich technisch informiert, aber es ist der einzige direkte Beleg im Korpus, dass Fußabdruckinformationen Lernende überhaupt bewegen — und er legt nahe, dass die bindende Bedingung Geduld ist, nicht Werte.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
 
 Minderungsbelege kommen von einem on-premise-[[cs-education|CS]]-Wissensbasis-Assistenten auf einer einzelnen Verbraucher-GPU (12 GB VRAM) mit offen lizenzierten Inhalten: 1,8 mWh pro Anfrage im besten Fall — etwa 0,54 Wh für eine Klasse von 30 Studierenden, die je zehn Anfragen stellen —, wobei quantisierungsbewusste [[llm-training-and-fine-tuning|Feinabstimmung]] sowohl den Genauigkeitsverlust als auch das [[hallucination-risk|Halluzinations]]ansteigen eindämmte, das Kompression allein verursachte. Es ist ein Ingenieur-Benchmark, keine Lernstudie, aber es zeigt, dass die Fußabdruckfrage Designhebel hat (Grounding, Quantisierung, Einsatzort), nicht nur Nutzungsdisziplinhebel.([[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen, 2026]])
 

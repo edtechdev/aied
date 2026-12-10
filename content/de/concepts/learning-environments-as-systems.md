@@ -1,7 +1,7 @@
 ---
 title: Lernumgebungen als Systeme
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,8 @@ Die Haltung ist eine Bricolage, und es lohnt sich, explizit anzugeben, welcher T
 **Aktivitätstheorie.** [[activity-theory-aied|Aktivitätstheorie]] (CHAT) analysiert Lernen und Arbeit als werkzeugvermittelte, objektorientierte, kollektive Aktivitätssysteme, bestehend aus Subjekt, Objekt, Werkzeugen, Gemeinschaft, Regeln und Arbeitsteilung. Ihr unverwechselbarer Beitrag ist, dass **Widersprüche innerhalb des Aktivitätssystems die treibende Kraft der Entwicklung sind**, keine Defekte, die es zu beseitigen gilt — was sie zu einem diagnostischen Instrument macht, um zu finden, wo ein KI-Werkzeug die Arbeitsteilung verschoben hat, ohne dass jemand dieser Verschiebung zugestimmt hat.
 
 **Akteur-Netzwerk-Theorie.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] behandelt nicht-menschliche Artefakte als konstitutive Netzwerkteilnehmende statt als Werkzeuge, die Menschen benutzen, und modelliert Kreativität als emergenten Effekt sozio-technischer Netzwerke — ein triadisches Zusammenspiel von Stabilisierung, Destabilisierung und Re-Stabilisierung, verfolgt über Problematisierung, Interessement, Enrollment und Mobilization. Sein Beitrag hier ist die Beharrlichkeit, dass ein KI-Agent ein Akteur im Netzwerk ist, nicht das Instrument eines Akteurs, und dass seine Effekte durch die Re-Stabilisierung des Netzwerks erscheinen statt durch seine Eigenschaften.
+
+Ein Lernraum wird produziert, nicht gegeben, und seine Produktion schneidet quer durch die Ebenen. Dyer und Kollegen lesen 16 Sitzungen mit 22 jungen Menschen durch Lefebvres Triade und verorten die Trainingsvoreinstellungen eines Modells und dessen Annahmen über Behinderung im *konzipierten* Raum, den Wunsch eines Lernenden, sich selbst im Bild zu sehen, im *gelebten* Raum und sein Klicken auf „neu erstellen“ in der räumlichen Praxis. Ausschluss erscheint im Zusammenstoß der drei, sodass sich auf Kurs- oder Institutionsebene nichts ändert, bevor ein eigens gebautes Bildwerkzeug das Kind auslöscht, das nach sich selbst und seinem Freund gefragt hat. Repräsentationale Voreinstellungen sind eine Eigenschaft der Umgebung, prüfbar im [[learning-design|Lerndesign]] statt allein durch [[bias-mitigation|Bias-Audit]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 **Konnektivismus.** Konnektivismus ist die Tradition, die es am direktesten legitimiert, eine Lernumgebung als Netzwerk von Knoten und Verbindungen zu behandeln statt als Behälter für einzelne Gemüter.
 

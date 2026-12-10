@@ -1,7 +1,7 @@
 ---
 title: Technologisches pädagogisches Inhaltswissen (TPACK)
 created: "2026-08-14T10:37:25-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
 translation_of: concepts/tpack
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -27,8 +27,10 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
-connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026]
+connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -114,9 +116,13 @@ TPACK ist der organisierende Rahmen für die Lehrkraftseite der Evidenzbasis. Er
 **Die Vermittlung läuft überwiegend über die einfache Nutzbarkeit.** [[ai-literacy-tpack-preservice-2026|Zhao (2026)]] testete sechs indirekte Pfade von [[ai-literacy|KI-Kompetenz]] und TPACK zu tiefem Lernen bei 423 angehenden Lehrkräften: TPACK über [[technology-acceptance-model|wahrgenommene einfache Nutzbarkeit]] war am größten (0,212), KI-Kompetenz über Nützlichkeit am kleinsten (0,033), sodass Integrationswissen über [[usability-research|Nutzbarkeit]] statt über Nützlichkeit wirkte.
 **Die Komponenten wiegen im KI-Fall nicht gleich.** Unter 988 angehenden Lehrkräften sagten TCK (β = 0,67) und TPK (β = 0,41) integriertes AI-TPACK voraus, TK allein nicht (β = −0,10, p = 0,066), und integriertes TPACK sagte die Einstellung zu GenAI voraus (β = 0,75) ([[khalil-tpack-preservice-genai-attitudes-2026|Khalil et al., 2026]]).
 
+**Unterdrückung, nicht einfache Vermittlung.** Unter 469 chinesischen angehenden Lehrkräften erhöhte TPACK die wahrgenommene einfache Nutzbarkeit (β = 0,44), während sein konditionaler Pfad zur wahrgenommenen Nützlichkeit negativ war (β = −0,26) — bei einer positiven bivariaten Korrelation (r = 0,34) ([[guo-tpack-tam-preservice-teachers-genai-2026|Guo et al. (2026)]]).
+
 **Umsetzung, nicht Revision, unter Ressourcenknappheit.** Dozierende an einer Universität in Somaliland beschrieben eine Nutzung, die von institutioneller Unterstützung, fehlenden Richtlinien und einem monatlichen Abonnement für \$20 geprägt war, das sie selbst bezahlten — ein Kontext, den TPACK aufnimmt, ohne seine Komponenten zu verändern ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 - **Selbstwirksamkeit ist nicht Kompetenz.** Eine designbasierte Studie zum GenAI-Kompetenztraining für 29 Lehramtsstudierende fand, dass ein einzelner Workshop die Selbstwirksamkeit zur KI-Kompetenz hob, nicht aber pädagogische oder Assessment-Kompetenz, wobei Unterrichtspläne nach TPACK-Raster bei der kreativen GenAI-Anwendung am schwächsten abschnitten (M = 1,64) ([[genai-literacy-training-teacher-education-dbr-2026|Le et al., 2026]]).
+
+- **TPACK benennt, was sich ändert, wenn Planung KI-gestützt wird.** Vierunddreißig angehende Grundschullehrkräfte planten dieselbe 5E-Lektion erst traditionell und dann mit generativer KI in einem integrierten Methodenkurs für Mathematik und Naturwissenschaften, und Cho (2026) las ihre Reflexionen durch TPACK, das Technology Acceptance Model und die Aktivitätstheorie ([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). Die Teilnehmenden beschrieben den Wechsel vom Inhaltsvermittler zur Lernbegleitung und bestanden zugleich darauf, dass die Beurteilung, ob eine fächerübergreifende Verbindung authentisch oder eine differenzierte Variante angemessen sei, bei ihnen blieb — die pädagogische und die Inhaltskomponente entschieden, was die technologische Ausgabe wert war. Die Studie berichtet Erfahrung, nicht Planungsqualität.
 
 ## Gestaltungsimplikationen
 

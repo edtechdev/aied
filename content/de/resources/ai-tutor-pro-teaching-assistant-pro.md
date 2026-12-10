@@ -7,7 +7,7 @@ summary: "Die beiden kostenlosen KI-Web-Apps von Contact North ohne Anmeldung: A
 url: https://www.aitutorpro.ca/
 author: "Contact North | Contact Nord"
 author_url: https://contactnorth.ca/
-resource_type: [application, ai tutor, collection of tools]
+resource_type: [ai tutor, application, collection of tools]
 access: [free]
 last_verified: "2026-11-10"
 foundations: [ai-literacy]
@@ -25,11 +25,13 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [generative-ai, intelligent-tutoring, conversational-ai, automated-question-generation, formative-assessment, self-directed-learning]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-**AI Tutor Pro** ([aitutorpro.ca](https://www.aitutorpro.ca/)) und **AI Teaching Assistant Pro** ([aiteachingassistantpro.ca](https://www.aiteachingassistantpro.ca/)) sind zwei kostenlose Web-Apps von Contact North | Contact Nord, einem gemeinnützigen Fernbildungsnetzwerk in Ontario. Sie teilen ein Design ohne Registrierung, eine Datenschutzrichtlinie und ein ChatGPT-Backend, richten sich aber an verschiedene Nutzergruppen: AI Tutor Pro ist ein [[intelligent-tutoring|Tutoring]]-Raum, in dem Lernende ein Thema besprechen, prüfen, was sie wissen, und einen Lernleitfaden aufbauen, während AI Teaching Assistant Pro ein Produktionsraum ist, in dem Lehrende Multiple-Choice- und Essay-Fragen erzeugen, Syllabi und Lehrnotizen entwerfen und kurze Lernvideos zusammenstellen. Weil beide im Browser ohne Konto laufen und mehr als 25 Sprachen unterstützen, sind sie ungewöhnlich leicht mit einer Klasse auszuprobieren, bevor man entscheidet, ob man sie in ein LMS einbettet.
+**AI Tutor Pro** ([aitutorpro.ca](https://www.aitutorpro.ca/)) und **AI Teaching Assistant Pro** ([aiteachingassistantpro.ca](https://www.aiteachingassistantpro.ca/)) sind zwei kostenlose Web-Apps von Contact North | Contact Nord, einem gemeinnützigen Fernbildungsnetzwerk in Ontario. Sie teilen ein Design ohne Registrierung, eine Datenschutzrichtlinie und ein [[generative-ai|ChatGPT]]-Backend, richten sich aber an verschiedene Nutzergruppen: AI Tutor Pro ist ein [[intelligent-tutoring|Tutoring]]-Raum, in dem Lernende ein Thema besprechen, prüfen, was sie wissen, und einen Lernleitfaden aufbauen, während AI Teaching Assistant Pro ein Produktionsraum ist, in dem Lehrende Multiple-Choice- und Essay-Fragen erzeugen, Syllabi und Lehrnotizen entwerfen und kurze Lernvideos zusammenstellen. Weil beide im Browser ohne Konto laufen und mehr als 25 Sprachen unterstützen, sind sie ungewöhnlich leicht mit einer Klasse auszuprobieren, bevor man entscheidet, ob man sie in ein LMS einbettet.
 
 ## Was man damit tun kann
 
@@ -39,10 +41,10 @@ AI Teaching Assistant Pro verwandelt Kursmaterial in Lehrartefakte: Banken von [
 
 ## Für wen es gedacht ist
 
-Lernende in der Hochschulbildung und der Erwachsenenbildung sind die primäre Zielgruppe für AI Tutor Pro, besonders jene, die sich auf Prüfungen vorbereiten oder schwierige Konzepte ohne Tutor durcharbeiten. Lehrende, Instructional Designer und Lehr- und Curriculumsentwickler sind die Zielgruppe für AI Teaching Assistant Pro, besonders dort, wo die Vorbereitungszeit für Kurse die bindende Einschränkung ist. Die beiden lassen sich als Paar nutzen: Eine Lehrkraft erzeugt Übungsfragen und einen Syllabus mit dem einen, und Studierende arbeiten die daraus entstehenden Themen mit dem anderen durch.
+Lernende in der [[higher-ed|Hochschulbildung]] und der [[adult-learning|Erwachsenenbildung]] sind die primäre Zielgruppe für AI Tutor Pro, besonders jene, die sich auf Prüfungen vorbereiten oder schwierige Konzepte ohne Tutor durcharbeiten. Lehrende, Instructional Designer und Lehr- und Curriculumsentwickler sind die Zielgruppe für AI Teaching Assistant Pro, besonders dort, wo die Vorbereitungszeit für Kurse die bindende Einschränkung ist. Die beiden lassen sich als Paar nutzen: Eine Lehrkraft erzeugt Übungsfragen und einen Syllabus mit dem einen, und Studierende arbeiten die daraus entstehenden Themen mit dem anderen durch.
 
 Owston (2026) legt als einer der Entwickler die Designbegründung für die drei Modi von AI Tutor Pro dar und beschreibt drei Adoptionsmuster in [dem Zeitschriftenartikel](/articles/owston-ai-tutor-pro-pedagogy-privacy-trust-2026/).
 
 ## Anmerkungen und Vorbehalte
 
-Beide Apps sind kostenlos und verlangen keine persönlichen Informationen, aber „privat und anonym“ ist nicht dasselbe wie „keine Daten“: Die Richtlinie von Contact North sagt, dass sie ChatGPT-Interaktionsprotokolle und Google-Analytics-Daten erhebt, sie auf Servern in Kanada speichert, OpenAI nicht erlaubt, damit zu trainieren, und Interaktionsdaten mit OpenAI teilt, die sie bis zu 30 Tage aufbewahrt. AI Tutor Pro wird für Nutzende unter 18 ohne Erlaubnis der Eltern oder Erziehungsberechtigten nicht empfohlen. Die Interaktionszahlen des Anbieters sind eigene Marketingzahlen, keine unabhängigen Nutzungsdaten, und das Beta-Label auf Slide Builder bedeutet, dass seine Ausgabe vor dem Einsatz im Unterricht geprüft werden sollte. Es wird keine Open-Source-Lizenz genannt, der Code steht also für institutionelle Änderungen nicht zur Verfügung.
+Beide Apps sind kostenlos und verlangen keine persönlichen Informationen, aber „privat und anonym“ ist nicht dasselbe wie „keine Daten“: Die Richtlinie von Contact North sagt, dass sie ChatGPT-Interaktionsprotokolle und Google-Analytics-Daten erhebt, sie auf Servern in Kanada speichert, OpenAI nicht erlaubt, damit zu trainieren, und Interaktionsdaten mit OpenAI teilt, die sie bis zu 30 Tage aufbewahrt. AI Tutor Pro wird für Nutzende unter 18 ohne Erlaubnis der Eltern oder Erziehungsberechtigten nicht empfohlen. Die Interaktionszahlen des Anbieters sind eigene Marketingzahlen, keine unabhängigen Nutzungsdaten, und das Beta-Label auf Slide Builder bedeutet, dass seine Ausgabe vor dem Einsatz im Unterricht geprüft werden sollte. Es wird keine [[open-source|Open-Source]]-Lizenz genannt, der Code steht also für institutionelle Änderungen nicht zur Verfügung.

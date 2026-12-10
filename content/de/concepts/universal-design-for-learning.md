@@ -1,7 +1,7 @@
 ---
 title: Universelles Design für das Lernen (UDL)
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [special education]
 confidence: high
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-11-20T09:20:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -27,8 +27,10 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -52,10 +54,13 @@ UDL ruht auf der Einsicht, dass Variabilität unter Lernenden die Norm ist, nich
 - **Multiple Mittel des Engagements** –, das „Warum“ des Lernens: vielfältige Weisen, Interesse zu motivieren und aufrechtzuerhalten, an Relevanz anzuknüpfen und [[self-regulated-learning|Selbstregulation]] zu stützen.
 - **Multiple Mittel der Repräsentation** –, das „Was“ des Lernens: Information in vielfältigen Formaten darzubieten (Text, Audio, visuell, interaktiv), damit alle Lernenden sie wahrnehmen und verstehen können.
 - **Multiple Mittel von Handlung und Ausdruck** –, das „Wie“ des Lernens: vielfältige Weisen anzubieten, mit denen Lernende demonstrieren können, was sie wissen (Schreiben, Sprechen, Bauen, Darstellen).
+- **Die drei Mittel werden nicht im gleichen Maße umgesetzt, und das am wenigsten umgesetzte ist am schwersten zu beurteilen.** Sechs Raterinnen und Rater bewerteten ein zweijähriges postsekundäres Programm für Studierende mit geistiger Behinderung anhand von 26 Indikatoren, die aus den UDL-Leitlinien abgeleitet waren. Repräsentation erreichte im Durchschnitt 4,50 von 5 vollständig erfüllten Indikatoren (90,0 Prozent), gegenüber 6,50 von 11 bei Handlung und Ausdruck (59,1 Prozent), wo 19,7 Prozent der Bewertungen als auffällig markiert wurden und die zufallskorrigierte Übereinstimmung von ,78 auf ,38 fiel ([[marino-udl-alignment-intellectual-disability-2026|Marino et al., 2026]]). Die am niedrigsten bewerteten Indikatoren waren lernendengesteuerte Zielsetzung, Selbstüberwachung des Fortschritts und das Ausblenden von Unterstützung. Diese Bewertungen messen Übereinstimmung statt Wirkung, und alle sechs Raterinnen und Rater waren Insider des Programms, drei davon Mitautorinnen und -autoren.
 
 ### UDL im KI-Zeitalter
 
 [[generative-ai|Generative KI]] erzeugt neue Gelegenheiten und neue Risiken für UDL. KI kann Repräsentation personalisieren und alternative Wege bieten, und stützt damit [[personalized-learning|personalisiertes Lernen]] und Barrierefreiheit. Aber sie kann auch Bias kodieren, dominante Kommunikationsstile annehmen und –, wenn sie Lernendenhandlungsfähigkeit reduziert –, das Engagement-Prinzip untergraben. [[research-methods-aied|Forschung]] zu [[ai-misuse-learning-harm|KI-Missbrauch und Lernschaden]] und Gerechtigkeit zeigt, dass KI-Werkzeuge mit inklusiven Prinzipien gestaltet sein müssen, oder sie wiederholen [[equity-in-ai-education|Gerechtigkeitslücken]]. UDL prägt daher sowohl, wie KI eingesetzt wird, als auch wie KI-Kompetenz und Assessment gestaltet werden, um über Lernendenvariabilität hinweg fair zu sein.
+
+**Das Timing ist eine Eigenschaft der Barrierefreiheit, kein Lieferdetail.** Vier angehende Lehrkräfte setzten Gemini-Agenten auf einen [[educational-robotics|Raspberry-Pi-5-Roboter]] für Englischübungen mit langsam Lernenden ein und stellen fest, dass das Tempo über die Beteiligung entscheidet, bevor der Inhalt es tut: Eine zu schnelle Antwort oder eine sofort ausgelöste Nachfrage beendet den Austausch. Sie setzen UDL zudem innerhalb eines vorgegebenen Rahmens um, statt es selbst zu erfinden, und arbeiten mit einer UDL-orientierten System-Prompt-Referenz zu einfachem Wortschatz, kurzen Antworten, Wiederholung, ermutigendem Feedback und Stimmoptionen, was für kontextuelle Anpassung statt eigenständiges Design spricht ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee und Kim, 2026]]).
 
 Gerechtigkeit-durch-Design ist eine konkrete Weise, diese Haltung zu operationalisieren. Wenzel, Geiger und Liening (2026) verankern ihr CAIS-GBL-Rahmenwerk für KI-[[conversational-ai|konversationelle Agenten]] in Wirtschafts[[simulation|simulationsspielen]] in einem expliziten **Gerechtigkeit-durch-Design**-Ansatz, ausgerichtet an Universal Design for Learning, und leiten Meta-Anforderungen ab, die kognitives, [[motivation|motivationales]], [[affective-computing|affektives]] und [[sociocultural-learning|soziokulturelles]] Engagement umspannen. Ihre Designprinzipien und -merkmale zielen darauf, individuelle Unterschiede zwischen Lernenden in Stärken, Herausforderungen und Interessen zu adressieren –, eine konkrete Anwendung von UDL-Prinzipien auf das Design adaptiven, KI-gestützten [[game-based-learning|spielbasierten Lernens]].
 Ein Werkzeug kann alle drei UDL-Prinzipien bedienen und dennoch einengen, was eine Lehrperson entscheidet. [[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi (2026)]] argumentiert aus genau diesem Grund, dass die Zuordnung eines Werkzeugs zu einem UDL-Prinzip notwendig, aber nicht hinreichend ist, und schlägt als Teil seiner Prüfungen ein jährliches Deprofessionalisierungs-Audit und ein Register der Anbieterabhängigkeit vor.
@@ -73,7 +78,7 @@ UDL verwandelt „behebe den Lernenden“ in „behebe das Design.“ Für Lehre
 **Engagement –, bieten Sie multiple Weisen, Motivation zu entfachen und aufrechtzuerhalten.**
 - Lassen Sie Lernende wählen, wie sie sich engagieren: problembasierte, spielbasierte, diskussionsbezogene oder selbstgetaktete Optionen.
 - Nutzen Sie KI, um Relevanz sichtbar zu machen –, personalisierte Beispiele, realweltliche Verbindungen oder Themenwahl –, statt einer einzelnen generischen Aufgabe.
-- *Beispiel:* Ein Kurs nutzt KI, um vielfältige durchgearbeitete Beispiele zu erzeugen, die an verschiedene Interessen der Lernenden anknüpfen (Wirtschaft, Gesundheit, Kunst), und lässt Studierende den Kontext wählen, der sie motiviert.
+- *Beispiel:* Ein Kurs nutzt KI, um vielfältige [[worked-examples|durchgearbeitete Beispiele]] zu erzeugen, die an verschiedene Interessen der Lernenden anknüpfen (Wirtschaft, Gesundheit, Kunst), und lässt Studierende den Kontext wählen, der sie motiviert.
 
 **Repräsentation –, präsentieren Sie Information in multiplen Formaten.**
 - Bieten Sie denselben Inhalt als Text, Audio, Video und interaktiv –, KI kann automatisch Untertitel, Transkripte, Zusammenfassungen und alternative Erklärungen auf unterschiedlichen Leseniveaus erzeugen.

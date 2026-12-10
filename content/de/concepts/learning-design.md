@@ -1,7 +1,7 @@
 ---
 title: Lerndesign
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,8 @@ Co-Design ist der Teil der Designpraxis, in dem die relationale Arbeit am wenigs
 
 Eine dreiteilige MOOC-Reihe macht den eigenen Workflow der Designerin oder des Designers zum Gegenstand der Instruktion und trennt werkzeugspezifische Demonstrationen von beständigen Designprinzipien, damit das Material Modellversionen überlebt ([[quintana-generative-ai-learning-design-partner-2025|Quintana et al. (2025)]]).
 
+**Fürsorge und Gerechtigkeit sind Verpflichtungen zur Designzeit, kein Abschlussmodul.** Drei in Ägypten und Südafrika tätige Bildungsentwicklerinnen und -entwickler beschreiben ein Modell fürsorglichen Lerndesigns, das auf Partizipation, Gerechtigkeit, Fürsorge und Praxis aufbaut, und argumentieren damit, dass Kurse zur KI-Kompetenz ein kritisches Bewusstsein herstellen sollten, bevor sie die Werkzeuge einführen ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt und Gachago, 2026]]). In ihrer Darstellung kommt eine Ethikwoche am Ende eines Kurses, nachdem Studierende bereits Gewohnheiten mit den Werkzeugen gebildet haben. Die Designfolge ist, dass geklärt werden muss, wer spricht, wessen Wissen repräsentiert ist und wer die Kosten trägt, wenn Aktivitäten gewählt werden, nicht wenn der Syllabus geprüft wird.
+
 ## Wie Lerndesign Lernzuwächse bestimmt
 
 Lerndesign ist der Hebel, der entscheidet, ob KI [[learning-gains|Lernzuwächse]] oder bloß KI-inflationierte Leistung produziert. Die Evidenz der Wissensbasis ist darin konsistent: **dasselbe KI-Werkzeug ergibt große Zuwächse oder Nettoschaden, je nachdem wie die Lernerfahrung um es herum gestaltet wird.** [[instructional-guidance-genai-learning|Hou et al.]] zeigten, dass ein auf Lerntheorie gegründetes fünfstufiges Prompting-Rahmenwerk höherstufige kognitive Ergebnisse signifikant verbesserte, während Zugang zu KI allein es nicht tat; [[genai-mindtool-generative-learning|Mindtool]]- und [[airis-cognitively-activated-ai-physics-2026|AIRIS]]-Rahmenwerke bewahren die kognitive Arbeit der lernenden Person, sodass dauerhafte Zuwächse (statt Aufgabeneffizienz) resultieren. Designentscheidungen, die [[learning-gains|Lernzuwächse]] schützen — Gerüstbau, der einen Studierendenversuch erfordert, [[formative-assessment|Formatives Assessment]] mit unassistierten Ergebnismaßen, und pädagogische Struktur, die die lernende Person als Agenten hält — spiegeln den Befund des Feldes (siehe [[learning-gains|Lerngewinne]]), dass KI ein starker Zuwachs ist, wenn sie coacht, und ein Schaden, wenn sie antwortet. Umgekehrt fallen schlecht gestaltete KI-integrierte Lektionen der [[cognitive-offloading|Leistungs-Lernen-Lücke]] zum Opfer, wo offensichtlicher Erfolg kein Lernen verbirgt.
@@ -114,6 +116,8 @@ Das Modell ist zugleich eine Liste dessen, was es auslässt. Bei der Durchsicht 
 
 **Ein Prinzipienebenen-Rahmenwerk ebenso adoptieren wie ein Instruktionsmodell.** Ein Kursmodell strukturiert ein Design; ein publiziertes Rahmenwerk setzt die Kriterien, die viele Designs erfüllen sollten. Ein Beispiel, das es wert ist, vollständig gelesen zu werden, ist Digital Promise's *Powerful Learning with Emerging Technology*, das seine Anleitung unter drei Prinzipien organisiert — Evidence-Based, Learner-Centered, Skill-Building — jedes expandiert zu Praktiken und Strategien, und [[privacy|Datenschutz]], [[explainable-ai|Erklärbarkeit]] und Fairness an bestimmte Praktiken als Sicherheitsverpflichtungen hängt statt als optionale Extras.([[powerful-learning-with-emerging-technology-2025|Mills, 2025]])
 **Die KI-Konfiguration auf die Aufgabe abstimmen, nicht auf Raffinesse.** [[pchl-he-framework-genai-content-creation-2026|Nalyvaiko (2026)]] unterscheidet vier Schichten — Prompt, Kontext, Harness und verifizierte Schleife — und wendet ein Prinzip minimal hinreichender Schicht an: die am wenigsten komplexe Konfiguration nutzen, die zu einem verifizierbaren Ergebnis fähig ist, da hinzugefügte Orchestrierung Koordinations-, Verifikations-, Datenschutz- und Verstehenskosten mit sich bringt.
+
+**Die Platzierung ist eine zweite Entscheidung: in welcher Umgebung das Modell sitzt.** Ein Modul zu Computational Art im dritten Studienjahr betrieb eine vorgefertigte [[generative-ai|Stable-Diffusion]]-Komponente innerhalb von TouchDesigner, der knotenbasierten visuellen Programmierumgebung, in der Studierende bereits arbeiteten, sodass lokale Einbettung und die Mischung textueller und visueller Daten behandelt waren, bevor Studierende das Modell berührten. Ihre Anstrengung ging darauf, was das Modell mit ihrem Material tat, statt auf das Zusammensetzen eines Inferenz-Stacks, und 13% stimmten stark zu, weitere 45% zu, dass die eingebettete Version intuitiver sei als die generativen Systeme, die sie bereits kannten, während 38% neutral blieben ([[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]).
 
 **Rollenbasierte Multi-Agenten-Workflows für Inhaltsproduktion nutzen.** Statt eines generischen Prompts, verschiedene Agenten/Rollen orchestrieren (Teaching Faculty, Instructional Designer, Course Coordinator), die durch eine definierte Pipeline kollaborieren — das spiegelt, wie echte Kursteams arbeiten, und ergibt vollständigere Materialien als ein einzelner Prompt.([[instructional-agents-multi-agent-course-gen|Yao, 2026]])([[wang-multi-agent-systems-learning-designers-2025|Wang, 2025]])
 

@@ -1,7 +1,7 @@
 ---
 title: Theorieentwicklung in der KI in der Bildung
 created: "2026-08-22T07:08:19-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ Die synthetische Position fügt ein konkurrierendes Gebot hinzu, das doch Propos
 
 - **Agentivismus.** [[yan-agentivism-learning-theory-ai-2026|Yan und Gašević (2026)]] schlagen Agentivismus als Mid-Range-Lerntheorie für [[human-ai-collaboration|Mensch-KI-Interaktion]] vor, definieren Lernen als dauerhaftes Wachstum menschlicher Fähigkeit statt erfolgreiche Aufgabenerledigung mit KI, und spezifizieren vier Mechanismen: delegierte Handlungsfähigkeit, epistemische Überwachung und Verifikation, rekonstruktive Internalisierung und Transfer bei reduzierter Unterstützung. Was es von den anderen Geboten auf dieser Seite trennt, ist Falsifizierbarkeit: es stellt sechs Propositionen auf, einschließlich dass Lernen stärker ist, wenn KI der lernenden Person Verantwortung für Problemformulierung, Kriteriensetzung und Begründung bewahrt, als wenn sie Antworten liefert, und dass das Verlangen von Verifikation die verzögerte Leistung verbessern sollte, während wiederholte reibungsarme Delegation ohne Rekonstruktion die Kalibrierung der eigenen Kompetenz durch Lernende schwächen sollte.
 
-Lehrkraftseitiges Theoretisieren trifft nun dieselbe Testbarkeitszusage: das Capability–Decision-Modell ordnet [[tpack|AI-TPACK]]-Fähigkeit stromaufwärts von Einstellung und wahrgenommener Verhaltenskontrolle und benennt vier Falsifikationsbedingungen — Mediationsversagen, diskriminante Entartung, Moderationsnullität und Kontextredundanz —, wenngleich das Modell ungetestet bleibt ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
+Lehrkraftseitiges Theoretisieren trifft nun dieselbe Testbarkeitszusage: das Capability–Decision-Modell ordnet [[tpack|AI-TPACK]]-Fähigkeit stromaufwärts von Einstellung und [[theory-of-planned-behavior|wahrgenommener Verhaltenskontrolle]] und benennt vier Falsifikationsbedingungen — Mediationsversagen, diskriminante Entartung, Moderationsnullität und Kontextredundanz —, wenngleich das Modell ungetestet bleibt ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 
 - **Epistemische Ko-Handlungsfähigkeit.** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Learning with Machines]] baut „toward a theory of epistemic co-agency", ein theorieinformiertes Modell, wie Lernende und GenAI-Systeme gemeinsam Wissen und Verstehen produzieren.
 - **Kognitiver Partnerschaftszyklus.** [[page-cognitive-partnership-cycle-human-ai-2026|Page (2026)]] schlägt den Cognitive Partnership Cycle vor, ein rekursives Modell mit sechs Phasen — Menschliche Frage, KI-Expansion, Menschliche Reflexion, Integration, Überarbeitung und Neue Frage —, das Lernen in einer Veränderung der kognitiven Position der lernenden Person verortet statt in der Raffinesse des Prompts, und benennt vier Fehlermodi, in denen dieselbe Rekursion das Denken ersetzt oder verzerrt.
@@ -102,11 +102,13 @@ Ein weiterer Rahmenwerkbeitrag ist [[rismanchian-ai-education-four-decades-aixed
 
 Das Theoretisieren des Felds ist ungleich. [[limitations-in-aied-research|Grenzen der AIEd-Forschung]] dokumentiert, dass AIEd-Studien Theorie häufig schwach oder unkritisch nutzen —, eine wiederkehrende methodologische Schwäche neben Reproduzierbarkeits- und Messlücken. Reviews finden, dass viele AIEd-Papiere Theorie oberflächlich oder gar nicht anwenden (z. B. [[llm-critical-thinking-teamwork-review|Literaturreviews]], die feststellen, dass wenige Studien Interventionen in Lerntheorie verankern). Das macht Theorie*entwicklung* — und Theorie*nutzung* — zu einem Qualitätsanliegen ebenso sehr wie zu einem wissenschaftlichen Output, verbunden mit [[research-methods-aied|Forschungsmethoden]] und [[ai-ed-evaluation|Evaluation von KI in der Bildung]].
 
+Rahmenwerkentwicklung hat eine Stufe vor der Falsifikation: ob die Personen, die eine Taxonomie anwenden würden, ihre Kategorien gleich lesen. Drei akademische Mitarbeitende an einer neuseeländischen Einrichtung der Berufs- und Hochschulbildung bewerteten acht Klassifikationen des AI-Teacher Teaching Tasks Spectrum und erzielten ein Fleiss' Kappa von 0,73, gelesen als substanziell und angeboten als erster Schritt einer iterativen [[ai-ed-evaluation|Rahmenwerk-Evaluationsagenda]]. Die Prüfung hat eine Obergrenze — das Panel befürwortete die prozeduralen Stufen, lehnte es ab, die gemeinsamen Anwendungs- und Evaluationsstufen zu beurteilen, und spaltete sich bei kreativer und inspirierender Arbeit —, sodass Lesbarkeit für drei Lesende belegt ist, während die zentrale Zuteilung des Rahmenwerks ungetestet bleibt ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
+
 ## Beziehung zur Philosophie der KI in der Bildung
 
 Theorieentwicklung und [[philosophy-of-ai-in-education|die Philosophie der KI in der Bildung]] sind komplementäre, aber distincte Stränge der grundlegenden Arbeit der Wissensbasis. **Theorieentwicklung** produziert und testet empirisch die *Mechanismen* des Lernens-mit-KI — benannte Theorien und Rahmenwerke wie Generativismus, epistemische Ko-Handlungsfähigkeit und die abwesende kognitive Baseline, die erklären und vorhersagen, wie Lernende und KI interagieren. **Philosophie** befragt die *Voraussetzungen*, auf denen jene Mechanismen ruhen: was als Wissen zählt, wer als Wissende zählt, und was die lernende Person grundlegend ist. Eine Theorie wie [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|epistemische Ko-Handlungsfähigkeit]] schlägt einen Mechanismus vor, während sie implizit philosophische Verpflichtungen zu verteilter Kognition und [[agency|Handlungsfähigkeit]] annimmt; Philosophie macht jene Verpflichtungen explizit und bestreitbar. Wo Theorieentwicklung fragt, ob ein Rahmenwerk Lernen gut erklärt, fragt Philosophie, ob es einfängt, was Lernen und Geist wirklich sind —, die beiden Stränge treffen sich in den grundlegendsten Artikeln des Felds, die oft beides auf einmal tun. Was die Kritikerinnen und Kritiker des Feldes über die Richtungen sagen, die jene Theorien eröffnen oder verschließen, ist eine gesonderte Frage, die unter [[critiques-of-ai-in-education|Kritik an KI in der Bildung]] gesammelt wird.
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Lehrende und Instructional Designer**
 
@@ -124,7 +126,7 @@ Theorieentwicklung und [[philosophy-of-ai-in-education|die Philosophie der KI in
 - Legen Sie Ihr Design auf Konfigurationskontraste aus, wenn Sie einen theoretischen Beitrag beabsichtigen. Ein Versuch mit Durchschnittseffekt, der als Theorieentwicklung publiziert wird, ist der häufigste und am wenigsten nützliche Output des Felds.
 - Versehen Sie jedes Rahmenwerk, das Sie einführen, mit expliziten falsifizierbaren Propositionen, und berichten Sie, welche Konfigurationsunterschiede sie widerlegt hätten.
 
-## Implikationen für die Praxis
+## Verbreitete Fehlvorstellungen
 
 **„Ein Befund, dass das Tool funktioniert hat, ist ein theoretischer Beitrag."** Das ist er nicht, und der Grund ist strukturell. Wenn die Propositionen eines Rahmenwerks *Unterschiede zwischen Konfigurationen* vorhersagen, kann eine Studie, die nur einen Durchschnittseffekt berichtet, **sie weder bestätigen noch widerlegen** — das Design kann die Unterscheidung, um die es der Theorie geht, nicht sehen. Ein Versuch, der einen mittleren Zuwachs zeigt, sagt Ihnen, dass etwas geschehen ist, nicht welcher Mechanismus es verursacht hat; die Theorie bleibt also genau so gut gestützt wie zuvor.
 

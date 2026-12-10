@@ -1,15 +1,17 @@
 ---
 title: Kritische Pädagogik
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
 ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -25,9 +27,11 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -77,7 +81,7 @@ Kritische Pädagogik gelangt über die Frage in die Bewertung, wessen Interessen
 
 Unter kritischer Pädagogik sind Lehrende keine neutralen Überträger von KI-Fähigkeiten, sondern kritische Gesprächspartnerinnen und Gesprächspartner und Facilitators, die Lernenden helfen, die Politik der KI zu befragen. Das verbindet sich mit den Konzepten [[teacher-role|Lehre]] und [[ai-literacy|KI-Kompetenz]] der Wissensbasis sowie mit dem weiteren Anliegen [[equity-in-ai-education|Gerechtigkeit]] und [[reducing-ai-misuse|Missbrauch reduzieren]]. Die Aufgabe der Lehrenden ist es, Räume zu kultivieren, in denen Gemeinschaften KI gemeinsam befragen, sich aneignen oder verweigern können – und Bildung einen Ort der Imagination und sozialen Transformation bleiben lassen.  [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] fügen dieser Rolle eine praktische Bedingung hinzu: offene kritische KI-Kompetenz-Arbeit verlangt von Lehrenden nicht, als KI-Expertinnen und -Experten anzukommen, nur bereit zu sein, gemeinsam mit den Lernenden zu erkunden – eine gemeinsame Untersuchung von Lernenden und Lehrkraft eines konkreten Systems, elektronischer „hall passes" (nicht alle davon KI), legte [[misconceptions|Missverständnisse]] offen und arbeitete daran, während sie zugleich technisches Wissen vertiefte. [[miles-prompt-literacy-human-centered-genai-framework-2026|Miles, Haber-Curran und Arar (2026)]] geben dieser Rolle eine konstruktivistische, sorgende Form: sie behandeln [[prompt-engineering|Prompt-Kompetenz]] als rhetorischen, ethischen und reflexiven Prozess statt als technische Optimierungsfähigkeit, und die abschließende Phase des Rahmens lässt Studierende zusammen mit ihrer Lehrkraft eine persönliche KI-Nutzungsrichtlinie co-designen, sodass die Normen, die KI-Nutzung im Klassenraum regeln, von den Menschen verfasst werden, die sie regeln, statt ihnen erteilt zu werden.
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Lehrende**
 
@@ -95,7 +99,9 @@ Unter kritischer Pädagogik sind Lehrende keine neutralen Überträger von KI-F�
 
 - Berichten Sie die Verteilung der Engagement-Modi im Unterricht, nicht nur die durchschnittliche Nutzung, da der Mittelwert verschleiert, ob überhaupt kritische Praxis vorkommt.
 
-## Implikationen für die Praxis
+Kritische KI-Kompetenz wendet diese pädagogische Haltung gezielt auf KI-Systeme an; siehe [[critical-ai-literacy|kritische KI-Kompetenz]] für die Unterrichtspraktiken und die Evidenz dazu.
+
+## Verbreitete Fehlvorstellungen
 
 **„KI kritisch zu nutzen bedeutet, sie weniger zu nutzen."** Kritische Auseinandersetzung ist eine Weise der Nutzung, nicht eine Menge der Nutzung. In einer rumänischen Studie zur Sekundarstufe I waren von **42 Unterrichtsepisoden** **15 (35,71 %) KI-abhängig** und **16 (38,10 %) KI-gestützt**, sodass nur **11 (26,19 %) KI-kritisch** blieben — sowohl die gestützten als auch die kritischen Episoden beziehen das Werkzeug also ein, und der Unterschied besteht darin, ob die Schülerinnen und Schüler es hinterfragt haben. Die Seltenheit des kritischen Modus ist ein didaktisches Problem, kein Nutzungsproblem.
 

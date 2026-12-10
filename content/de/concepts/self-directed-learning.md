@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: Selbstgesteuertes Lernen
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -27,8 +27,10 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -55,7 +57,8 @@ Die Forschung dokumentiert beide Seiten der GenAI-SDL-Beziehung.
 - **Lernende wollen einen Denkpartner, kein Orakel.** Interviewte erwachsene Lernende wollten, dass KI Reflexion anregt und verifiziert, statt Antworten zu liefern, und sie den [[recommender-systems-and-learning-paths|Lernpfad]] kontrollieren lässt statt ihn vorzuschreiben ([[kim-ai-andragogy-2026|Kim et al. (2026)]]).
 - **Zielwahl zu delegieren ist nicht dasselbe, wie sie zu unterstützen.** Das Setzen des Ziels ist der Kernakt der lernenden Person, und die Benchmark-Evidenz zeigt, dass Modelle es anders tun. Gegenüber 175 Menschen wählten GPT-5, Claude Sonnet 4.5 und Qwen3 32B in 0,93, 0,93 und 0,94 der Durchläufe das vorherige Ziel erneut, gegenüber 0,54 ± 0,18 bei Menschen. Die Zielentropie lag bei 0,12 bis 0,20 gegenüber 1,67 ± 0,14, und Chain-of-Thought- und Persona-Prompts schlossen die Lücke nicht. Ein System, das vorschlägt, was als Nächstes zu lernen ist, reproduziert eine engere Suche als die lernende Person, die es vertritt ([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]]).
 
-- **Gedankenloser Einsatz untergräbt SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] zeigen, dass der **gedankenlose Einsatz von GenAI** — zu übernehmen, was sie zurückgibt, ohne es zu evaluieren — in zwei Richtungen Schaden anrichtete: Er senkte das SDL von Undergraduates direkt und erodierte zudem [[self-efficacy|Selbstwirksamkeit]] und [[motivation|Motivation]] (das Modell erklärte 75,3% der SDL-Varianz; TUGA β = −0,42). Die negative Wirkung auf Motivation war bei männlichen Studierenden stärker und auf Selbstwirksamkeit stärker bei weiblichen Studierenden. Das verbindet sich mit dem breiteren [[cognitive-offloading|Überabhängigkeitsrisiko]].
+- **Gedankenloser Einsatz untergräbt SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] zeigen, dass der **gedankenlose Einsatz von GenAI** — zu übernehmen, was sie zurückgibt, ohne es zu evaluieren — in zwei Richtungen Schaden anrichtete: Er senkte das SDL von [[undergraduate-education|Studierenden]] direkt und erodierte zudem [[self-efficacy|Selbstwirksamkeit]] und [[motivation|Motivation]] (das Modell erklärte 75,3% der SDL-Varianz; TUGA β = −0,42). Die negative Wirkung auf Motivation war bei männlichen Studierenden stärker und auf Selbstwirksamkeit stärker bei weiblichen Studierenden. Das verbindet sich mit dem breiteren [[cognitive-offloading|Überabhängigkeitsrisiko]].
+- **Die Kostendifferenz zwischen Antworten und Prüfen wird als Mechanismus hinter dieser Drift vorgeschlagen.** Wang (2026) argumentiert, dass eine Schnittstelle den Erwerb einer Antwort nahezu kostenlos macht, während die Verifikation teuer bleibt, und nennt diese Differenz Asymmetrie der Interaktionskosten — Zeit, Operationen und subjektiver Aufwand, innerhalb derselben Aufgabe verglichen ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). Die Arbeit ist ein narratives Review von 31 Quellen ohne eigene Daten und schlägt drei falsifizierbare Aussagen vor: höhere erwartete Verifikationskosten erhöhen die unverifizierte Übernahme, in die Schnittstelle eingebaute Quellensuche verbessert die spätere KI-freie Leistung, und Bewertungsregeln moderieren die Wahl. Ihre Konsequenz ist, dass die Erosion in der Schnittstelle und in den Benotungsregeln liegt, nicht nur in der Bereitschaft der lernenden Person zu prüfen.
 
 - **Ungeführter Einsatz im Bevölkerungsumfang.** Bei 4.062 Lernenden an 136 deutschen Sekundarschulen stiegen aufgabenabschlussorientierter und lernorientierter GenAI-Einsatz beide im Verlauf eines Schuljahres (d = 0,35 und 0,33), wobei nur 5 % der Lernenden die Werkzeuge nie nutzten; geringere Vorleistungen sagten in allen sechs Fächern mehr spätere Nutzung voraus, doch keine der beiden Nutzungsformen sagte spätere Leistungen voraus ([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]]).
 
@@ -71,7 +74,7 @@ Weil SDL lernendeninitiierte Steuerung betont, fokussieren Interventionen zu ihr
 
 - **KI-Extraktion als Gerüst für forschungsbasiertes Lernen.** An und Kolleginnen und Kollegen (2026) gestalten ein KI-gestütztes Informationsextraktionssystem, das Forschungspublikationen in strukturierte, nachvollziehbare Datensätze verwandelt, um Undergraduatethesis-Abschluss in [[stem-education|STEM]] zu stützen, positioniert als **epistemisches Gerüst**, das die Inspektion von Beleg-Behauptungs-Beziehungen ermöglicht, während es Anforderungen auf niedriger Datenebene reduziert. In einem 20-Studierende-[[mixed-methods-research|Mixed-Methods]]-Piloten über 80 Dokumente hinweg extrahierten Studierende über 90% der Zielparameter, sank die [[self-report-measures|selbstberichtete]] Literaturreview-Zeit ~65%, und stieg ihre Fähigkeit, einflussreiche Variablen zu identifizieren, um 50% —, was die Idee stützt, dass [[generative-ai|KI]] kognitive Last hin zu höherstufigem, selbstgesteuertem Forschungsschlussfolgern rebalancieren kann statt zu routinemäßiger Zusammenfassung.
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Lehrende**
 
@@ -88,7 +91,7 @@ Weil SDL lernendeninitiierte Steuerung betont, fokussieren Interventionen zu ihr
 
 - Berichten Sie, auf welches Konstrukt eine Intervention abzielte; SDL- und SRL-Ergebnisse sollten nicht austauschbar verwendet werden.
 
-## Implikationen für die Praxis
+## Verbreitete Fehlvorstellungen
 
 **„Selbstgesteuertes Lernen und selbstreguliertes Lernen sind dasselbe Konstrukt.“** Sie operieren auf unterschiedlichen Zeitskalen: SRL betrifft die Regulierung des Lernens im Moment, während SDL die übergreifende Verantwortung über die Zeit hinweg betrifft — die Wahl dessen, was zu lernen ist, das Setzen des Ziels und das Halten der Richtung über Monate. Eine Intervention, die die Regulierung von Moment zu Moment verbessert, muss keine selbstgesteuerte lernende Person hervorbringen, und eine lernende Person kann über ein Studienprogramm hinweg selbstgesteuert sein und innerhalb einer Sitzung dennoch schlecht regulieren.
 

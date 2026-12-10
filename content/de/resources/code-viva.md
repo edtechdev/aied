@@ -7,7 +7,7 @@ summary: "Ein kostenloses Browser-Werkzeug, das für jede studierende Person in 
 url: https://code-viva.netlify.app/
 author: "Code Viva"
 author_url: https://code-viva.netlify.app/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-10-24"
 foundations: [academic-integrity]
@@ -25,7 +25,9 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [oral-assessment, process-oriented-assessment, academic-integrity, cs-education]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 

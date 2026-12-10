@@ -1,14 +1,14 @@
 ---
 title: "Primarstufe"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
 translation_of: concepts/primary-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-educati
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Synthese:** KI in der Primarstufe wird vor allem eingesetzt, um Übungen im frühen Lesen, Schreiben und Rechnen zu differenzieren, Materialien für Lehrkräfte zu entwerfen und Kindern etwas zu geben, dem sie Fragen stellen können. Die methodisch am besten kontrollierten Studien zeigen kleine Zuwächse, die von der Orchestrierung durch die [[teacher-role|Lehrkraft]] abhängen und nicht vom Modell; eine Studie, die eigens darauf angelegt war, [[adaptive-learning|Adaptivität]] zu isolieren, fand keinen Vorteil dafür. Diese Seite behandelt, was die Evidenz zu Tutoring, Lesen, Schreiben und [[ai-literacy|KI-Kompetenz]] belegt und warum der Einsatz auf Klassenebene verändert, was gute Praxis im Alter von fünf bis elf Jahren bedeutet.
+> **Synthese:** KI in der Primarstufe wird vor allem eingesetzt, um Übungen im frühen Lesen, Schreiben und Rechnen zu differenzieren, Materialien für Lehrkräfte zu entwerfen und Kindern etwas zu geben, dem sie Fragen stellen können. Die methodisch am besten kontrollierten Studien zeigen kleine Zuwächse, die von der Orchestrierung durch die [[teacher-role|Lehrkraft]] abhängen und nicht vom Modell; eine Studie, die eigens darauf angelegt war, [[adaptive-learning|Adaptivität]] zu isolieren, fand keinen Vorteil dafür. Die Evidenz stützt Tutoring, Lesen, Schreiben und [[ai-literacy|KI-Kompetenz]], und der Einsatz auf Klassenebene verändert, was gute Praxis im Alter von fünf bis elf Jahren bedeutet.
 
 ## Fragen zum Nachdenken
 
@@ -69,7 +69,7 @@ Das System ist nie die gesamte Behandlung. Eine Lehrkraft entscheidet, wer es nu
 
 - **Adaptives Feedback war gut gemachter generischer Anleitung überlegen.** In einem präregistrierten Within-Subjects-Experiment überarbeiteten 155 deutsche Fünft- und Sechstklässlerinnen und -klässler sechs kurze Pläne, drei mit LLM-Feedback zum eigenen Text und drei mit von Expertinnen und Experten verfassten Hinweisen, die in Struktur, Ton und Länge angeglichen waren. Die mediane Planqualität stieg unter generischer Anleitung von 2 auf 3 und unter adaptivem Feedback von 2 auf 5 ([[ai-feedback-adaptivity-children-plans-2026|Sukjaitham et al., 2026]]).
 
-- **Ein neunwöchiges [[generative-ai|GenAI]]-Schreibprogramm veränderte Affekt, nicht Tiefe.** Bei 301 Schülerinnen und Schülern der Klassen 5 und 6 im Osten Chinas, die klassenweise zugewiesen wurden, stärkte das Programm das ideale Selbst beim Schreiben in der Zweitsprache sowie die schulische Belastbarkeit und verbesserte den Sprachgebrauch. Es veränderte weder Growth Mindset noch kognitives oder metakognitives Engagement oder die Textorganisation, und die Effekte waren klein: partielles η² von 0,030 für [[motivation|Lernmotivation]] und 0,014 für den Sprachgebrauch ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
+- **Ein neunwöchiges [[generative-ai|GenAI]]-Schreibprogramm veränderte Affekt, nicht Tiefe.** Bei 301 Schülerinnen und Schülern der Klassen 5 und 6 im Osten Chinas, die klassenweise zugewiesen wurden, stärkte das Programm das ideale Selbst beim Schreiben in der Zweitsprache sowie die schulische Belastbarkeit und verbesserte den Sprachgebrauch. Es veränderte weder [[mindset|Growth Mindset]] noch kognitives oder metakognitives Engagement oder die Textorganisation, und die Effekte waren klein: partielles η² von 0,030 für [[motivation|Lernmotivation]] und 0,014 für den Sprachgebrauch ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
 
 - **Schreib-Screening durch Modellvergleiche übertraf die Rubrikbewertung im großen Maßstab.** Sieben LLMs beurteilten informative Texte der Klassen 3–6 paarweise statt gegen absolute Rubrikwerte; die Werte konvergierten mit den Einschätzungen der Forschenden (r = 0,59–0,73), gemittelte Werte aus drei Messwellen klassifizierten die ELA-Kompetenz mit AUC = 0,82–0,86, und teurere Modelle fügten kaum Validität hinzu ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed, 2026]]).
 
@@ -81,7 +81,7 @@ Kontingentes Feedback zum eigenen Versuch eines Kindes leistet etwas, das generi
 
 - **Wissen über KI nimmt mit dem Alter zu; die Einschätzung von Sicherheit nicht.** Bei 71 Kindern im Alter von 10 bis 16 Jahren stieg das Grundlagenwissen über KI mit dem Alter, β = 0,17. Die Einschätzungen, wie wichtig KI-Sicherheit ist (M = 2,51) und wie sicher KI derzeit ist (M = 2,77), lagen nahe dem Mittelpunkt einer vierstufigen Skala, ohne Alterseffekt. Ein zwölfjähriges Kind begründete: „Wenn sie gute Freunde sind, spioniert er nicht so viel“ ([[children-ai-safety-misconceptions-2026|Leisten et al., 2026]]).
 
-- **Unterricht über KI erzeugt große Zuwächse in [[self-report-measures|Selbstberichten]].** Eine Metaanalyse von 16 Studien, die KI selbst zum Gegenstand hatten, poolte 57 Effektstärken aus 3.837 K-12-Schülerinnen und -Schülern zu g = 0,892, bei einer Heterogenität von I² = 94,68 %.
+- **Unterricht über KI erzeugt große gemessene Zuwächse.** Eine Metaanalyse von 16 Studien, die KI selbst zum Gegenstand hatten, poolte 57 Effektstärken aus 3.837 K-12-Schülerinnen und -Schülern zu g = 0,892, bei einer Heterogenität von I² = 94,68 %. Jeder einzelne ihrer Effekte war positiv, und eine Korrektur für fehlende Nullbefunde ließ die gepoolte Schätzung signifikant bleiben ([[yu-k12-ai-education-ai-literacy-meta-analysis-2026|Yu et al., 2026]]).
 
 - **Für die oberen Grundschuljahre existiert eine validierte Selbstberichtsskala.** Der AI Literacy [[self-assessment|Selbstbewertung]] Questionnaire mit 15 Items erfasst für die Klassen 4 bis 6 das Lernen über KI, die Funktionsweise von KI und das Leben mit KI, mit CFI = 0,994 und Alpha = 0,934. Seine Autoren erklären, dass er wahrgenommene, nicht nachgewiesene Kompetenz misst ([[ai-literacy-self-assessment-questionnaire-primary-2025|Thianwan und Srikoon, 2025]]).
 
@@ -89,11 +89,15 @@ KI-Kompetenz ist hier nicht ein vereinfachtes [[curriculum-design|Curriculum]]. 
 
 Die Grundschuljahre tragen die dünnste Evidenz aller Altersstufen: 5 von 118 geprüften Studien decken die frühe Kindheit bis zur unteren Primarstufe ab, gegenüber 27 in der oberen Primarstufe, und keines der neun validierten Instrumente erfasst den Prozess der Arbeit mit KI ([[guo-ai-literacy-developmental-paces-2026|Guo et al., 2026]]).
 
+Das Alter verändert, was ein Kind aus derselben Unterhaltung mitnimmt: Fünfzehn Sechs- und Siebenjährige, die eine identische fünfminütige ChatGPT-Aufgabe erhielten, erzeugten weniger kreative Divergenz als sechzehn Erwachsene, und ihre Kontroll- und Salienznetzwerke waren schwächer aktiviert ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]).
+
 ## Was KI-Kompetenz enthält und was die Studien messen
 
 Ein Review von 25 empirischen Primärstudien aus dem Jahr 2025 füllt diese Behauptung inhaltlich: Das Konstrukt, das er kartiert, hat vier Stränge, und sie werden in sehr ungleichen Anteilen unterrichtet. [[yim-ai-literacy-primary-schools-review-2025|Yim und Su (2025)]] fanden digitale Kompetenz für die Interaktion mit KI in 19 der 25 Studien, Computational Thinking in 10, KI-Ethik in 10 und kritische Datenkompetenz in nur 5.
 
 Eine Programmiereinheit erreicht damit einen von vier Strängen. Der Strang, der eine neunjährige Person erkennen ließe, wie Trainingsdaten prägen, was ein Klassifikator ausgibt, ist derjenige, den die Literatur meist überspringt. Yim und Su lesen das Muster als technische Rahmung, die gesellschaftliche Implikationen in eine Nebenrolle drängt.
+
+Ein Design, das mehrere Stränge zugleich erreicht, ist möglich. Acht- bis Zwölfjährige bauten ein Escape-Spiel zum Thema Fehlinformation, nutzten KI zum Entwerfen von Vorschlägen und platzierten einen unzuverlässigen Chatbot im Spiel, und die mittlere KI-Kompetenz stieg um etwa 0,6 Punkte auf einer fünfstufigen Skala, wobei sich alle fünf DigComp-Bereiche verbesserten ([[karampa-students-game-designers-ai-literacy-2026|Karampa et al., 2026]]).
 
 Der Unterricht folgt konstruktionistischer Logik, aber mit Agenten statt mit Papier. Agenten kamen in 15 von 25 Studien vor, softwareorientierte Geräte in 8 und Unplugged-Aktivitäten in 3; Teachable Machine, Jibo, Cozmo und Alexa lassen Kinder ein Modell trainieren, ohne Code zu schreiben. Von den 16 Studien, die ein Rahmenwerk nennen, nutzten 8 Konstruktionismus oder Konstruktivismus und 6 das ARCS-Modell. Die Reviewerinnen und Reviewer stellen die verbreitete Reihenfolge infrage, die regelbasiertes Programmieren vor datengetriebenem Lernen lehrt, weil maschinelles Lernen von einem Kind verlangt, Beispiele zu kuratieren statt Regeln zu schreiben.
 
@@ -102,6 +106,8 @@ Was als Evidenz gilt, ist dünner als das, was unterrichtet wird. Fragebögen ka
 Eine systematische Kartierung der Forschung zum naturwissenschaftlichen Grundschulunterricht gelangt von einem anderen Korpus aus zum selben Problem. Über 103 Scopus-indexierte Publikationen von 2023 bis Anfang 2026 hinweg fanden [[barokah-ai-elementary-science-review-2026|Barokah, Hermita und Putra (2026)]], dass sich die erfassten Ergebnisse in affektive und regulatorische Bereiche erweiterten, während epistemische Ergebnisse dünn blieben. Nur wenige Studien fragten, ob Kinder Beobachtung von Schlussfolgerung trennen oder die Grenzen einer KI-generierten Aussage beurteilen können. Ihre Warnung zur Leistungsmessung ist spezifisch für diese Altersstufe: Leistungsaufgaben in der oberen Grundschule liefern unvollständige Erklärungen, Zeichnungen und Gesten, und ein Bewertungsschema, das eine entwicklungsförderliche Antwort als falsch markiert, nimmt den formativen Wert weg. Die Beitragenden beider Literaturen konzentrieren sich in China, den Vereinigten Staaten und Hongkong, und der Grundschul-Review ergänzt eine Geschlechterlücke: Jungen berichten mehr Zuversicht und Bereitschaft (Dai et al., 2020, wie bei Yim und Su berichtet).
 
 ## Designentscheidungen, die auf dieser Stufe zählen
+
+Simulierte Schülerideen sind eine Planungshilfe mit einer bekannten Verzerrung: Über 49 naturwissenschaftliche Unterrichtsstunden hinweg überschritten LLM-generierte Ideen in Grundschul- und Mittelstufenstunden häufiger den Wissensumfang und das Leseniveau der Zielklassenstufe, und ein expliziter Prompt zur Klassenstufe reparierte die meisten Modelle ([[llm-simulating-student-scientific-thinking-2026|Nguyen und Cao, 2026]]).
 
 - **Setzen Sie auf Klassenebene ein, nicht auf Geräteebene.** Ein gemeinsamer Bildschirm, an dem eine Lehrkraft Prompts eingibt, hält die Ausgaben innerhalb der Prüfung durch Erwachsene, und ein von der Lehrkraft vermittelter Arbeitsablauf kann auch Schülerinnen und Schüler erreichen, die das Werkzeug nie berühren. Das brasilianische Unplugged-Design ist der klarste Fall: Papier und Stift für die Kinder, eine Kamera und ein Server für die Lehrkraft.
 
@@ -119,6 +125,8 @@ Eine systematische Kartierung der Forschung zum naturwissenschaftlichen Grundsch
 
 - **Behandeln Sie Kompetenzen, nicht Zugang, als Hebel für [[equity-in-ai-education|Bildungsgerechtigkeit]].** Bei 4.497 Schülerinnen und Schülern der Klasse 6 in den Niederlanden mediierte digitale Kompetenz — nicht die Intensität der KI-Nutzung — den Zusammenhang zwischen Herkunft und [[learning-gains|Leistung]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
 - Acht Grundschullehrkräfte in Südkorea mit wenig informatischem Hintergrund trafen sich sechs Monate lang alle zwei Wochen und gingen vom Auswählen von Werkzeugen zum Bau eigener Quizgeneratoren, Datenerfassungs-Apps und Gesprächspartner über ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Einmalige Technikfortbildungen beschrieben sie als etwas, zu dem sie danach nicht zurückkehrten, und sie schrieben den Wandel kleinen Erfolgserlebnissen und einem festen Ort zu, an dem sie unfertige Arbeit mitbringen konnten.
+
+**Prompting ist die Kompetenzlücke, die zuerst auffällt.** Sieben- bis Zwölfjährige trainierten in einem fünftägigen Online-Workshop Modelle in Teachable Machine, erstellten Medien mit generativen Werkzeugen und diskutierten die gesellschaftlichen Implikationen von KI; die wiederkehrende Schwierigkeit war die Spezifikation: Sie konnten nicht präzise genug sagen, was sie wollten, damit ein Werkzeug darauf reagieren konnte ([[famaye-children-ai-literacy-online-workshop-2026|Famaye, Abimbade und Adisa, 2026]]). Die Autoren lesen diese Mühe als die Substanz von KI-Kompetenz in diesem Alter und nicht als Usability-Problem. Ihre Bias-Sitzungen erbrachten keinen Bias-Befund, was man wissen sollte, bevor man den Workshop für einen solchen anführt.
 
 ## Verbindungen
 

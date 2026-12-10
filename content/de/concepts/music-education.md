@@ -1,7 +1,7 @@
 ---
 title: "Musikpädagogik"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -11,7 +11,7 @@ audience: [instructors, curriculum designers, faculty developers]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/music-education
-source_updated: "2026-11-16T20:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,9 @@ Adaptive Systeme versprechen die Rückkopplungsschleife, die individuelles Üben
 
 ## Engagement, Motivation und der Unterricht
 
-Unterrichtsstudien konzentrieren sich auf Motivation statt auf Leistung. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang und Tang (2026)]] befragten 850 Musikstudierende im Bachelor an vier chinesischen Universitäten fünfmal über ein Semester hinweg und modellierten Unterrichtsengagement, Flow und selbsteingeschätzte musikalische emotionale Intelligenz als parallele Wachstumsprozesse — das stärkste Design im Cluster und dennoch Selbstauskunft. [[chatgpt-music-education-junior-high-2026|Weng und Chiang (2026)]] fragten 508 taiwanesische Schülerinnen und Schüler der Sekundarstufe I, was ihre Einstellung zu ChatGPT für das Lernen von Songtexten prägte, und verbanden Sense, Feel, Think, Act und Relate aus dem Erlebnismarketing mit dem [[technology-acceptance-model|Technologieakzeptanzmodell]]. [[middle-school-genai-steam-interactions-2026|Zhao und Li (2026)]] beobachteten zwölf Achtklässlerinnen und Achtklässler in sechs kooperativen Gruppen über zwei STEAM-Module hinweg, eines zu Mathematik und Technik, eines zu Mathematik und Musik, und haben damit die kleinste Stichprobe und die einzige direkte Beobachtung der Nutzung.
+Unterrichtsstudien konzentrieren sich auf Motivation statt auf Leistung. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang und Tang (2026)]] befragten 850 [[undergraduate-education|Studierende im Bachelor]] im Fach Musik an vier chinesischen Universitäten fünfmal über ein Semester hinweg und modellierten Unterrichtsengagement, Flow und selbsteingeschätzte musikalische emotionale Intelligenz als parallele Wachstumsprozesse — das stärkste Design im Cluster und dennoch Selbstauskunft. [[chatgpt-music-education-junior-high-2026|Weng und Chiang (2026)]] fragten 508 taiwanesische Schülerinnen und Schüler der Sekundarstufe I, was ihre Einstellung zu ChatGPT für das Lernen von Songtexten prägte, und verbanden Sense, Feel, Think, Act und Relate aus dem Erlebnismarketing mit dem [[technology-acceptance-model|Technologieakzeptanzmodell]]. [[middle-school-genai-steam-interactions-2026|Zhao und Li (2026)]] beobachteten zwölf Achtklässlerinnen und Achtklässler in sechs kooperativen Gruppen über zwei STEAM-Module hinweg, eines zu Mathematik und Technik, eines zu Mathematik und Musik, und haben damit die kleinste Stichprobe und die einzige direkte Beobachtung der Nutzung.
+
+**Die Evidenzbasis ist kleiner und enger als die Menge der Behauptungen vermuten lässt.** Eine systematische Übersicht des Feldes behielt zehn empirische Studien aus den Jahren 2020 bis 2025, neun davon mit hoher Bewertung im MMAT, konzentriert auf chinesische Universitäten und aufgeteilt zwischen zwei Fragen, die selten gemeinsam gestellt werden: ob KI das Lernen verändert und ob Studierende sie akzeptieren ([[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]). Fast jedes Ergebnis ist Selbstauskunft, und die Schlussfolgerung der Übersicht ist bedingt: Zuwächse erscheinen dort, wo das Werkzeug auf eine Aufgabe abgestimmt ist, die es braucht. Akzeptanz hing an Selbstwirksamkeit und Bereitschaft, nicht an gemessenem Nutzen.
 
 ## Implikationen für Musiklehrende
 

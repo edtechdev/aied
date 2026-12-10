@@ -8,9 +8,9 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 created: "2026-10-27T03:54:45-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -67,11 +67,13 @@ Ein zweiter Zweig fragt, was mit den Daten selbst geschieht. Synthetische Datene
 
 ## Die Werkzeuge der Disziplin stützen
 
-Die klarsten positiven Ergebnisse betreffen Werkzeuge, die für einen bestimmten Kurs und eine bestimmte Sprache gebaut wurden. Ein zweckgebauter [[intelligent-tutoring|KI-Tutor]], um eine gehostete API gewickelt und per Systemprompt angewiesen zu führen statt zu antworten, wurde in einem einsemestrigen R-Programmierkurs für Psychologie-Studierende im Grundstudium eingesetzt ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% bis 84% der Lernenden nutzten ihn in prüfungsrelevanten Wochen. Sie [[self-report-measures|berichteten selbst]], 53% ihrer Lernwerkzeug-Zeit damit zu verbringen gegenüber 8% für ungeprüfte [[generative-ai|generative KI]]-Werkzeuge, die Nutzung fiel auf 50% bis 58%, sobald wöchentliche Inhalte nicht mehr für die Prüfung zählten, und stieg in der Woche vor der [[oral-assessment|mündlichen Prüfung]] wieder auf 64%. Dass Adoption dem Prüfungskalender so eng folgt, erinnert daran, dass Werkzeugübernahme ein Studienverhaltensphänomen ist, nicht nur ein Qualitätssignal.
+Die klarsten positiven Ergebnisse betreffen Werkzeuge, die für einen bestimmten Kurs und eine bestimmte Sprache gebaut wurden. Ein zweckgebauter [[intelligent-tutoring|KI-Tutor]], um eine gehostete API gewickelt und per Systemprompt angewiesen zu führen statt zu antworten, wurde in einem einsemestrigen R-Programmierkurs für [[undergraduate-education|Psychologie-Studierende im Grundstudium]] eingesetzt ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% bis 84% der Lernenden nutzten ihn in prüfungsrelevanten Wochen. Sie [[self-report-measures|berichteten selbst]], 53% ihrer Lernwerkzeug-Zeit damit zu verbringen gegenüber 8% für ungeprüfte [[generative-ai|generative KI]]-Werkzeuge, die Nutzung fiel auf 50% bis 58%, sobald wöchentliche Inhalte nicht mehr für die Prüfung zählten, und stieg in der Woche vor der [[oral-assessment|mündlichen Prüfung]] wieder auf 64%. Dass Adoption dem Prüfungskalender so eng folgt, erinnert daran, dass Werkzeugübernahme ein Studienverhaltensphänomen ist, nicht nur ein Qualitätssignal.
 
 Die Qualität der Stützung zählt unabhängig vom Zugang. Ein experimenteller Vergleich geführten gegen uneingeschränkten [[llm|LLM]]-Zugang fand, dass explizites Training in schlussfolgerungsorientierter Stützung — schrittweise Hinweise, Verifikation — bessere unabhängige Performanz und bessere [[self-assessment|Selbstbewertungs-]]Kalibrierung erzeugte als unkritische Abhängigkeit, was die pädagogische Arbeit in der strukturierten Interaktion verortet statt im Modell. Der Barrierefreiheitszweig macht eine ähnliche Bewegung für das Artefakt: eine Pipeline aus rund 1,500 Zeilen JavaScript leitet tastbare Designparameter aus Plattenabmessungen ab, bietet fünf modulare Diagramm-Builder und erzeugt druckfertiges STL in unter 250 Millisekunden mit einläufiger [[assistive-technology|Braille]]- und englischer Beschriftung. Optional nutzt sie ein [[multimodal|multimodales]] Modell, um Diagrammspezifikationen aus einem hochgeladenen Bild zu extrahieren, mit verpflichtender [[teacher-role|Lehrkraft]]prüfung vor dem Druck. Erzeugung ist in beiden Designs mit einer menschlichen Prüfung gepaart.
 
 - **Vierphasiges KI-Feedback bewegte kritisches Denken.** In einem Analytics-Kurs im Grundstudium erzeugte ein strukturierter Zyklus aus Elicitation, Inquiry, Reframing und Konsolidierung einen adjustierten Vorteil von 5,64 Punkten gegenüber Dozentenkommentaren, während formale Deduktion unbewegt blieb ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**Die mündliche Prüfung ist das Format, das ein Chatbot nicht für Sie ablegen kann.** Ein Konversationsprüfer aus zwei Modellen, verankert in den Kurs-PDFs, lief in einem Bachelor-Statistikkurs, und elf von neunzehn Studierenden nutzten ihn in der Woche vor der Prüfung zum formativen Üben ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al. (2026)]]). Die sechs, die zusätzlich zu einer summativen Sitzung ohne Notenfolgen zurückkamen, erreichten in der Kursprüfung durchschnittlich 42,57 von 46 gegenüber 39,2 bei den dreizehn, die es nicht taten, während ihre vom Bot vergebenen summativen Noten die Prüfungsnoten kaum abbildeten. Die beiden Arme zeigen in entgegengesetzte Richtungen: Als Übung lohnt es sich, den Dialog einzuplanen; als Note ist er noch keine Messung. Diese Unterscheidung ist das eigene Argument der Disziplin dafür, die mündliche Prüfung dort zu belassen, wo das Konstrukt Schlussfolgern unter Befragung ist.
 
 ## Was die Evidenz noch nicht etabliert
 
@@ -80,6 +82,8 @@ Die Qualität der Stützung zählt unabhängig vom Zugang. Ein experimenteller V
 - **Adoption ist nicht Lernen.** Die R-Tutor-Evidenz ist Nutzung, Selbstbericht und Vorhersage, aus 49 Pretest- und 34 Posttest-Befragten in einem Kurs an einer Universität.
 - **Die meisten Stützungen sind Einzelstandort und unrepliziert**, und das curriculare Rahmenwerk für verantwortungsvolle Datenwissenschaft wird von seinen Autoren als konzeptionell und ungetestet beschrieben.
 - **Keine Studie prüft den Transfer in die Praxis mit echten Daten**, was das Ergebnis ist, das der Disziplin tatsächlich wichtig ist: ob eine lernende Person, die an erzeugtem Material gelernt hat, echte Daten untersuchen kann.
+
+- **Auf Schulebene kehrt sich die Rollenverteilung um.** Über zwölf aus 490 Datensätzen ausgewählte Studien hinweg kodierten acht KI als das Fach, das die Lernenden verstehen sollten, drei als Werkzeug und eine als Kontext für Wahrscheinlichkeit, und keine verglich Lernen mit und ohne KI. Auch der vermittelte Zyklus endete früh: Datenanalyse erschien in allen 11 Studien, die Lernaktivitäten beschrieben, und Ergebnisinterpretation in zehn, aber das Erheben oder Berücksichtigen von Daten in acht und das Formulieren von Untersuchungsfragen nur in zwei. Die einzige Effektstärke, d = 0,21 über 94 gematchte Lernende, stammte aus einer Bewertung von [[machine-learning|Machine-Learning-Konzepten]], die die Dateninterpretation nicht abdeckte ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Implikationen für KI in der Bildung
 

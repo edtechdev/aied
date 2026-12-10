@@ -1,7 +1,7 @@
 ---
 title: "Bildung in Informationstechnik"
 created: "2026-09-17T14:06:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -12,7 +12,7 @@ level: [higher ed, adult learning]
 confidence: high
 institutions: [governance]
 translation_of: concepts/information-technology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ Was an KI in diesem Feld unterscheidend ist, ist, dass dieselbe Technologie sowo
 ## Assessment und die Lernendenseite der KI-Nutzung in der IT
 
 - **Lernendenfragen als diagnostische Signale.** Lee, Atif und Kang klassifizierten 434 authentische Studierendenanfragen aus 12 IT-Kursen in drei [[constructivist|konstruktivistische]] Unterrichtsrollen — Wissenstransmittent, Facilitator und Co-Lernende —, erreichten Konsens-Labeling mit [[human-in-the-loop-ai|Human-in-the-Loop]]-Prüfung (Fleiss' Kappa 0.60 steigend auf 0.83) und erweiterten das Korpus auf 582 balancierte Fragen ([[lee-learner-question-types-ai-education-2026|Lee, 2026]]). DeBERTa führte bei 86.36% Genauigkeit und 96.67% Präzision bei Faktenfragen, aber Facilitator-Präzision fiel auf 78.79%, und feinabgestimmtes BERT erreichte 92.00% Recall bei Co-Lernende-Items bei nur 74.19% Präzision. Fehler kamen von konzeptueller Ähnlichkeit zwischen Rollen, mehrdeutiger Lernendenabsicht und fachlicher Formulierung, die als kognitive Tiefe fehlgelesen wurde; die Autoren warnen, dass Erweiterung lexikalische Abkürzungen eingeführt haben könnte, und das 11-Studierende- und nur-IT-Korpus kann noch nicht auf andere Felder generalisieren.
-- **Breite, aber flache mentale Modelle.** Aus 64 nutzbaren Concept Maps, gezeichnet von 86 Studierenden in einem verpflichtenden Technologieethik-Kurs, gingen fünf Kategorien mentaler Modelle hervor: technisch-prozessbasiert, bildungswerkzeugbasiert, transitorisch, folgenbewusst und integriert ([[student-mental-models-genai|Ganguly, 2026]]). Jede Map zeigte deklaratives Wissen, 25 zeigten prozedurales, 17 konditionales, und nur 9 integrierten alle drei. Technische und sozial-regulatorische Cluster lagen weit auseinander, was die Autoren als [[ai-literacy|KI-Kompetenz]]- und [[ethics|ethisches]] Bewusstsein lesen, die sich getrennt entwickeln; integritätszentrierte Leitlinien, so argumentieren sie, adressieren nur eine Dimension dessen, wie Studierende das Werkzeug konzeptualisieren.
+- **Breite, aber flache mentale Modelle.** Aus 64 nutzbaren Concept Maps, gezeichnet von 86 [[undergraduate-education|Studierenden]] in einem verpflichtenden Technologieethik-Kurs, gingen fünf Kategorien mentaler Modelle hervor: technisch-prozessbasiert, bildungswerkzeugbasiert, transitorisch, folgenbewusst und integriert ([[student-mental-models-genai|Ganguly, 2026]]). Jede Map zeigte deklaratives Wissen, 25 zeigten prozedurales, 17 konditionales, und nur 9 integrierten alle drei. Technische und sozial-regulatorische Cluster lagen weit auseinander, was die Autoren als [[ai-literacy|KI-Kompetenz]]- und [[ethics|ethisches]] Bewusstsein lesen, die sich getrennt entwickeln; integritätszentrierte Leitlinien, so argumentieren sie, adressieren nur eine Dimension dessen, wie Studierende das Werkzeug konzeptualisieren.
 - **Regeln bekannt, Konformität unsicher.** Eine Befragung von 151 Studierenden in Wirtschaftsinformationssystemen und E-Government-Programmen fand die meisten Studierenden in aktiver GenAI-Nutzung, aber über die Hälfte unsicher, ob ihre Nutzung institutioneller [[regulation|Regulierung]] entsprach, mit nur schwachen bis mäßigen Zusammenhängen zwischen regulatorischem Bewusstsein und tatsächlichem Verhalten, und Verlassen auf meist privat zugängliche Werkzeuge statt institutionelle ([[student-regulatory-awareness-genai|Bischof, 2026]]). Die Regeln zu kennen sagte nicht stark vorher, was Studierende taten.
 
 ## Institutionelle Politik und die Governance-Lücke

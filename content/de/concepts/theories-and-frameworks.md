@@ -1,7 +1,7 @@
 ---
 title: Theorien und Rahmenwerke
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -77,7 +77,7 @@ Diese erklären Mechanismen: sie benennen die Teile, die die Arbeit tun, und sag
 - **[[tpack|TPACK]]** — das Lehrkraftwissen, das Technologie, Pädagogik und Inhalt verschmilzt; das Standardrahmenwerk für lehrkraftseitige KI-Studien.
 - **[[bloom-taxonomy|Blooms Taxonomie]]** — das geteilte Vokabular für die kognitive Anforderung von Aufgaben, das sowohl zum Kodieren von Items als auch zu ihrer Sequenzierung genutzt wird; in der KI in der Bildung ist es ebenso sehr ein Messproblem geworden wie ein Designproblem.
 - **[[technology-acceptance-model|Adoptionsmodelle]]** — Absicht als Funktion von wahrgenommener Nützlichkeit und Nutzungsleichtigkeit. Weit genug genutzt, dass das Vertrauen des Felds auf Absicht statt auf Verhalten eine stehende Kritik ist. [[theory-of-planned-behavior|Die Theorie des geplanten Verhaltens]] ist die andere Hälfte dieser Familie: Sie behält die soziale Erwartung, die Adoptionsmodelle fallen lassen, und erklärt Intentions-Verhaltens-Lücken, die wahrgenommene Nützlichkeit allein nicht erklären kann.
-- **Expectation-confirmation model (ECM)** — Zufriedenheit als Bestätigung vorheriger Erwartungen, mit Weiternutzung statt erstmaliger Adoption als Ergebnisgröße. In einem einsemestrigen Pilotprojekt zu Methoden der Soziologie mit 24 Bachelorstudierenden bewerteten 87% Copilot als gut oder ausgezeichnet und 91% würden ihn weiterempfehlen, aber nur 57% beabsichtigten, ihn weiterzunutzen ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Die Lücke ist genau der Punkt des Modells: Auch zufriedene Nutzende können sich gegen eine Rückkehr entscheiden, Zufriedenheit und Weiternutzung brauchen also getrennte Messungen.
+- **Expectation-confirmation model (ECM)** — Zufriedenheit als Bestätigung vorheriger Erwartungen, mit Weiternutzung statt erstmaliger Adoption als Ergebnisgröße. In einem einsemestrigen Pilotprojekt zu Methoden der Soziologie mit 24 [[undergraduate-education|Bachelorstudierenden]] bewerteten 87% Copilot als gut oder ausgezeichnet und 91% würden ihn weiterempfehlen, aber nur 57% beabsichtigten, ihn weiterzunutzen ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Die Lücke ist genau der Punkt des Modells: Auch zufriedene Nutzende können sich gegen eine Rückkehr entscheiden, Zufriedenheit und Weiternutzung brauchen also getrennte Messungen.
 - **[[icap-framework|ICAP]]** — ordnet Engagement als passiv, aktiv, konstruktiv, interaktiv; nützlich, um zu fragen, welchen Modus eine [[student-ai-interaction|KI-Interaktion]] tatsächlich ermöglicht.
 - **[[samr-model|SAMR]]** — Substitution bis Redefinition. Populär als Reifegeschichte, schwach als Messinstrument.
 - **[[universal-design-for-learning|Universal Design for Learning]]**, **[[inclusive-learning|inklusives Lernen]]** und **[[accessibility|Barrierefreiheit]]** — Designrahmen dafür, wer bedient wird, und diejenigen, die am häufigsten in Behinderungs- und [[equity-in-ai-education|Gerechtigkeitsarbeit]] herangezogen werden.

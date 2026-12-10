@@ -2,14 +2,14 @@
 connected_resources: [vibes-diy]
 title: Konstruktivismus
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -121,4 +121,4 @@ Der Konstruktivismus prägt auch, wie KI-Kompetenz selbst gelehrt wird. Wenn Wis
 
 - **„Konstruktivistischen Unterricht erkennt man an den gestellten Fragen."** Ein DeBERTa-Klassifikator **klassifizierte faktische Wissensvermittlungsfragen mit 96,67% Präzision, Facilitator-Fragen jedoch nur mit 78,79%**, und **jedes Modell verwechselte die beiden höherstufigen Rollen**. Das Konstrukt, das am meisten zählt, ist das, mit dem automatisierte Erkennung am schlechtesten umgeht.
 - **„Oberflächenmerkmale einer Stunde offenbaren ihre Pädagogik."** Das Scheitern des Klassifikators ist kein Implementierungsdetail. Facilitator- und konstruktivistische Rollen sind gerade deshalb die schwierigen Fälle, weil sie dadurch definiert sind, was die Lehrkraft mit dem Denken der Lernenden tut, und diese Relation ist aus dem Fragetext allein nicht rekonstruierbar.
-- **„Konstruktivismus heißt, dass die Lehrkraft nicht erklärt."** Die Theorie verortet Lernen in der Konstruktion der Lernenden aus Erfahrung, was mit direkter Instruktion vereinbar ist. Sie als Verbot des Erklärens zu behandeln verliest sowohl die Theorie als auch die Evidenz zu ausgearbeiteten Beispielen.
+- **„Konstruktivismus heißt, dass die Lehrkraft nicht erklärt."** Die Theorie verortet Lernen in der Konstruktion der Lernenden aus Erfahrung, was mit direkter Instruktion vereinbar ist. Sie als Verbot des Erklärens zu behandeln verliest sowohl die Theorie als auch die Evidenz zu [[worked-examples|ausgearbeiteten Beispielen]].

@@ -1,7 +1,7 @@
 ---
 title: Ethik
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,7 +9,7 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -74,7 +74,7 @@ Ethische KI-Nutzung ist nicht nur eine Frage von Prinzipien, sondern dessen, wie
 
 **Ethik ist zentral für das Feld, aber selten ein Ergebnis.** Über 394 GenAI-Studien im Hochschulbereich hinweg gehörten Ethik und akademische Integrität zu den am seltensten adressierten Ergebnissen, und Governance-Praktiken wurden untererfasst ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]).
 
-- **Normative Rahmen sind nicht austauschbar.** Unter 151 spanischen Studierenden der ersten Semester war moral equity eine notwendige Bedingung für die Absicht, LLMs in der Prüfungsvorbereitung zu nutzen (d = 0.338), aber kein hinreichender Prädiktor, während konsequentialistische (β = 0.350) und deontologische (β = 0.329) Urteile es waren – Studierende wenden mehrere normative Rahmen an ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al. (2026)]]).
+- **Normative Rahmen sind nicht austauschbar.** Unter 151 spanischen [[undergraduate-education|Studierenden der ersten Semester]] war moral equity eine notwendige Bedingung für die Absicht, LLMs in der Prüfungsvorbereitung zu nutzen (d = 0.338), aber kein hinreichender Prädiktor, während konsequentialistische (β = 0.350) und deontologische (β = 0.329) Urteile es waren – Studierende wenden mehrere normative Rahmen an ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al. (2026)]]).
 - **Eine geteilte multidimensionale Struktur.** Die sechs Themen in [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]] – über Datenethik, Algorithmusethik und pädagogische Ethik hinweg – bilden eine verbundene Kausalkette von fundamentalen Prinzipien (Transparenz, Rechenschaftspflicht, Fairness, Autonomie) zu Verhaltensergebnissen, was unterstreicht, dass verantwortungsvolle KI-Nutzung ebenso sehr von klaren institutionellen Roadmaps abhängt wie von individuellem Bewusstsein.
 
 - **Ethische Salienz steigt mit dem Bildungsniveau.** [[licardo-students-ethical-challenges-genai-2026|Licardo und Šindić (2026)]] befragten 1.299 slowenische Studierende über Primar-, Sekundar- und Hochschulbildung hinweg und fanden, dass die wahrgenommene Bedeutung ethischer Herausforderungen durch generative KI monoton mit dem Niveau stieg. Selbst eingeschätzte KI-Kenntnisse und Vertrautheit fügten nichts Nachweisbares hinzu, sodass nicht das Vorwissen, sondern die Niveauachse ethische Sorge ordnete.
@@ -100,7 +100,7 @@ Die zivilgesellschaftliche Rahmung stellt eine andere Frage als Integrität. [[c
 
 Eine wichtige theoretische Verschiebung in der Wissensbasis ist die Kritik universalistischer, prinzipienbasierter „Checklisten“-Ethik zugunsten situierter, ökologischer und transformativer Darstellungen:
 
-- **Situierte KI-Ethik.** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al. (2026)]] verschmelzen Bronfenbrenners ökologische Systemtheorie mit kulturhistorischer [[activity-theory-aied|Aktivitätstheorie]], um KI als nicht-neutrales soziotechnisches Ensemble zu rahmen, dessen ethische Implikationen historisch produziert und lokal ausgehandelt werden. Über sieben nationale Fälle hinweg werden Lehrkräfte als moralische Torwächterinnen und Torwächter der KI-Nutzung positioniert, während ihnen strukturelle, institutionelle und epistemische Unterstützung fehlt – und der Rahmen erweitert [[ai-literacy|KI-Kompetenz]] über technische Fähigkeiten hinaus hin zu kritischer, politischer und ökologischer Handlungsfähigkeit, einschließlich Widerstand gegen Überwachungskapitalismus und Umweltschaden.
+- **Situierte KI-Ethik.** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al. (2026)]] verschmelzen Bronfenbrenners ökologische [[learning-environments-as-systems|Systemtheorie]] mit kulturhistorischer [[activity-theory-aied|Aktivitätstheorie]], um KI als nicht-neutrales soziotechnisches Ensemble zu rahmen, dessen ethische Implikationen historisch produziert und lokal ausgehandelt werden. Über sieben nationale Fälle hinweg werden Lehrkräfte als moralische Torwächterinnen und Torwächter der KI-Nutzung positioniert, während ihnen strukturelle, institutionelle und epistemische Unterstützung fehlt – und der Rahmen erweitert [[ai-literacy|KI-Kompetenz]] über technische Fähigkeiten hinaus hin zu kritischer, politischer und ökologischer Handlungsfähigkeit, einschließlich Widerstand gegen Überwachungskapitalismus und Umweltschaden.
 - **Die Verschiebung hin zu situierter Praxis.** [[ai-ethics-bibliometric-2026|Eine bibliometrische Analyse von 282 Artikeln]] zeigt, dass der KI-Ethik-Diskurs nach 2021 Ethik zunehmend um professionelles Urteilsvermögen, Vertrauen, [[human-ai-collaboration|Mensch-KI-Zusammenarbeit]] und interpretative Praxis herum rahmt statt nur um technische Compliance – mit Bildung als konzeptuell wichtigem Kontext.
 - **Partnerschaftsethik.** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] stützen sich auf die Umweltethikerin Carolyn Merchant, um Partnerschaftsethik vorzuschlagen – gegenseitige Interdependenz, Respekt für Vielfalt, Inklusivität, Rechenschaftspflicht und langfristige Nachhaltigkeit – als dialogbasierte Alternative, und berichten schwedische Umfrage- und Fokusgruppendaten, in denen 31% der Teilnehmenden Ethik unaufgefordert zur Sprache brachten.
 - **Eine kulturhistorische Darstellung von Verantwortung.** Diese Neurahmung verbindet Ethik mit [[learning-theories|Lerntheorien]] und [[teacher-ai-competency|KI-Kompetenz von Lehrkräften]]: verantwortungsvolle KI-Nutzung wird als kontextsensitive, kollektive und transformative Handlungsfähigkeit behandelt statt als individuelle Compliance mit Checklisten. Eine Erhebung von 454 Universitätslehrkräften stützt diese Rahmung: KI-ethisches Wissen vermittelte den Pfad von technischem KI-Wissen zu integrierter Unterrichtskompetenz (β = 0.186) und kanalisierte ihn weiter durch pädagogisches und Fachwissen ([[ethically-mediated-ai-tpack-china-2026|Chen et al. (2026)]]).

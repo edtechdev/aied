@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Sonderpädagogik
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -27,8 +27,10 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -62,6 +64,7 @@ Sonderpädagogik ist eine Domäne, in der KI-Fähigkeit zu Personalisierung und 
 **KI-generierte Interventionsinhalte brauchen Vorgenerierungs-Kontrollen, nicht nur Review.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] fanden, dass Praktikerinnen und Praktiker das co-gestaltete Social-Story-Werkzeug als hoch gebrauchstauglich bewerteten (SUS 86.8), seine Bilder dennoch als generisch westlich und seinen Verhaltenstracker als fehlangepasst an zielverbundene klinische Urteilskraft bezeichneten — Einschränkungen, die sie schon vor der Generierung festgelegt hätten.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] startet bei den Materialien statt bei der Konversation: Ein Vision-Language-Modell liest Fotografien von Shoebox-Tasks — so gestaltet, dass das Ziel in den Objekten sichtbar ist — und verwandelt sie in einen Plan, den ein Nao-Humanoid ausführt oder vorführt, wobei sie Planungsgenauigkeit über sechs Aufgaben berichtet und keine Lernendendaten.
+- **Strategieunterricht überträgt sich auf modellgeschriebene Textpassagen.** Vier Schülerinnen und Schüler mit Behinderungen in der Oberstufe verbesserten sich bei der Identifikation von Themen und der Belegzitation von etwa 28 Prozent auf über 98 Prozent nach SRSD-Unterricht, und die Leistung bei KI-generierten Textpassagen entsprach der bei veröffentlichten ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue und Beach (2026)]]).
 - **Herausforderndes Verhalten ist, wo Tutor-[[benchmark|Benchmarks]] aufhören.** Von 923 fallgegründeten Dialogen aus der Literatur der Sonderpädagogik und Bildungspsychologie erfüllte das beste von 11 Modellen eine dokumentierte Intervention in 55,8 % der offenen Fälle und 43,3 % der Langzeitpläne ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 
 ## Implikationen für Lehrende in der Sonderpädagogik
@@ -74,6 +77,10 @@ Sonderpädagogik ist eine Domäne, in der KI-Fähigkeit zu Personalisierung und 
 - **Gegen epistemische Marginalisierung absichern.** [[genai-minoritized-knowledges-disability|Kritische Perspektiven]] warnen, dass westlich-zentrierte Trainingsdaten behinderten-zentriertes Wissen marginalisieren können –, KI-Inhalte und -Werkzeuge auf epistemische Gerechtigkeit neben [[equity-in-ai-education|Gerechtigkeit]] prüfen.
 
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] wiederholten die KI-Studie zu IEP-Zielen und fanden, dass der mittlere Vorteil einem Within-Participant-Modell nicht standhielt, bei schlechter Übereinstimmung zwischen ChatGPT- und menschlichen Bewertungen, was davor warnt, KI-entworfene Ziele als gleichwertig mit von Menschen geschriebenen zu behandeln.
+
+**Engagement ist das Erste, was ein Agent verändert, und es kann das Einzige sein.** Acht neurodivergente Lernende in einem dänischen Sonderpädagogik-Klassenzimmer nutzten einen generativen Agenten für eine Mathematik-Sitzung, protokollierten In-App-Ereignisse und beantworteten einen zwölfteiligen Fragebogen, ohne Kontrollbedingung und ohne Lernmaß ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca und Khalid, 2026]]). Die Lernenden blieben länger bei der Aufgabe und baten häufiger um Hilfe. Die Designnotiz, die es zu behalten gilt: Für eine heterogene Gruppe ist die Fragilität des Agenten bei Netzwerk- oder Formatfehlern eine Frage der Barrierefreiheit und nicht bloß ein technisches Ärgernis.
+
+**Bringen Sie der KI etwas bei, statt nur Hilfe von ihr zu empfangen.** In einer kleinen Studie außerhalb des Klassenzimmers behandelten zehn junge Erwachsene mit IDD in einem inklusiven postsekundären Programm einen LLM-gestützten Roboter als lehrbaren Partner, passten Anweisungen an und nutzten Umgebungshinweise, wenn er scheiterte ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Die Designimplikation für Übergangs- und Sonderpädagogikprogramme ist, Rollen zu prüfen, die die Handlungsfähigkeit der Lernenden bewahren, und dabei Ergebnisse zu messen, die die Studie nicht erhoben hat.
 
 ## Verbreitete Fehlvorstellungen
 

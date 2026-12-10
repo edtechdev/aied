@@ -1,7 +1,7 @@
 ---
 title: Virtual und Augmented Reality
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -9,7 +9,7 @@ ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ Die Gegenevidenz ist ebenso informativ. In der ersten Metaanalyse KI-basierter I
 Das klarste negative Ergebnis kommt aus einem Atelier-Einsatz statt aus einem Vergleich von Modalitäten. In einem Architektur-Designatelier mit 27 Studierenden sanken Teams, die eine GenAI-plus-Multinutzer-XR-Pipeline nutzten, stärker im Design[[self-efficacy|selbstwirksamkeitsvertrauen]] (β = −1,675) und in der Ergebnis-Erwartung (β = −2,088) als Teams, die den normalen Kursarbeitsablauf bearbeiteten, ohne signifikanten Unterschied in den Experten-Bewertungen ihrer Präsentationen durch ein Gremium ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]). Die Autoren erklären es als phasenabhängige Komplementarität mit echter Reibung — GenAI für das Externalisieren tentativer Ideen, XR für räumliche und Maßstabsbewertung — neben Kontroll-, Dimensions-Treue-, geteilte-Aufmerksamkeit- und Bewegungskomfort-Problemen, eine Erinnerung, dass immersives Werkzeug Interaktionskosten ebenso ergänzt wie Fähigkeit.
 
 **Die Literatur ist jung und verstreut.** Eine bibliometrische Kartierung der KI-gestützten VR-STEM-Bildung fand 241 Publikationen in Dimensions zwischen 2005 und 2025, doch 84,6 % von ihnen erschienen 2023–2025, wobei der Wachstumsknick 2023 lag und nicht bei der Pandemie ([[ajimotokan-ai-vr-stem-bibliometric-2026|Ajimotokan et al., 2026]]). Die Zitationsleistung war stark: 92 von 127 Publikationen mit feldnormalisierten Werten lagen auf oder über dem globalen Durchschnitt. Die soziale Struktur des Feldes war jedoch dünn: 774 von 789 Autoren waren nur einer einzigen Publikation zugeordnet, und 185 von 209 Publikationsorganen erschienen nur einmal. Für Leser, die die obigen Effektstudien abwägen, ist diese Struktur der Vorbehalt: Der Großteil der Evidenz ist neu, und nur wenige Forschungsgruppen haben ein dauerhaftes Forschungsprogramm aufgebaut.
+
+**Die organisierende Variable ist die Umsetzung im Unterricht, nicht die Modalität.** Ein systematisches Review von 72 Studien zu KI-gestützter AR/VR in der Hochschulbildung ([[ai-enhanced-ar-vr-learning-higher-ed-review-2026|Gil und Santiago, 2026]]) fand Effekte, die sich auf kurzfristige, selbstberichtete Ergebnisse konzentrierten, mit günstigen Erfahrungen, aber ohne messbaren Unterschied zwischen den Bedingungen in mehreren Studien; Bereitschaft zeigte sich in Aufgabendesign und Facilitierung, nicht vorhergesagt durch Einstellungen.
 
 ## Treue, Präsenz und die Authentizitätslücke
 

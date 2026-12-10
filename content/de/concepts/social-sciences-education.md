@@ -1,7 +1,7 @@
 ---
 title: "Sozialwissenschaftliche Bildung"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ Die ehrliche Lesart ist, dass dieser Cluster mehr darüber weiß, wie KI in sein
 
 ## Wo der Cluster dünn ist
 
-**Psychologie: häufiger befragt als beforscht.** Die Disziplin hat inzwischen eine eigene Seite, [[psychology-education|Psychologieausbildung]], weil sie mehr Evidenz auf Kursebene trägt als der Rest des Clusters zusammen. Was folgt, ist die Zusammenfassung auf Clusterebene und der Grund, warum sie existiert. Die meiste psychologische Evidenz stammt aus Studien, die Psychologiestudierende als bequem verfügbare Teilnehmende rekrutieren, statt das Psychologiecurriculum zu untersuchen. Vier Ausnahmen blicken auf den Kurs selbst. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond und Nicholls]] ersetzten in einer Psychologie-„Media Assignment“ im zweiten Studienjahr das Peer-Assessment durch ChatGPT — in einer Aufgabe, die einen publizierten Artikel in eine Pressemitteilung und ein Video verwandelt. [[ai-tutor-statistical-programming-adoption-2026|Préau und Kollegen]] setzten „R-Tutor“ über einen semesterlangen R-Programmierkurs für Psychologie-Studierende im Bachelor in Tübingen ein, präregistriert und longitudinal.
+**Psychologie: häufiger befragt als beforscht.** Die Disziplin hat inzwischen eine eigene Seite, [[psychology-education|Psychologieausbildung]], weil sie mehr Evidenz auf Kursebene trägt als der Rest des Clusters zusammen. Was folgt, ist die Zusammenfassung auf Clusterebene und der Grund, warum sie existiert. Die meiste psychologische Evidenz stammt aus Studien, die Psychologiestudierende als bequem verfügbare Teilnehmende rekrutieren, statt das Psychologiecurriculum zu untersuchen. Vier Ausnahmen blicken auf den Kurs selbst. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond und Nicholls]] ersetzten in einer Psychologie-„Media Assignment“ im zweiten Studienjahr das Peer-Assessment durch ChatGPT — in einer Aufgabe, die einen publizierten Artikel in eine Pressemitteilung und ein Video verwandelt. [[ai-tutor-statistical-programming-adoption-2026|Préau und Kollegen]] setzten „R-Tutor“ über einen semesterlangen R-Programmierkurs für [[undergraduate-education|Psychologie-Studierende]] im Bachelor in Tübingen ein, präregistriert und longitudinal.
 
 Zwei weitere prüfen, was Psychologiestudierende wissen und wie sie urteilen. [[mental-health-literacy-students-llms-2026|Richter und Kollegen]] legten 150 Psychologiestudierenden 30 Aussagen zur psychischen Gesundheit vor und vier LLMs mit je 80 Durchläufen. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed und Kollegen]] testeten anhand von sechs Vignetten bei 531 Bachelorstudierenden, ob KI-Kompetenz angewandtes ethisches Urteilen vorhersagt.
 

@@ -1,7 +1,7 @@
 ---
 title: Lerntransfer
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-11-29T15:39:17-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,7 +9,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,10 @@ Das richtet sich an der Forschung zu [[intelligent-tutoring|KI-Tutoring]] aus, d
 4. **Fähigkeitsbehebung:** Können explizite „KI-aus“-Übungssitzungen Werkzeugabhängigkeit umkehren?
 
 Die Frage der Zeitskala hat inzwischen eine Formalisierung. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nennt das Intervall nach dem Rückzug kognitives Auswaschen (cognitive washout) und gibt ihm vier mögliche Verläufe: elastischer Rückprall, teilweises Plateau, latentes Gerüst und Übererholung. Die Umkehrbarkeit, argumentiert die Arbeit, entscheidet über die Schwere, und sie schlägt ein vorregistrierbares drearmiges Protokoll über zweiundzwanzig Wochen vor, um sie zu messen. Die oben genannten Studien prüften Transfer Stunden nach Ende der Unterstützung, sodass die Wochen danach der Teil der ersten offenen Frage dieser Seite sind, der wirklich ungemessen bleibt.
+
+Die Lücke ist auch nicht auf die obigen Studien beschränkt. Ein Review von 41 ESL/EFL-Studien zu GenAI-assistiertem akademischem Schreiben fand genau eine Studie, Tekir, die verzögerte Nachtests nutzte, um zu prüfen, ob reflexive Gewinne anhielten, und keine, die belegt, dass Gewinne den Rückzug des Werkzeugs überdauern. Keine andere eingeschlossene Studie kehrt zu denselben Schreibenden zurück, sobald das Modell weg ist, sodass das Intervall nach dem Rückzug in dieser Domäne nicht dünn gemessen, sondern ungemessen ist ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo und Ithindi, 2026]]).
+
+Transfer über Sprachen hinweg ist die dünnste Form im Datensatz. In einer fünfzehnwöchigen [[english-education|EAP]]-Studie in Saudi-Arabien stützte sich die Behauptung, Argumentationsstrategien würden ins Arabische übertragen, auf 18 selbstberichtete Segmente unter 330 kodierten Reflexionen, und es wurde keine Argumentationsaufgabe in der Erstsprache durchgeführt, um dies zu prüfen; dieselben Protokolle, die die Evidenz lieferten, lieferten auch die Anweisung, zu reflektieren. Selbstberichteter Transfer ist eine Aussage darüber, was Lernende glauben getan zu haben, und er kann Generalisierung nicht davon unterscheiden, dass eine lernende Person gerade lernt, was eine Reflexion enthalten sollte ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ### Verbindungen zu verwandten Konzepten
 

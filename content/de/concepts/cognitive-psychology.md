@@ -1,13 +1,13 @@
 ---
 title: Kognitionspsychologie
 created: "2026-08-27T10:52:12-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -19,9 +19,11 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -63,6 +65,16 @@ Die Cognitive Load Theory (CLT) ist das am weitesten angewandte kognitivistische
 Last folgte darauf, wie Anstrengung organisiert war, nicht darauf, wie viel aufgewendet wurde: Unter 67 Lehramtsstudierenden, die mit GenAI Unterrichtspläne entwarfen, unterschied sich die qualitätvollere Gruppe nicht im berichteten Aufwand (2,85 vs. 3,26), berichtete aber eine geringere mentale Anforderung (3,09 vs. 4,03) und weniger Frustration (2,12 vs. 3,82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 
 Mayers Cognitive Theory of Multimedia Learning (CTML) wendet dieselben Arbeitsgedächtnisannahmen auf die Materialien selbst an, und ihre Empfehlungen sind ungewöhnlich konkret: Lernende profitieren stärker von Wörtern und Bildern zusammen als von Wörtern allein, wenn irrelevantes Material ausgeschlossen wird, wenn eine Lektion segmentiert und im Tempo der Nutzenden dargeboten wird statt als eine durchgehende Einheit, wenn korrespondierende Wörter und Bilder nahe beieinander und gleichzeitig erscheinen, und wenn Erzählung konversationell und in einer freundlichen menschlichen Stimme erfolgt statt förmlich oder maschinell erzeugt.
+
+### Aufmerksamkeit: ständig gemessen, selten definiert
+
+Der Kognitivismus zählte die Aufmerksamkeit zu seinen Kernprozessen und ließ den Begriff dann unscharf, und die Literatur zu KI in der Bildung hat die Unschärfe mitgetragen. In den hier versammelten Studien benennt er drei verschiedene Dinge: wohin der Blick fällt, ob der Geist bei der Aufgabe bleibt, und wie viel Kontrollaufwand die Aufgabe abruft. Jedes hat sein eigenes Maß, und ihre Vermischung ist der Grund, warum Genauigkeitskennzahlen schlecht zwischen Arbeiten übertragbar sind.
+
+Die Erkennung von Gedankenwandern zeigt den Preis dieser Unschärfe. Bodonhelyi und Kolleginnen und Kollegen überprüften 60 Studien und ließen dann 14 Datensätze unter einem einzigen personenunabhängigen Protokoll erneut laufen: Die mittlere AUC fiel von den berichteten 87,6% auf 59,1%, sobald das Modell an ungesehenen Lernenden getestet wurde ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Jede Modalität blieb über dem Zufall, und keine übertraf ihn deutlich — das ist der ehrliche Stand der Technik für die [[sensor-and-gaze-analytics|Messung von Aufmerksamkeit]] in Klassenzimmern.
+
+Aufmerksamkeit ist zudem ein Ergebnis, dessen Verschlechterung der KI-Nutzung angelastet wird, und die Evidenz teilt sich nach Mechanismus. Unter 530 Studierenden waren die Strategien, die mit geringerer digitaler Ablenkung einhergingen, selbstregulative — Zielsetzung, Strukturierung der Umgebung, Zeitmanagement —, nicht Willenskraft ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]]). Dreizehn sechs- bis siebenjährige Kinder und sechzehn Erwachsene führten dasselbe fünfminütige Gespräch mit ChatGPT in einem Scanner; Erwachsene zeigten stärkere Konnektivität innerhalb des frontoparietalen (F(1,27) = 8,77, P = 0,006) und des Salienznetzwerks (F(1,27) = 5,65, P = 0,025), die Kinder nicht ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]). Das ist ein kleiner Entwicklungsunterschied in einer Aufgabe, kein Urteil über Aufmerksamkeitsspannen.
+
+Für die Praxis zählt die Unterscheidung: Ein Werkzeug, das „Aufmerksamkeit“ berichtet, berichtet meist Blickverhalten oder einen Off-Task-Klassifikator, und keines von beiden rechtfertigt die Behauptung, die lernende Person sei engagiert oder lerne. Zur Ergebnisseite siehe [[student-engagement|Engagement von Studierenden]].
 
 ### Kognitivismus vs. Behaviorismus und Konstruktivismus
 

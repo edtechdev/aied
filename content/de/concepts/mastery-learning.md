@@ -6,9 +6,9 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ Schließlich warnt die Evidenz davor anzunehmen, KI-erzeugte Unterstützung sei 
 
 - **Mastery Learning mit geteilter Kontrolle ist nur so effizient wie die Aufgabenauswahlstrategie der lernenden Person.** Eine Simulationsstudie (1.000 [[simulating-students|simulierte Lernende]] pro Lauf, AFM- und BKT-Parameter gefittet an echte MathTutor- und DataShop-Logs) verglich neun Aufgabenauswahlstrategien. Die Effizienz variiert um eine Größenordnung: Die risikoaverse Strategie „Minimize Worst Case Loss" — die Fähigkeit zu wählen, deren Verlust im schlechtesten Fall am kleinsten ist — produziert 30.28x Überübung beim Gleichungslösen (28.93x bei der Graphinterpretation), gegenüber 1.73 +/- 0.38 im Schnitt bei den anderen Strategien. Gezielte Systemrandbedingungen retten sie chirurgisch: Aufgabenauswahl-Randbedingungen senken die Überübung auf 12.88/14.46x, und ein Problemauswahl-Bias „Prefer Harder" senkt sie auf 1.98x (Cohens d = 1.86) —, während bereits effiziente Strategien unberührt bleiben. Die Designimplikation: Randbedingungen sollten strategiebewusst sein und pathologische Selbstregulierende schützen, ohne gute zu belasten, und simulations-zuerst-Umgestaltung vermeidet es, Studierende 30x Überübung auszusetzen, um die Lösung zu entdecken. ([[simulating-learner-task-selection|Noh, 2026]])
 
-Standards-based grading ist das Assessment-Gegenstück zu Mastery Learning, und [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]] zählen es zu fünf innovativen Praktiken, die an „assessment for learning“ ausgerichtet sind und die Lehrende in der Hochschulbildung übernehmen könnten — doch sie finden es im Diskurs zur Managementbildung praktisch abwesend. Sie führen das auf normative Barrieren zurück: normbezogenes „grading on a curve“, externe Signalisierung (Rankings, Praktika, Akkreditierung) und die instrumentelle Haltung der Studierenden widerstehen alle mastery-orientierten, notenfreien Ansätzen. Ihre Empfehlung ist inkrementelles Experimentieren — etwa die Einführung standardsbasierter [[rubrics|Rubriken]] für eine einzelne Aufgabe vor der Skalierung —, gestützt auf Koordination auf Programmebene und dokumentierte Belege aus Scholarship of [[teacher-role|Teaching]] und Learning.
+Standards-based grading ist das Assessment-Gegenstück zu Mastery Learning, und [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]] zählen es zu fünf innovativen Praktiken, die an „assessment for learning“ ausgerichtet sind und die Lehrende in der Hochschulbildung übernehmen könnten — doch sie finden es im Diskurs zur Managementbildung praktisch abwesend. Sie führen das auf normative Barrieren zurück: normbezogenes „grading on a curve“, externe Signalisierung (Rankings, Praktika, Akkreditierung) und die instrumentelle [[mindset|Haltung]] der Studierenden widerstehen alle mastery-orientierten, notenfreien Ansätzen. Ihre Empfehlung ist inkrementelles Experimentieren — etwa die Einführung standardsbasierter [[rubrics|Rubriken]] für eine einzelne Aufgabe vor der Skalierung —, gestützt auf Koordination auf Programmebene und dokumentierte Belege aus Scholarship of [[teacher-role|Teaching]] und Learning.
 
 ## Verbreitete Fehlvorstellungen
 

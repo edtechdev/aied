@@ -6,7 +6,7 @@ type: resource
 summary: "Eine kostenlose, prozessbasierte Alternative zur KI-Erkennung: Sie erfasst, wie ein Text entstanden ist, und macht daraus einen Bericht für ein Gespräch über das Lernen statt ein Urteil."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 

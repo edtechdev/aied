@@ -1,7 +1,7 @@
 ---
 title: ICAP-Rahmen
 created: "2026-08-14T04:33:38-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
@@ -9,7 +9,7 @@ pedagogy: [active-learning, cognitive-psychology, collaborative-learning, learni
 technology: [educational-nlp, learning-analytics]
 confidence: high
 translation_of: concepts/icap-framework
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,8 @@ Obwohl ICAP eine Hierarchie beschreibt, ist die folgenreichste Verschiebung für
 
 Der Teil „stärkste Zuwächse“ dieser Behauptung ist eine Inferenz aus dem Rahmenwerk statt ein Vergleich, den der Review durchgeführt hat. Der dahinterstehende Review über neun Studien (2015–2023) zählt, wie viele Interventionen jeden Modus *enthielten* (9 passiv, 5 aktiv, 7 konstruktiv, 8 interaktiv), berichtet keine Effektstärke nach Modus und merkt an, dass keine eingeschlossene Studie auf einem einzigen Modus beruhte, sodass nichts darin den Aktiv→Konstruktiv-Sprung isoliert ([[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]). Die Ordnung ist Chis; was der Review hinzufügt, ist, dass Praktiker Modi kombinieren, statt einen zu wählen.
 
+Eine 24-wöchige Studie mit 347 IELTS-Kandidatinnen und -Kandidaten auf einer GenAI-Schreibplattform kodierte 2.077 Feedback-Revisions-Episoden und fand eine Schwelle, an der die Hierarchie einen Gradienten vorhersagt. Passiv war der häufigste Modus mit 48,68 % und interaktiv der seltenste mit 4,62 %, doch Profile mit von Lernenden erzeugter Konstruktion wuchsen um 0.107 Bandpunkte pro Woche gegenüber 0.02 bei der passiv-dominierten Referenz, während High Interactive (0.152) und Active-Constructive (0.131) statistisch nicht unterscheidbar waren (Δ = 0.021, Holm-korrigiertes p = .85). Oberhalb von Constructive sagte der Modus kein Wachstum mehr voraus: Was die Profile trennte, war, wer das neue Argument produzierte ([[zhang-genai-feedback-l2-writing-icap-2027|Zhang et al., 2027]]).
+
 ### ICAP als Signal für adaptives Scaffolding in intelligenten Tutoring-Systemen
 
 ICAPs Modi können als *Zielzustände* operationalisiert werden, zwischen denen ein [[intelligent-tutoring|adaptiver Tutor]] wählt, um kognitives Engagement auf Grundlage eines sich entwickelnden [[student-modeling|Lernendenmodells]] zu stützen. In einem Logik-ITS wählten [[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi et al.]] dynamisch zwischen einem *aktiven* „Guided"-Worked-Example-Modus und einem *konstruktiven* „Buggy"-Beispiel-Modus. Im Vergleich von Bayesian Knowledge Tracing (BKT) gegenüber Deep [[reinforcement-learning|Reinforcement Learning]] (DRL) und einer nicht-adaptiven Baseline über 113 Studierende verbesserten beide adaptiven Policies die Posttest-Leistung – aber auf unterschiedene Weise: BKT gab die größten Zuwächse bei Studierenden mit geringem Vorwissen (half ihnen aufzuholen), während DRL die höchsten Posttest-Punktzahlen unter Studierenden mit hohem Vorwissen produzierte. Das ist eine konkrete Demonstration, dass wirksames *Personalisieren* des ICAP-Modus eines intelligenten Tutors davon abhängt, das aktuelle Wissen der lernenden Person zu modellieren – und dass kein einzelner Modus und keine einzelne adaptive Methode zu jeder lernenden Person passt. Es verbindet die ICAP-Hierarchie direkt mit Design für [[adaptive-learning|adaptives Lernen]] und [[knowledge-tracing|Knowledge Tracing]].
@@ -86,6 +88,12 @@ ICAPs Modi können als *Zielzustände* operationalisiert werden, zwischen denen 
 ### ICAP verankert Assessment reflexiver GenAI-Interaktion
 
 ICAPs Betonung generativen, prozessbezogenen Engagements wurde von Assessmentrahmen übernommen, die bewerten, *wie* Studierende mit generativer KI lernen. [[assessing-student-drive-framework-2025|Das DRIVE-Framework]] richtet sein Kernkonstrukt – tiefe reflexive Interaktion mit GenAI-Ausgabe – explizit an der Art generativen Engagements aus, die ICAP als zu tieferem Lernen führend identifiziert, und nutzt es, um oberflächlichen Konsum von mühsamer, reflexiver Überarbeitung KI-generierter Inhalte zu unterscheiden. Das positioniert ICAP als theoretischen Anker für die Gestaltung und Messung bedeutsamer [[generative-ai|GenAI]]-Lerninteraktionen statt bloßer Nutzungsverfolgung.
+
+### ICAP als geordnetes Menü didaktischer Optionen
+
+ICAP kann auch die *Instruktion* ordnen statt die Lernaktivität. In einem semesterlangen randomisierten Versuch in einem Erstsemester-Programmierkurs wurden vier Ansätze zum Lehren lernorientierten GenAI-Promptings auf aufsteigenden ICAP-Stufen aufgebaut: eine passive Zwei-Satz-Erinnerung, passive Szenarioleseaufgaben mit [[worked-examples|durchgerechneten Beispielen]], aktive Auswahl jeder Prompt-Komponente aus drei Optionen und konstruktives Auswählen-dann-Schreiben mit automatisiertem Feedback. Die 1.024 Studierenden, die darauf verteilt wurden, zeigten unmittelbare Zuwächse in der Prompt-Qualität, die mit dem gestalteten Niveau monoton anstiegen, von 8 Prozentpunkten nach der Erinnerung auf 39, 45 und 51. Dieselbe Ordnung hielt bei einem Posttest am Semesterende sechs Wochen später (6, 15, 17 und 24 Punkte) ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Die Bedingungen 3 und 4 unterschieden sich nicht, der konstruktive Schritt kaufte also Dauerhaftigkeit statt eines größeren unmittelbaren Zuwachses.
+
+Die Autorinnen und Autoren sind mit der Inferenz vorsichtig, und diese Vorsicht ist der nützliche Teil. Die Bedingungen unterschieden sich auch in der Dauer, von einem Median von 0.89 bis 36.92 Minuten, und darin, wie viel des sechsteiligen Rahmenwerks die Studierenden sahen; eine Kontrolle für die Zeit auf der Aufgabe ließ die Unterschiede im Wesentlichen unverändert, und die Zeit sagte die verzögerten Zuwächse nicht voraus, aber es wurde kein direkter Manipulationscheck erhoben. Die vier Bedingungen sind daher am besten als vollständige didaktische Optionen zu realistischen Kosten zu lesen — die Wahl, vor der eine Lehrperson tatsächlich steht — statt als vier isolierte Stufen einer psychologischen Variable. Das ist eine engere Behauptung als ICAPs Ordnungshypothese und eine brauchbarere.
 
 ## Implikationen für Design und Forschung
 

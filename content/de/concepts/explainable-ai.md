@@ -1,7 +1,7 @@
 ---
 title: Erklärbare KI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -105,6 +105,8 @@ Kainth (2026) argumentiert, dass sich, ob eine Entscheidung anfechtbar ist, ents
 **Was ein Modell angibt, genutzt zu haben, hängt ebenso von der Familie wie von den Daten ab.** Über sieben Modelle auf einer Kohorte fand [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar et al. (2026)]], dass symbolische Ansätze sich auf kognitive und [[motivation|motivationale]] Faktoren stützten, subsymbolische Modelle auf kognitive Aspekte, gelerntes Wissen und Geschlecht, und beide metakognitive Faktoren weitgehend übersahen, während das neuronalsymbolische Modell ein integrierteres Set nutzte. Dieselben Studierenden und dieselben Indikatoren erzeugten unterschiedliche Darstellungen dessen, was zählte, sodass die Übereinstimmung mit [[learning-theories|Lerntheorie]] zu einer Behauptung über Zuschreibungen statt über Genauigkeit wird.
 
 Die Metriken, mit denen Erklärungsqualität bescheinigt wird, messen nicht die Passung. In einer präregistrierten Studie mit 166 Teilnehmenden, die drei Saliency-Methoden verglich (LIME, Grad-CAM, Guided Backpropagation), waren Zufriedenheits- und Vertrauensbewertungen über die Bedingungen hinweg gleich, ein Aufgabenmaß favorisierte Grad-CAM und mathematische Treue-Metriken favorisierten Guided Backpropagation — drei Evidenzfamilien, die auf drei verschiedene Methoden zeigen ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Einige Beziehungen zwischen Metrik und Leistung verliefen in die entgegengesetzte Richtung zu der, die die Metriken eigentlich bescheinigen sollen. Ein Treuewert ist Evidenz über das Modell, nicht darüber, ob eine Nutzerin auf Grundlage der Erklärung handeln kann.
+
+Ein Empfehlungssystem kann Erklärungen tragen und dennoch den Anspruch verfehlen, den sie stützen sollten: Auf den Moodle-Protokollen eines einzelnen Kurses hielten pfadbasierte und kontrafaktische Erklärungen die Ranking-Qualität hoch, während Popularitätsbias auf Katalogebene auch nach Fairness-Training und Diversitäts-Reranking fortbestand, und die kontrafaktische Stabilität hielt nur mäßig ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Die Merkmale hinter einer Empfehlung zu benennen sagt nichts darüber, ob der Pool, aus dem sie stammte, fair war.
 
 ## Erklärbarkeit als Praxis der Verantwortlichkeit lehren
 

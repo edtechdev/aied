@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: Edtech-Plattform
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -80,10 +80,13 @@ Eine seltene Erhebung der von Lehrenden berichteten Plattformwahl stammt aus ein
 - **Offene Plattformen** senken diese Barriere. **OATutor** ist das erste Open-Source-adaptive Tutorsystem, das auf ITS-Prinzipien aufbaut — eine MIT-lizenzierte Codebasis mit einer Creative-Commons-Algebra-Inhaltsbibliothek, [[knowledge-tracing|Knowledge-Tracing]]-Meisterschaftsschätzung und eingebautem A/B-Testen —, die Forschenden erlaubt, das vollständige End-to-End-System abzuzweigen, zu experimentieren und zu veröffentlichen.([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **Transparenz ist vor die Klammer gezogen.** In derselben Prüfung von 48 Plattformrichtlinien waren Datenerhebung und Weitergabe an Dritte vergleichsweise gut offengelegt, während KI-spezifische Offenlegung und Rechenschaftspflicht nachhinkten, und 16 von 48 Plattformen (33%) machten keine sinnvolle KI-Offenlegung trotz sichtbarer KI-Funktionen ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 
+- **Offenheit zeigt sich als Annahme, nicht nur als Forschungserleichterung.** Über 43 Studien zu KI in Lernmanagementsystemen hinweg beherbergte Moodle 44,4% der Implementierungen, was die Autoren seinen REST-APIs und der LTI-Unterstützung zuschreiben; Canvas und Blackboard kamen meist über Enterprise-Analytics-APIs hinein ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]]).
+
 - **Die LMS-API begrenzt, was eine spielintegrierte Plattform prüfen kann.** Ein Hypergamification-Pilot, der eine spielbare Welt aus Blackboard-Inhalten erzeugte, konnte keine Multiple-Choice- oder offenen Fragen darstellen, weil studentengebundene Tokens keine Frageinhalte zurückgaben und kein Endpunkt für das Einstellen von Laufzeitantworten existierte ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
-- **Isolation und Kosten sind Gestaltungsvariablen der Plattform.** VISMATIC paart rootless Container — die, anders als JupyterHub, laterale Bewegung und Host-Kompromittierung verhindern — mit prozessbezogener Telemetrie auf API-Ebene und betreibt 19 Studierende und 1.880 protokollierte Ereignisse auf einem einzigen Raspberry-Pi-5-Knoten, der für 10 bis 20 ausgelegt ist ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).
 
 Eine Plattform kann regeln, wann und wo bewertete Arbeit stattfindet, nicht nur, was sie benotet: saval.app ist von der Gestaltung her auf das Klassenzimmer beschränkt, und die Lehrperson startet während eines festen Tutoriums einen sitzungsspezifischen Quiz-Code. Mit Kopier- und Einfüge-Sperre und nach jeder Sitzung abfragbaren Audit-Trails wird die Integritätsfrage durch den Auslieferungsrahmen beseitigt statt durch einen Detektor beantwortet ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
+
+- **Isolation und Kosten sind Gestaltungsvariablen der Plattform.** VISMATIC paart rootless Container — die, anders als JupyterHub, laterale Bewegung und Host-Kompromittierung verhindern — mit prozessbezogener Telemetrie auf API-Ebene und betreibt 19 Studierende und 1.880 protokollierte Ereignisse auf einem einzigen Raspberry-Pi-5-Knoten, der für 10 bis 20 ausgelegt ist ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).
 
 ### KI-native Plattformen gestalten Online-Bildung neu
 

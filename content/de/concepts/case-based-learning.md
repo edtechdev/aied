@@ -8,9 +8,9 @@ technology: [generative-ai, simulation, intelligent-tutoring]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 translation_of: "concepts/case-based-learning"
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ Die dritte Unterscheidung betrifft die Fallformate. Ein vollständiger narrative
 
 ## Warum Fälle wirken
 
-Fälle sind eine Brücke von abstraktem Wissen zu situiertem Urteil. Sie geben Lernenden einen Kontext, in dem Konzepte Konsequenzen haben, und sie machen [[prior-knowledge|Vorwissen]] sichtbar: Studierende müssen erkennen, was der Fall anbietet, was er offenlässt und welche Prinzipien gelten. In der beruflichen Ausbildung ist genau das der Punkt. Die [[legal-education|juristische Ausbildung]] nutzt Fälle und sokratischen Dialog, um Studierenden beizubringen, Rechtsquellen zu lesen, tragende Entscheidungsgründe zu unterscheiden und aus Präzedenzfällen zu argumentieren. Die betriebswirtschaftliche Ausbildung nutzt Fälle, um Analyse unter Unsicherheit zu üben, oft mit einer Entscheidung, die keine einzige richtige Antwort hat. Die Ausbildung in Gesundheitsberufen nutzt klinische Fälle, um Diagnose, Behandlung und Kommunikation zu proben, bevor reale Patienten einem Risiko ausgesetzt sind.
+Fälle sind eine Brücke von abstraktem Wissen zu situiertem Urteil. Sie geben Lernenden einen Kontext, in dem Konzepte Konsequenzen haben, und sie machen [[prior-knowledge|Vorwissen]] sichtbar: Studierende müssen erkennen, was der Fall anbietet, was er offenlässt und welche Prinzipien gelten. In der beruflichen Ausbildung ist genau das der Punkt. Die [[legal-education|juristische Ausbildung]] nutzt Fälle und sokratischen Dialog, um Studierenden beizubringen, Rechtsquellen zu lesen, tragende Entscheidungsgründe zu unterscheiden und aus Präzedenzfällen zu argumentieren. Die betriebswirtschaftliche Ausbildung nutzt Fälle, um Analyse unter Unsicherheit zu üben, oft mit einer Entscheidung, die keine einzige richtige Antwort hat. Die [[professions-education|Ausbildung in Gesundheitsberufen]] nutzt klinische Fälle, um Diagnose, Behandlung und Kommunikation zu proben, bevor reale Patienten einem Risiko ausgesetzt sind.
 
 Der Mechanismus ist nicht einfach „Beispiele aus der Praxis“. Ein Fall kann realistisch sein und trotzdem sehr wenig lehren, wenn die Diskussion Studierende nie auffordert zu unterscheiden, zu begründen oder zu vergleichen. Die stärkeren Designs nutzen Fälle, um vor der Erklärung einen Problemraum zu schaffen — das ist die Verbindung zu [[productive-failure|Productive Failure]]: Studierende versuchen sich an einem Fall, stoßen an die Grenzen ihres aktuellen Modells und erhalten dann Unterricht, der die Lücke adressiert. Kontrastierende Fälle schärfen dies weiter. Wenn sich zwei Fälle in einem relevanten Merkmal unterscheiden, können Lernende das Merkmal sehen statt der oberflächlichen Geschichte. Die vorliegende Studie eines dreiwöchigen GenAI-Kurses für 78 Lernende aus ethnischen Minderheiten in einem Vorbereitungskurs nutzte Modellierung durch die [[teacher-role|Lehrperson]] mit kontrastierenden Fällen, um Studierende vom effizienten Kopieren zur kritischen Ko-Kreation zu bewegen ([[scaffolding-critical-engagement-genai-minority-students|Wang et al., 2026]]). Das ist ein Fallvergleichsdesign, kein Test fallbasierten Lernens in Jura oder Betriebswirtschaft, aber es zeigt den Mechanismus in einem realen Klassenzimmer.
 

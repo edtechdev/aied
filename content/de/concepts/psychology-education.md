@@ -1,7 +1,7 @@
 ---
 title: "Psychologieausbildung"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -11,7 +11,7 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,9 +24,11 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -48,7 +50,7 @@ Beides zu trennen, ist das gesamte KI-Problem der Disziplin. Was über das Lehre
 
 ## Warum die Psychologie die Literatur dominiert
 
-Drei Bedingungen erklären die Menge. Psychologische Institute betreiben Probandenpools, sodass es fast nichts kostet, einige Hundert Studierende für die Teilnahme an einer Befragung zu rekrutieren. Die Scholarship of Teaching and Learning ist in der Disziplin gut etabliert, was Lehrenden einen Weg eröffnet, Arbeiten auf Lehrveranstaltungsebene zu publizieren, die Medizin und Rechtswissenschaft überwiegend über Akkreditierung kanalisieren. Und die Konstrukte, die das Feld untersucht — Motivation, Selbstwirksamkeit, Feedback, [[critical-thinking|kritisches Denken]] —, sind dieselben Konstrukte, die die KI-Literatur messen will, was die Psychologie zum natürlichen Ort macht, um Instrumente zu entwickeln und zu validieren.
+Drei Bedingungen erklären die Menge. Psychologische Institute betreiben Probandenpools, sodass es fast nichts kostet, einige Hundert [[undergraduate-education|Studierende im Bachelorstudium]] für die Teilnahme an einer Befragung zu rekrutieren. Die Scholarship of Teaching and Learning ist in der Disziplin gut etabliert, was Lehrenden einen Weg eröffnet, Arbeiten auf Lehrveranstaltungsebene zu publizieren, die Medizin und Rechtswissenschaft überwiegend über Akkreditierung kanalisieren. Und die Konstrukte, die das Feld untersucht — Motivation, Selbstwirksamkeit, Feedback, [[critical-thinking|kritisches Denken]] —, sind dieselben Konstrukte, die die KI-Literatur messen will, was die Psychologie zum natürlichen Ort macht, um Instrumente zu entwickeln und zu validieren.
 
 Das Ergebnis ist eine Literatur, in der die Disziplin den Rahmen und nicht den Gegenstand bildet. Eine Befragung von 991 Studierenden an fünf Universitäten, davon 300 mit Psychologie als Hauptfach, sagt Ihnen, wie Studierende im Allgemeinen KI nutzen; sie sagt Ihnen nicht, ob ein Psychologiestudium einen Statistikkurs vorschreiben sollte, in dem das Werkzeug verboten ist. Beide Fragen sind es wert, gestellt zu werden, und für die zweite ist die Unterscheidung da.
 
@@ -69,6 +71,8 @@ In der Klinischen Psychologie tritt KI als berufliche Frage auf, nicht als Lernh
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya und Brown]] nutzten GPT-4o als simulierten Klienten für Auszubildende in der Beratung. Neun Transkripte und eine Fokusgruppe mit vier Personen sind dünne Evidenz, aber das Muster ist spezifisch: Der [[simulation|Simulator]] senkte die Leistungsangst und baute Selbstvertrauen auf, während der Klient zu bereitwillig zustimmte, keine emotionale Nuance trug und kulturell neutral blieb — und damit genau den Widerstand und die Identitätsdynamiken entfernte, die die Beratungsausbildung üben soll.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] modellierte 286 Psychologiestudierende und Psychotherapie-Auszubildende über sechs Domänen hinweg und fand in jeder drei bis vier latente Klassen. Es gibt keine durchschnittlichen Auszubildenden: Skepsis, Lernangst, Arbeitsplatzangst und Risikobedenken bilden eigene Profile, und die Profile unterscheiden sich danach, ob das Werkzeug eine Feedbackhilfe oder ein Behandlungsempfehler ist.
+
+Eine zweite Studie mit simulierten Klienten wechselt von der Angst zur Einschätzung. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez und González-Martín (2026)]] ließen 21 Studierende im Abschlussjahr ein Gespräch mit einem LLM-Patienten führen und das Columbia-Screening bewerten: Das Selbstvertrauen stieg, doch 38,1 % ordneten die Patientin unterhalb der Hochrisikokategorie ein, und die Transkriptkodierung verteilte die Fehler auf nie gestellte Fragen und später zurückgezogene Angaben.
 
 ## Was Psychologiestudierende wissen, glauben und tun
 

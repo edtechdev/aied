@@ -1,7 +1,7 @@
 ---
 title: Video in der Bildung
 created: "2026-09-05T01:05:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning, student-engagement, video-education]
 technology: [adaptive-learning, generative-ai, learning-analytics, llm, multimodal, personalized-learning]
@@ -9,7 +9,7 @@ audience: [instructors, instructional designers]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/video-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -22,8 +22,10 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [online-teaching-and-learning, generative-ai, personalized-learning, adaptive-learning, multimodal, learning-analytics, student-engagement, pedagogical-agent, llm, trust]
-connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026]
+connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026, christensen-reveal-ai-educational-video-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -45,7 +47,7 @@ Video ist ein Eckpfeiler zeitgenössischer Bildung — besonders [[online-teachi
 
 - **KI-generiertes und personalisiertes Unterrichtsvideo.** Ein zentraler Faden fragt, ob Studierende KI-produziertes Video akzeptieren und wie es sich mit von Menschen aufgenommenem Inhalt vergleicht. [[ai-generated-instructional-videos-computing-ed|Studierendenbefragungen in der Informatikbildung]] sondieren Wahrnehmungen und Präferenzen für KI-generiertes Unterrichtsvideo. In einem großen Feldeinsatz fanden [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]], dass Studierende KI-generierte *personalisierte* Videos gegenüber nicht-personalisierten von Menschen aufgenommenen Vorlesungen bevorzugten — eine Präferenz, in der der Personalisierungseffekt den einer menschlichen Präsentatorin beigemessenen Wert überwog. [[ai-video-dual-gatekeeping-2026|Forschung zu zweifachem Gatekeeping]] zeigt, wie Aufsicht durch die Lehrkraft („Gatekeeping“) über zwei Stufen der KI-Videoproduktion pädagogisch stärker verankerte Ausgabe erbringt, was sich mit [[human-in-the-loop-ai|Human-in-the-Loop]]-Design verbindet.
 - **Adaptive und strukturierte Videogenerierung.** [[courseblueprint-adaptive-video-generation|CourseBlueprint]] bietet eine strukturierte Pipeline, die adaptives pädagogisches Video erzeugt, in Kurskorpora verankert, und zeigt, dass explizite pädagogische Struktur — nicht nur [[ai-literacy|KI-Flüssigkeit]] — wirksames KI-Video treibt. [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]] wendet dieselbe Logik auf der Ebene ganzer Vorlesungen an: Aus 31 Graduiertenvorlesungen erzeugte es 209 Videos für Gesundheitswesen, Finanzen, Energie und ein generisches Publikum, und 25 domänenpassende Expertinnen und Experten, die 92 davon bewerteten, platzierten 87% auf oder über der Mitte, formuliert als „die Qualität einer Standard-MOOC-Vorlesung“ (Mittelwert 3.42 von 5), bei etwa \$0.22 API-Kosten pro Minute —, wobei Stimme, Folien-Timing und Layout die wiederkehrenden Defekte waren.
-- **Eine Lernschleife schlägt ein besseres Rendering.** [[pivot-generative-video-tutors-stem-2026|Ma et al. (2026)]] planen jedes Video als Storyboard aus Zielen, Aktivierung von Vorwissen, durchgearbeiteten Beispielen und diagnostischen Sonden, gepaart mit einem Quiz, das die Beispiele des Videos vermeidet, und einer Förderung für jede falsche Option; 96.9% von 32 Lehrenden urteilten, die Schleife sei wirksamer als ein alleinstehendes Video.
+- **Eine Lernschleife schlägt ein besseres Rendering.** [[pivot-generative-video-tutors-stem-2026|Ma et al. (2026)]] planen jedes Video als Storyboard aus Zielen, Aktivierung von Vorwissen, [[worked-examples|durchgearbeiteten Beispielen]] und diagnostischen Sonden, gepaart mit einem Quiz, das die Beispiele des Videos vermeidet, und einer Förderung für jede falsche Option; 96.9% von 32 Lehrenden urteilten, die Schleife sei wirksamer als ein alleinstehendes Video.
 - **Video-Learning-Analytics und Aufmerksamkeit.** Video zu instrumentieren legt offen, wie Lernende sich engagieren. [[engagement-assessment-video|Engagement-Assessment im Video-Lernen]] und [[savvy-student-attention-video-learning|SAVVY]] visualisieren die Aufmerksamkeit von Studierenden während videobasierten Lernens und stützen damit [[learning-analytics|Learning Analytics]], [[self-regulated-learning|Selbstregulation]] und Frühwarnung bei Disengagement. Segmentierungsarbeit (etwa [[adhd-video-segmentation-computing-education|zeitliche Videosegmentierung]]) schneidet Video auf individuelle Unterschiede zu.
 - [[zhou-gaiva-human-ai-video-analysis-2026|Zhou, Kang und Nguyen (2026)]] verbinden in GAIVA eine MLLM-Transkriptionsstufe mit einer rein textbasierten LLM-Kodierungsstufe, um Klassenraumvideo-Analyse auf menschliche Zuverlässigkeit zu bringen. Rollenzuweisungs-Prompts erzeugten die ausgewogensten Transkripte (Genauigkeit M = 3,24, Vollständigkeit M = 3,86), die Doppelkodierung durch Bewertende erreichte ICCs von 0,89 bis 0,99, und die transkriptbasierte Kodierung von GPT-4o traf κ = 0,91 für „Coordinated Collaboration“ — über dem menschlichen κ = 0,83.
 - **Ein neuronales Ablesen der Videoenkodierung.** [[sensor-and-gaze-analytics|EEG]]-Rekonstruktionen der gesehenen Videoframes waren für richtig beantwortete Fragen semantisch ähnlicher (M = 71,43) als für falsch beantwortete (M = 62,30, p < .001), und eine systematische zeitliche Verschiebung — Rekonstruktionen, die früheren Frames ähneln — ließ sich zu einem mit der Leistung verbundenen Dispersionsmaß quantifizieren ([[seeing-cognitive-representations-eeg-reconstruction|Su et al. (2026)]]).
@@ -63,7 +65,8 @@ Eine wiederkehrende Spannung ist, ob der Wert von [[personalized-learning|Person
 
 Wirksames KI-Video zu produzieren erfordert pädagogische Struktur und menschliche Aufsicht und wirft unterscheidbare Anliegen auf: KI-Präsentierende können Unbehagen oder Misstrauen evozieren (das „Uncanny Valley“); generatives Video riskiert faktische Ungenauigkeit, die Lernende womöglich nicht bemerken; Personalisierung zu skalieren erfordert, Attribute der Lernenden zu erheben oder zu erschließen, mit begleitenden [[privacy|Datenschutz]]-, Bias- und [[governance|Governance]]-Anliegen; und eine Untergruppe der Lernenden erhebt aus prinzipiellen Gründen Einspruch gegen KI-generierten Unterricht (Umweltwirkung, Arbeit, Automatisierung, [[academic-integrity|akademische Integrität]]). Messung ist ebenfalls im Fluss — viel Evidenz ruht auf angegebener Präferenz und empfindenem Wert statt auf objektiven Lernergebnissen, sodass Präferenzdaten neben (oft noch ausstehenden) Ergebnisdaten zu lesen sind.
 
-## Verbreitete Fehlvorstellungen
+Ein Werkzeug für Lehrende kann als eines für Lernende beginnen und sich ändern, weil jemand es testet. [[christensen-reveal-ai-educational-video-2026|Christensen und Kolleginnen und Kollegen]] wollten einen Recommender bauen, der ausgewählte Videos Schülerinnen und Schülern vorführt, und sechs Fokusgruppen mit Pädagoginnen und Pädagogen, ein Beirat und zwei Prototypenrunden verschoben ihn zu einer lehrkraftgesteuerten Suche samt Klassendiskussion. Dieselben Pädagoginnen und Pädagogen stuften die generierten Qualitätswerte des Systems niedriger ein als das Urteil einer Kollegin, was die Einschränkung ist, die jedes Design zur Videoempfehlung erbt: Lehrkräfte, die einen Clip sichten, müssen wissen, warum er zur Stunde passt, und eine Modellbewertung liefert diesen Grund nicht.
+## Implikationen für die Praxis
 
 **Für Lehrende**
 
@@ -82,7 +85,7 @@ Wirksames KI-Video zu produzieren erfordert pädagogische Struktur und menschlic
 - Berichten Sie Präferenz- und Ergebnismaße gemeinsam und sagen Sie klar, wenn eine Studie nur das erste hat.
 - Berichten Sie die zeitliche Abstimmung explizit, da sich eine Fehlabstimmung zwischen Videoinhalt und [[cognitive-psychology|kognitiver Verarbeitung]] in den neuronalen Daten zeigt.
 
-## Implikationen für die Praxis
+## Verbreitete Fehlvorstellungen
 
 **„Die Studierenden bevorzugten das KI-Video, also lehrt es besser."** Präferenz und Lernen sind getrennte Maße, und ein großer Teil dieser Literatur stützt sich auf das erste. In einem großen Online-Kurs (493 Befragte) rangierten Studierende KI-generierte personalisierte Videos über nicht-personalisierten, von Menschen aufgezeichneten Vorlesungen (mittlerer Rang 2,26 gegenüber 2,69), und 88,4 % setzten ein personalisiertes Video auf den ersten Platz — ein klares Präferenzergebnis. Die gleiche Vorsicht gilt: Die Evidenz beruht hier wesentlich auf angegebener Präferenz und wahrgenommenem Wert statt auf objektiven [[learning-gains|Lernergebnissen]], Präferenzdaten müssen also neben Ergebnisdaten gelesen werden, nicht an deren Stelle. Ein Video, das sich besser zugeschnitten anfühlt, lehrt deshalb nicht mehr.
 

@@ -1,7 +1,7 @@
 ---
 title: KI-Avatare und synthetische Lehrkräfte
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -14,7 +14,7 @@ audience: [instructors, instructional designers]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -49,7 +49,7 @@ Diese Seite ist nach Rollen gegliedert: welche Rolle der synthetische Mensch ein
 
 ## Sechs Rollen, die ein synthetischer Mensch einnehmen kann
 
-**Lehrkraft auf dem Bildschirm.** Eine geklonte Präsentationsfigur liefert aufgezeichnetes Video. In einem großen Online-Grundstudienkurs renderten [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] drei domänenzugeschnittene Varianten jedes Themas mit einem HeyGen-Avatar, der von der Lehrkraft geklont und vor Veröffentlichung geprüft wurde, und spielten sie ins LMS ein.
+**Lehrkraft auf dem Bildschirm.** Eine geklonte Präsentationsfigur liefert aufgezeichnetes Video. In einem großen Online-[[undergraduate-education|Grundstudienkurs]] renderten [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] drei domänenzugeschnittene Varianten jedes Themas mit einem HeyGen-Avatar, der von der Lehrkraft geklont und vor Veröffentlichung geprüft wurde, und spielten sie ins LMS ein.
 
 **Tutor oder pädagogischer Agent.** [[elevate-genai-virtual-tutors|ELEVATE]] baut einen 3D-Avatar-Tutor, der vollständig auf lokaler Hardware läuft, mit einer lehrkraftseitigen Ebene, die Persona, Stimme, Haltung und Tempo steuert. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] beschreibt dieselbe Rolle in immersiven Medien: ein Agent, der führt, fragt und erklärt.
 

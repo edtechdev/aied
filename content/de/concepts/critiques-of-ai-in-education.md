@@ -1,7 +1,7 @@
 ---
 title: Kritik an KI in der Bildung
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,11 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [philosophy-of-ai-in-education, critical-pedagogy, limitations-in-aied-research, theory-development-aied, misconceptions, ai-literacy, agency, cognitive-offloading, equity-in-ai-education, digital-divide, institutional-ai-infrastructure, educational-policy-ai, governance, sustainability, teacher-role, educational-development, higher-ed, trust, automation-bias, critical-thinking]
 connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026, komodromos-generative-ai-pedagogical-sustainability-2026, videla-why-education-cannot-be-automated-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, tlili-double-edged-sword-oer-generative-ai-2026, fajardo-ramos-teacher-education-ai-agenda-2026, li-mroziak-reorienting-critical-ai-literacy, ai-literacy-power-knowledge, caeai-ai-companions-learning-over-performance-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, beyond-agent-label-agentic-ai-governance-2026, ma-ai-cal-rct-rural-china-2026]
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -57,6 +61,8 @@ Ein zweites Cluster greift die Vokabeln und nicht die Maschinerie an. Wang und J
 ## Infrastruktur, Transduktion und Fehlaneignung
 
 Ein drittes Cluster verlagert die Aufmerksamkeit vom Werkzeug auf die Infrastruktur um es herum. Watson, Morgner und Brezovec behandeln generative KI als sinnvermittelnde Infrastruktur und benennen ihren Mechanismus als *semantische Transduktion* (semantic transduction): die Umformung einer Bildungsanforderung — eines Prompts, eines Briefings, einer [[rubrics|Rubrik]], einer Prüfungsfrage, eines Genres oder einer Politik — in eine kommunikativ plausible Form ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner und Brezovec, 2026]]). Weil die Transduktion selektiv ist, kann sie einschließen oder ausschließen. Drei Orte kehren wieder: Zugangs- und Fähigkeitskluften, Fehlaneignung durch Vorlagen dafür, wie eine gute Antwort oder eine gute Lernende klingt, und die normative Verschiebung dessen, was als Pädagogik gilt. Die Ausgrenzung ist oft eine Zange und kein Verbot — Institutionen erhöhen die Erwartungen an Tempo, Glätte und idiomatische Flüssigkeit und verschärfen zugleich die Authentizitätsregime.
+
+Die Kritik hat ein materielles Ziel, das die obige Liste auslässt. Gefragt, was in ihren Lernräumen auf dem Spiel stehe, nannten 22 junge Menschen an drei britischen Standorten den Energie- und Datenverbrauch der Systeme, die nicht genehmigte Verwendung kreativer Arbeit im Training und den Verlust von Arbeitsplätzen und kreativen Zukünften. Alle drei behandelten sie als Bildungskosten und nicht als [[sustainability|Externalitäten]], und sie baten um „Transparenz, volles Verständnis dessen, was sie nutzen“. Sie zählten auch die Arbeit mit, die die Werkzeuge hinzufügen: Zeit, um herauszufinden, woher eine Ausgabe stammt und wie man nach dem Gewünschten promptet — gegen das Versprechen von Effizienz gerechnet. Die Ziele sind die Eingaben der Systeme, nicht nur ihre Pädagogik ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 ## Was die Evidenz über die Designlogik sagt
 
@@ -94,7 +100,7 @@ Diese folgen aus den obigen Argumenten, nicht aus den Kritikerinnen und Kritiker
 - **Sie sind überwiegend nicht-empirisch.** Eine Kritik kann schlüssig sein und dennoch falsch liegen, was das tatsächliche Verhalten von Lehrkräften und Lernenden betrifft.
 - **Sie riskieren einen symmetrischen Fehler.** Alle KI-Nutzung als falsches Bewusstsein zu behandeln ist ebenso grob wie alle Adoption als Fortschritt zu behandeln.
 - **Sie werden weitgehend im Globalen Norden geschrieben.** Die Infrastruktur- und Transduktionskritik ist die teilweise Ausnahme, und ihre Evidenzbasis ist ungleichmäßig.
-- **Sie sagen Praktikerinnen und Praktikern nicht, was sie am Montag tun sollen.** Ihr Wert liegt in den Fragen, die sie stellbar machen, nicht in einer Checkliste.
+- **Sie liefern kein Programm.** Was für die Praxis folgt, ist Ihr Urteil vor dem Hintergrund Ihrer eigenen Einrichtung, nicht Schritte, die die Kritikerinnen und Kritiker vorschreiben, oder eine Checkliste, die sie billigen würden.
 
 ## Verbreitete Fehlvorstellungen
 

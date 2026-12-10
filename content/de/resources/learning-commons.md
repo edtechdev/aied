@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Generierte Ausgabe bewerten, bevor Studierende sie sehen.** Die **Evaluatoren** messen Merkmale von [[llm|LLM-Ausgaben]] — Textkomplexität, [[feedback|Feedback]], Ausrichtung an Standards und dauerhafte Kompetenzen — und erscheinen als Python- und TypeScript-SDKs auf npm und PyPI. In der Praxis wirken sie als Regressionsprüfung, wenn sich ein Prompt oder Modell ändert, als Vergleich über Kandidatenmodelle oder als Filter für generierte Items und Erklärungen.
 
-**Einen Ablauf für Lehrkräfte bündeln.** **Agent Skills** bündeln Anweisungen, Referenzen und Leitplanken in einem offenen, modellagnostischen Format: eine Verständnisprüfung, gestufte Differenzierung von Unterrichtsstunden, ein standardkonformer Unterrichtsplan und Unterrichtsvorbereitung. Sie lassen sich in ein Agenten-Framework einsetzen oder als ausgearbeitete Vorlagen dafür lesen, wie viel Struktur ein verlässlicher Klassenraumablauf braucht.
+**Einen Ablauf für Lehrkräfte bündeln.** **Agent Skills** bündeln Anweisungen, Referenzen und [[guardrails|Leitplanken]] in einem offenen, modellagnostischen Format: eine Verständnisprüfung, gestufte Differenzierung von Unterrichtsstunden, ein standardkonformer Unterrichtsplan und Unterrichtsvorbereitung. Sie lassen sich in ein Agenten-Framework einsetzen oder als ausgearbeitete Vorlagen dafür lesen, wie viel Struktur ein verlässlicher Klassenraumablauf braucht.
 
 **Ein Curriculum in ein Lernmanagementsystem bringen.** Curriculum Sync ist der Plattformschritt, der eine Standardlandkarte in etwas verwandelt, das ein Kurs im LMS tatsächlich nutzen kann.
 

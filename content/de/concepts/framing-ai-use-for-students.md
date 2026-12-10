@@ -1,7 +1,7 @@
 ---
 title: Die Einordnung der KI-Nutzung für Studierende
 created: "2026-08-19T08:05:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-18T16:50:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -57,11 +57,13 @@ Die direkteste getestete Einordnungsintervention in der Wissensbasis ist ein sec
 
 ### Erwartungen klar und wiederholt kommunizieren — und rund um Studierende gestalten
 
- Weil Regelbewusstsein allein Verhalten nicht verschiebt, paart wirksame Einordnung klare Erwartungen mit struktureller Verstärkung. Studierende konstruieren ihr eigenes Gefühl davon, was akzeptabel ist, über das, was eine Interviewstudie die „Orte" nennt, an denen KI-Richtlinie interpretiert werden — Absichten des Lehrkörpers, Kursdokumente, Peer-Normen und institutionelle Botschaften gehen oft auseinander und erzeugen Rationalisierungen wie „copying AI text is victimless".([[student-rationalization-ai-writing|Kim, 2026]]) Einordnung muss daher die Lücke zwischen dem, was Lehrende beabsichtigen, und dem, was Studierende schließen, schließen, und den sozialen und emotionalen Kontext anerkennen — Scham und Schuld regulieren, wann und wie Studierende KI-Nutzung sichtbar machen, und treiben Verbergensverhalten und selektive Offenlegung statt ehrliches Engagement.([[shame-guilt-ai-regulation-computing-education|Hamilton, 2026]])
+Weil Regelbewusstsein allein Verhalten nicht verschiebt, paart wirksame Einordnung klare Erwartungen mit struktureller Verstärkung. Studierende konstruieren ihr eigenes Gefühl davon, was akzeptabel ist, über das, was eine Interviewstudie die „Orte" nennt, an denen KI-Richtlinie interpretiert werden — Absichten des Lehrkörpers, Kursdokumente, Peer-Normen und institutionelle Botschaften gehen oft auseinander und erzeugen Rationalisierungen wie „copying AI text is victimless".([[student-rationalization-ai-writing|Kim, 2026]]) Einordnung muss daher die Lücke zwischen dem, was Lehrende beabsichtigen, und dem, was Studierende schließen, schließen, und den sozialen und emotionalen Kontext anerkennen — Scham und Schuld regulieren, wann und wie Studierende KI-Nutzung sichtbar machen, und treiben Verbergensverhalten und selektive Offenlegung statt ehrliches Engagement.([[shame-guilt-ai-regulation-computing-education|Hamilton, 2026]])
 
 ### Das Warum sagen, nicht nur das Was
 
 Der direkteste Einordnungshebel in der Wissensbasis ist, den *Grund* für eine Grenze Aufgabe für Aufgabe zu liefern, formuliert wie eine Ansprache an Studierende („you will…", „we will…"). [[mccorkle-aligned-genai-course-policy-2025|McCorkles (2025)]] Designfall dokumentiert den Mechanismus: nachdem Gespräche in der Sprechstunde offenbarten, dass Studierende, die ein Verbot gelesen hatten, nicht glaubten, es gelte für sie, baute sie die Richtlinie neu auf, sodass jede erlaubte oder unerlaubte Nutzung von GenAI durch das spezifische [[assessment|Assessment]] begründet war, das sie schützt — zum Beispiel ist GenAI-Hilfe bei Lernzielen unerlaubt, weil „I am assessing your ability to compose learning objectives that are specific, measurable, and at an appropriate level" —, und lieferte diese Begründung sowohl im Syllabus als auch als just-in-time-Erinnerungen in den Aufgabenanweisungen. Nach Begründung einzuordnen ist eine [[equity-in-ai-education|Gerechtigkeits]]bewegung ebenso sehr wie eine persuasive: sie setzt weniger geteiltes Hintergrundwissen über Autorschaft, Originalität und Zuschreibung voraus und verwandelt Richtlinie in einen Dialog statt in ein Urteil ([[academic-integrity|akademische Integrität]]).
+
+Studierende behandeln Präzedenzfälle als die Regel. Über sieben Interviews und 331 Freitextkommentare an einer Universität hinweg wurde die bindende Regel als die des Fachbereichs und der einzelnen Lehrkraft beschrieben, wobei [[educational-policy-ai|Hochschulleitlinien]] nur den Hintergrund bildeten, und die Autorinnen und Autoren beschreiben das Verständnis der Teilnehmenden von deren Inhalt als oberflächlich: viele überflogen ihn oder nahmen ihn an, und mehrere verwechselten Regeln für generative KI mit allgemeinen Integritätsregeln. Zur operativen Frage wurde „ist das hier erlaubt“, beantwortet aus dem, was eine Prüferin oder ein Prüfer bereits akzeptiert hatte, und Studierende baten um Fälle statt um Fließtext — „they need examples just so students know. OK. Like what's fair and what's not?“ [[worked-examples|Ausgearbeitete Beispiele]] pro Aufgabe tragen daher die Einordnung ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 ### Angst und Unsicherheit in Bewertungskompetenz umrahmen
 
@@ -69,7 +71,11 @@ Eine [[mixed-methods-research|Mixed-Methods]]-Studie zum akademischen [[writing-
 
 ### Gezielte Botschaften nutzen, um spezifische Verhaltensweisen zu formen
 
-Kleine, gut gestaltete Botschaften können Verhalten verschieben. Eine **Inokulationsbotschaft** (inoculation message) über die Fehlbarkeit von ChatGPT erhöhte die Absichten der Studierenden, KI-gelieferte Information zu verifizieren, und ihr tatsächliches Verifikationsverhalten.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Ebenso erhöhte das einfache Warnen von Studierenden vor KI-Fehlbarkeit [[help-seeking|Hilfesuche]] in einem [[intelligent-tutoring|intomatisierten Tutoring]]-System — ein Rahmen *kalibrierter Vorsicht* statt pauschalen Misstrauens.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Diese verweisen auf ein allgemeines Prinzip: ordnen Sie die Grenzen des Werkzeugs ehrlich ein, und Studierende kalibrieren ihr Verhalten entsprechend, statt entweder überzuvetrauen oder es abzulehnen.
+Kleine, gut gestaltete Botschaften können Verhalten verschieben. Eine **Inokulationsbotschaft** (inoculation message) über die Fehlbarkeit von ChatGPT erhöhte die Absichten der Studierenden, KI-gelieferte Information zu verifizieren, und ihr tatsächliches Verifikationsverhalten.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Ebenso erhöhte das einfache Warnen von Studierenden vor KI-Fehlbarkeit [[help-seeking|Hilfesuche]] in einem [[intelligent-tutoring|intelligenten Tutoring]]-System — ein Rahmen *kalibrierter Vorsicht* statt pauschalen Misstrauens.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Diese verweisen auf ein allgemeines Prinzip: ordnen Sie die Grenzen des Werkzeugs ehrlich ein, und Studierende kalibrieren ihr Verhalten entsprechend, statt entweder überzuvetrauen oder es abzulehnen.
+
+Eine Erinnerung aus zwei Sätzen reicht, um zu ändern, wonach Studierende fragen, und die Änderung überdauert den Kurs. In einer semesterlangen randomisierten Studie mit 1.024 Programmierstudierenden im ersten Studienjahr hob allein die Information, dass GenAI als Tutor und nicht als Antwortquelle dienen soll — ohne Übung, Feedback oder Auffrischungssitzung —, das lernorientierte Prompting sofort um 8 Prozentpunkte und sechs Wochen später in der Abschlussprüfung um 6. Der Zuwachs lag genau in den Komponenten, die die Botschaft benennt: Leitplanken stiegen um 21,7 Punkte und das Tutoring-Protokoll um 22,3, während sich die anderen vier Komponenten kaum bewegten ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
+
+Die Studie begrenzt zugleich die Behauptung. Die sechs Komponenten explizit zu lehren brachte 39 bis 51 Punkte, und keine der vier Bedingungen unterschied sich in den Ergebnissen der Abschlussprüfung, sodass eine Einordnungsbotschaft eine dauerhafte Untergrenze dafür setzt, wie Studierende das Werkzeug abfragen, nicht aber ein Weg zu besseren Leistungen ist. Was sie verändert, ist die voreingestellte Deutung — das Werkzeug als Antwortquelle oder als Tutor —, weshalb auch die kleinste Version der Botschaft noch wirkt.
 
 ### Buy-in und Annahme sichern, nicht nur Zugang
 
@@ -93,6 +99,7 @@ Der Frame bestimmt auch nachgelagert den Marktwert des Abschlusses mit: Bei ~1.7
 - **Nutzen Sie ehrliche, gezielte Botschaften** (z. B. Inokulations- und Fehlbarkeitswarnungen), die kalibrierte Vorsicht aufbauen statt pauschales Vertrauen oder Misstrauen.
 - **Sequenzieren Sie das Werkzeug nach der Lernphase.** Die zentrale praktische Behauptung des Konsensberichts von 30 Expertinnen und Experten ist eine Ordnung: Ideen zuerst ohne GenAI erwerben, dann nutzen, um das Gelernte zu stärken und zu konsolidieren, dann das eigene Denken priorisieren, wenn man diese Ideen in neuen Kontexten anwendet ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Sein Rat an Studierende ist unverblümter: kurzfristige Leistungsgewinne schneiden das Lernen ab, das für langfristigen Erfolg nötig ist.
 - **Verkaufen Sie den Zweck.** Verknüpfen Sie KI-Nutzung mit dauerhaftem Lernen und der [[agency|Handlungsfähigkeit der Lernenden]], und paaren Sie Botschaften mit der Unterstützung, die Absicht in Annahme verwandelt.
+- **Machen Sie die Reihenfolge selbst zur Einordnung.** Die Autorisierung an Schritt 1 eines 16-Schritte-Leitfadens zu setzen, ordnet KI-Nutzung als etwas ein, um das eine studierende Person vor dem Beginn bittet, statt als [[ai-use-disclosure|Offenlegung]] bei der Abgabe, und jede Gelegenheit im selben sechsteiligen Dokument mit ihrem Risiko zu paaren verhindert, dass eine der beiden Listen zur Botschaft wird. Die Reihenfolge wurde aus Verwirrung von Lernenden überarbeitet statt einmal verfasst: Minute Papers, die Unsicherheit darüber berichteten, wie viel Prüfung der Ausgaben erforderlich sei, erzeugten die Schritte zur Verifikation und zu ethischen Erwägungen, und 22 Konferenzteilnehmende, die etwas Schnelles zur Konsultation mitten in der Aufgabe erbaten, erzeugten eine Infografik, die die Schritte 1–8 und 9–16 verdichtet ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
 
 ## Verbreitete Fehlvorstellungen
 

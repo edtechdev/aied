@@ -1,7 +1,7 @@
 ---
 title: AIED-Forschung interpretieren und anwenden
 created: "2026-09-19T05:41:27-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [limitations-in-aied-research]
 research_method: [literature review]
@@ -13,7 +13,7 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -118,6 +118,7 @@ Einfache Übersetzungen, damit Sie eine Studie oder eine Anbieterseite ohne Meth
 - **Automatisiertes Bewerten wird als gelöst behandelt.** Hohe Übereinstimmung mit menschlichen Raterinnen und Ratern ist Reliabilität, nicht Qualität. In einer Bewertungsstudie stimmten menschliche Raterinnen und Rater mit dem Multi-Rater-Konsens bei etwa r = 0.88 überein, deshalb waren automatisierte Punktzahlen nahe r = 0.85 bereits an der eigenen Messdecke der Aufgabe ([[know-when-to-trust-ai-scoring-reliability-2026|Know When to Trust AI Scoring]]).
 - **Die Referenzliste leistet Schwerarbeit.** Dreißig Referenzeinträge mit nachweislich erfundenen bibliografischen Angaben wurden über 14 [[cs-education|Computing-Education]]-Papiere hinweg bestätigt, alle von 2025 und 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]]). Wenn eine Behauptung auf einem Zitat ruht, prüfen Sie das Zitat.
 - **Niemand maß das Verhalten, von dem Ihre Politik abhängt.** Über 493 deduplizierte Einträge und 14 prioritäre Studien hinweg maß keine Studie, ob Verifikation gelang *und* was die lernende Person dann damit tat, beurteilt gegen einen unabhängigen Standard der Ausgabequalität ([[verification-quality-reliance-calibration-genai-2026|Verifikation und Vertrauenskalibrierung]]). Kurspolitiken hängen an genau diesem Verhalten.
+- **Die Behauptung betrifft, wo Aufmerksamkeit liegt, nicht was wirkt.** Der Befund, dass [[language-learning|Sprachlernen]] der am schnellsten wachsende Bereich von KI in der Bildung ist, stammt aus einem Themenmodell über 5.821 Abstracts in einem einzigen Index, nur auf Englisch, 2016–2025, in zehn Themen sortiert. Fragen Sie nach jedem dieser Punkte und danach, wie die Labels zugewiesen wurden, denn die Größe eines Themas zählt Abstracts, die sein Vokabular verwenden. Wo jedes Abstract seinem wahrscheinlichsten Thema zugeordnet wird, kann ein fallender Anteil eine Neuklassifikation bedeuten statt weniger Arbeit, sodass die Trendlinie das Schreiben beschreibt statt das Lernen ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Wenn Sie ein Werkzeug bauen oder kaufen
 

@@ -1,13 +1,13 @@
 ---
 title: Erfahrensorientiertes Lernen
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 - Kolbs Zyklus beschreibt Lernen durch Tun: konkrete Erfahrung, Reflexion, Beobachtung, Konzeptualisierung, dann aktives Experimentieren. Denken Sie an eine Fähigkeit, die Sie wirklich gelernt haben. Folgte sie dieser Schleife —, und hätte eine Vorlesung allein dieselbe Tiefe erzeugen können?
 - Erfahrensorientiertes Lernen ist oft der Standard in KI-, Cybersicherheits- und Robotikbildung, wo Studierende durch Arbeit mit echten Werkzeugen lernen. Was ist das Argument dafür, warum handlungsnahe, angewandte Praxis die Theorie-Praxis-Lücke schließt, die Vorlesungen offen lassen?
-- Einige erfahrungsorientierte Ansätze nutzen jetzt KI-Assistenten in virtuellen Laboren und simulierten Robotern. Wenn die „Erfahrung“ selbst simuliert oder KI-unterstützt ist, ist sie dann noch echt erfahrungsorientiert —, oder verändert das Fehlen realer Konsequenzen, was gelernt wird?
+- Einige erfahrungsorientierte Ansätze nutzen jetzt KI-Assistenten in [[virtual-labs|virtuellen Laboren]] und simulierten Robotern. Wenn die „Erfahrung“ selbst simuliert oder KI-unterstützt ist, ist sie dann noch echt erfahrungsorientiert —, oder verändert das Fehlen realer Konsequenzen, was gelernt wird?
 - Wann haben Sie gesehen, dass „learning by doing“ daran scheiterte, Lernen zu erzeugen? Welche Bedingungen — Reflexion, Feedback, ein echtes Problem —, scheinen nötig, damit Erfahrung tatsächlich lehrt?
 
 ## Einleitung
@@ -59,13 +59,15 @@ Erfahrensorientiertes Lernen ist eng verwandt mit [[active-learning|Aktives Lern
 Ein thematischer Review von 32 begutachteten Studien zu handlungsnahem Lernen in KI-unterstützter [[design-education|Designbildung]]
 ([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu & Zhu, 2026]]) argumentiert, dass KI erfahrensorientiertes Lernen eher reorganisiert als ersetzt, und zieht eine Unterscheidung, die die anderen Quellen der Wissensdatenbank tendenziell einebnen: *Verkörpert Handlungsnah* (Embodied Hands-on), das von körperlicher Handlung, Werkzeugen und Materialien abhängt, und *Kognitiv Handlungsnah* (Cognitive Hands-on), das sich durch fortgesetzte Operation, Urteil und Anpassung KI-generierter Ausgaben entwickelt. Beide durchlaufen denselben Handlung-Feedback-Reflexion-Verfeinerung-Zyklus, doch sie beziehen Feedback aus verschiedenen Quellen — realer materieller Widerstand im ersten Fall, sprachliche und visuelle Ergebnisse im zweiten —, sodass sie nicht als äquivalent oder als Substitute behandelt werden sollten. Die Warnung des Reviews ist, dass Generationseffizienz die explorative Phase komprimieren kann: Mehrere eingeschlossene Studien berichten reduziertes exploratives Skizzieren und schrittweises Versuch-und-Irrtum, sodass mehr durch KI ermöglichte Iterationen nicht größere iterative Tiefe bedeuten müssen, und Studierende die Fehlschlag- und Materialrestriktions-Begegnungen verpassen können, die handlungsnahe Arbeit lehrreich machen. Damit konsistent erhöhte [[prompt-engineering|Prompting]] allein [[creativity|Kreativität]] in der reviewten Arbeit nicht, während mehrstufige Operationen (erzeugen, verändern, auswählen) es taten —, was das Lernen erneut im Urteil der lernenden Person verortet statt in der Generation.
 
+Die Reihenfolge gilt auch dort, wo das Konstrukt Empathie ist: Über drei Arten, sie Masterstudierenden zu vermitteln, erzeugte echtes Rollenspiel mit Rollstühlen und Alterssimulationsanzügen den größten Vorher-nachher-Gewinn, VR folgte, und eine rein dialogische ChatGPT-Persona-Übung kam zuletzt ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński et al. (2026)]]). Die Expositionszeit fiel in derselben Reihenfolge, was die Autoren einräumen, sodass der Vergleich konfundiert bleibt.
+
 Erfahrensorientiertes Lernen verbindet sich mit [[active-learning|Aktives Lernen]], [[project-based-learning|Projektbasiertes Lernen]], [[embodied-learning|Verkörpertes Lernen]], [[simulation]], [[educational-robotics|Roboter in der Bildung]] und der beruflichen Vorbereitung in [[higher-ed|Hochschulbildung]].
 
 Arbeitsintegrierte Erfahrung kann die bindende Bedingung für fortgeschrittene Kompetenz sein: Über 89 geförderte Capstone-Projekte in einem Smart-Manufacturing-Labor war der Fortschritt vom [[career-development-and-readiness|Workforce Readiness]] Level 6 auf 7 an in der Industrie eingebettete Praktika gebunden statt an zusätzliche Kursarbeit ([[workforce-readiness-smart-manufacturing-wrl-2026|Smith et al. (2026)]]).
 
 Über 26 gemeinwesenorientierte Studien hinweg konzentrierte sich KI auf die Vorbereitung (18) und die Handlung (15) und verdünnte sich bei der Evaluation (8) und der Reflexion (3), sodass die späteren, integrativen Phasen des Zyklus die Gestaltungslücke im Service-Learning bleiben ([[yusuf-service-learning-mapping-2026|Yusuf et al., 2026]]).
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Lehrende**
 
@@ -82,12 +84,12 @@ Arbeitsintegrierte Erfahrung kann die bindende Bedingung für fortgeschrittene K
 
 - Prüfen Sie, dass anwendungsorientierte Programme echte Anwendungsarbeit und nicht bloß Labor-Ersatzaufgaben enthalten; der Transferanspruch beruht auf der Authentizität der Begegnung.
 
-## Implikationen für die Praxis
+## Verbreitete Fehlvorstellungen
 
-**„Erfahrungsbasiertes Lernen bedeutet praktisches Tun."** Aktivität ist nur die Oberfläche; der Lernmechanismus ist der Zyklus aus Handeln, Reflektieren, Konzeptualisieren und Erproben. Eine Laborübung ohne strukturierte Reflexion erzeugt Vertrautheit statt konzeptuellen Wandels — weshalb „wir haben einen praktischen Anteil ergänzt" kein Beleg für erfahrungsbasiertes Lernen ist.
+**„Erfahrensorientiertes Lernen bedeutet praktisches Tun."** Aktivität ist nur die Oberfläche; der Lernmechanismus ist der Zyklus aus Handeln, Reflektieren, Konzeptualisieren und Erproben. Eine Laborübung ohne strukturierte Reflexion erzeugt Vertrautheit statt konzeptuellen Wandels — weshalb „wir haben einen praktischen Anteil ergänzt" kein Beleg für erfahrensorientiertes Lernen ist.
 
-**„AI kann die Erfahrung im erfahrungsbasierten Lernen ersetzen."** Sie kann manche Systeme simulieren, aber nicht jene Erfahrung vermitteln, die in Anwendungsbereichen wie AI, Cybersicherheit und Robotik Kompetenz entstehen lässt — dort entwickeln Studierende ihr Können durch die Arbeit mit den realen Werkzeugen und Systemen. Eine simulierte Sicherheitsumgebung lehrt Verfahren; ein funktionierendes System lehrt die Folgen einer Fehlkonfiguration.
+**„KI kann die Erfahrung im erfahrensorientierten Lernen ersetzen."** Sie kann manche Systeme simulieren, aber nicht jene Erfahrung vermitteln, die in Anwendungsbereichen wie KI, Cybersicherheit und Robotik Kompetenz entstehen lässt — dort entwickeln Studierende ihr Können durch die Arbeit mit den realen Werkzeugen und Systemen. Eine simulierte Sicherheitsumgebung lehrt Verfahren; ein funktionierendes System lehrt die Folgen einer Fehlkonfiguration.
 
 **„Mehr [[authentic-assessment|authentische Aufgaben]] sind schlichtweg besser."** Authentizität erhöht den Transferwert und das Bewertungsproblem gleichermaßen: Reale Systeme erzeugen variable, schwer zu bewertende Belege, und je authentischer die Aufgabe, desto weniger ähnelt das Ergebnis einer Punktzahl. Das Design muss beides zusammenhalten, weshalb die Reflexionsstruktur ebenso viel Gewicht trägt wie die Aufgabe selbst.
 
-**„[[intelligent-tutoring|KI-Tutoring]] passt zum erfahrungsbasierten Lernen genauso wie zu Vorlesungsinhalten."** Die Passung ist schwächer, denn ein Tutor kann Erklärungen liefern, nicht aber die Begegnung mit dem System. Sein natürlicher Platz in dieser [[pedagogy|Pädagogik]] liegt in den Phasen der Reflexion und der Begriffsbildung, in denen Lernende das Erlebte einordnen — nicht anstelle des eigenen Handelns. [[gelli-experiential-language-learning-2026|Symonette et al. (2026)]] erzeugen die Begegnung, statt sie vorzugeben: Aus den Zielen der Lernenden baut GELLI zur Laufzeit situative Szenen mit Figuren, Unterstützung und Reflexion auf, und in einer Studie im Within-Subjects-Design mit 40 Japanischlernenden übertraf es von Fachleuten erstellte Videos beim Vokabelabruf (d = 0,45) und beim Selbstvertrauen (d = 0,45), nicht aber beim Sprechen.
+**„[[intelligent-tutoring|KI-Tutoring]] passt zum erfahrensorientierten Lernen genauso wie zu Vorlesungsinhalten."** Die Passung ist schwächer, denn ein Tutor kann Erklärungen liefern, nicht aber die Begegnung mit dem System. Sein natürlicher Platz in dieser [[pedagogy|Pädagogik]] liegt in den Phasen der Reflexion und der Begriffsbildung, in denen Lernende das Erlebte einordnen — nicht anstelle des eigenen Handelns. [[gelli-experiential-language-learning-2026|Symonette et al. (2026)]] erzeugen die Begegnung, statt sie vorzugeben: Aus den Zielen der Lernenden baut GELLI zur Laufzeit situative Szenen mit Figuren, Unterstützung und Reflexion auf, und in einer Studie im Within-Subjects-Design mit 40 Japanischlernenden übertraf es von Fachleuten erstellte Videos beim Vokabelabruf (d = 0,45) und beim Selbstvertrauen (d = 0,45), nicht aber beim Sprechen.

@@ -1,7 +1,7 @@
 ---
 title: Authentisches Assessment
 created: "2026-08-13T19:55:03-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,8 +10,10 @@ assessment: [assessment, assessment-validity, authentic-assessment, formative-as
 level: [higher ed]
 confidence: high
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_podcasts: [photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai]
 translation_of: concepts/authentic-assessment
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -29,7 +31,9 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learner-identity, eportfolio, problem-based-learning, assessment, assessment-validity, formative-assessment, automated-assessment, academic-integrity, ai-detection, self-regulated-learning, metacognition, ai-ed-evaluation, higher-ed, generative-ai, ai-education, feedback, summative-assessment, arts-and-media-education, reflection]
 connected_articles: [ai-ethics-tensions-online-pedagogy-2026, assessing-student-drive-framework-2025, asynchronous-oral-assessment-2026, austin-bloom-taxonomy-generative-ai-2026, authentic-assessments-generative-ai-pilot-2026, authentic-products-authenticated-processes-2026, benali-genai-academic-writing-2026, beyond-detection-authentic-assessment-ai-2025, chen-zou-genai-group-assessment-agency-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, cong-confidence-asag-2026, dollinger-equitable-assessment-ai-2026, fenton-oral-exams-ai-authentic-assessment-2025, genai-simulate-patient-history-pbl-2026, hadra-ai-detector-accuracy-efl-2026, ivory-psychology-assessment-integrity-2026, llm-fallacy-misattribution, lodge-adaptive-capabilities-genai-future-2026, mesny-innovative-assessment-grading-management-2026, munoz-misconduct-allegation-evidence-2026, ni-lam-multiliteracies-ai-portfolio-2026, paternalistic-filter-llm-history-education, pbl-structural-conditions-ai-2026, pedlow-genai-selfassessment-2026, responsible-assessment-ai-era-stanford-2026, roe-assessment-twins-2026, sharma-judgment-visible-genai-assessment-2026, ssaho-ai-academic-integrity-review-2025, sutama-chatgpt-eportfolio-speaking-2026, teacher-educators-ai-integration-preservice-2026, thapa-lewis-process-oriented-assessment-2026, tool-invariant-framework-agentic-ai, universities-ai-era-rethinking, villanueva-ai-vulnerability-assessment-audit-2026, wright-transcription-not-generation-2026, ying-genai-journalism-assessment-2026, zhan-boud-du-authentic-assessment-scoping-review-2025, yarwood-assessment-policy-power-cda-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -47,6 +51,10 @@ connected_articles: [ai-ethics-tensions-online-pedagogy-2026, assessing-student-
 ## Einführung
 
 Authentisches Assessment steht im Herzen der Neubestimmung von [[assessment|Leistungsbeurteilung]] im KI-Zeitalter. Es verbindet sich mit [[assessment-validity|Validität von Assessments]] (misst das Assessment, was es zu messen beansprucht?), [[formative-assessment|Formatives Assessment]] (authentische Aufgaben, die das Lernen speisen) und [[academic-integrity|Akademische Integrität]] (Weg von der Detektion hin zum Entwerfen von Aufgaben, bei denen KI-Nutzung erwartet und deklariert ist). Es ist eine zentrale Antwort in der Literatur der Wissensbasis zur Neugestaltung des Assessments.
+
+Bauschard argumentiert, dass einer Aufgabe nicht ihre Ähnlichkeit mit der Berufspraxis Gewicht verleiht, sondern ein Publikum mit der Befugnis, die Arbeit anzunehmen oder abzulehnen, und Konsequenzen, die die lernende Person treffen. Ein Projekt, das eine echte Gemeinde nutzen wird, eine Entscheidung, die ein Team bindet, oder Verantwortung für den Fortschritt einer jüngeren Schülerin oder eines jüngeren Schülers – jedes davon setzt etwas aufs Spiel, und die Designbedingung ist, dass das Risiko rückholbar bleibt, sodass eine studierende Person in einer Struktur scheitern kann, die dafür gebaut ist, sie aufzufangen. Eine realistische Simulation, die niemand außerhalb des Klassenzimmers ablehnen kann, bleibt daher eine Übung, weshalb er offene, KI-erlaubte Arbeit mit einer [[oral-assessment|gesicherten mündlichen Verteidigung]] paart ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
+
+Washbourn argumentiert, dass die Eigenschaften, die diese Formate gegenüber [[generative-ai|generativer KI]] resistent machen, dieselben sind, die sie verletzlich machen, und dass die Designliteratur diesen Preis selten beziffert. Eine studierende Person kann ein Modell nutzen, um eine Präsentation oder ein Portfolio vorzubereiten, aber nicht, um dabei beobachtet zu werden, wie sie eine unbekannte Frage beantwortet, oder um schriftlich selbstkritisch über den eigenen Prozess zu sein. Ihrer Darstellung nach trifft der Druck am härtesten Studierende mit Angststörungen, Autismus oder anderen zusätzlichen Lernbedarfen und verstärkt sich mit Arbeitslast und Finanzen, sodass ein authentischeres Format nicht schon deshalb das [[inclusive-learning|inklusivere]] ist. Ob die Verschiebung Ergebnisse verbessert oder Angst hinzufügt, so argumentiert sie, ist eine Frage, die der Sektor durch Behauptung statt durch Evidenz beantwortet hat ([[washbourn-avoiding-ai-authentic-assessment-anxiety-2026|Washbourn, 2026]]).
 
 ## Die Entwicklung der Authentizität
 
@@ -78,6 +86,8 @@ Authentizität muss in die Aufgabe eingebaut werden, statt nachträglich erzwung
 - [[fenton-oral-exams-ai-authentic-assessment-2025|Mündliche Prüfungen neu überdenken]] positioniert die mündliche Prüfung/Beurteilung als technologiearme authentische Alternative, die von Natur aus KI-resistent ist — ihr interaktiver Echtzeitdialog prüft Verständnis, [[critical-thinking|kritisches Denken]] und Schlussfolgern (nicht Auswendiglernen), spiegelt die Berufspraxis und verhindert, dass Studierende KI nutzen, um Antworten zu generieren und auswendig zu lernen. Der Beitrag bietet ein konkretes Set praktischer Empfehlungen (klare Rubrics, standardisierte Inhalte, Schulung der Prüfenden, Leitlinien für das [[prompt-engineering|Prompting]], [[bias-mitigation|Bias-Reduktion]]), um [[oral-assessment|mündliche Leistungsbeurteilung]] in der Sekundarstufe und an Hochschulen wieder einzuführen.
 - [[eportfolio|E-Portfolio-Beurteilung]] ist eine weitere authentische, prozessbasierte Form, die KI-Fabrikation widersteht: [[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan, Boud & Du (2025)]] identifizieren Portfolios zu gesellschaftlichen Beiträgen unter den authentischen Formen, die gegenüber generativer KI am robustesten sind, und [[beyond-detection-authentic-assessment-ai-2025|Jenseits der Detektion]] empfiehlt kommentierte Portfolios und aufgezeichnete Walkthroughs, die das Schlussfolgern in Echtzeit überprüfen. [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam (2026)]] und [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]] zeigen, dass generative KI den Portfolioprozess unterstützen kann — Feedback, Entwerfen, Reflexion —, während die Begründungsspuren und Entwürfe des Portfolios die Authentizität bewahren.
 - **Authentizitätskriterien können die KI-Nutzung selbst begrenzen.** [[chen-zou-genai-group-assessment-agency-2026|Chen und Zou (2026)]] fanden heraus, dass eine Rubric, die von Studierenden verlangte, eine Gruppenpräsentation in ihrer eigenen, unmittelbar erlebten Unterrichtserfahrung zu verankern und gemeinsame Unterrichtsbeobachtungen zu reflektieren, sieben von fünfzehn Studierendengruppen dazu brachte, ihre GenAI-Nutzung *bewusst zu reduzieren*. Die Studierenden argumentierten, das Werkzeug könne die epistemische Anforderung nicht erfüllen — „KI kennt nur den Moment, in dem du tippst" —, weil ihm das über die Zeit entstandene, situative Wissen fehlte, über das ihre Kommilitoninnen und Kommilitonen und die [[teacher-role|Lehrperson]] verfügten. Beide Ebenen waren entscheidend: die Authentizität der Aufgabe und die relationale Authentizität, eigenes Denken in eine Gruppe einzubringen — wodurch intensive KI-Nutzung als Trittbrettfahren auf Kosten der Peers erschien. Die Konsequenz für das Design: Authentische, erfahrungsbasierte Kriterien leisten auch ohne Kontrolle Bewertungsarbeit — sie liefern einen Grund zur Zurückhaltung, den Richtlinientexte nicht bieten können.
+
+- Widerstand lässt sich auch über die Kosten der Substitution herstellen statt über den Grund zur Zurückhaltung. Highs Filmwissenschafts-Redesign verlangt einen erfundenen Genrefilm, der eine benannte Genretheorie umsetzt und auf zwei Hollywood-Genrefilmen der letzten fünfzehn Jahre aufbaut, wobei diese Bezüge nur in der schriftlichen [[reflection|Reflexion]] markiert werden, mit 25 % und 15 %. Seine Begründung: Ein Modell erfindet bereitwillig eine Synopsis, leistet weniger, wenn es Genretheorien folgen muss, und noch schlechter, wenn es die Genre-Elemente zweier konkreter neuerer Filme verwenden muss, sodass jede Einschränkung den Raum verengt, in dem flüssige generische Ausgabe gut abschneidet. Es bleibt eine Design-Wette: Keine KI-geschriebene Einreichung wurde gegen eine der beiden Rubriken bewertet ([[david-high-film-studies-assessment-genai-2026|High, 2026]]).
 
 - **Verbinden Sie eine anfällige Aufgabe mit einer weniger anfälligen zu einem Zwillingspaar.** [[roe-assessment-twins-2026|Roe, Perkins & Giray (2026)]] kombinieren eine GenAI-anfällige Aufgabe mit einer zweiten, die dieselben Lernergebnisse erfasst, legen sie zeitlich nah beieinander, sodass jede die andere gegenprüfen kann, und machen die Note über eine bestätigende Schwelle oder Gewichtung voneinander abhängig.
 

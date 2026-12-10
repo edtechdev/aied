@@ -1,7 +1,7 @@
 ---
 title: Identität der Lernenden
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -44,6 +44,8 @@ Die Identität von Lernenden betrifft die Frage, als wen Lernende sich selbst ve
 
 Noten sind eine Relation ebenso wie ein Symbol: Lernende beginnen, sich selbst durch sie zu betrachten — eine Reform, die das Zeugnis unangetastet lässt, lässt daher auch diese Relation unangetastet ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
+Die Identität kann von der Seite der Institution bedroht werden, ohne jede Frage danach, wer die Arbeit geschrieben hat. In einer Studie mit fünfzehn Interviews an einer britischen Universität beschrieben die Teilnehmenden [[educational-policy-ai|vage KI-Regeln]] als Entwertung des Abschlusses selbst: ein Blatt Papier, das eine gute Note bescheinigt, sagt nichts darüber, ob die Inhaberin oder der Inhaber die Arbeit geleistet hat. Die Autor:innen lesen den Verlust als die Identität, die der Abschluss verleihen sollte, und nicht als verfahrensbezogene Beschwerde. Die Entwertung des Abschlusses wurde siebenmal kodiert. Diese Bedrohung verläuft über Anerkennung statt über Autorschaft: die Anstrengung der lernenden Person ist intakt, während der institutionelle Beleg, sie für sich zu beanspruchen, dünner wird — ein anderes Versagen als das Kompetenzparadox oben ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 ## Warum Identität für KI in der Bildung wichtig ist
 
 Identität ist ein motivationales und entwicklungsbezogenes Konstrukt, unterscheidbar von (aber verbunden mit) verwandten Fähigkeiten und Überzeugungen. Wo [[self-efficacy|Selbstwirksamkeit]] *kann ich das tun?* betrifft, betrifft Identität *wer bin ich — und wer werde ich?* Sie wird durch Partizipation, Anerkennung und Autorschaft aufgebaut — dadurch, sich selbst in einer Domäne gespiegelt zu sehen und diese Selbstsicht bestätigt zu bekommen. KI formt die Bedingungen neu, unter denen Identität sich formt, weil sie verändert, *wer die Arbeit tut*, *was als eigener Beitrag zählt*, und *ob eine lernende Person sich als Autorin oder Autor ihres Lernens anerkannt fühlt*. Das macht Identität zu einem Anliegen erster Ordnung statt zu einem peripheren „weichen“ Faktor.
@@ -57,6 +59,8 @@ Eine eigene Bedingung der Autorschaft, nicht nur eine Bedrohung der Autorschaft:
 ## Identität in der Forschung der Wissensbasis
 
 - **Kreative Identität:** **[[t2i-competence-paradox-2026|das T2I-Kompetenzparadox]]** beschreibt, wie Benutzerfreundlichkeit die handwerklich geprägte Identität von Kunst- und Designstudierenden untergraben kann.
+
+- **Naturwissenschaftliche Identität ist bereichsspezifisch — und das Werkzeug selbst kann zu einer Instanz der Anerkennung werden.** Ein systematischer Review von 19 empirischen Studien zu KI-Chatbots in der [[science-education|naturwissenschaftlichen Bildung]] fand, dass die meisten Designs auf das Interesse der Studierenden an Naturwissenschaft zielten, während das verfeinerte Modell naturwissenschaftlicher Identität des Felds zusätzlich disziplinären epistemischen Affekt, Kompetenz in naturwissenschaftlichen Praktiken und Anerkennung als „Naturwissenschaftlerin oder Naturwissenschaftler“ durch Peers und Chatbots umfasst. Keine der begutachteten Studien trainierte einen Chatbot darauf, Studierende so anzuerkennen, obwohl gerade die Anerkennung die Komponente ist, die das Werkzeug zu einem Teilnehmenden der Identitätsbildung macht und nicht nur zu einer Inhaltsquelle ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Empfundene Autorschaft kann sich von tatsächlicher Originalität entkoppeln.** Designstudierende, die Websites mit KI erstellten, bewerteten ihre eigene Autorschaft hoch (67/100, Zufriedenheit 6,4/7, wahrgenommene Qualität 6,1/7), doch diese Bewertungen spiegelten nichts Messbares wider: Ihre Designs waren homogener als ohne KI, und die empfundene Autorschaft korrelierte mit der gemessenen Originalität lediglich mit r ≤ +0,13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **Professionelle Identität:** Mehrere Studien behandeln die Auswirkungen von KI auf die **professionelle Identität** — so argumentieren etwa **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]**, dass Absolventinnen und Absolventen *adaptive Fähigkeiten* ([[ai-literacy|KI-Kompetenz]], [[distributed-cognition|verteilte Kognition]], [[metacognition|Metakognition]]) benötigen, gerade damit sie in einer KI-integrierten Zukunft eine tragfähige professionelle Identität aufrechterhalten können, anstatt von ihren Werkzeugen definiert — oder durch sie aus dem Beruf herausdefiniert — zu werden. Bewertungen von GenAI können sich sowohl nach zeitlichem Kontext als auch nach Autorenschaft aufspalten: Befragte hielten den KI-Einsatz beim Lernen für unangemessen, in der künftigen Berufspraxis jedoch für legitim oder sogar erwartet — „Als Student muss ich lernen, als Berufstätiger muss ich produzieren" ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 - **Posthumane und hybride Identität:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** theorisiert den **posthumanen Lernenden**, dessen Kognition genuin hybrid und über [[biology-education|biologische]] sowie künstliche Systeme verteilt ist — eine Neufassung der Identitätsbildung selbst im Zeitalter kognitiver AI.

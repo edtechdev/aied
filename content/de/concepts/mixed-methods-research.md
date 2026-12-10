@@ -1,13 +1,13 @@
 ---
 title: Mixed-Methods-Forschung
 created: "2026-08-24T02:10:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
 translation_of: concepts/mixed-methods-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:22:50-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ Mixed-Methods-Designs integrieren die Breite, Präzision und kausale Kraft quant
 - **Integration ohne Pooling.** [[wang-reflective-ai-use-engagement-programming-2026|Wang und Zhao (2026)]] koordinieren eine Erhebung (N = 131), menschliche Kodierung von 66 Critical-Engagement-Texten und Programmier-Logs (N = 1,423), die aus verschiedenen Stichproben kommen und nie verschmolzen werden, und weisen dem KI-freien Spuren-Zweig eine Grenztest-Rolle statt einer bestätigenden zu – jeder Strang bekommt eine eigene inferentielle Aufgabe statt nebeneinander berichtet zu werden.
 - **Gestaltung und Evaluation.** [[genai-feedback-design-multisite-experiment|Ein multiständiges Experiment zu GenAI-Feedback-Design]] kombiniert experimentelle Ergebnismessung mit qualitativem Feedback von Lernenden und integriert quantitative Effektschätzung mit Designanleitung.
 - **Prozess-Evidenz innerhalb einer großen Studie.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]] paaren Systembeobachtung und Diskussionen mit Administratorinnen und Administratoren gegen eine vierjährige randomisierte Evaluation von 8,708 Studierenden über acht Semester hinweg, gepowert um Effekte von 0.05 Standardabweichungen zu detektieren, sodass dieselbe Studie die organisatorischen Bedingungen erklärt, die ein [[conversational-ai|Chatbot]]-Programm aufrechterhielten, und eng begrenzte Nulls auf GPA und Persistenz berichtet.
+
+- **Ein Strang kann den Vergleich verlieren, für den er erhoben wurde.** In einer gematchten Befragung an drei Standorten beantworteten 34 Beschäftigte und 234 oder 235 Studierende zehn parallele Items, und der Freitext von 33 Beschäftigten und 121 Studierenden wurde dann in eine gemeinsame thematische Analyse gepoolt. Die Bewertungen ließen sich nach Rolle vergleichen; die Berichte nicht. Die Divergenz zwischen ihnen — Beschäftigte bewerteten Detektoren höher als Studierende, während der offene Text keiner der beiden Rollen sie befürwortete — blieb uninterpretierbar. Integration verlangt, dass der [[qualitative-research|qualitative Strang]] die Gruppierungsvariable trägt, die der quantitative Strang vergleicht ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]).
 
 - **Ein Politikphänomen triangulieren.** Eine Studie zu Aufschieben von Studierendendatenschutz in EdTech paart zwölf semi-strukturierte Interviews mit einer Prüfung von 48 Plattform-Dokumenten, gepunktet von zwei Kodiererinnen und Kodierern auf Inter-Rater-Reliabilität (mean Cohen's κ = 0.781), und nutzt die Interviews, um zu erklären, warum Datenschutz aufgeschoben wird, und die Prüfung, um das Offenlegungsmuster zu zeigen, das Aufschieben produziert – ein konvergentes Design, in dem keiner der Stränge allein die Behauptung stützen könnte ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 

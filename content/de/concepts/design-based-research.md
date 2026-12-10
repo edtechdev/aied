@@ -1,13 +1,13 @@
 ---
 title: Designbasierte Forschung
 created: "2026-08-24T02:30:00-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: concepts/design-based-research
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ DBR ist kein einzelnes Design, sondern eine iterative Schleife, die typischerwei
 4. **Verfeinerung** — Daten analysieren, das Design überarbeiten und iterieren (oft über mehrere Zyklen).
 5. **Theorie- und Artefakt-Output** — sowohl eine nutzbare Intervention als auch verallgemeinerbare Designprinzipien oder ein validiertes Modell erzeugen.
 
-Das kanonische Beispiel in der AIED ist die [[ai-assisted-collaborative-learning-model-dbr|Studie zum AI-Assisted Collaborative Learning (AACL) Model]], die einen vierphasigen DBR-Zyklus durchlief — Bedarfsanalyse, Modelldesign, eine achtwöchige Klassenraumumsetzung mit indonesischen Studierenden im Grundstudium und Modellverfeinerung — und dabei über einen vierstufigen Lernzyklus iterierte (Problemidentifikation → KI-assistierte [[collaborative-learning|kollaborative]] Untersuchung → kollaboratives [[problem-solving|Problemlösen]] → Reflexion und Präsentation).
+Das kanonische Beispiel in der AIED ist die [[ai-assisted-collaborative-learning-model-dbr|Studie zum AI-Assisted Collaborative Learning (AACL) Model]], die einen vierphasigen DBR-Zyklus durchlief — Bedarfsanalyse, Modelldesign, eine achtwöchige Klassenraumumsetzung mit indonesischen [[undergraduate-education|Studierenden im Grundstudium]] und Modellverfeinerung — und dabei über einen vierstufigen Lernzyklus iterierte (Problemidentifikation → KI-assistierte [[collaborative-learning|kollaborative]] Untersuchung → kollaboratives [[problem-solving|Problemlösen]] → Reflexion und Präsentation).
 
 ## Wie DBR in der Wissensbasis auftritt
 

@@ -1,7 +1,7 @@
 ---
 title: "Institutionelle KI-Infrastruktur"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-12-09T18:25:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-09T18:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 Institutionen verbrachten die ersten Jahre der [[generative-ai|generativen KI]] damit, Zugang einzukaufen: hier eine [[conversational-ai|Chatbot]]-Lizenz, dort ein Schreibassistent, jeweils mit eigenen Bedingungen und eigenem Datenpfad. Das Ergebnis ist ein Portfolio, das niemand in einem Satz beschreiben kann, und eine Reihe von Fragen (wo ist dieser Prompt hingegangen, wer hat dieses Modell genehmigt, was haben wir ausgegeben), die keine einzelne Stelle beantworten kann. Das Argument, dass diese Schicht Bedeutung vermittelt statt bloß Werkzeuge bereitzustellen, wird unter [[critiques-of-ai-in-education|Kritik an KI in der Bildung]] entwickelt.
 
 KI als Infrastruktur zu behandeln ist die Antwort. Das bedeutet eine gemeinsame Serving-Schicht, ein Gateway, das die Regeln der Institution auf jede Anfrage anwendet, und genügend Telemetrie, um Kosten, Last und Ausfälle zu sehen. Die Behauptung in der Literatur lautet nicht, dass dies billiger ist. Sie lautet, dass es die Institution zu der Partei macht, die entscheidet — das ist eine andere Art von Behauptung und eine, die schwerer zu prüfen ist.
+
+Auf der Lehrseite erscheint die institutionelle Schicht vor allem als Hindernis. Über 31 Studien zu Englischlehrkräften an Universitäten hinweg erzeugten institutionelle Mängel 68 kodierte Verweise auf Kompetenzfrustration gegenüber 51 bei Studierenden. Institutionelle Unterstützung steht für 23 Verweise auf Kompetenzzufriedenheit und 5 auf soziale Eingebundenheit; unklare oder fehlende [[educational-policy-ai|Richtlinien]] sind eine der vier Einschränkungen, die die Übersichtsarbeit benennt, neben Fortbildungen, die bei Werkzeugfunktionen endeten, und dünner Peer-Unterstützung. Eine Institution, die nicht entschieden hat, wird als Bedrohung der Kompetenz erlebt und nicht als vorenthaltene Erlaubnis — das ist die Kostenseite der Behauptung, dass Infrastruktur die Institution zu der Partei macht, die entscheidet. Die Zahlen gewichten die Aufmerksamkeit in der Literatur, nicht die Lehrkräfte ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 Die hier versammelten Beiträge erweitern auch, was als Infrastruktur zählt. Zwei betreffen Inferenz für Chat und Lehre, einer betrifft das Studierendensekretariat, und einer betrifft Assessment-Aufzeichnungen. Sobald Kursanrechnung, Workload-[[learning-analytics|Analytics]] und Evidenzakkumulation von Embeddings und Modellaufrufen abhängen, ist das Backoffice ebenso Teil des Stacks wie das GPU-Rack. Die These lautet: Infrastruktur ist überall dort, wo eine Institution stillschweigend eine Entscheidung an ein Modell delegiert hat.
 

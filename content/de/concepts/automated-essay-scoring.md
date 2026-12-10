@@ -1,7 +1,7 @@
 ---
 title: Automatisierte Bewertung von Aufsätzen
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, llm, prompt-engineering]
@@ -10,7 +10,7 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,11 @@ ai_assist:
 connected_concepts: [bias-mitigation, equity-in-ai-education, automated-assessment, language-learning, educational-measurement, k-12, prompt-engineering, writing-education, ai-literacy, assessment-validity]
 connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-automated-essay-scoring-2026, reflection-level-classification-hungarian-essays-2026, wraft-automated-writing-evaluation-argumentative-2026, automated-essay-scoring-critical-thinking-physics-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, zhang-races-consistent-essay-scoring-llms-2026, ai-scoring-language-bias-physics, choi-anchor-aes-prompting-2025, icle-plus-plus-essay-scoring, llms-do-not-grade-essays-like-humans-2026, psyscore-essay-scoring-zpd-feedback, self-referential-l2-writing-llm-assessment, aiawe-automated-writing-evaluation, automated-scoring-learning-diagnosis-mechanism-2026, llm-essay-scoring-feature-weighting-2026, llm-essay-assessment-framework-reliability-2026, falahat-chatgpt-grading-pharmacy-exams-2026, know-when-to-trust-ai-scoring-reliability-2026, swim-student-writing-simulation-2026, porcaro-ai-grading-benchmark-2026, ribeiro-teachers-writing-analytics-adoption-2026, llm-automated-essay-scoring-prompt-engineering-2026, liu-copilot-essay-rater-ethical-reasoning-2026]
 connected_resources: [moodle-qtype-aitext]
+connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -98,6 +102,10 @@ AES steht an der Schnittstelle von [[automated-assessment|automatisierter Bewert
 Offene Systeme gehören ebenfalls zu diesem Bild: AiAWE bewertet argumentative Aufsätze mit einem LoRA-adaptierten Gemma-3-27B-it, erreicht einen QWK von 0,828 und eine Übereinstimmung innerhalb von ±0,5 Punkten um die menschliche Bewertung bei 90,56 % von 360 Evaluationsaufsätzen — und berichtet, dass die Modellgröße die Downstream-Leistung unter LoRA-Adaption nicht zuverlässig vorhersagte ([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 
 - **„Das per Prompt instruierte Modell mit der höchsten Übereinstimmung ist der beste Aufsatzbewerter."** Bei ASAP 2.0 liegt die veröffentlichte Übereinstimmung zwischen den beiden Expertenbewertern bei **κ 0,745**, und der Punktschätzer keines Prompt-Modells erreichte diesen Wert: Die 22 Modelle lagen zwischen **0,155** und **0,727**, und bei **18** lag das gesamte Intervall darunter. Ein feinabgestimmter DeBERTa-Bewerter erreichte **0,809**, und eine Regel, die nur die Aufsatzlänge zählt, erreichte **0,636** — über **16 von 22** Modellen, obwohl jedes Modell eine über die Länge hinausgehende Übereinstimmung beibehielt. [[porcaro-ai-grading-benchmark-2026|Die zu schlagende Baseline ist der trainierte Bewerter, nicht das Modell von nebenan]].
+
+## Neuere Evidenz
+
+Eine Messstudie aus dem Jahr 2026 setzte Microsoft Copilot als Bewerter neben zehn Menschen bei 100 Aufsätzen zum ethischen Schlussfolgern ein. Copilots Strenge (+0,73 Logits) lag innerhalb der menschlichen Spanne und seine Bewertungsskala war geordnet, doch die exakte Übereinstimmung mit menschlichen Paaren brach bei analytischen Kriterien zusammen (B = .15, C = .19, D = .28), während der Koeffizient Alpha bei diesen Kriterien stieg (z. B. .85 auf .90). Die Aufteilung auf Kriterienebene stützt den ergänzenden Einsatz für strukturierte Rubrikdimensionen und menschliches Urteil für interpretative. Siehe [[liu-copilot-essay-rater-ethical-reasoning-2026]].
 
 ## Verbreitete Fehlvorstellungen
 

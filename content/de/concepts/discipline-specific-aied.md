@@ -1,13 +1,13 @@
 ---
 title: "KI-Bildung in den Disziplinen"
 created: "2026-08-16T09:41:18-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 confidence: high
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-11-17T07:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - Ein Mathe-Tutor, der bei Richtig/Falsch-Feedback brilliert, mag in den Geisteswissenschaften scheitern, wo Interpretation und Autorschaft mehr zählen als Richtigkeit. Wie definiert Ihre eigene Disziplin, was als „gutes Feedback“ zählt?
 - Forschung über 560 Studierende fand, dass disziplinäre Zugehörigkeit vorhersagt, wie oft und offen Studierende [[generative-ai|generative KI]] nutzen. Warum könnte eine Disziplin als ganzes „Tätigkeitssystem“ agieren, das KI-Nutzung prägt — statt dass KI überall ein neutrales Werkzeug ist?
 - Der „kognitive Akt“, der an KI ausgelagert wird, ist disziplinspezifisch: Rechnen in Mathe, Code in Informatik, Komposition im Schreiben. Wenn Überabhängigkeit in jedem Feld anders aussieht, wie würden Sie sie in Ihrem erkennen?
-- Was bedeutet KI für eine Disziplin, deren charakteristische Pädagogik praktische Laborarbeit oder interpretative Sinnstiftung ist statt [[problem-solving|Problemlösen]]? Gibt es ein Fach, in dem KI wenig Rolle spielen sollte?
+- Was bedeutet KI für eine Disziplin, deren charakteristische Pädagogik praktische [[virtual-labs|Laborarbeit]] oder interpretative Sinnstiftung ist statt [[problem-solving|Problemlösen]]? Gibt es ein Fach, in dem KI wenig Rolle spielen sollte?
 - Mehrere Disziplinen — Recht, Geschichte, die Künste — bleiben dünn in der KI-Bildungsforschung. Welcher KI-Nutzung einer Disziplin gebührt die meiste Aufmerksamkeit, und was müsste gute KI in diesem Feld ehren, was generische Werkzeuge nicht tun?
 
 ## Einführung
@@ -69,7 +69,7 @@ Für mehrere Fachgebiete gibt es eigene Konzeptseiten:
 
 Mehrere Themenstränge ziehen sich durch alle Disziplinen, auch wenn sie sich in jeder einzelnen unterschiedlich ausprägen:
 
-- **Disziplin als Aktivitätssystem.** [[jiang-genai-activity-theory-disciplines-2026|Jiang et al. (2026)]] zeigen anhand von 560 Studierenden aus fünf Fachbereichen, dass die Fachzugehörigkeit signifikant mit **Nutzungshäufigkeit und Offenlegungspraktiken** der Studierenden im Umgang mit GenAI zusammenhängt — Disziplinen fungieren als [[activity-theory-aied|Aktivitätssysteme]], deren Normen, Richtlinien und Rollenerwartungen prägen, wie Studierende GenAI nutzen und wie sie diese Nutzung offenlegen. Dies ist ein direkter Beleg dafür, dass KI im Bildungsbereich nicht disziplinneutral ist.
+- **Disziplin als Aktivitätssystem.** [[jiang-genai-activity-theory-disciplines-2026|Jiang et al. (2026)]] zeigen anhand von 560 [[undergraduate-education|Studierenden]] aus fünf Fachbereichen, dass die Fachzugehörigkeit signifikant mit **Nutzungshäufigkeit und Offenlegungspraktiken** der Studierenden im Umgang mit GenAI zusammenhängt — Disziplinen fungieren als [[activity-theory-aied|Aktivitätssysteme]], deren Normen, Richtlinien und Rollenerwartungen prägen, wie Studierende GenAI nutzen und wie sie diese Nutzung offenlegen. Dies ist ein direkter Beleg dafür, dass KI im Bildungsbereich nicht disziplinneutral ist.
 - **Die Gestalt von „interdisziplinär“ selbst ist disziplinbedingt.** Der [[meta-analysis-systematic-review|PRISMA]]-Review von [[xia-ai-interdisciplinary-higher-education-review-2026|Xia et al. (2026)]] zu 59 Studien katalogisiert sechs Formen interdisziplinärer Bildung, in denen KI eine Rolle spielt: STEM-Integration (n = 26), Kohorten mit disziplinübergreifenden Studierendenhintergründen (n = 14), Nicht-STEM-Felder (n = 10), disziplinübergreifende Lerninhalte (n = 10), Inter-STEM-Integration (n = 8) und STEAM (n = 2). Diese Verteilung ist ein Befund auf Disziplinebene, nicht auf Toolebene: KI-gestützte Interdisziplinarität ist überwiegend in den STEM-Fächern angesiedelt, und Kohorten mit disziplinübergreifenden Hintergründen werden häufiger untersucht als jene Nicht-STEM-Felder, die diese Kohorten eigentlich überbrücken sollen. Der Review zeigt zudem, dass dieselben KI-Funktionen über diese Settings hinweg wiederkehren — Assistent (n = 43), Bewerter (n = 22), Agent (n = 14), Monitor (n = 9) —, während ihre kognitiven, verhaltensbezogenen und affektiven Effekte je nach Disziplin und Stakeholder-Gruppe unterschiedlich ausfallen, wobei Studierende mit Abstand am häufigsten untersucht werden (n = 57), Lehrende an zweiter Stelle folgen (n = 26) und Verwaltungspersonal so gut wie gar nicht betrachtet wird (n = 4).
 - **Tutoring und Feedback.** KI-Tutoring-Systeme ([[intelligent-tutoring|KI-Tutoring]], [[intelligent-tutoring|intelligentes Tutoring]], [[feedback|Feedback]], [[ai-feedback-quality|Qualität von KI-Feedback]]) kommen in nahezu jeder Disziplin vor, von Tutoren für [[math-education|Mathematik]] und [[physics-education|Physik]] bis hin zu Feedback für [[writing-education|Schreiben]] und [[language-learning|Sprache]]. Die Disziplin prägt, was als gutes Feedback gilt — richtig/falsch in der Mathematik, Argumentationsqualität beim Schreiben, Flüssigkeit in der Sprache.
 - **Assessment und Evaluation.** [[automated-assessment|Automatisierte Leistungsbeurteilung]], [[automated-assessment|Automatisierte Benotung]], [[automated-essay-scoring|automatisierte Aufsatzbewertung]] und [[formative-assessment|formatives Assessment]] werden durch KI fächerübergreifend neu gedacht, doch die zugrunde liegenden Bewertungskonstrukte unterscheiden sich (prozedurale Genauigkeit vs. interpretative Tiefe vs. kommunikative Kompetenz).

@@ -1,7 +1,7 @@
 ---
 title: Soziale Normen der KI-Nutzung
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
@@ -13,7 +13,7 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -61,11 +61,13 @@ Wenn Peers KI-Nutzung nicht akkurat sehen können, dann werden die Regeln, die s
 
 Dieses Muster verlagert die Norm von „nutzen oder nicht nutzen“ zu „zugeben oder nicht zugeben“. Ein Klassenzimmer kann auf Papier eine starke Anti-KI-Norm haben, verbreitete Nutzung in der Praxis, und ein Gleichgewicht des Schweigens dazwischen, ohne dass jemand verwirrt darüber wäre, was die Regel sagt. Es sagt auch vorher, wo die Kosten landen: auf Lernenden, die am wenigsten fähig sind, das soziale Risiko zu managen, und auf [[equity-in-ai-education|Lernenden, deren sichtbare Nutzung verschiedene Folgen trägt]].
 
+Eine Antwort verlangt keine Offenlegung, und die Norm, die sich um das Posten einer Antwort bildet, dreht sich nicht darum, Nutzung zuzugeben. Wo eine Klasse sich anonym in einem Chatserver versammelt und Antworten postet, während sie arbeitet, argumentiert Wood, ein oder zwei Teilnehmende reichten, um die Obergrenze einer Klasse zu setzen, weil das Artefakt übertragen wird und nicht die Gewohnheit. Das Teilen von Antworten mit gleichzeitig eingeschriebenen Studierenden war „the most common way“, auf die Befragte bei Costley (2019) schummelten, getan „without much thought“, und Malik et al. (2023) berichten, dass 63,1% der von ihnen interviewten Studierenden Prüfungsantworten mit Freunden „most of the time“ teilten ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
+
 Die lehrkraftseitige Seite derselben Emotion ist messbar. [[vassallo-ai-guilt-complex-faculty-2026|Eine Umfrage unter Lehrenden]] mit einem vierteiligen AI Guilt Index (Cronbach's alpha = 0,88) fand antizipatorische Schuld über erfahrener Reue: der mittlere Indexscore war 2,39 (SD = 1,01), mit 22,9% der Teilnehmenden über dem Mittelpunkt. Nichtnutzende von KI berichteten *höhere* Schuld (M = 3,25, SD = 1,04, n = 8) als Nutzende (n = 101, M = 2,32, SD = 0,97), t(8.39) = 2,00, p = .078, und das Reue-Item trennte die Gruppen schärfer, t(7.79) = 2,44, p = .041. Clusteranalyse produzierte vier Profile: Comfortable Adopters (26,6%), Guilty Non-Users (29,4%), Cautious Users (28,4%) und Morally Distressed Avoiders (15,6%), mit Unterschieden bestätigt auf Schuld, F(3, 105) = 22,13, p < .001, eta-squared = 0,39.
 
 Eine Norm, die Menschen, die nicht gehandelt haben, schuldig fühlen lässt, wirkt durch Antizipation. Das ist ein echter regulatorischer Mechanismus, und er ist unsichtbar für jeden Politikaudit, der nur darauf schaut, was Lehrende und Studierende tun.
 
-Eine Umfrage unter 409 Studierenden im Grundstudium bringt denselben Mechanismus in eine Regression: die wahrgenommene Offenlegung durch Peers und das Komfortempfinden mit Lehrenden waren die stärksten Prädiktoren für die eigene Offenlegung einer lernenden Person, noch vor moralischer Distanzierung ([[qu-wang-disclose-or-not-genai-2026|Qu und Wang (2026)]]). Was eine lernende Person als Norm behandelt, ist das, was sie glaubt, dass ihre Peers tun — der Eindruck, den die Wahrnehmungsstudie oben als systematisch grob erweist. Offenlegung ist auf dieser Evidenz eine Reaktion auf eine geglaubte Norm statt auf eine geschriebene Regel oder einen persönlichen ethischen Standard.
+Eine Umfrage unter 409 [[undergraduate-education|Studierenden im Grundstudium]] bringt denselben Mechanismus in eine Regression: die wahrgenommene Offenlegung durch Peers und das Komfortempfinden mit Lehrenden waren die stärksten Prädiktoren für die eigene Offenlegung einer lernenden Person, noch vor moralischer Distanzierung ([[qu-wang-disclose-or-not-genai-2026|Qu und Wang (2026)]]). Was eine lernende Person als Norm behandelt, ist das, was sie glaubt, dass ihre Peers tun — der Eindruck, den die Wahrnehmungsstudie oben als systematisch grob erweist. Offenlegung ist auf dieser Evidenz eine Reaktion auf eine geglaubte Norm statt auf eine geschriebene Regel oder einen persönlichen ethischen Standard.
 
 ## Das lokale Regelbuch: Disziplinen und Klassenzimmer
 

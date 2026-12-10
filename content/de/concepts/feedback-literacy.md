@@ -1,16 +1,18 @@
 ---
 title: Feedback-Kompetenz
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
+connected_podcasts: [correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop]
 foundations: [ai-literacy]
 pedagogy: [self-regulated-learning]
 assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessment, peer-assessment]
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T23:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -28,7 +30,9 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -62,7 +66,7 @@ Feedback-Kompetenz wird weithin als eine Menge zusammenhängender Fähigkeiten g
 
 - **Feedback-Kompetenz als Moderator des Werts von KI-Feedback:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] zeigen, dass Feedback-Kompetenz die Verbindung zwischen ChatGPT-Akzeptanz und [[self-regulated-learning|selbstreguliertem Lernen]] moderiert: Studierende mit stärkerer Kompetenz nehmen größeren SRL-Nutzen von KI-Feedback wahr, während Studierende mit schwächerer Kompetenz minimale oder sogar negative ([[cognitive-offloading|Überabhängigkeits]]) Wirkungen zeigen. Feedback-Kompetenz ist eine Randbedingung dafür, ob Studierende KI-Feedback „verstehen“ können.
 
-- **Feedback-Kompetenz als Pfad von GenAI-Nutzung zu kritischem Denken:** bei 421 chinesischen Undergraduates lief der Zusammenhang von GenAI-Nutzung mit [[self-report-measures|selbstberichtetem]] kritischen Denken fast vollständig über GenAI-Feedback-Kompetenz (β=0,185, 71,98% des Gesamteffekts), und dieser Pfad verstärkte sich mit steigendem reflexiven Denken (Index der moderierten Vermittlung = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
+- **Feedback-Kompetenz als Pfad von GenAI-Nutzung zu kritischem Denken:** bei 421 chinesischen [[undergraduate-education|Undergraduates]] lief der Zusammenhang von GenAI-Nutzung mit [[self-report-measures|selbstberichtetem]] kritischen Denken fast vollständig über GenAI-Feedback-Kompetenz (β=0,185, 71,98% des Gesamteffekts), und dieser Pfad verstärkte sich mit steigendem reflexiven Denken (Index der moderierten Vermittlung = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 
 - **Feedback-Kompetenz sagt Lernen beim KI-gestützten Schreiben vorher:** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et al. (2026)]] finden, dass Feedback-Kompetenz der einzige signifikante positive Prädiktor der Aufsatznote in einer KI-erweiterten Aufsatzschreibaufgabe war, während [[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]] eine AI Feedback Literacy (AIFL)-Skala entwickeln und validieren und zeigen, dass sie die Übernahme von Feedback vorhersagt.
 
@@ -83,6 +87,8 @@ Feedback-Kompetenz wird weithin als eine Menge zusammenhängender Fähigkeiten g
 
 - **Feedback-Kompetenz ist der Weg von KI-Feedback zur Selbstregulation.** In einer Zwei-Wellen-Studie mit 520 chinesischen Undergraduates fand [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]], dass Feedback-Kompetenz 32,4% des Zusammenhangs zwischen der Nutzung generativer KI-Feedbacks und späterer Schreib-Selbstregulation trug, gegenüber 9,1% über geringere Schreibangst.
 
+- **Nachfragen ist eine eigene Fähigkeit, nicht nur mehr Suche.** Eine Skala zum Verhalten von KI-Feedback-Kompetenz mit 26 Items, validiert an 489 chinesischen Undergraduates, trennt die Informationssuche vom *Nachfragen und Interagieren*: nach Gründen fragen, eine Empfehlung infrage stellen und Evidenz dagegen vorbringen ([[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma & Tu (2026)]]). Ihr Itemnetzwerk rückte die Beurteilung von Glaubwürdigkeit und kritische Interaktion in einen dichten Cluster, wobei die Prüfung, ob ein Ratschlag zum eigenen Bedarf passt, und seine Anwendung auf die aktuelle Aufgabe die stärksten Brücken zu den anderen Dimensionen bildeten.
+
 ## Warum Feedback-Kompetenz für KI in der Bildung zählt
 
 KI verändert Feedback in zwei Richtungen, die beide die Einsätze der Feedback-Kompetenz erhöhen. Erstens erhöht KI dramatisch das *Volumen und die Unmittelbarkeit* von Feedback ([[ai-feedback-quality|Qualität von KI-Feedback]], [[feedback|Feedbackschleife]]), sodass Studierende weit mehr Feedback gegenüberstehen, das sie triagieren und bewerten müssen. Zweitens trägt KI-generiertes Feedback eigene Risiken — Ungenauigkeit, [[hallucination-risk|Halluzination]] und die „Meisterschaftsillusion“ —, die [[critical-thinking|kritische Evaluationsfähigkeiten]] und Wachsamkeit gegen Überabhängigkeit und [[llm-fallacy-misattribution|Fehlattribuierung]] verlangen. Feedback-Kompetenz wird daher zu einer Kernkomponente von [[ai-literacy|KI-Kompetenz]]: zu wissen, wie man KI nicht nur für Feedback prompted, sondern wie man beurteilt, ob das Feedback es wert ist, danach gehandelt zu werden, und wie man es in echtes Lernen statt Aufgabenerledigung verwandelt.
@@ -101,6 +107,6 @@ Danach zu handeln ist nicht dasselbe wie das Artefakt zu verbessern. Unter 22 Ma
 
 ## Verbreitete Fehlvorstellungen
 
-- **„KI-Feedback verbessert kritisches Denken direkt."** Bei **421 chinesischen Undergraduates** lief die Assoziation der GenAI-Nutzung mit [[self-report-measures|selbst berichtetem]] kritischem Denken **durch die Feedback-Kompetenz**. Die Kompetenz ist der Mediator, sodass eine Intervention, die KI-Feedback hinzufügt, ohne die Fähigkeit aufzubauen, es zu lesen, den falschen Term adressiert.
+- **„KI-Feedback verbessert kritisches Denken direkt."** Volumen ist nicht der Mechanismus: KI-Feedback hinzuzufügen, ohne die Fähigkeit aufzubauen, es zu lesen, adressiert den falschen Term, und [[self-report-measures|selbstberichtete]] Zugewinne sind keine nachgewiesenen.
 - **„Kompetenz ist eine Vorbedingung, kein Ergebnis."** Ein **Drei-Wellen-Random-Intercept-Panel von 399 chinesischen Undergraduates** fand, dass KI-Feedback-Kompetenz **späteres** agentisches Engagement vorhersagte (**β = 0,222**), sodass die Schleife in beide Richtungen läuft. Sie ist dynamisch statt ein Tor, das einmal passiert wird.
 - **„Umsetzbarkeit ist es, was Feedback das Schreiben verändern lässt."** Über drei Feedback-Überarbeitungs-Zyklen in **zwei intakten Klassen mit je 48 Studierenden** war **Verständnis die Dimension**, die den Überarbeitungsertrag trug. Feedback, das eine studierende Person nicht entschlüsseln kann, wird nicht dadurch besser, dass man es umsetzbarer macht.

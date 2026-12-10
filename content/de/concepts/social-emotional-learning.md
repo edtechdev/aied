@@ -1,7 +1,7 @@
 ---
 title: Sozial-emotionales Lernen
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -77,7 +77,7 @@ Emotionsregulation ist eine Schlüssel-SEL-Kompetenz mit direkten Lernfolgen und
 ### Scham, Schuld und emotionale Reaktionen auf KI-Nutzung
 Emotionen regulieren, *wie* Studierende KI-Nutzung sichtbar machen. [[shame-guilt-ai-regulation-computing-education|„Stuck in a Spiral"]] (19 Informatik-Studierende) fand, dass Scham und Schuld als soziale Regulatoren der KI-Nutzung wirken, Verbergensverhalten und selektive Offenlegung antreiben und Zyklen reduzierter Handlungsfähigkeit erzeugen. [[ai-anxiety-strategic-regulation-writing-2026|KI-Angst]] kann in strategische Regulation von KI als Lernressource transformiert werden. Diese verbinden SELs soziale Wahrnehmung und Selbststeuerung mit [[academic-integrity|akademischer Integrität]] und verantwortungsvoller KI-Nutzung.
 
-### Vertrauen und Zugehörigkeit
+### Vertrauen und [[belonging|Zugehörigkeit]]
 SEL stützt relationales Lernen und sozialen Zusammenhalt. [[finkelstein-principled-ai-education-2025|Principled AI education]] und [[ai-chatbot-collective-efficacy-collaborative-learning|KI-Chatbots für kollaboratives Lernen]] verbinden sich mit **Zugehörigkeit** und kollektiver Wirksamkeit – der geteilten Überzeugung in die Fähigkeit eines Teams, Aufgaben zu bewältigen. Das Premortem von Brookings betont, dass Überabhängigkeit von KI sozial-emotionales Wohlbefinden, Beziehungen zwischen Lehrkräften und Peers sowie [[privacy|Datenschutz]]/Sicherheit der Studierenden bedroht – Dimensionen von Zugehörigkeit und Verbundenheit. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Vertrauen zwischen Lehrkraft und Studierenden]] ist zentral dafür, ob KI als unterstützend wahrgenommen wird.
 
 Es gibt hier eine schärfere Kante der Zugehörigkeit: Empathie, die von KI gesucht wird, kann bestraft werden. [[shastry-gray-empathy-offloading-2026|Shastry und Gray (2026)]] ließen Teilnehmende über eine bedürftige Studierende lesen, die zu einem [[conversational-ai|Chatbot]], einer Freundin, einer Therapeutin oder zu niemandem ging. In der Chatbot-Bedingung berichteten Teilnehmende im Stillen die geringste Bereitschaft zum Empathie-Offloading, verwendeten dann aber die meisten Gleichgültigkeitswörter über diese Studierende und bewerteten sie als fremder und verzweifelter. Das Peer-Urteil über den Weg der KI-Suche verstärkt das oben dokumentierte Verbergen, weshalb Offenlegungsnormen in die SEL-Gestaltung gehören und nicht allein in die Integritätspolitik.

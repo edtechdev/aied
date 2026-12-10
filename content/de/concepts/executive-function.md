@@ -1,13 +1,13 @@
 ---
 title: "Exekutive Funktionen"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/executive-function
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T18:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -74,11 +74,15 @@ Die Studie von [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder und Stratchan
 
 Das Ergebnis warnt davor, exekutive Funktionen als eine einzige Sache zu behandeln. Aufgabenwechsel sagte die Leistung in einer anspruchsvollen sozialen Situation vorher. Inhibition und selbstberichtete Regulation taten das nicht. Die Stichprobe war klein, und die Stufenanalyse fasste drei Niveaus zusammen; dies ist also ein Signal und kein gesicherter Effekt.
 
+Kinder und Erwachsene, die eine identische ChatGPT-Aufgabe erhielten, unterschieden sich darin, wie ihre Kontrollnetzwerke aktiviert wurden — die Kopplung von frontoparietalem und Salienz-Netzwerk war bei Erwachsenen stärker und hing nur dort mit Kreativität zusammen, obwohl die außerhalb des Scanners gemessene Kreativität in beiden Gruppen ähnlich war ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]). Ein Aufgabenwert kann über Altersgruppen hinweg auf demselben Niveau liegen, während die exekutive Maschinerie dahinter noch im Aufbau ist.
+
 ## Unterstützung, Nachteilsausgleich und der ethische Rahmen
 
 Die Übersichtsarbeit von [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep, Ghosh und Natoli]] zu 28 Studien über KI für Studierende mit ADHD behandelt die Technologie als eine Lücke in der Unterstützung, nicht in der Diagnostik. Die Werkzeuge reichen von erklärbaren Klassifikatoren bis zu adaptiven Planern und Konversationsagenten. Die Übersichtsarbeit berichtet Potenzial und eine Grenze: Ein pupillometrisches Modell erreichte eine AUROC von 0,856, während ein SVM-Klassifikator eine Genauigkeit von 66,1 bis 68,8 Prozent erreichte — unterhalb dessen, was ein klinischer Einsatz erfordern würde.
 
 Ihre ethische Diskussion lässt sich über ADHD hinaus verallgemeinern. Nachteilsausgleich, Datenschutz, Einwilligung und übermäßiges Verlassen auf KI gehören zur selben Frage. Ein Werkzeug, das gut kompensiert, kann die Übung entfernen, die die Kapazität aufgebaut hätte, und wer diesen Zielkonflikt am wenigsten beurteilen kann, ist oft die Person, die die Kompensation am dringendsten braucht. Das ist ein Argument dafür, Unterstützung mit regelmäßiger Arbeit ohne Hilfe zu verbinden — nicht dafür, Unterstützung vorzuenthalten.
+
+Der Nachteilsausgleichsrahmen erreicht die Benutzeroberfläche selten, obwohl die Oberfläche die Anforderung setzt. Neurodivergente Studierende, die in Copilot zusammenfassten, beschrieben lange Sitzungen als „Albtraum des Scrollens“ und verloren den Überblick darüber, was jeder Konversationsstrang enthielt — eine Reibung, die sie als Designfehler benannten, der sie bestrafte, und nicht als persönliches Defizit ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett und Compton (2027)]]). Den eigenen Platz über Stränge hinweg zu halten, ist Arbeit des Arbeitsgedächtnisses, und eine Oberfläche, die das den Lernenden überlässt, stellt ihnen die Architektur der Plattform in Rechnung.
 
 ## Wohin sich das Konstrukt entwickelt
 

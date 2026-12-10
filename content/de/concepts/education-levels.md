@@ -1,7 +1,7 @@
 ---
 title: "Bildungsstufen"
 created: "2026-09-20T13:08:39-04:00"
-updated: "2026-11-19T01:10:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: concepts/education-levels
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -50,7 +50,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 Das Metadatenfeld `level` benennt die Bildungsstufe, um die es in einer Quelle geht — Stufen, nicht Altersangaben: **Vorschulbereich**, **Primarstufe**, **Mittelstufe**, **Sekundarbereich**, **K-12**, **Hochschulbildung**, **grundständiges Studium**, **Graduiertenstudium**, **Erwachsenenbildung**, **Sonderpädagogik**. Einige benennen eine Phase der Schulbildung, zwei die sehr unterschiedlichen Hälften des Universitätsstudiums und zwei eine [[learners|Lernendengruppe]] statt einer Phase. Eine Quelle kann mehrere Stufen zugleich tragen. Lehrkräftebildung ist keine Stufe: Sie ist ein Berufsfeld, das unter [[discipline-specific-aied|Disziplin]] getaggt wird, weil es durch grundständiges Studium und Graduiertenstudium (Erstausbildung) sowie durch K-12 und Erwachsenenbildung (berufsbegleitende Weiterbildung) verläuft.
 
-Die Stufenseiten leisten die Tiefenarbeit und gehören zu jeder Lektüre des Feldes. Innerhalb der Schuljahre: [[early-childhood-elementary-ai-education|frühkindliche Bildung]] (Vorschule und die ersten Jahre), [[primary-education|Primarstufe]] (etwa 5 bis 11 Jahre) und [[secondary-education|Sekundarbereich]] (Mittel- und Oberstufe zusammen), wobei [[k-12]] die übergreifenden Befunde bündelt. Innerhalb des Universitätsstudiums: [[higher-ed|Hochschulbildung]] als Dach, [[undergraduate-education|grundständiges Studium]] für Studienleistungen unter externer Bewertung und [[graduate-education|Graduiertenstudium]] für Betreuung, Forschungsausbildung und berufsqualifizierende Programme. Außerhalb der beiden Leitern: [[adult-learning|Erwachsenenbildung]], [[vocational-education|Berufsbildung]], [[special-education|Sonderpädagogik]] und [[teacher-education|Lehrkräftebildung]].
+Die Stufenseiten leisten die Tiefenarbeit und gehören zu jeder Lektüre des Feldes. Innerhalb der Schuljahre: [[early-childhood-elementary-ai-education|frühkindliche Bildung]] (Vorschule und die ersten Jahre), [[primary-education|Primarstufe]] (etwa 5 bis 11 Jahre) und [[secondary-education|Sekundarbereich]] (Mittel- und Oberstufe zusammen), wobei [[k-12]] die übergreifenden Befunde bündelt. Innerhalb des Universitätsstudiums: [[higher-ed|Hochschulbildung]] als Dach, [[undergraduate-education|grundständiges Studium]] für Studienleistungen unter externer Bewertung und [[graduate-education|Graduiertenstudium]] für Betreuung, Forschungsausbildung und [[professions-education|berufsqualifizierende Programme]]. Außerhalb der beiden Leitern: [[adult-learning|Erwachsenenbildung]], [[vocational-education|Berufsbildung]], [[special-education|Sonderpädagogik]] und [[teacher-education|Lehrkräftebildung]].
 
 ## Was eine Stufe von einer anderen unterscheidet
 

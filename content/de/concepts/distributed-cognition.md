@@ -1,13 +1,13 @@
 ---
 title: Verteilte Kognition
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -71,7 +71,7 @@ Die Wissensdatenbank behandelt verteilte Kognition neben ihren benachbarten theo
 
 Verteilte Kognition bietet sowohl eine Gestaltungs- als auch eine Evaluationslinse. Für die Gestaltung fragt sie, wie kognitive Arbeit zwischen Lernenden und KI zu verteilen ist, um die Handlungsfähigkeit, [[metacognition|Metakognition]] und Selbstregulation der menschlichen lernenden Person zu erhalten (statt aufzureiben). Für die Evaluation formt sie die Erfolgsmaße neu: Statt nur zu fragen „verbesserte sich die Leistung?“, fragt DCog, ob die Verteilung der Kognition dauerhaftes Lernen, epistemische Handlungsfähigkeit und Bildungsgerechtigkeit unterstützt — eine Perspektive, die an die Anliegen [[ai-ed-evaluation|Evaluation von KI in der Bildung]] und [[learning-theories|Lerntheorien]] der Wissensdatenbank anschließt.
 
-Fowlin et al. (2026) operationalisieren diese Verteilung als zweiphasige Abfolge: Baue zuerst Kernkompetenzen ohne KI auf, führe dann KI als kognitiven Partner ein, dessen Vorschläge Studierende kritisch evaluieren, um automatisierungsbedingten Kompetenzverlust (Deskilling) zu verhindern ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
+Fowlin et al. (2026) operationalisieren diese Verteilung als zweiphasige Abfolge: Baue zuerst Kernkompetenzen ohne KI auf, führe dann KI als kognitiven Partner ein, dessen Vorschläge Studierende kritisch evaluieren, um automatisierungsbedingten [[deskilling|Kompetenzverlust]] (Deskilling) zu verhindern ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
 
 **Internalisierte gegenüber verteilter Meisterschaft.** Der Cognitive-Commons-Rahmen ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) unterscheidet Internalized Mastery (tiefes Domänenwissen in individuellen Köpfen) von Distributed Mastery (das Orchestrieren von Mensch-KI-Systemen) und argumentiert, Letzteres hänge über eine „Validation Tether“ von Ersterem ab: wirksame Überwachung verteilter/KI-Systeme setzt die internalisierte Expertise voraus, die diese Systeme möglicherweise untergraben. Das verschärft die Gestaltungsfrage von DCog — die Verteilung der Kognition darf nicht auf Kosten der Expertise gehen, die sie validiert.
 

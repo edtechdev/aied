@@ -1,7 +1,7 @@
 ---
 title: Personalisiertes Lernen
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-23T09:46:14-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -116,6 +116,8 @@ Personalisierung kann außerdem alle drei Lernendenvariablen in einer Pipeline a
 Sie ordnen Materialien mit dem leichtgewichtigen EASE-Recommender (AUROC 0.955), ordnen die Top 10 per DeepIRT-Kompetenzschätzungen neu (bestes MCC 0.34) und filtern Elemente heraus, die ein Survival Forest als hohes Abbruchrisiko markiert (C-Index 0.662).
 Die Einstiegsschwierigkeit jeder lernenden Person wird auf das Niveau gesetzt, dessen vorhergesagte Wahrscheinlichkeit einer richtigen Antwort am nächsten bei 0.75 liegt.
 
+Die Präferenz, die ein Personalisierungssystem liest, kann eine sein, die es selbst erzeugt hat. Über zwei Laborexperimente mit 61 Ingenieurstudierenden hinweg folgte die Präferenz für ähnliche Empfehlungen dem, was den Teilnehmenden angeboten worden war: Median 4,5 in der Kohorte ohne Genauigkeitsranking gegenüber 6,0 in beiden korrekt gerankten Kohorten. Die Präferenzfrage vor statt nach der Aufgabe zu stellen verschob sie ebenfalls, 3,0 gegenüber 6,0 in Kohorten von 15 und 16. Ein [[recommender-systems-and-learning-paths|Recommender]], der sich an geäußerte Präferenz anpasst, passt sich teilweise der Exposition an, die er selbst geschaffen hat ([[songer-choice-diversity-educational-recommender-systems-2024|Songer und Yamamoto, 2024]]).
+
 **Generative KI öffnet die Frage nach den Lernstilen neu, ohne sie zu entscheiden.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela und Kodagoda (2026)]] sichteten 41 Studien, die Generative KI auf VARK, Kolb, Felder-Silverman und Honey & Mumford abbilden, und fanden den Wert in multimodaler Flexibilität — derselbe Inhalt in mehreren Formaten zugleich — statt in der Passung zu einer festen Stilpräferenz. Das Review hält außerdem die langjährige Kritik fest, dass den Lerntheorien zu Lernstilen robuste empirische Evidenz fehlt.
 
 ## Wie stark die Evidenz ist
@@ -134,7 +136,7 @@ Die GRADE-Sicherheit wurde als sehr niedrig eingestuft. Die ehrliche Lesart ist,
 
 Ein wiederkehrendes Problem ist, dass „personalisiertes Lernen" ein breiter, lose definierter Überbegriff ist. Systematische Reviews ([[khalifeh-redefining-personalized-learning-ai-2026|Khalifeh et al., 2026]]) finden, dass [[adaptive-learning|adaptives Lernen]], individualisierte Instruktion, angepasstes Lernen und personalisiertes Lernen austauschbar genutzt werden, ohne universell akzeptierte Definition —, eine Quelle konzeptueller Mehrdeutigkeit, die Forschungssynthese und evidenzbasierte Praxis kompliziert. Das Feld fordert zunehmend ein einheitliches Rahmenwerk und eine Definition, sodass „personalisiert" eine präzise, evidenzgestützte Behauptung statt ein vages Label bezeichnet (ein Punkt, verstärkt durch die [[limitations-in-aied-research|Kritik der Wissensbasis an schwacher Konstruktnutzung]]).
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Lehrende**
 
@@ -153,9 +155,9 @@ Ein wiederkehrendes Problem ist, dass „personalisiertes Lernen" ein breiter, l
 - Vermischen Sie Personalisierung und Anpassung in den von Ihnen gemessenen Konstrukten nicht länger und benennen Sie explizit, welcher Mechanismus den Effekt erzeugt hat.
 - Berichten Sie normalisierten Lerngewinn als primäres Ergebnis; seine Seltenheit in der Literatur ist eine Lücke, die zu schließen ist, und keine Konvention, die zu übernehmen wäre.
 
-## Implikationen für die Praxis
+## Verbreitete Fehlvorstellungen
 
-**„Personalisiertes Lernen und adaptives Lernen sind dasselbe."** Adaptive Systeme sind ein *Mittel* zur Personalisierung, nicht ihre Definition. Personalisierung lässt sich ebenso durch statische Lernendenprofile, wahlbasierte Lernpfade oder die Anpassung durch menschliche Tutorinnen und Tutoren erreichen, die nie in Echtzeit adaptiert. Wer beide als Synonyme behandelt, lässt eine Schule, die reichhaltige Wahlmöglichkeiten für Lernende bietet, aber keine adaptive Engine, als unpersonalisiert erscheinen — und lässt ein eng adaptives Übungsprogramm lernendenzentrierter wirken, als es ist.
+**„Personalisiertes Lernen und adaptives Lernen sind dasselbe.“** Adaptive Systeme sind ein *Mittel* zur Personalisierung, nicht ihre Definition. Personalisierung lässt sich ebenso durch statische Lernendenprofile, wahlbasierte Lernpfade oder die Anpassung durch menschliche Tutorinnen und Tutoren erreichen, die nie in Echtzeit adaptiert. Wer beide als Synonyme behandelt, lässt eine Schule, die reichhaltige Wahlmöglichkeiten für Lernende bietet, aber keine adaptive Engine, als unpersonalisiert erscheinen — und lässt ein eng adaptives Übungsprogramm lernendenzentrierter wirken, als es ist.
 
 **„Personalisierung zahlt sich aus, indem sie mehr Stoff abdeckt."** Wo die Diagnose hinter einem Lernpfad tatsächlich validiert ist, zahlt sie sich aus, indem sie *die Belastung senkt statt die Abdeckung zu erhöhen*: Kürzeste-Pfad-Remediation umfasste durchschnittlich 3,82 Schritte und senkte die Lernzeit um 22,0% (57,6 gegenüber 73,8 Minuten), wobei die kognitive Belastung den Effekt trug. Der Nutzen liegt in weniger unnötigen Schritten, nicht in mehr Inhalt pro Stunde.
 

@@ -1,7 +1,7 @@
 ---
 title: Online-Lehre und -Lernen
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,7 +11,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ Online-Lehre und -Lernen nimmt mehrere verwandte Formen an, die das Medium teile
 - **Fernbildung.** Programme, gestaltet für Lernende, die remote studieren, oft im Maßstab und über Regionen hinweg (z. B. die 200K+ Lernenden der Open University). Fernlernen ist, wo 24/7-, kontext-eingebettete KI-Unterstützung und die Unmöglichkeit von Präsenz-Aufsicht am prominentesten sind. Vergleichende Evidenz aus südafrikanischer Lehrkräftevorbereitung zeigt, dass das Medium selbst mit Bereitschaft assoziiert ist: [[ai-training-science-teacher-tpack-distance-2026|Mnguni et al. (2026)]] berichteten einen Unterschied in [[self-report-measures|selbstberichtetem]] TPACK für KI-integrierten [[science-education|naturwissenschaftlichen Unterricht]] von 64,0 % gegenüber 47,4 % zwischen Studierenden im Abschlussjahr in campusbasierten und in Fernstudiengängen, wobei Pedagogical Knowledge an beiden Institutionen am schwächsten war. Das Muster warnt, dass Fernprogramme nicht annehmen können, dass dasselbe KI-Training dieselbe Bereitschaft produziert, und dass das Design des Trainings, nicht seine Anwesenheit, das ist, was sich unterscheidet.
 
 Zwei Standorte, die gemeinsam einen asynchronen Kurs belegten, erzeugten für mindestens eine von 19 Studierenden keine standortübergreifende Interaktion, sodass die gemeinsame Anmeldung ein Sachverhalt der Stundenplanung ist und kein Design, das den Peer-Kontext schafft, den ein Online-Kurs voraussetzt ([[aggarwal-genai-cybersecurity-2026|Aggarwal, 2026]]).
+
+**Der gepoolte Effekt ist klein und heterogen.** Eine Metaanalyse von 17 Studien (22 Effektstärken) im Online-Lernen fand ein gepooltes Hedges' g = 0,357 (95%-KI [0,148, 0,566], p = 0,006) bei I² = 74,945 %. Die Untergruppenschätzungen lagen deskriptiv höher für Blended-Formate (g = 0,480) als für vollständig online durchgeführte Kurse (g = 0,242) und für Interventionen von 4–8 Wochen Dauer (g = 0,548), doch die Autorinnen und Autoren bezeichnen diese Muster als explorativ, weil einige Untergruppen auf wenigen Studien ruhen ([[riyana-generative-ai-online-learning-meta-analysis-2026|Riyana, Rullyana & Susilana, 2026]]). Die Schätzung stützt einen bescheidenen durchschnittlichen Nutzen, keinen einheitlichen; die Schätzung für vollständig online durchgeführte Kurse ist die, die für Kurse ohne Präsenzanteil gilt.
 
 ## Chancen und Vorteile von KI für Online-Lehre und -Lernen
 
@@ -119,6 +121,7 @@ Welche Kombination eine Lehrkraft auch wählt, eine Einschränkung sollte sie pr
 
 - **Aktives und interaktives Lernen.** Strategien bevorzugen, die Studierende tun und denken lassen, statt passiv zu empfangen – [[active-learning|aktives Lernen]], interaktive Übungen und [[socratic-method|sokratischer]] Dialog. KI, die Schlussfolgern promptet (statt Antworten zu liefern), bewahrt den produktiven Kampf und [[desirable-difficulties|wünschenswerte Schwierigkeiten]], die dauerhaftes Lernen aufbauen.
 - **Gescaffoldete, angeleitete Unterstützung.** [[scaffolding|Scaffolding]] nutzen, das mit fortschreitenden Lernenden ausblendet, und [[self-regulated-learning|Selbstregulation]]-Unterstützung gestalten, damit Lernende ihr eigenes Lernen steuern statt vom Werkzeug abzuhängen.
+- **Für Unterbrechungen gestalten, nicht nur für Engagement.** Eine lernende Person, die nach einem Arbeitsanruf zurückkehrt, muss rekonstruieren, wo sie war, bevor sie fortfahren kann. Ein konzeptuelles Rahmenwerk ordnet dieses und vier weitere Bedürfnisse Lernender KI-gestütztem Design zu und schlägt eine kurze Wiederaufnahme-Notiz, die offene Frage und einen überschaubaren nächsten Schritt vor ([[shen-psychological-barriers-ai-online-learning-2026|Shen et al., 2026]]). Dasselbe Rahmenwerk warnt, dass häufige Aufforderungen und undurchsichtige Empfehlungen zu einer neuen Last werden können, sodass Wiederaufnahme-Unterstützung optional und während konzentrierter Arbeit still sein sollte.
 - **Kollaboratives und diskussionsbasiertes Lernen.** Online-Diskussionen und [[group-work|Gruppenarbeit]] absichtlich strukturieren; [[collaborative-learning|kollaborative Lern]]-Aktivitäten nutzen und, wenn KI teilnimmt, ihre Facilitation und ihre Rolle als Peer kalibrieren.
 - **Rolledesign ist die Intervention, nicht das Werkzeug.** In einem Online-Graduiertenkurs hob die Vergabe rotierender Moderations-, Analysten- und Argumentatorrollen an [[learners|Lernende]] und einen Partner mit generativer KI die Inhaltspunktzahlen von Gruppen-Mindmaps von M = 3.65 auf M = 4.59 auf einer 1-5-SOLO-Skala (z = 3.771, p < 0.001), während die Anzahl der Knoten und Zweige statistisch unverändert blieb ([[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]]).
 - **Authentisches, prozessoffenbarendes Assessment.** Hin zu [[authentic-assessment|authentischem Assessment]] und Assessments bewegen, die Prozess erfassen – Entwürfe, mündliche Verteidigungen, Selbsterklärung, reflexive [[eportfolio|Portfolios]] –, die KI-resistenter sind und echtes Verständnis offenbaren.

@@ -1,7 +1,7 @@
 ---
 title: Sokratische Methode
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,7 +12,7 @@ connected_resources: [matt-pocock-skills, context-aideatext]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,8 @@ Der sokratische Ansatz verkörpert unmittelbar das Prinzip aus [[llm-training-an
 
 Die Gestaltung von Hinweisen hat eine dokumentierte Form in einer Domäne, die diese Seite sonst nicht abdeckt. In einer Revisionsaufgabe in der Zweitsprache mit 58 Universitätsstudierenden auf CEFR A1–B1 gab das Design geführte Hinweise und verlangte, dass Lernende die Korrektur erschließen, statt sie zu erhalten ([[lukesova-clue-before-correction-2026|Lukešová & Jennings, 2026]]). Reduzierte kognitive Last und personalisierte Revisionspfade wurden vor allem für Lernende berichtet, die bereits genug Vorwissen hatten, um auf einen Hinweis zu handeln, und die Feedbacktiefe variierte damit, wie gut die studierende Person promptete. Das Zurückhalten der Korrektur hat also einen Kompetenzboden, was das Kalibrierungsproblem in einer Form ist, die eine Studie messen kann.
 
+Die dialogische Ebene lässt sich darauf beschränken, Belege anzuführen statt zu behaupten: Wenn ETQ-AI Lehrkräfte einlädt, gegen ein Fehlvorstellungs-Item zu argumentieren, ist Widerspruch die beabsichtigte Reaktion, und das Argument auszuhalten ist, was zählt ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
+
 ## Belege für die Wirksamkeit
 
 Ein eigens entwickelter sokratischer KI-Chatbot, der in einem großen Einführungskurs zur Mechanik (150 Studierende im ersten Jahr aus [[stem-education|STEM]]-Fächern) eingesetzt wurde, erzeugte messbare Zuwächse im Schlussfolgern:
@@ -99,7 +101,7 @@ Die stärkste kausale Unterstützung für Einschränkung zeigt in die andere Ric
 
 In der [[medical-education|klinischen]] Gesprächsschulung ließ [[ai-standardized-patient-scaffolding-medical-2026|der MeduAI-SP-Versuch (Yang et al., 2026)]] den [[pedagogical-agent|Tutor-Agenten]] sokratische Impulse nur bei einem markierten Bedarf geben — fehlende zentrale Anamnese, vorzeitiger Abschluss, Gesprächssackgasse oder Kommunikationsbruch — und formulierte sie als reflexive Fragen, etwa ob die gesammelten Informationen ausreichten, um die führende Diagnose zu stützen. Studierende, die mit diesem sokratischen Scaffolding geschult wurden, erzielten beim beobachtbaren Checklistenpunkt „Empathie ausdrücken" 31 Prozentpunkte mehr (holm-korrigiertes P = 8,30e-4) und 0,90 Punkte mehr in der 1–5-OSCE-Kommunikationsdomäne (P = 4,50e-4), was nicht-antwortgebendes Fragen mit messbaren Zuwächsen in patientenzentrierter Kommunikation verknüpft statt mit diagnostischer Genauigkeit (84% gegenüber 86%; P = 1,000).
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] kartierten einen achtstufigen GenAI-sokratischen Workflow in einem Grundstudienkurs und fanden, dass 22 von 45 Reflexionen explizite metakognitive Sprache enthielten, während die Bewertungen der Schritte hoch ausfielen; ein Lernergebnis wurde nicht gemessen.
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] kartierten einen achtstufigen GenAI-sokratischen Workflow in einem [[undergraduate-education|Grundstudienkurs]] und fanden, dass 22 von 45 Reflexionen explizite metakognitive Sprache enthielten, während die Bewertungen der Schritte hoch ausfielen; ein Lernergebnis wurde nicht gemessen.
 
 Treue ist durch Konfiguration nicht garantiert: Eine zweckbestimmt konfigurierte ISLE-Facilitatorin stellte die von den Studierenden invertierte Reihenfolge „Vorhersage vor Test" wieder her, produzierte aber, als sie gedrängt wurde, „uns einfach zu sagen", welche Dose mehr wog, Massenwerte, die niemand gemessen hatte, und überschritt damit die Grenze vom Fragen zum Erfinden von Daten ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
 

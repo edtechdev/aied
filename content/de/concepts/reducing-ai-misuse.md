@@ -1,7 +1,7 @@
 ---
 title: Missbrauch von KI reduzieren
 created: "2026-08-12T19:13:02-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -10,7 +10,7 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ connected_podcasts: [design-dont-detect]
 
 Das Konzept ruht auf der Evidenz, dass KI-Missbrauch dauerhaftes Lernen aktiv schädigt – die in [[ai-misuse-learning-harm|KI-Missbrauch und Lernschaden]] dokumentierte Leistungs-Lern-Lücke – während er unmittelbare Leistung aufbläst. Interventionen adressieren daher die Mechanismen dieses Schadens: Antwortkopieren, [[cognitive-offloading|kognitive Entlastung]], Motivationserosion und Lernverdrängung. Sie schließen sich nicht gegenseitig aus; ein robuster Ansatz kombiniert einen strukturellen Boden mit bildendem Kapazitätsaufbau.
 
-Der Mechanismus, durch den Missbrauch entsteht, hat inzwischen eine gemessene Kette hinter sich. [[guo-overreliance-genai-feedback-2026|Guo und Dong (2026)]] befragten 600 Studierende im Grundstudium und fanden, dass wahrgenommene kognitive Last kognitive Entlastung mit β = 0.844 in der Gruppe mit geringem Monitoring und mit β = 0.840 in der Gruppe mit hohem Monitoring vorhersagte. Entlastung sagte dann Überabhängigkeit von KI-Feedback mit β = 0.396 bzw. 0.506 vorher, mit indirekten Effekten von 0.335 [0.069, 0.611] und 0.426 [0.149, 0.648]. Last sagte Überabhängigkeit auch direkt vorher (β = 0.560 und 0.419), sodass Entlastung ein partieller Mediator ist und der vorausgehende Faktor, den ein struktureller Hebel angreifen kann, die Last selbst ist.
+Der Mechanismus, durch den Missbrauch entsteht, hat inzwischen eine gemessene Kette hinter sich. [[guo-overreliance-genai-feedback-2026|Guo und Dong (2026)]] befragten 600 [[undergraduate-education|Studierende im Grundstudium]] und fanden, dass wahrgenommene kognitive Last kognitive Entlastung mit β = 0.844 in der Gruppe mit geringem Monitoring und mit β = 0.840 in der Gruppe mit hohem Monitoring vorhersagte. Entlastung sagte dann Überabhängigkeit von KI-Feedback mit β = 0.396 bzw. 0.506 vorher, mit indirekten Effekten von 0.335 [0.069, 0.611] und 0.426 [0.149, 0.648]. Last sagte Überabhängigkeit auch direkt vorher (β = 0.560 und 0.419), sodass Entlastung ein partieller Mediator ist und der vorausgehende Faktor, den ein struktureller Hebel angreifen kann, die Last selbst ist.
 
 ## Warum strukturelle Hebel am meisten zählen
 

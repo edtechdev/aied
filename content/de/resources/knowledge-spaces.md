@@ -34,7 +34,7 @@ ai_assist:
 
 ## Was man damit tun kann
 
-Vier Phasen ordnen die Skills. Die Domänenanalyse extrahiert Einheiten und zerlegt Lernziele; der Strukturaufbau erstellt die Voraussetzungsrelation und zählt zulässige Zustände, Ränder und Lernpfade auf; die Anwendung umfasst adaptive Bewertung mit BLIM oder PoLIM, personalisierte Materialerzeugung und Just-in-Time-Vorlesungsplanung; die Pflege aktualisiert die Struktur, wenn sich ein Curriculum ändert. Der Validierungs-Skill prüft mathematische und didaktische Eigenschaften, bevor die Struktur verwendet wird. Das Projekt verankert die Pipeline in der Knowledge Space Theory, kompetenzbasierter KST, Formaler Begriffsanalyse und Evidence-Centered Design, mit einer Bibliografie von mehr als 60 Referenzen.
+Vier Phasen ordnen die Skills. Die Domänenanalyse extrahiert Einheiten und zerlegt Lernziele; der Strukturaufbau erstellt die Voraussetzungsrelation und zählt zulässige Zustände, Ränder und Lernpfade auf; die Anwendung umfasst adaptive Bewertung mit BLIM oder PoLIM, personalisierte Materialerzeugung und Just-in-Time-Vorlesungsplanung; die Pflege aktualisiert die Struktur, wenn sich ein [[curriculum-design|Curriculum]] ändert. Der Validierungs-Skill prüft mathematische und didaktische Eigenschaften, bevor die Struktur verwendet wird. Das Projekt verankert die Pipeline in der Knowledge Space Theory, kompetenzbasierter KST, Formaler Begriffsanalyse und Evidence-Centered Design, mit einer Bibliografie von mehr als 60 Referenzen.
 
 ## Für wen es gedacht ist
 

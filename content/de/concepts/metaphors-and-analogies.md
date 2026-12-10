@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 translation_of: "concepts/metaphors-and-analogies"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -65,7 +65,7 @@ Studierende zeigen eine ähnliche Bandbreite. [[genai-professionalization-metaph
 
 Die übergreifende Erkenntnis lautet, dass Metaphern Aufschluss über Erwartungen geben. Ein Studierender, der ein LLM als Orakel bezeichnet, verwendet nicht einfach ein farbenfrohes Wort. Die Bezeichnung lässt vorhersagen, was diese Person tun wird, wenn das Modell falsch liegt, und was sie über die Überprüfung von Ergebnissen glauben wird. Eine Lehrperson, die es eine Suchmaschine nennt, ist nicht einfach unpräzise. Die Bezeichnung lässt vorhersagen, was sie ihre Studierenden damit tun lassen wird. Deshalb können Programme der [[educational-development|Hochschuldidaktik]] die Erhebung von Metaphern einsetzen, bevor sie Richtlinien oder Prüfungsformen neu gestalten, und deshalb brauchen [[engineering-education|Ingenieurausbildung]] und [[cs-education|CS-Ausbildung]] [[discipline-specific-aied|disziplinspezifische]] Gespräche statt einer einzigen institutionsweiten Definition.
 
-[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] verankerte die Assistenten-Metapher im Lehrplan: 72 Bachelorstudierende stellten einen namentlich benannten Assistenten ein und verfassten dessen Stellenbeschreibung sowie Aufgabenbereich. Diese Rahmung veränderte die Frage, die die Studierenden stellten — weg davon, ob der Einsatz von KI erlaubt war, hin dazu, ob eine Aufgabe in den von ihnen definierten Aufgabenbereich fiel. Die Aufgabenlisten aller Studierenden schlossen nicht deklariertes Copy-Paste und das vollständige Erledigen von Aufgaben aus, während 81% den Assistenten für Übungsfragen und Korrekturlesen einsetzten.
+[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] verankerte die Assistenten-Metapher im Lehrplan: 72 [[undergraduate-education|Bachelorstudierende]] stellten einen namentlich benannten Assistenten ein und verfassten dessen Stellenbeschreibung sowie Aufgabenbereich. Diese Rahmung veränderte die Frage, die die Studierenden stellten — weg davon, ob der Einsatz von KI erlaubt war, hin dazu, ob eine Aufgabe in den von ihnen definierten Aufgabenbereich fiel. Die Aufgabenlisten aller Studierenden schlossen nicht deklariertes Copy-Paste und das vollständige Erledigen von Aufgaben aus, während 81% den Assistenten für Übungsfragen und Korrekturlesen einsetzten.
 
 Ein [[philosophy-of-ai-in-education|philosophischer]] Strang treibt die Metapher in eine andere Richtung: [[daoism-ai-education-philosophy-2026|Xie (2026)]] schlägt „Zhenren“ als Gegenideal zum algorithmisch verwalteten Lernenden vor und behandelt das Bild als eine Möglichkeit, über Bildungsziele zu argumentieren, statt einen technischen Prozess zu erklären.
 

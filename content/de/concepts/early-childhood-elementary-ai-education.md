@@ -1,7 +1,7 @@
 ---
 title: Frühkindliche Bildung
 created: "2026-08-25T13:30:00-04:00"
-updated: "2026-11-07T20:28:28-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, computational-thinking]
 pedagogy: [well-being]
@@ -9,7 +9,7 @@ connected_faqs: [ai-guidance-children-under-13]
 level: [k 12, preschool]
 confidence: high
 translation_of: concepts/early-childhood-elementary-ai-education
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T09:40:58-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -95,6 +95,8 @@ Da junge Lernende verletzlich sind und ihre Nutzung von KI weniger gut selbst re
 Ein Vergleich von vier Ländern verdeutlicht die Lücke in den Curricula: Die nationalen Richtlinien für frühkindliche Bildung in Japan, Südkorea und China enthalten keine expliziten Bezüge zur AI Literacy (der Aktionsplan auf Stadtebene von Shanghai ist die einzige Ausnahme, benennt jedoch keine Lernprogressionen), während Australien nur eine begrenzte, ungleichmäßige Übereinstimmung aufweist — am stärksten in der Interaktion mit AI-Agenten, nicht vorhanden im Verständnis von Mensch-AI-Beziehungen — und AI Literacy damit dem häuslichen Umfeld überlässt ([[ai-literacy-ecec-curricula-four-country-2026|Cohrssen et al. (2026)]]).
 
 Ein erstes Neuroimaging-Fenster zu dieser Frage öffnet sich mit einem Vorbehalt: 6–7-jährige Kinder, die in einem MRT-Scanner ein fünfminütiges gesprochenes Gespräch mit ChatGPT führten, zeigten bei vergleichbaren Kreativitätswerten eine schwächere netzwerkinterne Konnektivität als Erwachsene im frontoparietalen Kontrollnetzwerk, im Salienznetzwerk und im dorsalen Aufmerksamkeitsnetzwerk, und ihnen fehlte jene Kopplung von Kreativität und Konnektivität, die Erwachsene aufwiesen. Da diese Exekutivfunktionen in der ersten Klasse noch unreif sind, deuten die Autoren das Ergebnis als relevant für die Debatte um das Mindestalter — wobei sie einen Framing-Confound und das Fehlen einer Kontrollgruppe ohne ChatGPT als Grenzen dessen benennen, was die Studie tatsächlich klärt ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]).
+
+**In frühkindlichen Einrichtungen ist generative KI als Bürosoftware angekommen.** Fünfundsiebzig australische Fachkräfte beschrieben die Nutzung [[generative-ai|generativer KI]] für Verwaltung, Planung und Assessment, Familienkommunikation und berufliche Entwicklung — und in keinem Fall während der Kontaktzeit mit Kindern ([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani et al., 2027]]). Der Nutzen sind Zeit und analytisches Scaffolding für die Dokumentation; die Kosten wachsen mit der Breite, von der Privatsphäre der Kinder und unechtem Ton bei einem Zweck bis zu professioneller Entfremdung und Sorgen um Daten-Governance bei vier. Eine Sektorpolitik, die den Einsatz im Klassenzimmer voraussetzt, zielte auf die falsche Tür.
 
 ## Verbreitete Fehlvorstellungen
 

@@ -6,7 +6,7 @@ summary: "Ein Field Guide für Lehrkräfte zum Bauen einer statischen Bildungswe
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -31,11 +31,13 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
 updated: "2026-11-29T11:25:55-05:00"
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-**The Vibe-Coding Center** ist Miguel Guhlins kostenloser Field Guide für eine Lehrkraft, die mit einem KI-Coding-Assistenten eine kleine statische Bildungswebsite per [[vibe-coding|Vibe Coding]] bauen will – ein Exit Ticket, ein Quiz, ein Klassenportfolio –, ohne einen offengelegten API-Schlüssel oder Daten von Lernenden mit auszuliefern.
+**The Vibe-Coding Center** ist Miguel Guhlins kostenloser Field Guide für eine [[teacher-role|Lehrkraft]], die mit einem KI-Coding-Assistenten eine kleine statische Bildungswebsite per [[vibe-coding|Vibe Coding]] bauen will – ein Exit Ticket, ein Quiz, ein Klassenportfolio –, ohne einen offengelegten API-Schlüssel oder Daten von Lernenden mit auszuliefern.
 
 ## Was man damit tun kann
 
@@ -47,7 +49,7 @@ Die begleitende Seite mit [EduSynth-Hub-Beispielen](https://mguhlin.github.io/fu
 
 ## Für wen es gedacht ist
 
-Lehrkräfte und [[learning-design|Instructional Designer]] in K-12 und Hochschule, die beschreiben können, welches Werkzeug sie wollen, und bereit sind zu prüfen, was der Assistent erzeugt hat. Es eignet sich auch für einen Fachbereich, der eine gemeinsame Checkliste will, bevor jemand ein schülerseitiges Werkzeug veröffentlicht, und für Lehrende, die [[ai-literacy|KI-Kompetenz]] durch Bauen statt durch Kritik vermitteln.
+Lehrkräfte und [[learning-design|Instructional Designer]] in [[k-12|K-12]] und [[higher-ed|Hochschule]], die beschreiben können, welches Werkzeug sie wollen, und bereit sind zu prüfen, was der Assistent erzeugt hat. Es eignet sich auch für einen Fachbereich, der eine gemeinsame Checkliste will, bevor jemand ein schülerseitiges Werkzeug veröffentlicht, und für Lehrende, die [[ai-literacy|KI-Kompetenz]] durch Bauen statt durch Kritik vermitteln.
 
 ## Anmerkungen und Vorbehalte
 

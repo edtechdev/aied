@@ -1,13 +1,13 @@
 ---
 title: "Modellierung der Lernenden und adaptive Instruktion"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -19,9 +19,11 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [learners, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
+connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -98,7 +100,9 @@ Physiologische und Blick-Signale erweitern die Modellierungsbasis: Eye-Tracking,
 Verborgene Fehlvorstellungen zeigen dasselbe Versagen von der anderen Seite: [[correct-answer-trap-misconceptions|Imran und Bulathwela (2026)]] fanden, dass ein feinabgestimmter Klassifikator 57.4% der durch fehlerhaftes Schlussfolgern erreichten korrekten Antworten fing, und bei einer Prävalenz von 1.6% ließ selbst ein 83.6%-genaues Schlussfolgermodell 8 Fehlalarme pro Detektion — weshalb auf Korrektheit beruhende Meisterschaftssignale sowohl unvollständig als auch teuer zu reparieren sind.
 
 **Wie ein Modell validiert wird, ist selbst eine Validitätsfrage.** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan und Carvalho (2025)]] zeigen, dass populäre Lernendenmodelle (BKT, BKT-with-Forgetting, AFM) menschliches Lernen nur zu erfassen scheinen, wenn sie rückwirkend auf einen vollständigen mehrsitzungsbasierten Datensatz angepasst werden; unter zeitbasierter (walk-forward) Kreuzvalidierung — eine künftige Sitzung aus früheren vorherzusagen, wie solche Modelle tatsächlich eingesetzt werden — überschätzen sie Leistung, verfehlen den [[retrieval-spacing-interleaving|Spacing-Effekt]] und ordnen Übungsbedingungen falsch. Weil vergessenserweiterte und vergessensfreie Modelle über Sitzungen hinweg etwa gleich abschnitten, schließen die Autoren, dass Vergessen oft in Lernendenparameter absorbiert wird statt echt repräsentiert zu sein. Die Lektion für die Familie ist, dass eine treue Repräsentation der lernenden Person so validiert werden muss, wie sie genutzt wird — und dass das Vermengen von Leistung im Moment mit langfristigem Behalten Modelle erzeugt, die genau aussehen, Lernende aber falsch darstellen.
-[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi und Robb (2026)]] zeigen dasselbe Versagen aus der Seite des Klassifikators: das Ableiten von Lernstildimensionen aus den Dialogen zum [[problem-solving|Problemlösen]] von 153 Studierenden im Grundstudium wirkte bei der Genauigkeit moderat, bis der Recall pro Klasse Mehrheitsklassen-Prädiktion offenlegte, wobei intuitive und globale Lernende systematisch unteridentifiziert wurden und Few-Shot-Beispiele den Bias der Mehrheitsklasse manchmal verstärkten.
+[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi und Robb (2026)]] zeigen dasselbe Versagen aus der Seite des Klassifikators: das Ableiten von Lernstildimensionen aus den Dialogen zum [[problem-solving|Problemlösen]] von 153 [[undergraduate-education|Studierenden im Grundstudium]] wirkte bei der Genauigkeit moderat, bis der Recall pro Klasse Mehrheitsklassen-Prädiktion offenlegte, wobei intuitive und globale Lernende systematisch unteridentifiziert wurden und Few-Shot-Beispiele den Bias der Mehrheitsklasse manchmal verstärkten.
+
+**Ein Update kann eine lernende Person revidieren, über die nichts Neues gelernt wurde.** Wenn Studierende, Aufgaben und Konzepte sich einen Message-Passing-Graphen teilen, stört die Einschreibung einer lernenden Person beim nächsten Refresh die Einbettungen von Nachbarn mehrere Hops entfernt, sodass sich das Profil einer zurückkehrenden lernenden Person ohne neue Belege über sie verschiebt. Ein Continual-Learning-Wrapper um drei Graph-Backbones der [[cognitive-diagnosis|kognitiven Diagnose]] schlägt naives Fine-Tuning in den meisten Einstellungen, doch das Vergessen bleibt für jedes Paar negativ, und auf ASSIST-17 mit SeGCD vergaß der Wrapper mehr als das Fine-Tuning (AF-ACC −0,2093 gegenüber −0,1654), weshalb nur die Berichterstattung pro Kohorte zeigt, welche Lernenden sich verschoben haben ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Modellierung im LLM-Zeitalter
 
@@ -117,6 +121,12 @@ Ein Black-Box-Schätzer kann auch in ein kleines selbst-erklärendes Modell dest
 ## Verbindungen zu anderen Konzepten
 
 Modellierung der Lernenden und adaptive Instruktion speisen [[learning-analytics|Learning Analytics]] ([[visualization|Dashboards]] und Interventionen), [[formative-assessment|formatives Assessment]] (analyticsgetriebenes Assessment), und [[feedback|Feedback]] (was das System der lernenden Person sagt). Es verbindet sich mit [[ai-education|KI in der Bildung]] als Kernstrang von KI für die Bildung.
+
+## Der Wortschatz des digitalen Zwillings
+
+Ein Studierendenmodell als **digitalen Zwilling** zu bezeichnen ist üblich geworden, und die Metapher trägt eine nützliche und eine falsche Idee. Nützlich: Ein Modell kann aus laufenden Daten aktuell gehalten und vorwärts gerechnet werden, und genau das brauchen [[simulating-students|simulierte Studierende]], um sich wie eine bestimmte lernende Person zu verhalten statt wie eine durchschnittliche. Falsch: Der Zwilling eines Laboraufbaus spiegelt den Zustand eines physikalischen Systems exakt, und kein Studierendenmodell tut das — es schließt mit Fehler aus spärlichen Belegen.
+
+Der Begriff lohnt sich also für Geräte und für [[virtual-labs|virtuelle und entfernte Labore]], und er sollte durch „Modell" ersetzt werden, wenn es um einen Menschen geht. Der Zwilling einer lernenden Person lässt sich nicht wie der einer Maschine gegen eine Grundwahrheit kalibrieren.
 
 ## Verbreitete Fehlvorstellungen
 

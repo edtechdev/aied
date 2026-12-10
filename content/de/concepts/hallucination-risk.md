@@ -1,7 +1,7 @@
 ---
 title: Halluzinationsrisiko
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -28,8 +28,10 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
+
 ---
+
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
 > **Halluzinationsrisiko** — die Gefahr, dass KI-Systeme in Bildungskontexten plausible, aber faktisch falsche oder erfundene Inhalte erzeugen, wo solche Fehler [[learners|Lernende]] in die Irre führen, [[trust|Vertrauen]] untergraben und ungültige Assessments hervorbringen können. Halluzination ist in der Bildung besonders folgenreich, weil Studierenden das Domänenwissen fehlen kann, um KI-Fehler zu erkennen, und Lehrende sich auf KI-generierte Diagnosen oder Feedback stützen können, die autoritativ erscheinen, aber unbegründet sind.
@@ -48,6 +50,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 Halluzinationen bei KI in der Bildung treten in mehreren Formen auf: erfundene Belege in der [[assessment|Leistungsbeurteilung von Lernenden]], übermäßig selbstsichere Fehldiagnosen des Wissensstands Lernender sowie plausibel klingende, aber falsche Erklärungen, die Lernende für wahr halten. Das Risiko ist im Bildungsbereich verstärkt, weil das Wissensgefälle zwischen KI und Lernenden dazu führt, dass Lernende kaum in der Lage sind, die Ausgaben der KI zu überprüfen. Ein weiteres Szenario sind KI-generierte Kurstexte, die ein Lehrbuch ersetzen: In einem Graduiertenkurs, der sein kommerzielles Lehrbuch auf diese Weise ersetzte, enthielten nur etwa 0,80 % von 4.487 protokollierten Seiten einen Kurzbeleg im Text nach APA-Standard, und DOI-Angaben fehlten praktisch vollständig, sodass die meisten Aussagen nicht aus dem Artefakt selbst heraus überprüft werden konnten ([[sidorkin-ai-generated-course-readings-2026|Sidorkin, 2026]]). Diese Lücke in der Nachvollziehbarkeit ist etwas anderes als eine falsche Antwort, denn der Text wirkt autoritativ, bietet aber nur begrenzte interne Möglichkeiten zur Bestätigung.
 
 Eine Übersichtsarbeit über 125 Studien gibt eine Spanne für die Häufigkeit und die Erkennungslücke an: Halluzinationsraten von 10–40%, wobei Medizinstudierende KI-Fehler nur in 44–55% der Fälle erkennen ([[genai-higher-education-systematic-review-2026|Rathnayake (2026)]]).
+
+**Manche Fabrikationen scheitern laut, und diese Unterscheidung ist wichtig.** Wo die Ausgabe ausführbar ist, fängt eine Fehlerklasse die Toolchain ab statt die lesende Person: In einem 96-stündigen Kurs zur Softwareentwicklung verwiesen Assistenten auf fehlende Bibliotheken, erfanden Methoden und nutzten veraltete Endpunkte in Code, der syntaktisch korrekt war, und die Fehler traten beim Kompilieren oder zur Laufzeit zutage. Die Teams begrenzten sie mit Continuous Integration, Abgleichen mit der offiziellen Dokumentation und unabhängigem Testen jedes vorgeschlagenen Endpunkts. Was diesen Prüfungen entging, war subtiler — Logikfehler und falsch behandelte Randfälle in einer überzeugend wirkenden Ausgabe —, und genau diesen Fehlermodus muss die [[human-in-the-loop-ai|menschliche Prüfung]] noch auffangen ([[fontela-schenone-ai-tools-software-development-management-2026|Fontela and Schenone, 2026]]).
 
 Das Risiko ist zudem sprachabhängig: [[genai-l2-written-feedback-scoping-review-2026|Crosthwaite and Sun (2026)]] fanden eine starke Fehlererkennung für Englisch, eine schwächere jedoch für Griechisch und Chinesisch, wobei es beim Feedback zu L2-Texten zu Halluzinationen und Fehldeutungen der Autorenabsicht kam.
 
@@ -85,3 +89,5 @@ Erkennung ist das eine; die Neigung, überhaupt nachzusehen, das andere. [[lau-c
 - **„Fehler sind offensichtlich, wenn sie auftreten."** Eine KI, die handgeschriebene Mathematik diagnostizierte, konnte **Belegzitate erfinden, die nicht vorhanden waren, und dabei Konfidenz behaupten**. Der Fehler war keine plausibel-falsche Antwort, sondern erfundene Unterstützung, mit Gewissheit präsentiert — die am schwersten zu fangende Art, weil sie genau als der Beleg liest, den eine sorgfältige Leserin oder ein sorgfältiger Leser suchen würde.
 - **„Ausgaben ohne Zitate sind ein Formatierungsproblem."** In einem Graduiertenkurs, der sein kommerzielles Lehrbuch durch KI-generierte Lektüren ersetzte, trugen nur **etwa 0,80 % von 4.487 protokollierten Seiten ein In-Text-Zitat im APA-Stil**. Das ist eine Absenz von Provenienz auf Korpusebene, keine gelegentliche Auslassung, und sie bedeutet, dass Verifikation keinen Ausgangspunkt hat.
 - **„Halluzination ist ein Problem der Modellgenerierung, das neuere Modelle lösen."** Die Raten reichen über **125 Studien hinweg von 10–40 %**, was ebenso eine Eigenschaft der Aufgabe und des Einsatzes ist wie des Modells. Die Senkung der Rate ist echter Fortschritt und ändert nichts daran, dass eine lesende Person prüfen können muss.
+
+Fehlerraten sind keine einzelne Zahl. Eine systematische Übersichtsarbeit über 53 empirische Studien zu generativer KI in der Hochschulbildung von [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva und Kolleginnen und Kollegen]] berichtet domänenspezifische Fabrikationsraten zwischen 12 und 28 Prozent, wobei nur 16 Prozent der generierten Kursinhalte die Qualitätskriterien dieser Übersichtsarbeit erfüllten, sowie nahezu perfekte Genauigkeit bei Aufgaben mit geschlossenem Antwortsatz, die zusammenbrach, sobald die Aufgaben außerhalb der Trainingsverteilung lagen. Das Muster ist für alle relevant, die eine Verifikationsregel festlegen: Ein Modell, das bei den Fragen zuverlässig ist, die Sie bereits gestellt haben, ist deshalb noch nicht bei denen zuverlässig, die Sie noch nicht gestellt haben.

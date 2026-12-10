@@ -1,7 +1,7 @@
 ---
 title: LLM-Training und Feinabstimmung
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
 connected_resources: [omniedu]
@@ -14,7 +14,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-29T02:35:00-05:00"
+source_updated: "2026-12-09T10:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -27,8 +27,10 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [llm, ai-technologies, rag, prompt-engineering, reinforcement-learning, intelligent-tutoring, adaptive-learning, automated-assessment, automated-essay-scoring, ai-feedback-quality, educational-nlp, simulating-students, student-modeling, open-source, benchmark, assessment-validity, pedagogical-safety, ai-sycophancy, hallucination-risk, privacy, human-in-the-loop-ai, metacognition, scaffolding, ai-education]
-connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, tact-pedagogically-adaptive-esl-tutoring, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, jeon-isd-agent-bench-2026, wang-socratic-guides-heuristic-reinforcement-learning-2026, special-r1-rl-special-education, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, lee-pedagogy-r1-pedagogical-large-reasoning-model-2025, omniedu-open-educational-foundation-models-2026, garrod-edu-qurating-educational-data-curation-2026, lora-finetuned-control-systems-course-qa-2026, aiawe-automated-writing-evaluation, llm-graders-computer-science-exams-2026, iks-instruct-dataset-indian-knowledge, llm-children-reading-story-generation, bert-discourse-english-teaching-2026, nuclear-diffusion-text-to-image-learning-2026, distilling-self-explaining-lm-learning-analytics-2026, llm-unlearning-math-privacy, reflection-level-classification-hungarian-essays-2026, multimodal-item-parameter-estimation-2026, know-when-to-trust-ai-scoring-reliability-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, customizing-ai-writing-pedagogy-systematic-review-2026, gpt-item-generation-l2-listening-2026, wraft-automated-writing-evaluation-argumentative-2026, educational-llm-alignment, yasar-llms-iterative-pedagogical-design-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, hazra-safetutors-pedagogical-safety-2026, reddig-maclellan-personalized-feedback-llm-2026, simulated-students-tutoring-dialogues-2026, inside-llm-student-simulator-reasoning-2026, history-aware-student-simulation, liang-k12-kgraph-curriculum-knowledge-graph-2026]
+connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, tact-pedagogically-adaptive-esl-tutoring, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, jeon-isd-agent-bench-2026, wang-socratic-guides-heuristic-reinforcement-learning-2026, special-r1-rl-special-education, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, lee-pedagogy-r1-pedagogical-large-reasoning-model-2025, omniedu-open-educational-foundation-models-2026, garrod-edu-qurating-educational-data-curation-2026, lora-finetuned-control-systems-course-qa-2026, aiawe-automated-writing-evaluation, llm-graders-computer-science-exams-2026, iks-instruct-dataset-indian-knowledge, llm-children-reading-story-generation, bert-discourse-english-teaching-2026, nuclear-diffusion-text-to-image-learning-2026, distilling-self-explaining-lm-learning-analytics-2026, llm-unlearning-math-privacy, reflection-level-classification-hungarian-essays-2026, multimodal-item-parameter-estimation-2026, know-when-to-trust-ai-scoring-reliability-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, customizing-ai-writing-pedagogy-systematic-review-2026, gpt-item-generation-l2-listening-2026, wraft-automated-writing-evaluation-argumentative-2026, educational-llm-alignment, yasar-llms-iterative-pedagogical-design-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, hazra-safetutors-pedagogical-safety-2026, reddig-maclellan-personalized-feedback-llm-2026, simulated-students-tutoring-dialogues-2026, inside-llm-student-simulator-reasoning-2026, history-aware-student-simulation, liang-k12-kgraph-curriculum-knowledge-graph-2026, gao-homework-in-the-wild-mllm-perception-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -85,6 +87,7 @@ Das Muster wiederholt sich über sehr unterschiedliche Aufgaben hinweg:
 - **Assessment-Zuverlässigkeit, günstig.** Ein einzelner LoRA-Adapter, trainiert auf etwa **3.900** gepoolten benoteten Beispielen, brachte fünf kleine offene Modelle (4B–30B) auf Parität oder besser mit einem menschlichen Bewertenden über zwei Informatik-Klausuren hinweg, und löschte Persona-Empfindlichkeit fast aus (Drift ≤ 0,32 MAE) ([[llm-graders-computer-science-exams-2026|Habibullah, 2026]]). Ein Adapter, ein Datensatz, mehrere Basismodelle — das ist die Gestalt eines praktischen Einsatzes.
 - **Selektive Automatisierung.** Konfidenz war ein verlässlicher Prädiktor für Bewertungsfehler (β = −0,602, p < .001). Die 20 % am wenigsten konfidenten Antworten an menschliche Prüfung zu routen, bewegte ein feinabgestimmtes GPT-3.5-Modell von r = 0,781 auf **r = 0,822** (RMSE 0,5990 → 0,5544), während es manuelle Bewertungsarbeit um etwa **80 %** senkte ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]). Feinabstimmung ersetzt hier den Menschen nicht; sie macht die Aufmerksamkeit des Menschen bezahlbar.
 - **Konstrukte messen, die Sie sonst von Hand bewerten würden.** Feinabgestimmte ungarische Transformer (hubert-base-cc, PULI-BERT-Large) wurden gegen TF-IDF-Merkmale und Qwen3-Einbettungen für die Bewertung [[reflection|reflektierenden Schreibens]] in der [[teacher-education|Lehrkräftebildung]] gebenchmarkt ([[reflection-level-classification-hungarian-essays-2026|Csibi et al., 2026]]), und ein feinabgestimmtes [[multimodal|multimodales]] Modell (auf Qwen3.5 basierend) wurde gezeigt, Item-Charakteristik-Kurven für Multiple-Choice-Items zu rekonstruieren, wobei es die in 3PL- und MCM-Kurven kodierten Antwortmuster lernt statt sie gesagt zu bekommen ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]).
+- **Robustheitstraining holt einen Teil einer Einsatzlücke zurück, nicht die ganze.** Selbstausrichtungstraining auf den eigenen verifizierten Antworten eines Modells plus synthetisch verschlechterten Ansichten gewann 7,0 bis 9,0 Punkte einer durchschnittlichen Lücke von 33,9 Punkten zwischen sauberen und fotografierten Hausaufgabenbildern zurück, zum Preis von 2 bis 3 Punkten Genauigkeit bei sauberen Bildern ([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al., 2026]]). Auf die Verteilung hinzutrainieren, der das Modell tatsächlich begegnen wird, lohnt sich, aber der Tausch ist explizit und nicht kostenlos.
 
 ## Parametereffiziente Anpassung in der Praxis
 

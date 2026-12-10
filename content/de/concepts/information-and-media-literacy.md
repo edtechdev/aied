@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,9 +24,11 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -45,7 +47,7 @@ Die beiden Kompetenzen haben getrennte institutionelle Heimatorte. Informationsk
 
 Diese Trennung war in der Theorie schon immer sauberer als im Klassenzimmer. Beide Kompetenzen lehren Lernende, langsamer zu werden, die Herkunft zu prüfen und sich der Flüssigkeit zu widersetzen. Beide beruhten auf der Annahme, dass das Artefakt eine Urheberin oder einen Urheber hatte, der oder die Kosten für die Produktion trug. Generative KI nimmt diese Annahme beiden zugleich weg: Text wird aus einem nicht nachverfolgbaren Korpus synthetisiert, Bilder und Stimmen werden geklont, und automatisierte Konten simulieren das Publikum selbst.
 
-Diese Seite behandelt das Paar, weil der Korpus sie als ein didaktisches Problem mit zwei Ergebnisgruppen behandelt. Die Evidenz ist ungleich — eine bibliometrische Karte und zwei systematische Reviews auf der Informationsseite, eine kleine Intervention und eine Experteninterviewstudie auf der Medienseite —, und fast keine davon testet ein kombiniertes Curriculum. Diese Abwesenheit ist selbst der Befund, der in die Praxis getragen werden sollte.
+Die beiden werden hier als ein didaktisches Problem mit zwei Ergebnisgruppen behandelt. Die Evidenz ist ungleich — eine bibliometrische Karte und zwei systematische Reviews auf der Informationsseite, eine kleine Intervention und eine Experteninterviewstudie auf der Medienseite —, und fast keine davon testet ein kombiniertes Curriculum. Diese Abwesenheit ist selbst der Befund, der in die Praxis getragen werden sollte.
 
 ## Wo die beiden Konstrukte auseinandergehen
 
@@ -66,6 +68,8 @@ Die dritte ist Kapazität. In einer Befragung von 412 wissenschaftlichen Bibliot
 ## Wie KI die Medienkompetenz verkompliziert
 
 Die Gründungsfragen der Medienkompetenz setzten eine Urheberin oder einen Urheber mit einer Absicht voraus. Deepfakes, Stimmklone und automatisierte Bots brechen diese Annahme auf drei Weisen: Das Artefakt hat möglicherweise keine menschliche Urheberschaft, das Publikum kann synthetisch sein, und die Absicht kann Optimierung auf Engagement statt Überzeugung durch irgendjemanden sein.
+
+Ein vierter Bruch ist leiser: Die Person im Bild ist möglicherweise niemandes Entscheidung. Prompts, aus denen das Geschlecht entfernt worden war, lieferten in einem Medien-Seminar für Postgraduierte auf eine allgemeine Vortragsanfrage hin dennoch einen weißen Professor im Anzug, und eine Anfrage nach einer Person, die Medienforschung betreibt, lieferte einen asiatischen Mann. Das Thema zu benennen machte es schlimmer: Mit dem Zusatz „über Feminismus“ verschwand die Forscherperson, und das Bild wurde zu einem Plakat mit Slogans. Medienkompetenz hat daher neben der Herkunft auch einen Gegenstand der Repräsentation, denn ein unmarkierter Prompt wird aus der Trainingsverteilung gefüllt, und Auslöschung kommt als plausibles Bild statt als Verweigerung an — was das Lesen dieser Voreinstellungen in die [[ai-literacy|KI-Kompetenz]] rückt ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
 
 **Personalisierte Argumentation ist das aktuelle Bedrohungsmodell der Persuasion.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] randomisierten 900 US-Erwachsene auf zehminütige Online-Debatten gegen einen Menschen oder GPT-4, mit oder ohne sechs gewöhnliche demografische Angaben. Nicht personalisiertes GPT-4 war statistisch nicht von einem menschlichen Gegner zu unterscheiden, während personalisiertes GPT-4 die Chancen auf Zustimmung nach der Debatte um 81,2 % erhöhte und in 64,4 % der Fälle überzeugender war. Die Teilnehmenden erkannten einen KI-Gegner in etwa drei von vier Debatten, verschoben ihre Position jedoch weiter, wenn sie glaubten, der Gegner sei eine KI — die Quellenerkennung wirkte also nicht als Inokulation. Die Manipulation war im Text unsichtbar: Stilmaße unterschieden sich zwischen den Bedingungen kaum, was den Vorteil darin verortet, welche Argumente ausgewählt wurden, und nicht darin, wie sie formuliert waren.
 
@@ -93,7 +97,7 @@ Lehrende können die Ausgabe eines Detektors als Indiz statt als Urteil behandel
 
 Curriculumsentwickler können die Produktion im Kurs belassen. Das Erstellen von Medien war es, was Kritik in den hier betrachteten Studien konkret machte, und das Generieren mit AI unterstützt sie nur dann, wenn Lernende die Entscheidungen untersuchen, die das Werkzeug für sie getroffen hat.
 
-Wird das Konstrukt als Leistung statt als Einstellung bewertet, rückt die Schwachstelle ins Blickfeld. In einem achtwöchigen Code-Craft-Experiment mit 28 thailändischen Bachelorstudierenden stieg die digitale Kompetenz auf einer dreistufigen [[rubrics|Rubrik]] von 1,51 auf 2,82, doch das Verwalten von Informationen erreichte im Mittel nur 1,92 und das Erstellen von Informationen 2,05 — gegenüber 2,36 für das Kommunizieren und Zusammenarbeiten mit anderen ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij und Khlaisang, 2026]]). Die niedrigsten Werte lagen auf der produzierenden Seite des Konstrukts — dort, wo ein Kurs, der bei Suche und Bewertung stehenbleibt, niemals ankommt.
+Wird das Konstrukt als Leistung statt als Einstellung bewertet, rückt die Schwachstelle ins Blickfeld. In einem achtwöchigen Code-Craft-Experiment mit 28 thailändischen [[undergraduate-education|Bachelorstudierenden]] stieg die digitale Kompetenz auf einer dreistufigen [[rubrics|Rubrik]] von 1,51 auf 2,82, doch das Verwalten von Informationen erreichte im Mittel nur 1,92 und das Erstellen von Informationen 2,05 — gegenüber 2,36 für das Kommunizieren und Zusammenarbeiten mit anderen ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij und Khlaisang, 2026]]). Die niedrigsten Werte lagen auf der produzierenden Seite des Konstrukts — dort, wo ein Kurs, der bei Suche und Bewertung stehenbleibt, niemals ankommt.
 
 Programmverantwortliche können eine Bibliothekskraft oder Medienfachkraft in den Arbeitsablauf einbinden. Das stärkste didaktische Ergebnis in dieser Literatur stammt aus einem Design, bei dem menschliche Beratung fest eingebaut war, statt erst nachträglich angeboten zu werden.
 
@@ -101,7 +105,7 @@ Hochschuldidaktische Fortbildner können die Kompetenzen der Lehrenden erfassen,
 
 ## Grenzen der Evidenz
 
-Die meisten Studien hier sind klein, [[self-report-measures|selbstberichtet]] oder beides: 236 Studierende in einer Befragung, 36 Kinder in einer Intervention, 412 Bibliothekarinnen und Bibliothekare, die sich selbst einschätzten. Bibliometrische Sichtbarkeit ist keine Praxis, und die scientometrischen Autorinnen und Autoren sagen das ausdrücklich. Keine Studie im Korpus bewertet ein kombiniertes Curriculum für Informations- und Medienkompetenz, und die Detektor- und Faktenprüfungswerkzeuge, die die Praxisliteratur empfiehlt, sind in diesen Quellen weitgehend ungemessen. Die Behauptung, KI-gestützte Verifikation verbessere Ergebnisse, sollte als Designhypothese behandelt werden, bis jemand sie gegen eine Kontrolle testet.
+Die meisten Studien hier sind klein, [[self-report-measures|selbstberichtet]] oder beides: 236 Studierende in einer Befragung, 36 Kinder in einer Intervention, 412 Bibliothekarinnen und Bibliothekare, die sich selbst einschätzten. Bibliometrische Sichtbarkeit ist keine Praxis, und die scientometrischen Autorinnen und Autoren sagen das ausdrücklich. Keine Studie im Korpus bewertet ein kombiniertes Curriculum für Informations- und Medienkompetenz, und die Detektor- und Faktenprüfungswerkzeuge, die die Praxisliteratur empfiehlt, sind in diesen Quellen weitgehend ungemessen. Die Behauptung, KI-gestützte Verifikation verbessere Ergebnisse, sollte als Designhypothese behandelt werden, bis jemand sie gegen eine Kontrolle testet. Der angrenzende Strang zu Macht und Widerstand wird auf [[critical-ai-literacy|kritischer KI-Kompetenz]] entfaltet.
 
 ## Verbreitete Fehlvorstellungen
 

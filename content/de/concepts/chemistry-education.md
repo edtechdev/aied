@@ -1,7 +1,7 @@
 ---
 title: Chemiedidaktik
 created: "2026-08-19T12:55:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ discipline: [chemistry education, stem education, teacher education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/chemistry-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ Der Chemieunterricht hat sich zu einem fruchtbaren Feld der Forschung zu KI in d
 
 **KI-gestützte Labor- und Experimentalplanung** ist eine besondere Stärke der chemiedidaktischen Forschung. **[[ai-supported-experimental-design-chemistry-2026|Yim & Lui]]** integrierten KI-[[conversational-ai|Chatbots]] in ein Laborpraktikum zur Analytischen Chemie für Studierende höherer Bachelorsemester: Die Studierenden nutzten KI, um **Laboranleitungen zu entwerfen**, setzten diese praktisch um und ließen sie von Zertifizierungsfachleuten validieren — dies stärkte die experimentelle Selbstsicherheit sowie Fähigkeiten im [[critical-thinking|kritischen Denken]]/[[problem-solving|Problemlösen]] deutlich und verschob die Rolle des Lehrpersonals von der „Kochbuch“-Demonstration hin zur beratenden Begleitung. Der Forschungsstrang zur [[philosophy-experimentation-ai-chemistry-2026|Philosophie des Experimentierens]] untersucht, wie KI die Epistemologie, Ontologie (KI-Vorhersagen in einem „liminalen“ Raum) und Methodologie chemischer Experimente neu gestaltet, und warnt vor **[[agency|Agency-Verschiebung]]** und übermäßiger Abhängigkeit.
 
+**Was die praktische Prüfung bescheinigt.** Die charakteristische Prüfungsform der Analytischen Chemie ist das Laborpraktikum, und Luzyanin argumentiert, dass es das falsche Konstrukt bewertet: Wer eine gedruckte Methode bis zu einer Zielausbeute und Reinheit reproduziert, hat die Befolgung eines Rezepts gezeigt, während Gerätebedienung, Fehlersuche und Sicherheitsurteil — worauf ein analytisches Labor einstellt — unerfasst bleiben. Vorgeschlagen wird, das Praktikum als offenes Buch durchzuführen, es in [[inquiry-based-learning|forschendes Laborarbeiten]] zu verlegen, in dem Studierende eine Methode anpassen und verteidigen, und eine [[oral-assessment|mündliche Verteidigung]] zu ergänzen. Der Fall ist aus zitierten Studien und der eigenen Lehre des Autors zusammengestellt; die Neugestaltung ist nicht evaluiert ([[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin, 2026]]).
+
 **Kontextbasierter und forschend-entdeckender Unterricht** setzt KI innerhalb strukturierter [[pedagogy|Pädagogiken]] ein. **[[context-based-ai-secondary-chemistry-2026|Abdikayumova & Madybekova]]** kombinierten das **7E-Unterrichtsmodell** mit PhET-Simulationen und ChatGPT-Tutoring für den Chemieunterricht in Klasse 10 und stellten signifikant höhere Leistungen sowie ein höheres Engagement fest als bei rein forschend-entdeckendem oder konventionellem Unterricht — ein Beleg für die Synergie von Kontextualisierung, strukturiertem forschendem Lernen und adaptiver KI. Dies knüpft an Rahmenkonzepte des [[constructivist|Konstruktivismus]] und des [[personalized-learning|personalisierten Lernens]] an.
 
 **KI-vermittelte formative Beurteilung und Mensch–KI-Zusammenarbeit.** **[[instructor-ai-roles-chatgpt-formative-assessment-2026|Ratniyom et al.]]** fanden heraus, dass angehende [[teacher-role|Lehrkräfte]] für den naturwissenschaftlichen Unterricht klar unterscheidbare, leistungsbezogene Rollen wahrnehmen: die menschliche Lehrkraft als adaptiven Experten (Vereinfacher/Erläuterer) und ChatGPT als personalisiertes Werkzeug für selbstreguliertes Lernen, das je nach Leistungsniveau als *Geduldiger [[intelligent-tutoring|Tutor]]* (leistungsschwächere Lernende), als *Persönlicher Coach* (mittlere Leistung) oder als *Intellektueller Sparringspartner* (leistungsstarke Lernende) auftritt — und schlagen daraus ein **synergistisches Lernökosystem von Lehrkraft und KI** vor. Dies bringt die Forschung zu [[human-ai-collaboration|Mensch–KI-Zusammenarbeit]], [[formative-assessment|formativer Beurteilung]] und [[self-regulated-learning|selbstreguliertem Lernen]] voran.
@@ -68,7 +70,7 @@ Die Chemiedidaktik ist Teil des umfassenderen Bereichs der [[stem-education|STEM
 - **Ausgeprägte, leistungssensible KI-Rollen zuweisen.** Die [[instructor-ai-roles-chatgpt-formative-assessment-2026|Forschung zu den Rollen von Lehrenden und KI]] findet die lehrende Person als adaptive Expertin bzw. adaptiven Experten und ChatGPT als personalisiertes Werkzeug, das von geduldigem Tutor (leistungsschwach) über Coach zu intellektuellem Sparringspartner (leistungsstark) wechselt — differenzieren Sie die Unterstützung nach Niveau der Studierenden.
 - **KI mit strukturierter, kontextbasierter Pädagogik verbinden.** [[context-based-ai-secondary-chemistry-2026|7E + PhET + ChatGPT]] übertraf ausschließlich forschenden und herkömmlichen Unterricht und zeigt, dass KI am besten innerhalb eines etablierten Unterrichtsmodells wirkt.
 - **Auf epistemischen Drift und übermäßige Abhängigkeit achten.** Forschung zur [[philosophy-experimentation-ai-chemistry-2026|Philosophie des Experimentierens]] und UNESCO-Orientierung warnen, dass undurchsichtige KI Untersuchung von kausalem Verständnis abkoppeln kann — bewahren Sie ein Assessment, das menschliches Schlussfolgern priorisiert, und die Handlungsfähigkeit der Studierenden.
-- **Offene handschriftliche Arbeiten selektiv bewerten.** In einem handschriftlichen Abschlussexamen in Allgemeiner Chemie mit 296 Studierenden bewertete ein [[multimodal|multimodales]] LLM Textantworten und Reaktionsgleichungen zuverlässig, aber Zeichnungen und Graphen schlechter als zufällig (Hintergrundraster lenken das visuelle Verständnis der KI ab); die Kombination eines [[item-response-theory|IRT-basierten]] Risikofilters und das [[human-in-the-loop-ai|Zurückstellen]] graphischer Items an Menschen machte die Automatisierung für [[summative-assessment|summativen]] Einsatz vertretbar ([[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros and Kortemeyer, 2026]]).
+- **Offene handschriftliche Arbeiten selektiv bewerten.** In einem handschriftlichen Abschlussexamen in Allgemeiner Chemie mit 296 Studierenden bewertete ein [[multimodal|multimodales]] LLM Textantworten und Reaktionsgleichungen zuverlässig, aber Zeichnungen und Graphen schlechter als zufällig (Hintergrundraster lenken das visuelle Verständnis der KI ab); die Kombination eines [[item-response-theory|IRT-basierten]] Risikofilters und das [[human-in-the-loop-ai|Zurückstellen]] graphischer Items an Menschen machte die Automatisierung für [[summative-assessment|summativen]] Einsatz vertretbar ([[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros et al., 2026]]).
 
 ## Verbreitete Fehlvorstellungen
 

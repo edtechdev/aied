@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -46,6 +48,8 @@ Drei getrennte Ebenen des Verlusts kehren in diesen Studien wieder, und sie werd
 **Individuum.** Die Person kann ohne Hilfe nicht mehr tun, was sie zuvor konnte, oder hat es nie gelernt. Die direkten Belege hier sind experimentell und neu.
 
 **Rolle.** Ein Beruf wird neu klassifiziert, sodass die Teile, die Urteil erfordern, an die Maschine wandern und die Person den Rest behält. In der [[professional-training|beruflichen Ausbildung]] und der [[vocational-education|Berufsbildung]] ist der Verlust nicht Vergessen, sondern eine Veränderung dessen, was die Rolle täglich übt.
+
+Die Rollenebene beschreiben Akademikerinnen und Akademiker von innen. In einer offenen Befragung aller 205 Beschäftigten einer britischen Management School behielten 43 Befragte Interpretation, Kontextualisierung und die finale Autorschaft ihrer eigenen Fallstudien, während sie Entwurfsarbeit, Zusammenfassung und das Schreiben von Fragen abgaben. Den Verlust bezeichneten sie als kognitiv statt redaktionell: Zusammenfassen entfernt die Lektüre, durch die disziplinäres Urteil aufrechterhalten wird, und habituelle Nutzung würde die Reflexion entmutigen, auf der die Arbeit beruht ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang und Christopoulou, 2026]]). Es handelt sich um Selbstauskunft über befürchteten und nicht beobachteten Verlust; sie lokalisiert also die Praxis, von der die Befragten erwarten, dass sie aufhört. Auf der Rollenebene kann der Verlust auch als Verflachung erscheinen: In einer Befragung von 904 chinesischen Hochschullehrenden schwächte hochfrequente generative KI-Nutzung den Zusammenhang zwischen technikbezogener Selbstwirksamkeit und dem kognitiven Crafting, das pädagogische Innovation vorhersagte ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie und Zhao, 2026]]).
 
 **Berufsstand.** Nachwuchskräfte überspringen das Ringen, das früher Expertise auf höherer Stufe hervorbrachte, sodass der Bestand des Feldes an Menschen, die die Maschine prüfen können, ausdünnt. Das ist ein Kollektivgutproblem, kein persönliches Versagen.
 
@@ -93,7 +97,7 @@ Das Werkzeug setzt die Richtung nicht; der Interaktionsmodus tut es. In einer Be
 
 Zwei Mechanismen sind prüfbar statt aspirational. Die Konsequenz vor jeder Entscheidung sichtbar zu machen, senkte die Auslagerung und hob späteren Erfolg ohne Hilfe, was die Entscheidung selbst zur Lektion macht. Eine konkrete Anfrage zu verlangen, ist der andere: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] greift nur ein, wenn eine Frage zu vage ist, und definiert gezielte [[help-seeking|Hilfesuche]] über die Wissenskomponente, die eine studierende Person braucht, und den Typ des Scaffolds, den sie möchte.
 
-Eine Warnung gehört hierher. [[hahn-ai-worked-examples-physics-undergraduate-2026|Ein chatbot-vermitteltes intelligentes ausgearbeitetes Beispiel]] in einem Elektrodynamikkurs im Bachelor erzeugte keinen Lernvorteil gegenüber einem statischen; nur die Usability stieg. „KI-unterstützt“ ist für sich genommen nicht der Wirkstoff.
+Eine Warnung gehört hierher. [[hahn-ai-worked-examples-physics-undergraduate-2026|Ein chatbot-vermitteltes intelligentes ausgearbeitetes Beispiel]] in einem Elektrodynamikkurs im [[undergraduate-education|Bachelorstudium]] erzeugte keinen Lernvorteil gegenüber einem statischen; nur die Usability stieg. „KI-unterstützt“ ist für sich genommen nicht der Wirkstoff.
 
 ## KI gut zu nutzen ist eine Fähigkeit, die gelehrt werden muss
 

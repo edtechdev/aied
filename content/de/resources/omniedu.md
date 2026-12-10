@@ -7,7 +7,7 @@ summary: "Offene K–12-Grundlagenmodelle mit 4B, 9B und 27B, veröffentlicht zu
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -45,4 +48,4 @@ Lehrende und Forschende, die eine reproduzierbare K–12-Baseline wollen, die si
 
 ## Anmerkungen und Vorbehalte
 
-Der Code steht unter Apache-2.0; die Gewichte und jeder Datensatz und Benchmark Dritter behalten ihre eigenen Lizenzen, ein kommerzieller Einsatz braucht also eine eigene Prüfung. Ein kleinerer FP8-Download garantiert keinen geringeren Serving-Speicher — Transformers kann die blockweisen FP8-Gewichte beim Laden dekomprimieren, weshalb das Repository für dieses Format auf vLLM verweist, und der Vision-Tower bleibt unquantisiert. Die Autorinnen und Autoren stellen fest, dass [[benchmark|Benchmark]]-Scores keine Lerngewinne im Klassenzimmer belegen und dass Ausgaben vor folgenreichem Einsatz von Lehrkräften geprüft werden müssen. Ihre eigenen Ergebnisse sind ungleich: Ein proprietäres Modell führt weiterhin bei der Scaffold-Win-Rate, und die Diagnose des Wissensstands erreicht knapp 54%.
+Der Code steht unter Apache-2.0; die Gewichte und jeder Datensatz und Benchmark Dritter behalten ihre eigenen Lizenzen, ein kommerzieller Einsatz braucht also eine eigene Prüfung. Ein kleinerer FP8-Download garantiert keinen geringeren Serving-Speicher — Transformers kann die blockweisen FP8-Gewichte beim Laden dekomprimieren, weshalb das Repository für dieses Format auf vLLM verweist, und der Vision-Tower bleibt unquantisiert. Die Autorinnen und Autoren stellen fest, dass [[benchmark|Benchmark]]-Scores keine [[learning-gains|Lerngewinne]] im Klassenzimmer belegen und dass Ausgaben vor folgenreichem Einsatz von Lehrkräften geprüft werden müssen. Ihre eigenen Ergebnisse sind ungleich: Ein proprietäres Modell führt weiterhin bei der Scaffold-Win-Rate, und die Diagnose des Wissensstands erreicht knapp 54%.

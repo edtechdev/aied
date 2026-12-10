@@ -38,9 +38,9 @@ Die meisten KI-Hinweise für Bildung sind für ein Alter oder eine Rolle geschri
 
 ## Was man damit tun kann
 
-Wählen Sie eine Rolle – Bezugsperson, Lehrkraft in Kita, Schule oder Hochschule, Verwaltung, Lehrkraft in der beruflichen Bildung, Lernende, Forschende oder Politik –, dann einen Entwicklungsbereich und eine Altersstufe, und der Leitfaden liefert einen Eintrag. Die Bereiche reichen von kognitiven Grundlagen, Wissen und Verstehen sowie Denken und Metakognition über Sprache und Literalität, Numeracy, Kreativität, Handlungsfähigkeit und Motivation, Emotion, soziales Verstehen und Interaktion bis zu Beziehungen. Die Stufen reichen von 0–2 bis 26–40.
+Wählen Sie eine Rolle – Bezugsperson, Lehrkraft in Kita, [[k-12|Schule]] oder Hochschule, [[administrator|Verwaltung]], Lehrkraft in der beruflichen Bildung, Lernende, Forschende oder Politik –, dann einen Entwicklungsbereich und eine Altersstufe, und der Leitfaden liefert einen Eintrag. Die Bereiche reichen von kognitiven Grundlagen, Wissen und Verstehen sowie Denken und [[metacognition|Metakognition]] über Sprache und Literalität, Numeracy, [[creativity|Kreativität]], Handlungsfähigkeit und Motivation, Emotion, soziales Verstehen und Interaktion bis zu Beziehungen. Die Stufen reichen von 0–2 bis 26–40.
 
-Jeder Eintrag hat dieselbe Form: eine Kurzeinschätzung, eine nummerierte Reihe von Empfehlungen, die Entwicklungsprozesse und Meilensteine, die die Forschung für dieses Alter bereits belegt, dann die beiden spekulativen Abschnitte – wie KI behindern und wie KI helfen könnte –, gefolgt von weiterführender Literatur. Ein ausgearbeitetes Beispiel für 15–17 Jahre im Bereich Denken und Metakognition empfiehlt, Jugendliche vor der KI-Nutzung um einen ersten Versuch und eine angegebene Sicherheit zu bitten und sie dann KI-Feedback zu ihrem eigenen Entwurf nutzen zu lassen, um fehlende Belege oder schwache Begründungen zu finden. Die Einträge lassen sich als PDF herunterladen.
+Jeder Eintrag hat dieselbe Form: eine Kurzeinschätzung, eine nummerierte Reihe von Empfehlungen, die Entwicklungsprozesse und Meilensteine, die die Forschung für dieses Alter bereits belegt, dann die beiden spekulativen Abschnitte – wie KI behindern und wie KI helfen könnte –, gefolgt von weiterführender Literatur. Ein ausgearbeitetes Beispiel für 15–17 Jahre im Bereich Denken und Metakognition empfiehlt, Jugendliche vor der KI-Nutzung um einen ersten Versuch und eine angegebene Sicherheit zu bitten und sie dann [[ai-feedback-quality|KI-Feedback]] zu ihrem eigenen Entwurf nutzen zu lassen, um fehlende Belege oder schwache Begründungen zu finden. Die Einträge lassen sich als PDF herunterladen.
 
 ## Für wen es gedacht ist
 
@@ -48,7 +48,7 @@ Lehrkräfte in der [[early-childhood-elementary-ai-education|frühen Kindheit un
 
 ## Hinweise und Einschränkungen
 
-Der Leitfaden ist ehrlich über seinen eigenen Status. Die Autorinnen und Autoren nennen die Einträge Hypothesen, die durch abduktives Schließen aus etablierter Entwicklungsforschung plus früher, oft kleiner KI-Forschung gebildet wurden – keine abschließende Orientierung, denn systematische Belege dazu, wie KI ein sich entwickelndes Denken prägt, könnten ein Jahrzehnt brauchen. Das Werkzeug modelliert sorgfältiges Abwägen, statt Effekte zu berichten.
+Der Leitfaden ist ehrlich über seinen eigenen Status. Die Autorinnen und Autoren nennen die Einträge Hypothesen, die durch abduktives Schließen aus etablierter [[developmental-psychology|Entwicklungsforschung]] plus früher, oft kleiner KI-Forschung gebildet wurden – keine abschließende Orientierung, denn systematische Belege dazu, wie KI ein sich entwickelndes Denken prägt, könnten ein Jahrzehnt brauchen. Das Werkzeug modelliert sorgfältiges Abwägen, statt Effekte zu berichten.
 
 Zwei weitere Grenzen sind für den Unterricht wichtig. Die Empfehlungen sind Designimpulse, keine getesteten Interventionen; nichts auf der Seite berichtet ein Ergebnis. Und die Altersstufen legen ein grobes Raster über eine Entwicklung, die innerhalb der Stufen, zwischen Kulturen und zwischen Kontexten variiert – was der Leitfaden selbst einräumt.
 

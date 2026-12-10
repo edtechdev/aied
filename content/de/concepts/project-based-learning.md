@@ -1,14 +1,14 @@
 ---
 title: Projektbasiertes Lernen
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 pedagogy: [active-learning, collaborative-learning, project-based-learning]
 technology: [educational-robotics]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/project-based-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -53,9 +53,10 @@ Projektbasiertes Lernen ist eng mit [[problem-based-learning|problembasiertem Le
 Die einzige Drei-Ebenen-[[meta-analysis-systematic-review|Metaanalyse]] zu dieser Paarung bündelt 22 kontrollierte Studien (66 Effektstärken, Januar 2023 bis April 2026) und schätzt einen großen Effekt für GenAI-unterstütztes PBL/PjBL, g = 0.819, 95% CI [0.655, 0.983], wenngleich die PET-PEESE-Sensitivitätsanalyse der Autoren die Schätzung auf g = 0.378 reduziert, sodass die Überschriftenzahl als potenziell aufgeblasen zu lesen ist ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. 2026]]). Der Werkzeugtyp moderierte den Effekt signifikant (QM = 14.301, p < .001): Ein direkt genutzter allgemeiner Chatbot bündelte höher (g = 0.970) als Systeme, die in Kursplattformen, virtuelle Patientinnen und Patienten oder Agenten angepasst wurden (g = 0.455), was nahelegt, dass es mehr darauf ankommt, wie ein Werkzeug eingebettet wird, als welches Modell gewählt wird.
 
 - **KI-Kompetenz und Co-Design:** PBL liegt vielen Interventionen zu [[ai-literacy|KI-Kompetenz]] und [[teacher-education|Lehrkräftebildung]] zugrunde, in denen Lernende KI-Werkzeuge oder -Ressourcen miterschaffen.
+- **Studierende als Agentendesignende im Maßstab:** [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] ließen 345 [[undergraduate-education|Studierende]] in einem Software-Design-Kurs mit 700 Studierenden je einen [[conversational-ai|konversationellen Agenten]] bauen, der drei Designmuster einer Peer-Person erklärt — Teil A ein gerüstetes Dialogflow-CX-Tutorial, Teil B eine offene Designaufgabe. Die Offenheit war das stärkste positive Thema (22,3%), während unklare Instruktionen die negativen anführten (23,7%), und wahrgenommenes Lernen korrelierte nur bescheiden mit Quizwerten (r = 0,161–0,315). Die Designlektion für PBL: Von Studierenden geschaffene Artefakte können die Eigentumsvorteile selbst-gekippter Klassenzimmer in KI-Werkzeug-Kontexte tragen, aber die explorative Evidenz ohne Kontrollgruppe stützt Engagementbehauptungen, nicht kausale Überlegenheit.
 - **Von KI-Agenten unterstütztes Software-PBL:** [[spec-driven-development-ai-agents-sdpbl-2026|Tanaka et al. (2026)]] betteten Spec-Driven Development mit [[agentic-ai|KI-Agenten]] in einen teambasierten Software-PBL-Kurs im Bachelorstudium ein und strukturierten Projekte in die Phasen Untersuchung, Planung, Umsetzung und Review, gepaart mit von der Lehrkraft durchgeführten Verständniskontrollen.
 - **Immersive VR-Studios mit eingebettetem Teaching Agent:** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2026)]] spezifizieren das Modell **AI-IVE-PBL** für die [[design-education|Designausbildung]] im Berufsbereich und koppeln PBL mit einer KI-gestützten immersiven virtuellen Umgebung ([[virtual-and-augmented-reality|VR]]-Headsets plus ein [[llm|Große Sprachmodelle]]-gestützter Teaching Assistant). PBLs übliche Einschränkungen für Lernende im Berufsbereich — begrenzte Ausstattung, schwer reproduzierbare Szenarien, verzögertes [[scaffolding|Scaffolding]] durch die Lehrkraft — werden von Immersion plus einem Agenten in der Sitzung aufgefangen, und das Modell ist als fünfphasige Schleife (Entdecken, Vorstellen, Modellieren, Kommunizieren, Verfeinern) angelegt, mit je einem benannten Akteur und Artefakt pro Phase, getragen von anhaltendem ideenentwickelndem Diskurs. In einem zwölfwöchigen Quasi-Experiment (n = 63) erhöhte die Bedingung die Designfähigkeit und die kreative Fähigkeit und hob kognitives und verhaltensbezogenes [[student-engagement|Engagement]], während sie die ideelle Neuheit (innovatives Denken) und affektives Engagement unverändert ließ — eine Erinnerung daran, dass sich der designspezifische und der ideelle Teil des Werts eines Projekts nicht gemeinsam bewegen.
-- **Studierende als Agentendesignende im Maßstab:** [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] ließen 345 Studierende in einem Software-Design-Kurs mit 700 Studierenden je einen [[conversational-ai|konversationellen Agenten]] bauen, der drei Designmuster einer Peer-Person erklärt — Teil A ein gerüstetes Dialogflow-CX-Tutorial, Teil B eine offene Designaufgabe. Die Offenheit war das stärkste positive Thema (22,3%), während unklare Instruktionen die negativen anführten (23,7%), und wahrgenommenes Lernen korrelierte nur bescheiden mit Quizwerten (r = 0,161–0,315). Die Designlektion für PBL: Von Studierenden geschaffene Artefakte können die Eigentumsvorteile selbst-gekippter Klassenzimmer in KI-Werkzeug-Kontexte tragen, aber die explorative Evidenz ohne Kontrollgruppe stützt Engagementbehauptungen, nicht kausale Überlegenheit.
+- **Stören Sie den Plan, um Verständnis zu prüfen.** In einem 96-stündigen Kurs zu Softwareentwicklungsmanagement führen Lehrende bei jeder Sprint-Demo eine unangekündigte Anforderung ein, mit der Begründung, dass ein Team, das einen Kurswechsel in den verbleibenden Sprints nicht aufnehmen kann, die Architektur seines [[agentic-ai|Agenten]] nicht verstanden hat. Die Autoren nennen die Änderungsanfrage eines ihrer wirksamsten Instrumente: Ein lauffähiges System zu erzeugen ist einfach, es um eine plötzliche Umfangsänderung herum zu refaktorieren nicht. Die Prüfung wird vom Sprintrhythmus selbst getragen statt nach Fertigstellung des Artefakts einmal ergänzt, sodass ein Team ihr siebenmal vor der Abschlussverteidigung begegnet ([[fontela-schenone-ai-tools-software-development-management-2026|Fontela und Schenone, 2026]]).
 
 PBL verbindet sich mit [[active-learning|aktivem Lernen]], [[experiential-learning|erfahrungsbasiertem Lernen]], [[collaborative-learning|kollaborativem Lernen]], [[educational-robotics|Bildungsrobotik]], [[game-based-learning|spielbasiertem Lernen]], [[computational-thinking|computational thinking]] und der Pädagogik für [[higher-ed|Hochschulbildung]]/[[k-12|K-12]].
 
@@ -69,7 +70,7 @@ PBL verbindet sich mit [[active-learning|aktivem Lernen]], [[experiential-learni
 
 - Projektbasiertes Lernen, kombiniert mit [[storytelling-in-education|digitalem Storytelling]], bietet eine pädagogische Antwort auf [[generative-ai|generative KI]] in der Kunst- und Designbildung. Eine 15-wöchige eingebettete Fallstudie mit 426 Studierenden im Bachelorstudium implementierte ein PBL-DS-Rahmenwerk, in dem digitales Storytelling als primäre Methodik diente, damit Studierende lokales kulturelles Erbe in emotional resonante, [[multimodal|multimodale]] Narrative übersetzen und so die kreativen Fähigkeiten kultivieren, die KI fehlen.
 
-## Verbreitete Fehlvorstellungen
+## Was das für die Praxis bedeutet
 
 **Für Lehrende**
 
@@ -83,7 +84,7 @@ PBL verbindet sich mit [[active-learning|aktivem Lernen]], [[experiential-learni
 - Der Moderationsbefund ist eine Produktwarnung: Einen Chatbot in eine maßgeschneiderte Umgebung zu integrieren ging mit einem *kleineren* gebündelten Effekt einher. Weisen Sie nach, dass die Anpassung Lernwert hinzufügt und nicht nur vermutete Bequemlichkeit.
 - Wenn Sie ein PBL-Modul ausliefern, ist die Instruktionsebene das Merkmal, das den Erfolg trägt, nicht das Modell.
 
-## Was das für die Praxis bedeutet
+## Verbreitete Fehlvorstellungen
 
 - **„Der Effekt von PBL ist groß, also ist PBL mit KI zuverlässig groß."** Die einzige dreistufige Metaanalyse dieser Paarung bündelt **22 kontrollierte Studien (66 Effektstärken)** und schätzt einen großen Effekt, **g = 0,819, 95% CI [0,655, 0,983]** — aber eine PET-PEESE-Korrektur reduziert ihn, und die Schätzung beschreibt die gebündelten Studien und nicht das Design im Allgemeinen.
 - **„Das Werkzeug anzupassen verbessert das Ergebnis."** Der Werkzeugtyp moderierte den Effekt signifikant (**QM = 14,301, p < 0,001**), und die Richtung ist kontraintuitiv: Ein **direkt genutzter allgemeiner Chatbot bündelte höher (g = 0,970)** als Systeme, die **in Kursplattformen, virtuelle Patientinnen und Patienten oder Agenten angepasst wurden (g = 0,455)**. Das bloße Werkzeug übertraf das eigens entwickelte, was dagegen spricht, anzunehmen, dass maßgeschneiderte Produkte der bessere Kauf sind.

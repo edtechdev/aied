@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Barrierefreiheit
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]
 type: concept
 foundations: [learning-design]
@@ -10,7 +10,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 level: [special education]
 confidence: high
 translation_of: concepts/accessibility
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -91,4 +91,4 @@ Ein Video mit korrekten Untertiteln und einem ordnungsgemäß ausgezeichneten Tr
 - **„Ein Barrierefreiheitsmerkmal, das schlechter aussieht, ist schlechter."** Streifen-Overlays **beeinträchtigten die Extraktion am stärksten (+35,9 % Zeichenfehler, +38,3 % Wortfehler)**, dennoch **beurteilten vier Typografie- und Design-Expertinnen und -Experten vertikale Streifen als lesbar**, während diagonale Muster scheiterten. Maschinelle Lesbarkeit und menschliche Lesbarkeit sind getrennte Messungen, und die Optimierung der einen kann der anderen schaden. Aussagen zur Barrierefreiheit müssen benennen, für welche Leserschaft sie gelten.
 - **„Barrierefreiheit bedeutet Nachteilsausgleich."** Ein Scoping Review von **40 Studien** zu digitalen assistiven Technologien für neurodivergente Studierende fand, dass **28 eine formale Diagnose zur Bedingung der Teilnahme machten**. Das ist ein diagnosegebundenes Modell, und es schließt jede lernende Person aus, die Bedarfe, aber kein Etikett hat — das Gegenteil von universellem Design.
 - **„Mittlere Effekte klären die Frage."** [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]] meta-analysieren **29 Studien** und finden einen mittleren positiven Effekt, der real ist und zugleich nichts darüber sagt, welches Werkzeug für welchen Bedarf. Der Durchschnitt über heterogene Interventionen ist keine Empfehlung.
-- **„Geschwindigkeit und Unmittelbarkeit sind Annehmlichkeiten."** In einer qualitativen Fallstudie mit **21 sehbehinderten Studierenden im Grundstudium** an drei palästinensischen Universitäten rahmten Lernende Unmittelbarkeit als **grundlegende Anforderung der Barrierefreiheit statt als Annehmlichkeit**. Was von außen wie ein Komfort aussieht, ist eine Voraussetzung für Teilhabe.
+- **„Geschwindigkeit und Unmittelbarkeit sind Annehmlichkeiten."** In einer qualitativen Fallstudie mit **21 sehbehinderten [[undergraduate-education|Studierenden im Grundstudium]]** an drei palästinensischen Universitäten rahmten Lernende Unmittelbarkeit als **grundlegende Anforderung der Barrierefreiheit statt als Annehmlichkeit**. Was von außen wie ein Komfort aussieht, ist eine Voraussetzung für Teilhabe.

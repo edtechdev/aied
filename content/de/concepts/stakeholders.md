@@ -1,14 +1,14 @@
 ---
 title: Akteure in der KI-Bildung
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## Identität über Zielgruppen hinweg
 
-Ein gemeinsamer Faden über diese Akteure hinweg ist **Identität** – das Gefühl, wer man ist und wird in Bezug auf KI und auf die Domäne. Die Wissensbasis behandelt Identität als über Zielgruppen verteilt statt als einer einzelnen Gruppe zugehörig.
+Ein gemeinsamer Faden über diese Akteure hinweg ist **Identität** – das Gefühl, wer man ist und wird in Bezug auf KI und auf die Domäne. Die Wissensbasis behandelt Identität als über Zielgruppen verteilt statt als einer einzelnen Gruppe [[belonging|zugehörig]].
 
 - **Lernendenidentität** – die sich entwickelnde disziplinäre, professionelle, kreative und akademische Identität von Studierenden ([[learner-identity|Identität der Lernenden]]). Sie ist von [[agency|Handlungsfähigkeit der Lernenden]] verschieden, aber kausal mit ihr verbunden: Handlungsfähigkeit ist die [[situated-learning|situierte]] Fähigkeit zu handeln, während Identität das dauerhafte Selbstgefühl ist, das sich aus agentischen Akten anhäuft und durch Autorschaftsverlust und Kompetenzzweifel unter KI bedroht wird.
 - **Lehrendenidentität** – das professionelle Selbstverständnis von Pädagoginnen und Pädagogen ([[teacher-role|Lehre]]), von KI neu geformt als Frage von Zweck und Rolle statt allein von Fähigkeiten (siehe [[laidlaw-genai-identity-crisis-faculty-2026|GenAI als Identitätskrise]]).

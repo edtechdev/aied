@@ -1,7 +1,7 @@
 ---
 title: "Bibliothekarinnen"
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, academic-integrity, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
@@ -12,7 +12,7 @@ audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/librarians
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -31,6 +31,8 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
 > **Bibliothekarinnen** — die Bibliotheks- und Informationsfachkräfte, die Informationskompetenz lehren, Forschungsberatungen betreuen, Bestände und Discovery-Systeme aufbauen und zunehmend als menschliches Gegenstück zu KI-Such- und Empfehlungswerkzeugen sitzen. In der Forschung der Wissensbasis erscheinen sie als die Menschen, die die Glaubwürdigkeitsfrage handhaben, die ein Modell nicht klären kann — ob ein Patent, ein technischer Standard oder ein Branchenbericht es verdient, beachtet zu werden —, und als Partnerinnen in der Mitgestaltung von Kursen und Politik. Ihr Platz in der [[ai-education|KI-Bildung]] ist daher doppelt: als Bildungsfachkräfte, die Quellenevaluation und Suchstrategie lehren, und als die [[human-in-the-loop-ai|menschliche Schicht]] innerhalb von Systemen, die um KI-Abruf herum gebaut sind.
+
+Die Textauswahl ist einer der Teile dieser Arbeit, für den inzwischen ein Werkzeug existiert. Birds No-Code-Schnittstelle verbindet einen feinabgestimmten Transformer mit Merkmalen der Computerlinguistik, um Key Stage, Lesealter und ein rangiertes Vokabular für einen eingefügten Text zurückzugeben, und erreicht einen F1-Wert von 0,996, wo keine einzelne Modellfamilie herankam ([[bird-multimodal-educational-literature-2026|Bird, 2026]]).
 
 ## Fragen zum Nachdenken
 
@@ -59,9 +61,11 @@ Die Spannung schneidet beidseitig. Die Fälle, die KI am schlechtesten handhabte
 
 ## Mitgestaltung, Partnerschaft, und wer für Verifikation zahlt
 
-Bibliothekarinnen erscheinen auch als Mitgestaltende statt als Dienstanbieterinnen. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand und Fundator]] dokumentieren Partners for Algorithmic Literacy an der Purdue — eine sechswöchige Studierenden-Fakultäts-Lerngemeinschaft, die von akademischen Bibliothekarinnen facilitiert wird, wo Studierende des Grundstudiums und Fakultät gemeinsam KI-Kurs-[[educational-policy-ai|Richtlinien]] und KI-integrierte [[group-work|Gruppenprojekte]] produzieren. Die Autoren rahmen es als Alternative zu defizitbasierten Narrativen über die [[ai-misuse-learning-harm|Fehlanwendung von KI]] durch Studierende, und die Reflexionen der Studierenden im SPIRaL-Programm zeigen, dass Informationskompetenz neu gelernt wird: Teilnehmende setzten sie anfangs mit Quellenevaluation gleich und bewegten sich dann dahin, sie als geschichtete wissenschaftliche Praxis zu lesen, verbunden mit [[agency|Handlungsfähigkeit der Lernenden]]. Jene Verschiebung — vom Prüfen von Quellen zum Beurteilen von Wissensproduktion — ist diejenige, die die Bibliothekarin hervorbringen zu positionieren ist.
+Bibliothekarinnen erscheinen auch als Mitgestaltende statt als Dienstanbieterinnen. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand und Fundator]] dokumentieren Partners for Algorithmic Literacy an der Purdue — eine sechswöchige Studierenden-Fakultäts-Lerngemeinschaft, die von akademischen Bibliothekarinnen facilitiert wird, wo [[undergraduate-education|Studierende des Grundstudiums]] und Fakultät gemeinsam KI-Kurs-[[educational-policy-ai|Richtlinien]] und KI-integrierte [[group-work|Gruppenprojekte]] produzieren. Die Autoren rahmen es als Alternative zu defizitbasierten Narrativen über die [[ai-misuse-learning-harm|Fehlanwendung von KI]] durch Studierende, und die Reflexionen der Studierenden im SPIRaL-Programm zeigen, dass Informationskompetenz neu gelernt wird: Teilnehmende setzten sie anfangs mit Quellenevaluation gleich und bewegten sich dann dahin, sie als geschichtete wissenschaftliche Praxis zu lesen, verbunden mit [[agency|Handlungsfähigkeit der Lernenden]]. Jene Verschiebung — vom Prüfen von Quellen zum Beurteilen von Wissensproduktion — ist diejenige, die die Bibliothekarin hervorbringen zu positionieren ist.
 
 Zwei weitere Stränge setzen die Grenzen der Rolle. [[pearls-epistemic-verification-2026|Das PEARLS-Framework]] benennt Zugang, Legitimität und Quelle unter seinen sechs Verifikationsdimensionen und vermerkt, dass Verifikation Datenbankzugang, disziplinäre Sprache und manchmal bezahlte Werkzeuge verbraucht — daher tragen Lernende mit weniger Ressourcen eine größere Last, verantwortungsvolle Nutzung zu belegen, und Bibliothekarinnen werden unter den Parteien benannt, die Mitgestaltung erfordert. [[aarc-ai-research-competency-2026|Das AARC-Framework]] macht das Unterrichtsziel explizit: verifizieren, zitieren und reflektieren als wiederkehrende Verpflichtungen, bewertet über den Forschungsprozess — einschließlich des Erkennens von Fabrikation und Bias — statt über das Produkt. Das Review von [[hingle-collaborative-ai-literacy-2025|Hingle und Johri]] zeigt, dass dieselben Designs, die Bibliotheken bereits nutzen, übertragen: der Nutzen von Gruppenarbeit für Informationskompetenz verallgemeinert sich auf [[ai-literacy|KI-Kompetenz]]-Lernen, einschließlich mit [[agentic-ai|KI-Agenten]] als Partnern.
+
+Die Rolle hat auch eine Personal- und Arbeitsschicht, die die obigen Studien nicht messen. Murph argumentiert, dass die Antwort der Profession auf generative KI fast ausschließlich auf Studierende zielte — einmalige Prompting-Sitzungen, Ethik-Folien für Erstsemester im Schreiben —, während die Frage ungestellt blieb, was die Werkzeuge mit den eigenen Aufgaben der Bibliothekarinnen machen. Diese Exposition konzentriert sich unterhalb der professionellen Linie: Supportpersonal, dem man sagte, Copilot auszuprobieren, und studentische Beschäftigte, auf deren Stunden die Bibliothek angewiesen ist. Die Teile der Arbeit, die Urteilsvermögen aufbauen, sind zugleich die am leichtesten abzugebenden — ein [[deskilling|Deskilling]]-Risiko, das jeder Personalentscheidung vorausgeht. Das Bibliothekswesen ist zu 82,5 % weiblich, was die Schicht, die die Profession untrainiert ließ, zu einer Verteilungsfrage macht statt zu einer Frage der Einsatzplanung ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## Implikationen für KI in der Bildung
 

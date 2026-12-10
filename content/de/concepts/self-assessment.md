@@ -1,7 +1,7 @@
 ---
 title: Selbstbewertung
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-11-29T15:39:17-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -12,7 +12,7 @@ level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
 translation_of: concepts/self-assessment
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -54,7 +54,7 @@ Beide zählen in einer [[assessment|Assessmentgestaltung]] des KI-Zeitalters, un
 
 Die Praktiken unter dieser Überschrift sind vertraut: Selbstbenotung gegen eine Rubrik, Selbst-Review eines Entwurfs vor der Einreichung, Selbstprüfung von Problemlösungen, [[reflection|reflexive Prompts]], die fragen, was ein Lernender anders machen würde, und Vorhersageaufgaben, bei denen ein Studierender seine Leistung schätzt und dann vergleicht. Ihr Zweck ist entwicklungsbezogen. Ein Studierender, der den eigenen Entwurf gegen Kriterien prüft, wiederholt die Beurteilung, die Peer-Review und Lehrendenfeedback ebenfalls trainieren, und baut den internen Standard auf, den er nutzen wird, wenn niemand zusieht.
 
-Evidenz, dass die Technik wirkt, und darüber, welche Version wirkt, kommt hauptsächlich aus dem Schreiben und aus der Forschung zu selbstreguliertem Lernen. In einer Vergleichsstudie zur Feedback-Kompetenz arbeiteten Studierende im ersten Studienjahr (N = 118 in China, 56 in einer GenAI-Gruppe und 62 in einer Peer-Gruppe) über ein Semester hinweg drei Selbstbewertungszyklen durch. Der Vorteil der GenAI-Gruppe gegenüber der Peer-Gruppe war gering, nur 0,17 Skalenpunkte (partielles Eta-Quadrat = 0,03), und das praktische Fazit der Studie ist das, das sich wiederholt: Selbstbewertung braucht Scaffolding. Vorbereitete Rubriken, Prompt-Richtlinien und Arbeitsblätter sind das, was einen Selbstbewertungszyklus, der [[feedback-literacy|Feedback-Kompetenz]] aufbaut, von einem unterscheidet, der [[cognitive-offloading|Entlastung]] produziert.
+Evidenz, dass die Technik wirkt, und darüber, welche Version wirkt, kommt hauptsächlich aus dem Schreiben und aus der Forschung zu selbstreguliertem Lernen. In einer Vergleichsstudie zur Feedback-Kompetenz arbeiteten [[undergraduate-education|Studierende im ersten Studienjahr]] (N = 118 in China, 56 in einer GenAI-Gruppe und 62 in einer Peer-Gruppe) über ein Semester hinweg drei Selbstbewertungszyklen durch. Der Vorteil der GenAI-Gruppe gegenüber der Peer-Gruppe war gering, nur 0,17 Skalenpunkte (partielles Eta-Quadrat = 0,03), und das praktische Fazit der Studie ist das, das sich wiederholt: Selbstbewertung braucht Scaffolding. Vorbereitete Rubriken, Prompt-Richtlinien und Arbeitsblätter sind das, was einen Selbstbewertungszyklus, der [[feedback-literacy|Feedback-Kompetenz]] aufbaut, von einem unterscheidet, der [[cognitive-offloading|Entlastung]] produziert.
 
 Selbstbewertung ist auch, wo der Zyklus [[self-regulated-learning|selbstregulierten Lernens]] als Fähigkeit sichtbar wird statt als Disposition. In einer Statistikstudie mit Undergraduates erbrachten Studierende, die explizites Training in schlussfolgerungsfokussiertem Scaffolding erhielten (schrittweise Hinweise und Verifikationsprompts), bessere Leistungen in einer späteren Aufgabe, die ohne Modellassistenz versucht wurde, und zeigten bessere Selbstbewertungskalibrierung als Studierende, die sich unkritisch auf das Modell stützten. Der interessante Teil ist das zweite Maß: Die Einschätzungen des eigenen Verständnisses der trainierten Gruppe passten besser zu dem, was sie tatsächlich konnten. Eine auf Reflexion zielende Technik veränderte eine Messeigenschaft des Lernenden.
 

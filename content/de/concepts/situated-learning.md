@@ -1,13 +1,13 @@
 ---
 title: Situiertes Lernen
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,8 +24,10 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -36,7 +38,7 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 - Denken Sie an etwas, das Sie wirklich gut können – eine Fähigkeit, ein Handwerk, ein Gewerbe. Haben Sie es überwiegend aus abstrakter Instruktion gelernt oder durch Teilhabe an einer realen Gemeinschaft, die es tat? Was legt das nahe darüber, wo Wissen tatsächlich lebt?
 - Lave und Wenger beschreiben, wie Novizinnen und Novizen durch „legitime periphere Teilhabe“ lernen – am Rande einer Community of Practice beginnend und nach innen wandernd. Wo haben Sie einen solchen Neuling beobachtet (oder waren einer), und was ermöglichte ihm den Weg von der Peripherie zum Zentrum?
 - Wenn Wissen in authentischen Kontexten „situiert“ ist, was folgt daraus für das traditionelle Klassenzimmer, das Lernen bewusst von realen Situationen trennt – und für KI-Werkzeuge, die darauf ausgelegt sind, dekontextualisierte Inhalte zu liefern?
-- Die Seite behandelt situiertes Lernen als Designlinse für KI. Wie könnte ein adaptives System oder eine Simulation Lernen in authentischer Praxis verankern statt es aus dem Kontext zu reißen?
+- Wie könnte ein adaptives System oder eine Simulation Lernen in authentischer Praxis verankern statt es aus dem Kontext zu reißen?
 - Welche Hindernisse stehen der [[research-methods-aied|Forschung]] zufolge der Situierung KI-getriebenen Lernens in realen Kontexten entgegen, und welche davon haben Sie in Ihrer eigenen Einrichtung gesehen?
 
 ## Einführung
@@ -52,10 +54,11 @@ Die Forschung der Wissensbasis behandelt situiertes Lernen nicht bloß als abstr
 
 - **Chancen und Hindernisse.** Ein PRISMA-[[meta-analysis-systematic-review|systematischer Review]] von 60 Artikeln (drei Jahrzehnte) findet, dass KI situiertes Lernen verstärken kann – durch adaptive Systeme, die auf die sich entwickelnden Bedürfnisse der Lernenden zugeschnitten sind, intelligentes Tutoring in authentischen Szenarien, Automatisierung administrativer Aufgaben und datengetriebene Unterstützung von Lehrenden –, während die Haupthindernisse das einseitige passive Lernen der traditionellen Schule, ein Übergewicht vordefinierter Ergebnisse und das begrenzte Kontextwissen der Lehrenden sind. Menschliche Begleitung bleibt für die ethische Fundierung unverzichtbar.([[vargas-situated-learning-ai-review-2024|Vargas et al., 2024]])
 - **KI als Katalysator, der Bildung mit Realität verbindet.** KI kann als *Katalysator* situierten Lernens wirken, indem sie Bildung mit Realität und authentischen Kontexten verbindet und so Lernen ermöglicht, das in realen Szenarien verankert ist.([[vargas-ai-catalyst-situated-learning-2026|Vargas et al., 2026]])
-- **Mediale Artefakte in authentischer Untersuchung.** Im [[science-education|Naturwissenschaftslernen]] funktionieren KI-Werkzeuge (virtuelle Labore, Simulationen, intelligentes Tutoring) als „mediale Artefakte“, die situiertes Lernen erweitern, indem sie digitale Communities of Practice und Grenzüberschreitung zwischen Schule, realer Welt und interdisziplinären Kontexten ermöglichen – und Lernende von „Wissenslernenden“ zu „wissenschaftlich Praktizierenden“ verwandeln.([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
+- **Mediale Artefakte in authentischer Untersuchung.** Im [[science-education|Naturwissenschaftslernen]] funktionieren KI-Werkzeuge ([[virtual-labs|virtuelle Labore]], Simulationen, intelligentes Tutoring) als „mediale Artefakte“, die situiertes Lernen erweitern, indem sie digitale Communities of Practice und Grenzüberschreitung zwischen Schule, realer Welt und interdisziplinären Kontexten ermöglichen – und Lernende von „Wissenslernenden“ zu „wissenschaftlich Praktizierenden“ verwandeln.([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
 - **Situierte [[curriculum-design|Curriculum]]-Instrumente.** [[ai-literacy|KI-Kompetenz]] kann durch *Episodes of Situated Learning* entwickelt werden – aktive [[teacher-role|Unterrichts]]instrumente (antizipieren, produzieren, reflektieren), die KI-Kompetenzen durch realweltliche [[problem-solving|Problemlösen]] statt durch abstrakte Instruktion aufbauen.([[panciroli-ai-literacy-episodes-situated-learning|Panciroli et al., 2023]])
 - **Situierte Evaluation im [[design-based-research|designbasierten]] Lernen.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] gründeten ihre Studie in der Theorie situierten Lernens und in iterativer Design[[pedagogy|Pädagogik]] und bewerteten 80 Designposter von Studierenden in den Rollen Dozentin bzw. Dozent, Peer-Gutachterin bzw. -gutachter und Fördergremium. Rollenbewusstes [[prompt-engineering|Prompting]] erzeugte qualitativ unterschiedliches evaluatives Feedback – Dozierende bestärkend und prozessorientiert, Peers unterstützend und konversationell, Fördergremien formal und ergebnisorientiert – Unterschiede, die epistemisch und nicht bloß stilistisch waren und verschiedene Aspekte der Designpraxis in den Vordergrund stellten. Das zeigt, wie situierte, rollenspezifische Evaluation von einem [[llm|LLM]] nachgeahmt werden kann, wenn es mit einer semantisch präzisen [[rubrics|Rubrik]] gestützt wird, und wie Assessment im designbasierten Lernen aus der authentischen Aufgabe und ihren Rollen erwächst statt von ihnen getrennt zu sein.
 - **Situierte KI-Ethik.** Ethisches Nachdenken über KI ist selbst am besten als *situiert* zu behandeln – verankert in kulturell-historischem und ökologischem Kontext statt in abstrakten Prinzipien.([[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al., 2026]])
+- **Professionelles Urteil verhält sich wie ein situierter Akt, nicht wie ein stabiles Merkmal.** Sun (2026) ließ 487 Lehrkräfte der Klassenstufen K–12 vier GenAI-Unterrichtsvignetten beurteilen, zuerst auf professionelle Angemessenheit und dann auf Handlungsabsicht, was 1.948 gepaarte Beobachtungen ergab. In dieser Stichprobe änderten 453 Lehrkräfte (93,0 Prozent) mindestens einmal ihr Urteil, bei einer Varianz von 0.693 zwischen den Lehrkräften und 0.628 innerhalb von ihnen ([[sun-responsibility-orientations-professional-judgment-2026|Sun, 2026]]). Eine allgemeine Verantwortungsorientierung sagte das Urteil auf Fallniveau nicht voraus (b = −0.033), während professionelle Integrität es vorhersagte (b = 0.289), was dafür spricht, Urteilsvermögen durch Fälle statt durch Dispositionen zu lehren.
 
 Situiertes Lernen verbindet sich eng mit [[embodied-learning|verkörpertem Lernen]] (beide betonen die Verankerung der Kognition in Kontext und Handlung), [[distributed-cognition|verteilter Kognition]] (Lernen verteilt über Menschen, Werkzeuge und Kontexte), [[experiential-learning|erfahrungsbasiertem Lernen]] und [[constructivist|Konstruktivismus]]-Theorie. In der KI-Bildung fundiert es die Kritik an dekontextualisiertem, entkörpertem Lernen: KI-Design, das Lernende in authentischer Praxis verankert hält, bewahrt die Situiertheit, die dauerhaftes Lernen erfordert.
 

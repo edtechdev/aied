@@ -1,7 +1,7 @@
 ---
 title: "Professionsausbildung"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: medium
 audience: [instructors, administrators, curriculum designers]
 translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ Diese Struktur bestimmt, wie generative KI ankommt. In einer Disziplin, die übe
 Jede Profession hier bescheinigt ein Urteil, das nicht ausgelagert werden kann, und jede muss nun belegen, dass dieses Urteil ausgeübt wurde. Drei Reaktionen kehren wieder. Die erste besteht darin, den Nachweis näher an die Praxis zu rücken: OSCE-Stationen, klinische Abzeichnungen, Studio-Kritik, Lehrvisiten. Die zweite besteht darin, den Prüfling statt des Artefakts zu beobachten — hier kommen Remote-Proctoring und Prüfungsaufsicht ins Spiel, und die Pflegeliteratur beziffert ihren Preis in Überwachung und Chancengerechtigkeit. Die dritte besteht darin, zu ändern, was die Hürde verlangt, im Anschluss an das Argument der [[assessment-validity|Validität]], dass ein Test des falschen Konstrukts schlechter ist als ein schwieriger Test des richtigen.
 
 Die Professionen haben einen Vorteil, der den Disziplinen fehlt: eine externe Instanz, die man auffordern kann, die Hürde neu zu definieren. Sie tragen auch das entsprechende Risiko — dass sich die Hürde langsamer bewegt als das Werkzeug. Die italienische Studie zu juristischen Prüfungen ist der klarste Fall einer Profession, die ihre eigene Hürde an einem Modell misst, statt über sie zu streiten.
+
+**In einigen Professionen ist der Bericht das Beweisstück.** Die forensische Ausbildung trägt eine evidentielle Randbedingung, die die meisten Disziplinen nicht haben: Die schriftliche Darstellung einer Rekonstruktion ist selbst das Arbeitsprodukt, sodass ein flüssig formuliertes Dokument eine Aussage über Evidenz ist statt ein Entwurf ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall und Preece, 2026]]). Die Autoren argumentieren, dass dies die Schwächen generativer KI in forensischen Studiengängen schärfer und ihre Verwendungen enger macht als in der allgemeinen Hochschulbildung, und dass Methodenbegründung und Fehlererkennung die Fähigkeiten sind, die ein System überleben, das akzeptable Prosa erzeugen kann. Der Beitrag ist ein Review, kein Versuch.
 
 ## Implikationen für berufsqualifizierende Studiengänge
 

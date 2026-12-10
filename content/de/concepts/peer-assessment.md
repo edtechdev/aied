@@ -1,7 +1,7 @@
 ---
 title: Peer-Prüfung
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -82,7 +82,7 @@ Das Muster generalisiert auf professionelles Schreiben. [[gift-ai-pairr-business
 
 ## GenAI als Gerüst innerhalb von Peer-Feedback und Gruppenprüfung
 
-Der strengste Test dafür, wie sehr Design zählt, ist ein multizentrisches cluster-randomisiertes Experiment. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] randomisierte 48 Sektionen über 4 Hochschulen —, 1.176 Erstsemesterstudierende in [[biology-education|Biologie]], [[chemistry-education|Chemie]] und [[physics-education|Physik]] —, auf vier Bedingungen für wissenschaftliches Argumentieren: nur Peer-Feedback, direktes GenAI-Feedback, reflektierendes GenAI-Feedback (Selbstbewertung dann KI-Kritik), und eine Hybride aus Selbstbewertung → Peer-Feedback → GenAI-Kritik. Direktes GenAI besiegte Peer-Feedback bei unmittelbarer Argumentqualität, zeigte aber schwächeren [[transfer-of-learning|Transfer]]; reflektierende und hybride Designs produzierten stärkere Feedbackaufnahme und selbstreguliertes Lernen; die Hybride zeigte den klarsten Vorteil bei konzeptuellem Lernen; beide übertrafen direktes GenAI bei verzögertem KI-freiem Transfer. Der Wert von GenAI, schließen die Autoren, hänge weniger am Zugang als daran, ob die Umgebung Studierendenhandlungsfähigkeit und Eigentum während der Überarbeitung bewahre.
+Der strengste Test dafür, wie sehr Design zählt, ist ein multizentrisches cluster-randomisiertes Experiment. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] randomisierte 48 Sektionen über 4 Hochschulen —, 1.176 [[undergraduate-education|Erstsemesterstudierende]] in [[biology-education|Biologie]], [[chemistry-education|Chemie]] und [[physics-education|Physik]] —, auf vier Bedingungen für wissenschaftliches Argumentieren: nur Peer-Feedback, direktes GenAI-Feedback, reflektierendes GenAI-Feedback (Selbstbewertung dann KI-Kritik), und eine Hybride aus Selbstbewertung → Peer-Feedback → GenAI-Kritik. Direktes GenAI besiegte Peer-Feedback bei unmittelbarer Argumentqualität, zeigte aber schwächeren [[transfer-of-learning|Transfer]]; reflektierende und hybride Designs produzierten stärkere Feedbackaufnahme und selbstreguliertes Lernen; die Hybride zeigte den klarsten Vorteil bei konzeptuellem Lernen; beide übertrafen direktes GenAI bei verzögertem KI-freiem Transfer. Der Wert von GenAI, schließen die Autoren, hänge weniger am Zugang als daran, ob die Umgebung Studierendenhandlungsfähigkeit und Eigentum während der Überarbeitung bewahre.
 
 Die Abfolge von KI-Feedback vor der Peer-Diskussion statt danach erhöhte ebenfalls die Ergebnisse: Gegenüber nur Peer-Feedback berichteten 122 chinesische EFL-Studierende mit integriertem KI-plus-Peer-Feedback höheres affektives, verhaltensbezogenes und kognitives Engagement (partielles η² = 0.29, 0.28, 0.32) und übertrafen in allen vier IELTS-Schreibdimensionen, am größten bei Aufgabenerfüllung (d = 1.41) ([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]).
 

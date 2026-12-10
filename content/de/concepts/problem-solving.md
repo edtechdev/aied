@@ -1,14 +1,14 @@
 ---
 title: Problemlösen
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -45,11 +45,15 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-as
 
 Generative KI bietet klare Unterstützung für Problemlösen. [[llm|LLM]]-Werkzeuge helfen Studierenden, alternative Lösungen zu erkunden, interdisziplinäre Perspektiven einzubringen und authentische reale Szenarien zu simulieren —, wie [[medical-education|klinische]] und [[ethics|ethische]] Dilemmata oder Prototypentests im [[stem-education|STEM]]-Bereich —, während sie skalierbares, rechtzeitiges Feedback liefern und Prüfung hin zu szenario-, kompetenzbasierter Evaluation verschieben. In [[ai-assisted-collaborative-learning-model-dbr|designbasierter Forschung]] produzierte KI, positioniert als „intelligenter [[pedagogical-agent|Lernpartner]]“ innerhalb strukturierter kollaborativer Aufgaben, substanzielle [[learning-gains|Gewinne]] in der Problemlöseleistung, wobei Studierende zunehmend KI nutzten, um mehrere Perspektiven zu erzeugen, statt einzelne Antworten zu suchen.
 
-Doch dieselben Werkzeuge können genau die Fertigkeit erodieren, die sie zu unterstützen behaupten. Forschung zu [[hao-human-ai-collaborative-problem-solving-cognition|kollaborativem Problemlösen zwischen Mensch und KI]] zeigt einen auffälligen Trade-off: das Interaktionsprofil, das die höchste Aufgabenleistung erreicht, zeigt auch die geringste Selbst-[[regulation|KI-Regulierung in der Bildung]], während Studierende Argumentieren an die KI delegieren und das ernten, was die Autoren eine „kognitive Schuld“ nennen —, das richtige Produkt auf Kosten des selbstkonstruktiven Prozesses des Verstehens zu erhalten. Studien zu [[ai-collaborative-learning-skills-impacts|kollaborativem Lernen]] warnen ebenso vor „metakognitiver Faulheit“, wo das Auslagern kognitiver Mühe unabhängige Analyse und selbstreguliertes Lernen untergräbt.
+Doch dieselben Werkzeuge können genau die Fertigkeit erodieren, die sie zu unterstützen behaupten. Forschung zu [[hao-human-ai-collaborative-problem-solving-cognition|kollaborativem Problemlösen zwischen Mensch und KI]] zeigt einen auffälligen Trade-off: das Interaktionsprofil, das die höchste Aufgabenleistung erreicht, zeigt auch die geringste Selbst[[regulation|regulation]], während Studierende Argumentieren an die KI delegieren und das ernten, was die Autoren eine „kognitive Schuld“ nennen —, das richtige Produkt auf Kosten des selbstkonstruktiven Prozesses des Verstehens zu erhalten. Studien zu [[ai-collaborative-learning-skills-impacts|kollaborativem Lernen]] warnen ebenso vor „metakognitiver Faulheit“, wo das Auslagern kognitiver Mühe unabhängige Analyse und selbstreguliertes Lernen untergräbt.
 
 ### Problemlösen in der Forschung zu KI in der Bildung
 
 Die Artikel der Wissensdatenbank nähern sich Problemlösen durch eigene, aber konvergierende Linsen. [[llm-critical-thinking-teamwork-review|Ein PRISMA-systematischer Review]] findet, dass LLMs oft unvollständige oder inkorrekte Antworten produzieren, was Studierende dazu veranlasst, Informationen zu hinterfragen, zu verifizieren und zu verbessern —, was Modellunvollkommenheiten in Validierungs- und Korrekturzyklen verwandelt, die [[critical-thinking|kritisches Denken]] und geistige Unabhängigkeit stärken. Statt Probleme als gegeben zu behandeln, stellt andere Arbeit *Problemstellung* in den Vordergrund: [[genai-assisted-problem-posing-physics-2026|das Training von Studierenden, eigene Physikprobleme zu erzeugen]] unterstützt [[transfer-of-learning|Transfer]] und Selbststudium, und [[dai-chatbots-problem-posing-primary-2026|GenAI-Chatbots]] verbesserten die Problemstellungsqualität von Grundschulkindern und reduzierten kognitive Last in [[inquiry-based-learning|forschungsbasiertem Lernen]].
+
+Problem*erzeugung* ist eine von der Problemlösung getrennte Designentscheidung, und sie kann sowohl Leistung als auch Präferenz verändern. In einer Within-Subject-Studie mit 14 Maschinenbaustudierenden verglichen Das und Kollegen ursprüngliche Lehrbuchprobleme mit von [[generative-ai|generativer KI]] umgeschriebenen Versionen und mit Versionen, die Lehrbuchinhalt mit KI-Rahmung kombinierten ([[das-genai-mechanical-engineering-problem-generation-2026|Das et al., 2026]]). Die Studierenden erzielten höhere Werte bei KI-erzeugten Problemen (6.62) als bei Lehrbuch-plus-KI (4.44) oder Lehrbuchproblemen (3.31), bevorzugten aber die Lehrbuchversionen (0.92) gegenüber den kombinierten (0.13) und den KI-Versionen (−0.23). Die mentale Anforderung unterschied sich nicht nach Problemquelle, sondern nach Thema: Schmieden lag bei 15.13 auf der 20-Punkte-Skala gegenüber Biegen bei 7.11.
+
+Die Autoren lesen das Leistungsergebnis als möglichen Effekt einer reicheren Problemrepräsentation, nicht als Beleg für tieferes Lernen, und sie warnen, dass die Stichprobe von 14 Personen, die feste Reihenfolge, Einzelantwort-Probleme und eine einzige Modellversion den Befund explorativ machen. Die praktische Implikation ist, erzeugte Probleme mit Gerüsten zu paaren, die Studierenden helfen, das Szenario zu entschlüsseln, statt Lehrbuchprobleme pauschal zu ersetzen.
 
 Gerüstbildung und Prüfung sind ebenfalls zentral. [[adaptive-ai-scaffold-collaborative-problem-solving-2026|Adaptive KI-Gerüste]], abgeleitet aus Sequenz-Mining der Prozessmuster einzelner Studierender, steigern die On-Task-Leistung bei kollaborativem Problemlösen in der [[math-education|Mathematik]] —, obwohl maximale Gerüstbildung auch Skripting-Verhalten erhöhte. Struktur im Gerüst, nicht nur seine Anwesenheit, ist das, was es davor bewahrt, in Antwortgeben zu kollabieren. Ein regelgelenkter LLM-Tutor, gebaut als Diagnose, Absichtsauswahl und eingeschränkte Antworterzeugung, hielt Tutor und Studierende in 36 von 40 (90 %) realen Sitzungen der 5. Jahrgangsstufe an das vorgesehene Turn-Taking-Skript, und seine Anti-Spoiler- und Nur-Fertigstellungs-Gates schnitten vorzeitiges Antwortgeben ([[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu und Sun, 2026]]). Die stärkste Designbehauptung der Autoren ist subtraktiv: Arithmetik blieb außerhalb der Rolle des Tutors und wurde an die Studierenden zurückgegeben, nachdem der Tutor in 4 von 40 Sitzungen fehlerhafte Arithmetik produziert hatte.
 
@@ -58,6 +62,8 @@ Auf der Messseite können [[llm-computational-thinking-physics-2026|LLMs menschl
 ### Wie KI sowohl hilft als auch hindert
 
 Der doppelte Charakter der KI für Problemlösen ist über Studien konsistent. Auf der helfenden Seite übertreffen [[conversational-ai|Chatbots]] Suchmaschinen beim Problemstellen, indem sie Fragenqualität verbessern und kognitive Netzwerke integrieren; adaptive Gerüste verbessern Leistung; und kollaborative KI-Designs erhöhen sowohl [[critical-thinking|kritisches Denken]] als auch Problemlösewerte, während Studierende primäre Entscheidungsträgerinnen und -träger bleiben. Auf der hindernden Seite reduziert Überdelegation regulatorisches Engagement, direktes Feedback ohne Reflexion fördert passive Aufnahme, und schwere Vertrauensabhängigkeit von KI beim Konsensbau bedroht interpersonelle Fertigkeitsentwicklung und [[motivation|intrinsische Motivation]]. Bemerkenswerterweise fand [[genai-feedback-design-multisite-experiment|ein multizentrisches randomisiertes Experiment]], dass reflektierende und hybride Feedbackdesigns direktes [[ai-feedback-quality|KI-Feedback]] bei verzögertem, KI-freiem Transfer übertrafen —, Evidenz, dass der Bildungswert der KI weniger am Zugang hängt als daran, [[agency|Studierendenhandlungsfähigkeit]], [[evaluative-judgment|Bewertungsurteil]] und Eigentum während der Überarbeitung zu bewahren. Gestaltungsprinzipien, die aus der Literatur entstehen, umfassen die Priorisierung dialogischer Spannung über nahtlose Effizienz, das Ermöglichen proaktiver Koregulation, und das Halten metakognitiver Gerüstbildung und „Mind-in-the-Loop“-Aufsicht.
+
+Die Frage nach Helfen oder Hindern ist nicht eine Frage. Über 94 Studien zu LLM-basierter Instruktion hinweg machte umhüllte Nutzung 71.05 % der 38 wohlstrukturierten und 71.43 % der 56 schlechtstrukturierten Studien aus, sodass die Umhüllung die beiden nicht trennt; was außerhalb von ihr liegt, tut es. Allzweck-Chatbots erschienen in 26.32 % der wohlstrukturierten Studien und in 3.57 % der schlechtstrukturierten, während [[multimodal|multimodale]] Produktion und Multi-Agenten-, Simulations- oder Rollenspielansätze in die Gegenrichtung liefen, mit 0.00 % und 2.63 % gegenüber jeweils 12.50 %. Die Versagensart folgt der Struktur: Substitution, wo eine erzeugte Antwort gegen einen Standard geprüft werden kann, und Akkumulation, wo nicht ([[liu-instructional-problem-solving-llm-review-2027|Liu et al., 2027]]).
 
 ### Implikationen
 
@@ -75,7 +81,7 @@ Problemlösen ist das angewandte Ergebnis [[critical-thinking|kritischen Denkens
 
 - Die Messung der Kompetenz im [[collaborative-learning|kollaborativen Problemlösen (CPS)]] verlangt typischerweise, Verhalten aus Prozessdaten simulierter Aufgaben in spezifische CPS-Fertigkeiten zu kodieren. [[prompt-engineering|Kontextbewusstes Prompting]] vorab trainierter Sprachmodelle kann diese Kodierung automatisieren, indem es kontextuelle Abhängigkeiten modelliert und kognitive und soziale Fähigkeiten fusioniert, um überlegene Leistung gegenüber starken Baselines auf CPS-Aufgabendatensätzen zu erreichen —, was die Arbeitsintensität manueller Kodierung adressiert und großskalige, echtzeitnahe Prüfung ermöglicht.
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Lehrende**
 
@@ -92,7 +98,7 @@ Problemlösen ist das angewandte Ergebnis [[critical-thinking|kritischen Denkens
 
 - Simulationen mit teilnehmerspezifischen Agenten sind ein starkes Instrument zur Untersuchung kollaborativer Regulation. Berichten Sie sie als solches und nicht als Befunde über unbeaufsichtigte Kollaboration von Studierenden.
 
-## Implikationen für die Praxis
+## Verbreitete Fehlvorstellungen
 
 **„KI, die Studierenden hilft, Perspektiven zu erkunden, hilft ihnen beim Denken."** Dasselbe Verhalten stützt zwei sehr unterschiedliche Ergebnisse: KI-Werkzeuge helfen Studierenden, mehrere Perspektiven zu erkunden und eigene Probleme zu generieren, und sie können ebenso metakognitive Faulheit begünstigen. Die unterscheidende Frage ist, ob die lernende Person die Rahmung selbst leistet oder sie erhält — ein System, das Kandidatenperspektiven liefert, hat den generativen Schritt vollzogen, den die Übung gerade einfordern sollte.
 

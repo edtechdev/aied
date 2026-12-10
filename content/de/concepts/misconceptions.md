@@ -1,7 +1,7 @@
 ---
 title: Missverständnisse über KI
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-09T20:35:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -32,10 +32,12 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 connected_videos: [ai-myths-in-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
+
 ---
+
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -56,7 +58,7 @@ Missverständnisse über KI zählen, weil sie der kognitive Vorläufer der schä
 
 ## Was KI-Missverständnisse sind
 
-Ein Missverständnis ist hier nicht bloße Unkenntnis darüber, wie ein Modell funktioniert — es ist eine aktiv gehaltene, oft sich selbst verstärkende Überzeugung, die systematische Fehler darin erzeugt, wie Studierende mit KI interagieren. Sie sind direkt analog zu den Fachmissverständnissen, die in den [[learning-sciences|Lernwissenschaften]] studiert werden: stabil, plausibel und korrektionsresistent, bis sie konfrontiert werden. Ihre Korrektur ist ein Kernziel von [[ai-literacy|KI-Kompetenz]]- und [[trust-calibration|Vertrauenskalibrierungs]]bildung.
+Ein Missverständnis ist hier nicht bloße Unkenntnis darüber, wie ein Modell funktioniert — es ist eine aktiv gehaltene, oft sich selbst verstärkende Überzeugung, die systematische Fehler darin erzeugt, wie Studierende mit KI interagieren. Sie sind direkt analog zu den Fachmissverständnissen, die in den [[learning-sciences|Lernwissenschaften]] studiert werden: stabil, plausibel und korrektionsresistent, bis sie konfrontiert werden. Ihre Korrektur ist ein Kernziel von [[ai-literacy|KI-Kompetenz]]- und [[trust-calibration|Vertrauenskalibrierungs]]bildung. In Informatik-Klassenzimmern nehmen sie konkrete Formen an: Von 145 Informatikstudierenden hielten 56,6 % eine falsche Überzeugung darüber, warum Codevervollständigung scheitert, und 29 glaubten, das Werkzeug rufe bei anderen Nutzenden gespeicherten Code ab ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Verbreitete Missverständnisse in akademischen Kontexten
 
@@ -72,6 +74,8 @@ Ein Missverständnis ist hier nicht bloße Unkenntnis darüber, wie ein Modell f
 - **Die Freundlichkeit-Sicherheit-Illusion (Kinder)** — glauben, eine freundlich wirkende KI sei inhärent sicher und weniger spionierend. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] befragten 71 Kinder im Alter von 10–16 (*M*age = 12.90) und führten sechs Fokusgruppen (n = 36) um den [[open-source|Open-Source]]-sozialen Roboter Blossom durch und fanden, dass grundlegendes KI-Wissen verlässlich mit dem Alter stieg (*M* = 4.41 von 6; β = 0.17), während Sicherheitseinstellungen ambivalent blieben (Wichtigkeit *M* = 2.51, aktuelle Sicherheit *M* = 2.77 auf einer 1–4-Skala), festgehalten in der Überzeugung eines 12–13-Jährigen, dass „vielleicht, wenn sie gute Freunde sind, spioniert er nicht so viel“ — neben der Überzeugung, dass KI-Wissen auf Knopfdruck gelöscht werden kann, dass Hacking zur Entführung führt, und dass „das WLAN ins Gehirn strahlt“.
 
 Die Integritäts-Grauzone hat eine Struktur, nicht nur zwei Extreme. Interviews mit 20 Studierenden, zusammen mit ihren Chatprotokollen und Kursdokumenten, fanden fünf getrennte Orte, an denen KI-Politik lebt, von der Absicht der Lehrenden über die formale Politik und die Selbstpolitik der Studierenden bis zur tatsächlichen Praxis, sowie 23 unterschiedliche Rationalisierungen in sechs Klassen ([[student-rationalization-ai-writing|Kim et al., 2026]]). Die Rationalisierungen waren ad hoc und post hoc, zusammengesetzt, um bereits geschehene Nutzung zu erklären, statt sie anzuleiten. Ein striktes Verbot verhinderte die Nutzung nicht so sehr, wie es den moralischen Konflikt bei Studierenden verstärkte, die sich daran halten wollten, was das Korrekturziel in den Ort der Politik verlegt statt in die Formulierung der Regel.
+
+Ein und dieselbe Maschine kann zugleich über- und unterschätzt werden. In Fokusgruppen mit zehn australischen Schülerinnen und Schülern im Alter von 11 bis 13 Jahren hielten [[mills-genai-misconceptions-middle-school-2026|Mills und Morrison]] fest, dass generative KI sowohl als allwissender Tresor als auch als Websuche beschrieben wurde, die die vertrauenswürdigste Quelle zurückgibt. Dieselben Schülerinnen und Schüler vertraten zugleich die entgegengesetzte Überzeugung, das Werkzeug könne nur so klug sein wie seine Nutzenden, und fast niemand nannte Fabrikation, als direkt nach den Grenzen gefragt wurde. Bisherige Darstellungen von Missverständnis-Inventaren stammen überwiegend aus der Hochschulbildung. Die Mittelstufen-Version ergänzt ein Abrufmodell der Maschine, an dem eine Warnung vor Halluzination nichts findet, woran sie anknüpfen könnte.
 
 ## Institutionelle und öffentliche KI-Mythen
 
@@ -98,6 +102,8 @@ Pädagogische Missverständnisse von Lehrenden sind das Spiegelbild davon: nicht
 ## Missverständnisse korrigieren
 
 Korrektur ist keine einmalige Offenlegung, sondern ein laufender [[ai-literacy|KI-Kompetenz]]prozess, der [[metacognition|Metakognition]] und [[self-regulated-learning|selbstreguliertes Lernen]] entwickelt: Studierenden (und den Erwachsenen um sie herum) helfen, ihre Verlassung zu überwachen, zu kalibrieren, wann sie einem Modell vertrauen und wann sie es hinterfragen, und die Kosten des Umgehens der eigenen [[cognitive-offloading|kognitiven Arbeit]] zu sehen. Weil Missverständnisse resistent sind, werden sie am besten durch direkte Konfrontation mit Evidenz adressiert — einschließlich des Befunds, dass Studierende den Lernschaden von KI-Missbrauch oft *nicht wahrnehmen*.
+
+Konfrontation ist keine Verdrängung. Ein sechzigminütiger Workshop, dessen technischer Teil Vortraining, Feinabstimmung und bestärkendes Lernen durchging, ließ die Abrufüberzeugung dort, wo er sie vorfand: 35 % der Befragten gaben weiterhin an, ChatGPT durchsuche das Internet, gegenüber 36 % zuvor, und 53 % der 36 Teilnehmenden hatten während der Sitzung zugestimmt, dass das Modell ohne menschliches Zutun mit Material aus dem Internet trainiert wird. Der Distraktor war genau jener, den der Abschnitt beseitigen sollte — das Argument dafür, die spezifische Überzeugung vor und nach der Instruktion zu messen, statt zu schließen, dass eine korrekte Erklärung angekommen ist ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 **Refutationstext ist eine zentrale Korrekturtechnik.** Weil Missverständnisse aktiv gehalten und resistent sind, ist die direkteste evidenzbasierte Strategie der [[refutation-text|Refutationstext]] — ein Instruktionstext, der das Missverständnis nennt, es explizit widerlegt und die korrekte Konzeption präsentiert. Das ist dieselbe Technikfamilie, die genutzt wird, um die Fachmissverständnisse zu korrigieren, die in der [[learning-theories|Lernwissenschaft]] studiert werden, hier angewandt auf die Überzeugungen der Studierenden über KI selbst. Die [[refutation-text|Refutationstext]]-Konzeptseite der Wissensbasis synthetisiert, wie das sich in [[ai-education|KI in der Bildung]] in drei komplementären Weisen abspielt:
 
