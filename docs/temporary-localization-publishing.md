@@ -12,9 +12,15 @@ output was the problem:
 
 | | full build | lean build |
 |---|---:|---:|
-| published bytes (uncompressed) | 2,450,726,942 (2,450.7 MB) | 656,687,039 (656.7 MB) |
-| files | 38,065 | 10,816 |
+| published bytes (uncompressed) | 2,450,726,942 (2,450.7 MB) | 420,494,744 (420.5 MB) |
+| files | 38,065 | 10,739 |
 | HTML pages | 18,926 | 6,754 |
+
+The lean column is the CI measurement from run 48658806449, which is what the
+Pages artifact carries. A local lean build measures about 235 MB and 77 files
+more, because `public/llms*.txt` is gitignored: those exports exist on a
+developer machine and are absent from a fresh checkout. Either way the build is
+well inside the budget.
 
 GitHub Pages documents a **1 GB maximum published site size**; the site was at
 2.4× that. The action's timeout cannot be raised — a larger `timeout` input is
