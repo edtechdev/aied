@@ -62,12 +62,16 @@ def check(path: str) -> list[str]:
                             f'state the finding in words')
 
     for line in sections(text, 'Key Findings').split('\n'):
-        if not line.strip().startswith('- '):
+        # Numbered items are the canonical form; the dash form predates 2026-09 and
+        # still appears on pages written before the contract changed. Checking only
+        # bullets let 72 numbered lists of coefficients pass this gate untouched.
+        s = line.strip()
+        if not (s.startswith('- ') or re.match(r'\d+\.\s', s)):
             continue
-        m = STAT.search(line)
+        m = STAT.search(s)
         if m:
-            problems.append(f'{slug}: Key Findings bullet carries statistical notation ({m.group(0)}): '
-                            f'{line.strip()[:80]}')
+            problems.append(f'{slug}: Key Findings item carries statistical notation ({m.group(0)}): '
+                            f'{s[:80]}')
 
     practice = sections(text, 'What this means for practice').split('\n')
     for line in practice:
