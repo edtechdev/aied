@@ -1,7 +1,7 @@
 ---
 title: AI Governance
 created: "2026-08-13T18:17:22-04:00"
-updated: "2026-12-09T15:10:00-05:00"
+updated: "2026-12-10T09:15:41-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -163,6 +163,8 @@ UNESCO IESALC's survey of 200 higher education institutions across 19 countries 
 A 2026 conceptual framework redefines data governance in assessment as decision infrastructure — structures, policies, roles, decision rights and accountability — rather than an IT compliance function. It distinguishes predictive, automated-scoring and generative AI families, then applies five practices: clarity of purpose, stakeholder participation, transparency and documentation, proportionality and risk assessment, and continuous review. The framework is proposed rather than piloted, but it turns ethical principles into questions an institution can put to a proposed use. See [[thompson-ethics-ai-assessment-data-governance-2026]].
 
 - **The translation gap, measured.** In Latvia, 97 of 116 survey respondents (83.6%) had used GenAI to prepare study materials while 44 (37.9%) did not know whether an institutional policy existed, 46 (39.7%) reported no institutionally provided tool and only five (4.3%) reported detailed guidance on which tools were permissible ([[cunska-regulatory-institutional-ai-integration-2026|Cunska, Java & Jurāne-Brēmane, 2026]]). The authors' four-step sequence — institutional review, risk-sensitive tool governance, teaching and mentoring, monitoring and evaluation — treats the EU AI Act and national law as obligations to convert into named responsibilities rather than text to circulate.
+
+- **Vendor case studies under-disclose the responsible-implementation layer.** Across 78 educational GenAI implementation cases published by OpenAI, Anthropic, Microsoft, and Google Cloud, impact evaluation appeared in 56 percent and user-centric design in 54 percent, but bias mitigation appeared in only two cases and never with strong evidence ([[gamachchi-genai-implementation-success-factors-2026|Gamachchi et al., 2026]]). These are vendor-authored success stories, so the asymmetry describes what vendors choose to document; for a procurement review, a case that reports a learning gain may still be silent on bias assessment, privacy, and the organizational capability a deployment needs to last.
 
 ## Common Misconceptions
 

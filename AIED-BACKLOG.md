@@ -6,8 +6,8 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-08
-**Total backlog:** 5 articles awaiting a full text · 20 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-10
+**Total backlog:** 6 articles awaiting a full text · 20 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -22,6 +22,10 @@ Two items from the 2026-12-07 run were screened in scope but the publisher block
 
 - [Navigating the UME-GME transition: a mixed-methods evaluation of an AI-empowered “Faculty-Student Co-Learning” model in infectious disease education](https://doi.org/10.1186/s12909-026-11011-1) — DOI: 10.1186/s12909-026-11011-1 (the Springer page serves the abstract and back matter; both PDF endpoints returned a block page)
 - [Perceptions and use of ChatGPT among English language instructors at Bahir Dar University](https://doi.org/10.1007/s44217-026-02540-4) — DOI: 10.1007/s44217-026-02540-4 (Springer Nature Link returned HTTP 406, IP blocked)
+
+One item from the 2026-12-10 run was screened in scope but the publisher served only the abstract:
+
+- [Harnessing generative AI to assess clinical reasoning: a cognitive model approach to multiple-choice question generation](https://doi.org/10.1186/s12909-026-11022-y) — DOI: 10.1186/s12909-026-11022-y (BMC Medical Education, published 2026-12-09; the Springer Nature Link page rendered the abstract and back matter only, and the PDF endpoints returned a block page)
 
 Nothing else is awaiting a full text as of 2026-12-06. **Resolved 2026-12-04:** the MDPI PDF for Meletiadou, *When AI Acts, How Do Students Experience Interview Practice?* (DOI 10.3390/educsci16122052) was retrieved in full (128,945 characters) and ingested as `meletiadou-ai-interview-agents-employability-2026`. Previously resolved by ingestion on 2026-12-03: `samat-dq-friend-chatbot-digital-intelligence-primary-2026` (previously listed here; page exists in the corpus). Previously resolved 2026-11-29:
 `krebs-educator-roles-higher-education-interviews-2026`,

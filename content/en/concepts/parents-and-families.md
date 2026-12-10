@@ -1,7 +1,7 @@
 ---
 title: Parents and Families
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-10T09:15:41-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-literacy]
@@ -38,6 +38,8 @@ What a child can do with a tool at a given age is a developmental question rathe
 ## Parents as co-educators at home
 
 The clearest design evidence on home tutoring comes from [[paratutor-parent-child-tutoring|Luo et al. (2026)]], who built ParaTutor for the Chinese home-tutoring context after a [[formative-assessment|formative]] study of how parents help with math word problems. That formative work identified recurring failures: parents struggle to understand the structure of the problem, often lack the content knowledge to support it, and run into communication difficulties that break shared understanding. The design response was role separation — parents received tutoring guidance through [[agentic-ai|multi-agent]] chatbots while children received visual grounding for the problem itself, with phase-gated support to stop dyads jumping to answers. In an evaluation with 23 parent–child dyads (children aged 10–12) across four conditions, generic [[llm|LLM]] assistance tended to displace the parent's role, whereas the role-separated interface kept parents delivering and adapting support while children stayed in the reasoning. The authors' implication is context-specific: in [[math-education|math education]], where model accuracy is limited, children should not be interacting with the model independently.
+
+A family-facing analytics study adds the data-representation dimension. In design workshops and interviews with 16 middle school students and 10 caregivers, caregivers wanted progress information tied to a concrete support decision rather than a bare mastery bar. Students wanted control over when caregiver involvement was activated, and nine of the 16 questioned whether system-generated motivational messages were AI-written and found the wording inauthentic as a parent's voice ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). The design lesson is that sharing data with a family is not the same as intervening: visibility and control have to be separated.
 
 [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong and Low (2026)]] treat the household as a procedural actor, and their results are as much about family behavior as about tutoring. Their [[rct|randomized trial]] with the Toronto District School Board placed human virtual tutors over Khan Academy practice for struggling Grade 4–8 students. In Year 1, only about 45% of [[teacher-role|teacher]]-nominated students attended even one session, with families lost at each handoff: invitation, interest, account creation on a [[edtech-platform|third-party platform]], matching, showing up. In Year 2, inviting families directly through their own teacher for a fixed weekly time and handling enrollment and scheduling on the family's behalf raised first-session take-up to 83%. Weekly attendance still hovered near two-fifths, mostly intermittent absence rather than dropout; practice rose about 17 minutes a week, and the intent-to-treat effect on the topic test was 0.055 SD, with report-card marks up about 0.08 SD. Removing friction changed who showed up, not how much anyone sustained.
 

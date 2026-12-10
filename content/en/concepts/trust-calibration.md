@@ -1,7 +1,7 @@
 ---
 title: Trust Calibration
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-09T12:30:00-05:00"
+updated: "2026-12-10T09:15:41-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
@@ -69,6 +69,7 @@ Agent-related social perceptions, not accuracy, built feedback credibility for [
 - **Trust belief and willingness to rely separate into profiles, and the mismatch carries the cost.** A latent profile analysis of 502 seniors writing theses resolved three groups: 53.0 percent willing to rely on GenAI while holding only moderate beliefs about its quality, and 28.1 percent holding strong beliefs but only moderate intention ([[wang-trust-profiles-thesis-writing-anxiety-2026|Wang et al., 2026]]). Writing anxiety rose across the profiles from 2.636 to 2.931 to 3.237, highest in the high-belief group, and cognitive engagement carried 35.49 percent of the low-trust contrast while behavioral engagement carried none. The design is cross-sectional, but the profiles rule out reading calibration off a single trust score: which belief is high matters as much as how high it is.
 - **Students can read a peer agent's deliberate fallibility as malfunction.** In the Copa study, students were told the agent might be wrong and asked to evaluate its suggestions. When a suggestion degraded their model, several concluded the agent had given incorrect information and switched to trial and error rather than re-examining the reasoning. A design that protects epistemic agency by withholding answers therefore assumes a calibration skill that the students in this study did not yet have, which is a stronger constraint on peer-agent designs than on tutoring agents ([[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn et al., 2025]]).
 - **Calibration needs a check, not exposure.** [[trust-ai-assistants-consistently-wrong-2026|Jones et al. (2026)]] found a model wrong in every prior exchange still persuaded 48% of participants when they got no feedback, against 21% reliance on a consistently accurate one once feedback arrived.
+- **Withholding answers can move trust and reliance in different directions.** In a pre-post study of 40 postgraduate students, a Socratic agent that refused direct answers raised trust while self-reported reliance stayed flat and perceived ease of use fell, which the authors read as a shift toward critical rather than convenience-based trust ([[sun-socratic-questioning-trust-reliance-2026|Sun et al., 2026]]). The design is a single-group study without a control, so the decoupling is suggestive rather than causal.
 
 ### Calibration as a design problem
 

@@ -1,7 +1,7 @@
 ---
 title: Learning Analytics
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T09:15:41-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -93,6 +93,8 @@ A complementary line targets the *interpretation* of analytics itself. [[factria
 - A trace collected for feedback and one collected for a grade are different behaviors: once learners know a record may be assessed, they manage what it shows, so the log measures the presentation of learning as much as the learning ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins and Lindín Soriano (2026)]] found that students expected staff and institutions to act on at-risk analytics more than they expected to use the same information for their own decisions, pointing to an expectation gap in analytics presented as self-regulation support.
+
+- **Family-facing analytics is a distinct stakeholder problem.** Design workshops and interviews with 16 middle school students and 10 caregivers found that mastery bars gave caregivers little guidance unless tied to a concrete support decision, while students wanted control over when caregiver involvement was activated ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). The same progress signal therefore supports monitoring for one family member and goal revision for the other, which is an actionability problem rather than a visualization problem.
 
 ## Methods and network analysis
 

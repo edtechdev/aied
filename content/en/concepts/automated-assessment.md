@@ -1,7 +1,7 @@
 ---
 title: Automated Assessment
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T09:15:41-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
@@ -85,6 +85,7 @@ A model's own reasoning mode is a second configuration lever: on 32 anonymized p
 - **Per-dimension agreement shows where an assessor cannot detect change:** [[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0 (Hasan et al., 2026)]] validated an LLM judge against the consensus of all human rating sources — standardized patients and third-party raters — on a three-dimension clinical communication rubric, reaching Pearson 0.759 and ICC(A,1) 0.746 from transcripts alone, inside the spread of the individual human raters rather than outside it. Its weakest dimension was Be Explicit (correlations of 0.414–0.598 across candidate judges), and that was also the only dimension whose scores did not move measurably across the two encounters (Δ = 0.014, p = 0.1204) — so per-dimension agreement can indicate in advance which dimensions an automated assessor is unable to show improvement on.
 
 - **Transcript-only scoring can also fail.** Against the transcript concordance reported above, [[mo-ai-standardized-patient-agreement-anesthesiology-2026|Mo et al. (2026)]] found the opposite: an LLM scored 28 anesthesiology residents' preoperative visits from transcripts alone and agreed with experts at an intraclass correlation of 0.36 for PGY-1 and −0.46 for PGY-3, with wide limits of agreement.
+- **Extraction and grading errors need separate accounting.** Three multimodal models graded 48 handwritten programming scripts directly and agreed well with the instructor. A two-stage pipeline that first extracted the handwriting as text agreed only moderately: 13 percent of answers were empty or assigned to the wrong sub-question after extraction, and excluding those failures raised its absolute agreement from 0.56 to 0.92 ([[chowdhury-rubric-grading-handwritten-programming-2026|Chowdhury et al., 2026]]). The practical lesson is that a single grading-accuracy figure hides which stage failed, and disagreement between independent pipelines can route the affected scripts to a human.
 ### Confidence-aware assessment
 
 A central design goal within automated assessment is **confidence awareness**: AI assessment systems that report calibrated uncertainty alongside their scores, rather than issuing a single unqualified prediction. A confidence-aware grader not only produces a grade or classification but also signals how certain it is, so that low-confidence cases can be flagged for human review and users can calibrate their [[trust|trust]] in the system. This is central to responsible automated assessment and connects closely to [[psychometrically-aware-ai|psychometrically aware AI]] and [[trust-calibration|trust calibration]].

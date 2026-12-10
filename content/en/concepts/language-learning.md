@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Language Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T09:07:00-05:00"
+updated: "2026-12-10T09:15:41-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -71,6 +71,8 @@ Design quality, not usage frequency, carried the motivational effect in an instr
 **GenAI-supported writing at the primary level.** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] ran a nine-week opinion-writing program with 301 Grade 5 and 6 learners in Eastern China, with eight intact classes randomly assigned to the program or to conventional instruction. The program raised learners' ideal L2 writing self (adjusted mean difference 0.20) and academic buoyancy (0.17), and lifted behavioral and emotional engagement, but it did not move growth mindset, cognitive or metacognitive engagement, or [[rubrics|rubric]]-scored organization — among writing dimensions only language use improved. Two features of the design matter for language teachers: prompting was taught explicitly, through a categorized bank of prompts tied to specific writing goals, and GenAI feedback was used alongside comparison with teacher feedback and repeated revision. The authorship gains learners reported rested on that instructional structure rather than on the tool by itself, and the authors name reduced [[metacognition|self-monitoring]] and shortcut-oriented strategies as the standing risks.
 
 **GenAI grammar instruction works through revision, not commentary.** In a ten-week quasi-experiment with 88 Ethiopian EFL students, draft–prompt–reflect–revise cycles raised grammar (η² = 0.499) and overall writing, and content scores rose although the prompt barred content feedback ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa & Abo, 2026]]).
+
+Learners using the same chatbot do not regulate grammar learning the same way. In a 10-week DeepSeek module with 55 Chinese EFL undergraduates, three cognitive-motivational profiles produced different strategy networks: the high-germane group ran a closed explicit–monitoring–implicit–feedback cycle, the high-load group looped between implicit practice and corrective feedback, and a small low-load group stayed planning-centered ([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang & Hao, 2026]]). The authors propose brief check-ins on perceived difficulty and need satisfaction to decide which learners need a more structured prompt routine.
 
 ## Implications for language instructors
 
