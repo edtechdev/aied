@@ -18,9 +18,9 @@ page_kind: [evaluation]
 
 ## Key Findings
 
-1. **Both adaptive policies outperform non-adaptive instruction.** On posttest problems, BKT (mean 72.3) and DRL (mean 72.5) both significantly outperformed the Control group (mean 65.7) with comparable effect sizes (A = .58), while the two adaptive conditions did not differ from each other — suggesting the benefit stems largely from adaptation itself rather than the specific algorithm.
-2. **BKT most helped low prior-knowledge students.** Low-prior-knowledge students in the BKT condition significantly outperformed their Control counterparts (β = 9.4, p = .001), and BKT narrowed the pre-to-post achievement gap by the largest margin (77.1%, from 23.8 to 5.4).
-3. **DRL most helped high prior-knowledge students.** Students in High-DRL scored significantly higher than High-Control (β = 6.81, p = .008), while High-BKT did not significantly differ from High-Control.
+1. **Both adaptive policies outperform non-adaptive instruction.** BKT beat the control group on posttest problems (72.3 against 65.7) and DRL matched it by a similar, large margin, with the two adaptive conditions indistinguishable — suggesting the benefit comes from adaptation itself rather than the specific algorithm.
+2. **BKT most helped low prior-knowledge students.** Low-prior-knowledge students in the BKT condition clearly outperformed their control counterparts, and BKT narrowed the pre-to-post achievement gap by the largest margin of any condition, from 23.8 points to 5.4.
+3. **DRL most helped high prior-knowledge students.** Students in High-DRL scored reliably higher than High-Control, while High-BKT did not differ from High-Control — so this policy's benefit showed up where prior knowledge was already strong.
 4. **DRL overwhelmingly preferred active Guided examples.** The DRL policy assigned ~60% Guided, 35% PS, and only 4% Buggy training problems — a distribution significantly different from both Control and BKT — while its reward function optimized for both learning and time efficiency.
 5. **Adaptive policies were more time-efficient.** BKT students completed posttest problems significantly faster than Control (10.8 vs 11.8 min), and DRL produced marginally more optimal (fewer-step) solutions.
 

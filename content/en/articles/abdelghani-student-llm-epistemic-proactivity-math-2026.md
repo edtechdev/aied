@@ -33,10 +33,10 @@ verified: [citation, quotes, links]
 ## Key Findings
 1. **Interaction was request-dominated.** Of 880 substantive student turns, 717 (81.5%) were requests, against 9.9% planning, 6.4% monitoring and 2.2% evaluation, so most of the self-regulation cycle was absent from the record.
 2. **Understanding-oriented help was barely half of asking.** Among the 717 requests, 28% were procedural, 26% conceptual, 24% answer-seeking and 22% verification-seeking, leaving 54% understanding-oriented against 46% answer-seeking or validation.
-3. **Poor answers did draw evaluation, but rarely.** Explicit evaluation rose from 3.1% after adequate AI responses to 22.6% after low-quality ones, χ2(3) = 31.56, p = .0006, but low-quality responses were too scarce for this to become a stable habit.
-4. **The trajectory ran in two directions at once.** Explicit self-regulated moves increased modestly across the session (M = +0.103) while understanding-oriented help-seeking declined (M = −0.20), so students regulated more while asking for less understanding.
-5. **The slope predicted unassisted performance.** The help-seeking trajectory added ΔR2 = .110 to a model already holding pre-test score, β = .34, 95% CI [.15, .53], p < .001, whereas static interaction features added only ΔR2 = .023 (p = .684).
-6. **The self-regulated trajectory did not.** The companion path for explicit self-regulated moves was not associated with post-test performance, β = .09, 95% CI [−.10, .28], p = .347, which separates doing regulation visibly from asking in a way that builds understanding.
+3. **Poor answers did draw evaluation, but rarely.** Explicit evaluation rose from 3.1% after adequate AI responses to 22.6% after low-quality ones, a large jump, but low-quality responses were too scarce for this to become a stable habit.
+4. **The trajectory ran in two directions at once.** Explicit self-regulated moves increased modestly across the session while understanding-oriented help-seeking declined, so students regulated more while asking for less understanding.
+5. **The slope predicted unassisted performance.** Students whose requests shifted toward conceptual and procedural help performed better on the post-test without AI, over and above pre-test score and their whole-session interaction profile, while the static interaction features added almost nothing.
+6. **The self-regulated trajectory did not.** The companion path for explicit self-regulated moves showed no reliable association with post-test performance, which separates visibly doing regulation from asking in a way that builds understanding.
 
 ## What was made countable
 

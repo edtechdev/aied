@@ -31,8 +31,8 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. Human and machine rankings barely converged. ChatGPT 3.5-turbo's ordering of the 45 statements correlated with the student-derived ordering at .34 (p = .023), sharing approximately 11% of their variance.
-2. Specificity drove student judgment, nothing drove ChatGPT's. In the human model specificity predicted constructiveness (b = −17.38, p < .001) with R² = .81; specificity, positivity and word count were all nonsignificant for the model, R² = .09.
+1. Human and machine rankings barely converged. ChatGPT 3.5-turbo's ordering of the 45 statements matched the student-derived ordering only weakly, sharing roughly a tenth of their variance: the two agreed on little beyond broad impressions.
+2. Specificity drove student judgment, nothing drove ChatGPT's. Specificity was a strong predictor of constructiveness in the human model, which accounted for most of the variance in student rankings; for ChatGPT, specificity, positivity and word count all failed to predict constructiveness, and the model explained less than a tenth of it.
 3. Students matched the model on two of six definitional aspects. Shown ChatGPT's list (specific, actionable, balanced, focused on behavior, timely, encouraging), they endorsed specificity and actionability and set encouragement and timeliness aside.
 4. Praise from a machine was rejected outright. Students said AI encouragement felt fake, wanted to be told what to fix, and several preferred a delay so the relief of finishing was not cut short.
 5. Instructor feedback was valued as care and expertise. Being read closely felt like care, machine feedback on paid tuition felt unfair, and instructors restricting student GenAI use while automating grading struck participants as hypocritical.

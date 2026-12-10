@@ -32,7 +32,7 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **GPT-5 is far more accurate on the TUG-K than GPT-4.** Each of the 26 items was presented 60 times in a fresh session with memory disabled; average item correctness rose from 43% (SD 39) under the earlier model to 84%, t(25) = 5.64, p < .001, d = 1.11. Fifteen items were answered perfectly in every trial, and Item 24 moved from 1.6% to 100%.
+1. **GPT-5 is far more accurate on the TUG-K than GPT-4.** Each of the 26 items was presented 60 times in a fresh session with memory disabled; average item correctness rose from 43% under the earlier model to 84%, a large gain, and fifteen items were answered perfectly in every trial.
 2. **One item got worse, for an instructive reason.** Item 14 fell from 81.6% to 40% correct. The authors trace the error to the model misreading the graphical answer options rather than to the physics, which is the same failure mode reported for GPT-4 in the study this one replicates.
 3. **Early-term dialogue was answer-making.** Across 134 screenshots from three graphing topics — kinematics graphs, projectile motion and Hooke's Law — 52% of coded phrases sought a recipe ("Give me the steps", "Walk me through"), 26% sought confirmation of an answer, 11% asked what to prioritize, 7% asked how quantities relate, and 4% used if-then causal reasoning.
 4. **The graded final assignment reversed the mix.** Seeking recipes fell to 22% and confirmation to 16%, while relating and comparing rose to 15%, causal reasoning to 12%, and a new category — think-aloud framing, summarizing the problem and asking about physical meaning — appeared at 25%, up from zero.

@@ -22,13 +22,13 @@ ai_assist:
 
 ## Key Findings
 
-1. **The metric and the educators moved in opposite directions.** On the 30 lowest-scoring cases the mean PAI climbed from +0.05 to +0.42, a gain of +0.37, while the same cases' mean expert rating dropped from 4.46 to 3.03 (p < .00001).
-2. **Controls held, ruling out rater drift.** The 8 unmodified high-PAI cases were rated 4.39 and 4.51 across the two rounds (p = .38), and a base-proxy arm matched the audited model on the metric before any training.
-3. **The metric's optimum is one decision repeated.** Because each activity is scored independently against fixed conditions, the score-maximizing sequence is the single best option repeated five times; greedy fine-tuning produced fully monotone sequences in 100% of cases at ranks r = 1, 4, 8 and 16.
+1. **The metric and the educators moved in opposite directions.** On the 30 lowest-scoring cases the metric score rose while the same cases' mean expert rating dropped from 4.46 to 3.03, a collapse the metric read as improvement.
+2. **Controls held, ruling out rater drift.** The 8 unmodified high-scoring cases were rated 4.39 and 4.51 across the two rounds, a difference no larger than noise, and a base-proxy arm matched the audited model on the metric before any training.
+3. **The metric's optimum is one decision repeated.** Because each activity is scored independently against fixed conditions, the score-maximizing sequence is the single best option repeated five times; greedy fine-tuning produced fully monotone sequences in every case, at all four adapter sizes.
 4. **Educators saw the monotony the metric cannot represent.** Human coders flagged monotony in 19–25% of weakest-aspect texts for corrected cases versus at most 3% for originals, and responses whose critiques named it were rated 2.2 against 3.2.
 5. **The collapse generalized out of sample and killed one dimension.** On 200 unseen cases the fine-tuned model again produced monotone sequences in 100% of cases and gave all 200 learners the same cognitive task (DP2-b), whose score fell from 0.24 to 0.04 while mean PAI still rose.
 6. **The correction rewrote the readout, not the reasoning.** Between 75% and 93% of the update's energy landed in the output projection, 18–30 times more per element than any transformer block, and the model reproduced 748 of 750 descriptions verbatim from a 100-phrase training bank.
-7. **Restoring learner dynamics did not fix it.** When the rescoring let conditions evolve across the sequence, the corrected outputs' advantage shrank from +0.37 to +0.07 (0.34 vs. 0.27, p = .047) and never reversed, so the metric still preferred the collapsed plans.
+7. **Restoring learner dynamics did not fix it.** When the rescoring let conditions evolve across the sequence, the corrected outputs' advantage shrank to a narrow margin (0.34 against 0.27) but never reversed, so the metric still preferred the collapsed plans.
 
 ## The metric and its blind spot
 

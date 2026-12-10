@@ -35,7 +35,7 @@ assessment: [feedback]
 2. **A comparable share of students improved.** 12 of 30 MAIKE students (40%) and 13 of 32 control students (41%) improved; none declined in MAIKE versus three in control (9%).
 3. **MAIKE drew more idea-level dialogue.** Idea-level turns were 56% of coded turns in MAIKE versus 44% in control; control had more surface-level turns.
 4. **Interaction was more iterative with MAIKE.** After an edit, control sequences ended the round 80% of the time versus 63% in MAIKE, which continued with a further exchange 22% versus 11%.
-5. **Idea-to-revision transitions predicted gains.** Idea-level turns followed by substantive edits correlated with gains in MAIKE (ρ = .49) versus weakly negative in control (ρ = −.14), Δρ = .63 (95% CI [.21, 1.03]).
+5. **Idea-to-revision transitions predicted gains.** In MAIKE, students whose idea-level turns were followed by substantive edits tended to gain more, while the same pattern ran weakly negative in control — a large difference between the two conditions.
 
 ## Writing support that bypasses reasoning
 

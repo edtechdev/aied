@@ -17,11 +17,11 @@ audience: [instructors, instructional designers, researchers]
 
 ## Key Findings
 
-1. A closed-loop [[intelligent-tutoring|intelligent tutoring]] system combining seven-dimensional BARS scoring, [[multimodal|multimodal]] analysis (facial, vocal, textual, oculomotor), and [[rag|RAG]]-grounded conversational coaching produced significant presentation-skill gains in a pre–post study: Cohen's d = 0.39–0.90 across all seven dimensions (N = 204, 30-day window), with the largest effects on Overall Rating (d = 0.90) and Nonverbal Expressiveness (d = 0.82).
-2. An XGBoost backbone trained on 10,360 MOOC video segments achieved rubric-aligned scoring approaching expert ratings (R² = 0.48–0.61, ρ = 0.69–0.78, MAE = 0.43–0.57), with unimodal baselines far weaker (R² ≈ 0.12–0.32), demonstrating that no single signal captures the behavioral evidence expert raters use.
+1. A closed-loop [[intelligent-tutoring|intelligent tutoring]] system combining seven-dimensional BARS scoring, [[multimodal|multimodal]] analysis and [[rag|RAG]]-grounded conversational coaching produced significant presentation-skill gains in a pre–post study of 204 adult learners over 30 days: all seven dimensions improved, with the largest gains on Overall Rating and Nonverbal Expressiveness.
+2. An XGBoost backbone trained on 10,360 MOOC video segments scored presentations close to expert raters on every rubric dimension, while models built on a single signal were far weaker — showing that no single signal captures the behavioral evidence expert raters use.
 3. Interpretability is treated as a [[pedagogy|pedagogical]] requirement: [[automated-assessment|automated assessment]] with SHAP analysis showed modality importance is not proportional to feature count — the 203 acoustic features contributed 74.2% of predictive power for Voice & Talk despite facial features alone numbering 3,780 — so feedback can be traced to observable delivery cues.
 4. Practice frequency, derived from system logs, showed a strong positive association with posttest performance after controlling for baseline scores and demographics, linking documented practice to behavioral change rather than mere exposure.
-5. A pilot evaluation of the [[conversational-ai|conversational AI]] tutor rated its coaching quality near that of professional communication experts (Krippendorff's α = .81; M = 4.10/5), supporting the pedagogical validity of the generated feedback.
+5. A pilot evaluation of the [[conversational-ai|conversational AI]] tutor rated its coaching quality near that of professional communication experts, with substantial inter-rater agreement and a mean rating of 4.10 out of 5, supporting the pedagogical validity of the generated feedback.
 
 ## Background & the Gap
 

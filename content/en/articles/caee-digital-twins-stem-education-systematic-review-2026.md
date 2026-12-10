@@ -34,8 +34,8 @@ source_depth: full text
 1. Of 329 records identified across five databases, 10 duplicates were removed, 24 studies met all five inclusion criteria, and 11 primary studies were synthesized after exclusion screening.
 2. Three-layer architectures were the most common model (4 of 11 studies, 36.4%), followed by five-layer frameworks (3 of 11, 27.3%); four studies (36.4%) framed their work as CPS or ECPS.
 3. Bidirectional data flow appeared in 7 of 11 implementations (63.6%). MQTT was the leading IoT protocol (5 studies, 45.5%), serial communication appeared in 6 (54.5%), and Arduino (63.6%) and Unity3D (54.5%) led the hardware and 3D tooling.
-4. Six studies (54.5%) reported academic-performance gains and five (45.5%) reported motivation or engagement gains, but only three studies (27.3%) reported statistical significance at p < 0.05.
-5. Among the significant results, Baranov et al. found a 15.2% increase in [[summative-assessment|final exam]] scores (p < 0.01, Cohen's d = 0.68), Hu a 23.7% pre-to-post knowledge gain (t(87) = 12.45, p < 0.001), and Lin et al. 18.5% higher physics scores (p = 0.03).
+4. Six studies (54.5%) reported academic-performance gains and five (45.5%) reported motivation or engagement gains, but only three studies (27.3%) confirmed the gain with a formal significance test.
+5. Among the studies that tested gains, Baranov et al. found a 15.2% increase in [[summative-assessment|final exam]] scores, a substantial effect, Hu a 23.7% pre-to-post knowledge gain, and Lin et al. a similarly large advantage in physics scores.
 6. Reported usability challenges concentrated on development complexity (8 studies, 72.7%), reduced social interaction (6 studies, 54.5%), scalability limits of 1–3 concurrent users (5 studies, 45.5%), and perceptible latency above 500 ms (4 studies, 36.4%).
 7. Methodological weaknesses ran through the sample: 8 studies (72.7%) had fewer than 50 participants, 9 (81.8%) used single-term interventions, 5 (45.5%) relied only on Likert self-reports, and 4 (36.4%) had no control group.
 

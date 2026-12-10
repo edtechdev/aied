@@ -18,16 +18,13 @@ methods: [ai-ed-evaluation, rct, mixed-methods-research]
 
 ## Key Findings
 
-1. The trial randomized 929 students across three parallel [[discipline-specific-aied|subject-specific]] trials; 644 completed post-testing, an overall attrition rate of 30.7%, with post-test samples of 312 in Physics, 217 in Chemistry and 115 in Biology, and 332 intervention versus 312 control completers.
-2. In the primary intention-to-treat analysis, the adjusted mean post-test score was 13.95 in the intervention group and 11.39 in the control group — an adjusted difference of 2.56 marks (95% CI 1.39 to 3.73), equivalent to Hedges' g = 0.33 (95% CI 0.18 to 0.48).
-3. Subject-specific estimates were positive in all three sciences: Physics g = 0.31 (95% CI 0.11 to 0.51), Chemistry g = 0.32 (95% CI 0.06 to 0.58) and Biology g = 0.52 (95% CI 0.19 to 0.84); the subject-by-treatment interaction provided no evidence that the effect differed by subject.
-4. There was no clear evidence of differential impact by disadvantage: the treatment-by-status interaction was 0.57 marks (95% CI -2.25 to 3.39), with stratified estimates of g = 0.28 (95% CI -0.04 to 0.59) among Pupil Premium students and g = 0.35 (95% CI 0.18 to 0.52) among non-Pupil Premium students.
-5. Within the intervention group, each additional question answered was associated with approximately 0.18 additional post-test marks (95% CI 0.13 to 0.22), but because engagement was observed only after randomization the analysis is treated as associational and hypothesis-generating rather than causal.
-6. Attrition was higher in the control arm (33.2%) than in the intervention arm (27.7%), a differential loss to follow-up that the authors flag as a potential source of bias.
-7. Process-evaluation data were thin: only 6 of 39 [[teacher-role|teacher]] trials returned a process survey, and within that small sample four had attended platform-led training and two had not, while two set the platform as directed homework and four used it during lesson time.
-8. The counterfactual was active rather than empty: teachers described business-as-usual revision involving Tassomai, Sparx Science, BBC Bitesize and printed materials, so the estimate concerns added value over an already technology-rich revision environment.
-9. Outcomes were five questions per subject with a maximum score of 35; they were curriculum-aligned rather than standardized, pre- and post-tests used different items to reduce practice effects, and AI-generated marking was manually checked and amendable by the class teacher.
-10. The intervention ran four weeks with an expected 30 minutes per activity per week per pupil in Years 9 and 10, with individual randomization handled by the WhatWorked Teachers platform independently of teachers and the research team.
+1. Across three parallel [[discipline-specific-aied|subject-specific]] trials, tutored students outscored the control group by 2.56 marks out of 35 in the primary intention-to-treat analysis, finishing on 13.95 against 11.39 — a modest but reliable gain.
+2. The effect was positive in all three sciences, similar in Physics and Chemistry and somewhat larger in Biology, and a formal test found no evidence that it varied by subject.
+3. There was no clear evidence that the program worked differently for disadvantaged students: Pupil Premium and non-Pupil Premium students gained by broadly similar amounts.
+4. Within the tutored group, each additional question answered went with about 0.18 more post-test marks, but because engagement was measured only after randomization the authors treat this as associational rather than causal.
+5. Attrition was substantial at 30.7% overall and higher in the control arm (33.2%) than the intervention arm (27.7%), a differential loss the authors flag as a potential source of bias.
+6. The counterfactual was active rather than empty: teachers described business-as-usual revision built on Tassomai, Sparx Science, BBC Bitesize and printed materials, so the estimate concerns added value over an already technology-rich revision environment.
+7. Measurement and process evidence were thin: outcomes were five curriculum-aligned questions per subject with pre- and post-tests using different items, and only 6 of 39 [[teacher-role|teacher]] trials returned a process survey.
 
 ## The Temporal Problem of Evaluating Educational AI
 

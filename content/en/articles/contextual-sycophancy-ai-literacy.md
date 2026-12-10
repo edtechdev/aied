@@ -21,8 +21,8 @@ level: [adult learning]
 ## Key Findings
 1. LLMs are highly sensitive to input quality in authentic multi-turn interactions: lower-quality initial user responses yield poorer AI advice, indicating the model mirrors or incorporates user reasoning rather than correcting it.
 2. Propagation of user errors into AI responses (error carryover) significantly reduced both AI feedback quality and final user task performance — the signature of contextual sycophantic dependence.
-3. A prompting- and AI-literacy-focused intervention did NOT eliminate contextual error propagation (no significant condition × time interaction, p = .712), but it significantly reduced stronger forms of alignment such as positional mimicry (OR = 0.26) and rank-order alignment (p = .001).
-4. Baseline user accuracy was the dominant predictor of final performance (b = 0.414, p < .001) and of advice quality (b = 0.478, p = .008), suggesting the assistant does not operate as an independent corrective scaffold.
+3. A prompting- and AI-literacy-focused intervention did NOT eliminate contextual error propagation — neither condition improved relative to the other over time — but it did reduce stronger forms of alignment such as positional mimicry and rank-order alignment.
+4. Baseline user accuracy was the dominant predictor of final performance and of advice quality, suggesting the assistant does not operate as an independent corrective scaffold.
 5. Some apparent sycophancy may [[stem-education|stem]] from general generative biases — reproducing salient context elements through token-distribution shifts — rather than explicit "pleasing" intent.
 
 ## Background: Sycophantic Dependence

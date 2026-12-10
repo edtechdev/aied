@@ -19,15 +19,12 @@ page_kind: [evaluation]
 
 ## Key Findings
 1. The dataset contains 360 English question-answer dialogues built from Linear Control Systems exercises, split into 270 training (75%), 36 validation (10%) and 54 test samples (15%) by stratified random sampling on knowledge point and question type, with no exact duplicates across subsets.
-2. The best configuration, 7B-r16, achieved ROUGE-L 0.4093 and BERTScore-F1 0.8643; every fine-tuned model beat its corresponding base model on most metrics.
-3. Paired bootstrap resampling (B = 10,000 draws over the 54-item test set) produced 95% confidence intervals for ROUGE-L gains of 0.0764 [0.0613, 0.0915] for 3B-r16 and 0.0874 [0.0687, 0.1042] for 7B-r16 — both entirely above zero, so the gains are not driven by a handful of samples.
-4. Higher rank lowered loss at both sizes: best validation loss fell from 0.8830 to 0.8080 for the 3B model and from 0.7992 to 0.7330 for the 7B model as r moved from 4 to 16, with validation-token accuracy rising to 80.71% at 7B-r16.
-5. Parameter efficiency fell as rank rose — ROUGE-L gain per million adapter parameters was 0.0161 (7B-r4), 0.0144 (7B-r8) and 0.0087 (7B-r16), and 0.0181, 0.0157 and 0.0104 for the 3B model — so r = 16 buys the largest absolute gain at clearly diminishing return.
-6. Structured-output formatting was transformed: Solution and Method coverage went from 0 and 0.13 (3B base) and 0.09 and 0.17 (7B base) to 1.00 at essentially every LoRA setting.
-7. Teaching-Points coverage was more size-sensitive: the 3B base model already produced summary-like hints but rose to 0.94 (r = 8) and 0.96 (r = 16) once the full structure was in place, while the 7B model climbed from 0.56 in the base model to 0.87, 0.91 and 0.96.
-8. The size gap did not close but changed shape: the 7B model's ROUGE-L advantage over the 3B model moved from +0.0207 before fine-tuning to +0.0317 at r = 16, while its ROUGE-1 advantage shrank from +0.0263 to +0.0148.
-9. Higher-rank adaptation on the smaller model can beat lower-rank adaptation on the larger one — 3B-r16 (ROUGE-L 0.3776, BERTScore-F1 0.8606) outperformed 7B-r4 (0.3615, 0.8579).
-10. One result proved fragile: the bootstrap interval for ΔROUGE-1 crossed zero at 7B-r4, so that improvement is reported as a trend rather than a stable gain.
+2. Fine-tuning helped at both model sizes: the best configuration, the 7B model at rank 16, reached a ROUGE-L of 0.4093 and a BERTScore of 0.8643, and every fine-tuned model beat its corresponding base model on most metrics.
+3. The gains were not an artifact of a few test items: resampling the 54-item test set 10,000 times kept the improvement above zero for both model sizes at rank 16, so the advantage is stable rather than a handful of lucky cases.
+4. Higher rank lowered validation loss at both sizes and raised validation-token accuracy to just over 80 percent, but the gain per adapter parameter fell steadily as rank rose, so rank 16 bought the largest absolute improvement at clearly diminishing return.
+5. Structured-output coverage was transformed: Solution and Method sections went from absent or partial to complete at essentially every setting, while Teaching-Points coverage was more size-sensitive, rising steeply once the full structure was in place and nearing completeness at the highest ranks.
+6. The size gap did not close but changed shape: the larger model's ROUGE-L advantage over the smaller one widened after fine-tuning while its ROUGE-1 advantage shrank, and higher-rank adaptation on the smaller model could beat lower-rank adaptation on the larger one.
+7. One result proved fragile: the ROUGE-1 improvement at the larger model's lowest rank was not robust to resampling, so it is reported as a trend rather than a stable gain.
 
 ## Dataset and Method
 Linear Control Systems is a third-year core automation course covering dynamic-system modeling, Laplace transforms, transfer functions, time- and frequency-domain analysis, stability, root-locus analysis and controller design. Questions were drawn from textbook exercises and online problem sets, decomposed into independent samples, and filtered to exclude single-substitution items, very short solutions and open-ended prompts that could not support a consistent reference answer.

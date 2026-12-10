@@ -34,9 +34,9 @@ source_depth: full text
 ## Key Findings
 
 1. Across three randomized experiments with 1,222 US-based Prolific participants, AI assistance improved performance while available but left participants solving significantly less well once the assistant was removed without warning — effects that appeared after roughly ten minutes of interaction.
-2. In the fraction-arithmetic experiment, the AI group solved 0.57 of unassisted test problems against 0.73 for controls (t(305) = −3.64, P < 0.001, Cohen's d = −0.42), while skipping 0.20 of them against 0.11 (t(305) = 2.16, P = 0.031, d = 0.25).
-3. The pattern replicated in a second fraction experiment designed to remove a skill confound and to give controls a sidebar holding pretest solutions: the AI group solved 0.71 against 0.77 (t(583) = −2.33, P = 0.020, d = −0.19).
-4. It replicated again in a reading-comprehension task, where the AI group solved 0.76 of unassisted problems against 0.89 (t(166) = −2.72, P = 0.007, d = −0.42) and skipped 0.08 against 0.01 (t(166) = 2.69, P = 0.008).
+2. In the fraction-arithmetic experiment the AI group solved 0.57 of unassisted test problems against 0.73 for controls and skipped nearly twice as many, the deficit showing on both measures.
+3. The pattern replicated in a second fraction experiment designed to remove a skill confound and to give controls a sidebar holding pretest solutions: the AI group solved 0.71 against 0.77.
+4. It replicated again in a reading-comprehension task, where the AI group solved 0.76 of unassisted problems against 0.89 and declined to attempt problems far more often.
 5. Skipping is the paper's persistence measure rather than a skill measure: participants were told payment did not depend on correctness and that wrong answers carried no penalty, and a correct solution was displayed after any mistake, so declining to attempt a problem reads as a deliberate decision not to engage.
 6. The authors propose two mechanisms: repeated instant answers reset the reference point for how long work should take, making unaided effort feel disproportionately costly in a self-reinforcing loop, and removing [[productive-failure|productive struggle]] denies people the evidence about their own capability that sustains [[motivation|persistence]].
 7. They caution that if brief exposure produces measurable erosion, cumulative effects of routine use over months or years may be larger and harder to reverse — an argument they frame as a [[educational-policy-ai|policy]] concern rather than a measured long-term result.

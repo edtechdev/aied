@@ -30,10 +30,10 @@ source_depth: full text
 ## Key Findings
 1. **Most prompts were not pure delegation.** Of 962 prompts, 152 (15.8%) were T0, so 84.2% carried student-authored framing or evidence; T1 (241; 25.1%) and T5 (227; 23.6%) were the most frequent tiers.
 2. **Constraint specification was rare.** T3, where a student states the constraints an artifact must satisfy, was the least frequent tier in every week (51; 5.3%) despite explicit instruction.
-3. **The distribution shifted with the lifecycle.** Tier counts differed across weeks, χ²(45) = 209.8, p < .001, Cramér's V = 0.21, and across phases, χ²(10) = 134.9, p < .001, V = 0.26.
-4. **Design exploration gave way to diagnosis.** Against the analysis phase, T5 odds fell to 0.38 in design and prototype and 0.11 in build and verify, while T4 odds rose 2.88 times in build and verify.
-5. **Agency varied mostly within students.** In a phase-adjusted random-intercept model, 32% of variance in tier lay between students (ICC = 0.32) and 68% within them; the median student used five of the six tiers.
-6. **Deadline delegation did not survive clustering.** T0 was 19.8% of prompts in deadline weeks against 13.3% in other weeks (OR = 1.61), but the clustered estimate was not significant (OR = 1.28, p = .13).
+3. **The distribution shifted with the lifecycle.** The mix of tiers shifted across weeks and again across project phases. The association was modest rather than overwhelming, but consistent: how much of the work students kept for themselves depended on where they were in the project.
+4. **Design exploration gave way to diagnosis.** Against the analysis phase, students were much less likely to hand over a complete prompt in design and prototype, and rarer still in build and verify, while prompts analyzing existing systems became nearly three times as common late in the project.
+5. **Agency varied mostly within students.** About two-thirds of the variation in tier lay within individual students rather than between them, and the median student worked across five of the six tiers, so agency depended more on the phase of work than on who the student was.
+6. **Deadline delegation did not survive clustering.** Tier 0 prompts were more common in deadline weeks, 19.8% against 13.3% of prompts, but once the clustering of prompts within students was accounted for, the difference was no longer reliable.
 
 ## Why the existing labels failed
 

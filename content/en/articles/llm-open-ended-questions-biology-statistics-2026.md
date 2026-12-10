@@ -30,12 +30,12 @@ source_depth: full text
 
 ## Key Findings
 
-1. Across 1,344 answers to 336 unique questions, both Friedman tests rated the three LLMs above the pooled 20-student group (W = 0.5536 for Expert1; W = 0.7192 for Expert2).
-2. The student group's pooled mean sat 0.2604 points below the grand mean (95% CI [-0.3450, -0.1759]); Dunn's test put it below all three LLMs (p < 0.001), which did not differ from each other (p = 1.0000).
-3. The advantage was uneven across cognitive levels: Type 7 evaluative questions scored lowest under Expert1 at 4.2283 (SD ± 1.0093), against a Type 4 high of 4.6700 (SD ± 0.8334).
-4. Expert2 (Claude Sonnet 4.0) marked on a compressed scale, from 3.1961 (SD ± 0.7946) at Type 1 to 3.3859 (SD ± 0.7668) at Type 7, making Type 7 its highest-scoring type.
-5. Inter-rater agreement was poor: only Type 2 and Type 3 were statistically significant (ICC = 0.9035, 95% CI [0.1200, 0.9900]; ICC = 0.9076, 95% CI [0.1400, 0.9900]), and no student reached "fair" agreement (κ ≥ 0.21).
-6. Within-grader consistency favored the human: Expert1 reached ICC = 0.5818 (p < 0.001) while Expert2 showed no detectable pattern (ICC = 0.1200, p = 0.2200).
+1. Across 1,344 answers to 336 unique questions, both expert graders ranked all three LLMs above the pooled student group, a moderate-to-large gap in rated answer quality.
+2. One student group's pooled scores sat about a quarter of a point below the grand mean, and post-hoc comparisons put that group below all three LLMs, which did not differ from each other.
+3. The advantage was uneven across cognitive levels: under the first grader, evaluative Type 7 questions scored lowest of the seven types (4.2283) and Type 4 questions highest (4.6700).
+4. The second grader marked on a compressed scale, from 3.1961 at Type 1 to 3.3859 at Type 7, which made Type 7 the highest-scoring type rather than the lowest.
+5. Inter-rater agreement was poor: only Type 2 and Type 3 questions reached detectable agreement between the graders, and those estimates rested on four students, so the intervals were wide; no student reached even "fair" agreement.
+6. Within-grader consistency favored the human unevenly: the first grader applied a detectably consistent standard across question types, while the second showed no detectable pattern at all.
 
 ## Answering against Bloom's levels
 

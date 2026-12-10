@@ -25,7 +25,7 @@ The retention gap is the cleanest classroom case of [[deskilling|deskilling]] th
 ## Key Findings
 1. **Assisted performance rose while retention fell.** The ChatGPT group scored 89% on the coding assessment against 69% without AI, but 41% vs. 53% on the immediate cued-recall quiz and 39% vs. 52% at 48 hours.
 2. **Ownership halved.** Students who worked with ChatGPT attributed 45% of the submitted code to themselves, compared with 81% in the conventional web-search condition.
-3. **Mental effort rose less across tasks under AI.** [[self-report-measures|Self-reported]] effort increased less across the three tasks in the ChatGPT condition (Holm-adjusted p = .047), the load signature that [[cognitive-offloading|cognitive offloading]] research predicts.
+3. **Mental effort rose less across tasks under AI.** [[self-report-measures|Self-reported]] effort increased less across the three tasks in the ChatGPT condition, a reliable difference and the load signature that [[cognitive-offloading|cognitive offloading]] research predicts.
 4. **The physiological channels were inconclusive.** Confirmatory pupillometry and heart-rate-variability tests detected no significant differences in trajectories between conditions, and the authors report substantial data loss that limits their interpretation.
 5. **Four of 59 participants were excluded for protocol reasons** — one AI-assigned participant never used the assistant and three did not attempt the third task — leaving 29 AI-assisted and 26 no-[[simulating-students|AI students]] in the analysis.
 6. **Forgetting rates did not differ.** Both groups lost roughly two points of recall over 48 hours, so the AI group's deficit was already present at the immediate quiz: lower initial encoding rather than accelerated decay.

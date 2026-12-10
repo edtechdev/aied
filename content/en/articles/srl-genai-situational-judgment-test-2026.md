@@ -35,11 +35,11 @@ ai_assist:
 
 1. **The test measures conditional strategy knowledge, not attitudes.** Students read a study scenario and choose which of two strategies is more useful for learning with [[generative-ai|GenAI]]; their choices are scored against expert consensus, so a high score means their judgments resemble experts' judgments.
 2. **Construction combined interviews and expert review.** The items came from a literature review and problem-centered interviews with 18 students, and content validity was checked by 48 self-regulated learning and AI scholars before the main study.
-3. **The final scale has 49 usable comparisons.** Two pairwise comparisons were excluded after Rasch screening, and the remaining items spread from -2.15 to 1.24 logits with separation S = 4.42 and separation reliability .95.
-4. **Reliability is good for a short instrument.** EAP/PV reliability was .87 and WLE reliability .86; a two-dimensional model fit better than a unidimensional one, χ²(2) = 78.20, p < .001, with a latent correlation of r = .69 between the planning and summarizing dimensions.
-5. **Most students' judgments only partly match experts.** Average ability was M = -0.02 (SD = 0.87), and students agreed with expert rankings on 55.11% of the comparisons — better than chance, far from mastery.
-6. **Convergent and discriminant evidence supports the construct.** Scores correlated r = .42 with a strategy-knowledge test for self-regulated learning without GenAI, showed no linear correlation with GenAI self-efficacy (.00 to .03), and correlated r = -.30 with the machine heuristic — the belief that AI output is more objective than human judgment.
-7. **Group differences were small.** Students in education did not differ from students in other disciplines (p = .343, η² = .01), while male students scored slightly higher (p = .017, η² = .03).
+3. **The final scale has 49 usable comparisons.** Two pairwise comparisons were excluded after Rasch screening, and the remaining items spread widely across the difficulty range, with acceptable separation between students and good separation reliability.
+4. **Reliability is good for a short instrument.** Reliability was high on both reported indices, and a two-dimensional model fit the data better than a unidimensional one, with the planning and summarizing dimensions closely related to each other.
+5. **Most students' judgments only partly match experts.** Average ability sat close to the scale midpoint, and students agreed with expert rankings on 55.11% of the comparisons — better than chance, far from mastery.
+6. **Convergent and discriminant evidence supports the construct.** Scores correlated moderately with a strategy-knowledge test for self-regulated learning without GenAI, showed no linear relation to GenAI self-efficacy, and ran modestly negative with the machine heuristic — the belief that AI output is more objective than human judgment.
+7. **Group differences were small.** Students in education did not differ from students in other disciplines, and male students scored only slightly higher; both differences were negligible in size.
 
 ## What the instrument measures
 

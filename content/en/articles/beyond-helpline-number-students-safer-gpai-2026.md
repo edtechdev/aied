@@ -31,7 +31,7 @@ ai_assist:
 ## Key Findings
 
 1. **Harm is interactional, not just factual.** Participants identified potential harm in how responses were ordered, emphasized and framed, not only in accuracy — a technically correct reply can still discourage a student from contacting a person.
-2. **The study combined interviews and workshops.** Twenty-two semi-structured interviews (ages 18–32, M = 22.7) informed the workshop scenarios, and five workshops with 23 students had participants sort scenarios by AI involvement and critique real chatbot conversations.
+2. **The study combined interviews and workshops.** Twenty-two semi-structured interviews with students aged 18 to 32 informed the workshop scenarios, and five workshops with 23 students had participants sort scenarios by AI involvement and critique real chatbot conversations.
 3. **Students named four conditions for escalation.** A chatbot encountering a crisis should maintain engagement, give actionable instructions, point to reachable destinations, and calibrate urgency to the situation.
 4. **"Here is a helpline number" is not a handoff.** The four conditions treat escalation as a supported transition — the system keeps the student in the conversation while connecting them to human help — rather than as a compliance behavior that ends the interaction.
 5. **Campus-supported access widens the gap.** [[higher-ed|Universities]] provide education-tier access (such as ChatGPT Edu) under academic-use guidance, but students' mental-health use falls outside that guidance and outside the support staff who designed it.

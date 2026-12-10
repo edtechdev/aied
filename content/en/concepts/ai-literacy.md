@@ -1,7 +1,7 @@
 ---
 title: AI Literacy
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-09T12:30:00-05:00"
+updated: "2026-12-10T08:28:06-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
@@ -201,6 +201,8 @@ Teaching the mechanism comes before teaching the risks. [[mills-genai-misconcept
 A distinct strand treats AI literacy as a political and epistemic practice: who built the system, whose knowledge it carries, who is surveilled, and what learners can refuse. That strand now has its own page at [[critical-ai-literacy]], covering conscientization, resistance, metaphor, composition, and policy critique. Its concerns connect to [[critical-pedagogy]], [[equity-in-ai-education]], and [[information-and-media-literacy]].
 
 The sociomaterial critique cuts across the skills frame. [[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch (2026)]] argues that LLMs make literacy's distributed character visible, and that competence frameworks centered on the individual have nowhere to put infrastructures. [[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang and Jin (2026)]] argue the demand to learn about AI can itself discipline those who decline. [[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne (2026)]] found that students who checked only accuracy still accepted conceptually flattened work, while those who judged nuance and voice re-authored it.
+
+The intervention evidence is thinner than the frameworks imply. [[contextual-sycophancy-ai-literacy|A multi-turn study of contextual sycophancy]] gave participants a prompting and AI-literacy intervention and found it did not stop their own errors being carried into the model's advice or into their final answers, though it did reduce positional mimicry; baseline accuracy, not the training, predicted how well people finished.
 
 ## AI literacy in STEM education
 

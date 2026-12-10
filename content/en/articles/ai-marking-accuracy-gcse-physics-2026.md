@@ -29,12 +29,12 @@ source_depth: full text
 
 ## Key Findings
 
-1. GradeDrive's marks correlated strongly with the AQA definitive mark (r = 0.90, R² = 0.82), with exact agreement on 77.5% of items and agreement within one mark on 91.5%.
-2. Quadratic-weighted κ was 0.885 and ICC(2,1) 0.887, both in the "almost perfect" band of the Landis and Koch scale, with bootstrap intervals inside the substantial or almost perfect range.
-3. GradeDrive carried a small but significant positive bias, awarding on average 0.30 marks more than AQA, over-marking on 21.1% of items and under-marking on only 1.4%.
-4. Error was concentrated rather than spread evenly: question 1.2 alone, where GradeDrive awarded 6 marks against AQA's 3 on every occurrence, contributed disproportionately to RMSE.
-5. On the 16 disputed items, GradeDrive's mean absolute error from the independent six-teacher average was 0.69 marks against AQA's 0.90, with GradeDrive closer on 9 items and AQA on 5.
-6. The teacher panel matched the agreed mark exactly on 50 of the 55 non-disputed items (90.9%), with mean inter-teacher SD of 0.05 marks against 0.54 on the disputed items.
+1. GradeDrive's marks tracked the AQA definitive mark closely, agreeing exactly on 77.5% of items and within one mark on 91.5%.
+2. Agreement sat in the "almost perfect" band of the Landis and Koch scale, and resampling kept the estimate inside the substantial-to-almost-perfect range.
+3. GradeDrive carried a small but consistent positive bias, awarding on average 0.30 marks more than AQA, over-marking on 21.1% of items and under-marking on only 1.4%.
+4. Error was concentrated rather than spread evenly: question 1.2 alone, where GradeDrive awarded 6 marks against AQA's 3 on every occurrence, drove a disproportionate share of the overall error.
+5. On the 16 disputed items, GradeDrive's average absolute error from the independent six-teacher average was 0.69 marks against AQA's 0.90, with GradeDrive closer on 9 items and AQA on 5.
+6. The teacher panel matched the agreed mark exactly on 50 of the 55 non-disputed items (90.9%), and teachers disagreed with each other far less on those than on the disputed ones, by 0.05 marks on average against 0.54.
 
 ## The reference-standard problem
 

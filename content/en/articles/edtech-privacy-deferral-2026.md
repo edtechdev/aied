@@ -34,7 +34,7 @@ source_depth: full text
 3. **[[feedback|Feedback loops]] are weak.** Participants received [[usability-research|usability]], engagement, and learning-outcome feedback but little privacy feedback, so silence read internally as proof that nothing was urgent.
 4. **Collection is disclosed; downstream governance is not.** Across 48 platforms, data collection scored highest (mean 1.81; 79% at the top score), while children's consent (1.05), AI disclosure (0.90), and accountability (1.07) trailed.
 5. **A third of platforms say nothing about AI.** 33% (16 of 48) made no meaningful AI disclosure despite visible AI features, and 73% offered only a generic contact, vague breach language, or "industry-standard" claims.
-6. **Regulation raises only what it names.** US [[k-12]] platforms scored highest overall (M=7.47, versus 5.50 for US [[higher-ed|higher education]] and 4.77 for India K-12; H=20.634, p<0.001) but gained nothing on AI disclosure or accountability.
+6. **Regulation raises only what it names.** US [[k-12]] platforms scored highest overall (7.47 out of 10, against 5.50 for US [[higher-ed|higher education]]) but gained nothing on AI disclosure or accountability.
 
 ## Privacy is postponed, then delegated across the lifecycle
 

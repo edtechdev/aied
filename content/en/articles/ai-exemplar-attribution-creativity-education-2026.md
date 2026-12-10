@@ -31,7 +31,7 @@ source_depth: full text
 1. Human-attributed exemplars raised group idea uniqueness during the stimulation phase relative to pre- and post-stimulation and relative to both the AI-attribution and control groups, supporting the social-cue hypothesis.
 2. AI-attributed exemplars increased pathway shift during stimulation relative to that group's own pre- and post-stimulation phases, but this temporary reorganization did not produce higher uniqueness.
 3. Neither the uniqueness benefit of human attribution nor the pathway-shift effect of AI attribution persisted in the later task once exemplars were withdrawn.
-4. Human-attribution dyads rated the exemplars as more helpful (M = 3.71) than AI-attribution dyads (M = 3.41), yet the groups did not differ in exemplar-category overlap or semantic distance.
+4. Human-attribution dyads rated the exemplars as more helpful (3.71 against 3.41 on the rating scale) than AI-attribution dyads, yet the groups did not differ in exemplar-category overlap or semantic distance.
 5. Human attribution increased interbrain synchronization in bilateral premotor and supplementary motor cortices during stimulation; AI attribution decreased it in the left supramarginal gyrus and right frontopolar cortex from pre- to post-stimulation.
 6. Group-by-phase interactions on interbrain synchronization retained significance in up to 99.85% of 10,000 dyad-level bootstrap resamples, and supramarginal-gyrus synchronization correlated with pathway shift.
 7. The 226 participants (113 dyads, mean age 20.28 years) showed no group differences on pretest creativity, teamwork preference, or AI attitudes, ruling out those confounds.

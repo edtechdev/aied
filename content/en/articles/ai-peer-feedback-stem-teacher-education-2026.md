@@ -32,7 +32,7 @@ ai_assist:
 1. Participants rarely copied feedback passively: 20 of the 22 pre-service teachers selectively accepted feedback in at least one round, and 32 of 44 feedback episodes were coded selective acceptance rather than acceptance as written.
 2. Revision activity was widespread but uneven: 17 of 22 teachers made at least one structural or reconceptual revision, yet only five showed a positive composite gain in double-coded task-design quality.
 3. Task-design quality drifted slightly downward overall: the mean Domain 1 composite fell from 7.12 to 6.88 in the AI-to-peer condition and from 6.79 to 6.50 in the peer-to-AI condition.
-4. AI feedback prompted somewhat deeper revision (M = 1.68 vs. 1.45) and more validation-focused revision (11 vs. 8 of 22 episodes) than peer feedback, though final validation ratings did not uniformly rise.
+4. AI feedback prompted somewhat deeper revision, scoring 1.68 against 1.45 on the study's revision-depth coding, and more validation-focused revision, in 11 of 22 episodes against 8, though final validation ratings did not uniformly rise.
 5. Teachers valued AI feedback for specificity (9 mentions), new perspectives (7), and speed (6), and peer feedback for mutual communication (8), classroom realism and context (7), and student perspective (7).
 6. Explicit rejection was rare, appearing only twice and both times in the peer-to-AI condition, once because a peer suggestion was judged impractical within a one-week data period.
 7. Sequence conditions produced similar composite-quality changes but different engagement trajectories: strong-consistent critical engagement was more common in AI-to-peer, improving trajectories more common in peer-to-AI.

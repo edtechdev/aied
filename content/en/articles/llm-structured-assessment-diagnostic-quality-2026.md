@@ -28,12 +28,12 @@ foundations: [misconceptions]
 
 ## Key Findings
 
-1. Total scores align moderately strongly with human grades (r = 0.785–0.815), but bias diverges sharply: DeepSeek under-grades (–0.55), Qwen is lenient (+1.28), and Gemini is near-neutral (+0.06, MAE 1.22).
-2. The four rubric sub-dimensions are not independent: pairwise correlations run 0.82–0.99, and Qwen's Coverage and Justification VIFs reach 44.6 and 41.1, far above the conventional threshold of 5.
-3. Multicollinearity makes the coefficients unstable — DeepSeek's Terminology coefficient turns negative (β = –0.12) despite a positive bivariate correlation (r = 0.65), a suppression effect.
+1. Total scores tracked human grades closely across the three models, but bias diverged sharply: DeepSeek under-graded, Qwen was lenient by more than a point, and Gemini was near-neutral with the smallest average error.
+2. The four rubric sub-dimensions are not independent: pairwise correlations ran very high, and Qwen's coverage and justification scores carried collinearity diagnostics far above the conventional threshold — the rubric was measuring one quality rather than four.
+3. Multicollinearity makes the rubric weights unstable — DeepSeek's terminology weight turns negative even though that dimension correlates positively with human grades on its own, a suppression effect.
 4. Feedback rarely diagnoses errors in understanding: instructors flag misconceptions in 15.0% of comments versus 4.8–7.4% for LLMs, and the gap widens for low scorers (31.5% vs. 5–7% for grades 0–2).
-5. Tone is uniformly positive: LLM feedback averages 0.37–0.40 sentiment with over 80% of comments positive, while instructor feedback turns negative for failing work (–0.07) and reaches +0.45 for grades 8–10.
-6. Grading accuracy varies by domain (Kruskal-Wallis p < 10⁻⁶): procedural TDD & Testing is most reliable (MAE = 1.05–1.35), while Architecture and Spring Boot topics yield the largest errors (Qwen MAE = 2.36).
+5. Tone is uniformly positive: LLM feedback averages mildly positive sentiment with over 80% of comments positive, while instructor feedback turns negative for failing work and reaches its most positive for high grades.
+6. Grading accuracy varies by domain: procedural testing topics are graded most reliably, while architecture and Spring Boot topics yield the largest errors, with Qwen's Spring Boot marking the worst case.
 7. Feedback acts as a coverage checklist, offering improvement suggestions in 60–77% of low-scoring comments where instructors do so in only 3.3%.
 
 ## Score alignment and domain dependence

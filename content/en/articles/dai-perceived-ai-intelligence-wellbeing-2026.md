@@ -31,12 +31,12 @@ source_depth: full text
 
 ## Key Findings
 
-1. **The intelligence-label manipulation worked as intended.** Participants rated the assistant as more intelligent in the high-intelligence condition (3.79) than in the low-intelligence condition (2.61), with a standardized difference of 1.909.
-2. **Perceived personalization moved most.** The high-intelligence group averaged 3.46 against 2.65, a difference with an effect size of 0.150.
-3. **Competence beliefs and well-being moved in the same direction.** Academic self-efficacy averaged 3.35 against 2.86 and academic well-being 3.33 against 2.89, with effect sizes of 0.057 and 0.052.
-4. **A serial indirect association linked the label to well-being.** The path through perceived personalization and academic self-efficacy was 0.089, with a bootstrap interval of 0.064 to 0.119, while a direct association of 0.193 remained once the two mediators were in the model.
-5. **AI readiness strengthened the first stage.** The condition-by-readiness interaction on perceived personalization was positive, and the serial indirect association was 0.111 at one standard deviation above the readiness mean against 0.067 one standard deviation below it, with the index of moderated mediation excluding zero.
-6. **The measures were empirically distinct.** A four-factor model fit better than three-factor, two-factor, and one-factor alternatives (CFI of 0.989, RMSEA of 0.030), supporting the separation of the four [[self-report-measures|self-report scales]], and the first unrotated factor accounted for 34.310 percent of variance in a Harman's test.
+1. **The intelligence-label manipulation worked as intended.** Participants rated the assistant as more intelligent in the high-intelligence condition (3.79) than in the low-intelligence condition (2.61), a very large difference.
+2. **Perceived personalization moved most.** The high-intelligence group averaged 3.46 against 2.65, the largest of the outcome differences the label produced.
+3. **Competence beliefs and well-being moved in the same direction.** Academic self-efficacy averaged 3.35 against 2.86 and academic well-being 3.33 against 2.89 — the same direction as personalization, but by much smaller margins.
+4. **A serial indirect association linked the label to well-being.** The path through perceived personalization and academic self-efficacy was reliably above zero at 0.089, and a direct association of 0.193 remained once the two mediators were in the model.
+5. **AI readiness strengthened the first stage.** The serial indirect association was 0.111 at one standard deviation above the readiness mean against 0.067 one standard deviation below it, and the gap between them excluded zero.
+6. **The measures were empirically distinct.** A four-factor model fit better than three-factor, two-factor, and one-factor alternatives, supporting the separation of the four [[self-report-measures|self-report scales]], and Harman's test put the first unrotated factor at just over 34 percent of variance.
 
 ## What the design isolates, and what it does not
 

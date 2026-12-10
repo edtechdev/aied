@@ -31,9 +31,9 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **Generated practice beat authored videos on vocabulary recall.** Post-test scores rose from 4.40 to 8.60 after GELLI and from 4.40 to 7.75 after the videos, with a significant between-condition advantage (b = 0.85, 95% CI [0.25, 1.45], p = .005, d = 0.45).
-2. **Confidence also rose more after generated practice.** Confidence in conversing in the practiced context increased in both conditions (video d = 0.78; GELLI d = 1.02) and was significantly higher after GELLI (b = 0.59, p = .001, d = 0.45).
-3. **Speaking performance did not differ significantly.** Task completion improved in both conditions (video d = 0.52; GELLI d = 0.58) with no significant between-condition difference (b = 0.15, p = .43).
+1. **Generated practice beat authored videos on vocabulary recall.** Post-test scores rose from 4.40 to 8.60 after GELLI and from 4.40 to 7.75 after the videos, a significant advantage for generated practice of moderate size.
+2. **Confidence also rose more after generated practice.** Confidence in conversing in the practiced context increased sharply in both conditions, more steeply after GELLI, and was significantly higher there than after the authored videos.
+3. **Speaking performance did not differ significantly.** Task completion improved in both conditions, with no reliable difference between them.
 4. **Scenes staged most goals, but not all.** Of 841 goals assigned across 232 scenes, 760 (90.4%) provided an opportunity to practice, and learners attempted 622 (74.0%), or 81.8% of the goals for which an opportunity existed.
 5. **Uptake varied sharply by goal type.** Communicative tasks were both most reliably staged (95.3% with an opportunity) and most often attempted (89.6%), compared with 70.4% for vocabulary goals and 51.4% for grammar goals.
 6. **Generated feedback was mostly warranted.** Of 154 analyzable feedback instances, 137 (89.0%) responded to actual errors, and 99.3% of warranted instances modeled the correct answer.

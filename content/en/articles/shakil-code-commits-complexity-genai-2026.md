@@ -28,12 +28,12 @@ methods: [quantitative-research]
 > **Synthesis:** Shakil, Brabrand, and Denny (2026) mine ten semesters of version-control history — N=260 capstone team repositories from 2021 to 2025, spanning pre- and post-AI cohorts — to ask how student code changed once [[generative-ai|GenAI]] tools became widely available. End-of-semester codebases roughly triple, from about 3.4 KLOC in 2021–2023 to about 10 KLOC in 2024–2025, while cyclomatic complexity and error-handling density rise and comment density does not, a decoupling the authors call complexity without commentary. Later cohorts commit far more often and in greater volume, yet individual commit sizes are largely unchanged, a shift in development rhythm rather than edit granularity. Because project courses increasingly treat [[learning-analytics|repository activity]] as evidence of progress and learning, these changes complicate the validity of [[assessment-validity|artifact-based assessment]] in [[higher-ed|higher education]] and urge [[cs-education|computing educators]] to reconsider whether code volume, commit activity, and complexity still measure what they once did in student projects written before these tools.
 
 ## Key Findings
-1. **Code volume roughly tripled.** Median end-of-semester size rose from 3.4 KLOC in 2021–2023 to 10 KLOC in 2024–2025 (ρ = +0.45, q < 0.001).
-2. **Complexity rose without commentary.** Mean cyclomatic complexity climbed from 1.7 to 2.5 (ρ = +0.27, q < 0.001); error-handling density reached about 12–13 per KLOC in 2024–2025.
-3. **Comment density stayed flat.** It moved from 9.2% in 2021 to 7.6% in 2023–2024 and 8.4% in 2025 (ρ = −0.04, p = 0.52).
-4. **Commit volume more than tripled.** Median commits rose from 63 in 2021 to 265 in 2024 and 300 in 2025 (ρ = +0.38, q < 0.001).
-5. **Commit frequency rose.** Commits per active day climbed from 3.3 to 5.4 (ρ = +0.26, q < 0.001); edit size varied little (ρ = +0.09, p = 0.14).
-6. **The 2023 cohort was transitional.** Most changes appear from 2024 onward; mid-semester progress showed no trend (ρ = −0.12, p = 0.069).
+1. **Code volume roughly tripled.** Median end-of-semester repository size rose from 3.4 KLOC in 2021–2023 to 10 KLOC in 2024–2025, with the increase concentrated in the 2024 and 2025 cohorts.
+2. **Complexity rose without commentary.** Mean cyclomatic complexity climbed from 1.7 in 2021 to 2.5 in 2025, and error-handling density reached about 12–13 per KLOC in 2024–2025.
+3. **Comment density stayed flat.** It moved from 9.2% in 2021 to 7.6% in 2023–2024 and 8.4% in 2025, an uneven drift with no reliable trend either way.
+4. **Commit volume more than tripled.** Median commits rose from 63 in 2021 to 265 in 2024 and 300 in 2025, the strongest of the eight metrics the study tracked.
+5. **Commit frequency rose.** Commits per active day climbed from 3.3 in 2021 to 5.4 in 2025, while the size of individual edits varied little across the period.
+6. **The 2023 cohort was transitional.** Most of the change appears from 2024 onward, and mid-semester progress showed no trend, so the shift is concentrated in the later cohorts.
 
 ## Why repository activity matters
 

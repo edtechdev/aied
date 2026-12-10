@@ -28,11 +28,11 @@ ai_assist:
 > **Synthesis:** This study asks which students actually gain when a university course issues [[generative-ai|generative AI]] study materials, and argues the answer depends on who bears the checking. In a compulsory first-year economics course, one half received AI-generated podcasts, FAQs, and quiz-based study guides produced with a source-grounded [[rag|RAG]] model and verified by a named graduate teaching assistant before release. Access was associated with a 2.34-mark advantage on a 50-mark examination component, but roughly three-quarters of that gain arose in the bottom quintile and the share of marks below the 60% classification boundary fell by 24.7 percentage points. The authors conclude that moving the checking burden from students to an accountable tutor lets verified materials reach the weaker students they are meant to help.
 
 ## Key Findings
-1. A two-cohort difference-in-differences design found that access to expert-verified AI study materials was associated with a 2.34-mark advantage on a 50-mark examination component (p = 0.045, HC1), about 0.33 to 0.40 standard deviations.
-2. The share of marks below the upper-second classification boundary (30 of 50 marks, or 60%) fell by 24.7 percentage points relative to the counterfactual (p = 0.001), equivalent to 21 students in a cohort of 85.
-3. Estimates were significant at every threshold from 23 to 31 marks and at none above 31; at the lower-second boundary (25 marks) the reduction was 12.9 points (p = 0.008).
+1. A two-cohort difference-in-differences design found that access to expert-verified AI study materials was associated with a 2.34-mark advantage on a 50-mark examination component, roughly a third to two-fifths of a standard deviation.
+2. The share of marks below the upper-second classification boundary fell by 24.7 percentage points relative to the counterfactual, which is about 21 students in a cohort of 85.
+3. The reduction was reliable at every threshold from 23 to 31 marks and at none above 31; at the lower-second boundary the fall was 12.9 points.
 4. Roughly three-quarters of the 2.34-mark average arose in the bottom quintile, whose difference-in-differences was 8.9 marks, with almost none originating in the top three quintiles.
-5. The threshold estimate was robust to removing the lowest-scoring pre-intervention students (−19.9 to −22.9 points, p ≤ 0.006), while the average effect weakened from 2.34 to 1.41 marks when eight students were dropped.
+5. The threshold estimate was robust to removing the lowest-scoring pre-intervention students (between about 20 and 23 points), while the average effect weakened from 2.34 to 1.41 marks when eight students were dropped.
 6. Interviews and feedback from 36 students indicated the verification label gave them a reason to engage without ending their scrutiny; each podcast reached more than 70 unique listeners, about 82% of the cohort.
 7. Producing and verifying each weekly study set took about 30 minutes, roughly 2.5 hours across five weeks, or about 1.8 minutes of staff time per student.
 

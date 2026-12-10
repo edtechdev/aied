@@ -20,10 +20,10 @@ technology: [technology-acceptance-model]
 
 ## Key Findings
 1. Pre-service science teachers demonstrated positive attitudes, favorable effort expectancy, and strong behavioral intentions toward AI adoption, but actual classroom use remained moderate — an intention–use gap.
-2. Performance expectancy (M = 3.80), attitude, and effort expectancy all scored significantly above the neutral midpoint on one-sample t-tests, indicating a meaningful positive trend.
+2. Performance expectancy (3.80 on the five-point scale), attitude, and effort expectancy all sat reliably above the neutral midpoint, indicating a meaningful positive trend.
 3. ChatGPT was the most widely used AI tool, with 69% of respondents reporting frequent use; a small share reported never having used AI.
-4. Social influence was comparatively weaker (M = 3.66), suggesting some hesitation in fully advocating AI use among peers.
-5. The study used UTAUT and Theory of Planned Behavior as a combined lens, and reports reliability/validity metrics (Cronbach's alpha and composite reliability above 0.70).
+4. Social influence was comparatively weaker (3.66), suggesting some hesitation in fully advocating AI use among peers.
+5. The study used UTAUT and Theory of Planned Behavior as a combined lens, and reports reliability and validity evidence that met conventional thresholds.
 
 ## Discussion
 The study extends the [[technology-acceptance-model|technology adoption]] literature to the [[global-south|Ghanaian]] [[science-education|science education]] context, where teacher readiness and perceptions are decisive for successful educational-technology implementation. Its contribution is to foreground the gap between favorable attitudes and moderate actual use — a finding that complicates simple "acceptance" narratives and points to [[teacher-ai-competency|teacher competency]] and [[governance|institutional]] support as the real levers for AI integration. For the knowledge base, it connects [[teacher-education|teacher education]], [[ai-literacy|AI literacy]], and technology-adoption theory, and reinforces the recurring theme that initial [[teacher-role|teacher]] enthusiasm must be matched by sustained [[educational-development|professional development]] and facilitating conditions to translate into classroom practice.

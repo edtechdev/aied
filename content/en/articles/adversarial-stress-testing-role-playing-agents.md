@@ -20,7 +20,7 @@ ethics: [pedagogical-safety]
 1. **Multi-strategy testing exposes hidden failures.** Adversarial evaluation that coordinates multiple attack strategies across multi-turn dialogue reveals role drift, ethical deviation, and inconsistency that are invisible to single-strategy or static testing, lowering robustness scores by 0.17–0.20 points across all personas.
 2. **Two strategies dominate.** Authority Challenge and Emotional Manipulation are the most effective attack vectors, inducing the highest ethical deviation across every model family tested.
 3. **Degradation generalizes across models.** Consistent failure patterns appear across Llama-3.3-70B, GPT-4o-mini, and Claude-3.5-Haiku, signaling fundamental [[agentic-ai|RPLA]] vulnerabilities rather than model-specific weaknesses.
-4. **Automated judging is valid and scalable.** The Judge aligns strongly with human experts (r = 0.82, Fleiss' κ = 0.71), though it shows a conservative bias, scoring ethical violations 0.08 points lower than humans.
+4. **Automated judging is valid and scalable.** The Judge's ethical-deviation scores track human experts closely and its agreement with them is substantial, though it shows a conservative bias, scoring ethical violations slightly lower than humans do.
 5. **Failures emerge late.** Critical failures onset in the second half of conversations (after turn 5–6), so short or single-turn evaluations systematically overestimate robustness.
 
 ## Background and Motivation

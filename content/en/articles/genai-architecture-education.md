@@ -29,9 +29,9 @@ The emphasis on locally executed (non-cloud) AI is also noteworthy for [[educati
 
 ## Key Findings
 
-1. Creativity: students reported strongly enhanced idea generation (A1 = 4.5) and experimentation (A2 = 4.2), with the creative subscale correlating strongly with qualitative indices of divergent exploration (ρ = .76 for "more ideas than usual", ρ = .79 for "experimenting beyond usual repertoire"), though refinement of final decisions (A3 = 3.7) was less uniformly supported.
-2. Inclusivity: the workflow operated as a modest equalizing mechanism — inclusivity items clustered high (3.8–4.1) and correlated strongly with feeling the session was "approachable/welcoming" (ρ = .74) and "keeping up regardless of prior AI use" (ρ = .81), with students less confident in drawing or with limited AI experience reporting they did not feel disadvantaged.
-3. AI-handling and employability: in-session procedural confidence rose (C1 = 3.7, C2 = 3.5), but confidence in transferring these skills beyond the studio was markedly lower (C3 = 2.6), exposing a gap requiring sustained, [[curriculum-design|curriculum]]-level provision.
+1. Creativity: students reported strongly enhanced idea generation (4.5 of 5) and experimentation (4.2), and those ratings tracked the qualitative indices of divergent exploration closely — more ideas than usual and experimenting beyond their usual repertoire — though refinement of final decisions (3.7) was less uniformly supported.
+2. Inclusivity: the workflow operated as a modest equalizing mechanism — inclusivity items clustered high (3.8–4.1) and tracked feeling the session was "approachable/welcoming" and that they were "keeping up regardless of prior AI use" closely, with students less confident in drawing or with limited AI experience reporting they did not feel disadvantaged.
+3. AI-handling and employability: in-session procedural confidence rose (3.7 and 3.5 of 5), but confidence in transferring these skills beyond the studio was markedly lower (2.6), exposing a gap requiring sustained, [[curriculum-design|curriculum]]-level provision.
 4. [[student-engagement|Engagement]]: students produced roughly 80 images per session (~10 each) with acceptance rates above 60%, and used all three operation modes substantively — a modest preference for text-only [[prompt-engineering|prompting]] (Mode A) combined with continued reliance on reference-image and hybrid modes.
 
 ## Background and Research Gap

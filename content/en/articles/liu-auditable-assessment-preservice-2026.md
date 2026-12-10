@@ -36,10 +36,10 @@ ethics: []
 1. **AI coursework moved from peripheral to required across 2020–2025**, traced with a composite AI-Integration Intensity Index (AIII-lite) that peaks for the 2025 cohort, but every module runs just 2 credits and 32 hours.
 2. **The binding constraint is transfer, not exposure.** Of 160 valid student responses, 26.2% named hands-on practice and project guidance, 23.1% reusable cases and templates, and 23.1% stronger practicum or micro-teaching alignment.
 3. **Course-level evidence repeated the pattern.** In the end-of-course NLP evaluation (N = 128), perceived concept mastery averaged 2.92 against 2.76 for transfer to teaching tasks, with 88.3% rating the course hard or very hard.
-4. **Readiness stalled where it mattered.** Teaching-application readiness stayed moderate across cohorts (M = 3.62–3.81) while AI competence and governance awareness ran higher, and graduates (N = 85) rated preparedness near ceiling (4.61–4.72).
+4. **Readiness stalled where it mattered.** Teaching-application readiness stayed moderate across cohorts while AI competence and governance awareness ran higher, and the 85 graduates rated their own preparedness near the top of the scale.
 5. **The redesign standardized four things**: two signature task structures, six required evidence-trail components, a six-dimension analytic rubric, and mapping of course artifacts onto micro-teaching and practicum deliverables.
-6. **Rubric scoring held at the total level only.** On 24 double-scored artifacts ICC(2,1) = 0.77 overall, but dimension agreement ran 0.43–0.72, weakest for Alignment (0.43) and Assessment and feedback (0.53).
-7. **Process evidence was produced but did not predict quality.** Seventeen of 24 artifacts met all six evidence components, yet compliant and lower-compliance groups did not differ on total score (p = .874).
+6. **Rubric scoring held at the total level only.** On 24 double-scored artifacts, agreement between raters was solid on total scores but weak to moderate on individual dimensions, weakest for Alignment and Assessment and feedback.
+7. **Process evidence was produced but did not predict quality.** Seventeen of 24 artifacts met all six evidence components, yet compliant and lower-compliance artifacts scored no differently overall.
 
 ## Where the assessment problem sits
 

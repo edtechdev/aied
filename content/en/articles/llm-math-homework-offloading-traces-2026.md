@@ -33,7 +33,7 @@ verified: [citation, numbers, links]
 4. **Submissions stayed close to the model.** Of 59 solutions, 14 (23.7%) were copy-paste, 39 (66.1%) minor revisions, two major revisions, and four abandonments; 53 (90%) reproduced or lightly edited the product.
 5. **Explaining did not survive into the submission.** In 27 of the 30 chatlogs led by explaining or checking, the submission still stayed close to the model's product, including all five that combined solving, explaining, and checking.
 6. **Handing over the solving tracked copying.** Copy-paste accounted for 9 of the 17 chatlogs led by "Solve this problem" (53%), but for only one of the 16 chatlogs that involved checking (6%).
-7. **Length carried the judgment.** Longer chatlogs drew on more structures (Spearman's ρ = .61), and all nine chatlogs containing "Continue my idea" or "Your math is incorrect" had at least seven prompts.
+7. **Length carried the judgment.** Longer chatlogs drew on more structures, a strong association across the corpus, and all nine chatlogs containing "Continue my idea" or "Your math is incorrect" had at least seven prompts.
 
 ## Two regulatory spaces behind one submission
 

@@ -18,14 +18,13 @@ page_kind: [evaluation]
 
 ## Key Findings
 
-1. On the primary corpus of 60 student posts, LLM absolute agreement with the mean human score was ICC(2,1) = .435 (95% CI [.322, .554]), versus .266 for the hybrid and .091 for deterministic rules.
-2. Mean absolute error followed the same mode ordering on the 0–100 total scale: 6.28 points for the LLM, 10.53 for the hybrid and 17.22 for deterministic scoring.
-3. The paired hybrid-minus-LLM ICC(2,1) difference on student posts was −.169 (95% CI [−.260, −.106]), excluding zero and contradicting the hypothesis that the equal-weight hybrid would agree more closely than either component.
-4. Inter-rater agreement on the student-only corpus was ICC(2,1) = .338, but adding the 15 low-quality anchors raised it to .902 and lifted the hybrid's ICC(2,k) to .858 (95% CI [.809, .896]), above the .70 [[benchmark|benchmark]] missed on student work (.421, 95% CI [.323, .507]).
-5. Equal weighting transferred bias: deterministic scoring placed totals 17.22 points below the human mean, the LLM 3.85 points below, and the hybrid landed at −10.53, the mean of the two component biases.
-6. The largest LLM overestimate was ANCHOR-11, a post consisting of a full stop with six relevant hashtags, scored 75 against a human mean of 30.5 for a +44.5 error; the probe reproduced 67 and 75 for the same near-empty, six-hashtag condition.
-7. Rank ordering and absolute agreement diverged: the hybrid's total-score Spearman correlation of .714 exceeded the LLM's .650, but the .065 difference had a 95% interval of [−.038, .166] that includes zero.
-8. A second archived run with gpt-4o produced ICC(2,1) = .238 and MAE = 12.28 on student posts, against .435 and 6.28 for gpt-4o-mini, with bias of −11.88 versus −3.85.
+1. **The LLM agreed most closely with the human scorers.** On the 60 student posts it posted the highest absolute agreement and the smallest average error, well below the 17.2 points out of 100 recorded by deterministic rules, with the equal-weight hybrid between them on both counts.
+2. **Averaging the two modes made agreement worse, not better.** On student posts the hybrid sat reliably below the LLM alone, contradicting the hypothesis that an equal-weight combination would agree more closely than either component.
+3. **The hybrid's passing agreement depended on the anchors.** Inter-rater agreement on student-only posts was modest; adding the 15 low-quality anchors raised it sharply and lifted the hybrid above the .70 [[benchmark|benchmark]] it missed on student work alone.
+4. **Equal weighting transferred bias.** Deterministic scoring placed totals 17.22 points below the human mean and the LLM 3.85 below, so the hybrid inherited both and landed about halfway between them.
+5. The largest LLM overestimate was ANCHOR-11, a post consisting of a full stop with six relevant hashtags, scored 75 against a human mean of 30.5 for a +44.5 error; the probe reproduced 67 and 75 for the same near-empty, six-hashtag condition.
+6. **Rank ordering and absolute agreement diverged.** The hybrid ranked posts somewhat better than the LLM on total score, but the gap was small enough that the resampled interval included zero, so order and level told different stories.
+7. **A second model made everything worse.** Re-running the archive with gpt-4o instead of gpt-4o-mini roughly halved the LLM's agreement with human scores, nearly doubled its average error and tripled its downward bias.
 
 ## Scoring Modes and the Equal-Weight Hybrid
 

@@ -29,7 +29,7 @@ reviewed_by: [editor]
 
 ## Key Findings
 1. **Students reject myths better than they know facts.** First-semester students classified 75.2% of myths accurately against 55.4% of facts; advanced students reached 87.7% and 69.3%, a gap the authors read as familiarity with common [[misconceptions|misconceptions]] exceeding specific factual knowledge.
-2. **Later stages of study tracked with higher accuracy.** Advanced students had 3.22 times the odds of classifying a myth accurately as first-semester students (95% CI [2.40, 4.32]) and 2.83 times the odds for facts ([2.17, 3.69]).
+2. **Later stages of study tracked with higher accuracy.** Advanced students had roughly three times the odds of classifying a myth accurately as first-semester students, and nearly three times the odds on facts, though the cross-sectional design cannot say what produced the gap.
 3. **Model accuracy varied enormously.** Myth accuracy ran from 93.2% for GPT-5.4 to 100% for Claude Sonnet 4.5 across all 1,200 myth runs; fact accuracy ran from 73.3% for DeepSeek V3.2 to 99.4% for GLM-5.
 4. **Two facts defeated nearly everyone.** Students scored 20.7% on the fact that child abuse prevalence is about 30% and 18.7% on the claim that psychotherapy works for all mental disorders; pooled model accuracy was 26.9% and 24.4%.
 5. **Some items favored the students.** Students classified the myth that suicides are relatively rare accurately in 88.7% of cases against 54.7% for the models, which answered it incorrectly in 45.3% of responses.

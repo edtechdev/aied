@@ -20,9 +20,9 @@ Large [[online-teaching-and-learning|online courses]] field thousands of questio
 
 
 ## Key Findings
-1. A few-shot FastFit classifier maps student questions to 43 labels (42 topics plus an abstention class) at 80.0% accuracy, macro F1 = 0.669, on a 70-question gold set.
-2. FastFit slightly beats GPT-4 used directly under the same closed-label prompt (0.786 accuracy / 0.654 macro F1) and stays reproducible across runs.
-3. Topic-level question volume correlates significantly with [[self-report-measures|self-reported]] difficulty across 28 matched topics (Spearman's ρ = 0.491, p = 0.008).
+1. A few-shot FastFit classifier maps student questions to 43 labels — 42 topics plus an abstention class — and classified 80.0% of a 70-question gold set correctly.
+2. FastFit also edged out GPT-4 used directly with the same closed-label prompt, which reached 78.6% accuracy on that set, and its output stayed reproducible across runs.
+3. Topic-level question volume tracked [[self-report-measures|self-reported]] difficulty across 28 matched topics, so the topics students asked most about were largely the ones they said they found hardest.
 4. The label space comes from a GPT-4-extracted prerequisite graph of 54 topic nodes and 47 directed edges built from 26 lesson PDFs.
 5. Of the 54 topics, 42 receive a training label, counts are long-tailed (median = 5, max = 89, min = 1), and 12 topics are never predicted.
 6. The 14 misclassified gold items split into surface-keyword traps (7/14), adjacent reasoning topics (5/14), and vague or abstention misfires (2/14).

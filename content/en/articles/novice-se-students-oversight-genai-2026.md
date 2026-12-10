@@ -36,8 +36,8 @@ verified: [citation, numbers, links]
 3. **Rationales differed by action.** Engineering fit was associated with 63.2% of output modifications and 69.0% of prompt refinements, while comprehensibility was identified in 85.0% of clarification-seeking interventions.
 4. **Output transformation was the most common mechanism.** It occurred in 102 interventions (59.3%) and characterized 88.2% of output modifications; specification adjustment appeared in 37 (21.5%).
 5. **Most outputs were rated perfect.** Across 962 turns, students rated 790 outputs (82.2%) as perfect and 167 (17.3%) as having minor flaws; only five interactions (0.5%) were rated as [[hallucination-risk|major hallucination errors]].
-6. **Minor flaws came with lower confidence.** Perceiving an output as flawed was associated with a 0.43-point reduction in evaluation confidence (βW = −0.434, 95% CI [−0.543, −0.325], p < 0.001), robust in an ordinal model (OR = 0.289).
-7. **Coding was reliable.** Independent coders agreed on intervention type at 90.6% (Cohen's κ = 0.865; Gwet's AC1 = 0.886), with exact-set agreement of 94.7% for operational mechanisms.
+6. **Minor flaws came with lower confidence.** When the same student rated an output as having minor flaws rather than being perfect, their evaluation confidence fell by about four-tenths of a point on the five-point scale, and students who more often found flaws also reported lower confidence overall.
+7. **Coding was reliable.** Independent coders agreed on intervention type in 90.6% of cases, with exact-set agreement of 94.7% for operational mechanisms.
 
 ## The study and its instrument
 

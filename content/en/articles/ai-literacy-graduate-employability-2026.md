@@ -27,10 +27,10 @@ source_depth: full text
 
 ## Key Findings
 
-1. AI literacy predicted perceived employability directly and strongly (β = 0.447, t = 11.295, p < 0.001), and also predicted career adaptability (β = 0.361, t = 7.589, p < 0.001), supporting the first two hypotheses.
-2. Career adaptability predicted perceived employability (β = 0.360, t = 7.743, p < 0.001), and it significantly mediated the AI literacy to employability relationship (indirect β = 0.173, t = 5.485, p < 0.001).
-3. Growth mindset did not moderate the AI literacy to career adaptability path (β = -0.037, p = 0.202), and the moderated mediation index was also non-significant (0.003, p = 0.908).
-4. Effect sizes were medium to large for the main paths — f² = 0.205 for AI literacy on career adaptability, 0.318 on employability, and 0.156 for career adaptability on employability — against 0.004 and 0.000 for the interaction terms.
+1. AI literacy predicted perceived employability directly and strongly, and it also predicted career adaptability, so the competency appears to work both on its own and through how students see their own careers.
+2. Career adaptability predicted perceived employability and carried part of the AI literacy effect, mediating that relationship as the authors hypothesized rather than merely accompanying it.
+3. Growth mindset did not moderate the AI literacy to career adaptability path, and the test of moderated mediation was likewise null, so the mindset neither strengthened nor weakened the chain.
+4. The effects were medium to large for the substantive paths and negligible for the interaction terms, which fits the reading that the moderation simply was not there.
 5. The authors read the null moderation as evidence that AI literacy has become a baseline technical competency for Generation Z, whose effect on career outcomes holds regardless of individual psychological orientation.
 6. Data came from 455 final-year students recruited by convenience sampling through lecturers' networks at private universities in Jakarta, analyzed with PLS-SEM; the outcome was perceived employability, a self-rating, not employment measured later.
 

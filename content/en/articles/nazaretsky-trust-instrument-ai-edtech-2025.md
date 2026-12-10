@@ -30,11 +30,11 @@ reviewed_by: [editor]
 ## Key Findings
 
 1. **The instrument measures trust as four factors, not one.** EFA and CFA on 665 student responses produced 21 reliable items across Perceived Usefulness (6 items), Perceived Obstacles (7), Perceived Readiness (2), and Perceived Trust (6).
-2. **Trust raised perceived usefulness directly and through readiness.** SEM on the confirmatory sample (N = 270) accepted H-TU (standardized estimate 0.45, p = .0006), H-TR (0.58, p < .0001), and H-RU (0.44, p < .0001).
-3. **Perceived obstacles did not reduce trust or readiness.** The hypothesized negative paths were not significant (H-OT standardized -0.09, p = .43; H-OR -0.13, p = .14), so the authors rejected both hypotheses.
-4. **Students trusted AI-EdTech only slightly above neutral.** Across all 665 students, Perceived Trust averaged 3.31 (σ = 0.66) on a 5-point scale, below Perceived Usefulness at 3.62 (σ = 0.68) and Perceived Readiness at 3.74 (σ = 0.86).
-5. **Demographics explained little of the variation.** Regression R² values were 8% for Perceived Usefulness, 5% for Obstacles, 2% for Readiness, and 1% for Trust, though male students reported lower obstacles (p < .001).
-6. **Students preferred [[teacher-role|teacher]] judgment over AI recommendations.** On item PT6, which asks whether they rely on an AI tool as much as on their teacher, the mean was 2.60 (σ = 1.13) on a 5-point scale.
+2. **Trust raised perceived usefulness directly and through readiness.** In the structural model on the confirmatory sample of 270 students, all three hypothesized positive paths held, with trust-to-readiness the strongest and the direct trust-to-usefulness and readiness-to-usefulness paths close behind.
+3. **Perceived obstacles did not reduce trust or readiness.** Neither hypothesized negative path was reliable: obstacles were essentially unrelated to trust and to readiness, so the authors rejected both hypotheses.
+4. **Students trusted AI-EdTech only slightly above neutral.** Across all 665 students, perceived trust averaged 3.31 on a 5-point scale, below perceived usefulness at 3.62 and perceived readiness at 3.74.
+5. **Demographics explained little of the variation.** Student background accounted for between 1% and 8% of the variance in each of the four factors, and the clearest subgroup difference was that male students reported fewer obstacles.
+6. **Students preferred [[teacher-role|teacher]] judgment over AI recommendations.** Asked whether they rely on an AI tool as much as on their teacher, students averaged 2.60 on a 5-point scale, well below the neutral midpoint.
 
 ## What the four factors measure
 

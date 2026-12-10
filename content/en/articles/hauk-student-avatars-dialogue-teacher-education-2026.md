@@ -29,13 +29,13 @@ The study judges interaction quality on two dimensions. Functional Dialogue is t
 
 ## Key Findings
 
-1. Perceived quality split cleanly on 6-point scales: Functional Dialogue M = 5.37 (SD = 0.48), Authentic Dialogue M = 3.71 (SD = 0.87).
+1. Perceived quality split cleanly on 6-point scales: Functional Dialogue averaged 5.37 out of 6, Authentic Dialogue 3.71 — high functionality, noticeably weaker authenticity.
 2. Transcript coding matched those ratings: Functional Dialogue codes covered 87.1% of the text, Authentic Dialogue 37.4%.
 3. Within Functional Dialogue, challenge moves dominated (40.2%), then idea development (30.9%) and explicit reasoning (20%); invitations for new ideas were rare (3.5%).
 4. The avatar carried the challenge work (51.1% of its text), while preservice teachers developed ideas (35.5%) and made reasoning explicit (23.3%).
 5. Direct address dominated Authentic Dialogue (28.5%); empathy (6.5%) and emotional authenticity (6.6%) were rarer, and emotional authenticity came mostly from the avatar (14.5% versus 1.5%), direct address mostly from teachers (45.5% versus 3.1%).
-6. Metadata show balanced participation with longer teacher turns: students 58% of speaking time and 53% of words (avatar 42% and 47%), contribution counts students M = 9.9 and avatar M = 10.8, turns 71.06 words/19.59 seconds versus 44.14 words/15.99 seconds.
-7. Coding reliability was high: Krippendorff's α = 0.942 (95% CI 0.854–0.998) over 30 randomly selected passages from the double-coded subset.
+6. Metadata show balanced participation with longer teacher turns: students took 58% of speaking time and 53% of words (avatar 42% and 47%) and contributed roughly ten turns each (9.9 against 10.8), but each teacher turn ran 71.06 words and 19.59 seconds against the avatar's 44.14 words and 15.99 seconds.
+7. Coding reliability was high: double coding of 30 randomly selected passages agreed on nearly every judgment once chance agreement was removed, and even the least favorable bound of that estimate, 0.854, stayed comfortably above the conventional bar.
 
 ## Functional first, authentic enough
 

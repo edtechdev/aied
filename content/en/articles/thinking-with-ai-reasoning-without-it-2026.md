@@ -22,7 +22,7 @@ confidence: high
 
 1. **A five-condition preregistered lab experiment, not a classroom study.** 2 (genAI access) × 2 (performance incentive) between subjects plus a control condition on an unrelated network; final sample 193, mean age 25.1 years.
 2. **GenAI helped immediately, and the incentives did not.** Stage 1 accuracy was 77.85% with ChatGPT against 72.72% without it, and perceived difficulty fell from 4.71 to 4.17. Incentives added time but no accuracy.
-3. **Unassisted reasoning slipped, but only at the item level.** Stage 2 accuracy was 61.6% with no aggregate effect of prior genAI access, yet the exploratory item-level model found roughly 32% lower odds of a correct answer after prior tool use (OR = 0.68).
+3. **Unassisted reasoning slipped, but only at the item level.** Stage 2 accuracy was 61.6% with no aggregate effect of prior genAI access, yet an exploratory item-level model found that students had roughly 32% lower odds of answering a given question correctly after prior tool use.
 4. **Effort regulation is where the difference concentrated, and only on hard problems.** Stage 2 time rose with incentives (874.6 s vs 751.5 s) and interacted with prior genAI access: without the tool, incentives stretched completion from 707.4 s to 941.2 s; with prior genAI there was no adjustment. The three-way interaction held only on hard items (126.4 s vs 84.7 s).
 5. **Memory showed nothing.** Stage 3 accuracy was 57.5%; the one difference was meta-level, with incentivized tool users rating the memory test harder.
 6. **Offloading came in different shapes; neither [[cognitive-psychology|working memory]] nor incentives predicted it.** Of 78 codable conversations, 31 barely used the tool, 28 mostly copied questions and 16 used it exploratorily.

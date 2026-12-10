@@ -33,13 +33,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. **AI literacy was the strongest predictor of instructional innovation.** The path coefficient was β = 0.684 (t = 15.273, p < 0.001), with an effect size the authors classify as large (f² = 0.880).
-2. **Its direct association with professional self-efficacy was much weaker.** β = 0.281 (t = 4.872, p < 0.001), well below the literacy-to-innovation path.
-3. **Instructional innovation predicted self-efficacy more strongly than literacy did.** β = 0.542 (t = 8.946, p < 0.001), which the authors read through Bandura's mastery-experience account of confidence.
-4. **Innovation carried more of the association than literacy did directly.** The indirect path was 0.371 against a direct path of 0.281, which the authors report as partial mediation.
-5. **The model explained a moderate share of both outcomes.** It accounted for 46.8 percent of the variance in instructional innovation and 61.2 percent in professional self-efficacy, with predictive relevance statistics Q² of 0.301 and 0.412 from blindfolding.
+1. **AI literacy was the strongest predictor of instructional innovation.** Its path to instructional innovation was by far the strongest link the model estimated, an effect the authors classify as large.
+2. **Its direct association with professional self-efficacy was much weaker.** The same literacy predicted teachers' confidence only modestly, well below its path to innovation.
+3. **Instructional innovation predicted self-efficacy more strongly than literacy did,** a result the authors read through Bandura's mastery-experience account of confidence.
+4. **Innovation carried more of the association than literacy did directly.** The indirect route through instructional innovation was larger than the direct one, which the authors report as partial mediation.
+5. **The model explained a moderate share of both outcomes.** It accounted for 46.8 percent of the variance in instructional innovation and 61.2 percent in professional self-efficacy, and blindfolding indicated strong predictive relevance for both.
 6. **Most respondents were already users of [[generative-ai|generative AI]].** Of 283 teachers, 204 (72.1 percent) reported using ChatGPT, Gemini, Copilot or similar tools professionally, while 79 (27.9 percent) had limited experience or none.
-7. **The measurement model cleared conventional thresholds.** Average variance extracted ranged from 0.666 to 0.690 and composite reliability from 0.952 to 0.964 across the three constructs.
+7. **The measurement model cleared conventional thresholds,** with average variance extracted and composite reliability comfortably above the usual cutoffs across all three constructs.
 
 ## The design the title promises and the design the method reports
 

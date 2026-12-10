@@ -29,11 +29,11 @@ source_depth: full text
 
 ## Key Findings
 1. The AI-assisted PjBHL model maps Zimmerman's forethought, performance, and self-reflection phases directly onto project-based and hybrid learning syntax, with AI serving as [[scaffolding|metacognitive scaffolding]] rather than a task-completion aid.
-2. Baseline SRL was low: 65 English Literature students averaged 2.21 (SD 0.73) on a 4-point scale, with only 24.4% setting goals, 17.8% self-evaluating, and 68.9% struggling to maintain focus online.
+2. Baseline SRL was low: 65 English Literature students averaged 2.21 on a 4-point scale, with only 24.4% setting goals, 17.8% self-evaluating, and 68.9% struggling to maintain focus online.
 3. Expert validation rated the model design 86%, learning tools 88%, and research instruments 85% — all "highly valid" and usable without revision before the field implementation trial.
 4. Practicality ratings reached 80% from the lecturer and 85% from students, who cited clear project instructions, easy AI-platform navigation, and the relevance of AI-generated feedback.
 5. In the quasi-experiment the experimental group reached an N-Gain of 0.72 (high) versus 0.28 (low) for the control group, with the largest sub-dimension gains in self-evaluation (0.78) and goal setting (0.75).
-6. An independent-samples t-test confirmed the difference (t = 8.47, df = 63, p < 0.001), rejecting the null hypothesis that both groups improved equally in SRL ability.
+6. The gap was far larger than chance would produce, rejecting the null hypothesis that both groups improved equally in self-regulated learning ability.
 7. The authors caution that the design cannot isolate AI from the PjBHL structure, so the gains reflect the integrated model as a whole, not the AI component alone.
 
 ## How the model is built

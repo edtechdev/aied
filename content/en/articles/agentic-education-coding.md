@@ -22,7 +22,7 @@ confidence: medium
 2. **Reflexive "teach the tool with the tool" design.** cc-self-train teaches Claude Code through Claude Code itself, positioning the tool being learned as the pedagogical medium — a design gap no prior [[llm|LLM]]-based [[pedagogical-agent|pedagogical agent]] fills.
 3. **Persona progression operationalizes [[scaffolding|Gradual Release of Responsibility]].** A Guide → Collaborator → Peer → Launcher progression maps 1:1 to GRR's four phases, adapting tone and scaffolding depth as the learner advances.
 4. **Engagement quality drives adaptive scaffolding.** A lightweight hook-based observation layer classifies learner interactions, using streak detection for mid-module intervention and aggregate metrics for persona shifts at module boundaries.
-5. **A 27-participant pilot reports significant [[self-efficacy|self-efficacy]] gains** across all ten assessed skill areas (p < 0.001), with the largest effects on advanced features like hooks and custom skills.
+5. **A 27-participant pilot reports significant [[self-efficacy|self-efficacy]] gains** across all ten assessed skill areas, with the largest effects on advanced features like hooks and custom skills.
 
 ## The Paradox in AI Coding Education
 

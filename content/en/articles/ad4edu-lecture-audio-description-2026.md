@@ -24,13 +24,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. A [[rubrics|rubric]] judge applying the 45-rule standard localized rule violations far more reliably than reference-based metrics, deciding 72% of the 250 controlled pairs and scoring 88.3% accuracy against chrF's 61.2% (58 discordant pairs against 8, p < 10⁻⁴).
-2. The full cascade — rubric, then subscore tie-break, then chrF residue — reached 85.4% accuracy at 99% coverage, while the rule-diagnosable local mode was statistically indistinguishable from chrF (63.6% accuracy on 100% of pairs, p = 0.59).
+1. A [[rubrics|rubric]] judge applying the 45-rule standard localized rule violations far more reliably than reference-based metrics: it was right on 88.3% of the pairs it decided, against 61.2% for chrF.
+2. The full cascade — rubric, then subscore tie-break, then chrF residue — reached 85.4% accuracy while covering 99% of pairs, whereas the rule-diagnosable local mode was no better than chrF.
 3. Direct preference optimization did not improve on supervised fine-tuning: it lowered chrF and BERTScore on every row, raised CLIPScore everywhere, and fell below its SFT precursor on compliance in the mechanical mode on every row.
-4. Head-to-head, DPO did not beat its SFT precursor at a win rate whose lecture-clustered interval excludes 0.50 (W = .545, 95% CI [.387, .711]; and W = .625, 95% CI [.467, .781]), though the rubric mode alone ranked DPO first (6.32 vs. 5.37).
+4. Head-to-head, DPO did not beat its SFT precursor: both judges put the SFT side reliably above an even split, though the rubric mode alone ranked DPO first (6.32 against 5.37).
 5. Compliance and learner preference are distinct constructs: the judge-based metrics agreed with individual blind and low-vision raters on 54–77% of pairs and chrF on 58–66%, while the mechanical and local modes were not significantly above chance for any rater.
-6. The divergence concentrates on length — rubric subscores matched raters on 89.1% of decided deixis labels (n = 129) but only 16.5% of decided length labels (n = 97), where raters preferred the longer side the standard penalizes.
-7. The raters themselves agreed near chance on natural pairs (52.8%) and above chance on controlled pairs (70.4%), with inter-rater agreement of Krippendorff's α = 0.14 across the study.
+6. The divergence concentrates on length — rubric subscores matched raters on 89.1% of decided deixis labels but only 16.5% of decided length labels, where raters preferred the longer side the standard penalizes.
+7. The raters themselves agreed near chance on natural pairs (52.8%) and above chance on controlled pairs (70.4%), with overall agreement across the study very low.
 
 ## Why lecture description is a different problem
 

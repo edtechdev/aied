@@ -29,12 +29,12 @@ ai_assist:
 
 ## Key Findings
 1. **A five-expert review reshaped the design.** Five experts in robotics research and engineering, secondary STEM teaching, and curriculum design rated the initial four-track curriculum on eight dimensions using a five-point scale.
-2. **Integration and teamwork were the strongest dimensions.** Integration of AI/robotics content and teamwork both averaged M = 4.60 (SD = 0.89); communication (M = 3.40, SD = 0.55) and assessment (M = 3.60, SD = 0.89) were weaker.
-3. **Consensus on [[student-engagement|engagement]] was absent.** Motivating context averaged 4.00 with the greatest dispersion (SD = 1.73, range 1–5), and the motivation rating of 1/5 cautions against treating the mean as consensus.
+2. **Integration and teamwork were the strongest dimensions.** Integration of AI/robotics content and teamwork both averaged 4.60 on the five-point scale, while communication and assessment were rated weaker.
+3. **Consensus on [[student-engagement|engagement]] was absent.** Motivating context averaged 4.00 with the widest spread of any dimension, ratings running the full 1–5 range, so the single expert who scored it 1/5 cautions against treating the mean as consensus.
 4. **Cognitive load was the first design tension.** Four of five experts questioned terminology volume, prerequisites, long sessions, and setup work, so the revision made independent PPO implementation an extension and added a Python prerequisite.
 5. **One shared artifact carries everything.** Pairs share one ToddlerBot, whose reported parts cost is under USD 6,000, across eight three-hour CS+AI sessions (24 contact hours) with a recommended mentor-to-student ratio of 1:4.
 6. **Hardware targets are bounded and supervised.** Standing and approximately five seconds of walking with the supplied policy precede any student-trained attempt, and logs must distinguish supported stepping from unsupported walking.
-7. **Nothing here measures learning.** Among the four experts who gave an overall score, implementation readiness averaged 4.00 (SD = 0.82, range 3–5); student performance data remain unevaluated.
+7. **Nothing here measures learning.** Among the four experts who gave an overall score, implementation readiness averaged 4.00 on the five-point scale; student performance data remain unevaluated.
 
 ## One robot, four tracks, five principles
 Every activity hangs on the same artifact: pairs assemble a ToddlerBot, train a walking policy in simulation, and deploy it on hardware. Four tracks — mechanical engineering, build, electrical engineering, and [[cs-education|computer science]]/AI — run in parallel, with concepts introduced immediately before their application. Five principles govern the design: coordinate disciplines through one artifact, sequence by technical dependencies, integrate simulation and hardware progressively, combine scaffolded checkpoints with bounded choice, and pair [[collaborative-learning|collaboration]] with individual evidence. Safety gates make that dependency order visible: power-on requires a component check and walking requires a passed standing test, while simulation work can begin before assembly finishes.

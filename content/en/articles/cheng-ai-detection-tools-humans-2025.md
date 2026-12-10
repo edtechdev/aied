@@ -31,12 +31,12 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **All three detectors separated the five conditions.** Repeated measures ANOVA showed significant differences in AI detection scores across the ladder for ZeroGPT (partial eta squared 0.84), Phrasly (0.79), and Grammarly (0.75), each at p < 0.001.
-2. **Tool agreement was good in one pair and moderate in the other.** ZeroGPT and PhraslyAI reached an ICC of 0.96, while ZeroGPT against Grammarly scored 0.60 and PhraslyAI against Grammarly 0.57, with biases near 25 points.
+1. **All three detectors separated the five conditions.** Repeated measures comparisons showed that ZeroGPT, Phrasly, and Grammarly each distinguished the five conditions with a large effect.
+2. **Tool agreement was good in one pair and moderate in the other.** ZeroGPT and PhraslyAI agreed almost perfectly, while Grammarly agreed only moderately with either detector and scored about 25 points away from them on average.
 3. **Grammarly misread fully AI written text.** Its scores rose from 1.6 on human text to 62.5 on AI text from bullet points, then fell to 50.0 for text generated wholly from the title, the one non-monotonic result.
 4. **Humans scored at or below chance.** Overall accuracy across the five conditions was 19% against a 20% random baseline, ranging from 30% for heavy editing down to 10% for AI text generated de novo.
 5. **Human errors leaned toward calling text a mixture.** Of 30 human written introductions, 12 were labeled mixed and the false positive rate among the rest was 13/18, or 72.2%, which would mean frequent false accusations.
-6. **Human and tool scores were unrelated.** Agreement between raters and each detector was an ICC of 0 for all three tools, despite detectors distinguishing the same conditions the raters could not.
+6. **Human and tool scores were unrelated.** Raters and each of the three detectors showed no agreement at all, even though the detectors distinguished the same conditions the raters could not.
 
 ## Five conditions, three detectors, five human raters
 

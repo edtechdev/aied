@@ -32,13 +32,13 @@ ai_assist:
 
 ## Key Findings
 
-1. **The return to schooling fell in exposed occupations.** After November 2022 a year of schooling paid 0.55 log points less in top-quartile occupations (s.e. 0.19), against a pre-shock return of 7.5 log points.
-2. **The experience profile rotated rather than shifted.** Returns to an extra year rose 0.26 log points at three years and 0.23 at five, were indistinguishable from zero at fifteen, and fell 0.12 at twenty-five.
-3. **The crossover sits late in the career.** Under the baseline quadratic the effect changes sign at 18.1 years of potential experience (s.e. 2.1), though flexible specifications keep the rotation without pinning an age.
-4. **The break follows the release, not the pandemic.** Pre-release schooling coefficients range from -0.12 to 0.10 (p = 0.90), the fall appears in the first post-release year, and a 2020 placebo yields -0.02.
-5. **The result survives censoring and specification changes.** One censoring rule across 2018-2026 gives -0.53 log points; occupation-specific pre-shock gradients give -0.58, +0.26 and -0.11 at the same margins.
+1. **The return to schooling fell in exposed occupations.** After November 2022 a year of schooling paid 0.55 log points less in top-quartile occupations, against a pre-shock return of roughly 7.5 log points — about a 7 percent decline.
+2. **The experience profile rotated rather than shifted.** The return to an extra year rose by 0.26 log points at three years of experience and 0.23 at five, was indistinguishable from zero at fifteen, and fell by 0.12 at twenty-five.
+3. **The crossover sits late in the career.** Under the baseline quadratic the effect changes sign at 18.1 years of potential experience, though flexible specifications keep the rotation without pinning an age.
+4. **The break follows the release, not the pandemic.** Pre-release schooling estimates were already flat, the fall appears in the first post-release year, and a 2020 placebo returns no effect.
+5. **The result survives censoring and specification changes.** One censoring rule across 2018-2026 gives a schooling effect of −0.53 log points, and occupation-specific pre-shock gradients leave the schooling decline negative and the experience rotation intact.
 6. **Losses concentrate among the credentialed.** A worker with sixteen years of schooling and fifteen years of experience in a treated occupation earns 3.2 log points less than the counterfactual path.
-7. **The exposure measure matters for the experience result.** A task-based measure gives a similar schooling decline of 0.42 log points (p = 0.02) but a much weaker early-career rotation.
+7. **The exposure measure matters for the experience result.** A task-based measure of exposure reproduces a similar schooling decline but yields a much weaker early-career rotation, so the rotation depends on how exposure is measured.
 
 ## Why codified and tacit knowledge are priced separately
 

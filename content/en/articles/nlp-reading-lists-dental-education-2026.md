@@ -25,11 +25,11 @@ source_depth: full text
 
 ## Key Findings
 
-1. PubMedBERT sentence embeddings produced consistently high top-match similarity: across 13 course-level dental objectives the median cosine similarity for best-matched abstracts ranged from 0.86 to 0.91.
-2. Similarity alone was insufficient — an NLI evidence check classified 22.9% of high-similarity pairs (cosine 0.90–1.00) as neutral or contradictory, made up of 16.8% neutral and 6.1% contradiction.
-3. Cosine retrieval is sensitive but imprecise: on the 49-pair expert-labeled set it reached precision = 0.61, recall = 0.86, F1 = 0.72 and accuracy = 0.69 (TP = 19, FP = 12, FN = 3, TN = 15).
-4. The combined rule (cosine ≥ 0.90 AND entailment ≥ 0.30) reached precision = 0.68, recall = 0.77, F1 = 0.72 and accuracy = 0.73, reducing false positives from 12 to 8 while recall fell from 0.86 to 0.77.
-5. Cosine similarity and entailment probability were only moderately correlated (Spearman ρ = 0.429; Pearson r = 0.471; both p < 0.001), which supports NLI as a related but non-redundant post-retrieval check.
+1. PubMedBERT sentence embeddings produced consistently strong top matches: across 13 course-level dental objectives the median similarity score for the best-matched abstract ran from 0.86 to 0.91 on a 0-to-1 scale.
+2. Similarity alone was insufficient — an NLI evidence check classified 22.9% of high-similarity pairs as neutral or contradictory, made up of 16.8% neutral and 6.1% contradiction.
+3. Cosine retrieval is sensitive but imprecise: on the 49-pair expert-labeled set it identified 19 supported pairs correctly while raising 12 false positives and missing 3.
+4. Adding the entailment threshold to a high similarity cut-off made retrieval more precise at the cost of coverage: false positives fell from 12 to 8, and correctly identified supportive pairs fell from 19 to 17.
+5. Cosine similarity and entailment probability were only moderately correlated, which supports NLI as a related but non-redundant post-retrieval check.
 6. LDA topic mass was distributed rather than dominated by one topic — Topic 1 led at 16.6%, Topic 3 at 13.5% and Topic 4 at 12.4%, with the top three topics together accounting for 42.5%.
 7. At domain level, coverage concentrated in one or two topics — dental implants sat mostly in Topic 1 (56%) and endodontics in Topic 6 (42%) — a broad but uneven mix of themes.
 

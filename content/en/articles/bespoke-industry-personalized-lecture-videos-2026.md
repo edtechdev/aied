@@ -28,12 +28,12 @@ ai_assist:
 > **Synthesis:** Bespoke takes a human instructor's existing [[video-education|lecture]] transcript and regenerates the whole lecture — slides, narration, and charts — for a stated professional audience and duration. From 31 graduate lectures it produced 209 videos across healthcare, finance, energy, and a generic audience, at about \$0.22 of API cost per minute. Twenty-five domain-matched experts rated 92 of them on a five-point [[rubrics|rubric]] anchored at "a standard MOOC lecture's quality," judging 87% at or above that bar (mean 3.42 out of 5). Quality held across industries, durations, and a 21-lecture held-out set; voice, slide timing, and layout were the recurring defects.
 
 ## Key Findings
-1. **Experts judged most regenerated lectures MOOC-comparable.** Reviewers placed 87% of 92 videos at or above the rubric midpoint written as "comparable to a standard [[online-teaching-and-learning|MOOC]] lecture" (95% CI [76%, 96%]).
-2. **Overall [[ai-ed-evaluation|quality]] averaged 3.42 out of 5.** Mean global score was 3.42 (SD = 0.85), and 48% scored 4 or above (CI [33%, 63%]) — above the midpoint, not merely at it.
-3. **Content was the strongest dimension.** Accuracy and scope scored A = 4.03 (SD = 0.67): 99% of videos at 3 or above and 82% at 4 or above, with factual errors rarely flagged.
-4. **Personalization depth ran ahead of audience calibration.** [[personalized-learning|Industry framing]] reached B1 = 3.86 (94.6% at 3 or above) against B2 = 3.52; naming an industry added 0.32 points (3.97 vs. 3.65).
-5. **Production was weakest, and voice drove it down.** Production averaged D = 3.41, with voice at D1 = 3.16 (SD = 1.09) — the lowest item, and 29% of videos below 3.
-6. **Quality held on the held-out set.** The 21 lectures unused during development scored G = 3.36 against 3.51 on the 10 development lectures; medium and long differed by 0.17 (p = 0.60).
+1. **Experts judged most regenerated lectures MOOC-comparable.** Reviewers placed 87% of the 92 videos at or above the rubric midpoint, defined as comparable to a standard [[online-teaching-and-learning|MOOC]] lecture.
+2. **Overall [[ai-ed-evaluation|quality]] averaged 3.42 out of 5.** Nearly half the videos scored 4 or above, so the set sat above the midpoint rather than merely at it.
+3. **Content was the strongest dimension.** Accuracy and scope averaged just over 4 out of 5, with 99% of videos at 3 or above and 82% at 4 or above; factual errors were rarely flagged.
+4. **Personalization depth ran ahead of audience calibration.** [[personalized-learning|Industry framing]] averaged 3.86 against 3.52 for the audience dimension, and naming a specific industry added about a third of a point.
+5. **Production was weakest, and voice drove it down.** Production averaged 3.41 out of 5, with voice the lowest-rated item, and 29% of videos fell below 3 on it.
+6. **Quality held on the held-out set.** Lectures unused during development scored 3.36 against 3.51 for the development set, and medium and long videos did not differ reliably.
 7. **A video minute cost about \$0.22 in API calls.** Generation ran Claude Sonnet 4.6 against GPT-5.2 with a bound of three refinement iterations; a typical video cost about \$5.
 
 ## A pipeline that compiles artifacts instead of pixels

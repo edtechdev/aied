@@ -18,7 +18,7 @@ audience: [instructors, instructional designers, software developers]
 
 ## Key Findings
 
-1. All three LLM-generated feedback structures produced faster time-to-solution than the compiler-only baseline, with Single-Issue Feedback showing the largest reduction (β = −0.214 on log time), followed by Diagnostic (β = −0.194) and General Feedback (β = −0.122).
+1. All three LLM-generated feedback structures produced faster time-to-solution than the compiler-only baseline, with Single-Issue Feedback showing the largest speed-up, followed by Diagnostic Feedback and then General Feedback.
 2. Diagnostic Feedback drove both fewer attempts and faster completion, indicating the most efficient iteration — likely by helping students localize errors — whereas Single-Issue Feedback sped up completion without consistently reducing the number of submissions.
 3. Less-guided formats outperformed more directive ones: limiting feedback to fewer issues or to problem identification alone was generally associated with more efficient progress, supporting [[prior-knowledge|prior knowledge]]-motivated [[desirable-difficulties|desirable difficulties]] logic that detailed guidance does not necessarily improve short-term performance.
 4. Hint-type effects did not differ significantly between novice and advanced students, though predicted trends suggested feedback was more beneficial for advanced students, indicating large individual differences outweigh coarse [[self-regulated-learning|self-reported expertise]] measures.

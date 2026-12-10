@@ -34,10 +34,10 @@ verified: [citation, numbers]
 
 ## Key Findings
 1. **Item generation was fast and mostly acceptable.** Six scenarios and 24 items took 170 minutes, and expert review rated 108 items (75.0%) scientifically appropriate before removing one, leaving 23.
-2. **Internal consistency was low under both keys.** Cronbach's alpha was 0.55 for experts and 0.59 for residents with the expert key, and 0.27 and 0.43 with the ChatGPT key.
-3. **The expert key separated specialists from trainees.** Experts averaged 18.3 (SD = 2.15) against residents' 15.9 (SD = 2.65), a large gap — though those experts had built the key themselves.
-4. **The AI key did not separate them.** Experts averaged 15.36 (SD = 1.65) against residents' 14.9 (SD = 1.98), a difference the authors report as not statistically significant.
-5. **Agreement was poor for experts and moderate for residents.** The intraclass correlation was 0.385 with a 2.71-point bias for experts and 0.722 with a 0.98-point bias for residents.
+2. **Internal consistency was low under both keys.** The expert key held together better than the ChatGPT key for both groups, and neither reached more than borderline consistency, with the ChatGPT key weakest of all for the experts themselves.
+3. **The expert key separated specialists from trainees.** Experts averaged 18.3 against residents' 15.9, a gap of more than two points — though those experts had built the key themselves.
+4. **The AI key did not separate them.** Experts averaged 15.36 against residents' 14.9, a difference the authors report as too small to be distinguished from chance, so the ChatGPT-built key did not sort specialists from trainees the way the expert key did.
+5. **Agreement was poor for experts and moderate for residents.** The expert-derived and ChatGPT-derived keys agreed poorly for experts and only moderately for residents, so which key a program used could change an individual's score considerably.
 6. **Training level still came through the AI key.** Mean scores rose from 13.0 to 15.5 to 16.5 across junior, intermediate and senior residents with the expert key, and from 12.3 to 14.8 to 15.4 with the ChatGPT key.
 7. **The simulated panel scored everyone lower.** The expert key gave experts 2.71 more points on average and residents 0.98 more, the same direction of gap across both groups.
 

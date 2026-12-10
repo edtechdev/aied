@@ -30,11 +30,11 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. Adding generative AI to an online course tends to improve measured outcomes a little, not a lot: the pooled gain across 22 effects is Hedges' g = 0.357, which the authors classify as small on the standard benchmarks.
+1. Adding generative AI to an online course tends to improve measured outcomes a little, not a lot: the pooled gain across 22 effects is small on the authors' own benchmarks — well under half a standard deviation.
 2. That average hides most of the story — about three-quarters of the variation between estimates is between-study rather than sampling error — so the pooled figure describes a spread of contexts, not an expectation for any one course.
 3. Blended courses and four-to-eight-week implementations produced the strongest subgroup estimates; fully online courses, interventions shorter than three weeks and interventions of nine weeks or more were not distinguishable from no effect.
 4. The apparent subject split — humanities and engineering strong, social and health sciences null — is the least trustworthy pattern in the paper, because the null subgroups have intervals wide enough to contain large positive effects.
-5. Elaborative tools that revise and extend learner input ("Reimaginators") show the largest estimate, but the authors report no p-value for that subgroup, and the more common content-generating tools did not reach significance either.
+5. Elaborative tools that revise and extend learner input ("Reimaginators") show the largest estimate, but the authors report no significance test for that subgroup, so it stays exploratory; the more common content-generating tools were not reliably different from no effect either.
 6. The usual publication-bias checks came out clean, though they are the weakest tests available and cannot rule out small studies systematically overstating the effect.
 7. No moderator was formally tested against another, so the paper offers candidate conditions for success rather than established ones.
 

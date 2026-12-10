@@ -33,7 +33,7 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Localization was sparse.** Of 250,368 analyzable counterfactual span pairs, 8,896 (3.55%) reached the prespecified p < .01 screening threshold, with a median permutation-standardized influence of 3.07 and a median local cosine distance of .471.
+1. **Localization was sparse.** Of 250,368 analyzable counterfactual span pairs, only 8,896 (3.55%) met the study's prespecified screening threshold, and the typical selected pair cleared that threshold narrowly and shifted the overall separation very little.
 2. **Models localized differently.** GPT-5-mini produced 4,325 selected pairs (48.62%), GPT-4o-mini 2,864 (32.19%), and LLaMA-3-8B 1,707 (19.19%); normalized rates were 4.24%, 3.45%, and 2.97%, similar under learner-profile (3.56%) and text-internal (3.48%) cues.
 3. **Argument-and-evidence feedback absorbed the most divergence.** The argument and evidence module had the highest enrichment ratio in every model-cue setting (1.23–1.95), whereas the writing and style module was consistently under-represented (0.34–0.73), so divergence clustered where evidence and reasoning were discussed.
 4. **Female-profile feedback shifted from strategy to judgment.** In GPT-4o-mini, female-profile spans contained more evaluation and diagnosis than male-profile (+5.79 pp) and neutral-profile (+8.12 pp) spans, while male-profile and neutral-profile spans contained more suggestion and strategy (+5.16 pp and +8.11 pp).

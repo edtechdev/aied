@@ -32,11 +32,11 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **Total-score agreement was strong.** Pearson r = 0.97 (95% CI [0.94, 0.99]), Spearman 0.95, mean absolute error 0.85 marks out of 20, on an agreement sample of 20 papers.
-2. **The AI marked slightly higher, consistently.** Mean bias was 0.68 marks in the AI's favor (t(19) = −4.18, p < 0.001), with 95% limits of agreement from −2.01 to +0.66 marks.
-3. **It graded itself the same way twice.** Across two independent sessions a week apart, test-retest ICC was 0.96 — consistency measured on a separate 15-paper sample.
-4. **Agreement fell as questions got less discrete.** Weighted kappa was 0.98 for multiple choice, 0.74 for drawing, 0.73 for written short answer, 0.67 for analysis and 0.65 for evaluation items.
-5. **Drawing items were the outlier on exact agreement.** Only 11 of 20 drawing ratings matched exactly (55%), against 99 of 100 for multiple choice, and the drawing ICC confidence interval was wide.
+1. **Total-score agreement was strong.** Across 20 papers the AI's total marks tracked the human markers almost perfectly on both correlation measures, and the average miss was 0.85 marks out of 20.
+2. **The AI marked slightly higher, consistently.** Mean bias was 0.68 marks in the AI's favor — small but systematic — and nearly all papers fell within about two marks of the human score.
+3. **It graded itself the same way twice.** Two independent sessions a week apart, on a separate 15-paper sample, produced highly consistent scores.
+4. **Agreement fell as questions got less discrete.** Weighted agreement was near perfect for multiple choice, substantial for drawing and written short answer, and weakest for analysis and evaluation items.
+5. **Drawing items were the outlier on exact agreement.** Only 11 of 20 drawing ratings matched the human mark exactly (55%), against 99 of 100 for multiple choice, and drawing agreement was also the least stable estimate.
 6. **Feedback content held up better than scores.** Coding separated diagnostic from confirmation feedback: 92.8% of feedback on lost-mark items was diagnostic and 97.8% on full-credit items was confirmation.
 7. **Three failure modes recurred.** Keyword matching without conceptual depth, selection-state ambiguity when a student's correction of a multiple-choice answer was misread, and attention drift across regions of a hand-drawn diagram.
 

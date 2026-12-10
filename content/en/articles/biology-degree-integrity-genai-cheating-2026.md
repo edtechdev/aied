@@ -38,8 +38,8 @@ Combining weights with ratings: conservatively, treating only the highly vulnera
 
 ## Key Findings
 
-1. **Only in-person proctored exams were perceived as minimally vulnerable (median 0)**; every other category was at least somewhat vulnerable (χ²(4) = 67.4, p < .001).
-2. **Outside-of-class assignments were perceived as highly vulnerable (median 4)** and significantly more vulnerable than in-class assignments (p_adj < .01).
+1. **Only in-person proctored exams were perceived as minimally vulnerable (median 0)**; every other category was rated at least somewhat vulnerable, a difference the authors found statistically reliable.
+2. **Outside-of-class assignments were perceived as highly vulnerable (median 4)** and reliably more vulnerable than the in-class version of the same work.
 3. **Proctoring outside class made no perceived difference**: proctored and unproctored outside-of-class exams both rated median 3.
 4. **A third of the grade was highly vulnerable and 81% at least somewhat vulnerable** — 27% versus 41% highly vulnerable in person versus online.
 5. **Identical performance can earn different grades in different sections of the same course**, because point weights for vulnerable work sit with instructor autonomy.

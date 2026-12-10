@@ -29,11 +29,10 @@ source_depth: full text
 1. **GenAI use was common but not uniform.** Mean use frequency was 3.86 on a 0–6 scale, between once a week and several times a week; 65.7% were moderate users, 22.1% high users, and 12.2% low users.
 2. **Perceived AI literacy was high.** Students rated themselves 4.42 out of 5 on evaluating AI information, identifying bias, writing prompts, verifying outputs, and understanding AI's limits.
 3. **Perceived AI literacy was associated with confidence using GenAI.** Students who rated their literacy higher also reported greater confidence with the tools, and the model explained about two-fifths of the variance in confidence.
-4. **It was also associated with more integrity concern.** Students who rated their AI literacy higher reported greater concern about academic integrity, not less.
-5. **And with lower perceived fairness.** Higher perceived AI literacy went with lower fairness ratings for assessment, meaning greater concern that GenAI availability advantages some students.
-6. **Frequency and literacy both mattered for learning behaviors.** GenAI-use frequency and perceived AI literacy were positive predictors in a model explaining 65% of the variance, with a small negative interaction indicating that the frequency–behavior relationship varies by literacy level.
-7. **Confidence without GenAI did not track use.** The low, moderate, and high use groups did not differ significantly in confidence learning without AI (p = .13), and the overall mean was 4.46 out of 5.
-8. **The study cannot establish direction.** All variables were measured at one time by self-report, and the AI literacy scale was not a validated performance measure.
+4. **It was also associated with more concern, not less.** Students who rated their AI literacy higher reported greater concern about academic integrity and gave lower fairness ratings for assessment, meaning more worry that GenAI availability advantages some students.
+5. **Frequency and literacy both mattered for learning behaviors.** GenAI-use frequency and perceived AI literacy were positive predictors in a model explaining 65% of the variance, with a small negative interaction indicating that the frequency–behavior relationship varies by literacy level.
+6. **Confidence without GenAI did not track use.** The low, moderate, and high use groups did not differ in confidence learning without AI, and the overall mean was 4.46 out of 5.
+7. **The study cannot establish direction.** All variables were measured at one time by self-report, and the AI literacy scale was not a validated performance measure.
 
 ## What the study did
 

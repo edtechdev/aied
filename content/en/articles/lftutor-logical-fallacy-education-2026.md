@@ -21,14 +21,13 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **LFTutor outperforms both baselines.** Over 1,000 GPT-4o dialogues per framework judged by QwQ-32B, it averaged 84.5% of dialogues passing each metric, against 61.5% for BASE W/ PROBLEMS and 31.2% for BASE.
+1. **LFTutor outperforms both baselines.** Over 1,000 GPT-4o dialogues per framework judged by QwQ-32B, it averaged 84.5% of dialogues passing each metric, against 61.5% for the stronger baseline.
 2. **The framework's controls, not its vocabulary, drive the gains.** Four ablations are reported (removing the disagreement check, removing strategy verification and correction, reversing the priority order of the pedagogical strategies, and allowing multiple strategies per turn), and each lowers pass rates on a subset of the metrics relative to the full system, with strategy verification the single largest contributor.
 3. **Strategy order matters.** Reversing the priority from Responding-Evidence-Assumption-Refutation to Refutation-Assumption-Evidence-Responding reduces pass rates, so the fixed ordering is doing work beyond the presence of the four strategies.
 4. **Ablation evidence is bounded by budget.** The ablation study was run on a randomly sampled subset of the sentences rather than the full set, which the authors give as a cost limitation.
-5. **The disagreement bank protects guidance.** Removing the Disagreement Check lowered Passive Guidance by 13.6 points (43.6 to 30.0) and raised Repetition by 13.7 points.
-6. **Adversarial students compress but do not erase the gain.** LFTutor averaged 60.7% against 30.2%, with the widest margin on Unexplained LF Terms (86.2 vs 49.5).
-7. **Human raters favored LFTutor on eight of nine metrics.** On a 1 to 5 Likert scale, Divergence rose from 1.65 to 3.30, Lack of Evidence Inquiry from 2.65 to 4.20, and Helpfulness from 1.65 to 4.15.
-8. **Repetition was the exception.** Participants rated LFTutor 3.10 against 2.65 (p = 0.08), because real participants varied their tactics and gave the baseline fewer openings to repeat; Passive Guidance stayed weakest at 43.6% automatic.
+5. **The disagreement bank protects guidance.** Removing the Disagreement Check lowered Passive Guidance from 43.6% to 30.0% and raised repetition by about as much, so the bank is doing real work in the pipeline.
+6. **Adversarial students compress but do not erase the gain.** LFTutor averaged 60.7% against 30.2% when students pushed back, with the widest margin on unexplained logical-fallacy terms.
+7. **Human raters favored LFTutor on eight of nine metrics.** Divergence, Lack of Evidence Inquiry and Helpfulness all rose steeply on a five-point scale, while Repetition barely moved at 3.10 against 2.65 — a gap that was not reliable.
 
 ## How the framework works
 

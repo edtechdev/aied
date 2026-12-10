@@ -34,8 +34,8 @@ verified: [citation, numbers]
 ## Key Findings
 1. **First-attempt failure fell by more than half.** 25.0% failed in the intervention group (3 of 12) against 66.7% in the control group (6 of 9) on the per-protocol analysis.
 2. **The intention-to-treat analysis held the direction.** Counting early departures as failures, 30.8% of the intervention group (4 of 13) and 66.7% of controls (8 of 12) failed.
-3. **Overall scores differed by about 15 points.** The intervention group averaged 140.25 (SD = 17.15) against 125.50 (SD = 14.89) out of the exam's total.
-4. **Active speaking carried the effect.** That dimension averaged 88.58 (SD = 8.83) against 77.39 (SD = 9.84), while receptive and writing differences were small and not significant.
+3. **Overall scores differed by about 15 points.** The intervention group averaged 140.2 against 125.5 for the control group on the exam total, with a similar spread within each group.
+4. **Active speaking carried the effect.** That dimension averaged 89 against 77, a gap of about 11 points, while receptive and writing differences were small and not reliable.
 5. **The extra training did not raise dropout.** Attrition was 1 of 13 in the intervention group against 2 of 12 in the control group.
 6. **Use rose when the tool was integrated.** Weekly active users reached 62–100% during the three structured classroom phases against 0–62% in other weeks.
 7. **Supervisors reported less [[anxiety-and-stress|language anxiety]].** All four clinical supervisors interviewed described more confident team and patient communication among intervention participants.

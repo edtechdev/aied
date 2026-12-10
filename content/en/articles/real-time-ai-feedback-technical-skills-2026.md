@@ -31,11 +31,11 @@ source_depth: full text
 
 ## Key Findings
 1. Quasi-experimental pre-test/post-test control groups: 240 STEM students, 80 each from KWASUED (Ilorin), KWCOED (Oro), KWCOED Technical (Lafiagi), from 2,400 NCE II and 200-Level Degree students; 120 each.
-2. On the Technical Skill Assessment Test (TSAT), the experimental group moved from a pre-test mean of 43.85 to 81.90 (gain 38.05, SD 5.45); controls from 44.12 to 62.45 (gain 18.33, SD 8.12).
-3. ANCOVA (0.05 level, pre-test as covariate) gave a significant group effect (F = 125.60, df 1, p = .000) and a significant pre-test covariate effect (F = 18.45, p = .000), rejecting the null hypothesis.
+2. On the Technical Skill Assessment Test (TSAT), the experimental group's mean rose from 43.85 to 81.90, roughly double the gain of controls, who began at essentially the same level and reached only 62.45.
+3. With the pre-test score held constant, analysis of covariance found the experimental group's advantage clear and very unlikely to be chance; the pre-test itself also predicted the post-test strongly, so prior attainment mattered but did not explain the gain.
 4. Self-efficacy evidence came from student journals and a Likert-scale survey: 88% of experimental students reported a significant confidence increase, against 42% of controls; controls cited fear of damaging equipment.
 5. The intervention: the Kwara-STEM AI Tutor (v.2.6), a localized [[llm|Large Language Model]] fine-tuned on National Board for Technical Education and NCCE curricula, monitoring workstations for code-syntax or circuit-logic errors, giving scaffolded "nudges" not answers and "Clarify" translations into Yoruba or Nupe.
-6. Three KWASUED [[curriculum-design|Curriculum]] and Instruction experts validated the TSAT (Cronbach's Alpha 0.86); collection spanned six weeks of the first semester of 2026 — Week 1 pre-test, Weeks 2–5 treatment, Week 6 post-test.
+6. Three KWASUED [[curriculum-design|Curriculum]] and Instruction experts validated the TSAT, which showed high internal consistency; data collection spanned six weeks of the first semester of 2026 — Week 1 pre-test, Weeks 2–5 treatment, Week 6 post-test.
 7. The authors read the outcome through Cognitive Load Theory: real-time feedback reduces extraneous load, freeing capacity for "germane" learning; hints beat direct answers.
 
 ## Design, sample, and instruments

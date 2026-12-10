@@ -28,7 +28,7 @@ source_depth: full text
 
 ## Key Findings
 
-1. Intonation accuracy improved significantly across the four-week experiment: the mean score rose from 144.75 at pre-test to 207.33 at post-test (t = -8.889, p < .05) on a paired-samples t-test.
+1. Intonation accuracy improved across the four-week experiment: the mean score rose from 144.75 at pre-test to 207.33 at post-test, a gain the authors treat as clear.
 2. The measurements were objective rather than judged by ear: performances were recorded in Cubase, pitch deviation was read in cents through its VariAudio module, and 2,208 note-level data points were collected.
 3. The analysis was deliberately teacher-free. Students' cent tables went to ChatGPT-4o and DeepSeek-V3, which returned technical and musical recommendations without an instructor in the loop.
 4. Students reported satisfaction with the detail of the analysis, the personalized multi-dimensional recommendations, and the [[motivation|motivational]] framing — one received a projection that deviations of ±50 cents would fall to ±20 within fifteen days.

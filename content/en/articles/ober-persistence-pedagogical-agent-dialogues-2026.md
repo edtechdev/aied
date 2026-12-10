@@ -27,12 +27,12 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **The corpus.** 107 middle school students classified as English learners (mean age 12.4 years, SD 1.03; 50.68% female; 54.79% in 6th grade) produced over 10,000 turns in a conversation-based assessment of English and math; one human coder labeled 10,919 turns in full and a second labeled 2,092.
-2. **The LLMs were highly self-consistent.** All eight configurations achieved Cohen's kappa above 0.86 and percent agreement exceeding 88% when re-coding the same data; ChatGPT4o at temperature 0 was the most stable (κ = 0.890, 90.52% agreement) and ChatGPT4o-mini at temperature 1 the least (κ = 0.865, 88.28%).
-3. **Persistence was the hardest construct to pin down.** Within-configuration kappa ranged from 0.701 to 0.818 across configurations — the widest spread of any construct — despite the highest percent agreement rates (93.9% to 97.15%), a signature of disagreement concentrated on rare positive cases.
-4. **Human-human agreement was only moderate.** The two trained coders agreed most on self-efficacy (κ = 0.886, 94.39% agreement) and less on interest (κ = 0.675) and persistence (κ = 0.514); their average kappa (0.644) sat below the best LLM-LLM average (κ = 0.856).
-5. **Human-LLM alignment was poor across the board.** Cohen's kappa ranged from 0.000 to 0.419; for prior KSAs every human-LLM comparison yielded κ = 0 despite agreement between 52.22% and 83.96%, and for interest kappa went negative (as low as -0.284).
-6. **More expressions of any construct went with lower scores.** Perceived challenge (r = -0.25) and persistence (r = -0.19) showed the strongest negative correlations with task performance, followed by self-efficacy (r = -0.15), prior KSAs (r = -0.14) and interest (r = -0.08), all at p < .001, and the human coders showed the same direction.
+1. **The corpus.** 107 middle school students classified as English learners (mean age 12.4) produced turns in a conversation-based assessment of English and math that one human coder labeled in full (10,919) and a second labeled in part (2,092).
+2. **The LLMs were highly self-consistent.** All eight model configurations re-coded the same data with more than 88% agreement, a high level of reliability; ChatGPT4o at temperature 0 was the most stable and ChatGPT4o-mini at temperature 1 the least consistent.
+3. **Persistence was the hardest construct to pin down.** It showed the widest spread in reliability of any construct across configurations, even though coders agreed on 93.9% to 97.15% of turns, a signature of disagreement concentrated on rare positive cases.
+4. **Human-human agreement was only moderate.** The two trained coders agreed closely on self-efficacy (94.39% of turns) but far less on interest and persistence, so their overall agreement sat below what the models reached with each other.
+5. **Human-LLM alignment was poor across the board.** Agreement between the models and the human coders was weak everywhere; for prior knowledge and skills it was no better than chance despite 52% to 84% raw agreement, and for interest it fell below chance.
+6. **More expressions of any construct went with lower scores.** Students who expressed more perceived challenge, persistence, self-efficacy, prior knowledge, or interest scored lower on the task, most strongly for perceived challenge and least for interest, and the human coders showed the same direction.
 
 ## A conversation-based assessment of English learners
 

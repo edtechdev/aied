@@ -27,10 +27,10 @@ ai_assist:
 > **Synthesis:** Efthimiou and Plakitsi ask how [[generative-ai|generative AI]] and [[llm|large language models]] mediate the science-design work of 131 preservice [[early-childhood-elementary-ai-education|early childhood]] educators at the University of Ioannina, who built magnetism activities across a 90-minute intervention. Framed by [[sociocultural-learning|Cultural-Historical Activity Theory]] and the didactic transformation of abstract physics, the [[mixed-methods-research|mixed-methods study]] pairs a 12-item Likert reflection sheet (Cronbach's α = .863) with open-ended [[reflection|reflections]] analyzed thematically. Participants valued the tools for saving time and structuring thought but trusted them least of all twelve items, and doubted their accuracy and fit for four- to six-year-olds. The authors conclude that [[prompt-engineering|prompt-writing]] skill is not the goal; [[teacher-role|teacher]] education should instead build critical pedagogical filtering and keep didactic transformation a human responsibility.
 
 ## Key Findings
-1. Preservice educators rated logistical help highest: saving time (M = 3.95, SD = 0.87), understanding responses (M = 3.90, SD = 0.75), and organizing their thinking (M = 3.64, SD = 0.90) on a five-point scale.
-2. Epistemic [[trust|trust]] scored lowest of all twelve items (M = 3.08, SD = 0.82), alongside perceived accuracy (M = 3.18, SD = 0.83) and consistency (M = 3.26, SD = 0.78).
-3. Perceived utility differed significantly by platform, F(4, 126) = 6.52, p < .001, η² = .17, with tools offering structured task breakdowns rated higher than general conversational models.
-4. Trust did not differ by platform, F(4, 126) = 1.65, p = .166, η² = .05, suggesting skepticism was stable across ChatGPT, Gemini, DeepSeek, Meta AI, and Copilot.
+1. Preservice educators rated logistical help highest: saving time 3.95, understanding responses 3.90, and organizing their thinking 3.64 on a five-point scale.
+2. Epistemic [[trust|trust]] scored lowest of all twelve items (3.08), with perceived accuracy (3.18) and consistency (3.26) also near the bottom.
+3. Perceived utility differed substantially by platform, with tools offering structured task breakdowns rated higher than general conversational models.
+4. Trust did not differ by platform, suggesting skepticism was stable across ChatGPT, Gemini, DeepSeek, Meta AI, and Copilot.
 5. Thematic analysis found divergent ideation (58%), workflow efficiency (24%), and structural organization (18%) as the most useful elements of AI support.
 6. Developmental inappropriateness (45%), vagueness and repetition (32%), and implementation feasibility (23%) were the most cited limitations.
 7. Participants treated AI as a brainstorming artifact, keeping responsibility for didactic transformation and the classroom fit of activities themselves.

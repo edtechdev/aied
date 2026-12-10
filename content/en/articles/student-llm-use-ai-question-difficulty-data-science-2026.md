@@ -30,12 +30,12 @@ source_depth: full text
 > **Synthesis:** A 10-week classroom study at Drexel University paired four student surveys with a construct-validity audit of LLM-generated [[retrieval-spacing-interleaving|retrieval practice]]. Across three data science courses students used [[llm|LLMs]] heavily for debugging and concept questions and reported high satisfaction, yet perceived deep-learning benefit declined. The audit produced the sharper result: the model's Easy, Medium, and Hard labels tracked the [[bloom-taxonomy|Bloom's levels]] generated alongside them almost perfectly but were unrelated to how students performed. LLM-assigned [[assessment-validity|difficulty labels]] describe question formatting, not difficulty, so [[automated-question-generation|generated item metadata]] needs calibration against student response data before instructors trust it.
 
 ## Key Findings
-1. **Labels track Bloom, not students.** Over 378 authored questions the LLM's difficulty rank correlated with its co-generated [[bloom-taxonomy|Bloom's Taxonomy]] level at Spearman ρ = 0.90, but with empirical item difficulty at only ρ = 0.06.
+1. **Labels track Bloom, not students.** Over 378 authored questions the LLM's difficulty rank tracked its co-generated [[bloom-taxonomy|Bloom's Taxonomy]] level almost perfectly, but it bore essentially no relationship to how hard students actually found the items.
 2. **Difficulty is a packaging artifact.** Mean stem length rose from 15.9 to 22.1 to 30.2 words across Easy, Medium, and Hard, and the share of stems containing a digit from 5.6% to 11.9% to 26.2%.
-3. **Longer options were easier.** Mean option length correlated negatively with empirical difficulty (ρ = −0.18), the opposite of the model's apparent assumption that more text signals a harder question.
+3. **Longer options were easier.** Answer options that ran longer tended to be easier in practice, the opposite of the model's apparent assumption that more text signals a harder question.
 4. **Usage rose through the term.** By the final wave debugging and understanding concepts were near universal (100%, 93%); baseline respondents named [[generative-ai|ChatGPT]] (73%) and Claude (68%), across 94 survey responses.
 5. **Satisfaction high, depth in doubt.** Final-survey endorsement of improved performance was 4.57 and time saved 4.29, but over-reliance reached 3.43 and learning more without AI sat at the neutral midpoint (3.07).
-6. **The practice items were easy.** Roughly 70% of deployed items were answered correctly by every student (p = 1.0), restricting variance across 311 deployed questions and 7,888 responses from 54 students.
+6. **The practice items were easy.** Roughly 70% of deployed items were answered correctly by every student, leaving almost no variance across 311 deployed questions and 7,888 responses from 54 students.
 
 ## Student LLM use in data science courses
 

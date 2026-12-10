@@ -31,11 +31,11 @@ source_depth: full text
 
 ## Key Findings
 
-1. Across 321 prompt-level codes from 53 ChatGPT conversations, extension was the most frequent interaction type (n = 171, 53.3%), ahead of outsourcing (n = 95, 29.6%) and alignment (n = 55, 17.1%).
-2. At the log level, extension-dominant exchanges were most common (n = 28, 52.8%), followed by outsourcing-dominant (n = 14, 26.4%), mixed (n = 6, 11.3%), and alignment-dominant exchanges (n = 5, 9.4%).
-3. Open-ended responses added 127 coded references to interaction type: extension (n = 63), transformation (n = 22), outsourcing (n = 15), decoupling (n = 14), and alignment (n = 13).
-4. Students reported higher perceived cognitive activation (M = 3.90) than cognitive reduction (M = 2.64), a significant difference, t(111) = 9.82, p < .001, d = 0.93.
-5. Usefulness correlated moderately with cognitive activation, r(110) = .46, p < .001, but only weakly with cognitive reduction, r(110) = .19, p = .044.
+1. Across 321 prompt-level codes from 53 ChatGPT conversations, extension was the most frequent interaction type (171 codes, 53.3%), ahead of outsourcing (95, 29.6%) and alignment (55, 17.1%).
+2. At the log level, extension-dominant exchanges were most common (28 exchanges, 52.8%), followed by outsourcing-dominant (14, 26.4%), mixed (6, 11.3%), and alignment-dominant exchanges (5, 9.4%).
+3. Open-ended responses added 127 coded references to interaction type: extension (63), transformation (22), outsourcing (15), decoupling (14), and alignment (13).
+4. Students reported higher perceived cognitive activation (3.90) than cognitive reduction (2.64), a large and reliable gap.
+5. Usefulness was moderately associated with cognitive activation but only weakly with cognitive reduction.
 6. Students moved among cyborg, centaur, ghost, and hermit postures, with ghost dominating the single instructor reflection.
 7. A transformation–alignment cycle appeared: students built mental models of ChatGPT and used them to steer the system.
 

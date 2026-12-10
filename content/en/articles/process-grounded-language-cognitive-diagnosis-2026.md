@@ -21,14 +21,13 @@ foundations: [misconceptions]
 
 ## Key Findings
 
-1. PLCD attains 80.81% ACC / 84.52% AUC on Junyi, 83.51% ACC / 85.37% AUC on XES3G5M, and 87.16% ACC / 88.33% AUC on MOOC, beating every baseline including DMC-CDM's 83.81% ACC on MOOC under a two-sided paired t-test over ten runs (p < 0.05).
-2. Removing structured evidence causes the largest ablation collapse — Junyi ACC falls from 80.81% to 76.52% and MOOC from 87.16% to 78.95% — showing raw exercise text cannot expose [[recommender-systems-and-learning-paths|prerequisite relations]] or process-level operations.
-3. In cold-start evaluation on XES3G5M, PLCD exceeds KCD by 4.60 ACC points for new concepts (75.58% vs 70.98%) and 4.00 points for new exercises (73.09% vs 69.09%).
-4. With the entire Q-matrix masked, PLCD still reaches 80.46% ACC and 82.37% AUC, 4.52 ACC points above KCD's 75.94%, though below the Oracle upper bound of 83.51% ACC.
-5. Memory strategy matters: Semantic+Q retrieval (PLCD) scores 83.51% ACC versus 79.96% for a static learner summary, 78.72% for random retrieval, and 80.21% when retrieved correctness labels are shuffled.
-6. The process-prior DA-MoE raises gate-prior cosine similarity from 0.41 to 0.68 and cuts KL divergence from 0.88 to 0.43 over an ungrounded MoE, with expert entropy rising from 1.38 to 1.67 — evidence against expert collapse.
-7. Exercise-level guess–slip calibration mainly improves probability quality: XES3G5M ECE drops from 0.071 to 0.037 and Brier score from 0.165 to 0.145, with smaller accuracy movement.
-8. Five teachers rated 120 stratified exercises (40 per dataset); Gemini 3 Pro graphs scored 4.44 overall, highest among five generators, with concept relevance 4.58 ± 0.31 and misconception plausibility the weakest dimension at 4.23 ± 0.48.
+1. PLCD outperformed every baseline on all three benchmark datasets, including the strongest comparator, reaching 87.16% accuracy on MOOC against 83.81% for the best alternative.
+2. Removing structured evidence caused the largest collapse of any ablation, taking MOOC accuracy from 87.16% to 78.95% — showing raw exercise text cannot expose [[recommender-systems-and-learning-paths|prerequisite relations]] or process-level operations.
+3. PLCD held up in cold-start evaluation, beating KCD by 4.60 accuracy points for new concepts, and with the entire Q-matrix masked it still reached 80.46% accuracy, above the ablated baseline and below the fully informed ceiling.
+4. Memory strategy matters: semantic retrieval that kept the Q-matrix scored 83.51% accuracy against 79.96% for a static learner summary, with random retrieval and shuffled correctness labels trailing further behind.
+5. The process-prior mixture-of-experts steered its routing toward the right operations, sharply reducing divergence from an ungrounded version and keeping experts spread out rather than collapsed onto a few of them.
+6. Exercise-level guess–slip calibration mainly improved the quality of predicted probabilities on XES3G5M, with smaller movement in accuracy.
+7. Five teachers rated 120 stratified exercises; Gemini 3 Pro produced the highest-scoring graphs of five generators, averaging 4.44 on a five-point scale, with concept relevance strongest and misconception plausibility weakest.
 
 ## From ID Embeddings to Structured Cognitive Evidence
 

@@ -30,7 +30,7 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Calibrated AI scores track human scores.** Across 60 essays, ChatGPT-3.5 averaged 72.98 against the instructor's 74.23; the paired t-test found no significant difference (t = 1.47, p = .104, Cohen's d = 0.27).
+1. **Calibrated AI scores track human scores.** Across 60 essays, ChatGPT-3.5 averaged 72.98 against the instructor's 74.23, a gap of just over a point that was not statistically distinguishable from zero, with only a small effect behind it.
 2. **Surface accuracy, rhetorical blind spot.** The model reliably caught grammar and vocabulary issues but, according to students and the instructor, offered weaker [[scaffolding|scaffolding]] on coherence, tone, argument development, and genre expectations.
 3. **Students want both.** In the survey, 24 of 30 students preferred combined human and [[ai-feedback-quality|AI feedback]]; 27 valued timeliness and 25 valued the clarity of AI comments.
 4. **Three-stage calibration mattered.** The prompt progressed from the bare [[rubrics|rubric]] to elaborated descriptors to embedded high, mid, and low anchor texts, tightening alignment between AI and instructor scoring.

@@ -33,7 +33,7 @@ reviewed_by: [editor]
 2. **The effect is small.** Holding other variables constant, students at the 75th percentile of behavioral engagement or instrumental attitudes improved by about 0.10 or 0.11 WLE points more than comparable students at the 25th.
 3. **Other receptivity dimensions did not matter for writing.** Global receptivity, cognitive engagement with feedback, and experiential attitudes towards feedback were unrelated to changes in revision performance.
 4. **Usefulness did not carry performance.** Perceived usefulness mediated no receptivity dimension's relation to revision performance, so students who found a message useful were not necessarily the ones who wrote better after it.
-5. **Interest moved through perceived usefulness.** Global receptivity's effect on interest change ran via usefulness: indirect β = 0.09, 95% CI [0.06, 0.13], remaining direct β = 0.06, 95% CI [−0.07, 0.16].
+5. **Interest moved through perceived usefulness.** Global receptivity's effect on interest change ran through usefulness: most of it travelled that indirect path, and what remained direct was small and unreliable, so a receptive student's interest rose mainly because the message felt worth using.
 6. **Alignment was not the problem.** The standardized feedback matched drafts in 83% of cases and was not fully aligned in 17%, yet alignment was not systematically related to performance, interest, or usefulness.
 
 ## How the study isolated individual differences

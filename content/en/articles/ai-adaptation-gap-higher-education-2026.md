@@ -21,7 +21,7 @@ institutions: [change-management, educational-policy-ai, governance]
 
 1. A pronounced AI adaptation gap exists across university groups: students report higher current AI-use intensity and perceived usefulness than faculty and administrative staff.
 2. Faculty and administrative staff report stronger academic integrity concerns and greater endorsement of responsible-use norms than students.
-3. In the pooled OLS trust model, perceived usefulness had the strongest standardized positive association with trust in AI (β = 0.402); [[educational-policy-ai|institutional policy]] clarity was positive but weaker (β = 0.223).
+3. In the pooled OLS trust model, perceived usefulness had the strongest positive association with trust in AI, and [[educational-policy-ai|institutional policy]] clarity a positive but weaker one.
 4. Students reported higher perceived policy clarity than faculty, while neither group differed significantly from administrative staff.
 5. Exploratory K-means clustering indicated heterogeneity among students in experience, competence, usefulness, trust, and control, but did not establish a stable latent typology across university groups.
 

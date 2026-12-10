@@ -27,12 +27,12 @@ source_depth: full text
 ## Key Findings
 
 1. The data were 1,927,265 mathematics responses from 8,996 Finnish students, and evaluation was conducted on students entirely excluded from model fitting.
-2. Item-identity prediction alone achieved an AUC of .8362; adding one recency-weighted measure of performance relative to item expectation raised AUC to .8669.
-3. That single scalar recovered 93.5% of the AUC improvement between the item-only baseline and a query-conditioned transformer (.8690); at 50 dimensions the share rose to 97.1%.
-4. A 128-dimensional transformer using a common summary of student history achieved an AUC of .8687, exceeding the one-dimensional recency model by .0019 and the selected 50-dimensional explicit state by .0007.
-5. Returns diminished sharply after the first dimension: moving from item-only to the recency scalar added .0307 AUC, whereas the next 49 dimensions together added only .0012.
+2. Predicting from item identity alone already worked well; adding a single recency-weighted measure of how the student had performed relative to what the item implied lifted prediction clearly higher.
+3. That one measure recovered almost all of the ground a much larger query-conditioned transformer gained: 93.5% of its improvement over the item-only baseline, rising to 97.1% when the explicit state was expanded to 50 dimensions.
+4. A 128-dimensional transformer built on a common summary of student history landed within a rounding error of the one-dimensional recency model, and of the 50-dimensional explicit state, buying almost nothing for its size.
+5. Returns diminished sharply after the first dimension: the step from item-only prediction to the recency scalar produced most of the gain, while the next 49 dimensions together added very little.
 6. The same ordering appeared for log loss, though differences among the richer models were somewhat larger; the recency scalar reproduced about 90.0% of the transformer's log-loss reduction, and the 50-dimensional state about 94.2%.
-7. Transformer outputs were sensitive to fitting: across five runs the query-conditioned model averaged .8690 (SD = .0011; range = .8673–.8699), and one of the five runs scored lower in AUC than the 50-dimensional explicit model.
+7. Transformer outputs were sensitive to fitting: across five runs the query-conditioned model's score moved only within a narrow band, yet one of the five runs scored lower than the 50-dimensional explicit model.
 
 ## What the models kept, and what they threw away
 

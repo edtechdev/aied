@@ -31,9 +31,9 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **Contextual support starts the chain but does not directly produce gains.** Contextual support strongly predicted trust calibration (β = 0.56) and moderately predicted collaborative regulation (β = 0.18), but its direct path to perceived transfer gains (β = 0.07) was not statistically significant.
-2. **Trust calibration is the bridge from context to action.** Trust calibration predicted collaborative regulation (β = 0.49) and perceived transfer gains (β = 0.22), supporting its role as the process connecting contextual cues to later regulatory choices rather than as a general attitude toward AI.
-3. **Collaborative regulation is the proximal driver.** Collaborative regulation showed the strongest association with perceived transfer gains (β = 0.54); the model explained 58% of the variance in perceived transfer gains and 49% of the variance in collaborative regulation.
+1. **Contextual support starts the chain but does not directly produce gains.** Contextual support strongly predicted trust calibration and moderately predicted collaborative regulation, but its direct path to perceived transfer gains was not statistically significant.
+2. **Trust calibration is the bridge from context to action.** Trust calibration predicted collaborative regulation and, more weakly, perceived transfer gains, supporting its role as the process connecting contextual cues to later regulatory choices rather than as a general attitude toward AI.
+3. **Collaborative regulation is the proximal driver.** It showed the strongest association with perceived transfer gains of any path in the model, which explained 58% of the variance in perceived transfer gains and 49% of the variance in collaborative regulation.
 4. **The indirect pathway is what matters.** The chained indirect effect of contextual support through trust calibration and collaborative regulation was significant, consistent with an indirect process account rather than a simple direct-outcome model.
 5. **[[qualitative-research|Qualitative]] accounts distinguish judgment from enactment.** Interviewees separated task-sensitive trust judgments ("if it gives a citation or a technical claim, I will not trust it until I verify it") from enacted checking, comparison, and revision, which were coded as collaborative regulation.
 6. **Self-report bounds the outcome.** The outcome was perceived transfer gains, not objective competence; interviews did not independently test whether students' actual ability improved.

@@ -30,11 +30,11 @@ source_depth: full text
 
 ## Key Findings
 1. Fifty-three undergraduates at one Saudi public university, assigned by intact class to an experimental (n = 31) or control (n = 22) group after baseline equivalence was confirmed.
-2. Posttest writing proficiency was 15.23 (experimental) versus 11.91 (control): a 3.32-point difference (95% CI [2.44, 4.20]), Hedges' g = 2.09, t(51) = 7.60, p < 0.001.
-3. Posttest digital critical thinking was 89.84 versus 56.18 on the 20–100 scale — a 33.66-point gap (95% CI [28.21, 39.11], Hedges' g = 3.41, p < 0.001) — while the control group barely moved (p = 0.329).
-4. Writing and digital critical thinking correlated at pretest (r = 0.81), posttest (r = 0.94), and gain scores (r = 0.93), all p < 0.001.
+2. Posttest writing proficiency was 15.23 in the experimental group against 11.91 in the control, a 3.32-point advantage that was large and statistically reliable.
+3. Posttest digital critical thinking was 89.84 against 56.18 on the 20–100 scale — a 33.66-point gap, again large and reliable — while the control group barely moved.
+4. Writing and digital critical thinking moved together: the two were strongly correlated at pretest, at posttest, and in their gain scores, all at high significance.
 5. Four themes emerged from experimental-group reflections: AI as a writing scaffold (100%), detecting and repairing AI errors (100%), verification as routine practice (81%), and metacognitive regulation with ethical self-positioning (100%).
-6. Students reported verifying AI output before use (M = 4.00, SD = 0.86 on a 1–5 scale) far more than relying on it beyond course guidance (M = 2.10, SD = 0.30 on a 1–3 scale).
+6. Students reported verifying AI output before use (4.00 on a five-point scale) far more than relying on it beyond course guidance (2.10 on a three-point scale).
 
 ## How the intervention was designed and measured
 The study used a convergent [[mixed-methods-research|mixed-methods]] quasi-experimental pretest–posttest control-group design in a required academic writing course. Writing was scored on a 45 min timed essay of 250–300 words using a four-dimension analytic [[rubrics|rubric]] (total 0–20), two raters blind to group. Digital critical thinking used the 20-item Digital Critical Thinking Scale (1–5 items, total 20–100; α = 0.97 pretest, 0.99 posttest).

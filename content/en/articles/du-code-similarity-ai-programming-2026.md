@@ -33,7 +33,7 @@ source_depth: full text
 3. **Similarity was common but far from universal.** Of 921 linked submissions, 64.8% met the exposure criterion, and 40.0% reached at least 5% lexical similarity under the unconditional denominator; among exposed submissions with valid code, 67.8% reached that threshold.
 4. **The coursework association was negative in pooled models but uncertain within students.** The pooled estimate was −0.106, the within-student estimate −0.047 with a confidence interval spanning zero, and the student fixed-effects estimate −0.023.
 5. **Later examination performance was not clearly related.** The fully adjusted estimate was 0.034 with a confidence interval from −0.084 to 0.151; alternative covariate specifications also included zero.
-6. **Similarity added almost nothing to prediction.** Median out-of-sample R² was 0.359 without similarity and 0.356 with it; similarity improved prediction in only 10% of repeated splits.
+6. **Similarity added almost nothing to prediction.** The fitted model scored about the same with similarity in it as without, and similarity improved prediction in only 10% of repeated splits.
 7. **The educational meaning of a match is underdetermined.** A match may reflect verification and adaptation, uncritical acceptance, independently written similar code, or a source outside the recorded conversation.
 
 ## What the study did

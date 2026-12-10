@@ -31,7 +31,7 @@ source_depth: full text
 ## Key Findings
 1. Role-prompted simulators show competence leakage: each baseline scores near 0.50 on XES3G5M, where the real mean is 0.83, and near 0.82 on ENEM, where the real mean is 0.39.
 2. HACHIMI-II cuts the Wasserstein-1 distance between simulated and real per-student accuracy to 0.039, 0.046, and 0.169 on XES3G5M, Eedi, and ENEM, 2.4–8.4× below the strongest baseline.
-3. It recovers the ordering of individual learners (Spearman ρ of 0.691, 0.703, 0.668), while Direct Role-Play stays between −0.06 and 0.01.
+3. It recovers the ordering of individual learners, matching their real accuracy ranking closely on all three datasets (rank correlations between 0.668 and 0.703), while Direct Role-Play lands at essentially zero.
 4. On dialogue, F1 of error-state prediction is 0.561 on Eedi QATD2k and 0.464 on Khan/CoMTA, 2.3× and 2.5× the strongest baseline.
 5. It reproduces 31.5% and 56.5% of real errors with all three structure labels matching, 1.8× and 5.1× the strongest baseline's rate.
 6. Removing learner state inference raises simulated ENEM accuracy from 0.384 to 0.802 against a real 0.394, and grows W1 1.9–2.5× across the three item-response datasets.

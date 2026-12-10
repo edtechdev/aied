@@ -31,13 +31,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Perceived climate and AI literacy both carried direct associations with engagement.** Standardized coefficients were 0.284 for classroom social climate and 0.158 for AI literacy, in a structural model with CFI of 0.971 and RMSEA of 0.037.
-2. **The psychological resources carried more of the association for AI literacy than for climate.** Total indirect associations were B = 0.159 for climate (29.4 percent of its total association of 0.540) and B = 0.192 for AI literacy (47.6 percent of 0.404), with AI literacy's path through self-efficacy the largest single indirect route at β = 0.102.
-3. **Every bivariate correlation was positive.** Engagement correlated with classroom social climate at r = 0.514, self-efficacy at 0.520, resilience at 0.453, and AI literacy at 0.446, each significant at the 0.01 level.
+1. **Perceived climate and AI literacy both carried direct associations with engagement.** Classroom social climate had the stronger of the two direct associations and AI literacy a smaller but clear one, in a structural model that fit the data well.
+2. **The psychological resources carried more of the association for AI literacy than for climate.** Roughly half of AI literacy's total association with engagement ran through self-efficacy, resilience and the other psychological resources, against about three in ten for climate, and AI literacy's path through self-efficacy was the largest single indirect route.
+3. **Every bivariate correlation was positive.** Engagement rose with classroom social climate, self-efficacy, resilience and AI literacy alike, and each of those associations was moderate and statistically reliable.
 4. **Four configurations were sufficient for high engagement.** They paired climate with resilience, climate with self-efficacy, AI literacy with self-efficacy, and resilience with self-efficacy; individual consistencies ran from 0.848 to 0.875, with overall solution consistency 0.808 and coverage 0.863.
 5. **Low engagement had its own asymmetric solution.** Four configurations covered it at overall consistency 0.866 and coverage 0.727, and relatively low perceived classroom social climate appeared in three of the four.
 6. **No single condition was necessary.** Nothing reached the 0.90 necessity threshold; the highest consistency for high engagement was self-efficacy at 0.795, and for low engagement it was low perceived climate at 0.783.
-7. **The indirect pathways were sensitive to a method-factor specification.** Under a common latent method factor, the AI literacy to resilience path fell from β = 0.260 to 0.135 (p = 0.079), engagement variance explained dropped from 44.6 to 30.3 percent, and although the Delta method supported three of the four indirect associations, none of the bootstrap confidence intervals excluded zero.
+7. **The indirect pathways were sensitive to a method-factor specification.** Under a common latent method factor, the AI literacy to resilience path roughly halved and lost significance, engagement variance explained fell from 44.6 to 30.3 percent, and none of the bootstrap confidence intervals excluded zero.
 
 ## Why the configurational analysis changes the reading of the linear model
 

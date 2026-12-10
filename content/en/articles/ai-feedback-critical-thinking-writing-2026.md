@@ -20,8 +20,8 @@ audience: [instructors, instructional designers]
 
 ## Key Findings
 
-1. The WISE Agent intervention produced no statistically significant gain in aggregate critical thinking disposition scores (t=-0.854, p=0.394, Cohen's d=0.054), yet catalyzed significant structural reorganization across sub-dimensions rather than a linear leap.
-2. Truth-seeking (t=-5.138, p<0.001) and CT [[self-efficacy|Self-confidence]] (t=-3.038, p=0.003) rose significantly, while Cognitive Maturity declined (t=2.358, p=0.019) — a "de-centering" the authors attribute to multidimensional feedback challenging students' initial epistemic overestimation.
+1. The WISE Agent intervention produced no reliable gain in students' aggregate critical thinking disposition, yet it reorganized the sub-dimensions rather than lifting them all.
+2. Truth-seeking and CT [[self-efficacy|Self-confidence]] rose reliably, while Cognitive Maturity declined — a "de-centering" the authors attribute to multidimensional feedback challenging students' initial epistemic overestimation.
 3. Developmental trajectories diverged by proficiency: high-level students improved critical thinking by 18%, intermediate by 12%, and low-level by 8%, with the low-level cohort showing a time-lag effect in which thinking gains preceded writing gains.
 4. Feedback operated asymmetrically — structured writing scaffolds for lower performers to standardize evidence selection, and counter-questioning heuristics for high performers to expand multiple perspectives and dialectical analysis — consistent with adaptive [[feedback|feedback]] responding to [[prior-knowledge|learners' prior knowledge]].
 

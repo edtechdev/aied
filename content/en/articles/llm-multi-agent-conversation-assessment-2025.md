@@ -33,7 +33,7 @@ source_depth: full text
 2. A non-LLM Watcher supervises the whole assessment, choosing which agent speaks, updating their instructions, and deciding when the conversation ends after a set number of turns.
 3. The Formative Assessor's speech-act tags agreed with human coding on 52.2 percent of 155 tagged events across seven categories, and most disagreements were fine-grained: 43 of the unmatched cases (58.1 percent) were CORRECT versus PARTIAL_CORRECT.
 4. The assessor drifted toward hedged judgment, using PARTIAL_CORRECT for 53.5 percent of cases against 41.3 percent for human raters, and flagged 4 cases (5.4 percent) as IRRELEVANT where human raters flagged none.
-5. Cohesion between a student's answer and the agent's follow-up tracked the answer type: against a CORRECT reference the standardized score fell by 7.606 points for IRRELEVANT replies (p = .011) and 6.718 for [[metacognition|METACOGNITIVE]] ones (p = .003), evidence the follow-up moves differ by what the student said.
+5. Cohesion between a student's answer and the agent's follow-up tracked the answer type: replies tagged IRRELEVANT or [[metacognition|METACOGNITIVE]] drew follow-ups markedly less overlapping than correct answers, evidence the follow-up moves differ by what the student said.
 6. The authors describe the result as a preliminary evaluation and name the conditions: a small sample in one science domain, no baseline comparison, and a model they call an older GPT whose performance affected the results.
 
 ## How the agent team is put together

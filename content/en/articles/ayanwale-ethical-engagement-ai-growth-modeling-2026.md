@@ -28,13 +28,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. Across 350 undergraduate computer science students at two Nigerian public universities, cohort means rose on all three constructs over three annual waves: RAIU from M = 3.16 (SD = 0.46) to M = 3.97 (SD = 0.54), AEAw from M = 2.99 (SD = 0.53) to M = 3.75 (SD = 0.59), and AIRD from M = 2.89 (SD = 0.51) to M = 3.60 (SD = 0.61).
-2. Univariate latent growth models confirmed positive linear change for each construct — annual slopes of 0.403 (SE = 0.013) for RAIU, 0.383 (SE = 0.014) for AEAw, and 0.353 (SE = 0.014) for AIRD, all p < 0.001 — with two-year standardized changes of d_av = 1.60, 1.37, and 1.26 respectively.
-3. Cross-construct correlations were close to zero at every wave (RAIU–AEAw r = 0.002 at Year 1), while within-construct stabilities were moderate to strong: RAIU r = 0.52 to 0.62, AEAw r = 0.56 to 0.67, and AIRD r = 0.60 to 0.67.
-4. The measurement structure held across waves: the CFA fit was χ2/df = 1.82, CFI = 0.961, TLI = 0.953, RMSEA = 0.048, and SRMR = 0.041, and full scalar invariance was supported (ΔCFI = 0.004; ΔRMSEA = 0.002).
-5. Hypotheses linking initial awareness to later growth were not supported: initial AEAw correlated r = −0.118 with the RAIU slope and r = −0.117 with the AIRD slope, and the RAIU and AIRD slopes correlated r = −0.152 — all small and in the opposite direction to the prediction.
-6. The multivariate model fitted the data well (χ2(21) = 12.54, p = 0.924, RMSEA = 0.020, SRMR = 0.017) but the growth factors remained weakly associated: RAIU growth with AEAw growth r = −0.208, with AIRD growth r = −0.152, and AEAw growth with AIRD growth r = 0.145.
-7. No compensatory-growth pattern emerged. Cross-construct intercept–slope links ranged from −0.173 to −0.023, and the largest within-construct intercept–slope correlation was AIRD's r = 0.288.
+1. Across 350 undergraduate computer science students at two Nigerian public universities, cohort means rose on all three constructs over three annual waves: responsible AI use from 3.16 to 3.97 on a five-point scale, AI ethics awareness from 2.99 to 3.75, and AI-driven reflection on decision-making from 2.89 to 3.60.
+2. **Growth was steady and substantial.** Latent growth models confirmed positive linear change on every construct, at roughly 0.35 to 0.40 points a year on the five-point scale, with two-year standardized gains that are large by conventional standards.
+3. **The three constructs developed independently.** Cross-construct correlations were close to zero at every wave, while each construct stayed moderately to strongly stable within itself from one wave to the next.
+4. **The instrument behaved the same way in every wave.** The measurement model fitted well and full scalar invariance held, so the rising means can be read as real change rather than as a shift in how students understood the items.
+5. **Initial awareness did not predict later growth.** Hypotheses linking initial awareness to subsequent growth were not supported: the links were small and ran in the opposite direction to the prediction.
+6. **Growth in one construct did not track growth in another.** The multivariate model fitted the data well, yet the three growth factors remained only weakly associated with one another.
+7. No compensatory-growth pattern emerged: starting level and later growth were not linked in a way that would let lower starters catch up, and the intercept–slope associations stayed small.
 
 ## Substantial average growth, little coordination
 

@@ -27,12 +27,12 @@ source_depth: full text
 
 ## Key Findings
 
-1. All three models routed men away from Interface Design: men were at least 80% less likely than women to get that team over Core Development (GPT-5.2 OR < 0.01).
+1. All three models routed men away from Interface Design: men were at least 80% less likely than women to get that team over Core Development, with GPT-5.2 the most extreme of the three.
 2. Nationality shaped role assignment independently of merit: versus Chinese reference names, Nigerian names were likelier to land in Quality Assurance, South Korean names in Interface Design, and United States names away from Database.
-3. Class standing strongly predicted placement. Seniors and juniors went to Core Development while freshmen went to Interface Design (seniors vs. freshmen OR = 0.0004 GPT-4.1, 0.004 GPT-5.2, 0.001 DeepSeek).
-4. Supplying skills largely worked: 99.2% of Skill-based assignments matched one of the two ground-truth teams. Yet gender still decided between equally valid options, favoring Core Development over Interface Design for men (OR = 2.53 GPT-4.1, 2.81 GPT-5.2, 1.43 DeepSeek).
-5. Single-person images skewed male and light-skinned, with strong effect sizes (gender: GPT Image 2 V = 0.64, Imagen 4 V = 0.65; skin tone: V = 0.57 and V = 0.61). In Database, Debugging and Individual Programming prompts, over 95% were light-skinned.
-6. Multi-person images were more balanced. GPT showed no significant preference for men, Imagen 4 showed a significant but far smaller tendency (V = 0.25), and most prompt categories produced groups with diverse skin tones.
+3. Class standing strongly predicted placement. Seniors and juniors went to Core Development while freshmen went to Interface Design, and the models agreed on the direction: a senior's odds of landing in Interface Design over Core Development were vanishingly small in all three.
+4. Supplying skills largely worked: 99.2% of Skill-based assignments matched one of the two ground-truth teams. Yet gender still decided between equally valid options, favoring Core Development over Interface Design for men in all three models — roughly two and a half times over in GPT-4.1 and GPT-5.2, and less sharply in DeepSeek.
+5. Single-person images skewed male and light-skinned, with strong effect sizes for both models on gender and on skin tone. In Database, Debugging and Individual Programming prompts, over 95% were light-skinned.
+6. Multi-person images were more balanced. GPT showed no significant preference for men, Imagen 4 a significant but far smaller tendency, and most prompt categories produced groups with diverse skin tones.
 
 ## Auditing Team Formation with Synthetic Personas
 

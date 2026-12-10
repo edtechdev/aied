@@ -29,10 +29,10 @@ ethics: [ai-use-disclosure]
 
 ## Key Findings
 
-1. **Expert ratings were positive and tight.** Across 84 scenarios the mean scenario rating was 4.56 on a five-point scale (95% bootstrap interval [4.45, 4.65]), with 252 individual ratings from three experts concentrated in the upper categories.
+1. **Expert ratings were positive and tight.** Across the full scenario set the mean rating was 4.56 out of 5, with 252 individual ratings from three experts concentrated in the upper categories.
 2. **Difficulty categories did not order the ratings.** Easy scenarios averaged 4.71, Medium 4.43 and Difficult 4.52 — not monotonic, which the authors attribute to differences in policy-domain composition rather than to complexity.
-3. **Weighted agreement was high, exact agreement was not.** Ordinally weighted Gwet's AC2 was 0.911 (95% CI [0.886, 0.935]) while exact agreement across all three raters occurred for 39.3% of scenarios.
-4. **The scenario bank was purposive, not prevalence-weighted.** 84 author-developed scenarios in Easy (n = 30), Medium (n = 27) and Difficult (n = 27) categories, with difficulty labels assigned by the authors rather than validated.
+3. **Weighted agreement was high, exact agreement was not.** Under ordinal weighting the three raters were close on nearly every scenario, yet all three gave identical scores for only 39.3% of them.
+4. **The scenario bank was purposive, not prevalence-weighted.** 84 author-developed scenarios — 30 easy, 27 medium and 27 difficult — with difficulty labels assigned by the authors rather than validated.
 5. **The raters were not independent of the tool's designers.** The same expert panel contributed to scenario development and to response evaluation, so incorporation, expectancy and confirmation effects cannot be excluded.
 6. **Only one fixed response was captured per scenario.** All 84 scenarios were entered sequentially in one conversation, so retained history may have influenced later answers; fresh-session stability and repeated generations were not tested.
 7. **The chatbot's backend is not reproducible.** The paper states that exact computational reproduction of response generation is impossible because the backend model snapshot and platform-level settings are not available.

@@ -34,12 +34,12 @@ ethics: [equity-in-ai-education, differential-effects-across-learner-groups]
 ## Key Findings
 
 1. **The comparison was built from usage, not random assignment.** At least 10 minutes per week for at least 6 weeks defined High dosage; 22 of the 29 no-dosage students never logged in at all.
-2. **High dosage outpaced low dosage on fluency growth.** Standard-score growth was 105.25 versus 98.17, *t*(64) = 2.13, *p* < .025, *g* = 0.56, controlling for fall fluency and lunch eligibility.
-3. **The high-versus-no-dosage contrast missed the corrected threshold.** Growth was 105.25 versus 97.20, *t*(48) = 2.30, *p* = .026, *g* = 0.65 — a larger effect size the authors still report as non-significant.
-4. **The groups began the year statistically comparable.** The model for fall oral reading fluency gave *F*(2, 90) = 1.53, *p* = .222, η² = .03, so baseline differences did not carry the result.
-5. **Below the 25th percentile, high dosage beat no dosage by a large margin.** Growth was 108.27 versus 95.67, *t*(26) = 2.48, *p* < .025, *g* = 0.89; the overall model reached *p* = .015.
-6. **Within that subgroup, high versus low dosage stayed moderate and non-significant.** The contrast was *g* = 0.59 at *t*(39) = 1.70, *p* = .10, across 11 high-dosage and 30 low-dosage students.
-7. **Usage was a teacher decision, and teachers differed sharply.** Mean student minutes per week ranged from 0.00 to 13.42 by teacher, *F*(6, 88) = 10.35, *p* < .001, η² = .41.
+2. **High dosage outpaced low dosage on fluency growth.** Standard-score growth was 105.25 against 98.17 — a moderate effect — controlling for fall fluency and lunch eligibility.
+3. **The high-versus-no-dosage contrast missed the corrected threshold.** Growth was 105.25 against 97.20, a larger effect than the low-dosage contrast, yet the authors still report it as non-significant under their corrected threshold.
+4. **The groups began the year statistically comparable.** Fall oral reading fluency did not differ reliably between dosage groups, so baseline differences did not carry the result.
+5. **Below the 25th percentile, high dosage beat no dosage by a large margin.** Growth was 108.27 against 95.67 — the largest effect in the study — and the overall model for that subgroup was reliable.
+6. **Within that subgroup, high versus low dosage stayed moderate and non-significant.** Across 11 high-dosage and 30 low-dosage students the difference was moderate in size but not statistically reliable.
+7. **Usage was a teacher decision, and teachers differed sharply.** Mean student minutes per week ranged from 0 to 13.42 by teacher, a spread that explained a large share of the differences in dosage.
 
 ## How the dosage groups were built
 

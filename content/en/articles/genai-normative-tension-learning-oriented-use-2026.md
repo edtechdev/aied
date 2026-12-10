@@ -28,8 +28,8 @@ source_depth: full text
 
 ## Key Findings
 
-1. Perceived teacher-referenced normative tension (PNT) was positively associated with self-reported learning-oriented GenAI use (LOU) at β = 0.568, p < 0.001, with the model explaining 32.2% of the variance in LOU.
-2. The association held after adjustment for GenAI guidance clarity (β = 0.478, p < 0.001), for demographic and institutional covariates (β = 0.570, p < 0.001), and under an ordinal estimator.
+1. Perceived teacher-referenced normative tension (PNT) was positively associated with self-reported learning-oriented GenAI use (LOU), a strong association that accounted for about a third of the variance in such use.
+2. The association held at a similar size after adjustment for GenAI guidance clarity, for demographic and institutional covariates, and under an ordinal estimator.
 3. A five-factor measurement representation showed close fit and was reproduced in a held-out subsample, supporting the separation of LOU from related academic experiences and learning tendencies.
 4. An observationally equivalent reverse specification produced the same global fit, so the data cannot identify temporal direction — the paper states this plainly rather than implying a causal path.
 5. Exploratory extensions showed the six-path specification did not exhaust the covariance structure, particularly for one academic-experience factor, so the model is a constrained summary rather than a complete account.

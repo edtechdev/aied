@@ -23,8 +23,8 @@ audience: [instructors, instructional designers, learners]
 2. **Directional requests exposed grounding failures.** Of 28 rejected fixture/configuration actions, 26 involved directional-reference interpretation — the wrong fixture chosen for "left light".
 3. **Suggestions served as controllable refinement.** Of 147 rejected or modified suggestions with recorded follow-up, 127 (86.4%) triggered a new prompt, 19 (12.9%) no action, 1 (0.7%) direct adjustment.
 4. **Effort shifted toward expression, not away from decisions.** NASA-TLX fell 3.50 to 2.22, session duration 19 min 34 s to 12 min 33 s, and SUS rose 65.83 to 79.17.
-5. **Expert-facing and learner-facing representations diverged.** Instructors rated demonstrations and arrows highest (both 6.0 of 7), console tags and the avatar 5.0; students ranked the laser pointer highest (M = 5.50), then tagging (M = 5.33).
-6. **Presence and articulation rose, not immediate performance.** With-LLM presence was higher (M = 5.72 vs 4.93; p = .025), yet SUS, NASA-TLX, self-ratings, completion time, and expert scores did not differ.
+5. **Expert-facing and learner-facing representations diverged.** Instructors rated demonstrations and arrows highest, both at the top of the seven-point scale, with console tags and the avatar next; students ranked the laser pointer highest and console tagging second.
+6. **Presence and articulation rose, not immediate performance.** With the LLM, presence was higher — 5.72 against 4.93 on the seven-point scale — yet usability, workload, self-ratings, completion time, and expert scores did not differ.
 
 ## The Instructional Problem: Bridging Intent, Operation, and Representation
 

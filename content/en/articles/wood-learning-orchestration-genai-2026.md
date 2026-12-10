@@ -34,7 +34,7 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Participants ranked sources by credibility, not by availability.** Teacher feedback scored highest (M = 4.80, n = 15), AI-generated feedback lowest (M = 3.14, n = 14), with reflective questions, exemplar-based self-assessment and peer feedback in between; the interview accounts explain the ordering through contextual specificity and alignment with criteria rather than through distrust of AI as such.
+1. **Participants ranked sources by credibility, not by availability.** On a five-point usefulness scale, teacher feedback scored highest and AI-generated feedback lowest, with reflective questions, exemplar-based self-assessment and peer feedback in between; interviews explain the ordering through contextual specificity and alignment with criteria rather than distrust of AI.
 2. **Conditional trust was the normal stance.** Twelve of fifteen cover sheets and all five interviews described qualifying trust in AI output by its apparent reliability or by the need to check it; nine cover sheets and all five interviews described testing AI suggestions against criteria, exemplars or disciplinary readings.
 3. **Self-assessment preceded help-seeking.** Fourteen of fifteen cover sheets and four of five interviews described evaluating one's own work before asking anything of a teacher, peer or model, and twelve of fifteen described an explicit sequence in which supports were used.
 4. **Different resources were given different jobs.** Thirteen of fifteen cover sheets and all five interviews explained why a particular resource was chosen for a particular purpose — drafting, structural feedback, criterion interpretation, emotional reassurance — rather than treating supports as interchangeable.

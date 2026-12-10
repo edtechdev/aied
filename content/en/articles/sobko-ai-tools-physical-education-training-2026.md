@@ -33,9 +33,9 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Enjoyment of the courses rose sharply.** The share of positive responses to whether students enjoy theoretical and practical classes in their core disciplines went from 21.9 to 74.2 percent, with the marginal homogeneity test at p < 0.001.
-2. **AI-assisted classes gained on traditional formats.** Students judging AI-assisted classes more interesting than traditional forms rose from 31.3 to 71.0 percent, at p = 0.05 — the weakest of the reported shifts.
-3. **Two further attitudes moved.** Interest in using AI during classes shifted at p = 0.005, and belief in prospects for using AI in study and future professional work shifted at p = 0.001.
+1. **Enjoyment of the courses rose sharply.** The share of students giving positive responses about enjoying theoretical and practical classes in their core disciplines jumped from 21.9 to 74.2 percent, a shift that held up statistically.
+2. **AI-assisted classes gained on traditional formats.** Students who judged AI-assisted classes more interesting than traditional forms rose from 31.3 to 71.0 percent — the weakest of the reported shifts, but a clear majority by the end.
+3. **Two further attitudes moved.** Interest in using AI during classes, and belief in its prospects for study and later professional work, both rose over the semester, and both shifts were statistically reliable.
 4. **Six of the ten items did not change significantly.** These covered whether AI-generated content needs critical verification, faster searching and structuring of information, understanding and retention of complex theory, tactical schemes and game modeling, promotional materials, and managerial modeling.
 5. **The sample was small and spanned two degree levels.** Thirty-one students took part: 17 third-year bachelor's students and 14 first-year master's students, all in one faculty on the Coaching Activities in the Chosen Sport program.
 6. **Integration ran through five existing courses.** AI tasks were built into Material and Technical Support of Sports Activities, Current Issues in the Chosen Sport, Theory and Methodology of Training in the Chosen Sport, Scientific Research in Sports, and Sports Management.

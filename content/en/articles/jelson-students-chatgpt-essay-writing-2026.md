@@ -31,14 +31,12 @@ source_depth: full text
 ## Key Findings
 
 1. Seventy-seven US college students wrote one argumentative essay on an ACT-style automation prompt, on a platform that logged every ChatGPT query, its response, and keystroke-level editor activity including copy and paste. They sent 361 messages, 320 of which fell into the four coding categories and yielded 26 unique codes.
-2. Planning queries were used by 35 of the 77 participants, Reviewing by 34, Translating by only 10, "the least common query type in our dataset".
-3. All-type requests, delegating planning, translating and reviewing at once, were the most common category: 137 queries from more than 50% of participants, averaging 3.3 among those who used them.
-4. Twenty participants asked for an entire essay (AL01), "the most frequently used code among all query types", and 15 (19.5%) submitted essays 100% written by ChatGPT.
-5. Use was bimodal: 39 of the 77 asked at most twice, six never used the tool, and the heaviest participant submitted 27 queries.
-6. K-means at K = 6 produced No Query (n = 6), Planning (16), Translating (5), Reviewing (9), All (25) and Mixed (16); Group A's queries were 95.1% All-type, Group P's 93.0% Planning, Group M's split across Planning (33.2%), Reviewing (37.6%) and All (26.1%).
-7. SEWS was negatively associated with total queries (−0.258, SE 0.075, p < 0.001), carried by Translating (−0.949, SE 0.307, p < 0.01) and Reviewing (−0.588, SE 0.154, p < 0.001), with no association for Planning (−0.204, SE 0.147) or All (−0.016, SE 0.114).
-8. Groups A and M carried significantly more ChatGPT-pasted words than N, P and R (significant pairs N-A, N-M, P-A, P-M and R-A), and Group A scored higher on readability: Flesch-Kincaid H(5) = 32, p < 0.001; Dale-Chall H(5) = 34, p < 0.001.
-9. Perceived ownership was lower only in Group A (H(5) = 27.876, p < 0.001; pairs N-A, P-A, R-A), Groups P and R matching non-users. Total CSI did not differ, but CSI-Exploration did (H(5) = 11.110, p = .0490, N versus M) and CSI-Immersion also (H(5) = 12.463, p = .0300, P versus A).
+2. Planning queries were used by 35 of the 77 participants, Reviewing by 34, and Translating by only 10, "the least common query type in our dataset"; all-type requests, handing over planning, translating and reviewing at once, were the most common category, at 137 queries from more than half the students.
+3. Twenty participants asked for an entire essay (AL01), "the most frequently used code among all query types", and 15 (19.5%) submitted essays 100% written by ChatGPT.
+4. Use was bimodal: 39 of the 77 asked at most twice, six never used the tool, and the heaviest participant submitted 27 queries.
+5. K-means at K = 6 produced No Query (n = 6), Planning (16), Translating (5), Reviewing (9), All (25) and Mixed (16); Group A's queries were 95.1% All-type, Group P's 93.0% Planning, Group M's split across Planning (33.2%), Reviewing (37.6%) and All (26.1%).
+6. Lower writing confidence went with more requests for prose, not more requests for ideas. Students who doubted their writing sent more queries overall, and the association ran through Translating and Reviewing, the categories tied to producing and correcting prose, while Planning and whole-essay requests showed none.
+7. Delegating the whole task came with a weaker sense of authorship. Groups A and M pasted far more ChatGPT text than the other clusters and Group A's essays read more easily, yet only Group A reported lower perceived ownership, while the Mixed group reported more exploration support and the Planning group deeper immersion than the whole-essay users.
 
 ## How the study was built
 

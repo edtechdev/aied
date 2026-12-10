@@ -19,9 +19,9 @@ confidence: high
 ## Key Findings
 
 1. 52% of students preferred a 'Combination' chatbot (guided-inquiry first, direct answers if stuck), 39.6% preferred 'Direct Answers', and only 7.6% chose pure 'Guided Q&A'.
-2. At the nominal significance level (α = 0.05), students preferring the Combination chatbot scored significantly higher on the total EBAPS survey (p = 0.029) and on Axis 4 (evolving knowledge, p = 0.038) and Axis 5 (source of learning ability, p = 0.021) than those preferring answer-providing chatbots.
+2. At the nominal significance level, students preferring the Combination chatbot scored significantly higher on the total EBAPS survey and on the axes covering evolving knowledge and the source of learning ability than those preferring answer-providing chatbots.
 3. No association was found between EBAPS total scores among students who preferred guided-inquiry versus answer-oriented chatbots, and no significant differences emerged on EBAPS Axes 1–3.
-4. None of these differences remained statistically significant after a Bonferroni-adjusted significance level (α = 0.0083 across six omnibus tests), so the observed patterns are suggestive rather than conclusive.
+4. None of these differences survived correction for multiple comparisons across six tests, so the observed patterns are suggestive rather than conclusive.
 
 ## Introduction
 

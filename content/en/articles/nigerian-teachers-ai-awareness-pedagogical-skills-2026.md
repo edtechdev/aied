@@ -27,10 +27,10 @@ source_depth: full text
 
 ## Key Findings
 
-1. Teachers reported moderate [[teacher-ai-competency|AI awareness]] (M = 3.13, SD = 1.79 on an 8-item binary scale) but substantially lower AI pedagogical skills (M = 2.47, SD = 0.86 on a 1-5 scale), a gap the authors read as familiarity without application.
-2. Gender differences were statistically significant but small: male teachers reported higher awareness (d = 0.17) and higher pedagogical skills (d = 0.31).
-3. Teaching experience did not significantly predict AI awareness, but early-career and mid-career teachers reported significantly higher AI pedagogical skills than experienced teachers (η² = 0.008).
-4. AI awareness and AI pedagogical skills correlated moderately and positively (r = .378, p < .001), so the two are related but far from interchangeable.
+1. Teachers reported moderate [[teacher-ai-competency|AI awareness]] (a mean of 3.13 on an eight-item binary scale) but substantially lower AI pedagogical skills (2.47 on a 1-5 scale), a gap the authors read as familiarity without application.
+2. Gender differences were statistically significant but small: male teachers reported slightly higher awareness and moderately higher pedagogical skills than their female colleagues.
+3. Teaching experience did not significantly predict AI awareness, but early-career and mid-career teachers reported higher AI pedagogical skills than experienced teachers, a difference the authors treat as small but consistent.
+4. AI awareness and AI pedagogical skills correlated moderately and positively, so the two are related but far from interchangeable.
 5. The patterns held after controlling for school type, and the authors place Nigerian secondary teachers at an early-to-intermediate phase of AI integration.
 6. Data came from 2,586 teachers drawn by stratified random sampling across Nigeria's six geopolitical zones, analyzed with t-tests, one-way ANOVA, correlation and ANCOVA.
 

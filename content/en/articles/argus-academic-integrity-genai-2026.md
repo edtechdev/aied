@@ -32,7 +32,7 @@ source_depth: full text
 1. **A hybrid signal design.** Argus scores each commit with weighted static indicators — untaught C features, unnecessary dynamic allocation, irregular comments — plus behavioral span and burst detection from retained Git history.
 2. **Calibrated against a pre-LLM baseline.** Mean H-scores were near-zero in Spring 2020 (1.1) and Spring 2022 (0.5) and reached 11.9 in Spring 2026, with a maximum of 81.
 3. **Roughly 45% flagged in 2026.** Of 584 students who completed the first midterm, 267 (45.7%) were flagged after manual review, tracking the semester's sharply elevated H-scores.
-4. **A negative correlation with proctored exams.** The H-score–exam correlation fell from weakly positive in Spring 2020 to r = −0.537 in Spring 2026, strongest on Midterm 1 (−0.518) and Midterm 2 (−0.522).
+4. **A negative correlation with proctored exams.** The link between H-score and exam performance fell from weakly positive in Spring 2020 to strongly negative by Spring 2026, strongest on Midterm 1 and Midterm 2.
 5. **More flags, worse outcomes.** Students with one flagged assignment averaged 69.4% across exams, near the 73.5% non-flagged mean; those with eight or more averaged 54.4%.
 6. **Human review is mandatory.** All flagged cases undergo manual review before any integrity action; in Spring 2026 staff spent a median of about 1.5 minutes per student, and four top-ranked cases lacked evidence to escalate.
 

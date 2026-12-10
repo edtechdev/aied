@@ -32,10 +32,10 @@ verified: [citation, numbers, links]
 ## Key Findings
 
 1. **Five studies, one artifact.** Between December 2023 and January 2025 the team ran five consecutive studies with 315 students and 20 staff, moving from interviews and surveys to alpha testing and a beta test of version 1.1.
-2. **Availability was the most agreed reason for preferring an institutional tool.** In Phase 2 (n = 96), 73% agreed that an i-AIDA would be available round-the-clock for immediate feedback in their academic setting (M = 3.85, SD = 1.15), ahead of ease of use and integration (71%).
-3. **Direct experience moved attitudes.** Before the beta test 9 of 18 students wanted an i-AIDA, 4 were neutral and 5 disagreed; afterwards 16 of 18 (89%) agreed it would be useful for their studies (t = 3.482, p < .01, d = .81).
+2. **Availability was the most agreed reason for preferring an institutional tool.** In Phase 2 (n = 96), 73% agreed that an i-AIDA would be available round-the-clock for immediate feedback in their academic setting, ahead of ease of use and integration (71%).
+3. **Direct experience moved attitudes.** Before the beta test 9 of 18 students wanted an i-AIDA, 4 were neutral and 5 disagreed; afterwards 16 of 18 (89%) agreed it would be useful for their studies — a large shift in a small group.
 4. **Structured study features outperformed chat.** Of 164 feature comments in the beta test, flashcards drew 21 positive and 2 negative comments, quizzes 17 positive and 8 negative, and chat 16 positive and none negative.
-5. **Students compared it favourably with ChatGPT.** On a 1–10 scale against other generative tools, i-AIDA averaged 7.58 (SD = 2.43), with 13 of 18 participants calling it more useful, 1 slightly more useful, 1 similar and 3 inferior.
+5. **Students compared it favourably with ChatGPT.** On a 1–10 scale against other generative tools, i-AIDA averaged 7.58, with 13 of 18 participants calling it more useful, 1 slightly more useful, 1 similar and 3 inferior.
 6. **Resistance was values-based, not just usability-based.** Across the studies roughly 10–15% of students objected to AI-assisted learning as a dilution of what counts as legitimate study, using words such as "disgraceful" and "dumbing down".
 
 ## From three assumptions to eight principles

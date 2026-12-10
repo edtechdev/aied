@@ -28,13 +28,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. Of 340 students screened, 312 were randomized (AI 104, instructor 102, control 106) and 287 entered the analysis (AI 96, instructor 94, control 97); attrition was 8.0% and did not differ by arm, *χ*²(2) = 0.05, *p* = 0.975.
-2. Adjusted post-test writing means were 48.28 for control, 54.70 for AI feedback and 54.58 for instructor feedback; AI versus control was *d* = 0.60, 95% CI [0.32, 0.89], and instructor versus control *d* = 0.59, 95% CI [0.30, 0.88].
+1. Of 340 students screened, 312 were randomized across the three study arms and 287 entered the analysis; attrition was 8.0% and did not differ by arm.
+2. Both feedback arms outscored control by about six tenths of a standard deviation on the adjusted post-test, and the AI and instructor arms landed within a fraction of a point of each other.
 3. The two feedback arms were equivalent within the pre-specified margin of ±0.35 standard deviations, and the equivalence margin was fixed before data collection rather than set after the results.
-4. [[student-engagement|Feedback engagement]] carried the performance effect: the indirect effect was 5.05, 95% CI [3.57, 6.69], while the pathway through [[self-efficacy|self-efficacy]] was not significant, 0.23, 95% CI [−0.20, 0.75].
-5. Intrinsic motivation means were 4.61 (control), 4.90 (AI) and 5.16 (instructor); instructor beat AI at *d* = 0.31, AI beat control at *d* = 0.35, and instructor beat control at *d* = 0.65.
-6. Perceived relatedness mediated that motivational gap, indirect = 0.25, 95% CI [0.12, 0.40], with a negligible direct effect — a [[self-determination-theory|relatedness]] account of why the same quality of commentary does not feel the same.
-7. AI literacy did not significantly moderate the feedback effect on performance, *p* = 0.058, so the exploratory pattern in the discussion is a signal rather than a finding.
+4. [[student-engagement|Feedback engagement]] carried the performance effect: the indirect pathway through engagement was substantial and reliable, while the pathway through [[self-efficacy|self-efficacy]] was indistinguishable from zero, so only engagement mediated.
+5. Intrinsic motivation was higher under instructor feedback than under AI feedback, and both beat control, with the instructor-to-control gap the largest of the three contrasts.
+6. Perceived relatedness mediated that motivational gap, with a negligible direct effect — a [[self-determination-theory|relatedness]] account of why the same quality of commentary does not feel the same.
+7. AI literacy did not reliably moderate the feedback effect on performance, so the exploratory pattern in the discussion is a signal rather than a finding.
 
 ## How the trial was built, and how carefully the two feedback streams were matched
 

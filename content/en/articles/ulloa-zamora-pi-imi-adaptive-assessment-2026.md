@@ -34,12 +34,12 @@ source_depth: full text
 ## Key Findings
 
 1. **Two groups, two test banks, and no equating.** The matrix holds 185 records, 79 in the adaptive condition and 106 in the linear one, and their pretest ranges do not overlap: 29 to 45 in the first and 71 to 91 in the second.
-2. **The adaptive group's mean declined while the linear group's held.** Mean scores on the 0–100 rescaling moved from 36.25 (SD = 4.17) to 31.10 (SD = 2.31) in the adaptive group and from 80.16 (SD = 3.97) to 79.99 (SD = 4.11) in the comparison group.
-3. **Individual change barely tracked prior score in either group.** The within-group pretest–posttest correlation was 0.0093 in the adaptive group and −0.0186 in the linear group, which the authors read as near-zero linear association rather than as evidence about learning.
-4. **IMI is a reweighting of the posttest, not a second measurement.** Mean IMI was 0.312 (SD = 0.024) in the adaptive group and 0.800 (SD = 0.046) in the comparison group, and it correlated 0.9197 and 0.9504 with the posttest it is computed from.
-5. **Expert review covered the statements, not the item bank.** Two reviewers rated 24 perception statements at an overall Aiken's V of 0.91, with ease of use at 0.67 (reworded after review) and feedback at 0.88 (targeted adjustment).
-6. **The index barely responds to its own weights.** Across 44 weighting configurations, including changes of 50 percent to individual weights, mean IMI in the adaptive group ranged from 0.307948 to 0.315847, and the exact bounds over all nonnegative weights were 0.281519 to 0.364557.
-7. **The posttest itself had very low internal consistency.** Cronbach's alpha for the posttest was 0.113 in the adaptive group and 0.242 in the comparison group, and 0.243 and 0.485 for the six calculation blocks.
+2. **The adaptive group's mean declined while the linear group's held.** On the 0–100 scale the adaptive group fell from 36.25 to 31.10 while the comparison group stayed flat, from 80.16 to 79.99, with scores tightly clustered around those means.
+3. **Individual change barely tracked prior score in either group.** The relationship between pretest and posttest scores was essentially zero in both groups, which the authors read as the absence of any linear association rather than as evidence about learning.
+4. **IMI is a reweighting of the posttest, not a second measurement.** Mean IMI was 0.312 in the adaptive group and 0.800 in the comparison group, and it tracked the posttest it is computed from almost exactly.
+5. **Expert review covered the statements, not the item bank.** Two reviewers rated 24 perception statements and judged content validity high overall, though ease of use fell below the 0.80 review threshold and was reworded, and feedback needed a targeted adjustment.
+6. **The index barely responds to its own weights.** Even drastic reweighting barely moves it: 50 percent changes to individual weights left mean IMI in the adaptive group within a hundredth of its value, and the widest possible bounds spanned only 0.28 to 0.36.
+7. **The posttest itself had very low internal consistency.** Its items hung together poorly in both groups, and the six calculation blocks were only modestly better, so the score the whole index rests on is close to noise.
 
 ## What Pi and IMI actually compute
 

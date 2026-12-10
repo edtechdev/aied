@@ -34,13 +34,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Perceived AI literacy tracked teacher self-efficacy.** Teachers who rated their own AI literacy higher also reported stronger general teaching efficacy, r(91) = 0.55, 95% CI [0.39, 0.68], and the association survived adjustment for experience, prior training, and classroom AI use.
-2. **Positive attitudes did not.** General positive attitudes toward AI correlated r(91) = 0.01 with teacher self-efficacy, and Williams's test showed the literacy association was significantly stronger, t(90) = 4.79.
+1. **Perceived AI literacy tracked teacher self-efficacy.** Teachers who rated their own AI literacy higher also reported stronger general teaching efficacy, a moderate association that survived adjustment for experience, prior training, and classroom AI use.
+2. **Positive attitudes did not.** General positive attitudes toward AI were essentially unrelated to teacher self-efficacy, and the literacy association was significantly stronger than that near-zero link.
 3. **Classroom use was limited.** 23.7% never used AI with children, 28.0% used it rarely, and 2.2% very often; the common uses were adapting materials (59.1%), searching for ideas (57.0%), adapting for special educational needs (43.0%), and planning (36.6%).
 4. **School guidance was largely absent.** 48.4% reported no rules on AI use, 35.5% did not know whether rules existed, 6.5% described unclear rules, and 9.7% reported clear guidance.
 5. **AI was valued as an extender, not a substitute.** Interviewees credited it with saving time on repetitive work and supporting differentiation, while insisting that only teachers know children's abilities and must select and adapt any output.
 6. **Some boundaries were nondelegable.** Teachers placed the teacher–child relationship, emotional sensitivity, and professional judgment outside what AI could assume, and warned that excessive delegation could weaken independent reflection.
-7. **Literacy dimensions diverged.** On a 0–10 scale, AI self-competency (M = 6.20) and core AI literacy (M = 6.06) scored highest, whereas creating AI scored lowest (M = 2.86).
+7. **Literacy dimensions diverged.** On a ten-point scale, AI self-competency and core AI literacy scored highest, at about 6.20 and 6.06, whereas creating AI scored lowest, at 2.86.
 
 ## What the study measured
 

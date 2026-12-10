@@ -24,13 +24,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. Across 761 psychology assignments from the University of Cambridge, Manchester Metropolitan University and the University of Nottingham, the best method's quadratic weighted kappa fell from 0.616 at Cambridge to 0.420 at Nottingham and 0.345 at Manchester Met, with no model dominant everywhere.
-2. GPT-5.4 led at Cambridge (QWK = 0.609; ρ = 0.671) but was weakest at Manchester Met on rank and chance-corrected agreement; Claude Opus 4.6 led there and at Nottingham on rank agreement; Gemini 3 Flash was least biased at every institution.
-3. Prompt choice moved a single model's calibration error by up to a third of a degree classification: Gemini spanned RMSEs of 8.6 to 11.9 grade points, Claude 10.5 to 11.7 and GPT only 8.8 to 9.5.
-4. Combining the three models did not reliably improve accuracy: the inverse-RMSE weighted-mean ensemble was statistically indistinguishable from the best individual model at every institution (∆QWK = −0.002 at Cambridge).
-5. Every model compressed the grade scale (regression slopes 0.25 to 0.30), so a 10-point difference between two assignments translated into only 2.5–3 points, and signed error correlated with the human mark at r = −0.79 to −0.83.
-6. Errors were shared across three independently trained model families (partial r = 0.74–0.78 after partialling out the human mark; same-direction errors on 63.4% of assignments, 3.4 times the independence expectation).
-7. Machine marks showed significant associations with 20 of 33 linguistic features against 5 for human marks, and sentence complexity and readability predicted the ensemble mark (b = 0.34, p < .001) but not the human mark (b = 0.01, p = .954).
+1. Across 761 psychology assignments from the University of Cambridge, Manchester Metropolitan University and the University of Nottingham, agreement with human markers was moderate at best and fell from Cambridge to Nottingham to Manchester Met, with no model dominant everywhere.
+2. GPT-5.4 led at Cambridge on both rank and chance-corrected agreement but was weakest at Manchester Met on both; Claude Opus 4.6 led there and at Nottingham on rank agreement; Gemini 3 Flash was least biased at every institution.
+3. Prompt choice alone moved a single model's calibration error by up to a third of a degree classification, and the size of that swing belonged to the model: Gemini's spread across prompts was widest, GPT's narrowest.
+4. Combining the three models did not reliably improve accuracy: the weighted-mean ensemble was statistically indistinguishable from the best individual model at every institution.
+5. Every model compressed the grade scale, so a 10-point difference between two assignments translated into only 2.5–3 points of predicted marks, and a model's error was largely predictable from where the assignment sat on the human scale.
+6. Errors were shared across three independently trained model families: their errors stayed strongly correlated after the human mark was removed, and all three erred in the same direction on nearly two-thirds of assignments, more than three times what independence would predict.
+7. Machine marks were more strongly conditioned on surface features than human marks — 20 of 33 linguistic features against 5 — and sentence complexity and readability predicted the ensemble mark but not the human mark.
 
 ## Scoring real coursework rather than public corpora
 

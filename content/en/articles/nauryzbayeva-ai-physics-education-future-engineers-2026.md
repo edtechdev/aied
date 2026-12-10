@@ -29,14 +29,12 @@ source_depth: full text
 ## Key Findings
 
 1. The sample was 209 students from engineering-related programs across six Kazakh universities, recruited by voluntary participation and surveyed online; 208 gave a valid response to the general AI-use item, and valid counts varied by item (n = 203–208) with no imputation.
-2. General academic AI use was common but not dominant: 36.1% regular, 31.7% occasional, 19.2% rare and 12.5% no use, with one open-text "Other" response (0.5%).
-3. Use specific to physics and specialized disciplines skewed toward situational rather than intensive engagement: 20.2% very frequent, 15.4% fairly frequent, 42.8% individual or occasional cases and 20.7% no use, plus two "Other" responses (1.0%).
-4. Reported use by activity was 55.1% for clarifying difficult topics or answering instructors' questions, 51.4% for homework, 50.2% for project activities, 48.3% for examination preparation, 44.7% for laboratory reports and documentation, 44.2% for presentations and 43.5% for written assignments.
-5. Perceived contribution was highest for engineering thinking (61.1% positive, 38.9% no effect) and lowest for applying physical laws, where 42.5% saw a positive contribution, 32.9% a partial one and 24.6% none.
-6. For interpreting computational and experimental data, 42.8% reported positive support, 26.9% partial and 30.3% none; for independent problem solving the split was 44.0% positive, 21.3% partial and 34.8% none.
-7. Overall, 48.3% rated AI's influence on physics learning positively, 36.2% neutral and 15.5% negative; 48.3% judged AI appropriate for professional preparation, 29.8% partially appropriate and 22.0% not appropriate.
-8. AI-use frequency correlated with every perception item: ρ = 0.605 for interpreting computational and experimental data, 0.582 for applying physical laws, 0.543 for professional preparation, 0.533 for independent problem solving, 0.478 for engineering thinking and 0.451 for overall influence on learning, all Holm-adjusted *p* < 0.001.
-9. Excluding the 43 respondents (20.7%) who reported no AI use in physics and specialized disciplines left all six associations significant but smaller (ρ = 0.234–0.490, Holm-adjusted *p* ≤ 0.0027), so the user/non-user contrast inflated the full-sample coefficients.
+2. General academic AI use was common but not dominant, with 36.1% reporting regular use and 31.7% occasional use, while use inside physics and specialized disciplines was thinner at the intensive end: only 20.2% reported very frequent use there.
+3. Reported use by activity was 55.1% for clarifying difficult topics or answering instructors' questions, 51.4% for homework, 50.2% for project activities, 48.3% for examination preparation, 44.7% for laboratory reports and documentation, 44.2% for presentations and 43.5% for written assignments.
+4. Perceived contribution was highest for engineering thinking, endorsed by 61.1%, and lowest for applying physical laws, where only 42.5% saw a positive contribution; data interpretation and independent problem solving fell in between, with roughly a quarter to a third of respondents seeing no contribution.
+5. Overall, 48.3% rated AI's influence on physics learning positively, 36.2% neutral and 15.5% negative; 48.3% judged AI appropriate for professional preparation, 29.8% partially appropriate and 22.0% not appropriate.
+6. AI-use frequency moved with every perception item: the strongest association was for interpreting computational and experimental data, followed by applying physical laws, professional preparation, independent problem solving, engineering thinking and overall influence on learning, and all six were statistically reliable.
+7. Excluding the 43 respondents (20.7%) who reported no AI use in physics and specialized disciplines left all six associations in the same direction but noticeably weaker, so the user–non-user contrast had inflated the full-sample figures.
 
 ## What the survey measured, and what it deliberately did not
 

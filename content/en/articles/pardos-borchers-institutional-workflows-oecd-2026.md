@@ -30,11 +30,11 @@ source_depth: full text
 ## Key Findings
 1. **Course embeddings recover curricular structure from enrollment alone.** A model trained only on historical course sequences placed Econometrics and Advanced Econometrics apart along a linear-algebra axis and answered the distinguishing question correctly, without access to catalog text or a general corpus.
 2. **Embedding-based transfer prediction validated 65 existing articulations.** Machine-translation techniques mapped a two-year institution's course vectors onto a four-year institution's space, and the approach is now being piloted with 59 US [[higher-ed|higher education]] institutions and four systems of higher education.
-3. **Prediction quality on institutional tasks is uneven but usable.** Course vectors reached Recall@10 = 0.70 on prerequisite prediction and RMSE = 42.48 on average-enrollment prediction, while session-based recommenders topped out near 0.30 Recall@k.
+3. **Prediction quality on institutional tasks is uneven but usable.** Course vectors surfaced the right prerequisite course within the top ten suggestions about 70% of the time and predicted average enrollment with an error of about 42, while session-based recommenders were far weaker.
 4. **Algorithm aversion is a design problem, not a training problem.** In a 2×2 experiment, hiding low-confidence outlier recommendations raised [[administrator|administrator]] acceptance and productivity, while asking users to flag recommendations lowered acceptance unless outliers were shown.
-5. **AI-assisted tagging buys speed at a measurable cost in accuracy.** Collaborative tagging cut time by roughly 50% (p ≪ 0.01) but reduced recall by 7.7% (p = 0.267) and accuracy by 35% (p = 0.117); humans alone were most accurate and AI alone least.
-6. **Credit hours are a poor proxy for workload.** Credit hours explained only 6% of variance in perceived workload, while LMS activity features explained 36% — six times more — exposing heavy first-semester STEM loads that credit counts conceal.
-7. **Synthetic respondents can approximate item calibration.** Ensembles of LLMs produced item parameter estimates correlated above 0.8 with human-calibrated values, though a single model did not resemble the target population closely enough on its own.
+5. **AI-assisted tagging buys speed at a measurable cost in accuracy.** Collaborative tagging cut tagging time by roughly half, a reliable gain, but came with a 7.7% drop in recall and a 35% drop in accuracy that did not reach significance; humans alone were most accurate and AI alone least.
+6. **Credit hours are a poor proxy for workload.** Credit hours explained only 6% of the variation in perceived workload while LMS activity features explained 36% — six times more — exposing heavy first-semester STEM loads that credit counts conceal.
+7. **Synthetic respondents can approximate item calibration.** Ensembles of LLMs produced item parameter estimates closely aligned with human-calibrated values, though a single model did not resemble the target population closely enough on its own.
 
 ## Representation before generation
 

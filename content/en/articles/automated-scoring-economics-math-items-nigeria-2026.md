@@ -30,10 +30,10 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **Development followed an explicit software process.** The AI was built with the waterfall model, validated by three software experts, and returned a Cronbach alpha of 0.86; the study used a correlational design.
+1. **Development followed an explicit software process.** The AI was built with the waterfall model, reviewed by three software experts, and showed high internal consistency when piloted; the study used a correlational design.
 2. **Scoring works by matching responses against model answers.** Each response is compared with the WAEC marking scheme and returns a score between 0 and 1, multiplied by the marks stipulated for the item.
-3. **Agreement with individual examiners varied but was strong.** Pearson coefficients between AEEGS and the 12 raters ranged from 0.604 to 0.864, with raters 4 and 12 the lowest at 0.696 and 0.604, significant at the 0.01 level.
-4. **Absolute agreement reached 86.3%.** The intra-class correlation was 0.863 for average measures and 0.758 for single measures, with F(1,007, 1,007) = 7.27, p < .001, so the null hypothesis was rejected.
+3. **Agreement with individual examiners varied but was strong.** Correlations between AEEGS and each of the 12 raters ranged from moderate to strong, with raters 4 and 12 the weakest, though every pairing was statistically reliable.
+4. **Absolute agreement reached 86.3%.** Averaged across the 12 raters, the software and the humans agreed closely — high for average measures and good for single measures — so the null hypothesis of no agreement was rejected.
 5. **Both scoring routes produced low scores.** AEEGS averaged 5.94 out of 20 marks (29.7% as a mean percentage) against 5.97 (29.9%) for the human raters, with maxima of 17.00 and 18.00.
 6. **The two distributions were broadly alike.** AEEGS placed 598 students (59.3%) at good and 181 (18.0%) at fair; the raters placed 633 (62.8%) at good and 183 (18.2%) at fair.
 

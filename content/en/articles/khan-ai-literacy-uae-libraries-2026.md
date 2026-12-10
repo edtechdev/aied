@@ -30,13 +30,13 @@ verified: [citation, numbers]
 > **Synthesis:** Khan surveyed 92 [[libraries|library and information science]] professionals in the United Arab Emirates to map their [[ai-literacy|AI literacy]] across cognitive, behavioral and normative competencies. Respondents rated their conceptual understanding highly — 85.87% agreed they could explain basic AI principles and the same share felt familiar with AI tools — but confidence fell on applied and ethical tasks: only 48.92% agreed they could design AI-powered [[personalized-learning|personalized learning]], 55.44% that they could identify [[bias-mitigation|algorithmic bias]], and 60.87% that they could critically evaluate AI-generated information. The sharpest finding is institutional rather than individual: 90.22% rated data-management knowledge as essential and 88.04% said the same of [[critical-thinking|critical evaluation]], yet only 39.13% judged their institution's AI training comprehensive and fewer than half reported participating in any. The survey is a convenience sample from one country with no public-library respondents, so it describes a self-selected, experienced, higher-education-heavy group rather than UAE libraries as a whole.
 
 ## Key Findings
-1. **Conceptual confidence was high.** 85.87% agreed or strongly agreed they could explain basic AI principles to others (M = 4.09 of 5), and 85.87% felt familiar with popular AI tools (M = 4.16).
-2. **Applied design lagged.** Only 48.92% agreed they could design AI-powered personalized learning experiences (M = 3.23), and using AI tools to create bibliographic records drew a mean of 3.29.
-3. **Bias detection was the weakest normative competency.** 55.44% agreed they could identify potential biases in AI algorithms and outputs (M = 3.39), well below ethical awareness at 76.09% (M = 3.88).
-4. **Evaluation and privacy sat in the middle.** 60.87% were confident they could critically evaluate AI-generated information (M = 3.60) and 63.05% were aware of privacy implications (M = 3.62).
-5. **Stated need outstripped training.** 90.22% called data-management knowledge essential and 88.04% said critical thinking for AI evaluation was vital, but only 39.13% rated their institution's AI training comprehensive (M = 3.23).
-6. **Participation was partial.** Fewer than half (48.92%) reported taking part in AI-literacy training designed for library professionals (M = 3.27).
-7. **The sample was experienced and campus-based.** 60.87% worked in higher-education libraries, 60.87% had more than 15 years of experience (mean 12.8), and no public-library professionals took part.
+1. **Conceptual confidence was high.** 85.87% agreed or strongly agreed they could explain basic AI principles to others, and the same share felt familiar with popular AI tools.
+2. **Applied design lagged.** Only 48.92% agreed they could design AI-powered personalized learning experiences, and creating bibliographic records with AI tools drew similarly modest confidence.
+3. **Bias detection was the weakest normative competency.** 55.44% agreed they could identify potential biases in AI algorithms and outputs, well below the 76.09% who claimed ethical awareness.
+4. **Evaluation and privacy sat in the middle.** 60.87% were confident they could critically evaluate AI-generated information and 63.05% were aware of the privacy implications of using it.
+5. **Stated need outstripped training.** 90.22% called data-management knowledge essential and 88.04% said critical thinking for AI evaluation was vital, but only 39.13% rated their institution's AI training comprehensive.
+6. **Participation was partial.** Fewer than half (48.92%) reported taking part in AI-literacy training designed for library professionals.
+7. **The sample was experienced and campus-based.** 57.61% worked in higher-education libraries, 60.87% had more than 15 years of experience, and no public-library professionals took part.
 
 ## What the survey measured
 

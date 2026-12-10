@@ -27,11 +27,11 @@ reviewed_by: [editor]
 ## Key Findings
 
 1. **A Required set of 376 items.** From 541 image-containing, auto-scorable items, the authors classified 376 as Required (69.5%), 122 as Useful (22.6%), 26 as Not Required (4.8%) and 17 as Insufficient (3.1%); six items were downgraded from Required to Useful in a conservative refinement pass.
-2. **Reliability of the image-role labels.** On a stratified audit set of 153 items, a second rater agreed 71.9% (110/153) across the four labels (Cohen's κ = 0.591, 95% CI [0.492, 0.687]) and 88.2% (135/153) on the Required vs. non-Required boundary (κ = 0.764, 95% CI [0.657, 0.865]).
-3. **With images, reasoning models led.** o4-mini solved 57.7% of items at majority-correct (95% CI [52.7, 62.8]) and o3 solved 52.4% (95% CI [47.3, 57.5]); non-reasoning models ranged from 34.0% (grok-2) to 42.6% (gpt-4.1), and item-level consistency was high everywhere (79.0%–85.4%).
+2. **Reliability of the image-role labels.** On a stratified audit set of 153 items, a second rater agreed on 110 (71.9%) across the four labels and on 135 (88.2%) at the Required vs. non-Required boundary — substantial agreement at both levels.
+3. **With images, reasoning models led.** o4-mini solved 57.7% of items at majority-correct and o3 52.4%; non-reasoning models ranged from 34.0% (grok-2) to 42.6% (gpt-4.1), and every model answered the same items consistently across its runs.
 4. **Without the figure, models refused rather than guessed.** Refusals dominated 1,076–1,115 of 1,128 runs per model (95.4%–98.9%), with guess-wrong answers in 3–34 runs (0.3%–3.0%) and lucky-correct answers in 10–30 runs (0.9%–2.7%).
-5. **Moderate cross-model agreement.** Pairwise Cohen's κ on which items are solvable averaged 0.54 across families, with within-family agreement higher (non-reasoning trio 0.64, reasoning trio 0.56, cross-family pairs 0.50); 76 items were solved by all six models at majority-correct and 61 at always-correct (3/3), released as gold and ultra-gold benchmarks.
-6. **Visual misreading dominated the qualitative audit.** Across 83 contrastive items where the two families separate, 58 of 68 (85.3%; 95% CI [75.0, 91.8]) non-reasoning losers were labeled Visual misread, while 52 of 68 (76.5%) reasoning winners were No-error.
+5. **Moderate cross-model agreement.** Agreement on which items are solvable was moderate across families and closer within them than across; 76 items were solved by all six models at majority-correct and 61 on every run, released as gold and ultra-gold benchmarks.
+6. **Visual misreading dominated the qualitative audit.** Across 83 contrastive items where the two families separate, 85.3% of non-reasoning losers were labeled Visual misread, while 76.5% of reasoning winners were labeled No-error.
 
 ## Image-role labels and the Required set
 

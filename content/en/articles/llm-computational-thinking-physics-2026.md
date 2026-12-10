@@ -21,9 +21,9 @@ As computation becomes more central to [[physics-education|physics education]], 
 
 ## Key Findings
 
-1. Students in a computationally intensive introductory [[physics-education|physics]] course showed large, statistically significant [[learning-gains|growth]] in Data Practices (p < 0.001, d = 1.03) and moderate growth in Computational Problem-Solving (d = 0.52) and Systems Thinking (d = 0.45), as coded by human raters grounded in the Weintrop [[computational-thinking|CT]] taxonomy.
-2. An [[llm|LLM]] mirrored human evaluations for well-defined constructs (Data Practices κ = 0.90, Modeling & [[simulation|simulation]] κ = 0.78) and reproduced the same growth trends when scaled across the full 936-student dataset (over 2,800 responses).
-3. Both human raters and the LLM struggled with multi-component constructs like Systems Thinking (κ ≈ 0.48–0.51), indicating the difficulty stems from construct complexity rather than a model deficiency.
+1. Students in a computationally intensive introductory [[physics-education|physics]] course showed large [[learning-gains|growth]] in Data Practices and moderate growth in Computational Problem-Solving and Systems Thinking, as coded by human raters grounded in the Weintrop [[computational-thinking|CT]] taxonomy.
+2. An [[llm|LLM]] mirrored human evaluations closely on well-defined constructs such as Data Practices and Modeling & [[simulation|simulation]], and reproduced the same growth trends when scaled across the full 936-student dataset (over 2,800 responses).
+3. Both human raters and the LLM struggled with multi-component constructs like Systems Thinking, reaching only fair agreement and indicating the difficulty stems from construct complexity rather than a model deficiency.
 4. A [[assessment-validity|ceiling effect]] on Modeling & Simulation Practices (pre-instruction mean 1.62 out of 2) masked growth on the simulation-design prompt, showing some items lack sensitivity to instructional growth.
 
 ## Background

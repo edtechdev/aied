@@ -30,10 +30,10 @@ source_depth: full text
 
 ## Key Findings
 1. The study surveyed 310 students across health-related programs using a stratified two-stage cluster sample and interviewer-administered [[self-report-measures|questionnaires]] at the University of Bisha in Saudi Arabia.
-2. Participants reported only moderate familiarity with AI: the mean knowledge score was 3.08 ± 1.06, despite widespread hands-on exposure to the tools.
+2. Participants reported only moderate familiarity with AI: the mean knowledge score was 3.08 on a five-point scale, only slightly above the midpoint, despite widespread hands-on exposure to the tools.
 3. Ninety percent (n = 279) of students had used ChatGPT, while 82.6% reported receiving no formal instruction on AI of any kind.
-4. AI usage frequency was significantly associated with higher GPA (ANOVA, F = 15.56), presented by the authors as association rather than evidence of causation.
-5. Ethical concerns were prevalent, reported by 61% of respondents, and varied significantly by gender (p = 0.0015) and by academic program (p = 0.0114).
+4. Students who used AI more often had higher GPAs, a difference the authors report as reliable but describe as association rather than evidence of causation.
+5. Ethical concerns were prevalent, reported by 61% of respondents, and the rate differed reliably by gender and by academic program rather than falling evenly across the sample.
 6. Students self-reported better study efficiency and comprehension, and the authors recommend "proactive" training that addresses automation bias and ethical literacy for every student.
 
 ## Summary

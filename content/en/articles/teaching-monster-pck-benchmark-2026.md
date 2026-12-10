@@ -20,7 +20,7 @@ methods: [ai-ed-evaluation, benchmark]
 
 1. Current systems are mature at delivering accurate, coherently organized content but far weaker at presenting it clearly and adapting it to the specified learner.
 2. Learner adaptation is perceptible: human raters identify the intended learner persona of a video well above chance, so the adaptation PCK requires is present, only not yet done well.
-3. The automated LLM-judge separates a clearly weak tail but scores the strongest systems near its ceiling with nearly identical scores, so its ranking of the top systems does not match human preference (Spearman ρ = −0.17).
+3. The automated LLM-judge separates a clearly weak tail but scores the strongest systems near its ceiling with nearly identical scores, so its ranking of the top ten bears almost no relation to the human crowd ranking — its top two finished eighth and tenth with the crowd, while the eventual winner it placed fourth.
 4. Only the challenge winner beat the organizer baselines, so most systems have not yet clearly improved on a mature commercial product or a well-chosen human-made video.
 
 ## Why Teaching Is Harder Than Generating Content

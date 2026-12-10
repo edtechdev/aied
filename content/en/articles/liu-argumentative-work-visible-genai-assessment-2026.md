@@ -31,12 +31,11 @@ source_depth: full text
 
 1. Texts were generated with DeepSeek-V3.1 through the official API (deepseek-chat endpoint) between 18 and 24 March 2026, at temperature 0.70, top-p 0.90, 2,200 maximum output tokens, with browsing, retrieval, [[rag|RAG]] and tool calling disabled, yielding 148 scored texts.
 2. The design crossed three task formats with three AI-involvement scenarios and three thematic domains; scenario conditions were simulated no-AI, responsible collaboration (disclose, verify, explain model-assisted revisions) and concealed ghostwriting.
-3. AI-use scenario produced the largest differences: responsible collaboration *M* = 3.32 (*n* = 54), concealed ghostwriting *M* = 2.93 (*n* = 44) and simulated no-AI *M* = 2.67 (*n* = 50).
-4. Those contrasts were large — *d* = −1.13, 95% CI [−1.54, −0.72] for responsible collaboration against no-AI, and *d* = 0.88, 95% CI [0.46, 1.30] against concealed ghostwriting — while no-AI and ghostwriting differed only weakly, *d* = −0.39, 95% CI [−0.80, 0.02].
-5. By task, evidence-integration memoranda scored 3.16 and follow-up-and-revision defenses 3.10 against 2.63 for position essays, and position essays were the format that varied most across the three scenarios.
-6. Dimension-level scores show where the leverage sits: source–claim linkage and counterargument handling were both *M* = 2.26 under simulated no-AI and rose when the task or the instructions demanded them, whereas contextual grounding stayed comparatively high (3.48 no-AI, 4.11 responsible collaboration, 3.82 ghostwriting).
-7. Two raters scored all 148 texts on the five-dimension TRASI — process visibility, source–claim linkage, contextual grounding, counterargument handling and revision-rationale clarity — after roughly two hours of training and two calibration rounds on 20 pilot texts.
-8. A [[assessment|questionnaire]] of 268 respondents, each evaluating one of 27 stimuli, distinguished the same task functions: memoranda rated highest for source–claim linkage, defenses highest for counterargument response and revision explanation.
+3. AI-use scenario produced the largest differences: responsible collaboration scored 3.32 against 2.67 for simulated no-AI, a large gap, while concealed ghostwriting drew scores only slightly above the simulated no-AI condition.
+4. By task, evidence-integration memoranda scored 3.16 and follow-up-and-revision defenses 3.10 against 2.63 for position essays, and position essays were the format that varied most across the three scenarios.
+5. Dimension-level scores show where the leverage sits: source–claim linkage and counterargument handling were the weakest dimensions under simulated no-AI and rose when the task or the instructions demanded them, whereas contextual grounding stayed comparatively high across all three scenarios.
+6. Two raters scored all 148 texts on the five-dimension TRASI — process visibility, source–claim linkage, contextual grounding, counterargument handling and revision-rationale clarity — after roughly two hours of training and two calibration rounds on 20 pilot texts.
+7. A [[assessment|questionnaire]] of 268 respondents, each evaluating one of 27 stimuli, distinguished the same task functions: memoranda rated highest for source–claim linkage, defenses highest for counterargument response and revision explanation.
 
 ## Simulating the task instead of the student
 

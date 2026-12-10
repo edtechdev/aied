@@ -31,10 +31,10 @@ methods: [quantitative-research]
 ## Key Findings
 
 1. **All three constructs rose across five waves.** The mean slopes of classroom engagement, flow experience and musical emotional intelligence were each significantly greater than zero, and each slope variance was significant, so students also differed in how fast they grew.
-2. **Initial levels were tightly coupled.** Intercepts correlated 0.45 between engagement and flow, 0.42 between engagement and emotional intelligence and 0.44 between flow and emotional intelligence, all at p < 0.001.
-3. **Change moved together as well.** Slope correlations were 0.39 for engagement and flow, 0.22 for engagement and emotional intelligence and 0.40 for flow and emotional intelligence, which is what the growth-cascade hypothesis required.
-4. **Flow carried the engagement–emotion link.** The engagement-to-flow slope path was 0.404 and the flow-to-emotional-intelligence path 0.297, leaving a non-significant direct path of 0.086 (p = 0.217) and an indirect association of 0.120 (95% CI [0.064, 0.205]).
-5. **Higher starts predicted slower growth.** Intercept and slope correlated negatively within every process, from −0.38 for engagement to −0.42 for flow, so students who began most engaged gained least per wave.
+2. **Initial levels were tightly coupled.** Students who began the study more engaged also began more absorbed in flow and higher in musical emotional intelligence, with all three starting points linked to one another to a similar degree.
+3. **Change moved together as well.** Students whose engagement grew faster also gained faster in flow and, less strongly, in emotional intelligence, and faster flow growth tracked faster emotional-intelligence growth — the pattern a growth cascade requires.
+4. **Flow carried the engagement–emotion link.** Faster growth in engagement predicted faster growth in flow, which in turn predicted faster growth in musical emotional intelligence; with flow in the model, engagement growth no longer predicted emotional-intelligence growth directly, and the indirect route was reliable.
+5. **Higher starts predicted slower growth.** Within every one of the three processes, students who began highest gained least per wave, so starting level and growth rate ran in opposite directions.
 6. **Attrition was non-random and reported.** 15.53% of the sample dropped out between the first and fifth waves, and dropouts had significantly lower baseline scores on all three constructs.
 
 ## What the model can and cannot say

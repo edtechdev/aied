@@ -33,7 +33,7 @@ reviewed_by: [editor]
 4. **Red-teaming set the thresholds.** 17 Rising Academies educators and system designers ran 57 adversarial conversations, giving negative feedback on 39 messages that should have been flagged.
 5. **Classroom quality did not fully travel to the field.** In the usability test, 16 conversations (6.3%) were rated below five stars and completion reached 59.5%, versus 38.9% in the field deployment.
 6. **RAG improved groundedness without winning raw preference.** Pairwise, low guidance beat high guidance 63.8% and no guidance 57.5%, while high guidance was perceived as most grounded (mean 0.90 on a 0-2 scale).
-7. **Retrieval relevance shaped perceived groundedness, not preference.** Relevance correlated with groundedness (r = 0.56, p < 0.001) but showed no significant relationship with preference rankings.
+7. **Retrieval relevance shaped perceived groundedness, not preference.** Students rated answers drawn from more relevant retrieved documents as better grounded, a clear association, but relevance showed no reliable relationship with which answer they preferred.
 
 ## Designing the two chat modules
 

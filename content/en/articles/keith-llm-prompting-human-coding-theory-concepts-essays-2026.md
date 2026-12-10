@@ -24,11 +24,11 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **Model choice dominated agreement.** Claude Sonnet 4 and GPT-4.1 Full did not differ (Δz = 0.02, p = .88), and GPT-4.1 Mini was significantly worse than all other models (all Δzs > 0.10, ps < .007). In the correlation regression the LLM factor carried partial η² = .19 (F = 15.91, p < .001).
-2. **Prompt type barely mattered.** All five prompt styles showed no significant pairwise contrast (largest |Δz| = 0.10), and prompt type was the only nonsignificant main effect in the correlation model (F = 1.77, p = 0.136, partial η² = .03).
-3. **Judgment complexity drove accuracy.** Correlations with human ratings ran r = .75 when identifying whether a concept was listed, r = .67 for defining, and r = .56 for defining correctly; estimated per-concept error rose from .11 (listing) to .27 (correctly defining).
-4. **The models over-identified, and the expensive one underperformed.** Bias was lowest for Claude Sonnet 4 (−0.03) and highest for GPT-4.1 Mini (0.23), while Gemini 2.5 Pro cost \$178.13 for 43.5 million tokens — over three times GPT-4.1 Full's \$56.77 — yet showed more error and bias than the cheaper full model.
-5. **Concise theories coded better.** Social control theory, with 6 concisely defined concepts, gave the lowest error (logit = −2.21, estimated error probability .10), while self-control theory's 13 overlapping concepts produced the highest error (logit = −1.01, p̂ = .27) of the four theory conditions.
+1. **Model choice dominated agreement.** Claude Sonnet 4 and GPT-4.1 Full agreed with human raters about equally well, while GPT-4.1 Mini lagged behind every other model; across the correlation model, which model did the coding was the largest single factor.
+2. **Prompt type barely mattered.** All five prompt styles produced indistinguishable agreement with human raters, and prompt type was the one factor in the correlation model that made no reliable difference at all — how the coding question was phrased did not change the result.
+3. **Judgment complexity drove accuracy.** Agreement with human ratings was strongest when the task was judging whether a concept appeared at all, weaker for defining it, and weakest for deciding whether the definition was correct, with estimated per-concept error more than doubling from the simplest task to the hardest.
+4. **The models over-identified, and the expensive one underperformed.** Models saw concepts that were not there more often than they missed ones that were, with GPT-4.1 Mini the worst offender, while Gemini 2.5 Pro cost \$178.13 for 43.5 million tokens — over three times GPT-4.1 Full's \$56.77 — yet showed more error and bias than the cheaper full model.
+5. **Concise theories coded better.** Social control theory, with 6 concisely defined concepts, produced the fewest coding errors of the four theory conditions, while self-control theory's 13 overlapping concepts produced the most.
 
 ## The corpus and the design
 

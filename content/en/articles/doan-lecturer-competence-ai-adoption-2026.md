@@ -33,12 +33,12 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Competence was rated positively but unevenly.** Across 15 items the mean was 3.51; explaining difficult concepts scored highest (M = 3.94) and regularly developing one's own teaching knowledge lowest (M = 3.27).
-2. **AI adoption sat in the neutral band.** The 14 adoption items averaged 3.34, with generating teaching examples highest (M = 3.63) and identifying additional course resources lowest (M = 2.86).
-3. **Adoption concentrated on preparation, not pedagogy.** Generating ideas for classroom activities (M = 3.54), organizing content (M = 3.55), and preparing assessment tasks (M = 3.53) drew agreement, while adapting materials to different student needs (M = 2.98) and exploring new AI-integrated tools (M = 3.21) did not.
-4. **Self-perceived effectiveness averaged 3.47, with the same unevenness.** Producing intended learning outcomes was highest (M = 3.71); helping students achieve intended outcomes and stimulating subject interest both sat at 3.16.
-5. **The indirect path was positive and small.** Competence was associated with adoption (path a = .34, p < .001) and adoption with effectiveness (path b = .27, p < .001), giving an indirect association of .09 [95% bootstrap CI .04, .16] beside a direct association of .37.
-6. **Neither gender nor degree level separated the constructs.** Competence did not differ by gender (p = .656) or by master's versus doctoral qualification (p = .55), and the qualification difference in AI adoption only approached significance (p ≈ .05).
+1. **Competence was rated positively but unevenly.** Lecturers were most confident about explaining difficult concepts (3.94) and least about regularly developing their own teaching knowledge (3.27), on a five-point scale.
+2. **AI adoption sat in the neutral band.** Generating teaching examples drew the most agreement at 3.63 and identifying additional course resources the least at 2.86.
+3. **Adoption concentrated on preparation, not pedagogy.** Organizing content, generating activity ideas and preparing assessment tasks drew agreement, while adapting materials to different student needs (2.98) and exploring new AI-integrated tools (3.21) did not.
+4. **Self-perceived effectiveness showed the same unevenness.** Lecturers were most confident that their teaching produced intended learning outcomes (3.71) and least that it helped students achieve those outcomes or stimulated interest in the subject (3.16).
+5. **The indirect path was positive and small.** Competence predicted adoption and adoption predicted effectiveness, giving a modest indirect association whose bootstrap interval stayed clear of zero, beside a larger direct association.
+6. **Neither gender nor degree level separated the constructs.** Competence did not differ by gender or between master's- and doctoral-qualified lecturers, and the qualification gap in AI adoption only approached significance.
 7. **Open-ended accounts named conditions, not capabilities.** The 112 instructors who answered the open items described perceived usefulness, confidence, institutional support, ethical concerns, and reliability as the considerations governing whether they used AI at all.
 
 ## What the adoption profile shows about task-level integration

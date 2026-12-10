@@ -27,8 +27,8 @@ ai_assist:
 
 ## Key Findings
 1. FACTRIA organizes the factors that condition responsible interpretation of institutional analytics into four areas — the analytics pipeline, institutional context, course characteristics, and demographics — each broken into specific sub-factors.
-2. In a think-aloud study with 11 stakeholders (4 male, 7 female) at a Spanish [[higher-ed|university]], participants addressed an average of 1.41 sub-factors per case without the chatbot and 3.45 with it (p < .001, Cohen's d = 2.15).
-3. The increase held when only each participant's first assigned case was analyzed (1.73 to 3.55, d = 4.49) and only their second case (1.09 to 3.36, d = 1.7866), both p < .001.
+2. In a think-aloud study with 11 stakeholders at a Spanish [[higher-ed|university]], participants addressed an average of 1.41 relevant sub-factors per case without the chatbot and 3.45 with it — more than twice as many.
+3. The increase held when only each participant's first assigned case was analyzed and when only their second was, so it was not an artifact of which case came first.
 4. Transition network analysis coded the assistant's moves as reflection prompts (46), validations (40), explanations (26), and interpretation prompts (20), while the most prominent user move was sharing insight (84 instances).
 5. Ten of 11 participants rated the chatbot 4 or 5 out of 5 for meaningful support in contextualizing data; the overall System Usability Scale score was 70.84 ± 16.39, above the conventional good-usability threshold.
 6. Case narratives show participants moving from direct readings — treating a lower box plot as a "weaker course" or a high interaction count as course quality — toward conditional interpretations involving aggregation, class size, workload, and indicator definitions.

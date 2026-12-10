@@ -33,12 +33,12 @@ ai_assist:
 
 ## Key Findings
 
-1. **Replacement threat travels with employment anxiety.** PAIRT correlated with employment anxiety at 0.551, and the structural path from PAIRT to anxiety was 0.406 (SE 0.074, p < 0.001) with gender and grade controlled.
-2. **Career insecurity carries about half of the association.** The indirect effect through career insecurity was 0.380, or 48.29% of the 0.787 total effect, leaving a direct effect of 0.406.
-3. **Self-efficacy weakens, but does not break, the threat–insecurity link.** The interaction term was −0.051 (SE 0.021, p = 0.016) and added 0.6% of variance, with the slope significant at every level tested.
-4. **The indirect path shrinks as self-efficacy rises.** Conditional indirect effects were 0.257 at low CDMSE, 0.231 at the mean, and 0.204 at high CDMSE; the moderated mediation index was −0.027.
-5. **Average scores sit above the scale midpoint.** On five-point scales, means were 3.208 ± 0.758 for PAIRT, 3.413 ± 0.711 for employment anxiety, and 2.454 ± 0.593 for CDMSE.
-6. **Gender predicts anxiety; grade level does not.** Gender was associated with employment anxiety at 0.171 (p < 0.001), while both grade paths were nonsignificant (p = 0.951 and p = 0.517).
+1. **Replacement threat travels with employment anxiety.** Students who believed AI could take their future job were reliably more anxious about employment, and the link held after gender and grade were controlled; it was one of the stronger paths in the model.
+2. **Career insecurity carries about half of the association.** Roughly half of the link, 48.29%, ran through students' uncertainty about their future careers rather than directly from threat to anxiety.
+3. **Self-efficacy weakens, but does not break, the threat–insecurity link.** Higher career decision-making self-efficacy made the threat–insecurity link shallower, a small but reliable moderation that added little explained variance, yet the association stayed positive at every level of confidence tested.
+4. **The indirect path shrinks as self-efficacy rises.** The route from threat through career insecurity to anxiety was weakest among the most confident students and strongest among the least confident, a modest but reliable decline across the range.
+5. **Average scores sit above the scale midpoint.** On five-point scales, students averaged above the midpoint on replacement threat and on employment anxiety, and below it on career decision-making confidence.
+6. **Gender predicts anxiety; grade level does not.** Women reported more employment anxiety than men, while year of study made no reliable difference, either as a direct path to anxiety or as a path to career insecurity.
 7. **Dropping the overlapping anxiety items did not change the story.** Re-estimating with the four career-replaceability items removed preserved the direction and magnitude of every focal association.
 
 ## Who was surveyed and what was measured

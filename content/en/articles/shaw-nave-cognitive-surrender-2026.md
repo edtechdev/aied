@@ -21,9 +21,9 @@ page_kind: [framework]
 
 1. **System 3 (artificial cognition) extends the dual-process model.** Tri-System Theory posits a third cognitive system — external, automated, data-driven reasoning from AI — that can supplement, supplant, or suppress System 1 and System 2, placing decision-making in a triadic cognitive ecology.
 2. **Cognitive surrender is the uncritical adoption of AI outputs.** Distinct from strategic [[cognitive-offloading|cognitive offloading]], surrender is a deeper abdication of critical evaluation where the user adopts the AI's judgment as their own. Across incorrect-AI trials, 73.2% showed surrender vs. 19.7% offloading.
-3. **AI access shifts accuracy and confidence together.** Accuracy rose +25 pp with accurate AI and fell −15 pp with faulty AI (Cohen's h = 0.81); System 3 [[student-engagement|engagement]] also increased confidence even after errors.
-4. **Surrender persists across situational moderators.** Time pressure and incentives+feedback shifted baselines but did not eliminate the large gap between accurate and faulty AI advice (OR = 14.28 / 11.05).
-5. **Susceptibility varies by individual differences.** Higher [[trust|Trust]] increased surrender (OR = 2.81); higher need for cognition (OR = 0.83) and fluid IQ (OR = 0.69) were protective.
+3. **AI access shifts accuracy and confidence together.** Accuracy rose by about 25 percentage points with accurate AI and fell by about 15 with faulty AI, a large effect, while System 3 [[student-engagement|engagement]] also raised confidence even after errors.
+4. **Surrender persists across situational moderators.** Time pressure and incentives plus feedback shifted baselines but did not close the gap between accurate and faulty AI advice: following the machine stayed far more likely when its advice was accurate than when it was faulty.
+5. **Susceptibility varies by individual differences.** Higher [[trust|Trust]] in AI made surrender more likely, while a stronger need for cognition and higher fluid intelligence were both protective, so more deliberative participants were less swayed.
 
 ## Tri-System Theory
 

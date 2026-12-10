@@ -34,12 +34,12 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Fear of erosion was the norm in this sample.** On a five-item scale, 75.2 percent of respondents scored above the midpoint (M = 4.90, SD = 1.14), and between 65.0 and 70.3 percent agreed with each individual item.
+1. **Fear of erosion was the norm in this sample.** On a five-item scale, 75.2 percent of respondents scored above the midpoint, and every individual item drew agreement from roughly two-thirds of them.
 2. **Delegation was concentrated on the tasks that build the skill.** Translation was delegated by 86.1 percent, writing polishing and grammatical correction by 74.1 percent, and written assignments by 50.4 percent; 42.1 percent had handed over all three productive domains, while practice-oriented uses such as speaking practice were reported by roughly half.
-3. **Productive delegation carried no overall association with anxiety.** Once the interaction and covariates were in the model, the standardized coefficient was β = 0.074 (p = 0.316), so the first hypothesis was not supported and the zero-order correlation was only 0.176.
-4. **The association appeared among learners who doubted their unaided ability.** The delegation × self-efficacy interaction was negative (β = −0.586, p = 0.006), with a slope of 0.314 at one standard deviation below the mean, 0.066 near the mean, and −0.430 at two standard deviations above it.
-5. **Practice-oriented delegation showed no comparable pattern.** Replacing the productive count with the practice count produced a coefficient of 0.007 and an interaction of −0.136, and with both counts in the model the productive interaction held at −0.605 while the practice interaction was 0.245; the formal contrast between them did not reach significance.
-6. **The competence-protects-learners question is not identified.** Across nine specifications the direct self-efficacy estimate ranged from −0.61 to +0.21, negative wherever agreement style was modeled or partialed out and positive where it was not, while the interaction stayed negative in every specification.
+3. **Productive delegation carried no overall association with anxiety.** Once the interaction and covariates were in the model, there was no reliable association between how much students delegated and how anxious they were, so the first hypothesis was not supported and the raw correlation was weak.
+4. **The association appeared among learners who doubted their unaided ability.** Delegation was linked to more anxiety among students with low self-efficacy and to less among those with high self-efficacy, with the association crossing from positive to negative across the range of the scale.
+5. **Practice-oriented delegation showed no comparable pattern.** Swapping the productive count for practice-oriented use removed the interaction entirely, and with both counts in the model the productive interaction held while the practice one did not; the formal contrast between them was not reliable.
+6. **The competence-protects-learners question is not identified.** Across nine specifications the direct self-efficacy estimate changed sign depending on whether agreement style was modeled or partialed out, while the interaction stayed negative in every one — so the data cannot say whether competence protects learners.
 
 ## Delegation measured as behavior, anxiety measured as agreement
 

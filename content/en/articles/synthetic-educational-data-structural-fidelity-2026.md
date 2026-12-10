@@ -28,10 +28,10 @@ source_depth: full text
 ## Key Findings
 
 1. **Fidelity metrics miss the temporal dimension.** On the platform's pilot, an average 36% of findings reached on synthetic data were confirmed on the real data across twenty-five validation requests, while similar fidelity scores gave different confirmation rates.
-2. **The temporal variation is not.** The coefficient of variation of the weekly β0 curve is 0.086 to 0.152 for the synthetic cohorts against 0.399 to 0.539 for the real ones, with no synthetic value reaching a real one at the pre-specified grid.
-3. **Movement is also misplaced in time.** The synthetic cohorts raise mean study time in the year's own examination week (week 22 in 2022, week 23 otherwise), while the real cohorts rank that week ninth to fifteenth; rank correlations run from -0.22 to 0.57.
+2. **The temporal variation is not.** The weekly baseline curve of the synthetic cohorts varied between 2.6 and 4.9 times less than the real cohorts' from week to week, and no synthetic value matched a real one at the pre-specified grid.
+3. **Movement is also misplaced in time.** The synthetic cohorts raise mean study time in the year's own examination week (week 22 in 2022, week 23 otherwise), while the real cohorts rank that week only ninth to fifteenth, so the two often disagree on when the peak falls.
 4. **The gap traces to what is disclosed.** Two of the three released study-habit statistics marginalize the same band-by-week matrix, so nothing constrains which band and week are zero together; the real excess co-occurrence of zeros runs from 1.40 to 2.57.
-5. **Separability is not fidelity.** A multivariate normal generator separated from its own surrogates more sharply than the real data did, while misstating the level of β0 by between 28% and 143%.
+5. **Separability is not fidelity.** A multivariate normal generator separated from its own surrogates more sharply than the real data did, by as much as a factor of two, while misstating the baseline level by between 28% and 143%.
 
 ## The structural check
 

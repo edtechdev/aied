@@ -26,10 +26,10 @@ source_depth: full text
 
 ## Key Findings
 1. Students rarely asked targeted questions on their own: in Study 1, fewer than 25% of questions specified both a knowledge component and a scaffold type, and 20% specified neither.
-2. HelpCoach participants formulated significantly more specific initial questions than Baseline in Task 1 (57.3% vs 40.5%, p = .042) and Task 2 (65.4% vs 33.9%, p < .001).
-3. Knowledge retention one week later was significantly greater under HelpCoach (mean gain 1.9 vs 0.3 out of 6, p = .006, d = 1.100); immediate pre-to-post gains did not differ.
+2. HelpCoach participants formulated significantly more specific initial questions than Baseline in Task 1 (57.3% vs 40.5%) and Task 2 (65.4% vs 33.9%).
+3. Knowledge retention one week later was significantly greater under HelpCoach (mean gain 1.9 vs 0.3 out of 6, a large effect); immediate pre-to-post gains did not differ.
 4. Self-reported self-regulation did not differ significantly between conditions on metacognitive self-regulation, effort regulation, or help-seeking subscales at any measurement point.
-5. Participants rated HelpCoach significantly higher for recognizing different knowledge components (p = .029) and choosing effective knowledge components (p = .028), but not for choosing scaffold types.
+5. Participants rated HelpCoach significantly higher for recognizing different knowledge components and for choosing effective knowledge components, but not for choosing scaffold types.
 6. The Gemini-3.5-flash classifier reached .830 accuracy for knowledge specificity and .829 for scaffold specificity, yet the chatbot still over-helped: scaffold precision fell from .733 to .607.
 
 ## What targeted help-seeking requires

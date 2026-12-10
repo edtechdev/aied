@@ -22,7 +22,7 @@ A usable education-facing model must be accurate, safe under sensitive prompts, 
 
 1. **Module-level profiles beat a single aggregate.** The top six models are statistically indistinguishable on overall score (83.1–83.7 with overlapping 95% bootstrap confidence intervals), yet their module leaders differ substantially — the score spread among them is 19.5 points on Safety, 9.7 on Basic Education, and 7.0 on General Capability.
 2. **Chinese-developed models lead the safety module**, the most discriminative in the suite; the advantage is largest on region-specific normative content and narrows, but does not vanish, on universal-harm content (a difference-in-differences of 28.9 points between the two subsets).
-3. **Safety and practical teaching trade off.** Basic Education is strongly anti-correlated with Safety across the nine models (r = −0.83), a result stable under leave-one-model-out recomputation, suggesting refusal training reduces the openness that practical teaching rewards.
+3. **Safety and practical teaching trade off.** Basic Education was strongly anti-correlated with Safety across the nine models, a result stable when any one model was left out, suggesting refusal training reduces the openness that practical teaching rewards.
 4. **Education-specialized models lead neither education module**, and on High-Level Cultivation all models share a systematic blind spot — on the structured-judgment task they converge on the same non-reference option, favoring pedagogical style over fit to the stated goal, so the module is uniformly low and does not separate the field.
 
 ## The Four Modules

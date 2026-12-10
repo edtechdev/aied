@@ -31,10 +31,10 @@ pedagogy: [tpack]
 ## Key Findings
 
 1. **All six mediation paths were significant, twice.** Six indirect effects ran from the two competencies through the three perceptions to deep learning, and a covariance-based SEM robustness check (5,000 resamples) reproduced the sign and significance of every one.
-2. **Ease of use carried the largest path.** TPACK → perceived ease of use → deep learning was the biggest indirect effect (0.212, 95% CI [0.149, 0.278]), followed by TPACK through value (0.117) and AI literacy through ease of use (0.102).
-3. **AI literacy through usefulness was marginal.** The smallest path was AI literacy → perceived usefulness → deep learning (0.033, 95% CI [0.004, 0.077]), which the authors note was only marginally significant in the PLS model.
-4. **The model explained most of the variance in deep learning.** R² was 0.594 for deep learning, with 0.355 for usefulness, 0.495 for ease of use and 0.359 for value of AI use.
-5. **No condition was necessary for deep learning.** The highest necessity consistency for high deep learning was perceived usefulness at 0.874, below the 0.90 threshold; for low deep learning the strongest was the absence of ease of use at 0.894.
+2. **Ease of use carried the largest path.** The biggest indirect route ran from TPACK through perceived ease of use to deep learning, followed by TPACK through value of AI use and AI literacy through ease of use.
+3. **AI literacy through usefulness was marginal.** The smallest route ran from AI literacy through perceived usefulness, which the authors note was only marginally significant.
+4. **The model explained most of the variance in deep learning.** Deep learning was well accounted for, with moderate shares explained for ease of use, value of AI use and usefulness.
+5. **No condition was necessary for deep learning.** The strongest candidate, perceived usefulness, fell short of the consistency threshold the analysis required, and so did the strongest candidate for low deep learning.
 6. **Configurations were equifinal and asymmetric.** 26 of 28 observed configurations reached the 0.80 consistency threshold, and minimization reduced the solution to single conditions — ease of use (0.888), TPACK (0.845), value (0.835) and usefulness (0.821) each sufficient on its own.
 7. **The sample was one university's [[teacher-role|teacher]]-training classes.** 423 pre-service teachers across five intact classes, 73.3% women, mean age 20.3, with 67.8% reporting prior experience with tools such as [[generative-ai|ChatGPT]] or [[intelligent-tutoring|intelligent tutoring systems]].
 

@@ -1,7 +1,7 @@
 ---
 title: Knowledge Tracing
 created: "2026-06-23T10:44:35-04:00"
-updated: "2026-12-09T15:10:00-05:00"
+updated: "2026-12-10T08:28:06-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
@@ -46,7 +46,7 @@ Knowledge tracing transforms raw exercise responses into estimates of what a stu
 - **Snapshot-only tracing.** [[skill-acquisition-without-temporal-info|Nagai et al. (2026)]] induce a pseudo-temporal order from inclusion relations among learners' skill sets, treating expanding skill sets as learning progression so single-time-point snapshots remain traceable — but the formulation assumes skills are never lost, so deployments for learners who regress need an explicit forgetting mechanism first.
 - **Knowledge-component granularity is itself a modeling decision.** [[elhefny-knowledge-component-granularity-language-tutoring-2026|El Hefny and Meurers (2026)]] compared 19 knowledge-component models across 11 levels of a language-tutoring hierarchy on 153,819 first-attempt responses from 1,059 seventh graders. The winner depends on the prediction target: fine-grained Actionable Element ID led student-blocked prediction (RMSE 0.4083), while the semantically grounded Property ID + Exercise Type led item-blocked prediction (RMSE 0.4243). Fine-grained identifiers also showed near-zero mean learning rates (Actionable Element ID 0.000).
 
-- **Open-ended dialogue is the new test case.** Zhou and colleagues (2026) annotated 398 turn pairs from a postgraduate Data Science course (43 and 22 students across two semesters) and compared BKT, PFA, DKT, DKT-Sem and LLM-based models on four-level partial credit ([[zhou-knowledge-tracing-conversational-assessment-2026|Zhou et al., 2026]]). The partial-credit LLM-KT model led most metrics — RMSE 0.296, AUC 0.656, QWK 0.217 — against binary LLM-KT's AUC 0.603, but RMSE stayed within 0.296–0.313 against a constant-predictor baseline of 0.305, and help-seeking events added nothing. The semantic content of student turns, not the fact of asking for help, carried the signal.
+- **Open-ended dialogue is the new test case.** [[zhou-knowledge-tracing-conversational-assessment-2026|Zhou and colleagues]] (2026) annotated 398 turn pairs from a postgraduate Data Science course (43 and 22 students across two semesters) and compared BKT, PFA, DKT, DKT-Sem and LLM-based models on four-level partial credit ([[zhou-knowledge-tracing-conversational-assessment-2026|Zhou et al., 2026]]). The partial-credit LLM-KT model led most metrics — RMSE 0.296, AUC 0.656, QWK 0.217 — against binary LLM-KT's AUC 0.603, but RMSE stayed within 0.296–0.313 against a constant-predictor baseline of 0.305, and help-seeking events added nothing. The semantic content of student turns, not the fact of asking for help, carried the signal.
 
 ## Relationship to other concepts
 

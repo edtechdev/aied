@@ -25,7 +25,7 @@ confidence: high
 3. **SCAFFOLD is a modular system of frames, not a better prompt.** It sits between student and model, analyzing input, shaping prompts with safeguards, verifying output and falling back.
 4. **Six stages run every turn, and failure never falls through.** Deterministic checks enforce code-writable rules such as turn counting; LLM-as-a-judge checks carry calibrated confidence; an exhausted repair budget returns a pre-approved safe fallback.
 5. **A classroom pilot ran the framework on a social robot.** 24 analyzed students aged 12–16 in a rural German [[k-12|comprehensive school]] co-created a microcontroller mnemonic with the robot Marty.
-6. **Students became contributors, and co-creation predicted post-test knowledge.** Off-topic turns fell from 38% to 1%, and co-creation level, consistent with [[retrieval-spacing-interleaving|retrieval practice]], predicted post-test knowledge (b = 0.93, p = .011), unlike [[prior-knowledge|prior knowledge]].
+6. **Students became contributors, and co-creation predicted post-test knowledge.** Off-topic turns fell from 38% to 1%, and co-creation level — consistent with [[retrieval-spacing-interleaving|retrieval practice]] — predicted post-test knowledge, unlike [[prior-knowledge|prior knowledge]].
 
 ## What SCAFFOLD is made of
 

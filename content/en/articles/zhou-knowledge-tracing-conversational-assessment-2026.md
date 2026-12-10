@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Tracing in Open-ended GenAI Conversational Assessments"
-created: "2026-12-09T15:00:00-05:00"
+created: "2026-12-09T12:43:11-05:00"
 updated: "2026-12-09T15:00:00-05:00"
 type: article
 authors: ["Zhou, Y.", "Baker, R. S.", "Joksimovic, S.", "Scarlatos, A.", "Dawson, S.", "Barthakur, A."]
@@ -32,12 +32,12 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Partial credit beat binary correctness on every metric.** The partial-credit LLM-KT model reported RMSE 0.296 vs. 0.343, ordinal accuracy 0.535 vs. 0.357, AUC 0.656 vs. 0.603, Spearman 0.387 vs. 0.252 and QWK 0.217 vs. 0.096 against binary LLM-KT, and all five differences were reported as significant.
+1. **Partial credit beat binary correctness on every metric.** Scoring answers on a partial-credit scale predicted later quiz performance better than marking them right or wrong did, and the advantage held on all five metrics the authors compared, from ranking accuracy to prediction error.
 2. **Dialogue semantics carried most of the signal.** Models using semantic content of student turns outperformed those relying only on knowledge components and scores; DKT-Sem, the deep model with semantic features, was second on four of five metrics.
 3. **The absolute performance was weak.** AUC 0.656 and QWK 0.217 are far from the levels knowledge tracing reaches on structured item banks, and the paper reports them plainly rather than as a success story.
 4. **RMSE barely moved across models.** Values ranged 0.296–0.313 against a constant predictor that always outputs the training mean at 0.305, which means RMSE distinguishes little here — the metric choice matters more than the model choice.
 5. **Help requests did not improve prediction.** Adding whether students sought help did not consistently raise performance; the authors argue that why a student seeks help — clarification, hint, topic discussion — is the more promising representation than the bare event.
-6. **Human and machine ratings agreed substantially on the rubric.** Quadratic weighted κ = 0.776 and Pearson r = 0.785 for the LLM annotation against a human rater across 398 turn pairs; the human scored slightly stricter (M = 0.783 vs. 0.824), significantly so by sign test (Z = 3.153, p < 0.001).
+6. **Human and machine ratings agreed substantially on the rubric.** On the first quiz's 398 message pairs, GPT-4o's scores tracked a human rater's closely, though not perfectly, and the human was slightly stricter on average.
 7. **The setting was formative and ungraded for correctness.** Only engagement counted toward the course grade, students could ask follow-ups freely across four quizzes per semester, and the conversational format replaced static multiple-choice questions used in earlier offerings.
 
 ## What the pipeline actually did

@@ -34,7 +34,7 @@ verified: [citation, numbers, links]
 1. Five databases plus citation searching produced 21,720 records; after removing 6,503 duplicates and 38 retracted, 15,179 were screened at title and abstract and 3,003 in full text, yielding 31 studies.
 2. Of the 192 practice records, 107 (55.7%) were categorized Responsible, 42 (21.9%) Contested and 43 (22.4%) Problematic, and 138 carried conditions or notes.
 3. The 122 approach records divided into 69 [[pedagogy|pedagogical]], 19 guidance, 12 assessment, 8 policy-linked and 14 other; 52 were proposed only, 19 implemented without evaluation and 51 implemented and evaluated.
-4. The clearest effect estimate came from Bravo-Duarte et al. (2026): a small improvement in [[self-report-measures|self-reported]] verification behavior against a control group, F(1, 345) = 2.80, p < .05 one-tailed, ηp2 = .01, with no significant differential reduction in trust in ChatGPT, F(1, 346) = 0.31, p = .29, ηp2 = .001.
+4. The clearest effect estimate came from Bravo-Duarte et al. (2026): a small but reliable improvement in [[self-report-measures|self-reported]] verification behavior against a control group, with no reliable differential reduction in trust in ChatGPT.
 5. Jointly reported student and staff judgments amounted to 16 records from three studies: 3 Responsible, 9 Contested and 4 Problematic, which is 8.3% of all coded records but 21.4% of Contested ones.
 
 ## What was searched, and what the counts count

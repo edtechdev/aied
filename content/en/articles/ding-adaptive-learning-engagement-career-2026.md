@@ -33,12 +33,12 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Literacy scores rose 8.5 points across the eight weeks.** Mean literacy achievement moved from 68.4 (SD = 9.9) to 76.9 (SD = 8.8) on a 0–100 scale, a within-participant change the paper reports as d = 1.35, in a group with no comparison condition.
-2. **Both motivational measures rose as well.** Academic self-efficacy increased from 4.43 (SD = 0.94) to 5.15 (SD = 0.83) on a seven-point scale, and career-choice confidence from 3.38 (SD = 0.72) to 3.76 (SD = 0.57) on a five-point scale.
-3. **Engagement tracked literacy gain most closely.** The platform-log composite correlated r = 0.55 with [[learning-gains|literacy gain]], r = 0.42 with career-choice confidence, and r = 0.38 with academic self-efficacy, judged against a Bonferroni threshold of 0.0083.
-4. **Adjusted associations were smaller but still substantial.** With age, gender, baseline literacy, and prior digital-learning experience controlled, engagement was associated with literacy gain at β = 0.53 (ΔR² = 0.27), with self-efficacy at β = 0.37 (ΔR² = 0.13), and with career confidence at β = 0.43 (ΔR² = 0.18), all p < 0.001.
-5. **Baseline literacy was negatively associated with gain.** Baseline literacy carried β = −0.44 in the literacy model, which the author reads as consistent with regression to the mean, since students who scored lower at Week 0 had more room to gain.
-6. **The three outcomes moved largely independently.** Literacy gain correlated r = 0.23 with self-efficacy and r = 0.20 with career confidence, and self-efficacy correlated r = 0.19 with career confidence, which is why the paper argues for measuring them as separate constructs rather than one achievement index.
+1. **Literacy scores rose across the eight weeks.** Mean literacy achievement moved from 68.4 to 76.9 on a 0–100 test, in a group with no comparison condition, so the platform cannot be credited with the change.
+2. **Both motivational measures rose as well.** Academic self-efficacy moved from 4.43 to 5.15 on a seven-point scale, and career-choice confidence also rose, though both changes were smaller than the literacy gain.
+3. **Engagement tracked literacy gain most closely.** The platform-log composite was most strongly related to [[learning-gains|literacy gain]], then to career-choice confidence, and least to academic self-efficacy, and every association held under a strict correction for multiple comparisons.
+4. **Adjusted associations were smaller but still substantial.** With age, gender, baseline literacy and prior digital-learning experience controlled, engagement remained most closely tied to literacy gain, with standardized associations between 0.37 and 0.53.
+5. **Baseline literacy was negatively associated with gain.** Students who scored lower at Week 0 gained more, which the author reads as consistent with regression to the mean rather than as a property of the platform.
+6. **The three outcomes moved largely independently.** Literacy gain, self-efficacy and career confidence were only weakly related to one another, which is why the paper argues for measuring them as separate constructs rather than as one achievement index.
 
 ## What the single-group design can and cannot support
 

@@ -33,12 +33,12 @@ source_depth: full text
 
 ## Key Findings
 
-1. **The overall distribution of AIL elements did not distinguish the two performance groups.** A Pearson chi-square across the six coded elements returned 2.34 on 5 degrees of freedom, far from the conventional threshold.
-2. **Three elements were more frequent in the higher-performing group.** Thinking (p = 0.04), Awareness (p = 0.004), and Application (p = 0.01) differed, while Knowledge (p = 0.11), Capability (p = 0.32), and Creativity (p = 0.05) did not.
-3. **Composite AIL scores were higher in the high-performance group.** The expert-weighted median was 0.43 against 0.24, with a Mann-Whitney statistic of 1656.50 and a rank-biserial correlation of 0.40.
-4. **Only Application had a main effect in the regression.** Its coefficient was 0.03 (p = 0.024), and the retained model explained 36 percent of the variance in examination scores.
-5. **Knowledge interacted with both Awareness and Capability.** Awareness was positively associated with performance only when Knowledge evidence was present, while Capability was positively associated with performance whether or not Knowledge evidence was present; the Knowledge × Awareness term reached p = 0.049.
-6. **Three three-way interactions were retained, and two were negative.** The Thinking × Awareness × Capability term took a coefficient of −0.21, Knowledge × Capability × Application took −0.10, and Thinking × Capability × Application took 0.14.
+1. **The overall distribution of AIL elements did not distinguish the two performance groups.** No pattern across the six coded elements separated them; the chi-square result sat far from the conventional threshold, so any difference had to be sought element by element.
+2. **Three elements were more frequent in the higher-performing group.** Thinking, Awareness and Application each appeared significantly more often in their work, while Knowledge, Capability and Creativity did not.
+3. **Composite AIL scores were higher in the high-performance group.** The expert-weighted median was 0.43 against 0.24, a gap the authors describe as moderate in size by their own effect measure.
+4. **Only Application had a main effect in the regression.** Application was the one element that independently predicted examination scores, and the retained model accounted for 36 percent of the variance.
+5. **Knowledge interacted with both Awareness and Capability.** Awareness was positively associated with performance only when Knowledge evidence was present, while Capability was positively associated whether or not Knowledge evidence was present, a difference that reached significance.
+6. **Three three-way interactions were retained, and two were negative.** Thinking combined with Awareness and Capability, and Knowledge with Capability and Application, each pulled performance down, while Thinking with Capability and Application pushed it up.
 7. **Experts ranked Thinking and Application as the most important elements.** Seventeen experts distributing 20 points across the six elements produced weights of 0.286 for Thinking, 0.238 for Application, 0.190 for Capability, 0.143 for Awareness, 0.095 for Creativity, and 0.048 for Knowledge.
 
 ## How term papers became an AIL measure
